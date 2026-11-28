@@ -1,21 +1,39 @@
 """Match the two bare-statement reads and list what the third read must decide.
 
 Run from the repository root on a story's grade folder:
-python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/merge.py <folder> [--excerpts <Excerpts.md>]
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/merge.py <folder> [--excerpts <Excerpts.md> | --no-excerpts]
 For each scan packet <folder>/packets/S<nn>.md it reads <folder>/scans/S<nn>_bare_A.md,
 S<nn>_bare_B.md and S<nn>_modern.md, and writes scans/Merge.json and scans/Third_Read_Packet_S<nn>.md,
-whose header points to the packet and, with --excerpts, to the story's source lines. Each finding
-keeps the bar number its read gave (`bar:`). With --finish, after the third read
+whose header points to the packet. Each finding points to its own story's source lines, the
+Excerpts.md that grade_whole.py's story_file finds for the story id: <folder>/reviews/<id>_Excerpts.md,
+else the story folder (the grade folder's parent when it is named for the id, or <parent>/<id>/).
+A story with none stops the run. --excerpts names one Excerpts.md for a grade folder of a single
+story; --no-excerpts is for live text graded with no story folder. Each finding keeps the bar
+number its read gave (`bar:`). With --finish, after the third read
 (scans/third_read_*.md), it writes scans/Held_Findings.json, taking each ruling's `Bar:` line.
 """
-import argparse, json, os, re
+import argparse, importlib.util, json, os, re
 ap = argparse.ArgumentParser(description='Match the reads of one grade folder.')
 ap.add_argument('folder')
-ap.add_argument('--excerpts', help="the story's Excerpts.md, named in the third-read packet")
+src = ap.add_mutually_exclusive_group()
+src.add_argument('--excerpts', help="a single story's Excerpts.md, named for every finding in the third-read packet")
+src.add_argument('--no-excerpts', action='store_true', help='live text graded with no story folder: name no source lines')
 ap.add_argument('--finish', action='store_true')
 ARGS = ap.parse_args()
 ROOT = os.path.abspath(ARGS.folder)
 HERE = os.path.join(ROOT, 'scans')
+_spec = importlib.util.spec_from_file_location('grade_whole_here', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'grade_whole.py'))
+GW = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(GW)
+
+
+def excerpts(key):
+    """The source lines the third read is pointed to for one piece (`tree/<id>`)."""
+    if ARGS.no_excerpts:
+        return None
+    if ARGS.excerpts:
+        return os.path.abspath(ARGS.excerpts)
+    return GW.story_file(ROOT, key.split('/', 1)[-1], 'Excerpts.md')
 
 def parse(path, modern=False):
     out = {}
@@ -88,12 +106,19 @@ for key in A:
     for fm in M.get(key, {'items': []})['items']:
         n += 1
         third.append({'id': f'S{n:03d}', 'key': key, 'test': 'modern opinion', 'f': fm, 'weights': [fm['weight']]})
+lines = {k: excerpts(k) for k in A}
+if not ARGS.no_excerpts:
+    if ARGS.excerpts and len(A) > 1:
+        raise SystemExit('--excerpts names one story\'s source lines, and this folder holds ' + str(len(A)) + ' pieces')
+    if ARGS.excerpts and not os.path.exists(ARGS.excerpts):
+        raise SystemExit('no file at ' + ARGS.excerpts)
+    none = sorted(k for k in A if not lines[k])
+    if none:
+        raise SystemExit('no Excerpts.md found for: ' + ', '.join(none))
 json.dump({'held': held, 'third': third, 'hearts': {k: A[k]['heart'] for k in A}}, open(os.path.join(HERE, 'Merge.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 for s in sorted(set(SOURCE.values())):
     with open(os.path.join(HERE, f'Third_Read_Packet_{s}.md'), 'w', encoding='utf-8') as f:
         f.write(f'# Third read packet {s}\n\nThe pieces are in `{os.path.relpath(os.path.join(ROOT, "packets", s + ".md"))}`. Read each piece whole before ruling on its findings.\n\n')
-        if ARGS.excerpts:
-            f.write(f'The source lines are in `{os.path.relpath(os.path.abspath(ARGS.excerpts))}`.\n\n')
         for t in third:
             if SOURCE[t['key']] != s:
                 continue
@@ -101,7 +126,8 @@ for s in sorted(set(SOURCE.values())):
             extra = f"missing: {fx.get('missing')}" if t['test'] == 'bare statement' else f"kind: {fx.get('kind')} | who: {fx.get('who')}"
             if fx.get('bar'):
                 extra += f" | bar: {fx.get('bar')}"
-            f.write(f"## {t['id']}\nPiece: {t['key']}\nHeart: {A[t['key']]['heart']}\nTest: {t['test']}\nFinding: \"{fx['quote']}\" | {extra} | weights given: {t['weights']}\n\n")
+            src = f"Source lines: `{os.path.relpath(lines[t['key']])}`\n" if lines[t['key']] else ''
+            f.write(f"## {t['id']}\nPiece: {t['key']}\nHeart: {A[t['key']]['heart']}\n{src}Test: {t['test']}\nFinding: \"{fx['quote']}\" | {extra} | weights given: {t['weights']}\n\n")
 print(sum(len(v) for v in held.values()), 'agreed;', len(third), 'to third read', sum(t['test']=='modern opinion' for t in third), 'modern')
 
 

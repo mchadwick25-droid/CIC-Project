@@ -62,8 +62,7 @@ KIND = {
 
 # Every held bare statement meets the kit's bar: the readers' rule is Part 1's "Explain it" rule,
 # and each finding was held by both readers or the third read. Only a reader can set one aside as
-# an ordinary act, and this run uses no reader. (A word filter, first committed here, set aside
-# plain conflicts such as "They drove him out." It was dropped; dropping it only makes grades stricter.)
+# an ordinary act, and this run uses no reader.
 
 # Grade from the summed weight, per 700 words of brief (the middle of this set's length).
 PER = 700
