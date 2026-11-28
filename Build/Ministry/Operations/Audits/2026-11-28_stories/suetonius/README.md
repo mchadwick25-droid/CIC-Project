@@ -26,6 +26,12 @@ Three independent Opus scan readers plus one third read (`Grade/`): rigor D (thr
 
 **Ruling (Mark, 2026-11-28, relayed by the manager): "One fix pass (Recommended)".** A named change order for Suetonius alone, run as Justin's was: (1) one fresh Opus brief-review hand gives exact changes for the three held rigor findings and for the blind judge's form faults (report-on-the-record framing, the Nero line told twice, Chrestus and Chrestians left unexplained); (2) one Opus reviser applies them; (3) the final check reads the changed sentences and the sentences either side; (4) Mark's page is updated with the changes shown beside the old text and sent to the manager. No regrade unless these steps require one. Cap $5 on this session; if the pass will not fit, hand over from this README.
 
+## Fix pass done (2026-11-28, second session)
+
+Review_FixPass.md (Opus): READY WITH FIXES, 6 blocking, 5 exact changes. Revision_FixPass.md (Opus): applied word for word; backup `suetonius.brief.v2.txt`; live brief now 515 words (scorer 512; grade 8.8, ease 73.3), about 3:26; essence ends at word 134. Final_Check_FixPass.md (Opus): PASS, 0 blocking, 12 changed sentences hold, no quote changed (second readings stand: same, minor, same). One minor card change (Tertullian entry in `briefReferences`: "the name Christian from anointing;" added) applied word for word. No regrade run.
+
+**Next steps, in order:** (1) a fresh small session updates Mark's page (https://claude.ai/artifact/9BjMwjWf3M2XLNotJhG7FL, publish to the same file path or url) with the five changes shown beside the old text (from `suetonius.brief.v2.txt` and `Revision_FixPass.md`), the fix pass's review counts, and the cost; sends the link to the manager and waits; (2) on Mark's word, release: census entry and card put in, tree rebuilt, local checks, one draft pull request into `main`, costs by hand, Open-Gaps at the next free number. Optional note not taken: "in runs" is unexplained.
+
 ## Open items
 
 - Length: the brief is 503 words (about 3:20) against 450 / 3:00. Ruled by the manager under Mark's standing instruction (2026-11-28): accept 503 words, about 3:20, for this story alone.
@@ -49,4 +55,5 @@ By hand, and the coordinating thread apart (session `total cost`, list-rate tele
 | Card (Sonnet) | 174,586 |
 | Final check (Opus) | 136,348 |
 | Card fix (Sonnet) | not reported |
-| Coordinating thread (Sonnet) | to be read from the session record at release |
+| Second session, coordinating thread (Sonnet) | $4.87 on its record at the manager's reading (cap $5); earlier session $11.92 |
+| Second session hands | three scan readers about 18,000 tokens each; third read 18,951; craft counts 90,110; blind comparison 24,940; fix-pass review 159,448; reviser 99,102; final check not reported; dollars not reported by the tool |
