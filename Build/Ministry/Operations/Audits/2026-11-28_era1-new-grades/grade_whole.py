@@ -65,7 +65,7 @@ THRESHOLDS = [
 ]
 # A large fault holds the dimension, and the overall, at D or below (the truth guard).
 LARGE_CAP = 'D'
-# Overall: the mean of rigor and craft (A=4 ... F=0); a half point goes to rigor's side.
+# Overall: the lower of rigor and craft (A=4 ... F=0), never their average.
 POINTS = {'A': 4, 'B': 3, 'C': 2, 'D': 1, 'F': 0}
 LETTER = {v: k for k, v in POINTS.items()}
 ACTION = {'F': 'must be redone', 'D': 'should be redone', 'C': 'would benefit',
@@ -207,11 +207,7 @@ def score(mod, here, set_path, trust_path):
         cl = any(f['size'] == 'large' for f in cf)
         rg, rload = letter(sum(f['weight'] for f in rf), e['words'], rl)
         cg, cload = letter(sum(f['weight'] for f in cf), e['words'], cl)
-        mean = (POINTS[rg] + POINTS[cg]) / 2
-        if mean == int(mean):
-            ov = LETTER[int(mean)]
-        else:
-            ov = LETTER[int(mean)] if POINTS[rg] < POINTS[cg] else LETTER[int(mean) + 1]
+        ov = LETTER[min(POINTS[rg], POINTS[cg])]
         if (rl or cl) and POINTS[ov] > POINTS[LARGE_CAP]:
             ov = LARGE_CAP
         rows.append({'id': e['id'], 'name': e['name'], 'kind': e['kind'], 'era': e['era'], 'batch': e['batch'],

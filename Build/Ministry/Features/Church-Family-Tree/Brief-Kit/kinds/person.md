@@ -10,7 +10,16 @@
 
 ## Length
 
-At least about two minutes, unless the record is too thin to carry it. Aim at about three minutes (about 450 words), up to about four and a half (675) where the sources and the content call for it.
+Mark sets the tier with the heart, beside the number of held sources; "at target", the tier the record's size gives, is always the recommended option.
+
+| Tier | Time | Beats |
+|---|---|---|
+| Thin record | about 2:00 to 2:30 (300 to 375 words) | 3 |
+| Ordinary | about 3:00 (450 words) | 4 |
+| Major figure | up to about 4:00 (600 words) | 5 to 6 |
+| Named exception | longer, with its reason; Mark's call | as each earns its place |
+
+Three beats are the base: each beat past three says what the listener would lose without it (Part 2, Length), and the outline check tests that line. No single story has a cap. The average length of a batch stays at or under about 3:15; after two batches over it, the next hearts page opens with that trend.
 
 ## Shapes
 
@@ -30,4 +39,4 @@ Each shape gives how that kind of life usually moves, where its impact sits, and
 
 ## References
 
-Basil of Caesarea (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/basil-of-caesarea/`), Epiphanius of Salamis (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/epiphanius-of-salamis/`) and John Chrysostom (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/john-chrysostom/`), read for voice, never for their order or moves.
+One sample per tier, each a brief with its outline: thin, Moses the Black (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/moses-the-black/`); ordinary, Ephrem the Syrian (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/ephrem-the-syrian/`); major, John Wesley (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/john-wesley/`). A named exception reads the longer references: Basil of Caesarea (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/basil-of-caesarea/`), Epiphanius of Salamis (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/epiphanius-of-salamis/`) and John Chrysostom (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/reference/john-chrysostom/`). Each is read for voice and length, never for its order or moves.
