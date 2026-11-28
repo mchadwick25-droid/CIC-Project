@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'path';
 import fs from 'fs';
-import { splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
+import os from 'os';
+import { pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
 import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory } from './generate_tree_narration.mjs';
 
 function movement(id, overrides = {}) {
@@ -15,7 +16,7 @@ function recorded(m) {
 }
 
 test('parseArgs: defaults with no flags', () => {
-  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false });
+  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null });
 });
 
 test('parseArgs: recognizes every flag', () => {
@@ -36,6 +37,7 @@ test('parseArgs: recognizes every flag', () => {
     openTag: null,
     closingTag: null,
     chunked: false,
+    retakeChunk: null,
   });
   const p = parseArgs(['--output-format', 'mp3_44100_128', '--open-tag', '[calmly]', '--closing-tag', '[warmly]']);
   assert.equal(p.outputFormat, 'mp3_44100_128');
@@ -626,7 +628,7 @@ test('recordChunked: each request body carries its continuity fields and every o
   const encoded = [];
   const execImpl = (cmd, args, o) => { encoded.push({ cmd, args, bytes: o.input.length }); return Buffer.alloc(0); };
   const settings = { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true, speed: 1.04 };
-  const out = await recordChunked({ id: 'x' }, { requests, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: settings, outFile: '/nowhere.mp3', fetchImpl, execImpl, log: () => {} });
+  const out = await recordChunked({ id: 'x' }, { requests, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: settings, outFile: '/nowhere.mp3', cacheRoot: tmpCache(), voiceReferences: {}, checkImpl: () => UNGATED, fetchImpl, execImpl, log: () => {} });
   assert.ok(urls.every((u) => u === 'https://api.elevenlabs.io/v1/text-to-speech/pv?output_format=pcm_44100'));
   assert.deepEqual(bodies[0], { text: 'one', model_id: 'eleven_multilingual_v2', voice_settings: settings, next_text: 'two' });
   assert.deepEqual(bodies[1], { text: 'two', model_id: 'eleven_multilingual_v2', voice_settings: settings, previous_text: 'one', next_text: 'three', previous_request_ids: ['req1'] });
@@ -700,4 +702,220 @@ test('describeChunks: one line per chunk with its paragraphs, words and estimate
   const lines = describeChunks([{ first: 0, last: 3, words: 296, seconds: 120, text: 'x'.repeat(10) }, { first: 4, last: 5, words: 148, seconds: 60, text: 'y' }]);
   assert.equal(lines[0], '    chunk 1/2: paragraphs 1-4, 296 words, ~2:00 (starts ~0:00), 10 chars sent');
   assert.equal(lines[1], '    chunk 2/2: paragraphs 5-6, 148 words, ~1:00 (starts ~2:00), 1 chars sent');
+});
+
+// ---- Chunk check, retakes, loudness match and segment cache (Mark, 2026-11-28) ----
+
+const UNGATED = { lufs: -30, true_peak_dbtp: -8, f0_median_hz: 120, gated: false, pass: null, score: null, reasons: [] };
+const report = (lufs, f0, { tp = -6, ref = { integrated_lufs: -25.2, median_f0_hz: 175.5 } } = {}) => {
+  const dl = lufs - ref.integrated_lufs;
+  const df = f0 - ref.median_f0_hz;
+  const reasons = [];
+  if (dl < -4) reasons.push('quiet');
+  if (df < -0.1 * ref.median_f0_hz) reasons.push('low');
+  return { lufs, true_peak_dbtp: tp, f0_median_hz: f0, gated: true, pass: reasons.length === 0, score: Math.abs(dl) / 4 + Math.abs(df) / (0.1 * ref.median_f0_hz), reasons };
+};
+const tmpCache = () => fs.mkdtempSync(path.join(os.tmpdir(), 'narration-cache-test-'));
+
+/** A fetch that returns a fresh fake PCM segment per call and records each body. */
+function fakeFetch() {
+  const calls = [];
+  const fetchImpl = async (url, init) => {
+    calls.push(JSON.parse(init.body));
+    const n = calls.length;
+    const pcm = floatToPcm16(fakeSegment(0.3, 1, 1.2, n));
+    return { ok: true, arrayBuffer: async () => pcm.buffer.slice(pcm.byteOffset, pcm.byteOffset + pcm.length), headers: { get: (h) => ({ 'character-cost': '10', 'request-id': `req${n}` })[h] } };
+  };
+  return { calls, fetchImpl };
+}
+const sequence = (...reports) => { let i = 0; return () => reports[i++]; };
+const noEncode = () => Buffer.alloc(0);
+const threeRequests = () => [
+  { text: 'one one', first: 0, last: 0, words: 2, seconds: 1, previous_text: null, next_text: 'two two' },
+  { text: 'two two', first: 1, last: 1, words: 2, seconds: 1, previous_text: 'one one', next_text: 'three' },
+  { text: 'three', first: 2, last: 2, words: 1, seconds: 1, previous_text: 'two two', next_text: null },
+];
+const CHUNK_SETTINGS = { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true, speed: 1.04 };
+const REFS = { pv: { integrated_lufs: -25.2, median_f0_hz: 175.5 } };
+const baseOpts = (over = {}) => ({ apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: CHUNK_SETTINGS, outFile: '/nowhere.mp3', voiceReferences: REFS, execImpl: noEncode, log: () => {}, ...over });
+
+test('the voice references: Sally Ford at -25.2 LUFS and 175.5 Hz, with their source named in the JSON', () => {
+  const refs = loadVoiceReferences();
+  assert.equal(refs.kBag1HOZlaVBH7ICPE8x.integrated_lufs, -25.2);
+  assert.equal(refs.kBag1HOZlaVBH7ICPE8x.median_f0_hz, 175.5);
+  assert.match(refs.kBag1HOZlaVBH7ICPE8x.measured_from, /tertullian-s-voice/);
+});
+
+test('recordChunk: a failing chunk is requested again with the same text, settings and continuity fields', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  const lines = [];
+  const continuity = { previous_text: 'one one', next_text: 'three', previous_request_ids: ['r0'] };
+  const got = await recordChunk(1, 3, threeRequests()[1], { ...baseOpts({ log: (l) => lines.push(l) }), continuity, fetchImpl, checkImpl: sequence(report(-36.7, 153), report(-25.0, 176)) });
+  assert.equal(calls.length, 2);
+  assert.deepEqual(calls[0], calls[1], 'the retake body is the same as the first');
+  assert.deepEqual(calls[1], { text: 'two two', model_id: 'eleven_multilingual_v2', voice_settings: CHUNK_SETTINGS, ...continuity });
+  assert.equal(got.kept.requestId, 'req2');
+  assert.equal(got.cost, 20);
+  assert.equal(lines.length, 2, 'one line per attempt');
+  assert.match(lines[0], /chunk 2\/3 attempt 1\/3: LUFS -36\.7 F0 153\.0 Hz FAIL .* credits=10/);
+  assert.match(lines[1], /chunk 2\/3 attempt 2\/3: LUFS -25\.0 F0 176\.0 Hz pass credits=10/);
+});
+
+test('recordChunk: a passing first attempt is not retaken; an ungated voice is accepted at once', async () => {
+  for (const check of [report(-25.5, 175), UNGATED]) {
+    const { calls, fetchImpl } = fakeFetch();
+    const got = await recordChunk(0, 1, threeRequests()[0], { ...baseOpts(), continuity: {}, fetchImpl, checkImpl: () => check });
+    assert.equal(calls.length, 1);
+    assert.equal(got.attempts, 1);
+  }
+});
+
+test('recordChunk: three failing attempts write nothing and report the closest, with the credits spent', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  await assert.rejects(
+    recordChunk(1, 3, threeRequests()[1], { ...baseOpts(), continuity: {}, fetchImpl, checkImpl: sequence(report(-36, 150), report(-31, 170), report(-35, 140)) }),
+    (err) => /failed the voice check on all 3 attempts \(closest: attempt 2, LUFS -31\.0/.test(err.message) && err.cost === 30,
+  );
+  assert.equal(calls.length, MAX_CHUNK_ATTEMPTS);
+});
+
+test('pickAttempt: of the passing attempts, the one closest to the reference; never a failing one', () => {
+  const a = (attempt, check) => ({ attempt, check });
+  const attempts = [a(1, report(-31, 175)), a(2, report(-24.9, 176)), a(3, report(-26.5, 170))];
+  assert.equal(pickAttempt(attempts).attempt, 2);
+  // A failing attempt with a lower score than the only pass is still not kept.
+  const louder = report(-19, 175.5); // passes, score 1.55
+  const lowPitch = report(-25.2, 157); // fails on pitch, score 1.05
+  assert.ok(lowPitch.score < louder.score && lowPitch.pass === false);
+  assert.equal(pickAttempt([a(1, lowPitch), a(2, louder)]).attempt, 2);
+  assert.equal(closestAttempt([a(1, lowPitch), a(2, louder)]).attempt, 1);
+  assert.equal(pickAttempt([a(1, report(-36, 150)), a(2, lowPitch)]), null);
+  assert.equal(pickAttempt([a(1, UNGATED)]).attempt, 1);
+});
+
+test('recordChunk: best of 3 keeps the passing attempt after two failures', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  const got = await recordChunk(0, 1, threeRequests()[0], { ...baseOpts(), continuity: {}, fetchImpl, checkImpl: sequence(report(-36, 150), report(-30, 140), report(-25.6, 174)) });
+  assert.equal(calls.length, 3);
+  assert.equal(got.kept.attempt, 3);
+  assert.equal(got.kept.requestId, 'req3');
+});
+
+test('reserveChars: every attempt counts against --char-cap before it is sent', async () => {
+  const budget = { cap: 20, used: 0 };
+  reserveChars(budget, 7, 'a');
+  reserveChars(budget, 7, 'b');
+  assert.throws(() => reserveChars(budget, 7, 'c'), CharCapReached);
+  assert.equal(budget.used, 14, 'a refused request is not counted');
+  assert.doesNotThrow(() => reserveChars(null, 1e9, 'no budget'));
+});
+
+test('recordChunked: retakes count against the cap and the run stops before the request that would pass it', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  // 7 + 7 = 14 for chunks 1 and 2, then chunk 2 retaken twice: 21 would pass a cap of 20.
+  const budget = { cap: 20, used: 0 };
+  await assert.rejects(
+    recordChunked({ id: 'capped' }, { ...baseOpts(), requests: threeRequests(), budget, cacheRoot: tmpCache(), fetchImpl, checkImpl: sequence(report(-25, 175), report(-36, 150), report(-36, 150)) }),
+    (err) => err instanceof CharCapReached && /chunk 2\/3 attempt 2\/3 would send 7 characters, taking the run to 21, over its --char-cap of 20/.test(err.message) && err.cost === 20,
+  );
+  assert.equal(calls.length, 2, 'the third request was never sent');
+  assert.equal(budget.used, 14);
+});
+
+test('loudnessGain: one gain to the reference, held so the true peak stays at or below -1 dBTP', () => {
+  assert.equal(TRUE_PEAK_CEILING_DBTP, -1);
+  const up = loudnessGain({ lufs: -27.2, truePeak: -8, targetLufs: -25.2 });
+  assert.ok(Math.abs(up.gainDb - 2) < 1e-12 && !up.clamped);
+  assert.ok(Math.abs(up.linear - 10 ** (2 / 20)) < 1e-12);
+  const down = loudnessGain({ lufs: -24.8, truePeak: -5.8, targetLufs: -25.2 });
+  assert.ok(Math.abs(down.gainDb + 0.4) < 1e-12);
+  const held = loudnessGain({ lufs: -36.7, truePeak: -4, targetLufs: -25.2 });
+  assert.ok(held.clamped);
+  assert.ok(Math.abs(held.gainDb - 3) < 1e-12, 'held at ceiling - peak = -1 - (-4) = 3 dB, not 11.5');
+  assert.ok(-4 + held.gainDb <= TRUE_PEAK_CEILING_DBTP + 1e-12);
+  assert.deepEqual(loudnessGain({ lufs: -30, truePeak: -8, targetLufs: null }), { gainDb: 0, linear: 1, clamped: false, matched: false });
+  const g = applyGain(Float32Array.from([0.5, -0.25]), 0.5);
+  assert.deepEqual(Array.from(g), [0.25, -0.125]);
+});
+
+test('assembleBrief: each chunk gets its own gain before the joins, and the brief is encoded once', () => {
+  const quiet = fakeSegment(0.3, 1, 1.2, 1).map((v) => v * 0.5);
+  const loud = fakeSegment(0.3, 1, 1.2, 2);
+  const encoded = [];
+  const execImpl = (cmd, args, o) => { encoded.push(pcm16ToFloat(o.input)); return Buffer.alloc(0); };
+  const out = assembleBrief([{ samples: quiet, check: { lufs: -31.2, true_peak_dbtp: -12 } }, { samples: loud, check: { lufs: -25.2, true_peak_dbtp: -6 } }], { targetLufs: -25.2, outputFormat: 'mp3_44100_64', outFile: '/nowhere.mp3', execImpl });
+  assert.equal(encoded.length, 1);
+  assert.ok(Math.abs(out.gains[0].gainDb - 6) < 1e-12 && out.gains[1].gainDb === 0);
+  const peak = (x, a, b) => Math.max(...Array.from(x.subarray(a, b), Math.abs));
+  const j = Math.round(out.joins[0].at * RATE);
+  const before = peak(encoded[0], 0, j);
+  const after = peak(encoded[0], j, encoded[0].length);
+  assert.ok(Math.abs(before / after - 10 ** (6 / 20) * 0.5) < 0.01, `the quiet chunk was lifted by 6 dB to match: ${before} vs ${after}`);
+});
+
+test('the join sidecar lives in the segment cache, not on the site', () => {
+  assert.equal(joinsPathFor('tertullian-s-voice'), path.join(cacheDirFor('tertullian-s-voice'), 'tertullian-s-voice.joins.json'));
+  assert.ok(!joinsPathFor('x').includes('cft-website'));
+  assert.match(cacheDirFor('x'), /Build\/tools\/\.narration-cache\/x$/);
+});
+
+test('recordChunked: each kept chunk is cached with its PCM, text hash, settings hash and request id', async () => {
+  const root = tmpCache();
+  const { fetchImpl } = fakeFetch();
+  const reqs = threeRequests();
+  await recordChunked({ id: 'b' }, { ...baseOpts(), requests: reqs, cacheRoot: root, fetchImpl, checkImpl: sequence(report(-25, 175), report(-36, 150), report(-25.3, 176), report(-25.1, 175)) });
+  const dir = cacheDirFor('b', root);
+  const settingsHash = chunkSettingsHash({ voiceId: 'pv', model: 'eleven_multilingual_v2', voiceSettings: CHUNK_SETTINGS, segmentFormat: 'pcm_44100' });
+  const meta = JSON.parse(fs.readFileSync(path.join(dir, 'chunk-2.json'), 'utf-8'));
+  assert.equal(meta.request_id, 'req3', 'the kept retake, not the failed attempt');
+  assert.equal(meta.text_sha256, chunkTextHash(reqs[1]));
+  assert.equal(meta.settings_sha256, settingsHash);
+  assert.equal(meta.lufs, -25.3);
+  const hit = readCachedChunk(dir, 2, { textHash: chunkTextHash(reqs[1]), settingsHash });
+  assert.ok(hit.hit);
+  assert.deepEqual(Array.from(hit.samples.subarray(0, 50)), Array.from(pcm16ToFloat(floatToPcm16(fakeSegment(0.3, 1, 1.2, 3))).subarray(0, 50)), 'the PCM as received, before any gain');
+});
+
+test('--retake-chunk: re-records only chunk n from a matching cache, and rebuilds the brief encoded once', async () => {
+  const root = tmpCache();
+  const reqs = threeRequests();
+  const first = fakeFetch();
+  await recordChunked({ id: 'b' }, { ...baseOpts(), requests: reqs, cacheRoot: root, fetchImpl: first.fetchImpl, checkImpl: () => report(-25, 175) });
+  const again = fakeFetch();
+  const encoded = [];
+  const out = await recordChunked({ id: 'b' }, { ...baseOpts({ execImpl: (c, a, o) => { encoded.push(o.input.length); return Buffer.alloc(0); } }), requests: reqs, retakeChunk: 2, cacheRoot: root, budget: { cap: 7, used: 0 }, fetchImpl: again.fetchImpl, checkImpl: () => report(-25.2, 175.5) });
+  assert.equal(again.calls.length, 1, 'only chunk 2 is requested');
+  assert.deepEqual(again.calls[0], { text: 'two two', model_id: 'eleven_multilingual_v2', voice_settings: CHUNK_SETTINGS, previous_text: 'one one', next_text: 'three', previous_request_ids: ['req1'] });
+  assert.deepEqual(out.requestIds, ['req1', 'req1', 'req3'], 'chunks 1 and 3 keep their cached ids; chunk 2 is the new request');
+  assert.equal(encoded.length, 1);
+  assert.equal(out.joins.length, 2);
+});
+
+test('--retake-chunk: a cache miss or a changed text or setting stops before any request', async () => {
+  const root = tmpCache();
+  const reqs = threeRequests();
+  const settingsHash = chunkSettingsHash({ voiceId: 'pv', model: 'eleven_multilingual_v2', voiceSettings: CHUNK_SETTINGS, segmentFormat: 'pcm_44100' });
+  const dir = cacheDirFor('b', root);
+  assert.match(retakeCacheStatus(reqs, 2, { dir, settingsHash }).problem, /chunk 1: not cached; chunk 3: not cached/);
+  const kept = { samples: fakeSegment(0.3, 1, 1.2, 1), check: report(-25, 175), requestId: 'old', attempt: 1, cost: 10 };
+  writeCachedChunk(dir, 1, kept, { textHash: chunkTextHash(reqs[0]), settingsHash });
+  writeCachedChunk(dir, 3, kept, { textHash: chunkTextHash({ ...reqs[2], text: 'changed' }), settingsHash });
+  const status = retakeCacheStatus(reqs, 2, { dir, settingsHash });
+  assert.equal(status.ok, false);
+  assert.deepEqual(status.rows.map((r) => r.hit ?? 'retake'), [true, 'retake', false]);
+  assert.match(status.problem, /chunk 3: cached from different text/);
+  assert.match(retakeCacheStatus(reqs, 2, { dir, settingsHash: 'other' }).problem, /chunk 1: cached with different settings/);
+  assert.match(retakeCacheStatus(reqs, 4, { dir, settingsHash }).problem, /this brief has 3 chunks/);
+  const { calls, fetchImpl } = fakeFetch();
+  await assert.rejects(recordChunked({ id: 'b' }, { ...baseOpts(), requests: reqs, retakeChunk: 2, cacheRoot: root, fetchImpl, checkImpl: () => report(-25, 175) }), /cannot rebuild b from the cache \(chunk 3: cached from different text\)/);
+  assert.equal(calls.length, 0);
+});
+
+test('parseArgs: --retake-chunk needs a chunked run naming one brief, and implies --force', () => {
+  const p = parseArgs(['--people', '--only', 'tertullian-s-voice', '--retake-chunk', '2']);
+  assert.equal(p.retakeChunk, 2);
+  assert.equal(p.force, true);
+  assert.throws(() => parseArgs(['--people', '--only', 'a,b', '--retake-chunk', '2']), /exactly one brief/);
+  assert.throws(() => parseArgs(['--only', 'a', '--retake-chunk', '2']), /needs a chunked run/);
+  assert.throws(() => parseArgs(['--people', '--only', 'a', '--retake-chunk', '0']), /chunk number from 1/);
 });

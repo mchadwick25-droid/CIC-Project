@@ -62,3 +62,6 @@ Sandbox/answering-library/out/
 
 # Church Family Tree site, assembled by tools/build_tree_site.mjs
 /.build/
+
+# Church Family Tree narration segment cache: kept chunk PCM and join sidecars (generate_tree_narration.mjs)
+Build/tools/.narration-cache/

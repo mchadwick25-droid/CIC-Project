@@ -47,7 +47,7 @@ class Joins(unittest.TestCase):
         subprocess.run(["node", str(script), str(cls.dir)], check=True)
 
     def test_segments_joined_by_the_generator_pass(self):
-        self.assertEqual(c.main([str(self.dir / "joined.mp3")]), 0)
+        self.assertEqual(c.main([str(self.dir / "joined.mp3"), "--joins", str(self.dir / "joined.joins.json")]), 0)
         rows, limit, _ = c.check(self.dir / "joined.mp3", json.loads((self.dir / "joined.joins.json").read_text()))
         self.assertEqual(len(rows), 2)
         for r in rows:
@@ -55,10 +55,17 @@ class Joins(unittest.TestCase):
             self.assertAlmostEqual(r["pause"], 1.04, delta=0.26)
 
     def test_a_hard_cut_with_a_step_fails(self):
-        self.assertEqual(c.main([str(self.dir / "hardcut.mp3")]), 1)
+        self.assertEqual(c.main([str(self.dir / "hardcut.mp3"), "--joins", str(self.dir / "hardcut.joins.json")]), 1)
         rows, _, _ = c.check(self.dir / "hardcut.mp3", json.loads((self.dir / "hardcut.joins.json").read_text()))
         self.assertTrue(rows[0]["click"])
         self.assertTrue(rows[0]["pause_off"])
+
+
+class SidecarPlace(unittest.TestCase):
+    def test_the_default_sidecar_is_in_the_segment_cache_not_beside_the_mp3(self):
+        mp3 = Path("cft-website/audio/tree/tertullian-s-voice.mp3")
+        self.assertEqual(c.default_sidecar(mp3), TOOLS / ".narration-cache" / "tertullian-s-voice" / "tertullian-s-voice.joins.json")
+        self.assertNotEqual(c.default_sidecar(mp3).parent, mp3.parent)
 
 
 if __name__ == "__main__":

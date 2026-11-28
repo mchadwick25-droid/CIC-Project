@@ -1,7 +1,7 @@
 """Check the joins in a brief recorded in chunks by generate_tree_narration.mjs.
 
 A chunked brief is several ElevenLabs segments joined into one MP3. Its sidecar JSON
-(<id>.joins.json, written beside the MP3) gives the time of each join, the pause target and the
+(<id>.joins.json, written to the generator's segment cache, Build/tools/.narration-cache/<id>/) gives the time of each join, the pause target and the
 pause threshold the generator used. For each join this reports:
 
 - the largest sample-to-sample jump within 10 ms of the join, against the same measure over the
@@ -30,6 +30,12 @@ FRAME = 0.010
 MIN_SOUND_FRAMES = 3
 PAUSE_TOLERANCE = 0.25
 JUMP_PERCENTILE = 99.9
+CACHE = Path(__file__).resolve().parent / ".narration-cache"
+
+
+def default_sidecar(mp3: Path, cache: Path = CACHE) -> Path:
+    """Where the generator writes a brief's sidecar: <cache>/<id>/<id>.joins.json."""
+    return cache / mp3.stem / f"{mp3.stem}.joins.json"
 
 
 def decode(mp3: Path, rate: int) -> np.ndarray:
@@ -87,9 +93,9 @@ def check(mp3: Path, sidecar: dict) -> tuple[list[dict], float, float]:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("mp3", type=Path)
-    ap.add_argument("--joins", type=Path, help="sidecar JSON (default: <mp3 stem>.joins.json beside it)")
+    ap.add_argument("--joins", type=Path, help="sidecar JSON (default: Build/tools/.narration-cache/<id>/<id>.joins.json)")
     args = ap.parse_args(argv)
-    side_path = args.joins or args.mp3.with_suffix(".joins.json")
+    side_path = args.joins or default_sidecar(args.mp3)
     sidecar = json.loads(side_path.read_text(encoding="utf-8"))
     rows, limit, file_max = check(args.mp3, sidecar)
     target = float(sidecar["pause_target"])

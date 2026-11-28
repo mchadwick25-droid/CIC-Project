@@ -847,9 +847,16 @@ export function encodeOnce(samples, outputFormat, outFile, execImpl = execFileSy
   execImpl('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', String(SEGMENT_SAMPLE_RATE), '-ac', '1', '-i', 'pipe:0', '-ar', rate, '-ac', '1', '-codec:a', 'libmp3lame', '-b:a', `${kbps}k`, outFile], { input: floatToPcm16(samples), maxBuffer: 1 << 30 });
 }
 
-/** The join sidecar beside a brief's MP3, read by check_narration_joins.py. */
-export function joinsPathFor(movementId) {
-  return path.join(audioDir, `${movementId}.joins.json`);
+export const narrationCacheDir = path.join(__dirname, '.narration-cache');
+
+/** A brief's folder in the segment cache (gitignored): its kept chunks and its join sidecar. */
+export function cacheDirFor(movementId, root = narrationCacheDir) {
+  return path.join(root, movementId);
+}
+
+/** The join sidecar, read by check_narration_joins.py. It lives in the cache, never on the site. */
+export function joinsPathFor(movementId, root = narrationCacheDir) {
+  return path.join(cacheDirFor(movementId, root), `${movementId}.joins.json`);
 }
 
 const fmtTime = (secs) => `${Math.floor(secs / 60)}:${String(Math.round(secs % 60)).padStart(2, '0')}`;
@@ -864,27 +871,218 @@ export function describeChunks(requests) {
   });
 }
 
+export const voiceReferencesPath = path.join(__dirname, 'tree-narration-voice-references.json');
+export const chunkCheckScript = path.join(__dirname, 'check_narration_chunk.py');
+/** A failing chunk is requested again up to this many attempts in all. */
+export const MAX_CHUNK_ATTEMPTS = 3;
+/** The gain that matches a chunk's loudness never lifts its true peak above this. */
+export const TRUE_PEAK_CEILING_DBTP = -1;
+
+/** Voice id -> { integrated_lufs, median_f0_hz, measured_from }, as check_narration_chunk.py reads them. */
+export function loadVoiceReferences(file = voiceReferencesPath) {
+  return JSON.parse(fs.readFileSync(file, 'utf-8')).voices;
+}
+
+/** python3 with numpy and parselmouth; checked before any paid request, since every chunk is measured. */
+export function requireChunkCheck(spawnImpl = spawnSync) {
+  const r = spawnImpl('python3', ['-c', 'import numpy, parselmouth'], { encoding: 'utf-8' });
+  if (r.error || r.status !== 0) throw new Error('the chunk check needs python3 with numpy and praat-parselmouth (pip install praat-parselmouth), so the run stops here.');
+}
+
 /**
- * Record one brief in chunks: one request per chunk with its continuity
- * fields, each segment's credits printed as it lands, then the segments
- * joined and encoded once. Returns what the manifest and sidecar record.
+ * One chunk measured by check_narration_chunk.py: its samples written as 16-bit
+ * PCM to a temporary file, the script's JSON report returned. Exit 0 is a pass
+ * or an ungated voice, 1 a fail; anything else stops the run.
  */
-export async function recordChunked(movement, { requests, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, fetchImpl = fetch, execImpl = execFileSync, log = console.log }) {
+export function checkChunkWithScript(samples, voiceId, { spawnImpl = spawnSync } = {}) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'narration-chunk-'));
+  const file = path.join(dir, 'chunk.pcm');
+  try {
+    fs.writeFileSync(file, floatToPcm16(samples));
+    const r = spawnImpl('python3', [chunkCheckScript, file, '--voice-id', voiceId, '--rate', String(SEGMENT_SAMPLE_RATE)], { encoding: 'utf-8' });
+    if (r.error || (r.status !== 0 && r.status !== 1)) throw new Error(`check_narration_chunk.py failed (${r.status}): ${(r.stdout || '').trim()} ${(r.stderr || '').trim().slice(-300)}`);
+    return JSON.parse(r.stdout);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+/**
+ * The attempt to keep: of those that pass (or are not gated), the one with the
+ * lowest score, the sum of its loudness and F0 deviations each divided by its
+ * threshold. Null when none passes.
+ */
+export function pickAttempt(attempts) {
+  const ok = attempts.filter((a) => a.check.pass !== false);
+  if (ok.length === 0) return null;
+  return ok.reduce((best, a) => ((a.check.score ?? Infinity) < (best.check.score ?? Infinity) ? a : best));
+}
+
+/** The attempt closest to the reference, passing or not: what a failed chunk reports. */
+export function closestAttempt(attempts) {
+  return attempts.reduce((best, a) => ((a.check.score ?? Infinity) < (best.check.score ?? Infinity) ? a : best));
+}
+
+/** Raised when the next request would take the run past --char-cap; the run stops. */
+export class CharCapReached extends Error {}
+
+/** Counts a request's characters against the cap before it is sent. A null budget counts nothing. */
+export function reserveChars(budget, chars, what) {
+  if (!budget) return;
+  if (budget.used + chars > budget.cap) {
+    throw new CharCapReached(`${what} would send ${chars} characters, taking the run to ${budget.used + chars}, over its --char-cap of ${budget.cap}; stopped before the request.`);
+  }
+  budget.used += chars;
+}
+
+/**
+ * The one linear gain that brings a chunk's integrated loudness to the
+ * reference, lowered when needed so that its true peak (which scales with the
+ * same gain) stays at or below the ceiling. No reference: no gain.
+ */
+export function loudnessGain({ lufs, truePeak, targetLufs, ceiling = TRUE_PEAK_CEILING_DBTP }) {
+  if (targetLufs === null || targetLufs === undefined) return { gainDb: 0, linear: 1, clamped: false, matched: false };
+  const want = targetLufs - lufs;
+  const room = ceiling - truePeak;
+  const gainDb = Math.min(want, room);
+  return { gainDb, linear: 10 ** (gainDb / 20), clamped: room < want, matched: true };
+}
+
+export function applyGain(samples, linear) {
+  return linear === 1 ? samples : Float32Array.from(samples, (v) => v * linear);
+}
+
+const sha256 = (s) => crypto.createHash('sha256').update(s, 'utf8').digest('hex');
+/** A chunk's text hash: its request text and the context it was read in. */
+export const chunkTextHash = (r) => sha256(JSON.stringify({ text: r.text, previous_text: r.previous_text || null, next_text: r.next_text || null }));
+/** A brief's settings hash: everything else that shapes a chunk's audio. */
+export const chunkSettingsHash = ({ voiceId, model, voiceSettings, segmentFormat }) => sha256(JSON.stringify({ voiceId, model, voiceSettings, segmentFormat }));
+
+const cachedChunkPaths = (dir, n) => ({ pcm: path.join(dir, `chunk-${n}.pcm`), meta: path.join(dir, `chunk-${n}.json`) });
+
+/** Saves a kept chunk: its PCM before any gain, and its hashes, request id and measures. */
+export function writeCachedChunk(dir, n, { samples, check, requestId, attempt, cost }, { textHash, settingsHash }) {
+  fs.mkdirSync(dir, { recursive: true });
+  const p = cachedChunkPaths(dir, n);
+  fs.writeFileSync(p.pcm, floatToPcm16(samples));
+  fs.writeFileSync(p.meta, JSON.stringify({ chunk: n, text_sha256: textHash, settings_sha256: settingsHash, request_id: requestId, attempt, credits: cost, sample_rate: SEGMENT_SAMPLE_RATE, lufs: check.lufs, true_peak_dbtp: check.true_peak_dbtp, f0_median_hz: check.f0_median_hz, pass: check.pass, score: check.score }, null, 1) + '\n');
+}
+
+/** A cached chunk whose hashes match, as { hit: true, samples, check, requestId }, else { hit: false, reason }. */
+export function readCachedChunk(dir, n, { textHash, settingsHash }) {
+  const p = cachedChunkPaths(dir, n);
+  if (!fs.existsSync(p.meta) || !fs.existsSync(p.pcm)) return { hit: false, reason: 'not cached' };
+  const meta = JSON.parse(fs.readFileSync(p.meta, 'utf-8'));
+  if (meta.text_sha256 !== textHash) return { hit: false, reason: 'cached from different text' };
+  if (meta.settings_sha256 !== settingsHash) return { hit: false, reason: 'cached with different settings' };
+  return { hit: true, samples: pcm16ToFloat(fs.readFileSync(p.pcm)), requestId: meta.request_id, check: { lufs: meta.lufs, true_peak_dbtp: meta.true_peak_dbtp, f0_median_hz: meta.f0_median_hz, pass: meta.pass, score: meta.score } };
+}
+
+/** For a --retake-chunk run: whether every other chunk is cached with matching hashes. */
+export function retakeCacheStatus(requests, retakeChunk, { dir, settingsHash }) {
+  if (retakeChunk > requests.length) return { ok: false, rows: [], problem: `--retake-chunk ${retakeChunk}, but this brief has ${requests.length} chunk${requests.length === 1 ? '' : 's'}` };
+  const rows = requests.map((r, i) => (i + 1 === retakeChunk ? { chunk: i + 1, retake: true } : { chunk: i + 1, ...readCachedChunk(dir, i + 1, { textHash: chunkTextHash(r), settingsHash }) }));
+  const misses = rows.filter((row) => !row.retake && !row.hit);
+  return { ok: misses.length === 0, rows, problem: misses.length ? misses.map((m) => `chunk ${m.chunk}: ${m.reason}`).join('; ') : null };
+}
+
+const fmtNum = (v, digits = 1) => (v === null || v === undefined ? 'n/a' : Number(v).toFixed(digits));
+const verdictOf = (check) => (check.pass === null ? 'not gated (no reference)' : check.pass ? 'pass' : `FAIL (${check.reasons.join('; ')})`);
+
+/**
+ * One chunk, requested until it passes the check or MAX_CHUNK_ATTEMPTS have
+ * been made, each with the same text, settings and continuity fields, each
+ * counted against the cap before it is sent. Returns the kept attempt and the
+ * credits spent; throws (with .cost) when no attempt passes.
+ */
+export async function recordChunk(index, total, r, { continuity, apiKey, voiceId, model, segmentFormat, voiceSettings, budget = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkChunkWithScript, log = console.log }) {
+  const attempts = [];
+  let cost = 0;
+  for (let a = 1; a <= MAX_CHUNK_ATTEMPTS; a++) {
+    try {
+      reserveChars(budget, r.text.length, `chunk ${index + 1}/${total} attempt ${a}/${MAX_CHUNK_ATTEMPTS}`);
+    } catch (err) {
+      err.cost = cost;
+      throw err;
+    }
+    const got = await synthesizeWithCost(r.text, { apiKey, voiceId, modelId: model, outputFormat: segmentFormat, voiceSettings, continuity, fetchImpl });
+    cost += got.cost;
+    const samples = segmentSamples(got.audio, segmentFormat, execImpl);
+    const check = checkImpl(samples, voiceId);
+    attempts.push({ attempt: a, samples, check, requestId: got.requestId, cost: got.cost });
+    log(`    chunk ${index + 1}/${total} attempt ${a}/${MAX_CHUNK_ATTEMPTS}: LUFS ${fmtNum(check.lufs)} F0 ${fmtNum(check.f0_median_hz)} Hz ${verdictOf(check)} credits=${got.cost} chars=${r.text.length} continuity=${Object.keys(continuity).join(',') || '(none)'} request-id=${got.requestId}`);
+    if (check.pass !== false) break;
+  }
+  const kept = pickAttempt(attempts);
+  if (!kept) {
+    const near = closestAttempt(attempts);
+    const err = new Error(`chunk ${index + 1}/${total} failed the voice check on all ${attempts.length} attempts (closest: attempt ${near.attempt}, LUFS ${fmtNum(near.check.lufs)}, F0 ${fmtNum(near.check.f0_median_hz)} Hz); no file written.`);
+    err.cost = cost;
+    throw err;
+  }
+  return { kept, cost, attempts: attempts.length };
+}
+
+/**
+ * Kept chunks joined into one brief: each gets its loudness-matching gain
+ * first, then they are trimmed, crossfaded and encoded once.
+ */
+export function assembleBrief(chunks, { targetLufs, outputFormat, outFile, execImpl = execFileSync }) {
+  const gains = chunks.map((c) => loudnessGain({ lufs: c.check.lufs, truePeak: c.check.true_peak_dbtp, targetLufs }));
+  const { samples, joins } = joinSegments(chunks.map((c, i) => applyGain(c.samples, gains[i].linear)));
+  encodeOnce(samples, outputFormat, outFile, execImpl);
+  return { joins, gains, seconds: samples.length / SEGMENT_SAMPLE_RATE };
+}
+
+/**
+ * Record one brief in chunks: each chunk requested with its continuity fields
+ * and checked (recordChunk), kept chunks saved to the cache, then gain-matched,
+ * joined and encoded once. With retakeChunk, only that chunk is requested and
+ * the others come from the cache, which must match; a miss stops before any
+ * request. Returns what the manifest and sidecar record.
+ */
+export async function recordChunked(movement, { requests, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, retakeChunk = null, budget = null, cacheRoot = narrationCacheDir, voiceReferences = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkChunkWithScript, log = console.log }) {
+  const dir = cacheDirFor(movement.id, cacheRoot);
+  const settingsHash = chunkSettingsHash({ voiceId, model, voiceSettings, segmentFormat });
+  const refs = voiceReferences || loadVoiceReferences();
+  const targetLufs = refs[voiceId]?.integrated_lufs ?? null;
+  let cached = null;
+  if (retakeChunk !== null) {
+    const status = retakeCacheStatus(requests, retakeChunk, { dir, settingsHash });
+    if (!status.ok) throw new Error(`--retake-chunk ${retakeChunk} cannot rebuild ${movement.id} from the cache (${status.problem}); record the whole brief instead.`);
+    cached = status.rows;
+  }
   const requestIds = [];
-  const segments = [];
+  const kept = [];
+  const attemptsPerChunk = [];
   let cost = 0;
   for (let i = 0; i < requests.length; i++) {
     const r = requests[i];
+    if (cached && i + 1 !== retakeChunk) {
+      kept.push(cached[i]);
+      requestIds.push(cached[i].requestId);
+      attemptsPerChunk.push(0);
+      log(`    chunk ${i + 1}/${requests.length}: from the cache, LUFS ${fmtNum(cached[i].check.lufs)} F0 ${fmtNum(cached[i].check.f0_median_hz)} Hz request-id=${cached[i].requestId}`);
+      continue;
+    }
     const continuity = continuityFields(r, requestIds, model);
-    const got = await synthesizeWithCost(r.text, { apiKey, voiceId, modelId: model, outputFormat: segmentFormat, voiceSettings, continuity, fetchImpl });
-    requestIds.push(got.requestId);
+    let got;
+    try {
+      got = await recordChunk(i, requests.length, r, { continuity, apiKey, voiceId, model, segmentFormat, voiceSettings, budget, fetchImpl, execImpl, checkImpl, log });
+    } catch (err) {
+      err.cost = cost + (err.cost || 0);
+      throw err;
+    }
     cost += got.cost;
-    log(`    chunk ${i + 1}/${requests.length}: ${movement.id} chars=${r.text.length} format=${segmentFormat} continuity=${Object.keys(continuity).join(',') || '(none)'} cost=${got.cost} request-id=${got.requestId}`);
-    segments.push(segmentSamples(got.audio, segmentFormat, execImpl));
+    kept.push(got.kept);
+    requestIds.push(got.kept.requestId);
+    attemptsPerChunk.push(got.attempts);
+    writeCachedChunk(dir, i + 1, got.kept, { textHash: chunkTextHash(r), settingsHash });
   }
-  const { samples, joins } = joinSegments(segments);
-  encodeOnce(samples, outputFormat, outFile, execImpl);
-  return { requestIds, cost, joins, seconds: samples.length / SEGMENT_SAMPLE_RATE };
+  const { joins, gains, seconds } = assembleBrief(kept, { targetLufs, outputFormat, outFile, execImpl });
+  gains.forEach((g, i) => log(`    chunk ${i + 1}/${requests.length}: gain ${g.matched ? `${g.gainDb >= 0 ? '+' : ''}${g.gainDb.toFixed(2)} dB to ${targetLufs} LUFS${g.clamped ? ` (held to keep the true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP)` : ''}` : 'none (no reference for this voice)'}`));
+  const chunks = kept.map((k, i) => ({ chunk: i + 1, request_id: k.requestId, attempts: attemptsPerChunk[i], lufs: k.check.lufs, true_peak_dbtp: k.check.true_peak_dbtp, f0_median_hz: k.check.f0_median_hz, gain_db: Number(gains[i].gainDb.toFixed(3)) }));
+  return { requestIds, cost, joins, seconds, chunks, targetLufs };
 }
 
 async function run() {
@@ -923,11 +1121,24 @@ async function run() {
     const text = narrationTextFor(m);
     return [m.id, opts.chunked ? chunkRequestsFor(text, tags) : [{ text: requestTextFor(text, tags) }]];
   }));
-  const allRequests = [...requestsFor.values()].flat();
+  // A retake sends chunk n alone; the others come from the cache.
+  const sentRequestsFor = (id) => (opts.retakeChunk !== null ? requestsFor.get(id).slice(opts.retakeChunk - 1, opts.retakeChunk) : requestsFor.get(id));
+  const allRequests = toGenerate.flatMap((m) => sentRequestsFor(m.id));
   const requestChars = allRequests.reduce((sum, r) => sum + r.text.length, 0);
   const contextChars = allRequests.reduce((sum, r) => sum + (r.previous_text || '').length + (r.next_text || '').length, 0);
   const settingsSent = opts.voiceSettings || defaultVoiceSettings;
   const voiceFor = (id) => (opts.people ? opts.personVoiceId : resolveVoiceId(id, { defaultVoiceId }));
+  if (opts.retakeChunk !== null && opts.retakeChunk > requestsFor.get(toGenerate[0].id).length) {
+    throw new Error(`--retake-chunk ${opts.retakeChunk}, but ${toGenerate[0].id} has ${requestsFor.get(toGenerate[0].id).length} chunks.`);
+  }
+  const voiceReferences = opts.chunked ? loadVoiceReferences() : {};
+  const checkLine = (voiceId) => {
+    if (!voiceId) return `voice not named on this command; the paid run checks each chunk against its voice's reference (on file: ${Object.entries(voiceReferences).map(([id, r]) => `${id} ${r.name}, ${r.integrated_lufs} LUFS, ${r.median_f0_hz} Hz`).join('; ') || 'none'}), up to ${MAX_CHUNK_ATTEMPTS} attempts a chunk, every attempt counted against --char-cap`;
+    const ref = voiceReferences[voiceId];
+    return ref
+      ? `each chunk checked against ${voiceId} (${ref.integrated_lufs} LUFS, median F0 ${ref.median_f0_hz} Hz): fails more than 4 dB quieter or 10% lower; up to ${MAX_CHUNK_ATTEMPTS} attempts a chunk, every attempt counted against --char-cap; kept chunks gain-matched to ${ref.integrated_lufs} LUFS, true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP`
+      : `no voice reference for ${voiceId}: each chunk measured and reported, not gated and not gain-matched`;
+  };
   if (!opts.dryRun) {
     requirePaidSettings(opts);
     requireApprovedRun(opts, requestChars);
@@ -943,17 +1154,23 @@ async function run() {
       const reqs = requestsFor.get(m.id);
       const sent = reqs.reduce((sum, r) => sum + r.text.length, 0);
       console.log(`  would generate: ${m.id} (${text.length} chars${sent !== text.length ? `, ${sent} sent` : ''}, ${reqs.length} request${reqs.length === 1 ? '' : 's'})${why}${distinct}${source}`);
+      if (opts.retakeChunk !== null) {
+        const status = retakeCacheStatus(reqs, opts.retakeChunk, { dir: cacheDirFor(m.id), settingsHash: chunkSettingsHash({ voiceId, model: opts.model, voiceSettings: settingsSent, segmentFormat: 'pcm_44100' }) });
+        console.log(`    retake chunk ${opts.retakeChunk} only; cache (as for pcm_44100 segments): ${status.rows.map((row) => `chunk ${row.chunk} ${row.retake ? 'retake' : row.hit ? 'hit' : `miss (${row.reason})`}`).join(', ')}`);
+      }
       if (opts.chunked) {
         console.log(`    ${wordCount(text)} words, ~${fmtTime(speechSeconds(wordCount(text)))} at ${WORDS_PER_MINUTE} words a minute, ${splitParagraphs(text).length} paragraphs, ${reqs.length - 1} join${reqs.length === 2 ? '' : 's'}`);
         describeChunks(reqs).forEach((line) => console.log(line));
       }
     });
     console.log(`${allRequests.length} requests, ${requestChars} characters sent as text${opts.chunked ? ` (plus ${contextChars} characters of previous_text/next_text context)` : ''}`);
+    if (opts.chunked) [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`chunk check: ${checkLine(v)}`));
     if (opts.chunked) console.log(`chunk segments: pcm_44100 if the account tier allows it, chosen at run time; joined with a ${JOIN_PAUSE_SECONDS} s pause and a ${JOIN_CROSSFADE_SECONDS * 1000} ms crossfade, encoded once as ${formatSent}`);
     return;
   }
 
   const ffmpegVersion = opts.chunked ? requireFfmpeg() : null;
+  if (opts.chunked) requireChunkCheck();
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) throw new Error('ELEVENLABS_API_KEY is not set - see tools/generate_tree_narration.mjs\'s own usage note.');
   const segment = opts.chunked ? segmentFormatForTier(await fetchSubscriptionTier({ apiKey })) : null;
@@ -961,7 +1178,7 @@ async function run() {
   fs.mkdirSync(audioDir, { recursive: true });
 
   console.log('=== PAID RUN, settings as actually used ===');
-  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap} (checked against the ${requestChars} characters sent as text)`);
+  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap} (checked against the ${requestChars} characters planned as text, one attempt a chunk; each retake is counted before it is sent)`);
   if (opts.people) {
     console.log(`person voice id  : ${opts.personVoiceId}   (kind "person", every item)`);
   } else {
@@ -973,30 +1190,33 @@ async function run() {
   console.log(`settings         : ${JSON.stringify(settingsSent)}`);
   if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && tags.pronunciations.paragraphPause) || '(none)'}, ${tags.pronunciations.entries.length} respellings`);
   if (segment) console.log(`joins            : ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade`);
+  if (segment) [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`chunk check      : ${checkLine(v)}`));
+  if (opts.retakeChunk !== null) console.log(`retake           : chunk ${opts.retakeChunk} only, the others from ${path.relative(rootDir, cacheDirFor(toGenerate[0].id))}`);
   console.log(`items            : ${toGenerate.length}   requests: ${allRequests.length}   characters: ${totalChars} text, ${requestChars} sent${segment ? `, ${contextChars} context` : ''}`);
   toGenerate.forEach((m) => {
-    if (segment) describeChunks(requestsFor.get(m.id)).forEach((line) => console.log(`  ${m.id}${line}`));
+    if (segment) describeChunks(sentRequestsFor(m.id)).forEach((line) => console.log(`  ${m.id}${line}`));
   });
   console.log('===========================================');
 
   let succeeded = 0;
   let credits = 0;
   const failed = [];
+  const budget = { cap: opts.charCap, used: 0 };
   for (const movement of toGenerate) {
     try {
       const voiceId = voiceFor(movement.id);
       const text = narrationTextFor(movement);
       const reqs = requestsFor.get(movement.id);
-      const sentChars = reqs.reduce((sum, r) => sum + r.text.length, 0);
+      const sentChars = sentRequestsFor(movement.id).reduce((sum, r) => sum + r.text.length, 0);
       const outFile = audioPathFor(movement.id);
       let entry;
       let cost;
       let requestNote;
       if (segment) {
-        const done = await recordChunked(movement, { requests: reqs, apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile });
+        const done = await recordChunked(movement, { requests: reqs, apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile, retakeChunk: opts.retakeChunk, budget, voiceReferences });
         cost = done.cost;
         entry = { file: `${movement.id}.mp3`, bytes: fs.statSync(outFile).size, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent, segmentFormat: segment.format, chunks: reqs.length, requestIds: done.requestIds };
-        fs.writeFileSync(joinsPathFor(movement.id), JSON.stringify({ file: `${movement.id}.mp3`, text_sha256: entry.text_sha256, sample_rate: SEGMENT_SAMPLE_RATE, pause_target: JOIN_PAUSE_SECONDS, crossfade: JOIN_CROSSFADE_SECONDS, seconds: done.seconds, joins: done.joins }, null, 1) + '\n');
+        fs.writeFileSync(joinsPathFor(movement.id), JSON.stringify({ file: `${movement.id}.mp3`, text_sha256: entry.text_sha256, sample_rate: SEGMENT_SAMPLE_RATE, pause_target: JOIN_PAUSE_SECONDS, crossfade: JOIN_CROSSFADE_SECONDS, seconds: done.seconds, target_lufs: done.targetLufs, chunks: done.chunks, joins: done.joins }, null, 1) + '\n');
         requestNote = `requests=${reqs.length} request-ids=${done.requestIds.join(',')}`;
       } else {
         const got = await synthesizeWithCost(reqs[0].text, { apiKey, voiceId, modelId: opts.model, outputFormat: formatSent, voiceSettings: settingsSent });
@@ -1014,7 +1234,12 @@ async function run() {
       console.log(`  ok: ${movement.id} voice=${voiceId} model=${opts.model} format=${formatSent} settings=${JSON.stringify(settingsSent)} chars=${text.length} sent=${sentChars} cost=${cost} ${requestNote}`);
     } catch (err) {
       failed.push({ id: movement.id, error: err.message });
-      console.log(`  FAILED: ${movement.id} - ${err.message}`);
+      credits += err.cost || 0;
+      console.log(`  FAILED: ${movement.id} - ${err.message}${err.cost ? ` (credits spent on it: ${err.cost})` : ''}`);
+      if (err instanceof CharCapReached) {
+        console.log('  run stopped: the next request would pass --char-cap.');
+        break;
+      }
       if (opts.people) {
         console.log('  person run stopped at its first failure: check GET /v1/history before any retry.');
         break;
