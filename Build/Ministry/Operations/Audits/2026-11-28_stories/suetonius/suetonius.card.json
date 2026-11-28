@@ -51,6 +51,11 @@
       "title": "Annals 15.44",
       "author": "Tacitus",
       "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt"
+    },
+    {
+      "title": "Acta martyrum, preface, 1859 reprint",
+      "author": "Thierry Ruinart",
+      "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
     }
   ],
   "timeline": [
@@ -211,6 +216,34 @@
           "reference": "Bede, Greater Chronicle 287, cic/texts/bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt lines 23216-23217"
         }
       ]
+    },
+    {
+      "when": "Between 1684 and 1709",
+      "headline": "A monk reads both lines against a scholar",
+      "witness": "Thierry Ruinart, a monk of Saint-Germain-des-Prés",
+      "lines": [
+        {
+          "when": "After 1684",
+          "text": "Ruinart answers Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684.",
+          "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 2295-2300"
+        },
+        {
+          "when": "After 1684",
+          "text": "Ruinart reads the Jewish people whom Claudius drove out as including Christians.",
+          "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 3126-3129"
+        },
+        {
+          "when": "After 1684",
+          "text": "Because Suetonius lists the punishment among Nero's measures, Ruinart judges that Nero must have issued a written order against the Christians.",
+          "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 3153-3158",
+          "note": "Suetonius names no such order."
+        },
+        {
+          "when": "27 September 1709",
+          "text": "Ruinart dies of a fever.",
+          "reference": "Ruinart, Acta martyrum, his epitaph, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 789-792"
+        }
+      ]
     }
   ],
   "keyWorks": [
@@ -231,7 +264,8 @@
     ],
     "remembered": [
       "About 200, Tertullian of Carthage names Suetonius twice. He sends his readers to him on which games were founded for which gods, and cites him for the report that Nero never dreamed, except with difficulty at the very end of his life. He never cites the line on the Christians.",
-      "Tertullian complained that pagans called Christians Chrestians, and Lactantius, later, that the ignorant called Christ Chrestus. Neither names Suetonius."
+      "Tertullian complained that pagans called Christians Chrestians, and Lactantius, later, that the ignorant called Christ Chrestus. Neither names Suetonius.",
+      "Thierry Ruinart, a monk of Saint-Germain-des-Prés who died in 1709, used both lines against Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684. Ruinart read the Jewish people whom Claudius drove out as including Christians. Because Suetonius lists the punishment among Nero's measures, Ruinart judged that Nero must have issued a written order against the Christians. Suetonius names no such order."
     ]
   },
   "uncertain": [
@@ -358,6 +392,13 @@
         "date": null,
         "language": "English translation",
         "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt"
+      },
+      {
+        "title": "Acta martyrum, preface, 1859 reprint",
+        "author": "Thierry Ruinart",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
       }
     ]
   },
@@ -370,7 +411,8 @@
     "Tertullian, To the Nations 1.3, Latin ed. Reifferscheid and Wissowa, with the Ante-Nicene English: the name Christian from anointing; Chrestians, said wrong; sweetness or goodness. Apology 3, Ante-Nicene English: the name they hate, which they do not even know accurately.",
     "Jerome, Lives of Illustrious Men, preface, Nicene and Post-Nicene English: Dexter asks him to follow Tranquillus and do for the church's writers what Tranquillus did for the pagan men of letters, up to the fourteenth year of the emperor Theodosius.",
     "Bede, Greater Chronicle 287, ed. Theodor Mommsen: the Claudius line in Claudius's ninth year, which Luke also reports.",
-    "Tacitus, Annals 15.44: the Christians put to death under Nero."
+    "Tacitus, Annals 15.44: the Christians put to death under Nero.",
+    "Ruinart, Acta martyrum, preface: the answer to Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684; Suetonius names no fire beside the Christians; the written order against the Christians that Ruinart judges Nero must have issued."
   ],
   "quotationOriginals": [
     {
