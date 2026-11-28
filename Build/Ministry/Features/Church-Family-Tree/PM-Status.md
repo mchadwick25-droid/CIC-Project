@@ -1,67 +1,53 @@
 # Church Family Tree: project manager status, 2026-11-28
 
-For the project manager's first turn (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
+For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
-## Live on `main`
+## What is on the tree site
 
-- `main` is at `f71c70df2` (PR #1860: Justin Martyr and Bardaisan of Edessa released; Open-Gaps 460, 461).
-- The kit on `main` has the editor's review, two equal gates and the small Sonnet thread (#1857, #1858, #1859). Era 1: 29 people and councils on the kit (`Story-Ledger.md`).
+- The tree site, churchfamilytree.com, deploys from `main` (`README.md`, status line; `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`, "What does not go through this": Cloudflare tracks `main`, Mark, 2026-09-20). A story is on the site once its pull request merges into `main` and the deploy succeeds.
+- `main` was at `d42cd974` (PR #1862: the one-rulebook kit, the charter and this page) when this page was written. Era 1: 29 people and councils on the kit (`Story-Ledger.md`).
+- Released and on `main`: Tertullian, Cyprian, Justin Martyr and Bardaisan of Edessa (#1860), the card sweep (#1855), the timeline layout (#1856), and the recordings (#1861): 21 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording matches its current brief (Open-Gaps 454).
+- The container cannot fetch churchfamilytree.com. Mark checks by eye. He has not checked the site since #1856.
 
-## On `claude/zen-fermi-90u0qv`, not yet on `main`
+## `live`, which the tree does not wait on
 
-One pull request into `main` is still to come. It carries:
+- `live` is the branch the conversation engine on Render deploys from, and Mark's "reviewed signal" of what has shipped. It does not gate the tree's pages.
+- `live` is at `03937ba75` (PR #1756, 2026-11-21). Since then 91 merge commits on `main` are not on it: about 64 pull requests, #1799 to #1862, and the branch syncs inside them.
+- Promotion is Mark's call, through the runbook. The project manager may prepare it and bring it to him; never does it.
+- Earlier versions of this page called these merges "waiting for the live site". That was wrong for the tree.
 
-- the one-rulebook change: every check judges against the bar; the grade and blind comparison are trend measures;
-- Alice as the people voice, and the loudness target;
-- the recording run: 20 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording now matches its current brief (Open-Gaps 454; handover item 4);
-- the two-level management change, the project manager's charter and the calibration's two grade fixes (Decision-Log, 2026-11-28);
-- the paragraph times for all 24 new recordings (`42467f5f2`).
-- This branch's kit edits still need their one targeted independent check before they merge (Kit, Keeping the kit clean).
+## Running now
 
-## Waits for `live` promotion
-
-- `live` is at `03937ba75` (PR #1756, 2026-11-21). Since then, 60 merges on `main`, #1799 to #1860, are waiting. This branch joins them once it merges.
-- Promotion is Mark's call, through `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`. The project manager may prepare it and bring it to him.
+- **Batch 14: Methodius of Olympus, the Antiochene church (third century), the Anatolian church (third century).** Session `session_01JMNsSC6umpgjx8kHgeLS8B`, started on Mark's "yes start the first batch, cap it at $20", research on his "yes start batch 14 research". The cap is $20 for the batch. The Antiochene may be the Open-Gaps 456 shape; research flags it before any outline. The batch session reports its stops to Mark, with a one-line summary to the project manager.
+- **Suetonius release.** Session `session_01JMNsSBhLCiqoinYDig3YCK`, branch `claude/cft-story-suetonius`, pushed at `3c66f9b7`. Mark's words: "recall and fix" (the line: a later writer may be named for what he did with the text, never for his argument about what happened); "c" (undo the cut and the one-phrase patch, redo the passage properly); "1, raise it to $9". The session's cap is $9 in total, about $2.8 spent when raised. It records the first cut and both recall checks (`Final_Check_Recall.md`, `Final_Check_Recall_2.md`) and keeps them. No pull request is open.
+- Mark said he will work directly with these two sessions, because relaying through the project manager doubles the cost. The project manager sends no messages to them unless he asks.
 
 ## Waits on Mark
 
-1. **The Ephrem sample.** Whether to fix its three source faults by change order (Open-Gaps 458). He has not ruled. The other two samples also have open source faults: Moses the Black (457) and John Wesley (459).
-2. **A voice reference for Daniel**, so that tradition and council runs are gated like Alice's. Measured today: about −23.1 LUFS and 137 Hz, before gain.
-3. **The rest of the handover's list** (`Handover_era1_2026-11-28.md`, item 4):
-   - the kit shape for traditions known only through their opponents or their own writings (Open-Gaps 456);
-   - a possible change order on the 18 cards dated through a named editor (Open-Gaps 452);
-   - a check by eye of the site after #1856.
-4. Whether to regrade Justin Martyr or Bardaisan, or take their notes, if he wants (Open-Gaps 460, 461).
+1. **The sample faults.** Ephrem (Open-Gaps 458), Moses the Black (457) and John Wesley (459). The recommendation was one change order for all three. He has not ruled.
+2. **The kit shape for traditions known only through their opponents or their own writings** (Open-Gaps 456).
+3. **A possible change order on the 18 cards dated through a named editor** (Open-Gaps 452).
+4. **A check of the site by eye** after #1856, and the promotion of `main` to `live`.
+5. Whether to regrade Justin Martyr or Bardaisan (Open-Gaps 460, 461). The recommendation was no.
 
 ## Open items
 
 | Item | Branch @ commit | Where it stands |
 |---|---|---|
-| Suetonius, recall and fix | `claude/cft-story-suetonius` @ `4ccf84717` | Mark ruled "recall and fix" (Decision-Log, "Suetonius: recall and fix", 2026-11-28). The fix is not applied on the branch: the brief still has the "later scholar" clause and the monk paragraph, and the card still has the Ruinart reference. Release session `session_01JMNsSBhLCiqoinYDig3YCK` holds a release commit, `fe293da6`, made before the recall, local and not pushed. Its local checks were unfinished. It is waiting for the manager, now archived, or for Mark himself, to confirm the recall. No pull request is open. Next: give it Mark's quoted words. Then the two cuts, the card change and one fresh Opus check come first, before the release goes into `main`. |
 | Clement rework | `claude/cft-rework-clement` @ `cc2431088` | Set aside: stories at C or better wait until every D and F is done. |
-| Methodius fixes | `claude/cft-release-batch12-13` @ `8e6583f11` | Held from release; the earlier live text stays (Open-Gaps 451). |
-| Era 1 handover | `claude/cft-manager-handover-era1-2026-11-28` @ `b2f208b6a` | Copied onto this branch unchanged. |
-| `praat-parselmouth` | — | Every recording session must have it installed (`pip install praat-parselmouth`). `Build/tools/check_narration_chunk.py` needs it for the pitch check. |
+| Methodius fixes | `claude/cft-release-batch12-13` @ `8e6583f11` | Held; the earlier live text stays (Open-Gaps 451). Batch 14 rebuilds the story new. |
+| `praat-parselmouth` | none | Every recording session must have it installed (`pip install praat-parselmouth`). `Build/tools/check_narration_chunk.py` needs it for the pitch check. |
 
-**Sessions stopped but not archived**, started by the last managers:
+Every earlier manager's session is archived. Mark archived the Suetonius grade session, the Justin Martyr sessions and the Justin and Bardaisan release session on 2026-11-28. The Justin and Bardaisan release session still showed an unpushed-work flag when archived; its pull request #1860 had merged.
 
-- `session_01JMNsSBFL1xuHWu4uoUK4q6`: Justin Martyr (trial, new kit).
-- `session_01JMNsSCdV3pCkT7S3HDgAkx`: Justin Martyr (craft pass and release).
-- `session_01JMNsSCr7ZSQaPAoibP1H6q`: release of Justin Martyr and Bardaisan.
-- `session_01JMNsSAa1deC4rXzzS9AjJN`: Suetonius (trial 2, from scratch).
-- `session_01JMNsSBkPWEcw4LP9J7pfBF`: Suetonius (grade, blind, page).
-- `session_01JMNsSB5TSsR79v5JAoQnSx`: Justin Martyr (step 1).
+Daniel's voice reference is recorded (Decision-Log, "Daniel's voice reference is recorded", 2026-11-28): −23.4 LUFS, 136 Hz, in `Build/tools/tree-narration-voice-references.json`. Tradition and council runs are gated like Alice's.
 
 ## Next stories, era 1 order
 
-From the handover, with Justin released. The ledger counts people and councils only, and lists none still to do in era 1. These are rebuilds, traditions and the era brief.
+1. Suetonius (above), then batch 14 (above).
+2. The Valentinian/Gnostic and Palestinian traditions (old short texts, D). First check whether the sources hold more than the live text uses. The Valentinian/Gnostic may be the Open-Gaps 456 shape.
+3. The thin traditions, with their cards: Danubian Latin, Modalist Monarchianism, Bardaisanite (Open-Gaps 417, 437).
+4. The era 1 brief, revised to option b.
+5. Then the nine at C or better: Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius. Then the tools cleanup in Open-Gaps.
 
-1. Suetonius: the recall and fix, then release (above).
-2. Methodius of Olympus (whole-text D).
-3. The Antiochene church, third century (whole-text D).
-4. The Valentinian/Gnostic, Anatolian and Palestinian traditions (old short texts, D). First check whether the sources hold more than the live text uses.
-5. The thin traditions, with their cards: Danubian Latin, Modalist Monarchianism, Bardaisanite (Open-Gaps 417, 437).
-6. The era 1 brief, revised to option b.
-7. Then the nine at C or better: Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius. Then the tools cleanup in Open-Gaps.
-
-The cards not yet in the new layout are listed in the handover.
+The cards not yet in the new layout are listed in `Handover_era1_2026-11-28.md`.

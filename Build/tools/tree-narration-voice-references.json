@@ -11,6 +11,12 @@
    "integrated_lufs": -22.1,
    "median_f0_hz": 208,
    "measured_from": "Tertullian's brief recorded whole in one request on 2026-11-28 (request id 0PJV52OUv3Vb5E9w2KcM; eleven_multilingual_v2, speed 0.95, pcm_44100, 5:22), the take behind cft-website/audio/tree/tertullian-s-voice.mp3: -22.1 LUFS whole as its 128 kbps encode reads it (ffmpeg ebur128), -22.0 to -22.3 minute by minute, median F0 204 to 213 Hz. check_narration_chunk.py --per-minute on the PCM itself reads -21.5 to -21.8 LUFS and 203.5 to 212.4 Hz (pitch floor 75 Hz, ceiling 400 Hz)."
+  },
+  "onwK4e9ZLuTAKqWW03F9": {
+   "name": "Daniel",
+   "integrated_lufs": -23.4,
+   "median_f0_hz": 136,
+   "measured_from": "12 of the 264 tradition and council recordings in cft-website/audio/tree (eleven_multilingual_v2, mp3_44100_64), chosen at random (seed 1) on 2026-11-28, each whole file by ffmpeg ebur128 and parselmouth (pitch floor 75 Hz, ceiling 400 Hz): -23.2 to -23.7 LUFS (mean -23.4), median F0 133 to 137 Hz (mean 135.6). These are the files as shipped, after the loudness gain."
   }
  }
 }
