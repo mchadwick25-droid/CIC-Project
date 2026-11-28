@@ -9,16 +9,16 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 - **Home tradition:** none (`toldWithin` empty).
 - **Job on the slate:** a Roman biographer of the emperors whose two one-line notes, the Claudius expulsion "at the urging of Chrestus" and the Nero punishments of the Christians, were each one item in a list of an emperor's acts; and how Christians and later writers used them. Approved in batch 12 (Decision-Log batch 12 entries).
 - **Siblings (jobs for the outline's Sibling field):** `tacitus` (Nero's punishment of Christians told at length), `pliny-the-younger` (an outside witness on the Christians and the name), `josephus` (outside witness on the Jewish people), `tertullian-s-voice` (answers the "Chrestians" mistake).
-- **Heart, tier, length:** open; Mark sets the tier and length at the hearts stop beside the held-source count.
+- **Heart, tier, length:** the heart as shown on the hearts page, approved (Mark, 2026-11-28, relayed by the manager): "Ordinary, 3:00 (Recommended)". Ordinary tier, at target: about 3:00, 450 words, 4 beats. Sample: Ephrem the Syrian.
 - **Rulings for this story alone:** this is the kit's trial (Mark, 2026-11-28): "the next one should be an upgrade from scratch"; "With the small thread (Recommended)". Approved before the kit; the live text grades D (`Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/`). Research starts fresh, no carried-forward outline; the approved wording may be kept wherever it passes.
 
 ## Step
 
-1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Waiting for Mark's word and tier before `tools/cut_source_excerpts.py` and the outline check.
+1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Mark ruled Ordinary, 3:00. `Excerpts.md` cut. Review 1 (outline check) next.
 
 ## Open items
 
-- Mark's heart and tier ruling (pending).
+- None.
 
 ## Cost
 
