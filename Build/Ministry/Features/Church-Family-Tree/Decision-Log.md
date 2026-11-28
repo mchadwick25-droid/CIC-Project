@@ -6655,3 +6655,47 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 **Metered spend on voice tests today.** Sally Ford 2,219 + 2,217; Neo 2,219 + 710; Alice 1,065 + 2,219 + 2,219. In all 12,868 credits, from the character-cost headers.
 
 **Records.** `Brief-Kit/Recording_Settings.md` (the person command and the loudness target), `Build/tools/generate_tree_narration.mjs`, `Build/tools/check_narration_chunk.py --per-minute`, `Build/tools/tree-narration-voice-references.json`.
+
+## 2026-11-28 — No build manager; batches of 3 to 4 run on their own; one project manager oversees (Mark)
+
+**Why.** Three era managers in a row made calls that were Mark's. One accepted Suetonius at 3:20 "under standing instruction". One let a single hand write all three scan reads. One grew to 315,000 tokens and cost $10.46. They also gave recording feedback Mark rejected.
+
+**Decided (Mark, 2026-11-28).** In his words, in order: "i dont trust the project manager thread after this and other mistakes"; "yes, but we move to batch runs of 3 - 4of the ultimate quality and efficiancy"; "no i dont want to handle every detail, if they can be self relient with you keeping an eye and then i see the draft"; "so i need a high level project manager thread that oversees the builds, but not a second level that manages a specific build."; "ok lets launch the new project manager thread with everything updated for the next batch of builds and to finalize anything still waiting for live".
+
+1. Two levels. A standing project manager, whose charter is `Brief-Kit/roles/project-manager.md`. One fresh batch session for each batch of 3 or 4 stories: it runs every step on the kit itself, reports to Mark at the kit's stops and sends the project manager each stop's one-line summary. It makes no ruling Mark has not made. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph; `Brief-Kit/Launch_Template.md`.
+2. No manager for a single build. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph; `Brief-Kit/roles/project-manager.md`.
+3. The project manager keeps only the batch sessions' short replies and hands over to a fresh one after each batch is released, from `PM-Status.md`. Lives: `Brief-Kit/roles/project-manager.md`.
+4. Era managers 2 and 3 were archived on 2026-11-28.
+
+## 2026-11-28 — The recording run: 20 people in Alice and 4 built-world briefs in Daniel (Mark)
+
+**Why.** The people briefs released under the kit carried older recordings, and the four built-world cards played a recording that did not match their Brief section. Mark had seen the mismatch on The Scattered Households card.
+
+**Decided (Mark, 2026-11-28).** "yes i approve", for about 41,500 credits in three capped runs, each under 25,000.
+
+- Done: run 1, 10 people, 20,999 credits; run 2, 10 people, 18,871; run 3, the four briefs in `BRIEF_WORLD_IDS` (`Build/tools/generate_tree_narration.mjs`), 7,447. In all 47,317 credits; the balance went from 314,383 to 267,066.
+- Every brief passed the minute-by-minute drop check on the first attempt, at −23.5 LUFS.
+- The run went about 5,800 credits over the estimate. The cause was the coordinator's counting error, not retakes: Tertullian was subtracted from the wrong total, so the 20 people came to 81,691 characters, not 69,700. Each run stayed within its own cap.
+- Voice tests the same day came to 12,868 credits, already logged in "The people and stories voice: Alice, speed 0.95, 128 kbps" (2026-11-28).
+- The four built-world cards now play their brief, so the card's audio and its Brief section match.
+- Daniel's runs were not gated, because he had no reference.
+
+**Records.** `cft-website/audio/tree/` and its `manifest.json`; the paragraph times are remade by `Build/tools/align_tree_narration.py`.
+
+## 2026-11-28 — Suetonius: recall and fix (Mark)
+
+**Why.** The rebuilt brief named a later writer for his argument about what happened: a monk's case, in answer to a book of 1684, that Nero must have issued a written order against the Christians.
+
+**Decided (Mark, 2026-11-28).** On the line: "yes that is the line": a later writer may be named for what he did with the text, never for his argument about what happened (Kit, Part 1, Rigor; bar 5). Then: "recall and fix".
+
+The fix, for this story only: two cuts in the brief, the clause "and a later scholar built an argument on where one of his lines stood" and the paragraph on the monk's argument for a written order; the matching card reference removed; one fresh Opus check. Its release is held in session `session_01JMNsSBhLCiqoinYDig3YCK`, on branch `claude/cft-story-suetonius`. Where it stands: `PM-Status.md`.
+
+## 2026-11-28 — The calibration's two fixes: the grade scores what the review upheld; the listener goes to the review (Mark)
+
+**Why.** The one-rulebook calibration (`Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/Calibration.md`) found the grade still counting two scan findings the editor's reviews had not upheld, and four listener findings that never reached a review.
+
+**Decided (Mark, 2026-11-28).** "follow your recommendations".
+
+1. `checks/grade_whole.py` scores only the readers' findings the brief review upheld, plus the final check's findings on the changed sentences. The review writes its rulings in `Review_Rulings.json` beside `Review.md`; the final check writes its findings in `Final_Check_Findings.json`. A finding the review did not rule on stops the run. The weights of every kind of finding are unchanged; two kinds are added for final-check findings that no read named before (bar 22, medium; any other craft line, small). `--before-rulings` scores a grade folder made before the change as it was scored. Lives: `Brief-Kit/Kit.md`, Part 3, step 6 (the grade); `Brief-Kit/roles/reviewer.md`, section 5; `Brief-Kit/roles/final-check.md`, the verdict.
+2. The listener runs with the scan readers before review 2, and the editor's review rules on its findings too. Lives: `Brief-Kit/Kit.md`, Part 3, step 4; `Brief-Kit/roles/reviewer.md`, section 5; `Brief-Kit/checks/listener.md`.
+3. `Brief-Kit/checks/test_grade_whole.py` runs on the calibration's own reads: with the reviews' rulings, Ignatius of Antioch and Lactantius go from rigor B to rigor A, and a listener finding not upheld lowers Ignatius's craft load no further.

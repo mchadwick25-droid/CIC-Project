@@ -1,13 +1,19 @@
-"""Grade on the whole text: every held finding weighed by its size (Stage Two Kit, section 5).
+"""Grade on the whole text: every finding the brief review upheld, and the final check's,
+weighed by its size (Stage Two Kit, section 5; Brief Kit, Part 3, step 6).
 
-Uses only findings already held in a story's grade folder (its scans, listener read and hedged
-dates), read through grade.py beside this file. Each finding carries its bar number (Brief Kit,
-Part 3): the one its read gave, or else the bar line its kind of finding names. Run from the
-repository root:
-python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade_whole.py <folder> [--calibrate <folder>]
+Reads a story's grade folder (its scans, listener read and hedged dates) through grade.py beside
+this file. A held scan finding or a listener finding is scored only where the brief review upheld
+it in its Review_Rulings.json; one the review did not uphold is not scored, and one it did not rule
+on stops the run. The final check's Final_Check_Findings.json adds its findings on the changed
+sentences. For each story id, each file is looked for at <folder>/reviews/<id>_<name>, then in the
+story folder: the grade folder's parent when it is named for the id, or <parent>/<id>/. Each
+finding carries its bar number (Brief Kit, Part 3): the one its read gave, or else the bar line its
+kind of finding names. Run from the repository root:
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade_whole.py <folder> [--calibrate <folder>] [--before-rulings]
 Writes Grade_Whole.json and Grades_Whole.csv in the folder. Where the folder holds grade.py's
 Grades.json, each row carries that grade beside its own. --calibrate scores a second grade folder
-the same way and writes Calibration_Whole.json beside the first.
+the same way and writes Calibration_Whole.json beside the first. --before-rulings scores every held
+finding, for a grade folder made before the brief review ruled on the readers' findings.
 """
 import csv
 import importlib.util
@@ -49,6 +55,9 @@ KIND = {
     ('craft', 'leave', 'no'): ('large', 'the listener would not stay to the end'),
     ('craft', 'summary', 'any'): ('large', 'a summary, not a story: the form Part 1 requires is missing'),
     ('craft', 'short', 'any'): ('large', 'under the kind\'s length floor'),
+    # The final check's findings on the changed sentences, where no kind above names their bar line.
+    ('craft', 'false belief', 'any'): ('medium', 'a changed sentence after which the listener believes something false'),
+    ('craft', 'line', 'any'): ('small', 'another craft line of the bar not met in a changed sentence; one exact change settles it'),
 }
 
 # Every held bare statement meets the kit's bar: the readers' rule is Part 1's "Explain it" rule,
@@ -101,6 +110,7 @@ BAR = {
     ('rigor', 'modern'): 3, ('rigor', 'guess'): 3, ('rigor', 'trust'): 1,
     ('craft', 'test line'): 10, ('craft', 'opening'): 12, ('craft', 'bare'): 15, ('craft', 'tell'): 17,
     ('craft', 'thread'): 20, ('craft', 'pull'): 12, ('craft', 'leave'): 20, ('craft', 'summary'): 14,
+    ('craft', 'false belief'): 22,
 }
 
 
@@ -114,14 +124,14 @@ def bar_of(item, dim, kind):
     return BAR.get((dim, kind))
 
 
-def finding(dim, kind, band, quote, fix, why='', bar=None):
+def finding(dim, kind, band, quote, fix, why='', bar=None, source=''):
     size, reason = KIND[(dim, kind, band)]
     return {'dim': dim, 'kind': kind, 'band': band, 'size': size, 'weight': SIZE[size],
             'quote': quote, 'fix': fix, 'reason': reason, 'why': why,
-            'bar': bar if bar is not None else BAR.get((dim, kind))}
+            'bar': bar if bar is not None else BAR.get((dim, kind)), 'source': source}
 
 
-def rigor_findings(items, trust):
+def scan_findings(items):
     out = []
     for i in items:
         band = WEIGHT_NAME.get(i.get('weight'), 'Passing')
@@ -129,26 +139,32 @@ def rigor_findings(items, trust):
             asks = i.get('asks', '')
             out.append(finding('rigor', 'bare', band, i['quote'],
                                f"Answer in a clause, from the source: {asks} If the old source gives only the act, leave it as told and the finding falls.",
-                               i.get('decided_by', ''), bar_of(i, 'rigor', 'bare')))
+                               i.get('decided_by', ''), bar_of(i, 'rigor', 'bare'), 'scan'))
         elif i.get('kind') == 'hedged date':
             out.append(finding('rigor', 'hedged date', 'any', i['quote'],
                                'Give the date only as roughly as the old sources allow, or cut it.', i.get('decided_by', ''),
-                               bar_of(i, 'rigor', 'hedged date')))
+                               bar_of(i, 'rigor', 'hedged date'), 'scan'))
         elif i.get('kind') == 'guess':
             out.append(finding('rigor', 'guess', band, i['quote'],
                                'Cut the clause, or give it in the voice of an old witness who says it.', i.get('decided_by', ''),
-                               bar_of(i, 'rigor', 'guess')))
+                               bar_of(i, 'rigor', 'guess'), 'scan'))
         else:
             out.append(finding('rigor', 'modern', band, i['quote'],
                                'Cut the clause, or say what the old sources themselves say.', i.get('decided_by', ''),
-                               bar_of(i, 'rigor', i.get('kind') if i.get('kind') == 'later writer' else 'modern')))
+                               bar_of(i, 'rigor', i.get('kind') if i.get('kind') == 'later writer' else 'modern'), 'scan'))
+        out[-1]['test'] = i['test']
+    return out
+
+
+def rigor_findings(items, trust):
+    out = scan_findings(items)
     if trust and not trust.get('all_hold'):
         n = trust.get('not_holding', 0)
         heart = trust.get('heart_blocking', False)
         for k in range(n):
             band = 'heart' if (heart and k == 0) else 'sentence'
             out.append(finding('rigor', 'trust', band, f"trust read, sentence {k + 1} of {n} not holding ({trust.get('file', '')})",
-                               trust.get('ruling', 'Retell the sentence from what the source holds, or cut it.')))
+                               trust.get('ruling', 'Retell the sentence from what the source holds, or cut it.'), source='trust'))
     return out
 
 
@@ -199,6 +215,8 @@ def craft_findings(r, li, words, floor):
         out.append(finding('craft', 'summary', 'any', r['form_note'], 'Retell it as a story: one opening moment, then events in order with people acting.'))
         if words < floor:
             out.append(finding('craft', 'short', 'any', f"{words} words", f"Bring it to the kind's floor of about {floor} words, or say why the record is thin."))
+    for f in out:
+        f['source'] = 'listener'
     return out
 
 
@@ -211,7 +229,76 @@ def pulls(path):
     return out
 
 
-def score(mod, here, set_path, trust_path):
+# The listener's kinds of finding a ruling names, and those that come once per text, matched on
+# their kind alone when the words differ.
+LISTENER_KINDS = ('test line', 'opening', 'bare', 'tell', 'thread', 'pull', 'leave', 'summary')
+ONCE = ('test line', 'opening', 'pull', 'leave', 'summary')
+
+
+def story_file(here, sid, name):
+    """A story's own file: in the grade folder's reviews/, else in the story's folder."""
+    parent = os.path.dirname(here)
+    for p in (os.path.join(here, 'reviews', f'{sid}_{name}'),
+              os.path.join(parent, name) if os.path.basename(parent) == sid else None,
+              os.path.join(parent, sid, name)):
+        if p and os.path.exists(p):
+            return p
+    return None
+
+
+def words_of(q):
+    return ' '.join(str(q).split()).strip(' "\u201c\u201d').lower()
+
+
+def find_ruling(f, rulings):
+    """The review's ruling on one scan or listener finding, or None where it gave none."""
+    mine = [r for r in rulings if r.get('from') == f['source']]
+    if f['source'] == 'listener':
+        mine = [r for r in mine if r.get('kind') == f['kind']]
+    elif f.get('test'):
+        mine = [r for r in mine if r.get('test', f['test']) == f['test']]
+    for r in mine:
+        if words_of(r.get('quote', '')) == words_of(f['quote']):
+            return r
+    if f['source'] == 'listener' and f['kind'] in ONCE and mine:
+        return mine[0]
+    return None
+
+
+def upheld_only(sid, findings, rulings):
+    """Keep the scan and listener findings the review upheld; say which it did not rule on."""
+    kept, dropped, unruled = [], [], []
+    for f in findings:
+        if f['source'] not in ('scan', 'listener'):
+            kept.append(f)
+            continue
+        r = find_ruling(f, rulings)
+        if r is None:
+            unruled.append(f"{sid}: {f['source']} {f['kind']} \"{f['quote']}\"")
+            continue
+        ruling = str(r.get('ruling', '')).strip().lower()
+        if ruling not in ('upheld', 'not upheld'):
+            raise SystemExit(f"{sid}: a ruling must be \"upheld\" or \"not upheld\", not \"{r.get('ruling')}\"")
+        f['ruling'], f['ruling_why'] = ruling, r.get('why', '')
+        (kept if ruling == 'upheld' else dropped).append(f)
+    return kept, dropped, unruled
+
+
+def final_findings(path):
+    """The final check's findings on the changed sentences: a bar line from 1 to 9 is rigor."""
+    out = []
+    for i in json.load(open(path, encoding='utf-8')).get('findings', []):
+        bar = int(re.search(r'\d+', str(i['bar'])).group(0))
+        if bar <= 9:
+            dim, kind, band = 'rigor', 'trust', 'sentence'
+        else:
+            kind = next((k for (d, k), b in BAR.items() if d == 'craft' and b == bar and k not in ('pull', 'leave')), 'line')
+            dim, band = 'craft', 'any'
+        out.append(finding(dim, kind, band, i.get('quote', ''), i.get('change', ''), i.get('why', ''), bar, 'final'))
+    return out
+
+
+def score(mod, here, set_path, trust_path, before_rulings=False):
     tset = json.load(open(set_path, encoding='utf-8'))
     items = mod.scan_items(here)
     listen = mod.parse_listener(here)
@@ -228,6 +315,21 @@ def score(mod, here, set_path, trust_path):
         r['pull'], r['pull_note'] = pl.get(e['id'], (None, ''))
         rf = rigor_findings(items.get(key, []), trust.get(e['id']))
         cf = craft_findings(r, li.get(e['id']), e['words'], e['floor'])
+        dropped = []
+        if not before_rulings:
+            rp = story_file(here, e['id'], 'Review_Rulings.json')
+            fp = story_file(here, e['id'], 'Final_Check_Findings.json')
+            if rp is None or fp is None:
+                raise SystemExit(f"{e['id']}: no " + ' and no '.join(
+                    n for n, p in (('Review_Rulings.json', rp), ('Final_Check_Findings.json', fp)) if p is None))
+            rulings = json.load(open(rp, encoding='utf-8')).get('rulings', [])
+            rf, rd, ru = upheld_only(e['id'], rf, rulings)
+            cf, cd, cu = upheld_only(e['id'], cf, rulings)
+            if ru or cu:
+                raise SystemExit('the brief review did not rule on:\n  ' + '\n  '.join(ru + cu))
+            dropped = rd + cd
+            for f in final_findings(fp):
+                (rf if f['dim'] == 'rigor' else cf).append(f)
         rl = any(f['size'] == 'large' for f in rf)
         cl = any(f['size'] == 'large' for f in cf)
         rg, rload = letter(sum(f['weight'] for f in rf), e['words'], rl)
@@ -238,7 +340,7 @@ def score(mod, here, set_path, trust_path):
         rows.append({'id': e['id'], 'name': e['name'], 'kind': e['kind'], 'era': e['era'], 'batch': e['batch'],
                      'reference': bool(e['reference']), 'words': e['words'],
                      'rigor': rg, 'rigor_load': rload, 'craft': cg, 'craft_load': cload,
-                     'overall': ov, 'action': ACTION[ov], 'findings': rf + cf})
+                     'overall': ov, 'action': ACTION[ov], 'findings': rf + cf, 'not_upheld': dropped})
     return rows
 
 
@@ -255,9 +357,9 @@ def strict(row):
     return rg
 
 
-def main(here, cal_here=None):
+def main(here, cal_here=None, before_rulings=False):
     mod = load('grade_here', os.path.join(HERE, 'grade.py'))
-    rows = score(mod, here, os.path.join(here, 'Set.json'), os.path.join(here, 'trust', 'Trust_Results.json'))
+    rows = score(mod, here, os.path.join(here, 'Set.json'), os.path.join(here, 'trust', 'Trust_Results.json'), before_rulings)
     gp = os.path.join(here, 'Grades.json')
     old = {r['id']: r for r in json.load(open(gp, encoding='utf-8'))} if os.path.exists(gp) else {}
     for x in rows:
@@ -278,9 +380,11 @@ def main(here, cal_here=None):
         print(r['id'], 'rigor', r['rigor'], r['rigor_load'], 'craft', r['craft'], r['craft_load'], 'overall', r['overall'], '-', r['action'])
         for f in r['findings']:
             print(' ', f['dim'], f['kind'], f['band'], f['size'], 'bar', f['bar'], '|', f['quote'])
+        for f in r['not_upheld']:
+            print('  not upheld, not scored:', f['dim'], f['kind'], 'bar', f['bar'], '|', f['quote'])
     if not cal_here:
         return
-    cal = score(mod, cal_here, os.path.join(cal_here, 'Set.json'), os.path.join(cal_here, 'trust', 'Trust_Results.json'))
+    cal = score(mod, cal_here, os.path.join(cal_here, 'Set.json'), os.path.join(cal_here, 'trust', 'Trust_Results.json'), before_rulings)
     old25 = {r['id']: r for r in csv.DictReader(open(os.path.join(cal_here, 'Grades.csv'), encoding='utf-8'))}
     for x in cal:
         x['old_conversion'] = old25[x['id']]['overall']
@@ -309,5 +413,7 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser(description='Grade one grade folder on the whole text.')
     ap.add_argument('folder')
     ap.add_argument('--calibrate', help='a second grade folder to score the same way, for calibration')
+    ap.add_argument('--before-rulings', action='store_true',
+                    help='score every held finding, for a grade folder made before the brief review ruled on them')
     a = ap.parse_args()
-    main(os.path.abspath(a.folder), os.path.abspath(a.calibrate) if a.calibrate else None)
+    main(os.path.abspath(a.folder), os.path.abspath(a.calibrate) if a.calibrate else None, a.before_rulings)
