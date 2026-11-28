@@ -85,19 +85,22 @@
  *                      approved after hearing its sample.
  *   --char-cap <n>     Required (except --dry-run). The approved character limit;
  *                      a run that plans more refuses to start.
- *   --per-paragraph    One request per paragraph, joined into one file (see
- *                      "Per-paragraph recording" below). Every --people run uses it.
+ *   --chunked          Record the brief in chunks of about 1:30 to 2:00, broken
+ *                      only at paragraph ends, joined into one file (see "Chunked
+ *                      recording" below). Every --people run uses it.
  *
- * Per-paragraph recording: one request over a whole brief flattens the voice
- * after about four minutes (Mark, 2026-11-28). In this mode each paragraph
- * (split on blank lines, as align_tree_narration.py splits them) is its own
- * request, carrying ElevenLabs' continuity fields: previous_text and next_text
- * (the neighbouring paragraphs, respelled, without audio tags) and
- * previous_request_ids (the last three request-id headers; not on eleven_v3,
- * which the request-stitching guide excludes). Segments are requested as
- * pcm_44100 when the account tier allows it (Pro or above), else the highest
- * MP3 it allows. Each segment keeps about 50 ms of its own lead-in and enough
- * of its own trailing room tone that the gap between paragraphs is
+ * Chunked recording: one request over a whole brief flattens the voice after
+ * about four minutes (Mark, 2026-11-28). In this mode consecutive paragraphs
+ * (split on blank lines, as align_tree_narration.py splits them) are grouped
+ * into chunks of about 1:30 to 2:00 at WORDS_PER_MINUTE, never splitting a
+ * paragraph; a brief under about 2:30 stays one request. Each chunk is its own
+ * request carrying ElevenLabs' continuity fields: previous_text and next_text
+ * (the neighbouring chunks, respelled, without audio tags) and
+ * previous_request_ids (up to three earlier request-id headers; not on
+ * eleven_v3, which the request-stitching guide excludes). Segments are
+ * requested as pcm_44100 when the account tier allows it (Pro or above), else
+ * the highest MP3 it allows. Each segment keeps about 50 ms of its own lead-in
+ * and enough of its own trailing room tone that the gap at each join is
  * JOIN_PAUSE_SECONDS; neighbours meet in a 20 ms equal-power crossfade inside
  * that room tone, never in digital silence. The joined brief is encoded once
  * with ffmpeg at --output-format, and its join times are written to
@@ -135,12 +138,12 @@ export const NARRATION_BITRATE = '64k';
 export const defaultVoiceSettings = { stability: 0.95, similarity_boost: 0.68, style: 0.0, use_speaker_boost: true };
 
 export function parseArgs(argv) {
-  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, perParagraph: false };
+  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--force') opts.force = true;
-    else if (arg === '--per-paragraph') opts.perParagraph = true;
+    else if (arg === '--chunked') opts.chunked = true;
     else if (arg === '--only') opts.only = argv[++i];
     else if (arg === '--voice-id') opts.voiceId = argv[++i];
     else if (arg === '--people') opts.people = true;
@@ -162,7 +165,7 @@ export function parseArgs(argv) {
   if (opts.charBudget !== null && (!Number.isInteger(opts.charBudget) || opts.charBudget < 0)) {
     throw new Error(`--char-budget must be a non-negative integer, got ${opts.charBudget}`);
   }
-  if (opts.people) opts.perParagraph = true;
+  if (opts.people) opts.chunked = true;
   return opts;
 }
 
@@ -472,7 +475,7 @@ export function resolveVoiceId(movementId, { voiceMap = voiceOverrides, defaultV
  * sent as ElevenLabs' `output_format` query parameter (e.g. mp3_44100_64).
  * Returns the audio and the credits ElevenLabs reports charging.
  */
-export async function synthesizeWithCost(text, { apiKey, voiceId, modelId, outputFormat = null, voiceSettings = defaultVoiceSettings, fetchImpl = fetch }) {
+export async function synthesizeWithCost(text, { apiKey, voiceId, modelId, outputFormat = null, voiceSettings = defaultVoiceSettings, continuity = null, fetchImpl = fetch }) {
   if (!modelId) throw new Error('synthesize: modelId is required');
   const url = ELEVENLABS_TTS_URL(voiceId) + (outputFormat ? `?output_format=${encodeURIComponent(outputFormat)}` : '');
   const response = await fetchImpl(url, {
@@ -480,12 +483,13 @@ export async function synthesizeWithCost(text, { apiKey, voiceId, modelId, outpu
     headers: {
       'xi-api-key': apiKey,
       'Content-Type': 'application/json',
-      Accept: 'audio/mpeg',
+      Accept: !outputFormat || outputFormat.startsWith('mp3_') ? 'audio/mpeg' : '*/*',
     },
     body: JSON.stringify({
       text,
       model_id: modelId,
       voice_settings: voiceSettings,
+      ...(continuity || {}),
     }),
     signal: AbortSignal.timeout(180000),
   });
@@ -501,6 +505,355 @@ export async function synthesizeWithCost(text, { apiKey, voiceId, modelId, outpu
 
 export async function synthesize(text, options) {
   return (await synthesizeWithCost(text, options)).audio;
+}
+
+/** A brief's paragraphs: split on blank lines, exactly as align_tree_narration.py's paragraphs() splits them. */
+export function splitParagraphs(text) {
+  return text.split('\n\n');
+}
+
+/**
+ * Speaking rate used to size chunks: 148 words a minute, the rate measured on
+ * the person voice's whole-brief recordings (Mark's chunking ruling, 2026-11-28).
+ */
+export const WORDS_PER_MINUTE = 148;
+/** A chunk aims at 1:30 to 2:00 of speech; the target is the middle, 1:45. */
+export const CHUNK_TARGET_SECONDS = 105;
+/** A chunk may run to about 2:30 rather than split a paragraph; a brief under that is one request. */
+export const CHUNK_MAX_SECONDS = 150;
+
+export const wordCount = (text) => text.split(/\s+/).filter(Boolean).length;
+export const speechSeconds = (words, wpm = WORDS_PER_MINUTE) => (words * 60) / wpm;
+
+/**
+ * Consecutive paragraphs grouped into chunks, broken only at paragraph
+ * boundaries. A brief that fits in CHUNK_MAX_SECONDS is one chunk. Otherwise
+ * the boundaries are the ones that keep every chunk at or under the maximum
+ * (a single paragraph longer than that stands alone, never split) and put the
+ * chunks nearest the target: the least total squared distance from
+ * CHUNK_TARGET_SECONDS. Returns, per chunk, its first and last paragraph
+ * index, its words and its estimated seconds.
+ */
+export function chunkParagraphs(paragraphs, { wpm = WORDS_PER_MINUTE, target = CHUNK_TARGET_SECONDS, max = CHUNK_MAX_SECONDS } = {}) {
+  const words = paragraphs.map(wordCount);
+  const n = words.length;
+  const span = (i, j) => words.slice(i, j + 1).reduce((x, y) => x + y, 0);
+  const chunk = (i, j) => ({ first: i, last: j, words: span(i, j), seconds: speechSeconds(span(i, j), wpm) });
+  if (n === 0) return [];
+  if (speechSeconds(span(0, n - 1), wpm) <= max) return [chunk(0, n - 1)];
+  // best[i]: least cost of chunking paragraphs i..n-1, and where its first chunk ends.
+  const best = new Array(n + 1).fill(null);
+  best[n] = { cost: 0, end: null };
+  for (let i = n - 1; i >= 0; i--) {
+    for (let j = i; j < n; j++) {
+      const secs = speechSeconds(span(i, j), wpm);
+      if (secs > max && j > i) break;
+      const cost = (secs - target) ** 2 + best[j + 1].cost;
+      if (!best[i] || cost < best[i].cost) best[i] = { cost, end: j };
+    }
+  }
+  const out = [];
+  for (let i = 0; i < n; i = best[i].end + 1) out.push(chunk(i, best[i].end));
+  return out;
+}
+
+/**
+ * One request per chunk. Each chunk's text gets its respellings and tags as a
+ * whole-brief request does (the pause tag between its own paragraphs, on a
+ * model that reads tags); the open tag goes on the first chunk and the closing
+ * tag before the last sentence of the last. previous_text and next_text are the
+ * neighbouring chunks, respelled and without tags, so the voice reads each
+ * chunk as part of the whole.
+ */
+export function chunkRequestsFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null } = {}) {
+  const paras = splitParagraphs(text);
+  const chunks = chunkParagraphs(paras);
+  const raw = chunks.map((c) => paras.slice(c.first, c.last + 1).join('\n\n'));
+  const context = (t) => (pronunciations ? applyPronunciations(t, pronunciations.entries) : t);
+  const last = chunks.length - 1;
+  return chunks.map((c, i) => ({
+    ...c,
+    chars: raw[i].length,
+    text: requestTextFor(raw[i], { openTag: i === 0 ? openTag : null, closingTag: i === last ? closingTag : null, pronunciations, model }),
+    previous_text: i > 0 ? context(raw[i - 1]) : null,
+    next_text: i < last ? context(raw[i + 1]) : null,
+  }));
+}
+
+/**
+ * The continuity fields for one chunk request, as the ElevenLabs reference
+ * for POST /v1/text-to-speech/{voice_id} documents them: previous_text and
+ * next_text, and previous_request_ids ("A maximum of 3 request_ids can be
+ * sent"). The request-stitching guide says stitching "is not available for the
+ * eleven_v3 model", so that model gets the text fields only.
+ */
+export const MAX_PREVIOUS_REQUEST_IDS = 3;
+export const STITCHING_UNAVAILABLE_MODELS = new Set(['eleven_v3']);
+export function continuityFields(request, priorRequestIds, model) {
+  const out = {};
+  if (request.previous_text) out.previous_text = request.previous_text;
+  if (request.next_text) out.next_text = request.next_text;
+  const ids = priorRequestIds.filter(Boolean).slice(-MAX_PREVIOUS_REQUEST_IDS);
+  if (ids.length > 0 && !STITCHING_UNAVAILABLE_MODELS.has(model)) out.previous_request_ids = ids;
+  return out;
+}
+
+/**
+ * The format each chunk segment is requested in, so the brief is encoded
+ * only once, at the end. ElevenLabs: "PCM and WAV formats with 44.1kHz sample
+ * rate requires you to be subscribed to Pro tier or above", and "MP3 with
+ * 192kbps bitrate requires you to be subscribed to Creator tier or above".
+ */
+export const SEGMENT_SAMPLE_RATE = 44100;
+const BELOW_PRO_TIERS = { free: 'mp3_44100_128', starter: 'mp3_44100_128', creator: 'mp3_44100_192' };
+export function segmentFormatForTier(tier) {
+  const fallback = BELOW_PRO_TIERS[String(tier || '').toLowerCase()];
+  if (fallback) return { format: fallback, note: `account tier "${tier}" does not allow pcm_44100; segments fall back to ${fallback}, the highest MP3 it allows` };
+  return { format: 'pcm_44100', note: `account tier "${tier}" allows pcm_44100` };
+}
+
+/** The account's subscription tier: a read of /v1/user/subscription, which generates no audio and costs nothing. */
+export async function fetchSubscriptionTier({ apiKey, fetchImpl = fetch }) {
+  const response = await fetchImpl('https://api.elevenlabs.io/v1/user/subscription', { headers: { 'xi-api-key': apiKey }, signal: AbortSignal.timeout(30000) });
+  if (!response.ok) throw new Error(`ElevenLabs subscription lookup failed (${response.status})`);
+  return (await response.json()).tier;
+}
+
+/** ffmpeg's version line; a missing ffmpeg stops the run before any request. */
+export function requireFfmpeg(execImpl = execFileSync) {
+  try {
+    return String(execImpl('ffmpeg', ['-version'], { encoding: 'utf-8' })).split('\n')[0];
+  } catch {
+    throw new Error('ffmpeg is not installed: a chunked run joins and encodes its segments with ffmpeg, so it stops here.');
+  }
+}
+
+/**
+ * The pause between paragraphs, in seconds. Measured 2026-11-28 on the
+ * whole-brief recording cft-website/audio/tree/tertullian-s-voice.mp3: its
+ * paragraph starts were placed with align_tree_narration.py's faster-whisper
+ * matching, and `ffmpeg -af silencedetect=noise=-48dB:d=0.25` (a sample-level
+ * threshold that sits just above that recording's pause floor of about -60 to
+ * -63 dBFS RMS) found the pause before each. Before about 140 s the three
+ * paragraph pauses are 1.51, 0.85 and 1.04 s; the median is 1.04 s. After 140 s
+ * that recording's floor rises to about -50 dBFS and no pause clears the
+ * threshold, so those joins could not be measured.
+ */
+export const JOIN_PAUSE_SECONDS = 1.04;
+/** The segment's own lead-in kept before its first sound. */
+export const JOIN_LEAD_SECONDS = 0.05;
+/** The equal-power crossfade where two segments meet, inside their room tone. */
+export const JOIN_CROSSFADE_SECONDS = 0.02;
+/** Frames quieter than this (RMS, 10 ms) are pause; the floor above is about -60 dBFS. */
+export const SILENCE_THRESHOLD_DB = -48;
+const FRAME_SECONDS = 0.01;
+/** Sound must last this many frames to count as speech, so a lone tick does not end a pause. */
+const MIN_SOUND_FRAMES = 3;
+
+/**
+ * Trailing room tone a segment keeps after its last sound, so that its tail,
+ * the next segment's lead-in and the crossfade they share add up to the pause:
+ * tail + lead - crossfade = pause.
+ */
+export function tailKeepSeconds(pause = JOIN_PAUSE_SECONDS, lead = JOIN_LEAD_SECONDS, crossfade = JOIN_CROSSFADE_SECONDS) {
+  return pause - lead + crossfade;
+}
+
+/** 16-bit little-endian PCM to samples from -1 to 1, and back. */
+export function pcm16ToFloat(buf) {
+  const out = new Float32Array(Math.floor(buf.length / 2));
+  for (let i = 0; i < out.length; i++) out[i] = buf.readInt16LE(i * 2) / 32768;
+  return out;
+}
+export function floatToPcm16(samples) {
+  const buf = Buffer.alloc(samples.length * 2);
+  for (let i = 0; i < samples.length; i++) buf.writeInt16LE(Math.max(-32768, Math.min(32767, Math.round(samples[i] * 32768))), i * 2);
+  return buf;
+}
+
+/** RMS level of each 10 ms frame, in dBFS. */
+export function frameLevelsDb(samples, rate = SEGMENT_SAMPLE_RATE) {
+  const w = Math.round(rate * FRAME_SECONDS);
+  const n = Math.floor(samples.length / w);
+  const out = new Float64Array(n);
+  for (let f = 0; f < n; f++) {
+    let sum = 0;
+    for (let i = f * w; i < (f + 1) * w; i++) sum += samples[i] * samples[i];
+    out[f] = 10 * Math.log10(sum / w + 1e-12);
+  }
+  return out;
+}
+
+/**
+ * The pause threshold for one segment: SILENCE_THRESHOLD_DB, or 6 dB above the
+ * segment's own floor (its 5th-percentile frame) when that floor is higher.
+ */
+export function silenceThresholdFor(levels) {
+  if (levels.length === 0) return SILENCE_THRESHOLD_DB;
+  const sorted = Array.from(levels).sort((a, b) => a - b);
+  const floor = sorted[Math.floor(sorted.length * 0.05)];
+  return Math.max(SILENCE_THRESHOLD_DB, floor + 6);
+}
+
+/** First and last sample of sound (MIN_SOUND_FRAMES frames or more above the threshold). */
+export function soundBounds(samples, rate = SEGMENT_SAMPLE_RATE, threshold = null) {
+  const levels = frameLevelsDb(samples, rate);
+  const t = threshold ?? silenceThresholdFor(levels);
+  const w = Math.round(rate * FRAME_SECONDS);
+  const loud = Array.from(levels, (v) => v > t);
+  const runStart = (f) => loud.slice(f, f + MIN_SOUND_FRAMES).length === MIN_SOUND_FRAMES && loud.slice(f, f + MIN_SOUND_FRAMES).every(Boolean);
+  let first = -1;
+  for (let f = 0; f < loud.length; f++) if (runStart(f)) { first = f; break; }
+  if (first < 0) throw new Error('segment has no speech above its pause threshold');
+  let last = first;
+  for (let f = loud.length - MIN_SOUND_FRAMES; f >= 0; f--) if (runStart(f)) { last = f + MIN_SOUND_FRAMES - 1; break; }
+  return { start: first * w, end: Math.min(samples.length, (last + 1) * w), threshold: t };
+}
+
+/**
+ * a then b, overlapping by n samples in an equal-power crossfade: a fades by
+ * cos and b rises by sin over the overlap, so uncorrelated room tone keeps
+ * its level through the join.
+ */
+export function equalPowerCrossfade(a, b, n) {
+  const k = Math.min(n, a.length, b.length);
+  const out = new Float32Array(a.length + b.length - k);
+  out.set(a.subarray(0, a.length - k), 0);
+  for (let i = 0; i < k; i++) {
+    const x = ((i + 0.5) / k) * (Math.PI / 2);
+    out[a.length - k + i] = a[a.length - k + i] * Math.cos(x) + b[i] * Math.sin(x);
+  }
+  out.set(b.subarray(k), a.length);
+  return out;
+}
+
+/**
+ * A stretch of the segment's own room tone `want` samples long: its trailing
+ * quiet (or, when that is too short, its quietest 100 ms), looped with
+ * equal-power crossfades. Used only when a segment ends with less quiet than
+ * the pause needs; never digital silence.
+ */
+export function roomToneFrom(samples, soundEnd, want, rate = SEGMENT_SAMPLE_RATE, crossfade = JOIN_CROSSFADE_SECONDS) {
+  const xf = Math.round(rate * crossfade);
+  let source = samples.subarray(soundEnd);
+  if (source.length < 5 * xf) {
+    const w = Math.round(rate * 0.1);
+    let best = 0;
+    let bestEnergy = Infinity;
+    for (let s = 0; s + w <= samples.length; s += Math.round(rate * FRAME_SECONDS)) {
+      let e = 0;
+      for (let i = s; i < s + w; i++) e += samples[i] * samples[i];
+      if (e < bestEnergy) { bestEnergy = e; best = s; }
+    }
+    source = samples.subarray(best, best + w);
+  }
+  let tone = Float32Array.from(source);
+  while (tone.length < want + xf) tone = equalPowerCrossfade(tone, source, xf);
+  return tone.subarray(0, want);
+}
+
+/**
+ * A segment trimmed for joining: `lead` seconds of its own quiet before its
+ * first sound (or what it has), and `tail` seconds after its last, extended
+ * from its own room tone when it ends with less.
+ */
+export function trimSegment(samples, { rate = SEGMENT_SAMPLE_RATE, lead = JOIN_LEAD_SECONDS, tail = tailKeepSeconds(), crossfade = JOIN_CROSSFADE_SECONDS } = {}) {
+  const { start, end, threshold } = soundBounds(samples, rate);
+  const leadN = Math.round(rate * lead);
+  const tailN = Math.round(rate * tail);
+  const from = Math.max(0, start - leadN);
+  const have = samples.length - end;
+  let out;
+  if (have >= tailN) {
+    out = samples.slice(from, end + tailN);
+  } else {
+    const kept = samples.slice(from);
+    const xf = Math.min(Math.round(rate * crossfade), have);
+    const extension = roomToneFrom(samples, end, tailN - have + xf, rate, crossfade);
+    out = equalPowerCrossfade(kept, extension, xf);
+  }
+  return { samples: out, soundStart: start - from, soundEnd: end - from, threshold };
+}
+
+/**
+ * Chunk segments joined into one brief. Returns the samples and, for each
+ * join, the time where the two segments meet (the middle of the crossfade),
+ * the quiet between the last sound before it and the first sound after it,
+ * and the pause threshold the two segments used.
+ */
+export function joinSegments(segments, { rate = SEGMENT_SAMPLE_RATE, pause = JOIN_PAUSE_SECONDS, lead = JOIN_LEAD_SECONDS, crossfade = JOIN_CROSSFADE_SECONDS } = {}) {
+  const tail = tailKeepSeconds(pause, lead, crossfade);
+  const trimmed = segments.map((s) => trimSegment(s, { rate, lead, tail, crossfade }));
+  const xf = Math.round(rate * crossfade);
+  let out = trimmed[0].samples;
+  const joins = [];
+  for (let k = 1; k < trimmed.length; k++) {
+    const prev = trimmed[k - 1];
+    const prevStart = out.length - prev.samples.length;
+    const n = Math.min(xf, out.length, trimmed[k].samples.length);
+    const at = out.length - n;
+    joins.push({
+      at: (at + n / 2) / rate,
+      pause_start: (prevStart + prev.soundEnd) / rate,
+      pause_end: (at + trimmed[k].soundStart) / rate,
+      threshold_db: Math.max(prev.threshold, trimmed[k].threshold),
+    });
+    out = equalPowerCrossfade(out, trimmed[k].samples, n);
+  }
+  return { samples: out, joins };
+}
+
+/** Raw 16-bit mono samples of a segment: PCM as sent, or an MP3 decoded once by ffmpeg. */
+export function segmentSamples(audio, format, execImpl = execFileSync) {
+  if (format.startsWith('pcm_')) return pcm16ToFloat(audio);
+  const raw = execImpl('ffmpeg', ['-v', 'error', '-f', 'mp3', '-i', 'pipe:0', '-f', 's16le', '-ac', '1', '-ar', String(SEGMENT_SAMPLE_RATE), 'pipe:1'], { input: audio, maxBuffer: 1 << 30 });
+  return pcm16ToFloat(raw);
+}
+
+/** The joined brief, encoded once by ffmpeg at the output format (e.g. mp3_44100_64). */
+export function encodeOnce(samples, outputFormat, outFile, execImpl = execFileSync) {
+  const [, rate, kbps] = outputFormat.match(/^mp3_(\d+)_(\d+)$/);
+  execImpl('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', String(SEGMENT_SAMPLE_RATE), '-ac', '1', '-i', 'pipe:0', '-ar', rate, '-ac', '1', '-codec:a', 'libmp3lame', '-b:a', `${kbps}k`, outFile], { input: floatToPcm16(samples), maxBuffer: 1 << 30 });
+}
+
+/** The join sidecar beside a brief's MP3, read by check_narration_joins.py. */
+export function joinsPathFor(movementId) {
+  return path.join(audioDir, `${movementId}.joins.json`);
+}
+
+const fmtTime = (secs) => `${Math.floor(secs / 60)}:${String(Math.round(secs % 60)).padStart(2, '0')}`;
+
+/** One line per chunk: its paragraphs, words, estimated time and characters sent. */
+export function describeChunks(requests) {
+  let at = 0;
+  return requests.map((r, i) => {
+    const line = `    chunk ${i + 1}/${requests.length}: paragraphs ${r.first + 1}-${r.last + 1}, ${r.words} words, ~${fmtTime(r.seconds)} (starts ~${fmtTime(at)}), ${r.text.length} chars sent`;
+    at += r.seconds;
+    return line;
+  });
+}
+
+/**
+ * Record one brief in chunks: one request per chunk with its continuity
+ * fields, each segment's credits printed as it lands, then the segments
+ * joined and encoded once. Returns what the manifest and sidecar record.
+ */
+export async function recordChunked(movement, { requests, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, fetchImpl = fetch, execImpl = execFileSync, log = console.log }) {
+  const requestIds = [];
+  const segments = [];
+  let cost = 0;
+  for (let i = 0; i < requests.length; i++) {
+    const r = requests[i];
+    const continuity = continuityFields(r, requestIds, model);
+    const got = await synthesizeWithCost(r.text, { apiKey, voiceId, modelId: model, outputFormat: segmentFormat, voiceSettings, continuity, fetchImpl });
+    requestIds.push(got.requestId);
+    cost += got.cost;
+    log(`    chunk ${i + 1}/${requests.length}: ${movement.id} chars=${r.text.length} format=${segmentFormat} continuity=${Object.keys(continuity).join(',') || '(none)'} cost=${got.cost} request-id=${got.requestId}`);
+    segments.push(segmentSamples(got.audio, segmentFormat, execImpl));
+  }
+  const { samples, joins } = joinSegments(segments);
+  encodeOnce(samples, outputFormat, outFile, execImpl);
+  return { requestIds, cost, joins, seconds: samples.length / SEGMENT_SAMPLE_RATE };
 }
 
 async function run() {
@@ -534,7 +887,14 @@ async function run() {
   const defaultVoiceId = opts.voiceId;
   const formatSent = opts.outputFormat || NARRATION_OUTPUT_FORMAT;
   const tags = opts.people ? { openTag: opts.openTag, closingTag: opts.closingTag, pronunciations: loadPronunciations(), model: opts.model } : {};
-  const requestChars = toGenerate.reduce((sum, m) => sum + requestTextFor(narrationTextFor(m), tags).length, 0);
+  // Each item's requests: its chunks in a chunked run, else the whole brief as one.
+  const requestsFor = new Map(toGenerate.map((m) => {
+    const text = narrationTextFor(m);
+    return [m.id, opts.chunked ? chunkRequestsFor(text, tags) : [{ text: requestTextFor(text, tags) }]];
+  }));
+  const allRequests = [...requestsFor.values()].flat();
+  const requestChars = allRequests.reduce((sum, r) => sum + r.text.length, 0);
+  const contextChars = allRequests.reduce((sum, r) => sum + (r.previous_text || '').length + (r.next_text || '').length, 0);
   const settingsSent = opts.voiceSettings || defaultVoiceSettings;
   const voiceFor = (id) => (opts.people ? opts.personVoiceId : resolveVoiceId(id, { defaultVoiceId }));
   if (!opts.dryRun) {
@@ -549,30 +909,43 @@ async function run() {
       const text = narrationTextFor(m);
       const source = text === m.longDescription ? '' : ' [orientation.story]';
       const why = stale.includes(m.id) ? ' [stale]' : manifest[m.id] ? ' [forced]' : ' [new]';
-      const sent = requestTextFor(text, tags).length;
-      console.log(`  would generate: ${m.id} (${text.length} chars${sent !== text.length ? `, ${sent} with tags` : ''})${why}${distinct}${source}`);
+      const reqs = requestsFor.get(m.id);
+      const sent = reqs.reduce((sum, r) => sum + r.text.length, 0);
+      console.log(`  would generate: ${m.id} (${text.length} chars${sent !== text.length ? `, ${sent} sent` : ''}, ${reqs.length} request${reqs.length === 1 ? '' : 's'})${why}${distinct}${source}`);
+      if (opts.chunked) {
+        console.log(`    ${wordCount(text)} words, ~${fmtTime(speechSeconds(wordCount(text)))} at ${WORDS_PER_MINUTE} words a minute, ${splitParagraphs(text).length} paragraphs, ${reqs.length - 1} join${reqs.length === 2 ? '' : 's'}`);
+        describeChunks(reqs).forEach((line) => console.log(line));
+      }
     });
-    if (requestChars !== totalChars) console.log(`${requestChars} characters with tags`);
+    console.log(`${allRequests.length} requests, ${requestChars} characters sent as text${opts.chunked ? ` (plus ${contextChars} characters of previous_text/next_text context)` : ''}`);
+    if (opts.chunked) console.log(`chunk segments: pcm_44100 if the account tier allows it, chosen at run time; joined with a ${JOIN_PAUSE_SECONDS} s pause and a ${JOIN_CROSSFADE_SECONDS * 1000} ms crossfade, encoded once as ${formatSent}`);
     return;
   }
 
+  const ffmpegVersion = opts.chunked ? requireFfmpeg() : null;
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) throw new Error('ELEVENLABS_API_KEY is not set - see tools/generate_tree_narration.mjs\'s own usage note.');
+  const segment = opts.chunked ? segmentFormatForTier(await fetchSubscriptionTier({ apiKey })) : null;
 
   fs.mkdirSync(audioDir, { recursive: true });
 
   console.log('=== PAID RUN, settings as actually used ===');
-  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap}`);
+  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap} (checked against the ${requestChars} characters sent as text)`);
   if (opts.people) {
     console.log(`person voice id  : ${opts.personVoiceId}   (kind "person", every item)`);
   } else {
     console.log(`default voice id : ${defaultVoiceId}`);
   }
-  console.log(`output format    : ${formatSent}`);
+  console.log(`output format    : ${formatSent}${segment ? `, encoded once by ${ffmpegVersion}` : ''}`);
+  if (segment) console.log(`segment format   : ${segment.format} (${segment.note})`);
   console.log(`model            : ${opts.model}`);
   console.log(`settings         : ${JSON.stringify(settingsSent)}`);
   if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && tags.pronunciations.paragraphPause) || '(none)'}, ${tags.pronunciations.entries.length} respellings`);
-  console.log(`items            : ${toGenerate.length}   characters: ${totalChars} text, ${requestChars} sent`);
+  if (segment) console.log(`joins            : ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade`);
+  console.log(`items            : ${toGenerate.length}   requests: ${allRequests.length}   characters: ${totalChars} text, ${requestChars} sent${segment ? `, ${contextChars} context` : ''}`);
+  toGenerate.forEach((m) => {
+    if (segment) describeChunks(requestsFor.get(m.id)).forEach((line) => console.log(`  ${m.id}${line}`));
+  });
   console.log('===========================================');
 
   let succeeded = 0;
@@ -582,16 +955,32 @@ async function run() {
     try {
       const voiceId = voiceFor(movement.id);
       const text = narrationTextFor(movement);
-      const sent = requestTextFor(text, tags);
-      const { audio, cost, requestId } = await synthesizeWithCost(sent, { apiKey, voiceId, modelId: opts.model, outputFormat: formatSent, voiceSettings: settingsSent });
-      fs.writeFileSync(audioPathFor(movement.id), audio);
-      const entry = { file: `${movement.id}.mp3`, bytes: audio.length, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent };
-      if (opts.people) Object.assign(entry, { charsSent: sent.length, openTag: opts.openTag, closingTag: opts.closingTag, requestId });
+      const reqs = requestsFor.get(movement.id);
+      const sentChars = reqs.reduce((sum, r) => sum + r.text.length, 0);
+      const outFile = audioPathFor(movement.id);
+      let entry;
+      let cost;
+      let requestNote;
+      if (segment) {
+        const done = await recordChunked(movement, { requests: reqs, apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile });
+        cost = done.cost;
+        entry = { file: `${movement.id}.mp3`, bytes: fs.statSync(outFile).size, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent, segmentFormat: segment.format, chunks: reqs.length, requestIds: done.requestIds };
+        fs.writeFileSync(joinsPathFor(movement.id), JSON.stringify({ file: `${movement.id}.mp3`, text_sha256: entry.text_sha256, sample_rate: SEGMENT_SAMPLE_RATE, pause_target: JOIN_PAUSE_SECONDS, crossfade: JOIN_CROSSFADE_SECONDS, seconds: done.seconds, joins: done.joins }, null, 1) + '\n');
+        requestNote = `requests=${reqs.length} request-ids=${done.requestIds.join(',')}`;
+      } else {
+        const got = await synthesizeWithCost(reqs[0].text, { apiKey, voiceId, modelId: opts.model, outputFormat: formatSent, voiceSettings: settingsSent });
+        fs.writeFileSync(outFile, got.audio);
+        cost = got.cost;
+        entry = { file: `${movement.id}.mp3`, bytes: got.audio.length, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent };
+        if (opts.people) entry.requestId = got.requestId;
+        requestNote = `request-id=${got.requestId}`;
+      }
+      if (opts.people) Object.assign(entry, { charsSent: sentChars, openTag: opts.openTag, closingTag: opts.closingTag });
       manifest[movement.id] = entry;
       fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + '\n');
       succeeded++;
       credits += cost;
-      console.log(`  ok: ${movement.id} voice=${voiceId} model=${opts.model} format=${formatSent} settings=${JSON.stringify(settingsSent)} chars=${text.length} sent=${sent.length} cost=${cost} request-id=${requestId}`);
+      console.log(`  ok: ${movement.id} voice=${voiceId} model=${opts.model} format=${formatSent} settings=${JSON.stringify(settingsSent)} chars=${text.length} sent=${sentChars} cost=${cost} ${requestNote}`);
     } catch (err) {
       failed.push({ id: movement.id, error: err.message });
       console.log(`  FAILED: ${movement.id} - ${err.message}`);

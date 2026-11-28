@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'path';
+import fs from 'fs';
+import { splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
 import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory } from './generate_tree_narration.mjs';
 
 function movement(id, overrides = {}) {
@@ -13,7 +15,7 @@ function recorded(m) {
 }
 
 test('parseArgs: defaults with no flags', () => {
-  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null });
+  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false });
 });
 
 test('parseArgs: recognizes every flag', () => {
@@ -33,6 +35,7 @@ test('parseArgs: recognizes every flag', () => {
     outputFormat: null,
     openTag: null,
     closingTag: null,
+    chunked: false,
   });
   const p = parseArgs(['--output-format', 'mp3_44100_128', '--open-tag', '[calmly]', '--closing-tag', '[warmly]']);
   assert.equal(p.outputFormat, 'mp3_44100_128');
@@ -40,6 +43,8 @@ test('parseArgs: recognizes every flag', () => {
   assert.equal(p.closingTag, '[warmly]');
   assert.deepEqual(parseArgs(['--people', '--person-voice-id', 'pv']).people, true);
   assert.deepEqual(parseArgs(['--people', '--person-voice-id', 'pv']).personVoiceId, 'pv');
+  assert.equal(parseArgs(['--chunked']).chunked, true);
+  assert.equal(parseArgs(['--people']).chunked, true, 'every person run records in chunks');
 });
 
 test('parseArgs: rejects an unrecognized argument', () => {
@@ -524,4 +529,175 @@ test('the built worlds that play their brief narrate their census brief and are 
   const other = { id: 'desert-monasticism', longDescription: 'Old text.' };
   assert.equal(narrationTextFor(other, { existsFn: () => true, readFn: story }), 'The world narration.');
   assert.equal(hasOwnWorldStory(other, { existsFn: () => true, readFn: story }), true);
+});
+
+// ---- Chunked recording ----
+
+const RATE = SEGMENT_SAMPLE_RATE;
+
+/** A made-up segment: room tone at about -60 dBFS, a tone at about -20 dBFS, room tone again. */
+function fakeSegment(lead, tone, tail, seed = 1) {
+  let x = seed;
+  const noise = () => { x = (x * 1103515245 + 12345) % 2147483648; return (x / 2147483648 - 0.5) * 0.0034; };
+  const n = Math.round((lead + tone + tail) * RATE);
+  const out = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    const t = i / RATE;
+    out[i] = noise() + (t >= lead && t < lead + tone ? 0.3 * Math.sin(2 * Math.PI * 220 * t) : 0);
+  }
+  return out;
+}
+
+const words = (n, tag = 'w') => Array.from({ length: n }, (_, i) => `${tag}${i}`).join(' ');
+
+test('splitParagraphs: splits on blank lines, as align_tree_narration.py does', () => {
+  assert.deepEqual(splitParagraphs('One.\n\nTwo.\nStill two.\n\nThree.'), ['One.', 'Two.\nStill two.', 'Three.']);
+});
+
+test('chunkParagraphs: a brief under about 2:30 stays one request', () => {
+  const paras = [words(100), words(100), words(150)];
+  assert.ok(speechSeconds(350) <= CHUNK_MAX_SECONDS);
+  assert.deepEqual(chunkParagraphs(paras).map((c) => [c.first, c.last]), [[0, 2]]);
+});
+
+test("chunkParagraphs: Tertullian's 811 words come out as 3 chunks with 2 joins, each under 2:30, breaking only between paragraphs", () => {
+  const census = JSON.parse(fs.readFileSync(path.join(path.dirname(audioDir), '..', '..', 'cic-website/data/world-census.json'), 'utf-8'));
+  const text = census.movements.find((m) => m.id === 'tertullian-s-voice').longDescription;
+  assert.equal(wordCount(text), 811);
+  const paras = splitParagraphs(text);
+  const chunks = chunkParagraphs(paras);
+  assert.equal(chunks.length, 3);
+  assert.equal(chunks[0].first, 0);
+  assert.equal(chunks.at(-1).last, paras.length - 1);
+  for (let i = 1; i < chunks.length; i++) assert.equal(chunks[i].first, chunks[i - 1].last + 1, 'chunks are consecutive whole paragraphs');
+  for (const c of chunks) assert.ok(c.seconds <= CHUNK_MAX_SECONDS, `chunk of ${c.seconds} s`);
+  assert.equal(chunks.reduce((s, c) => s + c.words, 0), 811);
+});
+
+test('chunkParagraphs: picks the boundaries nearest 1:45 a chunk, and never splits a long paragraph', () => {
+  // 7 paragraphs of 65 words (~26 s each): 455 words, so it must break; 4 + 3 paragraphs is nearest the target.
+  const even = chunkParagraphs(Array.from({ length: 7 }, () => words(65)));
+  assert.deepEqual(even.map((c) => c.last - c.first + 1).sort(), [3, 4]);
+  // A 500-word paragraph (over 2:30 on its own) stands alone, whole.
+  const long = chunkParagraphs([words(60), words(500), words(60)]);
+  assert.ok(long.some((c) => c.first === 1 && c.last === 1 && c.words === 500));
+  assert.equal(WORDS_PER_MINUTE, 148);
+});
+
+test('chunkRequestsFor: neighbours as context, tags on the first and last chunk only, respellings everywhere', () => {
+  const p = (tag) => `${words(130, tag)}. Origen wrote.`;
+  const text = [p('a'), p('b'), p('c'), p('d'), p('e'), p('f')].join('\n\n');
+  const pronunciations = { paragraphPause: '[pause]', entries: [{ written: 'Origen', say: 'OR-ih-jen', form: 'respelling' }] };
+  const reqs = chunkRequestsFor(text, { openTag: '[calmly]', closingTag: '[warmly]', pronunciations, model: 'eleven_v3' });
+  assert.ok(reqs.length >= 2);
+  assert.ok(reqs[0].text.startsWith('[calmly] '));
+  assert.ok(!reqs.slice(1).some((r) => r.text.includes('[calmly]')));
+  assert.ok(reqs.at(-1).text.includes('[warmly] OR-ih-jen wrote.'));
+  assert.ok(!reqs.slice(0, -1).some((r) => r.text.includes('[warmly]')));
+  assert.equal(reqs[0].previous_text, null);
+  assert.equal(reqs.at(-1).next_text, null);
+  const untag = (t) => t.replace(/\n\n\[pause\]\n\n/g, '\n\n').replace(/\[(calmly|warmly)\] /g, '');
+  for (let i = 1; i < reqs.length; i++) {
+    assert.ok(!reqs[i].previous_text.includes('['), 'context is untagged');
+    assert.equal(reqs[i].previous_text, untag(reqs[i - 1].text), 'previous_text is the chunk before, respelled');
+    assert.equal(reqs[i - 1].next_text, untag(reqs[i].text), 'next_text is the chunk after, respelled');
+  }
+});
+
+test('continuityFields: previous_text, next_text and up to three previous_request_ids; none on eleven_v3', () => {
+  const r = { previous_text: 'before', next_text: 'after' };
+  assert.deepEqual(continuityFields(r, ['a', 'b', 'c', 'd'], 'eleven_multilingual_v2'), { previous_text: 'before', next_text: 'after', previous_request_ids: ['b', 'c', 'd'] });
+  assert.deepEqual(continuityFields(r, ['a'], 'eleven_v3'), { previous_text: 'before', next_text: 'after' });
+  assert.deepEqual(continuityFields({ previous_text: null, next_text: 'after' }, [], 'eleven_multilingual_v2'), { next_text: 'after' });
+});
+
+test('recordChunked: each request body carries its continuity fields and every other setting unchanged', async () => {
+  const requests = [{ text: 'one', first: 0, last: 0, words: 1, seconds: 1, previous_text: null, next_text: 'two' }, { text: 'two', first: 1, last: 1, words: 1, seconds: 1, previous_text: 'one', next_text: 'three' }, { text: 'three', first: 2, last: 2, words: 1, seconds: 1, previous_text: 'two', next_text: null }];
+  const bodies = [];
+  const urls = [];
+  let n = 0;
+  const fetchImpl = async (url, init) => {
+    urls.push(url);
+    bodies.push(JSON.parse(init.body));
+    n++;
+    const pcm = floatToPcm16(fakeSegment(0.3, 1, 1.2, n));
+    return { ok: true, arrayBuffer: async () => pcm.buffer.slice(pcm.byteOffset, pcm.byteOffset + pcm.length), headers: { get: (h) => ({ 'character-cost': '3', 'request-id': `req${n}` })[h] } };
+  };
+  const encoded = [];
+  const execImpl = (cmd, args, o) => { encoded.push({ cmd, args, bytes: o.input.length }); return Buffer.alloc(0); };
+  const settings = { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true, speed: 1.04 };
+  const out = await recordChunked({ id: 'x' }, { requests, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: settings, outFile: '/nowhere.mp3', fetchImpl, execImpl, log: () => {} });
+  assert.ok(urls.every((u) => u === 'https://api.elevenlabs.io/v1/text-to-speech/pv?output_format=pcm_44100'));
+  assert.deepEqual(bodies[0], { text: 'one', model_id: 'eleven_multilingual_v2', voice_settings: settings, next_text: 'two' });
+  assert.deepEqual(bodies[1], { text: 'two', model_id: 'eleven_multilingual_v2', voice_settings: settings, previous_text: 'one', next_text: 'three', previous_request_ids: ['req1'] });
+  assert.deepEqual(bodies[2], { text: 'three', model_id: 'eleven_multilingual_v2', voice_settings: settings, previous_text: 'two', previous_request_ids: ['req1', 'req2'] });
+  assert.deepEqual(out.requestIds, ['req1', 'req2', 'req3']);
+  assert.equal(out.cost, 9);
+  assert.equal(out.joins.length, 2);
+  assert.equal(encoded.length, 1, 'encoded once');
+  assert.deepEqual(encoded[0].args.slice(-5), ['-codec:a', 'libmp3lame', '-b:a', '64k', '/nowhere.mp3']);
+  assert.ok(encoded[0].args.includes('64k') && encoded[0].args.includes('libmp3lame'));
+});
+
+test('segmentFormatForTier: pcm_44100 on Pro or above, else the highest MP3 the tier allows', () => {
+  assert.equal(segmentFormatForTier('pro').format, 'pcm_44100');
+  assert.equal(segmentFormatForTier('scale').format, 'pcm_44100');
+  assert.equal(segmentFormatForTier('creator').format, 'mp3_44100_192');
+  assert.equal(segmentFormatForTier('starter').format, 'mp3_44100_128');
+  assert.match(segmentFormatForTier('free').note, /fall back to mp3_44100_128/);
+});
+
+test('requireFfmpeg: a missing ffmpeg stops the run', () => {
+  assert.throws(() => requireFfmpeg(() => { throw new Error('ENOENT'); }), /ffmpeg is not installed/);
+  assert.equal(requireFfmpeg(() => 'ffmpeg version 6.1\nmore'), 'ffmpeg version 6.1');
+});
+
+test('tailKeepSeconds: tail + lead - crossfade adds up to the pause', () => {
+  assert.equal(JOIN_PAUSE_SECONDS, 1.04);
+  assert.ok(Math.abs(tailKeepSeconds() + JOIN_LEAD_SECONDS - JOIN_CROSSFADE_SECONDS - JOIN_PAUSE_SECONDS) < 1e-12);
+  assert.ok(Math.abs(tailKeepSeconds(1, 0.05, 0.02) - 0.97) < 1e-12);
+});
+
+test('equalPowerCrossfade: overlaps by n samples with cos/sin gains whose powers sum to 1', () => {
+  const n = 882;
+  const ones = new Float32Array(2000).fill(1);
+  const zeros = new Float32Array(2000);
+  const aOnly = equalPowerCrossfade(ones, zeros, n);
+  const bOnly = equalPowerCrossfade(zeros, ones, n);
+  assert.equal(aOnly.length, 4000 - n);
+  for (let i = 0; i < n; i++) {
+    const ga = aOnly[2000 - n + i];
+    const gb = bOnly[2000 - n + i];
+    assert.ok(Math.abs(ga * ga + gb * gb - 1) < 1e-5);
+  }
+  assert.ok(aOnly[2000 - n] > 0.99 && bOnly[2000 - 1] > 0.99, 'a starts at full, b ends at full');
+});
+
+test('trimSegment: about 50 ms of lead-in, the tail to the pause, and own room tone (never zeros) when the tail is short', () => {
+  const long = fakeSegment(0.4, 1, 1.5);
+  const t = trimSegment(long);
+  assert.equal(t.soundStart, Math.round(RATE * JOIN_LEAD_SECONDS));
+  assert.equal(t.samples.length - t.soundEnd, Math.round(RATE * tailKeepSeconds()));
+  const short = fakeSegment(0.4, 1, 0.2);
+  const s = trimSegment(short);
+  assert.equal(s.samples.length - s.soundEnd, Math.round(RATE * tailKeepSeconds()));
+  const ext = frameLevelsDb(s.samples.subarray(s.soundEnd));
+  assert.ok(Math.min(...ext) > -70, `extension stays room tone, quietest frame ${Math.min(...ext)} dBFS`);
+});
+
+test('joinSegments: the quiet between the last sound and the next is the pause, met in the room tone', () => {
+  const { samples, joins } = joinSegments([fakeSegment(0.4, 1, 1.5, 1), fakeSegment(0.3, 1.2, 0.3, 2), fakeSegment(0.2, 0.8, 1.2, 3)]);
+  assert.equal(joins.length, 2);
+  for (const j of joins) {
+    assert.ok(Math.abs(j.pause_end - j.pause_start - JOIN_PAUSE_SECONDS) < 0.011, `gap ${j.pause_end - j.pause_start}`);
+    assert.ok(j.at > j.pause_start && j.at < j.pause_end, 'the crossfade sits inside the pause');
+  }
+  assert.ok(soundBounds(samples).start > 0);
+  assert.deepEqual(Array.from(pcm16ToFloat(floatToPcm16(Float32Array.from([0, 0.5, -0.5])))), [0, 0.5, -0.5]);
+});
+
+test('describeChunks: one line per chunk with its paragraphs, words and estimated times', () => {
+  const lines = describeChunks([{ first: 0, last: 3, words: 296, seconds: 120, text: 'x'.repeat(10) }, { first: 4, last: 5, words: 148, seconds: 60, text: 'y' }]);
+  assert.equal(lines[0], '    chunk 1/2: paragraphs 1-4, 296 words, ~2:00 (starts ~0:00), 10 chars sent');
+  assert.equal(lines[1], '    chunk 2/2: paragraphs 5-6, 148 words, ~1:00 (starts ~2:00), 1 chars sent');
 });
