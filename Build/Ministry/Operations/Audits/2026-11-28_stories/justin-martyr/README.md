@@ -31,6 +31,8 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 
 ## Open items
 
+- After the Justin and Bardaisan release has merged, in this session (Mark, 2026-11-28, relayed by the manager): "Record, cap 4,500 (Recommended)", the House Church re-recording that Open-Gaps 454 tracks. One paid run for `post-apostolic-house-church` only, the "A council or a tradition" command in `Brief-Kit/Recording_Settings.md` word for word, `--char-cap 4500`, `--approved-run` quoting Mark's words; balance read before and after; printed settings checked against that page; then `python Build/tools/align_tree_narration.py --only post-apostolic-house-church` with `--check` listing nothing stale. Not shipped: the file path and printed settings go to the manager for Mark's ear. Stop at the cap, a missing key or voice, without retry. Open-Gaps 454 closes only on Mark's approval by ear. Left for a fresh session if it would cross $20 or 150,000 tokens.
+
 - The kit's planted-detail guard ("In every batch…") is not run: this session runs Justin alone as the first trial, not a batch.
 
 - The heart and length, to Mark through the manager.
