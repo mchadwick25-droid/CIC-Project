@@ -1033,9 +1033,24 @@
  },
  "latin-pastoral-congregational-christianity": {
   "file": "latin-pastoral-congregational-christianity.mp3",
-  "bytes": 696781,
-  "md5": "08ad18e53c1c3de51dd880c6bd079435",
-  "text_sha256": "f7c514550dc0764ce7065e789bbd6ebed32a46fa182711646cd69003cf254f92"
+  "bytes": 2633604,
+  "chars": 4347,
+  "text_sha256": "7145b96a4ee95d827eea7d22d3a59219464c2508e27c5fc11beaebd8bae0f6df",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "kX5O1cfk1RiDuVsExd0f",
+  "attempts": 1,
+  "credits": 2108,
+  "gainDb": 0,
+  "targetLufs": -23.5
  },
  "latter-day-saints-lds": {
   "file": "latter-day-saints-lds.mp3",
@@ -4658,5 +4673,68 @@
   "openTag": null,
   "closingTag": null,
   "requestId": "GJKG8yvYY6XVZVuTc9Jv"
+ },
+ "post-apostolic-house-church": {
+  "file": "post-apostolic-house-church.mp3",
+  "bytes": 2313239,
+  "chars": 3838,
+  "text_sha256": "b29e451c5b5d1ddf938c77b98adf3d2cd72825cbc69121393ac017cb4b2021f2",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "RJ1V0Ylr8jUmxlGHJqCu",
+  "attempts": 1,
+  "credits": 1861,
+  "gainDb": 0,
+  "targetLufs": -23.5
+ },
+ "alexandria-catechetical": {
+  "file": "alexandria-catechetical.mp3",
+  "bytes": 2153578,
+  "chars": 3565,
+  "text_sha256": "514c42dd66037eed1dffb59dc90ce80514d9c07dd5a17c8806afbb00edfda224",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "W2PC9CubhV5Scmk1l89t",
+  "attempts": 1,
+  "credits": 1728,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
+ },
+ "syriac-edessa-nisibis": {
+  "file": "syriac-edessa-nisibis.mp3",
+  "bytes": 2216272,
+  "chars": 3610,
+  "text_sha256": "859e3ed96e6465d94fb2ed3d192628b5a55d4ba70584416f701ac33c917ed22d",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "0WgwWRW3yYqwWlawpJOX",
+  "attempts": 1,
+  "credits": 1750,
+  "gainDb": 0,
+  "targetLufs": -23.5
  }
 }
