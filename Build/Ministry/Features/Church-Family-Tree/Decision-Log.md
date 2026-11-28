@@ -6638,3 +6638,20 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 9. Ending on the opening image is allowed: it retells no event, so it is not a jump back. Lives: Part 1, Craft, "In a narrated story"; bar 13 points to it.
 
 **Also.** The grade's scripts (`grade.py`, `grade_whole.py`, `merge.py`) are copied into `Brief-Kit/checks/` with only their paths changed: each runs on a story's grade folder given on the command line, and each finding carries its bar number. Their weights are unchanged. Stage Two Kit, section 5 now points to them. The blind comparison works when an outline has no Leave out list, as the Ephrem sample's has none; the sample stays frozen.
+
+## 2026-11-28 — The people and stories voice: Alice, speed 0.95, 128 kbps (Mark)
+
+**Why.** Sally Ford, chosen earlier the same day ("The people and stories voice: Sally Ford, speed 1.04", 2026-11-28), did not hold over a whole brief. Her voice fell flat after about 3 minutes: measured on Tertullian's brief, her loudness ran from about −25 LUFS down to −37 LUFS, and her median pitch fell from about 170 Hz to 112 to 129 Hz. Recording in chunks of about two minutes caught one such drop but left joins. Neo was passed over: 64% of her speech energy sits above 8 kHz.
+
+**Decided (Mark, 2026-11-28).** On the speed: "lets try .95". After hearing the full-length trial of Tertullian's brief in Alice at 128 kbps: "yes this works great, lets go with this". On loudness: "i don't want one louder than the other".
+
+1. People briefs and documented stories are recorded in Alice (`Xb7hH8MSUJpSbSDYk0k2`, an ElevenLabs studio voice), model `eleven_multilingual_v2`, output `mp3_44100_128`, voice settings stability 0.95, similarity 0.68, style 0, speaker boost on, speed 0.95. Sally Ford is no longer the people and stories voice. Daniel keeps tradition and council briefs.
+2. Each brief is recorded as one request, so it has no joins. Every minute of it is checked against Alice's reference, −22.1 LUFS and 208 Hz. If any minute is more than 4 dB quieter or 10% lower in pitch, the whole brief is recorded again, up to 3 attempts, each counted against the run's cap. With no passing attempt nothing is written. The chunked mode stays in the tool behind `--chunked`, off by default.
+3. Every recording, person or tradition, is brought to −23.5 LUFS, Daniel's measured level (his tradition recordings read −23.2 to −23.7 LUFS), by one linear gain before its single encode, held so its true peak stays at or below −1 dBTP. No dynamic loudness normalization. Recordings already made stay as they are, the older Neo ones included (−24.8 to −25.8 LUFS), since raising them would mean encoding them again.
+4. The trial take is Tertullian's recording. It was encoded once from its lossless PCM at 128 kbps, after a gain of −1.4 dB, and reads −23.5 LUFS.
+
+**The trial.** Tertullian's brief, 4,576 characters, the census text word for word, in one request at speed 0.95. Measured minute by minute: −22.0 to −22.3 LUFS, median pitch 204 to 213 Hz, inflection 4.2 to 4.7, 151 words a minute, 5:22 in all. It cost 2,219 credits.
+
+**Metered spend on voice tests today.** Sally Ford 2,219 + 2,217; Neo 2,219 + 710; Alice 1,065 + 2,219 + 2,219. In all 12,868 credits, from the character-cost headers.
+
+**Records.** `Brief-Kit/Recording_Settings.md` (the person command and the loudness target), `Build/tools/generate_tree_narration.mjs`, `Build/tools/check_narration_chunk.py --per-minute`, `Build/tools/tree-narration-voice-references.json`.

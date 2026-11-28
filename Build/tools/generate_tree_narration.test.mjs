@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import path from 'path';
 import fs from 'fs';
 import os from 'os';
-import { pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
+import { levelAndEncode, parseEbur128Summary, LOUDNESS_TARGET_LUFS, MAX_BRIEF_ATTEMPTS, recordWhole, wholeManifestEntry, describeGain, pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
 import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory } from './generate_tree_narration.mjs';
 
 function movement(id, overrides = {}) {
@@ -46,7 +46,8 @@ test('parseArgs: recognizes every flag', () => {
   assert.deepEqual(parseArgs(['--people', '--person-voice-id', 'pv']).people, true);
   assert.deepEqual(parseArgs(['--people', '--person-voice-id', 'pv']).personVoiceId, 'pv');
   assert.equal(parseArgs(['--chunked']).chunked, true);
-  assert.equal(parseArgs(['--people']).chunked, true, 'every person run records in chunks');
+  assert.equal(parseArgs(['--people']).chunked, false, 'a person run records each brief in one piece unless --chunked');
+  assert.equal(parseArgs(['--people', '--chunked']).chunked, true);
 });
 
 test('parseArgs: rejects an unrecognized argument', () => {
@@ -628,7 +629,7 @@ test('recordChunked: each request body carries its continuity fields and every o
   const encoded = [];
   const execImpl = (cmd, args, o) => { encoded.push({ cmd, args, bytes: o.input.length }); return Buffer.alloc(0); };
   const settings = { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true, speed: 1.04 };
-  const out = await recordChunked({ id: 'x' }, { requests, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: settings, outFile: '/nowhere.mp3', cacheRoot: tmpCache(), voiceReferences: {}, checkImpl: () => UNGATED, fetchImpl, execImpl, log: () => {} });
+  const out = await recordChunked({ id: 'x' }, { requests, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: settings, outFile: '/nowhere.mp3', cacheRoot: tmpCache(), checkImpl: () => UNGATED, levelImpl: LEVEL, fetchImpl, execImpl, log: () => {} });
   assert.ok(urls.every((u) => u === 'https://api.elevenlabs.io/v1/text-to-speech/pv?output_format=pcm_44100'));
   assert.deepEqual(bodies[0], { text: 'one', model_id: 'eleven_multilingual_v2', voice_settings: settings, next_text: 'two' });
   assert.deepEqual(bodies[1], { text: 'two', model_id: 'eleven_multilingual_v2', voice_settings: settings, previous_text: 'one', next_text: 'three', previous_request_ids: ['req1'] });
@@ -737,13 +738,23 @@ const threeRequests = () => [
 ];
 const CHUNK_SETTINGS = { stability: 0.95, similarity_boost: 0.68, style: 0, use_speaker_boost: true, speed: 1.04 };
 const REFS = { pv: { integrated_lufs: -25.2, median_f0_hz: 175.5 } };
-const baseOpts = (over = {}) => ({ apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: CHUNK_SETTINGS, outFile: '/nowhere.mp3', voiceReferences: REFS, execImpl: noEncode, log: () => {}, ...over });
+/** Loudness measures for tests: the encoded level reads -24.0 LUFS, -3 dBTP; the delivered file -23.5 LUFS. */
+const LEVEL = { measureEncoded: () => ({ lufs: -24, true_peak_dbtp: -3 }), measureFile: () => ({ lufs: -23.5, true_peak_dbtp: -2.5 }) };
+const baseOpts = (over = {}) => ({ apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_64', voiceSettings: CHUNK_SETTINGS, outFile: '/nowhere.mp3', execImpl: noEncode, levelImpl: LEVEL, log: () => {}, ...over });
 
 test('the voice references: Sally Ford at -25.2 LUFS and 175.5 Hz, with their source named in the JSON', () => {
   const refs = loadVoiceReferences();
   assert.equal(refs.kBag1HOZlaVBH7ICPE8x.integrated_lufs, -25.2);
   assert.equal(refs.kBag1HOZlaVBH7ICPE8x.median_f0_hz, 175.5);
   assert.match(refs.kBag1HOZlaVBH7ICPE8x.measured_from, /tertullian-s-voice/);
+});
+
+test('the voice references: Alice at -22.1 LUFS and 208 Hz, measured from the Tertullian take', () => {
+  const alice = loadVoiceReferences().Xb7hH8MSUJpSbSDYk0k2;
+  assert.equal(alice.name, 'Alice');
+  assert.equal(alice.integrated_lufs, -22.1);
+  assert.equal(alice.median_f0_hz, 208);
+  assert.match(alice.measured_from, /tertullian-s-voice/);
 });
 
 test('recordChunk: a failing chunk is requested again with the same text, settings and continuity fields', async () => {
@@ -843,7 +854,7 @@ test('assembleBrief: each chunk gets its own gain before the joins, and the brie
   const loud = fakeSegment(0.3, 1, 1.2, 2);
   const encoded = [];
   const execImpl = (cmd, args, o) => { encoded.push(pcm16ToFloat(o.input)); return Buffer.alloc(0); };
-  const out = assembleBrief([{ samples: quiet, check: { lufs: -31.2, true_peak_dbtp: -12 } }, { samples: loud, check: { lufs: -25.2, true_peak_dbtp: -6 } }], { targetLufs: -25.2, outputFormat: 'mp3_44100_64', outFile: '/nowhere.mp3', execImpl });
+  const out = assembleBrief([{ samples: quiet, check: { lufs: -31.2, true_peak_dbtp: -12 } }, { samples: loud, check: { lufs: -25.2, true_peak_dbtp: -6 } }], { targetLufs: -25.2, outputFormat: 'mp3_44100_64', outFile: '/nowhere.mp3', execImpl, levelImpl: { measureEncoded: () => ({ lufs: -25.2, true_peak_dbtp: -6 }), measureFile: () => ({ lufs: -23.5, true_peak_dbtp: -4.3 }) } });
   assert.equal(encoded.length, 1);
   assert.ok(Math.abs(out.gains[0].gainDb - 6) < 1e-12 && out.gains[1].gainDb === 0);
   const peak = (x, a, b) => Math.max(...Array.from(x.subarray(a, b), Math.abs));
@@ -851,6 +862,7 @@ test('assembleBrief: each chunk gets its own gain before the joins, and the brie
   const before = peak(encoded[0], 0, j);
   const after = peak(encoded[0], j, encoded[0].length);
   assert.ok(Math.abs(before / after - 10 ** (6 / 20) * 0.5) < 0.01, `the quiet chunk was lifted by 6 dB to match: ${before} vs ${after}`);
+  assert.ok(Math.abs(out.level.gain.gainDb - 1.7) < 1e-12, 'then the joined brief, read at -25.2 LUFS as encoded, comes up 1.7 dB to -23.5');
 });
 
 test('the join sidecar lives in the segment cache, not on the site', () => {
@@ -912,10 +924,109 @@ test('--retake-chunk: a cache miss or a changed text or setting stops before any
 });
 
 test('parseArgs: --retake-chunk needs a chunked run naming one brief, and implies --force', () => {
-  const p = parseArgs(['--people', '--only', 'tertullian-s-voice', '--retake-chunk', '2']);
+  const p = parseArgs(['--people', '--chunked', '--only', 'tertullian-s-voice', '--retake-chunk', '2']);
   assert.equal(p.retakeChunk, 2);
   assert.equal(p.force, true);
-  assert.throws(() => parseArgs(['--people', '--only', 'a,b', '--retake-chunk', '2']), /exactly one brief/);
+  assert.throws(() => parseArgs(['--people', '--chunked', '--only', 'a,b', '--retake-chunk', '2']), /exactly one brief/);
   assert.throws(() => parseArgs(['--only', 'a', '--retake-chunk', '2']), /needs a chunked run/);
-  assert.throws(() => parseArgs(['--people', '--only', 'a', '--retake-chunk', '0']), /chunk number from 1/);
+  assert.throws(() => parseArgs(['--people', '--only', 'a', '--retake-chunk', '2']), /needs a chunked run/, 'a person run is one piece unless --chunked');
+  assert.throws(() => parseArgs(['--people', '--chunked', '--only', 'a', '--retake-chunk', '0']), /chunk number from 1/);
+});
+
+// ---- One-piece recording and the loudness target (Mark, 2026-11-28) ----
+
+const ALICE_REFS = { integrated_lufs: -22.1, median_f0_hz: 208 };
+const minutes = (...rows) => {
+  const ms = rows.map(([lufs, f0], i) => ({ minute: i + 1, start: i * 60, end: (i + 1) * 60, ...report(lufs, f0, { ref: ALICE_REFS }) }));
+  const failing = ms.filter((m) => !m.pass);
+  return { lufs: -21.7, true_peak_dbtp: -1.5, f0_median_hz: 208, gated: true, pass: failing.length === 0, score: Math.max(...ms.map((m) => m.score)), reasons: failing.map((m) => `minute ${m.minute}: ${m.reasons.join(', ')}`), minutes: ms };
+};
+const ENCODED_ALICE = { measureEncoded: () => ({ lufs: -22.1, true_peak_dbtp: -1.5 }), measureFile: () => ({ lufs: -23.5, true_peak_dbtp: -2.9 }) };
+const wholeOpts = (over = {}) => ({ request: { text: 'the whole brief' }, apiKey: 'k', voiceId: 'pv', model: 'eleven_multilingual_v2', segmentFormat: 'pcm_44100', outputFormat: 'mp3_44100_128', voiceSettings: CHUNK_SETTINGS, outFile: '/nowhere.mp3', execImpl: noEncode, levelImpl: ENCODED_ALICE, log: () => {}, ...over });
+
+test('LOUDNESS_TARGET_LUFS is Daniel\'s measured level, -23.5 LUFS', () => {
+  assert.equal(LOUDNESS_TARGET_LUFS, -23.5);
+  assert.equal(MAX_BRIEF_ATTEMPTS, 3);
+});
+
+test('loudnessGain to the target: the gain is the target minus the measured loudness, clamped at -1 dBTP true peak', () => {
+  const alice = loudnessGain({ lufs: -22.1, truePeak: -1.5, targetLufs: LOUDNESS_TARGET_LUFS });
+  assert.ok(Math.abs(alice.gainDb + 1.4) < 1e-12 && !alice.clamped, 'Alice comes down 1.4 dB');
+  assert.ok(Math.abs(alice.linear - 10 ** (-1.4 / 20)) < 1e-12);
+  const neo = loudnessGain({ lufs: -25.8, truePeak: -6, targetLufs: LOUDNESS_TARGET_LUFS });
+  assert.ok(Math.abs(neo.gainDb - 2.3) < 1e-12 && !neo.clamped, 'a quieter take is lifted 2.3 dB');
+  const tight = loudnessGain({ lufs: -26.5, truePeak: -2, targetLufs: LOUDNESS_TARGET_LUFS });
+  assert.ok(tight.clamped, 'a 3 dB lift would put the peak at +1 dBTP');
+  assert.ok(Math.abs(tight.gainDb - 1) < 1e-12, 'held to -1 - (-2) = 1 dB');
+  assert.ok(-2 + tight.gainDb <= TRUE_PEAK_CEILING_DBTP + 1e-12);
+  assert.equal(describeGain({ lufs: -26.5, true_peak_dbtp: -2 }, tight, null), 'measured -26.5 LUFS, true peak -2.0 dBTP; gain +1.00 dB toward -23.5 LUFS (held to keep the true peak at or below -1 dBTP); result -25.5 LUFS, true peak -1.0 dBTP');
+});
+
+test('recordWhole: one request for the whole brief, gained to the target and encoded once from the PCM', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  const encoded = [];
+  const lines = [];
+  const execImpl = (cmd, args, o) => { encoded.push({ args, samples: pcm16ToFloat(o.input) }); return Buffer.alloc(0); };
+  const got = await recordWhole({ id: 'p' }, wholeOpts({ fetchImpl, execImpl, log: (l) => lines.push(l), checkImpl: () => minutes([-22, 210], [-22.3, 204]) }));
+  assert.equal(calls.length, 1);
+  assert.deepEqual(calls[0], { text: 'the whole brief', model_id: 'eleven_multilingual_v2', voice_settings: CHUNK_SETTINGS }, 'no continuity fields: there are no joins');
+  assert.equal(encoded.length, 1, 'encoded once');
+  assert.deepEqual(encoded[0].args.slice(-5), ['-codec:a', 'libmp3lame', '-b:a', '128k', '/nowhere.mp3']);
+  assert.ok(Math.abs(got.gain.gainDb - (-23.5 - -22.1)) < 1e-12, 'the gain is worked out from the level as the output format reads it');
+  const raw = pcm16ToFloat(floatToPcm16(fakeSegment(0.3, 1, 1.2, 1)));
+  const peak = (x) => Math.max(...Array.from(x, Math.abs));
+  assert.ok(Math.abs(peak(encoded[0].samples) / peak(raw) - got.gain.linear) < 0.01, 'the one linear gain is applied before the encode');
+  assert.ok(lines.some((l) => /minute 2 1:00-2:00: LUFS -22\.3 F0 204\.0 Hz pass/.test(l)), 'each minute is printed');
+  assert.ok(lines.some((l) => /as mp3_44100_128: measured -22\.1 LUFS, true peak -1\.5 dBTP; gain -1\.40 dB toward -23\.5 LUFS; result -23\.5 LUFS, true peak -2\.9 dBTP/.test(l)), 'the measured loudness, the gain and the measured result are printed');
+});
+
+test('recordWhole: a failing minute retakes the whole brief; the passing attempt is kept', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  const got = await recordWhole({ id: 'p' }, wholeOpts({ fetchImpl, checkImpl: sequence(minutes([-22, 208], [-37, 120]), minutes([-22.1, 208], [-22.2, 206])) }));
+  assert.equal(calls.length, 2);
+  assert.deepEqual(calls[0], calls[1], 'the retake is the same request');
+  assert.equal(got.kept.requestId, 'req2');
+  assert.equal(got.attempts, 2);
+  assert.equal(got.cost, 20);
+});
+
+test('recordWhole: three failing attempts write nothing and report the credits spent; each counts against the cap', async () => {
+  const { calls, fetchImpl } = fakeFetch();
+  const encoded = [];
+  const bad = () => minutes([-22, 208], [-30, 150]);
+  await assert.rejects(
+    recordWhole({ id: 'p' }, wholeOpts({ fetchImpl, execImpl: (c, a, o) => { encoded.push(o); return Buffer.alloc(0); }, checkImpl: bad })),
+    (err) => /p failed the minute-by-minute voice check on all 3 attempts.*no file written/.test(err.message) && err.cost === 30,
+  );
+  assert.equal(calls.length, 3);
+  assert.equal(encoded.length, 0, 'nothing encoded, nothing written');
+  const capped = fakeFetch();
+  const budget = { cap: 40, used: 0 };
+  await assert.rejects(recordWhole({ id: 'p' }, wholeOpts({ fetchImpl: capped.fetchImpl, budget, checkImpl: bad })), (err) => err instanceof CharCapReached && err.cost === 20);
+  assert.equal(capped.calls.length, 2, 'the third attempt (15 more characters, 45 > 40) was never sent');
+  assert.equal(budget.used, 30);
+});
+
+test('wholeManifestEntry: voice, model, formats, settings, fingerprint, characters, credits and gain', () => {
+  const text = 'One.\n\nTwo.';
+  assert.deepEqual(wholeManifestEntry({ id: 'p', text, bytes: 9, voiceId: 'pv', model: 'm', outputFormat: 'mp3_44100_128', voiceSettings: CHUNK_SETTINGS, segmentFormat: 'pcm_44100', requestId: 'r', attempts: 1, credits: 2219, gainDb: -1.8049 }), {
+    file: 'p.mp3', bytes: 9, chars: text.length, text_sha256: narrationFingerprint(text), voiceId: 'pv', model: 'm', outputFormat: 'mp3_44100_128', voiceSettings: CHUNK_SETTINGS, segmentFormat: 'pcm_44100', requestId: 'r', attempts: 1, credits: 2219, gainDb: -1.8, targetLufs: -23.5,
+  });
+});
+
+test('levelAndEncode: measured as the output format reads it, one gain, one encode, the delivered file measured', () => {
+  const encoded = [];
+  const execImpl = (cmd, args, o) => { encoded.push(pcm16ToFloat(o.input)); return Buffer.alloc(0); };
+  const x = Float32Array.from([0.5, -0.25, 0.1]);
+  const out = levelAndEncode(x, 'mp3_44100_128', '/nowhere.mp3', { execImpl, measureEncoded: (s, f) => { assert.equal(f, 'mp3_44100_128'); return { lufs: -21.5, true_peak_dbtp: -1.2 }; }, measureFile: (f) => { assert.equal(f, '/nowhere.mp3'); return { lufs: -23.5, true_peak_dbtp: -3.2 }; } });
+  assert.ok(Math.abs(out.gain.gainDb + 2) < 1e-12 && !out.gain.clamped);
+  assert.equal(encoded.length, 1, 'the delivered file is one encode');
+  assert.ok(Math.abs(encoded[0][0] - 0.5 * 10 ** (-2 / 20)) < 1e-4, 'of the PCM with the one linear gain');
+  assert.deepEqual(out.result, { lufs: -23.5, true_peak_dbtp: -3.2 });
+});
+
+test('parseEbur128Summary: reads I and the true peak from the summary, not the running lines', () => {
+  const stderr = '[Parsed_ebur128_0] t: 0.1 TARGET:-23 LUFS M:-20 S:-20 I: -19.0 LUFS\n[Parsed_ebur128_0] Summary:\n\n  Integrated loudness:\n    I:         -22.1 LUFS\n    Threshold: -32.4 LUFS\n\n  True peak:\n    Peak:       -1.5 dBFS\n';
+  assert.deepEqual(parseEbur128Summary(stderr), { lufs: -22.1, true_peak_dbtp: -1.5 });
+  assert.throws(() => parseEbur128Summary('nothing'), /no summary/);
 });

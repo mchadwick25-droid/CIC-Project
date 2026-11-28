@@ -82,6 +82,31 @@ class ChunkCheck(unittest.TestCase):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", str(write_pcm(self.dir / "w.pcm", voiced(175.5, self.amp))), str(wav)], check=True)
         self.assertTrue(c.check(wav, "ref-voice", references=REFS)["pass"])
 
+    def test_per_minute_fails_a_brief_whose_one_minute_drops(self):
+        good = voiced(175.5, self.amp, 60.0)
+        drop = voiced(150, self.amp * 10 ** (-6 / 20), 60.0)
+        tail = voiced(175.5, self.amp, 25.0)
+        r = c.check(write_pcm(self.dir / "brief.pcm", np.concatenate([good, drop, tail])), "ref-voice", references=REFS, by_minute=True)
+        self.assertEqual([(m["start"], m["end"]) for m in r["minutes"]], [(0, 60), (60, 120), (120, 145)])
+        self.assertEqual([m["pass"] for m in r["minutes"]], [True, False, True])
+        self.assertFalse(r["pass"])
+        self.assertTrue(all(reason.startswith("minute 2 (1:00-2:00)") for reason in r["reasons"]))
+        self.assertEqual(r["score"], max(m["score"] for m in r["minutes"]))
+        f = write_pcm(self.dir / "brief2.pcm", np.concatenate([good, drop, tail]))
+        self.assertEqual(c.main([str(f), "--voice-id", "ref-voice", "--references", str(self.refs_file), "--per-minute"]), 1)
+
+    def test_per_minute_passes_a_steady_brief(self):
+        r = c.check(write_pcm(self.dir / "steady.pcm", voiced(175.5, self.amp, 130.0)), "ref-voice", references=REFS, by_minute=True)
+        self.assertTrue(r["pass"])
+        self.assertEqual(len(r["minutes"]), 2, "a last 10 s joins the minute before it")
+
+
+class Windows(unittest.TestCase):
+    def test_minutes_with_a_short_tail_joined(self):
+        self.assertEqual(c.minute_windows(321.6), [(0, 60), (60, 120), (120, 180), (180, 240), (240, 300), (300, 321.6)])
+        self.assertEqual(c.minute_windows(130.0), [(0, 60), (60, 130.0)])
+        self.assertEqual(c.minute_windows(45.0), [(0, 45.0)])
+
 
 class Judge(unittest.TestCase):
     def test_score_is_each_deviation_over_its_threshold_added(self):
@@ -94,6 +119,8 @@ class Judge(unittest.TestCase):
         sally = refs["kBag1HOZlaVBH7ICPE8x"]
         self.assertEqual((sally["integrated_lufs"], sally["median_f0_hz"]), (-25.2, 175.5))
         self.assertTrue(sally["measured_from"])
+        alice = refs["Xb7hH8MSUJpSbSDYk0k2"]
+        self.assertEqual((alice["integrated_lufs"], alice["median_f0_hz"]), (-22.1, 208))
 
 
 if __name__ == "__main__":

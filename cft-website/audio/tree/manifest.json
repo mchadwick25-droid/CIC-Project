@@ -1750,27 +1750,26 @@
  },
  "tertullian-s-voice": {
   "file": "tertullian-s-voice.mp3",
-  "bytes": 2720331,
+  "bytes": 5146793,
   "chars": 4576,
   "text_sha256": "0c1824cd162c34a4ab0943b440228d5362c6cc3c251e577986d2c13136d2a42a",
-  "voiceId": "kBag1HOZlaVBH7ICPE8x",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true,
-   "speed": 1.04
+   "speed": 0.95
   },
   "segmentFormat": "pcm_44100",
-  "chunks": 3,
-  "requestIds": [
-   "yCrg1ZMiHYDUgQMmhn4D",
-   "zXNMqu2oFc9AYm9OOc0O",
-   "P30VWfR41YOsMqtTTbJe"
-  ],
-  "charsSent": 4572,
+  "requestId": "0PJV52OUv3Vb5E9w2KcM",
+  "attempts": 1,
+  "credits": 2219,
+  "gainDb": -1.4,
+  "targetLufs": -23.5,
+  "charsSent": 4576,
   "openTag": null,
   "closingTag": null
  },

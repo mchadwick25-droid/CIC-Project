@@ -135,9 +135,17 @@
  * to the reference is kept. A chunk with no passing attempt writes no file for
  * its brief. Each attempt's characters count against --char-cap before it is
  * requested. Before the joins, each kept chunk gets one linear gain that brings
- * its integrated loudness to the reference, held so its true peak stays at or
- * below TRUE_PEAK_CEILING_DBTP. A voice with no reference is measured and
- * reported, not gated, and its chunks are not gain-matched.
+ * its integrated loudness to LOUDNESS_TARGET_LUFS, held so its true peak stays
+ * at or below TRUE_PEAK_CEILING_DBTP. A voice with no reference is measured and
+ * reported, not gated.
+ *
+ * Loudness: every recording, chunked, one-piece, person or tradition, gets one
+ * linear gain to LOUDNESS_TARGET_LUFS before its single encode, held so its true
+ * peak stays at or below TRUE_PEAK_CEILING_DBTP. No dynamic loudness
+ * normalization is applied. Every recording is therefore requested as PCM (or
+ * the tier's highest MP3), and its level is measured as the output format reads
+ * it (a trial encode, measured and deleted); the gained PCM is then encoded
+ * once, and the delivered file is measured and printed.
  *
  * Segment cache: each kept chunk's PCM (16-bit mono at SEGMENT_SAMPLE_RATE, as
  * received, before its gain) is saved with its measures, text hash, settings
@@ -891,8 +899,15 @@ export const chunkCheckScript = path.join(__dirname, 'check_narration_chunk.py')
 export const MAX_CHUNK_ATTEMPTS = 3;
 /** A one-piece brief with a failing minute is requested again up to this many attempts in all. */
 export const MAX_BRIEF_ATTEMPTS = 3;
-/** The gain that matches a chunk's loudness never lifts its true peak above this. */
+/** The gain that brings a recording to the loudness target never lifts its true peak above this. */
 export const TRUE_PEAK_CEILING_DBTP = -1;
+/**
+ * Every recording, person or tradition, is brought to this integrated loudness
+ * (ffmpeg ebur128) by one linear gain before its single encode, so no recording
+ * plays louder than another (Mark, 2026-11-28). It is Daniel's measured level:
+ * his six tradition recordings read -23.2 to -23.7 LUFS.
+ */
+export const LOUDNESS_TARGET_LUFS = -23.5;
 
 /** Voice id -> { integrated_lufs, median_f0_hz, measured_from }, as check_narration_chunk.py reads them. */
 export function loadVoiceReferences(file = voiceReferencesPath) {
@@ -965,8 +980,66 @@ export function loudnessGain({ lufs, truePeak, targetLufs, ceiling = TRUE_PEAK_C
   return { gainDb, linear: 10 ** (gainDb / 20), clamped: room < want, matched: true };
 }
 
+const signedDb = (v) => `${v >= 0 ? '+' : ''}${v.toFixed(2)} dB`;
+/**
+ * The line a run prints for one recording's gain: the level measured, the gain
+ * applied, and the result (as measured from the delivered file when given,
+ * else as the arithmetic predicts).
+ */
+export function describeGain(measured, gain, result = null, targetLufs = LOUDNESS_TARGET_LUFS) {
+  const after = result || { lufs: measured.lufs + gain.gainDb, true_peak_dbtp: measured.true_peak_dbtp + gain.gainDb };
+  return `measured ${fmtNum(measured.lufs)} LUFS, true peak ${fmtNum(measured.true_peak_dbtp)} dBTP; gain ${signedDb(gain.gainDb)} toward ${targetLufs} LUFS${gain.clamped ? ` (held to keep the true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP)` : ''}; result ${fmtNum(after.lufs)} LUFS, true peak ${fmtNum(after.true_peak_dbtp)} dBTP`;
+}
+
 export function applyGain(samples, linear) {
   return linear === 1 ? samples : Float32Array.from(samples, (v) => v * linear);
+}
+
+/** Integrated loudness (LUFS) and true peak (dBTP) from ffmpeg ebur128's summary, as check_narration_chunk.py reads them. */
+export function parseEbur128Summary(stderr) {
+  const summary = stderr.slice(stderr.lastIndexOf('Summary:'));
+  const i = summary.match(/I:\s+(-?[\d.]+|-inf) LUFS/);
+  const tp = summary.match(/True peak:\s+Peak:\s+(-?[\d.]+|-inf) dBFS/);
+  if (!i || !tp) throw new Error('ffmpeg ebur128 printed no summary');
+  return { lufs: Number(i[1]), true_peak_dbtp: Number(tp[1]) };
+}
+
+/** A file's integrated loudness and true peak, by ffmpeg ebur128. */
+export function measureFileLoudness(file, spawnImpl = spawnSync) {
+  const r = spawnImpl('ffmpeg', ['-nostdin', '-v', 'info', '-i', file, '-af', 'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf-8', maxBuffer: 1 << 30 });
+  if (r.error || r.status !== 0) throw new Error(`ffmpeg could not measure ${file}: ${(r.stderr || '').slice(-300)}`);
+  return parseEbur128Summary(r.stderr);
+}
+
+/**
+ * Samples' loudness and true peak as the delivered file will read: encoded at
+ * the output format into a temporary file that is measured and deleted. The
+ * MP3 encoder reads a little quieter than its PCM (Tertullian's Alice take:
+ * -21.7 LUFS as PCM, -22.1 as 128 kbps MP3), so the gain is worked out from
+ * the encoded level; the delivered file is still one encode of the PCM.
+ */
+export function measureEncodedLoudness(samples, outputFormat, { execImpl = execFileSync, spawnImpl = spawnSync } = {}) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'narration-level-'));
+  try {
+    const file = path.join(dir, 'level.mp3');
+    encodeOnce(samples, outputFormat, file, execImpl);
+    return measureFileLoudness(file, spawnImpl);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+/**
+ * One recording brought to LOUDNESS_TARGET_LUFS and encoded once: its level
+ * measured as the output format reads it, one linear gain (held at the true
+ * peak ceiling), the single encode of the gained PCM, and the delivered file
+ * measured again. Returns the measures before and after and the gain.
+ */
+export function levelAndEncode(samples, outputFormat, outFile, { execImpl = execFileSync, measureEncoded = (x, f) => measureEncodedLoudness(x, f, { execImpl }), measureFile = measureFileLoudness } = {}) {
+  const measured = measureEncoded(samples, outputFormat);
+  const gain = loudnessGain({ lufs: measured.lufs, truePeak: measured.true_peak_dbtp, targetLufs: LOUDNESS_TARGET_LUFS });
+  encodeOnce(applyGain(samples, gain.linear), outputFormat, outFile, execImpl);
+  return { measured, gain, result: measureFile(outFile) };
 }
 
 const sha256 = (s) => crypto.createHash('sha256').update(s, 'utf8').digest('hex');
@@ -1042,13 +1115,14 @@ export async function recordChunk(index, total, r, { continuity, apiKey, voiceId
 
 /**
  * Kept chunks joined into one brief: each gets its loudness-matching gain
- * first, then they are trimmed, crossfaded and encoded once.
+ * first, then they are trimmed and crossfaded, and the joined brief is brought
+ * to LOUDNESS_TARGET_LUFS as the output format reads it and encoded once.
  */
-export function assembleBrief(chunks, { targetLufs, outputFormat, outFile, execImpl = execFileSync }) {
+export function assembleBrief(chunks, { targetLufs, outputFormat, outFile, execImpl = execFileSync, levelImpl = {} }) {
   const gains = chunks.map((c) => loudnessGain({ lufs: c.check.lufs, truePeak: c.check.true_peak_dbtp, targetLufs }));
   const { samples, joins } = joinSegments(chunks.map((c, i) => applyGain(c.samples, gains[i].linear)));
-  encodeOnce(samples, outputFormat, outFile, execImpl);
-  return { joins, gains, seconds: samples.length / SEGMENT_SAMPLE_RATE };
+  const level = levelAndEncode(samples, outputFormat, outFile, { execImpl, ...levelImpl });
+  return { joins, gains, level, seconds: samples.length / SEGMENT_SAMPLE_RATE };
 }
 
 /**
@@ -1058,11 +1132,10 @@ export function assembleBrief(chunks, { targetLufs, outputFormat, outFile, execI
  * the others come from the cache, which must match; a miss stops before any
  * request. Returns what the manifest and sidecar record.
  */
-export async function recordChunked(movement, { requests, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, retakeChunk = null, budget = null, cacheRoot = narrationCacheDir, voiceReferences = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkChunkWithScript, log = console.log }) {
+export async function recordChunked(movement, { requests, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, retakeChunk = null, budget = null, cacheRoot = narrationCacheDir, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkChunkWithScript, levelImpl = {}, log = console.log }) {
   const dir = cacheDirFor(movement.id, cacheRoot);
   const settingsHash = chunkSettingsHash({ voiceId, model, voiceSettings, segmentFormat });
-  const refs = voiceReferences || loadVoiceReferences();
-  const targetLufs = refs[voiceId]?.integrated_lufs ?? null;
+  const targetLufs = LOUDNESS_TARGET_LUFS;
   let cached = null;
   if (retakeChunk !== null) {
     const status = retakeCacheStatus(requests, retakeChunk, { dir, settingsHash });
@@ -1096,8 +1169,9 @@ export async function recordChunked(movement, { requests, apiKey, voiceId, model
     attemptsPerChunk.push(got.attempts);
     writeCachedChunk(dir, i + 1, got.kept, { textHash: chunkTextHash(r), settingsHash });
   }
-  const { joins, gains, seconds } = assembleBrief(kept, { targetLufs, outputFormat, outFile, execImpl });
-  gains.forEach((g, i) => log(`    chunk ${i + 1}/${requests.length}: gain ${g.matched ? `${g.gainDb >= 0 ? '+' : ''}${g.gainDb.toFixed(2)} dB to ${targetLufs} LUFS${g.clamped ? ` (held to keep the true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP)` : ''}` : 'none (no reference for this voice)'}`));
+  const { joins, gains, level, seconds } = assembleBrief(kept, { targetLufs, outputFormat, outFile, execImpl, levelImpl });
+  gains.forEach((g, i) => log(`    chunk ${i + 1}/${requests.length}: ${describeGain(kept[i].check, g)}`));
+  log(`    ${movement.id} joined, as ${outputFormat}: ${describeGain(level.measured, level.gain, level.result)}`);
   const chunks = kept.map((k, i) => ({ chunk: i + 1, request_id: k.requestId, attempts: attemptsPerChunk[i], lufs: k.check.lufs, true_peak_dbtp: k.check.true_peak_dbtp, f0_median_hz: k.check.f0_median_hz, gain_db: Number(gains[i].gainDb.toFixed(3)) }));
   return { requestIds, cost, joins, seconds, chunks, targetLufs };
 }
@@ -1117,7 +1191,7 @@ export function describeMinutes(check) {
  * once at the output format. Throws (with .cost) when no attempt passes, and
  * then writes nothing.
  */
-export async function recordWhole(movement, { request, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, budget = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkBriefWithScript, log = console.log }) {
+export async function recordWhole(movement, { request, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, budget = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkBriefWithScript, levelImpl = {}, log = console.log }) {
   const attempts = [];
   let cost = 0;
   for (let a = 1; a <= MAX_BRIEF_ATTEMPTS; a++) {
@@ -1143,8 +1217,19 @@ export async function recordWhole(movement, { request, apiKey, voiceId, model, s
     err.cost = cost;
     throw err;
   }
-  encodeOnce(kept.samples, outputFormat, outFile, execImpl);
-  return { kept, cost, attempts: attempts.length, seconds: kept.samples.length / SEGMENT_SAMPLE_RATE };
+  const level = levelAndEncode(kept.samples, outputFormat, outFile, { execImpl, ...levelImpl });
+  log(`    ${movement.id} kept attempt ${kept.attempt}, as ${outputFormat}: ${describeGain(level.measured, level.gain, level.result)}`);
+  return { kept, cost, gain: level.gain, level, attempts: attempts.length, seconds: kept.samples.length / SEGMENT_SAMPLE_RATE };
+}
+
+/**
+ * The manifest entry for a brief recorded in one piece: what it narrates (the
+ * text's length and fingerprint), how (voice, model, output and request
+ * formats, settings), and what it cost (the kept request's id, the attempts
+ * made and the credits charged for all of them), with the loudness gain applied.
+ */
+export function wholeManifestEntry({ id, text, bytes, voiceId, model, outputFormat, voiceSettings, segmentFormat, requestId, attempts, credits, gainDb }) {
+  return { file: `${id}.mp3`, bytes, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model, outputFormat, voiceSettings, segmentFormat, requestId, attempts, credits, gainDb: Number(gainDb.toFixed(2)), targetLufs: LOUDNESS_TARGET_LUFS };
 }
 
 async function run() {
@@ -1193,13 +1278,17 @@ async function run() {
   if (opts.retakeChunk !== null && opts.retakeChunk > requestsFor.get(toGenerate[0].id).length) {
     throw new Error(`--retake-chunk ${opts.retakeChunk}, but ${toGenerate[0].id} has ${requestsFor.get(toGenerate[0].id).length} chunks.`);
   }
-  const voiceReferences = opts.chunked ? loadVoiceReferences() : {};
+  const voiceReferences = loadVoiceReferences();
+  const unit = opts.chunked ? 'chunk' : 'brief';
+  const attemptsCap = opts.chunked ? MAX_CHUNK_ATTEMPTS : MAX_BRIEF_ATTEMPTS;
+  const how = opts.chunked ? 'each chunk' : 'each brief, minute by minute,';
+  const gainLine = `one linear gain to ${LOUDNESS_TARGET_LUFS} LUFS (ffmpeg ebur128, as ${formatSent} reads it) before the single encode, true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP, no dynamic normalization`;
   const checkLine = (voiceId) => {
-    if (!voiceId) return `voice not named on this command; the paid run checks each chunk against its voice's reference (on file: ${Object.entries(voiceReferences).map(([id, r]) => `${id} ${r.name}, ${r.integrated_lufs} LUFS, ${r.median_f0_hz} Hz`).join('; ') || 'none'}), up to ${MAX_CHUNK_ATTEMPTS} attempts a chunk, every attempt counted against --char-cap`;
+    if (!voiceId) return `voice not named on this command; the paid run checks ${how} against its voice's reference (on file: ${Object.entries(voiceReferences).map(([id, r]) => `${id} ${r.name}, ${r.integrated_lufs} LUFS, ${r.median_f0_hz} Hz`).join('; ') || 'none'}), up to ${attemptsCap} attempts a ${unit}, every attempt counted against --char-cap; ${gainLine}`;
     const ref = voiceReferences[voiceId];
     return ref
-      ? `each chunk checked against ${voiceId} (${ref.integrated_lufs} LUFS, median F0 ${ref.median_f0_hz} Hz): fails more than 4 dB quieter or 10% lower; up to ${MAX_CHUNK_ATTEMPTS} attempts a chunk, every attempt counted against --char-cap; kept chunks gain-matched to ${ref.integrated_lufs} LUFS, true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP`
-      : `no voice reference for ${voiceId}: each chunk measured and reported, not gated and not gain-matched`;
+      ? `${how} checked against ${voiceId} ${ref.name} (${ref.integrated_lufs} LUFS, median F0 ${ref.median_f0_hz} Hz): fails more than 4 dB quieter or 10% lower; up to ${attemptsCap} attempts a ${unit}, every attempt counted against --char-cap; ${gainLine}`
+      : `no voice reference for ${voiceId}: ${how} measured and reported, not gated; ${gainLine}`;
   };
   if (!opts.dryRun) {
     requirePaidSettings(opts);
@@ -1225,38 +1314,41 @@ async function run() {
         describeChunks(reqs).forEach((line) => console.log(line));
       }
     });
-    console.log(`${allRequests.length} requests, ${requestChars} characters sent as text${opts.chunked ? ` (plus ${contextChars} characters of previous_text/next_text context)` : ''}`);
-    if (opts.chunked) [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`chunk check: ${checkLine(v)}`));
-    if (opts.chunked) console.log(`chunk segments: pcm_44100 if the account tier allows it, chosen at run time; joined with a ${JOIN_PAUSE_SECONDS} s pause and a ${JOIN_CROSSFADE_SECONDS * 1000} ms crossfade, encoded once as ${formatSent}`);
+    console.log(`${allRequests.length} requests, ${requestChars} characters sent as text, one attempt each${opts.chunked ? ` (plus ${contextChars} characters of previous_text/next_text context)` : ''}`);
+    [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`${unit} check: ${checkLine(v)}`));
+    console.log(opts.chunked
+      ? `chunk segments: pcm_44100 if the account tier allows it, chosen at run time; joined with a ${JOIN_PAUSE_SECONDS} s pause and a ${JOIN_CROSSFADE_SECONDS * 1000} ms crossfade, encoded once as ${formatSent}`
+      : `one request a brief, no joins: pcm_44100 if the account tier allows it, chosen at run time; encoded once as ${formatSent}`);
     return;
   }
 
-  const ffmpegVersion = opts.chunked ? requireFfmpeg() : null;
-  if (opts.chunked) requireChunkCheck();
+  const ffmpegVersion = requireFfmpeg();
+  requireChunkCheck();
   const apiKey = process.env.ELEVENLABS_API_KEY;
   if (!apiKey) throw new Error('ELEVENLABS_API_KEY is not set - see tools/generate_tree_narration.mjs\'s own usage note.');
-  const segment = opts.chunked ? segmentFormatForTier(await fetchSubscriptionTier({ apiKey })) : null;
+  const segment = segmentFormatForTier(await fetchSubscriptionTier({ apiKey }));
 
   fs.mkdirSync(audioDir, { recursive: true });
 
   console.log('=== PAID RUN, settings as actually used ===');
-  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap} (checked against the ${requestChars} characters planned as text, one attempt a chunk; each retake is counted before it is sent)`);
+  console.log(`approved run     : ${opts.approvedRun}   char cap: ${opts.charCap} (checked against the ${requestChars} characters planned as text, one attempt a ${unit}; each retake is counted before it is sent)`);
   if (opts.people) {
     console.log(`person voice id  : ${opts.personVoiceId}   (kind "person", every item)`);
   } else {
     console.log(`default voice id : ${defaultVoiceId}`);
   }
-  console.log(`output format    : ${formatSent}${segment ? `, encoded once by ${ffmpegVersion}` : ''}`);
-  if (segment) console.log(`segment format   : ${segment.format} (${segment.note})`);
+  console.log(`output format    : ${formatSent}, encoded once by ${ffmpegVersion}`);
+  console.log(`${opts.chunked ? 'segment' : 'request'} format   : ${segment.format} (${segment.note})`);
   console.log(`model            : ${opts.model}`);
   console.log(`settings         : ${JSON.stringify(settingsSent)}`);
   if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && tags.pronunciations.paragraphPause) || '(none)'}, ${tags.pronunciations.entries.length} respellings`);
-  if (segment) console.log(`joins            : ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade`);
-  if (segment) [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`chunk check      : ${checkLine(v)}`));
+  console.log(`recording        : ${opts.chunked ? `chunked; joins ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade` : 'one request a brief, no joins'}`);
+  console.log(`loudness         : ${gainLine}`);
+  [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`${unit} check      : ${checkLine(v)}`));
   if (opts.retakeChunk !== null) console.log(`retake           : chunk ${opts.retakeChunk} only, the others from ${path.relative(rootDir, cacheDirFor(toGenerate[0].id))}`);
-  console.log(`items            : ${toGenerate.length}   requests: ${allRequests.length}   characters: ${totalChars} text, ${requestChars} sent${segment ? `, ${contextChars} context` : ''}`);
+  console.log(`items            : ${toGenerate.length}   requests: ${allRequests.length}   characters: ${totalChars} text, ${requestChars} sent${opts.chunked ? `, ${contextChars} context` : ''}`);
   toGenerate.forEach((m) => {
-    if (segment) describeChunks(sentRequestsFor(m.id)).forEach((line) => console.log(`  ${m.id}${line}`));
+    if (opts.chunked) describeChunks(sentRequestsFor(m.id)).forEach((line) => console.log(`  ${m.id}${line}`));
   });
   console.log('===========================================');
 
@@ -1274,19 +1366,17 @@ async function run() {
       let entry;
       let cost;
       let requestNote;
-      if (segment) {
-        const done = await recordChunked(movement, { requests: reqs, apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile, retakeChunk: opts.retakeChunk, budget, voiceReferences });
+      if (opts.chunked) {
+        const done = await recordChunked(movement, { requests: reqs, apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile, retakeChunk: opts.retakeChunk, budget });
         cost = done.cost;
         entry = { file: `${movement.id}.mp3`, bytes: fs.statSync(outFile).size, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent, segmentFormat: segment.format, chunks: reqs.length, requestIds: done.requestIds };
         fs.writeFileSync(joinsPathFor(movement.id), JSON.stringify({ file: `${movement.id}.mp3`, text_sha256: entry.text_sha256, sample_rate: SEGMENT_SAMPLE_RATE, pause_target: JOIN_PAUSE_SECONDS, crossfade: JOIN_CROSSFADE_SECONDS, seconds: done.seconds, target_lufs: done.targetLufs, chunks: done.chunks, joins: done.joins }, null, 1) + '\n');
         requestNote = `requests=${reqs.length} request-ids=${done.requestIds.join(',')}`;
       } else {
-        const got = await synthesizeWithCost(reqs[0].text, { apiKey, voiceId, modelId: opts.model, outputFormat: formatSent, voiceSettings: settingsSent });
-        fs.writeFileSync(outFile, got.audio);
-        cost = got.cost;
-        entry = { file: `${movement.id}.mp3`, bytes: got.audio.length, chars: text.length, text_sha256: narrationFingerprint(text), voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent };
-        if (opts.people) entry.requestId = got.requestId;
-        requestNote = `request-id=${got.requestId}`;
+        const done = await recordWhole(movement, { request: reqs[0], apiKey, voiceId, model: opts.model, segmentFormat: segment.format, outputFormat: formatSent, voiceSettings: settingsSent, outFile, budget });
+        cost = done.cost;
+        entry = wholeManifestEntry({ id: movement.id, text, bytes: fs.statSync(outFile).size, voiceId, model: opts.model, outputFormat: formatSent, voiceSettings: settingsSent, segmentFormat: segment.format, requestId: done.kept.requestId, attempts: done.attempts, credits: done.cost, gainDb: done.gain.gainDb });
+        requestNote = `attempts=${done.attempts} request-id=${done.kept.requestId}`;
       }
       if (opts.people) Object.assign(entry, { charsSent: sentChars, openTag: opts.openTag, closingTag: opts.closingTag });
       manifest[movement.id] = entry;
