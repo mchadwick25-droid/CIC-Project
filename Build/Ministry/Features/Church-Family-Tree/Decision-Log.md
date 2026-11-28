@@ -6581,3 +6581,9 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 - The samples: thin, Moses the Black; ordinary, Ephrem the Syrian; major, John Wesley, each its live census brief with its outline, in `Brief-Kit/reference/`. Basil, Epiphanius and Chrysostom are read only for a named exception. `Brief-Kit/kinds/person.md`, References; `Brief-Kit/roles/writer.md`; `Brief-Kit/reference/Scores.md`. Ephrem's outline is a partial one from before the kit; if the trial shows writers need a full one, the first ordinary story Mark approves under this kit replaces it.
 - Rollout and guards: one ordinary trial story with the cost of each hand, then one batch of three or four, then standing; a planted detail in every batch; a trial story over about $17 traced before a second runs; two outline-gap NOT HELD sentences in one batch raise that tier's outline size. `Brief-Kit/Kit.md`, Part 3, "Trials and guards". Until both trials pass, the kit as it stood before this change order is the fallback.
 - Source faults found in the three samples' live text are logged for Mark: Open-Gaps "Moses the Black", "Ephrem the Syrian" and "John Wesley: source faults in the live text" (2026-11-28).
+
+## 2026-11-28 — The tier samples are fixed, never the latest story (Mark)
+
+**Why.** Starting a fresh era 1 manager on the new kit, Mark asked that every story be measured against the same sample, so that each batch is not compared with the last one.
+
+**Decided (Mark, 2026-11-28: "and we are using the same sample, not the latest").** The tier samples named in `kinds/person.md` (Moses the Black, Ephrem the Syrian, John Wesley) are fixed. A sample changes only by Mark's named change order, and a finished story never becomes a sample by being the latest. This replaces the line in the change order entry above that the first ordinary story Mark approves under the new kit would replace Ephrem's sample. Lives: `Brief-Kit/kinds/person.md`, References.
