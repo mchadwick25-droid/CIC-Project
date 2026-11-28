@@ -12,7 +12,7 @@ Now read `Second_Reading_Key.md`, `{SLUG}.brief.txt` and `{SLUG}.card.json`. For
 
 ## 3. What changed
 
-Read `Revision.md`. Read every sentence the revision added or changed, and every sentence of the thread's own wording it lists, against the sources, the way the brief reviewer's trust read does (`roles/reviewer.md`): the same marks, the same BLOCKING faults, each with its exact change. Read the sentences on either side of each one. Then hear the whole final brief once as the standard's listener, and count only what is BLOCKING under the bar.
+Read `Revision.md`. Read every sentence the revision added or changed, and every sentence of a hand's own wording it lists, against the sources, the way the brief reviewer's source check does (`roles/reviewer.md`): HELD or NOT HELD, each NOT HELD with its exact change. Read the sentences on either side of each one, and mark each of the brief reviewer's eight craft lines that a change touches MET or NOT MET. Then hear the whole final brief once as the standard's listener. Every NOT HELD sentence blocks, and so does every NOT MET craft line; anything else blocks only if a listener would come away believing something false, or lose the thread. A fix for rigor keeps the sentence's craft, and a fix for craft keeps its source. Give at most three optional notes besides.
 
 ## 4. The card
 
@@ -28,6 +28,6 @@ Check the card as the card role's check list below gives it, with `Card_Edits.md
 
 ## The verdict
 
-`Final_Check.md` holds the blind renderings, the quote table with its counts and each card change it needs (each `secondReading` as "same", "minor" or "changes meaning", and any `original` to correct), the marks for each changed sentence, and the card findings. Give PASS, or FIX with each change exact (the file, the old text, the new text). A finding is BLOCKING only under the bar; a MINOR one is given as an exact change or noted, never a reason for another round. If a BLOCKING fault cannot be settled by an exact change, say so plainly: the story then goes to Mark. "Could be stronger" is not a finding.
+`Final_Check.md` holds the blind renderings, the quote table with its counts and each card change it needs (each `secondReading` as "same", "minor" or "changes meaning", and any `original` to correct), the marks for each changed sentence, and the card findings. Give PASS, or FIX with each change exact (the file, the old text, the new text). A finding is BLOCKING only under the bar; a note is given as an exact change or noted, never a reason for another round. If a BLOCKING fault cannot be settled by an exact change, say so plainly: the story then goes to Mark. "Could be stronger" is not a finding.
 
 Edit nothing else and do not commit. Reply in under 150 words.
