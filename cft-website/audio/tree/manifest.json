@@ -3095,22 +3095,28 @@
  },
  "clement-of-alexandria": {
   "file": "clement-of-alexandria.mp3",
-  "bytes": 1277953,
-  "chars": 2342,
-  "text_sha256": "f5a789306ffe40050d90cbcdab505a36b44fbad3523e4566758120162bbc6d54",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4112344,
+  "chars": 3674,
+  "text_sha256": "914792655af6ec10b034b9c6c7da232985f9792f5d09aef43ad7e5567d4759d5",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 2420,
+  "segmentFormat": "pcm_44100",
+  "requestId": "PZidMQjZRbne95buvJen",
+  "attempts": 1,
+  "credits": 1799,
+  "gainDb": -1.2,
+  "targetLufs": -23.5,
+  "charsSent": 3710,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "Poq5POSfuwDgdo8RSK1d"
+  "closingTag": null
  },
  "antony-the-great": {
   "file": "antony-the-great.mp3",
@@ -4090,22 +4096,28 @@
  },
  "anatolius-of-alexandria-and-laodicea": {
   "file": "anatolius-of-alexandria-and-laodicea.mp3",
-  "bytes": 2056820,
-  "chars": 3711,
-  "text_sha256": "caef9af3f77a98896178e978142ba85f18f5d7182aefecaaf921f73f7ba44e34",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4448801,
+  "chars": 3792,
+  "text_sha256": "6b2fa434f6567c27834cca8dbb4a60dec6ee7df6e1171e6bafe6b68467b25e14",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3816,
+  "segmentFormat": "pcm_44100",
+  "requestId": "TtRcSBXPvKyUiBGNwWfH",
+  "attempts": 1,
+  "credits": 1853,
+  "gainDb": -1.3,
+  "targetLufs": -23.5,
+  "charsSent": 3822,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "DPIajIXIregzSWVJaIK7"
+  "closingTag": null
  },
  "peter-of-alexandria": {
   "file": "peter-of-alexandria.mp3",
