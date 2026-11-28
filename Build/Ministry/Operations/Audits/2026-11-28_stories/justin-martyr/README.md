@@ -15,6 +15,7 @@ Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Minist
   - The tier: "major figure, at target: up to about 4:00, about 600 words, 5 to 6 beats." The writer's sample is John Wesley (`Brief-Kit/reference/john-wesley/`). The hearts stop is done; the heart is not brought back.
   - Justin stands as the kit's first trial though the kit names an ordinary-tier story ("Justin is the trial (Recommended)"): a named change for this trial alone, listed at release. The trial's cost is recorded hand by hand; if the whole story (step 1 cost $3.24 in the earlier session) passes about $17, the cost is traced hand by hand in this README.
   - Limits for this session: cost cap $20 on the session's own record ("$20 (Recommended)"); context 150,000 tokens.
+  - The length, a named exception for Justin alone (2026-11-28, after the draft ran 682 words on the full Cut first list): "Allow about 4:30 (Recommended)": about 4:30, up to about 690 words, replacing "up to about 4:00, about 600 words" for this story only. The 682-word draft stands. Logged in the Decision-Log at release.
   - Bardaisan of Edessa ships with Justin in one pull request ("wait to ship with justin").
 
 ## Why it is rebuilt
@@ -26,11 +27,10 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 1. Research: outline written (`Outline.md`, new, to Part 2), from the batch 3 sheet (`Source_Sheet.md`, kept, with section 7 added for the kit) and `Excerpts.md`. Told once in time order after the essence: the schools and the old man, the essence, Rome, the defence, Sunday, Trypho, the second appeal, the trial, what came of him, closing on Tertullian's "philosopher and martyr". **Stopped for Mark: the heart and length** (sent to the manager).
 
 2. Review 1, the outline check (`Outline_Check.md`): FIX, six blocking. Fix pass (`Fixes.md`): all six applied, none set aside; `Excerpts.md` re-cut.
-3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. **Stopped for Mark: the length** (sent to the manager: accept about 4:30, or more Cut first items). The brief review and the scan readers wait on the ruling. The grade's folder is `Grade/`, set up from the Tertullian precedent.
+3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. Mark allowed about 4:30 (see rulings). The grade's folder is `Grade/`, set up from the Tertullian precedent.
 
 ## Open items
 
-- The length: 682 words against "up to about 4:00, about 600 words", to Mark through the manager.
 - The kit's planted-detail guard ("In every batch…") is not run: this session runs Justin alone as the first trial, not a batch.
 
 - The heart and length, to Mark through the manager.
