@@ -1,0 +1,30 @@
+{
+ "tree/justin-martyr": [],
+ "tree/ignatius-of-antioch": [
+  {
+   "quote": "was at peace and whole again",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "What had broken it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/lactantius": [
+  {
+   "quote": "and whether it is Lactantius's is disputed",
+   "kind": "modern writer",
+   "weight": 1,
+   "bar": "3",
+   "who": "unnamed",
+   "test": "modern opinion",
+   "decided_by": "Opus third read",
+   "id": "S005"
+  }
+ ]
+}
