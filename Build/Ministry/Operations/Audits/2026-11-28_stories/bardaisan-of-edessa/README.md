@@ -25,6 +25,9 @@ The live text was approved before the kit. It grades C on the whole-text method 
 5. Card (Sonnet hand): `bardaisan-of-edessa.card.json`, `Card_Edits.md` (timeline in 12 periods, briefSources, shortDescription, Q3 trimmed to the brief's span, Gwynn and Smith moved to `modernWorks`; entry-field changes listed for release; none not found). The card hand's note: on a scratch census copy the validator shows two errors only, `tools/quote_renderings.json` lacking the new Q3 and holding the old one; release replaces that listing.
 6. Review 3 set up: `Second_Reading_Requests.md` and `Second_Reading_Key.md` written (3 spans, all read blind).
 7. Review 3, the final check (fresh Opus hand, `roles/final-check.md` with the story header and nothing else): FIX, card only (`Final_Check.md`). The brief: 0 BLOCKING; quotes SAME 3, MINOR 0, MEANING 0 (`secondReading` "same" on all three, set at release). The card: 18 exact changes, 1–14 BLOCKING (modern editors' views and dates in `uncertain`, `datesNote` and timeline notes), 15–17 `briefReferences` naming what the brief no longer tells, 18 one `modernWorks` note in `Card_Edits.md`. All 18 applied word for word by a Sonnet hand (`Final_Check_Applied.md`); nothing goes to Mark. Release reruns `tools/validate-census.mjs`.
+8. The grade (`Grade/README.md`): **C** (rigor C, load 3.5; craft B, load 0.9), below B, so it passes only with Mark's sign-off. Four bare statements hold: the "stain of that old heresy", the songs, Jerome's "new heresy" and "Bardaisan left them". The held witnesses' answers to each are on Mark's page.
+9. The blind check (`Grade/Blind_Result.md`): passes, B / B / C+, none clearly worse. Its faults go to Mark or are fixed before release.
+10. Mark's page: https://claude.ai/artifact/3ncJ78kw3KPSFPZkoZUAVM (the brief, the card, the three reviews' counts, the grade with its findings, the blind result, and the line on the phrase "the only text in his voice"). Sent to the manager. **Waiting on Mark:** sign-off on the grade, and a ruling on the blind faults.
 
 ## Open items
 
@@ -45,4 +48,4 @@ Review counts so far: outline check FIX, 2 BLOCKING, 6 MINOR; brief review REVIS
 - After the outline check and fix pass: $6.10 (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill; read again after writing, still $6.10, last updated 09:16 UTC).
 - After review 2 and the revision: $12.05 (13:14 UTC).
 - After the card: $14.80 (13:20 UTC).
-- This session (second thread, cap $8): `get_session` on this session returns no cost field (13:34 and after the final check), so its cost is read at the end from the session record.
+- This session (second thread, cap $8): `get_session` on this session returns no cost field (13:34 and after the final check), so its cost is read at release from the session record. Read again after the grade, the blind check and the page (13:48 UTC): still no cost field.
