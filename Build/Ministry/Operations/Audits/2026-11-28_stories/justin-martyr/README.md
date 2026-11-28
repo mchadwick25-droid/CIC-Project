@@ -33,9 +33,11 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 5. Card (`justin-martyr.card.json`, `Card_Edits.md`).
 6. Review 3, the final check (`Final_Check.md`): the brief passes; two card fixes applied word for word. Final grade D (rigor C, craft F). Blind comparison against Wesley: Justin B−, "slightly better" (`Grade/Blind_Result.md`). Mark's ruling at the finished-brief stop (page https://claude.ai/artifact/NCHh1amfRFV4GLsBsdbc5w): one craft pass (see rulings). The first session stopped here at its context line (195,000 used, past 150,000) and $17.49 of its $20 cap; the craft pass runs in a fresh session. The grade's folder is `Grade/`, set up from the Tertullian precedent.
 
+7. The craft pass (Mark's change order, this session, Opus hands with the header and nothing else). Exact changes (`Craft_Review.md`): one change for each of the four items; item 4 settled by item 1's change; four Do not say lines; nothing back to the outline. Craft revision (`Revision_Craft.md`, backup `justin-martyr.brief.v2.txt`): applied word for word, Do not say lines added to `Outline.md`, both optional notes not taken; 690 words (about 4:36), grade 7.9 (names out 7.2), reading ease names out 75.0: pass; essence ends at word 157. Final check of the changed sentences (`Final_Check_Craft.md`): PASS; 5 changed sentences, 5 HELD, 0 NOT HELD; craft lines 8 MET, 0 NOT MET; the listener can say what Justin changed; one card fix (the Irenaeus `briefSources` line range 44907-44917 to 44907-44919), applied word for word; three optional notes, not taken (note 1, "he" to "Irenaeus", shown to Mark). `check_tree_overlap.py`: only the known Flavia/Flavian false match. **Stopped for Mark: the finished brief.**
+
 ## Open items
 
-## Next: the craft pass (a fresh session starts here)
+## The craft pass (done in step 7; kept as its brief)
 
 Mark's change order above, for Justin alone. Nothing else is reopened: the outline, the 687-word brief's other sentences and the card stand. The four items to fix:
 
@@ -94,3 +96,5 @@ For the next trial: give the grade machinery to one setup hand, keep the thread'
 Hands this session (tokens as reported at hand-back): outline check, Opus, 236k; fix pass, Opus, 128k; writer, Opus, 117k; brief review, Opus, 185k; grade readers (two bare, modern, third read, listener), Opus, 399k; reviser, Opus, 105k; card, Sonnet, 324k; final check, Opus, 157k; blind comparison, Opus, 87k. `get_session` shows no dollar figure; the cost in dollars is set at release from the session record.
 
 `get_session` does not show `usage.cost_usd` for this session (checked after step 1). Cap $15.
+
+Craft-pass session (`session_01JMNsSCdV3pCkT7S3HDgAkx`, cap $10): $2.52 after the final check (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill). Hands: exact changes, Opus, 153k; craft revision, Opus, 107k; final check, Opus, 115k.

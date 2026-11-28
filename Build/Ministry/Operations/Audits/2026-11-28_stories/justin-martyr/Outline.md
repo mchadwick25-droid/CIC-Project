@@ -120,6 +120,10 @@ Kind: person (`kinds/person.md`). File abbreviations and full lines are in `Sour
   - 'Trypho, a rabbi' or 'a famous rabbi'. Say 'a Jewish man' (AR 87–89: 'a Hebrew of the circumcision').
   - 'Six of his students' or 'his disciples died with him'. Rusticus asks 'Did Justin make you Christians?', and the others answer that they were Christians already or learned it from their parents; only Euelpistus says he heard Justin gladly (GEB 1380–1388; ANF1 29338–29344). Say 'six others' or 'six companions'.
   - "Rusticus told them to obey the gods and submit to the emperors." The order is said to Justin (GEB 1308–1310; ANF1 29271–29272). Say "Rusticus told Justin to obey the gods and submit to the emperors." The group is told to sacrifice only after Quote 3 (GEB 1422–1423).
+  - Item 3: "Christians were punished for the name alone" in the narrator's voice (beat 2's "Why" and Setting's danger line read as fact). It is Justin's complaint. Say "Christians, he wrote, were punished for the name alone."
+  - Item 2: telling the letter to the emperor as a new act ("he wrote to the emperor") after the essence has named it. Pick it up from the essence: "His defense, about the year 150 by his own count, …".
+  - Item 4: after the trial, Justin as the actor in his own book ("In it Justin said …"). Tell what came of him as the later writer's act: Irenaeus quoted it, and with it defended the one God.
+  - Item 1: a close that names later writers without what each did with him. Say what was defended (the one God who made the world) and why Tertullian named him (among those who answered the rejected teachers).
 
 - **Leave out:**
   - Epiphanius's date under Hadrian and age of thirty: late, and impossible by Holl's note (EPI 15961–15962).
