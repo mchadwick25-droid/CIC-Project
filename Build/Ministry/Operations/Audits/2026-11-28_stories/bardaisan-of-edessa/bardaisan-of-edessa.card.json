@@ -10,7 +10,7 @@
   ],
   "shortDescription": "Bardaisan was a Christian teacher at Edessa around the year 200 who taught that people are free and not ruled by the stars. His argument comes down in a conversation one of his pupils tells, the Book of the Laws of Countries, and later writers both praised it and named him among the teachers the church condemned.",
   "knownFor": "A Christian teacher of Edessa around 200 who taught that people are free and not ruled by the stars; his argument comes down in the Book of the Laws of Countries, a conversation as one of his pupils, Philip, tells it.",
-  "datesNote": "Born in the 150s and died in the early 220s, by later Syriac chronicles. The Chronicle of Edessa, put together about 540, gives the birth as the eleventh day of Tammuz in the year 465 of the Greek reckoning, which Cowper counts as 154 and Hort, through McGiffert, as 155. Barhebraeus, in the 13th century, says he lived 68 years and died in the year 533, which Holl works out as 221 or 222 and Hort, through McGiffert, as 223",
+  "datesNote": "Born in the 150s and died in the early 220s, by later Syriac chronicles. The Chronicle of Edessa, put together about 540, gives the birth as the eleventh day of Tammuz in the year 465 of the Greek reckoning, about 154. Barhebraeus, in the 13th century, says he lived 68 years and died in the year 533, about 222",
   "placeNote": "Edessa, in Mesopotamia",
   "role": "Teacher and writer of dialogues",
   "briefSources": [
@@ -80,7 +80,7 @@
           "when": "The 150s",
           "text": "He is born at Edessa on the eleventh day of the month Tammuz, in the year 465 by the Greek reckoning the Chronicle uses.",
           "reference": "Chronicle of Edessa, entry 6, tr. Cowper",
-          "note": "Cowper counts the year as 154, and Hort, through McGiffert, as 155. The Chronicle was put together about 380 years after the birth."
+          "note": "The year is about 154. The Chronicle was put together about 380 years after the birth."
         },
         {
           "when": "Date unknown",
@@ -111,7 +111,7 @@
           "when": "Date unknown",
           "text": "Epiphanius says he was learned in two languages, Greek and Syriac, and at first close to the ruler of the Edessenes and working with him.",
           "reference": "Epiphanius, Panarion 56.1",
-          "note": "The print of the Greek is garbled at the ruler's name. Holl's note says Abgar IX bar Manu is meant."
+          "note": "The print of the Greek is garbled at the ruler's name."
         },
         {
           "when": "Date unknown",
@@ -154,7 +154,7 @@
           "when": "Date unknown",
           "text": "In Syria and Edessa men used to give up their manhood in honor of Tharatha. When King Abgar became a believer he ordered that any man who did so should have his hand cut off, and from that day no one does so in the country of Edessa.",
           "reference": "Book of the Laws of Countries, the laws of countries; Eusebius, Preparation for the Gospel 6.10",
-          "note": "This dialogue is the only source held here for Abgar becoming a believer. In Eusebius's Greek the order is given without that, and the goddess is named Rhea. The note in Pratten's English dates the conversion between 160 and 170, following Neander."
+          "note": "This dialogue is the only source held here for Abgar becoming a believer. In Eusebius's Greek the order is given without that, and the goddess is named Rhea."
         },
         {
           "when": "Date unknown",
@@ -203,7 +203,7 @@
           "when": "About 222",
           "text": "He lived 68 years and died in the year 533 of the Greek reckoning.",
           "reference": "Barhebraeus, Ecclesiastical Chronicle",
-          "note": "Holl works out 533 as 221 or 222; Hort, through McGiffert, gives 223. Barhebraeus writes about a thousand years later. Eusebius places him in the reign of Marcus Aurelius, which McGiffert takes for a confusion of the later emperors named Antoninus with the earlier."
+          "note": "The year 533 is about 222. Barhebraeus writes about a thousand years later. Eusebius places him in the reign of Marcus Aurelius."
         }
       ]
     },
@@ -241,7 +241,7 @@
           "when": "Early 300s",
           "text": "In a work arguing against belief in fate, Eusebius presents his proofs from a Syrian named Bardesanes, and quotes long stretches of the conversation in Greek, from his Dialogues with his companions.",
           "reference": "Eusebius, Preparation for the Gospel 6.10, in Gifford's English and the Greek",
-          "note": "The quotation keeps Philip as the narrator. McGiffert says Eusebius gives a fragment of the work called On Fate."
+          "note": "The quotation keeps Philip as the narrator."
         }
       ]
     },
@@ -297,14 +297,13 @@
         {
           "when": "About 375",
           "text": "He argued at length against Abeidas the astronomer, speaking against fate, and other writings of his for the faith are in circulation.",
-          "reference": "Epiphanius, Panarion 56.1",
-          "note": "Holl and McGiffert take Abeidas to be the dialogue's Avida."
+          "reference": "Epiphanius, Panarion 56.1"
         },
         {
           "when": "About 375",
           "text": "Epiphanius says he stood against Apollonius, a companion of Antoninus, refusing to deny that he called himself a Christian; he came near the rank of a confessor, and said he did not fear death.",
           "reference": "Epiphanius, Panarion 56.1",
-          "note": "Only Epiphanius tells this. Holl notes that the emperor cannot be Marcus Aurelius."
+          "note": "Only Epiphanius tells this."
         },
         {
           "when": "About 375",
@@ -379,7 +378,7 @@
           "when": "The 1200s",
           "text": "Barhebraeus says he embraced the faith, was baptized and taught the church's teaching at Edessa, and wrote treatises against heresies, then turned aside to the inventions of Marcion and Valentinus and denied the resurrection.",
           "reference": "Barhebraeus, Ecclesiastical Chronicle",
-          "note": "The editors of Barhebraeus prefer Elias of Nisibis's year for the birth, 134. A late legend, not a witness."
+          "note": "A late legend, not a witness."
         }
       ]
     }
@@ -412,14 +411,12 @@
     ]
   },
   "uncertain": [
-    "Which came first, the church or the school of Valentinus, a teacher who said a chain of divine beings came forth, pair by pair, from a hidden first Father. Eusebius says he began as a follower of Valentinus and left him, but never wholly washed off the stain of the old heresy. Epiphanius says he began as an excellent member of the church and fell to the Valentinians. Jerome says he began with Valentinus, then argued against him, and founded a new heresy. Hippolytus, who wrote at Rome in the 220s or 230s and is the earliest witness held, counts him among the eastern school of Valentinus. Barhebraeus says he first embraced the faith, then turned to Marcion, who taught that the God who made the world was not the Father of Jesus, and to Valentinus. McGiffert, following Hort, finds no system of divine beings like Valentinus's in his teaching, and calls it not improbable that Eusebius's order is right.",
-    "The dialogue was written by a disciple, not by Bardaisan, says McGiffert, who translated Eusebius, and Pratten says many modern critics hold the same. In it Bardaisan speaks to Philip and Baryama. Eusebius, Epiphanius and Jerome treat it as his own. McGiffert thinks it was written soon after his death and does not depart widely from his teaching.",
-    "Whether On Fate is the Book of the Laws of Countries. McGiffert identifies the two, wholly or in part. Eusebius and Jerome say On Fate was addressed to the emperor Antoninus; Epiphanius says Bardaisan argued against Abeidas the astronomer. Holl and McGiffert take Antoninus for a slip for Avida, and Abeidas for the dialogue's Avida.",
-    "McGiffert thinks Ephrem knew Bardaisan only through his followers, and so judged him more harshly. But Ephrem says he came upon a book of Bardaisan's, and he answers Bardaisan's discourse called Domnus by name. Burkitt says Ephrem does not seem to misrepresent his opponents or to misquote them.",
-    "His dates come through McGiffert from the Chronicle of Edessa and Barhebraeus. Karl Holl's notes give Barhebraeus's year of death as 221 or 222. Eusebius placed him under Marcus Aurelius. McGiffert, with Hort and Hilgenfeld, takes this as a confusion of the later emperors named Antoninus with the earlier. Michael the Syrian gives the birth about 164, and the editors of Barhebraeus prefer 134.",
-    "Whose songs. Ephrem gives the hymns and 150 psalms to Bardaisan himself; Sozomen and Theodoret give them to his son Harmonius. Burkitt doubts that the Hymn of the Soul, a Syriac poem, is Bardaisan's.",
-    "Epiphanius says he refused when a companion of the emperor Antoninus urged him to deny he was a Christian. Karl Holl, who edited Epiphanius, notes that the emperor meant cannot be Marcus Aurelius.",
-    "The editors' notes to the Recognitions of Clement, a Christian work of its own, say that some of its chapters are taken, in altered form, from a work on fate ascribed to Bardaisan."
+    "Which came first, the church or the school of Valentinus, a teacher who said a chain of divine beings came forth, pair by pair, from a hidden first Father. Eusebius says he began as a follower of Valentinus and left him, but never wholly washed off the stain of the old heresy. Epiphanius says he began as an excellent member of the church and fell to the Valentinians. Jerome says he began with Valentinus, then argued against him, and founded a new heresy. Hippolytus, who wrote at Rome in the 220s or 230s and is the earliest witness held, counts him among the eastern school of Valentinus. Barhebraeus says he first embraced the faith, then turned to Marcion, who taught that the God who made the world was not the Father of Jesus, and to Valentinus.",
+    "Who wrote the dialogue down. One of his pupils, Philip, tells it in the first person, and in it Bardaisan speaks to Philip and Baryama. Eusebius quotes it under Bardaisan's name, as recorded in his Dialogues with his companions. That a disciple wrote it after his death is a modern view, and no held old witness says it.",
+    "Whether On Fate is the Book of the Laws of Countries. No held old witness says so. Eusebius and Jerome say On Fate was addressed to the emperor Antoninus; Epiphanius says Bardaisan argued at length against Abeidas the astronomer, speaking against fate. The dialogue's questioner is Avida.",
+    "His dates. The Chronicle of Edessa gives his birth in the year 465 of the Greek reckoning, about 154, and Michael the Syrian in 475, about 164; Barhebraeus's editors quote Elias of Nisibis, of the 11th century, for 445, about 134. Barhebraeus gives his death in the year 533, about 222. Eusebius placed him under Marcus Aurelius, and Jerome says he gave his book on fate to Marcus Antoninus.",
+    "Whose songs. Ephrem gives the hymns and 150 psalms to Bardaisan himself; Sozomen and Theodoret give them to his son Harmonius.",
+    "Epiphanius says he refused when a companion of the emperor Antoninus urged him to deny he was a Christian. Only Epiphanius tells it."
   ],
   "sources": {
     "ownWords": [
@@ -553,13 +550,12 @@
   },
   "briefReferences": [
     "The Book of the Laws of Countries, tr. B. P. Pratten, the opening: the pupils visiting a friend, Bardaisan asking what they had been talking about, as was his habit, and the question of Avida, a newcomer too bashful to ask, why God did not make people unable to do wrong.",
-    "The Book of the Laws of Countries: Philip addressed by name and telling the conversation in the first person; Arthur McGiffert and B. P. Pratten on its writing by a disciple.",
+    "The Book of the Laws of Countries: Philip addressed by name and telling the conversation in the first person.",
     "The Book of the Laws of Countries: a person made unable to do wrong would be like a harp another plays or a ship another guides; the sun never says it will not rise; the good a person does is his own.",
     "The Book of the Laws of Countries: he once followed the astrologers; fate, the order given to the powers of the heavens from the hour of birth, rules wealth, sickness and children; nature rules the body; freedom rules conduct.",
     "The Book of the Laws of Countries: each nation's laws under the same stars, the Brahmans of India, King Abgar's law at Edessa, and the Christians who keep the law of Christ in every land.",
     "The Book of the Laws of Countries: the ending, on the new world to come.",
-    "The Chronicle of Edessa, tr. B. H. Cowper: his birth, in 154 by Cowper's reckoning, 155 by Hort's through McGiffert. The river Daisan and his name: Hahn's note to the dialogue, and John Gwynn.",
-    "Barhebraeus, Ecclesiastical Chronicle, with Karl Holl's note: he lived 68 years and died in the year 533 of the Greeks, 221 or 222.",
+    "The Chronicle of Edessa, tr. B. H. Cowper, and Barhebraeus, Ecclesiastical Chronicle: his birth in the 150s and death in the early 220s, which place his teaching around the year 200.",
     "Eusebius of Caesarea, Church History 4.30, tr. McGiffert: a most skillful debater in Syriac, dialogues against the followers of Marcion, his very many pupils who put his works into Greek, a powerful defender of the faith, his most able dialogue On Fate, first a follower of Valentinus, and the stain of the old heresy he never wholly washed off.",
     "Eusebius of Caesarea, Preparation for the Gospel 6.10, in Gifford's English and the Greek: the long quotation of the conversation under Bardaisan's name, in a work arguing against belief in fate.",
     "Justin Martyr, First Apology 58, and Irenaeus, Against Heresies 1.27: what Marcion taught. Irenaeus, Against Heresies 1.1: what the followers of Valentinus taught.",

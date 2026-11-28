@@ -23,7 +23,8 @@ The live text was approved before the kit. It grades C on the whole-text method 
 3. Write: draft written, every Cut first item dropped, wording tightened with nothing further cut: 784 words, about 5:14 (readability pass: grade 8.8, names out 7.9; reading ease names out 75.3). The essence is complete at word 135. `check_tree_overlap.py`: clear. **Stopped for the length** (writer role: "if it still runs long, stop and say so"); Mark ruled (a): about 5:15, up to about 790 words, this story only.
 4. Review 2, the brief review: REVISE (3 BLOCKING, 3 MINOR), all applied word for word, no wording of my own (`Revision.md`); its four Do not say lines added to `Outline.md`. 795 words, about 5:18; grade 9.0 (names out 8.1), reading ease names out 75.0: pass. The essence ends at word 135. Backup `bardaisan-of-edessa.brief.v1.txt`.
 5. Card (Sonnet hand): `bardaisan-of-edessa.card.json`, `Card_Edits.md` (timeline in 12 periods, briefSources, shortDescription, Q3 trimmed to the brief's span, Gwynn and Smith moved to `modernWorks`; entry-field changes listed for release; none not found). The card hand's note: on a scratch census copy the validator shows two errors only, `tools/quote_renderings.json` lacking the new Q3 and holding the old one; release replaces that listing.
-6. Review 3 set up: `Second_Reading_Requests.md` and `Second_Reading_Key.md` written (3 spans, all read blind). **Next: the final check**, a fresh Opus hand given `roles/final-check.md` filled in with the story header above and nothing else.
+6. Review 3 set up: `Second_Reading_Requests.md` and `Second_Reading_Key.md` written (3 spans, all read blind).
+7. Review 3, the final check (fresh Opus hand, `roles/final-check.md` with the story header and nothing else): FIX, card only (`Final_Check.md`). The brief: 0 BLOCKING; quotes SAME 3, MINOR 0, MEANING 0 (`secondReading` "same" on all three, set at release). The card: 18 exact changes, 1–14 BLOCKING (modern editors' views and dates in `uncertain`, `datesNote` and timeline notes), 15–17 `briefReferences` naming what the brief no longer tells, 18 one `modernWorks` note in `Card_Edits.md`. All 18 applied word for word by a Sonnet hand (`Final_Check_Applied.md`); nothing goes to Mark. Release reruns `tools/validate-census.mjs`.
 
 ## Open items
 
@@ -44,3 +45,4 @@ Review counts so far: outline check FIX, 2 BLOCKING, 6 MINOR; brief review REVIS
 - After the outline check and fix pass: $6.10 (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill; read again after writing, still $6.10, last updated 09:16 UTC).
 - After review 2 and the revision: $12.05 (13:14 UTC).
 - After the card: $14.80 (13:20 UTC).
+- This session (second thread, cap $8): `get_session` on this session returns no cost field (13:34 and after the final check), so its cost is read at the end from the session record.
