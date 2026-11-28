@@ -14,11 +14,12 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 
 ## Step
 
-1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Mark ruled Ordinary, 3:00. `Excerpts.md` cut. Review 1 (outline check) next.
+1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Mark ruled Ordinary, 3:00. `Excerpts.md` cut. Review 1 outline check: FIX, 5 BLOCKING, all applied (`Fixes.md`). Write: 483 words. Review 2: READY WITH FIXES, 4 BLOCKING (one the planted detail, caught: guard passed; set aside), 3 applied (`Revision.md`); now 503 words, about 3:20, against the approved 450 / 3:00. Scan reads in `Grade/` were all written by one hand (not independent readers). The tree-overlap tool flags only the title word "Caesars" (false positive). Next: card (Sonnet), then review 3.
 
 ## Open items
 
-- None.
+- Length: the brief is 503 words (about 3:20) against 450 / 3:00. Recommendation: accept, since the outline's own independent count was about 490. Sent to the manager.
+- The scan reads need independent readers before grading (one hand wrote all three).
 
 ## Cost
 

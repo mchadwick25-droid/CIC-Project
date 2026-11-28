@@ -106,6 +106,9 @@ Tacitus (told the same punishment at length). Tertullian (answered the name; cit
 - Not "the earliest" or "the first" outside mention: no held source ranks him (Tacitus and Pliny are siblings).
 - Not that Luke and Suetonius tell the same event, except as Bede's link (A1, I3).
 - Not that Suetonius says the Christians were killed, or how many, or how. Say 'punishments were laid on them' (L6).
+- Not that Tertullian answered Suetonius or the name Suetonius used. Say he answered the name outsiders called Christians (T1: he names no writer). Not 'later scholars' in the plural: the one held is Ruinart (I4).
+- Not 'around 392' alone. Give 'in the fourteenth year of the emperor Theodosius, about 392' (JE 38784–38785; JL 46930–46931).
+- Not 'Acts' without saying what it is: 'Acts, his book on the first Christians'.
 
 ## Leave out
 
