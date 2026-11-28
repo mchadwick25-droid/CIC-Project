@@ -14,11 +14,11 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 
 ## Step
 
-1. Research: started.
+1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Waiting for Mark's word and tier before `tools/cut_source_excerpts.py` and the outline check.
 
 ## Open items
 
-None yet.
+- Mark's heart and tier ruling (pending).
 
 ## Cost
 
@@ -26,3 +26,5 @@ By hand, and the coordinating thread apart (session `total cost`, list-rate tele
 
 | Item | Cost |
 |---|---|
+| Research hand (Opus) | 187,110 subagent tokens, 58 tool uses; dollars not reported by the tool, to be read from the session record at release |
+| Coordinating thread (Sonnet) | to be read from the session record at release |
