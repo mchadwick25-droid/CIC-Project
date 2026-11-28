@@ -62,3 +62,12 @@ New card: `bardaisan-of-edessa.card.json`. Starting card: the `card` of `bardais
 ## Validator result (scratch census copy, outside the repository)
 
 With the new card and the brief as `longDescription`, `tools/validate-census.mjs` reports only what release sets: `secondReading` on the three quotations (left out as directed), and, in `tools/quote_renderings.json`, the old third quotation (modern wording ending "... the foolish will be convinced" form, `"When that new world is set up, all evil turmoil will cease, "`) "no longer stands", so the brief's shorter third quotation, "When that new world is set up, all evil turmoil will cease, and every rebellion will end.", has no listed rendering until release replaces that listing (three `bardaisan-of-edessa` rows at lines 2267, 2280, 2293). With `secondReading: "same"` set on a copy, only those two renderings-list errors remain.
+
+## After the ending change (Mark, 2026-11-28)
+
+The brief lost its last paragraph (the "new world" ending of the dialogue with Avida) and now ends on Jerome's question about the Syriac.
+
+1. `quotationOriginals`: removed the third entry (modern "When that new world is set up, all evil turmoil will cease, and every rebellion will end.", lines 69026-69028). Two entries remain.
+2. `briefReferences`: removed "The Book of the Laws of Countries: the ending, on the new world to come."
+3. `briefReferences`, Jerome entry. Old: "...his book on fate the most famous and strongest of his works; he began with Valentinus and founded a new heresy." New: same, ending "...founded a new heresy; his question how much force and brilliance the Syriac must have had if the Greek had so much (THD 40148-40150, JER-L 53437-53442)."
+4. `sources`: no file was cited only for that quote (the Laws of Countries file still serves the other two). Nothing to remove.

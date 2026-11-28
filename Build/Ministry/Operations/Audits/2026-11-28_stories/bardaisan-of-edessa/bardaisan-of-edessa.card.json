@@ -554,13 +554,12 @@
     "The Book of the Laws of Countries: a person made unable to do wrong would be like a harp another plays or a ship another guides; the sun never says it will not rise; the good a person does is his own.",
     "The Book of the Laws of Countries: he once followed the astrologers; fate, the order given to the powers of the heavens from the hour of birth, rules wealth, sickness and children; nature rules the body; freedom rules conduct.",
     "The Book of the Laws of Countries: each nation's laws under the same stars, the Brahmans of India, King Abgar's law at Edessa, and the Christians who keep the law of Christ in every land.",
-    "The Book of the Laws of Countries: the ending, on the new world to come.",
     "The Chronicle of Edessa, tr. B. H. Cowper, and Barhebraeus, Ecclesiastical Chronicle: his birth in the 150s and death in the early 220s, which place his teaching around the year 200.",
     "Eusebius of Caesarea, Church History 4.30, tr. McGiffert: a most skillful debater in Syriac, dialogues against the followers of Marcion, his very many pupils who put his works into Greek, a powerful defender of the faith, his most able dialogue On Fate, first a follower of Valentinus, and the stain of the old heresy he never wholly washed off.",
     "Eusebius of Caesarea, Preparation for the Gospel 6.10, in Gifford's English and the Greek: the long quotation of the conversation under Bardaisan's name, in a work arguing against belief in fate.",
     "Justin Martyr, First Apology 58, and Irenaeus, Against Heresies 1.27: what Marcion taught. Irenaeus, Against Heresies 1.1: what the followers of Valentinus taught.",
     "Epiphanius of Salamis, Panarion 56 (Greek, ed. Holl): at first an excellent man of the church, who later joined the followers of Valentinus and denied the resurrection of the dead, like a fine ship wrecked by the harbor.",
-    "Jerome, Lives of Illustrious Men 33, in Latin and English: his book on fate the most famous and strongest of his works; he began with Valentinus and founded a new heresy.",
+    "Jerome, Lives of Illustrious Men 33, in Latin and English: his book on fate the most famous and strongest of his works; he began with Valentinus and founded a new heresy; his question how much force and brilliance the Syriac must have had if the Greek had so much (THD 40148-40150, JER-L 53437-53442).",
     "Ephrem the Syrian, Prose Refutations, tr. C. W. Mitchell: against his teaching that even without Adam's sin the body would turn to dust.",
     "Ephrem the Syrian, in John Gwynn's English: Ephrem's account of his school's hymns.",
     "Sozomen, Church History 3.16: Ephrem learned the meters of the Syrians' songs and wrote hymns of his own in them.",
@@ -581,13 +580,6 @@
       "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
       "lines": "68968-68969",
       "uncertain": "Eusebius's Greek has only that they are called by one name; the words of Christ stand in the Syriac, whose Latin in Nau's edition reads solo nomine Christi christiani vocamur."
-    },
-    {
-      "modern": "When that new world is set up, all evil turmoil will cease, and every rebellion will end.",
-      "printed": "at the establishment of that new world all evil commotions shall cease, and all rebellions terminate",
-      "work": "The Book of the Laws of Countries, tr. B. P. Pratten, Ante-Nicene Fathers 8",
-      "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-      "lines": "69026-69028"
     }
   ]
 }
