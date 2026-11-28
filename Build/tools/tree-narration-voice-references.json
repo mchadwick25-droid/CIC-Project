@@ -1,0 +1,16 @@
+{
+ "voices": {
+  "kBag1HOZlaVBH7ICPE8x": {
+   "name": "Sally Ford",
+   "integrated_lufs": -25.2,
+   "median_f0_hz": 175.5,
+   "measured_from": "cft-website/audio/tree/tertullian-s-voice.mp3 as recorded 2026-11-28 in 3 chunks (request ids yCrg1ZMiHYDUgQMmhn4D, zXNMqu2oFc9AYm9OOc0O, P30VWfR41YOsMqtTTbJe): the means of its two good chunks, 0-149.7 s (-25.7 LUFS, median F0 176 Hz) and 249.04 s to the end (-24.8 LUFS, median F0 175 Hz), by ffmpeg ebur128 and parselmouth (pitch floor 75 Hz, ceiling 400 Hz). Chunk 2 (-36.7 LUFS, 153 Hz) was the fault and is left out."
+  },
+  "Xb7hH8MSUJpSbSDYk0k2": {
+   "name": "Alice",
+   "integrated_lufs": -22.1,
+   "median_f0_hz": 208,
+   "measured_from": "Tertullian's brief recorded whole in one request on 2026-11-28 (request id 0PJV52OUv3Vb5E9w2KcM; eleven_multilingual_v2, speed 0.95, pcm_44100, 5:22), the take behind cft-website/audio/tree/tertullian-s-voice.mp3: -22.1 LUFS whole as its 128 kbps encode reads it (ffmpeg ebur128), -22.0 to -22.3 minute by minute, median F0 204 to 213 Hz. check_narration_chunk.py --per-minute on the PCM itself reads -21.5 to -21.8 LUFS and 203.5 to 212.4 Hz (pitch floor 75 Hz, ceiling 400 Hz)."
+  }
+ }
+}
