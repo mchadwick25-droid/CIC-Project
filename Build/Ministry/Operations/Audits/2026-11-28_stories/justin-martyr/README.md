@@ -105,3 +105,7 @@ Hands this session (tokens as reported at hand-back): outline check, Opus, 236k;
 `get_session` does not show `usage.cost_usd` for this session (checked after step 1). Cap $15.
 
 Craft-pass session (`session_01JMNsSCdV3pCkT7S3HDgAkx`, cap $10): $2.52 after the final check (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill). Hands: exact changes, Opus, 153k; craft revision, Opus, 107k; final check, Opus, 115k. At handover (Mark's approval read, note applied): $4.50, context 151,000.
+
+## Release status (2026-11-28, release session, stopped at its 100,000-token context line)
+
+Released with Bardaisan: census, quote listings, rebuild and every local check done (`Release.md`); Decision-Log entries and Open-Gaps 460 and 461 added. The House Church recording (Open-Gaps 454) was not run: this session was past its context limit. A fresh session runs it as the item above states.

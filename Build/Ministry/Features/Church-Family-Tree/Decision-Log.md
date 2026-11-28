@@ -6587,3 +6587,26 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 **Why.** Starting a fresh era 1 manager on the new kit, Mark asked that every story be measured against the same sample, so that each batch is not compared with the last one.
 
 **Decided (Mark, 2026-11-28: "and we are using the same sample, not the latest").** The tier samples named in `kinds/person.md` (Moses the Black, Ephrem the Syrian, John Wesley) are fixed. A sample changes only by Mark's named change order, and a finished story never becomes a sample by being the latest. This replaces the line in the change order entry above that the first ordinary story Mark approves under the new kit would replace Ephrem's sample. Lives: `Brief-Kit/kinds/person.md`, References.
+
+## 2026-11-28 — Justin Martyr: the trial, the length and the craft pass, for this story only (Mark)
+
+**Why.** Justin Martyr was the kit's first trial story under the new brief kit, and ran past what the ordinary tier allows. Each change below was named for him alone.
+
+**Decided (Mark, 2026-11-28, relayed by the manager).**
+- The trial: Justin stands as the first trial although the kit names an ordinary-tier story ("Justin is the trial (Recommended)"). The tier is a major figure, up to about 4:00 and 5 to 6 beats; the writer's sample is John Wesley.
+- The length: "Allow about 4:30 (Recommended)": up to about 690 words in place of about 600, after the draft ran 682 words on the full Cut first list.
+- The craft pass: "One craft pass (Recommended)", a change order for Justin alone: exact changes for the grade listener's unmet test line and the blind judge's three structural faults, one Opus craft revision, then the final check on the changed sentences. The finished brief was then approved ("Approve, take the note (Recommended)"), the final check's note 1 applied word for word.
+- Bardaisan of Edessa ships in the same pull request ("wait to ship with justin").
+
+**Lives.** This story only: nothing in the kit changed. The brief, card and reviews are in `Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/` (README, `Final_Check.md`, `Final_Check_Craft.md`, `Craft_Review.md`); the brief is the census `longDescription` of `justin-martyr`. The final grade is D (rigor C, craft F); the blind comparison against Wesley was B−, "slightly better". Open-Gaps 460 holds the open items.
+
+## 2026-11-28 — Bardaisan of Edessa: the length, the grade and the blind faults, for this story only (Mark)
+
+**Why.** Bardaisan's draft ran to 784 words on the batch 6 "about 4:30". Its grade was C, below the B the new work passes at without sign-off.
+
+**Decided (Mark, 2026-11-28, relayed by the manager).**
+- The length: "Allow about 5:15 (Recommended)": up to about 790 words, "as with Tertullian", replacing the batch 6 "about 4:30". The heart's "the only text in his voice" is not told; the story's wording stands.
+- The grade: "Sign off and fix the blind faults only": the C is signed off with no regrade; the three blind faults fixed with changes as small as possible and the heart untouched.
+- The faults: fault 1 (the reception told once), "Keep the sentence (Recommended)", the essence sentence stays and the fault is recorded as ruled by Mark; fault 3 (names that neither act nor link), "Keep Philip", no name changed; fault 2 (the ending), changed as planned: the last paragraph cut and Jerome's question added, with one word fixed by a fresh check.
+
+**Lives.** This story only: nothing in the kit changed. The brief, card and checks are in `Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/` (README, `Final_Check.md`, `Ending_Check.md`, `Grade/`); the brief is the census `longDescription` of `bardaisan-of-edessa`. Open-Gaps 461 holds the open items.
