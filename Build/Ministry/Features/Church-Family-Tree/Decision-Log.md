@@ -6705,3 +6705,11 @@ The fix, for this story only: two cuts in the brief, the clause "and a later sch
 **Why.** The rulings behind the kit text are recorded in the entries above: the one rulebook and its nine edges, the later-writer line, the calibration fixes, no build manager, and the project manager charter. They reached `main` with the recordings pull request, #1861, because the coordinator split the two branches with the whole Decision-Log on each. The kit text they govern lands in this pull request.
 
 **Decided (Mark, 2026-11-28).** "follow your recommendations"; "accept all nine recomindations"; "ok lets launch the new project manager thread with everything updated for the next batch of builds and to finalize anything still waiting for live"; "launch the project manager when it's ready". The kit text in `Brief-Kit/` and Stage Two Kit section 5 goes to `main`, and the new project manager starts on it from `PM-Status.md`.
+
+## 2026-11-28 — Daniel's voice reference is recorded (Mark)
+
+**Why.** Tradition and council recordings in Daniel had no reference, so `check_narration_chunk.py` reported them but did not gate them, as it gates Alice's.
+
+**Decided (Mark, 2026-11-28).** "yes record the daniel voice", answering the project manager's page, item 3.
+
+Daniel (`onwK4e9ZLuTAKqWW03F9`) is entered in `Build/tools/tree-narration-voice-references.json` at −23.4 LUFS and median pitch 136 Hz. They are measured on 12 randomly chosen shipped recordings: −23.2 to −23.7 LUFS and 133 to 137 Hz. They are the files as shipped, after the loudness gain, so the loudness sits at the −23.5 LUFS target and the pitch is Daniel's own. The earlier figure of about −23.1 LUFS and 137 Hz, before gain, was an earlier manager's reading and is not used. No paid run was made.
