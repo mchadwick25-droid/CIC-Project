@@ -2882,22 +2882,28 @@
  },
  "origen": {
   "file": "origen.mp3",
-  "bytes": 1103246,
-  "chars": 1997,
-  "text_sha256": "9a94d36c054e4dd3805db4e26a64a18ac490355e0fb0dcea799a485e176e6fb4",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 6563675,
+  "chars": 5656,
+  "text_sha256": "4f216eb50900c6a86f5ca2b88b9c7ad56b1d376f1df3f125b73f66b0307e77fb",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 2109,
+  "segmentFormat": "pcm_44100",
+  "requestId": "5mcFfeqYjDRdjuCxyPiZ",
+  "attempts": 1,
+  "credits": 2799,
+  "gainDb": -1.3,
+  "targetLufs": -23.5,
+  "charsSent": 5773,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "QGg7ZFdvAV0Zk03jffir"
+  "closingTag": null
  },
  "athanasius-of-alexandria": {
   "file": "athanasius-of-alexandria.mp3",
@@ -3754,22 +3760,28 @@
  },
  "josephus": {
   "file": "josephus.mp3",
-  "bytes": 1825270,
-  "chars": 3290,
-  "text_sha256": "0e09bfa70617a0d8abf939e989efe43dd56cfacdee2d28c8fed89a1d06fc0dd4",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4789856,
+  "chars": 4281,
+  "text_sha256": "6e070d7f36873702f4f2998d9be7c9895629d75568898a3a27e423d3afb9c8a2",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3392,
+  "segmentFormat": "pcm_44100",
+  "requestId": "Lajels7DBl0OUFQEcef0",
+  "attempts": 1,
+  "credits": 2083,
+  "gainDb": -1.3,
+  "targetLufs": -23.5,
+  "charsSent": 4296,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "QI0vzHZmuoGZBaMIlm6n"
+  "closingTag": null
  },
  "suetonius": {
   "file": "suetonius.mp3",
@@ -3811,22 +3823,28 @@
  },
  "ignatius-of-antioch": {
   "file": "ignatius-of-antioch.mp3",
-  "bytes": 1677940,
-  "chars": 3122,
-  "text_sha256": "d3ac1c172da84dcce9c59db7758092d12c739af7ae117e4afe428b21f141b941",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 3986538,
+  "chars": 3516,
+  "text_sha256": "1b74e89266baf7fc985831ef493e610afd844ddd715ce66032af0184888debf8",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3209,
+  "segmentFormat": "pcm_44100",
+  "requestId": "rMf6uSVkxpFlb4aCLdr8",
+  "attempts": 1,
+  "credits": 1711,
+  "gainDb": -1.4,
+  "targetLufs": -23.5,
+  "charsSent": 3528,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "wBTq8VpTydlMmkUJDznq"
+  "closingTag": null
  },
  "pliny-the-younger": {
   "file": "pliny-the-younger.mp3",
@@ -3925,22 +3943,28 @@
  },
  "hippolytus-of-rome": {
   "file": "hippolytus-of-rome.mp3",
-  "bytes": 2012098,
-  "chars": 3550,
-  "text_sha256": "7fafc1c5b1667fc40f6d4808151e90c66c6a6fa76ef2107c7d1e49d2c2930fd1",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4249017,
+  "chars": 3723,
+  "text_sha256": "37ef0bbc70d56396be305b55f9175cebfef78dcf954d24a4949411428f337366",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3616,
+  "segmentFormat": "pcm_44100",
+  "requestId": "td8hUIh9dkF8cQSlymfT",
+  "attempts": 1,
+  "credits": 1811,
+  "gainDb": -1.2,
+  "targetLufs": -23.5,
+  "charsSent": 3735,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "er3QvIucVa2M66hbET0y"
+  "closingTag": null
  },
  "cyril-and-methodius": {
   "file": "cyril-and-methodius.mp3",
@@ -3963,60 +3987,78 @@
  },
  "cyprian-of-carthage": {
   "file": "cyprian-of-carthage.mp3",
-  "bytes": 2111363,
-  "chars": 3822,
-  "text_sha256": "71611528150a067f93ef4a752e3f79d5dd1d23070bbf2b7e7435c5d9e11d3e63",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 6244772,
+  "chars": 5526,
+  "text_sha256": "736edafd588565ef61b1594efce91c5a06325d7a9198c8c8dd4beeafa309673f",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3905,
+  "segmentFormat": "pcm_44100",
+  "requestId": "DL1XCvgD2WS0NkKA4iwU",
+  "attempts": 1,
+  "credits": 2680,
+  "gainDb": -1.4,
+  "targetLufs": -23.5,
+  "charsSent": 5528,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "1I1nSTKqJyzaR4WCyTJY"
+  "closingTag": null
  },
  "lactantius": {
   "file": "lactantius.mp3",
-  "bytes": 2251380,
-  "chars": 3978,
-  "text_sha256": "cc15ac7b0fa6008b92dca8615e6d093ce1078394b89ae5e5bdb0784a3854e876",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4442950,
+  "chars": 3916,
+  "text_sha256": "bb59bcd4c037bd717c7a3f8ec58ac3cf5f9a4fe16d537139170a41598dfadb3c",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 4089,
+  "segmentFormat": "pcm_44100",
+  "requestId": "xlLRVRRKlKYVSX0pWk3q",
+  "attempts": 1,
+  "credits": 1899,
+  "gainDb": -1.2,
+  "targetLufs": -23.5,
+  "charsSent": 3916,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "rWBiy64w2GNsOal7N2tZ"
+  "closingTag": null
  },
  "pamphilus-of-caesarea": {
   "file": "pamphilus-of-caesarea.mp3",
-  "bytes": 2061417,
-  "chars": 3732,
-  "text_sha256": "15d1b270983e8ba0c69dc174fa1339c12ccd145c1a27facc65913d2cb17f6f4a",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 4458414,
+  "chars": 3831,
+  "text_sha256": "28354c5fea6ac8fcfef75ed93be9abae66d4aa605e0e82ff3e4944162e48a2a4",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 3939,
+  "segmentFormat": "pcm_44100",
+  "requestId": "Fd8EdDeVbx78SaVlGbrF",
+  "attempts": 1,
+  "credits": 1904,
+  "gainDb": -1.4,
+  "targetLufs": -23.5,
+  "charsSent": 3927,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "MA906k0fVxWlSuVfukgn"
+  "closingTag": null
  },
  "dionysius-of-alexandria": {
   "file": "dionysius-of-alexandria.mp3",
@@ -4077,22 +4119,28 @@
  },
  "eusebius-of-caesarea": {
   "file": "eusebius-of-caesarea.mp3",
-  "bytes": 2227765,
-  "chars": 3903,
-  "text_sha256": "414792ad97b976d893c194e5ca71213c15e0ecd0c5e9a1c54b842ba468d2daf9",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 5796719,
+  "chars": 4966,
+  "text_sha256": "63dc701e2b31f236d254fa73ad3fbacaeb7c98a433904db62942da2d08d15bbe",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 4116,
+  "segmentFormat": "pcm_44100",
+  "requestId": "9ng6YiUpTFRgkMmFTogh",
+  "attempts": 1,
+  "credits": 2460,
+  "gainDb": -1.2,
+  "targetLufs": -23.5,
+  "charsSent": 5074,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "F8qiuXg7zB8keR6lWRQz"
+  "closingTag": null
  },
  "anatolius-of-alexandria-and-laodicea": {
   "file": "anatolius-of-alexandria-and-laodicea.mp3",
