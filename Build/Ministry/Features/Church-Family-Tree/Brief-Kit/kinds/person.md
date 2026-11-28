@@ -2,6 +2,8 @@
 
 **Purpose.** Let a listener meet one person: what they did, what it changed, and why they are on the tree.
 
+**The test, for a person.** Who this person was, what they did, what it was about (what they taught, made or stood for), and why the connection matters (what it changed, and why they are on the tree).
+
 ## The heart
 
 - **The essence:** what they did, what it changed, and why they are on the tree.

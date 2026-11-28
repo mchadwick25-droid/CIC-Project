@@ -8,15 +8,15 @@ Before you read the brief or the card, read `Second_Reading_Requests.md`. For ea
 
 ## 2. The quotes
 
-Now read `Second_Reading_Key.md`, `{SLUG}.brief.txt` and `{SLUG}.card.json`. For each id, confirm our wording stands word for word in the brief and equals its card entry's `modern`. Set it beside your rendering. Where they differ, open the cited lines and the card's `quotationOriginals` entry. Give each id SAME (same meaning), MINOR (a difference a listener would not take differently) or MEANING (a listener would understand something different, with the corrected rendering), and a one-line reason. Each quotation marked "checked at card" is checked against its original and print. Every quote's `printed` wording is checked verbatim at its file and lines.
+Now read `Second_Reading_Key.md`, `{SLUG}.brief.txt` and `{SLUG}.card.json`. For each id, confirm our wording stands word for word in the brief and equals its card entry's `modern`. Set it beside your rendering. Where they differ, open the cited lines and the card's `quotationOriginals` entry. Give each id SAME (same meaning), MINOR (a difference a listener would not take differently) or MEANING (a listener would understand something different, with the corrected rendering; bar 8), and a one-line reason. Each quotation marked "checked at card" is checked against its original and print. Every quote's `printed` wording is checked verbatim at its file and lines.
 
 ## 3. What changed
 
-Read `Revision.md`. Read every sentence the revision added or changed, and every sentence of a hand's own wording it lists, against the sources, the way the brief reviewer's source check does (`roles/reviewer.md`): HELD or NOT HELD, each NOT HELD with its exact change. Read the sentences on either side of each one, and mark each of the brief reviewer's eight craft lines that a change touches MET or NOT MET. Then hear the whole final brief once as the standard's listener. Every NOT HELD sentence blocks, and so does every NOT MET craft line; anything else blocks only if a listener would come away believing something false, or lose the thread. A fix for rigor keeps the sentence's craft, and a fix for craft keeps its source. Give at most three optional notes besides.
+Read `Revision.md`. Read every sentence the revision added or changed, and every sentence of a hand's own wording it lists, against the sources, the way the brief reviewer's source check does (`roles/reviewer.md`): HELD or NOT HELD, each NOT HELD with its bar number (1 to 9) and its exact change. Read the sentences on either side of each one, and mark each of the bar's craft lines, 12 to 21, that a change touches MET or NOT MET. Then hear the whole final brief once as the standard's listener (bar 10, 20 and 22). Give at most three optional notes besides.
 
 ## 4. The card
 
-Check the card as the card role's check list below gives it, with `Card_Edits.md` and the starting card if there is one.
+Check the card as the card role's check list below gives it, with `Card_Edits.md` and the starting card if there is one. Each item is bar 27, and the card's text is also held to bar 1 to 9; a modern view on the card is bar 3.
 
 1. Each edit or field is justified by its evidence, and each item the outline or review sends to the card is on it. No modern opinion, date or identification is stated as content anywhere on the card; a modern work appears only in `modernWorks`, its `note` saying what it covers, never what it argues.
 2. With a starting card, nothing else moved: every field not listed in `Card_Edits.md` is word for word.
@@ -28,6 +28,6 @@ Check the card as the card role's check list below gives it, with `Card_Edits.md
 
 ## The verdict
 
-`Final_Check.md` holds the blind renderings, the quote table with its counts and each card change it needs (each `secondReading` as "same", "minor" or "changes meaning", and any `original` to correct), the marks for each changed sentence, and the card findings. Give PASS, or FIX with each change exact (the file, the old text, the new text). A finding is BLOCKING only under the bar; a note is given as an exact change or noted, never a reason for another round. If a BLOCKING fault cannot be settled by an exact change, say so plainly: the story then goes to Mark. "Could be stronger" is not a finding.
+`Final_Check.md` holds the blind renderings, the quote table with its counts and each card change it needs (each `secondReading` as "same", "minor" or "changes meaning", and any `original` to correct), the marks for each changed sentence, and the card findings. Give PASS, or FIX with each change exact (the file, the old text, the new text). A finding is BLOCKING only under the bar, the numbered list in Part 3 of the kit, and cites its number; a note is given as an exact change or noted, never a reason for another round. If a BLOCKING fault cannot be settled by an exact change, say so plainly: the story then goes to Mark. "Could be stronger" is not a finding.
 
 Edit nothing else and do not commit. Reply in under 150 words.
