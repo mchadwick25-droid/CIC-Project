@@ -112,7 +112,7 @@ Witness kinds: **OWN** (his own words), **CONTEMP** (his lifetime), **LATER** (w
 
 **D4. Plato's Symposium.** That the *Banquet* is modeled on, or a Christian answer to, Plato's *Symposium* rests on the editors' notes (A 29826-29833, 29860-29863, 34389-34391; JL 16542-16544) and on the census `why`. The old witnesses give only the title: Jerome's Latin keeps the Greek name "Symposium decem virginum" (JR-L 59162-59163). Photius's summary links Origen, not Methodius, to Plato (A 35894-35895). Dominant Modern Reconstruction: out of the story and the card. A writer may say "a banquet", or "in Greek, a Symposium", which the title holds.
 
-**D5. Where he was bishop.** S1, S4. Olympus (Socrates, Jerome), then Tyre (Jerome), or Patara (John of Damascus, the Menologion). Contested. The story says Olympus in Lycia; the rest goes to the card.
+**D5. Where he was bishop.** S1, S4. Olympus (Socrates, Jerome), then Tyre (Jerome), or Patara (John of Damascus, 8th century; the Menologion, 10th century). Olympus is Documented: the two oldest witnesses agree, and no old source denies it. Contested only as to his other sees. The story says Olympus in Lycia; the rest goes to the card.
 
 **D6. When and how he died.** S2, E13. Jerome gives two dates. The beheading is a 10th-century legend. Contested (date); Legend (manner).
 
