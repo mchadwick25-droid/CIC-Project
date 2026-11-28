@@ -17,7 +17,7 @@ A bare statement says something happened and leaves out **what** it was, **why**
 | A council or ruler decided, ordered, banned | why | Why, and why did it matter? | 15 |
 | "so", "because", "that turned the tide" | source | Says who? | 1 |
 
-Not a bare statement: anything the piece already explains in the same place or nearby; something the piece never mentions; a wish that it were fuller; a name given only as a link (a person named once with their role) when nothing is said to have happened to or by them; an ordinary act, such as a journey or a founding. You read without the sources, so you cannot tell where they give only the act; list it, and the third read settles it [EDGE 8].
+Not a bare statement: anything the piece already explains in the same place or nearby; something the piece never mentions; a wish that it were fuller; a name given only as a link (a person named once with their role) when nothing is said to have happened to or by them; an ordinary act, such as a journey or a founding. You read without the sources, so you cannot tell where they give only the act; list it, and the third read settles it (bar 15).
 
 Look for nothing else. If you trip over a plain factual error or a garbled sentence, note it in one line under `Also noticed`; do not hunt for them.
 

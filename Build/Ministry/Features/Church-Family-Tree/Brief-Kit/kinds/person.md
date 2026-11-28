@@ -37,7 +37,7 @@ Each shape gives how that kind of life usually moves, where its impact sits, and
 
 **Missionary or translator.** The journey, the people they met, and the bridge they built: a language, letters, a church. The impact is in what the people who received it did with it. Trap: telling it only from the sender's side. Say whose record it is.
 
-**Outside witness.** A writer outside the church whose words record it: who they were, why they wrote, exactly what they saw or heard of the Christians, and what those words can and cannot tell us. The impact is in how later readers used the passage: the Christians who answered it, copied it or argued over it. Trap: making the witness a friend or a foe of the church, or stretching a few lines past what they say. Say plainly how short the passage is, and what the old sources leave open; the card lists modern works on it.
+**Outside witness.** A writer outside the church whose words record it: who they were, why they wrote, exactly what they saw or heard of the Christians, and what those words can and cannot tell us. The impact is in how later readers used the passage: the Christians who answered it, copied it or argued over it. Trap: making the witness a friend or a foe of the church, or stretching a few lines past what they say. Say plainly how short the passage is. Saying once what the old sources leave open is allowed where it is the point; elsewhere Part 1's "no sentence that only says what is missing" holds. The card lists modern works on it.
 
 ## References
 

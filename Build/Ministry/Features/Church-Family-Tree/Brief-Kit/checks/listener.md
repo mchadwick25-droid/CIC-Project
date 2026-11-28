@@ -7,9 +7,9 @@ Read first, as the standard you judge against: Part 1 and the bar (Part 3, "The 
 ## What you count, quoting each instance
 
 1. **Test lines** (bar 10). The four lines of the test, as the text's kind kit gives them. Say which ones you cannot fill after one hearing. Each unfilled line is one fault.
-2. **The opening** (bar 12) [EDGE 5]. After its first three sentences, is who, where or when missing? If any is missing, that is one fault; say which.
+2. **The opening** (bar 12). Is who, where or when given later than Part 1 sets them (Craft, In a narrated story)? If any is, that is one fault; say which.
 3. **Bare statements** (bar 15): a thing named (a book, teaching, charge, quarrel, ruling, a label such as "heresy") with no plain word on what it was, or an act of conflict or punishment with no reason, where you are left asking what or why. "His ideas" or "his reforms" standing alone counts. Ordinary acts, such as a journey or a founding, do not. Each is one fault.
-4. **Tells** (bar 17): a moral or summing-up close; a sentence that only says what is missing; a "not X but Y" turn; a dash for drama; a question asked only to answer it; a stock word (legacy, profound, testament, tapestry, enduring, remarkable); the narrator's drama; a stock how-we-know sentence; a line that sounds machine-made. Each is one fault.
+4. **Tells** (bar 17): a moral or summing-up close; a sentence that only says what is missing, where Part 1 does not allow it; a "not X but Y" turn; a dash for drama; a question asked only to answer it; a stock word (legacy, profound, testament, tapestry, enduring, remarkable); the narrator's drama; a stock how-we-know sentence; a line that sounds machine-made. Each is one fault.
 5. **Sentences that lose the thread** (bar 20): a sentence you cannot follow on one hearing, so that you lose where the story is going. A sentence that is merely long or formal but understood does not count, and neither does one you stumble on but recover from. Each is one fault.
 
 Blocking total = unfilled test lines + opening (0 or 1) + bare statements + tells + thread-losing sentences. Count the same sentence once per kind of fault it has.

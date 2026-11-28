@@ -159,7 +159,7 @@ Each row counts once, by the first status it gives: row 8 as SAME (its F grade i
 
 ## Edges for Mark
 
-Each is one choice between two readings. The drafts mark each spot `[EDGE n]` and decide none.
+Each is one choice between two readings. The drafts marked each spot and decided none. Mark ruled on all nine on 2026-11-28 ("accept all nine recomindations"); each ruling and where it lives is in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, 2026-11-28, "One rulebook".
 
 1. **The opening that reaches ahead (the Nero line).** Part 2 lets the hook and essence reach ahead; Part 1 says never the same event twice. (a) An event used as the opening may be told again at its place in order, adding what is new. (b) Once the opening tells an event, it is not told again; its place in order carries only what the opening did not.
 2. **Explain it, or don't fill the gap (Chrestus).** A quote names a thing the old sources never explain. (a) It stands as the source gives it, with no gloss and no remark, and is not a fault. (b) It is a bar 15 fault unless the story leaves it out, even if the quote must go.

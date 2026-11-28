@@ -4,7 +4,7 @@ You decide findings that only one reader flagged, or where two readers' weights 
 
 ## The tests
 
-**Bare statement** (bar 15; bar 1 for a "so" or "because" with no source). The piece says something happened and leaves out what it was, why it happened, or both. Not a finding: something the piece explains nearby; something it never mentions; a wish that it were fuller; a name given only as a link; an ordinary act. Where the packet gives the source lines and they give only the act, the finding does not hold [EDGE 8].
+**Bare statement** (bar 15; bar 1 for a "so" or "because" with no source). The piece says something happened and leaves out what it was, why it happened, or both. Not a finding: something the piece explains nearby; something it never mentions; a wish that it were fuller; a name given only as a link; an ordinary act. The packet points to the story's source lines; where they give only the act, the finding does not hold (bar 15).
 
 **Modern opinion** (bar 3, 4 and 5). A modern scholar, editor, translator or "historians" referred to in the text; a guess or reconstruction told as part of the story; a date hedged on modern reckoning; a later writer named for his argument about what happened. An old witness, and a later writer named for what he did with the text, are never a finding.
 
@@ -24,4 +24,4 @@ Bar: <number>   (only if it holds)
 Why: <one sentence>
 ```
 
-Rule on the words in the piece and the bar, not on what you know of the history. Do not suggest fixes.
+Rule on the words in the piece, its source lines and the bar, not on what you know of the history. Do not suggest fixes.
