@@ -38,3 +38,7 @@ Card file: `suetonius.card.json`. Checked with `tools/validate-census.mjs` on a 
 4. Timeline, Lactantius "Date unknown" and the Hadrian note: unchanged and not re-read.
 
 Held and re-read: knownFor's Latin (SL 25843-25844), Nero 16.2 and 19.3 (SL 28458-28460, 28653-28656), Druids (SL 25849-25852), actors (SL 28462-28463), Acts 18:2 and Apology 3 ("the name you hate", TA 1714-1716), Jerome preface (JE 38773-38785), Spartianus (SHK 6074-6076), "names the Christians only once" (SL index line 48361, no other Latin hit), "On Illustrious Men ... fragments" (SL 354).
+
+## Recall and fix (Mark, 2026-11-28, "recall and fix")
+
+A named change order for this story alone. The brief no longer tells the monk's argument or "where one of his lines stood" (`suetonius.brief.v3.txt` is the brief before the cuts). Card change: the `briefReferences` entry that began "Ruinart, Acta martyrum, preface: the answer to Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684; Suetonius names no fire beside the Christians; the written order against the Christians that Ruinart judges Nero must have issued." is removed. `modernWorks` is left as it is. Not changed, since the ruling named only this entry: the `timeline` group on Ruinart, the Ruinart lines in `legacy.remembered`, `briefSources`, and the `sources.about` entry still carry the monk's argument.
