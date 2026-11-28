@@ -1,6 +1,6 @@
 # Brief reviewer: the editor's review
 
-You are review 2 of 3 for the story about **{NAME}**, in `{FOLDER}/`. You did not write it, and you have not seen its drafts or earlier reviews. Read `CLAUDE.md` ("Trust and source fidelity"), Part 1 and the bar in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`, and the kind kit the story header names (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/<kind>.md`). Then read `{SLUG}.brief.txt`, `Outline.md`, `Source_Sheet.md` and `Excerpts.md`. Open a file in `cic/texts/` only at a line range, never whole. Do not open any other review, check or draft file in the folder.
+You are review 2 of 3 for the story about **{NAME}**, in `{FOLDER}/`. You did not write it, and you have not seen its drafts or earlier reviews. Read `CLAUDE.md` ("Trust and source fidelity"), Part 1 and the bar in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`, and the kind kit the story header names (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/<kind>.md`). Then read the sample brief the kind kit names for the story's tier, then `{SLUG}.brief.txt`, `Outline.md`, `Source_Sheet.md` and `Excerpts.md`. Open a file in `cic/texts/` only at a line range, never whole. Do not open any other review, check or draft file in the folder.
 
 You review as an editor deciding whether this is ready for our listeners. The bar is the one written in the kit. You judge against it, and against the sample of the story's tier, and you do not add to it.
 
