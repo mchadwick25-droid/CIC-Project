@@ -25,11 +25,10 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 ## Waits on Mark
 
 1. **The sample faults.** Ephrem (Open-Gaps 458), Moses the Black (457) and John Wesley (459). The recommendation was one change order for all three. He has not ruled.
-2. **A voice reference for Daniel**, so that tradition and council runs are gated like Alice's. Measured: about −23.1 LUFS and 137 Hz, before gain. Needed before the next recording run.
-3. **The kit shape for traditions known only through their opponents or their own writings** (Open-Gaps 456).
-4. **A possible change order on the 18 cards dated through a named editor** (Open-Gaps 452).
-5. **A check of the site by eye** after #1856, and the promotion of `main` to `live`.
-6. Whether to regrade Justin Martyr or Bardaisan (Open-Gaps 460, 461). The recommendation was no.
+2. **The kit shape for traditions known only through their opponents or their own writings** (Open-Gaps 456).
+3. **A possible change order on the 18 cards dated through a named editor** (Open-Gaps 452).
+4. **A check of the site by eye** after #1856, and the promotion of `main` to `live`.
+5. Whether to regrade Justin Martyr or Bardaisan (Open-Gaps 460, 461). The recommendation was no.
 
 ## Open items
 
@@ -40,6 +39,8 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 | `praat-parselmouth` | none | Every recording session must have it installed (`pip install praat-parselmouth`). `Build/tools/check_narration_chunk.py` needs it for the pitch check. |
 
 Every earlier manager's session is archived. Mark archived the Suetonius grade session, the Justin Martyr sessions and the Justin and Bardaisan release session on 2026-11-28. The Justin and Bardaisan release session still showed an unpushed-work flag when archived; its pull request #1860 had merged.
+
+Daniel's voice reference is recorded (Decision-Log, "Daniel's voice reference is recorded", 2026-11-28): −23.4 LUFS, 136 Hz, in `Build/tools/tree-narration-voice-references.json`. Tradition and council runs are gated like Alice's.
 
 ## Next stories, era 1 order
 
