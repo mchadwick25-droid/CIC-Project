@@ -20,6 +20,12 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 
 Brief, card and all three reviews are final on this branch. Not yet done, in order: (1) the grade, scored once by the Stage Two Kit method, section 5, with the scan readers run as three independent hands (the first set in `Grade/` was one hand, so redo `S01_bare_B` and `S01_modern` with fresh hands) plus the final check's read of the changed sentences; (2) the blind comparison against the Ephrem the Syrian sample (fresh Opus hand); (3) Mark's finished-brief page (brief, card, review counts, grade, blind), sent via the manager; (4) release on his word: census entry and card put in, tree rebuilt, local checks, one draft pull request, costs by hand, Open-Gaps at the next free number. The container cannot fetch churchfamilytree.com. Optional note for the card hand or release: the Nero line's "cooked food" wording. No recording.
 
+## Grade and blind result (2026-11-28, second session) and Mark's ruling
+
+Three independent Opus scan readers plus one third read (`Grade/`): rigor D (three held findings on the final text: the cook-shops clause, the Ruinart "answered a scholar" sentence, the guess that Nero issued a written order), craft A, overall D. Blind comparison against the Ephrem sample: Suetonius C, Ephrem B, clearly worse (`Blind_Result.md`; key `Blind_Key.md`). Page sent: https://claude.ai/artifact/9BjMwjWf3M2XLNotJhG7FL.
+
+**Ruling (Mark, 2026-11-28, relayed by the manager): "One fix pass (Recommended)".** A named change order for Suetonius alone, run as Justin's was: (1) one fresh Opus brief-review hand gives exact changes for the three held rigor findings and for the blind judge's form faults (report-on-the-record framing, the Nero line told twice, Chrestus and Chrestians left unexplained); (2) one Opus reviser applies them; (3) the final check reads the changed sentences and the sentences either side; (4) Mark's page is updated with the changes shown beside the old text and sent to the manager. No regrade unless these steps require one. Cap $5 on this session; if the pass will not fit, hand over from this README.
+
 ## Open items
 
 - Length: the brief is 503 words (about 3:20) against 450 / 3:00. Ruled by the manager under Mark's standing instruction (2026-11-28): accept 503 words, about 3:20, for this story alone.
