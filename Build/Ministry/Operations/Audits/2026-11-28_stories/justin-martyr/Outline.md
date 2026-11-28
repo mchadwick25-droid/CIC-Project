@@ -119,6 +119,7 @@ Kind: person (`kinds/person.md`). File abbreviations and full lines are in `Sour
   - 'His death became his name' / 'the church has called him Martyr ever since'. Say what Tertullian and Hippolytus call him.
   - 'Trypho, a rabbi' or 'a famous rabbi'. Say 'a Jewish man' (AR 87–89: 'a Hebrew of the circumcision').
   - 'Six of his students' or 'his disciples died with him'. Rusticus asks 'Did Justin make you Christians?', and the others answer that they were Christians already or learned it from their parents; only Euelpistus says he heard Justin gladly (GEB 1380–1388; ANF1 29338–29344). Say 'six others' or 'six companions'.
+  - "Rusticus told them to obey the gods and submit to the emperors." The order is said to Justin (GEB 1308–1310; ANF1 29271–29272). Say "Rusticus told Justin to obey the gods and submit to the emperors." The group is told to sacrifice only after Quote 3 (GEB 1422–1423).
 
 - **Leave out:**
   - Epiphanius's date under Hadrian and age of thirty: late, and impossible by Holl's note (EPI 15961–15962).
