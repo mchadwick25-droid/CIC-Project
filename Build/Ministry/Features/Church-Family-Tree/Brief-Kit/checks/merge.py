@@ -1,12 +1,21 @@
 """Match the two bare-statement reads and list what the third read must decide.
 
-Copied from ../../2026-11-25_person-council-grades/scans/merge.py, with this folder's packets.
-Run from the repository root. Reads S<nn>_bare_A.md, S<nn>_bare_B.md and S<nn>_modern.md for
-each scan packet; writes Third_Read_Packet.md and Merge.json; with --finish, after the third read
-(third_read_*.md), also writes Held_Findings.json.
+Run from the repository root on a story's grade folder:
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/merge.py <folder> [--excerpts <Excerpts.md>]
+For each scan packet <folder>/packets/S<nn>.md it reads <folder>/scans/S<nn>_bare_A.md,
+S<nn>_bare_B.md and S<nn>_modern.md, and writes scans/Merge.json and scans/Third_Read_Packet_S<nn>.md,
+whose header points to the packet and, with --excerpts, to the story's source lines. Each finding
+keeps the bar number its read gave (`bar:`). With --finish, after the third read
+(scans/third_read_*.md), it writes scans/Held_Findings.json, taking each ruling's `Bar:` line.
 """
-import json, os, re
-HERE = os.path.dirname(os.path.abspath(__file__))
+import argparse, json, os, re
+ap = argparse.ArgumentParser(description='Match the reads of one grade folder.')
+ap.add_argument('folder')
+ap.add_argument('--excerpts', help="the story's Excerpts.md, named in the third-read packet")
+ap.add_argument('--finish', action='store_true')
+ARGS = ap.parse_args()
+ROOT = os.path.abspath(ARGS.folder)
+HERE = os.path.join(ROOT, 'scans')
 
 def parse(path, modern=False):
     out = {}
@@ -37,7 +46,7 @@ def same(a, b):
 
 import glob
 A, B, M, SOURCE = {}, {}, {}, {}
-for p in sorted(glob.glob(os.path.join(HERE, '..', 'packets', 'S*.md'))):
+for p in sorted(glob.glob(os.path.join(ROOT, 'packets', 'S*.md'))):
     s = os.path.basename(p)[:-3]
     a = parse(os.path.join(HERE, s + '_bare_A.md'))
     SOURCE.update({k: s for k in a})
@@ -67,7 +76,8 @@ for key in A:
                 third.append({'id': f'S{n:03d}', 'key': key, 'test': 'bare statement', 'f': fa, 'weights': [fa['weight'], fb['weight']]})
             else:
                 held[key].append({'quote': fa['quote'], 'missing': fa.get('missing'), 'weight': max(fa['weight'], fb['weight']),
-                                  'weights': [fa['weight'], fb['weight']], 'asks': fa.get('asks'), 'test': 'bare statement', 'decided_by': 'both readers'})
+                                  'weights': [fa['weight'], fb['weight']], 'asks': fa.get('asks'), 'bar': fa.get('bar') or fb.get('bar'),
+                                  'test': 'bare statement', 'decided_by': 'both readers'})
         else:
             n += 1
             third.append({'id': f'S{n:03d}', 'key': key, 'test': 'bare statement', 'f': fa, 'weights': [fa['weight']]})
@@ -81,12 +91,16 @@ for key in A:
 json.dump({'held': held, 'third': third, 'hearts': {k: A[k]['heart'] for k in A}}, open(os.path.join(HERE, 'Merge.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 for s in sorted(set(SOURCE.values())):
     with open(os.path.join(HERE, f'Third_Read_Packet_{s}.md'), 'w', encoding='utf-8') as f:
-        f.write(f'# Third read packet {s}\n\nThe pieces are in `Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/packets/{s}.md`. Read each piece whole before ruling on its findings.\n\n')
+        f.write(f'# Third read packet {s}\n\nThe pieces are in `{os.path.relpath(os.path.join(ROOT, "packets", s + ".md"))}`. Read each piece whole before ruling on its findings.\n\n')
+        if ARGS.excerpts:
+            f.write(f'The source lines are in `{os.path.relpath(os.path.abspath(ARGS.excerpts))}`.\n\n')
         for t in third:
             if SOURCE[t['key']] != s:
                 continue
             fx = t['f']
             extra = f"missing: {fx.get('missing')}" if t['test'] == 'bare statement' else f"kind: {fx.get('kind')} | who: {fx.get('who')}"
+            if fx.get('bar'):
+                extra += f" | bar: {fx.get('bar')}"
             f.write(f"## {t['id']}\nPiece: {t['key']}\nHeart: {A[t['key']]['heart']}\nTest: {t['test']}\nFinding: \"{fx['quote']}\" | {extra} | weights given: {t['weights']}\n\n")
 print(sum(len(v) for v in held.values()), 'agreed;', len(third), 'to third read', sum(t['test']=='modern opinion' for t in third), 'modern')
 
@@ -100,22 +114,23 @@ def finish():
         fid = block.split('\n', 1)[0].strip()
         r = re.search(r'^Ruling:\s*(.*)$', block, re.M).group(1).strip().lower()
         w = re.search(r'^Weight:\s*(\d)', block, re.M)
-        rulings[fid] = (r.startswith('holds'), int(w.group(1)) if w else None)
+        b = re.search(r'^Bar:\s*(\d+)', block, re.M)
+        rulings[fid] = (r.startswith('holds'), int(w.group(1)) if w else None, b.group(1) if b else None)
     held = data['held']
     for t in data['third']:
         if t['id'] not in rulings:
             raise SystemExit('no third-read ruling for ' + t['id'])
-        ok, w = rulings[t['id']]
+        ok, w, b = rulings[t['id']]
         if not ok:
             continue
         f = dict(t['f'])
         f.update({'weight': w, 'test': t['test'], 'decided_by': 'Opus third read', 'id': t['id']})
+        if b:
+            f['bar'] = b
         held[t['key']].append(f)
     json.dump(held, open(os.path.join(HERE, 'Held_Findings.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     print(sum(len(v) for v in held.values()), 'held;', sum(1 for v in rulings.values() if v[0]), 'of', len(rulings), 'third-read findings hold')
 
 
-if __name__ == '__main__':
-    import sys
-    if '--finish' in sys.argv:
-        finish()
+if ARGS.finish:
+    finish()

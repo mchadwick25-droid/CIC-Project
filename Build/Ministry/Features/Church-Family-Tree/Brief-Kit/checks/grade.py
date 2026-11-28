@@ -1,10 +1,11 @@
-"""Grade the 15 new era 1 person briefs from the scans and the listener read.
+"""Grade briefs from the scans and the listener read (Stage Two Kit, section 5).
 
-The rules are ../2026-11-25_person-council-grades/grade.py, unchanged. Every brief is scanned
-here (none reuses the 11-23 rank, whose readings were of older text), and each row carries its
-old grade from ../2026-11-25_person-council-grades/Grades.csv. Run from the repository root:
-python Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/grade.py
-Reads only; writes Grades.csv, Grades.json and Rebuild_Order.csv in this folder.
+Run from the repository root on a story's grade folder:
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade.py <folder> [--old <Grades.csv>]
+The folder holds Set.json, listener/L*.md, scans/Held_Findings.json (from merge.py --finish), and
+optionally Hedged_Dates.json and trust/Trust_Results.json. --old gives an earlier Grades.csv whose
+grades each row carries beside its own. Writes Grades.csv, Grades.json and Rebuild_Order.csv there.
+grade_whole.py imports this file for scan_items() and parse_listener().
 """
 import csv
 import glob
@@ -12,8 +13,6 @@ import json
 import os
 import re
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-OLD = os.path.join(HERE, '..', '2026-11-25_person-council-grades', 'Grades.csv')
 ORDER = 'FDCBA'
 ACTION = {'F': 'must be redone', 'D': 'should be redone', 'C': 'would benefit',
           'B': 'OK to keep', 'A': 'great as is'}
@@ -50,9 +49,9 @@ def rigor(items):
     return 'B', 'no fault found by the scans', counts
 
 
-def parse_listener():
+def parse_listener(here):
     out = {}
-    for f in sorted(glob.glob(os.path.join(HERE, 'listener', 'L*.md'))):
+    for f in sorted(glob.glob(os.path.join(here, 'listener', 'L*.md'))):
         text = open(f, encoding='utf-8').read()
         for block in re.split(r'^## ', text, flags=re.M)[1:]:
             pid = block.split('\n', 1)[0].strip()
@@ -127,18 +126,18 @@ def reach_key(x):
     return tuple(0 if label in x['reach_basis'].split(', ') else 1 for _, label in REACH)
 
 
-def scan_items():
-    """The held findings of this audit's own scans.
+def scan_items(here):
+    """The held findings of the folder's own scans, each with its bar number where the reads gave one.
 
     A guess whose hedge is only on a date counts as an ordinary modern finding (Mark, 2026-11-26);
     Hedged_Dates.json lists them.
     """
     items = {}
-    own = os.path.join(HERE, 'scans', 'Held_Findings.json')
+    own = os.path.join(here, 'scans', 'Held_Findings.json')
     if os.path.exists(own):
         for key, its in json.load(open(own, encoding='utf-8')).items():
             items[key] = its
-    hd = os.path.join(HERE, 'Hedged_Dates.json')
+    hd = os.path.join(here, 'Hedged_Dates.json')
     if os.path.exists(hd):
         for d in json.load(open(hd, encoding='utf-8')):
             for i in items.get('tree/' + d['id'], []):
@@ -147,19 +146,20 @@ def scan_items():
     return items
 
 
-def main():
-    tset = json.load(open(os.path.join(HERE, 'Set.json'), encoding='utf-8'))
+def main(here, old_path=None):
+    tset = json.load(open(os.path.join(here, 'Set.json'), encoding='utf-8'))
     own_keys = set()
-    own = os.path.join(HERE, 'scans', 'Held_Findings.json')
+    own = os.path.join(here, 'scans', 'Held_Findings.json')
     if os.path.exists(own):
         own_keys = set(json.load(open(own, encoding='utf-8')))
     trust = {}
-    tp = os.path.join(HERE, 'trust', 'Trust_Results.json')
+    tp = os.path.join(here, 'trust', 'Trust_Results.json')
     if os.path.exists(tp):
         trust = json.load(open(tp, encoding='utf-8'))
-    items = scan_items()
-    listen = parse_listener()
-    old = {r['id']: r for r in csv.DictReader(open(OLD, encoding='utf-8'))}
+    items = scan_items(here)
+    listen = parse_listener(here)
+    old = {r['id']: r for r in csv.DictReader(open(old_path, encoding='utf-8'))} if old_path else {}
+    none = {'overall': '', 'rigor': '', 'craft': ''}
     rows = []
     for e in tset:
         key = 'tree/' + e['id']
@@ -192,18 +192,19 @@ def main():
             'drift': r['drift'], 'overall': overall, 'action': ACTION[overall],
             'reason': reason, 'blocking': blocking,
             'reach': reach(e), 'reach_basis': reach_basis(e),
-            'old_overall': old[e['id']]['overall'], 'old_rigor': old[e['id']]['rigor'], 'old_craft': old[e['id']]['craft'],
+            'old_overall': old.get(e['id'], none)['overall'], 'old_rigor': old.get(e['id'], none)['rigor'],
+            'old_craft': old.get(e['id'], none)['craft'],
         })
     rows.sort(key=lambda x: (ORDER.index(x['overall']), -x['blocking'], x['id']))
     cols = ['id', 'name', 'old_overall', 'old_rigor', 'old_craft', 'kind', 'era', 'batch', 'reference', 'words', 'rigor', 'rigor_basis', 'craft', 'craft_counts', 'listen_to_end',
             'form', 'drift', 'overall', 'action']
-    with open(os.path.join(HERE, 'Grades.csv'), 'w', newline='', encoding='utf-8') as f:
+    with open(os.path.join(here, 'Grades.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()
         w.writerows(rows)
-    json.dump(rows, open(os.path.join(HERE, 'Grades.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    json.dump(rows, open(os.path.join(here, 'Grades.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     order = sorted(rows, key=lambda x: (ORDER.index(x['overall']), reach_key(x), -x['blocking'], x['id']))
-    with open(os.path.join(HERE, 'Rebuild_Order.csv'), 'w', newline='', encoding='utf-8') as f:
+    with open(os.path.join(here, 'Rebuild_Order.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)
         w.writerow(['rank', 'id', 'name', 'kind', 'era', 'batch', 'reference', 'overall', 'action',
                     'rigor', 'craft', 'reach', 'reach_basis'])
@@ -217,4 +218,9 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    import argparse
+    ap = argparse.ArgumentParser(description='Grade the briefs of one grade folder.')
+    ap.add_argument('folder')
+    ap.add_argument('--old', help='an earlier Grades.csv to carry beside each row')
+    a = ap.parse_args()
+    main(os.path.abspath(a.folder), a.old)

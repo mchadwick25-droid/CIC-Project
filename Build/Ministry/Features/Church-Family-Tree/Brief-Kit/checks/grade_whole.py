@@ -1,10 +1,13 @@
-"""Grade on the whole text: every held finding weighed by its size (Mark, 2026-11-28, option "a").
+"""Grade on the whole text: every held finding weighed by its size (Stage Two Kit, section 5).
 
-Uses only findings already held: this folder's scans, listener read and hedged dates, through
-grade.py's own readers, and the same for ../2026-11-25_person-council-grades/ as calibration.
-grade.py is left unchanged. Run from the repository root:
-python Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/grade_whole.py
-Writes Grades_Whole.csv, Grades_Whole.json and Calibration_Whole.json in this folder.
+Uses only findings already held in a story's grade folder (its scans, listener read and hedged
+dates), read through grade.py beside this file. Each finding carries its bar number (Brief Kit,
+Part 3): the one its read gave, or else the bar line its kind of finding names. Run from the
+repository root:
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade_whole.py <folder> [--calibrate <folder>]
+Writes Grade_Whole.json and Grades_Whole.csv in the folder. Where the folder holds grade.py's
+Grades.json, each row carries that grade beside its own. --calibrate scores a second grade folder
+the same way and writes Calibration_Whole.json beside the first.
 """
 import csv
 import importlib.util
@@ -14,7 +17,6 @@ import re
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-NOV25 = os.path.join(HERE, '..', '2026-11-25_person-council-grades')
 
 # ---- Weights by size, committed before any brief was scored. ----
 SIZE = {
@@ -93,10 +95,30 @@ def letter(points_sum, words, has_large):
     return g, round(ld, 1)
 
 
-def finding(dim, kind, band, quote, fix, why=''):
+# The bar line each kind of finding names (Brief Kit, Part 3, "The bar"), where its read gave none.
+BAR = {
+    ('rigor', 'bare'): 15, ('rigor', 'hedged date'): 4, ('rigor', 'later writer'): 5,
+    ('rigor', 'modern'): 3, ('rigor', 'guess'): 3, ('rigor', 'trust'): 1,
+    ('craft', 'test line'): 10, ('craft', 'opening'): 12, ('craft', 'bare'): 15, ('craft', 'tell'): 17,
+    ('craft', 'thread'): 20, ('craft', 'pull'): 12, ('craft', 'leave'): 20, ('craft', 'summary'): 14,
+}
+
+
+def bar_of(item, dim, kind):
+    """The bar number a read wrote in its `bar:` field, else the one its kind names."""
+    m = re.search(r'\d+', str(item.get('bar', ''))) if item else None
+    if m:
+        return int(m.group(0))
+    if item and dim == 'rigor' and kind == 'bare' and item.get('missing') == 'source':
+        return 1
+    return BAR.get((dim, kind))
+
+
+def finding(dim, kind, band, quote, fix, why='', bar=None):
     size, reason = KIND[(dim, kind, band)]
     return {'dim': dim, 'kind': kind, 'band': band, 'size': size, 'weight': SIZE[size],
-            'quote': quote, 'fix': fix, 'reason': reason, 'why': why}
+            'quote': quote, 'fix': fix, 'reason': reason, 'why': why,
+            'bar': bar if bar is not None else BAR.get((dim, kind))}
 
 
 def rigor_findings(items, trust):
@@ -107,16 +129,19 @@ def rigor_findings(items, trust):
             asks = i.get('asks', '')
             out.append(finding('rigor', 'bare', band, i['quote'],
                                f"Answer in a clause, from the source: {asks} If the old source gives only the act, leave it as told and the finding falls.",
-                               i.get('decided_by', '')))
+                               i.get('decided_by', ''), bar_of(i, 'rigor', 'bare')))
         elif i.get('kind') == 'hedged date':
             out.append(finding('rigor', 'hedged date', 'any', i['quote'],
-                               'Give the date only as roughly as the old sources allow, or cut it.', i.get('decided_by', '')))
+                               'Give the date only as roughly as the old sources allow, or cut it.', i.get('decided_by', ''),
+                               bar_of(i, 'rigor', 'hedged date')))
         elif i.get('kind') == 'guess':
             out.append(finding('rigor', 'guess', band, i['quote'],
-                               'Cut the clause, or give it in the voice of an old witness who says it.', i.get('decided_by', '')))
+                               'Cut the clause, or give it in the voice of an old witness who says it.', i.get('decided_by', ''),
+                               bar_of(i, 'rigor', 'guess')))
         else:
             out.append(finding('rigor', 'modern', band, i['quote'],
-                               'Cut the clause, or say what the old sources themselves say.', i.get('decided_by', '')))
+                               'Cut the clause, or say what the old sources themselves say.', i.get('decided_by', ''),
+                               bar_of(i, 'rigor', i.get('kind') if i.get('kind') == 'later writer' else 'modern')))
     if trust and not trust.get('all_hold'):
         n = trust.get('not_holding', 0)
         heart = trust.get('heart_blocking', False)
@@ -188,8 +213,8 @@ def pulls(path):
 
 def score(mod, here, set_path, trust_path):
     tset = json.load(open(set_path, encoding='utf-8'))
-    items = mod.scan_items()
-    listen = mod.parse_listener()
+    items = mod.scan_items(here)
+    listen = mod.parse_listener(here)
     li, pl = {}, {}
     import glob
     for f in sorted(glob.glob(os.path.join(here, 'listener', 'L*.md'))):
@@ -230,30 +255,38 @@ def strict(row):
     return rg
 
 
-def main():
-    today = load('grade28', os.path.join(HERE, 'grade.py'))
-    nov25 = load('grade25', os.path.join(NOV25, 'grade.py'))
-    rows = score(today, HERE, os.path.join(HERE, 'Set.json'), os.path.join(HERE, 'trust', 'Trust_Results.json'))
-    old = {r['id']: r for r in json.load(open(os.path.join(HERE, 'Grades.json'), encoding='utf-8'))}
+def main(here, cal_here=None):
+    mod = load('grade_here', os.path.join(HERE, 'grade.py'))
+    rows = score(mod, here, os.path.join(here, 'Set.json'), os.path.join(here, 'trust', 'Trust_Results.json'))
+    gp = os.path.join(here, 'Grades.json')
+    old = {r['id']: r for r in json.load(open(gp, encoding='utf-8'))} if os.path.exists(gp) else {}
     for x in rows:
-        o = old[x['id']]
-        x.update({'old_conversion': o['overall'], 'old_conversion_rigor': o['rigor'], 'old_conversion_craft': o['craft'],
-                  'old_live': o['old_overall'], 'strict_rigor': strict(x)})
+        o = old.get(x['id'])
+        if o:
+            x.update({'old_conversion': o['overall'], 'old_conversion_rigor': o['rigor'], 'old_conversion_craft': o['craft'],
+                      'old_live': o['old_overall']})
+        x['strict_rigor'] = strict(x)
     rows.sort(key=lambda x: (POINTS[x['overall']], x['id']))
-    json.dump(rows, open(os.path.join(HERE, 'Grades_Whole.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    json.dump(rows, open(os.path.join(here, 'Grade_Whole.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     cols = ['id', 'name', 'words', 'rigor', 'rigor_load', 'craft', 'craft_load', 'overall', 'action',
             'old_conversion', 'old_conversion_rigor', 'old_conversion_craft', 'old_live', 'strict_rigor']
-    with open(os.path.join(HERE, 'Grades_Whole.csv'), 'w', newline='', encoding='utf-8') as f:
+    with open(os.path.join(here, 'Grades_Whole.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()
         w.writerows(rows)
-    cal = score(nov25, NOV25, os.path.join(NOV25, 'Set.json'), os.path.join(NOV25, 'trust', 'Trust_Results.json'))
-    old25 = {r['id']: r for r in csv.DictReader(open(os.path.join(NOV25, 'Grades.csv'), encoding='utf-8'))}
+    for r in rows:
+        print(r['id'], 'rigor', r['rigor'], r['rigor_load'], 'craft', r['craft'], r['craft_load'], 'overall', r['overall'], '-', r['action'])
+        for f in r['findings']:
+            print(' ', f['dim'], f['kind'], f['band'], f['size'], 'bar', f['bar'], '|', f['quote'])
+    if not cal_here:
+        return
+    cal = score(mod, cal_here, os.path.join(cal_here, 'Set.json'), os.path.join(cal_here, 'trust', 'Trust_Results.json'))
+    old25 = {r['id']: r for r in csv.DictReader(open(os.path.join(cal_here, 'Grades.csv'), encoding='utf-8'))}
     for x in cal:
         x['old_conversion'] = old25[x['id']]['overall']
     weak = [x for x in cal if x['old_conversion'] in 'DF']
     summary = {
-        'today_new': dict(Counter(x['overall'] for x in rows)), 'today_old': dict(Counter(x['old_conversion'] for x in rows)),
+        'today_new': dict(Counter(x['overall'] for x in rows)), 'today_old': dict(Counter(x.get('old_conversion') for x in rows)),
         'nov25_new': dict(Counter(x['overall'] for x in cal)), 'nov25_old': dict(Counter(x['old_conversion'] for x in cal)),
         'nov25_old_D_or_F_now': dict(Counter(x['overall'] for x in weak)),
         'nov25_kit_new': dict(Counter(x['overall'] for x in cal if x['batch'] != 'before the kit')),
@@ -267,9 +300,14 @@ def main():
                            'nov25_bare_all': sum(1 for x in cal for f in x['findings'] if f['kind'] == 'bare')},
     }
     json.dump({'summary': summary, 'rows': [{k: x[k] for k in ('id', 'name', 'batch', 'reference', 'words', 'rigor', 'craft', 'overall', 'old_conversion')} for x in cal]},
-              open(os.path.join(HERE, 'Calibration_Whole.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+              open(os.path.join(here, 'Calibration_Whole.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     print(json.dumps(summary, indent=0))
 
 
 if __name__ == '__main__':
-    main()
+    import argparse
+    ap = argparse.ArgumentParser(description='Grade one grade folder on the whole text.')
+    ap.add_argument('folder')
+    ap.add_argument('--calibrate', help='a second grade folder to score the same way, for calibration')
+    a = ap.parse_args()
+    main(os.path.abspath(a.folder), os.path.abspath(a.calibrate) if a.calibrate else None)
