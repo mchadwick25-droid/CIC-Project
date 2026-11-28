@@ -33,6 +33,7 @@ TIMES = AUDIO / "paragraph-times.json"
 MARKER = "const DATA = "
 
 MODEL = "base.en"
+FALLBACK_MODEL = "small.en"  # tried only for a brief MODEL cannot place surely
 MIN_MATCH_RATIO = 0.85
 MAX_LEAD_WORDS = 2
 LEAD_IN = 0.15
@@ -141,10 +142,14 @@ def main(argv: list[str] | None = None) -> int:
     from faster_whisper import WhisperModel  # imported here so --check runs without it
 
     model = WhisperModel(MODEL, device="cpu", compute_type="int8")
+    fallback = None
     placed = skipped = 0
     for n, i in enumerate(ids, 1):
         text = entries[i]["longDescription"]
         starts = paragraph_starts(text, transcribe(model, AUDIO / manifest[i]["file"]))
+        if not starts:
+            fallback = fallback or WhisperModel(FALLBACK_MODEL, device="cpu", compute_type="int8")
+            starts = paragraph_starts(text, transcribe(fallback, AUDIO / manifest[i]["file"]))
         if starts:
             store[i] = {"text_sha256": text_hash(text), "starts": starts}
             placed += 1
@@ -153,7 +158,7 @@ def main(argv: list[str] | None = None) -> int:
             skipped += 1
         print(f"[{n}/{len(ids)}] {i}: {'placed' if starts else 'no sure match'}", flush=True)
         TIMES.write_text(json.dumps(dict(sorted(store.items())), indent=1) + "\n", encoding="utf-8")
-    print(f"model {MODEL}: {placed} briefs placed, {skipped} left without times")
+    print(f"models {MODEL}, then {FALLBACK_MODEL} where needed: {placed} briefs placed, {skipped} left without times")
     return 0
 
 
