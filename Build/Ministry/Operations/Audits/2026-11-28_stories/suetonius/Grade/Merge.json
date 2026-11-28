@@ -1,0 +1,91 @@
+{
+ "held": {
+  "tree/suetonius": [
+   {
+    "quote": "the stage actors and their fan clubs were sent from the city",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why were the actors and their fan clubs sent away?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "another Roman historian ties their deaths under Nero to the fire",
+    "missing": "source",
+    "weight": 2,
+    "weights": [
+     1,
+     2
+    ],
+    "asks": "Which historian says so?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/suetonius",
+   "test": "bare statement",
+   "f": {
+    "quote": "spending was limited, and cook-shops could sell only beans and greens",
+    "missing": "why",
+    "weight": 1,
+    "asks": "Why did Nero limit spending and restrict what the cook-shops sold?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/suetonius",
+   "test": "modern opinion",
+   "f": {
+    "quote": "Christian writers read his books and answered the name he used, and later scholars built arguments on where his lines stood.",
+    "kind": "modern writer",
+    "weight": 2,
+    "who": "unnamed (\"later scholars\")"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S003",
+   "key": "tree/suetonius",
+   "test": "modern opinion",
+   "f": {
+    "quote": "In the late 1600s, the monk Thierry Ruinart answered a scholar who said few martyrs had died.",
+    "kind": "modern writer",
+    "weight": 2,
+    "who": "Thierry Ruinart; an unnamed scholar"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S004",
+   "key": "tree/suetonius",
+   "test": "modern opinion",
+   "f": {
+    "quote": "From the Nero line's place in that list, he argued that Nero must have issued a written order against the Christians, though Suetonius names none.",
+    "kind": "guess",
+    "weight": 2,
+    "who": "Thierry Ruinart"
+   },
+   "weights": [
+    2
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/suetonius": "Suetonius was a Roman scholar, once the emperor's secretary, who wrote the lives of the first twelve Caesars. In two of those lives, one line each is all the tree needs of him: Claudius drove the Jewish people from Rome for disturbances \"at the urging of Chrestus\", and Nero laid punishments on the Christians, a \"new and wicked cult\", an act Suetonius filed among those that earned no blame or even praise. Christian writers read his books and answered the name he used, and later scholars built arguments on where his two lines stood."
+ }
+}
