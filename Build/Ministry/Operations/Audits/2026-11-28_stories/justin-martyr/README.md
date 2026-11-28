@@ -17,6 +17,7 @@ Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Minist
   - Limits for this session: cost cap $20 on the session's own record ("$20 (Recommended)"); context 150,000 tokens.
   - The length, a named exception for Justin alone (2026-11-28, after the draft ran 682 words on the full Cut first list): "Allow about 4:30 (Recommended)": about 4:30, up to about 690 words, replacing "up to about 4:00, about 600 words" for this story only. The 682-word draft stands. Logged in the Decision-Log at release.
   - The finished brief (2026-11-28, relayed by the manager): "One craft pass (Recommended)". A named change order for Justin alone: exact changes for the grade readers' unmet test line ("what Justin changed") and for the blind judge's three structural faults, one craft revision by an Opus hand, then the final check on the changed sentences. Release with Bardaisan follows.
+  - The finished brief after the craft pass (2026-11-28, relayed by the era 1 (3) manager): "Approve, take the note (Recommended)". Justin approved for release; the final check's note 1 applied word for word ("With it he defended the one God:" to "With it Irenaeus defended the one God:"), same length.
   - Bardaisan of Edessa ships with Justin in one pull request ("wait to ship with justin").
 
 ## Why it is rebuilt
@@ -34,6 +35,12 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 6. Review 3, the final check (`Final_Check.md`): the brief passes; two card fixes applied word for word. Final grade D (rigor C, craft F). Blind comparison against Wesley: Justin B−, "slightly better" (`Grade/Blind_Result.md`). Mark's ruling at the finished-brief stop (page https://claude.ai/artifact/NCHh1amfRFV4GLsBsdbc5w): one craft pass (see rulings). The first session stopped here at its context line (195,000 used, past 150,000) and $17.49 of its $20 cap; the craft pass runs in a fresh session. The grade's folder is `Grade/`, set up from the Tertullian precedent.
 
 7. The craft pass (Mark's change order, this session, Opus hands with the header and nothing else). Exact changes (`Craft_Review.md`): one change for each of the four items; item 4 settled by item 1's change; four Do not say lines; nothing back to the outline. Craft revision (`Revision_Craft.md`, backup `justin-martyr.brief.v2.txt`): applied word for word, Do not say lines added to `Outline.md`, both optional notes not taken; 690 words (about 4:36), grade 7.9 (names out 7.2), reading ease names out 75.0: pass; essence ends at word 157. Final check of the changed sentences (`Final_Check_Craft.md`): PASS; 5 changed sentences, 5 HELD, 0 NOT HELD; craft lines 8 MET, 0 NOT MET; the listener can say what Justin changed; one card fix (the Irenaeus `briefSources` line range 44907-44917 to 44907-44919), applied word for word; three optional notes, not taken (note 1, "he" to "Irenaeus", shown to Mark). `check_tree_overlap.py`: only the known Flavia/Flavian false match. **Stopped for Mark: the finished brief.**
+
+## Next: the release (a fresh session starts here)
+
+Mark approved Justin for release (ruling above, note applied). The craft-pass session stopped at its context line (151,000, past 150,000) before release. A fresh session:
+1. Release, Justin with Bardaisan in one draft pull request into `main` (`roles/release.md`, a Sonnet or Haiku hand, both stories). Justin's final check is `Final_Check.md` plus `Final_Check_Craft.md` (its card fix already applied; nothing left to apply). Bardaisan: `claude/cft-story-bardaisan` at 79dcc0e0, settled, not reviewed or changed. Decision-Log entries for each story's rulings with where each lives; Justin's named changes (the trial though the kit names an ordinary tier; the 4:30 length; the craft pass) are "this story only". Costs: Justin's from this README (story to date about $25.2: $3.24, $17.49, and the craft-pass session's $4.50 to this handover, plus the release session); Bardaisan's about $23.3 from its README. Open-Gaps entries at the next free number. Push once after the local checks pass, mark ready, merge on green CI. The container cannot fetch churchfamilytree.com: the eye-check is Mark's. Promotion to `live` is Mark's call.
+2. Then the House Church recording, as the item below states, if that session's cap and context allow.
 
 ## Open items
 
@@ -97,4 +104,4 @@ Hands this session (tokens as reported at hand-back): outline check, Opus, 236k;
 
 `get_session` does not show `usage.cost_usd` for this session (checked after step 1). Cap $15.
 
-Craft-pass session (`session_01JMNsSCdV3pCkT7S3HDgAkx`, cap $10): $2.52 after the final check (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill). Hands: exact changes, Opus, 153k; craft revision, Opus, 107k; final check, Opus, 115k.
+Craft-pass session (`session_01JMNsSCdV3pCkT7S3HDgAkx`, cap $10): $2.52 after the final check (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill). Hands: exact changes, Opus, 153k; craft revision, Opus, 107k; final check, Opus, 115k. At handover (Mark's approval read, note applied): $4.50, context 151,000.
