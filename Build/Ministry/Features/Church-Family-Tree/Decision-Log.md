@@ -6619,3 +6619,21 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 1. The coordinating thread runs on Sonnet and stays small: it keeps each hand's short reply and the tools' summaries, never reads a source, an excerpt, a draft or a review file, and a Sonnet hand applies each exact change word for word that no role prompt assigns. Its context line is 60,000 tokens. Research, writing, revision, the three reviews and the blind comparison stay on Opus. Lives: `Brief-Kit/Kit.md`, Part 3 (first paragraph, step 3, and Trials and guards); `Brief-Kit/Launch_Template.md`.
 2. The kit's trial runs again on one ordinary-tier story built from scratch, with the thread's cost recorded apart from its hands' cost. The manager suggested Suetonius, next on the era 1 list.
 3. The kit edit's independent check (2026-11-28) found four lines that still had the thread reading or applying changes, or a reply length that clashed with the role prompts; its exact changes were applied word for word: "one-line" became "short"; the Sonnet hand applies only the changes no role prompt assigns; Part 3, step 3 and Trials and guards now give the edits to a Sonnet hand.
+
+## 2026-11-28 — Suetonius: length 503 words, about 3:20, accepted (manager, under Mark's standing instruction)
+
+**Why.** The approved heart was Ordinary, 3:00, 450 words (Mark, 2026-11-28, "Ordinary, 3:00 (Recommended)"). The brief reached 503 words after the second review's fixes.
+
+**Decided (manager, under Mark's standing instruction, 2026-11-28).** Accept 503 words, about 3:20, for this story alone. The fix pass later brought it to 515 words (scorer 512), about 3:26, which the fix pass's own rule counted as the accepted length. Lives: this story only. The brief is the census `longDescription` of `suetonius`.
+
+## 2026-11-28 — Suetonius: the grade, the blind comparison and one fix pass (Mark)
+
+**Why.** The first full grade was D (rigor D, craft A): three held findings on the final text (the cook-shops clause, the Ruinart "answered a scholar" sentence, the guess that Nero issued a written order). The blind comparison against the Ephrem the Syrian sample was C against B, clearly worse, on form: the story read as a report on the record, told the Nero line twice, and left Chrestus and Chrestians unexplained.
+
+**Decided (Mark, 2026-11-28, relayed by the manager): "One fix pass (Recommended)".** A change order for this story alone, run as Justin Martyr's was: a fresh brief review for exact changes, one reviser applying them word for word, a final check on the changed sentences and their neighbours. No regrade unless a step required one. The pass changed five passages: the opening, the Claudius line, the Nero verdict, the Tertullian line and the monk's argument. The final check passed with 0 blocking, 12 changed sentences held, and no quote changed; one minor card change was applied. No regrade was run. Lives: this story only. Open-Gaps 462 holds what is open.
+
+## 2026-11-28 — Suetonius: the kit's trial of the small thread, and its cost (Mark)
+
+**Why.** The change order "Brief kit: a small coordinating thread, on Sonnet" (this log, 2026-11-28) set the next story as a trial built from scratch.
+
+**Decided (Mark, 2026-11-28): "With the small thread (Recommended)".** Suetonius ran under it. Lives: this story only; the kit's own text did not change. Cost, on the sessions' own measure at list rates (telemetry, not a bill): the first coordinating session $11.92 (cap $12), the second $4.87 at the manager's reading (cap $5), and the fix-pass page and release session, whose record is not readable from inside it. The hands' costs are in the story's `Release.md`.

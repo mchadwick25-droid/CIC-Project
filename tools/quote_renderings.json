@@ -2005,40 +2005,40 @@
   },
   {
    "id": "suetonius",
-   "quote": "He drove out of Rome the Jewish people who kept rioting at the urging of Chrestus.",
+   "quote": "He drove from Rome the Jewish people, who were constantly making disturbances at the urging of Chrestus.",
    "original": {
     "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
     "lines": "25843-25844",
     "language": "Latin"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
-    "verdict": "minor"
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
+    "verdict": "same"
    }
   },
   {
    "id": "suetonius",
-   "quote": "Punishments were laid on the Christians, a kind of people holding a new and harmful superstition.",
+   "quote": "Punishments were laid on the Christians, a kind of people given to a new and wicked cult.",
    "original": {
     "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
     "lines": "28458-28460",
     "language": "Latin"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
    "id": "suetonius",
-   "quote": "You say it wrong, and call us 'Chrestians', for you are not even clearly sure of the name itself. Even so, it rings of sweetness or goodness.",
+   "quote": "I have gathered these acts into one place. Some deserve no blame, and some even deserve no small praise. I gathered them to set them apart from his shameful deeds and crimes. Those I will tell next.",
    "original": {
-    "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
-    "lines": "3904-3907",
+    "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
+    "lines": "28653-28656",
     "language": "Latin"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
     "verdict": "same"
    }
   },
