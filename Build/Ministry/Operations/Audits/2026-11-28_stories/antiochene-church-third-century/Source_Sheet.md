@@ -160,7 +160,7 @@ What the record does not hold: any word of Paul's own that is undisputed (D4), a
 
 ## Library sweep
 
-**Searched.** The card's `sources`, `voices`, `people` and `documentedStories` fields (starting list only). The corpus-map bucket `cic/corpus-map/antiochene-church-third-century.yaml` (rows: Chrysostom's homily on Lucian; the *Didascalia*; Eusebius VII.27-30 and VIII.13, IX.6; Jerome *De viris* 77; the Malchion letter in ANF 6; Bardy's and Loofs's Paul fragments; Josephus, Philo and the Clementine liturgy as context rows). `WORKS.yaml`, `AUTHOR-IDS.yaml` and `RETRIEVAL-HINTS.md` have no entry for Paul, Malchion or this synod. `cic/texts/` searched for "Samosat" (275 files with at least one hit), "Malchion"/"Μαλχίων" (33 files), "Paulianist"/"Παυλιανισ" (40 files), and Antioch in Eusebius VI-IX, Athanasius, Hilary, Theodoret, Jerome and Hefele. Census-wide search for quote reuse (no quote below is used in another story on the tree).
+**Searched.** The card's `sources`, `voices`, `people` and `documentedStories` fields (starting list only). The corpus-map bucket `cic/corpus-map/antiochene-church-third-century.yaml` (rows: Chrysostom's homily on Lucian; the *Didascalia*; Eusebius VII.27-30 and VIII.13, IX.6; Jerome *De viris* 77; the Malchion letter in ANF 6; Bardy's and Loofs's Paul fragments; Josephus, Philo and the Clementine liturgy as context rows). `WORKS.yaml`, `AUTHOR-IDS.yaml` and `RETRIEVAL-HINTS.md` have no entry for Paul, Malchion or this synod. `cic/texts/` searched for "Samosat" (275 files with at least one hit), "Malchion"/"Μαλχίων" (33 files), "Paulianist"/"Παυλιανισ" (40 files), and Antioch in Eusebius VI-IX, Athanasius, Hilary, Theodoret, Jerome, Epiphanius and Hefele. Census-wide search for quote reuse (no quote below is used in another story on the tree).
 
 **Used.** EG, EE, M, JR, AS, HS, HF (above).
 
@@ -173,4 +173,5 @@ What the record does not hold: any word of Paul's own that is undisputed (D4), a
 - The Clementine liturgy (Apostolic Constitutions VIII): later than the window, marked needs-ruling. Not used.
 - Paul's fragments (Bardy, Loofs): disputed (D4). Not used.
 - Malchion's disputation fragments (M 17581-17631): his own words, but they turn on a technical point about Wisdom and the body that would need a long gloss. Card.
+- Epiphanius, *Panarion* 65, Against Paul of Samosata (Oehler 29244 on; PG 42 from 602): LATER, about 100 years, a hostile heresiologist writing on Paul's teaching, which this story tells only as the synod's charge and Eusebius's account. Not used.
 - Duchesne, Harnack, Hefele's commentary, Michael the Syrian and the many later chronicles with passing mentions: modern works (EDITOR) or late retellings that add no held fact. Hefele's printed canon text only is used (I2).
