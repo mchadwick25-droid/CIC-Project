@@ -16,6 +16,7 @@ Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Minist
   - Justin stands as the kit's first trial though the kit names an ordinary-tier story ("Justin is the trial (Recommended)"): a named change for this trial alone, listed at release. The trial's cost is recorded hand by hand; if the whole story (step 1 cost $3.24 in the earlier session) passes about $17, the cost is traced hand by hand in this README.
   - Limits for this session: cost cap $20 on the session's own record ("$20 (Recommended)"); context 150,000 tokens.
   - The length, a named exception for Justin alone (2026-11-28, after the draft ran 682 words on the full Cut first list): "Allow about 4:30 (Recommended)": about 4:30, up to about 690 words, replacing "up to about 4:00, about 600 words" for this story only. The 682-word draft stands. Logged in the Decision-Log at release.
+  - The finished brief (2026-11-28, relayed by the manager): "One craft pass (Recommended)". A named change order for Justin alone: exact changes for the grade readers' unmet test line ("what Justin changed") and for the blind judge's three structural faults, one craft revision by an Opus hand, then the final check on the changed sentences. Release with Bardaisan follows.
   - Bardaisan of Edessa ships with Justin in one pull request ("wait to ship with justin").
 
 ## Why it is rebuilt
@@ -30,11 +31,26 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. Mark allowed about 4:30 (see rulings).
 4. Review 2, the brief review (`Review.md`): READY WITH FIXES, 37 of 38 held, 8 craft lines met, 1 blocking. Grade readers on the draft (`Grade/`): rigor C, craft F, overall D (the listener's "why the connection matters" test line unfilled). The one revision (`Revision.md`, `justin-martyr.brief.v1.txt` kept): 687 words.
 5. Card (`justin-martyr.card.json`, `Card_Edits.md`).
-6. Review 3, the final check (`Final_Check.md`): the brief passes; two card fixes applied word for word. Final grade D (rigor C, craft F). Blind comparison against Wesley: Justin B−, "slightly better" (`Grade/Blind_Result.md`). **Stopped for Mark: the finished brief** (page https://claude.ai/artifact/NCHh1amfRFV4GLsBsdbc5w, to the manager). Asked: one craft pass first (recommended) or release as is with his sign-off on the D. The grade's folder is `Grade/`, set up from the Tertullian precedent.
+6. Review 3, the final check (`Final_Check.md`): the brief passes; two card fixes applied word for word. Final grade D (rigor C, craft F). Blind comparison against Wesley: Justin B−, "slightly better" (`Grade/Blind_Result.md`). Mark's ruling at the finished-brief stop (page https://claude.ai/artifact/NCHh1amfRFV4GLsBsdbc5w): one craft pass (see rulings). The first session stopped here at its context line (195,000 used, past 150,000) and $17.49 of its $20 cap; the craft pass runs in a fresh session. The grade's folder is `Grade/`, set up from the Tertullian precedent.
 
 ## Open items
 
-- The finished brief, to Mark: craft pass first, or release on his sign-off.
+## Next: the craft pass (a fresh session starts here)
+
+Mark's change order above, for Justin alone. Nothing else is reopened: the outline, the 687-word brief's other sentences and the card stand. The four items to fix:
+
+1. **The grade listener's unmet test line** (`Grade/listener/L01.md`, line 2): "why the connection matters: the close names later writers (Irenaeus, Hippolytus, Tatian, Tertullian) one after another, but after one hearing I cannot say what Justin changed or why he is on the tree."
+2. **The blind judge's structural faults** (`Grade/Blind_Result.md`, faults 1 to 3):
+   - the letter to the emperor told in two places (the brief's paragraphs 3 and 4 with 5; the judge's "paragraphs 5 and 7" count the quote lines);
+   - "Christians were punished for the name alone." is Justin's complaint in the narrator's voice;
+   - the step back after the trial: "Within a generation, Irenaeus quoted Justin's book against Marcion…"
+
+The steps, each a fresh Opus hand given its role prompt filled in with the story header above (with the length exception and these rulings) and nothing else:
+
+1. **Exact changes.** One hand reads the brief with the sources open, under the bar and Part 1, and writes `Craft_Review.md` with the smallest exact change for each of the four items only, keeping every sentence's source (`roles/reviewer.md` sections 4 and 5, limited to these four). It does not open the `Grade/` files beyond the two lines quoted here, the earlier reviews or the backups. A change that needs content the outline lacks goes back to the outline (Kit, Part 3, The story header).
+2. **The craft revision** (`roles/reviser.md`, on a craft pass): back up to `justin-martyr.brief.v2.txt`, apply `Craft_Review.md` word for word, write `Revision_Craft.md`. Keep to about 690 words.
+3. **The final check on the changed sentences** (`roles/final-check.md`, section 3 for the changed sentences and the craft lines they touch, and section 4 only where the card's `briefReferences` or quotes follow a change). Its exact changes applied word for word.
+4. **Then to the manager**, with the new grade line by the method in `Grade/README.md` (the listener's test line re-read only on the final brief), and on Mark's word, release with Bardaisan (the launch's release section; Bardaisan's folder and README on `claude/cft-story-bardaisan`, 79dcc0e0).
 - At release: `secondReading` "minor" for quotes 01 to 04; `tools/quote_renderings.json` for the new Dialogue 8 rendering; the final check's optional note (Eusebius, Church History IV.11 into `briefSources`) left untaken.
 - `check_tree_overlap` flags "Flavia" against "Flavian": a false match (the town Flavia Neapolis), left as is.
 
@@ -50,6 +66,30 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 None yet.
 
 ## Cost
+
+**Cost trace (the story is past $17).** Step 1, in the earlier session: $3.24. This session, on its own record as the manager read it: $17.49. Story to date: **$20.73**, before the craft pass and the release.
+
+Where this session's $17.49 went, hand by hand. The record gives only the session's total, so the dollars below split it by each hand's reported tokens. The orchestrating thread's own share is estimated as the remainder, about 30% of the total: its context grew to 195,000 tokens, and every turn re-reads it.
+
+| Hand | Model | Tokens | Share of $17.49 (est.) |
+|---|---|---|---|
+| Orchestrating thread (kit and role reads, the main merge's kit diff, grade setup, the page for Mark) | Opus | context to 195k, many turns | about $5.2 |
+| Card | Sonnet | 324k, 51 tool calls, 15 min | about $2.3 |
+| Grade readers: two bare, modern, third read, listener (5 hands) | Opus | 399k | about $2.8 |
+| Outline check | Opus | 236k, 31 tool calls | about $1.7 |
+| Brief review | Opus | 185k | about $1.3 |
+| Final check | Opus | 157k | about $1.1 |
+| Fix pass | Opus | 128k | about $0.9 |
+| Writer | Opus | 117k | about $0.8 |
+| Reviser | Opus | 105k | about $0.7 |
+| Blind comparison | Opus | 87k | about $0.6 |
+
+The cost went to:
+- the orchestrating thread's growing context. This was the largest single share, made worse by reading the newer kit's diff and the grade machinery inline instead of through a hand;
+- the five grade-reader hands, each reloading the kit, so the grade cost more than any single review;
+- the card hand's long run of 51 tool calls.
+
+For the next trial: give the grade machinery to one setup hand, keep the thread's own reads to the README and the hand-backs, and give the card hand the outline's card list so it searches less.
 
 Hands this session (tokens as reported at hand-back): outline check, Opus, 236k; fix pass, Opus, 128k; writer, Opus, 117k; brief review, Opus, 185k; grade readers (two bare, modern, third read, listener), Opus, 399k; reviser, Opus, 105k; card, Sonnet, 324k; final check, Opus, 157k; blind comparison, Opus, 87k. `get_session` shows no dollar figure; the cost in dollars is set at release from the session record.
 
