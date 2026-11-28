@@ -1,0 +1,74 @@
+[
+ {
+  "id": "bardaisan-of-edessa",
+  "name": "Bardaisan of Edessa",
+  "kind": "person",
+  "era": 1,
+  "batch": "rebuild 2026-11-28, after the final check",
+  "reference": false,
+  "words": 795,
+  "rigor": "C",
+  "rigor_load": 3.5,
+  "craft": "B",
+  "craft_load": 0.9,
+  "overall": "C",
+  "action": "would benefit",
+  "findings": [
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Supporting",
+    "size": "small",
+    "weight": 1,
+    "quote": "but he never wholly washed off the stain of that old heresy",
+    "fix": "Answer in a clause, from the source: Which of the Valentinian ideas did he keep? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "unexplained where the story leans on it, still one clause to supply",
+    "why": "both readers"
+   },
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Supporting",
+    "size": "small",
+    "weight": 1,
+    "quote": "the people of Syria still sang songs made in his circle",
+    "fix": "Answer in a clause, from the source: Songs saying what, that Ephrem had to answer them? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "unexplained where the story leans on it, still one clause to supply",
+    "why": "both readers"
+   },
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Supporting",
+    "size": "small",
+    "weight": 1,
+    "quote": "and founded a new heresy",
+    "fix": "Answer in a clause, from the source: A heresy teaching what? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "unexplained where the story leans on it, still one clause to supply",
+    "why": "both readers"
+   },
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Passing",
+    "size": "small",
+    "weight": 1,
+    "quote": "Bardaisan left them, he says",
+    "fix": "Answer in a clause, from the source: Why did he leave them? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "a thing or act left unexplained on the way; one clause supplies it",
+    "why": "Opus third read"
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "At Edessa, about a century and a half after Bardaisan, the people of Syria still sang songs made in his circle. Ephrem the Syrian learned the beat and pattern of their verse and answered them with hymns for the church.",
+    "fix": "Answer in a clause, from the source: what did these songs say, and why did Ephrem need to answer them?",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": ""
+   }
+  ]
+ }
+]
