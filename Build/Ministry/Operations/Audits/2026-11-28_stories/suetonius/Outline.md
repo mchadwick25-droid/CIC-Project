@@ -109,6 +109,10 @@ Tacitus (told the same punishment at length). Tertullian (answered the name; cit
 - Not that Tertullian answered Suetonius or the name Suetonius used. Say he answered the name outsiders called Christians (T1: he names no writer). Not 'later scholars' in the plural: the one held is Ruinart (I4).
 - Not 'around 392' alone. Give 'in the fourteenth year of the emperor Theodosius, about 392' (JE 38784–38785; JL 46930–46931).
 - Not 'Acts' without saying what it is: 'Acts, his book on the first Christians'.
+- Not "cook-shops could sell only beans and greens". The ban was on cooked food other than pulse and greens (SL 28456–28457). Give the run's heading as its reason.
+- Not Thierry Ruinart by name, and not "in the late 1600s". Say "a monk", answering a book of 1684 that argued for few martyrs in the early persecutions (RU 2295–2301).
+- Not that the monk argued from the line's "place in the list". He argued from Suetonius setting it among the things Nero instituted (RU 3155–3158).
+- Not "Chrestians" without its sense. Give Tertullian's own: "Christian" from anointing, "Chrestian" a wrong form, from sweetness and kindness (TC 3903–3906).
 
 ## Leave out
 
