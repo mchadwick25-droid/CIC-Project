@@ -1,0 +1,53 @@
+[
+ {
+  "id": "justin-martyr",
+  "name": "Justin Martyr",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 690,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "census longDescription",
+  "tour": true,
+  "major": true,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ },
+ {
+  "id": "ignatius-of-antioch",
+  "name": "Ignatius of Antioch",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 667,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "census longDescription",
+  "tour": true,
+  "major": true,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ },
+ {
+  "id": "lactantius",
+  "name": "Lactantius",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 670,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "census longDescription",
+  "tour": true,
+  "major": false,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ }
+]
