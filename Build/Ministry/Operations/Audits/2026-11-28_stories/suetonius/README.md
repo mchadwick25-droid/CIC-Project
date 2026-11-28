@@ -1,0 +1,28 @@
+# Suetonius (`suetonius`): the rebuild of 2026-11-28 (the kit's trial of the small thread)
+
+Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`, with the "small coordinating thread, on Sonnet" change, PR #1859). Reports to the CFT project manager, session `session_01JMNsSEFQKBjurLAD6ZjBcx`, which relays Mark's rulings. Limits: cost cap $12 on this session's record; context 60,000 tokens.
+
+## The story header
+
+- **Name:** Suetonius. **Slug:** `suetonius`. **Kind:** person (`kinds/person.md`), era 1. **Proposed shape:** Outside witness (the researcher confirms or raises a shape question).
+- **Folder:** `Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/`. **Card file:** the `card` of `suetonius` in `cic-website/data/world-census.json` (the starting card); the new card goes to `suetonius.card.json` in this folder.
+- **Home tradition:** none (`toldWithin` empty).
+- **Job on the slate:** a Roman biographer of the emperors whose two one-line notes, the Claudius expulsion "at the urging of Chrestus" and the Nero punishments of the Christians, were each one item in a list of an emperor's acts; and how Christians and later writers used them. Approved in batch 12 (Decision-Log batch 12 entries).
+- **Siblings (jobs for the outline's Sibling field):** `tacitus` (Nero's punishment of Christians told at length), `pliny-the-younger` (an outside witness on the Christians and the name), `josephus` (outside witness on the Jewish people), `tertullian-s-voice` (answers the "Chrestians" mistake).
+- **Heart, tier, length:** open; Mark sets the tier and length at the hearts stop beside the held-source count.
+- **Rulings for this story alone:** this is the kit's trial (Mark, 2026-11-28): "the next one should be an upgrade from scratch"; "With the small thread (Recommended)". Approved before the kit; the live text grades D (`Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/`). Research starts fresh, no carried-forward outline; the approved wording may be kept wherever it passes.
+
+## Step
+
+1. Research: started.
+
+## Open items
+
+None yet.
+
+## Cost
+
+By hand, and the coordinating thread apart (session `total cost`, list-rate telemetry, not a bill). Cap $12.
+
+| Item | Cost |
+|---|---|
