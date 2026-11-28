@@ -6707,6 +6707,8 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 
 The fix, for this story only: two cuts in the brief, the clause "and a later scholar built an argument on where one of his lines stood" and the paragraph on the monk's argument for a written order; the matching card reference removed; one fresh Opus check. Its release is held in session `session_01JMNsSBhLCiqoinYDig3YCK`, on branch `claude/cft-story-suetonius`. Where it stands: `PM-Status.md`.
 
+**Then (Mark, 2026-11-28): "c"** among A (restore the original), B (keep the cuts and the phrase), C (undo and redo the passage properly) and D (hold). The cuts were undone and an Opus hand rewrote only the passage so Ruinart is named only for what he did; the card follows; one fresh Opus check, its one exact change applied word for word. Cap raised to $9 ("1, raise it to $9"). This story only. Files: `Rewrite_C.md`, `Final_Check_C.md` in the story folder.
+
 ## 2026-11-28 — The calibration's two fixes: the grade scores what the review upheld; the listener goes to the review (Mark)
 
 **Why.** The one-rulebook calibration (`Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/Calibration.md`) found the grade still counting two scan findings the editor's reviews had not upheld, and four listener findings that never reached a review.

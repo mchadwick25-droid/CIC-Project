@@ -4,8 +4,8 @@ Mark: "Release it (Recommended)" (relayed by the manager), then the recall: "rec
 
 ## What changed
 
-- **Census** (`movements` entry `suetonius`): `longDescription` (the brief, final newline removed, 448 words, grade 8.3, ease 75.5, pass), `card` (with `secondReading` set from `Final_Check.md`: [0] same, [1] minor, [2] same), and `teaser` as `Card_Edits.md` worded it. No other field moved. The entry has no tradition link (`toldWithin` empty).
-- **Recall and fix (this story only):** the clause "and a later scholar built an argument on where one of his lines stood" and the monk's paragraph cut from the brief (`suetonius.brief.v3.txt` is the text before); "The next item in Suetonius's list follows at once:" became "..., after the Christians' punishment, follows at once:" (the recall check's exact change); on the card, the Ruinart `briefReferences` entry, the `briefSources` entry, the `timeline` group, the third `legacy.remembered` item and the `sources.about` entry removed. Listed in `Card_Edits.md`.
+- **Census** (`movements` entry `suetonius`): `longDescription` (the brief, final newline removed, 506 words, grade 8.3, ease 75.3, pass), `card` (with `secondReading` set from `Final_Check.md`: [0] same, [1] minor, [2] same), and `teaser` as `Card_Edits.md` worded it. No other field moved. The entry has no tradition link (`toldWithin` empty).
+- **Recall and fix, option C (this story only):** the first recall (two cuts, then a phrase patch, with the Ruinart items cleared from the card) was undone; the brief and card went back to the text of `4ccf8471` (`suetonius.brief.v4.txt`), and a fresh Opus hand rewrote only the passage: paragraph 2 now ends "and centuries later a monk set both lines in his own book"; the monk paragraph says only what Ruinart did (a preface to a book on the martyrs, answering Dodwell's 1684 work, citing both lines); the closing reads "In Nero's list, the next item comes right after the Christians' punishment." The card's Ruinart items follow, stating only what he did (`Rewrite_C.md`). The check (`Final_Check_C.md`: FIX, 1 blocking) found "That monk" pointed at Bede; its exact change ("Nearly a thousand years after Bede, the monk Thierry Ruinart wrote a preface to his own book on the martyrs.") and one card trim were applied word for word. The first recall's commits and checks stay as the record (`Final_Check_Recall.md`, `Final_Check_Recall_2.md`, `suetonius.brief.v3.txt`).
 - **`tools/quote_renderings.json`:** the three old Suetonius listings replaced by three, one per quoted span, with `second_reading` pointing at `Final_Check.md`.
 - **Rebuild:** `atlas-sync`, `generate_tree_pages.mjs`, `corpus_coverage.py`. Changed: `cft-website/tree/suetonius.html` and `cft-website/index.html`. The rebuild also rewrote 25 other tree pages, adding audio players for narration files that arrived with main; those were unrelated to this story and were put back as main has them.
 - **Logs:** three Decision-Log entries (length; the grade, blind and fix pass; the trial and cost), beside the manager's "Suetonius: recall and fix". Open-Gaps 462.
@@ -13,9 +13,9 @@ Mark: "Release it (Recommended)" (relayed by the manager), then the recall: "rec
 
 ## Judgment calls
 
-- The recall's two cuts and card removals were applied as the manager relayed them; the stray comma my first cut left ("by,.") was fixed to the ruled text.
-- The recall check's one blocking finding (the "next item" sentence) went to the manager, who relayed Mark's "apply"; the change is word for word from `Final_Check_Recall.md`.
-- The Nero 38 optional card note in the recall check was not taken.
+- Option C was Mark's choice among A (restore), B (keep cuts and phrase), C (undo and redo the passage) and D (hold).
+- The check's one exact change was applied word for word without a further hand.
+- The Nero 38 optional card note in the first recall check was not taken.
 
 ## Mark's rulings for this story
 
@@ -28,16 +28,27 @@ Mark: "Release it (Recommended)" (relayed by the manager), then the recall: "rec
 
 ## The reviews' counts
 
-Outline check: FIX, 5 blocking, all applied. Brief review: READY WITH FIXES, 4 blocking (3 applied, 1 the planted detail, caught). Final check: FIX, 0 blocking, 1 minor card fix. Fix-pass review: 6 blocking, 5 exact changes; fix-pass final check PASS, 0 blocking, 12 changed sentences hold. Recall check: FIX, 1 blocking (settled by one exact change); recheck `Final_Check_Recall_2.md`: PASS, 0 blocking. Grade before the fix pass D (rigor D, craft A), blind C against B; no regrade of the final text.
+Outline check: FIX, 5 blocking, all applied. Brief review: READY WITH FIXES, 4 blocking (3 applied, 1 the planted detail, caught). Final check: FIX, 0 blocking, 1 minor card fix. Fix-pass review: 6 blocking, 5 exact changes; fix-pass final check PASS, 0 blocking, 12 changed sentences hold. First recall check: FIX, 1 blocking; its recheck `Final_Check_Recall_2.md`: PASS, 0 blocking (both superseded by option C). Option C check `Final_Check_C.md`: FIX, 1 blocking, applied word for word. Grade before the fix pass D (rigor D, craft A), blind C against B; no regrade of the final text.
 
 ## Cost
 
-Session records (`total_cost_usd` measure, telemetry and not a bill): first session $11.92, second session $4.87, this session $2.76 when the recall recheck passed. Hands, in subagent tokens (dollars not reported by the tool): research 187,110; outline check 123,115; fix pass 98,009; writer 108,171; planted-copy 76,363; scan reads 101,903; brief review 142,434; set-aside 79,594; reviser 98,489; card 174,586; final check 136,348; second-session hands about 411,000 (scan readers, third read, craft counts, blind comparison, fix-pass review, reviser); recall check 109,907; recheck 85,233. Card fix not reported.
+Session records (`total_cost_usd` measure, telemetry and not a bill): first session $11.92, second session $4.87, this session $5.55 when the option C check was applied (cap $9 from Mark's ruling). Hands, in subagent tokens (dollars not reported by the tool): research 187,110; outline check 123,115; fix pass 98,009; writer 108,171; planted-copy 76,363; scan reads 101,903; brief review 142,434; set-aside 79,594; reviser 98,489; card 174,586; final check 136,348; second-session hands about 411,000 (scan readers, third read, craft counts, blind comparison, fix-pass review, reviser); first recall check 109,907 and recheck 85,233; option C writer 102,117 and check 99,545. Card fix not reported.
 
 ## Not done
 
-No regrade or new blind comparison of the recalled text. The card's `modernWorks` was left as it is. No recording. Promotion to `live` is Mark's.
+No regrade or new blind comparison of the rewritten text; the option C text was not rechecked after the one applied change. The card's `modernWorks` was left as it is. No recording. Promotion to `live` is Mark's.
 
 ## Check results
 
 See the end of this file.
+
+- `validate-census.mjs`: 629 movements, 736 edges, 10 eras, 0 errors, 4 warnings (shortName length, on other entries).
+- `validate_census_*.test.mjs`: not run to the end on this machine (the card file alone ran past several minutes); left to CI.
+- `atlas-check` and `atlas-check --edges-only`: no changes.
+- `build_tree_site.mjs`: 0 mismatched.
+- `worker.test.mjs`, `generate_tree_pages.test.mjs`: pass.
+- `check_live_commentary.py --base origin/main --enforce`: rc 0.
+- `check_open_gaps_numbers.py`: rc 0.
+- `check_spelling.py --enforce`: 0 found.
+- `profile_readability`: 506 words, grade 8.3 (names out 7.4), ease 75.3, pass.
+- `check_standard_lock.py`: no locked standard file changed.
