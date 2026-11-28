@@ -25,7 +25,13 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 
 1. Research: outline written (`Outline.md`, new, to Part 2), from the batch 3 sheet (`Source_Sheet.md`, kept, with section 7 added for the kit) and `Excerpts.md`. Told once in time order after the essence: the schools and the old man, the essence, Rome, the defence, Sunday, Trypho, the second appeal, the trial, what came of him, closing on Tertullian's "philosopher and martyr". **Stopped for Mark: the heart and length** (sent to the manager).
 
+2. Review 1, the outline check (`Outline_Check.md`): FIX, six blocking. Fix pass (`Fixes.md`): all six applied, none set aside; `Excerpts.md` re-cut.
+3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. **Stopped for Mark: the length** (sent to the manager: accept about 4:30, or more Cut first items). The brief review and the scan readers wait on the ruling. The grade's folder is `Grade/`, set up from the Tertullian precedent.
+
 ## Open items
+
+- The length: 682 words against "up to about 4:00, about 600 words", to Mark through the manager.
+- The kit's planted-detail guard ("In every batch…") is not run: this session runs Justin alone as the first trial, not a batch.
 
 - The heart and length, to Mark through the manager.
 - Planned length: about 600 words (4:00) after Cut first, about 650 before. Independent count (a fresh Sonnet hand, which had glanced at the Length field first, so not fully blind): about 846 before Cut first, about 800 after (5:20). The gap is mostly in What came of them and the Connection (its 140 against my 85) and in glosses and credited witnesses counted on their own.
@@ -35,5 +41,7 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 None yet.
 
 ## Cost
+
+Hands this session (tokens as reported at hand-back): outline check, Opus, 236k; fix pass, Opus, 128k; writer, Opus, 117k. `get_session` shows no dollar figure; the cost in dollars is set at release from the session record.
 
 `get_session` does not show `usage.cost_usd` for this session (checked after step 1). Cap $15.
