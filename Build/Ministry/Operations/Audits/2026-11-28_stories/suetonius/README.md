@@ -10,7 +10,7 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 - **Job on the slate:** a Roman biographer of the emperors whose two one-line notes, the Claudius expulsion "at the urging of Chrestus" and the Nero punishments of the Christians, were each one item in a list of an emperor's acts; and how Christians and later writers used them. Approved in batch 12 (Decision-Log batch 12 entries).
 - **Siblings (jobs for the outline's Sibling field):** `tacitus` (Nero's punishment of Christians told at length), `pliny-the-younger` (an outside witness on the Christians and the name), `josephus` (outside witness on the Jewish people), `tertullian-s-voice` (answers the "Chrestians" mistake).
 - **Heart, tier, length:** the heart as shown on the hearts page, approved (Mark, 2026-11-28, relayed by the manager): "Ordinary, 3:00 (Recommended)". Ordinary tier, at target: about 3:00, 450 words, 4 beats. Sample: Ephrem the Syrian.
-- **Rulings for this story alone:** this is the kit's trial (Mark, 2026-11-28): "the next one should be an upgrade from scratch"; "With the small thread (Recommended)". Approved before the kit; the live text grades D (`Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/`). Research starts fresh, no carried-forward outline; the approved wording may be kept wherever it passes.
+- **Rulings for this story alone:** length 503 words, about 3:20, accepted (manager, under Mark's standing instruction, 2026-11-28). Also: this is the kit's trial (Mark, 2026-11-28): "the next one should be an upgrade from scratch"; "With the small thread (Recommended)". Approved before the kit; the live text grades D (`Build/Ministry/Operations/Audits/2026-11-28_era1-new-grades/`). Research starts fresh, no carried-forward outline; the approved wording may be kept wherever it passes.
 
 ## Step
 
@@ -18,7 +18,7 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 
 ## Open items
 
-- Length: the brief is 503 words (about 3:20) against 450 / 3:00. Recommendation: accept, since the outline's own independent count was about 490. Sent to the manager.
+- Length: the brief is 503 words (about 3:20) against 450 / 3:00. Ruled by the manager under Mark's standing instruction (2026-11-28): accept 503 words, about 3:20, for this story alone.
 - The scan reads need independent readers before grading (one hand wrote all three).
 
 ## Cost
