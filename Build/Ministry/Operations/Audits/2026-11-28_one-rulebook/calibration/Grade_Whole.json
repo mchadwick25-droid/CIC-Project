@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ignatius-of-antioch",
+  "name": "Ignatius of Antioch",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 667,
+  "rigor": "B",
+  "rigor_load": 1.0,
+  "craft": "C",
+  "craft_load": 5.2,
+  "overall": "C",
+  "action": "would benefit",
+  "findings": [
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Passing",
+    "size": "small",
+    "weight": 1,
+    "quote": "was at peace and whole again",
+    "fix": "Answer in a clause, from the source: What had broken it? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "a thing or act left unexplained on the way; one clause supplies it",
+    "why": "both readers",
+    "bar": 15
+   },
+   {
+    "dim": "craft",
+    "kind": "opening",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "missing when",
+    "fix": "Bring the when into the opening, in a clause.",
+    "reason": "the opening lacks a when or where; a clause fixes it",
+    "why": "",
+    "bar": 12
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "News had come that the church at Antioch, which he had left in chains, was at peace and whole again",
+    "fix": "Answer in a clause, from the source: what had been wrong at Antioch, why was it not at peace or whole before?",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": "",
+    "bar": 15
+   },
+   {
+    "dim": "craft",
+    "kind": "thread",
+    "band": "any",
+    "size": "medium",
+    "weight": 3,
+    "quote": "They thought the same of his own sufferings and those of others like him, he wrote, and he charged that they cared nothing for the widow, the orphan or the hungry.",
+    "fix": "Retell the sentence so the listener keeps hold of it: lost what \"the same\" is: that his sufferings were only seeming too?",
+    "reason": "a sentence where the listener lost the thread: a failure to understand on one hearing",
+    "why": "",
+    "bar": 20
+   }
+  ],
+  "strict_rigor": null
+ },
+ {
+  "id": "justin-martyr",
+  "name": "Justin Martyr",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 690,
+  "rigor": "A",
+  "rigor_load": 0.0,
+  "craft": "C",
+  "craft_load": 5.1,
+  "overall": "C",
+  "action": "would benefit",
+  "findings": [
+   {
+    "dim": "craft",
+    "kind": "opening",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "missing where, missing when",
+    "fix": "Bring the where, when into the opening, in a clause.",
+    "reason": "the opening lacks a when or where; a clause fixes it",
+    "why": "",
+    "bar": 12
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "a Jewish man who had fled the recent war",
+    "fix": "Answer in a clause, from the source: what war was this, and between whom?",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": "",
+    "bar": 15
+   },
+   {
+    "dim": "craft",
+    "kind": "thread",
+    "band": "any",
+    "size": "medium",
+    "weight": 3,
+    "quote": "With it Irenaeus defended the one God: Justin would not have believed even the Lord, had he proclaimed any other.",
+    "fix": "Retell the sentence so the listener keeps hold of it: lost who \"he\" is and what \"any other\" means (any other god); the point of the quote does not land on one hearing",
+    "reason": "a sentence where the listener lost the thread: a failure to understand on one hearing",
+    "why": "",
+    "bar": 20
+   }
+  ],
+  "strict_rigor": null
+ },
+ {
+  "id": "lactantius",
+  "name": "Lactantius",
+  "kind": "person",
+  "era": 1,
+  "batch": "calibration",
+  "reference": false,
+  "words": 670,
+  "rigor": "B",
+  "rigor_load": 1.0,
+  "craft": "C",
+  "craft_load": 3.1,
+  "overall": "C",
+  "action": "would benefit",
+  "findings": [
+   {
+    "dim": "rigor",
+    "kind": "modern",
+    "band": "Passing",
+    "size": "small",
+    "weight": 1,
+    "quote": "and whether it is Lactantius's is disputed",
+    "fix": "Cut the clause, or say what the old sources themselves say.",
+    "reason": "an unnamed modern view in a side clause; cut or attribute it",
+    "why": "Opus third read",
+    "bar": 3
+   },
+   {
+    "dim": "craft",
+    "kind": "thread",
+    "band": "any",
+    "size": "medium",
+    "weight": 3,
+    "quote": "He called his Divine, a full course on hope, life, salvation, immortality and God.",
+    "fix": "Retell the sentence so the listener keeps hold of it: lost that \"his\" means his own book and \"Divine\" is the word added to its title",
+    "reason": "a sentence where the listener lost the thread: a failure to understand on one hearing",
+    "why": "",
+    "bar": 20
+   }
+  ],
+  "strict_rigor": null
+ }
+]

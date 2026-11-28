@@ -541,12 +541,15 @@ jobs:
             /Build/Ministry/Operations/Audits/2026-11-17_varied-batch*/*/*.r50.brief.txt
             /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.brief.txt
             /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.card.json
+            /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
+            /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
+            /Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - run: pip install pytest
-      - run: python -m pytest tools/tests/test_check_standard_lock.py tools/tests/test_check_brief_variety.py tools/tests/test_list_second_readings.py tools/tests/test_check_tree_overlap.py tools/tests/test_list_story_status.py -q
+      - run: python -m pytest tools/tests/test_check_standard_lock.py tools/tests/test_check_brief_variety.py tools/tests/test_list_second_readings.py tools/tests/test_check_tree_overlap.py tools/tests/test_list_story_status.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_grade_whole.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_merge.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_build_set.py -q
       - run: python tools/check_standard_lock.py --base "origin/${{ github.base_ref }}"
 
   profile-readability:
