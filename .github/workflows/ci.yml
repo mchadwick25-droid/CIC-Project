@@ -542,6 +542,7 @@ jobs:
             /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.brief.txt
             /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.card.json
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
+            /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
             /Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
