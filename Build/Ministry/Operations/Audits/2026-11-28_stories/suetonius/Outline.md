@@ -48,13 +48,13 @@ Built fresh from `Source_Sheet.md` (rows cited by ID). Kind: person (`kinds/pers
 ## Story beats
 
 1. **Who he was and what he wrote.** His father served as a tribune in the war of 69 (S1, Documented); he was a young man about 88 (S2, Widely Accepted by counting). He served the emperor Hadrian as his secretary, and was dismissed, Spartianus wrote much later, with others, for being too familiar with the empress Sabina (S4: credit Spartianus; the cause is his). His *Lives of the Caesars* gives each emperor a run of acts, good and bad (L1, L5, L7). Explain: secretary = "the emperor's secretary for letters" (S4).
-2. **Claudius and Chrestus.** Among Claudius's acts: he freed the people of Ilium from tribute as the founders of the Roman race, and next, Quote 1; next he let German envoys sit with the senators, and abolished the Druids' religion in Gaul (L1, Documented). Reason for the act: Suetonius's own, the constant disturbances at Chrestus's urging (L2). He says nothing more about Chrestus (L3, Contested: who Chrestus was is open; never say he meant Christ).
-3. **Nero and the verdict.** The Christians' line sits in a run of Nero's measures, under "many abuses were severely punished and put down, and no fewer new laws were made" (L5). At its end, Quote 3 (L7, Documented). He tells the fire of Rome later, blames Nero for it, and names no Christians there (L8, Documented); another Roman historian ties these deaths to the fire (L9, one clause). Explain: the punishment's reason is only his label, a new and wicked cult (L6); no other reason is added.
-4. **How later readers used him.** About 200, Tertullian, who cited Suetonius by name on other matters (T2, card), told the Romans they said "Chrestians", not even knowing the name they hated, and that the word meant sweetness and kindness (T1, Documented; he names no writer). Around 392, Jerome wrote his account of the church's writers following Tranquillus, to do for Christian writers what Suetonius had done for pagan men of letters (J1, quote in narrator's words). In the early 700s, Bede set Claudius's expulsion in his chronicle, kept the riots, dropped Chrestus, and added that Luke reports it too (I3, A1: Bede's link). In the 1680s and 90s the monk Thierry Ruinart, answering an English scholar who said few martyrs had died, argued from where the Nero line stood among Nero's measures that Nero must have issued a written order; Suetonius names none (I4, Documented that Ruinart argues it).
+2. **Claudius and Chrestus.** Among Claudius's acts: he freed the people of Ilium from tribute as the founders of the Roman race, and next, Quote 1; next he let German envoys sit with the senators, and abolished the religion of the Druids among the Gauls, which he calls cruel and inhuman (L1; SL 25849–25852). Reason for the act: Suetonius's own, the constant disturbances at Chrestus's urging (L2). He says nothing more about Chrestus (L3, Contested: who Chrestus was is open; never say he meant Christ).
+3. **Nero and the verdict.** The Christians' line sits in a run of Nero's measures, under "many abuses were severely punished and put down, and no fewer new laws were made" (L5). At its end, Quote 3 (L7, Documented). He tells the fire of Rome later, blames Nero for it, and names no Christians there (L8, Documented); another Roman historian tells of Christians put to death under Nero and ties it to the fire (L9, one clause). Explain: the punishment's reason is only his label, a new and wicked cult (L6); no other reason is added.
+4. **How later readers used him.** About 200, Tertullian, who cited Suetonius by name on other matters (T2, card), told the Romans they said "Chrestians", not even knowing the name they hated, and that the word meant sweetness and kindness (T1, Documented; he names no writer). Around 392, Jerome wrote his account of the church's writers following Tranquillus, to do for Christian writers what Suetonius had done for pagan men of letters (J1, quote in narrator's words). In the early 700s, Bede set Claudius's expulsion in his chronicle, kept the riots, dropped Chrestus, and added that Luke reports it too (I3, A1: Bede's link). In the 1680s and 90s the monk Thierry Ruinart, answering a scholar who argued, in a book printed at Oxford in 1684, that very few martyrs had died (I4; RU 2295–2300), argued from where the Nero line stood among Nero's measures that Nero must have issued a written order; Suetonius names none (I4, Documented that Ruinart argues it).
 
 ## What came of him (heaviest first)
 
-1. Jerome took his plan for the first catalogue of the church's writers (J1, J2).
+1. Jerome took his plan for his own catalogue of the church's writers (J1, J2).
 2. Christian writers knew his books and answered the name "Chrestian" (T1, T2, L4).
 3. Bede carried the Claudius line into the medieval chronicle, joined to Luke and without Chrestus (I3).
 4. Ruinart and the scholars after him argued over what the two lines prove (I4, D2, D3).
@@ -68,7 +68,7 @@ Who keeps him today: no held source; leave out.
 
 ## Names
 
-Suetonius (acts); Claudius (acts); Nero (acts); Chrestus (in Quote 1 only); Hadrian (acts, beat 1); Tertullian (link); Jerome (link); Bede (link); Thierry Ruinart (acts in beat 4; not on the tree). Spartianus, Luke, Dodwell, Sabina, Tacitus by role ("a later Roman biographer", "Luke", "an English scholar", "the empress", "another Roman historian"); Luke may be named as the writer of Acts. Eight names: Hadrian is the first to go to role if a name must go.
+Suetonius (acts); Claudius (acts); Nero (acts); Chrestus (in Quote 1 only); Hadrian (acts, beat 1); Tertullian (link); Jerome (link); Bede (link); Thierry Ruinart (acts in beat 4; not on the tree). Spartianus, Luke, Dodwell, Sabina, Tacitus by role ("a later Roman biographer", "Luke", "a scholar", "the empress", "another Roman historian"); Luke may be named as the writer of Acts. Eight names: Hadrian is the first to go to role if a name must go.
 
 ## Connection to carry into the story
 
@@ -105,6 +105,7 @@ Tacitus (told the same punishment at length). Tertullian (answered the name; cit
 - Not that Suetonius was a friend or enemy of the church: he calls the Christians a wicked cult, and says nothing else (L6; kind kit trap).
 - Not "the earliest" or "the first" outside mention: no held source ranks him (Tacitus and Pliny are siblings).
 - Not that Luke and Suetonius tell the same event, except as Bede's link (A1, I3).
+- Not that Suetonius says the Christians were killed, or how many, or how. Say 'punishments were laid on them' (L6).
 
 ## Leave out
 
@@ -121,5 +122,5 @@ Tacitus (told the same punishment at length). Tertullian (answered the name; cit
 1. Tertullian citing Suetonius by name on the games and on Nero's dreams (T2): card. (about 12 words)
 2. The father in the war of 69 (S1): card. (about 12)
 3. Two of the Claudius neighbours: keep Ilium and the Druids, drop the German envoys (L1): Leave out. (about 10)
-4. The dismissal's cause, Sabina (S4): card; keep "secretary, later dismissed". (about 10)
+4. The dismissal and its cause (S4): card. Keep 'he served the emperor Hadrian as his secretary'. (about 18 words)
 5. Jerome's Chronicle (J2): already card. Then, only if still over: Ruinart's opponent to "a scholar who said few martyrs had died", shortened (I4): Leave out the Oxford detail. (about 6)
