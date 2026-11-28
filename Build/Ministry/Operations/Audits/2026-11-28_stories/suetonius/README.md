@@ -14,7 +14,11 @@ Branch `claude/cft-story-suetonius`. One story, run on the brief kit (`Build/Min
 
 ## Step
 
-1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Mark ruled Ordinary, 3:00. `Excerpts.md` cut. Review 1 outline check: FIX, 5 BLOCKING, all applied (`Fixes.md`). Write: 483 words. Review 2: READY WITH FIXES, 4 BLOCKING (one the planted detail, caught: guard passed; set aside), 3 applied (`Revision.md`); now 503 words, about 3:20, against the approved 450 / 3:00. Scan reads in `Grade/` were all written by one hand (not independent readers). The tree-overlap tool flags only the title word "Caesars" (false positive). Next: card (Sonnet), then review 3.
+1. Research: done (`Source_Sheet.md`, `Outline.md`; Opus hand). Hearts page sent to the manager: https://claude.ai/artifact/AsGxsY9wZCc1JcuaQ2os2G. Proposed tier Ordinary, about 3:00, 450 words, 4 beats; 15 held files, 10 witnesses. Mark ruled Ordinary, 3:00. `Excerpts.md` cut. Review 1 outline check: FIX, 5 BLOCKING, all applied (`Fixes.md`). Write: 483 words. Review 2: READY WITH FIXES, 4 BLOCKING (one the planted detail, caught: guard passed; set aside), 3 applied (`Revision.md`); now 503 words, about 3:20, against the approved 450 / 3:00. Scan reads in `Grade/` were all written by one hand (not independent readers). The tree-overlap tool flags only the title word "Caesars" (false positive). Card (Sonnet): `suetonius.card.json`, `Card_Edits.md`. Review 3, final check: FIX, 0 BLOCKING, 1 MINOR card fix (Jerome item: "Nicene and Post-Nicene English"), applied word for word; quotes: 2 SAME, 1 MINOR, 0 MEANING; release sets `secondReading` "same", "minor", "same" for `quotationOriginals[0]`, `[1]`, `[2]`. Two optional final-check notes not taken (one: cook-shops "only beans and greens" drops the source's word "cooked").
+
+## Handover (context line reached, 2026-11-28)
+
+Brief, card and all three reviews are final on this branch. Not yet done, in order: (1) the grade, scored once by the Stage Two Kit method, section 5, with the scan readers run as three independent hands (the first set in `Grade/` was one hand, so redo `S01_bare_B` and `S01_modern` with fresh hands) plus the final check's read of the changed sentences; (2) the blind comparison against the Ephrem the Syrian sample (fresh Opus hand); (3) Mark's finished-brief page (brief, card, review counts, grade, blind), sent via the manager; (4) release on his word: census entry and card put in, tree rebuilt, local checks, one draft pull request, costs by hand, Open-Gaps at the next free number. The container cannot fetch churchfamilytree.com. Optional note for the card hand or release: the Nero line's "cooked food" wording. No recording.
 
 ## Open items
 
@@ -28,4 +32,15 @@ By hand, and the coordinating thread apart (session `total cost`, list-rate tele
 | Item | Cost |
 |---|---|
 | Research hand (Opus) | 187,110 subagent tokens, 58 tool uses; dollars not reported by the tool, to be read from the session record at release |
+| Outline check (Opus) | 123,115 subagent tokens |
+| Fix pass (Opus) | 98,009 |
+| Writer (Opus) | 108,171 |
+| Planted-copy hand (Sonnet) | 76,363 |
+| Scan reads (one Opus hand) | 101,903 |
+| Brief review (Opus) | 142,434 |
+| Set-aside hand (Sonnet) | 79,594 |
+| Reviser (Opus) | 98,489 |
+| Card (Sonnet) | 174,586 |
+| Final check (Opus) | 136,348 |
+| Card fix (Sonnet) | not reported |
 | Coordinating thread (Sonnet) | to be read from the session record at release |
