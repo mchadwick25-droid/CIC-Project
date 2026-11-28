@@ -88,6 +88,11 @@
  *   --chunked          Record the brief in chunks of about 1:30 to 2:00, broken
  *                      only at paragraph ends, joined into one file (see "Chunked
  *                      recording" below). Every --people run uses it.
+ *   --retake-chunk <n> A chunked run only, with --only naming one brief: re-record
+ *                      chunk n alone (1-based) and rebuild the brief from the other
+ *                      chunks in the segment cache, which must match the brief's
+ *                      current chunk text and settings. Implies --force; the cap
+ *                      counts chunk n's attempts only.
  *
  * Chunked recording: one request over a whole brief flattens the voice after
  * about four minutes (Mark, 2026-11-28). In this mode consecutive paragraphs
@@ -104,11 +109,30 @@
  * JOIN_PAUSE_SECONDS; neighbours meet in a 20 ms equal-power crossfade inside
  * that room tone, never in digital silence. The joined brief is encoded once
  * with ffmpeg at --output-format, and its join times are written to
- * <id>.joins.json beside the MP3 for check_narration_joins.py.
+ * Build/tools/.narration-cache/<id>/<id>.joins.json for check_narration_joins.py.
+ *
+ * Chunk check: an ElevenLabs generation can drop at random into a quiet, low
+ * register (Mark, 2026-11-28: Tertullian's middle chunk came back 11 dB quieter
+ * and flat). Every chunk is measured by check_narration_chunk.py against its
+ * voice's reference in tree-narration-voice-references.json. A chunk that fails
+ * is requested again with the same text, settings and continuity fields, up to
+ * MAX_CHUNK_ATTEMPTS attempts in all; of the attempts that pass, the one closest
+ * to the reference is kept. A chunk with no passing attempt writes no file for
+ * its brief. Each attempt's characters count against --char-cap before it is
+ * requested. Before the joins, each kept chunk gets one linear gain that brings
+ * its integrated loudness to the reference, held so its true peak stays at or
+ * below TRUE_PEAK_CEILING_DBTP. A voice with no reference is measured and
+ * reported, not gated, and its chunks are not gain-matched.
+ *
+ * Segment cache: each kept chunk's PCM (16-bit mono at SEGMENT_SAMPLE_RATE, as
+ * received, before its gain) is saved with its measures, text hash, settings
+ * hash and request id in Build/tools/.narration-cache/<id>/ (gitignored), which
+ * --retake-chunk reads.
  */
-import { execFileSync } from 'child_process';
+import { execFileSync, spawnSync } from 'child_process';
 import crypto from 'crypto';
 import fs from 'fs';
+import os from 'os';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { voiceOverrides } from './tree-narration-voices.mjs';
@@ -138,12 +162,13 @@ export const NARRATION_BITRATE = '64k';
 export const defaultVoiceSettings = { stability: 0.95, similarity_boost: 0.68, style: 0.0, use_speaker_boost: true };
 
 export function parseArgs(argv) {
-  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false };
+  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--force') opts.force = true;
     else if (arg === '--chunked') opts.chunked = true;
+    else if (arg === '--retake-chunk') opts.retakeChunk = Number(argv[++i]);
     else if (arg === '--only') opts.only = argv[++i];
     else if (arg === '--voice-id') opts.voiceId = argv[++i];
     else if (arg === '--people') opts.people = true;
@@ -166,6 +191,12 @@ export function parseArgs(argv) {
     throw new Error(`--char-budget must be a non-negative integer, got ${opts.charBudget}`);
   }
   if (opts.people) opts.chunked = true;
+  if (opts.retakeChunk !== null) {
+    if (!Number.isInteger(opts.retakeChunk) || opts.retakeChunk < 1) throw new Error(`--retake-chunk must be a chunk number from 1, got ${opts.retakeChunk}`);
+    if (!opts.chunked) throw new Error('--retake-chunk needs a chunked run (--chunked or --people).');
+    if ((onlyIds(opts.only) || []).length !== 1) throw new Error('--retake-chunk needs --only naming exactly one brief.');
+    opts.force = true;
+  }
   return opts;
 }
 

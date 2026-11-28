@@ -1,0 +1,10 @@
+{
+ "voices": {
+  "kBag1HOZlaVBH7ICPE8x": {
+   "name": "Sally Ford",
+   "integrated_lufs": -25.2,
+   "median_f0_hz": 175.5,
+   "measured_from": "cft-website/audio/tree/tertullian-s-voice.mp3 as recorded 2026-11-28 in 3 chunks (request ids yCrg1ZMiHYDUgQMmhn4D, zXNMqu2oFc9AYm9OOc0O, P30VWfR41YOsMqtTTbJe): the means of its two good chunks, 0-149.7 s (-25.7 LUFS, median F0 176 Hz) and 249.04 s to the end (-24.8 LUFS, median F0 175 Hz), by ffmpeg ebur128 and parselmouth (pitch floor 75 Hz, ceiling 400 Hz). Chunk 2 (-36.7 LUFS, 153 Hz) was the fault and is left out."
+  }
+ }
+}
