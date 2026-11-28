@@ -5,8 +5,8 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 ## What is on the tree site
 
 - The tree site, churchfamilytree.com, deploys from `main` (`README.md`, status line; `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`, "What does not go through this": Cloudflare tracks `main`, Mark, 2026-09-20). A story is on the site once its pull request merges into `main` and the deploy succeeds.
-- `main` was at `d42cd974` (PR #1862: the one-rulebook kit, the charter and this page) when this page was written. Era 1: 29 people and councils on the kit (`Story-Ledger.md`).
-- Released and on `main`: Tertullian, Cyprian, Justin Martyr and Bardaisan of Edessa (#1860), the card sweep (#1855), the timeline layout (#1856), and the recordings (#1861): 21 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording matches its current brief (Open-Gaps 454).
+- `main` was at `40b5ddda7` (PR #1864) when this page was last updated. Era 1: 29 people and councils on the kit (`Story-Ledger.md`).
+- Released and on `main`: Tertullian, Cyprian, Justin Martyr and Bardaisan of Edessa (#1860), Suetonius (#1863, merge `40965a636`; 506 words, grade 8.3, option C text; Open-Gaps 462), the card sweep (#1855), the timeline layout (#1856), and the recordings (#1861): 21 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording matches its current brief (Open-Gaps 454).
 - The container cannot fetch churchfamilytree.com. Mark checks by eye. He has not checked the site since #1856.
 
 ## `live`, which the tree does not wait on
@@ -18,9 +18,9 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 
 ## Running now
 
-- **Batch 14: Methodius of Olympus, the Antiochene church (third century), the Anatolian church (third century).** Session `session_01JMNsSC6umpgjx8kHgeLS8B`, started on Mark's "yes start the first batch, cap it at $20", research on his "yes start batch 14 research". The cap is $20 for the batch. The Antiochene may be the Open-Gaps 456 shape; research flags it before any outline. The batch session reports its stops to Mark, with a one-line summary to the project manager.
-- **Suetonius release.** Session `session_01JMNsSBhLCiqoinYDig3YCK`, branch `claude/cft-story-suetonius`, pushed at `3c66f9b7`. Mark's words: "recall and fix" (the line: a later writer may be named for what he did with the text, never for his argument about what happened); "c" (undo the cut and the one-phrase patch, redo the passage properly); "1, raise it to $9". The session's cap is $9 in total, about $2.8 spent when raised. It records the first cut and both recall checks (`Final_Check_Recall.md`, `Final_Check_Recall_2.md`) and keeps them. No pull request is open.
-- Mark said he will work directly with these two sessions, because relaying through the project manager doubles the cost. The project manager sends no messages to them unless he asks.
+- **Batch 14: Methodius of Olympus, the Antiochene church (third century), the Anatolian church (third century).** Session `session_01JMNsSC6umpgjx8kHgeLS8B`, branch `claude/cft-batch-14`, started on Mark's "yes start the first batch, cap it at $20", research on his "yes start batch 14 research". The cap is $20 for the batch. All three are researched; it is at the hearts stop and waits on Mark for: Methodius's tier (the hand proposes Ordinary, about 450 words, at target); whether the Antiochene and Anatolian are the Open-Gaps 456 shape (both hands judged not); and a census correction for two of Methodius's modern-only claims. Outline checks wait for his answer. Cost: the session's record showed about $14.00 of the $20 before the last research hands finished (three Opus hands, about 934,000 tokens, not yet priced), so the cap is close. The batch session reports its stops to Mark, with a one-line summary to the project manager.
+- **Suetonius** finished: PR #1863 merged, session cost $6.14 of the $9 cap. Its production deploy had not been seen when it reported. Session `session_01JMNsSBhLCiqoinYDig3YCK` is idle.
+- Mark said he will work directly with the batch session, because relaying through the project manager doubles the cost. The project manager sends no messages to it unless he asks.
 
 ## Waits on Mark
 
@@ -44,7 +44,7 @@ Daniel's voice reference is recorded (Decision-Log, "Daniel's voice reference is
 
 ## Next stories, era 1 order
 
-1. Suetonius (above), then batch 14 (above).
+1. Batch 14 (above). Suetonius is released.
 2. The Valentinian/Gnostic and Palestinian traditions (old short texts, D). First check whether the sources hold more than the live text uses. The Valentinian/Gnostic may be the Open-Gaps 456 shape.
 3. The thin traditions, with their cards: Danubian Latin, Modalist Monarchianism, Bardaisanite (Open-Gaps 417, 437).
 4. The era 1 brief, revised to option b.
