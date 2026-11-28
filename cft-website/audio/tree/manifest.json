@@ -1750,7 +1750,7 @@
  },
  "tertullian-s-voice": {
   "file": "tertullian-s-voice.mp3",
-  "bytes": 2678743,
+  "bytes": 2720331,
   "chars": 4576,
   "text_sha256": "0c1824cd162c34a4ab0943b440228d5362c6cc3c251e577986d2c13136d2a42a",
   "voiceId": "kBag1HOZlaVBH7ICPE8x",
@@ -1763,10 +1763,16 @@
    "use_speaker_boost": true,
    "speed": 1.04
   },
-  "charsSent": 4576,
+  "segmentFormat": "pcm_44100",
+  "chunks": 3,
+  "requestIds": [
+   "yCrg1ZMiHYDUgQMmhn4D",
+   "zXNMqu2oFc9AYm9OOc0O",
+   "P30VWfR41YOsMqtTTbJe"
+  ],
+  "charsSent": 4572,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "wft67LDaB3FbFjSobXwW"
+  "closingTag": null
  },
  "the-1904-07-revival-family-wales-mukti-india-pyo": {
   "file": "the-1904-07-revival-family-wales-mukti-india-pyo.mp3",
