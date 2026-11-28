@@ -51,7 +51,9 @@
  *                      several separated by commas.
  *   --people           A person run: plans person rows only (kind "person"), which
  *                      every other run leaves out. Combine with --only to name the
- *                      people whose briefs are approved for recording.
+ *                      people whose briefs are approved for recording. Each brief is
+ *                      recorded in one piece and checked minute by minute (see
+ *                      "One-piece recording" below), unless --chunked is given.
  *   --person-voice-id <id>  Required for a paid person run, and used for every person
  *                      row in it. Never read from the environment. A person run
  *                      takes no --voice-id.
@@ -87,15 +89,28 @@
  *                      a run that plans more refuses to start.
  *   --chunked          Record the brief in chunks of about 1:30 to 2:00, broken
  *                      only at paragraph ends, joined into one file (see "Chunked
- *                      recording" below). Every --people run uses it.
+ *                      recording" below). Off by default.
  *   --retake-chunk <n> A chunked run only, with --only naming one brief: re-record
  *                      chunk n alone (1-based) and rebuild the brief from the other
  *                      chunks in the segment cache, which must match the brief's
  *                      current chunk text and settings. Implies --force; the cap
  *                      counts chunk n's attempts only.
  *
- * Chunked recording: one request over a whole brief flattens the voice after
- * about four minutes (Mark, 2026-11-28). In this mode consecutive paragraphs
+ * One-piece recording: a person run sends each brief as one request, so the
+ * recording has no joins (Mark chose Alice, recorded this way, 2026-11-28). The
+ * brief is requested as pcm_44100 when the account tier allows it (Pro or
+ * above), else the highest MP3 it allows, and encoded once with ffmpeg at
+ * --output-format. check_narration_chunk.py --per-minute measures every minute
+ * of it against its voice's reference in tree-narration-voice-references.json.
+ * If any minute fails, the whole brief is requested again with the same text
+ * and settings, up to MAX_BRIEF_ATTEMPTS attempts in all, each counted against
+ * --char-cap before it is sent; of the attempts that pass, the one whose worst
+ * minute is closest to the reference is kept. With no passing attempt nothing
+ * is written for the brief. A voice with no reference is measured and
+ * reported, not gated.
+ *
+ * Chunked recording (--chunked): Sally Ford's voice flattened after about
+ * three to four minutes of one request (Mark, 2026-11-28). In this mode consecutive paragraphs
  * (split on blank lines, as align_tree_narration.py splits them) are grouped
  * into chunks of about 1:30 to 2:00 at WORDS_PER_MINUTE, never splitting a
  * paragraph; a brief under about 2:30 stays one request. Each chunk is its own
@@ -190,10 +205,9 @@ export function parseArgs(argv) {
   if (opts.charBudget !== null && (!Number.isInteger(opts.charBudget) || opts.charBudget < 0)) {
     throw new Error(`--char-budget must be a non-negative integer, got ${opts.charBudget}`);
   }
-  if (opts.people) opts.chunked = true;
   if (opts.retakeChunk !== null) {
     if (!Number.isInteger(opts.retakeChunk) || opts.retakeChunk < 1) throw new Error(`--retake-chunk must be a chunk number from 1, got ${opts.retakeChunk}`);
-    if (!opts.chunked) throw new Error('--retake-chunk needs a chunked run (--chunked or --people).');
+    if (!opts.chunked) throw new Error('--retake-chunk needs a chunked run (--chunked).');
     if ((onlyIds(opts.only) || []).length !== 1) throw new Error('--retake-chunk needs --only naming exactly one brief.');
     opts.force = true;
   }
@@ -875,6 +889,8 @@ export const voiceReferencesPath = path.join(__dirname, 'tree-narration-voice-re
 export const chunkCheckScript = path.join(__dirname, 'check_narration_chunk.py');
 /** A failing chunk is requested again up to this many attempts in all. */
 export const MAX_CHUNK_ATTEMPTS = 3;
+/** A one-piece brief with a failing minute is requested again up to this many attempts in all. */
+export const MAX_BRIEF_ATTEMPTS = 3;
 /** The gain that matches a chunk's loudness never lifts its true peak above this. */
 export const TRUE_PEAK_CEILING_DBTP = -1;
 
@@ -883,7 +899,7 @@ export function loadVoiceReferences(file = voiceReferencesPath) {
   return JSON.parse(fs.readFileSync(file, 'utf-8')).voices;
 }
 
-/** python3 with numpy and parselmouth; checked before any paid request, since every chunk is measured. */
+/** python3 with numpy and parselmouth; checked before any paid request, since every chunk or brief is measured. */
 export function requireChunkCheck(spawnImpl = spawnSync) {
   const r = spawnImpl('python3', ['-c', 'import numpy, parselmouth'], { encoding: 'utf-8' });
   if (r.error || r.status !== 0) throw new Error('the chunk check needs python3 with numpy and praat-parselmouth (pip install praat-parselmouth), so the run stops here.');
@@ -891,15 +907,16 @@ export function requireChunkCheck(spawnImpl = spawnSync) {
 
 /**
  * One chunk measured by check_narration_chunk.py: its samples written as 16-bit
- * PCM to a temporary file, the script's JSON report returned. Exit 0 is a pass
- * or an ungated voice, 1 a fail; anything else stops the run.
+ * PCM to a temporary file, the script's JSON report returned. With perMinute,
+ * a whole brief judged minute by minute. Exit 0 is a pass or an ungated voice,
+ * 1 a fail; anything else stops the run.
  */
-export function checkChunkWithScript(samples, voiceId, { spawnImpl = spawnSync } = {}) {
+export function checkChunkWithScript(samples, voiceId, { spawnImpl = spawnSync, perMinute = false } = {}) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'narration-chunk-'));
   const file = path.join(dir, 'chunk.pcm');
   try {
     fs.writeFileSync(file, floatToPcm16(samples));
-    const r = spawnImpl('python3', [chunkCheckScript, file, '--voice-id', voiceId, '--rate', String(SEGMENT_SAMPLE_RATE)], { encoding: 'utf-8' });
+    const r = spawnImpl('python3', [chunkCheckScript, file, '--voice-id', voiceId, '--rate', String(SEGMENT_SAMPLE_RATE), ...(perMinute ? ['--per-minute'] : [])], { encoding: 'utf-8' });
     if (r.error || (r.status !== 0 && r.status !== 1)) throw new Error(`check_narration_chunk.py failed (${r.status}): ${(r.stdout || '').trim()} ${(r.stderr || '').trim().slice(-300)}`);
     return JSON.parse(r.stdout);
   } finally {
@@ -1083,6 +1100,51 @@ export async function recordChunked(movement, { requests, apiKey, voiceId, model
   gains.forEach((g, i) => log(`    chunk ${i + 1}/${requests.length}: gain ${g.matched ? `${g.gainDb >= 0 ? '+' : ''}${g.gainDb.toFixed(2)} dB to ${targetLufs} LUFS${g.clamped ? ` (held to keep the true peak at or below ${TRUE_PEAK_CEILING_DBTP} dBTP)` : ''}` : 'none (no reference for this voice)'}`));
   const chunks = kept.map((k, i) => ({ chunk: i + 1, request_id: k.requestId, attempts: attemptsPerChunk[i], lufs: k.check.lufs, true_peak_dbtp: k.check.true_peak_dbtp, f0_median_hz: k.check.f0_median_hz, gain_db: Number(gains[i].gainDb.toFixed(3)) }));
   return { requestIds, cost, joins, seconds, chunks, targetLufs };
+}
+
+/** A whole brief measured minute by minute by check_narration_chunk.py --per-minute. */
+export const checkBriefWithScript = (samples, voiceId, opts = {}) => checkChunkWithScript(samples, voiceId, { ...opts, perMinute: true });
+
+/** One line per minute of a brief's check: its times, loudness, F0 and verdict. */
+export function describeMinutes(check) {
+  return (check.minutes || []).map((m) => `      minute ${m.minute} ${fmtTime(m.start)}-${fmtTime(m.end)}: LUFS ${fmtNum(m.lufs)} F0 ${fmtNum(m.f0_median_hz)} Hz ${verdictOf(m)}`);
+}
+
+/**
+ * One brief in one request: requested until every minute passes the check or
+ * MAX_BRIEF_ATTEMPTS have been made, each with the same text and settings and
+ * each counted against the cap before it is sent. The kept attempt is encoded
+ * once at the output format. Throws (with .cost) when no attempt passes, and
+ * then writes nothing.
+ */
+export async function recordWhole(movement, { request, apiKey, voiceId, model, segmentFormat, outputFormat, voiceSettings, outFile, budget = null, fetchImpl = fetch, execImpl = execFileSync, checkImpl = checkBriefWithScript, log = console.log }) {
+  const attempts = [];
+  let cost = 0;
+  for (let a = 1; a <= MAX_BRIEF_ATTEMPTS; a++) {
+    try {
+      reserveChars(budget, request.text.length, `${movement.id} attempt ${a}/${MAX_BRIEF_ATTEMPTS}`);
+    } catch (err) {
+      err.cost = cost;
+      throw err;
+    }
+    const got = await synthesizeWithCost(request.text, { apiKey, voiceId, modelId: model, outputFormat: segmentFormat, voiceSettings, fetchImpl });
+    cost += got.cost;
+    const samples = segmentSamples(got.audio, segmentFormat, execImpl);
+    const check = checkImpl(samples, voiceId);
+    attempts.push({ attempt: a, samples, check, requestId: got.requestId, cost: got.cost });
+    log(`    ${movement.id} attempt ${a}/${MAX_BRIEF_ATTEMPTS}: ${fmtTime(samples.length / SEGMENT_SAMPLE_RATE)}, ${(check.minutes || []).length} minutes checked, ${verdictOf(check)} credits=${got.cost} chars=${request.text.length} request-id=${got.requestId}`);
+    describeMinutes(check).forEach((line) => log(line));
+    if (check.pass !== false) break;
+  }
+  const kept = pickAttempt(attempts);
+  if (!kept) {
+    const near = closestAttempt(attempts);
+    const err = new Error(`${movement.id} failed the minute-by-minute voice check on all ${attempts.length} attempts (closest: attempt ${near.attempt}, ${near.check.reasons.join('; ')}); no file written.`);
+    err.cost = cost;
+    throw err;
+  }
+  encodeOnce(kept.samples, outputFormat, outFile, execImpl);
+  return { kept, cost, attempts: attempts.length, seconds: kept.samples.length / SEGMENT_SAMPLE_RATE };
 }
 
 async function run() {

@@ -14,9 +14,15 @@ tree-narration-voice-references.json. It prints one JSON object and exits:
 `score` is the distance from the reference: the absolute loudness and F0 deviations, each divided
 by its threshold, added. The generator keeps the passing attempt with the lowest score.
 
+With --per-minute the file is a whole brief recorded in one piece. Each minute is measured and
+judged on its own (a last stretch shorter than MIN_WINDOW_SECONDS joins the minute before it),
+under `minutes`. The brief passes only when every minute passes; its `score` is its worst
+minute's, and its `reasons` name each failing minute. The whole-file measures are reported too.
+
 Run:
     python Build/tools/check_narration_chunk.py <chunk.pcm|chunk.wav|any audio> --voice-id <id>
     python Build/tools/check_narration_chunk.py <file.mp3> --voice-id <id> --start 0 --end 149.7
+    python Build/tools/check_narration_chunk.py <brief.pcm|brief.mp3> --voice-id <id> --per-minute
 
 A .pcm or .raw file is read as 16-bit little-endian mono at --rate (default 44100).
 """
@@ -37,6 +43,8 @@ F0_DROP = 0.10
 PITCH_FLOOR = 75.0
 PITCH_CEILING = 400.0
 PCM_SUFFIXES = {".pcm", ".raw"}
+WINDOW_SECONDS = 60.0
+MIN_WINDOW_SECONDS = 20.0
 
 
 def load_references(path: Path = REFERENCES) -> dict:
@@ -104,8 +112,45 @@ def judge(lufs: float, f0: float | None, ref: dict | None) -> dict:
             "lufs_delta": round(d_lufs, 2), "f0_delta_pct": round(100 * d_f0 / ref["median_f0_hz"], 2), "reasons": reasons}
 
 
+def minute_windows(seconds: float, window: float = WINDOW_SECONDS, min_window: float = MIN_WINDOW_SECONDS) -> list[tuple[float, float]]:
+    """(start, end) of each minute; a last stretch shorter than min_window joins the minute before it."""
+    out = []
+    t = 0.0
+    while t < seconds:
+        out.append((t, min(seconds, t + window)))
+        t += window
+    if len(out) > 1 and out[-1][1] - out[-1][0] < min_window:
+        out[-2] = (out[-2][0], out[-1][1])
+        out.pop()
+    return out
+
+
+def fmt_time(t: float) -> str:
+    m, sec = divmod(int(round(t)), 60)
+    return f"{m}:{sec:02d}"
+
+
+def per_minute(x: np.ndarray, rate: int, ref: dict | None) -> dict:
+    """Each minute measured and judged; the brief passes only when every minute does."""
+    minutes = []
+    for n, (a, b) in enumerate(minute_windows(len(x) / rate), 1):
+        seg = x[int(round(a * rate)):int(round(b * rate))]
+        lufs, true_peak = loudness(seg, rate)
+        f0 = median_f0(seg, rate)
+        row = {"minute": n, "start": round(a, 3), "end": round(b, 3), "lufs": lufs, "true_peak_dbtp": true_peak,
+               "f0_median_hz": None if f0 is None else round(f0, 1)}
+        row.update(judge(lufs, f0, ref))
+        minutes.append(row)
+    if ref is None:
+        return {"gated": False, "pass": None, "score": None, "reasons": ["no reference for this voice"], "minutes": minutes}
+    failing = [m for m in minutes if not m["pass"]]
+    return {"gated": True, "pass": not failing, "score": max(m["score"] for m in minutes),
+            "reasons": [f"minute {m['minute']} ({fmt_time(m['start'])}-{fmt_time(m['end'])}): {r}" for m in failing for r in m["reasons"]],
+            "minutes": minutes}
+
+
 def check(src: Path, voice_id: str, *, rate: int = 44100, start: float | None = None, end: float | None = None,
-          references: dict | None = None) -> dict:
+          references: dict | None = None, by_minute: bool = False) -> dict:
     refs = load_references() if references is None else references
     ref = refs.get(voice_id)
     x, sr = decode(src, rate, start, end)
@@ -117,7 +162,12 @@ def check(src: Path, voice_id: str, *, rate: int = 44100, start: float | None = 
            "f0_median_hz": None if f0 is None else round(f0, 1),
            "reference": None if ref is None else {"integrated_lufs": ref["integrated_lufs"], "median_f0_hz": ref["median_f0_hz"]},
            "thresholds": {"lufs_drop_db": LUFS_DROP_DB, "f0_drop": F0_DROP}}
-    out.update(judge(lufs, f0, ref))
+    whole = judge(lufs, f0, ref)
+    if by_minute:
+        out.update({"lufs_delta": whole["lufs_delta"], "f0_delta_pct": whole["f0_delta_pct"]})
+        out.update(per_minute(x, sr, ref))
+    else:
+        out.update(whole)
     return out
 
 
@@ -129,9 +179,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--start", type=float, help="measure from this time, in seconds")
     ap.add_argument("--end", type=float, help="measure to this time, in seconds")
     ap.add_argument("--references", type=Path, default=REFERENCES)
+    ap.add_argument("--per-minute", action="store_true", help="a whole brief: judge each minute, pass only when every minute passes")
     args = ap.parse_args(argv)
     try:
-        report = check(args.chunk, args.voice_id, rate=args.rate, start=args.start, end=args.end, references=load_references(args.references))
+        report = check(args.chunk, args.voice_id, rate=args.rate, start=args.start, end=args.end, references=load_references(args.references),
+                       by_minute=args.per_minute)
     except (OSError, RuntimeError, subprocess.CalledProcessError, ValueError, KeyError) as err:
         print(json.dumps({"file": str(args.chunk), "error": str(err)}))
         return 2
