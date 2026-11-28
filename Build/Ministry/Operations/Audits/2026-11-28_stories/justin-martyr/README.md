@@ -1,6 +1,6 @@
 # Justin Martyr (`justin-martyr`): the rebuild of 2026-11-28
 
-Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`) by one thread. It reports to the CFT project manager session (`session_01JMNsSEFT3XBAJcDh8uPC1s`), which relays Mark's rulings.
+Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`) by one thread. It reports to the CFT project manager session "era 1 (3)" (`session_01JMNsSEFQKBjurLAD6ZjBcx`; the first run reported to `session_01JMNsSEFT3XBAJcDh8uPC1s`), which relays Mark's rulings.
 
 ## The story header
 
@@ -9,8 +9,13 @@ Branch `claude/cft-story-justin`. One story, run on the brief kit (`Build/Minist
 - **Job on the slate:** told within `greek-apologists-second-century`. The philosopher who became a Christian, his defence to the emperor, Sunday, Trypho, his trial, and what came of him.
 - **Siblings:** `greek-apologists-second-century` (and its documented story of the trial), `post-apostolic-house-church` (Justin's Sunday, with the quote), `tatian`, `marcion-of-pontus` (each job in `Outline.md`, Sibling).
 - **Approved heart:** the batch 3 outline's "heart of their life", set under the Decision-Log change order "2026-11-18 — Change order: the heart of their life, told in the first minute (batch 3 and after)". Sent to the manager in the kit's fields (essence, also told, what came of them), nothing added.
-- **Length:** waiting on Mark.
-- **Rulings for this story alone:** none yet.
+- **Length:** major figure, at target: up to about 4:00, about 600 words, 5 to 6 beats. The outline's own Cut first list brings it there; the outline check tests each beat past three.
+- **Rulings for this story alone (Mark, 2026-11-28, relayed by the era 1 (3) manager):**
+  - The heart: approved as this README and `Outline.md` state it ("Major, 4:00 (Recommended)", the heart as shown).
+  - The tier: "major figure, at target: up to about 4:00, about 600 words, 5 to 6 beats." The writer's sample is John Wesley (`Brief-Kit/reference/john-wesley/`). The hearts stop is done; the heart is not brought back.
+  - Justin stands as the kit's first trial though the kit names an ordinary-tier story ("Justin is the trial (Recommended)"): a named change for this trial alone, listed at release. The trial's cost is recorded hand by hand; if the whole story (step 1 cost $3.24 in the earlier session) passes about $17, the cost is traced hand by hand in this README.
+  - Limits for this session: cost cap $20 on the session's own record ("$20 (Recommended)"); context 150,000 tokens.
+  - Bardaisan of Edessa ships with Justin in one pull request ("wait to ship with justin").
 
 ## Why it is rebuilt
 
