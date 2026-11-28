@@ -49,4 +49,4 @@ Review counts so far: outline check FIX, 2 BLOCKING, 6 MINOR; brief review REVIS
 - After the outline check and fix pass: $6.10 (`get_session` `usage.cost_usd`, list-rate telemetry, not a bill; read again after writing, still $6.10, last updated 09:16 UTC).
 - After review 2 and the revision: $12.05 (13:14 UTC).
 - After the card: $14.80 (13:20 UTC).
-- This session (second thread, cap $8): `get_session` on this session returns no cost field (13:34 and after the final check), so its cost is read at release from the session record. Read again after the grade, the blind check and the page (13:48 UTC): still no cost field.
+- This session (second thread, cap $8): `get_session` on this session returns no cost field (13:34 and after the final check), so its cost is read at release from the session record. Read again after the grade, the blind check and the page (13:48 UTC): still no cost field. After the ending change (14:45 UTC): $8.02 (`usage.cost_usd`, list-rate telemetry, not a bill), at the $8 cap; context about 203,000 tokens, past the 150,000 line. The thread stops here.
