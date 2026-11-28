@@ -796,15 +796,15 @@
   },
   {
    "id": "justin-martyr",
-   "quote": "the only philosophy that is sure and useful",
+   "quote": "At once a fire was lit in my soul. A love took hold of me for the prophets, and for those men who are friends of Christ. As I turned his words over in my mind, I found this to be the only philosophy that is sure and useful. That is how, and why, I am a philosopher.",
    "original": {
     "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
     "lines": "429-435",
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
@@ -812,11 +812,11 @@
    "quote": "We have been taught that Christ is the firstborn of God. We have shown already that he is the Word, in whom every race of people has had a share. And those who lived with the Word are Christians, even if they were counted godless.",
    "original": {
     "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
-    "lines": "1230-1234",
+    "lines": "1230-1233",
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_4.md",
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -824,26 +824,26 @@
    "id": "justin-martyr",
    "quote": "So you suppose that you will go up into the heavens, to receive some good rewards?",
    "original": {
-    "file": "cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
-    "lines": "1754-1756",
-    "language": "Greek"
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "29371-29372",
+    "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
    "id": "justin-martyr",
    "quote": "I do not suppose it. I know it for certain, and I am fully sure of it.",
    "original": {
-    "file": "cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
-    "lines": "1756-1757",
-    "language": "Greek"
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "29373-29374",
+    "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
@@ -2272,7 +2272,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2285,20 +2285,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "bardaisan-of-edessa",
-   "quote": "When that new world is set up, all evil turmoil will cease, and every rebellion will end. The foolish will be convinced, and all that is lacking will be filled.",
-   "original": {
-    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-    "lines": "69026-69029",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/Final_Check.md",
     "verdict": "same"
    }
   },

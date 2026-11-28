@@ -1,0 +1,151 @@
+[
+ {
+  "id": "justin-martyr",
+  "name": "Justin Martyr",
+  "kind": "person",
+  "era": 1,
+  "batch": "rebuild 2026-11-28",
+  "reference": false,
+  "words": 682,
+  "rigor": "C",
+  "rigor_load": 3.1,
+  "craft": "F",
+  "craft_load": 16.4,
+  "overall": "D",
+  "action": "should be redone",
+  "findings": [
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Passing",
+    "size": "small",
+    "weight": 1,
+    "quote": "a Jewish man who had fled the recent war",
+    "fix": "Answer in a clause, from the source: Which war? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "a thing or act left unexplained on the way; one clause supplies it",
+    "why": "both readers"
+   },
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Supporting",
+    "size": "small",
+    "weight": 1,
+    "quote": "Jerusalem closed to them",
+    "fix": "Answer in a clause, from the source: Closed by whom, and why? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "unexplained where the story leans on it, still one clause to supply",
+    "why": "both readers"
+   },
+   {
+    "dim": "rigor",
+    "kind": "bare",
+    "band": "Supporting",
+    "size": "small",
+    "weight": 1,
+    "quote": "He told Trypho that the sufferings of his people, their land laid waste and Jerusalem closed to them, came justly.",
+    "fix": "Answer in a clause, from the source: Why did Justin say these sufferings were just? If the old source gives only the act, leave it as told and the finding falls.",
+    "reason": "unexplained where the story leans on it, still one clause to supply",
+    "why": "Opus third read"
+   },
+   {
+    "dim": "craft",
+    "kind": "test line",
+    "band": "any",
+    "size": "large",
+    "weight": 6,
+    "quote": "test line",
+    "fix": "Give the listener this in the story: test line",
+    "reason": "after one hearing the listener cannot say who, what, or why: the heart is missing",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "opening",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "missing where / missing when",
+    "fix": "Bring the where / when into the opening, in a clause.",
+    "reason": "the opening lacks a when or where; a clause fixes it",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "a Jewish man who had fled the recent war",
+    "fix": "Answer in a clause, from the source: what war, and who was fighting whom",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "the memoirs of the apostles, as he calls them",
+    "fix": "Answer in a clause, from the source: what were these memoirs, what was in them",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "bare",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "the sufferings of his people, their land laid waste and Jerusalem closed to them, came justly",
+    "fix": "Answer in a clause, from the source: why did he say it was just",
+    "reason": "the listener lost a thing named without its explanation; one clause",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "tell",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "Justin never saw him again.",
+    "fix": "Cut the sentence, or tell what happened instead (add-on statement / narrator's drama).",
+    "reason": "a tell Part 1 names, in one sentence; cut or retell it",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "tell",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "His second went deeper.",
+    "fix": "Cut the sentence, or tell what happened instead (narrator's drama).",
+    "reason": "a tell Part 1 names, in one sentence; cut or retell it",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "tell",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "A writer of the next generation, Tertullian, called him \\\"Justin, philosopher and martyr.\\\"",
+    "fix": "Cut the sentence, or tell what happened instead (summing-up close).",
+    "reason": "a tell Part 1 names, in one sentence; cut or retell it",
+    "why": ""
+   },
+   {
+    "dim": "craft",
+    "kind": "thread",
+    "band": "any",
+    "size": "medium",
+    "weight": 3,
+    "quote": "Justin, a Greek-speaking philosopher from the town of Flavia Neapolis, in Samaria, became a Christian and kept the name.",
+    "fix": "Retell the sentence so the listener keeps hold of it: which name he kept is lost, and the story jumps back to who he was after the conversion, so I lose where we are in time",
+    "reason": "a sentence where the listener lost the thread: a failure to understand on one hearing",
+    "why": ""
+   }
+  ]
+ }
+]
