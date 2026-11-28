@@ -6636,7 +6636,7 @@ A parallel test ran six editor's reviews, two independent hands on each of three
 
 **Why.** The change order "Brief kit: a small coordinating thread, on Sonnet" (this log, 2026-11-28) set the next story as a trial built from scratch.
 
-**Decided (Mark, 2026-11-28): "With the small thread (Recommended)".** Suetonius ran under it. Lives: this story only; the kit's own text did not change. Cost, on the sessions' own measure at list rates (telemetry, not a bill): the first coordinating session $11.92 (cap $12), the second $4.87 at the manager's reading (cap $5), and the fix-pass page and release session, whose record is not readable from inside it. The hands' costs are in the story's `Release.md`.
+**Decided (Mark, 2026-11-28): "With the small thread (Recommended)".** Suetonius ran under it. Lives: this story only; the kit's own text did not change. Cost, on the sessions' own measure at list rates (telemetry, not a bill): the first coordinating session $11.92 (cap $12), the second $4.87 at the manager's reading (cap $5), and the fix-pass page, recall and release session, $2.76 on its record when the recall check passed (cap $5 of new spend from the recall ruling). The hands' costs are in the story's `Release.md`.
 ## 2026-11-28 — One rulebook: every check judges against the same bar; the grade and blind comparison become trend measures (Mark)
 
 **Why.** Stories passed three reviews and then failed a later check, because each check held its own copy of the rules: Tertullian, Justin, Suetonius, batch 12 and the 14 waiting briefs. The fold (`Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/Fold_Table.md`) found 104 rules across the checks: 68 the same as the kit, 25 absent from it, 7 in conflict with it, and 4 stricter or looser.

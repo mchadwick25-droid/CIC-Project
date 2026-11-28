@@ -101006,7 +101006,7 @@
    "c2": null,
    "entry": null,
    "teaser": "A Roman biographer of the emperors whose two one-line notes, on the Jewish people driven from Rome under Claudius and on punishments laid on the Christians under Nero, were each one item in a list of an emperor's acts.",
-   "longDescription": "Under the emperor Nero, the Roman writer Suetonius tells us, many abuses were severely punished and put down, and new laws made. Spending was limited, and cook-shops could sell no cooked food but beans and greens. Then, in the same breath: \"Punishments were laid on the Christians, a kind of people given to a new and wicked cult.\" That is all he says of them, one item among an emperor's acts.\n\nSuetonius was a Roman scholar, once the emperor Hadrian's secretary for letters, who wrote the lives of the first twelve Caesars. One line in each of two of those lives is all this story rests on. Christian writers read his books and answered the name outsiders called them by.\n\nHe was a young man twenty years after Nero's death. His lives end with the emperor Domitian's death in 96, so he wrote after that, and each sets out a ruler's acts, good and bad, in runs.\n\nClaudius, he writes, freed the people of Ilium, old Troy, from tribute as the founders of the Roman race. Then: \"He drove from Rome the Jewish people, who were constantly making disturbances at the urging of Chrestus.\" Chrestus is a name alone; who he was, Suetonius leaves open. Next, Claudius abolished the religion of the Druids among the Gauls, which Suetonius calls cruel and inhuman.\n\nWhen he has set down these acts of Nero, the Christians' punishment among them, he sorts them himself: \"I have gathered these acts into one place. Some deserve no blame, and some even deserve no small praise. I gathered them to set them apart from his shameful deeds and crimes. Those I will tell next.\" He tells the fire of Rome later, blames Nero for it, and names no Christians there, though another Roman historian ties their deaths under Nero to the fire.\n\nAbout 200, the Christian writer Tertullian told the Romans that the name Christian came from anointing with oil. They said it wrongly, as Chrestian, not knowing even the name they hated, yet even that word came from sweetness and kindness. In the fourteenth year of the emperor Theodosius, about 392, Jerome followed Suetonius's plan in his account of the church's writers, doing for them what Suetonius had done for pagan men of letters. In the early 700s, the chronicler Bede set the expulsion in the ninth year of Claudius's reign. He kept the riots, dropped Chrestus, and added that Luke reports it too, in Acts, his book on the first Christians.\n\nThe next item in Suetonius's list follows at once: the chariot drivers' long license to roam, cheat and rob was ended, and the stage actors and their fan clubs were sent from the city.",
+   "longDescription": "Under the emperor Nero, the Roman writer Suetonius tells us, many abuses were severely punished and put down, and new laws made. Spending was limited, and cook-shops could sell no cooked food but beans and greens. Then, in the same breath: \"Punishments were laid on the Christians, a kind of people given to a new and wicked cult.\" That is all he says of them, one item among an emperor's acts.\n\nSuetonius was a Roman scholar, once the emperor Hadrian's secretary for letters, who wrote the lives of the first twelve Caesars. One line in each of two of those lives is all this story rests on. Christian writers read his books and answered the name outsiders called them by.\n\nHe was a young man twenty years after Nero's death. His lives end with the emperor Domitian's death in 96, so he wrote after that, and each sets out a ruler's acts, good and bad, in runs.\n\nClaudius, he writes, freed the people of Ilium, old Troy, from tribute as the founders of the Roman race. Then: \"He drove from Rome the Jewish people, who were constantly making disturbances at the urging of Chrestus.\" Chrestus is a name alone; who he was, Suetonius leaves open. Next, Claudius abolished the religion of the Druids among the Gauls, which Suetonius calls cruel and inhuman.\n\nWhen he has set down these acts of Nero, the Christians' punishment among them, he sorts them himself: \"I have gathered these acts into one place. Some deserve no blame, and some even deserve no small praise. I gathered them to set them apart from his shameful deeds and crimes. Those I will tell next.\" He tells the fire of Rome later, blames Nero for it, and names no Christians there, though another Roman historian ties their deaths under Nero to the fire.\n\nAbout 200, the Christian writer Tertullian told the Romans that the name Christian came from anointing with oil. They said it wrongly, as Chrestian, not knowing even the name they hated, yet even that word came from sweetness and kindness. In the fourteenth year of the emperor Theodosius, about 392, Jerome followed Suetonius's plan in his account of the church's writers, doing for them what Suetonius had done for pagan men of letters. In the early 700s, the chronicler Bede set the expulsion in the ninth year of Claudius's reign. He kept the riots, dropped Chrestus, and added that Luke reports it too, in Acts, his book on the first Christians.\n\nThe next item in Suetonius's list, after the Christians' punishment, follows at once: the chariot drivers' long license to roam, cheat and rob was ended, and the stage actors and their fan clubs were sent from the city.",
    "reviewStatus": "AI-checked",
    "modernWorks": [
     {
@@ -101150,11 +101150,6 @@
       "title": "Annals 15.44",
       "author": "Tacitus",
       "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt"
-     },
-     {
-      "title": "Acta martyrum, preface, 1859 reprint",
-      "author": "Thierry Ruinart",
-      "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
      }
     ],
     "timeline": [
@@ -101315,34 +101310,6 @@
         "reference": "Bede, Greater Chronicle 287, cic/texts/bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt lines 23216-23217"
        }
       ]
-     },
-     {
-      "when": "Between 1684 and 1709",
-      "headline": "A monk reads both lines against a scholar",
-      "witness": "Thierry Ruinart, a monk of Saint-Germain-des-Prés",
-      "lines": [
-       {
-        "when": "After 1684",
-        "text": "Ruinart answers Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684.",
-        "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 2295-2300"
-       },
-       {
-        "when": "After 1684",
-        "text": "Ruinart reads the Jewish people whom Claudius drove out as including Christians.",
-        "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 3126-3129"
-       },
-       {
-        "when": "After 1684",
-        "text": "Because Suetonius lists the punishment among Nero's measures, Ruinart judges that Nero must have issued a written order against the Christians.",
-        "reference": "Ruinart, Acta martyrum, preface, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 3153-3158",
-        "note": "Suetonius names no such order."
-       },
-       {
-        "when": "27 September 1709",
-        "text": "Ruinart dies of a fever.",
-        "reference": "Ruinart, Acta martyrum, his epitaph, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 789-792"
-       }
-      ]
      }
     ],
     "keyWorks": [
@@ -101363,8 +101330,7 @@
      ],
      "remembered": [
       "About 200, Tertullian of Carthage names Suetonius twice. He sends his readers to him on which games were founded for which gods, and cites him for the report that Nero never dreamed, except with difficulty at the very end of his life. He never cites the line on the Christians.",
-      "Tertullian complained that pagans called Christians Chrestians, and Lactantius, later, that the ignorant called Christ Chrestus. Neither names Suetonius.",
-      "Thierry Ruinart, a monk of Saint-Germain-des-Prés who died in 1709, used both lines against Henry Dodwell's dissertation on the fewness of martyrs, printed at Oxford in 1684. Ruinart read the Jewish people whom Claudius drove out as including Christians. Because Suetonius lists the punishment among Nero's measures, Ruinart judged that Nero must have issued a written order against the Christians. Suetonius names no such order."
+      "Tertullian complained that pagans called Christians Chrestians, and Lactantius, later, that the ignorant called Christ Chrestus. Neither names Suetonius."
      ]
     },
     "uncertain": [
@@ -101491,13 +101457,6 @@
        "date": null,
        "language": "English translation",
        "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt"
-      },
-      {
-       "title": "Acta martyrum, preface, 1859 reprint",
-       "author": "Thierry Ruinart",
-       "date": null,
-       "language": "Latin",
-       "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
       }
      ]
     },

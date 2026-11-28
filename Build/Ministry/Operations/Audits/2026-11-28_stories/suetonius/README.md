@@ -57,3 +57,7 @@ By hand, and the coordinating thread apart (session `total cost`, list-rate tele
 | Card fix (Sonnet) | not reported |
 | Second session, coordinating thread (Sonnet) | $4.87 on its record at the manager's reading (cap $5); earlier session $11.92 |
 | Second session hands | three scan readers about 18,000 tokens each; third read 18,951; craft counts 90,110; blind comparison 24,940; fix-pass review 159,448; reviser 99,102; final check not reported; dollars not reported by the tool |
+
+## Recall and fix, and release (2026-11-28, third session)
+
+Mark: "recall and fix" (a later writer is named for what he did with the text, never for his argument about what happened); then "apply, and clear the card's Ruinart items too". Two cuts in the brief (the "later scholar" clause and the monk's paragraph; backup `suetonius.brief.v3.txt`), one exact change from the recall check ("after the Christians' punishment"), and Ruinart cleared from the card (`Card_Edits.md`). `Final_Check_Recall.md`: FIX, 1 blocking, settled by the one exact change. `Final_Check_Recall_2.md`: PASS, 0 blocking. The brief is now 448 words, about 3:00 (scorer: grade 8.3, ease 75.5). Released: `Release.md`. Cost: this session $2.76 on its record at the recall's pass.
