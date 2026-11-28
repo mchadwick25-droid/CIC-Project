@@ -9,13 +9,13 @@ For the project manager's first turn (`Brief-Kit/roles/project-manager.md`). Fac
 
 ## On `claude/zen-fermi-90u0qv`, not yet on `main`
 
-One pull request into `main` is still to come, once the paragraph times are done. It carries:
+One pull request into `main` is still to come. It carries:
 
 - the one-rulebook change: every check judges against the bar; the grade and blind comparison are trend measures;
 - Alice as the people voice, and the loudness target;
 - the recording run: 20 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording now matches its current brief (Open-Gaps 454; handover item 4);
-- the two-level management change, the project manager's charter and the calibration's two grade fixes (Decision-Log, 2026-11-28).
-- The paragraph times for the new recordings are still being remade by another process (`cft-website/audio/tree/paragraph-times.json`; last committed at `29c936aeb`). That process also has an uncommitted edit to `Build/tools/align_tree_narration.py`. Leave both files to it.
+- the two-level management change, the project manager's charter and the calibration's two grade fixes (Decision-Log, 2026-11-28);
+- the paragraph times for all 24 new recordings (`42467f5f2`).
 - This branch's kit edits still need their one targeted independent check before they merge (Kit, Keeping the kit clean).
 
 ## Waits for `live` promotion
