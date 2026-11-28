@@ -27,9 +27,16 @@ The live census `longDescription` (batch 3, approved before the kit) grades D on
 1. Research: outline written (`Outline.md`, new, to Part 2), from the batch 3 sheet (`Source_Sheet.md`, kept, with section 7 added for the kit) and `Excerpts.md`. Told once in time order after the essence: the schools and the old man, the essence, Rome, the defence, Sunday, Trypho, the second appeal, the trial, what came of him, closing on Tertullian's "philosopher and martyr". **Stopped for Mark: the heart and length** (sent to the manager).
 
 2. Review 1, the outline check (`Outline_Check.md`): FIX, six blocking. Fix pass (`Fixes.md`): all six applied, none set aside; `Excerpts.md` re-cut.
-3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. Mark allowed about 4:30 (see rulings). The grade's folder is `Grade/`, set up from the Tertullian precedent.
+3. Write: `justin-martyr.brief.txt`, 682 words (about 4:33) after the whole Cut first list. Mark allowed about 4:30 (see rulings).
+4. Review 2, the brief review (`Review.md`): READY WITH FIXES, 37 of 38 held, 8 craft lines met, 1 blocking. Grade readers on the draft (`Grade/`): rigor C, craft F, overall D (the listener's "why the connection matters" test line unfilled). The one revision (`Revision.md`, `justin-martyr.brief.v1.txt` kept): 687 words.
+5. Card (`justin-martyr.card.json`, `Card_Edits.md`).
+6. Review 3, the final check (`Final_Check.md`): the brief passes; two card fixes applied word for word. Final grade D (rigor C, craft F). Blind comparison against Wesley: Justin B−, "slightly better" (`Grade/Blind_Result.md`). **Stopped for Mark: the finished brief** (page https://claude.ai/artifact/NCHh1amfRFV4GLsBsdbc5w, to the manager). Asked: one craft pass first (recommended) or release as is with his sign-off on the D. The grade's folder is `Grade/`, set up from the Tertullian precedent.
 
 ## Open items
+
+- The finished brief, to Mark: craft pass first, or release on his sign-off.
+- At release: `secondReading` "minor" for quotes 01 to 04; `tools/quote_renderings.json` for the new Dialogue 8 rendering; the final check's optional note (Eusebius, Church History IV.11 into `briefSources`) left untaken.
+- `check_tree_overlap` flags "Flavia" against "Flavian": a false match (the town Flavia Neapolis), left as is.
 
 - After the Justin and Bardaisan release has merged, in this session (Mark, 2026-11-28, relayed by the manager): "Record, cap 4,500 (Recommended)", the House Church re-recording that Open-Gaps 454 tracks. One paid run for `post-apostolic-house-church` only, the "A council or a tradition" command in `Brief-Kit/Recording_Settings.md` word for word, `--char-cap 4500`, `--approved-run` quoting Mark's words; balance read before and after; printed settings checked against that page; then `python Build/tools/align_tree_narration.py --only post-apostolic-house-church` with `--check` listing nothing stale. Not shipped: the file path and printed settings go to the manager for Mark's ear. Stop at the cap, a missing key or voice, without retry. Open-Gaps 454 closes only on Mark's approval by ear. Left for a fresh session if it would cross $20 or 150,000 tokens.
 
@@ -44,6 +51,6 @@ None yet.
 
 ## Cost
 
-Hands this session (tokens as reported at hand-back): outline check, Opus, 236k; fix pass, Opus, 128k; writer, Opus, 117k. `get_session` shows no dollar figure; the cost in dollars is set at release from the session record.
+Hands this session (tokens as reported at hand-back): outline check, Opus, 236k; fix pass, Opus, 128k; writer, Opus, 117k; brief review, Opus, 185k; grade readers (two bare, modern, third read, listener), Opus, 399k; reviser, Opus, 105k; card, Sonnet, 324k; final check, Opus, 157k; blind comparison, Opus, 87k. `get_session` shows no dollar figure; the cost in dollars is set at release from the session record.
 
 `get_session` does not show `usage.cost_usd` for this session (checked after step 1). Cap $15.
