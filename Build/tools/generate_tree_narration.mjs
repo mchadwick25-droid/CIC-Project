@@ -85,7 +85,25 @@
  *                      approved after hearing its sample.
  *   --char-cap <n>     Required (except --dry-run). The approved character limit;
  *                      a run that plans more refuses to start.
+ *   --per-paragraph    One request per paragraph, joined into one file (see
+ *                      "Per-paragraph recording" below). Every --people run uses it.
+ *
+ * Per-paragraph recording: one request over a whole brief flattens the voice
+ * after about four minutes (Mark, 2026-11-28). In this mode each paragraph
+ * (split on blank lines, as align_tree_narration.py splits them) is its own
+ * request, carrying ElevenLabs' continuity fields: previous_text and next_text
+ * (the neighbouring paragraphs, respelled, without audio tags) and
+ * previous_request_ids (the last three request-id headers; not on eleven_v3,
+ * which the request-stitching guide excludes). Segments are requested as
+ * pcm_44100 when the account tier allows it (Pro or above), else the highest
+ * MP3 it allows. Each segment keeps about 50 ms of its own lead-in and enough
+ * of its own trailing room tone that the gap between paragraphs is
+ * JOIN_PAUSE_SECONDS; neighbours meet in a 20 ms equal-power crossfade inside
+ * that room tone, never in digital silence. The joined brief is encoded once
+ * with ffmpeg at --output-format, and its join times are written to
+ * <id>.joins.json beside the MP3 for check_narration_joins.py.
  */
+import { execFileSync } from 'child_process';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
@@ -117,11 +135,12 @@ export const NARRATION_BITRATE = '64k';
 export const defaultVoiceSettings = { stability: 0.95, similarity_boost: 0.68, style: 0.0, use_speaker_boost: true };
 
 export function parseArgs(argv) {
-  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null };
+  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, perParagraph: false };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--dry-run') opts.dryRun = true;
     else if (arg === '--force') opts.force = true;
+    else if (arg === '--per-paragraph') opts.perParagraph = true;
     else if (arg === '--only') opts.only = argv[++i];
     else if (arg === '--voice-id') opts.voiceId = argv[++i];
     else if (arg === '--people') opts.people = true;
@@ -143,6 +162,7 @@ export function parseArgs(argv) {
   if (opts.charBudget !== null && (!Number.isInteger(opts.charBudget) || opts.charBudget < 0)) {
     throw new Error(`--char-budget must be a non-negative integer, got ${opts.charBudget}`);
   }
+  if (opts.people) opts.perParagraph = true;
   return opts;
 }
 
