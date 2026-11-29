@@ -70,12 +70,24 @@
  },
  "anatolian-church-third-century": {
   "file": "anatolian-church-third-century.mp3",
-  "bytes": 755086,
-  "chars": 1213,
-  "text_sha256": "5477dc4eb47a67c712f880ef97dec00691d1eb31e9e04ac84e2b24c6de4ee757",
+  "bytes": 2168834,
+  "chars": 3674,
+  "text_sha256": "9dbd79dba6714cc322455b4d27a4dffbb117775f572dc71e16d30af9095ecef0",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64"
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "OrVJARCx2lhzKedTTWCQ",
+  "attempts": 1,
+  "credits": 1781,
+  "gainDb": 0.1,
+  "targetLufs": -23.5
  },
  "anglo-saxon-christianity": {
   "file": "anglo-saxon-christianity.mp3",
@@ -103,9 +115,9 @@
  },
  "antiochene-church-third-century": {
   "file": "antiochene-church-third-century.mp3",
-  "bytes": 2243020,
-  "chars": 3700,
-  "text_sha256": "e7f9456e504de108e84638bcb445f32a473fbf84b028151067be14dbce54de0b",
+  "bytes": 1824644,
+  "chars": 3091,
+  "text_sha256": "47ace80eaad74809003f6c1fd07452a2bb91208912b8b0f1b7effa3434632238",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -114,7 +126,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "ikEPnGoKXecn65lJF7Hg",
+  "attempts": 1,
+  "credits": 1499,
+  "gainDb": 0,
+  "targetLufs": -23.5
  },
  "antiochene-exegetical-christianity-chrysostom-ce": {
   "file": "antiochene-exegetical-christianity-chrysostom-ce.mp3",
@@ -3005,22 +3023,28 @@
  },
  "methodius-of-olympus": {
   "file": "methodius-of-olympus.mp3",
-  "bytes": 1092379,
-  "chars": 1899,
-  "text_sha256": "9f0f3c43a0de3899492d1610aec741c2c9f0085fb1bf43e009da0049cd583182",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 3355002,
+  "chars": 2817,
+  "text_sha256": "d1d6b8ebac84b3b56163deb718c2c8f7e2591f5d823a035ff4e28da98caadd8e",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 1974,
+  "segmentFormat": "pcm_44100",
+  "requestId": "g9GrHv97c3MYi5PfHsQH",
+  "attempts": 1,
+  "credits": 1388,
+  "gainDb": -1.3,
+  "targetLufs": -23.5,
+  "charsSent": 2862,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "TpfOP7gcv2ZdtzxWW01Y"
+  "closingTag": null
  },
  "constantine-the-great": {
   "file": "constantine-the-great.mp3",

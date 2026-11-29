@@ -1,0 +1,30 @@
+=== Tree narration  ===
+628 movements total
+4 skipped - no longDescription to narrate
+8 skipped - built world with its own orientation.story, recorded in its Representative's voice
+357 skipped - not a person row (person run)
+0 already narrated and current (use --force to regenerate)
+1 stale - recorded from text that has since changed, re-voiced this run
+1 to generate this run, 2817 characters total
+=== PAID RUN, settings as actually used ===
+approved run     : Batch 14 recording run. Mark, 2026-11-29: "cap the batch 14 recording run at 25,000 credits"; "yes, start it"; "we dont need tests, we have done enough to know these are the right voices and settings, a test is just a waste now"   char cap: 8721 (checked against the 2862 characters planned as text, one attempt a brief; each retake is counted before it is sent)
+person voice id  : Xb7hH8MSUJpSbSDYk0k2   (kind "person", every item)
+output format    : mp3_44100_128, encoded once by ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+request format   : pcm_44100 (account tier "pro" allows pcm_44100)
+model            : eleven_multilingual_v2
+settings         : {"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95}
+audio tags       : open (none), before the last sentence (none), between paragraphs (none), 7 respellings
+recording        : one request a brief, no joins
+loudness         : one linear gain to -23.5 LUFS (ffmpeg ebur128, as mp3_44100_128 reads it) before the single encode, true peak at or below -1 dBTP, no dynamic normalization
+brief check      : each brief, minute by minute, checked against Xb7hH8MSUJpSbSDYk0k2 Alice (-22.1 LUFS, median F0 208 Hz): fails more than 4 dB quieter or 10% lower; up to 3 attempts a brief, every attempt counted against --char-cap; one linear gain to -23.5 LUFS (ffmpeg ebur128, as mp3_44100_128 reads it) before the single encode, true peak at or below -1 dBTP, no dynamic normalization
+items            : 1   requests: 1   characters: 2817 text, 2862 sent
+===========================================
+    methodius-of-olympus attempt 1/3: 3:30, 4 minutes checked, pass credits=1388 chars=2862 request-id=g9GrHv97c3MYi5PfHsQH
+      minute 1 0:00-1:00: LUFS -21.8 F0 203.2 Hz pass
+      minute 2 1:00-2:00: LUFS -21.9 F0 206.3 Hz pass
+      minute 3 2:00-3:00: LUFS -21.7 F0 202.0 Hz pass
+      minute 4 3:00-3:30: LUFS -21.6 F0 207.6 Hz pass
+    methodius-of-olympus kept attempt 1, as mp3_44100_128: measured -22.2 LUFS, true peak -1.2 dBTP; gain -1.30 dB toward -23.5 LUFS; result -23.5 LUFS, true peak -2.4 dBTP
+  ok: methodius-of-olympus voice=Xb7hH8MSUJpSbSDYk0k2 model=eleven_multilingual_v2 format=mp3_44100_128 settings={"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95} chars=2817 sent=2862 cost=1388 attempts=1 request-id=g9GrHv97c3MYi5PfHsQH
+
+1/1 generated. credits charged (character-cost headers): 1388
