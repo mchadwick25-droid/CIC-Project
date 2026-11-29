@@ -6,7 +6,7 @@ Researcher, 2026-11-29. Kind: tradition. Rows cited are in `Source_Sheet.md` (th
 
 - **The essence:** Around the year 200, at Smyrna, then at Rome, and later in the towns of Libya, some Christians held that the Father and the Son were one and the same, so that the Father himself was born, suffered and died. They held it to keep God one and to give Christ the full glory of God, and they are known only through the men who wrote against them (E1, B1-B3, E6, R1, L1, I7).
 - **Who they were:** proposed spoken name **"the Monarchians"** (census `informalName`), glossed once from their own watchword as Tertullian reports it, "We hold to the monarchy", the single rule of the one God (B4). The old sources name them after their teachers instead (Noetians, Sabellians, Praxeans: I2, I3), and the ending uses that. Heart question for Mark (below).
-- **When and where:** Smyrna, "not very long" before Hippolytus wrote (S1); Rome in the early 200s, under Zephyrinus and Callistus (S4, R1-R2); Carthage, where Tertullian saw it sprout "here also" (S8); Ptolemais in Libya, the late 250s (S5, L1).
+- **When and where:** Smyrna, "not very long" before Hippolytus wrote (S1); Rome in the early 200s, under Zephyrinus and Callistus (S4, R1-R2); where Tertullian lived, since he says it sprang up "here also" (S8; the city is an editor's inference, so do not name it); Ptolemais in Libya, the late 250s (S5, L1).
 - **What they faced:** the elders of Noetus's church heard him twice and put him out (E4-E8); at Rome a teacher, Hippolytus, fought them while, by his account, two bishops backed them, until Callistus put Sabellius out (R2-R6); Tertullian's book against Praxeas (P1-P4); Dionysius's letters and envoys in Libya (L1-L3). What ended them: no old source says. A century and more later their teaching is still found, under Sabellius's name (I1, I2).
 - **What they believed:** God is one; Christ is God; so the one who suffered is that one God, the Father, and this is how he saves us (B1-B3, B6). Told as they held it, in their words as Hippolytus reports them (Q3).
 - **How they practiced:** the record holds almost nothing of their worship. What it holds: a teacher gathering others of one mind (E5), a school of his own (E8), pupils who carried it to another city (R1), and ordinary believers who held to "the monarchy" against what sounded to them like two or three gods (B4). Say only that.
@@ -22,7 +22,7 @@ Researcher, 2026-11-29. Kind: tradition. Rows cited are in `Source_Sheet.md` (th
 
 Tradition kit: at least about 2 minutes, aim at about 3 (450 words), up to about 4½ (675). No tiers. Held sources: **13 files, 12 old writers** (Hippolytus, Tertullian, Eusebius, Dionysius of Alexandria, Athanasius, Novatian, Epiphanius, Filastrius, Augustine, Basil, Theodoret, and Dionysius's Greek in Feltoe as the same writer's own print; Source_Sheet, Library sweep). Every one is an opponent.
 
-**Proposed "at target": about 3 minutes, 450 words**, with Cut first 1-8 applied. **Alternative: about 4 minutes, 600 words**, the full plan below, which keeps the Roman bishops and Athanasius's Libya.
+**Proposed "at target": about 3 minutes, 450 words**, with Cut first 1-11 applied. **Alternative: about 4 minutes, 600 words**, the full plan below, which keeps the Roman bishops and Athanasius's Libya.
 
 Count, full plan (words the beats, quotes, glosses and credited witnesses must carry):
 
@@ -45,7 +45,7 @@ Each beat past a three-minute story says what the listener would lose without it
 ## Setting
 
 - **Century or year:** "around the year 200" for Smyrna: Hippolytus gives no year, only "not very long ago" (S1); his own years at Rome are the early 200s (S4, R7). Rome: "early in the 200s" (S4: Zephyrinus bishop eighteen years, died about 218 by Eusebius's reckoning). Libya: "in the late 250s" (S5, by Xystus's years). Never "190" or "c. 190-270".
-- **Place:** Smyrna, "a city on the coast of Asia, in today's Turkey" (S1). Rome. Carthage (S8: only if Tertullian's "here also" is told, and then "where Tertullian lived", since the city is an editor's inference). Ptolemais, "one of the five cities of Libya, west of Egypt, whose churches looked to the bishop of Alexandria" (S5, S6).
+- **Place:** Smyrna, "in today's Turkey" (S1; census `modernCountries`). Rome. Carthage (S8: only if Tertullian's "here also" is told, and then "where Tertullian lived", since the city is an editor's inference). Ptolemais, "one of the five cities of Libya, whose churches looked to the bishop of Alexandria" (S5, S6).
 - **Tradition:** Christians inside the churches, not a church of their own: Noetus is heard "before the Church" (E4); the believers of B4 are "the greater part of believers".
 
 ## Words to explain
@@ -86,9 +86,9 @@ After the opening and the essence, once, in time order. The essence names Hippol
 
 1. **The second hearing (the scene).** Noetus gathered others who thought as he did and set out to teach it openly (E5). His reason, in his words as Hippolytus reports them: Q3 (B3). Hippolytus charges that he called himself Moses and his brother Aaron (E3; Documented as Hippolytus's charge; Cut first 5). The elders called him again. He stood his ground: Q1 (E6). They answered: Q2 (E7). Then they put him out, cutting him off from the church's fellowship, and he set up a school of his own (E8). *Explain it:* the hearing: the elders had heard his teaching (E4); the expulsion: the elders' answer is the reason, one God and the Son who suffered and died, as they were taught (E7); the school: Hippolytus's word, a circle of his own (E8). Confidence: Documented as Hippolytus's report, one hostile witness.
 2. **Rome.** Early in the 200s a pupil of Noetus spread the teaching at Rome, and another pupil taught it there (R1). Hippolytus says Rome's bishop let it spread and came to hold it, with Callistus as his adviser, and that the school grew under both (R2; Contested: one hostile witness, his rival, R7). Those who would not go along, Hippolytus's side, were called worshippers of two gods (R5; Cut first 3). When Callistus became bishop, he put out a teacher of the view, Sabellius; Hippolytus says he did it from fear of Hippolytus, and to clear himself (R6). *Explain it:* "worshippers of two gods": the charge the teaching's holders made against those who spoke of the Son as distinct (R5, B4); Sabellius's expulsion: Callistus judged him not orthodox; Hippolytus's reason beside it (R6). Never cut the reason if the expulsion stays.
-3. **Praxeas and the believers.** Tertullian, writing in Latin in Roman Africa, says another man from Asia, Praxeas, was the first to bring the teaching to Rome, proud because he had been jailed for a short time (P1; Documented as Tertullian's account; D2: this differs from Hippolytus, so say "Tertullian says"). In Tertullian's words, Praxeas "crucified the Father" (P3; narrated as his charge, or kept to the card if beat 3 must shrink). Praxeas took it back in writing, and then nothing more was heard of him, Tertullian says, but the teaching sprang up again (P4; Cut first 2). Most believers, Tertullian admits, the simple folk who are always the greater part, took fright when they heard of Father, Son and Spirit: their rule of faith had turned them from many gods to one. "We hold to the monarchy," they said, and charged his side with preaching two gods and three (B4). *Explain it:* the monarchy, glossed (Words); the prison, glossed. Confidence: Documented as Tertullian's report.
-4. **Libya.** In the late 250s the teaching was stirring at Ptolemais, one of the five cities of Libya. Letters came to the bishop of Alexandria, Dionysius, from both sides, with brothers ready to argue it out, and he wrote letters of his own against it (L1; Documented, his own words). Athanasius of Alexandria, a century later, says some bishops there held it, so that the Son of God was hardly preached in their churches any more; Dionysius sent men to counsel them, and when they would not stop, he wrote (L2, L3; Cut first 4 takes the counsel clause). *Explain it:* why he wrote: in his words, the teaching was impious and denied the Son (L1); Athanasius: they gave the Son's human acts to the Father (B7).
-5. **What came of them, and the end.** More than a century on, Epiphanius found many holding it in Mesopotamia and around Rome, called after Sabellius (I1). Augustine, about two hundred years after the hearings, wrote that the followers of Noetus were hard to find, but the Sabellians were on many people's lips. They were not many sects, he said, but one sect with many names, taken from the men best known in it (I2). End there.
+3. **Praxeas and the believers.** Tertullian, who wrote in Latin (KRO), says another man from Asia, Praxeas, was the first to bring the teaching to Rome, proud because he had been jailed for a short time (P1; Documented as Tertullian's account; D2: this differs from Hippolytus, so say "Tertullian says"). In Tertullian's words, Praxeas "crucified the Father" (P3; narrated as his charge, or kept to the card if beat 3 must shrink). Praxeas took it back in writing, and then nothing more was heard of him, Tertullian says, but the teaching sprang up again (P4; Cut first 2). Most believers, Tertullian admits, the simple folk who are always the greater part, took fright when they heard of Father, Son and Spirit: their rule of faith had turned them from many gods to one. "We hold to the monarchy," they said, and charged his side with preaching two gods and three (B4). *Explain it:* the monarchy, glossed (Words); the prison, glossed. Confidence: Documented as Tertullian's report.
+4. **Libya.** In the late 250s the teaching was stirring at Ptolemais, one of the five cities of Libya. Letters came to the bishop of Alexandria, Dionysius, from both sides, with brothers ready to argue it out, and he wrote letters of his own against it (L1; Documented, his own words). Athanasius of Alexandria, a later bishop of the same city, says some bishops there held it, so that the Son of God was hardly preached in their churches any more; Dionysius sent men to counsel them, and when they would not stop, he wrote (L2, L3; Cut first 4 takes the counsel clause). *Explain it:* why he wrote: in his words, the teaching was impious and denied the Son (L1); Athanasius: they gave the Son's human acts to the Father (B7).
+5. **What came of them, and the end.** Later, Epiphanius found many holding it in Mesopotamia and around Rome, called after Sabellius (I1). Later still, Augustine wrote that the followers of Noetus were hard to find, but the Sabellians were on many people's lips. They were not many sects, he said, but one sect with many names, taken from the men best known in it (I2). End there.
 
 ## What came of it (heaviest first)
 
@@ -124,7 +124,7 @@ Not quoted, narrated: "We hold to the monarchy" (B4; four words, worked into the
 | Epiphanius | link (`epiphanius-of-salamis`) | |
 | Augustine | link (`augustine-of-hippo`) | |
 
-Ten names in the full plan; at target (Cut first 1-8), eight. By role: Zephyrinus ("Rome's bishop"), Epigonus and Cleomenes ("a pupil of Noetus", "another pupil"), the elders, Xystus (not mentioned; the date is "the late 250s"), Ammonius and Euphranor (card). If Mark wants fewer names, Epiphanius goes to "a bishop of Cyprus" first, then Athanasius to role.
+Ten names in the full plan; at target (Cut first 1-11), eight. By role: Zephyrinus ("Rome's bishop"), Epigonus and Cleomenes ("a pupil of Noetus", "another pupil"), the elders, Xystus (not mentioned; the date is "the late 250s"), Ammonius and Euphranor (card). If Mark wants fewer names, Epiphanius goes to "a bishop of Cyprus" first, then Athanasius to role.
 
 ## Connection to carry into the story
 
@@ -149,11 +149,11 @@ What passed from them was a question the churches had to answer, and a name. At 
 | source | who, when | old or modern | credited beside |
 |---|---|---|---|
 | *Against Noetus*, *Refutation* IX (HIP, LAG) | Hippolytus, a teacher at Rome, early 200s; Noetus "not very long" before; Callistus "born about the same time" as himself (R7) | old; contemporary; hostile, and a rival of Rome's bishops | The whole of Smyrna and Rome rests on him: say so once, in the essence. Rome's charges carry "Hippolytus says" (R2, R6) |
-| *Against Praxeas* (TER, KRO) | Tertullian, Roman Africa, after he joined the New Prophecy | old; contemporary; hostile | Praxeas (beat 3, "Tertullian says"); the believers' watchword (his report) |
+| *Against Praxeas* (TER, KRO) | Tertullian, in Latin, after he joined the New Prophecy (his own words, KRO 11745-11746) | old; contemporary; hostile | Praxeas (beat 3, "Tertullian says"); the believers' watchword (his report) |
 | Dionysius in Eusebius (EUS, SCH, FEL) | the bishop of Alexandria, 250s, his own letter | old; contemporary; hostile | the stir at Ptolemais and the letters from both sides |
-| *Defence of Dionysius* (ATH) | Athanasius, about 90 years later, same see | old; later | the bishops who held it; the envoys (beat 4) |
-| *Panarion* 57, 62 (EPI) | Epiphanius, about 375 | old; later, drawing on Hippolytus for Noetus | Mesopotamia and Rome (beat 5) |
-| *On Heresies* 41 (AUG) | Augustine, about 428 | old; later | the ending |
+| *Defence of Dionysius* (ATH) | Athanasius, a later bishop of Alexandria (ATH 29600: Dionysius "had the charge of those churches") | old; later | the bishops who held it; the envoys (beat 4) |
+| *Panarion* 57, 62 (EPI) | Epiphanius, fourth century (the year 375 is an ANF note, HIP 23137-23138: modern) | old; later, drawing on Hippolytus for Noetus (Holl's apparatus) | Mesopotamia and Rome (beat 5) |
+| *On Heresies* 41 (AUG) | Augustine, later still | old; later | the ending |
 | Filastrius, Basil, Theodoret, Novatian | 250-450 | old | card only |
 | ANF and NPNF notes (Fabricius, Coxe, McGiffert, Robertson); Holl's and Kroymann's apparatus | editors | modern: clarify old texts (readings, which source a later writer drew on) and find them (Epiphanius's "ten") | never in the story |
 | Heine (1998), on the census documented story | historian | modern: makes claims of its own; not held | not used |
@@ -220,7 +220,11 @@ From the full plan (about 605) to the proposed target (about 450). In order:
 7. Beat 5, Epiphanius in Mesopotamia and around Rome (about 22); the ending's Augustine carries what came of them. **Card.**
 8. Beat 3, "crucified the Father" (about 12). **Card** (with heart question 2).
 
-Total cut about 130, to about 475; the last 25 come from trimming beat 4's "with brothers ready to argue it out" (about 8, Leave out) and beat 2's second pupil (about 8, **card**: Cleomenes), and the opening's third sentence folded into the first two (about 9, Leave out).
+9. Beat 4, "with brothers ready to argue it out" (about 8). **Leave out.** ("From both sides" stays.)
+10. Beat 2, the second pupil, "and another pupil taught it there" (about 8). **Card** (Cleomenes).
+11. The opening's third sentence folded into the second, "and he told them he held no such thing" (about 9 saved). **Leave out** (no fact lost).
+
+Total cut about 155, from about 605 to about 450.
 
 Never cut: the three quotes; the elders' reason for the expulsion (Q2) and Hippolytus's reason for Sabellius's (R6); the one-witness sentence; the believers' watchword (B4); "from both sides" (L1); the gloss on the monarchy.
 
