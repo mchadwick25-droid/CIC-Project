@@ -149,7 +149,8 @@
     {
      "when": "date unknown",
      "text": "It says Paul grew rich from what he took from the brothers, and would rather be called ducenarius, an imperial official's title, than bishop, and walks the market-places reading letters with a bodyguard and a crowd before and behind him.",
-     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42083-42101, 42103-42126; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11800-11814"
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42083-42101, 42103-42126; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11800-11814",
+     "note": "The gloss on ducenarius is McGiffert's note, lines 42105-42110, which clarifies the word."
     },
     {
      "when": "date unknown",
@@ -233,7 +234,7 @@
     },
     {
      "when": "date unknown, in the persecution of Book 8",
-     "text": "Eusebius writes that in Antioch some were roasted on grates, and that some threw themselves from high houses rather than fall into their enemies' hands. A woman famed in Antioch for wealth and family, taken with her two daughters by soldiers, goes with them into a river. Two other sisters of Antioch are cast into the sea.",
+     "text": "Eusebius writes that in Antioch some were roasted on grates, and that some threw themselves from high houses rather than fall into their enemies' hands. A woman famed in Antioch for wealth and family, caught with her two daughters by soldiers, urges them to escape to Christ, and all three cast themselves into a river. Two other sisters of Antioch are cast into the sea.",
      "reference": "Eusebius, Church History VIII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44595-44634, 44658-44664"
     },
     {
