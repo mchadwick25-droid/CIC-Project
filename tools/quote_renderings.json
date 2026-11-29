@@ -4602,6 +4602,45 @@
     "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
     "verdict": "same"
    }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "I keep myself pure for you, Bridegroom. Holding a lit torch, I go to meet you.",
+   "original": {
+    "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+    "lines": "34179-34180",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "the flesh, like a temple made new, may rise again from the same parts, once sin has withered and died. It will be immortal and unharmed, and sin will be wholly destroyed, from its foundations.",
+   "original": {
+    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+    "lines": "35490-35495",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "a learned man, who fought hard for the truth.",
+   "original": {
+    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+    "lines": "39240-39241",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
   }
  ]
 }
