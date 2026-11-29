@@ -1,0 +1,108 @@
+{
+ "tree/danubian-latin-christianity": [
+  {
+   "quote": "opposed Athanasius of Alexandria",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Opposed him over what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the Western bishops at Sardica deposed them for spreading false teaching",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Which false teaching?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "So both sides kept these bishops' words",
+   "missing": "source",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Says who?",
+   "bar": "1",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Then, in 366, Valens, Ursacius and two others wrote from Singidunum to Germinius himself.",
+   "missing": "why",
+   "weight": 1,
+   "bar": "15",
+   "asks": "Why did they write to him, and why did it matter?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S002"
+  }
+ ],
+ "tree/modalist-monarchianism": [
+  {
+   "quote": "Letters reached that bishop, Dionysius, from both sides",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Saying what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/bardaisanite-current": [
+  {
+   "quote": "his pupils put his books into Greek",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Books about what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "what it calls Bardaisan's evil teaching flourished in the city until Rabbula fought it",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Which teaching?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/era-1-early-church": [
+  {
+   "quote": "defeated his rival at Rome",
+   "missing": "why",
+   "weight": 1,
+   "bar": "15",
+   "asks": "Why did they fight, and who was the rival?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S010"
+  }
+ ]
+}
