@@ -7,7 +7,7 @@
   ],
   "knownFor": "Lycian bishop and martyr who argued against Origen that the same body rises, and who praised the life of chastity.",
   "shortDescription": "Methodius was bishop of Olympus in Lycia, in the south-west of what is now Turkey, in the early 300s, and wrote the Banquet of the Ten Virgins, in which ten women who have given their lives to Christ unmarried praise that life. He also wrote against Origen, a Christian teacher of the century before, to defend the rising of the same body, and Jerome says he died a martyr at the end of the last persecution.",
-  "datesNote": "No old source gives the year of his birth or the years he wrote. Jerome, whose list of Christian writers is dated to the fourteenth year of the emperor Theodosius, so 392, says he was crowned with martyrdom at the end of the recent persecution, or, as others affirm, in the reign of Decius and Valerian. The persecution that Diocletian began ended about 311 to 313, so the first date is about 312, and the second, in the middle of the third century, falls about half a century earlier",
+  "datesNote": "No old source gives the year of his birth or the years he wrote. Jerome, whose list of Christian writers is dated to the fourteenth year of the emperor Theodosius, so about 392, says he was crowned with martyrdom at the end of the recent persecution, or, as others affirm, in the reign of Decius and Valerian. The persecution that Diocletian began ended about 311 to 313, so the first date is about 312, and the second, in the middle of the third century, falls about half a century earlier",
   "placeNote": "Olympus, a city in Lycia, in the south-west of what is now Turkey, where Socrates and Jerome say he was bishop; Tyre, where Jerome says he was bishop afterwards; Patara, where John of Damascus and the Greek service books place him; Chalcis in Greece, where Jerome says he was crowned with martyrdom",
   "role": "Bishop, martyr and writer",
   "keyWorks": [
@@ -92,7 +92,7 @@
       {
         "title": "Lives of Illustrious Men, prologue and chapters 54 and 83",
         "author": "Jerome",
-        "date": "392",
+        "date": "about 392",
         "language": "English translation",
         "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
       },
@@ -418,15 +418,15 @@
       ]
     },
     {
-      "when": "392 and after",
+      "when": "About 392 and after",
       "headline": "Jerome keeps his name and books in the record",
       "witness": "Jerome",
       "lines": [
         {
-          "when": "392",
+          "when": "About 392",
           "text": "Jerome's list of Christian writers, which tells of Methodius and his books, runs down to the fourteenth year of the emperor Theodosius.",
           "reference": "Jerome, Lives of Illustrious Men, prologue, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 38780-38785",
-          "note": "The fourteenth year of Theodosius is 392."
+          "note": "The fourteenth year of Theodosius is about 392."
         },
         {
           "when": "Date unknown",
