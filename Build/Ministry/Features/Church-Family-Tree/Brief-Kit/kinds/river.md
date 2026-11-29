@@ -20,7 +20,7 @@ The heart is what the story carries, never a list of sections or a list of tradi
 
 ## Sources
 
-A river brief is told from its finished, checked river card: every claim stands on a line the card's timeline already holds, with the old sources first. The sweep (how the river changed, which traditions and people mattered, and when) may rest on the approved historians' summaries named on the card, each credited in the narration by name when the card credits them, and carrying the card's confidence. Where the card says a stretch is thin, the brief says so in a clause or leaves the stretch out. Nothing is added that the card does not hold: no new date, name, claim or modern view. An unnamed figure the card flags stays unnamed in the brief, and a figure a held source names is named only where the card names them.
+A river brief is built from the sources the river card was built from, not from the card alone (Mark, 2026-11-29: "it should use the sources and build the story, don't limit it to the card, but what it used to build the card"). Those are the old sources in the Library that the card cites, opened at their lines, and the approved historians' summaries named on the card. The finished, checked card is the map: it shows what was already checked, which lines hold, and which stretches are thin. The story may draw on anything those same sources hold, each claim on a line the writer has opened, and the reviewers check every claim against the source, never against the card. The sweep (how the river changed, which traditions and people mattered, and when) may rest on the approved historians' summaries, each credited in the narration by name where the card credits them, and carrying their confidence. Where the sources are thin for a stretch, the brief says so in a clause or leaves the stretch out. No new date, name, claim or modern view comes from outside those sources. An unnamed figure the card flags stays unnamed unless a held source names them and the line is opened.
 
 ## Length
 
@@ -32,7 +32,7 @@ A timeline read aloud; a list of traditions; a textbook summary of the whole riv
 
 ## Steps
 
-Brief Kit Part 3 as for any story: slate, outline, outline check, writing, review 2, revision, final check, grade and blind comparison, Mark's page. The finished river card is the source sheet. The card steps (timeline and the rest) are already done for the river.
+Brief Kit Part 3 as for any story: slate, outline, outline check, writing, review 2, revision, final check, grade and blind comparison, Mark's page. The source sheet is built from the sources the river card used (the card is its map). The card steps (timeline and the rest) are already done for the river.
 
 ## References
 

@@ -6787,3 +6787,5 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 **Open.** Mark rules each river's length and heart on the finished-drafts page; recording needs his sample approval and a cap; the river card's page gains the brief block when the first brief passes.
 
 **Length (Mark, 2026-11-29), his words verbatim:** "i think these may be a little longer given the amount of data and time they would cover". The river kit's aim becomes about four and a half minutes (about 675 words), up to about six (900). Mark still rules each river's length on the finished-drafts page.
+
+**Sources (Mark, 2026-11-29), his words verbatim:** "it should use the sources and build the story, don't limit it to the card, but what it used to build the card". A river brief is built from the sources the card was built from, not from the card alone; the card is the map of what was checked, and the reviewers check every claim against the source.
