@@ -37,3 +37,29 @@ All running text together (3,744 words): grade 8.0, names out 6.4, ease 73.5, 13
 - Timeline lines: 61
 - Influential entries: 13 (6 traditions, 7 people)
 - Also: `uncertain` 9 items, `briefSources` 19, `modernWorks` 14, `legacy` 4.
+
+## Round 2 (checker recheck, 15 findings)
+
+Source: `/tmp/s2/Check_river-early-church.new.r2.md`. Before keeping any quote with a supplied held line, the line was opened in `cic/texts/` (tags stripped) or the Harnack scan in `/tmp/ec/h/`. All matched the words and line numbers the checker gave. The `title` stays "Early Church". No flags were acted on.
+
+- **1 (P1.2 Perea reference; `briefSources` Josephus title).** Applied. JOS 108321-108329 confirmed ("the length of Perea is from Macherus to Pella ... its eastern limits reach to Arabia"). The Eusebius range is now 15291-15293. Note: the checker numbers `briefSources` from 0 and the Jewish Antiquities entry is [14] here too, so no shift.
+- **2 (P2.3 Eucharist gloss).** Applied. A1 16444-16446 confirmed ("Εὐχαριστία [Literally, thanksgiving]").
+- **3 (P2.9 split).** Applied. Grade 9.3, longest sentence 24 (profile module).
+- **4 (P5.7).** Applied. A1 16433-16436 confirmed. Text now "the bread and wine of the thanksgiving".
+- **5 (P5.10 `when`).** Applied: "from Victor to Stephen, in Duchesne’s account".
+- **6 (P7.6).** Applied: split into two sentences, "Just before it".
+- **7 (P8.4 reference).** Applied. N14 3803 confirmed ("The Cathari or Novatians were the followers of Novatian").
+- **8 (P8.6 `when`, text, reference; `briefSources` Nicaea title).** Applied with a note. HARN 29534, 29586-29601 and N14 9797-9800 confirmed. The checker wrote `briefSources[12]`; the Nicaea canons entry is index 11 on this card (12 is the Jerome-Augustine letters), so it was changed by title. The new P8.6 text alone reads grade 12.1 (names out 10.7), ease 56.1, longest sentence 23; this is above the single-line target but the card as a whole stays inside the limits. Applied word for word as asked.
+- **9 (P8.7 reference).** Applied. N4 68716-68720, 68772-68773 confirmed.
+- **10 (P9.3 reference).** Applied. AUG4 4260 is the div2 title attribute "Reply to Faustus the Manichæan" (held in the tag, not in visible text).
+- **11 (`datesNote`).** Applied.
+- **12 (`shortDescription`).** Applied. Grade 9.0 (names out 6.7), ease 67.1, longest sentence 13, 34 words, matching the checker.
+- **13 (Paraclete; `briefSources[4]`).** Applied. A3 51117 confirmed ("the Holy Ghost, the Paraclete").
+- **14 (`uncertain[1]`).** Applied.
+- **15 (`uncertain[3]`).** Applied.
+
+Result: 15 applied (one with a note, finding 8), 0 not applied.
+
+Corrections to the Round 1 entries above, as the checker asked: finding 34's basis is the Kit rule (a work is given its own title, "Jewish Antiquities", not "Antiquities of the Jews"), not JOS 138284, which is Whiston quoting Origen. The three finding-37 glosses are held: "the thanksgiving meal" (A1 16444-16446), "the list of Scripture" (N4 68716-68720, 68772-68773), "the bishops of each province’s chief city" (N14 9797-9800); the "bread of the Lord’s Supper" gloss is replaced (finding 4). P1.2's Perea gloss rests on Josephus, not the editor's endnote.
+
+Checks: JSON parses; key order and layout kept (only the changed lines differ). Whole-card running text, recomputed: grade 8.7, names out 7.5, ease 66.5 (a wider field set than the Round 1 figure of 8.0 / 73.5, so the two are not directly comparable). Notes rows updated for P1.2, P2.3, P2.9, P5.7, P7.6, P8.4, P8.6, P8.7, P9.3 and the P8.6 `when`.
