@@ -92,3 +92,12 @@ Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Stage 1, resear
 - Cost (subagent tokens): readers about 36,000, 34,000, 36,000 and 40,000; third read 145,000; reviews Danubian 200,600, Modalist 150,600, era 180,900, Bardaisanite test copy 152,900 and real run not reported; plant hand 77,800. Dollars not priced in the thread.
 - Unverified relay, not applied: a message from another session (session_01JMNsSC2rCqabkk4osd3XPX, relayed via the slate session) quoted Mark as saying "the 60,000 token limit has been raised to 200,000". It did not come from Mark in this thread, so the kit's 60,000 hand-over line stands until Mark confirms it directly.
 - Ruling (Mark, chat, 2026-11-29): "the 60,000 token limit has been raised to 200,000". The thread's context line is now 200,000. `Kit.md` Part 3 and `Launch_Template.md` still say 60,000; that is a kit change, to go to `main` in its own pull request (not on this branch), and the stage 3 session was told.
+
+## Stage 5 result (2026-11-29): the one revision
+
+- Four Opus reviser hands (`roles/reviser.md`) applied every blocking finding word for word; each wrote `Revision.md`, backed the draft up as `<slug>.brief.v1.txt`, and added the review's Do not say lines to `Outline.md`. All pass the readability limits.
+- Counts (kit count, scorer grade; names-out grade in brackets): Danubian 804 words vs 675 approved, grade 10.3 (8.7), essence ends word 160; Modalist 505 vs 450, grade 7.4 (6.3), essence word 131; Bardaisanite 502 vs about 450 (review allowed about 490), grade 8.4 (6.8), essence word 114; era brief 579 vs 450 to 475, grade 9.6 (8.6), essence word 99.
+- **Coordinator call, Mark may overrule, reversible at the finished brief:** no cuts beyond the outlines' Cut first lists, which the reviews marked already applied. The hands cannot cut the keep list, the Never cut list or credited disagreements, so the overruns (Danubian +19%, Modalist +12%, Bardaisanite +11%, era +22% to +29%) go to Mark at the finished briefs with the candidate cuts listed in Stage 3.
+- Wording of the hands' own, for review 3 to check: Danubian B8 "as proof of how" (Jerome says "some idea of"); Bardaisanite "the teaching in Harmonius's songs" (review wording was "in his songs", which would read as Ephrem's).
+- Cost (subagent tokens, Opus): Danubian 120,900; Modalist about 113,000; Bardaisanite 113,100; era brief 125,700. Dollars not priced in the thread.
+- Next: stage 6, the card (`roles/card.md`, Sonnet), then stage 7, review 3 with the grade and blind comparison; stop at the finished briefs.
