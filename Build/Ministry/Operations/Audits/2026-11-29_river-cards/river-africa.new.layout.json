@@ -3,11 +3,11 @@
  "lane": 4,
  "title": "Africa",
  "dates": "From the eighth year of Nero to today",
- "datesNote": "The map sets the river's first tradition at 150 only to place it there. No old source gives that year. Eusebius lists the bishops of Alexandria from Annianus, who followed Mark in the eighth year of Nero. He gives Mark's founding of the church as report. The river runs on to today through the living churches the census names.",
+ "datesNote": "The map sets the river's first tradition at 150 only to place it there. No old source gives that year. Eusebius lists the bishops of Alexandria from Annianus, who followed Mark in the eighth year of Nero. He gives Mark's founding of the church as report. The river runs on to today through the living churches the tree names.",
  "shortDescription": "The river of the churches of Egypt, Nubia, Ethiopia and Latin North Africa, and of the African churches that came later. Today it carries the Coptic Orthodox Church and the Ethiopian Orthodox Tewahedo Church.",
  "timeline": [
   {
-   "when": "From the eighth year of Nero to the fourth year of Domitian",
+   "when": "From Mark to the fourth year of Domitian",
    "headline": "Mark, Annianus and the first bishops of Alexandria",
    "witness": "Eusebius of Caesarea, Church History",
    "lines": [
@@ -45,7 +45,7 @@
     {
      "when": "about that time",
      "text": "Pantaenus, a man of great learning, has charge of the school of the faithful in Alexandria. Eusebius says a school of sacred learning had stood there from ancient times.",
-     "reference": "Eusebius, Church History V.10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28537-28539, 28558-28565"
+     "reference": "Eusebius, Church History V.10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28488, 28537-28539, 28561-28563"
     },
     {
      "when": "date unknown",
@@ -120,7 +120,7 @@
   },
   {
    "when": "The Great Persecution, to its ninth year",
-   "headline": "Bishop Peter beheaded, and the first split",
+   "headline": "Bishop Peter beheaded, and the Melitian split",
    "witness": "Eusebius of Caesarea and Socrates Scholasticus",
    "lines": [
     {
@@ -165,7 +165,7 @@
     {
      "when": "date unknown",
      "text": "Athanasius tells how Antony hears the Gospel read in church and takes it as spoken to him. He leaves at once, gives his land to the villagers and sells the rest for the poor.",
-     "reference": "Athanasius, Life of Antony 2-3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 31241-31247"
+     "reference": "Athanasius, Life of Antony 2-3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 31243-31258"
     },
     {
      "when": "date unknown",
@@ -175,9 +175,9 @@
     },
     {
      "when": "date unknown",
-     "text": "Rufinus tells how Frumentius, a young man taken captive, reaches Alexandria. Athanasius makes him a bishop and sends him back to his people.",
-     "reference": "Rufinus, Church History I.9, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7723-7759",
-     "note": "Rufinus calls the land India. The editor of this edition names it the Ethiopian kingdom."
+     "text": "Theodoret, writing later, tells how Frumentius, a young man taken captive, reaches Alexandria. Athanasius makes him a bishop and sends him back to his people.",
+     "reference": "Theodoret, Ecclesiastical History I.22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7698, 7716-7759",
+     "note": "Theodoret calls the land India. Athanasius names Frumentius bishop of Auxumis, in the next line."
     },
     {
      "when": "in the reign of Constantius",
@@ -198,7 +198,7 @@
   },
   {
    "when": "From 457 to the time of Justinian and Theodora",
-   "headline": "Alexandria chooses its own bishop, and the faith moves south",
+   "headline": "Alexandria chooses its own bishop, a Christian king in Aksum, and missions to Nubia",
    "lines": [
     {
      "when": "in 457, when Marcian dies",
@@ -214,15 +214,15 @@
     },
     {
      "when": "between 527 and 548, while Justinian and Theodora both live",
-     "text": "John of Ephesus writes that the empress Theodora sends a man named Julian to the Nobadae. The emperor Justinian sends his own envoys too. The Nobadae's king accepts their gifts but says, \"his faith we will not accept.\"",
-     "reference": "John of Ephesus, Ecclesiastical History III.IV.6-7, cic/texts/john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt lines 12746-12830, 12917-12925",
-     "note": "John gives no year. Justinian began to reign in 527, and Theodora died in 548. The king's words are his answer to the emperor's envoys."
+     "text": "John of Ephesus writes that the empress Theodora sends Julian, a priest opposed to the Council of Chalcedon, to the Nobadae. The emperor Justinian sends envoys of his own side. The Nobadae's king accepts the emperor's gifts but says, \"his faith we will not accept.\"",
+     "reference": "John of Ephesus, Ecclesiastical History III.IV.6-7, cic/texts/john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt lines 12755-12830, 12917-12926",
+     "note": "John gives no year. Justinian began to reign in 527, and Theodora died in 548. The king says that, as Christians, they would follow Theodosius, whom the emperor drove from his church."
     }
    ]
   },
   {
-   "when": "From 533 to 698",
-   "headline": "Latin Africa under Byzantium, to the fall of Carthage",
+   "when": "From 533, under Justinian",
+   "headline": "Latin Africa under Byzantium, and the Three Chapters",
    "lines": [
     {
      "when": "15 September 533",
@@ -232,22 +232,15 @@
      "confidence": "Widely Accepted"
     },
     {
-     "when": "in the twelfth year after the consulship of Basilius, about 553",
-     "text": "Victor of Tunnuna writes that Reparatus, archbishop of Carthage, is sent into exile at Euchaida. He had not agreed to condemn the Three Chapters.",
-     "reference": "Victor of Tunnuna, Chronicle, year 12 after the consulship of Basilius, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 19066-19072",
-     "note": "Victor counts years from the consulship of Basilius, in 541. The twelfth year after it is about 553. The scan prints the year number as XIL and misreads some words."
-    },
-    {
-     "when": "698",
-     "text": "Audollent, in Roman Carthage, summarizes the end: the Arab general Hassan takes Carthage, and the Byzantine relief force under the patrician John fails. The city falls in 698.",
-     "reference": "Auguste Audollent, Carthage romaine (1901), pp. 139-140, cic/texts/audollent_carthage-romaine-fra_1901.txt lines 9300-9352",
-     "note": "Audollent, a French historian of Roman Carthage, writes about the city. He says the Arab sources do not agree on how it fell. He also says a small group of people stayed on.",
-     "confidence": "Dominant Modern Reconstruction"
+     "when": "in the twelfth year after the consulship of Basilius, about 551 to 553",
+     "text": "Victor of Tunnuna writes that Reparatus, archbishop of Carthage, is sent into exile at Euchaida. He had not agreed to condemn the Three Chapters, writings the emperor Justinian ordered every bishop to condemn.",
+     "reference": "Victor of Tunnuna, Chronicle, year 12 after the consulship of Basilius, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 19031-19032, 19066-19072",
+     "note": "Victor counts his years on from the consulship of Basilius, in 541. Counted in his own run, his twelfth year falls about 552. He puts Theodora's death, which fell in 548, in his ninth year, which would set his twelfth about 551. The scan prints the year number as XIL and misreads some words."
     }
    ]
   },
   {
-   "when": "From the Arab conquest, 639 to 642, to 652",
+   "when": "From the Arab conquest, 639 to 642, to the Bakt treaty",
    "headline": "Arab rule begins, and Nubia makes a treaty",
    "lines": [
     {
@@ -272,7 +265,7 @@
    ]
   },
   {
-   "when": "From the time of the Zagwe kings to 1527",
+   "when": "From King Lalibela's time to 1527",
    "headline": "Ethiopia's rock churches and new kings, and the end of Christian Nubia",
    "lines": [
     {
@@ -297,7 +290,7 @@
    ]
   },
   {
-   "when": "From before 1543 to 1626 and after",
+   "when": "From before 1543 to the reign of Fasiladas",
    "headline": "War and the Jesuits in Ethiopia",
    "lines": [
     {
@@ -336,7 +329,7 @@
   },
   {
    "when": "From 1818 to 1886",
-   "headline": "Churches carried by their own people: Madagascar, Egypt and Uganda",
+   "headline": "Martyrs in Madagascar and Uganda, and a lay council in Egypt",
    "lines": [
     {
      "when": "1818",
@@ -383,13 +376,13 @@
     },
     {
      "when": "29 October 1939",
-     "text": "Joseph Kiwanuka is consecrated bishop of Masaka in St. Peter's, Rome, by Pope Pius XII. The Dictionary of African Christian Biography calls him the first native African ordained a Catholic bishop in modern times.",
+     "text": "The Dictionary of African Christian Biography says that Joseph Kiwanuka, named Vicar Apostolic of Masaka in Uganda, is consecrated bishop by Pope Pius XII in St. Peter's, Rome. It calls him the first native African ordained a Catholic bishop in modern times.",
      "reference": "Dictionary of African Christian Biography, \"Kiwanuka, Joseph Nakabaale\" (Aylward Shorter), dacb.org/stories/uganda/kiwanuka-joseph/",
      "confidence": "Dominant Modern Reconstruction"
     },
     {
      "when": "1946",
-     "text": "Reuben Spartas, who leads a church in Uganda that wants to be Orthodox, visits Alexandria. The Greek Orthodox patriarchate there appoints him its trustee for the Uganda church.",
+     "text": "The Dictionary of African Christian Biography says that Reuben Spartas, who leads a church in Uganda that wants to be Orthodox, visits Alexandria. The Greek Orthodox patriarchate there appoints him its trustee for the Uganda church.",
      "reference": "Dictionary of African Christian Biography, \"Spartas, Christopher Reuben\" (Stephen Hayes), dacb.org/stories/uganda/spartas-reuben/",
      "confidence": "Dominant Modern Reconstruction"
     }
@@ -401,38 +394,38 @@
    {
     "id": "alexandria-catechetical",
     "years": "from about 180, in Commodus's first year",
-    "why": "Pantaenus, Clement and Origen taught in its school at Alexandria. The census records that it influenced the churches of the Greek East, Palestine, Cappadocia, Milan, Aquileia and Jerome's circle.",
+    "why": "Pantaenus, Clement and Origen taught in its school at Alexandria. The tree records that it influenced the churches of the Greek East, Palestine, Cappadocia, Milan, Aquileia and Jerome's circle.",
     "reference": "Eusebius, Church History V.10.1 and VI.6 (see the timeline). Census edges from alexandria-catechetical, type influenced: anatolian-church-third-century, palestinian-church-pre-constantinian, cappadocian-nicene-pastoral-monastic-tradition, ambrosian-milan-standalone, hieronymian-ascetic-literary (all Documented); aquileian-christianity (Widely Accepted)."
    },
    {
     "id": "desert-monasticism",
-    "years": "in Athanasius's time and after, from 328",
-    "why": "Athanasius tells how Antony left his land for the desert, and Palladius tells of the Pachomian monasteries. The census records that desert monasticism influenced Latin, Greek and Palestinian monks.",
+    "years": "date unknown; told by Athanasius, bishop from 328, and by Palladius",
+    "why": "Athanasius tells how Antony left his land for the desert, and Palladius tells of the Pachomian monasteries. The tree records that desert monasticism influenced Latin, Greek and Palestinian monks.",
     "reference": "Athanasius, Life of Antony 2-3 and Palladius, Lausiac History 32 (see the timeline). Census edges from desert-monasticism, type influenced: hieronymian-ascetic-literary, gallic-monastic-ascetic-christianity, palestinian-ascetic-monasticism-early, chalcedonian-monasticism-judean-desert-and-gaza, the-kollyvades-and-greek-renewal (all Documented); early-benedictine-italian-monasticism (Widely Accepted)."
    },
    {
     "id": "cyrilline-miaphysite-egyptian-christianity",
     "years": "from 328 to the Arab conquest, 639 to 642",
-    "why": "This is the church of Athanasius and Cyril, and after 451 the line that most Egyptians kept. The census records that it broke with the emperor's church and kept contact with the Syriac Orthodox. Rufinus tells that Athanasius made Frumentius a bishop for the Aksumite people, and the census records the church of Alexandria as giving Aksum its first bishop.",
-    "reference": "Rufinus, Church History I.9; Evagrius, Ecclesiastical History II.8 (see the timeline). Census edges from cyrilline-miaphysite-egyptian-christianity: imperial-juridical-christianity, broke with (Documented); syriac-orthodox-west-syriac-christianity, in contact with (Documented). Census edge byzantine-imperial-church-justinianic to cyrilline-miaphysite-egyptian-christianity, broke with (Documented)."
+    "why": "This is the church of Athanasius and Cyril, and after 451 the line that most Egyptians kept. The tree records that it broke with the emperor's church and kept contact with the Syriac Orthodox. Theodoret tells that Athanasius made Frumentius a bishop, and Athanasius names him bishop of Auxumis. The tree records the church of Alexandria as giving Aksum its first bishop.",
+    "reference": "Theodoret, Ecclesiastical History I.22; Athanasius, Apology to Constantius 31; Evagrius, Ecclesiastical History II.8 (see the timeline). Census edge cyrilline-miaphysite-egyptian-christianity to aksumite-christianity-conversion-era, gave rise to (Documented). Census edges from cyrilline-miaphysite-egyptian-christianity: imperial-juridical-christianity, broke with (Documented); syriac-orthodox-west-syriac-christianity, in contact with (Documented). Census edge byzantine-imperial-church-justinianic to cyrilline-miaphysite-egyptian-christianity, broke with (Documented)."
    },
    {
     "id": "aksumite-christianity-conversion-era",
     "years": "in Athanasius's time and the reign of Constantius, between 328 and 361",
-    "why": "Frumentius is made bishop by Athanasius, and Athanasius names him bishop of Auxumis. The census records Aksum as the parent of the later Ethiopian church.",
-    "reference": "Rufinus, Church History I.9; Athanasius, Apology to Constantius 31 (see the timeline). Census entry aksumite-christianity, relations summary: 'Aksum was the parent of the later medieval Ethiopian church'. Census edge aksumite-christianity to syriac-orthodox-west-syriac-christianity, in contact with (Widely Accepted)."
+    "why": "Theodoret tells that Athanasius made Frumentius a bishop, and Athanasius names him bishop of Auxumis. The tree records that this church grew from the church of Alexandria and continued as the later church of Aksum.",
+    "reference": "Theodoret, Ecclesiastical History I.22; Athanasius, Apology to Constantius 31 (see the timeline). Census edges cyrilline-miaphysite-egyptian-christianity to aksumite-christianity-conversion-era, gave rise to (Documented); aksumite-christianity-conversion-era to aksumite-christianity, continued as (Documented)."
    },
    {
     "id": "nubian-christianity",
     "years": "between 527 and 548, while Justinian and Theodora both live",
-    "why": "Two missions from Constantinople reach Nubia in the time of Justinian and Theodora. The Nobadae's king accepts the emperor's gifts and turns down his faith.",
+    "why": "Two missions from Constantinople reach Nubia in the time of Justinian and Theodora, hers opposed to the Council of Chalcedon and his for it. The Nobadae's king accepts the emperor's gifts and turns down the emperor's faith.",
     "reference": "John of Ephesus, Ecclesiastical History III.IV.6-7 (see the timeline). Census edge byzantine-imperial-church-justinianic to nubian-christianity, in contact with (Documented)."
    },
    {
     "id": "latin-africa-under-byzantium",
-    "years": "533 to 698",
-    "why": "After Belisarius takes Carthage, the African bishops are pressed over the Three Chapters, and Reparatus of Carthage is exiled. The census records that its bishops argued against the emperors' church.",
-    "reference": "Procopius, Vandalic War III.20; Victor of Tunnuna, Chronicle; Audollent (see the timeline). Census edges from latin-africa-under-byzantium, type argued against: byzantine-imperial-church-justinianic, byzantine-imperial-church-heraclian-iconoclast (both Documented); type in contact with: roman-church-gregorian (Documented)."
+    "years": "from 533",
+    "why": "After Belisarius takes Carthage, the African bishops are pressed over the Three Chapters, and Reparatus of Carthage is exiled. The tree records that its bishops argued against the emperors' church.",
+    "reference": "Procopius, Vandalic War III.20; Victor of Tunnuna, Chronicle (see the timeline). Census edges from latin-africa-under-byzantium, type argued against: byzantine-imperial-church-justinianic, byzantine-imperial-church-heraclian-iconoclast (both Documented); type in contact with: roman-church-gregorian (Documented)."
    },
    {
     "id": "ethiopian-christianity-gragn-to-fasilides",
@@ -443,20 +436,14 @@
    {
     "id": "east-african-christianity-uganda-martyrs",
     "years": "1886",
-    "why": "Ashe records the burning of Walukaga and some thirty other Christians in 1886. The census records that the East African Revival grew out of this church.",
+    "why": "Ashe records the burning of Walukaga and some thirty other Christians in 1886. The tree records that the East African Revival grew out of this church.",
     "reference": "Ashe, Chronicles of Uganda, pp. 81-82 (see the timeline). Census edge east-african-christianity-uganda-martyrs to the-east-african-revival-balokole, gave rise to (Dominant Modern Reconstruction)."
    },
    {
     "id": "african-initiated-churches-harrist-aladura-zioni",
     "years": "1921 and the 1930s",
-    "why": "Kimbangu's ministry in 1921 and Babalola's revival in the 1930s began churches led by Africans. The census records that this family gave rise to Global South Pentecostal Christianity.",
+    "why": "Kimbangu's ministry in 1921 and Babalola's revival in the 1930s began churches led by Africans. The tree records that this family gave rise to Global South Pentecostal Christianity.",
     "reference": "Dictionary of African Christian Biography, 'Kimbangu, Simon' and 'Babalola, Joseph' (see the timeline). Census edges from african-initiated-churches-harrist-aladura-zioni: global-south-pentecostal-christianity, gave rise to (Widely Accepted); the-ecumenical-movement-and-the-wcc, member of (Widely Accepted)."
-   },
-   {
-    "id": "the-coptic-monastic-and-sunday-school-revival",
-    "years": "no held source fixes its years; the census places it from the 1940s",
-    "why": "The census names it as the carrier through which the church of Alexandria reaches today.",
-    "reference": "Census entry alexandria-catechetical, livingEvidence, carrier the-coptic-monastic-and-sunday-school-revival; its own livingEvidence grade is CR (Contemporary-Reported)."
    }
   ],
   "people": [
@@ -481,13 +468,13 @@
    {
     "id": "athanasius-of-alexandria",
     "years": "bishop from 328",
-    "why": "He is chosen bishop in 328. Rufinus writes that he made Frumentius bishop for Aksum, and he wrote the Life of Antony.",
-    "reference": "Athanasius, Prolegomena and Life of Antony, cic/texts/npnf204_athanasius-select-works-letters.xml lines 2239-2247, 31241-31258; Rufinus, Church History I.9, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7723-7759"
+    "why": "He is chosen bishop in 328. Theodoret writes that he made Frumentius a bishop, and Athanasius himself names Frumentius bishop of Auxumis. He wrote the Life of Antony.",
+    "reference": "Athanasius, Prolegomena and Life of Antony, cic/texts/npnf204_athanasius-select-works-letters.xml lines 2239-2247, 31241-31258; Theodoret, Ecclesiastical History I.22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7698, 7716-7759; Athanasius, Apology to Constantius 31, cic/texts/npnf204_athanasius-select-works-letters.xml lines 35995-36005"
    },
    {
     "id": "antony-the-great",
     "years": "date unknown",
-    "why": "Athanasius tells how Antony gave up his land after hearing the Gospel read. The census places him in desert monasticism, which it records as an influence on Latin, Greek and Palestinian monks.",
+    "why": "Athanasius tells how Antony gave up his land after hearing the Gospel read. The tree places him in desert monasticism, which it records as an influence on Latin, Greek and Palestinian monks.",
     "reference": "Athanasius, Life of Antony 2-3, cic/texts/npnf204_athanasius-select-works-letters.xml lines 31241-31258. Census edges from desert-monasticism, type influenced (Documented), as listed above."
    },
    {
@@ -499,8 +486,8 @@
    {
     "id": "frumentius",
     "years": "between 328 and 361",
-    "why": "Rufinus writes that Athanasius made him bishop for his people. Athanasius names him bishop of Auxumis.",
-    "reference": "Rufinus, Church History I.9, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7723-7759; Athanasius, Apology to Constantius 31, cic/texts/npnf204_athanasius-select-works-letters.xml lines 35995-36005"
+    "why": "Theodoret writes that Athanasius made him a bishop and sent him back to the people he came from. Athanasius names him bishop of Auxumis.",
+    "reference": "Theodoret, Ecclesiastical History I.22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7698, 7716-7759; Athanasius, Apology to Constantius 31, cic/texts/npnf204_athanasius-select-works-letters.xml lines 35995-36005"
    },
    {
     "id": "cyril-of-alexandria",
@@ -511,7 +498,7 @@
    {
     "id": "dioscorus-of-alexandria",
     "years": "451",
-    "why": "The council of Chalcedon sentences him. The census records that the Egyptian church which broke with the council holds that he kept the faith of Cyril.",
+    "why": "The council of Chalcedon sentences him. The tree records that the Egyptian church which broke with the council holds that he kept the faith of Cyril.",
     "reference": "Council of Chalcedon, acts, cic/texts/npnf214_seven-ecumenical-councils.xml lines 20049-20062. Census entry cyrilline-miaphysite-egyptian-christianity, long description"
    },
    {
@@ -532,19 +519,19 @@
   "The church of Alexandria lives on today.",
   "The Church in Conversation Tradition for Alexandria names the Coptic Orthodox Church as its main living heir.",
   "On the tree, its line runs on to today through the Coptic Monastic & Sunday-School Revival.",
-  "The Ethiopian Orthodox Tewahedo Church is the same church as the Aksumite and later Ethiopian entries. The census carries it to today through Modern Ethiopian & Eritrean Christianity.",
-  "Christian Nubia and Latin African Christianity under Byzantium have no living carrier on the tree. The census lists their record as buildings, paintings and documents.",
-  "The African-initiated churches carry the river's later years. The census marks the family as living."
+  "The Ethiopian Orthodox Tewahedo Church is the same church as the Aksumite and later Ethiopian entries. The tree carries it to today through Modern Ethiopian & Eritrean Christianity.",
+  "Christian Nubia and Latin African Christianity under Byzantium have no living carrier on the tree. For Nubia, the tree lists what remains as buildings, paintings and documents.",
+  "The African-initiated churches carry the river's later years. The tree marks the family as living."
  ],
  "uncertain": [
   "How it began. Eusebius gives Mark's founding of the church as something people say. He writes that Annianus succeeded Mark in the eighth year of Nero. Until the reign of Commodus, he gives the bishops after Annianus only by name and years in office.",
   "How the school at Alexandria began. Eusebius says a school of sacred learning had stood in Alexandria from ancient times and lasted to his own day. He names no founder and gives no year. For its early teachers, he writes from what he was told.",
   "Where the river begins on the map. The year 150 only places the Alexandrian tradition. No old source gives it.",
-  "Why the Melitian quarrel began. The held lines give only Socrates's account, written long after by an opponent of Melitius.",
-  "How the faith reached Aksum and Nubia. For Aksum, the held account is Rufinus's story of Frumentius, and his text names the land India. For Nubia, the held account is John of Ephesus, who writes for the side that refused Chalcedon.",
-  "Years from modern summaries. The lines marked Dominant Modern Reconstruction give years that no old source in the Library gives: 652, 698, 1270, 1275, 1311 to 1412, 1517 and 1626. They follow Budge, Audollent, Butcher and the Dictionary of African Christian Biography.",
-  "The later centuries. The card has no dated line for the Coptic Church under the Ottomans, for Kongo after 1670, for Ethiopia from the 1700s on, or for the Coptic and Ethiopian churches in the twentieth century. Some sources the Library holds for them were not read for this draft.",
-  "Latin North Africa before 533. Tertullian, Cyprian and Augustine sit on the Latin West river on the tree, not on this one."
+  "Why the Melitian quarrel began. The only account on this card is Socrates's, written long after by an opponent of Melitius.",
+  "How the faith reached Aksum and Nubia. For Aksum, the account on this card is Theodoret's story of Frumentius, which names the land India; Athanasius names Frumentius bishop of Auxumis. For Nubia, the account is John of Ephesus, who writes for the side that refused Chalcedon.",
+  "Years from modern summaries. The lines marked Dominant Modern Reconstruction give years that no old source on this card gives: 652, 1270, 1275, 1311 to 1412, 1517 and 1626 from Budge; 1875 from Butcher; and 1921, the 1930s, 1939 and 1946 from the Dictionary of African Christian Biography.",
+  "The later centuries. The card has no dated line for the Coptic Church under the Ottomans, for Kongo after 1670, for Ethiopia from the 1700s on, or for the Coptic and Ethiopian churches in the twentieth century.",
+  "Latin North Africa before 533. Tertullian, Cyprian, Augustine and the Donatists sit on the Latin West river on the tree. The Conference of Carthage in 411, Victor of Vita and Fulgentius of Ruspe sit on this one, but the card has no dated line for them."
  ],
  "briefSources": [
   {
@@ -573,8 +560,8 @@
    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt"
   },
   {
-   "title": "Church History (Nicene and Post-Nicene Fathers)",
-   "author": "Rufinus of Aquileia",
+   "title": "Ecclesiastical History (Nicene and Post-Nicene Fathers)",
+   "author": "Theodoret of Cyrrhus",
    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
   },
   {
@@ -606,11 +593,6 @@
    "title": "Chronicle, in Chronica Minora II (Monumenta Germaniae Historica)",
    "author": "Victor of Tunnuna",
    "file": "cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt"
-  },
-  {
-   "title": "Carthage romaine, 146 av. J.-C. - 698 ap. J.-C. (1901)",
-   "author": "Auguste Audollent",
-   "file": "cic/texts/audollent_carthage-romaine-fra_1901.txt"
   },
   {
    "title": "Chronicle, tr. Charles",
@@ -742,7 +724,7 @@
    "note": "The surviving Coptic church buildings, with the history of the church around them."
   },
   {
-   "title": "L'Afrique chretienne",
+   "title": "L'Afrique chrétienne",
    "author": "Henri Leclercq",
    "year": "1904",
    "note": "The church of Roman North Africa."
