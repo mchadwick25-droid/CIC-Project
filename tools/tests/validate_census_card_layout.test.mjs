@@ -45,7 +45,7 @@ test("the census as it stands passes, and every kind takes the layout fields in 
   Object.assign(by(traditions[0].id), layout());
   Object.assign(by("polycarp-of-smyrna").card, layout());
   Object.assign(by("council-of-nicaea-325").council, layout());
-  Object.assign(c.eras[0], layout(), { longDescription: "An era brief.", modernWorks: [{ title: "A history", author: "A. Writer" }] });
+  Object.assign(c.eras[1], layout(), { longDescription: "An era brief.", modernWorks: [{ title: "A history", author: "A. Writer" }] });
   assert.deepEqual(errorsFor(c), []);
 });
 
