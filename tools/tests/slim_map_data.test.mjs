@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { buildSpec, split, merge, findDataLiteral, slimMap, rebuild, loadConfig } from '../slim_map_data.mjs';
+import { buildSpec, split, merge, findDataLiteral, slimMap, rebuild, loadConfig, writeSlimMap } from '../slim_map_data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const AUDIT = path.join(ROOT, 'Build/Ministry/Operations/Audits/2026-11-22_cft-phone-loading-audit/startup_fields.json');
@@ -48,7 +49,7 @@ const config = loadConfig();
 const result = slimMap(html, config);
 
 test('the real page: the three parts rebuild the original data exactly', () => {
-  assert.deepEqual(rebuild(result.slimData, result.entries, result.edgesDetail, config), result.data);
+  assert.deepEqual(rebuild(result.slimData, result.entries, result.edgesDetail, result.rivers, config), result.data);
 });
 
 test('the real page: long descriptions leave the page and a hash of each stays', () => {
@@ -94,6 +95,7 @@ test('the real page: every kept field exists on at least one entry, so the field
   };
   assert.deepEqual(present(result.data.movements, config.movements.keep), []);
   assert.deepEqual(present(result.data.edges, config.edges.keep), []);
+  assert.deepEqual(present(result.data.riverCards, config.riverCards.keep), []);
 });
 
 test('the real page: size budget for the page a phone downloads', () => {
@@ -102,6 +104,37 @@ test('the real page: size budget for the page a phone downloads', () => {
   const detailMb = Buffer.byteLength(JSON.stringify(result.edgesDetail)) / 1e6;
   assert.ok(detailMb < 1.6, `the link details are ${detailMb.toFixed(2)} MB; the budget is 1.6 MB`);
   assert.equal(Object.keys(result.entries).length, result.data.movements.length);
+});
+
+test('the real page: each river card leaves a small stub in the page and its full card in data/rivers', () => {
+  assert.deepEqual(config.riverCards.keep, ['id', 'lane', 'title', 'dates', 'shortDescription']);
+  assert.equal(result.slimData.riverCards.length, result.data.riverCards.length);
+  assert.ok(result.data.riverCards.length >= 6);
+  assert.equal(Object.keys(result.rivers).length, result.data.riverCards.length);
+  result.data.riverCards.forEach((card, i) => {
+    const stub = result.slimData.riverCards[i];
+    assert.deepEqual(Object.keys(stub).sort(), config.riverCards.keep.slice().sort(), card.id);
+    for (const k of Object.keys(stub)) assert.deepEqual(stub[k], card[k]);
+    assert.deepEqual(merge(stub, (({ id, ...r }) => r)(result.rivers[card.id])), card);
+    assert.ok(!('timeline' in stub) && 'timeline' in result.rivers[card.id], card.id);
+  });
+});
+
+test('the built site writes one file per river card, and the page asks for them lazily', () => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'slim-'));
+  try {
+    writeSlimMap(result, out);
+    const files = fs.readdirSync(path.join(out, 'data', 'rivers')).sort();
+    assert.deepEqual(files, result.data.riverCards.map((c) => `${c.id}.json`).sort());
+    for (const c of result.data.riverCards) {
+      assert.deepEqual(JSON.parse(fs.readFileSync(path.join(out, 'data', 'rivers', `${c.id}.json`), 'utf8')), result.rivers[c.id]);
+    }
+  } finally { fs.rmSync(out, { recursive: true, force: true }); }
+  assert.match(html, /function ensureRiver\(card\)/);
+  assert.match(html, /whenLoaded\(\(\)=>\[ensureEdgesDetail\(\),ensureRiver\(riverCardOf\(f\.k\)\)\]/);
+  assert.ok(!/DATA\.riverCards/.test(html.replace(/const riverCardOf=[^\n]*/, '')), 'only riverCardOf reads DATA.riverCards');
+  const headers = fs.readFileSync(path.join(ROOT, 'cft-website', '_headers'), 'utf8');
+  assert.match(headers, /\/data\/rivers\/\*\n  ! Cache-Control/);
 });
 
 test('the real page: the slim copy turns the slim switch on and the committed page leaves it off', () => {

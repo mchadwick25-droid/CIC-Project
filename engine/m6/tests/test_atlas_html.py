@@ -187,6 +187,32 @@ def test_write_eras_replaces_the_eras_array(tmp_path):
     assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
 
 
+def test_write_river_cards_replaces_the_riverCards_array(tmp_path):
+    path = tmp_path / "atlas.html"
+    path.write_text(FIXTURE.replace(' "movements": [', ' "riverCards": [\n  {\n   "id": "river-africa"\n  }\n ],\n "movements": ['), encoding="utf-8")
+    assert atlas_html.read_river_cards(path) == [{"id": "river-africa"}]
+    assert atlas_html.write_river_cards(path, [{"id": "river-africa", "title": "Africa"}]) is True
+    assert atlas_html.read_river_cards(path) == [{"id": "river-africa", "title": "Africa"}]
+    assert atlas_html.write_river_cards(path, [{"id": "river-africa", "title": "Africa"}]) is False
+    assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
+
+
+def test_write_river_cards_adds_the_key_after_eras_when_the_page_lacks_it(tmp_path):
+    path = tmp_path / "atlas.html"
+    path.write_text(FIXTURE.replace(' "movements": [', ' "eras": [\n  {\n   "num": 1\n  }\n ],\n "movements": ['), encoding="utf-8")
+    assert atlas_html.read_river_cards(path) == []
+    assert atlas_html.write_river_cards(path, []) is False
+    assert atlas_html.read_river_cards(path) == []
+    card = {"id": "river-africa", "timeline": [{"when": "a"}]}
+    assert atlas_html.write_river_cards(path, [card]) is True
+    text = path.read_text(encoding="utf-8")
+    assert text.index('"eras":') < text.index('"riverCards":') < text.index('"movements":')
+    assert atlas_html.read_river_cards(path) == [card]
+    assert atlas_html.read_eras(path) == [{"num": 1}]
+    assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
+    assert atlas_html.write_river_cards(path, [card]) is False
+
+
 def test_apply_movement_updates_removes_a_field_in_the_middle_and_at_the_end(tmp_path):
     path = _write_fixture(tmp_path)
     atlas_html.apply_movement_updates(path, {"movement-b": {"why": atlas_html.REMOVE}})

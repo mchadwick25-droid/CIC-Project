@@ -1,0 +1,444 @@
+{
+ "id": "river-non-nicene",
+ "lane": 80,
+ "era": 1,
+ "title": "Non-Nicene",
+ "dates": "From the time of Hyginus, bishop of Rome, to 312",
+ "datesNote": "The map places the river's first traditions from 120 to 140, placing years only. Irenaeus writes that Valentinus and Cerdo, Marcion's predecessor, came to Rome in the time of Hyginus, the ninth bishop. Eusebius's Chronicle, in Jerome's Latin, puts their coming in the third year of Antoninus, about 140. The era's end in 312 is the map's.",
+ "shortDescription": "In this era the Non-Nicene river carries, among others, the churches that followed Marcion, the school of the teacher Valentinus and the followers of the prophet Mani. Much of what is held about them comes from people who argued against them.",
+ "timeline": [
+  {
+   "when": "From the time of Hyginus, bishop of Rome",
+   "headline": "Valentinus and Marcion's teacher come to Rome, and Marcion follows",
+   "witness": "Irenaeus of Lyon and Tertullian of Carthage, both opponents of these teachers; Justin Martyr, who wrote while Marcion lived; Eusebius's Chronicle, written long after",
+   "lines": [
+    {
+     "when": "in the time of Hyginus, bishop of Rome",
+     "text": "Irenaeus writes that Valentinus came to Rome in the time of Hyginus, flourished under Pius, and stayed until Anicetus. Cerdo, Marcion's predecessor, came in Hyginus's time too.",
+     "reference": "Irenaeus, Against Heresies III.4.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39968-39971",
+     "note": "Irenaeus, a bishop and an opponent, wrote when Eleutherius was bishop of Rome, the twelfth from the apostles (lines 39849-39851). He counts Hyginus the ninth."
+    },
+    {
+     "when": "about 140, the third year of Antoninus",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that while Hyginus was bishop of Rome, Valentinus, whom it calls the founder of a heresy, and Cerdo, Marcion's teacher, came to Rome.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42747-42750; the year is a conversion, worked out from the Chronicle's own date, the third year of Antoninus, counting his reign from 138",
+     "note": "Written long after the event. It names Cerdo here, not Marcion. Heresy comes from the Greek word for a choice (Tertullian, Prescription Against Heretics 6, lines 20274-20279)."
+    },
+    {
+     "when": "in the reign of Antoninus Pius",
+     "text": "Justin writes to the emperor Antoninus Pius that Marcion of Pontus is alive and teaching his disciples to believe in some other god greater than the Creator. By the help of devils, Justin says, Marcion has made many of every nation speak blasphemies, words against God, and deny that God made the universe.",
+     "reference": "Justin, First Apology 1 and 26, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13961-13962, 14943-14948",
+     "note": "Justin wrote while Marcion lived. The charge about devils is Justin's."
+    },
+    {
+     "when": "in the reign of Antoninus Pius",
+     "text": "Justin adds that people who take their opinions from such men are also called Christians, and that the emperor's government does not persecute or put them to death, at least for their opinions.",
+     "reference": "Justin, First Apology 26, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14948-14961",
+     "note": "The men Justin has just named are Simon, Menander and Marcion (lines 14935-14943)."
+    },
+    {
+     "when": "in the reign of Antoninus, for the most part",
+     "text": "Tertullian writes that Marcion and Valentinus were at first believers in the church of Rome. Their restless curiosity infected the brethren, he says, meaning the church's members, and they were expelled more than once. Marcion left with the two hundred sesterces, Roman coins, he had brought into the church.",
+     "reference": "Tertullian, Prescription Against Heretics 30, cic/texts/anf03_tertullian.xml lines 21331-21342",
+     "note": "An opponent. Tertullian names the bishop of Rome then as Eleutherus. Irenaeus puts Valentinus under Hyginus to Anicetus, and Marcion under Anicetus (lines 39968-39970, 39983-39984), so the two witnesses differ."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that Valentinus had expected to become a bishop, because he was able in mind and speech. Another man won the place by a claim his suffering for the faith had given him. Angry at this, Valentinus broke with the church, Tertullian says, as restless spirits do when ambition rouses a wish for revenge.",
+     "reference": "Tertullian, Against the Valentinians 4, cic/texts/anf03_tertullian.xml lines 43109-43115",
+     "note": "An opponent's account, and the only one that gives a reason. He names no city, year or rival."
+    },
+    {
+     "when": "in the time of Anicetus",
+     "text": "Irenaeus writes that Polycarp of Smyrna, coming to Rome in the time of Anicetus, turned many away from Valentinus and Marcion to the church. When Marcion met him once and asked whether he knew him, Irenaeus says, Polycarp answered that he knew him, the first-born of Satan.",
+     "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39856-39860, 39869-39873, 39882-39884",
+     "note": "Irenaeus gives Polycarp's words and no place for the meeting."
+    }
+   ]
+  },
+  {
+   "when": "The middle of the 2nd century",
+   "headline": "What Marcion and Valentinus taught, as they and their opponents tell it",
+   "witness": "Valentinus in his own words, kept by his opponent Clement of Alexandria. For the rest, Irenaeus and Tertullian, both opponents. No writing of Marcion's is held here",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that Marcion taught that Jesus came from a Father above the God who made the world. Jesus, in his account, did away with the prophets, the law and all the works of that God.",
+     "reference": "Irenaeus, Against Heresies I.27.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33572-33582",
+     "note": "An opponent's account. Irenaeus calls it the most daring blasphemy, and says Marcion named the God of the law and the prophets the author of evils, fond of war, infirm of purpose and contrary to himself (lines 33573-33576)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus says Marcion cut the Lord's birth and much of his teaching from the Gospel of Luke, and cut from Paul's letters every passage that calls the maker of the world the Father of Jesus Christ.",
+     "reference": "Irenaeus, Against Heresies I.27.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33582-33591",
+     "note": "An opponent's account. Irenaeus's words are that Marcion mutilates the Gospel and dismembers the letters."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian reports that Marcion argued, in his Antitheses, or contradictory propositions, that the Gospel current in the church had been interpolated by defenders of Judaism, who joined the law and the prophets to it so as to fashion their Christ out of it.",
+     "reference": "Tertullian, Against Marcion I.19 and IV.4, cic/texts/anf03_tertullian.xml lines 23738-23741, 29249-29255",
+     "note": "Tertullian's report of Marcion's own claim. No copy of the Antitheses is held here."
+    },
+    {
+     "when": "date unknown",
+     "text": "In a letter, Valentinus writes that the heart, home to many spirits, is like an inn full of holes and filled with dung. When the only good Father visits it, it is made holy and gleams with light.",
+     "reference": "Valentinus, in Clement of Alexandria, Stromata II.20, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 34289-34303",
+     "note": "His own words, kept by Clement, an opponent."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that Valentinus taught of a first pair beyond naming, Unspeakable and Silence, and of powers that came from them in pairs, among them Father and Truth, Word and Life, Man and Church.",
+     "reference": "Irenaeus, Against Heresies I.11.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31522-31528",
+     "note": "An opponent's account."
+    },
+    {
+     "when": "date unknown",
+     "text": "One of the twelve powers that came from Man and Church fell from its place, Irenaeus writes, and brought forth the rest of the universe. A mother shut out of the fullness, the realm of these powers, bore Christ, and then another son, the Demiurge, or craftsman, ruler of all below him.",
+     "reference": "Irenaeus, Against Heresies I.11.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31529-31543",
+     "note": "An opponent's account."
+    }
+   ]
+  },
+  {
+   "when": "Late in the 2nd century",
+   "headline": "Marcion's followers divide, and Irenaeus writes against the school of Valentinus",
+   "witness": "Rhodon, quoted by Eusebius of Caesarea, an opponent of Marcion's followers; Irenaeus and Eusebius, also opponents; Ptolemy in his own words, kept by Epiphanius of Salamis, an opponent",
+   "lines": [
+    {
+     "when": "late in the 2nd century",
+     "text": "Rhodon, a writer from the Roman province of Asia taught by Tatian, writes a book against Marcion's teaching. He says that in his time Marcion's followers are divided into various opinions. Apelles holds one first principle, or source of all things. Potitus and Basilicus hold two, as Marcion does, and Syneros three.",
+     "reference": "Rhodon, in Eusebius, Church History V.13.1-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28896-28897, 28922-28928, 29002, 29070-29074, 29093-29105",
+     "note": "Eusebius sets Rhodon in this time and copies his words. Rhodon is an opponent: he says Apelles was refuted in many things he said falsely (lines 29118-29119)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Rhodon writes that the old man Apelles, speaking with him, said it was not at all necessary to examine a teaching, and that each should keep to what he believed. Those who trust in the Crucified will be saved, Apelles said, if they are found doing good works.",
+     "reference": "Rhodon, in Eusebius, Church History V.13.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29111-29123",
+     "note": "Rhodon's report of their talk."
+    },
+    {
+     "when": "date unknown",
+     "text": "An anonymous writer against the Montanists, followers of the New Prophecy, says the Marcionites claim a multitude of martyrs for Christ. He denies that this proves they hold the truth, and says they do not confess Christ himself in truth.",
+     "reference": "The anonymous writer, in Eusebius, Church History V.16.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29925-29930",
+     "note": "An opponent's charge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Bardaisan, in the region between the rivers, a skilled debater in the Syriac tongue, wrote dialogues against Marcion's followers in his own language.",
+     "reference": "Eusebius, Church History IV.30.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26525-26527, 26633-26637",
+     "note": "Eusebius adds that Bardaisan had at first been a follower of Valentinus, and then rejected his teaching (lines 26652-26655)."
+    },
+    {
+     "when": "while Eleutherius is bishop of Rome, the twelfth from the apostles",
+     "text": "Irenaeus writes Against Heresies, especially against the disciples of Ptolemy, whose school he calls a bud from that of Valentinus.",
+     "reference": "Irenaeus, Against Heresies I, preface, and III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29871-29873, 39849-39851",
+     "note": "Irenaeus is an opponent."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that those from Valentinus speak to church members, whom they call common and churchly, and ask why they are called heretics when they hold the same teaching. To those they win over, he says, they then tell in private the mystery of their fullness.",
+     "reference": "Irenaeus, Against Heresies III.15.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 42121-42141",
+     "note": "An opponent's charge. Irenaeus calls them false persons, evil seducers and hypocrites."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that those from Valentinus call a recent writing of theirs the Gospel of Truth. It agrees in nothing with the Gospels of the apostles, he says.",
+     "reference": "Irenaeus, Against Heresies III.11.9, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 41173-41178",
+     "note": "No held old source says who wrote it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ptolemy writes to a woman named Flora that the law of Moses was given neither by the perfect God nor by the devil. Its giver, he says, is the maker of this world, who stands between them, less than the perfect God, and is rightly called just.",
+     "reference": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33.3 and 33.7, cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 34016-34017, 34658-34672",
+     "note": "Ptolemy's own words. Epiphanius, an opponent, kept the letter. The Greek print is damaged."
+    }
+   ]
+  },
+  {
+   "when": "About 207 and the early 3rd century",
+   "headline": "Tertullian writes against Marcion's churches and the Valentinians, and the school of Valentinus divides",
+   "witness": "Tertullian of Carthage and Hippolytus of Rome, both opponents",
+   "lines": [
+    {
+     "when": "the fifteenth year of the emperor Severus, so about 207",
+     "text": "Tertullian writes Against Marcion in five books. In the first he says he is writing in the fifteenth year of the emperor Severus.",
+     "reference": "Tertullian, Against Marcion I.15, cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 15391-15394; the title, cic/texts/anf03_tertullian.xml line 22291; the year is a conversion, worked out from Tertullian's own date, counting Severus's reign from 193"
+    },
+    {
+     "when": "date unknown",
+     "text": "In their churches, Tertullian writes, the body is baptized only in virginity, widowhood or the single life, or after divorce. He says the rule condemns marriage.",
+     "reference": "Tertullian, Against Marcion I.29, cic/texts/anf03_tertullian.xml lines 24533-24542",
+     "note": "An opponent's account of their rule."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that the Valentinians guard their teaching in silence, like the Eleusinian mysteries, the secret rites of Athens, and commit no secret even to their own disciples until they are sure of them. Asked a plain question, he says, they answer that the subject is profound.",
+     "reference": "Tertullian, Against the Valentinians 1, cic/texts/anf03_tertullian.xml lines 42928-42930, 42950-42974",
+     "note": "An opponent's charge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that Ptolemy later made the powers into persons outside God, where Valentinus had held them within God as his thoughts, feelings and motions. Heracleon, Secundus and Marcus the magician each struck out paths of their own.",
+     "reference": "Tertullian, Against the Valentinians 4, cic/texts/anf03_tertullian.xml lines 43117-43123",
+     "note": "An opponent's account."
+    },
+    {
+     "when": "in Tertullian's own day",
+     "text": "Axionicus, at Antioch, is the only man, Tertullian writes, who keeps the rules of Valentinus in full. Valentinus himself is now nowhere, he says, and yet the Valentinians still take their name from him.",
+     "reference": "Tertullian, Against the Valentinians 4, cic/texts/anf03_tertullian.xml lines 43124-43127; Latin, cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 9663-9666",
+     "note": "The English print reads as yet nowhere (line 43124); the Latin reads now nowhere."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus writes that the school divided into an Italian branch, of Heracleon and Ptolemy, who said the body of Jesus was of soul, and an Eastern branch, of Axionicus and Bardaisan, who said it was spiritual.",
+     "reference": "Hippolytus, Refutation of All Heresies VI.35, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 9641-9663",
+     "note": "An opponent. Hippolytus gives no time for the split. His print spells the name Bardesianes."
+    }
+   ]
+  },
+  {
+   "when": "From 216, in Babylonia",
+   "headline": "Mani is born, receives his revelations, writes his scriptures and is put to death by a Persian king",
+   "witness": "Al-Biruni, about 1000, from Mani's own book and from other Manichaeans; Ibn al-Nadim, in the 900s, giving Mani's own account and what the Manichaeans said. Both wrote long after Mani. One account of his death comes from a Christian writer, cited by Biruni",
+   "lines": [
+    {
+     "when": "216, the year 527 of the era of the Babylonian astronomers",
+     "text": "Mani is born in a village called Mardinu, on the upper canal of Kutha, in the fourth year of King Adharban. Biruni gives the place and date from Mani's own book.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29094-29098; the year is a conversion of the era Biruni names, the era of Alexander",
+     "note": "Biruni wrote about the year 1000."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Fihrist, a Baghdad scholar's book of the 900s, says Mani's father joined people of the district of Dastumeisan known as the Mughtasila, those who wash themselves. Remnants of them, it says, still lived there and in the marsh country.",
+     "reference": "Ibn al-Nadim, Fihrist, in Flügel's German, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 4366-4371"
+    },
+    {
+     "when": "in his thirteenth year, the second year of Ardashir, King of Kings, about 228",
+     "text": "Biruni writes that Mani received his first revelation in his thirteenth year.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29098-29100",
+     "note": "About 228: Biruni also gives the year 539 of the era of Alexander, which is counted from 312 BC. The Fihrist puts the revelation when he had completed his twelfth year (lines 4390-4394), a year earlier."
+    },
+    {
+     "when": "on the day Shapur was crowned",
+     "text": "The Fihrist, from what the Manichaeans said, has Mani first come forward in public on the day Shapur took the crown. Later, it says, Shapur honored him and granted that his followers go freely through his realm.",
+     "reference": "Ibn al-Nadim, Fihrist, in Flügel's German, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 4415-4420, 4449-4462",
+     "note": "The sources differ: one of Biruni's informants told him Shapur banished Mani (lines 29161-29171)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Mani writes a book for King Shapur, son of Ardashir. It begins, Biruni says, with God's messengers bringing wisdom and deeds from age to age: the Buddha to India, Zoroaster to Persia, Jesus to the West, and in this last age Mani himself to Babylonia.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29054-29061"
+    },
+    {
+     "when": "date unknown",
+     "text": "Biruni writes that Mani called himself the Paraclete, the Helper the Messiah had announced, and the seal of the prophets, the last of them.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29061-29064"
+    },
+    {
+     "when": "date unknown",
+     "text": "Mani teaches that light and darkness are without beginning and end, Biruni writes, and forbids his followers to slaughter or hurt animals, or to hurt fire, water and plants.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29069-29071"
+    },
+    {
+     "when": "date unknown",
+     "text": "For the Elect, the saints and ascetics, his laws allow no property but food for one day and clothing for one year, forbid sexual intercourse, and send them wandering through the world to preach.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29072-29079"
+    },
+    {
+     "when": "date unknown",
+     "text": "For the Hearers, the lay followers, his laws ask a tenth of their property as alms, fasting for a seventh part of their life, one wife, and care for the Elect.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29081-29085"
+    },
+    {
+     "when": "when Bahram, son of Hurmuz, came to the throne",
+     "text": "Biruni writes that the faith grew under Ardashir, Shapur and Hurmuz, until King Bahram came to the throne. Bahram had Mani sought out, saying that this man had come forward calling people to destroy the world.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29117-29123"
+    },
+    {
+     "when": "date unknown",
+     "text": "It is well known, Biruni writes, that the king had Mani flayed, his skin filled with grass and hung at the gate of Gundeshapur, still called the Mani-gate.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29125-29127"
+    },
+    {
+     "when": "date unknown",
+     "text": "Biruni cites a Christian writer, Jibra'il, son of Nuh, who says that one of Mani's pupils wrote a book telling Mani's fate. Mani failed to cure a relative of the king, it says, and was chained hand and foot in prison until he died.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29130-29138",
+     "note": "The accounts of his death differ. The Fihrist says he was killed under Bahram and hung in two halves at two gates of the city, and that others say he died in prison (lines 5112-5127)."
+    }
+   ]
+  },
+  {
+   "when": "In the Roman Empire",
+   "headline": "Mani's teaching reaches the Roman Empire, and church writers answer it",
+   "witness": "Alexander of Lycopolis, in Egypt, and Eusebius of Caesarea, both opponents of Mani's teaching",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Alexander of Lycopolis, in Egypt, writes that his instructor in Mani's teaching was a man named Papus, and after him Thomas. They say Mani lived when Valerian was emperor, he writes, and served under Sapor, king of the Persians, and was put to death after offending him in some way.",
+     "reference": "Alexander of Lycopolis, Of the Manichaeans 2, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 24494-24498",
+     "note": "Alexander gives the dating and the death as what they say."
+    },
+    {
+     "when": "at this time, as Eusebius puts it",
+     "text": "Eusebius, an enemy of Mani's teaching, calls Mani a madman. He writes that Mani proclaimed himself the Paraclete and the very Holy Spirit, chose twelve disciples as partners of his new doctrine, and swept his teaching from Persia to Eusebius's own lands, where the name of the Manichaeans is still common.",
+     "reference": "Eusebius, Church History VII.31, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42426-42433, 42485-42497",
+     "note": "Eusebius writes at this time directly after his account of the emperor Aurelian and the church at Antioch (lines 42332-42335)."
+    }
+   ]
+  },
+  {
+   "when": "From 250",
+   "headline": "Marcionites die in the persecutions, and Cyprian answers a letter about their baptism",
+   "witness": "The Acts of Pionius, written by people who were present; Eusebius of Caesarea; Cyprian of Carthage, an opponent",
+   "lines": [
+    {
+     "when": "250, in the second consulship of the emperor Decius",
+     "text": "At Smyrna, the presbyter, or church elder, Pionius stretches himself on the wood for the nails. After him they raise Metrodorus, a presbyter of the sect of the Marcionites, Pionius on the right and Metrodorus on the left, both facing east, and heap the wood around them.",
+     "reference": "Martyrdom of Pionius 21 and 23, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 5584-5614, 5655-5658; the year from the consuls the Acts name",
+     "note": "Written by those who were present (line 5646). The Greek print is damaged. Eusebius writes that Metrodorus appears to have been a proselyte of the Marcionite sect, and sets these deaths about the time of Polycarp's (Church History IV.15.46, lines 23677-23681); the Acts date them under Decius."
+    },
+    {
+     "when": "in the persecution under Valerian",
+     "text": "At Caesarea in Palestine, Priscus, Malchus and Alexander are given to wild beasts. Eusebius adds that a woman went through the same ordeal in the same city, and that it is reported she belonged to the sect of Marcion.",
+     "reference": "Eusebius, Church History VII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40459-40474"
+    },
+    {
+     "when": "in Cyprian's time",
+     "text": "Cyprian of Carthage writes that a letter sent to him holds that those who come from Marcion need not be baptized, since they seem already baptized in the name of Jesus Christ. Cyprian answers that Marcion does not hold the same Father, the Creator, so baptism among them cannot give forgiveness of sins.",
+     "reference": "Cyprian, Letter to Jubaianus 4-5, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38505-38513, 38529-38551"
+    },
+    {
+     "when": "on the eleventh day of the month Audynaeus, in January, so 309 or 310",
+     "text": "At Caesarea in Palestine, Peter, an ascetic, a man of strict self-denial, also called Apselamus, refuses the judge's many pleas to spare himself, and is burned.",
+     "reference": "Eusebius, Martyrs of Palestine 10.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47043-47053; the persecution begins in the nineteenth year of Diocletian, line 45893; the year is worked out from Eusebius's sixth year of the persecution, line 46751, and its seventh year complete, line 47406, counting Diocletian's reign from 284"
+    },
+    {
+     "when": "on the same day",
+     "text": "Asclepius, supposed to be a bishop of the sect of Marcion, ends his life on the same pyre. Eusebius says he had zeal for religion, as he thought, but not according to knowledge.",
+     "reference": "Eusebius, Martyrs of Palestine 10.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47053-47058",
+     "note": "Both hedges are Eusebius's own."
+    }
+   ]
+  }
+ ],
+ "legacy": [
+  "The census records the Marcion churches, the school of Valentinus and the Manichaeans of this era as ended: no living church descends from them.",
+  "Epiphanius writes, late in the 4th century, that the sect of Marcion is still found in Rome and Italy, in Egypt and Palestine, in Arabia and Syria, in Cyprus and the Thebaid, and in Persia too.",
+  "Tertullian writes that Valentinus himself is now nowhere, and yet there are still Valentinians, named through him.",
+  "About the year 1000, al-Biruni writes that most of the eastern Turks, of the people of China and Tibet, and some of the Hindus still hold Mani's law.",
+  "A scroll of the Hearers' confession, a prayer for forgiveness in Manichaean letters, is among the manuscripts of a library found in a cave temple near Dunhuang. M. A. Stein acquired part of that library in 1907."
+ ],
+ "uncertain": [
+  "How the first teachers left the church. Only Tertullian, an opponent, gives a reason for Valentinus: he had hoped to become a bishop. He names no city, year or rival. Irenaeus tells of no break.",
+  "When Marcion and Valentinus were at Rome. Irenaeus puts Valentinus under Hyginus to Anicetus and Marcion under Anicetus. Tertullian puts both in the church of Rome under Eleutherus, a later bishop.",
+  "What Valentinus taught himself, and what his school taught. Irenaeus tells of Valentinus and of Ptolemy's school. Tertullian says Valentinus kept the powers within God and Ptolemy made them persons outside God.",
+  "Who wrote the Gospel of Truth. Irenaeus names the writing and says those from Valentinus call it that. No held old source says who wrote it.",
+  "Marcion's own words. None of his writing is held here. What is held comes from Justin, Irenaeus, Tertullian and Epiphanius, who all argued against him.",
+  "Whether Marcion's churches had bishops. Eusebius calls Asclepius supposed to be a bishop of the sect. The Acts of Pionius call Metrodorus a presbyter of the Marcionites, and Eusebius says only that he appears to have been a proselyte.",
+  "How Mani died. Biruni gives two accounts, that he was flayed and that he died in prison. The Fihrist says he was hung in two halves, and that others say he died in prison. Alexander of Lycopolis says only that Mani was put to death after offending Sapor.",
+  "Which king ruled when Mani was born and when he died. Biruni names Adharban at his birth and Bahram, son of Hurmuz, at his death. The Fihrist's printed text names Bahram, son of Shapur, at his death, and Alexander says Mani lived when Valerian was emperor.",
+  "Mani's age at his first revelation. The Fihrist says he had completed his twelfth year. Biruni says it was his thirteenth year.",
+  "Where the river begins on the map. The years 120 and 140 only place its first traditions. No old source gives them."
+ ],
+ "briefSources": [
+  {
+   "title": "Against Heresies, in English",
+   "author": "Irenaeus of Lyon",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Against the Valentinians, Prescription Against Heretics and the Five Books Against Marcion, in English",
+   "author": "Tertullian of Carthage",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "Against Marcion and Against the Valentinians, in Latin",
+   "author": "Tertullian of Carthage",
+   "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt"
+  },
+  {
+   "title": "Stromata, in English, with the words of Valentinus",
+   "author": "Clement of Alexandria",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Refutation of All Heresies, and the Letter to Jubaianus, in English",
+   "author": "Hippolytus and Cyprian",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Commentary on John, with the words of Heracleon, in English",
+   "author": "Origen",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "Church History and Martyrs of Palestine, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Panarion, with Ptolemy's Letter to Flora, in Greek",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt"
+  },
+  {
+   "title": "Martyrdom of Pionius, in Greek",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "Of the Manichaeans, in English",
+   "author": "Alexander of Lycopolis",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Chronology of Ancient Nations, in English",
+   "author": "al-Biruni",
+   "file": "cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt"
+  },
+  {
+   "title": "Fihrist, the chapter on Mani, in German",
+   "author": "Ibn al-Nadim",
+   "file": "cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt"
+  },
+  {
+   "title": "Dr. Stein's Turkish Khuastuanift from Tun-huang, the Hearers' confession, in English",
+   "author": "A. von Le Coq",
+   "file": "cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "The Chronology of Ancient Nations: an English version of the Arabic text of the Athar-ul-Bakiya of Albiruni",
+   "author": "C. Edward Sachau (translator and editor)",
+   "year": 1879,
+   "publisher": "Oriental Translation Fund, London",
+   "note": "A translation of Biruni's chronology, with the chapter on Mani."
+  },
+  {
+   "title": "Mani, seine Lehre und seine Schriften",
+   "author": "Gustav Flügel (editor and translator)",
+   "year": 1862,
+   "publisher": "F. A. Brockhaus, Leipzig",
+   "note": "The Arabic text and a German translation of the Fihrist's chapter on Mani, with notes."
+  },
+  {
+   "title": "Acta martyrum selecta",
+   "author": "Oscar von Gebhardt (editor)",
+   "year": 1902,
+   "publisher": "Alexander Duncker, Berlin",
+   "note": "Greek and Latin texts of martyrs' acts, including the Martyrdom of Pionius."
+  },
+  {
+   "title": "Epiphanius (Ancoratus und Panarion), volumes 1 and 2",
+   "author": "Karl Holl (editor)",
+   "year": 1922,
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "The Greek text of the Panarion, with the letter of Ptolemy to Flora and the chapters on Marcion. The first volume is dated 1915."
+  }
+ ]
+}

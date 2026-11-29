@@ -1,0 +1,872 @@
+{
+ "id": "river-latin-west",
+ "lane": 5,
+ "title": "Latin West",
+ "dates": "From the reigns of Severus and Caracalla to today",
+ "datesNote": "The map sets the river's first tradition at about 200 only to place it there. The first dated line on this card is Jerome's note that Tertullian flourished in the reigns of Severus and Caracalla. The Reformation leaves this river in 1517, and the Protestant river has its own card. The river runs on to today through the living entries the tree names.",
+ "shortDescription": "The river of the Latin-speaking churches of the West, known today as Catholicism. It runs from Carthage and Rome through the medieval papal church and Trent to the Catholic Church alive today.",
+ "timeline": [
+  {
+   "when": "From the reigns of Severus and Caracalla to 258, with two historians on the first centuries",
+   "headline": "Latin writers and bishops at Carthage and Rome, to Cyprian's death",
+   "lines": [
+    {
+     "when": "the first seven or eight centuries, in Milman's account",
+     "text": "Milman, in History of Latin Christianity, writes that Latin Christianity \"appears to possess such a remarkable historic unity\" that he traces its story again from its origin. For its first seven or eight centuries, he writes, it is mixed up with the religious history of the Greek empire.",
+     "reference": "Milman, History of Latin Christianity, vol. 1, Preface to the first edition, pp. iv-v (archive.org latinchristianit01milmuoft), text lines 99-134",
+     "note": "Milman was an Anglican churchman and historian. This is his own framing of his subject.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Jerome writes that Tertullian, a presbyter from Carthage, flourished chiefly in these reigns. He calls him chief of the Latin writers after Victor and Apollonius.",
+     "reference": "Jerome, Lives of Illustrious Men 53, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40494-40499",
+     "note": "Jerome wrote long after Tertullian. The reigns fix the time, and the card gives no year.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that Christians pray for the emperors, their ministers and all in authority. Each month, he says, those who wish give a small gift, which buries the poor and supports orphans and the old.",
+     "reference": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3872-3876, 3895-3903",
+     "note": "Tertullian gives no year for the Apology.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "251, in the edition's note",
+     "text": "Eusebius writes that Novatus, a presbyter at Rome, denied the fallen any hope of salvation and led the party that calls itself Cathari, the pure. A very large synod met at Rome, of sixty bishops and many presbyters and deacons. It rules that he and his followers are strangers to the church, and that those who had fallen are to be healed by repentance.",
+     "reference": "Eusebius, Church History VI.43.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38265-38270, 38272-38273, 38288-38299; Jerome, Lives of Illustrious Men 70, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40887-40891",
+     "note": "Eusebius gives no year, and he writes as an opponent. His copy gives the name as Novatus; Cyprian gives Novatian. Jerome makes them two men: Novatian, a presbyter of Rome, and Novatus, a presbyter of Cyprian's. The edition's own note, not Eusebius, places this synod in 251 and ties it to a Carthage synod of that spring.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "date unknown",
+     "text": "Cyprian writes that after the persecution quieted, a large number of bishops met. They would not deny the fallen all hope of peace, and would not let them back quickly, but required a long repentance.",
+     "reference": "Cyprian, Letter 55.6 (Epistle LI in this translation; Letter 55 in the Oxford edition), cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 33506-33522",
+     "note": "Cyprian gives no year. The number 55 is the Oxford edition's, which the English edition prints beside its own.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "date unknown",
+     "text": "Cyprian writes to Pompey that Stephen, bishop of Rome, answered him on the baptism of heretics. Stephen wanted anyone coming from a heresy to receive only the laying on of hands, with nothing new done. Cyprian calls parts of that reply haughty and unskilled.",
+     "reference": "Cyprian, Letter 74 to Pompey (Epistle LXXIII in this translation), cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 39079-39085, 39090-39096",
+     "note": "Stephen's own letter is not held. This is Cyprian's account of it, written as a party to the quarrel.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "in the earlier centuries, in Alzog's account",
+     "text": "Alzog, in Manual of Universal Church History, writes that the bishops across the church recognized the primacy of the bishop of Rome. He gives Victor, Cornelius, Stephen and Dionysius as examples of Rome acting on it. In one instance, he says, Cyprian seems to question it and attacks Stephen in harsh words. Alzog says Cyprian was then angry at the opposition to his wrong views on baptism, and that his calmer writings carry more weight.",
+     "reference": "Alzog, Manual of Universal Church History, vol. 1, section 87, p. 287 (archive.org manualofuniversa01alzouoft), text lines 18549-18575",
+     "note": "Alzog was a Catholic priest and professor. This is a Catholic reading; Cyprian's own letter to Pompey, on this card, gives the other side.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "14 September 258",
+     "text": "The proconsul had gone to a place called Sexti to recover his health. There he tells Cyprian that the emperors have ordered him to take part in the Roman rites. Cyprian answers that he will not. The proconsul sentences him to the sword, and Cyprian is beheaded.",
+     "reference": "Acts of the Proconsul (Acta Proconsularia) of Cyprian 2-5, cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt lines 41473-41475, 41479-41480, 41518-41528, 41576-41577, 41592-41595",
+     "note": "The acts name the consuls, Tuscus and Bassus (the scan prints their names badly), and the eighteenth day before the kalends of October. The year 258 is read from the consul list, which is Widely Accepted.",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From a rival bishop at Carthage to the council at Sardica",
+   "headline": "A rival church at Carthage, the council at Arles, and appeals to Rome",
+   "lines": [
+    {
+     "when": "date unknown, after the persecution",
+     "text": "Optatus writes that Caecilian was chosen bishop of Carthage by the vote of the whole people. He says that bishops who had handed over the Scriptures in the persecution then went to Carthage and consecrated Majorinus, though Caecilian was already bishop. This, he says, made the split.",
+     "reference": "Optatus, Against the Donatists I.15-18, cic/texts/optatus_against-the-donatists.txt lines 179, 183, 187, 207",
+     "note": "Optatus was a Catholic bishop writing against the other party. Their side of the story is not on this card.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "1 August 314, in Hefele's account",
+     "text": "Hefele, in History of the Councils, writes that the council at Arles opened on 1 August 314. He says Pope Sylvester sent two priests and two deacons in his place. Hefele reads the council's letter to mean that Caecilian was cleared.",
+     "reference": "Hefele, History of the Councils, vol. 1, section 15, pp. 181-183 (Clark translation), cic/texts/hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt lines 11750-11752, 11813-11820",
+     "note": "Hefele was a Catholic bishop and historian of the councils. The year and the day are his; the acts of Arles are not held in full.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "343 or 344, in Hefele's reckoning",
+     "text": "The canons of Sardica say that, to honor the memory of Peter the Apostle, a bishop who thinks his case was judged wrongly may have it reopened. Those who judged it are to write to Julius, bishop of Rome. Bishops of the neighboring provinces may then retry it, and he may appoint judges.",
+     "reference": "Council of Sardica, canon 3, cic/texts/npnf214_seven-ecumenical-councils.xml lines 30722-30728; Hefele's note on the date, in the same edition, cic/texts/npnf214_seven-ecumenical-councils.xml lines 30437, 30475-30495, 30543-30546",
+     "note": "Socrates and Sozomen date the council to 347, and the old preface to Athanasius's Festal Letters to 343, as Hefele reports them. Hefele sets it in 343 and 344, because Athanasius's own letters show him back in Alexandria by 347. Hefele's account is a Catholic reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From Ambrose's election at Milan to the sack of Rome",
+   "headline": "Ambrose made bishop, Jerome writes to Rome, and Rome falls to the Goths",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Paulinus writes that after the Arian bishop Auxentius died, a child in the crowd at Milan cried out for Ambrose as bishop. The whole people took it up, Arians and Catholics alike.",
+     "reference": "Paulinus, Life of Ambrose 6, cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3191-3204",
+     "note": "Paulinus tells the child's cry as a report, and gives no year here.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "376 or 377, in the edition's note",
+     "text": "Jerome writes from the desert of Syria to Damasus, bishop of Rome, that he thinks it his duty to consult the chair of Peter. He says he follows no leader but Christ and communicates with none but Damasus, that is, with the chair of Peter.",
+     "reference": "Jerome, Letter 15 to Pope Damasus, 1-2, cic/texts/npnf206_jerome-principal-works.xml lines 5004, 5023-5024, 5048-5055",
+     "note": "The years 376 or 377 come from the editor's heading to the letter, not from Jerome.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "410, the year the Goths entered Rome",
+     "text": "Augustine writes in his Retractations that Rome was overthrown by a great disaster when the Goths invaded under King Alaric. The worshippers of the false gods, whom he calls pagans, tried to blame the Christian religion for it. They attacked the true God more bitterly than usual, he says, so he began to write The City of God against them. He finished it in twenty-two books.",
+     "reference": "Augustine, Retractations II.43 (chapter 68 in the edition), cic/texts/augustine_retractationes-lat_knoll-csel36.txt lines 12156-12159, 12208-12216",
+     "note": "Augustine gives no year in this passage. The year 410 for the sack of Rome is Widely Accepted.",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From Chalcedon in 451 to Gregory's mission in 596",
+   "headline": "Leo, Clovis, Benedict, the Visigoths at Toledo, and Gregory's mission to the English",
+   "lines": [
+    {
+     "when": "451",
+     "text": "At Chalcedon, after Leo's letter is read, the bishops cry out that this is the faith of the apostles. They say, Peter has spoken thus through Leo.",
+     "reference": "Council of Chalcedon, acts, after the reading of Leo's letter, cic/texts/npnf214_seven-ecumenical-councils.xml lines 18942, 19996-20001",
+     "note": "The Greek East river tells this council too.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "date unknown",
+     "text": "Gregory of Tours writes that King Clovis was the first to ask for baptism. He says the bishop Remi told him to bend his neck, worship what he had burned and burn what he had worshipped.",
+     "reference": "Gregory of Tours, History of the Franks II (Brehaut's selections), cic/texts/gregory-tours_history-of-the-franks-selections_brehaut1916.txt lines 2427-2435",
+     "note": "Gregory tells it as a miracle story, and the selection gives no year.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "date unknown",
+     "text": "Gregory the Great writes that Benedict wrote a rule for his monks, excellent in judgment and in style. The Rule's prologue says its aim is a school for the service of God.",
+     "reference": "Gregory the Great, Dialogues II.36, cic/texts/gregory-great_dialogues_gardner1911.txt lines 5565-5572; Benedict, Rule, Prologue, cic/texts/benedict_rule-of-saint-benedict_gasquet1925.txt lines 768-770",
+     "note": "Neither text gives a year. Gregory's Dialogues are a saint's life and include wonders that this line leaves out.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "8 May, in the year 627 of the Spanish era, so 589",
+     "text": "John of Biclaro writes that a holy synod of the bishops of all Spain, Gaul and Galicia met at Toledo at King Reccared's command. In the council's acts, the bishops, clergy and nobles of the Gothic people confess that they have turned from the Arian heresy to the Catholic church.",
+     "reference": "John of Biclaro, Chronicle, year 8 of Maurice, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 20388-20397; Third Council of Toledo, canon 18, cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt lines 36599-36601, 36828-36840, 36976-36983",
+     "note": "The acts date the council to the eighth day before the Ides of May, in the fourth year of Reccared. They give the year as 627 of the Spanish era, which runs 38 years ahead of the Christian count, so 8 May 589. That is the year the tree's entry for the council gives.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "in the fourteenth year of Maurice, 596",
+     "text": "Bede writes that Pope Gregory sent Augustine and several other monks to preach to the English. His table of years gives 596 for the sending and 597 for their arrival in Britain.",
+     "reference": "Bede, Ecclesiastical History I.23 and V.24, cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt lines 1800-1811, 15126, 15271-15276",
+     "note": "Bede's history reaches the year 731, so he wrote more than a century after the mission. The year 596 is his own.",
+     "confidence": "Documented"
+    }
+   ]
+  },
+  {
+   "when": "From Columba in 565 to Boniface under Pope Gregory III",
+   "headline": "Columba, the council at Whitby, and Boniface in Germany",
+   "lines": [
+    {
+     "when": "565",
+     "text": "Bede's table of years says that in 565 the priest Columba came from Ireland to Britain to teach the Picts. He built a monastery on the isle of Hii.",
+     "reference": "Bede, Ecclesiastical History V.24, cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt lines 15267-15269",
+     "note": "Bede writes Scotland, his name for Ireland.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "664",
+     "text": "Bede tells of a dispute at Whitby over the date of Easter between Colman, from the Irish side, and Wilfrid. King Oswy says he will not contradict the door-keeper of heaven, Peter. Bede's table says Colman returned to the Scots in 664.",
+     "reference": "Bede, Ecclesiastical History III.25 and V.24, cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt lines 7917-7925, 7957-7960, 8195-8208, 15326-15328",
+     "note": "Bede calls the place Streaneshalch; the edition identifies it as Whitby. The year 664 belongs to Colman's return in Bede's table. Bede does not date the meeting itself in these lines.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "in the time of Pope Gregory III, 731 to 741",
+     "text": "Willibald writes that Boniface preached to the Hessians and Thuringians and many thousands were baptized. Pope Gregory III then gave his messengers an archbishop's pall for Boniface.",
+     "reference": "Willibald, Life of Boniface 6, cic/texts/willibald_life-of-saint-boniface_robinson1916.txt lines 2223-2225, 2239-2244, 2250",
+     "note": "The years 731 to 741 are the translator's note on Gregory III, not Willibald's.",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From Pippin to the charter of Cluny",
+   "headline": "The Frankish kings, the pope and the emperor, and the founding of Cluny",
+   "lines": [
+    {
+     "when": "749 and 750, in the annals' own years",
+     "text": "The Frankish annals say Pippin's envoys asked Pope Zacharias about the kings of the Franks, who had the name but not the power. The pope answered that the one who held the power should be called king, and ordered Pippin made king. Under the next year the annals say that, by the Roman pope's sanction, Pippin was called king of the Franks and anointed with holy oil.",
+     "reference": "Royal Frankish Annals, entries for 749 and 750, cic/texts/annales-regni-francorum_kurze1895.txt lines 1407-1416, 1421-1423",
+     "note": "The annals set the embassy under 749 and Pippin's anointing under 750.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "25 December 800",
+     "text": "The annals say that on Christmas Day Pope Leo placed a crown on King Charles's head as he rose from prayer. The Roman people acclaimed him emperor, and he was no longer called patrician.",
+     "reference": "Royal Frankish Annals, entry for 801 (25 December 800), cic/texts/annales-regni-francorum_kurze1895.txt lines 7764-7773",
+     "note": "The annal is numbered 801, and the edition prints the day and year 800, 25 December. The date is Widely Accepted.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "11 September, in the eleventh year of King Charles, indiction 13, so 909 or 910",
+     "text": "Duke William's charter gives the estate of Cluny to the apostles Peter and Paul. It orders a monastery built there, with monks living by the rule of Benedict under Abbot Berno and the protection of the Roman bishop.",
+     "reference": "Charter founding Cluny (William of Aquitaine), cic/texts/cluny_recueil-des-chartes-t1-802-954-lat-fra_bernard-bruel1876.txt lines 8089-8090, 8109-8111, 8123-8133, 8215-8216, 8238-8240",
+     "note": "The charter is dated the third day before the Ides of September, in the eleventh year of King Charles, indiction 13. That indiction points to 909 or 910, the years the tree's Cluny entry gives, and the margin of one copy reads 910, indiction 13. The scan misprints some words.",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From the call to the First Crusade to Aquinas",
+   "headline": "The papal church, the crusades, Francis and the schools",
+   "lines": [
+    {
+     "when": "1095",
+     "text": "Fulcher writes that in 1095 Urban II ruled at Rome. The Gesta Francorum says Urban went beyond the mountains with his bishops and began to preach that whoever wished to follow the Lord should take the way to the Holy Sepulchre.",
+     "reference": "Fulcher of Chartres and the Gesta Francorum, in Krey, The First Crusade, cic/texts/krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt lines 1344-1350, 1538-1545",
+     "note": "Krey's heading dates the plea to 27 November 1095. That day is the editor's, not the chroniclers'.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "date unknown",
+     "text": "Francis writes in his Testament that the Lord led him among the lepers and he showed mercy to them. What had seemed bitter was changed for him into sweetness of body and soul.",
+     "reference": "Francis of Assisi, Testament, cic/texts/francis-assisi_writings-of-saint-francis_robinson1906.txt lines 5368-5374",
+     "note": "The Testament gives no year.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "date unknown",
+     "text": "Thomas Aquinas writes in the Summa of Theology that faith rests on infallible truth. Arguments against faith, he says, are therefore not proofs, and can be answered.",
+     "reference": "Thomas Aquinas, Summa theologiae I, question 1, article 8, reply, cic/texts/thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt lines 4096-4104",
+     "note": "The Summa gives no year.",
+     "confidence": "Documented"
+    }
+   ]
+  },
+  {
+   "when": "From the Great Schism to Luther's theses",
+   "headline": "Two popes, the council at Constance, Hus, and the Reformation's start",
+   "lines": [
+    {
+     "when": "1378 to 1418, in Creighton's account",
+     "text": "Creighton, in History of the Papacy, writes that in the Great Schism two papal courts stood side by side. The schism, he says, produced a general council as the final court of appeal.",
+     "reference": "Creighton, History of the Papacy during the Period of the Reformation, vol. 1, Preface, p. vi (archive.org historyofpapacyd01crei), text lines 97-98, 124-129",
+     "note": "Creighton was an Anglican historian and later a bishop. The years 1378 to 1418 come from his title page.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "2 September 1415, in the edition's heading",
+     "text": "The nobles of Bohemia and Moravia write to the council at Constance that it condemned Jan Hus as an obstinate heretic. Though he had not confessed or been lawfully convicted, they say, it put him to a cruel and shameful death.",
+     "reference": "Letter of the Bohemian lords to the council, and Hus's letter, in Palacky, Documenta, cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt lines 7519, 30066-30076, 30131-30140, 30152-30160",
+     "note": "The edition's heading dates the nobles' letter at Prague, 2 September 1415. Hus's letter has no date. Both are the words of Hus's own side.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "31 October 1517, in the edition's heading",
+     "text": "Luther's Disputation on the Power and Efficacy of Indulgences begins by saying the propositions will be discussed at Wittenberg. The edition dates it, and Luther's letter to Archbishop Albrecht, 31 October 1517.",
+     "reference": "Luther, Disputation on the Power and Efficacy of Indulgences (the Ninety-Five Theses), cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt lines 992, 1139-1147",
+     "note": "The Protestant river leaves this river here.",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From the Jesuits' approval in 1540 to Trent's session of 1563",
+   "headline": "Trent, the seminaries, the Jesuits and Japan",
+   "lines": [
+    {
+     "when": "1540",
+     "text": "Clement XIV writes that the Company of Jesus was approved by Pope Paul III by a letter dated October 1540. He says Paul III also let the Jesuits make their own laws.",
+     "reference": "Clement XIV, brief Dominus ac Redemptor (1773), in English, cic/texts/clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt lines 974-979",
+     "note": "Clement XIV wrote in 1773, as the pope who suppressed the Society. The scan misprints the day.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "13 December 1545",
+     "text": "The Council of Trent's first session, under Pope Paul III, is dated the thirteenth day of December 1545.",
+     "reference": "Council of Trent, Session 1, cic/texts/council-of-trent_canons-and-decrees_waterworth1848.txt lines 12150-12160",
+     "confidence": "Documented"
+    },
+    {
+     "when": "from 1545, in Alzog's account",
+     "text": "Alzog, in Manual of Universal Church History, writes that the Protestants had said they preferred a council in a German city. Though Trent met that wish, he says, they refused to attend, and while it sat they declined three invitations.",
+     "reference": "Alzog, Manual of Universal Church History, vol. 3, section 343, p. 342 (archive.org manualofuniversa00alzo, a volume that runs from 1517), text lines 16638-16657",
+     "note": "Alzog was a Catholic priest and professor. He dates the opening to 8 December 1545; the council's own record gives 13 December.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "15 August 1549",
+     "text": "Francis Xavier writes that he and his companions reached Japan on the feast of the Assumption, 1549. They put into Cagoxima, the home of Paul of the Holy Faith.",
+     "reference": "Francis Xavier, letter to the Society at Goa, in Coleridge, Life and Letters, cic/texts/francis-xavier_life-and-letters-v2_coleridge1872.txt lines 13570-13575",
+     "note": "This is Coleridge's English of Xavier's own letter.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "15 July 1563",
+     "text": "The council's twenty-third session decrees that each cathedral and larger church must train a number of boys of its diocese in a college. The college is to be a perpetual seminary of ministers of God.",
+     "reference": "Council of Trent, Session 23, chapter 18, cic/texts/council-of-trent_canons-and-decrees_waterworth1848.txt lines 19178-19181, 19909-19915, 19938",
+     "confidence": "Documented"
+    }
+   ]
+  },
+  {
+   "when": "From the bull Unigenitus to the restored Society",
+   "headline": "Unigenitus, the Jesuits suppressed and restored",
+   "lines": [
+    {
+     "when": "8 September 1713",
+     "text": "Clement XI's bull Unigenitus declares, condemns and rejects a list of propositions taken from a French book, The New Testament with Moral Reflections.",
+     "reference": "Clement XI, constitution Unigenitus, cic/texts/clement-xi_unigenitus-lat-eng_1713.txt lines 103-107, 1925-1928, 2273-2275, 2290-2293",
+     "note": "The day is worked out from the date written as the sixth day before the Ides of September, which is 8 September. The scan is poor and the year is partly broken, so the year rests on the printed 1713 of the imprint line as well.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "21 July 1773",
+     "text": "Clement XIV writes that the kings of France, Spain, Portugal and Sicily expelled the Jesuits, and asked his predecessor, Clement XIII, to abolish the Society. He says the church could not recover a lasting peace while it stood, and by his own authority he suppresses it.",
+     "reference": "Clement XIV, brief Dominus ac Redemptor, in English, cic/texts/clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt lines 1270-1288, 1340-1342, 1362-1366, 1733-1735",
+     "note": "This is the pope's own account of his reasons. The scan prints the word abolish badly.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "7 August 1814",
+     "text": "Pius VII's bull restores the Society of Jesus throughout the Catholic world, its members to live by the rules of Ignatius of Loyola. It expressly sets aside Clement XIV's brief, so far as the two conflict.",
+     "reference": "Pius VII, bull of 1814, in English and Latin, cic/texts/clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt lines 39-48, 452-457, 581-583, 610-612, 622-623",
+     "note": "The bull's English gives the brief's date as 22 July 1773; the brief itself is dated the 21st.",
+     "confidence": "Documented"
+    }
+   ]
+  },
+  {
+   "when": "From the First Vatican Council to the Old Catholic break",
+   "headline": "The papacy defined, and those who refused",
+   "lines": [
+    {
+     "when": "18 July 1870",
+     "text": "The First Vatican Council's decree speaks of the pope defining doctrine as pastor and teacher of all Christians, by his supreme apostolic authority. It must be a doctrine of faith or morals, defined as one the whole church is to hold. Then, the decree says, he has the infallibility Christ willed his church to have, through the divine help promised him in Peter. Such definitions are therefore irreformable of themselves.",
+     "reference": "First Vatican Council, Pastor aeternus, chapter 4, cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt lines 37462-37473, 42342-42345",
+     "note": "The council's own text, in the Jesuit edition of its acts. The sentence's first words fall under footnotes in the scan and are not quoted.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "28 March 1871",
+     "text": "Ignaz von Dollinger writes to Archbishop von Scherr of Munich that he cannot accept the Vatican doctrine as a Christian, a theologian, an historian or a citizen. He says the whole tradition of the church stands against it.",
+     "reference": "Dollinger, letter to Archbishop von Scherr, in Declarations and Letters on the Vatican Decrees, cic/texts/dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt lines 259, 3674-3685",
+     "note": "The date is from the volume's own contents page. The tree's Old Catholic entry records that its churches were formed by Catholics who rejected the definition.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "date unknown, in Kirch's account",
+     "text": "Kirch, in the Catholic Encyclopedia, writes that the Vatican Council's progress was slowed by the question of infallibility, which had caused excitement even before it met.",
+     "reference": "Kirch, 'Vatican Council', The Catholic Encyclopedia, vol. 15 (1912), newadvent.org/cathen/15303a.htm, the paragraph beginning \"Such slow progress of the work\"",
+     "note": "Kirch's entry is a Catholic account. The Catholic Encyclopedia was published with the approval of the archbishop of New York.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From Pius X's encyclical to the 1928 letter on Christian unity",
+   "headline": "The condemnation of Modernism and the 1928 letter on unity",
+   "lines": [
+    {
+     "when": "8 September 1907",
+     "text": "Pius X's encyclical on the Modernists' doctrines says one of the first duties of his office is to guard the deposit of the faith. He must guard it with the greatest vigilance, rejecting profane novelties of words.",
+     "reference": "Pius X, encyclical Pascendi, in the English of The Programme of Modernism, cic/texts/modernists_programme-of-modernism-with-pascendi_tyrrell1908.txt lines 5448-5453, 5464-5469, 8637-8639",
+     "note": "The book does not name the English translator. The scan prints some punctuation badly.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "1 September 1910",
+     "text": "Pius X's motu proprio, a letter issued on his own initiative, sets out rules against the dangers of Modernism, and gives a formula of oath. In the formula the swearer accepts what the church's teaching authority has defined.",
+     "reference": "Pius X, motu proprio Sacrorum antistitum, with the oath, cic/texts/acta-apostolicae-sedis_v2-lat_1910.txt lines 34631-34634, 35286-35290, 35791-35792",
+     "note": "The oath's text is in Latin and is quoted from the Acta Apostolicae Sedis.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "6 January 1928",
+     "text": "Pius XI writes to the bishops on fostering true religious unity. He says the Apostolic See can in no way take part in meetings held to unite the churches, and Catholics may in no way support them. Christians can be united, he writes, only by the return of those who left to the one true Church of Christ.",
+     "reference": "Pius XI, encyclical Mortalium animos, cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt lines 59-64, 328-332, 479-483, 585-586",
+     "note": "The scan misprints the year in the date line. The volume is the 1928 volume.",
+     "confidence": "Documented"
+    },
+    {
+     "when": "1907 to 1910, in Vermeersch's account",
+     "text": "Vermeersch, in the Catholic Encyclopedia, lists the principal Roman documents against Modernism. Among them are the pope's address of 17 April 1907 and the decree Lamentabili of 3 and 4 July 1907. They also include the encyclical Pascendi and the motu proprio of September 1910.",
+     "reference": "Vermeersch, 'Modernism', The Catholic Encyclopedia, vol. 10 (1911), newadvent.org/cathen/10415a.htm, the list beginning \"The following are the principal decrees or documents\"",
+     "note": "His entry is a Catholic account, published with the church's approval.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  }
+ ],
+ "influential": {
+  "traditions": [
+   {
+    "id": "latin-pastoral-congregational-christianity",
+    "years": "to 258, when Cyprian was beheaded",
+    "why": "The churches of Cyprian at Carthage, told on the timeline through his letters, the quarrel with Rome and his death. The tree records that it influenced Donatism, Latin Africa under Byzantium, Port-Royal Jansenism and the reformed cities of Zurich and Geneva.",
+    "reference": "Cyprian, Letter 55.6 and Letter 74; Acts of Cyprian 2-5 (see the timeline, period 1). Census edges from latin-pastoral-congregational-christianity, type influenced: donatism, latin-africa-under-byzantium, port-royal-jansenism, the-reformed-cities-zurich-and-geneva (Documented)."
+   },
+   {
+    "id": "donatism",
+    "years": "after the persecution; the council at Arles opened on 1 August 314, in Hefele's account",
+    "why": "Optatus tells that bishops who had handed over the Scriptures consecrated Majorinus against Caecilian at Carthage. The tree records that Donatism broke with the Latin pastoral church and also influenced it.",
+    "reference": "Optatus, Against the Donatists I.15-18; Hefele, History of the Councils, vol. 1, section 15 (see the timeline, period 2). Census edge from donatism, type broke with: latin-pastoral-congregational-christianity (Documented). Census edge from donatism, type influenced: latin-pastoral-congregational-christianity (Documented)."
+   },
+   {
+    "id": "early-benedictine-italian-monasticism",
+    "years": "date unknown; told by Gregory the Great and in the Rule",
+    "why": "Gregory the Great tells that Benedict wrote a rule for his monks, and the Rule's prologue calls it a school for the service of God. The Cluny charter later puts its monks under that Rule. The tree records that it influenced the Roman church under Gregory and the Carolingian reform.",
+    "reference": "Gregory the Great, Dialogues II.36; Benedict, Rule, Prologue; the Cluny charter (see the timeline, periods 4 and 6). Census edges from early-benedictine-italian-monasticism, type influenced: roman-church-gregorian, carolingian-reform-christianity (Documented)."
+   },
+   {
+    "id": "insular-irish-monastic-christianity",
+    "years": "from 565, in Bede's table of years",
+    "why": "Bede's table says Columba built a monastery on the isle of Hii in 565. The tree records that this Irish monastic line gave rise to Anglo-Saxon Christianity, influenced Merovingian Gallic Christianity and continued as medieval Irish Christianity.",
+    "reference": "Bede, Ecclesiastical History V.24 and III.25 (see the timeline, period 5). Census edge from insular-irish-monastic-christianity, type gave rise to: anglo-saxon-christianity (Documented). Census edge from insular-irish-monastic-christianity, type influenced: merovingian-gallic-christianity (Documented). Census edge from insular-irish-monastic-christianity, type continued as: medieval-irish-christianity (Documented)."
+   },
+   {
+    "id": "nicene-visigothic-iberia",
+    "years": "589",
+    "why": "John of Biclaro and the acts of the Third Council of Toledo tell how the Goths turned from Arian error to the Catholic church. The tree records that it continued as Mozarabic Christianity and was in contact with the Roman church under Gregory.",
+    "reference": "John of Biclaro, Chronicle; Third Council of Toledo, canon 18 (see the timeline, period 4). Census edge from nicene-visigothic-iberia, type continued as: mozarabic-christianity (Documented). Census edge from nicene-visigothic-iberia, type in contact with: roman-church-gregorian (Documented)."
+   },
+   {
+    "id": "roman-church-gregorian",
+    "years": "596, when Gregory sent Augustine",
+    "why": "Bede writes that Pope Gregory sent Augustine and several other monks to preach to the English. The tree records that the Roman church under Gregory gave rise to Anglo-Saxon Christianity and influenced the Carolingian reform.",
+    "reference": "Bede, Ecclesiastical History I.23 and V.24 (see the timeline, period 4). Census edge from roman-church-gregorian, type gave rise to: anglo-saxon-christianity (Documented). Census edge from roman-church-gregorian, type influenced: carolingian-reform-christianity (Widely Accepted)."
+   },
+   {
+    "id": "anglo-saxon-christianity",
+    "years": "from 596, when Gregory sent Augustine, to the time of Gregory III, 731 to 741",
+    "why": "Bede tells of Gregory's mission in 596 and of the meeting at Whitby, and Willibald tells of Boniface. The tree records that Anglo-Saxon Christianity influenced the Carolingian reform.",
+    "reference": "Bede, Ecclesiastical History I.23, III.25 and V.24; Willibald, Life of Boniface 6 (see the timeline, periods 4 and 5). Census edge from anglo-saxon-christianity, type influenced: carolingian-reform-christianity (Documented)."
+   },
+   {
+    "id": "carolingian-reform-christianity",
+    "years": "from 749 to 909 or 910, on the held lines",
+    "why": "The Frankish annals tell of Pippin's kingship and Charles's coronation as emperor in 800, and the Cluny charter tells of a Benedictine house under Rome's protection. The tree records that the Carolingian reform gave rise to Scandinavian conversion Christianity and influenced the papal church that followed.",
+    "reference": "Royal Frankish Annals; Cluny charter (see the timeline, period 6). Census edge from carolingian-reform-christianity, type gave rise to: scandinavian-conversion-christianity (Documented). Census edge from carolingian-reform-christianity, type influenced: latin-papal-church-gregorian (Widely Accepted)."
+   },
+   {
+    "id": "latin-papal-church-gregorian",
+    "years": "1095, on the held line",
+    "why": "Fulcher and the Gesta Francorum tell of Urban II's call in 1095. The tree records that this papal church continued as the church of the Avignon years. It gave rise to the Latin Church of Outremer and was in contact with the Franciscans and the Carmelites.",
+    "reference": "Fulcher of Chartres and the Gesta Francorum, in Krey (see the timeline, period 7). Census edge from latin-papal-church-gregorian, type continued as: latin-papal-church-avignon-to-lateran-v (Documented). Census edge from latin-papal-church-gregorian, type gave rise to: latin-church-of-outremer (Widely Accepted). Census edges from latin-papal-church-gregorian, type in contact with: the-franciscan-movement, the-carmelites (Documented)."
+   },
+   {
+    "id": "the-franciscan-movement",
+    "years": "date unknown; told in Francis's Testament",
+    "why": "Francis's Testament tells how he began his penance among the lepers. The tree records that the Franciscan movement gave rise to the Fraticelli, continued as the later Franciscan order and influenced the Observant reform.",
+    "reference": "Francis of Assisi, Testament (see the timeline, period 7). Census edge from the-franciscan-movement, type gave rise to: fraticelli-spiritual-franciscan-rigorists (Documented). Census edge from the-franciscan-movement, type continued as: franciscan-order-era-6 (Documented). Census edge from the-franciscan-movement, type influenced: observant-reform-and-popular-preaching (Documented)."
+   },
+   {
+    "id": "latin-papal-church-avignon-to-lateran-v",
+    "years": "1378 to 1418, in Creighton's account",
+    "why": "Creighton writes that the Great Schism led to a general council as the final court of appeal, which ended the schism at Constance. The tree records that this church continued as the Tridentine church and influenced the Catholic church of the old regime.",
+    "reference": "Creighton, History of the Papacy, vol. 1, Preface (see the timeline, period 8). Census edge from latin-papal-church-avignon-to-lateran-v, type continued as: the-tridentine-church (Documented). Census edge from latin-papal-church-avignon-to-lateran-v, type influenced: catholic-church-ancien-regime (Documented). Census edge from latin-papal-church-avignon-to-lateran-v, type in contact with: the-hussite-and-bohemian-brethren-movement (Documented)."
+   },
+   {
+    "id": "the-hussite-and-bohemian-brethren-movement",
+    "years": "2 September 1415, in the edition's heading",
+    "why": "The nobles of Bohemia and Moravia wrote to the council in 1415 to protest Hus's condemnation and death. The tree records that the Hussite movement gave rise to Taborite radicalism, continued as the Czech churches and influenced Lutheran Wittenberg, where the Protestant river begins.",
+    "reference": "Palacky, Documenta (see the timeline, period 8). Census edge from the-hussite-and-bohemian-brethren-movement, type gave rise to: taborite-radicalism (Documented). Census edge from the-hussite-and-bohemian-brethren-movement, type continued as: czech-churches-last-century (Documented). Census edge from the-hussite-and-bohemian-brethren-movement, type influenced: lutheran-wittenberg-and-its-congregations (Documented)."
+   },
+   {
+    "id": "the-tridentine-church",
+    "years": "1545 to 1563",
+    "why": "The council's first session is dated 13 December 1545, and its twenty-third session, of 15 July 1563, orders a seminary for each diocese. The tree records that the Tridentine church influenced Borromean Milan's parish renewal and the Carmelite reform, and continued as the Catholic church of the old regime.",
+    "reference": "Council of Trent, Session 1 and Session 23, chapter 18 (see the timeline, period 9). Census edges from the-tridentine-church, type influenced: tridentine-parish-renewal-borromean-milan, carmelite-reform-and-spanish-mystics (Documented). Census edge from the-tridentine-church, type continued as: catholic-church-ancien-regime (Documented)."
+   },
+   {
+    "id": "the-society-of-jesus",
+    "years": "1540 to 1773, and again from 1814",
+    "why": "Clement XIV tells that the Company of Jesus was approved in 1540, and Francis Xavier writes of reaching Japan in 1549. The tree records that the Society gave rise to the Kirishitan church of Japan, the Ming China mission, Philippine Catholicism and the mission in New France.",
+    "reference": "Clement XIV, Dominus ac Redemptor; Francis Xavier, letter to the Society at Goa; Pius VII, bull of 1814 (see the timeline, periods 9 and 10). Census edges from the-society-of-jesus, type gave rise to: kirishitan-japan, china-mission-born-christianity, philippine-catholicism, new-france-mission-born-christianity (Documented)."
+   },
+   {
+    "id": "catholic-church-ancien-regime",
+    "years": "1713 to 1814",
+    "why": "Unigenitus is dated 1713, the Society of Jesus is suppressed in 1773 and the bull of 1814 sets that brief aside. The tree records that this church continued as the Catholic church of the long nineteenth century and broke with the Church of Utrecht.",
+    "reference": "Clement XI, Unigenitus; Clement XIV, Dominus ac Redemptor; Pius VII, bull of 1814 (see the timeline, period 10). Census edge from catholic-church-ancien-regime, type continued as: catholic-church-long-nineteenth-century (Documented). Census edge from catholic-church-ancien-regime, type broke with: church-of-utrecht (Documented)."
+   },
+   {
+    "id": "catholic-church-long-nineteenth-century",
+    "years": "1870 to 1871, on the held lines",
+    "why": "The First Vatican Council's decree of 18 July 1870 defines papal infallibility, and Dollinger refuses it in 1871. The tree records that this church broke with the Old Catholic Churches and continued as the church of Pius X.",
+    "reference": "First Vatican Council, Pastor aeternus; Dollinger, letter to von Scherr (see the timeline, period 11). Census edge from catholic-church-long-nineteenth-century, type broke with: old-catholic-churches-union-of-utrecht (Documented). Census edge from catholic-church-long-nineteenth-century, type continued as: the-catholic-church-pius-x-to-the-council (Documented)."
+   },
+   {
+    "id": "the-catholic-church-pius-x-to-the-council",
+    "years": "1907 to 1928, on the held lines",
+    "why": "Pius X's Pascendi of 1907 and his motu proprio of 1910 answer Modernism, and Pius XI writes on religious unity in 1928. The tree records that this church continued as the Post-Vatican-II Parish Tradition and influenced Chinese and Latin American Catholicism.",
+    "reference": "Pius X, Pascendi and Sacrorum antistitum; Pius XI, Mortalium animos (see the timeline, period 12). Census edge from the-catholic-church-pius-x-to-the-council, type continued as: the-post-vatican-ii-parish-world (Widely Accepted). Census edges from the-catholic-church-pius-x-to-the-council, type influenced: chinese-catholicism-twentieth-century, latin-american-catholicism-twentieth-century (Widely Accepted)."
+   }
+  ],
+  "people": [
+   {
+    "id": "tertullian-s-voice",
+    "years": "in the reigns of Severus and Caracalla, Jerome writes",
+    "why": "Jerome calls him chief of the Latin writers after Victor and Apollonius, and Tertullian writes that Christians pray for the emperors and gather gifts for the poor. The tree records that he influenced the Latin apologists, the Latin pastoral churches and Jerome's circle.",
+    "reference": "Jerome, Lives of Illustrious Men 53; Tertullian, Apology 39 (see the timeline, period 1). Census edges from tertullian-s-voice, type influenced: latin-apologists, latin-pastoral-congregational-christianity, hieronymian-ascetic-literary (Documented)."
+   },
+   {
+    "id": "cyprian-of-carthage",
+    "years": "to 258",
+    "why": "Cyprian's letters tell how the bishops met to decide on the fallen, and how he answered Stephen of Rome on baptism. He was sentenced to the sword and beheaded in 258.",
+    "reference": "Cyprian, Letters 55.6 and 74; Acts of Cyprian 2-5 (see the timeline, period 1)."
+   },
+   {
+    "id": "ambrose-of-milan",
+    "years": "date unknown",
+    "why": "Paulinus writes that the people of Milan called Ambrose to be bishop, Arians and Catholics together.",
+    "reference": "Paulinus, Life of Ambrose 6 (see the timeline, period 3)."
+   },
+   {
+    "id": "jerome",
+    "years": "376 or 377, in the edition's note",
+    "why": "Jerome writes to Damasus of Rome that he follows no leader but Christ and communicates with none but him, that is, with the chair of Peter. He also tells of Tertullian's place among the Latin writers.",
+    "reference": "Jerome, Letter 15 and Lives of Illustrious Men 53 (see the timeline, periods 1 and 3)."
+   },
+   {
+    "id": "augustine-of-hippo",
+    "years": "after 410",
+    "why": "Augustine writes in his Retractations that after Rome fell to the Goths, the pagans blamed the Christian religion. Against them, he says, he wrote his twenty-two books, The City of God.",
+    "reference": "Augustine, Retractations II.43 (see the timeline, period 3)."
+   },
+   {
+    "id": "benedict-of-nursia",
+    "years": "date unknown",
+    "why": "Gregory the Great writes that Benedict wrote a rule for his monks, and the Rule's prologue speaks of a school for the service of God. The Cluny charter places its monks under it.",
+    "reference": "Gregory the Great, Dialogues II.36; Benedict, Rule, Prologue; the Cluny charter (see the timeline, periods 4 and 6)."
+   },
+   {
+    "id": "columba",
+    "years": "565, in Bede's table of years",
+    "why": "Bede's table says the priest Columba came to Britain in 565 to teach the Picts and built a monastery on the isle of Hii.",
+    "reference": "Bede, Ecclesiastical History V.24 (see the timeline, period 5)."
+   },
+   {
+    "id": "reccared",
+    "years": "589, the fourth year of his reign",
+    "why": "John of Biclaro writes that the bishops of Spain, Gaul and Galicia met at Toledo at King Reccared's command. There the king handed the synod the written confession of his own conversion and that of the Gothic people.",
+    "reference": "John of Biclaro, Chronicle, year 8 of Maurice, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 20391-20396 (see the timeline, period 4)."
+   },
+   {
+    "id": "gregory-the-great",
+    "years": "596",
+    "why": "Bede writes that Gregory sent Augustine and other monks to the English in 596, and Gregory's Dialogues tell of Benedict and his Rule.",
+    "reference": "Bede, Ecclesiastical History I.23; Gregory the Great, Dialogues II.36 (see the timeline, period 4)."
+   },
+   {
+    "id": "augustine-of-canterbury",
+    "years": "sent 596; arrived 597, in Bede's table",
+    "why": "Bede writes that Pope Gregory sent Augustine and several other monks to preach to the English, and that they reached Britain in 597.",
+    "reference": "Bede, Ecclesiastical History I.23 and V.24 (see the timeline, period 4)."
+   },
+   {
+    "id": "boniface-of-mainz",
+    "years": "in the time of Pope Gregory III, 731 to 741",
+    "why": "Willibald writes that Boniface preached to the Hessians and Thuringians, with many thousands baptized, and that Gregory III sent him an archbishop's pall.",
+    "reference": "Willibald, Life of Boniface 6 (see the timeline, period 5)."
+   },
+   {
+    "id": "francis-of-assisi",
+    "years": "date unknown",
+    "why": "Francis writes in his Testament that the Lord led him among the lepers and began his penance.",
+    "reference": "Francis of Assisi, Testament (see the timeline, period 7)."
+   },
+   {
+    "id": "thomas-aquinas",
+    "years": "date unknown",
+    "why": "Aquinas writes in the Summa of Theology that faith rests on infallible truth, so arguments against it can be answered.",
+    "reference": "Thomas Aquinas, Summa theologiae I, question 1, article 8 (see the timeline, period 7)."
+   },
+   {
+    "id": "jan-hus",
+    "years": "1415",
+    "why": "The nobles of Bohemia and Moravia write to the council in 1415 that it put Hus to a cruel death. They call him a good, just and catholic man. Hus writes in chains that he awaits burning.",
+    "reference": "Palacky, Documenta (see the timeline, period 8)."
+   },
+   {
+    "id": "ignatius-of-loyola",
+    "years": "approved by Paul III in October 1540, Clement XIV writes",
+    "why": "Clement XIV writes that the holy founder of the Company of Jesus instituted it for the salvation of souls and the conversion of heretics and unbelievers. Paul III, he says, approved it in 1540. Pius VII, restoring the Society in 1814, names that founder as Ignatius of Loyola.",
+    "reference": "Clement XIV, Dominus ac Redemptor, cic/texts/clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt lines 962-966, 974-977 (see the timeline, period 9); Pius VII, bull of 1814, the same file, lines 204-206, 452-457 (see the timeline, period 10)."
+   }
+  ]
+ },
+ "legacy": [
+  "The Catholic Church is alive today. The tree names the earlier Roman church of Callistus and Hippolytus as an earlier life of the Catholic Church.",
+  "The Post-Vatican-II Parish Tradition is the living carrier the tree gives for the papal and Tridentine churches on this river.",
+  "The tree records that the Benedictine, Cistercian, Franciscan and Dominican orders and the Society of Jesus are alive today.",
+  "The tree records that the church in Ireland between Whitby and the Anglo-Norman invasion is alive today in the Catholic Church in Ireland.",
+  "The tree records that the Old Catholic Churches are the same church as the Church of Utrecht and continue today in the Union of Utrecht.",
+  "The tree places the Greek Catholic churches that entered union with Rome on the bridge between the Greek East and the Latin West. Among them are the Melkite, Ruthenian and Romanian churches. It places the Catholic church in Africa and Kongo after 1650 on a bridge with the Africa river.",
+  "The tree places the liturgical movement, the Taizé and Iona communities and the Philippine Independent Church on bridges between this river and the Protestant river. The Reformation itself leaves this river in 1517, and the Protestant river has its own card."
+ ],
+ "uncertain": [
+  "Where the river begins. The map sets its first tradition at about 200 only to place it there. The first dated line on this card is Jerome's note on Tertullian, and no old source on this card tells how the first Latin-speaking churches began.",
+  "Years from modern summaries and editors. Hefele gives 1 August 314 for Arles, and 343 or 344 for Sardica, where Socrates and Sozomen give 347. Creighton gives 1378 to 1418 for the Great Schism. Editors' headings and notes give 376 or 377 for Jerome's letter and 800 for the crowning of Charles. They give 731 to 741 for Gregory III and 2 September 1415 for the Bohemian nobles' letter. A margin note in one copy of the Cluny charter gives 910.",
+  "Whose voices carry the sweep. The card has no Catholic historian writing after 1912, and none for the 17th and 18th centuries. Alzog, Hefele and the Catholic Encyclopedia are Catholic accounts; Milman and Creighton are Anglican.",
+  "The Roman primacy. Alzog reads the early evidence as Rome's recognized primacy. Cyprian's quarrel with Stephen over baptism is on this card in Cyprian's own words, and the two do not agree on how far Rome's authority went.",
+  "Parties' accounts. Optatus writes against the Donatists, Eusebius against Novatus, and Clement XIV gives his own reasons for suppressing the Society of Jesus. The other sides are not on this card.",
+  "What the card leaves out. It has no dated line for Gregory VII and the Investiture quarrel, the break with the Greek East in 1054, the fourth Lateran council or the Avignon popes. It has none for the missions in the Americas, the French Revolution or the Second Vatican Council.",
+  "Latin North Africa. Cyprian, Augustine and the Donatists are on this river. The Conference of Carthage in 411, Victor of Vita and Fulgentius of Ruspe sit on the Africa river, and the card has no dated line for them.",
+  "The Protestant crossing. The card marks 1517 and tells nothing of the Protestant river. The tree also carries links from this river to Protestant entries, such as the Hussites to Lutheran Wittenberg."
+ ],
+ "briefSources": [
+  {
+   "title": "Lives of Illustrious Men and other works, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Jerome, Gennadius and others",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Apology and other works, in English (Ante-Nicene Fathers)",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "Church History, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Letters, in English (Ante-Nicene Fathers)",
+   "author": "Cyprian of Carthage",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Acts of the Proconsul, in Latin (Hartel)",
+   "author": "the court record",
+   "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt"
+  },
+  {
+   "title": "Against the Donatists, in English",
+   "author": "Optatus of Milevis",
+   "file": "cic/texts/optatus_against-the-donatists.txt"
+  },
+  {
+   "title": "Acts of the Councils of Sardica and Chalcedon, in English (Nicene and Post-Nicene Fathers)",
+   "author": "the councils",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  },
+  {
+   "title": "Life of Ambrose, in Latin and English",
+   "author": "Paulinus of Milan",
+   "file": "cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt"
+  },
+  {
+   "title": "Principal Works, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Jerome",
+   "file": "cic/texts/npnf206_jerome-principal-works.xml"
+  },
+  {
+   "title": "Retractations, in Latin",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/augustine_retractationes-lat_knoll-csel36.txt"
+  },
+  {
+   "title": "History of the Franks, selections, in English",
+   "author": "Gregory of Tours",
+   "file": "cic/texts/gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+  },
+  {
+   "title": "Dialogues, in English",
+   "author": "Gregory the Great",
+   "file": "cic/texts/gregory-great_dialogues_gardner1911.txt"
+  },
+  {
+   "title": "Rule of Saint Benedict, in English",
+   "author": "Benedict of Nursia",
+   "file": "cic/texts/benedict_rule-of-saint-benedict_gasquet1925.txt"
+  },
+  {
+   "title": "Chronicle, in Latin (Mommsen)",
+   "author": "John of Biclaro",
+   "file": "cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt"
+  },
+  {
+   "title": "Acts of the Third Council of Toledo, in Latin",
+   "author": "the council",
+   "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt"
+  },
+  {
+   "title": "Ecclesiastical History of the English People, in English (Giles)",
+   "author": "Bede",
+   "file": "cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt"
+  },
+  {
+   "title": "Life of Saint Boniface, in English",
+   "author": "Willibald",
+   "file": "cic/texts/willibald_life-of-saint-boniface_robinson1916.txt"
+  },
+  {
+   "title": "Royal Frankish Annals, in Latin (Kurze)",
+   "author": "the annalists",
+   "file": "cic/texts/annales-regni-francorum_kurze1895.txt"
+  },
+  {
+   "title": "Charters of Cluny, volume 1, in Latin and French",
+   "author": "Cluny",
+   "file": "cic/texts/cluny_recueil-des-chartes-t1-802-954-lat-fra_bernard-bruel1876.txt"
+  },
+  {
+   "title": "The First Crusade: Accounts of Eyewitnesses and Participants, in English",
+   "author": "Fulcher of Chartres and others",
+   "file": "cic/texts/krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt"
+  },
+  {
+   "title": "Writings of Saint Francis, in English",
+   "author": "Francis of Assisi",
+   "file": "cic/texts/francis-assisi_writings-of-saint-francis_robinson1906.txt"
+  },
+  {
+   "title": "Summa theologiae, Part 1, in Latin (Leonine edition)",
+   "author": "Thomas Aquinas",
+   "file": "cic/texts/thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+  },
+  {
+   "title": "Documenta Magistri Joannis Hus, in Latin",
+   "author": "Jan Hus and others",
+   "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt"
+  },
+  {
+   "title": "Works of Martin Luther, volume 1, in English",
+   "author": "Martin Luther",
+   "file": "cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt"
+  },
+  {
+   "title": "Canons and Decrees of the Council of Trent, in English",
+   "author": "the council",
+   "file": "cic/texts/council-of-trent_canons-and-decrees_waterworth1848.txt"
+  },
+  {
+   "title": "Bulls for the Suppression and Re-establishment of the Jesuits, in English and Latin",
+   "author": "Clement XIV and Pius VII",
+   "file": "cic/texts/clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt"
+  },
+  {
+   "title": "Life and Letters of Saint Francis Xavier, volume 2, in English",
+   "author": "Francis Xavier",
+   "file": "cic/texts/francis-xavier_life-and-letters-v2_coleridge1872.txt"
+  },
+  {
+   "title": "Constitution Unigenitus, in Latin and English",
+   "author": "Clement XI",
+   "file": "cic/texts/clement-xi_unigenitus-lat-eng_1713.txt"
+  },
+  {
+   "title": "Acts and Decrees of the Vatican Council, in Latin",
+   "author": "the council",
+   "file": "cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt"
+  },
+  {
+   "title": "Declarations and Letters on the Vatican Decrees, in English",
+   "author": "Ignaz von Dollinger",
+   "file": "cic/texts/dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt"
+  },
+  {
+   "title": "The encyclical Pascendi, in English, printed in The Programme of Modernism (1908)",
+   "author": "Pius X",
+   "file": "cic/texts/modernists_programme-of-modernism-with-pascendi_tyrrell1908.txt"
+  },
+  {
+   "title": "Acta Apostolicae Sedis, volume 2 (1910), in Latin",
+   "author": "the Holy See",
+   "file": "cic/texts/acta-apostolicae-sedis_v2-lat_1910.txt"
+  },
+  {
+   "title": "Acta Apostolicae Sedis, volume 20 (1928), in Latin",
+   "author": "the Holy See",
+   "file": "cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Handbook of Church History",
+   "author": "Hubert Jedin (editor)",
+   "year": "1965 to 1981",
+   "note": "A Catholic history of the church in ten volumes, from its beginnings to the late twentieth century."
+  },
+  {
+   "title": "A History of the Church",
+   "author": "Philip Hughes",
+   "year": "1934 to 1947",
+   "note": "A Catholic history of the church from its origins to the Reformation."
+  },
+  {
+   "title": "Western Society and the Church in the Middle Ages",
+   "author": "R. W. Southern",
+   "year": "1970",
+   "note": "The medieval Latin church in its social setting, by an English medieval historian."
+  },
+  {
+   "title": "The Early Church",
+   "author": "Henry Chadwick",
+   "year": "1967",
+   "note": "The church from the apostolic age to about 600."
+  },
+  {
+   "title": "Saints and Sinners: A History of the Popes",
+   "author": "Eamon Duffy",
+   "year": "1997",
+   "note": "A history of the papacy from Peter to the present."
+  },
+  {
+   "title": "A Concise History of the Catholic Church",
+   "author": "Thomas Bokenkotter",
+   "year": "2004, revised edition",
+   "note": "A one-volume Catholic survey from the apostles to the modern church."
+  },
+  {
+   "title": "History of the Church of Christ",
+   "author": "Henri Daniel-Rops",
+   "year": "1957 to 1967",
+   "note": "A Catholic history in many volumes, from the origins to the twentieth century."
+  },
+  {
+   "title": "The First Thousand Years: A Global History of Christianity",
+   "author": "Robert Louis Wilken",
+   "year": "2012",
+   "note": "A history of the first thousand years of the church, East and West."
+  },
+  {
+   "title": "The Christian Tradition: A History of the Development of Doctrine",
+   "author": "Jaroslav Pelikan",
+   "year": "1971 to 1989",
+   "note": "A five-volume history of the church's teaching, with volumes on the Latin West."
+  },
+  {
+   "title": "Manual of Universal Church History",
+   "author": "Johann Alzog",
+   "year": "1874 to 1878",
+   "note": "A Catholic handbook, read for its Trent and Roman-primacy pages; the card names the pages."
+  },
+  {
+   "title": "History of Latin Christianity",
+   "author": "Henry Hart Milman",
+   "year": "1855; third edition 1872",
+   "note": "An Anglican history of the Latin church to Nicholas V; read for its Preface."
+  },
+  {
+   "title": "History of the Papacy during the Period of the Reformation",
+   "author": "Mandell Creighton",
+   "year": "1882",
+   "note": "An Anglican history of the papacy from the Great Schism; read for its Preface."
+  },
+  {
+   "title": "History of the Councils of the Church",
+   "author": "Karl Joseph von Hefele",
+   "year": "1872 to 1896",
+   "note": "A Catholic history of the councils to 787, in the English translation held by the Library."
+  },
+  {
+   "title": "The Catholic Encyclopedia",
+   "author": "Charles G. Herbermann and others",
+   "year": "1907 to 1914",
+   "note": "A Catholic reference work; the card cites two entries by their authors."
+  }
+ ]
+}

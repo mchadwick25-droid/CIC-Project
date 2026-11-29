@@ -1,0 +1,251 @@
+{
+ "id": "river-syriac-east",
+ "lane": 1,
+ "era": 1,
+ "title": "Syriac East",
+ "dates": "From about 172 to 312",
+ "datesNote": "Tatian's break with the church, which Eusebius's Chronicle sets in the twelfth year of Marcus Aurelius, about 172, is the first dated line on the river. The first dated line at Edessa is the flood that the Chronicle of Edessa sets in the year 513 of the Greeks, about 201. The map's start for the Edessa tradition, 200, only places it. The era's end in 312 is the map's.",
+ "shortDescription": "In this era the Syriac East river carries the Christians of Edessa, a city ruled by kings, whose church a flood destroyed about 201. It also carries Tatian, a teacher who wove the four Gospels into one book.",
+ "timeline": [
+  {
+   "when": "Before the record is clear",
+   "headline": "What the founding stories say",
+   "witness": "Eusebius of Caesarea, Church History, and the Doctrine of Addai, a later work",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Abgar, who ruled the nations beyond the Euphrates, was ill with a disease no human skill could cure. Hearing of Jesus, he sent a message asking him to heal him.",
+     "reference": "Eusebius, Church History I.13.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9467-9472",
+     "note": "Eusebius tells it in his own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Jesus answered with a letter. In it he said he would send one of his disciples to cure the king, and promised salvation to the king and all his house.",
+     "reference": "Eusebius, Church History I.13.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9474-9478"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that after Jesus rose and went up into heaven, Thomas, one of the twelve apostles, sent Thaddeus, one of the seventy disciples, to Edessa to preach.",
+     "reference": "Eusebius, Church History I.13.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9480-9496; I.13.10, lines 9594-9601",
+     "note": "In the account Eusebius copies, Judas, who was also called Thomas, sends Thaddeus, an apostle, one of the Seventy."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says he took the letters from the archives of Edessa, where the registers hold the acts of Abgar, and translated them word for word from the Syriac.",
+     "reference": "Eusebius, Church History I.13.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9498-9500, 9519-9524",
+     "note": "He gives the king's letter and Jesus's answer in full, at I.13.6-9, lines 9551-9593."
+    },
+    {
+     "when": "in the three hundred and fortieth year",
+     "text": "In the account Eusebius copies, Thaddeus lodges with Tobias and heals Abgar by laying his hand on him. Abgar then orders the citizens to gather to hear Thaddeus preach.",
+     "reference": "Eusebius, Church History I.13.11-20, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9631, 9679-9681, 9767-9772",
+     "note": "The healing is told in the account's own voice. The year ends the account in Eusebius's copy and does not name the era it counts from."
+    },
+    {
+     "when": "in the three hundred and forty-third year of the kingdom of the Greeks",
+     "text": "The Doctrine of Addai tells the story at greater length. In the reign of Tiberius, it says, King Abgar, son of Ma'nu, sent a letter to Jesus at Jerusalem. After the ascension, Judas Thomas sent Addai, one of the seventy-two apostles, to Abgar.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 23, 25, 29",
+     "note": "A later work. Eusebius's copy gives the three hundred and fortieth year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine of Addai says Addai built a church in Edessa and churches in the villages around it, and appointed deacons and elders in them. Before he died, it says, he put Aggai in his place, made Palut an elder and Abshelama a deacon.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 75",
+     "note": "The work gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine says that years after Abgar's death one of his sons asked Aggai for gold headbands. Aggai refused, and the son had his legs broken as he sat expounding in the church. Aggai died before he could lay his hand on Palut.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 87-89",
+     "note": "The work gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "Palut goes to Antioch. Serapion, its bishop, gives him the hand of the priesthood, the laying on of hands that makes a priest. The Doctrine says Serapion had received it from Zephyrinus, bishop of Rome.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 89",
+     "note": "The work gives no year."
+    }
+   ]
+  },
+  {
+   "when": "About 154",
+   "headline": "Bardesanes is born, and later writes in Syriac",
+   "witness": "The Chronicle of Edessa, whose last entries fall under the emperor Justinian, for his birth; Eusebius of Caesarea, Church History, for his writings",
+   "lines": [
+    {
+     "when": "in the year 465 of the Greeks, about 154",
+     "text": "Bardesanes is born.",
+     "reference": "Chronicle of Edessa 6, cic/texts/chronicle-of-edessa_cowper.txt line 49",
+     "note": "The Chronicle names the month Tammuz. Counted from the start of the era of the Greeks, in 312 BC."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Bardesanes, a most able man and a most skillful disputant in the Syriac tongue, wrote dialogues against the followers of Marcion and others, in his own language. His pupils, Eusebius says, translated them into Greek.",
+     "reference": "Eusebius, Church History IV.30.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26525-26527, 26633-26639",
+     "note": "Eusebius also says Bardesanes first followed Valentinus and afterward refuted him (IV.30.3, lines 26652-26656)."
+    }
+   ]
+  },
+  {
+   "when": "About 172",
+   "headline": "Tatian leaves the church and weaves the four Gospels into one",
+   "witness": "Tatian himself; Irenaeus, his opponent, writing not long after; Eusebius and Epiphanius, who wrote later",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Tatian says he was born in the land of the Assyrians. He was first taught in the doctrines of the Greeks, he says, and afterward in the faith he now proclaims.",
+     "reference": "Tatian, Address to the Greeks 42, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7457-7464"
+    },
+    {
+     "when": "after Justin's death",
+     "text": "He leaves the church. Irenaeus says pride in being a teacher lifted him up, and he set up a school of his own.",
+     "reference": "Irenaeus, Against Heresies I.28.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33664-33668",
+     "note": "The motive is his opponent's judgment."
+    },
+    {
+     "when": "the twelfth year of Marcus Aurelius, about 172",
+     "text": "Eusebius's Chronicle names Tatian a heretic, one judged to have left the church's faith for a teaching of his own.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42910-42912 and 43059-43060"
+    },
+    {
+     "when": "after Justin's death",
+     "text": "He crosses from Rome to the East and sets up his school first in Mesopotamia, the land between the rivers.",
+     "reference": "Epiphanius, Panarion 46.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 15997-16002",
+     "note": "Of the old sources held here, only Epiphanius names the place. He wrote about two centuries later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tatian puts together a combination and collection of the Gospels and names it the Diatessaron, Greek for through four. Eusebius, writing about 150 years later, says some still have it.",
+     "reference": "Eusebius, Church History IV.29.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26424-26433 and 26479"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine of Addai, Edessa's founding story, pictures a great crowd gathering each day for prayer and for the reading of the Old and New Testament and of the Diatessaron.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 65, with the editor's note on the word, line 219",
+     "note": "A later work, set in the time of the apostles."
+    }
+   ]
+  },
+  {
+   "when": "About 201",
+   "headline": "A flood at Edessa destroys the Christians' church",
+   "witness": "The Chronicle of Edessa, whose last entries fall under the emperor Justinian",
+   "lines": [
+    {
+     "when": "November of the year 513 of the Greeks, in the reign of Severus, about 201",
+     "text": "After a great and violent rain in the night, the river breaks down Edessa's western wall. King Abgar watches the water by torchlight from a tower. The flood overthrows his palace, destroys the temple of the church of the Christians, and kills more than two thousand people, many of them asleep.",
+     "reference": "Chronicle of Edessa 8, cic/texts/chronicle-of-edessa_cowper.txt line 53",
+     "note": "Counted from the start of the era of the Greeks, in 312 BC."
+    },
+    {
+     "when": "at the time",
+     "text": "The city's scribes record the flood and the king's command, and the keepers of the archives store the record.",
+     "reference": "Chronicle of Edessa 8, cic/texts/chronicle-of-edessa_cowper.txt line 59"
+    }
+   ]
+  }
+ ],
+ "legacy": [
+  "Theodoret, bishop of Cyrrhus, says he found more than two hundred copies of Tatian's one-book Gospel held in honor in his churches. He put them all away and brought in the Gospels of the four evangelists.",
+  "The Diatessaron survives in an Arabic copy made from Syriac, which names itself the Gospel that Tatianus compiled.",
+  "The tree lists a later entry, The Sayfo & the Syriac Diaspora, dated from 1915, as the one that carries the Edessa and Nisibis tradition today."
+ ],
+ "uncertain": [
+  "How it began. Eusebius says Thomas sent Thaddeus to Edessa, and he gives the king's letter to Jesus and Jesus's answer as copied from Edessa's archives. The Doctrine of Addai, a later work, tells it with the preacher called Addai. Both tellings come from Edessa's own account, and no source held here tells it from outside.",
+  "The year of the founding story. Eusebius's copy ends with the three hundred and fortieth year and does not name the era. The Doctrine of Addai gives the three hundred and forty-third year of the kingdom of the Greeks, in the reign of Tiberius. Neither gives a year in our counting.",
+  "The year of the flood. The Chronicle of Edessa sets it in November of the year 513 of the Greeks, which is 201. A note in the file says Dionysius places the flood in 216.",
+  "When Bardesanes lived. The Chronicle of Edessa gives his birth in the year 465 of the Greeks. A note in the file says another list of the Chronicle has him famous in the year 479.",
+  "Where Tatian taught. Only Epiphanius, writing about two centuries later, says he crossed to the East and set up his school in Mesopotamia. No old source held here says whether he broke with the church at Rome or in the East.",
+  "Where the Diatessaron was read. Only Edessa's late founding story, the Doctrine of Addai, pictures Edessa's people reading it. The word is a reading of its manuscripts: the first editor guessed it, and the St Petersburg manuscript confirms the guess.",
+  "The thin record. The sources held here say little of the churches of this river between about 201 and 312."
+ ],
+ "briefSources": [
+  {
+   "title": "Church History, Book I on the letters of Abgar and Jesus, Book IV on Tatian and Bardesanes",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "The Doctrine of Addai",
+   "file": "cic/texts/addai_doctrine-of-addai.txt"
+  },
+  {
+   "title": "The Chronicle of Edessa",
+   "file": "cic/texts/chronicle-of-edessa_cowper.txt"
+  },
+  {
+   "title": "Address to the Greeks",
+   "author": "Tatian",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Against Heresies, Book I, chapter 28",
+   "author": "Irenaeus of Lyon",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Panarion 46, on Tatian",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "Compendium of Heretical Fables I.20, on the Diatessaron",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt"
+  },
+  {
+   "title": "The Diatessaron, from the Arabic",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "The Doctrine of Addai, the Apostle, with an English translation and notes",
+   "author": "George Phillips (ed. and tr.)",
+   "year": "1876",
+   "publisher": "Trubner & Co.",
+   "note": "The English translation of the Doctrine of Addai held here, with the editor's notes on the Syriac."
+  },
+  {
+   "title": "Selections from the Syriac, No. 1: The Chronicle of Edessa",
+   "author": "B. H. Cowper (tr.)",
+   "publisher": "Journal of Sacred Literature",
+   "note": "The English translation of the Chronicle of Edessa held here, with Assemani's introduction and notes."
+  },
+  {
+   "title": "The Church History of Eusebius (Nicene and Post-Nicene Fathers, second series, volume 1)",
+   "author": "Arthur Cushman McGiffert (tr.)",
+   "year": "1890",
+   "note": "English translation of Eusebius's Church History, held here, with the letters of Abgar and Jesus in book 1, chapter 13."
+  },
+  {
+   "title": "Fathers of the Second Century (Ante-Nicene Fathers, volume 2)",
+   "author": "Alexander Roberts and James Donaldson (ed.), J. E. Ryland (tr. of Tatian)",
+   "year": "1885",
+   "note": "English translation of Tatian's Address to the Greeks."
+  },
+  {
+   "title": "The Diatessaron of Tatian (Ante-Nicene Fathers, volume 9)",
+   "author": "Hope W. Hogg (tr.)",
+   "year": "1896",
+   "note": "English translation of the Arabic Diatessaron."
+  },
+  {
+   "title": "Eusebii Pamphili Chronici canones latine vertit, adauxit, ad sua tempora produxit S. Eusebius Hieronymus",
+   "author": "J. K. Fotheringham (ed.)",
+   "year": "1923",
+   "note": "Jerome's Latin of Eusebius's Chronicle, with the entry for Tatian under the twelfth year of Marcus Aurelius."
+  },
+  {
+   "title": "Epiphanius, zweiter Band: Panarion haer. 34-64 (Die griechischen christlichen Schriftsteller 31)",
+   "author": "Karl Holl (ed.)",
+   "year": "1922",
+   "note": "The Greek text of Panarion 46, on Tatian."
+  }
+ ]
+}

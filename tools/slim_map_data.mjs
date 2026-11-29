@@ -108,8 +108,10 @@ export function slimMap(html, config = loadConfig()) {
   const slimData = {};
   const entries = {};
   const edgesDetail = {};
+  const rivers = {};
   const moveSpec = buildSpec(config.movements.keep);
   const edgeSpec = buildSpec(config.edges.keep);
+  const riverSpec = buildSpec(config.riverCards.keep);
   const hashes = Object.entries(config.movements.hash || {});
   for (const [key, value] of Object.entries(data)) {
     if (config.wholeSections.includes(key)) slimData[key] = value;
@@ -128,15 +130,23 @@ export function slimMap(html, config = loadConfig()) {
         if (r !== undefined) edgesDetail[e.id] = r;
         return s;
       });
+    } else if (key === 'riverCards') {
+      slimData.riverCards = value.map((c) => {
+        if (typeof c.id !== 'string' || !/^[\w-]+$/.test(c.id)) throw new Error('a river card has no usable id');
+        if (rivers[c.id]) throw new Error(`two river cards share the id ${c.id}`);
+        const [s, r] = split(c, riverSpec);
+        rivers[c.id] = { id: c.id, ...(r || {}) };
+        return s;
+      });
     } else throw new Error(`"${key}" is in the data but in none of the field lists`);
   }
   if (html.split(SLIM_FLAG[0]).length !== 2) throw new Error(`the page must hold "${SLIM_FLAG[0]}" exactly once`);
   const slimHtml = (html.slice(0, start) + JSON.stringify(slimData) + html.slice(end)).replace(SLIM_FLAG[0], SLIM_FLAG[1]);
-  return { html: slimHtml, entries, edgesDetail, data, slimData };
+  return { html: slimHtml, entries, edgesDetail, rivers, data, slimData };
 }
 
 // Puts the original data back together from the three parts (the check that nothing is lost).
-export function rebuild(slimData, entries, edgesDetail, config = loadConfig()) {
+export function rebuild(slimData, entries, edgesDetail, rivers, config = loadConfig()) {
   const hashKeys = Object.keys(config.movements.hash || {});
   const out = { ...slimData };
   out.movements = slimData.movements.map((s) => {
@@ -146,6 +156,12 @@ export function rebuild(slimData, entries, edgesDetail, config = loadConfig()) {
     return merge(base, Object.keys(rest).length ? rest : undefined);
   });
   out.edges = slimData.edges.map((e) => merge(e, edgesDetail[e.id]));
+  if (slimData.riverCards) {
+    out.riverCards = slimData.riverCards.map((s) => {
+      const { id, ...rest } = rivers[s.id];
+      return merge(s, Object.keys(rest).length ? rest : undefined);
+    });
+  }
   return out;
 }
 
@@ -157,6 +173,8 @@ function stats(result) {
     pageBytes: Buffer.byteLength(result.html),
     pageGzipBytes: gz(result.html),
     entryCount: sizes.length,
+    riverCount: Object.keys(result.rivers).length,
+    riverMaxBytes: Math.max(0, ...Object.values(result.rivers).map((c) => Buffer.byteLength(JSON.stringify(c)))),
     entryMedianBytes: sizes[Math.floor(sizes.length / 2)],
     entryMaxBytes: sizes[sizes.length - 1],
     edgesDetailBytes: Buffer.byteLength(detail),
@@ -168,9 +186,13 @@ function stats(result) {
 export function writeSlimMap(result, outDir, clean = true) {
   if (clean) fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(path.join(outDir, 'data', 'entries'), { recursive: true });
+  fs.mkdirSync(path.join(outDir, 'data', 'rivers'), { recursive: true });
   fs.writeFileSync(path.join(outDir, 'index.html'), result.html);
   for (const [id, entry] of Object.entries(result.entries)) {
     fs.writeFileSync(path.join(outDir, 'data', 'entries', `${id}.json`), JSON.stringify(entry));
+  }
+  for (const [id, card] of Object.entries(result.rivers)) {
+    fs.writeFileSync(path.join(outDir, 'data', 'rivers', `${id}.json`), JSON.stringify(card));
   }
   fs.writeFileSync(path.join(outDir, 'data', 'edges-detail.json'), JSON.stringify(result.edgesDetail));
 }
@@ -182,7 +204,7 @@ function main() {
   writeSlimMap(result, outDir);
   const s = stats(result);
   console.log(`slim map: page ${(s.pageBytes / 1e6).toFixed(2)} MB (${(s.pageGzipBytes / 1e6).toFixed(2)} MB compressed), ` +
-    `${s.entryCount} entry files (median ${(s.entryMedianBytes / 1e3).toFixed(1)} KB, largest ${(s.entryMaxBytes / 1e3).toFixed(1)} KB), ` +
+    `${s.entryCount} entry files, ${s.riverCount} river card files (largest ${(s.riverMaxBytes / 1e3).toFixed(1)} KB) (median ${(s.entryMedianBytes / 1e3).toFixed(1)} KB, largest ${(s.entryMaxBytes / 1e3).toFixed(1)} KB), ` +
     `link details ${(s.edgesDetailBytes / 1e6).toFixed(2)} MB (${(s.edgesDetailGzipBytes / 1e6).toFixed(2)} MB compressed), in ${path.relative(ROOT, outDir)}/`);
 }
 

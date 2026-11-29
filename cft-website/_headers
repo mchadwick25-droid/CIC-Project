@@ -17,6 +17,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
 
+/data/rivers/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
 /data/search/*
   ! Cache-Control
   Cache-Control: public, max-age=0, must-revalidate
