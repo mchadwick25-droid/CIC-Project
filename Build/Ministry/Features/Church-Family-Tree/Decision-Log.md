@@ -6752,3 +6752,12 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 3. No dollar caps on batch sessions. The process keeps the tokens down. Recording runs keep their credit caps (Stage Two Kit, section 4).
 4. The project manager watches a session by its numbers alone (cost and context), never by reading its transcript. Lives: `Brief-Kit/roles/project-manager.md`, Staying small.
 5. The tree goes live on each merge into `main`. The project manager and the batch sessions do not touch Church in Conversation or its `live` branch. Lives: `Brief-Kit/roles/project-manager.md`; `Brief-Kit/Launch_Template.md`, Release.
+
+## 2026-11-29 — The thread's context line is 200,000 tokens (Mark)
+
+**Why.** The 60,000-token line sat below what a session holds before its first step. A fresh session measured about 65,000 tokens before any work (Claude's own instructions, the tools and `CLAUDE.md`), so every batch session crossed the line at once and handed over or reported without cause. The real limit is 1,000,000 tokens. The fresh session at each of Mark's stops, ruled the same day, is what keeps a batch from growing as batch 14 did; the line is the backstop for a coordinating thread that reads what it should not.
+
+**Decided (Mark, 2026-11-29).** "yes make it 200,000".
+
+1. Within a stage, the thread's context line is 200,000 tokens; at that line it hands over to a fresh session from the README. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph; `Brief-Kit/Launch_Template.md`.
+2. The project manager reports a session past 200,000 tokens to Mark and stops nothing. Lives: `PM-Status.md`, How the work runs now.

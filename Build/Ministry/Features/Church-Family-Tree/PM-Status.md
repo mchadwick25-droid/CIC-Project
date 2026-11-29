@@ -5,7 +5,7 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 ## How the work runs now
 
 - Each batch runs one stage per session, ending at each of Mark's stops (Decision-Log, "A fresh batch session at each of Mark's stops; no dollar caps; the tree leaves Church in Conversation alone", 2026-11-29). There are no dollar caps on batch sessions. Recording runs keep their credit caps.
-- The project manager watches a session by its numbers alone: `get_session` gives its cost (`usage.cost_usd`) and context (`context_usage.used_tokens`). It never reads a session's transcript. It reports a session past 60,000 tokens to Mark and stops nothing.
+- The project manager watches a session by its numbers alone: `get_session` gives its cost (`usage.cost_usd`) and context (`context_usage.used_tokens`). It never reads a session's transcript. It reports a session past 200,000 tokens to Mark and stops nothing.
 - Mark works directly with each batch session. The project manager sends it nothing unless he asks.
 - The tree goes live when a pull request merges into `main` and the Cloudflare deploy succeeds. Church in Conversation and its `live` branch are not touched.
 - The container cannot fetch churchfamilytree.com. Mark checks the site by eye.
