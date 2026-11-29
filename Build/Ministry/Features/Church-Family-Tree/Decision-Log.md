@@ -6773,3 +6773,7 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 3. The heart is no longer a stop. It is set in the outline at target and shown on the finished-drafts page; a change he asks for there goes back to research. Lives: `Brief-Kit/Kit.md`, Part 3, step 1; `Brief-Kit/kinds/era.md`, Length.
 4. The project manager starts the next batch from the era plan Mark approved, his words quoted, and brings a batch to him first only where it departs from that plan or no plan covers it. Lives: `Brief-Kit/roles/project-manager.md`, What you do, items 1 and 4.
 5. This replaces item 1 of "A fresh batch session at each of Mark's stops" (2026-11-29) as to the number of stops. A fresh session still follows each stop, and the 200,000-token line holds between stops.
+
+## 2026-11-29 — Per-card 64 KB test limit removed (Mark)
+
+**Decided (Mark, 2026-11-29).** "Who said it must be under 64 kb that's crap made up stuff to make things harder stop going that"; asked whether to remove or raise the limit, "Yes". The per-card 64 KB assertion in `tools/tests/slim_map_data.test.mjs` is removed. No earlier entry records Mark ruling on it. The page (1.6 MB) and link-details (1.6 MB) budgets and the entry-count check stay.
