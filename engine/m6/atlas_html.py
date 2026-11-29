@@ -223,13 +223,34 @@ def read_eras(path) -> list[dict]:
     return json.loads(text[arr_start:arr_end])
 
 
-def _write_array(path, key: str, value: list) -> bool:
+def read_river_cards(path) -> list[dict]:
+    """The embedded riverCards array; a page that does not hold the key yet holds none."""
     text = open(path, encoding="utf-8").read()
-    arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
+    try:
+        arr_start, arr_end = _find_array_span(text, '"riverCards":', from_const_data=True)
+    except ValueError:
+        return []
+    return json.loads(text[arr_start:arr_end])
+
+
+def _write_array(path, key: str, value: list, after: str | None = None) -> bool:
+    """Replaces the embedded `key` array with `value`. A key the file does not hold yet is
+    inserted straight after the `after` array, as the census orders its top-level keys."""
+    original = text = open(path, encoding="utf-8").read()
+    try:
+        arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
+    except ValueError:
+        if after is None or not value:
+            return False
+        _, after_end = _find_array_span(text, f'"{after}":', from_const_data=True)
+        after_start = text.rfind("\n", 0, text.find(f'"{after}":', text.find("const DATA"))) + 1
+        indent = " " * (len(text[after_start:]) - len(text[after_start:].lstrip()))
+        text = text[:after_end] + f',\n{indent}"{key}": []' + text[after_end:]
+        arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
     line_start = text.rfind("\n", 0, arr_start) + 1
     base_indent = len(text[line_start:arr_start]) - len(text[line_start:arr_start].lstrip())
     new_text = text[:arr_start] + _reindent(value, base_indent) + text[arr_end:]
-    if new_text == text:
+    if new_text == original:
         return False
     open(path, "w", encoding="utf-8").write(new_text)
     return True
@@ -243,6 +264,12 @@ def write_edges(path, edges: list[dict]) -> bool:
 def write_eras(path, eras: list[dict]) -> bool:
     """Replaces the embedded eras array with `eras`. Returns True if the file changed."""
     return _write_array(path, "eras", eras)
+
+
+def write_river_cards(path, cards: list[dict]) -> bool:
+    """Replaces the embedded riverCards array with `cards`, adding the key after eras if the file
+    lacks it. Returns True if the file changed."""
+    return _write_array(path, "riverCards", cards, after="eras")
 
 
 def write_roster(path, movements: list[dict]) -> bool:

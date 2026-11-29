@@ -9,7 +9,7 @@ from pathlib import Path
 from engine.m1.registry import load_registry
 
 from . import atlas_html
-from .census_atlas_sync import edges_out_of_sync, eras_out_of_sync, sync_atlas, sync_roster
+from .census_atlas_sync import edges_out_of_sync, eras_out_of_sync, river_cards_out_of_sync, sync_atlas, sync_roster
 from .census_sync import sync_census
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -75,10 +75,11 @@ def cmd_atlas_sync(args: argparse.Namespace) -> int:
     if updates:
         atlas_html.apply_movement_updates(ATLAS_PATH, updates)
     eras_changed = atlas_html.write_eras(ATLAS_PATH, census.get("eras", []))
+    river_cards_changed = atlas_html.write_river_cards(ATLAS_PATH, census.get("riverCards", []))
     edges_changed = atlas_html.write_edges(ATLAS_PATH, census.get("edges", []))
-    print(json.dumps({"changed": bool(added or removed or changes) or eras_changed or edges_changed,
+    print(json.dumps({"changed": bool(added or removed or changes) or eras_changed or river_cards_changed or edges_changed,
                       "added": added, "removed": removed, "eras_changed": eras_changed,
-                      "edges_changed": edges_changed, "changes": _summarize_changes(changes)}, indent=2))
+                      "river_cards_changed": river_cards_changed, "edges_changed": edges_changed, "changes": _summarize_changes(changes)}, indent=2))
     return 0
 
 
@@ -88,12 +89,13 @@ def cmd_atlas_check(args: argparse.Namespace) -> int:
     _, added, removed = sync_roster(census, atlas_movements)
     _, changes = sync_atlas(census, atlas_movements)
     eras_differ = eras_out_of_sync(census, atlas_html.read_eras(ATLAS_PATH))
+    river_cards_differ = river_cards_out_of_sync(census, atlas_html.read_river_cards(ATLAS_PATH))
     edges_differ = edges_out_of_sync(census, atlas_html.read_edges(ATLAS_PATH))
     if args.edges_only:
-        added, removed, changes, eras_differ = [], [], [], False
-    passed = not (added or removed or changes or eras_differ or edges_differ)
+        added, removed, changes, eras_differ, river_cards_differ = [], [], [], False, False
+    passed = not (added or removed or changes or eras_differ or river_cards_differ or edges_differ)
     print(json.dumps({"pass": passed, "added": added, "removed": removed, "eras_differ": eras_differ,
-                      "edges_differ": edges_differ, "changes": _summarize_changes(changes)}, indent=2))
+                      "river_cards_differ": river_cards_differ, "edges_differ": edges_differ, "changes": _summarize_changes(changes)}, indent=2))
     return 0 if passed else 1
 
 

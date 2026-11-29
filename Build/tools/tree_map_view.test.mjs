@@ -423,3 +423,56 @@ for (const [label, opts] of SCREENS) {
     await ctx.close();
   });
 }
+++ b/Build/tools/tree_map_view.test.mjs
+
+// A river's name on the map opens its card: the stored card's sections, the direct line one step each way, the
+// traditions, the links that cross the river, and a plain panel for a river with no stored card.
+const riverCard = JSON.parse(fs.readFileSync(path.join(root, 'cic-website', 'data', 'world-census.json'), 'utf8')).riverCards[0];
+for (const [label, opts] of SCREENS) {
+  test(`${label}: a river's name opens its card, whose links and folds work`, async () => {
+    const { ctx, page, errors } = await openMap(opts);
+    const click = sel => page.evaluate(s => document.querySelector(s).dispatchEvent(new MouseEvent('click', { bubbles: true })), sel);
+    const title = () => page.evaluate(() => document.querySelector('#panelBody #panelTitle')?.textContent);
+    await click(`.river-name[data-lane="${riverCard.lane}"]`);
+    await page.waitForSelector('#panel.open #panelBody .kindpill');
+    assert.equal(await title(), riverCard.title);
+    assert.equal(await page.textContent('#panelBody .kindpill'), 'A river');
+    assert.equal(await page.textContent('#panelBody .short-desc'), riverCard.shortDescription);
+    const folds = await page.$$eval('#panelBody details.fold > summary h3', hs => hs.map(h => h.textContent));
+    assert.deepEqual(folds, ['Timeline', 'People and stories', 'How it began', 'Connections', 'Legacy and today', 'Open questions', 'Sources']);
+    const fold = await page.$('#panelBody #fold-timeline');
+    assert.equal(await fold.evaluate(d => d.open), false);
+    await page.click('#panelBody #fold-timeline > summary');
+    assert.equal(await fold.evaluate(d => d.open), true);
+    await page.click('#panelBody #fold-timeline > summary');
+    assert.equal(await fold.evaluate(d => d.open), false);
+    // a tradition on the river opens its own card
+    await page.evaluate(() => { document.querySelectorAll('#panelBody details').forEach(d => { d.open = true; }); });
+    await page.click('#panelBody #people-section button.panel-link[data-id]');
+    await page.waitForFunction(t => document.querySelector('#panelBody #panelTitle')?.textContent !== t, riverCard.title);
+    // a link that crosses the river opens the connection
+    await click(`.river-name[data-lane="${riverCard.lane}"]`);
+    await page.waitForSelector('#panelBody .kindpill');
+    await page.evaluate(() => { document.querySelectorAll('#panelBody details').forEach(d => { d.open = true; }); });
+    await page.click('#panelBody #fold-connections button.panel-link[data-edge]');
+    await page.waitForFunction(() => /→|↔/.test(document.querySelector('#panelBody #panelTitle')?.textContent || ''));
+    // the direct line opens the river it leaves, which has no stored card and shows the plain panel
+    await click(`.river-name[data-lane="${riverCard.lane}"]`);
+    await page.waitForSelector('#panelBody .kindpill');
+    await page.click('#panelBody .lineage-line button.panel-link[data-river]');
+    await page.waitForFunction(() => document.querySelector('#panelBody #panelTitle')?.textContent === 'The First Churches');
+    assert.equal(await page.$('#panelBody .kindpill'), null);
+    assert.ok(await page.$('#panelBody ul.voices button.panel-link[data-id]'));
+    // the era card's "Rivers that begin here" opens a river
+    await page.evaluate(() => openEraCard(0));
+    await page.waitForSelector('#panelBody #fold-own');
+    await page.evaluate(() => { document.querySelectorAll('#panelBody details').forEach(d => { d.open = true; }); });
+    const began = await page.$$eval('#panelBody button.panel-link[data-river]', bs => bs.map(b => b.textContent));
+    assert.ok(began.includes(riverCard.title), `Rivers that begin here lists ${riverCard.title}: ${began}`);
+    await page.click(`#panelBody button.panel-link[data-river="${riverCard.lane}"]`);
+    await page.waitForSelector('#panelBody .kindpill');
+    assert.equal(await title(), riverCard.title);
+    assert.deepEqual(errors, []);
+    await ctx.close();
+  });
+}

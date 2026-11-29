@@ -15,5 +15,5 @@
   "edges": {
     "keep": ["id", "from", "to", "type", "confidence", "outcome", "note"]
   },
-  "wholeSections": ["stories", "eras", "meta", "statusMeta"]
+  "wholeSections": ["stories", "eras", "riverCards", "meta", "statusMeta"]
 }

@@ -289,10 +289,10 @@ const isObj = x => x !== null && typeof x === "object" && !Array.isArray(x);
 // The card layout's own fields (Stage Two Kit, sections 1 and 2): a short description of one or two sentences; the short
 // list of old sources the brief draws on, each {title, author?, file?}, a file being one under cic/texts/; the open
 // questions, as plain strings; and the timeline, in periods, each {when, headline, witness?, lines}, every line
-// {when, text, reference, note?}. A person keeps them in card, a council in council, a tradition and an era on the entry.
+// {when, text, reference, note?, confidence?}. A person keeps them in card, a council in council, a tradition and an era on the entry.
 const BRIEF_SOURCE_KEYS = ["title", "author", "file"];
 const PERIOD_KEYS = ["when", "headline", "witness", "lines"];
-const TIMELINE_LINE_KEYS = ["when", "text", "reference", "note"];
+const TIMELINE_LINE_KEYS = ["when", "text", "reference", "note", "confidence"];
 function checkCardLayout(obj, at) {
   if (obj.shortDescription !== undefined && !plain(obj.shortDescription)) errs.push(`${at("shortDescription")} must be a non-empty string`);
   if (obj.briefSources !== undefined) {
@@ -322,6 +322,7 @@ function checkCardLayout(obj, at) {
       Object.keys(l).filter(k => !TIMELINE_LINE_KEYS.includes(k)).forEach(k => errs.push(`${at(`${q}.${k}`)} is not allowed (allowed: ${TIMELINE_LINE_KEYS.join(", ")})`));
       ["when", "text", "reference"].forEach(k => { if (!plain(l[k])) errs.push(`${at(`${q}.${k}`)} must be a non-empty string`); });
       if (l.note !== undefined && !plain(l.note)) errs.push(`${at(`${q}.note`)} must be a non-empty string`);
+      if (l.confidence !== undefined && !CONFIDENCE.has(l.confidence)) errs.push(`${at(`${q}.confidence`)} must be one of the five confidence levels`);
     });
   });
 }
@@ -731,6 +732,71 @@ eraCards.forEach(e => {
   checkModernWorks({ id: `era ${e.num}`, modernWorks: e.modernWorks });
   if (e.quotationOriginals !== undefined) checkQuotationOriginals(e, e.quotationOriginals, e.longDescription, { briefSources: e.briefSources ?? [] }, at);
 });
+
+// --- river cards: a river's whole-river card, stored at the top level of the census ---
+// The page builds the rest of the card (the direct line, how it began, every tradition and person on the lane, the
+// links across it) from the census and its RIVER_ORIGINS record. The title is the page's name for the river (its FAM list).
+const RIVER_CARD_KEYS = ["id", "lane", "title", "dates", "datesNote", "shortDescription", "timeline", "influential", "legacy", "uncertain", "briefSources", "modernWorks"];
+const INFLUENCE_KEYS = ["id", "years", "why", "reference"];
+function checkRiverCards(html) {
+  if (d.riverCards === undefined) return;
+  if (!Array.isArray(d.riverCards)) { errs.push("riverCards: must be a list"); return; }
+  const byId = new Map((d.movements ?? []).map(m => [m.id, m]));
+  const lanes = new Set((d.movements ?? []).filter(m => !m.kind).map(m => m.laneOrder));
+  const names = new Map();
+  if (html !== null) {
+    const from = html.indexOf("const FAM=[");
+    const fam = from < 0 ? "" : html.slice(from, html.indexOf("];", from));
+    for (const m of fam.matchAll(/\{k:\s*([\d.]+)\s*,\s*name:\s*"([^"]*)"/g)) names.set(Number(m[1]), m[2]);
+    if (!names.size) errs.push("river cards: the page has no FAM list of river names");
+  }
+  const ids = new Set();
+  d.riverCards.forEach((c, i) => {
+    if (!isObj(c)) { errs.push(`riverCards[${i}] must be an object`); return; }
+    const at = p => `riverCards[${i}] ${c.id ?? "?"}: ${p}`;
+    Object.keys(c).filter(k => !RIVER_CARD_KEYS.includes(k)).forEach(k => errs.push(`${at(k)} is not allowed (allowed: ${RIVER_CARD_KEYS.join(", ")})`));
+    for (const k of ["id", "lane", "title", "dates", "shortDescription", "timeline", "influential"]) if (c[k] === undefined) errs.push(`${at(k)} is missing`);
+    for (const k of ["id", "title", "dates", "datesNote"]) if (c[k] !== undefined && !plain(c[k])) errs.push(`${at(k)} must be a non-empty string`);
+    if (plain(c.id)) {
+      if (!/^river-[a-z0-9]+(-[a-z0-9]+)*$/.test(c.id)) errs.push(`${at("id")} must be "river-" and a slug`);
+      if (ids.has(c.id)) errs.push(`${at("id")} is used twice`);
+      ids.add(c.id);
+    }
+    if (c.lane !== undefined) {
+      if (typeof c.lane !== "number" || !lanes.has(c.lane)) errs.push(`${at("lane")} must be the lane of a church body in the census`);
+      else if (html !== null && !names.has(c.lane)) errs.push(`${at("lane")} ${c.lane} has no river name on the page`);
+      else if (html !== null && plain(c.title) && c.title !== names.get(c.lane)) errs.push(`${at("title")} "${c.title}" must be the page's name for the river, "${names.get(c.lane)}"`);
+    }
+    for (const k of ["legacy", "uncertain"])
+      if (c[k] !== undefined && (!Array.isArray(c[k]) || c[k].some(x => !plain(x)))) errs.push(`${at(k)} must be a list of non-empty strings`);
+    checkCardLayout(c, at);
+    checkModernWorks({ id: `riverCards[${i}] ${c.id ?? "?"}`, modernWorks: c.modernWorks });
+    if (c.influential === undefined) return;
+    if (!isObj(c.influential)) { errs.push(`${at("influential")} must be an object`); return; }
+    Object.keys(c.influential).filter(k => !["traditions", "people"].includes(k)).forEach(k => errs.push(`${at(`influential.${k}`)} is not allowed (allowed: traditions, people)`));
+    const linked = new Set();
+    for (const e of d.edges ?? []) {
+      if (byId.get(e.from)?.laneOrder === c.lane && !byId.get(e.from)?.kind) linked.add(e.to);
+      if (byId.get(e.to)?.laneOrder === c.lane && !byId.get(e.to)?.kind) linked.add(e.from);
+    }
+    for (const [list, label] of [["traditions", "a movement on this lane or one linked to it, not a person"], ["people", "a person entry"]]) {
+      const rows = c.influential[list];
+      if (rows === undefined) { errs.push(`${at(`influential.${list}`)} is missing`); continue; }
+      if (!Array.isArray(rows)) { errs.push(`${at(`influential.${list}`)} must be a list`); continue; }
+      rows.forEach((r, j) => {
+        const q = `influential.${list}[${j}]`;
+        if (!isObj(r)) { errs.push(`${at(q)} must be an object`); return; }
+        Object.keys(r).filter(k => !INFLUENCE_KEYS.includes(k)).forEach(k => errs.push(`${at(`${q}.${k}`)} is not allowed (allowed: ${INFLUENCE_KEYS.join(", ")})`));
+        for (const k of INFLUENCE_KEYS) if (!plain(r[k])) errs.push(`${at(`${q}.${k}`)} must be a non-empty string`);
+        if (!plain(r.id)) return;
+        const m = byId.get(r.id);
+        const ok = list === "people" ? isPerson(m) : m && !isPerson(m) && (m.laneOrder === c.lane || linked.has(m.id));
+        if (!ok) errs.push(`${at(`${q}.id`)} ${r.id} must be ${label}`);
+      });
+    }
+  });
+}
+checkRiverCards(atlasPath ? readFileSync(atlasPath, "utf8") : null);
 
 // --- retired links and movements: never reused, replacements resolve ---
 const retiredLinkIds = new Set();

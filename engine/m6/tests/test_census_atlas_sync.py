@@ -1,4 +1,4 @@
-from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, sync_atlas, sync_roster
+from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, river_cards_out_of_sync, sync_atlas, sync_roster
 
 
 def _census():
@@ -176,6 +176,14 @@ def test_eras_out_of_sync():
     census = {"eras": [{"num": 10, "dates": "1906-c. 2010"}]}
     assert eras_out_of_sync(census, [{"num": 10, "dates": "1906-present"}]) is True
     assert eras_out_of_sync(census, [{"num": 10, "dates": "1906-c. 2010"}]) is False
+
+
+def test_river_cards_out_of_sync():
+    census = {"riverCards": [{"id": "river-africa", "title": "Africa"}]}
+    assert river_cards_out_of_sync(census, [{"id": "river-africa", "title": "Egypt"}]) is True
+    assert river_cards_out_of_sync(census, []) is True
+    assert river_cards_out_of_sync(census, [{"id": "river-africa", "title": "Africa"}]) is False
+    assert river_cards_out_of_sync({}, []) is False
 
 
 def test_people_fields_mirror_for_built_and_non_built_worlds():
