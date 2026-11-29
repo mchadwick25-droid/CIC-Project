@@ -1,0 +1,121 @@
+{
+ "tree/river-africa-v2": [
+  {
+   "quote": "Out of the persecution, the river gained a wide reach.",
+   "missing": "source",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Says who that the persecution brought this about?",
+   "bar": "1",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "a ship that put in for water and was attacked",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Attacked by whom, and why?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "an angel told Pachomius to gather the young monks under one rule",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "What did the rule say?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Alexandria's bishop, summoned again, did not come, and the council sentenced him and stripped him of his office.",
+   "missing": "why",
+   "weight": 3,
+   "weights": [
+    3,
+    2
+   ],
+   "asks": "Why was he summoned and condemned: for staying away, or for what he taught?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the emperor's men pressed Egypt's church, and its bishops were driven out or fled",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Pressed it to do what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "The nobles and priests forced him to give up his throne",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why did they force him out?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "In 1835 the mission was suspended",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Suspended by whom, and why?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "accused by informers who hoped for a share of their goods",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Accused of what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "begun when African Christians left the mission churches",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why did they leave?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ]
+}

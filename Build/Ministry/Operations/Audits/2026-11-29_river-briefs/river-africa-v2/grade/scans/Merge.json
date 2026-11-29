@@ -1,0 +1,218 @@
+{
+ "held": {
+  "tree/river-africa-v2": [
+   {
+    "quote": "Out of the persecution, the river gained a wide reach.",
+    "missing": "source",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Says who that the persecution brought this about?",
+    "bar": "1",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "a ship that put in for water and was attacked",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Attacked by whom, and why?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "an angel told Pachomius to gather the young monks under one rule",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "What did the rule say?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Alexandria's bishop, summoned again, did not come, and the council sentenced him and stripped him of his office.",
+    "missing": "why",
+    "weight": 3,
+    "weights": [
+     3,
+     2
+    ],
+    "asks": "Why was he summoned and condemned: for staying away, or for what he taught?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the emperor's men pressed Egypt's church, and its bishops were driven out or fled",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Pressed it to do what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "The nobles and priests forced him to give up his throne",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why did they force him out?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "In 1835 the mission was suspended",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Suspended by whom, and why?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "accused by informers who hoped for a share of their goods",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Accused of what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "begun when African Christians left the mission churches",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why did they leave?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/river-africa-v2",
+   "test": "bare statement",
+   "f": {
+    "quote": "In 325 a council, a meeting of bishops, gathered 318 of them at Nicaea.",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why did the bishops gather?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/river-africa-v2",
+   "test": "bare statement",
+   "f": {
+    "quote": "By ancient customs, it ruled, the bishop of Alexandria held authority over Egypt, Libya and Pentapolis.",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why did the council rule this, and why did it matter?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S003",
+   "key": "tree/river-africa-v2",
+   "test": "bare statement",
+   "f": {
+    "quote": "His uncle was killed, and he was taken to a king.",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Which king, and why was he taken there?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S004",
+   "key": "tree/river-africa-v2",
+   "test": "bare statement",
+   "f": {
+    "quote": "Egypt's own church holds that its bishop kept the faith in Mark's see, and that the council broke it.",
+    "missing": "what",
+    "weight": 3,
+    "bar": "15",
+    "asks": "What faith did their bishop hold against the council's?"
+   },
+   "weights": [
+    3
+   ]
+  },
+  {
+   "id": "S005",
+   "key": "tree/river-africa-v2",
+   "test": "modern opinion",
+   "f": {
+    "quote": "The modern historian E. A. Wallis Budge, writing in 1928, tells how in Ethiopia, through the work of a Catholic priest, a king formally took the Catholic faith in 1626.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "E. A. Wallis Budge (1928); river-kit credited"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S006",
+   "key": "tree/river-africa-v2",
+   "test": "modern opinion",
+   "f": {
+    "quote": "The nobles and priests forced him to give up his throne, and his son restored the old tie with Alexandria.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "E. A. Wallis Budge (1928), his account carried on in the narrator's voice; river-kit credited"
+   },
+   "weights": [
+    2
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/river-africa-v2": "The river of the African churches rises in the church of Alexandria under its bishop, which sent a bishop to Aksum, filled the desert with monks, split from the emperor's church over Chalcedon and held its own line through the Arab conquest; in the last two centuries missions and African believers carried it into new churches."
+ }
+}

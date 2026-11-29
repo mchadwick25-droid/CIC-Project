@@ -1,0 +1,19 @@
+[
+ {
+  "id": "river-africa-v2",
+  "name": "Africa river (reworked)",
+  "kind": "river",
+  "era": null,
+  "batch": "africa-v2",
+  "reference": false,
+  "words": 1171,
+  "floor": 0,
+  "scan": "this audit",
+  "text_from": "Build/Ministry/Operations/Audits/2026-11-29_river-briefs/river-africa-v2/river-africa-v2.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ }
+]
