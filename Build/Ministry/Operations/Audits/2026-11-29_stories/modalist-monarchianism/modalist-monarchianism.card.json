@@ -1,0 +1,505 @@
+{
+ "shortDescription": "Around the year 200, Noetus of Smyrna was called twice before the elders of his church, its priests, for teaching that Christ was the Father himself, and was put out of the church. The same teaching reached Rome, where Hippolytus fought it, and Libya, where Dionysius of Alexandria wrote against it.",
+ "briefSources": [
+  {
+   "title": "Against the Heresy of One Noetus and Refutation of All Heresies IX, in English",
+   "author": "Hippolytus",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Against Noetus, in Greek (Lagarde, 1858)",
+   "author": "Hippolytus",
+   "file": "cic/texts/hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858.txt"
+  },
+  {
+   "title": "Against Praxeas, in English",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "Against Praxeas, in Latin (Kroymann, 1906)",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt"
+  },
+  {
+   "title": "Church History VII, with the letter of Dionysius of Alexandria, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "On Heresies 41, in Latin",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt"
+  }
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.",
+   "printed": "I am under necessity, he says, since one is acknowledged, to make this One the subject of suffering. For Christ was God, and suffered on account of us, being Himself the Father, that He might be able also to save us.",
+   "work": "Hippolytus, Against Noetus 2, tr. in Ante-Nicene Fathers 5",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+   "lines": "23214-23217",
+   "uncertain": "The Greek of Against Noetus is held only in a damaged scan (Lagarde, lines 3246-3251), so the English prints alone. The modern rendering was made from the Greek and read against this English. The words he says are Hippolytus's, giving the reasoning of Noetus and his followers; the print gives it after the passage on the first hearings and not as said at them."
+  },
+  {
+   "modern": "What wrong am I doing, then, by giving glory to Christ?",
+   "printed": "What evil, then, am I doing in glorifying Christ?",
+   "work": "Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+   "lines": "23161",
+   "uncertain": "The Greek is held only in a damaged scan (Lagarde, line 3196, where the word for glorifying is misread), so the English prints alone. The rendering says wrong where the English says evil, for the Greek word for harm done."
+  },
+  {
+   "modern": "We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day. We say what we have learned.",
+   "printed": "We too know in truth one God; we know Christ; we know that the Son suffered even as He suffered, and died even as He died, and rose again on the third day, and is at the right hand of the Father, and cometh to judge the living and the dead. And these things which we have learned we allege.",
+   "work": "Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+   "lines": "23162-23172",
+   "uncertain": "The Greek is held only in a damaged scan (Lagarde, lines 3196-3201), so the English prints alone. The modern rendering leaves out the clauses is at the right hand of the Father and cometh to judge the living and the dead, which the print has between rose again on the third day and And these things."
+  },
+  {
+   "modern": "We hold to the monarchy,",
+   "printed": "We, say they, maintain the Monarchy",
+   "work": "Tertullian, Against Praxeas 3, tr. in Ante-Nicene Fathers 3",
+   "file": "cic/texts/anf03_tertullian.xml",
+   "lines": "51176-51177",
+   "original": "monarchiam, inquiunt, tenemus",
+   "originalFile": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt",
+   "originalLines": "11834",
+   "uncertain": "The English print adds in brackets that monarchy means the sole government of God. In the Latin print the quoted words stand between marks the scan reads as single quotation marks, with a stray mark after tenemus.",
+   "secondReading": "checked at card"
+  }
+ ],
+ "briefReferences": [
+  "Hippolytus, Against Noetus 1, lines 23116-23126 and 23140-23144: a native of Smyrna who lived not very long before; Hippolytus says he taught that Christ was the Father himself, and that the Father himself was born, suffered and died.",
+  "Hippolytus, Against Noetus 1, lines 23152-23154: the elders summoned him before the church and questioned him, and he denied at first that he held such opinions.",
+  "Hippolytus, Refutation IX, lines 13277-13282: Noetus by birth a native of Smyrna; the brief draws on the same passage for Hippolytus as a teacher at Rome who fought the teaching (lines 13302-13308).",
+  "Hippolytus, Against Noetus 1, lines 23154-23161 and 23176-23189: Noetus gathered others of the same mind and wished to teach it openly; the texts and the reasoning the school gave for keeping God one and giving Christ the glory of God.",
+  "Hippolytus, Against Noetus 2, lines 23214-23217: the reasoning of Noetus and his followers, given with the words he says.",
+  "Hippolytus, Against Noetus 1, lines 23159-23175: the second hearing; Noetus asks what wrong he is doing in glorifying Christ; the elders answer and put him out of the church; he sets up a school.",
+  "Hippolytus, Refutation IX, lines 13280-13285: Epigonus, minister and pupil of Noetus, spread the teaching at Rome, and Cleomenes strengthened it.",
+  "Hippolytus, Refutation IX, lines 13285-13300: Zephyrinus let it spread and then held it, with Callistus as his adviser.",
+  "Hippolytus, Refutation IX, lines 13816-13821 and 13609-13618: after Zephyrinus died, Callistus put Sabellius out as not holding orthodox opinions, from fear of Hippolytus and to clear himself of the charge.",
+  "Tertullian, Against Praxeas 3, lines 51162-51177, with the Latin at Kroymann lines 11823-11834: the simple believers, always the greater part, startled by the Three in One; their rule of faith turned them from many gods to one; they say he preaches two gods and three, and say they hold to the monarchy.",
+  "Tertullian, Against Praxeas 10, lines 51647-51651, with the Latin at Kroymann lines 12284-12286: Tertullian's name for them, Monarchiani in the Latin.",
+  "Eusebius, Church History VII.5-6, lines 39406-39407, 39435-39436 and 39476-39477, with Cyprian, Epistle 81, lines 41143-41153 and 41184-41185: Dionysius writes to Xystus of Rome, Xystus followed Stephen, and Cyprian tells of Xystus's death under the persecution of Valerian; the letter falls in the late 250s.",
+  "Eusebius, Church History VII.6, lines 39512-39520: the teaching now stirred up at Ptolemais in the Pentapolis, called impious and full of unbelief about the Only Begotten Son; communications from both sides came to Dionysius, and he wrote letters.",
+  "Athanasius, Defense of Dionysius 5, lines 29577-29580 and 29600: the Pentapolis is Upper Libya, and Dionysius had the charge of those churches.",
+  "Augustine, On Heresies 41, lines 1745-1759: the Noetians hardly known by anyone, the Sabellians on many lips, and one sect with many names taken from the men best known in it."
+ ],
+ "timeline": [
+  {
+   "when": "Around the year 200",
+   "headline": "Noetus, a native of Smyrna, is called twice before the elders of his church and put out",
+   "witness": "Hippolytus, a teacher at Rome who fought the teaching, in Against Noetus and the Refutation; he is the only witness to the hearings",
+   "lines": [
+    {
+     "when": "not long before Hippolytus wrote",
+     "text": "Hippolytus writes that some are secretly bringing in another teaching, as disciples of one Noetus, a native of Smyrna who lived not very long before.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23116-23126; Refutation IX, same file lines 13277-13278",
+     "note": "No year is given. Around the year 200 is worked out from this phrase and from Hippolytus's own years at Rome, when Zephyrinus and Callistus were bishops, in the early 200s (Eusebius, Church History VI.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35470-35483)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus says Noetus taught that Christ was the Father himself, and that the Father himself was born, suffered and died.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23141-23144"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus charges that Noetus was puffed up with pride, inspired by the conceit of a strange spirit, and that he said he was himself Moses and that Aaron was his brother.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23140-23142 and 23148-23149",
+     "note": "These are an enemy's charges, given in his own content. Epiphanius repeats the Moses claim; Filastrius has Elijah in place of Aaron (print note, same file lines 23150-23152; Filastrius, cic/texts/filastrius_diversarum-hereseon-liber-lat_marx-csel38-1898.txt lines 4286-4287)."
+    },
+    {
+     "when": "date unknown",
+     "text": "When the elders heard this, they summoned him before the church and questioned him. At first he denied that he held such opinions.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23152-23154",
+     "note": "Hippolytus gives the elders no city. Smyrna is Noetus's birthplace."
+    },
+    {
+     "when": "date unknown",
+     "text": "Afterward, sheltering among some and gathering around him others who held the same error, Noetus wished to uphold his teaching openly.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23154-23159"
+    },
+    {
+     "when": "date unknown",
+     "text": "The elders called him again and questioned him. He stood out against them and asked what wrong he was doing in giving glory to Christ.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23159-23161"
+    },
+    {
+     "when": "date unknown",
+     "text": "The elders replied that they too knew one God in truth and knew Christ; that they knew the Son suffered as he suffered, died as he died, rose on the third day, is at the right hand of the Father and comes to judge the living and the dead; and that they said what they had learned.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23162-23172"
+    },
+    {
+     "when": "date unknown",
+     "text": "After questioning him, the elders put him out of the church, cutting him off from its fellowship. Hippolytus says he was carried to such a pitch of pride that he set up a school, a circle of his own to learn from him.",
+     "reference": "Hippolytus, Against Noetus 1, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23172-23175"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus reports how the school argued. They cite the law and Isaiah to show that God is one, and reason that if Christ is God he is the Father himself, that Christ suffered, and so the Father suffered. Since one God is confessed, they say, they must make this one the one who suffers, so that he could save us.",
+     "reference": "Hippolytus, Against Noetus 2, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23176-23189 and 23213-23217",
+     "note": "Hippolytus gives this as the reasoning of Noetus and his school, not as said at the hearings."
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Refutation, Hippolytus gives Noetus's statement that when the Father had not been born he was rightly called Father, and that when it pleased him to undergo birth he became his own Son.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13553-13558"
+    }
+   ]
+  },
+  {
+   "when": "Early 200s, in the years of the bishops Zephyrinus and Callistus",
+   "headline": "Hippolytus says the teaching reached Rome and that its bishops let it spread",
+   "witness": "Hippolytus, a teacher at Rome who fought the teaching, in the Refutation; he is the only held witness for these events",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Hippolytus says Epigonus, minister and pupil of Noetus, spread the teaching during his stay at Rome, and that Cleomenes, his disciple, strengthened it.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13280-13285",
+     "note": "Tertullian says Praxeas was the first to bring it to Rome from Asia, and Theodoret says Epigonus began it and Noetus renewed it (both below)."
+    },
+    {
+     "when": "while Zephyrinus was bishop, who died about 218",
+     "text": "Hippolytus says Zephyrinus, persuaded by gain, let those who came to be Cleomenes's pupils alone, and in time was drawn into the same opinions himself, with Callistus as his adviser. He says the school grew under these bishops because Zephyrinus and Callistus helped it prevail.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13285-13300",
+     "note": "Hippolytus is the only witness for this, and the gain is his charge. Eusebius says Zephyrinus held office eighteen years and died in the first year of the emperor who followed Macrinus; counting from Caracalla's death, that gives about 218 (Church History VI.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35470-35483)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus says he and his side often opposed them and refuted them, and that the men, forced by the truth, confessed their errors for a short time and then went back to them.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13302-13308"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus says Callistus brought Zephyrinus forward to state his views in public, and that he and his side reproved and withstood Zephyrinus, who then called them worshippers of two gods.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13619-13642",
+     "note": "Hippolytus says he was born about the same time as Callistus (same file lines 13643-13644)."
+    },
+    {
+     "when": "after Zephyrinus died, about 218",
+     "text": "Hippolytus says Callistus had drawn Sabellius back to the view of Cleomenes. After Zephyrinus died, Callistus put Sabellius out of the church as not holding orthodox opinions. Hippolytus says he did it from fear of him and to clear himself of the charge against him among the churches.",
+     "reference": "Hippolytus, Refutation IX, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13609-13618 and 13816-13821",
+     "note": "The expulsion is Hippolytus's report, and the reason is his charge."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, in Tertullian's time",
+   "headline": "Tertullian writes against Praxeas, whom he says brought the teaching to Rome from Asia",
+   "witness": "Tertullian, writing in Latin after, he says, he had acknowledged the Paraclete and withdrawn from the carnally-minded, an opponent; the later work at the end of this period is a second witness for Praxeas",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Tertullian says Praxeas was the first to bring this teaching into Rome from Asia, a restless man, proud of having been a confessor because he bore a short time in prison.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51037-51043; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11727-11731",
+     "note": "By confessor Tertullian means a Christian who had been jailed for the faith."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian says the bishop of Rome had acknowledged the prophetic gifts of Montanus, Prisca and Maximilla and given his peace to the churches of Asia and Phrygia. Praxeas pressed false charges against the prophets and their churches and cited the authority of the bishop's predecessors, and so made him recall his letter of peace and give up the plan to acknowledge the gifts.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51044-51054; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11731-11737",
+     "note": "Tertullian does not name the bishop. The English print's note glosses his peace as admitting them to communion (same file lines 51048-51049)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian says Praxeas did a twofold service for the devil at Rome: he drove away prophecy and brought in what Tertullian calls heresy, and he put to flight the Paraclete, the Holy Spirit, and crucified the Father.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51054-51057; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11737-11739",
+     "note": "Crucified the Father is Tertullian's charge against what Praxeas taught, given in his words."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian says the seed Praxeas sowed bore fruit where Tertullian himself writes, while many were asleep in the simplicity of their teaching, and that it seemed to have been pulled up when it was exposed by the man God chose to use.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51057-51067; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11740-11742",
+     "note": "Tertullian does not name the place. The English print's editor reads it as Carthage, an inference not used here (same file lines 51058-51063)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian says Praxeas gave a written statement of his amendment, which remains among those he calls the carnally-minded, and that afterward nothing was heard of him. Tertullian says he himself later withdrew from them when he acknowledged the Paraclete. The seed, he says, had been scattered everywhere, lay hidden for a time and has now broken out again.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51067-51084; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11742-11748",
+     "note": "The English print has Praxeas resuming his old faith, where the Latin has him giving a pledge about his amendment; in both his handwriting remains."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian says that in the course of time the Father was born and the Father suffered, God himself, the Lord Almighty, whom they declare in their preaching to be Jesus Christ.",
+     "reference": "Tertullian, Against Praxeas 2, cic/texts/anf03_tertullian.xml lines 51095-51097; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11753-11754"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that the simple believers, who always make up the greater part, are startled at the Three in One because their rule of faith turns them from many gods to the one true God. They throw out that he and his side preach two gods and three, and say they hold to the monarchy, the single rule of God.",
+     "reference": "Tertullian, Against Praxeas 3, cic/texts/anf03_tertullian.xml lines 51162-51177; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11823-11834"
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian speaks of the most conceited Monarchians, who say the Father made himself a Son to himself. Monarchiani is his word for them in the Latin.",
+     "reference": "Tertullian, Against Praxeas 10, cic/texts/anf03_tertullian.xml lines 51647-51653; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 12284-12288"
+    },
+    {
+     "when": "date unknown",
+     "text": "The work printed as Against All Heresies says one Praxeas introduced a teaching that Victorinus was careful to corroborate: that Jesus Christ is God the Father Almighty, who was crucified, suffered and died.",
+     "reference": "Pseudo-Tertullian, Against All Heresies 8, cic/texts/anf03_tertullian.xml lines 55883-55895",
+     "note": "The print gives this work as an appendix to Tertullian's works, and its translator's note says no one knows who Victorinus was. When it was written is not known here."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Novatian writes against those who say Christ is the Father",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "In his treatise on the Trinity, Novatian asks why those who call Christ the Father shrink from being joined with the boldness of Sabellius, who says that Christ is the Father.",
+     "reference": "Novatian, On the Trinity 12, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 61474-61488"
+    }
+   ]
+  },
+  {
+   "when": "In the late 250s",
+   "headline": "The teaching stirs at Ptolemais in Libya, and Dionysius of Alexandria writes against it",
+   "witness": "Dionysius, bishop of Alexandria, in his own words as Eusebius quotes them; Athanasius, a later bishop of Alexandria, for the rest",
+   "lines": [
+    {
+     "when": "late 250s",
+     "text": "Dionysius, bishop of Alexandria, writes to Xystus, who followed Stephen as bishop of Rome, and, Eusebius says, refers in the same letter to the teachings of Sabellius, which were in his time becoming prominent.",
+     "reference": "Eusebius, Church History VII.5-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39406-39407, 39435-39436, 39476-39477 and 39509-39510",
+     "note": "Xystus died in the persecution under the emperor Valerian, as Cyprian's letter to Successus tells (Cyprian, Epistle 81, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 41143-41153 and 41184-41185); the print's editor reckons the year 258 from that letter, so the letter to Xystus falls in the late 250s."
+    },
+    {
+     "when": "late 250s",
+     "text": "Dionysius writes that the teaching now stirred up at Ptolemais in the Pentapolis is impious and full of blasphemy against God the Father and the Lord Jesus Christ, with much unbelief about his Only Begotten Son and a lack of perception of the Holy Spirit. Communications came to him from both sides, and brethren discussing the matter, and he wrote certain letters.",
+     "reference": "Eusebius, Church History VII.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39512-39520; Greek cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 8418-8424 and cic/texts/dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt lines 5692-5697",
+     "note": "These are Dionysius's own words as Eusebius quotes them. The Pentapolis is Upper Libya (Athanasius, Defense of Dionysius 5, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29577-29578)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Athanasius, a later bishop of Alexandria, says certain bishops in the Pentapolis, Upper Libya, held with Sabellius and so prevailed with their opinions that the Son of God was scarcely any longer preached in the churches.",
+     "reference": "Athanasius, Defense of Dionysius 5, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29577-29580",
+     "note": "Athanasius writes long after, and only he tells of the bishops."
+    },
+    {
+     "when": "date unknown",
+     "text": "Athanasius says Dionysius, who had the charge of those churches, sent men to counsel the guilty to cease from their error. When they did not cease, but grew more shameless, he wrote the letter and showed from the Gospels that the Son and not the Father was made man, since those men were growing bolder in denying the Son and in giving his human acts to the Father.",
+     "reference": "Athanasius, Defense of Dionysius 5, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29580-29608",
+     "note": "The letter Athanasius defends is the one Dionysius wrote to Euphranor and Ammonius against Sabellius (same file lines 29741-29742; the editor's introduction, lines 29210-29213)."
+    }
+   ]
+  },
+  {
+   "when": "Later writers, dates unknown",
+   "headline": "Later writers know the teaching under other names",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says Noetus was an Asian of the city of Ephesus, who with about ten men followed him. He gives the elders a second hearing of the whole group, and has Noetus ask what wrong he had done in glorifying one God, and say he knew one God and no other, the one born, suffered and died. The elders put him out with his followers, and Epiphanius says he died soon after with his brother, and they were not buried with honor.",
+     "reference": "Epiphanius, Panarion 57, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26715 and 26786-26807; print note in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 23121-23125",
+     "note": "Epiphanius's account differs from Hippolytus's at several points, and the notes to Holl's edition mark where his chapter follows Hippolytus (same file lines 26724-26733)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says a Sabellius arose, a recent figure, and that the Sabellians are called after him; that he taught much as the Noetians did, apart from a few points; and that many in Mesopotamia and around Rome hold the same teaching. He says they hold that the Father, the Son and the Holy Spirit are the same, three names in one being.",
+     "reference": "Epiphanius, Panarion 62, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 30236-30246"
+    },
+    {
+     "when": "date unknown",
+     "text": "Filastrius lists the Noetians, after a Noetus who said the Father almighty is Christ himself, born, suffered and dead in the body. He names Sabellius after him, from Libya, his disciple, whose followers were called Sabellians, Patripassians and Praxians, after Praxeas and Hermogenes, who were in Africa; and he says they were cast out by the catholic church.",
+     "reference": "Filastrius, Book of Heresies 53-54, cic/texts/filastrius_diversarum-hereseon-liber-lat_marx-csel38-1898.txt lines 4283-4296",
+     "note": "Patripassian comes from Latin words for the Father suffered. Only Filastrius and, later, Basil make Sabellius a Libyan."
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret says Noetus was a native of Smyrna who renewed a teaching that one Epigonus had first brought to light, and that Cleomenes took it up and strengthened it.",
+     "reference": "Theodoret, Compendium of Heretical Fables III.3, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 32217-32231 and 32224-32228"
+    },
+    {
+     "when": "date unknown",
+     "text": "Basil, writing to the clergy and the notables of Neocaesarea in the midst of his own quarrels, names Sabellius the Libyan and Marcellus the Galatian as the only teachers of what the leaders of the people at Neocaesarea are bringing forward as their own discovery. In another letter he says they are renewing the old mischief of Sabellius, started long ago and extinguished by the tradition of the great Gregory.",
+     "reference": "Basil, Letters 207 and 210, cic/texts/npnf208_basil-letters-select-works.xml lines 37229-37235 and 37528-37535",
+     "note": "The English print's note says Basil is the earliest authority for making Sabellius a Libyan by birth, and that no contemporary authority is held for it (same file lines 37231-37234)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says the Sabellians are said to descend from that Noetus, and that some say Sabellius was his disciple. He does not know why Epiphanius counts them as two sects, since Sabellius may have been the more famous and the teaching took its better-known name from him. The Noetians are hardly known by anyone, while the Sabellians are on many lips; some call them Praxeans after Praxeas, and he says Praxeas and Hermogenes are said to have been in Africa. He says it is one sect with many names, taken from the men best known in it.",
+     "reference": "Augustine, On Heresies 41, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1745-1759"
+    }
+   ]
+  }
+ ],
+ "legacy": "No book of theirs is held. Their words reach us only inside the books of their opponents. What passed on was the answers the teaching drew and the name it was known by. Hippolytus wrote Against Noetus and, in his Refutation of All Heresies, against the teaching at Rome. Tertullian wrote against Praxeas, Novatian wrote against those who say that Christ is the Father, and Dionysius of Alexandria wrote letters against the teaching at Ptolemais in Libya.\n\nLater writers called it after Sabellius, whom Hippolytus says Callistus put out of the church at Rome. Epiphanius says many in Mesopotamia and around Rome held the teaching under his name. Basil used the name against his own opponents. Augustine wrote that the Sabellians were on many lips and that hardly anyone knew the Noetians by that name, and he counted them one sect with many names, taken from the men best known in it.",
+ "uncertain": [
+  "The witnesses. Every source held is an opponent's. No word of Noetus, Praxeas or Sabellius survives except inside an opponent's book, and the account of Noetus and of Rome rests on Hippolytus alone, who says he fought the teaching.",
+  "Noetus's city. Hippolytus twice calls Noetus a native of Smyrna, and Theodoret agrees. Epiphanius calls him an Asian of the city of Ephesus. Hippolytus gives the elders of the hearings no city.",
+  "Who brought it to Rome. Hippolytus says Epigonus, a pupil of Noetus, brought it, and Cleomenes strengthened it. Tertullian says Praxeas was the first to bring it from Asia. Theodoret says Epigonus began it and Noetus renewed it.",
+  "Rome's bishops. Only Hippolytus says that Zephyrinus let the teaching spread for gain, came to hold it with Callistus as his adviser, and that Callistus put Sabellius out from fear of Hippolytus. Hippolytus says he was born about the same time as Callistus. No other held source tells these things.",
+  "The second hearing. Hippolytus has Noetus ask what wrong he does in giving glory to Christ. Epiphanius has him ask what wrong he has done in glorifying one God, and know one God as the one born, suffered and died.",
+  "Followers, date and death. Only Epiphanius says about ten men followed Noetus, that he lived about 130 years before Epiphanius wrote, and that he died soon after with his brother. The notes to Holl's edition show his chapter following Hippolytus where the two agree. Hippolytus gives no number and no year.",
+  "What Noetus called himself. Hippolytus and Epiphanius say he claimed to be Moses, with his brother as Aaron. Filastrius says Moses and Elijah.",
+  "Sabellius's home. Hippolytus names none. Filastrius calls him from Libya, and Basil the Libyan. Both wrote long after, and the English print's note says Basil is the earliest authority for it.",
+  "Praxeas's place. Tertullian puts Praxeas at Rome and says the seed bore fruit where he writes. Filastrius and Augustine put Praxeas and Hermogenes in Africa, Augustine with the words are said to have been. The English print's editor names Carthage for where Tertullian writes, an inference.",
+  "Praxeas and the prophets. Only Tertullian, who says he had by then acknowledged the Paraclete and withdrawn from those he calls the carnally-minded, tells of the letter of peace recalled and of Praxeas's written statement of amendment. He does not name the bishop of Rome, and the print's note that it was probably Victor is an editor's guess.",
+  "Who Victorinus was. The work printed as Against All Heresies says Victorinus was careful to corroborate Praxeas's teaching. Its translator's note says no one knows who he was, and an editor's guess that the name stands for Victor or Zephyrinus is not used here. That work stands as an appendix to Tertullian's works, and its translator's note calls it spurious.",
+  "The bishops of the Pentapolis. Only Athanasius, a later bishop of Alexandria, says that certain bishops there held with Sabellius, that the Son of God was scarcely preached in the churches, and that Dionysius sent men to counsel them. Dionysius's own words speak of a teaching stirred up at Ptolemais and of letters from both sides.",
+  "The year of the Libyan letters. No old source gives one. Dionysius wrote to Xystus, who followed Stephen as bishop of Rome, and Cyprian tells of Xystus's death under the persecution of Valerian. The year 258 is the editors' reckoning from that letter.",
+  "What they called themselves. The name Modalist Monarchianism is a modern label. Tertullian reports their watchword, we hold to the monarchy, and calls them Monarchiani. The old sources call them after their teachers: Noetians, Sabellians, Praxeans, and, by Filastrius, Patripassians."
+ ],
+ "sources": [
+  {
+   "work": "Hippolytus, Against the Heresy of One Noetus",
+   "type": "primary",
+   "note": "The two hearings, the teaching and the school's reasoning, in the English of Ante-Nicene Fathers 5 and the Greek of Lagarde's edition, which survives in a damaged print."
+  },
+  {
+   "work": "Hippolytus, Refutation of All Heresies IX",
+   "type": "primary",
+   "note": "Noetus's statement, Epigonus and Cleomenes at Rome, Zephyrinus and Callistus, and Sabellius put out."
+  },
+  {
+   "work": "Tertullian, Against Praxeas 1, 2, 3 and 10",
+   "type": "primary",
+   "note": "Praxeas, the letter of peace to the prophets' churches, the believers' watchword and Tertullian's name for them, in English and in the Latin of Kroymann."
+  },
+  {
+   "work": "Pseudo-Tertullian, Against All Heresies 8",
+   "type": "primary",
+   "note": "A short account of the teaching of Praxeas, printed as an appendix to Tertullian's works."
+  },
+  {
+   "work": "Eusebius, Church History VI.21 and VII.5-6",
+   "type": "primary",
+   "note": "The years of Zephyrinus and of Xystus, and Dionysius's letter on the teaching stirred up at Ptolemais, in English and in Greek."
+  },
+  {
+   "work": "Dionysius of Alexandria, letter to Xystus, in Eusebius VII.6",
+   "type": "primary",
+   "note": "His own words on the teaching at Ptolemais, in Feltoe's Greek."
+  },
+  {
+   "work": "Athanasius, Defense of Dionysius 5 and 9",
+   "type": "primary",
+   "note": "The bishops of the Pentapolis, Dionysius's envoys and the letter to Euphranor and Ammonius."
+  },
+  {
+   "work": "Cyprian, Epistle 81",
+   "type": "primary",
+   "note": "Xystus's death in the persecution of Valerian, which dates the letter to Xystus."
+  },
+  {
+   "work": "Novatian, On the Trinity",
+   "type": "primary",
+   "note": "A passage against those who say Christ is the Father."
+  },
+  {
+   "work": "Epiphanius, Panarion 57 and 62",
+   "type": "primary",
+   "note": "His own account of Noetus and of Sabellius, and where the teaching was held, in the Greek of Holl's edition."
+  },
+  {
+   "work": "Filastrius, Book of Heresies 53-54",
+   "type": "primary",
+   "note": "Noetians, Sabellius and the other names, in Latin."
+  },
+  {
+   "work": "Augustine, On Heresies 41",
+   "type": "primary",
+   "note": "The Noetians and the Sabellians, and one sect with many names, in Latin."
+  },
+  {
+   "work": "Basil, Letters 207 and 210",
+   "type": "primary",
+   "note": "Basil's use of Sabellius's name in his quarrel with the clergy and notables of Neocaesarea."
+  },
+  {
+   "work": "Theodoret, Compendium of Heretical Fables III.3",
+   "type": "primary",
+   "note": "Noetus of Smyrna and Epigonus and Cleomenes, in Greek and Latin."
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Fathers of the Third Century: Hippolytus, Cyprian, Caius, Novatian, Appendix (Ante-Nicene Fathers, volume 5)",
+   "author": "Alexander Roberts and James Donaldson (eds.), revised by A. Cleveland Coxe",
+   "year": "1886",
+   "publisher": "T & T Clark",
+   "note": "English translations of Hippolytus's Against Noetus and Refutation, of Cyprian's letters and of Novatian's On the Trinity, with the editors' notes."
+  },
+  {
+   "title": "Latin Christianity: Its Founder, Tertullian (Ante-Nicene Fathers, volume 3)",
+   "author": "Allan Menzies (ed.)",
+   "year": "1885",
+   "note": "English translations of Against Praxeas and of the work printed as Against All Heresies, with the editors' notes."
+  },
+  {
+   "title": "Quintus Septimius Florens Tertullianus, Opera, Pars III (Corpus Scriptorum Ecclesiasticorum Latinorum 47)",
+   "author": "Emil Kroymann (ed.)",
+   "year": "1906",
+   "publisher": "Tempsky and Freytag",
+   "note": "The Latin of Against Praxeas, with the editor's notes on its readings."
+  },
+  {
+   "title": "Hippolyti Romani quae feruntur omnia Graece",
+   "author": "Paul Anton de Lagarde (ed.)",
+   "year": "1858",
+   "publisher": "Teubner",
+   "note": "The Greek of Against Noetus."
+  },
+  {
+   "title": "Eusebius Pamphilius: Church History, Life of Constantine, Oration in Praise of Constantine (Nicene and Post-Nicene Fathers, second series, volume 1)",
+   "author": "Arthur Cushman McGiffert (tr.)",
+   "year": "1890",
+   "note": "English translation of the Church History, with notes on the bishops of Rome and on Sabellius."
+  },
+  {
+   "title": "Eusebius Werke, Zweiter Band: Die Kirchengeschichte, Bücher VI bis X",
+   "author": "Eduard Schwartz (ed.)",
+   "year": "1908",
+   "note": "The Greek of the Church History, books six to ten."
+  },
+  {
+   "title": "The Letters and Other Remains of Dionysius of Alexandria",
+   "author": "Charles Lett Feltoe (ed.)",
+   "year": "1904",
+   "publisher": "Cambridge University Press",
+   "note": "The Greek of Dionysius's surviving letters, among them the passage on Ptolemais."
+  },
+  {
+   "title": "Athanasius: Select Works and Letters (Nicene and Post-Nicene Fathers, second series, volume 4)",
+   "author": "Archibald Robertson (ed.)",
+   "year": "1892",
+   "note": "English translation of the Defense of Dionysius, with the editor's introduction and notes."
+  },
+  {
+   "title": "Epiphanius (Ancoratus und Panarion), Zweiter Band: Panarion haer. 34-64",
+   "author": "Karl Holl (ed.)",
+   "year": "1922",
+   "publisher": "Hinrichs",
+   "note": "The Greek of the Panarion, with the editor's notes on the passages Epiphanius took from Hippolytus."
+  },
+  {
+   "title": "Sancti Filastrii episcopi Brixiensis Diversarum hereseon liber (Corpus Scriptorum Ecclesiasticorum Latinorum 38)",
+   "author": "Friedrich Marx (ed.)",
+   "year": "1898",
+   "publisher": "Tempsky and Freytag",
+   "note": "The Latin of the Book of Heresies."
+  },
+  {
+   "title": "Patrologiae Cursus Completus, Series Latina, volume 42 (Augustine, On Heresies)",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1886",
+   "publisher": "Garnier",
+   "note": "The Latin of Augustine's On Heresies."
+  },
+  {
+   "title": "Letters and Select Works (Nicene and Post-Nicene Fathers, second series, volume 8)",
+   "author": "Blomfield Jackson (tr.)",
+   "year": "1895",
+   "note": "English translation of Basil's letters, with the translator's notes."
+  },
+  {
+   "title": "Patrologiae Cursus Completus, Series Graeca, volume 83 (Theodoret, Opera omnia, volume 4)",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1864",
+   "publisher": "Migne",
+   "note": "The Greek and Latin of Theodoret's Compendium of Heretical Fables."
+  }
+ ]
+}

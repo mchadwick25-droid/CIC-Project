@@ -1,0 +1,271 @@
+{
+  "shortDescription": "In Edessa and its province, Osrhoene, in what is now south-eastern Turkey, the pupils of Bardaisan kept his name and sang the songs of his school. The church writer Ephrem answered them in prose and in song, and the story of Bishop Rabbula's life says he pulled down their meeting house at Edessa in the early 400s and baptized them.",
+  "briefSources": [
+    {
+      "title": "Prose Refutations of Mani, Marcion and Bardaisan, in English",
+      "author": "Ephrem the Syrian",
+      "file": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt"
+    },
+    {
+      "title": "Hymn against Heresies 53, in English, in the introduction to Ephrem",
+      "author": "Ephrem the Syrian",
+      "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
+    },
+    {
+      "title": "Hymns against Heresies, in Latin",
+      "author": "Ephrem the Syrian",
+      "file": "cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt"
+    },
+    {
+      "title": "Hymns against Heresies 22 and 55, and the Life of Rabbula, in Latin",
+      "author": "Ephrem the Syrian and the Life of Rabbula",
+      "file": "cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt"
+    },
+    {
+      "title": "Church History, Book 4, in English",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Church History, Book 3, in English",
+      "author": "Sozomen",
+      "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+      "title": "Chronicle of Edessa, in English",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Around 200 and after",
+      "headline": "Bardaisan teaches at Edessa, and his pupils carry his works into Greek",
+      "lines": [
+        {
+          "when": "the year 465 of the Greeks, about 154",
+          "text": "The Chronicle of Edessa records that Bardaisan was born in the year 465, in the month Tammuz, on the eleventh day.",
+          "reference": "Chronicle of Edessa 6, cic/texts/chronicle-of-edessa_cowper.txt line 49; the Chronicle counts years of the Greeks (line 34); the year 154 is worked out by taking 311 from 465, the translator's rule (line 390)",
+          "note": "The Chronicle ends in the year 540 (line 36), so it is a much later source. Its translator's note at line 268 gives another reckoning, from the Syriac Miscellanies, which has Bardaisan famous in the year 479."
+        },
+        {
+          "when": "around 200",
+          "text": "Epiphanius writes that Bardaisan, from whom the sect of the Bardesianists arose, was by birth from Mesopotamia, of the people living in the city of Edessa. He says Bardaisan came out of the holy church of God and was learned in two languages, Greek and the Syrians' own.",
+          "reference": "Epiphanius, Panarion 56, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26325-26331 (Greek)",
+          "note": "Around 200 for his teaching is Widely Accepted; Epiphanius gives no date. The scan prints the sect's name with one wrong letter (Βαρδησιαγιστῶν for Βαρδησιανιστῶν)."
+        },
+        {
+          "when": "date unknown",
+          "text": "The Book of the Laws of Countries, a dialogue, begins with its narrator telling of a visit to a brother named Shemashgram, where Bardaisan came and found them. Bardaisan calls the narrator his son Philip.",
+          "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67908-67913, 68878-68880",
+          "note": "The dialogue is told on the page for Bardaisan. The lines read here do not say who wrote it."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Bardaisan, a skilled debater in Syriac, the language of Edessa, composed dialogues against the followers of Marcion and against others, and wrote many other works in his own language. He says Bardaisan's pupils, of whom he had very many, translated these works from Syriac into Greek.",
+          "reference": "Eusebius, Church History IV.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26633-26639; the Greek for pupils is in the translator's note, lines 26637-26638"
+        },
+        {
+          "when": "date unknown",
+          "text": "Theodoret writes in his Compendium of Heretical Fables that Bardaisan wrote much in Syriac, which certain others put into Greek, and that he himself came on Bardaisan's books against fate and against the heresy of Marcion.",
+          "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29766-29770 (Latin)",
+          "note": "Held in Migne's Latin; the Greek is not read here."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Bardaisan was at first a follower of Valentinus, but afterward rejected his teaching and refuted most of his fictions. He adds that Bardaisan did not entirely wash off the filth of the old heresy.",
+          "reference": "Eusebius, Church History IV.30.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26652-26657",
+          "note": "The judgment is Eusebius's own. Epiphanius, above, says Bardaisan came out of the church."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Ephrem, Sozomen and Theodoret tell how the school's songs were made",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Ephrem writes that Bardaisan made hymns and joined them to tunes, and composed psalms, which are songs for worship, bringing in new melodies. He says Bardaisan mixed poison with sweetness for the simple, looked to David to be adorned with his beauty, and likewise composed 150 psalms.",
+          "reference": "Ephrem, Hymn against Heresies 53, in Gwynn's English, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 11241-11247; Benedictus's Latin, cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt lines 116904-116921",
+          "note": "Ephrem's charge. He gives the songs to Bardaisan himself; Sozomen and Theodoret, below, give them to his son."
+        },
+        {
+          "when": "date unknown",
+          "text": "Ephrem quotes a line from a hymn of Bardaisan's son that calls on Teshri, the first month, mother of the year, to bring forth another Teshri. He says it is about the Mother of Life, asked to bear a daughter like herself, and that Bardaisan himself spoke of Teshri and Marheshwan, the month after it.",
+          "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2498; the Syriac in Latin letters, lines 2682-2683",
+          "note": "Ephrem's reading of the line; the son is not named in his words."
+        },
+        {
+          "when": "date unknown",
+          "text": "Sozomen writes that learned men once flourished in Osrhoene, among them Bardaisan, who devised what he calls a heresy named for him, and his son Harmonius. He says it is related that Harmonius was deeply versed in Greek learning and was the first to put his native tongue to meters and musical laws, the beat and pattern of verse.",
+          "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32079-32087",
+          "note": "Sozomen's report; he writes in the 400s and says it is related. The Greek of this book is not held; Hartranft's English is read."
+        },
+        {
+          "when": "date unknown",
+          "text": "Sozomen says Harmonius gave these verses to the choirs, and that the Syrians still often sing the same melodies, though not Harmonius's own words. He says Harmonius, not wholly free of his father's errors, held opinions from the Greek philosophers on the soul, on how the body comes to be and passes away, and on rebirth, and put some of them into his songs.",
+          "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32087-32094"
+        },
+        {
+          "when": "date unknown",
+          "text": "Theodoret writes that Harmonius, the son of Bardaisan, composed songs and, by mixing sweetness of melody with his impiety, beguiled the hearers and led them to their destruction.",
+          "reference": "Theodoret, Church History IV.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 15057-15063",
+          "note": "Theodoret's judgment of the songs, in his own words."
+        },
+        {
+          "when": "date unknown",
+          "text": "Theodoret writes in his Compendium that they say Harmonius, Bardaisan's son, learned Greek at Athens, and that he wrote much in Syriac.",
+          "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29770-29772 (Latin)",
+          "note": "Theodoret gives it as what they say."
+        }
+      ]
+    },
+    {
+      "when": "The 300s",
+      "headline": "Ephrem writes against the school and answers its songs",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Ephrem writes against Bardaisan's teaching in his Prose Refutations. He asks the party of Bardaisan what supports the light and heavy beings Bardaisan places in empty space, and at the end of a long argument says the School of Bardaisan cannot go on inventing from his principles.",
+          "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 606-609, 2504",
+          "note": "Ephrem's charge. The second passage stands in a discourse headed Against Mani (lines 2399-2400), where he argues against Bardaisan (lines 2494-2504)."
+        },
+        {
+          "when": "date unknown",
+          "text": "Ephrem calls Bardaisan the teacher of Mani, and speaks of the school of Bardaisan and Mani.",
+          "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 428, 2454",
+          "note": "Ephrem's charge. Mani is told on its own page."
+        },
+        {
+          "when": "date unknown",
+          "text": "Ephrem tells his hearers to ask Bardaisan's followers why they took their name from Bardaisan, since the apostle taught many nations and marked none with his own name. He asks whether to be called Christians or Daisanites, which he calls rotten tares, weeds sown among the wheat.",
+          "reference": "Ephrem, Hymn against Heresies 22, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 46984-46991, 47017-47018 (Latin); cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt lines 104210-104216, 104274-104278",
+          "note": "Ephrem's charge, held only in Latin. Daisanites is the Latin's form of the name. The Latin first asks whether it is better to be called a Christian or a Marcionite."
+        },
+        {
+          "when": "date unknown",
+          "text": "Ephrem asks his hearers to pray for Bardaisan's pupils, that they rave no more. He says they say, as children do, that something flowed down from the Father of Life, and that the Mother conceived a hidden son and bore him, and he was called the son of the living.",
+          "reference": "Ephrem, Hymn against Heresies 55, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47350-47353 (Latin)",
+          "note": "Ephrem's report, held only in Latin; the sense of these lines is uncertain."
+        },
+        {
+          "when": "date unknown",
+          "text": "Sozomen writes that when Ephrem saw the Syrians charmed by the beauty of the words and the melody, he feared they would take in the same opinions. Though he had no Greek learning, he studied the meters of Harmonius and composed similar poems in line with the church's teaching. Sozomen says that from then on the Syrians sang Ephrem's odes by the law of the ode Harmonius had set.",
+          "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32094-32103",
+          "note": "Sozomen's report."
+        },
+        {
+          "when": "date unknown",
+          "text": "Theodoret writes that Ephrem adopted the music of the songs but set it to piety, and so gave the hearers great delight and a healing medicine. He says these songs are still used to enliven the festivals of the martyrs.",
+          "reference": "Theodoret, Church History IV.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 15063-15066",
+          "note": "Theodoret's report. It is not clear whether his these songs are Harmonius's or Ephrem's."
+        }
+      ]
+    },
+    {
+      "when": "The early 400s",
+      "headline": "Rabbula, bishop of Edessa, pulls down the school's meeting house and baptizes them",
+      "lines": [
+        {
+          "when": "about 412, the year 723",
+          "text": "The Chronicle of Edessa records that in the year 723 Rabbula became bishop in Edessa.",
+          "reference": "Chronicle of Edessa 51, cic/texts/chronicle-of-edessa_cowper.txt line 145; the year is worked out by taking 311 from 723, the translator's rule (line 390)",
+          "note": "The entry names no month, so 411 is also possible by the same rule."
+        },
+        {
+          "when": "date unknown",
+          "text": "The story of Rabbula's life says Bardaisan's evil teaching flourished at Edessa above all, until Rabbula fought it and overcame it. It calls Bardaisan accursed and says that, by the cunning and sweetness of his song, he had drawn to himself all the leading men of the city, and used them as a strong wall.",
+          "reference": "Life of Rabbula, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47786-47790",
+          "note": "The Life praises its hero and is held only in Latin; it gives the teaching no content beyond calling it evil."
+        },
+        {
+          "when": "date unknown",
+          "text": "The story says that with a peaceful and kind voice Rabbula pulled down the meeting house of the Bardaisanites to its foundations, carried all its furnishings into his own church, and took even the stones for his own use. It says that, as for the people, he was wholly set on persuading them gently and bringing them under him peacefully.",
+          "reference": "Life of Rabbula, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47808-47811",
+          "note": "The Life's own words, written in praise of Rabbula. It gives no year for these acts."
+        },
+        {
+          "when": "date unknown",
+          "text": "The story says Rabbula brought them back to the firm truth of the Church of the Apostles, so that they refuted and condemned their error. Then, it says, he baptized them in Christ.",
+          "reference": "Life of Rabbula, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47811-47812",
+          "note": "The scan reads revicerent; revincerent, refuted, is the sense. The Life gives no reason for the baptism."
+        },
+        {
+          "when": "about 435, the year 746",
+          "text": "The Chronicle of Edessa records that in the year 746 Rabbula, bishop of Edessa, departed from the world on the eighth of Ab.",
+          "reference": "Chronicle of Edessa 59, cic/texts/chronicle-of-edessa_cowper.txt line 161; the year is worked out by taking 311 from 746, the translator's rule (line 390)"
+        }
+      ]
+    },
+    {
+      "when": "Later centuries",
+      "headline": "Later writers name the school and keep the account",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Augustine lists the Bardesanistae, named for a Bardesanes who, he says, is reported to have been at first distinguished in the teaching of Christ, but afterward fell, though not in every way, into the heresy of Valentinus.",
+          "reference": "Augustine, On Heresies 35, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1692-1695, 1713",
+          "note": "The scan reads Bardesanistae as BanpzsaNISTE, and the sentence breaks across a page of notes; line 1713 ends it."
+        },
+        {
+          "when": "date unknown",
+          "text": "A passage given under the name of Jacob of Edessa passes on the witness of a learned man of Harran who argued hard for fate. It says he argued against a learned man of Edessa from Bardaisan's school, who attacked fate and wanted to overturn it by things that happen naturally on earth.",
+          "reference": "Passage under Jacob of Edessa's name, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47836-47841",
+          "note": "Held only in Latin. The lines read give no date for the debate."
+        },
+        {
+          "when": "the twelfth century",
+          "text": "Michael the Syrian tells of Harmonius, the son of Bardaisan, who composed songs mixed with his impiety and drew many people toward destruction by the pleasing language of these songs. He says that Ephrem borrowed their arrangement and measure and made hymns full of piety.",
+          "reference": "Michael the Syrian, Chronicle, in Chabot's French, cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt lines 60630, 60695-60702",
+          "note": "A much later source; it tells the account much as Theodoret does."
+        }
+      ]
+    }
+  ],
+  "uncertain": [
+    "Whose songs they were. Ephrem gives the hymns and the 150 psalms to Bardaisan, and the Teshri hymn to his son, whom he does not name. Sozomen and Theodoret give the songs to the son, Harmonius. (Ephrem: Hymn 53, Gwynn's English, lines 11241-11247; Prose Refutations, line 2498. Sozomen, lines 32085-32094. Theodoret, lines 15057-15063.)",
+    "What the songs taught. Sozomen says Harmonius put into his songs Greek ideas about the soul, about how the body comes to be and passes away, and about rebirth. Ephrem says the Teshri hymn is about the Mother of Life, asked to bear a daughter like herself, and that Bardaisan's pupils say something came down from the Father of Life and the Mother bore a hidden son. Each is a hostile writer's report, and the school's own words come down only in Ephrem's quotations. The Latin of the last passage is hard to read, and its sense is uncertain. (Sozomen, lines 32090-32094; Prose Refutations, line 2498; Nau, lines 47342-47353, 47382.)",
+    "The songs of their gatherings. Ephrem repeats a song in which a woman laments that her God and Lord has left her alone, and says the poet dressed it in Christ's words from the cross. Benedictus's Latin says such songs were sung among them in secret gatherings; Nau's Latin says only their hidden song. The words are uncertain, and this card does not tell them as the record. (Nau, lines 47396-47400; Benedictus, lines 117740-117747.)",
+    "Where Bardaisan began. Epiphanius says he came out of the holy church of God. Eusebius says he was at first a follower of Valentinus, then rejected his teaching. Augustine says he was reported to have been at first distinguished in the teaching of Christ, and later fell, though not in every way, into the heresy of Valentinus. (Epiphanius, line 26330; Eusebius, lines 26652-26656; Augustine, lines 1692-1695, 1713.)",
+    "When Bardaisan lived. The Chronicle of Edessa gives his birth in its year 465, about 154 by its translator's rule. A note by the translator quotes the Syriac Miscellanies, which has him, as one who spread the doctrine of Valentinus, famous in the year 479. The Chronicle was set down much later. (Chronicle of Edessa, lines 36, 49, 268, 390.)",
+    "Who wrote the Life of Rabbula. The passage held here praises Rabbula and does not say who wrote it. It is held only in Latin. (Nau, lines 47786-47812.)",
+    "Why Rabbula baptized them. The Life says only that he baptized them in Christ after they had condemned their error. (Nau, lines 47811-47812.)",
+    "When the school ended at Edessa. The Life gives no year. The Chronicle of Edessa gives Rabbula's years as bishop, from about 412 to about 435. (Chronicle of Edessa, lines 145, 161.)",
+    "A later man of the school. A passage under Jacob of Edessa's name tells of a learned man of Edessa from Bardaisan's school who argued against fate. It gives no date for the debate and is held only in Latin. (Nau, lines 47836-47841.)",
+    "Marinus the Bardaisanite. A dialogue On the Right Faith in God, which went out under Origen's name, has a speaker Marinus, called a Bardaisanite, who holds that a person is soul alone and that the body is the soul's chain. The dialogue is not held here; only a note in an edition of Origen tells of it, so what Marinus said is not told here as the record. (Migne's Origen, lines 78233-78240.)",
+    "Who wrote the Book of the Laws of Countries. The dialogue names its narrator Philip, and the lines read here do not say who wrote it. (Book of the Laws of Countries, lines 67908-67913, 68878-68880.)"
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "O Teshri, mother of the year, bring forth for us another Teshri.",
+      "printed": "O TESHRI, Mother of the year, Produce for us another TESHRI",
+      "work": "Ephrem the Syrian, Prose Refutations, quoting a hymn of Bardaisan's son, tr. C. W. Mitchell",
+      "file": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt",
+      "lines": "2498",
+      "original": "O Teshri, 'emma dshaqqa, 'audled lan Teshri hreqa.",
+      "originalFile": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt",
+      "originalLines": "2682-2683",
+      "uncertain": "Rendered from Mitchell's English. The Syriac is held only as F. C. Burkitt's transliteration into Latin letters, which his own English (lines 2685-2686) renders as the same line. Mitchell's Produce is set as bring forth, since produce in its modern sense means to manufacture."
+    },
+    {
+      "modern": "For simple people he mixed poison with sweetness. The sick will not choose healthy food.",
+      "printed": "He blended for the simple poison with sweetness. The sick will not choose the food of wholesomeness.",
+      "work": "Ephrem the Syrian, Hymn against Heresies 53, tr. John Gwynn (Nicene and Post-Nicene Fathers, second series, 13)",
+      "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+      "lines": "11243-11245",
+      "uncertain": "Rendered from Gwynn's English. The Syriac is not held in a readable print. Benedictus's Latin (lines 116909-116915 of his Syriac and Latin edition) confirms the reading, in a scan that prints the long s as f: it says he mixed poison diluted with honey for the unwary, since they scorned wholesomer foods when the stomach was sick."
+    }
+  ],
+  "briefReferences": [
+    "Ephrem, Prose Refutations, line 2498: a hymn line of Bardaisan's son, Teshri the first month, and the Mother of Life asked to bear a daughter; lines 2680–2686, Burkitt's Syriac in Latin letters and his English; lines 2399–2400 and 2494–2504, the discourse headed Against Mani, which argues against Bardaisan.",
+    "Ephrem, Hymn against Heresies 53, Gwynn's English, lines 11241–11247, and Benedictus's Latin, lines 116904–116921: Bardaisan made hymns and tunes and 150 psalms; poison with sweetness; the sick will not choose healthy food.",
+    "Eusebius, Church History IV.30, lines 26633–26639: Bardaisan's pupils put his works into Greek.",
+    "Sozomen, Church History III.16, lines 32079–32093: Harmonius, the first to put his native tongue to meters; the verses given to choirs; Greek ideas on the soul, the body and rebirth.",
+    "Ephrem, Hymn against Heresies 55, Nau's Latin, lines 47350–47353: the pupils say something came down from the Father of Life, and the Mother bore a hidden son.",
+    "Ephrem, Hymn against Heresies 22, Nau's Latin, lines 46984–46991 and 47017–47018, and Benedictus's Latin, lines 104210–104216 and 104274–104278: why the followers took Bardaisan's name; the apostle named no nation after himself; Christians or Daisanites.",
+    "Sozomen, Church History III.16, lines 32094–32103: Ephrem fears the Syrians will take in the teaching, studies Harmonius's meters, and the Syrians sing Ephrem's songs by the rule of song Harmonius set.",
+    "Chronicle of Edessa, line 145, with the translator's rule at line 390: Rabbula becomes bishop in the year 723.",
+    "Life of Rabbula, Nau's Latin, lines 47786–47790 and 47808–47812: the teaching, the leading men drawn by song, the meeting house pulled down, the furnishings and stones carried off, the return to the church, the baptism.",
+    "Epiphanius, Panarion 56, lines 26325–26328, and Sozomen, lines 32079–32081: Edessa and Osrhoene.",
+    "Mitchell's note at line 2568: Teshri is October and Marheshwan November, the old Aramaic names of the months."
+  ]
+}
