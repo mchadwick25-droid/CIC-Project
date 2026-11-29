@@ -1,44 +1,68 @@
-# Church Family Tree: project manager status, 2026-11-29
+# Church Family Tree: project manager status, 2026-11-29 (hand-over 7, about 18:15 UTC)
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 ## How the work runs now
 
-- Each batch runs one stage per session, ending at each of Mark's stops (Decision-Log, "A fresh batch session at each of Mark's stops; no dollar caps; the tree leaves Church in Conversation alone", 2026-11-29). There are no dollar caps on batch sessions. Recording runs keep their credit caps.
-- The project manager watches a session by its numbers alone: `get_session` gives its cost (`usage.cost_usd`) and context (`context_usage.used_tokens`). It never reads a session's transcript. It reports a session past 200,000 tokens to Mark and stops nothing.
-- Mark works directly with each batch session. The project manager sends it nothing unless he asks.
-- The tree goes live when a pull request merges into `main` and the Cloudflare deploy succeeds. Church in Conversation and its `live` branch are not touched.
-- The container cannot fetch churchfamilytree.com. Mark checks the site by eye.
+- One planned stop per batch, at the finished drafts ([#1873](https://github.com/mchadwick25-droid/CIC-Project/pull/1873)). Thread context line 200,000 tokens ([#1871](https://github.com/mchadwick25-droid/CIC-Project/pull/1871)). No dollar caps on batch sessions. Recording runs: 25,000 credits, in Mark's words. Mark waived the sample-first stop for the batch 14 run only.
+- Watch sessions by `get_session` numbers only; never read transcripts. Report a session past 200,000 tokens to Mark and stop nothing.
+- Merging a session's own PR when CI is green is fine. No PRs for small status notes.
+- The tree goes live when a PR merges into `main`. The container cannot reach churchfamilytree.com; Mark checks by eye.
+- Mark's way: short messages; a link every time a PR, page or session is named; no defending or explaining; no new checks, limits or rules without his ruling; do not guess he is the holdup; one question at a time, only when blocked; report once when things finish.
 
-## Running now
+## Done
 
-- **Batch 14: Methodius of Olympus, the Antiochene church, the Anatolian church.** Session `session_01JMNsSC6umpgjx8kHgeLS8B` (started before the stage rule). All three are in one pull request, [#1867](https://github.com/mchadwick25-droid/CIC-Project/pull/1867), on `claude/cft-release-methodius`, with CI running; the session merges it when green. Cost on its record: $64.40 ($40.11 Opus, $24.28 Sonnet); context about 340,000 tokens. Still owed after the merge: a recording run (Methodius in Alice, the two traditions in Daniel), on Mark's approval with a credit cap and a sample first. Pages: finished briefs https://claude.ai/artifact/1Aks88ykiTAc13SwF7oHRJ.
-- The last two managers, `session_01JMNsS9zv4G8YR31NgfZ6Xf` (told by Mark to archive itself when batch 14 finishes) and `session_01JMNsSAwnKosjtX7cBNkw6s` (this hand-over), do no further work.
+- Batch 14: briefs [#1867](https://github.com/mchadwick25-droid/CIC-Project/pull/1867), recordings [#1874](https://github.com/mchadwick25-droid/CIC-Project/pull/1874) merged.
+- Batch 15 traditions merged: Danubian [#1877](https://github.com/mchadwick25-droid/CIC-Project/pull/1877), Bardaisanite [#1878](https://github.com/mchadwick25-droid/CIC-Project/pull/1878), Modalist [#1879](https://github.com/mchadwick25-droid/CIC-Project/pull/1879).
+- 64 KB card limit removed: [#1880](https://github.com/mchadwick25-droid/CIC-Project/pull/1880) merged 17:49 UTC (Mark: "Who said it must be under 64 kb that's crap made up stuff to make things harder"). Session https://claude.ai/code/session_01JMNsS9d3gCBFUWj6Nvwdwd is done.
 
-## The era 1 finish plan
+## Running (numbers at about 18:00 UTC)
 
-On one page for Mark: https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib. Its question, "Is this the plan, in this order?" (A as laid out, B fold the eight cards into the batches, C regroup), has no answer yet. Its cost section still shows the dollar caps that were dropped later; bring the page up to date when it next goes to Mark.
+- **Era 1 brief, stage 5**, https://claude.ai/code/session_01JMNsSCfe2bkQJSmS4RbGCQ: 188,410 tokens (200,000 line close), $67.03. Waiting on [#1881](https://github.com/mchadwick25-droid/CIC-Project/pull/1881); it merges when green. Seen at 18:0x: all checks passed except Validate world-census (about 24 minutes), Engine test suite and Library validators, still running. Era brief not live until it merges.
+- **Card session 2**, https://claude.ai/code/session_01JMNsS9Yf1QaNTLCiheWr2P: **435,283 tokens, past the 200,000 line**, $123.76. Working: Valentinian and Palestinian cards, then the six era 1 river cards (Latin West recheck running; Greek East list sent to the Library session). River cards are ON HOLD until Mark approves a river template, https://claude.ai/artifact/LZaQPJmyKJPkzcAgXu2oga .
+- **Library session**, https://claude.ai/code/session_01JMNsSDAFUP2ggLTb8evd25: **478,778 tokens, past the 200,000 line**, $46.82. Proposing historians per river with rights status; writes nothing to the repo. Pages: https://claude.ai/artifact/LwfkHT7M8b2u4oo3Bc9TxX and https://claude.ai/artifact/AXi42vyrXUHEefA3NSmm6U .
 
-What "done" means (Decision-Log, 2026-11-26 and 2026-11-28): every era 1 tradition, person and council at C or better (new work at B or with Mark's sign-off), the era 1 brief, and every era 1 card in the new layout with its timeline. Only D and below are upgraded this pass.
+## River cards: Mark's direction
 
-What is left after batch 14:
+A river card tells the whole river's story and timeline (not cut into eras), lists the most influential traditions and people and when, and its short description names the ways people know the river (Catholic, Eastern Orthodox, Early Church). The sweep may use summaries by several respected historians from inside the tradition plus one or more covering all rivers; outside voices kept to a minimum; where no clear inside voice exists, an expert who writes as an expert, not a critic, may stand in. Short credited quotations and paraphrase of in-copyright works are fine ("we can do research just like any other person").
+Six era 1 rivers: Early Church (census lane on main still reads "Origin — before the lanes divide"; Mark says renamed, not confirmed in the file), Non-Nicene Traditions, Africa, Syriac East & Asia, Greek East & Orthodoxy, Latin West & Catholicism. Africa's river card (`Build/Ministry/Operations/Audits/2026-11-26_era1-cards/river-africa.layout.json`) exists but is era-bound and unreleased. The era 1 card itself is done (released 2026-11-26); no more work on it.
 
-1. **Card session.** Eight cards into the new layout, timeline included, for texts that already pass: Irenaeus of Lyon, Hermas, Pliny the Younger, Marcion of Pontus, Polycrates of Ephesus, Dionysius of Alexandria, Novatian, and the Roman church (third century). The briefs are settled and are not touched.
-2. **Batch 15:** Valentinian and other Gnostic Christianities (D, 206 words), the Palestinian church (D, 196), Danubian Latin Christianity (D, 235), with the Palestinian and Danubian cards.
-3. **Batch 16:** Modalist Monarchianism (F, 155), the Bardaisanite current (F, 147), with their cards, and the era 1 brief (`kinds/era.md`). Their sources were vendored on 2026-11-26 (Open-Gaps 437). The 28 November handover says the era brief is "revised to option b"; no entry in `Decision-Log.md` or `Open-Gaps.md` says what option b is. Ask Mark before the era brief starts.
-4. **Era recording player.** Nothing on the site can play an era recording yet, because the narration manifest is keyed by entry. A small code session, done before the era brief is recorded.
-5. **Recording runs** after batches 15 and 16, in Daniel, each under 25,000 credits in Mark's words, sample first.
-6. **Close-out.** Era 1 checked against the definition; Mark looks at the site; this page updated; hand-over.
+## Open with Mark
 
-Left out by Mark's rulings: the nine already at C or better (Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius); the Ebionites ("leave it"); Novatianism (B).
+- Rule for "most influential" (A documented links and held sources only, recommended; B census counts; C writer's judgment checked), and how long each river's list runs.
+- River template approval.
+- Open-Gaps 456, 464, 467, 468-477.
+- "Option b" for the era brief: no entry says what it is.
+- Palladius, Modalist and Avida documented stories; Libya in Modalist modernCountries (Open-Gaps entries from the batch 15 releases).
+- Stage Two Kit section 4 conflict: person briefs "wait for a new voice" vs Alice, which Mark has used.
+- Unnamed-figure and vague-inference check ("a bishop without a name"): batch 15 only, or a standing review rule via kit change order. Not chosen.
+- Whether to speed or trim the 24-minute census validation CI job.
+
+## Remaining work, in order
+
+1. Confirm #1881 merged and the era 1 brief live.
+2. Valentinian and Palestinian cards (card session 2).
+3. River cards, after template approval and the Library page.
+4. Batch 15 recordings (three traditions and the era brief), all in Daniel, each under 25,000 credits once Mark names the cap; then the era recording player (the narration manifest is keyed by entry, so nothing plays an era recording yet; small code session, before the era brief is recorded).
+5. Era 1 close-out: check against the definition (Decision-Log 2026-11-26 and 2026-11-28); Mark looks at the site; plan page https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib updated; hand-over.
+
+## Archived, do not touch
+
+Card session 1; batch 15 stages 2, 3, review 2, research, slate, recording run; PM 5 and PM 6 sessions; previous manager `session_01JMNsSDQ5vsYZXqYHoF2ryn` does no further work.
+
+## Standing cautions
+
+- Quote only Mark's own words as his; check any rule a hand-over attributes to him against the Decision-Log.
+- Say what is known from a record and what is a guess.
+- Hand over before the manager's own context passes 200,000 tokens.
 
 ## Usage dashboard
 
-"Church Family Tree use", https://claude.ai/artifact/DGSeJPe9pGmkCvoZ1zLj8P. To refresh it: run `python3 tools/cft_usage_report.py <outdir> 60` (the Cloudflare host is connected in the container), upload `cft_usage.json` to the dashboard as an asset, and point every dataset's `source.url` at the new upload with `updated` set. On 2026-11-29 at 01:49 UTC the figures had not moved since the last upload (154 visits in 60 days, almost none since 27 November).
+"Church Family Tree use", https://claude.ai/artifact/DGSeJPe9pGmkCvoZ1zLj8P. Refresh: `python3 tools/cft_usage_report.py <outdir> 60`, upload `cft_usage.json` as an asset, point every dataset's `source.url` at it.
 
 ## Open items
 
-| Item | Branch @ commit | Where it stands |
+| Item | Branch | Where it stands |
 |---|---|---|
-| Clement rework | `claude/cft-rework-clement` @ `cc2431088` | Set aside: C or better is not upgraded this pass. |
-| `praat-parselmouth` | none | Every recording session must have it installed (`pip install praat-parselmouth`) for `Build/tools/check_narration_chunk.py`. |
+| Clement rework | `claude/cft-rework-clement` | Set aside: C or better not upgraded this pass. |
+| `praat-parselmouth` | none | Recording sessions must `pip install praat-parselmouth` for `Build/tools/check_narration_chunk.py`. |
