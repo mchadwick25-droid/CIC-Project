@@ -9,7 +9,7 @@ Branch `claude/cft-era1-rivers-palestinian`, merged with `origin/main`. Nothing 
   - Entry `palestinian-church-pre-constantinian`: `shortDescription`, `briefSources`, `timeline`, `uncertain` and `dates` ("Late 2nd century to about 311") from its layout, and `modernWorks` (the four editions in Card_Edits "Entry fields"), appended in the key order of the other cards. The brief (`longDescription`) is untouched.
 - **`cft-website/index.html`**: `RIVER_ORIGINS` lane 4 `reason` replaced with the wording in `Check_river-africa.md` section 3, which `Check_river-africa.new.md` section "origin-record" confirms word for word (the two do not differ). No other record text changed. The rebuilt map data followed through `atlas-sync`.
 - **Tree page** rebuilt: `cft-website/tree/palestinian-church-pre-constantinian.html` only.
-- **Open-Gaps** entries 479 to 487: 479 the river click and `openPanelEdge` found deleted on 2026-11-23 and restored; 480 to 486 one per card (Palestinian, Africa, Syriac East, Non-Nicene, First Churches, Greek East, Latin West); 487 the Valentinian census texts.
+- **Open-Gaps** entries 481 to 489: 479 the river click and `openPanelEdge` found deleted on 2026-11-23 and restored; 480 to 486 one per card (Palestinian, Africa, Syriac East, Non-Nicene, First Churches, Greek East, Latin West); 487 the Valentinian census texts.
 - **`Flags_For_Mark.md`** (this folder): the consolidated list. **`release_rivers.py`**: the merge script, kept as the record of how the census was written.
 
 ## Judgment calls
@@ -29,7 +29,7 @@ Branch `claude/cft-era1-rivers-palestinian`, merged with `origin/main`. Nothing 
 | `atlas-check`, `atlas-check --edges-only` | both exit 0, no differences |
 | `node tools/build_tree_site.mjs` | pass (1781 own files, 0 mismatched) |
 | `node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs` | 89 of 89 |
-| `check_open_gaps_numbers.py` | exit 0 (after entries 479-487) |
+| `check_open_gaps_numbers.py` | exit 0 (after entries 481-489) |
 | `profile_readability` on each `shortDescription` | all seven pass (Palestinian grade 12.6, names out 9.1; Africa 11.5/6.4; First Churches 9.0/6.7; Greek East 12.6/8.5; Latin West 8.4/6.7; Non-Nicene 13.2/9.6; Syriac East 13.5/9.7; all under the names-out ceiling of 10) |
 | `profile_readability` on First Churches P8.6 alone | FAIL: grade 10.7 names out, ease 56.1 (64 words); ruling 6 in Flags_For_Mark.md; not edited |
 | `validate_census_*.test.mjs` (16 files, three at a time) | all pass (card 12, card_layout 2, council 11, kind 6, modern_works 2, online 10, outcome 7, people 14, quotation_originals 17, renderings 12, retired 4, river_cards 6, river_origins 9, search_names 6, secondary 6, story_text 6) |
