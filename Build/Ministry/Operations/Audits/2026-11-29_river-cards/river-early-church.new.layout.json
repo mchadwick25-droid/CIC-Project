@@ -3,8 +3,8 @@
  "lane": 0,
  "title": "Early Church",
  "dates": "From before the fire of Rome in 64 to the reign of Justinian",
- "datesNote": "The map places the river’s first tradition at 70 only to place it. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64, which is Widely Accepted. Its last lines are the reports of Procopius under Justinian. Some later years are worked out from the old sources’ own reigns and consulates, with the working in the line. Others are the year an editor prints in a heading, marked Widely Accepted. The household churches are recorded on the tree as carried on by living churches.",
- "shortDescription": "The river of the first churches, before the other rivers part from it. It carries the household churches, the second-century defenders of the faith, the Ebionites, Montanism and Novatianism.",
+ "datesNote": "The map places the river’s first tradition at 70 only to place it. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64, which is Widely Accepted. Its last lines are the reports of Procopius under Justinian. Some later years are worked out from the old sources’ own reigns and consulates, with the working in the line. Others are the year an editor gives in a heading or a note, marked Widely Accepted. The household churches are recorded on the tree as carried on by living churches.",
+ "shortDescription": "The river of the first churches, before the other rivers part from it. It carries the household churches and the second-century defenders of the faith. It also carries the Ebionites, Montanism and Novatianism.",
  "timeline": [
   {
    "when": "Before the war at Jerusalem, and the fire of Rome in 64",
@@ -20,7 +20,7 @@
     {
      "when": "before the war, as Eusebius tells it",
      "text": "Eusebius writes that a revelation, given to approved men there, commanded the church in Jerusalem to leave the city. It was to live in a town of Perea called Pella.",
-     "reference": "Eusebius, Church History III.5.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 15291-15296",
+     "reference": "Eusebius, Church History III.5.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 15291-15293; Josephus, The Jewish War III.3.3 (Whiston’s English), cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt lines 108321-108329",
      "note": "Eusebius wrote more than two centuries later. He gives no year. Perea is the land east of the Jordan."
     },
     {
@@ -61,7 +61,7 @@
     {
      "when": "date unknown",
      "text": "Ignatius writes that the bishop presides in the place of God, the elders in the place of the apostles’ assembly, and the deacons are to be honored. A proper Eucharist, the thanksgiving meal, he says, is one the bishop leads or entrusts to another.",
-     "reference": "Ignatius, To the Magnesians 6 and To the Smyrnaeans 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5851-5856, 8274-8289"
+     "reference": "Ignatius, To the Magnesians 6 and To the Smyrnaeans 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5851-5856, 8274-8289; Justin, First Apology 66, same file, lines 16444-16446"
     },
     {
      "when": "date unknown",
@@ -95,7 +95,7 @@
     },
     {
      "when": "about the middle of the 2nd century, in Duchesne’s account",
-     "text": "Duchesne, in Histoire ancienne de l’Église, writes that about the middle of the second century the rule of one bishop appears as an accepted, traditional fact at Rome, Lyon, Corinth, Athens and Crete, as in the East. He finds no trace of a protest against a sudden change from rule by a group of leaders to rule by one.",
+     "text": "Duchesne, in Histoire ancienne de l’Église, looks at the churches about the middle of the second century. At Rome, Lyon, Corinth, Athens and Crete, as in the East, he writes, the rule of one bishop appears as an accepted, traditional fact. He finds no trace of a protest against a sudden change from rule by a group of leaders to rule by one.",
      "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 7, p. 91, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 3393-3401",
      "note": "Duchesne’s account, a Catholic reading. The old witnesses name church leaders differently (see the open questions).",
      "confidence": "Dominant Modern Reconstruction"
@@ -221,8 +221,8 @@
     },
     {
      "when": "date unknown",
-     "text": "Irenaeus writes to Victor that the elders before Soter did not keep the fourteenth day. Yet they lived at peace with visitors who did, and sent them the eucharist, the bread of the Lord’s Supper. Eusebius calls him a peacemaker, true to his name, which means peace.",
-     "reference": "Irenaeus, in Eusebius, Church History V.24.14-18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31527-31553, 31659-31666",
+     "text": "Irenaeus writes to Victor that the elders before Soter did not keep the fourteenth day. Yet they lived at peace with visitors who did, and sent them the eucharist, the bread and wine of the thanksgiving. Eusebius calls him a peacemaker, true to his name, which means peace.",
+     "reference": "Irenaeus, in Eusebius, Church History V.24.14-18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31527-31553, 31659-31666; Justin, First Apology 65, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16433-16436",
      "note": "Irenaeus’s own words, as Eusebius keeps them."
     },
     {
@@ -240,7 +240,7 @@
      "confidence": "Dominant Modern Reconstruction"
     },
     {
-     "when": "by the 3rd century, in Duchesne’s account",
+     "when": "from Victor to Stephen, in Duchesne’s account",
      "text": "Duchesne, in Histoire ancienne de l’Église, writes that Rome’s special authority was felt more than defined. In conflicts, as under Victor and Stephen, the claims of Peter’s see lost some of their plainness. In the ordinary course, he writes, Rome kept its old place as the common center of Christianity.",
      "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 26, pp. 536-537, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 19449, 19465-19473",
      "note": "Duchesne’s account, a Catholic reading. Set it beside Harnack’s line above.",
@@ -321,7 +321,7 @@
     },
     {
      "when": "from 249 to 303, in Harnack’s account",
-     "text": "Harnack, in The Mission and Expansion of Christianity, writes that Christians enjoyed a \"halcyon immunity\" from the reign of Gallienus alone to Diocletian’s nineteenth year. The great expansion of the Christian religion, he says, took place in this period. Before it, from 249 to 258, came two severe persecutions, under Decius and Valerian, and the last and fiercest began in February 303.",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that Christians enjoyed a \"halcyon immunity\" from the reign of Gallienus alone to Diocletian’s nineteenth year. The great expansion of the Christian religion, he says, took place in this period. Just before it, from 249 to 258, came two severe persecutions, under Decius and Valerian. The last and fiercest began in February 303.",
      "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", p. 494, archive.org missionexpansion01harnuoft, text lines 29471-29488",
      "note": "Harnack’s account, a liberal Protestant reading. The years are his.",
      "confidence": "Dominant Modern Reconstruction"
@@ -360,7 +360,7 @@
     {
      "when": "325",
      "text": "The Council of Nicaea rules that clergy of the Cathari, the Novatians, who come over to the church may stay in the clergy. First they must promise in writing to follow its teaching, and to share communion with the twice married and with the lapsed who have done penance.",
-     "reference": "Council of Nicaea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3768-3779",
+     "reference": "Council of Nicaea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3768-3779, and the editor’s note, line 3803",
      "note": "The year 325 is the heading of the council in the file (line 2285).",
      "confidence": "Widely Accepted"
     },
@@ -372,16 +372,16 @@
      "confidence": "Dominant Modern Reconstruction"
     },
     {
-     "when": "from the close of the 2nd century, in Harnack’s account",
-     "text": "Harnack, in The Mission and Expansion of Christianity, writes that since the close of the second century the church’s synods, with their metropolitans, the bishops of each province’s chief city, had been shaped on the empire’s provincial assemblies.",
-     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", p. 496, archive.org missionexpansion01harnuoft, text lines 29595-29598",
+     "when": "from the close of the 2nd century to Maximinus Daza, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes of the church’s synods and their metropolitans, the bishops of each province’s chief city. Since the close of the second century, he says, these had been shaped on the empire’s provincial assemblies. A century later the emperor Maximinus Daza tried to copy this order, setting a high priest of the old gods over each province.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", pp. 495-496, archive.org missionexpansion01harnuoft, text lines 29534, 29586-29601; Council of Antioch, canon 9, cic/texts/npnf214_seven-ecumenical-councils.xml lines 9797-9800",
      "note": "Harnack’s account, a liberal Protestant reading.",
      "confidence": "Dominant Modern Reconstruction"
     },
     {
      "when": "367",
      "text": "Athanasius, in his thirty-ninth festal letter, sets \"the Teaching of the Apostles, and the Shepherd\" among books for newcomers, outside the canon, the list of Scripture. He calls apocryphal writings an invention of heretics.",
-     "reference": "Athanasius, Festal Letter 39.7, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68717-68718, 68815-68826",
+     "reference": "Athanasius, Festal Letter 39.7, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68716-68720, 68772-68773, 68815-68826",
      "note": "The year 367 is the letter’s heading in the file (line 68717).",
      "confidence": "Widely Accepted"
     },
@@ -413,7 +413,7 @@
     {
      "when": "date unknown",
      "text": "Augustine writes that the people Faustus, the Manichaean teacher he is answering, calls Symmachians or Nazareans are now very few, but the sect still continues.",
-     "reference": "Augustine, Against Faustus XIX.17, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 6787"
+     "reference": "Augustine, Against Faustus XIX.17, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 4260, 6787"
     },
     {
      "when": "in Justinian’s reign",
@@ -460,7 +460,7 @@
     "id": "montanism-the-new-prophecy",
     "years": "from the proconsulship of Gratus to Justinian’s reign",
     "why": "Tertullian quotes a saying he says the Paraclete, the Holy Spirit, gave \"by the mouth of the prophetess Prisca.\" The tree records that Montanism influenced Tertullian. It records that the household churches, Constantine’s empire and Justinian’s empire each argued against it.",
-    "reference": "See the timeline, periods 4, 8 and 9. Tertullian, On the Resurrection of the Flesh 11, cic/texts/anf03_tertullian.xml lines 47248-47251. Census edges: montanism-the-new-prophecy to tertullian-s-voice, influenced (Documented); post-apostolic-house-church, imperial-juridical-christianity and byzantine-imperial-church-justinianic to montanism-the-new-prophecy, each argued against (Documented)."
+    "reference": "See the timeline, periods 4, 8 and 9. Tertullian, On the Resurrection of the Flesh 11, cic/texts/anf03_tertullian.xml lines 47248-47251; Against Praxeas 2, same file, line 51117. Census edges: montanism-the-new-prophecy to tertullian-s-voice, influenced (Documented); post-apostolic-house-church, imperial-juridical-christianity and byzantine-imperial-church-justinianic to montanism-the-new-prophecy, each argued against (Documented)."
    },
    {
     "id": "novatianism",
@@ -522,9 +522,9 @@
  ],
  "uncertain": [
   "How the river begins. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64. The card has no line for the apostolic age before then.",
-  "Who led the churches. The old witnesses name leaders differently. Ignatius puts the bishop in the place of God, with elders and deacons. Rome’s letter to Corinth speaks of men in the bishop’s office and also of elders. Polycarp writes with \"the presbyters with him\" and does not call himself bishop. Irenaeus counts Rome’s earlier leaders as bishops from the apostles, and in his letter to Victor calls them elders who presided. The card gives Duchesne’s account of one bishop at the head of each church as his own.",
+  "Who led the churches. The old witnesses name leaders differently. Ignatius puts the bishop in the place of God, with elders and deacons. Rome’s letter to Corinth speaks of men in the bishop’s office and also of elders. Polycarp writes with \"the presbyters with him\" and does not call himself bishop. Irenaeus counts Rome’s earlier leaders as bishops from the apostles, and in his letter to Victor calls them elders who presided. The card gives Duchesne’s account of the rule of one bishop as his own.",
   "Whose voices carry the sweep. The card has no Orthodox historian of the early church yet. The lines marked Dominant Modern Reconstruction rest on two historians who read the record differently: Duchesne, a Catholic priest, and Harnack, a Lutheran church historian. Each line says whose account it is.",
-  "Years from modern summaries. These lines give years or spans that no old source on this card gives. Duchesne gives the middle of the second century and about 190. Harnack gives the close of the first century, the close of the second, 249 to 258, 259 to 303, and February 303.",
+  "Years from modern summaries. These lines give years or spans that no old source on this card gives. Duchesne gives the middle of the second century and about 190. Harnack gives the close of the first century, the close of the second, 249, 249 to 258, and February 303.",
   "When Montanus began. The elder whom Eusebius copies says it began when Gratus was proconsul of Asia, and gives no year.",
   "What the Ebionites and Nazoraeans believed. Eusebius gives two kinds of Ebionites: one took Jesus for a plain man, and one allowed a virgin birth. Jerome, writing to Augustine, says the Nazarenes believe in Christ as the church does, and are neither Jews nor Christians. Every witness for them on this card is an opponent.",
   "Pliny, Tacitus and Josephus. Pliny and Tacitus write as hostile outsiders. What Pliny learned of the meetings came from people who had left them. Josephus is given in Whiston’s English of 1859.",
@@ -552,7 +552,7 @@
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
   },
   {
-   "title": "Against the Valentinians, On Baptism and On the Resurrection of the Flesh, in English (Ante-Nicene Fathers)",
+   "title": "Against the Valentinians, On Baptism, On the Resurrection of the Flesh and Against Praxeas, in English (Ante-Nicene Fathers)",
    "author": "Tertullian",
    "file": "cic/texts/anf03_tertullian.xml"
   },
@@ -586,7 +586,7 @@
    "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
   },
   {
-   "title": "Canons of the Council of Nicaea, in English (Nicene and Post-Nicene Fathers)",
+   "title": "Canons of the Councils of Nicaea and Antioch, in English (Nicene and Post-Nicene Fathers)",
    "author": "the councils",
    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
   },
@@ -601,7 +601,7 @@
    "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml"
   },
   {
-   "title": "Jewish Antiquities, in English (Whiston, 1859)",
+   "title": "Jewish Antiquities and The Jewish War, in English (Whiston, 1859)",
    "author": "Flavius Josephus",
    "file": "cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt"
   },
