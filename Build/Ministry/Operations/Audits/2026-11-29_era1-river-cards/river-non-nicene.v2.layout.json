@@ -1,0 +1,1203 @@
+{
+ "id": "river-non-nicene",
+ "lane": 80,
+ "title": "Non-Nicene",
+ "dates": "From about 140 to the present day",
+ "datesNote": "The map places the river's first movements from 120 to 140, and the map's years only place a movement. Irenaeus writes that Valentinus and Cerdo, Marcion's predecessor, came to Rome in the time of Hyginus, the ninth bishop. Eusebius's Chronicle, in Jerome's Latin, puts their coming in the third year of Antoninus, which is about 140. The river runs to the present day because the census marks fifteen of its movements as living, each on evidence the group publishes itself. Where that evidence has a gap, the census says so.",
+ "shortDescription": "From Rome in the 140s to the present day, this river carries the churches of Marcion, the school of Valentinus, the followers of Mani, the Gothic church of Ulfila, the Bogomils and Cathars, the Unitarians and Universalists, the Latter-day Saints and other groups. Most of what survives about the earliest ones was written by people who argued against them.",
+ "timeline": [
+  {
+   "when": "From about 140, at Rome",
+   "headline": "Valentinus and Marcion's teacher come to Rome, and Marcion follows",
+   "witness": "Irenaeus of Lyon and Tertullian of Carthage, both opponents of these teachers. Justin Martyr, who wrote while Marcion lived. Eusebius's Chronicle, written long after",
+   "lines": [
+    {
+     "when": "in the time of Hyginus, bishop of Rome",
+     "text": "Irenaeus writes that Valentinus came to Rome in the time of Hyginus, flourished under Pius, and stayed until Anicetus. Cerdo, Marcion's predecessor, came in Hyginus's time too.",
+     "reference": "Irenaeus, Against Heresies III.4.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39968-39971",
+     "note": "Irenaeus, a bishop and an opponent, wrote when Eleutherius was bishop of Rome, the twelfth from the apostles (lines 39849-39851)."
+    },
+    {
+     "when": "about 140, the third year of Antoninus",
+     "text": "Eusebius's Chronicle, in Jerome's Latin, says that while Hyginus was bishop of Rome, Valentinus and Cerdo, Marcion's teacher, came to Rome. It sets this in the third year of Antoninus.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42741-42750; the year is a conversion, worked out from the Chronicle's own count, the third year of Antoninus, counting his reign from 138",
+     "note": "Written long after the event; the year counts Antoninus's years from 138."
+    },
+    {
+     "when": "in the reign of Antoninus Pius",
+     "text": "Justin writes that Marcion of Pontus is alive and teaching his disciples to believe in some other god greater than the Creator. By the help of devils, Justin says, Marcion has made many of every nation speak blasphemies, words against God, and deny that God made the universe.",
+     "reference": "Justin, First Apology 26, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14943-14948",
+     "note": "Justin wrote while Marcion lived."
+    },
+    {
+     "when": "in the time of Anicetus",
+     "text": "Irenaeus writes that Polycarp of Smyrna, coming to Rome in the time of Anicetus, turned many away from Valentinus and Marcion to the church. When Marcion met him once and asked whether he knew him, Irenaeus says, Polycarp answered that he knew him, the first-born of Satan.",
+     "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39869-39873, 39882-39884",
+     "note": "Irenaeus gives Polycarp's words and no place for the meeting."
+    }
+   ]
+  },
+  {
+   "when": "The middle of the 2nd century",
+   "headline": "What Marcion and Valentinus taught, as Valentinus and their opponents tell it",
+   "witness": "Valentinus in his own words, kept by his opponent Clement of Alexandria. For the rest, Irenaeus and Tertullian, both opponents. No writing of Marcion's is held here",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that Marcion taught that Jesus came from a Father above the God who made the universe. Jesus, in his account, did away with the prophets, the law and all the works of that God.",
+     "reference": "Irenaeus, Against Heresies I.27.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33572-33582",
+     "note": "An opponent's account."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus says Marcion cut the Lord's birth and much of his teaching from the Gospel of Luke, and cut from Paul's letters every passage that calls the Maker of the universe the Father of Jesus Christ.",
+     "reference": "Irenaeus, Against Heresies I.27.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33582-33591",
+     "note": "An opponent's account."
+    },
+    {
+     "when": "date unknown",
+     "text": "In a letter, Valentinus writes that the heart, home to many spirits, is like an inn full of holes and filled with dung. When the only good Father visits it, it is made holy and gleams with light.",
+     "reference": "Valentinus, in Clement of Alexandria, Stromata II.20, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 34289-34303",
+     "note": "His own words, kept by Clement, an opponent."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that Valentinus taught of a first pair beyond naming, Unspeakable and Silence, and of powers that came from them in pairs, among them Father and Truth, Word and Life, Man and Church.",
+     "reference": "Irenaeus, Against Heresies I.11.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31522-31528",
+     "note": "An opponent's account."
+    }
+   ]
+  },
+  {
+   "when": "Late in the 2nd century and early in the 3rd",
+   "headline": "Marcion's followers divide, the school of Valentinus divides, and church writers answer both",
+   "witness": "Rhodon, quoted by Eusebius of Caesarea, an opponent of Marcion's followers. Irenaeus, Tertullian and Hippolytus, opponents. Ptolemy in his own words, kept by Epiphanius of Salamis, an opponent",
+   "lines": [
+    {
+     "when": "late in the 2nd century",
+     "text": "Rhodon, a writer from the Roman province of Asia taught by Tatian, writes a book against Marcion's teaching. He says that in his time Marcion's followers are divided into various opinions. Apelles holds one first principle, or source of all things. Potitus and Basilicus hold two, as Marcion does.",
+     "reference": "Rhodon, in Eusebius, Church History V.13.1-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28896-28897, 28922-28928, 29002, 29070-29074",
+     "note": "Eusebius sets Rhodon in this time and copies his words."
+    },
+    {
+     "when": "between 150 and 200, as Harnack reckons",
+     "text": "Harnack, in Marcion: Das Evangelium vom fremden Gott, summarizes that Marcion's church rose, among the scattered single congregations of the empire, as a closed structure, a catholic church of its own. He says its spread in all the provinces of the empire is known from the many writings against it that were composed everywhere between 150 and 200.",
+     "reference": "Adolf von Harnack, Marcion: Das Evangelium vom fremden Gott (Leipzig, Hinrichs, 1921), p. 244; read in the archive.org scan marciondasevange00harn_0 (title page 1921), not yet held in cic/texts. The German: \"die Verbreitung der neuen Kirche in allen Provinzen des Reichs aus der Fülle der Gegenschriften kennen, die zwischen 150 und 200 überall geschrieben wurden\"",
+     "note": "Harnack is labelled expert: a German Protestant church historian, and no Marcionite church survives to speak for itself.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Bardaisan, in the region between the rivers, a skilled debater in the Syriac tongue, wrote dialogues against Marcion's followers in his own language.",
+     "reference": "Eusebius, Church History IV.30.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26525-26527, 26633-26637",
+     "note": "Eusebius adds that Bardaisan had at first been a follower of Valentinus, and then rejected his teaching (lines 26652-26655)."
+    },
+    {
+     "when": "while Eleutherius is bishop of Rome, the twelfth from the apostles",
+     "text": "Irenaeus writes Against Heresies, especially against the disciples of Ptolemy, whose school he calls a bud from that of Valentinus.",
+     "reference": "Irenaeus, Against Heresies I, preface, and III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29871-29873, 39849-39851",
+     "note": "Irenaeus is an opponent."
+    },
+    {
+     "when": "by the early 200s, as Mead reckons",
+     "text": "Mead, in Fragments of a Faith Forgotten, summarizes that the influence of Valentinus spread far and wide, from Egypt eastwards to Syria, Asia Minor and Mesopotamia, and westwards to Rome, Gaul and even Spain. He writes of a great Marcionite movement beside it, which cut Christianity entirely apart from Judaism.",
+     "reference": "G. R. S. Mead, Fragments of a Faith Forgotten, 2nd ed. (London and Benares, Theosophical Publishing Society, 1906), p. 289; read in the archive.org scan fragmentsoffaith00meaduoft, not yet held in cic/texts",
+     "note": "Mead is labelled inside by sympathy: a Theosophist writing in the 1900s, not a descendant of the ancient Gnostics, and he calls it the Gnosis.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus writes that the school of Valentinus divided into an Italian branch, of Heracleon and Ptolemy, who said the body of Jesus was of soul, and an Eastern branch, of Axionicus and Bardaisan, who said it was spiritual.",
+     "reference": "Hippolytus, Refutation of All Heresies VI.35, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 9641-9663",
+     "note": "An opponent."
+    },
+    {
+     "when": "the fifteenth year of the emperor Severus, so about 207",
+     "text": "Tertullian writes Against Marcion in five books. In the first he says he is writing in the fifteenth year of the emperor Severus.",
+     "reference": "Tertullian, Against Marcion I.15, cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 15391-15394; the year is a conversion, worked out from Tertullian's own date, counting Severus's reign from 193",
+     "note": "Severus's reign is counted from 193, which is Widely Accepted."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ptolemy writes to a woman named Flora that the law of Moses was given by neither the perfect God nor the devil. Its giver, he says, is the maker and craftsman of this universe, who stands between them, less than the perfect God, and is rightly called just.",
+     "reference": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33.3 and 33.7, cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 34014-34018, 34658-34674",
+     "note": "Ptolemy's own words."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian writes that Praxeas did a twofold service for the devil at Rome: he drove away prophecy and brought in heresy, which in Tertullian's use is a teaching a man chooses, and he put the Paraclete, the Spirit as Helper, to flight and crucified the Father. Hippolytus writes that Callistus, after Zephyrinus died, excommunicated Sabellius as not holding orthodox opinions.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51054-51057; Hippolytus, Refutation IX.7, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13808-13819",
+     "note": "The census entry on Modalist Monarchianism names Noetus of Smyrna and Praxeas; Tertullian and Hippolytus are its held witnesses here."
+    }
+   ]
+  },
+  {
+   "when": "From 216, in Babylonia",
+   "headline": "Mani is born, receives his revelations, writes his scriptures and is put to death by a Persian king",
+   "witness": "Al-Biruni, about 1000, from Mani's own book and from other Manichaeans. Ibn al-Nadim, in the 900s, giving Mani's own account and what the Manichaeans said. Both wrote long after Mani. One account of his death comes from a Christian writer, cited by Biruni",
+   "lines": [
+    {
+     "when": "216, the year 527 of the era of the Babylonian astronomers",
+     "text": "Mani is born in a village called Mardinu, on the upper canal of Kutha, in the fourth year of King Adharban. Biruni gives the place and date from Mani's own book.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29094-29098; the year is a conversion of the era Biruni names, the era of Alexander",
+     "note": "Biruni wrote about the year 1000; the year 216 is 527 minus 311, the usual count for the era of Alexander."
+    },
+    {
+     "when": "date unknown",
+     "text": "Mani writes a book for King Shapur, son of Ardashir. It begins, Biruni says, with God's messengers bringing wisdom and deeds from age to age: the Buddha to India, Zoroaster to Persia, Jesus to the West, and in this last age Mani himself to Babylonia. Biruni also writes that Mani called himself the Paraclete, the Helper the Messiah had announced, and the seal of the prophets, the last of them.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29054-29064"
+    },
+    {
+     "when": "date unknown",
+     "text": "Mani teaches that light and darkness are without beginning and end, Biruni writes, and forbids his followers to slaughter or hurt animals, or to hurt fire, water and plants. For the Elect, the saints and ascetics, his laws allow no property but food for one day and clothing for one year, forbid sexual intercourse, and send them wandering from land to land to preach.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29069-29079"
+    },
+    {
+     "when": "when Bahram, son of Hurmuz, came to the throne",
+     "text": "Biruni writes that the faith grew under Ardashir, Shapur and Hurmuz, until King Bahram came to the throne. Bahram had Mani sought out, saying that this man had come forward calling people to destroy all things, and that he must be destroyed first. It is well known, Biruni writes, that the king had Mani flayed, his skin filled with grass and hung at the gate of Gundeshapur, still called the Mani-gate.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29117-29127"
+    },
+    {
+     "when": "date unknown",
+     "text": "Biruni cites a Christian writer, Jibra'il, son of Nuh, who says that one of Mani's pupils wrote a book telling Mani's fate. Mani was put in prison because of a relative of the king, it says, and chained there until he died. The Fihrist says he was killed under Bahram and hung in two halves at two gates of the city, and that others say he died in prison.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29130-29138; Ibn al-Nadim, Fihrist, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 5112-5127",
+     "note": "The accounts of his death differ, and the card keeps each in its witness's voice."
+    },
+    {
+     "when": "at this time, as Eusebius puts it",
+     "text": "Eusebius, an enemy of Mani's teaching, calls Mani a madman. He writes that Mani proclaimed himself the Paraclete and the very Holy Spirit, chose twelve disciples as partners of his new doctrine, and swept his teaching from Persia to Eusebius's own lands, where the name of the Manichaeans is still current.",
+     "reference": "Eusebius, Church History VII.31, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42426-42433, 42485-42497",
+     "note": "Eusebius writes at this time directly after his account of the emperor Aurelian and the church at Antioch (lines 42332-42335)."
+    }
+   ]
+  },
+  {
+   "when": "From 250",
+   "headline": "Marcionites die in the persecutions, and Cyprian answers a letter about their baptism",
+   "witness": "The Acts of Pionius, written by people who were present. Eusebius of Caesarea. Cyprian of Carthage, an opponent",
+   "lines": [
+    {
+     "when": "250, in the second consulship of the emperor Decius",
+     "text": "At Smyrna, the presbyter, or church elder, Pionius stretches himself on the wood for the nails. After him they raise Metrodorus, a presbyter of the sect of the Marcionites, Pionius on the right and Metrodorus on the left, both facing east, and heap the wood around them.",
+     "reference": "Martyrdom of Pionius 21 and 23, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 5584-5614, 5655-5658; the year from the consuls the Acts name",
+     "note": "Eusebius puts Metrodorus's death about the same period as Polycarp's martyrdom (Church History IV.15.46). The Acts give the second consulship of Decius, and the card follows the Acts."
+    },
+    {
+     "when": "in Cyprian's time",
+     "text": "Cyprian of Carthage writes that a letter sent to him holds that those who come from Marcion need not be baptized, since they seem already baptized in the name of Jesus Christ. Cyprian answers that Marcion does not hold the same Father, the Creator, so baptism among them cannot give forgiveness of sins.",
+     "reference": "Cyprian, Letter to Jubaianus 4-5, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38505-38513, 38529-38551",
+     "note": "An opponent's answer."
+    },
+    {
+     "when": "on the eleventh day of the month Audynaeus, in January, so 309 or 310",
+     "text": "At Caesarea in Palestine, Peter, an ascetic, a man of strict self-denial, also called Apselamus, refuses the judge's many pleas to spare himself, and is burned. Asclepius, supposed to be a bishop of the sect of Marcion, ends his life on the same pyre. Eusebius says he had zeal for religion, as he thought, but not according to knowledge.",
+     "reference": "Eusebius, Martyrs of Palestine 10.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47043-47058; the persecution begins in the nineteenth year of Diocletian, line 45893; the year is worked out from Eusebius's sixth year of the persecution, line 46751, and its seventh year complete, line 47406, counting Diocletian's reign from 284",
+     "note": "Both hedges are Eusebius's own."
+    }
+   ]
+  },
+  {
+   "when": "From the 310s to 381",
+   "headline": "Arius is condemned at Nicaea, a new creed follows at Ariminum and Constantinople, and the councils name the groups that remain",
+   "witness": "Arius and Eunomius in their own words. Church historians of the 400s, Socrates, Sozomen and Theodoret, who wrote against these groups or about them. The councils and the emperors' laws, in their own words. Newman, an expert, for the whole sweep",
+   "lines": [
+    {
+     "when": "325 to 381, as Newman reckons it",
+     "text": "Newman, in The Arians of the Fourth Century, summarizes the history of Arianism, the teaching named for Arius, as running between the first and second General Councils, at Nicaea in 325 and at Constantinople in 381. At the second, he says, the Arian party was ejected from the Catholic body and formed into a distinct sect. After that, in his words, it became the animating principle of a second series of persecutions, when the barbarians of the North, who were infected with the heresy, possessed themselves of the provinces of the Roman empire.",
+     "reference": "John Henry Newman, The Arians of the Fourth Century (London, 1833), ch. I, section I, pp. 1-2; read in the archive.org scan ariansA2a183300newmuoft, not yet held in cic/texts",
+     "note": "Newman is labelled expert, and an orthodox-side advocate: he wrote as an Anglican, and his own title says he shows the Arians chiefly as exhibited in the councils.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Arius writes to Eusebius of Nicomedia that he and his friends are driven out of their city. He says the Son is not unbegotten, nor any part of the unbegotten, and that by his own will and counsel he subsisted before time and before ages, as perfect God, only begotten and unchangeable. Before he was begotten, or created, or purposed, or established, Arius writes, he was not.",
+     "reference": "Arius, Letter to Eusebius of Nicomedia, in Theodoret, Church History I, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 6005-6066",
+     "note": "Arius's own words, kept by Theodoret, who wrote against him."
+    },
+    {
+     "when": "325, the First Council of Nicaea",
+     "text": "The bishops at Nicaea write to the church of Alexandria that Arius and his opinion were anathematized, cursed by the council, by a unanimous decree. They list what he said: that the Son is from things that are not, that before he was begotten he was not, that there was a time when he was not, and that he is a creature.",
+     "reference": "Synodal letter of the Council of Nicaea to the church of Alexandria, cic/texts/npnf214_seven-ecumenical-councils.xml lines 6324-6347; the heading of the council, lines 2280-2284",
+     "note": "The council's own letter, as the translator prints it from Socrates, Theodoret and Gelasius."
+    },
+    {
+     "when": "360, at Constantinople",
+     "text": "Socrates writes that Ulfilas, bishop of the Goths, gave his assent to the creed of the council of Constantinople, though he had held to that of Nicaea before. Sozomen writes that about fifty bishops, among them Maris of Chalcedon and Ulfilas, confirmed the formulary read at Ariminum and added that the terms substance and hypostasis should never again be used of God.",
+     "reference": "Socrates, Church History II.41, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9604-9610; Sozomen, Church History IV.24, lines 34558-34568",
+     "note": "Both historians wrote in the 400s."
+    },
+    {
+     "when": "360, at Constantinople",
+     "text": "Sozomen writes that the same assembly deposed Aetius from his office of deacon, because he had written works full of contention and had used several impious expressions. Their letter, in Theodoret, says he has been degraded from the diaconate and expelled from the church.",
+     "reference": "Sozomen, Church History IV.24, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 34570-34575; the synod's letter, in Theodoret, Church History II.24, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 10891-10892",
+     "note": "Aetius is the teacher Eunomius followed."
+    },
+    {
+     "when": "date unknown",
+     "text": "Socrates writes that Eunomius separated himself from Eudoxius and held assemblies apart, because Eudoxius kept refusing to receive his teacher Aetius into communion.",
+     "reference": "Socrates, Church History IV.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 13031-13048",
+     "note": "Socrates wrote in the 400s."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eunomius sets out his belief in his First Apology: one God the Father Almighty, of whom are all things; one only-begotten Son of God, God the Word, our Lord Jesus Christ, by whom are all things; and one Holy Spirit the Comforter. He then says he owns One God, not made either by himself or by another, and that to call God Unbegotten is to pay him a debt most justly due.",
+     "reference": "Eunomius, First Apology V-VIII, cic/texts/eunomius_first-apology_whiston1711.txt lines 30-40",
+     "note": "His own words, in Whiston's English of 1711 as re-edited."
+    },
+    {
+     "when": "date unknown",
+     "text": "Basil of Caesarea writes that his opponents, whom the census calls Pneumatomachi, from the Greek for those who fight the Spirit, say it is not permissible for the Holy Spirit to be ranked with the Father and Son, on account of the difference of his nature and the inferiority of his dignity.",
+     "reference": "Basil of Caesarea, On the Holy Spirit 10 (section 24), cic/texts/npnf208_basil-letters-select-works.xml lines 10554-10558",
+     "note": "The only account held of the Spirit-fighters' view is that of their opponent, Basil."
+    },
+    {
+     "when": "date unknown",
+     "text": "Gregory of Nazianzus writes that a pamphlet by Apollinarius has come into his hands, the contents of which surpass all heretical pravity. In another letter he says that what Christ has not assumed he has not healed, and that anyone who trusts in Christ as a man without a human mind is bereft of mind.",
+     "reference": "Gregory of Nazianzus, Letters 202 and 101, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 44519-44522, 44689-44692",
+     "note": "No writing of Apollinarius is cited here."
+    },
+    {
+     "when": "381, at Constantinople",
+     "text": "The bishops at Constantinople, meeting on the summons of the emperor Theodosius, decree in their first canon that the faith of the 318 fathers at Nicaea stands, and that every heresy is anathematized, in particular the Eunomians or Anomoeans, the Arians or Eudoxians, the Semi-Arians or Pneumatomachi, the Sabellians, Marcellians, Photinians and Apollinarians.",
+     "reference": "Council of Constantinople, canon 1, cic/texts/npnf214_seven-ecumenical-councils.xml lines 13965-13976, 13985-13987; heading, lines 13204-13208",
+     "note": "The council's own list, in the reading the editor says is the Greek and the correct one; the version in the text differs a little (lines 13973-13976)."
+    },
+    {
+     "when": "19 July 381 and 25 July 383",
+     "text": "The emperors forbid the Eunomians and Arians to build churches in city or country, in a law of 19 July 381. In a law of 25 July 383 they forbid the Eunomians, Arians, Macedonians, Pneumatomachi and Manichaeans to hold meetings or draw a people to themselves. A law of 10 March 388 bars the Apollinarians from the walls of cities, from the company of honest citizens and from the communion of saints.",
+     "reference": "Codex Theodosianus 16.5.8, 16.5.11, 16.5.14, cic/texts/codex-theodosianus_latinlibrary.txt lines 7064, 7074, 7080",
+     "note": "Laws, in Latin."
+    }
+   ]
+  },
+  {
+   "when": "From about 340 to 383",
+   "headline": "Ulfila leads the Gothic church, and his pupil Auxentius writes down what he taught",
+   "witness": "Auxentius of Durostorum, Ulfila's own pupil and a bishop of his church, writing after Ulfila's death. An inside voice, labelled as such; he writes in praise of his teacher",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Auxentius writes that Ulfila was ordained bishop of the Goths at thirty, from being a reader, and that he preached in Greek, Latin and Gothic for forty years in the one church of Christ.",
+     "reference": "Auxentius of Durostorum, Letter on the Faith, Life and Death of Ulfila, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15211-15213, 15240-15241",
+     "note": "Auxentius calls him by the spelling Wulfila and Ulfila."
+    },
+    {
+     "when": "in the time of the emperor Constantius, date unknown",
+     "text": "Auxentius writes that a persecution of the Christians was stirred up among the Goths by a judge. After seven years of it, he writes, Ulfila with a great people of confessors was driven out of the barbarian land, and was honorably received on Roman soil in the time of the emperor Constantius. As God freed his people through Moses, Auxentius says, so he freed these confessors and made them cross the Danube.",
+     "reference": "Auxentius of Durostorum, Letter, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15261-15277",
+     "note": "The persecution and the crossing are told by the church's own bishop, in praise of his teacher."
+    },
+    {
+     "when": "date unknown",
+     "text": "Auxentius writes that Ulfila taught that the Son is like the Father, according to the divine Scriptures; the census calls the churches that held this Homoian, from the Greek for like. He taught that God the Father alone is unbegotten, and that the Son is God only-begotten, created and begotten by the Father alone, by his will and power. The Holy Spirit, in his teaching, was made through the Son, as a third in order. Auxentius lists what the Spirit is: an enlightener and sanctifier, a teacher and guide, a helper and intercessor. The Spirit, he writes, cannot be called God or Lord.",
+     "reference": "Auxentius of Durostorum, Letter, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15120-15128, 15171-15176, 15188-15200",
+     "note": "Auxentius is describing his teacher's teaching and speaks for his church."
+    },
+    {
+     "when": "date unknown",
+     "text": "Auxentius writes that, by the emperor's order, Ulfila went to Constantinople to dispute with the Pneumatomachi, those who fight the Spirit. He fell ill when he entered the city, Auxentius says, and died there.",
+     "reference": "Auxentius of Durostorum, Letter, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15283-15290",
+     "note": "The letter says he fell ill; the verb for his death comes a few lines on (lines 15292-15300), and the print is damaged there."
+    }
+   ]
+  },
+  {
+   "when": "From the 300s to about 1000",
+   "headline": "The Manichaeans are answered in the West and found in Asia",
+   "witness": "Augustine of Hippo, a former hearer of the Manichaeans who wrote against them. Al-Biruni, about 1000. The Manichaeans' own confession prayer, found among the manuscripts of a Chinese cave library in 1907",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Augustine writes that Faustus, a man he knew, was eloquent and clever, but had adopted the shocking tenets of the Manichaean heresy, and that he published a volume against the Catholic truth. Augustine's reply to him is the Reply to Faustus the Manichaean.",
+     "reference": "Augustine, Reply to Faustus the Manichaean I.1, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 4305-4308",
+     "note": "The editor of the print, Schaff, gives about the year 400 for the work, a modern reckoning."
+    },
+    {
+     "when": "about 1000",
+     "text": "About the year 1000, al-Biruni writes that most of the eastern Turks, of the people of China and Tibet, and some of the Hindus, still hold to Mani's law and teaching.",
+     "reference": "al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29144-29148",
+     "note": "Biruni's book is dated about 1000 by its translator, Sachau (lines 237-238 of the print, in his introduction), which is the usual reckoning."
+    },
+    {
+     "when": "copied before the 1000s; found and bought in 1907",
+     "text": "A Manichaean confession prayer for Hearers, the lay followers, is among the manuscripts of a library found by a Chinese priest in a Buddhist cave temple near Dunhuang. M. A. Stein acquired part of that library in 1907. In the prayer, the Hearers say they have become unwise and void of understanding, and have sinned and erred against the root of all bright spirits.",
+     "reference": "A. von Le Coq, Dr. Stein's Turkish Khuastuanift, Journal of the Royal Asiatic Society (1911), cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt lines 15395-15401, 15632-15640",
+     "note": "The prayer is the Hearers' own text."
+    }
+   ]
+  },
+  {
+   "when": "From the 420s to 589",
+   "headline": "Homoian churches serve the Goths and Vandals, until the Gothic kings take the faith of Rome",
+   "witness": "Maximinus, a Homoian bishop, in his own words. Procopius and Gregory of Tours, who wrote about them from outside. The Gothic bishops at Toledo, who wrote in 589 as men leaving it. Gwatkin, an expert, for the whole sweep",
+   "lines": [
+    {
+     "when": "about 427 or 428",
+     "text": "Maximinus, a Homoian bishop who came to Africa with the Goths, answers Augustine, bishop of Hippo, that he holds the faith set out and signed by three hundred and thirty bishops at Ariminum.",
+     "reference": "Collatio of Augustine with Maximinus, in Migne, Patrologia Latina 42, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 54500-54503, with the editors' admonition on its date, lines 54397-54398, 54419-54422",
+     "note": "The date is the editors' (the Maurists, 1600s)."
+    },
+    {
+     "when": "533, when the emperor's expedition came to Libya",
+     "text": "Procopius writes that when the emperor's expedition had come to Libya, the priests of the Arians fled, while the Christians who conform to the orthodox faith came to the temple of Cyprian. Later, he says, there were in the Roman army not fewer than a thousand soldiers of the Arian faith, most of them barbarians. They were shut out of all sacraments, he writes, because the emperor Justinian did not allow any Christian outside the orthodox faith to receive baptism or any other sacrament. At Easter they were unable to baptize their own children.",
+     "reference": "Procopius, History of the Wars, Vandalic War III.21 and IV.14, cic/texts/procopius_wars-3-4-vandalic_dewing1916.txt lines 2225-2236, 4262-4271",
+     "note": "The year 533 is Widely Accepted for the expedition; the cited lines do not state it."
+    },
+    {
+     "when": "589, the Spanish era 627 and the fourth year of King Reccared",
+     "text": "The Third Council of Toledo, meeting in the fourth year of King Reccared, curses anyone who still wants to keep the faith and communion that came from Arius and have so far been kept by the Gothic bishops, and does not condemn it with the whole intent of the heart. Ugnas, a bishop, signs that he curses the Arian teachings condemned above and has signed the holy catholic faith that he believed on coming into the catholic church.",
+     "reference": "Third Council of Toledo, canon 1 and the signatures, cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt lines 36588-36602, 36900-36904, 37118-37122",
+     "note": "The council's words, in a print of 1808."
+    },
+    {
+     "when": "the 4th to the 6th century, as Gwatkin reckons it",
+     "text": "Gwatkin, in Studies of Arianism, summarizes that even when Theodosius put an end to Arianism as a political power inside the Empire, it fell back upon its converts among the northern nations. It was far from hopeless, he says, until the fall of the Gothic power in Aquitaine in 507 and in Italy in 553, and the long contest ended only with the conversion of the Visigoths and Lombards at the end of the sixth century.",
+     "reference": "Henry Melvill Gwatkin, Studies of Arianism (Cambridge, 1882), ch. I, p. 2; read in the archive.org scan studiesofarianis0000gwat, not yet held in cic/texts",
+     "note": "Gwatkin is labelled expert; his stance is not verified.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From the 900s to 1309",
+   "headline": "The Bogomils in the Balkans and the Cathars in the West are answered by emperors, popes and inquisitors",
+   "witness": "Euthymios Zigabenos, a monk at the court of the emperor Alexios, writing against the Bogomils. A letter of Everwin of Steinfeld, printed by Rački in 1869. The Third Lateran Council. Bernard Gui, an inquisitor, writing against the Cathars. All hostile. No Bogomil or Cathar writing is held",
+   "lines": [
+    {
+     "when": "in the reign of the emperor Alexios, date unknown",
+     "text": "Euthymios Zigabenos writes that the heresy of the Bogomils arose not long before his own time. It was found out, he says, in the reign of the emperor Alexios, who hunted out its leader, a physician named Basil.",
+     "reference": "Euthymios Zigabenos, Panoplia dogmatica, title 23, in Gieseler's edition, cic/texts/euthymios-zigabenos_narratio-de-bogomilis-grc-lat_gieseler1842.txt lines 399-401, 437-441",
+     "note": "A hostile witness: Euthymios writes at the emperor's command (lines 449-450)."
+    },
+    {
+     "when": "in the reign of the emperor Alexios, date unknown",
+     "text": "Euthymios writes that the Bogomils reject the books of Moses and every book written after them, and take up and honor only seven: the Psalter, the book of the sixteen Prophets, the four Gospels, and the Acts with all the Epistles and the Apocalypse of John.",
+     "reference": "Euthymios Zigabenos, Panoplia dogmatica, title 23, cic/texts/euthymios-zigabenos_narratio-de-bogomilis-grc-lat_gieseler1842.txt lines 451-457, 492-494",
+     "note": "A hostile witness."
+    },
+    {
+     "when": "in the reign of the emperor Alexios, date unknown",
+     "text": "Euthymios writes that, after the magistrates, civil and church, were called together, a sentence was passed that Basil be burned with fire, and that Basil was now burned. He writes that Basil had taught for more than forty years and had himself learned the teachings over fifteen years.",
+     "reference": "Euthymios Zigabenos, Panoplia dogmatica, title 23, cic/texts/euthymios-zigabenos_narratio-de-bogomilis-grc-lat_gieseler1842.txt lines 2605-2612",
+     "note": "A hostile witness."
+    },
+    {
+     "when": "1179, the Third Council of the Lateran",
+     "text": "The Third Lateran Council decrees that heretics who are called Cathars by some, Patarines by others, Publicans by others, and by other names, have grown strong in Gascony, the Albigeois and the region of Toulouse. It lays those who defend or shelter them under anathema, a church curse.",
+     "reference": "Third Lateran Council, canon 27, in Denzinger, Enchiridion symbolorum, cic/texts/denzinger_enchiridion-symbolorum-lat_bannwart1911.txt lines 13186-13199; heading, line 13126",
+     "note": "The council's words, in Latin."
+    },
+    {
+     "when": "4 January 1309, for the letter",
+     "text": "Bernard Gui, a friar of the Order of Preachers and inquisitor of wicked heresy in the kingdom of France, signs a letter to the seneschal of Agen at Agen on 4 January 1309. His handbook for inquisitors, which prints that letter, sets out the errors of the Manichaeans of modern times: that there are two Gods, a good one and a bad one, and that all visible and bodily things were made by the devil and Satan, the bad God, and not by God the heavenly Father.",
+     "reference": "Bernard Gui, letter of 1309 and Practica, part 5, in Mollat's edition, cic/texts/bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt lines 892-898, 3725-3736",
+     "note": "Gui is an inquisitor and an opponent."
+    }
+   ]
+  },
+  {
+   "when": "From 1546 to 1660",
+   "headline": "Antitrinitarian churches form in Transylvania and Poland, and Geneva burns Servetus",
+   "witness": "John Calvin, who wrote about Servetus as his opponent. The Geneva council's own register. The Unitarian Church of Hungary, in its own account of 1907. The Racovian Catechism of the Polish Brethren. Wilbur, a Unitarian minister and scholar, for the whole sweep",
+   "lines": [
+    {
+     "when": "27 October 1553",
+     "text": "The register of the city council of Geneva records that on Friday, 27 October 1553, the lords of the council, having received the advice of the churches of Bern, Basel, Zurich and Schaffhausen about the case of Servetus, condemned him to be led to Champel and burned alive.",
+     "reference": "Calvini Opera, vol. 8, ed. Baum, Cunitz and Reuss (1870), extracts from the Geneva registers, cic/texts/calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870.txt lines 54701, 54711-54718",
+     "note": "The register's own words, in French."
+    },
+    {
+     "when": "1566 to 1571",
+     "text": "The Unitarian Church of Hungary writes, in its own account of 1907, that Francis David, born in 1510 at Kolozsvár, is recognized as the founder of its church. After serving as a Lutheran and then a Calvinist superintendent, or bishop, he declared himself in open debate in 1566 for God, One in person and One in substance. In 1568 the Diet of Torda proclaims liberty of conscience, and in 1571 the Unitarian Church is acknowledged as a lawful denomination, equal to the Roman Catholic, Lutheran and Calvinist churches. The first principle of belief of the church, it says, is that God is One, One in person and One in substance.",
+     "reference": "A Short Account of the Unitarian Church of Hungary (Budapest, 1907), cic/texts/ferencz_short-account-of-the-unitarian-church-of-hungary_1907.txt lines 152-195, 368-372",
+     "note": "The church's own account, compiled under Bishop Ferencz."
+    },
+    {
+     "when": "1605",
+     "text": "Wilbur, in Our Unitarian Heritage, summarizes that the Racovian Catechism, finished after the death of Faustus Socinus, a teacher of the Polish Brethren, by his pupils, was published in Polish in 1605 at Rakow, in Latin Racovia. In his words it stayed in print for more than two centuries and was answered or attacked numberless times by orthodox theologians.",
+     "reference": "Earl Morse Wilbur, Our Unitarian Heritage (Boston, 1925), ch. on Socinianism, p. 159; read in the archive.org scan ourunitarianheri00wilb, not yet held in cic/texts",
+     "note": "Wilbur is labelled inside: a Unitarian minister and scholar, who wrote for young people of his church.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Racovian Catechism, in question and answer, says the term God is used in the Scriptures chiefly in two senses. In the first it names the one who rules over all and depends on no other, and in this sense, it says, the Scriptures assert that God is One. In the second it names one who has received superior authority from that one God, and in this sense, it says, the Son of God is called God in some places of Scripture. It adds that the Holy Spirit is never expressly called God in the Scriptures.",
+     "reference": "The Racovian Catechism, section III, chapter 1, in Rees's English of 1818, cic/texts/racovian-catechism_racovian-catechism_rees1818.txt lines 6394-6470",
+     "note": "The Catechism's own words, in Rees's English of 1818; the Latin they were made from is not held here."
+    },
+    {
+     "when": "to July 10, 1660, in Wilbur's account",
+     "text": "Wilbur, in Our Unitarian Heritage, summarizes that the Polish Diet's law banishing the Socinians gave them three years to settle their affairs, and that the next Diet shortened this to two years, fixing the final date as July 10, 1660. Socinians, in Wilbur's usage, are the followers of Faustus Socinus, the Polish Brethren.",
+     "reference": "Earl Morse Wilbur, Our Unitarian Heritage (Boston, 1925), ch. on the Socinians in Poland, pp. 175-176; read in the archive.org scan ourunitarianheri00wilb, not yet held in cic/texts",
+     "note": "Wilbur is labelled inside.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From about 1747 to 1819",
+   "headline": "Shakers, a new church built on Swedenborg's writings, and Unitarian and Universalist churches take shape in England and America",
+   "witness": "The Shakers, the Universalists and the Unitarians in their own words. Swedenborg and his readers. Joseph Priestley and Robert Hindmarsh, who wrote against each other. Wilbur, a Unitarian minister and scholar, and Eddy, a Universalist minister, for the sweep",
+   "lines": [
+    {
+     "when": "about 1747, as the Shakers say",
+     "text": "The Shakers' Testimony of Christ's Second Appearing, in its 1810 edition, says the work began in Bolton and Manchester, in Lancashire, about 1747. It says James Wardley and Jane his wife, who had belonged to the Quakers, received the spirit of the French prophets and were separated from that community. Anne Lee, it says, was received by the society as their spiritual Mother.",
+     "reference": "Benjamin Seth Youngs, Testimony of Christ's Second Appearing, 2nd ed. (1810), introduction, cic/texts/youngs-benjamin-seth_testimony-of-christs-second-appearing_1810.txt lines 979-990, 1110-1115",
+     "note": "The Shakers' own account, written about sixty years after the events."
+    },
+    {
+     "when": "April 17, 1774",
+     "text": "Theophilus Lindsey opens a chapel in Essex Street, London, on Sunday, April 17, 1774, and says its people form a separate congregation, distinct from the national church, so that they may be at liberty to worship God alone, after the command and example of our Saviour Christ.",
+     "reference": "Theophilus Lindsey, A Sermon preached at the Opening of the Chapel in Essex-House, cic/texts/lindsey_sermon-at-the-opening-of-the-chapel-in-essex-street_1774.txt lines 25-31, 1190-1198",
+     "note": "Lindsey's own words, printed with a long s."
+    },
+    {
+     "when": "date unknown",
+     "text": "Swedenborg writes in The True Christian Religion that there is a Divine Trinity, consisting of Father, Son and Holy Ghost, and speaks of the man who worships one God, in whom is the Divine Trinity. Priestley, writing to the New Jerusalem Church at Birmingham, says they hold the doctrine of one God and maintain that this one God is no other than Jesus Christ.",
+     "reference": "Swedenborg, The True Christian Religion (English print, cic/texts/swedenborg_true-christian-religion-v1_1781.txt) lines 3137-3141, 14786-14790; Priestley, Letters to the Members of the New Jerusalem Church, cic/texts/priestley_letters-to-the-members-of-the-new-jerusalem-church_1791.txt lines 148-154, 1066-1070; Hindmarsh, Letters to Dr. Priestley, cic/texts/hindmarsh_letters-to-dr-priestley_1792.txt lines 515, 3174",
+     "note": "Swedenborg's own words, in an English print of the 1780s; no year is on the cited lines."
+    },
+    {
+     "when": "1785",
+     "text": "The people of King's Chapel in Boston print their own Liturgy, collected principally from the Book of Common Prayer, for the use of the First Episcopal Church in Boston. Their preface says that, torn from that King and Church, they think themselves at liberty to make such alterations as the times require. It says every petition is offered in the name of the one Mediator, Jesus Christ. It leaves out the Gloria Patri, a short hymn of praise to Father, Son and Holy Spirit, and puts doxologies from the pure word of God in its place.",
+     "reference": "A Liturgy, collected principally from the Book of Common Prayer, for the use of the First Episcopal Church in Boston (Boston, printed by Peter Edes), cic/texts/kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt lines 20-80, 96-102, 150-172",
+     "note": "The congregation's own words."
+    },
+    {
+     "when": "1770",
+     "text": "Eddy, in Universalism in America, summarizes that John Murray came to America in 1770 to lose himself in the wilds of the New World and pass the rest of his days in obscurity. Murray was born in Alton, England, in 1741, Eddy writes, of religious parents who were both high Calvinists, and was brought up in a rigid manner.",
+     "reference": "Richard Eddy, Universalism in America: A History, vol. 1 (Boston, Universalist Publishing House, 1886; preface dated October 1884), ch. II, pp. 105-106; read in the archive.org scan universalisminam01eddy, not yet held in cic/texts",
+     "note": "Eddy is labelled inside: a Universalist minister and standing clerk of the General Convention.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "September 22, 1803",
+     "text": "The Winchester Centennial of 1903 prints the Universalist Profession of Belief adopted at Winchester, New Hampshire, on September 22, 1803, and its introduction calls the Universalists of 1903 the spiritual descendants of the Winchester Fathers. It says the Scriptures contain a revelation of the character of God and of the duty, interest and final destination of mankind. It says there is one God, whose nature is love, revealed in one Lord Jesus Christ, by one Holy Spirit of Grace, who will finally restore the whole family of mankind to holiness and happiness.",
+     "reference": "The Winchester Centennial, 1803-1903 (Boston, 1903), cic/texts/universalist-church_winchester-centennial-with-the-profession-of-belief_1903.txt lines 48-64, 112-142, 208-222",
+     "note": "The denomination's own volume, printed a century later; the volume says no 1803 printing was found (file header)."
+    },
+    {
+     "when": "May 5, 1819",
+     "text": "William Ellery Channing preaches at the ordination of Jared Sparks at the First Independent Church in Baltimore on May 5, 1819. He tells the congregation that the first thing they believe is the doctrine of God's unity, that there is one God and one only, and that Christ is one mind, one being, and a being distinct from the one God.",
+     "reference": "William Ellery Channing, Sermon at the Ordination of Jared Sparks, cic/texts/channing_sermon-at-the-ordination-of-jared-sparks-baltimore_1819.txt lines 40-60, 385-390, 644-650",
+     "note": "Channing's own words."
+    },
+    {
+     "when": "before the end of the 1600s, as Wilbur reckons",
+     "text": "Wilbur, in Our Unitarian Heritage, summarizes that the Unitarian movement in England did not spring from any single source. He finds at least four fairly distinct streams of influence that flowed together before the end of the seventeenth century: the influence of the Bible itself, of Italians and other foreign thinkers at the Strangers' Church in London, of Anabaptists, and of Socinianism.",
+     "reference": "Earl Morse Wilbur, Our Unitarian Heritage (Boston, 1925), the chapter on England, pp. 289-290; read in the archive.org scan ourunitarianheri00wilb, not yet held in cic/texts",
+     "note": "Wilbur is labelled inside.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wilbur, in Our Unitarian Heritage, summarizes that the Unitarian movement in America was largely native to American soil, and that in New England it was in the Congregational churches that American Unitarianism first arose.",
+     "reference": "Earl Morse Wilbur, Our Unitarian Heritage (Boston, 1925), the chapter on beginnings in America, pp. 390-391; read in the archive.org scan ourunitarianheri00wilb, not yet held in cic/texts",
+     "note": "Wilbur is labelled inside.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From 1830 to 1900",
+   "headline": "New churches and communities start in America and China, each with its own writings",
+   "witness": "The groups' own writings: the Latter-day Saints' Doctrine and Covenants of 1835 and the history compiled from Joseph Smith's papers, John Thomas, John Humphrey Noyes, Charles Taze Russell and Mary Baker Eddy. For the Taiping, Thomas Taylor Meadows, a British interpreter in China, who wrote about them as an outsider",
+   "lines": [
+    {
+     "when": "April 6, 1830",
+     "text": "The Doctrine and Covenants of the Church of the Latter Day Saints, printed at Kirtland in 1835, says the church of Christ in the last days was regularly organized in the fourth month, on the sixth day of the month called April, 1830 years after the coming of the Lord. It says the commandments were given to Joseph Smith Jr., ordained an apostle of Jesus Christ and first elder of the church, and to Oliver Cowdery, the second elder.",
+     "reference": "Doctrine and Covenants (Kirtland, 1835), cic/texts/latter-day-saints_doctrine-and-covenants_kirtland1835.txt lines 3829-3844; the same text in clean print, Joseph Smith, History of the Church, vol. 1, ed. Roberts (1902), cic/texts/smith-joseph_history-of-the-church-v1_roberts1902.txt lines 8745-8762",
+     "note": "The church's own text."
+    },
+    {
+     "when": "1835",
+     "text": "The same Doctrine and Covenants says an angel gave Joseph Smith commandments to translate the Book of Mormon, which contains a record of a fallen people and the fulness of the gospel of Jesus Christ. It also says that Father, Son and Holy Ghost are one God, infinite and eternal, without end.",
+     "reference": "Doctrine and Covenants (Kirtland, 1835), cic/texts/latter-day-saints_doctrine-and-covenants_kirtland1835.txt lines 3855-3861, 3906-3910",
+     "note": "The church's own words."
+    },
+    {
+     "when": "1849",
+     "text": "John Thomas, in Elpis Israel, an exposition of the Kingdom of God printed in London in 1849, writes of man as a creature like the animals around him, animal, sensual and mortal.",
+     "reference": "John Thomas, Elpis Israel (London, 1849), cic/texts/thomas_elpis-israel_1849.txt lines 20-50, 794-799",
+     "note": "Thomas's own words."
+    },
+    {
+     "when": "February 1834, and 1847 to 1848",
+     "text": "John Humphrey Noyes writes in his History of American Socialisms, of 1870, that a new view of salvation from sin, which took the name Perfectionism, came to him in February 1834, and that he spent the next twelve years studying and teaching it, chiefly at Putney. In the fall of 1847, he says, the Putney Community was expelled, and a Perfectionist Community, just begun at Oneida, received it. He writes that the book Bible Communism was published in 1848, a few months after the settlement at Oneida.",
+     "reference": "John Humphrey Noyes, History of American Socialisms (Philadelphia, 1870), chapter on the Oneida Community, cic/texts/noyes_history-of-american-socialisms_1870.txt lines 25131-25140, 25168-25176, 25193-25196",
+     "note": "Noyes wrote as the community's own founder."
+    },
+    {
+     "when": "1 May 1853",
+     "text": "Meadows writes that the full title the Taiping adopted for their new state is Tae ping teen kwoh, the Heavenly Kingdom of Universal Peace. He prints a special decree of theirs, given on the twenty-sixth day of the third month of the Kwei haou year, 1 May 1853, of the Heavenly Kingdom of Tae ping.",
+     "reference": "Thomas Taylor Meadows, The Chinese and Their Rebellions (London, 1856), cic/texts/meadows_chinese-and-their-rebellions_1856.txt lines 13698-13701, 15068-15074",
+     "note": "Meadows is an outside witness who read the Taiping's own books."
+    },
+    {
+     "when": "1886",
+     "text": "Charles T. Russell, in the first volume of Millennial Dawn, The Plan of the Ages, published in 1886 by the Tower Publishing Company, writes that Jesus, at and after his resurrection, was a spirit, a spirit being, and no longer a human being in any sense.",
+     "reference": "Charles T. Russell, Millennial Dawn, vol. 1, The Plan of the Ages (1886), cic/texts/russell_millennial-dawn-v1-plan-of-the-ages_1886.txt lines 200-210, 8785-8788",
+     "note": "Russell's own words."
+    },
+    {
+     "when": "1866, as she says",
+     "text": "Mary Baker Eddy writes in Retrospection and Introspection, of 1892, that it was in Massachusetts in 1866 that she discovered the Science of Divine Metaphysical Healing, which she afterward named Christian Science. In the latter part of 1866, she says, she gained the scientific certainty that all causation was Mind.",
+     "reference": "Mary Baker Eddy, Retrospection and Introspection (Boston, 1892), cic/texts/eddy_retrospection-and-introspection_1892.txt lines 76, 740-750",
+     "note": "Eddy's own words, about her own life; the year 1866 is hers."
+    }
+   ]
+  }
+ ],
+ "influential": {
+  "traditions": [
+   {
+    "id": "valentinian-and-other-gnostic-christianities",
+    "years": "from about 140, from Hyginus's time",
+    "why": "Irenaeus wrote Against Heresies against the disciples of Ptolemy, whose school he calls a bud from that of Valentinus. Mead summarizes that the influence of Valentinus spread from Egypt to Syria, Asia Minor, Mesopotamia, Rome, Gaul and Spain.",
+    "reference": "Irenaeus I preface (timeline, late 2nd century); Mead, p. 289 (Dominant Modern Reconstruction); links tertullian-s-voice--valentinian-and-other-gnostic-christianities, greek-apologists-second-century--valentinian-and-other-gnostic-christianities, post-apostolic-house-church--valentinian-and-other-gnostic-christianities (Documented)"
+   },
+   {
+    "id": "marcion-marcionism",
+    "years": "from about 140 to about 374 or 375",
+    "why": "Justin, Irenaeus, Tertullian, Rhodon, Bardaisan, Ephrem and Cyprian all wrote against Marcion's followers. Harnack summarizes that the spread of Marcion's church in all the provinces of the empire is known from the many writings against it composed between 150 and 200. Epiphanius still finds it in Rome, Italy, Egypt, Palestine, Arabia, Syria, Cyprus, the Thebaid and Persia in about 374 or 375.",
+    "reference": "Harnack, p. 244 (Dominant Modern Reconstruction); Epiphanius, Panarion 42.1 (legacy); links tertullian-s-voice--marcion-marcionism, greek-apologists-second-century--marcion-marcionism, syriac-edessa-nisibis--marcion-marcionism, bardaisanite-current--marcion-marcionism (Documented)"
+   },
+   {
+    "id": "modalist-monarchianism",
+    "years": "date unknown; the 200s, in the writings of Tertullian and Hippolytus",
+    "why": "Tertullian wrote a book against Praxeas, and Hippolytus writes that Callistus, bishop of Rome, excommunicated Sabellius.",
+    "reference": "Tertullian, Against Praxeas 1 and Hippolytus, Refutation IX.7 (timeline, late 2nd century and early 3rd); links tertullian-s-voice--modalist-monarchianism, roman-church-third-century--modalist-monarchianism (Documented)"
+   },
+   {
+    "id": "bardaisanite-current",
+    "years": "date unknown",
+    "why": "Eusebius writes that Bardaisan wrote dialogues against Marcion's followers in Syriac. Ephrem the Syrian answered his hymns with hymns of his own to the same tunes.",
+    "reference": "Eusebius IV.30.1 (timeline: Late in the 2nd century and early in the 3rd); link syriac-edessa-nisibis--bardaisanite-current and bardaisanite-current--syriac-edessa-nisibis, influenced (Documented)"
+   },
+   {
+    "id": "manichaeism",
+    "years": "from 216 to about 1000",
+    "why": "Biruni writes that Manichaeism grew under three Persian kings, and that about the year 1000 most of the eastern Turks, of the people of China and Tibet, and some of the Hindus still held Mani's law. The emperors' law of 383 names the Manichaeans. A Hearers' confession prayer from the Dunhuang library survives.",
+    "reference": "Biruni, Chronology (timeline: From 216, and From the 300s to about 1000); Codex Theodosianus 16.5.11 (timeline: From the 310s to 381); links syriac-edessa-nisibis--manichaeism, latin-pastoral-congregational-christianity--manichaeism (Documented)"
+   },
+   {
+    "id": "homoian-arian-christianity",
+    "years": "by 325 to 589",
+    "why": "The first council at Nicaea condemned Arius in 325. Newman summarizes that the Arian party was ejected from the Catholic body at Constantinople in 381. Gwatkin summarizes that it fell back on its converts among the northern nations, and that the contest ended only with the conversion of the Visigoths and Lombards at the end of the sixth century. The Third Council of Toledo, in 589, has the Gothic bishops condemn it in their own words.",
+    "reference": "Newman, ch. I pp. 1-2 and Gwatkin, ch. I p. 2 (Dominant Modern Reconstruction); Nicaea synodal letter, Constantinople canon 1, Toledo III (timeline); links danubian-latin-christianity--homoian-arian-christianity (Widely Accepted), homoian-arian-christianity--gothic-and-vandal-homoian-christianity, imperial-juridical-christianity--homoian-arian-christianity (Documented)"
+   },
+   {
+    "id": "anomoean-eunomian-christianity",
+    "years": "from 360 to the laws of 381 and 383",
+    "why": "An assembly at Constantinople deposed Aetius in 360, Eunomius separated from Eudoxius to hold assemblies of his own, Gregory of Nyssa wrote a long book against Eunomius, and the council of 381 and the laws of 381 and 383 named the Eunomians.",
+    "reference": "Sozomen IV.24, Socrates IV.13, the councils and laws (timeline: From the 310s to 381); links cappadocian-nicene-pastoral-monastic-tradition--anomoean-eunomian-christianity, imperial-juridical-christianity--anomoean-eunomian-christianity, anomoean-eunomian-christianity--homoian-arian-christianity (Documented)"
+   },
+   {
+    "id": "pneumatomachian-current",
+    "years": "by 381",
+    "why": "Basil of Caesarea wrote On the Holy Spirit against those who say the Spirit may not be ranked with the Father and the Son, Gregory of Nyssa wrote against the followers of Macedonius, and Ulfila went to Constantinople to dispute with the Pneumatomachi. The council of 381 named them in its first canon.",
+    "reference": "Basil, On the Holy Spirit 24; Auxentius, Letter 61; Constantinople canon 1 (timeline); links cappadocian-nicene-pastoral-monastic-tradition--pneumatomachian-current, imperial-juridical-christianity--pneumatomachian-current (Documented)"
+   },
+   {
+    "id": "apollinarian-christianity",
+    "years": "by 381, to the law of 388",
+    "why": "Gregory of Nazianzus wrote letters against Apollinarius and says a pamphlet of his surpasses all heretical pravity. The council of 381 named the Apollinarians in its first canon, and a law of 388 barred them from cities.",
+    "reference": "Gregory, Letters 202 and 101; Constantinople canon 1; Codex Theodosianus 16.5.14 (timeline); links cappadocian-nicene-pastoral-monastic-tradition--apollinarian-christianity, imperial-juridical-christianity--apollinarian-christianity (Documented)"
+   },
+   {
+    "id": "gothic-and-vandal-homoian-christianity",
+    "years": "from 360 to 589",
+    "why": "Ulfila of the Goths assented to the creed of 360. Auxentius, his pupil, wrote down his teaching. A Homoian bishop, Maximinus, came to Africa with the Goths in about 427 or 428. The Gothic bishops condemned the old faith at Toledo in 589. Gwatkin summarizes that it fell back on its converts among the northern nations.",
+    "reference": "Socrates II.41; Auxentius, Letter; Collatio cum Maximino; Toledo III (timeline); Gwatkin, ch. I p. 2 (Dominant Modern Reconstruction); links homoian-arian-christianity--gothic-and-vandal-homoian-christianity, merovingian-gallic-christianity--gothic-and-vandal-homoian-christianity, byzantine-imperial-church-justinianic--gothic-and-vandal-homoian-christianity, nicene-visigothic-iberia--gothic-and-vandal-homoian-christianity (Documented)"
+   },
+   {
+    "id": "bogomils",
+    "years": "date unknown; in the reign of the emperor Alexios in Euthymios's account",
+    "why": "Euthymios Zigabenos wrote against the Bogomils at the emperor's order, after their leader Basil was found out and burned. The census links the Bogomils to the later Balkan Bogomils (Dominant Modern Reconstruction) and to the Cathars (Contested).",
+    "reference": "Euthymios, Panoplia XXIII (timeline: From the 900s to 1309); links bogomils--balkan-bogomil-continuation (Dominant Modern Reconstruction) and balkan-bogomil-continuation--cathars-albigensians (Contested)"
+   },
+   {
+    "id": "cathars-albigensians",
+    "years": "from 1179 to Gui's letter of 1309",
+    "why": "The Third Lateran Council named the Cathars in 1179 and put their defenders under anathema. Bernard Gui, an inquisitor, signed a letter in 1309 that his handbook prints, and the handbook has a chapter on the errors of the Manichaeans of modern times.",
+    "reference": "Third Lateran Council, canon 27; Bernard Gui, Practica (timeline: From the 900s to 1309); links the-dominican-order--cathars-albigensians, latin-papal-church-gregorian--cathars-albigensians (Documented)"
+   },
+   {
+    "id": "anti-trinitarian-currents-servetus-polish-brethr",
+    "years": "from 1546 to 1660",
+    "why": "Geneva burned Servetus on 27 October 1553. The Racovian Catechism of the Polish Brethren was published in 1605, in Wilbur's account, and the Diet banished the Socinians by July 10, 1660. The census links these currents to the Remonstrants and to American Unitarians as Inferential-Thin.",
+    "reference": "Calvini Opera 8; Wilbur, pp. 159, 175-176 (Dominant Modern Reconstruction) (timeline: From 1546 to 1660); links the-reformed-cities-zurich-and-geneva--anti-trinitarian-currents-servetus-polish-brethr (Documented), anti-trinitarian-currents-servetus-polish-brethr--early-american-unitarians-universalists (Inferential-Thin)"
+   },
+   {
+    "id": "transylvanian-unitarian-church-1660-1906",
+    "years": "from 1566 to 1907",
+    "why": "The Unitarian Church of Hungary, in its own account of 1907, names Francis David as its founder, dates its legal standing to 1568 and 1571, and gives its first principle as God, One in person and One in substance.",
+    "reference": "A Short Account of the Unitarian Church of Hungary (1907), lines 152-195, 368-372 (timeline: From 1546 to 1660); link anti-trinitarian-currents-servetus-polish-brethr--transylvanian-unitarian-church-1660-1906, continued as (Documented)"
+   },
+   {
+    "id": "english-unitarianism",
+    "years": "from 1774",
+    "why": "Lindsey opened his chapel in Essex Street in 1774 as a separate congregation from the national church, so that its people might worship God alone.",
+    "reference": "Lindsey, Sermon (timeline: From about 1747 to 1819); links restoration-georgian-church-of-england--english-unitarianism, english-old-dissent--english-unitarianism, english-unitarianism--early-american-unitarians-universalists (Documented)"
+   },
+   {
+    "id": "early-american-unitarians-universalists",
+    "years": "from 1770 to 1819",
+    "why": "Murray came to America in 1770, King's Chapel printed its own Liturgy in 1785, the Universalists adopted their Profession at Winchester in 1803, and Channing preached at Baltimore in 1819. Wilbur summarizes that American Unitarianism was largely native to American soil.",
+    "reference": "Eddy, p. 105; King's Chapel Liturgy; Winchester Centennial; Channing; Wilbur, pp. 390-391 (timeline: From about 1747 to 1819); links restoration-georgian-church-of-england--early-american-unitarians-universalists (Documented)"
+   },
+   {
+    "id": "american-unitarianism-universalism-consolidations",
+    "years": "from 1803 to 1903",
+    "why": "The Universalist church marked the hundredth year of its Winchester Profession in 1903 with a book that calls its people the spiritual descendants of the Winchester fathers.",
+    "reference": "Winchester Centennial, introduction (lines 211-220); link early-american-unitarians-universalists--american-unitarianism-universalism-consolidations, continued as (Documented)"
+   },
+   {
+    "id": "shakers",
+    "years": "from about 1747",
+    "why": "The Shakers' own Testimony of 1810 traces their work to Bolton and Manchester about 1747, among people who had left the Quakers, and calls Ann Lee their spiritual Mother. The census links them to the Quakers and to the French prophets.",
+    "reference": "Youngs, Testimony (timeline: From about 1747 to 1819); links the-quakers-religious-society-of-friends--shakers, camisard-prophetism--shakers (Documented)"
+   },
+   {
+    "id": "swedenborgian-new-church",
+    "years": "date unknown",
+    "why": "Priestley wrote open letters to the New Jerusalem Church at Birmingham, and Hindmarsh of the New Church answered him in letters in 1792.",
+    "reference": "Priestley, Letters to the New Jerusalem Church; Hindmarsh, Letters to Dr. Priestley (timeline: From about 1747 to 1819); links english-unitarianism--swedenborgian-new-church, swedenborgian-new-church--english-unitarianism (Documented)"
+   }
+  ],
+  "people": [
+   {
+    "id": "valentinus",
+    "years": "in Rome from Hyginus to Anicetus, in Irenaeus's account",
+    "why": "Irenaeus writes that Valentinus came to Rome in the time of Hyginus, flourished under Pius and stayed until Anicetus, and the school took his name. His own letter is kept by Clement of Alexandria.",
+    "reference": "Irenaeus III.4.3; Clement, Stromata II.20 (timeline: From about 140, at Rome; The middle of the 2nd century)"
+   },
+   {
+    "id": "marcion-of-pontus",
+    "years": "alive in the reign of Antoninus Pius, in Justin's account",
+    "why": "Justin writes while he is alive that Marcion teaches his disciples to believe in some other god greater than the Creator. Irenaeus says he cut the Gospel of Luke and Paul's letters.",
+    "reference": "Justin, First Apology 26; Irenaeus I.27.2 (timeline: From about 140, at Rome; The middle of the 2nd century)"
+   },
+   {
+    "id": "bardaisan-of-edessa",
+    "years": "date unknown",
+    "why": "Eusebius writes that he was a skilled debater in the Syriac tongue who wrote dialogues against Marcion's followers, and that he had at first followed Valentinus.",
+    "reference": "Eusebius IV.30 (timeline: Late in the 2nd century and early in the 3rd)"
+   },
+   {
+    "id": "arius",
+    "years": "by 325",
+    "why": "The bishops at Nicaea anathematized Arius and listed what he had said. His own letter to Eusebius of Nicomedia is kept by Theodoret.",
+    "reference": "Arius's letter and the synodal letter of Nicaea (timeline: From the 310s to 381)"
+   },
+   {
+    "id": "aetius-of-antioch",
+    "years": "deposed in 360",
+    "why": "Sozomen writes that an assembly at Constantinople deposed him from his office of deacon, and Eunomius separated from Eudoxius for refusing to receive him into communion.",
+    "reference": "Sozomen IV.24; Socrates IV.13 (timeline: From the 310s to 381)"
+   },
+   {
+    "id": "eunomius-of-cyzicus",
+    "years": "date unknown",
+    "why": "His First Apology sets out his creed in his own words. Socrates writes that he separated from Eudoxius and held assemblies apart.",
+    "reference": "Eunomius, First Apology V-VIII; Socrates IV.13 (timeline: From the 310s to 381)"
+   },
+   {
+    "id": "apollinaris-of-laodicea",
+    "years": "by 381",
+    "why": "Gregory of Nazianzus writes that a pamphlet of his surpasses all heretical pravity, and writes to Cledonius against his teaching. The council of 381 names the Apollinarians.",
+    "reference": "Gregory, Letters 202 and 101; Constantinople canon 1 (timeline: From the 310s to 381)"
+   },
+   {
+    "id": "ulfila",
+    "years": "at the council of 360",
+    "why": "Socrates writes that Ulfilas, bishop of the Goths, gave his assent to the creed of Constantinople. Auxentius writes that he was ordained bishop of the Goths at thirty, preached in Greek, Latin and Gothic, and led his people across the Danube into Roman land.",
+    "reference": "Socrates II.41; Sozomen IV.24; Auxentius, Letter 53-61 (timeline: From the 310s to 381; From about 340 to 383)"
+   },
+   {
+    "id": "auxentius-of-durostorum",
+    "years": "date unknown, after Ulfila's death",
+    "why": "Ulfila's own pupil wrote the letter on his faith, life and death, the one held account from inside the Gothic church.",
+    "reference": "Auxentius, Letter 55 and the whole letter (timeline: From about 340 to 383)"
+   }
+  ]
+ },
+ "legacy": [
+  "The census records the churches of Marcion, the school of Valentinus, the Manichaeans, the Arian and Gothic churches, the Bogomils and the Cathars as ended: no living church descends from them.",
+  "Epiphanius writes, in about 374 or 375, the eleventh year of Valentinian and Valens, that the sect of Marcion is still found in Rome and Italy, in Egypt and Palestine, in Arabia and Syria, in Cyprus and the Thebaid, and in Persia too.",
+  "About the year 1000, al-Biruni writes that most of the eastern Turks, of the people of China and Tibet, and some of the Hindus, still hold to Mani's law and teaching.",
+  "A confession prayer of the Manichaean Hearers is among the manuscripts of a library found in a cave temple near Dunhuang, and M. A. Stein acquired part of that library in 1907.",
+  "Gwatkin, in Studies of Arianism, summarizes that the long contest between the Arian churches and their opponents ended only with the conversion of the Visigoths and Lombards at the end of the sixth century.",
+  "The Unitarian Church of Hungary, in its own account of 1907, describes itself as the church that Francis David founded.",
+  "The census records living bodies today on this river, each on evidence its own group publishes: the Unitarian Universalist Association, the General Assembly of Unitarian and Free Christian Churches in Britain, the Latter-day Saints, the Jehovah's Witnesses, the First Church of Christ, Scientist, the Christadelphians, the Spiritualists' National Union, the Sabbathday Lake Shaker community, and the New Church. It records Oneness Pentecostalism as living on dated evidence from the United Pentecostal Church International."
+ ],
+ "uncertain": [
+  "Who speaks for the river. No church or historian speaks for all of it, and the census's Non-Nicene Traditions are many separate movements. The card labels each voice. Inside voices are the Gothic church (Auxentius), the Unitarian Church of Hungary (its 1907 account), the Universalist Profession of 1803, the Latter-day Saints' Doctrine and Covenants, Noyes, Russell, Thomas and Eddy for their own groups, and Wilbur and Eddy as historians. Mead is inside by sympathy. Harnack, Newman and Gwatkin are experts.",
+  "The earliest groups in their own words. For Marcion's churches, the school of Valentinus, the Manichaeans of the West, the Bogomils, the Cathars and the Apollinarians, what is held comes from people who argued against them. Only a few of their own words are held: a letter of Valentinus kept by Clement, a letter of Ptolemy kept by Epiphanius, the creeds of Arius and Eunomius, a Manichaean confession prayer, and Mani's own account as Biruni gives it.",
+  "How the first teachers left the church. Only Tertullian, an opponent, gives a reason for Valentinus: he had hoped to become a bishop. He names no city, year or rival. Irenaeus tells of no break.",
+  "When Marcion and Valentinus were at Rome. Irenaeus puts Valentinus under Hyginus to Anicetus and Marcion under Anicetus. Tertullian puts both in the church of Rome under Eleutherus, a later bishop.",
+  "What Valentinus taught himself, and what his school taught. Irenaeus tells of Valentinus and of Ptolemy's school. The two are not told apart in what Irenaeus gives, and Tertullian says Ptolemy changed what Valentinus held.",
+  "Marcion's own words. None of his writing is held here. What is held comes from Justin, Irenaeus, Tertullian and Epiphanius, who all argued against him.",
+  "Whether Marcion's churches had bishops. Eusebius calls Asclepius supposed to be a bishop of the sect. The Acts of Pionius call Metrodorus a presbyter of the Marcionites.",
+  "When Metrodorus died. The Acts of Pionius date the burning to the second consulship of Decius, which is 250. Eusebius says Metrodorus died about the same period as Polycarp. The card follows the Acts and does not decide.",
+  "How Mani died. Biruni gives two accounts, that he was flayed and that he died in prison. The Fihrist says he was hung in two halves, and that others say he died in prison. Alexander of Lycopolis says only that Mani was put to death after offending Sapor.",
+  "Which king ruled when Mani died. Biruni names Bahram, son of Hurmuz. The Fihrist's printed text names Bahram, son of Shapur. Alexander says Mani lived when Valerian was emperor.",
+  "Mani's age at his first revelation. The Fihrist says he had completed his twelfth year. Biruni says it was his thirteenth year.",
+  "What the Pneumatomachi and Apollinaris taught. The only words held are those of their opponents, Basil and Gregory of Nazianzus. The census names them as Pneumatomachian and Apollinarian movements.",
+  "The date of Ulfila's work. Auxentius gives forty years of preaching, seven of them beyond the Danube, and no year. The year of his death is not in the letter. The card gives no date for either.",
+  "The Cathars. No Cathar writing is held. Bernard Gui's chapter names the Manichaeans of modern times, not the Cathars, and the editor's footnote of 1926 says he means the Cathars of Languedoc. Whether the Bogomils shaped the Cathars is Contested in the census, resting on Rainerius Sacconi, who writes about 1250 that all the Cathar churches came from two, Bulgaria and Dugunthia, and on a Cathar manuscript of the Secret Supper that a note says a bishop brought from Bulgaria.",
+  "The Bogomils. Cosmas the Priest's sermon, the earliest account, is not held here. Euthymios Zigabenos wrote under the emperor Alexios, long after, and his account of their teaching is an opponent's.",
+  "The strands after 1906 and the smaller strands. No old source is held and opened for Oneness Pentecostalism, the Iglesia ni Cristo, the Way International, the Unification Church, La Luz del Mundo, Spiritualism and New Thought, or the Branch Davidians. The card says nothing about their teaching and lists in-copyright histories under Modern works. For the Latter-day Saints the held text is the Doctrine and Covenants of 1835 and the History compiled from Joseph Smith's papers, both the church's own.",
+  "Where historians differ. Mead groups Marcion's movement with a wider Gnostic movement and Harnack describes it as a church of its own. Wilbur says American Unitarianism was largely native to American soil, and Wilbur also traces English Unitarianism to four streams. Newman calls Arianism a heresy, and Gwatkin calls it a step back; the card does not use those judgments.",
+  "Dates only modern reckoning gives. About 1000 for Biruni, about 374 or 375 for Epiphanius from his regnal clue, 1785 for King's Chapel from a damaged imprint, 360 for the council at Constantinople, 533 for the expedition to Libya, and 427 or 428 for Maximinus from the editors of the Collatio. Each is marked where it stands."
+ ],
+ "briefSources": [
+  {
+   "title": "Against Heresies, in English",
+   "author": "Irenaeus of Lyon",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "First Apology, in English",
+   "author": "Justin Martyr",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Prescription Against Heretics, Against Marcion, Against the Valentinians and Against Praxeas, in English",
+   "author": "Tertullian of Carthage",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "Against Marcion and Against the Valentinians, in Latin",
+   "author": "Tertullian of Carthage",
+   "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt"
+  },
+  {
+   "title": "Stromata, in English, with the words of Valentinus",
+   "author": "Clement of Alexandria",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Refutation of All Heresies and the Letter to Jubaianus, in English",
+   "author": "Hippolytus and Cyprian",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Of the Manichaeans, in English",
+   "author": "Alexander of Lycopolis",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Church History and Martyrs of Palestine, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Panarion, in Greek, with the Letter of Ptolemy to Flora",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt"
+  },
+  {
+   "title": "Panarion, heresies 34 to 64, in Greek",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "Martyrdom of Pionius, in Greek",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "Chronology of Ancient Nations, in English",
+   "author": "al-Biruni",
+   "file": "cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt"
+  },
+  {
+   "title": "Fihrist, the chapter on Mani, in German",
+   "author": "Ibn al-Nadim",
+   "file": "cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt"
+  },
+  {
+   "title": "Church History, in English",
+   "author": "Socrates of Constantinople and Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Church History, in English",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "On the Holy Spirit, in English",
+   "author": "Basil of Caesarea",
+   "file": "cic/texts/npnf208_basil-letters-select-works.xml"
+  },
+  {
+   "title": "Letters, in English",
+   "author": "Gregory of Nazianzus",
+   "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml"
+  },
+  {
+   "title": "The Seven Ecumenical Councils, in English",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  },
+  {
+   "title": "Theodosian Code, book 16, in Latin",
+   "file": "cic/texts/codex-theodosianus_latinlibrary.txt"
+  },
+  {
+   "title": "First Apology, in English",
+   "author": "Eunomius",
+   "file": "cic/texts/eunomius_first-apology_whiston1711.txt"
+  },
+  {
+   "title": "Letter on the Faith, Life and Death of Ulfila, in Latin",
+   "author": "Auxentius of Durostorum",
+   "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt"
+  },
+  {
+   "title": "Collatio cum Maximino, in Latin",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt"
+  },
+  {
+   "title": "History of the Wars, the Vandalic War, in English",
+   "author": "Procopius",
+   "file": "cic/texts/procopius_wars-3-4-vandalic_dewing1916.txt"
+  },
+  {
+   "title": "Third Council of Toledo, in Latin",
+   "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt"
+  },
+  {
+   "title": "History of the Franks, book 6, in English",
+   "author": "Gregory of Tours",
+   "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt"
+  },
+  {
+   "title": "Reply to Faustus the Manichaean, in English",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml"
+  },
+  {
+   "title": "Turkish confession prayer of the Manichaean Hearers, with English",
+   "file": "cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt"
+  },
+  {
+   "title": "Panoplia dogmatica, title 23, against the Bogomils, in Greek and Latin",
+   "author": "Euthymios Zigabenos",
+   "file": "cic/texts/euthymios-zigabenos_narratio-de-bogomilis-grc-lat_gieseler1842.txt"
+  },
+  {
+   "title": "Enchiridion symbolorum, with canon 27 of the Third Lateran Council, in Latin",
+   "file": "cic/texts/denzinger_enchiridion-symbolorum-lat_bannwart1911.txt"
+  },
+  {
+   "title": "Practica inquisitionis, in Latin and French",
+   "author": "Bernard Gui",
+   "file": "cic/texts/bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt"
+  },
+  {
+   "title": "Letters, volume 2, in English",
+   "author": "John Calvin",
+   "file": "cic/texts/calvin_letters-vol2_bonnet1858.txt"
+  },
+  {
+   "title": "Opera, volume 8, with the Geneva register on Servetus",
+   "author": "John Calvin",
+   "file": "cic/texts/calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870.txt"
+  },
+  {
+   "title": "A Short Account of the Unitarian Church of Hungary, in English",
+   "author": "The Unitarian Church of Hungary",
+   "file": "cic/texts/ferencz_short-account-of-the-unitarian-church-of-hungary_1907.txt"
+  },
+  {
+   "title": "The Racovian Catechism, in Rees's English",
+   "file": "cic/texts/racovian-catechism_racovian-catechism_rees1818.txt"
+  },
+  {
+   "title": "Testimony of Christ's Second Appearing",
+   "author": "Benjamin Seth Youngs",
+   "file": "cic/texts/youngs-benjamin-seth_testimony-of-christs-second-appearing_1810.txt"
+  },
+  {
+   "title": "The True Christian Religion, volume 1, in English",
+   "author": "Emanuel Swedenborg",
+   "file": "cic/texts/swedenborg_true-christian-religion-v1_1781.txt"
+  },
+  {
+   "title": "Letters to the Members of the New Jerusalem Church",
+   "author": "Joseph Priestley",
+   "file": "cic/texts/priestley_letters-to-the-members-of-the-new-jerusalem-church_1791.txt"
+  },
+  {
+   "title": "Letters to Dr. Priestley",
+   "author": "Robert Hindmarsh",
+   "file": "cic/texts/hindmarsh_letters-to-dr-priestley_1792.txt"
+  },
+  {
+   "title": "Memoirs, volume 1, written by himself",
+   "author": "Joseph Priestley",
+   "file": "cic/texts/priestley_memoirs-to-1795-v1_1806.txt"
+  },
+  {
+   "title": "A Sermon preached at the Opening of the Chapel in Essex-House",
+   "author": "Theophilus Lindsey",
+   "file": "cic/texts/lindsey_sermon-at-the-opening-of-the-chapel-in-essex-street_1774.txt"
+  },
+  {
+   "title": "A Liturgy, collected principally from the Book of Common Prayer",
+   "author": "King's Chapel, Boston",
+   "file": "cic/texts/kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt"
+  },
+  {
+   "title": "American Unitarianism; or, a brief history",
+   "author": "Thomas Belsham",
+   "file": "cic/texts/belsham_american-unitarianism-brief-history_1815.txt"
+  },
+  {
+   "title": "The Winchester Centennial, 1803 to 1903, with the Profession of Belief",
+   "author": "The Universalist Church",
+   "file": "cic/texts/universalist-church_winchester-centennial-with-the-profession-of-belief_1903.txt"
+  },
+  {
+   "title": "A Treatise on Atonement",
+   "author": "Hosea Ballou",
+   "file": "cic/texts/ballou-hosea_treatise-on-atonement_1805.txt"
+  },
+  {
+   "title": "Sermon at the Ordination of Jared Sparks, Baltimore",
+   "author": "William Ellery Channing",
+   "file": "cic/texts/channing_sermon-at-the-ordination-of-jared-sparks-baltimore_1819.txt"
+  },
+  {
+   "title": "Doctrine and Covenants of the Church of the Latter Day Saints",
+   "author": "Joseph Smith Jr. and others",
+   "file": "cic/texts/latter-day-saints_doctrine-and-covenants_kirtland1835.txt"
+  },
+  {
+   "title": "History of the Church, volume 1",
+   "author": "Joseph Smith, ed. B. H. Roberts",
+   "file": "cic/texts/smith-joseph_history-of-the-church-v1_roberts1902.txt"
+  },
+  {
+   "title": "Elpis Israel",
+   "author": "John Thomas",
+   "file": "cic/texts/thomas_elpis-israel_1849.txt"
+  },
+  {
+   "title": "History of American Socialisms",
+   "author": "John Humphrey Noyes",
+   "file": "cic/texts/noyes_history-of-american-socialisms_1870.txt"
+  },
+  {
+   "title": "The Chinese and Their Rebellions",
+   "author": "Thomas Taylor Meadows",
+   "file": "cic/texts/meadows_chinese-and-their-rebellions_1856.txt"
+  },
+  {
+   "title": "Millennial Dawn, volume 1, The Plan of the Ages",
+   "author": "Charles T. Russell",
+   "file": "cic/texts/russell_millennial-dawn-v1-plan-of-the-ages_1886.txt"
+  },
+  {
+   "title": "Retrospection and Introspection",
+   "author": "Mary Baker Eddy",
+   "file": "cic/texts/eddy_retrospection-and-introspection_1892.txt"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "The Arians of the Fourth Century",
+   "author": "John Henry Newman",
+   "year": 1833,
+   "publisher": "J. G. & F. Rivington, London",
+   "url": "https://archive.org/details/ariansA2a183300newmuoft",
+   "note": "A history of the Arian controversy between the councils of 325 and 381, by sections and councils. Read here in the first edition; the third edition of 1871 was not opened."
+  },
+  {
+   "title": "Studies of Arianism",
+   "author": "Henry Melvill Gwatkin",
+   "year": 1882,
+   "publisher": "Deighton, Bell, and Co., Cambridge",
+   "url": "https://archive.org/details/studiesofarianis0000gwat",
+   "note": "A study of the Arian reaction after Nicaea, in seven chapters, to the end of the Homoian settlement. Read here in the first edition; the second, of 1900, was not opened."
+  },
+  {
+   "title": "Marcion: Das Evangelium vom fremden Gott",
+   "author": "Adolf von Harnack",
+   "year": 1921,
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "url": "https://archive.org/details/marciondasevange00harn_0",
+   "note": "A monograph on Marcion, his writings, his church and its reception, with the reconstructed texts. Read in the first edition; the second edition of 1924 and the English translation of 1990 were not opened."
+  },
+  {
+   "title": "Fragments of a Faith Forgotten",
+   "author": "G. R. S. Mead",
+   "year": 1906,
+   "publisher": "Theosophical Publishing Society, London and Benares (2nd ed.)",
+   "url": "https://archive.org/details/fragmentsoffaith00meaduoft",
+   "note": "A survey of the Gnostic writings and teachers of the first centuries, as known in 1906."
+  },
+  {
+   "title": "Our Unitarian Heritage: An Introduction to the History of the Unitarian Movement",
+   "author": "Earl Morse Wilbur",
+   "year": 1925,
+   "publisher": "Beacon Press, Boston",
+   "url": "https://archive.org/details/ourunitarianheri00wilb",
+   "note": "A history of the Unitarian movement in Poland, Transylvania, England and America to 1925."
+  },
+  {
+   "title": "Universalism in America: A History, volume 1",
+   "author": "Richard Eddy",
+   "year": 1886,
+   "publisher": "Universalist Publishing House, Boston",
+   "url": "https://archive.org/details/universalisminam01eddy",
+   "note": "A history of Universalism from its early traces to the early 1800s in America; volume 1 only."
+  },
+  {
+   "title": "The Search for the Christian Doctrine of God: The Arian Controversy, 318-381",
+   "author": "R. P. C. Hanson",
+   "year": 1988,
+   "publisher": "T&T Clark, Edinburgh",
+   "note": "In copyright; not opened. A history of the Arian controversy from 318 to 381."
+  },
+  {
+   "title": "Goths and Romans, 332-489",
+   "author": "Peter Heather",
+   "year": 1991,
+   "publisher": "Clarendon Press, Oxford",
+   "note": "In copyright; not opened. A history of the Goths and their dealings with the Roman empire."
+  },
+  {
+   "title": "Manichaeism in the Later Roman Empire and Medieval China",
+   "author": "Samuel N. C. Lieu",
+   "year": 1985,
+   "publisher": "Manchester University Press",
+   "note": "In copyright; not opened. A history of Manichaeism in the Roman empire and in China."
+  },
+  {
+   "title": "The Manichaean Body: In Discipline and Ritual",
+   "author": "Jason David BeDuhn",
+   "year": 2000,
+   "publisher": "Johns Hopkins University Press",
+   "note": "In copyright; not opened. A study of Manichaean practice and ritual."
+  },
+  {
+   "title": "The Bogomils: A Study in Balkan Neo-Manichaeism",
+   "author": "Dimitri Obolensky",
+   "year": 1948,
+   "publisher": "Cambridge University Press",
+   "note": "In copyright; not opened. A history of the Bogomils in Bulgaria and the Balkans."
+  },
+  {
+   "title": "The Cathars: Dualist Heretics in Languedoc in the High Middle Ages",
+   "author": "Malcolm Barber",
+   "year": 2000,
+   "publisher": "Longman, Harlow",
+   "note": "In copyright; not opened. A history of the Cathars in Languedoc."
+  },
+  {
+   "title": "The Other God: Dualist Religions from Antiquity to the Cathar Heresy",
+   "author": "Yuri Stoyanov",
+   "year": 2000,
+   "publisher": "Yale University Press",
+   "note": "In copyright; not opened. A survey of dualist religions from late antiquity to the Cathars."
+  },
+  {
+   "title": "Joseph Smith: Rough Stone Rolling",
+   "author": "Richard Lyman Bushman",
+   "year": 2005,
+   "publisher": "Alfred A. Knopf, New York",
+   "note": "In copyright; not opened. A biography of Joseph Smith."
+  },
+  {
+   "title": "Mormonism: The Story of a New Religious Tradition",
+   "author": "Jan Shipps",
+   "year": 1985,
+   "publisher": "University of Illinois Press, Urbana",
+   "note": "In copyright; not opened. A history of the Latter-day Saints."
+  },
+  {
+   "title": "Bogomili i Patareni",
+   "author": "Franjo Rački",
+   "year": 1869,
+   "publisher": "Rad Jugoslavenske akademije, Zagreb",
+   "note": "A study in Croatian of the Bogomils and Patarenes, which prints the Latin of several medieval sources."
+  },
+  {
+   "title": "Ante-Nicene Fathers, volumes 1, 2, 3, 5 and 6; Nicene and Post-Nicene Fathers, first series volumes 1 and 4, second series volumes 1 to 3, 7, 8, 10 and 14",
+   "author": "Philip Schaff and others (editors and translators)",
+   "publisher": "Christian Literature Company, Buffalo and New York",
+   "note": "The English translations of the fathers and councils cited, with the translators' headings and notes. The notes carry modern views the card does not use."
+  },
+  {
+   "title": "The Chronology of Ancient Nations",
+   "author": "C. Edward Sachau (translator)",
+   "year": 1879,
+   "publisher": "Oriental Translation Fund, London",
+   "note": "A translation of Biruni's chronology, with the chapter on Mani."
+  },
+  {
+   "title": "Mani, seine Lehre und seine Schriften",
+   "author": "Gustav Flügel (editor and translator)",
+   "year": 1862,
+   "publisher": "F. A. Brockhaus, Leipzig",
+   "note": "The Arabic text and a German translation of the Fihrist's chapter on Mani, with notes."
+  },
+  {
+   "title": "Acta martyrum selecta",
+   "author": "Oscar von Gebhardt (editor)",
+   "year": 1902,
+   "publisher": "Alexander Duncker, Berlin",
+   "note": "Greek and Latin texts of martyrs' acts, including the Martyrdom of Pionius."
+  },
+  {
+   "title": "Aus der Schule des Wulfila: Auxenti Dorostorensis Epistula de fide, vita et obitu Wulfilae",
+   "author": "Friedrich Kauffmann (editor)",
+   "year": 1899,
+   "publisher": "Karl J. Trübner, Strassburg",
+   "note": "The Latin text of Auxentius's letter with a German study."
+  },
+  {
+   "title": "Epiphanius, Ancoratus und Panarion, volumes 1 and 2",
+   "author": "Karl Holl (editor)",
+   "year": 1922,
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "The Greek text of the Panarion, with the letter of Ptolemy to Flora and the chapters on Marcion. The first volume is dated 1915."
+  },
+  {
+   "title": "Manuel de l'inquisiteur",
+   "author": "Guillaume Mollat (editor); Bernard Gui",
+   "year": 1926,
+   "publisher": "Honoré Champion, Paris",
+   "note": "The Latin text of Gui's handbook, with a French translation and the editor's notes."
+  },
+  {
+   "title": "Enchiridion symbolorum",
+   "author": "Heinrich Denzinger and Clemens Bannwart (editors)",
+   "year": 1911,
+   "publisher": "Herder, Freiburg",
+   "note": "Church teaching documents in Latin, including the canons of the Third Lateran Council."
+  },
+  {
+   "title": "A Short Account of the Unitarian Church of Hungary",
+   "author": "József Ferencz (bishop) and others",
+   "year": 1907,
+   "publisher": "Budapest",
+   "note": "The church's own account of its history, belief and organization, in English."
+  },
+  {
+   "title": "The Racovian Catechism, with notes and illustrations, translated from the Latin",
+   "author": "Thomas Rees (translator)",
+   "year": 1818,
+   "publisher": "Longman, Hurst, Rees, Orme and Brown, London",
+   "note": "An English translation of the Catechism of the Polish Brethren, with a historical introduction."
+  }
+ ]
+}
