@@ -154178,7 +154178,7 @@ function loadParagraphTimes(){
 // Paragraph start times come from Build/tools/align_tree_narration.py and are used only while their
 // text hash matches the recording's. A brief without them shows its text with no jumps.
 function wireBriefJumps(el){
-  const id=cardKey&&cardKey.startsWith('tree/')?cardKey.slice(5):null, meta=id&&treeAudioMeta[id];
+  const id=audioIdOfCard(cardKey), meta=id&&treeAudioMeta[id];
   const paras=[...panelBody.querySelectorAll('.brief-para')];
   if(!meta||paras.length<2)return;
   const key=cardKey;
@@ -154243,6 +154243,8 @@ function narratorWorld(compiled,e){
   return {...compiled,orientation:n};
 }
 const treeAudioCurrent=new Set(), treeAudioMeta={};
+const eraAudioId=era=>`era-${era.num}`;
+const audioIdOfCard=key=>key&&key.startsWith('tree/')?key.slice(5):key&&key.startsWith('era/')?`era-${key.slice(4)}`:null;
 async function sha256Hex(text){
   const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
@@ -154252,6 +154254,10 @@ fetch('audio/tree/manifest.json').then(r=>r.ok?r.json():{}).then(async man=>{
     const e=man[m.id];
     const hash=m.descHash||(m.longDescription?await sha256Hex(m.longDescription):null);
     if(e&&e.text_sha256&&hash===e.text_sha256){treeAudioCurrent.add(m.id);treeAudioMeta[m.id]=e;}
+  }
+  for(const era of DATA.eras){
+    const key=eraAudioId(era), e=man[key];
+    if(e&&e.text_sha256&&era.longDescription&&await sha256Hex(era.longDescription)===e.text_sha256){treeAudioCurrent.add(key);treeAudioMeta[key]=e;}
   }
 }).catch(()=>{});
 function narrPlayerHTML(url){
@@ -154594,7 +154600,11 @@ function openEraCard(i){
   h+=shortDescHTML(e.shortDescription||e.tag);
   const step=d=>eras[i+d]?{name:eraName(eras[i+d]),attr:`data-era="${i+d}"`}:null;
   h+=stepLineHTML('Eras before and after',step(-1),e.title,step(1));
-  if(e.longDescription)h+=briefBlockHTML(null,briefLength(e.longDescription.split(/\s+/).length/150*60),briefReadHTML(e.longDescription,e,e.briefSources));
+  if(e.longDescription){
+    const recorded=treeAudioCurrent.has(eraAudioId(e))&&treeAudioMeta[eraAudioId(e)];
+    const readLen=recorded&&recorded.bytes?clipLength(recorded):briefLength(e.longDescription.split(/\s+/).length/150*60);
+    h+=briefBlockHTML(recorded?'audio/tree/'+eraAudioId(e)+'.mp3':null,readLen,briefReadHTML(e.longDescription,e,e.briefSources));
+  }
   const majorsHTML=majors.length?`<ul class="person-list">${majors.slice(0,12).map(a=>`<li><button type="button" class="panel-link" data-person="${esc(a.P.key)}">${esc(a.P.entry.name)}</button>${reviewMark(a.P.entry)}${a.m.gap?'':` <span class="meta">${esc(a.m.shortName||a.m.name)}</span>`}</li>`).join('')}</ul><p class="meta">The map has ${people.length} ${people.length===1?'person':'people'} from this era${majors.length<people.length?`, ${majors.length} of them major`:''}.${majors.length>12?' This list shows 12 of the major people.':''}</p>`:'';
   const mapStoriesHTML=mapStories.length?`<ul class="person-list">${mapStories.map((s,j)=>`<li><button type="button" class="panel-link" data-era-story="${j}">${esc(s.title)}</button>${String(s.title).includes(String(s.year))?'':` <span class="meta">${esc(String(s.year))}</span>`}</li>`).join('')}</ul>`:'';
   const tradStoriesHTML=nTrad?`<details class="brief-text era-more"><summary>In the cards of this era's traditions · ${nTrad} ${nTrad===1?'story':'stories'} in ${tradStories.length} ${tradStories.length===1?'tradition':'traditions'}</summary>${tradStories.map(m=>`<h4>${esc(m.shortName||m.name)}</h4><ul class="person-list">${m.documentedStories.map((s,j)=>`<li><button type="button" class="panel-link" data-era-trad="${esc(m.id)}" data-idx="${j}">${esc(s.title)}</button>${s.when&&!String(s.title).includes(String(s.when).trim())?` <span class="meta">${esc(plainDates(String(s.when)))}</span>`:''}</li>`).join('')}</ul>`).join('')}</details>`:'';

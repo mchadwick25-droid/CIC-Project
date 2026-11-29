@@ -57,6 +57,10 @@
  *   --person-voice-id <id>  Required for a paid person run, and used for every person
  *                      row in it. Never read from the environment. A person run
  *                      takes no --voice-id.
+ *   --eras             An era run: plans the census eras that carry a brief (era-1, era-2, ...)
+ *                      instead of movements. Each is recorded under its own key, era-<num>, in
+ *                      the same manifest and folder, with the default narrator (--voice-id).
+ *                      Combine with --only era-1 to name the briefs approved for recording.
  *   --voice-settings <json>  Required for every paid run: the delivery sent with
  *                      every request, as JSON with stability, similarity_boost and
  *                      style (numbers from 0 to 1) and use_speaker_boost (true or
@@ -185,7 +189,7 @@ export const NARRATION_BITRATE = '64k';
 export const defaultVoiceSettings = { stability: 0.95, similarity_boost: 0.68, style: 0.0, use_speaker_boost: true };
 
 export function parseArgs(argv) {
-  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null };
+  const opts = { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, eras: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === '--dry-run') opts.dryRun = true;
@@ -195,6 +199,7 @@ export function parseArgs(argv) {
     else if (arg === '--only') opts.only = argv[++i];
     else if (arg === '--voice-id') opts.voiceId = argv[++i];
     else if (arg === '--people') opts.people = true;
+    else if (arg === '--eras') opts.eras = true;
     else if (arg === '--person-voice-id') opts.personVoiceId = argv[++i];
     else if (arg === '--voice-settings') opts.voiceSettings = parseVoiceSettings(argv[++i]);
     else if (arg === '--output-format') opts.outputFormat = parseOutputFormat(argv[++i]);
@@ -213,6 +218,7 @@ export function parseArgs(argv) {
   if (opts.charBudget !== null && (!Number.isInteger(opts.charBudget) || opts.charBudget < 0)) {
     throw new Error(`--char-budget must be a non-negative integer, got ${opts.charBudget}`);
   }
+  if (opts.eras && opts.people) throw new Error('--eras and --people are separate runs.');
   if (opts.retakeChunk !== null) {
     if (!Number.isInteger(opts.retakeChunk) || opts.retakeChunk < 1) throw new Error(`--retake-chunk must be a chunk number from 1, got ${opts.retakeChunk}`);
     if (!opts.chunked) throw new Error('--retake-chunk needs a chunked run (--chunked).');
@@ -394,6 +400,18 @@ export function requireApprovedRun({ approvedRun, charCap }, plannedChars) {
   if (plannedChars > charCap) {
     throw new Error(`this run plans ${plannedChars} characters, over its --char-cap of ${charCap}. Narrow it with --only or --limit, or get a higher cap approved.`);
   }
+}
+
+/** The manifest and file key for an era's brief: era-<num>. No census movement id starts with "era-". */
+export function eraAudioId(era) {
+  return `era-${era.num}`;
+}
+
+/** The eras that carry a brief, shaped as narration rows keyed by eraAudioId, for a run with --eras. */
+export function eraRows(census) {
+  return (census.eras || [])
+    .filter((e) => e.longDescription && e.longDescription.trim())
+    .map((e) => ({ id: eraAudioId(e), name: e.title, kind: 'era', longDescription: e.longDescription }));
 }
 
 export function audioPathFor(movementId) {
@@ -1236,11 +1254,12 @@ async function run() {
   const opts = parseArgs(process.argv.slice(2));
   const census = JSON.parse(fs.readFileSync(censusPath, 'utf-8'));
   const manifest = readManifest();
-  const { toGenerate, alreadyNarrated, stale, skippedNoText, skippedBuiltWorld, skippedPerson, skippedNotPerson, skippedBudget } = planNarration(census.movements, { ...opts, manifest });
+  const rows = opts.eras ? eraRows(census) : census.movements;
+  const { toGenerate, alreadyNarrated, stale, skippedNoText, skippedBuiltWorld, skippedPerson, skippedNotPerson, skippedBudget } = planNarration(rows, { ...opts, manifest });
   const totalChars = toGenerate.reduce((sum, m) => sum + narrationTextFor(m).length, 0);
 
   console.log(`=== Tree narration ${opts.dryRun ? '(dry run)' : ''} ===`);
-  console.log(`${census.movements.length} movements total`);
+  console.log(`${rows.length} ${opts.eras ? 'eras' : 'movements'} total`);
   console.log(`${skippedNoText} skipped - no longDescription to narrate`);
   console.log(`${skippedBuiltWorld.length} skipped - built world with its own orientation.story, recorded in its Representative's voice`);
   if (opts.people) {

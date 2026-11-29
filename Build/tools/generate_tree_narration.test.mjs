@@ -4,7 +4,7 @@ import path from 'path';
 import fs from 'fs';
 import os from 'os';
 import { levelAndEncode, parseEbur128Summary, LOUDNESS_TARGET_LUFS, MAX_BRIEF_ATTEMPTS, recordWhole, wholeManifestEntry, describeGain, pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
-import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory } from './generate_tree_narration.mjs';
+import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory, eraAudioId, eraRows } from './generate_tree_narration.mjs';
 
 function movement(id, overrides = {}) {
   return { id, name: id, longDescription: `The story of ${id}.`, ...overrides };
@@ -16,7 +16,7 @@ function recorded(m) {
 }
 
 test('parseArgs: defaults with no flags', () => {
-  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null });
+  assert.deepEqual(parseArgs([]), { dryRun: false, only: null, limit: null, charBudget: null, force: false, voiceId: null, model: null, approvedRun: null, charCap: null, people: false, eras: false, personVoiceId: null, voiceSettings: null, outputFormat: null, openTag: null, closingTag: null, chunked: false, retakeChunk: null });
 });
 
 test('parseArgs: recognizes every flag', () => {
@@ -31,6 +31,7 @@ test('parseArgs: recognizes every flag', () => {
     approvedRun: 'tree batch 3',
     charCap: 9000,
     people: false,
+    eras: false,
     personVoiceId: null,
     voiceSettings: null,
     outputFormat: null,
@@ -1029,4 +1030,27 @@ test('parseEbur128Summary: reads I and the true peak from the summary, not the r
   const stderr = '[Parsed_ebur128_0] t: 0.1 TARGET:-23 LUFS M:-20 S:-20 I: -19.0 LUFS\n[Parsed_ebur128_0] Summary:\n\n  Integrated loudness:\n    I:         -22.1 LUFS\n    Threshold: -32.4 LUFS\n\n  True peak:\n    Peak:       -1.5 dBFS\n';
   assert.deepEqual(parseEbur128Summary(stderr), { lufs: -22.1, true_peak_dbtp: -1.5 });
   assert.throws(() => parseEbur128Summary('nothing'), /no summary/);
+});
+
+test('eras: an era is keyed era-<num> and its brief is the row text', () => {
+  const census = { eras: [{ num: 1, title: 'The Early Church Era', longDescription: 'One.\n\nTwo.' }, { num: 2, title: 'Second', longDescription: '  ' }, { num: 3, title: 'Third' }] };
+  assert.equal(eraAudioId({ num: 1 }), 'era-1');
+  const rows = eraRows(census);
+  assert.deepEqual(rows, [{ id: 'era-1', name: 'The Early Church Era', kind: 'era', longDescription: 'One.\n\nTwo.' }]);
+  assert.equal(narrationTextFor(rows[0], { existsFn: () => false }), 'One.\n\nTwo.');
+  assert.equal(audioPathFor('era-1'), path.join(audioDir, 'era-1.mp3'));
+});
+
+test('eras: an era run plans the era row, skips a current recording, and re-voices a stale one', () => {
+  const [row] = eraRows({ eras: [{ num: 1, title: 'E', longDescription: 'Brief text.' }] });
+  assert.deepEqual(planNarration([row], { only: 'era-1', force: false, limit: null }).toGenerate.map((m) => m.id), ['era-1']);
+  assert.equal(planNarration([row], { only: null, force: false, limit: null, manifest: { 'era-1': recorded(row) } }).alreadyNarrated[0], 'era-1');
+  assert.deepEqual(planNarration([row], { only: null, force: false, limit: null, manifest: { 'era-1': { file: 'era-1.mp3', text_sha256: 'old' } } }).stale, ['era-1']);
+});
+
+test('eras: --eras is its own run and no census movement id can collide with an era key', () => {
+  assert.equal(parseArgs(['--eras', '--only', 'era-1']).eras, true);
+  assert.throws(() => parseArgs(['--eras', '--people']), /separate runs/);
+  const census = JSON.parse(fs.readFileSync(new URL('../../cic-website/data/world-census.json', import.meta.url), 'utf-8'));
+  assert.deepEqual(census.movements.map((m) => m.id).filter((id) => /^(era|river)-/.test(id)), []);
 });

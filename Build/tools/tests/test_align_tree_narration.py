@@ -45,5 +45,23 @@ class ParagraphStarts(unittest.TestCase):
         self.assertIsNone(a.paragraph_starts(TEXT, backwards))
 
 
+class EraEntries(unittest.TestCase):
+    def test_an_era_is_keyed_era_and_its_number(self):
+        self.assertEqual(a.era_key({"num": 1}), "era-1")
+
+    def test_load_entries_gives_movements_and_eras_under_separate_keys(self):
+        import json
+        import tempfile
+
+        data = {"movements": [{"id": "donatism", "longDescription": "A.\n\nB."}],
+                "eras": [{"num": 1, "longDescription": "One.\n\nTwo."}, {"num": 2}]}
+        with tempfile.TemporaryDirectory() as d:
+            page = Path(d) / "index.html"
+            page.write_text("<script>const DATA = " + json.dumps(data) + ";</script>", encoding="utf-8")
+            entries = a.load_entries(page)
+        self.assertEqual(sorted(entries), ["donatism", "era-1", "era-2"])
+        self.assertEqual(entries["era-1"]["longDescription"], "One.\n\nTwo.")
+
+
 if __name__ == "__main__":
     unittest.main()
