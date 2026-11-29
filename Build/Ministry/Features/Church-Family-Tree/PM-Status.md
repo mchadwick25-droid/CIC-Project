@@ -4,7 +4,7 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 
 ## How the work runs now
 
-- Disputed, see "Open with Mark": each batch runs one stage per session, ending at each of Mark's stops (Decision-Log, "A fresh batch session at each of Mark's stops; no dollar caps; the tree leaves Church in Conversation alone", 2026-11-29). There are no dollar caps on batch sessions. Recording runs keep their credit caps.
+- Each batch has one planned stop, at the finished drafts, unless there is a problem or change (Mark, 2026-11-29: "A, one stop at the finished drafts unless there is a problem or change"; Decision-Log, "One stop per batch, at the finished drafts (Mark)", in [#1873](https://github.com/mchadwick25-droid/CIC-Project/pull/1873)). The project manager starts the next batch from the era plan Mark approved, his words quoted, and brings a batch to him first only where it departs from that plan. There are no dollar caps on batch sessions. Recording runs keep their credit caps.
 - The project manager watches a session by its numbers alone: `get_session` gives its cost (`usage.cost_usd`) and context (`context_usage.used_tokens`). It never reads a session's transcript. It reports a session past 200,000 tokens to Mark and stops nothing.
 - Mark works directly with each batch session. The project manager sends it nothing unless he asks.
 - The tree goes live when a pull request merges into `main` and the Cloudflare deploy succeeds. Church in Conversation and its `live` branch are not touched.
@@ -26,7 +26,7 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 
 ## Open with Mark
 
-- **What a stage is.** The kit (Part 3) and the Decision-Log entry of 2026-11-29 say a stage ends at each of Mark's four stops and the next starts in a fresh session. Hand-over 5 recorded that Mark says he never said that; his words on stages: "it should be when the drafts are done." The entry's numbered rules are the previous manager's reading of option "A" on https://claude.ai/artifact/FbiBg7opHcEUTkbD6B6YHB. Unresolved. No rule is changed; a change order is drafted only on his word, from his words.
+- **What a stage is: settled.** Mark: "A, one stop at the finished drafts unless there is a problem or change" (2026-11-29). Hand-over 5's record that he disputed the four-stop rule is closed by it. The running batch 15 session read the old kit; Mark works with it directly and nothing is sent to it.
 - Batch 14 recording run: Methodius in Alice, the two traditions in Daniel, under a credit cap Mark names, sample first.
 - Open-Gaps 464 (the Methodius entry's modern-only Plato claim; the Anatolian half closed by 467) and 467 (the Anatolian card's unsourced "and it is still there" line, the unapplied Firmilian timeline note): his rulings.
 - The era brief: the 28 November handover says it is "revised to option b"; no entry in `Decision-Log.md` or `Open-Gaps.md` says what option b is. Ask him before the era brief starts.
