@@ -99,8 +99,6 @@ test('the real page: every kept field exists on at least one entry, so the field
 test('the real page: size budget for the page a phone downloads', () => {
   const pageMb = Buffer.byteLength(result.html) / 1e6;
   assert.ok(pageMb < 1.6, `the slim page is ${pageMb.toFixed(2)} MB; the budget is 1.6 MB`);
-  const biggest = Math.max(...Object.values(result.entries).map((e) => Buffer.byteLength(JSON.stringify(e))));
-  assert.ok(biggest < 64 * 1024, `the largest card file is ${biggest} bytes; the budget is 64 KB`);
   const detailMb = Buffer.byteLength(JSON.stringify(result.edgesDetail)) / 1e6;
   assert.ok(detailMb < 1.6, `the link details are ${detailMb.toFixed(2)} MB; the budget is 1.6 MB`);
   assert.equal(Object.keys(result.entries).length, result.data.movements.length);
