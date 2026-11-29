@@ -16,7 +16,7 @@ Sheet items (S, E, I, D) are in `Source_Sheet.md`, which gives each file and lin
 
 ## Length
 
-Proposed, at target: about 3:00, about 450 words (kind kit target), on 12 held old works, 9 of them on the followers after Bardaisan (Ephrem's *Prose Refutations* and *Hymns against Heresies*, Sozomen, Theodoret's *Church History* and *Compendium*, Eusebius, Epiphanius, the *Life of Rabbula*, Jacob of Edessa), most of them hostile and three of them held only in Latin (D3). Alternative: about 3:30, about 525 words, which keeps every beat below with no Cut first item taken. Count the story must carry: Q1 + Q2 about 30 words (Q3, optional, 17 more); glosses (Teshri, Syriac, psalms and David, meters, weeds among wheat, Rabbula's office) about 45; credited witnesses (Ephrem, Eusebius, Sozomen, the Life of Rabbula) about 40. Beats as planned run about 520 (recount at the outline check); the Cut first list brings it to about 450.
+Proposed, at target: about 3:00, about 450 words (kind kit target), on 12 held old works, 9 of them on the followers after Bardaisan (Ephrem's *Prose Refutations* and *Hymns against Heresies*, Sozomen, Theodoret's *Church History* and *Compendium*, Eusebius, Epiphanius, the *Life of Rabbula*, Jacob of Edessa), most of them hostile and three of them held only in Latin (D3). Alternative: about 3:30, about 525 words, which keeps every beat below with no Cut first item taken. Count the story must carry: Q1 + Q2 about 30 words (Q3, optional, 17 more); glosses (Teshri, Syriac, psalms and David, meters, weeds among wheat, Rabbula's office) about 45; credited witnesses (Ephrem, Eusebius, Sozomen, the Life of Rabbula) about 40. Beats as planned run about 525 words bare, about 550 as narrated (outline check recount). Every Cut first item is taken, which brings it to about 450.
 
 ## Setting
 
@@ -56,11 +56,11 @@ One scene: the songs Ephrem answered (E2–E8). Before it, only the opening line
 
 The opening and the essence fill the first minute (about 140 words). Then once, in order: the songs (beats 1–3), Ephrem's answer (beat 4), Rabbula (beat 5), the ending. The kit's base for a tradition is the story form; five beats sit inside its 5 to 7.
 
-1. **How the songs were made** (E2, E3; D1). Ephrem says Bardaisan himself made hymns and set them to tunes, and wrote 150 psalms, as many as David's (gloss), to win the praise David had; then Q2. A later Greek historian, Sozomen, gives the songs to the son, Harmonius: a man deeply read in Greek learning, the first to put Syriac verse into meters, who gave his verses to choirs; in Sozomen's own day the Syrians still sang the same tunes (SOZ 32084–32090). Credit each. Documented as their reports; who made them, Contested.
-2. **What they sang** (E5 rest, E6, E3; D2). Ephrem reads the Teshri line as a prayer to the Mother of Life to bear a daughter like herself, and notes the son has changed his father's words (EPH-P 2498). In their own gatherings, Ephrem says, they sang of a Father of Life, and of a Mother who bore a hidden son (E6; narrated, never quoted). Sozomen says Harmonius put into the songs Greek ideas about the soul, about how the body comes to be and passes away, and about rebirth (SOZ 32090–32093). Explain it: why it mattered to the church writers: Ephrem calls it poison in sweetness (Q2, beat 1); Sozomen says Ephrem feared the Syrians would take in those ideas with the tunes (beat 4). Documented as their reports; the content Contested.
+1. **How the songs were made** (E2, E3; D1). Ephrem says Bardaisan himself made hymns and set them to tunes, and wrote 150 psalms, as many as David's (gloss), to win the praise David had; then Q2. A later Greek historian, Sozomen, gives the songs to the son, Harmonius, who, Sozomen had heard, was deeply read in Greek learning and the first to put Syriac verse into meters (SOZ 32085–32087, "It is related"); he gave his verses to choirs; in Sozomen's own day the Syrians still sang the same tunes (SOZ 32084–32090). Credit each. Documented as their reports; who made them, Contested.
+2. **What they sang** (E5 rest, E6, E3; D2). Ephrem reads the Teshri line as a prayer to the Mother of Life to bear a daughter like herself, and notes the son has changed his father's words (EPH-P 2498). Bardaisan's pupils, Ephrem says, taught that something came down from the Father of Life, and that the Mother bore a hidden son (E6, PS 47350–47353; narrated, never quoted). Sozomen says Harmonius put into the songs Greek ideas about the soul, about how the body comes to be and passes away, and about rebirth (SOZ 32090–32093). Explain it: why it mattered to the church writers: Ephrem calls it poison in sweetness (Q2, beat 1); Sozomen says Ephrem feared the Syrians would take in those ideas with the tunes (beat 4). Documented as their reports; the content Contested.
 3. **The name** (E7). Ephrem tells his hearers to ask Bardaisan's followers why they called themselves after a man: the apostle taught many nations and named none after himself. Are they to be called Christians, he asks, or the followers of Bardaisan, weeds among the wheat? (narrated; Latin only). Lost without it: what held them together, in the one line where an enemy says it. Documented as Ephrem's charge.
 4. **Ephrem's answer** (E8, I1). Sozomen says Ephrem saw the Syrians charmed by the words and the tunes, and feared they would take in the teaching; though he had no Greek learning, he studied Harmonius's meters and wrote songs of the same kind that held the church's teaching. Then Q3 (optional), or narrate it: from then on the Syrians sang Ephrem's songs by the rule of song Harmonius had set. Documented as Sozomen's report.
-5. **Rabbula** (E10). In the early 400s Rabbula became bishop of Edessa (CHE 145). The story of his life, which praises him throughout, says Bardaisan's teaching flourished at Edessa until Rabbula fought it: by the cunning and sweetness of his song, Bardaisan had drawn the city's leading men to him, and used them as a wall. Rabbula, the Life says, spoke to them kindly and pulled their meeting house down to its foundations; he carried its furnishings into his own church and took its very stones. Keep the force: the house destroyed. Documented as the Life's report (hostile; held only in Nau's Latin). "Which praises him throughout" rests on the text's own words for him (PS 47792, "Sapiens ille agricola"; PS 47799, "dux ille praestans"); who wrote it is not held, and is not told.
+5. **Rabbula** (E10). In the early 400s Rabbula became bishop of Edessa (CHE 145). The story of his life, which praises him, says Bardaisan's teaching flourished at Edessa until Rabbula fought it: by the cunning and sweetness of his song, Bardaisan had drawn the city's leading men to him, and used them as a wall. Rabbula, the Life says, spoke to them kindly and pulled their meeting house down to its foundations; he carried its furnishings into his own church and took its very stones. Keep the force: the house destroyed. Documented as the Life's report (hostile; held only in Nau's Latin). "Which praises him" rests on this passage's own words for him (PS 47792, "Sapiens ille agricola"; PS 47799, "dux ille praestans"); who wrote it is not held, and is not told.
 
 ## Ending
 
@@ -107,13 +107,15 @@ Bardaisan: their teacher. Syriac Christianity (Edessa/Nisibis): argued against t
 - "Harmonius wrote the Teshri hymn" → "Bardaisan's son", as Ephrem says (E5); Harmonius only in Sozomen's credit.
 - "Bardaisan wrote the songs" or "Harmonius wrote the songs" as fact → "Ephrem says Bardaisan made them; Sozomen gives them to his son Harmonius" (D1).
 - "the songs taught that ..." in the narrator's voice → "Ephrem says they sang of ..."; "Sozomen says he put into them ..." (D2).
-- Any quotation of the Hymn 55 lines (the woman left alone, the girl on the knees) → narrate at most "a Father of Life and a Mother who bore a hidden son", credited to Ephrem.
+- Any quotation of the Hymn 55 lines (the woman left alone, the girl on the knees) → at most 'Ephrem says they taught that something came down from the Father of Life, and the Mother bore a hidden son'; never 'sang' or 'in their gatherings' for this line.
 - "a heresy", "error", "poison", "accursed" in the narrator's voice → always the witness's word, in a sentence that names him.
 - "Edessa" as the place the songs were sung, from Sozomen → "the Syrians" (Sozomen); Edessa only from the Life of Rabbula.
 - "Rabbula destroyed their church" → "their meeting house" (E10).
 - "Rabbula forced them" or "converted them by force" → as the Life gives it: he spoke kindly, pulled down the house, brought them back, baptized them.
+- "rebaptized them" or "their baptism was not accepted" → "he baptized them in Christ" (PS 47812). Nau's inference (PS 47858–47859) is EDITOR and is not told.
 - "the Bardaisanites disappeared" or "survived until ..." → leave out; only the end at Edessa, as the Life tells it.
 - "Ephrem invented hymns to fight them" or "Ephrem borrowed the idea of hymns from them" → Sozomen's words only: he studied Harmonius's meters and wrote songs of the same kind.
+- "the Syrians still sang Harmonius's songs" → "the same melodies, not Harmonius's own words" (SOZ 32088–32090, "not the precise copies by Harmonius, but the same melodies").
 - "the first Christian hymns", "the first Syriac poetry" → never; Sozomen says only "the first to subdue his native tongue to meters and musical laws", told as his report.
 - "a choir of nuns" or "women's choirs" → leave out (E8, EDITOR).
 - "Ephraim" → "Ephrem".
@@ -130,10 +132,13 @@ The dialogue's scene and argument, Eusebius's praise and blame, Epiphanius's shi
 
 ## Cut first (to bring about 520 to about 450 words)
 
-1. Q3: narrate it in one clause (Leave out as a quote).
-2. Beat 1: "to win the praise David had" (Leave out); the 150 psalms stay.
-3. Beat 3: "weeds among the wheat" and its gloss (Leave out); the name question stays.
-4. Beat 2: Ephrem's note that the son changed his father's words (card).
-5. Beat 1: "in Sozomen's own day the Syrians still sang the same tunes" (card; beat 4 carries the songs' after-life).
-6. Beat 5: "and used them as a wall" (Leave out).
-7. Beat 4: "though he had no Greek learning" (Leave out).
+1. Beat 4 becomes one clause, as slate 5.3 sets it ("Ephrem keeps his answer ... in a clause where it meets him"). The live `ephrem-the-syrian` text already tells Sozomen's account in nearly these words. The clause: Sozomen says Ephrem feared the Syrians would take in that teaching with the tunes, so he learned Harmonius's meters and set the church's teaching in them, and from then on the Syrians sang Ephrem's songs by the rule of song Harmonius had set. Q3 is narrated, not quoted. "Charmed with the elegance of the diction" and "no Greek learning" go to the card.
+2. Beat 2: the Father of Life clause (E6) goes to the card. It is held only in Latin, its sense is uncertain, and the Teshri reading still carries Ephrem's side of D2.
+3. Essence: leave out "and Ephrem answered them with songs of his own". Beat 4's clause tells it.
+4. Beat 1: "deeply read in Greek learning" goes to the card, beside Theodoret's Athens (THF 29770–29772).
+5. Beat 1: "to win the praise David had" (Leave out); the 150 psalms stay.
+6. Beat 3: "weeds among the wheat" and its gloss (Leave out); the name question stays.
+7. Beat 2: Ephrem's note that the son changed his father's words (card).
+8. Beat 1: "in Sozomen's own day the Syrians still sang the same tunes" (card; beat 4 carries the songs' after-life).
+9. Beat 5: "and used them as a wall" (Leave out).
+10. Beat 4: "though he had no Greek learning" (Leave out).
