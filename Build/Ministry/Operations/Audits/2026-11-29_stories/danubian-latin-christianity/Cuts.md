@@ -68,3 +68,8 @@ Not cut, though named as candidates: the what-came-of-it paragraph (it carries t
 2. Bar 20 (sentence 25).
    - Old: "after whom their opponents named the bishops' teaching"
    - New: "after whom Palladius's opponents named his teaching"
+
+## Mark's change order: name Victorinus
+
+- Old: "martyrs, a bishop who wrote on Scripture in Latin,"
+- New: "martyrs, Victorinus, a bishop who wrote on Scripture in Latin,"
