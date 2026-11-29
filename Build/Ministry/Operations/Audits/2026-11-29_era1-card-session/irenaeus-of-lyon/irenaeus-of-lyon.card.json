@@ -1,0 +1,593 @@
+{
+  "shortDescription": "Irenaeus was bishop of Lyon in Roman Gaul, today's France, and as a boy had heard Polycarp of Smyrna. About 180 he wrote five books against the followers of Valentinus, who claimed, he says, a secret teaching deeper than the apostles'. He answered with three open things: the faith received at baptism, the churches the apostles founded, and four Gospels.",
+  "knownFor": "Bishop of Lyon in Roman Gaul who had heard Polycarp of Smyrna as a boy. About 180 he wrote five books Against Heresies, the fullest answer we still have to the followers of Valentinus. Against their claim to a secret teaching he set three open things: the faith received at baptism, the churches the apostles founded, with their bishops counted one after another, and four Gospels.",
+  "otherNames": [
+    "Saint Irenaeus",
+    "Irenæus"
+  ],
+  "datesNote": "He gives no year of his own. Eusebius dates the persecution at Lyon to the seventeenth year of the emperor Antoninus Verus, which is 177, under Marcus Aurelius. Eusebius's Chronicle places it after 167, grouped with Polycarp's martyrdom, and McGiffert holds that the grouping does not date it. He became bishop after Pothinus; no early source gives the year. He wrote the third book of Against Heresies while Eleutherius was bishop of Rome; about 180 is the usual date. His last trace is the quarrel over Easter under Victor of Rome, toward the close of the second century",
+  "placeNote": "As a boy, lower Asia, the Roman province of Asia, where Polycarp was bishop of Smyrna; then Lyon, in Roman Gaul, on the Rhone, today in France. He says he lived among the Celts",
+  "role": "Elder and then bishop of the church at Lyon; writer against teachings he held false",
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "A boy who heard Polycarp",
+      "witness": "Irenaeus's own words, and Eusebius",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Says he saw Polycarp, bishop of the church in Smyrna, in his early youth.",
+          "reference": "Against Heresies III.3.4; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39857-39860",
+          "note": "No early source gives his birth year or birthplace. The letter to Florinus places him in lower Asia."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says that in his youth he was a hearer of Polycarp.",
+          "reference": "Eusebius, Church History V.5; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27953-27962",
+          "note": "Eusebius wrote more than a century later."
+        }
+      ]
+    },
+    {
+      "when": "177",
+      "headline": "The persecution at Lyon and Vienne",
+      "witness": "The letter of the survivors, and Eusebius, who keeps it",
+      "lines": [
+        {
+          "when": "177",
+          "text": "A persecution breaks out in Gaul, where Lyon and Vienne, on the river Rhône, are the principal cities.",
+          "reference": "Church History V.1; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26795-26801; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26706-26716",
+          "note": "Eusebius dates it to the seventeenth year of the emperor Antoninus Verus. The year 177 is Widely Accepted; Eusebius's Chronicle associates the persecution with the seventh year of Marcus Aurelius, which led some to date it earlier."
+        },
+        {
+          "when": "177",
+          "text": "Pothinus, bishop of Lyon, more than ninety years old and very infirm, is dragged to the judgment seat and asked who the God of the Christians is. He answers that the governor will know if he is worthy.",
+          "reference": "Church History V.1; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27172-27174; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27185-27193",
+          "note": "More than ninety is the letter's own phrase. Eusebius says ninety, and Jerome says nearly ninety."
+        },
+        {
+          "when": "177",
+          "text": "Pothinus is beaten, scarcely able to breathe, thrown into prison, and dies after two days.",
+          "reference": "Church History V.1; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27185-27193"
+        },
+        {
+          "when": "177",
+          "text": "Of the others put to death, some are beheaded, some thrown to the wild beasts, and some die in prison.",
+          "reference": "Church History V.4; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27742-27744",
+          "note": "Eusebius gives no number."
+        },
+        {
+          "when": "177",
+          "text": "The bodies are exposed for six days, then burned to ashes and swept into the Rhône so that no trace of them might appear. The persecutors say this is so that they may have no hope of a resurrection.",
+          "reference": "Church History V.1; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27482-27490",
+          "note": "Told as the survivors' letter gives it."
+        },
+        {
+          "when": "177",
+          "text": "While still in prison, the Christians of Gaul send letters to the churches of Asia and Phrygia, and to Eleutherius, then bishop of Rome, negotiating for the peace of the churches.",
+          "reference": "Church History V.3; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27674-27680",
+          "note": "The question was the new prophecy of Montanus in Phrygia. Which side the letters took is disputed."
+        },
+        {
+          "when": "177",
+          "text": "They ask Eleutherius to hold their brother and comrade Irenaeus in esteem, as zealous for the covenant of Christ, and ask Irenaeus to carry the letter to Rome. Eusebius says he was already a presbyter of the parish of Lyon.",
+          "reference": "Church History V.4; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27726-27739",
+          "note": "The letter does not say he saw the deaths, and whether he wrote it is disputed."
+        }
+      ]
+    },
+    {
+      "when": "After 177",
+      "headline": "Bishop of Lyon",
+      "witness": "Eusebius, writing more than a century later",
+      "lines": [
+        {
+          "when": "After Pothinus",
+          "text": "Succeeds Pothinus as bishop of the church at Lyon.",
+          "reference": "Church History V.5; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27953-27955",
+          "note": "Jerome agrees that he was put in Pothinus's place. No early source gives the year."
+        }
+      ]
+    },
+    {
+      "when": "About 180",
+      "headline": "Five books against the followers of Valentinus",
+      "witness": "Irenaeus's own book, Against Heresies, which survives whole only in an old Latin translation, with most of Book I in the Greek Epiphanius kept; what it says of his opponents is a hostile account",
+      "lines": [
+        {
+          "when": "About 180",
+          "text": "Writes a work in five books, by Eusebius's title the Refutation and Overthrow of the Knowledge Falsely So-called, usually called Against Heresies, a book against teachings he held false.",
+          "reference": "Church History V.7; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28053-28056; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29719-29722",
+          "note": "He wrote the third book while Eleutherius was bishop of Rome, and Eusebius says he composed the work under him. About 180 is the usual date."
+        },
+        {
+          "when": "About 180",
+          "text": "A friend has asked him to bring to light the Valentinian teachings, which their followers keep concealed.",
+          "reference": "Against Heresies III, preface; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39633-39635"
+        },
+        {
+          "when": "About 180",
+          "text": "Says he lives among the Celts and is busy for the most part with a foreign tongue, and claims no skill in writing.",
+          "reference": "Against Heresies I, preface; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29884-29890; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 30142-30144",
+          "note": "He does not say which tongue, or whether he preached in it."
+        },
+        {
+          "when": "About 180",
+          "text": "Says he has read some of the Commentaries of the disciples of Valentinus and learned their tenets by talking with some of them.",
+          "reference": "Against Heresies I, preface; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29851-29854"
+        },
+        {
+          "when": "About 180",
+          "text": "Writes especially against the disciples of Ptolemaeus, whose school he calls a bud from that of Valentinus.",
+          "reference": "Against Heresies I, preface; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29872-29873"
+        },
+        {
+          "when": "About 180",
+          "text": "Fears that some will be carried off as sheep are by wolves, because these men outwardly wear sheep's clothing, and urges his friend to turn others from what he calls an abyss of madness and blasphemy against Christ.",
+          "reference": "Against Heresies I, preface; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29844-29849; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29862-29865",
+          "note": "His account of his opponents is an opponent's witness."
+        },
+        {
+          "when": "About 180",
+          "text": "Reports that they teach that in the invisible heights above there is a perfect, pre-existent Aeon, and that the maker of the world is a lesser being formed within their system.",
+          "reference": "Against Heresies I.1.1 and I.5; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29919-29921; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 30544-30545",
+          "note": "His account of their teaching."
+        },
+        {
+          "when": "About 180",
+          "text": "Reports their claim that the truth was delivered not in writing but by word of mouth, and that they are wiser than the elders and even the apostles.",
+          "reference": "Against Heresies III.2; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39723-39724; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39740-39742",
+          "note": "His account of their claim."
+        },
+        {
+          "when": "About 180",
+          "text": "Says they disregard the order and connection of the Scriptures, and likens them to someone who breaks up the portrait of a king made of precious jewels and rearranges the jewels into the shape of a dog or a fox.",
+          "reference": "Against Heresies I.8.1; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 30989-30990; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 30993-31000; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 31907-31913",
+          "note": "The Greek is held as Epiphanius copied it."
+        },
+        {
+          "when": "About 180",
+          "text": "Says that one who keeps unchanged in himself the rule of the truth received through baptism will know the jewels but will not take the fox for the likeness of the king, and will put each expression back in its place.",
+          "reference": "Against Heresies I.9.4; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31353-31364",
+          "note": "The word for rule is a builder's straight rule, as the translators note."
+        },
+        {
+          "when": "About 180",
+          "text": "Sets out the faith the church received from the apostles and their disciples: one God, the Father almighty, maker of heaven and earth; one Christ Jesus, the Son of God, who became flesh for our salvation; and the Holy Spirit, who spoke through the prophets.",
+          "reference": "Against Heresies I.10.1; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31388-31417"
+        },
+        {
+          "when": "About 180",
+          "text": "Says the church, though scattered through the whole world, keeps this faith as if it lived in one house, with one soul, one heart and one mouth.",
+          "reference": "Against Heresies I.10.2; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31419-31425; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 32715-32719"
+        },
+        {
+          "when": "About 180",
+          "text": "Says the churches in Germany, Spain, among the Celts, in the East, in Egypt and in Libya believe and hand down nothing different, and that the best speaker adds nothing to the faith and the weakest takes nothing from it.",
+          "reference": "Against Heresies I.10.2; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31426-31441; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 32721-32723",
+          "note": "The Greek has among the Celts where the English made from the Latin has in Gaul."
+        },
+        {
+          "when": "About 180",
+          "text": "Says that in his own district of the Rhône the followers of Marcus have deluded many women.",
+          "reference": "Against Heresies I.13.7; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 31912-31913",
+          "note": "This is said of the followers of Marcus, one teacher among those he treats, not of Valentinus's followers in general."
+        },
+        {
+          "when": "About 180",
+          "text": "Argues that anyone in any church can see the apostles' tradition and count the bishops the apostles appointed, and their successors to his own day. Had the apostles known hidden mysteries, he says, they would have given them to those they left in charge of the churches.",
+          "reference": "Against Heresies III.3.1; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39768-39778"
+        },
+        {
+          "when": "About 180",
+          "text": "Lists Rome's bishops from Linus to Eleutherius, who now holds the office in the twelfth place from the apostles.",
+          "reference": "Against Heresies III.3.3; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39823-39851",
+          "note": "Historians still argue whether Rome then had a single bishop at its head. The meaning of his clause on Rome's authority is disputed."
+        },
+        {
+          "when": "About 180",
+          "text": "Names Polycarp at Smyrna, and the church at Ephesus where John stayed until the times of Trajan, as witnesses of the apostles' tradition.",
+          "reference": "Against Heresies III.3.4; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39857-39862; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39890-39900"
+        },
+        {
+          "when": "About 180",
+          "text": "Says that those who follow Valentinus had no existence before Valentinus.",
+          "reference": "Against Heresies III.4.3; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39964-39965"
+        },
+        {
+          "when": "About 180",
+          "text": "Names Matthew, Mark, Luke and John as the writers of the four Gospels.",
+          "reference": "Against Heresies III.1.1; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39686-39698"
+        },
+        {
+          "when": "About 180",
+          "text": "Argues that there can be neither more nor fewer than four Gospels: as there are four zones of the world and four principal winds, the church should have four pillars.",
+          "reference": "Against Heresies III.11.8; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 41044-41054"
+        },
+        {
+          "when": "About 180",
+          "text": "Says those who follow Valentinus boast of more Gospels than there are and call a comparatively recent writing of their own the Gospel of Truth, and that Marcion makes them fewer.",
+          "reference": "Against Heresies III.11.9; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 41173-41178; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 41144-41152"
+        },
+        {
+          "when": "About 180",
+          "text": "Says that even the followers of Valentinus make copious use of John's Gospel, and that this Gospel will prove them in error.",
+          "reference": "Against Heresies III.11.7; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 41037-41040"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The letter to Florinus",
+      "witness": "Irenaeus's own letter, as Eusebius quotes it; the Greek is not held",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says Florinus flourished at Rome, fell from the presbyterate of the church, and drew many away to his opinion.",
+          "reference": "Church History V.15; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29286-29290"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus writes to Florinus On Monarchy, or That God is not the Author of Evil, since Florinus seemed to be defending this opinion.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30656; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30718-30721",
+          "note": "The letter has no sure date. Editors differ on whether it came before or after Against Heresies."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tells Florinus that these doctrines disagree with the church, that not even the heretics outside it have dared to publish them, and that the elders before them, companions of the apostles, did not deliver them to him.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30784-30790"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Recalls that as a boy he saw Florinus in lower Asia with Polycarp.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30792-30805"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says he remembers that time more clearly than recent years, since what boys learn grows with the mind, and that he can describe the very place where Polycarp sat as he taught, how he lived and looked, his talks to the people, and how he spoke of his time with John and the others who had seen the Lord.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30807-30815"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says he listened to these things and noted them down not on paper but in his heart, and that had Polycarp heard such words he would have cried out, stopped his ears, and fled the place.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30821-30829"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says that because Florinus was being drawn away by the error of Valentinus, Irenaeus wrote On the Ogdoad.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30718-30721",
+          "note": "A different work from the letter. It does not survive in full."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Closes On the Ogdoad with a charge to every copyist to compare the copy with this manuscript and to copy the charge too.",
+          "reference": "Church History V.20; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30765-30772; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40185-40191"
+        }
+      ]
+    },
+    {
+      "when": "In Victor's time",
+      "headline": "The quarrel over Easter",
+      "witness": "Eusebius, who quotes Irenaeus's letter",
+      "lines": [
+        {
+          "when": "In Victor's time",
+          "text": "Victor, who presided over the church at Rome, tries to cut off the parishes of all Asia, with the churches that agreed with them, and declares the brethren there excommunicate.",
+          "reference": "Church History V.24; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31415-31419",
+          "note": "Editors discuss whether Victor did cut off communion or only threatened to."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Irenaeus, writing in the name of the brethren in Gaul over whom he presided, holds that the Lord's resurrection should be kept only on the Lord's day, and warns Victor not to cut off whole churches of God that kept the tradition of an ancient custom.",
+          "reference": "Church History V.24; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31436-31441"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Eusebius says Irenaeus was truly well named, for he became a peacemaker in this matter.",
+          "reference": "Church History V.24; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31659-31664",
+          "note": "The name comes from the Greek word for peace."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "How he died is not known",
+      "witness": "Later writers; the early record is silent",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Tertullian, Hippolytus and Eusebius do not call him a martyr, and the record has no trace of him after the quarrel over Easter.",
+          "reference": "Notes to Church History V.5; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24501-24515",
+          "note": "This is an editor's observation of the early writers' silence."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Jerome's Lives of Illustrious Men tells of his life and does not call him a martyr.",
+          "reference": "Lives of Illustrious Men 35; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40168-40199",
+          "note": "An editor's note says Jerome first calls him a martyr in a later commentary on Isaiah, which is not held."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Gregory of Tours says an executioner had him tortured and gave him to Christ by martyrdom.",
+          "reference": "History of the Franks I.29; cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt lines 1087-1089",
+          "note": "Gregory writes in the late sixth century, about four centuries later, and gives the first full account. It is told as legend."
+        }
+      ]
+    },
+    {
+      "when": "After his death",
+      "headline": "What later writers made of him",
+      "witness": "Later writers, named at each line",
+      "lines": [
+        {
+          "when": "Early third century",
+          "text": "Hippolytus calls him the blessed presbyter Irenaeus, who approached the subject of a refutation in a more unconstrained spirit.",
+          "reference": "Refutation of All Heresies VI.37; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 10028-10031",
+          "note": "Photius, in the ninth century, calls Hippolytus the pupil of Irenaeus, which is a late report."
+        },
+        {
+          "when": "Early third century",
+          "text": "Tertullian names him, in Against the Valentinians, as that very exact inquirer into all doctrines.",
+          "reference": "Against the Valentinians 5; cic/texts/anf03_tertullian.xml lines 43167"
+        },
+        {
+          "when": "Fourth century",
+          "text": "Eusebius gives his words as one of the ancient presbyters and writers of the church, copying his list of Rome's bishops and his account of the four Gospels.",
+          "reference": "Church History V.5 and V.8; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27959-27990; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28168-28198"
+        },
+        {
+          "when": "About two centuries later",
+          "text": "Epiphanius says he found the treatise against the Valentinians by the most holy Irenaeus of old, and gives Irenaeus's opening account of them in full.",
+          "reference": "Panarion 31; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 29962-29981; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 32945-32949",
+          "note": "Counted from about 180. Epiphanius copies the opening chapters of Book I, which is how most of it survives in Greek."
+        },
+        {
+          "when": "About two centuries later",
+          "text": "Epiphanius calls him the elder Irenaeus, who like a noble athlete wrestled down and overcame their whole foolish system.",
+          "reference": "Panarion 31; cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 32952-32957"
+        },
+        {
+          "when": "About two centuries later",
+          "text": "Jerome says he was a presbyter under Pothinus, was sent to Rome by the martyrs of Lyon, wrote five books Against Heresies and a letter to Victor on the Easter controversy, and flourished chiefly in the reign of the emperor Commodus.",
+          "reference": "Lives of Illustrious Men 35; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40168-40199",
+          "note": "Counted from about 180."
+        },
+        {
+          "when": "Fifth century",
+          "text": "Theodoret lists him among his witnesses as one who enjoyed the teaching of Polycarp and became a light of the western Gauls.",
+          "reference": "Eranistes; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 20259-20260"
+        },
+        {
+          "when": "Ninth century",
+          "text": "Photius reads the five books and describes the first as setting out Valentinus's teaching and that of others down to Tatian, the second as refuting them, the third as bringing testimony from the Scriptures, and the fourth as answering difficulties the heretics raised.",
+          "reference": "The Library, codex 120; cic/texts/photius_library-v1_freese1920.txt lines 11571-11583"
+        },
+        {
+          "when": "Date unknown",
+          "text": "His list of Rome's bishops becomes a starting point for later arguments about who holds the apostles' teaching.",
+          "reference": "World census, Irenaeus of Lyon, cic-website/data/world-census.json, legacy",
+          "note": "Historians still weigh it."
+        },
+        {
+          "when": "1945",
+          "text": "Books of the Valentinians' own are found in Egypt, after eighteen centuries in which they were known almost entirely through opponents such as Irenaeus.",
+          "reference": "World census, Valentinian and other Gnostic Christianities, cic-website/data/world-census.json, longDescription and legacy",
+          "note": "His account remains a main witness to them, but it is the witness of an opponent. The books are not held in the Library; the line follows the tree's own entry."
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "Against Heresies",
+      "about": "five books, by Eusebius's title the Refutation and Overthrow of the Knowledge Falsely So-called, against the followers of Valentinus and related teachers. By Photius's summary, the first sets out Valentinus's teaching and others' from Simon Magus to Tatian, the second refutes them, the third brings the testimony of Scripture, the fourth answers their difficulties, and the fifth draws on the Lord's parables and the apostles' letters. The third also counts the bishops of the apostles' churches and argues for four Gospels. It survives whole only in an old Latin translation; Epiphanius kept most of the first book in Greek"
+    },
+    {
+      "title": "Letter to Florinus, On Monarchy, or That God is not the Author of Evil",
+      "about": "to an elder at Rome whom he had seen as a boy at Polycarp's side, and who seemed to teach that God was the author of evil. It survives only in the passages Eusebius quotes, among them his memory of the place where Polycarp sat and taught"
+    },
+    {
+      "title": "Letter to Victor of Rome on the Easter quarrel",
+      "about": "written in the name of the Christians of Gaul over whom he presided. It held that Easter should be kept on the Lord's day, yet urged Victor not to cut off whole churches that kept an ancient custom. Eusebius quotes it"
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "About two centuries later Epiphanius of Salamis copied his opening account of the Valentinians, from the preface to the eleventh chapter of the first book, word for word into his own book against heresies. That copy is how most of the first book survives in Greek.",
+      "Eusebius quotes him often as an authority for the second century. He copies his list of Rome's bishops, his account of the four Gospels, and his letters to Florinus and to Victor.",
+      "For eighteen centuries the Valentinians were known almost only through opponents such as him, until books of their own were found in Egypt in 1945."
+    ],
+    "remembered": [
+      "Hippolytus calls him \"the blessed presbyter Irenæus\", and Tertullian names him among those who answered the heretics as \"that very exact inquirer into all doctrines\".",
+      "Epiphanius calls him the elder Irenaeus, who like a noble athlete wrestled down their whole foolish system.",
+      "Eusebius says Irenaeus was well named, for he became a peacemaker in the quarrel over Easter; his name, McGiffert notes, comes from the Greek word for peace.",
+      "Theodoret of Cyrrhus lists him among his witnesses as one who enjoyed the teaching of Polycarp and became a light of the western Gauls."
+    ]
+  },
+  "uncertain": [
+    "His life. Most of what is known of it comes from Eusebius, writing more than a century later, and from the few words he gives about himself. No early source says where or when he was born.",
+    "Smyrna, and the way to Gaul. He says he saw Polycarp as a boy in lower Asia; that he grew up at Smyrna is inferred from Polycarp's see. No early source says when or why he went to Gaul. Gregory of Tours, about four centuries later, says Polycarp sent him; A. Cleveland Coxe says he joined Pothinus at Lyon as his fellow pupil under Polycarp, and gives no source.",
+    "The year 177 and the martyrs' letters. In their letter to Eleutherius at Rome, which Eusebius quotes, the imprisoned martyrs asked him to carry it. Their letter to the churches of Asia and Phrygia does not say he saw them die. Valesius thought he wrote that letter, and Coxe thinks so too; McGiffert finds that in the highest degree improbable. The letters also took a side on the new prophecy of Montanus in Phrygia, and which side is disputed: McGiffert sets out the common view that they favored it and argues, with Salmon, that they opposed it.",
+    "The account of his opponents. What the Valentinians taught is told here as he tells it, and his is an opponent's witness. He says he wrote above all against the disciples of Ptolemaeus, a bud from the school of Valentinus. The many women led astray in the district of the Rhone he lays to the followers of Marcus, one teacher among those he treats.",
+    "Rome's bishops. Whether Rome then had a single bishop at its head, historians still argue, Peter Lampe among them. The clause in his Rome passage that the English renders as Rome's pre-eminent authority is a famous crux: its translators say both the Latin's text and meaning are disputed and its Greek cannot be known, and Coxe adds his own polemic.",
+    "The letter to Florinus has no sure date. Lightfoot made it one of his earliest writings; Lipsius, followed by McGiffert, puts it under Victor, after Against Heresies.",
+    "His death. The early record is silent after the Easter quarrel. Jerome is the first to call him a martyr, in a later commentary on Isaiah, and Gregory of Tours gives the first full account. McGiffert holds the silence of Tertullian, Hippolytus, Eusebius and the earlier writers to be conclusive that he was not a martyr.",
+    "Hippolytus as his pupil. Photius, in the ninth century, calls Hippolytus the pupil of Irenaeus and his book a synopsis of Irenaeus's lectures; the English translators of Against Heresies call him the author's pupil too.",
+    "The modern English. The mosaic and the one house are rendered from the Greek Epiphanius kept, not from the Latin, which is not held. The brief's small stones follow the Greek; the English made from the Latin has precious jewels. The words to Florinus are rendered from McGiffert's English, since Eusebius's Greek of that book is not held, and the middle of his sentence, on Polycarp's comings and goings, his way of life, his looks and his talks to the people, is told in the narrator's words. Hippolytus's presbyter is rendered elder."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "Against Heresies, Books I to V (tr. Alexander Roberts and W. H. Rambaut, American edition rev. A. Cleveland Coxe)",
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Against Heresies, Book I, preface to chapter 11, as Epiphanius copies it in Panarion 31 (ed. Karl Holl)",
+        "language": "Greek",
+        "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt"
+      },
+      {
+        "title": "Letters to Florinus and to Victor, as Eusebius quotes them in Church History V.20 and V.24 (tr. Arthur Cushman McGiffert)",
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      }
+    ],
+    "about": [
+      {
+        "title": "Letter of the churches of Vienne and Lyon, in Eusebius, Church History V.1 to V.4 (tr. Arthur Cushman McGiffert)",
+        "author": "The Christians of Vienne and Lyon",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Church History, Books IV and V (tr. Arthur Cushman McGiffert)",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Panarion 31, against the Valentinians (ed. Karl Holl)",
+        "author": "Epiphanius of Salamis",
+        "date": "1915",
+        "language": "Greek",
+        "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt"
+      },
+      {
+        "title": "Refutation of All Heresies, Book 6",
+        "author": "Hippolytus of Rome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+      },
+      {
+        "title": "Against the Valentinians 5, with A. Cleveland Coxe's note",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "Lives of Illustrious Men 35, with Ernest Cushing Richardson's notes",
+        "author": "Jerome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "Eranistes, his list of witnesses",
+        "author": "Theodoret of Cyrrhus",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "The Library, codices 120 and 121, with J. H. Freese's notes (tr. J. H. Freese)",
+        "author": "Photius of Constantinople",
+        "date": "1920",
+        "language": "English translation",
+        "file": "cic/texts/photius_library-v1_freese1920.txt"
+      },
+      {
+        "title": "History of the Franks I.29 (tr. O. M. Dalton)",
+        "author": "Gregory of Tours",
+        "date": "1927",
+        "language": "English translation",
+        "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "Against Heresies, Books I and III, in Ante-Nicene Fathers, vol. 1",
+      "author": "Irenaeus of Lyon",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Panarion 31, against the Valentinians, Greek (ed. Karl Holl)",
+      "author": "Epiphanius of Salamis",
+      "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt"
+    },
+    {
+      "title": "Church History, Book V, in Nicene and Post-Nicene Fathers, second series, vol. 1, with Irenaeus's letters to Florinus and Victor and the letter of the churches of Vienne and Lyon",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Refutation of All Heresies, Book 6, in Ante-Nicene Fathers, vol. 5",
+      "author": "Hippolytus of Rome",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+      "title": "Against the Valentinians, in Ante-Nicene Fathers, vol. 3",
+      "author": "Tertullian of Carthage",
+      "file": "cic/texts/anf03_tertullian.xml"
+    }
+  ],
+  "briefReferences": [
+    "Against Heresies I.8.1, in the Greek Epiphanius copies, Panarion 31, ed. Karl Holl, with the English of Alexander Roberts and W. H. Rambaut: the portrait of a king in small stones broken up and made into a dog or a fox, which is what the followers of Valentinus did with Scripture.",
+    "Against Heresies III.2: their claim that they are wiser than the apostles. III.4.3: Valentinus at Rome.",
+    "Eusebius, Church History V.20, the letter to Florinus, and Against Heresies III.3.4: Polycarp heard as a boy. Church History V.5: bishop after Pothinus. V.7 and Against Heresies III.3.3, with Arthur McGiffert's note: five books, about 180.",
+    "The letter of the churches of Vienne and Lyon, in Eusebius, Church History V.1, with McGiffert's note: the persecution of 177 on the Rhone; Pothinus, more than ninety, beaten and dead in prison; the burned bodies swept into the Rhone, so that they might have no hope of a resurrection. V.3 and V.4: the letters sent from prison to Rome, carried by Irenaeus, a presbyter of the church.",
+    "World census, Irenaeus of Lyon: most of what is known of his life comes from Eusebius. Against Heresies I, preface: he read the Commentaries of the disciples of Valentinus; an abyss of madness and of blasphemy against Christ; wolves in sheep's clothing. I.1 and I.5: the perfect Aeon above and the maker of the world below.",
+    "Against Heresies I.10.1 and I.10.2, Greek and English: the faith received from the apostles; the church as if in one house, with one soul, one heart and one mouth; the churches in Germany, Spain, Egypt and Libya. I.9.4: the rule of truth received at baptism.",
+    "Against Heresies III.3.1 to III.3.3: the apostles would have given hidden mysteries to the men they left in charge of the churches; Rome's bishops down to Eleutherius, in \"the twelfth place from the apostles\". World census, Irenaeus of Lyon: historians still weigh his list of Rome's bishops.",
+    "Against Heresies III.1.1, III.11.8 and III.11.9: Matthew, Mark, Luke and John; four winds and four pillars; the followers of Valentinus claim more Gospels, Marcion fewer.",
+    "Eusebius, Church History V.15 and V.20: Florinus a presbyter at Rome; On Monarchy, or That God is not the Author of Evil; drawn away by the error of Valentinus; the presbyters before them, companions of the apostles, did not hand on such doctrines; the place where Polycarp sat, his goings out and comings in, his manner of life, his appearance and his discourses to the people, and his intercourse with John.",
+    "Hippolytus, Refutation of All Heresies VI.37: the blessed presbyter. Tertullian, Against the Valentinians 5: that very exact inquirer. Epiphanius, Panarion 31: his opening account copied word for word, and the Greek it keeps, with the translators' note in the English Against Heresies. World census, Valentinian and other Gnostic Christianities: known through opponents for eighteen centuries, until the finds of 1945.",
+    "Against Heresies I.9.4: who holds the rule received at baptism will know the gems but not take the fox for the king, and puts each in its place.",
+    "World census, Post-Apostolic Household-Church Christianity: his tradition."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "It is as if a skilled artist had carefully made a fine portrait of a king from choice small stones. Then someone broke up the man's likeness. He moved those stones, fitted them together again, and made the shape of a dog or a fox, and a poor one at that.",
+      "printed": "just as if one, when a beautiful image of a king has been constructed by some skilful artist out of precious jewels, should then take this likeness of the man all to pieces, should rearrange the gems, and so fit them together as to make them into the form of a dog or of a fox, and even that but poorly executed",
+      "work": "Irenaeus, Against Heresies I.8.1, tr. Alexander Roberts and W. H. Rambaut; the modern English follows the Greek as Epiphanius copies it, Panarion 31, ed. Karl Holl",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "30994-30998",
+      "secondReading": "minor"
+    },
+    {
+      "modern": "The church has received this preaching and this faith, as I said. Though it is scattered through the whole world, it guards them with care, as if it lived in one house. It believes them alike, as if it had one soul and one heart. It preaches them, teaches them and hands them on in harmony, as if it had one mouth.",
+      "printed": "As I have already observed, the Church, having received this preaching and this faith, although scattered throughout the whole world, yet, as if occupying but one house, carefully preserves it. She also believes these points [of doctrine] just as if she had but one soul, and one and the same heart, and she proclaims them, and teaches them, and hands them down, with perfect harmony, as if she possessed only one mouth.",
+      "work": "Irenaeus, Against Heresies I.10.2, tr. Alexander Roberts and W. H. Rambaut; the modern English follows the Greek as Epiphanius copies it, Panarion 31, ed. Karl Holl",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "31419-31425",
+      "secondReading": "same"
+    },
+    {
+      "modern": "the twelfth place from the apostles",
+      "printed": "Eleutherius does now, in the twelfth place from the apostles, hold the inheritance of the episcopate.",
+      "work": "Irenaeus, Against Heresies III.3.3, tr. Alexander Roberts and W. H. Rambaut",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "39849-39851",
+      "secondReading": "same"
+    },
+    {
+      "modern": "I remember that time more clearly than recent years. For what boys learn grows with the mind and becomes one with it. So I can describe the very place where the blessed Polycarp sat as he taught. And I can tell how he spoke of his time with John and the others who had seen the Lord.",
+      "printed": "I remember the events of that time more clearly than those of recent years. For what boys learn, growing with their mind, becomes joined with it; so that I am able to describe the very place in which the blessed Polycarp sat as he discoursed, and his goings out and his comings in, and the manner of his life, and his physical appearance, and his discourses to the people, and the accounts which he gave of his intercourse with John and with the others who had seen the Lord.",
+      "work": "Irenaeus, letter to Florinus, in Eusebius, Church History V.20, tr. Arthur Cushman McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "30807-30815",
+      "secondReading": "same"
+    },
+    {
+      "modern": "the blessed elder",
+      "printed": "the blessed presbyter Irenæus",
+      "work": "Hippolytus, Refutation of All Heresies VI.37, in The Ante-Nicene Fathers, volume 5",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "lines": "10028",
+      "secondReading": "checked at card"
+    },
+    {
+      "modern": "a very exact inquirer",
+      "printed": "Irenæus, that very exact inquirer into all doctrines",
+      "work": "Tertullian, Against the Valentinians 5, in The Ante-Nicene Fathers, volume 3",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "43167",
+      "secondReading": "checked at card"
+    }
+  ]
+}
