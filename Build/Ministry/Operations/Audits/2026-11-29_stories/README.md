@@ -101,3 +101,11 @@ Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Stage 1, resear
 - Wording of the hands' own, for review 3 to check: Danubian B8 "as proof of how" (Jerome says "some idea of"); Bardaisanite "the teaching in Harmonius's songs" (review wording was "in his songs", which would read as Ephrem's).
 - Cost (subagent tokens, Opus): Danubian 120,900; Modalist about 113,000; Bardaisanite 113,100; era brief 125,700. Dollars not priced in the thread.
 - Next: stage 6, the card (`roles/card.md`, Sonnet), then stage 7, review 3 with the grade and blind comparison; stop at the finished briefs.
+
+## Stage 6 result (2026-11-29): the card
+
+- Three Sonnet card hands (`roles/card.md`) wrote `<slug>.card.json` and `Card_Edits.md` for Danubian, Modalist and Bardaisanite. The era brief has no card (`kinds/era.md`: the era card is not built). The three census entries had no `card` block, so each file holds the entry-level layout keys; each passes the census check on a scratch copy except `secondReading`, which release sets from review 3.
+- Card items for Mark or release: Modalist, Libya cannot go in `modernCountries` under the two-place `placeLabel` rule (the "now" census change cannot be applied as ruled), and the card hand recommends retiring the Modalist documented story since it retells the scene; Danubian, the Palladius documented story needs 14 corrections or can be dropped now that the brief tells Aquileia 381; Bardaisanite, the Avida documented story is flagged, not changed. Danubian sheet note: "Lives 74 Latin not held" is wrong (PL23 58328-58331 holds it).
+- Claims not found, left in place and listed in each `Card_Edits.md`.
+- Cost (subagent tokens, Sonnet): Danubian not reported; Modalist 340,500; Bardaisanite 323,300. Dollars not priced in the thread.
+- Next: stage 7, review 3 with the grade and blind comparison.

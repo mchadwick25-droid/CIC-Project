@@ -1,0 +1,701 @@
+{
+ "shortDescription": "In the Latin-speaking cities of the middle Danube, the churches gave the West martyrs, a bishop who wrote on Scripture in Latin, and bishops on both sides of the quarrel over the Son, until a council at Aquileia in 381. Through it all they read Scripture aloud to the people and argued from it.",
+ "briefSources": [
+  {
+   "title": "Passion of Irenaeus of Sirmium, in Latin (Acta martyrum selecta)",
+   "file": "cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt"
+  },
+  {
+   "title": "Passion of Pollio, reader of Cibalae, with the second print of the Passion of Irenaeus, in Latin (Acta martyrum sincera)",
+   "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
+  },
+  {
+   "title": "Commentary on the Apocalypse, with Jerome's prologue and revision, in Latin",
+   "author": "Victorinus of Pettau",
+   "file": "cic/texts/victorinus_opera-lat_haussleiter-csel49-1916.txt"
+  },
+  {
+   "title": "Commentary on the Apocalypse, in English (Ante-Nicene Fathers, volume 7)",
+   "author": "Victorinus of Pettau",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, with the Apologies of Rufinus and Jerome, in English",
+   "author": "Jerome, Gennadius and Rufinus",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Defence against the Arians, Circular to the Bishops of Egypt and Libya, and History of the Arians, in English",
+   "author": "Athanasius",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+  },
+  {
+   "title": "The historical dossier, with the letters of Valens and Ursacius, the Western bishops' letter from Sardica, the Singidunum letter and the letters of Germinius, in Latin",
+   "author": "Hilary of Poitiers",
+   "file": "cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt"
+  },
+  {
+   "title": "On the Councils, in English",
+   "author": "Hilary of Poitiers",
+   "file": "cic/texts/npnf209_hilary-poitiers-john-damascus.xml"
+  },
+  {
+   "title": "Church History, in English",
+   "author": "Socrates",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Minutes of the council of Aquileia, with Maximinus's answer to them, in Latin",
+   "author": "Maximinus",
+   "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt"
+  },
+  {
+   "title": "Poems 17 and 27, on Niceta, in Latin",
+   "author": "Paulinus of Nola",
+   "file": "cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt"
+  }
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "My children have the God I have, and he can save them.",
+   "printed": "Filii mei deum habent quem et ego, qui potest illos saluare.",
+   "work": "Passion of Irenaeus of Sirmium, Latin, ed. Oscar von Gebhardt",
+   "file": "cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+   "lines": "8333-8334",
+   "uncertain": "The second print of the same account, Ruinart's, has the same sentence at lines 44365-44366, with Deum and salvare for deum and saluare."
+  },
+  {
+   "modern": "We must not look at the order of what is said. For often, when the Holy Spirit has run on to the end of the last time, he goes back again to the same times, and fills in what he said too little.",
+   "printed": "We must not regard the order of what is said, because frequently the Holy Spirit, when He has traversed even to the end of the last times, returns again to the same times, and fills up what He had before failed to say.",
+   "work": "Victorinus of Pettau, Commentary on the Apocalypse, in Jerome's revision, English, Ante-Nicene Fathers 7",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "lines": "11845",
+   "uncertain": "The rendering was made from the Latin of Jerome's revision, in Haussleiter's edition (VIC 7401-7405): nec aspiciendus est ordo dictorum, quoniam saepe spiritus sanctus, ubi ad nouissimi temporis finem percucurrerit, rursus ad eadem tempora redit et supplet ea quae minus dixit. The scan reads eadera for eadem and has a line number, 5, inside the sentence at line 7405, and no second print of the Latin is held, so the English is printed alone. The edition prints a second Latin text beside Jerome's revision, which reads sevenfold Spirit where the revision reads often (VIC 7366-7369)."
+  },
+  {
+   "modern": "I have never seen Arius, and I do not know who he is.",
+   "printed": "Arrium nee uidi nee scio, qui sit.",
+   "work": "Minutes of the council of Aquileia, Latin, in Maximinus's answer, ed. Friedrich Kauffmann",
+   "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+   "lines": "14986",
+   "uncertain": "The print reads nee where the sense is nec. The edition's transcription of the manuscript, at lines 5669-5673, reads the same words without punctuation, nee in the same place."
+  }
+ ],
+ "briefReferences": [
+  "Passion of Irenaeus, lines 8224-8225, 8237-8250: in the persecution under Diocletian and Maximian, the bishop of Sirmium brought before Probus, governor of Pannonia, and told to sacrifice to the gods as the emperors ordered.",
+  "Passion of Irenaeus, lines 8271-8284, 8332-8334, and the second print, lines 44363-44366: his children at his feet, the family weeping, sacrifice for their sake; his answer.",
+  "Passion of Irenaeus, lines 8339-8342, 8360-8377: sentenced as disobedient to the royal orders; at the bridge his prayer for his people, brought out of the church of the Sirmians; the sword; the river Sava.",
+  "Passion of Pollio, lines 44502-44518: at Cibalae the same governor; Pollio, chief of the readers, those who read the divine word to the people.",
+  "Passion of Pollio, lines 44557-44571: told to sacrifice, he refused; he must follow the bishops, presbyters and fathers whose teaching formed him; burned a mile from the city.",
+  "Jerome, Lives of Illustrious Men 74, lines 40945-40951: Victorinus, bishop of Pettau, his commentaries, noble in thought and inferior in style; the crown of martyrdom.",
+  "Commentary on the Apocalypse, Jerome's revision, lines 7401-7405 (Latin), and English, line 11845: the Holy Spirit goes back to the same times and fills in what he said too little.",
+  "Jerome, Lives of Illustrious Men 18, lines 39880-39885; prologue to the commentary, lines 4186-4193: Victorinus, with others, held that the Lord will reign in the flesh with the saints for a thousand years.",
+  "Athanasius, Defence against the Arians 58, lines 24717-24724: the many grievous charges Ursacius and Valens had laid against the bishop Athanasius.",
+  "Hilary's dossier, lines 11808-11811, and Athanasius, Circular 1, lines 33983-33984: the deposition at Sardica, and the Western bishops' words, spreading the deadly seeds of false teaching.",
+  "Sulpicius, Sacred History 2.38, lines 11055-11058, and Hilary's dossier, line 1166: Ursacius of Singidunum, Valens of Mursa, and Germinius, bishop of Sirmium.",
+  "Hilary, On the Councils 11, lines 7940-7972: the creed made at Sirmium with Valens, Ursacius and Germinius present; no mention of substance, since Scripture does not use the word and it is above man's understanding; the Father greater.",
+  "Hilary, On the Councils 84, lines 9661-9668: the council of Nicaea's word, of one substance.",
+  "Hilary, On the Councils 10-11, lines 7925-7937, 7938: the Blasphemia; copied in full so that the replies could be understood; the creed's refusal, as he reads it, of knowing that the Son is of God.",
+  "Hilary's dossier, lines 13562-13584, 13618-13624, 13632-13635: the Singidunum letter of 366 to Germinius; the Son like the Father according to the Scriptures, as the creed of Ariminum had it, not in all things; the reports.",
+  "Minutes of Aquileia, lines 10270-10273, 14724-14729, 14744, 14760-14762: 3 September 381, in the church; not the full council; Gratian ordered the easterners to come; Ambrose's petition.",
+  "Minutes of Aquileia, lines 14731-14738: Ambrose's answer, by custom easterners in the East and westerners in the West; the prefect of Italy left them free to come.",
+  "Minutes of Aquileia, lines 14763-14764, 14954-14959, and Socrates, Church History 1.5, lines 2067-2078: Ambrose reads out the letter of Arius, a presbyter under Alexander, bishop of Alexandria; only the Father eternal.",
+  "Minutes of Aquileia, lines 14985-14986: pressed, Palladius says he has never seen Arius and does not know who he is.",
+  "Minutes of Aquileia, lines 15029-15032, 14978-14981: Anemius, bishop of Sirmium, and his anathema; the anathema of the bishops of that party.",
+  "Minutes of Aquileia, lines 14692, 15606-15610: Palladius, bishop of Ratiaria, and a fellow bishop, Secundianus.",
+  "Maximinus, lines 14683-14686, 14746, 15398-15402: he copies the minutes and answers them line by line; the bishops' request to the emperor to take their sees and churches.",
+  "Prologue to the commentary, lines 4186-4193, 4223-4224, and Jerome's ending, lines 9822-9823, 10222-10224: Jerome kept the commentary, took out the thousand-year reign, and wrote that the reign is not earthly.",
+  "Rufinus, Apology, book 2, lines 49809-49814: Jerome offers the commentaries of Hilary and the martyr Victorinus as some idea of the study the Latins gave to Scripture.",
+  "Gennadius, Lives of Illustrious Men 22, lines 42593-42596; Paulinus of Nola, Poem 17, lines 6641, 6666-6669, 7279-7283: Niceta, a bishop in the Dacian lands; his friend Paulinus; the northern Dacians; Christ resounding with a Roman heart."
+ ],
+ "timeline": [
+  {
+   "when": "In the persecution under the emperors Diocletian and Maximian",
+   "headline": "A bishop, a presbyter, a reader and a gardener are put to death in the Pannonian cities",
+   "witness": "The churches' own accounts of their martyrs, each anonymous and none dated",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The account of Irenaeus says that in the persecution under Diocletian and Maximian, the bishop of Sirmium was brought before Probus, governor of Pannonia, who told him to sacrifice to the gods. Irenaeus answered that whoever sacrifices to the gods and not to God will be rooted out. Probus said the emperors had ordered people either to sacrifice or to give way to torture. Irenaeus said he had been commanded to take torture rather than deny God and sacrifice to demons.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8224-8225, 8237-8247"
+    },
+    {
+     "when": "date unknown",
+     "text": "Probus said he would have him tortured unless he sacrificed. Irenaeus said he was glad if Probus did, so that he might share his Lord's sufferings. While he was being tortured he answered that he sacrificed to his God by a good confession.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8247-8253, 8267-8269"
+    },
+    {
+     "when": "date unknown",
+     "text": "His relatives came. His children clasped his feet and said, pity yourself and us, father, and his household, neighbors and friends begged him to pity his youth. The account says he looked past them all and answered none, since he was hurrying toward the hope of the heavenly calling. Probus told him to turn from his madness at their tears, take thought for his youth and sacrifice; Irenaeus said he was taking thought for himself for ever, if he did not sacrifice. Probus put him in prison, where, the account says, he was held for many days and suffered various punishments.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8271-8291",
+     "note": "The scene is the account's. Where the print reads wives, a variant reads mothers (GEB 8306)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Brought out again at midnight, Irenaeus told Probus to do what he was ordered and not to expect that of him. Probus had him beaten with cudgels. Irenaeus said he had a God whom he had worshiped from his early years, who strengthened him in everything, and that he could not worship gods made by hands. Probus told him to gain death for himself, since he had suffered enough; Irenaeus answered that he gained death continually, since through the punishments Probus thought he was inflicting, which he did not feel, he received eternal life for God's sake.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8293-8319"
+    },
+    {
+     "when": "date unknown",
+     "text": "Asked whether he had a wife, children or parents, Irenaeus said he had none. Asked who then had been weeping, he answered with the Lord's command: whoever loves father, mother, wife, children, brothers or relatives more than me is not worthy of me. The account adds that he looked up to God and said he knew no relative but him.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8320-8331",
+     "note": "The account does not say how this stands beside the children at his feet."
+    },
+    {
+     "when": "date unknown",
+     "text": "Probus said, at least sacrifice for their sake. Irenaeus answered that his children have the God he has, and he can save them, and told Probus to do what he was ordered. Probus said, take thought for yourself, young man, and sacrifice, so that I do not give you over to tortures. Irenaeus answered, do what you will.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8332-8339; second print, Ruinart, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44363-44366"
+    },
+    {
+     "when": "date unknown",
+     "text": "Probus sentenced Irenaeus, as disobedient to the royal orders, to be thrown into the river. Irenaeus said he had expected many threats and torments, with the sword after them, and asked Probus to do this, so that he would learn how Christians scorn death for the faith. Probus, angry at his confidence, ordered him struck with the sword as well, and Irenaeus gave thanks to Jesus Christ for the endurance he had been given.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8339-8366"
+    },
+    {
+     "when": "date unknown",
+     "text": "At the bridge called Basentis he took off his clothes, stretched his hands to heaven and prayed that heaven be opened to receive his spirit. He said he suffered for God's name and for God's people, brought out of the catholic church of the Sirmians, and asked God to receive him and strengthen them in the faith. Then he was struck with the sword and thrown into the river Sava.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8367-8377"
+    },
+    {
+     "when": "date unknown",
+     "text": "The account closes with the day of his death, the eighth day before the ides of April, under the emperor Diocletian with Probus as governor.",
+     "reference": "Passion of Irenaeus, cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt lines 8379-8382"
+    },
+    {
+     "when": "date unknown",
+     "text": "The account of Pollio says the emperors Diocletian and Maximian decreed that all Christians be destroyed or turned from the faith. At Sirmium the governor Probus began with the clergy: he arrested Montanus, presbyter of the church of Singidunum, and ordered him put to death, and then Irenaeus, bishop of Sirmium.",
+     "reference": "Passion of Pollio, section 1, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44493-44502",
+     "note": "The held lines do not say whether the Montanus of the martyrologies, below, is the same man."
+    },
+    {
+     "when": "date unknown",
+     "text": "Probus went on to Cibalae, the account says, the town from which the emperor Valentinian came, and where Eusebius, the church's bishop, had died a martyr in the earlier persecution. The same day Pollio, chief of the readers, was arrested and brought before him, charged with never ceasing to blaspheme the gods and the emperors.",
+     "reference": "Passion of Pollio, section 1, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44502-44511",
+     "note": "The account names Valentinian as the emperor born at Cibalae, so it was written after he became emperor; it gives no date of its own."
+    },
+    {
+     "when": "date unknown",
+     "text": "Asked his office, Pollio said he was chief of the readers, those who are used to reading the divine word to the people. Probus said they were said to lead foolish women astray by forbidding them to marry and urging one chastity. Pollio answered that those are foolish who leave their Creator for the governor's superstitions, and that readers are firm in the faith of the eternal King and strive to do what they read, even when torments forbid.",
+     "reference": "Passion of Pollio, section 2, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44513-44524"
+    },
+    {
+     "when": "date unknown",
+     "text": "Asked which commands, Pollio said the pious and holy commands of Christ the King: that there is one God in heaven; that a god cannot be made of wood and stone; that sinners correct their faults; that virgins keep their integrity and married people chastity; that masters rule slaves with kindness and slaves serve with love; that rulers who give just orders be obeyed; that people honor parents, forgive enemies, show mercy to the poor, do evil to no one, bear wrongs patiently, yield their own goods and not covet another's; and that whoever scorns a momentary death for the faith will live for ever.",
+     "reference": "Passion of Pollio, section 2, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44525-44540"
+    },
+    {
+     "when": "date unknown",
+     "text": "Told to do what the emperors ordered and sacrifice, Pollio refused: it is written that whoever sacrifices to demons and not to God will be rooted out. Probus said he would be put to the sword if he did not sacrifice. Pollio answered that he must follow the footsteps of the bishops, presbyters and all the fathers whose teaching had formed him, and welcomed all that was done to him. Probus sentenced him to be burned, and he was led a mile from the city and died there.",
+     "reference": "Passion of Pollio, section 3, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44557-44571"
+    },
+    {
+     "when": "date unknown",
+     "text": "The account ends with its writers celebrating with joy the day of Pollio's passion, and of Eusebius, bishop of the same city, who died the same day many years before, and asking to share in their merits.",
+     "reference": "Passion of Pollio, section 3, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 44570-44578"
+    },
+    {
+     "when": "date unknown",
+     "text": "The account of Serenus tells of a gardener at Sirmium who hid for some months in the persecution and then went back to his garden. He sent away a woman who walked there at the wrong hour; her husband, of the household of the emperor Maximian, brought the matter to the governor. Asked who he was, Serenus said he was a Christian. The governor, because he had hidden, had despised the imperial orders and had refused to sacrifice to the gods, ordered his head cut off, and he was beheaded on the eighth day before the Kalends of March.",
+     "reference": "Passion of Serenus, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 52728-52815"
+    },
+    {
+     "when": "date unknown",
+     "text": "The account of Quirinus, bishop of Siscia, says that under the laws of the emperors Maximian and Diocletian the governor Maximus had him seized as he fled the city. Quirinus said he fled by the Lord's command, that those persecuted in one city should flee to another. He refused to sacrifice, was beaten with rods and shut in prison. Maximus sent him to Amantius, governor of the first Pannonia, who sentenced him to be an example to all Christians. A millstone was tied to his neck and he was thrown from a bridge into the river Sibaris.",
+     "reference": "Passion of Quirinus, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 53116-53148, 53168-53174, 53193-53194, 53208-53210, 53279-53297",
+     "note": "The account goes on to say that he floated for a long time, spoke to the onlookers so that they would not be frightened by his example, and with difficulty obtained by prayer to sink. A wonder, in the account's voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Bollandists quote martyrologies that name Montanus, a presbyter, and Maxima at Sirmium, thrown into the river; one says their bodies were found nine miles from the city and buried.",
+     "reference": "Acta Sanctorum, March, volume 3, quoting Usuardus and a second notice, cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt lines 157650-157652, 157665-157668",
+     "note": "Quoted from martyrologies by a later compilation. The held lines do not say whether this Montanus is the presbyter of Singidunum in the account of Pollio."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown; Jerome writes of Victorinus in about 392",
+   "headline": "Victorinus of Pettau writes Latin commentaries on Scripture and dies a martyr, and Jerome revises his commentary on the Apocalypse",
+   "witness": "Jerome, in the fourteenth year of the emperor Theodosius, about 392 counting his reign from 379, and in his prologue to the revision",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Jerome writes that Victorinus, bishop of Pettau, was not equally familiar with Latin and Greek, and that on this account his works, though noble in thought, are inferior in style. He lists commentaries on Genesis, Exodus, Leviticus, Isaiah, Ezekiel, Habakkuk, Ecclesiastes, the Song of Songs and the Apocalypse of John, and a work Against all heresies, and says that at the last Victorinus received the crown of martyrdom.",
+     "reference": "Jerome, Lives of Illustrious Men 74, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40945-40951; Lives, preface: the year of writing, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 38784-38785; Lives 74, Latin, damaged scan, cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt lines 58328-58331; Lives 135, Latin, cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt lines 62491-62495",
+     "note": "This is the English; the Latin is in Migne's print, where the scan of these lines is damaged. Jerome writes in the fourteenth year of the emperor Theodosius; counting his reign from 379, that is about 392."
+    },
+    {
+     "when": "date unknown",
+     "text": "In his notice on Papias, Jerome says that Irenaeus, Apollinaris and others, and Tertullian, Victorinus of Pettau and Lactantius, follow Papias's view that after the resurrection the Lord will reign in the flesh with the saints.",
+     "reference": "Jerome, Lives of Illustrious Men 18, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39880-39885"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the commentary on the Apocalypse, in Jerome's revision of it, the rule for reading the book is that the order of what is said is not to be looked at: often the Holy Spirit runs on to the end of the last time and goes back to the same times to fill in what he said too little, so that what the trumpets say too little the bowls say more fully.",
+     "reference": "Commentary on the Apocalypse, Jerome's revision, Latin, cic/texts/victorinus_opera-lat_haussleiter-csel49-1916.txt lines 7401-7405; English, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 11845"
+    },
+    {
+     "when": "date unknown",
+     "text": "The same passage reads the ruin of the great Babylon as the ruin of the city of Rome.",
+     "reference": "Commentary on the Apocalypse, Jerome's revision, Latin, cic/texts/victorinus_opera-lat_haussleiter-csel49-1916.txt lines 7411-7412; English, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 11847"
+    },
+    {
+     "when": "date unknown",
+     "text": "In a prologue to a friend, Anatolius, Jerome writes that Papias, bishop of Hierapolis, and Nepos, a bishop in the parts of Egypt, held of the thousand-year reign as Victorinus did. Because his friend had begged him by letter, he went through the books of older writers. What he found in their commentaries on the thousand-year reign he joined to Victorinus's work, taking out what Victorinus himself understood according to the letter. He tells his friend that from a point he marks to the end of the volume is added.",
+     "reference": "Jerome, prologue to the commentary, cic/texts/victorinus_opera-lat_haussleiter-csel49-1916.txt lines 4183-4193, 4223-4227"
+    },
+    {
+     "when": "date unknown",
+     "text": "In his revision Jerome writes that he does not think the thousand-year reign is earthly, and that those who affirm that the thousand-year reign is earthly, and think with the heretic Cerinthus, are not to be heard.",
+     "reference": "Commentary on the Apocalypse, Jerome's revision, cic/texts/victorinus_opera-lat_haussleiter-csel49-1916.txt lines 9822-9823, 10222-10224"
+    },
+    {
+     "when": "date unknown",
+     "text": "In a preface quoted in Rufinus's Apology, Jerome writes that he will send the commentaries on Matthew of the eloquent Hilary and of the blessed martyr Victorinus, which, different as their styles are, one spirit has enabled them to write, and which will give some idea of the study the Latins also gave in former days to the Holy Scriptures.",
+     "reference": "Rufinus, Apology, book 2, quoting Jerome, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 49781-49783, 49809-49814"
+    },
+    {
+     "when": "date unknown",
+     "text": "In his Apology against Rufinus, Jerome says that Rufinus, looking for those who had gone before him in translating Origen, had at hand Hilary, Ambrose and the martyr Victorinus, and passed them over.",
+     "reference": "Jerome, Apology against Rufinus, book 1, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 51105-51111",
+     "note": "Jerome speaks of the martyr Victorinus, as in his Lives."
+    }
+   ]
+  },
+  {
+   "when": "From the council of Sardica to the battle of Mursa",
+   "headline": "Valens of Mursa and Ursacius of Singidunum are deposed at Sardica, withdraw their charges against Athanasius at Rome, and go back on it",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Athanasius writes that Ursacius and Valens, instructed by Arius from the first as young men, though they had been degraded from the priesthood before, afterward got the title of bishops on account of their impiety, and were degraded in the great synod of Sardica.",
+     "reference": "Athanasius, Circular to the Bishops of Egypt and Libya 1, cic/texts/npnf204_athanasius-select-works-letters.xml lines 33979-33984",
+     "note": "Athanasius is their opponent, and the teaching by Arius is his claim."
+    },
+    {
+     "when": "date unknown",
+     "text": "In their letter from Sardica, the Western bishops write of the impious and unskilled young men Ursacius and Valens that it was manifest they did not cease to spread the deadly seeds of false teaching, and that Valens had left his church and wished to invade another. At the time he stirred up a riot, they say, Viator, one of their brothers, who could not flee, was crushed and trampled at Aquileia and died on the third day; Valens was the cause of his death.",
+     "reference": "Western bishops' letter, Hilary's dossier, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 11808-11816",
+     "note": "The charge is the Western bishops' alone; no other held source makes it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Athanasius writes that Ursacius and Valens went up to Rome, confessed their crime, declared themselves penitent and sought forgiveness, writing to Julius, bishop of Rome, and to him.",
+     "reference": "Athanasius, Defence against the Arians 58, cic/texts/npnf204_athanasius-select-works-letters.xml lines 24695-24701"
+    },
+    {
+     "when": "date unknown",
+     "text": "In their letter to Julius they say that the many grievous charges they had laid in letters against the bishop Athanasius, and the reports that had reached him, were falsehoods and fabrications. They anathematize the heretic Arius and his supporters, who say that once the Son was not, and that the Son was made of that which was not, and who deny that Christ is God and the Son of God before the worlds. The Latin letter in Hilary's dossier says Valens wrote it in his own hand and Ursacius signed it.",
+     "reference": "Athanasius, Defence against the Arians 58, cic/texts/npnf204_athanasius-select-works-letters.xml lines 24714-24741; Hilary's dossier, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 12644-12654",
+     "note": "The letter names no charge, only that the reports were false."
+    },
+    {
+     "when": "date unknown",
+     "text": "In a second letter, from Aquileia, they greet Athanasius as a beloved brother and say they are at peace with him and in communion with the Church.",
+     "reference": "Athanasius, Defence against the Arians 58, cic/texts/npnf204_athanasius-select-works-letters.xml lines 24743-24752; Hilary's dossier, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 12753-12757"
+    },
+    {
+     "when": "date unknown",
+     "text": "Athanasius writes that Ursacius, Valens and their fellows changed sides again, and made the excuse for their retractation that they had done it through fear of the emperor Constans. He answers that no soldier was present, no court official or notary had been sent and the emperor was not there, and that they went up to Rome of their own accord and recanted.",
+     "reference": "Athanasius, History of the Arians 29, cic/texts/npnf204_athanasius-select-works-letters.xml lines 38713-38727",
+     "note": "Athanasius's report of their excuse, and his answer."
+    },
+    {
+     "when": "351",
+     "text": "Sulpicius Severus writes that at the battle of Mursa against Magnentius, Constantius stayed in a church of the martyrs outside the town, with Valens, bishop of the place, to keep up his courage. He says Valens had arranged to be the first to learn the result, and that Valens, to increase the reverence felt for himself, said an angel had brought the news. The emperor afterward said he had won through the merits of Valens and not the valor of his army.",
+     "reference": "Sulpicius Severus, Sacred History 2.38, cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml lines 11063-11082",
+     "note": "Sulpicius is hostile and writes after the events; the angel and Valens's motive are his report. Sulpicius names the battle but no year; 351 is the Widely Accepted date of the battle."
+    },
+    {
+     "when": "date unknown",
+     "text": "Sulpicius adds that almost all the bishops of the two Pannonias, and many Eastern bishops, had joined Valens, Ursacius and their party in their unfaithfulness, and names Ursacius of Singidunum and Valens of Mursa among its chief men.",
+     "reference": "Sulpicius Severus, Sacred History 2.38, cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml lines 11052-11058"
+    }
+   ]
+  },
+  {
+   "when": "Photinus, the creed and the letters, date unknown; the Singidunum letter, 366",
+   "headline": "At Sirmium a bishop is deposed, a creed is made, and the Danube bishops write to one another about it",
+   "lines": [
+    {
+     "when": "after the consulate of Sergius and Nigrinian",
+     "text": "Socrates writes that Photinus, who then presided over the church at Sirmium, more openly avowed the creed he had devised. A tumult followed, and the emperor ordered a synod of bishops at Sirmium. Valens of Mursa and Hosius of Cordova were among the Western bishops who came. They found that Photinus held the heresy of Sabellius the Libyan and of Paul of Samosata, and deposed him. Socrates adds that Photinus was later worsted in a disputation with Basil of Ancyra, and spent the rest of his life in exile, writing treatises.",
+     "reference": "Socrates, Church History 2.29-30, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 7842-7884, 8156-8181",
+     "note": "Socrates writes later than the events; the date is his own phrase."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hilary writes that a creed, which he calls the Blasphemia, was made at Sirmium after all points had been investigated and discussed there in the presence of Valens, Ursacius and Germinius. It says there is one God, the Father, and his only Son, begotten before the ages. It says words about substance, in Greek ousia, should not be mentioned at all, because they are not in the divine Scriptures and are above man's understanding, and that the Father is greater than the Son in honor, dignity, splendor, majesty and the name of Father.",
+     "reference": "Hilary, On the Councils 11, cic/texts/npnf209_hilary-poitiers-john-damascus.xml lines 7938-7972",
+     "note": "Hilary's heading says Osius and Potamius composed it (the scan reads Polamius); the text says it was settled at Sirmium with Valens, Ursacius and Germinius present."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hilary writes that this creed commanded people not to know that the Son is of God, as if a man could be commanded to be ignorant of what he knows. He calls it a pestilent and godless blasphemy, and says he copied it in full, against his will, so that the replies the Eastern bishops made to it could be understood more fully.",
+     "reference": "Hilary, On the Councils 10, cic/texts/npnf209_hilary-poitiers-john-damascus.xml lines 7925-7937",
+     "note": "Hilary is an opponent."
+    },
+    {
+     "when": "366",
+     "text": "Valens, Ursacius, Gaius and Paulus, gathered at Singidunum, write to Germinius, bishop of Sirmium. They ask him to write again, without evasion, that he will not depart from the faith set out at Ariminum, which the bishops of the whole East agreed to: the Son is like the Father according to the Scriptures, not according to substance or in all things. They ask him to state plainly that he has not said, and does not and will not say, that the Son is like the Father in all things except being unbegotten, so that it will not seem more believable, as it was reported, that he professes the Son like the Father in all things.",
+     "reference": "Singidunum letter, Hilary's dossier, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 13562-13584, 13618-13624, 13632-13635; Germinius, bishop of Sirmium, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 1166",
+     "note": "The year is given by the consuls the letter names, Gratian and Dagalaifus. The scan of this letter is rough; the sense is read from the lines that stand clear."
+    },
+    {
+     "when": "date unknown",
+     "text": "Germinius writes to eight bishops, among them Rufianus and Palladius, that he and they have received from the fathers and the divine Scriptures what they teach every day: that Christ, the Son of God, is like the Father in all things, except that he is unbegotten.",
+     "reference": "Germinius to eight bishops, Hilary's dossier, cic/texts/hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt lines 13640-13645, 13676-13678",
+     "note": "No held line says when it was written. Unbegotten here means having no source."
+    },
+    {
+     "when": "date unknown",
+     "text": "Paulinus of Milan writes that Ambrose came to Sirmium to consecrate Anemius as bishop, and that the empress Justina's power and a crowd gathered there tried to drive him from the church so that an Arian bishop could be consecrated in it. One of the Arian virgins, more shameless than the rest, climbed the tribunal and seized his garment, wanting to drag him to the women so that he would be beaten and driven out. He told her that she should fear the judgment of God. Paulinus says that the next day he led her dead to the grave, and that this brought great peace to the Catholic church at the consecration.",
+     "reference": "Paulinus of Milan, Life of Ambrose 11, Latin, cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3369-3379, 3452-3456; English, cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3421-3433, 3508-3513",
+     "note": "A wonder, told in Paulinus's voice and on Ambrose's side."
+    }
+   ]
+  },
+  {
+   "when": "3 September 381",
+   "headline": "Palladius of Ratiaria meets Ambrose and the Western bishops at Aquileia",
+   "witness": "The minutes of the council, copied out and answered by Maximinus, a writer of Palladius's side",
+   "lines": [
+    {
+     "when": "3 September 381",
+     "text": "The minutes are headed with the consuls Syagrius and Eucherius and the third day before the nones of September, at Aquileia, in the church, with Ambrose and a list of bishops sitting. Anemius is among them.",
+     "reference": "Minutes of Aquileia, copied by Maximinus, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 10268-10300",
+     "note": "The date is the minutes' own; the consuls' year is Widely Accepted as 381."
+    },
+    {
+     "when": "3 September 381",
+     "text": "Palladius said that by Ambrose's doing it was not a general and full council, and that with their fellow bishops absent they could not judge the faith. Asked who, he said the eastern bishops. Maximinus gives this as the words of holy Palladius.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14724-14729",
+     "note": "Palladius, the bishop of Ratiaria, is named in Maximinus's text (KAU 14692); Maximinus writes for his side."
+    },
+    {
+     "when": "3 September 381",
+     "text": "Ambrose answered that in earlier times councils had been held so that easterners met in the East and westerners in the West; that the Western bishops had met at Aquileia by the emperor's order; and that the prefect of Italy had written that if the easterners wished to come, they were free to. But knowing the custom, he said, they thought they did not need to come.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14731-14738"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Palladius said that their emperor Gratian had ordered the easterners to come, and that Ambrose's petition had made them not come: under a show of false goodwill he had obtained this and put off the council. Maximinus, answering, says the petition and the emperor's reply show that Ambrose truly obtained this under a show of false goodwill, so that the full council would be put off.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14744, 14760-14762; Maximinus's answer, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14768-14770",
+     "note": "The charge is Palladius's, as the minutes and Maximinus give it."
+    },
+    {
+     "when": "3 September 381",
+     "text": "Ambrose told Palladius he had wandered long enough and asked him to answer: had Arius said well that the Father alone is eternal?",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14763-14764"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Palladius said he had come as if to a full council, but had seen that his fellow bishops had not come. Ambrose said he had offered him the letter of Arius, whose name, he said, Palladius's side often complained was a wrong done to them; they said they did not follow Arius, so Palladius should now either condemn him or prove his case from the readings. Ambrose asked whether, by Arius's letter, Christ the Son of God was not eternal.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14940-14942, 14954-14959; Socrates, Church History 1.5, on Arius as a presbyter under Alexander, bishop of Alexandria, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 2067-2078"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Palladius said they had said they would prove themselves Christians, but in a full council, and would not answer in prejudice of the council to come. Eusebius told him to set out his profession of faith without craft; Palladius asked what they would then reserve for the council. Ambrose said everyone's voice had condemned anyone who denied the Son of God eternal; Arius had denied it, and Palladius followed him, who would not condemn Arius.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14961-14970"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Ambrose argued from what has been read in Scripture: God's power and divinity are eternal, Christ is the power of God, and so Christ is eternal. Eusebius said this is our faith and the catholic understanding, and that whoever does not say it should be anathema, and the minutes record all the bishops of that party saying: anathema.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14970-14981",
+     "note": "Anathema is a curse that puts a teaching, and whoever holds it, outside the church's communion."
+    },
+    {
+     "when": "3 September 381",
+     "text": "Eusebius asked Palladius whether he specifically said that only the Father is eternal and that the Son began at some time. Palladius answered that he had never seen Arius and did not know who he was. Eusebius said the blasphemy of Arius had been put forward, in which he denies that the Son of God is eternal, and asked whether Palladius condemned this faithlessness with its author or asserted it. Palladius answered that where the authority of a full council is not, he does not say.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14985-14991; second transcription, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 5669-5673"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Ambrose asked whether Palladius hesitated to condemn Arius after the divine judgments, and asked the envoys of the Gauls to speak. Constantius, bishop and envoy of the Gauls, said they had always condemned this man's impiety and condemned it now, and not only Arius but anyone who does not say the Son of God eternal. Justus, also an envoy of the Gauls, said anyone who does not confess the Son of God coeternal with the Father should be anathema, and all the bishops said: anathema. Felix, bishop and envoy of the province of Africa, said that if anyone denied the Son of God eternal and coeternal, not only he but the whole priestly body that had sent him condemned it.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 14993-15027"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Anemius, bishop of Sirmium, said that the head of Illyricum is none other than the city of Sirmium, that he was bishop of that city, and that he said anathema to anyone who does not confess the Son of God eternal and coeternal with the Father.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15029-15032"
+    },
+    {
+     "when": "3 September 381",
+     "text": "Ambrose had read out of Arius's letter that the Father alone is eternal, alone without beginning, alone true, alone having immortality. He asked Palladius in this also to condemn whoever denies that the Son is true God. Palladius asked who would not call the Son true; Ambrose answered that Arius had denied it; Palladius asked whether, since the apostle calls Christ God over all, anyone can deny the true Son of God.",
+     "reference": "Minutes of Aquileia, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15034-15045"
+    },
+    {
+     "when": "after 3 September 381",
+     "text": "Maximinus writes that, as Palladius set out, the bishops shouted anathema at each word of the faith and shut the ways of the council to the saints who knocked. He says that, as the bishops' letters to the emperor Gratian state, they forbade Palladius's side the priesthood by imperial authority, set others to be ordained in their place, and asked that their churches be taken from them.",
+     "reference": "Maximinus's answer, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15342-15346, 15398-15402",
+     "note": "Maximinus writes for Palladius's side and is the only witness to the outcome."
+    },
+    {
+     "when": "after 3 September 381",
+     "text": "Maximinus says that Palladius came to the council at Aquileia, in hope of a general council of easterners and westerners, with only one other bishop, Secundianus, and that the emperor's letters show, he says, that Ambrose fraudulently kept that council from being held.",
+     "reference": "Maximinus's answer, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15606-15610",
+     "note": "Maximinus's charge; the held lines give no see for Secundianus."
+    }
+   ]
+  },
+  {
+   "when": "After 381, date unknown",
+   "headline": "Niceta, a bishop in the Dacian lands, teaches those preparing for baptism, and his friend Paulinus praises his work beyond the frontier",
+   "witness": "Paulinus of Nola, his friend, in poems; Gennadius, a later writer",
+   "lines": [
+    {
+     "when": "after 381; date unknown",
+     "text": "Gennadius writes that Niceas, bishop of the city of Romatia, composed in simple and clear language six books of instruction for those who were to be baptized: how candidates who seek the grace of baptism ought to act; the errors of relationship; faith in one sovereign; against genealogy; the creed; and the sacrifice of the paschal lamb. He adds that Niceas addressed a work to the fallen virgin, as an incentive to amendment for all who have fallen.",
+     "reference": "Gennadius, Lives of Illustrious Men 22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 42593-42609",
+     "note": "Gennadius is a later writer; he gives the name as Niceas and the see as Romatia."
+    },
+    {
+     "when": "after 381; date unknown",
+     "text": "Paulinus of Nola, in a poem for Niceta's return after he had come to the feast of Saint Felix, says he will go far, all the way to the northern Dacians, by way of Epirus and across the Aegean seas to Thessalonica.",
+     "reference": "Paulinus of Nola, Poem 17, cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt lines 6641, 6660-6669"
+    },
+    {
+     "when": "after 381; date unknown",
+     "text": "The poem says that sailors will sing hymns together, and that the tongue of Niceta, tuned to Christ, will lead them all.",
+     "reference": "Paulinus of Nola, Poem 17, cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt lines 6886-6892"
+    },
+    {
+     "when": "after 381; date unknown",
+     "text": "It says that the Bessi, harder than their own snow, are now gathered as sheep under his lead into the hall of peace, and that the whole region of the North calls him father.",
+     "reference": "Paulinus of Nola, Poem 17, cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt lines 7168-7171, 7237",
+     "note": "A poet's praise."
+    },
+    {
+     "when": "after 381; date unknown",
+     "text": "It says that in the world's silent region, through him, barbarians learn to make Christ resound with a Roman heart, and to live in calm and chaste peace.",
+     "reference": "Paulinus of Nola, Poem 17, cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt lines 7279-7283",
+     "note": "A poet's praise; barbarians is Paulinus's word for the peoples beyond the Roman frontier."
+    },
+    {
+     "when": "after 381; date unknown",
+     "text": "In another poem Paulinus tells of seeing Niceta again, in the presence of Felix, on his feast.",
+     "reference": "Paulinus of Nola, Poem 27, cic/texts/paulinus-nola_carmina-lat_hartel-csel30-1894.txt lines 16605-16607"
+    }
+   ]
+  }
+ ],
+ "legacy": "Victorinus's commentary on the Apocalypse lived on in Jerome's revision. Jerome says he took out what Victorinus understood according to the letter about a thousand-year reign, wrote in his revision that the reign is not earthly, and kept the rest, including the rule that the Holy Spirit goes back to the same times and fills in what was said too little. Jerome also offered the commentary on Matthew of Victorinus, beside Hilary's, as some idea of how the Latins of earlier days had studied Scripture.\n\nThe Danube bishops' own letters and creeds were kept by the writers who answered them. Hilary copied the Sirmium creed in full so that the replies to it could be understood, and Athanasius kept the letter in which Valens and Ursacius withdrew their charges against him. The minutes of Aquileia were kept by Maximinus, a writer of Palladius's side, who answered them line by line.\n\nThe account of Pollio ends with its writers celebrating with joy the day of his death, and the day of Eusebius, bishop of Cibalae, who died on the same day many years before.\n\nAfter 381 Niceta, a bishop in the Dacian lands, wrote books of instruction for those preparing for baptism, and Paulinus of Nola wrote that through him the peoples beyond the frontier were learning to make Christ resound with a Roman heart.",
+ "uncertain": [
+  "Why the council turned on Palladius. Ambrose's side says he would not condemn Arius's letter (KAU 14967-14970, 14985-14991). Palladius says it was not the full council the emperor had ordered, with the eastern bishops, so he would not answer it (KAU 14724-14726, 14961-14963). Maximinus, who wrote for Palladius's side, says the council was got up under a show of false goodwill, to put off the full council (KAU 14768-14770).",
+  "What became of Palladius and his companion. The minutes and Maximinus give the curse and the bishops' request to the emperor that their churches be taken and others ordained (KAU 14978-14981, 15398-15402). No held line gives exile or a later life, and none gives the see of Secundianus (KAU 15610).",
+  "Which Palladius. The Singidunum letter complains of wrong done by Germinius's clergy to Palladius and Gaius, bishops, and Germinius writes to eight bishops, one of them Palladius (HIL 13627-13629, 13643-13645). No held line says whether this is Palladius of Ratiaria.",
+  "Who made the Sirmium creed. Hilary's heading says Osius and Potamius composed it; the text says it was settled at Sirmium in the presence of Valens, Ursacius and Germinius (N209 7938-7944). The scan of the heading reads Polamius.",
+  "The years. No cited line gives the year of the council of Sardica, of the Sirmium creed, of the recantation at Rome or of the return to the other side. The letter to Germinius is dated by its consuls, Gratian and Dagalaifus.",
+  "Whether the recantation was sincere. Their own letter says the reports against Athanasius were falsehoods and fabrications, and anathematizes Arius (N204 24717-24741). Athanasius says they went back and blamed fear of Constans, and that no soldier was present and they went to Rome of their own accord (N204 38713-38727). Their letter names no charge.",
+  "The charge about Viator. It comes only from the Western bishops' letter from Sardica, written against Valens and Ursacius; no other held source makes it (HIL 11808-11816).",
+  "Mursa and the angel. They come only from Sulpicius, a hostile writer after the events. He says Valens arranged to be first to hear of the victory, and the motive he gives is his own (N211 11063-11082). The year 351 is the Widely Accepted date of the battle; Sulpicius gives none.",
+  "Victorinus's place among Latin writers. The held sources do not say that he was the first Latin writer on Scripture, or that later Western readers took his rule for reading the Apocalypse from him. Jerome lists his works without saying which came first (N203 40945-40951) and kept the rule in his revision (VIC 7401-7405).",
+  "Victorinus's languages. Jerome says he was not equally familiar with Latin and Greek, and so his works are noble in thought and inferior in style (N203 40945-40947); the Latin in Migne's print, where the scan is damaged, reads that he did not know Latin as well as Greek (PL23 58328-58331). In Rufinus's Apology a Victorinus is said to have known little or nothing of Greek (N203 50240-50248); the lines do not say whether this is the bishop of Pettau.",
+  "When Victorinus died, and how late the accounts are. Jerome says only that he received the crown of martyrdom (N203 40950-40951). No held line dates the accounts of the martyrs. The account of Pollio calls Valentinian, born at Cibalae, the most Christian emperor, so it was written after he became emperor (RUI 44504-44506).",
+  "What Victorinus held, and what Jerome took out. Jerome says Victorinus, like Papias and Nepos, held a thousand-year reign (VIC 4186-4189; N203 39880-39885), that he took out what Victorinus understood according to the letter (VIC 4192-4193), and that in the revision he does not think the reign earthly (VIC 9822-9823). Jerome says that from a point he marks to the end the volume is added (VIC 4223-4224). Which words are Jerome's and which Victorinus's depends on the one manuscript of the older text and the editor's marks, not on a line cited here.",
+  "Irenaeus's family. The account shows his children at his feet and then has him tell Probus he has no wife, children or parents, and say he knew no relative but God (GEB 8271-8274, 8320-8331). The print reads wives in one place, with a variant, mothers (GEB 8306).",
+  "Montanus and Maxima. The account of Pollio says Probus put Montanus, a presbyter of Singidunum, to death (RUI 44496-44498). The martyrologies the Bollandists quote name a Montanus, presbyter, and Maxima at Sirmium, thrown into the river (AS March III, lines 157650-157652, 157665-157668). The held lines do not say whether he is the same man.",
+  "Ambrose at Sirmium. The death of the girl who seized his garment, and the peace it brought at the consecration, are told only by Paulinus of Milan, Ambrose's secretary, on Ambrose's side (PMV 3452-3456).",
+  "Where Niceta's see was. Gennadius calls him Niceas, bishop of the city of Romatia (N203 42593-42596). Paulinus names no city, and says he goes home to the northern Dacians (PNC 6666). Later forms of the city's name come from the editors' notes, not from either writer.",
+  "What Niceta did beyond the frontier. Paulinus, his friend and a poet, says the Bessi were gathered as sheep under his lead, that the whole North calls him father, and that through him barbarians learn to make Christ resound with a Roman heart (PNC 7168-7171, 7237, 7279-7283). Gennadius lists his books (N203 42593-42609). Neither says how many people he baptized.",
+  "What to call them. The Singidunum bishops' own words for their teaching are that the Son is like the Father according to the Scriptures (HIL 13579-13582). Their opponents called them Arians, a name Palladius's side said they suffered wrong from (KAU 14956-14957). No cited line gives them a school label of their own."
+ ],
+ "sources": [
+  {
+   "work": "Passion of Irenaeus, bishop of Sirmium",
+   "type": "primary",
+   "note": "The account of his trial before Probus and his death at the bridge over the Sava, in Latin in two prints, Gebhardt's and Ruinart's."
+  },
+  {
+   "work": "Passion of Pollio, reader of Cibalae",
+   "type": "primary",
+   "note": "The trial of the chief of the readers, with a line on what the same governor had done at Sirmium before."
+  },
+  {
+   "work": "Passion of Serenus, and Passion of Quirinus, bishop of Siscia",
+   "type": "primary",
+   "note": "Two more accounts of martyrs under Maximian and Diocletian in the Pannonian cities, in Ruinart's print."
+  },
+  {
+   "work": "Acta Sanctorum, March, volume 3: Montanus the presbyter and Maxima",
+   "type": "primary",
+   "note": "The Bollandists' dossier, which quotes the martyrologies' notices of the two at Sirmium."
+  },
+  {
+   "work": "Victorinus of Pettau, Commentary on the Apocalypse, with Jerome's prologue and revision",
+   "type": "primary",
+   "note": "The commentary on the last book of the Bible, in Jerome's revision, with his prologue; the Latin in Haussleiter's edition and the English in Ante-Nicene Fathers 7."
+  },
+  {
+   "work": "Victorinus of Pettau, On the Creation of the World",
+   "type": "primary",
+   "note": "His work on the creation of the world, in the same Latin edition and in English in Ante-Nicene Fathers 7; no line of this card draws on it."
+  },
+  {
+   "work": "Jerome, Lives of Illustrious Men 18, 74 and 135",
+   "type": "primary",
+   "note": "Short notices of Papias and of Victorinus, with Jerome's own words on his birthplace and the year he wrote."
+  },
+  {
+   "work": "Rufinus and Jerome, Apologies",
+   "type": "primary",
+   "note": "The two writers' quarrel over Origen, in which a preface of Jerome names Victorinus and Hilary as Latin students of Scripture."
+  },
+  {
+   "work": "Valens and Ursacius, letters to Julius of Rome and to Athanasius; Valens, Ursacius, Gaius and Paulus, letter from Singidunum to Germinius; Germinius, letters",
+   "type": "primary",
+   "note": "The Danube bishops' own letters, kept in Hilary's dossier and, for the first two, in Athanasius's Defence against the Arians."
+  },
+  {
+   "work": "The Western bishops' letter from Sardica",
+   "type": "primary",
+   "note": "The Western council's letter on Valens and Ursacius, kept in Hilary's dossier."
+  },
+  {
+   "work": "Athanasius, Defence against the Arians, Circular to the Bishops of Egypt and Libya, and History of the Arians",
+   "type": "primary",
+   "note": "Athanasius on Valens and Ursacius, their letters, and their return to the other side."
+  },
+  {
+   "work": "Hilary of Poitiers, On the Councils",
+   "type": "primary",
+   "note": "The Sirmium creed copied out in full, with Hilary's replies."
+  },
+  {
+   "work": "Sulpicius Severus, Sacred History (Chronicle)",
+   "type": "primary",
+   "note": "The battle of Mursa, and the bishops of the Pannonias at the emperor's side."
+  },
+  {
+   "work": "Socrates, Church History 1.5 and 2.29-30",
+   "type": "primary",
+   "note": "Arius as a presbyter under Alexander of Alexandria, and the deposition of Photinus, bishop of Sirmium."
+  },
+  {
+   "work": "Paulinus of Milan, Life of Ambrose",
+   "type": "primary",
+   "note": "Ambrose at Sirmium, consecrating Anemius."
+  },
+  {
+   "work": "Minutes of the council of Aquileia, with Maximinus's answer",
+   "type": "primary",
+   "note": "The minutes of 3 September 381, copied out and answered line by line by a writer of Palladius's side."
+  },
+  {
+   "work": "Gennadius, Lives of Illustrious Men 22, and Paulinus of Nola, Poems 17 and 27",
+   "type": "primary",
+   "note": "Niceta's books of instruction, and a friend's poems on his teaching in the Dacian lands."
+  },
+  {
+   "work": "Niceta, books of instruction for those preparing for baptism, and other works",
+   "type": "primary",
+   "note": "Niceta's own surviving works, in Latin in Burn's edition; no line of this card draws on them."
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Acta martyrum selecta: Ausgewaehlte Maertyreracten und andere Urkunden aus der Verfolgungszeit der christlichen Kirche",
+   "author": "Oscar von Gebhardt (ed.)",
+   "year": "1902",
+   "publisher": "Alexander Duncker, Berlin",
+   "note": "The Latin of the Passion of Irenaeus of Sirmium, with the editor's apparatus."
+  },
+  {
+   "title": "Acta martyrum P. Theodorici Ruinart opera ac studio collecta, selecta atque illustrata",
+   "author": "Thierry Ruinart (ed.)",
+   "year": "1859",
+   "publisher": "G. Joseph Manz, Regensburg",
+   "note": "A second print of the Passion of Irenaeus, and the Latin of the Passions of Pollio, Serenus and Quirinus."
+  },
+  {
+   "title": "Acta sanctorum quotquot toto orbe coluntur: March, volume 3",
+   "author": "Joannes Bollandus, G. Henschenius and D. Papebrochius",
+   "year": "1865",
+   "publisher": "Victor Palme, Paris and Rome",
+   "note": "The Bollandists' dossier on Montanus the presbyter and Maxima, with the martyrologies' notices."
+  },
+  {
+   "title": "Patrologiae cursus completus, series Latina, volume 23: Sancti Eusebii Hieronymi Opera omnia, volume 2",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1883",
+   "publisher": "Garnier, Paris",
+   "note": "The Latin of Jerome's Lives of Illustrious Men, with his own words on his birthplace and the year he wrote."
+  },
+  {
+   "title": "Victorini episcopi Petavionensis Opera (Corpus scriptorum ecclesiasticorum latinorum 49)",
+   "author": "Johannes Haussleiter (ed.)",
+   "year": "1916",
+   "publisher": "F. Tempsky, Vienna, and G. Freytag, Leipzig",
+   "note": "The Latin of the commentary on the Apocalypse and of Jerome's revision on facing pages, with Jerome's prologue, and of On the Creation of the World."
+  },
+  {
+   "title": "Lactantius, Venantius, Asterius, Victorinus, Dionysius, Apostolic Teaching and Constitutions, Homily, and Liturgies (Ante-Nicene Fathers, volume 7)",
+   "author": "Alexander Roberts and James Donaldson (eds.)",
+   "year": "1886",
+   "note": "English translation of Victorinus's commentary on the Apocalypse and of On the Creation of the World."
+  },
+  {
+   "title": "Theodoret, Jerome, Gennadius and Rufinus: Historical Writings (Nicene and Post-Nicene Fathers, second series, volume 3)",
+   "author": "Ernest Cushing Richardson and others (tr.)",
+   "year": "1892",
+   "note": "English translation of Jerome's Lives of Illustrious Men, Gennadius's continuation, and the Apologies of Rufinus and Jerome."
+  },
+  {
+   "title": "Athanasius: Select Works and Letters (Nicene and Post-Nicene Fathers, second series, volume 4)",
+   "author": "Archibald Robertson (ed.)",
+   "year": "1892",
+   "note": "English translation of Athanasius's Defence against the Arians, Circular to the Bishops of Egypt and Libya, and History of the Arians."
+  },
+  {
+   "title": "Hilary of Poitiers, John of Damascus (Nicene and Post-Nicene Fathers, second series, volume 9)",
+   "author": "E. W. Watson (tr.)",
+   "year": "1898",
+   "note": "English translation of Hilary's On the Councils, with the Sirmium creed."
+  },
+  {
+   "title": "S. Hilarii episcopi Pictaviensis Opera, part 4 (Corpus scriptorum ecclesiasticorum latinorum 65)",
+   "author": "Alfred Feder (ed.)",
+   "year": "1916",
+   "publisher": "F. Tempsky, Vienna, and G. Freytag, Leipzig",
+   "note": "The Latin of Hilary's historical dossier, with the letters of Valens and Ursacius, the Western bishops' letter, the Singidunum letter and Germinius's letters."
+  },
+  {
+   "title": "Sulpitius Severus, Vincent of Lerins, John Cassian (Nicene and Post-Nicene Fathers, second series, volume 11)",
+   "author": "Alexander Roberts (tr.)",
+   "note": "English translation of Sulpicius Severus's Sacred History, with the battle of Mursa."
+  },
+  {
+   "title": "Socrates and Sozomenus: Ecclesiastical Histories (Nicene and Post-Nicene Fathers, second series, vol. 2)",
+   "author": "A. C. Zenos (tr.)",
+   "year": "1890",
+   "note": "English translation of Socrates's Church History."
+  },
+  {
+   "title": "Aus der Schule des Wulfila: Auxenti Dorostorensis Epistula de Fide, Vita et Obitu Wulfilae",
+   "author": "Friedrich Kauffmann (ed.)",
+   "year": "1899",
+   "publisher": "Karl J. Trubner, Strassburg",
+   "note": "The Latin of the minutes of Aquileia and Maximinus's answer, from the manuscript in Paris, with the editor's German notes."
+  },
+  {
+   "title": "Vita Ambrosii (Life of Ambrose) by Paulinus of Milan: a revised text, and commentary, with an introduction and translation",
+   "author": "Sister Mary Simplicia Kaniecka (tr.)",
+   "year": "1928",
+   "publisher": "Catholic University of America, Washington",
+   "note": "The Latin and an English translation of Paulinus's Life of Ambrose."
+  },
+  {
+   "title": "Sancti Pontii Meropii Paulini Nolani Carmina (Corpus scriptorum ecclesiasticorum latinorum 30)",
+   "author": "Wilhelm von Hartel (ed.)",
+   "year": "1894",
+   "publisher": "F. Tempsky, Prague and Vienna, and G. Freytag, Leipzig",
+   "note": "The Latin of Paulinus of Nola's poems, among them those on Niceta."
+  },
+  {
+   "title": "Niceta of Remesiana: His Life and Works",
+   "author": "Andrew Ewbank Burn (ed.)",
+   "year": "1905",
+   "publisher": "Cambridge University Press",
+   "note": "The Latin of Niceta's surviving works, with an English introduction on his life."
+  }
+ ]
+}
