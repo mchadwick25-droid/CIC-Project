@@ -1,0 +1,55 @@
+{
+ "tree/danubian-latin-christianity": [
+  {
+   "quote": "deposed two bishops of these cities, Valens of Mursa and Ursacius of Singidunum, for spreading false teaching",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "What false teaching?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "he cut the thousand-year reign and kept the rest",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why did Jerome cut it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/modalist-monarchianism": [
+  {
+   "quote": "Around the year 200, first around Noetus, then at Rome and later in Libya, some Christians held that the Father and the Son were one and the same.",
+   "kind": "hedged date",
+   "weight": 2,
+   "bar": "4",
+   "who": "unnamed",
+   "test": "modern opinion",
+   "decided_by": "Opus third read",
+   "id": "S005"
+  }
+ ],
+ "tree/bardaisanite-current": [
+  {
+   "quote": "The line comes from a hymn by the son of Bardaisan, a Christian teacher of Edessa, in what is now south-eastern Turkey, around the year 200.",
+   "kind": "hedged date",
+   "weight": 1,
+   "bar": "4",
+   "who": "unnamed",
+   "test": "modern opinion",
+   "decided_by": "Opus third read",
+   "id": "S006"
+  }
+ ],
+ "tree/era-1-early-church": []
+}
