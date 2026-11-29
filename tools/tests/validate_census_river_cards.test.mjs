@@ -9,6 +9,8 @@ import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
+const AFRICA_OF = c => c.riverCards.find(x => x.lane === 4);
+const AFRICA = AFRICA_OF(census);
 
 function errorsFor(c, withPage = true) {
   const dir = mkdtempSync(join(tmpdir(), "census-river-cards-"));
@@ -21,7 +23,7 @@ function errorsFor(c, withPage = true) {
 }
 const withCard = change => {
   const c = structuredClone(census);
-  change(c.riverCards[0], c);
+  change(AFRICA_OF(c), c);
   return c;
 };
 
@@ -75,7 +77,7 @@ test("each fault fails with its own message", () => {
   ];
   // One run holds every fault, each on its own copy of the card, which the error line names by position.
   const c = structuredClone(census);
-  c.riverCards = faults.map(([change], i) => { const card = structuredClone(census.riverCards[0]); card.id = `river-fault-${i}`; change(card); return card; });
+  c.riverCards = faults.map(([change], i) => { const card = structuredClone(AFRICA); card.id = `river-fault-${i}`; change(card); return card; });
   const errs = errorsFor(c);
   faults.forEach(([, message], i) => {
     assert.ok(errs.some(l => l.includes(`riverCards[${i}] `) && l.includes(message)), `${message}: got ${JSON.stringify(errs.filter(l => l.includes(`riverCards[${i}] `)))}`);
@@ -92,7 +94,7 @@ test("a tradition linked to the lane by an edge, from another lane, passes", () 
 
 test("a second card with the same id fails", () => {
   const c = structuredClone(census);
-  c.riverCards.push(structuredClone(c.riverCards[0]));
+  c.riverCards.push(structuredClone(AFRICA_OF(c)));
   assert.ok(errorsFor(c).some(l => l.includes("id is used twice")));
 });
 
