@@ -6761,3 +6761,15 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 
 1. Within a stage, the thread's context line is 200,000 tokens; at that line it hands over to a fresh session from the README. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph; `Brief-Kit/Launch_Template.md`.
 2. The project manager reports a session past 200,000 tokens to Mark and stops nothing. Lives: `PM-Status.md`, How the work runs now.
+
+## 2026-11-29 — One stop per batch, at the finished drafts (Mark)
+
+**Why.** A batch stopped for Mark four times: the slate, the hearts, the finished briefs and the release. Only two need his judgment, what is built and whether it is good enough; the slate follows the era plan he approved, and the release followed his yes to the drafts. Hand-over 5 recorded Mark saying he never ruled four stops, and his words on stages: "it should be when the drafts are done". Options put to him in chat: A, one stop at the finished drafts; B, the hearts and the finished drafts; C, keep all four.
+
+**Decided (Mark, 2026-11-29).** "A, one stop at the finished drafts unless there is a problem or change"; earlier, "i dont want to be a button pusher or the system waiting for me just to push a button".
+
+1. A batch has one planned stop for Mark: the finished drafts, all of the batch's on one page with each story's heart, tier and length. His yes there is the release; no further stop. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph and step 6; `Brief-Kit/Launch_Template.md`, Stops for Mark.
+2. It stops earlier only for a problem or a change: a census change or overlap at the slate, a heart that needs his ruling (a tier other than at target, a planned length past the kind kit's line, or a shape the kind kit leaves to him), a blocking outline finding not applied, a blocking fault the final check cannot settle, a sibling or shape question, or a recording. Lives: `Brief-Kit/Kit.md`, Part 3, first paragraph and step 1; `Brief-Kit/Launch_Template.md`.
+3. The heart is no longer a stop. It is set in the outline at target and shown on the finished-drafts page; a change he asks for there goes back to research. Lives: `Brief-Kit/Kit.md`, Part 3, step 1; `Brief-Kit/kinds/era.md`, Length.
+4. The project manager starts the next batch from the era plan Mark approved, his words quoted, and brings a batch to him first only where it departs from that plan or no plan covers it. Lives: `Brief-Kit/roles/project-manager.md`, What you do, items 1 and 4.
+5. This replaces item 1 of "A fresh batch session at each of Mark's stops" (2026-11-29) as to the number of stops. A fresh session still follows each stop, and the 200,000-token line holds between stops.
