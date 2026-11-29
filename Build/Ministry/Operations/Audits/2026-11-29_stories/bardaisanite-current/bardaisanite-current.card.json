@@ -34,6 +34,11 @@
     {
       "title": "Chronicle of Edessa, in English",
       "file": "cic/texts/chronicle-of-edessa_cowper.txt"
+    },
+    {
+      "title": "Panarion 56, in Greek",
+      "author": "Epiphanius of Salamis",
+      "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
     }
   ],
   "timeline": [

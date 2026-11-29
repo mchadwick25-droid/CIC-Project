@@ -212,7 +212,7 @@
      "when": "date unknown",
      "text": "Tertullian says the seed Praxeas sowed bore fruit where Tertullian himself writes, while many were asleep in the simplicity of their teaching, and that it seemed to have been pulled up when it was exposed by the man God chose to use.",
      "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51057-51067; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11740-11742",
-     "note": "Tertullian does not name the place. The English print's editor reads it as Carthage, an inference not used here (same file lines 51058-51063)."
+     "note": "Tertullian does not name the place."
     },
     {
      "when": "date unknown",
@@ -263,7 +263,7 @@
      "when": "late 250s",
      "text": "Dionysius, bishop of Alexandria, writes to Xystus, who followed Stephen as bishop of Rome, and, Eusebius says, refers in the same letter to the teachings of Sabellius, which were in his time becoming prominent.",
      "reference": "Eusebius, Church History VII.5-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39406-39407, 39435-39436, 39476-39477 and 39509-39510",
-     "note": "Xystus died in the persecution under the emperor Valerian, as Cyprian's letter to Successus tells (Cyprian, Epistle 81, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 41143-41153 and 41184-41185); the print's editor reckons the year 258 from that letter, so the letter to Xystus falls in the late 250s."
+     "note": "Xystus died in the persecution under the emperor Valerian, as Cyprian's letter to Successus tells (Cyprian, Epistle 81, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 41143-41153 and 41184-41185), so the letter to Xystus falls in the late 250s."
     },
     {
      "when": "late 250s",
@@ -335,11 +335,11 @@
   "Followers, date and death. Only Epiphanius says about ten men followed Noetus, that he lived about 130 years before Epiphanius wrote, and that he died soon after with his brother. The notes to Holl's edition show his chapter following Hippolytus where the two agree. Hippolytus gives no number and no year.",
   "What Noetus called himself. Hippolytus and Epiphanius say he claimed to be Moses, with his brother as Aaron. Filastrius says Moses and Elijah.",
   "Sabellius's home. Hippolytus names none. Filastrius calls him from Libya, and Basil the Libyan. Both wrote long after, and the English print's note says Basil is the earliest authority for it.",
-  "Praxeas's place. Tertullian puts Praxeas at Rome and says the seed bore fruit where he writes. Filastrius and Augustine put Praxeas and Hermogenes in Africa, Augustine with the words are said to have been. The English print's editor names Carthage for where Tertullian writes, an inference.",
-  "Praxeas and the prophets. Only Tertullian, who says he had by then acknowledged the Paraclete and withdrawn from those he calls the carnally-minded, tells of the letter of peace recalled and of Praxeas's written statement of amendment. He does not name the bishop of Rome, and the print's note that it was probably Victor is an editor's guess.",
-  "Who Victorinus was. The work printed as Against All Heresies says Victorinus was careful to corroborate Praxeas's teaching. Its translator's note says no one knows who he was, and an editor's guess that the name stands for Victor or Zephyrinus is not used here. That work stands as an appendix to Tertullian's works, and its translator's note calls it spurious.",
+  "Praxeas's place. Tertullian puts Praxeas at Rome and says the seed bore fruit where he writes. Filastrius and Augustine put Praxeas and Hermogenes in Africa, Augustine with the words are said to have been.",
+  "Praxeas and the prophets. Only Tertullian, who says he had by then acknowledged the Paraclete and withdrawn from those he calls the carnally-minded, tells of the letter of peace recalled and of Praxeas's written statement of amendment. He does not name the bishop of Rome.",
+  "Who Victorinus was. The work printed as Against All Heresies says Victorinus was careful to corroborate Praxeas's teaching. Its translator's note says no one knows who he was. That work stands as an appendix to Tertullian's works, and its translator's note calls it spurious.",
   "The bishops of the Pentapolis. Only Athanasius, a later bishop of Alexandria, says that certain bishops there held with Sabellius, that the Son of God was scarcely preached in the churches, and that Dionysius sent men to counsel them. Dionysius's own words speak of a teaching stirred up at Ptolemais and of letters from both sides.",
-  "The year of the Libyan letters. No old source gives one. Dionysius wrote to Xystus, who followed Stephen as bishop of Rome, and Cyprian tells of Xystus's death under the persecution of Valerian. The year 258 is the editors' reckoning from that letter.",
+  "The year of the Libyan letters. No old source gives one. Dionysius wrote to Xystus, who followed Stephen as bishop of Rome, and Cyprian tells of Xystus's death under the persecution of Valerian.",
   "What they called themselves. The name Modalist Monarchianism is a modern label. Tertullian reports their watchword, we hold to the monarchy, and calls them Monarchiani. The old sources call them after their teachers: Noetians, Sabellians, Praxeans, and, by Filastrius, Patripassians."
  ],
  "sources": [

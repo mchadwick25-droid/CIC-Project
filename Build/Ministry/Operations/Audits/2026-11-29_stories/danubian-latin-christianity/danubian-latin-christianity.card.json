@@ -40,6 +40,11 @@
    "file": "cic/texts/npnf209_hilary-poitiers-john-damascus.xml"
   },
   {
+   "title": "Sacred History, in English",
+   "author": "Sulpicius Severus",
+   "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+  },
+  {
    "title": "Church History, in English",
    "author": "Socrates",
    "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
