@@ -6,16 +6,16 @@ Slate facts (file and line for each): `Slate_Facts.md` (sections 3, 4 and 5 are 
 
 ## Stage
 
-Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Next stage (stage 1, research), started in a fresh session: step 1 research for each story, in the order below, ending at the hearts page (each story's tier and length, and the era brief's one shape question).
+Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Stage 1, research: done 2026-11-29 for all four stories (Source_Sheet.md and Outline.md in each story folder; no fix pass, no outline check yet). Stopped at the hearts page for Mark: https://claude.ai/artifact/Gid343AF1Yo9F9uWWnGT5V. Waiting for his reply. Then stage 2 (outline check, then the fix pass), in a fresh session from this README with his words quoted. Working branch: `claude/cft-batch-15-research` (pushed; the slate branch `claude/cft-batch-15-slate` holds only the first README).
 
 ## Stories, in order
 
 | # | Story | Kind | Live text | Grade on file | Before the kit? | Step | Open items |
 |---|---|---|---|---|---|---|---|
-| 1 | `danubian-latin-christianity` | tradition | 235 words | D (rigor C, craft D) | No: new work | 0 slate, waiting | Rulings below. Card (old layout) built with the brief; fix `floorNote`, `sourcing`, `voices` and the Palladius documented story (Open-Gaps 188 "last Homoian bishops") at the card step. Aquileia 381 told once (here or in the documented story). |
-| 2 | `modalist-monarchianism` | tradition | 155 words | F (rigor F, craft F) | No: new work | 0 slate, waiting | Shape (Open-Gaps 456): known through opponents; slate recommends one scene, the two hearings at Smyrna. Card (old layout) built with the brief. Libya missing from `modernCountries`. |
-| 3 | `bardaisanite-current` | tradition | 147 words | B rigor, F craft | No: new work | 0 slate, waiting | Researcher reads `bardaisan-of-edessa/Outline.md` first. Shape: slate recommends the songs Ephrem answered as the scene. Card (old layout) built with the brief; `floorNote` credits the Chronicle of Edessa with an editor's note. "Ephraim" spelling to "Ephrem". |
-| 4 | era 1 brief (era I, "The Early Church Era", 70 to 312) | era | none | none | New | 0 slate, waiting | Researched last, after stories 1 to 3 have their outlines done; kind kit `kinds/era.md`. Tier and length with its heart. One shape question to Mark at the hearts stop (finish plan). `kinds/era.md` Steps still says the brief waits for the era card, which now has its short description and timeline; slate asks Mark. Slug and folder to be set when research starts. |
+| 1 | `danubian-latin-christianity` | tradition | 235 words | D (rigor C, craft D) | No: new work | 1 research done, hearts for Mark | Rulings below. Card (old layout) built with the brief; fix `floorNote`, `sourcing`, `voices` and the Palladius documented story (Open-Gaps 188 "last Homoian bishops") at the card step. Aquileia 381 told once (here or in the documented story). |
+| 2 | `modalist-monarchianism` | tradition | 155 words | F (rigor F, craft F) | No: new work | 1 research done, hearts for Mark | Shape (Open-Gaps 456): known through opponents; slate recommends one scene, the two hearings at Smyrna. Card (old layout) built with the brief. Libya missing from `modernCountries`. |
+| 3 | `bardaisanite-current` | tradition | 147 words | B rigor, F craft | No: new work | 1 research done, hearts for Mark | Researcher reads `bardaisan-of-edessa/Outline.md` first. Shape: slate recommends the songs Ephrem answered as the scene. Card (old layout) built with the brief; `floorNote` credits the Chronicle of Edessa with an editor's note. "Ephraim" spelling to "Ephrem". |
+| 4 | era 1 brief (era I, "The Early Church Era", 70 to 312) | era | none | none | New | 1 research done, hearts for Mark | Researched last, after stories 1 to 3 have their outlines done; kind kit `kinds/era.md`. Tier and length with its heart. One shape question to Mark at the hearts stop (finish plan). `kinds/era.md` Steps still says the brief waits for the era card, which now has its short description and timeline; slate asks Mark. Slug and folder to be set when research starts. |
 
 ## Out of the batch
 
@@ -52,3 +52,11 @@ Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Next stage (sta
 - This session could not attach the repo with push access (the attach request and `git push` were both refused by the permission classifier), so the clone at `/home/user/mchadwick25-droid/cic-project` is read-only. The README and `Slate_Facts.md` are committed locally on branch `claude/cft-batch-15-slate` and not pushed. Release needs push access.
 - The container cannot load churchfamilytree.com.
 - Cost so far: two Opus hands for the slate facts (about 228,000 and 190,000 subagent tokens). Dollars are not priced in the thread.
+
+## Stage 1 result (hearts page, 2026-11-29)
+
+- Each outline proposes "at target": Danubian 675 words (4:30, 14 held works); Modalist 450 (3:00; alt 605); Bardaisanite about 450 (3:00; alt 525; 12 works); era brief 450 to 475 (about 3:00; alt 610; 8 files). An independent count (a Sonnet hand, rough, about 5%) ran above the outlines' plans after cuts: Danubian +4% (agrees), Modalist +21%, Bardaisanite +22%, era brief +60%. Shown to Mark on the hearts page.
+- Open for Mark: Danubian (1) Aquileia 381 here or in "Palladius Asks ...", recommended here; (2) 675 or about 760. Modalist (1) spoken name "the Monarchians"; (2) Praxeas and Montanism in the story or on the card; (3) 450 or 605. Bardaisanite: end on Rabbula's baptism of the followers, or on Sozomen's rule of song. Era brief: opening moment (a) Temple burning in 70 recommended, (b) Tertullian's cry, (c) 303. Also "after the hearts" census items.
+- Gap to fix before the outline check: the Danubian and Modalist outlines state no confidence level on their heart fields.
+- Cost so far (subagent tokens, Opus hands): Danubian about 303,000; Modalist about 252,000; Bardaisanite about 220,000; era brief about 297,000; two Sonnet hands for counts and confidences about 199,000. Dollars are not priced in the thread.
+- Mark's reply: (none yet).
