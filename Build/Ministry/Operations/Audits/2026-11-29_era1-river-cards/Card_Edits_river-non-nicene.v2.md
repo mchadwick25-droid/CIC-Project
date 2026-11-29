@@ -22,7 +22,7 @@ Evidence: the names come from the timeline lines below (Marcion, Valentinus, Man
 ### dates, datesNote
 From about 140 to the present day
 
-The map places the river's first movements from 120 to 140, and the map's years only place a movement. Irenaeus writes that Valentinus and Cerdo, Marcion's predecessor, came to Rome in the time of Hyginus, the ninth bishop. Eusebius's Chronicle, in Jerome's Latin, puts their coming in the third year of Antoninus, which is about 140. The river runs to the present day because the census marks fifteen of its movements as living, each on evidence the group publishes itself. Where that evidence has a gap, the census says so.
+The map places the river's first movements from 120 to 140, and the map's years only place a movement. Irenaeus writes that Valentinus and Cerdo, Marcion's predecessor, came to Rome in the time of Hyginus, the ninth bishop. Eusebius's Chronicle, in Jerome's Latin, puts their coming in the third year of Antoninus, which is about 140. The river runs to the present day because fifteen of its movements are recorded as living: most on evidence the group publishes itself, some through a later body that carries them on, and a few with a gap in the evidence, which the record names.
 
 Evidence: Irenaeus III.4.3 (lines 39968-39971) and the Chronicle (lines 42741-42750), read in the first timeline period. Census count of movements on lane 80 with `living: true`: 15 of 42 (anti-trinitarian-currents-servetus-polish-brethr, shakers, swedenborgian-new-church, early-american-unitarians-universalists, latter-day-saints-lds, jehovah-s-witnesses-bible-students, christian-science, christadelphians, spiritualism-new-thought, american-unitarianism-universalism-consolidations, oneness-pentecostalism, iglesia-ni-cristo-the-way-international-unificat, iglesia-ni-cristo, english-unitarianism, transylvanian-unitarian-church-1660-1906). The census `start` and `end` years are not used as dates anywhere in the card.
 
@@ -30,11 +30,11 @@ Evidence: Irenaeus III.4.3 (lines 39968-39971) and the Chronicle (lines 42741-42
 
 ### Period 1. From about 140, at Rome: Valentinus and Marcion's teacher come to Rome, and Marcion follows
 
-Witness named at the head: Irenaeus of Lyon and Tertullian of Carthage, both opponents of these teachers. Justin Martyr, who wrote while Marcion lived. Eusebius's Chronicle, written long after
+Witness named at the head: Irenaeus of Lyon, an opponent of these teachers. Justin Martyr, also an opponent, who wrote while Marcion lived. Eusebius's Chronicle, written long after
 
 **Line 1.** (in the time of Hyginus, bishop of Rome)
 
-- Claim: Irenaeus writes that Valentinus came to Rome in the time of Hyginus, flourished under Pius, and stayed until Anicetus. Cerdo, Marcion's predecessor, came in Hyginus's time too.
+- Claim: Irenaeus writes that Valentinus came to Rome in the time of Hyginus, flourished under Pius, and stayed until Anicetus. Cerdo, Marcion's predecessor, came in Hyginus's time too, and Marcion, succeeding him, flourished under Anicetus.
 - Reference: Irenaeus, Against Heresies III.4.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39968-39971
 - Note on the card: Irenaeus, a bishop and an opponent, wrote when Eleutherius was bishop of Rome, the twelfth from the apostles (lines 39849-39851). He counts Hyginus the ninth.
 - Evidence:
@@ -76,7 +76,7 @@ Witness named at the head: Irenaeus of Lyon and Tertullian of Carthage, both opp
 
 ### Period 2. The middle of the 2nd century: What Marcion and Valentinus taught, as Valentinus and their opponents tell it
 
-Witness named at the head: Valentinus in his own words, kept by his opponent Clement of Alexandria. For the rest, Irenaeus and Tertullian, both opponents. No writing of Marcion's is held here
+Witness named at the head: Valentinus in his own words, kept by his opponent Clement of Alexandria. For the rest, Irenaeus, an opponent. No writing of Marcion's is held here
 
 **Line 5.** (date unknown)
 
@@ -150,7 +150,7 @@ Witness named at the head: Rhodon, quoted by Eusebius of Caesarea, an opponent o
 
 - Claim: Eusebius writes that Bardaisan, in the region between the rivers, a skilled debater in the Syriac tongue, wrote dialogues against Marcion's followers in his own language.
 - Reference: Eusebius, Church History IV.30.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26525-26527, 26633-26637
-- Note on the card: Eusebius adds that Bardaisan had at first been a follower of Valentinus, and then rejected his teaching (lines 26652-26655).
+- Note on the card: Eusebius adds that Bardaisan had at first been a follower of Valentinus, and later rejected his teaching, though in Eusebius's view he never wholly washed off the filth of the old heresy (lines 26652-26656).
 - Evidence:
   - Eusebius IV.30.1 | cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml | lines 26525-26527 | "in the region between the rivers"
   - Eusebius IV.30.1 | cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml | lines 26633-26637 | "a most skillful disputant in the Syriac tongue"
@@ -192,7 +192,7 @@ Witness named at the head: Rhodon, quoted by Eusebius of Caesarea, an opponent o
 
 **Line 15.** (the fifteenth year of the emperor Severus, so about 207)
 
-- Claim: Tertullian writes Against Marcion in five books. In the first he says he is writing in the fifteenth year of the emperor Severus.
+- Claim: Tertullian writes Against Marcion. In the first book he says he is writing in the fifteenth year of the emperor Severus.
 - Reference: Tertullian, Against Marcion I.15, cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 15391-15394; the year is a conversion, worked out from Tertullian's own date, counting Severus's reign from 193
 - Note on the card: Severus's reign is counted from 193, which is Widely Accepted. The five books: the title line of the English print, cic/texts/anf03_tertullian.xml line 22291.
 - Evidence:
@@ -212,16 +212,16 @@ Witness named at the head: Rhodon, quoted by Eusebius of Caesarea, an opponent o
 
 **Line 17.** (date unknown)
 
-- Claim: Tertullian writes that Praxeas did a twofold service for the devil at Rome: he drove away prophecy and brought in heresy, which in Tertullian's use is a teaching a man chooses, and he put the Paraclete, the Spirit as Helper, to flight and crucified the Father. Hippolytus writes that Callistus, after Zephyrinus died, excommunicated Sabellius as not holding orthodox opinions.
+- Claim: Tertullian writes that Praxeas did a twofold service for the devil at Rome: he drove away prophecy and brought in heresy, a teaching the church condemns, and he put the Paraclete, the Spirit as Helper, to flight and crucified the Father. Hippolytus writes that Callistus, after Zephyrinus died, excommunicated Sabellius as not holding orthodox opinions.
 - Reference: Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51054-51057; Hippolytus, Refutation IX.7, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13808-13819
-- Note on the card: The census entry on Modalist Monarchianism names Noetus of Smyrna and Praxeas; Tertullian and Hippolytus are its held witnesses here. Both writers are opponents. Hippolytus says in the same passage that Callistus acted from apprehension of him, and to clear himself of the charge of holding strange opinions (line 13819). Heresy is Tertullian's word for a chosen teaching, from the Greek for a choice (Prescription Against Heretics 6, lines 20274-20279).
+- Note on the card: Tertullian and Hippolytus both wrote against these teachers. Both writers are opponents. Hippolytus says in the same passage that Callistus acted from apprehension of him, and to clear himself of the charge of holding strange opinions (line 13819). Heresy is Tertullian's word for a chosen teaching, from the Greek for a choice (Prescription Against Heretics 6, lines 20274-20279).
 - Evidence:
   - Tertullian, Against Praxeas 1 | cic/texts/anf03_tertullian.xml | lines 51054-51057 | "Praxeas did a twofold service for the devil at Rome"
   - Tertullian, Against Praxeas 1 | cic/texts/anf03_tertullian.xml | lines 51054-51057 | "he put to flight the Paraclete, and he crucified the Father"
   - Hippolytus IX.7 | cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml | lines 13808-13819 | "after the death of Zephyrinus"
   - Hippolytus IX.7 | cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml | lines 13808-13819 | "he excommunicated Sabellius, as not entertaining orthodox opinions"
 
-### Period 4. From 216, in Babylonia: Mani is born, receives his revelations, writes his scriptures and is put to death by a Persian king
+### Period 4. From about 216, in Babylonia: Mani is born, writes his books, and dies at a Persian king's order or in his prison, as the accounts differ
 
 Witness named at the head: Al-Biruni, about 1000, from Mani's own book and from other Manichaeans. Ibn al-Nadim, in the 900s, giving Mani's own account and what the Manichaeans said. Both wrote long after Mani. One account of his death comes from a Christian writer, cited by Biruni
 
@@ -274,7 +274,7 @@ Witness named at the head: Al-Biruni, about 1000, from Mani's own book and from 
 
 **Line 22.** (date unknown)
 
-- Claim: Biruni cites a Christian writer, Jibra'il, son of Nuh, who says that one of Mani's pupils wrote a book telling Mani's fate. Mani was put in prison because of a relative of the king, it says, and chained there until he died. The Fihrist says he was killed under Bahram and hung in two halves at two gates of the city, and that others say he died in prison.
+- Claim: Biruni cites a Christian writer, Jibra'il, son of Nuh, who says that one of Mani's pupils wrote a book telling Mani's fate. Mani had promised, it says, to cure a relative of the king who was thought possessed by the devil, and when he could not, he was chained hand and foot and died in prison. The Fihrist says he was killed under Bahram and hung in two halves at two gates of the city, and that others say he died in prison.
 - Reference: al-Biruni, Chronology of Ancient Nations, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 29130-29138; Ibn al-Nadim, Fihrist, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 5112-5127
 - Note on the card: The accounts of his death differ, and the card keeps each in its witness's voice.
 - Evidence:
@@ -296,7 +296,7 @@ Witness named at the head: Al-Biruni, about 1000, from Mani's own book and from 
 
 ### Period 5. From 250: Marcionites die in the persecutions, and Cyprian answers a letter about their baptism
 
-Witness named at the head: The Acts of Pionius, written by people who were present. Eusebius of Caesarea. Cyprian of Carthage, an opponent
+Witness named at the head: The Acts of Pionius, written by people of his own time. Eusebius of Caesarea. Cyprian of Carthage, an opponent
 
 **Line 24.** (250, in the second consulship of the emperor Decius)
 
@@ -326,7 +326,7 @@ Witness named at the head: The Acts of Pionius, written by people who were prese
 
 **Line 26.** (on the eleventh day of the month Audynaeus, in January, so 309 or 310)
 
-- Claim: At Caesarea in Palestine, Peter, an ascetic, a man of strict self-denial, also called Apselamus, refuses the judge's many pleas to spare himself, and is burned. Asclepius, supposed to be a bishop of the sect of Marcion, ends his life on the same pyre. Eusebius says he had zeal for religion, as he thought, but not according to knowledge.
+- Claim: At Caesarea in Palestine, Peter, an ascetic, a man of strict self-denial, also called Apselamus, refuses the judge's many pleas to spare himself, and is burned. Asclepius, whom Eusebius calls supposed to be a bishop of the sect of Marcion, ends his life on the same pyre. Eusebius says he had zeal for religion, as he thought, but not according to knowledge.
 - Reference: Eusebius, Martyrs of Palestine 10.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47043-47058; the persecution begins in the nineteenth year of Diocletian, line 45893; the year is worked out from Eusebius's sixth year of the persecution, line 46751, and its seventh year complete, line 47406, counting Diocletian's reign from 284
 - Note on the card: Both hedges are Eusebius's own. The persecution starts in the nineteenth year of Diocletian, counted from 284, so in 303. Peter dies after the sixth year of it has begun and before the seventh is complete, so in 309 or 310.
 - Evidence:
@@ -342,7 +342,7 @@ Witness named at the head: The Acts of Pionius, written by people who were prese
 
 ### Period 6. From the 310s to 381: Arius is condemned at Nicaea, a new creed follows at Ariminum and Constantinople, and the councils name the groups that remain
 
-Witness named at the head: Arius and Eunomius in their own words. Church historians of the 400s, Socrates, Sozomen and Theodoret, who wrote against these groups or about them. The councils and the emperors' laws, in their own words. Newman, an expert, for the whole sweep
+Witness named at the head: Arius and Eunomius in their own words. Church historians of the 400s, Socrates, Sozomen and Theodoret, who wrote against these groups or about them. Basil of Caesarea and Gregory of Nazianzus, their opponents. The councils and the emperors' laws, in their own words. Newman, an expert, for the whole sweep
 
 **Line 27.** (325 to 381, as Newman reckons it) [confidence: Dominant Modern Reconstruction]
 
@@ -359,7 +359,7 @@ Witness named at the head: Arius and Eunomius in their own words. Church histori
 
 **Line 28.** (date unknown)
 
-- Claim: Arius writes to Eusebius of Nicomedia that he and his friends are driven out of their city. He says the Son is not unbegotten, nor any part of the unbegotten, and that by his own will and counsel he subsisted before time and before ages, as perfect God, only begotten and unchangeable. Before he was begotten, or created, or purposed, or established, Arius writes, he was not.
+- Claim: Arius writes to Eusebius of Nicomedia that his bishop, Alexander, has driven him and his friends out of the city, because they do not agree with what Alexander preaches. He says the Son is not unbegotten, nor any part of the unbegotten, and that by his own will and counsel he subsisted before time and before ages, as perfect God, only begotten and unchangeable. Before he was begotten, or created, or purposed, or established, Arius writes, he was not.
 - Reference: Arius, Letter to Eusebius of Nicomedia, in Theodoret, Church History I, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 6005-6066
 - Note on the card: Arius's own words, kept by Theodoret, who wrote against him. The letter carries no date in the print. He calls Eusebius his fellow-Lucianist, a fellow pupil of Lucian of Antioch (lines 6063-6065).
 - Evidence:
@@ -425,7 +425,7 @@ Witness named at the head: Arius and Eunomius in their own words. Church histori
 
 **Line 34.** (date unknown)
 
-- Claim: Basil of Caesarea writes that his opponents, whom the census calls Pneumatomachi, from the Greek for those who fight the Spirit, say it is not permissible for the Holy Spirit to be ranked with the Father and Son, on account of the difference of his nature and the inferiority of his dignity.
+- Claim: Basil of Caesarea writes that his opponents, known as the Pneumatomachi, from the Greek for those who fight the Spirit, say it is not permissible for the Holy Spirit to be ranked with the Father and Son, on account of the difference of his nature and the inferiority of his dignity.
 - Reference: Basil of Caesarea, On the Holy Spirit 10 (section 24), cic/texts/npnf208_basil-letters-select-works.xml lines 10554-10558
 - Note on the card: The only account held of the Spirit-fighters' view is that of their opponent, Basil. The census calls this group Pneumatomachian, from the Greek for those who fight the Spirit.
 - Evidence:
@@ -483,7 +483,7 @@ Witness named at the head: Auxentius of Durostorum, Ulfila's own pupil and a bis
 
 **Line 39.** (in the time of the emperor Constantius, date unknown)
 
-- Claim: Auxentius writes that a persecution of the Christians was stirred up among the Goths by a judge. After seven years of it, he writes, Ulfila with a great people of confessors was driven out of the barbarian land, and was honorably received on Roman soil in the time of the emperor Constantius. As God freed his people through Moses, Auxentius says, so he freed these confessors and made them cross the Danube.
+- Claim: Auxentius writes that a persecution of the Christians was stirred up among the Goths by a judge. After many servants and handmaids of Christ had died as martyrs, he writes, and when Ulfila had been bishop for only seven years, he and a great people of confessors were driven out of the barbarian land, and were honorably received on Roman soil in the time of the emperor Constantius. As God freed his people through Moses, Auxentius says, so he freed these confessors and made them cross the Danube.
 - Reference: Auxentius of Durostorum, Letter, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15261-15277
 - Note on the card: The persecution and the crossing are told by the church's own bishop, in praise of his teacher. No year is given in the letter.
 - Evidence:
@@ -495,7 +495,7 @@ Witness named at the head: Auxentius of Durostorum, Ulfila's own pupil and a bis
 
 **Line 40.** (date unknown)
 
-- Claim: Auxentius writes that Ulfila taught that the Son is like the Father, according to the divine Scriptures; the census calls the churches that held this Homoian, from the Greek for like. He taught that God the Father alone is unbegotten, and that the Son is God only-begotten, created and begotten by the Father alone, by his will and power. The Holy Spirit, in his teaching, was made through the Son, as a third in order. Auxentius lists what the Spirit is: an enlightener and sanctifier, a teacher and guide, a helper and intercessor. The Spirit, he writes, cannot be called God or Lord.
+- Claim: Auxentius writes that Ulfila taught that the Son is like the Father, according to the divine Scriptures; churches that held this are called Homoian, from the Greek for like. He taught that God the Father alone is unbegotten, and that the Son is God only-begotten, created and begotten by the Father alone, by his will and power. The Holy Spirit, in his teaching, was made through the Son, as a third in order. Auxentius lists what the Spirit is: an enlightener and sanctifier, a teacher and guide, a helper and intercessor. The Spirit, he writes, cannot be called God or Lord.
 - Reference: Auxentius of Durostorum, Letter, cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt lines 15120-15128, 15171-15176, 15188-15200
 - Note on the card: Auxentius is describing his teacher's teaching and speaks for his church. The words about the Spirit are the print's, with its damaged letters.
 - Evidence:
@@ -524,7 +524,7 @@ Witness named at the head: Auxentius of Durostorum, Ulfila's own pupil and a bis
 
 ### Period 8. From the 300s to about 1000: The Manichaeans are answered in the West and found in Asia
 
-Witness named at the head: Augustine of Hippo, a former hearer of the Manichaeans who wrote against them. Al-Biruni, about 1000. The Manichaeans' own confession prayer, found among the manuscripts of a Chinese cave library in 1907
+Witness named at the head: Augustine of Hippo, a former hearer of the Manichaeans who wrote against them. Al-Biruni, about 1000. The Manichaeans' own confession prayer, kept in a Chinese cave library, part of which M. A. Stein acquired in 1907
 
 **Line 42.** (date unknown)
 
@@ -544,10 +544,10 @@ Witness named at the head: Augustine of Hippo, a former hearer of the Manichaean
 - Evidence:
   - Biruni, Chronology | cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt | lines 29144-29148 | "most of the eastern Turks, of the people of China and Thibet and some of the Hindus, adhere still to his law and doctrine"
 
-**Line 44.** (copied before the 1000s; found and bought in 1907)
+**Line 44.** (date unknown; acquired by Stein in 1907)
 
-- Claim: A Manichaean confession prayer for Hearers, the lay followers, is among the manuscripts of a library found by a Chinese priest in a Buddhist cave temple near Dunhuang. M. A. Stein acquired part of that library in 1907. In the prayer, the Hearers say they have become unwise and void of understanding, and have sinned and erred against the root of all bright spirits.
-- Reference: A. von Le Coq, Dr. Stein's Turkish Khuastuanift, Journal of the Royal Asiatic Society (1911), cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt lines 15395-15401, 15632-15640
+- Claim: A Manichaean confession prayer for Hearers, the lay followers, is among the manuscripts of a library found by a Chinese priest in a Buddhist cave temple near Dunhuang. M. A. Stein acquired part of that library in 1907. The prayer speaks to God of a time when the demon may have led the Hearers' thoughts astray, so that they became unwise and void of understanding and sinned and erred against the root of all bright spirits.
+- Reference: A. von Le Coq, Dr. Stein's Turkish Khuastuanift, Journal of the Royal Asiatic Society (1911), cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt lines 15395-15401, 15626-15640
 - Note on the card: The prayer is the Hearers' own text. The English is Le Coq's rendering of 1911, from a Turkish copy in Manichaean letters. The date of the copy is not stated in the cited lines, so the card gives only the year it was acquired.
 - Evidence:
   - Le Coq, introduction | cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt | lines 15395-15401 | "the partial acquisition in 1907 of an ancient library discovered, by a Chinese priest, in one of the Buddhist cave temples"
@@ -555,15 +555,15 @@ Witness named at the head: Augustine of Hippo, a former hearer of the Manichaean
   - Khuastuanift, English rendering | cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt | lines 15632-15640 | "we should have sinned and erred against the foun"
   - Khuastuanift, English rendering | cic/texts/manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt | lines 15632-15642 | "dation and the root of all bright spirits"
 
-### Period 9. From the 420s to 589: Homoian churches serve the Goths and Vandals, until the Gothic kings take the faith of Rome
+### Period 9. From the 420s to 589: Homoian churches serve the Goths and Vandals, until the Gothic king and bishops in Spain take the catholic faith
 
-Witness named at the head: Maximinus, a Homoian bishop, in his own words. Procopius and Gregory of Tours, who wrote about them from outside. The Gothic bishops at Toledo, who wrote in 589 as men leaving it. Gwatkin, an expert, for the whole sweep
+Witness named at the head: Maximinus, a Homoian bishop, in his own words. Procopius, who wrote about them from outside. The Gothic bishops at Toledo, who wrote in 589 as men leaving it. Gwatkin, an expert, for the whole sweep
 
 **Line 45.** (about 427 or 428)
 
 - Claim: Maximinus, a Homoian bishop who came to Africa with the Goths, answers Augustine, bishop of Hippo, that he holds the faith set out and signed by three hundred and thirty bishops at Ariminum.
 - Reference: Collatio of Augustine with Maximinus, in Migne, Patrologia Latina 42, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 54500-54503, with the editors' admonition on its date, lines 54397-54398, 54419-54422
-- Note on the card: The date is the editors' (the Maurists, 1600s). Possidius, Augustine's pupil, names Maximinus and the Goths. The words are Maximinus's own.
+- Note on the card: Possidius, Augustine's companion and biographer, tells of the meeting at Hippo; he gives no year. Possidius, Augustine's pupil, names Maximinus and the Goths. The words are Maximinus's own.
 - Evidence:
   - Collatio cum Maximino 1 | cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt | lines 54500-54503 | "teneo fidem que Arimini"
   - Collatio cum Maximino 1 | cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt | lines 54500-54503 | "a trecentis et triginta episcopis"
@@ -573,7 +573,7 @@ Witness named at the head: Maximinus, a Homoian bishop, in his own words. Procop
 **Line 46.** (533, when the emperor's expedition came to Libya)
 
 - Claim: Procopius writes that when the emperor's expedition had come to Libya, the priests of the Arians fled, while the Christians who conform to the orthodox faith came to the temple of Cyprian. Later, he says, there were in the Roman army not fewer than a thousand soldiers of the Arian faith, most of them barbarians. They were shut out of all sacraments, he writes, because the emperor Justinian did not allow any Christian outside the orthodox faith to receive baptism or any other sacrament. At Easter they were unable to baptize their own children.
-- Reference: Procopius, History of the Wars, Vandalic War III.21 and IV.14, cic/texts/procopius_wars-3-4-vandalic_dewing1916.txt lines 2225-2236, 4262-4271
+- Reference: Procopius, History of the Wars, Vandalic War III.21 and IV.14, cic/texts/procopius_wars-3-4-vandalic_dewing1916.txt lines 1366, 2225-2236, 4262-4273
 - Note on the card: Procopius wrote from the imperial side. The year 533 is Widely Accepted for the emperor's expedition to Libya; the cited lines do not state it. The second part is from his account of a later mutiny, and the print gives no year there.
 - Evidence:
   - Procopius, Wars III.21 | cic/texts/procopius_wars-3-4-vandalic_dewing1916.txt | lines 2225-2236 | "when the emperor's expedition had come to Libya"
@@ -603,15 +603,15 @@ Witness named at the head: Maximinus, a Homoian bishop, in his own words. Procop
 
 - Claim: Gwatkin, in Studies of Arianism, summarizes that even when Theodosius put an end to Arianism as a political power inside the Empire, it fell back upon its converts among the northern nations. It was far from hopeless, he says, until the fall of the Gothic power in Aquitaine in 507 and in Italy in 553, and the long contest ended only with the conversion of the Visigoths and Lombards at the end of the sixth century.
 - Reference: Henry Melvill Gwatkin, Studies of Arianism (Cambridge, 1882), ch. I, p. 2; read in the archive.org scan studiesofarianis0000gwat, not yet held in cic/texts
-- Note on the card: Gwatkin is labelled expert; his stance is not verified. His book calls Arianism a heresy and a step back, and the card does not use those judgments. The edition read is the first, of 1882; the second, of 1900, was not opened.
+- Note on the card: Gwatkin is labelled expert; he writes against Arianism, which he calls a clear step back to heathenism (p. 3). His book calls Arianism a heresy and a step back, and the card does not use those judgments. The edition read is the first, of 1882; the second, of 1900, was not opened.
 - Evidence:
   - Gwatkin, ch. I, p. 2 | archive.org scan, studiesofarianis0000gwat.clean | lines 1655-1672 | "it was able to fall back upon its converts among the northern nations"
   - Gwatkin, ch. I, p. 2 | archive.org scan, studiesofarianis0000gwat.clean | lines 1655-1672 | "till the fall of the Gothic power in Aquitaine (507) and Italy (553)"
   - Gwatkin, ch. I, p. 2 | archive.org scan, studiesofarianis0000gwat.clean | lines 1655-1672 | "ended only by the conversion of the Visigoths and Lombards at the end of the sixth century"
 
-### Period 10. From the 900s to 1309: The Bogomils in the Balkans and the Cathars in the West are answered by emperors, popes and inquisitors
+### Period 10. From the 900s to 1309: The Bogomils are answered by an emperor, and the Cathars by a council and an inquisitor
 
-Witness named at the head: Euthymios Zigabenos, a monk at the court of the emperor Alexios, writing against the Bogomils. A letter of Everwin of Steinfeld, printed by Rački in 1869. The Third Lateran Council. Bernard Gui, an inquisitor, writing against the Cathars. All hostile. No Bogomil or Cathar writing is held
+Witness named at the head: Euthymios Zigabenos, a monk at the court of the emperor Alexios, writing against the Bogomils. The Third Lateran Council. Bernard Gui, an inquisitor, writing against those he calls the Manichaeans of modern times. All hostile. No Bogomil or Cathar writing is held
 
 **Line 49.** (in the reign of the emperor Alexios, date unknown)
 
@@ -637,7 +637,7 @@ Witness named at the head: Euthymios Zigabenos, a monk at the court of the emper
 
 **Line 51.** (in the reign of the emperor Alexios, date unknown)
 
-- Claim: Euthymios writes that, after the magistrates, civil and church, were called together, a sentence was passed that Basil be burned with fire, and that Basil was now burned. He writes that Basil had taught for more than forty years and had himself learned the teachings over fifteen years.
+- Claim: Euthymios writes that the emperor, finding that Basil would at one moment pretend to repent and at the next go back to his teaching, called together all the magistrates, civil and church, and sentenced him to be burned, and that Basil was now burned. He writes that Basil had taught for more than forty years and had himself learned the teachings over fifteen years.
 - Reference: Euthymios Zigabenos, Panoplia dogmatica, title 23, cic/texts/euthymios-zigabenos_narratio-de-bogomilis-grc-lat_gieseler1842.txt lines 2605-2612
 - Note on the card: A hostile witness. The Latin sentence is cut by the Greek, so who passed the sentence is not on the cited lines; Euthymios names the emperor as the one who had the leader sought out (lines 437-441).
 - Evidence:
@@ -673,7 +673,7 @@ Witness named at the head: Euthymios Zigabenos, a monk at the court of the emper
 
 ### Period 11. From 1546 to 1660: Antitrinitarian churches form in Transylvania and Poland, and Geneva burns Servetus
 
-Witness named at the head: John Calvin, who wrote about Servetus as his opponent. The Geneva council's own register. The Unitarian Church of Hungary, in its own account of 1907. The Racovian Catechism of the Polish Brethren. Wilbur, a Unitarian minister and scholar, for the whole sweep
+Witness named at the head: The Geneva council's own register. The Unitarian Church of Hungary, in its own account of 1907. The Racovian Catechism of the Polish Brethren. Wilbur, a Unitarian minister and scholar, for the whole sweep
 
 **Line 54.** (27 October 1553)
 
@@ -701,7 +701,7 @@ Witness named at the head: John Calvin, who wrote about Servetus as his opponent
 
 **Line 56.** (1605) [confidence: Dominant Modern Reconstruction]
 
-- Claim: Wilbur, in Our Unitarian Heritage, summarizes that the Racovian Catechism, finished after the death of Faustus Socinus, a teacher of the Polish Brethren, by his pupils, was published in Polish in 1605 at Rakow, in Latin Racovia. In his words it stayed in print for more than two centuries and was answered or attacked numberless times by orthodox theologians.
+- Claim: Wilbur, in Our Unitarian Heritage, summarizes that the Racovian Catechism, begun by Faustus Socinus and finished by others after his death, was published in Polish in 1605 at Rakow, in Latin Racovia. In his words it stayed in print for more than two centuries and was answered or attacked numberless times by orthodox theologians.
 - Reference: Earl Morse Wilbur, Our Unitarian Heritage (Boston, 1925), ch. on Socinianism, p. 159; read in the archive.org scan ourunitarianheri00wilb, not yet held in cic/texts
 - Note on the card: Wilbur is labelled inside: a Unitarian minister and scholar, who wrote for young people of his church. The words orthodox theologians are his. Racovian is the Latin name of Rakow, the town where the Polish Brethren printed.
 - Evidence:
@@ -789,7 +789,7 @@ Witness named at the head: The Shakers, the Universalists and the Unitarians in 
 
 **Line 63.** (1770) [confidence: Dominant Modern Reconstruction]
 
-- Claim: Eddy, in Universalism in America, summarizes that John Murray came to America in 1770 to lose himself in the wilds of the New World and pass the rest of his days in obscurity. Murray was born in Alton, England, in 1741, Eddy writes, of religious parents who were both high Calvinists, and was brought up in a rigid manner.
+- Claim: Eddy, in Universalism in America, summarizes that John Murray, a preacher who had become a Universalist in England, came to America in 1770 to lose himself in the American wilds and pass the rest of his days in obscurity. Murray was born in Alton, England, in 1741, Eddy writes, of religious parents who were both high Calvinists, and was brought up in a rigid manner.
 - Reference: Richard Eddy, Universalism in America: A History, vol. 1 (Boston, Universalist Publishing House, 1886; preface dated October 1884), ch. II, pp. 105-106; read in the archive.org scan universalisminam01eddy, not yet held in cic/texts
 - Note on the card: Eddy is labelled inside: a Universalist minister and standing clerk of the General Convention. The scan's title page gives 1886 (line 46 of the scan text); the preface is dated October 1884 (line 141).
 - Evidence:
@@ -933,13 +933,13 @@ Option A: a tradition or person is listed only where a held source, an approved 
 - **Tradition `valentinian-and-other-gnostic-christianities`** (from about 140, from Hyginus's time). Irenaeus wrote Against Heresies against the disciples of Ptolemy, whose school he calls a bud from that of Valentinus. Mead summarizes that the influence of Valentinus spread from Egypt to Syria, Asia Minor, Mesopotamia, Rome, Gaul and Spain.
   - Reference: Irenaeus I preface (timeline, late 2nd century); Mead, p. 289 (Dominant Modern Reconstruction); links tertullian-s-voice--valentinian-and-other-gnostic-christianities, greek-apologists-second-century--valentinian-and-other-gnostic-christianities, post-apostolic-house-church--valentinian-and-other-gnostic-christianities (Documented)
   - Census links read: tertullian-s-voice--valentinian-and-other-gnostic-christianities: argued against, Documented; greek-apologists-second-century--valentinian-and-other-gnostic-christianities: argued against, Documented; post-apostolic-house-church--valentinian-and-other-gnostic-christianities: argued against, Documented
-- **Tradition `marcion-marcionism`** (from about 140 to about 374 or 375). Justin, Irenaeus, Tertullian, Rhodon, Bardaisan, Ephrem and Cyprian all wrote against Marcion's followers. Harnack summarizes that the spread of Marcion's church in all the provinces of the empire is known from the many writings against it composed between 150 and 200. Epiphanius still finds it in Rome, Italy, Egypt, Palestine, Arabia, Syria, Cyprus, the Thebaid and Persia in about 374 or 375.
-  - Reference: Harnack, p. 244 (Dominant Modern Reconstruction); Epiphanius, Panarion 42.1 (legacy); links tertullian-s-voice--marcion-marcionism, greek-apologists-second-century--marcion-marcionism, syriac-edessa-nisibis--marcion-marcionism, bardaisanite-current--marcion-marcionism (Documented)
+- **Tradition `marcion-marcionism`** (from about 140 to about 374 or 375). Justin, Irenaeus, Tertullian, Rhodon, Bardaisan and Cyprian all wrote against Marcion's followers. Harnack summarizes that the spread of Marcion's church in all the provinces of the empire is known from the many writings against it composed between 150 and 200. Epiphanius still finds it in Rome, Italy, Egypt, Palestine, Arabia, Syria, Cyprus, the Thebaid and Persia in about 374 or 375.
+  - Reference: Harnack, p. 244 (Dominant Modern Reconstruction); Epiphanius, Panarion 42.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 7462-7475; links tertullian-s-voice--marcion-marcionism, greek-apologists-second-century--marcion-marcionism, syriac-edessa-nisibis--marcion-marcionism, bardaisanite-current--marcion-marcionism (Documented)
   - Census links read: tertullian-s-voice--marcion-marcionism: argued against, Documented; greek-apologists-second-century--marcion-marcionism: argued against, Documented; syriac-edessa-nisibis--marcion-marcionism: argued against, Documented; bardaisanite-current--marcion-marcionism: argued against, Documented
 - **Tradition `modalist-monarchianism`** (date unknown; the 200s, in the writings of Tertullian and Hippolytus). Tertullian wrote a book against Praxeas, and Hippolytus writes that Callistus, bishop of Rome, excommunicated Sabellius.
   - Reference: Tertullian, Against Praxeas 1 and Hippolytus, Refutation IX.7 (timeline, late 2nd century and early 3rd); links tertullian-s-voice--modalist-monarchianism, roman-church-third-century--modalist-monarchianism (Documented)
   - Census links read: tertullian-s-voice--modalist-monarchianism: argued against, Documented; roman-church-third-century--modalist-monarchianism: argued against, Documented
-- **Tradition `bardaisanite-current`** (date unknown). Eusebius writes that Bardaisan wrote dialogues against Marcion's followers in Syriac. Ephrem the Syrian answered his hymns with hymns of his own to the same tunes.
+- **Tradition `bardaisanite-current`** (date unknown). Eusebius writes that Bardaisan wrote dialogues against Marcion's followers in Syriac. Theodoret writes that Ephrem the Syrian took the music of the songs of Harmonius, Bardaisan's son, and set it to the church's teaching.
   - Reference: Eusebius IV.30.1 (timeline: Late in the 2nd century and early in the 3rd); link syriac-edessa-nisibis--bardaisanite-current and bardaisanite-current--syriac-edessa-nisibis, influenced (Documented)
   - Census links read: syriac-edessa-nisibis--bardaisanite-current: argued against, Documented; bardaisanite-current--syriac-edessa-nisibis: influenced, Documented
 - **Tradition `manichaeism`** (from 216 to about 1000). Biruni writes that Manichaeism grew under three Persian kings, and that about the year 1000 most of the eastern Turks, of the people of China and Tibet, and some of the Hindus still held Mani's law. The emperors' law of 383 names the Manichaeans. A Hearers' confession prayer from the Dunhuang library survives.
@@ -948,7 +948,7 @@ Option A: a tradition or person is listed only where a held source, an approved 
 - **Tradition `homoian-arian-christianity`** (by 325 to 589). The first council at Nicaea condemned Arius in 325. Newman summarizes that the Arian party was ejected from the Catholic body at Constantinople in 381. Gwatkin summarizes that it fell back on its converts among the northern nations, and that the contest ended only with the conversion of the Visigoths and Lombards at the end of the sixth century. The Third Council of Toledo, in 589, has the Gothic bishops condemn it in their own words.
   - Reference: Newman, ch. I pp. 1-2 and Gwatkin, ch. I p. 2 (Dominant Modern Reconstruction); Nicaea synodal letter, Constantinople canon 1, Toledo III (timeline); links danubian-latin-christianity--homoian-arian-christianity (Widely Accepted), homoian-arian-christianity--gothic-and-vandal-homoian-christianity, imperial-juridical-christianity--homoian-arian-christianity (Documented)
   - Census links read: danubian-latin-christianity--homoian-arian-christianity: gave rise to, Widely Accepted; homoian-arian-christianity--gothic-and-vandal-homoian-christianity: gave rise to, Documented; imperial-juridical-christianity--homoian-arian-christianity: argued against, Documented
-- **Tradition `anomoean-eunomian-christianity`** (from 360 to the laws of 381 and 383). An assembly at Constantinople deposed Aetius in 360, Eunomius separated from Eudoxius to hold assemblies of his own, Gregory of Nyssa wrote a long book against Eunomius, and the council of 381 and the laws of 381 and 383 named the Eunomians.
+- **Tradition `anomoean-eunomian-christianity`** (from 360 to the laws of 381 and 383). An assembly at Constantinople deposed Aetius in 360, Eunomius separated from Eudoxius to hold assemblies of his own, Gregory of Nyssa wrote a reply to Eunomius, and the council of 381 and the laws of 381 and 383 named the Eunomians.
   - Reference: Sozomen IV.24, Socrates IV.13, the councils and laws (timeline: From the 310s to 381); links cappadocian-nicene-pastoral-monastic-tradition--anomoean-eunomian-christianity, imperial-juridical-christianity--anomoean-eunomian-christianity, anomoean-eunomian-christianity--homoian-arian-christianity (Documented)
   - Census links read: cappadocian-nicene-pastoral-monastic-tradition--anomoean-eunomian-christianity: argued against, Documented; imperial-juridical-christianity--anomoean-eunomian-christianity: argued against, Documented; anomoean-eunomian-christianity--homoian-arian-christianity: broke with, Documented
 - **Tradition `pneumatomachian-current`** (by 381). Basil of Caesarea wrote On the Holy Spirit against those who say the Spirit may not be ranked with the Father and the Son, Gregory of Nyssa wrote against the followers of Macedonius, and Ulfila went to Constantinople to dispute with the Pneumatomachi. The council of 381 named them in its first canon.
@@ -960,13 +960,13 @@ Option A: a tradition or person is listed only where a held source, an approved 
 - **Tradition `gothic-and-vandal-homoian-christianity`** (from 360 to 589). Ulfila of the Goths assented to the creed of 360. Auxentius, his pupil, wrote down his teaching. A Homoian bishop, Maximinus, came to Africa with the Goths in about 427 or 428. The Gothic bishops condemned the old faith at Toledo in 589. Gwatkin summarizes that it fell back on its converts among the northern nations.
   - Reference: Socrates II.41; Auxentius, Letter; Collatio cum Maximino; Toledo III (timeline); Gwatkin, ch. I p. 2 (Dominant Modern Reconstruction); links homoian-arian-christianity--gothic-and-vandal-homoian-christianity, merovingian-gallic-christianity--gothic-and-vandal-homoian-christianity, byzantine-imperial-church-justinianic--gothic-and-vandal-homoian-christianity, nicene-visigothic-iberia--gothic-and-vandal-homoian-christianity (Documented)
   - Census links read: homoian-arian-christianity--gothic-and-vandal-homoian-christianity: gave rise to, Documented; merovingian-gallic-christianity--gothic-and-vandal-homoian-christianity: argued against, Documented; byzantine-imperial-church-justinianic--gothic-and-vandal-homoian-christianity: argued against, Documented; nicene-visigothic-iberia--gothic-and-vandal-homoian-christianity: argued against, Documented
-- **Tradition `bogomils`** (date unknown; in the reign of the emperor Alexios in Euthymios's account). Euthymios Zigabenos wrote against the Bogomils at the emperor's order, after their leader Basil was found out and burned. The census links the Bogomils to the later Balkan Bogomils (Dominant Modern Reconstruction) and to the Cathars (Contested).
+- **Tradition `bogomils`** (date unknown; in the reign of the emperor Alexios in Euthymios's account). Euthymios Zigabenos wrote against the Bogomils at the emperor's order, after their leader Basil was found out and burned. The tree links the Bogomils to the later Balkan Bogomils as a modern reconstruction, and to the Cathars as a contested link.
   - Reference: Euthymios, Panoplia XXIII (timeline: From the 900s to 1309); links bogomils--balkan-bogomil-continuation (Dominant Modern Reconstruction) and balkan-bogomil-continuation--cathars-albigensians (Contested)
   - Census links read: bogomils--balkan-bogomil-continuation: continued as, Dominant Modern Reconstruction; balkan-bogomil-continuation--cathars-albigensians: influenced, Contested
 - **Tradition `cathars-albigensians`** (from 1179 to Gui's letter of 1309). The Third Lateran Council named the Cathars in 1179 and put their defenders under anathema. Bernard Gui, an inquisitor, signed a letter in 1309 that his handbook prints, and the handbook has a chapter on the errors of the Manichaeans of modern times.
   - Reference: Third Lateran Council, canon 27; Bernard Gui, Practica (timeline: From the 900s to 1309); links the-dominican-order--cathars-albigensians, latin-papal-church-gregorian--cathars-albigensians (Documented)
   - Census links read: the-dominican-order--cathars-albigensians: argued against, Documented; latin-papal-church-gregorian--cathars-albigensians: argued against, Documented
-- **Tradition `anti-trinitarian-currents-servetus-polish-brethr`** (from 1546 to 1660). Geneva burned Servetus on 27 October 1553. The Racovian Catechism of the Polish Brethren was published in 1605, in Wilbur's account, and the Diet banished the Socinians by July 10, 1660. The census links these currents to the Remonstrants and to American Unitarians as Inferential-Thin.
+- **Tradition `anti-trinitarian-currents-servetus-polish-brethr`** (from 1546 to 1660). Geneva burned Servetus on 27 October 1553. The Racovian Catechism of the Polish Brethren was published in 1605, in Wilbur's account, and the Diet banished the Socinians by July 10, 1660. The tree links these currents to the Remonstrants and to the American Unitarians, on thin evidence.
   - Reference: Calvini Opera 8; Wilbur, pp. 159, 175-176 (Dominant Modern Reconstruction) (timeline: From 1546 to 1660); links the-reformed-cities-zurich-and-geneva--anti-trinitarian-currents-servetus-polish-brethr (Documented), anti-trinitarian-currents-servetus-polish-brethr--early-american-unitarians-universalists (Inferential-Thin)
   - Census links read: the-reformed-cities-zurich-and-geneva--anti-trinitarian-currents-servetus-polish-brethr: argued against, Documented; anti-trinitarian-currents-servetus-polish-brethr--early-american-unitarians-universalists: influenced, Inferential-Thin
 - **Tradition `transylvanian-unitarian-church-1660-1906`** (from 1566 to 1907). The Unitarian Church of Hungary, in its own account of 1907, names Francis David as its founder, dates its legal standing to 1568 and 1571, and gives its first principle as God, One in person and One in substance.
@@ -981,7 +981,7 @@ Option A: a tradition or person is listed only where a held source, an approved 
 - **Tradition `american-unitarianism-universalism-consolidations`** (from 1803 to 1903). The Universalist church marked the hundredth year of its Winchester Profession in 1903 with a book that calls its people the spiritual descendants of the Winchester fathers.
   - Reference: Winchester Centennial, introduction (lines 211-220); link early-american-unitarians-universalists--american-unitarianism-universalism-consolidations, continued as (Documented)
   - Census links read: early-american-unitarians-universalists--american-unitarianism-universalism-consolidations: continued as, Documented
-- **Tradition `shakers`** (from about 1747). The Shakers' own Testimony of 1810 traces their work to Bolton and Manchester about 1747, among people who had left the Quakers, and calls Ann Lee their spiritual Mother. The census links them to the Quakers and to the French prophets.
+- **Tradition `shakers`** (from about 1747). The Shakers' own Testimony of 1810 traces their work to Bolton and Manchester about 1747, among people who had left the Quakers, and calls Ann Lee their spiritual Mother. The tree links them to the Quakers and to the French prophets.
   - Reference: Youngs, Testimony (timeline: From about 1747 to 1819); links the-quakers-religious-society-of-friends--shakers, camisard-prophetism--shakers (Documented)
   - Census links read: the-quakers-religious-society-of-friends--shakers: gave rise to, Documented; camisard-prophetism--shakers: influenced, Documented
 - **Tradition `swedenborgian-new-church`** (date unknown). Priestley wrote open letters to the New Jerusalem Church at Birmingham, and Hindmarsh of the New Church answered him in letters in 1792.
@@ -1064,7 +1064,7 @@ Census living-evidence text read for the first legacy line:
 
 ## uncertain
 
-- Who speaks for the river. No church or historian speaks for all of it, and the census's Non-Nicene Traditions are many separate movements. The card labels each voice. Inside voices are the Gothic church (Auxentius), the Unitarian Church of Hungary (its 1907 account), the Universalist Profession of 1803, the Latter-day Saints' Doctrine and Covenants, Noyes, Russell, Thomas and Eddy for their own groups, and Wilbur and Eddy as historians. Mead is inside by sympathy. Harnack, Newman and Gwatkin are experts.
+- Who speaks for the river. No church or historian speaks for all of it, and its movements are many and separate. The card labels each voice. Inside voices are the Gothic church (Auxentius), the Unitarian Church of Hungary (its 1907 account), the Universalist Profession of 1803, the Latter-day Saints' Doctrine and Covenants, Noyes, Russell, Thomas and Mary Baker Eddy for their own groups, and Wilbur and Richard Eddy as historians. Mead is inside by sympathy. Harnack, Newman and Gwatkin are experts.
 - The earliest groups in their own words. For Marcion's churches, the school of Valentinus, the Manichaeans of the West, the Bogomils, the Cathars and the Apollinarians, what is held comes from people who argued against them. Only a few of their own words are held: a letter of Valentinus kept by Clement, a letter of Ptolemy kept by Epiphanius, the creeds of Arius and Eunomius, a Manichaean confession prayer, and Mani's own account as Biruni gives it.
 - How the first teachers left the church. Only Tertullian, an opponent, gives a reason for Valentinus: he had hoped to become a bishop. He names no city, year or rival. Irenaeus tells of no break.
 - When Marcion and Valentinus were at Rome. Irenaeus puts Valentinus under Hyginus to Anicetus and Marcion under Anicetus. Tertullian puts both in the church of Rome under Eleutherus, a later bishop.
@@ -1075,12 +1075,12 @@ Census living-evidence text read for the first legacy line:
 - How Mani died. Biruni gives two accounts, that he was flayed and that he died in prison. The Fihrist says he was hung in two halves, and that others say he died in prison. Alexander of Lycopolis says only that Mani was put to death after offending Sapor.
 - Which king ruled when Mani died. Biruni names Bahram, son of Hurmuz. The Fihrist's printed text names Bahram, son of Shapur. Alexander says Mani lived when Valerian was emperor.
 - Mani's age at his first revelation. The Fihrist says he had completed his twelfth year. Biruni says it was his thirteenth year.
-- What the Pneumatomachi and Apollinaris taught. The only words held are those of their opponents, Basil and Gregory of Nazianzus. The census names them as Pneumatomachian and Apollinarian movements.
+- What the Pneumatomachi and Apollinaris taught. The only words held are those of their opponents, Basil and Gregory of Nazianzus.
 - The date of Ulfila's work. Auxentius gives forty years of preaching, seven of them beyond the Danube, and no year. The year of his death is not in the letter. The card gives no date for either.
-- The Cathars. No Cathar writing is held. Bernard Gui's chapter names the Manichaeans of modern times, not the Cathars, and the editor's footnote of 1926 says he means the Cathars of Languedoc. Whether the Bogomils shaped the Cathars is Contested in the census, resting on Rainerius Sacconi, who writes about 1250 that all the Cathar churches came from two, Bulgaria and Dugunthia, and on a Cathar manuscript of the Secret Supper that a note says a bishop brought from Bulgaria.
+- The Cathars. No Cathar writing is held. Bernard Gui's chapter names the Manichaeans of modern times, not the Cathars, and the editor's footnote of 1926 says he means the Cathars of Languedoc. Whether the Bogomils shaped the Cathars is contested on the tree, resting on Rainerius Sacconi, who writes about 1250 that all the Cathar churches came from two, Bulgaria and Dugunthia, and on a Cathar manuscript of the Secret Supper that a note says a bishop brought from Bulgaria.
 - The Bogomils. Cosmas the Priest's sermon, the earliest account, is not held here. Euthymios Zigabenos wrote under the emperor Alexios, long after, and his account of their teaching is an opponent's.
 - The strands after 1906 and the smaller strands. No old source is held and opened for Oneness Pentecostalism, the Iglesia ni Cristo, the Way International, the Unification Church, La Luz del Mundo, Spiritualism and New Thought, or the Branch Davidians. The card says nothing about their teaching and lists in-copyright histories under Modern works. For the Latter-day Saints the held text is the Doctrine and Covenants of 1835 and the History compiled from Joseph Smith's papers, both the church's own.
-- Where historians differ. Mead groups Marcion's movement with a wider Gnostic movement and Harnack describes it as a church of its own. Wilbur says American Unitarianism was largely native to American soil, and Wilbur also traces English Unitarianism to four streams. Newman calls Arianism a heresy, and Gwatkin calls it a step back; the card does not use those judgments.
+- Where historians differ. Mead groups Marcion's movement with a wider Gnostic movement and Harnack describes it as a church of its own. Wilbur says American Unitarianism was largely native to American soil, and Wilbur also traces English Unitarianism to four streams. Newman calls Arianism a heresy, and Gwatkin calls it a step back to heathenism; the card gives such words only as theirs.
 - Dates only modern reckoning gives. About 1000 for Biruni, about 374 or 375 for Epiphanius from his regnal clue, 1785 for King's Chapel from a damaged imprint, 360 for the council at Constantinople, 533 for the expedition to Libya, and 427 or 428 for Maximinus from the editors of the Collatio. Each is marked where it stands.
 
 Evidence: each sentence is built from the lines named in it, in the timeline above.

@@ -1,0 +1,729 @@
+{
+ "id": "river-early-church",
+ "lane": 0,
+ "title": "Early Church",
+ "dates": "From the fire of Rome in 64 to the reign of Justinian",
+ "datesNote": "The map places the river’s first tradition at 70 only to place it. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64, which is Widely Accepted. Its last lines are the reports of Procopius under Justinian. Later dates are worked out from the old sources’ own reigns and consulates, and each working is in its line. The household churches are recorded on the tree as carried on by living churches.",
+ "shortDescription": "The river of the first churches, known as the Early Church, before the other rivers part from it. It carries the household churches, the second-century defenders of the faith, the Ebionites, Montanism and Novatianism.",
+ "timeline": [
+  {
+   "when": "Before the war at Jerusalem, and the fire of Rome in 64",
+   "headline": "James at Jerusalem, the flight to Pella, and Nero’s blame",
+   "witness": "Josephus and Tacitus, outsiders to the church; Eusebius, writing much later, for Pella",
+   "lines": [
+    {
+     "when": "after Festus died, before Albinus came",
+     "text": "Josephus writes that the high priest brings before the judges \"the brother of Jesus, who was called Christ, whose name was James.\" He has them stoned as lawbreakers.",
+     "reference": "Josephus, Antiquities XX.9.1 (Whiston’s English), cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt lines 90998-91013",
+     "note": "Josephus was a Jewish historian outside the church. This is the English of Whiston, printed in 1859."
+    },
+    {
+     "when": "before the war, as Eusebius tells it",
+     "text": "Eusebius writes that a revelation, given to approved men there, commanded the church in Jerusalem to leave the city. It was to live at Pella, a town beyond the Jordan.",
+     "reference": "Eusebius, Church History III.5.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 15291-15296",
+     "note": "Eusebius wrote more than two centuries later. He gives no year."
+    },
+    {
+     "when": "64",
+     "text": "Tacitus writes that Nero, to be rid of the report that he had ordered the fire, blamed a class the crowd called Christians and tortured them.",
+     "reference": "Tacitus, Annals XV.44 (the Church and Brodribb translation, one chapter), cic/texts/tacitus_annals-15-44_church-brodribb1876.txt line 68",
+     "note": "The fire of Rome in 64 is Widely Accepted. Tacitus is a hostile outsider: he calls their faith \"a most mischievous superstition.\"",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "in the reign of Tiberius",
+     "text": "Tacitus says Christus, from whom the name came, was put to death in Tiberius’s reign by the procurator Pontius Pilate.",
+     "reference": "Tacitus, Annals XV.44, cic/texts/tacitus_annals-15-44_church-brodribb1876.txt line 68"
+    },
+    {
+     "when": "in Nero’s time",
+     "text": "Tacitus says a huge crowd was convicted, less for the fire than for \"hatred against mankind.\" Some were torn by dogs, nailed to crosses or burned to light the night.",
+     "reference": "Tacitus, Annals XV.44, cic/texts/tacitus_annals-15-44_church-brodribb1876.txt line 68"
+    }
+   ]
+  },
+  {
+   "when": "From Clement’s time to Pliny’s letter under Trajan",
+   "headline": "Churches held together by letters, bishops and one thanksgiving",
+   "lines": [
+    {
+     "when": "in the time of Clement, bishop of Rome",
+     "text": "The church of Rome writes to Corinth, which has removed some men of good conduct from the ministry. Rome’s letter says men who served blamelessly cannot justly be dismissed.",
+     "reference": "1 Clement 44 and 47, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1932-1943; Irenaeus, Against Heresies III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39823-39836",
+     "note": "Irenaeus, writing later, places the letter in Clement’s time. The letter is written in the name of the church of Rome."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ignatius writes that he is being taken bound from Syria to Rome, hoping \"to fight with beasts\" there.",
+     "reference": "Ignatius, To the Ephesians 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4700-4704",
+     "note": "Eusebius gives his death at Rome as report: \"Report says that he was sent from Syria to Rome, and became food for wild beasts\" (Church History III.36.3, lines 19935-19936)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ignatius writes that the bishop presides in the place of God, the elders in the place of the apostles’ assembly, and the deacons are to be honored. A proper thanksgiving, he says, is one the bishop leads or entrusts to another.",
+     "reference": "Ignatius, To the Magnesians 6 and To the Smyrnaeans 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5851-5856, 8274-8289"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycarp writes to Philippi in his own name and that of the elders with him. He sends the letters of Ignatius that he has, as the Philippians asked.",
+     "reference": "Polycarp, To the Philippians, opening and 13, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3232-3235, 3608-3618",
+     "note": "Polycarp does not call himself bishop in his letter."
+    },
+    {
+     "when": "date unknown",
+     "text": "A short church manual, the Didache, opens on the Two Ways, one of life and one of death. The way of life is to love God, then your neighbor as yourself.",
+     "reference": "Didache 1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12700-12708",
+     "note": "The manual’s writer, date and place are unknown."
+    },
+    {
+     "when": "under Trajan",
+     "text": "Pliny, a Roman governor, writes to the emperor that people of every age and rank are being brought to trial as Christians. He says the \"contagion\" has spread through cities, villages and country districts.",
+     "reference": "Eusebius, Church History III.33, with Pliny’s letter 10.96, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19443-19444, 19449, 19509-19512",
+     "note": "Pliny is a hostile outsider. Eusebius’s chapter heading, \"Trajan forbids the Christians to be sought after,\" names the emperor Pliny wrote to."
+    },
+    {
+     "when": "under Trajan",
+     "text": "Pliny reports what people who left the faith told him. They met on a fixed day before dawn and sang a song to Christ as God. They promised not to steal, rob or commit adultery.",
+     "reference": "Pliny, Letters 10.96, in Eusebius, Church History III.33, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19487-19502"
+    },
+    {
+     "when": "in the first churches, in Duchesne’s account",
+     "text": "Duchesne, in Histoire ancienne de l’Église, summarizes the danger. Travelling teachers ran from church to church posing as apostles or prophets. The answer, he writes, was to strengthen what gave each local church unity and direction.",
+     "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 7, pp. 84-85, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 3154-3155, 3182-3184",
+     "note": "Duchesne’s account. He was a Catholic priest and historian, so this is a Catholic reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "by the middle of the 2nd century, in Duchesne’s account",
+     "text": "Duchesne, in Histoire ancienne de l’Église, writes that by the middle of the second century one bishop at the head of each church was an accepted fact. He names Rome, Lyon, Corinth, Athens and Crete, and sees no sign of a protest.",
+     "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 7, p. 91, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 3394-3399",
+     "note": "Duchesne’s account, a Catholic reading. The old witnesses name church leaders differently (see the open questions).",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From Hadrian to Marcus Aurelius",
+   "headline": "Defenders write to the emperors",
+   "lines": [
+    {
+     "when": "in the reign of Hadrian",
+     "text": "Quadratus addresses a defense of the faith to the emperor Hadrian. Eusebius says many still have the book.",
+     "reference": "Eusebius, Church History IV.3.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 20993-20995, 21048-21050",
+     "note": "Eusebius wrote about two centuries later."
+    },
+    {
+     "when": "in the time of Antoninus Pius",
+     "text": "Justin addresses a petition to the emperor Antoninus Pius, his sons and the Senate. It is for people of every nation who are unjustly hated.",
+     "reference": "Justin, First Apology 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13958-13969",
+     "note": "The English heading names the emperor Antoninus Pius."
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin grants that Christians are called atheists. He says they are atheists only toward gods of that sort, and worship the most true God.",
+     "reference": "Justin, First Apology 6, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14141-14145"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin describes the Sunday gathering. All who live in town or country meet in one place, the apostles’ memoirs or the prophets’ writings are read, and the president teaches.",
+     "reference": "Justin, First Apology 67, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16502-16509"
+    },
+    {
+     "when": "in the time of Marcus Aurelius",
+     "text": "Melito, bishop of Sardis, writes to the emperor that the pious are being driven about in Asia by new decrees. Informers, he says, use them to rob the innocent.",
+     "reference": "Melito, in Eusebius, Church History IV.26.1 and 5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25471-25476, 25818-25829",
+     "note": "Melito’s words survive as Eusebius copied them."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tertullian, at Carthage, lists Justin, \"philosopher and martyr,\" among the earlier writers who had already written against these teachings.",
+     "reference": "Tertullian, Against the Valentinians 5, cic/texts/anf03_tertullian.xml lines 43153-43166"
+    }
+   ]
+  },
+  {
+   "when": "From Marcion’s day to Severus and Caracalla",
+   "headline": "Marcion, Valentinus, the Ebionites and Montanus",
+   "lines": [
+    {
+     "when": "while Marcion was alive",
+     "text": "Justin writes that Marcion of Pontus is still alive. He is teaching his disciples to believe in a god greater than the Creator.",
+     "reference": "Justin, First Apology 26, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14943-14945"
+    },
+    {
+     "when": "in the time of Anicetus, bishop of Rome",
+     "text": "Irenaeus writes that Polycarp came to Rome and led many to turn away from Valentinus, Marcion and the other heretics, back to the church.",
+     "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39860-39873",
+     "note": "Irenaeus is an opponent of both teachers. He says he saw Polycarp \"in my early youth.\""
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes that the Ebionites use only Matthew’s Gospel and reject Paul as an apostate from the law. They practice circumcision and keep the customs the law commands.",
+     "reference": "Irenaeus, Against Heresies I.26.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33534-33543",
+     "note": "An opponent’s account."
+    },
+    {
+     "when": "when Gratus was proconsul of Asia",
+     "text": "An anonymous church elder says Montanus, a recent convert, first appeared at Ardabau, a village of Mysia on the border of Phrygia. He says Montanus fell into a kind of frenzy and ecstasy and began to utter strange things.",
+     "reference": "Church elder, in Eusebius, Church History V.16.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29577-29629",
+     "note": "The elder was an opponent writing while the movement was new. No old source on this card gives the year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The faithful in Asia meet often in many places. They examine the new sayings, call them profane and reject them as heretical.",
+     "reference": "Church elder, in Eusebius, Church History V.16.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29716-29745",
+     "note": "The elder’s account, from the side that rejected the movement."
+    },
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Jerome writes that Tertullian, a presbyter of Carthage, flourished in these reigns. In middle life, Jerome says, he turned to the teaching of Montanus.",
+     "reference": "Jerome, Lives of Illustrious Men 53, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40492-40530",
+     "note": "Jerome wrote in the late fourth century. He gives the motive as \"the envy and abuse of the clergy of the Roman church.\""
+    }
+   ]
+  },
+  {
+   "when": "In the time of Eleutherus and Victor, bishops of Rome",
+   "headline": "Rome’s line of bishops, and the quarrel over Easter",
+   "lines": [
+    {
+     "when": "while Eleutherus was bishop of Rome",
+     "text": "Irenaeus names Rome’s bishops in order from the apostles to Eleutherus, the twelfth. Through this line, he says, the apostles’ tradition has come down.",
+     "reference": "Irenaeus, Against Heresies III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39849-39853",
+     "note": "Irenaeus’s own count. See the open questions."
+    },
+    {
+     "when": "in the tenth year of Commodus, about 189",
+     "text": "Victor becomes bishop of Rome.",
+     "reference": "Eusebius, Church History V.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml line 31003; Eusebius, Church History V.9.1, for Commodus taking the government, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28467-28470",
+     "note": "Counted from the start of Commodus’s own reign in 180."
+    },
+    {
+     "when": "date unknown",
+     "text": "The churches of all Asia keep the fourteenth day of the moon, the day of the Passover lamb, as the Saviour’s passover. The other churches end their fast only on the day of the resurrection.",
+     "reference": "Eusebius, Church History V.23.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31136-31140, 31217-31222"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycrates, bishop of Ephesus, writes to Victor and the church of Rome that Asia keeps the day by tradition. Seven of his relatives were bishops, he says, and he is the eighth.",
+     "reference": "Polycrates, in Eusebius, Church History V.24.2-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31311-31325, 31385-31392",
+     "note": "Polycrates’s own words, as Eusebius keeps them."
+    },
+    {
+     "when": "date unknown",
+     "text": "Victor tries to cut off the churches of all Asia from the common unity. He writes letters declaring all the brethren there excommunicate.",
+     "reference": "Eusebius, Church History V.24.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31415-31419"
+    },
+    {
+     "when": "date unknown",
+     "text": "Not all the bishops are pleased with Victor. They urge him to consider the things of peace and unity, and some rebuke him sharply.",
+     "reference": "Eusebius, Church History V.24.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31431-31434"
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes to Victor that the elders before Soter did not keep the fourteenth day. Yet they lived at peace with visitors who did, and sent them the eucharist. Eusebius calls him a peacemaker, true to his name.",
+     "reference": "Irenaeus, in Eusebius, Church History V.24.14-18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31527-31553, 31659-31666",
+     "note": "Irenaeus’s own words, as Eusebius keeps them."
+    },
+    {
+     "when": "about 190, in Duchesne’s reckoning",
+     "text": "Duchesne, in Histoire ancienne de l’Église, summarizes the outcome. It became plain that Asia stood alone, and its churches came, on the whole, to adopt the Roman custom. By the fourth century the old custom survived only as a small sect.",
+     "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 16, pp. 290-291, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 10582-10583, 10605-10606, 10640-10644",
+     "note": "Duchesne’s account, a Catholic reading. His date for Victor’s move is \"vers l’année 190\" (p. 289).",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "from the close of the 1st century, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that from the close of the first century the Roman church held a practical primacy over Christendom. He gives its place in the capital, its link to Peter and Paul, and its aid to poor churches as the reasons.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 4, excursus 3, p. 485, archive.org missionexpansion01harnuoft, text lines 29008-29015",
+     "note": "Harnack’s account. He was a Lutheran church historian, so this is a liberal Protestant reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "by the 3rd century, in Duchesne’s account",
+     "text": "Duchesne, in Histoire ancienne de l’Église, writes that Rome’s special authority was felt more than defined. In conflicts, as under Victor and Stephen, the claims of Peter’s see lost some of their plainness.",
+     "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 26, pp. 536-537, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 19449, 19467-19468",
+     "note": "Duchesne’s account, a Catholic reading. Set it beside Harnack’s line above.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From Serapion at Antioch to Severus and Caracalla",
+   "headline": "Serapion, Tertullian and Origen test books under apostles’ names",
+   "lines": [
+    {
+     "when": "in the tenth year of Commodus, about 189",
+     "text": "Serapion, the eighth bishop from the apostles, is bishop of Antioch in these years.",
+     "reference": "Eusebius, Church History V.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31003, 31060-31062",
+     "note": "Counted from the start of Commodus’s own reign in 180."
+    },
+    {
+     "when": "date unknown",
+     "text": "Serapion writes to the church at Rhossus that, not having read the gospel put forward under Peter’s name, he had said it might be read. Told that its backers hold a heresy, he promises to come again soon.",
+     "reference": "Serapion, in Eusebius, Church History VI.12.2-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33696-33715",
+     "note": "Serapion’s own words, as Eusebius keeps them. The record does not say he came back."
+    },
+    {
+     "when": "date unknown",
+     "text": "Serapion’s rule: \"we, brethren, receive both Peter and the other apostles as Christ; but we reject intelligently the writings falsely ascribed to them.\"",
+     "reference": "Serapion, in Eusebius, Church History VI.12.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33704-33707"
+    },
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Tertullian answers those who cite Thecla as leave for women to baptize. The presbyter in Asia who wrote her story, he says, was convicted, confessed he had done it from love of Paul, and was removed from office.",
+     "reference": "Tertullian, On Baptism 17, cic/texts/anf03_tertullian.xml lines 57770-57794",
+     "note": "Tertullian names no judge. Jerome calls him a man of these reigns (Lives of Illustrious Men 53, lines 40498-40499)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen writes that some, drawing on the Gospel according to Peter or a Book of James, said the brothers of Jesus were Joseph’s sons by an earlier wife. They wish to keep Mary’s virginity honored to the end.",
+     "reference": "Origen, Commentary on Matthew X.17, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 30600-30610",
+     "note": "The old sources do not say whether his Book of James is the one that survives."
+    }
+   ]
+  },
+  {
+   "when": "From the persecution under Decius to Constantine",
+   "headline": "Persecution, a rival bishop at Rome, and the state’s choices",
+   "lines": [
+    {
+     "when": "to the year 249, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that this attitude held down to Decius, in 249: most governors, he says, let Christians go their own way. He counts three brief attempts at a stricter policy, under Marcus Aurelius, Severus and Maximinus Thrax.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", pp. 489-490, archive.org missionexpansion01harnuoft, text lines 29219-29290",
+     "note": "Harnack’s account, a liberal Protestant reading. The years are his.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Novatus, a presbyter at Rome, held that the fallen had no hope of salvation. He led those who call themselves Cathari, \"the pure.\"",
+     "reference": "Eusebius, Church History VI.43.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38265-38270",
+     "note": "Eusebius is an opponent, and says they took the name \"in the pride of their imagination.\" His copy gives the name as Novatus; Cyprian gives Novatian."
+    },
+    {
+     "when": "date unknown",
+     "text": "Cornelius, writing to Fabius, says Novatian had three country bishops brought to Rome. There, he says, by the tenth hour they were forced to lay hands on him as bishop.",
+     "reference": "Cornelius to Fabius, in Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38518-38534, 38819-38820",
+     "note": "Cornelius is Novatian’s rival. Only he tells it."
+    },
+    {
+     "when": "about 251",
+     "text": "A synod of sixty bishops and many presbyters and deacons meets at Rome. It rules that Novatus and those who hold his opinion are strangers to the church.",
+     "reference": "Eusebius, Church History VI.43.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38272-38299",
+     "note": "The year is the translator’s count from Cyprian’s letters (editor’s note, lines 38277-38278). Widely Accepted.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "date unknown",
+     "text": "Cyprian writes that Novatian \"is not in the Church,\" nor can he be counted a bishop who, succeeding to no one, \"sprang from himself.\"",
+     "reference": "Cyprian, Letter 75 (ANF numbering), to Magnus, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 40202-40204",
+     "note": "Cyprian sided with Cornelius."
+    },
+    {
+     "when": "from 259 to 303, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that Christians enjoyed a \"halcyon immunity\" from the reign of Gallienus alone to Diocletian’s nineteenth year. The great expansion of the Christian religion, he says, took place in this period.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", p. 494, archive.org missionexpansion01harnuoft, text lines 29474-29481",
+     "note": "Harnack’s account, a liberal Protestant reading. The years are his.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "by the 3rd century, in Duchesne’s account",
+     "text": "Duchesne, in Histoire ancienne de l’Église, writes that after the failure of Montanism and the Gnostics, the hierarchy was everything. Bishops were the link to the apostles and held tradition and authority.",
+     "reference": "Duchesne, Histoire ancienne de l’Église, vol. 1 (3rd ed., 1907), ch. 26, p. 535, cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt lines 19402-19406",
+     "note": "Duchesne’s account, a Catholic reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "From Constantine’s edict to Jerome’s letter of 404",
+   "headline": "The emperor, the council and the bishops rule on the old groups",
+   "lines": [
+    {
+     "when": "in Eusebius’s time",
+     "text": "Eusebius sorts the books. The gospels of Peter, Thomas and Matthias, he writes, no church writer in the succession thought worth mention, and he calls them the fictions of heretics.",
+     "reference": "Eusebius, Church History III.25.6-7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18255-18262, 18321-18334",
+     "note": "Eusebius wrote under Constantine. A judgment, in his voice."
+    },
+    {
+     "when": "in Eusebius’s time",
+     "text": "Eusebius writes of two kinds of Ebionites. The first took Jesus for a plain man. The second allowed he was born of a virgin but would not grant that he existed before.",
+     "reference": "Eusebius, Church History III.27.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18561-18564, 18581-18601",
+     "note": "Eusebius is an opponent."
+    },
+    {
+     "when": "under Constantine",
+     "text": "Constantine’s edict to the heretics names the Novatians, Valentinians, Marcionites, Paulians and \"Cataphrygians.\" It takes away the houses where they meet and forbids their meetings, even in private.",
+     "reference": "Eusebius, Life of Constantine III.64-65, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 66068-66080, 66124-66131",
+     "note": "The edict is quoted by Eusebius. It gives no year."
+    },
+    {
+     "when": "325",
+     "text": "The Council of Nicaea rules that clergy of the Cathari who come over to the church may stay in the clergy. First they must promise in writing to follow its teaching, and to share communion with the twice married and with the lapsed who have done penance.",
+     "reference": "Council of Nicaea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3768-3779",
+     "note": "The year 325 is the heading of the council in the file (line 2285).",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "when Constantine took power, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that Constantine found a church \"not prostrate and despondent but well-knit.\" Its clergy, he says, the persecution had only purified.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", p. 497, archive.org missionexpansion01harnuoft, text lines 29630-29636",
+     "note": "Harnack’s account, a liberal Protestant reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "by the 4th century, in Harnack’s account",
+     "text": "Harnack, in The Mission and Expansion of Christianity, writes that since the close of the second century the church’s synods and metropolitans had been shaped on the empire’s provincial diets.",
+     "reference": "Harnack, The Mission and Expansion of Christianity (Moffatt tr., 1908), vol. 1, book 3, ch. 5, \"Counter-Movements\", p. 496, archive.org missionexpansion01harnuoft, text lines 29596-29598",
+     "note": "Harnack’s account, a liberal Protestant reading.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "367",
+     "text": "Athanasius, in his thirty-ninth festal letter, sets \"the Teaching of the Apostles, and the Shepherd\" among books for newcomers, outside the canon. He calls apocryphal writings an invention of heretics.",
+     "reference": "Athanasius, Festal Letter 39.7, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68717-68718, 68815-68826",
+     "note": "The year 367 is the letter’s heading in the file (line 68717).",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "404",
+     "text": "Jerome writes to Augustine of a sect among the Jews of the East, the Nazarenes. They believe in Christ the Son of God, born of the Virgin Mary. Wanting to be both Jews and Christians, he says, they are neither.",
+     "reference": "Jerome, letter to Augustine (Augustine, Letter 75, section 13), cic/texts/npnf101_augustine-confessions-letters.xml lines 33142, 33602-33609",
+     "note": "Jerome’s judgment. The year 404 is the translator’s heading of the letter (line 33142).",
+     "confidence": "Widely Accepted"
+    }
+   ]
+  },
+  {
+   "when": "From 438 to Justinian’s reign",
+   "headline": "What remained of these movements",
+   "lines": [
+    {
+     "when": "21 July in the sixteenth consulate of Theodosius, so 438",
+     "text": "Socrates writes that Paul, bishop of the Novatians, died. All parties attended his body to the tomb, chanting psalms together.",
+     "reference": "Socrates, Church History VII.46, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 21469-21471, 21490-21498",
+     "note": "The year 438 is the translator’s conversion of the consulate (line 21493).",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "to the present day, in Sozomen’s time",
+     "text": "Sozomen writes that under Constantine’s law the Phrygians suffered what other heretics suffered, everywhere but in Phrygia and the lands around it. There, he says, they had been many since the time of Montanus, and still were.",
+     "reference": "Sozomen, Church History II.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 30574-30577"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine writes that the people Faustus calls Symmachians or Nazareans are now very few, but the sect still continues.",
+     "reference": "Augustine, Against Faustus XIX.17, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 6787"
+    },
+    {
+     "when": "in Justinian’s reign",
+     "text": "Procopius says Justinian ordered the Montanists and others to give up their beliefs. Those who refused, he says, could not leave their property to their wives and children by will.",
+     "reference": "Procopius, Secret History XI, cic/texts/procopius_secret-history_athenian-society1896.txt lines 2164-2173",
+     "note": "Procopius is hostile to Justinian and says the emperor wanted blood and riches."
+    },
+    {
+     "when": "in Justinian’s reign",
+     "text": "Procopius says the Montanists of Phrygia shut themselves in their churches, set them on fire and died in the flames.",
+     "reference": "Procopius, Secret History XI, cic/texts/procopius_secret-history_athenian-society1896.txt lines 2195-2198",
+     "note": "A hostile witness’s report."
+    }
+   ]
+  }
+ ],
+ "influential": {
+  "traditions": [
+   {
+    "id": "post-apostolic-house-church",
+    "years": "from Clement’s time to the Easter quarrel, about 189",
+    "why": "The old sources show these churches through Rome’s letter, Ignatius, Polycarp, the Didache and Justin. The tree records that they continued as the Roman church of the third century, and that they argued against Marcion, the Valentinians and Montanism.",
+    "reference": "See the timeline, periods 2 and 5. Census edges from post-apostolic-house-church: roman-church-third-century, continued as (Widely Accepted); marcion-marcionism, valentinian-and-other-gnostic-christianities and montanism-the-new-prophecy, each argued against (Documented)."
+   },
+   {
+    "id": "greek-apologists-second-century",
+    "years": "from Hadrian’s reign to Marcus Aurelius’s",
+    "why": "Quadratus, Justin and Melito wrote to the emperors in defense of the faith. The tree records that the apologists influenced the school at Alexandria and the Latin apologists, and that they argued against Marcion and the Valentinians. Clement of Alexandria praises Tatian’s book To the Greeks for its account of the age of Moses.",
+    "reference": "See the timeline, period 3. Clement of Alexandria, Stromata I.21, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 29724-29727. Census edges from greek-apologists-second-century: alexandria-catechetical and latin-apologists, each influenced (Documented); marcion-marcionism and valentinian-and-other-gnostic-christianities, each argued against (Documented)."
+   },
+   {
+    "id": "apocryphal-and-pseudepigraphal-literature",
+    "years": "from Serapion’s time, about 189, to Athanasius in 367",
+    "why": "Serapion, Tertullian, Origen, Eusebius and Athanasius each weighed books under apostles’ names. The tree records that these books influenced the school at Alexandria and the church of Aquileia. Rufinus says he translated the Recognitions of Clement because a woman had asked him to.",
+    "reference": "See the timeline, periods 6 and 8. Rufinus, Preface to the Recognitions of Clement, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 58594-58597; Gennadius, Lives of Illustrious Men 17, lines 42470-42472. Census edges from apocryphal-and-pseudepigraphal-literature: alexandria-catechetical and aquileian-christianity, each influenced (Documented)."
+   },
+   {
+    "id": "ebionite-nazoraean-current",
+    "years": "from Irenaeus’s account to Jerome’s letter of 404 and after",
+    "why": "Irenaeus, Eusebius, Jerome and Augustine describe these Jewish believers who kept the Law, each as an opponent. The tree records that the school at Alexandria, Jerome’s circle and the empire’s church argued against them.",
+    "reference": "See the timeline, periods 4, 8 and 9. Origen, On First Principles IV.1.22, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 34023-34026; Eusebius, Church History III.27.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18513-18516. Census edges to ebionite-nazoraean-current from alexandria-catechetical, hieronymian-ascetic-literary and imperial-juridical-christianity, each argued against (Documented)."
+   },
+   {
+    "id": "montanism-the-new-prophecy",
+    "years": "from the proconsulship of Gratus to Justinian’s reign",
+    "why": "Tertullian quotes a saying he says the Paraclete gave \"by the mouth of the prophetess Prisca.\" The tree records that Montanism influenced his voice. It records that the household churches, Constantine’s empire and Justinian’s empire each argued against it.",
+    "reference": "See the timeline, periods 4, 8 and 9. Tertullian, On the Resurrection of the Flesh 11, cic/texts/anf03_tertullian.xml lines 47248-47251. Census edges: montanism-the-new-prophecy to tertullian-s-voice, influenced (Documented); post-apostolic-house-church, imperial-juridical-christianity and byzantine-imperial-church-justinianic to montanism-the-new-prophecy, each argued against (Documented)."
+   },
+   {
+    "id": "novatianism",
+    "years": "about 251 to 438 and after",
+    "why": "Socrates follows the Novatian church to the death of its bishop Paul in 438. The tree records that the Roman church gave rise to it. It records that Cyprian’s Latin church and the empire’s church argued against it, and that the two had contact: Constantine called its bishop Acesius to Nicaea.",
+    "reference": "See the timeline, periods 7, 8 and 9. Socrates, Church History I.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 3690-3691. Census edges: roman-church-third-century to novatianism, gave rise to (Documented); latin-pastoral-congregational-christianity and imperial-juridical-christianity to novatianism, each argued against (Documented); imperial-juridical-christianity to novatianism, in contact with (Documented)."
+   }
+  ],
+  "people": [
+   {
+    "id": "ignatius-of-antioch",
+    "years": "date unknown; before Polycarp’s letter to Philippi",
+    "why": "Eusebius says that on his journey he fortified the churches in each city by talks and warnings against the heresies then beginning to spread. He also thought it necessary to put the tradition of the apostles in writing.",
+    "reference": "Eusebius, Church History III.36.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19945-19962. His letters are on the timeline, period 2."
+   },
+   {
+    "id": "polycarp-of-smyrna",
+    "years": "in the time of Anicetus, bishop of Rome",
+    "why": "Irenaeus says he was appointed bishop of Smyrna by apostles in Asia, and always taught what he had learned from them. All the churches of Asia, Irenaeus adds, testify to this.",
+    "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39856-39868. His letter to Philippi is on the timeline, period 2."
+   },
+   {
+    "id": "justin-martyr",
+    "years": "in the time of Antoninus Pius, and after",
+    "why": "Tertullian puts him first among the earlier writers who had refuted the heresies. The tree records the Greek apologists as influencing the Latin apologists, and cites Tertullian’s naming of Justin for it. At his trial, the prefect Rusticus sentenced him and his companions to be scourged and beheaded.",
+    "reference": "Tertullian, Against the Valentinians 5, on the timeline, period 3. The Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29396-29404. Census edge greek-apologists-second-century to latin-apologists, influenced (Documented)."
+   },
+   {
+    "id": "irenaeus-of-lyon",
+    "years": "in the time of Eleutherus and Victor, bishops of Rome",
+    "why": "The tree cites his Against Heresies for three links of the household churches. They continued as the Roman church, and they argued against Marcion and the Valentinians. His list of Rome’s bishops and his letter to Victor are on the timeline.",
+    "reference": "See the timeline, period 5. Census edges post-apostolic-house-church to roman-church-third-century (continued as, Widely Accepted), to marcion-marcionism and to valentinian-and-other-gnostic-christianities (each argued against, Documented), citing Irenaeus, Against Heresies III.3 and III.4."
+   },
+   {
+    "id": "polycrates-of-ephesus",
+    "years": "in Victor’s time",
+    "why": "He answered Victor for the bishops of Asia in the quarrel over Easter. On the timeline he is the one old witness who speaks for the churches Victor tried to cut off.",
+    "reference": "Polycrates, in Eusebius, Church History V.24, on the timeline, period 5."
+   },
+   {
+    "id": "hermas",
+    "years": "date unknown; named by Athanasius in 367",
+    "why": "Athanasius names his book, the Shepherd, among the books for newcomers, outside the canon.",
+    "reference": "Athanasius, Festal Letter 39.7, on the timeline, period 8."
+   },
+   {
+    "id": "novatian",
+    "years": "about 251",
+    "why": "Jerome names his great volume On the Trinity, a sort of epitome of Tertullian’s work. Jerome says many wrongly give it to Cyprian.",
+    "reference": "Jerome, Lives of Illustrious Men 70, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40887-40897. His rival bishopric is on the timeline, period 7."
+   },
+   {
+    "id": "socrates-of-constantinople",
+    "years": "to 438 and 439",
+    "why": "A. C. Zenos, the translator, writes in his introduction that Socrates wrote at the request of a Theodorus, as a continuation of Eusebius’s history to 439. The Novatian church’s story on the timeline comes from Socrates.",
+    "reference": "A. C. Zenos, introduction to Socrates, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 883-892. Socrates, Church History VII.46, on the timeline, period 9."
+   }
+  ]
+ },
+ "legacy": [
+  "The tree marks the household-church period as living. It records that the churches that trace their bishops back to these congregations carry it, through the Roman church and the other ancient sees.",
+  "The tree records the Second-Century Greek Apologists as writers whose works are still read, and the apocryphal books as texts that scribes copied for centuries. It names no community that continued as their own body.",
+  "The tree records Montanism, Novatianism and the Ebionite and Nazoraean current as ended. For Novatianism, its own text says the last communities faded in the East by about the seventh century.",
+  "The tree’s note on the household churches says almost every Christian tradition claims a root in these early gatherings."
+ ],
+ "uncertain": [
+  "How the river begins. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64. The card has no line for the apostolic age before then, because no source for that age was read for it.",
+  "Who led the churches. The old witnesses name leaders differently. Ignatius puts the bishop in the place of God, with elders and deacons. Rome’s letter to Corinth speaks of men in the bishop’s office and also of elders. Polycarp writes with \"the presbyters with him\" and does not call himself bishop. Irenaeus counts Rome’s earlier leaders as bishops from the apostles, and in his letter to Victor calls them elders who presided. The card gives Duchesne’s account of one bishop at the head of each church as his own.",
+  "Rome’s first bishops. Irenaeus counts twelve bishops of Rome from the apostles to Eleutherus. The tree’s note on the link from the household churches to the Roman church credits Peter Lampe with a different argument. He holds that Rome had no single bishop in charge until about 189 to 199. His book is in copyright and was not read for this card.",
+  "Whose voices carry the sweep. The Library holds no Orthodox historian of the early church yet. The lines marked Dominant Modern Reconstruction rest on two historians who read the record differently: Duchesne, a Catholic priest, and Harnack, a Lutheran church historian. Each line says whose account it is.",
+  "Years from modern summaries. These lines give years or spans that no old source on this card gives. Duchesne gives about 190. Harnack gives the close of the first century, the year 249, and the years 259 to 303.",
+  "When Montanus began. The elder whom Eusebius copies says it began when Gratus was proconsul of Asia, and gives no year.",
+  "What the Ebionites and Nazoraeans believed. Eusebius gives two kinds of Ebionites: one took Jesus for a plain man, and one allowed a virgin birth. Jerome, writing to Augustine, says the Nazarenes believe in Christ as the church does, and are neither Jews nor Christians. Every witness for them on this card is an opponent.",
+  "Pliny, Tacitus and Josephus. Pliny and Tacitus write as hostile outsiders. What Pliny learned of the meetings came from people who had left them. Josephus is given in Whiston’s English of 1859.",
+  "How Novatian was made bishop. The card has Cornelius’s account, from his rival. Novatian’s own account is not held.",
+  "What the card leaves out. It has no dated line for Hermas’s own book, and none for the Gnostic teachers beyond what Justin and Irenaeus say of Marcion and Valentinus."
+ ],
+ "briefSources": [
+  {
+   "title": "Church History and Life of Constantine, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, with Sozomen’s Church History, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Socrates of Constantinople",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Rome’s letter to Corinth, Ignatius’s letters, Polycarp’s letter, Justin’s First Apology and the Martyrdom of Justin, and Irenaeus’s Against Heresies, in English (Ante-Nicene Fathers)",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Plea for the Christians and To Autolycus, in English, with Clement of Alexandria’s Stromata (Ante-Nicene Fathers)",
+   "author": "Athenagoras of Athens, Theophilus of Antioch and Clement of Alexandria",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Against the Valentinians, On Baptism and On the Resurrection of the Flesh, in English (Ante-Nicene Fathers)",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "On First Principles, in English (Ante-Nicene Fathers)",
+   "author": "Origen",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  },
+  {
+   "title": "Letters, and the letters of Cornelius, in English (Ante-Nicene Fathers)",
+   "author": "Cyprian of Carthage",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "The Teaching of the Twelve Apostles (the Didache), in English (Ante-Nicene Fathers)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
+  },
+  {
+   "title": "Commentary on Matthew, in English (Ante-Nicene Fathers)",
+   "author": "Origen",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, and Rufinus’s preface to the Recognitions, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Jerome",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Select Works and Letters, including the thirty-ninth festal letter (Nicene and Post-Nicene Fathers)",
+   "author": "Athanasius of Alexandria",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+  },
+  {
+   "title": "Canons of the Council of Nicaea, in English (Nicene and Post-Nicene Fathers)",
+   "author": "the councils",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  },
+  {
+   "title": "Letters, including Jerome’s letter to Augustine, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf101_augustine-confessions-letters.xml"
+  },
+  {
+   "title": "Against Faustus, in English (Nicene and Post-Nicene Fathers)",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml"
+  },
+  {
+   "title": "Antiquities of the Jews, in English (Whiston, 1859)",
+   "author": "Flavius Josephus",
+   "file": "cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt"
+  },
+  {
+   "title": "Annals XV.44, in English (Church and Brodribb, one chapter)",
+   "author": "Tacitus",
+   "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt"
+  },
+  {
+   "title": "Secret History, in English",
+   "author": "Procopius of Caesarea",
+   "file": "cic/texts/procopius_secret-history_athenian-society1896.txt"
+  },
+  {
+   "title": "Histoire ancienne de l’Église, tome 1, in French (3rd ed., 1907)",
+   "author": "Louis Duchesne",
+   "file": "cic/texts/duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt"
+  },
+  {
+   "title": "The Mission and Expansion of Christianity in the First Three Centuries, vol. 1 (Moffatt translation, 1908), archive.org/details/missionexpansion01harnuoft",
+   "author": "Adolf von Harnack"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Histoire ancienne de l’Église, tome 1",
+   "author": "Louis Duchesne",
+   "year": "1907",
+   "note": "The church from its origins to the end of the third century, by a Catholic priest and historian. The Library holds the French; the English is Early History of the Christian Church (1909 to 1924)."
+  },
+  {
+   "title": "The Mission and Expansion of Christianity in the First Three Centuries",
+   "author": "Adolf von Harnack",
+   "year": "1908",
+   "publisher": "Moffatt translation, 2 vols.",
+   "note": "How Christianity spread and was organized to about AD 300, by a Lutheran church historian."
+  },
+  {
+   "title": "The Apostolic Fathers",
+   "author": "J. B. Lightfoot",
+   "year": "1885 to 1890",
+   "note": "Editions of Clement, Ignatius and Polycarp, with studies of the apostolic and post-apostolic churches."
+  },
+  {
+   "title": "Early Church History to A.D. 313",
+   "author": "H. M. Gwatkin",
+   "year": "1909",
+   "publisher": "Macmillan, 2 vols.",
+   "note": "The church from the apostolic age to 313."
+  },
+  {
+   "title": "The Church in the Roman Empire before A.D. 170",
+   "author": "W. M. Ramsay",
+   "year": "1893",
+   "publisher": "Putnam",
+   "note": "The church from the apostolic age to about 170, with Asia Minor at the center."
+  },
+  {
+   "title": "General History of the Christian Religion and Church",
+   "author": "August Neander",
+   "year": "1847 to 1854",
+   "note": "A history of all the centuries, with the early church treated at length."
+  },
+  {
+   "title": "History of the Christian Church, vols. 1 to 3",
+   "author": "Philip Schaff",
+   "year": "1858 to 1910",
+   "note": "The church from the apostolic age to the sixth century."
+  },
+  {
+   "title": "The Early Church",
+   "author": "Henry Chadwick",
+   "year": "1967",
+   "publisher": "Pelican; revised 1993",
+   "note": "The church from the apostolic age to about 600."
+  },
+  {
+   "title": "The Christian Centuries, vol. 1: The First Six Hundred Years",
+   "author": "Jean Daniélou and Henri Marrou",
+   "year": "1964",
+   "publisher": "Darton, Longman and Todd",
+   "note": "The church from its origins to Gregory the Great."
+  },
+  {
+   "title": "A History of the Early Church",
+   "author": "Hans Lietzmann",
+   "year": "1937 to 1951",
+   "note": "A four-volume history of the first four to six centuries."
+  },
+  {
+   "title": "The Rise of Christianity",
+   "author": "W. H. C. Frend",
+   "year": "1984",
+   "note": "A history of the first six centuries."
+  },
+  {
+   "title": "Montanism: Gender, Authority and the New Prophecy",
+   "author": "Christine Trevett",
+   "year": "1996",
+   "publisher": "Cambridge University Press",
+   "note": "The New Prophecy, its oracles and its inscriptions."
+  },
+  {
+   "title": "In the Shadow of the Temple: Jewish Influences on Early Christianity",
+   "author": "Oskar Skarsaune",
+   "year": "2002",
+   "publisher": "InterVarsity Press",
+   "note": "The Jewish setting of the first churches."
+  },
+  {
+   "title": "The First Urban Christians",
+   "author": "Wayne A. Meeks",
+   "year": "1983",
+   "publisher": "Yale University Press",
+   "note": "The communities Paul founded, studied as social groups."
+  }
+ ]
+}
