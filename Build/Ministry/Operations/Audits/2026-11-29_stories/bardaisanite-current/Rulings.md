@@ -1,0 +1,3 @@
+# Mark's rulings for this story (chat, 2026-11-29)
+
+- **Avida documented story kept.** Mark's ruling: retire it if the final check failed it, keep it if the check passed. The final check (`Final_Check.md`, the card checks, item 2) passed the card and says "The `documentedStories[0]` question is correctly sent to Mark, not changed"; `Final_Check_Findings.json` holds no findings. The final check did not fail the story, so it stays in the census as it is. Its caveats from `Card_Edits.md` remain open: it repeats the `bardaisan-of-edessa` opening, says "from reference summaries; primary text not yet read", and carries modern judgments.
