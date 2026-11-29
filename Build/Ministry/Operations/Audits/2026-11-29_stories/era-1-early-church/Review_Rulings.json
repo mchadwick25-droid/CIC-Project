@@ -1,0 +1,5 @@
+{"story": "era-1-early-church", "rulings": [
+ {"from": "scan", "quote": "defeated his rival at Rome", "bar": 15, "ruling": "upheld", "why": "An act of conflict whose reason an old source gives: Eusebius says Constantine marched to free those oppressed at Rome and restore their liberty (NP1 48411-48422), and the brief gives neither the reason nor who the rival was."},
+ {"from": "listener", "kind": "tell", "quote": "Now an emperor prayed to Christ.", "bar": 17, "ruling": "upheld", "why": "A stand-alone closing line that repeats the praying told one sentence before and works as the narrator's summing-up flourish; the era's close is the open questions."},
+ {"from": "listener", "kind": "thread", "quote": "Novatian's party, who held, his opponents said, that there was no hope for them, was treated as strangers.", "bar": 20, "ruling": "upheld", "why": "Novatian arrives unintroduced, \"them\" can be heard as Novatian's party rather than the fallen, and \"treated as strangers\" is not tied to the church; nested clauses lose a listener on one hearing."}
+]}
