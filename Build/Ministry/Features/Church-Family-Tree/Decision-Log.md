@@ -6732,3 +6732,11 @@ The fix, for this story only: two cuts in the brief, the clause "and a later sch
 **Decided (Mark, 2026-11-28).** "yes record the daniel voice", answering the project manager's page, item 3.
 
 Daniel (`onwK4e9ZLuTAKqWW03F9`) is entered in `Build/tools/tree-narration-voice-references.json` at −23.4 LUFS and median pitch 136 Hz. They are measured on 12 randomly chosen shipped recordings: −23.2 to −23.7 LUFS and 133 to 137 Hz. They are the files as shipped, after the loudness gain, so the loudness sits at the −23.5 LUFS target and the pitch is Daniel's own. The earlier figure of about −23.1 LUFS and 137 Hz, before gain, was an earlier manager's reading and is not used. No paid run was made.
+
+## 2026-11-29 — Suetonius is hidden from the tree and the timeline (Mark)
+
+**Why.** Suetonius is a Roman writer, and two lines of his about Christians are what the entry rests on. Mark ruled that he does not belong on the tree or in the timeline.
+
+**Decided (Mark, 2026-11-29).** "hide suetonius, keep tacitus and pliny, cap it at $5", answering the project manager's evaluation page. On the reason, earlier in chat: "this is not a christian or source, it is a story of one bibliographer having to lines that get used, this should be hidden and not used on the timeline". And: "Josephus is good".
+
+Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in the census, the tree's own way of taking an entry off. His old address keeps a "No longer on the tree" page. The map, the tree pages' lineage, the sitemap and the counts no longer show him: 628 entries, 263 within another world's story. The census entry, with the brief and card, is kept whole in `Archive/Church-Family-Tree-Suetonius-hidden-2026-11-29/suetonius_census_entry.json`. His three rows in `tools/quote_renderings.json`, which the census check fails once his entry is gone, are kept beside it in `suetonius_quote_renderings.json`. His story folder, recording (`cft-website/audio/tree/suetonius.mp3`) and its manifest row are not touched. Tacitus, Pliny the Younger and Josephus are not touched, and neither are the kit, the person kind kit or the census's "outside witness" shape. Mark has not ruled on a test for outside writers (Open-Gaps 463).

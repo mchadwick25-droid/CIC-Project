@@ -2004,45 +2004,6 @@
    }
   },
   {
-   "id": "suetonius",
-   "quote": "He drove from Rome the Jewish people, who were constantly making disturbances at the urging of Chrestus.",
-   "original": {
-    "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
-    "lines": "25843-25844",
-    "language": "Latin"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "suetonius",
-   "quote": "Punishments were laid on the Christians, a kind of people given to a new and wicked cult.",
-   "original": {
-    "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
-    "lines": "28458-28460",
-    "language": "Latin"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
-    "verdict": "minor"
-   }
-  },
-  {
-   "id": "suetonius",
-   "quote": "I have gathered these acts into one place. Some deserve no blame, and some even deserve no small praise. I gathered them to set them apart from his shameful deeds and crimes. Those I will tell next.",
-   "original": {
-    "file": "cic/texts/suetonius_lives-of-the-caesars-loeb_rolfe1914.txt",
-    "lines": "28653-28656",
-    "language": "Latin"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/suetonius/Final_Check.md",
-    "verdict": "same"
-   }
-  },
-  {
    "id": "josephus",
    "quote": "I give them my hands willingly, and I am content to live. And I declare openly that I do not go over to the Romans as a deserter from the Jewish people, but as a servant sent by you.",
    "original": {

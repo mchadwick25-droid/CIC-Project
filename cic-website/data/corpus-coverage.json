@@ -7,9 +7,9 @@
   ],
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
-    "total_entries": 629,
+    "total_entries": 628,
     "entries_with_coverage": 303,
-    "entries_zero_coverage": 326
+    "entries_zero_coverage": 325
   },
   "entries": {
     "post-apostolic-house-church": {
@@ -43827,11 +43827,6 @@
     },
     "josephus": {
       "name": "Josephus",
-      "status": "Within Another World (A5)",
-      "works": []
-    },
-    "suetonius": {
-      "name": "Suetonius",
       "status": "Within Another World (A5)",
       "works": []
     },
