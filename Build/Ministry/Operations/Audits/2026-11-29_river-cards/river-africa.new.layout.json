@@ -175,7 +175,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Theodoret, writing later, tells how Frumentius, a young man taken captive, reaches Alexandria. Athanasius makes him a bishop and sends him back to his people.",
+     "text": "Theodoret, writing later, tells how Frumentius, a young man taken captive, reaches Alexandria. Athanasius makes him a bishop and sends him back to the land where he was held.",
      "reference": "Theodoret, Ecclesiastical History I.22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7698, 7716-7759",
      "note": "Theodoret calls the land India. Athanasius names Frumentius bishop of Auxumis, in the next line."
     },
@@ -234,7 +234,7 @@
     {
      "when": "in the twelfth year after the consulship of Basilius, about 551 to 553",
      "text": "Victor of Tunnuna writes that Reparatus, archbishop of Carthage, is sent into exile at Euchaida. He had not agreed to condemn the Three Chapters, writings the emperor Justinian ordered every bishop to condemn.",
-     "reference": "Victor of Tunnuna, Chronicle, year 12 after the consulship of Basilius, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 19031-19032, 19066-19072",
+     "reference": "Victor of Tunnuna, Chronicle, years 2 to 12 after the consulship of Basilius, cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt lines 18886, 19031-19032, 19036, 19042-19043, 19066-19072",
      "note": "Victor counts his years on from the consulship of Basilius, in 541. Counted in his own run, his twelfth year falls about 552. He puts Theodora's death, which fell in 548, in his ninth year, which would set his twelfth about 551. The scan prints the year number as XIL and misreads some words."
     }
    ]
@@ -429,7 +429,7 @@
    },
    {
     "id": "ethiopian-christianity-gragn-to-fasilides",
-    "years": "before 1543 to 1626 and after",
+    "years": "from before 1543 to the reign of Fasiladas",
     "why": "Budge describes Gragn's invasion, the Portuguese help, the Jesuit mission, and the return to the old tie with Alexandria under Fasiladas.",
     "reference": "Castanhoso; Budge (see the timeline). Census edge ethiopian-christianity-gragn-to-fasilides to the-society-of-jesus, broke with (Documented); the-society-of-jesus to ethiopian-christianity-gragn-to-fasilides, argued against (Documented)."
    },
@@ -486,7 +486,7 @@
    {
     "id": "frumentius",
     "years": "between 328 and 361",
-    "why": "Theodoret writes that Athanasius made him a bishop and sent him back to the people he came from. Athanasius names him bishop of Auxumis.",
+    "why": "Theodoret writes that Athanasius made him a bishop and sent him back to the land where he had been held captive. Athanasius names him bishop of Auxumis.",
     "reference": "Theodoret, Ecclesiastical History I.22, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 7698, 7716-7759; Athanasius, Apology to Constantius 31, cic/texts/npnf204_athanasius-select-works-letters.xml lines 35995-36005"
    },
    {

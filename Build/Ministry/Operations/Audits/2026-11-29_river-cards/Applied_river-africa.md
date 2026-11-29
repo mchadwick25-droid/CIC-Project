@@ -49,3 +49,13 @@ Checks run after applying:
 | 33 | "the census" to "the tree" in visitor text | Applied with a note | Done in `datesNote`, `legacy[3]`, `legacy[4]`, `legacy[5]` and the `why` and `years` of every influential entry; `reference` fields keep "Census". The checker listed the fields but no old/new text, so I applied the stated rule mechanically. |
 
 Notes file: per-line evidence was updated for the changed lines (P2.2, P6 heading, P7.4, P7.6, P8 heading and P8.3, P9, P10 to P12 headings, P14 heading, P15.3, P15.4), section 5 was rebuilt from the card, and the counts, reading level, date notes, sections 6 to 8 were brought into line. Section 7 now records that Butcher (held, approved) covers Cyril IV (16030-16034, 16071-16077) and the Ottoman conquest (from line 9095); no line was added for either, since the checker left that open.
+
+## Round 2 (three blocking findings)
+
+| Finding | Change | Result | Reason |
+|---|---|---|---|
+| R2-1 | P9.2 reference: years 2 to 12; lines 18886, 19031-19032, 19036, 19042-19043, 19066-19072 | Applied | Lines re-opened in the held Victor file: 18886 "ANNO SECVNDO"; 19036 "ANNO VfflL" (the ninth year); 19042-19043 "Theodora Augusta ... vitam prodigiose finivit". They match the note's claims. |
+| R2-2 | P7.6 text and people[6] why: "back to the land where he was held" (people[6]: "had been held captive") | Applied | Both texts as given. |
+| R2-3 | traditions[6].years: "from before 1543 to the reign of Fasiladas" | Applied | Text as given. |
+
+Notes file: evidence rows updated for P9.2 (lines and quote fragments), people[6] why and traditions[6] years. The P7.6 notes row carries no text of the old wording, so it is unchanged.
