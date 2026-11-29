@@ -1,53 +1,44 @@
-# Church Family Tree: project manager status, 2026-11-28
+# Church Family Tree: project manager status, 2026-11-29
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
-## What is on the tree site
+## How the work runs now
 
-- The tree site, churchfamilytree.com, deploys from `main` (`README.md`, status line; `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`, "What does not go through this": Cloudflare tracks `main`, Mark, 2026-09-20). A story is on the site once its pull request merges into `main` and the deploy succeeds.
-- `main` was at `40b5ddda7` (PR #1864) when this page was last updated. Era 1: 29 people and councils on the kit (`Story-Ledger.md`).
-- Released and on `main`: Tertullian, Cyprian, Justin Martyr and Bardaisan of Edessa (#1860), Suetonius (#1863, merge `40965a636`; 506 words, grade 8.3, option C text; Open-Gaps 462), the card sweep (#1855), the timeline layout (#1856), and the recordings (#1861): 21 people in Alice, and the 4 built-world briefs in Daniel. The House Church recording matches its current brief (Open-Gaps 454).
-- The container cannot fetch churchfamilytree.com. Mark checks by eye. He has not checked the site since #1856.
-
-## `live`, which the tree does not wait on
-
-- `live` is the branch the conversation engine on Render deploys from, and Mark's "reviewed signal" of what has shipped. It does not gate the tree's pages.
-- `live` is at `03937ba75` (PR #1756, 2026-11-21). Since then 91 merge commits on `main` are not on it: about 64 pull requests, #1799 to #1862, and the branch syncs inside them.
-- Promotion is Mark's call, through the runbook. The project manager may prepare it and bring it to him; never does it.
-- Earlier versions of this page called these merges "waiting for the live site". That was wrong for the tree.
+- Each batch runs one stage per session, ending at each of Mark's stops (Decision-Log, "A fresh batch session at each of Mark's stops; no dollar caps; the tree leaves Church in Conversation alone", 2026-11-29). There are no dollar caps on batch sessions. Recording runs keep their credit caps.
+- The project manager watches a session by its numbers alone: `get_session` gives its cost (`usage.cost_usd`) and context (`context_usage.used_tokens`). It never reads a session's transcript. It reports a session past 60,000 tokens to Mark and stops nothing.
+- Mark works directly with each batch session. The project manager sends it nothing unless he asks.
+- The tree goes live when a pull request merges into `main` and the Cloudflare deploy succeeds. Church in Conversation and its `live` branch are not touched.
+- The container cannot fetch churchfamilytree.com. Mark checks the site by eye.
 
 ## Running now
 
-- **Batch 14: Methodius of Olympus, the Antiochene church (third century), the Anatolian church (third century).** Session `session_01JMNsSC6umpgjx8kHgeLS8B`, branch `claude/cft-batch-14`, started on Mark's "yes start the first batch, cap it at $20", research on his "yes start batch 14 research". The cap is $20 for the batch. All three are researched; it is at the hearts stop and waits on Mark for: Methodius's tier (the hand proposes Ordinary, about 450 words, at target); whether the Antiochene and Anatolian are the Open-Gaps 456 shape (both hands judged not); and a census correction for two of Methodius's modern-only claims. Outline checks wait for his answer. Cost: the session's record showed about $14.00 of the $20 before the last research hands finished (three Opus hands, about 934,000 tokens, not yet priced), so the cap is close. The batch session reports its stops to Mark, with a one-line summary to the project manager.
-- **Suetonius** finished: PR #1863 merged, session cost $6.14 of the $9 cap. Its production deploy had not been seen when it reported. Session `session_01JMNsSBhLCiqoinYDig3YCK` is idle.
-- Mark said he will work directly with the batch session, because relaying through the project manager doubles the cost. The project manager sends no messages to it unless he asks.
+- **Batch 14: Methodius of Olympus, the Antiochene church, the Anatolian church.** Session `session_01JMNsSC6umpgjx8kHgeLS8B` (started before the stage rule). All three are in one pull request, [#1867](https://github.com/mchadwick25-droid/CIC-Project/pull/1867), on `claude/cft-release-methodius`, with CI running; the session merges it when green. Cost on its record: $64.40 ($40.11 Opus, $24.28 Sonnet); context about 340,000 tokens. Still owed after the merge: a recording run (Methodius in Alice, the two traditions in Daniel), on Mark's approval with a credit cap and a sample first. Pages: finished briefs https://claude.ai/artifact/1Aks88ykiTAc13SwF7oHRJ.
+- The last two managers, `session_01JMNsS9zv4G8YR31NgfZ6Xf` (told by Mark to archive itself when batch 14 finishes) and `session_01JMNsSAwnKosjtX7cBNkw6s` (this hand-over), do no further work.
 
-## Waits on Mark
+## The era 1 finish plan
 
-1. **The sample faults.** Ephrem (Open-Gaps 458), Moses the Black (457) and John Wesley (459). The recommendation was one change order for all three. He has not ruled.
-2. **The kit shape for traditions known only through their opponents or their own writings** (Open-Gaps 456).
-3. **A possible change order on the 18 cards dated through a named editor** (Open-Gaps 452).
-4. **A check of the site by eye** after #1856, and the promotion of `main` to `live`.
-5. Whether to regrade Justin Martyr or Bardaisan (Open-Gaps 460, 461). The recommendation was no.
+On one page for Mark: https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib. Its question, "Is this the plan, in this order?" (A as laid out, B fold the eight cards into the batches, C regroup), has no answer yet. Its cost section still shows the dollar caps that were dropped later; bring the page up to date when it next goes to Mark.
+
+What "done" means (Decision-Log, 2026-11-26 and 2026-11-28): every era 1 tradition, person and council at C or better (new work at B or with Mark's sign-off), the era 1 brief, and every era 1 card in the new layout with its timeline. Only D and below are upgraded this pass.
+
+What is left after batch 14:
+
+1. **Card session.** Eight cards into the new layout, timeline included, for texts that already pass: Irenaeus of Lyon, Hermas, Pliny the Younger, Marcion of Pontus, Polycrates of Ephesus, Dionysius of Alexandria, Novatian, and the Roman church (third century). The briefs are settled and are not touched.
+2. **Batch 15:** Valentinian and other Gnostic Christianities (D, 206 words), the Palestinian church (D, 196), Danubian Latin Christianity (D, 235), with the Palestinian and Danubian cards.
+3. **Batch 16:** Modalist Monarchianism (F, 155), the Bardaisanite current (F, 147), with their cards, and the era 1 brief (`kinds/era.md`). Their sources were vendored on 2026-11-26 (Open-Gaps 437). The 28 November handover says the era brief is "revised to option b"; no entry in `Decision-Log.md` or `Open-Gaps.md` says what option b is. Ask Mark before the era brief starts.
+4. **Era recording player.** Nothing on the site can play an era recording yet, because the narration manifest is keyed by entry. A small code session, done before the era brief is recorded.
+5. **Recording runs** after batches 15 and 16, in Daniel, each under 25,000 credits in Mark's words, sample first.
+6. **Close-out.** Era 1 checked against the definition; Mark looks at the site; this page updated; hand-over.
+
+Left out by Mark's rulings: the nine already at C or better (Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius); the Ebionites ("leave it"); Novatianism (B).
+
+## Usage dashboard
+
+"Church Family Tree use", https://claude.ai/artifact/DGSeJPe9pGmkCvoZ1zLj8P. To refresh it: run `python3 tools/cft_usage_report.py <outdir> 60` (the Cloudflare host is connected in the container), upload `cft_usage.json` to the dashboard as an asset, and point every dataset's `source.url` at the new upload with `updated` set. On 2026-11-29 at 01:49 UTC the figures had not moved since the last upload (154 visits in 60 days, almost none since 27 November).
 
 ## Open items
 
 | Item | Branch @ commit | Where it stands |
 |---|---|---|
-| Clement rework | `claude/cft-rework-clement` @ `cc2431088` | Set aside: stories at C or better wait until every D and F is done. |
-| Methodius fixes | `claude/cft-release-batch12-13` @ `8e6583f11` | Held; the earlier live text stays (Open-Gaps 451). Batch 14 rebuilds the story new. |
-| `praat-parselmouth` | none | Every recording session must have it installed (`pip install praat-parselmouth`). `Build/tools/check_narration_chunk.py` needs it for the pitch check. |
-
-Every earlier manager's session is archived. Mark archived the Suetonius grade session, the Justin Martyr sessions and the Justin and Bardaisan release session on 2026-11-28. The Justin and Bardaisan release session still showed an unpushed-work flag when archived; its pull request #1860 had merged.
-
-Daniel's voice reference is recorded (Decision-Log, "Daniel's voice reference is recorded", 2026-11-28): −23.4 LUFS, 136 Hz, in `Build/tools/tree-narration-voice-references.json`. Tradition and council runs are gated like Alice's.
-
-## Next stories, era 1 order
-
-1. Batch 14 (above). Suetonius is released.
-2. The Valentinian/Gnostic and Palestinian traditions (old short texts, D). First check whether the sources hold more than the live text uses. The Valentinian/Gnostic may be the Open-Gaps 456 shape.
-3. The thin traditions, with their cards: Danubian Latin, Modalist Monarchianism, Bardaisanite (Open-Gaps 417, 437).
-4. The era 1 brief, revised to option b.
-5. Then the nine at C or better: Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius. Then the tools cleanup in Open-Gaps.
-
-The cards not yet in the new layout are listed in `Handover_era1_2026-11-28.md`.
+| Clement rework | `claude/cft-rework-clement` @ `cc2431088` | Set aside: C or better is not upgraded this pass. |
+| `praat-parselmouth` | none | Every recording session must have it installed (`pip install praat-parselmouth`) for `Build/tools/check_narration_chunk.py`. |
