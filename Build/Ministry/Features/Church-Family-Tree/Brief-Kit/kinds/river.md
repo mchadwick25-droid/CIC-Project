@@ -24,7 +24,7 @@ A river brief is told from its finished, checked river card: every claim stands 
 
 ## Length
 
-Aim at about three minutes (about 450 words), up to about four and a half (675) where the river's centuries call for it. Mark rules on each river's length with its heart on the finished-drafts page.
+A river covers many centuries and a great deal of record, so it runs longer than a tradition or an era (Mark, 2026-11-29: "these may be a little longer given the amount of data and time they would cover"). Aim at about four and a half minutes (about 675 words), up to about six (900) where the river's centuries and record call for it. Mark rules on each river's length with its heart on the finished-drafts page.
 
 ## Traps
 
