@@ -73,3 +73,8 @@ Not cut, though named as candidates: the what-came-of-it paragraph (it carries t
 
 - Old: "martyrs, a bishop who wrote on Scripture in Latin,"
 - New: "martyrs, Victorinus, a bishop who wrote on Scripture in Latin,"
+
+## Mark's change order: name them
+
+- Old: "a bishop on Ambrose's side, and he cursed"
+- New: "a bishop on Ambrose's side, Anemius, and he cursed"

@@ -35,3 +35,8 @@ Seven, as before: Noetus, Callistus and Sabellius act; Hippolytus, Tertullian, D
 ## Review fixes after the trim
 
 - Bar 15, paragraph 5 last sentence. Old: "and to clear his own name." New: "and to clear himself of holding it." (full sentence: "...from fear of Hippolytus and to clear himself of holding it.")
+
+## Mark's change order: name them
+
+- Old: "Rome's bishop let it spread"
+- New: "Rome's bishop, Zephyrinus, let it spread"
