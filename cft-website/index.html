@@ -157537,6 +157537,19 @@ function ensureEdgesDetail(){
   }
   return edgesDetailLoad===true?null:edgesDetailLoad;
 }
+// A river's card on the slim page holds only its id, lane, title, dates and short description; the rest is in
+// data/rivers/<id>.json and merges into that card object when the river opens.
+const riverCardOf=k=>(DATA.riverCards||[]).find(c=>c.lane===k);
+const loadedRivers=new Set(), riverLoads=new Map();
+function ensureRiver(card){
+  if(!SLIM_MAP||!card||!card.id||loadedRivers.has(card.id))return null;
+  let p=riverLoads.get(card.id);
+  if(!p){
+    p=fetchJSON('data/rivers/'+encodeURIComponent(card.id)+'.json').then(rest=>{mergeInto(card,rest);loadedRivers.add(card.id);riverLoads.delete(card.id);},err=>{riverLoads.delete(card.id);throw err;});
+    riverLoads.set(card.id,p);
+  }
+  return p;
+}
 let pendingCard=null;
 function cardNotice(headingHTML,bodyHTML){
   stopNarration(); hideTip();
@@ -157568,6 +157581,8 @@ function preloadFor(target){
   const swallow=p=>{if(p)p.catch(()=>{});};
   const link=target.closest('.edge-line,.edge-hit,.tie');
   if(link){swallow(ensureEdgesDetail());return;}
+  const river=target.closest('.river-name[data-lane],.river-group[data-lane]');
+  if(river){swallow(riverCardOf(+river.dataset.lane)&&ensureRiver(riverCardOf(+river.dataset.lane)));return;}
   const who=target.closest('.who-name[data-key],.tray-row[data-key]');
   if(who){const P=whoPeople[who.dataset.key]; if(P)personCardWaits(P).forEach(swallow); return;}
   const node=target.closest('[data-id],[data-trad]');
@@ -160674,11 +160689,11 @@ function riverBeganHTML(k){
   return h+sources.map(x=>`<div class="edge"><span class="k">${esc(x.kind||'')}</span><br><b>${esc(x.work)}</b>${x.file?`<br>${esc(x.file)}${x.lines?`, lines ${esc(x.lines)}`:''}`:''}</div>`).join('');
 }
 function openPanelRiver(f,members){
-  return whenLoaded(()=>[ensureEdgesDetail()],esc(f.name),()=>openPanelRiverNow(f,members));
+  return whenLoaded(()=>[ensureEdgesDetail(),ensureRiver(riverCardOf(f.k))],esc(f.name),()=>openPanelRiverNow(f,members));
 }
 function openPanelRiverNow(f,members){
   hideTip(); pinMovement(null); clearConnections();
-  const k=f.k, card=(DATA.riverCards||[]).find(c=>c.lane===k);
+  const k=f.k, card=riverCardOf(k);
   const count=`${members.length} ${members.length===1?'tradition':'traditions'}`;
   let h=`<h2 id="panelTitle">${esc(f.name)}</h2>`, links=[];
   if(!card){

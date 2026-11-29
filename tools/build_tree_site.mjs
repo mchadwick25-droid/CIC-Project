@@ -79,7 +79,7 @@ function main() {
   for (const [s, d] of mismatched) {
     console.error(`copy differs from its source: ${path.relative(ROOT, d)} <- ${path.relative(ROOT, s)}`);
   }
-  console.log(`tree site: ${own.length} own files (the map page slimmed, ${Object.keys(slim.entries).length} card files added), ${shared.length} shared files, ${mismatched.length} mismatched, in ${path.relative(ROOT, OUT)}/`);
+  console.log(`tree site: ${own.length} own files (the map page slimmed, ${Object.keys(slim.entries).length} tradition card files and ${Object.keys(slim.rivers).length} river card files added), ${shared.length} shared files, ${mismatched.length} mismatched, in ${path.relative(ROOT, OUT)}/`);
   if (mismatched.length) process.exit(1);
 }
 
