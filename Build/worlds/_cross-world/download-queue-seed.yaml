@@ -32693,3 +32693,311 @@ queue:
     verified_by: 'Era 1 Library session, 2026-11-26: archive.org metadata read, title page read in the OCR, the wanted passage located, djvu.txt fetched, byte count equal to the listed size'
     status: downloaded
     vendored_as: jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt
+
+  - title: "Early history of the Christian church : from its foundation to the end of the fifth century"
+    author: "Louis Duchesne"
+    translator: "Claude Jenkins (vol 3); vols 1-2 translator not verified"
+    year: 1909
+    world: "river-card historians / Early Church; Latin West"
+    why: "English text of a held French work"
+    url: "https://archive.org/details/earlyhistoryof01duch"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1909, publisher London : J. Murray; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Early history of the Christian church. Volume II From its foundation to the end of the fifth century"
+    author: "Louis Duchesne"
+    translator: "not verified"
+    year: 1922
+    world: "river-card historians / Early Church; Latin West"
+    why: "vol 2"
+    url: "https://archive.org/details/earlyhistoryofch0002unse"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1922, publisher London : John Murray; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Early history of the Christian church : from its foundation to the end of the fifth century"
+    author: "Louis Duchesne"
+    translator: "Claude Jenkins"
+    year: 1924
+    world: "river-card historians / Early Church; Latin West"
+    why: "vol 3"
+    url: "https://archive.org/details/earlyhistoryofch0003unse"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1924, publisher New York : Longmans, Green; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The mission and expansion of Christianity in the first three centuries"
+    author: "Adolf von Harnack"
+    translator: "James Moffatt"
+    year: 1908
+    world: "river-card historians / Early Church"
+    why: "Lutheran counterpart to Duchesne; vol 1 only here"
+    url: "https://archive.org/details/missionexpansion01harnuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1908, publisher London : Williams and Norgate ; New York : G.P. Putman's Sons; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The Apostolic Fathers"
+    author: "J. B. Lightfoot"
+    translator: "—"
+    year: 1885
+    world: "river-card historians / Early Church"
+    why: "Anglican bishop-scholar; apostolic and post-apostolic communities"
+    url: "https://archive.org/details/apostolicfathers02ligh"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1885, publisher London and New York : Macmillan and co.; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The history of the christian religion and church during the three first centuries"
+    author: "August Neander"
+    translator: "—"
+    year: 1831
+    world: "river-card historians / Early Church; all rivers"
+    why: "First Three Centuries (1831 English)"
+    url: "https://archive.org/details/historyofchristi01nean"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1831, publisher London : Printed for C. J.G. & F. Rivington; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "early church history to A.D. 313"
+    author: "H. M. Gwatkin"
+    translator: "—"
+    year: 1909
+    world: "river-card historians / Early Church"
+    why: "Expert, provisional"
+    url: "https://archive.org/details/earlychurchhisto0001henr"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1909, publisher None; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The church in the Roman empire before A.D. 170"
+    author: "W. M. Ramsay"
+    translator: "—"
+    year: 1893
+    world: "river-card historians / Early Church"
+    why: "Asia Minor, to about 170"
+    url: "https://archive.org/details/churchinroma00rams"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1893, publisher New York, London, G.P. Putnam's Sons; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The Arians of the fourth century : their doctrine, temper, and conduct, chiefly as exhibited in the councils of the church, between A.D. 325, & A.D. 381"
+    author: "J. H. Newman"
+    translator: "—"
+    year: 1833
+    world: "river-card historians / Non-Nicene (Homoian)"
+    why: "Orthodox-side advocate; use with a counter-voice"
+    url: "https://archive.org/details/ariansA2a183300newmuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1833, publisher London : Printed for J.G. & F. Rivington; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Studies of Arianism : chiefly referring to the character and chronology of the reaction which followed the council of Nicæa"
+    author: "H. M. Gwatkin"
+    translator: "—"
+    year: 1882
+    world: "river-card historians / Non-Nicene (Homoian)"
+    why: "Expert, stance not verified"
+    url: "https://archive.org/details/studiesofarianis0000gwat"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1882, publisher Cambridge : Deighton, Bell, and Co. ; London : G. Bell; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Our Unitarian heritage; an introduction to the history of the Unitarian movement"
+    author: "Earl Morse Wilbur"
+    translator: "—"
+    year: 1925
+    world: "river-card historians / Non-Nicene (Unitarian)"
+    why: "Inside Unitarian voice"
+    url: "https://archive.org/details/ourunitarianheri00wilb"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1925, publisher Boston : Beacon Press; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Universalism in America : a history"
+    author: "Richard Eddy"
+    translator: "—"
+    year: 1886
+    world: "river-card historians / Non-Nicene (Universalist)"
+    why: "Inside Universalist voice; vol 1"
+    url: "https://archive.org/details/universalisminam01eddy"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1886, publisher Boston : Universalist Publishing House; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Manual of universal church history"
+    author: "Johann Alzog"
+    translator: "Pabisch and Byrne"
+    year: 1900
+    world: "river-card historians / Latin West"
+    why: "Catholic whole-church survey; vol 1 (Gill 1900)"
+    url: "https://archive.org/details/manualofuniversa01alzouoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1900, publisher Dublin : M.H. Gill; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Manual of universal church history"
+    author: "Johann Alzog"
+    translator: "Pabisch and Byrne"
+    year: 1902
+    world: "river-card historians / Latin West"
+    why: "Cincinnati 1902 set; person confirms which volume"
+    url: "https://archive.org/details/manualofuniversa00alzo"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1902, publisher Cincinnati : The Robert Clarke Company; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Lectures on the history of the Eastern Church"
+    author: "A. P. Stanley"
+    translator: "—"
+    year: 1883
+    world: "river-card historians / Greek East"
+    why: "Expert, sympathetic Anglican outsider"
+    url: "https://archive.org/details/lectureseasternc00stanuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1883, publisher London : J. Murray; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "A history of the Holy Eastern Church : the Patriarchate of Antioch"
+    author: "J. M. Neale"
+    translator: "—"
+    year: 1873
+    world: "river-card historians / Greek East; Africa"
+    why: "Patriarchate of Antioch volume only; Alexandria volumes not found on archive.org"
+    url: "https://archive.org/details/ahistoryofthehol00nealuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1873, publisher London : Rivingtons; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The Orthodox Eastern Church"
+    author: "Adrian Fortescue"
+    translator: "—"
+    year: 1908
+    world: "river-card historians / Greek East"
+    why: "Catholic outsider; 1908 2nd ed."
+    url: "https://archive.org/details/orthodoxeasternc00fortuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1908, publisher London : Catholic Truth Society; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The lesser eastern churches"
+    author: "Adrian Fortescue"
+    translator: "—"
+    year: 1913
+    world: "river-card historians / Syriac East; Africa"
+    why: "Catholic outsider on the Oriental churches"
+    url: "https://archive.org/details/lessereasternchu00fortuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1913, publisher London : Catholic Truth Society; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "A short history of Syriac literature"
+    author: "William Wright"
+    translator: "ed. Norman McLean"
+    year: 1894
+    world: "river-card historians / Syriac East"
+    why: "Expert, provisional"
+    url: "https://archive.org/details/shorthistoryofsy00wrig"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1894, publisher London, Black; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The Syrian Church in India"
+    author: "G. M. Rae"
+    translator: "—"
+    year: 1892
+    world: "river-card historians / Syriac East (Thomas Christians)"
+    why: "Expert, Scottish missionary-teacher"
+    url: "https://archive.org/details/cu31924029361346"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1892, publisher Edinburgh : W. Blackwood; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Early eastern Christianity"
+    author: "F. C. Burkitt"
+    translator: "—"
+    year: 1904
+    world: "river-card historians / Syriac East"
+    why: "Expert, provisional"
+    url: "https://archive.org/details/earlyeasternchri00burk_0"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1904, publisher London : J. Murray; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "The Nestorian monument in China"
+    author: "P. Y. Saeki"
+    translator: "—"
+    year: 1916
+    world: "river-card historians / Syriac East (China)"
+    why: "Expert, Japanese scholar"
+    url: "https://archive.org/details/nestorianmove00saekuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1916, publisher London : S.P.C.K; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Ancient Coptic churches of Egypt"
+    author: "Alfred J. Butler"
+    translator: "—"
+    year: 1884
+    world: "river-card historians / Africa"
+    why: "Expert, provisional; vol 1"
+    url: "https://archive.org/details/ancientcopticchu01butl"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1884, publisher Oxford, Clarendon press; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "L'Afrique chrétienne"
+    author: "Henri Leclercq"
+    translator: "—"
+    year: 1904
+    world: "river-card historians / Africa (Latin North Africa)"
+    why: "Inside, provisional; vol 1 of 2"
+    url: "https://archive.org/details/lafriquechrtie00lecl"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1904, publisher Paris, V. Lecoffre; scanner flag: no scanner flag; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Institutes of ecclesiastical history, ancient and modern"
+    author: "J. L. von Mosheim"
+    translator: "—"
+    year: 1861
+    world: "river-card historians / All rivers"
+    why: "Protestant whole-run survey"
+    url: "https://archive.org/details/institutesofeccl01moshuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1861, publisher New York : Carter; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "Text-book of ecclesiastical history"
+    author: "J. K. L. Gieseler"
+    translator: "—"
+    year: 1836
+    world: "river-card historians / All rivers"
+    why: "Protestant whole-run survey"
+    url: "https://archive.org/details/textbookofeccles02gies"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1836, publisher Philadelphia, Carey, Lea, and Blanchard; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "A history of the papacy during the period of the reformation"
+    author: "Mandell Creighton"
+    translator: "—"
+    year: 1882
+    world: "river-card historians / Latin West"
+    why: "Anglican expert; 1378-1527; vol 1"
+    url: "https://archive.org/details/historyofpapacyd01crei"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1882, publisher London : Longmans, Green; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
+
+  - title: "History of Latin Christianity : including that of the popes to the pontificate of Nicolas V"
+    author: "H. H. Milman"
+    translator: "—"
+    year: 1872
+    world: "river-card historians / Latin West"
+    why: "Anglican expert; Latin Christianity"
+    url: "https://archive.org/details/latinchristianit01milmuoft"
+    rights_basis: pd-us-by-date
+    verified_by: "archive.org /metadata read 2026-11-29 (title, date 1872, publisher London : J. Murray; scanner flag: NOT_IN_COPYRIGHT; not access-restricted). Page images not opened."
+    status: not-yet-downloaded
