@@ -239,6 +239,19 @@
           "note": "Bar Hebraeus lived 1226 to 1286. The file holds only the editors' Latin of his Syriac."
         }
       ]
+    },
+    {
+      "when": "1890",
+      "headline": "A translator reads the reply as making the faith a crime",
+      "witness": "Arthur McGiffert, Eusebius's translator",
+      "lines": [
+        {
+          "when": "1890",
+          "text": "Reads Trajan's reply as making the faith itself a crime.",
+          "reference": "Arthur McGiffert, note to Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19561-19576",
+          "note": "Historians have argued whether the reply protected Christians."
+        }
+      ]
     }
   ],
   "keyWorks": [
@@ -262,7 +275,7 @@
     "Pliny gives no number of those he had led away, and does not use the word death. Later writers take it that they died, and their counts of the dead grow.",
     "The record does not say what became of the two slave women, of the citizens sent to Rome, or of the Christians of Bithynia after Trajan's reply.",
     "The numbers in danger and the temples filling again are Pliny's own claims, made in a letter that argues for pardon.",
-    "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, and Eusebius says it checked the persecution to a degree."
+    "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, Eusebius says it checked the persecution to a degree, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime."
   ],
   "sources": {
     "ownWords": [

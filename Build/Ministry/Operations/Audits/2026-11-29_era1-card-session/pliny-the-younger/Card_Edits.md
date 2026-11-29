@@ -65,3 +65,14 @@ Card written to `pliny-the-younger.card.json`. Checked against `tools/validate-c
 
 ## Not applied
 - None. Optional notes were not applied.
+
+## Aligned to the brief (Mark's ruling 2026-11-29)
+
+Mark's ruling: keep recording and brief as is; change the card to align, and use "about" if a date is not clear. The brief says (closing paragraph but one): "Historians have argued since whether the reply protected Christians, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime." The card now says that and no more. The brief gives no date from McGiffert and no governorship years, so `datesNote` and the dating `uncertain` item stay as the timeline check left them.
+
+| Field | Old words | New words | Brief sentence it matches |
+|---|---|---|---|
+| `timeline`, new last period | (removed by timeline check 7) | when "1890"; headline "A translator reads the reply as making the faith a crime"; witness "Arthur McGiffert, Eusebius's translator"; line "Reads Trajan's reply as making the faith itself a crime."; note "Historians have argued since whether the reply protected Christians."; reference "Arthur McGiffert, note to Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19561-19576" | "Historians have argued since whether the reply protected Christians, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime." |
+| `uncertain[6]` | "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, and Eusebius says it checked the persecution to a degree." | "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, Eusebius says it checked the persecution to a degree, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime." | same sentence |
+
+Not restored, because the brief does not say it: the old line's "the early Fathers' reading ... is a mistake", "unlawful religion", "though Trajan advises moderation"; McGiffert's 110 or 111 and the 111 to 113 dates (`datesNote`, old `uncertain[2]`, timeline note on the letter). The 1890 is the year of his edition, kept from the old period. The census card carries the same two changes, with each `secondReading` as it was. `modernWorks` already lists McGiffert with "Covers the English of the two letters, the dating of the governorship, and Trajan's reply." and is unchanged.

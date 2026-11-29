@@ -103963,7 +103963,7 @@
      {
       "when": "In Pius's time as bishop, by two old accounts",
       "headline": "Written in Rome while his brother Pius was bishop",
-      "witness": "An old list of the church's books, whose writer is unknown, and a catalogue of Rome's bishops",
+      "witness": "An old list of the church's books, whose writer is unknown, and a catalog of Rome's bishops",
       "lines": [
        {
         "when": "Very recently in our times",
@@ -103973,9 +103973,9 @@
        },
        {
         "when": "In Pius's time as bishop",
-        "text": "A catalogue of Rome's bishops says that in Pius's time as bishop his brother Ermes wrote a book holding the command the angel gave him, when he came to him dressed as a shepherd.",
+        "text": "A catalog of Rome's bishops says that in Pius's time as bishop his brother Ermes wrote a book holding the command the angel gave him, when he came to him dressed as a shepherd.",
         "reference": "Liberian Catalogue (cic/texts/liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt, lines 66660-66662)",
-        "note": "The catalogue is a much later source, drawn up in the fourth century. The Latin is given in Duchesne's edition of the catalogue."
+        "note": "The catalog is a much later source, drawn up in the fourth century. The Latin is given in Duchesne's edition of the catalog."
        },
        {
         "when": "Date unknown",
@@ -105119,6 +105119,19 @@
         "note": "Bar Hebraeus lived 1226 to 1286. The file holds only the editors' Latin of his Syriac."
        }
       ]
+     },
+     {
+      "when": "1890",
+      "headline": "A translator reads the reply as making the faith a crime",
+      "witness": "Arthur McGiffert, Eusebius's translator",
+      "lines": [
+       {
+        "when": "1890",
+        "text": "Reads Trajan's reply as making the faith itself a crime.",
+        "reference": "Arthur McGiffert, note to Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19561-19576",
+        "note": "Historians have argued whether the reply protected Christians."
+       }
+      ]
      }
     ],
     "keyWorks": [
@@ -105142,7 +105155,7 @@
      "Pliny gives no number of those he had led away, and does not use the word death. Later writers take it that they died, and their counts of the dead grow.",
      "The record does not say what became of the two slave women, of the citizens sent to Rome, or of the Christians of Bithynia after Trajan's reply.",
      "The numbers in danger and the temples filling again are Pliny's own claims, made in a letter that argues for pardon.",
-     "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, and Eusebius says it checked the persecution to a degree."
+     "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, Eusebius says it checked the persecution to a degree, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime."
     ],
     "sources": {
      "ownWords": [
@@ -110571,44 +110584,44 @@
       ]
      },
      {
-      "when": "After the war",
+      "when": "After the war, about 263",
       "headline": "War, then plague",
       "witness": "Dionysius's letter to his people, kept by Eusebius",
       "lines": [
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "A pestilential disease follows the war, and at the approach of the feast Dionysius writes again to the brethren, describing the sufferings it brings.",
         "reference": "Eusebius, Church History VII.22.1 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41026-41028)",
-        "note": "Eusebius gives no year here. McGiffert dates the letter shortly before Easter of 263 (lines 41028-41031)."
+        "note": "Eusebius gives no year here. The year is reached by reckoning, and the old sources do not fix it: McGiffert reasons that the letter to Hierax, written while the war was still going on, belongs to 262, and that this one, written after the war closed, belongs to shortly before Easter of 263 (lines 41026-41031). It is told as about 263."
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "He writes that everything is tears and every one is mourning, and wailings resound daily through the city because of the multitude of the dead and dying.",
         "reference": "Eusebius, Church History VII.22.2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41041-41044)"
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "He says the pestilence did not keep aloof from the Christians, but the heathen it assailed more severely.",
         "reference": "Eusebius, Church History VII.22 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41077-41079)",
         "note": "His own claim."
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "Most of the brethren, he says, were unsparing in their love: they visited the sick fearlessly and ministered to them, died with them most joyfully, and drew the sickness from their neighbors to themselves.",
         "reference": "Eusebius, Church History VII.22 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41091)"
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "The best of the brethren, including some presbyters and deacons and people of the highest reputation, died in this way, so that this form of death, through the great piety and strong faith it showed, seemed to him to lack nothing of martyrdom.",
         "reference": "Eusebius, Church History VII.22.8 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41106-41110)"
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "They took the bodies of the saints in their open hands and bosoms, closed their eyes and mouths, and bore them away on their shoulders and laid them out.",
         "reference": "Eusebius, Church History VII.22.9 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41112-41115)"
        },
        {
-        "when": "After the war",
+        "when": "After the war, about 263",
         "text": "With the heathen, he says, everything was otherwise: they deserted those who began to be sick, fled from their dearest friends, cast them into the streets half dead and left the dead unburied.",
         "reference": "Eusebius, Church History VII.22.10 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41120-41124)",
         "note": "His own claim about his neighbors; no account of the plague by a pagan is held."
