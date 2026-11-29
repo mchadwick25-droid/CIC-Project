@@ -1,44 +1,53 @@
-# Batch 15 (era 1): Valentinian and other Gnostic Christianities, the Palestinian church, Danubian Latin Christianity
+# Batch 15 (era 1): Danubian Latin Christianity, Modalist Monarchianism, Bardaisanite current, and the era 1 brief
 
-Mark's yes: "start batch 15's slate" (chat, 2026-11-29), after his "a" to the era 1 finish plan (https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib), whose step 3 names this batch. Grade folder: `grade-batch-15/` (beside the story folders). No dollar cap on the batch (Mark, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful"); each stage runs in its own session; hand over at 60,000 tokens of context.
+Mark's yes: "start batch 15's slate" (chat, 2026-11-29), after his "a" to the era 1 finish plan (https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib), whose step 3 named Valentinian, Palestinian and Danubian. Rescoped by Mark the same day (see Rulings). Grade folder: `grade-batch-15/` (beside the story folders). No dollar cap (Mark, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful"); each stage runs in its own session; hand over at 60,000 tokens of context.
 
-Slate facts (file and line for each): `Slate_Facts.md`. Mark's slate page: https://claude.ai/artifact/UZSqrgHSXkt5QtSWpvMhrY
+Slate facts (file and line for each): `Slate_Facts.md` (sections 3, 4 and 5 are in the batch; 1 and 2 are not). Mark's slate page, version 2: https://claude.ai/artifact/UZSqrgHSXkt5QtSWpvMhrY
 
 ## Stage
 
-Stage 0, the slate: done, waiting for Mark's reply. Next stage on his reply: step 1 research for each story, ending at the hearts page (each story's tier and length).
+Stage 0, the slate: done, waiting for Mark's reply to the four questions on the page. Next stage on his reply: step 1 research for each story, in the order below, ending at the hearts page (each story's tier and length, and the era brief's one shape question).
 
-## Stories
+## Stories, in order
 
 | # | Story | Kind | Live text | Grade on file | Before the kit? | Step | Open items |
 |---|---|---|---|---|---|---|---|
-| 1 | `valentinian-and-other-gnostic-christianities` | tradition | 206 words | B (rigor B, craft B) | No: new work, nothing approved | 0 slate, waiting | Q1 whether it runs; Q2 shape (Open-Gaps 456); Q3 census links. Card is in the new layout built on the old text; needs bringing to the new brief. |
-| 2 | `palestinian-church-pre-constantinian` | tradition | 196 words | C (rigor B, craft C) | No: new work | 0 slate, waiting | Q1 whether it runs. Card in old layout, built with the brief. Source list has 6 rows; held texts left out (Church History in Greek, Pamphilus's Apology, Jerome). |
-| 3 | `danubian-latin-christianity` | tradition | 235 words | D (rigor C, craft D) | No: new work | 0 slate, waiting | Card in old layout, built with the brief. Rulings below. Fix `floorNote`, `sourcing`, `voices` and the Palladius documented story at the card step (Open-Gaps 188 "last Homoian bishops"). |
+| 1 | `danubian-latin-christianity` | tradition | 235 words | D (rigor C, craft D) | No: new work | 0 slate, waiting | Rulings below. Card (old layout) built with the brief; fix `floorNote`, `sourcing`, `voices` and the Palladius documented story (Open-Gaps 188 "last Homoian bishops") at the card step. Aquileia 381 told once (here or in the documented story). |
+| 2 | `modalist-monarchianism` | tradition | 155 words | F (rigor F, craft F) | No: new work | 0 slate, waiting | Shape (Open-Gaps 456): known through opponents; slate recommends one scene, the two hearings at Smyrna. Card (old layout) built with the brief. Libya missing from `modernCountries`. |
+| 3 | `bardaisanite-current` | tradition | 147 words | B rigor, F craft | No: new work | 0 slate, waiting | Researcher reads `bardaisan-of-edessa/Outline.md` first. Shape: slate recommends the songs Ephrem answered as the scene. Card (old layout) built with the brief; `floorNote` credits the Chronicle of Edessa with an editor's note. "Ephraim" spelling to "Ephrem". |
+| 4 | era 1 brief (era I, "The Early Church Era", 70 to 312) | era | none | none | New | 0 slate, waiting | Researched last, after stories 1 to 3 have their outlines done; kind kit `kinds/era.md`. Tier and length with its heart. One shape question to Mark at the hearts stop (finish plan). `kinds/era.md` Steps still says the brief waits for the era card, which now has its short description and timeline; slate asks Mark. Slug and folder to be set when research starts. |
 
-Census home and card file: the census entry in `cic-website/data/world-census.json` (the tree page is generated). The plan grades all three D; the grade file (2026-11-25_tradition-grades) says B, C and D. Mark's rule of 2026-11-28: "we are only upgrading things that are d and below this pass". The slate asks him (Q1).
+## Out of the batch
+
+- `valentinian-and-other-gnostic-christianities` (B) and `palestinian-church-pre-constantinian` (C): already pass under "we are only upgrading things that are d and below this pass" (Mark, 2026-11-28). Their live texts stay. Their cards go to the card session (Mark, 2026-11-29: "yes, the cards for valentinian and palestinian"). The plan listed both as D; the grade file (2026-11-25_tradition-grades) says B and C. Their slate facts stay in `Slate_Facts.md` sections 1 and 2 for the card session.
 
 ## Proposed sibling jobs (on the slate page, awaiting Mark)
 
-- Valentinian: the schools after Valentinus; `valentinus` keeps the man; Irenaeus, Tertullian, Clement keep their lines.
-- Palestinian: the province before 312; Eusebius as witness; Pamphilus one beat; Origen from his hearers' side; Alexandria one line each.
-- Danubian: the Danube sees at home, both sides, neither carried forward; Ulfila stays his; Aquileia 381 told once (this story or the documented story).
-- No outline has to come first.
+- Danubian: both sides, neither carried forward; Ulfila stays his; Aquileia 381 told once.
+- Modalist: Hippolytus credited once as the only witness for Noetus and Callistus; Roman church keeps Callistus; Tertullian keeps his answer; Dionysius's Libyan side in one beat.
+- Bardaisanite: followers only (Greek translations by pupils, Harmonius's songs, the Bardaisanites Ephrem faced); the person story keeps the man and the Avida dialogue.
+- Era brief: the age and the questions left for the traditions; no retelling of their stories.
+- No outline has to come first, except the Bardaisanite researcher reads the Bardaisan outline first and the era brief is researched last.
 
 ## Census links proposed (Mark decides each)
 
-- Recommended now: Alexandria → Valentinian "argued against"; Valentinian → Bardaisanite link; "Irenaeus of Lyons" → "Lyon" on the Valentinian entry; Palestinian ↔ Alexandria "argued against" (Demetrius over Origen).
-- After the hearts: Roman church and imperial church → Valentinian; Pamphilus's home; Easter synod; Palestinian's continued-as edge; Danubian Aquileia 381 edges, the "gave rise to" modern sentence, Niceta.
+- Recommended now: Alexandria argued against Modalist (Dionysius); Bardaisanite and Valentinian link; "Ephraim" to "Ephrem" on the Bardaisanite entry and two edges; Libya in Modalist `modernCountries`.
+- After the hearts: Modalist and Montanism; Bardaisanite and Manichaeism; Danubian Aquileia 381 edges, the "gave rise to" modern sentence, Niceta.
+- Danubian `floorNote`, `sourcing`, `voices` and the Bardaisanite `floorNote` are corrected at the card step.
 
 ## Rulings (Mark's words)
 
 - "start batch 15's slate" (chat, 2026-11-29).
 - Danubian, 2026-11-26 (Decision-Log "Danubian Latin: the two open questions settled by the sources"): "i am not an expert and cant answer these knowbledly, follow the sources". The Homoian bishops of Sirmium, Mursa, Singidunum and Ratiaria are this entry's voice and also stay in `homoian-arian-christianity`; a brief gives both sides and carries neither forward. Niceta is told at the end as what came of the tradition (Paulinus, Carmina 17, 27; Gennadius, Lives 22), not inside its window. Open-Gaps 437.
+- "we are only upgrading things that are d and below this pass" (2026-11-28, per the finish plan).
+- "yes, combine and move the cards for the other two to the card session"; then "yes, the cards for valentinian and palestinian" (chat, 2026-11-29): Valentinian and Palestinian cards move to the card session; Modalist and Bardaisanite join the batch.
+- "yes, add the era brief" (chat, 2026-11-29).
 - Cap lifted, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful, sometimes it takes more. the cap is crap."
-- Open-Gaps 456 (shape for traditions known only through opponents or their own writings): unruled; Valentinian's options are on the slate.
+- Open-Gaps 456 (shape for traditions known only through opponents or their own writings): unruled; options on the slate page.
+- The Decision-Log does not yet carry the 2026-11-29 rescoping rulings; the release stage logs them.
 
 ## Notes for the next session
 
-- This session could not attach the repo with push access (the attach request was refused), so the clone at `/home/user/mchadwick25-droid/cic-project` is read-only. This README and `Slate_Facts.md` are uncommitted. Release needs push access.
-- Kit rulings are the ones on `main`; the container cannot load churchfamilytree.com.
-- Cost so far: one Opus hand for the slate facts (about 228,000 subagent tokens, 82 tool uses, about 9 minutes). Dollars are not priced in the thread.
+- This session could not attach the repo with push access (the attach request and `git push` were both refused by the permission classifier), so the clone at `/home/user/mchadwick25-droid/cic-project` is read-only. The README and `Slate_Facts.md` are committed locally on branch `claude/cft-batch-15-slate` and not pushed. Release needs push access.
+- The container cannot load churchfamilytree.com.
+- Cost so far: two Opus hands for the slate facts (about 228,000 and 190,000 subagent tokens). Dollars are not priced in the thread.
