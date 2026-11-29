@@ -610,7 +610,7 @@ test('a tradition page runs in the card\'s order: short description, line, brief
 });
 
 test('a page with none of the new fields shows its other sections, and no timeline control', () => {
-  const page = generate(census)('tree/roman-church-third-century.html');
+  const page = generate(census)('tree/donatism.html');
   assert.doesNotMatch(page, /<h2>Timeline<\/h2>|<h2>Open Questions<\/h2>|class="tl-all"|Sources for this brief/);
   for (const h of ['People and Stories', 'Connections', 'Legacy and Today', 'Sources']) assert.match(page, new RegExp(`<h2>${h}</h2>`), h);
 });

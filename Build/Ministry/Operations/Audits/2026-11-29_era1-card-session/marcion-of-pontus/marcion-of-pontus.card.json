@@ -1,0 +1,515 @@
+{
+  "shortDescription": "Marcion taught at Rome, in the middle of the second century, that the God who made the world was not the Father of Jesus. He kept a Scripture of his own, one Gospel and Paul's letters, and founded churches that spread far; everything we know of him comes from the writers who answered him.",
+  "knownFor": "A teacher at Rome who held that the God of the law was not the Father of Jesus, and whose own churches spread widely.",
+  "otherNames": [
+    {
+      "name": "Marcion of Sinope",
+      "note": "in Epiphanius of Salamis"
+    }
+  ],
+  "datesNote": "Taught at Rome in the middle of the second century",
+  "placeNote": "Pontus, then Rome",
+  "role": "Founder of the Marcionite churches",
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "A shipmaster from Pontus",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Justin calls him a man of Pontus.",
+          "reference": "Justin, First Apology 26 (anf01, line 14943)",
+          "note": "Justin wrote while Marcion was alive."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says Marcion was born in Pontus, on the sea called the Euxine, which is the Black Sea.",
+          "reference": "Tertullian, Against Marcion I.1 (anf03, lines 22516, 22554-22555)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian calls him that shipmaster of Pontus.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21331-21332)",
+          "note": "The word is shipmaster; no held source says he owned ships or was rich."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rhodo, a writer against the Marcionites, calls him the mariner Marcion.",
+          "reference": "Eusebius, Church History, the chapter on Rhodo (npnf201, lines 29074-29086)",
+          "note": "Eusebius quotes Rhodo. The word is missing in many manuscripts, but found in the best ones, the translator says."
+        }
+      ]
+    },
+    {
+      "when": "In the time of Hyginus",
+      "headline": "Cerdo at Rome, Marcion after him, and Polycarp's visit",
+      "witness": "Irenaeus of Lyon, writing about a generation after Marcion",
+      "lines": [
+        {
+          "when": "In the time of Hyginus",
+          "text": "Cerdo comes to live at Rome. He teaches that the God proclaimed by the law and the prophets is not the Father of Jesus.",
+          "reference": "Irenaeus, Against Heresies I.27.1 (anf01, lines 33564-33570)",
+          "note": "Hyginus is the ninth bishop of Rome in Irenaeus's list (lines 39970-39971)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Marcion of Pontus succeeds him and develops his doctrine.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33572-33573)"
+        },
+        {
+          "when": "In Anicetus's time",
+          "text": "Marcion flourishes at Rome, under Anicetus, the tenth bishop.",
+          "reference": "Irenaeus, Against Heresies III.4.3 (anf01, lines 39983-39984)",
+          "note": "Tertullian names a later bishop, Eleutherus; see the period One church with Rome, then cast out."
+        },
+        {
+          "when": "In Anicetus's time",
+          "text": "Irenaeus says Polycarp, coming to Rome, turned many away from Valentinus, Marcion and the rest of the heretics.",
+          "reference": "Irenaeus, Against Heresies III.3.4 (anf01, lines 39871-39874)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Two gods, the law against the gospel, a Scripture of his own",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says Marcion declared the God proclaimed by the law and the prophets to be the author of evils, a lover of war, infirm of purpose and contrary to Himself.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33572-33576)",
+          "note": "Irenaeus's report; no word of Marcion's own survives."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says that in Marcion's teaching Jesus came from the father above the God who made the world, and abolished the prophets, the law and all that God's works.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33577-33582)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says that in his teaching only the souls that had learned his doctrine will be saved, and that the body, taken from the earth, cannot share in salvation.",
+          "reference": "Irenaeus, Against Heresies I.27.3 (anf01, lines 33596-33598)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says the separation of the law and the gospel is Marcion's special and principal work.",
+          "reference": "Tertullian, Against Marcion I.19 (anf03, lines 23734-23736); Latin, Oehler (lines 4337-4338)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian names the Antitheses, or contradictory propositions, which set the gospel at variance with the law.",
+          "reference": "Tertullian, Against Marcion I.19 (anf03, lines 23738-23741)",
+          "note": "The Antitheses is lost; it is known through Tertullian."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says the Marcionites own the Antitheses and make ostentatious use of it.",
+          "reference": "Tertullian, Against Marcion IV.4 (anf03, lines 29245-29248)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says Marcion's Gospel names no author.",
+          "reference": "Tertullian, Against Marcion IV.2 (anf03, lines 29088-29090)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says he mutilated the Gospel according to Luke, removing all that is written about the generation of the Lord. Tertullian says he seems to have singled out Luke for his mutilating.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33581-33584); Tertullian, Against Marcion IV.2 (anf03, lines 29097-29103)",
+          "note": "Mutilated is the opponents' word; Marcion's claim comes below."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says he dismembered the letters of Paul. Tertullian says he kept the short letter to Philemon and rejected the two to Timothy and the one to Titus, and wanted to retitle Ephesians as the letter to the Laodiceans.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33589-33590); Tertullian, Against Marcion V.21 (anf03, lines 40391-40395) and V.17 (lines 39599-39601)",
+          "note": "The held texts give no count of the letters he kept."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says he rejected John's Apocalypse.",
+          "reference": "Tertullian, Against Marcion IV.5 (anf03, lines 29308-29309)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian reports Marcion's own claim, argued in the Antitheses: the Gospel current in the church had been interpolated by the defenders of Judaism, to join the law and the prophets to it.",
+          "reference": "Tertullian, Against Marcion IV.4 (anf03, lines 29249-29255)",
+          "note": "Tertullian's report of what Marcion argued."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says the Marcionites allege that Marcion did not so much innovate as restore the faith, after it had been adulterated.",
+          "reference": "Tertullian, Against Marcion I.20 (anf03, lines 23767-23770)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says Marcion appealed to Paul's letter to the Galatians, where Paul rebukes even apostles, to win credit for his own Gospel.",
+          "reference": "Tertullian, Against Marcion IV.3 (anf03, lines 29149-29151, 29158-29159)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says he persuaded his disciples that he was more worthy of credit than the apostles who handed down the Gospel.",
+          "reference": "Irenaeus, Against Heresies I.27.2 (anf01, lines 33586-33588)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says that, in Marcion's teaching, baptism was given only to the unmarried, the widowed, those living in celibacy, or those who had divorced.",
+          "reference": "Tertullian, Against Marcion I.29 (anf03, lines 24533-24537)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian says Marcion, brooding over where evil comes from, set Jesus' saying that a good tree bears no bad fruit beside the words of the Creator in Isaiah, that He creates evil. He took the Creator for the bad tree, and found another, good God in Christ's kindness.",
+          "reference": "Tertullian, Against Marcion I.2 (anf03, lines 22613-22639)",
+          "note": "Tertullian's hostile account; Marcion's own reasons are not known."
+        }
+      ]
+    },
+    {
+      "when": "While Marcion lived",
+      "headline": "Justin names him to the emperor",
+      "witness": "Justin Martyr, First Apology 26 and 58",
+      "lines": [
+        {
+          "when": "While Marcion lived",
+          "text": "Justin writes to the emperor Antoninus Pius that there is a Marcion of Pontus, alive and teaching his disciples to believe in some other god greater than the Creator.",
+          "reference": "First Apology 1 and 26 (anf01, lines 13961-13962, 14943-14945); Greek, Rauschen (lines 729-731)",
+          "note": "The words of the Greek differ a little from the English print; the card gives both."
+        },
+        {
+          "when": "While Marcion lived",
+          "text": "Says that, in every race of people, with the demons' help, Marcion has made many speak against God and deny the maker of the universe.",
+          "reference": "First Apology 26 (Greek, Rauschen, lines 732-734; anf01, lines 14945-14946)",
+          "note": "The demons are Justin's explanation of Marcion's success."
+        },
+        {
+          "when": "While Marcion lived",
+          "text": "Says Marcion is teaching men to deny that God is the maker of all things, and that the Christ the prophets foretold is His Son; he preaches another god and another son, and many have believed him.",
+          "reference": "First Apology 58 (anf01, lines 16131-16136)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "One church with Rome, then cast out",
+      "witness": "Tertullian of Carthage, writing some sixty years after Marcion",
+      "lines": [
+        {
+          "when": "In Eleutherus's time",
+          "text": "Marcion and Valentinus are at first believers in the church of Rome, under Bishop Eleutherus.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21335-21337)",
+          "note": "Irenaeus puts Marcion under Anicetus. By Irenaeus's own list Eleutherus came two bishops later (lines 39849-39851, 39983-39984), so the two writers differ."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says his first faith was the church's own, and that a letter of his own proves it.",
+          "reference": "Tertullian, Against Marcion I.1 (anf03, lines 22580-22581)",
+          "note": "Elsewhere Tertullian asks what if the Marcionites deny it, and do not acknowledge the letter (lines 29243-29246)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says that in the first warmth of faith he gave money to the church: two hundred sesterces.",
+          "reference": "Tertullian, Against Marcion IV.4 (anf03, lines 29239-29241); Prescription against Heretics 30 (anf03, lines 21339-21341)",
+          "note": "The sources give no modern value for the sum."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says Marcion and Valentinus were expelled more than once, for a restless curiosity that spread to the brothers in the church.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21337-21339)",
+          "note": "Said of the two men together."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says the church cast out his gift along with him.",
+          "reference": "Tertullian, Against Marcion IV.4 (anf03, lines 29241-29243); Latin, Oehler (lines 8454-8455)",
+          "note": "The text does not say the money was handed back."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says that when they were finally banished into permanent excommunication, they scattered the poisons of their doctrines.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21342-21344)",
+          "note": "Poisons is Tertullian's charge."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says Marcion afterward professed repentance and was offered reconciliation if he brought back those he had led astray, but death prevented him.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21344-21348)",
+          "note": "Only Tertullian says this, and in the same passage his bishop differs from Irenaeus's."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The church answers him",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Justin writes a book against Marcion. Irenaeus quotes it: Justin would not have believed the Lord Himself if He had announced any other than He who is our framer, maker and nourisher.",
+          "reference": "Irenaeus, Against Heresies IV.6.2 (anf01, lines 44907-44917)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says Theophilus wrote a discourse against Marcion; Philip of Gortyna a most elaborate work, as did Irenaeus and Modestus; and Rhodo one against the heresy of Marcion.",
+          "reference": "Eusebius, Church History, the chapters on Theophilus, on Philip and Modestus, and on Rhodo (npnf201, lines 25259-25261, 25299-25304, 28925-28926)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says he means to refute Marcion out of his own writings.",
+          "reference": "Irenaeus, Against Heresies I.27.4 (anf01, lines 33617-33623)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus argues that the Gospel is fourfold, that those who make it more or fewer in number are vain, and that Marcion, rejecting the whole Gospel, boasts of a part in it.",
+          "reference": "Irenaeus, Against Heresies III.11.8-9 (anf01, lines 41120, 41142-41150)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus says Marcion met Polycarp once and asked whether he knew him; Polycarp answered that he knew him: the first-born of Satan.",
+          "reference": "Irenaeus, Against Heresies III.3.4 (anf01, lines 39882-39884)",
+          "note": "Irenaeus gives no place for the meeting. He says he saw Polycarp in his early youth (line 39860)."
+        },
+        {
+          "when": "Some sixty years after Marcion",
+          "text": "Tertullian writes Against Marcion in five books; the text we have is his third version of the work, superseding the second.",
+          "reference": "Tertullian, Against Marcion (anf03, lines 22298, 22509-22512)",
+          "note": "The span follows the date given for the first book."
+        },
+        {
+          "when": "Some sixty years after Marcion",
+          "text": "Tertullian argues that his Gospel and Marcion's cannot both be true, and that authority lies with the more ancient.",
+          "reference": "Tertullian, Against Marcion IV.4 (anf03, lines 29205-29210)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "His churches spread and lasted",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Rhodo says the heresy was divided in his time into various opinions: Potitus and Basilicus hold two principles, as Marcion does; Syneros, three natures.",
+          "reference": "Eusebius, Church History, the chapter on Rhodo (npnf201, lines 28926-28928, 29070-29086, 29096-29099)",
+          "note": "Eusebius quotes Rhodo."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Apelles is named as a follower of Marcion, and Lucan as his disciple.",
+          "reference": "Tertullian, Prescription against Heretics 30 (anf03, lines 21359-21360); Against All Heresies 6 (anf03, lines 55772-55773)",
+          "note": "The second is the book printed with Tertullian's works; its author is unknown."
+        },
+        {
+          "when": "Tertullian's time, some sixty years after Marcion",
+          "text": "Tertullian says the Marcionites make churches as wasps make combs, with Marcion their founder, or one of his swarm.",
+          "reference": "Tertullian, Against Marcion IV.5 (anf03, lines 29323-29330); Latin, Oehler (lines 8489-8490)",
+          "note": "A sneer, not a concession. The sixty years follows the date given for the first book of Against Marcion."
+        },
+        {
+          "when": "Date unknown",
+          "text": "A writer quoted by Eusebius says the Marcionites claim a multitude of martyrs for Christ.",
+          "reference": "Eusebius, Church History, the chapter on Montanus (npnf201, lines 29928-29930)",
+          "note": "The same writer adds that they do not confess Christ in truth."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says Metrodorus, who appears to have been a proselyte of the Marcionite sect, was burned at Smyrna, and a woman martyr at Caesarea is reported to have belonged to Marcion's sect.",
+          "reference": "Eusebius, Church History (npnf201, lines 23680-23681, 40473-40474)",
+          "note": "Eusebius's own hedges, appears and is reported, are kept."
+        },
+        {
+          "when": "Two centuries after Marcion",
+          "text": "Epiphanius says the Marcionites are still found, in his day, in Rome and Italy, Egypt, Palestine, Arabia, Syria, Cyprus, Upper Egypt, even Persia and other places.",
+          "reference": "Epiphanius, Panarion 42 (Greek, Holl, lines 7464-7473)",
+          "note": "Epiphanius is the one witness from this late."
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "Antitheses",
+      "about": "set the law against the gospel. It is lost and known through Tertullian of Carthage's answer"
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "Justin Martyr says many \"of every nation\" followed him. Tertullian of Carthage says the Marcionites built churches of their own.",
+      "Epiphanius of Salamis, about two centuries later, says the Marcionites were still found from Rome and Italy through Egypt, Syria and Cyprus, and even in Persia."
+    ],
+    "remembered": [
+      "Irenaeus of Lyon tells that Polycarp of Smyrna called him \"the first-born of Satan.\"",
+      "Tertullian wrote five books Against Marcion, arguing from Marcion's own Gospel and Antitheses.",
+      "Irenaeus of Lyon argued that the Gospel is fourfold, and named Marcion among those who make it fewer."
+    ]
+  },
+  "uncertain": [
+    "Almost everything known of him comes from his opponents: Justin Martyr, Irenaeus of Lyon, Tertullian of Carthage and Epiphanius of Salamis. None of his own books survives.",
+    "The teaching rests on more than one of them. Justin, writing while Marcion lived, and Tertullian, who argued from Marcion's own Antitheses, agree that he set another god above the Creator.",
+    "Several life details rest on Tertullian alone: the money cast out with him and the late offer to repent.",
+    "Tertullian places Marcion at Rome under Bishop Eleutherus. Irenaeus has him flourish under Anicetus, an earlier bishop.",
+    "That he was a bishop's son put out for violating a young woman is told by the book Against All Heresies printed with Tertullian's works, and at more length by Epiphanius. Justin, Irenaeus and Tertullian do not tell it in the passages the brief draws on.",
+    "Justin Martyr and Irenaeus of Lyon say he came from Pontus. Only Epiphanius, two centuries later, names the city of Sinope.",
+    "No old source held gives a year for his coming to Rome, his expulsion or his death.",
+    "Irenaeus says Marcion met Polycarp once. He does not say where.",
+    "Tertullian reports that the Marcionites placed about 115 years between Christ and Marcion. That is their own reckoning, not a date for Marcion.",
+    "No old source held says how many of Paul's letters Marcion kept."
+  ],
+  "sources": {
+    "about": [
+      {
+        "title": "First Apology, chapters 26 and 58",
+        "author": "Justin Martyr",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Against Heresies, Book 1 chapter 27; Book 3 chapters 3 and 4",
+        "author": "Irenaeus of Lyon",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Prescription against Heretics 30; Against Marcion, Books 1 to 5",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "Against All Heresies 6 (printed with Tertullian's works)",
+        "author": "Unknown",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "Panarion 42 (Greek)",
+        "author": "Epiphanius of Salamis",
+        "date": null,
+        "language": "Greek",
+        "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+      },
+      {
+        "title": "First Apology, Greek, ed. Gerhard Rauschen",
+        "author": "Justin Martyr",
+        "date": "1911",
+        "language": "Greek",
+        "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+      },
+      {
+        "title": "Against Marcion, Latin, in Tertulliani quae supersunt omnia, volume 2, ed. Franz Oehler",
+        "author": "Tertullian",
+        "date": "1853",
+        "language": "Latin",
+        "file": "cic/texts/tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
+      },
+      {
+        "title": "Church History, passages on Marcion and the Marcionites",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "First Apology, in Ante-Nicene Fathers, vol. 1",
+      "author": "Justin Martyr",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Against Heresies, in Ante-Nicene Fathers, vol. 1",
+      "author": "Irenaeus of Lyon",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Prescription against Heretics and Against Marcion, in Ante-Nicene Fathers, vol. 3",
+      "author": "Tertullian",
+      "file": "cic/texts/anf03_tertullian.xml"
+    },
+    {
+      "title": "First Apology, Greek (ed. Gerhard Rauschen)",
+      "author": "Justin Martyr",
+      "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+    },
+    {
+      "title": "Against Marcion, Latin (ed. Franz Oehler)",
+      "author": "Tertullian",
+      "file": "cic/texts/tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
+    },
+    {
+      "title": "Panarion 42, Greek (ed. Karl Holl)",
+      "author": "Epiphanius of Salamis",
+      "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+    }
+  ],
+  "briefReferences": [
+    "Irenaeus, Against Heresies III.3.4 (anf01, lines 39882-39884): Polycarp and Marcion, the first-born of Satan.",
+    "Justin, First Apology 26 (anf01, lines 13961-13962, 14943-14946): addressed to the emperor Antoninus Pius; Marcion, a man of Pontus, still alive and teaching, with many of every nation following him.",
+    "Tertullian, Prescription against Heretics 30 (anf03, lines 21331-21341): that shipmaster of Pontus; at first a believer in the church of Rome; expelled more than once, with Valentinus.",
+    "Tertullian, Against Marcion (anf03, lines 29239-29243; Latin, Oehler, lines 8454-8455): the money given in the first warmth of faith, rejected along with him.",
+    "Tertullian, Against Marcion I.19 (anf03, lines 23734-23741): the separation of the law and the gospel, and the Antitheses.",
+    "Irenaeus (anf01, lines 33581-33590) and Tertullian (anf03, lines 29097-29103): Luke's Gospel and Paul's letters shortened, in his opponents' account. Tertullian (anf03, lines 29249-29255): his claim that the defenders of Judaism had added to the Gospel.",
+    "Irenaeus (anf01, lines 41120, 41142-41150): the Gospel is fourfold, against Marcion. Tertullian (anf03, line 22298): Against Marcion, in five books.",
+    "Tertullian (anf03, lines 29323-29330): the Marcionites make churches as wasps make combs.",
+    "Epiphanius, Panarion 42 (Holl, lines 7464-7473): the Marcionites still found in his day, from Rome to Persia.",
+    "Justin, First Apology 26, Greek (Rauschen, lines 729-734): the opening words, and the many he had led in every race of people, with the demons' help, as Justin tells it.",
+    "Irenaeus, Against Heresies I.27.2 (anf01, lines 33572-33582): in Irenaeus's report, Marcion taught that the God of the law and the prophets, who made the world, is not the Father of Jesus.",
+    "Tertullian, Prescription against Heretics 30 (anf03, lines 21337-21341): the restless curiosity behind the expulsions, and the two hundred sesterces.",
+    "Irenaeus, Against Heresies IV.6.2 (anf01, lines 44907-44917): Justin's book against Marcion, quoted: he would not have believed the Lord Himself if He had announced any God but our maker.",
+    "Tertullian, Against Marcion I, editor's note (anf03, lines 22488-22489): the first book dated A.D. 207, some sixty years after Marcion."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Do you know me?",
+      "printed": "Dost thou know me?",
+      "work": "Irenaeus, Against Heresies III.3.4, ANF English (the Greek and Latin are not held)",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "39883",
+      "secondReading": "checked at card",
+      "uncertain": "Eusebius, quoting the same passage, gives the question as Knowest thou us (npnf201, lines 22977-22982); its translator notes that other manuscripts read a command, recognize us."
+    },
+    {
+      "modern": "I do know you: the firstborn of Satan.",
+      "printed": "I do know thee, the first-born of Satan.",
+      "work": "Irenaeus, Against Heresies III.3.4, ANF English (the Greek and Latin are not held)",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "39883-39884",
+      "secondReading": "same",
+      "uncertain": "The words are Polycarp's, as Irenaeus tells it; the narrator does not adopt the charge."
+    },
+    {
+      "modern": "There is a certain Marcion, from Pontus. Even now he is still teaching the people he has won over. He teaches them to believe in some other god, greater than the Creator.",
+      "printed": "Μαρκίωνα δέ τινα Ποντικόν, ὃς καὶ νῦν ἔτι ἐστὶ διδάσκων τοὺς πειθομένους, ἄλλον τινὰ νομίζειν μείζονα τοῦ δημιουργοῦ θεόν",
+      "work": "Justin, First Apology 26, Greek, ed. Rauschen",
+      "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+      "lines": "729-731",
+      "uncertain": "The ANF English (anf01, lines 14943-14945) reads \"And there is Marcion, a man of Pontus, who is even at this day alive, and teaching his disciples to believe in some other god greater than the Creator.\"",
+      "secondReading": "minor"
+    },
+    {
+      "modern": "Separating the law from the gospel is Marcion's own work, and his chief one.",
+      "printed": "Separatio legis et evangelii proprium et principale opus est Marcionis",
+      "work": "Tertullian, Against Marcion I.19, Latin, ed. Oehler",
+      "file": "cic/texts/tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+      "lines": "4337-4338",
+      "secondReading": "same",
+      "uncertain": "The ANF English (anf03, lines 23734-23735) reads \"Marcion's special and principal work is the separation of the law and the gospel\"."
+    },
+    {
+      "modern": "the defenders of Judaism",
+      "printed": "the defenders of Judaism",
+      "work": "Tertullian, Against Marcion IV.4, ANF English, tr. Peter Holmes",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "29252",
+      "secondReading": "checked at card"
+    },
+    {
+      "modern": "in every race of people",
+      "printed": "κατὰ πᾶν γένος ἀνθρώπων",
+      "work": "Justin, First Apology 26, Greek, ed. Rauschen",
+      "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+      "lines": "732",
+      "uncertain": "The ANF English (anf01, lines 14945-14946) reads \"many of every nation\".",
+      "secondReading": "checked at card"
+    }
+  ]
+}

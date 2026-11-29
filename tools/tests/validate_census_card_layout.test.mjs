@@ -42,7 +42,7 @@ const traditions = census.movements.filter(m => !m.kind && LAYOUT_FIELDS.every(k
 test("the census as it stands passes, and every kind takes the layout fields in its own place", () => {
   const c = structuredClone(census);
   const by = id => c.movements.find(m => m.id === id);
-  Object.assign(by("roman-church-third-century"), layout());
+  Object.assign(by(traditions[0].id), layout());
   Object.assign(by("polycarp-of-smyrna").card, layout());
   Object.assign(by("council-of-nicaea-325").council, layout());
   Object.assign(c.eras[0], layout(), { longDescription: "An era brief.", modernWorks: [{ title: "A history", author: "A. Writer" }] });

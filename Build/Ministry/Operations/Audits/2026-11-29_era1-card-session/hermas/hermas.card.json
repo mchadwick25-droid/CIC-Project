@@ -1,0 +1,622 @@
+{
+  "otherNames": [
+    "Hermas, author of the Shepherd"
+  ],
+  "shortDescription": "Hermas was a Christian in Rome in the second century who wrote the Shepherd, a book of visions in which an angel dressed as a shepherd calls the Christians of Rome to turn from sin. It gave a baptized Christian who sinned one more chance, and only one, and it was quoted as Scripture by some and shut out by others.",
+  "knownFor": "A Christian of Rome whose book of visions, the Shepherd, was read for centuries and allowed a baptized Christian who sinned one more chance to repent.",
+  "datesNote": "No source gives the year he wrote. An old list of the church's books says he wrote the Shepherd very recently in its writer's own times, in the city of Rome, while his brother Pius sat as bishop of the church of Rome, and gives no year. The years proposed for the book are modern reconstructions and are not given here.",
+  "placeNote": "Rome",
+  "role": "Writer of visions",
+  "briefSources": [
+    {
+      "title": "The Pastor of Hermas (English of F. Crombie, Ante-Nicene Fathers vol. 2)",
+      "author": "Hermas",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Against Heresies, Book 4, chapter 20",
+      "author": "Irenaeus of Lyon",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Stromata, Book 2, chapter 13: On First and Second Repentance",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "The Muratorian Canon, in Latin (ed. Martin Joseph Routh, Reliquiae Sacrae I)",
+      "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt"
+    },
+    {
+      "title": "The Muratorian Canon, in English (Ante-Nicene Fathers vol. 5)",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+      "title": "On Modesty, chapters 1, 10 and 20, in English (Ante-Nicene Fathers vol. 4)",
+      "author": "Tertullian of Carthage",
+      "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+      "title": "On Modesty, chapter 20, in Latin (ed. Franz Oehler)",
+      "author": "Tertullian of Carthage",
+      "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+      "title": "Church History, Book 3, chapter 3",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Festal Letter 39",
+      "author": "Athanasius of Alexandria",
+      "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+      "title": "Lives of Illustrious Men, chapter 10",
+      "author": "Jerome",
+      "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "Sold to Rhoda, and accused in a vision (Vision 1)",
+      "witness": "The Shepherd itself, in Hermas's own voice; no other source confirms what he tells of himself",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Says the man who raised him sold him to a woman named Rhoda in Rome.",
+          "reference": "The Pastor of Hermas, Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 648-649)",
+          "note": "Rhoda is the English form of the name printed Rhode. In the Vatican Latin the man who raised him sold a young woman, and the Leipzig Greek copy reads the same; the Palatine Latin names the woman Rada. The book never says he was later freed."
+        },
+        {
+          "when": "Many years after",
+          "text": "Says he recognized her, began to love her as a sister, saw her bathing in the Tiber, and gave her his hand and drew her out of the river.",
+          "reference": "Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 652-655)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says the sight of her beauty made him think that he would be a happy man if he could get a wife as handsome and good as she was, and that this was the only thought that passed through him.",
+          "reference": "Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 655-658)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says that as he walked on his road to the villages he fell asleep, and the Spirit carried him through a pathless place to a plain.",
+          "reference": "Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 658-678)",
+          "note": "Other copies place the walk differently: the Palatine Latin has him come to the city of Ostia."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says that as he prayed and confessed his sins the heavens were opened, and the woman he had desired greeted him from the sky and said she had been taken up there to accuse him of his sins before the Lord.",
+          "reference": "Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 679-685)",
+          "note": "Whether the visions were experiences he had or a literary form is disputed."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Has her say that the desire of wickedness arose within his heart, and that there is sin in such a case, and the sin is great.",
+          "reference": "Vision 1.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 698-704)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Sees an old woman in a splendid robe, with a book in her hand, who sits down and greets him.",
+          "reference": "Vision 1.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 746-748)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told by the old woman that God is not angry with him on account of this, but that he may convert his house, which has done wrong against the Lord and against its parents; though he loved his sons, he did not warn his house, and for that the Lord is angry with him.",
+          "reference": "Vision 1.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 769-778)",
+          "note": "She adds that on account of their sins he has been destroyed by the affairs of this world (lines 779-780)."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "A book to copy, and a day fixed (Vision 2)",
+      "witness": "The Shepherd itself, in Hermas's own voice; no other source confirms what he tells of himself",
+      "lines": [
+        {
+          "when": "A year later, by his account",
+          "text": "Goes to the country at about the same time as the year before, and the Spirit carries him to the same place; on rising from prayer he sees the old woman walking and reading a book.",
+          "reference": "Vision 2.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 857-871)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Asks for the book to copy; transcribes the whole of it letter by letter without catching the syllables, and it is snatched from his hands.",
+          "reference": "Vision 2.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 868-880)",
+          "note": "He says he did not see who took it."
+        },
+        {
+          "when": "Fifteen days after",
+          "text": "Says that after fasting and praying he is shown what the writing meant: his children have sinned against God and betrayed their parents, and his wife does not restrain her tongue.",
+          "reference": "Vision 2.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 884-900)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told in the writing that his family will be forgiven, and that forgiveness will be granted to all the saints who have sinned even to the present day if they repent with all their heart and drive all doubts from their minds.",
+          "reference": "Vision 2.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 901-908)",
+          "note": "The book uses saints and the elect for all believers."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that the Lord has sworn that if any one of His elect sins after a certain day which has been fixed, he shall not be saved, for the repentance of the righteous has limits; for the heathen, repentance will be possible even to the last day.",
+          "reference": "Vision 2.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 909-915)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told he has borne great personal tribulations because of the wrongs of his house, since he did not attend to them but was careless and engaged in his wicked transactions.",
+          "reference": "Vision 2.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 956-963)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told by a young man in a vision that the old woman is the Church, not the Sibyl, a pagan prophetess, as he had said, and that she is old because she was created first of all.",
+          "reference": "Vision 2.4 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 993-1004)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told by the old woman to write two books, one for Clement, who will send his to foreign countries, and one for Grapte, who will admonish the widows and the orphans, and to read the words in this city along with the elders who preside over the Church.",
+          "reference": "Vision 2.4 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1005-1026)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The tower (Vision 3)",
+      "witness": "The Shepherd itself, in Hermas's own voice; no other source confirms what he tells of himself",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Is shown a great tower built upon the waters of splendid square stones, built by six young men while myriads of men carry stones to it.",
+          "reference": "Vision 3.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1107-1116)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Sees the stones fit so closely that the tower looks as if it were made out of one stone.",
+          "reference": "Vision 3.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1121-1126)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told by the woman that the tower he sees being built is herself, the Church.",
+          "reference": "Vision 3.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1160-1161)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told the tower is built upon the waters because his life has been, and will be, saved through water.",
+          "reference": "Vision 3.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1180-1182)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that the stones set aside near the tower are those who have sinned and wish to repent; they may still be built in if they repent while the tower is being built, for once it is finished there will be no more room for any one.",
+          "reference": "Vision 3.5 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1243-1250)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that the white round stones are those who have faith but also the riches of this world, and who deny the Lord when tribulation comes, on account of their riches and business.",
+          "reference": "Vision 3.6 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1280-1283)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that as a round stone cannot become square unless portions are cut off, so the rich cannot be useful to the Lord unless their riches are cut down; and then, from his own case, \"When you were rich, you were useless; but now you are useful and fit for life.\"",
+          "reference": "Vision 3.6 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1294-1299)",
+          "note": "How he lost his riches is not told."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Learns that the woman appeared to him in three forms, first as an exceedingly old woman sitting in a chair, then with a youthful face but the skin and hair of age, then entirely youthful except for an old woman's hair, and that those who repent completely and with the whole heart will become young and firmly established.",
+          "reference": "Vision 3.10 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1459-1469); Vision 3.13 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1543-1545)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The angel of repentance, and one repentance (Vision 5 and the Commandments)",
+      "witness": "The Shepherd itself, in Hermas's own voice; no other source confirms what he tells of himself",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Says that after praying at home, as he sat on his couch, a man of glorious look came in, dressed like a shepherd, with a white goat's skin, a wallet on his shoulders and a rod in his hand.",
+          "reference": "Vision 5 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1693-1698)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told by him that he was sent by a most venerable angel to live with Hermas for the rest of his life, and that he is the shepherd to whom Hermas has been entrusted.",
+          "reference": "Vision 5 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1699-1705)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says the shepherd, even the angel of repentance, commanded him to write all these words.",
+          "reference": "Vision 5 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1724-1725)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is given as the first commandment belief in one God, the first words of the commandments.",
+          "reference": "Commandment 1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1746-1747, 1764-1765)",
+          "note": "Irenaeus, Origen and Athanasius each quote these words (see below)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told, when he asks whether a husband must take back a wife who has repented of adultery, that he must, but \"not frequently. For there is but one repentance to the servants of God.\"",
+          "reference": "Commandment 4.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1925-1934)",
+          "note": "This statement of one repentance stands outside the words that appear only in the Palatine Latin copy (see the line on Commandment 4.3 below)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tells the shepherd that some teachers maintain there is no other repentance than the one when people went down into the water and received forgiveness of their former sins.",
+          "reference": "Commandment 4.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1988-1994)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is answered that this was sound doctrine, for he who has received remission of his sins ought not to sin any more, but to live in purity.",
+          "reference": "Commandment 4.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1994-1997)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that those who have now believed and those who are to believe have not repentance for their sins but remission of their previous sins, and that to those called before these days the Lord has set repentance.",
+          "reference": "Commandment 4.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1997-2003)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told the Lord, knowing the weakness of men and the wiles of the devil, was merciful and set repentance for them, and has entrusted to the shepherd power over this repentance.",
+          "reference": "Commandment 4.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 2003-2012)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is told that if any one is tempted by the devil and sins, he has opportunity to repent but once; if he sins frequently after this and then repents, his repentance will be of no avail, \"for with difficulty will he live.\"",
+          "reference": "Commandment 4.3 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 2012-2023)",
+          "note": "The words \"after that great and holy calling in which the Lord has called His people to everlasting life\" occur only in the Palatine Latin copy. The Vatican and Palatine Latin end \"With difficulty will he live to God.\""
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The end of the book (Similitude 10)",
+      "witness": "The Shepherd itself, in Hermas's own voice; no other source confirms what he tells of himself",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Is told that to the shepherd alone throughout the whole world is the power of repentance assigned.",
+          "reference": "Similitude 10.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 5175-5180)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says he makes known to every man the great works of God, and hopes that all who love them and have sinned before may, on hearing these words, repent and receive life again.",
+          "reference": "Similitude 10.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 5196-5199)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Is warned to do good works, so that the building of the tower is not finished while they delay and they are rejected from it; there is now no other tower being built, and the work was suspended on their account.",
+          "reference": "Similitude 10.4 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 5263-5268)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Ends with the one who had been speaking rising from the couch, taking the Shepherd and the virgins and leaving, and saying he would send the Shepherd and the virgins back to Hermas's dwelling.",
+          "reference": "Similitude 10.4 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 5270-5273)"
+        }
+      ]
+    },
+    {
+      "when": "In Pius's time as bishop, by two old accounts",
+      "headline": "Written in Rome while his brother Pius was bishop",
+      "witness": "An old list of the church's books, whose writer is unknown, and a catalog of Rome's bishops",
+      "lines": [
+        {
+          "when": "Very recently in our times",
+          "text": "An old list of the church's books says Hermas wrote the Shepherd very recently in the writer's own times, in the city of Rome, while his brother Pius sat as bishop of the church of Rome.",
+          "reference": "The Muratorian Canon, Latin (cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt, lines 22077-22080); English (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 60178-60180)",
+          "note": "The list has no known author, and its one manuscript is of the seventh or eighth century (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 60060-60062). Eusebius and Jerome instead link him to the Hermas whom Paul greets in Romans (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 14735-14754; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 39619-39626)."
+        },
+        {
+          "when": "In Pius's time as bishop",
+          "text": "A catalog of Rome's bishops says that in Pius's time as bishop his brother Ermes wrote a book holding the command the angel gave him, when he came to him dressed as a shepherd.",
+          "reference": "Liberian Catalogue (cic/texts/liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt, lines 66660-66662)",
+          "note": "The catalog is a much later source, drawn up in the fourth century. The Latin is given in Duchesne's edition of the catalog."
+        },
+        {
+          "when": "Date unknown",
+          "text": "The list says that for this reason the book ought to be read, but cannot be made public in the church to the people, nor placed among the prophets, as their number is complete, nor among the apostles to the end of time.",
+          "reference": "The Muratorian Canon, Latin (cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt, lines 22081-22084); English (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 60180-60185)",
+          "note": "The manuscript reads \"se publicare\"; editors correct it to \"sed publicari\"."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Quoted as Scripture, and its habits copied",
+      "witness": "Later readers, some quoting it and some answering it",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Irenaeus of Lyon quotes the first words of the first commandment, \"First of all believe that there is one God, who has established all things\", and introduces them with the words \"the Scripture declared\".",
+          "reference": "Irenaeus, Against Heresies 4.20.2 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 46864-46869); Shepherd, Commandment 1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 1746-1747); Eusebius, Church History 5.8 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 28248-28249)",
+          "note": "Eusebius says of Irenaeus that he not only knows, but also receives, the Shepherd."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Clement of Alexandria writes of \"the power which spoke to Hermas by revelation\", beginning \"Divinely, therefore\".",
+          "reference": "Clement of Alexandria, Stromata 1.29 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 31436-31440)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Clement, in a chapter headed On First and Second Repentance, writes that he who has received forgiveness of sins ought to sin no more, and that the Lord, knowing the heart and foreseeing man's fickleness, has been merciful and given those who fall into transgression a second repentance.",
+          "reference": "Clement of Alexandria, Stromata 2.13 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 33172-33188)",
+          "note": "He does not name the Shepherd in this chapter; that his words follow it is plain from setting the two side by side."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Tertullian writes of the custom some have of sitting when prayer is ended, and says that if Hermas, after finishing his prayer, had not sat down on his bed but done some other thing, we should not maintain that also as a matter for observance; the line is put with a view to the order of the narration, not as a model of discipline.",
+          "reference": "Tertullian, On Prayer 16 (cic/texts/anf03_tertullian.xml, lines 58560-58573)",
+          "note": "He passes no judgment here on the book itself."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Origen gives the first words of the Shepherd's first commandment as found in \"that little treatise called The Pastor or Angel of Repentance, composed by Hermas\", and elsewhere calls it \"the little book of The Shepherd, which seems to be despised by some\".",
+          "reference": "Origen, On First Principles, in English (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 23580-23584); same, at another place (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 32405-32408)"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "A bishop's edict, and Tertullian's attack",
+      "witness": "Tertullian, an opponent, writing against a bishop's forgiveness of adultery",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Tertullian, in On Modesty, answers a bishop whom he calls \"the bishop of bishops\", who issues an edict: \"I remit, to such as have discharged (the requirements of) repentance, the sins both of adultery and of fornication.\"",
+          "reference": "Tertullian, On Modesty 1 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 7182-7189)",
+          "note": "Which bishop is meant is not settled; Tertullian does not name him."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Gives the plea he is answering: God opens His bosom to His own children, so a second repentance awaits the adulterer, who will again be a Christian.",
+          "reference": "On Modesty 10 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 8132-8138)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says he would yield his ground if the scripture of the Shepherd, which he says is the only one that favors adulterers, had deserved a place in the Divine canon, and if it had not been habitually judged by every council of Churches, even of theirs, among apocryphal and false writings.",
+          "reference": "On Modesty 10 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 8138-8144); Latin (cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, lines 72450-72456)",
+          "note": "The claim about every council is Tertullian's alone. The canon is the list of books read as Scripture."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says that the Epistle of Barnabas is more generally received among the Churches than that apocryphal Shepherd of adulterers.",
+          "reference": "On Modesty 20 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 9329-9331); Latin (cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, lines 74596-74597)"
+        }
+      ]
+    },
+    {
+      "when": "Fourth century",
+      "headline": "Disputed, then set aside",
+      "witness": "Writers of the fourth century, long after the book",
+      "lines": [
+        {
+          "when": "Early fourth century",
+          "text": "Eusebius of Caesarea writes that the book is disputed by some, and on their account cannot be placed among the acknowledged books, while by others it is thought quite indispensable for those who need instruction in the elements of the faith; hence it has been \"publicly read in churches\", and he has found that some of the most ancient writers used it.",
+          "reference": "Eusebius, Church History 3.3 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 14753-14754, 14854-14860)",
+          "note": "The date is Widely Accepted."
+        },
+        {
+          "when": "Early fourth century",
+          "text": "Eusebius writes: \"Among the rejected writings must be reckoned also the Acts of Paul, and the so-called Shepherd\".",
+          "reference": "Eusebius, Church History 3.25 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 18031-18034)",
+          "note": "The date is Widely Accepted."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Athanasius quotes the same first words \"in the most edifying book of the Shepherd\".",
+          "reference": "Athanasius, On the Incarnation (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16154-16161)"
+        },
+        {
+          "when": "367",
+          "text": "Athanasius writes in his Festal Letter that there are books \"not indeed included in the Canon, but appointed by the Fathers to be read by those who newly join us\", and names the Shepherd among them; the books of the Canon, he adds, are one thing, and these are merely read.",
+          "reference": "Athanasius, Festal Letter 39 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68817-68824)",
+          "note": "The year is Widely Accepted."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rufinus lists \"the little book which is called the Book of the Pastor of Hermas\" among books that they would have read in the Churches, but not appealed to for the confirmation of doctrine.",
+          "reference": "Rufinus, on the Creed (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 58139-58143)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Jerome writes that the book is read publicly in some churches of Greece, that it is a useful book and many of the ancient writers quote from it as authority, but that \"among the Latins it is almost unknown\".",
+          "reference": "Jerome, Lives of Illustrious Men 10 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 39625-39629)"
+        },
+        {
+          "when": "Fourth century",
+          "text": "A copy of the Pastor of Hermas stands at the end of the Sinaitic Codex, a Bible copied in the fourth century; it holds the Visions and a small part of the Commandments.",
+          "reference": "The Pastor of Hermas, introductory notice (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 576-579); Church History, notes (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 14826-14829, 67083-67085)",
+          "note": "The date is Widely Accepted."
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "The Shepherd",
+      "about": "visions, commands and parables calling the church to repent"
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "The Shepherd taught that a baptized Christian who sins may repent once, turning from sin again, and that one who keeps sinning and repenting gains nothing.",
+      "Clement of Alexandria, in a chapter headed On First and Second Repentance, sets out the same argument without naming the Shepherd: after the forgiveness given at baptism, the Lord in mercy grants a second repentance to those who fall."
+    ],
+    "remembered": [
+      "Irenaeus of Lyon quoted it as Scripture. Clement of Alexandria used it as inspired, and Origen quoted it for its teaching.",
+      "Tertullian of Carthage called it \"the only one which favours adulterers.\"",
+      "The Muratorian Canon, an old list of the church's books, says it should be read, but not in church to the people. Eusebius of Caesarea placed it among the spurious books, and also wrote that others thought it indispensable for beginners in the faith and that it was publicly read in churches. Athanasius of Alexandria named it among books not in the Canon but appointed by the Fathers to be read by those who newly join the church. Jerome of Strido found it almost unknown among the Latins."
+    ]
+  },
+  "uncertain": [
+    "What the Shepherd tells of Hermas comes from inside its visions, and no other source confirms it.",
+    "Whether the visions were experiences he had or a literary form is disputed.",
+    "Who he was and when he wrote. The Muratorian Canon makes him the brother of Pius, bishop of Rome, and says he wrote very recently in its writer's own times. Eusebius and Jerome say he was the Hermas whom Paul greets in Romans. No source gives a year, and modern scholars differ on the date.",
+    "The Muratorian Canon has no known author, and its one manuscript is of the seventh or eighth century.",
+    "Whether he was ever freed. The opening says only that the man who raised him sold him; it never says he was freed.",
+    "The words \"after that great and holy calling in which the Lord has called His people to everlasting life\" occur only in the Palatine Latin copy. The rule of one repentance also stands without them, in Commandment 4, chapter 1: \"But not frequently. For there is but one repentance to the servants of God.\"",
+    "In the text F. Crombie translated, the man who raised Hermas sold him to a woman named Rhoda. The Vatican Latin and the Leipzig Greek copy say instead that he sold a young woman.",
+    "How the text came down. For a long time the book was known only in Latin. In the nineteenth century a Greek copy from Mount Athos came to light: the last of its ten leaves is lost, three went to the University of Leipzig, and the other six were known only through a faulty transcription until they were found again at Mount Athos in 1880. No Greek copy holds the end of the book. An Ethiopic translation also survives.",
+    "Which bishop issued the edict that Tertullian attacks. Tertullian calls him \"the bishop of bishops\" and does not name him.",
+    "Tertullian's claim that every council of the churches judged the Shepherd false is his alone. In On Prayer he mocks the custom of sitting after prayer and passes no judgment on the book; whether his view of it changed between that work and On Modesty is disputed among editors."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "The Pastor of Hermas",
+        "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+        "language": "English"
+      }
+    ],
+    "about": [
+      {
+        "title": "The Muratorian Canon",
+        "author": "Unknown",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+      },
+      {
+        "title": "On Modesty, chapters 10 and 20",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+      },
+      {
+        "title": "Church History, Book 3, chapter 3, with McGiffert's notes",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "The Muratorian Canon (ed. Martin Joseph Routh, Reliquiae Sacrae I)",
+        "author": "Unknown",
+        "date": "1846",
+        "language": "Latin",
+        "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt"
+      },
+      {
+        "title": "Against Heresies, Book 4, chapter 20",
+        "author": "Irenaeus of Lyon",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Stromata, Book 2, chapter 13: On First and Second Repentance",
+        "author": "Clement of Alexandria",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+      },
+      {
+        "title": "Festal Letter 39",
+        "author": "Athanasius of Alexandria",
+        "date": "367",
+        "language": "English translation",
+        "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+      },
+      {
+        "title": "Lives of Illustrious Men, chapter 10",
+        "author": "Jerome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "On Modesty, chapter 20, in Latin (ed. Franz Oehler)",
+        "author": "Tertullian of Carthage",
+        "date": "1853",
+        "language": "Latin",
+        "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+      },
+      {
+        "title": "On Prayer, chapter 16",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "The Liberian Catalogue of the bishops of Rome (ed. Louis Duchesne, Le Liber Pontificalis I)",
+        "author": "Unknown",
+        "date": "1886",
+        "language": "Latin",
+        "file": "cic/texts/liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt"
+      }
+    ]
+  },
+  "briefReferences": [
+    "The Pastor of Hermas, tr. F. Crombie, Vision 1, chapter 1: the man who raised him sold him to Rhoda in Rome; years later he drew her out of the Tiber and thought how happy he would be with such a wife; she appeared from the heavens to accuse him of that desire.",
+    "Vision 2, chapters 2 and 4: the book the old woman gave him, forgiveness for those who repent with all their heart before a day that has been fixed, and the old woman as the Church.",
+    "Vision 3, chapters 2 to 6: the tower, the stones set aside that can still be built in if their owners repent before it is finished, and the round stones of the rich that must be cut square, turned on Hermas himself.",
+    "Vision 5: the angel of repentance, dressed as a shepherd, who gives the book its name.",
+    "Commandment 4, chapter 3: the teachers who allowed no repentance after baptism, the one repentance the Lord in mercy grants to those already called, and the man who keeps sinning and repenting.",
+    "Similitude 10, chapter 2: he makes known to everyone the great works of God, and hopes that all who love them and have sinned before may repent and receive life again.",
+    "Irenaeus, Against Heresies 4.20.2: the first Commandment quoted with the words \"the Scripture declared\".",
+    "Clement of Alexandria, Stromata 2.13: a second repentance after baptism, in words that follow the Shepherd's.",
+    "Eusebius, Church History 3.3: read publicly in churches.",
+    "The Muratorian Canon, in Routh's Latin and the English of the Ante-Nicene Fathers: written very recently; to be read, but not made public in church to the people, nor placed among the prophets or the apostles.",
+    "Tertullian, On Modesty 1: the bishop's edict forgiving adultery to those who have done penance. Chapter 20: the apocryphal Shepherd of adulterers.",
+    "Athanasius, Festal Letter 39 (367): the Shepherd among the books the Fathers appointed to be read by those who newly join the church.",
+    "Jerome, Lives of Illustrious Men 10: almost unknown among the Latins."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "When you were rich, you were of no use. But now you are useful, and fit for life.",
+      "printed": "When you were rich, you were useless; but now you are useful and fit for life.",
+      "work": "The Pastor of Hermas, Vision 3, chapter 6, tr. F. Crombie",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+      "lines": "1298-1299",
+      "secondReading": "same"
+    },
+    {
+      "modern": "Sir, I have heard some teachers say this. There is no other repentance than the one when we went down into the water, and our past sins were forgiven.",
+      "printed": "I heard, sir, some teachers maintain that there is no other repentance than that which takes place, when we descended into the water and received remission of our former sins.",
+      "work": "The Pastor of Hermas, Commandment 4, chapter 3, tr. F. Crombie",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+      "lines": "1990-1994",
+      "secondReading": "same"
+    },
+    {
+      "modern": "with difficulty will he live.",
+      "printed": "for with difficulty will he live.",
+      "work": "The Pastor of Hermas, Commandment 4, chapter 3, tr. F. Crombie",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+      "lines": "2022",
+      "uncertain": "Crombie notes that the Vatican and Palatine Latin read \"With difficulty will he live to God.\"",
+      "secondReading": "checked at card"
+    },
+    {
+      "modern": "the Scripture declared",
+      "printed": "Truly, then, the Scripture declared, which says,",
+      "work": "Irenaeus, Against Heresies 4.20.2, Ante-Nicene Fathers 1",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "46864",
+      "secondReading": "checked at card"
+    },
+    {
+      "modern": "So it ought indeed to be read. But it cannot be read out to the people in church.",
+      "printed": "Et ideo legi eum quidem oportet, se publicare ( for. sed publicari) vero in ecclesia populo, neque inter prophetas completum (for. completos) numero, neque inter apostolos, in finem temporum potest.",
+      "work": "The Muratorian Canon, Latin, ed. Martin Joseph Routh, Reliquiae Sacrae I (1846)",
+      "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+      "lines": "22081-22084",
+      "englishPrinted": "And therefore it also ought to be read; but it cannot be made public in the Church to the people, nor placed among the prophets, as their number is complete, nor among the apostles to the end of time.",
+      "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "englishLines": "60180-60185",
+      "uncertain": "The manuscript reads \"se publicare\"; the rendering follows the editors' correction \"sed publicari\". The brief quotes the first part of the sentence; the rest says the book cannot be placed among the prophets or the apostles.",
+      "secondReading": "minor"
+    },
+    {
+      "modern": "the Shepherd of adulterers",
+      "printed": "that apocryphal “Shepherd” of adulterers.",
+      "work": "Tertullian, On Modesty 20, Ante-Nicene Fathers 4",
+      "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+      "lines": "9330-9331",
+      "original": "illo apocrypho Pastore moechorum",
+      "originalFile": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+      "originalLines": "74596-74597",
+      "secondReading": "checked at card"
+    }
+  ]
+}

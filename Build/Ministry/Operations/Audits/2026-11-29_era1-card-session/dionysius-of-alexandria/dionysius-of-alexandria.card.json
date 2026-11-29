@@ -1,0 +1,594 @@
+{
+  "shortDescription": "Dionysius was bishop of Alexandria from about 247 through two persecutions and a plague, and his own letters, kept by Eusebius, are our eyewitness record of those years. Nearly a century after his death the followers of Arius quoted his words on the Father and the Son for their side, and Athanasius wrote a book to answer them.",
+  "knownFor": "Bishop of Alexandria through the persecutions of Decius and Valerian and the plague, whose letters Eusebius of Caesarea kept.",
+  "otherNames": [
+    {
+      "name": "Dionysius the Great",
+      "note": "Eusebius calls him the great bishop of Alexandria, and Basil of Caesarea calls him the great Dionysius"
+    }
+  ],
+  "datesNote": "Bishop from about 247, in the third year of the emperor Philip, which McGiffert dates from the summer of 246 to the summer of 247; died in the twelfth year of Gallienus, after seventeen years as bishop, about 264 or 265; McGiffert notes that both versions of Eusebius's Chronicle put his death in the eleventh year of Gallienus, August 263 to August 264",
+  "placeNote": "Alexandria",
+  "role": "Bishop and head of the school at Alexandria",
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "Pupil of Origen, head of the school",
+      "witness": "Eusebius, who wrote about forty to sixty years after Dionysius died",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "When Heraclas receives the bishop's office at Alexandria after Demetrius, Dionysius, who had also been one of Origen's pupils, succeeds him in the charge of the church's school.",
+          "reference": "Eusebius, Church History VI.29.4 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 36552-36559)",
+          "note": "Eusebius gives no year here. Jerome agrees, adding that Dionysius had charge of the school as a presbyter under Heraclas and was the most distinguished pupil of Origen: Lives of Illustrious Men 69 (npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40842-40844)."
+        }
+      ]
+    },
+    {
+      "when": "About 247",
+      "headline": "Bishop of Alexandria",
+      "witness": "Eusebius",
+      "lines": [
+        {
+          "when": "About 247",
+          "text": "In the third year of the emperor Philip, Heraclas dies after sixteen years in office, and Dionysius receives the bishopric of the churches of Alexandria.",
+          "reference": "Eusebius, Church History VI.35 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37071-37080)",
+          "note": "Eusebius gives the year as the third of Philip; McGiffert counts that year from the summer of 246 to the summer of 247 (lines 37073-37074). Whether Dionysius kept charge of the school once he was bishop, McGiffert says, we do not know (lines 37532-37535)."
+        }
+      ]
+    },
+    {
+      "when": "About 250",
+      "headline": "Under Decius: the search, the capture and the rescue",
+      "witness": "Dionysius's own letters, kept by Eusebius; he alone tells this story",
+      "lines": [
+        {
+          "when": "About 250",
+          "text": "The persecution under the emperor Decius is commanded. At that very hour Sabinus sends a military agent to search for Dionysius, who stays at home four days awaiting him. He says he did not flee on his own impulse nor without divine direction.",
+          "reference": "Eusebius, Church History VI.40.1-2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37639-37650)",
+          "note": "McGiffert says the edicts of Decius came early in 250, and that their aim was to make Christians deny their faith and return to the religion of the state (lines 37408-37412). That year is Widely Accepted; Dionysius does not give it. McGiffert takes Sabinus to be the prefect of Egypt (lines 37645-37649)."
+        },
+        {
+          "when": "About 250",
+          "text": "The agent searches roads, rivers and fields. Dionysius says he was smitten with blindness and did not find the house, since he did not suppose a man being pursued would stay at home.",
+          "reference": "Eusebius, Church History VI.40.3 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37652-37661)",
+          "note": "A wonder, told in his own voice. McGiffert reads it to mean that the agent did not think to go to the house at all (lines 37655-37659)."
+        },
+        {
+          "when": "About 250",
+          "text": "After the fourth day, he says, God commands him to leave, and he goes with his attendants and many of the brethren.",
+          "reference": "Eusebius, Church History VI.40.3 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37660-37664)",
+          "note": "Attendants translates a Greek word that scholars read as children, pupils or servants (lines 37662-37675)."
+        },
+        {
+          "when": "About 250",
+          "text": "Dionysius says that God's providence was made plain by what followed, in which perhaps they were useful to some.",
+          "reference": "Eusebius, Church History VI.40.3 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37676-37678)"
+        },
+        {
+          "when": "About 250",
+          "text": "Seized with those who were with him, he is taken by soldiers at about sunset to Taposiris, a small town near Alexandria. Timothy is not there and is not captured.",
+          "reference": "Eusebius, Church History VI.40.4 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37683-37701)"
+        },
+        {
+          "when": "About 250",
+          "text": "A countryman on his way to a marriage feast meets Timothy fleeing and hears the cause. He tells the guests at the table, who rise together, rush out and burst in with a shout, and the soldiers guarding Dionysius flee.",
+          "reference": "Eusebius, Church History VI.40.5-6 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37710-37721)",
+          "note": "No source says whether the guests were Christians."
+        },
+        {
+          "when": "About 250",
+          "text": "Dionysius thinks at first that they are robbers and offers them his clothes. When they tell him to rise and come away, he understands, cries out and begs them to leave and to cut off his head themselves; they raise him by force, he throws himself on the ground, and they drag him away.",
+          "reference": "Eusebius, Church History VI.40.7-8 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37723-37736)"
+        },
+        {
+          "when": "About 250",
+          "text": "They carry him out of the village on a donkey without a saddle, and Gaius, Faustus, Peter and Paul follow as witnesses.",
+          "reference": "Eusebius, Church History VI.40.9 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 37738-37749)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "In a letter to Domitius and Didymus he says that the men who dragged him and his companions away were certain persons from Mareotis, and that he, Gaius and Peter are now alone in a desert, dry place in Libya, three days' journey from Paraetonium.",
+          "reference": "Eusebius, Church History VII.11.22-23 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40395-40405)",
+          "note": "McGiffert says this letter was written while the Decian persecution was still going on, before the letter to Germanus (lines 40361-40380), and that the rescuers carried Dionysius to this place, where he stayed with two companions until the persecution ceased (lines 37749-37752)."
+        }
+      ]
+    },
+    {
+      "when": "About 251",
+      "headline": "Letters to Novatian and to Origen",
+      "witness": "Eusebius, with Jerome",
+      "lines": [
+        {
+          "when": "About 251",
+          "text": "Dionysius writes to Novatian, who said he had been led on against his will to become bishop of Rome and was dividing the Roman church. If he was led on unwillingly, Dionysius says, he will prove it by retiring willingly, for it is better to suffer everything than to divide the Church of God.",
+          "reference": "Eusebius, Church History VI.45 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 38903-38931)",
+          "note": "Eusebius gives no year here. McGiffert reasons that the letter was written soon after Novatian's election at Rome, which took place in 251 (lines 38904-38911). Jerome also reports the letter (lines 40852-40857)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Among his letters Eusebius names one written to Origen on martyrdom.",
+          "reference": "Eusebius, Church History VI.46.2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 38981-38982)",
+          "note": "McGiffert says the letter is no longer extant (line 38985). Jerome lists it as well (lines 40842-40880)."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Nepos, three days at Arsinoe and the Revelation",
+      "witness": "Dionysius's own words in his books On Promises, kept by Eusebius",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Nepos, a bishop in Egypt, teaches that the promises to the holy in the Scriptures are to be understood in a more Jewish manner, and that there will be a certain millennium, a thousand years, of bodily luxury on this earth. Relying on the Revelation of John, he writes a book, Refutation of Allegorists.",
+          "reference": "Eusebius, Church History VII.24.1-2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41288-41295)",
+          "note": "Eusebius gives no date here, and McGiffert says it can be left undetermined, though it is not improbable that it fell between the persecutions of Decius and Valerian (lines 41271-41278). Jerome gives Nepos's teaching as a thousand years' reign in the body (lines 40842-40880)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "In his books On Promises Dionysius gives his own opinion of this teaching in the first, and in the second treats the Revelation of John, naming Nepos at the beginning.",
+          "reference": "Eusebius, Church History VII.24.3 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41301-41305)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says he approves and loves Nepos for his faith, his diligence in the Scriptures and his psalmody, and holds him in more reverence because he has gone to rest; but the truth should be loved and honored most of all.",
+          "reference": "Eusebius, Church History VII.24 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41312-41318)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "In the district of Arsinoe, where this teaching had long prevailed, so that schisms and apostasies of entire churches had resulted, he calls together the presbyters and teachers of the brethren in the villages. He sits with them from morning till evening for three days going through Nepos's book.",
+          "reference": "Eusebius, Church History VII.24.6-7 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41343-41359)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Coracion, the author and mover of the teaching, says in the hearing of all the brethren present that he will no longer hold or teach it.",
+          "reference": "Eusebius, Church History VII.24.9 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41374-41378)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Turning to the Revelation, Dionysius says that some before him have set the book aside altogether, pronouncing it without sense and its title false.",
+          "reference": "Eusebius, Church History VII.25 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41393-41396)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says he could not venture to reject the book, as many brethren hold it in high esteem; he supposes it to be beyond his understanding, with a hidden and more wonderful meaning in every part.",
+          "reference": "Eusebius, Church History VII.25.4 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41418-41428)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He does not deny that its writer was called John, or that it is the work of a holy and inspired man, but says he cannot readily admit that he was the apostle, the son of Zebedee, the brother of James, who wrote the Gospel of John and the letter. He judges this from the character of the two writings, their forms of expression and the whole execution of the book.",
+          "reference": "Eusebius, Church History VII.25.7-8 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41453-41474)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He guesses that the writer was some other John in Asia, since, as they say, there are two monuments at Ephesus, each bearing the name of John.",
+          "reference": "Eusebius, Church History VII.25.16 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41555-41557)",
+          "note": "He gives it as a guess, on a report."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says the Gospel and the letter share many phrases, such as the life, the light, truth, grace and joy, while the Revelation is almost without a syllable in common with them. The Gospel and letter are written in elegant Greek, but the Revelation's dialect and language are not accurate Greek, with barbarous idioms and, in places, solecisms. He adds that he says this not in ridicule but to show the difference between the writings.",
+          "reference": "Eusebius, Church History VII.25.21-27 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41592-41610, 41624-41637 and 41639-41643)"
+        }
+      ]
+    },
+    {
+      "when": "Under Valerian",
+      "headline": "Trial and exile, and the answer to Germanus",
+      "witness": "Dionysius's letter to Germanus, kept by Eusebius",
+      "lines": [
+        {
+          "when": "Under Valerian",
+          "text": "Dionysius goes before Aemilianus, prefect of Egypt, with his fellow presbyter Maximus, the deacons Faustus, Eusebius and Chaeremon, and a brother from Rome. Aemilianus tells him to give up being a Christian, supposing the others would follow if he turned. Dionysius answers that one must obey God rather than men, says he worships the one only God, and will never cease to be a Christian. Aemilianus then orders them to a village near the desert, called Cephro.",
+          "reference": "Eusebius, Church History VII.11.3-5 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40128-40174)",
+          "note": "No year is given in this passage."
+        },
+        {
+          "when": "Under Valerian",
+          "text": "In the record of the hearing that he copies, the prefect says he has chosen Cephro at the command of the emperors, and that it shall by no means be permitted Dionysius or any others to hold assemblies or to enter the so-called cemeteries.",
+          "reference": "Eusebius, Church History VII.11.10 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40219-40222)"
+        },
+        {
+          "when": "Under Valerian",
+          "text": "At Cephro a large church gathers with him, of the brethren who followed from the city and those who joined from Egypt. At first, he says, they were persecuted and stoned, but afterwards not a few of the heathen forsook the idols and turned to God.",
+          "reference": "Eusebius, Church History VII.11.12-13 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40251-40258)",
+          "note": "The conversions are his own claim."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Germanus, a bishop of the time, tries to slander Dionysius, and Dionysius answers him in a letter.",
+          "reference": "Eusebius, Church History VII.11.1 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40112-40116)",
+          "note": "McGiffert says Germanus's see is not known and that he had accused Dionysius of cowardice in the face of persecution (lines 37606-37609). The charge survives only in Dionysius's answer."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Dionysius answers that Germanus boasts of many confessions, but cannot count as many as Dionysius can, of sentences, confiscations, proscriptions, plundering of goods and loss of dignities, such as came upon him under Decius and Sabinus and such as continue even now under Aemilianus.",
+          "reference": "Eusebius, Church History VII.11.18 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 40340-40352)",
+          "note": "The letter's own words place it while the persecution under Aemilianus was still going on."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The quarrel over the Son",
+      "witness": "Athanasius, writing nearly a century later as the opponent of the Arians; no year is given for the events",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Bishops in Pentapolis, Upper Libya, hold with Sabellius, that is, teach that the Father and the Son are one and the same; Athanasius says they ascribed the Son's human actions to the Father. They are so successful that the Son of God is scarcely any longer preached in the churches.",
+          "reference": "Athanasius, On the Opinion of Dionysius 5 (npnf204_athanasius-select-works-letters.xml, lines 29577-29609)",
+          "note": "Athanasius gives these bishops' teaching and Dionysius's motive in his own words."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Dionysius, who had charge of those churches, sends men to counsel them to stop. When they do not, he writes his letter to Euphranor and Ammonius, to show from the Gospels the human nature of the Savior, and that it was the Son and not the Father who was made man.",
+          "reference": "Athanasius, On the Opinion of Dionysius 5 (npnf204_athanasius-select-works-letters.xml, lines 29577-29609 and 29870-29875)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "In that letter, as the Arians cite it, the Son of God is a creature and made, alien in essence from the Father, as the husbandman is from the vine or the ship-builder from the boat, and not before he came to be.",
+          "reference": "Athanasius, On the Opinion of Dionysius 4 (npnf204_athanasius-select-works-letters.xml, lines 29541-29549)",
+          "note": "These are the words as his opponents cite them. Athanasius says: Yes, he wrote it."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Some of the brethren of his church, without asking him, go up to Rome and speak against him before Dionysius, bishop of Rome. The Roman bishop writes against the followers of Sabellius and equally against those who held what Arius was cast out of the Church for saying, that the Word of God is a thing made. He also writes to Dionysius of Alexandria to tell him what had been said against him.",
+          "reference": "Athanasius, On the Opinion of Dionysius 13 (npnf204_athanasius-select-works-letters.xml, lines 29870-29884)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Dionysius of Alexandria writes back at once, and inscribes his books \"a Refutation and a Defence.\" Eusebius lists four books of his addressed to his namesake in Rome.",
+          "reference": "Athanasius, On the Opinion of Dionysius 13 (npnf204_athanasius-select-works-letters.xml, lines 29880-29884); Eusebius, Church History VII.26.1 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41670-41672)",
+          "note": "Eusebius lists the four books but tells nothing of the quarrel."
+        },
+        {
+          "when": "Date unknown",
+          "text": "In those books, as Athanasius quotes them, he writes that there never was a time when God was not a father, and that the Son is eternal, being light of light, as the brightness of an eternal light lies before it for ever.",
+          "reference": "Athanasius, On the Opinion of Dionysius 15 (npnf204_athanasius-select-works-letters.xml, lines 29938-29962)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says the vine and the boat were examples given cursorily, as less adequate, and that he went on to more apposite ones: a plant sprung from a seed or root, and a stream flowing from a well, where the well was as it were a father and the river water from the well.",
+          "reference": "Athanasius, On the Opinion of Dionysius (npnf204_athanasius-select-works-letters.xml, lines 30043-30072)"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says that even if he has not found the word of one essence (homoousion) in the Holy Scriptures, his later reasonings, which his accusers suppressed, do not disagree with its meaning.",
+          "reference": "Athanasius, On the Opinion of Dionysius (npnf204_athanasius-select-works-letters.xml, lines 30052-30058)"
+        }
+      ]
+    },
+    {
+      "when": "After the war, about 263",
+      "headline": "War, then plague",
+      "witness": "Dionysius's letter to his people, kept by Eusebius",
+      "lines": [
+        {
+          "when": "After the war, about 263",
+          "text": "A pestilential disease follows the war, and at the approach of the feast Dionysius writes again to the brethren, describing the sufferings it brings.",
+          "reference": "Eusebius, Church History VII.22.1 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41026-41028)",
+          "note": "Eusebius gives no year here. The year is reached by reckoning, and the old sources do not fix it: McGiffert reasons that the letter to Hierax, written while the war was still going on, belongs to 262, and that this one, written after the war closed, belongs to shortly before Easter of 263 (lines 41026-41031). It is told as about 263."
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "He writes that everything is tears and every one is mourning, and wailings resound daily through the city because of the multitude of the dead and dying.",
+          "reference": "Eusebius, Church History VII.22.2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41041-41044)"
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "He says the pestilence did not keep aloof from the Christians, but the heathen it assailed more severely.",
+          "reference": "Eusebius, Church History VII.22 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41077-41079)",
+          "note": "His own claim."
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "Most of the brethren, he says, were unsparing in their love: they visited the sick fearlessly and ministered to them, died with them most joyfully, and drew the sickness from their neighbors to themselves.",
+          "reference": "Eusebius, Church History VII.22 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41091)"
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "The best of the brethren, including some presbyters and deacons and people of the highest reputation, died in this way, so that this form of death, through the great piety and strong faith it showed, seemed to him to lack nothing of martyrdom.",
+          "reference": "Eusebius, Church History VII.22.8 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41106-41110)"
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "They took the bodies of the saints in their open hands and bosoms, closed their eyes and mouths, and bore them away on their shoulders and laid them out.",
+          "reference": "Eusebius, Church History VII.22.9 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41112-41115)"
+        },
+        {
+          "when": "After the war, about 263",
+          "text": "With the heathen, he says, everything was otherwise: they deserted those who began to be sick, fled from their dearest friends, cast them into the streets half dead and left the dead unburied.",
+          "reference": "Eusebius, Church History VII.22.10 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41120-41124)",
+          "note": "His own claim about his neighbors; no account of the plague by a pagan is held."
+        }
+      ]
+    },
+    {
+      "when": "About 264 or 265",
+      "headline": "Old age and death",
+      "witness": "Eusebius",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "When the teaching of Paul of Samosata, who held that Christ was in his nature a common man, is examined at a synod at Antioch, Dionysius is entreated to come. Unable to come because of age and physical weakness, he gives his opinion by letter.",
+          "reference": "Eusebius, Church History VII.27.2 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41838-41851)",
+          "note": "Eusebius gives no year here. McGiffert says this synod was one of the earlier ones, before the one that condemned Paul (lines 41840-41850)."
+        },
+        {
+          "when": "About 264 or 265",
+          "text": "Dionysius dies in the twelfth year of the reign of Gallienus, having held the episcopate of Alexandria for seventeen years, and Maximus succeeds him.",
+          "reference": "Eusebius, Church History VII.28.3 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 41901-41913)",
+          "note": "McGiffert notes that both versions of Eusebius's Chronicle put the death in the eleventh year of Gallienus, August 263 to August 264, and says either that or the twelfth year of the History, August 264 to August 265, is undoubtedly correct (lines 41902-41906)."
+        }
+      ]
+    },
+    {
+      "when": "A generation or two later",
+      "headline": "Eusebius keeps his letters",
+      "witness": "Eusebius, who wrote about forty to sixty years after Dionysius died",
+      "lines": [
+        {
+          "when": "A generation or two later",
+          "text": "In the seventh book of his Church History Eusebius says the great bishop of Alexandria, Dionysius, shall again assist him by his own words, relating the affairs of his time in the epistles he has left.",
+          "reference": "Eusebius, Church History VII, introduction (npnf201_eusebius-church-history-life-of-constantine.xml, lines 39132-39137)"
+        },
+        {
+          "when": "A generation or two later",
+          "text": "In the third book Eusebius places the Revelation of John, if it really seem proper, among the accepted books, and again among those which some reject but others class with the accepted books.",
+          "reference": "Eusebius, Church History III.25 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 18011-18016 and 18150-18156)"
+        },
+        {
+          "when": "A generation or two later",
+          "text": "On the two tombs at Ephesus, each called John's, Eusebius writes that it is probable that it was the second, if one is not willing to admit that it was the first, who saw the Revelation ascribed by name to John.",
+          "reference": "Eusebius, Church History III.39.6 (npnf201_eusebius-church-history-life-of-constantine.xml, lines 20530-20533 and 20548-20550)"
+        }
+      ]
+    },
+    {
+      "when": "Nearly a century later",
+      "headline": "The Arians claim him; Athanasius answers",
+      "witness": "Athanasius of Alexandria, who writes as the opponent of the Arians",
+      "lines": [
+        {
+          "when": "Nearly a century later",
+          "text": "Athanasius writes a letter concerning Dionysius, to show that he too was against the Arian error, like the Synod of Nicaea, and that the Arians, the followers of Arius, libel him in claiming him as on their side. He says they have now ventured to slander the fathers, vilifying Dionysius as their partisan.",
+          "reference": "Athanasius, On the Opinion of Dionysius 1 (npnf204_athanasius-select-works-letters.xml, lines 29428-29431 and 29444-29450)",
+          "note": "Athanasius writes as a partisan against them."
+        },
+        {
+          "when": "Nearly a century later",
+          "text": "Athanasius sets Arius's own words, that the Son was not before he was begotten and there was once a time when he was not, beside Dionysius's, that God is light eternal and the brightness lies before him eternally.",
+          "reference": "Athanasius, On the Opinion of Dionysius 16 (npnf204_athanasius-select-works-letters.xml, lines 29986-29992)"
+        },
+        {
+          "when": "Nearly a century later",
+          "text": "He grants that Dionysius wrote the letter they cite, but says he wrote very many other letters, and was led to write as he did by the occasion and the person concerned, to set out the human nature of the Savior.",
+          "reference": "Athanasius, On the Opinion of Dionysius 4 (npnf204_athanasius-select-works-letters.xml, lines 29541-29559 and 29603-29609)"
+        },
+        {
+          "when": "Nearly a century later",
+          "text": "Athanasius gives as his proof that Dionysius did not hold with Arius that he was neither condemned and expelled from the church for impiety by other bishops, nor left it of his own accord as the partisan of a heresy, but died honorably within it, and his memory is retained and registered along with the fathers to the present day.",
+          "reference": "Athanasius, On the Opinion of Dionysius 3 (npnf204_athanasius-select-works-letters.xml, lines 29516-29526)"
+        }
+      ]
+    },
+    {
+      "when": "About a century later",
+      "headline": "Basil on his books",
+      "witness": "Basil of Caesarea, in a letter",
+      "lines": [
+        {
+          "when": "About a century later",
+          "text": "Basil of Caesarea writes that, as far as he knows, Dionysius first gave men the seeds of the Anomoean impiety, the later teaching that the Son is unlike the Father, but not from any depravity of mind, only from his earnest desire to resist Sabellius. He compares him to a woodman straightening an ill-grown sapling, who pulls so far the opposite way that he drags the plant awry on the other side.",
+          "reference": "Basil, Letter 9, to Maximus the Philosopher (npnf208_basil-letters-select-works.xml, lines 23710-23722)",
+          "note": "Basil adds that Dionysius at one time seems disloyal to the homoousion, and at another admits it in his reply to his namesake (lines 23774-23780). Elsewhere Basil calls him the great Dionysius (line 34882)."
+        }
+      ]
+    },
+    {
+      "when": "About 397 to 402",
+      "headline": "Rufinus and Jerome on the Arian use",
+      "lines": [
+        {
+          "when": "About 397",
+          "text": "Rufinus says that in the books Dionysius wrote against Sabellius there are things inserted of such a character that the Arians try to shield themselves under his authority, so that Athanasius felt compelled to write a defense of the work, being assured that Dionysius could not have held strange opinions and sure that these things had been interpreted by ill-disposed men.",
+          "reference": "Rufinus, Epilogue to Pamphilus's Apology for Origen (npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 45362-45375)",
+          "note": "Jerome reports Rufinus as holding that heretics corrupted such writings, introducing under the names of holy men views they cannot be believed to have held (lines 53608-53620)."
+        },
+        {
+          "when": "About 402",
+          "text": "Jerome, answering Rufinus, reports him as saying that Dionysius, in the four books against Sabellius, lapses into the dogma of Arius, but only to show that heretics had corrupted such writings. Jerome says that before Arius arose in Alexandria, things were said incautiously which cannot be defended against a malevolent criticism.",
+          "reference": "Jerome, Apology Against Rufinus II (npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 53615-53618 and 53655-53657)"
+        }
+      ]
+    },
+    {
+      "when": "692",
+      "headline": "His canons sealed by a council",
+      "witness": "The council's own canon",
+      "lines": [
+        {
+          "when": "692",
+          "text": "The council at Constantinople known as the Council in Trullo sets its seal on the canons, that is the decretal letters, of Dionysius, formerly archbishop of the great city of Alexandria.",
+          "reference": "Council in Trullo, canon 2 (npnf214_seven-ecumenical-councils.xml, lines 26731-26744)"
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "Letters",
+      "about": "on his flight under Decius, the plague, the lapsed, rebaptism and Novatian, kept in Eusebius's Church History, Books 6 and 7"
+    },
+    {
+      "title": "On Promises",
+      "about": "against Nepos, a bishop in Egypt who taught that there would be a thousand years of bodily luxury on this earth, with his study of who wrote the Revelation of John, the last book of the Bible"
+    },
+    {
+      "title": "Refutation and Defence",
+      "about": "four books answering Dionysius of Rome"
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "Eusebius opens his seventh book by saying the great bishop of Alexandria, Dionysius, shall again assist him by his own words, relating the affairs of his time in the epistles he left.",
+      "Eusebius places the Revelation of John among the accepted books if it really seem proper, and again among those some reject; on the two tombs at Ephesus each called John's, he writes that it is probable the second John saw the Revelation, if one is not willing to admit the first.",
+      "In 692 the council at Constantinople known as the Council in Trullo set its seal on the canons of Dionysius, formerly archbishop of Alexandria, which the translation glosses as his decretal letters."
+    ],
+    "remembered": [
+      "Eusebius calls him the great bishop of Alexandria.",
+      "Athanasius of Alexandria wrote a defense of him nearly a century later, when the Arians, the followers of Arius, who taught that there was once a time when the Son did not exist, claimed him.",
+      "Basil of Caesarea, in a letter, says that, as far as he knows, Dionysius first gave men the seeds of the Anomoean impiety, the later teaching that the Son is unlike the Father. Blomfield Jackson, who translated the letter, adds that Westcott quotes Lumper as putting the charge down to Basil's imperfect knowledge of his writings, and that in Letter 188 Basil calls him \"the Great.\"",
+      "Athanasius says no bishops ever condemned him or drove him out, that he never left the church of his own will, and that he died honorably within it, his memory kept among the fathers.",
+      "Basil of Caesarea compares him to a woodman who pulls a crooked sapling so far the other way that he drags it awry on the other side."
+    ]
+  },
+  "uncertain": [
+    "The story of his flight under Decius is his own, written to answer Germanus, a bishop who accused him of running away. McGiffert says Germanus's see is not known.",
+    "On the plague he writes as a bishop praising his own people.",
+    "He judged that the apostle did not write the Revelation of John, the last book of the Bible, from its thought, words and style beside the Gospel and letter of John, and from its Greek. He still would not reject the book. Before him, he says, some had rejected it altogether.",
+    "Archibald Robertson, an editor of Athanasius, says his four books to Dionysius of Rome ended that dispute.",
+    "Arthur McGiffert, who translated Eusebius, says the word Dionysius used for those with him in his flight is read as children, pupils or servants.",
+    "He says the man sent to search for him \"was smitten with blindness\" and did not find the house. McGiffert reads this as the officer not thinking to look there, since he supposed Dionysius would be elsewhere. No source says whether the wedding guests who carried him off were Christians; in an earlier letter, to Domitius and Didymus, he calls them certain persons from Mareotis.",
+    "He guessed that the writer of the Revelation was some other John of Asia, since, as they say, there are two monuments at Ephesus, each bearing the name of John.",
+    "What he says of the pagans in the plague, that they deserted their sick and cast them out half dead, is his own claim about his neighbors, and the held sources give no pagan account.",
+    "What his words on the Son meant is disputed. The vine and farmer and boat and builder images are the words as his opponents cite them. Athanasius grants he wrote them, says he wrote them for the occasion and the person concerned, about Christ's human nature, and says his four books show his real faith; in those books Dionysius calls the images examples given cursorily and less adequate. Archibald Robertson says Athanasius, not the Arians, had the right to claim him, but that the Arians had good ground at first sight, and calls the defense about Christ's human nature scarcely tenable. Rufinus, about 397, says that the books he wrote against Sabellius, who taught that the Father and the Son were one and the same, have things inserted in them, so that the Arians try to shelter under his authority. Jerome, answering Rufinus about 402, reports him as saying that in the four books against Sabellius Dionysius lapses into the dogma of Arius, but only to show that heretics had corrupted such writings, and says himself that before Arius arose things were said incautiously which cannot be defended against a malevolent criticism. Basil, about a century after Dionysius, thought he first gave men the seeds of the later error, out of zeal against Sabellius and not from bad intent.",
+    "Eusebius gives no date for Nepos's teaching, the three days at Arsinoe or the second book On Promises; McGiffert says the date can be left undetermined, though it is not improbable that it fell between the persecutions of Decius and Valerian.",
+    "Whether Dionysius kept charge of the school after he became bishop, McGiffert says, we do not know.",
+    "McGiffert says the letter to Domitius and Didymus was written while the Decian persecution was still going on, and that the rescuers carried him to a desert place in Libya, where he stayed with two companions until the persecution ceased; Dionysius himself says only that he, Gaius and Peter were alone in a desert, dry place there.",
+    "McGiffert says Eusebius was undoubtedly thinking of Dionysius's suggestion about the two Johns of Ephesus when he wrote that the second of them probably saw the Revelation."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "Letters, in Eusebius's Church History, Books 6 and 7",
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Extant fragments and letters",
+        "language": "English",
+        "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+      }
+    ],
+    "about": [
+      {
+        "title": "Church History, Books 3, 6 and 7",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "On the Opinion of Dionysius (Defence of Dionysius)",
+        "author": "Athanasius of Alexandria",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+      },
+      {
+        "title": "Letter 9, to Maximus the Philosopher",
+        "author": "Basil of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf208_basil-letters-select-works.xml"
+      },
+      {
+        "title": "Epilogue to Pamphilus's Apology for Origen (The Book Concerning the Adulteration of the Works of Origen)",
+        "author": "Rufinus of Aquileia",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "Apology Against the Books of Rufinus, Book II",
+        "author": "Jerome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "Chronicle, in Jerome's Latin",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+      },
+      {
+        "title": "Canons of the Council in Trullo, canon 2",
+        "author": "Council in Trullo",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "Church History, Books 6 and 7",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Extant fragments and letters, in Ante-Nicene Fathers, vol. 6",
+      "author": "Dionysius of Alexandria",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+    },
+    {
+      "title": "On the Opinion of Dionysius",
+      "author": "Athanasius of Alexandria",
+      "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+      "title": "Letter 9, to Maximus the Philosopher",
+      "author": "Basil of Caesarea",
+      "file": "cic/texts/npnf208_basil-letters-select-works.xml"
+    }
+  ],
+  "briefReferences": [
+    "Eusebius, Church History VI.29.4 and VI.35, tr. McGiffert: Dionysius, one of Origen's pupils, took charge of the school at Alexandria; he received the bishopric in the third year of Philip, which McGiffert dates from the summer of 246 to the summer of 247.",
+    "Church History VII, preface, and McGiffert's note on his writings: the great bishop of Alexandria, whose letters Eusebius preserved; VII.26.1 names his four books to Dionysius of Rome.",
+    "Church History VI.39, McGiffert's note: the edicts of Decius, early in 250; the aim was to make Christians deny their faith and return to the religion of the state.",
+    "Church History VI.40.1-9, from his letter to Germanus: the officer sent to search for him, four days at home, God's command to leave, capture about sunset and the march to Taposiris, the wedding guests, the soldiers fleeing, his request that they cut off his head.",
+    "Church History VII.11.1 and 11.18-19, from his letter to Germanus: Germanus, a bishop, tried to slander him; his answer. VII.11.20-23, from his letter to Domitius and Didymus: the guests as certain persons from Mareotis, and the retreat to a dry place in Libya.",
+    "Church History VII.11.3-13: the second persecution, under Valerian.",
+    "Church History VII.25, from his second book On Promises: he would not reject the Revelation; its Greek against the Gospel and letter of John; VII.25.7, the words quoted in the brief.",
+    "Church History VII.22, his plague letter: McGiffert dates it shortly before Easter 263; VII.22.8, the words quoted in the brief; VII.22.10, the pagans casting out their sick.",
+    "Church History VII.28.3: died in the twelfth year of Gallienus after seventeen years as bishop.",
+    "Athanasius, On the Opinion of Dionysius, section 5: bishops of Pentapolis in Upper Libya held with Sabellius, and Dionysius wrote to show that the Son was not the Father.",
+    "On the Opinion of Dionysius, sections 4 and 13: the words his opponents cite, and Athanasius's grant that he wrote them; some of his church went to the bishop of Rome, who wrote against both errors and wrote to Dionysius what had been said against him.",
+    "On the Opinion of Dionysius, sections 15 and 16: his four books, never a time when God was not Father, light from eternal light; Arius's own words, that there was once a time when the Son was not.",
+    "On the Opinion of Dionysius, sections 1 and 3: the Arians' claim on him, and Athanasius's proof that he was never condemned or driven out and died within the church.",
+    "Basil, Letter 9, to Maximus the Philosopher: the woodman and the crooked sapling.",
+    "Rufinus, Epilogue to Pamphilus's Apology for Origen, and Jerome, Apology Against Rufinus II: the Arians' use of his books."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Then I understood why they had come. I cried out, begging and pleading with them to go away and leave us alone. If they wanted to do a kindness, I asked them to act before the men leading me away, and cut off my head themselves.",
+      "printed": "Then I understood why they were come, and I cried out, beseeching and entreating them to depart and leave us alone. And I requested them, if they desired to benefit me in any way, to anticipate those who were carrying me off, and cut off my head themselves.",
+      "work": "Eusebius, Church History VI.40.8, quoting Dionysius's letter to Germanus, tr. Arthur Cushman McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "37729-37733",
+      "uncertain": "Salmond's English of the same letter (Extant Fragments and Letters, lines 10873-10877) reads \"if they wished to do us any good, they might anticipate those who led me captive, and strike off my head.\" The modern \"do a kindness\" and \"the men leading me away\" follow the Greek, which is legible at those words in the one Greek print held, a damaged scan of Schwartz's edition; \"why they had come\" follows the sense of both English prints, because the Greek is broken there.",
+      "secondReading": "same"
+    },
+    {
+      "modern": "That he was called John, and that this book is the writing of a John, I will not dispute. For I agree it is the work of someone holy and inspired by God. But I would not easily grant that this was the apostle, the son of Zebedee, the brother of James.",
+      "printed": "That this person was called John, therefore, and that this was the writing of a John, I do not deny. And I admit further, that it was also the work of some holy and inspired man. But I could not so easily admit that this was the apostle, the son of Zebedee, the brother of James,",
+      "work": "Dionysius, On Promises, Book 2, in Eusebius, Church History VII.25.7, tr. S. D. F. Salmond",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+      "lines": "8119-8124",
+      "uncertain": "McGiffert's English (Church History VII.25.7, lines 41453-41457) reads \"the work of one John\" and \"I agree also that it is the work of a holy and inspired man\". The modern \"the writing of a John\" follows Salmond and the Greek, which has no word for \"one\"; \"I agree\" follows McGiffert and the Greek. \"I will not dispute\" follows the Greek verb, which is future, \"I will not speak against\", where both prints say \"I do not deny\"; \"inspired by God\" renders the one Greek word the prints give as \"inspired\".",
+      "secondReading": "minor"
+    },
+    {
+      "modern": "So even this kind of death, which came from great devotion and strong faith, seemed to fall nothing short of martyrdom.",
+      "printed": "so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.",
+      "work": "Eusebius, Church History VII.22.8, quoting Dionysius's plague letter, tr. McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "41108-41110",
+      "uncertain": "Salmond's English (Extant Fragments and Letters, lines 11516-11521) reads \"so that this very form of death, in virtue of the distinguished piety and the steadfast faith which were exhibited in it, appeared to come in nothing beneath martyrdom itself.\" The modern \"even\" follows the Greek, which has a word for \"even\" there; McGiffert leaves it out, and Salmond gives it as \"this very form\"; \"devotion\" renders the Greek word the prints give as \"piety\".",
+      "secondReading": "minor"
+    }
+  ]
+}
