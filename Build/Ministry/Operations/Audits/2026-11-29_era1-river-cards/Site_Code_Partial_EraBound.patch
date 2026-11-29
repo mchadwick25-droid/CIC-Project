@@ -1,0 +1,816 @@
+diff --git a/.github/workflows/ci.yml b/.github/workflows/ci.yml
+index 379591e62..3c4182a4d 100644
+--- a/.github/workflows/ci.yml
++++ b/.github/workflows/ci.yml
+@@ -185,6 +185,7 @@ jobs:
+               - 'tools/tests/validate_census_renderings.test.mjs'
+               - 'tools/tests/validate_census_quotation_originals.test.mjs'
+               - 'tools/tests/validate_census_card_layout.test.mjs'
++              - 'tools/tests/validate_census_river_cards.test.mjs'
+               - 'tools/quote_renderings.json'
+               - 'cic/texts/**'
+               - 'cft-website/index.html'
+@@ -349,7 +350,7 @@ jobs:
+           git fetch --quiet --depth=1 --filter=blob:none origin "${{ github.base_ref || 'main' }}"
+           git show "FETCH_HEAD:cic-website/data/world-census.json" > "$RUNNER_TEMP/census-base.json"
+       - run: node tools/validate-census.mjs --base "$RUNNER_TEMP/census-base.json" --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
+-      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs
++      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_river_cards.test.mjs
+       - uses: actions/setup-python@v5
+         with:
+           python-version: "3.11"
+diff --git a/Build/tools/tree_map_view.test.mjs b/Build/tools/tree_map_view.test.mjs
+index b5c479762..d1cf7b461 100644
+--- a/Build/tools/tree_map_view.test.mjs
++++ b/Build/tools/tree_map_view.test.mjs
+@@ -423,3 +423,55 @@ for (const [label, opts] of SCREENS) {
+     await ctx.close();
+   });
+ }
++
++// A river's name on the map opens its card: the stored card's sections, the direct line one step each way, the
++// traditions, the links that cross the river, and a plain panel for a river with no stored card.
++const riverCard = JSON.parse(fs.readFileSync(path.join(root, 'cic-website', 'data', 'world-census.json'), 'utf8')).riverCards[0];
++for (const [label, opts] of SCREENS) {
++  test(`${label}: a river's name opens its card, whose links and folds work`, async () => {
++    const { ctx, page, errors } = await openMap(opts);
++    const click = sel => page.evaluate(s => document.querySelector(s).dispatchEvent(new MouseEvent('click', { bubbles: true })), sel);
++    const title = () => page.evaluate(() => document.querySelector('#panelBody #panelTitle')?.textContent);
++    await click(`.river-name[data-lane="${riverCard.lane}"]`);
++    await page.waitForSelector('#panel.open #panelBody .kindpill');
++    assert.equal(await title(), riverCard.title);
++    assert.equal(await page.textContent('#panelBody .kindpill'), 'A river');
++    assert.equal(await page.textContent('#panelBody .short-desc'), riverCard.shortDescription);
++    const folds = await page.$$eval('#panelBody details.fold > summary h3', hs => hs.map(h => h.textContent));
++    assert.deepEqual(folds, ['Timeline', 'People and stories', 'How it began', 'Connections', 'Legacy and today', 'Open questions', 'Sources']);
++    const fold = await page.$('#panelBody #fold-timeline');
++    assert.equal(await fold.evaluate(d => d.open), false);
++    await page.click('#panelBody #fold-timeline > summary');
++    assert.equal(await fold.evaluate(d => d.open), true);
++    await page.click('#panelBody #fold-timeline > summary');
++    assert.equal(await fold.evaluate(d => d.open), false);
++    // a tradition on the river opens its own card
++    await page.evaluate(() => { document.querySelectorAll('#panelBody details.fold').forEach(d => { d.open = true; }); });
++    await page.click('#panelBody #people-section button.panel-link[data-id]');
++    await page.waitForFunction(t => document.querySelector('#panelBody #panelTitle')?.textContent !== t, riverCard.title);
++    // a link that crosses the river opens the connection
++    await click(`.river-name[data-lane="${riverCard.lane}"]`);
++    await page.waitForSelector('#panelBody .kindpill');
++    await page.evaluate(() => { document.querySelectorAll('#panelBody details.fold').forEach(d => { d.open = true; }); });
++    await page.click('#panelBody #fold-connections button.panel-link[data-edge]');
++    await page.waitForFunction(() => /→|↔/.test(document.querySelector('#panelBody #panelTitle')?.textContent || ''));
++    // the direct line opens the river it leaves, which has no stored card and shows the plain panel
++    await click(`.river-name[data-lane="${riverCard.lane}"]`);
++    await page.waitForSelector('#panelBody .kindpill');
++    await page.click('#panelBody .lineage-line button.panel-link[data-river]');
++    await page.waitForFunction(() => document.querySelector('#panelBody #panelTitle')?.textContent === 'The First Churches');
++    assert.equal(await page.$('#panelBody .kindpill'), null);
++    assert.ok(await page.$('#panelBody ul.voices button.panel-link[data-id]'));
++    // the era card's "Rivers that begin here" opens a river
++    await page.evaluate(() => openEraCard(0));
++    await page.waitForSelector('#panelBody #fold-own');
++    await page.evaluate(() => { document.querySelectorAll('#panelBody details.fold').forEach(d => { d.open = true; }); });
++    const began = await page.$$eval('#panelBody button.panel-link[data-river]', bs => bs.map(b => b.textContent));
++    assert.ok(began.includes(riverCard.title), `Rivers that begin here lists ${riverCard.title}: ${began}`);
++    await page.click(`#panelBody button.panel-link[data-river="${riverCard.lane}"]`);
++    await page.waitForSelector('#panelBody .kindpill');
++    assert.equal(await title(), riverCard.title);
++    assert.deepEqual(errors, []);
++    await ctx.close();
++  });
++}
+diff --git a/cft-website/index.html b/cft-website/index.html
+index 86263e310..2e2086792 100644
+--- a/cft-website/index.html
++++ b/cft-website/index.html
+@@ -1076,6 +1076,163 @@ const DATA = {
+    "chooserTint": ""
+   }
+  ],
++ "riverCards": [
++  {
++   "id": "river-africa",
++   "lane": 4,
++   "era": 1,
++   "title": "Africa",
++   "dates": "From the first bishops Eusebius names to 312",
++   "datesNote": "The map places the river's first tradition from 150, a placing year only. Eusebius lists bishops of Alexandria from Annianus, Mark's successor, in the eighth year of Nero, and gives Mark's founding as report. The era's end in 312 is the map's.",
++   "shortDescription": "In this era the Africa river carries the church of Alexandria in Egypt. It follows the city's school of Christian teachers, among them Clement and Origen, and its bishops through years of persecution and plague.",
++   "timeline": [
++    {
++     "when": "Before the record is clear",
++     "headline": "What was said of the church's founding",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "They say, Eusebius writes, that Mark was the first sent to Egypt, preached the Gospel he had written, and first set up churches in Alexandria.",
++       "reference": "Eusebius, Church History II.16.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 11851-11853",
++       "note": "Given as report."
++      },
++      {
++       "when": "in the eighth year of Nero",
++       "text": "Annianus succeeds Mark the evangelist in charge of the church of Alexandria, Eusebius writes.",
++       "reference": "Eusebius, Church History II.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 13780-13795"
++      }
++     ]
++    },
++    {
++     "when": "From the reign of Commodus",
++     "headline": "Bishops and a school of teachers come into view",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "in the first year of Commodus",
++       "text": "Julian becomes bishop of the churches of Alexandria.",
++       "reference": "Eusebius, Church History V.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28467-28479"
++      },
++      {
++       "when": "about that time",
++       "text": "Pantaenus, a man of great learning trained among the Stoics, has charge of the school of the faithful in Alexandria. Eusebius says such a school had stood there from ancient times.",
++       "reference": "Eusebius, Church History V.10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28488, 28537-28576"
++      },
++      {
++       "when": "date unknown",
++       "text": "Clement succeeds Pantaenus in charge of the instruction in Alexandria, and the boy Origen is one of his pupils.",
++       "reference": "Eusebius, Church History VI.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33015-33044, 33079-33080"
++      }
++     ]
++    },
++    {
++     "when": "Under Severus to the 230s",
++     "headline": "Origen, from a martyr's son to the head of the school",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "in the reign of Severus",
++       "text": "A persecution reaches Alexandria. Leonides, father of Origen, is beheaded while his son is still young.",
++       "reference": "Eusebius, Church History VI.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32397, 32428-32433, 32459-32460"
++      },
++      {
++       "when": "in his eighteenth year",
++       "text": "Origen takes charge of the school of instruction in the faith.",
++       "reference": "Eusebius, Church History VI.3.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32732-32733"
++      },
++      {
++       "when": "in the tenth year of Alexander",
++       "text": "Origen moves from Alexandria to Caesarea, leaving the school to Heraclas.",
++       "reference": "Eusebius, Church History VI.25-26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36115, 36330-36334",
++       "note": "Eusebius says \"the tenth year of the above-mentioned reign\"; the reign last named is Alexander's."
++      }
++     ]
++    },
++    {
++     "when": "About 247 to the 260s",
++     "headline": "Dionysius leads the church through persecution and plague",
++     "witness": "Eusebius of Caesarea, Church History, quoting Dionysius's letters for the persecution and the plague",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "Dionysius, one of Origen's pupils, follows Heraclas in charge of the school.",
++       "reference": "Eusebius, Church History VI.29.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36552-36559"
++      },
++      {
++       "when": "in the third year of Philip",
++       "text": "Heraclas dies, and Dionysius becomes bishop of the churches of Alexandria.",
++       "reference": "Eusebius, Church History VI.35, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37071-37080"
++      },
++      {
++       "when": "a year before the emperor's decree",
++       "text": "Dionysius writes that at Alexandria the persecution began a whole year before the emperor's decree.",
++       "reference": "Eusebius, Church History VI.41.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37764-37809"
++      },
++      {
++       "when": "date unknown",
++       "text": "After war and famine, a plague follows. Dionysius writes that most of the Christians nursed the sick without fear, and many died with them.",
++       "reference": "Eusebius, Church History VII.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41026-41028, 41065-41091"
++      }
++     ]
++    },
++    {
++     "when": "The later third century",
++     "headline": "The siege of the Pyrucheium, and Pamphilus at Caesarea",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "In the siege of the Pyrucheium quarter of Alexandria, Anatolius gets the besieged out, those of the church first. Later he becomes a pastor at Laodicea in Syria.",
++       "reference": "Eusebius, Church History VII.32.7-12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42696-42767"
++      },
++      {
++       "when": "date unknown",
++       "text": "At Caesarea in Palestine, in the time of Bishop Agapius, Eusebius comes to know Pamphilus.",
++       "reference": "Eusebius, Church History VII.32.24-25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42996-43010"
++      }
++     ]
++    },
++    {
++     "when": "The Great Persecution, to 311",
++     "headline": "Bishop Peter beheaded",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "Peter becomes bishop of Alexandria after Theonas had held the office for nineteen years.",
++       "reference": "Eusebius, Church History VII.32.31, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43214-43215"
++      },
++      {
++       "when": "in the persecution",
++       "text": "Pamphilus, a presbyter of Caesarea, is put to death.",
++       "reference": "Eusebius, Church History VIII.13.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44790-44792"
++      },
++      {
++       "when": "in the ninth year of the persecution",
++       "text": "Peter, bishop of Alexandria, is seized without warning and beheaded, as if by order of Maximinus, and many bishops of Egypt die with him.",
++       "reference": "Eusebius, Church History IX.6.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47990-47999; VIII.13.7, lines 44798-44802; VII.32.31, lines 43261-43268"
++      }
++     ]
++    }
++   ],
++   "legacy": [
++    "An episode of the church of Alexandria, which lives on today. The Church in Conversation Tradition built from this entry names the Coptic Orthodox Church as its main living heir."
++   ],
++   "uncertain": [
++    "How it began. Its founding is obscure. Eusebius gives Mark's founding as something people say, and names Annianus as Mark's successor in the eighth year of Nero.",
++    "Whether there was one school. Eusebius, who says a school of sacred learning had stood there from ancient times and continued to his own day, calls the instruction a school and names the teacher in charge of it in each generation.",
++    "Where the river begins on the map. The year 150 only places the Alexandrian tradition; no old source gives it."
++   ],
++   "briefSources": [
++    {
++     "title": "Church History, in English",
++     "author": "Eusebius of Caesarea",
++     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
++    }
++   ]
++  }
++ ],
+  "statusMeta": {
+   "Built & Live": {
+    "chip": "live",
+@@ -151785,9 +151942,9 @@ function stepLineHTML(label,before,me,after){
+   const side=(x,none)=>x?`<button type="button" class="panel-link" ${x.attr}>${esc(x.name)}</button>`:`<span class="lineage-none">${esc(none)}</span>`;
+   return `<p class="lineage-line" role="group" aria-label="${esc(label)}"><span>${side(before,'none before')}</span><span class="lineage-arrow" aria-hidden="true">→</span><b>${esc(me)}</b><span class="lineage-arrow" aria-hidden="true">→</span><span>${side(after,'none after')}</span></p>`;
+ }
+-function briefSourcesHTML(list){
++function briefSourcesHTML(list,heading='Sources for this brief'){
+   if(!list||!list.length)return '';
+-  return `<div class="brief-sources"><h4>Sources for this brief</h4><ul class="person-list">${list.map(s=>`<li>${s.author&&!String(s.title).startsWith(s.author)?`${esc(s.author)}, `:''}${esc(s.title)}</li>`).join('')}</ul></div>`;
++  return `<div class="brief-sources"><h4>${esc(heading)}</h4><ul class="person-list">${list.map(s=>`<li>${s.author&&!String(s.title).startsWith(s.author)?`${esc(s.author)}, `:''}${esc(s.title)}</li>`).join('')}</ul></div>`;
+ }
+ const QUOTES_NOTE='<p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p>';
+ function briefReadHTML(text,quotesFrom,sources){
+@@ -151822,6 +151979,7 @@ function wireCard(){
+     ps.forEach(p=>{p.open=open;}); b.textContent=open?'Close every period':'Open every period';
+   }));
+   panelBody.querySelectorAll('button.panel-link[data-era]').forEach(b=>b.addEventListener('click',()=>openEraCard(+b.dataset.era)));
++  panelBody.querySelectorAll('button.panel-link[data-river]').forEach(b=>b.addEventListener('click',()=>openRiver(+b.dataset.river)));
+ }
+ function openPersonCardNow(P){
+   hideTip();
+@@ -153072,7 +153230,7 @@ function openEraCard(i){
+   hideTip(); pinMovement(null); clearConnections();
+   const e=eras[i];
+   const councils=councilEntries.filter(c=>c.era===e.num).sort((a,b)=>a.start-b.start);
+-  const born=laneKeys.filter(k=>k!==0&&eraIndexOfY(laneGenesisY[k]||0)===i).map(k=>famOf(k).name);
++  const born=laneKeys.filter(k=>k!==0&&eraIndexOfY(laneGenesisY[k]||0)===i).map(k=>riverOf(k));
+   const people=[]; riverWho.forEach((list,key)=>{if(+key.split(':')[1]===i)list.forEach(a=>people.push(a));});
+   const majors=people.filter(a=>a.major).sort((a,b)=>a.year-b.year);
+   const mapStories=(DATA.stories||[]).filter(s=>eraOfYear(+s.year)===i).sort((a,b)=>a.year-b.year);
+@@ -153095,7 +153253,7 @@ function openEraCard(i){
+     foldHTML('Traditions in this era',traditions.length,[
+       ['About this era',WORLD_CONTEXT[e.num]?`<p>${esc(WORLD_CONTEXT[e.num])}</p>`:''],
+       ['Major councils',councils.length?`<ul class="person-list">${councils.map(c=>`<li><button type="button" class="panel-link" data-id="${esc(c.id)}">${esc(c.shortName||c.name)}</button>${/\d{3}/.test(c.shortName||c.name)?'':` <span class="meta">${esc(plainDates(c.dates))}</span>`}</li>`).join('')}</ul>`:''],
+-      ['Rivers that begin here',born.length?`<p>${born.map(esc).join(' · ')}</p>`:''],
++      ['Rivers that begin here',born.length?`<p>${born.map(r=>r.members.length?`<button type="button" class="panel-link" data-river="${r.f.k}">${esc(r.f.name)}</button>`:esc(r.f.name)).join(' · ')}</p>`:''],
+       ['Traditions',tradList],
+       ['Where the map stops',ERA_CLOSE[e.num]?`<p>${esc(ERA_CLOSE[e.num])}</p>`:'']
+     ],'fold-own'),
+@@ -153117,6 +153275,100 @@ function openEraCard(i){
+   }));
+   syncWorldURL(null);
+ }
++// A river's card (River_Card_Spec): the page builds what the census does not store, from the census's entries and
++// links and the RIVER_ORIGINS record. Without a stored card a river opens as a plain panel.
++function riverOf(lane){
++  const f=FAM.find(x=>x.k===lane)||famOf(lane);
++  return {f,members:churchBodies.filter(m=>m.laneOrder===f.k).sort((a,b)=>a.start-b.start)};
++}
++function openRiver(lane){const r=riverOf(lane);openPanelRiver(r.f,r.members);}
++const riverOrigin=k=>RIVER_ORIGINS.find(x=>x.lane===k);
++const riverButton=lane=>`<button type="button" class="panel-link" data-river="${lane}">${esc(riverOf(lane).f.name)}</button>`;
++// The one link that settles where a river leaves its parent, when its record rests on a link.
++function riverOriginLink(o){
++  const e=o.basis==='lineage'?DATA.edges.find(x=>x.id===o.link):null, a=e&&byId[e.from], b=e&&byId[e.to];
++  return a&&b?{e,a,b}:null;
++}
++function riverBasisWords(o){
++  const l=o.basis==='lineage'?riverOriginLink(o):null;
++  return l?`a recorded link: ${esc(l.a.shortName||l.a.name)} ${esc(l.e.type)} ${esc(l.b.shortName||l.b.name)}`:'set by the tree\'s own record, as no recorded link settles it';
++}
++function riverLineSide(lanes,none){
++  if(!lanes.length)return `<span class="lineage-none">${esc(none)}</span>`;
++  return lanes.slice(0,3).map(riverButton).join(' · ')+(lanes.length>3?' <span class="lineage-more">and more</span>':'');
++}
++// The direct line, one step each way: the river it leaves, and the rivers that leave it.
++function riverLineHTML(k,name){
++  const o=riverOrigin(k), up=o&&o.parent!=null?[o.parent]:[], down=RIVER_ORIGINS.filter(x=>x.parent===k).map(x=>x.lane);
++  if(!up.length&&!down.length)return '';
++  let h=`<p class="lineage-line" role="group" aria-label="${esc(`Rivers before and after ${name}`)}"><span>${riverLineSide(up,'none before')}</span><span class="lineage-arrow" aria-hidden="true">→</span><b>${esc(name)}</b><span class="lineage-arrow" aria-hidden="true">→</span><span>${riverLineSide(down,'none after')}</span></p>`;
++  if(o&&o.parent!=null){
++    const l=riverOriginLink(o), conf=l?l.e.confidence:o.confidence;
++    h+=`<p class="meta">How it began: ${riverBasisWords(o)}. Confidence: ${esc(conf)}.</p>`;
++  }
++  return h;
++}
++// How a river began: the origin record's account, its basis and confidence, its reason and each source.
++function riverBeganHTML(k){
++  const o=riverOrigin(k);
++  if(!o||o.parent==null)return '';
++  const l=o.basis==='lineage'?riverOriginLink(o):null;
++  if(o.basis==='lineage'&&!l)return '';
++  const name=n=>`<button type="button" class="panel-link" data-id="${esc(n.id)}">${esc(n.shortName||n.name)}</button>`;
++  const lead=l?`<p>It grew out of ${esc(riverOf(o.parent).f.name)}: ${name(l.a)} ${esc(l.e.type)} ${name(l.b)}.</p>`:`<p>${esc(o.reason)}</p>`;
++  const conf=l?l.e.confidence:o.confidence, sources=(l?l.e.sources:o.sources)||[];
++  let h=lead+`<dl class="person-facts"><dt>Grew from</dt><dd>${riverButton(o.parent)}</dd><dt>Basis</dt><dd>${riverBasisWords(o)}</dd><dt>Confidence</dt><dd>${esc(conf)}</dd></dl>`;
++  if(l&&l.e.note)h+=`<p>${esc(l.e.note)}</p>`;
++  if(sources.length)h+=sources.map(x=>`<div class="edge"><span class="k">${esc(x.kind||x.type||'')}</span><br><b>${esc(x.work)}</b>${x.file?`<br>${esc(x.file)}${x.lines?`, lines ${esc(x.lines)}`:''}`:''}</div>`).join('');
++  return h;
++}
++function openPanelRiver(f,members){
++  return whenLoaded(()=>[ensureEdgesDetail()],esc(f.name),()=>openPanelRiverNow(f,members));
++}
++function openPanelRiverNow(f,members){
++  hideTip(); pinMovement(null); clearConnections();
++  const k=f.k, card=(DATA.riverCards||[]).find(c=>c.lane===k);
++  const traditionLine=m=>`<li><button type="button" class="panel-link" data-id="${esc(m.id)}">${esc(m.shortName||m.name)}</button> <span class="meta">${esc(plainDates(m.dates))}</span></li>`;
++  let h=`<h2 id="panelTitle">${esc(f.name)}</h2>`, links=[];
++  if(!card){
++    if(f.common)h+=`<p class="meta formal">${esc(f.common)}</p>`;
++    h+=`<p class="meta">${members.length} ${members.length===1?'tradition':'traditions'} · ${esc(riverSpan(members))}</p>`;
++    const began=riverBeganHTML(k);
++    if(began)h+=`<h3>Where it began</h3>${began}`;
++    h+=`<h3>Traditions in this river</h3><ul class="voices">${members.map(traditionLine).join('')}</ul>`;
++  }else{
++    const ei=eras.findIndex(e=>e.num===card.era);
++    const here=members.filter(m=>m.era===card.era), people=riverWho.get(`${k}:${ei}`)||[];
++    const inLane=m=>!!m&&m.laneOrder===k&&m.era===card.era;
++    links=DATA.edges.filter(e=>{const a=byId[e.from],b=byId[e.to];return a&&b&&((inLane(a)&&b.laneOrder!==k)||(inLane(b)&&a.laneOrder!==k));});
++    const crossing=(label,pick)=>{
++      const rows=links.map((e,i)=>({e,i})).filter(x=>pick(byId[x.e.from],byId[x.e.to]));
++      return rows.length?`<p class="conn-sub">${label} (${rows.length})</p><ul class="person-list">${rows.map(({e,i})=>{
++        const a=byId[e.from], b=byId[e.to], other=inLane(a)?b:a;
++        return `<li><button type="button" class="panel-link" data-edge="${i}">${esc(edgeSentence(e,a,b))}</button> <span class="meta">${esc(riverOf(other.laneOrder).f.name)} · ${esc(e.confidence)}</span></li>`;
++      }).join('')}</ul>`:'';
++    };
++    h+=`<span class="statuspill kindpill">A river</span><p class="meta">${esc(card.dates)} · ${here.length} ${here.length===1?'tradition':'traditions'} in Era ${card.era}</p>`;
++    h+=shortDescHTML(card.shortDescription);
++    h+=riverLineHTML(k,f.name);
++    h+=[
++      foldHTML('Timeline',timelineCount(card.timeline),[['',card.datesNote?`<dl class="person-facts"><dt>Dates</dt><dd>${esc(card.datesNote)}</dd></dl>`:''],['',timelineHTML(card.timeline)]],'fold-timeline'),
++      foldHTML('People and stories',here.length+people.length,[
++        ['Traditions',here.length?`<ul class="person-list">${here.map(traditionLine).join('')}</ul>`:''],
++        ['People',people.length?`<ul class="person-list">${people.map(a=>`<li><button type="button" class="panel-link" data-person="${esc(a.P.key)}">${esc(a.P.entry.name)}</button>${reviewMark(a.P.entry)} <span class="meta">${esc(plainDates(a.P.entry.dates))}</span></li>`).join('')}</ul>`:'']
++      ],'people-section'),
++      foldHTML('How it began',0,[['',riverBeganHTML(k)]],'fold-own'),
++      foldHTML('Connections',links.length,[['',crossing('Into this river',(a,b)=>inLane(b))+crossing('Out of this river',(a,b)=>inLane(a))]],'fold-connections'),
++      foldHTML('Legacy and today',0,[['',card.legacy&&card.legacy.length?listHTML(card.legacy):'']],'fold-legacy'),
++      questionsFold(card.uncertain),
++      foldHTML('Sources',0,[['Old sources',briefSourcesHTML(card.briefSources,'Works this card draws on')],['Modern works',modernWorksHTML(card.modernWorks)]],'sources-fold')
++    ].join('');
++  }
++  cardReopen=()=>openPanelRiver(f,members); cardNext=[];
++  stopNarration(); panelBody.innerHTML=h; showPanel(`river/${k}`);
++  wirePanelLinks({links}); wireCard();
++  syncWorldURL(null);
++}
+ function goIntoEra(i){
+   const cx=(window.innerWidth/2-tx)/scale;
+   scale=Z_READ; tx=window.innerWidth/2-cx*scale; ty=topInset()+18-eraY0[i]*scale;
+@@ -153157,6 +153409,18 @@ function openPanelStory(s){
+   wirePanelLinks();
+   syncWorldURL(null);
+ }
++function openPanelEdge(edg,a,b){
++  return whenLoaded(()=>[ensureEdgesDetail()],edgeHeading(edg,a,b),()=>openPanelEdgeNow(edg,a,b));
++}
++function openPanelEdgeNow(edg,a,b){
++  hideTip();
++  const sources=(edg.sources||[]).map(s=>`<li>${esc(s.work)}${s.locus?`, ${esc(s.locus)}`:''}</li>`).join('');
++  stopNarration(); panelBody.innerHTML=`<h2 id="panelTitle">${edgeHeading(edg,a,b)}</h2>
++    <p class="meta">${esc(edgeSentence(edg,a,b))} · ${esc(edg.confidence)}${isMajorEdge(edg)?' · Major connection':''}</p>
++    <p>${esc(edg.note)}</p>${edg.outcome?`<p><i>Lasting result:</i> ${esc(edg.outcome)}</p>`:''}${sources?`<h3>Sources</h3><ul>${sources}</ul>`:''}`;
++  showPanel(`connection/${edg.id}`);
++  syncWorldURL(null);
++}
+ function connButtonHTML(m){
+   const n=connectionCount(m.id);
+   if(!n)return '';
+diff --git a/cic-website/data/world-census.json b/cic-website/data/world-census.json
+index 86dd22ca2..ebe2844fa 100644
+--- a/cic-website/data/world-census.json
++++ b/cic-website/data/world-census.json
+@@ -346,6 +346,163 @@
+    "chooserTint": ""
+   }
+  ],
++ "riverCards": [
++  {
++   "id": "river-africa",
++   "lane": 4,
++   "era": 1,
++   "title": "Africa",
++   "dates": "From the first bishops Eusebius names to 312",
++   "datesNote": "The map places the river's first tradition from 150, a placing year only. Eusebius lists bishops of Alexandria from Annianus, Mark's successor, in the eighth year of Nero, and gives Mark's founding as report. The era's end in 312 is the map's.",
++   "shortDescription": "In this era the Africa river carries the church of Alexandria in Egypt. It follows the city's school of Christian teachers, among them Clement and Origen, and its bishops through years of persecution and plague.",
++   "timeline": [
++    {
++     "when": "Before the record is clear",
++     "headline": "What was said of the church's founding",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "They say, Eusebius writes, that Mark was the first sent to Egypt, preached the Gospel he had written, and first set up churches in Alexandria.",
++       "reference": "Eusebius, Church History II.16.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 11851-11853",
++       "note": "Given as report."
++      },
++      {
++       "when": "in the eighth year of Nero",
++       "text": "Annianus succeeds Mark the evangelist in charge of the church of Alexandria, Eusebius writes.",
++       "reference": "Eusebius, Church History II.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 13780-13795"
++      }
++     ]
++    },
++    {
++     "when": "From the reign of Commodus",
++     "headline": "Bishops and a school of teachers come into view",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "in the first year of Commodus",
++       "text": "Julian becomes bishop of the churches of Alexandria.",
++       "reference": "Eusebius, Church History V.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28467-28479"
++      },
++      {
++       "when": "about that time",
++       "text": "Pantaenus, a man of great learning trained among the Stoics, has charge of the school of the faithful in Alexandria. Eusebius says such a school had stood there from ancient times.",
++       "reference": "Eusebius, Church History V.10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28488, 28537-28576"
++      },
++      {
++       "when": "date unknown",
++       "text": "Clement succeeds Pantaenus in charge of the instruction in Alexandria, and the boy Origen is one of his pupils.",
++       "reference": "Eusebius, Church History VI.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33015-33044, 33079-33080"
++      }
++     ]
++    },
++    {
++     "when": "Under Severus to the 230s",
++     "headline": "Origen, from a martyr's son to the head of the school",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "in the reign of Severus",
++       "text": "A persecution reaches Alexandria. Leonides, father of Origen, is beheaded while his son is still young.",
++       "reference": "Eusebius, Church History VI.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32397, 32428-32433, 32459-32460"
++      },
++      {
++       "when": "in his eighteenth year",
++       "text": "Origen takes charge of the school of instruction in the faith.",
++       "reference": "Eusebius, Church History VI.3.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32732-32733"
++      },
++      {
++       "when": "in the tenth year of Alexander",
++       "text": "Origen moves from Alexandria to Caesarea, leaving the school to Heraclas.",
++       "reference": "Eusebius, Church History VI.25-26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36115, 36330-36334",
++       "note": "Eusebius says \"the tenth year of the above-mentioned reign\"; the reign last named is Alexander's."
++      }
++     ]
++    },
++    {
++     "when": "About 247 to the 260s",
++     "headline": "Dionysius leads the church through persecution and plague",
++     "witness": "Eusebius of Caesarea, Church History, quoting Dionysius's letters for the persecution and the plague",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "Dionysius, one of Origen's pupils, follows Heraclas in charge of the school.",
++       "reference": "Eusebius, Church History VI.29.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36552-36559"
++      },
++      {
++       "when": "in the third year of Philip",
++       "text": "Heraclas dies, and Dionysius becomes bishop of the churches of Alexandria.",
++       "reference": "Eusebius, Church History VI.35, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37071-37080"
++      },
++      {
++       "when": "a year before the emperor's decree",
++       "text": "Dionysius writes that at Alexandria the persecution began a whole year before the emperor's decree.",
++       "reference": "Eusebius, Church History VI.41.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37764-37809"
++      },
++      {
++       "when": "date unknown",
++       "text": "After war and famine, a plague follows. Dionysius writes that most of the Christians nursed the sick without fear, and many died with them.",
++       "reference": "Eusebius, Church History VII.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41026-41028, 41065-41091"
++      }
++     ]
++    },
++    {
++     "when": "The later third century",
++     "headline": "The siege of the Pyrucheium, and Pamphilus at Caesarea",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "In the siege of the Pyrucheium quarter of Alexandria, Anatolius gets the besieged out, those of the church first. Later he becomes a pastor at Laodicea in Syria.",
++       "reference": "Eusebius, Church History VII.32.7-12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42696-42767"
++      },
++      {
++       "when": "date unknown",
++       "text": "At Caesarea in Palestine, in the time of Bishop Agapius, Eusebius comes to know Pamphilus.",
++       "reference": "Eusebius, Church History VII.32.24-25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42996-43010"
++      }
++     ]
++    },
++    {
++     "when": "The Great Persecution, to 311",
++     "headline": "Bishop Peter beheaded",
++     "witness": "Eusebius of Caesarea, Church History",
++     "lines": [
++      {
++       "when": "date unknown",
++       "text": "Peter becomes bishop of Alexandria after Theonas had held the office for nineteen years.",
++       "reference": "Eusebius, Church History VII.32.31, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43214-43215"
++      },
++      {
++       "when": "in the persecution",
++       "text": "Pamphilus, a presbyter of Caesarea, is put to death.",
++       "reference": "Eusebius, Church History VIII.13.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44790-44792"
++      },
++      {
++       "when": "in the ninth year of the persecution",
++       "text": "Peter, bishop of Alexandria, is seized without warning and beheaded, as if by order of Maximinus, and many bishops of Egypt die with him.",
++       "reference": "Eusebius, Church History IX.6.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47990-47999; VIII.13.7, lines 44798-44802; VII.32.31, lines 43261-43268"
++      }
++     ]
++    }
++   ],
++   "legacy": [
++    "An episode of the church of Alexandria, which lives on today. The Church in Conversation Tradition built from this entry names the Coptic Orthodox Church as its main living heir."
++   ],
++   "uncertain": [
++    "How it began. Its founding is obscure. Eusebius gives Mark's founding as something people say, and names Annianus as Mark's successor in the eighth year of Nero.",
++    "Whether there was one school. Eusebius, who says a school of sacred learning had stood there from ancient times and continued to his own day, calls the instruction a school and names the teacher in charge of it in each generation.",
++    "Where the river begins on the map. The year 150 only places the Alexandrian tradition; no old source gives it."
++   ],
++   "briefSources": [
++    {
++     "title": "Church History, in English",
++     "author": "Eusebius of Caesarea",
++     "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
++    }
++   ]
++  }
++ ],
+  "statusMeta": {
+   "Built & Live": {
+    "chip": "live",
+diff --git a/engine/m6/atlas_html.py b/engine/m6/atlas_html.py
+index ee976fead..08da64009 100644
+--- a/engine/m6/atlas_html.py
++++ b/engine/m6/atlas_html.py
+@@ -223,13 +223,34 @@ def read_eras(path) -> list[dict]:
+     return json.loads(text[arr_start:arr_end])
+ 
+ 
+-def _write_array(path, key: str, value: list) -> bool:
++def read_river_cards(path) -> list[dict]:
++    """The embedded riverCards array; a page that does not hold the key yet holds none."""
+     text = open(path, encoding="utf-8").read()
+-    arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
++    try:
++        arr_start, arr_end = _find_array_span(text, '"riverCards":', from_const_data=True)
++    except ValueError:
++        return []
++    return json.loads(text[arr_start:arr_end])
++
++
++def _write_array(path, key: str, value: list, after: str | None = None) -> bool:
++    """Replaces the embedded `key` array with `value`. A key the file does not hold yet is
++    inserted straight after the `after` array, as the census orders its top-level keys."""
++    original = text = open(path, encoding="utf-8").read()
++    try:
++        arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
++    except ValueError:
++        if after is None or not value:
++            return False
++        _, after_end = _find_array_span(text, f'"{after}":', from_const_data=True)
++        after_start = text.rfind("\n", 0, text.find(f'"{after}":', text.find("const DATA"))) + 1
++        indent = " " * (len(text[after_start:]) - len(text[after_start:].lstrip()))
++        text = text[:after_end] + f',\n{indent}"{key}": []' + text[after_end:]
++        arr_start, arr_end = _find_array_span(text, f'"{key}":', from_const_data=True)
+     line_start = text.rfind("\n", 0, arr_start) + 1
+     base_indent = len(text[line_start:arr_start]) - len(text[line_start:arr_start].lstrip())
+     new_text = text[:arr_start] + _reindent(value, base_indent) + text[arr_end:]
+-    if new_text == text:
++    if new_text == original:
+         return False
+     open(path, "w", encoding="utf-8").write(new_text)
+     return True
+@@ -245,6 +266,12 @@ def write_eras(path, eras: list[dict]) -> bool:
+     return _write_array(path, "eras", eras)
+ 
+ 
++def write_river_cards(path, cards: list[dict]) -> bool:
++    """Replaces the embedded riverCards array with `cards`, adding the key after eras if the file
++    lacks it. Returns True if the file changed."""
++    return _write_array(path, "riverCards", cards, after="eras")
++
++
+ def write_roster(path, movements: list[dict]) -> bool:
+     """Rewrites the embedded movements array to hold exactly `movements`, in
+     that order. A movement the file already holds keeps its own text byte for
+diff --git a/engine/m6/census_atlas_sync.py b/engine/m6/census_atlas_sync.py
+index 0d7756702..62a22fc1d 100644
+--- a/engine/m6/census_atlas_sync.py
++++ b/engine/m6/census_atlas_sync.py
+@@ -186,6 +186,11 @@ def eras_out_of_sync(census: dict, atlas_eras: list[dict]) -> bool:
+     return census.get("eras", []) != atlas_eras
+ 
+ 
++def river_cards_out_of_sync(census: dict, atlas_river_cards: list[dict]) -> bool:
++    """The Atlas's river cards are a plain mirror of the census's, whole."""
++    return census.get("riverCards", []) != atlas_river_cards
++
++
+ def edges_out_of_sync(census: dict, atlas_edges: list[dict]) -> bool:
+     """The Atlas's edges are a plain mirror of the census's, whole."""
+     return census.get("edges", []) != atlas_edges
+diff --git a/engine/m6/cli.py b/engine/m6/cli.py
+index 05ffe29bb..36ff946c3 100644
+--- a/engine/m6/cli.py
++++ b/engine/m6/cli.py
+@@ -9,7 +9,7 @@ from pathlib import Path
+ from engine.m1.registry import load_registry
+ 
+ from . import atlas_html
+-from .census_atlas_sync import edges_out_of_sync, eras_out_of_sync, sync_atlas, sync_roster
++from .census_atlas_sync import edges_out_of_sync, eras_out_of_sync, river_cards_out_of_sync, sync_atlas, sync_roster
+ from .census_sync import sync_census
+ 
+ REPO_ROOT = Path(__file__).resolve().parents[2]
+@@ -75,10 +75,11 @@ def cmd_atlas_sync(args: argparse.Namespace) -> int:
+     if updates:
+         atlas_html.apply_movement_updates(ATLAS_PATH, updates)
+     eras_changed = atlas_html.write_eras(ATLAS_PATH, census.get("eras", []))
++    river_cards_changed = atlas_html.write_river_cards(ATLAS_PATH, census.get("riverCards", []))
+     edges_changed = atlas_html.write_edges(ATLAS_PATH, census.get("edges", []))
+-    print(json.dumps({"changed": bool(added or removed or changes) or eras_changed or edges_changed,
++    print(json.dumps({"changed": bool(added or removed or changes) or eras_changed or river_cards_changed or edges_changed,
+                       "added": added, "removed": removed, "eras_changed": eras_changed,
+-                      "edges_changed": edges_changed, "changes": _summarize_changes(changes)}, indent=2))
++                      "river_cards_changed": river_cards_changed, "edges_changed": edges_changed, "changes": _summarize_changes(changes)}, indent=2))
+     return 0
+ 
+ 
+@@ -88,12 +89,13 @@ def cmd_atlas_check(args: argparse.Namespace) -> int:
+     _, added, removed = sync_roster(census, atlas_movements)
+     _, changes = sync_atlas(census, atlas_movements)
+     eras_differ = eras_out_of_sync(census, atlas_html.read_eras(ATLAS_PATH))
++    river_cards_differ = river_cards_out_of_sync(census, atlas_html.read_river_cards(ATLAS_PATH))
+     edges_differ = edges_out_of_sync(census, atlas_html.read_edges(ATLAS_PATH))
+     if args.edges_only:
+-        added, removed, changes, eras_differ = [], [], [], False
+-    passed = not (added or removed or changes or eras_differ or edges_differ)
++        added, removed, changes, eras_differ, river_cards_differ = [], [], [], False, False
++    passed = not (added or removed or changes or eras_differ or river_cards_differ or edges_differ)
+     print(json.dumps({"pass": passed, "added": added, "removed": removed, "eras_differ": eras_differ,
+-                      "edges_differ": edges_differ, "changes": _summarize_changes(changes)}, indent=2))
++                      "river_cards_differ": river_cards_differ, "edges_differ": edges_differ, "changes": _summarize_changes(changes)}, indent=2))
+     return 0 if passed else 1
+ 
+ 
+diff --git a/engine/m6/tests/test_atlas_html.py b/engine/m6/tests/test_atlas_html.py
+index 1575cbac0..30df405e1 100644
+--- a/engine/m6/tests/test_atlas_html.py
++++ b/engine/m6/tests/test_atlas_html.py
+@@ -187,6 +187,32 @@ def test_write_eras_replaces_the_eras_array(tmp_path):
+     assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
+ 
+ 
++def test_write_river_cards_replaces_the_riverCards_array(tmp_path):
++    path = tmp_path / "atlas.html"
++    path.write_text(FIXTURE.replace(' "movements": [', ' "riverCards": [\n  {\n   "id": "river-africa"\n  }\n ],\n "movements": ['), encoding="utf-8")
++    assert atlas_html.read_river_cards(path) == [{"id": "river-africa"}]
++    assert atlas_html.write_river_cards(path, [{"id": "river-africa", "title": "Africa"}]) is True
++    assert atlas_html.read_river_cards(path) == [{"id": "river-africa", "title": "Africa"}]
++    assert atlas_html.write_river_cards(path, [{"id": "river-africa", "title": "Africa"}]) is False
++    assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
++
++
++def test_write_river_cards_adds_the_key_after_eras_when_the_page_lacks_it(tmp_path):
++    path = tmp_path / "atlas.html"
++    path.write_text(FIXTURE.replace(' "movements": [', ' "eras": [\n  {\n   "num": 1\n  }\n ],\n "movements": ['), encoding="utf-8")
++    assert atlas_html.read_river_cards(path) == []
++    assert atlas_html.write_river_cards(path, []) is False
++    assert atlas_html.read_river_cards(path) == []
++    card = {"id": "river-africa", "timeline": [{"when": "a"}]}
++    assert atlas_html.write_river_cards(path, [card]) is True
++    text = path.read_text(encoding="utf-8")
++    assert text.index('"eras":') < text.index('"riverCards":') < text.index('"movements":')
++    assert atlas_html.read_river_cards(path) == [card]
++    assert atlas_html.read_eras(path) == [{"num": 1}]
++    assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
++    assert atlas_html.write_river_cards(path, [card]) is False
++
++
+ def test_apply_movement_updates_removes_a_field_in_the_middle_and_at_the_end(tmp_path):
+     path = _write_fixture(tmp_path)
+     atlas_html.apply_movement_updates(path, {"movement-b": {"why": atlas_html.REMOVE}})
+diff --git a/engine/m6/tests/test_census_atlas_sync.py b/engine/m6/tests/test_census_atlas_sync.py
+index 4de340854..8e69ba0b1 100644
+--- a/engine/m6/tests/test_census_atlas_sync.py
++++ b/engine/m6/tests/test_census_atlas_sync.py
+@@ -1,4 +1,4 @@
+-from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, sync_atlas, sync_roster
++from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, river_cards_out_of_sync, sync_atlas, sync_roster
+ 
+ 
+ def _census():
+@@ -178,6 +178,14 @@ def test_eras_out_of_sync():
+     assert eras_out_of_sync(census, [{"num": 10, "dates": "1906-c. 2010"}]) is False
+ 
+ 
++def test_river_cards_out_of_sync():
++    census = {"riverCards": [{"id": "river-africa", "title": "Africa"}]}
++    assert river_cards_out_of_sync(census, [{"id": "river-africa", "title": "Egypt"}]) is True
++    assert river_cards_out_of_sync(census, []) is True
++    assert river_cards_out_of_sync(census, [{"id": "river-africa", "title": "Africa"}]) is False
++    assert river_cards_out_of_sync({}, []) is False
++
++
+ def test_people_fields_mirror_for_built_and_non_built_worlds():
+     census = {
+         "movements": [
+diff --git a/tools/slim_map_fields.json b/tools/slim_map_fields.json
+index 6c173780b..5b8f563d7 100644
+--- a/tools/slim_map_fields.json
++++ b/tools/slim_map_fields.json
+@@ -15,5 +15,5 @@
+   "edges": {
+     "keep": ["id", "from", "to", "type", "confidence", "outcome", "note"]
+   },
+-  "wholeSections": ["stories", "eras", "meta", "statusMeta"]
++  "wholeSections": ["stories", "eras", "riverCards", "meta", "statusMeta"]
+ }
+diff --git a/tools/validate-census.mjs b/tools/validate-census.mjs
+index d53c62914..f859f19dd 100644
+--- a/tools/validate-census.mjs
++++ b/tools/validate-census.mjs
+@@ -732,6 +732,48 @@ eraCards.forEach(e => {
+   if (e.quotationOriginals !== undefined) checkQuotationOriginals(e, e.quotationOriginals, e.longDescription, { briefSources: e.briefSources ?? [] }, at);
+ });
+ 
++// --- river cards (River_Card_Spec): a river's card, stored at the top level of the census ---
++// The page builds the rest of the card (the direct line, the traditions, how it began, the links) from the census
++// and its RIVER_ORIGINS record. The title is the page's name for the river, from its FAM list.
++const RIVER_CARD_KEYS = ["id", "lane", "era", "title", "dates", "datesNote", "shortDescription", "timeline", "legacy", "uncertain", "briefSources", "modernWorks"];
++function checkRiverCards(html) {
++  if (d.riverCards === undefined) return;
++  if (!Array.isArray(d.riverCards)) { errs.push("riverCards: must be a list"); return; }
++  const lanes = new Set((d.movements ?? []).filter(m => !m.kind).map(m => m.laneOrder));
++  const names = new Map();
++  if (html !== null) {
++    const from = html.indexOf("const FAM=[");
++    const fam = html.slice(from, html.indexOf("];", from));
++    for (const m of fam.matchAll(/\{k:\s*([\d.]+)\s*,\s*name:\s*"([^"]*)"/g)) names.set(Number(m[1]), m[2]);
++    if (!names.size) errs.push("river cards: the page has no FAM list of river names");
++  }
++  const ids = new Set();
++  d.riverCards.forEach((c, i) => {
++    if (!isObj(c)) { errs.push(`riverCards[${i}] must be an object`); return; }
++    const at = p => `riverCards[${i}] ${c.id ?? "?"}: ${p}`;
++    Object.keys(c).filter(k => !RIVER_CARD_KEYS.includes(k)).forEach(k => errs.push(`${at(k)} is not allowed (allowed: ${RIVER_CARD_KEYS.join(", ")})`));
++    for (const k of ["id", "lane", "era", "title", "dates", "shortDescription", "timeline"]) if (c[k] === undefined) errs.push(`${at(k)} is missing`);
++    for (const k of ["id", "title", "dates"]) if (c[k] !== undefined && !plain(c[k])) errs.push(`${at(k)} must be a non-empty string`);
++    if (c.datesNote !== undefined && !plain(c.datesNote)) errs.push(`${at("datesNote")} must be a non-empty string`);
++    if (plain(c.id)) {
++      if (!/^river-[a-z0-9]+(-[a-z0-9]+)*$/.test(c.id)) errs.push(`${at("id")} must be "river-" and a slug`);
++      if (ids.has(c.id)) errs.push(`${at("id")} is used twice`);
++      ids.add(c.id);
++    }
++    if (c.lane !== undefined) {
++      if (typeof c.lane !== "number" || !lanes.has(c.lane)) errs.push(`${at("lane")} must be the lane of a church body in the census`);
++      else if (html !== null && !names.has(c.lane)) errs.push(`${at("lane")} ${c.lane} has no river name on the page`);
++      else if (html !== null && plain(c.title) && c.title !== names.get(c.lane)) errs.push(`${at("title")} "${c.title}" must be the page's name for the river, "${names.get(c.lane)}"`);
++    }
++    if (c.era !== undefined && !eraNums.has(c.era)) errs.push(`${at("era")} ${c.era} is not an era`);
++    for (const k of ["legacy", "uncertain"])
++      if (c[k] !== undefined && (!Array.isArray(c[k]) || c[k].some(x => !plain(x)))) errs.push(`${at(k)} must be a list of non-empty strings`);
++    checkCardLayout(c, at);
++    checkModernWorks({ id: c.id ?? `riverCards[${i}]`, modernWorks: c.modernWorks });
++  });
++}
++checkRiverCards(atlasPath ? readFileSync(atlasPath, "utf8") : null);
++
+ // --- retired links and movements: never reused, replacements resolve ---
+ const retiredLinkIds = new Set();
+ (d.retiredLinks ?? []).forEach((r, i) => {

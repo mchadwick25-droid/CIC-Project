@@ -1,0 +1,79 @@
+// A river's card, stored in the census's riverCards list: its keys, its id, its lane, its era, its title against the
+// page's river name, and its layout fields.
+// Run: node --test tools/tests/validate_census_river_cards.test.mjs
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { spawnSync } from "node:child_process";
+
+const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
+
+function errorsFor(c, withPage = true) {
+  const dir = mkdtempSync(join(tmpdir(), "census-river-cards-"));
+  const path = join(dir, "census.json");
+  writeFileSync(path, JSON.stringify(c));
+  const args = ["tools/validate-census.mjs", "--skip-quotes", path];
+  if (withPage) args.push("--atlas", "cft-website/index.html");
+  const run = spawnSync("node", args, { encoding: "utf8" });
+  return run.stdout.split("\n").filter(l => l.startsWith("ERROR") && l.includes("riverCards"));
+}
+const withCard = change => {
+  const c = structuredClone(census);
+  const card = c.riverCards[0];
+  change(card, c);
+  return c;
+};
+
+test("the census as it stands passes", () => {
+  assert.ok(census.riverCards.length >= 1);
+  assert.deepEqual(errorsFor(census), []);
+  assert.deepEqual(errorsFor(census, false), []);
+});
+
+test("a census with no riverCards still passes", () => {
+  const c = structuredClone(census);
+  delete c.riverCards;
+  assert.deepEqual(errorsFor(c), []);
+});
+
+test("each fault fails with its own message", () => {
+  const faults = [
+    [card => { card.text = "A brief."; }, "text is not allowed"],
+    [card => { delete card.shortDescription; }, "shortDescription is missing"],
+    [card => { delete card.timeline; }, "timeline is missing"],
+    [card => { card.id = "africa"; }, 'id must be "river-" and a slug'],
+    [card => { card.lane = 4.25; }, "lane must be the lane of a church body in the census"],
+    [card => { card.lane = "4"; }, "lane must be the lane of a church body in the census"],
+    [card => { card.lane = 99; }, "lane must be the lane of a church body in the census"],
+    [card => { card.era = 99; }, "era 99 is not an era"],
+    [card => { card.title = "Egypt"; }, 'title "Egypt" must be the page\'s name for the river, "Africa"'],
+    [card => { card.dates = " "; }, "dates must be a non-empty string"],
+    [card => { card.datesNote = ""; }, "datesNote must be a non-empty string"],
+    [card => { card.legacy = ["A line.", " "]; }, "legacy must be a list of non-empty strings"],
+    [card => { card.legacy = "A line."; }, "legacy must be a list of non-empty strings"],
+    [card => { card.uncertain = [3]; }, "uncertain must be a list of non-empty strings"],
+    [card => { card.briefSources = [{ title: "X", file: "cic/texts/no-such-file.xml" }]; }, "briefSources[0].file cic/texts/no-such-file.xml must be an existing file under cic/texts/"],
+    [card => { card.timeline[0].lines[0].reference = ""; }, "timeline[0].lines[0].reference must be a non-empty string"],
+    [card => { card.modernWorks = []; }, "modernWorks must be a non-empty list"],
+    [card => { card.modernWorks = [{ title: "A history" }]; }, "modernWorks[0].author must be a non-empty string"],
+  ];
+  // One run holds every fault, each on its own copy of the card, which the error line names by position.
+  const c = structuredClone(census);
+  c.riverCards = faults.map(([change], i) => { const card = structuredClone(census.riverCards[0]); card.id = `river-fault-${i}`; change(card); return card; });
+  const errs = errorsFor(c);
+  faults.forEach(([, message], i) => {
+    assert.ok(errs.some(l => l.includes(`riverCards[${i}] `) && l.includes(message)), `${message}: got ${JSON.stringify(errs.filter(l => l.includes(`riverCards[${i}] `)))}`);
+  });
+});
+
+test("a second card with the same id fails", () => {
+  const c = structuredClone(census);
+  c.riverCards.push(structuredClone(c.riverCards[0]));
+  assert.ok(errorsFor(c).some(l => l.includes("id is used twice")));
+});
+
+test("a valid modern work passes", () => {
+  assert.deepEqual(errorsFor(withCard(card => { card.modernWorks = [{ title: "A history", author: "A. Writer", year: "2001" }]; })), []);
+});
