@@ -118,7 +118,7 @@ Witness at the head: Eusebius of Caesarea, Church History.
 | 4 | 1054 | The legates of the pope, Cardinal Humbert, Archbishop Peter of Amalfi and the chancellor Frederick, sign a ... | mirbt_quellen-zur-geschichte-des-papsttu | 9938-9990 | "Exkommunikation gegen d. Patriarchen Michael Caerularius" ... "(1054)" ... "cardinalis episcopus sanctae Romanae ecclesiae; Petrus, Amalfitanorum archiepiscopus" ... "Fridericus, diaconus et" ... "abusive dictum patriarcham" ... "absciderunt a symbolo" ... "sint anathema Maranatha" | Documented |
 
 - Line 1 note: Mouravieff was an official of the Russian Holy Synod writing in 1838. This is an Orthodox account, centered on Russia.
-- Line 2 note: The 988 in brackets is the translator Cross's. The Chronicle's own year, 6496, counts from the creation of the world.
+- Line 2 note: The 988 in brackets is the translator Cross's. The Chronicle's own year, 6496, counts years from the creation.
 - Line 3 note: The cure of his eyes stays in the Chronicle's voice.
 - Line 4 note: This is the legates' own charge, in Latin. The card holds no Greek text of the answer. The year 1054 is in Mirbt's heading.
 

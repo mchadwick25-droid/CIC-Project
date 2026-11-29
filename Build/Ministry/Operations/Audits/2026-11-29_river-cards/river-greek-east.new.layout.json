@@ -239,7 +239,7 @@
           "when": "6496 (988)",
           "text": "The Russian Primary Chronicle says that in 6496 (988) Vladimir marched against Kherson, a Greek city. It says he vowed to be baptized if the city's water was cut off. The emperors Basil and Constantine told him he would have their sister only if he was baptized.",
           "reference": "Russian Primary Chronicle, cic/texts/russian-primary-chronicle_cross1930.txt lines 10353-10389",
-          "note": "The 988 in brackets is the translator Cross's. The Chronicle's own year, 6496, counts from the creation of the world.",
+          "note": "The 988 in brackets is the translator Cross's. The Chronicle's own year, 6496, counts years from the creation.",
           "confidence": "Widely Accepted"
         },
         {
@@ -707,7 +707,7 @@
       "title": "The Historical Road of Eastern Orthodoxy",
       "author": "Alexander Schmemann",
       "year": "1963",
-      "note": "The Orthodox churches from Byzantium to the modern world, by an Orthodox priest and theologian. In copyright. Not read for this card."
+      "note": "The Orthodox churches from Byzantium to modern times, by an Orthodox priest and theologian. In copyright. Not read for this card."
     },
     {
       "title": "The Orthodox Church: An Introduction to its History, Doctrine, and Spiritual Culture",
