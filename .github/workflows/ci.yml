@@ -314,7 +314,7 @@ jobs:
     runs-on: ubuntu-latest
     # The census tests rerun the full quotation check against the held texts
     # several times; with release 51 that alone runs past ten minutes.
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
