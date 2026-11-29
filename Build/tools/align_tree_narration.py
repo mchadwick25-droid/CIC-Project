@@ -10,8 +10,10 @@ A brief gets times only when every paragraph's opening is matched in order. Othe
 and the map shows its text without jumps. Times are stored with the text hash they were made from,
 so a brief rewritten or re-recorded later never shows stale times.
 
+An era's brief is keyed era-<num> (era-1), in the same manifest and times file as the traditions'.
+
 Run (faster-whisper must be installed; the model downloads once):
-    python Build/tools/align_tree_narration.py            # every multi-paragraph recorded brief
+    python Build/tools/align_tree_narration.py            # every multi-paragraph recorded brief, era briefs included
     python Build/tools/align_tree_narration.py --only id1,id2
     python Build/tools/align_tree_narration.py --check    # report entries whose times are stale
 """
@@ -43,7 +45,14 @@ def load_entries(page: Path = PAGE) -> dict:
     html = page.read_text(encoding="utf-8")
     at = html.index(MARKER) + len(MARKER)
     data, _ = json.JSONDecoder().raw_decode(html, at)
-    return {m["id"]: m for m in data["movements"]}
+    entries = {m["id"]: m for m in data["movements"]}
+    entries.update({era_key(e): e for e in data.get("eras", [])})
+    return entries
+
+
+def era_key(era: dict) -> str:
+    """The manifest and times key for an era's brief, as generate_tree_narration.mjs names it."""
+    return f"era-{era['num']}"
 
 
 def text_hash(text: str) -> str:
