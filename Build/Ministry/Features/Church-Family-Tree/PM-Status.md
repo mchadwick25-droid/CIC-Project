@@ -1,4 +1,4 @@
-# Church Family Tree: project manager status, 2026-11-29
+# Church Family Tree: project manager status, 2026-11-29 (hand-over 5)
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
@@ -10,27 +10,37 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 - The tree goes live when a pull request merges into `main` and the Cloudflare deploy succeeds. Church in Conversation and its `live` branch are not touched.
 - The container cannot fetch churchfamilytree.com. Mark checks the site by eye.
 
-## Running now
+## Settled today (Mark, 2026-11-29)
 
-- **Batch 14: Methodius of Olympus, the Antiochene church, the Anatolian church.** Session `session_01JMNsSC6umpgjx8kHgeLS8B` (started before the stage rule). All three are in one pull request, [#1867](https://github.com/mchadwick25-droid/CIC-Project/pull/1867), on `claude/cft-release-methodius`, with CI running; the session merges it when green. Cost on its record: $64.40 ($40.11 Opus, $24.28 Sonnet); context about 340,000 tokens. Still owed after the merge: a recording run (Methodius in Alice, the two traditions in Daniel), on Mark's approval with a credit cap and a sample first. Pages: finished briefs https://claude.ai/artifact/1Aks88ykiTAc13SwF7oHRJ.
-- The last two managers, `session_01JMNsS9zv4G8YR31NgfZ6Xf` (told by Mark to archive itself when batch 14 finishes) and `session_01JMNsSAwnKosjtX7cBNkw6s` (this hand-over), do no further work.
+- Batch 14 (Methodius, Antiochene, Anatolian) is on `main`: PR #1867 merged. The kit change order, PR #1868, merged. Mark checks the site by eye.
+- The era 1 finish plan, https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib: Mark answered "a" (plan as laid out), then regrouped it in the sub-threads: Valentinian/Gnostic and the Palestinian church already pass, so their cards go to the card session. Batch 15 is now Danubian Latin, Modalist Monarchianism, the Bardaisanite current and the era 1 brief (`kinds/era.md`), with their cards. There is no batch 16. The page is up to date with this.
+- Mark works directly with the sub-threads. The project manager sends them nothing unless he asks.
 
-## The era 1 finish plan
+## Running now (numbers as last read)
 
-On one page for Mark: https://claude.ai/artifact/VTgkTRdEJ2LZFXxcmcqqib. Its question, "Is this the plan, in this order?" (A as laid out, B fold the eight cards into the batches, C regroup), has no answer yet. Its cost section still shows the dollar caps that were dropped later; bring the page up to date when it next goes to Mark.
+- **Card session** `session_01JMNsSBSXCwMUXJc2pxLXTD`: $30.39, about 200,000 tokens at 03:23 UTC. Idle, waiting for Mark's word to merge the cards into the census and open the draft pull request. Review page https://claude.ai/artifact/WL5NhDMZtyQCP3hRm8BkbU (private; needs sharing). Its title says eight cards; whether it holds the Valentinian/Gnostic and Palestinian cards is not known to the project manager.
+- **Batch 15, research stage** `session_01JMNsSA7QVLy5Ydz6iDJ9kS`: blocked on Mark. It asks him to confirm "a to all" on its slate questions, and whether Praxeas and the recalled letter go in the Modalist story or stay on the card (it recommends the card). Its parent, the slate session `session_01JMNsSDEuGdxvZy2ePq2DfP`, is idle and was launched with the old three stories.
 
-What "done" means (Decision-Log, 2026-11-26 and 2026-11-28): every era 1 tradition, person and council at C or better (new work at B or with Mark's sign-off), the era 1 brief, and every era 1 card in the new layout with its timeline. Only D and below are upgraded this pass.
+## Open with Mark
 
-What is left after batch 14:
+- **What a stage is.** The kit (Part 3) and the Decision-Log entry of 2026-11-29 say a stage ends at each of Mark's four stops and the next starts in a fresh session. Mark says he never said that; the entry's numbered rules are the previous manager's reading of option "A" on https://claude.ai/artifact/FbiBg7opHcEUTkbD6B6YHB, which this manager did not open. His words on stages: "it should be when the drafts are done." No change order is written. Draft one only on his word, from his words, after reading that page.
+- Batch 14 recording run: Methodius in Alice, the two traditions in Daniel, under a credit cap Mark names, sample first.
+- Open-Gaps 464 (Methodius, modern-only Plato claim) and 467 (Anatolian card's unsourced line, unapplied Firmilian timeline note): his rulings.
+- The era brief: the 28 November handover says it is "revised to option b"; no entry in `Decision-Log.md` or `Open-Gaps.md` says what option b is. Ask him before the era brief starts.
 
-1. **Card session.** Eight cards into the new layout, timeline included, for texts that already pass: Irenaeus of Lyon, Hermas, Pliny the Younger, Marcion of Pontus, Polycrates of Ephesus, Dionysius of Alexandria, Novatian, and the Roman church (third century). The briefs are settled and are not touched.
-2. **Batch 15:** Valentinian and other Gnostic Christianities (D, 206 words), the Palestinian church (D, 196), Danubian Latin Christianity (D, 235), with the Palestinian and Danubian cards.
-3. **Batch 16:** Modalist Monarchianism (F, 155), the Bardaisanite current (F, 147), with their cards, and the era 1 brief (`kinds/era.md`). Their sources were vendored on 2026-11-26 (Open-Gaps 437). The 28 November handover says the era brief is "revised to option b"; no entry in `Decision-Log.md` or `Open-Gaps.md` says what option b is. Ask Mark before the era brief starts.
-4. **Era recording player.** Nothing on the site can play an era recording yet, because the narration manifest is keyed by entry. A small code session, done before the era brief is recorded.
-5. **Recording runs** after batches 15 and 16, in Daniel, each under 25,000 credits in Mark's words, sample first.
-6. **Close-out.** Era 1 checked against the definition; Mark looks at the site; this page updated; hand-over.
+## What is left after batch 15
+
+1. Era recording player: nothing on the site can play an era recording yet, because the narration manifest is keyed by entry. A small code session, before the era brief is recorded.
+2. Recording runs after batch 15, in Daniel, each under 25,000 credits in Mark's words, sample first.
+3. Close-out: era 1 checked against the definition (Decision-Log, 2026-11-26 and 2026-11-28); Mark looks at the site; the plan page updated; hand-over.
 
 Left out by Mark's rulings: the nine already at C or better (Clement, Tatian, Pamphilus, Tacitus, Valentinus, Hippolytus, Anatolius, Origen, Lactantius); the Ebionites ("leave it"); Novatianism (B).
+
+## Standing cautions for the next manager
+
+- Quote only Mark's own words as his. Check any rule a hand-over attributes to him against the Decision-Log quotes before acting on it.
+- Say what is known from a record and what is a guess. Do not rank guesses as findings.
+- The last manager passed 60,000 tokens of context (191,000) and should have handed over earlier.
 
 ## Usage dashboard
 
