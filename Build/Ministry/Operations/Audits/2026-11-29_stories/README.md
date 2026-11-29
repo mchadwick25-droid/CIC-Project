@@ -6,7 +6,7 @@ Slate facts (file and line for each): `Slate_Facts.md` (sections 3, 4 and 5 are 
 
 ## Stage
 
-Stage 0, the slate: done, waiting for Mark's reply to the four questions on the page. Next stage on his reply: step 1 research for each story, in the order below, ending at the hearts page (each story's tier and length, and the era brief's one shape question).
+Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Next stage (stage 1, research), started in a fresh session: step 1 research for each story, in the order below, ending at the hearts page (each story's tier and length, and the era brief's one shape question).
 
 ## Stories, in order
 
@@ -42,6 +42,7 @@ Stage 0, the slate: done, waiting for Mark's reply to the four questions on the 
 - "we are only upgrading things that are d and below this pass" (2026-11-28, per the finish plan).
 - "yes, combine and move the cards for the other two to the card session"; then "yes, the cards for valentinian and palestinian" (chat, 2026-11-29): Valentinian and Palestinian cards move to the card session; Modalist and Bardaisanite join the batch.
 - "yes, add the era brief" (chat, 2026-11-29).
+- Slate page version 2, four questions (chat, 2026-11-29): "a to all". So: (1) Modalist and Bardaisanite each told on one scene, the Modalist two hearings at Smyrna and the Bardaisanite songs Ephrem answered; (2) the five "now" census changes (Alexandria argued against Modalist; Bardaisanite and Valentinian link; "Ephraim" to "Ephrem" on the Bardaisanite entry and two edges; Libya in Modalist `modernCountries`), the "after the hearts" items come back on the hearts page; (3) the sibling jobs stand as written; (4) the era brief goes ahead on his word despite the stale `kinds/era.md` Steps line.
 - Cap lifted, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful, sometimes it takes more. the cap is crap."
 - Open-Gaps 456 (shape for traditions known only through opponents or their own writings): unruled; options on the slate page.
 - The Decision-Log does not yet carry the 2026-11-29 rescoping rulings; the release stage logs them.
