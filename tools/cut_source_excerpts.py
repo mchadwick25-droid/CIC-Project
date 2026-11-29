@@ -20,7 +20,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TEXTS = ROOT / "cic" / "texts"
-SHORT = re.compile(r"\*\*([A-Za-z][\w.-]*):?\*\*\s*[=:]?\s*`([^`]+)`")
+SHORT = re.compile(
+    r"\*\*([A-Za-z][\w.-]*):?\*\*\s*[=:]?\s*`([^`]+)`"
+    r"|^\|\s*([A-Za-z][\w.-]*)\s*\|\s*`([^`]+)`", re.M)
 NUM = r"\d{1,6}"
 RANGE = rf"{NUM}(?:\s*[-–]\s*{NUM})?"
 DASH = re.compile(r"\s*[-–]\s*")
@@ -77,7 +79,7 @@ def main():
     outline = folder / "Outline.md"
     if outline.is_file():
         text += "\n" + outline.read_text(encoding="utf-8")
-    names = dict(SHORT.findall(sheet.read_text(encoding="utf-8")))
+    names = {a or c: b or d for a, b, c, d in SHORT.findall(sheet.read_text(encoding="utf-8"))}
     if not names:
         sys.exit("the sheet names no files as - **NAME** = `file`")
     cited = citations(text, names)
