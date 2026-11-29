@@ -16,9 +16,8 @@ Kind: era (`Brief-Kit/kinds/era.md`). Row IDs are from `Source_Sheet.md` in this
 
 The era kit has no tiers; its range is at least about two minutes, aiming at about three, and Mark rules on each era's length.
 
-- **Proposed "at target": about 3 minutes, about 450 to 475 words,** with Cut first items 1 to 8 applied (item 9 as well if it must come in at 450).
-- **Alternative: about 4 minutes, about 610 words,** the full plan below.
-- **Independent count of what the beats must carry (full plan):** opening 55, essence 85, beat 1 55, beat 2 95, beat 3 100, beat 4 85, beat 5 50, beat 6 90, ending 45: about 660 words with quotes and glosses, which the writer's normal compression brings to about 610. Cut first 1 to 8 removes about 135, to about 475; item 9 takes it to about 450.
+- **Approved "at target": about 3 minutes, about 450 to 475 words,** with Cut first items 1 to 20 applied.
+- **Count of what the beats must carry (outline check, finding 1):** about 900 words for the full plan; about 775 after Cut first 1 to 8; about 750 after item 9; about 479 after items 1 to 20.
 - The era kit's base is "a story of the age" with 5 to 7 events: this plan has 6 beats, inside the base, so no beat needs a "lost without it" line. Each is said anyway where it is a Cut first candidate.
 
 ## Setting
@@ -66,7 +65,7 @@ Opening and essence fill the first minute (about 140 words). Then once, in order
 3. **Decius, 250 (E15-E20).** The emperor Decius began a persecution of the churches; Eusebius puts it down to his hatred of the emperor before him, who was reported to be a Christian (E15, E16; D2; credit). The bishop of Rome was put to death (E16). At Alexandria, Bishop Dionysius saw the decree arrive: Q2 (E17; X1). Some ran to the altars, some fled, some were seized; some held under torture and some gave way (E18). Decius himself was killed by barbarians on campaign (E19; Cut first 3). Afterwards a synod of sixty bishops at Rome ruled that the fallen should be healed with repentance; the party of Novatian, who held there was no hope for them, was treated as strangers (E20; X6; the opponents' account, credited). D. *Explain it:* the fallen (Words); the synod's reason (E20).
 4. **Valerian, war and plague (E21-E26).** Carthage and Rome now quarrelled: Cyprian held that those baptized outside the church must be baptized again; the bishop of Rome called it an innovation against tradition (E21; X7). In Libya, Dionysius wrote letters against a teaching he said denied the Son, one sign of the larger argument over how the Father and the Son are one God (E22; one clause only, sibling). The emperor Valerian, friendly at first, was persuaded by an adviser to persecute (E23; Dionysius's report). Then the Persians took him captive, and his son ended the persecution and wrote to the bishops to do their work freely (E24, E25; X8). War and famine followed, then plague; Dionysius wrote that most Christians nursed the sick, and many died with them (E26; narrated, not quoted). D. *Explain it:* Valerian's turn: the adviser's urging, as Dionysius gives it (E23); the rescript (Words).
 5. **The long peace (E27-E29).** Eusebius, who lived through these years, says Christians were trusted with provinces to govern, and members of the emperors' households spoke openly of their faith, and that in every city they built wide new churches from the foundations (E28; narrated from ESG 13485-13487). Optional: an emperor, Aurelian, was even asked to settle which bishop should hold the church house at Antioch (E27; Cut first 1). Eusebius adds that in that freedom, leaders turned on leaders (E29; his judgment, credited; Cut first 6). D.
-6. **The Great Persecution, 303 to 311 (E30-E34).** In the nineteenth year of Diocletian, edicts ordered the churches leveled and the Scriptures burned, and stripped Christians of rank and freedom (E30; X9). Eusebius puts it in March, near Easter; the book On the Deaths of the Persecutors sets its first day on the feast of Terminus, god of boundaries, in late February (E30, E31; D3, D4). Eusebius, who would write the history of the age, saw the churches thrown down (E32; narrated). In 311 the emperor Galerius, who had begun it, fell gravely ill (E33, E34; the reading as God's punishment is Eusebius's, Cut first 7). His edict gave his reason: to bring everything back to the ancient laws of the Romans, and the Christians back to their forefathers' ways (E33). It failed, he admitted, and he wrote: Q3 (E33; X10). D.
+6. **The Great Persecution, 303 to 311 (E30-E34).** In the nineteenth year of Diocletian, edicts ordered the churches leveled and the Scriptures burned, and took their rank from Christians in places of honor, and their freedom from Christian household servants who held to the faith (E30; X9). Eusebius puts it in March, near Easter; the book On the Deaths of the Persecutors sets its first day on the feast of Terminus, god of boundaries, in late February (E30, E31; D3, D4). Eusebius, who would write the history of the age, saw the churches thrown down (E32; narrated). In 311 the emperor Galerius, whom Eusebius calls the author of the whole persecution, fell gravely ill (E34; his judgment, credited) (E33, E34; the reading as God's punishment is Eusebius's, Cut first 7). His edict gave his reason: to bring everything back to the ancient laws of the Romans, and the Christians back to their forefathers' ways (E33). His edict said that many had given way, but great numbers still held out, worshipping neither the gods nor their own God; so, he wrote: Q3 (E33, ANF7 10486; X10). D.
 
 **Ending (E35, E36).** In 312 Constantine marched on Rome. He prayed to God and to Christ, Eusebius says (E35). His rival Maxentius fled across the Tiber near the Milvian Bridge, over a bridge of boats he had built, and drowned when it broke (E35, E36); Eusebius saw Pharaoh's army in the sea (E35; his reading, credited; Cut first 8). End on the age itself: the churches came out of the persecution with their questions still open, the fallen, baptism, how the Father and the Son are one God, and now an emperor who prayed to Christ (heart, Setting the stage). The close names the questions as what the age left; it states no lesson and no outcome.
 
@@ -83,7 +82,7 @@ Told in the ending as the questions left; never as a close of its own.
 ## Quotes (3)
 
 - **Q1.** Tertullian, Apology 40. Rendered from Oehler's Latin (OEH 27575-27576, a damaged print, as printed: "si fames, "siiues, statim Christianos / ad leonem! " addamatur^.", read *si fames, si lues, statim Christianos ad leonem! adclamatur*; confirmed by ANF3 3999-4003, English of 1885). **Rendering:** "If there is famine, if there is plague, at once the cry goes up: 'The Christians to the lion!'" (16 words.) Job: what the world blamed on Christians, in a defender's own words. Behind it: a damaged original that a held English print of 1885 confirms. Not used in any story on the tree (`tertullian-s-voice` card timeline paraphrases the passage; no brief quotes it).
-- **Q2.** Dionysius of Alexandria, in Eusebius VI.41.11. Rendered from the Greek (ESG 6107-6110, Schwartz, readable; confirmed by NP1 37946-37947): **Rendering:** "Called by name, they went up to the impure and unholy sacrifices." (11) "Some were pale and trembling, as if they were not going to sacrifice, but to be offerings and victims to the idols themselves." (22) Job: what Decius's decree did to ordinary believers, seen by a bishop on the day. Not used elsewhere on the tree.
+- **Q2.** Dionysius of Alexandria, in Eusebius VI.41.11. Rendered from the Greek (ESG 6107-6110, Schwartz, readable; confirmed by NP1 37946-37947): **Rendering:** "Called by name, they went up to the impure and unholy sacrifices." (11) "Some were pale and trembling, as if they were not going to sacrifice, but to be themselves the offerings and victims for the idols." (24) Job: what Decius's decree did to ordinary believers, seen by a bishop on the day. Not used elsewhere on the tree.
 - **Q3.** The edict of Galerius, 311, in Eusebius's Greek (ESG 16720-16722; the Latin original is not held; ANF7 10486, English of 1886, confirms). **Rendering:** "So they may be Christians again, and build up the houses where they used to meet, so long as they do nothing against good order." (24) Job: the persecutor's own words, conceding. Not quoted in any story on the tree; the `lactantius` card and its timeline paraphrase the edict ("letting Christians be Christians again"), so the writer quotes and does not repeat that paraphrase as narration.
 
 ## Names
@@ -110,7 +109,7 @@ By role, not name: Vespasian (date only, allowed), Titus ("a Roman army"), Phili
 
 ## Connection to carry into the story
 
-What passed from the age to the traditions on the map is the questions, through what people did: a synod deciding that the fallen may come back, and a party that would not take them back and became its own church (E20); a bishop of Carthage and a bishop of Rome holding opposite rules on baptism (E21); a bishop writing against a teaching he said denied the Son (E22); an emperor ruling in a church quarrel, and in 311 to 312 emperors who stopped persecuting and one who prayed to Christ (E27, E33, E35). The listener needs to understand that these were open when the age ended, so the traditions of the era stand on different answers to them. It comes through the acts in beats 3, 4 and 6 and the ending; no "this matters because" sentence.
+What passed from the age to the traditions on the map is the questions, through what people did: a synod deciding that the fallen may come back, and a party that would not take them back and became its own church (E20); a bishop of Carthage and a bishop of Rome holding opposite rules on baptism (E21); an emperor ruling in a church quarrel, and in 311 to 312 emperors who stopped persecuting and one who prayed to Christ (E27, E33, E35). The listener needs to understand that these were open when the age ended, so the traditions of the era stand on different answers to them. It comes through the acts in beats 3, 4 and 6 and the ending; no "this matters because" sentence.
 
 ## Ending
 
@@ -159,8 +158,11 @@ What passed from the age to the traditions on the map is the questions, through 
 | "the church triumphed", "the age of martyrs ended in victory", or any lesson at the close | the questions still open, and an emperor who prayed to Christ (Ending) |
 | "the Jews" | "Jewish" (Part 1) |
 | "the era" or "the Early Church Era" as a fact of history | the map's label (S1); the story needs no label |
-| Diocletian "ordered Christians killed" in 303 | the first edict as E30 gives it: churches leveled, Scriptures burned, rank and freedom taken away |
+| Diocletian "ordered Christians killed" in 303 | the first edict as E30 gives it: churches leveled, Scriptures burned, rank taken from those in places of honor, freedom from household servants who persisted |
+| "Christians lost their freedom" / "Christians were enslaved" | "Christian household servants who held to the faith lost their freedom" (E30) |
+| "Galerius, who began the persecution" as the narrator's | "whom Eusebius calls its author" (E34), or no clause |
 | "the plague killed millions" | war, famine, then plague, and Dionysius's report of the nursing (E26) |
+| "Christians nursed the sick" (everywhere, or all) | "most of the brethren at Alexandria, Dionysius wrote, nursed the sick fearlessly, and many died with them" (E26) |
 
 ## Leave out
 
@@ -181,7 +183,7 @@ The Modern works list: Duchesne, *Histoire ancienne de l'Église* I (the church 
 
 (1) Where the old sources differ, or a wonder, praise or blame comes in, it is credited: Pella's revelation (Eusebius), Decius's motive (Eusebius), the March and February dates (both credited), the New Prophecy's rejection (a hostile writer), Novatian's view (his opponents), Valerian's adviser (Dionysius), the quarrels before 303 and God's punishment (Eusebius), Pharaoh (Eusebius). (2) No modern view enters: Duchesne's motive, McGiffert's "first universal persecution" note and "religio licita", and Harnack's estimates are in Do not say or Leave out. (3) Dates sit on their events: 177 on the Lyon letter; the reign of Severus on the Edessa flood; 250 on Decius; the nineteenth year of Diocletian on the first edict; 311 on Galerius's edict; 312 on the bridge; no year on Trajan's ruling. (4) Force kept: martyrs, the arena, torture and those who gave way under it, churches leveled, Scriptures burned, rank and freedom stripped, a party cast out as strangers, the drowning. Checked: done, and every quoted line re-read in its file.
 
-## Cut first (to bring about 610 to about 450-475 words)
+## Cut first (to bring about 900 to about 450-475 words)
 
 1. Aurelian at Antioch (beat 5), about 25 words. For the card.
 2. The Edessa flood (beat 2), about 20; Edessa stays in the essence. For the card.
@@ -191,8 +193,18 @@ The Modern works list: Duchesne, *Histoire ancienne de l'Église* I (the church 
 6. Eusebius's "leaders turned on leaders" (beat 5), about 15. For the card.
 7. Eusebius's reading of the illness as God's punishment (beat 6), about 10; "fell gravely ill" stays. Leave out.
 8. Pharaoh's army in the sea (ending), about 15. Leave out.
-9. Only if Mark sets about 2:30: the Libya clause (beat 4), about 25, with the question of the one God kept in the ending only. For the card.
+9. The Libya clause (beat 4), about 25, with the question of the one God kept in the ending only. For the card.
 10. If Mark prefers every essence word held on this sheet: "and at Edessa in Syriac" (essence), about 5. Leave out.
+11. Essence: the questions sentence ("Under that pressure... one God"), the languages clause, and "until in 311 the persecuting emperor gave up". The ending already names the questions. About 45 words. Leave out.
+12. The two dates for 303, March near Easter and the feast of Terminus (E30, E31; D3). About 30. For the card (its timeline already gives both).
+13. Valerian: friendly at first, turned by the man from Egypt, taken captive by the Persians, his son's peace (E23 to E25). About 30. For the card.
+14. War, famine and plague, and the nursing at Alexandria (E26). About 22. For the card.
+15. "Eusebius... saw the churches thrown down" (E32). About 13. Leave out (live in `eusebius-of-caesarea`).
+16. The bishop of Rome put to death (E16), and E18 shortened to "many gave way; some held under torture". About 25. Fabian to the card; the rest Leave out.
+17. Maxentius and the bridge of boats (E35, E36). The ending keeps only "in 312 Constantine, praying, Eusebius says, to God and to Christ, defeated his rival at Rome". About 25. For the card.
+18. Lyon and Vienne, 177 (E8, E9). About 23. For the card. Gaul stays in the essence.
+19. "After that... no great persecution, only local ones" (E6, second half). About 20. For the card.
+20. Pliny's "troubled by the number of martyrs" and the dawn hymns (E4, E5); "the emperors' households spoke openly"; "Eusebius, who lived through it". About 25. Leave out.
 
 Never cut: the reason for each persecution where an old source gives one (Trajan's ruling and the refusal to sacrifice; Eusebius's reason for Decius; the emperors' own reason in 311), Q1 to Q3, or the force of 250 and 303.
 
