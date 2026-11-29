@@ -49,3 +49,22 @@ Branch `claude/cft-era1-rivers-palestinian`, merged with `origin/main`. Nothing 
 - Rulings still owed: the lane 0 name, the Palestinian shown dates, Hefele, the Non-Nicene inside voice, edition confirmation for the archive.org scans, P8.6, the Valentinian census texts.
 - The Africa record's four new `sources` objects; the Palestinian story `modernWorks`.
 - No pull request, no Mark's page; recordings not touched.
+
+## Round 2: commentary and origin sources
+
+Applied word for word from `Check_commentary_fix.md`. Nothing committed or pushed.
+
+**Applied**
+- (a) All 56 `reference` replacements (table rows 1 to 56) in `cic-website/data/world-census.json`, each matched against the current string before replacing. Mirrored to `cft-website/index.html` by `python -m engine.m6.cli atlas-sync`; a second run reports no change. Could not place: none.
+- (b) The 15-object `sources` array in section 2 set on the lane 4 record of `RIVER_ORIGINS` in `cft-website/index.html`. The record's `reason` is unchanged.
+- Not applied (outside the instruction): the layout file `river-africa.layout.json` copy of the array; the two `--` link-id references on the Syriac East card (census lines 1935 and 1941).
+
+**Results**
+| Check | Result |
+|---|---|
+| `node --max-old-space-size=8192 tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json` | exit 0; 628 movements, 736 edges, 10 eras, 0 errors, 4 warnings |
+| `atlas-check`, `atlas-check --edges-only` | both exit 0 |
+| `node tools/build_tree_site.mjs` | exit 0; 1781 own files, 0 mismatched |
+| `check_live_commentary.py --base origin/main --enforce` | exit 0 |
+| `check_spelling.py --enforce --base origin/main` | exit 0 |
+| `validate_census_river_cards.test.mjs`, `validate_census_river_origins.test.mjs` | 15 of 15 pass |
