@@ -6777,3 +6777,11 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 ## 2026-11-29 — Per-card 64 KB test limit removed (Mark)
 
 **Decided (Mark, 2026-11-29).** "Who said it must be under 64 kb that's crap made up stuff to make things harder stop going that"; asked whether to remove or raise the limit, "Yes". The per-card 64 KB assertion in `tools/tests/slim_map_data.test.mjs` is removed. No earlier entry records Mark ruling on it. The page (1.6 MB) and link-details (1.6 MB) budgets and the entry-count check stay.
+
+## 2026-11-29 — A river gets a brief; the river kind kit adapts the standard kit (Mark)
+
+**Why.** Mark, on the river cards in the right panel: "the rivers look great, but they really need a brief don't they". The Library session's change order of the same day already gave a river card audio ("Yes we will have an audio, but it will be in the card so the references still hold"), which needs a text to record.
+
+**Decided (Mark, 2026-11-29), his words verbatim:** "can you use the standard kit and adapt for this". A river kind kit is added at `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/river.md`, adapted from the tradition and era kits. A river brief tells the whole river across its centuries, from its finished, checked river card as its source sheet. The first brief is Africa, whose card has passed its checks.
+
+**Open.** Mark rules each river's length and heart on the finished-drafts page; recording needs his sample approval and a cap; the river card's page gains the brief block when the first brief passes.
