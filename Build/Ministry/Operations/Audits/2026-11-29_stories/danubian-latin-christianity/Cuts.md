@@ -59,3 +59,12 @@ Not cut, though named as candidates: the what-came-of-it paragraph (it carries t
 **timeline:** no line needs dropping; the timeline holds the fuller record. Lines the brief no longer tells, which the card now carries alone: 0.13 (Pollio burned a mile from the city), 1.0 (Jerome on Victorinus's style), 1.5 (the reign not earthly), 1.6 (Hilary's and Victorinus's commentaries on Matthew), 2.0-2.3 (the charges against Athanasius and their withdrawal), 3.1 (the Father greater), 3.3 (the Singidunum letter), 4.2 (the prefect of Italy), 4.13 (Secundianus), 5.1 (the send-off to the northern Dacians).
 
 **legacy, uncertain, shortDescription:** no change needed. `legacy` already carries the not-earthly line, Hilary beside Victorinus, and Athanasius keeping the recantation; `uncertain` already carries the Singidunum letter, Secundianus and the Athanasius charges.
+
+## Review fixes after the trim
+
+1. Bar 15 (sentence 30).
+   - Old: "and Jerome says openly that he cut the thousand-year reign and kept the rest."
+   - New: "and Jerome says openly that he did not think the thousand-year reign was earthly, so he cut it and kept the rest."
+2. Bar 20 (sentence 25).
+   - Old: "after whom their opponents named the bishops' teaching"
+   - New: "after whom Palladius's opponents named his teaching"

@@ -61,3 +61,8 @@ Each entry: the old words; what the listener loses; what the card must now carry
 - **Heard once as a listener:** holds to the end. "Of him" was tried at cut 2 and rejected: after "the Psalms of David" a listener could hear it as David. The thread from the Greek ideas (paragraph 4) to "the teaching in Harmonius's songs" (paragraph 6) still holds.
 - **The four faults, re-read:** none. No claim told as fact where the sources differ; no modern view; no date or detail moved (the choirs stay inside Sozomen's report, where SOZ 32087 puts them); no force or conflict softened (the demolition and Ephrem's charges stand; only the Life's label and its "fought it" were cut, with the act that shows the fight kept).
 - `tools/check_brief_craft.py`: the same kinds of lines review 2 judged non-findings (s8, s13, s14, s15, s18 "names a source", the witness credits D1 and D2 require; s17 "question", Ephrem's own, in reported speech).
+
+## Review fixes after the trim
+
+- Bar 20. Old: "Sozomen had heard Harmonius was the first to set verse in Syriac, the language of Edessa, to meters, the beat and pattern of a poem, and gave his verses to choirs." New: "Sozomen had heard that Harmonius was the first to set verse in Syriac, the language of Edessa, to meters, the beat and pattern of a poem. Harmonius, he says, gave his verses to choirs."
+- Bar 22. Old: "In another hymn, he says" New: "In one of his own hymns, Ephrem says"

@@ -31,3 +31,8 @@ Unprotected words left, all small: "to God and" (3), "that a governor could dema
 Heard once: the line runs from 70 through Trajan, Carthage, 250 and the fallen, baptism, 303, 311 and 312 to the questions, with no reference to a cut thing. The four faults: no credit dropped where a source is the only voice (Tertullian on Pliny, Eusebius on Pella, Decius and Constantine, Novatian's opponents); nothing modern added; 311 on the edict, 70 on the fire; no force cut beyond Valerian's persecution, named above. Names that remain each act or link. Scorer: 509 words, grade 9.9 (names out 9.0), reading ease names out 68.5, 21.2 words a sentence, longest 35: pass.
 
 These joins are my wording and go to the next check (Kit, Keeping the kit clean).
+
+## Review fixes after the trim
+
+- Bar 20. Old: "In Trajan's reign a governor, Pliny, found in them, Tertullian says, only one fault: a refusal to sacrifice, to make the offering to Rome's gods that a governor could demand." New: "Tertullian says that in Trajan's reign a governor, Pliny, found only one fault in them: a refusal to sacrifice, to make the offering to Rome's gods that a governor could demand."
+- Bar 21. Old: "In 303, the nineteenth year of Diocletian, edicts ordered the churches leveled" New: "In 303, the nineteenth year of Diocletian, the emperors' edicts ordered the churches leveled"

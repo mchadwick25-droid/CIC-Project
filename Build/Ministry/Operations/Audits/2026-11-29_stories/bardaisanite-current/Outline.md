@@ -126,6 +126,7 @@ Bardaisan: their teacher. Syriac Christianity (Edessa/Nisibis): argued against t
 - The Teshri line glossed after it as "a prayer to the Mother of Life" in the narrator's voice → "Ephrem says it is about the Mother of Life".
 - A restatement after Q2 or Q3 → none; after Q1, only the gloss of Teshri and who made it.
 - "Ephrem quoted it in a book against Bardaisan's followers" → "in a prose work where he argues against Bardaisan's teaching" (EPH-P 2498 sits in the discourse headed "Against Mani", EPH-P 2399–2400; it argues against Bardaisan at 2494–2504).
+- "In another hymn" after the Teshri song, for the Father of Life line → "In one of his own hymns, Ephrem says" (the hymn is Ephrem's, PS 47350).
 
 ## Leave out
 

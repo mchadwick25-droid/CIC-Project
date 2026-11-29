@@ -185,6 +185,7 @@ The doubt is not itself the story; no scene tells it. The one-witness sentence c
 | "at Smyrna, the elders…", "the hearings at Smyrna" as where they happened | "Noetus, a man of Smyrna by birth"; "the elders of his church" (S1, D9) |
 | Noetus says Q3 to the elders, or "at the hearing he argued…" | "Hippolytus reports the reasoning of Noetus and his followers" (B3, chapter 2) |
 | "the followers of Noetus were hard to find" (as if few were left) | Augustine says hardly anyone knew them by Noetus's name, since Sabellius was the more famous and the teaching took its name from him (AUG 1746-1750, I2) |
+| "to clear his own name" alone | "to clear himself of holding it", the charge Hippolytus names (R6, HIP 13819-13822) |
 
 ## Leave out
 

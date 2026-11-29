@@ -31,3 +31,7 @@ Seven, as before: Noetus, Callistus and Sabellius act; Hippolytus, Tertullian, D
 - Heard once as a listener: it holds. The second hearing now ends on the short "They cut him off from the church.", a turn after the elders' long answer. The Tertullian paragraph is quicker to reach the believers. Libya is one plain beat. Not flat: the quotes and the watchword carry the voice. Short sentences rose from 15% to 23%, and the cuts made no run of short sentences that each tell one act.
 - Four faults: none. No claim told as fact where sources differ (both "Hippolytus says" lines kept); no modern view; no date or detail moved (Ptolemais keeps "the late 250s"; the expulsion stays with the second hearing); no force cut (the expulsion, the bishops' backing, Sabellius's expulsion and its motive, and the charge of two gods and three all stay).
 - No reference left to a cut thing: the school, "Latin", the five cities and Alexandria's charge are not mentioned elsewhere in the brief.
+
+## Review fixes after the trim
+
+- Bar 15, paragraph 5 last sentence. Old: "and to clear his own name." New: "and to clear himself of holding it." (full sentence: "...from fear of Hippolytus and to clear himself of holding it.")
