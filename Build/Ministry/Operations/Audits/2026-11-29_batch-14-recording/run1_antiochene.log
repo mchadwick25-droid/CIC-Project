@@ -1,0 +1,29 @@
+=== Tree narration  ===
+628 movements total
+4 skipped - no longDescription to narrate
+8 skipped - built world with its own orientation.story, recorded in its Representative's voice
+259 skipped - person, recorded only in a person run (--people)
+0 already narrated and current (use --force to regenerate)
+1 stale - recorded from text that has since changed, re-voiced this run
+1 to generate this run, 3091 characters total
+=== PAID RUN, settings as actually used ===
+approved run     : Batch 14 recording run. Mark, 2026-11-29: "cap the batch 14 recording run at 25,000 credits"; "yes, start it"; "we dont need tests, we have done enough to know these are the right voices and settings, a test is just a waste now"   char cap: 6182 (checked against the 3091 characters planned as text, one attempt a brief; each retake is counted before it is sent)
+default voice id : onwK4e9ZLuTAKqWW03F9
+output format    : mp3_44100_64, encoded once by ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+request format   : pcm_44100 (account tier "pro" allows pcm_44100)
+model            : eleven_multilingual_v2
+settings         : {"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}
+recording        : one request a brief, no joins
+loudness         : one linear gain to -23.5 LUFS (ffmpeg ebur128, as mp3_44100_64 reads it) before the single encode, true peak at or below -1 dBTP, no dynamic normalization
+brief check      : each brief, minute by minute, checked against onwK4e9ZLuTAKqWW03F9 Daniel (-23.4 LUFS, median F0 136 Hz): fails more than 4 dB quieter or 10% lower; up to 3 attempts a brief, every attempt counted against --char-cap; one linear gain to -23.5 LUFS (ffmpeg ebur128, as mp3_44100_64 reads it) before the single encode, true peak at or below -1 dBTP, no dynamic normalization
+items            : 1   requests: 1   characters: 3091 text, 3091 sent
+===========================================
+    antiochene-church-third-century attempt 1/3: 3:48, 4 minutes checked, pass credits=1499 chars=3091 request-id=ikEPnGoKXecn65lJF7Hg
+      minute 1 0:00-1:00: LUFS -23.2 F0 135.8 Hz pass
+      minute 2 1:00-2:00: LUFS -23.1 F0 137.4 Hz pass
+      minute 3 2:00-3:00: LUFS -23.1 F0 134.8 Hz pass
+      minute 4 3:00-3:48: LUFS -22.9 F0 140.1 Hz pass
+    antiochene-church-third-century kept attempt 1, as mp3_44100_64: measured -23.5 LUFS, true peak -3.6 dBTP; gain +0.00 dB toward -23.5 LUFS; result -23.5 LUFS, true peak -3.6 dBTP
+  ok: antiochene-church-third-century voice=onwK4e9ZLuTAKqWW03F9 model=eleven_multilingual_v2 format=mp3_44100_64 settings={"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true} chars=3091 sent=3091 cost=1499 attempts=1 request-id=ikEPnGoKXecn65lJF7Hg
+
+1/1 generated. credits charged (character-cost headers): 1499

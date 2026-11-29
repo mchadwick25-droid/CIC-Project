@@ -38,6 +38,18 @@
    242.67
   ]
  },
+ "anatolian-church-third-century": {
+  "text_sha256": "9dbd79dba6714cc322455b4d27a4dffbb117775f572dc71e16d30af9095ecef0",
+  "starts": [
+   0.0,
+   24.13,
+   55.05,
+   138.37,
+   156.95,
+   194.65,
+   225.79
+  ]
+ },
  "anatolius-of-alexandria-and-laodicea": {
   "text_sha256": "6b2fa434f6567c27834cca8dbb4a60dec6ee7df6e1171e6bafe6b68467b25e14",
   "starts": [
@@ -55,18 +67,15 @@
   ]
  },
  "antiochene-church-third-century": {
-  "text_sha256": "e7f9456e504de108e84638bcb445f32a473fbf84b028151067be14dbce54de0b",
+  "text_sha256": "47ace80eaad74809003f6c1fd07452a2bb91208912b8b0f1b7effa3434632238",
   "starts": [
    0.0,
-   30.65,
-   60.65,
-   80.79,
-   112.75,
-   135.03,
-   164.91,
-   184.11,
-   221.51,
-   251.37
+   32.49,
+   69.13,
+   104.61,
+   126.39,
+   164.43,
+   206.25
   ]
  },
  "antony-the-great": {
@@ -1251,13 +1260,14 @@
   ]
  },
  "methodius-of-olympus": {
-  "text_sha256": "9f0f3c43a0de3899492d1610aec741c2c9f0085fb1bf43e009da0049cd583182",
+  "text_sha256": "d1d6b8ebac84b3b56163deb718c2c8f7e2591f5d823a035ff4e28da98caadd8e",
   "starts": [
    0.0,
-   21.95,
-   47.65,
-   62.35,
-   110.31
+   30.59,
+   58.21,
+   79.89,
+   123.67,
+   166.41
   ]
  },
  "moravian-church-after-1815": {

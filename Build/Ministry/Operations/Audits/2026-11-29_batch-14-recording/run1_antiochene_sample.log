@@ -1,0 +1,9 @@
+=== Tree narration  ===
+628 movements total
+4 skipped - no longDescription to narrate
+8 skipped - built world with its own orientation.story, recorded in its Representative's voice
+259 skipped - person, recorded only in a person run (--people)
+0 already narrated and current (use --force to regenerate)
+1 stale - recorded from text that has since changed, re-voiced this run
+1 to generate this run, 3091 characters total
+the chunk check needs python3 with numpy and praat-parselmouth (pip install praat-parselmouth), so the run stops here.
