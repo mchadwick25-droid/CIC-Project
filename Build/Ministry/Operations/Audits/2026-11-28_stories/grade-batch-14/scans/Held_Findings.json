@@ -1,0 +1,46 @@
+{
+ "tree/methodius-of-olympus": [
+  {
+   "quote": "asked how Methodius dared to write against him now, after what he had said of his teaching",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "What had Methodius said of Origen's teaching before?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "praised him in a dialogue called Xenon",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    1,
+    2
+   ],
+   "asks": "Praised him for what, and what is the Xenon about?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/antiochene-church-third-century": [
+  {
+   "quote": "In the 270s the emperor Aurelian was asked to rule, and he ordered the house given to those to whom the bishops of the faith in Italy and Rome would write.",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Asked by whom, and why did a pagan emperor settle it by who the bishops of Italy and Rome wrote to?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/anatolian-church-third-century": []
+}
