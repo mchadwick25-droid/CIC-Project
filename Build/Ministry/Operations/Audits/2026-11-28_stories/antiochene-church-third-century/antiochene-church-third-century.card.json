@@ -1,0 +1,362 @@
+{
+ "shortDescription": "In the 260s the Christians of Antioch, in Roman Syria, saw their bishop, Paul of Samosata, charged with false teaching. Bishops from many cities met there again and again, put him out, and wrote to every church to say why.",
+ "briefSources": [
+  {
+   "title": "Church History, Book 7, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, Book 7, in Greek, with Rufinus's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+  },
+  {
+   "title": "The Epistle of Malchion, in the name of the synod of Antioch, in English",
+   "author": "The synod of Antioch",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Before the 250s, dates unknown",
+   "headline": "Serapion writes to Rhossus, and Alexander writes to Antioch about its new bishop",
+   "witness": "Eusebius of Caesarea, Church History, in McGiffert's English",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Serapion, as report says, succeeded Maximinus as bishop of the church of Antioch.",
+     "reference": "Eusebius, Church History V.19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30535-30538"
+    },
+    {
+     "when": "date unknown",
+     "text": "Serapion writes to the church at Rhossus about a Gospel read there under Peter's name. When he visited, he says, he had supposed all held the true faith and had said it could be read. Learning that some were led into error by it, he writes that he will come again, and that the church receives Peter and the other apostles as Christ but sets aside writings falsely ascribed to them.",
+     "reference": "Eusebius, Church History VI.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33696-33715",
+     "note": "Serapion's own words, as Eusebius copies them."
+    },
+    {
+     "when": "date unknown",
+     "text": "On the death of Serapion, Eusebius writes, Asclepiades, who had been distinguished among the confessors in the persecution, becomes bishop of Antioch. Alexander, a prisoner for Christ, writes to the church of Antioch that he is glad of it.",
+     "reference": "Eusebius, Church History VI.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33558-33559, 33594-33606"
+    }
+   ]
+  },
+  {
+   "when": "About 250 and after",
+   "headline": "Babylas dies in prison, and Fabius, then Demetrianus, lead the church at Antioch",
+   "witness": "Eusebius of Caesarea, Church History, in McGiffert's English",
+   "lines": [
+    {
+     "when": "About 250",
+     "text": "Eusebius writes that Decius, who succeeded Philip, began a persecution of the churches. Babylas, bishop in Antioch, passed away in prison after his confession, and Fabius succeeded him.",
+     "reference": "Eusebius, Church History VI.39, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37383, 37413-37415, 37460-37462",
+     "note": "Decius became emperor in 249 and reigned a little over two years, which is Widely Accepted."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Dionysius of Alexandria, in a letter to Cornelius of Rome, said that Helenus of Tarsus, Firmilian and Theoctistus had invited him to a synod at Antioch, and that he had been told Fabius was dead and Demetrianus appointed his successor as bishop of Antioch.",
+     "reference": "Eusebius, Church History VI.46, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39000-39003, 39022-39039, 39041-39053"
+    }
+   ]
+  },
+  {
+   "when": "The 260s",
+   "headline": "Paul of Samosata becomes bishop, and bishops from many cities gather at Antioch against him",
+   "witness": "Eusebius of Caesarea, Church History VII.27 to 30, which includes the bishops' own letter",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Demetrianus dies at Antioch, and Paul of Samosata takes the bishopric, Eusebius writes, about the time Dionysius succeeded Xystus as bishop of Rome.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41758, 41784-41785, 41835-41836; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11431-11433"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Paul held low and degraded views of Christ, against the church's teaching: that in his nature Christ was a common man.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41838-41840; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11433-11435",
+     "note": "Eusebius's account of Paul's view; no writing of Paul's own is held here."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dionysius of Alexandria is asked to come to the synod. Too old and weak to travel, he sends his opinion by letter. The bishops' letter says he did not think the author of the delusion worth addressing, and wrote to the whole church at Antioch, not to Paul.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41840, 41849-41851; the bishops' letter, VII.30, lines 42030-42042; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11436-11439"
+    },
+    {
+     "when": "date unknown",
+     "text": "The other pastors of the churches hurry to Antioch from all sides, as against a ruiner of Christ's flock. Eusebius names Firmilian of Caesarea in Cappadocia, Gregory and Athenodorus of Pontus, Helenus of Tarsus, Nicomas of Iconium, Hymenaeus of Jerusalem, Theotecnus of Caesarea and Maximus of Bostra, and says a great many others came, with priests and deacons.",
+     "reference": "Eusebius, Church History VII.27-28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41859-41861, 41870-41889; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11439-11457"
+    },
+    {
+     "when": "date unknown",
+     "text": "They meet at different times and often, and questions are raised at every meeting. Paul's side tries to hide his teaching, and the others work to bring it into the open.",
+     "reference": "Eusebius, Church History VII.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41894-41899; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11457-11462, 11544-11545"
+    },
+    {
+     "when": "In the twelfth year of the reign of Gallienus, about 264 or 265",
+     "text": "Dionysius of Alexandria dies during these meetings, after seventeen years as bishop, and Maximus succeeds him.",
+     "reference": "Eusebius, Church History VII.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41901-41913, 41915-41918; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11545-11547",
+     "note": "Eusebius counts the reign of Gallienus from 253, when he took the throne beside his father, so the twelfth year falls in 264 or 265."
+    },
+    {
+     "when": "date unknown",
+     "text": "Firmilian of Caesarea comes to Antioch twice and condemns Paul's new teaching. Paul promises to change his opinions, Firmilian believes him and hopes the matter will be put right without reproach to the Word, and he puts it off.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42044-42059",
+     "note": "The bishops' own words; they say they were there and know it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Firmilian is on his way to Antioch again and has come as far as Tarsus when he dies, while the bishops at Antioch are calling for him and waiting.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42068-42072; Rufinus's Latin, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11848-11850"
+    }
+   ]
+  },
+  {
+   "when": "While Paul was bishop, dates unknown",
+   "headline": "The bishops' letter says what the church lived through under Paul",
+   "witness": "The bishops' letter, as Eusebius copies it. Every charge in this period is the bishops' own, and no other old source makes it",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The letter says Paul built himself a raised platform and a high throne in the church, not like a disciple of Christ, and kept a secretum, the railed and curtained place where a Roman magistrate sat to decide cases, like the rulers of the world. It says he struck his thigh with his hand and stamped on the platform with his feet.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42128-42131, 42146-42156; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11814-11818, 11888-11889",
+     "note": "The gloss on secretum is McGiffert's note (lines 42147-42150), which clarifies the word."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he rebuked and insulted those who would not applaud and wave cloths as in the theaters, though they listened with reverence and good order as in the house of God.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42156-42160; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11888-11893"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he attacked in public the expounders of the Word who had died, and magnified himself as a sophist and juggler, not as a bishop.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42160-42163; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11893-11896"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he stopped the psalms to our Lord Jesus Christ as too new, and trained women to sing psalms to himself in the middle of the church on the great day of Easter. It says he also won over bishops and presbyters of the neighboring districts and cities, who flattered him, to put the same ideas to their people.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42165-42171; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11896-11902"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he would not confess that the Son of God came down from heaven, which the bishops say is proved from the records they sent with the letter, and not least where he says Jesus Christ is from below.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42173-42178; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11903-11907"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says those who sing to him and praise him among the people say their teacher has come down from heaven as an angel, and that he does not forbid it but is present when it is said.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42190-42201; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11907-11910",
+     "note": "The letter does not say these singers are the women of the Easter psalms."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says Paul grew rich from what he took from the brothers, and would rather be called ducenarius, an imperial official's title, than bishop, and walks the market-places reading letters with a bodyguard and a crowd before and behind him.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42083-42101, 42103-42126; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11800-11814"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he has already sent one young woman away and now keeps two with him wherever he goes, and that his presbyters and deacons keep women too. The bishops add that even if they allowed that he committed no sinful act, he should avoid the suspicion.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42203-42209, 42231-42241; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11910-11916"
+    },
+    {
+     "when": "date unknown",
+     "text": "The bishops set against this their own rule: that the bishop and all the clergy should be an example to the people of all good works.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42228-42230; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11917-11919"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says all mourn and lament by themselves, but so fear Paul's tyranny and power that they dare not accuse him.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42243-42245; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12001-12004"
+    }
+   ]
+  },
+  {
+   "when": "Date of the last synod unknown; Aurelian's ruling in the 270s",
+   "headline": "Malchion questions Paul, the last synod cuts him off, and the emperor rules on the church building",
+   "witness": "Eusebius of Caesarea, Church History VII.28 to 30",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Malchion, a presbyter of Antioch and head of the city's school of Greek learning, holds a discussion with Paul, taken down by shorthand writers. Eusebius says it is still extant and that Malchion alone was able to expose Paul, who hid his mind and deceived the others.",
+     "reference": "Eusebius, Church History VII.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41977-41984; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11554-11561",
+     "note": "Jerome says the same of the discussion: Lives of Illustrious Men 71, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40904-40912."
+    },
+    {
+     "when": "date unknown, in the reign of Aurelian by Eusebius",
+     "text": "A final synod of a great many bishops is held. Eusebius writes that Paul was exposed, his false teaching clearly shown before all, and that he was cut off from the Catholic Church under heaven.",
+     "reference": "Eusebius, Church History VII.28-29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41936, 41951-41955; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11549-11553",
+     "note": "No old source held here gives the year. Aurelian reigned from 270 to 275, which is Widely Accepted."
+    },
+    {
+     "when": "date unknown",
+     "text": "The pastors gathered there prepare a letter by common consent, addressed to Dionysius, bishop of Rome, and Maximus of Alexandria and to all their fellow ministers, and send it to all the provinces.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41993-42005; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11561-11567"
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter says the bishops were compelled to cut Paul off, since he sets himself against God and refuses to obey, and to appoint another bishop for the Catholic Church: Domnus, son of the Demetrianus who had led the same church before. It asks the churches to write to Domnus and take letters of communion from him, the letters bishops sent each other to show they shared one church. It tells Paul to write to Artemas, whose teaching the letter says Paul follows.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42263-42268, 42274-42278, 42294-42299, 42312-42314; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12018-12026",
+     "note": "The gloss on letters of communion is Valesius, quoted in McGiffert's note, lines 42301-42309."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says Malchion wrote this letter on behalf of the council.",
+     "reference": "Jerome, Lives of Illustrious Men 71, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40908-40911",
+     "note": "Only Jerome says so. Eusebius says the pastors prepared the letter by common consent."
+    },
+    {
+     "when": "In the 270s, under Aurelian",
+     "text": "Paul refuses to give up the church building, and the emperor Aurelian is petitioned. He orders the building given to those to whom the bishops of Italy and of the city of Rome would write. Eusebius writes that Paul was thus driven out of the church by the worldly power, with extreme disgrace.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42320-42330; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12114-12122; Rufinus's Latin, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12193-12194",
+     "note": "McGiffert's English has adjudge where the Greek ἐπιστέλλοιεν and Rufinus's scriberent say write. Eusebius does not say who petitioned the emperor or why he ruled so; most equitably and extreme disgrace are his own judgments."
+    },
+    {
+     "when": "Later in the reign of Aurelian",
+     "text": "Eusebius writes that Aurelian changed his mind about the Christians and was moved by advisers to begin a persecution, and that as he was about to sign the decrees, divine judgment came upon him and held him back.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42332-42334, 42361-42374",
+     "note": "That divine judgment held him back is Eusebius's own judgment, not told as fact."
+    }
+   ]
+  },
+  {
+   "when": "After Paul, to the great persecution, dates unknown",
+   "headline": "Antioch's bishops and teachers after Domnus, and its martyrs",
+   "witness": "Eusebius of Caesarea, Church History, in McGiffert's English",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Timaeus receives the episcopate of Antioch after Domnus, and Cyril, who lived in Eusebius's day, succeeds him.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42557-42566, 42583"
+    },
+    {
+     "when": "date unknown, in Cyril's time",
+     "text": "Eusebius becomes acquainted with Dorotheus, a presbyter of Antioch learned in Hebrew, and has heard him expound the Scriptures in the church.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42583-42597, 42622-42623"
+    },
+    {
+     "when": "date unknown, in the persecution of Book 8",
+     "text": "Eusebius writes that in Antioch some were roasted on grates, and that some threw themselves from high houses rather than fall into their enemies' hands. A woman famed in Antioch for wealth and family, taken with her two daughters by soldiers, goes with them into a river. Two other sisters of Antioch are cast into the sea.",
+     "reference": "Eusebius, Church History VIII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44595-44634, 44658-44664"
+    },
+    {
+     "when": "date unknown, in the persecution of Book 8",
+     "text": "Lucian, a presbyter of the church of Antioch, learned in sacred things, is brought to Nicomedia where the emperor is staying. After a defense of his teaching before the emperor, he is put in prison and put to death.",
+     "reference": "Eusebius, Church History VIII.13 and IX.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44730-44735, 48018-48023"
+    }
+   ]
+  },
+  {
+   "when": "After the church of Antioch's own time",
+   "headline": "How later writers used the synod against Paul",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Alexander, bishop of Alexandria, writes against the teaching of Arius, who says the Son has a beginning and God has none. He says it rivals the teaching of Paul of Samosata, bishop of Antioch, who was excommunicated by a council of all the bishops. He says Lucian, whom he calls Paul's successor, kept out of communion with those bishops for many years, and that Arius and his party are offshoots of the same stock.",
+     "reference": "Alexander of Alexandria to Alexander of Constantinople, in Theodoret, Church History I.3, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 5370, 5752-5775; Arius's letter, I.4, lines 6045-6046",
+     "note": "Alexander writes in his quarrel with Arius; the line from Paul through Lucian to Arius is his charge."
+    },
+    {
+     "when": "325",
+     "text": "Nicaea's canon 19 rules that Paulianists who wish to return to the Catholic Church must be baptized again. Clergy among them who are found blameless are to be ordained again by the bishop of the Catholic Church; those found unworthy are to be deposed.",
+     "reference": "Council of Nicaea, canon 19, in Hefele's history, cic/texts/hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt lines 27285-27320",
+     "note": "The canon names Paulianists and does not name Paul of Samosata."
+    },
+    {
+     "when": "About 359",
+     "text": "Bishops wary of Nicaea's word coessential, which says the Son is of one being with the Father, say the bishops who condemned Paul wrote that the Son is not coessential with the Father. Athanasius answers that he does not have their letter. He says those bishops took the word in a bodily sense, because, he writes, Paul had argued that otherwise there would be three beings, one before the other two.",
+     "reference": "Athanasius, On the Councils of Ariminum and Seleucia 43-45, cic/texts/npnf204_athanasius-select-works-letters.xml lines 58970-58984, 59048-59058",
+     "note": "The year is that of the councils of Ariminum and Seleucia, which Athanasius's work describes, 359, which is Widely Accepted. He calls the bishops who deposed Paul the seventy (lines 58994-58995)."
+    },
+    {
+     "when": "About 359",
+     "text": "Hilary of Poitiers writes to bishops who had given as a reason for rejecting the word that the fathers rejected it when Paul of Samosata was condemned, because Paul had used it to teach that God was single and undivided. Hilary himself writes that Paul was wrong in using the word, and that eighty bishops once rejected it and three hundred and eighteen later accepted it.",
+     "reference": "Hilary of Poitiers, On the Councils 81 and 86, cic/texts/npnf209_hilary-poitiers-john-damascus.xml lines 9594-9611, 9769-9773",
+     "note": "Hilary and Athanasius give different reasons, and neither quotes the synod's letter."
+    },
+    {
+     "when": "date unknown, later",
+     "text": "Fragments that belong to the synod's letter and to Malchion's discussion with Paul are kept by Leontius of Byzantium and Petrus Diaconus. They deal with how God's Wisdom was joined to the human body of Christ.",
+     "reference": "The Epistle of Malchion and its fragments, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17502-17631"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "When the last synod met. Eusebius says it was held in the reign of Aurelian, who ruled from 270 to 275. No old source held here gives a year for the synod or for the emperor's ruling.",
+  "How many bishops. Eusebius says the final synod was made up of a great many bishops. Athanasius writes of the seventy who deposed Paul, and Hilary of eighty bishops. Both wrote in the fourth century.",
+  "Who wrote the letter. Eusebius says the bishops prepared it by common consent. Jerome says Malchion wrote it on behalf of the council, and only Jerome says so.",
+  "What Paul taught. No writing of Paul's own is held here. The bishops wrote that he would not confess that the Son of God came down from heaven and that he said Jesus Christ is from below, and Eusebius says he held that Christ was by nature a common man. Both accounts come from his opponents.",
+  "The bishops' other charges. The letter says Paul grew rich on what he took from the brothers, wanted to be called ducenarius, an imperial official's title, rather than bishop, and kept women with him and with his clergy. It says too that those who sang to him told the people he had come down from heaven as an angel, and does not say they were the women of the Easter psalms. These charges come only from the bishops.",
+  "Why the emperor ruled as he did. Eusebius gives no reason and does not say who asked Aurelian to rule. He calls the ruling most equitable and says Paul left with extreme disgrace; those are his judgments.",
+  "What the synod meant for Nicaea's word. About 359, bishops wary of the word said the synod against Paul had rejected it. Athanasius says he does not have their letter, and that the bishops who deposed Paul took the word in a bodily sense. Hilary reports the bishops' claim that the fathers rejected it because Paul used it to teach that God was single and undivided, and himself says eighty bishops once rejected it. They give different reasons. The extracts of the letter that Eusebius copies do not mention the word.",
+  "Lucian and Paul. Alexander of Alexandria wrote against Arius that Lucian, whom he calls Paul's successor, kept out of communion with the bishops for many years. That is his charge in a quarrel with Arius. Eusebius, who tells of Lucian's death, calls him a presbyter of the church of Antioch and does not say he followed Paul.",
+  "Who the Paulianists were. Nicaea's canon 19 speaks of Paulianists who wish to return to the Catholic Church and does not name Paul of Samosata.",
+  "Malchion's discussion and the letter's other parts. Eusebius says the record of Malchion's discussion with Paul was still extant in his day, and Jerome says the same. Fragments said to belong to the letter and to the discussion are kept by Leontius of Byzantium and Petrus Diaconus, who quote them in later writing; we hold them only as those writers give them."
+ ],
+ "legacy": "Later bishops used this synod when they quarreled over Nicaea's word homoousios, which says the Son is of one being with the Father. About 359, bishops wary of the word said the bishops who put Paul out had rejected it. Athanasius of Alexandria answered that he did not have their letter, and that those bishops took the word in a bodily sense. Hilary of Poitiers wrote that eighty bishops once rejected it, and passed on the claim that the fathers rejected it because Paul used it to teach that God was single and undivided. The two reasons differ, and neither writer quotes the letter.\n\nPaul's followers did not vanish with him. Nicaea's canon 19, in 325, ruled that Paulianists who wished to return to the Catholic Church must be baptized again, and that their clergy, if found blameless, must be ordained again.\n\nAlexander, bishop of Alexandria, wrote against Arius that Arius's teaching rivaled Paul's, and that Lucian, a presbyter of Antioch whom he calls Paul's successor, kept out of communion with the bishops for many years. That line from Paul through Lucian to Arius is Alexander's charge in his quarrel with Arius.\n\nThe letter itself was kept. Eusebius copied it into his history, and Jerome and the later writers Leontius and Petrus Diaconus kept parts of the record of Malchion's discussion with Paul.",
+ "quotationOriginals": [
+  {
+   "modern": "He stopped the psalms to our Lord Jesus Christ, as too new, so he said, and the writings of newer men. But on the great day of Easter he trained women to sing psalms to himself, in the middle of the church. Anyone who heard them would shudder.",
+   "printed": "stops the psalms to our Lord Jesus Christ, as being the modern productions of modern men, and trains women to sing psalms to himself in the midst of the church on the great day of the passover, which any one might shudder to hear",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42165-42168",
+   "original": "ψαλμοὺς δὲ 10 τοὺς uir εἰς τὸν κύριον ἡμῶν Ἰησοῦν Χριστὸν παύσας ὡς δὴ veo- τέρους καὶ νεωτέρων ἀνδρῶν συγγράμματα. εἰς ἑαυτὸν δὲ ἐν μέσῃ 77 ἐχχλησίᾳ τῇ μεγάλῃ τοῦ πάσχα ἡμέρᾳ ψαλμῳδεῖν γυναῖκας παρασχευάζων. ὧν xai ἀχούσας ἄν τις φρίξειεν",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11896-11900",
+   "uncertain": "The brief's wording is made from Schwartz's Greek, which the scan prints with faults: uir for μὲν, veo- for νεω-, xai for καὶ, a stray 10 (the margin's line number) after δὲ, and 77 where τῇ stands before ἐκκλησίᾳ. The Greek has δὴ, so he said, where McGiffert has as being, and παρασκευάζων, trained. McGiffert's English and the Latin of Rufinus on the facing page (lines 11951-11955) confirm the reading."
+  },
+  {
+   "modern": "He will not confess with us that the Son of God came down from heaven.",
+   "printed": "he is unwilling to acknowledge that the Son of God has come down from heaven",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42173-42176",
+   "original": "τὸν μὲν γὰρ εἷὸν τοῦ ϑεοῦ οὐ βούλεται συνομολογεῖν ἐξ οὐρανοῦ χατεληλυϑέναι",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11903-11904",
+   "uncertain": "The scan reads εἷὸν for υἱὸν. The Greek verb συνομολογεῖν carries with us, which McGiffert's English leaves out; Salmond's English (lines 17408-17410 of the Malchion epistle in Ante-Nicene Fathers 6) has he does not wish to acknowledge that the Son of God came down from heaven."
+  },
+  {
+   "modern": "Jesus Christ is from below.",
+   "printed": "Jesus Christ is from below",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42177-42178",
+   "original": "Ἰησοῦν Χριστὸν κάτωϑεν",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11907",
+   "secondReading": "checked at card"
+  },
+  {
+   "modern": "as in the house of God.",
+   "printed": "as in the house of God",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42160",
+   "original": "ὡς ἐν οἴχῳ ϑεοῦ",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11892-11893"
+  },
+  {
+   "modern": "We know, beloved, that the bishop and all the clergy must be an example to the people in every good work.",
+   "printed": "We know, beloved, that the bishop and all the clergy should be an example to the people of all good works",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42228-42230",
+   "original": "ἐπιστάμεθα δέ. ἀγαπητοί. ὅτι τὸν ἐπίσχοπον xci τὸ ἱερατεῖον ἅπαν παράδειγμα εἶναι δεῖ τῷ πλήϑει πάντων χαλῶν ἔργων",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11917-11919",
+   "uncertain": "The scan reads xci for καὶ and χαλῶν for καλῶν. McGiffert has should where the brief has must, for the Greek δεῖ, and of all good works where the brief has in every good work, for πάντων καλῶν ἔργων."
+  },
+  {
+   "modern": "since he sets himself against God, and refuses to obey.",
+   "printed": "since he sets himself against God, and refuses to obey",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History 7.30, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42275-42276",
+   "original": "ἀντιτασσόμενον αὐτὸν τῷ ϑεῷ καὶ μὴ εἴκοντα",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "12018-12019",
+   "uncertain": "The Greek says he sets himself against God and does not yield (μὴ εἴκοντα); McGiffert's English, which the brief follows, has refuses to obey."
+  }
+ ]
+}
