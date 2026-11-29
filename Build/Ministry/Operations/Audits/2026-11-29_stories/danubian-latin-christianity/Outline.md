@@ -16,9 +16,9 @@ Kind: tradition (`kinds/tradition.md`). Row IDs (S, E, I, L, D, X, W) are in `So
 
 ## Length (proposed)
 
-- **At target: about 4 minutes 30 seconds, 675 words** (the kind kit's top, `kinds/tradition.md` Length), on **14 held old works**: the Passio of Irenaeus (two prints), the Passio of Pollio, Victorinus's Commentary (Latin and English), Jerome's prologue, Lives 18 and 74, and the Apologies, the Western letter of Sardica, Valens and Ursacius's letters, the Singidunum letter and Germinius's reply, Athanasius (Defence 58, History of the Arians 29), Hilary's On the Councils 11, Sulpicius's Chronicle, the minutes of Aquileia with Maximinus's answer, Paulinus of Milan's Life of Ambrose, Paulinus of Nola's Carmina 17 and 27, and Gennadius 22.
-- **Option for Mark:** about 5 minutes, 760 words, keeping the first two Cut first items (Mursa; Ambrose at Sirmium). Mark, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful, sometimes it takes more."
-- **Count behind the plan (before cuts):** opening 70; essence 55; beat 1, 55; beat 2, 115 (Q2 is 42 words); beat 3, 105; beat 4, 50; beat 5, 105; beat 6, 150 (Q3 is 12); ending 55. Total about **760**. Quotes about 65 words; glosses about 60 (substance, like, anathema, reader, sevenfold, thousand-year reign, Arius); credited witnesses about 45. Cut first brings it to about **675**.
+- **At target: about 4 minutes 30 seconds, about 685 words** (the kind kit's top is 675, `kinds/tradition.md` Length; 685 is within a rough count's margin), on **14 held old works**: the Passio of Irenaeus (two prints), the Passio of Pollio, Victorinus's Commentary (Latin and English), Jerome's prologue, Lives 18 and 74, and the Apologies, the Western letter of Sardica, Valens and Ursacius's letters, the Singidunum letter and Germinius's reply, Athanasius (Defence 58, History of the Arians 29), Hilary's On the Councils 11, Sulpicius's Chronicle, the minutes of Aquileia with Maximinus's answer, Paulinus of Milan's Life of Ambrose, Paulinus of Nola's Carmina 17 and 27, and Gennadius 22.
+- **Option for Mark:** about 5 minutes, about 918 words, keeping the first two Cut first items (Mursa; Ambrose at Sirmium). Mark, 2026-11-29: "i dont care about the cap, if you are being efficiant and careful, sometimes it takes more."
+- **Count behind the plan (check's draft):** opening 88; essence 62; beat 1, 56; beat 2, 148; beat 3, 107; beat 5, 115; beat 6, 198; ending 59 (Outline_Check, after Cut first items 1-2). Total about **833**; about **785** after the whole of items 3-6; about **685** after items 7-9.
 - Beats: six, within the kit's five to seven. Beat 6 is past five: without it the listener never hears the Danube bishops' own side spoken aloud, or how the quarrel ended for them.
 
 ## Setting
@@ -176,7 +176,7 @@ These churches fed the West in two ways the record shows by acts. Their bishop V
 ## Cut first
 
 1. Beat 4, Mursa and the angel (E21-E22). **For the card.** Saves about 50.
-2. Beat 6's opening, Ambrose consecrating a bishop at Sirmium and Paulinus's wonder (E28). **For the card.** Saves about 35. (Now about 675.)
+2. Beat 6's opening, Ambrose consecrating a bishop at Sirmium and Paulinus's wonder (E28). **For the card.** Saves about 35. (Now about 833.)
 3. Beat 1's clause on the priest of Singidunum (E8). **For the card.** Saves about 15.
 4. Beat 5's Germinius reply (E27), keeping the Singidunum letter. **For the card.** Saves about 35.
 5. Beat 2's Babylon as Rome (E11). **Leave out.** Saves about 10.
@@ -188,4 +188,4 @@ These churches fed the West in two ways the record shows by acts. Their bishop V
 ## Questions for Mark (heart level)
 
 1. **Aquileia 381: here or in the documented story?** (a) Here, as beat 6, from both sides (recommended: Mark's ruling makes Palladius this entry's voice, the minutes and Maximinus are held and read, and the documented story is unread and carries the "last Homoian bishops" error); the card step then drops or rewrites "Palladius Asks ...". (b) In the documented story only: beat 6 ends at Germinius, the story closes with one clause ("in 381 a council at Aquileia condemned Palladius, bishop of Ratiaria"), and the documented story is rebuilt from KAU.
-2. **Length:** 675 words at target, or about 760 keeping Mursa and the Sirmium consecration.
+2. **Length:** about 685 words at target, or about 918 keeping Mursa and the Sirmium consecration.
