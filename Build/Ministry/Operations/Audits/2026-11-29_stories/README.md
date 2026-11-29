@@ -134,3 +134,9 @@ Stage 0, the slate: done; Mark answered "a to all" (2026-11-29). Stage 1, resear
 - Counts after the fixes: Danubian 682 (approved 675; the Jerome fix added his reason), Modalist 451, Bardaisanite 456, era 512 (approved 450 to 475). Scorer: all pass.
 - Grade (`grade-batch-15-trim/Grades.csv`, run on the pre-fix drafts): Danubian rigor C, craft B, overall C; Modalist C, B, C; Bardaisanite C, B, C; era brief B, B, B. The rigor C for Modalist and Bardaisanite is one weight-1 "around the year 200" date finding the third read upheld (bar 4); the Modalist and Bardaisanite editor reviews did not uphold it. No blind comparison re-run on the trimmed text.
 - Cards: not re-checked against the fixes (the review fixes change no quote). Release is still waiting on Mark.
+
+## Naming change orders (Mark, chat, 2026-11-29)
+
+- "name Victorinus": Danubian paragraph two now names him in the essence. His later introduction ("At Pettau, its bishop, Victorinus, wrote ...") still re-gives his name; left as is, a fix is open.
+- "name them" (after an audit of role-only references): Zephyrinus (Modalist), Anemius (Danubian). "name Stephen and Maxentius too and dont worry about small overages of words": both named in the era brief. Germinius (Danubian, "its bishop") stays a role. Each change is logged in the story's `Cuts.md`.
+- Counts now: Danubian 684 (approved 675), Modalist 452 (450), Bardaisanite 456 (about 450), era brief 514 (450 to 475). Mark: small overages are not a concern. The re-review and grade ran before these naming edits.

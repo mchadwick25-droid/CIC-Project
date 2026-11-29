@@ -36,3 +36,9 @@ These joins are my wording and go to the next check (Kit, Keeping the kit clean)
 
 - Bar 20. Old: "In Trajan's reign a governor, Pliny, found in them, Tertullian says, only one fault: a refusal to sacrifice, to make the offering to Rome's gods that a governor could demand." New: "Tertullian says that in Trajan's reign a governor, Pliny, found only one fault in them: a refusal to sacrifice, to make the offering to Rome's gods that a governor could demand."
 - Bar 21. Old: "In 303, the nineteenth year of Diocletian, edicts ordered the churches leveled" New: "In 303, the nineteenth year of Diocletian, the emperors' edicts ordered the churches leveled"
+
+## Mark's change order: name Stephen and Maxentius
+
+- Old: "and the bishop of Rome called that an innovation" New: "and Stephen, the bishop of Rome, called that an innovation"
+- Old: "the rival who held Rome, to free its people" New: "the rival who held Rome, Maxentius, to free its people"
+- Scorer: 514 words, grade 10.0 (names out 9.1), reading ease names out 68.2: pass.
