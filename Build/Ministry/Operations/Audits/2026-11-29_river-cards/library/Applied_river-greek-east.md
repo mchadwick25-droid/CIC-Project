@@ -66,3 +66,27 @@ Applied the default; waiting for Mark's ruling on Hefele, alternative text kept 
 ## Notes file
 
 `River_GreekEast_Draft_Notes.md` now matches the card: the period headings, every timeline row (date, short text, lines, fragments, file for the Fedotoff and Bell additions), every line note, the counts, the reading level, the influential table (Maximus and Humbert removed; two `years` updated), the modern-historians section (Hefele out, Fedotoff and Bell in), the left-out list (843), the open questions (4 and 5) and the unverified list. The P10.2 note row is unchanged because the note was not applied.
+
+## Round 2 (checker's recheck, `Check_river-greek-east.new.r2.md`)
+
+Applied word for word to `river-greek-east.new.layout.json`; the notes file is updated to match. The held files were opened first: every line number the findings cite holds the words and page the checker names (Fortescue 10607 head p. 217, 10632-10642 on p. 217, 10651 head p. 218, 11681-11716 on p. 241; Fedotoff 553-557, 571-572, 643; Emhardt 1624-1625; S2 17115 "Eutychian"; Bell 3315-3335; N14 39251-39253, 39268-39272 "unlawful art of painting"; Platon 146-149 "late Metropolitan of Moscow"; Stanley 22663-22676 on p. 380, head 22655, "381" head 22698). The Hefele cut, the title and the lane were not touched. The JSON parses (10 periods).
+
+| Finding | Field | Result |
+|---|---|---|
+| R2-1 | P7.2 `reference` (ch. 6, p. 217, and ch. 8, p. 241; lines 10632-10642, 11681-11716) | Applied |
+| R2-2 | P10.2 `note` (Emhardt's recess; Fedotoff's printed 1919, tied to the council's proclamation) | Applied |
+| R2-3 | `uncertain[7]` | Applied |
+| R2-4 | P10.1 `reference` (adds 643) | Applied |
+| R2-5 | P3.1 `reference` (17038-17115) | Applied |
+| R2-6 | P10.4 `reference` (3315-3335) | Applied |
+| R2-7 | P9.2 `reference` (p. 380, 22663-22676) | Applied |
+| R2-8 | P5.3 `text` ("unlawful" restored, with the split) | Applied |
+| R2-9 | P9.3 `text` (Platon, "whom his translator Pinkerton calls the late metropolitan of Moscow") | Applied |
+| R2-10 | traditions[15] `years` ("on the catechism's title page") | Applied |
+| R2-11 | 15 splits: P2.3, P3.3, P3.6, P4.3, P5.3 (with R2-8), P5.4, P6.1, P7.2, P8.5, P9.2, P9.5, P10.2, traditions[13] `why`, people[0] `why`, `uncertain[9]` | Applied (each only inside its stated sentence; the rest of each field is unchanged) |
+
+Notes file: the evidence rows for P3.1, P7.2, P9.2, P9.3, P9.5 (short text), P10.1, P10.2 note, P10.4, the fragment short-texts of the split lines, the traditions[15] row, the Stanley and Fortescue entries, and the reading-level line were updated. The old "Fortescue p. 218" entry under "Things I could not verify" now records the settled p. 217.
+
+Not applied: none. No flags were acted on, and no claim was added.
+
+Re-checks: each changed fragment was read inside its stated lines (the words are in the held text, and the two Fortescue facts, the repudiation and the choice of Scholarios, are on pp. 217 and 241). Reading level, by a rough count run on the card text before and after (about 4,600 words): grade 9.3 to 9.0 and ease 55.2 to 56.1 on the same count (names in), 14.5 words a sentence. The official names-out figures (grade 9.5 and 7.5, ease 69.0) should move the same way, down about 0.3 and up about 1; both hard limits (grade under 10, ease over 60) hold. No sentence over 30 words remains except the two quotation-bound ones (Anastasius's quotation, 38; the Nikon quotation, 44), which the checker said stand.
