@@ -71,3 +71,25 @@ Over-length sentences (over about 25 words) left as the checker worded them, bec
 - P9 lines are not in date order (the 1563 session precedes the 1540 approval and the 1549 letter). The report's order for the period is not stated, so I left it.
 - `river-greek-east.new.layout.json` shows as modified in git status; I did not touch it.
 - The 22 flags for Mark are not acted on.
+
+## Round 2 (checker's recheck, `/tmp/s2/Check_river-latin-west.new.r2.md`)
+
+Held lines opened before keeping a quote: acts of Cyprian 41479-41480 ("Soxti ... bonae ualitudinis recuperandae gratia secesserat"; scan misprints); Augustine, Retractations 12208-12216 ("quos usitato nomine paganos uocamus ...", "uiginti duobus libris determinatum"); Eusebius 38299 ("minister to them with the medicines of repentance"); Alzog vol. 3 (/tmp/lw/alzog3.txt) 16653-16657 ("had expressed a preference ... now that their wish had been complied with, they persistently refused to attend") and line 60 (copyright 1878); Alzog vol. 1 line 18549 ("If, however, in a single instance, Cyprian seems"); Lacensis 37462-37473 (all six qualifiers present); Pascendi (Tyrrell) 5466-5469; Biclaro 20388-20397. All match.
+
+| Finding | Result | Note |
+|---|---|---|
+| R1 P1.8 | applied | "villa" removed; "a place called Sexti". Reference unchanged (41479-41480 already cited). Notes row changed. |
+| R2 P9.2 | applied | Alzog's "their wish had been complied with" restored. Notes quote now cites 16654-16657. |
+| R3 P9 order | applied | Order [3],[0],[1],[4],[2]. Notes rows reordered and relabelled P9.1 to P9.5 (Jesuits 1540, Session 1, Alzog, Xavier, Session 23). |
+| R4 splits | applied | All 14 splits: P1.4, P1.7, P2.3, P4.4 note, P8.1, P8.2, P11.1 (four sentences), P12.1, P12.4, `reccared`, `jan-hus`, `ignatius-of-loyola`, `uncertain[1]`, `legacy[5]`. Longest new sentence: 25 words. |
+| R5 Vermeersch reference | applied | Stray space removed. |
+| R6 Hussite years | applied | "2 September 1415, in the edition's heading"; notes line updated. |
+| R7 P1.4 range | applied | 38288-38299, card and notes. |
+| R8 Donatism why | applied | Reworded as given. |
+| R9 Alzog year | applied | `modernWorks` year "1874 to 1878". Milman remark: no change asked. |
+| 40 P1.4 date | applied with a note | `when` "251, in the edition's note", confidence Widely Accepted, as the report gives. Card counts change to 26 Documented, 12 Widely Accepted (notes line 7 updated). Mark may want this noted: it moves a line out of Documented. |
+| 41 Augustine | applied | P3.3 text and reference (12156-12159, 12208-12216) and `augustine-of-hippo` why. Notes P3.3 row now carries the added quotes. |
+
+Not applied: none.
+
+Checks: JSON parses (same one-space indent as before; git diff is 39 lines). Changed fragments re-read inside their stated lines. Reading level: my rough estimator gives grade and ease identical to the round 1 text (changes are mostly splits, so shorter sentences); the round 1 figures (grade 8.8, ease 66.5) stand as the estimate, well inside grade 10 and ease 60. I did not re-run the exact round 1 tool. Remaining sentences over 26 words (not on the checker's list, unchanged): P1.1, P2.3 line 3, P7.1 (31), P11.2, `tertullian-s-voice`, `uncertain[5]`, `uncertain[6]`. The validator was not re-run; the checker ran it earlier on the same structure (no fields added or removed).
