@@ -6789,3 +6789,11 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 **Length (Mark, 2026-11-29), his words verbatim:** "i think these may be a little longer given the amount of data and time they would cover". The river kit's aim becomes about four and a half minutes (about 675 words), up to about six (900). Mark still rules each river's length on the finished-drafts page.
 
 **Sources (Mark, 2026-11-29), his words verbatim:** "it should use the sources and build the story, don't limit it to the card, but what it used to build the card". A river brief is built from the sources the card was built from, not from the card alone; the card is the map of what was checked, and the reviewers check every claim against the source.
+
+## 2026-11-29 — The river kit's own standard: fewer names, the bends, length by the bends, grade per bend (Mark)
+
+**Why.** The six first river briefs (`Build/Ministry/Operations/Audits/2026-11-29_river-briefs/`) passed their three reviews but graded D to F on their first drafts, and five of six ran past 900 words. A river names far more than a person or tradition does, and the tradition standard makes every named thing earn a plain line.
+
+**Decided (Mark, 2026-11-29), his words verbatim:** "a and also look at big transformation moments where the bend in the river changes"; "z but pressure to be x"; "follow your recomondations, this sits as its own kit and doesnt impact other build kits". In `Brief-Kit/kinds/river.md` only: a river names about eight to ten things, each fully explained, the rest to the card; the story is built around about five or six bends told as scenes; length is set by the bends, aimed at about 900 words, and a longer river says what each extra bend adds; the grade is scored per bend, on the same findings and weights; a modern historian is credited by name for the sweep only and no bend rests on a modern work alone. `Kit.md` and the other kind kits are not touched.
+
+**Next.** Africa is reworked first, on its own, through the full cycle under this kit, and shown to Mark before the other five. The first drafts stay in the audit folder and are not references.
