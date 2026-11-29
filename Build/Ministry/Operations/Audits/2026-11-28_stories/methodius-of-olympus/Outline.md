@@ -141,6 +141,8 @@ What passed: Methodius's own argument and words on the resurrection passed to Ep
 - "the only complete work of his that survives": the editor's statement (A 29774-29777); leave out.
 - Do not call his words or the *Banquet* "beautiful", "graceful" or "powerful" in the narrator's voice; praise stays with Epiphanius (Q3) or Jerome.
 - Q2 is "wholly destroyed, from its foundations", not Clark's "utterly and entirely destroyed", and its verb in the narrator's lead-in is that God "took apart" his temple by death (Greek διέλυσε), not "checked".
+- 'Methodius had praised Origen' told as fact: give it only inside Eusebius's question (E11, JR 51485-51488).
+- 'some told him': Jerome's words are 'as others affirm'; give the other date only beside the date it is earlier than (S2).
 
 ## Leave out
 

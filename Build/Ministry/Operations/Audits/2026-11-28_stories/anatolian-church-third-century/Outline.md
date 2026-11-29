@@ -147,6 +147,8 @@ What passed: Gregory's rulings and his ways passed into the life of his church a
 - "the letter is still church law today" → no line on today (I5).
 - "Euphrosynus, a bishop" or "Gregory's brother Euphrosynus" → "a fellow elder, whom the letter calls 'our brother'" (E5; the brother by blood is Athenodorus).
 - After the raid, Gregory went to Antioch (or before it) → no time word between the raid and Antioch (D3, beat 4).
+- "the girl in Deuteronomy" with no word on how she was judged → "the girl in Deuteronomy who had done no wrong, since she cried out and had no one to help her" (CE 2030-2034).
+- "Basil, bishop of Caesarea" alone, after Origen's "Caesarea in Palestine" → "Basil, bishop of Caesarea in Cappadocia".
 
 ## Leave out
 
