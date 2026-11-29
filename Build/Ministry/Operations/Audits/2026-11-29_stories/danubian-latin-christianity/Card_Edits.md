@@ -77,3 +77,19 @@ No other card field existed to be wrong.
 - Birthplace of Jerome (voices[1]): held in his own Latin, PL23 62491-62493, not in N203.
 - Quirinus's death: the account's lines name the river Sibaris, and no held line gives its modern name.
 - Three quotations carry no `secondReading` by the role's rule, so the file fails the census check until release sets it.
+
+## After the length trim
+
+Evidence for every change: `Cuts.md` of this folder and the live brief. `briefReferences` listed by their old position.
+
+- Item 4 (Pollio): "burned a mile from the city." -> "burned." The brief no longer gives the place of his death.
+- Item 5 (Lives 74): "his commentaries, noble in thought and inferior in style; the crown of martyrdom." -> "his commentaries; the crown of martyrdom." The brief no longer gives Jerome's judgment of style.
+- Item 8 (Defence against the Arians 58, the charges against Athanasius): removed. The brief no longer tells the charges.
+- Item 11 (On the Councils 11): "...above man's understanding; the Father greater." -> "...above man's understanding." The brief no longer says the creed called the Father greater.
+- Item 14 (the Singidunum letter of 366): removed. The brief no longer tells it.
+- Item 16 (Ambrose's answer): "...in the West; the prefect of Italy left them free to come." -> "...in the West." The brief no longer gives the prefect's part.
+- Item 20 (Palladius): "Minutes of Aquileia, lines 14692, 15606-15610: Palladius, bishop of Ratiaria, and a fellow bishop, Secundianus." -> "Minutes of Aquileia, line 14692: Palladius, bishop of Ratiaria." The brief no longer tells the fellow bishop; lines 15606-15610 give only him.
+- Item 22 (Jerome's revision): "Prologue to the commentary, lines 4186-4193, 4223-4224, and Jerome's ending, lines 9822-9823, 10222-10224: Jerome kept the commentary, took out the thousand-year reign, and wrote that the reign is not earthly." -> "Prologue to the commentary, lines 4186-4193, 4223-4224: Jerome kept the commentary and took out the thousand-year reign." The brief no longer says what Jerome put in its place; the ending lines were cited only for that.
+- Item 24 (Niceta): "Poem 17, lines 6641, 6666-6669, 7279-7283: ...; the northern Dacians; Christ resounding..." -> "Poem 17, lines 6641, 7279-7283: ...; Christ resounding..." The brief no longer tells the send-off to the northern Dacians (lines 6666-6669); 6641 and 7279-7283 still hold Niceta, his friend Paulinus and the Roman heart.
+- `quotationOriginals`: unchanged; the three quoted spans (Q1, Q2, Q3) are still in the brief word for word, one entry each.
+- Timeline, `legacy`, `uncertain`, `shortDescription`: unchanged, as `Cuts.md` directs (the timeline holds the fuller record).

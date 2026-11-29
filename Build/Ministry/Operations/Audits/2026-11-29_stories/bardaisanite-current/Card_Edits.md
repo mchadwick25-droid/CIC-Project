@@ -167,3 +167,11 @@ Told as fact where sources differ: no (whose songs, what they taught, where he b
 ## 7. Validation
 
 A census copy outside the repository (`/tmp/claude-0/-home-user-cic-project/ec6cc5dd-26cd-5ad9-ad7c-c4cf62d76f0a/scratchpad/bardaisanite-current/census-copy.json`), with the card fields and the brief merged into the entry, run with `node tools/validate-census.mjs <copy>`: **2 errors, 4 warnings**. The two errors are the two `quotationOriginals[].secondReading` fields, left off on purpose because both quotes are six words or more; release sets them from the final check's blind renderings (`Second_Reading_Requests.md` for ids 1 and 2). The four warnings are the standing shortName warnings. Every `printed` and `original` passed at its lines. Nothing in the repository's census, tools or brief was edited.
+
+## After the length trim
+
+Evidence for every change: `Cuts.md` of this folder (cut 9) and the live brief.
+
+- `briefReferences`, Life of Rabbula, lines 47786-47790 and 47808-47812: "the teaching, the leading men drawn by song, ..." -> "the leading men drawn by song, ...". The brief no longer tells that the teaching flourished; the line range stays because it still holds the leading men drawn by song.
+- `quotationOriginals`: unchanged; both quoted spans are still in the brief word for word, one entry each.
+- Timeline, `legacy`, `uncertain`, `shortDescription`: unchanged, as `Cuts.md` directs.

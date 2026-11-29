@@ -53,3 +53,14 @@ No held source contradicts a card statement. The old entry fields that conflict 
 - "Hippolytus, a teacher at Rome" (the brief and Outline Who tells it): no cited line calls him a teacher; the lines show him at Rome, opposing the teaching and the bishops (HIP 13302-13308, 13619-13642). Left as the brief has it; it is not repeated on the card beyond the witness phrase.
 - The Libyan letters' year: no old source gives it. The card says late 250s and shows how it is reached.
 - Three quotations carry no `secondReading` by the role's rule, so the file fails the census check until release sets it.
+
+## After the length trim
+
+Evidence for every change: `Cuts.md` of this folder and the live brief.
+
+- `briefReferences`, Against Noetus 1, lines 23159-23175: "...put him out of the church; he sets up a school." -> "...put him out of the church." The brief no longer tells the school (cut 2).
+- `briefReferences`, Against Noetus 1, lines 23154-23161 and 23176-23189: "the reasoning the school gave" -> "the reasoning they gave". The school is gone from the brief (cut 2); "Noetus gathered others of his mind" still stands.
+- `briefReferences`, Tertullian, Against Praxeas 3: "startled by the Three in One; their rule of faith turned them from many gods to one; they say" -> "startled by the Three in One; they say". The brief no longer tells the rule of faith (cut 5).
+- `briefReferences`, Athanasius, Defense of Dionysius 5, lines 29577-29580 and 29600: removed. The brief no longer tells the Pentapolis or Alexandria's charge (cut 6).
+- `quotationOriginals`: unchanged; all four quoted spans are still in the brief word for word, one entry each.
+- Timeline, `legacy`, `uncertain`, `shortDescription`: unchanged, as `Cuts.md` directs (card-only lines are allowed; the timeline carries "in Latin", Praxeas, the school and the Libya lines).
