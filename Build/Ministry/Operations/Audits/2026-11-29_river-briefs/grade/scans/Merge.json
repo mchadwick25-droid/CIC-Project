@@ -1,0 +1,955 @@
+{
+ "held": {
+  "tree/river-africa": [
+   {
+    "quote": "the persecution under the emperor Decius began a full year before the decree",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "What decree, ordering what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Palladius says an angel gave Pachomius the rule his monks lived by",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "A rule saying what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Theodoret tells how Frumentius, held in a distant land, was made a bishop and sent back to it.",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Held why? Made bishop by whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "and deposed Dioscorus, Alexandria's bishop",
+    "missing": "why",
+    "weight": 3,
+    "weights": [
+     3,
+     2
+    ],
+    "asks": "Why was he deposed?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Benjamin, Alexandria's bishop, who had fled the Romans",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Why did he flee the Romans?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Nubia was annexed in 1275, its churches destroyed and its kingdom ended",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Annexed by whom, and why?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Gragn burned churches there, and Portugal sent troops.",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Who was Gragn, why did he burn them, and why did Portugal send troops?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the emperor Susenyos formally embraced the Catholic faith",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did he embrace it, and why did it matter?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Fasilides turned back to Alexandria and persecuted the Jesuits",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Why did he turn back and persecute them?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the queen issued an edict in 1835 to suppress Christianity",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did she ban it?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "In Uganda in 1886, about thirty Christians were burned",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ],
+  "tree/river-early-church": [
+   {
+    "quote": "Rome's church told Corinth's, where leaders had been removed",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why were the leaders removed?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Ignatius, brought bound from Syria toward Rome",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why was he bound? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "He still had two enslaved women, who were called deaconesses, tortured.",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why did he torture them?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "fell into a frenzy and prophesied against the constant custom of the church",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Prophesied what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the Montanists of Phrygia shut themselves in their churches, set them on fire, and died in the flames",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why? What drove them to it?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ],
+  "tree/river-syriac-east": [
+   {
+    "quote": "In 363 Nisibis was given up",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Given up by whom, and why?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the acts credit the work of Marutha",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "What work?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "ruled on how Christ is God and man",
+    "missing": "what",
+    "weight": 3,
+    "weights": [
+     3,
+     2
+    ],
+    "asks": "Ruled what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "About 489 the school of the Persians at Edessa was eradicated",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "about 845 the edict of the emperor Wu Tsung turned against it",
+    "missing": "both",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "What did the edict order, and why?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "In 1552 the line of its patriarchs split.",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Split over what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "his rival Bar-Mama had the Muslim governor kill him",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did he have him killed?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "The hill people swore never again to accept the Jesuit archbishop, Francesco Garzia.",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did they refuse him?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Joseph Naayem saw the leading men arrested",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ],
+  "tree/river-greek-east": [
+   {
+    "quote": "the prince Vladimir, who ruled in Kiev, marched against Kherson, a Greek city",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why did he march on it?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "The bishop of Alexandria was told to ordain him or stand trial himself",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Told by whom? Trial for what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "denied any church the right to own property",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did the state do it?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ],
+  "tree/river-latin-west": [
+   {
+    "quote": "Augustine, a bishop in Africa, answered with The City of God",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Answered saying what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "It had condemned Jan Hus as an obstinate heretic",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "A heretic in what? What did he teach?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Hus himself wrote from his chains, awaiting burning.",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Wrote what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "The kings of France, Spain, Portugal and Sicily expelled the Society of Jesus, the Jesuits, and pressed the pope to end them.",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Why did the kings expel them?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "A later pope restored them in 1814.",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why were they restored?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ],
+  "tree/river-non-nicene": [
+   {
+    "quote": "says he was driven out for not agreeing with his bishop",
+    "missing": "what",
+    "weight": 3,
+    "weights": [
+     3,
+     3
+    ],
+    "asks": "Not agreeing about what? What did Arius teach?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Persecution came, and a crossing",
+    "missing": "both",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Persecution by whom, and why? A crossing of what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "In 1179 a council at the Lateran cursed the Bogomils and the Cathars.",
+    "missing": "both",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Cursed them for what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "The Diet, the land's assembly, met at Torda in 1568",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Decided what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "William Ellery Channing set out in 1819 what Unitarians believe.",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "Believe what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/river-africa",
+   "test": "bare statement",
+   "f": {
+    "quote": "after the Council of Nicaea had set down that see's authority",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why did the council set it down, and what authority?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/river-africa",
+   "test": "modern opinion",
+   "f": {
+    "quote": "His first firm name is Annianus, about 62.",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S003",
+   "key": "tree/river-africa",
+   "test": "modern opinion",
+   "f": {
+    "quote": "His first firm name is Annianus",
+    "kind": "guess",
+    "weight": 1,
+    "bar": "3",
+    "who": "unnamed (a reliability judgment on the list, not an old line)"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S004",
+   "key": "tree/river-africa",
+   "test": "modern opinion",
+   "f": {
+    "quote": "Budge writes that Coptic monks later in the thirteenth century translated into Ge'ez, the Ethiopian church's language, and that Nubia was annexed in 1275, its churches destroyed and its kingdom ended.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "Budge (river-kit credited)"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S005",
+   "key": "tree/river-africa",
+   "test": "modern opinion",
+   "f": {
+    "quote": "In 1626, Budge writes, the emperor Susenyos formally embraced the Catholic faith.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "Budge (river-kit credited)"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S006",
+   "key": "tree/river-africa",
+   "test": "modern opinion",
+   "f": {
+    "quote": "In 1921, the Dictionary of African Christian Biography says, Simon Kimbangu led a revival in the Congo.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "Dictionary of African Christian Biography (river-kit credited)"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S007",
+   "key": "tree/river-early-church",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 251, sixty bishops at Rome ruled that the church should count him and his followers as strangers",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S008",
+   "key": "tree/river-syriac-east",
+   "test": "bare statement",
+   "f": {
+    "quote": "A later synod, a meeting of bishops that rules for the church, barred complaints to the patriarchs of the West.",
+    "missing": "why",
+    "weight": 2,
+    "bar": "15",
+    "asks": "Why did it bar them?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S009",
+   "key": "tree/river-syriac-east",
+   "test": "bare statement",
+   "f": {
+    "quote": "he counted two million dead",
+    "missing": "why",
+    "weight": 2,
+    "bar": "15",
+    "asks": "Dead of what? Killed by whom, and why?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S010",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "Ephrem died about 373.",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S011",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 410 King Yazdegerd freed the church in Persia",
+    "kind": "hedged date",
+    "weight": 2,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S012",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "The council of Chalcedon, about 451",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S013",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 489 the school of the Persians at Edessa was eradicated",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S014",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 522 Edessa's bishop Paul refused Chalcedon.",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S015",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "about 845 the edict of the emperor Wu Tsung turned against it",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S016",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "Yahballaha became catholicos about 1281",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S017",
+   "key": "tree/river-syriac-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "when he came back to Amida, Assemani says, his rival Bar-Mama had the Muslim governor kill him",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "Assemani (river-kit credited)"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S018",
+   "key": "tree/river-greek-east",
+   "test": "bare statement",
+   "f": {
+    "quote": "until the emperor Hadrian's siege",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Siege of what, and why?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S019",
+   "key": "tree/river-greek-east",
+   "test": "bare statement",
+   "f": {
+    "quote": "Years later bishops deposed John for refusing to appear before them",
+    "missing": "what",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Appear to answer what?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S020",
+   "key": "tree/river-greek-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 398 the city sent to Antioch for a presbyter named John",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S021",
+   "key": "tree/river-greek-east",
+   "test": "modern opinion",
+   "f": {
+    "quote": "Mouravieff, an official of the Russian Holy Synod, tells how Jeremiah, the patriarch of Constantinople, came to Moscow in 1589 begging help, robbed of his church by the Turks.",
+    "kind": "modern writer",
+    "weight": 2,
+    "bar": "3",
+    "who": "Mouravieff (river-kit credited)"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S022",
+   "key": "tree/river-latin-west",
+   "test": "bare statement",
+   "f": {
+    "quote": "the Goths of Spain turned from the Arian teaching, which did not hold the Son equal to the Father, to the catholic church",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why did they turn?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S023",
+   "key": "tree/river-latin-west",
+   "test": "bare statement",
+   "f": {
+    "quote": "the pope set a crown on his head, and the Roman people acclaimed him emperor",
+    "missing": "why",
+    "weight": 2,
+    "bar": "15",
+    "asks": "Why did the pope crown him?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S024",
+   "key": "tree/river-latin-west",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About sixty years later a Catholic bishop wrote against the Donatists",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S025",
+   "key": "tree/river-non-nicene",
+   "test": "bare statement",
+   "f": {
+    "quote": "a council in 381 named the groups it put outside the church",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why were they put out?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S026",
+   "key": "tree/river-non-nicene",
+   "test": "bare statement",
+   "f": {
+    "quote": "after Arius, a priest the council of Nicaea condemned",
+    "missing": "what",
+    "weight": 3,
+    "bar": "15",
+    "asks": "Condemned for teaching what?"
+   },
+   "weights": [
+    3
+   ]
+  },
+  {
+   "id": "S027",
+   "key": "tree/river-non-nicene",
+   "test": "bare statement",
+   "f": {
+    "quote": "Marcion and Valentinus were teaching",
+    "missing": "what",
+    "weight": 1,
+    "bar": "15",
+    "asks": "What did Valentinus teach?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S028",
+   "key": "tree/river-non-nicene",
+   "test": "modern opinion",
+   "f": {
+    "quote": "It runs from Rome about 140 to churches alive today",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S029",
+   "key": "tree/river-non-nicene",
+   "test": "modern opinion",
+   "f": {
+    "quote": "About 1770 Ann Lee stands among the Shakers.",
+    "kind": "hedged date",
+    "weight": 1,
+    "bar": "4",
+    "who": "unnamed"
+   },
+   "weights": [
+    1
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/river-africa": "The churches of Africa, whose oldest line starts in Alexandria and ties Aksum, Nubia and later Ethiopia back to its bishop, who held apart from the emperor's faith; later churches joined through missions and African preachers, and persecution, war and conquest turned the river again and again.",
+  "tree/river-early-church": "The first churches, small and spread across the Roman empire, joined by letters and visits, turned by pressure from outside and by quarrels within over who leads and whether those who denied the faith may return; from Constantine on, rulers enforced the churches' verdicts on the groups they had put out.",
+  "tree/river-syriac-east": "The churches that worshiped in Syriac, running east across Persia to India and China and west to Mount Lebanon, whose record turns again and again on who would be its head, its own patriarch or a power from outside.",
+  "tree/river-greek-east": "The churches that tested the faith by councils of bishops and looked to Constantinople as New Rome, running from Jerusalem and Antioch to the Slavs and Russia, turned by quarrels over Christ and over images, the break with Rome, Turkish rule, Russia's corrections and the Soviet state.",
+  "tree/river-latin-west": "The Latin-speaking churches of the West, known today as Catholicism, whose record turns again and again to the bishop of Rome as keeper of Peter's place, while someone inside it asks how far that place reaches.",
+  "tree/river-non-nicene": "The churches and teachers who stood outside the creed of Nicaea, or were put outside it, answering who God is in other words, many condemned by councils and rulers, and the earliest known almost only through their opponents' words."
+ }
+}

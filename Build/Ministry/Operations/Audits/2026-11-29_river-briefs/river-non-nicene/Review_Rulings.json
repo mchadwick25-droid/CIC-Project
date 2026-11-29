@@ -1,0 +1,238 @@
+{
+ "story": "river-non-nicene",
+ "rulings": [
+  {
+   "from": "scan",
+   "quote": "says he was driven out for not agreeing with his bishop",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Arius's teaching is never said, though his own letter gives it (R1); settled by B3."
+  },
+  {
+   "from": "scan",
+   "quote": "Persecution came, and a crossing",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Auxentius gives who persecuted (a Gothic judge) and what was crossed (the Danube) (G2); settled by B4."
+  },
+  {
+   "from": "scan",
+   "quote": "In 1179 a council at the Lateran cursed the Bogomils and the Cathars.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The canon gives its reason, open teaching that drew in the simple (H4); also NOT HELD for the Bogomils; settled by B5."
+  },
+  {
+   "from": "scan",
+   "quote": "The Diet, the land's assembly, met at Torda in 1568",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The church's account says what Torda decided, equal rights for the churches (S4); settled by B7."
+  },
+  {
+   "from": "scan",
+   "quote": "William Ellery Channing set out in 1819 what Unitarians believe.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "'What they believe' stands alone where Channing's own words give it (U7); settled by B9."
+  },
+  {
+   "from": "scan",
+   "quote": "after Arius, a priest the council of Nicaea condemned",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Nowhere in the draft is the condemned teaching given, though R2 names it; settled by B3."
+  },
+  {
+   "from": "scan",
+   "quote": "Marcion and Valentinus were teaching",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Valentinus's teaching stands bare; the sheet rules it too intricate, so B2 leaves it out and he only comes to Rome."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "the churches it carried and how it changed over time (after 589 it is a list of groups and dates with no turn that joins them)",
+   "bar": 10,
+   "ruling": "upheld",
+   "why": "After 589 each strand is named with nothing it did or held; settled by B5-B11 together."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "a council in 381 named the groups it put outside the church",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Groups named but never given; the 381 clause is cut in B3."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "Persecution came, and a crossing",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding; settled by B4."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "In 1179 a council at the Lateran cursed the Bogomils and the Cathars.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The council's reason is held (H4); settled by B5; what they taught is held only as the council's 'error'."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "The Diet, the land's assembly, met at Torda in 1568",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Torda's act is held (S4); settled by B7."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "About 1770 Ann Lee stands among the Shakers.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Her act is held, received as spiritual Mother (U2); settled by B8. What the Shakers held has no line, so it stays out."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "William Ellery Channing set out in 1819 what Unitarians believe.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding; settled by B9."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "Other churches began in 1866 and 1886.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Bare, and NOT HELD as a founding (bar 7); settled by B10."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "On 6 April 1830 Joseph Smith became the first elder of a new church.",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No held line says what puts this church in the river, and L3 bars the obvious guess; a why the sources never give is not a finding."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "For the earliest, nearly every word we hold is an opponent's.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "A stand-alone how-we-know sentence; the credit is carried inside sentences about witnesses (B1, B2)."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "Only opponents tell how he left the church.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "It only says what is missing, which Part 1 does not allow here; cut (B1)."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "Not one word of their own is held.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "It only says what is missing, and it is heard as 'none survives', which is false (bar 22); cut (B5)."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "The tree records the old strands as ended.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "'Strands' is process jargon; reworded in B11."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "The Unitarian Universalist Association, the 1961 body that carries Winchester's descendants of 1903, publishes its 2026-27 year.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "Stacked bodies and dates, machine-like; reworded in B11."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "The Latter-day Saints publish 32,046 congregations, and the Jehovah's Witnesses 9,205,326 in 241 lands.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "It gives the exact sourced figures plainly, as Do not say requires; it is a note, not a fault."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "In 360 another creed dropped the word \"substance\" for the Son, and a bishop of the Goths named Ulfila signed it, and a council in 381 named the groups it put outside the church.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Three events joined by 'and'; split and reordered in B3-B4."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "Persecution came, and a crossing, which Auxentius likens to Moses, and Socrates writes that he gave the Goths letters and their Scriptures.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Who crossed what, and who 'he' is, are lost; settled by B4."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "At Toledo that year the bishops cursed whoever still kept the faith and communion that came from Arius, which they say they had kept until then, and Ugnas signed.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Ugnas is unexplained and the sentence runs on; split in B4."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "The Diet, the land's assembly, met at Torda in 1568, and his church's account counts more than four hundred congregations.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Two facts with no link; settled by B7."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "The Unitarian Universalist Association, the 1961 body that carries Winchester's descendants of 1903, publishes its 2026-27 year.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Cannot be followed on one hearing; settled by B11."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "In 360 another creed dropped the word \"substance\" for the Son, and a bishop of the Goths named Ulfila signed it, and a council in 381 named the groups it put outside the church.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "The drift line: events pile up without people acting; the same fault as the thread finding, settled by B3-B4."
+  },
+  {
+   "from": "listener",
+   "kind": "leave",
+   "quote": "Listen to end: no",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "From 1179 on it is a timeline; B5-B11 put people acting in each sentence."
+  },
+  {
+   "from": "listener",
+   "kind": "summary",
+   "quote": "strong scenes early (Pionius, Servetus), then a list of groups, dates and membership counts",
+   "bar": 14,
+   "ruling": "upheld",
+   "why": "The kind kit's trap, a timeline read aloud; settled by B5-B11 together."
+  }
+ ]
+}

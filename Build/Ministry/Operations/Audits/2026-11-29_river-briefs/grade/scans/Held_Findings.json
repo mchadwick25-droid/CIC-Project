@@ -1,0 +1,568 @@
+{
+ "tree/river-africa": [
+  {
+   "quote": "the persecution under the emperor Decius began a full year before the decree",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "What decree, ordering what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Palladius says an angel gave Pachomius the rule his monks lived by",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "A rule saying what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Theodoret tells how Frumentius, held in a distant land, was made a bishop and sent back to it.",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Held why? Made bishop by whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "and deposed Dioscorus, Alexandria's bishop",
+   "missing": "why",
+   "weight": 3,
+   "weights": [
+    3,
+    2
+   ],
+   "asks": "Why was he deposed?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Benjamin, Alexandria's bishop, who had fled the Romans",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Why did he flee the Romans?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Nubia was annexed in 1275, its churches destroyed and its kingdom ended",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Annexed by whom, and why?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Gragn burned churches there, and Portugal sent troops.",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Who was Gragn, why did he burn them, and why did Portugal send troops?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the emperor Susenyos formally embraced the Catholic faith",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did he embrace it, and why did it matter?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Fasilides turned back to Alexandria and persecuted the Jesuits",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Why did he turn back and persecute them?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the queen issued an edict in 1835 to suppress Christianity",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did she ban it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "In Uganda in 1886, about thirty Christians were burned",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why? By whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "after the Council of Nicaea had set down that see's authority",
+   "missing": "why",
+   "weight": 1,
+   "bar": "15",
+   "asks": "Why did the council set it down, and what authority?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S001"
+  }
+ ],
+ "tree/river-early-church": [
+  {
+   "quote": "Rome's church told Corinth's, where leaders had been removed",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why were the leaders removed?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Ignatius, brought bound from Syria toward Rome",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why was he bound? By whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "He still had two enslaved women, who were called deaconesses, tortured.",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why did he torture them?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "fell into a frenzy and prophesied against the constant custom of the church",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Prophesied what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the Montanists of Phrygia shut themselves in their churches, set them on fire, and died in the flames",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why? What drove them to it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/river-syriac-east": [
+  {
+   "quote": "In 363 Nisibis was given up",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Given up by whom, and why?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the acts credit the work of Marutha",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "What work?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "ruled on how Christ is God and man",
+   "missing": "what",
+   "weight": 3,
+   "weights": [
+    3,
+    2
+   ],
+   "asks": "Ruled what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "About 489 the school of the Persians at Edessa was eradicated",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why? By whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "about 845 the edict of the emperor Wu Tsung turned against it",
+   "missing": "both",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "What did the edict order, and why?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "In 1552 the line of its patriarchs split.",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Split over what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "his rival Bar-Mama had the Muslim governor kill him",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did he have him killed?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "The hill people swore never again to accept the Jesuit archbishop, Francesco Garzia.",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did they refuse him?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Joseph Naayem saw the leading men arrested",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why? By whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "A later synod, a meeting of bishops that rules for the church, barred complaints to the patriarchs of the West.",
+   "missing": "why",
+   "weight": 2,
+   "bar": "15",
+   "asks": "Why did it bar them?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S008"
+  },
+  {
+   "quote": "he counted two million dead",
+   "missing": "why",
+   "weight": 2,
+   "bar": "15",
+   "asks": "Dead of what? Killed by whom, and why?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S009"
+  }
+ ],
+ "tree/river-greek-east": [
+  {
+   "quote": "the prince Vladimir, who ruled in Kiev, marched against Kherson, a Greek city",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why did he march on it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "The bishop of Alexandria was told to ordain him or stand trial himself",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Told by whom? Trial for what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "denied any church the right to own property",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did the state do it?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "until the emperor Hadrian's siege",
+   "missing": "why",
+   "weight": 1,
+   "bar": "15",
+   "asks": "Siege of what, and why?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S018"
+  }
+ ],
+ "tree/river-latin-west": [
+  {
+   "quote": "Augustine, a bishop in Africa, answered with The City of God",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Answered saying what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "It had condemned Jan Hus as an obstinate heretic",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "A heretic in what? What did he teach?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Hus himself wrote from his chains, awaiting burning.",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Wrote what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "The kings of France, Spain, Portugal and Sicily expelled the Society of Jesus, the Jesuits, and pressed the pope to end them.",
+   "missing": "why",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Why did the kings expel them?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "A later pope restored them in 1814.",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why were they restored?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ],
+ "tree/river-non-nicene": [
+  {
+   "quote": "says he was driven out for not agreeing with his bishop",
+   "missing": "what",
+   "weight": 3,
+   "weights": [
+    3,
+    3
+   ],
+   "asks": "Not agreeing about what? What did Arius teach?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Persecution came, and a crossing",
+   "missing": "both",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Persecution by whom, and why? A crossing of what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "In 1179 a council at the Lateran cursed the Bogomils and the Cathars.",
+   "missing": "both",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Cursed them for what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "The Diet, the land's assembly, met at Torda in 1568",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Decided what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "William Ellery Channing set out in 1819 what Unitarians believe.",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "Believe what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "after Arius, a priest the council of Nicaea condemned",
+   "missing": "what",
+   "weight": 2,
+   "bar": "15",
+   "asks": "Condemned for teaching what?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S026"
+  },
+  {
+   "quote": "Marcion and Valentinus were teaching",
+   "missing": "what",
+   "weight": 1,
+   "bar": "15",
+   "asks": "What did Valentinus teach?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S027"
+  }
+ ]
+}

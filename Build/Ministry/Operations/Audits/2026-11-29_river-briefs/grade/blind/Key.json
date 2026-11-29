@@ -1,0 +1,26 @@
+{
+ "river-africa": {
+  "X": "river-africa",
+  "Y": "basil"
+ },
+ "river-early-church": {
+  "X": "river-early-church",
+  "Y": "river-africa"
+ },
+ "river-syriac-east": {
+  "X": "river-africa",
+  "Y": "river-syriac-east"
+ },
+ "river-greek-east": {
+  "X": "river-africa",
+  "Y": "river-greek-east"
+ },
+ "river-latin-west": {
+  "X": "river-africa",
+  "Y": "river-latin-west"
+ },
+ "river-non-nicene": {
+  "X": "river-non-nicene",
+  "Y": "river-africa"
+ }
+}

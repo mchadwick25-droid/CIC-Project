@@ -1,0 +1,194 @@
+{
+ "story": "river-syriac-east",
+ "rulings": [
+  {
+   "from": "scan",
+   "quote": "In 363 Nisibis was given up",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "SOC 11679-11697 and BHS 20436 give who and why: the Roman emperor, his army starving, gave it to Persia to end the war."
+  },
+  {
+   "from": "scan",
+   "quote": "the acts credit the work of Marutha",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "SYN 16227-16230 says what the work was: a bishop who made peace between East and West."
+  },
+  {
+   "from": "scan",
+   "quote": "ruled on how Christ is God and man",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No held line gives Chalcedon's ruling. The fault is bar 1, settled by cutting the phrase (review source item 1)."
+  },
+  {
+   "from": "scan",
+   "quote": "About 489 the school of the Persians at Edessa was eradicated",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "CE 189 gives only the act, and the reason (Zeno's order) is Wigram's alone; bar 15 adds no reason."
+  },
+  {
+   "from": "scan",
+   "quote": "about 845 the edict of the emperor Wu Tsung turned against it",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "F5 gives what the edict ordered (teachers back to ordinary life, more than 3,000); the draft gives none of it."
+  },
+  {
+   "from": "scan",
+   "quote": "In 1552 the line of its patriarchs split.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "ASM1 101045-101048 gives the cause: a party asked the pope for Sulaqa as patriarch."
+  },
+  {
+   "from": "scan",
+   "quote": "his rival Bar-Mama had the Muslim governor kill him",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Assemani gives only the act, and the rivalry is told; no further reason is held."
+  },
+  {
+   "from": "scan",
+   "quote": "The hill people swore never again to accept the Jesuit archbishop, Francesco Garzia.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "SEB 658-663 and WH 19299-19305 give the reason; the draft gives none."
+  },
+  {
+   "from": "scan",
+   "quote": "Joseph Naayem saw the leading men arrested",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "NAA 785-799 sets the arrests in the war, as talk of Armenian treachery spread; the draft gives none of it."
+  },
+  {
+   "from": "scan",
+   "quote": "A later synod, a meeting of bishops that rules for the church, barred complaints to the patriarchs of the West.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "SYN 19306-19309 gives the reason: those who complained of the catholicos had again and again been found guilty."
+  },
+  {
+   "from": "scan",
+   "quote": "he counted two million dead",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "J2 says two million Christians wiped out in two years of deportations; the draft drops who and how (also bar 2)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "In 363 Nisibis was given up",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding: the reason and the receiver are held (SOC 11679-11697, BHS 20436)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "About 489 the school of the Persians at Edessa was eradicated",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "The old source gives only the act."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "charges that the side of Severus holds there is only one",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Severus is a person, not a thing named, and he links to the tree's page; change 12 ties his side to the Syriac Orthodox."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "the edict of the emperor Wu Tsung turned against it",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding (F5)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "In 1552 the line of its patriarchs split.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding (ASM1 101045-101048)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "The hill people swore never again to accept the Jesuit archbishop, Francesco Garzia.",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The reason is held (SEB 658-663; WH 19299-19305)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "Joseph Naayem saw the leading men arrested, and he counted two million dead",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "Context and count are held (NAA 785-799, 4218-4222)."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "This is Edessa's report, and no source outside it holds it.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "A stand-alone how-we-know sentence; S8 and S10 already carry the report. Cut."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "The old sources do not agree on why Shapur struck.",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "It says only that something is missing and credits neither held reason (B5, B6)."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "After 1300 the record comes mostly from outsiders, and for the Syriac Orthodox it falls silent until 1915.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "The river kit lets a thin stretch be said in a clause. The sentence's fault is that it is false (bar 1/22), settled by source item 7."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "Its record turns again and again on one question: who would be its head, its own patriarch, a church's chief bishop, or a power from outside.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "The gloss in the middle sounds like a third choice; move the gloss to the end."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "In Edessa's account, Thomas, or Judas called Thomas, sends Thaddeus, and a later Edessene book calls the preacher Addai.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Four names for two people heard once; 'Judas called Thomas' is the same Thomas (A4, A6)."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "Sulaqa, a rival, was proclaimed patriarch at Rome, and when he came back to Amida, Assemani says, his rival Bar-Mama had the Muslim governor kill him.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "'A rival' and 'his rival' blur who killed whom; change 18 settles it."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "In Edessa's account, Thomas, or Judas called Thomas, sends Thaddeus, and a later Edessene book calls the preacher Addai.",
+   "bar": 20,
+   "ruling": "not upheld",
+   "why": "The listener's Drift line repeats the thread finding on the same sentence, already upheld once."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"story": "river-non-nicene", "findings": [
+  {"quote": "The Latter-day Saints publish 32,046 congregations, and the Jehovah's Witnesses 9,205,326 in 241 lands.", "bar": 22, "why": "The elided verb makes 9,205,326 read as congregations; the census row lists Witnesses."},
+  {"quote": "Mary Baker Eddy wrote that in 1866 she discovered what she named Christian Science, and in 1886 Charles Taze Russell taught in print that Jesus, after he rose, was a spirit being, no longer human.", "bar": 15, "why": "Christian Science is named with no plain word on what it was, though Eddy's own line calls it a science of divine healing."}
+]}
