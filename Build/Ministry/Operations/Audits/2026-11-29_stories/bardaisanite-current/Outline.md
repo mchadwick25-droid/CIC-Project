@@ -125,6 +125,7 @@ Bardaisan: their teacher. Syriac Christianity (Edessa/Nisibis): argued against t
 - "whoever prays with them prays with Beelzebub" → leave out (E9).
 - The Teshri line glossed after it as "a prayer to the Mother of Life" in the narrator's voice → "Ephrem says it is about the Mother of Life".
 - A restatement after Q2 or Q3 → none; after Q1, only the gloss of Teshri and who made it.
+- "Ephrem quoted it in a book against Bardaisan's followers" → "in a prose work where he argues against Bardaisan's teaching" (EPH-P 2498 sits in the discourse headed "Against Mani", EPH-P 2399–2400; it argues against Bardaisan at 2494–2504).
 
 ## Leave out
 

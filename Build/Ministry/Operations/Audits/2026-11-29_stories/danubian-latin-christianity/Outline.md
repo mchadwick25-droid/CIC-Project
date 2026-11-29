@@ -159,6 +159,7 @@ These churches fed the West in two ways the record shows by acts. Their bishop V
 - "Secundianus of Singidunum" (the census documented story) → "a fellow bishop, Secundianus". No old held line gives his see.
 - "Irenaeus was drowned" → he was beheaded with the sword and thrown into the Sava (GEB 8365-8377).
 - "Palladius confessed Christ true God" → Ambrose asked him to condemn whoever denies "the Son true God", and Palladius answered "who would not call the Son true?" (KAU 15038-15044).
+- "the bishop of Sirmium" at Aquileia, with nothing to show he is a later bishop than Germinius → "Sirmium now had a bishop on Ambrose's side" (KAU 15029-15032; E34). He is not Germinius.
 
 ## Leave out
 

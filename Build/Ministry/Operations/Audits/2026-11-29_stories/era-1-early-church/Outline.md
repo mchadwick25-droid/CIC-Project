@@ -163,6 +163,9 @@ What passed from the age to the traditions on the map is the questions, through 
 | "Galerius, who began the persecution" as the narrator's | "whom Eusebius calls its author" (E34), or no clause |
 | "the plague killed millions" | war, famine, then plague, and Dionysius's report of the nursing (E26) |
 | "Christians nursed the sick" (everywhere, or all) | "most of the brethren at Alexandria, Dionysius wrote, nursed the sick fearlessly, and many died with them" (E26) |
+| "A long peace followed" told straight after the baptism quarrel | "After one more persecution, a long peace followed" (Valerian's persecution, E23-E24, came between). |
+| "In 311 Galerius fell ill" | "By 311 Galerius had fallen gravely ill" (311 is the edict's year; the old sources do not date the illness to it, E33, E34). |
+| "defeated his rival at Rome" with no reason | Eusebius's reason, credited: to free those oppressed at Rome (E35). |
 
 ## Leave out
 
