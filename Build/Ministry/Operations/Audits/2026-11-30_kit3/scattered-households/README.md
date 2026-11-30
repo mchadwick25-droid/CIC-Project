@@ -6,9 +6,7 @@ Two earlier drafts failed: one lost plain modern English, the next was too simpl
 
 ## Step
 
-Step 4: Outline.md done (Opus, about 645 words planned). Waiting on Mark's answer to the Stop 1 form (the three charges, K23-K25): https://claude.ai/artifact/6eRPEGoKyifXUYkRZxwnEZ. Next: write (Opus), scripts, review (Opus), Stop 2 form.
-
-Open points from the outline hand, for the reviewer unless Mark rules: (1) Pliny and Justin before Rome's letter may read as a jump back in time (bar 13); Mark's K10 "early" set the order; (2) whether short phrases under six words count toward the 2-3 quote limit; (3) outline bars "Corinth asked": the held text says "consulted us"; (4) Clement named without "bishop of Rome"; (5) Rome's three messengers by number only, names to the card (K30).
+Step 8: Stop 2 form published, https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. Waiting on Mark: order (bar 13 against K10), two optional restorations (Smyrna household greeting, Rome's prayer), a gloss for "buy afflicted souls", an ending link, and approve. Draft: `brief.txt`, 671 words. Review: round 1 (two substantial, one minor, all fixed; planted fault caught), round 2 recheck cleared. Blind comparison: new B, old C, new clearly better. Formal grade.py letter not run. Script results and blind readings in this folder.
 
 ## Mark's words (verbatim)
 
@@ -29,4 +27,4 @@ K1-K30 as recommended, K10 early. K12 in. K18 out. K21 to `greek-apologists-seco
 
 ## Cost and context
 
-Coordinator context so far: about 75,000 tokens. Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
+Coordinator context so far: about 110,000 tokens. Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
