@@ -1,0 +1,19 @@
+[
+ {
+  "id": "post-apostolic-house-church",
+  "name": "Post-Apostolic Household-Church Christianity",
+  "kind": "tradition",
+  "era": 1,
+  "batch": "kit3-scattered-households-try4",
+  "reference": false,
+  "words": 864,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "Build/Ministry/Operations/Audits/2026-11-30_kit3/scattered-households/grade3/post-apostolic-house-church/post-apostolic-house-church.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ }
+]
