@@ -24,7 +24,7 @@ A river brief is built from the sources the river card was built from, not from 
 
 ## Length
 
-A river covers many centuries and a great deal of record, so it runs longer than a tradition or an era (Mark, 2026-11-29: "these may be a little longer given the amount of data and time they would cover"). Aim at about four and a half minutes (about 675 words), up to about six (900) where the river's centuries and record call for it. Mark rules on each river's length with its heart on the finished-drafts page.
+A river covers many centuries and a great deal of record, so it runs longer than a tradition or an era (Mark, 2026-11-29: "these may be a little longer given the amount of data and time they would cover"). Length is a pressure, not a cap. Aim at about four and a half minutes (about 675 words) and take what the river's centuries and record need; about six (900) is where they have called for it. Never cut to reach a number. Mark rules on each river's length with its heart on the finished-drafts page.
 
 ## Traps
 
