@@ -1,0 +1,27 @@
+[
+ {
+  "id": "post-apostolic-house-church",
+  "name": "Post-Apostolic Household-Church Christianity",
+  "kind": "tradition",
+  "era": 1,
+  "batch": "kit3-scattered-households",
+  "reference": "",
+  "words": 827,
+  "rigor": "C",
+  "rigor_basis": "2 Supporting bare statement(s): \"Pliny, a Roman governor, wrote to the emperor Trajan for a ruling on the Christians\" [3 bare (3:0 2:2), 0 modern (0 guess); scan: this audit]",
+  "craft": "F",
+  "craft_counts": "10 blocking: 2 test lines, 0 opening, 4 bare, 2 tells, 2 thread",
+  "listen_to_end": "no",
+  "form": "summary",
+  "drift": "\"Each church called itself the church of God, a guest in its city, and the churches' writings name bishops, a word meaning overseers, along with deacons and leaders called elders.\" | after the image it turns into a list of offices with no one acting",
+  "overall": "F",
+  "action": "must be redone",
+  "reason": "rigor C: 2 Supporting bare statement(s): \"Pliny, a Roman governor, wrote to the emperor Trajan for a ruling on the Christians\"; craft F: summary, 827 words; listener would leave; 10 blocking",
+  "blocking": 10,
+  "reach": 0,
+  "reach_basis": "",
+  "old_overall": "",
+  "old_rigor": "",
+  "old_craft": ""
+ }
+]
