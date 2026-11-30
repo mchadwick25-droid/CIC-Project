@@ -6898,3 +6898,18 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 1. The project manager runs on Sonnet; build and review hands run on Opus. Lives: `Brief-Kit/roles/project-manager.md`, Which model.
 2. This matches Kit 3's "Sonnet coordinates; Opus researches, writes, reviews and gives the final check" (`Kit-3/Kit.md`, The steps).
 
+## 2026-11-30 — The kits take length as a pressure, not a cap (Mark)
+
+**Why.** Asked why a Kit 3 thread said its draft was "within the cap", and shown options A (fix the kits at the source), B (Kit 3 only) and C (drop the numbers), Mark said: "A, fix it at the source for the next build (we are close on this one and i don't want to change it now)". This brings the kits in line with the batch 6 ruling (items 6 and 8): "yes the kit should pressure not cap" and "we do not cut to meet a hard ceiling, that always leaves it not flowing, we want pressure to 3 minutes, but take what it needs, 4:30 for Luther might be needed". `kinds/person.md` already said "No single story has a cap."
+
+**Decided (Mark, 2026-11-30).** Length is a pressure: aim at the kind's time, take what the story needs, never cut to a number. Each kind keeps its aim figures. Each beat past the base still says what the listener would lose without it, and the batch average line in `person.md` stays. On the Cut first list, Mark chose A: it stays as a ranking of what the story can lose, least needed first, never a target; the writer drops from it only when the draft does not flow.
+
+Lines changed, all under `Brief-Kit/`:
+
+1. `kinds/tradition.md`, Length.
+2. `kinds/council.md`, Length.
+3. `kinds/river.md`, Length.
+4. `Kit.md`, Part 2, Length field (the Cut first list and its closing sentences).
+5. `Kit.md`, bar 25 (the clause "an outline that, less its Cut first list, runs past its approved length" is removed).
+
+`Kit-3/Kit.md` takes these files word for word and needs no edit. This governs the next story on. The running Scattered Households brief (try 3) is not touched.
