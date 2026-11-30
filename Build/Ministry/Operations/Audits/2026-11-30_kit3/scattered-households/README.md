@@ -28,6 +28,11 @@ Not done: `grade_whole.py` stops with "no Final_Check_Findings.json". The method
 
 Revision applied (827 words), final check passed (10 changed sentences, no findings), formal grade run: `grade_whole.py` rigor B, craft F, overall F (must be redone); `grade.py` rigor C, craft F. See `grade/Grade_Report.md`. The craft F rests on pre-revision reader findings (bar 15 bare statements, bar 20 threads) and one large bar 20 finding on the leadership sentence ("a list of offices with no one acting"). Waiting on Mark: approve or not, and what to do about the leadership sentence. No recording, no release, no pull request yet.
 
+## Latest state (handover)
+
+Draft `brief.txt`: 882 words. Leadership thread revised to show people acting (Mark: "make the leadership thread show people acting"); second final check passed with no findings (`grade/reviews/*_Final_Check_2*`). Stop 2 form republished (version 3): https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. The formal grade (F) is of the first 751-word draft; a grade of this draft needs a fresh full run with new readers.
+Open, for Mark: (1) a message from the CFT project manager session asks for the five-hand listener panel (`Kit-3/roles/listener-panel.md`, on `main` from PR #1890; merge `origin/main` first), a readers-only grade with the plain number beside it for comparison, and the final check added back; I ran the readers-only grade and the final checks and held the panel until Mark confirms; (2) approve the draft or not; (3) a fresh grade run on this draft or not. Release (one pull request, merged by the coordinator when CI is green) and recording (Mark's cap) have not started.
+
 ## Mark's words (verbatim)
 
 - K10: "This should be early"
