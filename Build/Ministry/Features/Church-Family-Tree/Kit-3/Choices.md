@@ -16,6 +16,7 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 | 2026-11-30 | Scattered Households | Length (tradition cap of 675 words) | Cap at 675 | Hold the cap | Drop the cap for this brief; it is a target | "lets drop the 675 cap, it is a target" |
 | 2026-11-30 | Scattered Households | Stop 2 (revision after the formal review) | Order: keep or move Rome/Hermas/Ignatius ahead of Justin; restore Smyrna greeting and Rome's prayer; gloss "buy afflicted souls"; review changes 2 to 5 | Keep order with a time bridge, as a story-only exception to bar 13; restore both; gloss only if Hermas's lines say it; apply 2 to 5 | Recommendations accepted | "go" |
 | 2026-11-30 | Scattered Households | Stop 2 (approval) | Approve the 882-word draft; fresh full grade; listener panel | Approve; grade and panel as asked | Approve, run new grade, run the user-perspective review | "Approve, run new grade and the user perspective review" |
+| 2026-11-30 | Scattered Households | Stop 2 (structure, after grade 2 and panel) | (1) release as approved with the F on record; (2) a structural pass (time order forward, Shepherd named in the opening, fewer names) and a re-run of the grade | Structural pass and re-run | Structural pass and re-run; this undoes K10 (Pliny and Justin early) | "do the structural pass and re-run the grade" |
 
 ## Confirmed patterns
 
