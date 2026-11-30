@@ -8,6 +8,6 @@
   - only the modern work says it: note it and leave it out.
 
   Name the modern works only in the folder.
-- Map what's told elsewhere: each event, scene and quote another entry tells in full, and its home under line 13.
-- List each charge about character, motives, morals or fate, with its witnesses counted and, for a charge with one witness, what that source was written to do (to help or to attack, bar 6), with its lines.
+- Map what's told elsewhere: each event, scene and quote another entry tells in full, and its home (Told once on the tree, `Kit-3/Kit.md`).
+- List each charge about character, motives, morals or fate, with its witnesses counted and, for a charge with one witness, what that source was written to do (to help or to attack, as `Kit-3/Kit.md` sets out), with its lines.
 - Sort everything four ways: for the brief, told elsewhere, possible development (documented stories, people, connections), and for Church in Conversation. Write `Packet.md`.
