@@ -4,6 +4,10 @@ Branch `claude/kit3-scattered-households-4`. Census entry `post-apostolic-house-
 
 Two earlier drafts failed: one lost plain modern English, the next was too simple (about grade 5) and dropped names. Mark: "Let's try again starting with my answers".
 
+## Stopped
+
+This thread stopped here on a message from the CFT project manager carrying Mark's ruling (2026-11-30): the latest revisions failed at all levels and the brief reads as a list of documents, not a story, so the Scattered Households restarts as try 4 in a new thread from a new outline. The grade (grade3 final check and plain number), the panel and the Stop 2 form were not finished. No pull request was opened and nothing was merged. Everything produced is pushed to this branch.
+
 ## Step
 
 Step 8: Stop 2 form republished (version 2), https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. Draft `brief.txt` now 751 words (Mark dropped the 675 cap for this brief: "lets drop the 675 cap, it is a target"; the kit file is unchanged, scope question for the Kit open). Leadership thread rewritten from the sources on Mark's direction. Reviews: round 1, round 2 recheck, round 3 recheck (leadership); three rounds, the cap. Waiting on Mark: order (bar 13 against K10), Smyrna greeting, Rome's prayer, gloss for "buy afflicted souls", ending link, approve. Formal grade.py letter not run; blind comparison: new B, old C.
