@@ -1,4 +1,4 @@
-# Church Family Tree: project manager status, 2026-11-30 (hand-over 10)
+# Church Family Tree: project manager status, 2026-11-30 (hand-over 11)
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
@@ -10,6 +10,8 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 - **Length change order**, https://claude.ai/code/session_01JMNsSAfYGs3ogGbGFdk1Qe: Brief Kit tradition, council and river kits and bar 25 reworded as pressure, not cap (Mark: "A, fix it at the source for the next build"). Merges its own PR; may ask Mark whether the Cut first list stays.
 
 ## Open
+
+- Grading ruling (Mark mid-decision): options A, B, C at https://claude.ai/artifact/9WAQQdKwLNJYHDaLMbuzAy; then written into Kit 3. Try 4 (https://claude.ai/code/session_01JMNsSBaAbDDYjv9jihTu8c) is on hold until Mark says go. PR #1892's Cloudflare build check failed; project manager 12 took over from 10 and archived 11.
 
 - Start try 4 of the Scattered Households if not yet started (Mark's words above, quoted in its first message).
 - Open-Gaps 490: where a charge left out goes (cards are not touched); whether release updates brief-linked card fields; recording sample-first and the person voice; whether Kit 3 is locked.
