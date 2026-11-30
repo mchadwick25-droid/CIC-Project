@@ -6888,6 +6888,16 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 3. Bar 14 also faults a run of sources reported for what each says with no question followed through time; a listener's finding under 14 stands unless the reviewer shows the question in the text, and no other rule overrules it. Bar 28: tension that carries the story's question is not darkening. Lives: `Kit-3/Kit.md`, Changes to the bar.
 4. Where the shape fails bar 14, the review asks for a recast, which the writer makes whole and the reviewer reviews whole. Lives: `Kit-3/roles/reviewer.md`, `Kit-3/roles/writer.md`.
 5. The Scattered Households, try 3, is stopped and its branch (`claude/kit3-scattered-households-4`) is not merged. Try 4 restarts from a new outline on the kept gap-check packet, on the old spine, with the opening above recommended at Stop 1.
+
+## 2026-11-30 — Project management runs on Sonnet; build and review on Opus (Mark)
+
+**Why.** Mark, on seeing the project manager session start: "i thought we were doing project management on sonnet and build and review on opus". The split was in use but written nowhere.
+
+**Decided (Mark, 2026-11-30).** The same words.
+
+1. The project manager runs on Sonnet; build and review hands run on Opus. Lives: `Brief-Kit/roles/project-manager.md`, Which model.
+2. This matches Kit 3's "Sonnet coordinates; Opus researches, writes, reviews and gives the final check" (`Kit-3/Kit.md`, The steps).
+
 ## 2026-11-30 — The kits take length as a pressure, not a cap (Mark)
 
 **Why.** Asked why a Kit 3 thread said its draft was "within the cap", and shown options A (fix the kits at the source), B (Kit 3 only) and C (drop the numbers), Mark said: "A, fix it at the source for the next build (we are close on this one and i don't want to change it now)". This brings the kits in line with the batch 6 ruling (items 6 and 8): "yes the kit should pressure not cap" and "we do not cut to meet a hard ceiling, that always leaves it not flowing, we want pressure to 3 minutes, but take what it needs, 4:30 for Luther might be needed". `kinds/person.md` already said "No single story has a cap."
