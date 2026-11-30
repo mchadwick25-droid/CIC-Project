@@ -1,13 +1,26 @@
-# Church Family Tree: project manager status, 2026-11-30
+# Church Family Tree: project manager status, 2026-11-30 (hand-over 9)
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 ## Now
 
-- Everything is paused except Kit 3 (Mark, 2026-11-30: "we are pausing everything"). Kit 3 is at `Kit-3/` (Decision-Log, "Kit 3: the era 1 redo, one brief at a time", 2026-11-30). It redoes the era 1 briefs Mark picks, one brief at a time, a new thread for each, Sonnet coordinating and Opus researching, writing and reviewing.
-- First brief: the Scattered Households (`post-apostolic-house-church`). Its check: https://claude.ai/artifact/SjGVVtFGXUWUZrMWoKAmrc. Kit 3 drafts: https://claude.ai/artifact/QExPFcZ7NSajHP7HMPuQn7; independent review: https://claude.ai/artifact/7pFnrTWSWDnjav2PyjaM6e.
-- Open for Mark: Open-Gaps 490.
-- Paused: the six river briefs (Africa drafted, unreleased, branch `claude/cft-river-briefs`); the recording run; the rest of era 1. PR #1882 (river cards) and #1884 (era player) are merged.
+- Everything is paused except Kit 3 (Mark, 2026-11-30: "we are pausing everything").
+- **Kit 3** is at `Kit-3/`. As rebuilt on 2026-11-30 (PR #1888; Decision-Log, "Kit 3 rebuilt on the Brief Kit; the sentence override is reverted"): the Brief Kit's Part 1, Part 2, bar and kind kits are the standard word for word, and `Kit-3/Kit.md` lists only Kit 3's changes. One brief at a time, a new thread each, Sonnet coordinating, Opus researching, writing and reviewing. Mark's choices and confirmed patterns are in `Kit-3/Choices.md`.
+- **Running:** the Scattered Households, try 3, https://claude.ai/code/session_01JMNsSBRnZdq189htsLNsS7, branch `claude/kit3-scattered-households-4`. It starts from Mark's Stop 1 answers (carried from the first thread's `Choices.md` rows), will ask Mark only about the three charges left out (bar 6, judged by intent), then outline, write, review and Stop 2. Two earlier drafts failed: the first lost plain modern English; the second was about grade 5 and dropped names.
+- Mark works with each brief thread directly. The project manager does not tell a thread how to work unless Mark asks, and then only to put Mark's answers into the Kit 3 process. It watches threads by `get_session` numbers only.
+
+## Open
+
+- Open-Gaps 490: where a charge left out goes (cards are not touched); whether release updates brief-linked card fields; recording sample-first and the person voice; whether Kit 3 is locked.
+- Stop 2 question carried from the first thread: bar 12 time order (Justin early, before Rome's letter).
+- The two earlier Scattered Households threads are stopped and their branches (`claude/kit3-scattered-households`, `-3`) are not to be merged: https://claude.ai/code/session_01JMNsSBPMTrD7nDRvBwxzEH (about 281,000 tokens, $25.58) and https://claude.ai/code/session_01JMNsSDemDRg7kopMAwEKnz (about 252,000 tokens, $20.00). Archive them when Mark is done with them.
+- Paused: the six river briefs (Africa drafted, unreleased, branch `claude/cft-river-briefs`; river pieces will be 2 to 3 minutes per river per era, Decision-Log "Kit 3: the era 1 redo", item 14); the recording run; the rest of era 1.
+- Pages from this session: the Scattered Households check https://claude.ai/artifact/SjGVVtFGXUWUZrMWoKAmrc; the independent review of Kit 3 https://claude.ai/artifact/7pFnrTWSWDnjav2PyjaM6e.
+
+## Notes
+
+- Sending a message to another session may be refused by the permission check unless Mark has asked for it.
+- GitHub is reached with `gh api` (REST). Merge your own PR when CI is green.
 
 ## Earlier status (2026-11-29)
 
