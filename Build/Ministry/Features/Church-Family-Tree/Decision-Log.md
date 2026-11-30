@@ -6856,3 +6856,12 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 2. The grade is scored by Stage Two Kit, section 5, on the readers' findings the review upheld. The reviewer's own findings are never scored, and no hand that wrote or reviewed a brief grades it. Lives: `Kit-3/roles/reviewer.md`.
 3. The blind comparison against the old brief is unchanged.
 4. Per the Brief Kit ("A change to this kit governs the next story on"), this governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.
+
+## 2026-11-30 — Kit 3: a listener panel of five, before the review, not scored (Mark)
+
+**Decided (Mark, 2026-11-30).** "lets add a pastor, an accademic, a reconstrucing faith, general seeker and a ai skeptic to get their points of view". Shown three places for the panel, Mark chose "A, before the review, not scored".
+
+1. Before the review, five fresh Opus hands each hear the draft once, as a pastor, an academic, someone reconstructing their faith, a general seeker and an AI skeptic, each seeing nothing but the draft and then Part 1 and the bar to name lines. Lives: `Kit-3/roles/listener-panel.md`; `Kit-3/Kit.md`, The steps; `Kit-3/roles/coordinator.md`.
+2. Their points against the bar go to the review, which rules on each. Their views, in their own words, are shown to Mark at Stop 2. Lives: `Kit-3/roles/reviewer.md`; `Kit-3/roles/coordinator.md`, Stop 2.
+3. The panel is not scored and does not count in the grade.
+4. This governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.

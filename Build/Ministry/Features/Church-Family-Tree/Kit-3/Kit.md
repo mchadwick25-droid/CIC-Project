@@ -43,11 +43,13 @@ Each brief has its own thread. Sonnet coordinates; Opus researches, writes and r
 3. Outline (Opus).
 4. **Stop 1**, as forms, one question at a time: first in or out, then the opening.
 5. Write (Opus), with a self-check.
-6. Scripts, the blind second readings and the grade's readers (coordinator).
+6. Scripts, the blind second readings, the grade's readers and the listener panel (coordinator).
 7. Review (Opus), with the writer as reviser.
-8. **Stop 2**: the finished draft, the review's findings and the grade.
+8. **Stop 2**: the finished draft, the review's findings, the grade and the listener panel's views.
 
 **The grade is independent.** It is read by the Brief Kit's readers (Part 3, step 4: two bare readers, the modern reader, the listener and the third read), each a fresh Opus hand that has seen neither the thread nor the review, and scored by Stage Two Kit, section 5, on their findings the review upheld. The reviewer's own findings are never scored, and no hand that wrote or reviewed the brief grades it.
+
+**The listener panel.** Before the review, five fresh Opus hands each hear the draft once, as a pastor, an academic, someone reconstructing their faith, a general seeker and an AI skeptic (`roles/listener-panel.md`). Their points against the bar go to the review; their views, in their own words, go to Mark at Stop 2. The panel is not scored.
 9. Record; Mark listens and keeps it, or names what to change in that one piece.
 10. Release (coordinator).
 
