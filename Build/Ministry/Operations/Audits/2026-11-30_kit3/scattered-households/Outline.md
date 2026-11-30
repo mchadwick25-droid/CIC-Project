@@ -441,3 +441,12 @@ Counts: 19 in (4 of them optional), 10 told elsewhere, 3 charges left out, 7 to 
 - Pliny's report of the dawn hymn to Christ "as to a god" (W12, B10), from the singers' side, credited to the hostile governor.
 - Why: all five listeners liked it in the published brief.
 - Why not: Mark asked for the service and the bread prayer together, with baptism as a transition into ("yes, A with that opening"). It opens on an outsider and on the eve of torture, and it would move Justin's Sunday into the middle of the story.
+
+
+---
+
+## Stop 1 decided (Mark, 2026-11-30)
+
+1. The story's question: A, reworded (see the top of this file).
+2. In or out: all 39 items as recommended; ties T1 to T6 as recommended.
+3. The opening (Mark's own, replacing the three candidates): "Let's start with context and challenge after the apostles are gone and the scattering, then the bread scattering." So the brief opens on the situation: the apostles gone and households scattered in cities from Antioch to Rome, who is to lead them and what is to keep them one. Then the Didache's bread prayer (scattered over the hills, gathered into one) with its rule that only the baptized share the meal. Then Justin's newcomer and Sunday (baptism as a transition into the church's life). Each source credited to its own, never merged into one scene. The context lines are drawn only from packet rows, with a person or a source's words in them, never a summary with no one in it (the panel's fault on both earlier texts); no Didache stretched over every church.
