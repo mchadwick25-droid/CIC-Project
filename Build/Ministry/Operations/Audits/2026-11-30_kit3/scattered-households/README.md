@@ -8,6 +8,17 @@ Two earlier drafts failed: one lost plain modern English, the next was too simpl
 
 Step 8: Stop 2 form republished (version 2), https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. Draft `brief.txt` now 751 words (Mark dropped the 675 cap for this brief: "lets drop the 675 cap, it is a target"; the kit file is unchanged, scope question for the Kit open). Leadership thread rewritten from the sources on Mark's direction. Reviews: round 1, round 2 recheck, round 3 recheck (leadership); three rounds, the cap. Waiting on Mark: order (bar 13 against K10), Smyrna greeting, Rome's prayer, gloss for "buy afflicted souls", ending link, approve. Formal grade.py letter not run; blind comparison: new B, old C.
 
+## Formal grade run (Mark: "the grading needs to be indipendent and the same as before so i can compare these scores with previous")
+
+Set-up done in `grade/` (Set.json, packets/S01.md, packets/L01.md, story folder with brief copy, Outline copy, Excerpts.md, Source_Sheet.md). Running now, each a fresh Opus hand: bare readers A and B, modern reader, listener (outputs in `grade/scans/` and `grade/listener/`). Steps left, in order, from the repository root:
+1. `python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/merge.py <F>/grade --excerpts <F>/grade/post-apostolic-house-church/Excerpts.md`
+2. Third read: fresh hand, `checks/third-read.md`, `grade/scans/Third_Read_Packet_S01.md`, output `grade/scans/third_read_S01.md`.
+3. Same merge with `--finish` (writes `scans/Held_Findings.json`).
+4. Ruling hand: fresh hand, `roles/reviewer.md`, with sources; reads Source_Sheet.md, Excerpts.md, the brief and Outline; must not see Review_1 to Review_3 or Self_Check.md; reads the held and listener findings only in its section 5. Output `grade/reviews/post-apostolic-house-church_Review_Rulings.json`.
+5. Final check (`roles/final-check.md`) only if grade_whole.py needs `Final_Check_Findings.json`; its card expects files this folder lacks (Second_Reading_Requests.md, Second_Reading_Key.md, card.json, Revision.md), so decide what stands in. Check reference/Scores.md on whether Trust_Results.json is part of earlier scoring.
+6. `grade.py <F>/grade`, then `grade_whole.py <F>/grade`; write `grade/Grade_Report.md`; add the grade to the Stop 2 form.
+The earlier blind comparison (new B, old C) is a trend check, not the grade, and is not to be set beside earlier scores.
+
 ## Mark's words (verbatim)
 
 - K10: "This should be early"
@@ -29,4 +40,4 @@ K1-K30 as recommended, K10 early. K12 in. K18 out. K21 to `greek-apologists-seco
 
 ## Cost and context
 
-Coordinator context so far: about 150,000 tokens. Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
+Coordinator context so far: about 190,000 tokens (hand over from this README at 200,000). Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
