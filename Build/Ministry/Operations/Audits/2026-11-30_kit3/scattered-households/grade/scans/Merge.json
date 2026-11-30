@@ -1,0 +1,65 @@
+{
+ "held": {
+  "tree/post-apostolic-house-church": [
+   {
+    "quote": "Pliny, a Roman governor, wrote to the emperor Trajan for a ruling on the Christians",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "A ruling on what? What were the Christians charged with?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Justin, a Christian, wrote to the emperor Antoninus Pius in defense of the Christians",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Defending them against what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Christians sent to work in the mines",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why were they sent there? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "That day, the Lord's holy day, Corinth had read Rome's letter.",
+    "missing": "what",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Saying what?"
+   },
+   "weights": [
+    1
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/post-apostolic-house-church": "In the generations after the apostles, small churches from Antioch to Rome met each Sunday to give thanks over bread, taught a shared way of life and cared for the poor, led by bishops, elders and deacons and bound together by letters, messengers and gifts."
+ }
+}
