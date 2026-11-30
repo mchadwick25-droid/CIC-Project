@@ -15,6 +15,16 @@ Brought over from try 3: `Packet.md` (the gap-check packet) and `Kit-3/Choices.m
 
 Step 3: outline (Opus), from `Packet.md`, on the old spine (after the apostles, who leads, and how do scattered churches stay one). Spine options page: `Spine_Options.md`. Next: Stop 1, three questions in order (the story's question, in or out, the opening).
 
+## Pass mark for try 4 (Mark, 2026-11-30: "yes, record that bar")
+
+The new work replaces the published brief, so it has to be better ("on the draft three, we are replacing the previouse published text with this new work, but it has to be better"). On the five-listener run of 2026-11-30 (`panel_compare/Comparison.md`, craft only) the published brief's middle grade is B and try 3's last draft is C.
+
+1. Try 4 passes only with a middle grade above B on the same five-listener run.
+2. Its rigor grade is not lower than the published brief's.
+3. It keeps what the listeners liked in the published text (the opening scene's pull, Justin's Sunday) and fixes what both texts shared: no story's question carrying the listener, a smooth summary paragraph with no person in it, one repeated sentence shape, too many names, time order broken.
+
+The letter scale used was provisional; what each letter means is still Mark's open question. If it changes, the run is redone before the bar is applied.
+
 ## Cost and context
 
 Coordinator thread started 2026-11-30. No model spend beyond conversation hands.
