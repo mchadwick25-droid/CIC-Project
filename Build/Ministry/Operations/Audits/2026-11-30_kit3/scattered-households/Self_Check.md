@@ -174,3 +174,16 @@ Nothing was cut. The cap was dropped, so the revision adds what the sources need
 1. **K13 (told once).** Ignatius's "submit to the bishop, the elders and the deacons" touches the teaching on unity around the bishop that `ignatius-of-antioch` holds. It is given as one credited sentence of his words, with no more, because Mark asked for each source's view on leadership.
 2. **"Men appointed."** "Men" follows Didache 15 ("men meek") and the letter's "other approved men" (anf01 1930); the ch. 44 sentence itself says "those appointed".
 3. **Not told:** that 1 Clement 44 calls the removed men's office "the episcopate". The brief gives the letter's two terms (bishops and deacons; elders) without it. If it goes in, it belongs in Beat 4's letter sentence, credited.
+
+## Revision after formal review
+
+Mark's decisions A to E, applied by the Opus reviser on 2026-11-30. Each change, old and new, with its source lines: `grade/post-apostolic-house-church/Revision.md`.
+
+- **Applied:** the review's changes 2 to 5 word for word (ending, Pliny, Justin, the split); the order kept with the bridge "Now go back in time." before the Rome paragraph, and a story-only bar 13 exception in `Outline.md` quoting K10; Ignatius's household greeting to Smyrna; Rome's prayer, with "fill the hungry" quoted and the rest paraphrased; a gloss for "buy afflicted souls" from Hermas's own next words ("spend your wealth … upon such lands").
+- **Words:** 827 (`wc -w`), about 5 minutes 30 seconds. Was 751. The essence is complete at word 125.
+- **Scores:** `profile_readability` passes (grade 8.5, names out 8.1, reading ease names out 70.1). `engine/m1/fk.py` with the closing-quote miscount corrected: persons left out, grade 8.33, Reading Ease 68.8; persons and places left out, 8.04 and 70.0. Uncorrected, persons and places out gives 7.88, the same artefact as before.
+- **Could not settle:**
+  1. Justin's sentence is now 41 words: a 25-word narrator clause, then his quote. It is the review's exact wording, so it stands; `check_brief_craft.py` flags it. A split would be a new change for the final check.
+  2. The bridge holds the turn, and the next sentence keeps the sourced date. Mark's example put the date in the bridge, which would have repeated it or rewritten the next sentence.
+  3. Beat 6 in `Outline.md` still says the household greeting is "held for Mark's open Stop 2 questions; not in the brief". Not edited, since only A and B allow outline changes.
+  4. The review cites anf01 13968 for Justin; the English runs 13966-13969. The Greek is at grc 72-73, as the review gives it.

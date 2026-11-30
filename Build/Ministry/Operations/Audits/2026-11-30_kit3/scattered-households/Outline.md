@@ -6,6 +6,8 @@ Short names as in the packet: anf01, anf02, anf07, anf09, npnf201, mirbt, grc (a
 
 Mark's Stop 1 answers (2026-11-30, `Kit-3/Choices.md`) stand: K1-K30 as recommended, K10 early; K12 in, as part of the ending; K18 out; K21 left to `greek-apologists-second-century`; K22, Pliny and Justin told together as partners in one picture of worship; opening 1; K31, a short elders thread of about 70 words through the beats, leadership left unsettled. Stop 2 (Mark): "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders"; and "lets drop the 675 cap, it is a target". The thread is now a leadership thread: bishops, elders and deacons as each source names them.
 
+**Story-only exception to bar 13 (Mark's word, 2026-11-30, after the formal review).** The beat order stands on Mark's Stop 1 ruling K10, "This should be early", with K22: Pliny and Justin come before Rome's letter. For this story only, the jump back from Justin to Rome's letter is allowed, marked by a short time bridge at the start of Beat 4 ("Now go back in time."), followed by the beat's own sourced time clause, "near the end of the first century". The same exception lets that one bridge stand against the Do not say line on a time word joining Beat 3 to Beat 4. Bar 13 in the kit is unchanged.
+
 ---
 
 ## The heart
@@ -154,7 +156,7 @@ Told as one picture with two witnesses, outside and inside, each credited, never
 
 ### Beat 6. Ignatius and Polycarp: counsel to a church (about 75 words)
 
-- Ignatius, bishop of Antioch, greeted the church at Smyrna household by household, families with their wives and children (H8; anf01 8503-8508). D. Role "bishop of Antioch": WA. No chains, no journey (K13). (The household greeting, once the elders thread's part 4, is held for Mark's open Stop 2 questions; not in the brief.)
+- Ignatius, bishop of Antioch, greeted the church at Smyrna household by household, families with their wives and children (H8; anf01 8503-8508). D. Role "bishop of Antioch": WA. No chains, no journey (K13). (The household greeting is in the brief, restored on Mark's "go" at Stop 2.)
 - **Leadership thread, part 4:** Ignatius urged Smyrna's people to submit to the bishop, the elders and the deacons (anf01 8764-8767, "submissive to the bishop, to the presbyters, and to the deacons"; anf01 8274-8277). D, credited to him. Told as his words only; the home of his teaching on unity around the bishop stays `ignatius-of-antioch` (K13), so nothing more.
 - To Polycarp, whom Ignatius addresses as bishop of Smyrna (anf01 8534-8536), he wrote: do not let widows be neglected; meet often; "seek out everyone by name"; do not look down on slaves, men or women (C9, first halves only; anf01 8681-8697). D. The slaves clause is told only with its other half ("nor let them be puffed up"), or left out with the rest of K27; the writer's safe course is to leave it out (see Do not say).
 - **Explain it:** Polycarp and the elders with him wrote to the church at Philippi (section 3; anf01 3232-3234); they told Philippi's elders to be kind and merciful, bring back those who wander, visit all the sick, and never neglect the widow, the orphan or the poor (C7). D. **Leadership thread, part 5:** Ignatius calls Polycarp bishop; Polycarp's own letter opens in his name "and the elders with him", and tells the young men to be "subject to the presbyters and deacons" (anf01 3391-3393). Told side by side, without a judgment on what the offices were.
@@ -391,6 +393,7 @@ Told, not left out: Rome's reading of the Corinth quarrel (envy; "one or two per
 | "Polycarp, bishop of Smyrna" as his own letter's words | Ignatius addresses him as bishop; his own letter opens "Polycarp, and the elders with him" |
 | "met in house churches", "small gatherings", "in their homes" | "met together"; Justin, "in one place"; Ignatius greets households, and no source says where they met |
 | "Corinth read Clement's letter on the Lord's day" | they read Rome's newer letter on the Lord's day, and would draw advice from it as from the earlier one "written to us through Clement" |
+| "Corinth had read Rome's letter" alone at the ending (heard as the quarrel letter) | "Rome's new letter", and the earlier one as "the earlier letter Rome had sent in the quarrel", "written to us through Clement" |
 | who wrote Rome's newer letter (Soter, or anyone) | "Rome's letter"; no writer named |
 | Christians in the mines "for their faith" | "Christians in the mines"; no reason given |
 | Eusebius credited in a sentence of its own | inside the Dionysius sentence, once |
