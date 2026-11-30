@@ -10,9 +10,10 @@ The five listeners:
 - **General seeker.** Could I follow it on one hearing? Do I care by the end? Where did I get lost?
 - **AI skeptic.** Does it sound generated anywhere? Where does it read as filler, sameness or a too-smooth voice?
 
-Each writes `Panel_<listener>.md`:
+Each writes one review, `Panel_<listener>.md`:
 
 1. **In my own words.** What landed, what lost me, what rang false, in a few plain lines, quoting the sentences.
 2. **Against the bar.** Each point that a line of the bar names: the bar number, the sentence, and the smallest exact change. A point no line names stays in part 1 only.
+3. **Grade.** A craft grade, A to F, by the Brief Kit's grade letters, with the reasons in a few plain lines. The academic also gives a rigor grade, A to F, for what it can judge without the sources: anything overstated, flattened, out of date or presented as settled that is not.
 
-The panel is not scored and does not count in the grade.
+The five craft grades are the craft grade by their median. The academic's rigor grade is one of the two that make the rigor grade (`Kit-3/Kit.md`, The grade is independent).

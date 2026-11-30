@@ -6888,3 +6888,40 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 3. Bar 14 also faults a run of sources reported for what each says with no question followed through time; a listener's finding under 14 stands unless the reviewer shows the question in the text, and no other rule overrules it. Bar 28: tension that carries the story's question is not darkening. Lives: `Kit-3/Kit.md`, Changes to the bar.
 4. Where the shape fails bar 14, the review asks for a recast, which the writer makes whole and the reviewer reviews whole. Lives: `Kit-3/roles/reviewer.md`, `Kit-3/roles/writer.md`.
 5. The Scattered Households, try 3, is stopped and its branch (`claude/kit3-scattered-households-4`) is not merged. Try 4 restarts from a new outline on the kept gap-check packet, on the old spine, with the opening above recommended at Stop 1.
+
+## 2026-11-30 — Project management runs on Sonnet; build and review on Opus (Mark)
+
+**Why.** Mark, on seeing the project manager session start: "i thought we were doing project management on sonnet and build and review on opus". The split was in use but written nowhere.
+
+**Decided (Mark, 2026-11-30).** The same words.
+
+1. The project manager runs on Sonnet; build and review hands run on Opus. Lives: `Brief-Kit/roles/project-manager.md`, Which model.
+2. This matches Kit 3's "Sonnet coordinates; Opus researches, writes, reviews and gives the final check" (`Kit-3/Kit.md`, The steps).
+
+## 2026-11-30 — The kits take length as a pressure, not a cap (Mark)
+
+**Why.** Asked why a Kit 3 thread said its draft was "within the cap", and shown options A (fix the kits at the source), B (Kit 3 only) and C (drop the numbers), Mark said: "A, fix it at the source for the next build (we are close on this one and i don't want to change it now)". This brings the kits in line with the batch 6 ruling (items 6 and 8): "yes the kit should pressure not cap" and "we do not cut to meet a hard ceiling, that always leaves it not flowing, we want pressure to 3 minutes, but take what it needs, 4:30 for Luther might be needed". `kinds/person.md` already said "No single story has a cap."
+
+**Decided (Mark, 2026-11-30).** Length is a pressure: aim at the kind's time, take what the story needs, never cut to a number. Each kind keeps its aim figures. Each beat past the base still says what the listener would lose without it, and the batch average line in `person.md` stays. On the Cut first list, Mark chose A: it stays as a ranking of what the story can lose, least needed first, never a target; the writer drops from it only when the draft does not flow.
+
+Lines changed, all under `Brief-Kit/`:
+
+1. `kinds/tradition.md`, Length.
+2. `kinds/council.md`, Length.
+3. `kinds/river.md`, Length.
+4. `Kit.md`, Part 2, Length field (the Cut first list and its closing sentences).
+5. `Kit.md`, bar 25 (the clause "an outline that, less its Cut first list, runs past its approved length" is removed).
+
+`Kit-3/Kit.md` takes these files word for word and needs no edit. This governs the next story on. The running Scattered Households brief (try 3) is not touched.
+
+## 2026-11-30 — Kit 3: the five listeners give the grade; a source reader and the academic check rigor (Mark)
+
+**Why.** The published Scattered Households graded B at release and F in today's blind comparison. Rigor was A both times. The swing came from the weighted scale (`grade_whole.py`) and one listener's read: a single "unfilled test line" finding weighed 6 and capped the grade, and without it the text grades C. Mark: "can we use our 5 users and make it a single review with grades and comments". Options (https://claude.ai/artifact/9WAQQdKwLNJYHDaLMbuzAy): A, the five grade craft and a source reader checks rigor; B, the five grade the whole brief and the source check is pass/fail; C, the five give a fault list and the weighted scale scores it.
+
+**Decided (Mark, 2026-11-30).** "a and the source reader plus the accecemic check rigor". Then, asked how to combine the five craft grades: the median. Asked how the two rigor grades combine: the lower of the two.
+
+1. Each of the five listeners writes one review with its grade and comments. The craft grade is the median of the five. Lives: `Kit-3/Kit.md`, The grade is independent; `Kit-3/roles/listener-panel.md`.
+2. The rigor grade is the lower of the source reader's and the academic listener's. The source reader is a fresh Opus hand with the sources. The overall grade is the lower of craft and rigor, as before. Lives: `Kit-3/Kit.md`; `Kit-3/roles/source-reader.md` (new); `Kit-3/roles/coordinator.md`.
+3. This replaces the Brief Kit's grade readers and `grade_whole.py` for Kit 3 briefs, and it replaces "a listener panel of five, before the review, not scored" (2026-11-30) as to scoring: the panel now gives the grade. The reviewer still has no part in the grade.
+4. This governs the next Kit 3 brief on. The coordinator records the median and the lower-of-two by hand until a script does it. The Scattered Households, try 4, restarts only on Mark's word.
+
