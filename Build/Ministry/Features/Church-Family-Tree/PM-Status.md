@@ -1,4 +1,16 @@
-# Church Family Tree: project manager status, 2026-11-29
+# Church Family Tree: project manager status, 2026-11-30
+
+For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
+
+## Now
+
+- Everything is paused except Kit 3 (Mark, 2026-11-30: "we are pausing everything"). Kit 3 is at `Kit-3/` (Decision-Log, "Kit 3: the era 1 redo, one brief at a time", 2026-11-30). It redoes the era 1 briefs Mark picks, one brief at a time, a new thread for each, Sonnet coordinating and Opus researching, writing and reviewing.
+- First brief: the Scattered Households (`post-apostolic-house-church`). Its check: https://claude.ai/artifact/SjGVVtFGXUWUZrMWoKAmrc. Kit 3 drafts: https://claude.ai/artifact/QExPFcZ7NSajHP7HMPuQn7; independent review: https://claude.ai/artifact/7pFnrTWSWDnjav2PyjaM6e.
+- Open for Mark: Open-Gaps 481.
+- Paused: the six river briefs (Africa drafted, unreleased, branch `claude/cft-river-briefs`); the recording run; the rest of era 1. PR #1882 (river cards) and #1884 (era player) are merged.
+
+## Earlier status (2026-11-29)
+
 
 For the project manager's first turn and each hand-over (`Brief-Kit/roles/project-manager.md`). Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
