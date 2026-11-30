@@ -33,6 +33,10 @@ Revision applied (827 words), final check passed (10 changed sentences, no findi
 Draft `brief.txt`: 882 words. Leadership thread revised to show people acting (Mark: "make the leadership thread show people acting"); second final check passed with no findings (`grade/reviews/*_Final_Check_2*`). Stop 2 form republished (version 3): https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. The formal grade (F) is of the first 751-word draft; a grade of this draft needs a fresh full run with new readers.
 Open, for Mark: (1) a message from the CFT project manager session asks for the five-hand listener panel (`Kit-3/roles/listener-panel.md`, on `main` from PR #1890; merge `origin/main` first), a readers-only grade with the plain number beside it for comparison, and the final check added back; I ran the readers-only grade and the final checks and held the panel until Mark confirms; (2) approve the draft or not; (3) a fresh grade run on this draft or not. Release (one pull request, merged by the coordinator when CI is green) and recording (Mark's cap) have not started.
 
+## Try 3 (grade 2 and panel) state
+
+Mark: "Approve, run new grade and the user perspective review." Draft approved (882 words). Readers-only grade of this draft: rigor B (1.6), craft F (23.8), overall F. Plain Brief Kit number NOT run: no final check exists for this draft, and the auto-mode classifier refused copying an older final-check file into `grade2/reviews/`. Ruling hand's review is done (3 blocking changes, none applied). Panel: five files in `panel/` (pastor, academic, reconstructing, seeker, skeptic); common points: "Now go back in time." and the order, the unnamed 'book of visions' opening, too many names, Clement unexplained, Pliny's torture line too brief. For Mark's ruling at Stop 2. Next: Stop 2 form with panel views, then release (one pull request, merged by the coordinator when CI is green). Recording needs Mark's cap.
+
 ## Mark's words (verbatim)
 
 - K10: "This should be early"

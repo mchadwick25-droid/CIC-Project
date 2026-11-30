@@ -1,0 +1,109 @@
+{
+ "story": "post-apostolic-house-church",
+ "rulings": [
+  {
+   "from": "scan",
+   "test": "bare statement",
+   "quote": "Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Dionysius gives no reason for the mines (npnf201 25102-25103); a why the old sources never give is not a finding."
+  },
+  {
+   "from": "scan",
+   "test": "bare statement",
+   "quote": "Corinth had read Rome's new letter",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No held source gives that letter's contents; the brief says what Corinth drew from it, advice (npnf201 25114-25117)."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "why the connection matters (after one hearing I cannot say what passed from these churches to anyone later, or why it matters; the story ends on Corinth reading a letter, with nothing on what came of these households)",
+   "bar": 10,
+   "ruling": "not upheld",
+   "why": "The ending carries what passed through acts (gifts kept from the beginning, a quarrel letter still read as advice); the loss traces to the Clement line, upheld and changed."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "to ask how to deal with people brought before him as Christians",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "The charge is in the phrase, 'as Christians' (mirbt 2775-2776); Pliny's doubt over punishing the name is told on pliny-the-younger."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "and to Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Dionysius gives no reason for the mines; a why the old sources never give is not a finding."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "That day, the Lord's holy day, Corinth had read Rome's new letter.",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No held source gives that letter's contents; the brief says what Corinth drew from it."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "No one knows who wrote that manual, the Teaching of the Twelve Apostles, or when or where.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "It names the manual and stops the listener placing its prayer; the outline's Do not say requires it."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "Now go back in time.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "Mark's bridge for his bar 13 exception; plain, one job, clear on one hearing."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "From inside, Justin, a Christian, wrote to the emperor Antoninus Pius",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "A person acting, framed as Mark's outside/inside pairing (K22); no machine phrasing."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "When Soter was bishop of Rome, Dionysius, bishop of Corinth, praised the Romans in a letter that Eusebius, the church historian, quoted.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Three new names with the actor held behind a time clause; change: Dionysius and Eusebius first, Soter given with his custom."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "They would always draw advice from it, as from the earlier letter Rome had sent in the quarrel, \\\"written to us through Clement.\\\"",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "An unknown name, with no role, as the story's last words; change: end on 'the earlier letter Rome had sent them in the quarrel'."
+  },
+  {
+   "from": "listener",
+   "kind": "leave",
+   "quote": "\"In one book of visions from Rome, bishops, a word meaning overseers, gladly take God's servants into their homes.\" | it jumps to an unnamed book before I know what it is or how it links to the manual",
+   "bar": 20,
+   "ruling": "not upheld",
+   "why": "The drift sentence is clear in itself and the book is named with its writer when it returns; the end losses are upheld separately."
+  },
+  {
+   "from": "listener",
+   "kind": "summary",
+   "quote": "a run of documents (a manual, a governor's letter, a defense, letters, a book of visions) and what each says, with no one moment followed through time by people acting",
+   "bar": 14,
+   "ruling": "not upheld",
+   "why": "People act in each paragraph; a community known through its letters acts by writing and reading them; the beat order is Mark's ruling."
+  }
+ ]
+}
