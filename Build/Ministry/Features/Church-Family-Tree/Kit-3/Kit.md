@@ -14,8 +14,14 @@ Tell, as the sources allow: what they believed; how they lived it (worship, pray
 
 ## Voice and shape
 
-- One documentary narrator who knows the record well, in the register of BBC or National Geographic. Follow the sample brief.
-- Plain modern words: simplify the language, never the thought. Most sentences under 30 words, linked by cause, contrast and time.
+- One documentary narrator who knows the record well, in the register of BBC or National Geographic: serious, adult, vivid and clear, readable by a non-native speaker without simplifying the substance. Follow the sample brief.
+- The craft and plain-English rules of the Brief Kit, Part 1 (sections Craft and Accessibility, in `../Brief-Kit/Kit.md`), hold word for word, with these stricter limits from `CLAUDE.md`, which win where the two differ:
+  - sentences average about 12 to 20 words, and none is nested or runs past about 25;
+  - one idea per paragraph, of 1 to 4 sentences;
+  - active voice and concrete verbs, not passives and nouns made from verbs;
+  - no needless Greek or Latin, and a term is introduced before it is used;
+  - precise words over impressive ones: say the hard idea plainly rather than trade it for a simpler one.
+- The narrator always speaks plain modern English. A subject's flavor comes from its images, its convictions and its own words in quotes, never from imitating old or elevated wording.
 - Reading grade 8 to 9. Grade 10 and reading ease 60, names left out, are hard limits. Never simplify to move a score.
 - Open on one moment, image or line from the record in about three sentences, leaning positive; a hard moment that defines the subject still counts. Say the essence plainly within the first minute. Give who and where by the third sentence, when by the end of the essence.
 - Then tell it once, in order. End on the subject: a scene, its own words, a death, or the opening image again.
@@ -45,11 +51,11 @@ Each line is a rule and the fault it names. Reviews cite these numbers. Nothing 
 13. **Once.** Each event is told once in the story and once on the tree. Its home is the entry whose subject it most belongs to: a person's own act lives in that person's brief, a community's shared life in its tradition's. The told-once map names each home, and Stop 1 settles any tie. Where another entry tells it in full, give a mention that carries its substance, or nothing.
 14. **A story.** People acting, not a list of facts, offices or books, a report about the record, or quotes linked by commentary.
 15. **Substance.** Nothing is mentioned bare. A book, letter, sermon, prayer or teaching says what was in it. A council, ruling or custom says what it decided or meant. An arrest, exile, condemnation, punishment or break says why it happened, where the sources give the reason. With no room to explain it, leave it out. Where the sources never say, tell the act as they give it and add no reason.
-16. **Own voice.** The subject's vivid lines and flavor survive. Nothing is flattened into phrasing that could be about anyone, and no brief reads like a pattern.
+16. **Own voice.** The subject's vivid lines and flavor survive. Nothing is flattened into phrasing that could be about anyone, and no brief reads like a pattern. Flavor never means old or elevated wording in the narrator's voice.
 17. **No tells.** No moral or summing-up close, "not X but Y", dash for drama, question asked only to answer it, stock word (legacy, profound, testament, tapestry, enduring, remarkable), narrator's drama, stock how-we-know sentence, or line that sounds machine-made.
 18. **Names.** A person who acts or is spoken of is given by name and role together, where the sources give them: "Pliny, the Roman governor", "Victor, bishop of Rome". A role alone only where the name is not known; a name alone only where the role is not known. An unnamed person where the name is known sounds cryptic and machine-made. A list is not a cast: where a source names many (the bishops at a council, the martyrs of a city), give the number and name those who act or matter in the story; the full list stays on the card where it already is, otherwise in the brief's folder.
 19. **Thread.** A listener can follow it on one hearing and would stay to the end.
-20. **Plain words.** The outline's words to explain are glossed where first heard. In our own English, "Jewish people", not "the Jews". A work goes by its own title (Appendix B).
+20. **Plain words.** Every sentence is one a modern speaker would say aloud. No old-fashioned, elevated or needless Greek or Latin word in the narrator's voice. Sentences average about 12 to 20 words and none runs past about 25; one idea per paragraph; active voice and concrete verbs. The outline's words to explain are glossed where first heard. In our own English, "Jewish people", not "the Jews". A work goes by its own title (Appendix B).
 21. **No false belief.** No sentence leaves a listener believing something false.
 
 **Outline**

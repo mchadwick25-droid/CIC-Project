@@ -1,6 +1,7 @@
 # Reviewer (Opus)
 
-- Read the core, the outline, `Packet.md`, the brief and the script results.
+- Read the core, the Brief Kit's Part 1 sections Craft and Accessibility (`Brief-Kit/Kit.md`), the outline, `Packet.md`, the brief and the script results.
+- Read every sentence for plain modern English (bar 20): flag any sentence a modern listener would not say aloud, any old or elevated word in the narrator's voice, and any sentence past about 25 words.
 - First read it once as a first-time listener: can you answer the purpose? Then go line by line against the bar.
 - Check every claim and quote against its cited lines in `cic/texts/`, not against the packet alone, reading only the cited ranges.
 - Flag a brief that reads like a pattern (bar 16).

@@ -6822,3 +6822,15 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 ## 2026-11-30 — Kit 3: the stops are forms, one question at a time (Mark)
 
 **Decided (Mark, 2026-11-30).** "when a thread comes with an outline it needs to ask me one question at a time, first in or out lets have recomondation categories what and why with a check box so I can affirm in our out, and a choice box". Each Kit 3 stop is an interactive page that saves Mark's answers for the thread to read back. Stop 1 is two pages in turn: first in or out, with the items grouped by recommendation category, each showing what and why, a checkbox to affirm and a choice box (In / Out / Elsewhere) to change it; then the opening, in a choice box. Lives: `Kit-3/roles/outline.md`, `Kit-3/roles/coordinator.md`.
+
+## 2026-11-30 — Kit 3: plain modern English restored; the Scattered Households restarts at the outline (Mark)
+
+**Why.** Mark, on the first Kit 3 draft of the Scattered Households: "The first draft didn't work, it lost the plain modern English". The slimmed Kit 3 core had cut the Brief Kit's Part 1 craft and plain-English rules to a line, and its flavor rule ("as it saw itself") could be read as leave to imitate old wording. Mark: "Look at Clyde.md it has guidance too".
+
+**Decided (Mark, 2026-11-30).** "Yes and start again from the outline step, this draft disappears. Start a new thread".
+
+1. The writer and the reviewer read the Brief Kit's Part 1 sections Craft and Accessibility word for word. Lives: `Kit-3/Kit.md`, Voice and shape; `Kit-3/roles/writer.md`, `Kit-3/roles/reviewer.md`.
+2. `CLAUDE.md`'s stricter rules govern Kit 3 briefs: sentences average about 12 to 20 words and none runs past about 25; one idea per paragraph of 1 to 4 sentences; active voice and concrete verbs; no needless Greek or Latin; terms introduced before use; precise over impressive. Lives: `Kit-3/Kit.md`, Voice and shape and bar 20; `CLAUDE.md`, Accessible and rigorous.
+3. The narrator always speaks plain modern English; flavor comes from images, convictions and quoted words, never from old or elevated wording. Lives: `Kit-3/Kit.md`, Voice and shape and bar 16.
+4. The reviewer flags any sentence a modern listener would not say aloud. Lives: `Kit-3/roles/reviewer.md`.
+5. The first draft, outline and Stop 1 page are discarded. A new thread restarts the Scattered Households at the outline step from the kept gap-check packet.
