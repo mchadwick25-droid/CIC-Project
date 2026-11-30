@@ -187,3 +187,12 @@ Mark's decisions A to E, applied by the Opus reviser on 2026-11-30. Each change,
   2. The bridge holds the turn, and the next sentence keeps the sourced date. Mark's example put the date in the bridge, which would have repeated it or rewritten the next sentence.
   3. Beat 6 in `Outline.md` still says the household greeting is "held for Mark's open Stop 2 questions; not in the brief". Not edited, since only A and B allow outline changes.
   4. The review cites anf01 13968 for Justin; the English runs 13966-13969. The Greek is at grc 72-73, as the review gives it.
+
+## Revision for "make the leadership thread show people acting"
+
+Mark, 2026-11-30, after the formal grade. Applied by the Opus reviser. Each change, old and new, with its source lines: `grade/post-apostolic-house-church/Revision.md`, first section.
+
+- **Changed:** the paragraph 2 list of offices is replaced by Hermas's hospitable bishops, credited to "one book of visions from Rome" (anf02 4946-4953, C12); Rome's letter now has the apostles "preaching through countries and cities" appointing bishops and deacons (anf01 1856-1860), and Corinth having "risen against its elders, as it calls those leaders", putting out men who served with honor (anf01 2053-2055, 1941-1943); Hermas's tower stones now "served God's chosen ones with purity and reverence" (anf02 1219-1223); Justin's 41-word sentence split before his quote, Quote 3 unchanged. The other leadership lines already showed people acting and are unchanged.
+- **Words:** 882 (`wc -w`), about 5 minutes 53 seconds. Was 827. The essence is complete at word 138.
+- **Scores:** `profile_readability` passes (grade 8.5, names out 8.1, reading ease names out 70.3, longest sentence 30). `engine/m1/fk.py` with the closing-quote miscount corrected (46 sentences): persons left out, grade 8.29, Reading Ease 69.1; persons and places left out, 8.01 and 70.1; names in, 8.64 and 67.3. Uncorrected, persons and places out gives 7.86, the same artefact as before.
+- `tools/check_brief_craft.py`: 0 to look at. `tools/check_spelling.py`: 0.

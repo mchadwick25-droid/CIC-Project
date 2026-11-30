@@ -4,7 +4,7 @@ Kind: tradition (`kinds/tradition.md`); no tiers, no shapes. Source: `Packet.md`
 
 Short names as in the packet: anf01, anf02, anf07, anf09, npnf201, mirbt, grc (all under `cic/texts/`).
 
-Mark's Stop 1 answers (2026-11-30, `Kit-3/Choices.md`) stand: K1-K30 as recommended, K10 early; K12 in, as part of the ending; K18 out; K21 left to `greek-apologists-second-century`; K22, Pliny and Justin told together as partners in one picture of worship; opening 1; K31, a short elders thread of about 70 words through the beats, leadership left unsettled. Stop 2 (Mark): "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders"; and "lets drop the 675 cap, it is a target". The thread is now a leadership thread: bishops, elders and deacons as each source names them.
+Mark's Stop 1 answers (2026-11-30, `Kit-3/Choices.md`) stand: K1-K30 as recommended, K10 early; K12 in, as part of the ending; K18 out; K21 left to `greek-apologists-second-century`; K22, Pliny and Justin told together as partners in one picture of worship; opening 1; K31, a short elders thread of about 70 words through the beats, leadership left unsettled. Stop 2 (Mark): "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders"; and "lets drop the 675 cap, it is a target". The thread is now a leadership thread: bishops, elders and deacons as each source names them. After the formal grade (Mark, 2026-11-30): "make the leadership thread show people acting". Each leadership line is now a person doing what its source says, in the source's words and nothing more.
 
 **Story-only exception to bar 13 (Mark's word, 2026-11-30, after the formal review).** The beat order stands on Mark's Stop 1 ruling K10, "This should be early", with K22: Pliny and Justin come before Rome's letter. For this story only, the jump back from Justin to Rome's letter is allowed, marked by a short time bridge at the start of Beat 4 ("Now go back in time."), followed by the beat's own sourced time clause, "near the end of the first century". The same exception lets that one bridge stand against the Do not say line on a time word joining Beat 3 to Beat 4. Bar 13 in the kit is unchanged.
 
@@ -64,8 +64,8 @@ Led by Kit 3's priorities, in the weight the record gives them: how they lived (
 | the oath | a promise not to steal, rob, commit adultery, break their word or keep what was left in their care | B10 | D |
 | memoirs of the apostles | Justin's words; he says they "are called Gospels" (anf01 16477-16478) | W8 | D |
 | the one who presides | Justin's word for the leader of the gathering; not "president", not "bishop" | W8, C4 | D |
-| elders (presbyters) | "leaders called elders" where first heard; the sources name them in the plural | C7, C11; section 6 rows 1-3; section 3 | D |
-| bishops | "a word meaning overseers" where first heard (the editor's gloss "Or, 'overseers'", anf01 1862-1863, clarifies the word only) | anf01 1855-1862; anf07 13112 | D |
+| elders (presbyters) | "leaders called elders" where first heard (Beat 4: "its elders, as it calls those leaders"); the sources name them in the plural | C7, C11; section 6 rows 1-3; section 3 | D |
+| bishops | "a word meaning overseers" where first heard (the editor's gloss "Or, 'overseers'", anf01 1862-1863, clarifies the word only) | anf01 1855-1862; anf07 13112; anf02 4946 (first heard, Beat 1) | D |
 | the Shepherd | Hermas's book of visions at Rome | C11 | D |
 | the mines | Christians sent to work in the mines; no reason is given | C10 | D |
 | "sojourns" (if used) | staying as a guest in a city | section 3 | D |
@@ -107,7 +107,7 @@ Each beat names its rows and confidence. Any word in quotation marks outside the
 
 - The essence, as the heart gives it. D.
 - Their own name: each church "the church of God" staying as a guest in its city, as Rome's letter to Corinth opens (section 3; anf01 519-520). D. Told as a paraphrase in one clause.
-- **Leadership thread, part 1 (Mark at Stop 2: "representing the sources view on leadership, not an assumption of elders"):** the churches' writings name bishops (the word means overseers), deacons and elders; no narrator sentence that each church had elders or that leaders acted together. Each source then gives its own words in its beat: Didache 15 (anf07 13112-13114); 1 Clement 42, 44, 47 (anf01 1855-1862, 1916-1943, 2054-2055); Justin (anf01 16502-16522); Hermas (anf02 1025-1026, 1219-1223); Ignatius (anf01 8274-8277, 8534-8536, 8764-8767); Polycarp (anf01 3232-3234, 3391-3393, 3403-3405). D. No sentence that one office ruled, or that the offices were the same or different (see Do not say).
+- **Leadership thread, part 1 (Mark at Stop 2: "representing the sources view on leadership, not an assumption of elders"):** after the guest image, Hermas's hospitable bishops, credited to "one book of visions from Rome": bishops (the word means overseers) gladly take God's servants into their homes and never fail to protect widows and people in need (C12; anf02 4946-4953, "bishops given to hospitality, who always gladly received into their houses the servants of God … And the bishops never failed to protect, by their service, the widows, and those who were in want"). D that his vision says so. No list of offices here; no narrator sentence that each church had elders or that leaders acted together. Each source then gives its own words in its beat: Didache 15 (anf07 13112-13114); 1 Clement 42, 44, 47 (anf01 1855-1862, 1916-1943, 2054-2055); Justin (anf01 16502-16522); Hermas (anf02 1025-1026, 1219-1223, 4946-4953); Ignatius (anf01 8274-8277, 8534-8536, 8764-8767); Polycarp (anf01 3232-3234, 3391-3393, 3403-3405). D. No sentence that one office ruled, or that the offices were the same or different (see Do not say).
 
 ### Beat 2. The manual's way of life (about 95 words)
 
@@ -139,7 +139,7 @@ Told as one picture with two witnesses, outside and inside, each credited, never
 - **The act, in the narrator's voice (two witnesses):** near the end of the first century, the church at Corinth, in Greece, removed some of its leaders, and the church of Rome wrote to it (section 6, row 2: Irenaeus, anf01 39832-39835; Eusebius on Hegesippus, npnf201 16686-16688; anf01 1941-1943 "some men"). D. **Leadership thread** (the removal; the letter's own terms follow below).
 - **Explain it:** the letter is an appeal for peace; it asks that its three messengers be sent back quickly with news of "peace and harmony" (H6; section 6 row 1, anf01 2395-2399). D. The three are given by number; their names go to the register (K30).
 - **The cause, credited (one witness, written to help):** Rome's letter, the only side that survives, blames envy, and "one or two persons" (section 6 rows 1-2; anf01 605-608, 2053-2055). Its one-witness note sits inside this sentence ("the only side that survives"). D that the letter says so.
-- **Leadership thread, part 2, credited to the letter:** it says the apostles appointed "bishops and deacons" (ch. 42, anf01 1855-1862), and it calls Corinth's leaders presbyters, elders (ch. 47, anf01 2054-2055, "sedition against its presbyters"; ch. 44, anf01 1938). Told side by side, with no word on whether the terms name one office or two. Ch. 44 also calls the removed men's office "the episcopate" ("oversight", anf01 1922, 1936): register.
+- **Leadership thread, part 2, credited to the letter:** it says the apostles, preaching through countries and cities, appointed bishops and deacons for those who would believe later (ch. 42, anf01 1856-1860, "preaching through countries and cities, they appointed … to be bishops and deacons of those who should afterwards believe"). After its argument (next line), it says Corinth had risen against its elders, as it calls those leaders, and put out some men who had served with honor (ch. 47, anf01 2054-2055, "sedition against its presbyters"; ch. 44, anf01 1938-1943, "ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour"). Told side by side, with no word on whether the terms name one office or two. Ch. 44 also calls the removed men's office "the episcopate" ("oversight", anf01 1922, 1936): register.
 - Its argument, credited: men who had served "blamelessly", appointed with the whole church's consent, could not rightly be put out (section 6 row 3; anf01 1932-1943, re-read). D that the letter argues it. "Men" or "those appointed", as the letter says, never "elders appointed".
 - **Care and sacrifice (K3):** the letter says many of Rome's own members gave themselves up to prison to ransom others, and many sold themselves as slaves to buy food for others with the price (C6). D that the letter says so; no names, no place beyond "among ourselves".
 - **How they met death (K4):** it remembers a great crowd of its own who suffered, among them women "weak in body" who kept their faith to the end (M1). D that the letter says so. Cut-first item 5.
@@ -150,7 +150,7 @@ Told as one picture with two witnesses, outside and inside, each credited, never
 
 - **Explain it:** Hermas, a Christian at Rome, wrote down his visions in a book called the Shepherd (C11; anf02 1010-1026). No date (see Contested claims). D.
 - In a vision he is told to give a copy of its words to a woman named Grapte, who will teach the widows and orphans, and to read them in Rome "with the elders who preside over the church" (C11). In Hermas's voice: "he writes", "in his vision". D. **Leadership thread, part 3.**
-- In another vision the church is a tower; its square white stones that fit exactly are "apostles, bishops, teachers, and deacons" (anf02 1160-1161, 1219-1223). D that his vision says so.
+- In another vision the church is a tower; its square white stones that fit exactly are apostles, bishops, teachers and deacons who served God's chosen ones with purity and reverence (anf02 1160-1161, 1219-1223, "who have lived in godly purity, and have acted as bishops and teachers and deacons chastely and reverently to the elect of God"). D that his vision says so.
 - His book tells the rich: instead of land, "buy afflicted souls", and visit widows and orphans (C14). D.
 - On a fast day, eat only bread and water, and give what the day's meals would have cost to a widow, an orphan or someone in need (C15). D. Cut-first item 4.
 
@@ -197,7 +197,7 @@ From the gap check, with lines. "In" means told in the brief; the rest is sent t
 | Ignatius: widows, meet often, by name | C9 | In (Beat 6); slaves clause register (K27) |
 | Rome's gifts to churches and the mines | C10 | In (ending) |
 | Grapte to teach widows and orphans | C11 | In (Beat 5) |
-| Hospitable bishops; elm and vine | C12, C13 | Register (K28) |
+| Hospitable bishops; elm and vine | C12, C13 | C12 in (Beat 1, leadership thread, Mark 2026-11-30); C13 register (K28) |
 | "Buy afflicted souls"; fast-day gift | C14, C15 | In (Beat 5) |
 | Hermas's list of good works | C16 | Register |
 | Masters and slaves "who hope in the same God" | C17 | Register (K28; both halves if ever told) |
@@ -253,7 +253,7 @@ Every person who acts or is spoken of, by name and role together, with the beat.
 | Justin | a Christian, writing in the Christians' defense to the emperor | 3 | acts | `justin-martyr` | W8, W9, B6 |
 | Antoninus Pius | the emperor Justin wrote to | 3 | spoken of (date and addressee) | none | B6 |
 | the one who presides; deacons | roles; no names given | 3 | act | none | W8, C4 |
-| bishops, elders, deacons; Hermas's apostles and teachers | roles, each as its source names it; no names given | 1, 2, 4, 5, 6 | spoken of | none | anf07 13112-13114; anf01 1855-1862, 2054-2055, 8764-8767, 3391-3393; anf02 1025-1026, 1219-1223 |
+| bishops, elders, deacons; Hermas's apostles and teachers | roles, each as its source names it; no names given | 1, 2, 4, 5, 6 | act, each as its source says | none | anf07 13112-13114; anf01 1856-1860, 1938-1943, 2054-2055, 8764-8767, 3391-3393; anf02 1025-1026, 1219-1223, 4946-4953 |
 | the church of Rome; the church at Corinth | communities | 1, 4 | act | none | section 3, section 6 |
 | "one or two persons" | unnamed Corinthians, in Rome's letter | 4 | spoken of | none | section 6 row 2 |
 | three messengers | Rome's letter-carriers; number only, names to the register (K30) | 4 | act | none | H6 |
@@ -349,7 +349,7 @@ Told, not left out: Rome's reading of the Corinth quarrel (envy; "one or two per
 - K22: the shrink orders for `pliny-the-younger` (paragraph 4) and `justin-martyr` (the Sunday paragraph), to a mention.
 - K26: Polycarp's grief over Valens; Hermas's vision of deacons who robbed widows; Rome's other lines on the quarrel.
 - K27: Ignatius's rules for slaves (both halves), for `ignatius-of-antioch`.
-- K28: Hegesippus's stay at Corinth (H5); Philippi's escort of the prisoners (H4); Hermas's elm and vine and hospitable bishops (C12, C13); the manual's after-meal prayer and "Maran atha" (B9), first fruits for the poor (C3), masters and slaves (C17), fasting and prayer three times a day (W4); Justin on baptism, the kiss and hymns (W6, W7, W10, B7).
+- K28: Hegesippus's stay at Corinth (H5); Philippi's escort of the prisoners (H4); Hermas's elm and vine (C13; C12, the hospitable bishops, now told in Beat 1); the manual's after-meal prayer and "Maran atha" (B9), first fruits for the poor (C3), masters and slaves (C17), fasting and prayer three times a day (W4); Justin on baptism, the kiss and hymns (W6, W7, W10, B7).
 - K29: candidate persons for `../Further-Support.md`: Clement of Rome; Dionysius, bishop of Corinth; Hegesippus; Grapte; Aristides of Athens.
 - K30: names for the people list: Crescens; Claudius Ephebus, Valerius Bito and Fortunatus; Tavias; the wife of Epitropus.
 - K18 and K21 stay where they are.
