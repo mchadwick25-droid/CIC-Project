@@ -1,0 +1,73 @@
+[
+ {
+  "id": "post-apostolic-house-church",
+  "name": "Post-Apostolic Household-Church Christianity",
+  "kind": "tradition",
+  "era": 1,
+  "batch": "1",
+  "reference": false,
+  "words": 677,
+  "rigor": "A",
+  "rigor_load": 0.0,
+  "craft": "F",
+  "craft_load": 11.4,
+  "overall": "F",
+  "action": "must be redone",
+  "findings": [
+   {
+    "dim": "craft",
+    "kind": "test line",
+    "band": "any",
+    "size": "large",
+    "weight": 6,
+    "quote": "test line",
+    "fix": "Give the listener this in the story: test line",
+    "reason": "after one hearing the listener cannot say who, what, or why: the heart is missing",
+    "why": "",
+    "bar": 10,
+    "source": "listener"
+   },
+   {
+    "dim": "craft",
+    "kind": "tell",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "No one knows who wrote it, or when or where.",
+    "fix": "Cut the sentence, or tell what happened instead (a sentence that only says what is missing).",
+    "reason": "a tell Part 1 names, in one sentence; cut or retell it",
+    "why": "",
+    "bar": 17,
+    "source": "listener"
+   },
+   {
+    "dim": "craft",
+    "kind": "tell",
+    "band": "any",
+    "size": "small",
+    "weight": 1,
+    "quote": "To find the truth, Pliny, a hostile witness, had two slave women tortured.",
+    "fix": "Cut the sentence, or tell what happened instead (stock how-we-know label (\"a hostile witness\") dropped into the scene; sounds machine-made).",
+    "reason": "a tell Part 1 names, in one sentence; cut or retell it",
+    "why": "",
+    "bar": 17,
+    "source": "listener"
+   },
+   {
+    "dim": "craft",
+    "kind": "thread",
+    "band": "any",
+    "size": "medium",
+    "weight": 3,
+    "quote": "These same men, Irenaeus wrote elsewhere, stood in Rome's line of bishops, which carried the apostles' teaching to his day.",
+    "fix": "Retell the sentence so the listener keeps hold of it: lost who \"these same men\" are and whose \"day\"; the aside \"wrote elsewhere\" breaks the Easter quarrel just as it is being told, and I lost whether this is part of the argument with Rome's bishop or a separate point",
+    "reason": "a sentence where the listener lost the thread: a failure to understand on one hearing",
+    "why": "",
+    "bar": 20,
+    "source": "listener"
+   }
+  ],
+  "not_upheld": [],
+  "strict_rigor": null
+ }
+]
