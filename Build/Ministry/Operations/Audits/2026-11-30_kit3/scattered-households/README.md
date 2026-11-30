@@ -4,7 +4,7 @@ Coordinator thread: Sonnet 5.5, started 2026-11-30. Branch `claude/kit3-scattere
 
 ## Step
 
-Stop 1: outline done (`Outline.md`, `Stop1_Page.md`); Mark's page published at https://claude.ai/artifact/Y5dKp7PwHGW44oALgkbv6x. Waiting for Mark's answer. Then record in `Kit-3/Choices.md`.
+Stop 1 question 1 published as an interactive form (answers saved in the page database, doc `answers/q1`): https://claude.ai/artifact/Y5dKp7PwHGW44oALgkbv6x. Outline rebuilt under merged Kit 3 (PR #1886). Question 2 (`Stop1_Q2_Openings.md`) is published only after Mark answers question 1. Then record in `Kit-3/Choices.md`.
 
 ## Mark's words
 
