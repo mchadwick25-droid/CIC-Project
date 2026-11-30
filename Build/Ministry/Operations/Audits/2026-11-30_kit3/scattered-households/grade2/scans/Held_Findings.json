@@ -1,0 +1,30 @@
+{
+ "tree/post-apostolic-house-church": [
+  {
+   "quote": "Christians sent to work in the mines",
+   "missing": "why",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Why were they sent to the mines? By whom?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Corinth had read Rome's new letter",
+   "missing": "what",
+   "weight": 1,
+   "weights": [
+    1,
+    1
+   ],
+   "asks": "Saying what?",
+   "bar": "15",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  }
+ ]
+}
