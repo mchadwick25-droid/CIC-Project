@@ -6845,3 +6845,13 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 2. The rulings of 2026-11-30 carry over as those changes: the priorities and the opening leaning positive; flavor through images and quotes, never old wording; names with roles; nothing mentioned bare; one witness judged by intent; told once on the tree; the outline's added fields; the stops as forms; record then listen; learning Mark's choices; At scale.
 3. Reverted: the sentence and paragraph override of "Kit 3: plain modern English restored" (2026-11-30), items 2 and 4, and its line in `CLAUDE.md`. The Brief Kit's own limits govern Kit 3 briefs. Item 1 of that entry is kept within this one (the hands read the Brief Kit's Part 1), and item 3 survives as the flavor line.
 4. `Kit-3/Appendix.md` is removed; its cases are in the Brief Kit.
+
+## 2026-11-30 — Kit 3: the Scattered Households, try 3, is graded both ways (Mark)
+
+**Why.** Try 3's grade run stopped at `checks/grade_whole.py`: "no Final_Check_Findings.json". The Brief Kit's grade scores the final check's findings (Part 3, step 6), and Kit 3 has no final check. Try 3 began before "Kit 3: the grade is read by independent hands" (2026-11-30), and Mark had asked for its grade to be "the same as before so i can compare these scores with previous". Options put to Mark (https://claude.ai/artifact/9GFELGdZogEaoVJ2AvmdtC): A, score it both ways; B, run a real final check, then score the Brief Kit way; C, the readers-only grade alone.
+
+**Decided (Mark, 2026-11-30).** "a".
+
+1. Try 3's grade is the readers-only grade (`grade_whole.py --before-rulings`), per "Kit 3: the grade is read by independent hands".
+2. Beside it, for comparison only, the Brief Kit number from the ruling hand's upheld findings, marked as having had no final check: `grade_whole.py --no-final-check`, which writes `Grade_Whole_No_Final_Check.json` and never the grade's own files.
+3. No final check is run and no empty findings file is written.

@@ -153,3 +153,17 @@ def test_the_rulings_are_found_in_the_story_folder(tmp_path):
     write_rulings(folder, where=lambda sid: str(story))
     r = graded(folder)['lactantius']
     assert r['rigor'] == 'A' and len(r['not_upheld']) == 1
+
+
+def test_no_final_check_scores_the_upheld_findings_without_the_final_check_file(tmp_path):
+    """A Kit 3 brief has no final check: its upheld findings are scored, and the row says so."""
+    folder = grade_folder(tmp_path)
+    write_rulings(folder)
+    for f in os.listdir(os.path.join(folder, 'reviews')):
+        if f.endswith('Final_Check_Findings.json'):
+            os.remove(os.path.join(folder, 'reviews', f))
+    with pytest.raises(SystemExit, match='no Final_Check_Findings.json'):
+        graded(folder)
+    rows = {r['id']: r for r in GW.score(GRADE, folder, os.path.join(folder, 'Set.json'), '', no_final_check=True)}
+    assert rows['lactantius']['rigor'] == 'A' and len(rows['lactantius']['not_upheld']) == 1
+    assert all(not r['final_check'] for r in rows.values())

@@ -9,11 +9,13 @@ sentences. For each story id, each file is looked for at <folder>/reviews/<id>_<
 story folder: the grade folder's parent when it is named for the id, or <parent>/<id>/. Each
 finding carries its bar number (Brief Kit, Part 3): the one its read gave, or else the bar line its
 kind of finding names. Run from the repository root:
-python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade_whole.py <folder> [--calibrate <folder>] [--before-rulings]
+python Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/grade_whole.py <folder> [--calibrate <folder>] [--before-rulings | --no-final-check]
 Writes Grade_Whole.json and Grades_Whole.csv in the folder. Where the folder holds grade.py's
 Grades.json, each row carries that grade beside its own. --calibrate scores a second grade folder
 the same way and writes Calibration_Whole.json beside the first. --before-rulings scores every held
 finding, for a grade folder made before the brief review ruled on the readers' findings.
+--no-final-check scores the upheld findings of a text that had no final check (a Kit 3 brief), for
+comparison with Brief Kit scores; it writes Grade_Whole_No_Final_Check.json and its .csv instead.
 """
 import csv
 import importlib.util
@@ -297,7 +299,7 @@ def final_findings(path):
     return out
 
 
-def score(mod, here, set_path, trust_path, before_rulings=False):
+def score(mod, here, set_path, trust_path, before_rulings=False, no_final_check=False):
     tset = json.load(open(set_path, encoding='utf-8'))
     items = mod.scan_items(here)
     listen = mod.parse_listener(here)
@@ -318,16 +320,16 @@ def score(mod, here, set_path, trust_path, before_rulings=False):
         if not before_rulings:
             rp = story_file(here, e['id'], 'Review_Rulings.json')
             fp = story_file(here, e['id'], 'Final_Check_Findings.json')
-            if rp is None or fp is None:
-                raise SystemExit(f"{e['id']}: no " + ' and no '.join(
-                    n for n, p in (('Review_Rulings.json', rp), ('Final_Check_Findings.json', fp)) if p is None))
+            need = (('Review_Rulings.json', rp),) if no_final_check else (('Review_Rulings.json', rp), ('Final_Check_Findings.json', fp))
+            if any(p is None for _, p in need):
+                raise SystemExit(f"{e['id']}: no " + ' and no '.join(n for n, p in need if p is None))
             rulings = json.load(open(rp, encoding='utf-8')).get('rulings', [])
             rf, rd, ru = upheld_only(e['id'], rf, rulings)
             cf, cd, cu = upheld_only(e['id'], cf, rulings)
             if ru or cu:
                 raise SystemExit('the brief review did not rule on:\n  ' + '\n  '.join(ru + cu))
             dropped = rd + cd
-            for f in final_findings(fp):
+            for f in ([] if no_final_check else final_findings(fp)):
                 (rf if f['dim'] == 'rigor' else cf).append(f)
         rl = any(f['size'] == 'large' for f in rf)
         cl = any(f['size'] == 'large' for f in cf)
@@ -339,7 +341,8 @@ def score(mod, here, set_path, trust_path, before_rulings=False):
         rows.append({'id': e['id'], 'name': e['name'], 'kind': e['kind'], 'era': e['era'], 'batch': e['batch'],
                      'reference': bool(e['reference']), 'words': e['words'],
                      'rigor': rg, 'rigor_load': rload, 'craft': cg, 'craft_load': cload,
-                     'overall': ov, 'action': ACTION[ov], 'findings': rf + cf, 'not_upheld': dropped})
+                     'overall': ov, 'action': ACTION[ov], 'findings': rf + cf, 'not_upheld': dropped,
+                     'final_check': not (before_rulings or no_final_check)})
     return rows
 
 
@@ -356,9 +359,10 @@ def strict(row):
     return rg
 
 
-def main(here, cal_here=None, before_rulings=False):
+def main(here, cal_here=None, before_rulings=False, no_final_check=False):
     mod = load('grade_here', os.path.join(HERE, 'grade.py'))
-    rows = score(mod, here, os.path.join(here, 'Set.json'), os.path.join(here, 'trust', 'Trust_Results.json'), before_rulings)
+    rows = score(mod, here, os.path.join(here, 'Set.json'), os.path.join(here, 'trust', 'Trust_Results.json'), before_rulings, no_final_check)
+    out = 'Grade_Whole_No_Final_Check' if no_final_check else 'Grade_Whole'
     gp = os.path.join(here, 'Grades.json')
     old = {r['id']: r for r in json.load(open(gp, encoding='utf-8'))} if os.path.exists(gp) else {}
     for x in rows:
@@ -368,10 +372,10 @@ def main(here, cal_here=None, before_rulings=False):
                       'old_live': o['old_overall']})
         x['strict_rigor'] = strict(x)
     rows.sort(key=lambda x: (POINTS[x['overall']], x['id']))
-    json.dump(rows, open(os.path.join(here, 'Grade_Whole.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    json.dump(rows, open(os.path.join(here, out + '.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     cols = ['id', 'name', 'words', 'rigor', 'rigor_load', 'craft', 'craft_load', 'overall', 'action',
             'old_conversion', 'old_conversion_rigor', 'old_conversion_craft', 'old_live', 'strict_rigor']
-    with open(os.path.join(here, 'Grades_Whole.csv'), 'w', newline='', encoding='utf-8') as f:
+    with open(os.path.join(here, out + '.csv' if no_final_check else 'Grades_Whole.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore')
         w.writeheader()
         w.writerows(rows)
@@ -414,5 +418,9 @@ if __name__ == '__main__':
     ap.add_argument('--calibrate', help='a second grade folder to score the same way, for calibration')
     ap.add_argument('--before-rulings', action='store_true',
                     help='score every held finding, for a grade folder made before the brief review ruled on them')
+    ap.add_argument('--no-final-check', action='store_true',
+                    help='score the upheld findings of a text that had no final check, for comparison with Brief Kit scores')
     a = ap.parse_args()
-    main(os.path.abspath(a.folder), os.path.abspath(a.calibrate) if a.calibrate else None, a.before_rulings)
+    if a.before_rulings and a.no_final_check:
+        ap.error('--before-rulings and --no-final-check score different things; give one')
+    main(os.path.abspath(a.folder), os.path.abspath(a.calibrate) if a.calibrate else None, a.before_rulings, a.no_final_check)
