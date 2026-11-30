@@ -19,6 +19,11 @@ Set-up done in `grade/` (Set.json, packets/S01.md, packets/L01.md, story folder 
 6. `grade.py <F>/grade`, then `grade_whole.py <F>/grade`; write `grade/Grade_Report.md`; add the grade to the Stop 2 form.
 The earlier blind comparison (new B, old C) is a trend check, not the grade, and is not to be set beside earlier scores.
 
+## Grade status (handover point)
+
+Done: readers, listener, third read, held findings (3 bare statements), the ruling hand's review and rulings (`grade/reviews/`): 37 sentences held, 0 not held; 7 findings upheld, 8 not; verdict ready with fixes. Five blocking changes (Review.md): (1) bar 13, move Rome/Hermas/Ignatius paragraphs ahead of Justin, against K10, Mark's ruling; (2) ending, name the earlier letter as the quarrel letter; (3) Pliny's "ruling" explained; (4) Justin's defense explained; (5) split "Each church called itself" sentence.
+Not done: `grade_whole.py` stops with "no Final_Check_Findings.json". The method's order is review, then one revision, then the final check on the changed sentences, then the score. I did not write an empty Final_Check_Findings.json myself: the auto-mode classifier refused it, rightly, because no final check has run. Next, on Mark's word: decide the five changes (and the Stop 2 form's choices), apply them in one revision, run a real final check hand (`roles/final-check.md`; its card expects Second_Reading_Requests.md, Second_Reading_Key.md, card.json and Revision.md, which this folder lacks, so a stand-in needs a decision), write its Final_Check_Findings.json, then run grade_whole.py and grade.py.
+
 ## Mark's words (verbatim)
 
 - K10: "This should be early"

@@ -1,0 +1,122 @@
+{
+ "story": "post-apostolic-house-church",
+ "rulings": [
+  {
+   "from": "scan",
+   "quote": "Pliny, a Roman governor, wrote to the emperor Trajan for a ruling on the Christians",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The source gives what the ruling was about, people brought before him as Christians and his doubt what to punish (mirbt 2771-2776); change: 'to ask how to deal with people brought before him as Christians'."
+  },
+  {
+   "from": "scan",
+   "quote": "Justin, a Christian, wrote to the emperor Antoninus Pius in defense of the Christians",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The source gives what he defended them against, people 'unjustly hated and abused' (grc 72-73; anf01 13968); add it, credited to him."
+  },
+  {
+   "from": "scan",
+   "quote": "Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Dionysius gives no reason or agent (npnf201 25101-25102); a why the old sources never give is not a finding."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "what happened to them (I hear separate scenes: a governor's torture, a quarrel at Corinth, gifts from Rome. I cannot say what happened to these churches as a community over time, what pressed on them or what changed them)",
+   "bar": 10,
+   "ruling": "not upheld",
+   "why": "The listener names what happened (torture, quarrel, gifts), which fills the line; the scattered order is taken under bar 13."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "why the connection matters (nothing tells me what came of them or what they handed on, and the story ends on one letter being read)",
+   "bar": 10,
+   "ruling": "upheld",
+   "why": "The ending never says the letter still read for advice is Rome's quarrel letter, so what was handed on is hidden; settled by the ending change."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "Pliny, a Roman governor, wrote to the emperor Trajan for a ruling on the Christians",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "As the scan finding: the source gives what the ruling was about (mirbt 2771-2776)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "to Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No reason or agent is in the source (npnf201 25101-25102)."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "That day, the Lord's holy day, Corinth had read Rome's letter.",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "The source never says what this letter said; the real fault, which letter it is, is taken under bar 22 with an exact change."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "as from the earlier letter \\\"written to us through Clement.\\\"",
+   "bar": 15,
+   "ruling": "upheld",
+   "why": "The sources say what it was, Rome's letter in the Corinth quarrel (npnf201 25110, 16678-16680; anf01 39832-39835); change gives it."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "No one knows who wrote that manual, the Teaching of the Twelve Apostles, or when or where.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "The sentence names the manual and the outline's Explain it line requires the unknown writer, date and place so none is assumed."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "\"From outside, Pliny, a Roman governor, wrote\" / \"From inside, Justin, a Christian, wrote\"",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "The frame marks Pliny as hostile outsider and Justin as insider, which bar 6 needs, in the partners framing Mark set (K22)."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "Each church called itself the church of God, a guest in its city, and the churches' writings name bishops, a word meaning overseers, along with deacons and leaders called elders.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Two ideas and two glosses in one breath; split into two sentences."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "They would always draw advice from it, as from the earlier letter \\\"written to us through Clement.\\\"",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "Which letter 'it' is and how the earlier one ties to the quarrel is unclear; settled by the ending change."
+  },
+  {
+   "from": "listener",
+   "kind": "leave",
+   "quote": "no",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "The lost thread at the essence and the ending, and the jump back in time, would lose this listener; settled by the reorder, the ending change and the split."
+  },
+  {
+   "from": "listener",
+   "kind": "summary",
+   "quote": "a run of writings and witnesses quoted one after another (manual, Pliny, Justin, Rome's letter, Hermas, Ignatius, Dionysius), a report about the record with offices and rules, not one community followed through time",
+   "bar": 14,
+   "ruling": "not upheld",
+   "why": "People act throughout and this community's record is its letters, each told as an act; the want of time order is taken under bar 13."
+  }
+ ]
+}
