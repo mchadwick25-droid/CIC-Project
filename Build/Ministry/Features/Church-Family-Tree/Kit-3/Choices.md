@@ -9,6 +9,7 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 | 2026-11-30 | Scattered Households | Tie (K18, Irenaeus sent-the-thanksgiving line) | Keep or leave out | Out | Out (agreed) | None |
 | 2026-11-30 | Scattered Households | Tie (K21, Aristides) | Here, or left to `greek-apologists-second-century` | Left to `greek-apologists-second-century` | Left there (agreed) | None |
 | 2026-11-30 | Scattered Households | Tie (K22, Pliny and Justin neighbour briefs) | (A) shrink both to a mention; (B) this brief mentions only; (C) shrink later | A | A, with a change: tell the two together | "Can we use the two to build a fuller picture of worship as partners not separate acviuntd" (sic) |
+| 2026-11-30 | Scattered Households | Opening | (1) the bread on the hills; (2) Pliny's dawn hymn; (3) "We always keep together" | 1 | 1 | "Saved option 1" (no note) |
 
 ## Confirmed patterns
 
@@ -19,6 +20,6 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 | Kind | Matched | Of | Graduated |
 |---|---|---|---|
 | Key pieces | 1 | 1 | No |
-| Opening | 0 | 0 | No |
+| Opening | 1 | 1 | No |
 | Tie | 3 | 4 | No |
 | Listening | 0 | 0 | No |
