@@ -1,0 +1,55 @@
+{
+ "held": {
+  "tree/post-apostolic-house-church": []
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "Rome's bishop tried to cut them off from fellowship.",
+    "missing": "why",
+    "weight": 2,
+    "bar": "15",
+    "asks": "Why did keeping Easter on a different day matter enough to cut whole churches off?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "asked Polycarp, its bishop, to have churches send messengers or letters to Antioch",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why did Antioch need messengers or letters?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S003",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "Letters and messengers carried between their churches held them together.",
+    "missing": "source",
+    "weight": 3,
+    "bar": "1",
+    "asks": "Says who?"
+   },
+   "weights": [
+    3
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/post-apostolic-house-church": "In the hundred years after the apostles, Christians in Antioch, Asia Minor and Rome met as churches that taught newcomers a way of life before baptism, gave thanks over bread and cup on the Lord's day, and were led by elders, bishops and deacons, held together by letters and messengers between churches."
+ }
+}

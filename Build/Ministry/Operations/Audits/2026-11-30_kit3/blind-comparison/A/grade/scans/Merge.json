@@ -1,0 +1,82 @@
+{
+ "held": {
+  "tree/post-apostolic-house-church": [
+   {
+    "quote": "Corinth had read Rome's new letter",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Saying what?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "to Christians sent to work in the mines",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why were they sent there? By whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "people brought before him as Christians",
+    "missing": "why",
+    "weight": 2,
+    "bar": "15",
+    "asks": "Why were they brought to court just for being Christians? Charged with what, and by whom?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "who, he said, were unjustly hated and abused",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Hated and abused for what, and by whom?"
+   },
+   "weights": [
+    1
+   ]
+  },
+  {
+   "id": "S003",
+   "key": "tree/post-apostolic-house-church",
+   "test": "bare statement",
+   "f": {
+    "quote": "free the prisoners among them",
+    "missing": "why",
+    "weight": 1,
+    "bar": "15",
+    "asks": "Why were Christians in prison?"
+   },
+   "weights": [
+    1
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/post-apostolic-house-church": "In the generations after the apostles, scattered churches met in homes, gave thanks every Sunday and cared for widows, orphans and the poor, led by bishops, elders and deacons and bound together by letters, messengers and gifts."
+ }
+}
