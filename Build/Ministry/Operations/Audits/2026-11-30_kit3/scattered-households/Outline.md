@@ -10,7 +10,7 @@ Settled rulings carried forward (Choices.md, try 3): all three charges out; lead
 
 ## The story's question (set first)
 
-**The question.** With the apostles gone, who would lead these churches, and what would keep households scattered from Antioch to Rome one church?
+**The question** (Mark's pick, reworded, 2026-11-30). When the apostles and the old center were gone, who would lead the scattered churches, and what kept them one? Time runs forward; where the sources go quiet between about 70 and 100, the brief says so plainly.
 
 This is the old spine, in the record's own terms: Rome's letter says the apostles appointed bishops and deacons (B3; anf01 1849–1859, D) and, by the letter's own account, knew there would be strife over the office (GAP G1; anf01 1916–1919, D). The bread prayer asks that the church scattered like grain be "gathered together from the ends of the earth" (W2, D).
 
@@ -327,7 +327,7 @@ The packet carries the story's "stay one" half fully. The "who leads" half is th
 
 ### Question 1. The story's question
 
-**A (recommended). After the apostles, who leads, and what keeps scattered churches one?**
+**A (recommended; Mark's pick, reworded, 2026-11-30). When the apostles and the old center were gone, who would lead the scattered churches, and what kept them one?** Time runs forward; where the sources go quiet between about 70 and 100, the brief says so plainly and tells nothing from general surveys.
 - *Opens:* the Didache's bread prayer and its rule, and Justin's newcomer led from the water into the gathered church and the Sunday where all gather in one place; "we always keep together".
 - *Turns:* Corinth removes some elders and Rome's letter argues the apostles' order and begs for peace (Beat 1); a governor's ban stops the shared meal and he tortures two women who served (Beat 2); a bishop in chains holds churches together by letters and messengers, and Polycarp's elders are set to care for the sick, the widow, the orphan and the poor (Beat 3).
 - *Resolves:* Rome's presiding elders and hospitable bishops (Beat 4); later, Corinth, the quarrel church, reads Rome's letters on the Lord's day and thanks Rome for gifts sent to churches everywhere (Beat 5).
