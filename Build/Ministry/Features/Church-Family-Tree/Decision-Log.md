@@ -6845,3 +6845,34 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 2. The rulings of 2026-11-30 carry over as those changes: the priorities and the opening leaning positive; flavor through images and quotes, never old wording; names with roles; nothing mentioned bare; one witness judged by intent; told once on the tree; the outline's added fields; the stops as forms; record then listen; learning Mark's choices; At scale.
 3. Reverted: the sentence and paragraph override of "Kit 3: plain modern English restored" (2026-11-30), items 2 and 4, and its line in `CLAUDE.md`. The Brief Kit's own limits govern Kit 3 briefs. Item 1 of that entry is kept within this one (the hands read the Brief Kit's Part 1), and item 3 survives as the flavor line.
 4. `Kit-3/Appendix.md` is removed; its cases are in the Brief Kit.
+
+## 2026-11-30 — Kit 3: the grade is read by independent hands (Mark)
+
+**Why.** Mark asked whether Kit 3 still has the last grading review, the one scoring rigor, craft and the overall grade. It did, but `Kit-3/roles/reviewer.md` scored the grade on the single reviewer's own upheld findings, so the Brief Kit's independent readers (two bare readers, the modern reader, the listener and the third read; Stage Two Kit, section 5) were gone. Neither "Kit 3: the era 1 redo" (item 10) nor "Kit 3 rebuilt on the Brief Kit" (2026-11-30) named dropping them.
+
+**Decided (Mark, 2026-11-30).** "no this needs to be an independent review or its biased". Asked whether the reviewer should still rule which reader findings count, as in the Brief Kit: "yes, keep the reviewer out of the grade".
+
+1. The grade's readers run again for Kit 3 briefs, as the Brief Kit's Part 3, step 4 sets them out, each a fresh Opus hand that has seen neither the thread nor the review. Lives: `Kit-3/Kit.md`, The steps (step 6 and The grade is independent); `Kit-3/roles/coordinator.md`.
+2. The grade is scored by Stage Two Kit, section 5, on the findings the readers and the third read hold (`checks/grade_whole.py --before-rulings`), so it measures the draft as the writer handed it in. The reviewer has no part in it: its rulings decide what is fixed, and neither they nor its own findings are scored. No hand that wrote or reviewed a brief grades it. Lives: `Kit-3/Kit.md`; `Kit-3/roles/reviewer.md`; `Kit-3/roles/coordinator.md`.
+3. The blind comparison against the old brief is unchanged.
+4. Per the Brief Kit ("A change to this kit governs the next story on"), this governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.
+
+## 2026-11-30 — Kit 3: a listener panel of five, before the review, not scored (Mark)
+
+**Decided (Mark, 2026-11-30).** "lets add a pastor, an accademic, a reconstrucing faith, general seeker and a ai skeptic to get their points of view". Shown three places for the panel, Mark chose "A, before the review, not scored".
+
+1. Before the review, five fresh Opus hands each hear the draft once, as a pastor, an academic, someone reconstructing their faith, a general seeker and an AI skeptic, each seeing nothing but the draft and then Part 1 and the bar to name lines. Lives: `Kit-3/roles/listener-panel.md`; `Kit-3/Kit.md`, The steps; `Kit-3/roles/coordinator.md`.
+2. Their points against the bar go to the review, which rules on each. Their views, in their own words, are shown to Mark at Stop 2. Lives: `Kit-3/roles/reviewer.md`; `Kit-3/roles/coordinator.md`, Stop 2.
+3. The panel is not scored and does not count in the grade.
+4. This governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.
+
+## 2026-11-30 — Kit 3: the final check is restored; the Scattered Households, try 3, is graded both ways (Mark)
+
+**Why.** Try 3's grade run stopped at `checks/grade_whole.py`: "no Final_Check_Findings.json". The Brief Kit's final check (Part 3, step 6), a fresh hand reading every sentence the revision changed against the sources, had been left out of Kit 3, where the reviewer who asked for the changes rechecked them. Try 3 began before "Kit 3: the grade is read by independent hands" (2026-11-30), and Mark had asked for its grade to be "the same as before so i can compare these scores with previous". Options for try 3's grade (https://claude.ai/artifact/9GFELGdZogEaoVJ2AvmdtC): A, score it both ways; B, run a real final check, then score the Brief Kit way; C, the readers-only grade alone. Then, asked "what will this do to the quality", Mark was told the missing final check is a rigor gap, not only a scoring one.
+
+**Decided (Mark, 2026-11-30).** On try 3's grade: "a". On the gap: "yes, add the final check back".
+
+1. Kit 3 has a final check after the last revision: a fresh Opus hand that has seen neither the thread, the drafts nor any review checks every sentence and quote the revision added or changed against the sources, by the Brief Kit's final check less its card section. Its exact changes are applied word for word; a fault it cannot settle goes to Mark. Its findings are not scored in the grade. The writer, as reviser, writes `Revision.md`. Lives: `Kit-3/Kit.md`, The steps (step 8); `Kit-3/roles/final-check.md`; `Kit-3/roles/writer.md`; `Kit-3/roles/coordinator.md`.
+2. Try 3 gets the final check on its revision before Stop 2. Its grade is the readers-only grade (`grade_whole.py --before-rulings`). Beside it, for comparison only, the Brief Kit number (`grade_whole.py`, on the ruling hand's upheld findings and the final check's), which the final check now makes possible without any script change.
+3. No empty findings file is written.
+4. Item 1 governs the next Kit 3 brief on; item 2 is try 3's alone.
