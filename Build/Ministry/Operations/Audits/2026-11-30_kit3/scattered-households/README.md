@@ -4,7 +4,7 @@ Coordinator thread: Sonnet 5.5, started 2026-11-30. Branch `claude/kit3-scattere
 
 ## Step
 
-Stop 1 done: both questions answered (Choices.md). Step 4, write (Opus), running. Open for Stop 2: bar 12 time order (Justin early, before Rome's letter), flagged by the outline hand; Mark did not rule on it.
+Stop 1 done: both questions answered (Choices.md). Step 4, write: STOPPED before any draft was kept, after Mark said the outline has nothing on church structure. Waiting on his answer. Open for Stop 2: bar 12 time order (Justin early, before Rome's letter), flagged by the outline hand; Mark did not rule on it.
 
 ## Mark's words
 
