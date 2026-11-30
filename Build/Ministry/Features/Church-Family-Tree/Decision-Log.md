@@ -6811,4 +6811,4 @@ Suetonius (`suetonius`, I.67) moves from `movements` to `retiredMovements` in th
 13. Cards are not touched ("we are not touching cards"). The documented stories stay as they are for now ("i think the stories are ok for now"). Everything else stays paused ("we are pausing everything").
 14. Rivers, for later: one standalone 2 to 3 minute piece per river per era ("a"); the card stays whole-river ("a"), lists all ten pieces and highlights the era on screen ("the card would have all 10 on it and the era on the screen is highlighted in the list").
 
-The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scattered Households (`post-apostolic-house-church`). Open items are Open-Gaps 481.
+The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scattered Households (`post-apostolic-house-church`). Open items are Open-Gaps 490.
