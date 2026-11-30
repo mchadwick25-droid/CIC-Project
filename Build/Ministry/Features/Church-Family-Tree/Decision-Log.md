@@ -6834,3 +6834,14 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 3. The narrator always speaks plain modern English; flavor comes from images, convictions and quoted words, never from old or elevated wording. Lives: `Kit-3/Kit.md`, Voice and shape and bar 16.
 4. The reviewer flags any sentence a modern listener would not say aloud. Lives: `Kit-3/roles/reviewer.md`.
 5. The first draft, outline and Stop 1 page are discarded. A new thread restarts the Scattered Households at the outline step from the kept gap-check packet.
+
+## 2026-11-30 — Kit 3 rebuilt on the Brief Kit; the sentence override is reverted (Mark)
+
+**Why.** After the plain-English fix, the second Scattered Households draft was, in Mark's words, "better but to simplistic it would not meet the 8th grade floor and doesn't show the names". The cause was the slimmed Kit 3 core, which rewrote the Brief Kit's Part 1 and bar as a summary and lost their balance; the fix in "Kit 3: plain modern English restored" (2026-11-30) then pushed the other way. Mark: "I don't think we should just add fix on fix, the original kit did better".
+
+**Decided (Mark, 2026-11-30).** "yes, rebuild it that way".
+
+1. The Brief Kit's Part 1, Part 2 and bar, with its kind kits, are Kit 3's standard, word for word. `Kit-3/Kit.md` now lists only Kit 3's changes, each against the Brief Kit line it alters, and replaces the Brief Kit's Part 3 process with Kit 3's steps. Bar numbers are the Brief Kit's.
+2. The rulings of 2026-11-30 carry over as those changes: the priorities and the opening leaning positive; flavor through images and quotes, never old wording; names with roles; nothing mentioned bare; one witness judged by intent; told once on the tree; the outline's added fields; the stops as forms; record then listen; learning Mark's choices; At scale.
+3. Reverted: the sentence and paragraph override of "Kit 3: plain modern English restored" (2026-11-30), items 2 and 4, and its line in `CLAUDE.md`. The Brief Kit's own limits govern Kit 3 briefs. Item 1 of that entry is kept within this one (the hands read the Brief Kit's Part 1), and item 3 survives as the flavor line.
+4. `Kit-3/Appendix.md` is removed; its cases are in the Brief Kit.
