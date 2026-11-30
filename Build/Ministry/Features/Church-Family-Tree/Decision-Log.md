@@ -6865,3 +6865,14 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 2. Their points against the bar go to the review, which rules on each. Their views, in their own words, are shown to Mark at Stop 2. Lives: `Kit-3/roles/reviewer.md`; `Kit-3/roles/coordinator.md`, Stop 2.
 3. The panel is not scored and does not count in the grade.
 4. This governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.
+
+## 2026-11-30 — Kit 3: the final check is restored; the Scattered Households, try 3, is graded both ways (Mark)
+
+**Why.** Try 3's grade run stopped at `checks/grade_whole.py`: "no Final_Check_Findings.json". The Brief Kit's final check (Part 3, step 6), a fresh hand reading every sentence the revision changed against the sources, had been left out of Kit 3, where the reviewer who asked for the changes rechecked them. Try 3 began before "Kit 3: the grade is read by independent hands" (2026-11-30), and Mark had asked for its grade to be "the same as before so i can compare these scores with previous". Options for try 3's grade (https://claude.ai/artifact/9GFELGdZogEaoVJ2AvmdtC): A, score it both ways; B, run a real final check, then score the Brief Kit way; C, the readers-only grade alone. Then, asked "what will this do to the quality", Mark was told the missing final check is a rigor gap, not only a scoring one.
+
+**Decided (Mark, 2026-11-30).** On try 3's grade: "a". On the gap: "yes, add the final check back".
+
+1. Kit 3 has a final check after the last revision: a fresh Opus hand that has seen neither the thread, the drafts nor any review checks every sentence and quote the revision added or changed against the sources, by the Brief Kit's final check less its card section. Its exact changes are applied word for word; a fault it cannot settle goes to Mark. Its findings are not scored in the grade. The writer, as reviser, writes `Revision.md`. Lives: `Kit-3/Kit.md`, The steps (step 8); `Kit-3/roles/final-check.md`; `Kit-3/roles/writer.md`; `Kit-3/roles/coordinator.md`.
+2. Try 3 gets the final check on its revision before Stop 2. Its grade is the readers-only grade (`grade_whole.py --before-rulings`). Beside it, for comparison only, the Brief Kit number (`grade_whole.py`, on the ruling hand's upheld findings and the final check's), which the final check now makes possible without any script change.
+3. No empty findings file is written.
+4. Item 1 governs the next Kit 3 brief on; item 2 is try 3's alone.
