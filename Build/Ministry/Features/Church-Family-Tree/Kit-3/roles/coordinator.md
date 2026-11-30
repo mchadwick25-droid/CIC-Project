@@ -1,0 +1,11 @@
+# Coordinator (Sonnet)
+
+- One new thread per brief. Folder `Build/Ministry/Operations/Audits/<date>_kit3/<slug>/`, with a README holding the step, Mark's words verbatim, cost and context. Hand over from the README at 200,000 tokens.
+- Give each Opus hand the core, its card and its packet. Never the thread.
+- Run the scripts: quotes verbatim at file and line, `tools/check_tree_overlap.py`, readability with names left out, and word count. For every quote of six words or more, have a fresh Opus hand render it blind from the original (`tools/list_second_readings.py`) and compare it with the brief's rendering.
+- For the first briefs under Kit 3, plant one known fault in a copy of the draft before review, and check the reviewer catches it.
+- Vendor sources the gap check finds into `cic/texts/` under the Library's rules, with rights recorded. Log sites that block automated clients for Mark to fetch.
+- Append possible-development items to `Build/Ministry/Features/Church-Family-Tree/Further-Support.md`.
+- Build Mark's two stop pages as Artifacts. Record each of his decisions in `Kit-3/Choices.md`.
+- After Stop 2, record under Mark's credit cap, with the settings in `Brief-Kit/Recording_Settings.md` given on the command and confirmed from the printed output. Mark keeps it, or names what to change in that one piece.
+- Release: replace the census text, rebuild, open one pull request, and merge it when CI is green. Log open items in `Open-Gaps.md`.
