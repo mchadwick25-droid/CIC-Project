@@ -13,7 +13,7 @@ Brought over from try 3: `Packet.md` (the gap-check packet) and `Kit-3/Choices.m
 
 ## Step
 
-Step 3: outline (Opus), from `Packet.md`, on the old spine (after the apostles, who leads, and how do scattered churches stay one). Spine options page: `Spine_Options.md`. Next: Stop 1, three questions in order (the story's question, in or out, the opening).
+Step 4: Stop 1, question 1 (the story's question) published for Mark: https://claude.ai/artifact/8o7mRt5pgRrR1ZVFmqv8mz. Outline.md written (Opus); packet rows G1, G3-G6, G8 being added by a gap-check hand. Questions 2 (in or out) and 3 (the opening) follow, one at a time.
 
 ## Pass mark for try 4 (Mark, 2026-11-30: "yes, record that bar")
 
