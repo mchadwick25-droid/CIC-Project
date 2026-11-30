@@ -4,7 +4,7 @@ Coordinator thread: Sonnet 5.5, started 2026-11-30. Branch `claude/kit3-scattere
 
 ## Step
 
-Step 3, outline (Opus), running. Gap check done (`Packet.md`, coordinator spot-checked 1 Clement 55 and Justin 67 lines). Next: Stop 1.
+Stop 1: outline done (`Outline.md`, `Stop1_Page.md`); Mark's page published at https://claude.ai/artifact/Y5dKp7PwHGW44oALgkbv6x. Waiting for Mark's answer. Then record in `Kit-3/Choices.md`.
 
 ## Mark's words
 
@@ -12,7 +12,7 @@ None yet in this thread. Governing ruling: Decision-Log, "Kit 3: the era 1 redo,
 
 ## Cost and context
 
-Coordinator context: about 60,000 tokens at the start of step 2. Opus hands: not yet recorded.
+Coordinator context: about 110,000 tokens at Stop 1. Opus hands: gap check 294k subagent tokens (630 s), outline 175k (330 s). No paid or metered model calls.
 
 ## Files
 
