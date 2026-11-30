@@ -24,6 +24,10 @@ The earlier blind comparison (new B, old C) is a trend check, not the grade, and
 Done: readers, listener, third read, held findings (3 bare statements), the ruling hand's review and rulings (`grade/reviews/`): 37 sentences held, 0 not held; 7 findings upheld, 8 not; verdict ready with fixes. Five blocking changes (Review.md): (1) bar 13, move Rome/Hermas/Ignatius paragraphs ahead of Justin, against K10, Mark's ruling; (2) ending, name the earlier letter as the quarrel letter; (3) Pliny's "ruling" explained; (4) Justin's defense explained; (5) split "Each church called itself" sentence.
 Not done: `grade_whole.py` stops with "no Final_Check_Findings.json". The method's order is review, then one revision, then the final check on the changed sentences, then the score. I did not write an empty Final_Check_Findings.json myself: the auto-mode classifier refused it, rightly, because no final check has run. Next, on Mark's word: decide the five changes (and the Stop 2 form's choices), apply them in one revision, run a real final check hand (`roles/final-check.md`; its card expects Second_Reading_Requests.md, Second_Reading_Key.md, card.json and Revision.md, which this folder lacks, so a stand-in needs a decision), write its Final_Check_Findings.json, then run grade_whole.py and grade.py.
 
+## Grade result (final)
+
+Revision applied (827 words), final check passed (10 changed sentences, no findings), formal grade run: `grade_whole.py` rigor B, craft F, overall F (must be redone); `grade.py` rigor C, craft F. See `grade/Grade_Report.md`. The craft F rests on pre-revision reader findings (bar 15 bare statements, bar 20 threads) and one large bar 20 finding on the leadership sentence ("a list of offices with no one acting"). Waiting on Mark: approve or not, and what to do about the leadership sentence. No recording, no release, no pull request yet.
+
 ## Mark's words (verbatim)
 
 - K10: "This should be early"
