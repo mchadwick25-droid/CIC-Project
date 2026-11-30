@@ -1,0 +1,129 @@
+{
+ "story": "post-apostolic-house-church",
+ "rulings": [
+  {
+   "from": "scan",
+   "quote": "free the prisoners among them",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Rome's prayer ('redeem those of us in bonds', anf09 17553) gives no reason; a why the sources never give is not a finding."
+  },
+  {
+   "from": "scan",
+   "quote": "who, he said, were unjustly hated and abused",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "The clause explains what Justin's defense was for, in his petition's own words (anf01 13968); it reports no act of punishment, and his argument on the cause belongs to his own entries."
+  },
+  {
+   "from": "scan",
+   "quote": "Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "Dionysius gives no reason (npnf201 25101-25102), and the outline bars adding one."
+  },
+  {
+   "from": "scan",
+   "quote": "Corinth had read Rome's new letter",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "The next sentence gives what the source says of it, advice they would always draw on; Dionysius gives no more of its content."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "what happened to them (I hear one letter or witness after another: a quarrel at Corinth, a governor's trial, gifts from Rome; there is no line of events I could retell as what happened to these people)",
+   "bar": 10,
+   "ruling": "not upheld",
+   "why": "The Corinth quarrel and Rome's answer, the governor's questioning and torture, and members in prison, slavery and the mines are told and can be retold."
+  },
+  {
+   "from": "listener",
+   "kind": "test line",
+   "quote": "why the connection matters (nothing tells me what passed from these churches to anyone later, or why it matters)",
+   "bar": 10,
+   "ruling": "not upheld",
+   "why": "S8 and S41-S45 show through acts letters and gifts passing from church to church and an old letter still read as advice."
+  },
+  {
+   "from": "listener",
+   "kind": "opening",
+   "quote": "Opening: missing when | 1",
+   "bar": 12,
+   "ruling": "not upheld",
+   "why": "'In the generations after the apostles' is in the third sentence, inside the essence."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "From outside, Pliny, a Roman governor, wrote to the emperor Trajan to ask how to deal with people brought before him as Christians.",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "They were brought 'as Christians', the charge the source gives (mirbt 2775-2776); his questioning has its home on pliny-the-younger."
+  },
+  {
+   "from": "listener",
+   "kind": "bare",
+   "quote": "to Christians sent to work in the mines",
+   "bar": 15,
+   "ruling": "not upheld",
+   "why": "No reason is in the sources."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "No one knows who wrote that manual, the Teaching of the Twelve Apostles, or when or where.",
+   "bar": 17,
+   "ruling": "not upheld",
+   "why": "It names the manual by title and says once that its writer is unknown, which keeps the title from being heard as the apostles' own work."
+  },
+  {
+   "from": "listener",
+   "kind": "tell",
+   "quote": "\"From outside, Pliny, a Roman governor, wrote\" / \"From inside, Justin, a Christian, wrote\"",
+   "bar": 17,
+   "ruling": "upheld",
+   "why": "Clipped paired openers read as set-piece labels; the roles already carry outsider and insider. Change: drop 'From outside, ' and 'From inside, '."
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "That day, the Lord's holy day, Corinth had read Rome's new letter.",
+   "bar": 20,
+   "ruling": "upheld",
+   "why": "'That day' has no day before it. Change: 'On the day he wrote, the Lord's holy day, his church had read a new letter from Rome.'"
+  },
+  {
+   "from": "listener",
+   "kind": "thread",
+   "quote": "It says the apostles, preaching through countries and cities, appointed bishops and deacons for those who would believe later.",
+   "bar": 20,
+   "ruling": "not upheld",
+   "why": "It states in the letter's own terms what was at stake in the quarrel; Mark ruled the leadership thread in."
+  },
+  {
+   "from": "listener",
+   "kind": "pull",
+   "quote": "Pulls in: no | the bread prayer is a nice image, but it is a line from a book, not a moment with people in it, and it leads to a list of places",
+   "bar": 12,
+   "ruling": "not upheld",
+   "why": "Under Kit 3 the opening is as chosen at Stop 1, and Mark chose this one."
+  },
+  {
+   "from": "listener",
+   "kind": "leave",
+   "quote": "Listen to end: no",
+   "bar": 20,
+   "ruling": "not upheld",
+   "why": "No sentence is given beyond those ruled above; the story's question is carried to its close."
+  },
+  {
+   "from": "listener",
+   "kind": "summary",
+   "quote": "Form: summary | a run of documents and what each says (manual, Shepherd, Rome's letter, Ignatius, Pliny, Justin, Dionysius), with few people acting through time",
+   "bar": 14,
+   "ruling": "not upheld",
+   "why": "People act in each paragraph; the credits heard as a run of documents are what Kit 3's One witness rule and Part 1's witness rule require of a record kept in letters."
+  }
+ ]
+}
