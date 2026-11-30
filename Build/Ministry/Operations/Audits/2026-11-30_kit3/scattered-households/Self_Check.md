@@ -127,3 +127,50 @@ Paraphrased lines checked at their source: anf01 519–520 (church of God stayin
 5. **Sentence length.** Two sentences pass 25 words, each as a colon followed by a full quoted sentence (see Readability).
 6. **Place-names-out score under `engine.m1.fk`** is 7.90. Every other count, with names left out, is between 8 and 10.
 7. **Outline open points 3 to 5** are followed as the outline plans them: Corinth's request is not said; Clement is named only in Dionysius's words; the three messengers are given by number.
+
+## Revision for Mark's leadership direction
+
+Mark at Stop 2: "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders". Then: "lets drop the 675 cap, it is a target". K31 still holds: the sources' words, credited, and no ruling on how the offices related or which governed. The other Stop 2 questions (order, greeting, prayer, gloss, ending link) are not touched.
+
+### What changed in `brief.txt`
+
+| Paragraph | Old | New |
+|---|---|---|
+| 2 | "…a guest in its city, and had its own elders, senior leaders acting together." | "…a guest in its city, and the churches' writings name bishops, a word meaning overseers, along with deacons and leaders called elders." The cut Beat 1 line returns, sourced. The narrator's claim that each church had elders acting together is gone. |
+| 3 | (none) | "Each church was to appoint its own bishops and deacons, gentle men who did not love money." |
+| 6 | "removed some of its elders." | "removed some of its leaders." The letter calls the office "the episcopate" (oversight) and the leaders "presbyters", so the narrator picks neither word. |
+| 6 | (none) | "It says the apostles appointed bishops and deacons, and it calls Corinth's leaders elders." |
+| 6 | "Elders appointed with the whole church's consent…" | "Men appointed with the whole church's consent…" The letter says "those appointed". |
+| 7 | "…the widows and orphans. He is to read them himself with the elders who preside, and his book tells…" | "…the widows and orphans, and to read them himself with the elders who preside. In another, the church is a tower whose square white stones are apostles, bishops, teachers and deacons. His book tells…" |
+| 8 | (none) | "He urged Smyrna's people to submit to the bishop, the elders and the deacons." |
+| 8 | "Polycarp and the elders with him urged the elders at Philippi to visit…" | "Polycarp and the elders with him told the young men at Philippi to submit to the elders and deacons, and urged those elders to visit…" |
+
+Justin is unchanged: "the one who presides" and the deacons were already there. Ignatius calling Polycarp bishop and Polycarp writing "and the elders with him" now stand beside each other, with Ignatius's three titles and Polycarp's two, and nothing said about the difference.
+
+### Each source line checked (re-read in the file today)
+
+- Didache 15, anf07 13112-13114: "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved". "Gentle" is the plain word for "meek". The manual names no elders; the brief says nothing about that.
+- 1 Clement 42, anf01 1855-1862: the apostles "appointed the first-fruits … to be bishops and deacons of those who should afterwards believe". The editor's gloss "Or, 'overseers'" (anf01 1862-1863) supports "a word meaning overseers"; it clarifies the word only.
+- 1 Clement 44, anf01 1916-1943: strife "on account of the office of the episcopate"; "those appointed by them, or afterwards by other eminent men, with the consent of the whole Church, and who have blamelessly served … cannot be justly dismissed"; "Blessed are those presbyters who…"; "ye have removed some men of excellent behaviour from the ministry".
+- 1 Clement 47, anf01 2054-2055: "sedition against its presbyters". Also ch. 57, anf01 2336: "submit yourselves to the presbyters". These hold "it calls Corinth's leaders elders".
+- Justin, anf01 16502-16522: "the president" (the one who presides) and "a portion is sent by the deacons". Not changed.
+- Hermas, anf02 1025-1026: "along with the presbyters who preside over the Church". anf02 1160-1161: "The tower which you see building is myself, the Church". anf02 1219-1223: "Those square white stones which fitted exactly into each other, are apostles, bishops, teachers, and deacons". "Whose square white stones" names only those stones, not every stone in the tower.
+- Ignatius to Polycarp, anf01 8534-8536: addressed "to Polycarp, Bishop of the Church of the Smyrnæans" (shorter version). anf01 8764-8767: "Give ye heed to the bishop … My soul be for theirs that are submissive to the bishop, to the presbyters, and to the deacons". Smyrna 8, anf01 8274-8277: "See that ye all follow the bishop … and the presbytery as ye would the apostles; and reverence the deacons". "Urged … to submit" stands on these two lines. Smyrna's people are meant because the letter to Polycarp turns to address them ("ye").
+- Polycarp, anf01 3232-3234: "Polycarp, and the presbyters with him, to the Church of God sojourning at Philippi". anf01 3388-3393: "let the young men also be blameless … being subject to the presbyters and deacons, as unto God and Christ". anf01 3403-3405: the presbyters' duties (already in the brief). His letter names no bishop; the brief says nothing about that.
+
+### Cut
+
+Nothing was cut. The cap was dropped, so the revision adds what the sources need. One sentence was joined (Hermas's Grapte and elders lines). The other cut lines (the Smyrna household greeting, Rome's prayer) were not restored, since they are open Stop 2 questions. I chose Ignatius's "submit" line over his Smyrna greeting to the bishop, presbytery and deacons (anf01 8474-8477) for that reason.
+
+### Word count and scores
+
+- **751 words** (`wc -w`). That is **76 over the 675 target**. The leadership thread is now about 150 words of the brief, against K31's earlier 70 for elders alone.
+- `engine/m1/fk.py`, with names of people and places left out: grade 8.05, Reading Ease 70.0 as is. Corrected so that a closing quote mark does not count as a sentence (38 sentences): **grade 8.24, Reading Ease 69.5**. With names left in: grade 8.77, Reading Ease 66.6. All of these are inside the limits. Two of the new sentences were joined into longer ones to keep the grade above 8, since four short additions had pulled it to 7.87.
+- Sentences past 25 words: the opening prayer (30) and Justin's (33), as before; "Each church called itself…" (30), Hermas's Grapte sentence (30), and the Polycarp sentence (35, over the kit's 30 target).
+- `tools/check_brief_craft.py`: 0 to look at. `tools/check_spelling.py`: 0 British spellings.
+
+### For the reviewer and Mark
+
+1. **K13 (told once).** Ignatius's "submit to the bishop, the elders and the deacons" touches the teaching on unity around the bishop that `ignatius-of-antioch` holds. It is given as one credited sentence of his words, with no more, because Mark asked for each source's view on leadership.
+2. **"Men appointed."** "Men" follows Didache 15 ("men meek") and the letter's "other approved men" (anf01 1930); the ch. 44 sentence itself says "those appointed".
+3. **Not told:** that 1 Clement 44 calls the removed men's office "the episcopate". The brief gives the letter's two terms (bishops and deacons; elders) without it. If it goes in, it belongs in Beat 4's letter sentence, credited.
