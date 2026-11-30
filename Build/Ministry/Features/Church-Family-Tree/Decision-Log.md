@@ -6913,3 +6913,15 @@ Lines changed, all under `Brief-Kit/`:
 5. `Kit.md`, bar 25 (the clause "an outline that, less its Cut first list, runs past its approved length" is removed).
 
 `Kit-3/Kit.md` takes these files word for word and needs no edit. This governs the next story on. The running Scattered Households brief (try 3) is not touched.
+
+## 2026-11-30 — Kit 3: the five listeners give the grade; a source reader and the academic check rigor (Mark)
+
+**Why.** The published Scattered Households graded B at release and F in today's blind comparison. Rigor was A both times. The swing came from the weighted scale (`grade_whole.py`) and one listener's read: a single "unfilled test line" finding weighed 6 and capped the grade, and without it the text grades C. Mark: "can we use our 5 users and make it a single review with grades and comments". Options (https://claude.ai/artifact/9WAQQdKwLNJYHDaLMbuzAy): A, the five grade craft and a source reader checks rigor; B, the five grade the whole brief and the source check is pass/fail; C, the five give a fault list and the weighted scale scores it.
+
+**Decided (Mark, 2026-11-30).** "a and the source reader plus the accecemic check rigor". Then, asked how to combine the five craft grades: the median. Asked how the two rigor grades combine: the lower of the two.
+
+1. Each of the five listeners writes one review with its grade and comments. The craft grade is the median of the five. Lives: `Kit-3/Kit.md`, The grade is independent; `Kit-3/roles/listener-panel.md`.
+2. The rigor grade is the lower of the source reader's and the academic listener's. The source reader is a fresh Opus hand with the sources. The overall grade is the lower of craft and rigor, as before. Lives: `Kit-3/Kit.md`; `Kit-3/roles/source-reader.md` (new); `Kit-3/roles/coordinator.md`.
+3. This replaces the Brief Kit's grade readers and `grade_whole.py` for Kit 3 briefs, and it replaces "a listener panel of five, before the review, not scored" (2026-11-30) as to scoring: the panel now gives the grade. The reviewer still has no part in the grade.
+4. This governs the next Kit 3 brief on. The coordinator records the median and the lower-of-two by hand until a script does it. The Scattered Households, try 4, restarts only on Mark's word.
+

@@ -45,14 +45,14 @@ Each brief has its own thread. Sonnet coordinates; Opus researches, writes, revi
 3. Outline (Opus).
 4. **Stop 1**, as forms, one question at a time: first the story's question, then in or out, then the opening.
 5. Write (Opus), with a self-check.
-6. Scripts, the blind second readings, the grade's readers and the listener panel (coordinator).
+6. Scripts, the blind second readings, the listener panel and the source reader (coordinator).
 7. Review (Opus), with the writer as reviser.
 8. **Final check** (Opus): a fresh hand checks every sentence and quote the revision added or changed against the sources (`roles/final-check.md`).
-9. **Stop 2**: the finished draft, the review's findings, the grade and the listener panel's views.
+9. **Stop 2**: the finished draft, the review's findings, the grade and the listeners' comments.
 
-**The grade is independent.** It is read by the Brief Kit's readers (Part 3, step 4: two bare readers, the modern reader, the listener and the third read), each a fresh Opus hand that has seen neither the thread nor the review, and scored by Stage Two Kit, section 5, on the findings the readers and the third read hold (`checks/grade_whole.py --before-rulings`). The reviewer has no part in the grade: its rulings and its own findings are never scored, and no hand that wrote or reviewed the brief grades it. The grade measures the draft as the writer handed it in.
+**The grade is independent, and the listeners give it.** Each of the five listeners gives a craft grade, A to F, with comments. The craft grade is the median of the five, so no one listener can swing it. The rigor grade is the lower of two: the source reader's, a fresh Opus hand that checks every claim and quote against the sources, and the academic listener's. The overall grade is the lower of craft and rigor. The reviewer has no part in the grade: its rulings and its own findings are never scored, and no hand that wrote or reviewed the brief grades it. The grade measures the draft as the writer handed it in. The Brief Kit's grade readers and `checks/grade_whole.py` no longer grade Kit 3 briefs.
 
-**The listener panel.** Before the review, five fresh Opus hands each hear the draft once, as a pastor, an academic, someone reconstructing their faith, a general seeker and an AI skeptic (`roles/listener-panel.md`). Their points against the bar go to the review; their views, in their own words, go to Mark at Stop 2. The panel is not scored.
+**The listener panel** (`roles/listener-panel.md`). Before the review, five fresh Opus hands each hear the draft once, as a pastor, an academic, someone reconstructing their faith, a general seeker and an AI skeptic. Each writes one review with its grades and its comments in its own words. Their points against the bar go to the review; their grades and comments go to Mark at Stop 2. The source reader (`roles/source-reader.md`) runs beside them.
 10. Record; Mark listens and keeps it, or names what to change in that one piece.
 11. Release (coordinator).
 
