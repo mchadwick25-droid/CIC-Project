@@ -6850,10 +6850,10 @@ The Brief Kit and the Stage Two Kit are not changed. The first brief is the Scat
 
 **Why.** Mark asked whether Kit 3 still has the last grading review, the one scoring rigor, craft and the overall grade. It did, but `Kit-3/roles/reviewer.md` scored the grade on the single reviewer's own upheld findings, so the Brief Kit's independent readers (two bare readers, the modern reader, the listener and the third read; Stage Two Kit, section 5) were gone. Neither "Kit 3: the era 1 redo" (item 10) nor "Kit 3 rebuilt on the Brief Kit" (2026-11-30) named dropping them.
 
-**Decided (Mark, 2026-11-30).** "no this needs to be an independent review or its biased".
+**Decided (Mark, 2026-11-30).** "no this needs to be an independent review or its biased". Asked whether the reviewer should still rule which reader findings count, as in the Brief Kit: "yes, keep the reviewer out of the grade".
 
 1. The grade's readers run again for Kit 3 briefs, as the Brief Kit's Part 3, step 4 sets them out, each a fresh Opus hand that has seen neither the thread nor the review. Lives: `Kit-3/Kit.md`, The steps (step 6 and The grade is independent); `Kit-3/roles/coordinator.md`.
-2. The grade is scored by Stage Two Kit, section 5, on the readers' findings the review upheld. The reviewer's own findings are never scored, and no hand that wrote or reviewed a brief grades it. Lives: `Kit-3/roles/reviewer.md`.
+2. The grade is scored by Stage Two Kit, section 5, on the findings the readers and the third read hold (`checks/grade_whole.py --before-rulings`), so it measures the draft as the writer handed it in. The reviewer has no part in it: its rulings decide what is fixed, and neither they nor its own findings are scored. No hand that wrote or reviewed a brief grades it. Lives: `Kit-3/Kit.md`; `Kit-3/roles/reviewer.md`; `Kit-3/roles/coordinator.md`.
 3. The blind comparison against the old brief is unchanged.
 4. Per the Brief Kit ("A change to this kit governs the next story on"), this governs the next Kit 3 brief on. The Scattered Households, try 3, is not touched.
 
