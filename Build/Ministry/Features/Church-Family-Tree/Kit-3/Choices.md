@@ -4,6 +4,13 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 
 | Date | Brief | Kind | Offered | Recommended | Mark's pick | Mark's words |
 |---|---|---|---|---|---|---|
+| 2026-11-30 | Scattered Households | Key pieces | 30 items (K1-K30): 12 in, 10 told elsewhere, 3 charges out, 5 to the register | All 30 as marked | All 30 choices as recommended, K10 with a note | K10: "This should be early" |
+| 2026-11-30 | Scattered Households | Tie (K12, Dionysius's gifts) | In, or left to `roman-church-third-century` | In | In (agreed) | None |
+| 2026-11-30 | Scattered Households | Tie (K18, Irenaeus sent-the-thanksgiving line) | Keep or leave out | Out | Out (agreed) | None |
+| 2026-11-30 | Scattered Households | Tie (K21, Aristides) | Here, or left to `greek-apologists-second-century` | Left to `greek-apologists-second-century` | Left there (agreed) | None |
+| 2026-11-30 | Scattered Households | Tie (K22, Pliny and Justin neighbour briefs) | (A) shrink both to a mention; (B) this brief mentions only; (C) shrink later | A | A, with a change: tell the two together | "Can we use the two to build a fuller picture of worship as partners not separate acviuntd" (sic) |
+| 2026-11-30 | Scattered Households | Opening | (1) the bread on the hills; (2) Pliny's dawn hymn; (3) "We always keep together" | 1 | 1 | "Saved option 1" (no note) |
+| 2026-11-30 | Scattered Households | Key pieces (K31, church structure; raised by Mark after Q1) | A: a short thread of about 70 words through the existing beats, built on elders; B: a beat of its own with Ignatius on the bishop; C: leave as is | A, built on elders | A, with the leadership left unsettled | "What I didn't see wassnything on church structure"; "What about elders"; "Yes a, but not settled" |
 
 ## Confirmed patterns
 
@@ -13,7 +20,7 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 
 | Kind | Matched | Of | Graduated |
 |---|---|---|---|
-| Key pieces | 0 | 0 | No |
-| Opening | 0 | 0 | No |
-| Tie | 0 | 0 | No |
+| Key pieces | 1 | 2 | No |
+| Opening | 1 | 1 | No |
+| Tie | 3 | 4 | No |
 | Listening | 0 | 0 | No |
