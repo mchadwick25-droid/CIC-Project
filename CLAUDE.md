@@ -23,7 +23,7 @@ The people in these conversations rely on what we say and on how we read them. A
 - A Representative's hedge language is emic, not etic — a world's own way of naming its own uncertainty, not the generic academic phrasing ("historians disagree") that a Facilitator, speaking from outside every world, may use directly.
 - No AI tells. Nothing should read as generated — no hedging filler, no assistant-voice cadence, no telltale LLM phrasing, no disclaimer-as-crutch. If a participant can hear the chatbot instead of the world's own voice, that's a defect, independent of whether the content is otherwise accurate.
 - This applies to everything participant-facing, not just Representative dialogue — UI text, instructions, and onboarding flow are held to the same bar.
-- Church Family Tree texts follow the Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`), which holds their readability limits, sentence targets, models and review rounds; where it differs from this file, the kit governs that work. Briefs made under Kit 3 (`Build/Ministry/Features/Church-Family-Tree/Kit-3/`) keep this file's stricter sentence and paragraph rules above.
+- Church Family Tree texts follow the Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`), which holds their readability limits, sentence targets, models and review rounds; where it differs from this file, the kit governs that work.
 
 ## Safety
 
