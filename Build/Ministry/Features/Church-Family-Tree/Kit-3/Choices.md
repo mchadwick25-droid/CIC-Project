@@ -13,6 +13,7 @@ One row per decision at a stop. Append only. Kinds: key pieces, opening, tie, li
 | 2026-11-30 | Scattered Households | Key pieces (K31, church structure; raised by Mark after Q1) | A: a short thread of about 70 words through the existing beats, built on elders; B: a beat of its own with Ignatius on the bishop; C: leave as is | A, built on elders | A, with the leadership left unsettled | "What I didn't see wassnything on church structure"; "What about elders"; "Yes a, but not settled" |
 | 2026-11-30 | Scattered Households | Key pieces (K23-K25, charges, one form) | Each out, or in credited | All three out | All three out (agreed) | "All three charges out as recommended, go ahead and write it" |
 | 2026-11-30 | Scattered Households | Key pieces (K31 revised at Stop 2: leadership) | Elders thread, leadership unsettled | Elders, unsettled | Show the sources' own view of leadership: bishops, elders and deacons, not an assumption of elders | "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders" |
+| 2026-11-30 | Scattered Households | Length (tradition cap of 675 words) | Cap at 675 | Hold the cap | Drop the cap for this brief; it is a target | "lets drop the 675 cap, it is a target" |
 
 ## Confirmed patterns
 
