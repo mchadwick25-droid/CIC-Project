@@ -11,7 +11,7 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 
 ## Open
 
-- Grading ruling (Mark mid-decision): options A, B, C at https://claude.ai/artifact/9WAQQdKwLNJYHDaLMbuzAy; then written into Kit 3. Try 4 (https://claude.ai/code/session_01JMNsSBaAbDDYjv9jihTu8c) is on hold until Mark says go. PR #1892's Cloudflare build check failed; project manager 12 took over from 10 and archived 11.
+- Grading ruling made and written into Kit 3 (Decision-Log, "the five listeners give the grade"): five craft grades, median; rigor the lower of the source reader and the academic; overall the lower of the two. Not yet tried on a text; no script computes it. Try 4 (https://claude.ai/code/session_01JMNsSBaAbDDYjv9jihTu8c) is on hold until Mark says go.
 
 - Start try 4 of the Scattered Households if not yet started (Mark's words above, quoted in its first message).
 - Open-Gaps 490: where a charge left out goes (cards are not touched); whether release updates brief-linked card fields; recording sample-first and the person voice; whether Kit 3 is locked.
