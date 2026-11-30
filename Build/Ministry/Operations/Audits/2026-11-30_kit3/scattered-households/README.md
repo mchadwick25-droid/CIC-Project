@@ -4,7 +4,7 @@ Coordinator thread: Sonnet 5.5, started 2026-11-30. Branch `claude/kit3-scattere
 
 ## Step
 
-Step 2, gap check, running (Opus). Next: step 3 outline (Opus), then Stop 1.
+Step 3, outline (Opus), running. Gap check done (`Packet.md`, coordinator spot-checked 1 Clement 55 and Justin 67 lines). Next: Stop 1.
 
 ## Mark's words
 
