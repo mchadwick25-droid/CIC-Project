@@ -129,7 +129,7 @@ Each beat gives what happens, why, the explain-it line for anything named, its r
 **Beat 3. In the same reign: a prisoner on the road, and the churches answer.**
 - Ignatius, bishop of Antioch in Syria, was taken through Asia in chains, "bound for the name" of Christ (M4; told on `ignatius-of-antioch`; **GAP G8**, anf01 4793–4794, D). One clause only; the journey is his brief's.
 - What he said to the churches: each should act as one with its bishop, its elders and its deacons (told on `ignatius-of-antioch`; a mention carrying substance; **GAP G4**, anf01 5851–5856, 8274–8276, D). How widely churches followed his pattern: C.
-- To Polycarp, Smyrna's bishop (**GAP G5**, anf01 8532–8534, D): let widows not be neglected; meet often; "seek after all by name"; do not despise slaves (C9; anf01 8681–8699, D). Tie T6 (here or his brief); recommended here.
+- To Polycarp, Smyrna's bishop (**GAP G5**, anf01 8534–8536, D): let widows not be neglected; meet often; "seek after all by name"; do not despise slaves (C9; anf01 8681–8699, D). Tie T6 (here or his brief); recommended here.
 - Optional clause (tie T5): he greeted Smyrna's households, wives and children (H8; anf01 8503–8504, D), keeping the names to the register.
 - He asked that churches send messengers, or letters, to Antioch (H6; anf01 8854–8863, D).
 - Philippi had escorted "those who were bound in chains" (H4; anf01 3241–3246, D).
@@ -315,7 +315,7 @@ The packet carries the story's "stay one" half fully. The "who leads" half is th
 - **G1.** Rome's letter, chapter 44: the apostles "knew … there would be strife on account of the office"; approved men to succeed them; men appointed "with the consent of the whole Church" who "blamelessly served" cannot "be justly dismissed" (anf01 1916–1935, D). Carries Beat 1's argument. Without it Beat 1 still turns, on B3 and the "blamelessly" praise, but the question's own source line is lost.
 - **G3.** Rome's letter, chapter 54: the plea, "I will depart … only let the flock of Christ live on terms of peace with the presbyters set over it" (anf01 2229–2236, D). Ties C6 to the quarrel. Without it C6 stands as an example of how Rome's members lived, and the plea is not told.
 - **G4.** Ignatius on bishop, elders and deacons (anf01 5851–5856, Magnesians 6; anf01 8274–8276, Smyrnaeans 8; D). For the mention in Beat 3. Told on `ignatius-of-antioch`, but the mention needs its line.
-- **G5.** Ignatius calls Polycarp "Bishop of the Church of the Smyrnæans" (anf01 8532–8534, D). For Polycarp's role.
+- **G5.** (Lines corrected by the gap-check hand.) Ignatius calls Polycarp "Bishop of the Church of the Smyrnæans" (anf01 8534–8536, D). For Polycarp's role.
 - **G6.** Eusebius: Dionysius "appointed bishop of the church in Corinth", who wrote to churches "in foreign lands" (npnf201 24959–24962, D). For Dionysius's role.
 - **G8.** Ignatius "bound for the name [of Christ]" (anf01 4793–4794, D; the bracket is the translator's). For the mention.
 - Not proposed, on purpose: the Didache's "appoint for yourselves bishops and deacons" (anf07 13112–13116) would stretch the one manual over the leadership question; Justin's own rule that only the washed share the meal (anf01 16447–16450) would invite merging the two opening sources.
