@@ -6,7 +6,7 @@ Two earlier drafts failed: one lost plain modern English, the next was too simpl
 
 ## Step
 
-Step 8: Stop 2 form published, https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. Waiting on Mark: order (bar 13 against K10), two optional restorations (Smyrna household greeting, Rome's prayer), a gloss for "buy afflicted souls", an ending link, and approve. Draft: `brief.txt`, 671 words. Review: round 1 (two substantial, one minor, all fixed; planted fault caught), round 2 recheck cleared. Blind comparison: new B, old C, new clearly better. Formal grade.py letter not run. Script results and blind readings in this folder.
+Step 8: Stop 2 form republished (version 2), https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP. Draft `brief.txt` now 751 words (Mark dropped the 675 cap for this brief: "lets drop the 675 cap, it is a target"; the kit file is unchanged, scope question for the Kit open). Leadership thread rewritten from the sources on Mark's direction. Reviews: round 1, round 2 recheck, round 3 recheck (leadership); three rounds, the cap. Waiting on Mark: order (bar 13 against K10), Smyrna greeting, Rome's prayer, gloss for "buy afflicted souls", ending link, approve. Formal grade.py letter not run; blind comparison: new B, old C.
 
 ## Mark's words (verbatim)
 
@@ -14,6 +14,8 @@ Step 8: Stop 2 form published, https://claude.ai/artifact/RRHobLNtm7WDe8dXBPjoVP
 - K22: "Can we use the two to build a fuller picture of worship as partners not separate acviuntd" (sic)
 - K31: "What I didn't see wassnything on church structure"; "What about elders"; "Yes a, but not settled"
 - "Let's try again starting with my answers"
+- Stop 2: "the elders, are fine, but you didnt talk about bishops and deacons, I want you representing the sources view on leadership, not an assumption of elders"
+- Stop 2: "lets drop the 675 cap, it is a target"
 
 ## Stop 1 answers that stand
 
@@ -27,4 +29,4 @@ K1-K30 as recommended, K10 early. K12 in. K18 out. K21 to `greek-apologists-seco
 
 ## Cost and context
 
-Coordinator context so far: about 110,000 tokens. Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
+Coordinator context so far: about 150,000 tokens. Opus hands: outline finished (about 224,000 tokens). No metered or paid calls made. Hand over at 200,000.
