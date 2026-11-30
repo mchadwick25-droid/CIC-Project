@@ -6,6 +6,7 @@ Kit 3 is for redoing the era 1 briefs Mark picks, one brief at a time. It is in 
 
 ## What a brief leads with
 
+- **The story's question** (comes first): one question the listener follows from the opening to the end, which the story opens, turns and resolves (extends Part 1, "Keep the story's own question alive"). The priorities, flavor and opening serve it. Material is chosen and ordered for it, never one beat per source; a source is heard inside the story it serves, not as its own stop. Tension that carries the question is part of the story.
 - **Priorities.** Tell, as the sources allow: what they believed; how they lived it (worship, prayer, care for the poor, hospitality, service, how they met death); what they taught; what they sacrificed; what they challenged and what challenged them. These are priorities, not sections. The sources set the weight and the order; never fill a part to complete a pattern.
 - **Flavor.** Tell the subject as it saw itself: its images, convictions and own words in quotes. The narrator keeps the Brief Kit's plain modern English throughout; flavor never means old or elevated wording.
 - **Opening** (changes Part 1, In a narrated story, first line): the moment leans positive, a moment of faith, worship, care or courage. A hard moment that defines the subject still counts. Mark chooses it at Stop 1.
@@ -27,12 +28,13 @@ Kit 3 is for redoing the era 1 briefs Mark picks, one brief at a time. It is in 
 - **16 Its own voice:** includes flavor; old or elevated wording in the narrator's voice is a fault.
 - **18 Names:** judged by Names, above.
 - **27 Card:** does not apply.
-- **28 Not darkened, not spun** (new): conflict or suffering given more weight than the record gives it beside faith and life; or one side's view carried forward, the subject's own included.
+- **14 A story:** also a run of sources, each reported for what it says, with no question followed through time. A listener's finding under 14 stands unless the reviewer shows the question in the text; no other rule overrules it.
+- **28 Not darkened, not spun** (new): conflict or suffering given more weight than the record gives it beside faith and life; or one side's view carried forward, the subject's own included. Tension that carries the story's question is not darkening.
 - **29 Life gathered** (new): a heart set before the gap check gathered how they lived.
 
 ## Changes to Part 2, the outline
 
-Added fields: **How they lived** (from the gap check, with lines); **Told elsewhere** (each shared event and its home); **Charges left out** (each with its source's purpose); **Sent to the register**. **Openings** gives two or three candidates. **Names** gives each person's name and role.
+Added fields: **The story's question**, first (the question, how it opens, turns and resolves, and the beats that carry it); **How they lived** (from the gap check, with lines); **Told elsewhere** (each shared event and its home); **Charges left out** (each with its source's purpose); **Sent to the register**. **Openings** gives two or three candidates. **Names** gives each person's name and role.
 
 ## The steps
 
@@ -41,7 +43,7 @@ Each brief has its own thread. Sonnet coordinates; Opus researches, writes, revi
 1. Start (coordinator).
 2. Gap check (Opus), writing `Packet.md`.
 3. Outline (Opus).
-4. **Stop 1**, as forms, one question at a time: first in or out, then the opening.
+4. **Stop 1**, as forms, one question at a time: first the story's question, then in or out, then the opening.
 5. Write (Opus), with a self-check.
 6. Scripts, the blind second readings, the grade's readers and the listener panel (coordinator).
 7. Review (Opus), with the writer as reviser.
