@@ -196,3 +196,18 @@ Mark, 2026-11-30, after the formal grade. Applied by the Opus reviser. Each chan
 - **Words:** 882 (`wc -w`), about 5 minutes 53 seconds. Was 827. The essence is complete at word 138.
 - **Scores:** `profile_readability` passes (grade 8.5, names out 8.1, reading ease names out 70.3, longest sentence 30). `engine/m1/fk.py` with the closing-quote miscount corrected (46 sentences): persons left out, grade 8.29, Reading Ease 69.1; persons and places left out, 8.01 and 70.1; names in, 8.64 and 67.3. Uncorrected, persons and places out gives 7.86, the same artefact as before.
 - `tools/check_brief_craft.py`: 0 to look at. `tools/check_spelling.py`: 0.
+
+## Structural pass (Mark: "do the structural pass and re-run the grade")
+
+Mark, 2026-11-30, after the second grade and the listener panel. Applied by the Opus reviser. Each change, old and new, with its source lines, and the order change as a list: `grade/post-apostolic-house-church/Revision.md`. The 882-word brief before this pass is `brief.v2.txt`.
+
+- **Changed:** the beats now run forward in time: opening, who they were, the manual, Rome's letter, Hermas, Ignatius and Polycarp, Pliny and Justin (still partners, K22), and the Dionysius ending. "Now go back in time." is removed, and the outline's bar 13 exception is retired in its header, quoting Mark. Hermas and the Shepherd are introduced once, at the bishops line in paragraph 2; his later paragraph opens "In one vision, Hermas is told". Review 2's three blocking changes are applied word for word, and Clement leaves the brief (change order 1 in `Outline.md`). The opening's overstatement is replaced: "churches were scattered from Antioch in Syria, through Asia Minor and Greece, to Rome." The outline's beats are renumbered and moved, with five Do not say lines added (review 2's three, Hermas told once, and the overstatement) and three updated (the time-word line and the two Clement lines).
+- **Words:** 864 (`wc -w`), about 5 minutes 46 seconds. Was 882. The essence is complete at word 146.
+- **Scores:** `profile_readability` passes (grade 8.7, names out 8.4, reading ease names out 69.2, longest sentence 31). `engine/m1/fk.py`, 45 sentences: persons left out, grade 8.54, Reading Ease 68.0; persons and places left out, 8.44 and 68.8; names in, 8.72 and 66.7. No closing-quote miscount remains, because the brief no longer ends on a quote.
+- `tools/check_brief_craft.py`: 0 to look at. `tools/check_spelling.py`: 0.
+- **Could not settle:**
+  1. **Hermas's place.** Mark's order puts Hermas between Rome's letter ("near the end of the first century") and Ignatius. No word dates him, but a listener may still take the order itself as a date. The outline bars only time words, so this passes, and I note it for the grade.
+  2. **Essence timing.** Introducing Hermas in paragraph 2 moves the end of the essence from word 138 to 146. That is still inside bar 11's "about 150", but close to it.
+  3. **Clement.** His removal from Names is a change order for Mark to confirm. With it, the brief quotes four short phrases instead of five. The three quotes stand.
+  4. **The Pliny and Justin time entry** is still the emperors they wrote to ("wrote to the emperor Trajan", "to the emperor Antoninus Pius"), as Setting gives it. I added no "second century", since Setting does not list it.
+  5. The panel's other points (Pliny's verdict and executions, "guest", "servers", "gentle men", "it reports") and review 2's optional notes were not taken, because they fall outside the ordered changes.
