@@ -6925,3 +6925,12 @@ Lines changed, all under `Brief-Kit/`:
 3. This replaces the Brief Kit's grade readers and `grade_whole.py` for Kit 3 briefs, and it replaces "a listener panel of five, before the review, not scored" (2026-11-30) as to scoring: the panel now gives the grade. The reviewer still has no part in the grade.
 4. This governs the next Kit 3 brief on. The coordinator records the median and the lower-of-two by hand until a script does it. The Scattered Households, try 4, restarts only on Mark's word.
 
+## 2026-12-01 — Kit 3 is frozen until a brief completes under it; try 4 finishes, then an audit (Mark)
+
+**Why.** Mark, on the day's Kit 3 work: "we spent the day rebuilding the kit to be better and more positive and everything is failing and not disciplined to the kit, CLAUDE.md or the rigor snd craft". Kit 3 changed about eight times on 2026-11-30 and no brief has finished under any one version. Try 4's coordinator confirmed it gave the writer and outline hands inputs their cards do not list, and checked the draft against Mark's notes, not the bar. Options: freeze the kit, finish try 4, audit; stop try 4 and audit first; step back to the Brief Kit.
+
+**Decided (Mark, 2026-12-01).** Freeze the kit, finish try 4, audit.
+
+1. No change to Kit 3 (`Kit-3/Kit.md` and `Kit-3/roles/`) until a brief completes under it, except by a named change order in Mark's words.
+2. Try 4's writer finishes. No step 6 script, panel, source reader or review runs until a fresh Opus hand has audited the draft and the thread's process against Kit 3, `CLAUDE.md`, rigor and craft, and Mark has the result.
+
