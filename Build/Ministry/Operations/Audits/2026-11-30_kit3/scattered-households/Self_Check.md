@@ -1,0 +1,39 @@
+# Self-check: Scattered Households, Kit 3 try 4 draft
+
+Opus writer, 2026-12-01. Read: Brief Kit Part 1 and bar, `kinds/tradition.md`, `Kit-3/Kit.md`, `Kit-3/Choices.md`, this folder's `Outline.md` (with "Stop 1 decided") and `Packet.md`, and the Ephrem sample (ordinary tier, craft only). The three quotes were checked word for word in `cic/texts/` (anf07 12966–12970; anf01 16496–16497 and grc 1756–1757; npnf201 25114–25117), along with the lines behind the messengers (anf01 2395–2398), Philippi (anf01 3241–3246) and Hermas (anf02 1024–1026, 4946–4953).
+
+Length: 1,048 words, about 7 minutes at 150 a minute. Reading level, names left out (engine/m7/readability.py): grade 9.6, reading ease 70.1. `tools/check_tree_overlap.py`: no reused quote. Its one flag, "Knowing" against the tree's "Unknowing", is a false match on an ordinary word.
+
+## Lines I could not settle
+
+1. **Length.** At 1,048 words the draft runs about 50% over the outline's target of about 700. The cap is dropped ("it is a target"), but the panel heard the shorter text as stronger. The overrun comes from the In items themselves: the outline's count of about 700 for all 19 underestimates them. I dropped Cut first items 2 (Rome's prayer), 3 ("buy afflicted souls"), 5 (the Smyrna greeting) and 6 (Philippi's escort), in order, because the draft did not flow with them. I kept 1 (the reason for Sunday), because it is one of the few lines of belief, and 4 (Grapte), because she is the one ordinary believer named and the kind kit's trap warns against telling only leaders. Further cuts would take In items. That is Mark's call.
+2. **"after years that left few of the churches' own words"** (paragraph 4). The story's question, as Mark reworded it, says the gap from about 70 to 100 is "told plainly where the sources go quiet". No packet row holds a line for the gap, and the Do not say list bars absence claims ("tell what the sources give"). I kept it to one clause inside the Corinth sentence. If the reviewer reads it as an absence claim, the fix is to strike the clause.
+3. **"the old center"** (in the question). Read as Jerusalem and its fall in 70. That is not a packet row and not on the in/out list, so the brief does not mention it. Named here as an item the question points to that is out. Not added.
+4. **The earlier letter tied to the quarrel** (paragraph 8): "His church still drew advice, he wrote, from the earlier letter Rome had sent them in the quarrel over their elders." Dionysius says only "the former epistle, which was written to us through Clement". The tie to the quarrel letter rests on Eusebius (npnf201 25109–25110, "Clement's epistle to the Corinthians"), who is named in the same paragraph. "Still drew" rests on "shall always be able to draw advice … as also from the former epistle" together with Eusebius's "the custom from the beginning to read it in the church". The outline's Connection field asks for this tie to be plain.
+5. **"For the next hundred years"** (paragraph 1): the outline's round span (WA), from Rome's letter to Dionysius. No year is given.
+6. **"He was no friend to them"** (paragraph 5): credits Pliny as a hostile outsider, as Who tells it requires. A reviewer could read it as the narrator's judgment. A fallback is "He wrote as their judge".
+7. **"strife over the office of bishop"** (paragraph 4): the print gives "the office … of the episcopate" (anf01 1916–1918). "Provided for other approved men to follow them" renders "gave instructions", whose sense the translator's own note calls disputed (G1). Every rendering in that note still makes provision for successors, so the plain sense holds.
+8. **"made sure by his resurrection"**: in B3 it is the apostles who were "fully assured by the resurrection". The clause sits after "the apostles from Christ" and could be heard as applying to Christ. If the listener finding comes, the fix is "the apostles from Christ, who were made sure by his resurrection".
+9. **Hermas, "teach"** for "admonish": the outline's wording ("a woman named Grapte, who would teach the widows and orphans").
+10. **Sentence length.** Four sentences run 31 to 34 words: the newcomer chain, the Corinth opener, the noble-minded plea, and Polycarp's charge to the elders. Each is a chain of events, so I left them, as Part 1 allows.
+
+No item outside the settled in/out list was added.
+
+## The question each paragraph carries forward
+
+The story's question: when the apostles and the old center were gone, who would lead the scattered churches, and what kept them one?
+
+1. **Context and challenge (opening and essence).** It opens the question: with the apostles gone, who leads, and what keeps scattered churches one? It names the three answers the story will show: the table, letters and messengers, and gifts.
+2. **The Didache's bread prayer.** It carries the hope of the "one" half: a prayer that the scattered be gathered into one, and a rule for who belongs at the table. It leaves open whether the hope will hold.
+3. **Justin: newcomer and Sunday.** It carries how "one" was lived each week: a newcomer led into the gathering, everyone in one place, a share carried to the absent, gifts for those in need. "We always keep together" states the hope that the next three paragraphs test. It also gives the first leaders seen at work: the one who presides, and the deacons.
+4. **Corinth and Rome's letter.** The first turn, from inside: who leads? A church removes its elders. Another city writes, argues an order handed down from the apostles, begs for peace, and sends messengers. It leaves open whether the bond between cities will hold.
+5. **Pliny.** The second turn, from outside: the state presses on the table itself. The meal stops, and two women who served are tortured. Can "one" survive pressure from outside?
+6. **Ignatius and Polycarp.** The third turn: a bishop in chains holds churches together by letters and messengers. Leadership is told in his terms (bishop, elders, deacons) and shown as care (widows, every member "by name", the sick, the poor). It answers part of "what kept them one" and keeps "who leads" open, in the sources' own varied terms.
+7. **Hermas at Rome.** It starts the resolution. Inside the church that wrote to Corinth, the leaders' work is elders who preside, and bishops who shelter and protect. It sets up Rome as the church whose gifts the ending thanks.
+8. **Dionysius at Corinth (ending).** The resolution. The church of the quarrel thanks Rome for gifts sent to churches everywhere, still draws on the old letter, and reads the new one in Lord's-day worship. What kept them one: letters, messengers, gifts and a shared worship. The record names bishops, elders and deacons and does not settle one pattern, and neither does the brief.
+
+## Where belief, life and challenge are carried
+
+- **Belief:** carried mainly by paragraph 4 (Christ sent by God, the apostles by Christ, made sure by the resurrection) and paragraph 3 (Sunday kept because God made the world and Christ rose on it). It is also threaded through paragraph 2 (a church gathered into God's kingdom), paragraph 5 (a hymn to Christ "as to a god", and the oath against wrongdoing) and paragraph 6 (the bishop presiding in the place of God).
+- **Life (how they lived it):** carried by paragraph 3 (baptism, Sunday worship, the share to the absent, the collection) and paragraph 6 (care for widows, slaves, the sick, the orphan and the poor). Supported by paragraph 2 (the table), paragraph 7 (hospitality and protection of widows), paragraph 8 (gifts to churches and to Christians in the mines) and paragraph 4 (members who sold themselves to feed others).
+- **Challenge and contention:** carried by paragraph 4 (the quarrel over leaders at Corinth, credited to Rome's letter as the only side), paragraph 5 (the ban, the meal given up, the torture of two women) and paragraph 6 (a bishop in chains).
