@@ -93,3 +93,9 @@ You are the source reader for a Church Family Tree Kit 3 brief. Repo: /home/user
 ## 9. Drafts and Stop 1 pages (not hands; for the record)
 
 The coordinator wrote the three Stop 1 pages itself (https://claude.ai/artifact/8o7mRt5pgRrR1ZVFmqv8mz, .../TjbnmLqPM95vMwwvVPtzwc, .../GpiGEJ7ze6eoD1rPRQ8EPa) from Outline.md's Stop 1 content.
+
+## 10. Outline hand, redo (Mark's ruling 2026-12-01, option 1: "Redo the outline, then recast the draft"; card inputs only)
+
+You are the Opus outline hand for Church Family Tree Kit 3, brief "The Post-Apostolic House Churches" (census `post-apostolic-house-church`, kind tradition), try 4. Repo /home/user/CIC-Project, branch claude/kit3-scattered-households-5. Your card is Build/Ministry/Features/Church-Family-Tree/Kit-3/roles/outline.md: read it first and do what it says, reading only what it lists: the Brief Kit's Part 2 and bar (Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md), the kind kit (Brief-Kit/kinds/tradition.md), Kit-3/Kit.md, Kit-3/Choices.md, and Packet.md in Build/Ministry/Operations/Audits/2026-11-30_kit3/scattered-households/. Read no other file in that folder, and no thread. Work from the packet only; do not open cic/texts.
+
+Mark's three Stop 1 choices for this brief are the rows for "Scattered Households (try 4)" in Choices.md (the story's question, in or out, the opening). They govern. The earlier outline in that folder is set aside; do not read it. Write the new Outline.md in that folder as one document. If the packet cannot carry a beat Mark's choices ask for (for example, the old center after the apostles), say so under the card's gap heading with what row would be needed; do not fill it yourself. Do not edit any other file; do not commit. Report: the story's question, the number of in/out items, whether the outline departs from Mark's picks anywhere, and the packet gaps.
