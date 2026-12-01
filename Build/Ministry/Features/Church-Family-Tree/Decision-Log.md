@@ -6934,3 +6934,13 @@ Lines changed, all under `Brief-Kit/`:
 1. No change to Kit 3 (`Kit-3/Kit.md` and `Kit-3/roles/`) until a brief completes under it, except by a named change order in Mark's words.
 2. Try 4's writer finishes. No step 6 script, panel, source reader or review runs until a fresh Opus hand has audited the draft and the thread's process against Kit 3, `CLAUDE.md`, rigor and craft, and Mark has the result.
 
+## 2026-12-01 — Kit 3 is cancelled; the era 1 redo starts over (Mark)
+
+**Why.** After the audit of the Scattered Households, try 4 (`Build/Ministry/Operations/Audits/2026-12-01_kit3-try4-audit/Try4_Audit.md`: draft not ready, process not clean) and his choice to redo the outline and recast the draft, Mark: "ok this is not working at all, the quality and process is not going to improve, we need to can the whole kit 3 and start over. archive this and other threads that are about kit 3."
+
+**Decided (Mark, 2026-12-01).** The same words.
+
+1. Kit 3 is cancelled: `Kit-3/`, its rulings from "Kit 3: the era 1 redo, one brief at a time" (2026-11-30) through "the five listeners give the grade" (2026-11-30), and the freeze entry of 2026-12-01. Nothing in `Kit-3/` is deleted; moving it to `Archive/` waits for his word.
+2. The Kit 3 threads are archived: the project manager (10), the blind comparison, tries 3 and 4 of the Scattered Households, and this project manager (12). Branches `claude/kit3-scattered-households-4`, `claude/kit3-scattered-households-5` and `claude/kit3-sh4-blind-grade` are not merged.
+3. What "start over" means (which kit and process the era 1 redo runs on, and what happens to the published briefs meanwhile) is not decided. It is Mark's to set in the next project manager's first conversation with him.
+
