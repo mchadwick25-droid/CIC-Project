@@ -61,3 +61,7 @@ What would make me distrust it:
 ## 8. Would you have listened to the end?
 
 Yes, as a specialist: each paragraph is a text I know, and most are rendered faithfully. As a general listener, probably not past Ignatius. Once each paragraph turns out to be the next document, there is no reason to wait for the end.
+
+## 9. Does your retelling match the through-line?
+
+Partly. The table, the care for the needy and the letters between churches match. But the brief never made "households" heard, so the house-church core of the through-line didn't reach me.
