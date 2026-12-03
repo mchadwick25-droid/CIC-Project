@@ -6944,3 +6944,33 @@ Lines changed, all under `Brief-Kit/`:
 2. The Kit 3 threads are archived: the project manager (10), the blind comparison, tries 3 and 4 of the Scattered Households, and this project manager (12). Branches `claude/kit3-scattered-households-4`, `claude/kit3-scattered-households-5` and `claude/kit3-sh4-blind-grade` are not merged.
 3. What "start over" means (which kit and process the era 1 redo runs on, and what happens to the published briefs meanwhile) is not decided. It is Mark's to set in the next project manager's first conversation with him.
 
+
+## 2026-12-03 — The brief engine: one design from the ground up (Mark)
+
+**Why.** Mark: "we had some good writing quality on kit 1 and 2, but wrong focus, being more dark and dramatic"; Kit 3 "seemed to go in the right direction, but the writing quality went bad"; "i want to build on the best of what we have done, but also from the ground up in a straight forward system, not fix on fix or rule on rule". A read of the three kits, the try 4 audit and the drafts found (https://claude.ai/artifact/9fyz7wrEbTL9LToiTM2kFz): the Brief Kit defines a story's question as "the risk, quarrel or choice", so conflict leads by design; the tradition brief never had a working form, and the published Scattered Households has the same run-of-documents fault as the Kit 3 drafts; Kit 3 chose content as a list, stacked rules on rules and had no single author. Two outside reads informed the design: an Opus review of the through-lines against the five audiences and public-history practice, and a comparison with twelve entries from reference works (Britannica, the BBC and three others refused automated access). An Opus scan of 28 top-graded pieces found none ready to be a model; person and story have a working form, council and river half of one, movement and era none.
+
+**Decided (Mark, 2026-12-03).** "converged, auto mode", on the design at https://claude.ai/artifact/UTSWdub2tiSKgQ1mTQu9us; then, on the drafted pages (https://claude.ai/artifact/XGjvACs8Cb4fua9RmK5mGg), "yes, run the independent check and put it in the repo". The engine is at `Build/Ministry/Features/Church-Family-Tree/Brief-Engine/`. Each ruling, in his words, with where it lives:
+
+1. The spine: "i think c then b and d". A one-page story plan before writing, then a model brief for each kind, then story and evidence kept apart. Lives: `steps/plan.md`, `models/`, `steps/write.md`.
+2. The through-line: "2, what they held to and what tested it for traditions (and could we add what forces intitiated if there is evedense)"; "for person, what they taught or wrote"; "era, add what what happening outside the church"; "river is one brief broken into 10"; then, after the Opus review and the comparison, "accept the table with these additions". Lives: `Standard.md`, The through-line; each file in `shapes/`.
+3. Balance: "2, life leads and hardship where it defines them". Lives: `Standard.md`, Life leads; `steps/research.md`, the tallies; `steps/source-check.md`, tests 8 and 9.
+4. Mark's stop on a plan: "3, every plan at first then by exception". Lives: `steps/coordinator.md`, The order.
+5. The hands: "1, one author checked by others". Lives: `steps/coordinator.md`; `steps/write.md`, Mend.
+6. Passing: "1 now, then add 3 once we have models". Two plain checks and no letter grade; the unlabeled side-by-side once a kind has its model. Lives: `steps/coordinator.md`, When a brief passes; `steps/listeners.md`; `steps/compare.md`.
+7. What each hand reads: "1, one page for the author, separate pages for checkers". Lives: `README.md`.
+8. The models: "3, repair where a form works, build new where none does". Person, story and council are repaired from John Wesley, the Martyrdom of Polycarp and the councils of 251; movement, era and river are built new. The first model: "1, the scattered households".
+9. Evidence: "1, keep the rule and add an evidence record". The Brief Kit's rule on when a witness is named aloud stands. Lives: `Standard.md`, Only what the sources hold; `templates/Evidence.md`.
+10. Sentences: "3, what the best briefs do". An average of 14 to 18 words, most under 25, one up to 30 for a chain of events, none past 30. Lives: `Standard.md`, Plain words; `checks/check_brief.py`.
+11. Who runs what: "2, fable authors the six models, opus the rest". Lives: `steps/coordinator.md`.
+12. Stopping: "1, a limit on mends and a trace line". Lives: `steps/coordinator.md`, Limits.
+13. The old kits: "1, build the engine whole and retire in two steps but after we know the new engine works and we have not lost anything". Nothing in `Brief-Kit/`, `Stage-Two-Kit/` or `Kit-3/` moves until the Scattered Households model has passed and Mark has signed off a carry-over table. Until then the Brief Kit still governs any fix to a live text.
+14. Live briefs: "1, everything stays live until its replacement is ready".
+15. Movement and person: "what i did like about 3 was how it seperated tradition and person story". Lives: `shapes/movement.md`; `steps/research.md`, step 8; `steps/plan.md`, step 5.
+16. Structure: "yes, accept the structure with these limits". One home per rule; word limits of 400 (`README.md`), 600 (`Standard.md`), 300 (a shape) and 400 (a step), held by `checks/check_pages.py`; only Mark changes a limit. Lives: `README.md`, Changing the engine.
+17. The card: "the card is not touched by the engine, but any information that is not on the card should be put in a seperate document to have a card writer integrate what is important". Lives: `templates/Card-Handover.md`; `steps/write.md`.
+18. Length: the ruling "The kits take length as a pressure, not a cap" (2026-11-30) stands. Lives: `steps/plan.md`; each shape's Length.
+19. Real listeners for the six models: "2". Lives: `steps/listeners.md`, The models.
+
+The independent Opus check of the drafted pages gave fourteen findings. Each was mended in the page it named before this entry. The mends that add to what Mark read: a brief's own check script (`checks/check_brief.py`); a fresh hand, not the coordinator, makes the planted-detail copy; each listener answers a ninth question, whether its retelling matches the through-line, so the coordinator counts answers and judges nothing; a river has one research file and one plan, and each part is written and checked as a brief of its own; rows rated Dominant Modern Reconstruction or Inferential-Thin are listed apart, not for the brief, as the Brief Kit had it.
+
+`CLAUDE.md` is not changed. Open items are Open-Gaps 491.

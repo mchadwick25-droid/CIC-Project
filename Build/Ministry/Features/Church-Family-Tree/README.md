@@ -15,6 +15,8 @@ Who or council text is written until he approves it.
 
 - **`Decision-Log.md`** — every ruling, with its reasoning. Start here.
 - **`Open-Gaps.md`** — known gaps and open items, numbered and append-only.
+- **`Brief-Engine/`** — how every narrated brief is made and checked, from 2026-12-03. Start with its `README.md`.
+- **`Lessons.md`** — the engine's running list of findings, ruled on by batch.
 - **`Launch-Prompts/CFT_Build_Launch_2026-11-06.md`** — the prompt that starts the build
   thread, with the build steps in order.
 
