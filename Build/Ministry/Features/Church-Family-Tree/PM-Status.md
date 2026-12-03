@@ -4,6 +4,14 @@ Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 ## Now
 
+- **The brief engine's first run failed** (Mark, 2026-12-03: "stop, this attempt is a fail"; "the failure what all three rigor, craft and accessability"). See the Decision-Log entry "The brief engine's first run is a fail" and `Build/Ministry/Operations/Audits/2026-12-03_brief-engine-first-run/Lessons_Learned.md`.
+- `Brief-Engine/` is in the repo and nothing uses it. Do not run a brief on it.
+- Mark: "we will start over again. kit 1 and 2 did better, i want to know why". That question is open.
+- The Brief Kit, the Stage Two Kit and Kit 3 are untouched and are not retired. The Brief Kit still governs any fix to a live text. Every live brief and recording stays up.
+- Open items: Open-Gaps 491 and 492.
+
+## Earlier status, 2026-12-03 (the engine at its start)
+
 - **The brief engine is in the repo** at `Brief-Engine/` (Decision-Log, "The brief engine: one design from the ground up", 2026-12-03). It answers the open question of 2026-12-01, what "start over" means. Start with `Brief-Engine/README.md`.
 - **Next:** the Scattered Households model. The existing research is sorted by home (community, person, episode) to `Brief-Engine/templates/Research.md`; a Fable author writes the one-page plan; the plan is Mark's first stop.
 - The Brief Kit, the Stage Two Kit and Kit 3 are untouched and are not retired. The Brief Kit still governs any fix to a live text. Every live brief and recording stays up until replaced.

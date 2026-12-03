@@ -6974,3 +6974,16 @@ Lines changed, all under `Brief-Kit/`:
 The independent Opus check of the drafted pages gave fourteen findings. Each was mended in the page it named before this entry. The mends that add to what Mark read: a brief's own check script (`checks/check_brief.py`); a fresh hand, not the coordinator, makes the planted-detail copy; each listener answers a ninth question, whether its retelling matches the through-line, so the coordinator counts answers and judges nothing; a river has one research file and one plan, and each part is written and checked as a brief of its own; rows rated Dominant Modern Reconstruction or Inferential-Thin are listed apart, not for the brief, as the Brief Kit had it.
 
 `CLAUDE.md` is not changed. Open items are Open-Gaps 491.
+
+## 2026-12-03 — The brief engine's first run is a fail; start over again (Mark)
+
+The first run on `Brief-Engine/`, the Scattered Households, was stopped after its one mend. Mark's words, in order:
+
+- "no this is not working, and this little fix is fixing a singl problem, where the entire engine is wrong"
+- "its about rigor, you did not hold rigor and that is a fatal fail"
+- "stop, this attempt is a fail, if you don't know what rigor is after a dozen attempts it means you have no idea what your doing"
+- "the failure what all three rigor, craft and accessability"
+- "file this for lessons learned and we will start over again. kit 1 and 2 did better, i want to know why"
+
+No brief runs on `Brief-Engine/`. Nothing live changed and no kit is retired. The lessons are in `Build/Ministry/Operations/Audits/2026-12-03_brief-engine-first-run/Lessons_Learned.md`; open items in Open-Gaps 492.
+
