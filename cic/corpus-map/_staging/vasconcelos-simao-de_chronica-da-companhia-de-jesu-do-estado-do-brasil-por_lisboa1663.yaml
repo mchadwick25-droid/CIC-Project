@@ -1,0 +1,15 @@
+source_file: vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663.txt
+assignments:
+- row_id: vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663--chronica-da-companhia-de-jesu-do-estado-do-brasil-tomo-primeiro
+  work: Chronica da Companhia de Jesu do Estado do Brasil, Tomo primeiro (Lisbon, 1663)
+  author: vasconcelos-simao-de
+  locus: the Chronica proper, Books I-IV, from file line 20544 (host line 20532) to about file line 74585
+    (host line 74573); the Noticias antecedentes before it (host lines 852-20500)
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: 'A Jesuit province historian writing in 1663, about a century after the events he tells: context
+    for the Brazil mission, not a first-hand witness; OCR fair, so a second witness (the 1865 reprint)
+    is wanted before quoting. Held ahead of S-82.'
+  language: por

@@ -1,0 +1,29 @@
+source_file: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667.txt
+assignments:
+- row_id: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667--china-illustrata-stele
+  work: China monumentis ... illustrata (Amsterdam, 1667, Latin)
+  author: kircher-athanasius
+  locus: Pars I, the interpretation of the Syro-Chinese monument (file line 759 to 10478, host lines 747-10466);
+    the verbal Latin interpretation at file line 7169
+  atlas_ids:
+  - china-mission-born-christianity
+  role: context
+  confidence: needs-ruling
+  note: 'Written in 1667, forty years after the finding, by a Jesuit in Rome who never saw the stone:
+    his reading of the stele and of the Jesuit mission it served, in Latin. A source of how the stele
+    was used, not of the mission''s first years. The OCR is fair, two columns interleaved, and quotes
+    need the page image.'
+  language: lat
+- row_id: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667--china-illustrata-church-of-the-east
+  work: China monumentis ... illustrata (Amsterdam, 1667, Latin)
+  author: kircher-athanasius
+  locus: 'Pars I: the Syriac inscription and names and the interpretation of the monument (file line 1613
+    to 10478, host lines 1601-10466)'
+  atlas_ids:
+  - the-church-of-the-east-on-the-silk-road
+  role: context
+  confidence: needs-ruling
+  note: A seventeenth-century Latin reading of the Church of the East's Tang-dynasty stele, written in
+    1667; context for how the monument was first understood. The OCR is fair and quotes need the page
+    image.
+  language: lat

@@ -1,0 +1,14 @@
+source_file: pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757.txt
+assignments:
+- row_id: pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757--relacao-abbreviada-da-republica
+  work: Relacao abbreviada da republica dos Jesuitas (Lisbon, 1757, the record's year)
+  author: pombal-marques-de
+  locus: the Relacao (file lines 78 to 1960); attached documents from file line 1962
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: context
+  confidence: needs-ruling
+  note: The Portuguese crown's printed manifesto against the Jesuits, giving its account of the war of
+    1754-56; a primary witness to the crown's case, not a neutral account, and the author is named only
+    by the record. OCR fair to poor; quotations need the page image. Held ahead of S-29.
+  language: por
