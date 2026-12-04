@@ -1,6 +1,7 @@
 source_file: boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt
 assignments:
-- work: Boverius, Les Annales des Frères Mineurs Capucins, tome I, French (1675)
+- row_id: boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675--boverius-les-annales-des-freres-mineurs-capucins-tome-i
+  work: Boverius, Les Annales des Frères Mineurs Capucins, tome I, French (1675)
   author: boverius
   locus: whole file
   atlas_ids:

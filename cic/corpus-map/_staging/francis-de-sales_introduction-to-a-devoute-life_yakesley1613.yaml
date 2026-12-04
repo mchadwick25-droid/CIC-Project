@@ -1,6 +1,7 @@
 source_file: francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt
 assignments:
-- work: Francis de Sales, An Introduction to a Devoute Life, English by I.Y. (1613)
+- row_id: francis-de-sales_introduction-to-a-devoute-life_yakesley1613--francis-de-sales-an-introduction-to-a-devoute-life-english
+  work: Francis de Sales, An Introduction to a Devoute Life, English by I.Y. (1613)
   author: francis-de-sales
   locus: whole file
   atlas_ids:

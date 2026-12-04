@@ -1,6 +1,7 @@
 source_file: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt
 assignments:
-- work: Keating, Eochair-sgiath an Aifrinn (Irish)
+- row_id: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898--keating-eochair-sgiath-an-aifrinn-irish
+  work: Keating, Eochair-sgiath an Aifrinn (Irish)
   author: keating
   locus: file lines 779-6835
   atlas_ids:

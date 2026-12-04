@@ -1,6 +1,7 @@
 source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
 assignments:
-- work: Trattato utilissimo del beneficio di Giesù Cristo crocifisso (1543)
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--trattato-utilissimo-del-beneficio-di-giesu-cristo-crocifisso
+  work: Trattato utilissimo del beneficio di Giesù Cristo crocifisso (1543)
   author: paladino
   locus: file lines 74-2276
   atlas_ids:
@@ -10,7 +11,8 @@ assignments:
   note: The Beneficio di Cristo (Venice, 1543), the book of the Italian evangelicals, in Italian. Primary
     original-language voice, OCR good. Held for S-52, a gap story.
   language: ita
-- work: Lettere di valdesiani (Colonna, Carnesecchi, Flaminio and others)
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--lettere-di-valdesiani-colonna-carnesecchi-flaminio-and
+  work: Lettere di valdesiani (Colonna, Carnesecchi, Flaminio and others)
   author: paladino
   locus: file lines 2281-4268
   atlas_ids:
@@ -19,7 +21,8 @@ assignments:
   confidence: needs-ruling
   note: Letters of Juan de Valdés's circle in Italian. Primary voices, OCR good. Held for S-52.
   language: ita
-- work: Bernardino Ochino, from the Prediche
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--bernardino-ochino-from-the-prediche
+  work: Bernardino Ochino, from the Prediche
   author: paladino
   locus: file lines 4273-10541
   atlas_ids:

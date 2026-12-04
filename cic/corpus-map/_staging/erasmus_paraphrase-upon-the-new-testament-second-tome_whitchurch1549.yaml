@@ -1,6 +1,7 @@
 source_file: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt
 assignments:
-- work: Erasmus, Paraphrase upon the New Testament, English, second tome (Epistles; Jud on Revelation)
+- row_id: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549--erasmus-paraphrase-upon-the-new-testament-english-second
+  work: Erasmus, Paraphrase upon the New Testament, English, second tome (Epistles; Jud on Revelation)
   author: erasmus
   locus: whole file
   atlas_ids:

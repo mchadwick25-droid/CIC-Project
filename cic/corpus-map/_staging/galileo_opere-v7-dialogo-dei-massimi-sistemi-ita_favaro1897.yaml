@@ -1,6 +1,7 @@
 source_file: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt
 assignments:
-- work: Galileo, Dialogo sopra i due massimi sistemi del mondo (1632)
+- row_id: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897--galileo-dialogo-sopra-i-due-massimi-sistemi-del-mondo-1632
+  work: Galileo, Dialogo sopra i due massimi sistemi del mondo (1632)
   author: galileo
   locus: file lines 1370-27997
   atlas_ids:

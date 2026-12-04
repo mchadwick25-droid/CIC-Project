@@ -1,6 +1,7 @@
 source_file: abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891.txt
 assignments:
-- work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book II: the works'
+- row_id: abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-ii-the-works
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book II: the works'
   author: abelly
   locus: Abelly's text, file lines 189-26442
   atlas_ids:

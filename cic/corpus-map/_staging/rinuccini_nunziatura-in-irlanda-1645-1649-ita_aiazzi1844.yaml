@@ -1,6 +1,7 @@
 source_file: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt
 assignments:
-- work: Rinuccini, Nunziatura in Irlanda (Italian)
+- row_id: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844--rinuccini-nunziatura-in-irlanda-italian
+  work: Rinuccini, Nunziatura in Irlanda (Italian)
   author: rinuccini
   locus: whole file
   atlas_ids:

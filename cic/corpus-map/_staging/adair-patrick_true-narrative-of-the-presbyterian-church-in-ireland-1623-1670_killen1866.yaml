@@ -1,6 +1,7 @@
 source_file: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt
 assignments:
-- work: Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland
+- row_id: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866--adair-a-true-narrative-1623-1670-stewart-history-of-the
+  work: Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland
   author: adair-patrick
   locus: whole file
   atlas_ids:

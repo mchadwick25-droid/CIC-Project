@@ -1,6 +1,7 @@
 source_file: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt
 assignments:
-- work: Valera, Los dos tratados del Papa i de la Misa (1588/1599)
+- row_id: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851--valera-los-dos-tratados-del-papa-i-de-la-misa-1588-1599
+  work: Valera, Los dos tratados del Papa i de la Misa (1588/1599)
   author: valera-cipriano
   locus: whole file
   atlas_ids:

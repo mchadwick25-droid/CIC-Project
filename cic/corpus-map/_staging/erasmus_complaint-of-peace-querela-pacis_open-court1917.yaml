@@ -1,6 +1,7 @@
 source_file: erasmus_complaint-of-peace-querela-pacis_open-court1917.txt
 assignments:
-- work: Erasmus, The Complaint of Peace (Querela pacis), English
+- row_id: erasmus_complaint-of-peace-querela-pacis_open-court1917--erasmus-the-complaint-of-peace-querela-pacis-english
+  work: Erasmus, The Complaint of Peace (Querela pacis), English
   author: erasmus
   locus: whole file
   atlas_ids:

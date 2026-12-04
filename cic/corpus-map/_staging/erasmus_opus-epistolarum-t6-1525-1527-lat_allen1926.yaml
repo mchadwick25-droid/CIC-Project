@@ -1,6 +1,7 @@
 source_file: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt
 assignments:
-- work: Erasmus, letters 1535-1801 (1525-1527)
+- row_id: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926--erasmus-letters-1535-1801-1525-1527
+  work: Erasmus, letters 1535-1801 (1525-1527)
   author: erasmus
   locus: whole file
   atlas_ids:

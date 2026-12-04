@@ -1,6 +1,7 @@
 source_file: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt
 assignments:
-- work: Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone, written by himself
+- row_id: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845--livingstone-a-brief-historical-relation-of-the-life-of-mr
+  work: Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone, written by himself
   author: tweedie
   locus: file lines 5429-8301
   atlas_ids:

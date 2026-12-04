@@ -1,6 +1,7 @@
 source_file: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt
 assignments:
-- work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
+- row_id: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567--gonsalvius-montanus-sanctae-inquisitionis-hispanicae-artes
+  work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
   author: gonsalvius-montanus
   locus: whole file
   atlas_ids:

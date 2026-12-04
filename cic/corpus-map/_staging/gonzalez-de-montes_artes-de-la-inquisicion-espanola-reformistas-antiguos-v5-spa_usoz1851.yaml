@@ -1,6 +1,7 @@
 source_file: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt
 assignments:
-- work: González de Montes, Artes de la Inquisición española (Spanish translation, 1851)
+- row_id: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851--gonzalez-de-montes-artes-de-la-inquisicion-espanola-spanish
+  work: González de Montes, Artes de la Inquisición española (Spanish translation, 1851)
   author: gonzalez-de-montes
   locus: the examples, file lines 7516-12912
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: vitoria_relectiones-theologicae-xii-lat_boyer1557.txt
 assignments:
-- work: Vitoria, Relectiones theologicae XII (1557)
+- row_id: vitoria_relectiones-theologicae-xii-lat_boyer1557--vitoria-relectiones-theologicae-xii-1557
+  work: Vitoria, Relectiones theologicae XII (1557)
   author: vitoria
   locus: De Indis, file lines 10734-16282
   atlas_ids:

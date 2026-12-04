@@ -1,6 +1,7 @@
 source_file: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt
 assignments:
-- work: 'Bremond, Histoire littéraire du sentiment religieux, III: L''École française (1923)'
+- row_id: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923--bremond-histoire-litteraire-du-sentiment-religieux-iii-l
+  work: 'Bremond, Histoire littéraire du sentiment religieux, III: L''École française (1923)'
   author: bremond
   locus: whole file
   atlas_ids:

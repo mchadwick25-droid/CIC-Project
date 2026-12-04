@@ -1,6 +1,7 @@
 source_file: galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt
 assignments:
-- work: Processo di Galileo, 1611-1633 (the Inquisition record, the 1616 decree, the sentence and abjuration)
+- row_id: galileo_opere-v19-documenti-processo-ita-lat_favaro1907--processo-di-galileo-1611-1633-the-inquisition-record-the
+  work: Processo di Galileo, 1611-1633 (the Inquisition record, the 1616 decree, the sentence and abjuration)
   author: galileo
   locus: file lines 17417-25894
   atlas_ids:

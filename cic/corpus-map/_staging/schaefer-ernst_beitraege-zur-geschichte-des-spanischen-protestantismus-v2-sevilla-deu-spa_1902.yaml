@@ -1,6 +1,7 @@
 source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt
 assignments:
-- work: 'Schäfer, Beiträge, vol. II: the Inquisition''s documents, with the Seville congregation'
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902--schafer-beitrage-vol-ii-the-inquisition-s-documents-with-the
+  work: 'Schäfer, Beiträge, vol. II: the Inquisition''s documents, with the Seville congregation'
   author: schaefer-ernst
   locus: the Seville documents, from file line 18256
   atlas_ids:

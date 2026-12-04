@@ -1,6 +1,7 @@
 source_file: keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890.txt
 assignments:
-- work: Keating, Trí Bior-ghaoithe an Bháis (Irish)
+- row_id: keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890--keating-tri-bior-ghaoithe-an-bhais-irish
+  work: Keating, Trí Bior-ghaoithe an Bháis (Irish)
   author: keating
   locus: the text, file lines 202-14062
   atlas_ids:

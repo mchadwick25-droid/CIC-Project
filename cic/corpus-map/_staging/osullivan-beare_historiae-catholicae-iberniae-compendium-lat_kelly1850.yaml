@@ -1,6 +1,7 @@
 source_file: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt
 assignments:
-- work: O'Sullivan Beare, Historiae Catholicae Iberniae compendium (1621)
+- row_id: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850--o-sullivan-beare-historiae-catholicae-iberniae-compendium
+  work: O'Sullivan Beare, Historiae Catholicae Iberniae compendium (1621)
   author: osullivan-beare
   locus: whole file
   atlas_ids:

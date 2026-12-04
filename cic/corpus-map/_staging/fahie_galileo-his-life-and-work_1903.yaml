@@ -1,6 +1,7 @@
 source_file: fahie_galileo-his-life-and-work_1903.txt
 assignments:
-- work: Fahie, Galileo, his life and work (1903)
+- row_id: fahie_galileo-his-life-and-work_1903--fahie-galileo-his-life-and-work-1903
+  work: Fahie, Galileo, his life and work (1903)
   author: fahie
   locus: whole file
   atlas_ids:

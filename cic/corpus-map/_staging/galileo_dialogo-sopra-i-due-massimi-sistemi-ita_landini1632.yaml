@@ -1,6 +1,7 @@
 source_file: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt
 assignments:
-- work: Galileo, Dialogo (1632), the first printing
+- row_id: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632--galileo-dialogo-1632-the-first-printing
+  work: Galileo, Dialogo (1632), the first printing
   author: galileo
   locus: whole file
   atlas_ids:

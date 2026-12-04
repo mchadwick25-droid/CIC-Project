@@ -1,6 +1,7 @@
 source_file: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt
 assignments:
-- work: Valdés, Le cento e dieci divine considerazioni (Italian)
+- row_id: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860--valdes-le-cento-e-dieci-divine-considerazioni-italian
+  work: Valdés, Le cento e dieci divine considerazioni (Italian)
   author: valdes-juan
   locus: whole file
   atlas_ids:

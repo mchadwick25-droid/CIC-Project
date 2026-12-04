@@ -1,6 +1,7 @@
 source_file: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt
 assignments:
-- work: Vittoria Colonna, Carteggio
+- row_id: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892--vittoria-colonna-carteggio
+  work: Vittoria Colonna, Carteggio
   author: colonna-vittoria
   locus: whole file
   atlas_ids:

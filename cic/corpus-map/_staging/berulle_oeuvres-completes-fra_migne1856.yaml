@@ -1,6 +1,7 @@
 source_file: berulle_oeuvres-completes-fra_migne1856.txt
 assignments:
-- work: Bérulle, Œuvres complètes, with the Discours de l'état et des grandeurs de Jésus
+- row_id: berulle_oeuvres-completes-fra_migne1856--berulle-uvres-completes-with-the-discours-de-l-etat-et-des
+  work: Bérulle, Œuvres complètes, with the Discours de l'état et des grandeurs de Jésus
   author: berulle
   locus: the Discours, file lines 6744-28322
   atlas_ids:

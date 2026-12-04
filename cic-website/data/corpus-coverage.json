@@ -8,8 +8,8 @@
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
     "total_entries": 628,
-    "entries_with_coverage": 303,
-    "entries_zero_coverage": 325
+    "entries_with_coverage": 304,
+    "entries_zero_coverage": 324
   },
   "entries": {
     "post-apostolic-house-church": {
@@ -21904,6 +21904,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1884); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
         },
         {
+          "work": "Baumann, Die zwölf Artikel der oberschwäbischen Bauern (1896), with the text",
+          "author": "baumann-franz-ludwig",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1896, read on the title page at host line 43); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Konkordieboken (the Book of Concord, Concordia pia) in the Swedish tradition of Broocman's 1730 translation, as revised for Bensow's 1912 edition",
           "author": "bensow",
           "role": "tradition",
@@ -21918,6 +21926,30 @@
           "confidence": "assigned",
           "source_file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
           "rights": "Public Domain ('Copyright, 1911, by the Board of Publication of the General Council'; a 1911 United States publication is public domain by date; host possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Chemnitz, A discouerie and batterie ... of vnwritten traditions (English, 1582)",
+          "author": "chemnitz-martin",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1582, read on the title-page image, as the OCR garbles it); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Chemnitz, Examen Concilii Tridentini (1565-1573)",
+          "author": "chemnitz-martin",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1861, read on the title page at host line 36); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Chemnitz, Examen Concilii Tridentini, German (abridged, 1884)",
+          "author": "chemnitz-martin",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 53); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Melanchthon, Apologia Confessionis Augustanae, with the Confutatio it answers (Corpus Reformatorum 27)",
@@ -21944,6 +21976,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1896); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees; the host record's date of 1893 is not what the title page says"
         },
         {
+          "work": "Luther, Ein Brief an die Fürsten zu Sachsen von dem aufrührerischen Geist (1524); Ickelsamer, Clag etlicher Brüder (1525)",
+          "author": "enders",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893, read on the second title page at host line 88); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Thomas Müntzer, Hochverursachte Schutzrede (1524)",
+          "author": "enders",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893, read on the second title page at host line 88); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Forstemann, Urkundenbuch of the Diet of Augsburg 1530, volume 2",
           "author": "foerstemann",
           "role": "tradition",
@@ -21966,6 +22014,14 @@
           "confidence": "provisional",
           "source_file": "gerlach_tage-buch-deu_1674.txt",
           "rights": "Public Domain (printed 1674)"
+        },
+        {
+          "work": "Die zwölf Artikel der Bauern (1525), ed. Götze",
+          "author": "goetze",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 238); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Censura Orientalis Ecclesiae: Patriarch Jeremias II's first Answer to the Tuebingen theologians on the Augsburg Confession (1576), in Socolovius's Latin",
@@ -22448,6 +22504,14 @@
           "rights": "Public Domain (published 1915; public domain by date)"
         },
         {
+          "work": "The Twelve Articles of the Peasants (English), in Translations and Reprints II.6",
+          "author": "pennsylvania",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read in the latest date printed in the volume, January 1908 (host line 7812); the numbers' own title leaves read 1899-1901); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Reu, The Augsburg Confession: a collection of sources",
           "author": "reu",
           "role": "tradition",
@@ -22478,6 +22542,14 @@
           "confidence": "provisional",
           "source_file": "schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876.txt",
           "rights": "Public Domain (pd-us-by-date: published 1876); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT; it also describes the item as the Amsterdam reprint of 1968 (B. R. Gruner), which this scan is not: the title page reads Gotha 1876 and carries old library stamps, the printer's line at the end is Perthes's, and no reprint leaf stands at the front or the back"
+        },
+        {
+          "work": "Seidemann, Thomas Münzer (1842), with the Beilagen (Müntzer's letters)",
+          "author": "seidemann",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1842, the host record's year, with the title-page year garbled in the OCR (host line 76); either reading is before 1931); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
         },
         {
           "work": "Theologia Germanica (Winkworth's translation)",
@@ -22564,6 +22636,22 @@
           "confidence": "provisional",
           "source_file": "brandt_history-of-the-reformation-in-the-low-countries-v3_1722.txt",
           "rights": "Public Domain (an early eighteenth-century English print; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Bucer, De regno Christi, on marriage and divorce, in Milton's English (The Judgement of Martin Bucer, 1644)",
+          "author": "bucer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1820, read on the title page at host line 58); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Bucer, Grund und Ursach (1524)",
+          "author": "bucer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1524, the host record's year, as the print shows none); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "The Second Helvetic Confession (1566)",
@@ -22710,6 +22798,30 @@
           "rights": "Public Domain (published 1881; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Gonsalvius Montanus, A discovery and playne declaration ... (English, 1568)",
+          "author": "gonsalvius-montanus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1568, read on the title-page image, as the OCR loses it); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)",
+          "author": "gonsalvius-montanus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1567, read on the title page at about host lines 188-190); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "González de Montes, Artes de la Inquisición española (Spanish translation, 1851)",
+          "author": "gonzalez-de-montes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851, read on the title page at host line 54 (garbled \"MDGGGU\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Letters of the French-speaking reformers, 1527-1532 (Herminjard 2)",
           "author": "herminjard",
           "role": "tradition",
@@ -22830,6 +22942,30 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Der Heidelberger Katechismus von 1563 (German)",
+          "author": "mueller-ef-karl",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host lines 152-153); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Müller, Die Bekenntnisschriften der reformierten Kirche (1903)",
+          "author": "mueller-ef-karl",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host lines 152-153); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Catechesis Palatina (1563), German and Latin",
+          "author": "niemeyer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1840, read on the title page at host line 52); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Confessio Helvetica posterior (Second Helvetic Confession)",
           "author": "niemeyer",
           "role": "tradition",
@@ -22846,12 +22982,52 @@
           "rights": "Public Domain (published 1840; pd-us-by-date)"
         },
         {
+          "work": "Olevian, An Exposition of the Symbole of the Apostles (English, 1581)",
+          "author": "olevian",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1581, the host record's year, as no year is readable in the OCR); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Olevian, German pamphlet on the Lord's Supper (1575)",
+          "author": "olevian",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1575, the host record's year, as no year is readable in the OCR); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Reina, La Biblia (1569), with the Amonestación del intérprete",
+          "author": "reina",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "reina_biblia-del-oso-with-amonestacion-spa_1569.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1569, read on the title page at host line 29); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Calvin and Servetus: the Reformer's Share in the Trial of Michael Servetus (Rilliet, trans. Tweedie, 1846)",
           "author": "rilliet",
           "role": "context",
           "confidence": "provisional",
           "source_file": "rilliet_calvin-and-servetus_tweedie1846.txt",
           "rights": "Public Domain (published 1846; public domain by date; host possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Schäfer, Beiträge, vol. II: the Inquisition's documents, with the Seville congregation",
+          "author": "schaefer-ernst",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at about host line 160 (OCR \"19 2.\") with the host record); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Schäfer, Beiträge, vol. III: the Valladolid documents",
+          "author": "schaefer-ernst",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, the host record's year, as the title-page year is not legible in the OCR); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Acta colloquii Marpurgensis (1529), from Aurifaber's manuscript (Schirrmacher), as the other side's hearing",
@@ -22870,12 +23046,68 @@
           "rights": "Public Domain (published 1831, title page and copyright notice read in the file; public domain by date)"
         },
         {
+          "work": "Ursinus, Commentary on the Heidelberg Catechism (English)",
+          "author": "ursinus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1852, read on the title page at host line 90); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ursinus, Doctrinae Christianae compendium (Latin, 1585)",
+          "author": "ursinus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ursinus_doctrinae-christianae-compendium-lat_thomas1585.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1585, the host record's year, with the dedication of 1584 at host lines 309-311); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ursinus, The Summe of Christian Religion, English by Parry (1591)",
+          "author": "ursinus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ursinus_summe-of-christian-religion_parry-barnes1591.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1591, read on the title-page image (OCR \"159k\" at host line 49)); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "The Heidelberg Catechism (1563)",
           "author": "ursinus-olevianus",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Valera, Los dos tratados del Papa i de la Misa (1588/1599)",
+          "author": "valera-cipriano",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851, read on the title page at host line 54); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vermigli, The Common Places, English by Marten (1583)",
+          "author": "vermigli",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vermigli_common-places_marten1583.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1583, read in the colophon at host line 135769); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Friedens-Schluß zu Oßnabrück (German, 1648)",
+          "author": "westphalia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page (garbled at host line 30) and in the MDZ record); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense",
+          "author": "zeumer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host lines 35 and 59); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Actensammlung zur Geschichte der Zürcher Reformation in den Jahren 1519-1533 (Egli, 1879)",
@@ -22956,6 +23188,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Baumann, Die zwölf Artikel der oberschwäbischen Bauern (1896), with the text",
+          "author": "baumann-franz-ludwig",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1896, read on the title page at host line 43); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "The Formula of Concord, Article XII, the Erroneous Articles of the Anabaptists",
           "author": "book-of-concord",
           "role": "context",
@@ -22988,6 +23228,22 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Documents and confessions of the Münster Anabaptists (1534-1535)",
+          "author": "cornelius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1853, read on the title page at host line 64 (OCR \"18583\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Heinrich Gresbeck, Bericht von der Wiedertaufe in Münster",
+          "author": "cornelius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1853, read on the title page at host line 64 (OCR \"18583\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Enchiridion, or Hand Book: A Hand Book of the Christian Doctrine and Religion",
           "author": "dirk-philips",
           "role": "tradition",
@@ -23010,6 +23266,14 @@
           "confidence": "provisional",
           "source_file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Die zwölf Artikel der Bauern (1525), ed. Götze",
+          "author": "goetze",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 238); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Das ander Büchlein von der Freiwilligkeit des Menschen; Von dem Schwert (Nikolsburg, 1527)",
@@ -23068,6 +23332,22 @@
           "rights": "Public Domain (published 1923; public domain by date)"
         },
         {
+          "work": "Kerssenbroch, Anabaptistici furoris ... historica narratio, first half",
+          "author": "kerssenbroch",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900, read on the title pages at host lines 115 and 150); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Kerssenbroch, Anabaptistici furoris ... historica narratio, second half",
+          "author": "kerssenbroch",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899, read on the title pages at host lines 32 and 65); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
           "work": "The Augsburg Confession (1530): the condemnations of the Anabaptists in Articles V, IX, XII, XVI and XVII",
           "author": "melanchthon",
           "role": "context",
@@ -23084,12 +23364,36 @@
           "rights": "Public Domain"
         },
         {
+          "work": "The Twelve Articles of the Peasants (English), in Translations and Reprints II.6",
+          "author": "pennsylvania",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read in the latest date printed in the volume, January 1908 (host line 7812); the numbers' own title leaves read 1899-1901); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Rechenschaft unsrer Religion, Lehre und Glaubens (Riedemann; Berne, Indiana reprint, 1902)",
           "author": "riedemann",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "riedemann_rechenschaft-deu_berne1902.txt",
           "rights": "Public Domain (published 1902; public domain by date; host statement: \"The Library of Congress is unaware of any copyright restrictions for this item\")"
+        },
+        {
+          "work": "Rothmann, Bekentnisse van beyden Sacramenten (1533) and Van verborgenheit der schrifft",
+          "author": "rothmann",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904, read on the title page at host line 60); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Rothmann, Restitution (1534)",
+          "author": "rothmann",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888, read on the title page at host line 27); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations and Confirmations (1610-1612)",
@@ -23226,6 +23530,14 @@
           "rights": "Public Domain (reprint published 1804, public domain by date under the 95-year rule; the Library of Congress states it \"is unaware of any copyright restrictions for this item\")"
         },
         {
+          "work": "An Act for the Translating of the Bible and the Divine Service into the Welsh Tongue (5 Eliz. c. 28, 1563)",
+          "author": "bowen",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read on the title page at host line 67); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Bradford's prison letters, farewells, and his Examinations and conferences of 1555",
           "author": "bradford-john",
           "role": "tradition",
@@ -23240,6 +23552,22 @@
           "confidence": "assigned",
           "source_file": "bradford-john_writings-v1_townsend1848.txt",
           "rights": "Public Domain (published 1848, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Bucer, A treatise how ... almose ought to be distributed (English, 1557)",
+          "author": "bucer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1557, the host record's year, as no year is readable in the OCR); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bucer, De regno Christi, on marriage and divorce, in Milton's English (The Judgement of Martin Bucer, 1644)",
+          "author": "bucer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1820, read on the title page at host line 58); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Letters of John Calvin, Vol. II: the letters to the Protector Somerset (CCXXIX, CCLVII), to Edward VI (CCLXXIV) and to Archbishop Cranmer (CCXCVIII, CCCXIV), 1548-1552",
@@ -23272,6 +23600,14 @@
           "confidence": "provisional",
           "source_file": "challoner_memoirs-of-missionary-priests_pollen1924.txt",
           "rights": "Public Domain (published 1924; public domain by date under the project's 95-year rule, which covers publications through 1930)"
+        },
+        {
+          "work": "Chemnitz, A discouerie and batterie ... of vnwritten traditions (English, 1582)",
+          "author": "chemnitz-martin",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1582, read on the title-page image, as the OCR garbles it); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Occasional Forms of Prayer and Thanksgiving issued in the reign of Elizabeth, 1560-1602 (plague fasts, the Armada prayers of 1588, Accession Day and others)",
@@ -23354,6 +23690,14 @@
           "rights": "Public Domain (published 1910, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "The Irish Articles of Religion (1615)",
+          "author": "church-of-ireland",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "church-of-ireland_articles-of-religion-1615_franckton1615.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1615, the host record's year, with the convocation year 1615 on the title page at host line 18); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Letters of Thomas Cranmer, 1533-1556",
           "author": "cranmer",
           "role": "tradition",
@@ -23368,6 +23712,22 @@
           "confidence": "assigned",
           "source_file": "cranmer_miscellaneous-writings-and-letters_cox1846.txt",
           "rights": "Public Domain (published 1846, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1548, taken from the host record, as the colophon prints no year and the OCR has no title leaf); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, Paraphrase upon the New Testament, English, second tome (Epistles; Jud on Revelation)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1549, read on the title page at host line 50); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "A Supplication of the Family of Love, examined and confuted (1606)",
@@ -23434,6 +23794,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1809)."
         },
         {
+          "work": "Hickson (ed.), the 1641 depositions and the High Court of Justice records, vol. II",
+          "author": "hickson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 50); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Hickson (ed.), the 1641 depositions, vol. I",
+          "author": "hickson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 51); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Diary of Lady Margaret Hoby, 1599-1605 (B.M. MS. Egerton 2614)",
           "author": "hoby",
           "role": "context",
@@ -23448,6 +23824,14 @@
           "confidence": "assigned",
           "source_file": "hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850.txt",
           "rights": "Public Domain (published 1850, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Tiomna Nuadh, the New Testament in Irish (1602)",
+          "author": "irish-bible",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1602, read on the title page at host line 37); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Apologia Ecclesiae Anglicanae (1562), the Latin original",
@@ -23522,6 +23906,14 @@
           "rights": "Public Domain (published 1844, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "William Morgan, Latin dedication of the Welsh Bible to Elizabeth (1588), in Llewelyn's appendix",
+          "author": "llewelyn",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1768, read on the title page at host line 59); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Bee Hive of the Romish Church (Gilpin's English of the Bijenkorf, 1579; the 1623 printing)",
           "author": "marnix",
           "role": "context",
@@ -23554,6 +23946,22 @@
           "rights": "Public Domain (published 1840; pd-us-by-date)"
         },
         {
+          "work": "Ó Cearnaigh, Aibidil Gaoidheilge & Caiticiosma (1571)",
+          "author": "o-kearney",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1571, read on the page image and at host line 1662); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ochino, Sermons, English by Argentyne (1548)",
+          "author": "ochino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ochino_sermons_argentyne-scoloker1548.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1548, read on the title page at host line 25); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "A Golden Chaine: or, the Description of Theologie",
           "author": "perkins",
           "role": "context",
@@ -23568,6 +23976,46 @@
           "confidence": "provisional",
           "source_file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt",
           "rights": "Public Domain (published 1579; public domain by date)"
+        },
+        {
+          "work": "Richard Davies, Epistol at y Cembru (1567)",
+          "author": "salesbury",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1850, the host record's year, as the reprint prints none of its own); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Salesbury, Kynniver llith a ban (1551)",
+          "author": "salesbury",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "salesbury_kynniver-llith-a-ban-cym_crowley1551.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1551, read in the colophon on the last page image (the OCR garbles it at host lines 10380-10383)); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Salesbury, Testament Newydd (1567), reprint",
+          "author": "salesbury",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1850, the host record's year, as the reprint prints none of its own); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Salesbury, Testament Newydd (1567), with Davies's Epistol at y Cembru",
+          "author": "salesbury",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "salesbury_testament-newydd-1567-cym_denham1567.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1567, read in the colophon at host line 47088); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Schaff, The Creeds of Christendom, III: the Irish Articles of 1615",
+          "author": "schaff",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877, read on the title page at host line 67); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Church-wardens' accounts of six Somerset parishes, 1349-1560, ed. Bishop Hobhouse",
@@ -23600,6 +24048,38 @@
           "confidence": "assigned",
           "source_file": "tyndale_doctrinal-treatises_walter1848.txt",
           "rights": "Public Domain (published 1848, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Ursinus, The Summe of Christian Religion, English by Parry (1591)",
+          "author": "ursinus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ursinus_summe-of-christian-religion_parry-barnes1591.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1591, read on the title-page image (OCR \"159k\" at host line 49)); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ussher, A Discourse of the Religion anciently professed by the Irish and British (1631)",
+          "author": "ussher",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1864, read on the title page at host line 77); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ussher, An Answer to a Challenge made by a Jesuit in Ireland (1625)",
+          "author": "ussher",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1864, read on the title page at host line 192); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vermigli, The Common Places, English by Marten (1583)",
+          "author": "vermigli",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vermigli_common-places_marten1583.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1583, read in the colophon at host line 135769); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Walter's Biographical Notice of William Tyndale (1848)",
@@ -23663,6 +24143,22 @@
       "name": "The Scottish Reformation & Kirk",
       "status": "Pre-Survey Candidate",
       "works": [
+        {
+          "work": "Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland",
+          "author": "adair-patrick",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866, read on the title page at host line 70); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Blair, Autobiography, with the Irish years at Bangor",
+          "author": "blair-robert",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "blair-robert_life-autobiography-1593-1636_mcrie1848.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1848, read on the title page at host line 58); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
         {
           "work": "The History of the Kirk of Scotland, Vol. III: the years 1570-1583 (the Assemblies under the Regents and the young King, the Leith agreement, the struggle over bishops, the Ruthven raid), with the documents Calderwood transcribed",
           "author": "calderwood",
@@ -23832,6 +24328,14 @@
           "rights": "Public Domain (published 1840; pd-us-by-date)"
         },
         {
+          "work": "Reid, History of the Presbyterian Church in Ireland, vol. I (1867)",
+          "author": "reid-james-seaton",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1867, read on the title page at host line 53); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of his Life and Biographical Notices of his Correspondents",
           "author": "rutherford",
           "role": "tradition",
@@ -23862,6 +24366,14 @@
           "confidence": "assigned",
           "source_file": "st-andrews-kirk-session_register-pt2-1582-1600_hay-fleming1890.txt",
           "rights": "Public Domain (published 1890, more than 95 years ago; no copyright-status field on this archive.org copy)"
+        },
+        {
+          "work": "Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone, written by himself",
+          "author": "tweedie",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1845, read on the title page at host line 85); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Diary of Sir Archibald Johnston of Wariston, 1632-1639 (the 'Memento quamdiu vivas' of 1632-1634 and the diary of 1637-1639)",
@@ -24292,6 +24804,22 @@
           "rights": "Public Domain (published 1755, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Chambers, The Life of Mary Ward, vol. I (1882), with her letters",
+          "author": "chambers-mary-catharine-elizabeth",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1882, read in the dated introduction at host lines 1500-1501, as the title page prints no year); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Chambers, The Life of Mary Ward, vol. II (1885), with her letters",
+          "author": "chambers-mary-catharine-elizabeth",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1885, read on the title page at host line 68); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Book of Common Prayer (1559), with the Litany and Suffrages (1559) and the Form and Manner of making Bishops, Priests and Deacons (1559)",
           "author": "church-of-england",
           "role": "context",
@@ -24412,6 +24940,22 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Leitner, Geschichte der englischen Fräulein (German)",
+          "author": "leitner",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1869, the host record's year, as the title-page year is garbled in the OCR (\"1860\" at host line 198); every reading is before 1931); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Urban VIII, Pastoralis Romani Pontificis (1631), in Leitner's appendix",
+          "author": "leitner",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1869, the host record's year, as the title-page year is garbled in the OCR (\"1860\" at host line 198); every reading is before 1931); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Of Prayer, and Meditation, the 1582 Paris English with the translator's epistle to the Inns of Court",
           "author": "luis-de-granada",
           "role": "context",
@@ -24490,6 +25034,14 @@
           "confidence": "assigned",
           "source_file": "morris-john_troubles-of-our-catholic-forefathers-ser2_1875.txt",
           "rights": "Public Domain (published 1875; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Unterberg, Kurtzer Begriff ... Maria von Ward (1735)",
+          "author": "unterberg",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1735, read in the approbation at host line 62, as the title page prints no year); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "The Life of Father William Weston, S.J. (Morris's Life, built on his English translation of Weston's Latin autobiography, with the state papers printed as reached)",
@@ -24634,6 +25186,22 @@
           "rights": "Public Domain (published 1696, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
         },
         {
+          "work": "Berens, The Digger Movement (1906)",
+          "author": "berens",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906, read on the title page at host line 92); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Winstanley and others, A Declaration from the Poor Oppressed People of England (1649), in Berens",
+          "author": "berens",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906, read on the title page at host line 92); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Job Expounded by Theodore Beza, in the 1589 English translation printed by John Legatt, Cambridge",
           "author": "beza",
           "role": "context",
@@ -24762,6 +25330,14 @@
           "rights": "Public Domain (published 1910, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Coppe, A Second Fiery Flying Roule (1649)",
+          "author": "coppe",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "coppe_second-fiery-flying-roule_1649.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1649, read on the title page at host line 72); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "The Day-Breaking, if not the Sun-Rising of the Gospell with the Indians in New-England (1647)",
           "author": "day-breaking-of-the-gospel-with-the-indians-in-new-england",
           "role": "context",
@@ -24810,12 +25386,28 @@
           "rights": "Public Domain (pd-us-by-date: published 1653)."
         },
         {
+          "work": "The Putney debates, 28 October to 1 November 1647 (Clarke Papers I)",
+          "author": "firth",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "firth_clarke-papers-v1-putney-debates_camden1891.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1891, read on the title page at host line 126); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Acts and Monuments of John Foxe, Vol. VIII (the Marian martyrs, 1555-1558)",
           "author": "foxe",
           "role": "context",
           "confidence": "provisional",
           "source_file": "foxe_acts-and-monuments-v8_cattley-townsend1837.txt",
           "rights": "Public Domain (published 1837-41, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "The Agreement of the People (1647 and 1649), in Gardiner's documents",
+          "author": "gardiner",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gardiner_constitutional-documents-of-the-puritan-revolution-1625-1660_3rd-ed1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906, read on the title page at host line 44); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Haak's Narrative of the Statenvertaling: how the Synod of Dort and the States General made the Dutch Bible of 1637, with the ordinance prefixed to The Dutch Annotations (1657)",
@@ -25168,6 +25760,14 @@
           "confidence": "needs-ruling",
           "source_file": "winslow-edward_hypocrisie-unmasked_chapin1916.txt",
           "rights": "Public Domain (pd-us-by-date: published 1916); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Winstanley, The New Law of Righteousnes (1649)",
+          "author": "winstanley",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "winstanley_new-law-of-righteousnes_calvert1649.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1649, read on the title page at host line 74); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Winthrop's Journal, 'History of New England', Vol. I (1630-1640)",
@@ -27109,6 +27709,30 @@
           "confidence": "provisional",
           "source_file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt",
           "rights": "Public Domain (pd-us-by-date: published 1830); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Vitoria, De Indis and De iure belli relectiones (1539), Latin and English",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 233); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vitoria, Relecciones teológicas, Spanish (1917), vol. I",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 92 (OCR \"iei7\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vitoria, Relectiones theologicae XII (1557)",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_relectiones-theologicae-xii-lat_boyer1557.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1557, read on the title page at host line 23); the archive.org record carries no rights field, so the imprint date is the basis."
         }
       ]
     },
@@ -28941,6 +29565,62 @@
           "rights": "Public Domain (published 1562; public domain by date; host carries the Creative Commons Public Domain Mark 1.0)"
         },
         {
+          "work": "Abelly, La Vie de S. Vincent de Paul (1664), Book I: the life",
+          "author": "abelly",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1891, read on the title page at host line 80); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Abelly, La Vie de S. Vincent de Paul (1664), Book II: the works",
+          "author": "abelly",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1891, read on the title page at host line 171 (OCR \"l8gi\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Abelly, La Vie de S. Vincent de Paul (1664), Book III: the virtues",
+          "author": "abelly",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1891, read on the title page at host line 146 (OCR \"i8gi\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bacci, The Life of Saint Philip Neri, English, vol. I",
+          "author": "bacci",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 207); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bacci, The Life of Saint Philip Neri, English, vol. II",
+          "author": "bacci",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 411); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bacci, Vita del B. Filippo Neri (1622)",
+          "author": "bacci",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1622, read on the title page at host line 86); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Philip Neri, Letters (English)",
+          "author": "bacci",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 411); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "The Life of Saint Philip Neri, Apostle of Rome, and Founder of the Congregation of the Oratory, Vol. 1 (Books I-III to Chapter VI)",
           "author": "bacci",
           "role": "tradition",
@@ -29013,6 +29693,30 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Benrath, Bernardino Ochino, of Siena (English, 1876)",
+          "author": "benrath",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "benrath_bernardino-ochino-of-siena_zimmern1876.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1876, read on the title page at host line 99); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Bermejo, Glorias religiosas de Sevilla: the Cofradía de Nuestra Señora de los Ángeles (los Negritos)",
+          "author": "bermejo-y-carballo",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1882, read on the title page at host line 104); the archive.org record carries the licence URL https://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Bérulle, Œuvres complètes, with the Discours de l'état et des grandeurs de Jésus",
+          "author": "berulle",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "berulle_oeuvres-completes-fra_migne1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856, read on the title page at host line 111); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Acta Ecclesiae Mediolanensis",
           "author": "borromeo",
           "role": "tradition",
@@ -29061,6 +29765,54 @@
           "rights": "Public Domain (published 1763; public domain by date)"
         },
         {
+          "work": "Boverius, Annales Minorum Capucinorum, tome I (1632)",
+          "author": "boverius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1632, read in the engraved title (garbled) and in the Lyon approbation at host line 16676); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Boverius, Les Annales des Frères Mineurs Capucins, tome I, French (1675)",
+          "author": "boverius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1675, read on the title page at host line 388); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bremond, A Literary History of Religious Thought in France, I: Devout Humanism (English, 1928)",
+          "author": "bremond",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1928, read under the imprint at host line 45); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bremond, Histoire littéraire du sentiment religieux, III: L'École française (1923)",
+          "author": "bremond",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page at host line 191 (OCR \"19^3\"), with the imprimatur of 1921 at host line 212); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Bullarium Romanum, tome XV (1629-1654)",
+          "author": "bullarium-romanum",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1868, read on the title page at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Innocent X, Zelo domus Dei (20 November 1648)",
+          "author": "bullarium-romanum",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1868, read on the title page at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Magnum Bullarium Romanum, Tomus Secundus: papal constitutions of Pius IV, Pius V, Gregory XIII, Sixtus V, Gregory XIV and Innocent IX",
           "author": "bullarium-romanum",
           "role": "tradition",
@@ -29093,6 +29845,30 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Cano, De locis theologicis (1563)",
+          "author": "cano-melchor",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cano-melchor_de-locis-theologicis-lat_gastius1563.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1563, the host record's year, with the censura of 1562 at host line 122, as the title-page year is cut off in the OCR); the archive.org record carries the licence URL https://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Capecelatro, La vita di S. Filippo Neri",
+          "author": "capecelatro",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1889, the host record's year, as the title page prints none (the preface is dated 1881 at host line 309)); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Philip Neri, Lettere (Italian), in Capecelatro's documents",
+          "author": "capecelatro",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1889, the host record's year, as the title page prints none (the preface is dated 1881 at host line 309)); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Constitutiones Fratrum Minorum Capuccinorum (1638)",
           "author": "capuchin-constitutions",
           "role": "tradition",
@@ -29107,6 +29883,14 @@
           "confidence": "provisional",
           "source_file": "carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912.txt",
           "rights": "Public Domain (pd-us-by-date: published 1912); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Chaugy, Mémoires sur la vie et les vertus de sainte Jeanne-Françoise de Chantal",
+          "author": "chaugy",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874, read on the title page at host line 194 (OCR \"1 S7i\") and in the deposit note of October 1874 at host line 117); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/ and has the rights field \"domaine public\"."
         },
         {
           "work": "Historia aliquot martyrum Anglorum (Chauncy; 1550)",
@@ -29131,6 +29915,14 @@
           "confidence": "assigned",
           "source_file": "bellarmine_notes-of-the-church_1688.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Vittoria Colonna, Carteggio",
+          "author": "colonna-vittoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1892, the host record's year, as the title page's is garbled (\"18(12\" at host line 264), with the preface of 1888 at host line 1142); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Confutatio Confessionis Augustanae (1530), Latin (Corpus Reformatorum 27)",
@@ -29165,6 +29957,22 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Cuthbert, The Capuchins, vol. I (1928)",
+          "author": "cuthbert",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1928, read under the title at host line 108); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Cuthbert, The Capuchins, vol. II (1928)",
+          "author": "cuthbert",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1928, read under the title at host line 52); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Deutsche Reichstagsakten, jungere Reihe 2: Charles V's declaration of 19 April 1521 and the Edict of Worms",
           "author": "deutsche-reichstagsakten",
           "role": "context",
@@ -29179,6 +29987,214 @@
           "confidence": "provisional",
           "source_file": "dominican-general-chapters_acta-capitulorum-generalium-v6-1601-1628-lat_reichert1902.txt",
           "rights": "Public Domain (pd-us-by-date: published 1902); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Erasmus, Colloquia familiaria (Latin)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1892, read on the two title pages (1892 at host line 109, 1888 at about host line 18656)); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Erasmus, Colloquies, English by Bailey, vol. I",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_colloquies-v1_bailey-johnson1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878, read on the title page at host line 437); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, Colloquies, English by Bailey, vol. II",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_colloquies-v2_bailey-johnson1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878, read on the title page at host line 242); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, De libero arbitrio diatribe (1524)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910, read on the title page at host line 66); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, Epistles, English by Nichols, vol. 3 (to 1518)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_epistles-v3_nichols1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 214); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, Novum Testamentum omne (1519), with the Paraclesis and the Ratio verae theologiae",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_novum-testamentum-omne-grc-lat_froben1519.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1519, read in the colophon at host lines 74421-74422); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, The Complaint of Peace (Querela pacis), English",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_complaint-of-peace-querela-pacis_open-court1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 48); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, letters 1252-1534 (1522-1524)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t5-1522-1524-lat_allen1924.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1924, read on the title page at host line 38 as MCMXXIV); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, letters 1535-1801 (1525-1527)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1926, read on the title page at host line 39 as MCMXXVI); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, letters 1802-2081 (1527-1528)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1928, read on the title page at host line 35 as MCMXXVIII); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, letters 594-992 (1517-1519)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host line 29 as MCMXIII); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, letters 993-1251 (1519-1521)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922, read on the title page at host line 47 as MCMXXII); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Fahie, Galileo, his life and work (1903)",
+          "author": "fahie",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fahie_galileo-his-life-and-work_1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host line 56); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Annals of the Four Masters, 1501-1588",
+          "author": "four-masters",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856, read on the title page at host line 72); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Annals of the Four Masters, 1589-1616",
+          "author": "four-masters",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856, read on the title page at host line 1019); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Francis de Sales, An Introduction to a Devoute Life, English by I.Y. (1613)",
+          "author": "francis-de-sales",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1613, read on the engraved title page image (leaf n0), as the OCR holds no title leaf); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Francis de Sales, Introduction à la vie dévote (1609/1619)",
+          "author": "francis-de-sales",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893, read on the title page at host line 49 as MDCCCXCIII); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Francis de Sales, Letters I-CXX (1585-1598)",
+          "author": "francis-de-sales",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900, read on the title page at host line 47 as M C M, with the printer's line at host line 26453 giving 1900); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Francis de Sales, Traitté de l'Amour de Dieu (1616), Books I-VI",
+          "author": "francis-de-sales",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1894, read on the title page at host line 213 as MDCCCXCIV); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Friesenegger, Tagebuch von Erling und Heiligenberg (1627-1648)",
+          "author": "friesenegger",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1833, the host record's year, as no year is readable in the scan); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Galileo, Dialogo (1632), the first printing",
+          "author": "galileo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1632, read on the title page at host line 76); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Galileo, Dialogo sopra i due massimi sistemi del mondo (1632)",
+          "author": "galileo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, read on the title page at host line 42); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Galileo, Lettera a Madama Cristina di Lorena (1615) and the Copernican writings",
+          "author": "galileo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1895, read on the title page at host line 55); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Galileo, The Systeme of the World (Dialogue) and the Letter to the Grand Duchess, English by Salusbury (1661)",
+          "author": "galileo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1661, read on the title page at host line 71 (OCR \"MDCLAL\") and in the host record); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Processo di Galileo, 1611-1633 (the Inquisition record, the 1616 decree, the sentence and abjuration)",
+          "author": "galileo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1907, read on the title page at host line 40); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "The Treaty of Munster, 24 October 1648 (English, 1732)",
+          "author": "general-collection-of-treatys-v1-with-treaty-of-munster-1648",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1732, read on the title page at host line 144); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Sentence of the Roman Inquisition against a Minorite friar, 1564 (Gibbings, 1853)",
@@ -29221,6 +30237,22 @@
           "rights": "Public Domain (published 1895; public domain by date under the project's 95-year rule; the host item carries the flag NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)",
+          "author": "gonsalvius-montanus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1567, read on the title page at about host lines 188-190); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "González de Montes, Artes de la Inquisición española (Spanish translation, 1851)",
+          "author": "gonzalez-de-montes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851, read on the title page at host line 54 (garbled \"MDGGGU\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Guicciardini, Storia d'Italia, volume 1 (Gherardi)",
           "author": "guicciardini",
           "role": "context",
@@ -29253,6 +30285,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1919); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Hickson (ed.), the 1641 depositions and the High Court of Justice records, vol. II",
+          "author": "hickson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 50); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Hickson (ed.), the 1641 depositions, vol. I",
+          "author": "hickson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 51); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Gli statuti della sacra religione di S. Giovanni Gierosolimitano (Bosio, 1589)",
           "author": "hospitallers",
           "role": "tradition",
@@ -29267,6 +30315,22 @@
           "confidence": "assigned",
           "source_file": "ibn-verga_historia-judaica-shevet-yehudah-lat_gentius1651.txt",
           "rights": "Public Domain (pd-us-by-date: published 1651); the archive.org record carries the Public Domain Mark (licenseurl creativecommons.org/publicdomain/mark/1.0/), and the imprint date agrees"
+        },
+        {
+          "work": "Jane de Chantal, Selected Letters (English, 1918)",
+          "author": "jane-de-chantal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "jane-de-chantal_selected-letters_visitation-harrow1918.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1918, read under the title page at host line 63); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Jane de Chantal, letters I-CCCLXI (c. 1606-1621)",
+          "author": "jane-de-chantal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877, read on the title page at host line 130); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/ and has the rights field \"domaine public\"."
         },
         {
           "work": "Epistola ad virum nobilem D. Scipionem, patricium Venetum, de Concilio Tridentino (1562)",
@@ -29317,6 +30381,54 @@
           "rights": "Public Domain (pd-us-by-date: published 1853); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees; a Harvard stamp of 1966 is a library stamp"
         },
         {
+          "work": "Keating, Eochair-sgiath an Aifrinn (Irish)",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1898, read on the title page at host line 80); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Keating, Foras Feasa ar Éirinn, vol. I",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at host line 108); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Keating, Foras Feasa ar Éirinn, vol. II",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read on the title page at host line 162); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Keating, Foras Feasa ar Éirinn, vol. III",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_foras-feasa-ar-eirinn-history-of-ireland-v3-gle-eng_dinneen1908.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read on the title page at host line 107); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Keating, Foras Feasa ar Éirinn, vol. IV",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1914, read on the title page at host line 104); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Keating, Trí Bior-ghaoithe an Bháis (Irish)",
+          "author": "keating",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890, read on the title page at host line 90); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Kidd, Documents of the Continental Reformation: Aleander, the Emperor's declaration and the Edict of Worms",
           "author": "kidd",
           "role": "context",
@@ -29355,6 +30467,14 @@
           "confidence": "provisional",
           "source_file": "lainez_epistolae-et-acta-v8-lat_1917.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe",
+          "author": "luis-de-granada",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1848, read on the title page at host line 115); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Of Prayer, and Meditation (Libro de la oracion y meditacion), fourteen meditations for the seven days of the week with the treatise on prayer, Elizabethan English of 1582",
@@ -29397,6 +30517,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1882); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
         },
         {
+          "work": "Estratto del processo di Pietro Carnesecchi (1566-1567), ed. Manzoni",
+          "author": "manzoni",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1870, the host record's year, as the title page's is garbled (\"MDCCCLXY\" at host line 111)); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
           "work": "De Bijenkorf der H. Roomsche Kerke (1569)",
           "author": "marnix",
           "role": "context",
@@ -29411,6 +30539,126 @@
           "confidence": "provisional",
           "source_file": "marnix_beehive-of-the-romish-church_gilpin1623.txt",
           "rights": "Public Domain (a seventeenth-century English print; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)",
+          "author": "menendez-pelayo",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880, the host record's year, as the title page shows none in the OCR); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Moran, Spicilegium Ossoriense, first series: documents of the Irish Catholic church",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-series1_1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874, read on the title page at host line 104); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Moran, Spicilegium Ossoriense, second series: documents of the Irish Catholic church",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-series2_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878, read on the title page at host line 39); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Moran, Spicilegium Ossoriense, third series: documents of the Irish Catholic church",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-series3_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 80); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ochino, Sermons, English by Argentyne (1548)",
+          "author": "ochino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ochino_sermons_argentyne-scoloker1548.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1548, read on the title page at host line 25); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Olier, Œuvres complètes (Catéchisme chrétien, Journée chrétienne, letters)",
+          "author": "olier",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "olier_oeuvres-completes-fra_migne1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856, read on the title page at host line 83); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Ortiz de Zúñiga, Annales de Sevilla: the black people and their confraternity",
+          "author": "ortiz-de-zuniga",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1677, read in the imprint at host line 99766); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "O'Sullivan Beare, Historiae Catholicae Iberniae compendium (1621)",
+          "author": "osullivan-beare",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1850, the host record's year (the title page's year is misread in the OCR as \"1860\" at host line 160; either year is before 1931)); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "O'Sullivan Beare, Ireland under Elizabeth (English, 1903)",
+          "author": "osullivan-beare",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "osullivan-beare_ireland-under-elizabeth_byrne1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host line 40); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Francisco de Osuna, Tercer abecedario espiritual (1527)",
+          "author": "osuna",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911, read on the title page at host line 47); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Bernardino Ochino, from the Prediche",
+          "author": "paladino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host line 53, with the colophon of October 1913 at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Lettere di valdesiani (Colonna, Carnesecchi, Flaminio and others)",
+          "author": "paladino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host line 53, with the colophon of October 1913 at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Paleario, Actio in pontifices Romanos; Morata and Curione, letters",
+          "author": "paladino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1927, read on the title page at host line 50); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Trattato utilissimo del beneficio di Giesù Cristo crocifisso (1543)",
+          "author": "paladino",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host line 53, with the colophon of October 1913 at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "The Benefit of Christ's Death: Italian 1543 (facsimile), French 1551, English 1548",
+          "author": "paleario",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1855, read on the title page at about host line 120); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Istoria del Concilio di Trento (Pallavicino), Libri XVII-XXIV, the Classici Sacri edition of 1846 (Tomo III), the same books as the Parte terza of 1664",
@@ -29549,6 +30797,22 @@
           "rights": "Public Domain (published 1886; the host also carries a Public Domain Mark 1.0)"
         },
         {
+          "work": "Rinuccini, Nunziatura in Irlanda (Italian)",
+          "author": "rinuccini",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1844, read on the title page at host line 84); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Rinuccini, The Embassy in Ireland, 1645-1649 (English)",
+          "author": "rinuccini",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rinuccini_embassy-in-ireland-1645-1649_hutton1873.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1873, read on the title page at host line 50); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Roman Martyrology, 24 October (Aretas and the martyrs of Nagran) and 27 October (King Elesbaan of Ethiopia)",
           "author": "roman-breviary",
           "role": "tradition",
@@ -29589,6 +30853,22 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Schäfer, Beiträge, vol. II: the Inquisition's documents, with the Seville congregation",
+          "author": "schaefer-ernst",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, read on the title page at about host line 160 (OCR \"19 2.\") with the host record); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Schäfer, Beiträge, vol. III: the Valladolid documents",
+          "author": "schaefer-ernst",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902, the host record's year, as the title-page year is not legible in the OCR); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Canons and Dogmatic Decrees of the Council of Trent, Latin text with English (Schaff's selection)",
           "author": "schaff",
           "role": "tradition",
@@ -29619,6 +30899,14 @@
           "confidence": "provisional",
           "source_file": "society-of-jesus_institutum-societatis-iesu-v1-lat_1892.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Soto, De iustitia et iure (1553)",
+          "author": "soto-domingo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1553, read on the title page at host line 81); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Libro de la Vida (Silverio 1915), the Spanish of the chapters on the confessors and the Inquisition",
@@ -29677,12 +30965,140 @@
           "rights": "Public Domain (pd-us-by-date: published 1906); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
         },
         {
+          "work": "Valdés, Alfabeto christiano, English by Wiffen",
+          "author": "valdes-juan",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1861, read on the title page at host line 61); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Valdés, Le cento e dieci divine considerazioni (Italian)",
+          "author": "valdes-juan",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1860, read on the title page at host line 41); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Valdés, Ziento i diez consideraziones (Spanish)",
+          "author": "valdes-juan",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1862, taken from the host record, as the scan has no title leaf); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Vita Caroli Borromei with Episcopus and Cardinalis (Valier, 1586)",
           "author": "valier",
           "role": "context",
           "confidence": "provisional",
           "source_file": "valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586.txt",
           "rights": "Public Domain (published 1586; public domain by date; host licence Public Domain Mark 1.0)"
+        },
+        {
+          "work": "Vincent de Paul, conferences to the Daughters of Charity (1634-1654)",
+          "author": "vincent-de-paul",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page at host line 201); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vincent de Paul, letters 1-416 (1607-1639)",
+          "author": "vincent-de-paul",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1920, read on the title page at host line 71); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vitoria, De Indis and De iure belli relectiones (1539), Latin and English",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 233); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vitoria, Relecciones teológicas, Spanish (1917), vol. I",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 92 (OCR \"iei7\")); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Vitoria, Relectiones theologicae XII (1557)",
+          "author": "vitoria",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vitoria_relectiones-theologicae-xii-lat_boyer1557.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1557, read on the title page at host line 23); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Von Gebler, Galileo Galilei and the Roman Curia (English, 1879)",
+          "author": "von-gebler",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "von-gebler_galileo-galilei-and-the-roman-curia_sturge1879.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1879, read on the title page at host line 88); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Wadding, Annales Minorum, tome XVI (1517-1540)",
+          "author": "wadding",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "wadding_annales-minorum-t16-1517-1540-lat_fonseca1736.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1736, read on the title page at host line 65); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/."
+        },
+        {
+          "work": "Friedens-Schluß zu Münster (German, 1648)",
+          "author": "westphalia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page at host line 32); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Friedens-Schluß zu Oßnabrück (German, 1648)",
+          "author": "westphalia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page (garbled at host line 30) and in the MDZ record); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Valdés, The Hundred and Ten Considerations, English by Betts",
+          "author": "wiffen",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1865, read on the title page at host lines 165-171); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Wiffen, Life of Juan de Valdés",
+          "author": "wiffen",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1865, read on the title page at host lines 165-171); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Wilson (ed.), The Life of S. Vincent de Paul (1873)",
+          "author": "wilson-r-f",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1873, read on the title page at host line 59); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense",
+          "author": "zeumer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host lines 35 and 59); the archive.org record carries no rights field, so the imprint date is the basis."
         }
       ]
     },
@@ -30475,6 +31891,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "B. P. von Chemnitz, Königlich Schwedischer in Teutschland geführter Krieg, part II (1653)",
+          "author": "chemnitz-bogislav-philipp",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1653, the host and MDZ records' year, as the OCR does not resolve the title-page numeral); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "C. A. Cornelius, Svenska kyrkans historia efter reformationen (Upsala, 1886-1887)",
           "author": "cornelius",
           "role": "context",
@@ -30497,6 +31921,14 @@
           "confidence": "assigned",
           "source_file": "glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt",
           "rights": "Public Domain (published 1895; public domain by date under the project's 95-year rule; the host item carries the flag NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Gustavus Adolphus, The causes ... to move with an armie into Germany (English, 1631)",
+          "author": "gustavus-adolphus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1631, the host record's year, as the OCR shows none); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Ludvig Helweg, Den danske Kirkes Historie efter Reformationen, vol. I (Kjøbenhavn, 1851)",
@@ -43070,7 +44502,32 @@
     "martin-luther": {
       "name": "Martin Luther",
       "status": "Within Another World (A5)",
-      "works": []
+      "works": [
+        {
+          "work": "Luther, Ein Brief an die Fürsten zu Sachsen von dem aufrührerischen Geist (1524); Ickelsamer, Clag etlicher Brüder (1525)",
+          "author": "enders",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893, read on the second title page at host line 88); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Thomas Müntzer, Hochverursachte Schutzrede (1524)",
+          "author": "enders",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893, read on the second title page at host line 88); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Erasmus, De libero arbitrio diatribe (1524)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910, read on the title page at host line 66); the archive.org record carries no rights field, so the imprint date is the basis."
+        }
+      ]
     },
     "john-calvin": {
       "name": "John Calvin",

@@ -1,6 +1,7 @@
 source_file: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt
 assignments:
-- work: Erasmus, Colloquia familiaria (Latin)
+- row_id: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892--erasmus-colloquia-familiaria-latin
+  work: Erasmus, Colloquia familiaria (Latin)
   author: erasmus
   locus: file lines 97-33458
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: church-of-ireland_articles-of-religion-1615_franckton1615.txt
 assignments:
-- work: The Irish Articles of Religion (1615)
+- row_id: church-of-ireland_articles-of-religion-1615_franckton1615--the-irish-articles-of-religion-1615
+  work: The Irish Articles of Religion (1615)
   author: church-of-ireland
   locus: whole file
   atlas_ids:

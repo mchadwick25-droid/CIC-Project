@@ -1,6 +1,7 @@
 source_file: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt
 assignments:
-- work: Galileo, The Systeme of the World (Dialogue) and the Letter to the Grand Duchess, English by Salusbury
+- row_id: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661--galileo-the-systeme-of-the-world-dialogue-and-the-letter-to
+  work: Galileo, The Systeme of the World (Dialogue) and the Letter to the Grand Duchess, English by Salusbury
     (1661)
   author: galileo
   locus: Dialogue, file lines 992-32344; Letter, from 35951

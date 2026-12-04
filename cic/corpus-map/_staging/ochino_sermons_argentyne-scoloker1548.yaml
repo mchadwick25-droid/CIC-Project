@@ -1,6 +1,7 @@
 source_file: ochino_sermons_argentyne-scoloker1548.txt
 assignments:
-- work: Ochino, Sermons, English by Argentyne (1548)
+- row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
+  work: Ochino, Sermons, English by Argentyne (1548)
   author: ochino
   locus: whole file
   atlas_ids:

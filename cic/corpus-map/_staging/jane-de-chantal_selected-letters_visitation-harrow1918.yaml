@@ -1,6 +1,7 @@
 source_file: jane-de-chantal_selected-letters_visitation-harrow1918.txt
 assignments:
-- work: Jane de Chantal, Selected Letters (English, 1918)
+- row_id: jane-de-chantal_selected-letters_visitation-harrow1918--jane-de-chantal-selected-letters-english-1918
+  work: Jane de Chantal, Selected Letters (English, 1918)
   author: jane-de-chantal
   locus: letters from file line 547
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt
 assignments:
-- work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
+- row_id: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848--luis-de-granada-guia-de-pecadores-and-introduccion-del
+  work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
   author: luis-de-granada
   locus: the Guía, file lines 2174-28110
   atlas_ids:

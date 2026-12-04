@@ -1,6 +1,7 @@
 source_file: erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt
 assignments:
-- work: Erasmus, letters 993-1251 (1519-1521)
+- row_id: erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922--erasmus-letters-993-1251-1519-1521
+  work: Erasmus, letters 993-1251 (1519-1521)
   author: erasmus
   locus: whole file
   atlas_ids:

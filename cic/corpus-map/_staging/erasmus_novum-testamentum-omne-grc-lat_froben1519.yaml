@@ -1,6 +1,7 @@
 source_file: erasmus_novum-testamentum-omne-grc-lat_froben1519.txt
 assignments:
-- work: Erasmus, Novum Testamentum omne (1519), with the Paraclesis and the Ratio verae theologiae
+- row_id: erasmus_novum-testamentum-omne-grc-lat_froben1519--erasmus-novum-testamentum-omne-1519-with-the-paraclesis-and
+  work: Erasmus, Novum Testamentum omne (1519), with the Paraclesis and the Ratio verae theologiae
   author: erasmus
   locus: the Paraclesis, file lines 592-962; the Ratio, 963-4017
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
 assignments:
-- work: Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii
+  work: Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)
   author: menendez-pelayo
   locus: Book IV, file lines 16865-27952
   atlas_ids:

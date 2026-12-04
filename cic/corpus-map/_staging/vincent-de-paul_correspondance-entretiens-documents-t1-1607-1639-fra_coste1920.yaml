@@ -1,6 +1,7 @@
 source_file: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt
 assignments:
-- work: Vincent de Paul, letters 1-416 (1607-1639)
+- row_id: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920--vincent-de-paul-letters-1-416-1607-1639
+  work: Vincent de Paul, letters 1-416 (1607-1639)
   author: vincent-de-paul
   locus: letters from file line 1587
   atlas_ids:

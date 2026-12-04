@@ -1,6 +1,7 @@
 source_file: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt
 assignments:
-- work: Ussher, An Answer to a Challenge made by a Jesuit in Ireland (1625)
+- row_id: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864--ussher-an-answer-to-a-challenge-made-by-a-jesuit-in-ireland
+  work: Ussher, An Answer to a Challenge made by a Jesuit in Ireland (1625)
   author: ussher
   locus: whole file
   atlas_ids:

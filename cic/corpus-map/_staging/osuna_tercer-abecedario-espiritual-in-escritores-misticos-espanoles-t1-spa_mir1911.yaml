@@ -1,6 +1,7 @@
 source_file: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt
 assignments:
-- work: Francisco de Osuna, Tercer abecedario espiritual (1527)
+- row_id: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911--francisco-de-osuna-tercer-abecedario-espiritual-1527
+  work: Francisco de Osuna, Tercer abecedario espiritual (1527)
   author: osuna
   locus: file lines 39360-71922
   atlas_ids:

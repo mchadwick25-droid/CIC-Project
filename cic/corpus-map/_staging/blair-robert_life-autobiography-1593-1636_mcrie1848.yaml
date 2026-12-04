@@ -1,6 +1,7 @@
 source_file: blair-robert_life-autobiography-1593-1636_mcrie1848.txt
 assignments:
-- work: Blair, Autobiography, with the Irish years at Bangor
+- row_id: blair-robert_life-autobiography-1593-1636_mcrie1848--blair-autobiography-with-the-irish-years-at-bangor
+  work: Blair, Autobiography, with the Irish years at Bangor
   author: blair-robert
   locus: the Irish years, file lines 3127-5382
   atlas_ids:

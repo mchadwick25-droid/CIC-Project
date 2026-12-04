@@ -1,6 +1,7 @@
 source_file: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt
 assignments:
-- work: Jane de Chantal, letters I-CCCLXI (c. 1606-1621)
+- row_id: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877--jane-de-chantal-letters-i-ccclxi-c-1606-1621
+  work: Jane de Chantal, letters I-CCCLXI (c. 1606-1621)
   author: jane-de-chantal
   locus: the letters from file line 1296
   atlas_ids:

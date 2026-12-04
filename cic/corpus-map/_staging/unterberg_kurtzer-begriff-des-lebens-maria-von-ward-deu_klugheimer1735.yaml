@@ -1,0 +1,12 @@
+source_file: unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735.txt
+assignments:
+- row_id: unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735--unterberg-kurtzer-begriff-maria-von-ward-1735
+  work: Unterberg, Kurtzer Begriff ... Maria von Ward (1735)
+  author: unterberg
+  locus: whole file
+  atlas_ids:
+  - recusant-english-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A German life of Mary Ward printed at Augsburg in 1735. Context. Held for S-68.
+  language: deu

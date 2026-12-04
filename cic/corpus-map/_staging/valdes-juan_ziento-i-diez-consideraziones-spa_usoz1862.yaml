@@ -1,6 +1,7 @@
 source_file: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt
 assignments:
-- work: Valdés, Ziento i diez consideraziones (Spanish)
+- row_id: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862--valdes-ziento-i-diez-consideraziones-spanish
+  work: Valdés, Ziento i diez consideraziones (Spanish)
   author: valdes-juan
   locus: whole file
   atlas_ids:

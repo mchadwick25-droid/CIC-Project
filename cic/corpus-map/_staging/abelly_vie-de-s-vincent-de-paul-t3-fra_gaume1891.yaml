@@ -1,6 +1,7 @@
 source_file: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt
 assignments:
-- work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book III: the virtues'
+- row_id: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-iii-the-virtues
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book III: the virtues'
   author: abelly
   locus: Abelly's text, file lines 187-21195
   atlas_ids:

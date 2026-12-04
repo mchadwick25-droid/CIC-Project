@@ -1,6 +1,7 @@
 source_file: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt
 assignments:
-- work: Tiomna Nuadh, the New Testament in Irish (1602)
+- row_id: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602--tiomna-nuadh-the-new-testament-in-irish-1602
+  work: Tiomna Nuadh, the New Testament in Irish (1602)
   author: irish-bible
   locus: whole file
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt
 assignments:
-- work: Paleario, Actio in pontifices Romanos; Morata and Curione, letters
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927--paleario-actio-in-pontifices-romanos-morata-and-curione
+  work: Paleario, Actio in pontifices Romanos; Morata and Curione, letters
   author: paladino
   locus: whole file
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt
 assignments:
-- work: Erasmus, letters 594-992 (1517-1519)
+- row_id: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913--erasmus-letters-594-992-1517-1519
+  work: Erasmus, letters 594-992 (1517-1519)
   author: erasmus
   locus: whole file
   atlas_ids:

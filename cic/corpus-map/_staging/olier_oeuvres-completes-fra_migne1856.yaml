@@ -1,6 +1,7 @@
 source_file: olier_oeuvres-completes-fra_migne1856.txt
 assignments:
-- work: Olier, Œuvres complètes (Catéchisme chrétien, Journée chrétienne, letters)
+- row_id: olier_oeuvres-completes-fra_migne1856--olier-uvres-completes-catechisme-chretien-journee-chretienne
+  work: Olier, Œuvres complètes (Catéchisme chrétien, Journée chrétienne, letters)
   author: olier
   locus: the Catéchisme, file lines 36379-40525
   atlas_ids:

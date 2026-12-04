@@ -1,6 +1,7 @@
 source_file: benrath_bernardino-ochino-of-siena_zimmern1876.txt
 assignments:
-- work: Benrath, Bernardino Ochino, of Siena (English, 1876)
+- row_id: benrath_bernardino-ochino-of-siena_zimmern1876--benrath-bernardino-ochino-of-siena-english-1876
+  work: Benrath, Bernardino Ochino, of Siena (English, 1876)
   author: benrath
   locus: whole file
   atlas_ids:

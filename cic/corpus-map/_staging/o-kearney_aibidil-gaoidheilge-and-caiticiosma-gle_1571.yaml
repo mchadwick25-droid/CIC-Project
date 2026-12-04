@@ -1,6 +1,7 @@
 source_file: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt
 assignments:
-- work: Ó Cearnaigh, Aibidil Gaoidheilge & Caiticiosma (1571)
+- row_id: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571--o-cearnaigh-aibidil-gaoidheilge-caiticiosma-1571
+  work: Ó Cearnaigh, Aibidil Gaoidheilge & Caiticiosma (1571)
   author: o-kearney
   locus: whole file
   atlas_ids:

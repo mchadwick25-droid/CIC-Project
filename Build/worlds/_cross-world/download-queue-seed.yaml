@@ -34486,3 +34486,597 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt
+  - title: The Digger Movement in the Days of the Commonwealth
+    author: Lewis H. Berens
+    translator: ''
+    year: '1906'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: the open text of Winstanley''s Declaration of 1649, the want the sweep names.'
+    url: https://archive.org/details/diggermovementin00bereuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt
+  - title: The Statutes of Wales
+    author: Ivor Bowen (ed.)
+    translator: ''
+    year: '1908'
+    world: the-english-reformation-and-elizabethan-settleme (S-44, held ahead of its entry)
+    why: 'S-44: the Act of 1563 for the Welsh Bible, which the sweep names as lacking.'
+    url: https://archive.org/details/statutesofwales00wale
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908.txt
+  - title: The Life of Mary Ward, vol. I
+    author: Mary Catharine Elizabeth Chambers
+    translator: Henry James Coleridge (ed.)
+    year: '1882'
+    world: recusant-english-catholicism (S-68, held ahead of its entry)
+    why: 'S-68: the life that prints Mary Ward''s own letters.'
+    url: https://archive.org/details/lifeofmaryward1501chamuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882.txt
+  - title: The Life of Mary Ward, vol. II
+    author: Mary Catharine Elizabeth Chambers
+    translator: Henry James Coleridge (ed.)
+    year: '1885'
+    world: recusant-english-catholicism (S-68, held ahead of its entry)
+    why: 'S-68: the suppression of 1631 and her letters after it.'
+    url: https://archive.org/details/lifeofmaryward1502chamuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt
+  - title: A Second Fiery Flying Roule
+    author: Abiezer Coppe
+    translator: ''
+    year: '1649'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: a Ranter voice of 1649 in its own print.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_a-second-fiery-flying-ro_coppe-abiezar_1649
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: coppe_second-fiery-flying-roule_1649.txt
+  - title: The Clarke Papers, vol. I
+    author: William Clarke
+    translator: C. H. Firth (ed.)
+    year: '1891'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: the Putney debates, the want the sweep names.'
+    url: https://archive.org/details/clarkepaperssel01firtgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: firth_clarke-papers-v1-putney-debates_camden1891.txt
+  - title: The Constitutional Documents of the Puritan Revolution 1625-1660
+    author: Samuel Rawson Gardiner (ed.)
+    translator: ''
+    year: '1906'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: the Agreement of the People of 1647 and 1649 in full.'
+    url: https://archive.org/details/constitutionaldo00garduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gardiner_constitutional-documents-of-the-puritan-revolution-1625-1660_3rd-ed1906.txt
+  - title: Geschichte der englischen Fräulein und ihrer Institute
+    author: Jakob Leitner
+    translator: ''
+    year: '1869'
+    world: recusant-english-catholicism (S-68, held ahead of its entry)
+    why: 'S-68: the German history from the Munich side, with the bull of 1631 in full.'
+    url: https://archive.org/details/geschichtederen00leitgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt
+  - title: An Historical Account of the British or Welsh Versions and Editions of the Bible
+    author: Thomas Llewelyn
+    translator: ''
+    year: '1768'
+    world: the-english-reformation-and-elizabethan-settleme (S-44, held ahead of its entry)
+    why: 'S-44: a clean print of William Morgan''s dedication of 1588.'
+    url: https://archive.org/details/historicalaccoun00llew
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt
+  - title: Kynniver llith a ban
+    author: William Salesbury
+    translator: ''
+    year: '1551'
+    world: the-english-reformation-and-elizabethan-settleme (S-44, held ahead of its entry)
+    why: 'S-44: Salesbury''s Welsh lessons of 1551, the first step toward the Welsh Bible.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_kynniver-llith-a-ban-or-_bible-nt-liturgical-ep_1631
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: salesbury_kynniver-llith-a-ban-cym_crowley1551.txt
+  - title: Testament Newydd ein Arglwydd Jesu Christ (1567)
+    author: William Salesbury (tr.)
+    translator: ''
+    year: '1567'
+    world: the-english-reformation-and-elizabethan-settleme (S-44, held ahead of its entry)
+    why: 'S-44: Salesbury''s New Testament of 1567, which the sweep names, in the original print.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_testament-newydd-ein-arg_bible-nt-welsh_1567
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: salesbury_testament-newydd-1567-cym_denham1567.txt
+  - title: Testament Newydd, cyfieithiad William Salesbury, argraffiad newydd
+    author: William Salesbury (tr.)
+    translator: ''
+    year: '1850'
+    world: the-english-reformation-and-elizabethan-settleme (S-44, held ahead of its entry)
+    why: 'S-44: a readable text of the 1567 New Testament and of Davies''s Epistol.'
+    url: https://archive.org/details/testamentnewydde00sale
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt
+  - title: Kurtzer Begriff deß wunderbarlichen Lebens ... Maria von Ward
+    author: Johannes von Unterberg
+    translator: ''
+    year: '1735'
+    world: recusant-english-catholicism (S-68, held ahead of its entry)
+    why: 'S-68: an eighteenth-century German life of Mary Ward from Augsburg, where her Institute lived on.'
+    url: https://archive.org/details/11093059bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735.txt
+  - title: The New Law of Righteousnes
+    author: Gerrard Winstanley
+    translator: ''
+    year: '1649'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: Winstanley in an original 1649 print; the Declaration of 1649 survives open only in Berens''s extracts.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_the-new-law-of-righteous_winstanley-gerrard_1649
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: winstanley_new-law-of-righteousnes_calvert1649.txt
+  - title: Vita, ab ipso conscripta
+    author: Johann Valentin Andreae
+    translator: F. H. Rheinwald (ed.)
+    year: '1849'
+    world: S-03, held with no shelf
+    why: 'S-03: a Württemberg Lutheran pastor''s own life through the war.'
+    url: https://archive.org/details/ioannisvalentin00andrgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: andreae-johann-valentin_vita-ab-ipso-conscripta-lat_rheinwald1849.txt
+  - title: Die zwölf Artikel der oberschwäbischen Bauern 1525
+    author: Franz Ludwig Baumann
+    translator: ''
+    year: '1896'
+    world: lutheran-wittenberg-and-its-congregations (S-50, held ahead of its entry)
+    why: 'S-50: a second text of the Articles with a study of their making.'
+    url: https://archive.org/details/diezwlfartikel00baumuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt
+  - title: Grund und Ursach ... der Neüwerungen ... zu Straßburg
+    author: Martin Bucer
+    translator: ''
+    year: '1524'
+    world: the-reformed-cities-zurich-and-geneva (S-67, held ahead of its entry)
+    why: 'S-67: a Bucer source in his own German, the want the sweep names.'
+    url: https://archive.org/details/grundvndvrsachau00buce
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524.txt
+  - title: The Doctrine and Discipline of Divorce ... also the Judgement of Martin Bucer
+    author: John Milton; Martin Bucer
+    translator: ''
+    year: '1820'
+    world: the-english-reformation-and-elizabethan-settleme; the-reformed-cities-zurich-and-geneva (S-67, held ahead of its entry)
+    why: 'S-67: the open English of part of De regno Christi; the Latin of 1557 and 1577 is open only as page images.'
+    url: https://archive.org/details/doctrinediscipli00miltrich
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt
+  - title: A treatise how by the worde of God, Christian mens almose ought to be distributed
+    author: Martin Bucer
+    translator: ''
+    year: '1557'
+    world: the-english-reformation-and-elizabethan-settleme (S-67, held ahead of its entry)
+    why: 'S-67: Bucer on the poor, from De regno Christi, in sixteenth-century English.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_a-treatise-how-christian_bucer-m_1557
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557.txt
+  - title: Bullarium Romanum (Taurinensis), tomus XV
+    author: Urban VIII; Innocent X
+    translator: ''
+    year: '1868'
+    world: the-tridentine-church (S-48, held ahead of its entry)
+    why: 'S-48: the Catholic answer to Westphalia: the papal protest of 1648.'
+    url: https://archive.org/details/bullarumromanum0015vari_a2z0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt
+  - title: Wetterfelder Chronik
+    author: Johannes Cervinus
+    translator: Friedrich Graf zu Solms-Laubach and W. Matthaei (eds.)
+    year: '1882'
+    world: S-03, held with no shelf
+    why: 'S-03: a parish source of the Thirty Years'' War: a village pastor''s own chronicle.'
+    url: https://archive.org/details/bub_gb_aM8_AQAAIAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cervinus-johannes_wetterfelder-chronik-1608-1654-deu_solms-laubach-matthaei1882.txt
+  - title: Königlichen Schwedischen in Teutschland geführten Kriegs Ander Theil
+    author: Bogislav Philipp von Chemnitz
+    translator: ''
+    year: '1653'
+    world: scandinavian-reformation-kingdoms (S-03, held ahead of its entry)
+    why: 'S-03: the Swedish crown''s own history of its German war.'
+    url: https://archive.org/details/10717051bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653.txt
+  - title: A discouerie and batterie of the great fort of vnwritten traditions
+    author: Martin Chemnitz
+    translator: R. V.
+    year: '1582'
+    world: the-english-reformation-and-elizabethan-settleme; lutheran-wittenberg-and-its-congregations (S-03, held ahead of its entry)
+    why: 'S-03: Chemnitz in an Elizabethan English translation.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_a-discouerie-and-batteri_martinus-chemnitius_1582
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt
+  - title: Examen Concilii Tridentini (German)
+    author: Martin Chemnitz
+    translator: R. Bendixen
+    year: '1884'
+    world: lutheran-wittenberg-and-its-congregations (S-03, held ahead of its entry)
+    why: 'S-03: the Examen in German.'
+    url: https://archive.org/details/examenconciliitr0000mart
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt
+  - title: Examen Concilii Tridentini
+    author: Martin Chemnitz
+    translator: Eduard Preuss (ed.)
+    year: '1861'
+    world: lutheran-wittenberg-and-its-congregations (S-03, held ahead of its entry)
+    why: 'S-03: Chemnitz''s own text, which the sweep names as lacking.'
+    url: https://archive.org/details/examenconciliitr0000vind
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt
+  - title: Berichte der Augenzeugen über das münsterische Wiedertäuferreich
+    author: C. A. Cornelius (ed.)
+    translator: ''
+    year: '1853'
+    world: the-anabaptist-movements (S-76, held ahead of its entry)
+    why: 'S-76: Gresbeck''s eyewitness report from inside the besieged city.'
+    url: https://archive.org/details/berichtederaugen00corn
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt
+  - title: Aus dem Kampf der Schwärmer gegen Luther (Flugschriften aus der Reformationszeit X)
+    author: Ludwig Enders (ed.)
+    translator: ''
+    year: '1893'
+    world: lutheran-wittenberg-and-its-congregations; martin-luther (S-50, held ahead of its entry)
+    why: 'S-50: a Müntzer text of his own, which the sweep names as lacking.'
+    url: https://archive.org/details/aus-dem-kampf-der-schwarmer-gegen-luther--1893_1893
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt
+  - title: Tagebuch von Erling und Heiligenberg (1627-1648)
+    author: Maurus Friesenegger
+    translator: ''
+    year: '1833'
+    world: the-tridentine-church (S-03, held ahead of its entry)
+    why: 'S-03: a Catholic village diary of the war in Bavaria.'
+    url: https://archive.org/details/bub_gb_nM5AAAAAcAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833.txt
+  - title: A General Collection of Treatys, vol. I
+    author: anonymous
+    translator: ''
+    year: '1732'
+    world: the-tridentine-church (S-48, held ahead of its entry)
+    why: 'S-48: the treaty of Münster in an eighteenth-century English.'
+    url: https://archive.org/details/ageneralcollect02wgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732.txt
+  - title: 'Loci theologici, ed. Preuss: front matter and Vita Gerhardi'
+    author: Johann Gerhard
+    translator: Eduard Preuss (ed.)
+    year: '1863'
+    world: S-03, held with no shelf
+    why: 'S-03: the life of Gerhard, the chief Lutheran dogmatician of the age, which the sweep names as lacking.'
+    url: https://archive.org/details/LociTheologici
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhard-johann_loci-theologici-front-matter-and-vita-lat_preuss1863.txt
+  - title: Loci theologici, tomus I (ed. Preuss)
+    author: Johann Gerhard
+    translator: Eduard Preuss (ed.)
+    year: '1863'
+    world: S-03, held with no shelf
+    why: 'S-03: Gerhard''s Loci (1610-1622), the summa of Lutheran orthodoxy.'
+    url: https://archive.org/details/LociTheologici
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhard-johann_loci-theologici-t1-lat_preuss1863.txt
+  - title: Meditationes sacrae
+    author: Johann Gerhard
+    translator: ''
+    year: '1633'
+    world: S-03, held with no shelf
+    why: 'S-03: the Latin original of the Meditations.'
+    url: https://archive.org/details/ioan00gerh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhard-johann_meditationes-sacrae-lat_1633.txt
+  - title: Gerhard's Sacred Meditations
+    author: Johann Gerhard
+    translator: Charles W. Heisler
+    year: '1896'
+    world: S-03, held with no shelf
+    why: 'S-03: Gerhard''s devotional book in English.'
+    url: https://archive.org/details/sacredmeditation0000revh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhard-johann_sacred-meditations_heisler1896.txt
+  - title: Gedichte von Paul Gerhardt
+    author: Paul Gerhardt
+    translator: Karl Goedeke (ed.)
+    year: '1877'
+    world: S-03, held with no shelf
+    why: 'S-03: Paul Gerhardt''s hymns in German, which the sweep names as lacking.'
+    url: https://archive.org/details/gedichte00gerh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhardt-paul_gedichte-deu_goedeke1877.txt
+  - title: Paul Gerhardt's Spiritual Songs
+    author: Paul Gerhardt
+    translator: John Kelly
+    year: '1867'
+    world: S-03, held with no shelf
+    why: 'S-03: Gerhardt''s hymns in English.'
+    url: https://archive.org/details/paulgerhardtssp00gerhgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gerhardt-paul_spiritual-songs_kelly1867.txt
+  - title: Historische Vierteljahrschrift 5 (1902), with Götze, Die zwölf Artikel der Bauern 1525
+    author: Alfred Götze (ed.)
+    translator: ''
+    year: '1902'
+    world: lutheran-wittenberg-and-its-congregations; the-anabaptist-movements (S-50, held ahead of its entry)
+    why: 'S-50: a readable Twelve Articles in German, the want the sweep names.'
+    url: https://archive.org/details/historische-vierteljahrschrift-5.1902
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt
+  - title: The causes for which ... Gustavus Adolphus ... is constrained to move with an armie into Germany
+    author: Gustavus II Adolphus
+    translator: ''
+    year: '1631'
+    world: scandinavian-reformation-kingdoms (S-03, held ahead of its entry)
+    why: 'S-03: the Swedish side of the war, in its own words.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-causes-for-which-gus_gustavus-ii-adolphus_1631
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt
+  - title: Kerssenbrochs Wiedertäufergeschichte, erste Hälfte (Geschichtsquellen des Bisthums Münster 5)
+    author: Hermann von Kerssenbroch
+    translator: Heinrich Detmer (ed.)
+    year: '1900'
+    world: the-anabaptist-movements (S-76, held ahead of its entry)
+    why: 'S-76: the Münster schoolmaster''s history of the Anabaptist kingdom, which the sweep names.'
+    url: https://archive.org/details/bub_gb_N2orAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt
+  - title: Kerssenbrochs Wiedertäufergeschichte, zweite Hälfte (Geschichtsquellen des Bisthums Münster 6)
+    author: Hermann von Kerssenbroch
+    translator: Heinrich Detmer (ed.)
+    year: '1899'
+    world: the-anabaptist-movements (S-76, held ahead of its entry)
+    why: 'S-76: the rest of Kerssenbroch, with John of Leiden''s reign.'
+    url: https://archive.org/details/bub_gb_32srAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt
+  - title: Die Bekenntnisschriften der reformierten Kirche
+    author: E. F. Karl Müller (ed.)
+    translator: ''
+    year: '1903'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: the Heidelberg Catechism in its German of 1563.'
+    url: https://archive.org/details/diebekenntnissc00mlgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt
+  - title: Collectio confessionum in ecclesiis reformatis publicatarum
+    author: H. A. Niemeyer (ed.)
+    translator: ''
+    year: '1840'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: the Latin Heidelberg Catechism of 1563, beside the German.'
+    url: https://archive.org/details/collectioconfess0000unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt
+  - title: '[Olevian on the Lord''s Supper at Heidelberg] (1575)'
+    author: Caspar Olevian
+    translator: ''
+    year: '1575'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: Olevian in his own German.'
+    url: https://archive.org/details/bub_gb_W3dSAAAAcAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt
+  - title: An Exposition of the Symbole of the Apostles
+    author: Caspar Olevian
+    translator: John Fielde
+    year: '1581'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: an Olevian text, which the sweep names as lacking.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_an-exposition-of-the-sym_olevian-casper_1581
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt
+  - title: Translations and Reprints from the Original Sources of European History, vol. II
+    author: University of Pennsylvania, Department of History
+    translator: James Harvey Robinson and Merrick Whitcomb (No. 6)
+    year: '1908'
+    world: lutheran-wittenberg-and-its-congregations (S-50, held ahead of its entry)
+    why: 'S-50: an English Twelve Articles, the want the sweep names.'
+    url: https://archive.org/details/translationrepri0002unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt
+  - title: Restitution rechter und gesunder christlicher Lehre
+    author: Bernhard Rothmann
+    translator: ''
+    year: '1888'
+    world: the-anabaptist-movements (S-76, held ahead of its entry)
+    why: 'S-76: the Münster preacher''s own manifesto of the kingdom.'
+    url: https://archive.org/details/restitutionrecht0000roth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt
+  - title: Zwei Schriften des Münsterschen Wiedertäufers Bernhard Rothmann
+    author: Bernhard Rothmann
+    translator: Heinrich Detmer and Robert Krumbholtz (eds.)
+    year: '1904'
+    world: the-anabaptist-movements (S-76, held ahead of its entry)
+    why: 'S-76: Rothmann''s confession on the sacraments, before the kingdom.'
+    url: https://archive.org/details/bub_gb_43kwAQAAMAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904.txt
+  - title: 'Thomas Münzer: eine Biographie'
+    author: Johann Karl Seidemann
+    translator: ''
+    year: '1842'
+    world: lutheran-wittenberg-and-its-congregations (S-50, held ahead of its entry)
+    why: 'S-50: Müntzer''s letters, printed from the Dresden archive.'
+    url: https://archive.org/details/bub_gb_OOBEAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt
+  - title: The Commentary of Dr. Zacharias Ursinus on the Heidelberg Catechism
+    author: Zacharias Ursinus
+    translator: G. W. Williard
+    year: '1852'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: an Ursinus text, which the sweep names as lacking, in English.'
+    url: https://archive.org/details/commdrza00ursi
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt
+  - title: Doctrinae Christianae compendium, seu commentarii catechetici
+    author: Zacharias Ursinus
+    translator: ''
+    year: '1585'
+    world: the-reformed-cities-zurich-and-geneva (S-32, held ahead of its entry)
+    why: 'S-32: Ursinus''s commentary in Latin, the language he lectured in.'
+    url: https://archive.org/details/doctrinaechristi00ursi
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursinus_doctrinae-christianae-compendium-lat_thomas1585.txt
+  - title: The Summe of Christian Religion
+    author: Zacharias Ursinus
+    translator: Henry Parry
+    year: '1591'
+    world: the-reformed-cities-zurich-and-geneva; the-english-reformation-and-elizabethan-settleme (S-32, held ahead of its entry)
+    why: 'S-32: the Heidelberg teaching as Elizabethan England read it.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-summe-of-christian-r_ursinus-zacharias_1587
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursinus_summe-of-christian-religion_parry-barnes1591.txt
+  - title: Strassburg im dreissigjährigen Kriege (1618-1648)
+    author: Johann Jakob Walther
+    translator: Rudolf Reuss (ed.)
+    year: '1879'
+    world: S-03, held with no shelf
+    why: 'S-03: a Lutheran city''s chronicle of the war, year by year.'
+    url: https://archive.org/details/strassburgimdrei00walt
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: walther-johann-jakob_strassburg-im-dreissigjaehrigen-kriege-chronik-deu_reuss1879.txt
+  - title: Friedens-Schluß ... zu Münster in Westphalen (1648)
+    author: Peace of Westphalia (Münster)
+    translator: ''
+    year: '1648'
+    world: the-tridentine-church (S-48, held ahead of its entry)
+    why: 'S-48: the Münster treaty in a German print of 1648.'
+    url: https://archive.org/details/10893592bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648.txt
+  - title: Friedens-Schluß ... zu Oßnabrück (1648)
+    author: Peace of Westphalia (Osnabrück)
+    translator: ''
+    year: '1648'
+    world: the-tridentine-church; the-reformed-cities-zurich-and-geneva (S-48, held ahead of its entry)
+    why: 'S-48: the Osnabrück treaty as Germans read it in 1648.'
+    url: https://archive.org/details/11222699bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+  - title: Quellensammlung zur Geschichte der Deutschen Reichsverfassung (2nd ed.)
+    author: Karl Zeumer (ed.)
+    translator: ''
+    year: '1913'
+    world: the-tridentine-church; the-reformed-cities-zurich-and-geneva (S-48, held ahead of its entry)
+    why: 'S-48: the Instrumentum Pacis Osnabrugensis in Latin, the want the sweep names.'
+    url: https://archive.org/details/quellensammlungz01zeumuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt

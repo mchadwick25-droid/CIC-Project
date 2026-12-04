@@ -1,6 +1,7 @@
 source_file: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt
 assignments:
-- work: 'Bermejo, Glorias religiosas de Sevilla: the Cofradía de Nuestra Señora de los Ángeles (los Negritos)'
+- row_id: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882--bermejo-glorias-religiosas-de-sevilla-the-cofradia-de
+  work: 'Bermejo, Glorias religiosas de Sevilla: the Cofradía de Nuestra Señora de los Ángeles (los Negritos)'
   author: bermejo-y-carballo
   locus: file lines 20108-21163
   atlas_ids:

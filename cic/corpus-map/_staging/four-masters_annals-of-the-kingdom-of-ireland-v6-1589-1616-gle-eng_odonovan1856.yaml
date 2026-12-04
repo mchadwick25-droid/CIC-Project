@@ -1,6 +1,7 @@
 source_file: four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856.txt
 assignments:
-- work: Annals of the Four Masters, 1589-1616
+- row_id: four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856--annals-of-the-four-masters-1589-1616
+  work: Annals of the Four Masters, 1589-1616
   author: four-masters
   locus: the annals, file lines 1087-36868
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt
 assignments:
-- work: Vitoria, De Indis and De iure belli relectiones (1539), Latin and English
+- row_id: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917--vitoria-de-indis-and-de-iure-belli-relectiones-1539-latin
+  work: Vitoria, De Indis and De iure belli relectiones (1539), Latin and English
   author: vitoria
   locus: English, file lines 5638-11352; Latin, 12973-19972
   atlas_ids:

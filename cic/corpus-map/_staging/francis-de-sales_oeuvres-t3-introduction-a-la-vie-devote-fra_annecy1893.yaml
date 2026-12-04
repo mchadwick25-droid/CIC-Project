@@ -1,6 +1,7 @@
 source_file: francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt
 assignments:
-- work: Francis de Sales, Introduction à la vie dévote (1609/1619)
+- row_id: francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893--francis-de-sales-introduction-a-la-vie-devote-1609-1619
+  work: Francis de Sales, Introduction à la vie dévote (1609/1619)
   author: francis-de-sales
   locus: the text of 1619, file lines 3407-20173; the first edition from 20176
   atlas_ids:

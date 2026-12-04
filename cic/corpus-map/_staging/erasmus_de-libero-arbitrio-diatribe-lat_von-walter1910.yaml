@@ -1,6 +1,7 @@
 source_file: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt
 assignments:
-- work: Erasmus, De libero arbitrio diatribe (1524)
+- row_id: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910--erasmus-de-libero-arbitrio-diatribe-1524
+  work: Erasmus, De libero arbitrio diatribe (1524)
   author: erasmus
   locus: the Latin text, file lines 1578-6188
   atlas_ids:

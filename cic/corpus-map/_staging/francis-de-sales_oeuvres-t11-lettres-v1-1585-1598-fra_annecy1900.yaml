@@ -1,6 +1,7 @@
 source_file: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt
 assignments:
-- work: Francis de Sales, Letters I-CXX (1585-1598)
+- row_id: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900--francis-de-sales-letters-i-cxx-1585-1598
+  work: Francis de Sales, Letters I-CXX (1585-1598)
   author: francis-de-sales
   locus: letters from file line 1452
   atlas_ids:

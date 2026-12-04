@@ -1,6 +1,7 @@
 source_file: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt
 assignments:
-- work: 'Ortiz de Zúñiga, Annales de Sevilla: the black people and their confraternity'
+- row_id: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677--ortiz-de-zuniga-annales-de-sevilla-the-black-people-and
+  work: 'Ortiz de Zúñiga, Annales de Sevilla: the black people and their confraternity'
   author: ortiz-de-zuniga
   locus: file lines 46563-46652, 77485-77494, 89563-89572
   atlas_ids:

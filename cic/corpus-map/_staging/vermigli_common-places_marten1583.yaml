@@ -1,6 +1,7 @@
 source_file: vermigli_common-places_marten1583.txt
 assignments:
-- work: Vermigli, The Common Places, English by Marten (1583)
+- row_id: vermigli_common-places_marten1583--vermigli-the-common-places-english-by-marten-1583
+  work: Vermigli, The Common Places, English by Marten (1583)
   author: vermigli
   locus: whole file
   atlas_ids:

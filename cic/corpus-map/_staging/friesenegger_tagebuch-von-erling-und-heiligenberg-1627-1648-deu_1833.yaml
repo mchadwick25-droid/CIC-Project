@@ -1,0 +1,13 @@
+source_file: friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833.txt
+assignments:
+- row_id: friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833--friesenegger-tagebuch-von-erling-und-heiligenberg-1627-1648
+  work: Friesenegger, Tagebuch von Erling und Heiligenberg (1627-1648)
+  author: friesenegger
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: A Benedictine's diary of the Swedish war in a Bavarian village, 1627-1648. Second witness, OCR
+    poor. Held for S-03.
+  language: deu

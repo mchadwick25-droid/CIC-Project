@@ -1,6 +1,7 @@
 source_file: boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt
 assignments:
-- work: Boverius, Annales Minorum Capucinorum, tome I (1632)
+- row_id: boverius_annales-minorum-capucinorum-t1-lat_landry1632--boverius-annales-minorum-capucinorum-tome-i-1632
+  work: Boverius, Annales Minorum Capucinorum, tome I (1632)
   author: boverius
   locus: whole file
   atlas_ids:

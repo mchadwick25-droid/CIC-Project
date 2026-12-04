@@ -1,6 +1,7 @@
 source_file: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt
 assignments:
-- work: Gonsalvius Montanus, A discovery and playne declaration ... (English, 1568)
+- row_id: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568--gonsalvius-montanus-a-discovery-and-playne-declaration
+  work: Gonsalvius Montanus, A discovery and playne declaration ... (English, 1568)
   author: gonsalvius-montanus
   locus: whole file
   atlas_ids:

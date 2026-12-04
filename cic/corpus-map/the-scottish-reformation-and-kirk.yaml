@@ -3,6 +3,25 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-scottish-reformation-and-kirk
 works:
+- row_id: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866--adair-a-true-narrative-1623-1670-stewart-history-of-the
+  work: Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland
+  author: adair-patrick
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Belfast minister Patrick Adair's own history of the Ulster Presbyterians from
+    1623, written in the 1670s, with Andrew Stewart's account. The Scottish Kirk entry is
+    the nearest; Ulster Presbyterians have none. Primary voice, OCR good. Held for S-14.
+  source_file: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt
+- row_id: blair-robert_life-autobiography-1593-1636_mcrie1848--blair-autobiography-with-the-irish-years-at-bangor
+  work: Blair, Autobiography, with the Irish years at Bangor
+  author: blair-robert
+  locus: the Irish years, file lines 3127-5382
+  role: tradition
+  confidence: needs-ruling
+  note: A Scots minister's own account of his ministry at Bangor, County Down, from 1623 and
+    the Six Mile Water revival. Primary voice, OCR good. Held for S-14.
+  source_file: blair-robert_life-autobiography-1593-1636_mcrie1848.txt
 - row_id: calderwood_history-of-the-kirk-v3-1570-1583_thomson1843--the-history-of-the-kirk-of-scotland-vol-iii-the-years-1570-1583-the-as
   work: 'The History of the Kirk of Scotland, Vol. III: the years 1570-1583 (the Assemblies
     under the Regents and the young King, the Leith agreement, the struggle over bishops,
@@ -364,6 +383,15 @@ works:
   note: The Scots Confession in Latin. Placed on the running head only. Second witness, noisy
     OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867--reid-history-of-the-presbyterian-church-in-ireland-vol-i
+  work: Reid, History of the Presbyterian Church in Ireland, vol. I (1867)
+  author: reid-james-seaton
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century history of the Ulster Presbyterians from 1603, with an appendix
+    of original papers. Context. Held for S-14.
+  source_file: reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
 - row_id: rutherford_letters_bonar1891--letters-of-samuel-rutherford
   work: Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of
     his Life and Biographical Notices of his Correspondents
@@ -440,6 +468,16 @@ works:
 
     '
   source_file: st-andrews-kirk-session_register-pt2-1582-1600_hay-fleming1890.txt
+- row_id: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845--livingstone-a-brief-historical-relation-of-the-life-of-mr
+  work: Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone, written
+    by himself
+  author: tweedie
+  locus: file lines 5429-8301
+  role: tradition
+  confidence: needs-ruling
+  note: A Scots minister's life written by himself, with his years at Killinchy in Ulster
+    (1630-1635). Primary voice, OCR fair. Held for S-14.
+  source_file: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt
 - row_id: wariston_diary-1632-1639_paul1911--diary-of-sir-archibald-johnston-of-wariston-1632-1639
   work: Diary of Sir Archibald Johnston of Wariston, 1632-1639 (the 'Memento quamdiu vivas'
     of 1632-1634 and the diary of 1637-1639)

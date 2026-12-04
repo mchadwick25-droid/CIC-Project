@@ -1,6 +1,7 @@
 source_file: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt
 assignments:
-- work: Valdés, Alfabeto christiano, English by Wiffen
+- row_id: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861--valdes-alfabeto-christiano-english-by-wiffen
+  work: Valdés, Alfabeto christiano, English by Wiffen
   author: valdes-juan
   locus: the dialogue from file line 2986
   atlas_ids:

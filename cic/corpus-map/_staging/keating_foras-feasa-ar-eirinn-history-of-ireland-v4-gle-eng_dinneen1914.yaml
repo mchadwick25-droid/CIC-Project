@@ -1,6 +1,7 @@
 source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914.txt
 assignments:
-- work: Keating, Foras Feasa ar Éirinn, vol. IV
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914--keating-foras-feasa-ar-eirinn-vol-iv
+  work: Keating, Foras Feasa ar Éirinn, vol. IV
   author: keating
   locus: whole file
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: erasmus_colloquies-v1_bailey-johnson1878.txt
 assignments:
-- work: Erasmus, Colloquies, English by Bailey, vol. I
+- row_id: erasmus_colloquies-v1_bailey-johnson1878--erasmus-colloquies-english-by-bailey-vol-i
+  work: Erasmus, Colloquies, English by Bailey, vol. I
   author: erasmus
   locus: the Colloquies, file lines 2266-25127
   atlas_ids:

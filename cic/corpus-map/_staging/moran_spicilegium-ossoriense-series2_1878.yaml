@@ -1,6 +1,7 @@
 source_file: moran_spicilegium-ossoriense-series2_1878.txt
 assignments:
-- work: 'Moran, Spicilegium Ossoriense, second series: documents of the Irish Catholic church'
+- row_id: moran_spicilegium-ossoriense-series2_1878--moran-spicilegium-ossoriense-second-series-documents-of-the
+  work: 'Moran, Spicilegium Ossoriense, second series: documents of the Irish Catholic church'
   author: moran
   locus: whole file
   atlas_ids:

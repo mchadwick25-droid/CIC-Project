@@ -1,6 +1,7 @@
 source_file: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt
 assignments:
-- work: Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)
+- row_id: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548--erasmus-paraphrase-upon-the-new-testament-english-first-tome
+  work: Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)
   author: erasmus
   locus: Udall's dedication, file lines 173-1596
   atlas_ids:

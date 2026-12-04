@@ -1,6 +1,7 @@
 source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908.txt
 assignments:
-- work: Keating, Foras Feasa ar Éirinn, vol. II
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908--keating-foras-feasa-ar-eirinn-vol-ii
+  work: Keating, Foras Feasa ar Éirinn, vol. II
   author: keating
   locus: whole file
   atlas_ids:

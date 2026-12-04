@@ -1,6 +1,7 @@
 source_file: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt
 assignments:
-- work: Estratto del processo di Pietro Carnesecchi (1566-1567), ed. Manzoni
+- row_id: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870--estratto-del-processo-di-pietro-carnesecchi-1566-1567-ed
+  work: Estratto del processo di Pietro Carnesecchi (1566-1567), ed. Manzoni
   author: manzoni
   locus: file lines 8878-26740
   atlas_ids:

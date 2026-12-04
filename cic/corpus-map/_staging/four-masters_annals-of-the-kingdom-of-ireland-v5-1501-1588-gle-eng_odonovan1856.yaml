@@ -1,6 +1,7 @@
 source_file: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt
 assignments:
-- work: Annals of the Four Masters, 1501-1588
+- row_id: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856--annals-of-the-four-masters-1501-1588
+  work: Annals of the Four Masters, 1501-1588
   author: four-masters
   locus: whole file
   atlas_ids:

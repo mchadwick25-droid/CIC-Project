@@ -1,6 +1,7 @@
 source_file: soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt
 assignments:
-- work: Soto, De iustitia et iure (1553)
+- row_id: soto-domingo_de-iustitia-et-iure-lat_portonariis1553--soto-de-iustitia-et-iure-1553
+  work: Soto, De iustitia et iure (1553)
   author: soto-domingo
   locus: whole file
   atlas_ids:

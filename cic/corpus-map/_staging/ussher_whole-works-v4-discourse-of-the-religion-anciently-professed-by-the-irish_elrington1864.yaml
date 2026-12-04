@@ -1,6 +1,7 @@
 source_file: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt
 assignments:
-- work: Ussher, A Discourse of the Religion anciently professed by the Irish and British (1631)
+- row_id: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864--ussher-a-discourse-of-the-religion-anciently-professed-by
+  work: Ussher, A Discourse of the Religion anciently professed by the Irish and British (1631)
   author: ussher
   locus: file lines 11445-19009
   atlas_ids:

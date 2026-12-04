@@ -1,6 +1,7 @@
 source_file: chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874.txt
 assignments:
-- work: Chaugy, Mémoires sur la vie et les vertus de sainte Jeanne-Françoise de Chantal
+- row_id: chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874--chaugy-memoires-sur-la-vie-et-les-vertus-de-sainte-jeanne
+  work: Chaugy, Mémoires sur la vie et les vertus de sainte Jeanne-Françoise de Chantal
   author: chaugy
   locus: the memoirs, file lines 1007-23605
   atlas_ids:

@@ -1,6 +1,7 @@
 source_file: cano-melchor_de-locis-theologicis-lat_gastius1563.txt
 assignments:
-- work: Cano, De locis theologicis (1563)
+- row_id: cano-melchor_de-locis-theologicis-lat_gastius1563--cano-de-locis-theologicis-1563
+  work: Cano, De locis theologicis (1563)
   author: cano-melchor
   locus: whole file
   atlas_ids:
