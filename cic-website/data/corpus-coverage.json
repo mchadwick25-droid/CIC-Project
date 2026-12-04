@@ -41547,6 +41547,102 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Grundtvig, Udvalgte Skrifter vol. IX (Begtrup 1909): writings of 1844-1861",
+          "author": "grundtvig",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909, read on the title page at host line 17); Project Runeberg states no licence of its own for the work."
+        },
+        {
+          "work": "Kierkegaard, Afsluttende uvidenskabelig Efterskrift (first printing, 1846)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846.txt",
+          "rights": "Public Domain (pd-us-by-date: the first printing of 1846, its year read on its title page as the edition transcribes it); the transcription is from Søren Kierkegaards Skrifter, which tekster.kb.dk dedicates to the public domain under CC0 1.0 (\"Materialet er dedikeret til public domain\"); the modern apparatus and corrections are not kept (Provenance note)."
+        },
+        {
+          "work": "Kierkegaard, In Vino Veritas (from Stadier paa Livets Vei), English, Hollander 1923",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page); Project Gutenberg releases the eBook as public domain in the USA."
+        },
+        {
+          "work": "Kierkegaard, Indøvelse i Christendom (first printing, 1850)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850.txt",
+          "rights": "Public Domain (pd-us-by-date: the first printing of 1850, its year read on its title page as the edition transcribes it); the transcription is from Søren Kierkegaards Skrifter, which tekster.kb.dk dedicates to the public domain under CC0 1.0 (\"Materialet er dedikeret til public domain\"); the modern apparatus and corrections are not kept (Provenance note)."
+        },
+        {
+          "work": "Kierkegaard, Kjerlighedens Gjerninger, part 1 (1847)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_kjerlighedens-gjerninger-pt1-dan_reitzel1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847). The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found) and no year from 1931 on appears in the text."
+        },
+        {
+          "work": "Kierkegaard, Kjerlighedens Gjerninger, part 2 (1847)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847). The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found) and no year from 1931 on appears in the text."
+        },
+        {
+          "work": "Kierkegaard, Preparation for a Christian Life and The Present Moment, English, Hollander 1923",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page); Project Gutenberg releases the eBook as public domain in the USA."
+        },
+        {
+          "work": "Kierkegaard, Samlede Værker 2nd ed. vol. XI (1929): writings of 1849-51",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1929, read on the title page at host line 25); Project Runeberg states no licence of its own for the work."
+        },
+        {
+          "work": "Kierkegaard, Samlede Værker 2nd ed. vol. XII (1929): Indøvelse i Christendom and writings of 1851",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1929, read on the title page at host line 17); Project Runeberg states no licence of its own for the work."
+        },
+        {
+          "work": "Kierkegaard, Samlede Værker vol. XIV (1906): the newspaper articles and Øieblikket, 1854-55",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The only strings that look like years from 1931 on are a count '2000' in the text (host line 8563) and the Stanford library's date-due stamps of 1991 (host lines 16307-16311), which are not text of the book."
+        },
+        {
+          "work": "Kierkegaard, Sygdommen til Døden (first printing, 1849)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_sygdommen-til-doden-first-printing-dan_reitzel1849.txt",
+          "rights": "Public Domain (pd-us-by-date: the first printing of 1849, its year read on its title page as the edition transcribes it); the transcription is from Søren Kierkegaards Skrifter, which tekster.kb.dk dedicates to the public domain under CC0 1.0 (\"Materialet er dedikeret til public domain\"); the modern apparatus and corrections are not kept (Provenance note)."
+        },
+        {
+          "work": "Kierkegaard, Synspunktet for min Forfatter-Virksomhed (written 1848, printed 1859)",
+          "author": "kierkegaard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859). The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found) and no year from 1931 on appears in the text."
+        },
+        {
           "work": "Rosenius, Pietisten, year 1847 (EFS reprint, 1877)",
           "author": "rosenius",
           "role": "tradition",

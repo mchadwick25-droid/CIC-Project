@@ -3072,7 +3072,7 @@ Nine files, 660,460 words (counted on the text kept), 4.07 MB, brought in the wa
 - Sudhoff Abt. 1 Bd. 13: title page "München und Berlin 1931", copyright 1931 by R. Oldenbourg (archive.org `b31365152_0013`); waits.
 - Novitskii (1884): HathiTrust record 008972639, two copies in full view, rights code pd; the viewer and text download refuse this client (403). For a person.
 - Spampanato vol. 2: the header now cites the title page of vol. 1 (`vitadigiordanobr01spam`, "MCMXXI").
-- Disk, in one unit: `cic/texts` holds 4,184.7 MB of files in decimal units (3.90 GiB) with this follow-up, which adds 4.07 MB.
+- Disk, in one unit: `cic/texts` holds 4,202.9 MB of files in decimal units (3.91 GiB) with this follow-up and the batch 6 follow-up merged; this follow-up adds 4.07 MB.
 
 **Lesser leads (finding 10), located, not taken.** Mr. De Labadie's Letter to his Daughter (1696, EEBO `bim_early-english-books-1641-1700_mr-de-labadies-letter-_labadie-de_1696`, microfilm, frames not read); Copie de deux lettres (1670, `bub_gb_oi1Kz9fcpnUC`, Public Domain Mark) and the German Abbildung und Beschreibung ... Jean de Labadie (1672, `bub_gb_G6g_AAAAcAAJ`, Public Domain Mark), contemporary pieces about Labadie rather than his own words; Bosco's Conversazioni tra un avvocato ed un curato di campagna (1860, `bub_gb_EZZBrSl2zYIC`, Public Domain Mark). Each needs a title-page and OCR check before it comes in; none was cheap enough to take here. The 1863 Il giovane provveduto PDF reported at donboscosanto.eu is unverified, for a person.
 

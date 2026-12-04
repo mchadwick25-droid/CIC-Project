@@ -41952,7 +41952,7 @@ queue:
     world: 'no entry yet (S-114, named with no source held)'
     why: 'S-114: a 1931 imprint (title page "München und Berlin 1931", copyright 1931 by R. Oldenbourg, in the OCR); open under the 1932 line on 1 January 2027, and brought in then. The Wellcome record carries an InC statement, which the date rule overrides from that day.'
     url: https://archive.org/details/b31365152_0013
-    rights_basis: 'pd-us-by-date from 2027-01-01 (published 1931)'
+    rights_basis: 'pd-us-by-date from 1 January 2027 (published 1931)'
     verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata read, title page year and copyright line read in the OCR; not downloaded (waits for 1 January 2027)'
     status: not-yet-downloaded
   - title: 'Une autobiographie de l''abbé Le Loutre (ed. Albert David), Nova Francia VI no. 1 (Jan.-Feb. 1931), pp. 1-34'
@@ -41962,7 +41962,7 @@ queue:
     world: 'no entry yet (S-120, named with no source held)'
     why: 'S-120: Le Loutre''s own account, first printed in Nova Francia (Paris) in 1931; open under the 1932 line on 1 January 2027. No digital copy of the issue was found here (BAnQ''s collections searched by web search; Gallica not tried); the citation is from the Université de Moncton''s Nova Francia bibliography. Webster''s English (Shediac, 1933) is not open.'
     url: https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/novafr.pdf
-    rights_basis: 'pd-us-by-date from 2027-01-01 (published 1931)'
+    rights_basis: 'pd-us-by-date from 1 January 2027 (published 1931)'
     verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: citation read in the Moncton bibliography by web search; no scan located'
     status: not-yet-downloaded
   - title: 'The Dialogue concerning Tyndale (The English Works of Sir Thomas More, vol. II)'
