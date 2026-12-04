@@ -293,7 +293,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 4147: Moreover, we perceived such a sweet odour [coming from the pile], as if
 ```
 
-### ANF1 4215-4233
+### ANF1 4215-4245
 ```
 4215: is burned.</h3>
 4216: 
@@ -314,6 +314,18 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 4231: </div3>
 4232: 
 4233: <div3 id="iv.iv.xix" n="xix" next="iv.iv.xx" prev="iv.iv.xviii" shorttitle="Chapter XIX.—Praise of the martyr..." title="Chapter XIX.—Praise of the martyr Polycarp.">
+4234: 
+4235: <h3 id="iv.iv.xix-p0.1">Chapter XIX.—Praise of the martyr
+4236: Polycarp.</h3>
+4237: 
+4238: <p id="iv.iv.xix-p1" shownumber="no">This, then, is the account of the blessed Polycarp,
+4239: who, being the twelfth that was martyred in Smyrna (reckoning those also
+4240: of Philadelphia), yet occupies a place of his own<note anchored="yes" id="iv.iv.xix-p1.1" n="472" place="end"><p class="endnote" id="iv.iv.xix-p2" shownumber="no"> Literally, “is alone
+4241: remembered.”</p> </note> in the memory of all men, insomuch that he
+4242: is everywhere spoken of by the heathen themselves. He was not merely an
+4243: illustrious teacher, but also a pre-eminent martyr, whose martyrdom all
+4244: desire to imitate, as having been altogether consistent with the Gospel
+4245: of Christ. For, having through patience overcome the unjust governor, and
 ```
 
 ### ANF1 4259-4278
@@ -726,8 +738,19 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 39879: to bathe at Ephesus, and perceiving Cerinthus within, rushed out of the
 ```
 
-### ANF1 54626-54638
+### ANF1 54615-54638
 ```
+54615: regards the form itself of the fast.<note anchored="yes" id="ix.viii.iii-p2.2" n="4801" place="end"><p class="endnote" id="ix.viii.iii-p3" shownumber="no"> According to Harvey, the early paschal controversy
+54616: resolved itself into two particulars: (<i>a</i>) as regards the precise
+54617: day on which our Lord’s resurrection should be celebrated;
+54618: (<i>b</i>) as regards the custom of the fast preceding it.</p> </note>
+54619: For some consider themselves bound to fast one day, others two days,
+54620: others still more, while others [do so during] forty: the diurnal and the
+54621: nocturnal hours they measure out together as their [fasting] day.<note anchored="yes" id="ix.viii.iii-p3.1" n="4802" place="end"><p class="endnote" id="ix.viii.iii-p4" shownumber="no"> Both reading and punctuation
+54622: are here subjects of controversy. We have followed Massuet and
+54623: Harvey.</p> </note> And this variety among the observers [of the fasts]
+54624: had not its origin in our time, but long before in that of our
+54625: predecessors, some of whom probably, being not very accurate in their
 54626: observance of it,
 54627: 
 54628: <pb href="/ccel/schaff/anf01/Page_569.html" id="ix.viii.iii-Page_569" n="569" />
@@ -900,6 +923,21 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 13095: <p class="Footnote" id="viii.iii.xiv-p6" shownumber="no"> “That hath the (or, any) dispute” (<span class="Greek" id="viii.iii.xiv-p6.1">ἀμφιβολίαν</span>); comp. <scripRef id="viii.iii.xiv-p6.2" osisRef="Bible:Matt.5.23-Matt.5.24" parsed="|Matt|5|23|5|24" passage="Matt. v. 23, 24">Matt. v. 23, 24</scripRef>.   </p></note> with his fellow come together with you, until they be reconciled, that your sacrifice may not be profaned. 3. For this is that which was spoken by the Lord: In every place and time offer to me a pure sacrifice;<note anchored="yes" id="viii.iii.xiv-p6.3" n="2495" place="foot">
 13096: 
 13097: <p class="Footnote" id="viii.iii.xiv-p7" shownumber="no"> [See <scripRef id="viii.iii.xiv-p7.1" osisRef="Bible:Mal.1.11" parsed="|Mal|1|11|0|0" passage="Mal. i. 11">Mal. i. 11</scripRef>. See Irenæus, cap. xvii. 5, vol. i. <a href="/ccel/schaff/anf01.html#Page_484" id="viii.iii.xiv-p7.2" shape="rect" xml:link="simple">p. 484</a>.]  </p></note> for I am a great King, saith the Lord, and my name is wonderful among the nations.<note anchored="yes" id="viii.iii.xiv-p7.3" n="2496" place="foot">
+```
+
+### ANF7 16240-16250
+```
+16240: <p class="Footnote" id="ix.viii.ii-p23" shownumber="no"> <scripRef id="ix.viii.ii-p23.1" osisRef="Bible:Isa.52.5" parsed="|Isa|52|5|0|0" passage="Isa. lii. 5">Isa. lii. 5</scripRef>.  </p></note>  </p>
+16241: 
+16242: <h5 id="ix.viii.ii-p23.2">A Mystical Thanksgiving.</h5>
+16243: 
+16244: <p class="BodyText" id="ix.viii.ii-p24" shownumber="no"><span class="sc" id="ix.viii.ii-p24.1">XXXV</span>. Be ye always thankful, as faithful and honest servants; and concerning the eucharistical thanksgiving say thus:<note anchored="yes" id="ix.viii.ii-p24.2" n="3455" place="foot">
+16245: 
+16246: <p class="Footnote" id="ix.viii.ii-p25" shownumber="no"> [See the eucharistic prayer in <cite id="ix.viii.ii-p25.1">Teaching</cite>, chap. ix. The correspondences and divergences are alike interesting.—R.]  </p></note> We thank Thee, our Father, for that life which Thou hast made known to us by <name id="ix.viii.ii-p25.2">Jesus</name> Thy Son, by whom Thou madest all things, and takest care of the whole world; whom Thou hast sent to become man for our salvation; whom Thou hast permitted to suffer and to die; whom Thou hast raised up, and been pleased to glorify, and hast set Him down on Thy right hand; by whom Thou hast promised us the resurrection of the dead. Do thou, O Lord Almighty, everlasting God, so gather together Thy Church from the ends of the earth into Thy kingdom, as this <span id="ix.viii.ii-p25.3" style="font-style:italic; ">corn</span> was once scattered, and is now become one loaf. We also, our Father, thank Thee for the precious blood of <name id="ix.viii.ii-p25.4">Jesus Christ</name>, which was shed for us and for His precious body, whereof we celebrate this representation, as Himself appointed us, “to show forth His death.”<note anchored="yes" id="ix.viii.ii-p25.5" n="3456" place="foot">
+16247: 
+16248: <p class="Footnote" id="ix.viii.ii-p26" shownumber="no"> <scripRef id="ix.viii.ii-p26.1" osisRef="Bible:1Cor.11.26" parsed="|1Cor|11|26|0|0" passage="1 Cor. xi. 26">1 Cor. xi. 26</scripRef>.  </p></note> For through Him glory is to be given to Thee for ever. Amen. Let no one eat of these things that is not initiated; but those only who have been baptized into the death of the Lord. But if any one that is not initiated conceal himself, and partake of the same, “he eats eternal damnation;”<note anchored="yes" id="ix.viii.ii-p26.2" n="3457" place="foot">
+16249: 
+16250: <p class="Footnote" id="ix.viii.ii-p27" shownumber="no"> <scripRef id="ix.viii.ii-p27.1" osisRef="Bible:1Cor.11.59" parsed="|1Cor|11|59|0|0" passage="1 Cor. xi. 59">1 Cor. xi. 59</scripRef>.[See <!-- <a href="#p382e1" id="ix.viii.ii-p27.2"> -->Elucidation I<!-- </a> -->. p. 382, <span id="ix.viii.ii-p27.3" style="font-style:italic; ">supra</span>.]  </p></note> because, being not of the faith of Christ, he has partaken of such things as it is not lawful for him to partake of, to his own punishment. But if any one is a partaker through ignorance, instruct him quickly, and initiate him, that he may not go out and despise you.  </p>
 ```
 
 ## ANF9 = `cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml`
@@ -1168,6 +1206,38 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 31444: found in other writers; thus, in the Pseudo-Justinian
 ```
 
+### NPNF1 31455-31467
+```
+31455: that Irenæus agreed with Victor as to the proper time of keeping
+31456: the feast, and yet he did not agree with him in his desire to
+31457: excommunicate those who followed the other practice.</p></note></p>
+31458: 
+31459: <p id="iii.x.xxv-p27">12. “For the controversy
+31460: is not only concerning the day, but also concerning the very manner of
+31461: the fast. For some think that they should fast one day, others two, yet
+31462: others more; some, moreover, count their day as consisting of forty
+31463: hours day and night.<note place="end" n="1708" id="iii.x.xxv-p27.1"><p class="endnote" id="iii.x.xxv-p28"> The punctuation of this sentence is a disputed matter. Some
+31464: editors omit the semicolon after the words “yet others
+31465: more,” translating, “For some think that they should fast
+31466: one day, others two, yet others more, and some forty; and they count
+31467: the hours of the day and night together as their day.” The sense
+```
+
+### NPNF1 31473-31483
+```
+31473: connection by Irenæus, as we learn from Tertullian that it was
+31474: very common; whereas we have no other trace of the forty days’
+31475: fast at so early a date (cf. the next note).</p></note></p>
+31476: 
+31477: <p id="iii.x.xxv-p29">13. And this variety in its
+31478: observance has not originated in our time; but long before in that of
+31479: our ancestors.<note place="end" n="1709" id="iii.x.xxv-p29.1"><p id="iii.x.xxv-p30"> The
+31480: fast preceding the celebration of the paschal supper, which has grown
+31481: gradually into our Lent of forty days preceding Easter, is, we are told
+31482: here by Irenæus, much older than his day. It is thus carried back
+31483: at least close to apostolic times, and there is no reason to think that
+```
+
 ### NPNF1 31512-31627
 ```
 31512: (<i>Hom. in Lev.</i> X. 2). The present duration of the
@@ -1323,7 +1393,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 72: ὑπὲρ τῶν ἐκ παντὸς γένους ἀνθρώπων ἀδίκως μισουμένων καὶ
 ```
 
-### JUS-G 374-390
+### JUS-G 374-391
 ```
 374: ποτὲ δ᾿ αὖ διὰ μαγικῶν στροφῶν χειροῦνται πάντας τοὺς οὐκ
 375: ἔσθ᾿ ὅπως ὑπὲρ τῆς αὐτῶν σωτηρίας ἀγωνιζομένους), ὅν τρόπον
@@ -1342,6 +1412,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 388: ἀδίκως μισοῦντας πείθειν πειρώμενοι, ὅπως οἱ κατὰ τὰς τοῦ
 389: Χριστοῦ καλὰς ὑποθημοσύνας βιώσαντες εὐέλπιδες ὧσι σὺν ἡμῖν
 390: τῶν αὐτῶν παρὰ τοῦ πάντων δεσπόζοντος θεοῦ τυχεῖν. Ἵνα
+391: δὲ μὴ σοφίζεσθαι ὑμᾶς δόξωμεν, ὀλίγων τινῶν τῶν παρ᾿ αὐτοῦ
 ```
 
 ### JUS-G 1750-1788
