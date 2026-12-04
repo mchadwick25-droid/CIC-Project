@@ -1,0 +1,12 @@
+source_file: novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875.txt
+assignments:
+- row_id: novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875--novakovic-srpski-pomenici
+  work: 'Novaković, Српски поменици XV-XVIII века (Београд: Државна штампарија, 1875)'
+  author: novakovic
+  locus: 'The whole study (file lines 13-13628); the dated marginal notes of the Peć pomenik (1610s-1630s and later) at file lines 272-302; the registers from file line 1728. Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: tradition
+  confidence: needs-ruling
+  note: 'A study by a Serbian scholar of the church''s own commemoration books, quoting them in Church Slavonic with Serbian commentary. The OCR of the Slavonic is poor, so treat this as a second witness until checked against the page image. The Ottoman Orthodoxy entry is Greek-centred, so whether Serbian colophons sit under it is the tree''s question. Held also ahead of S-79.'
+  language: chu

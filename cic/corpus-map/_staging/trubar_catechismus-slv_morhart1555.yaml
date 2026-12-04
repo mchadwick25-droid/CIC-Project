@@ -1,0 +1,12 @@
+source_file: trubar_catechismus-slv_morhart1555.txt
+assignments:
+- row_id: trubar_catechismus-slv_morhart1555--catechismus-1555
+  work: 'Primož Trubar, Catechismus (Ulrich Morhart, 1555)'
+  author: trubar
+  locus: 'whole text; title page OCR at file lines 22-24; preface ''Vsem vernim'' at file lines 25-39; the question-and-answer text from file line 41; ''KONEZ'' at file line 646. A host line number plus 12 gives this file''s line number.'
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: tradition
+  confidence: needs-ruling
+  note: 'A primary Slovene voice, the first book of the Slovene Lutheran reformer in this batch, named by the host record and not by the title page. The OCR is poor to fair, so treat it as a second witness until each wording is checked against the page image. Held ahead of S-115.'
+  language: slv

@@ -1,0 +1,1230 @@
+Title: Bullinger Henrik és Fejértóy János levelezése (title pages, host lines 5-7 and 17-19)
+Creator: "Irta Erdős Károly" (host lines 9-11 and 21-23); the host record gives "Erdős, Károly (1887-1971) (református teológus)"; the letters in it are by Fejértóy János (signed in the OCR "Joannes Feyerthoy", "Feyérthóy János", "Joannes Feyertoy, Ungarus") to Heinrich Bullinger.
+Publisher: Debreczen, "Debreczen sz. kir. város könyvnyomda-vállalata", 1913 (title pages, host lines 16 and 28-29; OCR "DEBRECZEN SZ. KIR. VÁROS KÖNYVNYOMDA-VÁLLALATA. 1913" and "191 £"); the host record gives "Debrecen, Városi Ny."
+Publication Date: 1913 (title page, host line 16, OCR "1913"; the second title page reads "191 £" at line 28 and the printer's line "1913-832" at line 29); the host record gives "1913". The letters printed in it are dated 26 March 1551, 10 October 1551, 9 November 1553 and 18 July 1555 (host lines 354, 541, 604, 748).
+Rights: Public Domain (pd-us-by-date: published 1913). The host record (DSpace handle 2437/108218, Debrecen University Electronic Archive) carries no rights or licence field in the metadata read (title, author, date, publisher, language, extent "28 p.", subjects, type "Book", bibliographic id bibDEK00787934). Year grep 1931-2029 over the whole extracted text: no hits.
+Language: hun, lat
+Source: Debrecen University Electronic Archive (DEA), handle http://hdl.handle.net/2437/108218, the PDF (bitstream c8c5b714-bc6a-49c7-8bd2-baae88247fe9, file name "Erdős_Károly_Bullinger_Henrik_és_Fejértóy_János_levelezése.pdf") at https://dea.lib.unideb.hu/server/api/core/bitstreams/c8c5b714-bc6a-49c7-8bd2-baae88247fe9/content (3,331,635 bytes, 29 pages, MD5 a49d7e04f14d6b3b30061979b549f08f, equal to the checksum the repository lists; producer ABBYY FineReader 8.0), text extracted with pdftotext -layout -enc UTF-8 (poppler), 1,217 lines and 60,133 bytes. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 5). Note: the page address https://dea.lib.unideb.hu/bitstreams/c8c5b714-bc6a-49c7-8bd2-baae88247fe9/download returns the repository's web application and not the PDF when fetched by a program; the /server/api/core/bitstreams/<id>/content address returns the PDF.
+Provenance note: Reproduced: the pdftotext extraction of the whole PDF, from the first title page to the last page, nothing removed (strip list empty); no preamble, no reprint leaves, no repository cover page. Left in place: the call number "E M3/3" at host line 1, the printer's line, the page numbers and form feeds between pages. A host line number plus 12 gives this file's line number (the header is 9 lines, a blank line, a row of 70 underscores and a blank line). Rights basis: a 1913 Debrecen imprint, read off the title page, is public domain by date, and the repository states no restriction in the metadata read.
+Content note: A 28-page study of 1913 by the Reformed theologian Erdős Károly on the letters between Heinrich Bullinger and the Hungarian preacher Fejértóy János (who signs Feyerthoy), with four of Fejértóy's letters to Bullinger given in Hungarian translation and, for two of them, in the Latin original; the study and the footnotes are a later hand, the letters are the only primary voice. Title pages: host lines 5-29. Introductory study: host lines 30-257 (on Bullinger and the Hungarian reformation; it names Fejértóy's letters of 1553 and 1555 as newly copied by Erdős in the Zürich archives, host lines 175-181, and Lampe and Ember's earlier quotation from the letter of 26 March 1551, host lines 182-184). The letters: no. 1, Hungarian, Vienna 26 March 1551 (host lines 258-354); no. 2, Hungarian, Vienna 10 October 1551, signed by several Hungarians at Vienna and Fejértóy (host lines 371-541); no. 3, Latin original of the letter of 9 November 1553, from Vienna (OCR "S. D. Gum ante paucos dies huc venissem, emendis ad nuptias meas rebus quibusdam necessariis", host lines 556-604) and its Hungarian translation (host lines 610-668); no. 4, Latin original of the letter of 18 July 1555, from Pozsony (host lines 675-703) and its Hungarian translation ("Üdvkívánással. Hogy már teljes két esztendő óta nem kaptam levelet tőled", host lines 718-748). The commentary on Fejértóy's life and the later reception follows at host lines 770-1217 and ends with the author's note that he will treat Bullinger's wider influence elsewhere. OCR (the PDF's own text layer) good for the Hungarian, fair for the Latin, with hyphenation at line ends.
+
+______________________________________________________________________
+
+E M3/3
+
+
+
+ BULLINGER HENRIK
+ ÉS FEJÉRTÓY JÁNOS
+     LEVELEZÉSE
+
+                         IRTA
+
+             ERDŐS KAROLY
+
+
+
+
+  DEBRECZEN SZ. KIR. VÁROS KÖNYVNYOMDA-VÁLLALATA. 1913
+BULLINGER HENRIK
+ÉS FEJÉRTÓY JÁNOS
+    LEVELEZÉSE
+
+                       IRTA
+
+            ERDŐS KAROLY
+
+
+
+
+DEBRECZEN SZ, KIR. VÁROS KÖNYVNYOMDA-VÁLLALATA. 191 £
+Oebreozen az. kir. város könyvnyomdá-vallalata. 1913—832
+BULLINGER HENRIK ÉS FEJÉRTŐY
+      JÁNOS LEVELEZÉSE
+
+      Amikor Zwingli, a Krisztus ügyéért és hazája
+ dicsőségéért vívott nemes hadakozása közepett, mint
+ az evangéliomi és polgári szabadság hőse, a kappeli
+ csatamezőn 1531 október 11-én elesett: iriég a leg­
+ erősebb lelkek is csüggedezni kezdtek a svájci refor­
+ máció jövője felett. Gondviselésszerű ténynek kell
+ tehát tekintenünk azt, hogy a zürichi nagytanács
+ körültekintő bölcseséggel és egyhangú bizodalommal
+ Bullinger Henriket választotta meg a nagy Zwingli
+utódául 1531 december 9-én.
+      Bullinger (szül. 1504 július 18., meghalt 1575
+szeptember 17.), kiváló és sokoldalú szellemi képes­
+sége, gyakorlatias érzéke és ernyedetlen munkássága
+folytán a reformáció vezéralakjainak sorában első
+ rangú helyet érdemelt ki. Nemcsak biztosította a
+Zwingli által kivívott jogokat és eredményeket, hanem
+egyszersmind a jól megalapozott intézmények gyara­
+pításával és fejlesztésével, mint szintén szellemi, iro­
+dalmi munkásságával késői századokra kihatólag
+megegyengette az utat, amelyen és kitűzte a célt,
+amely felé a helvét irányú reformációnak haladnia
+kellett előre.
+      Mellőzve ezúttal az ő maradandó becsű működé­
+sének és hatásának egyetemes jellegű rajzolását, csu­
+pán azt említem meg, hogy a korabeli lelkipásztorok­
+kal, theologusokkal, világi buzgó férfiakkal folytatott
+nagyarányú levelezése révén áldásosán előmozdította
+a reformáció terjedését egész Európában és számosan
+közvetlenül az ő művei és levelei következtében buz­
+dultak fel az evangéliomi munkára.
+                                                í*
+4
+
+
+      Hazánk reformációjára szintén irányító és ered­
+ményes hatást gyakorolt Bullinger egyfelől alapvető
+és útmutató műveivel, másfelől apostoli szellemű és
+célzatú levelezésével.
+      A magyar reformáció vezető emberei ugyanis
+már 1541-től kezdve több ízben fordultak hozzá
+részint dogmatikai, részint liturgiái és átalános egy­
+házi kérdésekben tanácsért és tájékoztatásért. Ez a
+körülmény indította őt arra, hogy elsőben is külön­
+leges rendeltetési célból éppen a magyarországi refor­
+mátus gyülekezetek és azok lelkipásztorai számára
+részletesen és szabatosan megírja és elküldje azt a
+nagyértékű dolgozatát, amely ma már csupán egyet­
+lenegy példányban, a Ráth György-könyvtárban van
+meg. Ennek, a hazánkban nyomdahely és nyomdász
+megjelölésének mellőzésével, de valószínűleg Kolozs­
+várott, Heltai Gáspár nyomdájában 1559-ben meg­
+jelent, 43 számozatlan, levélből álló 8° munkának
+a címe : Libellus Epistolaris, a pio et doctissimo viro,
+Heynricho Bullingero, Tigurine Ecclesiae in Helvetia
+pastore fidelissimo et vigilantissimo pressis et afflictis
+E£eclesijs in Hungária, earundemque Pastoribus et
+Ministris transmissus. Anno Domini MDLIX. 1 —
+Ugyanazon 1559. év elején az ő szándékának meg-
+felelőleg adta ki veje és tiszttársa, Lavater Lajos azt
+a 33 részre osztott és azóta többszöri kiadásban meg­
+jelent egyházszertartási útmutatót, amely a mi hazai
+gyülekezeteink liturgiái rendtartásának kialakulására
+irányító hatású volt. Címe: De ritibus et institutio-
+nibus Ecclesiae Tigurinae. 1559.
+      Századokra kiható jelentőségűvé vált hazánkban
+is az ő 1562-ben latinul megszövegezett, majd nyom­
+tatásban latin és német nyelven, állami költséggel
+ 1566-ban kiadott vallástételi munkája, 2 melyet az
+ 1567. évi február 24—26. napjain Debreczenben tar­
+tott zsinaton a jelen volt 17 egyházmegyebeli vezér-
+    , 1 Leírta Szabó Károly a Régi Magyar Könyvtárban,
+II. rész, 80. sz. a. V. ö. Ráth György : „Bullinger Henrik
+és a magyar reformáció". Budapest, 1896. 13kk.
+      ?i
+         A második helvét hitvallás. Az 1566. évi első ki­
+adás latin szövege nyomán fordította, bevezetéssel és
+jegyzetekkel ellátva sajtó alá rendezte Erdős József.
+Debrecen, 1907.
+                                                               5
+
+férfiak, élükön Méliusszal, a magyar református egy­
+ház szimbolikus okmányául fogadtak el. Egészen az
+1881. évi debreczeni alkotmányozó zsinatunkig erről
+a hitvallásról nevezték eleinket a magyar országos
+törvények helvét hitvallású evangélikusoknak.
+      Még jóval előbb, nevezetesen már 1550-ben meg-
+küldötte a közte és Kálvin között 1549-ben május hó
+végén létrejött és véglegesítési helyéről Zürichi
+Egyezménynek (ConsensusTigurinus) nevezett okmány
+másolati példányát Magyarországba, egyfelől azért,
+hogy a magyar reformátori férfiak szintén meggyő­
+ződjenek arról, hogy a zürichi és genfi reformáció
+egy és ugyanazon evangéliomi tant vallja, másfelől
+azért, hogy még a szöveg kinyómatása előtt a ma­
+gyarok szintén nyilatkozzanak e megegyezés felől.1
+Már 1551 március 8-án teljes megnyugvással és öröm­
+mel írhatta Sangallenbe a nálánál húsz évvel idősebb
+tudós barátjához, Vadian-hoz,2 hogy a Zürichi Egyez­
+ményt néhány kiváló angol, porosz, francia, olasz
+és magyar férfiú a közrebocsátás előtt látta és nem
+helytelenítette. 3 Hogy kik voltak névszerint azok a
+derék magyar emberek, akikhez ő ezt a 26 cikkelyből
+álló, nagy fontosságú, rendszeres dogmatikai müvet
+megküldte, még ma is bizonytalan; azonban remél-
+     1
+        Címe : Consensio mutua in re sacramentaria minis tro-
+rum Tigurinae ecclesiae et D. Joh. Galvini, ministri Gene-
+vensis ecclesiae. Niemeyernél 191—199. Az előkészítő
+okmányokkal együtt lásd Corpus Ref., Calvini Opp. V I I . ,
+ 690kk. Az eredeti latin szöveg és Búllinger német fordítása
+megjelent 1551-ben Zürichben, francia kiadása egyidejűleg
+Genfben. 1554-ben Kálvin, a svájci theologusokhoz intézett
+levél alakjában magyarázatot fűzött hozzá, melyet közöl
+Niemeyer 199kk.
+      2
+        Joachim v o n W a t t , írói nevén Vadianus (szül. 1484-
+ben), Zwingli kortársa, barátja, a reformáció buzgó híve,
+a bécsi egyetemen szónoklat tanára, aztán rektor, majd
+mint képzett orvos, szülőföldjére visszatérve, ott előbb
+gyakorló orvosként működött, később pedig polgármester
+lett. Meghalt 1551 április 6-án.
+      * Corp. Ref. VoL X L I L , 71. : Viderunt eam priusquam
+ederetur Angii, Prussi, Galli, Itali, Ungari aliquot praecel-
+lentes viri, nec improbarunt. V. ö. Pestalozzi, H . Búllinger. -
+Elberfeld, 1858., 386.
+6
+
+
+hető, hogy az egykorú levelezések közrebocsátása
+rendén ez a tétel is tisztázódni fog.
+     Bullingernek a magyar reformátori munkatár­
+sakkal folytatott levelezéséből Böhl Ede egykorú kéz­
+iratok és a Miscellanea Tigurina gyűjteményes kiad­
+vány alapján értékes szemelvényeket tett közzé,1
+kiadván nyomtatásban Feyerthoy János két, Huszár
+Gál, Macarius József, Thuri Mátyás és Méliusz egy-
+egy , levelét, melyet ezek a közismert nevű férfiak
+írtak Bullingerhez. Bizonyos, hogy rajtok kívül még
+más magyar is levelezett úgy Bullingerrel, mint a
+többi svájci lelkésszel és ezeknek az egykorú levelek­
+nek közlése nyomán még sok új adattal fog gazda­
+godni a magyar reformáció XVI. századbeli törté­
+nelme. Ez a cél lebegett szemem előtt, mikor Zürich­
+ben folytatott egyetemi tanulmányaimmal kapcsolat­
+ban feljártam az ottani levéltárakat és több olyan
+egykorú levelet és hitelesített kéziratot másolgattam
+le, amelyeket idáig nem ismertem és nyomtatásban
+nem olvastam. Ilyenek különösebben a Feyerthoy 2
+1553-ban és 1555-ben kelt levelei.3
+     Lampe—Ember az első, aki Fejértóy 1551 már-r
+cius 26-án kelt első leveléből bőven idéz4 és abbeli
+megjegyzése kapcsán, hogy ugyanez a tekintélyes
+     1
+        Confessio Helvetica posterior... Vindobonae, 1866.,
+98 — 118.
+      2
+        Eredeti kézírása szerint Feyerthoy, azonban innentől
+kezdve a nálunk meghonosodott kiejtés alapján Fejértóy-nak
+írom. A Miscellanea Tigurina Rijerthoynak olvasta.
+     3
+        Éppen e közlemény nyomdába küldése előtt jöttem
+rá, hogy Fejértóy alább magyar fordításban adandó két
+utolsó levelének eredeti latin szövegét közzé tette Elekes
+ Viktor az Erdélyi Protestáns Közlöny 1878. évi 43. számában
+(áz 518. és következő lapon). Minthogy azonban e két levél­
+nek most említett közlésébe néhány hiba csúszott be és má
+már az idézett folyóirat is csak nagyobb könyvtárakban
+található, hogy az olvasó á Büllinger és Fejértóy közötti
+viszonyról annál teljesebb képet nyerjen, saját másolaton!
+után a latin eredeti szöveg közlését is szükségesnek tartott*
+á magyar fordítással kapcsolatban.
+     4
+        História ecclesiae reformatae in Hungária et Transyl-
+Vaniá. Trajéct. ad Rhen. 1728., 102.
+                                                          7
+
+magyar férfiú ugyanezen esztendőben más levelet is
+írt Bullingerhez, amely más levélből (ex aliis litteris)
+szintén látható a reformációnak Magyarországon való
+terjedése : nyomban idézi is a Fejértóy 1551 október
+10. napján kelt második latin levelének egy pár mon­
+datát. Ha még több Fejértóy-féle levelet ismert
+volna Lampe—Ember, bizonyára szintén hivatkozott
+volna rá, vagy legalább is megemlítette volna.
+     Balogh Ferenc tudósunk kutató elméje helyes
+nyomon halad, amikor arra a következtetésre jut,
+hogy Fejértóy az említett két levelén kívül, még
+többet is írt Bullingerhez,1 mindazonáltal Ráth György
+is, aki Fejértóy eme két levelének tartálmát bő
+kivonatban közzé tette, beérte azzal, hogy többnek
+a létezését nem feltételezte.2 Legújabban pedig
+S. Szabó József az ő forrástanulmány nyomán írott
+munkájában szintén csak két olyan levelet említ,
+melyet Fejértóy írt Bullingerhez.3
+     Jelzem még, hogy Bullingernek Angliába írott
+levelei közül néhány meglevő, mint szintén a hozzá
+Angliából írott számos levél két kötetben 1846 és
+1847-ben Originál Letters címen megjelent Cambridge-
+ben, másik két kötet pedig The Zürich Letters címen
+még előbb, t. i. 1842 és 1845-ben került ki a sajtó
+alól. A lengyel reformátoroknak Bullingerrel folyta­
+tott levelezését Theodor Wotschke gyűjtötte egybe
+1908-ban „Der Briefwechsel der Schweizer mit deu
+Polen" címmel. Legújabban pedig mozgalom indult
+meg Zürichben avégett, hogy a Bullingertől és hozzá
+írott összes levelek egységes kiadványban napvilágot
+lássanak. Még csak az előkészületek vannak folya­
+matban. Ezek a körülmények késztettek engem arra,
+4iogy ezúttal megismertessem magyarul Fejértóynak
+Bullingerhez intézett immár négy ismeretes levelét.
+     E levelek a következők :
+
+    1
+       A magyar protestáns egyháztörténelem részletei. Deb-
+reczen, 1872., 60.
+     * Id. m. 10.
+     3
+       A helvét irányú reformáció elterjedése Magyarországon
+és Erdélyben. Függelék Loesche György „Kálvin hatása és
+a kálvinismus Európa keleti országaiban" című könyvéhez.
+Debrecen, 1912., 136.
+8
+
+
+
+                          1.
+     Kegyelem és békesség az Atya Istentől és a mi
+Urunk Jézus ^Krisztustól.
+     Én uram Bullinger, talán csodálkozol az én írás­
+beli bátorságom felett, hogy ismeretlenül merészellek
+téged felkeresni eme levelemmel. Én azonban föl­
+tettem magamban, hogy felhagyva a szégyenkezéssel,
+bátran írok Hozzád, tudván, hogy Te, ezt a csele­
+kedetemet, nyiltszívűséged szerint, jó néven fogod
+venni. Ámbátor színről-színre nem vagy ösmeretes
+előttem, mindazonáltal szellemileg és tanításod révén
+olyigen jól ösmerlek, hogy valahányszor irataidat
+olvasom (pedig ezeket éjjel-nappal böngészgetem,
+hogy lelkemet a keresztyén vallás normájához képpest
+kiműveljem), úgy tetszik, mintha valósággal szemé­
+lyesen beszélnék Veled. Te ugyanis (hogy más nem­
+zetekről mostanság ne szóljak), ezt a mi, részint bál­
+ványok tisztelése, részint a török szolgaság által nyo­
+morgatott és számtalan babonától megtisztított ma­
+gyar nemzetünket — hízelkedés nélkül mondva —
+a te tudós irataiddal, korunk más íróinál kiválóbban
+visszavezérelted a keresztyén vallás igaz zsinórmér­
+tékéhez. Amely oknál fogva, a mindenható Isten után,
+méltán nagy köszönettel tartozik Néked Magyar­
+ország. Mert ennek következtében történt, aminek
+ezelőtt még híre sem volt, hogy a szent tudománnyal
+megerősített hívők nemcsak Magyarországnak jelen­
+leg a törökök hatalma alá vetett vidékein, hanem
+Tráciában, sőt még Konstantinápolyban is hallják
+a Krisztus evangéliomának hirdetését és hogy a szét-
+szórott keresztyének szorongatott lelkiismerete meg­
+vigasztalódik. Ügy látszik, hogy ez a körülmény a
+jövendő ítélet (ismertetőjele, amelyről Krisztus előre
+megmondotta, hogy az utolsó időben hirdettetni fog
+az ő evangélioma mind az egész földön. Annakokáért
+a magyarok nevében nagyon háládatos vagyok a te
+irántok tanúsított jótéteményedért és vajha ne válasz­
+tana el bennünket oly nagy térbeli távolság, hogy
+a mi irántad való háládatosságunkat szemlélhetnéd.
+Tudd meg tehát, hogy Krisztus evangélioma, Isten
+jóvoltából, az egész Magyarországon szerte hirdet­
+tetik, kivéve azokat a helyeket, ahol a pápista püs-
+                                                       9
+
+
+pökök uralkodnak, akik gyér számmal vannak és
+borotvált arcú emberek, akik a keresztyén szónokok­
+nak nem csekély bajokat okoznak, mint amilyenek
+a bántó szidalmazások, az üldözés, a fogság és a
+bilincs. De ők mindezek közepett szilárdan megálla-
+nak, nem hagyván oda állomásukat. Ám, minthogy
+vígasztalásra szorulnak és közülök néhányan engem
+megkértek, hogy számukra a te erősbítésedet kérjem:
+keresztyéni szeretettel kérlek, szíveskedjél minden
+vonakodás nélkül, irodalmi munkáddal megvigasz­
+talni őket és másokat is, akik Isten igéjéhez ragasz­
+kodnak és akik Krisztus nevét vallják, hogy a Jézus
+Krisztusban való hitben megerősödve, lankadatlan
+lélekkel, állhatatosan megmaradjanak. Ennek a
+vígasztalásnak alakját és módját Te, kiváló belátásod
+szerint, bizonyára könnyen eltalálod. Azonkívül,,
+mivel Magyarország környékein a törökök mindkét
+nembeli keresztyéneket nagy számmal elrabolnak,
+gyakorta megtörténik, hogy most egyik-másik asz-
+szonynak a férjét rabolják el, néha pedig a feleséget,
+aki a férjénél hátrahagyja a gyermekeket, kiknek fel­
+nevelése a férjre nézve szerfelett nehéz, minélfogva
+elfeledve az elrablott hitvestársat, másat vesz magá­
+hoz, akivel gyermekeket nemz. Adj tanácsot, mit
+tevők legyenek ilyen esetben az Isten igéjének szol­
+gái. Némelykor ugyanis megtörténik, hogy az előbbi
+hitvestárs a fogságból visszaérkezik és a férjet kény­
+szerítik, hogy a második feleséget eltávolítván és
+meg vetvén* fogadja vissza amazt. Ehhez járul még
+az is, hogy mivel egész Magyarországon a városokban,
+községekben és falvakon a keresztyének a pápista
+vallás követőivel összeelegyedve vannak, ezeknek
+a környezetéből nem birnak kiszabadulni vagyonuk
+és jószágaik elvesztése nélkül. Mit tegyenek ezek?
+Szabad-e azokkal együttlakniok és azoknak a szer­
+tartásait megvetniök ? Hátra van még, hogy a
+pápista papok és püspökök a tapasztalatlanabbakat
+ a misebeli kenyér imádására kényszerítik. Ámbár a
+hívők jól tudják, hogy ez, a Krisztus igéjével és meg­
+hagyásával merőben ellenkezik, mindazonáltal nem
+tudnak kifogni a pápista sophisták érvein. Ennélfogva
+rövidke munkában oktasd ki őket, mit tevők legyenek
+ az ellenfelek ilyen ingerkedése közepett, mit feleljenek
+nékik és mimődon cáfolhatják meg azokii&k:-• #z.
+10
+
+érveit•'? Amit ha megteendesz, amint remélem, mi
+és az összes hívők nagy köszönettel leszünk irántad.
+Az Ür Isten tartson meg Téged épségben az Ő igéjének
+gyarapodása érdekében. Üdvözölnek Téged áz atya­
+fiak, akik velem vannak és akik velem együtt éreznek
+az Űr igéjére nézve. Kelt Bécsben, Ausztriában, 1551
+március 26.
+      Várom a választ ezen ember által, aki ezt a
+levelet Néked átadta. Hogyha az ő útján nem lehetne
+azonnal válaszolnod mindenről, akkor azt a levelet,
+melyet ezután írandó és hozzám küldendő leszesz,
+akárcsak Augsburgba küldjed Geryon; vagy Achilles
+augsburgi orvosok kezéhez. Ők könnyű szerrel elkül­
+dik hozzám.
+                            Legkészségesebb híved
+                                    Feyerthoy János,
+                                   magyar nemzetbeli.
+
+     A levél külső címe : Tiszteletes és hírneves Bul-
+linger Henrik úrnak, a zürichi egyház lelkipásztorá­
+nak stb., az én nagyrabecsült uramnak éa barátom­
+nak. 1
+                             2.
+     Áldott legyen az Ür Isten és a mi Urunk Jézus
+Krisztusnak Atyja, aki az Ő véghetetlen irgalmas­
+ságából kegyeskedett elbocsátani egyszülött Fiát a
+világba, hogy mindazok, akik Őbenne hiendenek, a
+sátán hatalmából kiragadtatva, örök életet nyerje­
+nek; és Aki az Ő kegyelmével, eme legújabb időkben
+és ebben a mindenfelől viharos korban, elhintegetvén
+Igéjének magvait az egész földre, nemcsak németeket,
+hanem magyarokat, görögöket és más nemzeteket is,
+amelyeknél az örökkévaló Isten evangéliuma számára
+     1
+        Ez a magam fordításában közlött levél latin szö­
+veggel megvan Zürichben, a Staatsarehivban EIISöTgg.^!
+sz. a. K i n y o m t a t v a megjelent a Miscellanea Tigurina
+gyűjteményes kiadványban, Zürich, 1723., II. Théil, II.
+Ausgabe ( = Füzet), 192—-195.; Böhl E., Gonfessio Hel-
+vetica posterior, Vindobonae, 1866., 9 9 — 1 0 1 . ; Egyház­
+törlénelmi Emlékek, Budapest, 1912. V. kötet, 499—500.
+                                                     11
+
+
+kevés, vagy éppen semmi hely sem vala, hívogat az
+Ő vendégségéhez stb.
+       Tiszteletes Atyafi, a közelmúlt napokban meg­
+kaptam épen azt a csomó irományodat, amelyben
+bennefoglaltatnak mindazok, amiket nékem küldöt­
+téi, amiket bár megfelelő köszönettel viszonozni nem
+birok és nem látom be, hogy a te irántam való szíves
+jóakaratodat minemű háládatossággal volnék képes
+viszonozni, mindazonáltal a lehető legnagyobb kö­
+szönetet mondom azért, hogy a te rendkívüli jóságod
+szerint az én érdes és köznapias levelemre keresztyéni-
+leg és barátságosan válaszolni és a lelkipásztorok,
+mint szintén a Magyarországon, Tráeiában, Bulgáriá­
+ban és Törökországban szétszórtan levő többi keresz­
+tyének lelkeinek az egészséges és tiszta tudomány­
+ban való szilárdítása végett közhasznú iratot küldeni
+méltóztattál. Ily nagy jótéteményedért adjon Néked
+az Isten testi és lelki javakat bőségesen. Bizonyára
+minden hívő ember, aki a te irataidat olvassa, avagy
+már olvasta, a legnagyobb köszönetet mond és fog
+mondani Néked.
+       Én a pápisták között való tartózkodásom alatt
+keletkezett minden kételkedést, amely a lelkemet
+elidáig rendkívül gyötörte, a te irataiddal elűztem
+magamtól és ezután, hacsak őket átalában el nem
+kerülhetem, avagy Isten felőlünk másképpen nem
+határoz, úgy fogok közöttük időzni, hogy az ő szer­
+tartásaikban részt nem veszek, mint ahogy elidáig
+sem vettem részt, sőt azokat utálatosoknak tartottam
+és azoknak, mint hiábavalóknak, a pápista vallás
+főpontjára nézve ellenmondottam. Arról, hogy a
+kenyér a pápista misében nem imádandó, szintén
+kellőleg megbizonyosodtam a te Beszédeidnek ötödik
+deka szabói. Mert a négy első dekászt már előbb meg­
+szereztem magamnak. Amikre nézve kívánom Tőled
+megtudni, ha vájjon adandasz^e többet is hozzájok ?
+Sokan ugyanis abban reménykednek, hogy valamit
+adsz hozzájok. (Nevezetesen tárgymutató jegyzéket.)
+      Ami a törökök által elrabolt hitvestársak ügyét
+illeti, szívből óhajtottam volna, ha valami biztos
+tanácsot írtál volna ; de miután azt, fontos okokból,
+megmagyarázatlanul hagytad, türelemmel kell még
+lennem, míg majd bizonyosabban írsz valamit ebben
+a tárgyban.
+Í2
+
+      Minthogy pedig kívánod tudni tőlem, hogy
+kicsoda vagyok és hol működöm ? megmondom
+Néked nyíltan, hogy én a felséges fejedelemnek, Fer­
+dinándnak, Róma, Magyarország, Csehország stb.
+királyának udvarában, a magyar kancellária titkára
+vagyok, Magyarország kancellárja, az egri egyház
+püspöke mellett. Ki is ifjúkorom óta, amennyire
+Isten kegyelméből lehetett, az Isten országának
+évangéliomához ragaszkodtam, néhányszor már val­
+lást is tevén a keresztyén hit elöljárója előtt. Vannak
+velem az evangéliomban együttérző és a papizmustól
+teljesen irtózó jó, becsületes és őszinte férfiak, akik
+velem együtt kívánják az udvari élet megváltozását.
+      Örvendek, hogy a ti dolgaitok Isten jóvoltából
+békességesen folynak. A mieink noha most eléggé
+zűrzavarosak, mindazonáltal reméljük, hogy Isten
+a mi hazánk állapotát szintén jobbra fogja változ­
+tatni. Mind a te leveleidből, mind a mások leveleiből
+és sokakkal való beszélgetésből megtudtam, hogy
+Olaszország háború miatt hánykódik és annak a
+fenyegető veszélynek a szerzőjéül sokan a római fő­
+papot emlegetik, aki inkább akart zsinatozni vérben
+és harcban, mint békés időben. Hogy ily körülmények
+között mit cselekesznek a szent atyák, Tőled kívánom
+megtudni.
+      Hogy itten, vagyis helyesebben Magyarországon*
+hogyan és miként vagyunk, halld meg rövideden.
+Én ugyanis mind testileg, mind lelkileg annyira erő-
+telen vagyok, hogy nem vagyok képes részletesebben
+irni Néked. A török a múlt hónapokban sok ízben
+megkísérelte a támadást, azonban, miután egyik­
+másik seregét a magyar katonák elpáholták és le­
+kaszabolták, a saját határain belül tartózkodik, el­
+tekintve attól, hogy a törökök uralkodójának fő­
+parancsnoka, akit Begler beynek hívnak, egybe­
+gyűjtvén csapatait, amint hírlik, szám szerint hatvan­
+ezer törököt s Nándorfehérvárnál átkelvén a Dunán,
+amelyen, mint mondják, hidat veretett, Erdélyország
+felé akar vonulni, talán azért, hogy megbosszulja azt
+a sérelmet, mely szerint az ő fejedelmétől a királyi
+Felség serege Erdély tartományát elvette. Azt
+oigyanis Őfelsége egészen a maga kezeibe és saját ha­
+talma alá visszavette. Viszont Őfelsége serege szembe
+indul vele és azt mondják, hogy már egy napi út távol-
+                                                    18
+
+
+ságra vannak egymástól. Minden percben várjuk á
+háború kétséges kimenetelét. Azonban kérjük Istent,
+hogy irántunk megengesztelődvén, legyen kegyel­
+mesen a mieinkkel. Mert ha most győzüiik, ural­
+kodni fogunk, de ha nem győzünk, vége lesz a magyar
+államnak. Bármi történjék, ha Isten úgy akaraíidja,
+megírandom Néked a legközelebbi levelemben. Az
+evangéliom, amint előbbi levelemben Néked meg­
+írtam, egész Magyarországban szerte hirdettetik,
+mindazonáltal nem a pápista papok és püspökök
+ellenzése nélkül, azonban török területen szabadabban
+hirdetik azt. Erdélyben vannak olyan kegyes, tudós
+és nyelvekben jártas férfiak, akik a görögökhöz,
+trákokhoz és litvánokhoz, ezeknek saját nyelvén
+szerkesztett kátékat küldöttek. Sokan azt mondják,
+hogy török földön a keresztyénekkel összeelegyedett
+törökök a szent gyülekezetekben megjelennek, ami
+az előző századokban hallatlan dolog volt ; ebből
+könnyű szerrel azt sejtem, hogy a törökök, ha és
+amennyiben idejekorán meg nem semmisíttetnek, a
+keresztyén hitet rövidesen el fogják fogadni. Nem
+lehet eléggé csodálkozni azon a tényen, hogy vala­
+hányszor a keresztyén lelkipásztorok a pápista pa­
+pokkal a törökök bírái és elöljárói előtt perlekednek,
+a határozatot mindig az Isten evangélioma javára
+mondják ki, amit valamelyes részben a lelkipásztorok
+egyikének mellékelt leveléből megértesz. Ez Sztárai
+Mihály, aki Baranya vármegyében a törökök áltál
+már tizenöt esztendő óta elfoglalt Laskó nevű község­
+ben az Isten igéjének prédikátora.
+     Az illíriai nyelvben jártas lelkipásztorokról most
+semmi bizonyosat sem tudok írni Néked. Még ugyanis
+nem beszéltem ezekkel a főurakkal, akiknek a birto­
+kán prédikálni tudnának. Miután azonbaii velők tár-
+gyalandottam, értesítelek majd Téged.
+     E levélhez csatolva, az irántad való kiváló szere­
+tetem és figyelmességem nyilvánvaló zálogául, küld­
+tem neked néhány pénzdarabot, amelyek közül a
+nagyobbik arany, a kisebbik ezüst török pénz és
+egy darab erdélyországbeli termésaranyat : hadd
+tudjad, hogy ők milyen pénzeket használnak. Gon­
+dolom, hogy a többiekről, a valóságnak megfelelőleg,.
+átalában van tudomásod. Fogadd, kérlek, vidám
+arccal, a te nyíltszívűséged és irántad való szeretetem
+14
+
+jeléül. Üdvözöljed a nevemben a zürichi egyház tiszte­
+letre méltó összes lelkipásztorait és tanárait, név-
+szerint pedig azokat, akiknek részéről Te engem leve­
+ledben üdvözöltél. Köszöntenek Téged a velem együtt
+levő atyafiak, az én keresztyén hitsorsosaim és ebben
+a közhivatalban munkatársaim, úgymint Tholnai
+Mátyás, Kerekes Sebestyén, Paludy Imre, erdélyi
+Lysth János, Steinperger Félix. A mi Urunk Jézus
+Krisztus kegyelme és jókedve legyen veletek Ámen.
+Kelt Bécsben, Ausztriában, 1551 október. 10.
+     Ha alkalmilag lehetséges lesz, üdvözöld nevem­
+ben a hírneves és irántam igen szívélyes férfiút,
+Musculus Dusanus Farkast, Helvetiában a berni egy­
+ház ígehirdetőjét. Rövid idő múltán hozzá is menesz­
+tek levelet, ha Isten is úgy akarja.
+                             Feyerthoy János,
+                          magyar nemzetbeli, saját keze írása.
+    Levélcím: Tiszteletes, vallásosságban, kegyes­
+ségben és tudományban kitűnő Bullinger Henrik úr­
+nak, Helvetiában a ^ürichi egyház legéberebb lelki­
+pásztorának stb. nagyrabecsült és mélyen tisztelt
+barátjának és urának a Krisztusban. 1
+                                 3.
+      S. D. Gum ante paucos dies huc venissem, emendis ad
+nuptias meas rebus quibusdam necessariis ; seito enim me
+vitae aulicae valedixisse et despondisse mihi in perpetuam
+coniugem virginem pauperculam in oppido quodam Zakolcza
+vocato, quod est in confinio regni Ungariae et Marchionatus
+Moraviae, decem ab hinc miliaribus situm. Redditae sünt
+mihi tuae litterae príma Augusti Tiguri datae et in eis
+inserti Sermones de coena Domini, missi a Te pignus amicitiae
+nostrae. Gratissimae fuere mihi et litterae et Sermones a te
+^diti, pro quibus, proque summa erga me benevolentia tua,
+u t debeo, magnam tibi habeo gratiam. Priores tuas litteras
+e t libellos, quos te mihi misisse seribis, non vidi, puto eos
+     1
+        Ez a szintén általam fordított s fentiekben közlött
+levél, miként az előző, szintén a zürichi állami levéltárban
+v a n EII367 4 6 — 4 9 sz. a. K i n y o m t a t v a olvasható a Miscel-
+lanea Tigurinaban II. Th., II. Ausg., 195—199. ; Böhl E.
+idézett kiadványában 101—105. ; Egyháztört. Emlékek. V.
+köt., 597—600.
+                                                                15
+
+
+intercidisse. Quod scire cupis, an linguam Gérmanicam
+calleam, eius sermonis sum ignarus et ne verbum quidem
+ intelligo. Opus de Justificatione hominis, quod te nunc
+-scribere significas, cum a me, t u m etiam ab amicis meis,
+quibus hoc signifieavi, quique relligionis ehristiahae sünt
+istudiosi, valde desideratur, rogo effiee u t vei unicum exem-
+plum ad nos veniat. In Anglia veritatem vicisse, omnes
+pietatis cultores laetantur. Sed hic circumfertur scriptum
+ quoddam iam hic excusum, quo sparsum est ducem quen-
+d a m demortui Regis Angliáé summum consiliarium et refor-
+m a t a e relligionis christianae autorem, primum religionem
+ipsam retractasse et postea publico t u m u l t u decollatum esse.
+ Idque a morte ipsius Regis, propter quod adversarii veritatis
+^ x u l t a n t et piorum animos hac ariete quatiunt, quod doctrina
+ eorum esset falsa, quam bonus ille vir moriens recantasset.
+ Tu veritatem huius rei nobis significes vei unico verbo. Hic
+ob relligionem pii ab adversariis male audiunt, quidam etiam
+in vincula coniiciuntur et sic mulctantur, haec t a m e n aequo
+animo sünt ferenda propter nomen domini. Cum hic scribo,
+oblatum est mihi exemplum seripti de duce, quod his meis
+inclusum ad te misi, u t mihi rescribe, num id ita sit actum
+ et si relligionis ergo mortem sustinuerit dux ipse. Literas
+ et libellos, si quos ad me missurus es, mitte ad manus Pauli
+Strasseri Bibliopolae huius civitatis Viennensis, ipse mihi
+ bona fide reddet. H a b é t Is amicum Basileae Frobenium,
+ ad quem sólet saepe scribere. Dominus deus servet te in
+:Sempiternum.
+         Dátum Viennae Noná Novembris anno domini 1553.
+         Tuus deditissimus
+                                              Joannes   Feyerthoy.
+     C í m i r a t : Reverendo summaque pietate praestanti
+Dominó Heinrycho Bullingero Tigurinae Ecclesiae in Hel-
+vetia verbi ministro, Dominó et amico suo colendissimo.
+Tiguri.
+                                *
+       Köszöntelek Isten nevében. Midőn néhány nap­
+pal ezelőtt ide jöttem a menyegzőmhöz szükséges
+némely dolog bevásárlása végett, tudnod kell ugyanis,
+hogy én az udvari életnek búcsút mondottam és
+<el jegyeztem magamnak állandó hit veseműi egy sze­
+gény sorsú hajadon leányt Szakolcza nevű városban,
+amely Magyarország és a Morva őrgrófság határánál
+innen tíz mérföldnyire van : kezemhez szolgáltatták
+16
+
+a te Zürichben, augusztus 1-én kelt leveledet és ahhoz
+mellé téve az Űr vacsorájáról kiadott Beszédeket^
+melyeket barátságunk zálogául küldöttéi. Nagyon
+kedvesek voltak előttem úgy a levelek, mint az Álta­
+lad kiadott Beszédek, amelyekért és a te irántam
+való kiváló jóakaratodért, amint tartozom is, nagy
+köszönetet mondok néked. Előbbi leveledet és az
+iratokat, amikről azt írod, hogy hozzám küldötted,
+nem láttam ; gondolom* hogy azok elvesztek. Mivel
+tudni kívánod, hogy vájjon a német nyelvet értem-e ?
+Tudatom, hogy ebben a nyelvben járatlan vagyok,
+sőt egy szót sem értek belőle. Az ember megigazulá-
+sáról szóló munka után, amelyről jelzed* hogy most
+írod, mind én* mind a barátaim, akik előtt ezt emlí­
+tettem és a keresztyén vallás iránt buzgólkodnak^
+felettébb vágyódunk és kérlek, módold ki, hogy leg­
+alább egy példány hozzánk jusson. Hogy Angliában
+győzedelmeskedett az igazság, azon minden kegyes
+hívő örvendez. De van itt forgalomban valami irat,
+melyet már itt nyomtattak, amelyben azt híresztelik,
+hogy az elhalt angol király egyik főembere, főfő taná­
+csosa és a református keresztyén vallás előharcosa,
+előbb magát a vallást megmásította és azután nyil­
+vános tumultus alkalmával lenyakaztatott. És az a
+körülmény, ami miatt magának a királynak halála
+óta a királynak ellenségei ujjonganak és a hívők
+lelkét gyötrik, kínozzák, az, hogy azoknak a tana
+hamis, melyet az a jó ember haldokolva visszaszívott.
+Ennek az ügynek igaz voltát, akár csak egy szóval,
+tudasd velünk. Itt a hívők a vallás miatt rossz hírben
+vannak, némelyeket börtönökbe is vetnek és úgy
+büntetik őket, de ezeket nyugodtan el kell tűrni az
+Űr nevéért. Ahogy itt írok, elibém hoztak a főember-
+ről szóló iratból egy példányt, melyet ehhez a leve­
+lemhez csatolva hozzád küldök, hogy írd meg nekem,
+vájjon úgy történt-e és csakugyan a vallás miatt
+halt-é meg az a főember ? Ha leveleket és iratokat
+küldenél hozzám, küldd ezen Bécs városa könyv­
+kereskedője, Strasser Pál kezéhez, ő becsülettel kéz­
+besíti nekem. Van neki egy barátja Baselben, Frobe-
+nius, akihez gyakran szokott írni. Az Űr tartson meg
+téged mind végiglen. Kelt Bécsben, az Úr 1553. esz­
+tendejében november 9. napján. Jóakaró híved
+                                   Feyérthóy János.
+                                                                    17
+
+
+     Cím : Tiszteletes és kiváló kegyességgel jeleskedő
+Bullinger Henrik úrnak, Helvetiában a zürichi egyház
+lelkipásztorának, nagyrabecsült urának és barátjának,
+Zürichben. 1 .
+
+                                 4 .    •"•
+
+
+
+        S. P . Quod totó iam biennio nihil a te acceperim lite-
+r a r u m in causa esse puto meas epistolas ad te non esse
+perlatas, a u t tuas literas, si quas ad me dedisti, intercidisse.
+Postremas tuas literas, quibus inclusum numisma argenteum
+consoíti meae miseras, accepi, ad quas tibi responderam
+e t consors mea pro munere sibi misso tibi vicissim xeniolum
+miserat, dubito tamen ea ad te perlata esse, cum t u nihil
+reseripseris.
+        Aliquot libelli tui mihi redditi fuerunt, p u t a Antitesis,
+cum aliis nonnullis, de quibus nunc non pláne recordor.
+Nonnulli, quorum postremis literis meministi, ad me non
+pervenerunt. Nihilo minus pro.tua summa in me benevolentia
+maximas, quas possum, dum vivam habiturus sum gratias,
+libellosque tuos pro sempiterna memoria"tui nöminis tuaeque
+erga me charitatis conservabo.
+        Hine ad te in praesentia nihil novarum rerum scribere
+possum praeter communes miserias et regni huius Ungariei
+crebras a Turca vastationes. Sic sólet páter coelestis populum
+rebellem et contumacem affligere. Verbum domini sub
+imperio Turce felieius procedit, quam in his locis, ubi P a p a
+et pontifices regnant. Speramus tamen főre, u t deus benignus
+pro summa immensa clementia malorum quoque studia et
+consilia olim ad suam vertat glóriám. Haec paucis ad te
+scripsi, quibus testari volui me divina benignitate vivere,
+tuique memorem esse. Vale in aeternum et rescriJbe.
+        Posonii 18. Julii 1555.
+        Addictissimus tuique studiosissimus
+
+                                       Joannes   Feyertoy,   Ungarus.
+        Alias scribam plura.
+
+
+
+
+    1
+      Ennek a 3. sz. a. olvasható magyar fordításnak latin
+eredeti szövege a zürichi állami levéltárban van EII338/i493
+sz. a. V. ö. Erdélyi Prot. Közlöny 1878. évf. 518k.
+18
+
+     Üdvkívánással. Hogy már teljes két esztendő
+óta nem kaptam levelet tőled, annak okául azt tar­
+tom, hogy az én leveleim nem jutottak el hozzád,
+vagy pedig a te leveled, ha ugyan .írtál hozzám,
+elveszett. Megkaptam utolsó leveledet, amelyhez mel­
+lékelve feleségemnek ezüst pénzt küldöttéi, válaszol­
+tam rá és a feleségem, a részére küldött ajándékért
+viszonzásul egy kis ajándékot küldött neked, mind­
+azáltal kételkedem, hogy az hozzád eljutott, mivel
+te mit sem válaszoltál. 1
+     Néhány iratodat kezemhez szolgáltatták, például
+az Antitesist, néhány mással együtt, amelyekre most
+nem emlékszem világosan. Egy némelyik azok közül,
+amelyeket utolsó leveledben említettél, nem jutott
+el hozzám. Ezért a te irántam való kiváló jóindula­
+todért, amiglen élek, a legnagyobb köszönettel leszek
+irántad és irataidat a te neved és irántam való szere­
+teted állandó emlékéül őrízendem.
+     Innen jelenleg semmi újságot sem írhatok, ennek
+a Magyarországnak mindennapi nyomorúságain és
+a török gyakori pusztításain kívül. így szokta sújtolni
+a mennyei Atya a pártoskodó és makacs népet. Az
+Isten igéje a török uralom alatt kedvezőbben gyara­
+podik, mint ezeken a helyeken, ahol a pápa és a
+főpapok uralkodnak. Mindazonáltal reméljük, hogy
+a jóságos Isten az Ő végtelen kegyelme szerint a
+gonoszoknak törekvéseit és terveit is egykoron a maga
+dicsőségére fordítandja. Rövideden ezeket írtam
+hozzád, amikkel igazolni akartam, hogy Isten jóvol­
+tából élek és gondolok reád. Élj boldogul mindvégig
+és válaszolj. Kelt Pozsonyban, 1555 július 18-án.
+Tántoríthatatlan és buzgó híved
+                 Feyérthóy János magyar nemzetbeli.
+     Máskor többet írok.2
+
+
+
+     1
+      Az ajándékhoz csatolt levelet máig nem ismerjük.
+     2
+      Ez a 4. sz. a. közlött levél latin szöveggel megvan
+a zürichi állami levéltárban EII335 2278 sz. a. V. ö.
+Erdélyi Protest. Közlöny 1878. évf., 519.
+                                                                  19
+
+
+      Ha most már a Fej értóy eme négy levelében levő
+adatokat az eddig ismert rá vonatkozó adatokkal ki­
+ bővítjük, akkor a következő, habár még mindig rész­
+leges korrajzot jeleníthetjük meg :
+      a) Fejértóy János életviszonyairól megállapít­
+ ható, hogy ő magyar származású férfiú és a magyar­
+országi reformáció egyik buzgó híve és munkása
+ volt. Családi neve után arra következtethetünk, hogy
+a győrmegyebeli Fehértó községben született. I. Fer­
+dinánd bécsi udvarában, Oláh Miklós előbb (1543)
+zágrábi, aztán (1548) egri püspök, majd (1553-tól
+kezdve) esztergomi érsek és magyar kancellár mellett
+teljesített titkári tisztet. Hogy tehetséges és bizalmat
+keltő ember lehetett, azt onnan következtetjük,
+hogy noha saját bevallása szerint németül sem nem
+beszélt, sem nem írt, mégis az 1547. és 1548. évben
+Augsburgban tartott birodalmi gyűlésen Oláh Miklós
+kíséretében jelen volt. 1 1550-ben szintén volt Augs­
+burgban. 2 Itt ismerkedett meg Sayler Geryon és
+Achilles nevű orvosokkal, akik Bullingemék és Mus-
+^ü/usnak barátai voltak. Ezen a réven lépett érint­
+kezésbe a svájci körökkel, közelebbről Bullingerrel
+és Musculussal. Leveleinek nyugodt, öntudatos hang­
+jából, továbbá abból, hogy „ifjúkora óta, amennyire
+Isten kegyelméből lehetett, az Isten evangéliumához
+ragaszkodott, néhányszor már vallást tevén a ke­
+resztyén hit elöljárója előtt44, nemkülönben abból, hogy
+a törökök ellen való hadjáratokban és csatákban részt
+vett 3 arra az eredményre juthatunk, hogy a mohácsi
+vészkor úgy 20 éves lehetett s így meglett férfiú volt,
+midőn Bullingerhez első levelét írta.
+      A svájci reformátorokon kívül élénk összekötte-
+       1
+         V. ö. Nicolaus Mameranus, Gatalogus familiae totius
+aulae caesareae per expeditionem adversus inobedientes,
+usque Augustam Rheticam : omniumque Principum, Gomi-
+t u m , B a r o n u m . . . et extra Impérium cum suis Consiliariis,
+et nobilibus ibidem in Gomitiis Anno 1547 et 1548 praesen-
+tium. Goloniae, 1550. pag. 44 sq. : Orator Regis Romanorum
+Nicolaus Olaus, episcopus Zagrabiensis, Consiliarius regius
+et regni Hungáriáé Gancellarius. Eius secretarius Joannes
+á Feyertho.
+       2
+         Egyháztört Emlékek, V., 434., 452k.
+       3
+         Egyháztört Emlékek, V., 603.
+20
+
+
+ tésben volt Fejértóy a hazai reformáció híveivel,
+ közelebbről a Dunán innen és túl lakó magyarokkal
+ is. Ezt két adattal igazolhatom. Egyik az, hogy
+ Sztárai Mihálynak 1551 június 20-án Ráckeve község
+jegyzőjéhez, Teleki (?) Miklóshoz intézett levelét a
+ címzett jegyző eredeti szövegezésében elküldötte
+ Fejértóyhoz, aki azt 1551 október 10-én Bullingerhez
+ írott leveléhez mellékelte és ezen a réven maradt fenn
+ számunkra Sztárai e levele a zürichi állami levéltár­
+ ban. 1 Ebben a levélben Sztárai episcopus de Lasco
+ aláírással, főbb vonásokban tájékozást nyújt Miklós
+ jegyzőnek és általa a Bécsben levő és Bécsen túl
+ működő (ultra Viennam agentes) reformátori férfiak­
+ nak arról, hogy ő, az alsóbaranyai török hódoltság
+ területén Laskó városában immár hét esztendő óta
+ hirdeti Krisztus tudományát, egyszersmind tanúságot
+ tesz arról, hogy munkáját annyira megáldotta az
+ Isten, hogy már a Dunán és Dráván innen és túl
+ 120 gyülekezetet alapított, amelyekben az Isten
+-igéjét a régebbi gyülekezeteknek szintén mintául szol­
+ gáló tisztaságban hirdetik yele együtt a többi lelki­
+ pásztorok is. Sztárai e levelén kívül más forrásból is
+ értesült Fejértóy a hazai reformáció terjedéséről.
+ Erre mutat az a másik adat, amelyet az ő Musculus
+ Dusanus Farkas berni lelkészhez 1551 május 10-én
+ írott levelében olvashatunk. Itt ugyanis azt jelzi,
+ hogy egy Ráckeve községbeli polgár őt Bécsben
+ személyesen felkereste és elbeszélte neki, hogy a
+ török elöljárók és parancsnokok Magyarországon
+ mindenütt előmozdítják a reformáció terjedését és
+ súlyos büntetés terhe alatt megtiltják még a pápista
+ papoknak is, hogy a Krisztus evangéliomán kívül
+ más tudományt hirdessenek. Ebből látható, hogy
+ Fej értóy komolyan érdeklődött Magyarország ref ormá-
+ lása iránt és sokat tett a magyar és svájci reformáció
+ között létrejött testvéri viszony szilárdulására azzal,
+ hogy Bullingeréket teljesen megbízható forrásból
+     1
+       EII36743—44 sz. a. V. ö. Mise. Tigur. II. Th., II. Ausg.,
+200k. és Egyháztört Emlékek, V., 543k., mely utóbbi
+helyen az előbbi olvasása szerint a jegyző neve Tukni-nak
+van írva. E levél csaknem teljes egészében megjelent magyar
+fordításban Nagy Sándor : Sztárai Mihály élete c. tanulmá­
+nyában. (Egyet. Philolog. Közlöny. 1883. évf. 793.)
+                                                           21
+
+merített értesítésekkel tájékoztatta a magyar viszo­
+nyok felől, egyszersmind tanácsukat, hiterősítő buz­
+dításukat és irodalmi munkáik által közvetített ok­
+tatásaikat is kikérte és megnyerte a magyar refor­
+mátus lelkipásztorok számára.
+      Ha vájjon ezeken a most említett hazai és kül­
+földi reformátorokon, illetőleg református hitvallású
+férfiakon kívül mákokkal is értekezett és levelezett-é
+Fejértóy a reformációra vonatkozólag, arra nézve idáig
+okmányokkal igazolt adataim nincsenek. Hogy mint
+kancelláriai titkár levelezett Nádasdy Tamással 1 és
+másokkal, 2 azt tudjuk s hogy jelentős személyiség
+volt, azt gyaníthatjuk a reá vonatkozó hivatkozások­
+ból, 3 mint szintén abból is, hogy I. Ferdinánd 1551
+október 16-án Fejértóy János érdemeit, amelyeket
+a török ellen való harcban vére hullásával, majd a
+ kancelláriánál teljesített hűséges szolgálataival szer­
+zett, birtok adományozással jutalmazta. 4
+      Egyébiránt a pápás rendszertől való elidegenedés
+és a reformációval való rokonszenvezés annyira foko­
+zódott Fejértóy lelkében, hogy irány változtatása
+és magatartása nem maradhatott többé észrevétlenül
+az Oláh kancellár^bécsi környezetében. Addig s addig
+levelezgetett a svájci és magyarországi református
+lelkipásztorokkal és oly meggyőzőleg hatott reá Bul-
+linger Beszédeinek ötödik dekásza, hogy egyszer
+csak 1553 november 9-én azt írja Bullingerhez, hogy
+búcsút mond az udvari életnek, elvesz egy szakolcai
+hajadon leányt feleségül és odahagyja Bécset. Bizo­
+nyára nem csupán nősűlési célból szakított a pápás
+rendszerrel, hiszen mint világi5 férfiú ezt megtehette
+
+    1
+       Egyháztört Emlékek, V., 174., 452k.
+    2
+       U. o. 203., 434.
+     3
+       V. ö. Történelmi Tár 1908. évf., 201., 1910. évf. 381.,
+384., 523. R. Kiss István : A magyar helytartó-tanács I. Fer­
+dinánd korában. Budapest. M. T. A. 1906. 8° 144. 1.
+     4
+       EgyháztörL Emlékek, V., 603.
+     5
+       Világi jellegére következtetek stylusából és felfogásá­
+ból. V. ö. a török rablásra vonatkozó előterjesztését a lelki­
+pásztor Huszár Gál leírásával. Világinak mondja a megokolás
+elhallgatásával Balogh F. (id. m. 60.) és Elekes Viktor (Erd.
+Prot. Közi. 1878. évf. 519. 1.) s bár ez időben átalános volt
+22
+
+
+volna vallása elhagyása nélkül, mint hivataltársa
+Lysth János, aki 1554 november 14-én eljegyezte és
+1555 július 15-én Pozsonyban feleségül vette Oláh
+Miklós unokahúgát Oláh Lukréciát 1 ; hanem igenis
+az evangéliom szelleme és ereje ragadta meg lelkét
+annyira, hogy valahányszor az evangéliom hirdetői­
+ről szól, őket mindannyiszor keresztyén prédikátorok­
+nak, lelkipásztoroknak, a reformáció híveit keresztyé­
+neknek, ellenben a római kathoíikusokat átalában
+pápistáknak, papjaikat, püspökeiket pápista sophis-
+táknak, borotvált képűeknek címezgeti. Végre aztán
+távozott a bécsi környezetből és átköltözött magyar
+hazájába s Pozsonyban telepedett le. Innen írta idáig
+ismeretes utolsó levelét 1555 július 18-iki kelettel
+Bullingernek ezzel az utóirattal: alias scribam plura.
+Hogy vájjon ez az óhajtása megvalósult-e vagy nem ?
+arról nincs tudomásunk. Ráth György2 Huszár Gál­
+nak a bécsi protestáns körökkel való összeköttetései
+mérlegeléséből arra a következtetésre jutott, hogy
+„az elbetegesedett és a láthatárból eltűnt Fejértóy
+előbb halt el, mintsem Huszár Gál Óváron letele­
+pedett", pzt a következtetést most már helyesbít-
+hetjűk : tudjuk ugyanis, hogy Huszár Gál az Oláh
+Miklós üldözése elől menekülni kényszerülvén, Miksa
+főherceg birtokára, Magyar-Óvárra vonult, protes­
+táns historikusaink felvétele szerint 1554 végén,
+Fraknói szerint31555 tavaszán. Ekkor még élt Fejértóy,
+csakhogy már nem Bécsben, hanem Pozsonyban,
+ahová írt is hozzá Bullinger, mellékelve a Fejértóy
+felesége részére egy bizonyára értékes, régi ezüst
+pénzt, amely ajándékért viszonzásul Fejértóyné
+egy kis ajándékot küldött a zürichi reformátornak.
+Ebből tehát világos, hogy Fejértóy a Huszár Gál
+Magyar-Óváron történt letelepedését túlélte, még
+pedig hazánkban, Pozsony városában. Halála napját
+máig nem tudjuk. Abból azonban, hogy Udvardy
+(Wdvardy) György 1558 november áO-án Nádasdy
+
+még, hogy papi férfiakat alkalmaztak a kancelláriánál, mind­
+amellett éppen a Lysth példája mutatja, hogy világiak is
+nyerhettek el tisztséget.
+    1
+      Szinnyei: Magyar írók élete és munkái. VII., 1289.
+    2
+      Id. m. 10.
+    3
+      V. ö. Századok, 1876. évf. 23.
+                                                           23
+
+
+Tamás nádorhoz írt levelében „szegény" Fejértóy-
+nak mondja, azt lehet következtetni, hogy ekkor
+már nem élt. 1
+      b) Fej ért óy négy levele jellemzően tájékoztat a
+korabeli közállapotokról és törekvésekről. Hazánk
+egyfelől a török iga, másfelől a bécsi rendszer alatt
+roskadozott, mindenfelől pedig a pápaság igyekezett
+rabul ejteni a lelkeket. Nehéz és viharos idők voltak
+azok. Államilag válság fenyegette Magyarországot.
+Fejértóy, az aulikus légkörben mozgó kancelláriai
+titkár hódolattal emlegeti I. Ferdinánd nevét és
+seregeinek a törökök felett kivívandó gypzedelmétől
+teszi függővé a magyar államiság megmentését.
+Viszont örömmel látja, hogy az evangéliom a török
+basák és beyek védelme alatt nagyobb biztonsággal
+hirdettetik és a török hódító erősebb pártfogója az
+Isten igéje hirdetésének, mint Sztárai szerint „az
+impiissimus pápa, aki által másodszor temettetett el
+Jézus Krisztus, aki azonban az Isten igéjének hatalma
+által mintegy ismét feltámadott a halálból a törökök
+uralma alatt". 2 E jelenségek láttára Fejértóy hazafiúi
+és keresztyén lelke aligha óhajthatott kedvezőbb ki­
+bontakozást, mint Magyarország független önállósá­
+gának és a reformáció győzedelmesek kivívását.
+     Az akkoriban napirenden levő kérdések közül
+Fejértóy már az 1551 március 26-án kelt levelében
+különösen nyomasztónak jelezte azt, hogy vájjon a
+törökök által elrabolt, avagy rabságba hurcolt nőnek,
+vagy férfinak itthon, a hazában maradt hitvestársa
+házasságra léphet-e és mimódön ? Ügy látszik, hogy
+ebben a kérdésben nem tudtak eligazodni sem a
+lelkészek, sem a polgári tisztviselők. Nem lehetetlen,
+hogy Rómában, a pápai udvarban is foglalkoztak a
+nőrablás, a házassági frigy akadályai és a kötelék
+megszűnésének módjai felett; sőt Sztárai szerint
+volt is tudomásuk a lelkipásztoroknak áz ezen casusrá
+vonatkozó pontificia lexről: mindazonáltal az egy­
+házi körök felettébb nyugtalanok és bizonytalanok
+voltak a kérdés érdemét illetőleg, amit igazol az a
+körülmény, hogy, ha valaki, akkor éppen Fejértóy
+    1
+       Történelmi tár, 1908. évf. 201.
+    2
+      Mise. Tig. II. Th., II. Ausg. 200. L, Egyháztört. Emié-
+kék, V., 543.
+24
+
+
+tudomást szerezhetett volna a bécsi kancellária útján
+a vonatkozó pápai különleges döntvények, vagy eset­
+leges dispensatiok engedélyezhetése felől. Bullinge-
+réket meg természetesen sokkal inkább foglalkoz­
+tatták a reformáció nagy problémái, mintsemhogy
+ennek az előttök egészen sajátságos jellegű házasság­
+ügyi kérdésnek a taglalásába belemélyedhettek volna.
+Minthogy tehát lelkipásztoraink az ilyen esetekre
+sem Bullingertől, sem más külföldi tekintélytől taná­
+csokat, vagy utasításokat nem kaptak, kénytelenek
+voltak várni elodáig, amikor az 1567. évi február
+24—26 napjain Debreczenben tartott zsinat az általa
+alkotott Articuli Maiores 25. cikke szerint, minden
+habozást és aggályoskodást kizárólag döntött ebben
+a fontos házasság-jogi kérdésben a következőképpen :
+     „A közönséges fogság, mely . . . közdúlás és
+pusztítás közben történt, mindaddig nem bontja fel
+a házasságot, míg a fogoly személy él és indulatát
+nem változtatta, azaz míg vallását meg nem változ­
+tatta s fogságában meg nem házasodott, hanem
+visszatérni szándékozik. Hogyha pedig a fogoly
+személy meghalt, vagy bár a halála nem bizonyos,
+de életéről is a fogoly házastársnak semmi bizonyost
+nem vett a szabad személy : a vőlegény és meny­
+asszony négy, a férj és feleség hat évig várjanak...
+Midőn pedig a fogoly személy haza jő, a mással
+egybekelt vagy második házasságra lépett hitvestárs
+Isten törvénye szerint térjen vissza az első férjéhez,
+aki a fogságból visszajött. Mert a Rom 7, lKor 7,
+Máté 195 meg van írva, hogy a feleség a férje életé­
+ben az elsőhöz van köttetve. Dávid is, midőn vissza­
+jött a száműzetésből, feleségét Mikhált, visszavette
+az idegen és gonosz férjtől. 2Sám 3 . " x
+     c) Jellemző, hogy a bécsi magyar kancelláriánál,
+az ellenreformáció megszemélyesítője közelében, oly
+sok buzgó református érzelmű hivataltársa volt Fejértóy-
+nak. Az általa 1551 október 10-én keltezett levelében
+megnevezett öt egyén közül később tekintélyes állás­
+hoz jutott az erdélyországi Lysth János, aki azonos
+azzal a szász eredetű Liszti Jánossal, akiből idővel
+győri római katholikus püspök és kancellár lett.
+     1
+     Kiss Áron: A XVI. században tartott magyar refor­
+mátus zsinatok végzései. Budapest, 1881., 577.
+                                                          25
+
+Annyi azonban bizonyos, hogy Fejértóy és társai
+színváltoztatása éberebbé tette az udvari kancelláriát
+és annak hivatalnokaiul és szolgáiul ezentúl csakis
+olyan tizenhárom-próbás katholikusokat alkalmaztak,
+akiknél az esetleges kémkedésnek, vagy meggyanúsít-
+hatásnak még az árnyékát sem tételezhették fel.1
+     d) Fejértóy 1551 október 10-én kelt második
+levelében sajnosán nélkülözzük annak a közhasznú
+iratnak a címét, amelyet első levelében kifejezett
+kérésére válaszúi küldött neki Bullinger. Minthogy
+az első levélben Fejértóy azt kérte Bullingertől, hogy
+rövidke munkában oktassa ki a hívőket arra, hogy
+a misebeli kenyér imádását sürgető pápista sophisták
+érveléseit mimódon cáfolhassák meg : ebből azt követ­
+keztethetjük, hogy az a szóban forgó közhasznú irat,
+amelyet a második levél szerint Bullinger a lelki­
+pásztorok, mint szintén a Magyarországon, Thráciá-
+baü, Bulgáriában és Törökországban szétszórtan
+élő többi keresztyének lelkeinek az egészséges és
+tiszta evangéliomi tudományban való szilárdítása
+végett Fejértóynak megküldött, különösebben és
+első sorban is az úrvacsoráról szóló értekezés volt.
+Ez azonban úgy eltűnt, hogy róla sem másolat, sem
+semmi további feljegyzés nem maradt fenn.
+     Nagy nyereség volna tudni, hogy melyek voltak
+az aliquot libelli, amelyeknek kézhez vételét Fejértóy
+az 1555 július 18-ról kelt levelében jelzi. Ezek közül
+csakis az Antitesist említi meg, azzal a megjegy­
+zéssel, hogy a többiekre a levélírás idején nem emlé­
+kezett világosan. Valószínű, hogy amint a Bullinger
+iratait átolvasta, azokat elolvasás végett tiszttársai­
+nak, lelkipásztor ismerőseinek elküldözgette és ezen
+az úton a kézíratok elkallódtak. Ezt méltán fájlal­
+hatjuk, mint szintén azt is, hogy Bullingernek Fejér­
+tóy hoz írott levelei közül, legalább tudtommal, egy
+sem maradt fenn számunkra. Nem lehetetlen azon­
+ban, hogy régi kézirat-gyűjteményekben még rábuk­
+kanhatunk ilyenekre is.
+      é) Megoldandó volna még az a kérdés, hogy
+    1
+       Ferdinánd közigazgatási rendtartásai, illetőleg szabá­
+lyai ki is mondják ezt. Olv. erre nézve R. Kiss István i. m.
+C. 1. „Az eretnekeket" a közhivatalból határozottan kitiltó
+rendszabályt maga Oláh Miklós fogalmazta.
+26
+
+
+kik voltak Erdélyben azok a kegyes, tudós és nyelvek­
+ben jártas férfiak, akik a görögökhöz, trákokhoz és
+litvánokhoz, ezeknek saját nyelvökön szerkesztett
+kátékat küldöttek. Szabó Károlynál 1 három ilyesféle
+munka leírásával találkozunk. Az egyik, egyszer­
+smind enemű legrégibb nyomtatványunk, Wagner
+(Valentinus) húsz számozatlan levélnyi terjedelmű
+dolgozata „Praecepta vitae Christianae". Coronae,
+1544. Ez a Brassóban megjelent latin kiadvány, mint
+erkölcstani népies kompendium aligha sorozható a
+Fejértóy által jelzett káték közé. Inkább gondolhat­
+nánk arra a Cyrill-betűkkel 1544-ben Nagyszebenben
+nyomtatott, de végképpen elveszett oláh kátéra,
+amelyről Wurmloch Albert besztercei lelkész Hess
+János boroszlói kollegájához írt levelében ezt jegyzi
+meg : „Translatus est catechismus in linguam wa-
+lachicam atque impressus Cibinii... caracteribus
+ut vocant Racianicis". 2 Ezt a könyvecskét össze
+nem kell téveszteni azzal a mintegy száz esztendővel
+később, tudniillik első ízben 1642-ben, majd 1648-ban
+és 1656-ban ismételten megjelent református oláh
+kátéval (Catechismul Calvinesc), amely voltaképen
+az I. Rákóczi György fejedelem idejében oláh nyelvre
+lefordított Heidelbergi Kátéval azonos. Az előbbi
+Cyrill-betűs oláh káté is azonban nem az említett
+külföldi idegen nemzetiségek, hanem az erdélyi oláhok
+céljaira voít szánva. A harmadik, ismert leírású káté
+hat számozatlan levél terjedelmű nyelvemlék 1550-ből.
+Szerzője Wagner (Valentinus), aki az erdélyi tanulók­
+nak ajánlja ezt a Brassóban kinyomtatott kátécs-
+káját azzal, hogy azt különösen „itteni szomszédai,
+Görögország nyomorult maradványai számára írta*
+de reméli, hogy más keresztyén iskoláknak is némi
+hasznára lesz". — Szorosabb értelemben véve, e
+három munkácska egyikét sem tartom olyannak,
+amilyenről Fejértóy értesítette Bullingert, mindazon­
+által az ő egykorú és megbízható tudósítása igen
+érdekes, mert azt igazolja, hogy a magyar reformáció
+már megindulásakor oly biztató és eredményes hódí-
+     1
+       Régi Magyar Könyvtár. Budapest, 1855. V. ö. 34.,
+35. és 45. sz. a.
+     2
+       V. ö. Wittstock, Beitráge zur Reformationsgeschichte
+des Nösnergaues. Wien, 1858. 58. 1.
+                                                         27
+
+
+ tásokat tett, hogy kűlmisszióra is gondolt. Ez a régi
+ dicsőséges kezdeményezés bizonyosan az ellenrefor­
+ máció következtében maradt félbe, de emlékezete
+ megvan, mintegy intő jelűi a mai és jövő nemzedék
+ számára.
+      /) Fejértóy levelében azok a legörvendetesebb
+ részletek, amelyek az evangéliom hirdetésének áldásos
+ hatásáról, illetőleg a reformáció terjedéséről szólanak.
+ Elodáig híre sem volt annak, ami a reformáció követ­
+ keztében ténnyé lőn, hogy tudniillik nemcsak Magyar­
+ országon a török hódoltságban, hanem Thráciában
+ és még Konstantinápolyban is szabadon hirdettetett
+ a Krisztus evangélioma, sőt a keresztyénekkel vegye­
+ sen lakó törökök is megjelentek a keresztyén isteni­
+ tiszteleteken, ami az előbbi századokban hallatlan
+ dolog volt. Fejértóy ebbeli értesítését megerősíti
+ Tordai Zsigmond is, aki Melanchthónhoz 1546-ban,
+ Krisztus születése napján kelt levelében egyebek
+ között ezeket írja : „Magában Törökországban sokan
+ hirdetik Krisztust. Picus Ferenc szegedi magyar, most
+ Galatában, majd Konstantinápolyban a hallgatók
+nagy seregében tanít, nem úgy, mint a francia szónok,
+vagy más keresztyének, akik itt vagy szolgák, vagy
+kereskedők. Majláth István, erdélyi vajda, mint egy
+második Manassé, bilincsekbe verve, a fogoly társá­
+val, Török Bálinttal együtt tartatik a konstanti­
+nápolyi börtönben és naponként hallgat jó evangé­
+liumi beszédeket, írt a minap a feleségéhez egy igaz
+keresztyén hitvallást és Krisztus dicsőségére kéri,
+hogy engedje reformáltatni az egyházakat az ő
+körében." 1
+      Ezek a tények keltették fel Fejértóy lelkében
+jóslatképpen azt a felcsillámlott, de a viszonyok mos-
+tohasága miatt meg nem valósulhatott reménységet,
+hogy valamint a törökök uralmuk alá hódították
+Magyarország téréit, úgy a magyar reformációnak
+jutott feladatúi az a misszió, hogy az evangéliom
+hatalmával áldozatként foglyul vigye az ozmán mil­
+liók lelkeit Krisztus színe elé. Fejértóy a reformáció
+eme valóságos sikereiért és reménybeli hódításaiért
+méltó köszönettel adózik Bullingernek, minthogy az
+    1
+       Sinay—Herpay : A magyar- és erdélyországi refor­
+máció története 1564-ig. Debreczen, 1911. 235k.,v. ö. 225k.
+28
+
+
+ő tudós iratai hatásának tulajdonította azt, hogy
+a mi magyar nemzetünk a keresztyén vallás igazi
+zsinórmértékéhez, a szentíráshoz visszatért és innen,
+a magyar hazából kihatott az evangéliom nemcsak
+a szomszédos államok népei, hanem még a moha­
+medán főváros lakosai közé is. Az ezen üdvtény
+felett érzett öröm kifejezése visszhangzik az általunk
+ismert összes egykorú levelekből.
+
+
+     Minthogy jelen alkalommal csakis Bullinger és
+Fej ért óy levelezésének ismertetésére kívántam szorít­
+kozni, ennélfogva Bullingernek és kortársainak a
+magyar reformáció fejlődésére gyakorolt további
+hatásáról más alkalommal fogok szólani.
+
+
+
+
+                   D ^ O S ESY£TO£Í Küamte
+
+                   J5M£           /IIK-
+

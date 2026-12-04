@@ -1,0 +1,12 @@
+source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt
+assignments:
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904--protocols-of-the-lviv-stauropegial-brotherhood-1599-1702
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 11, Протоколы и другія дѣловыя бумаги Львовскаго Ставропигіальнаго братства (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The whole volume: the introduction from about file line 169, the record of levies 1599-1625 at file line 7508, the minutes of 1599-1650 at file line 9924 (the documents of 1615-1650 lie inside it), the later minutes and the accounts per the contents at file line 41801. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - the-kyiv-mohyla-orthodox-revival
+  role: tradition
+  confidence: needs-ruling
+  note: 'The brotherhood''s own record in Ruthenian chancery language and Polish: who sat, what was voted, what the school, church and printing house cost. A second witness until the OCR is checked against the page images, since the Polish passages are garbled.'
+  language: rus

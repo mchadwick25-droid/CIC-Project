@@ -1,0 +1,22 @@
+source_file: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt
+assignments:
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883--batinic-djelovanje-sv2-tridentine
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija 1517-1699 (Zagreb: Dionička tiskara, 1883)'
+  author: batinic
+  locus: 'The whole volume (file lines 13-9382); chapters XII-XIII (the Tridentine period, 1610-1669) from file line 4432. A host line number plus 3 gives the file line.'
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: 'A later history by a Bosnian Franciscan; it is context for how the Council of Trent''s reforms and the Propaganda reached Bosnia, not a witness from the period. Held ahead of S-25. Whether it belongs under the Tridentine entry is the tree''s question.'
+  language: hrv
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883--batinic-djelovanje-sv2-catholics
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija 1517-1699 (Zagreb: Dionička tiskara, 1883)'
+  author: batinic
+  locus: 'The whole volume (file lines 13-9382): chapters VIII-XV from file line 141. A host line number plus 3 gives the file line.'
+  atlas_ids:
+  - catholics-of-the-ottoman-balkans
+  role: context
+  confidence: provisional
+  note: 'A later history by a Bosnian Franciscan covering exactly the Province''s first Ottoman centuries. It is the best single narrative of the friars of Bosna Argentina in the library, and it points to the archival documents the tree will want. Held ahead of S-25.'
+  language: hrv

@@ -35355,3 +35355,597 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt
+  - title: 'Акты, относящіеся къ исторіи Западной Россіи, т. 2 (1506-1544) [Akty otnosiashchiesia k istorii Zapadnoi Rossii, vol. 2]'
+    author: 'Imperial Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
+    translator: ''
+    year: '1848'
+    world: 'no entry yet (S-80, held ahead of its entry)'
+    why: 'The Orthodox Ruthenian church of 1506-1544 in its own documents: royal grants to the Kyiv metropolitans, bishops and monasteries and the Galician-Rus'' petitions of 1526 and 1539, the background to the brotherhoods of S-80.'
+    url: https://archive.org/details/azr02
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: akty-zapadnoi-rossii_t2-1506-1544-rus_1848.txt
+  - title: 'Акты, относящіеся къ исторіи Западной Россіи, т. 3 (1544-1587) [Akty otnosiashchiesia k istorii Zapadnoi Rossii, vol. 3]'
+    author: 'Imperial Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
+    translator: ''
+    year: '1848'
+    world: 'no entry yet (S-80, held ahead of its entry)'
+    why: 'The Orthodox Ruthenian church of 1544-1587 in its own documents: the Vilnius, Mstislavl and Lviv brotherhoods, the patriarchal letters of 1585-1587 and the Lviv struggle with the Latin clergy, before the union of Brest.'
+    url: https://archive.org/details/azr03
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: akty-zapadnoi-rossii_t3-1544-1587-rus_1848.txt
+  - title: 'Tratado breve dos rios de Guiné do Cabo-Verde, desde o rio do Sanagá até aos baixos de Sant''Anna'
+    author: 'André Alvares d''Almada (published by Diogo Köpke)'
+    translator: ''
+    year: '1841'
+    world: 'no entry yet (S-81, held ahead of its entry)'
+    why: 'A captain of Cabo Verde''s own 1594 account of the Guinea coast and its peoples, with the Jesuit mission to Guinea named in the editor''s introduction and in Almada''s own plea for a Jesuit house on Santiago.'
+    url: https://archive.org/details/tratadobrevedosr00alma
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: almada_tratado-breve-dos-rios-de-guine-por_kopke1841.txt
+  - title: 'Die wichtigsten Schicksale der evangelischen Kirche A. B. in Ungarn von 1520 bis 1608'
+    author: 'not stated (anonymous on the title page and in the host record)'
+    translator: ''
+    year: '1828'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'A German history of the Lutheran church in Hungary from the first Reformation to the Vienna peace of 1608, with the Pentapolitana and the 1608 protest.'
+    url: https://archive.org/details/diewichtigstens00unkngoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: anonymous-hungary_die-wichtigsten-schicksale-der-evangelischen-kirche-in-ungarn-1520-1608-deu_hartmann1828.txt
+  - title: 'Архивъ Юго-Западной Россіи, ч. 1, т. 10: Акты, относящіеся къ исторіи Галицко-русской православной церкви (1423-1714) [Arkhiv Iugo-Zapadnoi Rossii, ch. 1, vol. 10]'
+    author: 'Commission for the Examination of Ancient Acts, Kyiv'
+    translator: ''
+    year: '1904'
+    world: 'the-union-of-brest-and-ruthenian-greek-catholic- (S-80 material held ahead of its entry)'
+    why: 'Acts of the Galician Orthodox church, among them the Lviv and Rohatyn brotherhoods against Bishop Gedeon Balaban and the Brest councils of 1591 and 1594 before the union of 1596.'
+    url: https://archive.org/details/arhivjugozapadnojrossiiizdavaemyjvreme62
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904.txt
+  - title: 'Архивъ Юго-Западной Россіи, ч. 1, т. 11: Протоколы и другія дѣловыя бумаги Львовскаго Ставропигіальнаго братства (1599-1702) [Arkhiv Iugo-Zapadnoi Rossii, ch. 1, vol. 11]'
+    author: 'Commission for the Examination of Ancient Acts, Kyiv'
+    translator: ''
+    year: '1904'
+    world: 'the-kyiv-mohyla-orthodox-revival (brotherhood records from 1599, near the window of S-80)'
+    why: 'The Lviv Stauropegial brotherhood''s own minutes and accounts from 1599 to 1702: how the brotherhood ran its school, church, printing house and hospital under Mohyla''s era.'
+    url: https://archive.org/details/arhivjugozapadnojrossiiizdavaemyjvreme22
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt
+  - title: 'Архивъ Юго-Западной Россіи, ч. 1, т. 12: Акты, относящіеся къ исторіи Львовскаго Ставропигіальнаго братства (продолженіе) (1586-1881) [Arkhiv Iugo-Zapadnoi Rossii, ch. 1, vol. 12]'
+    author: 'Commission for the Examination of Ancient Acts, Kyiv'
+    translator: ''
+    year: '1904'
+    world: 'the-kyiv-mohyla-orthodox-revival (documents of 1615-1650; the matter before 1596 held ahead of S-80)'
+    why: 'The Lviv Stauropegial brotherhood from 1586: a study of its work, its member lists, the 1590 letter of Metropolitan Rahoza, and letters and suits of 1608-1648.'
+    url: https://archive.org/details/arhivjugozapadnojrossiiizdavaemyjvreme18
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904.txt
+  - title: 'Архивъ Юго-Западной Россіи, ч. 1, т. 6: Акты о церковно-религіозныхъ отношеніяхъ (1322-1648) [Arkhiv Iugo-Zapadnoi Rossii, ch. 1, vol. 6]'
+    author: 'Temporary Commission for the Examination of Ancient Acts, Kyiv'
+    translator: ''
+    year: '1883'
+    world: 'the-union-of-brest-and-ruthenian-greek-catholic-; the-kyiv-mohyla-orthodox-revival (S-80, S-74)'
+    why: 'Original acts on the Orthodox church of Volhynia and Kyiv from the Brest council of 1596 to 1648, among them the 1620-1621 documents on the new hierarchy and the Kyiv brotherhood''s 1625 letter that names Patriarch Theophanes of Jerusalem.'
+    url: https://archive.org/details/arhivjugozapadnojrossiiizdavaemyjvreme34
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt
+  - title: 'Djelovanje franjevaca u Bosni i Hercegovini, svezak I: Vikarija (1235-1517)'
+    author: 'Mijo Vjenceslav Batinić (fra, bosanski franjevac)'
+    translator: ''
+    year: '1881'
+    world: 'franciscan-order-era-6 (shelved); S-25 (held ahead of its entry)'
+    why: 'A Bosnian Franciscan''s history of his own vicariate to 1517, with the lists of vicars, as the background to the friars of Bosna Argentina under Ottoman rule.'
+    url: https://archive.org/details/djelovanje_franjevaca_u_bosni_i_hercegovini_svezak_i-1881-batinic
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881.txt
+  - title: 'Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija (1517-1699)'
+    author: 'Mijo Vjenceslav Batinić (fra, bosanski franjevac)'
+    translator: ''
+    year: '1883'
+    world: 'the-tridentine-church and catholics-of-the-ottoman-balkans (shelved); S-25 (held ahead of its entry)'
+    why: 'A Bosnian Franciscan''s year-by-year history of the province under Ottoman rule 1517-1699, from the persecutions to the book trade and the visitations.'
+    url: https://archive.org/details/djelovanje_franjevaca_u_bosni_i_hercegovini_svezak_i-1881-batinic
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt
+  - title: 'Djelovanje franjevaca u Bosni i Hercegovini, svezak III: Provincija (1700-1835)'
+    author: 'Mijo Vjenceslav Batinić (fra, bosanski franjevac)'
+    translator: ''
+    year: '1887'
+    world: 'catholics-of-the-ottoman-balkans (shelved); S-25 (held ahead of its entry)'
+    why: 'The sequel to the friars'' history after 1699 by the same Bosnian Franciscan, with an index of persons and places for all three volumes.'
+    url: https://archive.org/details/djelovanje_franjevaca_u_bosni_i_hercegovini_svezak_i-1881-batinic
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv3-provincija-1700-1835-hrv_zagreb1887.txt
+  - title: 'History of the Protestant Church in Hungary, from the beginning of the Reformation to 1850'
+    author: 'Bauhofer, János György (author named by the host record; not on the title page)'
+    translator: 'Craig, J. (James)'
+    year: '1854'
+    world: 'hungarian-and-transylvanian-protestantism-1650-1815 (context; also S-04)'
+    why: 'A mid-19th-century English history of the Hungarian and Transylvanian Protestant churches, with accounts of the Pentapolitan confession, Czenger, the Peace of Linz and the 1647 diet.'
+    url: https://archive.org/details/historyofprotes00bauh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bauhofer_history-of-the-protestant-church-in-hungary_craig1854.txt
+  - title: 'Historia Hungarorum ecclesiastica, Tomus I (Lib. I et II)'
+    author: 'Bod, Péter (Petrus Bod de Felso-Csernaton)'
+    translator: ''
+    year: '1888'
+    world: 'hungarian-and-transylvanian-protestantism-1650-1815 (S-04)'
+    why: 'Bod''s Latin history of the 16th-century Hungarian and Transylvanian Reformation, with the texts of the synods of 1545-1567 and the confessions, written by a Reformed minister and synod notary in the 18th century.'
+    url: https://archive.org/details/historiahungaror01bodp
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt
+  - title: 'Historia Hungarorum ecclesiastica, Tomus III (Lib. IV)'
+    author: 'Bod, Péter (Petrus Bod de Felso-Csernaton)'
+    translator: ''
+    year: '1889'
+    world: 'hungarian-and-transylvanian-protestantism-1650-1815 (S-04)'
+    why: 'Bod''s Latin history of the Hungarian and Transylvanian churches from the Peace of Szatmár (1711) to his own day, with the Pest religious commission of 1721 and the reign of Maria Theresa.'
+    url: https://archive.org/details/historiahungaror03bodp
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889.txt
+  - title: 'Relation historique de l''Éthiopie occidentale ... traduite de l''italien du P. Cavazzi, Tome IV'
+    author: 'Giovanni Antonio Cavazzi (host record), translated and enlarged by J. B. Labat'
+    translator: 'J. B. Labat (title page)'
+    year: '1732'
+    world: 'kongo-christianity-afonso-to-1650; kongo-christianity-after-1650 (S-46)'
+    why: 'The volume of Labat''s French version of Cavazzi that tells Njinga''s life from her baptism at Loanda in 1622 and the Capuchin mission at her court.'
+    url: https://archive.org/details/relationhistoriq04cava
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt
+  - title: 'Consensus in fide et religione christiana inter ecclesias evangelicas Maioris & Minoris Poloniae (Zgodne rozumienie w wierze a nabozenstwie)'
+    author: '[the evangelical churches of Poland, by synodal decree]'
+    translator: ''
+    year: '1628'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'The Sandomierz agreement of the Lutheran, Reformed and Bohemian Brethren churches of Poland-Lithuania in the churches'' own Latin and Polish.'
+    url: https://archive.org/details/dbc.wroc.pl.BOss_XVII_2161
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: consensus-sendomiriensis_consensus-in-fide-et-religione-lat-pol_baranow1628.txt
+  - title: 'Lasciana nebst den ältesten evangelischen Synodalprotokollen Polens 1555-61'
+    author: 'Hermann Dalton (ed.); letters of Jan Laski'
+    translator: ''
+    year: '1898'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'The Little Poland Reformed synods'' own Latin acts of 1555 to 1561 and Laski''s letters, with an editor''s commentary.'
+    url: https://archive.org/details/lasciananebstde00asgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dalton_lasciana-synodalprotokolle-1555-61-deu-lat_berlin1898.txt
+  - title: 'Bullinger Henrik és Fejértóy János levelezése'
+    author: 'Erdős, Károly'
+    translator: ''
+    year: '1913'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'Four letters of the Hungarian preacher Fejértóy János to Bullinger in Zürich (1551-1555), two in the Latin original, with a Hungarian study of the correspondence.'
+    url: https://dea.lib.unideb.hu/handle/2437/108218
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: repository metadata read, title page read in the extracted text, rights read, PDF fetched, MD5 equal to the listed checksum, text layer checked'
+    status: downloaded
+    vendored_as: erdos-karoly_bullinger-henrik-es-fejertoy-janos-levelezese-hun-lat_debreczen1913.txt
+  - title: 'Versuch einer Geschichte der Reformation in Polen, Erster Theil (Hefte 1 and 2)'
+    author: 'Georg Wilhelm Theodor Fischer'
+    translator: ''
+    year: '1855'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A Posen Protestant pastor''s German history of the Reformation in Poland, with the Sandomierz synod and documents, and a treatment of the anti-Trinitarians.'
+    url: https://archive.org/details/versucheinerges00fiscgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855.txt
+  - title: 'Versuch einer Geschichte der Reformation in Polen, Zweiter Theil (Hefte 1 and 2)'
+    author: 'Georg Wilhelm Theodor Fischer'
+    translator: ''
+    year: '1856'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A Posen Protestant pastor''s German history of the Reformation in Poland for 1586-1632, with documents and a treatment of the anti-Trinitarians.'
+    url: https://archive.org/details/10449029bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856.txt
+  - title: 'Vitae sanctorum indigenarum: I. Acta S. Walatta Petros; II. Miracula S. Zara-Buruk (CSCO, Scriptores Aethiopici, series altera, tomus XXV, textus)'
+    author: 'Carlo Conti Rossini (ed.); C. Jaeger (ed. of the Zar''a-Buruk Miracula)'
+    translator: ''
+    year: '1912'
+    world: 'ethiopian-christianity-gragn-to-fasilides (S-73)'
+    why: 'The Ge''ez text of the Life of Walatta Petros, with a Latin preface saying it was written about 1673 by a disciple of her community.'
+    url: https://archive.org/details/vitaesanctorumin06cont
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download; the date of the Life and the year of her death checked in the page images n10 and n11'
+    status: downloaded
+    vendored_as: gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912.txt
+  - title: 'La maravigliosa conversione alla santa fede di Cristo della regina Singa, e del suo regno di Matamba nell''Africa meridionale'
+    author: 'Francesco Maria Gioia, from the report of Antonio da Gaeta'
+    translator: ''
+    year: '1669'
+    world: 'kongo-christianity-after-1650 (S-46)'
+    why: 'A Capuchin missionary''s account, in Italian and nearly of the time, of Queen Njinga''s baptism, falling away and return to the faith in Matamba.'
+    url: https://archive.org/details/la-maravigliosa-conversione-alla-santa-f-ocred
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt
+  - title: 'Vita patris Gonzali Sylveriae, Societatis Iesu sacerdotis, in urbe Monomotapa martyrium passi'
+    author: 'Nicolaus Godinho (Nicolao Godigno)'
+    translator: ''
+    year: '1616'
+    world: 'the-society-of-jesus (S-33)'
+    why: 'A Jesuit''s Latin life of Gonçalo da Silveira, with the Monomotapa mission, the Muslim plot and the killing told at length (Book II).'
+    url: https://archive.org/details/bub_gb_MedILsIO8pkC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt
+  - title: 'История русской церкви, Періодъ второй, т. II, вторая половина [Istoriia russkoi tserkvi, vol. 2, second half]'
+    author: 'E. Golubinsky'
+    translator: ''
+    year: '1911'
+    world: 'russian-church-stoglav-to-nikon (S-42)'
+    why: 'A scholarly history of the Russian church''s administration to Metropolitan Macarius, with brief passages on the Kazan see of 1555 and Gurii chosen by lot; the main Kazan account lies in the first half-volume.'
+    url: https://archive.org/details/istoriiarusskoit04golu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt
+  - title: 'Relaçam annal das cousas que fezeram os padres da Companhia de Iesus ... no anno de 606. & 607.'
+    author: 'Fernão Guerreiro'
+    translator: ''
+    year: '1609'
+    world: 'the-society-of-jesus; kongo-christianity-afonso-to-1650 (S-81)'
+    why: 'The Jesuits'' own annual report for 1606 and 1607, whose fourth book covers Angola and the Guinea mission, in the 1609 first printing.'
+    url: https://archive.org/details/relaamannaldas01guer
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt
+  - title: 'Relação anual das coisas que fizeram os Padres da Companhia de Jesus nas suas Missões ... Tomo primeiro, 1600 a 1603 (Scriptores rerum lusitanarum, série A)'
+    author: 'Fernão Guerreiro (new edition by Artur Viegas)'
+    translator: ''
+    year: '1930'
+    world: 'the-society-of-jesus; kongo-christianity-afonso-to-1650 (S-81)'
+    why: 'The Jesuits'' own annual report for 1600 to 1603, with Book IV on Angola, Cabo Verde and Guinea (Barreira''s mission), in a 1930 edition with Viegas''s preface and notes.'
+    url: https://purl.pt/26224
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: BNP purl page and terms page read, title page read in the extracted text, PDF fetched, byte count equal to the host''s Content-Length, body checked byte for byte against a second download and a second pdftotext extraction'
+    status: downloaded
+    vendored_as: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt
+  - title: 'A munkácsi görög-katholikus püspökség története'
+    author: 'Hodinka, Antal'
+    translator: ''
+    year: '1909'
+    world: 'the-union-of-brest-and-ruthenian-greek-catholic- (S-72)'
+    why: 'The standard Hungarian history of the Munkács Ruthenian bishopric, with a documented argument over whether the Uzhhorod union took place in 1646 or 1649.'
+    url: https://archive.org/details/munkcsigrgkathol00hodi
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909.txt
+  - title: 'Corpus Juris Hungarici / Magyar Törvénytár, 1608-1657. évi törvényczikkek (Millenniumi emlékkiadás)'
+    author: 'Hungary (the diets'' laws), ed. Márkus Dezső; translated by Kolosvári Sándor and Óvári Kelemen'
+    translator: 'Kolosvári Sándor and Óvári Kelemen (Hungarian translation)'
+    year: '1900'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The laws of the Hungarian diets for 1608-1657 in Latin and Hungarian: the religious articles of the Vienna peace as enacted in 1608 and the 1647 laws that embed the Linz peace and restore ninety churches.'
+    url: https://archive.org/details/bub_gb_kOwVAQAAIAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hungarian-diet_corpus-juris-hungarici-magyar-torvenytar-1608-1657-hun-lat_markus1900.txt
+  - title: 'Istoria Bisericii Românești și a vieții religioase a Românilor, vol. I-II'
+    author: 'N. Iorga'
+    translator: ''
+    year: '1908 and 1909'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n and orthodoxy-under-the-ottomans-1650-1821 (shelved); S-79 (held ahead of its entry)'
+    why: 'A Romanian historian''s survey of the Orthodox Church in the Danubian principalities and Transylvania, with Coresi''s first Romanian prints and the church politics of 1517-1650 and after.'
+    url: https://archive.org/details/istoriabiserici00iorggoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt
+  - title: 'Urkundliche Beiträge zur Geschichte der protestantischen Literatur der Südslaven in den Jahren 1559-1565'
+    author: 'Ivan Kostrenčić (ed.)'
+    translator: ''
+    year: '1874'
+    world: 'no entry yet (S-115, held ahead of its entry; shelved on lutheran-wittenberg-and-its-congregations)'
+    why: 'Prints documents numbered I to CXLII, of 1559-1564, on Trubar, Ungnad and the Urach and Tübingen presses for Slovene, Croatian and Cyrillic Protestant books.'
+    url: https://archive.org/details/urkundlichebeit00sdgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874.txt
+  - title: 'Historical sketch of the rise, progress, and decline of the Reformation in Poland, vol. I'
+    author: 'Count Valerian Krasinski'
+    translator: ''
+    year: '1838'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A Polish Protestant''s nineteenth-century English history of the Reformation in Poland, including the anti-Trinitarians.'
+    url: https://archive.org/details/historicalsketcx01krasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: krasinski_historical-sketch-reformation-poland-v1_london1838.txt
+  - title: 'Historical sketch of the rise, progress, and decline of the Reformation in Poland, vol. II'
+    author: 'Count Valerian Krasinski'
+    translator: ''
+    year: '1840'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A Polish Protestant''s nineteenth-century English history of the Reformation in Poland, including the anti-Trinitarians.'
+    url: https://archive.org/details/historicalsketch02krasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: krasinski_historical-sketch-reformation-poland-v2_london1840.txt
+  - title: 'Joannis a Lasco opera tam edita quam inedita, Tomus primus'
+    author: 'Jan Laski (Joannes a Lasco); A. Kuyper (ed.)'
+    translator: ''
+    year: '1866'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'Laski''s own dogmatic and polemical works in Latin, with the editor''s study of his life, for the Reformation in Poland.'
+    url: https://archive.org/details/bub_gb_D8M4OGs6a6MC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lasco_opera-t1-lat-nld_kuyper1866.txt
+  - title: 'Joannis a Lasco opera tam edita quam inedita, Tomus secundus'
+    author: 'Jan Laski (Joannes a Lasco); A. Kuyper (ed.)'
+    translator: ''
+    year: '1866'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'Laski''s own church orders, confessions and catechisms, and his letters of 1526 to 1560, for the Reformation in Poland.'
+    url: https://archive.org/details/bub_gb_7mVcSV3DVJkC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lasco_opera-t2-lat-nld_kuyper1866.txt
+  - title: 'Dzieje kościołów wyznania helweckiego w dawnej Małej Polsce'
+    author: 'Józef Łukaszewicz'
+    translator: ''
+    year: '1853'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A nineteenth-century history, from archival sources, of the Reformed congregations and synods of Little Poland.'
+    url: https://archive.org/details/dziejekociowwyz00ukgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lukaszewicz_dzieje-kosciolow-helweckich-mala-polska-pol_poznan1853.txt
+  - title: 'O kościołach Braci czeskich w dawnej Wielkiejpolsce'
+    author: 'Józef Łukaszewicz'
+    translator: ''
+    year: '1835 (host record)'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A nineteenth-century history, from archives at Leszno and Poznań, of the Bohemian Brethren''s churches in Great Poland.'
+    url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK089881
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835.txt
+  - title: 'A Herczegszöllősi kánonok más egyházi kánonokkal egybevetve'
+    author: 'Mokos, Gyula (ed.)'
+    translator: ''
+    year: '1901'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Latin and Hungarian text of the canons of the Reformed synod of Herczegszöllős in 1576, with the editor''s comparison with other Hungarian church canons.'
+    url: https://archive.org/details/aherczegszllsik00mokogoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mokos_herczegszollosi-kanonok-hun-lat_budapest1901.txt
+  - title: 'Покореніе Казани русской державѣ и христіанству [Pokorenie Kazani russkoi derzhave i khristianstvu]'
+    author: 'A. Mozharovsky (host: Mozharovskii, Apollon Fedorovich)'
+    translator: ''
+    year: '1871'
+    world: 'russian-church-stoglav-to-nikon (S-42)'
+    why: 'A short Orthodox retelling of the conquest of Kazan and the first mission there, with Gurii chosen by lot among four candidates and his monastery foundations.'
+    url: https://archive.org/details/pokoreniekazanirusskojderzhaveihristians26
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871.txt
+  - title: 'Српски поменици XV-XVIII века'
+    author: 'Stojan Novaković'
+    translator: ''
+    year: '1875'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n (shelved); S-79 (held ahead of its entry)'
+    why: 'A study of the Serbian commemoration books of the 15th to 18th centuries with extracts of their names and dated notes, the church''s own record of its patriarchs and benefactors.'
+    url: https://archive.org/details/srpskipomenicixv00novauoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875.txt
+  - title: 'Полное собраніе русскихъ лѣтописей, т. 19: Исторія о Казанскомъ царствѣ (Казанскій лѣтописецъ) [Polnoe sobranie russkikh letopisei, vol. 19]'
+    author: 'Imperial Archaeographic Commission (edited by G. Z. Kuntsevich)'
+    translator: ''
+    year: '1903'
+    world: 'russian-church-stoglav-to-nikon (S-42)'
+    why: 'The Muscovite chronicle of the conquest of Kazan, with the appointment of the first Archbishop of Kazan, Gurii, on 7 February 1555 and the sending of two archimandrites.'
+    url: https://archive.org/details/polnoesobranierusskihletopisejizdannoep45
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903.txt
+  - title: 'The Negotiations of Sir Thomas Roe, in his Embassy to the Ottoman Porte, from the Year 1621 to 1628 Inclusive, vol. I'
+    author: 'Sir Thomas Roe'
+    translator: ''
+    year: '1740'
+    world: 'no entry yet (S-116, held ahead of its entry; shelved on orthodoxy-under-the-ottomans-parish-millet-and-n)'
+    why: 'Gives the English ambassador''s own letters of 1624 and 1626 on the Greek Bible that the Patriarch Cyril Lucaris sent for the King.'
+    url: https://archive.org/details/bim_eighteenth-century_the-negotiations-of-sir-_roe-sir-thomas_1740
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the page image (year M.DCC.XL), rights read, last leaves read as images, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt
+  - title: 'Historie česká od r. 1602 do r. 1623, II. díl: 1617 a 1618'
+    author: 'Pavel Skála ze Zhoře'
+    translator: ''
+    year: '1866'
+    world: 'czech-churches-last-century (S-77)'
+    why: 'Gives a Czech history''s own account of the defenestration of Prague on 23 May 1618, with the contents of 1617 and 1618 around it.'
+    url: https://archive.org/details/historieeskodrd06tiefgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt
+  - title: 'Paměti nejvyššího kancléře království českého Viléma hraběte Slavaty, od l. 1608 do 1619, II. díl: 1611, 1615, 1617-1619'
+    author: 'Vilém Slavata'
+    translator: ''
+    year: '1868'
+    world: 'czech-churches-last-century (S-77)'
+    why: 'Gives the second volume of Slavata''s memoirs, with his account of the aftermath of the defenestration of 23 May 1618 and a contents entry that points back to díl I for the morning scene.'
+    url: https://archive.org/details/pamtinejvyhokan00slavgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt
+  - title: 'Starine, knjiga XXXVI (with Jelenić, Spomenici kulturnoga rada bosanskih Franjevaca)'
+    author: 'Jugoslavenska akademija znanosti i umjetnosti; ur. Ferdo Šišić; Jelenić (fra) for the Spomenici'
+    translator: ''
+    year: '1918'
+    world: 'the-tridentine-church (shelved); S-25 (held ahead of its entry)'
+    why: 'Prints the Propaganda Fide acts on Bosnia 1600-1626 in Latin, the Roman side of the friars'' case in the years of the Tridentine reforms.'
+    url: https://archive.org/details/starine_knjiga_35-38_40-60-jazu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: starine-jazu_knjiga-36-hrv-lat-ita_sisic1918.txt
+  - title: 'Стари српски записи и натписи, књига I'
+    author: 'Ljubomir Stojanović (compiler)'
+    translator: ''
+    year: '1902'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n (shelved); S-79 (held ahead of its entry)'
+    why: 'Dated colophons and inscriptions written by Serbian scribes, 12th to 17th century, the nearest thing to the Serbian church''s own record of the years 1517-1650.'
+    url: https://archive.org/details/zbornikzaistori00umetgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt
+  - title: 'Стари српски записи и натписи, књига II'
+    author: 'Ljubomir Stojanović (compiler)'
+    translator: ''
+    year: '1903'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n (shelved); S-79 (held ahead of its entry)'
+    why: 'The 18th and 19th century records of the series and the undated scribal notes, among them ''XVI-XVII век'' (nos. 4235-4311); the sequel to book I for the Serbian church''s own record.'
+    url: https://archive.org/details/184442689III
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903.txt
+  - title: 'Стари српски записи и натписи, књига III'
+    author: 'Ljubomir Stojanović (compiler)'
+    translator: ''
+    year: '1905'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n (shelved); S-79 (held ahead of its entry)'
+    why: 'The supplements with further dated colophons of the 16th and 17th centuries, the chronicle notes and the registers of the whole collection.'
+    url: https://archive.org/details/184442689III_201806
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905.txt
+  - title: 'Стари српски записи и натписи, књига четврта'
+    author: 'Ljubomir Stojanović (compiler)'
+    translator: ''
+    year: '1923'
+    world: 'orthodoxy-under-the-ottomans-parish-millet-and-n (shelved); S-79 (held ahead of its entry)'
+    why: 'New and corrected readings of dated Serbian colophons of the 10th to 17th centuries, including those of 1517-1650.'
+    url: https://archive.org/details/184445121IV
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923.txt
+  - title: 'Catechismus (1555)'
+    author: 'Primož Trubar'
+    translator: ''
+    year: '1555'
+    world: 'no entry yet (S-115, held ahead of its entry; shelved on lutheran-wittenberg-and-its-congregations)'
+    why: 'Gives the text of Trubar''s 1555 Slovene catechism as OCR from the National and University Library''s scan.'
+    url: https://www.dlib.si/details/URN:NBN:SI:DOC-YWVRXRGL
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: dLib.si record metadata read, title page read in the page image and the TXT, rights field read, TXT fetched, byte count the same on two downloads, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: trubar_catechismus-slv_morhart1555.txt
+  - title: 'Catehismus sdveima islagama (1575)'
+    author: 'Primož Trubar'
+    translator: ''
+    year: '1575'
+    world: 'no entry yet (S-115, held ahead of its entry; shelved on lutheran-wittenberg-and-its-congregations)'
+    why: 'Gives the text of Trubar''s 1575 Slovene catechism with its sermon on the true and false faith, as OCR from the National and University Library''s scan.'
+    url: https://www.dlib.si/details/URN:SI:NBN:DOC-210I5ZTE
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: dLib.si record metadata read, title page read in the page image and the TXT, rights field read, TXT fetched, byte count the same on two downloads, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt
+  - title: 'Primus Trubers Briefe mit den dazu gehörigen Schriftstücken'
+    author: 'Primus Truber (Primož Trubar); edited by Theodor Elze'
+    translator: ''
+    year: '1897'
+    world: 'no entry yet (S-115, held ahead of its entry; shelved on lutheran-wittenberg-and-its-congregations)'
+    why: 'Gives the Slovene Lutheran reformer''s own surviving letters of 1543-1588 with the documents around them, including his register of his Slovene books to 1560.'
+    url: https://archive.org/details/primustrubersbr00elzegoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: trubar_primus-trubers-briefe-deu_elze1897.txt
+  - title: 'Volumina legum: Przedruk zbioru praw staraniem XX. Pijarów, Tom II (laws 1550-1609)'
+    author: '[Piarist edition; Petersburg reprint, no editor named on the title leaves]'
+    translator: ''
+    year: '1859'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'The state''s own text of the Warsaw Confederation''s peace between the confessions, the law that protected the dissidents.'
+    url: https://archive.org/details/volumina-legum
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: volumina-legum_t2-pol-lat_1859.txt
+  - title: 'Kronika Zboru Ewangelickiego Krakowskiego'
+    author: 'Wojciech Wegierski'
+    translator: ''
+    year: '1817 (written 1651)'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'The Cracow Protestant congregation''s own chronicle, by its minister, in Polish: privileges, preachers, persecutions.'
+    url: https://archive.org/details/10451195bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wegierski-wojciech_kronika-zboru-krakowskiego-pol_1817.txt
+  - title: 'Libri quatuor Slavoniae reformatae (Historia ecclesiastica ecclesiarum Slavonicarum)'
+    author: 'Andreas Wengerscius [Wegierski]'
+    translator: ''
+    year: '1679'
+    world: 'no entry yet (S-05, held ahead of its entry)'
+    why: 'A Polish Reformed insider''s history of the churches of Poland-Lithuania and the neighbouring lands, with the Sandomierz agreement and an appendix of documents.'
+    url: https://archive.org/details/bub_gb_KZmbSB5tuMYC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wengerscius_slavonia-reformata-lat_amsterdam1679.txt

@@ -1,0 +1,12 @@
+source_file: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt
+assignments:
+- row_id: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616--vita-gonzali-sylveriae
+  work: 'Nicolaus Godinho, Vita patris Gonzali Sylveriae (Cologne: Ioannis Kinckij, 1616)'
+  author: godinho
+  locus: 'The whole volume (file lines 1-6870); Book II, the mission and the death, from file line 2315, with the Muslim plot at file lines 4515-4537 and the death at file lines 4738-4773; Book III, the saint''s virtues, from file line 5031. Host line minus 7 gives the file line.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Jesuit''s own Latin life of Silveira, printed in 1616, so a primary voice of the Society on the Mutapa mission once its quotes are checked against the scan. OCR is fair to poor, so this is a second witness until checked against the page image. Held ahead of S-33.'
+  language: lat
