@@ -1,0 +1,14 @@
+source_file: amherst_history-of-catholic-emancipation-v2_1886.txt
+assignments:
+- row_id: amherst_history-of-catholic-emancipation-v2_1886--amherst-the-history-of-catholic-emancipation-and-the
+  work: Amherst, The History of Catholic Emancipation and the Progress of the Catholic Church in the British
+    Isles (chiefly in England) from 1771 to 1820
+  author: amherst
+  locus: from file line 266 (chapter XIV) through the index at line 14370
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A Jesuit's history of 1886 on the Catholic relief Acts and the Church in Britain from 1771 to
+    1820; a Catholic narrator of the period after the ancien regime. Held ahead of S-15.
+  language: eng

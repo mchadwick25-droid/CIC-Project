@@ -33287,3 +33287,146 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title pages read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
+  - title: 'History of the Church of Ireland, from the Reformation to the Revolution, vol. 1'
+    author: 'Richard Mant (Lord Bishop of Down and Connor)'
+    translator: ''
+    year: '1840'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the Church of Ireland''s own history from its bishop, in print before disestablishment; logged, no shelf.'
+    url: https://archive.org/details/historyofchurcho00mantuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mant_history-of-the-church-of-ireland-v1_1840.txt
+  - title: 'History of the Church of Ireland, from the Revolution to the Union, vol. 2'
+    author: 'Richard Mant (Lord Bishop of Down and Connor)'
+    translator: ''
+    year: '1840'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the Church of Ireland''s own history from its bishop, volume two (1690-1801); logged, no shelf.'
+    url: https://archive.org/details/historyofchurcho02mant
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mant_history-of-the-church-of-ireland-v2_1840.txt
+  - title: 'History of the Presbyterian Church in Ireland, new edition with Killen''s notes, vol. 1'
+    author: 'James Seaton Reid; additional notes by W. D. Killen'
+    translator: ''
+    year: '1867'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the Ulster Presbyterians'' own standard history, volume 1 of 3 of the Belfast new edition with Killen''s notes; logged, no shelf.'
+    url: https://archive.org/details/historyofpresbyt01reiduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
+  - title: 'History of the Presbyterian Church in Ireland, new edition with Killen''s notes, vol. 2'
+    author: 'James Seaton Reid; additional notes by W. D. Killen'
+    translator: ''
+    year: '1867'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the Ulster Presbyterians'' own standard history, volume 2 of 3 of the Belfast new edition with Killen''s notes; logged, no shelf.'
+    url: https://archive.org/details/historyofpresbyt02reid_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reid_history-of-the-presbyterian-church-in-ireland-v2_killen1867.txt
+  - title: 'History of the Presbyterian Church in Ireland, new edition with Killen''s notes, vol. 3'
+    author: 'James Seaton Reid; additional notes by W. D. Killen'
+    translator: ''
+    year: '1867'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the Ulster Presbyterians'' own standard history, volume 3 of 3 of the Belfast new edition with Killen''s notes; logged, no shelf.'
+    url: https://archive.org/details/historyofpresbyt03reiduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reid_history-of-the-presbyterian-church-in-ireland-v3_killen1867.txt
+  - title: 'The Irish Church Acts, 1869 & 1872, and various statutes connected therewith'
+    author: 'William Leigh Bernard (editor)'
+    translator: ''
+    year: '1876'
+    world: 'no entry yet (S-103, named with no source held)'
+    why: 'S-103: the disestablishing statutes of the Church of Ireland and the law reports on their working, as a handbook of 1876; logged, no shelf.'
+    url: https://archive.org/details/cu31924017829403
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: irish-church-acts-1869-and-1872_1876.txt
+  - title: 'A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics, vol. 1'
+    author: 'Joseph Gillow'
+    translator: ''
+    year: '1885'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Gillow''s biographical and bibliographical dictionary of English Catholic authors and lives, volume 1 of 5; a Catholic reference work of the long nineteenth century, held ahead of its entry.'
+    url: https://archive.org/details/literarybiograph01gilluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gillow_bibliographical-dictionary-of-the-english-catholics-v1_1885.txt
+  - title: 'A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics, vol. 2'
+    author: 'Joseph Gillow'
+    translator: ''
+    year: '1885'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Gillow''s biographical and bibliographical dictionary of English Catholic authors and lives, volume 2 of 5; a Catholic reference work of the long nineteenth century, held ahead of its entry.'
+    url: https://archive.org/details/literarybiograph02gilluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gillow_bibliographical-dictionary-of-the-english-catholics-v2_1885.txt
+  - title: 'A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics, vol. 3'
+    author: 'Joseph Gillow'
+    translator: ''
+    year: '1887'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Gillow''s biographical and bibliographical dictionary of English Catholic authors and lives, volume 3 of 5; a Catholic reference work of the long nineteenth century, held ahead of its entry.'
+    url: https://archive.org/details/literarybiograph03gilluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gillow_bibliographical-dictionary-of-the-english-catholics-v3_1887.txt
+  - title: 'A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics, vol. 4'
+    author: 'Joseph Gillow'
+    translator: ''
+    year: '1894'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Gillow''s biographical and bibliographical dictionary of English Catholic authors and lives, volume 4 of 5; a Catholic reference work of the long nineteenth century, held ahead of its entry.'
+    url: https://archive.org/details/literarybiograph04gilluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gillow_bibliographical-dictionary-of-the-english-catholics-v4_1894.txt
+  - title: 'A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics, vol. 5'
+    author: 'Joseph Gillow'
+    translator: ''
+    year: '1902'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Gillow''s biographical and bibliographical dictionary of English Catholic authors and lives, volume 5 of 5; a Catholic reference work of the long nineteenth century, held ahead of its entry.'
+    url: https://archive.org/details/literarybiograph05gilluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gillow_bibliographical-dictionary-of-the-english-catholics-v5_1902.txt
+  - title: 'The History of Catholic Emancipation, 1771 to 1820, vol. 1'
+    author: 'W. J. Amherst, S.J.'
+    translator: ''
+    year: '1886'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Jesuit''s history of the Catholic relief Acts and the progress of the Church in the British Isles, 1771 to 1820, volume 1 of 2; held ahead of its entry.'
+    url: https://archive.org/details/thehistoryofcath01amehuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: amherst_history-of-catholic-emancipation-v1_1886.txt
+  - title: 'The History of Catholic Emancipation, 1771 to 1820, vol. 2'
+    author: 'W. J. Amherst, S.J.'
+    translator: ''
+    year: '1886'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Jesuit''s history of the Catholic relief Acts and the progress of the Church in the British Isles, 1771 to 1820, volume 2 of 2; held ahead of its entry.'
+    url: https://archive.org/details/thehistoryofcath02amheuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: amherst_history-of-catholic-emancipation-v2_1886.txt
