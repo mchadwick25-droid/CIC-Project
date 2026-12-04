@@ -1,0 +1,19 @@
+source_file: healy-john_maynooth-college-centenary-history_1899.txt
+assignments:
+- row_id: healy-john_maynooth-college-centenary-history_1899--maynooth-college-its-centenary-history-healy-dublin-1899
+  work: 'Maynooth College: its centenary history (Healy, Dublin 1899)'
+  author: healy-john
+  locus: the history of the college from the foundation (Chapter IV, file line 4847; the first period
+    proper from file line 10782) to the end of Chapter XXIV (file line 32812), with the second period
+    at file line 15723, the third at file line 20331 and the fourth at file line 23173; the appendices
+    of documents from file line 32813; Chapters I to III (file lines 1093-4846), on education before 1795,
+    are background; Chapters IV to VII (file lines 4847-10781) cover the foundation and the original staff
+    of 1795-1800, and the part of the history from 1815 begins inside the first period
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: A bishop's history of Maynooth, the Irish Catholic seminary, written in 1895 and printed in 1899;
+    the first period, 1795-1820, begins before 1815 and the rest runs through the nineteenth century.
+    Held ahead of S-14 (Catholic Ireland rows).
+  language: eng

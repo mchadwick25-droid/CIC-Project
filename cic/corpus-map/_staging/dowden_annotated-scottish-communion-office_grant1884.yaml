@@ -1,0 +1,19 @@
+source_file: dowden_annotated-scottish-communion-office_grant1884.txt
+assignments:
+- row_id: dowden_annotated-scottish-communion-office_grant1884--the-annotated-scottish-communion-office-edinburgh-1884
+  work: The Annotated Scottish Communion Office (Edinburgh, 1884)
+  author: dowden
+  locus: from file line 66 (the dedication naming Seabury's consecration by Scottish bishops at Aberdeen
+    on 14 November 1784, host lines 54-64), file line 4156 (Chapter V, the American Communion Office,
+    host line 4144) and file line 4198 (Article V of the Concordate, host line 4186); the nonjurors chapter
+    at file line 2327 (host line 2315)
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: context
+  confidence: needs-ruling
+  note: A Scottish Episcopal theologian's annotated edition (1884) of the Communion Office of 1764, with
+    Seabury's consecration; the title page names him Principal and Pantonian Professor of Theology and
+    Canon of St. Mary's, Edinburgh, and the host record calls him bishop of Edinburgh. Mark ruled (S-30,
+    a) that the consecration is told as a named line in the Scottish rows (S-02), which do not exist yet;
+    this entry names the nonjurors whose heirs the Scottish bishops were. Held ahead of S-02 and S-30.
+  language: eng

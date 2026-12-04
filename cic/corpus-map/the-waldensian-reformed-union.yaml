@@ -61,6 +61,21 @@ works:
 
     '
   source_file: calvin_letters-vol4_bonnet1858.txt
+- row_id: comba_storia-de-valdesi-ita_claudiana1893--emilio-comba-storia-de-valdesi-firenze-tipografia-claudiana
+  work: 'Emilio Comba, Storia de'' Valdesi (Firenze: Tipografia Claudiana, 1893)'
+  author: comba
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter VIII, L'Esilio,
+    from file line 8680; Chapter X, Porte Aperte, from file line 13281
+  role: context
+  confidence: provisional
+  language: ita
+  note: A Waldensian historian's one-volume history, as the title page names him (Emilio Comba;
+    the preface is dated 31 August 1892), in ten chapters. By their headings, Chapters VIII
+    to X cover the exile ("L'Esilio", with "Il Rimpatrio" and "Le Colonie"), the years from
+    the Revolution to the Restoration ("Albori") and the opening of liberty ("Porte Aperte").
+    It is a nineteenth-century narrative, not a source of the period, and its preface says
+    it carries no critical notes or documents. Held ahead of S-18.
+  source_file: comba_storia-de-valdesi-ita_claudiana1893.txt
 - row_id: crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885--histoire-des-martyrs-1619-edition-tome-1-ceux-de-merindol-et
   work: 'Histoire des martyrs (1619 edition), Tome 1: ''Ceux de Merindol et Cabriere'', the
     Provencal Vaudois, their declarations to the Parlement of Provence and the massacre of
@@ -196,6 +211,38 @@ works:
 
     '
   source_file: leger_histoire-generale-eglises-vaudoises-livre2-fra_1669.txt
+- row_id: monastier_histoire-eglise-vaudoise-t1-fra_delay1847--antoine-monastier-histoire-de-l-eglise-vaudoise-tome-1-paris
+  work: 'Antoine Monastier, Histoire de l''Église vaudoise, tome 1 (Paris: Delay; Toulouse:
+    Tartanac, 1847)'
+  author: monastier
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the dedicatory
+    epistle at file line 112; Chapter XXII at file line 13434
+  role: context
+  confidence: provisional
+  language: fra
+  note: A history of the Waldensian church by a pastor of Vaudois origin, as his title page
+    puts it ("originaire des vallées vaudoises du Piémont"), 1847. Tome 1 runs from the early
+    church through the Middle Ages and the Reformation to the chapter on the refused patents
+    and the expulsion from the valley of the Po, just before the massacres that open tome
+    2. It is a nineteenth-century history, not a source of the period; it prints, in tome
+    2, the old Waldensian texts. Held ahead of S-18.
+  source_file: monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt
+- row_id: monastier_histoire-eglise-vaudoise-t2-fra_delay1847--antoine-monastier-histoire-de-l-eglise-vaudoise-tome-2-paris
+  work: 'Antoine Monastier, Histoire de l''Église vaudoise, tome 2 (Paris: Delay; Toulouse:
+    Tartanac, 1847)'
+  author: monastier
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter XXIII (the
+    massacres and the treaty of Pignerol) from file line 115; Chapter XXV (the Return) from
+    file line 3785; the appendix of old Waldensian writings from file line 9693
+  role: context
+  confidence: provisional
+  language: fra
+  note: A history of the Waldensian church by a pastor of Vaudois origin, 1847. Tome 2 runs
+    from the massacres and the treaty of Pignerol through the exile, the Return of 1689, the
+    eighteenth century and the French period to 1846, and prints an appendix of geography,
+    statistics and old Waldensian writings. It is a nineteenth-century history, not a source
+    of the period. Held ahead of S-18.
+  source_file: monastier_histoire-eglise-vaudoise-t2-fra_delay1847.txt
 - row_id: morland_history-evangelical-churches-piemont_1658--the-history-of-the-evangelical-churches-of-the-valleys
   work: The History of the Evangelical Churches of the Valleys of Piemont (1658), the whole
     volume
@@ -239,6 +286,63 @@ works:
 
     '
   source_file: morland_history-evangelical-churches-piemont_1658.txt
+- row_id: muston_israel-des-alpes-t1-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-premier-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome premier (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the First Part
+    from file line 1325; the table of contents at file line 14150
+  role: context
+  confidence: provisional
+  language: fra
+  note: The French original (Paris, 1851) of Muston's history, which the English translation
+    of 1866 follows. Tome 1 is the First Part, from the origins to the churches of Saluzzo,
+    before the entries' windows. It quotes Waldensian documents; Muston's own prose is a nineteenth-century
+    historian's. Held ahead of S-18.
+  source_file: muston_israel-des-alpes-t1-fra_ducloux1851.txt
+- row_id: muston_israel-des-alpes-t4-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-quatrieme-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome quatrième (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter XXV from
+    file line 8753; the Letters Patent of 1848 in French at file lines 9214-9289; the bibliography
+    from file line 9685
+  role: context
+  confidence: provisional
+  language: fra
+  note: The French original (Paris, 1851) of Muston's history. Tome 4 runs from the expulsion
+    of 1698 through the French period, the Restoration and the revival to the emancipation
+    of 1848, prints Muston's French version of the Letters Patent of 17 February 1848, and
+    ends with the bibliography. It quotes Waldensian documents; Muston's own prose is a nineteenth-century
+    historian's. Held ahead of S-18.
+  source_file: muston_israel-des-alpes-t4-fra_ducloux1851.txt
+- row_id: muston_israel-des-alpes-t2-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-second-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome second (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Easter of 1655
+    (Chapter VIII) from file line 9128; the expulsion of 1686 (Chapter XVIII) from file line
+    18060
+  role: context
+  confidence: provisional
+  language: fra
+  note: 'The French original (Paris, 1851) of Muston''s history. Tome 2 is the Second Part:
+    the persecutions to the total expulsion of 1686, including Chapter VIII, "Les Pâques piémontaises
+    ou les massacres de 1655", and Chapter X on the end of the struggle and the patents of
+    grace. It quotes Waldensian documents; Muston''s own prose is a nineteenth-century historian''s.
+    Held ahead of S-18.'
+  source_file: muston_israel-des-alpes-t2-fra_ducloux1851.txt
+- row_id: muston_israel-des-alpes-t3-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-troisieme-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome troisième (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Glorious Return
+    (Chapter III) from file line 2776; the Wurtemberg colonies (Chapters VIII and IX) from
+    file line 8092
+  role: context
+  confidence: provisional
+  language: fra
+  note: The French original (Paris, 1851) of Muston's history. Tome 3 is the Third Part, from
+    the Glorious Return of 1689 through the colonies in Wurtemberg and Hesse and the history
+    of Pragela. It quotes Waldensian documents; Muston's own prose is a nineteenth-century
+    historian's. Held ahead of S-18.
+  source_file: muston_israel-des-alpes-t3-fra_ducloux1851.txt
 - row_id: muston_israel-of-the-alps-v1_montgomery1866--the-israel-of-the-alps-vol-1-muston-1866
   work: Alexis Muston, The Israel of the Alps, vol. I, tr. Montgomery (London, 1866)
   author: muston
@@ -248,6 +352,20 @@ works:
   note: A Protestant pastor's history, written in 1850 after these entries' windows, about
     them. It quotes Waldensian documents; Muston's own prose is a nineteenth-century historian's.
   source_file: muston_israel-of-the-alps-v1_montgomery1866.txt
+- row_id: muston_israel-of-the-alps-v2_montgomery1866--alexis-muston-the-israel-of-the-alps-vol-ii-tr-montgomery
+  work: Alexis Muston, The Israel of the Alps, vol. II, tr. Montgomery (London, 1866)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Letters Patent
+    of 1848 in English at file lines 23035-23075
+  role: context
+  confidence: provisional
+  language: eng
+  note: A Protestant pastor's history in English translation, about these entries' windows
+    and after them. Volume II runs from the exile and the Return of 1689 past 1655 through
+    the colonies, the French period and the Restoration to the emancipation of 1848, and prints
+    the Letters Patent of 17 February 1848 in English. It quotes Waldensian documents; Muston's
+    own prose is a nineteenth-century historian's. Held ahead of S-18.
+  source_file: muston_israel-of-the-alps-v2_montgomery1866.txt
 - row_id: perrin_histoire-des-vaudois-fra_1619--histoire-des-vaudois-premiere-partie
   work: 'Histoire des Vaudois (1619), Part I: origin, belief and persecutions of the Waldenses,
     with the 1532 articles of the ministers'

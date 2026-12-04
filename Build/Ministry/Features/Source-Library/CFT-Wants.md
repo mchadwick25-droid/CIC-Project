@@ -31,7 +31,8 @@ One line per batch that vendored texts. Each batch's own section below holds its
 | 2026-11-16 | Era 10, batch 2b, the periodicals | 45 | #1704 | 300 |
 | 2026-12-04 | Eras 7 to 9 sweep, batch 1 (the Separatists and early New England) | 49 | #1907 | 497 |
 | 2026-12-04 | Eras 7 to 9 sweep, batch 1 follow-up (the independent review's finds) | 5 | batch 1 follow-up pull request | 498 |
-| | **Total** | **547** | | |
+| 2026-12-04 | Eras 7 to 9 sweep, batch 3 (Western and Northern Europe, eras 8 and 9) | 188 | batch 3 pull request | 499 |
+| | **Total** | **735** | | |
 
 ## Batch 1 — the later-worlds people gate (Open-Gaps 164, 2026-11-10)
 
@@ -1767,6 +1768,431 @@ A fresh Opus reviewer that took no part in the batch read all 49 headers, read t
 | 11 | No invented claims found | — | None needed |
 
 Rights sample (reviewer's table, condensed): Hening v1 1809, Hamor 1615 (host says 1860 reprint, flagged), Eekhof 1913 and 1920, Mather 1855/1853, Winslow 1916, Griffis 1922, Sumner 1845 and Browne 1903 (preambles stripped, Sumner byte-checked), Sagard 1865 (host record): all ok; the seventeenth-century prints are host-dated, as their headers say; White, Pareja and Winslow identical to the host. No file is dated 1931 or later, and no 1931 text is staged early.
+
+## Eras 7 to 9 sweep, batch 3 (2026-12-04): Western and Northern Europe, eras 8 and 9
+
+188 files, 31,988,563 words (counted on the host text kept), for the sweep's candidates S-02 (Scotland after 1650, the Free Church inside the era 9 row), S-14 (Catholic Ireland 1650-1906) with S-103 (the Church of Ireland and the Ulster Presbyterians), S-15 (English and Welsh Catholics after 1650), S-16 (German liberal theology), S-18 (the Waldensians after 1655), S-19 (the Nordic state churches after 1650), S-20 (the Welsh chapels after 1815), S-21 (the New Church after 1815), and the stories S-30 (Seabury at Aberdeen), S-45 (Saint-Médard), S-57 (Egede), S-58 (Matamoros), S-70 ("Covenanters") and S-99 (Catholic Spain and Portugal at home). The record of the search, the hosts reached and the checks is in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch3/Search_Log.md`.
+
+Every file was brought in the way the Library is populated: the header, the registry entry, the queue row and, where an entry covers the date of writing, a staging file. Each body was checked byte for byte against a second fresh download from the host, and every downloaded size equals the size the host lists. Every file has a printed, recorded or inferred date of 1930 or earlier; where the title page carries no year, the header says where the year comes from. None of these candidates is on the tree yet: rows on an existing entry are `needs-ruling` (or `provisional` where the entry plainly holds the text, as for the Waldensian histories, Montgeron and Cranz); where no entry covers the date, the text is held with no shelf, as batch 1 held Sewall.
+
+**Mark's rules, as carried out.** An open source in any language is a primary source: by the Language line of each header, the batch holds 16 files in Scots Gaelic, 5 in Irish with English, 6 in Welsh, 10 in Danish (one with Greenlandic word lists), 2 in Swedish, 1 in Icelandic, 18 in German, 12 in French (2 of them with Italian), 4 in Italian (1 with French), 6 in Spanish (1 with Latin and Italian), 1 in Portuguese, and Latin, Italian and French documents in Moran's three volumes; the other 104 are in English (one with Greenlandic word lists). Later material was stripped and named in each header: Google preambles, the reprint leaves of the 1969 Strauss and the 1993 and 2000 replacement volumes of Story and Beardsley, the Gutenberg header and licence of Shields, and the undated newspaper clippings pasted into the Philadelphia liturgy. A website's own licence was set aside only after looking for another scan, as the "Rights" line of each file says: the National Library of Scotland's CC BY-NC-SA on its Gaelic uploads (no other scan found for fifteen of them; for the Marbhrainn of 1858 an unrestricted Harvard scan was found and taken instead, though its OCR is poorer), the uploader's CC BY 3.0 on Secher's Danske Lov and CC BY-NC-ND on the Swedish psalmbook of 1797.
+
+### S-02, S-30 and S-70: Scotland after 1650 (no shelf unless named)
+
+| want | file(s) | date read | language | note |
+|---|---|---|---|---|
+| The Free Church's own record from 1843 | `free-church-of-scotland_proceedings-and-debates-of-the-general-assembly_1843.txt`; `..._1867.txt` | 1843 (head title and Baillie's note of 26 June 1843; no title leaf); 1867 | eng | The Protest of 18 May 1843 in full, the Act of Separation, Chalmers's address; a Free Church reporter's sketch of the Church of Scotland's own Assembly of 1843 |
+| The Free Church's standards | `free-church-of-scotland_subordinate-standards-and-authoritative-documents_johnstone-hunter-c1867.txt` | c. 1867 (a Queen's Printer's licence of 7 November 1867 in the volume; the record's 1859 is contradicted by the title leaf) | eng | The Act and Declaration of 1851, the Claim of Right, the Protest |
+| The union of 1900 | `united-free-church-of-scotland_proceedings-of-the-union-assemblies_crerar1900.txt` | 1900 | eng | With the minority's protest |
+| Annals of the Disruption | `brown-thomas_annals-of-the-disruption_macniven-wallace1884.txt` | 1884 | eng | The one-volume edition |
+| The Church of Scotland after 1843 in its own voice | `story-r-h_church-of-scotland-past-and-present-v3_1890.txt` | 1890 (host record; the title page has no year; the text cites the Assembly statistics of 1890) | eng | Niven's "No 'Disruption,' but lamentable secession". The 1993 replacement-volume notice is stripped |
+| A scholar's study; Chalmers | `cunningham-john_church-history-of-scotland-v1_1859.txt`, `-v2_1859.txt`; `buchanan-robert_ten-years-conflict-v1_1849.txt`, `-v2_1849.txt`; `hanna_memoirs-of-thomas-chalmers-v4_1852.txt` | 1859; 1849; 1852 | eng | |
+| The 1650 start of the era 8 row | `church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt` | 1909 | eng | `the-scottish-reformation-and-kirk`, tradition, needs-ruling |
+| Secession, Relief, United Presbyterian voices | `associate-presbytery_act-declaration-and-testimony_1751.txt`; `united-associate-synod_testimony_lothian1828.txt`; `mckerrow-john_history-of-the-secession-church-v1_oliphant1839.txt`, `-v2`; `struthers-gavin_history-of-the-relief-church_fullarton1843.txt`; `united-presbyterian-church_proceedings-of-the-synod-v4-1870-73_dunn-wright1874.txt` | 1751 (the page image; the OCR loses it); 1828; 1839; 1843; 1874 (page image) | eng | The Act of 1736 with Ralph Erskine's accession; the Synod's Testimony of 1828 |
+| **Scots Gaelic voices** | `buchanan-dugald_beatha-agus-iompachadh-gla_edinburgh1844.txt`; `buchanan-dugald_laoidh-spioradail-gla_edinburgh1773.txt`; `grant-peter_dain-spioradail-gla_inverness1820.txt`; `macdonald-john_iomradh-air-obair-an-spioraid-gla_dingwall1845.txt`; `macdonald-john_marbhrainn-gla_edinburgh1858.txt`; `mackenzie-lachlan_an-t-uisge-beo-gla_edinburgh1831.txt`; `maclauchlan-thomas_criosd-an-t-eadarmheadhonair-gla_edinburgh1860.txt`; `jameson-andrew_aonadh-nan-eaglaisean-gla_dingwall1899.txt`; `clark-alexander_co-labhairtean-air-na-ceisdean-gla_inverness1843.txt`; `leabhar-cheist_air-uachdaranachd-gla_macvean1843.txt`; `macfarlane-donald_eachdraidh-aithghearr-mu-eaglais-na-h-alba-gla_glasgow1863.txt`; `kennedy-john_gluasad-air-son-an-eaglais-gla_edinburgh1882.txt`; `munro-alexander-wood-william_cunntas-athghearr-eaglais-an-t-secession-gla_inverness1834.txt`; `teachdaire-gaelach_an-teachdaire-gaelach-v1-gla_glasgow1830.txt`, `-v2-gla_glasgow1831.txt`; `cuairtear-nan-gleann_cuairtear-nan-gleann-v1-3-gla_glasgow1840-1843.txt` | 1773-1899 | gla | Buchanan's own life and hymns; Grant's hymns; Ferintosh's elegies and account of the revival; a sermon of 1788; a Free Church sermon of 1860; a Gaelic speech to the Free Church Assembly of 1899; the Establishment's case in Gaelic in March 1843; a catechism on the headship of Christ (1843); a Gaelic history of the Church to the Disruption (1863); Kennedy against disestablishment (1882); the Secession's rules in Gaelic (1834); the two Gaelic church monthlies of 1829-31 and 1840-43. Buchanan 1773 is poor OCR. Authors not on a title page are the host record's, as each header says |
+| | `kennedy-john_days-of-the-fathers-in-ross-shire_2nd-ed1861.txt` | 1861 (second edition) | eng | |
+| S-30, Seabury at Aberdeen | `beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt`; `dowden_annotated-scottish-communion-office_grant1884.txt`; `skinner_ecclesiastical-history-of-scotland-v2_evans1788.txt`; `overton_the-nonjurors_smith-elder1902.txt` | 1881; 1884; 1788; 1902 | eng | Beardsley prints the Concordat of 15 November 1784 with the signatures; Dowden the Office of 1764 and the consecration. All on `restoration-georgian-church-of-england`, context (Overton provisional, the rest needs-ruling), held for the Scottish rows Mark ruled (S-30, a). The 2000 replacement-volume statement in Beardsley is stripped. Skinner is poor OCR |
+| S-70, the Covenanters after 1650 | `wodrow_history-of-the-sufferings-of-the-church-of-scotland-v1_burns1828.txt`, `-v2_burns1830.txt`, `-v4_burns1830.txt`; `cloud-of-witnesses_royal-prerogatives-of-jesus-christ_1714.txt`; `shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt` | 1828-30; 1714 (record and title leaf); 1797 (the edition Gutenberg transcribed) | eng | With the held vol. 3, Wodrow is complete. The Cloud prints the Queensferry Paper; Shields the Sanquhar Declaration. Shields is a 2011 transcription with the long s normalised; its Gutenberg matter is stripped |
+
+### S-14 and S-103: Ireland, 1650-1906
+
+| want | file(s) | date read | language | shelf |
+|---|---|---|---|---|
+| **Irish-language Catholic voice** | `donlevy_catechism-or-christian-doctrine-gle-eng_paris1742.txt`; `donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848.txt`; `ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt`; `o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868.txt`; `irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt` | 1742 (approbations and the host's footer; title-page year illegible); 1848; 1881; 1868; 1748 (record) | gle-eng | AR, tradition, needs-ruling. The Irish in Gaelic type is unusable in the 1742 and 1748 OCR; O'Gallagher's Irish is in roman type with English facing |
+| English-language Catholic voice and documents | `moran_memoirs-of-oliver-plunket_duffy1861.txt`; `moran_spicilegium-ossoriense-v1_1874.txt`, `-v2_1878.txt`, `-v3_1884.txt`; `renehan_collections-on-irish-church-history-v1_mccarthy1861.txt`, `-v2_mccarthy1874.txt`; `burke-william-p_irish-priests-in-the-penal-times_1914.txt` | as named (Renehan vol. II 1874 on its title leaf, record 1861) | eng (with Latin, Italian, French documents) | Plunket's letters and the Spicilegium documents from 1650: AR, tradition; Renehan and Burke: AR, context; all needs-ruling |
+| Maynooth, O'Connell, the Famine | `healy-john_maynooth-college-centenary-history_1899.txt`; `oconnell-daniel_correspondence-v1_fitzpatrick1888.txt`, `-v2`; `orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902.txt` | 1899 (title page; the preface says 1895); 1888; 1902 | eng | LN, tradition, needs-ruling |
+| S-103, logged: the Church of Ireland and the Ulster Presbyterians | `mant_history-of-the-church-of-ireland-v1_1840.txt`, `-v2`; `reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt` to `-v3`; `irish-church-acts-1869-and-1872_1876.txt` | 1840; 1867; 1876 | eng | No shelf |
+
+### S-15: English and Welsh Catholics after 1650
+
+| want | file(s) | date read | language | shelf |
+|---|---|---|---|---|
+| Own voice, 1684-1818 | `berington_state-and-behaviour-of-english-catholics_1780.txt`; `challoner_grounds-of-the-catholick-doctrine_preston1775.txt`; `challoner_think-well-on-t_13th-ed1801.txt`; `butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819.txt` to `-v4_1821.txt`; `milner_supplementary-memoirs-of-english-catholics_1820.txt` | 1780; 1775; 1801; 1819-21; 1820 | eng | Berington and Challoner AR, Butler and Milner LN; tradition, needs-ruling. Berington's and the Grounds' title pages name no author, and Milner's gives "J. M."; the attributions are the host record's |
+| The Relief Acts, the Gordon riots, Emancipation | `ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909.txt`, `-v2`; `ward-bernard_eve-of-catholic-emancipation-v1_1911.txt` to `-v3_1912.txt`; `ward-bernard_sequel-to-catholic-emancipation-v1_1915.txt`, `-v2`; `amherst_history-of-catholic-emancipation-v1_1886.txt`, `-v2`; `burton_life-and-times-of-bishop-challoner-v1_1909.txt`, `-v2` | as named | eng | context, needs-ruling (AR for the Dawn, Amherst and Burton; LN for the Eve and the Sequel) |
+| A reference work | `gillow_bibliographical-dictionary-of-the-english-catholics-v1_1885.txt` to `-v5_1902.txt` | prefaces of 1885, 1885, 1887; vol. IV "1894" from a damaged publishers' notice; vol. V undated, its latest matter of June 1902 and the record's range ending 1902 | eng | LN, context, needs-ruling |
+| **Welsh Catholics, in Welsh** | `hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670.txt`; `allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776.txt` | 1670 (record; title page illegible); 1776 | cym | AR, tradition, needs-ruling. The 1670 scan is an Early English Books film whose last page carries no notice; poor OCR |
+
+### S-18: the Waldensians after 1655
+
+| want | file(s) | date read | language | shelf |
+|---|---|---|---|---|
+| Muston vol. II and the French original | `muston_israel-of-the-alps-v2_montgomery1866.txt`; `muston_israel-des-alpes-t1-fra_ducloux1851.txt` to `-t4` | 1866; 1851 | eng; fra | `the-waldensian-reformed-union`, context, provisional, beside vol. I |
+| The Letters Patent of 17 February 1848 | in `societe-histoire-vaudoise_bulletin-no15-ita-fra_1898.txt` (the Italian and French originals), Muston vol. II (English) and tome 4 (French) | 1898 | ita-fra | No shelf |
+| The church's own acts after 1689 | `societe-histoire-vaudoise_bulletin-no18-fra-ita_1900.txt` (the synod acts of the Württemberg colonies, 1701-1769); `chiesa-evangelica-valdese_liturgia-per-il-culto-pubblico-ita_claudiana1894.txt`; `muston-bonnet-meynier_riassunto-storico-evangelizzazione-valdese-ita_chiantore1899.txt`; `societe-histoire-vaudoise_bulletin-bicentenaire-glorieuse-rentree-fra_turin1889.txt` | 1900; 1894; 1899; 1889 | fra, ita | No shelf |
+| Histories | `monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt`, `-t2`; `comba_storia-de-valdesi-ita_claudiana1893.txt`; `gilly_narrative-excursion-mountains-of-piemont_rivington1824.txt` | 1847; 1893; 1824 | fra; ita; eng | Monastier and Comba context, provisional; Gilly no shelf |
+
+### S-19 and S-57: the Nordic churches after 1650, and Egede (no shelf unless named)
+
+Mark ruled S-19 held until one Nordic own-voice text is vendored. The batch holds several, in the original languages:
+
+| want | file(s) | date read | language | note |
+|---|---|---|---|---|
+| Hymns | `brorson_troens-rare-klenodie-med-svane-sang-dan_lynge1894.txt`; `grundtvig_sang-vaerk-til-den-danske-kirke-v1-dan_1873.txt`; `swedish-psalmbook_psalm-book-swe_1797.txt`; `hallgrimur-petursson_fimmtiu-passiusalmar-28th-ed-isl_1855.txt` | 1894; 1873; 1797; 1855 (record; no year on the title page) | dan; swe; isl | Brorson's whole work, from Runeberg; the Swedish book of 1695 in a printing of 1797 (poor OCR, two columns interleaved); the Passíusálmar in poor Fraktur OCR |
+| Church law and confession | `christian-v_danske-lov-1683-dan_secher1891.txt`; `norwegian-lutheran-church_bekjendelsesskrifter-nor_caspari-johnson1884.txt` | 1891; 1884 | dan | Book 2 of the Danske Lov, "Om Religionen og Geistligheden"; the Norwegian church's confessional books in Dano-Norwegian |
+| Pontoppidan's catechism line | `sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt` | 1900 | eng | Sverdrup's adaptation, not Pontoppidan word for word |
+| Kierkegaard | `kierkegaard_kjerlighedens-gjerninger-pt1-dan_reitzel1847.txt`, `-pt2`; `kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859.txt`; `kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt` | 1847; 1859; 1906 | dan | Øieblikket and the newspaper articles of 1854-55 against the state church |
+| Rosenius | `rosenius_pietisten-1847-swe_efs1877.txt` | 1877 reprint of the year 1847 (the sixth year of the paper) | swe | `laestadianism-and-the-nordic-revivals`, tradition, needs-ruling |
+| S-57, Egede's own words | `egede-hans_det-gamle-gronlands-nye-perlustration-dan_groth1741.txt`; `egede-hans_description-of-greenland_1745.txt`; `egede-poul_efterretninger-om-gronland-dan_1788.txt` | 1741; 1745; 1788 (record) | dan-kal; eng-kal; dan | With Greenlandic word lists. Poor to fair OCR |
+| | `cranz_history-of-greenland-v2_longman1820.txt` | 1820 | eng | `the-moravian-church-at-herrnhut`, tradition, provisional; the 1820 edition with an unattributed continuation to 1819 |
+
+### S-20: the Welsh chapels after 1815
+
+| file(s) | date read | language | shelf |
+|---|---|---|---|
+| `hughes-john_methodistiaeth-cymru-v2-cym_1854.txt`, `-v3-cym_1856.txt` | 1854; 1856 (the record says 1851 for both) | cym | `the-welsh-revival-tradition`, context, provisional, beside vol. I |
+| `rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt` | 1875 | cym | the same, context, needs-ruling |
+| `thomas-owen_cofiant-john-jones-talsarn-cym_1874.txt` | no year on the title page; preface 28 March 1874 | cym | the same, context, needs-ruling |
+| `rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883.txt` | 1883 | eng | the same, context, provisional |
+| `evans-christmas_sermons_cross1849.txt` | 1849 | eng | the same, tradition, needs-ruling |
+| `fowell-dibdin_welsh-disestablishment-bill_1912.txt` | 1912 | eng | No shelf; the Church-defence side only |
+
+The Library already held, unnoticed by the sweep's pass, `phillips_evan-roberts-ai-waith-cym_1912.txt` (Evan Roberts in Welsh), Stead's and the eyewitnesses' accounts of 1905 and Hughes vol. I.
+
+### S-21: the New Church after 1815 (`swedenborgian-new-church`, tradition, needs-ruling, as Hargrove's sermon of 1816)
+
+`new-jerusalem-church_repository-v1-eng_philadelphia1818.txt` (the Journal of the first General Convention, Philadelphia, 15-17 May 1817, and the second, Baltimore 1818); `new-jerusalem-church_liturgy-eng_philadelphia1822.txt` (the undated newspaper clippings pasted in at the back are stripped); `new-church-general-conference_liturgy-eng_london1828.txt`; `general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828.txt`; `noble_appeal-eng_boston1830.txt`; `general-convention-new-jerusalem_journal-69th-72nd-sessions-eng_boston1889-1892.txt`; and in German `tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen.txt`, whose year is not read (the title page is garbled; the record's 1824 is contradicted by the text, which cites works of 1832-38; its Urkunden part is of about 1839).
+
+### S-16: German theology from Schleiermacher (no shelf, except Schweitzer)
+
+German first and English beside it: Schleiermacher's Reden (Berlin 1799) and Oman's On Religion (1893); Der christliche Glaube, first edition (1821-22), second edition vol. 1 (1830) and vol. 2 in the unchanged third (1836), and Mackintosh and Stewart's The Christian Faith (Edinburgh 1928, title page 1928, no later impression); the Kurze Darstellung (1811) and Farrer's Brief Outline (1850); the Weihnachtsfeier (1806) and Hastie's Christmas Eve (1890); Rowan's Life (1860, 2 vols). Strauss, Das Leben Jesu (1835 from the 1969 photo-reprint with its leaves stripped; 1836) and the English of 1846 (3 vols; the translator is not named on the title pages). Baur's Paulus (1845) and Das Christenthum (1853), Menzies's Church History (1878-79). Ritschl's Rechtfertigung und Versöhnung (vols I-II 1870-74 in one scan, vol. III in the second edition of 1883), Unterricht (1875), and the English of 1872 and 1900. Wellhausen's Prolegomena (1883) and the English (1885). Herrmann's Verkehr (third edition, 1896) and Communion (1895). Pfleiderer's Development of Theology (1890). Schweitzer's Von Reimarus zu Wrede (1906) and the Quest (second English edition, 1911) are on `the-mainline-century-liberal-and-neo-orthodox`, context, needs-ruling. The Fraktur files (the German Schleiermacher, Strauss 1836, Ritschl's Unterricht) are fair to poor OCR.
+
+### S-45, S-58 and S-99: Saint-Médard, Matamoros, Catholic Spain and Portugal
+
+| want | file(s) | date read | language | shelf |
+|---|---|---|---|---|
+| S-45, Montgeron | `montgeron_verite-des-miracles-t1-fra_utrecht1737.txt`; `-t2-fra_cologne1747.txt`; `-t3-fra_cologne1747.txt` | 1737 (first edition); 1747 (the record says 1739) | fra | AR, tradition, provisional (Mark ruled a line in VII.19) |
+| S-45, the appellants' weekly | `nouvelles-ecclesiastiques_1731-1733-fra.txt` | 1731, 1732, 1733 | fra | the same. The closing of the cemetery in January 1732 |
+| S-58, Matamoros | `greene_manuel-matamoros-and-his-fellow-prisoners_london1863.txt` (record 1863; no year on the title page; latest letter 5 October 1862); `greene_manuel-matamoros-his-life-and-death_london1866.txt`; `matamoros_light-in-the-dungeon_nisbet1870.txt` (his own words in translation); `borrow_the-bible-in-spain-v1_2nd-ed1843.txt` to `-v3` | as named | eng | No shelf. Held for a Spanish-language source (Mark's ruling, S-58, a) |
+| S-99, a Spanish scholar's study | `menendez-pelayo_historia-de-los-heterodoxos-espanoles-t1-spa_1880.txt`, `-t2-spa_1880.txt` (record; no year on the title leaf), `-t3-spa_1881.txt` (colophon 26 June 1882) | 1880-82 | spa | LN, tradition, needs-ruling. Tome III's chapter on Matamoros is the hostile Spanish witness for S-58 |
+| S-99, own voice | `balmes_el-protestantismo-comparado-con-el-catolicismo-t1-spa_barcelona1842.txt`, `-t3-spa_barcelona1843.txt` (years from the record; poor OCR); `balmes_protestantism-and-catholicity-compared_burns1849.txt`; `iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851.txt`; `cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784.txt` | as named | spa; eng; spa-lat-ita; por | LN tradition; Cenáculo AR tradition; all needs-ruling |
+
+### Searched and not found, located and not taken
+
+- **Not found** (where it was looked is in the search log): the Free Church's annual Acts on archive.org (full view on HathiTrust, which refuses this client: logged for a person); Buchanan's Laoidhean of 1767; the first editions of Kennedy (1861) and Hetherington (1843); the United Presbyterian basis of union of 1847; Cullen's pastoral letters (Moran 1882); Kirk's Biographies of English Catholics (1909); a nineteenth-century Welsh-language Catholic catechism, and a history of Catholicism in Wales after 1650 before 1931; Hindmarsh's Rise and Progress (1861; only a transcription on a host that refuses this client); separate early Convention Journals; the Swedish Church Law of 1686, the Danish Church Ritual of 1685, the Norwegian Law of 1687, Kingo in a readable text, Pontoppidan's Sandhed in Danish, Wallin's psalmbook of 1819, Rosenius in English before 1931, Greenlandic texts by Egede; Hanes Eglwysi Annibynol vols I-III and V; John Elias's Cofiant or Memoir (1844); the Cyffes Ffydd of 1823; Evan Roberts in English in his own words, in a scan of the original; the Welsh Church Commission of 1910 and a nonconformist case for disestablishment; Christmas Evans in Welsh; **a Spanish-language source for Matamoros** (Vida y muerte de D. Manuel Matamoros, Madrid 1871, cited by Menéndez Pelayo, is not found in any scan); Fortunato de Almeida's História da Igreja em Portugal; Otto's 1899 Reden, the 1831 Glaube vol. 2, an original 1835 Strauss vol. 1, Ritschl's 1874 vol. 3, Herrmann's editions of 1886 and 1892.
+- **Located, not taken** (a second witness or cleaner copy of a work held, or a lower priority): the later Free Church Proceedings (1857, 1876, 1877, 1881), the parts of the Annals, Fear-Tathaich nam Beann (1848-50), Buchanan 1784, Maclean's Buchanan (1913), the other Teachdaire scans, Erskine's Works, the 1737 Act (Eighteenth Century Collections, unreadable OCR), the 1773 Act, McKerrow 1841, UP Proceedings vol. 5, Dowden 1922, Skinner's Annals (1818), the Thomson Cloud (1871), Howie's Scots Worthies (1827, 1870; the 1775 and 1781 prints only on film), Shields 1744; the NLS scan of the Marbhrainn (a cleaner OCR than the Harvard scan taken, but carrying the NLS licence while an unrestricted scan exists); Donlevy on film, O'Gallagher 1877 and 1736, Denn's Pious Miscellany, Brenan (1840, 1864), Reid 1853, Berington 1781; Kingo 1893 (garbled Fraktur), Vídalín (1724-1838, poor OCR), Grundtvig's Udvalgte Skrifter, Brorson 1865 and 1840, Rosenius's other years, the Swedish psalmbooks of 1757 (a manuscript) and 1796, Egede's Perlustration of 1729 and the Toronto copy of 1741, Rees 1861, Welsh periodicals (Y Drysorfa, Y Traethodydd, Y Dysgedydd, Seren Gomer) and hymnals; the Bulletin de la Société d'histoire vaudoise nos. 1-56 (1884-1930) beyond the three taken, the English Monastier (undated), Gilly 1831, Meille's Beckwith, the Uruguay and America colonies; the Convention Journal of 1910-12, later New Jerusalem Magazines, Bush's Repository; Montgeron's Wellcome and Ottawa copies; Greene's third edition (1889); the Reden in the BSB copy and Otto's 1906 edition, the later impressions of Mackintosh's Christian Faith, the Strauss of 1892, Baur's English Paul, Swing's Ritschl (1901), Wellhausen's Geschichte Israels (1878), Herrmann 1906, Pfleiderer in German, Troeltsch, Harnack's Dogmengeschichte and History of Dogma; the separate BSB scan of Ritschl vol. II (already in the scan of vols. I-II).
+- **Not taken, with a reason:** D. M. Phillips's English Evan Roberts on archive.org is a retyped e-text whose notice limits it to private reading; the 1846 "Marbhrainn" scan is a twentieth-century reprint (a postal district in its imprint); the undated Reclam Weihnachtsfeier film carries a copyright notice.
+- **Held for 1 January 2027:** Bulletin de la Société d'histoire vaudoise no. 57 (1931). Not open: nos. 58-60 (1932-33).
+- **Hosts for a person with a browser:** HathiTrust (the Free Church Acts, record 100722797), digital.nls.uk, the Granada repository digibug.ugr.es (the archbishops' pastorals of 1856 and 1860 against Protestant leaflets), the Deutsches Textarchiv (possibly clean texts of the 1799 Reden and of Strauss), newchristianbiblestudy.org (Hindmarsh), doria.fi (the Finnish Church Law of 1686/87), the Biblioteca Digital Hispánica (not reached).
+- **Held for Mark:** nothing. Each licence met was resolved under his rule of 2026-12-04, as above.
+
+### What will need our own English
+
+Every file above in Scots Gaelic, Irish, Welsh, Danish, Swedish, Icelandic, German, French, Italian, Spanish and Portuguese, and the Latin documents in Moran. The poor-OCR files (Buchanan 1773, Skinner, Hughes 1670, the 1742 and 1748 Irish, the Swedish psalmbook, the Passíusálmar, Egede 1741, Balmes 1842-43, Cenáculo, the German Fraktur files) need the page image or a clean scan before a quote is taken. An English text printed before 1931 is also given in modern English when quoted (INTAKE.md).
+
+### The header review (two Opus reviewers, 2026-12-04)
+
+Two Opus reviewers that took no part in the writing split the 188 files and checked every header against its own file: the title page and year at the cited lines, the rights date, two Content-note loci, the last 60 lines for a notice against reproduction, every year from 1931 to 2029 in the body, any Google preamble left in, and the staging loci. They found no false or unsupported title, name, place or date, no file whose kept words are later than 1930, no notice against reproduction and no preamble left in. One finding was blocking under Mark's rule: the 2011 transcriber's insertion "[year]" in Shields's Hind Let Loose was still in the body; it is removed and the header says so (that one line now differs from the host text). The non-blocking findings were corrected: line numbers in the Wodrow vol. IV, Oman and Strauss 1846 headers; the evidence for Gillow vol. IV's year; the description of a running-head "1936" in Cranz; the host record's dates for the author of Methodistiaeth Cymru, which do not fit the prefaces of 1854 and 1856; the lists of later-looking numerals in the Rees, Reid vol. III, Ritschl 1870-74, Strauss 1846 and Glaube 1821 headers; and the staging loci of Butler vol. IV, Schweitzer 1906 and Owen Thomas's Cofiant.
+
+## Eras 7 to 9 sweep, batch 4 (2026-12-04): Western, Southern and Northern Europe, era 7
+
+158 files, 34,747,656 words (counted on the host text kept), for the era 7 Europe candidates of the sweep's merged record: S-03, S-06, S-07, S-14 (its era 7 part), S-27, S-31, S-32, S-44, S-48, S-50, S-52, S-59, S-66, S-67, S-68, S-76, S-90, S-91 and S-92. S-60 and S-65 already had their sources; S-70 asks for none. Mark's charter: "load sorces into the library, we are completing for both church in conversation and church family tree build the library entries like the current library is populated." The search record, the hosts reached and the checks are in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch4/Search_Log.md`.
+
+**Mark's rules, as carried out.** An open source in any language is a primary source: 100 of the 158 files are in a language other than English or carry one beside it (Latin 24 alone and more with German, Greek, Italian or English; German 17; French 14; Italian 11; Spanish 9; Irish 10, six of them with English; Welsh 3; Low German 2). The date is read from the title page; where the scan has no legible title leaf or year, the header says so and gives the host record's year. Every file was published before 1931; the latest is Cuthbert's Capuchins (December 1928) and Bremond's English vol. I (1928). Later matter is stripped and named in each header: Google preambles, the Munich Digitization Center's catalogue blocks, a pasted newspaper review in Nichols vol. 3, and the printer's colophon of the 1970 Madrid facsimile from which the Biblia del Oso scan was made. Host banners and library stamps are left in place, as INTAKE.md allows. Each body was checked byte for byte against a second fresh download from the host.
+
+**Already held, so not taken again.** Five of the items the search found came into the Library with batch 3 while this batch ran: Spicilegium Ossoriense series 1-3 (`moran_spicilegium-ossoriense-v1_1874.txt`, `-v2_1878.txt`, `-v3_1884.txt`), Reid's History vol. 1 (`reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt`) and Menéndez Pelayo's Heterodoxos vol. II (`menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt`). This batch's copies were withdrawn before the push, and its era 7 shelf rows were added to those files' staging: the Spicilegium documents before 1650 on `the-tridentine-church`, Reid on the Scottish Kirk (context), Menéndez Pelayo on the Tridentine Church (context). Schaff's Creeds vol. III was held only as an extract of the Gallican Confession (`schaff_gallican-confession-fra-eng_1877.txt`), so the whole volume, with the Irish Articles of 1615, is vendored here and the extract left as it is. Cornelius's Berichte der Augenzeugen (1853) had a queue row marked "not-yet-downloaded" from October; it is vendored now and that row moved to "downloaded".
+
+**Shelves.** None of these candidates is on the tree, so every staging row is `needs-ruling` on the nearest entry that covers the date of writing: the Tridentine Church for the Catholic texts (the friars, Salamanca, Galileo, Neri, Erasmus, the French school, Catholic Ireland, the Seville confraternity), the Reformed cities for Heidelberg, Bucer and the Spanish exiles, the English Reformation for the Church of Ireland, Wales and the English Paraphrases, the Scottish Kirk for the Ulster Presbyterians, recusant English Catholicism for Mary Ward, Puritanism for the radicals of 1647-1649, the Anabaptists for Münster, the Wittenberg entry for Chemnitz, the Twelve Articles and Müntzer, the Scandinavian kingdoms for the Swedish side of the war, and Martin Luther's entry for Erasmus's Diatribe and the pamphlets that answered Luther. Books written after an entry's window are `context`. Lutheran texts written after 1580 (Gerhard, Paul Gerhardt, the war chronicles, Andreae) and Erasmus's writings before 1517 have no row, because no entry covers their date (S-03 is ruled a row to 1650 that does not exist yet).
+
+### S-03: Lutheran Orthodoxy and the Thirty Years' War in the German lands (15 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `andreae-johann-valentin_vita-ab-ipso-conscripta-lat_rheinwald1849.txt` | 1849 | lat | 59,748 | no shelf |
+| `cervinus-johannes_wetterfelder-chronik-1608-1654-deu_solms-laubach-matthaei1882.txt` | 1882 | deu | 155,460 | no shelf |
+| `chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653.txt` | 1653 | deu | 578,917 | scandinavian-reformation-kingdoms |
+| `chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt` | 1582 | eng | 47,092 | lutheran-wittenberg-and-its-congregations, the-english-reformation-and-elizabethan-settleme |
+| `chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt` | 1884 | deu | 176,829 | lutheran-wittenberg-and-its-congregations |
+| `chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt` | 1861 | lat | 887,750 | lutheran-wittenberg-and-its-congregations |
+| `friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833.txt` | 1833 | deu | 38,536 | the-tridentine-church |
+| `gerhard-johann_loci-theologici-front-matter-and-vita-lat_preuss1863.txt` | 1863 | lat | 19,130 | no shelf |
+| `gerhard-johann_loci-theologici-t1-lat_preuss1863.txt` | 1863 | lat | 566,839 | no shelf |
+| `gerhard-johann_meditationes-sacrae-lat_1633.txt` | 1633 | lat | 35,136 | no shelf |
+| `gerhard-johann_sacred-meditations_heisler1896.txt` | 1896 | eng | 70,638 | no shelf |
+| `gerhardt-paul_gedichte-deu_goedeke1877.txt` | 1877 | deu | 83,831 | no shelf |
+| `gerhardt-paul_spiritual-songs_kelly1867.txt` | 1867 | eng | 47,001 | no shelf |
+| `gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt` | 1631 | eng | 3,620 | scandinavian-reformation-kingdoms |
+| `walther-johann-jakob_strassburg-im-dreissigjaehrigen-kriege-chronik-deu_reuss1879.txt` | 1879 | deu | 23,995 | no shelf |
+
+### S-48: the Peace of Westphalia, 1648 (5 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt` | 1868 | lat | 436,668 | the-tridentine-church |
+| `general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732.txt` | 1732 | eng | 190,872 | the-tridentine-church |
+| `westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648.txt` | 1648 | deu | 18,459 | the-tridentine-church |
+| `westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt` | 1648 | deu | 25,750 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+| `zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt` | 1913 | lat-deu | 361,361 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+
+### S-50: the Peasants' War of 1525 and the Twelve Articles (5 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt` | 1896 | deu | 56,421 | lutheran-wittenberg-and-its-congregations, the-anabaptist-movements |
+| `enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt` | 1893 | deu | 25,662 | lutheran-wittenberg-and-its-congregations, martin-luther |
+| `goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt` | 1902 | deu | 358,809 | lutheran-wittenberg-and-its-congregations, the-anabaptist-movements |
+| `pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt` | 1908 | eng | 95,487 | lutheran-wittenberg-and-its-congregations, the-anabaptist-movements |
+| `seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt` | 1842 | deu | 59,806 | lutheran-wittenberg-and-its-congregations |
+
+### S-76: John of Leiden and the Kingdom of Münster (5 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt` | 1853 | deu | 195,072 | the-anabaptist-movements |
+| `kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt` | 1900 | lat-deu | 288,661 | the-anabaptist-movements |
+| `kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt` | 1899 | lat | 239,144 | the-anabaptist-movements |
+| `rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt` | 1888 | gml | 41,707 | the-anabaptist-movements |
+| `rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904.txt` | 1904 | gml-deu | 68,507 | the-anabaptist-movements |
+
+### S-32: the Heidelberg Catechism, 1563 (7 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt` | 1903 | deu-lat | 488,988 | the-reformed-cities-zurich-and-geneva |
+| `niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt` | 1840 | lat-deu | 420,896 | the-reformed-cities-zurich-and-geneva |
+| `olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt` | 1575 | deu | 11,440 | the-reformed-cities-zurich-and-geneva |
+| `olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt` | 1581 | eng | 69,859 | the-reformed-cities-zurich-and-geneva |
+| `ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt` | 1852 | eng | 430,738 | the-reformed-cities-zurich-and-geneva |
+| `ursinus_doctrinae-christianae-compendium-lat_thomas1585.txt` | 1585 | lat | 206,751 | the-reformed-cities-zurich-and-geneva |
+| `ursinus_summe-of-christian-religion_parry-barnes1591.txt` | 1591 | eng | 458,561 | the-english-reformation-and-elizabethan-settleme, the-reformed-cities-zurich-and-geneva |
+
+### S-67: Martin Bucer (3 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524.txt` | 1524 | deu | 43,312 | the-reformed-cities-zurich-and-geneva |
+| `bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt` | 1820 | eng | 125,434 | the-english-reformation-and-elizabethan-settleme, the-reformed-cities-zurich-and-geneva |
+| `bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557.txt` | 1557 | eng | 6,420 | the-english-reformation-and-elizabethan-settleme |
+
+### S-59: Erasmus of Rotterdam (20 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt` | 1892 | lat | 225,965 | the-tridentine-church |
+| `erasmus_colloquies-v1_bailey-johnson1878.txt` | 1878 | eng | 160,712 | the-tridentine-church |
+| `erasmus_colloquies-v2_bailey-johnson1878.txt` | 1878 | eng | 158,759 | the-tridentine-church |
+| `erasmus_complaint-of-peace-querela-pacis_open-court1917.txt` | 1917 | eng | 23,460 | the-tridentine-church |
+| `erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt` | 1910 | lat | 42,412 | martin-luther, the-tridentine-church |
+| `erasmus_enchiridion-militis-christiani-manual-of-the-christian-knight_methuen1905.txt` | 1905 | eng | 80,744 | no shelf |
+| `erasmus_epistles-v1_nichols1901.txt` | 1901 | eng | 248,026 | no shelf |
+| `erasmus_epistles-v2_nichols1904.txt` | 1904 | eng | 246,524 | no shelf |
+| `erasmus_epistles-v3_nichols1917.txt` | 1917 | eng | 169,842 | the-tridentine-church |
+| `erasmus_novum-testamentum-omne-grc-lat_froben1519.txt` | 1519 | grc-lat | 380,840 | the-tridentine-church |
+| `erasmus_opus-epistolarum-t1-1484-1514-lat_allen1906.txt` | 1906 | lat | 297,599 | no shelf |
+| `erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910.txt` | 1910 | lat | 285,536 | no shelf |
+| `erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt` | 1913 | lat | 311,547 | the-tridentine-church |
+| `erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt` | 1922 | lat | 357,219 | the-tridentine-church |
+| `erasmus_opus-epistolarum-t5-1522-1524-lat_allen1924.txt` | 1924 | lat | 355,193 | the-tridentine-church |
+| `erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt` | 1926 | lat | 282,288 | the-tridentine-church |
+| `erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt` | 1928 | lat | 297,890 | the-tridentine-church |
+| `erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt` | 1548 | eng | 830,126 | the-english-reformation-and-elizabethan-settleme |
+| `erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt` | 1549 | eng | 433,046 | the-english-reformation-and-elizabethan-settleme |
+| `erasmus_praise-of-folly_wilson-allen1913.txt` | 1913 | eng | 44,456 | no shelf |
+
+### S-52: Italian evangelism and the Benefit of Christ, 1543 (12 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `benrath_bernardino-ochino-of-siena_zimmern1876.txt` | 1876 | eng | 122,581 | the-tridentine-church |
+| `colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt` | 1892 | ita | 155,740 | the-tridentine-church |
+| `manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt` | 1870 | ita | 247,864 | the-tridentine-church |
+| `ochino_sermons_argentyne-scoloker1548.txt` | 1548 | eng | 12,282 | the-english-reformation-and-elizabethan-settleme, the-tridentine-church |
+| `paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt` | 1913 | ita | 96,027 | the-tridentine-church |
+| `paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt` | 1927 | ita | 84,230 | the-tridentine-church |
+| `paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt` | 1855 | ita-fra-eng | 94,541 | the-tridentine-church |
+| `valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt` | 1861 | eng | 68,875 | the-tridentine-church |
+| `valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt` | 1860 | ita | 157,476 | the-tridentine-church |
+| `valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt` | 1862 | spa | 118,661 | the-tridentine-church |
+| `vermigli_common-places_marten1583.txt` | 1583 | eng | 511,185 | the-english-reformation-and-elizabethan-settleme, the-reformed-cities-zurich-and-geneva |
+| `wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt` | 1865 | eng | 222,800 | the-tridentine-church |
+
+### S-31: Galileo and the Roman Inquisition, 1616-1633 (7 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `fahie_galileo-his-life-and-work_1903.txt` | 1903 | eng | 133,511 | the-tridentine-church |
+| `galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt` | 1632 | ita | 204,781 | the-tridentine-church |
+| `galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt` | 1907 | ita-lat | 256,421 | the-tridentine-church |
+| `galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895.txt` | 1895 | ita | 149,461 | the-tridentine-church |
+| `galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt` | 1897 | ita | 276,431 | the-tridentine-church |
+| `galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt` | 1661 | eng | 341,877 | the-tridentine-church |
+| `von-gebler_galileo-galilei-and-the-roman-curia_sturge1879.txt` | 1879 | eng | 149,524 | the-tridentine-church |
+
+### S-66: Philip Neri and the Roman Oratory (4 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `bacci_life-of-st-philip-neri-v1_antrobus1902.txt` | 1902 | eng | 119,890 | the-tridentine-church |
+| `bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt` | 1902 | eng | 131,737 | the-tridentine-church |
+| `bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt` | 1622 | ita | 125,325 | the-tridentine-church |
+| `capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt` | 1889 | ita | 167,507 | the-tridentine-church |
+
+### S-06: the Franciscans after 1517, with the Capuchin reform (6 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt` | 1675 | fra | 678,956 | the-tridentine-church |
+| `boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt` | 1632 | lat | 667,572 | the-tridentine-church |
+| `cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt` | 1928 | eng | 95,279 | the-tridentine-church |
+| `cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928.txt` | 1928 | eng | 91,193 | the-tridentine-church |
+| `osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt` | 1911 | spa | 552,827 | the-tridentine-church |
+| `wadding_annales-minorum-t16-1517-1540-lat_fonseca1736.txt` | 1736 | lat | 406,621 | the-tridentine-church |
+
+### S-07: the Dominicans after 1517 and the School of Salamanca (6 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `cano-melchor_de-locis-theologicis-lat_gastius1563.txt` | 1563 | lat | 225,855 | the-tridentine-church |
+| `luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt` | 1848 | spa | 924,113 | the-tridentine-church |
+| `soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt` | 1553 | lat | 513,628 | the-tridentine-church |
+| `vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt` | 1917 | eng-lat | 190,409 | new-spain-and-andes-mission-born-christianity, the-tridentine-church |
+| `vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt` | 1917 | spa | 113,673 | new-spain-and-andes-mission-born-christianity, the-tridentine-church |
+| `vitoria_relectiones-theologicae-xii-lat_boyer1557.txt` | 1557 | lat | 180,521 | new-spain-and-andes-mission-born-christianity, the-tridentine-church |
+
+### S-90: the Spanish Protestants and the Bible of the Bear (7 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt` | 1568 | eng | 85,365 | the-reformed-cities-zurich-and-geneva |
+| `gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt` | 1567 | lat | 64,510 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+| `gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt` | 1851 | spa | 116,507 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+| `reina_biblia-del-oso-with-amonestacion-spa_1569.txt` | 1569 | spa | 1,077,752 | the-reformed-cities-zurich-and-geneva |
+| `schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt` | 1902 | deu-spa | 147,913 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+| `schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt` | 1902 | deu-spa | 377,737 | the-reformed-cities-zurich-and-geneva, the-tridentine-church |
+| `valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt` | 1851 | spa | 216,770 | the-reformed-cities-zurich-and-geneva |
+
+### S-91: the Black confraternities of Lisbon and Seville (2 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt` | 1882 | spa | 185,743 | the-tridentine-church |
+| `ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt` | 1677 | spa | 637,555 | the-tridentine-church |
+
+### S-14: Ireland's churches, 1517-1650 (23 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt` | 1866 | eng | 117,723 | the-scottish-reformation-and-kirk |
+| `blair-robert_life-autobiography-1593-1636_mcrie1848.txt` | 1848 | eng | 271,580 | the-scottish-reformation-and-kirk |
+| `church-of-ireland_articles-of-religion-1615_franckton1615.txt` | 1615 | eng | 8,942 | the-english-reformation-and-elizabethan-settleme |
+| `four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt` | 1856 | gle-eng | 291,020 | the-tridentine-church |
+| `four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856.txt` | 1856 | gle-eng | 327,883 | the-tridentine-church |
+| `hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt` | 1884 | eng | 185,889 | the-english-reformation-and-elizabethan-settleme, the-tridentine-church |
+| `hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt` | 1884 | eng | 167,446 | the-english-reformation-and-elizabethan-settleme, the-tridentine-church |
+| `irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt` | 1602 | gle | 221,674 | the-english-reformation-and-elizabethan-settleme |
+| `keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt` | 1898 | gle | 63,856 | the-tridentine-church |
+| `keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902.txt` | 1902 | gle-eng | 101,352 | the-tridentine-church |
+| `keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908.txt` | 1908 | gle-eng | 145,243 | the-tridentine-church |
+| `keating_foras-feasa-ar-eirinn-history-of-ireland-v3-gle-eng_dinneen1908.txt` | 1908 | gle-eng | 131,911 | the-tridentine-church |
+| `keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914.txt` | 1914 | gle-eng | 202,161 | the-tridentine-church |
+| `keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890.txt` | 1890 | gle | 206,307 | the-tridentine-church |
+| `o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt` | 1571 | gle | 9,221 | the-english-reformation-and-elizabethan-settleme |
+| `osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt` | 1850 | lat | 152,476 | the-tridentine-church |
+| `osullivan-beare_ireland-under-elizabeth_byrne1903.txt` | 1903 | eng | 93,210 | the-tridentine-church |
+| `rinuccini_embassy-in-ireland-1645-1649_hutton1873.txt` | 1873 | eng | 229,441 | the-tridentine-church |
+| `rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt` | 1844 | ita | 236,995 | the-tridentine-church |
+| `tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt` | 1845 | eng | 188,231 | the-scottish-reformation-and-kirk |
+| `ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt` | 1864 | eng | 242,737 | the-english-reformation-and-elizabethan-settleme |
+| `ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt` | 1864 | eng | 183,774 | the-english-reformation-and-elizabethan-settleme |
+| `schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt` | 1877 | eng | 347,754 | the-english-reformation-and-elizabethan-settleme |
+
+### S-44: the Welsh Bible, 1588 (5 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908.txt` | 1908 | eng | 167,025 | the-english-reformation-and-elizabethan-settleme |
+| `llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt` | 1768 | eng | 20,014 | the-english-reformation-and-elizabethan-settleme |
+| `salesbury_kynniver-llith-a-ban-cym_crowley1551.txt` | 1551 | cym | 65,202 | the-english-reformation-and-elizabethan-settleme |
+| `salesbury_testament-newydd-1567-cym_denham1567.txt` | 1567 | cym | 217,174 | the-english-reformation-and-elizabethan-settleme |
+| `salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt` | 1850 | cym | 236,754 | the-english-reformation-and-elizabethan-settleme |
+
+### S-68: Mary Ward and the English Ladies (4 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882.txt` | 1882 | eng | 163,765 | recusant-english-catholicism |
+| `chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt` | 1885 | eng | 180,657 | recusant-english-catholicism |
+| `leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt` | 1869 | deu | 303,841 | recusant-english-catholicism |
+| `unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735.txt` | 1735 | deu | 23,103 | recusant-english-catholicism |
+
+### S-92: the radical sects of the English Revolution (5 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt` | 1906 | eng | 99,703 | puritanism |
+| `coppe_second-fiery-flying-roule_1649.txt` | 1649 | eng | 8,749 | puritanism |
+| `firth_clarke-papers-v1-putney-debates_camden1891.txt` | 1891 | eng | 188,594 | puritanism |
+| `gardiner_constitutional-documents-of-the-puritan-revolution-1625-1660_3rd-ed1906.txt` | 1906 | eng | 206,482 | puritanism |
+| `winstanley_new-law-of-righteousnes_calvert1649.txt` | 1649 | eng | 45,339 | puritanism |
+
+### S-27: the French school of spirituality (17 files)
+
+| file | year | language | words | shelf |
+|---|---|---|---|---|
+| `abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt` | 1891 | fra | 166,971 | the-tridentine-church |
+| `abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891.txt` | 1891 | fra | 234,690 | the-tridentine-church |
+| `abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt` | 1891 | fra | 242,647 | the-tridentine-church |
+| `berulle_oeuvres-completes-fra_migne1856.txt` | 1856 | fra | 998,066 | the-tridentine-church |
+| `bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt` | 1923 | fra | 276,482 | the-tridentine-church |
+| `bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928.txt` | 1928 | eng | 192,248 | the-tridentine-church |
+| `chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874.txt` | 1874 | fra | 193,464 | the-tridentine-church |
+| `francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt` | 1613 | eng | 124,208 | the-tridentine-church |
+| `francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt` | 1900 | fra | 174,073 | the-tridentine-church |
+| `francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt` | 1893 | fra | 218,844 | the-tridentine-church |
+| `francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894.txt` | 1894 | fra | 155,128 | the-tridentine-church |
+| `jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt` | 1877 | fra | 206,643 | the-tridentine-church |
+| `jane-de-chantal_selected-letters_visitation-harrow1918.txt` | 1918 | eng | 67,426 | the-tridentine-church |
+| `olier_oeuvres-completes-fra_migne1856.txt` | 1856 | fra | 662,399 | the-tridentine-church |
+| `vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt` | 1920 | fra | 210,458 | the-tridentine-church |
+| `vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923.txt` | 1923 | fra | 231,488 | the-tridentine-church |
+| `wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt` | 1873 | eng | 88,476 | the-tridentine-church |
+
+### Original-language sources: found, and searched for and not found
+
+| candidate | found in the original language | searched for and not found |
+|---|---|---|
+| S-03 | Gerhard's Loci (Latin) and Meditationes (Latin); Chemnitz's Examen (Latin, and German); Paul Gerhardt (German); the Wetterfeld and Strasbourg chronicles and Friesenegger's diary (German); Andreae's Vita (Latin); Bogislav Chemnitz (German) | Chemnitz's Loci theologici; Heberle's Zeytregister in a print before 1931; a Latin print of the Swedish manifesto of 1630; Bogislav Chemnitz part I (1648); Andreae's German autobiography of 1799 |
+| S-48 | the Osnabrück and Münster instruments in Latin (Zeumer) and in German prints of 1648; Zelo domus Dei (Latin) | a Latin print of 1648; Adami's Relatio historica; Chigi; Zeumer's first edition (1904); an English Osnabrück treaty before 1931 |
+| S-50 | the Twelve Articles in German (Götze, Baumann); Müntzer's Schutzrede and letters (German, Latin) | Müntzer's Fürstenpredigt in a print before 1931; Böhmer and Kirn's Briefwechsel is 1931 and waits |
+| S-76 | Kerssenbroch (Latin); Gresbeck and Rothmann (Low German) | none of the wants |
+| S-32 | the Catechism in German and Latin of 1563; Ursinus (Latin); Olevian (German) | Olevian's Vester Grund and De substantia foederis; Parry's 1645 edition |
+| S-67 | Grund und Ursach (German, 1524) | De regno Christi (Basel 1557) and Scripta Anglicana (1577) are open on e-rara.ch as page images only, with no text layer this client can take; Von der waren Seelsorge (1538) |
+| S-59 | the Novum Testamentum of 1519 (Greek and Latin); De libero arbitrio, the Colloquia and the Moriae encomium (Latin); Allen's Latin letters vols. I-VII | the 1516 Novum Instrumentum (e-rara.ch, page images only); an English De libero arbitrio before 1931; the Dutch translations are ProQuest scans with a copyright line on every page |
+| S-52 | the Beneficio (Italian, with the French of 1551); Valdés (Italian, Spanish); Colonna, Carnesecchi's trial, Ochino, Paleario, Morata (Italian, Latin) | a scan of the Venice print of 1543 (Babington's facsimile used); Valdés's Diálogo de doctrina cristiana before 1931; the first edition of Colonna's Carteggio (1889); Ochino's prints of 1540-1542 |
+| S-31 | the Dialogo (1632 and Favaro), the trial record and the Letter to Christina (Italian, Latin) | none of the wants |
+| S-66 | Bacci 1622 and Philip's letters (Italian) | Faber's 1847 vol. 2 of Bacci; a separate edition of Philip's letters; the canonization process in print |
+| S-06 | Boverius (Latin, 1632; French, 1675); Wadding XVI (Latin); Osuna (Spanish) | the Capuchin chronicles of Bernardino da Colpetrazzo and Mattia da Salò; a life of Matteo da Bascio; Ochino's Dialogi of 1540; Wadding's Quaracchi volume XVI is 1933 and not open |
+| S-07 | Vitoria (Latin 1557 and 1917, Spanish 1917); Soto, Cano (Latin); Luis de Granada (Spanish) | Carranza's Comentarios sobre el catechismo (1558); Alberto da Castello's Rosario of 1521 |
+| S-90 | the Biblia del Oso with the Amonestación (Spanish); Montes (Latin, Spanish); Valera; the Inquisition's Seville and Valladolid records (Spanish, in Schäfer) | none of the wants; Usoz's other volumes and Valera's Bible of 1602 are located, not taken |
+| S-91 | Bermejo (1882) and Ortiz de Zúñiga (1677), Spanish | a printed rule of the Lisbon brotherhood of the Rosary of the Black Men or of the Seville brotherhood; the Lisbon compromisso of 1565 survives as a manuscript at the Biblioteca Nacional de Portugal (purl.pt/24087), an unprinted archive record and so cite only under INTAKE.md |
+| S-14 | the Four Masters (Irish), Keating's Foras Feasa and his two religious works (Irish), O'Sullivan Beare (Latin), Rinuccini (Italian), the Irish New Testament of 1602 and Ó Cearnaigh's Aibidil of 1571 (Irish) | O'Sullivan Beare's Lisbon print of 1621; Bergin's Trí Bior-ghaoithe (1931) waits for 1 January 2027 |
+| S-44 | Salesbury's 1567 New Testament and Kynniver llith a ban (Welsh); Davies's Epistol (Welsh); Morgan's dedication (Latin) | the original-spelling text of the Act of 1563 (Statutes of the Realm vol. IV part 1 is incomplete on archive.org); Ashton's life of Bishop Morgan |
+| S-68 | Leitner and Unterberg (German), with the bull of 1631 (Latin) | the bull in a bullarium (the Turin tome XIV lacks it) |
+| S-92 | none in another language is wanted | Winstanley's Declaration and True Levellers Standard in their 1649 prints (the Declaration is held in Berens); Coppe's first Fiery Flying Roll |
+| S-27 | Francis de Sales, Abelly, Coste's Vincent de Paul, Bérulle, Olier, Chaugy, Jane de Chantal, Bremond (French) | Abelly's first edition of 1664 (the 1891 edition prints its text); Bérulle's 1623 Discours and 1644 Œuvres; Olier's 1656 Catéchisme; an English Olier; English conferences of Vincent before 1931 |
+
+### Located, not taken (with the reason)
+
+- Second or later volumes of sets taken in part: Gerhard's Loci tomes II-IX (1864-1876); Annecy vols. I-II and VI-X, and the Lettres vols. XII-XXI (1902-1923); Coste vols. 2-8 and 10-14 (1920-1925); Chantal's Plon vols. 2-3 and 5-8; Clarke Papers II-IV; Cuthbert's other scans; Bremond's other original volumes (vols. VIII-XI are 1932-1933 or later reprints and are not open). The batch took the volumes that answer the sweep's wants; the rest are the next pass's if a build asks.
+- Cleaner or earlier witnesses passed over: Valera's Bible of 1602; Osuna's own prints (Seville 1528, 1539, 1554; the MDZ Burgos 1544 carries a NoC-NC statement); Vitoria's 1565 Salamanca and Soto's 1568-69 prints; Cano's Rome volumes (1890-1900); Granada's Cuervo edition and BAE vol. 11; Luis de Granada's 1566 and 1573 prints; Usoz's other volumes of Reformistas antiguos españoles; Schäfer vol. 1; Bibliotheca Wiffeniana; Boverius in Italian (1641) and Caluze's French tome 2; Ochino's other London sermons of 1548; Vermigli's Latin Loci (1583); Colonna's Rime e lettere (1860); Babington's 1860 Philadelphia reprint; Capecelatro's English (1894, poor OCR) and Italian vol. 2; Bacci's 1622 consistorial Relatio and the 1671 compendium; the Winstanley tracts of 1650-1652; the Agreement of 1649 in its print; Fridl's Englische Tugend-Schul (1732); the IPO second print `10893588bsb` and Meiern's Acta (1736); Seidemann's other scan; Sudhoff's Olevian and Ursinus (1857); Bucer's German prints of 1523-1540; the Swedish Intelligencer and Arma Suecica; Bogislav Chemnitz parts III-IV (1855-1858); Eudes's Œuvres (1905-1911); Condren's Lettres (1664); the Bedell Old Testament in Irish (printed 1685, outside the era); the NLS Trí Bior-ghaoithe (CC BY-NC-SA; the Toronto scan taken instead); Gerhard's German Meditations (1876) and Erklärung (1876); Chemnitz's earlier Latin prints; Abelly's abridged third edition (1684).
+- Not taken because the scan carries a notice: the other 1613 Introduction to a Devout Life and the 1630 Treatise of the Love of God (Huntington "Not for reproduction" leaf); the Wetterfeld Chronicle's Columbia microfilm ("Reproductions may not be made without permission"); the Dutch Erasmus and Gerhard scans from ProQuest (copyright line on every page).
+- Not taken because not open: Allen's Opus epistolarum vols. VIII-XII (1934-1958); the Quaracchi Wadding XVI (1933); Cuthbert's 1971 reprint (lending only); Getino's Vitoria (1933-35); the Favaro reprint of 1929-39 (the 1890-1909 volumes taken).
+
+### Held for Mark
+
+- **Louise de Marillac, Lettres (1890, `lettresdelouised01loui` and `02loui`).** A private printing for the Daughters of Charity; its front leaf asks readers not to circulate, copy or publish it without the Superior General's leave. Whether a private printing of 1890 counts as published, and so falls under the date rule, is a question of law the batch does not decide. Not taken.
+- **Unterberg's life of Mary Ward (1735).** Taken on its date: the only scan is the Munich Digitization Center's, whose record says NoC-NC (non-commercial use only); no other scan was found on archive.org. Mark's rule was applied as a last resort and the header says so. Mark may reverse it.
+
+### Waits for 1 January 2027 (1931 imprints)
+
+Bergin's edition of Keating's Trí Bior-ghaoithe an Bháis (Dublin, 1931); Böhmer and Kirn, Thomas Müntzers Briefwechsel (1931, also lending only); Fisher's edition of Kynniver llith a ban (1931, lending only); Mattia da Salò's Pratica dell'orazione mentale (1931).
+
+### Hosts
+
+archive.org was searched by metadata and full text (the search service's `fts` back end) for every want before anything was logged as not found. e-rara.ch was reached and searched; its Bucer and Erasmus prints are page images only. The Munich Digitization Center's API answered for metadata and OCR; its web search is scripted, and its scans were reached through their archive.org mirrors (`…bsb` items). The Portuguese National Library's catalogue and purl.pt answered; bndigital did not. Refused or blocked to this client: Gallica, the Biblioteca Digital Hispánica, the Biblioteca Virtual Miguel de Cervantes, porbase, the National Library of Wales, HathiTrust, PRDL; Wikisource answered with rate limits; Project Gutenberg was down for maintenance (its copies were read through archive.org mirrors). CELT (celt.ucc.ie) holds the Four Masters and Foras Feasa under "[RESTRICTED] Available with prior consent of the CELT programme for purposes of academic research and teaching only" and two Keating texts under CC BY-NC-SA; the batch took printed scans instead.
+
+### What will need our own English
+
+Every file above in Latin, German, Low German, French, Italian, Spanish, Irish (the Irish halves of the bilingual volumes too) and Welsh, and the Greek of the 1519 New Testament. The poor-OCR files (the black-letter Early English Books scans, the Fraktur German files, the Irish-type files, Cano 1563, the 1613 Introduction) are second witnesses: a quote needs the page image or a clean scan. English printed before 1931 is also given in modern English when quoted (INTAKE.md).
 
 ## Later — queued
 

@@ -1,0 +1,26 @@
+source_file: moran_spicilegium-ossoriense-v3_1884.txt
+assignments:
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-third-series-moran-dublin-1884
+  work: 'Spicilegium Ossoriense, third series (Moran, Dublin 1884): documents dated 1650-1802'
+  author: moran
+  locus: from file line 4809 (item X, the Jamestown declaration of 12 August 1650) to the end of the volume
+    at file line 34932; items I to IX (file lines 822-4808) are dated before 1650; the account of Plunkett's
+    martyrdom (item XV) is at file line 6166
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Original letters, statutes and papers of the Irish Catholic bishops and clergy, mostly Latin with
+    some Italian and French, from 1650 to 1802; the frame and notes are Moran's of 1884. Held ahead of
+    S-14 (Catholic Ireland rows).
+  language: eng-lat-ita-fra
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which has no entry; the eras 7 to 9 sweep, batch
+    4, adds this row. Primary records, mostly Latin and English.

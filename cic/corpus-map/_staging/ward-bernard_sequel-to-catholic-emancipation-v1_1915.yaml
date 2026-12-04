@@ -1,0 +1,15 @@
+source_file: ward-bernard_sequel-to-catholic-emancipation-v1_1915.txt
+assignments:
+- row_id: ward-bernard_sequel-to-catholic-emancipation-v1_1915--ward-the-sequel-to-catholic-emancipation-vol-i-1915
+  work: Ward, The Sequel to Catholic Emancipation, vol. I (1915)
+  author: ward-bernard
+  locus: Chapters I-XII from file line 730 (host 718); appendix from file line 11068 (host 11056)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'A secondary history of 1915 by a Catholic priest and college president, covering 1830-1840: Bishop
+    Baines and Prior Park, the first agitation for a hierarchy, Wiseman''s visit, Pugin and the creation
+    of eight vicariates. Context, not the community''s own voice. Held ahead of S-15 (English and Welsh
+    Catholics after 1650).'
+  language: eng

@@ -1,0 +1,16 @@
+source_file: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819.txt
+assignments:
+- row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819--butler-historical-memoirs-of-the-english-irish-and-scottish
+  work: Butler, Historical Memoirs of the English, Irish and Scottish Catholics, vol. I (2nd ed. 1819)
+  author: butler-charles
+  locus: whole volume; Chapters I-XXIX from file line 719 (Chapter I at host line 707), Notes I and II
+    from file line 15972 (host 15960)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic layman's history of English Catholics from the Reformation, written in 1819; this volume
+    reaches only James I, with two notes on Catholic principles and the answers of six Catholic universities.
+    The period is mostly before 1650, so it serves as the author's own account of the earlier story, not
+    of the later period. Held ahead of S-15 (English and Welsh Catholics after 1650).
+  language: eng

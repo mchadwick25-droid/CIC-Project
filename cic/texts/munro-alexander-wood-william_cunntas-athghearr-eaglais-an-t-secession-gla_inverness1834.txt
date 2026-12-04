@@ -1,0 +1,689 @@
+Title: Cunntas athghearr riaghailtean Eaglais an t-Secession ma'n d' aontaich an Ard-chuirt, no Sionad, air a' cheithreamh la deug de Mhios Mheadhonach an Fhogharaidh, 1820 (title leaf, host lines 84-97; the first title leaf, host lines 41-56, is a rougher copy)
+Creator: The Gaelic is a translation 'air eadar-theangachadh leis Alastair Munro agus Uilleam Wood, teachdairean, fo ughdarras an t-Sionad Cuideachdas Aonaichte' (title leaf, host lines 100-108; the OCR of host line 102 reads 'ÀLASTAIR MUNRO AGUS UILLEAM WOOD'). The closing account of the union is 'drawn from the minutes of the United Associate Synod by William Kidston, D.D., clerk of the Synod' (host lines 649-652). The host record gives Wood, William, missionary, and Munro, Alexander, missionary
+Publisher: Inverness (Inbhirnis): printed by R. Carruthers for the translators (title leaf, host lines 111-114)
+Publication Date: 1834 (title leaf, host line 116); the rules are those agreed by the Synod on the fourteenth day of the middle month of autumn, 1820 (host lines 96-97). The host record gives 1834.
+Rights: Public Domain (pd-us-by-date: published 1834). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The record carries http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/, added by the uploading library to its scan; it cannot restrict a text published in 1834. No other scan of this edition was found (searched: archive.org advancedsearch on the title words found only this item), so the text is taken on its date because a website's own restriction does not override the law; the uploader adds no text of its own to the djvu.txt. The book prints no copyright line.
+Language: gla
+Source: archive.org item cunntasathghearr00wood (a National Library of Scotland copy, as the record's contributor and sponsor give), full text from the item's own djvu.txt at https://archive.org/download/cunntasathghearr00wood/cunntasathghearr00wood_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (32,392) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The host adds no preamble or banner; the OCR before the title leaf (host lines 1-38) is stray marks. Host trace left in place: 'Lauriston Castle Library Accession' (host lines 79-81, a stamp of the scanned copy). A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year is 1834. A search of the OCR for years from 1931 to 2029 and for 'copyright', 'reproduction', 'all rights reserved' found nothing; the last lines are stray marks after the clerk's name.
+Content note: Two title leaves (host lines 41-76 and 84-116); the Synod's resolution (119-126); An Roimh-radh (129-184); 'Na firinne a tha Eaglais an t-Secession maraon ri Eaglais na h-Alba a teagasg' (185), in numbered articles, from 1. on the Scriptures (188), 2. on God (197), 3. (207), 4. (215), 5. on redemption (230), 6. (253), 7. (288), 8. (299), 9. (311) to 12. on the Church (396); 'Mu roinn agus aonadh Eaglais an t-Secession' (569), on the division and union of the Secession Church, saying the two Synods agreed in 1820 to walk together as the United Associate Synod (host lines 569-648); the account ends with the clerk's name, William Kidston, D.D. (649-652), and a note, in Gaelic with an English date, that 'this oath' had been removed by law on 28 August 1833 (656-657). OCR good.
+
+______________________________________________________________________
+
+W?m 
+
+
+•'^,..u..^f' 
+
+
+"•"(' 
+
+
+•".(/ 
+
+
+'M  "\  ■  ■  ■ 
+
+
+^i'M/**'kS 
+
+
+,MiM        . 
+
+
+')>: 
+
+
+"^  ,.'»'"/»5 
+
+k" 
+
+
+^v 
+
+
+■';4'tjlvi'*:21. 
+
+
+H.M.Ao 
+
+
+r 
+
+CUNNTAS 
+
+ATHOHEARR 
+
+RIAGHAILTEAN      EAGLAIS 
+
+AN    T-SECESSION 
+
+MA'N  D'  AONTAICH  AN  ARD-CHUìRT, 
+
+NO 
+
+^iBA  m  A  m  iHc) 
+
+^ir  a'  theithreamh  la  detig  de  Mhios  Mhcadhonach 
+AN  FHOGHARAIDH,  is'io. 
+
+
+AIR    lADAR-THEA.VtìAt.HAKU    LR 
+
+ÀLASTAIR  MUNRO  AGUS   UILLEAM   ÌTOOD. 
+
+TEACHDAIRKAN-, 
+
+F  O     U  G  H   D  A  R  A  S 
+
+AN  T-5I0NAD  CUIDEACHDAS  AONAICHTE. 
+
+
+INBHIRNEI?: 
+
+CLODH-BHUAILTE  LE  R.  CABRUTHERS,  AIR  SOxX  >AN 
+
+EADAR-THEANGAIREAN. 
+
+1834. 
+
+
+UURISTON  CASTLE 
+
+IJSRARYACCESStON 
+
+
+CUNNTAS 
+
+ATHGHEAHR 
+
+RIAGHAILTEAN     EAGLAIS 
+
+AN   T-SECESSION 
+
+MAN  D'  AONTAICH  AN  ARD.CHUIRT, 
+
+NO 
+
+Air  a'  cheithreamh  la  deug  de  Mhìos  Mheadhonaeh 
+AN  FHOGHARAIDH.  1820. 
+
+
+AIR    EADAR-THEANGACHADH    LES 
+
+ÀLASTAIR  MUNRO  AGUS  UILLEAM   WOOD, 
+
+TiJACnDAIREAN, 
+
+FO    UGHDARA8 
+
+AN  T-SIONAD  CUIDEACHDAS  AONAICHTE. 
+
+
+INBHIRNEIS: 
+
+CLODH-BHUAILTE  LE  R.  CARRUTHERS,  AIR  SON  NAN 
+EADAR-THE  AI  'GAIREAN. 
+
+1834. 
+
+
+CUNNTAS  ATHGHEARR,  &c, 
+
+"  Dhaontaich  an  Ard-Chuirt  gum  bi  na  sgriobhanan  a  leanas 
+air  am  meas  mar  shuim  ath-ghearr  ar  Rìoghailtean  mar  Eag- 
+lais,  agus  mar  sheoladh  a  chum  buill  og  a  ghabhail  a  steach 
+d'ar  comunn,  a  ta  gu  bhi  air  am  meas  mar  mhuinntir  a  ta 
+gabhail  ris  na  Riaghailtean  a  th'air  an  cuir  sios  anns  aa 
+leabhran  bheag  so  a  reir  tomhas  an  eolais." 
+
+
+AN  ROIMH-RADH. 
+
+'S  fhadabho  bha  suim  athghearr  Riaghailtean  an  t-Secession 
+feumail  araon  airson  a  buill  fhein,  agus  air  an  sonsan,  mar  an 
+ceudna,  nach  'eil  de  a  comunn.  Air  son  beagan  uine  bho 
+thoiseachadh  an  t-Secession,  bha  iad  eudnihor  aun  a  bhi  ranu- 
+sachadh  aobharan  an  dealaichidh  o  chuirtibh  Eaglais  na  h-Alba, 
+ach  feudaidh  e  bhi  air  a  shaolsinn  nach  'eil  muinntìr  a  nis 
+cho  eudmhor  anns  a  chuis  so  's  a  bha  iad  an  uairsin, 
+
+Tha  Leabhair  Aidmheil  Creidimh  an  lar-Mhinisteir  agus 
+Leabhraichean  farsuing  agus  athghearr  nan  Ceistean  a  cuir  an 
+cciU  firinnean  cho  farsuìng,  agus  nach  urrainn  a  bhi  air  an  tuig- 
+sinn,  DO  air  an  cuimhneachadh  gu  furasda  le  moran.  Tha 
+aobharan  an  t-Secession  bho  Eaglais  na  h-Alba  air  an  cuir  sios 
+ann  an  Leabhraichean  nach  'eil  aig  moran  dhe  'n  t-sluagh,  agus 
+nach  do  leugh  iad  riamh,  agus  ged  a  leughadh  siad  iad  gum 
+feudadh  e  bhi  duilich  dhoibh  beachd  shoilleir  fhaotuinn  air 
+aobharan  an  t.Secession.  Air  do'n  chuis  a  bhi  mar  so,  bhiodh 
+e  na  bhuannachd  mhor  do  iomadh  dhe  bhuill  Eaglais  an  t-!?eces- 
+Eion,  suim  athghearr  bhi  aca  dhe  an  riaghailtean  cho  sotlleir 
+agus  guui  bi  e  furasda  dhoibh  a  thuigsinn,  agus  cho  goirid  agus 
+gum  bi  e  gu  furasda  air  a  chuimhneachadh.  Feudaidh  a  leithid 
+do  chunntas  goirid  dhe  na  riaghailtean  so  bhi  feumail  dhoibh-san, 
+nach  'eil  dhe  chomunn  an  t-Secession.  Cfaa  bu  choir  Teisteas- 
+Eaglais  do'n  f  hirinn  a  bhi  air  a  folach  ann  an  scriobhanaibh  air 
+nach  urrainn  moran  ruigsinn  no  a  bhac<.dh  an  leughadar  le  'm 
+meudachd,  no  a  chuireadh  troimh-cheile  e  le  bhi  tuilleadh  is 
+mion.  Bu  choir  d'i  bhi  a  leithid's  gun  feudadh  na  h-uile  a  leugh- 
+adb  agus  a  tuigsinn.  Tha  soirbheachadh  aobhar  Dhe  a  gairm 
+air  an  t-Secession  a  Riaghailtean  a  chuir  fa  chomhair  aii 
+t-saoghail  air  sheol  cho  goirid  agus  soilleir  's  a  dhfheudar. 
+
+Dhf  heudadh  leabhar  de'n  t-seorsa  so  bhi  feumail  aig  am  sam 
+bith,  ach  tha  e  air  a  mheas  gu  h-araidh  feumail,  agus  air  iarraidh 
+aig  an  am  so,  'n  uair  a  tha  da  thaobh  an  t-Secession  (sin  ri  radh 
+an  t.Sionad  bha  reidh  ri  boid  nan  daoine  saor  ann  am  bailteaa 
+mor,  agus  an  t-Sionad  a  bha  an  aghaidh  na  boid  so)  a  nis  air 
+tionndadh  gu  bhi  nan  aon,  oir  feudaidh  so  moran  a  dheanamh 
+dèigheil  aìr  aithne  fhaotuinn  air  na  Riaghailtean  air  am  bheil  aa 
+
+
+cii-cliordadh  so  air  a  blioiindachadh,  agus  tha  gu  bhi  air  an 
+coimhid  !eo  mar  iioii  l'uglais.  Se  ruii  tia  inuìniilir  a  chuir  na 
+Kiaghailfean  so  ri  cheile  solus  a  thoirt  do'n  t-sluagh  air  na  nithe 
+•o.  Gidheadh  fcumaidh  e  bhi  gu  soilieir  air  a  thuigsiun,  nach 
+'eil  an  t-suim  alhghe;irr  so  gus  an  teisteas  is  farsuing  chuir  air 
+chul,  no  gu  inniinn  buill  a  rhoniunn  a  tharraing  air  falbh  uaipe. 
+Cha  n  'eil  an  leal)hran  bcair  .^a  a  galihail  a  stigh  ann  ach  cunn- 
+tas  goirid  air  na  nithe  is  cuLiiomaiciie,  tha  air  an  cuir  sios  annf 
+an  fpisteas  as  farsuing,  iii  a  dhfheudas  cuid  a  sheolaiih  gus  an 
+teisteas  sin  a  rannsachadh  i  fhein,  agus  an  (-eolas  sin  athoirt  do 
+mhuinntir  eile,  ni  dh'easbhuidh  a  leithid  so  a  chobhair,  uach  biodh 
+aca. 
+
+
+NA  FIRINNE  A  THA  EAGLAIS  AN  T-SECESSION 
+MaRAON   lil    EAGLAH  NA    H-ALBa    A    TEAGASG. 
+
+1. — Mu  na  Scriuhtuiribh  Naomha. 
+
+'S  iad  Scriobtuire  naomh  an  t-Scan-Tioninadh  agus  an  Tiom- 
+«adh  Nuadhj  a  ta  air  an  dearbhadh,  gur  iad  focal  Le,  le  niior- 
+bhuiiibh — le  co'lionadh  faidhcadearachd — oirdheirceas  na  firinn- 
+ibh  ta  air  an  cuir  sios  aniita — agus  a  bhuaidh  bheannuicht'  a  ta 
+ìad  a  tabhairt  a  inach — a  nihain  is  riaghailt  cieidiiiih  agus 
+cleachduidh, 
+
+2.—Mu  Dhia. 
+
+Cha'ii  'til  ann  ach  aon  Dia  a  mhain,  a  ta  iia  Spiorad,  a  t* 
+lathair  aiins  na  li-uile  àit,  a  ta  os  cionn  na-huile,  bith-bhuan, 
+neo-clirioclinach  ann  an  eoUis,  an  cumhachd,  an  naomiiachd,  am 
+maitheas,  agus  anns  na  h-uile  ionilanaclid  eile.  Anns  an  diadh- 
+achd  'ta  Tri  Pearsa,  an  t-Athair,  am  Mac,  agus  an  Splorad 
+Naomh,  'ta  iad  'nan  aon  ann  am  bith,  agus  mar  Phearsa  ta  iad 
+i©nnau  ann  an  cumhaclid  agus  an  gloir. 
+
+3. — Mu  Roimh  Ordniyldbh  Dhe  agus  an  cnir  an  yniomh. 
+
+Dirorduich  Dia  bho  shiorruidheachd  airson  a  ghloir  fhein  gu 
+neo-chaochluideach,  gich  ni  thig  gu  crioch  agus  an  t-ordugh  so 
+tha  e  cuir  an  giiioiuh  aiuis  a  chruthachadh,  anns  an  d'rinn  e  na 
+h-uile  nithe  ro  mhaith  ;  agus  's  an  fhreasdal,  anns  am  bheil  e  'cu- 
+raail  suas  agus  a  riaghladh  gach  ni  a  reir  mar  is  toileach  leis. 
+
+4. — Mu  cheud  staid  an  duine  agus  a  staid  air,  dha  tuiteam. 
+
+Blia  cheud  duine  air  a  chruthachadh  ann  an  staid  gu  h-iomlan 
+naoroh  agus  sona,  ach  lc  Cumhnant  nan  gniomh  a  bhriseadh,  a 
+rinn  Dia  ris  air  a  shon  fein  agus  airson  a  shliochd  nadurach,  thug 
+le  e  fcin  agus  iadsan  gu  staid  pcacaidh  agus  truaighe.  Ann  an 
+r.or  caillte,  ta  an  cinne-daoine  cionntacli  an  lathair  Dhe,  agus 
+4ha    an  naduir  gu  h-iomlan   millte,  ionnas  nach  'eil  iad  anns  an 
+
+
+staid  so  a  nihaiii  neo-choinasach  aìr  oibre  'dheanamh  a  bhios 
+taitiieach  do  Dhia,  ach  'ta  iad  inar  an  ceudna  buaìlteach  do 
+pheanas  aimseireil  agus  siorruidh ;  ni  mo  a  bheil  iad  an  comas 
+iad  fein  a  shaoradh  o'n  chor  so. 
+
+5. — Mu  Shaorsadh. 
+
+Air  do  Dhia  na  ghradh  ard-uachdranach  man  'a  thoisich  an 
+•aoghai,  cuid  de'n  chinne-dhaone  a  thaghadh  a  chum  na  beatha 
+maireannaich,  tre  naomhacliadh  an  Spioraid  agus  creidsinn  na 
+iirinn,  dh'iniitrig  e  ann  an  Cumlinant  Grais  r'a  Mhac  chum  an 
+saoradh.  Air  do  i\Ihac  Dhe  an  nadur  ddonnail  a  ^habhaii,  saor 
+bho  pheacadh,  an  aoiiachd  r'a  Phearsa  iJiadhaidh,  agus  air  dha 
+bhi  air  a  iionadh  ieis  an  S'piorad  IS'aomh  'san  nadur  sin,  bha  e 
+niar  so  air  a  dheasachadh  chum  an  obair  a  thug  an  t-.\thair  dha 
+r'a  dheanamh  a  chriocl.nachadh.  Air  dha,  mar  Urras  a  pho- 
+l>uili,  bhi  air  adlieanadh  fo'n  lagh,  thug  e  umhlachd  gu  h-iomlan 
+d'a  aitheantaibh,  agus  (ih'fhuiling  e  a  mlialiachd.  I  hug  mor- 
+achd  a  Phearsa  leithid  a  luach  dh'a  obair  a's  gun  robh  reite  air 
+a  deanamh  airson  an  aingidheachd,  agus  beatha  bhith-bhuan  air 
+a  buannachd  air  an  son.  Air  an  (reas  la  aii  deigh  a  bhais  dh'eir- 
+ich  e  a  ris  o  na  mairbh,  agusan  deigh  sin  chaidh  e  suas  gu  neamh, 
+far  am  beil  e  a  deananih  eadar-ghuidh  air  son  a  phobuill,  a 
+faj^hain  gloire  agus  aoibhneas  dha  fein,  a  cuir  an  gnioinh  an 
+cumhachd  a  thugadh  dha  leis  an  Athair  air  soii  maith  iia  h-Kag- 
+lais  ;  agus  aig  an  la  dheireannach  thig  e  nuas  thabhaiit  breith 
+air  an  t-saoghal. 
+
+6. — Mo  cho-chuir  na  Saorsa. 
+
+'Ta  an  t-slainte  a  choisneadh  le  Mac  Dhe  aìr  a  tairgsinn  mar 
+ghit  neimh,  do  na  h-uile  a  chluinneas  an  Soisgeul  ;  agus  is  iad 
+orduighean  iia  diadhachd  na  meadhana  o'n  leth  muigh  leis  am 
+■bheil  iad  air  an  caramh  ris  an  anam. 
+
+Tha  iad  so  air  an  deanamh  eifeachdach  leis  an  Spiorad 
+Naomh,  anns  an  a(h-ghineamhuinn,  trid  am  bheil  am  peacach 
+air  a  shoillseachadh  ann  an  cnlas  na  fìrinn,  trid  am  bheil  impidh 
+air  a  chuir  air,  agus  air  a  dheanamh  comasach  teisteas  De  anns 
+an  t-Soisgeul  a  ghabhaii,  agus  air  a  dheanamh  gu  spioradail  beo 
+do  Dhia  ann  an  naomhachd. 
+
+Nuair  tre  chreidimh  a  ghabhas  duine  ris  an  Tighearna  losa, 
+agus  a  ta  air  aonadh  ris,  air  dha  fhirinnteachd  a  bhi  air  a  meas 
+dha,  tha  a  pheacadh  air  a  mhathadh  dha,  tha  e  air  a  dheanauih 
+taitneach,  'san  Aon-Ghraidb,  agus  air  a  dheanamh  na  oighre 
+air  neamh. 
+
+Ta  obair  na  naomhachd,  th'air  a  toiseachadh  anns  an  ath- 
+ghineamhuin,  air^a  tabhairt  air  a  h-aghaidh  trid  comh'pairteach- 
+adh  bitheanta  gras  tcarnaidh  leis  am  bheil  an  creideach  air  a 
+<ihion,  air  a  neartachadh,  agus  air  shòlasachadh  gus  am  bheil  e 
+air  ullachadh  gn  bhi  air  a  ghiulan  gu  neamh, 
+
+
+Aig  àm  a  bhais  ta  anama  naa  creidmheach  air  an  deaDamh  foirfe 
+ann  aa  naomhachd,  agua  a  dol  a  steach  chum  gloire,  bithìdh  an 
+ard-(hoiias  air  a  dheanamh  iomlan  aig  an  la  dheireanneach,  'n  uair 
+bhitheas  an  cuirp  air  an  togail  neo-thruaillidh  ;  agus  an  deigh 
+breth  a  bhi  air  a  tabhairt  orra,  bithidh  iad  air  an  gabhail  gu 
+neamh,  far  am  bi  iad  gu  h-iomlan  sona  ann  an  laQ-mhealtuìnn 
+Dhia  troimh  shiorruidbeachd. 
+
+7. — Mu  chor  nan  At-chrcidmheach. 
+
+Ta  iadsan  nach  gabh  ris  an  Tighearna  losa  au  Slanuighfhear 
+tre  chreidimh,  ach  a  bhuanaicheas  ann  am  mi-chreidimh  agus 
+eas-umhlachd,  a  meudachadh  na  truailleacbd  agus  na  truaighe  a 
+ta  aca  thaobh  nadur,  agus  ag  antromacliadh  am  peanas  a  ta  ri 
+teachd  ;  aig  a  bhas,  theid  an  anama  chum  aite  a  phianaidh,  an 
+deigh  sin  eiridh  iad  chum  nàire  agus  masladh  ;  bithioh  iad  air 
+an  dileadh  'sa  bhieitheanas ;  agus  bithidh  iad  air  aa  iomaa  air 
+falbh  chum  truaighe  shiorruidh. 
+
+8. — Mu  Chleachdadh  na  Diadhachd. 
+
+Mar  a  ta  creidimh  as  eug'ais  oibre  marbh,  bu  choir  na  Tea- 
+^asgan  a  chuireadh  sios  a  cheana  muinntir  a  threorachadh,  agus 
+far  am  bi  iad  gu  treibh-dhireach  air  an  creidsinn,  treorichidh  siad 
+iad  gu  caithe-beatha  naomh,  a  ta  gu  bhi  air  a  chumail  suas  ann 
+an  neart  Grais  De,  cha'n  ann  mar  ni  a  ta  toilltinneach  air  bean- 
+nachd  sam  bith,  ach  o  spèis  do  dh'ughdaras  De,  o  run  graidh 
+dha,  aìr  sgath  glòir  aium  ;  mar  dhearbhadh  air  creidimh  anns  a 
+ghealladh,  agns  mar  mheadhona  sòlais  'flan  am  a  ta  lathair,  co 
+matb  ri  ullacbadh  air  son  neamh. 
+
+9. — Mu  ar  Dleatnas  do  Dhia. 
+
+Is  coir  seirbhis  a  dheanamh  do  Dhia,  le  bhi  'g  farraidh  eòlas 
+air  'na  oibribh,  agus  gu  h-araidh  'na  Fhocal, — le  bhi  'rannsa- 
+chadh  na  Scriobtuirean  anns  a  bheil  beatha  mhaireannach  againn 
+— le  urnuigb  agus  moladh,  agus  bu  choir  do  na  dleasnasa  so  bhi 
+air  an  coimhid  gu  cunnabhallach  ann  an  uaigneas  agus  's  an 
+teaghlach.  Bu  choirdo  'n  aoradh  fhollaiseach  bhi  gu  cogui»each 
+air  a  fhrithealadh.  Tha  an  t-Sàbaid  gu  bhi  air  a  naomhachadh 
+leis  an  la  gu  h-iomlan  a  chaitheamh  ann  an  seirbhis  na  Diadhachd, 
+saor  o  'n  a  mheud  is  a  ta  feumail  a  chaitheamh  aun  an  oibribh 
+na  b.eiginn  agus  na  trocair,  agui  le  bhi  seachnadh  na  h-uile 
+smuaintibh  agus  comhradh  saoghalta,  maille  ris  gach  cleasachd 
+agus  eatromacbd. 
+
+Do  bhrigh  's  gu  bheil  an  t-aoradh  so  air  a  thoirt  do  Athairnan 
+spiorada,  bu  choir  ùmhlachd  a  chridhe  bhi  na  choìs  le  eolas 
+Airsan — le  urram  naomh  Dha-san — le  Esan  a  roghnachadh 
+mar  chuibhrionn  an  anam — le  tcas-ghradh — le  creidimh  laidir, 
+agus  le  lÌDD  fein  a  thoirt  suas  d'a  ihcirbhis,  agus  d'a  riaghladh- 
+
+
+A  ta  fo'n  Tiomnadh  Nnadb  da  Shacramaid  dhe  an  goirear 
+Baisteadh  agus  Suipeir  an  Tighnearna  ;  Is  Orduìghean  iad  anns 
+am  bheil  comharan  faicsinneach  a'  (amhlachadh  nithe  spioradal. 
+
+Anns  a  Bhaisteadh,  'ta  blii  cuir  uisge  air  a  chorp  ann  an 
+ainm  an  Athair,a  Mhic,  agus  an  Spioraid  Naoimh,  a'  ciallachadb 
+ionnlad  an  neacb  a  th'air  a  bhaisteadb  o  a  pheacaibb,  agus  a 
+cbuir  air  ieth  chum  seirbhis  Dhe.  Ta  an  t-ordugh  so  gu  bbi  air 
+a  fhrithealadh,  cha'n  ann  a  mhain  dhoibhsan  a  ta  air  teachd  gu 
+aois,  agus  a  cheana  a  ta  air  an  iompachadh,  ach  mar  an  ceadaa 
+do  naoidheanaibh  an  dream  a  ta  nan  buiil  de'n  Eaglais. 
+
+Tha  Suiper  an  Tigheama  gu  bhi  air  a  coimhid  le  creidmhich 
+mar  chuimhneachan  air  bas  Chriosd,— mar  aideachadh  follaiseach 
+an  creidimh  annsan,— agus  an  urahlachd  dh'a  ughdaras,  agu» 
+mar  aiJmheil  dc'n  a  cho-chomunn  a  ta  aca  Ris-sa  agus  r'a 
+cheile.  Anns  an  ordugh  so  ta  aran  agus  fion  a  ciallachadh  a 
+chorp  agus  'fhuil-sa;  no  an  iobart  a  thug  e  suas  aon  uair  air  son 
+peacanna  dhaoine,  ni  a  ta  le  uil'  a  bheannachdan  air  a  nochdadh 
+do  chredmhich  cbum  an  creìdimh  a  dhaighneachadh,  agus  an 
+naomhachd  a  chur  air  adhart.  Ta  i  air  a  mi-naomhachadb  'n  uair 
+a  ta  i  air  a  coimhid  ann  au  as-creidimh,  no  ann  a  bhi  beo  ann  an 
+«Ieachdadh  a  pheacaidh  le  fios.  Roimh  choimhead  an  ordugh  so, 
+bu  choir  dhuinn  ar  còr  agus  ar  staid  fa  chomhair  Dhia  a  mhion- 
+rannsachadh,  agus  a  ris  a  chuartachadh  ann  an  creidimh,  gradh, 
+aìthreachas,  agus  ann  a  bhì  g'ar  cuir  fein  air  leth  do'n  Tighearna. 
+
+10, — Mu  na  Dleasnasaihh  tha  dh'/hiachaibh  air  Criosduidh  dha/ein. 
+
+Is  coir  do  chriosdaidh  mìonnachadh  mì-naomh,  mi<ig,  agus 
+neo-ghloine  ann  an  cainnt  agus  giulan  a  sheachnadh,  cuir  as  do 
+na  h-uile  togradh  ain-diadhaidh,  agus  na  h-anamiaona  o'm  bheil 
+iad  so,  agus  na  h-uile  peacadh  eile  a  struthadh,  a  chlaoidh  ;  agui 
+niar  a  ta  Dia,  a  ghairm  e,  naomh,  bu  chòr  dha-san  bhi  uaomh 
+ann  an  cridhe,  agus  ann»  na  h-uile  ghne  chaithe-beatha  ;  a  dean- 
+amb  dichioll  chum  aithne  f haotuinn  air  fhein,  agus  cbum  Lhi  beo 
+ann  an  toileachai-inntinn,  foighidinn,  mineachd  agus  ann  an 
+gloine. 
+
+11,— 'Mu  ar  Dleasnataibh  do  dh'aon  cach  e  cheìle. 
+
+Ta  iadsan  a  ta  creidsinn  ann  an  Dia,  fo  chomain  araidh  breugaa 
+ana-cainnt,  ceilg,  eas-onoir,  aimhreite  a  chur  air  falbh.  Is  coir 
+dhoibh  bhi  cuimhneachail  air  dleasnasaibh  an  dreuchd  fa  leith,  mar 
+pharantan,  no  clann,  companaich,  no  mnathan,  maighstirean,  no 
+seirbhisich,  luchd-rìaghluidh,  no  iochdrana,  ministeirean,  no  po> 
+bull ;  agus  bhuineadh  dhoibh  iad  so  agus  na  h-uile  seirbhis  eilo 
+tfaadh'fbiacliaibhorradh'an  coimhearsnach,  marmhuinntirairaia 
+bheil  eagal  Dhia,  agus  ta  deigheil  air  a  dheanamh  do  dhaoinibh  eile, 
+an  ni  sin  bu  mhath  leo  daoine  eile  a  dheanamh  dhoibhsan.  Is  coir 
+dhoibh  iad  fein  umhiacbadh  anns  na  h-uile  ni  laghail  do  dh'ughdar- 
+as  ann  an  nithe  aimseireil  agus  spioradal.  Is  coir  dhoibh  aon  s 
+cheilt  eideachd  ann  an  gradh ;  is  coir  dboìbh  spiorad  eud  scriob* 
+
+
+turail  aHruni,  air  son  na  nitlie  a  bhuincas  do  riogliaclid  an  Fliir- 
+iìhaoraidh,  agus  slaiiite  a  chitiue  dhacniia  a  chuirair  adhart. 
+
+Bu  choir  do  na  dleasnasaibh  so  uile  bhì  air  an  coi'lionadh  ie 
+earbsa  ann  an  gras  [)he  agus  a  bhi  air  an  tairgseaJh  dha  airsoii 
+gabhail  riu  troinih  eadar-mheadhonaraclui  a  Mhic,  neach  a  nihaiu 
+air  sgath  ain  feud  iad  deagh-bheatha  ghrasnihcr  fhaotuinn. 
+
+12.— iJ/u'n  Eaijìais. 
+
+Ta  Eaglais  Fhaicsinneach  Chriosd  a  cosheasamh  dhiubli-san 
+uìle,  agus  dhe  an  clann  a  ta  deanamh  aid.iiheil  de'n  fhior- 
+dhiadhachd. 
+
+'Se  an  ni  ris  an  abrar  Co-choinunn  Eaglais  hraidh  Cuideaclidas 
+fhollaiseach  na  niuiniitir  sin  a  ta  dhe  'n  aon-iuntinn  a  thaobh 
+teagasg  a<^us  aoradli,  agus  riaghladh  Eaglais  C'hriosd,  chum  a 
+bhi  coimhid  orduigheau  De  ;  agus  is  coir  dhoibh-san  a  ta  air  an 
+gabhail  a  steach  gus  a  Cho-choinunn  so  tomhas  iomchuidh 
+dh'eoias  air  nithe  spioradal  a  bl;i  aca ;  a^us  is  coir  dhoibh  aid- 
+eachadh  iomchuidh  air  an  creidiinh  a  dheaiiamli  ;  a^us  a  ta 
+dh'fiiiachaibh  orra  am  beatha  a  chaitheamh  gu  cubhaidh  do  'a 
+t-£oisgeulj  agus  a  bhi  umhailt  do  smachdachadh  na  h-Eaglais. 
+
+S'iad  Luchd  Dreuchd  Eaglais  ('hriosd  Eildeirean  Teagaìsg 
+agus   Lildeirean  Riaghlaidh,  agus  Deacona. 
+
+Mar  is  e  Foirm  Riaghlaidh  na  h-Eaglais  Phresbeteri.inach 
+»m  foirm  a  mhain  a  ta  Kaglais  an  t-Secession  ag  aideathadh 
+bhi  steighichte  air,  agus  a  reir  focal  De,  uime  sin  a  ta  umblachd 
+air  iarraidh  do'n  fhoirm  sìn  bho  a  buiU  uile. 
+
+AOBIIARAN  AIRSOxV   AN   T-SECE^SION. 
+
+Cha  do  thoisich  an  t-^ecession  do  bhrigh  gun  robh  a  ceud 
+bhuill  mi.  tjioilichte  leis  ua  riaghaiUcan  a  ta  Laglais  na  h-Aiba 
+ag  ai  leachadh,  riaghailtean  air  am  bheil  mor-niheas  aig  buill 
+Eaglais  an  t-Secession  mar  shuim  phriosail  a  dii'f  hiii;iiie  Dhe, 
+an  ni  gur  e  oighreachd  is  ro  luachmhor  a  f  huair  iad  bho  aii  aith- 
+richibh  ;  agus  a  ta  iad  iarlanach  a  thoirt  a  mhain  ann  an  gloine 
+d'an  cloiiìii.  Ach  airson  beagan  a  dh'ùine,  mun  deachaidh  an 
+iom?garadh  bho  Cho-choiuunn  Eaglais  na  h-Alba,  bha  tuil  do 
+dh'uilc  a  struthadh  a  steach  gus  an  Eaglais  bho'n  aireamh  bu 
+lionmhoire  'na  Cuirtibh,  muinntir,  am  feadh  agus  a  bha  iad  a 
+caomhnadh  an  dream  a  bha  mearachdach  'nan  teagasg  agus  mi- 
+riaghailteach  ann  an  caithe-bcatha,  a  chuir/o  pobull  Dhia  a  bha 
+stri  airson  an  sochairean  spioradal,  agus  a  chuir/o  na  Minis- 
+teirean  so  a  bha  togail  fianuis  gu  dileas  an  aghaidh  foireigin  na 
+fa-£aglais. 
+
+Bha  Ministeir  ann  an  Coilaist  Ghlaschu,  (d'am  b'ainm  Sim- 
+son,)  dh'am  bu  dreachd  a  bhi  teagasg  dhaoinc  oga  aiison  na 
+Ministeirealachd,  a  bha  curaail  amach,  "  gu  bheil  anmanna  n» 
+
+
+cloìnne  clio  glan  agus  naomh  rl  anam  Adhaiinh  'n  uair  a  chruthaicli 
+Dia  e,  air  dhoibh  a  bhi  air  dheireadh  aìr-san  a  mhain  an  so,  guu 
+robh  esan  air  a  chruthachadh  'na  dhuine  at;us  iadsan^^'nan  cioch- 
+ranaibh,  agus  gu  bheii  solus  nadurach  niaiile  ri  beui-aithris  ni's 
+leor  chum  a  theagasg  do  dhaoinibh  slighe  na  slainte,  airson  ra 
+teagasgan  so  a  ta  tilgeadh  bun  os  c*?ann  ceud-riaghailtean  na 
+Diadhachd,  bha  cuis-dhitidh  air  a  toirt  'na  aghaidh  ann  san  do 
+dhearbhadh  gu  soiUeir,  gun  robh  e  ciontach  dhe  bhi  teagasg  na 
+mearachdan  so,  agus  mearachdan  eile.  Ach  bha  e  co  fada  bho  a 
+bhi  air  a  chuir  fo'n  smachdachadh  a  thoill  e,  's  gun  robh  e  air  a 
+cheadachadh  dha  a  dhreuchd  a  chumail  anns  a'  Choilaist,  agus 
+'san  Eaglais,  agus  bha  an  Ard-Chuiit  riaraichte  le  bhi  cuir  an 
+ceill  gun  robh  cuid  dhe  biiarailean-sa  nach  robh  gu  soilleir  air  an 
+steighachadh  air  focal  De,  no  feumail  a  bhi  air  an  teagasg  ;  agus 
+le  a  thoirmeasg  bho  bhi  cuir  an  ceill  gu  follaiseach  a  leitiiid  a 
+bheachdan  'san  am  ri  teachd. 
+
+Tha  an  Leabhar  dh'an  ainm  (Smior  na  Fior  Dhiadhachd^  a 
+teagasg  "gubheil  Dia  anns  an  t-soisgeul  a  deanamh  git  rìe'n 
+t-S»Ianuigh'ear  do  chlann  daoino,  mar  pheacaich,  agus  a  toirt  ba- 
+rant  do  na  h-uile  a  ta  cluinntinn  an  t-soisgeii  a  blii  creidsinn 
+annsan  airson  slainte  ;  gu  biieil  creidmhich  gu  h-iomian,  air  an 
+saoradh  o'n  lagh  mar  chumnant  gnioinh,  agus  nach  'eil  deagii 
+oibre  gu  bhi  air  an  deanamh  le  creidmhich,  chuni  gun  coisinn  iad 
+slainte  leo.'' 
+
+Lan-dhìt  an  Ard-Chuirt  na  (iriiinean  so,  agus  ie  so  a  dhean- 
+amh,  dhit  iad  cuid  dhe  na  teaga-gan  is  cuidthromich  a  Ih'aiins 
+an  t-soisgeul,  mar  a  ta  iad  so,  gn  bheil  gairm  an  t-soisgeil  air  a 
+thoirt  do  na  h-uile  a  chluinneas  e,  agus  gur  ann  bho  bhaor-ghras 
+Dhe  a  ta  slainte  pheacach  ag  eiridh, 
+
+Sa  bh'.iadhna  1712,  chuireadh  air  chois  as  ùr  an  lagh  a  (a 
+toirt  ughdaras  do'n  Phatron  ministeirean  a  shuidheachadh  'saii 
+Eaglais,  agus  airson  uine  ghoiiid  an  deigh  sin,  cha  robh  na  mi- 
+nisteirean  a  fhuair  coir  bho  'n  Vhutron  air  a  stiopan  deonach 
+air  a  gabhail,  agus  bha  Cuirtean  na  h-Kag!ais  aindeonach  a  dhol 
+air  an  aghaìdh  gus  an  suidheachadh  far  an  robh  muinntir  na 
+Sgire  a  bha  bàn,  a  cuir  n'an  aghaidh.  Ach  dhfhas  na  daolne  a 
+f  hoair  coir  bho'n  Phatron  agus  na  minìsteirean,  a  chuid'  s  a 
+chuid,  na  bu  neo-chogaisich  anns  a  chuis  so,  agus  bha  caochla, 
+aa  deigh  siu  air  an  suidheachadh  ann  an  co-thionalan  a  bha  to- 
+gail  an  guth  'nan  aghaidh,  ni  a  bha  dearbhadh  gu  soilleir  nnrh 
+robh  speis  gu  bhi  air  a  thoirt  ni  b'fhaide  do  choraichean  buiil  na 
+h-Eag!ais.  Bha  an  tomhas  bcag  a  dhughdaras  a  dh'flieodadh  a 
+bhi  air  f  hagail  aig  amana  do'n  t-sluagh  ann  an  roghnachadh  an 
+Teachdaran,  air  a  thoirt  air  falbh  le  achd  na  h-Ard-Chuirt,  a  thug 
+iad  amach  beagan  mun  do  thoisich  an  t-Secession.  Agus  bha  aa 
+achd  so,  a  chomharaich,  nam  b'e  agus  gun  robh  ain  Patron  a 
+dearmad  no  diultadh  a  choir  a  chleachdadh,  gum  biodh  am  mÌDÌs- 
+teir  air  a  th»ghndh  leis  a  chuid  bu  mho  dhe  na  h-Eìldeireen  agus 
+B 
+
+
+10 
+
+ra  Ileriledran,  iiam  bu  Vhroleslanuich  iad,  gu  mi-lagliail  air  a 
+cuir  air  chois  leis  an  Ard-Chuirt  a  thaobh  gun  robh  a  chuid  bu 
+luho  dhe  na  Cleiribh,  a  thug  am  beachd  air  a  phuinc  gu  buileach 
+an  aghaidh  ua  h-achd. 
+
+Bha  iomadh  Mìnisteir  diadhaidh  agus  dileas  air  an  cradh  air- 
+son  na  ceuman  cul-sleamhnaichidh  so,  air  do'n  t-saorsa  a  bhi 
+cuir  air  chuimhne  an  casaonta  an  aghnidh  na  h-uilc-se  ann 
+an  lcabhraichean  na  Cuirt,  a  bhi  air  aicheadh  dhoibh,  leis  a 
+Vlmirti  bu  linnnihor  anns  an  Ard-Chuirt,  cha  d'fhagadh  dhoibh 
+seol  air  bith  air  cogais  mhaith  a  ghleidhealh,  machbhobbi  togail 
+fìanuis  an  aghaidh  nan  cul-sleamhnichean  so,  'nan  Cupaidean, 
+Ghabh  iad,  uime  sin,  an  seol  so ;  agus  air  do'n  urramach  Eòe. 
+neser  Erskine  na  cul-sleamhnichean  so  a  dhiteadh  gu  follaiseach, 
+bha  cuis-dhitidh  air  a  cuir  aT  chois  'na  aghaidh,  a  chriochnaich 
+air  tus,  ann,  e  fhcin  agus  triuir  dhe  bhraithribh,  viz, — (Xa  h-ur 
+raiiiaich  Uillcam  Uilsoii,  Alasiair  Moncrif,  agus  Seumas  Fisear) 
+a  bha  dhc'n  aon  inntinn  ris  san,  a  chur  'iian  tamh  bho  bhi  cuir 
+an  gniomh  oifig  na  mini-.teircileachd,  agus  an  deigh  sin,  ann  am 
+fuasgladh  bho  an  Co-thionalaidh  agus  bho  L^aglais  na  h-Alba. 
+
+Am  feadh  a  bha  an  f  hoirneart  so  a  dol  air  a  h-aghaidh, 
+dh'aidich  iad  gu  follaiseach  gun  robh  iad  a  nis  ann  an  staid 
+(Ihealaichte  bho'i^  pharti  bu  lionmhor  ann  an  Eaglais  na  h-Alba, 
+a^us  mheas  iad  gum  b'e  an  dleasnas  cuideachdas  a  dheanamh 
+ri  clicilc  mar  Ctiuirt  Chriosd,  airson  an  aobhair  chudthromaich, 
+anns  aii  robh  iad  an  sas,  a  chumail  suas.  Tha  aobharan  an  t- 
+Secession  air  fas  ni's  treise  bho'n  am  ud,  oir  ged  tha  Teach. 
+dairean  an  t-SoisgeiI  bcagan  ni's  lionmhor  o  chionii  ghoirid,  ann 
+an  cuid  a  dh'aitean  dhe'n  Eaglais,  ni  anns  ain  bheil  sinn  a  dean- 
+anih  giiirdeachas,  gidheadh  feudaidh  e  bhi  gu  ceart  air  a  chuir 
+ann  an  amharus  mar  'eil  a  t.or  a  nis  ni's  miosa  no'n  uair  a  dheal- 
+aich  Aithrichean  an  t-Secession  ri  a  co-chomunn. 
+
+Bha  mearachdan  air  an  agair  air  caochla  Ministeirean  bho'n 
+am  siii,  airson  an  robji  iad  air  an  tarruing  gu  Cuirtibh  na  h-Eag. 
+Inis,  ach  thaisben  wt  Cuirtean  so,  bho  naduir  na  binne  a  thug 
+iad  a  mach  orra,  am  mor  neo-chriram  airson  gloine  na  firinn. 
+
+Aiin  an  iomadh  Sgire  cha'n  'eil  riaghailtean  na  h-Eaglais 
+air  an  coiinhcad,  agus  chii'n  'til  uiread  agus  Eildeirean  Riagh- 
+luidh  a  gabhail  comhnuidh  ann  an  cuid  dhinbh.  Tha  a  bhi 
+'suidheachadh  Ministeirean  an  agiiaidh  toil  an  t-sluaigh  a  nis 
+cho  cumant  agus  nach  'cil  moran  mu  dheighinn, 
+
+Air  do'n  t-sluagh  a  bhi  air  an  cuir  suarrach,  tha  iad  aon-chuid 
+a  fagail  na  h«Eagiai«,  nn  a  dunadh  gu  samhach  ris  a  Mhinisteir  a 
+ta  air  a  chuir  a  stigh  orra  ;  agus  tha  air  aitlineadh  do  na  Ministeir- 
+can  a  ta  cuir  an  aghaidli  na  foireignean  so  frithealadh  orra,  agus 
+niar  so  aii  gnuis  a  thoirt,  lc'n  lathair,  do'n  ghniomh  a  ta  an  cogais 
+a  ditcadh. 
+
+
+11 
+
+Uime  sìu,  's  iad  so  ard-aobharan  an  t-Secession — 1.  Mearachd- 
+an  air  am  fulang  gun  achmhasan  freagarrach.  2.  Suidheachadh 
+Ministeirean  le  ughdaras  a  Phafron  eadhon  ann  an  co-thionalan 
+tha  togail  an  guth  'n  an  aghaidh.  3.  Riaghladh  na  h-Eaglais  a 
+bhi  aon-chnid,  air  a  dhearmad,  no  gu  fuasgailte  air  a  f  hrithealadh. 
+4.  Saorsa  a  bhi  air  a  toirmeasg  do  Theachdairean  a  bhi  togail 
+an  guth  an  aghaidh  mi-riaghladh.  5.  Agus  a  phairti  is  lionmhor 
+ann  an  Cuirtibh  na  h-Eaglais  bhi  diultadh  bhi  air  an  ath-Ieasach- 
+adh.  Air  son  iad  so,  agus  aobharan  eile,  a  chum  agus  gun  toir 
+iadsan  air  adhairt  obair  an  ath-Ieasachaidh  anns  an  do  shaoth- 
+rich  an  Aithrichean  Diadhaidh  le  teas-ghradh,  dheaiaich  an 
+t-Secession  agus  tha  i  fantuinn  ann  an  staid  dheaiuichte  bho 
+Chuirtibh  EagUis  na  h-AlbiV 
+
+
+MU  ROINN  AGUS  AONADH    EAGLAIS  AN 
+
+T-SECESSION. 
+
+Beagan  bhliadhnachan  an  deigh  do'n  t-Secession  toiseachadh, 
+chaidh  Sionad  an  t-Secession  dhe  cheile  'nam  beachd  rau  thiom- 
+chioll  seadh  earrainn  do  bhoid  nan  daoine  saor  ann  am  bailteaa 
+mora,  ni  a  roinn  an  t-Sionad  gu  da  bhuidheann.*  Bha  an  roinn 
+so  na  aobhar-chraidh  do  mhoran  dhe  phobuU  Dhia  anns  gach 
+Sionad,  agus  bha  caochla  oidhearpean  air  an  toirt  gu  a  leìghis, 
+ach  bha  iad  uile  neo-eifeachdach.  Mhair  an  roinn  so  os  cionn  tri 
+fichead  bliadhna  a's  deich  'n  uair  a  sgaoil  spiorad  reite  e  fein  ann 
+an  tomhas  ueo-chumant  trid  gach  taobh  dhe'n  t-Secession. 
+Chruinnich  Ministeirean  agus  pobull  ann  an  ceann  a  cheile  airson 
+co-labhairt  agus  urnuigh  air  a  phuing  so,  agus  bha  iartasan  air 
+an  nochdadh  do  gach  Sionad,  bho  aireamh  mhor  dh«  cho-thional- 
+aibh  gach  Sionad  a'  guidh  orra  na  meadhonan  a  chleachdadh  a 
+dh'f  haodadh  a  bhi  feumail  chum  aonachd  a  thoirt  mun  cuairt. 
+Chuir  an  da  Shìoiiad  an  comhairle  ri  cheile  air  a  chuis  so,  le  eud 
+agus  cridhealachd  ;  bha  Comati  air  a  chomhrachadh  gu  cruìn- 
+neachadh  agus  bha  an  Comati  so  air  a  dheanamh  suas  dhe  bhuiil 
+gach  Sionad,  a  dhullachadh  bonn  Scriobtarail  air  an  cordadh  iad 
+ri  cheile. 
+
+Le  bhi  dabhadh  araach  a  bhoid*  (mun  do  labhradh  a  cheana) 
+ni  a  rinneadh  a  cheana  ann  an  cuid  dhe  na  h-Ard-bhaiItean 
+raar  f  hreagart  do  iartas  Seisean  gach  Siunaide  ;  agus  le  dubhadh 
+a  mach  ua  boid  so  anns  a  chuid  is  mo  dhe  na  bailtean,  ni  a  leaa 
+
+
+"  'S  iad  so  briatharan  na  boid  a  bha  'nan  aobhar-dealachadh  do  na 
+braithrean. 
+
+"An  so  tha  mi  togail  fianuis  an  lathair  Dhia  agus  ann  bhur  lathair-sa 
+mo  Thighearnarij  gu  bheil  mi  ag  aidcacbadh  an  fhior-dhiadhachd,  agus  ag 
+aontachadh  rithe  le  mo  chridhe,  mar  a  ta  i  air  a  h-aìdeachadh,  aig  an  am  so  le 
+ughdaras  an  lagh  anns  an  Riaghachd  so,  leanaidh  agus  dionaidh  mi  i  gu  crioch 
+mo  bheatha  ag  cuir  cul  ri  creideamh  na  Raimh  d'an  goirear  Papanachd." 
+
+
+1« 
+
+beagan  an  dcigh  sin,  no  le  gearradh  a  mach  an  earrainn  sin 
+dhe'n  bhoid  a  bha  na  meadhon  buairidh  do  na  braithrean,  thugadh 
+as  an  fathad  cpaivtuislidh  mor  d'an  aonadh  ;  ionnas  gun  a  bhi 
+buiituiìi'^  ri  beachd  uai^neach  neach  sam  bith  mu  tliinichicll  a 
+phulng  siii  a  b'aol)har  do'n  dealachadh  bho  cheile  air  tus,  gun  do 
+choird  lad  niu  dheiicadh  air  bonn  aonaidh  d'an  suim  na  leanas. 
+
+|.  Gu  bheii  Sionad  an  t-Secession  a  meas  Scriobtuirean  a 
+t-Sean  Tiomfiaidh  a^us  an  Tiomnai  Ih  Nuaidh  inar  an  aon  riagh- 
+ailt  creidimh  agus  cleaclidaidh.  ?.  A  meas  Leabhar  aidmheil  creid- 
+imh  an  lar- Ai  hinisteir  agus  Leabhraichean  farsuing  agusathghearr 
+nan  Ceistean  mar  a  cuir  an  ceVl  an  seadh  anns  am  beil  iad  a  tuig- 
+sinn  n?  Scriohtuirean.  3.  A  meas  gur  e  foirni  ricghluidh  nah-Kag- 
+lais  Fliresbeterianach  gun  uaclidranJclid  oifig  os  cionn  iMinisteìr, 
+agus  ain  loirm  riaghluidh  sin  a  ta  co-sheasamh,  ann  an  Seis- 
+eanan,  Cleirean,Sionai<lean,  agus  Ard-Shioiiaidean,  an  a<'n-f  noirm 
+a  ta  iad-san  ag  aideachadh  a  bhi  steighichte  air,  agus  a  reir  focal 
+De.  iVlaille  ris  an  ria^hailt  airson  aoradh  IJhia  a  tha  air  a  chuij. 
+sios  ann  an  deireadh  Leabhar  aidrachaidh  creidimh  Kaglais  n^ 
+h-Alba,  mar  cho-chruinneaohadh  de  riaghailtean  oirdheirc.  4.  A 
+mea-.,  gu  bheij  aobharan  an  t-Secession  bho'n  l'narti  is  lionmhor 
+ann  an  haglais  na  h-Alba  cho  mor,  niar  'eil  ni's  mo,  no  bha  iad  aa 
+loiseach.  5.  Agus  a  meas,  gum  bheil  gniomharan  ar  n-Aithrichean 
+gu  mor  ri  raholadh  anns  cho  mor  agus  gun  d'inntrig  iad  ann  aa 
+Cumhnantan  airson  cumail  suas  na  Kiriiin,  agus  dion  saorsa  co- 
+gais.  6.  Agus  a  meas  gu  bheil  Cumhnantachaiih  follaiseach  iora, 
+chuidh  'n  uair  a  la  g^uth  Dhia  anns  an  Fhreasdail  a  gairm  air  a 
+Bhon. 
+
+Hlia  am  bonn  aonaidh  so  aìr  a  chuir  fa  chomhair  an  da  Shionaid 
+jgus  an  deigh  uine  a  chaitheamh  a  smuanachadh  agus  a  reason. 
+ftthadh  air,  bha  iad  riaraichte  leis  (thachair  so  'sa  bldiadhna  1820) 
+agus  an  sin  dh'aontaich  iad  ri  cheile  a  bhi  siubhal  ann  an  Aon- 
+Choiiiuniu  to'n  Ainm  Sionaid  (  uideachdas  Aonaichte  (The 
+Unìted  Associate  Synod)  agus  gu  ma  h  e  dhoibh  gun  gluais  iad 
+ann  an  gaol,  agus  an  co-choniunu  an  t-soisgeil,  gu  durachdach  a 
+stri  airson  a  chreidimh  a  thugadh  aon  uair  do  na  naoimh. 
+
+Air  an  tarruing  bho  Mhionaidean  an  t-Sionad    Cuideachdas 
+Aonaichte  le 
+
+UILLEAM  KIDSTON,   D.D. 
+
+Cleireach  na  Sionaide. 
+
+•  Bha  a  bhoid  so  air  a  dubhadh  a  mach  gu'h-ioinlan  a  lagh  na  Rioghachd 
+\%  nai  Lagh-'habhartairean  air_28th  August,  1833. 
+
+
+w 
+
+
+'    i. 
+
+
+1.      ..-     .       T 
+
+
+7\'  \  •'  ,'    ^- 
+
+
+:v  .^;^ 
+
+
+"  '*  •'         J.l'l 
+
+

@@ -24192,6 +24192,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1843); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "The Records of the Commissions of the General Assemblies of the Church of Scotland holden in Edinburgh in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652 (Scottish History Society, vol. LVIII, 1909)",
+          "author": "church-of-scotland",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record carries no possible-copyright-status or licence field. The book prints no copyright or 'all rights reserved' line in the OCR. The only later marks in the scan are library traces (a Massachusetts Historical Society bequest plate at host lines 1-17; a Boston College stamp and the Bapst Library label, host lines 68-72 and 37030-37033), with no year after 1931; the number '02167' at host line 37033 is a postal code, not a date."
+        },
+        {
           "work": "A Directory for the Public Worship of God, agreed upon by the Assembly of Divines at Westminster (1645), with the Scottish Act of Assembly adopting it",
           "author": "kirk-of-scotland",
           "role": "tradition",
@@ -24329,11 +24337,11 @@
         },
         {
           "work": "Reid, History of the Presbyterian Church in Ireland, vol. I (1867)",
-          "author": "reid-james-seaton",
+          "author": "reid",
           "role": "context",
           "confidence": "needs-ruling",
-          "source_file": "reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1867, read on the title page at host line 53); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+          "source_file": "reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1867). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of his Life and Biographical Notices of his Correspondents",
@@ -26158,6 +26166,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Emilio Comba, Storia de' Valdesi (Firenze: Tipografia Claudiana, 1893)",
+          "author": "comba",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "comba_storia-de-valdesi-ita_claudiana1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"riservat\", \"proprietà letteraria\"; the hits for \"riservat\" are the words \"riservato\" and \"riservata\" in the narrative). No year from 1931 on appears as a date: \"2011\" is the digitization year and \"2000 anime\" at host line 5924 is a number of people."
+        },
+        {
           "work": "Histoire des martyrs (1619 edition), Tome 1: 'Ceux de Merindol et Cabriere', the Provencal Vaudois, their declarations to the Parlement of Provence and the massacre of 1545",
           "author": "crespin",
           "role": "tradition",
@@ -26222,6 +26238,22 @@
           "rights": "Public Domain (printed at Leiden in 1669; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Antoine Monastier, Histoire de l'Église vaudoise, tome 1 (Paris: Delay; Toulouse: Tartanac, 1847)",
+          "author": "monastier",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\", \"contrefaçon\"). No year from 1931 on appears as a date; \"2014\" is the digitization year."
+        },
+        {
+          "work": "Antoine Monastier, Histoire de l'Église vaudoise, tome 2 (Paris: Delay; Toulouse: Tartanac, 1847)",
+          "author": "monastier",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "monastier_histoire-eglise-vaudoise-t2-fra_delay1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\", \"contrefaçon\"). The words \"droits réservés\" at host line 7375 are the author's own phrase (rights reserved to divine majesty), not a notice. No year from 1931 on appears as a date; \"2014\" is the digitization year."
+        },
+        {
           "work": "The History of the Evangelical Churches of the Valleys of Piemont (1658), the whole volume",
           "author": "morland",
           "role": "context",
@@ -26238,12 +26270,52 @@
           "rights": "Public Domain (printed in London in 1658; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Alexis Muston, L'Israël des Alpes, tome premier (Paris, 1851)",
+          "author": "muston",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "muston_israel-des-alpes-t1-fra_ducloux1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\"; none found)."
+        },
+        {
+          "work": "Alexis Muston, L'Israël des Alpes, tome quatrième (Paris, 1851)",
+          "author": "muston",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "muston_israel-des-alpes-t4-fra_ducloux1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\"; the hits for \"reproduction\" (host lines 10266, 10390, 11118, 11147, 13644, 14478) are the author's descriptions of books in the bibliography)."
+        },
+        {
+          "work": "Alexis Muston, L'Israël des Alpes, tome second (Paris, 1851)",
+          "author": "muston",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "muston_israel-des-alpes-t2-fra_ducloux1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\"; the only hit, for \"reproduction\" at host line 115, is the author's description of a book in the bibliography)."
+        },
+        {
+          "work": "Alexis Muston, L'Israël des Alpes, tome troisième (Paris, 1851)",
+          "author": "muston",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "muston_israel-des-alpes-t3-fra_ducloux1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"droits réservés\"; none found)."
+        },
+        {
           "work": "Alexis Muston, The Israel of the Alps, vol. I, tr. Montgomery (London, 1866)",
           "author": "muston",
           "role": "context",
           "confidence": "provisional",
           "source_file": "muston_israel-of-the-alps-v1_montgomery1866.txt",
           "rights": "Public Domain (pd-us-by-date: published 1866); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Alexis Muston, The Israel of the Alps, vol. II, tr. Montgomery (London, 1866)",
+          "author": "muston",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "muston_israel-of-the-alps-v2_montgomery1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866). The archive.org record carries no rights, licence or copyright-status field. The scan prints no copyright line and no notice (searched for \"copyright\", \"reproduction\", \"all rights reserved\"; the only hit for \"reproduction\" is the author's own sentence at host line 23993). The only year from 1931 on is the library's date-due stamp \"APR 2 3 1983\" (host line 32488), which is not part of the text."
         },
         {
           "work": "Histoire des Vaudois (1619), Part I: origin, belief and persecutions of the Waldenses, with the 1532 articles of the ministers",
@@ -30541,36 +30613,36 @@
           "rights": "Public Domain (a seventeenth-century English print; public domain by date under the project's 95-year rule)"
         },
         {
-          "work": "Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)",
+          "work": "Menéndez Pelayo, Historia de los heterodoxos españoles, II: the Protestants of Valladolid and Seville",
           "author": "menendez-pelayo",
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1880, the host record's year, as the title page shows none in the OCR); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+          "rights": "Public Domain (pd-us-by-date: published 1880 on the record's date, and in any case printed before 1883). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The title leaf prints \"(Con licencia de la Autoridad eclesiástica)\", an ecclesiastical printing licence and not a copyright notice. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"propiedad literaria\", \"reservados\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
         },
         {
-          "work": "Moran, Spicilegium Ossoriense, first series: documents of the Irish Catholic church",
+          "work": "Spicilegium Ossoriense, documents before 1650",
           "author": "moran",
           "role": "tradition",
           "confidence": "needs-ruling",
-          "source_file": "moran_spicilegium-ossoriense-series1_1874.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1874, read on the title page at host line 104); the archive.org record carries no rights field, so the imprint date is the basis."
+          "source_file": "moran_spicilegium-ossoriense-v1_1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874). The archive.org record carries no rights field and no licence. The book prints no copyright line."
         },
         {
-          "work": "Moran, Spicilegium Ossoriense, second series: documents of the Irish Catholic church",
+          "work": "Spicilegium Ossoriense, documents before 1650",
           "author": "moran",
           "role": "tradition",
           "confidence": "needs-ruling",
-          "source_file": "moran_spicilegium-ossoriense-series2_1878.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1878, read on the title page at host line 39); the archive.org record carries no rights field, so the imprint date is the basis."
+          "source_file": "moran_spicilegium-ossoriense-v2_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878). The archive.org record carries no rights field and no licence. The book prints no copyright line."
         },
         {
-          "work": "Moran, Spicilegium Ossoriense, third series: documents of the Irish Catholic church",
+          "work": "Spicilegium Ossoriense, documents before 1650",
           "author": "moran",
           "role": "tradition",
           "confidence": "needs-ruling",
-          "source_file": "moran_spicilegium-ossoriense-series3_1884.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1884, read on the title page at host line 80); the archive.org record carries no rights field, so the imprint date is the basis."
+          "source_file": "moran_spicilegium-ossoriense-v3_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884). The archive.org record carries no rights field and no licence. The book prints no copyright line."
         },
         {
           "work": "Ochino, Sermons, English by Argentyne (1548)",
@@ -33141,6 +33213,14 @@
           "rights": "Public Domain (published 1901; pd-us-by-date)"
         },
         {
+          "work": "Cranz, The History of Greenland, vol. II (London edition, 1820)",
+          "author": "cranz",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "cranz_history-of-greenland-v2_longman1820.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1820). The archive.org record gives no rights field and no licence. The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found); the only years from 1931 on in the text are page numbers and a count (\"1936\" at host line 1997 is the running-head year, an OCR misreading of 1736, \"2000 souls\" at host line 888), and the 2016 in the digitization banners (host lines 21-23 and 16330-16332)."
+        },
+        {
           "work": "The Ancient and Modern History of the Brethren (Brüder-Historie, 1771; English 1780)",
           "author": "cranz",
           "role": "tradition",
@@ -34665,6 +34745,14 @@
           "rights": "Public Domain (published 1778, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Sermons of Christmas Evans: the memoir, the portraiture, the twenty-two sermons and the extracts",
+          "author": "evans-christmas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "evans-christmas_sermons_cross1849.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1849). The archive.org record carries no rights, licence or copyright-status field. The book prints 'Entered according to act of Congress, in the year 1846, by J. Harmstead, in the Clerk's Office of the District Court of the Eastern District of Pennsylvania;' (host lines 119-122; the line is cut short in the OCR, with no word 'copyright' in it); that entry is of 1846 and has lapsed in the United States by date. The host text holds no year after 1931."
+        },
+        {
           "work": "The Hymns of Ann Griffiths (English verse, 1900)",
           "author": "griffiths-ann",
           "role": "tradition",
@@ -34711,6 +34799,22 @@
           "confidence": "provisional",
           "source_file": "hughes-john_methodistiaeth-cymru-v1-cym_1851.txt",
           "rights": "Public Domain (published 1851, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "Methodistiaeth Cymru, vol. II: the county histories (Cardigan, Caernarfon, Pembroke, Montgomery, Carmarthen, Anglesey)",
+          "author": "hughes-john",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "hughes-john_methodistiaeth-cymru-v2-cym_1854.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1854). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The volume prints no copyright or 'all rights reserved' line; the only years after 1931 in the host text are a library date stamp (1976, host line 32304) and the figure 'tua 2000 o aelodau' (host line 23396)."
+        },
+        {
+          "work": "Methodistiaeth Cymru, vol. III: the county histories (Glamorgan, Denbigh, Flint, Radnor, Brecon, Monmouth), the Welsh Methodists in England and America, and the fifth division on the connexion's constitution and influence",
+          "author": "hughes-john",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "hughes-john_methodistiaeth-cymru-v3-cym_1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The volume prints no copyright or 'all rights reserved' line, and the host text holds no year after 1931."
         },
         {
           "work": "A Geographical, Historical, and Religious Account of the Parish of Aberystruth (1779)",
@@ -34777,6 +34881,22 @@
           "rights": "Public Domain (Project Gutenberg eBook #51190, released as public domain in the USA; the underlying edition was published 1900, more than 95 years ago)"
         },
         {
+          "work": "Hanes eglwysi annibynol Cymru, vol. IV: the Independent churches of Denbigh, Cardigan, Flint and Brecon, the Welsh churches in England, and the Attodiad",
+          "author": "rees-thomas",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1875). The archive.org record carries no rights, licence or copyright-status field. The volume prints no copyright or 'all rights reserved' line, and the only strings in the host text that look like years after 1931 are the archive.org digitization line ('in 2009', host line 113) and sums of money ('2000p.', host lines 23611 and 24592), not dates of the text."
+        },
+        {
+          "work": "History of Protestant Nonconformity in Wales, 2nd ed.: chapters V to VII (1735-1882)",
+          "author": "rees-thomas",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The archive.org record carries no rights, licence or copyright-status field. The book prints '(All rights reserved.)' (host line 51, read in the OCR as '(All rights rese/i'ed.)'); that right is of 1883 and has lapsed in the United States by date. The only years after 1931 in the host text are the OCR strings '1949' (host line 7074, in '1949-50', in a passage on a seventeenth-century church, evidently a misreading of 1649-50) and '1967' (host line 24471, a lone number between pages)."
+        },
+        {
           "work": "Eight Sermons upon Practical Subjects, preached at Llangeitho (English, 1774)",
           "author": "rowland-daniel",
           "role": "tradition",
@@ -34791,6 +34911,14 @@
           "confidence": "assigned",
           "source_file": "rowland-daniel_three-sermons-upon-practical-subjects_davies1778.txt",
           "rights": "Public Domain (published 1778, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Cofiant y Parchedig John Jones, Talsarn: the life and the survey of Welsh theological disputes",
+          "author": "thomas-owen",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "thomas-owen_cofiant-john-jones-talsarn-cym_1874.txt",
+          "rights": "Public Domain (pd-us-by-date: the title page gives no year; the preface is dated 28 March 1874, the imprint (Wrexham: Hughes and Son, 64 Hope Street) names no later printing or edition, and no dated matter in the text is later than the 1870s, so the book was published long before the 1932 line). The archive.org record carries no rights, licence or copyright-status field. The title page prints '[The Right of Translation and Reproduction Reserved.]' (host line 40, garbled in the OCR); that right is of the original edition and has lapsed in the United States by date. The one year after 1931 in the host text is the OCR string '1955' (host line 40747, in 'Hydref 2, 3, 1955', at a Gymdeithasfa, evidently a misreading of an 1800s date); '1914' (host line 6102, after 'Mawrth, 1808') and '1896' (host line 19276) are also evidently misreadings."
         },
         {
           "work": "Bywyd a Marwolaeth Theomemphus (1764) and Golwg ar Deyrnas Crist (1756)",
@@ -35043,6 +35171,22 @@
       "status": "Floor Question (register)",
       "works": [
         {
+          "work": "Journal of the 69th to 72nd annual sessions of the General Convention of the New Jerusalem",
+          "author": "general-convention-new-jerusalem",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "general-convention-new-jerusalem_journal-69th-72nd-sessions-eng_boston1889-1892.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1889 to 1892). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. A search of the text found no copyright or 'all rights reserved' line; the only strings that look like years from 1931 to 2029 are a street number and OCR noise (host lines 4399, 19310, 25023), and the 'reproduction' hits (host lines 14411, 36683, 36700, 39511-39512) are the Convention's own reports on photolithographing Swedenborg's manuscripts."
+        },
+        {
+          "work": "New Jerusalem Magazine for 1827-8, volume I",
+          "author": "general-convention-new-jerusalem",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1828). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. A search of the text found no copyright or 'all rights reserved' line and no year from 1931 to 2029."
+        },
+        {
           "work": "Sermon on the True Nature of the Resurrection of Man (1816)",
           "author": "hargrove",
           "role": "tradition",
@@ -35067,12 +35211,28 @@
           "rights": "Public Domain (published 1792, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
         },
         {
+          "work": "The Liturgy of the New Church, prepared by order of the General Conference",
+          "author": "new-church-general-conference",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "new-church-general-conference_liturgy-eng_london1828.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1828). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. A search of the text found no copyright or 'all rights reserved' line and no year from 1931 to 2029."
+        },
+        {
           "work": "A Confession of the Faith and Expectations of the Lord's New Church, Birmingham (1800)",
           "author": "new-jerusalem-church",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "new-jerusalem-church_confession-of-faith-jerusalem-chapel-birmingham_1800.txt",
           "rights": "Public Domain (published 1800, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Liturgy of the New Jerusalem Church, recommended to the Societies of the New Church in the United States",
+          "author": "new-jerusalem-church",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "new-jerusalem-church_liturgy-eng_philadelphia1822.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1822). The archive.org record carries no rights field. The book prints no copyright line that a search found. The undated newspaper clippings pasted in at the back of this copy are not part of the book and are removed (see the Provenance note)."
         },
         {
           "work": "Minutes of a General Conference of the Members of the New Church (1789)",
@@ -35089,6 +35249,22 @@
           "confidence": "assigned",
           "source_file": "new-jerusalem-church_liturgy-with-proud-hymns-and-spiritual-songs_baltimore1793.txt",
           "rights": "Public Domain (published 1792, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "The New Jerusalem Church Repository, volume I",
+          "author": "new-jerusalem-church",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "new-jerusalem-church_repository-v1-eng_philadelphia1818.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1818). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The volume prints no copyright or 'all rights reserved' line that a search of the text found; the only 'copyright' strings are in the Google preamble (stripped), and the only 1931-2029 year strings are OCR noise inside the body (host lines 2548 and 16645)."
+        },
+        {
+          "work": "An Appeal in behalf of the Views of the Eternal World and State",
+          "author": "noble",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "noble_appeal-eng_boston1830.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1830). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. A search of the text found no copyright or 'all rights reserved' line; the only year in 1931-2029 is '1860-1945' (host line 9), the life dates on the library's bequest plate, not a date of the text."
         },
         {
           "work": "Letters to the Members of the New Jerusalem Church (1791)",
@@ -35161,6 +35337,14 @@
           "confidence": "assigned",
           "source_file": "swedenborg_vera-christiana-religio-lat_1771.txt",
           "rights": "Public Domain (published 1771, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "Magazin für die Neue Kirche, Band I",
+          "author": "tafel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen.txt",
+          "rights": "Public Domain (pd-us-by-date: published in the nineteenth century, exact year not read). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The host record gives the author's dates as 1796-1863, and the latest imprint year the OCR shows is '1859' (host lines 6633 and 18129), itself a misreading of 1839 on the evidence under Publication Date; read as printed it is still long before 1932. A search of the text found no copyright or 'all rights reserved' line; the strings that look like years from 1931 to 2029 are paragraph and verse numbers (host lines 1234, 3184, 12691, 28040, 30048)."
         }
       ]
     },
@@ -36311,6 +36495,30 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Allwydd y Nef (Welsh Catholic prayer book, Coghlan, 1776)",
+          "author": "allwydd-y-nef",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1776). The archive.org record carries no rights field. The scan's tail and the whole file hold no notice against reproduction (a search for 'copyright', 'reproduction', 'all rights reserved' and 'reference only' finds none); the title page's 'SUPERIORUM PERMISSU' (host line 43) is the book's own permission line."
+        },
+        {
+          "work": "Amherst, The History of Catholic Emancipation and the Progress of the Catholic Church in the British Isles (chiefly in England) from 1771 to 1820",
+          "author": "amherst",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "amherst_history-of-catholic-emancipation-v1_1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886). The book prints '(The rights of translation and of reproduction are reserved.)' (host line 92); that right is of 1886 and has lapsed in the United States by date. The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Amherst, The History of Catholic Emancipation and the Progress of the Catholic Church in the British Isles (chiefly in England) from 1771 to 1820",
+          "author": "amherst",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "amherst_history-of-catholic-emancipation-v2_1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886). The book prints '(The rights of translation and of reproduction are reserved.)' (host line 49); that right is of 1886 and has lapsed in the United States by date. The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Civil Constitution of the Clergy, clerical oath decree, Concordat and Organic Articles (Anderson's English, 1908)",
           "author": "anderson-frank-maloy",
           "role": "context",
@@ -36335,6 +36543,14 @@
           "rights": "Public Domain (published 1793, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Berington, The State and Behaviour of English Catholics (1780, first edition)",
+          "author": "berington",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "berington_state-and-behaviour-of-english-catholics_1780.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1780). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
           "work": "Oraisons funèbres (1656-1687)",
           "author": "bossuet",
           "role": "tradition",
@@ -36351,6 +36567,30 @@
           "rights": "Public Domain (pd-us-by-date: published 1906); the archive.org record carries the Public Domain Mark (licenseurl publicdomain/mark/1.0)"
         },
         {
+          "work": "The Irish Priests in the Penal Times, 1660-1760 (Burke, Waterford 1914)",
+          "author": "burke-william-p",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "burke-william-p_irish-priests-in-the-penal-times_1914.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1914). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The year of publication is the host record's, because the title-page OCR reads '1014'."
+        },
+        {
+          "work": "Burton, The Life and Times of Bishop Challoner, vol. I (1909)",
+          "author": "burton",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "burton_life-and-times-of-bishop-challoner-v1_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line (the two 'reproduction' hits, host lines 7257 and 14708, are in the narrative)."
+        },
+        {
+          "work": "Burton, The Life and Times of Bishop Challoner, vol. II (1909)",
+          "author": "burton",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "burton_life-and-times-of-bishop-challoner-v2_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
           "work": "Nova collectio statutorum ordinis Cartusiensis (1681)",
           "author": "carthusian-statutes",
           "role": "tradition",
@@ -36359,12 +36599,36 @@
           "rights": "Public Domain (pd-us-by-date: published 1681); the archive.org record carries the Public Domain Mark (licenseurl publicdomain/mark/1.0)"
         },
         {
+          "work": "Instrucção pastoral do Bispo de Beja ao clero e ordenandos da sua diecese (Lisboa, 1784)",
+          "author": "cenaculo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1784). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\"; the only hits are in the Google preamble), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "Challoner, Think well on't (13th ed., 1801)",
+          "author": "challoner",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "challoner_think-well-on-t_13th-ed1801.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1801). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
           "work": "The Garden of the Soul (1740; 1755 printing)",
           "author": "challoner",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "challoner_garden-of-the-soul_1755.txt",
           "rights": "Public Domain (published 1755, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "The Grounds of the Catholick Doctrine (8th ed., Preston, 1775)",
+          "author": "challoner",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "challoner_grounds-of-the-catholick-doctrine_preston1775.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1775). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
         },
         {
           "work": "Recueil de divers témoignages (1763): the French and other foreign testimonies",
@@ -36415,6 +36679,22 @@
           "rights": "Public Domain (published 1911, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)",
+          "author": "donlevy",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "donlevy_catechism-or-christian-doctrine-gle-eng_paris1742.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1742). The archive.org record carries no rights field and no licence. The book prints a French royal privilege and censor's approbation of 1741 (host lines 26078-26183); those rights are of 1741 and have long lapsed."
+        },
+        {
+          "work": "The Catechism or Christian Doctrine, third edition (Dublin: Duffy, for Maynooth, 1848): Donlevy's text of 1742",
+          "author": "donlevy",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1848). The archive.org record carries http://creativecommons.org/publicdomain/mark/1.0/ (the Public Domain Mark) as its licenceurl."
+        },
+        {
           "work": "Lettres de Monsieur Fléchier (1712)",
           "author": "flechier",
           "role": "tradition",
@@ -36431,12 +36711,28 @@
           "rights": "Public Domain (pd-us-by-date: published 1655); the archive.org record carries the Public Domain Mark (licenseurl publicdomain/mark/1.0)"
         },
         {
+          "work": "Allwydd neu agoriad (Welsh Catholic devotional book, 1670)",
+          "author": "hughes-john-1615-1686",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1670, the host record's date). The archive.org record carries no rights field. The book's tail (host lines 25460-25519, ending 'FINIS', OCR 'FINTS.', at 25513) holds no notice against reproduction, and a search of the whole file for 'copyright', 'reproduction', 'all rights reserved' and 'reference only' finds none."
+        },
+        {
           "work": "Cum alias and the French reception of it (1699)",
           "author": "innocent-xii",
           "role": "context",
           "confidence": "provisional",
           "source_file": "innocent-xii_cum-alias-with-fenelon-mandement-lat-fra_1699.txt",
           "rights": "Public Domain (published 1699, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'http://creativecommons.org/publicdomain/mark/1.0/')"
+        },
+        {
+          "work": "An Teagasg Críosdaidhe a ngaoidhilg (Irish catechism of 1748)",
+          "author": "irish-catechism",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1748). The archive.org record carries no rights field and no licence. No reproduction or microfilm notice is printed in the file: I read the last 60 lines and searched the whole file for 'microfilm', 'reproduc', 'reference only', 'filmed', 'copyright' and 'all rights', with no hit."
         },
         {
           "work": "Letters of St. Alphonsus de Liguori, vol. I (English, 1891)",
@@ -36511,12 +36807,92 @@
           "rights": "Public Domain (published 1863, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'http://creativecommons.org/publicdomain/mark/1.0/')"
         },
         {
+          "work": "La vérité des miracles ..., tome second (Cologne 1747)",
+          "author": "montgeron",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "montgeron_verite-des-miracles-t2-fra_cologne1747.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1747). The archive.org record carries no rights field. A search of the text found no copyright or 'all rights reserved' line; the only year from 1931 to 2029 is '2010' in the archive.org digitization line (host line 45), and the one hit for 'reproduction' (host line 39884) is a surgeon's report on bones."
+        },
+        {
+          "work": "La vérité des miracles ..., tome troisième (Cologne 1747)",
+          "author": "montgeron",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "montgeron_verite-des-miracles-t3-fra_cologne1747.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1747). The archive.org record carries no rights field. A search of the text found no copyright or 'all rights reserved' line; the only year from 1931 to 2029 is '2010' in the archive.org digitization line (host line 51)."
+        },
+        {
+          "work": "La vérité des miracles opérés par l'intercession de M. de Pâris, tome 1 (Utrecht 1737)",
+          "author": "montgeron",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "montgeron_verite-des-miracles-t1-fra_utrecht1737.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1737). The archive.org record carries http://creativecommons.org/publicdomain/mark/1.0/ (the Public Domain Mark) and no possible-copyright-status field. A search of the text found no copyright or 'all rights reserved' line and no year from 1931 to 2029."
+        },
+        {
+          "work": "Memoirs of the Most Rev. Oliver Plunket (Moran, Dublin 1861): Plunket's letters of 1670-1681",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_memoirs-of-oliver-plunket_duffy1861.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1861). The archive.org record carries http://creativecommons.org/publicdomain/mark/1.0/ (the Public Domain Mark) as its licenceurl. The book prints 'ENTERED AT STATIONER'S HALL' (host line 27516); that registration is of 1861 and has lapsed in the United States by date."
+        },
+        {
+          "work": "Spicilegium Ossoriense, first series (Moran, Dublin 1874): documents dated 1650-1673",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-v1_1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874). The archive.org record carries no rights field and no licence. The book prints no copyright line."
+        },
+        {
+          "work": "Spicilegium Ossoriense, second series (Moran, Dublin 1878): documents dated 1650-1714",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-v2_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878). The archive.org record carries no rights field and no licence. The book prints no copyright line."
+        },
+        {
+          "work": "Spicilegium Ossoriense, third series (Moran, Dublin 1884): documents dated 1650-1802",
+          "author": "moran",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "moran_spicilegium-ossoriense-v3_1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884). The archive.org record carries no rights field and no licence. The book prints no copyright line."
+        },
+        {
           "work": "Della regolata divozione de' cristiani (1747; Trento, 1748)",
           "author": "muratori",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "muratori_della-regolata-divozione-de-cristiani-ita_1748.txt",
           "rights": "Public Domain (published 1748, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'http://creativecommons.org/publicdomain/mark/1.0/')"
+        },
+        {
+          "work": "Nouvelles ecclésiastiques for 1731, 1732 and 1733",
+          "author": "nouvelles-ecclesiastiques",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "nouvelles-ecclesiastiques_1731-1733-fra.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1731 to 1733). The archive.org record carries http://creativecommons.org/publicdomain/mark/1.0/ (the Public Domain Mark) and no possible-copyright-status field. A search of the text found no copyright or 'all rights reserved' line and no year from 1931 to 2029."
+        },
+        {
+          "work": "The Pious Miscellany (Tadhg Gaelach Ó Súilleabháin, collected by John O'Daly, Dublin 1868)",
+          "author": "o-suilleabhain-tadhg-gaelach",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1868). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Sermons in Irish-Gaelic (O'Gallagher; Bourke's edition, Dublin 1881), sermons first printed 1736",
+          "author": "ogallagher-james",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881). The archive.org record carries no rights field and no licence."
         },
         {
           "work": "Auctorem fidei (28 August 1794)",
@@ -36583,6 +36959,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1758); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Collections on Irish Church History, vol. 1: Irish archbishops (Renehan and McCarthy, Dublin 1861)",
+          "author": "renehan",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "renehan_collections-on-irish-church-history-v1_mccarthy1861.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1861). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Collections on Irish Church History, vol. 2: Irish bishops, Parts I and II (Renehan and McCarthy, Dublin 1874)",
+          "author": "renehan",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "renehan_collections-on-irish-church-history-v2_mccarthy1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874). The archive.org record carries http://creativecommons.org/publicdomain/mark/1.0/ (the Public Domain Mark) as its licenceurl and dates the volume 1861; the title leaves read 1873-1874."
+        },
+        {
           "work": "The Roman Missal, Translated into the English Language for the Use of the Laity",
           "author": "roman-missal",
           "role": "tradition",
@@ -36605,6 +36997,22 @@
           "confidence": "provisional",
           "source_file": "soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt",
           "rights": "Public Domain (pd-us-by-date: published 1758); the archive.org record carries the Public Domain Mark"
+        },
+        {
+          "work": "Ward, The Dawn of the Catholic Revival in England, vol. I (1909)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
+          "work": "Ward, The Dawn of the Catholic Revival in England, vol. II (1909)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
         }
       ]
     },
@@ -36627,6 +37035,14 @@
           "confidence": "provisional",
           "source_file": "baxter_reliquiae-baxterianae_sylvester1696.txt",
           "rights": "Public Domain (published 1696, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "Life and Correspondence of the Right Reverend Samuel Seabury, D.D., first Bishop of Connecticut, and of the Episcopal Church in the United States of America (second edition, Boston, 1881)",
+          "author": "beardsley",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881). The archive.org record carries no possible-copyright-status or licence field. The book prints 'Copyright, 1880, By E. Edwards Beardsley' (host lines 99-100; the OCR misreads the year as '1890', and the page image https://archive.org/download/lifecorresponden00bear/page/n9.jpg reads 1880); that right is of 1880 and has lapsed in the United States by date. The only text after 1931 in the scan is the 2000 replacement-volume statement removed from the end (see the Provenance note)."
         },
         {
           "work": "A Discourse of the Pastoral Care (1692)",
@@ -36667,6 +37083,14 @@
           "confidence": "assigned",
           "source_file": "bellarmine_notes-of-the-church_1688.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "The Annotated Scottish Communion Office (Edinburgh, 1884)",
+          "author": "dowden",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dowden_annotated-scottish-communion-office_grant1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884). The archive.org record carries no possible-copyright-status or licence field. The book prints no copyright or 'all rights reserved' line in the OCR, and a search of the whole OCR for years 1931 to 2029 finds none."
         },
         {
           "work": "Pietas Hallensis: the orphan-house narrative (1705 English)",
@@ -36757,6 +37181,14 @@
           "rights": "Public Domain (published 1772, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
         },
         {
+          "work": "The Nonjurors: their lives, principles, and writings (London, 1902)",
+          "author": "overton",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "overton_the-nonjurors_smith-elder1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints '[All rights reserved]' (host line 67); that right is of 1902 and has lapsed in the United States by date. A search of the whole OCR for years 1931 to 2029 finds none."
+        },
+        {
           "work": "Pascoe, Two Hundred Years of the S.P.G., vol. I: West Africa (Thompson and Philip Quaque)",
           "author": "pascoe",
           "role": "context",
@@ -36811,6 +37243,14 @@
           "confidence": "assigned",
           "source_file": "secker_eight-charges-to-the-clergy_porteus-stinton1790.txt",
           "rights": "Public Domain (published 1790, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "An Ecclesiastical History of Scotland, volume II (London, 1788)",
+          "author": "skinner",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "skinner_ecclesiastical-history-of-scotland-v2_evans1788.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1788). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints no copyright or 'all rights reserved' line in the OCR, and a search of the whole OCR for years 1931 to 2029 finds none."
         },
         {
           "work": "Dr. Bray's Associates, Designs and Proceedings for the year 1807, with Todd's introduction (1808)",
@@ -39346,6 +39786,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Rosenius, Pietisten, year 1847 (EFS reprint, 1877)",
+          "author": "rosenius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rosenius_pietisten-1847-swe_efs1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877). The reprint of 1877 is of a volume first issued in 1847; both dates are before 1932. The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found) and no year from 1931 on appears in the text."
+        },
+        {
           "work": "The Blood of Jesus. What is its significance? Meditations on all the New Testament passages in which the",
           "author": "waldenstrom",
           "role": "tradition",
@@ -39852,12 +40300,124 @@
           "rights": "Public Domain (published 1908, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "El protestantismo comparado con el catolicismo, tomo I (Barcelona, 1842, the record's year)",
+          "author": "balmes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "balmes_el-protestantismo-comparado-con-el-catolicismo-t1-spa_barcelona1842.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1842, the record's date). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"derechos\", \"propiedad\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "El protestantismo comparado con el catolicismo, tomo III (Barcelona, 1843, the record's year)",
+          "author": "balmes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "balmes_el-protestantismo-comparado-con-el-catolicismo-t3-spa_barcelona1843.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1843, the record's date). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"derechos\", \"propiedad\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "Protestantism and Catholicity compared in their effects on the Civilisation of Europe (London, 1849, English from the French version)",
+          "author": "balmes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "balmes_protestantism-and-catholicity-compared_burns1849.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1849). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\"; none found beyond the Google preamble), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "Butler, Additions to the Historical Memoirs, vol. III (1821)",
+          "author": "butler-charles",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date. The scan prints no copyright line."
+        },
+        {
+          "work": "Butler, Additions to the Historical Memoirs, vol. IV (1821)",
+          "author": "butler-charles",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v4_1821.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date. The scan prints no copyright line."
+        },
+        {
+          "work": "Butler, Historical Memoirs of the English, Irish and Scottish Catholics, vol. I (2nd ed. 1819)",
+          "author": "butler-charles",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1819). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
+          "work": "Butler, Historical Memoirs of the English, Irish and Scottish Catholics, vol. II (2nd ed. 1819)",
+          "author": "butler-charles",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v2_2nd-ed1819.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1819). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
           "work": "Acta et decreta sacrosancti oecumenici concilii Vaticani, cum permultis aliis documentis ad concilium ejusque",
           "author": "collectio-lacensis",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt",
           "rights": "Public Domain (pd-us-by-date: published 1892); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics (Burns & Oates)",
+          "author": "gillow",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gillow_bibliographical-dictionary-of-the-english-catholics-v1_1885.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1885, by the signed preface of June 1885). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and dates the set '[1885-1902]'."
+        },
+        {
+          "work": "Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics (Burns & Oates)",
+          "author": "gillow",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gillow_bibliographical-dictionary-of-the-english-catholics-v2_1885.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1885, by the signed preface of 1 November 1885). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and dates the set '[1885-1902]'."
+        },
+        {
+          "work": "Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics (Burns & Oates)",
+          "author": "gillow",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gillow_bibliographical-dictionary-of-the-english-catholics-v3_1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887, by the signed preface of Christmas 1887). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and dates the set '[1885-1902]'."
+        },
+        {
+          "work": "Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics (Burns & Oates)",
+          "author": "gillow",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gillow_bibliographical-dictionary-of-the-english-catholics-v4_1894.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1894 on the reading of the Publishers' Notice; in any reading before 1900, and in the record's range [1885-1902] before 1932). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and dates the set '[1885-1902]'."
+        },
+        {
+          "work": "Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics (Burns & Oates)",
+          "author": "gillow",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gillow_bibliographical-dictionary-of-the-english-catholics-v5_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: the host record dates the set '[1885-1902]'; this volume carries no printed year, its latest dated matter is of June 1902 (see the Publication Date line), and nothing in it is later than 1902, so it was published long before the 1932 line). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Maynooth College: its centenary history (Healy, Dublin 1899)",
+          "author": "healy-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "healy-john_maynooth-college-centenary-history_1899.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints no copyright line."
+        },
+        {
+          "work": "Concordato of 1851 between the Holy See and Spain (Madrid, 1851)",
+          "author": "iglesia-catolica",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851). The archive.org record carries the licence http://creativecommons.org/publicdomain/mark/1.0/ (a Public Domain Mark), which asserts public domain and restricts nothing. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\"; the \"derechos\" hits are body words), and no year from 1931 on appears anywhere in the text."
         },
         {
           "work": "Lasserre, Our Lady of Lourdes, translated by F. Ignatius Sisk (1872)",
@@ -39892,6 +40452,30 @@
           "rights": "Public Domain (published 1836, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
         },
         {
+          "work": "Historia de los heterodoxos españoles, tome I (Madrid, 1880)",
+          "author": "menendez-pelayo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t1-spa_1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880, and in any case printed before 1883). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The title leaf prints \"(Con licencia de la Autoridad eclesiástica)\", an ecclesiastical printing licence and not a copyright notice. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"propiedad literaria\", \"reservados\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "Historia de los heterodoxos españoles, tome II (Madrid, 1880, the record's year)",
+          "author": "menendez-pelayo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880 on the record's date, and in any case printed before 1883). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The title leaf prints \"(Con licencia de la Autoridad eclesiástica)\", an ecclesiastical printing licence and not a copyright notice. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"propiedad literaria\", \"reservados\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
+        },
+        {
+          "work": "Historia de los heterodoxos españoles, tome III (Madrid, 1881)",
+          "author": "menendez-pelayo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t3-spa_1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881, and in any case printed before 1883). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The title leaf prints \"(Con licencia de la Autoridad eclesiástica)\", an ecclesiastical printing licence and not a copyright notice. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"propiedad literaria\", \"reservados\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
+        },
+        {
           "work": "Raccolta di concordati su materie ecclesiastiche tra la Santa Sede e le autorità civili",
           "author": "mercati",
           "role": "tradition",
@@ -39908,12 +40492,44 @@
           "rights": "Public Domain (pd-us-by-date: published 1818); the archive.org record is tagged NOT_IN_COPYRIGHT"
         },
         {
+          "work": "Milner, Supplementary Memoirs of English Catholics (1820)",
+          "author": "milner",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "milner_supplementary-memoirs-of-english-catholics_1820.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1820). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
           "work": "Apologia pro vita sua: being a reply to a pamphlet entitled \"What, then, does Dr. Newman mean?\" (OCR",
           "author": "newman",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "newman_apologia-pro-vita-sua_1864.txt",
           "rights": "Public Domain (pd-us-by-date: published 1864); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Correspondence of Daniel O'Connell, the Liberator, vol. 1 (Fitzpatrick, London 1888)",
+          "author": "oconnell-daniel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "oconnell-daniel_correspondence-v1_fitzpatrick1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints 'All rights reserved' (host line 49); that right is of 1888 and has lapsed in the United States by date."
+        },
+        {
+          "work": "Correspondence of Daniel O'Connell, the Liberator, vol. 2 (Fitzpatrick, 1888)",
+          "author": "oconnell-daniel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "oconnell-daniel_correspondence-v2_fitzpatrick1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints 'All rights reserved' (host line 60); that right is of 1888 and has lapsed in the United States by date."
+        },
+        {
+          "work": "The History of the Great Irish Famine of 1847 (O'Rourke, third edition, Dublin 1902)",
+          "author": "orourke-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902). The archive.org record carries no rights field and no licence. The book prints '[The right of translation and reproduction is reserved.]' (host line 81); that right is of 1902 and has lapsed in the United States by date."
         },
         {
           "work": "Sollicitudo omnium ecclesiarum (7 August 1814), Latin and English",
@@ -39930,6 +40546,46 @@
           "confidence": "provisional",
           "source_file": "trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894.txt",
           "rights": "Public Domain (pd-us-by-date: published 1894); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Ward, The Eve of Catholic Emancipation, vol. I (1911)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_eve-of-catholic-emancipation-v1_1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record carries no rights field. The scan prints no copyright line."
+        },
+        {
+          "work": "Ward, The Eve of Catholic Emancipation, vol. II (1911)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_eve-of-catholic-emancipation-v2_1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record carries no rights field. The scan prints no copyright line. The words 'copyright' at host lines 10585-10603 belong to the narrative (a sale of a copyright), not to a notice."
+        },
+        {
+          "work": "Ward, The Eve of Catholic Emancipation, vol. III (1912)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_eve-of-catholic-emancipation-v3_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912). The archive.org record carries no rights field. The scan prints no copyright line."
+        },
+        {
+          "work": "Ward, The Sequel to Catholic Emancipation, vol. I (1915)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_sequel-to-catholic-emancipation-v1_1915.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1915). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
+        },
+        {
+          "work": "Ward, The Sequel to Catholic Emancipation, vol. II (1915)",
+          "author": "ward-bernard",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ward-bernard_sequel-to-catholic-emancipation-v2_1915.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1915). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
         },
         {
           "work": "The Life and Times of Cardinal Wiseman; in two volumes, vol. I",
@@ -42446,6 +43102,22 @@
           "confidence": "assigned",
           "source_file": "niebuhr_moral-man-and-immoral-society_1936.txt",
           "rights": "Public Domain (US copyright not renewed: an American book copyrighted 1932, in a 1936 printing. Renewal search, 15 November 2026: the Stanford Copyright Renewal Database, searched \"immoral society\", \"Moral man\" and \"Niebuhr moral\", gave no entry for this book; the NYPL cce-renewals data, all years 1950 to 1991 and later, searched for \"immoral society\" and for every Niebuhr entry, gave none, though it lists renewals of his other title of 1932, The Contribution of Religion to Social Work (R258326, 1960), and of his books of 1929, 1934, 1935, 1937 and later. Result: no renewal found.)"
+        },
+        {
+          "work": "The Quest of the Historical Jesus, tr. W. Montgomery, second English edition (London: A. and C. Black 1911)",
+          "author": "schweitzer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "schweitzer_quest-of-the-historical-jesus_montgomery1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright or reproduction notice."
+        },
+        {
+          "work": "Von Reimarus zu Wrede. Eine Geschichte der Leben-Jesu-Forschung (Tübingen: Mohr 1906)",
+          "author": "schweitzer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "schweitzer_von-reimarus-zu-wrede-deu_mohr1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906). The archive.org record carries no rights or possible-copyright-status field. The book prints \"Alle Rechte vorbehalten\" (host line 174); that right is of 1906 and has lapsed in the United States by date."
         },
         {
           "work": "Tillich, Die religioese Lage der Gegenwart (1926)",

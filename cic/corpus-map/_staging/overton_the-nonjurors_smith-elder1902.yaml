@@ -1,0 +1,15 @@
+source_file: overton_the-nonjurors_smith-elder1902.txt
+assignments:
+- row_id: overton_the-nonjurors_smith-elder1902--the-nonjurors-their-lives-principles-and-writings-london
+  work: 'The Nonjurors: their lives, principles, and writings (London, 1902)'
+  author: overton
+  locus: from file line 17679 (Chapter X, the nonjurors in Scotland, host line 17667) and file line 15693
+    (the passage naming Seabury in Chapter VIII, host line 15681); the index entry 'Seabury, Samuel, 369-71'
+    at file line 24881 (host line 24869)
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: context
+  confidence: provisional
+  note: An Anglican historian's study (1902) of the nonjurors, written after the entry's window (1660-1815),
+    about them; it carries the Scottish bishops and Seabury. Held ahead of S-30.
+  language: eng

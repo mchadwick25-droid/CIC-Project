@@ -1,0 +1,15 @@
+source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t1-spa_1880.txt
+assignments:
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t1-spa_1880--historia-de-los-heterodoxos-espanoles-tome-i-madrid-1880
+  work: Historia de los heterodoxos españoles, tome I (Madrid, 1880)
+  author: menendez-pelayo
+  locus: the whole of tome I, from the Discurso preliminar (file line 157, host line 145) to the colophon
+    (file line 41182, host line 41170); background to the later Libros
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'Tome I of Menéndez Pelayo''s history of Spanish heterodoxy: Spain''s heresies from the Roman
+    period to the later middle ages, by a Catholic scholar, 1880. Held ahead of S-99 (Catholic Spain and
+    Portugal at home).'
+  language: spa

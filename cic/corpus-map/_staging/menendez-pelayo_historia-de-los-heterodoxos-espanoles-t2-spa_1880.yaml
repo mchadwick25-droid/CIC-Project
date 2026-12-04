@@ -1,13 +1,25 @@
 source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
 assignments:
-- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii
-  work: Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--historia-de-los-heterodoxos-espanoles-tome-ii-madrid-1880
+  work: Historia de los heterodoxos españoles, tome II (Madrid, 1880, the record's year)
   author: menendez-pelayo
-  locus: Book IV, file lines 16865-27952
+  locus: the whole of tome II, from Libro IV (file line 94, host line 82) to the index (file line 40738,
+    host line 40726); the Reformation, the Alumbrados and Molinos, Judaizers and Moriscos in Spain
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'Tome II of Menéndez Pelayo''s history of Spanish heterodoxy: the sixteenth-century Reformation
+    in Spain and the sects of the seventeenth, by a Catholic scholar; the year is the record''s, the licence
+    being of November 1880. Held ahead of S-99 (Catholic Spain and Portugal at home).'
+  language: spa
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii-the
+  work: 'Menéndez Pelayo, Historia de los heterodoxos españoles, II: the Protestants of Valladolid and Seville'
+  author: menendez-pelayo
+  locus: Book IV, the Reformation in Spain
   atlas_ids:
   - the-tridentine-church
   role: context
   confidence: needs-ruling
-  note: A Catholic scholar's history of the Spanish Protestants (1880), in Spanish. Context. Held for
-    S-90.
-  language: spa
+  note: A Catholic scholar's history of the Spanish Protestants of 1557-1560 (1880), for S-90 in era 7.
+    Added by the eras 7 to 9 sweep, batch 4. Context.

@@ -1,0 +1,16 @@
+source_file: ward-bernard_eve-of-catholic-emancipation-v2_1911.txt
+assignments:
+- row_id: ward-bernard_eve-of-catholic-emancipation-v2_1911--ward-the-eve-of-catholic-emancipation-vol-ii-1911
+  work: Ward, The Eve of Catholic Emancipation, vol. II (1911)
+  author: ward-bernard
+  locus: Chapters XVI-XXXIII from file line 229 (host 217); Butler's and Milner's Memoirs, Chapter XXXIII,
+    from file line 13778 (host 13766)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'A secondary history of 1911 by a Catholic priest and college president, covering 1812-1820: the
+    Bill of 1813, the Quarantotti rescript, Milner against the Board and the Bible Society; its last chapter
+    treats Butler''s and Milner''s Memoirs, which the Library also holds. Context, not the community''s
+    own voice. Held ahead of S-15 (English and Welsh Catholics after 1650).'
+  language: eng

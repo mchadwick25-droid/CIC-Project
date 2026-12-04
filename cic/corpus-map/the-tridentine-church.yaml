@@ -1310,46 +1310,46 @@ works:
 
     '
   source_file: marnix_beehive-of-the-romish-church_gilpin1623.txt
-- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii
-  work: Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii-the
+  work: 'Menéndez Pelayo, Historia de los heterodoxos españoles, II: the Protestants of Valladolid
+    and Seville'
   author: menendez-pelayo
-  locus: Book IV, file lines 16865-27952
+  locus: Book IV, the Reformation in Spain
   role: context
   confidence: needs-ruling
-  language: spa
-  note: A Catholic scholar's history of the Spanish Protestants (1880), in Spanish. Context.
-    Held for S-90.
+  note: A Catholic scholar's history of the Spanish Protestants of 1557-1560 (1880), for S-90
+    in era 7. Added by the eras 7 to 9 sweep, batch 4. Context.
   source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
-- row_id: moran_spicilegium-ossoriense-series1_1874--moran-spicilegium-ossoriense-first-series-documents-of-the
-  work: 'Moran, Spicilegium Ossoriense, first series: documents of the Irish Catholic church'
+- row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
   author: moran
-  locus: whole file
+  locus: the documents dated before 1650
   role: tradition
   confidence: needs-ruling
-  note: Letters and papers of Irish Catholic bishops, priests and Roman officials, printed
-    from the archives, mostly in Latin and English. Primary records; those after 1650 fall
-    outside the entry's window. Held for S-14.
-  source_file: moran_spicilegium-ossoriense-series1_1874.txt
-- row_id: moran_spicilegium-ossoriense-series2_1878--moran-spicilegium-ossoriense-second-series-documents-of-the
-  work: 'Moran, Spicilegium Ossoriense, second series: documents of the Irish Catholic church'
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v1_1874.txt
+- row_id: moran_spicilegium-ossoriense-v2_1878--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
   author: moran
-  locus: whole file
+  locus: the documents dated before 1650
   role: tradition
   confidence: needs-ruling
-  note: Letters and papers of Irish Catholic bishops, priests and Roman officials, printed
-    from the archives, mostly in Latin and English. Primary records; those after 1650 fall
-    outside the entry's window. Held for S-14.
-  source_file: moran_spicilegium-ossoriense-series2_1878.txt
-- row_id: moran_spicilegium-ossoriense-series3_1884--moran-spicilegium-ossoriense-third-series-documents-of-the
-  work: 'Moran, Spicilegium Ossoriense, third series: documents of the Irish Catholic church'
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v2_1878.txt
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
   author: moran
-  locus: whole file
+  locus: the documents dated before 1650
   role: tradition
   confidence: needs-ruling
-  note: Letters and papers of Irish Catholic bishops, priests and Roman officials, printed
-    from the archives, mostly in Latin and English. Primary records; those after 1650 fall
-    outside the entry's window. Held for S-14.
-  source_file: moran_spicilegium-ossoriense-series3_1884.txt
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v3_1884.txt
 - row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
   work: Ochino, Sermons, English by Argentyne (1548)
   author: ochino

@@ -1,0 +1,16 @@
+source_file: nouvelles-ecclesiastiques_1731-1733-fra.txt
+assignments:
+- row_id: nouvelles-ecclesiastiques_1731-1733-fra--nouvelles-ecclesiastiques-for-1731-1732-and-1733
+  work: Nouvelles ecclésiastiques for 1731, 1732 and 1733
+  author: nouvelles-ecclesiastiques
+  locus: from file line 27 (title page of 1731); 1732 from file line 37574; the closing of the cemetery
+    of Saint-Médard and the royal ordinance from file line 40129 to file line 47813; 1733 from file line
+    73049
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: The appellants' clandestine weekly, here for the years 1731 to 1733, which runs through the closing
+    of the cemetery of Saint-Médard and the royal ordinance; vendored beside the Montgeron dossier that
+    Mark ruled (S-45, a) is told as a named line in this entry. Held ahead of S-45.
+  language: fra

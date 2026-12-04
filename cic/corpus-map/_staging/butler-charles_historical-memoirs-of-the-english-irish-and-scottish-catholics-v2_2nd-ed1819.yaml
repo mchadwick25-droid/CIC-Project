@@ -1,0 +1,17 @@
+source_file: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v2_2nd-ed1819.txt
+assignments:
+- row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v2_2nd-ed1819--butler-historical-memoirs-of-the-english-irish-and-scottish
+  work: Butler, Historical Memoirs of the English, Irish and Scottish Catholics, vol. II (2nd ed. 1819)
+  author: butler-charles
+  locus: whole volume; Chapters XXX-XLVII from file line 474 (host 462); the Veto at file line 5949 (host
+    5937); appendices from file line 18895 (host 18883)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic layman's own account of English Catholics from Charles I to the Bill of 1813, written
+    in 1819, with chapters on the Veto, the Roman-Catholic Board and the Irish and Scottish Catholics,
+    and Roman letters in the appendix. It runs across the 1815 line, so it also fits the earlier shelf;
+    filed here as the author's contemporary witness to the years after 1815. Held ahead of S-15 (English
+    and Welsh Catholics after 1650).
+  language: eng

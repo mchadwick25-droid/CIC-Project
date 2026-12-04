@@ -86,6 +86,22 @@ works:
   note: The Kirk's own acts, reprinted from the original edition. Only the acts of 1638-1650
     fall inside this entry's window; the acts after 1650, to 1842, have no entry yet.
   source_file: church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt
+- row_id: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909--the-records-of-the-commissions-of-the-general-assemblies-of
+  work: The Records of the Commissions of the General Assemblies of the Church of Scotland
+    holden in Edinburgh in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652
+    (Scottish History Society, vol. LVIII, 1909)
+  author: church-of-scotland
+  locus: from file line 186 (the introduction by Lord Guthrie, host line 174) and file line
+    1191 (the Register of the Commission of 1650, host line 1179); the 1651 register at file
+    line 27587 (host 27575), the 1652 register at file line 28427 (host 28415); Appendix I
+    at file line 30404 (host 30392) and the Rivet letter at file line 30683 (host 30671)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The Commission's own records of 1650-52, at the end of the entry's window (1560-1650)
+    and the start of S-02's era 8 row; the Resolutioner and Protester split. Held ahead of
+    S-02.
+  source_file: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
 - row_id: kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868--westminster-directory-1645
   work: A Directory for the Public Worship of God, agreed upon by the Assembly of Divines
     at Westminster (1645), with the Scottish Act of Assembly adopting it
@@ -383,15 +399,16 @@ works:
   note: The Scots Confession in Latin. Placed on the running head only. Second witness, noisy
     OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
-- row_id: reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867--reid-history-of-the-presbyterian-church-in-ireland-vol-i
+- row_id: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867--reid-history-of-the-presbyterian-church-in-ireland-vol-i
   work: Reid, History of the Presbyterian Church in Ireland, vol. I (1867)
-  author: reid-james-seaton
+  author: reid
   locus: whole file
   role: context
   confidence: needs-ruling
-  note: A nineteenth-century history of the Ulster Presbyterians from 1603, with an appendix
-    of original papers. Context. Held for S-14.
-  source_file: reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
+  note: A nineteenth-century history of the Ulster Presbyterians from 1603, with original
+    papers, for S-14 in era 7; the Scottish Kirk entry is the nearest, as Ulster Presbyterians
+    have none. Added by the eras 7 to 9 sweep, batch 4. Context.
+  source_file: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
 - row_id: rutherford_letters_bonar1891--letters-of-samuel-rutherford
   work: Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of
     his Life and Biographical Notices of his Correspondents
