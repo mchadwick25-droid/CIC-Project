@@ -1,0 +1,1083 @@
+{
+ "pass_id": "era7-europe",
+ "date": "2026-12-04",
+ "era": 7,
+ "span": "1517-1650",
+ "region": "Western, Southern and Northern Europe",
+ "candidates": [
+  {
+   "id": "EU7-01",
+   "rank": 1,
+   "name": "Lutheran Orthodoxy and the Thirty Years' War in the German lands",
+   "kind": "tradition",
+   "kind_reason": "Successor to VI.1 (ends 1580); next German Lutheran row is VII.2 (1675); same church, not a split",
+   "span": "c. 1580-1650",
+   "region": "German lands; Sweden-Finland for the war years",
+   "countries": [
+    "Germany",
+    "Czechia",
+    "Sweden"
+   ],
+   "river": "Protestant and Evangelical",
+   "overlap": [
+    "VI.1",
+    "VII.2",
+    "VI.27",
+    "VI.24",
+    "VI.34"
+   ],
+   "library_holds": [
+    "book-of-concord_...jacobs1911.txt",
+    "arndt_true-christianity_boehm-schaeffer1868.txt",
+    "luther works",
+    "melanchthon"
+   ],
+   "library_lacks": [
+    "Gerhard",
+    "Chemnitz",
+    "Paul Gerhardt",
+    "parish or household source 1618-1648"
+   ],
+   "evidence": [
+    {
+     "item": "Formula of Concord 1577; Preface to the Book of Concord 1580 (Library file header)",
+     "state": "V",
+     "locus": "cic/texts/book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt lines 2, 8"
+    },
+    {
+     "item": "Arndt, True Christianity held; translators' intro: Book I first published Jena 1605",
+     "state": "V-s",
+     "locus": "cic/texts/arndt_true-christianity_boehm-schaeffer1868.txt lines 734-735"
+    },
+    {
+     "item": "Treaty of Muenster 1648 arts. XXVIII and XLIX",
+     "state": "V",
+     "locus": "https://avalon.law.yale.edu/17th_century/westphal.asp"
+    },
+    {
+     "item": "Gerhard, Gerhardt, Heberle chronicle",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "enter as successor row to VI.1, dated 1580-1650 (or 1675)",
+   "question": {
+    "text": "One successor row to 1675, or to 1650 with 1650-1675 left to the era 8 pass?",
+    "options": [
+     "(a) 1580-1675, change order reaching into era 8",
+     "(b) 1580-1650, log 1650-1675",
+     "(c) hold"
+    ],
+    "recommended": "(b)"
+   },
+   "section_a": "dated statement in Library (Formula of Concord 1577); Trinitarian article not read this run; clears by precedent VI.1",
+   "tier": "2 provisional (rising to 1 with sources)",
+   "b_notes": "B1 strong for creeds, thin for ordinary parishioners; B3 passes"
+  },
+  {
+   "id": "EU7-02",
+   "rank": 2,
+   "name": "Erasmus of Rotterdam",
+   "kind": "who",
+   "kind_reason": "Passes the Who test; named only in era 6 rows V.3 and V.14; told within no era 7 tradition",
+   "span": "c. 1500-1536 [S]",
+   "region": "Rotterdam, Basel, Louvain, Cambridge",
+   "countries": [
+    "Netherlands",
+    "Switzerland",
+    "Belgium",
+    "United Kingdom"
+   ],
+   "river": "Catholic and Protestant",
+   "overlap": [
+    "V.3",
+    "V.14",
+    "VI.34",
+    "VI.1",
+    "VI.22"
+   ],
+   "library_holds": [
+    "luther_bondage-of-the-will_cole1823.txt (Luther's reply only)"
+   ],
+   "library_lacks": [
+    "every Erasmus text of his own"
+   ],
+   "evidence": [
+    {
+     "item": "Erasmus, Praise of Folly, Epistle to Sir Thomas More",
+     "state": "V",
+     "locus": "archive.org erasmusinpraise00holbgoog lines 663-700"
+    },
+    {
+     "item": "Biographer: never persuaded to leave her communion",
+     "state": "V-s",
+     "locus": "same, lines 636-642"
+    },
+    {
+     "item": "Luther's open letter to Erasmus",
+     "state": "V",
+     "locus": "cic/texts/luther_bondage-of-the-will_cole1823.txt lines 270-290"
+    },
+    {
+     "item": "1516 Greek New Testament, Diatribe, Enchiridion",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "Who; source test unmet until an Erasmus text is vendored",
+   "question": {
+    "text": "Who card only, or also a Christian humanism movement row?",
+    "options": [
+     "(a) Who only",
+     "(b) Who plus movement row",
+     "(c) neither yet"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-03",
+   "rank": 3,
+   "name": "The English Separatists and the Pilgrims (Browne, Scrooby, Leiden, Plymouth)",
+   "kind": "tradition",
+   "kind_reason": "Own life over time, a name (Brownists/Separatists), carriers, studies; one movement that moved (Mark's Jesuit test); not VI.8 (non-separating) and not VII.16 (began as a split in 1609)",
+   "span": "c. 1581-1640s (end not verified)",
+   "region": "Nottinghamshire, Amsterdam, Leiden, Cape Cod, Plymouth",
+   "countries": [
+    "United Kingdom",
+    "Netherlands",
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "overlap": [
+    "VI.8",
+    "VII.16",
+    "VII.26",
+    "VI.9"
+   ],
+   "library_holds": [
+    "smyth_works-v2_whitley1915.txt",
+    "cambridge-synod ... 1648",
+    "winthrop_journal-v1",
+    "hooker laws"
+   ],
+   "library_lacks": [
+    "Bradford",
+    "Browne",
+    "Robinson",
+    "Barrow",
+    "Greenwood",
+    "Mourt's Relation",
+    "Winslow"
+   ],
+   "evidence": [
+    {
+     "item": "Bradford, History of Plymouth Plantation (1912 MHS ed.): church at Scrooby joined 'by a covenant of the Lord'; 'they knew they were pilgrimes'; Compact of 1620",
+     "state": "V",
+     "locus": "archive.org historyofplymout01brad OCR lines 2643-2645, 2753-2755, 8560-8563, 12387-12408"
+    },
+    {
+     "item": "Leyden church's Seven Articles 1618, art. 1 assents to the Church of England's confession",
+     "state": "V",
+     "locus": "same, lines 5975-5978"
+    },
+    {
+     "item": "Browne, Treatise of Reformation without Tarying for Anie (1582), 1903 reprint",
+     "state": "V",
+     "locus": "archive.org atreatisereform00socigoog line 756"
+    },
+    {
+     "item": "Editor: Browne to Middelburg 1581, printed 1582, proclamation June 1583",
+     "state": "V-s",
+     "locus": "same, lines 225-250"
+    },
+    {
+     "item": "Smyth: opponents 'account vs Brownists, Schismaticks'",
+     "state": "V",
+     "locus": "cic/texts/smyth_works-v2_whitley1915.txt line 2737"
+    },
+    {
+     "item": "Mourt's Relation",
+     "state": "[S]",
+     "locus": "archive.org journalplymouth_images, unopened"
+    }
+   ],
+   "recommendation": "enter as one Tradition row, Scrooby to Plymouth",
+   "question": {
+    "text": "One row for the whole Separatist line, or split at the Atlantic?",
+    "options": [
+     "(a) One row",
+     "(b) split England/Netherlands from Plymouth",
+     "(c) story inside VI.8"
+    ],
+    "recommended": "(a)"
+   },
+   "section_a": "dated statement read: Leyden Seven Articles 1618, art. 1 (V)",
+   "tier": "1 provisional",
+   "four_marks": {
+    "beginning": "Scrooby gathered church (c. 1606, V-s); Browne 1581-82 (V-s)",
+    "carriers": "Browne, Clyfton, Robinson, Brewster, Bradford, Smyth",
+    "name": "Brownists / Separatists (V in Smyth)",
+    "recognition": "Bradford; modern studies [S]"
+   }
+  },
+  {
+   "id": "EU7-04",
+   "rank": 4,
+   "name": "The Peace of Westphalia, 1648",
+   "kind": "gap story",
+   "kind_reason": "Documented settlement of Catholic, Lutheran and Reformed claims; belongs to no one row; becomes a story inside EU7-01 if that enters",
+   "span": "1648",
+   "region": "Muenster and Osnabrueck",
+   "countries": [
+    "Germany"
+   ],
+   "river": "Catholic, Lutheran, Reformed",
+   "overlap": [
+    "VI.24",
+    "VI.3",
+    "VI.27",
+    "EU7-01"
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "Instrumentum Pacis Osnabrugensis"
+   ],
+   "evidence": [
+    {
+     "item": "Treaty of Muenster: Art. XXVIII (1624 for Augsburg churches at Oppenheim); Art. XLIX (Reformed included)",
+     "state": "V",
+     "locus": "https://avalon.law.yale.edu/17th_century/westphal.asp"
+    },
+    {
+     "item": "Osnabrueck instrument art. V, normal year",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "enter as gap story",
+   "question": {
+    "text": "Gap story now, or only inside the Lutheran successor row?",
+    "options": [
+     "(a) gap story now",
+     "(b) inside EU7-01 later",
+     "(c) both"
+    ],
+    "recommended": "(a), moved to (b) if EU7-01 is ruled"
+   }
+  },
+  {
+   "id": "EU7-05",
+   "rank": 5,
+   "name": "The Franciscans after 1517, with the Capuchin reform",
+   "kind": "tradition",
+   "kind_reason": "Successor to V.19 (ends 1517); IV.4's own evidence says no entry covers the Franciscans after 1517; one worldwide order (Mark's Jesuit test)",
+   "span": "1517-1650",
+   "region": "Italy, Spain, France, empire-wide",
+   "countries": [
+    "Italy",
+    "Spain",
+    "France"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "IV.4",
+    "V.19",
+    "V.9",
+    "VI.22",
+    "VI.13d",
+    "VI.19",
+    "VII.11"
+   ],
+   "library_holds": [
+    "capuchin-constitutions_..._1638.txt",
+    "motolinia",
+    "sahagun"
+   ],
+   "library_lacks": [
+    "Wadding",
+    "Capuchin narrative source"
+   ],
+   "evidence": [
+    {
+     "item": "Capuchin Constitutions confirmed under Urban VIII, Rome 1638: title page and prologue",
+     "state": "V",
+     "locus": "cic/texts/capuchin-constitutions_constitutiones-fratrum-minorum-capuccinorum-lat_1638.txt lines 28-48, 80-104"
+    },
+    {
+     "item": "IV.4 and V.19 livingEvidence.basis",
+     "state": "V",
+     "locus": "cic-website/data/world-census.json"
+    },
+    {
+     "item": "Capuchin origins; Observant reform after 1517",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "enter as successor row",
+   "question": {
+    "text": "Order rows after 1517 as one set or one at a time?",
+    "options": [
+     "(a) one set, one change order",
+     "(b) Franciscans first",
+     "(c) hold for era 8"
+    ],
+    "recommended": "(a)"
+   },
+   "section_a": "by precedent (IV.4, V.19)",
+   "tier": "2 provisional"
+  },
+  {
+   "id": "EU7-06",
+   "rank": 6,
+   "name": "The Dominicans after 1517 and the School of Salamanca",
+   "kind": "tradition",
+   "kind_reason": "Successor to IV.5 (1216-1300); no Dominican row after it; one order",
+   "span": "1517-1650 (1300-1517 is an era 6 break outside this pass)",
+   "region": "Salamanca, Italy, the Indies",
+   "countries": [
+    "Spain",
+    "Italy"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "IV.5",
+    "VI.22",
+    "VI.13d",
+    "Montesinos gap story"
+   ],
+   "library_holds": [
+    "las-casas (5 vols Historia, Brevissima)",
+    "aquinas",
+    "pallavicino",
+    "sarpi"
+   ],
+   "library_lacks": [
+    "Vitoria",
+    "Soto",
+    "Cano",
+    "a Dominican source of the era"
+   ],
+   "evidence": [
+    {
+     "item": "Vitoria, De Indis (Bate 1917): 'These aborigines were true owners alike in public and in private law before the advent of the Spaniards among them.'",
+     "state": "V",
+     "locus": "archive.org franciscidevicto0000vito line 5754"
+    },
+    {
+     "item": "Nys intro: Charles V consulted the Salamanca professor in 1539",
+     "state": "V-s",
+     "locus": "same, line 3424"
+    },
+    {
+     "item": "VI.22 story calls Carranza 'a Dominican theologian'",
+     "state": "V",
+     "locus": "cft-website/index.html, the-tridentine-church documentedStories"
+    },
+    {
+     "item": "Soto, Cano, Suarez, Rosary",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "enter once, after a ruling on the 1300-1517 stretch",
+   "question": {
+    "text": "Start at 1517 or fill 1300-1650 in one change order?",
+    "options": [
+     "(a) 1517 start, log 1300-1517",
+     "(b) 1300 start",
+     "(c) hold"
+    ],
+    "recommended": "(a)"
+   },
+   "section_a": "by precedent (IV.5)",
+   "tier": "2 provisional"
+  },
+  {
+   "id": "EU7-07",
+   "rank": 7,
+   "name": "Ireland's churches, 1517 to 1650",
+   "kind": "tradition",
+   "kind_reason": "No row between III.24 and the era 8 rows; Catholic Ireland is not VI.7 (England) or VI.22 (Rome)",
+   "span": "1517-1650",
+   "region": "Ireland",
+   "countries": [
+    "Ireland",
+    "United Kingdom"
+   ],
+   "river": "Catholic and Anglican",
+   "overlap": [
+    "III.24",
+    "VI.7",
+    "VI.22",
+    "VI.4"
+   ],
+   "library_holds": [
+    "four-masters v3 (1172-1378)",
+    "annals-of-ulster v1"
+   ],
+   "library_lacks": [
+    "Four Masters v5, v6",
+    "Ussher",
+    "Irish Catholic sources of the age"
+   ],
+   "evidence": [
+    {
+     "item": "Four Masters v5, year 1538: 'A heresy and a new error [sprang up] in England ...'",
+     "state": "V",
+     "locus": "archive.org annalsofkingdomo05ocle lines 10093-10105"
+    },
+    {
+     "item": "Editor: Staff of Jesus burned 1538",
+     "state": "V-s",
+     "locus": "same, line 10186"
+    },
+    {
+     "item": "Irish Articles 1615, art. 8 (Trinity)",
+     "state": "V",
+     "locus": "archive.org creedsofchriste03scha lines 45012-45020"
+    },
+    {
+     "item": "Schaff: Irish Articles probably by Ussher, approved 1615, chief source of the Westminster Confession",
+     "state": "V-s",
+     "locus": "same, lines 44813-44820"
+    }
+   ],
+   "recommendation": "enter once Mark picks one row or two and the Library vendors Four Masters v5",
+   "question": {
+    "text": "One row for both communities or two?",
+    "options": [
+     "(a) one row",
+     "(b) two rows",
+     "(c) hold"
+    ],
+    "recommended": "(a)"
+   },
+   "section_a": "dated statement read for Church of Ireland (Irish Articles 1615, art. 8, V); Catholic side by precedent VI.22",
+   "tier": "2 provisional"
+  },
+  {
+   "id": "EU7-08",
+   "rank": 8,
+   "name": "Galileo and the Roman Inquisition, 1616 to 1633",
+   "kind": "story inside a tradition",
+   "kind_reason": "One documented episode of VI.22; no Galileo anywhere in the census",
+   "span": "22 June 1633",
+   "region": "Rome",
+   "countries": [
+    "Italy"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "VI.22"
+   ],
+   "library_holds": [
+    "gibbings Inquisition record (1564)",
+    "sarpi",
+    "pallavicino"
+   ],
+   "library_lacks": [
+    "any Galileo text"
+   ],
+   "evidence": [
+    {
+     "item": "Fahie, Galileo (1903): Inquisition sentence and abjuration of 22 June 1633, in English",
+     "state": "V",
+     "locus": "archive.org galileohislifewo00fahi lines 13520-13720"
+    }
+   ],
+   "recommendation": "enter as a story in VI.22",
+   "question": {
+    "text": "Story in VI.22, gap story, or not told?",
+    "options": [
+     "(a) story in VI.22",
+     "(b) gap story",
+     "(c) not told"
+    ],
+    "recommended": "(a)"
+   },
+   "parent_row": "VI.22"
+  },
+  {
+   "id": "EU7-09",
+   "rank": 9,
+   "name": "The Peasants' War of 1525 and the Twelve Articles",
+   "kind": "gap story",
+   "kind_reason": "Documented; belongs to no single tradition; VI.34 tells only Luther's reply",
+   "span": "Feb-May 1525",
+   "region": "Upper Swabia, Memmingen",
+   "countries": [
+    "Germany"
+   ],
+   "river": "Protestant",
+   "overlap": [
+    "VI.34",
+    "VI.3",
+    "VI.1",
+    "VI.15"
+   ],
+   "library_holds": [
+    "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt (OCR garbled)"
+   ],
+   "library_lacks": [
+    "readable Twelve Articles",
+    "Muentzer"
+   ],
+   "evidence": [
+    {
+     "item": "Boehmer's introduction: Twelve Articles used at Memmingen end Feb 1525; 25+ printings by end May",
+     "state": "V-s",
+     "locus": "cic/texts/boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt lines 150-200"
+    },
+    {
+     "item": "Library header: peasants' war sections present but not assigned; Fraktur OCR garbled",
+     "state": "V",
+     "locus": "same file header"
+    },
+    {
+     "item": "VI.34 on Luther's 1525 reply",
+     "state": "V",
+     "locus": "census"
+    }
+   ],
+   "recommendation": "enter once a clean text is read",
+   "question": {
+    "text": "Gap story, or a line in VI.34?",
+    "options": [
+     "(a) gap story",
+     "(b) line in VI.34",
+     "(c) hold"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-10",
+   "rank": 10,
+   "name": "Italian evangelism and the Benefit of Christ, 1543",
+   "kind": "gap story",
+   "kind_reason": "Tradition test fails (a dispersed circle, thin ecology); one documented book both camps read, then proscribed",
+   "span": "1543 and after",
+   "region": "Venice, Rome, Naples",
+   "countries": [
+    "Italy"
+   ],
+   "river": "Catholic and Protestant",
+   "overlap": [
+    "VI.22",
+    "VI.14"
+   ],
+   "library_holds": [
+    "gibbings",
+    "sarpi",
+    "pallavicino"
+   ],
+   "library_lacks": [
+    "the Beneficio",
+    "Valdes",
+    "Carnesecchi"
+   ],
+   "evidence": [
+    {
+     "item": "Benefit of Christ's Death, 1855 English ed. 'from the Italian edition of 1543'",
+     "state": "V",
+     "locus": "archive.org benefitchristsd00palegoog title"
+    },
+    {
+     "item": "Editor: read widely, thousands sold in Venice, burned in Rome",
+     "state": "V-s",
+     "locus": "same, lines 925-940"
+    },
+    {
+     "item": "Carnesecchi trial",
+     "state": "[S]",
+     "locus": "archive.org reporttrialandm00carngoog, unopened"
+    }
+   ],
+   "recommendation": "enter as gap story",
+   "question": {
+    "text": "Gap story or a story in VI.22?",
+    "options": [
+     "(a) gap story",
+     "(b) story in VI.22",
+     "(c) hold"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-11",
+   "rank": 11,
+   "name": "The French school of spirituality, c. 1600 to 1660",
+   "kind": "tradition",
+   "kind_reason": "A movement with four marks, all [S]; needs uniqueness against VI.22 and VII.9",
+   "span": "c. 1600-1660",
+   "region": "Paris, Annecy, Lyon",
+   "countries": [
+    "France"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "VI.22",
+    "VI.12",
+    "VII.9"
+   ],
+   "library_holds": [
+    "pascal",
+    "arnauld",
+    "brother-lawrence"
+   ],
+   "library_lacks": [
+    "Sales",
+    "Berulle",
+    "Vincent de Paul",
+    "Olier"
+   ],
+   "evidence": [
+    {
+     "item": "Life of Devotion (Sales), 1869 English ed. exists, opens with Prayer of Dedication",
+     "state": "V",
+     "locus": "archive.org lifedevotionpar00salegoog line 123"
+    },
+    {
+     "item": "everything else",
+     "state": "[S]",
+     "locus": ""
+    }
+   ],
+   "recommendation": "hold for sources",
+   "question": {
+    "text": "Hold, or admit with sources wanted?",
+    "options": [
+     "(a) hold",
+     "(b) admit now"
+    ],
+    "recommended": "(a)"
+   },
+   "four_marks": {
+    "beginning": "[S]",
+    "carriers": "[S]",
+    "name": "[S]",
+    "recognition": "[S]"
+   }
+  },
+  {
+   "id": "EU7-12",
+   "rank": 12,
+   "name": "The Heidelberg Catechism, 1563",
+   "kind": "story inside a tradition",
+   "kind_reason": "Told in no era 7 row; VI.2 is the Reformed row",
+   "span": "1563",
+   "region": "Heidelberg, Palatinate",
+   "countries": [
+    "Germany"
+   ],
+   "river": "Protestant (Reformed)",
+   "overlap": [
+    "VI.2",
+    "VI.9",
+    "VII.43",
+    "VII.46"
+   ],
+   "library_holds": [
+    "schaff ... heidelberg-catechism_1919.txt",
+    "voetius catechisatie v1, v2"
+   ],
+   "library_lacks": [
+    "Ursinus",
+    "Olevianus"
+   ],
+   "evidence": [
+    {
+     "item": "Heidelberg Catechism A.D. 1563, Q. 1 'What is thy only comfort in life and death?'",
+     "state": "V",
+     "locus": "cic/texts/schaff_second-helvetic-confession-heidelberg-catechism_1919.txt lines 1598, 2223-2236"
+    }
+   ],
+   "recommendation": "enter as a story in VI.2",
+   "question": {
+    "text": "Story in VI.2, or a line in EU7-01?",
+    "options": [
+     "(a) story in VI.2",
+     "(b) line in EU7-01",
+     "(c) hold"
+    ],
+    "recommended": "(a)"
+   },
+   "parent_row": "VI.2"
+  },
+  {
+   "id": "EU7-13",
+   "rank": 13,
+   "name": "Balthasar Hubmaier",
+   "kind": "who",
+   "kind_reason": "VI.3 does not name him; four 1527 prints and Vedder's life are held",
+   "span": "c. 1480-1528",
+   "region": "Waldshut, Nikolsburg",
+   "countries": [
+    "Germany",
+    "Czechia",
+    "Austria"
+   ],
+   "river": "Protestant (Anabaptist)",
+   "overlap": [
+    "VI.3"
+   ],
+   "library_holds": [
+    "hubmaier x4 (1526-1527)",
+    "vedder_balthasar-hubmaier_1905.txt"
+   ],
+   "library_lacks": [
+    "clean English beyond Vedder"
+   ],
+   "evidence": [
+    {
+     "item": "Four Hubmaier prints, headers read; Library marks OCR second witness",
+     "state": "V",
+     "locus": "cic/texts/hubmaier_*"
+    },
+    {
+     "item": "Vedder life",
+     "state": "V",
+     "locus": "cic/texts/vedder_balthasar-hubmaier_1905.txt"
+    }
+   ],
+   "recommendation": "Who; leave to the era 7 Who scan",
+   "question": {
+    "text": "Leave to the Who scan or add now?",
+    "options": [
+     "(a) leave to the scan",
+     "(b) add now",
+     "(c) skip"
+    ],
+    "recommended": "(a)"
+   },
+   "parent_row": "VI.3"
+  },
+  {
+   "id": "EU7-14",
+   "rank": 14,
+   "name": "Philip Neri and the Roman Oratory",
+   "kind": "who",
+   "kind_reason": "Told only in VII.47 (Joseph Vaz) and one list in VI.22; one hagiographic life held",
+   "span": "1515-1595 [S]",
+   "region": "Rome",
+   "countries": [
+    "Italy"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "VI.22",
+    "VII.47"
+   ],
+   "library_holds": [
+    "bacci_life-of-st-philip-neri-v1_faber1847.txt"
+   ],
+   "library_lacks": [
+    "Philip's letters",
+    "Bacci v2"
+   ],
+   "evidence": [
+    {
+     "item": "Bacci life v1 (hagiography by a priest of the Oratory)",
+     "state": "V",
+     "locus": "cic/texts/bacci_life-of-st-philip-neri-v1_faber1847.txt header, line 151"
+    }
+   ],
+   "recommendation": "Who only if a hagiography meets the source test",
+   "question": {
+    "text": "Does a hagiographer's life meet the held-sources test?",
+    "options": [
+     "(a) yes, genre named",
+     "(b) no, wait for a second witness",
+     "(c) story in VI.22"
+    ],
+    "recommended": "(b)"
+   }
+  },
+  {
+   "id": "EU7-15",
+   "rank": 15,
+   "name": "The Welsh Bible, 1588",
+   "kind": "story inside a tradition",
+   "kind_reason": "VI.4 is placed England; the Church in Wales belongs to its settlement; Wales appears only in VII.10",
+   "span": "1588",
+   "region": "Wales",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Anglican",
+   "overlap": [
+    "VI.4",
+    "VII.10"
+   ],
+   "library_holds": [
+    "welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt (OCR poor)"
+   ],
+   "library_lacks": [
+    "Act of 1563",
+    "Salesbury 1567"
+   ],
+   "evidence": [
+    {
+     "item": "Morgan's Latin dedication to the Queen",
+     "state": "V",
+     "locus": "cic/texts/welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt lines about 398-430"
+    }
+   ],
+   "recommendation": "enter as a story in VI.4, region widened",
+   "question": {
+    "text": "Story in VI.4, or a gap story?",
+    "options": [
+     "(a) story in VI.4",
+     "(b) gap story",
+     "(c) skip"
+    ],
+    "recommended": "(a)"
+   },
+   "parent_row": "VI.4"
+  },
+  {
+   "id": "EU7-16",
+   "rank": 16,
+   "name": "Martin Bucer of Strasbourg",
+   "kind": "who",
+   "kind_reason": "Named in no row; no source held or opened",
+   "span": "c. 1491-1551 [S]",
+   "region": "Strasbourg, Cambridge",
+   "countries": [
+    "France",
+    "United Kingdom"
+   ],
+   "river": "Protestant (Reformed)",
+   "overlap": [
+    "VI.2",
+    "VI.1",
+    "VI.4"
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "Bucer's De Regno Christi, Common Places"
+   ],
+   "evidence": [
+    {
+     "item": "Bucer, De Regno Christi (lending copy)",
+     "state": "[S]",
+     "locus": "archive.org martinibvceriope0000unse, unopened"
+    }
+   ],
+   "recommendation": "hold for a source",
+   "question": {
+    "text": "Who now, or after a source?",
+    "options": [
+     "(a) after a source",
+     "(b) now"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-17",
+   "rank": 17,
+   "name": "The Spanish Protestants and the Bible of the Bear",
+   "kind": "hold",
+   "kind_reason": "Real; no primary opened",
+   "span": "1557-1569 [S]",
+   "region": "Seville, Valladolid, Basel",
+   "countries": [
+    "Spain",
+    "Switzerland"
+   ],
+   "river": "Protestant",
+   "overlap": [
+    "VI.22"
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "Biblia del Oso 1569 and Amonestacion",
+    "Inquisition records"
+   ],
+   "evidence": [
+    {
+     "item": "McCrie: Perez, Reyna and Valera fled to Germany and Switzerland when Egidius was imprisoned",
+     "state": "V-s",
+     "locus": "archive.org historyoftheprog00mccruoft lines 7323-7326"
+    },
+    {
+     "item": "Biblia del Oso text",
+     "state": "[S]",
+     "locus": "archive.org labibliadeloso1569 and BibliaElOso: raw text did not download"
+    }
+   ],
+   "recommendation": "hold for sources",
+   "question": {
+    "text": "Hold or admit as a gap story with sources wanted?",
+    "options": [
+     "(a) hold",
+     "(b) admit now"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-18",
+   "rank": 18,
+   "name": "Mary Ward and the English Ladies",
+   "kind": "who",
+   "kind_reason": "Told in no row; source test unmet (no held source)",
+   "span": "1585-1645",
+   "region": "Saint-Omer, Munich, Rome, York",
+   "countries": [
+    "Belgium",
+    "Germany",
+    "Italy",
+    "United Kingdom"
+   ],
+   "river": "Catholic",
+   "overlap": [
+    "VI.22",
+    "VI.7"
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "Chambers 1882-85 (public domain online)",
+    "Ward's letters"
+   ],
+   "evidence": [
+    {
+     "item": "Chambers: vow of chastity Palm Sunday 1609",
+     "state": "V-s",
+     "locus": "archive.org lifeofmaryward1501chamuoft line 10160"
+    },
+    {
+     "item": "Chambers: Urban signed the Bull of Suppression 13 Jan 1630 (1631 new style)",
+     "state": "V-s",
+     "locus": "archive.org lifeofmaryward1502chamuoft line 15880"
+    }
+   ],
+   "recommendation": "hold for a held source",
+   "question": {
+    "text": "Who, or a story in VI.22 on women's active orders?",
+    "options": [
+     "(a) hold for a source",
+     "(b) story in VI.22"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-19",
+   "rank": 19,
+   "name": "Black confraternities of Lisbon and Seville",
+   "kind": "hold",
+   "kind_reason": "[S] only; no source held or opened",
+   "span": "15th-17th c. [S]",
+   "region": "Lisbon, Seville",
+   "countries": [
+    "Portugal",
+    "Spain"
+   ],
+   "river": "Independent, slave-born",
+   "overlap": [],
+   "library_holds": [],
+   "library_lacks": [
+    "confraternity rules",
+    "a study"
+   ],
+   "evidence": [
+    {
+     "item": "all items",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "hold for sources",
+   "question": {
+    "text": "Hold here, or pass to another pass?",
+    "options": [
+     "(a) hold",
+     "(b) pass on"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-20",
+   "rank": 20,
+   "name": "The radical sects of the English Revolution, 1640 to 1660",
+   "kind": "hold",
+   "kind_reason": "Real; crosses the 1650 line; no source opened",
+   "span": "1640-1660",
+   "region": "England",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant",
+   "overlap": [
+    "VII.1",
+    "VII.4",
+    "VII.26"
+   ],
+   "library_holds": [
+    "fox journal",
+    "baxter autobiography"
+   ],
+   "library_lacks": [
+    "Winstanley",
+    "Clarke Papers"
+   ],
+   "evidence": [
+    {
+     "item": "all items",
+     "state": "[S]",
+     "locus": "unopened"
+    }
+   ],
+   "recommendation": "hold; hand to the era 8 pass",
+   "question": {
+    "text": "Sit with the era 8 pass?",
+    "options": [
+     "(a) yes",
+     "(b) keep here"
+    ],
+    "recommended": "(a)"
+   }
+  },
+  {
+   "id": "EU7-21",
+   "rank": 21,
+   "name": "Covenanters",
+   "kind": "label or search name",
+   "kind_reason": "Told in VI.5 (National Covenant 1638); the name does not occur in era 7 rows",
+   "span": "1638 and after",
+   "region": "Scotland",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant (Reformed)",
+   "overlap": [
+    "VI.5"
+   ],
+   "library_holds": [],
+   "library_lacks": [],
+   "evidence": [
+    {
+     "item": "text search of the census",
+     "state": "V",
+     "locus": "VI.5 text names the Covenant, not 'Covenanters'"
+    }
+   ],
+   "recommendation": "add as search name on VI.5",
+   "question": {
+    "text": "Add the name?",
+    "options": [
+     "(a) add",
+     "(b) skip"
+    ],
+    "recommended": "(a)"
+   },
+   "parent_row": "VI.5"
+  }
+ ]
+}

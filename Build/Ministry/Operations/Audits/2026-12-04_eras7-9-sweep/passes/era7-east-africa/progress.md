@@ -8,3 +8,4 @@
 - candidates.md written
 - names.md written (50 names)
 - candidates.json written
+- summary.md written; done

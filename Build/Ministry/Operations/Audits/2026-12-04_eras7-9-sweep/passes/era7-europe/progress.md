@@ -4,3 +4,4 @@
 - 4. Candidate list fixed at 21 (6 traditions, 5 Who, 3 gap stories, 3 stories inside, 1 label, 3 holds). Writing candidates.md next.
 - 5. candidates.md written (21 candidates, river table, ranked list).
 - 6. names.md written (78 rows).
+- 7. candidates.json written (21).
