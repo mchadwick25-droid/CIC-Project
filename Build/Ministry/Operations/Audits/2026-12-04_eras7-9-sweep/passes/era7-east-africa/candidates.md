@@ -8,7 +8,7 @@ Prior rulings I checked first, so nothing ruled is raised again:
 - Syriac Orthodox church after 1300: "leave out / hold for now" (gap sweep, 2026-11-09, item 21; G89-47 a holds it for a named source).
 - Maronites 1517-1650: sent to "the era 7 owner as a separate change order" (G89-39 a; Open-Gaps 190).
 - Georgian church 1245 to 1660: logged break (Open-Gaps 142). The era 8 Georgian row exists (starts 1650).
-- Carpathian (Munkacs) Greek Catholics: merged into the Ruthenian rows (gap sweep item 8-series); Armenians in Poland (Lviv): left out. Both stay ruled.
+- Carpathian (Munkacs) Greek Catholics: merged into the Ruthenian rows (gap sweep, 2026-11-09); Armenians in Poland (Lviv): left out. Both stay ruled.
 - Who scan era 7 (2026-11-12): every person in my region whom I would otherwise propose is already scored (Lucaris, Mohyla, Maxim the Greek, Pedro Paez, Afonso Mendes, Galawdewos, Afonso I of Kongo, Comenius, Ferenc David, Vyshensky, Jeremias II: WHO; Hermogenes, Filaret, Njinga (era 8 scan): STORY). I raise no new Who. Only eight person entries exist for era 7 and none is from my region, so the Who gap is in the build queue, not in the scan.
 
 ## 1. River table

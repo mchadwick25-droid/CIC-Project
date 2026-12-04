@@ -6,3 +6,5 @@
 - read era7 Who scan: region persons already scored WHO (Lucaris, Mohyla, Maxim, Paez, Comenius, David, Afonso, Galawdewos, Vyshensky); do not re-raise as new
 - evidence gathered (Torda, Krasinski, Bauhofer, Naironus, Assemani, Theal v2, Mouravieff, Ormanian, Fermendzin, Cavazzi, Telles); writing candidates.md next
 - candidates.md written
+- names.md written (50 names)
+- candidates.json written

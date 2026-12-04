@@ -23,7 +23,7 @@ Eras 7 to 9 are frozen, so anything you propose comes to Mark as a change order.
 
 Test each one that falls in your era and region. They are leads, not findings.
 
-- The Pilgrims. Today they are told inside Puritanism (era 7) and the Baptists (era 8).
+- The Pilgrims. Test whether any row tells them. The Puritanism and Baptists rows carry the word only in the title of Bunyan's book.
 - The Great Awakening. The first has a row, "The Evangelical Awakening in New England", shown on the map as "New England". The second has a row shown as "Camp Meetings".
 - Mark: "a story would be like brazil between the fransicans and jesuites at equasu". Report what the held or opened sources carry about the missions on the Iguazú, Paraná and Uruguay rivers: a Franciscan and Jesuit story, the Jesuits and Guaraní against the two crowns after the treaty of 1750, both, or neither. Say plainly what you could not find.
 
