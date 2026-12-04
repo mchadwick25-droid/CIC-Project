@@ -40395,8 +40395,8 @@ queue:
     status: downloaded
     vendored_as: golubinskii_istoriia-russkoi-tserkvi-t2-pervaia-polovina-rus_moskva1900.txt
   - title: 'Chronique géorgienne (with the Georgian text, Paris 1829)'
-    author: 'anonymous (tr. M.-F. Brosset)'
-    translator: 'M.-F. Brosset (French)'
+    author: 'anonymous (tr. M. Brosset jeune)'
+    translator: 'M. Brosset jeune (French)'
     year: '1831'
     world: 'georgian-church-1650-1811 (S-78)'
     why: 'A Georgian chronicle of Karthli, 1373-1703, in Brosset''s French with the Georgian text bound in: the first open Georgian-language witness for the Georgian candidate, with the kings, catholicoi and Kéthéwan of era 7.'
