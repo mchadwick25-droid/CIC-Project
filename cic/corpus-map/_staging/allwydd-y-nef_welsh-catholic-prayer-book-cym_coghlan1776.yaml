@@ -1,0 +1,16 @@
+source_file: allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776.txt
+assignments:
+- row_id: allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776--allwydd-y-nef-welsh-catholic-prayer-book-coghlan-1776
+  work: Allwydd y Nef (Welsh Catholic prayer book, Coghlan, 1776)
+  author: allwydd-y-nef
+  locus: preface from file line 82 (host 70); the Christian doctrine from file line 2313 (host 2301);
+    contents table from file line 27398 (host 27386)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Welsh-language Catholic prayer book of 1776 with a preface to the Welsh, the Christian doctrine,
+    prayers, litanies, Mass prayers and prayers for the sick. The title page names no author; the host
+    record names David Powell. The OCR is fair. Held ahead of S-15 (English and Welsh Catholics after
+    1650).
+  language: cym

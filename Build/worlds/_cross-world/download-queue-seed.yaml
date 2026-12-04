@@ -33782,3 +33782,212 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
+  - title: 'The Dawn of the Catholic Revival in England, 1781-1803 (vol. I)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1909'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from the last penal years to the Relief Act of 1791, vol. I.'
+    url: https://archive.org/details/dawnofcatholicre01warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909.txt
+  - title: 'The Dawn of the Catholic Revival in England, 1781-1803 (vol. II)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1909'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1792 to 1803, vol. II, with the French refugee priests and the move of the colleges to England.'
+    url: https://archive.org/details/dawnofcatholicre02warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909.txt
+  - title: 'The Eve of Catholic Emancipation (vol. I, 1803-1812)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1911'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1803 to 1812 (the Veto, the Board, the Milner-Poynter dispute), vol. I, which begins before 1815.'
+    url: https://archive.org/details/a612118001warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_eve-of-catholic-emancipation-v1_1911.txt
+  - title: 'The Eve of Catholic Emancipation (vol. II, 1812-1820)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1911'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1812 to 1820 (the Bill of 1813, the Quarantotti rescript, Milner against the Board), vol. II.'
+    url: https://archive.org/details/a612118002warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_eve-of-catholic-emancipation-v2_1911.txt
+  - title: 'The Eve of Catholic Emancipation (vol. III, 1820-1829)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1912'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1820 to the Emancipation of 1829, vol. III.'
+    url: https://archive.org/details/a612118003warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_eve-of-catholic-emancipation-v3_1912.txt
+  - title: 'The Sequel to Catholic Emancipation (vol. I, 1830-1840)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1915'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1830 to 1840 (Baines, Prior Park, the agitation for a hierarchy), vol. I.'
+    url: https://archive.org/details/sequeltocatholic01warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_sequel-to-catholic-emancipation-v1_1915.txt
+  - title: 'The Sequel to Catholic Emancipation (vol. II, 1840-1850)'
+    author: 'Bernard Ward'
+    translator: ''
+    year: '1915'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic historian''s detailed history of English Catholics from 1840 to the restoration of the hierarchy in 1850, vol. II.'
+    url: https://archive.org/details/sequeltocatholic02warduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ward-bernard_sequel-to-catholic-emancipation-v2_1915.txt
+  - title: 'Allwydd neu agoriad (Welsh devotional book; the host record''s title, truncated)'
+    author: 'John Hughes (the host record''s ''H[ughes], [Iohn], 1615-1686'')'
+    translator: ''
+    year: '1670'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Welsh-language Catholic devotional book of 1670, in poor OCR.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_allwydd-neu-agoriad-_hughes-iohn-1615-1_1670
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670.txt
+  - title: 'Allwydd y Nef, neu agoriad o''r porth, i''r bywyd tragwyddol (Welsh Catholic prayer book)'
+    author: 'none named on the title page (the host record names David Powell)'
+    translator: ''
+    year: '1776'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Welsh-language Catholic prayer book of 1776 with the Christian doctrine, Mass prayers, litanies and prayers for the sick, in fair OCR.'
+    url: https://archive.org/details/bim_eighteenth-century_allwydd-y-nf-neu-agori_powell-david_1776
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776.txt
+  - title: 'The State and Behaviour of English Catholics, from the Reformation to the Year 1780'
+    author: 'Joseph Berington (the host record''s attribution; the print names no author)'
+    translator: ''
+    year: '1780'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic''s own account of the number, wealth and character of English Catholics in 1780, written after the Gordon riots.'
+    url: https://archive.org/details/statebehaviourof00beriiala
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: berington_state-and-behaviour-of-english-catholics_1780.txt
+  - title: 'The Life and Times of Bishop Challoner (1691-1781), vol. I'
+    author: 'Edwin H. Burton'
+    translator: ''
+    year: '1909'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic priest-historian''s life of the Vicar Apostolic of the London District, vol. I, 1691-1758, on the English Catholics of Challoner''s day.'
+    url: https://archive.org/details/thelifeandtimeso01burtuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: burton_life-and-times-of-bishop-challoner-v1_1909.txt
+  - title: 'The Life and Times of Bishop Challoner (1691-1781), vol. II'
+    author: 'Edwin H. Burton'
+    translator: ''
+    year: '1909'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic priest-historian''s life of the Vicar Apostolic of the London District, vol. II, 1758-1781, with the Relief Act of 1778 and the Gordon Riots.'
+    url: https://archive.org/details/thelifeandtimeso02burtuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: burton_life-and-times-of-bishop-challoner-v2_1909.txt
+  - title: 'Historical Memoirs respecting the English, Irish, and Scottish Catholics, from the Reformation to the present time (vol. I, 2nd ed.)'
+    author: 'Charles Butler'
+    translator: ''
+    year: '1819'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic layman''s own history of English Catholics from the Reformation, vol. I, mostly before 1650, with the Notes on Catholic principles and the six universities.'
+    url: https://archive.org/details/ra549086501butluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v1_2nd-ed1819.txt
+  - title: 'Historical Memoirs respecting the English, Irish, and Scottish Catholics, from the Reformation to the present time (vol. II, 2nd ed.)'
+    author: 'Charles Butler'
+    translator: ''
+    year: '1819'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic layman''s own history of English Catholics, vol. II, from Charles I to 1817, with the Veto and the Bill of 1813.'
+    url: https://archive.org/details/ra549086502butluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v2_2nd-ed1819.txt
+  - title: 'Additions to the Historical Memoirs respecting the English, Irish, and Scottish Catholics, from the Reformation to the present time (vol. III)'
+    author: 'Charles Butler'
+    translator: ''
+    year: '1821'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Butler''s own supplement to his history of English Catholics, vol. III, mostly the period before 1650, with a preface of his works and reminiscences.'
+    url: https://archive.org/details/a549097003butluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt
+  - title: 'Additions to the Historical Memoirs respecting the English, Irish, and Scottish Catholics, from the Reformation to the present time (vol. IV)'
+    author: 'Charles Butler'
+    translator: ''
+    year: '1821'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: Butler''s own supplement to his history of English Catholics, vol. IV, covering the penal period after 1650 through the Veto, with an appendix of notes.'
+    url: https://archive.org/details/a549097004butluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v4_1821.txt
+  - title: 'The Grounds of the Catholick Doctrine (8th ed., Preston 1775)'
+    author: 'Richard Challoner (the host record''s attribution; the print names no author)'
+    translator: ''
+    year: '1775'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: an eighteenth-century English Catholic catechism of the creed of Pius IV, in question and answer, printed at Preston.'
+    url: https://archive.org/details/a626005800chaluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: challoner_grounds-of-the-catholick-doctrine_preston1775.txt
+  - title: 'Think well on''t, or, Reflections on the great truths of the Christian religion (13th ed.)'
+    author: 'Richard Challoner'
+    translator: ''
+    year: '1801'
+    world: 'catholic-church-ancien-regime (S-15, held ahead of its entry)'
+    why: 'S-15: the Vicar Apostolic''s own book of daily reflections for English Catholics, in the 1801 printing of the thirteenth edition.'
+    url: https://archive.org/details/thinkwellontorre00chaluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: challoner_think-well-on-t_13th-ed1801.txt
+  - title: 'Supplementary Memoirs of English Catholics, addressed to Charles Butler, Esq.'
+    author: 'John Milner (the host record''s attribution; the title page gives ''the Rev. J. M., D.D. F.S.A.'')'
+    translator: ''
+    year: '1820'
+    world: 'catholic-church-long-nineteenth-century (S-15, held ahead of its entry)'
+    why: 'S-15: a Catholic bishop''s own reply to Butler''s history, on the Catholic Committee, the Veto and the Bill of 1813, with appendices of documents.'
+    url: https://archive.org/details/a592903100milnuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: milner_supplementary-memoirs-of-english-catholics_1820.txt

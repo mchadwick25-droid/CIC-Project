@@ -1,0 +1,15 @@
+source_file: ward-bernard_eve-of-catholic-emancipation-v1_1911.txt
+assignments:
+- row_id: ward-bernard_eve-of-catholic-emancipation-v1_1911--ward-the-eve-of-catholic-emancipation-vol-i-1911
+  work: Ward, The Eve of Catholic Emancipation, vol. I (1911)
+  author: ward-bernard
+  locus: Chapters I-XV from file line 839 (host 827); appendices from file line 11399 (host 11387)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'A secondary history of 1911 by a Catholic priest and college president. This volume covers 1803-1812,
+    so it begins before 1815: the Veto, the Catholic Board, the quarrel between Milner and Poynter and
+    the colleges. Context, not the community''s own voice. Held ahead of S-15 (English and Welsh Catholics
+    after 1650).'
+  language: eng

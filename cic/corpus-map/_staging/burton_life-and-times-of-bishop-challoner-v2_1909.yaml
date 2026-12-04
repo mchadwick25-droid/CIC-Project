@@ -1,0 +1,16 @@
+source_file: burton_life-and-times-of-bishop-challoner-v2_1909.txt
+assignments:
+- row_id: burton_life-and-times-of-bishop-challoner-v2_1909--burton-the-life-and-times-of-bishop-challoner-vol-ii-1909
+  work: Burton, The Life and Times of Bishop Challoner, vol. II (1909)
+  author: burton
+  locus: Chapters XXIII-XXXIV from file line 264 (host 252); Milner's funeral discourse on Challoner,
+    Appendix K, from file line 14638 (host 14626)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A life of Bishop Richard Challoner by a Catholic priest and college vice-president, 1909; this
+    volume covers 1758-1781, with the Relief Act of 1778 and the Gordon Riots, and prints as an appendix
+    John Milner's funeral discourse of 1781. Context, not the community's own voice. Held ahead of S-15
+    (English and Welsh Catholics after 1650).
+  language: eng

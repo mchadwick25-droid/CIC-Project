@@ -1,0 +1,16 @@
+source_file: berington_state-and-behaviour-of-english-catholics_1780.txt
+assignments:
+- row_id: berington_state-and-behaviour-of-english-catholics_1780--berington-the-state-and-behaviour-of-english-catholics-1780
+  work: Berington, The State and Behaviour of English Catholics (1780, first edition)
+  author: berington
+  locus: preface from file line 48 (host 36); Part I from file line 497 (host 485); Part II from file
+    line 4510 (host 4498)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic's own account of the English Catholics from the Reformation to 1780, with their number,
+    wealth and character, written after the riots of that year. The print names no author; the attribution
+    to Joseph Berington is the host record's and needs a ruling. The OCR reads the long s as f. Held ahead
+    of S-15 (English and Welsh Catholics after 1650).
+  language: eng
