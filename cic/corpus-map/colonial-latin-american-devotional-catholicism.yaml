@@ -90,6 +90,15 @@ works:
     formation_confidence: Documented
   note: The same law recast for Louisiana.
   source_file: code-noir_recueil-des-reglemens-colonies-francoises-fra_prault1767.txt
+- row_id: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856--documentos-serie3-t1
+  work: 'Documentos para la historia de México, 3a serie, tomo 1 (1856): the New Mexico papers'
+  author: documentos-historia-mexico
+  locus: the New Mexico papers from file line 6351; the revolt of 1680 at 13026
+  role: tradition
+  confidence: needs-ruling
+  note: Mexican printing of Spanish papers on New Mexico, including the account of 1680 and
+    the restoration under Vargas. S-55 is not yet on the tree. OCR fair to poor.
+  source_file: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt
 - row_id: faber-fw_life-of-saint-rose-of-lima_1855--the-life-of-saint-rose-of-lima-faber-s-series-1847-american
   work: The Life of Saint Rose of Lima (Faber's series, 1847; American edition 1855)
   author: faber-fw
@@ -147,6 +156,15 @@ works:
     years after Cancuc. A later witness for this entry; the Spanish church's side of the rising,
     not the movement's own voice.
   source_file: garcia-pelaez_memorias-historia-reyno-de-guatemala-t2-spa_1852.txt
+- row_id: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911--revolt-of-the-pueblo-indians
+  work: Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (1911)
+  author: hackett
+  locus: the whole article from file line 50
+  role: context
+  confidence: needs-ruling
+  note: A scholar's account of the revolt of 1680, worked from the original Spanish autos,
+    printed in 1911. S-55 is not yet on the tree. OCR good.
+  source_file: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt
 - row_id: hansen_vita-mirabilis-et-mors-pretiosa-rosae-de-s-maria-lat_1664--vita-mirabilis-et-mors-pretiosa-rosae-de-s-maria-limensis
   work: Vita mirabilis et mors pretiosa Rosae de S. Maria Limensis (1664)
   author: hansen
@@ -297,6 +315,16 @@ works:
 
     '
   source_file: toro_compendio-vida-juan-macias-spa_1689.txt
+- row_id: vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697--chronica-santo-evangelio
+  work: 'Vetancurt, Teatro mexicano, vol. II: Chronica de la Provincia del Santo Evangelio
+    de Mexico (1697)'
+  author: vetancurt
+  locus: the New Mexico pages from file line 11792 to 12672
+  role: tradition
+  confidence: needs-ruling
+  note: A Franciscan chronicle of the Province of the Holy Gospel; its New Mexico pages are
+    the friars' account of the revolt of 1680. S-55 is not yet on the tree. OCR poor.
+  source_file: vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697.txt
 - row_id: vieira_cartas-tomo1-por_1735--vieira-cartas-tomo-1
   work: Vieira, Cartas, tomo 1 (1735)
   author: vieira

@@ -26,6 +26,18 @@ works:
   confidence: provisional
   note: The Restoration settlement from the losing side; provisional for the Restoration church.
   source_file: baxter_reliquiae-baxterianae_sylvester1696.txt
+- row_id: beardsley_life-and-correspondence-of-samuel-seabury_1881--life-and-correspondence
+  work: Beardsley, Life and Correspondence of Samuel Seabury (1881)
+  author: beardsley
+  locus: the consecration at Aberdeen (14 November 1784), file lines 6387-6397 and 6545-6557;
+    the Concordate, file lines 6559-6642
+  role: context
+  confidence: needs-ruling
+  note: 'Beardsley''s 1881 life of Samuel Seabury, with his consecration at Aberdeen on 14
+    November 1784 and the Concordate with the Scottish bishops. The candidate is not yet on
+    the tree: whether this entry carries the American Episcopal church is the tree''s question.
+    OCR good.'
+  source_file: beardsley_life-and-correspondence-of-samuel-seabury_1881.txt
 - row_id: burnet_discourse-of-the-pastoral-care_1692--a-discourse-of-the-pastoral-care-1692
   work: A Discourse of the Pastoral Care (1692)
   author: burnet
@@ -76,6 +88,18 @@ works:
 
     '
   source_file: bellarmine_notes-of-the-church_1688.txt
+- row_id: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817--journals-general-conventions
+  work: Journals of the General Conventions of the Protestant Episcopal Church, 1784-1814
+    (1817)
+  author: episcopal-church-usa
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: needs-ruling
+  note: 'The journals of the Episcopal Church''s General Conventions from 1784 to 1814, printed
+    in 1817, with the Constitution and Canons and three pastoral letters. The candidate is
+    not yet on the tree: whether this entry carries the American Episcopal church is the tree''s
+    question. OCR good.'
+  source_file: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817.txt
 - row_id: francke_pietas-hallensis_1705--pietas-hallensis-the-orphan-house-narrative-1705-english-2
   work: 'Pietas Hallensis: the orphan-house narrative (1705 English)'
   author: francke
@@ -101,6 +125,17 @@ works:
   note: A Life of Raikes written in 1877, long after the first schools. It prints Raikes's
     letters of 1783 and 1785 as extracts; quote them as Gregory's printing, not as the originals.
   source_file: gregory-alfred_robert-raikes-journalist-and-philanthropist_1877.txt
+- row_id: hening_statutes-at-large-of-virginia-v2_1823--act-1667-baptism-of-slaves
+  work: 'Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September
+    1667 declaring that baptism of slaves does not exempt them from bondage'
+  author: hening
+  locus: Act III of September 1667, file lines 18201-18224
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia assembly's act of September 1667 on baptism and bondage, in Hening's
+    printing. S-54 is not yet on the tree; whether the colony's church of this date belongs
+    on this entry is the tree's question. OCR fair.
+  source_file: hening_statutes-at-large-of-virginia-v2_1823.txt
 - row_id: humphreys_historical-account-of-the-spg_1730--an-historical-account-of-the-incorporated-society-for-the
   work: An Historical Account of the Incorporated Society for the Propagation of the Gospel
     in Foreign Parts (1730)
@@ -254,6 +289,61 @@ works:
   note: The Society's founding charter as its own historian prints it, with later marginal
     notes. Not compared with an earlier printing.
   source_file: pascoe_two-hundred-years-of-the-spg-v2_1901.txt
+- row_id: perry_historical-collections-american-colonial-church-v1-virginia_1870--colonial-church-v1
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol.
+    I, Virginia (1870)
+  author: perry
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: provisional
+  note: The Virginia volume of Perry's collection of the colonial church's own letters and
+    papers, including SPG papers, printed in 1870. Humphreys's SPG history is already on this
+    entry. OCR good.
+  source_file: perry_historical-collections-american-colonial-church-v1-virginia_1870.txt
+- row_id: perry_historical-collections-american-colonial-church-v2-pennsylvania_1871--colonial-church-v2
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol.
+    II, Pennsylvania (1871)
+  author: perry
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: provisional
+  note: The Pennsylvania volume of Perry's collection of the colonial church's own letters
+    and papers, including SPG papers, printed in 1871. Humphreys's SPG history is already
+    on this entry. OCR good.
+  source_file: perry_historical-collections-american-colonial-church-v2-pennsylvania_1871.txt
+- row_id: perry_historical-collections-american-colonial-church-v3-massachusetts_1873--colonial-church-v3
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol.
+    III, Massachusetts (1873)
+  author: perry
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: provisional
+  note: The Massachusetts volume of Perry's collection of the colonial church's own letters
+    and papers, including SPG papers, printed in 1873. Humphreys's SPG history is already
+    on this entry. OCR good.
+  source_file: perry_historical-collections-american-colonial-church-v3-massachusetts_1873.txt
+- row_id: perry_historical-collections-american-colonial-church-v4-maryland_1878--colonial-church-v4
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol.
+    IV, Maryland (1878)
+  author: perry
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: provisional
+  note: The Maryland volume of Perry's collection of the colonial church's own letters and
+    papers, including SPG papers, printed in 1878. Humphreys's SPG history is already on this
+    entry. OCR good.
+  source_file: perry_historical-collections-american-colonial-church-v4-maryland_1878.txt
+- row_id: perry_historical-collections-american-colonial-church-v5-delaware_1878--colonial-church-v5
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol.
+    V, Delaware (1878)
+  author: perry
+  locus: the whole volume, from file line 12
+  role: tradition
+  confidence: provisional
+  note: The Delaware volume of Perry's collection of the colonial church's own letters and
+    papers, including SPG papers, printed in 1878. Humphreys's SPG history is already on this
+    entry. OCR fair.
+  source_file: perry_historical-collections-american-colonial-church-v5-delaware_1878.txt
 - row_id: rimius_candid-narrative-of-the-herrnhuters_1753--a-candid-narrative-of-the-rise-and-progress-of-the-2
   work: A Candid Narrative of the Rise and Progress of the Herrnhuters (1753)
   author: rimius
@@ -336,6 +426,18 @@ works:
     It also answers the Welsh church after 1282 (Open-Gaps 158). Poor OCR; second witness
     only.
   source_file: welsh-prayer-book_llyfr-gweddi-gyffredin-cym_1664.txt
+- row_id: white-william_memoirs-of-the-protestant-episcopal-church_1820--memoirs
+  work: White, Memoirs of the Protestant Episcopal Church in the United States of America
+    (1820)
+  author: white-william
+  locus: the Seabury passages at file lines 3026-3041 and 4071-4121
+  role: context
+  confidence: needs-ruling
+  note: 'Bishop William White''s 1820 account of how the Episcopal Church was organized after
+    the Revolution, with his notes on Seabury''s consecration. The candidate is not yet on
+    the tree: whether this entry carries the American Episcopal church is the tree''s question.
+    OCR good.'
+  source_file: white-william_memoirs-of-the-protestant-episcopal-church_1820.txt
 - row_id: wilberforce_practical-view-of-the-prevailing-religious-system_dublin1797--a-practical-view-of-the-prevailing-religious-system-of
   work: A Practical View of the Prevailing Religious System of Professed Christians (1797)
   author: wilberforce

@@ -306,6 +306,24 @@ works:
   note: The Fetter Lane breach of 1740 told from Wesley's side, day by day; outside witness
     to the London Moravians.
   source_file: wesley-j_journal-v2_curnock1909.txt
+- row_id: zeisberger_diary-v1_bliss1885--diary-v1
+  work: Zeisberger, Diary, vol. I (Bliss, 1885)
+  author: zeisberger
+  locus: the whole volume
+  role: tradition
+  confidence: provisional
+  note: A Moravian missionary's own diary among the Indian congregations of Ohio, translated
+    1885; Loskiel is already on this entry. OCR good.
+  source_file: zeisberger_diary-v1_bliss1885.txt
+- row_id: zeisberger_diary-v2_bliss1885--diary-v2
+  work: Zeisberger, Diary, vol. II (Bliss, 1885)
+  author: zeisberger
+  locus: the whole volume
+  role: tradition
+  confidence: provisional
+  note: A Moravian missionary's own diary among the Indian congregations of Ohio, translated
+    1885; Loskiel is already on this entry. OCR good.
+  source_file: zeisberger_diary-v2_bliss1885.txt
 - row_id: zinzendorf_manual-of-doctrine_1742--a-manual-of-doctrine-zinzendorf-s-second-catechism-english
   work: A Manual of Doctrine (Zinzendorf's second catechism; English 1742)
   author: zinzendorf
