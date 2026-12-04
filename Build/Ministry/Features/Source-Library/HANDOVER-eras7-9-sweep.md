@@ -36,6 +36,15 @@ Mark, 2026-12-04: "we consider any open source in any language as primary source
 
 No metered model calls. Renderings into our own English are a later pass per era, authored by Opus, with a first sample shown to Mark; a batch only lists what will need one.
 
+## Rights by date (Mark, 2026-12-04)
+
+Mark: "if we find something that doesnt have a open source statement but is published before 1930 then it is considered open source. also if the text is from before 1930 then we can strip what was added after that would be copyrighted and just use the open source text".
+
+- A text published before 1930 is brought in as open on its date, whether or not its host carries a rights statement. The registry's rights basis is the date of publication, read from the title page or the host record, never guessed.
+- Where a later book or upload carries a text published before 1930 together with later material (a new introduction, notes, an index, a new title page), the later material is stripped and only the earlier text is kept. The file's header and the batch's section in `CFT-Wants.md` say which edition the text came from and what was stripped.
+- The date that counts is the date of the words kept. A translation or a newly edited text made after 1930 is not a text from before 1930, whatever the age of the work behind it; the batch looks for the earlier print or an earlier translation in any language.
+- A file is no longer held only because its host gives no rights statement. An upload that carries an explicit licence restricting a text published before 1930 is still logged for Mark until he rules on that case.
+
 ## How the chain runs (Mark, 2026-12-04)
 
 - "yes run all the batches through 7 full auto": each batch starts in a fresh session when the one before reports. The chain stops only for a licence held for Mark, a batch that failed or ran short of usage, or one of CLAUDE.md's escalation categories.

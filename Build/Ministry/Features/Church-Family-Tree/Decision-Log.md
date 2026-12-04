@@ -7160,3 +7160,15 @@ The whole design was put to Mark on one page before ruling 4 (https://claude.ai/
 - Its sources, length and choosing: "yes original sources and voices, modern can help us organize, but the text must come from origianal sources, this can be longer if needed and obviosly some have done books of commentary, we cant describe it all so then we look at what was a core teaching and what was unique to todays beliefs".
 - Asked whether "unique to todays beliefs" meant what most Christians today would find unfamiliar, or what they gave that is still believed today: "both".
 - Who gets it: "every tradition whose writings the library holds".
+
+---
+
+## 2026-12-04 — Library rights by date: published before 1930 is open; later additions are stripped (Mark)
+
+**Decided (Mark, 2026-12-04).** "if we find something that doesnt have a open source statement but is published before 1930 then it is considered open source. also if the text is from before 1930 then we can strip what was added after that would be copyrighted and just use the open source text".
+
+**What follows.** For the Library batches of the eras 7 to 9 sweep: a text published before 1930 is brought in on its date, with or without a rights statement on its host; later introductions, notes and other additions are stripped and the record says what was stripped and from which edition. The date that counts is the date of the words kept, so a translation or newly edited text made after 1930 is not covered. The rule is in `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md`.
+
+**Open.** An upload that carries an explicit licence restricting a text published before 1930 (the case held in Library batch 6) is still logged for Mark until he rules on it.
+
+**Also on this date (Mark), on running the batches.** "yes run all the batches through 7 full auto"; "launch the next batches in opus, i want high quality"; "let batch 1 finish then run the opus pass on every batch as an independent review". The Opus sessions are a change for these Library batches only.
