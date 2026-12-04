@@ -66,3 +66,8 @@ Limits: nothing in parts is recorded or released; no pull request into `main` ex
 - Done: new outline in three parts; outline check (FIX, 7 blocking, all applied in the fix pass, none set aside); three parts written (`*.part1.txt` to `*.part3.txt`, joined as `*.brief.txt`). Readability passes on each part and the whole.
 - Stopped at step 4: `build_set.py` cannot present parts (Open-Gaps 497 (b)). No reader, review, revision, card, final check, grade or comparison has run. Nothing patched or worked around.
 - Other items for Mark: parts run longer than the kit's range (Open-Gaps 497 (d)); the writer role bars the source sheet though some beats are only row IDs (497 (c)).
+
+### Mark's reply at the stop (2026-12-04)
+
+- On the writer's length, after being told the kit says parts of about 2:00 to 2:30 and about 1,200 words in all: "3 parts 2 1/2 to 3 1/2 minutes give us over 10 minutes total" (chat, 2026-12-04). Read as the told-in-parts size for this trial: three parts of about 2:30 to 3:30 each (about 375 to 525 words at 150 a minute). The draft's parts (407 to 427 words) sit inside that, so the length flag is closed for this story. `kinds/tradition.md` still carries the older figures; changing it is a kit change order, to be run by a kit session, not by this run. Hands in this run read the kind kit as it stands.
+- Still open and unanswered: how `build_set.py` should present parts (Open-Gaps 497 (b)). The run waits on that.
