@@ -7010,3 +7010,120 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 
 **Not changed.** The hearts for a person, council, story, era and river wait for the tradition model. The tradition length line is unchanged. `Brief-Engine/`, Kit 3 and the Stage Two Kit are untouched. No model is frozen except on Mark's word.
 
+
+---
+
+## 2026-12-04 — The eras 7 to 9 completeness sweep starts (Mark)
+
+**Decided (Mark, 2026-12-04).** "lets look at era 7 - 9 (ten will be another challents), i feel like we are missing a lot of movements, like pilgrims, great awakeinging?, what about other parts of the world". On what a find may be: "some may be stories, other may be a full fledged tradition. a story would be like brazil between the fransicans and jesuites at equasu", and "for story we also have gap documented stories that doesn't fit cleanly into a tradition on the map". Then: "yes, start the sweep".
+
+**Scope.** Era 7 worldwide, which has had no global sweep. For eras 8 and 9, North America and Western and Northern Europe, the regions the sweep of 2026-11-10 did not cover. Era 10 is not in scope.
+
+**Method.** That of the eras 8 and 9 sweep: read-only regional passes against the Library, every river, then an independent review capped at three rounds. Each candidate is sorted into one of six kinds: tradition, story inside a tradition, gap story, Who, label or search name, or hold. Each pass also lists the names a visitor would look for and the row that tells each.
+
+**Not changed.** The census and the map. Eras 7 to 9 are frozen, so every addition Mark admits is a change order after his ruling. The brief and the pass files are in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/`.
+
+**Open, for the gate.** The 62 gap stories live only in the map file, not in the census. Whether they move into the census before new ones are added comes to Mark with the sweep's list.
+
+---
+
+## 2026-12-04 — The sweep follows the sources, and well-known names lead to them (Mark)
+
+**Decided (Mark, 2026-12-04).** Shown the five passes' first results, among them that no held or opened source carries a Franciscan and Jesuit clash at the Iguazú: "go with what the sources say, just give people to find things like the pilgrims and the moving like "the mission" that may spark an iterest to see the truth".
+
+**What follows.**
+- A story is told as the sources carry it, not as it was first named. For the river missions that is the Franciscans first, the Jesuit towns from 1610, and the Seven Towns and the Guaraní war after the treaty, each with its source limits stated.
+- A name a visitor knows is a way in. The merged record's names table gains the well-known names and titles that would bring a visitor to an entry or story, such as the Pilgrims and the film "The Mission", each pointing to what the sources tell.
+- A way in needs somewhere true to land. Where no entry or story yet tells the thing, as with the Pilgrims, the name waits on Mark's ruling on the candidate that would tell it.
+
+**Not changed.** The census, the map and the search names. This is direction for the merged record and the gate.
+
+---
+
+## 2026-12-04 — The Pilgrims: more than Plymouth Rock (Mark)
+
+**Said (Mark, 2026-12-04).** "for the pilgrims, there is a deeper story than plimith rock, and the beginings of new england".
+
+**What follows.** The Pilgrims come to Mark's gate as the Separatist candidate of the era 7 Europe pass (EU7-03): the line from Robert Browne's separation of 1581 to 1582, through the Scrooby church and the Leiden years, to Plymouth. They do not come as a search name pointing at the Puritanism entry. The Library holds none of the line's own main texts (Bradford's history, Robinson, Browne); the passes read Bradford and Browne online. Those go on the wanted list before any entry is drafted. Nothing is ruled yet; the candidate is Mark's to admit.
+
+---
+
+## 2026-12-04 — The sweep does not rest on earlier rulings (Mark)
+
+**Decided (Mark, 2026-12-04).** Shown that the review had set two candidates aside because earlier rulings covered them: "dont rely on previouse rulings tell the traditions, stories an people as history tells them in our system".
+
+**What follows, for the eras 7 to 9 sweep.**
+- No candidate is dropped, held or narrowed because an earlier ruling decided the case. Each is judged on what the sources carry, and sorted into the system's own kinds: tradition, story, gap story, Who.
+- Where an earlier ruling touched the same ground, the merged record names it beside the candidate, so Mark sees what admitting the candidate would change. It is context, not a bar. Cases known so far: the Doukhobors (G89-46, 2026-11-10), Portuguese India against the Ceylon-only ruling (G89-28), the Syriac Orthodox hold (G89-47), and the Maronite years routed under G89-39.
+- What the tree already tells is still checked. A story or person a row already carries is not proposed again; that is a fact about the tree, not a ruling.
+
+**Taken as unchanged, unless Mark says otherwise.** The system's tests themselves: what makes a tradition, the Who test, and the source rule that only a text opened and read carries a sentence. They are how "our system" tells history. Past case-by-case outcomes are what no longer bind.
+
+**Not changed.** The census and the map. An earlier ruling is reversed only when Mark admits a candidate at the gate, by change order.
+
+---
+
+## 2026-12-04 — What has no opened source is still named (Mark)
+
+**Decided (Mark, 2026-12-04).** "even if something doesnt have an opens source we need to name it and let people know we dont have sources".
+
+**What follows, for the eras 7 to 9 sweep.**
+- A candidate with no opened source is not left out of sight as a hold. It is named in the merged record, with the kind it would be once sourced, where it would sit, how far the evidence goes (a study's details only, or nothing opened), and the source wanted.
+- The rule that only a text opened and read carries a sentence stands. A named item says its name and that the Library holds no source for it yet. It tells no story.
+
+**Open, for the gate.** How the tree shows such an item to a visitor: where it appears, what it may say beyond its name (a date or place rests on a source too), and its wording. That is participant-facing design and comes to Mark with options. Nothing on the site changes until he rules.
+
+---
+
+## 2026-12-04 — The eras 7 to 9 sweep at Mark's gate
+
+**Done.** Five regional passes and one follow-up reading (the Pilgrims in Holland), merged into one record: `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Merged_Record.md`. An independent reviewer read it in three rounds (round 1 full, rounds 2 and 3 targeted). Round 3 approved it to proceed with no blocking findings, and the cap is reached. The pass files and the three reviews are in the same folder.
+
+**Found.** 123 candidates: traditions 25, stories inside a tradition 20, gap stories 11, Who 10, labels and search names 9, and 48 named with no source held yet. A names table of 209 well-known names gives the entry that tells each and the way in. Mark's three directions of this date are applied: the sources decide the story, earlier rulings are shown as context only, and what has no opened source is still named.
+
+**At the gate.** https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh — nine cross-cutting questions (Q1 to Q9), then each candidate (S-01 to S-123) with options and a recommendation.
+
+**Not changed.** The census, the map and the search names. Eras 7 to 9 are frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
+
+---
+
+## 2026-12-04 — The eras 7 to 9 sweep ruled (Mark)
+
+**Decided (Mark, 2026-12-04).** At the gate (https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh): "all recommended".
+
+**The cross-cutting rulings.**
+- Q1 (a): the 62 gap stories move into the census before new ones are added.
+- Q2: the German and Dutch churches of colonial America stand as a regional entry (a). The Native Christian communities start as a gap story on Natick, with lines in the neighbouring entries (b).
+- Q3 (a): a source pass comes before the entries the Library cannot yet support; the other wants go on the download queue.
+- Q4 (a): the religious orders after 1517 go under one change order.
+- Q5 (a): entries stop at the era line, with a successor entry per era; an item on the line goes to the era that holds its date.
+- Q6 (a): an entry or story may rest on one source that was opened and read, in the community's own voice or one-sided, with the limit said plainly. A study alone holds it.
+- Q7 (b): texts held only in their original language are used through our own English. Each rendering run needs Mark's approval first.
+- Q8 (a): the names of things the tree already tells are added to search in one batch. The Pilgrims wait for the entry that tells them.
+- Q9 (b): items named with no source held appear as a list per era on the method or data page.
+
+**The candidates.** Every recommendation on S-01 to S-123 is taken. For the Pilgrims (S-01) that is option (a): one entry for the Separatist line, from Browne through Scrooby, Amsterdam and Leiden to Plymouth, with the Massachusetts Bay churches left to the Puritanism entry and the Congregational candidate. Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`.
+
+**What follows.** The rulings are carried out as chunks E79-1 to E79-6 in `Build-Plan.md`. Eras 7 to 9 are frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet.
+
+---
+
+## 2026-12-04 — Dates may be general where the sources are unclear (Mark)
+
+**Decided (Mark, 2026-12-04).** "we dont have to have specific dates on things, if it is unclear then we say june of 1659, or use external sources to roughly place the time and be general (sometime during the late 1700s".
+
+**What follows.**
+- Where held sources differ on a day, the text gives what they agree on. Laval reached Quebec in June 1659.
+- Where no held source dates a thing, an outside source may place it roughly, and the text stays general: a decade, a part of a century, "the middle of the 1700s". The treaty behind the Seven Towns story is placed that way until a held text dates it.
+- An exact date still needs a source that was opened and read. A rough placing from an outside source is never sharpened into a year.
+- An item named with no source held may carry a rough period on the same footing, so a visitor can place it.
+- This sits beside "A date the old sources let us work out is given as 'about' that year" (2026-11-28), which stands.
+
+---
+
+## 2026-12-04 — An open source in any language is a primary source (Mark)
+
+**Decided (Mark, 2026-12-04).** "we consider any open source in any language as primary source. so make sure you are looking for non-english original sources from different regions".
+
+**What follows.** The Library batches for the eras 7 to 9 sweep search first for texts written in and by each region, in its own languages, and bring in the original beside any English translation. Each batch records which original-language texts it found, which it searched for and did not find, and where it looked. The rule is in `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md`. It carries forward the Library charter of 2026-11-10: "public domain in any language we can find it".
+- Added the same day (Mark): "or a german translation that is open source when english may not be". An open translation in any language is brought in where no open English edition exists. The record names its language and says it is a translation.

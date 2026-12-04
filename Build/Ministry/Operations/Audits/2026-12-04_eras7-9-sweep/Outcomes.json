@@ -1,0 +1,1126 @@
+{
+ "ruling": "all recommended",
+ "ruled_by": "Mark",
+ "date": "2026-12-04",
+ "gate": "https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh",
+ "cross_cutting": {
+  "Q1": "a",
+  "Q2": "a for S-22, b for S-23",
+  "Q3": "a",
+  "Q4": "a",
+  "Q5": "a",
+  "Q6": "a",
+  "Q7": "b",
+  "Q8": "a",
+  "Q9": "b"
+ },
+ "candidates": [
+  {
+   "id": "S-01",
+   "name": "The English Separatists and the Pilgrims: the deeper story than Plymouth Rock (Browne, Scrooby, Amsterdam, Leiden, Plymouth)",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One row for the Separatist line only, from Browne (1581-82) through Scrooby, Amsterdam and Leiden to Plymouth, to the 1640s, with the Bay churches left in `puritanism` and S-09 (EU EU7-03 a; end date still to be fixed). S-09 is then the neighbour that starts where this row ends.",
+   "recommendation_as_shown": "(a), the merge's lean, because Mark's entry names the Separatist line as the candidate; the wider row (b) answers his words \"the beginings of new england\" and is his to choose. No search name is offered for the Pilgrims until a row or story exists.",
+   "note": null
+  },
+  {
+   "id": "S-02",
+   "name": "The Church of Scotland and its separations after 1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One row per era for the whole Presbyterian story, the Free Church inside the era 9 row (WN).",
+   "recommendation_as_shown": "(a), WN's reason: the 1900 union and the reunion of 1929 make one life.",
+   "note": null
+  },
+  {
+   "id": "S-03",
+   "name": "Lutheran Orthodoxy and the Thirty Years' War in the German lands",
+   "kind": "Tradition",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) A row to 1650 only; 1650-1675 logged for the era 8 owner.",
+   "recommendation_as_shown": "(b), EU's reason: the era line at 1650; crossing it needs Mark's leave, as the Coptic row's did.",
+   "note": null
+  },
+  {
+   "id": "S-04",
+   "name": "The Reformed and Lutheran churches of Hungary and Transylvania, 1526-1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) An era 7 row, 1526-1650, beside the era 8 row.",
+   "recommendation_as_shown": "(a). (b) breaks the era line; (c) hides the larger churches inside the smaller.",
+   "note": null
+  },
+  {
+   "id": "S-05",
+   "name": "The Protestant churches of Poland-Lithuania, c. 1550-1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold and name the want (Consensus of Sandomir; Reformed synod acts of Little Poland).",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-06",
+   "name": "The Franciscans after 1517, with the Capuchin reform",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One set under one change order (Franciscans, Dominicans, later Benedictines and Augustinians).",
+   "recommendation_as_shown": "(a), EU's reason: the same ruling for all. Cross-cutting question 4 asks this once.",
+   "note": null
+  },
+  {
+   "id": "S-07",
+   "name": "The Dominicans after 1517 and the School of Salamanca",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) 1517, with 1300-1517 logged.",
+   "recommendation_as_shown": "(a), EU's reason: 1517 is inside the pass's window; the 1300-1517 stretch is an era 6 question outside it. See cross-cutting question 4.",
+   "note": null
+  },
+  {
+   "id": "S-08",
+   "name": "Latin Catholics of Portuguese India and Ceylon, 1510-1650 (Goa, the Paravar coast, Madurai)",
+   "kind": "Tradition",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Hold the row until a Goa or Tamil primary is read (AA's recommendation).",
+   "recommendation_as_shown": "(b), AA's reason: only one lens is read.",
+   "note": null
+  },
+  {
+   "id": "S-09",
+   "name": "The Congregational churches of New England after 1650 (the Pilgrims' churches included)",
+   "kind": "Tradition",
+   "ruled_option": "c",
+   "ruled_option_text": "(c) No row now; the era 7 pass decides.",
+   "recommendation_as_shown": "(c), NA's reason: the Separatist years are the distinct story; after 1650 they are not. See S-01.",
+   "note": null
+  },
+  {
+   "id": "S-10",
+   "name": "The Presbyterian churches of America, c. 1705 to 1906",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One row, c. 1705-1906, linked to the Scottish church row.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-11",
+   "name": "The Catholic Church in the United States, Maryland to the Baltimore councils",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) 1650, the era boundary, with Maryland before it in two sentences.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-12",
+   "name": "The Episcopal Church: Anglicans in the colonies and the United States",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One row, 1650-1906.",
+   "recommendation_as_shown": "(a), NA's reason: the Revolution changed the government, not the people.",
+   "note": null
+  },
+  {
+   "id": "S-13",
+   "name": "The Catholic Church in Canada after 1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) 1650, where New France ends.",
+   "recommendation_as_shown": "(a), so the tree reads without a gap.",
+   "note": null
+  },
+  {
+   "id": "S-14",
+   "name": "Ireland's churches, 1517-1906 (Catholic majority, Church of Ireland, Ulster Presbyterians)",
+   "kind": "Tradition",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Catholic Ireland rows, with the Church of Ireland and Ulster Presbyterians logged or told as separate rows (WN a; EU b is compatible).",
+   "recommendation_as_shown": "(b), the merge's lean, because WN gives a reason (rivers and sources differ) and EU's second option accepts it. Rule once for both eras.",
+   "note": null
+  },
+  {
+   "id": "S-15",
+   "name": "English and Welsh Catholics after 1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes, once the row exists.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-16",
+   "name": "German liberal Protestant theology, Schleiermacher to Harnack",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "c",
+   "ruled_option_text": "(c) Hold until the three [S] marks are opened and Mark rules on the floor question.",
+   "recommendation_as_shown": "(c), the merge's lean: the tradition test is not yet met. WN's own recommendation is (a).",
+   "note": null
+  },
+  {
+   "id": "S-17",
+   "name": "The Maronites, 1517-1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Now, on Naironus and the Roman record, with the thin middle stated.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-18",
+   "name": "The Waldensians after 1655",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Two rows, by the eras' own rule.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-19",
+   "name": "The Nordic state churches after 1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold until one Nordic own-voice text is vendored.",
+   "recommendation_as_shown": "(a), because the key texts were hunted and not found, so the want should be named.",
+   "note": null
+  },
+  {
+   "id": "S-20",
+   "name": "Welsh nonconformity after 1815, with the revival of 1904-05",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Inside the row.",
+   "recommendation_as_shown": "(a), because it is one chapter of the chapel tradition.",
+   "note": null
+  },
+  {
+   "id": "S-21",
+   "name": "The New Church (Swedenborgians) after 1815 (the break Open-Gaps 135 left uncovered)",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Enter an era 9 row in the floor-question register and add the scans to the wants list.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-22",
+   "name": "The German and Dutch Lutheran and Reformed churches of colonial America",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One row, \"The German and Dutch churches of colonial America\".",
+   "recommendation_as_shown": "(a). See cross-cutting question 2 for the regional-row test.",
+   "note": null
+  },
+  {
+   "id": "S-23",
+   "name": "Native Christian communities of eastern North America, 1651 to c. 1830",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One regional row.",
+   "recommendation_as_shown": "(a), but NA says (b) is the safer start. See cross-cutting question 2.",
+   "note": null
+  },
+  {
+   "id": "S-24",
+   "name": "The Syriac Orthodox Church (West Syriac), 1517-1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold for a source, with the Moses of Mardin lead logged.",
+   "recommendation_as_shown": "(a), on the sources: one V catalogue by a Maronite scholar and no Syriac or Arabic chronicle after 1369.",
+   "note": null
+  },
+  {
+   "id": "S-25",
+   "name": "The Catholics of Bosnia and the Ottoman Balkans, 1463-1650 (the friars of Bosna Argentina)",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Leave it (sources are one calendar).",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-26",
+   "name": "The Remonstrant Brotherhood after 1650",
+   "kind": "Tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold behind S-02 to S-21; it is small.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-27",
+   "name": "The French school of spirituality",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-28",
+   "name": "The Paraguay river missions to 1650: Franciscans first, then Jesuits (Mark's Iguazu lead, first half)",
+   "kind": "Story inside a tradition",
+   "ruled_option": "c",
+   "ruled_option_text": "(c) Hold the Franciscan half until a Franciscan source is held.",
+   "recommendation_as_shown": "(c) for the Franciscan half and (a) for the rest.",
+   "note": null
+  },
+  {
+   "id": "S-29",
+   "name": "The Seven Towns and the Guarani war (the treaty of 1750) (Mark's Iguazu lead, second half)",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Tell it now from Dobrizhoffer, the limit said plainly.",
+   "recommendation_as_shown": "(a). See cross-cutting question 6 (one-sided sources).",
+   "note": null
+  },
+  {
+   "id": "S-30",
+   "name": "The Scottish bishops consecrate Samuel Seabury, Aberdeen, 1784",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) As a named line in the Scottish rows (S-02).",
+   "recommendation_as_shown": "(a), WN's reason: its bishops were the nonjurors' heirs. Rule it once with S-02 and S-12.",
+   "note": null
+  },
+  {
+   "id": "S-31",
+   "name": "Galileo and the Roman Inquisition, 1616-1633",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A story inside VI.22.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-32",
+   "name": "The Heidelberg Catechism, 1563",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A story in VI.2.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-33",
+   "name": "Goncalo da Silveira and the Mutapa mission, 1560-1561",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Vendor Theal vol. 2 and add a story to the Jesuit row.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-34",
+   "name": "The Antinomian crisis in Massachusetts, 1636-38 (Anne Hutchinson)",
+   "kind": "Story inside a tradition",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) S-01, if its wider scope (b) is chosen.",
+   "recommendation_as_shown": "(b) if S-01 is made with the wider scope, else (a).",
+   "note": null
+  },
+  {
+   "id": "S-35",
+   "name": "Salem, 1692",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Wait for S-09.",
+   "recommendation_as_shown": "(a), it costs nothing to hold.",
+   "note": null
+  },
+  {
+   "id": "S-36",
+   "name": "Briggs and the heresy trial, 1891-1893: the story the tree already tells, and the part it does not",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A separate story on S-10 (once it has a row), told from the held defence of December 1892, linked to the era 10 story (NA's recommendation).",
+   "recommendation_as_shown": "(a), the merge's lean: the candidate stands for the hearing and the defence, the part the existing story does not tell.",
+   "note": null
+  },
+  {
+   "id": "S-37",
+   "name": "The Thomas Christians 1517-1599: Mar Abraham and the Chaldean bishops of Malabar",
+   "kind": "Story inside a tradition",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Add a story.",
+   "recommendation_as_shown": "(b), the least change to a frozen row.",
+   "note": null
+  },
+  {
+   "id": "S-38",
+   "name": "The Genevan mission to Guanabara Bay, 1556-58",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Story in the Reformed cities row.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-39",
+   "name": "The first Dutch Reformed church on Manhattan, 1628 (Michaelius)",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A story only.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-40",
+   "name": "Sahagun on the Mother of the Gods at Tepeyac",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) New Spain row.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-41",
+   "name": "The Shimabara rising, 1637-38",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Enter now, tagged Contested.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-42",
+   "name": "Kazan, Archbishop Gurii and the Volga mission, 1550s",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Add as a story.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-43",
+   "name": "Mikael of Sebaste and the first Armenian press, 1562-1565",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Add as a story on Ormanian, with the study's date stated.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-44",
+   "name": "The Welsh Bible, 1588",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A story in VI.4, region widened to England and Wales.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-45",
+   "name": "The convulsionnaires of Saint-Medard, Paris, 1727-1732",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Vendor Montgeron and write the line.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-46",
+   "name": "Njinga of Ndongo and Matamba and the Capuchin mission, 1622-1661",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Leave as is.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-47",
+   "name": "The Church of England in Virginia, 1607-1650",
+   "kind": "Story inside a tradition",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-48",
+   "name": "The Peace of Westphalia, 1648",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Gap story now.",
+   "recommendation_as_shown": "(a) now, moved to (b) if S-03 is ruled.",
+   "note": null
+  },
+  {
+   "id": "S-49",
+   "name": "Isaac Jogues between the Mohawks and the Dutch, 1642-44",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Gap story.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-50",
+   "name": "The Peasants' War of 1525 and the Twelve Articles",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Gap story.",
+   "recommendation_as_shown": "(a), because it is not one tradition's story.",
+   "note": null
+  },
+  {
+   "id": "S-51",
+   "name": "The Xi'an stele found again, 1625",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Gap story.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-52",
+   "name": "Italian evangelism and the Benefit of Christ, 1543",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Gap story.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-53",
+   "name": "The Jesuit at Plymouth, December 1650",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes, enter.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-54",
+   "name": "Virginia, 1667: baptism does not make a slave free",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes, with that said plainly.",
+   "recommendation_as_shown": "(a). See cross-cutting question 6.",
+   "note": null
+  },
+  {
+   "id": "S-55",
+   "name": "The Pueblo Revolt, 1680",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Wait.",
+   "recommendation_as_shown": "(a). See cross-cutting question 6.",
+   "note": null
+  },
+  {
+   "id": "S-56",
+   "name": "Henry Alline and the Nova Scotia New Lights",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) A gap story now.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-57",
+   "name": "Hans Egede and the Greenland mission, 1721",
+   "kind": "Gap story",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Wait for S-19 and tell it inside.",
+   "recommendation_as_shown": "(b).",
+   "note": null
+  },
+  {
+   "id": "S-58",
+   "name": "Manuel Matamoros and the Spanish Protestants, 1860-1863",
+   "kind": "Gap story",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-59",
+   "name": "Erasmus of Rotterdam",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Who only.",
+   "recommendation_as_shown": "(a), because the movement fails the uniqueness test.",
+   "note": null
+  },
+  {
+   "id": "S-60",
+   "name": "Bartolome de las Casas",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Who only.",
+   "recommendation_as_shown": "(a) now, (b) later.",
+   "note": null
+  },
+  {
+   "id": "S-61",
+   "name": "Roger Williams",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Within S-01, if its wider scope (b) is chosen.",
+   "recommendation_as_shown": "(a) if the wider S-01 is chosen, with the Baptists legacy line unchanged; otherwise (b).",
+   "note": null
+  },
+  {
+   "id": "S-62",
+   "name": "Marie de l'Incarnation (Ursuline of Quebec)",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) With S-13 (NA's recommendation; AA's \"after reading\" fits).",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-63",
+   "name": "Junipero Serra",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) With a row later.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-64",
+   "name": "John Eliot",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) No: hold for his own words.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-65",
+   "name": "Balthasar Hubmaier",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Admit him as a Who (the scan scores him WHO; four 1526-27 prints and an English life are held).",
+   "recommendation_as_shown": "(a), EU's recommendation: the source test is met by the held prints; the OCR needs a page-image check before any quote.",
+   "note": null
+  },
+  {
+   "id": "S-66",
+   "name": "Philip Neri and the Roman Oratory",
+   "kind": "Who",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) No; wait for a letter or second witness.",
+   "recommendation_as_shown": "(b) is EU's; the scan has since ruled (a). Mark may confirm.",
+   "note": null
+  },
+  {
+   "id": "S-67",
+   "name": "Martin Bucer",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) After a source.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-68",
+   "name": "Mary Ward and the English Ladies",
+   "kind": "Who",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold for a held source.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-69",
+   "name": "\"Great Awakening\", \"First Great Awakening\", \"Second Great Awakening\", \"Cane Ridge\" (search names)",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Add \"Great Awakening\" and \"First Great Awakening\" to the New England row; \"Second Great Awakening\" and \"Cane Ridge\" to the Camp Meetings row.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-70",
+   "name": "\"Covenanters\"",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) VI.5 now; re-point to the S-02 row for 1650 on, when it enters.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-71",
+   "name": "\"Chaldean Catholic Church\"",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-72",
+   "name": "\"Union of Uzhhorod, 1646\" (and a date to settle)",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Check the row against a second source before any change.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-73",
+   "name": "\"Walatta Petros\"",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-74",
+   "name": "\"Patriarch Theophanes of Jerusalem\" and the Orthodox hierarchy of 1620",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-75",
+   "name": "Vietnam 1615-1650 (Rhodes and the first mission), a row start-date question",
+   "kind": "Label or search name",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Keep and add a line.",
+   "recommendation_as_shown": "(b).",
+   "note": null
+  },
+  {
+   "id": "S-76",
+   "name": "\"John of Leiden\" (the Kingdom of Muenster)",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-77",
+   "name": "\"Defenestration of Prague, 1618\"",
+   "kind": "Label or search name",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Yes.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-78",
+   "name": "The Georgian Church, 1517-1650",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold for Brosset II.1.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-79",
+   "name": "Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold and name the want.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-80",
+   "name": "Ruthenian Orthodoxy before 1596: the brotherhoods and the Ostroh Bible",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-81",
+   "name": "Portuguese and friar missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-82",
+   "name": "Brazil and Dutch Brazil",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-83",
+   "name": "Maryland, the Catholic colony and the Act",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-84",
+   "name": "Black Catholics of Cartagena (Sandoval and Claver)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Group the \"Black Christians before 1770\" holds (S-54, S-84, S-85, S-91) under one source pass.",
+   "recommendation_as_shown": "(b).",
+   "note": null
+  },
+  {
+   "id": "S-85",
+   "name": "Palmares and the quilombos",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "b",
+   "ruled_option_text": "(b) Group with S-84.",
+   "recommendation_as_shown": "(b).",
+   "note": null
+  },
+  {
+   "id": "S-86",
+   "name": "Taki Onqoy and the Andean revival",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-87",
+   "name": "The Franciscan missions of Spanish Florida and New Mexico",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) One hold, three wants.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-88",
+   "name": "The Caribbean before 1815",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-89",
+   "name": "Japanese lay confraternities (the konfuraria) and the catechists",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-90",
+   "name": "The Spanish Protestants and the Bible of the Bear",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-91",
+   "name": "The Black confraternities of Lisbon and Seville",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold here.",
+   "recommendation_as_shown": "(a); group with S-84 and S-85 (see S-84).",
+   "note": null
+  },
+  {
+   "id": "S-92",
+   "name": "The radical sects of the English Revolution",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) The era 8 owner.",
+   "recommendation_as_shown": "(a); the hand-off is still open.",
+   "note": null
+  },
+  {
+   "id": "S-93",
+   "name": "Eastern Christians in North America before 1906",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-94",
+   "name": "French Louisiana and the Illinois country, 1699-1803 [S]",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-95",
+   "name": "The Cherokee: Moravian and Presbyterian missions, Worcester, the Removal",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-96",
+   "name": "The Middle and Southern colonies' awakening (Log College, Davies, the Separate Baptists at Sandy Creek)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-97",
+   "name": "A regional row of British North America after 1763 (Loyalists, Black Loyalists, Methodists of Upper Canada, the Kirk)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Hold.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-98",
+   "name": "The Doukhobors' move to Canada",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Name it with its want and wait for a source.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-99",
+   "name": "Catholic Spain and Portugal at home, 1650-1906",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": "a",
+   "ruled_option_text": "(a) Put the want on the wants list.",
+   "recommendation_as_shown": "(a).",
+   "note": null
+  },
+  {
+   "id": "S-100",
+   "name": "The Dutch Reformed Church after 1650",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-101",
+   "name": "The Labadists and Jean de Labadie",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-102",
+   "name": "The Swiss Reformed churches",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-103",
+   "name": "The Church of Ireland and the Ulster Presbyterians (with the Orange Order)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-104",
+   "name": "The nineteenth-century Catholic congregations (Salesians and others)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-105",
+   "name": "The Prussian Union",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-106",
+   "name": "Sir Thomas More and John Fisher",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-107",
+   "name": "The Dissolution of the monasteries and the Pilgrimage of Grace",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-108",
+   "name": "William Laud, the Caroline divines, Lancelot Andrewes and John Donne",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-109",
+   "name": "Jenny Geddes and the Prayer Book riot",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-110",
+   "name": "The Venetian Interdict (with Paolo Sarpi)",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-111",
+   "name": "Giordano Bruno",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-112",
+   "name": "The Spanish Armada",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-113",
+   "name": "Moriscos and conversos in Spain",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-114",
+   "name": "Rosicrucians and Paracelsus",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-115",
+   "name": "Primoz Trubar, Slovene and Croatian Protestant books",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-116",
+   "name": "The Codex Alexandrinus",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-117",
+   "name": "The Armenians of India",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-118",
+   "name": "Orthodoxy in Siberia",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-119",
+   "name": "Kateri Tekakwitha",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-120",
+   "name": "The Acadians",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-121",
+   "name": "Inca Garcilaso de la Vega",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-122",
+   "name": "Soren Kierkegaard",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  },
+  {
+   "id": "S-123",
+   "name": "N. F. S. Grundtvig",
+   "kind": "Hold (named, no source held yet)",
+   "ruled_option": null,
+   "ruled_option_text": null,
+   "recommendation_as_shown": null,
+   "note": "No question was put for this item; it stands as named, with no source held yet."
+  }
+ ]
+}
