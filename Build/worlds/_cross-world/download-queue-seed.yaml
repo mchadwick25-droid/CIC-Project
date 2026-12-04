@@ -34816,3 +34816,14 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: pfleiderer_development-of-theology-in-germany-since-kant_smith1890.txt
+  - title: 'Søren Kierkegaards Samlede Værker, XIV. Bind (Bladartikler 1854-55, Øieblikket Nr. 1-10)'
+    author: 'Søren Kierkegaard; A. B. Drachmann, J. L. Heiberg, H. O. Lange (eds.)'
+    translator: ''
+    year: '1906'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: Kierkegaard''s own attack on the Danish state church of 1854-55, in Danish, from the first collected edition.'
+    url: https://archive.org/details/srenkierkegaard00kiergoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt
