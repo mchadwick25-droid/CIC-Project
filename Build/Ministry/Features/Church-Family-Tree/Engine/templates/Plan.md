@@ -27,7 +27,7 @@ Kind: · Parts: <n> of a top of <n>
 
 **Opening** (the moment, with rows):
 
-**Quotes** (two or three, each with its job):
+**Quotes** (each with its job):
 
 **Ending** (with rows):
 

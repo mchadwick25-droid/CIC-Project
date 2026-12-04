@@ -1,48 +1,49 @@
 # The brief engine
 
-How every narrated brief on the Church Family Tree is made and checked. Each file has one job, and each rule has one home.
+How every narrated brief on the Church Family Tree is made and checked. Each file has one job. Each rule has one home.
 
 ## The files
 
 | File | Its job | Read by |
 |---|---|---|
 | `Foundation.md` | The witness rule, what a brief is, who it is for | Every hand |
-| `standard/rigor.md`, `craft.md`, `accessibility.md` | How a brief is written | The author, the checks |
+| `standard/` | How a brief is written | The author, the checks |
 | `Focus.md` | Whose story a brief tells, and what sets its weight | Research, the author, the source check |
 | `Length.md` | What goes in, where the rest goes, parts and tops | Research, the author |
-| `Bar.md` | The one list of what blocks | Every check |
-| `steps/` | One page for each step | The hand that runs it |
-| `templates/` | The blank research file, plan, evidence record and card handover | Whoever fills them |
-| `models/<kind>/` | Two or three approved briefs of a kind, one of them a thin record, each with its plan and evidence record | The author |
-| `judged/` | The judged set: briefs Mark has judged, good and failed, with his verdicts | Whoever changes the engine |
-| `checks/` | The scripts that count, and that build Mark's pages | The coordinator, the author |
+| `Bar.md` | The one list of what blocks | The author, every check |
+| `steps/` | One page for each step; `coordinator.md` gives their order | The hand that runs it |
+| `templates/` | The blank forms | Whoever fills them |
+| `checks/` | The scripts that count and build Mark's pages | The coordinator, the author |
+| `models/<kind>/` | The approved briefs of a kind (`steps/batch.md`) | The author |
+| `judged/` | The briefs Mark has judged (`steps/judged-set.md`) | The coordinator |
+| `work/` | Each brief in the making, the waiting list, the lessons list | Every hand |
+
+## Paths
+
+A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` or `Build/` starts at the repo root. Every other path starts at this folder. Run this folder's scripts here, and the repo's tools from the repo root.
 
 ## Where each topic lives
 
 | Topic | File |
 |---|---|
-| Witness; the readers; the six seats; the test | `Foundation.md` |
-| Old and modern sources; dates; naming a witness; the size of a claim; quotes | `standard/rigor.md` |
-| The narrator; explaining; names; opening, order and ending; tells | `standard/craft.md` |
-| Words; sentences; paragraphs; reading level; talking down | `standard/accessibility.md` |
+| Witness; the two readers; the six seats; the test | `Foundation.md` |
+| Old and modern sources; dates; the size of a claim; quotes; the evidence record | `standard/rigor.md` |
+| When a source is named aloud | `standard/witness-aloud.md` |
+| The narrator; their own voice; explaining; names; tells | `standard/craft.md` |
+| Opening, order and ending; parts; sentences; paragraphs; the screen | `standard/telling.md` |
+| Words; today's English; reading level; talking down | `standard/accessibility.md` |
 | The center; weights; the whole record; each kind's row; eras and rivers | `Focus.md` |
 | Homes; the part; tops; the waiting list | `Length.md` |
-| Order of work; who runs what; passing; rounds; proving and running; a batch | `steps/coordinator.md` |
-
-## The judged set
-
-Every check must reach Mark's verdicts on the judged set. It is run again after every change to the engine. A check that cannot reach them is changed or dropped. The writer never sees a failed brief.
 
 ## Changing the engine
 
-1. Find the topic's one file. Rewrite the line the change touches. Add a line only where none covers it.
-2. No file restates another.
-3. Run `python checks/check_pages.py`. A page over its limit fails: tighten or remove something to make room. Only Mark changes a limit.
-4. Run the judged set. If the checks no longer reach Mark's verdicts, undo the change.
-5. The pages carry no history. The reason, and Mark's words, go in `../Decision-Log.md`, naming the file.
-6. Nothing changes during a batch.
-7. When a test fails, change the design. Never add a line to patch it.
+1. Find the topic's one file and rewrite the line the change touches. No file restates another.
+2. Run `python checks/check_pages.py`. A page over its limit fails.
+3. Run the judged set (`steps/judged-set.md`). If the checks no longer reach Mark's verdicts, undo the change.
+4. The pages carry no history. The reason and Mark's words go in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, naming the file.
+5. Nothing changes during a batch.
+6. When a test fails, change the design. Never patch it with a line.
 
 ## Limits
 
-`README.md` 500 words. `Foundation.md` 300. Each standard page 650. `Focus.md` 550. `Length.md` 450. `Bar.md` 950. Each step 620. The templates and scripts have none.
+`README.md` 400 words. `Foundation.md`, `Focus.md`, `Length.md` and each page in `standard/` 600. Each step 400. `Bar.md` 1,100. Only Mark changes a limit.

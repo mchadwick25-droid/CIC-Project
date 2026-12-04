@@ -1,17 +1,19 @@
-"""Build the page Mark sees for one brief, or for a batch, from the files alone.
+"""Build the pages Mark sees, from the files alone (steps/batch.md, Mark's pages).
 
     python checks/build_page.py <out.html> <brief folder> [<brief folder> ...]
+    python checks/build_page.py --trend <out.html> <work folder>
 
-Every word on the page is copied from a file in the brief's folder or printed
-by `check_brief.py`. The page adds headings and nothing else.
+Every word on a brief's page is copied from a file in the brief's folder or
+printed by `check_brief.py`. The trend page is counted from each `Record.json`.
+The pages add headings and nothing else.
 """
 from __future__ import annotations
 
 import html
-import io
+import json
 import re
 import sys
-from contextlib import redirect_stdout
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -24,7 +26,6 @@ FILES = [
     ("The evidence record", "Evidence.md"),
     ("The recheck of the mend", "Recheck.md"),
     ("The card check", "Final_Check.md"),
-    ("Usage", "Usage.md"),
 ]
 STYLE = (
     "body{font-family:system-ui,sans-serif;line-height:1.55;max-width:900px;margin:0 auto;padding:24px}"
@@ -72,13 +73,18 @@ def section(title: str, body: str, opened: bool = False) -> str:
 
 def brief_block(folder: Path) -> str:
     slug = folder.name
-    counted = io.StringIO()
-    with redirect_stdout(counted):
-        check_brief.main(["check_brief", str(folder)])
+    counted = "\n".join(check_brief.run(folder)[1])
     text = (folder / f"{slug}.brief.txt").read_text(encoding="utf-8")
     paragraphs = "".join(f"<p>{html.escape(p.strip())}</p>" for p in re.split(r"\n\s*\n", text) if p.strip())
-    parts = [f"<h2>{html.escape(slug)}</h2>", section("The brief", f'<div class="brief">{paragraphs}</div>', True)]
-    parts.append(section("The counts", f"<pre>{html.escape(counted.getvalue())}</pre>", True))
+    parts = [f"<h2>{html.escape(slug)}</h2>"]
+    questions = folder / "Open-Questions.md"
+    if questions.exists():
+        parts.append(section("Open questions", markdown(questions.read_text(encoding="utf-8")), True))
+    parts += [section("The brief", f'<div class="brief">{paragraphs}</div>', True)]
+    parts.append(section("The counts", f"<pre>{html.escape(counted)}</pre>", True))
+    record = folder / "Record.json"
+    if record.exists():
+        parts.append(section("Rounds and usage", f"<pre>{html.escape(record.read_text(encoding='utf-8'))}</pre>"))
     for title, name in FILES:
         path = folder / name
         if path.exists():
@@ -89,17 +95,40 @@ def brief_block(folder: Path) -> str:
     return "\n".join(parts)
 
 
-def build(folders: list[Path]) -> str:
-    body = "\n<hr>\n".join(brief_block(folder) for folder in folders)
-    title = folders[0].name if len(folders) == 1 else f"Batch of {len(folders)} briefs"
+def page(title: str, body: str) -> str:
     return (
         f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         f"<title>{html.escape(title)}</title><style>{STYLE}</style></head><body><h1>{html.escape(title)}</h1>\n{body}\n</body></html>\n"
     )
 
 
+def build(folders: list[Path]) -> str:
+    body = "\n<hr>\n".join(brief_block(folder) for folder in folders)
+    return page(folders[0].name if len(folders) == 1 else f"Batch of {len(folders)} briefs", body)
+
+
+def trend(work: Path) -> str:
+    """One row for each kind, counted from every `Record.json` under `work`."""
+    kinds: dict[str, list[dict]] = {}
+    for path in sorted(work.glob("*/Record.json")):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        kinds.setdefault(record["kind"], []).append(record)
+    head = ["Kind", "Briefs", "1 part", "2 parts", "3 parts or more", "Rounds used, in all", "Released", "To Mark", "Pulled back", "Usage, in all"]
+    rows = []
+    for kind, records in sorted(kinds.items()):
+        parts = Counter(min(r["parts"], 3) for r in records if r["parts"])
+        outcome = Counter(r["outcome"] for r in records)
+        rows.append([kind, len(records), parts[1], parts[2], parts[3], sum(len(r["rounds"]) for r in records),
+                     outcome["released"], outcome["exception"], outcome["pulled-back"], sum(sum(r["usage"].values()) for r in records)])
+    cells = "".join("<tr>" + "".join(f"<td>{html.escape(str(c))}</td>" for c in row) + "</tr>" for row in [head] + rows)
+    return page("Trend", f'<div class="scroll"><table>{cells}</table></div>')
+
+
 def main(argv: list[str]) -> int:
-    if len(argv) < 3:
+    if len(argv) == 4 and argv[1] == "--trend":
+        Path(argv[2]).write_text(trend(Path(argv[3])), encoding="utf-8")
+        return 0
+    if len(argv) < 3 or argv[1].startswith("--"):
         print(__doc__)
         return 2
     Path(argv[1]).write_text(build([Path(a) for a in argv[2:]]), encoding="utf-8")

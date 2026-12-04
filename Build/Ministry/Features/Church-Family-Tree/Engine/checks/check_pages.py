@@ -5,13 +5,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIMITS = {
-    "README.md": 500,
-    "Foundation.md": 300,
-    "standard": 650,
-    "Focus.md": 550,
-    "Length.md": 450,
-    "Bar.md": 950,
-    "steps": 620,
+    "README.md": 400,
+    "Foundation.md": 600,
+    "standard": 600,
+    "Focus.md": 600,
+    "Length.md": 600,
+    "Bar.md": 1100,
+    "steps": 400,
 }
 
 

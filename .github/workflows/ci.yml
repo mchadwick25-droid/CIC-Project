@@ -546,7 +546,10 @@ jobs:
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
             /Build/Ministry/Features/Church-Family-Tree/Engine/
-            /engine/m7/readability.py
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
             /Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5

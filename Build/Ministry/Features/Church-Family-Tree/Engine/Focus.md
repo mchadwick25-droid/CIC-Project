@@ -4,7 +4,7 @@ The aim: they tell their story, so a listener has a feel for who they are.
 
 ## The people are the subject
 
-The sentences are about the people, not about the writers who recorded them. A brief is never a tour of documents or a run of witnesses, one to a paragraph. The place and time in a sentence carry the limit of its claim (`standard/rigor.md`, The size of a claim). The witness goes to the evidence record.
+The sentences are about the people, not about the writers who recorded them. A brief is never a tour of documents or a run of witnesses, one to a paragraph. The place and time in a sentence carry the limit of its claim (`standard/rigor.md`). The witness goes to the evidence record.
 
 ## Their own weight, in their own words
 

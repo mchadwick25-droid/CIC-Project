@@ -30,8 +30,8 @@ Every brief of every kind is one or more parts. A part runs up to about 3:30, wh
 | Era | 1 | 2 |
 | River | 10 | 10 |
 
-Inside its top, the plan sets the number of parts. A plan that needs more than its top goes to Mark with the reason.
+Inside its top, the plan sets the number of parts. A plan that needs more than its top goes to Mark with the reason. That is the only length question he sees.
 
 ## The waiting list
 
-A piece whose home does not exist yet still gets its one clause in the brief. The piece goes on `../Briefs/Waiting-List.md`, with the source lines that hold it and the briefs that point to it. A happening that belongs on an existing entry's card joins the stories to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.
+A piece whose home does not exist yet still gets its one clause in the brief. The piece goes on `Briefs/Waiting-List.md`, with the source lines that hold it and the briefs that point to it. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.

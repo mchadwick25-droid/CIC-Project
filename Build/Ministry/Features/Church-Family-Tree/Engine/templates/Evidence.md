@@ -2,8 +2,8 @@
 
 One line for each sentence of the brief, in order.
 
-| Part | # | Sentence opens | Rows | File and lines | Place and time of the source | Witness named aloud? Why |
-|---|---|---|---|---|---|---|
+| Part | Paragraph | Sentence | Sentence opens | Rows | File and lines | Place and time of the source | Witness named aloud? Why |
+|---|---|---|---|---|---|---|---|
 
 ## Quotes
 
@@ -12,10 +12,10 @@ One line for each sentence of the brief, in order.
 
 ## Changed in the mend
 
-| Part | # | Before | After | Finding it answers, with its bar number | Rows |
-|---|---|---|---|---|---|
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
 
-## Findings not taken
+## Disputed
 
-| Finding | Why the sentence stands |
+| Finding, with its bar number | Why you think it wrong |
 |---|---|
