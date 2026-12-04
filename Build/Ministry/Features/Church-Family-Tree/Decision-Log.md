@@ -7037,3 +7037,11 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 - A way in needs somewhere true to land. Where no entry or story yet tells the thing, as with the Pilgrims, the name waits on Mark's ruling on the candidate that would tell it.
 
 **Not changed.** The census, the map and the search names. This is direction for the merged record and the gate.
+
+---
+
+## 2026-12-04 — The Pilgrims: more than Plymouth Rock (Mark)
+
+**Said (Mark, 2026-12-04).** "for the pilgrims, there is a deeper story than plimith rock, and the beginings of new england".
+
+**What follows.** The Pilgrims come to Mark's gate as the Separatist candidate of the era 7 Europe pass (EU7-03): the line from Robert Browne's separation of 1581 to 1582, through the Scrooby church and the Leiden years, to Plymouth. They do not come as a search name pointing at the Puritanism entry. The Library holds none of the line's own main texts (Bradford's history, Robinson, Browne); the passes read Bradford and Browne online. Those go on the wanted list before any entry is drafted. Nothing is ruled yet; the candidate is Mark's to admit.
