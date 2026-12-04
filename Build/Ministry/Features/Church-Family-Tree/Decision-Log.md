@@ -7200,3 +7200,16 @@ All of it was read from search summaries, not from the papers.
 
 **Not changed.** The rest of "A story told in parts", `Brief-Kit/Kit.md`, the bar, the role prompts and the tools. Batch 16 is not touched from here: it takes up the new size on Mark's word to it.
 
+## 2026-12-04 — Brief kit change order: how the readers are given a story in parts (Mark)
+
+Batch 16, the Scattered Households in parts, stopped at the brief review: `Brief-Kit/checks/build_set.py` read only the joined draft, so the readers' packets held one text with no part titles or breaks, and no reader could judge a part by itself as `Brief-Kit/kinds/tradition.md` requires (the batch's Open-Gaps note, "Batch 16 in parts: restart ruled, and the grade's set tool cannot present parts", on its branch).
+
+**His rulings, in his words:**
+
+1. How the parts are heard. Asked which way the readers should be given the parts (one packet with the parts marked; each part as its own piece; or no tool change), Mark said: "the are indipendent starts, but one leads to the next so if they listen to all 3 then they get the full story". Read here as: each part is heard by itself by a listener who has heard nothing else, and the three are heard in order as the whole.
+2. The opening of a later part. Mark said: "there needs to be a bridge introduction in 2 and 3". Shown three ways to do it (two or three sentences in the part's text; the kit's one sentence that says the essence again; a bridge spoken before the part), he ruled: "follow the kit". So the kit's line stands unchanged: a later part opens with one sentence that says the essence again, with who, where and when.
+
+**What changed.** `Brief-Kit/checks/build_set.py`: for a story with part files it checks that the draft is its parts in order, reads the titles from `{SLUG}.titles.txt`, gives the scan and listener packets the parts in order under their titles, writes one packet for each part alone, and lists the parts in `Set.json`. Two tests added. `Brief-Kit/kinds/tradition.md`: the titles file is named, and one line says how each part is heard by itself at the brief review. A story not in parts is handled as before.
+
+**Not changed.** `Kit.md`, the role prompts, the bar, `merge.py`, `grade.py` and `grade_whole.py`. The grade scores the read of the whole; a fault found in a part heard alone reaches the brief through the review's blocking findings. The design of the three extra listeners and where their reads go was put to Mark in chat and is the builder's reading of ruling 1; he did not rule on those details in his own words.
+

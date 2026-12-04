@@ -106,3 +106,46 @@ def test_no_batch_and_no_draft_stop_the_run(bs, tmp_path):
     os.makedirs(tmp_path / 'lactantius')
     with pytest.raises(SystemExit, match='no draft'):
         bs.main([str(tmp_path / 'grade-batch-1'), str(tmp_path / 'lactantius')])
+
+
+def in_parts(tmp_path, titles='At the table\nBefore the governor\n'):
+    folder = tmp_path / 'a-tradition'
+    os.makedirs(folder)
+    one, two = 'They met at dawn. They shared bread.', 'A governor questioned them. They held on.'
+    (folder / 'a-tradition.part1.txt').write_text(one + '\n', encoding='utf-8')
+    (folder / 'a-tradition.part2.txt').write_text(two + '\n', encoding='utf-8')
+    (folder / 'a-tradition.brief.txt').write_text(one + '\n\n' + two + '\n', encoding='utf-8')
+    if titles:
+        (folder / 'a-tradition.titles.txt').write_text(titles, encoding='utf-8')
+    return folder, one, two
+
+
+def test_a_story_in_parts_is_given_whole_and_part_by_part(bs, tmp_path):
+    folder, one, two = in_parts(tmp_path)
+    grade = tmp_path / 'grade-batch-9'
+    bs.main([str(grade), str(folder), '--kind', 'a-tradition=tradition'])
+    (r,) = json.load(open(grade / 'Set.json', encoding='utf-8'))
+    assert r['words'] == 14 and r['parts'] == [{'title': 'At the table', 'words': 7},
+                                               {'title': 'Before the governor', 'words': 7}]
+    whole = f'Part 1: At the table\n\n{one}\n\nPart 2: Before the governor\n\n{two}\n'
+    assert body(grade / 'packets' / 'S01.md') == f'\n## tree/a-tradition\n\nA tradition\n\n{whole}'
+    assert body(grade / 'packets' / 'L01.md') == f'\n## a-tradition\n\nA tradition\n\n{whole}'
+    assert body(grade / 'packets' / 'P01.md') == f'\n## a-tradition.part1\n\nA tradition\n\nAt the table\n\n{one}\n'
+    assert body(grade / 'packets' / 'P02.md') == f'\n## a-tradition.part2\n\nA tradition\n\nBefore the governor\n\n{two}\n'
+    assert not os.path.exists(grade / 'packets' / 'P03.md')
+
+
+def test_parts_that_do_not_match_their_draft_or_titles_stop_the_run(bs, tmp_path):
+    folder, one, two = in_parts(tmp_path, titles=None)
+    run = [str(tmp_path / 'grade-batch-9'), str(folder), '--kind', 'a-tradition=tradition']
+    with pytest.raises(SystemExit, match='no a-tradition.titles.txt'):
+        bs.main(run)
+    (folder / 'a-tradition.titles.txt').write_text('At the table\n', encoding='utf-8')
+    with pytest.raises(SystemExit, match='1 titles in a-tradition.titles.txt for 2 parts'):
+        bs.main(run)
+    (folder / 'a-tradition.brief.txt').write_text(one + '\n', encoding='utf-8')
+    with pytest.raises(SystemExit, match='not its parts in order'):
+        bs.main(run)
+    os.remove(folder / 'a-tradition.part2.txt')
+    with pytest.raises(SystemExit, match='two or three parts'):
+        bs.main(run)
