@@ -9,7 +9,7 @@ Group F has 48 items (S-16, S-27, S-78 to S-123). Before any search the batch ch
 - Already served by batches 1 to 4: S-16 and S-99 (batch 3), S-27, S-90, S-91, S-92 (batch 4), S-83 and S-87 (batch 1), S-103 (batch 3, with S-14). Batch 3 had also brought in four Danish files for S-122 and S-123 (Samlede Værker vol. XIV, Kjerlighedens Gjerninger, Synspunktet, and Grundtvig's Sang-Værk vol. I); this batch adds to them.
 - Claimed by batch 5: S-78, S-79, S-80, S-81, S-115, S-116.
 - Claimed by batch 6: S-82, S-84, S-85, S-86, S-88, S-89, S-117, S-121.
-- Taken by this batch (25 items): S-93, S-94, S-95, S-96, S-97, S-98, S-100, S-101, S-102, S-104, S-105, S-106, S-107, S-108, S-109, S-110, S-111, S-112, S-113, S-114, S-118, S-119, S-120, S-122, S-123. S-94 and S-119 were already partly served by the held Thwaites (vols. 1-71) and the 1767 Code noir; S-120 by Akins (1869) and Casgrain's Pèlerinage (1887); S-98 by Bonch-Bruevich's Zhivotnaia kniga (1909); S-97 by Rippon's Baptist Annual Register (David George's account).
+- Taken by this batch (25 items): S-93, S-94, S-95, S-96, S-97, S-98, S-100, S-101, S-102, S-104, S-105, S-106, S-107, S-108, S-109, S-110, S-111, S-112, S-113, S-114, S-118, S-119, S-120, S-122, S-123. S-94 and S-119 were already partly served by the held Thwaites (vols. 1-71) and the 1767 Code noir; S-120 by Akins (1869) and Casgrain's Pèlerinage (1887); S-98 by Bonch-Bruevich's Zhivotnaia kniga (1909); S-95 by Boudinot's Address (1826) and the Cherokee Constitution (1828), brought in by the batch 2 follow-up while this batch searched (this batch's pick of the Address was the same scan and was not vendored again); S-97 by Rippon's Baptist Annual Register (David George's account).
 
 ## How it ran
 

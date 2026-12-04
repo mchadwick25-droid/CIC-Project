@@ -2438,7 +2438,7 @@ Every file above in Latin, German, Low German, French, Italian, Spanish, Irish (
 
 ## Eras 7 to 9 sweep, batch 7 (2026-12-04): group F, the items named with no source held
 
-111 files, 14,751,756 words (counted on the host text kept), 100.8 MB added to `cic/texts/` (3,806 MB after the batch, 93% of the 4 GB planning trigger). Search record: `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch7/Search_Log.md`, with the queries and hosts for every item not found.
+110 files, 14,747,204 words (counted on the host text kept), 100.8 MB added to `cic/texts/` (3,806 MB after the batch, 93% of the 4 GB planning trigger). Search record: `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch7/Search_Log.md`, with the queries and hosts for every item not found.
 
 Group F has 48 items. Nine were already served by batches 1 to 4 (S-16, S-27, S-83, S-87, S-90, S-91, S-92, S-99, S-103); batch 5 claims S-78 to S-81, S-115 and S-116, and batch 6 claims S-82, S-84 to S-86, S-88, S-89, S-117 and S-121, so this batch did not search them. It took the other 25. Four were partly served by texts already held, and this batch adds to them: S-94 and S-119 (Thwaites vols. 1-71 and the Louisiana Code noir of 1724 inside the 1767 Code noir collection), S-120 (Akins 1869, Casgrain's Pèlerinage 1887), S-98 (Bonch-Bruevich's Zhivotnaia kniga 1909), S-97 (David George's account in Rippon's Baptist Annual Register), and S-122 and S-123 (four Danish files brought in by batch 3).
 
@@ -2463,7 +2463,7 @@ Every year below was read on the title page, in the OCR or on the page image, ex
 
 | file | year | language | words | shelf |
 |---|---|---|---|---|
-| `boudinot-elias_address-to-the-whites_1826.txt` | 1826 | eng | 4,552 | no shelf |
+| `boudinot-elias_address-to-the-whites_1826.txt` | 1826 | eng | 4,552 | brought in by the batch 2 follow-up for S-23 and S-95 (with the Cherokee Constitution of 1828); this batch's pick was the same scan and was not vendored again |
 | `evarts-jeremiah_essays-on-the-present-crisis-william-penn_1829.txt` | 1829 | eng | 70,066 | no shelf |
 | `us-supreme-court_worcester-v-georgia-opinion_1832.txt` | 1832 | eng | 27,058 | no shelf |
 | `anderson-rufus_memoir-of-catharine-brown_1825.txt` | 1825 | eng | 34,699 | no shelf |
