@@ -7084,3 +7084,24 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 **At the gate.** https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh — nine cross-cutting questions (Q1 to Q9), then each candidate (S-01 to S-123) with options and a recommendation.
 
 **Not changed.** The census, the map and the search names. Eras 7 to 9 are frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
+
+---
+
+## 2026-12-04 — The eras 7 to 9 sweep ruled (Mark)
+
+**Decided (Mark, 2026-12-04).** At the gate (https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh): "all recommended".
+
+**The cross-cutting rulings.**
+- Q1 (a): the 62 gap stories move into the census before new ones are added.
+- Q2: the German and Dutch churches of colonial America stand as a regional entry (a). The Native Christian communities start as a gap story on Natick, with lines in the neighbouring entries (b).
+- Q3 (a): a source pass comes before the entries the Library cannot yet support; the other wants go on the download queue.
+- Q4 (a): the religious orders after 1517 go under one change order.
+- Q5 (a): entries stop at the era line, with a successor entry per era; an item on the line goes to the era that holds its date.
+- Q6 (a): an entry or story may rest on one source that was opened and read, in the community's own voice or one-sided, with the limit said plainly. A study alone holds it.
+- Q7 (b): texts held only in their original language are used through our own English. Each rendering run needs Mark's approval first.
+- Q8 (a): the names of things the tree already tells are added to search in one batch. The Pilgrims wait for the entry that tells them.
+- Q9 (b): items named with no source held appear as a list per era on the method or data page.
+
+**The candidates.** Every recommendation on S-01 to S-123 is taken. For the Pilgrims (S-01) that is option (a): one entry for the Separatist line, from Browne through Scrooby, Amsterdam and Leiden to Plymouth, with the Massachusetts Bay churches left to the Puritanism entry and the Congregational candidate. Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`.
+
+**What follows.** The rulings are carried out as chunks E79-1 to E79-6 in `Build-Plan.md`. Eras 7 to 9 are frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet.
