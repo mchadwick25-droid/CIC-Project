@@ -17,8 +17,8 @@ Ruling 7, in his words: "1, the scattered households first, then a thin-record t
 |---|---|
 | 0 Slate | Done 2026-12-04. Census edges for the entry: continued as `roman-church-third-century`; argued against `montanism-the-new-prophecy`, `marcion-marcionism`, `valentinian-and-other-gnostic-christianities`. No census change or overlap to rule on. |
 | 1 Research (source sheet, outline) | Done 2026-12-04; heart under the 675-word line, no ruling needed |
-| 2 Outline check, fix pass | Check: FIX, 5 blocking. Fix pass: 8 applied verbatim, 5 worded by hand, 1 BLOCKING not applied (length, about 800 words against the 675 line). STOPPED for Mark. See `Fixes.md`. |
-| 3 Write | |
+| 2 Outline check, fix pass | Check: FIX, 5 blocking. Fix pass: 8 applied verbatim, 5 worded by hand, 1 BLOCKING not applied (length, about 800 words against the 675 line). Stopped for Mark; ruled (below). See `Fixes.md`. |
+| 3 Write | Next, in a fresh session, to the ruled length |
 | 4 Brief review | |
 | 5 Card | |
 | 6 Final check, grade, blind comparison | |
@@ -30,6 +30,8 @@ Ruling 7, in his words: "1, the scattered households first, then a thin-record t
 Open-Gaps 492 and 493 (`Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md`): (c) whether the old sources for these generations show the household and a shared table; (d) the listener page's description of a story, Mark's to rule on, not changed here; (b) "one line of thought told through moments" is unproven until this story passes.
 
 ## Rulings and spend
+
+- Length, this story only. Mark's reply to the options (allow about 800 words, about 5.5 minutes; send the outline back for more cuts; raise the kit's line by change order): "1" (chat, 2026-12-04). So about 800 words is the approved length for this story; the kit's tradition line stays 675. The outline's Cut first list is empty, so there is nothing ranked to cut; the writer takes what the outline holds.
 
 - No metered model spend and no recording without Mark's approval by name, with a cap.
 - Whether this brief is frozen as the tradition model is Mark's separate ruling, not part of release.
