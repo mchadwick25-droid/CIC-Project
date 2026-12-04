@@ -30,7 +30,7 @@ Read the brief and `Evidence.md`. Write `Source-Check.md`.
 1. Render each quote into today's English yourself, from its original-language line, or from the printed wording where no original is held. Only then read the brief's rendering, and compare the two. Keep your rendering in the report.
 2. Test every sentence against bar 1 to 9, 15, 18, 22 and 25.
 3. Test the brief as a whole against bar 27, 28 and 29.
-4. For each sentence past 25 words that `checks/check_brief.py` lists, say whether it carries a chain of events or should be recast. A sentence to recast is a bar 20 finding.
+4. Run `python checks/check_brief.py work/<slug>`. For each sentence past 25 words it lists, say whether it carries a chain of events or should be recast, and for each long paragraph, whether it holds one idea. A sentence or paragraph to recast is a bar 20 finding.
 
 ## On a mend
 

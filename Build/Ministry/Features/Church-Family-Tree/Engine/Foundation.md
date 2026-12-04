@@ -29,4 +29,4 @@ Rigor, craft and accessibility. None is traded for another, and none for speed o
 
 ## Behind every brief
 
-An evidence record ties each sentence to the source lines it stands on. The audio tells the story, and the card carries the rest (`Length.md`).
+Its evidence record (`standard/rigor.md`). The audio tells the story, and the card carries the rest (`Length.md`).

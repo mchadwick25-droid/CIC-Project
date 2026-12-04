@@ -4,7 +4,7 @@
 
 ## What it is
 
-`judged/<slug>/` holds one brief Mark has judged, good or failed: its text as he heard it, and `Verdict.md`, which gives his words, the date, and the outcome every check must reach. Only Mark adds a row or changes a verdict. No author, and no hand that writes, is ever sent a failed brief.
+`judged/<slug>/` holds one brief Mark has judged, good or failed: its text as he heard it, in `<slug>.brief.txt`, and `Verdict.md`, which gives his words, the date, and the outcome every check must reach. Only Mark adds a row or changes a verdict. No author, and no hand that writes, is ever sent a failed brief.
 
 `Verdict.md` opens with:
 
@@ -24,7 +24,7 @@ witness: <kept|broken|not judged>
 
 ## Reaching a verdict
 
-- A failed brief is reached when at least one check blocks it for the fault Mark named.
+- A failed brief is reached when the checks block it, and a seat gives each answer `Verdict.md` names.
 - A good brief is reached when no check blocks it.
 - A mixed brief is shown to Mark with what the checks blocked. He says whether they reached it.
 

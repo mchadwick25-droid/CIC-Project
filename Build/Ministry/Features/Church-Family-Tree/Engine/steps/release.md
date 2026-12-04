@@ -1,8 +1,8 @@
 # Step: release
 
-**Run by** a Haiku hand. It puts one finished brief into the census and the tree. It writes no text of its own.
+**Run by** the coordinator. It puts one finished brief into the census and the tree, and writes no text of its own. A Haiku hand applies each word-for-word change.
 
-It runs when `steps/batch.md` allows: in proving on Mark's word for that brief, in running when the brief has passed. A brief of more than one part waits until the site can play parts.
+It runs when `steps/batch.md` allows: in proving on Mark's word for that brief, in running when the brief has passed and its batch's sameness check is done. A brief of more than one part waits until the site can play parts.
 
 1. **Apply the card check.** Each FIX in `Final_Check.md`, word for word, and each `secondReading`. A change the checker did not word goes to Mark.
 2. **The census** (`cic-website/data/world-census.json`). The brief goes to its home, final newline removed: a tradition, person or council brief to the entry's `longDescription`, a story to its `documentedStories` text. The card becomes `card`. Apply each entry-field change the card check passed. Change no other field.

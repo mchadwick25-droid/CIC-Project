@@ -31,4 +31,4 @@ A brief that talks down fails. A reader judges it, not a score. Talking down is:
 - a thought made simpler, and not only its wording;
 - ideas left unlinked where an adult narrator would link them.
 
-A score under grade 8, or an average sentence under 12 words, is reported as an alarm beside the seats' answers. It does not fail a brief by itself.
+A score under grade 8, or an average sentence under 12 words, is an alarm. It is shown beside the seats' answers and on the brief's record, and does not fail a brief by itself.

@@ -114,10 +114,26 @@ def test_a_list_goes_back_to_the_plan(tmp_path):
     assert tally.judge(folder, "brief")[0] == "PLAN"
 
 
-def test_a_line_a_seat_sends_back_is_a_finding(tmp_path):
-    tally, folder = brief_folder(tmp_path, {"teacher": CLEAN_SEAT + "\n| Bar | Sentence | Heard |\n|---|---|---|\n| 21 | He kept the Pascha. | No word on what it was. |\n"})
+ROW = "\n| Bar | Sentence | What you heard |\n|---|---|---|\n| 21 | He kept the Pascha. | No word on what it was. |\n"
+
+
+def test_a_point_goes_back_only_when_three_seats_share_it(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"teacher": CLEAN_SEAT + ROW, "seeker": CLEAN_SEAT + ROW})
+    assert tally.judge(folder, "brief")[0] == "PASS"
+    (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT.format(seat="pastor") + ROW, encoding="utf-8")
     word, lines = tally.judge(folder, "brief")
-    assert word == "MEND" and lines == ["teacher sends back a line (bar 21)"]
+    assert word == "MEND" and lines[0] == "bar 21 is cited by 3 seats: pastor, seeker, teacher"
+
+
+def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):
+    tally = load("tally")
+    for slug in ("one", "two"):
+        (tmp_path / slug).mkdir()
+        (tmp_path / slug / "Record.json").write_text("{}", encoding="utf-8")
+        (tmp_path / slug / "Source-Check.md").write_text("sentences: 9\nnot_held: 1\nfindings: 2\nbars: 1, 25\n", encoding="utf-8")
+    (tmp_path / "two" / "Source-Check.md").write_text("sentences: 9\nnot_held: 0\nfindings: 1\nbars: 25\n", encoding="utf-8")
+    assert tally.main(["tally", "--lessons", str(tmp_path)]) == 0
+    assert capsys.readouterr().out.splitlines()[2:] == ["| 25 | one, two | |"]
 
 
 def test_a_sentence_not_held_blocks(tmp_path):
@@ -153,12 +169,13 @@ def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsy
         (folder / "seats-sonnet").mkdir(parents=True)
         (folder / f"{slug}.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
         (folder / "Verdict.md").write_text(f"verdict: {verdict}\ntalks_down: {talks_down}\n\nMark: words.\n", encoding="utf-8")
+        (folder / "Source-Check.md").write_text(CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 1\nbars: 15") if verdict == "failed" else CLEAN_SOURCE, encoding="utf-8")
         for seat in SEATS:
             text = CLEAN_SEAT.replace("match: yes", "match:").format(seat=seat)
             (folder / "seats-sonnet" / f"brief-{seat}.md").write_text(text, encoding="utf-8")
     assert tally.main(["tally", "--judged", str(tmp_path)]) == 0
     out = capsys.readouterr().out
-    assert "failed-one [seats-sonnet] Mark: failed; checks: passed; MISSED" in out
+    assert "failed-one [seats-sonnet] Mark: failed; checks: blocked; MISSED" in out
     assert "seats-sonnet: reached 1 of 2 good and failed verdicts" in out
 
 

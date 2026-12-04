@@ -5,6 +5,7 @@
     python checks/tally.py <brief folder> usage <hand> <tokens>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
+    python checks/tally.py --lessons <work folder>
 
 `plan`, `brief` and `recheck` each record one round in `Record.json` and print
 PASS, MEND, PLAN or MARK with the counts behind it. A fourth round is refused.
@@ -22,6 +23,7 @@ import check_brief  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 ROUNDS = 3
+SEVERAL = 3
 FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -53,25 +55,34 @@ def seat_reports(folder: Path, stage: str, sub: str = "seats") -> dict[str, Path
 
 
 def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[list[str], set[int]]:
-    """Return (one line for each blocking answer, the bar numbers cited)."""
+    """Return (one line for each blocking answer or shared point, the bar numbers cited).
+
+    One seat blocks on a list, on talking down, or on a retelling that does not match.
+    Any other point blocks when SEVERAL seats cite its bar line.
+    """
     lines: list[str] = []
     cited: set[int] = set()
+    shared: dict[int, set[str]] = {}
     for seat, path in reports.items():
         head = header(path)
-        answers = [
+        alone = [
             (head.get("story_or_list") == "list", 14, "hears a list"),
-            (head.get("whose") == "writers", 26, "hears the writers' story"),
             (head.get("talks_down") == "yes", 23, "hears a brief that talks down"),
-            (head.get("witness") == "broken", 24, "hears a judge or recruiter"),
             (needs_match and head.get("match") != "yes", 10, f"match is {head.get('match') or 'not given'}"),
         ]
-        for hit, bar, what in answers:
+        for hit, bar, what in alone:
             if hit:
                 lines.append(f"{seat} {what} (bar {bar})")
                 cited.add(bar)
-        for row in finding_rows(path):
-            lines.append(f"{seat} sends back a line (bar {', '.join(map(str, sorted(row)))})")
-            cited |= row
+        points = [bar for row in finding_rows(path) for bar in row]
+        points += [26] if head.get("whose") == "writers" else []
+        points += [24] if head.get("witness") == "broken" else []
+        for bar in points:
+            shared.setdefault(bar, set()).add(seat)
+    for bar, seats in sorted(shared.items()):
+        if len(seats) >= SEVERAL:
+            lines.append(f"bar {bar} is cited by {len(seats)} seats: {', '.join(sorted(seats))}")
+            cited.add(bar)
     return lines, cited
 
 
@@ -95,16 +106,18 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     seat_lines, seat_bars = seat_faults(reports)
     lines += seat_lines
     cited |= seat_bars
+    alarms: list[str] = []
     if stage == "brief":
-        broken, _ = check_brief.run(folder)
+        broken, counted = check_brief.run(folder)
+        alarms = [line for line in counted if line.startswith("ALARM")]
         if broken:
             lines.append("check_brief.py: a hard limit is broken (bar 21)")
             cited.add(21)
     if not lines:
-        return "PASS", lines
+        return "PASS", alarms
     if stage == "plan" or cited & FORM_BARS:
-        return "PLAN", lines
-    return "MEND", lines
+        return "PLAN", lines + alarms
+    return "MEND", lines + alarms
 
 
 def read_record(folder: Path) -> dict:
@@ -144,9 +157,16 @@ def judged(root: Path) -> int:
         if check_brief.run(folder)[0]:
             base.append("check_brief.py: a hard limit is broken")
         for sitting in sorted(p.name for p in folder.iterdir() if p.is_dir() and p.name.startswith("seats")):
-            lines = base + seat_faults(seat_reports(folder, "brief", sitting), needs_match=False)[0]
+            reports = seat_reports(folder, "brief", sitting)
+            lines = base + seat_faults(reports, needs_match=False)[0]
             want = verdict.get("verdict")
-            hit = bool(lines) if want == "failed" else not lines if want == "good" else None
+            heard = [header(path) for path in reports.values()]
+            named = all(
+                any(head.get(key) == value for head in heard)
+                for key, value in (("talks_down", "yes"), ("story_or_list", "list"), ("witness", "broken"))
+                if verdict.get(key) == value
+            )
+            hit = (bool(lines) and named) if want == "failed" else not lines if want == "good" else None
             score = reached.setdefault(sitting, [0, 0])
             if hit is not None:
                 score[0] += hit
@@ -160,9 +180,30 @@ def judged(root: Path) -> int:
     return 0
 
 
+def lessons(work: Path) -> int:
+    """Print each bar line cited in more than one brief under `work`, as a table for Mark to rule on."""
+    cited: dict[int, set[str]] = {}
+    for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
+        found: set[int] = set()
+        for name in ("Plan-Check.md", "Source-Check.md", "Recheck.md"):
+            if (folder / name).exists():
+                found |= source_faults(folder / name)[1]
+        for stage in ("plan", "brief"):
+            found |= seat_faults(seat_reports(folder, stage))[1]
+        for bar in found:
+            cited.setdefault(bar, set()).add(folder.name)
+    print("| Bar line | Briefs | Mark's ruling |\n|---|---|---|")
+    for bar, slugs in sorted(cited.items()):
+        if len(slugs) > 1:
+            print(f"| {bar} | {', '.join(sorted(slugs))} | |")
+    return 0
+
+
 def main(argv: list[str]) -> int:
     if len(argv) == 3 and argv[1] == "--judged":
         return judged(Path(argv[2]))
+    if len(argv) == 3 and argv[1] == "--lessons":
+        return lessons(Path(argv[2]))
     if len(argv) < 3:
         print(__doc__)
         return 2

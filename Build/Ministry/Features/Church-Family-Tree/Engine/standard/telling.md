@@ -26,7 +26,7 @@ Part one stands alone. Each later part can be started by itself, and one leads t
 
 ## Paragraphs
 
-One idea to a paragraph, in one to four sentences, as a target. A paragraph is three things at once: a pause for the ear, the block marked on the screen, and the unit a visitor opens the evidence for.
+One idea to a paragraph, in one to four sentences, as a target. A longer paragraph is listed by the script for the source checker, and never cut by count. A paragraph is three things at once: a pause for the ear, the block marked on the screen, and the unit a visitor opens the evidence for.
 
 ## On the screen
 
