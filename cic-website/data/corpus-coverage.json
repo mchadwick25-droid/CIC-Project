@@ -25880,6 +25880,14 @@
           "rights": "Public Domain (published 1889; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Eekhof, Bastiaen Jansz. Krol (1910), with documents",
+          "author": "eekhof",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910). The host record says: \"The Library of Congress is unaware of any copyright restrictions for this item.\""
+        },
+        {
           "work": "Eekhof, De Hervormde Kerk in Noord-Amerika (1624-1664), part I",
           "author": "eekhof",
           "role": "context",
@@ -25966,6 +25974,14 @@
           "confidence": "needs-ruling",
           "source_file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt",
           "rights": "Public Domain (pd-us-by-date: published 1909); the archive.org record gives possible-copyright-status 'The Library of Congress is unaware of any copyright restrictions for this item'."
+        },
+        {
+          "work": "Michaëlius, letter to Adrianus Smoutius from Manhattan, 11 August 1628 (Kerkhistorisch Archief I, 1857)",
+          "author": "kist-moll",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1857); the letter itself is of 1628."
         },
         {
           "work": "De Bijenkorf der H. Roomsche Kerke (1569; 1858 edition with introduction and variants)",
@@ -33009,6 +33025,14 @@
           "rights": "Public Domain (published 1899, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights field reads \"NOT_IN_COPYRIGHT\")"
         },
         {
+          "work": "Muhlenberg, Selbstbiographie 1711-1743 (ed. Germann, 1881)",
+          "author": "muhlenberg-henry-melchior",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881); the autobiography itself is Muhlenberg's own, to 1743."
+        },
+        {
           "work": "An Account of W. Penn's Travails in Holland and Germany, 1677 (1694)",
           "author": "penn",
           "role": "context",
@@ -33539,6 +33563,14 @@
           "confidence": "provisional",
           "source_file": "zeisberger_diary-v2_bliss1885.txt",
           "rights": "Public Domain (pd-us-by-date: published 1885)."
+        },
+        {
+          "work": "Zeisberger, Essay of a Delaware-Indian and English Spelling-Book (1776)",
+          "author": "zeisberger",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1776). The Newberry Library's rights note on the host is permissive, not a restriction."
         },
         {
           "work": "A Manual of Doctrine (Zinzendorf's second catechism; English 1742)",
@@ -35805,12 +35837,28 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Alline, A Sermon on a Day of Thanksgiving preached at Liverpool, 21 November 1782",
+          "author": "alline-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt",
+          "rights": "Public Domain (pd-us-by-date: printed at Halifax in 1782 or soon after, and before 1932)."
+        },
+        {
           "work": "Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway",
           "author": "alline-henry",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "alline-henry_sermon-preached-at-port-midway_1783.txt",
           "rights": "Public Domain (pd-us-by-date: published in the 1780s, whichever digit is read, and before 1931)."
+        },
+        {
+          "work": "Alline, A Sermon preached to a Religious Society of Young Men in Liverpool, 19 November 1782",
+          "author": "alline-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt",
+          "rights": "Public Domain (pd-us-by-date: printed in 1782 or soon after, and before 1932)."
         },
         {
           "work": "Alline, Hymns and Spiritual Songs, third edition (1797)",
@@ -36179,12 +36227,20 @@
           "rights": "Public Domain (pd-us-by-date: published 1852); the archive.org record reads 'NOT IN COPYRIGHT'"
         },
         {
+          "work": "Hackett, The Causes for the Failure of Otermín's Attempt to Reconquer New Mexico (1917)",
+          "author": "hackett",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (1911)",
           "author": "hackett",
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1911). The item opens with JSTOR's Early Journal Content notice, which says the work is \"made freely available to everyone in the world\" and that \"people may post this content online or redistribute in any way for non-commercial purposes\"; the rights here rest on the date."
+          "rights": "Public Domain (pd-us-by-date: published 1911). The host states a restriction: the item opens with JSTOR's Early Journal Content notice, which says the work is \"made freely available to everyone in the world\" and that \"people may post this content online or redistribute in any way for non-commercial purposes\". A website's terms do not override the law; the same printing is also held from an issue scan that carries no host terms (texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt), which is the copy to use."
         },
         {
           "work": "Vita mirabilis et mors pretiosa Rosae de S. Maria Limensis (1664)",
@@ -36243,6 +36299,14 @@
           "rights": "Public Domain (published 1914, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Hackett, Otermín's Attempt to Reconquer New Mexico, 1681-1682 (Old Santa Fe III, 1916)",
+          "author": "old-santa-fe",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1916)."
+        },
+        {
           "work": "Life and Apostolic Labors of Junípero Serra, English of 1913",
           "author": "palou",
           "role": "tradition",
@@ -36275,12 +36339,36 @@
           "rights": "Public Domain (published 1668, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Hackett, The Retreat of the Spaniards from New Mexico in 1680, I (SWHQ XVI.2, 1912)",
+          "author": "southwestern-historical-quarterly",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912)."
+        },
+        {
+          "work": "Hackett, The Retreat of the Spaniards from New Mexico in 1680, II (SWHQ XVI.3, 1913)",
+          "author": "southwestern-historical-quarterly",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "southwestern-historical-quarterly_v16-no3-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt2_1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913)."
+        },
+        {
           "work": "The Book of the Foundations, the chapter on her brother Lorenzo's return from the Indies",
           "author": "teresa-of-avila",
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "teresa-of-avila_book-of-foundations_lewis1913.txt",
           "rights": "Public Domain (published 1913; public domain by date; host possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (Quarterly XV.2, 1911)",
+          "author": "texas-state-historical-association",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911)."
         },
         {
           "work": "Compendio de la prodigiosa vida de Fray Juan Macías (1689)",
@@ -36815,6 +36903,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line."
         },
         {
+          "work": "Carroll, An Address to the Roman Catholics of the United States of America (Worcester reprint of the Annapolis edition, 1785)",
+          "author": "carroll-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1785)."
+        },
+        {
           "work": "Nova collectio statutorum ordinis Cartusiensis (1681)",
           "author": "carthusian-statutes",
           "role": "tradition",
@@ -36903,6 +36999,14 @@
           "rights": "Public Domain (published 1911, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)",
+          "author": "dollier-de-casson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1871); the text was written about 1672."
+        },
+        {
           "work": "The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)",
           "author": "donlevy",
           "role": "tradition",
@@ -36989,6 +37093,30 @@
           "confidence": "provisional",
           "source_file": "la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt",
           "rights": "Public Domain (pd-us-by-date: published 1761)."
+        },
+        {
+          "work": "Le Clercq, Nouvelle relation de la Gaspésie (1691)",
+          "author": "le-clercq-chrestien",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1691)."
+        },
+        {
+          "work": "Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)",
+          "author": "le-clercq-chrestien",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1691)."
+        },
+        {
+          "work": "Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome II (1691)",
+          "author": "le-clercq-chrestien",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1691)."
         },
         {
           "work": "Letters of St. Alphonsus de Liguori, vol. I (English, 1891)",
@@ -37279,6 +37407,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1888)."
         },
         {
+          "work": "Shea, The Catholic Church in Colonial Days, 1521-1763 (History of the Catholic Church in the United States, vol. I), 1886",
+          "author": "shea",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "shea_history-of-the-catholic-church-in-the-united-states-v1_1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886)."
+        },
+        {
           "work": "Shortt and Doughty (eds.), Documents relating to the Constitutional History of Canada, 1759-1791 (1907)",
           "author": "shortt-doughty",
           "role": "context",
@@ -37301,6 +37437,30 @@
           "confidence": "provisional",
           "source_file": "soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt",
           "rights": "Public Domain (pd-us-by-date: published 1758); the archive.org record carries the Public Domain Mark"
+        },
+        {
+          "work": "Les Ursulines de Québec, tome 1 (1863)",
+          "author": "ursulines-de-quebec",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1863)."
+        },
+        {
+          "work": "Les Ursulines de Québec, tome 2 (1864)",
+          "author": "ursulines-de-quebec",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1864)."
+        },
+        {
+          "work": "Les Ursulines de Québec, tome 3 (1866)",
+          "author": "ursulines-de-quebec",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t3-fra_1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866)."
         },
         {
           "work": "Ward, The Dawn of the Catholic Revival in England, vol. I (1909)",
@@ -40972,6 +41132,30 @@
           "rights": "Public Domain (published 1814, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Annales de la Propagation de la Foi, tome I (letters of 1822-1826)",
+          "author": "propagation-de-la-foi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "propagation-de-la-foi_annales-de-l-association-t1-fra_1827.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1827); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Annales de la Propagation de la Foi, tome IV (1830)",
+          "author": "propagation-de-la-foi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "propagation-de-la-foi_annales-de-l-association-t4-fra_1830.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1830); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Annales de la Propagation de la Foi, tome VII (1834)",
+          "author": "propagation-de-la-foi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "propagation-de-la-foi_annales-de-l-association-t7-fra_1834.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1834); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Mandements des évêques de Québec, vol. III",
           "author": "quebec-bishops",
           "role": "tradition",
@@ -41010,6 +41194,14 @@
           "confidence": "provisional",
           "source_file": "trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894.txt",
           "rights": "Public Domain (pd-us-by-date: published 1894); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Les Ursulines de Québec, tome 4 (1866)",
+          "author": "ursulines-de-quebec",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866)."
         },
         {
           "work": "Ward, The Eve of Catholic Emancipation, vol. I (1911)",
@@ -41528,6 +41720,14 @@
           "confidence": "needs-ruling",
           "source_file": "jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt",
           "rights": "Public Domain (pd-us-by-date: published 1860)."
+        },
+        {
+          "work": "A Collection of Hymns for the use of Native Christians of the Mohawk Language (1829)",
+          "author": "mohawk-hymns",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "mohawk-hymns_collection-of-hymns-for-native-christians-of-the-mohawk-language-moh-eng_collord1829.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1829). The Newberry Library's rights note on the host is permissive, not a restriction."
         },
         {
           "work": "History of the African Methodist Episcopal Church; edited by Rev. C. S. Smith (vol. I)",
@@ -45436,6 +45636,22 @@
           "confidence": "assigned",
           "source_file": "champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt",
           "rights": "Public Domain (pd-us-by-date: a printed French book of the seventeenth century; the archive.org record gives 1632; no year is legible in the OCR, so the year rests on the host record)"
+        },
+        {
+          "work": "Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)",
+          "author": "dollier-de-casson",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1871); the text was written about 1672."
+        },
+        {
+          "work": "Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)",
+          "author": "le-clercq-chrestien",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1691)."
         },
         {
           "work": "Lescarbot, Histoire de la Nouvelle France (1611)",

@@ -38568,3 +38568,333 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 4 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt
+  - title: 'Kerkhistorisch Archief, deel I (with the letter of Jonas Michaëlius to Adrianus Smoutius, 1628)'
+    author: 'N. C. Kist and W. Moll (eds.); Jonas Michaëlius (letter, 1628)'
+    translator: ''
+    year: '1857'
+    world: 'dutch-further-reformation-and-refuge-culture (S-39, not yet on the tree)'
+    why: 'S-39: the Reverend Jonas Michaëlius''s letter from Manhattan of 11 August 1628 to Smoutius, in its Dutch.'
+    url: https://archive.org/details/bub_gb_oLwnAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857.txt
+  - title: 'A Sermon on a Day of Thanksgiving preached at Liverpool, on the 21st of November 1782'
+    author: 'Henry Alline'
+    translator: ''
+    year: '1782'
+    world: 'the-baptists (S-56, not yet on the tree)'
+    why: 'S-56: Alline''s own sermon at Liverpool, Nova Scotia, November 1782.'
+    url: https://www.canadiana.ca/view/oocihm.90803 (the same scan as https://archive.org/details/cihm_90803)
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt
+  - title: 'A Sermon preached to, and at the Request of, a Religious Society of Young Men ... in Liverpool, on the 19th November, 1782'
+    author: 'Henry Alline'
+    translator: ''
+    year: '1782'
+    world: 'the-baptists (S-56, not yet on the tree)'
+    why: 'S-56: Alline''s second Liverpool sermon of November 1782, missed by the batch.'
+    url: https://www.canadiana.ca/view/oocihm.90802 (the same scan as https://archive.org/details/cihm_90802)
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt
+  - title: 'Annales de l''Association de la Propagation de la Foi, tome I'
+    author: 'Association de la Propagation de la Foi'
+    translator: ''
+    year: '1827'
+    world: 'catholic-church-long-nineteenth-century (S-11, not yet on the tree)'
+    why: 'S-11: French letters of the American bishops and missionaries printed by the Lyon society, 1822-1826.'
+    url: https://archive.org/details/annalesdelassoc04faitgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: propagation-de-la-foi_annales-de-l-association-t1-fra_1827.txt
+  - title: 'Annales de l''Association de la Propagation de la Foi, tome IV'
+    author: 'Association de la Propagation de la Foi'
+    translator: ''
+    year: '1830'
+    world: 'catholic-church-long-nineteenth-century (S-11, not yet on the tree)'
+    why: 'S-11: French letters of the American bishops and missionaries, about 1828-1830.'
+    url: https://archive.org/details/annalesdelassoc02faitgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: propagation-de-la-foi_annales-de-l-association-t4-fra_1830.txt
+  - title: 'Annales de la Propagation de la Foi, tome VII'
+    author: 'Association de la Propagation de la Foi'
+    translator: ''
+    year: '1834'
+    world: 'catholic-church-long-nineteenth-century (S-11, not yet on the tree)'
+    why: 'S-11: French letters of the American bishops and missionaries, about 1832-1834.'
+    url: https://archive.org/details/annalesdelassoc00faitgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: propagation-de-la-foi_annales-de-l-association-t7-fra_1834.txt
+  - title: 'Old Santa Fe, vol. III (1916), with Hackett, Otermín''s Attempt to Reconquer New Mexico, 1681-1682'
+    author: 'Ralph Emerson Twitchell (ed.); Charles Wilson Hackett'
+    translator: ''
+    year: '1916'
+    world: 'colonial-latin-american-devotional-catholicism (S-55, not yet on the tree)'
+    why: 'S-55: the Pueblo declarations of 1681 as Hackett reports them from the Otermín autos, and the Vargas journal of 1696.'
+    url: https://archive.org/details/oldsantafemagazi03unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916.txt
+  - title: 'The Causes for the Failure of Otermín''s Attempt to Reconquer New Mexico, 1681-1682'
+    author: 'Charles Wilson Hackett'
+    translator: ''
+    year: '1917'
+    world: 'colonial-latin-american-devotional-catholicism (S-55, not yet on the tree)'
+    why: 'S-55: Hackett''s reading of the Otermín autos on the failed reconquest.'
+    url: https://archive.org/details/causesforfailure00hackrich
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917.txt
+  - title: 'The Quarterly of the Texas State Historical Association, vol. XV no. 2 (October 1911), with Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680'
+    author: 'Charles Wilson Hackett (article); Eugene C. Barker (ed.)'
+    translator: ''
+    year: '1911'
+    world: 'colonial-latin-american-devotional-catholicism (S-55, not yet on the tree)'
+    why: 'S-55: the issue scan of Hackett''s article of 1911, with no host terms on it.'
+    url: https://archive.org/details/sim_southwestern-historical-quarterly_1911-10_15_2
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt
+  - title: 'The Southwestern Historical Quarterly, vol. XVI no. 2 (October 1912), with Hackett, The Retreat of the Spaniards from New Mexico in 1680, I'
+    author: 'Charles Wilson Hackett (article); Eugene C. Barker and Herbert E. Bolton (eds.)'
+    translator: ''
+    year: '1912'
+    world: 'colonial-latin-american-devotional-catholicism (S-55, not yet on the tree)'
+    why: 'S-55: Hackett''s account of the retreat of 1680 from the autos, part I.'
+    url: https://archive.org/details/sim_southwestern-historical-quarterly_1912-10_16_2
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912.txt
+  - title: 'The Southwestern Historical Quarterly, vol. XVI no. 3 (January 1913), with Hackett, The Retreat of the Spaniards from New Mexico in 1680, II'
+    author: 'Charles Wilson Hackett (article); Eugene C. Barker and Herbert E. Bolton (eds.)'
+    translator: ''
+    year: '1913'
+    world: 'colonial-latin-american-devotional-catholicism (S-55, not yet on the tree)'
+    why: 'S-55: Hackett''s account of the retreat of 1680 from the autos, part II.'
+    url: https://archive.org/details/sim_southwestern-historical-quarterly_1913-01_16_3
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: southwestern-historical-quarterly_v16-no3-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt2_1913.txt
+  - title: 'An Address to the Whites, delivered in the First Presbyterian Church, on the 26th of May, 1826'
+    author: 'Elias Boudinot'
+    translator: ''
+    year: '1826'
+    world: 'none (S-23 and S-95, held ahead of their entries)'
+    why: 'S-23: a Cherokee Christian''s own address on his nation, 1826.'
+    url: https://archive.org/details/addressto00boud
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: boudinot-elias_address-to-the-whites_1826.txt
+  - title: 'Constitution of the Cherokee Nation, formed by a convention of delegates ... at New Echota, July 1827'
+    author: 'Cherokee Nation'
+    translator: ''
+    year: '1828'
+    world: 'none (S-23 and S-95, held ahead of their entries)'
+    why: 'S-23: the Cherokee Nation''s own constitution in English and Cherokee.'
+    url: https://archive.org/details/Ayer_251_C211_1828
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cherokee-nation_constitution-of-the-cherokee-nation-chr-eng_1828.txt
+  - title: 'David Cusick''s Sketches of Ancient History of the Six Nations'
+    author: 'David Cusick'
+    translator: ''
+    year: '1827'
+    world: 'none (S-23, held ahead of its entry)'
+    why: 'S-23: a Tuscarora writer''s own history of the Six Nations.'
+    url: https://archive.org/details/Ayer_251_I611_C9_1827
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cusick-david_sketches-of-ancient-history-of-the-six-nations_1827.txt
+  - title: 'Essay of a Delaware-Indian and English Spelling-Book, for the use of the schools of the Christian Indians on Muskingum River'
+    author: 'David Zeisberger'
+    translator: ''
+    year: '1776'
+    world: 'the-moravian-church-at-herrnhut (S-23, not yet on the tree)'
+    why: 'S-23: the Moravian mission''s Delaware-language school book.'
+    url: https://archive.org/details/Ayer_3A_500
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776.txt
+  - title: 'A Collection of Hymns, for the use of Native Christians of the Mohawk Language'
+    author: '(no translator named)'
+    translator: ''
+    year: '1829'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: the Mohawk Christians'' hymn book from the Methodist press.'
+    url: https://archive.org/details/ayer_3a_577
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mohawk-hymns_collection-of-hymns-for-native-christians-of-the-mohawk-language-moh-eng_collord1829.txt
+  - title: 'A Primer for the Use of the Mohawk Children'
+    author: 'Daniel Claus'
+    translator: ''
+    year: '1781'
+    world: 'none (S-23, held ahead of its entry)'
+    why: 'S-23: the Mohawk primer of 1781, with prayers and catechism in Mohawk.'
+    url: https://archive.org/details/bim_eighteenth-century_a-primer-for-the-use-of-_claus-daniel_1781
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: claus-daniel_primer-for-the-use-of-the-mohawk-children-moh-eng_1781.txt
+  - title: 'Nene Karighwiyoston tsinihorighhoten ne Saint John. The Gospel according to Saint John'
+    author: '(no translator named; catalogued under John Norton)'
+    translator: ''
+    year: '1804'
+    world: 'none (S-23, held ahead of its entry)'
+    why: 'S-23: the first printing of the Mohawk St John; the held 1818 file is a reprint.'
+    url: https://archive.org/details/nenekarighwiyost00nort
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: norton-john_gospel-according-to-saint-john-mohawk-moh-eng_1804.txt
+  - title: 'The Morning and Evening Prayer, the Litany, Church Catechism, Family Prayers ... in the Mohawk language'
+    author: 'Church of England'
+    translator: ''
+    year: '1715'
+    world: 'none (S-23, held ahead of its entry)'
+    why: 'S-23: the Mohawk prayer book of 1715, the earlier original beside the 1787 edition.'
+    url: https://archive.org/details/ayer_421_m815_c54_1715
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: church-of-england_morning-and-evening-prayer-litany-catechism-in-mohawk-moh-eng_bradford1715.txt
+  - title: 'An Address to the Roman Catholics of the United States of America. By a Catholic Clergyman'
+    author: 'John Carroll'
+    translator: ''
+    year: '1785'
+    world: 'catholic-church-ancien-regime (S-11, not yet on the tree)'
+    why: 'S-11: John Carroll''s own Address of 1784-1785; the batch held only Guilday.'
+    url: https://archive.org/details/bim_eighteenth-century_an-address-to-the-roman-_carroll-john_1785_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785.txt
+  - title: 'Premier etablissement de la foy dans la Nouvelle France, tome I'
+    author: 'Chrestien Le Clercq'
+    translator: ''
+    year: '1691'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Récollet side of the Canadian mission, which the batch lacked.'
+    url: https://archive.org/details/cihm_37255
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt
+  - title: 'Premier etablissement de la foy dans la Nouvelle France, tome II'
+    author: 'Chrestien Le Clercq'
+    translator: ''
+    year: '1691'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Récollet history, vol. II.'
+    url: https://archive.org/details/cihm_37256
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691.txt
+  - title: 'Nouvelle relation de la Gaspesie'
+    author: 'Chrestien Le Clercq'
+    translator: ''
+    year: '1691'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13 and S-23: the Récollet mission among the Mi''kmaq of the Gaspé.'
+    url: https://archive.org/details/nouvellerelation01lecl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt
+  - title: 'Histoire du Montréal, 1640-1672'
+    author: 'François Dollier de Casson (attributed)'
+    translator: ''
+    year: '1871'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Sulpician superior''s own history of Montreal, written about 1672.'
+    url: https://archive.org/details/cihm_27036
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt
+  - title: 'Les Ursulines de Québec, depuis leur établissement jusqu''à nos jours, tome 1'
+    author: 'Ursulines de Québec'
+    translator: ''
+    year: '1863'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Quebec Ursulines'' own history from their annals.'
+    url: https://archive.org/details/lesursulinesdequ01lemo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863.txt
+  - title: 'Les Ursulines de Québec, depuis leur établissement jusqu''à nos jours, tome 2'
+    author: 'Ursulines de Québec'
+    translator: ''
+    year: '1864'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Quebec Ursulines'' own history from their annals.'
+    url: https://archive.org/details/lesursulinesdequ02lemo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864.txt
+  - title: 'Les Ursulines de Québec, depuis leur établissement jusqu''à nos jours, tome 3'
+    author: 'Ursulines de Québec'
+    translator: ''
+    year: '1866'
+    world: 'catholic-church-ancien-regime (S-13, not yet on the tree)'
+    why: 'S-13: the Quebec Ursulines'' own history from their annals.'
+    url: https://archive.org/details/lesursulinesdequ03lemo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t3-fra_1866.txt
+  - title: 'Les Ursulines de Québec, depuis leur établissement jusqu''à nos jours, tome 4'
+    author: 'Ursulines de Québec'
+    translator: ''
+    year: '1866'
+    world: 'catholic-church-long-nineteenth-century (S-13, not yet on the tree)'
+    why: 'S-13: the Quebec Ursulines'' own history from their annals.'
+    url: https://archive.org/details/lesursulinesdequ04lemo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt
+  - title: 'Heinrich Melchior Mühlenberg ... Selbstbiographie, 1711-1743'
+    author: 'Henry Melchior Muhlenberg; W. Germann (ed.)'
+    translator: ''
+    year: '1881'
+    world: 'german-pietism-spener-francke-halle (S-22, not yet on the tree)'
+    why: 'S-22: Muhlenberg''s own autobiography to 1743, in German.'
+    url: https://archive.org/details/bub_gb_IocSAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt
+  - title: 'Bastiaen Jansz. Krol, krankenbezoeker, kommies en kommandeur van Nieuw-Nederland (1595-1645)'
+    author: 'Albert Eekhof'
+    translator: ''
+    year: '1910'
+    world: 'dutch-further-reformation-and-refuge-culture (S-22, not yet on the tree)'
+    why: 'S-22: the documents on New Netherland''s first lay reader, in Dutch.'
+    url: https://archive.org/details/bastiaenjanszkro00eekh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt
