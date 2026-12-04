@@ -6,7 +6,7 @@
   "era": 1,
   "batch": "16",
   "reference": false,
-  "words": 1256,
+  "words": 1554,
   "floor": 300,
   "scan": "this audit",
   "text_from": "Build/Ministry/Operations/Audits/2026-12-04_stories/post-apostolic-house-church/post-apostolic-house-church.brief.txt",
@@ -14,6 +14,20 @@
   "major": false,
   "home": "",
   "home_built": false,
-  "home_living": false
+  "home_living": false,
+  "parts": [
+   {
+    "title": "The Day Named After the Sun",
+    "words": 527
+   },
+   {
+    "title": "Three Messengers to Corinth",
+    "words": 498
+   },
+   {
+    "title": "A Letter Read on the Lord's Day",
+    "words": 529
+   }
+  ]
  }
 ]
