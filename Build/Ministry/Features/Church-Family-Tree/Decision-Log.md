@@ -7045,3 +7045,18 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 **Said (Mark, 2026-12-04).** "for the pilgrims, there is a deeper story than plimith rock, and the beginings of new england".
 
 **What follows.** The Pilgrims come to Mark's gate as the Separatist candidate of the era 7 Europe pass (EU7-03): the line from Robert Browne's separation of 1581 to 1582, through the Scrooby church and the Leiden years, to Plymouth. They do not come as a search name pointing at the Puritanism entry. The Library holds none of the line's own main texts (Bradford's history, Robinson, Browne); the passes read Bradford and Browne online. Those go on the wanted list before any entry is drafted. Nothing is ruled yet; the candidate is Mark's to admit.
+
+---
+
+## 2026-12-04 — The sweep does not rest on earlier rulings (Mark)
+
+**Decided (Mark, 2026-12-04).** Shown that the review had set two candidates aside because earlier rulings covered them: "dont rely on previouse rulings tell the traditions, stories an people as history tells them in our system".
+
+**What follows, for the eras 7 to 9 sweep.**
+- No candidate is dropped, held or narrowed because an earlier ruling decided the case. Each is judged on what the sources carry, and sorted into the system's own kinds: tradition, story, gap story, Who.
+- Where an earlier ruling touched the same ground, the merged record names it beside the candidate, so Mark sees what admitting the candidate would change. It is context, not a bar. Cases known so far: the Doukhobors (G89-46, 2026-11-10), Portuguese India against the Ceylon-only ruling (G89-28), the Syriac Orthodox hold (G89-47), and the Maronite years routed under G89-39.
+- What the tree already tells is still checked. A story or person a row already carries is not proposed again; that is a fact about the tree, not a ruling.
+
+**Taken as unchanged, unless Mark says otherwise.** The system's tests themselves: what makes a tradition, the Who test, and the source rule that only a text opened and read carries a sentence. They are how "our system" tells history. Past case-by-case outcomes are what no longer bind.
+
+**Not changed.** The census and the map. An earlier ruling is reversed only when Mark admits a candidate at the gate, by change order.
