@@ -8,6 +8,14 @@ Mark, 2026-12-04, after ruling the eras 7 to 9 completeness sweep "all recommend
 
 The Library is shared. A text is brought in once, to the bar both products need (Decision-Log of the Church Family Tree, "The tree first, eras 1 to 7 as the first milestone, and the Library through all eras", 2026-11-15). This thread does not write entry text, briefs or census copy.
 
+## Sources in every language
+
+Mark, 2026-12-04: "we consider any open source in any language as primary source. so make sure you are looking for non-english original sources from different regions".
+
+- A public-domain text in its original language is a primary source on the same footing as an English one. An English translation does not replace the original; where both are open, both are brought in.
+- For every candidate, search first for texts written in and by the region itself, in its own languages: Dutch for Leiden and New Netherland, French for New France, Spanish, Portuguese and Guaraní for the river missions, Hungarian, Polish, Latin, Irish, Welsh, Scots Gaelic, the Nordic languages, German, Armenian, Georgian, Arabic, Syriac, Ge'ez, Tamil, Chinese, Japanese, and the rest. Search the national and regional libraries' own hosts as well as archive.org.
+- The batch's section in `CFT-Wants.md` says, for each candidate, which original-language texts were found, which were searched for and not found, and where it looked.
+
 ## What to read
 
 - The ruling: `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, the entries of 2026-12-04, above all "The eras 7 to 9 sweep ruled", "What has no opened source is still named" and "Dates may be general where the sources are unclear".

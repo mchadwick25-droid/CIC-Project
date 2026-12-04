@@ -7118,3 +7118,11 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 - An exact date still needs a source that was opened and read. A rough placing from an outside source is never sharpened into a year.
 - An item named with no source held may carry a rough period on the same footing, so a visitor can place it.
 - This sits beside "A date the old sources let us work out is given as 'about' that year" (2026-11-28), which stands.
+
+---
+
+## 2026-12-04 — An open source in any language is a primary source (Mark)
+
+**Decided (Mark, 2026-12-04).** "we consider any open source in any language as primary source. so make sure you are looking for non-english original sources from different regions".
+
+**What follows.** The Library batches for the eras 7 to 9 sweep search first for texts written in and by each region, in its own languages, and bring in the original beside any English translation. Each batch records which original-language texts it found, which it searched for and did not find, and where it looked. The rule is in `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md`. It carries forward the Library charter of 2026-11-10: "public domain in any language we can find it".
