@@ -7174,3 +7174,29 @@ The whole design was put to Mark on one page before ruling 4 (https://claude.ai/
 **Also on this date (Mark), on running the batches.** "yes run all the batches through 7 full auto"; "launch the next batches in opus, i want high quality"; "let batch 1 finish then run the opus pass on every batch as an independent review". The Opus sessions are a change for these Library batches only.
 - Added the same day (Mark), told that the United States line sits at the end of 1930 this year and moves each January: "then lets do 1932 because it is december and this will not be published until then for anything under US law. follow copywrite law, not a websites protection, but look deeper before using this as a last resort". The line is a text published before 1932. Texts of 1930 or earlier are open now; texts of 1931 are found and logged now and brought into the public repository on or after 1 January 2027. This closes the open point above: a host's stated restriction on a text open by date is set aside only as a last resort, after the batch has looked for another host, scan or printing and at what the licence covers, and the record says so.
 - Added the same day (Mark), told that batch 1's context had grown large and the week's allowance showed a warning: "follow your recomondations and restart the coordinator on sonnet". The batches keep a small main thread, split the work by kind (Opus for the search, the rights and dating calls and the review; Sonnet or Haiku for the mechanical part), and run at most two in a day, none while the allowance shows a warning. The coordinator's work passes to a fresh Sonnet session; its handover is `Build/Ministry/Features/Source-Library/COORDINATOR-eras7-9-sweep.md`.
+
+## 2026-12-04 — Brief kit change order: the size of a part, and what moves when the parts are full (Mark)
+
+The first trial in parts, batch 16 (the Scattered Households, on branch `claude/cft-batch-16-scattered-households`), planned its outline to the kit's about 2:00 to 2:30 a part. Mark, on what it left out: "so with scattered house churches they still had to cut significant things on first pass to meet this". The batch's fix record leaves Trajan's reply to Pliny out of part two with the note "the part is at its length, and the card carries it", and its outline ranks five items to cut first.
+
+**His rulings, in his words:**
+
+1. To the batch, on the writer's length: "3 parts 2 1/2 to 3 1/2 minutes give us over 10 minutes total" (recorded in the batch README on its branch).
+2. Asked which of the two ranges stands, he asked for the evidence: "what does the research say not what we had before".
+3. What moves: "we move people to stories and people briefs if we need to, but still tell the story".
+4. The size, and the change order: "yes but lets go 2 to 3.5 so we dont streatch something that sources dont tell".
+
+**Why.** The about 2:00 to 2:30 in the entry "Brief kit change order: a tradition told in parts" rested on museum audio guides and one report of visitor data. A second check on 2026-12-04 found no evidence for a part of 2:30 over one of 3:30:
+
+- The review of 56 studies supports segments the learner starts (Rey and others, 2019, doi 10.1007/s10648-018-9456-4); what it found on a segment's length was not reached, and its full text was not read.
+- The edX study of 6.9 million video sessions recommends segments under six minutes (Guo, Kim and Rubin, 2014, doi 10.1145/2556325.2566239). It is the only ceiling found, and it is for lecture video.
+- Studies of second-language listening mostly find that a passage's length alone does not make it harder; the listener's knowledge of the language and working memory matter more (Kim, Nam and Crossley, 2022; the CASL review). So the earlier reason, that second-language listeners need shorter parts, does not stand.
+- Museum guides' 60 to 120 seconds a stop comes from vendors' guides with no published data, for visitors standing at an object.
+- That entry's "up to about 8:00 (1,200 words) in all" also did not match three parts of 2:30, which come to 7:30.
+
+All of it was read from search summaries, not from the papers.
+
+**What changed.** `Brief-Kit/kinds/tradition.md`: the part's size is about 2:00 to 3:30 (300 to 525 words), three parts up to about 10:30 (1,575 words), with the line that a part takes what its sources tell and no more; the outline may run to about 2,400 words (batch 16's outline in parts is about 2,350); and three lines are added to "A story told in parts": the tradition's story is always told, people and happenings move first to their own briefs, and a link still out after that goes to Mark.
+
+**Not changed.** The rest of "A story told in parts", `Brief-Kit/Kit.md`, the bar, the role prompts and the tools. Batch 16 is not touched from here: it takes up the new size on Mark's word to it.
+
