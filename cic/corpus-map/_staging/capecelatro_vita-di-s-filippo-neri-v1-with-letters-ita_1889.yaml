@@ -1,0 +1,22 @@
+source_file: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt
+assignments:
+- row_id: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889--philip-neri-lettere-italian-in-capecelatro-s-documents
+  work: Philip Neri, Lettere (Italian), in Capecelatro's documents
+  author: capecelatro
+  locus: file lines 18668-20107
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Philip Neri's own letters in Italian. Primary original-language voice, OCR good. Held for S-66.
+  language: ita
+- row_id: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889--capecelatro-la-vita-di-s-filippo-neri
+  work: Capecelatro, La vita di S. Filippo Neri
+  author: capecelatro
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century life by a cardinal of the Oratory. Context. Held for S-66.
+  language: ita

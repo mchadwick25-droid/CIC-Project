@@ -1,0 +1,13 @@
+source_file: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt
+assignments:
+- row_id: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897--galileo-dialogo-sopra-i-due-massimi-sistemi-del-mondo-1632
+  work: Galileo, Dialogo sopra i due massimi sistemi del mondo (1632)
+  author: galileo
+  locus: file lines 1370-27997
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The book condemned in 1633, in Galileo's Italian. Primary voice, OCR good. Held for S-31, a story
+    inside the Tridentine Church.
+  language: ita

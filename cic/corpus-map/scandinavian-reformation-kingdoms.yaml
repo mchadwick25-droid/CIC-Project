@@ -82,6 +82,17 @@ works:
 
     '
   source_file: calvin_letters-vol4_bonnet1858.txt
+- row_id: chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653--b-p-von-chemnitz-koniglich-schwedischer-in-teutschland
+  work: B. P. von Chemnitz, Königlich Schwedischer in Teutschland geführter Krieg, part II
+    (1653)
+  author: chemnitz-bogislav-philipp
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: The Swedish court historian's account of the war in Germany, 1633-1636, from the archives
+    (printed 1653). Context. Held for S-03.
+  source_file: chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653.txt
 - row_id: cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886--svenska-kyrkans-historia-cornelius-1886
   work: C. A. Cornelius, Svenska kyrkans historia efter reformationen (Upsala, 1886-1887)
   author: cornelius
@@ -130,6 +141,15 @@ works:
 
     '
   source_file: glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt
+- row_id: gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631--gustavus-adolphus-the-causes-to-move-with-an-armie-into
+  work: Gustavus Adolphus, The causes ... to move with an armie into Germany (English, 1631)
+  author: gustavus-adolphus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Swedish crown's declaration of 1630 for entering the German war, in English. Second
+    witness, OCR poor. Held for S-03.
+  source_file: gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt
 - row_id: helweg_den-danske-kirkes-historie-efter-reformationen-v1-dan_1851--den-danske-kirkes-historie-vol-1-helweg-1851
   work: Ludvig Helweg, Den danske Kirkes Historie efter Reformationen, vol. I (Kjøbenhavn,
     1851)

@@ -280,6 +280,24 @@ works:
   note: The recusant community's devotional life carried into the eighteenth century, after
     that world's window.
   source_file: challoner_garden-of-the-soul_1755.txt
+- row_id: chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882--chambers-the-life-of-mary-ward-vol-i-1882-with-her-letters
+  work: Chambers, The Life of Mary Ward, vol. I (1882), with her letters
+  author: chambers-mary-catharine-elizabeth
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A life of Mary Ward by a member of her Institute (1882), printing many of her letters
+    in English. Context, with primary letters inside. Held for S-68.
+  source_file: chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882.txt
+- row_id: chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885--chambers-the-life-of-mary-ward-vol-ii-1885-with-her-letters
+  work: Chambers, The Life of Mary Ward, vol. II (1885), with her letters
+  author: chambers-mary-catharine-elizabeth
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: The second volume, with the suppression and Mary Ward's letters to her companions
+    and to the Pope. Context, with primary letters inside. Held for S-68.
+  source_file: chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt
 - row_id: church-of-england_liturgical-services-elizabeth-1559_clay1847--the-book-of-common-prayer-1559-with-the-litany-and-the-ordinal-3
   work: The Book of Common Prayer (1559), with the Litany and Suffrages (1559) and the Form
     and Manner of making Bishops, Priests and Deacons (1559)
@@ -473,6 +491,26 @@ works:
     The voice is assigned to the English Mystics. Placed on that custody claim without reading
     the prefaces for it; left provisional.'
   source_file: julian-of-norwich_sixteen-revelations-of-divine-love_cressy1843.txt
+- row_id: leitner_geschichte-der-englischen-fraeulein-deu_manz1869--leitner-geschichte-der-englischen-fraulein-german
+  work: Leitner, Geschichte der englischen Fräulein (German)
+  author: leitner
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A German history of the English Ladies from the sources (1860s). Context. Held for
+    S-68.
+  source_file: leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt
+- row_id: leitner_geschichte-der-englischen-fraeulein-deu_manz1869--urban-viii-pastoralis-romani-pontificis-1631-in-leitner-s
+  work: Urban VIII, Pastoralis Romani Pontificis (1631), in Leitner's appendix
+  author: leitner
+  locus: file lines 41921-42215
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The papal bull of 1631 suppressing Mary Ward's Institute, in Latin. Primary record,
+    OCR fair. Held for S-68.
+  source_file: leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt
 - row_id: luis-de-granada_of-prayer-and-meditation_hopkins1582--of-prayer-and-meditation-recusant
   work: Of Prayer, and Meditation, the 1582 Paris English with the translator's epistle to
     the Inns of Court
@@ -633,6 +671,15 @@ works:
 
     '
   source_file: morris-john_troubles-of-our-catholic-forefathers-ser2_1875.txt
+- row_id: unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735--unterberg-kurtzer-begriff-maria-von-ward-1735
+  work: Unterberg, Kurtzer Begriff ... Maria von Ward (1735)
+  author: unterberg
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A German life of Mary Ward printed at Augsburg in 1735. Context. Held for S-68.
+  source_file: unterberg_kurtzer-begriff-des-lebens-maria-von-ward-deu_klugheimer1735.txt
 - row_id: morris-john_troubles-of-our-catholic-forefathers-ser2_1875--life-of-father-william-weston
   work: The Life of Father William Weston, S.J. (Morris's Life, built on his English translation
     of Weston's Latin autobiography, with the state papers printed as reached)

@@ -1,0 +1,23 @@
+source_file: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt
+assignments:
+- row_id: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850--richard-davies-epistol-at-y-cembru-1567
+  work: Richard Davies, Epistol at y Cembru (1567)
+  author: salesbury
+  locus: file lines 82-1050
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Bishop Richard Davies's letter to the Welsh (1567), claiming the Reformation as the return of
+    the old British faith, in Welsh. Primary original-language voice, OCR fair. Held for S-44.
+  language: cym
+- row_id: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850--salesbury-testament-newydd-1567-reprint
+  work: Salesbury, Testament Newydd (1567), reprint
+  author: salesbury
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Salesbury's Welsh New Testament in a readable nineteenth-century reprint. Held for S-44.
+  language: cym

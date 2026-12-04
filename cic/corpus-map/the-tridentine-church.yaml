@@ -17,6 +17,73 @@ works:
 
     '
   source_file: abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562.txt
+- row_id: abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-i-the-life
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book I: the life'
+  author: abelly
+  locus: Abelly's text, file lines 399-15922
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: The first Life of Vincent de Paul (1664), by a bishop who knew him, in French; written
+    after the entry's window, so context. The 1891 editor's notes and supplement are marked
+    in the header. OCR good. Held for S-27.
+  source_file: abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt
+- row_id: abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-ii-the-works
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book II: the works'
+  author: abelly
+  locus: Abelly's text, file lines 189-26442
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: Abelly's account of Vincent's missions, seminaries and charities, in French (1664).
+    Context. OCR good. Held for S-27.
+  source_file: abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891.txt
+- row_id: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-iii-the-virtues
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book III: the virtues'
+  author: abelly
+  locus: Abelly's text, file lines 187-21195
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: Abelly's Book III, built on Vincent's own words, in French (1664). Context. OCR good.
+    Held for S-27.
+  source_file: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt
+- row_id: bacci_life-of-st-philip-neri-v1_antrobus1902--bacci-the-life-of-saint-philip-neri-english-vol-i
+  work: Bacci, The Life of Saint Philip Neri, English, vol. I
+  author: bacci
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Bacci's Life (1622), drawn from the canonization processes, in the revised English
+    of 1902. Held for S-66.
+  source_file: bacci_life-of-st-philip-neri-v1_antrobus1902.txt
+- row_id: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902--bacci-the-life-of-saint-philip-neri-english-vol-ii
+  work: Bacci, The Life of Saint Philip Neri, English, vol. II
+  author: bacci
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The rest of Bacci's Life (Books III-VI). Held for S-66.
+  source_file: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt
+- row_id: bacci_vita-del-b-filippo-neri-ita_brugiotti1622--bacci-vita-del-b-filippo-neri-1622
+  work: Bacci, Vita del B. Filippo Neri (1622)
+  author: bacci
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The first Life of Philip Neri (Rome, 1622), from the canonization processes, in Italian.
+    Primary original-language voice; OCR fair. Held for S-66.
+  source_file: bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt
+- row_id: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902--philip-neri-letters-english
+  work: Philip Neri, Letters (English)
+  author: bacci
+  locus: file lines 13989-15971
+  role: tradition
+  confidence: needs-ruling
+  note: Philip Neri's own letters in English. Primary voice in translation; the Italian is
+    in Capecelatro's documents. Held for S-66.
+  source_file: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt
 - row_id: bacci_life-of-st-philip-neri-v1_faber1847--life-of-saint-philip-neri-vol-1
   work: The Life of Saint Philip Neri, Apostle of Rome, and Founder of the Congregation of
     the Oratory, Vol. 1 (Books I-III to Chapter VI)
@@ -135,6 +202,38 @@ works:
 
     '
   source_file: bellarmine_souls-ascension-to-god_hall1703.txt
+- row_id: benrath_bernardino-ochino-of-siena_zimmern1876--benrath-bernardino-ochino-of-siena-english-1876
+  work: Benrath, Bernardino Ochino, of Siena (English, 1876)
+  author: benrath
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century life of Ochino from the sources. Context for S-52 and S-06 (the
+    Capuchins).
+  source_file: benrath_bernardino-ochino-of-siena_zimmern1876.txt
+- row_id: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882--bermejo-glorias-religiosas-de-sevilla-the-cofradia-de
+  work: 'Bermejo, Glorias religiosas de Sevilla: the Cofradía de Nuestra Señora de los Ángeles
+    (los Negritos)'
+  author: bermejo-y-carballo
+  locus: file lines 20108-21163
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: A nineteenth-century history of the Seville confraternities, with a chapter on the
+    black brotherhood of Our Lady of the Angels and a summary of its rule of 1554. The rule
+    itself was not found in print. Context. Held for S-91.
+  source_file: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt
+- row_id: berulle_oeuvres-completes-fra_migne1856--berulle-uvres-completes-with-the-discours-de-l-etat-et-des
+  work: Bérulle, Œuvres complètes, with the Discours de l'état et des grandeurs de Jésus
+  author: berulle
+  locus: the Discours, file lines 6744-28322
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The founder of the French Oratory, the head of the French school, in his French. Primary
+    original-language voice; OCR fair, two columns run together, so check the page image before
+    quoting. Held for S-27.
+  source_file: berulle_oeuvres-completes-fra_migne1856.txt
 - row_id: borromeo_acta-ecclesiae-mediolanensis-lat_1599--acta-ecclesiae-mediolanensis
   work: Acta Ecclesiae Mediolanensis
   author: borromeo
@@ -201,6 +300,66 @@ works:
     to the whole-church world as the model Tridentine bishop writing. Placed on subject only;
     not read for whole-church matter.
   source_file: borromeo_terza-raccolta-lettere-ita_agnelli1763.txt
+- row_id: boverius_annales-minorum-capucinorum-t1-lat_landry1632--boverius-annales-minorum-capucinorum-tome-i-1632
+  work: Boverius, Annales Minorum Capucinorum, tome I (1632)
+  author: boverius
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Capuchins' own official annals (1632), on the reform's origins from 1525, in Latin.
+    Primary voice of the order; OCR fair. Held for S-06.
+  source_file: boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt
+- row_id: boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675--boverius-les-annales-des-freres-mineurs-capucins-tome-i
+  work: Boverius, Les Annales des Frères Mineurs Capucins, tome I, French (1675)
+  author: boverius
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The Capuchin annals in the French of 1675, a cross-check beside the Latin. OCR fair.
+    Held for S-06.
+  source_file: boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt
+- row_id: bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928--bremond-a-literary-history-of-religious-thought-in-france-i
+  work: 'Bremond, A Literary History of Religious Thought in France, I: Devout Humanism (English,
+    1928)'
+  author: bremond
+  locus: Francis de Sales, file lines 3603 onward
+  role: context
+  confidence: needs-ruling
+  note: The English translation (1928) of Bremond's first volume, on Francis de Sales. Context.
+    Held for S-27.
+  source_file: bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928.txt
+- row_id: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923--bremond-histoire-litteraire-du-sentiment-religieux-iii-l
+  work: 'Bremond, Histoire littéraire du sentiment religieux, III: L''École française (1923)'
+  author: bremond
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: The scholar's study that named the French school (1923), in French. Context. OCR good.
+    Held for S-27.
+  source_file: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt
+- row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--bullarium-romanum-tome-xv-1629-1654
+  work: Bullarium Romanum, tome XV (1629-1654)
+  author: bullarium-romanum
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The papal bulls of Urban VIII and Innocent X. Primary records. Held for S-48.
+  source_file: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt
+- row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--innocent-x-zelo-domus-dei-20-november-1648
+  work: Innocent X, Zelo domus Dei (20 November 1648)
+  author: bullarium-romanum
+  locus: file lines 88202-88620
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The papal brief declaring the religious articles of the Peace of Westphalia null,
+    in Latin. Primary record, OCR good. Held for S-48 (the Catholic account the sweep asks
+    for; Adami and Chigi were not found).
+  source_file: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt
 - row_id: bullarium-romanum_magnum-bullarium-tomus2-pius-iv-to-innocent-ix-lat_cherubini--papal-constitutions-pius-iv-to-innocent-ix
   work: 'Magnum Bullarium Romanum, Tomus Secundus: papal constitutions of Pius IV, Pius V,
     Gregory XIII, Sixtus V, Gregory XIV and Innocent IX'
@@ -252,6 +411,35 @@ works:
     parishes; kept to the Jesuit world as its tradition text and cross-linked here as context.
     Placed on subject and window; not read for how it relates to the Roman Catechism.
   source_file: canisius_summa-doctrinae-christianae-lat_1573.txt
+- row_id: cano-melchor_de-locis-theologicis-lat_gastius1563--cano-de-locis-theologicis-1563
+  work: Cano, De locis theologicis (1563)
+  author: cano-melchor
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: 'The Salamanca Dominican''s method of theology (1563), in Latin. Second witness: the
+    OCR is poor. Held for S-07.'
+  source_file: cano-melchor_de-locis-theologicis-lat_gastius1563.txt
+- row_id: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889--capecelatro-la-vita-di-s-filippo-neri
+  work: Capecelatro, La vita di S. Filippo Neri
+  author: capecelatro
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: ita
+  note: A nineteenth-century life by a cardinal of the Oratory. Context. Held for S-66.
+  source_file: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt
+- row_id: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889--philip-neri-lettere-italian-in-capecelatro-s-documents
+  work: Philip Neri, Lettere (Italian), in Capecelatro's documents
+  author: capecelatro
+  locus: file lines 18668-20107
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Philip Neri's own letters in Italian. Primary original-language voice, OCR good. Held
+    for S-66.
+  source_file: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt
 - row_id: capuchin-constitutions_constitutiones-fratrum-minorum-capuccinorum-lat_1638--constitutiones-fratrum-minorum-capuccinorum-1638
   work: Constitutiones Fratrum Minorum Capuccinorum (1638)
   author: capuchin-constitutions
@@ -270,6 +458,16 @@ works:
   note: The order's own legislation in its general chapters from 1524 to 1593. Within this
     entry's window (1517-1650).
   source_file: carmelite-general-chapters_acta-capitulorum-generalium-v1-1318-1593-lat_wessels1912.txt
+- row_id: chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874--chaugy-memoires-sur-la-vie-et-les-vertus-de-sainte-jeanne
+  work: Chaugy, Mémoires sur la vie et les vertus de sainte Jeanne-Françoise de Chantal
+  author: chaugy
+  locus: the memoirs, file lines 1007-23605
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A life of Jane de Chantal by Mère de Chaugy, who lived with her at Annecy, in French;
+    written after 1641. Context, near-contemporary witness. OCR good. Held for S-27.
+  source_file: chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874.txt
 - row_id: chauncy-maurice_historia-aliquot-martyrum-anglorum-lat_1888--historia-aliquot-martyrum-anglorum-chauncy-1550
   work: Historia aliquot martyrum Anglorum (Chauncy; 1550)
   author: chauncy-maurice
@@ -307,6 +505,16 @@ works:
 
     '
   source_file: bellarmine_notes-of-the-church_1688.txt
+- row_id: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892--vittoria-colonna-carteggio
+  work: Vittoria Colonna, Carteggio
+  author: colonna-vittoria
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Vittoria Colonna's correspondence, with Pole, Ochino, Michelangelo and others, in
+    Italian. Primary voice, OCR fair. Held for S-52.
+  source_file: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt
 - row_id: corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--confutatio-confessionis-augustanae-1530-latin-corpus-reformatorum-27
   work: Confutatio Confessionis Augustanae (1530), Latin (Corpus Reformatorum 27)
   author: corpus-reformatorum
@@ -354,6 +562,24 @@ works:
 
     '
   source_file: council-of-trent_canons-and-decrees_waterworth1848.txt
+- row_id: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928--cuthbert-the-capuchins-vol-i-1928
+  work: Cuthbert, The Capuchins, vol. I (1928)
+  author: cuthbert
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A history of the Capuchin reform from 1525, by a Capuchin scholar who worked from
+    the order's chronicles (1928). Context. Held for S-06, the Franciscans after 1517.
+  source_file: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt
+- row_id: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928--cuthbert-the-capuchins-vol-ii-1928
+  work: Cuthbert, The Capuchins, vol. II (1928)
+  author: cuthbert
+  locus: the appendix of documents, file lines 9746-10611
+  role: context
+  confidence: needs-ruling
+  note: The second volume of Cuthbert's history, with an appendix on the early Capuchin chronicles
+    and documents in English. Context. Held for S-06.
+  source_file: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928.txt
 - row_id: deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896--deutsche-reichstagsakten-jungere-reihe-2-charles-v-s-declaration-of-19-april-1521-and-the-edict-of-worms
   work: 'Deutsche Reichstagsakten, jungere Reihe 2: Charles V''s declaration of 19 April 1521
     and the Edict of Worms'
@@ -372,6 +598,263 @@ works:
   note: The order's own legislation in its general chapters, 1601-1628. Within this entry's
     window (1517-1650).
   source_file: dominican-general-chapters_acta-capitulorum-generalium-v6-1601-1628-lat_reichert1902.txt
+- row_id: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892--erasmus-colloquia-familiaria-latin
+  work: Erasmus, Colloquia familiaria (Latin)
+  author: erasmus
+  locus: file lines 97-33458
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Colloquies (1518-1533) in Erasmus's Latin. Primary original-language voice, OCR
+    fair. The Moriae encomium in the same file was written in 1509, before any entry covers
+    him. Held for S-59.
+  source_file: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt
+- row_id: erasmus_colloquies-v1_bailey-johnson1878--erasmus-colloquies-english-by-bailey-vol-i
+  work: Erasmus, Colloquies, English by Bailey, vol. I
+  author: erasmus
+  locus: the Colloquies, file lines 2266-25127
+  role: tradition
+  confidence: needs-ruling
+  note: The Colloquies (1518-1533) in Bailey's English of 1725; the Latin is in the Leipzig
+    file. Held for S-59.
+  source_file: erasmus_colloquies-v1_bailey-johnson1878.txt
+- row_id: erasmus_colloquies-v2_bailey-johnson1878--erasmus-colloquies-english-by-bailey-vol-ii
+  work: Erasmus, Colloquies, English by Bailey, vol. II
+  author: erasmus
+  locus: the Colloquies, file lines 310-19267
+  role: tradition
+  confidence: needs-ruling
+  note: The Colloquies in Bailey's English, vol. II, with the Religious Pilgrimage. Held for
+    S-59.
+  source_file: erasmus_colloquies-v2_bailey-johnson1878.txt
+- row_id: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910--erasmus-de-libero-arbitrio-diatribe-1524
+  work: Erasmus, De libero arbitrio diatribe (1524)
+  author: erasmus
+  locus: the Latin text, file lines 1578-6188
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own Latin on free will (1524), the book Luther answered in De servo arbitrio.
+    Primary original-language voice, OCR good. On martin-luther as the outside voice his reply
+    answers. Held for S-59.
+  source_file: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt
+- row_id: erasmus_epistles-v3_nichols1917--erasmus-epistles-english-by-nichols-vol-3-to-1518
+  work: Erasmus, Epistles, English by Nichols, vol. 3 (to 1518)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's letters of 1517-1518 in English; Allen's Latin is the original. Held for
+    S-59.
+  source_file: erasmus_epistles-v3_nichols1917.txt
+- row_id: erasmus_novum-testamentum-omne-grc-lat_froben1519--erasmus-novum-testamentum-omne-1519-with-the-paraclesis-and
+  work: Erasmus, Novum Testamentum omne (1519), with the Paraclesis and the Ratio verae theologiae
+  author: erasmus
+  locus: the Paraclesis, file lines 592-962; the Ratio, 963-4017
+  role: tradition
+  confidence: needs-ruling
+  language: grc-lat
+  note: Erasmus's Greek and Latin New Testament of 1519 with his prefaces, his own Latin.
+    Primary voice; the Latin prefaces are fair OCR, the Greek poor. Held for S-59 (Erasmus,
+    a Who the sweep admits), with no entry of his own yet.
+  source_file: erasmus_novum-testamentum-omne-grc-lat_froben1519.txt
+- row_id: erasmus_complaint-of-peace-querela-pacis_open-court1917--erasmus-the-complaint-of-peace-querela-pacis-english
+  work: Erasmus, The Complaint of Peace (Querela pacis), English
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's Querela pacis (1517) in an older English version. Held for S-59.
+  source_file: erasmus_complaint-of-peace-querela-pacis_open-court1917.txt
+- row_id: erasmus_opus-epistolarum-t5-1522-1524-lat_allen1924--erasmus-letters-1252-1534-1522-1524
+  work: Erasmus, letters 1252-1534 (1522-1524)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1522-1524 in Latin, in Allen's edition. Primary original-language
+    voice, OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t5-1522-1524-lat_allen1924.txt
+- row_id: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926--erasmus-letters-1535-1801-1525-1527
+  work: Erasmus, letters 1535-1801 (1525-1527)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1525-1527 in Latin, in Allen's edition. Primary original-language
+    voice, OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt
+- row_id: erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928--erasmus-letters-1802-2081-1527-1528
+  work: Erasmus, letters 1802-2081 (1527-1528)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1527-1528 in Latin, in Allen's edition. Primary original-language
+    voice, OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt
+- row_id: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913--erasmus-letters-594-992-1517-1519
+  work: Erasmus, letters 594-992 (1517-1519)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1517-1519 in Latin, in Allen's edition. Primary original-language
+    voice, OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt
+- row_id: erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922--erasmus-letters-993-1251-1519-1521
+  work: Erasmus, letters 993-1251 (1519-1521)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1519-1521 in Latin, in Allen's edition. Primary original-language
+    voice, OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt
+- row_id: fahie_galileo-his-life-and-work_1903--fahie-galileo-his-life-and-work-1903
+  work: Fahie, Galileo, his life and work (1903)
+  author: fahie
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A life of Galileo (1903). Context. Held for S-31.
+  source_file: fahie_galileo-his-life-and-work_1903.txt
+- row_id: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856--annals-of-the-four-masters-1501-1588
+  work: Annals of the Four Masters, 1501-1588
+  author: four-masters
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: 'The annals compiled by Irish Franciscans at Donegal in 1632-1636, for 1501-1588,
+    in Irish with O''Donovan''s English: Ireland''s own record of the Reformation years. The
+    Irish is poor OCR; the English is the text to read. Held for S-14, Catholic Ireland, which
+    has no entry of its own in era 7.'
+  source_file: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt
+- row_id: four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856--annals-of-the-four-masters-1589-1616
+  work: Annals of the Four Masters, 1589-1616
+  author: four-masters
+  locus: the annals, file lines 1087-36868
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: The Four Masters for 1589-1616, in Irish with O'Donovan's English. Held for S-14.
+  source_file: four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856.txt
+- row_id: francis-de-sales_introduction-to-a-devoute-life_yakesley1613--francis-de-sales-an-introduction-to-a-devoute-life-english
+  work: Francis de Sales, An Introduction to a Devoute Life, English by I.Y. (1613)
+  author: francis-de-sales
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: 'The first English translation, printed in 1613 for English Catholic readers. Second
+    witness: the OCR is poor; the French of the Annecy edition is the text to quote.'
+  source_file: francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt
+- row_id: francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893--francis-de-sales-introduction-a-la-vie-devote-1609-1619
+  work: Francis de Sales, Introduction à la vie dévote (1609/1619)
+  author: francis-de-sales
+  locus: the text of 1619, file lines 3407-20173; the first edition from 20176
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The founding devotional text of the French school, in the author's French (Annecy,
+    1609; definitive 1619). Primary original-language voice, OCR good. Held for S-27, the
+    French school, which the sweep holds as a want.
+  source_file: francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt
+- row_id: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900--francis-de-sales-letters-i-cxx-1585-1598
+  work: Francis de Sales, Letters I-CXX (1585-1598)
+  author: francis-de-sales
+  locus: letters from file line 1452
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: His own letters of 1585-1598 in French, from the years of the Chablais mission. Primary
+    original-language voice, OCR good. Held for S-27.
+  source_file: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt
+- row_id: francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894--francis-de-sales-traitte-de-l-amour-de-dieu-1616-books-i-vi
+  work: Francis de Sales, Traitté de l'Amour de Dieu (1616), Books I-VI
+  author: francis-de-sales
+  locus: the author's Préface from file line 4430; the books to the end
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Francis de Sales's treatise of 1616 in his French, Books I-VI. Primary original-language
+    voice, OCR good. Held for S-27, the French school.
+  source_file: francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894.txt
+- row_id: friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833--friesenegger-tagebuch-von-erling-und-heiligenberg-1627-1648
+  work: Friesenegger, Tagebuch von Erling und Heiligenberg (1627-1648)
+  author: friesenegger
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: A Benedictine's diary of the Swedish war in a Bavarian village, 1627-1648. Second
+    witness, OCR poor. Held for S-03.
+  source_file: friesenegger_tagebuch-von-erling-und-heiligenberg-1627-1648-deu_1833.txt
+- row_id: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632--galileo-dialogo-1632-the-first-printing
+  work: Galileo, Dialogo (1632), the first printing
+  author: galileo
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The Dialogo in the Florence print of 1632. Second witness (long-s OCR); Favaro's edition
+    is the text to quote. Held for S-31.
+  source_file: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt
+- row_id: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897--galileo-dialogo-sopra-i-due-massimi-sistemi-del-mondo-1632
+  work: Galileo, Dialogo sopra i due massimi sistemi del mondo (1632)
+  author: galileo
+  locus: file lines 1370-27997
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The book condemned in 1633, in Galileo's Italian. Primary voice, OCR good. Held for
+    S-31, a story inside the Tridentine Church.
+  source_file: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt
+- row_id: galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895--galileo-lettera-a-madama-cristina-di-lorena-1615-and-the
+  work: Galileo, Lettera a Madama Cristina di Lorena (1615) and the Copernican writings
+  author: galileo
+  locus: file lines 12703-14692
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Galileo on Scripture and natural knowledge (1615), in Italian. Primary voice, OCR
+    good. Held for S-31.
+  source_file: galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895.txt
+- row_id: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661--galileo-the-systeme-of-the-world-dialogue-and-the-letter-to
+  work: Galileo, The Systeme of the World (Dialogue) and the Letter to the Grand Duchess,
+    English by Salusbury (1661)
+  author: galileo
+  locus: Dialogue, file lines 992-32344; Letter, from 35951
+  role: tradition
+  confidence: needs-ruling
+  note: The English of 1661, a cross-check beside the Italian of Favaro's edition. OCR fair.
+    Held for S-31.
+  source_file: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt
+- row_id: galileo_opere-v19-documenti-processo-ita-lat_favaro1907--processo-di-galileo-1611-1633-the-inquisition-record-the
+  work: Processo di Galileo, 1611-1633 (the Inquisition record, the 1616 decree, the sentence
+    and abjuration)
+  author: galileo
+  locus: file lines 17417-25894
+  role: tradition
+  confidence: needs-ruling
+  language: ita-lat
+  note: 'The Holy Office''s own record of Galileo''s case: the 1616 precept and Index decree,
+    the 1633 sentence and his abjuration, in Italian and Latin. Primary record, OCR good.
+    Held for S-31.'
+  source_file: galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt
+- row_id: general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732--the-treaty-of-munster-24-october-1648-english-1732
+  work: The Treaty of Munster, 24 October 1648 (English, 1732)
+  author: general-collection-of-treatys-v1-with-treaty-of-munster-1648
+  locus: file lines 1914-4201
+  role: tradition
+  confidence: needs-ruling
+  note: The treaty of Münster in an English translation printed in 1732. Held for S-48.
+  source_file: general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732.txt
 - row_id: gibbings_records-of-the-roman-inquisition-minorite-friar_1853--sentence-tridentine
   work: Sentence of the Roman Inquisition against a Minorite friar, 1564 (Gibbings, 1853)
   author: gibbings
@@ -435,6 +918,26 @@ works:
 
     '
   source_file: glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt
+- row_id: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567--gonsalvius-montanus-sanctae-inquisitionis-hispanicae-artes
+  work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
+  author: gonsalvius-montanus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Latin first printing (Heidelberg, 1567) of the Spanish exiles' exposure of the
+    Inquisition, with accounts of the Seville martyrs. Primary voice, OCR fair. Held for S-90.
+  source_file: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt
+- row_id: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851--gonzalez-de-montes-artes-de-la-inquisicion-espanola-spanish
+  work: González de Montes, Artes de la Inquisición española (Spanish translation, 1851)
+  author: gonzalez-de-montes
+  locus: the examples, file lines 7516-12912
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The Spanish of the exiles' book of 1567 on the Seville Inquisition, with the accounts
+    of the victims of 1559-1562. Held for S-90.
+  source_file: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt
 - row_id: guicciardini_la-storia-d-italia-v1-ita_gherardi1919--guicciardini-storia-d-italia-volume-1-gherardi
   work: Guicciardini, Storia d'Italia, volume 1 (Gherardi)
   author: guicciardini
@@ -471,6 +974,24 @@ works:
   note: His history of Italy in his own Italian; an outside witness. No census entry is Italy's
     politics, so the work sits on these entries.
   source_file: guicciardini_la-storia-d-italia-v4-ita_gherardi1919.txt
+- row_id: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884--hickson-ed-the-1641-depositions-and-the-high-court-of
+  work: Hickson (ed.), the 1641 depositions and the High Court of Justice records, vol. II
+  author: hickson
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: More depositions and the Cromwellian court's records (1652-1654), in a hostile editorial
+    frame. Contested. Held for S-14.
+  source_file: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt
+- row_id: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884--hickson-ed-the-1641-depositions-vol-i
+  work: Hickson (ed.), the 1641 depositions, vol. I
+  author: hickson
+  locus: the depositions, file lines 8133-19169
+  role: tradition
+  confidence: needs-ruling
+  note: Sworn depositions of Protestant settlers on the rising of 1641, printed with a hostile
+    editorial frame (1884). One side's testimony; contested. Held for S-14.
+  source_file: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt
 - row_id: hospitallers_statuti-della-sacra-religione-di-s-giovanni-gierosolimitano-ita_bosio1589--gli-statuti-della-sacra-religione-di-s-giovanni-gierosolimitano-bosio-1589
   work: Gli statuti della sacra religione di S. Giovanni Gierosolimitano (Bosio, 1589)
   author: hospitallers
@@ -490,6 +1011,25 @@ works:
     preface, not on the title page. An outside witness. No census entry is the Jews of Europe,
     so the work sits on this entry.
   source_file: ibn-verga_historia-judaica-shevet-yehudah-lat_gentius1651.txt
+- row_id: jane-de-chantal_selected-letters_visitation-harrow1918--jane-de-chantal-selected-letters-english-1918
+  work: Jane de Chantal, Selected Letters (English, 1918)
+  author: jane-de-chantal
+  locus: letters from file line 547
+  role: tradition
+  confidence: needs-ruling
+  note: Her letters in an English translation of 1918; the French of the Plon edition is the
+    original. Held for S-27.
+  source_file: jane-de-chantal_selected-letters_visitation-harrow1918.txt
+- row_id: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877--jane-de-chantal-letters-i-ccclxi-c-1606-1621
+  work: Jane de Chantal, letters I-CCCLXI (c. 1606-1621)
+  author: jane-de-chantal
+  locus: the letters from file line 1296
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Jane de Chantal's own letters, c. 1606-1621, in French. Primary original-language
+    voice; OCR fair. Held for S-27.
+  source_file: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt
 - row_id: jewel_apologia-ecclesiae-anglicanae-lat_1838--epistola-ad-virum-nobilem-d-scipionem-patricium-venetum-de-concilio-tr
   work: Epistola ad virum nobilem D. Scipionem, patricium Venetum, de Concilio Tridentino
     (1562)
@@ -555,6 +1095,70 @@ works:
   confidence: provisional
   note: A nun's own account of Geneva in the 1520s and 1530s, from the old church's side.
   source_file: jussie_le-levain-du-calvinisme-fra_revilliod-fick1853.txt
+- row_id: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898--keating-eochair-sgiath-an-aifrinn-irish
+  work: Keating, Eochair-sgiath an Aifrinn (Irish)
+  author: keating
+  locus: file lines 779-6835
+  role: tradition
+  confidence: needs-ruling
+  language: gle
+  note: 'Keating''s defence of the Mass in Irish (about 1615), for a Catholic people under
+    Protestant rule. Second witness: the Irish OCR is poor. Held for S-14.'
+  source_file: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902--keating-foras-feasa-ar-eirinn-vol-i
+  work: Keating, Foras Feasa ar Éirinn, vol. I
+  author: keating
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Geoffrey Keating, a Catholic priest of Tipperary, wrote this history of Ireland in
+    Irish about 1634 against the English writers' account. Primary original-language voice
+    (the Irish is poor OCR; the facing English reads well). Held for S-14.
+  source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902.txt
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908--keating-foras-feasa-ar-eirinn-vol-ii
+  work: Keating, Foras Feasa ar Éirinn, vol. II
+  author: keating
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Geoffrey Keating, a Catholic priest of Tipperary, wrote this history of Ireland in
+    Irish about 1634 against the English writers' account. Primary original-language voice
+    (the Irish is poor OCR; the facing English reads well). Held for S-14.
+  source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908.txt
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v3-gle-eng_dinneen1908--keating-foras-feasa-ar-eirinn-vol-iii
+  work: Keating, Foras Feasa ar Éirinn, vol. III
+  author: keating
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Geoffrey Keating, a Catholic priest of Tipperary, wrote this history of Ireland in
+    Irish about 1634 against the English writers' account. Primary original-language voice
+    (the Irish is poor OCR; the facing English reads well). Held for S-14.
+  source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v3-gle-eng_dinneen1908.txt
+- row_id: keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914--keating-foras-feasa-ar-eirinn-vol-iv
+  work: Keating, Foras Feasa ar Éirinn, vol. IV
+  author: keating
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Geoffrey Keating, a Catholic priest of Tipperary, wrote this history of Ireland in
+    Irish about 1634 against the English writers' account. Primary original-language voice
+    (the Irish is poor OCR; the facing English reads well). Held for S-14.
+  source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914.txt
+- row_id: keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890--keating-tri-bior-ghaoithe-an-bhais-irish
+  work: Keating, Trí Bior-ghaoithe an Bháis (Irish)
+  author: keating
+  locus: the text, file lines 202-14062
+  role: tradition
+  confidence: needs-ruling
+  language: gle
+  note: 'Keating''s treatise on death (about 1625-1631), Irish Catholic devotional prose in
+    Irish. Second witness: the Irish OCR is poor. Held for S-14.'
+  source_file: keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890.txt
 - row_id: kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911--kidd-documents-of-the-continental-reformation-aleander-the-emperor-s-declaration-and-the-edict-of-worms
   work: 'Kidd, Documents of the Continental Reformation: Aleander, the Emperor''s declaration
     and the Edict of Worms'
@@ -606,6 +1210,16 @@ works:
     as its tradition text; cross-linked here as context only. Placed on a mention count; not
     read.
   source_file: lainez_epistolae-et-acta-v8-lat_1917.txt
+- row_id: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848--luis-de-granada-guia-de-pecadores-and-introduccion-del
+  work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
+  author: luis-de-granada
+  locus: the Guía, file lines 2174-28110
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The Dominican Luis de Granada's guide for sinners (1556-67) and part of the Símbolo
+    de la fe, in Spanish. Primary original-language voice, OCR good. Held for S-07.
+  source_file: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt
 - row_id: luis-de-granada_of-prayer-and-meditation_hopkins1582--of-prayer-and-meditation
   work: Of Prayer, and Meditation (Libro de la oracion y meditacion), fourteen meditations
     for the seven days of the week with the treatise on prayer, Elizabethan English of 1582
@@ -661,6 +1275,16 @@ works:
   note: His own writings in a translator's English; an outside witness. No census entry is
     Italy's politics, so the work sits on these entries.
   source_file: machiavelli_historical-political-and-diplomatic-writings-v4_detmold1882.txt
+- row_id: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870--estratto-del-processo-di-pietro-carnesecchi-1566-1567-ed
+  work: Estratto del processo di Pietro Carnesecchi (1566-1567), ed. Manzoni
+  author: manzoni
+  locus: file lines 8878-26740
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The Roman Inquisition's record of Carnesecchi's trial, with his answers on Valdés,
+    Colonna, Pole and the Beneficio, in Italian. Primary record, OCR fair. Held for S-52.
+  source_file: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt
 - row_id: marnix_bijenkorf-der-h-roomsche-kerke-nld_1858--de-bijenkorf-der-h-roomsche-kerke-2
   work: De Bijenkorf der H. Roomsche Kerke (1569)
   author: marnix
@@ -686,6 +1310,156 @@ works:
 
     '
   source_file: marnix_beehive-of-the-romish-church_gilpin1623.txt
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--menendez-pelayo-historia-de-los-heterodoxos-espanoles-ii-the
+  work: 'Menéndez Pelayo, Historia de los heterodoxos españoles, II: the Protestants of Valladolid
+    and Seville'
+  author: menendez-pelayo
+  locus: Book IV, the Reformation in Spain
+  role: context
+  confidence: needs-ruling
+  note: A Catholic scholar's history of the Spanish Protestants of 1557-1560 (1880), for S-90
+    in era 7. Added by the eras 7 to 9 sweep, batch 4. Context.
+  source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
+- row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v1_1874.txt
+- row_id: moran_spicilegium-ossoriense-v2_1878--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v2_1878.txt
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which
+    has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
+    and English.
+  source_file: moran_spicilegium-ossoriense-v3_1884.txt
+- row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
+  work: Ochino, Sermons, English by Argentyne (1548)
+  author: ochino
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Six sermons by Ochino, the Capuchin general who fled Italy in 1542, printed in English
+    at Ipswich in 1548. Second witness, OCR poor. Held for S-52 and S-06.
+  source_file: ochino_sermons_argentyne-scoloker1548.txt
+- row_id: olier_oeuvres-completes-fra_migne1856--olier-uvres-completes-catechisme-chretien-journee-chretienne
+  work: Olier, Œuvres complètes (Catéchisme chrétien, Journée chrétienne, letters)
+  author: olier
+  locus: the Catéchisme, file lines 36379-40525
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The founder of Saint-Sulpice, in his French; some works fall after 1650. Primary original-language
+    voice; OCR fair (columns). Held for S-27.
+  source_file: olier_oeuvres-completes-fra_migne1856.txt
+- row_id: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677--ortiz-de-zuniga-annales-de-sevilla-the-black-people-and
+  work: 'Ortiz de Zúñiga, Annales de Sevilla: the black people and their confraternity'
+  author: ortiz-de-zuniga
+  locus: file lines 46563-46652, 77485-77494, 89563-89572
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The annals of Seville (1677), with passages on the black people of the city, their
+    mayoral and their confraternity of Our Lady of the Angels; written after 1650, so context.
+    OCR fair. Held for S-91.
+  source_file: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt
+- row_id: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850--o-sullivan-beare-historiae-catholicae-iberniae-compendium
+  work: O'Sullivan Beare, Historiae Catholicae Iberniae compendium (1621)
+  author: osullivan-beare
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: An Irish Catholic exile's history of Catholic Ireland under Elizabeth, written in
+    Spain (Lisbon, 1621), in Latin. Primary voice, OCR fair. Held for S-14.
+  source_file: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt
+- row_id: osullivan-beare_ireland-under-elizabeth_byrne1903--o-sullivan-beare-ireland-under-elizabeth-english-1903
+  work: O'Sullivan Beare, Ireland under Elizabeth (English, 1903)
+  author: osullivan-beare
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: An English translation (1903) of the Elizabethan part of O'Sullivan Beare's history.
+    Held for S-14.
+  source_file: osullivan-beare_ireland-under-elizabeth_byrne1903.txt
+- row_id: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911--francisco-de-osuna-tercer-abecedario-espiritual-1527
+  work: Francisco de Osuna, Tercer abecedario espiritual (1527)
+  author: osuna
+  locus: file lines 39360-71922
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Spanish Franciscan's book of prayer (1527), the one Teresa of Ávila says taught
+    her; in Spanish. Primary original-language voice, OCR good. Held for S-06, as the Franciscan
+    voice of the 1520s-30s.
+  source_file: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--bernardino-ochino-from-the-prediche
+  work: Bernardino Ochino, from the Prediche
+  author: paladino
+  locus: file lines 4273-10541
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Ochino's sermons in Italian, in extracts. Primary voice, OCR good. Held for S-52.
+  source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--lettere-di-valdesiani-colonna-carnesecchi-flaminio-and
+  work: Lettere di valdesiani (Colonna, Carnesecchi, Flaminio and others)
+  author: paladino
+  locus: file lines 2281-4268
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Letters of Juan de Valdés's circle in Italian. Primary voices, OCR good. Held for
+    S-52.
+  source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927--paleario-actio-in-pontifices-romanos-morata-and-curione
+  work: Paleario, Actio in pontifices Romanos; Morata and Curione, letters
+  author: paladino
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Paleario's Actio and the letters of Olimpia Morata and Celio Secondo Curione, in Latin.
+    Primary voices, OCR good. Held for S-52.
+  source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt
+- row_id: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913--trattato-utilissimo-del-beneficio-di-giesu-cristo-crocifisso
+  work: Trattato utilissimo del beneficio di Giesù Cristo crocifisso (1543)
+  author: paladino
+  locus: file lines 74-2276
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The Beneficio di Cristo (Venice, 1543), the book of the Italian evangelicals, in Italian.
+    Primary original-language voice, OCR good. Held for S-52, a gap story.
+  source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
+- row_id: paleario_benefit-of-christs-death-ita-fra-eng_babington1855--the-benefit-of-christ-s-death-italian-1543-facsimile-french
+  work: 'The Benefit of Christ''s Death: Italian 1543 (facsimile), French 1551, English 1548'
+  author: paleario
+  locus: Italian, file lines 4058-8738; English from about 12465
+  role: tradition
+  confidence: needs-ruling
+  language: ita-fra-eng
+  note: The 1543 Venice print in facsimile with the French of 1551 and Courtenay's English
+    of 1548; a second witness to the Italian beside Paladino's text, and the sixteenth-century
+    English. Held for S-52.
+  source_file: paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt
 - row_id: pallavicino_istoria-del-concilio-di-trento-tomo3-libri17-24-ita_classici-sacri1846--istoria-libri-17-24
   work: Istoria del Concilio di Trento (Pallavicino), Libri XVII-XXIV, the Classici Sacri
     edition of 1846 (Tomo III), the same books as the Parte terza of 1664
@@ -896,6 +1670,25 @@ works:
     the contents list and five-point sampling, without reading the 1564 section through. No
     public-domain English translation found.'
   source_file: reusch_indices-librorum-prohibitorum-sechzehnten-jahrhunderts-deu-lat_1886.txt
+- row_id: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844--rinuccini-nunziatura-in-irlanda-italian
+  work: Rinuccini, Nunziatura in Irlanda (Italian)
+  author: rinuccini
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: The nuncio's letters and report in the original Italian (1645-1649). Primary original-language
+    voice, OCR fair. Held for S-14.
+  source_file: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt
+- row_id: rinuccini_embassy-in-ireland-1645-1649_hutton1873--rinuccini-the-embassy-in-ireland-1645-1649-english
+  work: Rinuccini, The Embassy in Ireland, 1645-1649 (English)
+  author: rinuccini
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The papal nuncio to the Confederate Catholics of Kilkenny, his letters and report,
+    in English (1873); the Italian is the original. Held for S-14.
+  source_file: rinuccini_embassy-in-ireland-1645-1649_hutton1873.txt
 - row_id: roman-breviary_bute1908--martyrology-oct-24-27-nagran-elesbaan--voice
   work: Roman Martyrology, 24 October (Aretas and the martyrs of Nagran) and 27 October (King
     Elesbaan of Ethiopia)
@@ -956,6 +1749,27 @@ works:
 
     '
   source_file: sarpi_history-of-the-council-of-trent_brent1676.txt
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902--schafer-beitrage-vol-ii-the-inquisition-s-documents-with-the
+  work: 'Schäfer, Beiträge, vol. II: the Inquisition''s documents, with the Seville congregation'
+  author: schaefer-ernst
+  locus: the Seville documents, from file line 18256
+  role: tradition
+  confidence: needs-ruling
+  language: deu-spa
+  note: The Inquisition's own reports and trial summaries of the Seville autos of 1559-1562
+    and after, printed from the archives in Spanish (1902). The persecutors' record of the
+    Seville Protestants. OCR good. Held for S-90.
+  source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902--schafer-beitrage-vol-iii-the-valladolid-documents
+  work: 'Schäfer, Beiträge, vol. III: the Valladolid documents'
+  author: schaefer-ernst
+  locus: from file line 168
+  role: tradition
+  confidence: needs-ruling
+  language: deu-spa
+  note: The Inquisition's record of the Valladolid Protestants, 1558-1560, with the trials
+    of Marina de Guevara and Pedro de Cazalla, in Spanish (1902). OCR fair. Held for S-90.
+  source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt
 - row_id: schaff_creeds-of-christendom-v2-greek-latin-creeds_1878--canons-and-dogmatic-decrees-of-trent-latin
   work: The Canons and Dogmatic Decrees of the Council of Trent, Latin text with English (Schaff's
     selection)
@@ -1007,6 +1821,16 @@ works:
     as its tradition text; cross-linked here as context only. Placed on a mention count; not
     read.
   source_file: society-of-jesus_institutum-societatis-iesu-v1-lat_1892.txt
+- row_id: soto-domingo_de-iustitia-et-iure-lat_portonariis1553--soto-de-iustitia-et-iure-1553
+  work: Soto, De iustitia et iure (1553)
+  author: soto-domingo
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Salamanca Dominican's treatise on justice and law (1553), in Latin. Primary voice;
+    OCR fair. Held for S-07.
+  source_file: soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt
 - row_id: teresa-of-avila_libro-de-la-vida-spa_silverio1915--vida-tridentine
   work: Libro de la Vida (Silverio 1915), the Spanish of the chapters on the confessors and
     the Inquisition
@@ -1092,6 +1916,35 @@ works:
   note: A Jewish writer's own book in Portuguese; an outside witness. No census entry is the
     Jews of Europe, so the work sits on this entry.
   source_file: usque_consolacam-as-tribulacoens-de-israel-por_mendes-dos-remedios1906.txt
+- row_id: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861--valdes-alfabeto-christiano-english-by-wiffen
+  work: Valdés, Alfabeto christiano, English by Wiffen
+  author: valdes-juan
+  locus: the dialogue from file line 2986
+  role: tradition
+  confidence: needs-ruling
+  note: Valdés's dialogue with Giulia Gonzaga (Naples, 1536; printed 1546), in Wiffen's English.
+    Held for S-52.
+  source_file: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt
+- row_id: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860--valdes-le-cento-e-dieci-divine-considerazioni-italian
+  work: Valdés, Le cento e dieci divine considerazioni (Italian)
+  author: valdes-juan
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: Valdés's 110 Considerations in the Italian in which they first circulated (printed
+    Basel, 1550). Primary original-language voice, OCR good. Held for S-52.
+  source_file: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt
+- row_id: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862--valdes-ziento-i-diez-consideraziones-spanish
+  work: Valdés, Ziento i diez consideraziones (Spanish)
+  author: valdes-juan
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The 110 Considerations in Spanish, from the Hamburg manuscript and the 1855 edition.
+    OCR fair. Held for S-52.
+  source_file: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt
 - row_id: valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586--vita-tridentine
   work: Vita Caroli Borromei with Episcopus and Cardinalis (Valier, 1586)
   author: valier
@@ -1102,3 +1955,128 @@ works:
     placed for the whole-church world as context on the same footing as the other Borromeo
     Lives, pending the Borromean Milan ruling in that dossier.
   source_file: valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586.txt
+- row_id: vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923--vincent-de-paul-conferences-to-the-daughters-of-charity-1634
+  work: Vincent de Paul, conferences to the Daughters of Charity (1634-1654)
+  author: vincent-de-paul
+  locus: the conferences from file line 1077
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Vincent's conferences to the Daughters of Charity, taken down as he spoke, in French;
+    the later ones pass the entry's 1650 line. Primary voice; OCR fair. Held for S-27.
+  source_file: vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923.txt
+- row_id: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920--vincent-de-paul-letters-1-416-1607-1639
+  work: Vincent de Paul, letters 1-416 (1607-1639)
+  author: vincent-de-paul
+  locus: letters from file line 1587
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Vincent de Paul's own letters in French, 1607-1639, in Coste's edition. Primary original-language
+    voice; OCR fair. Held for S-27.
+  source_file: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt
+- row_id: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917--vitoria-de-indis-and-de-iure-belli-relectiones-1539-latin
+  work: Vitoria, De Indis and De iure belli relectiones (1539), Latin and English
+  author: vitoria
+  locus: English, file lines 5638-11352; Latin, 12973-19972
+  role: tradition
+  confidence: needs-ruling
+  language: eng-lat
+  note: The Salamanca Dominican's lectures of 1539 on the Indians of the Americas and on war,
+    in Latin with Bate's English. Primary voice, OCR good. Held for S-07, the Dominicans and
+    the School of Salamanca.
+  source_file: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt
+- row_id: vitoria_relecciones-teologicas-t1-spa_torrubiano1917--vitoria-relecciones-teologicas-spanish-1917-vol-i
+  work: Vitoria, Relecciones teológicas, Spanish (1917), vol. I
+  author: vitoria
+  locus: De los indios, file lines 1954-7652
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Spanish translation of Vitoria's lectures (1917). Held for S-07.
+  source_file: vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt
+- row_id: vitoria_relectiones-theologicae-xii-lat_boyer1557--vitoria-relectiones-theologicae-xii-1557
+  work: Vitoria, Relectiones theologicae XII (1557)
+  author: vitoria
+  locus: De Indis, file lines 10734-16282
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The first printing of Vitoria's twelve lectures (Lyon, 1557), in Latin. Second witness
+    beside the 1917 text; OCR fair. Held for S-07.
+  source_file: vitoria_relectiones-theologicae-xii-lat_boyer1557.txt
+- row_id: von-gebler_galileo-galilei-and-the-roman-curia_sturge1879--von-gebler-galileo-galilei-and-the-roman-curia-english-1879
+  work: Von Gebler, Galileo Galilei and the Roman Curia (English, 1879)
+  author: von-gebler
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century study of the case from the Vatican record. Context. Held for
+    S-31.
+  source_file: von-gebler_galileo-galilei-and-the-roman-curia_sturge1879.txt
+- row_id: wadding_annales-minorum-t16-1517-1540-lat_fonseca1736--wadding-annales-minorum-tome-xvi-1517-1540
+  work: Wadding, Annales Minorum, tome XVI (1517-1540)
+  author: wadding
+  locus: the bull Ite vos, file lines 3714-4175; the Capuchins from 17483
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Franciscan annals of Luke Wadding for 1517-1540, with Leo X's bull of 1517 dividing
+    Observants and Conventuals and the first Capuchins, in Latin. Primary for the order's
+    record; OCR fair. Held for S-06.
+  source_file: wadding_annales-minorum-t16-1517-1540-lat_fonseca1736.txt
+- row_id: westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648--friedens-schlu-zu-munster-german-1648
+  work: Friedens-Schluß zu Münster (German, 1648)
+  author: westphalia
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The treaty of Münster in a German print of 1648. Second witness. Held for S-48.
+  source_file: westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648.txt
+- row_id: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648--friedens-schlu-zu-onabruck-german-1648
+  work: Friedens-Schluß zu Oßnabrück (German, 1648)
+  author: westphalia
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The treaty of Osnabrück in a German print of 1648. Second witness (Fraktur OCR) beside
+    Zeumer's Latin. Held for S-48.
+  source_file: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+- row_id: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865--valdes-the-hundred-and-ten-considerations-english-by-betts
+  work: Valdés, The Hundred and Ten Considerations, English by Betts
+  author: wiffen
+  locus: file lines 12610-27781
+  role: tradition
+  confidence: needs-ruling
+  note: Betts's English of the 110 Considerations (1865). Held for S-52.
+  source_file: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt
+- row_id: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865--wiffen-life-of-juan-de-valdes
+  work: Wiffen, Life of Juan de Valdés
+  author: wiffen
+  locus: file lines 574-12606
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century life of Valdés. Context. Held for S-52.
+  source_file: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt
+- row_id: wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873--wilson-ed-the-life-of-s-vincent-de-paul-1873
+  work: Wilson (ed.), The Life of S. Vincent de Paul (1873)
+  author: wilson-r-f
+  locus: the letters in English from file line 9947
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century English life with an appendix of Vincent's letters in English.
+    Context and an English cross-check. Held for S-27.
+  source_file: wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt
+- row_id: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913--instrumentum-pacis-osnabrugense-1648-with-article-v
+  work: Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense
+  author: zeumer
+  locus: file lines 29830-32880
+  role: tradition
+  confidence: needs-ruling
+  language: lat-deu
+  note: 'The Peace of Westphalia in its Latin text: Article V on the churches, the normal
+    year 1624, and the extension of the peace to the Reformed. Primary record, OCR fair. Held
+    for S-48, a gap story; shelved on the Catholic and Reformed entries it rules on.'
+  source_file: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt
