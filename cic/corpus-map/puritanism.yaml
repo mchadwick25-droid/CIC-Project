@@ -425,6 +425,16 @@ works:
 
     '
   source_file: church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910.txt
+- row_id: coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649--coppe-a-fiery-flying-roll-with-the-second-roll-1649
+  work: Coppe, A Fiery Flying Roll, with the second roll (1649)
+  author: coppe
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A Ranter's prophetic tract of 1649 in both its parts, from a photographic facsimile
+    of the 1649 print. Primary voice; OCR fair to poor, a second witness quoted only from
+    the page images. Held for S-92.
+  source_file: coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt
 - row_id: coppe_second-fiery-flying-roule_1649--coppe-a-second-fiery-flying-roule-1649
   work: Coppe, A Second Fiery Flying Roule (1649)
   author: coppe
