@@ -18,7 +18,8 @@ Ruling 7, in his words: "1, the scattered households first, then a thin-record t
 | 0 Slate | Done 2026-12-04. Census edges for the entry: continued as `roman-church-third-century`; argued against `montanism-the-new-prophecy`, `marcion-marcionism`, `valentinian-and-other-gnostic-christianities`. No census change or overlap to rule on. |
 | 1 Research (source sheet, outline) | Done 2026-12-04; heart under the 675-word line, no ruling needed |
 | 2 Outline check, fix pass | Check: FIX, 5 blocking. Fix pass: 8 applied verbatim, 5 worded by hand, 1 BLOCKING not applied (length, about 800 words against the 675 line). Stopped for Mark; ruled (below). See `Fixes.md`. |
-| 3 Write | Draft written (Opus hand): 1,141 words, grade 8.1, passes the scorer. Over the ruled about 800 words (about 7.6 minutes). Cut first list is empty, so the writer stopped. Stopped for Mark on length (below). Overlap check and steps 4 to 6 not yet run. |
+| 3 Write | Draft written (Opus hand): 1,141 words, grade 8.1, passes the scorer. Over the ruled about 800 words (about 7.6 minutes). Cut first list is empty, so the writer stopped. Stopped for Mark on length; ruled (below): outline rebuilt for form. First draft kept as `Draft_round1_record.txt`, not reviewed. |
+| 2b Rebuild (round 2 of 3) | Outline rebuilt by a fresh Opus researcher, then new outline check, fix pass, new write to about 800 words |
 | 4 Brief review | |
 | 5 Card | |
 | 6 Final check, grade, blind comparison | |
@@ -36,4 +37,5 @@ Open-Gaps 492 and 493 (`Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md`
 - No metered model spend and no recording without Mark's approval by name, with a cap.
 - Whether this brief is frozen as the tradition model is Mark's separate ruling, not part of release.
 - Length problem, 2026-12-04: the writer reports the seven beats told whole, with the credits and qualifiers the Do not say list requires, take about 830 words for the events alone; the draft is 1,141. Options for Mark: rule the length to about 1,140 words for this story; name what moves to the card (the writer's candidates: part of the Sunday gathering account, part of the manual's prayer, the Ignatius paragraph) and send it back to research and the outline check; or raise the kit's tradition line by change order.
+- Form ruling, passed on by the launching session (`session_01JMNsSDvGsfLK1dVmhumQ87`); Mark's words checked in that session's record: "yes follow your recomindation" (chat, 2026-12-04), choosing: send it back to the outline for form, not length. Full text is in `Header.md`. Second round of the kit's three.
 - Hand costs: writer (Opus): not yet read from the session record; to be filled in.
