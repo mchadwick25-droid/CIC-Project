@@ -59,4 +59,10 @@ Limits: nothing in parts is recorded or released; no pull request into `main` ex
 
 ### Hand costs (this run)
 
-(filled in as each hand returns)
+(Hand costs are read from the session record by hand; not yet read. Hands run so far, all Opus: research, outline check, fix pass, writer.)
+
+### State at the stop (tool failure, 2026-12-04)
+
+- Done: new outline in three parts; outline check (FIX, 7 blocking, all applied in the fix pass, none set aside); three parts written (`*.part1.txt` to `*.part3.txt`, joined as `*.brief.txt`). Readability passes on each part and the whole.
+- Stopped at step 4: `build_set.py` cannot present parts (Open-Gaps 497 (b)). No reader, review, revision, card, final check, grade or comparison has run. Nothing patched or worked around.
+- Other items for Mark: parts run longer than the kit's range (Open-Gaps 497 (d)); the writer role bars the source sheet though some beats are only row IDs (497 (c)).
