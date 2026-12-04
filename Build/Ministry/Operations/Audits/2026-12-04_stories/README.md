@@ -71,3 +71,15 @@ Limits: nothing in parts is recorded or released; no pull request into `main` ex
 
 - On the writer's length, after being told the kit says parts of about 2:00 to 2:30 and about 1,200 words in all: "3 parts 2 1/2 to 3 1/2 minutes give us over 10 minutes total" (chat, 2026-12-04). Read as the told-in-parts size for this trial: three parts of about 2:30 to 3:30 each (about 375 to 525 words at 150 a minute). The draft's parts (407 to 427 words) sit inside that, so the length flag is closed for this story. `kinds/tradition.md` still carries the older figures; changing it is a kit change order, to be run by a kit session, not by this run. Hands in this run read the kind kit as it stands.
 - Still open and unanswered: how `build_set.py` should present parts (Open-Gaps 497 (b)). The run waits on that.
+
+### Re-plan to the new part size (2026-12-04)
+
+Message from the launching session (`session_01JMNsSDvGsfLK1dVmhumQ87`), passing on Mark's words in his thread "Brief length vs. story completeness" (`session_01JMNsSAWS5rM6CsdwsT93wK`): "send to the engine cordinator thread and get them going on scatterd household churches" (2026-12-04). It reports pull request 1906, merged to `main`: Decision-Log, "Brief kit change order: the size of a part, and what moves when the parts are full", 2026-12-04, and `kinds/tradition.md` (Length; A story told in parts). I merged `origin/main` and read the kind kit's text myself: each part about 2:00 to 3:30 (300 to 525 words), three parts up to about 10:30 (1,575 words), outline up to about 2,400 words; a part takes what its sources tell; no link in the line of thought is cut for length; people and happenings move first to their own briefs with one clause naming them; a link still out goes to Mark.
+
+What is done: the earlier outline, check, fixes and parts are kept as named records (`Outline_parts_v1.md`, `Outline_Check_parts_v1.md`, `Fixes_parts_v1.md`, `Draft_parts_v1.part1.txt` to `.part3.txt` and `.brief.txt`) and go to no hand. A fresh research hand re-plans from the source sheet to the new size, then the outline check, fix pass and write run again.
+
+Not settled, and not for this run to settle:
+1. How `build_set.py` presents parts (Open-Gaps 497 (b)). Put to Mark by the launching session. If this run reaches step 4 first, it stops there.
+2. Whether this re-plan counts as a new outline round. Open. Whatever the count, a blocking outline finding the fix pass does not apply stops for Mark.
+
+The context here is small, so this thread carries on rather than handing over to a fresh session; hand over at 200,000 tokens.
