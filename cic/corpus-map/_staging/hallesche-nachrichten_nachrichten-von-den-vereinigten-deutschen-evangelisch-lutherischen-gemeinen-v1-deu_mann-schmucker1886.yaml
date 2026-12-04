@@ -2,7 +2,7 @@ source_file: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-eva
 assignments:
 - row_id: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886--hallesche-nachrichten-v1
   work: Hallesche Nachrichten, new edition, vol. 1 (1886)
-  author: schulze
+  author: hallesche-nachrichten
   locus: the whole volume; the contents list at file line 629
   atlas_ids:
   - german-pietism-spener-francke-halle

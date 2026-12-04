@@ -1,0 +1,11 @@
+source_file: new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt
+assignments:
+- row_id: new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901--ecclesiastical-records-v1
+  work: Ecclesiastical Records, State of New York, vol. I (1901)
+  author: new-york-state-historian
+  locus: Michaelius's letter of 1628, file lines 4932-7149; the contents list at 166
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: The Classis of Amsterdam's records and correspondence with its American churches from 1621, in English, with Michaelius's letter of 1628. S-22 and S-39 are not yet on the tree; whether the entry takes the text is the tree's question. OCR good.

@@ -1,0 +1,11 @@
+source_file: versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt
+assignments:
+- row_id: versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904--michaelius-letter-1628
+  work: Michaelius, letter from Manhattan, 8 August 1628 (Versteeg, 1904)
+  author: versteeg
+  locus: the Dutch transcript, file lines 1684-2280; the English translation, 2292-2876
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: tradition
+  confidence: needs-ruling
+  note: A Dutch Reformed minister's own letter from Manhattan in 1628, in Dutch and English, within the entry's window of 1570-1650. S-39 is not yet on the tree; whether the entry takes the text is the tree's question. OCR good.
