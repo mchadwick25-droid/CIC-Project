@@ -30,6 +30,8 @@ Check the card as the card role's check list below gives it, with `Card_Edits.md
 
 `Final_Check.md` holds the blind renderings, the quote table with its counts and each card change it needs (each `secondReading` as "same", "minor" or "changes meaning", and any `original` to correct), the marks for each changed sentence, and the card findings. Give PASS, or FIX with each change exact (the file, the old text, the new text). A finding is BLOCKING only under the bar, the numbered list in Part 3 of the kit, and cites its number; a note is given as an exact change or noted, never a reason for another round. If a BLOCKING fault cannot be settled by an exact change, say so plainly: the story then goes to Mark. "Could be stronger" is not a finding.
 
+For a tradition, add the four counts the kit names (Part 3, Mark sees everything) to `Final_Check.md`, as tallies with no judgment: the acts of generosity and care the brief tells beside the number the outline holds; the people named, and how many act only as voices of the community; what the brief opens on and closes on; and what was cut for length, with any cut that was a reason, or was faith, generosity or daily life.
+
 Write each finding on the changed sentences, each NOT HELD and each craft line NOT MET, also to `{FOLDER}/Final_Check_Findings.json`, for the grade: `{"story": "{SLUG}", "findings": [{"quote": "<the sentence>", "bar": 1, "why": "<one line>"}]}`, with an empty list where there are none.
 
 Edit nothing else and do not commit. Reply in under 150 words.

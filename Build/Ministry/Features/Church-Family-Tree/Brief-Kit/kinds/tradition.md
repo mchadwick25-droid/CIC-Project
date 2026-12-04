@@ -6,18 +6,18 @@
 
 ## The heart
 
-- **The essence:** who they were, when and where, and what held them together.
+- **The essence:** who they were, when and where, and what they gave themselves to.
 - **Who they were:** the community, by a name a narrator can say aloud.
-- **When and where:** their time and place.
-- **What they faced:** what brought them into being, what pressed on them, and what ended or changed them.
-- **What they believed:** what they held and what they fought over, told as they held it, in their own words where the record gives them.
-- **How they practiced:** worship, prayer, daily life, and how they formed their people.
+- **When and where:** their time and place, and what brought them into being where the old sources show it.
+- **What they believed:** what they held, told as they held it, in their own words where the record gives them, and why it mattered to them.
+- **How they lived it out:** worship, prayer, daily life, how they formed their people, what they gave and whom they cared for. How they followed Jesus as they understood it, with the reasons they gave.
+- **What they faced and endured:** what pressed on them and how they bore it, told from their side where the record holds their account, and why they held on.
 - **What held them together:** the one or two things everything else turned on. For a built world, its gravities, in plain words.
 - **What came of them:** who carries it on, or what was handed down.
 
 ## The form: a story
 
-The heart is what the story carries, never a list of sections. Open on one moment from the record: a gathering, a trial, a hymn sung, a letter sent. Follow the community through time, through real people and what happened to them. What they faced is the story's tension. What they believed and how they practiced come through what people did and said. End on the community itself.
+The heart is what the story carries, never a list of sections. Open on one moment from the record of their shared life: a gathering, a hymn sung, a gift carried, a letter sent. Say who they were, when and where. Then follow one line of thought: what they believed, how that belief was lived, what that life met and endured, and what came of them. Show each part through moments from the record, each placed in its own time and city in a clause. Their own reasons, in their own words, carry the listener from one part to the next. A "because" between two parts stands on a source line like any other. People appear as voices of the community: a person is named for what they show of it, their own story belongs to their own brief, and ordinary members come first where the record shows them. End on the community itself.
 
 ## Sources
 
@@ -29,7 +29,7 @@ At least about two minutes, unless the record is too thin to carry it. Length is
 
 ## Traps
 
-An encyclopedia entry; a founder's biography; a list of beliefs with no people in it; only the leaders and none of the ordinary believers; settling what the record leaves open.
+An encyclopedia entry; a founder's biography; a list of beliefs with no people in it; only the leaders and none of the ordinary believers; a run of documents or witnesses, one to a paragraph; one quarrel told as the whole tradition; settling what the record leaves open.
 
 ## References
 

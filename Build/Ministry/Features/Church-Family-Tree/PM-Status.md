@@ -1,8 +1,14 @@
-# Church Family Tree: project manager status, 2026-12-03
+# Church Family Tree: project manager status, 2026-12-04
 
 Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 ## Now
+
+- **The Brief Kit's focus is changed, traditions first** (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04). Its other parts are kept as they are. The changes are in `Brief-Kit/Kit.md` (Part 1, Part 2, bar lines 28 to 31) and `Brief-Kit/kinds/tradition.md`.
+- **Next:** the Scattered Households as the first tradition model under the changed kit, on Mark's word to start the batch; then a thin-record tradition. No model is frozen except on his word.
+- The hearts for a person, council, story, era and river are not yet changed. Open-Gaps 493.
+
+## Earlier status, 2026-12-03 (the engine's first run)
 
 - **The brief engine's first run failed** (Mark, 2026-12-03: "stop, this attempt is a fail"; "the failure what all three rigor, craft and accessability"). See the Decision-Log entry "The brief engine's first run is a fail" and `Build/Ministry/Operations/Audits/2026-12-03_brief-engine-first-run/Lessons_Learned.md`.
 - `Brief-Engine/` is in the repo and nothing uses it. Do not run a brief on it.

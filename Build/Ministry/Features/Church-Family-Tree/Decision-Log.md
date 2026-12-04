@@ -6987,3 +6987,26 @@ The first run on `Brief-Engine/`, the Scattered Households, was stopped after it
 
 No brief runs on `Brief-Engine/`. Nothing live changed and no kit is retired. The lessons are in `Build/Ministry/Operations/Audits/2026-12-03_brief-engine-first-run/Lessons_Learned.md`; open items in Open-Gaps 492.
 
+## 2026-12-04 — Brief kit change order: the focus, traditions first (Mark)
+
+After the brief engine's first run failed, Mark ruled to start from the Brief Kit: "lets start with kit 1 by seperating out the different components, the rigor, craft and accesability seems good (maybe could improve a little) but the focus was off." The kit's parts that hold rigor, craft and accessibility are kept as they are, and its focus is redesigned: "yes, kit 1 parts kept and focus redesigned for all six kinds".
+
+**What Mark said was wrong with the focus:** "for me it told to many people stories and not tradition focus, also it missed the generocity and loveing sacrifice, and too much on the dramatic suffering (it shouldn't all go away when true, but there is more to the story than marderdom".
+
+**His rulings, in his words:**
+
+1. The story's question: "1, what they gave themselves to". Part 1 now reads: "what these people gave themselves to, and what came of it. Tell what it cost them where the record shows a cost."
+2. The guard: "1, life leads, both protected, with the added line". The record is told whole; a reason is never cut before the act it explains. It replaces the five lines that protected only force and conflict.
+3. The tradition heart: "the hope is we can tell the story in a way the readers today what the 350 traditions believed, lived it out (followed Jesus), what they faced and endured"; "i think i am missing something, its the why"; "c, why they believed and lived as they did"; "yes, their own reasons in their own words".
+4. The tradition form: "3, one line of thought told through moments".
+5. People in a tradition brief: "1, as voices of the community, with the two limits": a person's own story goes to their own brief, and ordinary members come first where the record shows them.
+6. Checking focus: "3, both, with those four lines": bar lines 28 to 31 (Whole, Their reasons, Subject, Their side), and four counts on Mark's page for a tradition.
+7. The first models: "1, the scattered households first, then a thin-record tradition".
+8. The whole draft: "yes, the draft is right as it stands".
+
+**Why.** The Brief Kit's own length-cut record for the House Church (`Build/Ministry/Operations/Audits/2026-11-25_batch-11/post-apostolic-house-church/Fixes_Length.md`) sent "The collection and the care of orphans, widows, sick, prisoners, strangers" to the card and kept "The record's force: the two women tortured to find the truth". The live House Church brief tells no act of generosity. A comparison of twelve versions of that brief with sixteen outside pieces is recorded in `Build/Ministry/Operations/Audits/2026-12-04_focus-comparison/`.
+
+**What changed.** `Brief-Kit/Kit.md`: six lines of Parts 1 to 3, bar lines 28 to 31, the outline's bar range, and the four counts on Mark's page. `Brief-Kit/kinds/tradition.md`: the heart, the form and two traps. `Brief-Kit/roles/checker.md`, `reviewer.md` and `final-check.md`: one line each, so the new bar lines are judged and the counts tallied.
+
+**Not changed.** The hearts for a person, council, story, era and river wait for the tradition model. The tradition length line is unchanged. `Brief-Engine/`, Kit 3 and the Stage Two Kit are untouched. No model is frozen except on Mark's word.
+
