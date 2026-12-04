@@ -293,8 +293,13 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 4147: Moreover, we perceived such a sweet odour [coming from the pile], as if
 ```
 
-### ANF1 4215-4245
+### ANF1 4210-4245
 ```
+4210: </div3>
+4211: 
+4212: <div3 id="iv.iv.xviii" n="xviii" next="iv.iv.xix" prev="iv.iv.xvii" shorttitle="Chapter XVIII.—The body of Polycarp..." title="Chapter XVIII.—The body of Polycarp is burned.">
+4213: 
+4214: <h3 id="iv.iv.xviii-p0.1">Chapter XVIII.—The body of Polycarp
 4215: is burned.</h3>
 4216: 
 4217: <p id="iv.iv.xviii-p1" shownumber="no"><index id="iv.iv.xviii-p1.1" subject1="Polycarp" subject2="his body burned" title="43" type="subject" />The centurion then, seeing the strife excited
@@ -738,7 +743,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 39879: to bathe at Ephesus, and perceiving Cerinthus within, rushed out of the
 ```
 
-### ANF1 54615-54638
+### ANF1 54615-54669
 ```
 54615: regards the form itself of the fast.<note anchored="yes" id="ix.viii.iii-p2.2" n="4801" place="end"><p class="endnote" id="ix.viii.iii-p3" shownumber="no"> According to Harvey, the early paschal controversy
 54616: resolved itself into two particulars: (<i>a</i>) as regards the precise
@@ -764,10 +769,9 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 54636: Lord’s resurrection was concerned.”—<span class="sc" id="ix.viii.iii-p5.1">Harvey</span>.</p> </note> And the
 54637: presbyters preceding Soter in the government of the Church which thou
 54638: dost now rule—I mean, Anicetus and Pius, Hyginus and Telesphorus,
-```
-
-### ANF1 54642-54669
-```
+54639: and Sixtus—did neither themselves observe it [after that
+54640: fashion], nor permit those with them<note anchored="yes" id="ix.viii.iii-p5.2" n="4804" place="end"><p class="endnote" id="ix.viii.iii-p6" shownumber="no"> Following the reading of Rufinus, the ordinary text has
+54641: <span class="Greek" id="ix.viii.iii-p6.1" lang="EL">μετ’ αὐτούς</span>, i.e., after
 54642: them.</p> </note> to do so. Notwithstanding this, those who did not keep
 54643: [the feast in this way] were peacefully disposed towards those who came
 54644: to them from other dioceses in which it was [so] observed although such
@@ -1221,21 +1225,6 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 31465: more,” translating, “For some think that they should fast
 31466: one day, others two, yet others more, and some forty; and they count
 31467: the hours of the day and night together as their day.” The sense
-```
-
-### NPNF1 31473-31483
-```
-31473: connection by Irenæus, as we learn from Tertullian that it was
-31474: very common; whereas we have no other trace of the forty days’
-31475: fast at so early a date (cf. the next note).</p></note></p>
-31476: 
-31477: <p id="iii.x.xxv-p29">13. And this variety in its
-31478: observance has not originated in our time; but long before in that of
-31479: our ancestors.<note place="end" n="1709" id="iii.x.xxv-p29.1"><p id="iii.x.xxv-p30"> The
-31480: fast preceding the celebration of the paschal supper, which has grown
-31481: gradually into our Lent of forty days preceding Easter, is, we are told
-31482: here by Irenæus, much older than his day. It is thus carried back
-31483: at least close to apostolic times, and there is no reason to think that
 ```
 
 ### NPNF1 31512-31627
