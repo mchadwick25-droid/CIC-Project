@@ -7024,3 +7024,16 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 **Not changed.** The census and the map. Eras 7 to 9 are frozen, so every addition Mark admits is a change order after his ruling. The brief and the pass files are in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/`.
 
 **Open, for the gate.** The 62 gap stories live only in the map file, not in the census. Whether they move into the census before new ones are added comes to Mark with the sweep's list.
+
+---
+
+## 2026-12-04 — The sweep follows the sources, and well-known names lead to them (Mark)
+
+**Decided (Mark, 2026-12-04).** Shown the five passes' first results, among them that no held or opened source carries a Franciscan and Jesuit clash at the Iguazú: "go with what the sources say, just give people to find things like the pilgrims and the moving like "the mission" that may spark an iterest to see the truth".
+
+**What follows.**
+- A story is told as the sources carry it, not as it was first named. For the river missions that is the Franciscans first, the Jesuit towns from 1610, and the Seven Towns and the Guaraní war after the treaty, each with its source limits stated.
+- A name a visitor knows is a way in. The merged record's names table gains the well-known names and titles that would bring a visitor to an entry or story, such as the Pilgrims and the film "The Mission", each pointing to what the sources tell.
+- A way in needs somewhere true to land. Where no entry or story yet tells the thing, as with the Pilgrims, the name waits on Mark's ruling on the candidate that would tell it.
+
+**Not changed.** The census, the map and the search names. This is direction for the merged record and the gate.
