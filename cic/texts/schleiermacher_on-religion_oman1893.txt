@@ -1,7 +1,7 @@
 Title: On Religion: Speeches to its Cultured Despisers (title page, host lines 11-14)
 Creator: Friedrich Schleiermacher (the speeches); John Oman, B.D. (translator, with an introduction), as the title page names them (host lines 20-25; OCR 'FRIEDBICH')
 Publisher: London: Kegan Paul, Trench, Trübner & Co., Ltd., Paternoster House, Charing Cross Road (title page, host lines 28-31)
-Publication Date: 1893 (title page, host line 33; the preface is signed 'Alnwick, 1893', host line 123)
+Publication Date: 1893 (title page, host line 33; the preface is signed 'Alnwick, 1893', host line 124)
 Rights: Public Domain (pd-us-by-date: published 1893). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line.
 Language: eng
 Source: archive.org item onreligionspeech00schl (a Princeton Theological Seminary Library copy, as the record's contributor field says), full text from the item's own djvu.txt at https://archive.org/download/onreligionspeech00schl/onreligionspeech00schl_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (864,812) equals the size archive.org lists for the djvu.txt.

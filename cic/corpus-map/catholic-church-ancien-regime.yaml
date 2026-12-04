@@ -262,7 +262,7 @@ works:
   source_file: denzinger_enchiridion-symbolorum-lat_bannwart1911.txt
 - row_id: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742--the-catechism-or-christian-doctrine-an-teagasg-criosduidhe
   work: The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)
-  author: donlevy-andrew
+  author: donlevy
   locus: approbations of 1741-1742 from file line 1750; the bilingual catechism from file
     line 1969 (first Irish heading) to file line 24959, Part One 'The Articles of Faith' at
     file line 2759, Part Two 'The Commandments' at file line 4674; the Irish rhyme abridgment
@@ -279,7 +279,7 @@ works:
 - row_id: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848--the-catechism-or-christian-doctrine-third-edition-dublin
   work: 'The Catechism or Christian Doctrine, third edition (Dublin: Duffy, for Maynooth,
     1848): Donlevy''s text of 1742'
-  author: donlevy-andrew
+  author: donlevy
   locus: from file line 568 (the approbations of 1741) and file line 1037 (the author's preface)
     to file line 23645; Part One at file line 1631, Part Two at file line 3505, Part Three
     at file line 11268, Part Four at file line 16943; the editor's preface of 1848 (file lines
@@ -681,7 +681,7 @@ works:
 - row_id: renehan_collections-on-irish-church-history-v1_mccarthy1861--collections-on-irish-church-history-vol-1-irish-archbishops
   work: 'Collections on Irish Church History, vol. 1: Irish archbishops (Renehan and McCarthy,
     Dublin 1861)'
-  author: renehan-laurence
+  author: renehan
   locus: 'the memoirs of archbishops who held their sees after 1650: Armagh from Edmond O''Reilly
     (file line 3534) through Michael O''Reilly (file line 6324); Dublin (file line 9699 on:
     Fleming 11322, Talbot 11991, Russell 13456); Cashel (from Edmund Butler at file line 13979
@@ -698,7 +698,7 @@ works:
 - row_id: renehan_collections-on-irish-church-history-v2_mccarthy1874--collections-on-irish-church-history-vol-2-irish-bishops
   work: 'Collections on Irish Church History, vol. 2: Irish bishops, Parts I and II (Renehan
     and McCarthy, Dublin 1874)'
-  author: renehan-laurence
+  author: renehan
   locus: the bishops of Ferns from Nicholas French (file line 568) and the bishops of Limerick
     (from file line 3814) to the end of the text at file line 8598; the earlier bishops of
     each see (Roche of Ferns, file line 387) are before 1650
