@@ -17,7 +17,9 @@ assignments:
   locus: whole file
   atlas_ids:
   - the-reformed-cities-zurich-and-geneva
-  role: tradition
+  role: context
   confidence: needs-ruling
-  note: The Reformed confessions in their authentic languages. Primary texts. Held for S-32.
+  note: The Reformed confessions in their authentic languages, a modern compilation that runs past the
+    entry's window (the Helvetic Consensus Formula of 1675), so the whole book is context. The Heidelberg
+    Catechism has its own row. Held for S-32.
   language: deu-lat

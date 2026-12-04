@@ -1133,10 +1133,12 @@ works:
   work: Müller, Die Bekenntnisschriften der reformierten Kirche (1903)
   author: mueller-ef-karl
   locus: whole file
-  role: tradition
+  role: context
   confidence: needs-ruling
   language: deu-lat
-  note: The Reformed confessions in their authentic languages. Primary texts. Held for S-32.
+  note: The Reformed confessions in their authentic languages, a modern compilation that runs
+    past the entry's window (the Helvetic Consensus Formula of 1675), so the whole book is
+    context. The Heidelberg Catechism has its own row. Held for S-32.
   source_file: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt
 - row_id: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840--catechesis-palatina-1563-german-and-latin
   work: Catechesis Palatina (1563), German and Latin
@@ -1359,6 +1361,17 @@ works:
   note: The treaty of Osnabrück in a German print of 1648. Second witness (Fraktur OCR) beside
     Zeumer's Latin. Held for S-48.
   source_file: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+- row_id: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648--pax-germano-svecica-the-instrument-of-peace-of-osnabruck
+  work: Pax Germano-Svecica, the Instrument of Peace of Osnabrück (Latin, Vienna 1648)
+  author: westphalia
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The treaty of Osnabrück between the Emperor and Sweden in a Latin print of 1648, collated
+    with the authentic copy. Primary original-language text; OCR fair with long s, so check
+    the page image before quoting. Held for S-48.
+  source_file: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt
 - row_id: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913--instrumentum-pacis-osnabrugense-1648-with-article-v
   work: Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense
   author: zeumer

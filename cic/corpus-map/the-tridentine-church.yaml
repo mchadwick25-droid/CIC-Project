@@ -344,10 +344,11 @@ works:
   work: Bullarium Romanum, tome XV (1629-1654)
   author: bullarium-romanum
   locus: whole file
-  role: tradition
+  role: context
   confidence: needs-ruling
   language: lat
-  note: The papal bulls of Urban VIII and Innocent X. Primary records. Held for S-48.
+  note: The papal bulls of Urban VIII and Innocent X, 1629-1654; the tome runs past the entry's
+    window, so the whole volume is context. Zelo domus Dei has its own row. Held for S-48.
   source_file: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt
 - row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--innocent-x-zelo-domus-dei-20-november-1648
   work: Innocent X, Zelo domus Dei (20 November 1648)
@@ -638,6 +639,16 @@ works:
     Primary original-language voice, OCR good. On martin-luther as the outside voice his reply
     answers. Held for S-59.
   source_file: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt
+- row_id: erasmus_epistles-v2_nichols1904--erasmus-epistles-english-by-nichols-vol-2-chapters-xxxiv
+  work: Erasmus, Epistles, English by Nichols, vol. 2, chapters XXXIV-XXXVIII (January to
+    August 1517)
+  author: erasmus
+  locus: file lines 19837-26634
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's letters of 1517 in English; Allen's Latin is the original. The letters before
+    1517 in this volume have no row, as no entry covers their date. Held for S-59.
+  source_file: erasmus_epistles-v2_nichols1904.txt
 - row_id: erasmus_epistles-v3_nichols1917--erasmus-epistles-english-by-nichols-vol-3-to-1518
   work: Erasmus, Epistles, English by Nichols, vol. 3 (to 1518)
   author: erasmus
@@ -696,6 +707,17 @@ works:
   note: Erasmus's own letters of 1527-1528 in Latin, in Allen's edition. Primary original-language
     voice, OCR fair. Held for S-59.
   source_file: erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt
+- row_id: erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910--erasmus-letters-507-593-january-to-about-june-1517
+  work: Erasmus, letters 507-593 (January to about June 1517)
+  author: erasmus
+  locus: file lines 35096-49284
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Erasmus's own letters of 1517 in Latin, in Allen's edition; the letters before 1517
+    in this volume have no row, as no entry covers their date. Primary original-language voice,
+    OCR fair. Held for S-59.
+  source_file: erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910.txt
 - row_id: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913--erasmus-letters-594-992-1517-1519
   work: Erasmus, letters 594-992 (1517-1519)
   author: erasmus
@@ -918,6 +940,28 @@ works:
 
     '
   source_file: glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt
+- row_id: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769--gobillon-la-vie-de-la-venerable-louise-de-marillac-revised
+  work: Gobillon, La Vie de la vénérable Louise de Marillac, revised by Collet (1769)
+  author: gobillon
+  locus: Collet's Avertissement and the life, file lines 215-19883
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: The earliest life of Louise de Marillac (first printed 1676), in Collet's revision
+    of 1769, in French; written after the entry's window, so context. OCR fair. Held for S-27.
+  source_file: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt
+- row_id: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769--pensees-de-la-venerable-louise-de-marillac-recueillies-de
+  work: Pensées de la vénérable Louise de Marillac, recueillies de ses méditations et de ses
+    conférences
+  author: gobillon
+  locus: file lines 19884-33193
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Louise de Marillac's own meditations and conferences, in French, printed as in the
+    first edition of the life. Primary voice; undated in the book, so the date of writing,
+    and the role, need a ruling. OCR fair. Held for S-27.
+  source_file: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt
 - row_id: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567--gonsalvius-montanus-sanctae-inquisitionis-hispanicae-artes
   work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
   author: gonsalvius-montanus
@@ -1670,6 +1714,17 @@ works:
     the contents list and five-point sampling, without reading the 1564 section through. No
     public-domain English translation found.'
   source_file: reusch_indices-librorum-prohibitorum-sechzehnten-jahrhunderts-deu-lat_1886.txt
+- row_id: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883--histoire-de-mademoiselle-le-gras-louise-de-marillac-1883
+  work: Histoire de Mademoiselle Le Gras (Louise de Marillac) (1883)
+  author: richemont
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A life of Louise de Marillac published without an author's name (catalogues name the
+    comtesse de Richemont), in French, quoting her letters; written long after the entry's
+    window, so context. OCR good. Held for S-27.
+  source_file: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt
 - row_id: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844--rinuccini-nunziatura-in-irlanda-italian
   work: Rinuccini, Nunziatura in Irlanda (Italian)
   author: rinuccini
@@ -2044,6 +2099,17 @@ works:
   note: The treaty of Osnabrück in a German print of 1648. Second witness (Fraktur OCR) beside
     Zeumer's Latin. Held for S-48.
   source_file: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+- row_id: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648--pax-germano-svecica-the-instrument-of-peace-of-osnabruck
+  work: Pax Germano-Svecica, the Instrument of Peace of Osnabrück (Latin, Vienna 1648)
+  author: westphalia
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The treaty of Osnabrück between the Emperor and Sweden in a Latin print of 1648, collated
+    with the authentic copy. Primary original-language text; OCR fair with long s, so check
+    the page image before quoting. Held for S-48.
+  source_file: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt
 - row_id: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865--valdes-the-hundred-and-ten-considerations-english-by-betts
   work: Valdés, The Hundred and Ten Considerations, English by Betts
   author: wiffen
