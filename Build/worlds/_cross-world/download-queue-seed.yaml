@@ -34057,17 +34057,17 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: noble_appeal-eng_boston1830.txt
-  - title: 'Magazin für die Neue Kirche, Band I (Tübingen; year not read)'
+  - title: 'Magazin für die Neue Kirche, Band I (Tübingen 1824, with the Sammlung von Urkunden of 1839)'
     author: 'Johann Friedrich Immanuel Tafel'
     translator: ''
-    year: '1839 or earlier (title-page year illegible; the host record's 1824 contradicted by the text)'
+    year: '1824 (first Heft) and 1839 (Sammlung von Urkunden), read on the title-page images'
     world: 'swedenborgian-new-church (S-21, held ahead of its entry)'
     why: 'S-21: the German New Church''s own periodical, edited by Tafel at Tübingen, with the Urkunden on Swedenborg''s life gathered in it.'
     url: https://archive.org/details/magazinfrdieneu00tafegoog
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
-    vendored_as: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen.txt
+    vendored_as: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen1824-1839.txt
   - title: 'La vérité des miracles opérés par l''intercession de M. de Pâris, first volume (Utrecht 1737)'
     author: 'Louis Basile Carré de Montgeron'
     translator: ''
@@ -34374,8 +34374,8 @@ queue:
     url: https://archive.org/details/psalmbok1797lindh
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
-    status: downloaded
-    vendored_as: swedish-psalmbook_psalm-book-swe_1797.txt
+    status: superseded
+    hold_note: 'Superseded: this scan carries the uploader''s CC BY-NC-ND 4.0, which is set aside only when no other scan or earlier printing exists, and the unrestricted Stockholm printing of 1796 (denswenskapsalmb01sven) is vendored as swedish-psalmbook_den-swenska-psalmboken-swe_stockholm1796.txt. The retired file is in Archive/Retired-Library-Texts/.'
   - title: 'Fimmtíu Passíusálmar, 28th edition'
     author: 'Hallgrímur Pétursson'
     translator: ''
@@ -35355,3 +35355,124 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt
+  - title: 'Den Swenska Psalm-Boken (1695, revised), Stockholm 1796'
+    author: 'The Church of Sweden''s psalmbook of 1695, revised'
+    translator: ''
+    year: '1796'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Swedish state church''s own psalmbook (the 1695 book revised), printed at Stockholm in 1796; the earliest unrestricted scan found, taken in place of the licensed 1797 printing.'
+    url: https://archive.org/details/denswenskapsalmb01sven
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: swedish-psalmbook_den-swenska-psalmboken-swe_stockholm1796.txt
+  - title: 'Kong Christian den Femtes Norske Lov (1687), Book 2, Mejlænder''s edition'
+    author: 'Christian V; Otto Mejlænder (editor)'
+    translator: ''
+    year: '1883'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Norwegian law of 1687, Book 2, on religion and the clergy (the state church''s law), beside Book 2 of the Danske Lov.'
+    url: https://no.wikisource.org/wiki/Kong_Christian_den_Femtes_Norske_Lov
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: no.wikisource.org index and page wikitext read, proofreading state read, rendered pages fetched twice and converted by the same script, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: christian-v_norske-lov-1687-bk2-dan_mejlaender1883.txt
+  - title: 'The History, Constitution, Rules of Discipline, and Confession of Faith, of the Calvinistic Methodists in Wales'
+    author: 'The Calvinistic Methodists in Wales (their associated ministers)'
+    translator: 'not named (a free translation of the Welsh)'
+    year: '1827'
+    world: 'the-welsh-revival-tradition (VII.10); S-20'
+    why: 'S-20: the Welsh Calvinistic Methodists'' Confession of Faith of 1823, in the earliest English (1827), with the history and rules printed with it.'
+    url: https://archive.org/details/historyconstitu00methgoog
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827.txt
+  - title: 'The Believer Free from the Law'
+    author: 'Carl Olof Rosenius'
+    translator: 'Adolf Hult'
+    year: '1923'
+    world: 'laestadianism-and-the-nordic-revivals (VIII.22); S-19'
+    why: 'S-19: the Swedish revival''s lay leader in the English of 1923, beside his Pietisten of 1847.'
+    url: https://archive.org/details/believerfreefrom00rose
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rosenius_believer-free-from-the-law_hult1923.txt
+  - title: 'Forklaring over Luthers lille katekisme (Efter dr. Erik Pontoppidan), forkortet udgave'
+    author: 'H. U. Sverdrup, after Erik Pontoppidan'
+    translator: ''
+    year: '1903'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Norwegian church''s authorized catechism explanation (Pontoppidan-Sverdrup) in its Dano-Norwegian original, beside Lund''s English of 1900.'
+    url: https://archive.org/details/forklaringoverlu00unse
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: sverdrup_forklaring-over-luthers-lille-katekisme-efter-pontoppidan-dan_minneapolis1903.txt
+  - title: 'Sannleike Gudhrædslunnar (Pontoppidan''s catechism explanation in Icelandic)'
+    author: 'Erik Pontoppidan'
+    translator: 'Högni Sigurðsson (host record)'
+    year: '1746'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: Pontoppidan''s Sandhed til Gudfrygtighed, the Danish-Norwegian state church''s catechism explanation, in the Icelandic of 1746; the Danish original is not found. Poor OCR: second witness.'
+    url: https://archive.org/details/SannleikeGudhrae000315111v0PontReyk
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: pontoppidan_sannleike-gudhraedslunnar-isl_kobenhavn1746.txt
+  - title: 'Adgofion am John Elias'
+    author: 'Richard Parry (Gwalchmai)'
+    translator: ''
+    year: '1859'
+    world: 'no entry yet (S-20, held ahead of its entry); the-welsh-revival-tradition (VII.10)'
+    why: 'S-20: John Elias, the Calvinistic Methodist preacher, recalled in Welsh by Gwalchmai (1859).'
+    url: https://cy.wikisource.org/wiki/Adgofion_am_John_Elias
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: cy.wikisource.org index and page wikitext read, proofreading state read, rendered pages fetched twice and converted by the same script, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: parry-richard-gwalchmai_adgofion-am-john-elias-cym_gee1859.txt
+  - title: 'Hanes Dechreuad a Chynydd y Methodistiaid Calfinaidd yn Ngwrecsam'
+    author: 'Edward Francis'
+    translator: ''
+    year: '1870'
+    world: 'no entry yet (S-20, held ahead of its entry); the-welsh-revival-tradition (VII.10)'
+    why: 'S-20: a Welsh chapel''s own history, the Wrexham Calvinistic Methodists from about 1769 to 1870, by a deacon.'
+    url: https://cy.wikisource.org/wiki/Hanes_dechreuad_a_chynydd_y_Methodistiaid_Calfinaidd_yn_Ngwrecsam
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: cy.wikisource.org index and page wikitext read, proofreading state read, rendered pages fetched twice and converted by the same script, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: francis-edward_hanes-methodistiaid-calfinaidd-yn-ngwrecsam-cym_1870.txt
+  - title: 'Crynodeb o Hanes Dechreuad a Chynydd yr Eglwysi Annibynol yn Mon'
+    author: 'William Williams (Cromwell)'
+    translator: ''
+    year: '1862'
+    world: 'no entry yet (S-20, held ahead of its entry); the-welsh-revival-tradition (VII.10)'
+    why: 'S-20: the Anglesey Independents'' own history of their churches, in Welsh (1862).'
+    url: https://cy.wikisource.org/wiki/Crynodeb_o_Hanes_Dechreuad_a_Chynydd_yr_Eglwysi_Annibynol_yn_Mon
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: cy.wikisource.org index and page wikitext read, proofreading state read, rendered pages fetched twice and converted by the same script, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: williams-william-cromwell_crynodeb-hanes-eglwysi-annibynol-yn-mon-cym_bethesda1862.txt
+  - title: 'Marwnad er Coffadwriaeth am y Parch. Samuel Breeze'
+    author: 'Christmas Evans'
+    translator: ''
+    year: '1846'
+    world: 'no entry yet (S-20, held ahead of its entry); the-welsh-revival-tradition (VII.10)'
+    why: 'S-20: Christmas Evans in his own Welsh, an elegy for a Baptist minister who died in 1812.'
+    url: https://archive.org/details/wg35-5-3
+    rights_basis: 'pd-us-by-date (host licence CC BY-SA 4.0, attribution kept)'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846.txt
+  - title: 'History of the Church of Scotland, to August 1841'
+    author: 'William Maxwell Hetherington'
+    translator: ''
+    year: '1842'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Church of Scotland''s history to the eve of the Disruption, by a minister who joined the Free Church; the earliest Edinburgh print found.'
+    url: https://archive.org/details/historychurchsc01hethgoog
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hetherington_history-of-the-church-of-scotland_johnstone1842.txt
