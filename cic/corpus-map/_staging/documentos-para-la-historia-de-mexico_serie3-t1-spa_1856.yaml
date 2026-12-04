@@ -6,6 +6,6 @@ assignments:
   locus: 'the New Mexico papers from file line 6351; the revolt of 1680 at 13026'
   atlas_ids:
   - colonial-latin-american-devotional-catholicism
-  role: context
+  role: tradition
   confidence: needs-ruling
   note: 'Mexican printing of Spanish papers on New Mexico, including the account of 1680 and the restoration under Vargas. S-55 is not yet on the tree. OCR fair to poor.'

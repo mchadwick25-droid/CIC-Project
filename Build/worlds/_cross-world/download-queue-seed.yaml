@@ -33738,7 +33738,7 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
     status: downloaded
     vendored_as: lutheran-ministerium-of-pennsylvania_documentary-history-1748-1821_1898.txt
-  - title: 'Collections of the Massachusetts Historical Society, first series, vol. I (with Gookin, Historical Collections of the Indians in New England), 1806 reprint, bound with vol. II'
+  - title: 'Collections of the Massachusetts Historical Society, first series, vol. I (with Gookin, Historical Collections of the Indians in New England), 1806 reprint, bound with vol. II (1810 reprint of 1793)'
     author: 'Massachusetts Historical Society; Daniel Gookin (paper)'
     translator: ''
     year: '1806'
