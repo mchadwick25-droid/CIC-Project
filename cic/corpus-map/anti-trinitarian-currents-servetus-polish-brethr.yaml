@@ -402,6 +402,147 @@ works:
     once checked against the page image. Hungarian and Latin; no public-domain English of
     the articles found.'
   source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-2-1556-1576-hun-lat_szilagyi1876.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875--erdelyi-orszaggyulesi-emlekek-1-1540-1556
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 1 (1540-1556) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1875)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 23460); the volume's own contents list from file
+    line 22967 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 14150 (editor's narrative), 14345 (editor's narrative), 15797,
+    16310 (file lines 14162, 14357, 15809, 16322)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1540-1556, including the early religion articles
+    (Torda 1552), in Hungarian and Latin. Role context: the state''s law on religion, not
+    a church''s voice; a primary original-language text ready to quote once each wording is
+    checked against the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-10-1637-1648-hun-lat_szilagyi1884--erdelyi-orszaggyulesi-emlekek-10-1637-1648
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 10 (1637-1648) (Budapest: A
+    M. Tud. Akadémia Könyvkiadó-Hivatala, 1884)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 23671); the volume's own contents list from file
+    line 23415 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 5750, 6447, 6481, 7059, 7482 (file lines 5762, 6459, 6493, 7071,
+    7494)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1637-1648, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-10-1637-1648-hun-lat_szilagyi1884.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-3-1576-1596-hun-lat_szilagyi1877--erdelyi-orszaggyulesi-emlekek-3-1576-1596
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 3 (1576-1596) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1877)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 19740); the volume's own contents list from file
+    line 19564 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 4876, 9355, 9379, 13561 (editor's narrative) (file lines 4888,
+    9367, 9391, 13573)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1576-1596, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-3-1576-1596-hun-lat_szilagyi1877.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-4-1597-1601-hun-lat_szilagyi1878--erdelyi-orszaggyulesi-emlekek-4-1597-1601
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 4 (1597-1601) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1878)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 23772); the volume's own contents list from file
+    line 23418 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 7814, 11086, 21901 (file lines 7826, 11098, 21913)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1597-1601, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-4-1597-1601-hun-lat_szilagyi1878.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879--erdelyi-orszaggyulesi-emlekek-5-1601-1607
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 5 (1601-1607) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1879)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 23448); the volume's own contents list from file
+    line 22918 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 1362 (editor's narrative), 12196 (editor's narrative), 17901, 19285
+    (file lines 1374, 12208, 17913, 19297)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1601-1607, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-6-1608-1614-hun-lat_szilagyi1880--erdelyi-orszaggyulesi-emlekek-6-1608-1614
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 6 (1608-1614) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1880)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 21361); the volume's own contents list from file
+    line 21133 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 4605, 6206, 6468, 6535 (file lines 4617, 6218, 6480, 6547)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1608-1614, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-6-1608-1614-hun-lat_szilagyi1880.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-7-1614-1621-hun-lat_szilagyi1881--erdelyi-orszaggyulesi-emlekek-7-1614-1621
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 7 (1614-1621) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1881)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 25060); the volume's own contents list from file
+    line 24858 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 3996 (editor's narrative), 12515, 21533, 21549 (file lines 4008,
+    12527, 21545, 21561)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1614-1621, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-7-1614-1621-hun-lat_szilagyi1881.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-8-1621-1629-hun-lat_szilagyi1882--erdelyi-orszaggyulesi-emlekek-8-1621-1629
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 8 (1621-1629) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1882)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 24169); the volume's own contents list from file
+    line 24023 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 4449, 13762, 14177 (file lines 4461, 13774, 14189)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1621-1629, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-8-1621-1629-hun-lat_szilagyi1882.txt
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883--erdelyi-orszaggyulesi-emlekek-9-1629-1637
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 9 (1629-1637) (Budapest: A M.
+    Tud. Akadémia Könyvkiadó-Hivatala, 1883)'
+  author: transylvanian-diet
+  locus: the whole volume (file lines 13 to 26157); the volume's own contents list from file
+    line 25980 to the end; add 12 to OCR (host) line numbers for this file's own; religion
+    articles at host lines 3240, 3273, 6521, 8844 (editor's narrative) (file lines 3252, 3285,
+    6533, 8856)
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: 'The Transylvanian diets'' own acts for 1629-1637, including the articles on the received
+    religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s
+    voice; a primary original-language text ready to quote once each wording is checked against
+    the page image. Held ahead of S-04.'
+  source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt
 - row_id: voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891--voetius-against-socinus
   work: 'Voetius'' Catechisatie over den Heidelbergschen Catechismus, v1: the answers against
     Socinus and the Socinians'

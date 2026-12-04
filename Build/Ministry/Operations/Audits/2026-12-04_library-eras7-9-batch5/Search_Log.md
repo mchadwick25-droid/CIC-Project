@@ -7,7 +7,7 @@ Africa, the Middle East, the Caucasus, Russia and Eastern Europe in era 7 (1517-
 - The holdings check came first: file names and `cic/texts/README.md` grepped by title words and spelling variants for each candidate. It found the Library already held, under other names, the Consensus of Sendomir and the Confessio Czengerina inside Niemeyer's Collectio confessionum (1840, poor OCR); Slavata's Paměti díl 1 and Skála's Historie česká díl III for the Prague window of 1618; the Akty Zapadnoi Rossii t. 4 and Akty istoricheskie t. 1 (a document to Archbishop Gurii of Kazan at file line 37085); and, found by the Middle East searcher, the acts of the Maronite provincial synod of 1596 inside Mansi t. 35 (`mansi_sacrorum-conciliorum-collectio-tomus-35-1414-1724-lat_welter-facsimile1902.txt`, contents at file line 862, text from 97099, an "Additio" under Patriarch Joseph at 97557), and Sulaqa's matter in Assemani's Bibliotheca Orientalis t. 1 (about file lines 107558-108130).
 - Five Opus searchers, one per ground (Hungary and Uzhhorod; Poland-Lithuania, Ruthenia and Kazan; the Middle East and the Caucasus; Africa; the Balkans, Bohemia and the Slovene lands), searched archive.org (advanced search, item metadata, the full-text search through `services/search/beta/page_production` with `service_backend=fts`) and the regional hosts below, read title pages, checked sizes and the last page of each scan for a notice against reproduction, and listed each query behind a "not found". The batch lead (Opus) made every take, rights, dating and shelf call.
 - Nine Sonnet writers turned the lead's picks into one specification per file (header, registry entry, queue row, staging rows, line ranges to strip), reading the title page and the loci in the host text, and the page image wherever the OCR year was doubtful. A script then wrote each file: it downloads the host text twice (for a PDF host, the PDF twice and two pdftotext extractions), requires the two copies to be identical and, for archive.org, equal to the size the item lists, strips only the stated ranges, writes the header and the body, and checks the body byte for byte against the host text less the stripped lines.
-- Two Opus reviewers that took no part in the writing split the first 54 files; a third reviewed the 17 Middle East and Caucasus files. Their findings and what was done with them are in the section "The header review" of the batch's record in `CFT-Wants.md`.
+- Four Opus reviewers that took no part in the writing checked every header against its own file: two split the first 54 files, a third took the 17 Middle East and Caucasus files, a fourth the 16 files (Theal, Kilger and the Transylvanian diet volumes) whose specifications were lost from the scratch folder after they were written, regenerated from the writers' own scripts and vendored last. Their findings are below.
 
 ## The lead's rulings on the writers' specifications
 
@@ -68,3 +68,28 @@ Africa, the Middle East, the Caucasus, Russia and Eastern Europe in era 7 (1517-
 - **S-46.** A print of Njinga's own letters before 1931 other than the letter in Gioia (1669): not found. The held Paiva Manso (1877) prints the peace articles of 1649 naming "a Rayna Singa" (file line 9350 by the searcher's grep), Alexander VII's brief of 1665 to "Annae, reginae Singae" (11387), and an extract of Cadornega (13056).
 - **S-73.** The Latin version (versio) of the Walatta Petros Life (1912): titles, creator Conti Rossini, full text ("Walatta Petros", "Zara-Buruk"), the CSCO upload; only the 1962 Louvain reprint and a 1970 edition exist, both lending-only.
 - **S-115.** Trubar's Catechismus of 1550 as a separate scan; the Abecedarium of 1550 exists on dLib (URN:NBN:SI:DOC-ZE4UEJL0) as a photograph of the Vienna copy, with no text file.
+
+## The header review: findings and outcomes
+
+Every finding was applied to the header (lines 1-9 only, so no file's line count changed) and to the same wording in the registry notes, the queue row and the staging file.
+
+| file | finding | kind | outcome |
+|---|---|---|---|
+| Akty Zapadnoi Rossii t. 2, t. 3 | "Imperial Archaeographic Commission": the title pages read only "Археографическою Коммиссіею" | blocking | corrected |
+| Labat, Relation historique t. IV | Cavazzi called a Capuchin; the file never says so | blocking | "Labat's French retelling of P. Cavazzi's Italian history" |
+| Erdős 1913 | Fejértóy called a preacher; the file makes him secretary to Oláh Miklós at the Vienna court | blocking | corrected |
+| Fischer t. 2 | "of the province of Posen": the title page gives only pastor and school inspector | blocking | corrected |
+| Mokos 1901 | Baranya "then under Ottoman rule": not in the file | blocking | removed |
+| Strozza 1617 | Adam's creed called Elias's profession; the Chaldaean voices in the volume not named; composed by September 1616 | blocking | corrected; staging locus moved to Elias's profession |
+| Rabbath t. 2 | the Chaldean section and its introduction credited to the 1910 tome; they are in Tournebize's third fascicule (notice 1914, printed Beirut 1921) | blocking | corrected, with both staging rows |
+| Lamberti 1654 | "written after 1650": the file gives no date of writing | blocking | corrected; the shelf row withdrawn |
+| Raynaldus t. 33 | a hand-written "1864" the page images do not show | blocking | removed; the name Theiner credited to the host record and tomus 28 |
+| Ioselian, tr. Malan 1866 | the notes called the editor's; only those marked "Transl." are Malan's | blocking | corrected |
+| Theal vols. II, III, IV, VI, VII | the preface signature of vol. I cited as if in each volume | blocking | each volume's own title page cited |
+| Theal vol. II | an anonymous piece called a Dominican letter; the letters said to be copied by the order | blocking | corrected to Theal's own words on their provenance (formerly in the College at Évora, printed in 1892) |
+| Arkhiv ch. 1 t. 6, t. 10, t. 11, t. 12 | the introductions called unsigned; they are signed (Orest Levitsky; A. Krylovsky) | non-blocking | corrected |
+| Consensus Sendomiriensis 1628 | the Latin inner title's year not read | non-blocking | read in the page image as 1628 |
+| Diet vols. 1, 5, 6, 8 | religion passages placed under the wrong diet or document | non-blocking | moved under the right diet |
+| Krasinski vols. I, II | word counts of "Arian" that counted "Trinitarian" | non-blocking | counts dropped, the loci cited |
+| Trubar 1555, 1575 | "Lutheran" and "first book" not in the file; the 1575 expositions are Brenz's and Vischer's, put into Slovene by Trubar | non-blocking | corrected |
+| about thirty other files | line numbers, quotations given in corrected form, dates of the editor's matter | non-blocking | corrected |

@@ -3,7 +3,7 @@ assignments:
 - row_id: theal_records-of-south-eastern-africa-v6-por-eng-spa-nld_1900--records-south-eastern-africa
   work: 'Theal (ed.), Records of South-Eastern Africa, Vol. VI (London: William Clowes and Sons for the Government of the Cape Colony, 1900)'
   author: theal
-  locus: 'The whole volume, with Barros (file lines 84-15147) and Couto (Portuguese file lines 15151-17589, English file lines 17589-20299). Add 12 to host line numbers for this file''s own.'
+  locus: 'The whole volume, with Barros (file lines 84-15147) and Couto (Portuguese file lines 15151-17588, English file lines 17589-20299). Add 12 to host line numbers for this file''s own.'
   atlas_ids:
   - the-tridentine-church
   role: context

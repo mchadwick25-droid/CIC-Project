@@ -3,10 +3,10 @@ assignments:
 - row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875--erdelyi-orszaggyulesi-emlekek-1-1540-1556
   work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 1 (1540-1556) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1875)'
   author: transylvanian-diet
-  locus: 'the whole volume (file lines 13 to 23460); the volume''s own contents list from file line 22967 to the end; add 12 to OCR (host) line numbers for this file''s own; religion articles at host lines 14150, 14345, 15797, 16310 (file lines 14162, 14357, 15809, 16322)'
+  locus: 'the whole volume (file lines 13 to 23460); the volume''s own contents list from file line 22967 to the end; add 12 to OCR (host) line numbers for this file''s own; religion articles at host lines 14150 (editor''s narrative), 14345 (editor''s narrative), 15797, 16310 (file lines 14162, 14357, 15809, 16322)'
   atlas_ids:
   - anti-trinitarian-currents-servetus-polish-brethr
   role: context
   confidence: needs-ruling
-  note: 'The Transylvanian diets'' own acts for 1540-1556, including the articles on the received religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s voice; a primary original-language text ready to quote once each wording is checked against the page image. Held ahead of S-04.'
+  note: 'The Transylvanian diets'' own acts for 1540-1556, including the early religion articles (Torda 1552), in Hungarian and Latin. Role context: the state''s law on religion, not a church''s voice; a primary original-language text ready to quote once each wording is checked against the page image. Held ahead of S-04.'
   language: hun

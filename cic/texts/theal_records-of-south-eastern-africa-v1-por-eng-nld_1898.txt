@@ -1,6 +1,6 @@
-Title: Records of South-Eastern Africa, collected in various libraries and archive departments in Europe, Vol. I (title page, host lines 22-40); the contents (host line 120) say each document is printed in the original language and then in English
+Title: Records of South-Eastern Africa, collected in various libraries and archive departments in Europe, Vol. I (title page, host lines 22-40); the contents (host line 120) say most documents are printed in the original language and then in English
 Creator: George McCall Theal, LL.D., Historiographer to the Cape Government (title page; he signs the preface of vol. I, London, April 1898, host lines 107-109), who collected, edited and translated the documents; the host record gives 'G. M Theal'. The documents are by many hands, named in the content note.
-Publisher: London: printed by William Clowes and Sons, Limited, Stamford Street and Charing Cross; 'Printed for the Government of the Cape Colony' (title page, host lines 48-51)
+Publisher: London: printed by William Clowes and Sons, Limited, Stamford Street and Charing Cross (title page, host lines 48-51); 'Printed for the Government of the Cape Colony' (title page, host lines 43-45)
 Publication Date: 1898 (title page, host line 45). The archive.org record gives no date, so the year is read from the title page OCR only and was not checked against the page image.
 Rights: Public Domain (pd-us-by-date: published 1898). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 2 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit.
 Language: por, eng, nld

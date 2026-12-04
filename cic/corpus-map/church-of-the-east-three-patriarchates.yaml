@@ -5,8 +5,7 @@ atlas_id: church-of-the-east-three-patriarchates
 works:
 - row_id: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910--documents-inedits-chaldean-patriarchs-after-1650
   work: 'Rabbath (ed.), Documents inédits pour servir à l''histoire du christianisme en Orient,
-    tome second: the editor''s summary of the later Chaldean patriarchs (Paris: A. Picard
-    et Fils, 1910)'
+    tome second, 3e fascicule, ed. F. Tournebize (Beyrouth: Imprimerie catholique, 1921)'
   author: rabbath
   locus: File lines 20222-20232 (host 20256-20266, the Elie line to 1778) and file lines 20598-20626
     (host 20632-20660, Elie Simon IV to 1660 and his successors Elie V and VI). Subtract 34
@@ -14,7 +13,8 @@ works:
   role: context
   confidence: needs-ruling
   language: fra
-  note: 'A later history (editorial matter of 1910) that states in a few sentences what became
-    of the Chaldean patriarchal lines after 1650. Context only: it does not speak for the
-    patriarchs, and it covers only the lines that did not unite with Rome.'
+  note: 'A later history (Tournebize''s editorial matter: his notice is dated 1914, and the
+    fascicule was printed in 1921) that states in a few sentences what became of the Chaldean
+    patriarchal lines after 1650. Context only: it does not speak for the patriarchs, and
+    it covers only the lines that did not unite with Rome.'
   source_file: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt

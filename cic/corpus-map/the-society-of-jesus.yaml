@@ -1653,6 +1653,21 @@ works:
     carries occasional letter-level misreads, so quote from the French only after checking
     the scan. The Relations begin in 1610; volumes 1-35 fall inside the world's dates (1540-1650).
   source_file: jesuit-relations_thwaites-v09-fra-eng_1896-1901.txt
+- row_id: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917--erste-mission-bantustaemme
+  work: 'Kilger, Die erste Mission unter den Bantustämmen Ostafrikas (Münster: Aschendorff,
+    1917)'
+  author: kilger
+  locus: 'The Silveira mission study: source list file lines 280-3070, twelve chapters file
+    lines 3072-10734, Schluss from file line 10735 (chapter 7, Silveira''s journey to the
+    Monomotapa, file line 6143; chapter 9, his death, file line 7796). Add 12 to host line
+    numbers for this file''s own.'
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A later scholarly study (1917), so context, not a primary voice; its value is the
+    source list and the guide to the Jesuit letters and the later literature, which is useful
+    for checking what Theal prints. German; OCR fair. Held ahead of S-33.
+  source_file: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt
 - row_id: lainez_epistolae-et-acta-v1-lat_1912--lainii-monumenta-epistolae-et-acta-patris-jacobi-lainii-vol
   work: 'Lainii Monumenta: Epistolae et Acta Patris Jacobi Lainii, Vol. I'
   author: lainez
@@ -2503,6 +2518,38 @@ works:
     at line 1850 says she told everything to St Francis de Borja, who changed one point of
     her direction. Placed on word counts and that note, so provisional.
   source_file: teresa-of-avila_life_lewis1904.txt
+- row_id: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. II (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1898)'
+  author: theal
+  locus: 'The Jesuit letters and the account of Silveira''s voyage and death only: file lines
+    4006-9420 (Silveira 12 Feb 1560 at file line 4018; Silveira 9 Aug 1560 at file line 5911;
+    ''Da viagem do Padre D. Goncalo'' Portuguese at file line 6764, English at file line 7417).
+    Add 12 to host line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'A primary original-language voice: the Jesuit missionaries'' letters, the letter
+    of Antonio Caiado (no title given) and the Goa account of 15 Dec 1561, printed with Theal''s
+    English as Theal took them from Paiva e Pona''s 1892 edition of the papers formerly in
+    the College at Evora; ready to quote once the Portuguese is checked against the scan,
+    since the OCR is only fair. Held ahead of S-33.'
+  source_file: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt
+- row_id: theal_records-of-south-eastern-africa-v3-por-eng_1899--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. III (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1899)'
+  author: theal
+  locus: 'The lawyers'' ruling of 1569 and Monclaro''s relation only: file lines 7374-12556
+    (ruling Portuguese at file line 7374, English at file line 7541; Monclaro Portuguese at
+    file line 7712, English at file line 9917). Add 12 to host line numbers for this file''s
+    own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: A primary original-language voice (a Jesuit's own relation of 1569 and an official
+    legal ruling) with Theal's English beside it, ready to quote once the Portuguese is checked
+    against the scan, since the OCR is only fair. Held ahead of S-33.
+  source_file: theal_records-of-south-eastern-africa-v3-por-eng_1899.txt
 - row_id: trigault_de-christiana-expeditione-apud-sinas-lat_1615--de-christiana-expeditione-apud-sinas-trigault-from-ricci
   work: De Christiana expeditione apud Sinas (Trigault, from Ricci)
   author: trigault

@@ -36020,7 +36020,7 @@ queue:
     translator: ''
     year: '1617'
     world: 'church-of-the-east-schism-of-1552 (S-71)'
-    why: 'A short history, printed at Rome, of the Chaldaean patriarchs after the schism of 1552 (Sulaqa, Abdisho, Denha Simon), with the Chaldaean profession of faith.'
+    why: 'A short history, printed at Rome, of the Chaldaean patriarchs after the schism of 1552 (Sulaqa, Abdisho, Denha Simon), with the patriarch Elias''s profession of faith and the legate Adam''s creed.'
     url: https://archive.org/details/bub_gb_Ydf5FUITO0sC
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
@@ -36118,8 +36118,8 @@ queue:
     author: 'Archangelo Lamberti'
     translator: ''
     year: '1654'
-    world: 'georgian-church-1650-1811 (S-78 held ahead of its entry)'
-    why: 'A clerk regular''s own description of Colchis (Mingrelia) after twenty years there as missionary, written after 1650.'
+    world: 'no entry yet (S-78, held ahead of its entry)'
+    why: 'A clerk regular''s own description of Colchis (Mingrelia) after twenty years there as missionary, printed in 1654 after his return to Rome.'
     url: https://archive.org/details/bub_gb_tYxmx3czaloC
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
@@ -36218,7 +36218,7 @@ queue:
     translator: ''
     year: '1875'
     world: 'no entry yet (S-04, held ahead of its entry)'
-    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1540-1556, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1540-1556, with the early religion articles (Torda 1552), in Hungarian and Latin; the state''s voice, not a church''s own.'
     url: http://real-eod.mtak.hu/2886/
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
