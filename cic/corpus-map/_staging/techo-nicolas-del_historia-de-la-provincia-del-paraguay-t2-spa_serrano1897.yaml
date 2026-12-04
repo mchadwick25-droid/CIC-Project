@@ -1,0 +1,16 @@
+source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897.txt
+assignments:
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-ii
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo II (Techo, Latin 1673; Serrano
+    y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 3562 to 3743 (the Guaira and the first two reductions) and 5831 to 9698 (the Guaira,
+    later chapters); the whole tome is file lines 169 to 10881
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Jesuit provincial history, here the tome of the founding of the Guaira reductions in the Spanish
+    version of 1897 (Latin of 1673, after the entry's window); a primary witness to how the Society told
+    its own mission story. OCR fair to poor; quotations need the page image. Held ahead of S-28.
+  language: spa

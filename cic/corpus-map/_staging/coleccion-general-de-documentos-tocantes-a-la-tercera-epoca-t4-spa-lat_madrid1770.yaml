@@ -1,0 +1,30 @@
+source_file: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt
+assignments:
+- row_id: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770--el-reyno-jesuitico-del-paraguay
+  work: El reyno jesuitico del Paraguay (Madrid, Imprenta Real de la Gazeta, 1770, tome IV of the Coleccion
+    general)
+  author: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat
+  locus: prologue and Parts I-III (file lines 65 to 13700)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: context
+  confidence: needs-ruling
+  note: A crown-side attack on the Jesuit missions written by a former Jesuit in Spanish service and printed
+    by the crown at the time of the expulsion; a primary witness to how the crown told the story, not
+    to the missions themselves, and to be read as hostile testimony. OCR poor to fair; quotations need
+    the page image. Held ahead of S-29.
+  language: spa
+- row_id: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770--efemerides-de-la-guerra-de-los-guaranies
+  work: Efemerides de la guerra de los Guaranies, Latin original (Ephemerides Belli Guaranici ab anno
+    1754) with Spanish version, in the same tome
+  author: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat
+  locus: file lines 13701 to 24315
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: context
+  confidence: needs-ruling
+  note: Henis's own Latin diary of the war with the Spanish version printed beside it, here inside a crown
+    publication against the Jesuits; the same diary is held as a tradition-side witness in the Gutenberg
+    Spanish version. A second witness for checking quotations, because the OCR is poor. Held ahead of
+    S-29.
+  language: lat

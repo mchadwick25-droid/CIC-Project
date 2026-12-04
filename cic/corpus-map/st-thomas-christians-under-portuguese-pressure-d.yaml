@@ -95,6 +95,20 @@ works:
     Thomas Christians agreed with the Church of England. Secondary, polemical, but early and
     close to the Portuguese sources.
   source_file: geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt
+- row_id: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877--die-kirche-der-thomaschristen-diamper
+  work: Die Kirche der Thomaschristen (Gütersloh, 1877)
+  author: germann-wilhelm
+  locus: 'second part, section A, chapters II and III: from "Die Selbständigkeit unter Kämpfen
+    gegen Rom behauptet" (file line 16435, host line 16484) through Mar Joseph and Mar Abraham
+    to the synod of Diamper and the final visitation (file line 21599, host line 21648)'
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A narrative history of 1877 by a German parish pastor, secondary to the Portuguese
+    and Syriac sources it uses (Gouvea, Assemani); it gives the sequence of Mar Joseph, Mar
+    Abraham and Diamper in its own words. The OCR is poor (Fraktur) and quotes need the page
+    image. Held ahead of S-37.
+  source_file: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt
 - row_id: gouvea_jornada-do-arcebispo-de-goa-por_1606--jornada-do-arcebispo-de-goa-the-serra-and-the-synod-of-diamper
   work: 'Jornada do Arcebispo de Goa Dom Frey Aleixo de Menezes (Gouvea, Coimbra 1606): the
     journey to the Serra and the Synod of Diamper'

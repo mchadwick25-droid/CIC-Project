@@ -1,0 +1,14 @@
+source_file: remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619.txt
+assignments:
+- row_id: remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619--historia-de-la-provincia-de-chiapa-y-guatemala
+  work: Remesal, Historia de la provincia de S. Vicente de Chiapa y Guatemala (Madrid, 1619)
+  author: remesal-antonio-de
+  locus: Las Casas's life as a Dominican from Libro tercero, file line 12679 (host line 12672); as bishop
+    of Chiapa from Libro cuarto, file line 20987; named as Obispo de Chiapa at file lines 21916 and 21947
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: 'Second witness for Las Casas: a Dominican chronicler of 1619 who used the province''s archives,
+    not an eyewitness of his own account. OCR fair (long s read as f), so quotes need the page image.'
+  language: spa
