@@ -2,12 +2,31 @@
 
 Read-only merge of five regional passes. Nothing on the tree changed. Eras 7 to 9 are frozen, so every item is a change order for Mark. Pass codes: EA = era7-east-africa, AA = era7-asia-americas, EU = era7-europe, NA = eras8-9-north-america, WN = eras8-9-west-north-europe.
 
+## Changes after review round 1
+
+Review: `Review_Round1.md` (nine blocking findings), then four directions of 2026-12-04 (Decision-Log). One line each. Nothing else in the record changed.
+- Finding 1 (Briggs, S-36): applied. The existing story "The Inaugural That Went to Trial" on `the-mainline-century-liberal-and-neo-orthodox` is named; S-36 now stands for the December 1892 hearing and the placement and re-sourcing question; names row corrected; S-36 removed from the gap-story note in Q1.
+- Finding 2 (Seabury 1784 or 1785): applied after reading Dowden and White raw online. The two dates are two events (consecration; return). S-30 span corrected; the disagreement and the unsettled line in section 4 removed.
+- Finding 3 (Laval): applied. The Quebec bishops' volume (Tetu-Gagnon 1887) added to S-13's holdings; Q3 corrected; NA's "Laval is not a Who" marked as superseded; the Laval date entry now says both dates come from held books.
+- Finding 4 (Pilgrims against Mark's direction): applied. The search-name option removed, the Pilgrims taken off the Q8 list, both Decision-Log entries cited in S-01.
+- Finding 5 (AA's scope): applied. S-01 sets out the Separatist line only (EU) against the wider row with the Massachusetts Bay churches to 1691 (AA) as separate options; S-09 stated as the neighbour either way.
+- Finding 6 (Library lines): applied to every candidate. "Library holds" and "Library lacks" are two lines each; "not stated by the pass" appears once, only where the pass did not state it; no "holds: nothing" sits under evidence that cites a held file.
+- Finding 7 (S-98 and S-88): not applied as the review proposed. The new direction replaces it: S-98 stays as a candidate with an "Earlier ruling on this ground" line (G89-46); S-88 keeps its span, with what the Moravian and Baptist rows carry stated and the rest left standing.
+- Finding 8 (Hubmaier, Bucer): applied. Both are named in existing rows (`huldrych-zwingli`, `thomas-cranmer`); "Existing row" lines and names rows corrected; the candidates stand for the part not told.
+- Finding 9 (S-16, S-27 kinds): applied. Both moved to kind Hold (the tradition test is not met); S-16's question and options now say so. Counts updated.
+- Pilgrims in Holland: the follow-up pass `passes/Pilgrims_in_Holland.md` folded into S-01 as evidence with its verification states. Its line references are not carried; they are to be reread before use.
+- Disagreements renumbered: the record now has 9, D1 to D9; every count in the record is computed from the list.
+- Earlier rulings are context, not a bar (Decision-Log, "The sweep does not rest on earlier rulings"): an "Earlier ruling on this ground" line added to S-03, S-07, S-08, S-17, S-24, S-28, S-29, S-30, S-88 and S-98; the S-08, S-17 and S-24 options no longer lean on a ruling; items a pass skipped only because of a ruling are listed in section 8.
+- Named with no source held (Decision-Log, "What has no opened source is still named"): the Holds group is retitled "Named, no source held yet"; every item has one line set; items the passes only logged or listed as untold are added (S-100 to S-123; the old bundle S-100 is split); cross-cutting question 9 added, so there are 9 questions, one more than the brief's eight.
+- Counts now: 123 candidates; traditions 25, stories inside a tradition 20, gap stories 11, Who 10, labels and search names 9, named with no source held yet 48.
+
 ## 1. Scope and method
 
 - This record merges the five regional passes of the eras 7 to 9 sweep, read in full: era7-east-africa (EA), era7-asia-americas (AA), era7-europe (EU), eras8-9-north-america (NA) and eras8-9-west-north-europe (WN). It also uses `Sweep_Brief.md`. Nothing on the tree changed.
-- Candidate ids C1 and so on are used by both EA and WN, so every pass id is cited with its pass code: "EA C1" is not "WN C1". Merged ids run S-01 to S-100.
+- Candidate ids C1 and so on are used by both EA and WN, so every pass id is cited with its pass code: "EA C1" is not "WN C1". Merged ids run S-01 to S-123.
 - Verification states are copied as the passes give them: V (opened and confirmed), V-s (a study's details only), [S] (snippet or unopened). None is upgraded. Only V carries a sentence. No fact, date, name or quote is added to a pass's evidence.
-- Where the passes disagree, or a holding is disputed, I checked `cic/texts/` file names and lines, the top-level keys of `cic-website/data/world-census.json`, and the 2026-11-12 Who scan records myself. These are marked "my check". I did not re-open any online source.
+- Where the passes disagree, or a holding is disputed, I checked `cic/texts/` file names and lines, the top-level keys of `cic-website/data/world-census.json`, and the 2026-11-12 Who scan records myself. These are marked "my check". I re-opened only two online sources, Dowden (1884) and White (1820), raw, to check review finding 2; no other online source was re-opened.
+- Two directions of 2026-12-04 (Decision-Log) apply throughout: an earlier ruling is context, never a reason to drop, hold or narrow a candidate (each is shown on an "Earlier ruling on this ground" line, and what a pass left unassessed only because of a ruling is in section 8); and an item with no opened source is still named, with the kind it would be once sourced, where it would sit, how far the evidence goes and the source wanted (group F).
 - Ranking inside each kind group: items raised by more than one pass or named by Mark come first, then the passes' own weight. It is an editorial order. No census copy is drafted. No model call was made.
 
 ## 2. River tables
@@ -39,7 +58,7 @@ Read-only merge of five regional passes. Nothing on the tree changed. Eras 7 to 
 
 ## 3. Merged candidate list
 
-Counts: 100 candidates. Traditions 27, stories inside a tradition 20, gap stories 11, Who 10, labels and search names 9, holds 23. Each section ends with one question for Mark. "Rec." is the recommended option. Merged recommendations are marked as the merge's where they are not a pass's.
+Counts: 123 candidates. Traditions 25, stories inside a tradition 20, gap stories 11, Who 10, labels and search names 9, named with no source held yet 48. Each full entry ends with one question for Mark; the brief entries in group F share cross-cutting question 9. "Rec." is the recommended option. Merged recommendations are marked as the merge's where they are not a pass's.
 
 Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the sources say; give visitors names to find things by ("Pilgrims", "The Mission") so a name can spark interest in the true story. Way-in names are in the names table, column "way in".
 
@@ -47,7 +66,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 
 | Id | Candidate | Passes | Rec. |
 |---|---|---|---|
-| S-01 | The English Separatists and the Pilgrims (Browne, Scrooby, Leiden, Plymouth) | EU:EU7-03; AA:E7AA-2; NA:NA-15 (Pilgrims search name), NA-3 (option c defers to this row) | (a) |
+| S-01 | The English Separatists and the Pilgrims: the deeper story than Plymouth Rock (Browne, Scrooby, Amsterdam, Leiden, Plymouth) | EU:EU7-03; AA:E7AA-2; NA:NA-3 (links to this row), NA-15 (search-name reading); passes/Pilgrims_in_Holland.md (read-only follow-up pass of 2026-12-04, no pass id) | (a) |
 | S-02 | The Church of Scotland and its separations after 1650 | WN:C1; EU:EU7-21 (Covenanters label, see S-70); NA:N-1 (Seabury thread); NA:NA-2 (links to it) | (a) |
 | S-03 | Lutheran Orthodoxy and the Thirty Years' War in the German lands | EU:EU7-01 | (b) |
 | S-04 | The Reformed and Lutheran churches of Hungary and Transylvania, 1526-1650 | EA:C1 | (a) |
@@ -62,7 +81,6 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 | S-13 | The Catholic Church in Canada after 1650 | NA:NA-5; AA:E7AA-12 (Marie, see S-62) | (a) |
 | S-14 | Ireland's churches, 1517-1906 (Catholic majority, Church of Ireland, Ulster Presbyterians) | EU:EU7-07; WN:C2 | (b) |
 | S-15 | English and Welsh Catholics after 1650 | WN:C4 | (a) |
-| S-16 | German liberal Protestant theology, Schleiermacher to Harnack, 1799-1906 | WN:C3 | (a) |
 | S-17 | The Maronites, 1517-1650 | EA:C3 | (a) |
 | S-18 | The Waldensians after 1655 | WN:C6 | (a) |
 | S-19 | The Nordic state churches after 1650 | WN:C7 | (a) |
@@ -73,33 +91,43 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 | S-24 | The Syriac Orthodox Church (West Syriac), 1517-1650 | EA:C8 | (a) |
 | S-25 | The Catholics of Bosnia and the Ottoman Balkans, 1463-1650 (the friars of Bosna Argentina) | EA:C4 | (a) |
 | S-26 | The Remonstrant Brotherhood after 1650 | WN:C10 | (a) |
-| S-27 | The French school of spirituality, c. 1600-1660 | EU:EU7-11 | (a) |
 
-#### S-01. The English Separatists and the Pilgrims (Browne, Scrooby, Leiden, Plymouth)
+#### S-01. The English Separatists and the Pilgrims: the deeper story than Plymouth Rock (Browne, Scrooby, Amsterdam, Leiden, Plymouth)
 
-- **Passes:** EU EU7-03; AA E7AA-2; NA NA-15 (Pilgrims search name), NA-3 (option c defers to this row)
+- **Passes:** EU EU7-03; AA E7AA-2; NA NA-3 (links to this row), NA-15 (search-name reading); FILE Pilgrims_in_Holland.md (read-only follow-up pass of 2026-12-04, no pass id)
 - **Kind:** 1 Tradition
 - **Era or span:** EU: c. 1581 to the 1640s. AA: 1606/1620 to 1650, with a longer option 1581-1691. The passes do not agree on the end.
-- **Existing row:** none. `puritanism` (VI.8, c. 1560-1660) tells the 1630 sailing and no Plymouth. `the-baptists` (VII.16) starts at Smyth's Amsterdam church of 1609. Both carry the word "Pilgrim" only as Bunyan's title (EU, NA). VI.9 names "English separatists" once (EU).
-- **Reading.** READING A, new tradition row. EU EU7-03 and AA E7AA-2 both propose one row for the whole line, so the Pilgrims are not split by place (Mark's Jesuit rule). EU rates it Tier 1, Strong; AA rates it Tier 1 provisional, with a uniqueness doubt: the Pilgrims left the Church of England, most Puritans did not.
-- **Reading.** READING B, a search name, not a row. NA NA-15 adds "Pilgrims", "Pilgrim Fathers", "Mayflower", "Plymouth Colony" as search names pointing to `puritanism`, and to the Congregational row (S-09) once entered. NA NA-3 says that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism; the Scrooby and Leiden years belong to the era 7 pass, which decides.
+- **Existing row:** none. `puritanism` (VI.8, c. 1560-1660) tells the 1630 sailing and no Plymouth. `the-baptists` (VII.16) starts at Smyth's Amsterdam church of 1609. Both carry the word "Pilgrim" only as Bunyan's title (EU, NA). VI.9 names "English separatists" once (EU). The Holland pass adds: VI.9 tells the Dutch refuge in two lines and names no Scrooby, Robinson, Leyden or Amsterdam; VII.16 tells Smyth's Amsterdam church and the Mennonite application; VI.8 says only that the Baptist entry "is born within its separatist story"; VI.26 tells Dort, Episcopius and Arminius with no part for Robinson (V, census).
+- **Reading.** Mark's direction (Decision-Log, 2026-12-04, "The Pilgrims: more than Plymouth Rock"): "for the pilgrims, there is a deeper story than plimith rock, and the beginings of new england". The entry says the Pilgrims come to the gate as the Separatist candidate of the era 7 Europe pass (EU7-03), "the line from Robert Browne's separation of 1581 to 1582, through the Scrooby church and the Leiden years, to Plymouth", and "do not come as a search name pointing at the Puritanism entry". It adds that the Library holds none of the line's main texts and that Bradford, Robinson and Browne go on the wanted list before any entry is drafted. Nothing is ruled; the candidate is Mark's to admit. The entry "The sweep follows the sources, and well-known names lead to them" (same date) adds: where no entry or story yet tells the thing, "the name waits on Mark's ruling on the candidate that would tell it". So no search name for the Pilgrims is proposed here ahead of a row or story.
+- **Reading.** Scope split between the two passes that read the era 7 sources. EU EU7-03 proposes one row for the Separatist line only, Browne to Plymouth, to the 1640s, and leaves the Massachusetts colony's life after Plymouth to the North America pass. AA E7AA-2 ("The New England Way and the Pilgrims") proposes a wider row, "English Separatists and the New England Way", 1581-1691 [1691 is [S]], which would take in the Massachusetts Bay churches too, with a change order to `puritanism` to keep England and drop no text. EU rates the line Tier 1, Strong; AA rates it Tier 1 provisional with a uniqueness doubt: the Pilgrims left the Church of England, most Puritans did not. S-09 (the Congregational churches of New England after 1650) is the neighbour under either scope.
+- **Reading.** NA NA-15 proposed "Pilgrims", "Pilgrim Fathers", "Mayflower" and "Plymouth Colony" as search names pointing to `puritanism` and later to S-09. Mark's entry has set that reading aside for the Pilgrims. It stays in the record as NA's reading only. NA NA-3 says that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism; the Scrooby and Leiden years belong to the era 7 pass, which decides.
+- **Source limits:** The Library holds none of the line's main texts; every quotation above is from an online copy and needs a page-image check before use. Nearly all witnesses are English-language reporters and members of the Leyden church itself; there is no Wampanoag voice and no Dutch-language source. The Holland pass's line references are unverified.
 - **Evidence (states as the passes give them):**
   - V (EU, AA, NA). Bradford, History of Plymouth Plantation, 1912 ed., archive.org historyofplymout01brad (online, not held). Scrooby church joined "by a covenant of the Lord" into "a church estate, in the felowship of the Gospell" (EU lines 2643-2645, 2753-2755; AA lines 2753-2757). "they knew they were pilgrimes" (EU lines 8560-8563; NA line 8563). Mayflower Compact, "covenant and combine our selves togeather into a civill body politick" (EU and AA lines 12387-12408).
-  - V (EU). The Leyden church's Seven Articles of 1618, article 1: "To the confession of fayth published in the name of the Church of England and to every artikell theerof wee do with the reformed churches wheer wee live and also els where assent wholy" (OCR line 5975); Robinson says "we are ready to subscribe to all and every article of faith" of the Dutch Reformed Church (line 4021). EU says Section A clears. AA, reading the same volume, says neither the covenant nor the Compact is a creed and a confession is "not yet assessable".
-  - V (AA). Bradford lines 2765-2767 on John Smith: "afterwards falling into some errours in the Low Countries... buried themselves, and their names". Editor's note lines 8498-8520 quotes Winslow's report of Robinson's farewell (Winslow's report, not Robinson's own text).
+  - V (EU). The Leyden church's Seven Articles of 1618, article 1, as the 1912 editor transcribes them in a footnote: "To the confession of fayth published in the name of the Church of England and to every artikell theerof wee do with the reformed churches wheer wee live and also els where assent wholy" (OCR line 5975); Robinson says "we are ready to subscribe to all and every article of faith" of the Dutch Reformed Church (line 4021). EU says Section A clears. AA, reading the same volume, says neither the covenant nor the Compact is a creed and a confession is "not yet assessable".
+  - V (AA). Bradford lines 2765-2767 on John Smith: "afterwards falling into some errours in the Low Countries... buried themselves, and their names" (the scan has a gap at "Low ... ther"; the words "Countries" and "falling into some errours" are restored from context by the pass). Editor's note lines 8498-8520 quotes Winslow's report of Robinson's farewell (Winslow's report, not Robinson's own text).
   - V (EU). Browne, A Treatise of Reformation without Tarying for Anie (Middelburg 1582), 1903 reprint, archive.org atreatisereform00socigoog, line 756. V-s: the editor says Browne's company went to Middelburg in autumn 1581 and a proclamation of June 1583 ordered the books destroyed (lines 225-250). V-s: editor's note on Smyth (lines 2784-2806).
   - V (EU, Library). `smyth_works-v2_whitley1915.txt` line 2737: opponents "account vs Brownists, Schismaticks, Heretiques, Traytors".
   - V-s (NA). Walker 1897 (Library): "Pilgrims and Puritans alike" left England over the politics of religion, not its substance.
-  - [S]. Mourt's Relation (archive.org journalplymouth_images exists, V-s); Winslow; Robinson's works; Barrow, Greenwood, Johnson, Ainsworth.
-- **Library holds:** smyth_works-v2_whitley1915, cambridge-synod_cambridge-platform-1648-and-confession-1680_1850, winthrop_journal-v1_hosmer1908, young-alexander_chronicles-of-the-first-planters-1623-1636_1846, hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850, Shepard, Perkins, Ames, Admonition tracts.
-- **Library lacks:** William Bradford (the only bradford file in cic/texts/ is John Bradford the Marian martyr), Browne, Robinson, Barrow, Greenwood, Johnson, Ainsworth, Mourt's Relation, Winslow; any Wampanoag-side source (AA).
-- **Recommendation:** The two passes that read Bradford for the era 7 years (EU, AA) recommend one row. NA recommends the search name now and leaves the Separatist years to the era 7 pass. The passes do not disagree on the search name: all want it.
-- **Question for Mark:** Are the Pilgrims a new tradition row, or a search name that points into Puritanism and the Congregational row?
-  - (a) One row for the whole Separatist line, Browne to Plymouth, with the search names (EU a; AA a; end date still to be fixed).
-  - (b) Two rows, split at the Atlantic: England and the Netherlands here, the colony inside S-09 (EU b).
-  - (c) A story or named line inside Puritanism (EU c; AA b and c).
-  - (d) Search name only, pointing to `puritanism` now and to S-09 later (NA-15; NA-3 a).
-  - **Rec.:** (a), with the search names added in any case. Reason: two passes read the era 7 sources and agree; NA-3 itself defers to the era 7 pass. This is the merge's lean, not a settled reading; Mark rules.
+  - [S]. Mourt's Relation (archive.org journalplymouth_images exists, V-s); Winslow; Robinson's works; Barrow, Greenwood, Johnson, Ainsworth. (The Holland pass has since opened Winslow and Robinson online; see below.)
+  - SOURCE OF THE FOLLOWING: `passes/Pilgrims_in_Holland.md`, a read-only pass of 2026-12-04 on Mark's question "what about the dutch experience". Its states are carried unchanged: V = opened raw and confirmed; V-s = a study's or editor's report of something it did not see; [S] = unopened. Where a document is printed in translation inside a study, it marks V and says "printed in translation; Dutch original not seen". It opened online (none held): Bradford 1912 vols. 1 and 2, Robinson's Works vols. 1 and 3 (Ashton 1851), Winslow's Hypocrisie Unmasked (1646), Dexter's The England and Holland of the Pilgrims (1905); and read the held Smyth file. LINE REFERENCES FROM THAT FILE ARE NOT CARRIED HERE: its author says final line references were only spot-checked, so they are to be reread before use and no line number from it is verified.
+  - Amsterdam (that pass, section b). The Scrooby people went to the Low Countries in 1607-1608 and lived at Amsterdam "about a year" (Bradford; V). Robinson and others then judged it best to remove, because Smyth's company had fallen into contention with the church already there and the older church's own flames were likely to break out (Bradford; V). The editor says that older church was Francis Johnson's (begun 1592 in London, at Amsterdam from 1597) and that it divided in December 1610, Ainsworth taking one party and the meeting house (V-s). Smyth's congregation reached Amsterdam in August 1608 and was excommunicated before March 1609; the Library's Smyth file prints its Latin application to the Waterlander Mennonites, 15 men and 17 women by name (V; the original, in the Amsterdam Mennonite archive, not seen). Not agreed: Ashton says Robinson's church united with the Amsterdam church; Bradford says they left before being "engaged"; the pass gives Bradford first and says the two do not say the same.
+  - Leyden (that pass, section c). The request of February 1609 for Robinson and about a hundred persons to live in Leyden "in carrying on their trades, without being a burden", and the burgomasters' reply of 12 February 1609: "they refuse no honest persons free ingress ... provided that such persons behave themselves, and submit to the laws and ordinances" (V, printed in translation by the 1912 editor and by Dexter; Dutch original not seen; the entry is undated and unsigned and its date is fixed by its place in the register). Trades: Bradford says they "fell to shuch trades and imployments as they best could"; Dexter's tally of Dutch records gives 57 occupations among the persons he counts, the largest groups say-weavers (22) and wool combers (8) (V-s, a tally of records the pass did not see); the editor adds Bradford as "fustian maker" in 1613, Cushman a wool carder in 1617 and Winslow a printer in 1618 (V-s). That the Dutch trusted them for credit and work is Bradford's report; the pass found no Dutch baker, guild or merchant record of it. The magistrates' "twelve years" testimony rests on Bradford alone.
+  - Robinson and the Dutch churches (that pass, section d). Robinson's 1619 Apology: "we are ready to subscribe to all and every article of faith" of the Dutch churches, naming one difference (V). He calls them "the true churches of Jesus Christ" and writes of practising communion with them (V). Winslow in 1646 says the Leyden church "made no Schisme or separation from the Reformed Churches"; both statements were written to answer a charge of schism and the pass says to read them so (V). The Episcopius debate rests on Bradford and Winslow only; Bradford's editor and Dexter both say so (V-s). Dexter prints a certificate of the Leyden professor Antonius Walaeus dated 25 May 1628, which speaks of "Rubbensonus, pastor of the English church here which is called the Brownists'" and of the separation between that congregation and the other English congregations (V, printed in translation; original not seen). Robinson died in March 1625 (Bradford, with a letter he prints; V); a church-wardens' register entry of nine florins is quoted by Ashton from Sumner (V-s).
+  - The press (that pass, section c). The 1912 editor says Brewster and Thomas Brewer printed books banned in England and quotes the English ambassador Carleton calling Brewster "a Brownist, who hath been for some years an inhabitant and printer at Leyden" (V-s for the letters). Dexter prints Carleton's letters in English from State Papers and they say Brewer was held in the university prison (V, originals not seen). Dexter's reading, that the Dutch went as far as they dared against King James and then, for political reasons, sent Brewer to England in December at Carleton's request, is his own (V-s).
+  - Why they left (that pass, section e). Bradford's four reasons, in his own words (V): (1) the hardness of the place, so that few would come to them and fewer would stay; (2) old age creeping on, with the danger of scattering or sinking under burdens; (3) their children drawn off by "the great licentiousnes of youth in that countrie", some becoming soldiers or going to sea; (4) "a great hope, and inward zeall" of laying a foundation for spreading the gospel "in those remote parts of the world". Bradford also names the end of the Twelve Years' Truce (V). Winslow in 1646 adds two reasons not in Bradford's four: the fear of losing "our language, and our name of English", and how little good they did "in reforming the Sabbath" among the Dutch (V). Dutch offers: Bradford says only that "some Dutchmen made them faire offers"; Winslow says offers of Zealand or Hudson's River (V); "nominal freightage" is Ashton's detail alone (V-s).
+  - Who stayed (that pass, section f). The younger and stronger part went first; the pastor stayed with the greater number and the elder, Brewster, went with the first party (Winslow; Bradford; V). Robinson never came: Bradford records his death (V). The editor's estimate that the church of about three hundred in 1620 sent less than half is his own (V-s); Dexter's counts of 298 and 473 are not checked against Dutch registers (V-s). Bradford's Book II says two companies came from Leyden to Plymouth, the later arriving in May 1630 (V). The editor says another part of the congregation joined the Amsterdam church under Ainsworth and Canne (V-s, citing Dexter). Not agreed: the editor has Robinson's widow at Plymouth in 1630; Dexter has her in Leyden until at least 1640; the pass could not settle it. Those who stayed were absorbed into the Dutch population (V-s, a note of 1859).
+  - What that pass could not find (its section g). Any Dutch-language source or Dutch record: it opened none and found no Leyden consistory, classis or church-council record about the English church; the Dutch rhyme Robinson names and the Delfshaven local memory Winslow names, as texts; Orlers's 1614 city history, not opened [S]; the first reason of the 1617 Virginia letter, whose OCR is missing; the Episcopius debate in any source outside Bradford and Winslow. Every Dutch-side document it carries (the 1609 reply, the 1628 certificate, Hoornbeeck's Latin sentence of 1658, the Carleton letters) sits inside an English-language book.
+  - Texts wanted (that pass, section h). Read online and recommended for vendoring: Bradford vols. 1 and 2 (`historyofplymout01brad`, `historyofplymout02brad`); Robinson's Works vols. 1 and 3, with vol. 2 for the Justification (`worksofjohnrobin01robi`, `worksofjohnrobin03robi`, `worksofjohnrobin02robi`); Winslow (`hypocrisieunmask00wins`, only the Holland pages matter); Dexter (`englandhollandof00dext`). Listed but not opened [S]: Sumner (`memoirspilgrims00sumngoog`), Young's Chronicles (`chroniclesofpilg1602youn`), Orlers (`gri_33125008259638`), Hoornbeeck (`johannishoornbe00hoorgoog`), Mourt's Relation, and "Three unknown documents concerning the Pilgrim Fathers in Holland" (`bwb_T5-AFU-889`), which the pass says is worth opening first. Not found online: Kist's 1848 article and any Dutch consistory or classis records, a want for someone with access to Dutch archives.
+- **Library holds:** smyth_works-v2_whitley1915, cambridge-synod_cambridge-platform-1648-and-confession-1680_1850, winthrop_journal-v1_hosmer1908, young-alexander_chronicles-of-the-first-planters-1623-1636_1846, hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850, Shepard, Perkins, Ames, Admonition tracts
+- **Library lacks:** William Bradford (the only bradford file in cic/texts/ is John Bradford the Marian martyr), Browne, Robinson, Barrow, Greenwood, Johnson, Ainsworth, Mourt's Relation, Winslow; any Wampanoag-side source (AA)
+- **Recommendation:** The two era 7 passes that read Bradford (EU, AA) both want a row, and Mark's entry frames the candidate as the Separatist line (EU7-03). They differ on scope: EU the Separatist line only, AA a wider row with the New England Way to 1691. NA recommends leaving the Separatist years to the era 7 pass.
+- **Question for Mark:** Do the Pilgrims get a row, and how wide: the Separatist line alone, or the line with the Massachusetts Bay churches to 1691?
+  - (a) One row for the Separatist line only, from Browne (1581-82) through Scrooby, Amsterdam and Leiden to Plymouth, to the 1640s, with the Bay churches left in `puritanism` and S-09 (EU EU7-03 a; end date still to be fixed). S-09 is then the neighbour that starts where this row ends.
+  - (b) A wider row, "English Separatists and the New England Way", 1581-1691, taking in the Massachusetts Bay churches, with a change order to `puritanism` (AA E7AA-2 a). S-09 is the neighbour either way, but here it and this row overlap from 1650 to 1691 [1691 is [S]]; one of the two would have to be trimmed.
+  - (c) Two rows split at the Atlantic: England and the Netherlands here, the colony inside S-09 (EU EU7-03 b).
+  - (d) A story or named line inside Puritanism, VI.8 (EU EU7-03 c; AA E7AA-2 b and c).
+  - **Rec.:** (a), the merge's lean, because Mark's entry names the Separatist line as the candidate; the wider row (b) answers his words "the beginings of new england" and is his to choose. No search name is offered for the Pilgrims until a row or story exists.
 
 #### S-02. The Church of Scotland and its separations after 1650
 
@@ -111,8 +139,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (WN). `church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt`: Marrow act, 20 May 1720 (file line about 42453); Erskine act, 14 May 1734 (line 48970); Claim, Declaration and Protest, 30 May 1842 (line about 84770); an address on patronages restored 1661-62 (lines about 37905-37945).
   - V (WN, opened raw). Brown, Annals of the Disruption (1877-78), archive.org annalsofdisrupti01brow, lines 4039, 4173-4201 (the Protest of 18 May 1843). Proceedings of the Free Church General Assembly, United Presbyterian Synod and United Free Church, 1900, archive.org proceedingsoffre00unit (the union act).
   - V for header and scope (WN). Wodrow v3 (1679-1683); Boston, Memoirs; Rutherford, Letters (to 1661); Story, Memoir (content not read).
-- **Library holds:** the Acts to 1842, Wodrow v3, Boston, Rutherford, Story, the Westminster standards (file name only, not opened by WN).
-- **Library lacks:** the Free Church's own Acts from 1843; Secession, Relief and United Presbyterian voices; Highland and Gaelic evangelical voices; the Church of Scotland after 1843; a scholar's study. WN says Open-Gaps 135's "Library texts stop at 1654" is out of date.
+- **Library holds:** the Acts to 1842, Wodrow v3, Boston, Rutherford, Story, the Westminster standards (file name only, not opened by WN)
+- **Library lacks:** the Free Church's own Acts from 1843; Secession, Relief and United Presbyterian voices; Highland and Gaelic evangelical voices; the Church of Scotland after 1843; a scholar's study. WN says Open-Gaps 135's "Library texts stop at 1654" is out of date
 - **Recommendation:** WN: enter as two rows by change order, Tier 1 proposed, and say plainly that 1843-1906 rests on two opened online books until the Free Church Acts are added.
 - **Question for Mark:** Is the Disruption of 1843 told inside the church row, or as its own Free Church row?
   - (a) One row per era for the whole Presbyterian story, the Free Church inside the era 9 row (WN).
@@ -126,19 +154,20 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Kind:** 1 Tradition (successor to VI.1)
 - **Era or span:** c. 1580 to 1650 (EU: could run to 1675)
 - **Existing row:** VI.1 Wittenberg ends 1580; the next German Lutheran row is VII.2 Pietism (1675). VI.27 tells Sweden to 1650; VI.24 tells the Bohemian side of the war.
+- **Earlier ruling on this ground:** G89-8 (a): the Coptic row begins in era 7 by Mark's leave, the precedent for a row that crosses the 1650 line. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V (Library header). `book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt` lines 2 and 8: Formula of Concord 1577; Preface to the Book of Concord 1580.
   - V-s. `arndt_true-christianity_boehm-schaeffer1868.txt` lines 734-735: Book I first published at Jena in 1605 (a translators' detail).
   - V. Treaty of Muenster 1648, Avalon Project: Article XXVIII (Augsburg Confession's churches "as they were in the Year 1624"); Article XLIX (extends to "those call'd the Reformed").
   - [S]. Gerhard, Loci theologici; Paul Gerhardt; Heberle's chronicle; Gustavus Adolphus and Sweden's war.
-- **Library holds:** the Concord, Arndt, Luther works, Melanchthon, Spener and Francke.
-- **Library lacks:** Gerhard, Chemnitz, Paul Gerhardt, any parish or household source of 1618-1648.
+- **Library holds:** the Concord, Arndt, Luther works, Melanchthon, Spener and Francke
+- **Library lacks:** Gerhard, Chemnitz, Paul Gerhardt, any parish or household source of 1618-1648
 - **Recommendation:** EU: enter as a successor row to VI.1 by change order, Tier 2 provisional (1 if Gerhard or hymn and chronicle sources are vendored), with the Peace of Westphalia (S-48) inside it.
 - **Question for Mark:** Does German Lutheranism's missing century run to 1650 or to 1675?
   - (a) One row, 1580-1675, with a change order that reaches into era 8.
   - (b) A row to 1650 only; 1650-1675 logged for the era 8 owner.
   - (c) Hold.
-  - **Rec.:** (b), EU's reason: the 1650 line is Mark's own rule (the Coptic row needed his leave).
+  - **Rec.:** (b), EU's reason: the era line at 1650; crossing it needs Mark's leave, as the Coptic row's did.
 
 #### S-04. The Reformed and Lutheran churches of Hungary and Transylvania, 1526-1650
 
@@ -150,8 +179,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V. Szilagyi, Erdelyi orszaggyulesi emlekek 2 (1556-1576), `transylvanian-diet_erdelyi-orszaggyulesi-emlekek-2-1556-1576-hun-lat_szilagyi1876.txt` lines 10514-10524 (Torda articles 1568: free preaching, no one forced), 8190-8200, 1226-1232. A Latin article at line 3272 was not read to its end.
   - V (online, not held). Bauhofer, History of the Protestant Church in Hungary (tr. Craig, 1854), archive.org historyprotesta00daugoog: Mohacs 1526; synod at Erdod of twenty-nine preachers; Debrecen synod under Melius; chapter VIII on the Peace of Linz and the Diet of 1647 ("ninety churches restored"). Protestant apologetic. The era 8 Hungary row already cites Bauhofer.
   - V-s. Ferencz, Short Account of the Unitarian Church of Hungary (1907), Unitarian side only.
-- **Library holds:** the Torda diet volume; Ferencz; Kereszteny Magveto (Unitarian side).
-- **Library lacks:** a Hungarian Reformed or Lutheran confession (Debrecen 1567 wanted); Bauhofer (cited by the era 8 row, not vendored); material on Debrecen or the Vizsoly Bible.
+- **Library holds:** the Torda diet volume; Ferencz; Kereszteny Magveto (Unitarian side)
+- **Library lacks:** a Hungarian Reformed or Lutheran confession (Debrecen 1567 wanted); Bauhofer (cited by the era 8 row, not vendored); material on Debrecen or the Vizsoly Bible
 - **Recommendation:** EA: an era 7 row ending where the era 8 row starts; ask for a Hungarian-language source before drafting. Section A not yet assessable. Tier 2, rising to 1.
 - **Question for Mark:** How should Hungary's Reformation enter?
   - (a) An era 7 row, 1526-1650, beside the era 8 row.
@@ -169,8 +198,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (online, not held). Krasinski, Historical Sketch of the Reformation in Poland (1838-40) vol. II, archive.org historicalsketc01krasgoog: "the union of the Protestant churches of Poland, which was concluded at Sandomir 1570"; the confederation of 6 January 1573; synod of Cracow, synod of Posnania, Lutheran attempt at Vilna 1578, general synod at Vlodislav 1583 (contents lines 165-180, 236-250). Protestant-sympathetic.
   - V for scope only. `lubieniecki_historia-reformationis-polonicae-lat_1685.txt` lines 617-700 (Polish Brethren source; OCR long-s).
   - V-s. Racovian Catechism (Brethren only).
-- **Library holds:** Lubieniecki, Przypkowski, Racovian Catechism, Beza and Calvin letters on Servetus and Blandrata; Theiner, Vetera Monumenta Poloniae et Lithuaniae vols. 3-4 (not opened).
-- **Library lacks:** any Reformed or Lutheran church's own text from Poland; the Consensus of Sandomir; Krasinski.
+- **Library holds:** Lubieniecki, Przypkowski, Racovian Catechism, Beza and Calvin letters on Servetus and Blandrata; Theiner, Vetera Monumenta Poloniae et Lithuaniae vols. 3-4 (not opened)
+- **Library lacks:** any Reformed or Lutheran church's own text from Poland; the Consensus of Sandomir; Krasinski
 - **Recommendation:** EA: hold for a Reformed-side source, then propose an era 7 row. Section A not yet assessable. Tier 2.
 - **Question for Mark:** Should the Polish Reformation enter before a Reformed-side source is held?
   - (a) Hold and name the want (Consensus of Sandomir; Reformed synod acts of Little Poland).
@@ -188,8 +217,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (Library). `capuchin-constitutions_constitutiones-fratrum-minorum-capuccinorum-lat_1638.txt`, title page (lines 28-48) and prologue (lines 80-104; year garbled "153[?]").
   - V (census). IV.4 and V.19 `livingEvidence.basis`.
   - [S]. Capuchin origins under Matteo da Bascio; Observant reform after 1517.
-- **Library holds:** the 1638 constitutions (mapped to VI.22); Motolinia and Sahagun (mapped to VI.13d).
-- **Library lacks:** a Capuchin narrative source in a modern language; Wadding's Annales; a Franciscan voice of the 1530s.
+- **Library holds:** the 1638 constitutions (mapped to VI.22); Motolinia and Sahagun (mapped to VI.13d)
+- **Library lacks:** a Capuchin narrative source in a modern language; Wadding's Annales; a Franciscan voice of the 1530s
 - **Recommendation:** EU: enter as a successor row, 1517-1650, with the missions kept in their own rows and linked. Tier 2 provisional. (EU also says, in its kind note, that the missions "belong inside this line"; the two sentences pull apart. See the Franciscans and Dominicans overlap.)
 - **Question for Mark:** Do the order rows after 1517 come in as one set or one at a time?
   - (a) One set under one change order (Franciscans, Dominicans, later Benedictines and Augustinians).
@@ -203,55 +232,57 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Kind:** 1 Tradition (successor to IV.5, 1216-1300)
 - **Era or span:** 1517-1650 (the 1300-1517 stretch is an era 6 question outside the pass)
 - **Existing row:** IV.5 ends 1300; no era 6 or 7 row continues it. VI.22 tells Carranza ("a Dominican theologian") and names Pius V. Montesinos is a gap story (1511).
+- **Earlier ruling on this ground:** G89-8 (a): the Coptic row begins in era 7 by Mark's leave; EU matched its 1517 start to that. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V (online, not held). Vitoria, De Indis, Bate tr. (Carnegie 1917), archive.org franciscidevicto0000vito, line 5754: "These aborigines were true owners alike in public and in private law before the advent of the Spaniards among them."
   - V-s. The introduction (line 3424): Charles V sent questions to the Salamanca professor in 1539.
   - V (census). VI.22's story "The Primate of Spain in the Inquisition's Prison" (1559-1576).
   - [S]. Soto, Cano, Suarez; the Rosary confraternities.
-- **Library holds:** Las Casas (Historia and Brevissima relacion), Aquinas, Pallavicino and Sarpi on Trent.
-- **Library lacks:** Vitoria's own text, Soto, Cano, a Dominican source of the era.
+- **Library holds:** Las Casas (Historia and Brevissima relacion), Aquinas, Pallavicino and Sarpi on Trent
+- **Library lacks:** Vitoria's own text, Soto, Cano, a Dominican source of the era
 - **Recommendation:** EU: enter once, after Mark rules on the 1300-1517 stretch (as he ruled on the Coptic row). Las Casas (S-60) is linked, not split.
 - **Question for Mark:** Where does the Dominican row start?
   - (a) 1517, with 1300-1517 logged.
   - (b) 1300, filling the whole gap in one change order.
   - (c) Hold.
-  - **Rec.:** (a), matching the Coptic ruling. See cross-cutting question 4.
+  - **Rec.:** (a), EU's reason: 1517 is inside the pass's window; the 1300-1517 stretch is an era 6 question outside it. See cross-cutting question 4.
 
 #### S-08. Latin Catholics of Portuguese India and Ceylon, 1510-1650 (Goa, the Paravar coast, Madurai)
 
 - **Passes:** AA E7AA-1
 - **Kind:** 1 Tradition
 - **Era or span:** 1510-1650, running on to the Ceylon and Madurai rows of era 8
-- **Existing row:** none in any era. The 2026-11-10 sweep ruled for a Ceylon row from 1658 only (G89-28, option a); this is the era 7 half that ruling did not cover. Catholics of Dutch Ceylon (from 1658).
+- **Existing row:** none in any era. Nearest row: Catholics of Dutch Ceylon (from 1658). AA notes the 1650-1815 half of South Asian Latin Catholicism is unclaimed.
+- **Earlier ruling on this ground:** G89-28 (2026-11-10, option a): a Ceylon row from 1658 only. Admitting this candidate would give that row an era 7 predecessor and would bear on its 1658 start. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V. Coleridge, Life and Letters of St Francis Xavier v1 (1872), `francis-xavier_life-and-letters-v1_coleridge1872.txt` lines 9190-9240, 9302-9307 (Paravas; about twenty thousand baptized, on a footnote citing Bartoli), 9560-9575 (Tuticorin letter, dated 1543 by the editor). A Jesuit biographer's account.
   - V (contents by file header only, not read). `francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt`, `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`, `baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt`.
   - [S]. Tamil sources; the Goa councils; Goa Inquisition records.
-- **Library holds:** the files above. lacks: Nobili's writings, Goa council acts, any Paravar-written source, Barros's Decadas and Couto.
-- **Library lacks:** not stated by the pass
+- **Library holds:** `francis-xavier_life-and-letters-v1_coleridge1872.txt`; `francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt`; `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`; `baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt`
+- **Library lacks:** Nobili's writings, Goa council acts, any Paravar-written source, Barros's Decadas and Couto
 - **Recommendation:** AA: hold the row until a Goa or Tamil primary is read. Section A by precedent; Tier 2 as read. Almost all witnesses are Jesuit or Dutch.
-- **Question for Mark:** Is Latin South Asian Catholicism told once from 1510, which reopens the Ceylon-only ruling?
-  - (a) One wider row, 1510-1650, as a precursor.
-  - (b) Keep the ruling; this waits for sources.
+- **Question for Mark:** Is Latin South Asian Catholicism told as one row from 1510, now or after a Goa or Tamil primary is read?
+  - (a) One wider row, 1510-1650, now, flagged as one-lensed (Jesuit and Dutch witnesses).
+  - (b) Hold the row until a Goa or Tamil primary is read (AA's recommendation).
   - (c) A Paravar-coast story only.
-  - **Rec.:** (b), because only one lens is read.
+  - **Rec.:** (b), AA's reason: only one lens is read.
 
 #### S-09. The Congregational churches of New England after 1650 (the Pilgrims' churches included)
 
 - **Passes:** NA NA-3; EU EU7-03 (link); AA E7AA-2 (link)
 - **Kind:** 1 Tradition
 - **Era or span:** 1650 (or 1648) to 1833 (disestablishment in Massachusetts, [S])
-- **Existing row:** `puritanism` (to c. 1660), `the-evangelical-awakening-in-new-england` (1734 to c. 1760), early Unitarian rows (1770s on). Nothing tells the churches themselves 1650-1734 or 1760-1833. Depends on S-01: if S-01 enters, this row must start where it ends.
+- **Existing row:** `puritanism` (to c. 1660), `the-evangelical-awakening-in-new-england` (1734 to c. 1760), early Unitarian rows (1770s on). Nothing tells the churches themselves 1650-1734 or 1760-1833. S-01 is the neighbour under either of its scopes: if S-01 enters, this row must start where it ends.
 - **Evidence (states as the passes give them):**
   - V. `cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt` lines 63-116 and 1943-2049 (Cambridge Synod 1648; Boston Synod 1680). Section A clears on this.
   - V-s. Walker, Some Aspects of the Religious Life of New England (1897), Library, lines 205-255 and 2136-2230 (the Half-way Covenant).
   - V. Bradford, line 8563 ("they knew they were pilgrimes"); written to 1646 and later (online, not held).
-- **Library holds:** the Platform and Confession, Walker, Edwards (many works), Chauncy, Whitefield, Mayhew's sermons, Winthrop v1.
-- **Library lacks:** the 1662 Synod's text; Mather's Magnalia and Wonders; Sewall's diary; the Saybrook Platform; Stiles, Dwight; the disestablishment acts.
+- **Library holds:** the Platform and Confession, Walker, Edwards (many works), Chauncy, Whitefield, Mayhew's sermons, Winthrop v1
+- **Library lacks:** the 1662 Synod's text; Mather's Magnalia and Wonders; Sewall's diary; the Saybrook Platform; Stiles, Dwight; the disestablishment acts
 - **Recommendation:** NA: enter, Tier 1, 1650-1833, with the Pilgrims' church told inside it for its years after 1650.
 - **Question for Mark:** Do the Pilgrims get a row of their own?
-  - (a) No: told inside this row and Puritanism, "Pilgrims" a search name.
-  - (b) Yes: a Separatist row 1606-1691 as a branch of Puritanism, on the era 7 pass's finding.
+  - (a) No: the Pilgrims' years after 1650 are told inside this row and Puritanism; the Separatist years belong to S-01.
+  - (b) Yes: a Separatist row 1606-1691 as a branch of Puritanism, on the era 7 pass's finding (see S-01, scope (b)).
   - (c) No row now; the era 7 pass decides.
   - **Rec.:** (c), NA's reason: the Separatist years are the distinct story; after 1650 they are not. See S-01.
 
@@ -264,9 +295,9 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V-s. Hodge, Constitutional History of the Presbyterian Church, Part I (1839), archive.org pt1constitutionalhhodguoft, preface lines 130-148 and chapter III lines 3830-3866: Adopting Act of 1729; schism of 1741. A partisan study.
   - V (header). `tennent-gilbert_twenty-three-sermons_bradford1744.txt`. V: `davies_sermons-on-important-subjects-v1_campbell1794.txt` lines 2058-2062 (Davies's letter, 12 September 1757). V (header): `presbyterian-review_v2-no6-april-1881-inspiration.txt`. V (header and lines 219-228): `briggs_defence-before-the-presbytery-of-new-york_1893.txt`.
-- **Library holds:** Tennent 1744, Davies, Briggs 1893, the 1881 Review. lacks: the Adopting Act's text; Synod minutes; the Old and New School split of 1837; Cumberland Presbyterians; Scots-Irish voices.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** NA: enter, Tier 1; Briggs (S-36) then becomes a documented story. Section A clears on the Westminster Confession, by precedent.
+- **Library holds:** Tennent 1744, Davies, Briggs 1893, the 1881 Review
+- **Library lacks:** the Adopting Act's text; Synod minutes; the Old and New School split of 1837; Cumberland Presbyterians; Scots-Irish voices
+- **Recommendation:** NA: enter, Tier 1. NA expected Briggs (S-36) to become its documented story; the tree already tells a Briggs story (see S-36). Section A clears on the Westminster Confession, by precedent.
 - **Question for Mark:** One American Presbyterian row or two?
   - (a) One row, c. 1705-1906, linked to the Scottish church row.
   - (b) Two rows, split at the schism of 1741.
@@ -282,8 +313,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V-s. Guilday, Life and Times of John Carroll (1922), archive.org lifetimesofjohnc00guiluoft, preface lines 128-150: Carroll born 8 January 1735; Prefect-Apostolic 1784; first Bishop of Baltimore 1789 (elected by his fellow priests); sees created 1808.
   - [S]. Shea, History of the Catholic Church in the United States; Carroll papers; Baltimore decrees; the 1899 letter on "Americanism".
-- **Library holds:** nothing (NA checked file names and searched for "John Carroll", "Council of Baltimore", "Americanism"). lacks: Carroll's letters, Shea, Guilday, council decrees, any immigrant voice.
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing (NA checked file names and searched for "John Carroll", "Council of Baltimore", "Americanism")
+- **Library lacks:** Carroll's letters, Shea, Guilday, council decrees, any immigrant voice
 - **Recommendation:** NA: enter, Tier 1, but source first. Section A by precedent.
 - **Question for Mark:** Where does the American Catholic church start?
   - (a) 1650, the era boundary, with Maryland before it in two sentences.
@@ -300,8 +331,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. White, Memoirs of the Protestant Episcopal Church (1820), archive.org memoirsofprotest01whit, lines 3015-3030 and 4060-4110: Connecticut clergy, March 1783, recommend Seabury; consecration "from the non-juring bishops of Scotland". White writes from inside the church.
   - [S]. Beardsley, Life of Seabury (archive.org lifecorresponden00bearrich); SPG records.
-- **Library holds:** `church-of-england_book-of-common-prayer_oxford1706.txt`, `kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt`, Wesley and Whitefield. lacks: every Episcopal source (White, Seabury, Convention journals, SPG).
-- **Library lacks:** not stated by the pass
+- **Library holds:** `church-of-england_book-of-common-prayer_oxford1706.txt`; `kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt`; Wesley and Whitefield
+- **Library lacks:** every Episcopal source (White, Seabury, Convention journals, SPG)
 - **Recommendation:** NA: enter, Tier 1; hold the Library until sourced; the Scottish link is flagged for the S-02 decision.
 - **Question for Mark:** One row or two for Anglicans in America?
   - (a) One row, 1650-1906.
@@ -318,9 +349,10 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V. `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt` lines 8766-8773 (Mgr de Laval entered Quebec "le 12 juin" 1659) and 14040-14075 (the earthquake of 1663 as Marie told it).
   - V (header). `jesuit-relations_thwaites-v40-fra-eng_1896-1901.txt` (1653). The Library holds vols. 1-40 only.
   - [S]. Western Canada history (archive.org historyofcatholi0002reva); Stimson (historyofseparat00stim).
-- **Library holds:** the Relations to 1653; Marie's two volumes. lacks: Relations vols. 41-73; Laval's papers; the Quebec Act; the Conquest-era and nineteenth-century church; the Acadians.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** NA: enter, Tier 1, after a source pass for 1654-1760.
+  - V (my check, not in NA's pass). `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt`, lines 224-227: the life sketch dates Laval's entry into Quebec 16 June 1659 ("le 16 juin, il faisait son entrée dans la ville de Québec"). The volume holds the Quebec bishops' mandements from Laval on. The era 8 Who scan cites it as LAV and scores Laval WHO on "Own work (pastoral letters)".
+- **Library holds:** the Relations to 1653; Marie's two volumes; `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt` (my check: the Quebec bishops' letters from Laval on, with a life sketch of Laval; the era 8 Who scan cites it as LAV; NA's pass did not list it)
+- **Library lacks:** Relations vols. 41-73; Laval's papers (NA's wording; my check: the Têtu-Gagnon volume holds his letters, see the holds line and the disagreements); the Quebec Act; the Conquest-era and nineteenth-century church; the Acadians
+- **Recommendation:** NA: enter, Tier 1, after a source pass for 1654-1760. My check: a held own-voice source for Laval exists, so the source pass is for the years after him.
 - **Question for Mark:** Where does the Canadian row start?
   - (a) 1650, where New France ends.
   - (b) 1659, the first bishop.
@@ -339,8 +371,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (WN). `synod-of-thurles_decreta-synodi-plenariae-hiberniae-lat_1851.txt` lines about 437-451 (Cullen; council called for 15 August 1850, moved to 22 August). No English beside it.
   - V for scope (WN). W. P. Burke, The Irish Priests in the Penal Times (1914), archive.org theirishpriestsi00burkuoft: lines 215-228, 5646-5650. A priest's study of state papers.
   - [S]. Ussher, Keating, the 1641 rising, Ulster Presbyterians; Irish scholars (Corish, Connolly, Larkin).
-- **Library holds:** Four Masters v3, Annals of Ulster v1, Stokes's Irish saints, the Thurles decrees (unshelved). lacks: Four Masters v5 and v6, Ussher, Irish Catholic sources of the age before 1850, Church of Ireland visitation records, Maynooth, O'Connell, the Famine.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Four Masters v3, Annals of Ulster v1, Stokes's Irish saints, the Thurles decrees (unshelved)
+- **Library lacks:** Four Masters v5 and v6, Ussher, Irish Catholic sources of the age before 1850, Church of Ireland visitation records, Maynooth, O'Connell, the Famine
 - **Recommendation:** EU: one row, once Four Masters v5 and an Irish Catholic source are vendored (Tier 2 provisional). WN: Catholic-only rows, after one Irish scholar's study is opened (Tier 1 proposed on that condition). The two passes recommend different cuts.
 - **Question for Mark:** How is Ireland cut: one entry per era for both communities, or Catholic rows with the other two strands logged?
   - (a) One row per era for the island, both communities (EU a; WN b).
@@ -357,8 +389,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. `wiseman_appeal-to-the-english-people-catholic-hierarchy_1850.txt` lines 61-100: vicars-apostolic since 1623; four in 1688; eight in 1840. A partisan tract in its author's words.
   - V for header. `challoner_memoirs-of-missionary-priests_pollen1924.txt` (1577-1684); `dodd_church-history-of-england` v5 (v4 scope not read); `milner_end-of-religious-controversy-part2_1818.txt` (title only); Ward, Life of Cardinal Wiseman (file names only).
-- **Library holds:** those files, `challoner_garden-of-the-soul_1755.txt` (header not read). lacks: own voice for 1684-1818; the Gordon riots; the Relief Acts; Welsh Catholics; a study (Bossy [S]).
-- **Library lacks:** not stated by the pass
+- **Library holds:** `wiseman_appeal-to-the-english-people-catholic-hierarchy_1850.txt`; `challoner_memoirs-of-missionary-priests_pollen1924.txt`; `dodd_church-history-of-england` v5; `milner_end-of-religious-controversy-part2_1818.txt`; `challoner_garden-of-the-soul_1755.txt` (header not read)
+- **Library lacks:** own voice for 1684-1818; the Gordon riots; the Relief Acts; Welsh Catholics; a study (Bossy [S])
 - **Recommendation:** WN: enter as two rows by change order, "continued as" from VI.7. Tier 1 proposed.
 - **Question for Mark:** Should VIII.29's shelved Wiseman text move to the new row?
   - (a) Yes, once the row exists.
@@ -366,38 +398,21 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - (c) Hold.
   - **Rec.:** (a).
 
-#### S-16. German liberal Protestant theology, Schleiermacher to Harnack, 1799-1906
-
-- **Passes:** WN C3
-- **Kind:** 1 Tradition (a movement outside church bodies; four marks needed)
-- **Era or span:** 1799-1906 (one era 9 row)
-- **Existing row:** IX.35 (era 10, "The Mainline Century", c. 1900-1990) names Schleiermacher only as reach-back. VIII.30 is English and American. WN's search of eras 6-9 for Schleiermacher, Ritschl, Harnack and "historical-critical" found nothing.
-- **Evidence (states as the passes give them):**
-  - V (online). Schleiermacher, On Religion, Oman tr. (1893), archive.org onreligionspeech00schl, line 131: "first published in 1799". Only the 1799 beginning is V; the other three marks are [S].
-  - V for header. `harnack_das-wesen-des-christentums-deu_1900.txt`; `harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt` (title).
-- **Library holds:** the Harnack files (staged on IX.35). lacks: Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** WN: one era 9 row in the beyond-floor register, floor question open (Section A: not yet assessable; Mark's register applies). Tier 2 proposed. Needs a Mark ruling before build.
-- **Question for Mark:** Is the German liberal movement its own row, or only the reach-back of IX.35?
-  - (a) Its own era 9 row.
-  - (b) Schleiermacher and Harnack as lines in IX.35 only.
-  - (c) Hold for a floor ruling.
-  - **Rec.:** (a), WN's reason: the movement is German, 1799-1906, and IX.35 starts at 1900.
-
 #### S-17. The Maronites, 1517-1650
 
 - **Passes:** EA C3
 - **Kind:** 1 Tradition
 - **Era or span:** 1517-1650
-- **Existing row:** continues "Maronites II" (1300-1517). The era 8 and 9 rows were ruled in G89-39; (a) there routes 1517-1650 to the era 7 owner (Open-Gaps 190).
+- **Existing row:** continues 'Maronites II' (1300-1517). Open-Gaps 190 logs the 1517-1650 years for the era 7 owner.
+- **Earlier ruling on this ground:** G89-39 (a), 2026-11-10: one Maronite row per era (8 and 9), with 1517-1650 sent to the era 7 owner as a change order. Admitting this row is that change order. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V. Naironus, Dissertatio de origine, nomine ac religione Maronitarum (Rome 1679), `naironus_dissertatio-de-origine-nomine-ac-religione-maronitarum-lat_1679.txt` lines about 6391-6432 and index near 7920-7935: Maronite alumni of Latin colleges; Sergius Risius, archbishop of Damascus, summoned by Paul V; Abraham Georgius of the Society "shed his blood in Ethiopia". Maronite-written, Latin, OCR long-s.
   - V-s. Assemani, Bibliotheca Orientalis tomus 1 (1719). [S]: Duwayhi (OCR damaged; the Library says second witness only, do not quote); the Maronite College in Rome (1584) and councils of 1596 and 1616.
-- **Library holds:** Naironus, Assemani 1, Nau, Churchill 1862, Duwayhi. lacks: a readable Duwayhi or translation; the council acts of 1596 and 1616; Maronite College records.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** EA: propose the era 7 row that G89-39 (a) anticipates; name the thin middle. Section A: no floor question by precedent. Tier 2.
+- **Library holds:** Naironus, Assemani 1, Nau, Churchill 1862, Duwayhi
+- **Library lacks:** a readable Duwayhi or translation; the council acts of 1596 and 1616; Maronite College records
+- **Recommendation:** EA: propose the era 7 row and name the thin middle. Section A: no floor question by precedent. Tier 2.
 - **Question for Mark:** Release the era 7 Maronite row now, or after Duwayhi is readable?
-  - (a) Now, on Naironus and the Roman record, with the thin middle stated (consistent with G89-39 a and the Kongo precedent G89-9 a).
+  - (a) Now, on Naironus and the Roman record, with the thin middle stated.
   - (b) Hold until a Duwayhi text or translation is held.
   - **Rec.:** (a).
 
@@ -410,8 +425,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. `arnaud_glorious-recovery-by-the-vaudois_acland1827.txt` lines about 8195-8225 (the oath at Sibaud) and 9429. Acland's frame is not Arnaud's words.
   - V for title or header. `arnaud_histoire-de-la-glorieuse-rentree-des-vaudois-fra_1880.txt`; `muston_israel-of-the-alps-v1_montgomery1866.txt` (vol. I only); Leger 1669 (stops before 1689).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** Muston vol. II; the church's own acts after 1689; the Letters Patent of 1848; a study (Tourn [S]).
+- **Library holds:** `arnaud_glorious-recovery-by-the-vaudois_acland1827.txt`; `arnaud_histoire-de-la-glorieuse-rentree-des-vaudois-fra_1880.txt`; `muston_israel-of-the-alps-v1_montgomery1866.txt` (vol. I only); Leger 1669 (stops before 1689)
+- **Library lacks:** Muston vol. II; the church's own acts after 1689; the Letters Patent of 1848; a study (Tourn [S])
 - **Recommendation:** WN: enter as two rows. The 1689 return is strongly held; 1815-1906 needs Muston II or an equivalent. Tier 1 proposed.
 - **Question for Mark:** One row for 1655-1906, or two?
   - (a) Two rows, by the eras' own rule.
@@ -427,8 +442,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (Swedish, no translation held). `cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886.txt` line 17945: "det s. k. konventikelplakatet af den 12:te Januari 1726".
   - V for header. `helweg_den-danske-kirkes-historie-efter-reformationen-v2-dan_1855.txt` (Danish); `waldenstrom_blood-of-jesus_princell1888.txt` (staged on VIII.22); `cranz_history-of-greenland-v1_1767.txt`.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** an own-voice Nordic text for 1650-1900 beyond Waldenstrom (Open-Gaps 199: Church Law of 1686, Pontoppidan, Kingo, Brorson searched and not found); English renderings of the two histories; Grundtvig; Kierkegaard; Rosenius.
+- **Library holds:** `cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886.txt`; `helweg_den-danske-kirkes-historie-efter-reformationen-v2-dan_1855.txt`; `waldenstrom_blood-of-jesus_princell1888.txt` (staged on VIII.22); `cranz_history-of-greenland-v1_1767.txt`
+- **Library lacks:** an own-voice Nordic text for 1650-1900 beyond Waldenstrom (Open-Gaps 199: Church Law of 1686, Pontoppidan, Kingo, Brorson searched and not found); English renderings of the two histories; Grundtvig; Kierkegaard; Rosenius
 - **Recommendation:** WN: enter as two rows with a plain statement that the voices are histories and one translated sermon, or hold for one own-voice text. Tier 2 proposed.
 - **Question for Mark:** Enter now on histories only, or hold for an own-voice text?
   - (a) Hold until one Nordic own-voice text is vendored.
@@ -444,8 +459,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (online). The Story of the Welsh Revival as Told by Eyewitnesses (1905), archive.org storyofwelshrevi0000unse, lines 377, 3876. English-language reporters.
   - V for header. `calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt`; Rowland sermons (before 1815).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** Welsh-language voices after 1815; Disestablishment; Evan Roberts in his own words; a Welsh scholar's study (Tudur Jones [S]).
+- **Library holds:** `calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt`; Rowland sermons (before 1815)
+- **Library lacks:** Welsh-language voices after 1815; Disestablishment; Evan Roberts in his own words; a Welsh scholar's study (Tudur Jones [S])
 - **Recommendation:** WN: one era 9 row, "continued as" from VII.10. Tier 2 proposed.
 - **Question for Mark:** Is 1904-05 inside the row or its own gap story?
   - (a) Inside the row.
@@ -461,8 +476,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (online). Journal of the Ninetieth and Ninety-First Annual Session of the General Convention (1910-11), archive.org journalannualse00amergoog, lines about 13680-13735: first meeting Philadelphia, 15-17 May 1817, Rev. John Hargrove. Liturgy of the New Church, London General Conference (1828), archive.org liturgynewchurch00unknuoft: "Divine Humanity, in which is the whole Divine Trinity". New Jerusalem Magazine 1868-69, archive.org newjerusalemmag00uniogoog (title page; warns against Spiritualism).
   - V. `hargrove_sermon-on-the-true-nature-of-the-resurrection-of-man_1816.txt` (11 February 1816, Baltimore), the only Library text after 1815. Held 1789-1803 texts (V for file names).
-- **Library holds:** texts to 1816 only. lacks: everything 1817-1906 in the church's own voice; Noble's Appeal (1826 on, [S] on date); Bush's New Church Repository (1848); Hindmarsh, Rise and Progress (1861, not found); Williams-Hogan [S].
-- **Library lacks:** not stated by the pass
+- **Library holds:** texts to 1816 only
+- **Library lacks:** everything 1817-1906 in the church's own voice; Noble's Appeal (1826 on, [S] on date); Bush's New Church Repository (1848); Hindmarsh, Rise and Progress (1861, not found); Williams-Hogan [S]
 - **Recommendation:** WN: one era 9 row in the floor-question register, once the Boston magazine and Convention journals are vendored. Section A not yet assessable (carried over from VII.13; Mark's ruling). Tier 3 proposed. NA adds nothing new (see overlaps for a held-text date NA gets wrong).
 - **Question for Mark:** What does the tree do with the New Church after 1815?
   - (a) Enter an era 9 row in the floor-question register and add the scans to the wants list.
@@ -479,8 +494,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (study). Corwin, Dubbs and Hamilton, American Church History v8 (1895), `corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt` lines 1898-1912 and contents 330-340: Michaelius 1628; Coetus of 1747-1793; Schlatter.
   - V (online). Documentary History of the Evangelical Lutheran Ministerium of Pennsylvania, archive.org documentaryhist00unkngoog, lines 366-400: first convention 15 (Old Style) or 26 (New Style) August 1748.
-- **Library holds:** Corwin v8; the New Sweden files (Acrelius). lacks: Muhlenberg's journals; Hallesche Nachrichten; synod records; Coetus minutes; Otterbein, Albright.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Corwin v8; the New Sweden files (Acrelius)
+- **Library lacks:** Muhlenberg's journals; Hallesche Nachrichten; synod records; Coetus minutes; Otterbein, Albright
 - **Recommendation:** NA: enter as one regional row, Tier 2. Section A: Lutheran and Reformed by precedent.
 - **Question for Mark:** One row or two?
   - (a) One row, "The German and Dutch churches of colonial America".
@@ -499,8 +514,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V-s. Love, Samson Occom and the Christian Indians of New England (1899), `love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt` lines 905-935.
   - V (OCR poor). Gookin, Historical Collections of the Indians in New England, archive.org bim_eighteenth-century_historical-collections-o_gookin-daniel_1792, lines 6575-6590 and 7088-7112.
   - V by Library header (not re-read). Loskiel; Heckewelder; Brainerd's journal.
-- **Library holds:** Love, Loskiel, Heckewelder, Brainerd and Edwards's life of Brainerd. lacks: Eliot's own tracts and the Indian Bible; Occom's papers beyond the extract in Love; the Cherokee mission papers. Source mostly missionaries' side.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Love, Loskiel, Heckewelder, Brainerd and Edwards's life of Brainerd
+- **Library lacks:** Eliot's own tracts and the Indian Bible; Occom's papers beyond the extract in Love; the Cherokee mission papers. Source mostly missionaries' side
 - **Recommendation:** NA: Tier 2, enter in the shape Mark chooses. If a stricter test applies, it drops to a gap story on Natick.
 - **Question for Mark:** What shape for the Native Christians of the east?
   - (a) One regional row.
@@ -511,20 +526,21 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 #### S-24. The Syriac Orthodox Church (West Syriac), 1517-1650
 
 - **Passes:** EA C8
-- **Kind:** 1 Tradition, kept on hold by a standing ruling
+- **Kind:** 1 Tradition (EA marked it on hold; the sources it read are thin)
 - **Era or span:** 1517-1650, inside the break 1300-1915
-- **Existing row:** none between Syriac Renaissance (to 1300) and Sayfo and Diaspora (1915). Ruled "leave out / hold for now" (gap sweep 2026-11-09 item 21; G89-47 a). CoE: 1552 Schism tells Sulaqa's journey, not an envoy from the Syriac Orthodox patriarch.
+- **Existing row:** none between Syriac Renaissance (to 1300) and Sayfo and Diaspora (1915). CoE: 1552 Schism tells Sulaqa's journey, not an envoy from the Syriac Orthodox patriarch.
+- **Earlier ruling on this ground:** Gap sweep 2026-11-09 item 21 ('leave out / hold for now') and G89-47 (a), 2026-11-10: hold with a named want, then an era 9 row. Admitting an era 7 row would sit before that hold. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V. Assemani, Bibliotheca Orientalis tomus 1 (1719), `assemani_bibliotheca-orientalis-tomus1-de-scriptoribus-syris-orthodoxis-lat_1719.txt` lines about 109590-109670: Moses of Mardin sent in 1552 by the Syriac Jacobite patriarch to Pope Julius III; his profession accepts Chalcedon; Vienna New Testament 1555. A Maronite scholar's Latin catalogue; Syriac OCR is noise.
   - V-s. Barhebraeus Chronicon vol. 3 (to 1369).
-- **Library holds:** Assemani 1, Renaudot, Ter-Minassiantz, Barhebraeus 3. lacks: a Syriac or Arabic chronicle after 1369; Barsoum.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** EA: keep the hold per G89-47; log Moses of Mardin as a lead for a story "A Jacobite envoy at Rome, 1552". Section A not yet assessable; the eras 8-9 sweep (ME-7) records Nicene creed and rejection of Chalcedon. B1 thin.
-- **Question for Mark:** Keep the hold, or write something now?
-  - (a) Keep the hold, with the Moses of Mardin lead logged.
+- **Library holds:** Assemani 1, Renaudot, Ter-Minassiantz, Barhebraeus 3
+- **Library lacks:** a Syriac or Arabic chronicle after 1369; Barsoum
+- **Recommendation:** EA: hold for a source; log Moses of Mardin as a lead for a story 'A Jacobite envoy at Rome, 1552'. EA's own grounds: Section A not yet assessable (the eras 8-9 sweep ME-7 records Nicene creed and rejection of Chalcedon); B1 thin (one V Latin catalogue, one V-s).
+- **Question for Mark:** Hold for a source, or write something now?
+  - (a) Hold for a source, with the Moses of Mardin lead logged.
   - (b) A short era 7 row now on Assemani.
   - (c) A story on Moses of Mardin in CoE: 1552 Schism's neighbourhood (no row holds it).
-  - **Rec.:** (a).
+  - **Rec.:** (a), on the sources: one V catalogue by a Maronite scholar and no Syriac or Arabic chronicle after 1369.
 
 #### S-25. The Catholics of Bosnia and the Ottoman Balkans, 1463-1650 (the friars of Bosna Argentina)
 
@@ -535,8 +551,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. Fermendzin, Acta Bosnae (1892), `fermendzin_acta-bosnae-potissimum-ecclesiastica-lat_fermendzin1892.txt` lines 22505-22545: letter of 8 April 1640, Girolamo, bishop of Drivasto, Bosna Argentina: "Vivimus inter gladios Turcarum...".
   - V-s. Evans, Through Bosnia and the Herzegovina on Foot (1877) (a traveller).
-- **Library holds:** Fermendzin; Evans. lacks: any Franciscan or Ottoman record other than the Roman calendar.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Fermendzin; Evans
+- **Library lacks:** any Franciscan or Ottoman record other than the Roman calendar
 - **Recommendation:** EA: low urgency; leave. Tier 3. Not split from the Franciscan order.
 - **Question for Mark:** Add an era 7 row?
   - (a) Leave it (sources are one calendar).
@@ -552,28 +568,12 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** VI.26 "The Remonstrants and Dort" (1610-1650, living) has no successor; Open-Gaps 158 names it.
 - **Evidence (states as the passes give them):**
   - V for header. `limborch_compleat-system-of-divinity-v1_1702.txt` (staged on VI.9); `tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt` (to 1634); `heering_de-remonstranten-gedenkboek-nld_1919.txt`; `calder_memoirs-of-simon-episcopius_1838.txt` (file name; before 1650).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** the Brotherhood's own records after 1650 (Open-Gaps 199 says the register is held; WN did not open it); anything for 1815-1906. Dutch originals with no translation.
+- **Library holds:** `limborch_compleat-system-of-divinity-v1_1702.txt` (staged on VI.9); `tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt` (to 1634); `heering_de-remonstranten-gedenkboek-nld_1919.txt`; `calder_memoirs-of-simon-episcopius_1838.txt` (before 1650)
+- **Library lacks:** the Brotherhood's own records after 1650 (Open-Gaps 199 says the register is held; WN did not open it); anything for 1815-1906. Dutch originals with no translation
 - **Recommendation:** WN: hold behind the larger candidates; small. Tier 3. Section A: VI.26's floor note says the historic creeds were held; a later floor check is [S].
 - **Question for Mark:** Enter it now?
   - (a) Hold behind S-02 to S-21; it is small.
   - (b) Enter as one row 1650-1906 by an exception (WN: not recommended).
-  - **Rec.:** (a).
-
-#### S-27. The French school of spirituality, c. 1600-1660
-
-- **Passes:** EU EU7-11
-- **Kind:** 1 Tradition (a movement; four marks) with recommendation to hold
-- **Era or span:** c. 1600-1660
-- **Existing row:** VI.22 names the Oratory; Port-Royal (VII.9, 1640-1710); VI.12 (Borromeo as model).
-- **Evidence (states as the passes give them):**
-  - V (edition exists only). Life of Devotion: Parts I and II of the Introduction to a Devout Life (1869 English), archive.org lifedevotionpar00salegoog, "Prayer of Dedication" (line 123). All four marks are [S] (Berulle, Francis de Sales, Vincent de Paul, Olier; Bremond).
-- **Library holds:** Pascal, Arnauld (Port-Royal side), Brother Lawrence. lacks: Sales, Berulle, Vincent de Paul, Olier, Jane de Chantal.
-- **Library lacks:** not stated by the pass
-- **Recommendation:** EU: hold. Source wanted: Francis de Sales, Introduction a la vie devote (1609, French) and Abelly's 1664 Life of Vincent de Paul.
-- **Question for Mark:** Hold for sources, or admit now with sources wanted?
-  - (a) Hold.
-  - (b) Admit now, sources wanted marked.
   - **Rec.:** (a).
 
 ### B. Stories inside a tradition
@@ -588,7 +588,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 | S-33 | Goncalo da Silveira and the Mutapa mission, 1560-1561 | EA:C5 | (a) |
 | S-34 | The Antinomian crisis in Massachusetts, 1636-38 (Anne Hutchinson) | AA:E7AA-10 | (b) |
 | S-35 | Salem, 1692 | NA:NA-13 | (a) |
-| S-36 | Briggs before the Presbytery of New York, December 1892 | NA:NA-12 | (a) |
+| S-36 | Briggs and the heresy trial, 1891-1893: the story the tree already tells, and the part it does not | NA:NA-12 | (a) |
 | S-37 | The Thomas Christians 1517-1599: Mar Abraham and the Chaldean bishops of Malabar | AA:E7AA-5 | (b) |
 | S-38 | The Genevan mission to Guanabara Bay, 1556-58 | AA:E7AA-6 | (a) |
 | S-39 | The first Dutch Reformed church on Manhattan, 1628 (Michaelius) | AA:E7AA-13; NA:NA-6 (evidence 1: same source, same lines) | (a) |
@@ -607,6 +607,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Kind:** 2 Story inside a tradition (gap story is AA's alternative if Mark wants the sequence told as one episode that belongs to neither order)
 - **Era or span:** Franciscan layer about the 1580s [S] to 1610; Jesuit towns 1609-1650
 - **Existing row:** `the-society-of-jesus` (1540-1650), which names Brazil and not Paraguay. Also `society-of-jesus-1650-1814` and `colonial-latin-american-devotional-catholicism`. See S-29 for the treaty half.
+- **Earlier ruling on this ground:** G89-1 (b) and LA8-2, 2026-11-10: the reductions are a line in the Jesuit row `society-of-jesus-1650-1814` (continuing VI.11). AA and WN also read the Jesuits as one movement (Mark's uniqueness test). Context for where this story sits, not a reason for or against.
 - **Source limits:** As the sources carry it, the story is a sequence on the Parana and Paraguay rivers: Franciscans first, Jesuit towns from 1610, then raids from Brazil by way of the Iguazu. No pass found a Franciscan and Jesuit clash at the Iguazu, and none is told here. The Jesuit side is a Jesuit's memory written about 1784 (Dobrizhoffer); the Franciscan side is his and Charlevoix's report of it, with no Franciscan voice; no Guarani voice.
 - **Evidence (states as the passes give them):**
   - V (AA). Dobrizhoffer, Account of the Abipones v1 (English 1822), `dobrizhoffer_account-of-the-abipones-v1_1822.txt` lines 5811-5815: the Guaranies "enlightened by the torch of the Gospel, chiefly by the Franciscan Fathers"; Solano and Bolanos "famous" but without successors. Latin: `dobrizhoffer_historia-de-abiponibus-pars1-lat_1784.txt` lines 8412-8423. (My check of the file: the sentence begins "Not" at the end of the page before line 5811, so it reads "Not a few".)
@@ -614,8 +615,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (AA). Muratori, `muratori_relation-of-the-missions-of-paraguay_1759.txt` lines 3888-3900: eight hundred raiders broke in on the Christian colonies.
   - V (NA, opened online). Charlevoix (English 1769) and Cunninghame Graham (1901): Franciscans came before the Jesuits; Bolanos composed the Guarani catechism; two friars crossed the Iguazu with Cabeza de Vaca in 1541; Guaira refugees went to reductions on the Acaray and the Iguazu.
   - [S]. A Franciscan source; any Guarani-written source; Montoya, Conquista espiritual (1639; archive.org conquistaespiri00montgoog, A1100623, V-s).
-- **Library holds:** Dobrizhoffer (English v1, v2; Latin pars 1), Muratori 1759, Benedict XIV's 1741 bull. lacks: Montoya, Techo, any Franciscan source, any Guarani source.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Dobrizhoffer (English v1, v2; Latin pars 1), Muratori 1759, Benedict XIV's 1741 bull
+- **Library lacks:** Montoya, Techo, any Franciscan source, any Guarani source
 - **Recommendation:** AA: enter the 1609-1650 episode as a story in the Jesuit row, Franciscans as its opening; the Franciscan half waits for a source.
 - **Question for Mark:** Do you want a story about the Franciscans and Jesuits as one telling?
   - (a) A story in the Jesuits 1540-1650 row, the Franciscans as its opening.
@@ -629,13 +630,14 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Kind:** 2 Story inside a tradition
 - **Era or span:** era 8, c. 1750-1756 [S for the war's end]
 - **Existing row:** `society-of-jesus-1650-1814`, which carries the reductions, tells 1717, the raids and the 1741 bull, and not the treaty or the war. Its floor note says no Jesuit letter or Guarani voice was read.
+- **Earlier ruling on this ground:** G89-1 (b) and LA8-2, 2026-11-10: the reductions are a line in the Jesuit row `society-of-jesus-1650-1814` (continuing VI.11). AA and WN also read the Jesuits as one movement (Mark's uniqueness test). Context for where this story sits, not a reason for or against.
 - **Source limits:** As the sources carry it, the story is the Seven Towns delivered to Portugal after the treaty, the Guarani who took up arms and were proclaimed rebels, and the Jesuits who restrained the Parana towns. The only narrator is a Jesuit defending his order; no crown source, no Guarani voice, no treaty text; the treaty year is not settled (see the disagreements).
 - **Evidence (states as the passes give them):**
   - V (NA). Dobrizhoffer v1 lines 1215-1345 and 4745-4753: the king ordered seven towns delivered to Portugal; the Guarani "repelled force by force" and "are proclaimed rebels"; Viana, governor of Monte Video, of San Miguel (seven thousand Indians): "Surely our people at Madrid are out of their senses, to deliver up to Portugal this town" (quote as WN gives it). He says the Jesuits restrained the Parana towns and denies they led the revolt. AA reads lines 1086-1095 and 1270-1285: "thirty thousand" to migrate; Gomes Freire de Andrade named. A Jesuit's defence.
   - V (NA, AA). Muratori English 1759, lines about 1145-1156: a note on the exchange of the Colony of the Blessed Sacrament for tracts of Paraguay "by a treaty made in the Summer of the 1752, but which has not yet taken place" (AA reads 1752; NA says the year is garbled and does not carry it; see the disagreements).
   - V-s (NA). Ganson, The Guarani under Spanish Rule (2003); Furlong (1962): bibliographic only.
-- **Library holds:** Dobrizhoffer, Muratori, the 1741 bull (Mirbt no. 454), the 1773 brief. WN: the Clement XIV bulls were not opened. lacks: any Guarani voice; the treaty text; Spanish and Portuguese accounts; war diaries.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Dobrizhoffer; Muratori; the 1741 bull (Mirbt no. 454); the 1773 brief (WN: the Clement XIV bulls were not opened)
+- **Library lacks:** any Guarani voice; the treaty text; Spanish and Portuguese accounts; war diaries
 - **Recommendation:** NA: add as a documented story in the Jesuits 1650-1814 row, from Dobrizhoffer, the Jesuits' own account, limit said plainly.
 - **Question for Mark:** Is the story told from the Jesuit side alone, or held until a Guarani or Spanish source is found?
   - (a) Tell it now from Dobrizhoffer, the limit said plainly.
@@ -647,13 +649,14 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 
 - **Passes:** WN C5; NA NA-4 (evidence 1), NA N-1
 - **Kind:** 2 Story inside a tradition
-- **Era or span:** 1784 (WN: 14 November 1784). NA: White's pages place it in 1785 [S on the year]. See the disagreements.
+- **Era or span:** 14 November 1784, Aberdeen (Dowden, V); back in Connecticut a few months before the Philadelphia convention (White, V; NA reads White's pages as placing that in 1785 and marks the year [S])
 - **Existing row:** VII.20 (names the nonjurors in its long description) today; S-02 if it enters; S-12 (Episcopal Church) if it enters. Three possible homes.
+- **Earlier ruling on this ground:** Gap-sweep ruling 7 of 2026-11-09, 'The Nonjurors (B)': stay inside the Restoration and Georgian Church of England entry. Option (b) below is the placement it names. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - V (WN, online). Dowden, The Annotated Scottish Communion Office (1884), archive.org annotatedscottis00dowd: "Samuel Seabury, who had in 1783 been elected by the clergy of Connecticut ... was duly and solemnly consecrated at Aberdeen on 14th November 1784"; line 2417, Bishop J. Rose's only objection. Dowden writes as an Episcopal bishop.
   - V (WN, online). Overton, The Nonjurors (1902), archive.org nonjurorstheirli00overrich: "about four hundred beneficed clergy ... would not take the new oaths".
   - V (NA, online). White, Memoirs (1820), archive.org memoirsofprotest01whit, lines 3015-3030 and 4060-4110 (see S-12).
-- **Library holds:** nothing on Seabury. VII.20 holds the nonjurors by name only.
+- **Library holds:** nothing on Seabury; VII.20 holds the nonjurors by name only
 - **Library lacks:** not stated by the pass
 - **Recommendation:** WN: a named line in S-02, else a named line in VII.20; not a gap story. NA: decide it with S-12 and the Scottish rows.
 - **Question for Mark:** Where is the Scottish Episcopal church told?
@@ -672,8 +675,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (online). Fahie, Galileo, his life and work (1903), archive.org galileohislifewo00fahi, lines 13520-13720: the sentence ("vehemently suspected ... of heresy"); the abjuration "At Rome, in the Convent of Minerva, 22nd June 1633". The English is Fahie's. Seven of ten cardinals signed.
   - [S]. The 1616 admonition; the Index decree on Copernicus; the 1632 Dialogue.
-- **Library holds:** Gibbings's 1564 Inquisition sentence (other case), Sarpi, Pallavicino. lacks: any Galileo text.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Gibbings's 1564 Inquisition sentence (other case), Sarpi, Pallavicino
+- **Library lacks:** any Galileo text
 - **Recommendation:** EU: enter as a story in VI.22, source vendored first (Fahie is public domain).
 - **Question for Mark:** Does the tree tell a science and church story in era 7?
   - (a) A story inside VI.22.
@@ -690,8 +693,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (Library). `schaff_second-helvetic-confession-heidelberg-catechism_1919.txt` lines 1598 on; lines 2223-2236: "What is thy only comfort in life and death? That I with body and soul, both in life and death, am not my own, but belong unto my faithful Saviour Jesus Christ". Schaff's note (V-s): the first edition survives in one known copy.
   - V (Library). `voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt`.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** an Ursinus or Olevianus text of the period.
+- **Library holds:** `schaff_second-helvetic-confession-heidelberg-catechism_1919.txt`; `voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt`
+- **Library lacks:** an Ursinus or Olevianus text of the period
 - **Recommendation:** EU: enter as a story in VI.2.
 - **Question for Mark:** Where does it go?
   - (a) A story in VI.2.
@@ -707,8 +710,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `the-society-of-jesus` (1540-1650): its text names no African mission (EA searched for Africa, Ethiopia, Monomotapa, Mozambique). Ethiopia's Ordeal is the other Jesuit Africa story.
 - **Evidence (states as the passes give them):**
   - V (online, not held). Theal, Records of South-Eastern Africa vol. 2 (1898), archive.org recordsofsouthea02theaiala: Silveira "in the years 1560 and 1561 traversed these parts", baptized a king (Bastiao de Sa); Caiado's letter: killed on the king's order; Andre Fernandes's letter dated "Otongue, 3 June 1561". Portuguese documents with English translations.
-- **Library holds:** nothing on the Zambezi. lacks: Theal vols. 2 and 3; Silveira's letters.
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing on the Zambezi
+- **Library lacks:** Theal vols. 2 and 3; Silveira's letters
 - **Recommendation:** EA: vendor Theal vol. 2 first, then one documented story under the Jesuit row. A tradition is not warranted: no source opened on what followed.
 - **Question for Mark:** Home for the story?
   - (a) Vendor Theal vol. 2 and add a story to the Jesuit row.
@@ -721,18 +724,18 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Passes:** AA E7AA-10
 - **Kind:** 2 Story inside a tradition
 - **Era or span:** 1636-1638
-- **Existing row:** `puritanism` (VI.8), or S-01 if it is made. Not told anywhere. The Awakening row's "Hutchinson case histories" are Edwards's, a different Hutchinson.
+- **Existing row:** `puritanism` (VI.8), or S-01 if its wider scope is chosen. Not told anywhere. The Awakening row's "Hutchinson case histories" are Edwards's, a different Hutchinson.
 - **Evidence (states as the passes give them):**
   - V (Library). `winthrop_journal-v1_hosmer1908.txt` lines 9176-9181 ("One Mrs. Hutchinson... brought over with her two dangerous errors"); Hosmer's note lines 9186-9215; contents lines 509, 578-616. Her opponent's voice.
   - V-s. Winthrop, Short Story of the Rise, Reign and Ruin of the Antinomians (1692), archive.org shortstoryofrise00wint, not opened.
-- **Library holds:** nothing named by the pass
+- **Library holds:** `winthrop_journal-v1_hosmer1908.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: enter in whichever home S-01 gets.
 - **Question for Mark:** Is it a story of the Puritans row or of the New England row?
   - (a) Puritans row.
-  - (b) S-01 (the Separatist and New England Way row).
+  - (b) S-01, if its wider scope (b) is chosen.
   - (c) Hold for her own words.
-  - **Rec.:** (b) if S-01 is made, else (a).
+  - **Rec.:** (b) if S-01 is made with the wider scope, else (a).
 
 #### S-35. Salem, 1692
 
@@ -742,29 +745,31 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** S-09 (Congregational churches of New England), when it exists. No gap story on the map.
 - **Evidence (states as the passes give them):**
   - V (online). Calef, More Wonders of the Invisible World (London 1700), in Salem Witchcraft (1865), archive.org b24879642, lines 10160-10172 and 735: "nineteen persons having been hanged, and one prest to death, and eight more condemned"; "above a third part were members of some of the churches in New-England"; George Burroughs, a minister, among the hanged (lines 479, 9528). Calef criticised the prosecution; the editor says the Mathers had his book burned (lines 136-165).
-- **Library holds:** Walker 1897 on the period. lacks: Mather's Wonders; Sewall's diary; court records.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Walker 1897 on the period
+- **Library lacks:** Mather's Wonders; Sewall's diary; court records
 - **Recommendation:** NA: add with S-09, told from Calef and Mather together.
 - **Question for Mark:** Add before S-09 as a gap story, or wait for the row?
   - (a) Wait for S-09.
   - (b) A gap story now.
   - **Rec.:** (a), it costs nothing to hold.
 
-#### S-36. Briggs before the Presbytery of New York, December 1892
+#### S-36. Briggs and the heresy trial, 1891-1893: the story the tree already tells, and the part it does not
 
 - **Passes:** NA NA-12
-- **Kind:** 2 Story inside a tradition (a gap story until S-10 has a row)
-- **Era or span:** 1891-1893 [S on the Inaugural Address date]; spoken 13, 14, 15, 19 and 22 December 1892
-- **Existing row:** S-10 (Presbyterian churches of America). `fundamentalism-1910-1970s` names Warfield (era 10).
+- **Kind:** 2 Story inside a tradition (already told once, in an era 10 row)
+- **Era or span:** 1891-1893 [S on the Inaugural Address date]; the Presbytery hearing spoken 13, 14, 15, 19 and 22 December 1892
+- **Existing row:** Already a documented story: "The Inaugural That Went to Trial" (when: "20 January 1891 – June 1893"; verification: "from reference summaries; primary text not yet read") on the era 10 row `the-mainline-century-liberal-and-neo-orthodox` (IX.35). It tells the 1891 inaugural address, the Presbytery's acquittal in 1892 and the Assembly's suspension in 1893 (my check of the census). It does not tell the December 1892 hearing or Briggs's defence in his own words, and its stated basis is reference summaries. NA's pass did not see the story (its overlap line says none). S-10 would be the Presbyterian row for the church side. `fundamentalism-1910-1970s` names Warfield (era 10).
 - **Evidence (states as the passes give them):**
   - V. `briggs_defence-before-the-presbytery-of-new-york_1893.txt` lines 35-125 and 219-228: charges I to VI drawn from the Inaugural Address (the line on "miracles" is cut by OCR). The opposing view: the 1881 Hodge and Warfield article (V by header).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** the Assembly's verdicts.
-- **Recommendation:** NA: add with S-10.
-- **Question for Mark:** Add before S-10 as a gap story, or wait?
-  - (a) Wait for S-10.
-  - (b) A gap story now.
-  - **Rec.:** (a).
+  - V (my check). The Library also holds `briggs-trial_case-against-professor-briggs-pt1_1892.txt` (the charges and specifications of October 1891 to the Assembly's action, per its title) and `briggs-trial_case-against-professor-briggs-pt3_1893.txt` (Part III, ending with the Assembly's judgment, per its header). Both are mapped to the era 10 row in `cic/corpus-map/the-mainline-century-liberal-and-neo-orthodox.yaml`. NA's pass did not list them.
+- **Library holds:** `briggs_defence-before-the-presbytery-of-new-york_1893.txt`; the 1881 Hodge and Warfield article, `presbyterian-review_v2-no6-april-1881-inspiration.txt` (V by header)
+- **Library lacks:** the Assembly's verdicts (NA's wording; my check: held in the Part III file named in the evidence)
+- **Recommendation:** NA: add with S-10. My check changes the frame: the tree already tells the trial from reference summaries; the held trial papers could re-base that story, and the December 1892 hearing from Briggs's own defence is the part not told.
+- **Question for Mark:** What does the tree do with the Briggs trial: a second story on S-10 from the held defence, a move of the existing story, or a re-basing of it?
+  - (a) A separate story on S-10 (once it has a row), told from the held defence of December 1892, linked to the era 10 story (NA's recommendation).
+  - (b) Move the existing story from IX.35 to S-10 by change order, and re-base it on the held trial papers.
+  - (c) Leave the existing story where it is, re-base its "reference summaries" basis on the held trial papers, and add nothing.
+  - **Rec.:** (a), the merge's lean: the candidate stands for the hearing and the defence, the part the existing story does not tell.
 
 #### S-37. The Thomas Christians 1517-1599: Mar Abraham and the Chaldean bishops of Malabar
 
@@ -775,7 +780,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. Geddes, History of the Church of Malabar (1694), `geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt` lines 3369-3374, 3430-3450, 4300-4312, 4440-4452: Mar Abraham sent by Mar Simeon, patriarch of Babylon; seized and sent toward Goa and Rome, escaped at Mozambique; inquiry into "the Crimes and Errors of Mar Abraham". Geddes was an Anglican writing against Rome.
   - Held, not read by AA (AA lists them under V). Gouvea 1606, `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`; Raulin 1745, `raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt`.
-- **Library holds:** nothing named by the pass
+- **Library holds:** `geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt`; `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`; `raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: enter as a story in the Coonan row, or extend that row's start by change order.
 - **Question for Mark:** Move the Coonan row's start from 1599 to 1517, or add a story?
@@ -794,8 +799,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V. Beza, Histoire ecclesiastique t.1, `beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt` lines 9826-9880: Villegagnon; ministers Richer and Chartier sailed 19 November 1556, arrived 7 March 1557.
   - V (online, not held). Lery, 1880 ed., archive.org histoiredunvoya00gaffgoog lines 326-355 (editor's notice) and histoiredunvoya01gaffgoog lines 3286-3290 (Lery's own sentence; AA's rendering).
   - V-s. Crespin t.3 index (lines 48654-48690).
-- **Library holds:** Beza t1, Crespin t1 and t3. lacks: Lery's text (online only); Crespin t2; Villegagnon's letters.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Beza t1, Crespin t1 and t3
+- **Library lacks:** Lery's text (online only); Crespin t2; Villegagnon's letters
 - **Recommendation:** AA: enter as a story; if Mark prefers a gap story, it sits on Brazil.
 - **Question for Mark:** Home as a Geneva story or a gap story?
   - (a) Story in the Reformed cities row.
@@ -811,8 +816,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `dutch-further-reformation-and-refuge-culture` or `protestant-churches-of-the-voc-world` (1650-1815); or S-22 if it enters.
 - **Evidence (states as the passes give them):**
   - V. Corwin, American Church History v8 (1895), `corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt` lines 1898-1940 and 1946-2050: Michaelius "organized a church in 1628" (about 270 souls); letter dated "New Amsterdam, August 11, 1628": "full fifty communicants... Walloons and Dutch". Extracts in an 1895 Dutch Reformed history, not the manuscript.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** the letter in full; Dutch Brazil.
+- **Library holds:** `corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt`
+- **Library lacks:** the letter in full; Dutch Brazil
 - **Recommendation:** AA: enter as a story. NA NA-6 (S-22) cites the same Corwin lines for the same Michaelius church, so the two proposals meet here.
 - **Question for Mark:** One row for both Companies' churches?
   - (a) A story only.
@@ -828,7 +833,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `new-spain-and-andes-mission-born-christianity` (1524-1650). `colonial-latin-american-devotional-catholicism` names Tepeyac (era 8) but no row tells this text.
 - **Evidence (states as the passes give them):**
   - V. `sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt` lines 14816-14835: at Tepeacac, "ahora se llama Ntra. Sra. de Guadalupe", a temple to "la madre de los dioses que llamaban Tonantzin"; they still call her Tonantzin; Sahagun writes the origin "no se sabe de cierto" and "se debia remediar" (AA's rendering). A Franciscan's complaint.
-- **Library holds:** nothing named by the pass
+- **Library holds:** `sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: enter in New Spain.
 - **Question for Mark:** Story in New Spain (era 7) or in the colonial row (era 8)?
@@ -844,8 +849,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `kirishitan-japan` (1549-1650). Not told (no census hit for "Shimabara").
 - **Evidence (states as the passes give them):**
   - V. Marnas, La religion de Jesus ressuscitee au Japon t.1 (1897), `marnas_religion-de-jesus-ressuscitee-au-japon-t1-fra_1897.txt` lines 2724-2735 ("37.000" Christians of Arima, besieged by 80,000; killed "jusqu'au dernier", AA's rendering) and 2674-2690. The OCR prints "1837" for 1637. A Catholic missionary historian. Contested: whether it was mainly a Christian rising or a tax revolt [S, not opened].
-- **Library holds:** Marnas; Rundall's Memorials (line 7432 mentions the 1638 action). lacks: a Japanese source or modern study.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Marnas; Rundall's Memorials (line 7432 mentions the 1638 action)
+- **Library lacks:** a Japanese source or modern study
 - **Recommendation:** AA: enter with the dispute stated; tag Contested.
 - **Question for Mark:** Story in the Kirishitan row, or wait for a study?
   - (a) Enter now, tagged Contested.
@@ -861,8 +866,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. Mouravieff, History of the Church of Russia (Blackmore 1842), `mouravieff_history-of-the-church-of-russia_blackmore1842.txt` lines 5084-5165: cross and church of the Annunciation at Kazan; "the new diocese of Kazan was publicly established"; Gury consecrated archbishop; "the conversion of many thousands of heathens and Mahometans". A Russian Orthodox author.
   - V-s. Fletcher, Of the Russe Common Wealth (1591) (not opened for Kazan).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** a source on the Volga peoples' own conversion or resistance; Siberia (Tobolsk) 1620.
+- **Library holds:** `mouravieff_history-of-the-church-of-russia_blackmore1842.txt`
+- **Library lacks:** a source on the Volga peoples' own conversion or resistance; Siberia (Tobolsk) 1620
 - **Recommendation:** EA: one story on Mouravieff, marked as the church's own account.
 - **Question for Mark:** Add it?
   - (a) Add as a story.
@@ -877,8 +882,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** Armenia & New Julfa (1517-1650): the New Julfa type story says printing "had existed since 1512, but in Venice, Constantinople and Lviv"; Mikael's part is not told. Armenian Apostolic (1650-1815).
 - **Evidence (states as the passes give them):**
   - V. Ormanian, The Church of Armenia (Gregory 1912), `ormanian_church-of-armenia_gregory1912.txt` lines about 4090-4125: Mikael of Sebaste sent Abgar of Tokat to Italy in 1562; first publications at Venice in 1565. A modern patriarch's synthesis.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** Abgar's colophon or the 1565 book.
+- **Library holds:** `ormanian_church-of-armenia_gregory1912.txt`
+- **Library lacks:** Abgar's colophon or the 1565 book
 - **Recommendation:** EA: one story, if a period source is added (the colophon of the 1565 Psalter).
 - **Question for Mark:** Add it?
   - (a) Add as a story on Ormanian, with the study's date stated.
@@ -893,8 +898,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** VI.4 English Reformation and Elizabethan Settlement (dated and placed "England"). VII.10 names Morgan twice as a Welsh Bible maker.
 - **Evidence (states as the passes give them):**
   - V (Library). `welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt` lines about 398-430: Morgan's Latin dedication to the Queen (EU's rendering). OCR poor; the Library header says check against the scan.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** the Welsh Bible Act of 1563; Salesbury's New Testament of 1567 [S].
+- **Library holds:** `welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt` (OCR poor)
+- **Library lacks:** the Welsh Bible Act of 1563; Salesbury's New Testament of 1567 [S]
 - **Recommendation:** EU: enter as a story in VI.4.
 - **Question for Mark:** Story in VI.4 or a gap story?
   - (a) A story in VI.4, region widened to England and Wales.
@@ -911,8 +916,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (online). Montgeron, La verite des miracles (1737; 1739 reprint), archive.org laveritdesmira01mont: cures dated 1731 (lines 182, 1227, 1279, 2659); a magistrate at the tomb on 1 January 1732 (line 4298). An advocate's book in French; no translation held.
   - V for header. `clement-xi_unigenitus-lat-eng_1713.txt`.
-- **Library holds:** the bull; Quesnel; Port-Royal memoirs. lacks: Montgeron.
-- **Library lacks:** not stated by the pass
+- **Library holds:** the bull; Quesnel; Port-Royal memoirs
+- **Library lacks:** Montgeron
 - **Recommendation:** WN: a named line in VII.19, once Montgeron is vendored and a rendering is checked; not a row.
 - **Question for Mark:** Source it now?
   - (a) Vendor Montgeron and write the line.
@@ -928,7 +933,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** Kongo after 1650 (era 8) tells Njinga as a Jaga-years story. The 1622 baptism is not told and not sourced. The era 8 Who scan scored Njinga STORY.
 - **Evidence (states as the passes give them):**
   - V. Cavazzi (1687), `cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt` line 36597; lines 41216-41228 (she wrote to Alexander VII in 1657, sent Serafino da Cortona to Rome). OCR fragmentary. The 1622 baptism not located.
-- **Library holds:** nothing named by the pass
+- **Library holds:** `cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt` (OCR fragmentary)
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: no era 7 change; a note for the Kongo era 8 row. Hold the 1622 line for Cadornega or Heywood and Thornton [S].
 - **Question for Mark:** Do anything?
@@ -944,8 +949,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `the-english-reformation-and-elizabethan-settleme` (England only); `restoration-georgian-church-of-england` has "the colonies" from 1660.
 - **Evidence (states as the passes give them):**
   - V (online). Whitaker, Good Newes from Virginia (1613), archive.org goodnewesfromvir00whit, lines 3646-3652 (AA's modernised spelling): "If we were once the masters of their Countrey... it were an easie matter to make them willingly to forsake the diuell". Nothing else read.
-- **Library holds:** none of the Virginia sources. lacks: Hamor; Strachey's Laws; Purchas v12 held but not searched.
-- **Library lacks:** not stated by the pass
+- **Library holds:** none of the Virginia sources
+- **Library lacks:** Hamor; Strachey's Laws; Purchas v12 held but not searched
 - **Recommendation:** AA: hold as a story until a second Virginia source is read; weakest evidence of the stories.
 - **Question for Mark:** Story or hold?
   - (a) Hold.
@@ -978,8 +983,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (online). Treaty of Muenster, Avalon Project: Article XXVIII (Augsburg Confession's churches in Oppenheim "as they were in the Year 1624"); Article XLIX (extends the settlement "with those call'd the Reformed").
   - V-s. Wilson, Europe's Tragedy, already cited at VI.24.
   - [S]. The Osnabrueck instrument, Article V.
-- **Library holds:** nothing on the treaty. lacks: Instrumentum Pacis Osnabrugensis; a Catholic account.
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing on the treaty
+- **Library lacks:** Instrumentum Pacis Osnabrugensis; a Catholic account
 - **Recommendation:** EU: enter as a gap story now; move inside S-03 if that row is ruled. Not a tradition.
 - **Question for Mark:** Tell it once as a gap story, or inside the Lutheran successor row?
   - (a) Gap story now.
@@ -996,8 +1001,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. Corwin in American Church History v8, `corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt` lines 2242-2262 (Megapolensis helped save Jogues; Jogues hid six weeks) and 2300-2320 ("No religion is publicly exercised but the Calvinist"). A denominational historian.
   - V. Jesuit Relations v28, `jesuit-relations_thwaites-v28-fra-eng_1896-1901.txt` lines 316-318, 4478-4482: "There is no exercise of Religion except the Calvinist"; Thwaites's note: dated 3 August 1646, from his stay of autumn 1643.
-- **Library holds:** Jesuit Relations v1-40; Corwin. lacks: Megapolensis's tract; Jogues's own letter of 1643 (Relations vol. 24 or 25 [S]).
-- **Library lacks:** not stated by the pass
+- **Library holds:** Jesuit Relations v1-40; Corwin
+- **Library lacks:** Megapolensis's tract; Jogues's own letter of 1643 (Relations vol. 24 or 25 [S])
 - **Recommendation:** AA: enter.
 - **Question for Mark:** Approve as a gap story with the Dutch church as its second home?
   - (a) Gap story.
@@ -1015,8 +1020,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (Library; V-s as to an editor's account). `boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt` introduction lines 150-200: Twelve Articles used at Memmingen end of February 1525; at least 25 printings by the end of May. Library header says the Fraktur text of the documents is garbled; only Boehmer's Antiqua introductions are clean.
   - V (census). VI.34 tells Luther's reply of 1525.
   - [S]. An English Twelve Articles; Muentzer's writings.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** a readable Twelve Articles; any Muentzer text.
+- **Library holds:** `boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt` (only the Antiqua introductions are clean)
+- **Library lacks:** a readable Twelve Articles; any Muentzer text
 - **Recommendation:** EU: enter once a clean text of the Twelve Articles is read.
 - **Question for Mark:** Tell the peasants' demands as a gap story, or as a line in VI.34 and VI.1?
   - (a) Gap story.
@@ -1032,8 +1037,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `the-church-of-the-east-on-the-silk-road` (era 4) tells its making; `china-mission-born-christianity` tells the Ming years. Neither tells the finding.
 - **Evidence (states as the passes give them):**
   - V. Legge, The Nestorian Monument of Hsi-an Fu (1888), `legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt` p. 35 (lines 3655-3670), lines 3837 and 4385: "our knowledge of it... dates only from 1625".
-- **Library holds:** Legge. lacks: a Jesuit source on the finding (Semedo or later Trigault [S]); `trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt` is too early.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Legge
+- **Library lacks:** a Jesuit source on the finding (Semedo or later Trigault [S]); `trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt` is too early
 - **Recommendation:** AA: enter as a gap story, after a Jesuit source on the finding is read.
 - **Question for Mark:** Gap story or story inside the Silk Road row?
   - (a) Gap story.
@@ -1050,8 +1055,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (online) and V-s (editor's claims). The Benefit of Christ's Death (English edition of 1855), archive.org benefitchristsd00palegoog, lines 925-940, 1239: anonymous, read widely, several thousand copies sold in Venice in a year, proscribed and burned in Rome; Contarini and Pole named in its circle.
   - [S]. Valdes, Colonna, Ochino, Vermigli; Carnesecchi's trial.
-- **Library holds:** Inquisition context only (Gibbings, Pallavicino, Sarpi). lacks: the Benefit in Italian or English; Valdes; Carnesecchi.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Inquisition context only (Gibbings, Pallavicino, Sarpi)
+- **Library lacks:** the Benefit in Italian or English; Valdes; Carnesecchi
 - **Recommendation:** EU: enter as a gap story, source vendored.
 - **Question for Mark:** Gap story, or a story in VI.22?
   - (a) Gap story.
@@ -1067,8 +1072,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. Belongs to the Jesuits (New France), the Pilgrims (S-01) and New England's Indian mission (S-64).
 - **Evidence (states as the passes give them):**
   - V. Jesuit Relations v36, `jesuit-relations_thwaites-v36-fra-eng_1896-1901.txt` lines 3920-3945 (Druillettes left Boston 21 December for Plymouth; the governor gave a fish dinner "knowing that it was Friday"), 3970-3984 (at Roxbury "Master Heliot, who was teaching some savages"), note 14 lines 10085-10100 (Thwaites: "Jehan Brentford" is William Bradford), lines 602-607 and 778.
-- **Library holds:** the volume, French and English. lacks: any Plymouth-side record.
-- **Library lacks:** not stated by the pass
+- **Library holds:** the volume, French and English
+- **Library lacks:** any Plymouth-side record
 - **Recommendation:** AA: enter as a gap story if Mark takes 1650 as era 7.
 - **Question for Mark:** Is December 1650 in era 7?
   - (a) Yes, enter.
@@ -1084,8 +1089,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. `the-black-church-in-america` starts c. 1770s; `the-methodist-revival`; `the-baptists`. Nothing before 1770.
 - **Evidence (states as the passes give them):**
   - V. Hening, Statutes at Large of Virginia v2 (1809), archive.org statutesatlargeb02virg, lines 18190-18215: the act "declaring that baptisme of slaves doth not exempt them from bondage". The enslaved appear only as the subject of the act: the source is the owners' law.
-- **Library holds:** Wheatley's Poems 1773; Whitefield's letter of 1740 (told in a Methodist row story). lacks: the SPG's slave-baptism papers; any enslaved person's own words before 1770.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Wheatley's Poems 1773; Whitefield's letter of 1740 (told in a Methodist row story)
+- **Library lacks:** the SPG's slave-baptism papers; any enslaved person's own words before 1770
 - **Recommendation:** NA: add, saying plainly that the source is the owners' law.
 - **Question for Mark:** Does the tree tell a story whose only source is the law that bound the people in it?
   - (a) Yes, with that said plainly.
@@ -1101,8 +1106,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V-s. Bolton, The Spanish Borderlands (1921), archive.org spanishborderla00bolt, lines 5885-5990: revolt led by Pope; "over four hundred" killed; Vargas returned 1692. Written from the Spanish side.
   - [S]. Otermin's autos in Hackett and Shelby (1942): the primary wanted; not public domain [S].
-- **Library holds:** nothing on New Mexico. lacks: every primary.
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing on New Mexico
+- **Library lacks:** every primary
 - **Recommendation:** NA: add once a primary is opened; until then a hold (NA H-5).
 - **Question for Mark:** Add now on Bolton alone, or wait for the primary?
   - (a) Wait.
@@ -1118,8 +1123,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V. The Life and Journal of the Rev. Mr. Henry Alline (Boston 1806), archive.org cihm_27898, lines 3007-3012, 3128-3133: "About the 13th or 14th day of April, 1776"; "turned New-Light preacher, many would come from other towns, even whole boat-loads". Alline's own account, edited and printed after his death.
   - [S]. Saunders, History of the Baptists of the Maritime Provinces (1902).
-- **Library holds:** nothing on Nova Scotia. lacks: Maritime Baptist and Congregational records; Alline's hymns [S].
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing on Nova Scotia
+- **Library lacks:** Maritime Baptist and Congregational records; Alline's hymns [S]
 - **Recommendation:** NA: add, with the journal's limits stated.
 - **Question for Mark:** Does Canada's Protestant story begin as a gap story or wait for a regional row (S-97)?
   - (a) A gap story now.
@@ -1134,8 +1139,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. The Danish-Norwegian state church after 1650 has no row; the Moravian Greenland mission (1733 on) is told in VII.4. VII.4 and VIII.7 name Greenland.
 - **Evidence (states as the passes give them):**
   - V. Cranz, The History of Greenland v1 (London 1767), `cranz_history-of-greenland-v1_1767.txt`: contents list Egede's proposals, his resignation, his appeal to the king, Godhaab (sections 14-17). Cranz is, WN believes, a Moravian historian [S]. Egede's own Description is not held.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
+- **Library holds:** `cranz_history-of-greenland-v1_1767.txt`
+- **Library lacks:** Egede's own Description (the pass says it is not held)
 - **Recommendation:** WN: a gap story, with the caveat that Egede appears through a Moravian historian; or wait for S-19.
 - **Question for Mark:** Write it now, or wait for S-19?
   - (a) Write it now as a gap story.
@@ -1150,8 +1155,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. No tradition on the map carries Protestants in Spain. See S-90 for the sixteenth century.
 - **Evidence (states as the passes give them):**
   - V (scope only). Greene, Manuel Matamoros and his fellow-prisoners (London 1863), archive.org manuelmatamorosh00gree: letters dated at Barcelona, November and December 1860; imprisonment at Granada. WN did not read the sentence or the release. A sympathetic outsider compiled it.
-- **Library holds:** nothing. lacks: a Spanish source; Borrow, The Bible in Spain (1843) [S].
-- **Library lacks:** not stated by the pass
+- **Library holds:** nothing
+- **Library lacks:** a Spanish source; Borrow, The Bible in Spain (1843) [S]
 - **Recommendation:** WN: hold for a Spanish-language source; a good story, thinly sourced.
 - **Question for Mark:** Write it on Greene alone?
   - (a) Hold.
@@ -1183,8 +1188,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (online). Erasmus in Praise of Folly, archive.org erasmusinpraise00holbgoog, Epistle to Sir Thomas More, lines 663-700. V-s: the volume's Life, lines 636-642 (a biographer's judgement).
   - V (Library). `luther_bondage-of-the-will_cole1823.txt` lines 270-290: Luther's open letter to Erasmus.
   - [S]. The 1516 Greek New Testament; Diatribe 1524; Enchiridion; Colloquies.
-- **Library holds:** Luther's reply only. lacks: every Erasmus text of his own; not mapped in `cic/corpus-map/`.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Luther's reply only
+- **Library lacks:** every Erasmus text of his own; not mapped in `cic/corpus-map/`
 - **Recommendation:** EU: a Who; the source test is not met until an Erasmus text is vendored (Paraclesis and Preface of 1516; Diatribe 1524).
 - **Question for Mark:** A Who card only, or also a "Christian humanism" movement row?
   - (a) Who only.
@@ -1200,8 +1205,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `new-spain-and-andes-mission-born-christianity`. Not told anywhere; Montesinos (1511) is a gap story. The era 7 Who scan (2026-11-12) first listed him WANTED; its Opus check notes say CORRECTED, "WHO (flag: witness-only, later)" (my check).
 - **Evidence (states as the passes give them):**
   - V (contents). MacNutt (1909), `macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt` lines 1231-1237, 1310 (chapter XX, Valladolid). V (file header): `las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821.txt`. V-s: `las-casas_historia-de-las-indias-t1` to `t5`. His own words not read in depth.
-- **Library holds:** those files. lacks: a Dominican row (see S-07).
-- **Library lacks:** not stated by the pass
+- **Library holds:** `macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt`; `las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821.txt`; `las-casas_historia-de-las-indias-t1` to `t5`
+- **Library lacks:** a Dominican row (see S-07)
 - **Recommendation:** AA: enter as a Who within the New Spain row; flag that the Dominican side has no row.
 - **Question for Mark:** Should the Valladolid debate (1550-51) be a separate story?
   - (a) Who only.
@@ -1218,14 +1223,14 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (Library). `winthrop_journal-v1_hosmer1908.txt` lines 5742-5760 (his treatise on the colony's land title; censure). Opponents' account.
   - V (online, not held). Williams, Bloudy Tenent (1848 ed.), archive.org bloudytenentofpe00will_1, lines 7036-7052; introduction lines 604-614.
-- **Library holds:** Winthrop v1 only. lacks: Williams's own words.
-- **Library lacks:** not stated by the pass
+- **Library holds:** Winthrop v1 only
+- **Library lacks:** Williams's own words
 - **Recommendation:** AA: enter.
 - **Question for Mark:** Told within the Baptists, S-01, or no tradition?
-  - (a) Within S-01.
+  - (a) Within S-01, if its wider scope (b) is chosen.
   - (b) Within the Baptists row.
   - (c) Within no tradition.
-  - **Rec.:** (a), with the Baptists legacy line unchanged.
+  - **Rec.:** (a) if the wider S-01 is chosen, with the Baptists legacy line unchanged; otherwise (b).
 
 #### S-62. Marie de l'Incarnation (Ursuline of Quebec)
 
@@ -1236,8 +1241,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Evidence (states as the passes give them):**
   - V (existence and dates only; AA). `marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt` lines 4883-5662, 5768 (letter "De Quebec, le 1er septembre 1639"); OCR damaged; no sentence carried.
   - V (NA). `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt` lines 8766-8773, 14040-14075.
-- **Library holds:** Lettres t1 and t2. lacks: a clean letter on the Huron or Algonquin mission. `marie-de-l-incarnation-compiegne` is a different person.
-- **Library lacks:** not stated by the pass
+- **Library holds:** `marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt`; `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt`
+- **Library lacks:** a clean letter on the Huron or Algonquin mission; `marie-de-l-incarnation-compiegne` is a different person
 - **Recommendation:** AA: enter after a letter on the Huron or Algonquin mission is read cleanly; the Who test is met provisionally. NA: Who, with S-13; "beyond her house" is a judgment.
 - **Question for Mark:** Enter now, or with the Canada row after reading?
   - (a) With S-13 (NA's recommendation; AA's "after reading" fits).
@@ -1253,7 +1258,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `colonial-latin-american-devotional-catholicism` by one pointer. My check: the era 8 Who scan (2026-11-12) already scores him WHO (Following, recorded by his companion).
 - **Evidence (states as the passes give them):**
   - V. `palou_life-and-apostolic-labors-of-junipero-serra_williams1913.txt` line 4363 (Serra's letter from San Diego dated 3 July 1769), lines 2967, 3362. Palou is his companion and defender: one witness, not two.
-- **Library holds:** nothing named by the pass
+- **Library holds:** `palou_life-and-apostolic-labors-of-junipero-serra_williams1913.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: a Who, marked as told by a friend; the Library should seek a second witness; with a later borderlands line.
 - **Question for Mark:** Enter now, or with a borderlands row later?
@@ -1271,8 +1276,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - V (AA). Love 1899, lines 722-775: Eliot "began about 1643, it is supposed, to study" the language (a study, not Eliot). NA-7 reads Love lines 905-935 as V-s.
   - V (AA). `jesuit-relations_thwaites-v36...` line 3970 (Eliot "teaching some savages", December 1650).
   - V (NA, online). Gookin (written 1674): William Ahawton "their teacher" at Punkapaog.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** Eliot's own tracts and the Indian Bible (1663 [S]).
+- **Library holds:** `love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt`; `jesuit-relations_thwaites-v36-fra-eng_1896-1901.txt`
+- **Library lacks:** Eliot's own tracts and the Indian Bible (1663 [S])
 - **Recommendation:** AA: hold the Who for his own words (The Day-Breaking, 1647; Tears of Repentance, 1653 [S]). NA: wanted, or hold under S-23. Corwin's claim that Megapolensis preceded Eliot is a denominational claim.
 - **Question for Mark:** Enter now on a study?
   - (a) No: hold for his own words.
@@ -1284,17 +1289,17 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Passes:** EU EU7-13
 - **Kind:** 4 Who (told within VI.3, which does not name him)
 - **Era or span:** c. 1480 to 1528
-- **Existing row:** VI.3 Anabaptists. My check: the era 7 Who scan (2026-11-12, Who_Scan_Era7.md) already scores him WHO (own work and following). EU says the scan "has not been run"; that is not so.
+- **Existing row:** Named once, in the `huldrych-zwingli` row, as a leader (with Grebel and Manz) of the radical party at the Second Debate (my check of the census). VI.3 (Anabaptists) does not name him (EU). No other row names him, and none tells him as a person or tells his writings. My check: the era 7 Who scan (2026-11-12, Who_Scan_Era7.md) already scores him WHO (own work and following). EU says the scan "has not been run"; that is not so.
 - **Evidence (states as the passes give them):**
   - V (Library, headers; blackletter OCR, marked "second witness"). `hubmaier_grund-und-ursach-deu_1527.txt`, `hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527.txt`, `hubmaier_freiwilligkeit-des-menschen-und-von-dem-schwert-deu_1527.txt`, `hubmaier_gesprech-auf-zwinglis-taufbuechlein-deu_froschauer1526.txt`; `vedder_balthasar-hubmaier_1905.txt` (an English life).
-- **Library holds:** nothing named by the pass
+- **Library holds:** `hubmaier_grund-und-ursach-deu_1527.txt`; `hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527.txt`; `hubmaier_freiwilligkeit-des-menschen-und-von-dem-schwert-deu_1527.txt`; `hubmaier_gesprech-auf-zwinglis-taufbuechlein-deu_froschauer1526.txt`; `vedder_balthasar-hubmaier_1905.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU: a Who; source test met by the held prints; OCR needs a page-image check before any quote.
-- **Question for Mark:** Leave to the scan, or add a named line in VI.3 now?
-  - (a) Leave to the scan (done: he is WHO there).
+- **Question for Mark:** Admit Hubmaier as a Who now, or add a named line in VI.3?
+  - (a) Admit him as a Who (the scan scores him WHO; four 1526-27 prints and an English life are held).
   - (b) A named line in VI.3 now.
   - (c) Skip.
-  - **Rec.:** (a).
+  - **Rec.:** (a), EU's recommendation: the source test is met by the held prints; the OCR needs a page-image check before any quote.
 
 #### S-66. Philip Neri and the Roman Oratory
 
@@ -1304,8 +1309,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** named inside VII.47 (Joseph Vaz) and in a VI.22 list. My check: the era 7 Who scan, after its Opus check, CONFIRMED WHO "(hagiography marked)" and moved him from LISTED. EU did not use the scan.
 - **Evidence (states as the passes give them):**
   - V (Library). `bacci_life-of-st-philip-neri-v1_faber1847.txt` (header: "a close hagiographic witness, not Philip's own voice"); chapter "The Oratory" line 151; stops at Book 3, ch. 6.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** Philip's letters; Bacci vol. 2.
+- **Library holds:** `bacci_life-of-st-philip-neri-v1_faber1847.txt` (stops at Book 3, ch. 6)
+- **Library lacks:** Philip's letters; Bacci vol. 2
 - **Recommendation:** EU: Who only if the test is met; a hagiography does not clearly meet it.
 - **Question for Mark:** Does a hagiographer's life meet the held-sources test?
   - (a) Yes, with the genre named.
@@ -1318,11 +1323,11 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Passes:** EU EU7-16
 - **Kind:** 4 Who (hold)
 - **Era or span:** not stated
-- **Existing row:** named in no row (EU text search). Not found in the Who scan folders (my grep).
+- **Existing row:** Named in the `thomas-cranmer` row, twice, as one whose suggestions were adopted in the 1552 revision of the Prayer Book (my check of the census; EU's text search found no row). No other row names him. Strasbourg and the Regensburg colloquy of 1541 [S] are not told under his name. Not found in the Who scan folders (my grep).
 - **Evidence (states as the passes give them):**
   - [S]. Strasbourg, Regensburg 1541. Not opened; archive.org martinibvceriope0000unse is a lending copy.
-- **Library holds:** none. lacks: Bucer, De Regno Christi or Common Places.
-- **Library lacks:** not stated by the pass
+- **Library holds:** none (the pass says none)
+- **Library lacks:** Bucer, De Regno Christi or Common Places
 - **Recommendation:** EU: hold for a source.
 - **Question for Mark:** Bucer as a Who now or after a source?
   - (a) After a source.
@@ -1337,7 +1342,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** told in no row (Merici's Ursulines are in VI.22). Not found in the Who scan folders (my grep).
 - **Evidence (states as the passes give them):**
   - V-s. Chambers, Life of Mary Ward (1882), archive.org lifeofmaryward1501chamuoft and lifeofmaryward1502chamuoft.
-- **Library holds:** none.
+- **Library holds:** none (the pass says none)
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU: hold for a held source.
 - **Question for Mark:** A Who, or a story in VI.22 on women's active orders?
@@ -1367,7 +1372,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `the-evangelical-awakening-in-new-england` (map name "New England"; AA: the phrase "Great Awakening" appears there only inside two source titles; NA: informal name "The New England Awakening"). `the-second-great-awakening-and-camp-meeting-worl` (map name "Camp Meetings"; informal name carries "The Second Great Awakening"; story "The Exercises at Cane Ridge"). None of the phrases is in the 34 search names. The British arm is the gap story "The Cambuslang Wark" (1742). The Middle and Southern colonies' awakening is a hold (S-96).
 - **Evidence (states as the passes give them):**
   - V (rows read by text search, AA and NA). No source is needed for a label.
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: two search names and no new row. AA and WN agree no row.
 - **Question for Mark:** Add the search names?
@@ -1383,7 +1388,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** EU: VI.5 tells the National Covenant of 1638 and "the Kirk's covenanting instinct", but the word is in no era 7 row; add the name to VI.5. WN names.md: "Not told. VI.5 ends in 1650", and C1 would tell it. The two passes read "told" differently; see the disagreements.
 - **Evidence (states as the passes give them):**
   - none needed (EU: text search of era 7 rows). WN Wodrow v3 (1679-1683) is the held source for the later Covenanters.
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU: add the name to VI.5. WN: carry it in S-02.
 - **Question for Mark:** Where does a visitor to "Covenanters" land?
@@ -1399,7 +1404,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** CoE: 1552 Schism (era 7), story "Sulaqa Goes to Rome"; the word "Chaldean" appears in its text.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: a label only.
 - **Question for Mark:** Add it as a search name?
@@ -1415,7 +1420,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** "Uniate 18th c." (era 8) dates the union to 1646. Basilovits (1799) writes "Unio Ungvarini Anno 1649" inside an opponent's argument (line 351).
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** Basilovits 1799, `basilovits_brevis-notitia-fundationis-koriathovits-pars1-lat_1799.txt` (named in the pass's row line)
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: a date to settle, not a candidate.
 - **Question for Mark:** Settle the date against which source?
@@ -1431,7 +1436,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** a gap story on the map (1622, lane 4). Ethiopia's Ordeal does not name her.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: a label only.
 - **Question for Mark:** Add a search name that points to the gap story?
@@ -1447,7 +1452,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** Union of Brest tells Smotrytsky's secret consecration of 1620 but does not name Theophanes or Boretsky.
 - **Evidence (states as the passes give them):**
   - V. Akty Zapadnoi Rossii t4, editor's note to doc. 228: Iov Boretsky consecrated Metropolitan of Kyiv on 15 August 1620 by Patriarch Theophanes, which "restored the Orthodox hierarchy in Western Rus".
-- **Library holds:** nothing named by the pass
+- **Library holds:** `akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: name only; no new row.
 - **Question for Mark:** Add the names to the Union of Brest row's search names?
@@ -1463,7 +1468,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** `vietnamese-catholicism-to-1815` is dated 1650-1815 but its text begins with the Jesuits of the 1620s.
 - **Evidence (states as the passes give them):**
   - V (header). `rhodes_tunchinensis-historiae-libri-duo-lat_1652.txt` ("from 1627 to 1646"); `rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt` lines 2913 and 4851 mention 1615 (not read in context).
-- **Library holds:** nothing named by the pass
+- **Library holds:** `rhodes_tunchinensis-historiae-libri-duo-lat_1652.txt`; `rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt`
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: note the row's start; no new row.
 - **Question for Mark:** Move Vietnam I's start to 1615?
@@ -1480,7 +1485,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** VI.3, story "The Kingdom at Münster", names him "Jan van Leiden".
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU names.md: a search for "John of Leiden" needs that spelling as a search name (a label fix). Not in EU's candidates.json.
 - **Question for Mark:** Add the spelling?
@@ -1496,7 +1501,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** Czech Last Century (era 7); the row says "the Bohemian revolt".
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA names.md: search name only. Not in EA's candidates.json.
 - **Question for Mark:** Add the name?
@@ -1504,33 +1509,94 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
   - (b) No.
   - **Rec.:** (a).
 
-### F. Holds
+### F. Named, no source held yet
 
-| Id | Candidate | Passes | Rec. |
-|---|---|---|---|
-| S-78 | The Georgian Church, 1517-1650 | EA:C9 | (a) |
-| S-79 | Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650 | EA:C10 | (a) |
-| S-80 | Ruthenian Orthodoxy before 1596: the brotherhoods and the Ostroh Bible | EA:C11 | (a) |
-| S-81 | Portuguese and friar missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650 | EA:C13 | (a) |
-| S-82 | Brazil 1549-1650 and Dutch Brazil (1630-54) | AA:H-1 | (a) |
-| S-83 | Maryland, the Catholic colony of 1634 and the Act of 1649 | AA:H-2; AA:NA-1 (start options) | (a) |
-| S-84 | Black Catholics of Cartagena (Sandoval and Claver) | AA:H-3 | (b) |
-| S-85 | Palmares and the quilombos | AA:H-4 | (b) |
-| S-86 | Taki Onqoy and the Andean revival of the 1560s | AA:H-5 | (a) |
-| S-87 | The Franciscan missions of Spanish Florida and New Mexico, 1573-1704 | AA:H-6; NA:H-3, NA H-5; NA:NA-9 (see S-55) | (a) |
-| S-88 | The Caribbean before 1815 | AA:H-7 | (a) |
-| S-89 | Japanese lay confraternities (the konfuraria) and the catechists | AA:H-8 | (a) |
-| S-90 | The Spanish Protestants and the Bible of the Bear (1569) | EU:EU7-17 | (a) |
-| S-91 | The Black confraternities of Lisbon and Seville | EU:EU7-19 | (a); |
-| S-92 | The radical sects of the English Revolution, 1640-1660 | EU:EU7-20 | (a); |
-| S-93 | Eastern Christians in North America before 1906 | NA:H-1 | (a) |
-| S-94 | French Louisiana and the Illinois country, 1699-1803 | NA:H-2 | (a) |
-| S-95 | The Cherokee: Moravian and Presbyterian missions, Worcester, the Removal | NA:H-4 | (a) |
-| S-96 | The Middle and Southern colonies' awakening (Log College, Davies, the Separate Baptists at Sandy Creek) | NA:H-6 | (a) |
-| S-97 | A regional row of British North America after 1763 (Loyalists, Black Loyalists, Methodists of Upper Canada, the Kirk) | NA:H-7 | (a) |
-| S-98 | The Doukhobors' move to Canada, 1899 | NA:H-8 | (a) |
-| S-99 | Catholic Spain and Portugal at home, 1650-1906 | WN:C14 | (a) |
-| S-100 | Logged but not assessed in eras 8-9 Europe | WN:notes 5 and "Sorted without a candidate" | (a) |
+Every item here is named, whether or not a source is held. Each has one line set: the name; the kind it would be once sourced; where it would sit; how far the evidence goes, exactly as the pass states it (V, V-s, [S] or "nothing opened"); and the source wanted. The rule that only a text opened and read carries a sentence stands: a named item tells no story and no date, and states only what the pass file states with its verification state. How the tree shows such an item is cross-cutting question 9. Items marked "brief" have no full entry; their line set is the whole entry.
+
+| Id | Name | Kind once sourced | Where it would sit | How far the evidence goes | Source wanted | Passes |
+|---|---|---|---|---|---|---|
+| S-16 | German liberal Protestant theology, Schleiermacher to Harnack, 1799-1906 | tradition (WN's proposal; the tradition test is not yet met) | an era 9 row, beyond-floor register (WN); IX.35 (era 10) names Schleiermacher only as reach-back | V: the 1799 first publication of On Religion (Oman 1893 translation, online). V for header only: two Harnack files. The other three marks [S] | Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey | WN:C3 |
+| S-27 | The French school of spirituality, c. 1600-1660 | tradition (EU: a movement with four marks; the tradition test is not met) | era 7, c. 1600-1660 (EU); VI.22 names the Oratory, Port-Royal is VII.9 | V only that one English edition exists (Life of Devotion, online). All four marks [S] | Francis de Sales, Introduction a la vie devote (1609, French) and Abelly's 1664 Life of Vincent de Paul | EU:EU7-11 |
+| S-78 | The Georgian Church, 1517-1650 | tradition (EA: "A real tradition") | era 7, between the Georgian Golden Age (to 1245) and the era 8 Georgian row (from 1650) | V for header only: one held Brosset file of the 1700s; nothing for 1517-1650 held or opened; eight archive.org Brosset items searched, none read through | Brosset II.1 (1856); Dowling, The Eastern Churches | EA:C9 |
+| S-79 | Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650 | kind not yet judged (EA: Hold) | no row for these years: Ottoman Orthodoxy is Greek and Constantinopolitan; Peć is told from era 8; the Romanian Union row is 1698 | V for one partisan pamphlet (Velimirovic 1915) whose lines read name no date before 1804; Miklosich not opened | a Serbian church history (Slijepcevic) or Ottoman-period documents; a Romanian church history (Iorga or the Romanian Orthodox Church's own) | EA:C10 |
+| S-80 | Ruthenian Orthodoxy before 1596: the brotherhoods and the Ostroh Bible | kind not yet judged (EA: Hold) | told by no row; the Ruthenian rows begin at Brest (1596) and the Kyiv school (1615) | V for two held files whose lines read are of the early seventeenth century (Vyshensky) and 1588 on; nothing before 1596 opened | Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes | EA:C11 |
+| S-81 | Portuguese and friar missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650 | kind not yet judged (EA: Hold) | no row; Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650 | [S] leads only; nothing opened | Theal vols. 1-3; Brasio, Monumenta Missionaria Africana | EA:C13 |
+| S-82 | Brazil 1549-1650 and Dutch Brazil (1630-54) | kind not yet judged (AA: hold) | no row; the Jesuits row names Brazil only | nothing opened (AA: no archive.org record found for Dutch Brazil by one title search) | Cardim, Anchieta, Nobrega letters; a Dutch Brazil source | AA:H-1 |
+| S-83 | Maryland, the Catholic colony of 1634 and the Act of 1649 | kind not yet judged (AA: hold) | no row; meets S-11 (start options 1634 or 1650) | nothing opened | Andrew White's Relatio itineris (1634); the Act text | AA:H-2; AA:NA-1 (start options) |
+| S-84 | Black Catholics of Cartagena (Sandoval and Claver) | kind not yet judged (AA: hold) | no row | archive.org items exist for Sandoval (V-s); nothing opened | Sandoval, De instauranda Aethiopum salute (1627); Claver's life by Fernandez | AA:H-3 |
+| S-85 | Palmares and the quilombos | kind not yet judged (AA: hold) | no row | nothing opened | a Portuguese colonial source | AA:H-4 |
+| S-86 | Taki Onqoy and the Andean revival of the 1560s | kind not yet judged (AA: hold) | no row | nothing opened | Albornoz's letters; Molina | AA:H-5 |
+| S-87 | The Franciscan missions of Spanish Florida and New Mexico, 1573-1704 | kind not yet judged (AA and NA: holds) | no row; S-55 holds the Pueblo Revolt of 1680 as a gap story pending a primary | V-s: Bolton's outline for Florida (NA); archive.org item for Benavides V-s (AA); no primary opened | Benavides, Memorial of 1630; Pareja, Confesionario (1612) [S]; Hackett and Shelby for the Pueblo primary [S] | AA:H-6; NA:H-3, NA H-5; NA:NA-9 (see S-55) |
+| S-88 | The Caribbean before 1815 | kind not yet judged (AA: hold) | VII.4 and VII.16 carry part (see its entry); the rest has no row | nothing opened by AA; du Tertre is [S] | du Tertre, Histoire generale des Antilles [S] | AA:H-7 |
+| S-89 | Japanese lay confraternities (the konfuraria) and the catechists | kind not yet judged (AA: hold) | no row | nothing opened | a Jesuit or Japanese source | AA:H-8 |
+| S-90 | The Spanish Protestants and the Bible of the Bear (1569) | kind not yet judged (EU offers a gap story) | no row; VI.22's Carranza story touches it | V-s: McCrie's account of Perez, Reyna and Valera; the Biblia del Oso raw text did not download | the Biblia del Oso with Reina's Amonestacion; an Inquisition record of the Seville and Valladolid autos | EU:EU7-17 |
+| S-91 | The Black confraternities of Lisbon and Seville | kind not yet judged (EU: Hold) | no row; the nearest "slave-born Christianity" in EU's region | [S] throughout; no source held or opened | a compromisso of Our Lady of the Rosary of the Black Men, Lisbon; the Seville brotherhood's rule; a study (Lowe [S]) | EU:EU7-19 |
+| S-92 | The radical sects of the English Revolution, 1640-1660 | kind not yet judged (EU: Hold) | the span crosses the 1650 line; EU handed it to the era 8 pass, which did not take it up | [S]; the Library holds Fox's Journal and Baxter's autobiography only | Winstanley's Declaration from the Poor Oppressed People (1649); the Clarke Papers | EU:EU7-20 |
+| S-93 | Eastern Christians in North America before 1906 | kind not yet judged (NA: hold) | no row; the Uniate rows tell the homelands only | [S]; none held | parish and diocesan records; an English life of Alexis Toth [S] | NA:H-1 |
+| S-94 | French Louisiana and the Illinois country, 1699-1803 | kind not yet judged (NA: hold) | no row | [S]; none held or opened | Thwaites vols. 59-71; the 1724 Code Noir | NA:H-2 |
+| S-95 | The Cherokee: Moravian and Presbyterian missions, Worcester, the Removal | kind not yet judged (NA: hold) | no row; meets S-23 | [S]; none held | Springplace mission records [S]; Cherokee Phoenix [S] | NA:H-4 |
+| S-96 | The Middle and Southern colonies' awakening (Log College, Davies, the Separate Baptists at Sandy Creek) | kind not yet judged (NA: hold) | a phrase in the New England row; S-10 is where Tennent and Davies would sit | Davies is held (V, NA-2); the rest [S] | the Separate Baptists' records [S] | NA:H-6 |
+| S-97 | A regional row of British North America after 1763 (Loyalists, Black Loyalists, Methodists of Upper Canada, the Kirk) | kind not yet judged (NA: hold) | no row; S-56 waits on it as an option | the Library holds none; the 1885 History of the Presbyterian Church in the Dominion of Canada is located [S] | records | NA:H-7 |
+| S-98 | The Doukhobors' move to Canada, 1899 | kind not yet judged (NA: hold) | no row (see its entry for the ME-6 context) | located papersrelatingto00cana [S] | papersrelatingto00cana [S] | NA:H-8 |
+| S-99 | Catholic Spain and Portugal at home, 1650-1906 | kind not yet judged (WN: hold) | no row; VII.19 names the Jesuit expulsions and the Inquisition | V (online) for two facts in Lea 1906; held: Molinos, Teresa and John of the Cross, Vieira, one concordats file (header not read) | an own-voice Spanish or Portuguese church text; a Spanish scholar's study | WN:C14 |
+| S-100 (brief) | The Dutch Reformed Church (Hervormde Kerk) after 1650 | kind not yet judged | not stated by the pass | nothing opened (WN: "no source opened") | no source named yet | WN:notes 5 (logged but not assessed) |
+| S-101 (brief) | The Labadists and Jean de Labadie | kind not yet judged | not stated by the pass | nothing opened (WN: "none (small; no source opened)") | no source named yet | WN:names.md #46; WN:notes 5 |
+| S-102 (brief) | The Swiss Reformed churches | kind not yet judged | not stated by the pass | nothing opened | no source named yet | WN:notes 5 |
+| S-103 (brief) | The Church of Ireland and the Ulster Presbyterians (with the Orange Order) | kind not yet judged (S-14 weighs separate rows or a log) | not stated by the pass | nothing opened (WN: "no source opened") | no source named yet; see S-14 for what EU and WN name for Ireland | WN:notes 5; WN:names.md #47 and C2 (question) |
+| S-104 (brief) | The nineteenth-century Catholic congregations (Salesians and others) | kind not yet judged | not stated by the pass | nothing opened | no source named yet | WN:notes 5 |
+| S-105 (brief) | The Prussian Union of 1817 | kind not yet judged | not stated by the pass | nothing opened | no source named yet | WN:notes 5 |
+| S-106 (brief) | Sir Thomas More and John Fisher | kind not yet judged | "an English Catholic martyr line in VI.7 would be the home" (EU) | nothing opened ("no source held or opened") | no source named yet | EU:names.md #14 and #15 |
+| S-107 (brief) | The Dissolution of the monasteries and the Pilgrimage of Grace | kind not yet judged | "A line in VI.4 is possible" (EU) | no source opened | no source named yet | EU:names.md #17 |
+| S-108 (brief) | William Laud, the Caroline divines, Lancelot Andrewes and John Donne | kind not yet judged | "Possible story inside VI.4" (EU) | no source opened | no source named yet | EU:names.md #23; EU:notes |
+| S-109 (brief) | Jenny Geddes and the Prayer Book riot of 1637 | kind not yet judged | not stated by the pass | no source opened | no source named yet | EU:names.md #33 |
+| S-110 (brief) | The Venetian Interdict of 1606 (with Paolo Sarpi) | kind not yet judged | not stated by the pass | no source opened | no source named yet | EU:names.md #55; EU:summary |
+| S-111 (brief) | Giordano Bruno | kind not yet judged (EU: not a church body) | not stated by the pass | nothing opened ("no source") | no source named yet | EU:names.md #54 |
+| S-112 (brief) | The Spanish Armada | kind not yet judged (EU: political) | not stated by the pass | no source opened | no source named yet | EU:names.md #78 |
+| S-113 (brief) | Moriscos and conversos in Spain | kind not yet judged (EU: not a church body) | not stated by the pass | no source held or opened | no source named yet | EU:notes (also considered) |
+| S-114 (brief) | Rosicrucians and Paracelsus | kind not yet judged (EU: not church bodies) | not stated by the pass | nothing opened | no source named yet | EU:notes (also considered) |
+| S-115 (brief) | Primoz Trubar, Slovene and Croatian Protestant books | kind not yet judged | not stated by the pass | no source opened; "not proposed" | no source named yet | EA:names.md |
+| S-116 (brief) | The Codex Alexandrinus (Lucaris's gift to Charles I) | kind not yet judged | not stated by the pass | "I did not open a source for the gift" (EA) | no source named yet | EA:names.md |
+| S-117 (brief) | The Armenians of India | kind not yet judged | not stated by the pass | "no source" (AA) | no source named yet | AA:notes (Orthodox river) |
+| S-118 (brief) | Orthodoxy in Siberia | kind not yet judged | not stated by the pass | nothing opened by AA | no source named yet | AA:notes (Orthodox river) |
+| S-119 (brief) | Kateri Tekakwitha | kind not yet judged | not stated by the pass | "no source held" (NA) | no source named yet | NA:names.md #21; AA:names |
+| S-120 (brief) | The Acadians | kind not yet judged | not stated by the pass | no source held (NA) | no source named yet | NA:names.md #18 |
+| S-121 (brief) | Inca Garcilaso de la Vega | kind not yet judged (a Who test has not been run by the pass) | not stated by the pass | not stated by the pass | no source named yet | AA:names.md #29 |
+| S-122 (brief) | Soren Kierkegaard | Who (WN applied the Who test; it is not met on held sources) | not stated by the pass | no held source (WN) | no source named yet | WN:names.md #33 |
+| S-123 (brief) | N. F. S. Grundtvig | Who (WN names him with Kierkegaard; the Who test is not met on held sources) | not stated by the pass | no held source (WN) | no source named yet | WN:names.md #34 |
+
+#### S-16. German liberal Protestant theology, Schleiermacher to Harnack, 1799-1906
+
+- **Passes:** WN C3
+- **Kind:** 6 Hold (WN proposed it as a tradition, a movement outside church bodies; the four marks are not yet met: only the 1799 beginning is V, the other three are [S])
+- **Era or span:** 1799-1906 (one era 9 row)
+- **Existing row:** IX.35 (era 10, "The Mainline Century", c. 1900-1990) names Schleiermacher only as reach-back. VIII.30 is English and American. WN's search of eras 6-9 for Schleiermacher, Ritschl, Harnack and "historical-critical" found nothing.
+- **Evidence (states as the passes give them):**
+  - V (online). Schleiermacher, On Religion, Oman tr. (1893), archive.org onreligionspeech00schl, line 131: "first published in 1799". Only the 1799 beginning is V; the other three marks are [S].
+  - V for header. `harnack_das-wesen-des-christentums-deu_1900.txt`; `harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt` (title).
+- **Library holds:** the Harnack files (staged on IX.35)
+- **Library lacks:** Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey
+- **Recommendation:** WN: one era 9 row in the beyond-floor register, floor question open (Section A: not yet assessable; Mark's register applies). Tier 2 proposed. Needs a Mark ruling before build.
+- **Question for Mark:** Is the German liberal movement its own era 9 row, lines in IX.35 only, or held until its marks are read?
+  - (a) Its own era 9 row now (WN). This admits a row ahead of its own tradition test, which is not yet met.
+  - (b) Schleiermacher and Harnack as lines in IX.35 only.
+  - (c) Hold until the three [S] marks are opened and Mark rules on the floor question.
+  - **Rec.:** (c), the merge's lean: the tradition test is not yet met. WN's own recommendation is (a).
+
+#### S-27. The French school of spirituality, c. 1600-1660
+
+- **Passes:** EU EU7-11
+- **Kind:** 6 Hold (EU: a movement; the four marks are all [S], so the tradition test is not met)
+- **Era or span:** c. 1600-1660
+- **Existing row:** VI.22 names the Oratory; Port-Royal (VII.9, 1640-1710); VI.12 (Borromeo as model).
+- **Evidence (states as the passes give them):**
+  - V (edition exists only). Life of Devotion: Parts I and II of the Introduction to a Devout Life (1869 English), archive.org lifedevotionpar00salegoog, "Prayer of Dedication" (line 123). All four marks are [S] (Berulle, Francis de Sales, Vincent de Paul, Olier; Bremond).
+- **Library holds:** Pascal, Arnauld (Port-Royal side), Brother Lawrence
+- **Library lacks:** Sales, Berulle, Vincent de Paul, Olier, Jane de Chantal
+- **Recommendation:** EU: hold. Source wanted: Francis de Sales, Introduction a la vie devote (1609, French) and Abelly's 1664 Life of Vincent de Paul.
+- **Question for Mark:** Hold for sources, or admit now with sources wanted?
+  - (a) Hold.
+  - (b) Admit now, sources wanted marked.
+  - **Rec.:** (a).
 
 #### S-78. The Georgian Church, 1517-1650
 
@@ -1540,8 +1606,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** between the Georgian Golden Age (to 1245) and "Georgian Church 1650" (from 1650), which already tells the Theatines "in 1625" (not opened by EA).
 - **Evidence (states as the passes give them):**
   - V (header). `brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt` is of the 1700s (chronicles of Sekhnia Chkheidze and Papuna Orbeliani and the Life of Erekle II, per its header); EA searched it for Ketevan and the Theatines and found neither. Eight archive.org Brosset items searched, none read through. `brosset_histoire-de-la-georgie-pt1-fra_1849.txt` is held; EA does not mention it and I did not open it.
-- **Library holds:** Brosset pt2 livr2 (`brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt`). lacks: Brosset II.1 (1856).
-- **Library lacks:** not stated by the pass
+- **Library holds:** Brosset pt2 livr2 (`brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt`)
+- **Library lacks:** Brosset II.1 (1856)
 - **Recommendation:** EA: hold, name the want: Brosset II.1 (1856); Dowling, The Eastern Churches.
 - **Question for Mark:** Hold, or move the era 8 row's start?
   - (a) Hold for Brosset II.1.
@@ -1557,7 +1623,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** Ottoman Orthodoxy is Greek and Constantinopolitan; Peć is told from era 8; the Romanian Union row is 1698.
 - **Evidence (states as the passes give them):**
   - V. Velimirovic, Religion and Nationality in Serbia (1915), lines 225-262 (a partisan pamphlet; the lines read name no date before 1804). Miklosich, Monumenta Serbica (not opened).
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EA: hold; wanted a Serbian church history (Slijepcevic) or Ottoman-period documents; a Romanian church history (Iorga or the Romanian Orthodox Church's own).
 - **Question for Mark:** Hold, or two lines in Ottoman Orthodoxy?
@@ -1573,8 +1639,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** told by no row (EA searched Ostroh and Vyshensk in both Ruthenian rows). Union of Brest; Kyiv-Mohyla name brotherhoods.
 - **Evidence (states as the passes give them):**
   - V. `arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt` line 1234 on: Vyshensky, early seventeenth century. `akty-zapadnoi-rossii_t4-1588-1652` (1588 on).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
+- **Library holds:** `arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt`; `akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt`
+- **Library lacks:** Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes (the pass's wants)
 - **Recommendation:** EA: hold; wanted Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes.
 - **Question for Mark:** Hold, or move the Kyiv-Mohyla row's start?
   - (a) Hold.
@@ -1589,8 +1655,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. Leads [S]: a friar presence at Mombasa, Catholics of the Warri kingdom, creole parishes at Sao Tome and Cape Verde. The Library holds nothing before Cavazzi (1687), Proyart (1776), Lopes (1591, Kongo).
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
+- **Library holds:** Cavazzi (1687), Proyart (1776), Lopes (1591, Kongo); nothing earlier
+- **Library lacks:** Theal vols. 1-3; Brasio, Monumenta Missionaria Africana (the pass's wants)
 - **Recommendation:** EA: hold; wanted Theal vols. 1-3; Brasio, Monumenta Missionaria Africana. Depends on S-33.
 - **Question for Mark:** Hold, or fold into S-33 as a "Jesuit Africa" set?
   - (a) Hold.
@@ -1605,7 +1671,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. The Jesuits row names Brazil only.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted Cardim, Anchieta, Nobrega letters; a Dutch Brazil source (no archive.org record found by one title search).
 - **Question for Mark:** Hold?
@@ -1621,7 +1687,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. Meets S-11 (start options 1634 or 1650).
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted Andrew White's Relatio itineris (1634) and the Act text.
 - **Question for Mark:** Hold, or fold into S-11's 1634 start?
@@ -1637,7 +1703,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted Sandoval, De instauranda Aethiopum salute (1627; archive.org items exist, V-s); Claver's life by Fernandez. Related: S-91, S-54, S-85.
 - **Question for Mark:** Hold?
@@ -1653,7 +1719,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted a Portuguese colonial source.
 - **Question for Mark:** Hold?
@@ -1669,7 +1735,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted Albornoz's letters; Molina.
 - **Question for Mark:** Hold?
@@ -1685,7 +1751,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. S-55 holds the Pueblo Revolt of 1680 as a gap story pending a primary.
 - **Evidence (states as the passes give them):**
   - V-s. Bolton (lines 5296-5312) gives the 1573-1615 outline for Florida (NA).
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted Benavides, Memorial of 1630 (archive.org, V-s). NA: Pareja, Confesionario (1612) [S]; Hackett and Shelby for the Pueblo primary.
 - **Question for Mark:** One hold for both provinces?
@@ -1698,10 +1764,11 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Passes:** AA H-7
 - **Kind:** 6 Hold
 - **Era or span:** before 1815
-- **Existing row:** none.
+- **Existing row:** AA: none. My check: part is carried. `the-moravian-church-at-herrnhut` (VII.4) tells the Moravian mission to St Thomas of 1732 (Dober and Nitschmann, Rebecca Protten; census text). The G89 record ties "the Caribbean missions before 1815" to VII.4 and VII.16 (the Baptists; Step 0 Eras 8-9 sweep, line 275). Not told by those rows, as far as AA's search went: the Spanish, French, English and Dutch islands' own churches, and the years before 1650.
+- **Earlier ruling on this ground:** Step 0 Eras 8-9 sweep, line 275: the Caribbean missions before 1815 are tied to VII.4 and VII.16; LA8-1 (a cross-church row for the Caribbean churches of slavery and emancipation, 1815-1906) enters a row from 1815. Context for what a before-1815 item would change. Not a reason for or against.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted du Tertre, Histoire generale des Antilles [S].
 - **Question for Mark:** Hold?
@@ -1717,7 +1784,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** AA: wanted a Jesuit or Japanese source.
 - **Question for Mark:** Hold?
@@ -1733,7 +1800,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** VI.22's story of Carranza touches it. See S-58 for the nineteenth century.
 - **Evidence (states as the passes give them):**
   - V-s. McCrie (1829; 1842 ed.), archive.org historyoftheprog00mccruoft, lines 7323-7326 (Juan Perez, Casiodoro de Reyna, Cypriano de Valera fled to Germany and Switzerland). Biblia del Oso (archive.org labibliadeloso1569, BibliaElOso): raw text did not download.
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU: hold; wanted the Biblia del Oso with Reina's Amonestacion; an Inquisition record of the Seville and Valladolid autos.
 - **Question for Mark:** Hold, or admit as a gap story?
@@ -1749,7 +1816,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none; the nearest "slave-born Christianity" in Europe.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** EU: wanted a compromisso of Our Lady of the Rosary of the Black Men, Lisbon; the Seville brotherhood's rule; a study (Lowe [S]).
 - **Question for Mark:** Hold here, or pass to the Latin America and Africa passes?
@@ -1765,8 +1832,8 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** a text search of the census finds none of Ranter, Digger, Leveller, Fifth Monarchy; Seekers appear once, in VII.4 (EU). Quakers (VII.1) begin in the 1650s.
 - **Evidence (states as the passes give them):**
   - [S]. Library holds Fox's Journal and Baxter's autobiography only. My check: the eras 8-9 Europe pass has none of these names, so EU's hand-off was not picked up.
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
+- **Library holds:** Fox's Journal and Baxter's autobiography only
+- **Library lacks:** Winstanley's Declaration from the Poor Oppressed People (1649); the Clarke Papers (the pass's wants)
 - **Recommendation:** EU: hold; hand to the era 8 pass; wanted Winstanley's Declaration from the Poor Oppressed People (1649) and the Clarke Papers.
 - **Question for Mark:** Which pass or owner takes 1640-1660?
   - (a) The era 8 owner.
@@ -1781,7 +1848,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. The Uniate rows tell the homelands only; Alaska is carried.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: Ruthenian Greek Catholics and Orthodox in Pennsylvania and Canada; Syrian Orthodox [S]; wanted parish and diocesan records; an English life of Alexis Toth [S].
 - **Question for Mark:** Hold?
@@ -1797,7 +1864,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: wanted Thwaites vols. 59-71; the 1724 Code Noir.
 - **Question for Mark:** Hold?
@@ -1812,7 +1879,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. Meets S-23.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: wanted Springplace mission records [S]; Cherokee Phoenix [S].
 - **Question for Mark:** Hold?
@@ -1828,7 +1895,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** a phrase in the New England row. S-10 is where Tennent and Davies would sit.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: Davies is held (V); wanted the Separate Baptists' records [S].
 - **Question for Mark:** Hold?
@@ -1844,7 +1911,7 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. S-56 (Alline) waits on it as an option.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
 - **Recommendation:** NA: wanted records; the 1885 History of the Presbyterian Church in the Dominion of Canada is located [S].
 - **Question for Mark:** Hold?
@@ -1857,15 +1924,16 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Passes:** NA H-8
 - **Kind:** 6 Hold
 - **Era or span:** 1899
-- **Existing row:** none. NA calls it outside its pass (the Russian pass); the era 7 passes cover 1517-1650 only, so no pass in this sweep carries it.
+- **Existing row:** none. NA calls it outside its pass (the Russian pass); the era 7 passes cover 1517-1650 only, so no pass in this sweep carries it. The Dukhobors are not told by any row in the census.
+- **Earlier ruling on this ground:** G89-46 (ME-6, 2026-11-10, ruled "all recommended"): assess each body (Dukhobors, Molokans) under Section A, then an era 9 row for what clears; ME-6's dates include the 1899 move to Canada. Admitting this candidate would bear on that ruling. Context, not a reason for or against.
 - **Evidence (states as the passes give them):**
   - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
+- **Library holds:** not stated by the pass
 - **Library lacks:** not stated by the pass
-- **Recommendation:** NA: located papersrelatingto00cana [S].
-- **Question for Mark:** Hold, or hand to the earlier Russia and Eastern Europe sweep's owner?
-  - (a) Hold.
-  - (b) Hand on.
+- **Recommendation:** NA: located papersrelatingto00cana [S]; the pass names it as a want and proposes nothing more.
+- **Question for Mark:** Name it as a want here, or hand it to the Russia owner?
+  - (a) Name it with its want and wait for a source.
+  - (b) Hand it to the earlier Russia and Eastern Europe sweep's owner.
   - **Rec.:** (a).
 
 #### S-99. Catholic Spain and Portugal at home, 1650-1906
@@ -1876,38 +1944,23 @@ Rule from Mark (project lead, 2026-12-04, via the coordinator): go with what the
 - **Existing row:** none. VII.19 names the Jesuit expulsions and the Inquisition. May be one row or lines in VII.19 and VIII.29.
 - **Evidence (states as the passes give them):**
   - V (online) for two facts. Lea, History of the Inquisition of Spain v4 (1906), archive.org historyofinquisi04leah: final dissolution 1834; a royal decree of 15 July 1834 (file line 27580). Lea was a Protestant outsider. Held: Molinos, Teresa and John of the Cross, Vieira, `mercati_raccolta-di-concordati-ita-fra-lat_1919.txt` (header not read).
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
+- **Library holds:** Molinos, Teresa and John of the Cross, Vieira, `mercati_raccolta-di-concordati-ita-fra-lat_1919.txt` (header not read)
+- **Library lacks:** an own-voice Spanish or Portuguese church text; a Spanish scholar's study (the pass's wants)
 - **Recommendation:** WN: hold; wanted an own-voice Spanish or Portuguese church text and a Spanish scholar's study.
 - **Question for Mark:** Put the want on the wants list, or treat Iberia as lines in VII.19?
   - (a) Put the want on the wants list.
   - (b) Lines in VII.19.
   - **Rec.:** (a).
 
-#### S-100. Logged but not assessed in eras 8-9 Europe
-
-- **Passes:** WN notes 5 and "Sorted without a candidate"
-- **Kind:** 6 Hold
-- **Era or span:** 1650-1906
-- **Existing row:** none.
-- **Evidence (states as the passes give them):**
-  - none opened; see the recommendation for the source wanted
-- **Library holds:** nothing named by the pass
-- **Library lacks:** not stated by the pass
-- **Recommendation:** WN: no source opened for any: the Dutch Reformed Church after 1650 (Hervormde Kerk), the Labadists (1669-1732), the Swiss Reformed churches, the Church of Ireland and Ulster Presbyterians (see S-14), the nineteenth-century Catholic congregations (Salesians and others), the Prussian Union of 1817.
-- **Question for Mark:** Log them in the Open-Gaps record, or run a pass on them?
-  - (a) Log them.
-  - (b) A further pass.
-  - **Rec.:** (a).
-
 ## 4. Overlaps between passes and how each was resolved
 
-### The Pilgrims and the Separatists (EU EU7-03, AA E7AA-2, NA NA-3, NA NA-15)
+### The Pilgrims and the Separatists (EU EU7-03, AA E7AA-2, NA NA-3, NA NA-15, and the Holland follow-up pass)
 
-The passes disagree. Both readings are set out in S-01; the merge does not drop either.
-- Reading A, a new tradition row: EU EU7-03 (Tier 1, Strong) and AA E7AA-2 (Tier 1 provisional, uniqueness doubt flagged). Both want one row for the whole line, not an England row and a Plymouth row.
-- Reading B, a search name pointing to `puritanism`: NA NA-15. NA NA-3 adds that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism, and that the era 7 pass decides the Separatist years.
-- Resolved as: one candidate (S-01) with both readings and four options. NA NA-3 stays a separate tradition (S-09) with an explicit dependency on S-01. NA NA-15's other names are S-69. The search name "Pilgrims" is wanted by every pass, so it is carried under every option.
+The passes disagree on scope. Both readings are set out in S-01; the merge does not drop either, but Mark's direction (Decision-Log 2026-12-04, "The Pilgrims: more than Plymouth Rock" and "The sweep follows the sources, and well-known names lead to them") changes the options: the Pilgrims come to the gate as the Separatist candidate EU7-03, and not as a search name pointing at the Puritanism entry.
+- The Separatist line only, Browne through Scrooby, Amsterdam and Leiden to Plymouth, to the 1640s: EU EU7-03 (Tier 1, Strong).
+- A wider row, "English Separatists and the New England Way", 1581-1691 [1691 is [S]], which also takes in the Massachusetts Bay churches and carries a change order to `puritanism`: AA E7AA-2 (Tier 1 provisional, uniqueness doubt flagged). The two are not the same row.
+- NA NA-15 proposed search names pointing to `puritanism`. That reading is recorded as NA's and has been set aside for the Pilgrims by Mark's entry. NA NA-3 adds that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism.
+- Resolved as: one candidate (S-01) with the scope split as separate options. S-09 (the Congregational churches of New England after 1650) is the neighbour under either scope, and overlaps the wider row from 1650 to 1691. NA NA-15's other names are S-69. The Holland follow-up pass (`passes/Pilgrims_in_Holland.md`) is folded into S-01 as evidence with its verification states; its line references are unverified and are not carried.
 - Also not agreed: the span (EU 1581 to the 1640s; AA 1606/1620 to 1650, with 1581-1691 as AA's own option) and Section A (see the disagreements).
 - Related items: S-34 Antinomian crisis, S-61 Roger Williams, S-53 the Jesuit at Plymouth, S-64 Eliot.
 
@@ -1932,7 +1985,7 @@ The passes disagree. Both readings are set out in S-01; the merge does not drop 
 
 ### Samuel Seabury (WN C5, NA NA-4, NA N-1)
 
-- WN gives the consecration as Aberdeen, 14 November 1784, on Dowden (V). NA reads White 1820 (V) and says White's pages place it in 1785, and marks the year [S]. The two files are not available to me, so the year is not settled here.
+- WN gives the consecration as Aberdeen, 14 November 1784, on Dowden (V). NA reads White 1820 (V) for Seabury's return to Connecticut "a few months before the Philadelphia convention" and marks the year of that return [S] (White's pages place it in 1785). These are two events, not two dates for one: the consecration and the return.
 - Three homes are possible: VII.20 (names the nonjurors), the Scottish rows (S-02) and the Episcopal Church row (S-12). Resolved as: one story, S-30, with a four-option question; the home is tied to S-02 and S-12.
 
 ### The Scottish church (WN C1, EU EU7-21, NA N-1, NA NA-2)
@@ -1959,7 +2012,7 @@ The passes disagree. Both readings are set out in S-01; the merge does not drop 
 ### Ireland (EU EU7-07, WN C2)
 
 - EU: one row for 1517-1650 covering both communities, recommended. WN: Catholic-only rows for 1650-1906, with the Church of Ireland and the Ulster Presbyterians logged, recommended. The two recommendations pull in opposite directions.
-- Resolved as: one candidate, S-14, with a single question that rules both eras together. Both passes' options are listed. The merge's lean is stated in S-14 and marked as the merge's.
+- Resolved as: one candidate, S-14, with a single question that rules both eras together. Both passes' options are listed. The merge's lean is stated in S-14 and marked as the merge's. The Church of Ireland and the Ulster Presbyterians are also named separately as S-103 (WN logged them, no source opened).
 
 ### Other overlaps the passes did not name
 
@@ -2002,47 +2055,42 @@ The passes disagree. Both readings are set out in S-01; the merge does not drop 
 - NA summary: Charlevoix (1769) and Cunninghame Graham (1901), opened online, say two friars crossed the Iguazu with Cabeza de Vaca in 1541 and that Guaira refugees went to reductions on the Acaray and the Iguazu. NA also finds no event at the Iguazu that sets the two orders against each other.
 - Resolved: the passes are not in conflict on the main point (no Franciscan-Jesuit event at the Iguazu). They differ on how much the Iguazu appears at all, because NA opened two sources AA did not. Both are kept in S-28.
 
-### D5. The year Seabury was consecrated (1784 or 1785).
-
-- WN C5: 14 November 1784 at Aberdeen (Dowden, V). NA NA-4: White's pages place it in 1785, marked [S on the year]; White also says Seabury returned "a few months before the Philadelphia convention".
-- Neither source is in `cic/texts/` (NA says the Library holds no Episcopal source; WN says nothing on Seabury). Not settled here. The V reading with a dated sentence is WN's.
-
-### D6. The New Church holdings: where the Library's texts stop.
+### D5. The New Church holdings: where the Library's texts stop.
 
 - NA summary and note N-2: the held files "stop at 1803" and nothing is held after 1815 for America; it names "the 1792 Baltimore liturgy and Hargrove's 1803 sermon". WN C9: the only Library text after 1815 is `hargrove_sermon-on-the-true-nature-of-the-resurrection-of-man_1816.txt` (11 February 1816), shelved on VII.13; it also lists the Baltimore liturgy by the file name `...baltimore1793.txt`.
 - My check: `hargrove_sermon-on-the-leading-doctrines-of-the-new-jerusalem-church_1803.txt` and the 1816 sermon are both in `cic/texts/`. The liturgy file's header gives 1792 (title page and host date), and says the OCR at line 299 reads 1793.
 - Resolved: the Library's own words run to 1816, as WN says; NA's "stop at 1803" is wrong. NA's 1792 is the header's date; WN's 1793 is the file name's.
 
-### D7. Whether 'Covenanters' is already told.
+### D6. Whether 'Covenanters' is already told.
 
 - EU EU7-21: VI.5 tells the National Covenant of 1638 and the "covenanting instinct"; the word "Covenanters" is not in any era 7 row; so the name is hidden, not the story. WN names.md #1: "Not told. VI.5 ends in 1650." WN C1 would tell the Covenanters after 1650.
 - Resolved: both are true of different years. The name is a label for 1638-1650 (EU) and a gap for 1650 on (WN). See S-70.
 
-### D8. Section A for the Separatists.
+### D7. Section A for the Separatists.
 
 - EU EU7-03: "clears", resting on the Leyden church's Seven Articles of 1618, article 1, and Robinson's statement (Bradford 1912 ed., OCR lines 5975 and 4021, V).
 - AA E7AA-2: no question by precedent, but "Neither is a creed; a confession is 'not yet assessable' from what I read" (the Scrooby covenant and the Compact).
-- Resolved: not reconciled. EU read the 1618 articles and AA did not cite them. If S-01 enters, Section A rests on EU's quotation after a page-image check.
+- Resolved: not reconciled. EU read the 1618 articles and AA did not cite them. The review opened Bradford 1912 raw (`historyofplymout01brad`): the articles stand in the editor's footnote transcription ("Seven Artikles which the Church of Leyden sent to the Counsell of England ... Anno 1618"), and article 1 reads as EU quotes it. If S-01 enters, Section A can rest on that transcription, after the page-image check the record already asks for.
 
-### D9. The Who scans (my check of `Build/Ministry/Operations/Audits/2026-11-12_who-scan-era7/`, `...era8/`, `...supplement/`, `...dedupe/`).
+### D8. The Who scans (my check of `Build/Ministry/Operations/Audits/2026-11-12_who-scan-era7/`, `...era8/`, `...supplement/`, `...dedupe/`).
 
 - EU EU7-13 (Hubmaier): "The era 7 Who scan has not been run." The Decision-Log entry "The era 7 Who scan" (2026-11-12) and `Who_Scan_Era7.md` say it was run and scored Hubmaier WHO. EA states the scan was run (2026-11-12) and relies on it.
 - EU EU7-14 (Philip Neri): recommends waiting. The scan, after its Opus check, "CONFIRMED WHO (hagiography)", moving him from LISTED.
 - AA E7AA-4 (Las Casas): the era 7 scan first lists him WANTED; its Opus check notes record "CORRECTED, becomes WHO (flag: witness-only, later)".
-- AA E7AA-12 and NA NA-14 (Marie de l'Incarnation), NA NA-14 (Serra): the era 8 scan already scores both WHO. NA says Laval is not a Who on the held evidence; the era 8 scan scores François de Laval WHO ("Own work (pastoral letters)").
+- AA E7AA-12 and NA NA-14 (Marie de l'Incarnation), NA NA-14 (Serra): the era 8 scan already scores both WHO. NA says Laval is not a Who on the held evidence ("a letter of praise only"); the era 8 scan scores François de Laval WHO on "Own work (pastoral letters)", citing a held volume NA did not list (see S-13). NA's line is superseded by the scan.
 - Not found in the scan folders by my grep: Erasmus, Bucer, Mary Ward, John Eliot, Seabury, Carroll, Egede. Roger Williams appears once as "named in the Baptists legacy" with no verdict row that I found. John Winthrop is WHO in the era 7 scan.
 - Resolved: the Who candidates S-60, S-62, S-63, S-65 and S-66 are not new; they are already scored. The merged questions keep the passes' wording and add the scan result. The record I did not read in full is the scans' tables; I read only the lines that name these people.
 
-### D10. Marie de l'Incarnation: when Laval entered Quebec (a detail in NA's evidence).
+### D9. When Laval entered Quebec (12 or 16 June 1659).
 
-- NA NA-5 evidence: tome 2's editor dates the bishop's arrival 12 June 1659 ("fit son entrée à Québec le 12 juin"). The era 8 Who scan row for Laval says "sailed Easter 1659, entered Quebec 16 June 1659 (LAV 224-228)".
-- Not settled here. It matters only if S-13 is drafted; the two dates come from two different books.
+- NA NA-5 evidence: tome 2 of Marie's letters, in the 1876 editor's words, dates the bishop's arrival 12 June 1659 ("le 12 juin"; `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt`, line 8772). The era 8 Who scan row for Laval says "sailed Easter 1659, entered Quebec 16 June 1659 (LAV 224-228)". My check of LAV, `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt` lines 224-227: "le 16 juin, il faisait son entrée dans la ville de Québec".
+- Both dates come from held books by two different editors (1876 and 1887). Not settled here. The Journal des Jesuites for June 1659 (Thwaites vol. 45, not held) would settle it. It matters only if S-13 is drafted.
 
 ## 6. Cross-cutting questions for Mark
 
 ### Q1. Do the 62 gap stories move into the census before new ones are added?
 
-The 62 gap stories live only in `cft-website/index.html` (`DATA.stories`). My check: the census file `cic-website/data/world-census.json` has the top-level keys meta, eras, riverCards, statusMeta, edges, movements, retiredLinks and retiredMovements, and no stories; the name "Cambuslang" is in the HTML and not in the census. Every pass had to read both files to avoid a duplicate. The passes found these already on the map: Walatta Petros 1622 (EA); Anne Askew 1546, Little Gidding, Boehme (EU); none for 1517-1650 in AA's region, with the nearest Montesinos 1511, Candida Xu 1680 and Joseph Vaz 1687; Benjamin Lay 1738, Gnadenhutten 1782, Nickel Mines 2006 (NA); the Cambuslang Wark 1742, the Silesian Children's Prayer Revival 1707, the Two Old Women of Barvas 1949 (WN). This record carries 11 gap-story candidates (S-48 to S-58), and S-35 and S-36 are gap stories until their rows exist.
+The 62 gap stories live only in `cft-website/index.html` (`DATA.stories`). My check: the census file `cic-website/data/world-census.json` has the top-level keys meta, eras, riverCards, statusMeta, edges, movements, retiredLinks and retiredMovements, and no top-level stories; the name "Cambuslang" is in the HTML and not in the census. The census movements do carry `documentedStories` (505 in all), so every duplicate check has to read those too: the review found one this way (Briggs, S-36). Every pass had to read both files to avoid a duplicate. The passes found these already on the map: Walatta Petros 1622 (EA); Anne Askew 1546, Little Gidding, Boehme (EU); none for 1517-1650 in AA's region, with the nearest Montesinos 1511, Candida Xu 1680 and Joseph Vaz 1687; Benjamin Lay 1738, Gnadenhutten 1782, Nickel Mines 2006 (NA); the Cambuslang Wark 1742, the Silesian Children's Prayer Revival 1707, the Two Old Women of Barvas 1949 (WN). This record carries 11 gap-story candidates (S-48 to S-58), and S-35 is a gap story until S-09 has a row. S-36 is not: the tree already tells a Briggs story on an era 10 row.
 - (a) Move or mirror the 62 into the census first, then add the new ones in one place.
 - (b) Add the new ones beside the 62 in the HTML and leave the census alone.
 - (c) Hold new gap stories until the structure is decided.
@@ -2058,11 +2106,11 @@ Recommended: (a) for S-22 and (b) for S-23, which is NA's own pairing (NA recomm
 
 ### Q3. A source pass before the rows with nothing held.
 
-The Library holds nothing for the US Catholic church (S-11), the Episcopal Church (S-12) or the Canadian church after 1653 (S-13). NA's note 1: the download queue and the wants register carry none of them. Other rows have one side only: S-05 (no Reformed text), S-14 (no Four Masters v5), S-19 (no own-voice Nordic text), S-21 (scans open but not vendored), S-01 (Bradford, Browne and Robinson not held), S-03 (no Gerhard).
-- (a) A source pass first for S-11, S-12 and S-13 (Shea, Guilday, White, Beardsley, Relations vols. 41-73), then the rows; the other wants entered in `download-queue-seed.yaml` the same way.
+The Library holds nothing for the US Catholic church (S-11) or the Episcopal Church (S-12). For the Canadian church (S-13) it holds Marie de l'Incarnation's letters to 1663 and, my check, the Quebec bishops' own letters from Laval on (`quebec-bishops_mandements-...tetu-gagnon1887.txt`), but not Relations vols. 41-73 or the later church. NA's note 1: the download queue and the wants register carry none of them. Other rows have one side only: S-05 (no Reformed text), S-14 (no Four Masters v5), S-19 (no own-voice Nordic text), S-21 (scans open but not vendored), S-01 (Bradford, Browne and Robinson not held), S-03 (no Gerhard).
+- (a) A source pass first for S-11 and S-12 (Shea, Guilday, White, Beardsley), and for the years of S-13 after Laval (Relations vols. 41-73), then the rows; the other wants entered in `download-queue-seed.yaml` the same way.
 - (b) Enter the three rows now on V-s evidence.
 - (c) Hold the three.
-Recommended: (a), as NA recommends for S-11, S-12 and S-13, and as the CLAUDE.md rule asks for proactive source acquisition.
+Recommended: (a), as NA recommends for S-11, S-12 and S-13 (the premise applies to S-13 only for the years after Laval), and as the CLAUDE.md rule asks for proactive source acquisition.
 
 ### Q4. The order rows after 1517: one set or one at a time.
 
@@ -2098,11 +2146,20 @@ Recommended: (b), flagged: any model-authored rendering needs Mark's approval of
 
 ### Q8. One batch of search names.
 
-Many items are told already and only the name is hidden. None of the names below is in `search-names.json` (34 rows, checked by AA, NA and WN): Pilgrims, Mayflower and Plymouth (S-01); Great Awakening, Second Great Awakening and Cane Ridge (S-69); Covenanters (S-70); Chaldean Catholic Church (S-71); Uzhhorod 1646 (S-72); Walatta Petros (S-73); Theophanes and the 1620 hierarchy (S-74); John of Leiden (S-76); Defenestration of Prague (S-77); Killing Times and the Disruption (carried by S-02 if it enters).
+Some items are told already and only the name is hidden. The Pilgrims are not among them: no row or story tells them, so Mark's entry ("The Pilgrims: more than Plymouth Rock") keeps them out of this batch until S-01 or a story exists. None of the names below is in `search-names.json` (34 rows, checked by AA, NA and WN): Great Awakening, Second Great Awakening and Cane Ridge (S-69); Covenanters (S-70); Chaldean Catholic Church (S-71); Uzhhorod 1646 (S-72); Walatta Petros (S-73); Theophanes and the 1620 hierarchy (S-74); John of Leiden (S-76); Defenestration of Prague (S-77); Killing Times and the Disruption (carried by S-02 if it enters).
 - (a) Add all the told names in one batch, pointing each to the row that tells it.
-- (b) Add only the names Mark raised (Pilgrims and the two Awakenings).
+- (b) Add only the names Mark raised that a row already tells (the two Awakenings).
 - (c) Hold until the search-name design is decided.
 Recommended: (a). No census copy is drafted here.
+
+### Q9. How the tree shows a named item with no source held (for the project lead).
+
+Group F names every item a pass logged, listed as untold or left as a hold, with no source opened (Mark, Decision-Log 2026-12-04: "even if something doesnt have an opens source we need to name it and let people know we dont have sources"). The open question is only where such an item appears and how. No public wording is drafted here, and nothing on the site changes until Mark rules.
+- (a) A marked placeholder on the map, at its era and river.
+- (b) A list per era on the method or data page.
+- (c) In search only, as a name that answers "not yet sourced".
+- (d) A recommendation with reasons, after the design options are drawn up.
+Recommended: (d) first, because where it appears and what it may say beyond its name (a date or place rests on a source too) are participant-facing design decisions.
 
 ## 7. Names people look for (merged, de-duplicated)
 
@@ -2110,7 +2167,7 @@ Recommended: (a). No census copy is drafted here.
 
 | Name | Row that tells it, or "not told" | Way in | Pass |
 |---|---|---|---|
-| Pilgrims; Pilgrim Fathers; Mayflower; Plymouth Colony; William Bradford; Brewster; John Robinson | not told. "Pilgrim" appears only for Bunyan's book and other pilgrims; "Plymouth" only for the Brethren and Boniface (S-01, S-09) | search names "Pilgrims", "Pilgrim Fathers". Nowhere true to land yet: no row or story tells them. Would land at S-01 (or S-09 for the years after 1650). NA NA-15 would point it to `puritanism` meanwhile, which does not tell them | AA, EU, NA |
+| Pilgrims; Pilgrim Fathers; Mayflower; Plymouth Colony; William Bradford; Brewster; John Robinson | not told. "Pilgrim" appears only for Bunyan's book and other pilgrims; "Plymouth" only for the Brethren and Boniface (S-01, S-09) | Nowhere true to land yet: no row or story tells them, and no search name is proposed ahead of one (Decision-Log 2026-12-04, "The Pilgrims: more than Plymouth Rock"). Would land at S-01, the Separatist line; S-09 is the neighbour for the years after 1650 | AA, EU, NA |
 | Robert Browne; Brownists; Separatists | not told ("English separatists" once in VI.9) (S-01) | nowhere true to land yet; S-01 would tell it | EU |
 | Scrooby; Leiden church | not told (S-01) | nowhere true to land yet; S-01 would tell it | EU, AA |
 | Puritans of New England; John Winthrop; Massachusetts Bay | `puritanism` (VI.8) names New England, the 1630 sailing and Harvard; Winthrop and the Bay church are not told | - | AA, EU, NA |
@@ -2128,7 +2185,7 @@ Recommended: (a). No census copy is drafted here.
 | George Whitefield | `the-methodist-revival` (story "Whitefield Asks for Slaves"); `the-evangelical-awakening-in-new-england` | - | NA |
 | Cambuslang Wark (1742) | map gap story "The Cambuslang Wark" | - | WN |
 | Presbyterians (American); Old Side and New Side; Log College; Scots-Irish | not told as a body; Tennents named in one phrase in "New England" (S-10) | nowhere true to land yet; S-10 would tell it | NA |
-| Charles Briggs heresy trial | not told (S-36) | - | NA |
+| Charles Briggs heresy trial | told as "The Inaugural That Went to Trial" on the era 10 row `the-mainline-century-liberal-and-neo-orthodox` (IX.35); the December 1892 hearing from the held defence is not told (S-36) | - | NA |
 | Episcopalians; Episcopal Church | not told; `restoration-georgian-church-of-england` names "the colonies" and SPG 1701 only (S-12) | nowhere true to land yet; S-12 would tell it | NA |
 | Samuel Seabury; Scottish Episcopal Church | named only in `early-american-unitarians-universalists` (NA); not told (WN) (S-30) | - | NA, WN |
 | Jamestown; Virginia 1607; Pocahontas | not told (S-47) | nowhere true to land yet; S-47 (held) would tell it | AA |
@@ -2239,7 +2296,7 @@ Recommended: (a). No census copy is drafted here.
 | Huldrych Zwingli; John Calvin; Bullinger; Beza | VI.38; VI.35; VI.2 (Bullinger and Beza named) | - | EU |
 | Menno Simons; Conrad Grebel; Michael Sattler | VI.3 | - | EU |
 | Kingdom of Muenster; John of Leiden | VI.3, story "The Kingdom at Muenster", named there as "Jan van Leiden"; "John of Leiden" needs a search name (S-76) | search name "John of Leiden" -> VI.3 story (S-76) | EU |
-| Balthasar Hubmaier | not told by name; belongs to VI.3 (S-65) | - | EU |
+| Balthasar Hubmaier | named once, in `huldrych-zwingli`, as a leader of the radical party at the Second Debate; VI.3 does not name him; no row tells him as a person (S-65) | - | EU |
 | Thomas Muentzer; Twelve Articles of Memmingen | not told (S-50) | nowhere true to land yet; S-50 would tell it | EU |
 | Peasants' War of 1525 | VI.34 (Luther's reply only) (S-50) | - | EU |
 | Desiderius Erasmus | not told in era 7; named in V.3 and V.14 (era 6) (S-59) | nowhere true to land yet; S-59 would tell him | EU |
@@ -2317,7 +2374,7 @@ Recommended: (a). No census copy is drafted here.
 | Fliedner; Wichern; the Inner Mission | VIII.9 | - | WN |
 | Spanish Inquisition after 1650; Pombal | not told by name in eras 8-9 (S-99) | - | WN |
 | Manuel Matamoros; Protestants in Spain | not told (S-58) | - | WN |
-| Labadists; Jean de Labadie | not told; no source opened (S-100) | - | WN |
+| Labadists; Jean de Labadie | not told; no source opened (S-101) | - | WN |
 | "The Mission" (a title a visitor may search for) | not told; `society-of-jesus-1650-1814` carries the reductions but not the war (S-29) | search name (a title only; nothing is stated about the film) -> the Seven Towns and the Guarani war story, S-29, once it exists; until then `society-of-jesus-1650-1814`, which carries the reductions but not the war. S-28 tells the years before | NA, AA |
 
 Rows: 209 (de-duplicated across the five names.md files; where two passes gave different readings, both are shown with the pass codes in the row or in the disagreements).
@@ -2332,7 +2389,15 @@ Rows: 209 (de-duplicated across the five names.md files; where two passes gave d
 
 **NA (eras 8-9, North America).** Shea, Beardsley, Saunders, the Western Canada history, Stimson, Hackett and Shelby, Ganson and Furlong, SPG records, the Baltimore decrees and the Carroll papers were not opened. Guilday, Hodge, Bolton and Love are V-s. Relations vols. 41-73 and Laval's papers are not held. Charlevoix vol. 2's mention of Franciscans at Antequera's execution was garbled and not carried. Era 10 rows reaching back (Social Gospel, Fundamentalism, Dispensational Prophecy Culture) were not raised. Hawaii is ruled (G89-AP14). Gookin's OCR is poor. White, Hodge and Dobrizhoffer write from inside the churches they describe.
 
-**WN (eras 8-9, Western, Southern, Northern Europe).** Australia and New Zealand not repeated. Montoya, a crown-side account of the Guarani war, a Guarani or Paraguayan scholar, and the Clement XIV bulls were not opened. Wodrow's passages were not read word for word; Story's memoir and Challoner's Garden of the Soul were not read. Missing: the Free Church Acts from 1843, Secession and Relief voices, Highland voices, Muston vol. II, Welsh-language voices after 1815, an own-voice Irish or Nordic text. The standing of Bossy, Tudur Jones, Tourn, Corish and Williams-Hogan is [S]. Logged but not assessed: the Dutch Reformed Church after 1650, the Labadists, the Swiss Reformed churches, the Church of Ireland and Ulster Presbyterians, the nineteenth-century Catholic congregations, the Prussian Union of 1817 (S-100). Kierkegaard and Grundtvig fail the Who test on held sources. Wilberforce was not split off. All online sources were opened raw in a scratchpad, not vendored.
+**WN (eras 8-9, Western, Southern, Northern Europe).** Australia and New Zealand not repeated. Montoya, a crown-side account of the Guarani war, a Guarani or Paraguayan scholar, and the Clement XIV bulls were not opened. Wodrow's passages were not read word for word; Story's memoir and Challoner's Garden of the Soul were not read. Missing: the Free Church Acts from 1843, Secession and Relief voices, Highland voices, Muston vol. II, Welsh-language voices after 1815, an own-voice Irish or Nordic text. The standing of Bossy, Tudur Jones, Tourn, Corish and Williams-Hogan is [S]. Logged but not assessed: the Dutch Reformed Church after 1650, the Labadists, the Swiss Reformed churches, the Church of Ireland and Ulster Presbyterians, the nineteenth-century Catholic congregations, the Prussian Union of 1817 (S-100 to S-105). Kierkegaard and Grundtvig fail the Who test on held sources. Wilberforce was not split off. All online sources were opened raw in a scratchpad, not vendored.
 
-**This merge.** I did not re-open any online source. I checked only: the Library file names and lines named in the disagreements, the census file's top-level keys, the cft-website marker for the stories, and the lines of the 2026-11-12 Who scans that name the people above. The Who scan tables, the Step 0 methodology and the rulings were not read in full. The five passes' summary.md files for AA and NA were written by the coordinating thread from the pass reports (their own note), and AA's and NA's `progress.md` say the pass itself could not write them; WN says the same. Where a summary differs from candidates.md I followed candidates.md.
+**This merge.** I re-opened only two online sources, Dowden (1884) and White (1820), raw, to check review finding 2; no other online source was re-opened. I checked only: the Library file names and lines named in the disagreements, the census file's top-level keys, the cft-website marker for the stories, and the lines of the 2026-11-12 Who scans that name the people above. The Who scan tables, the Step 0 methodology and the rulings were not read in full. The five passes' summary.md files for AA and NA were written by the coordinating thread from the pass reports (their own note), and AA's and NA's `progress.md` say the pass itself could not write them; WN says the same. Where a summary differs from candidates.md I followed candidates.md.
+
+**Not assessed in this sweep, earlier ruling was the reason.** Listed so each can be assessed; no assessment is invented here. Earlier ruling on this ground is named beside each, as context only.
+- Carpathian (Munkacs) Greek Catholics (EA): not assessed. Earlier ruling: merged into the Ruthenian rows by the gap sweep of 2026-11-09. EA: "stays ruled".
+- Armenians in Poland, Lviv (EA): not assessed. Earlier ruling: left out by the gap sweep of 2026-11-09. EA: "stays ruled".
+- The Mennonites and Amish (VII.32), the Hutterites (VI.32), the Moravians after 1815 (VIII.56), the Transylvanian Unitarians (VII.50), the Jesuits 1650-1814 (VII.44), the Old Believers after 1815 and the Maronites (WN): "Already ruled and not raised again". Earlier ruling: the Decision-Log entries of 2026-11-10 (WN's wording). WN gives no assessment of any of them.
+- Australia and New Zealand (WN): "not repeated". Earlier coverage: the Asia and Pacific pass of the eras 8-9 sweep (AP12, AP13; held, with one Marsden line entered at data release 34).
+- Hawai'i and the Pacific kingdoms (NA): "ruled ... It was not raised." Earlier ruling: G89-AP14, carried by VIII.7.
+- The reductions as a line in the Jesuit row (NA, WN): assessed in this record as S-28 and S-29 regardless; earlier ruling G89-1 and LA8-2.
 

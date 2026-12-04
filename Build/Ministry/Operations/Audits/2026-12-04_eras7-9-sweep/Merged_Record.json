@@ -9,12 +9,12 @@
   "WN": "eras8-9-west-north-europe"
  },
  "counts_by_kind": {
-  "Tradition": 27,
+  "Tradition": 25,
   "Story inside a tradition": 20,
   "Gap story": 11,
   "Who": 10,
   "Label or search name": 9,
-  "Hold": 23
+  "Hold (named, no source held yet)": 48
  },
  "candidates": [
   {
@@ -22,39 +22,52 @@
    "pass_ids": [
     "era7-europe:EU7-03",
     "era7-asia-americas:E7AA-2",
-    "eras8-9-north-america:NA-15 (Pilgrims search name), NA-3 (option c defers to this row)"
+    "eras8-9-north-america:NA-3 (links to this row), NA-15 (search-name reading)",
+    "passes/Pilgrims_in_Holland.md (read-only follow-up pass of 2026-12-04, no pass id)"
    ],
-   "name": "The English Separatists and the Pilgrims (Browne, Scrooby, Leiden, Plymouth)",
+   "name": "The English Separatists and the Pilgrims: the deeper story than Plymouth Rock (Browne, Scrooby, Amsterdam, Leiden, Plymouth)",
    "kind": "Tradition",
    "kind_no": 1,
    "kind_note": "1 Tradition",
    "span": "EU: c. 1581 to the 1640s. AA: 1606/1620 to 1650, with a longer option 1581-1691. The passes do not agree on the end.",
-   "row": "none. `puritanism` (VI.8, c. 1560-1660) tells the 1630 sailing and no Plymouth. `the-baptists` (VII.16) starts at Smyth's Amsterdam church of 1609. Both carry the word \"Pilgrim\" only as Bunyan's title (EU, NA). VI.9 names \"English separatists\" once (EU).",
+   "row": "none. `puritanism` (VI.8, c. 1560-1660) tells the 1630 sailing and no Plymouth. `the-baptists` (VII.16) starts at Smyth's Amsterdam church of 1609. Both carry the word \"Pilgrim\" only as Bunyan's title (EU, NA). VI.9 names \"English separatists\" once (EU). The Holland pass adds: VI.9 tells the Dutch refuge in two lines and names no Scrooby, Robinson, Leyden or Amsterdam; VII.16 tells Smyth's Amsterdam church and the Mennonite application; VI.8 says only that the Baptist entry \"is born within its separatist story\"; VI.26 tells Dort, Episcopius and Arminius with no part for Robinson (V, census).",
    "evidence": [
     "V (EU, AA, NA). Bradford, History of Plymouth Plantation, 1912 ed., archive.org historyofplymout01brad (online, not held). Scrooby church joined \"by a covenant of the Lord\" into \"a church estate, in the felowship of the Gospell\" (EU lines 2643-2645, 2753-2755; AA lines 2753-2757). \"they knew they were pilgrimes\" (EU lines 8560-8563; NA line 8563). Mayflower Compact, \"covenant and combine our selves togeather into a civill body politick\" (EU and AA lines 12387-12408).",
-    "V (EU). The Leyden church's Seven Articles of 1618, article 1: \"To the confession of fayth published in the name of the Church of England and to every artikell theerof wee do with the reformed churches wheer wee live and also els where assent wholy\" (OCR line 5975); Robinson says \"we are ready to subscribe to all and every article of faith\" of the Dutch Reformed Church (line 4021). EU says Section A clears. AA, reading the same volume, says neither the covenant nor the Compact is a creed and a confession is \"not yet assessable\".",
-    "V (AA). Bradford lines 2765-2767 on John Smith: \"afterwards falling into some errours in the Low Countries... buried themselves, and their names\". Editor's note lines 8498-8520 quotes Winslow's report of Robinson's farewell (Winslow's report, not Robinson's own text).",
+    "V (EU). The Leyden church's Seven Articles of 1618, article 1, as the 1912 editor transcribes them in a footnote: \"To the confession of fayth published in the name of the Church of England and to every artikell theerof wee do with the reformed churches wheer wee live and also els where assent wholy\" (OCR line 5975); Robinson says \"we are ready to subscribe to all and every article of faith\" of the Dutch Reformed Church (line 4021). EU says Section A clears. AA, reading the same volume, says neither the covenant nor the Compact is a creed and a confession is \"not yet assessable\".",
+    "V (AA). Bradford lines 2765-2767 on John Smith: \"afterwards falling into some errours in the Low Countries... buried themselves, and their names\" (the scan has a gap at \"Low ... ther\"; the words \"Countries\" and \"falling into some errours\" are restored from context by the pass). Editor's note lines 8498-8520 quotes Winslow's report of Robinson's farewell (Winslow's report, not Robinson's own text).",
     "V (EU). Browne, A Treatise of Reformation without Tarying for Anie (Middelburg 1582), 1903 reprint, archive.org atreatisereform00socigoog, line 756. V-s: the editor says Browne's company went to Middelburg in autumn 1581 and a proclamation of June 1583 ordered the books destroyed (lines 225-250). V-s: editor's note on Smyth (lines 2784-2806).",
     "V (EU, Library). `smyth_works-v2_whitley1915.txt` line 2737: opponents \"account vs Brownists, Schismaticks, Heretiques, Traytors\".",
     "V-s (NA). Walker 1897 (Library): \"Pilgrims and Puritans alike\" left England over the politics of religion, not its substance.",
-    "[S]. Mourt's Relation (archive.org journalplymouth_images exists, V-s); Winslow; Robinson's works; Barrow, Greenwood, Johnson, Ainsworth."
+    "[S]. Mourt's Relation (archive.org journalplymouth_images exists, V-s); Winslow; Robinson's works; Barrow, Greenwood, Johnson, Ainsworth. (The Holland pass has since opened Winslow and Robinson online; see below.)",
+    "SOURCE OF THE FOLLOWING: `passes/Pilgrims_in_Holland.md`, a read-only pass of 2026-12-04 on Mark's question \"what about the dutch experience\". Its states are carried unchanged: V = opened raw and confirmed; V-s = a study's or editor's report of something it did not see; [S] = unopened. Where a document is printed in translation inside a study, it marks V and says \"printed in translation; Dutch original not seen\". It opened online (none held): Bradford 1912 vols. 1 and 2, Robinson's Works vols. 1 and 3 (Ashton 1851), Winslow's Hypocrisie Unmasked (1646), Dexter's The England and Holland of the Pilgrims (1905); and read the held Smyth file. LINE REFERENCES FROM THAT FILE ARE NOT CARRIED HERE: its author says final line references were only spot-checked, so they are to be reread before use and no line number from it is verified.",
+    "Amsterdam (that pass, section b). The Scrooby people went to the Low Countries in 1607-1608 and lived at Amsterdam \"about a year\" (Bradford; V). Robinson and others then judged it best to remove, because Smyth's company had fallen into contention with the church already there and the older church's own flames were likely to break out (Bradford; V). The editor says that older church was Francis Johnson's (begun 1592 in London, at Amsterdam from 1597) and that it divided in December 1610, Ainsworth taking one party and the meeting house (V-s). Smyth's congregation reached Amsterdam in August 1608 and was excommunicated before March 1609; the Library's Smyth file prints its Latin application to the Waterlander Mennonites, 15 men and 17 women by name (V; the original, in the Amsterdam Mennonite archive, not seen). Not agreed: Ashton says Robinson's church united with the Amsterdam church; Bradford says they left before being \"engaged\"; the pass gives Bradford first and says the two do not say the same.",
+    "Leyden (that pass, section c). The request of February 1609 for Robinson and about a hundred persons to live in Leyden \"in carrying on their trades, without being a burden\", and the burgomasters' reply of 12 February 1609: \"they refuse no honest persons free ingress ... provided that such persons behave themselves, and submit to the laws and ordinances\" (V, printed in translation by the 1912 editor and by Dexter; Dutch original not seen; the entry is undated and unsigned and its date is fixed by its place in the register). Trades: Bradford says they \"fell to shuch trades and imployments as they best could\"; Dexter's tally of Dutch records gives 57 occupations among the persons he counts, the largest groups say-weavers (22) and wool combers (8) (V-s, a tally of records the pass did not see); the editor adds Bradford as \"fustian maker\" in 1613, Cushman a wool carder in 1617 and Winslow a printer in 1618 (V-s). That the Dutch trusted them for credit and work is Bradford's report; the pass found no Dutch baker, guild or merchant record of it. The magistrates' \"twelve years\" testimony rests on Bradford alone.",
+    "Robinson and the Dutch churches (that pass, section d). Robinson's 1619 Apology: \"we are ready to subscribe to all and every article of faith\" of the Dutch churches, naming one difference (V). He calls them \"the true churches of Jesus Christ\" and writes of practising communion with them (V). Winslow in 1646 says the Leyden church \"made no Schisme or separation from the Reformed Churches\"; both statements were written to answer a charge of schism and the pass says to read them so (V). The Episcopius debate rests on Bradford and Winslow only; Bradford's editor and Dexter both say so (V-s). Dexter prints a certificate of the Leyden professor Antonius Walaeus dated 25 May 1628, which speaks of \"Rubbensonus, pastor of the English church here which is called the Brownists'\" and of the separation between that congregation and the other English congregations (V, printed in translation; original not seen). Robinson died in March 1625 (Bradford, with a letter he prints; V); a church-wardens' register entry of nine florins is quoted by Ashton from Sumner (V-s).",
+    "The press (that pass, section c). The 1912 editor says Brewster and Thomas Brewer printed books banned in England and quotes the English ambassador Carleton calling Brewster \"a Brownist, who hath been for some years an inhabitant and printer at Leyden\" (V-s for the letters). Dexter prints Carleton's letters in English from State Papers and they say Brewer was held in the university prison (V, originals not seen). Dexter's reading, that the Dutch went as far as they dared against King James and then, for political reasons, sent Brewer to England in December at Carleton's request, is his own (V-s).",
+    "Why they left (that pass, section e). Bradford's four reasons, in his own words (V): (1) the hardness of the place, so that few would come to them and fewer would stay; (2) old age creeping on, with the danger of scattering or sinking under burdens; (3) their children drawn off by \"the great licentiousnes of youth in that countrie\", some becoming soldiers or going to sea; (4) \"a great hope, and inward zeall\" of laying a foundation for spreading the gospel \"in those remote parts of the world\". Bradford also names the end of the Twelve Years' Truce (V). Winslow in 1646 adds two reasons not in Bradford's four: the fear of losing \"our language, and our name of English\", and how little good they did \"in reforming the Sabbath\" among the Dutch (V). Dutch offers: Bradford says only that \"some Dutchmen made them faire offers\"; Winslow says offers of Zealand or Hudson's River (V); \"nominal freightage\" is Ashton's detail alone (V-s).",
+    "Who stayed (that pass, section f). The younger and stronger part went first; the pastor stayed with the greater number and the elder, Brewster, went with the first party (Winslow; Bradford; V). Robinson never came: Bradford records his death (V). The editor's estimate that the church of about three hundred in 1620 sent less than half is his own (V-s); Dexter's counts of 298 and 473 are not checked against Dutch registers (V-s). Bradford's Book II says two companies came from Leyden to Plymouth, the later arriving in May 1630 (V). The editor says another part of the congregation joined the Amsterdam church under Ainsworth and Canne (V-s, citing Dexter). Not agreed: the editor has Robinson's widow at Plymouth in 1630; Dexter has her in Leyden until at least 1640; the pass could not settle it. Those who stayed were absorbed into the Dutch population (V-s, a note of 1859).",
+    "What that pass could not find (its section g). Any Dutch-language source or Dutch record: it opened none and found no Leyden consistory, classis or church-council record about the English church; the Dutch rhyme Robinson names and the Delfshaven local memory Winslow names, as texts; Orlers's 1614 city history, not opened [S]; the first reason of the 1617 Virginia letter, whose OCR is missing; the Episcopius debate in any source outside Bradford and Winslow. Every Dutch-side document it carries (the 1609 reply, the 1628 certificate, Hoornbeeck's Latin sentence of 1658, the Carleton letters) sits inside an English-language book.",
+    "Texts wanted (that pass, section h). Read online and recommended for vendoring: Bradford vols. 1 and 2 (`historyofplymout01brad`, `historyofplymout02brad`); Robinson's Works vols. 1 and 3, with vol. 2 for the Justification (`worksofjohnrobin01robi`, `worksofjohnrobin03robi`, `worksofjohnrobin02robi`); Winslow (`hypocrisieunmask00wins`, only the Holland pages matter); Dexter (`englandhollandof00dext`). Listed but not opened [S]: Sumner (`memoirspilgrims00sumngoog`), Young's Chronicles (`chroniclesofpilg1602youn`), Orlers (`gri_33125008259638`), Hoornbeeck (`johannishoornbe00hoorgoog`), Mourt's Relation, and \"Three unknown documents concerning the Pilgrim Fathers in Holland\" (`bwb_T5-AFU-889`), which the pass says is worth opening first. Not found online: Kist's 1848 article and any Dutch consistory or classis records, a want for someone with access to Dutch archives."
    ],
    "readings": [
-    "READING A, new tradition row. EU EU7-03 and AA E7AA-2 both propose one row for the whole line, so the Pilgrims are not split by place (Mark's Jesuit rule). EU rates it Tier 1, Strong; AA rates it Tier 1 provisional, with a uniqueness doubt: the Pilgrims left the Church of England, most Puritans did not.",
-    "READING B, a search name, not a row. NA NA-15 adds \"Pilgrims\", \"Pilgrim Fathers\", \"Mayflower\", \"Plymouth Colony\" as search names pointing to `puritanism`, and to the Congregational row (S-09) once entered. NA NA-3 says that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism; the Scrooby and Leiden years belong to the era 7 pass, which decides."
+    "Mark's direction (Decision-Log, 2026-12-04, \"The Pilgrims: more than Plymouth Rock\"): \"for the pilgrims, there is a deeper story than plimith rock, and the beginings of new england\". The entry says the Pilgrims come to the gate as the Separatist candidate of the era 7 Europe pass (EU7-03), \"the line from Robert Browne's separation of 1581 to 1582, through the Scrooby church and the Leiden years, to Plymouth\", and \"do not come as a search name pointing at the Puritanism entry\". It adds that the Library holds none of the line's main texts and that Bradford, Robinson and Browne go on the wanted list before any entry is drafted. Nothing is ruled; the candidate is Mark's to admit. The entry \"The sweep follows the sources, and well-known names lead to them\" (same date) adds: where no entry or story yet tells the thing, \"the name waits on Mark's ruling on the candidate that would tell it\". So no search name for the Pilgrims is proposed here ahead of a row or story.",
+    "Scope split between the two passes that read the era 7 sources. EU EU7-03 proposes one row for the Separatist line only, Browne to Plymouth, to the 1640s, and leaves the Massachusetts colony's life after Plymouth to the North America pass. AA E7AA-2 (\"The New England Way and the Pilgrims\") proposes a wider row, \"English Separatists and the New England Way\", 1581-1691 [1691 is [S]], which would take in the Massachusetts Bay churches too, with a change order to `puritanism` to keep England and drop no text. EU rates the line Tier 1, Strong; AA rates it Tier 1 provisional with a uniqueness doubt: the Pilgrims left the Church of England, most Puritans did not. S-09 (the Congregational churches of New England after 1650) is the neighbour under either scope.",
+    "NA NA-15 proposed \"Pilgrims\", \"Pilgrim Fathers\", \"Mayflower\" and \"Plymouth Colony\" as search names pointing to `puritanism` and later to S-09. Mark's entry has set that reading aside for the Pilgrims. It stays in the record as NA's reading only. NA NA-3 says that after 1650 the Pilgrims' churches are not distinct from New England Congregationalism; the Scrooby and Leiden years belong to the era 7 pass, which decides."
    ],
-   "source_limits": null,
-   "library_holds": "smyth_works-v2_whitley1915, cambridge-synod_cambridge-platform-1648-and-confession-1680_1850, winthrop_journal-v1_hosmer1908, young-alexander_chronicles-of-the-first-planters-1623-1636_1846, hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850, Shepard, Perkins, Ames, Admonition tracts.",
-   "library_lacks": "William Bradford (the only bradford file in cic/texts/ is John Bradford the Marian martyr), Browne, Robinson, Barrow, Greenwood, Johnson, Ainsworth, Mourt's Relation, Winslow; any Wampanoag-side source (AA).",
-   "recommendation": "The two passes that read Bradford for the era 7 years (EU, AA) recommend one row. NA recommends the search name now and leaves the Separatist years to the era 7 pass. The passes do not disagree on the search name: all want it.",
-   "question": "Are the Pilgrims a new tradition row, or a search name that points into Puritanism and the Congregational row?",
+   "source_limits": "The Library holds none of the line's main texts; every quotation above is from an online copy and needs a page-image check before use. Nearly all witnesses are English-language reporters and members of the Leyden church itself; there is no Wampanoag voice and no Dutch-language source. The Holland pass's line references are unverified.",
+   "library_holds": "smyth_works-v2_whitley1915, cambridge-synod_cambridge-platform-1648-and-confession-1680_1850, winthrop_journal-v1_hosmer1908, young-alexander_chronicles-of-the-first-planters-1623-1636_1846, hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850, Shepard, Perkins, Ames, Admonition tracts",
+   "library_lacks": "William Bradford (the only bradford file in cic/texts/ is John Bradford the Marian martyr), Browne, Robinson, Barrow, Greenwood, Johnson, Ainsworth, Mourt's Relation, Winslow; any Wampanoag-side source (AA)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
+   "recommendation": "The two era 7 passes that read Bradford (EU, AA) both want a row, and Mark's entry frames the candidate as the Separatist line (EU7-03). They differ on scope: EU the Separatist line only, AA a wider row with the New England Way to 1691. NA recommends leaving the Separatist years to the era 7 pass.",
+   "question": "Do the Pilgrims get a row, and how wide: the Separatist line alone, or the line with the Massachusetts Bay churches to 1691?",
    "options": [
-    "(a) One row for the whole Separatist line, Browne to Plymouth, with the search names (EU a; AA a; end date still to be fixed).",
-    "(b) Two rows, split at the Atlantic: England and the Netherlands here, the colony inside S-09 (EU b).",
-    "(c) A story or named line inside Puritanism (EU c; AA b and c).",
-    "(d) Search name only, pointing to `puritanism` now and to S-09 later (NA-15; NA-3 a)."
+    "(a) One row for the Separatist line only, from Browne (1581-82) through Scrooby, Amsterdam and Leiden to Plymouth, to the 1640s, with the Bay churches left in `puritanism` and S-09 (EU EU7-03 a; end date still to be fixed). S-09 is then the neighbour that starts where this row ends.",
+    "(b) A wider row, \"English Separatists and the New England Way\", 1581-1691, taking in the Massachusetts Bay churches, with a change order to `puritanism` (AA E7AA-2 a). S-09 is the neighbour either way, but here it and this row overlap from 1650 to 1691 [1691 is [S]]; one of the two would have to be trimmed.",
+    "(c) Two rows split at the Atlantic: England and the Netherlands here, the colony inside S-09 (EU EU7-03 b).",
+    "(d) A story or named line inside Puritanism, VI.8 (EU EU7-03 c; AA E7AA-2 b and c)."
    ],
-   "recommended_option": "(a), with the search names added in any case. Reason: two passes read the era 7 sources and agree; NA-3 itself defers to the era 7 pass. This is the merge's lean, not a settled reading; Mark rules."
+   "recommended_option": "(a), the merge's lean, because Mark's entry names the Separatist line as the candidate; the wider row (b) answers his words \"the beginings of new england\" and is his to choose. No search name is offered for the Pilgrims until a row or story exists."
   },
   {
    "id": "S-02",
@@ -77,8 +90,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Acts to 1842, Wodrow v3, Boston, Rutherford, Story, the Westminster standards (file name only, not opened by WN).",
-   "library_lacks": "the Free Church's own Acts from 1843; Secession, Relief and United Presbyterian voices; Highland and Gaelic evangelical voices; the Church of Scotland after 1843; a scholar's study. WN says Open-Gaps 135's \"Library texts stop at 1654\" is out of date.",
+   "library_holds": "the Acts to 1842, Wodrow v3, Boston, Rutherford, Story, the Westminster standards (file name only, not opened by WN)",
+   "library_lacks": "the Free Church's own Acts from 1843; Secession, Relief and United Presbyterian voices; Highland and Gaelic evangelical voices; the Church of Scotland after 1843; a scholar's study. WN says Open-Gaps 135's \"Library texts stop at 1654\" is out of date",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: enter as two rows by change order, Tier 1 proposed, and say plainly that 1843-1906 rests on two opened online books until the Free Church Acts are added.",
    "question": "Is the Disruption of 1843 told inside the church row, or as its own Free Church row?",
    "options": [
@@ -107,8 +122,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Concord, Arndt, Luther works, Melanchthon, Spener and Francke.",
-   "library_lacks": "Gerhard, Chemnitz, Paul Gerhardt, any parish or household source of 1618-1648.",
+   "library_holds": "the Concord, Arndt, Luther works, Melanchthon, Spener and Francke",
+   "library_lacks": "Gerhard, Chemnitz, Paul Gerhardt, any parish or household source of 1618-1648",
+   "earlier_ruling_on_this_ground": "G89-8 (a): the Coptic row begins in era 7 by Mark's leave, the precedent for a row that crosses the 1650 line. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a successor row to VI.1 by change order, Tier 2 provisional (1 if Gerhard or hymn and chronicle sources are vendored), with the Peace of Westphalia (S-48) inside it.",
    "question": "Does German Lutheranism's missing century run to 1650 or to 1675?",
    "options": [
@@ -116,7 +133,7 @@
     "(b) A row to 1650 only; 1650-1675 logged for the era 8 owner.",
     "(c) Hold."
    ],
-   "recommended_option": "(b), EU's reason: the 1650 line is Mark's own rule (the Coptic row needed his leave)."
+   "recommended_option": "(b), EU's reason: the era line at 1650; crossing it needs Mark's leave, as the Coptic row's did."
   },
   {
    "id": "S-04",
@@ -136,8 +153,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Torda diet volume; Ferencz; Kereszteny Magveto (Unitarian side).",
-   "library_lacks": "a Hungarian Reformed or Lutheran confession (Debrecen 1567 wanted); Bauhofer (cited by the era 8 row, not vendored); material on Debrecen or the Vizsoly Bible.",
+   "library_holds": "the Torda diet volume; Ferencz; Kereszteny Magveto (Unitarian side)",
+   "library_lacks": "a Hungarian Reformed or Lutheran confession (Debrecen 1567 wanted); Bauhofer (cited by the era 8 row, not vendored); material on Debrecen or the Vizsoly Bible",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: an era 7 row ending where the era 8 row starts; ask for a Hungarian-language source before drafting. Section A not yet assessable. Tier 2, rising to 1.",
    "question": "How should Hungary's Reformation enter?",
    "options": [
@@ -165,8 +184,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Lubieniecki, Przypkowski, Racovian Catechism, Beza and Calvin letters on Servetus and Blandrata; Theiner, Vetera Monumenta Poloniae et Lithuaniae vols. 3-4 (not opened).",
-   "library_lacks": "any Reformed or Lutheran church's own text from Poland; the Consensus of Sandomir; Krasinski.",
+   "library_holds": "Lubieniecki, Przypkowski, Racovian Catechism, Beza and Calvin letters on Servetus and Blandrata; Theiner, Vetera Monumenta Poloniae et Lithuaniae vols. 3-4 (not opened)",
+   "library_lacks": "any Reformed or Lutheran church's own text from Poland; the Consensus of Sandomir; Krasinski",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: hold for a Reformed-side source, then propose an era 7 row. Section A not yet assessable. Tier 2.",
    "question": "Should the Polish Reformation enter before a Reformed-side source is held?",
    "options": [
@@ -194,8 +215,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the 1638 constitutions (mapped to VI.22); Motolinia and Sahagun (mapped to VI.13d).",
-   "library_lacks": "a Capuchin narrative source in a modern language; Wadding's Annales; a Franciscan voice of the 1530s.",
+   "library_holds": "the 1638 constitutions (mapped to VI.22); Motolinia and Sahagun (mapped to VI.13d)",
+   "library_lacks": "a Capuchin narrative source in a modern language; Wadding's Annales; a Franciscan voice of the 1530s",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a successor row, 1517-1650, with the missions kept in their own rows and linked. Tier 2 provisional. (EU also says, in its kind note, that the missions \"belong inside this line\"; the two sentences pull apart. See the Franciscans and Dominicans overlap.)",
    "question": "Do the order rows after 1517 come in as one set or one at a time?",
    "options": [
@@ -225,8 +248,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Las Casas (Historia and Brevissima relacion), Aquinas, Pallavicino and Sarpi on Trent.",
-   "library_lacks": "Vitoria's own text, Soto, Cano, a Dominican source of the era.",
+   "library_holds": "Las Casas (Historia and Brevissima relacion), Aquinas, Pallavicino and Sarpi on Trent",
+   "library_lacks": "Vitoria's own text, Soto, Cano, a Dominican source of the era",
+   "earlier_ruling_on_this_ground": "G89-8 (a): the Coptic row begins in era 7 by Mark's leave; EU matched its 1517 start to that. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter once, after Mark rules on the 1300-1517 stretch (as he ruled on the Coptic row). Las Casas (S-60) is linked, not split.",
    "question": "Where does the Dominican row start?",
    "options": [
@@ -234,7 +259,7 @@
     "(b) 1300, filling the whole gap in one change order.",
     "(c) Hold."
    ],
-   "recommended_option": "(a), matching the Coptic ruling. See cross-cutting question 4."
+   "recommended_option": "(a), EU's reason: 1517 is inside the pass's window; the 1300-1517 stretch is an era 6 question outside it. See cross-cutting question 4."
   },
   {
    "id": "S-08",
@@ -246,7 +271,7 @@
    "kind_no": 1,
    "kind_note": "1 Tradition",
    "span": "1510-1650, running on to the Ceylon and Madurai rows of era 8",
-   "row": "none in any era. The 2026-11-10 sweep ruled for a Ceylon row from 1658 only (G89-28, option a); this is the era 7 half that ruling did not cover. Catholics of Dutch Ceylon (from 1658).",
+   "row": "none in any era. Nearest row: Catholics of Dutch Ceylon (from 1658). AA notes the 1650-1815 half of South Asian Latin Catholicism is unclaimed.",
    "evidence": [
     "V. Coleridge, Life and Letters of St Francis Xavier v1 (1872), `francis-xavier_life-and-letters-v1_coleridge1872.txt` lines 9190-9240, 9302-9307 (Paravas; about twenty thousand baptized, on a footnote citing Bartoli), 9560-9575 (Tuticorin letter, dated 1543 by the editor). A Jesuit biographer's account.",
     "V (contents by file header only, not read). `francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt`, `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`, `baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt`.",
@@ -254,16 +279,18 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the files above. lacks: Nobili's writings, Goa council acts, any Paravar-written source, Barros's Decadas and Couto.",
-   "library_lacks": null,
+   "library_holds": "`francis-xavier_life-and-letters-v1_coleridge1872.txt`; `francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt`; `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`; `baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt`",
+   "library_lacks": "Nobili's writings, Goa council acts, any Paravar-written source, Barros's Decadas and Couto",
+   "earlier_ruling_on_this_ground": "G89-28 (2026-11-10, option a): a Ceylon row from 1658 only. Admitting this candidate would give that row an era 7 predecessor and would bear on its 1658 start. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "AA: hold the row until a Goa or Tamil primary is read. Section A by precedent; Tier 2 as read. Almost all witnesses are Jesuit or Dutch.",
-   "question": "Is Latin South Asian Catholicism told once from 1510, which reopens the Ceylon-only ruling?",
+   "question": "Is Latin South Asian Catholicism told as one row from 1510, now or after a Goa or Tamil primary is read?",
    "options": [
-    "(a) One wider row, 1510-1650, as a precursor.",
-    "(b) Keep the ruling; this waits for sources.",
+    "(a) One wider row, 1510-1650, now, flagged as one-lensed (Jesuit and Dutch witnesses).",
+    "(b) Hold the row until a Goa or Tamil primary is read (AA's recommendation).",
     "(c) A Paravar-coast story only."
    ],
-   "recommended_option": "(b), because only one lens is read."
+   "recommended_option": "(b), AA's reason: only one lens is read."
   },
   {
    "id": "S-09",
@@ -277,7 +304,7 @@
    "kind_no": 1,
    "kind_note": "1 Tradition",
    "span": "1650 (or 1648) to 1833 (disestablishment in Massachusetts, [S])",
-   "row": "`puritanism` (to c. 1660), `the-evangelical-awakening-in-new-england` (1734 to c. 1760), early Unitarian rows (1770s on). Nothing tells the churches themselves 1650-1734 or 1760-1833. Depends on S-01: if S-01 enters, this row must start where it ends.",
+   "row": "`puritanism` (to c. 1660), `the-evangelical-awakening-in-new-england` (1734 to c. 1760), early Unitarian rows (1770s on). Nothing tells the churches themselves 1650-1734 or 1760-1833. S-01 is the neighbour under either of its scopes: if S-01 enters, this row must start where it ends.",
    "evidence": [
     "V. `cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt` lines 63-116 and 1943-2049 (Cambridge Synod 1648; Boston Synod 1680). Section A clears on this.",
     "V-s. Walker, Some Aspects of the Religious Life of New England (1897), Library, lines 205-255 and 2136-2230 (the Half-way Covenant).",
@@ -285,13 +312,15 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Platform and Confession, Walker, Edwards (many works), Chauncy, Whitefield, Mayhew's sermons, Winthrop v1.",
-   "library_lacks": "the 1662 Synod's text; Mather's Magnalia and Wonders; Sewall's diary; the Saybrook Platform; Stiles, Dwight; the disestablishment acts.",
+   "library_holds": "the Platform and Confession, Walker, Edwards (many works), Chauncy, Whitefield, Mayhew's sermons, Winthrop v1",
+   "library_lacks": "the 1662 Synod's text; Mather's Magnalia and Wonders; Sewall's diary; the Saybrook Platform; Stiles, Dwight; the disestablishment acts",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: enter, Tier 1, 1650-1833, with the Pilgrims' church told inside it for its years after 1650.",
    "question": "Do the Pilgrims get a row of their own?",
    "options": [
-    "(a) No: told inside this row and Puritanism, \"Pilgrims\" a search name.",
-    "(b) Yes: a Separatist row 1606-1691 as a branch of Puritanism, on the era 7 pass's finding.",
+    "(a) No: the Pilgrims' years after 1650 are told inside this row and Puritanism; the Separatist years belong to S-01.",
+    "(b) Yes: a Separatist row 1606-1691 as a branch of Puritanism, on the era 7 pass's finding (see S-01, scope (b)).",
     "(c) No row now; the era 7 pass decides."
    ],
    "recommended_option": "(c), NA's reason: the Separatist years are the distinct story; after 1650 they are not. See S-01."
@@ -314,9 +343,11 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Tennent 1744, Davies, Briggs 1893, the 1881 Review. lacks: the Adopting Act's text; Synod minutes; the Old and New School split of 1837; Cumberland Presbyterians; Scots-Irish voices.",
-   "library_lacks": null,
-   "recommendation": "NA: enter, Tier 1; Briggs (S-36) then becomes a documented story. Section A clears on the Westminster Confession, by precedent.",
+   "library_holds": "Tennent 1744, Davies, Briggs 1893, the 1881 Review",
+   "library_lacks": "the Adopting Act's text; Synod minutes; the Old and New School split of 1837; Cumberland Presbyterians; Scots-Irish voices",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
+   "recommendation": "NA: enter, Tier 1. NA expected Briggs (S-36) to become its documented story; the tree already tells a Briggs story (see S-36). Section A clears on the Westminster Confession, by precedent.",
    "question": "One American Presbyterian row or two?",
    "options": [
     "(a) One row, c. 1705-1906, linked to the Scottish church row.",
@@ -343,8 +374,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing (NA checked file names and searched for \"John Carroll\", \"Council of Baltimore\", \"Americanism\"). lacks: Carroll's letters, Shea, Guilday, council decrees, any immigrant voice.",
-   "library_lacks": null,
+   "library_holds": "nothing (NA checked file names and searched for \"John Carroll\", \"Council of Baltimore\", \"Americanism\")",
+   "library_lacks": "Carroll's letters, Shea, Guilday, council decrees, any immigrant voice",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: enter, Tier 1, but source first. Section A by precedent.",
    "question": "Where does the American Catholic church start?",
    "options": [
@@ -372,8 +405,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "`church-of-england_book-of-common-prayer_oxford1706.txt`, `kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt`, Wesley and Whitefield. lacks: every Episcopal source (White, Seabury, Convention journals, SPG).",
-   "library_lacks": null,
+   "library_holds": "`church-of-england_book-of-common-prayer_oxford1706.txt`; `kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt`; Wesley and Whitefield",
+   "library_lacks": "every Episcopal source (White, Seabury, Convention journals, SPG)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: enter, Tier 1; hold the Library until sourced; the Scottish link is flagged for the S-02 decision.",
    "question": "One row or two for Anglicans in America?",
    "options": [
@@ -397,13 +432,16 @@
    "evidence": [
     "V. `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt` lines 8766-8773 (Mgr de Laval entered Quebec \"le 12 juin\" 1659) and 14040-14075 (the earthquake of 1663 as Marie told it).",
     "V (header). `jesuit-relations_thwaites-v40-fra-eng_1896-1901.txt` (1653). The Library holds vols. 1-40 only.",
-    "[S]. Western Canada history (archive.org historyofcatholi0002reva); Stimson (historyofseparat00stim)."
+    "[S]. Western Canada history (archive.org historyofcatholi0002reva); Stimson (historyofseparat00stim).",
+    "V (my check, not in NA's pass). `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt`, lines 224-227: the life sketch dates Laval's entry into Quebec 16 June 1659 (\"le 16 juin, il faisait son entrée dans la ville de Québec\"). The volume holds the Quebec bishops' mandements from Laval on. The era 8 Who scan cites it as LAV and scores Laval WHO on \"Own work (pastoral letters)\"."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Relations to 1653; Marie's two volumes. lacks: Relations vols. 41-73; Laval's papers; the Quebec Act; the Conquest-era and nineteenth-century church; the Acadians.",
-   "library_lacks": null,
-   "recommendation": "NA: enter, Tier 1, after a source pass for 1654-1760.",
+   "library_holds": "the Relations to 1653; Marie's two volumes; `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt` (my check: the Quebec bishops' letters from Laval on, with a life sketch of Laval; the era 8 Who scan cites it as LAV; NA's pass did not list it)",
+   "library_lacks": "Relations vols. 41-73; Laval's papers (NA's wording; my check: the Têtu-Gagnon volume holds his letters, see the holds line and the disagreements); the Quebec Act; the Conquest-era and nineteenth-century church; the Acadians",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
+   "recommendation": "NA: enter, Tier 1, after a source pass for 1654-1760. My check: a held own-voice source for Laval exists, so the source pass is for the years after him.",
    "question": "Where does the Canadian row start?",
    "options": [
     "(a) 1650, where New France ends.",
@@ -433,8 +471,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Four Masters v3, Annals of Ulster v1, Stokes's Irish saints, the Thurles decrees (unshelved). lacks: Four Masters v5 and v6, Ussher, Irish Catholic sources of the age before 1850, Church of Ireland visitation records, Maynooth, O'Connell, the Famine.",
-   "library_lacks": null,
+   "library_holds": "Four Masters v3, Annals of Ulster v1, Stokes's Irish saints, the Thurles decrees (unshelved)",
+   "library_lacks": "Four Masters v5 and v6, Ussher, Irish Catholic sources of the age before 1850, Church of Ireland visitation records, Maynooth, O'Connell, the Famine",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: one row, once Four Masters v5 and an Irish Catholic source are vendored (Tier 2 provisional). WN: Catholic-only rows, after one Irish scholar's study is opened (Tier 1 proposed on that condition). The two passes recommend different cuts.",
    "question": "How is Ireland cut: one entry per era for both communities, or Catholic rows with the other two strands logged?",
    "options": [
@@ -461,8 +501,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "those files, `challoner_garden-of-the-soul_1755.txt` (header not read). lacks: own voice for 1684-1818; the Gordon riots; the Relief Acts; Welsh Catholics; a study (Bossy [S]).",
-   "library_lacks": null,
+   "library_holds": "`wiseman_appeal-to-the-english-people-catholic-hierarchy_1850.txt`; `challoner_memoirs-of-missionary-priests_pollen1924.txt`; `dodd_church-history-of-england` v5; `milner_end-of-religious-controversy-part2_1818.txt`; `challoner_garden-of-the-soul_1755.txt` (header not read)",
+   "library_lacks": "own voice for 1684-1818; the Gordon riots; the Relief Acts; Welsh Catholics; a study (Bossy [S])",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: enter as two rows by change order, \"continued as\" from VI.7. Tier 1 proposed.",
    "question": "Should VIII.29's shelved Wiseman text move to the new row?",
    "options": [
@@ -478,9 +520,9 @@
     "eras8-9-west-north-europe:C3"
    ],
    "name": "German liberal Protestant theology, Schleiermacher to Harnack, 1799-1906",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (a movement outside church bodies; four marks needed)",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (WN proposed it as a tradition, a movement outside church bodies; the four marks are not yet met: only the 1799 beginning is V, the other three are [S])",
    "span": "1799-1906 (one era 9 row)",
    "row": "IX.35 (era 10, \"The Mainline Century\", c. 1900-1990) names Schleiermacher only as reach-back. VIII.30 is English and American. WN's search of eras 6-9 for Schleiermacher, Ritschl, Harnack and \"historical-critical\" found nothing.",
    "evidence": [
@@ -489,16 +531,24 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the Harnack files (staged on IX.35). lacks: Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey.",
-   "library_lacks": null,
+   "library_holds": "the Harnack files (staged on IX.35)",
+   "library_lacks": "Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "tradition (WN's proposal; the tradition test is not yet met)",
+    "where_it_would_sit": "an era 9 row, beyond-floor register (WN); IX.35 (era 10) names Schleiermacher only as reach-back",
+    "how_far_the_evidence_goes": "V: the 1799 first publication of On Religion (Oman 1893 translation, online). V for header only: two Harnack files. The other three marks [S]",
+    "source_wanted": "Schleiermacher in any edition; Ritschl; Strauss; the Tubingen school; Wellhausen; an English Harnack; a survey",
+    "brief_entry": false
+   },
    "recommendation": "WN: one era 9 row in the beyond-floor register, floor question open (Section A: not yet assessable; Mark's register applies). Tier 2 proposed. Needs a Mark ruling before build.",
-   "question": "Is the German liberal movement its own row, or only the reach-back of IX.35?",
+   "question": "Is the German liberal movement its own era 9 row, lines in IX.35 only, or held until its marks are read?",
    "options": [
-    "(a) Its own era 9 row.",
+    "(a) Its own era 9 row now (WN). This admits a row ahead of its own tradition test, which is not yet met.",
     "(b) Schleiermacher and Harnack as lines in IX.35 only.",
-    "(c) Hold for a floor ruling."
+    "(c) Hold until the three [S] marks are opened and Mark rules on the floor question."
    ],
-   "recommended_option": "(a), WN's reason: the movement is German, 1799-1906, and IX.35 starts at 1900."
+   "recommended_option": "(c), the merge's lean: the tradition test is not yet met. WN's own recommendation is (a)."
   },
   {
    "id": "S-17",
@@ -510,19 +560,21 @@
    "kind_no": 1,
    "kind_note": "1 Tradition",
    "span": "1517-1650",
-   "row": "continues \"Maronites II\" (1300-1517). The era 8 and 9 rows were ruled in G89-39; (a) there routes 1517-1650 to the era 7 owner (Open-Gaps 190).",
+   "row": "continues 'Maronites II' (1300-1517). Open-Gaps 190 logs the 1517-1650 years for the era 7 owner.",
    "evidence": [
     "V. Naironus, Dissertatio de origine, nomine ac religione Maronitarum (Rome 1679), `naironus_dissertatio-de-origine-nomine-ac-religione-maronitarum-lat_1679.txt` lines about 6391-6432 and index near 7920-7935: Maronite alumni of Latin colleges; Sergius Risius, archbishop of Damascus, summoned by Paul V; Abraham Georgius of the Society \"shed his blood in Ethiopia\". Maronite-written, Latin, OCR long-s.",
     "V-s. Assemani, Bibliotheca Orientalis tomus 1 (1719). [S]: Duwayhi (OCR damaged; the Library says second witness only, do not quote); the Maronite College in Rome (1584) and councils of 1596 and 1616."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Naironus, Assemani 1, Nau, Churchill 1862, Duwayhi. lacks: a readable Duwayhi or translation; the council acts of 1596 and 1616; Maronite College records.",
-   "library_lacks": null,
-   "recommendation": "EA: propose the era 7 row that G89-39 (a) anticipates; name the thin middle. Section A: no floor question by precedent. Tier 2.",
+   "library_holds": "Naironus, Assemani 1, Nau, Churchill 1862, Duwayhi",
+   "library_lacks": "a readable Duwayhi or translation; the council acts of 1596 and 1616; Maronite College records",
+   "earlier_ruling_on_this_ground": "G89-39 (a), 2026-11-10: one Maronite row per era (8 and 9), with 1517-1650 sent to the era 7 owner as a change order. Admitting this row is that change order. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
+   "recommendation": "EA: propose the era 7 row and name the thin middle. Section A: no floor question by precedent. Tier 2.",
    "question": "Release the era 7 Maronite row now, or after Duwayhi is readable?",
    "options": [
-    "(a) Now, on Naironus and the Roman record, with the thin middle stated (consistent with G89-39 a and the Kongo precedent G89-9 a).",
+    "(a) Now, on Naironus and the Roman record, with the thin middle stated.",
     "(b) Hold until a Duwayhi text or translation is held."
    ],
    "recommended_option": "(a)."
@@ -544,8 +596,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "Muston vol. II; the church's own acts after 1689; the Letters Patent of 1848; a study (Tourn [S]).",
+   "library_holds": "`arnaud_glorious-recovery-by-the-vaudois_acland1827.txt`; `arnaud_histoire-de-la-glorieuse-rentree-des-vaudois-fra_1880.txt`; `muston_israel-of-the-alps-v1_montgomery1866.txt` (vol. I only); Leger 1669 (stops before 1689)",
+   "library_lacks": "Muston vol. II; the church's own acts after 1689; the Letters Patent of 1848; a study (Tourn [S])",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: enter as two rows. The 1689 return is strongly held; 1815-1906 needs Muston II or an equivalent. Tier 1 proposed.",
    "question": "One row for 1655-1906, or two?",
    "options": [
@@ -571,8 +625,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "an own-voice Nordic text for 1650-1900 beyond Waldenstrom (Open-Gaps 199: Church Law of 1686, Pontoppidan, Kingo, Brorson searched and not found); English renderings of the two histories; Grundtvig; Kierkegaard; Rosenius.",
+   "library_holds": "`cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886.txt`; `helweg_den-danske-kirkes-historie-efter-reformationen-v2-dan_1855.txt`; `waldenstrom_blood-of-jesus_princell1888.txt` (staged on VIII.22); `cranz_history-of-greenland-v1_1767.txt`",
+   "library_lacks": "an own-voice Nordic text for 1650-1900 beyond Waldenstrom (Open-Gaps 199: Church Law of 1686, Pontoppidan, Kingo, Brorson searched and not found); English renderings of the two histories; Grundtvig; Kierkegaard; Rosenius",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: enter as two rows with a plain statement that the voices are histories and one translated sermon, or hold for one own-voice text. Tier 2 proposed.",
    "question": "Enter now on histories only, or hold for an own-voice text?",
    "options": [
@@ -598,8 +654,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "Welsh-language voices after 1815; Disestablishment; Evan Roberts in his own words; a Welsh scholar's study (Tudur Jones [S]).",
+   "library_holds": "`calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt`; Rowland sermons (before 1815)",
+   "library_lacks": "Welsh-language voices after 1815; Disestablishment; Evan Roberts in his own words; a Welsh scholar's study (Tudur Jones [S])",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: one era 9 row, \"continued as\" from VII.10. Tier 2 proposed.",
    "question": "Is 1904-05 inside the row or its own gap story?",
    "options": [
@@ -626,8 +684,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "texts to 1816 only. lacks: everything 1817-1906 in the church's own voice; Noble's Appeal (1826 on, [S] on date); Bush's New Church Repository (1848); Hindmarsh, Rise and Progress (1861, not found); Williams-Hogan [S].",
-   "library_lacks": null,
+   "library_holds": "texts to 1816 only",
+   "library_lacks": "everything 1817-1906 in the church's own voice; Noble's Appeal (1826 on, [S] on date); Bush's New Church Repository (1848); Hindmarsh, Rise and Progress (1861, not found); Williams-Hogan [S]",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: one era 9 row in the floor-question register, once the Boston magazine and Convention journals are vendored. Section A not yet assessable (carried over from VII.13; Mark's ruling). Tier 3 proposed. NA adds nothing new (see overlaps for a held-text date NA gets wrong).",
    "question": "What does the tree do with the New Church after 1815?",
    "options": [
@@ -655,8 +715,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Corwin v8; the New Sweden files (Acrelius). lacks: Muhlenberg's journals; Hallesche Nachrichten; synod records; Coetus minutes; Otterbein, Albright.",
-   "library_lacks": null,
+   "library_holds": "Corwin v8; the New Sweden files (Acrelius)",
+   "library_lacks": "Muhlenberg's journals; Hallesche Nachrichten; synod records; Coetus minutes; Otterbein, Albright",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: enter as one regional row, Tier 2. Section A: Lutheran and Reformed by precedent.",
    "question": "One row or two?",
    "options": [
@@ -687,8 +749,10 @@
     "Four marks (NA): beginning, Natick laid out spring 1651, church formed 1660 (Love, V-s); carriers, Eliot, William Ahawton and his father (Gookin, V), later Occom and the Brothertown settlers; name, \"praying Indians\" (Gookin's own words, V); recognition, Love 1899 treats \"the Christian Indians of New England\" as a subject."
    ],
    "source_limits": null,
-   "library_holds": "Love, Loskiel, Heckewelder, Brainerd and Edwards's life of Brainerd. lacks: Eliot's own tracts and the Indian Bible; Occom's papers beyond the extract in Love; the Cherokee mission papers. Source mostly missionaries' side.",
-   "library_lacks": null,
+   "library_holds": "Love, Loskiel, Heckewelder, Brainerd and Edwards's life of Brainerd",
+   "library_lacks": "Eliot's own tracts and the Indian Bible; Occom's papers beyond the extract in Love; the Cherokee mission papers. Source mostly missionaries' side",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: Tier 2, enter in the shape Mark chooses. If a stricter test applies, it drops to a gap story on Natick.",
    "question": "What shape for the Native Christians of the east?",
    "options": [
@@ -706,25 +770,27 @@
    "name": "The Syriac Orthodox Church (West Syriac), 1517-1650",
    "kind": "Tradition",
    "kind_no": 1,
-   "kind_note": "1 Tradition, kept on hold by a standing ruling",
+   "kind_note": "1 Tradition (EA marked it on hold; the sources it read are thin)",
    "span": "1517-1650, inside the break 1300-1915",
-   "row": "none between Syriac Renaissance (to 1300) and Sayfo and Diaspora (1915). Ruled \"leave out / hold for now\" (gap sweep 2026-11-09 item 21; G89-47 a). CoE: 1552 Schism tells Sulaqa's journey, not an envoy from the Syriac Orthodox patriarch.",
+   "row": "none between Syriac Renaissance (to 1300) and Sayfo and Diaspora (1915). CoE: 1552 Schism tells Sulaqa's journey, not an envoy from the Syriac Orthodox patriarch.",
    "evidence": [
     "V. Assemani, Bibliotheca Orientalis tomus 1 (1719), `assemani_bibliotheca-orientalis-tomus1-de-scriptoribus-syris-orthodoxis-lat_1719.txt` lines about 109590-109670: Moses of Mardin sent in 1552 by the Syriac Jacobite patriarch to Pope Julius III; his profession accepts Chalcedon; Vienna New Testament 1555. A Maronite scholar's Latin catalogue; Syriac OCR is noise.",
     "V-s. Barhebraeus Chronicon vol. 3 (to 1369)."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Assemani 1, Renaudot, Ter-Minassiantz, Barhebraeus 3. lacks: a Syriac or Arabic chronicle after 1369; Barsoum.",
-   "library_lacks": null,
-   "recommendation": "EA: keep the hold per G89-47; log Moses of Mardin as a lead for a story \"A Jacobite envoy at Rome, 1552\". Section A not yet assessable; the eras 8-9 sweep (ME-7) records Nicene creed and rejection of Chalcedon. B1 thin.",
-   "question": "Keep the hold, or write something now?",
+   "library_holds": "Assemani 1, Renaudot, Ter-Minassiantz, Barhebraeus 3",
+   "library_lacks": "a Syriac or Arabic chronicle after 1369; Barsoum",
+   "earlier_ruling_on_this_ground": "Gap sweep 2026-11-09 item 21 ('leave out / hold for now') and G89-47 (a), 2026-11-10: hold with a named want, then an era 9 row. Admitting an era 7 row would sit before that hold. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
+   "recommendation": "EA: hold for a source; log Moses of Mardin as a lead for a story 'A Jacobite envoy at Rome, 1552'. EA's own grounds: Section A not yet assessable (the eras 8-9 sweep ME-7 records Nicene creed and rejection of Chalcedon); B1 thin (one V Latin catalogue, one V-s).",
+   "question": "Hold for a source, or write something now?",
    "options": [
-    "(a) Keep the hold, with the Moses of Mardin lead logged.",
+    "(a) Hold for a source, with the Moses of Mardin lead logged.",
     "(b) A short era 7 row now on Assemani.",
     "(c) A story on Moses of Mardin in CoE: 1552 Schism's neighbourhood (no row holds it)."
    ],
-   "recommended_option": "(a)."
+   "recommended_option": "(a), on the sources: one V catalogue by a Maronite scholar and no Syriac or Arabic chronicle after 1369."
   },
   {
    "id": "S-25",
@@ -743,8 +809,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Fermendzin; Evans. lacks: any Franciscan or Ottoman record other than the Roman calendar.",
-   "library_lacks": null,
+   "library_holds": "Fermendzin; Evans",
+   "library_lacks": "any Franciscan or Ottoman record other than the Roman calendar",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: low urgency; leave. Tier 3. Not split from the Franciscan order.",
    "question": "Add an era 7 row?",
    "options": [
@@ -770,8 +838,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "the Brotherhood's own records after 1650 (Open-Gaps 199 says the register is held; WN did not open it); anything for 1815-1906. Dutch originals with no translation.",
+   "library_holds": "`limborch_compleat-system-of-divinity-v1_1702.txt` (staged on VI.9); `tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt` (to 1634); `heering_de-remonstranten-gedenkboek-nld_1919.txt`; `calder_memoirs-of-simon-episcopius_1838.txt` (before 1650)",
+   "library_lacks": "the Brotherhood's own records after 1650 (Open-Gaps 199 says the register is held; WN did not open it); anything for 1815-1906. Dutch originals with no translation",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: hold behind the larger candidates; small. Tier 3. Section A: VI.26's floor note says the historic creeds were held; a later floor check is [S].",
    "question": "Enter it now?",
    "options": [
@@ -786,9 +856,9 @@
     "era7-europe:EU7-11"
    ],
    "name": "The French school of spirituality, c. 1600-1660",
-   "kind": "Tradition",
-   "kind_no": 1,
-   "kind_note": "1 Tradition (a movement; four marks) with recommendation to hold",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (EU: a movement; the four marks are all [S], so the tradition test is not met)",
    "span": "c. 1600-1660",
    "row": "VI.22 names the Oratory; Port-Royal (VII.9, 1640-1710); VI.12 (Borromeo as model).",
    "evidence": [
@@ -796,8 +866,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Pascal, Arnauld (Port-Royal side), Brother Lawrence. lacks: Sales, Berulle, Vincent de Paul, Olier, Jane de Chantal.",
-   "library_lacks": null,
+   "library_holds": "Pascal, Arnauld (Port-Royal side), Brother Lawrence",
+   "library_lacks": "Sales, Berulle, Vincent de Paul, Olier, Jane de Chantal",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "tradition (EU: a movement with four marks; the tradition test is not met)",
+    "where_it_would_sit": "era 7, c. 1600-1660 (EU); VI.22 names the Oratory, Port-Royal is VII.9",
+    "how_far_the_evidence_goes": "V only that one English edition exists (Life of Devotion, online). All four marks [S]",
+    "source_wanted": "Francis de Sales, Introduction a la vie devote (1609, French) and Abelly's 1664 Life of Vincent de Paul",
+    "brief_entry": false
+   },
    "recommendation": "EU: hold. Source wanted: Francis de Sales, Introduction a la vie devote (1609, French) and Abelly's 1664 Life of Vincent de Paul.",
    "question": "Hold for sources, or admit now with sources wanted?",
    "options": [
@@ -829,8 +907,10 @@
    ],
    "readings": [],
    "source_limits": "As the sources carry it, the story is a sequence on the Parana and Paraguay rivers: Franciscans first, Jesuit towns from 1610, then raids from Brazil by way of the Iguazu. No pass found a Franciscan and Jesuit clash at the Iguazu, and none is told here. The Jesuit side is a Jesuit's memory written about 1784 (Dobrizhoffer); the Franciscan side is his and Charlevoix's report of it, with no Franciscan voice; no Guarani voice.",
-   "library_holds": "Dobrizhoffer (English v1, v2; Latin pars 1), Muratori 1759, Benedict XIV's 1741 bull. lacks: Montoya, Techo, any Franciscan source, any Guarani source.",
-   "library_lacks": null,
+   "library_holds": "Dobrizhoffer (English v1, v2; Latin pars 1), Muratori 1759, Benedict XIV's 1741 bull",
+   "library_lacks": "Montoya, Techo, any Franciscan source, any Guarani source",
+   "earlier_ruling_on_this_ground": "G89-1 (b) and LA8-2, 2026-11-10: the reductions are a line in the Jesuit row `society-of-jesus-1650-1814` (continuing VI.11). AA and WN also read the Jesuits as one movement (Mark's uniqueness test). Context for where this story sits, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter the 1609-1650 episode as a story in the Jesuit row, Franciscans as its opening; the Franciscan half waits for a source.",
    "question": "Do you want a story about the Franciscans and Jesuits as one telling?",
    "options": [
@@ -860,8 +940,10 @@
    ],
    "readings": [],
    "source_limits": "As the sources carry it, the story is the Seven Towns delivered to Portugal after the treaty, the Guarani who took up arms and were proclaimed rebels, and the Jesuits who restrained the Parana towns. The only narrator is a Jesuit defending his order; no crown source, no Guarani voice, no treaty text; the treaty year is not settled (see the disagreements).",
-   "library_holds": "Dobrizhoffer, Muratori, the 1741 bull (Mirbt no. 454), the 1773 brief. WN: the Clement XIV bulls were not opened. lacks: any Guarani voice; the treaty text; Spanish and Portuguese accounts; war diaries.",
-   "library_lacks": null,
+   "library_holds": "Dobrizhoffer; Muratori; the 1741 bull (Mirbt no. 454); the 1773 brief (WN: the Clement XIV bulls were not opened)",
+   "library_lacks": "any Guarani voice; the treaty text; Spanish and Portuguese accounts; war diaries",
+   "earlier_ruling_on_this_ground": "G89-1 (b) and LA8-2, 2026-11-10: the reductions are a line in the Jesuit row `society-of-jesus-1650-1814` (continuing VI.11). AA and WN also read the Jesuits as one movement (Mark's uniqueness test). Context for where this story sits, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "NA: add as a documented story in the Jesuits 1650-1814 row, from Dobrizhoffer, the Jesuits' own account, limit said plainly.",
    "question": "Is the story told from the Jesuit side alone, or held until a Guarani or Spanish source is found?",
    "options": [
@@ -881,7 +963,7 @@
    "kind": "Story inside a tradition",
    "kind_no": 2,
    "kind_note": "2 Story inside a tradition",
-   "span": "1784 (WN: 14 November 1784). NA: White's pages place it in 1785 [S on the year]. See the disagreements.",
+   "span": "14 November 1784, Aberdeen (Dowden, V); back in Connecticut a few months before the Philadelphia convention (White, V; NA reads White's pages as placing that in 1785 and marks the year [S])",
    "row": "VII.20 (names the nonjurors in its long description) today; S-02 if it enters; S-12 (Episcopal Church) if it enters. Three possible homes.",
    "evidence": [
     "V (WN, online). Dowden, The Annotated Scottish Communion Office (1884), archive.org annotatedscottis00dowd: \"Samuel Seabury, who had in 1783 been elected by the clergy of Connecticut ... was duly and solemnly consecrated at Aberdeen on 14th November 1784\"; line 2417, Bishop J. Rose's only objection. Dowden writes as an Episcopal bishop.",
@@ -890,8 +972,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing on Seabury. VII.20 holds the nonjurors by name only.",
-   "library_lacks": null,
+   "library_holds": "nothing on Seabury; VII.20 holds the nonjurors by name only",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": "Gap-sweep ruling 7 of 2026-11-09, 'The Nonjurors (B)': stay inside the Restoration and Georgian Church of England entry. Option (b) below is the placement it names. Context, not a reason for or against.",
+   "named_no_source_held_yet": null,
    "recommendation": "WN: a named line in S-02, else a named line in VII.20; not a gap story. NA: decide it with S-12 and the Scottish rows.",
    "question": "Where is the Scottish Episcopal church told?",
    "options": [
@@ -919,8 +1003,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Gibbings's 1564 Inquisition sentence (other case), Sarpi, Pallavicino. lacks: any Galileo text.",
-   "library_lacks": null,
+   "library_holds": "Gibbings's 1564 Inquisition sentence (other case), Sarpi, Pallavicino",
+   "library_lacks": "any Galileo text",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a story in VI.22, source vendored first (Fahie is public domain).",
    "question": "Does the tree tell a science and church story in era 7?",
    "options": [
@@ -947,8 +1033,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "an Ursinus or Olevianus text of the period.",
+   "library_holds": "`schaff_second-helvetic-confession-heidelberg-catechism_1919.txt`; `voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt`",
+   "library_lacks": "an Ursinus or Olevianus text of the period",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a story in VI.2.",
    "question": "Where does it go?",
    "options": [
@@ -974,8 +1062,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing on the Zambezi. lacks: Theal vols. 2 and 3; Silveira's letters.",
-   "library_lacks": null,
+   "library_holds": "nothing on the Zambezi",
+   "library_lacks": "Theal vols. 2 and 3; Silveira's letters",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: vendor Theal vol. 2 first, then one documented story under the Jesuit row. A tradition is not warranted: no source opened on what followed.",
    "question": "Home for the story?",
    "options": [
@@ -995,23 +1085,25 @@
    "kind_no": 2,
    "kind_note": "2 Story inside a tradition",
    "span": "1636-1638",
-   "row": "`puritanism` (VI.8), or S-01 if it is made. Not told anywhere. The Awakening row's \"Hutchinson case histories\" are Edwards's, a different Hutchinson.",
+   "row": "`puritanism` (VI.8), or S-01 if its wider scope is chosen. Not told anywhere. The Awakening row's \"Hutchinson case histories\" are Edwards's, a different Hutchinson.",
    "evidence": [
     "V (Library). `winthrop_journal-v1_hosmer1908.txt` lines 9176-9181 (\"One Mrs. Hutchinson... brought over with her two dangerous errors\"); Hosmer's note lines 9186-9215; contents lines 509, 578-616. Her opponent's voice.",
     "V-s. Winthrop, Short Story of the Rise, Reign and Ruin of the Antinomians (1692), archive.org shortstoryofrise00wint, not opened."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`winthrop_journal-v1_hosmer1908.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter in whichever home S-01 gets.",
    "question": "Is it a story of the Puritans row or of the New England row?",
    "options": [
     "(a) Puritans row.",
-    "(b) S-01 (the Separatist and New England Way row).",
+    "(b) S-01, if its wider scope (b) is chosen.",
     "(c) Hold for her own words."
    ],
-   "recommended_option": "(b) if S-01 is made, else (a)."
+   "recommended_option": "(b) if S-01 is made with the wider scope, else (a)."
   },
   {
    "id": "S-35",
@@ -1029,8 +1121,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Walker 1897 on the period. lacks: Mather's Wonders; Sewall's diary; court records.",
-   "library_lacks": null,
+   "library_holds": "Walker 1897 on the period",
+   "library_lacks": "Mather's Wonders; Sewall's diary; court records",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: add with S-09, told from Calef and Mather together.",
    "question": "Add before S-09 as a gap story, or wait for the row?",
    "options": [
@@ -1044,26 +1138,30 @@
    "pass_ids": [
     "eras8-9-north-america:NA-12"
    ],
-   "name": "Briggs before the Presbytery of New York, December 1892",
+   "name": "Briggs and the heresy trial, 1891-1893: the story the tree already tells, and the part it does not",
    "kind": "Story inside a tradition",
    "kind_no": 2,
-   "kind_note": "2 Story inside a tradition (a gap story until S-10 has a row)",
-   "span": "1891-1893 [S on the Inaugural Address date]; spoken 13, 14, 15, 19 and 22 December 1892",
-   "row": "S-10 (Presbyterian churches of America). `fundamentalism-1910-1970s` names Warfield (era 10).",
+   "kind_note": "2 Story inside a tradition (already told once, in an era 10 row)",
+   "span": "1891-1893 [S on the Inaugural Address date]; the Presbytery hearing spoken 13, 14, 15, 19 and 22 December 1892",
+   "row": "Already a documented story: \"The Inaugural That Went to Trial\" (when: \"20 January 1891 – June 1893\"; verification: \"from reference summaries; primary text not yet read\") on the era 10 row `the-mainline-century-liberal-and-neo-orthodox` (IX.35). It tells the 1891 inaugural address, the Presbytery's acquittal in 1892 and the Assembly's suspension in 1893 (my check of the census). It does not tell the December 1892 hearing or Briggs's defence in his own words, and its stated basis is reference summaries. NA's pass did not see the story (its overlap line says none). S-10 would be the Presbyterian row for the church side. `fundamentalism-1910-1970s` names Warfield (era 10).",
    "evidence": [
-    "V. `briggs_defence-before-the-presbytery-of-new-york_1893.txt` lines 35-125 and 219-228: charges I to VI drawn from the Inaugural Address (the line on \"miracles\" is cut by OCR). The opposing view: the 1881 Hodge and Warfield article (V by header)."
+    "V. `briggs_defence-before-the-presbytery-of-new-york_1893.txt` lines 35-125 and 219-228: charges I to VI drawn from the Inaugural Address (the line on \"miracles\" is cut by OCR). The opposing view: the 1881 Hodge and Warfield article (V by header).",
+    "V (my check). The Library also holds `briggs-trial_case-against-professor-briggs-pt1_1892.txt` (the charges and specifications of October 1891 to the Assembly's action, per its title) and `briggs-trial_case-against-professor-briggs-pt3_1893.txt` (Part III, ending with the Assembly's judgment, per its header). Both are mapped to the era 10 row in `cic/corpus-map/the-mainline-century-liberal-and-neo-orthodox.yaml`. NA's pass did not list them."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "the Assembly's verdicts.",
-   "recommendation": "NA: add with S-10.",
-   "question": "Add before S-10 as a gap story, or wait?",
+   "library_holds": "`briggs_defence-before-the-presbytery-of-new-york_1893.txt`; the 1881 Hodge and Warfield article, `presbyterian-review_v2-no6-april-1881-inspiration.txt` (V by header)",
+   "library_lacks": "the Assembly's verdicts (NA's wording; my check: held in the Part III file named in the evidence)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
+   "recommendation": "NA: add with S-10. My check changes the frame: the tree already tells the trial from reference summaries; the held trial papers could re-base that story, and the December 1892 hearing from Briggs's own defence is the part not told.",
+   "question": "What does the tree do with the Briggs trial: a second story on S-10 from the held defence, a move of the existing story, or a re-basing of it?",
    "options": [
-    "(a) Wait for S-10.",
-    "(b) A gap story now."
+    "(a) A separate story on S-10 (once it has a row), told from the held defence of December 1892, linked to the era 10 story (NA's recommendation).",
+    "(b) Move the existing story from IX.35 to S-10 by change order, and re-base it on the held trial papers.",
+    "(c) Leave the existing story where it is, re-base its \"reference summaries\" basis on the held trial papers, and add nothing."
    ],
-   "recommended_option": "(a)."
+   "recommended_option": "(a), the merge's lean: the candidate stands for the hearing and the defence, the part the existing story does not tell."
   },
   {
    "id": "S-37",
@@ -1082,8 +1180,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt`; `gouvea_jornada-do-arcebispo-de-goa-por_1606.txt`; `raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a story in the Coonan row, or extend that row's start by change order.",
    "question": "Move the Coonan row's start from 1599 to 1517, or add a story?",
    "options": [
@@ -1111,8 +1211,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Beza t1, Crespin t1 and t3. lacks: Lery's text (online only); Crespin t2; Villegagnon's letters.",
-   "library_lacks": null,
+   "library_holds": "Beza t1, Crespin t1 and t3",
+   "library_lacks": "Lery's text (online only); Crespin t2; Villegagnon's letters",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a story; if Mark prefers a gap story, it sits on Brazil.",
    "question": "Home as a Geneva story or a gap story?",
    "options": [
@@ -1139,8 +1241,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "the letter in full; Dutch Brazil.",
+   "library_holds": "`corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt`",
+   "library_lacks": "the letter in full; Dutch Brazil",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a story. NA NA-6 (S-22) cites the same Corwin lines for the same Michaelius church, so the two proposals meet here.",
    "question": "One row for both Companies' churches?",
    "options": [
@@ -1166,8 +1270,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter in New Spain.",
    "question": "Story in New Spain (era 7) or in the colonial row (era 8)?",
    "options": [
@@ -1192,8 +1298,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Marnas; Rundall's Memorials (line 7432 mentions the 1638 action). lacks: a Japanese source or modern study.",
-   "library_lacks": null,
+   "library_holds": "Marnas; Rundall's Memorials (line 7432 mentions the 1638 action)",
+   "library_lacks": "a Japanese source or modern study",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter with the dispute stated; tag Contested.",
    "question": "Story in the Kirishitan row, or wait for a study?",
    "options": [
@@ -1219,8 +1327,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "a source on the Volga peoples' own conversion or resistance; Siberia (Tobolsk) 1620.",
+   "library_holds": "`mouravieff_history-of-the-church-of-russia_blackmore1842.txt`",
+   "library_lacks": "a source on the Volga peoples' own conversion or resistance; Siberia (Tobolsk) 1620",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: one story on Mouravieff, marked as the church's own account.",
    "question": "Add it?",
    "options": [
@@ -1245,8 +1355,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "Abgar's colophon or the 1565 book.",
+   "library_holds": "`ormanian_church-of-armenia_gregory1912.txt`",
+   "library_lacks": "Abgar's colophon or the 1565 book",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: one story, if a period source is added (the colophon of the 1565 Psalter).",
    "question": "Add it?",
    "options": [
@@ -1271,8 +1383,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "the Welsh Bible Act of 1563; Salesbury's New Testament of 1567 [S].",
+   "library_holds": "`welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt` (OCR poor)",
+   "library_lacks": "the Welsh Bible Act of 1563; Salesbury's New Testament of 1567 [S]",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a story in VI.4.",
    "question": "Story in VI.4 or a gap story?",
    "options": [
@@ -1299,8 +1413,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the bull; Quesnel; Port-Royal memoirs. lacks: Montgeron.",
-   "library_lacks": null,
+   "library_holds": "the bull; Quesnel; Port-Royal memoirs",
+   "library_lacks": "Montgeron",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: a named line in VII.19, once Montgeron is vendored and a rendering is checked; not a row.",
    "question": "Source it now?",
    "options": [
@@ -1326,8 +1442,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt` (OCR fragmentary)",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: no era 7 change; a note for the Kongo era 8 row. Hold the 1622 line for Cadornega or Heywood and Thornton [S].",
    "question": "Do anything?",
    "options": [
@@ -1352,8 +1470,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "none of the Virginia sources. lacks: Hamor; Strachey's Laws; Purchas v12 held but not searched.",
-   "library_lacks": null,
+   "library_holds": "none of the Virginia sources",
+   "library_lacks": "Hamor; Strachey's Laws; Purchas v12 held but not searched",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: hold as a story until a second Virginia source is read; weakest evidence of the stories.",
    "question": "Story or hold?",
    "options": [
@@ -1380,8 +1500,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing on the treaty. lacks: Instrumentum Pacis Osnabrugensis; a Catholic account.",
-   "library_lacks": null,
+   "library_holds": "nothing on the treaty",
+   "library_lacks": "Instrumentum Pacis Osnabrugensis; a Catholic account",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a gap story now; move inside S-03 if that row is ruled. Not a tradition.",
    "question": "Tell it once as a gap story, or inside the Lutheran successor row?",
    "options": [
@@ -1408,8 +1530,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Jesuit Relations v1-40; Corwin. lacks: Megapolensis's tract; Jogues's own letter of 1643 (Relations vol. 24 or 25 [S]).",
-   "library_lacks": null,
+   "library_holds": "Jesuit Relations v1-40; Corwin",
+   "library_lacks": "Megapolensis's tract; Jogues's own letter of 1643 (Relations vol. 24 or 25 [S])",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter.",
    "question": "Approve as a gap story with the Dutch church as its second home?",
    "options": [
@@ -1437,8 +1561,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "a readable Twelve Articles; any Muentzer text.",
+   "library_holds": "`boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt` (only the Antiqua introductions are clean)",
+   "library_lacks": "a readable Twelve Articles; any Muentzer text",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter once a clean text of the Twelve Articles is read.",
    "question": "Tell the peasants' demands as a gap story, or as a line in VI.34 and VI.1?",
    "options": [
@@ -1464,8 +1590,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Legge. lacks: a Jesuit source on the finding (Semedo or later Trigault [S]); `trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt` is too early.",
-   "library_lacks": null,
+   "library_holds": "Legge",
+   "library_lacks": "a Jesuit source on the finding (Semedo or later Trigault [S]); `trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt` is too early",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a gap story, after a Jesuit source on the finding is read.",
    "question": "Gap story or story inside the Silk Road row?",
    "options": [
@@ -1492,8 +1620,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Inquisition context only (Gibbings, Pallavicino, Sarpi). lacks: the Benefit in Italian or English; Valdes; Carnesecchi.",
-   "library_lacks": null,
+   "library_holds": "Inquisition context only (Gibbings, Pallavicino, Sarpi)",
+   "library_lacks": "the Benefit in Italian or English; Valdes; Carnesecchi",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: enter as a gap story, source vendored.",
    "question": "Gap story, or a story in VI.22?",
    "options": [
@@ -1521,8 +1651,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "the volume, French and English. lacks: any Plymouth-side record.",
-   "library_lacks": null,
+   "library_holds": "the volume, French and English",
+   "library_lacks": "any Plymouth-side record",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a gap story if Mark takes 1650 as era 7.",
    "question": "Is December 1650 in era 7?",
    "options": [
@@ -1548,8 +1680,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Wheatley's Poems 1773; Whitefield's letter of 1740 (told in a Methodist row story). lacks: the SPG's slave-baptism papers; any enslaved person's own words before 1770.",
-   "library_lacks": null,
+   "library_holds": "Wheatley's Poems 1773; Whitefield's letter of 1740 (told in a Methodist row story)",
+   "library_lacks": "the SPG's slave-baptism papers; any enslaved person's own words before 1770",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: add, saying plainly that the source is the owners' law.",
    "question": "Does the tree tell a story whose only source is the law that bound the people in it?",
    "options": [
@@ -1575,8 +1709,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing on New Mexico. lacks: every primary.",
-   "library_lacks": null,
+   "library_holds": "nothing on New Mexico",
+   "library_lacks": "every primary",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: add once a primary is opened; until then a hold (NA H-5).",
    "question": "Add now on Bolton alone, or wait for the primary?",
    "options": [
@@ -1602,8 +1738,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing on Nova Scotia. lacks: Maritime Baptist and Congregational records; Alline's hymns [S].",
-   "library_lacks": null,
+   "library_holds": "nothing on Nova Scotia",
+   "library_lacks": "Maritime Baptist and Congregational records; Alline's hymns [S]",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: add, with the journal's limits stated.",
    "question": "Does Canada's Protestant story begin as a gap story or wait for a regional row (S-97)?",
    "options": [
@@ -1628,8 +1766,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`cranz_history-of-greenland-v1_1767.txt`",
+   "library_lacks": "Egede's own Description (the pass says it is not held)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: a gap story, with the caveat that Egede appears through a Moravian historian; or wait for S-19.",
    "question": "Write it now, or wait for S-19?",
    "options": [
@@ -1654,8 +1794,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "nothing. lacks: a Spanish source; Borrow, The Bible in Spain (1843) [S].",
-   "library_lacks": null,
+   "library_holds": "nothing",
+   "library_lacks": "a Spanish source; Borrow, The Bible in Spain (1843) [S]",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "WN: hold for a Spanish-language source; a good story, thinly sourced.",
    "question": "Write it on Greene alone?",
    "options": [
@@ -1682,8 +1824,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Luther's reply only. lacks: every Erasmus text of his own; not mapped in `cic/corpus-map/`.",
-   "library_lacks": null,
+   "library_holds": "Luther's reply only",
+   "library_lacks": "every Erasmus text of his own; not mapped in `cic/corpus-map/`",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: a Who; the source test is not met until an Erasmus text is vendored (Paraclesis and Preface of 1516; Diatribe 1524).",
    "question": "A Who card only, or also a \"Christian humanism\" movement row?",
    "options": [
@@ -1710,8 +1854,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "those files. lacks: a Dominican row (see S-07).",
-   "library_lacks": null,
+   "library_holds": "`macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt`; `las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821.txt`; `las-casas_historia-de-las-indias-t1` to `t5`",
+   "library_lacks": "a Dominican row (see S-07)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter as a Who within the New Spain row; flag that the Dominican side has no row.",
    "question": "Should the Valladolid debate (1550-51) be a separate story?",
    "options": [
@@ -1739,16 +1885,18 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Winthrop v1 only. lacks: Williams's own words.",
-   "library_lacks": null,
+   "library_holds": "Winthrop v1 only",
+   "library_lacks": "Williams's own words",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter.",
    "question": "Told within the Baptists, S-01, or no tradition?",
    "options": [
-    "(a) Within S-01.",
+    "(a) Within S-01, if its wider scope (b) is chosen.",
     "(b) Within the Baptists row.",
     "(c) Within no tradition."
    ],
-   "recommended_option": "(a), with the Baptists legacy line unchanged."
+   "recommended_option": "(a) if the wider S-01 is chosen, with the Baptists legacy line unchanged; otherwise (b)."
   },
   {
    "id": "S-62",
@@ -1768,8 +1916,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Lettres t1 and t2. lacks: a clean letter on the Huron or Algonquin mission. `marie-de-l-incarnation-compiegne` is a different person.",
-   "library_lacks": null,
+   "library_holds": "`marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt`; `marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt`",
+   "library_lacks": "a clean letter on the Huron or Algonquin mission; `marie-de-l-incarnation-compiegne` is a different person",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: enter after a letter on the Huron or Algonquin mission is read cleanly; the Who test is met provisionally. NA: Who, with S-13; \"beyond her house\" is a judgment.",
    "question": "Enter now, or with the Canada row after reading?",
    "options": [
@@ -1795,8 +1945,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`palou_life-and-apostolic-labors-of-junipero-serra_williams1913.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: a Who, marked as told by a friend; the Library should seek a second witness; with a later borderlands line.",
    "question": "Enter now, or with a borderlands row later?",
    "options": [
@@ -1824,8 +1976,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "Eliot's own tracts and the Indian Bible (1663 [S]).",
+   "library_holds": "`love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt`; `jesuit-relations_thwaites-v36-fra-eng_1896-1901.txt`",
+   "library_lacks": "Eliot's own tracts and the Indian Bible (1663 [S])",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: hold the Who for his own words (The Day-Breaking, 1647; Tears of Repentance, 1653 [S]). NA: wanted, or hold under S-23. Corwin's claim that Megapolensis preceded Eliot is a denominational claim.",
    "question": "Enter now on a study?",
    "options": [
@@ -1844,22 +1998,24 @@
    "kind_no": 4,
    "kind_note": "4 Who (told within VI.3, which does not name him)",
    "span": "c. 1480 to 1528",
-   "row": "VI.3 Anabaptists. My check: the era 7 Who scan (2026-11-12, Who_Scan_Era7.md) already scores him WHO (own work and following). EU says the scan \"has not been run\"; that is not so.",
+   "row": "Named once, in the `huldrych-zwingli` row, as a leader (with Grebel and Manz) of the radical party at the Second Debate (my check of the census). VI.3 (Anabaptists) does not name him (EU). No other row names him, and none tells him as a person or tells his writings. My check: the era 7 Who scan (2026-11-12, Who_Scan_Era7.md) already scores him WHO (own work and following). EU says the scan \"has not been run\"; that is not so.",
    "evidence": [
     "V (Library, headers; blackletter OCR, marked \"second witness\"). `hubmaier_grund-und-ursach-deu_1527.txt`, `hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527.txt`, `hubmaier_freiwilligkeit-des-menschen-und-von-dem-schwert-deu_1527.txt`, `hubmaier_gesprech-auf-zwinglis-taufbuechlein-deu_froschauer1526.txt`; `vedder_balthasar-hubmaier_1905.txt` (an English life)."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`hubmaier_grund-und-ursach-deu_1527.txt`; `hubmaier_form-des-nachtmals-bann-freiheit-des-willens-deu_1527.txt`; `hubmaier_freiwilligkeit-des-menschen-und-von-dem-schwert-deu_1527.txt`; `hubmaier_gesprech-auf-zwinglis-taufbuechlein-deu_froschauer1526.txt`; `vedder_balthasar-hubmaier_1905.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: a Who; source test met by the held prints; OCR needs a page-image check before any quote.",
-   "question": "Leave to the scan, or add a named line in VI.3 now?",
+   "question": "Admit Hubmaier as a Who now, or add a named line in VI.3?",
    "options": [
-    "(a) Leave to the scan (done: he is WHO there).",
+    "(a) Admit him as a Who (the scan scores him WHO; four 1526-27 prints and an English life are held).",
     "(b) A named line in VI.3 now.",
     "(c) Skip."
    ],
-   "recommended_option": "(a)."
+   "recommended_option": "(a), EU's recommendation: the source test is met by the held prints; the OCR needs a page-image check before any quote."
   },
   {
    "id": "S-66",
@@ -1877,8 +2033,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": "Philip's letters; Bacci vol. 2.",
+   "library_holds": "`bacci_life-of-st-philip-neri-v1_faber1847.txt` (stops at Book 3, ch. 6)",
+   "library_lacks": "Philip's letters; Bacci vol. 2",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: Who only if the test is met; a hagiography does not clearly meet it.",
    "question": "Does a hagiographer's life meet the held-sources test?",
    "options": [
@@ -1898,14 +2056,16 @@
    "kind_no": 4,
    "kind_note": "4 Who (hold)",
    "span": "not stated",
-   "row": "named in no row (EU text search). Not found in the Who scan folders (my grep).",
+   "row": "Named in the `thomas-cranmer` row, twice, as one whose suggestions were adopted in the 1552 revision of the Prayer Book (my check of the census; EU's text search found no row). No other row names him. Strasbourg and the Regensburg colloquy of 1541 [S] are not told under his name. Not found in the Who scan folders (my grep).",
    "evidence": [
     "[S]. Strasbourg, Regensburg 1541. Not opened; archive.org martinibvceriope0000unse is a lending copy."
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "none. lacks: Bucer, De Regno Christi or Common Places.",
-   "library_lacks": null,
+   "library_holds": "none (the pass says none)",
+   "library_lacks": "Bucer, De Regno Christi or Common Places",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: hold for a source.",
    "question": "Bucer as a Who now or after a source?",
    "options": [
@@ -1930,8 +2090,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "none.",
-   "library_lacks": null,
+   "library_holds": "none (the pass says none)",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: hold for a held source.",
    "question": "A Who, or a story in VI.22 on women's active orders?",
    "options": [
@@ -1958,8 +2120,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "NA: two search names and no new row. AA and WN agree no row.",
    "question": "Add the search names?",
    "options": [
@@ -1985,8 +2149,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU: add the name to VI.5. WN: carry it in S-02.",
    "question": "Where does a visitor to \"Covenanters\" land?",
    "options": [
@@ -2009,8 +2175,10 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: a label only.",
    "question": "Add it as a search name?",
    "options": [
@@ -2033,8 +2201,10 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "Basilovits 1799, `basilovits_brevis-notitia-fundationis-koriathovits-pars1-lat_1799.txt` (named in the pass's row line)",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: a date to settle, not a candidate.",
    "question": "Settle the date against which source?",
    "options": [
@@ -2057,8 +2227,10 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: a label only.",
    "question": "Add a search name that points to the gap story?",
    "options": [
@@ -2083,8 +2255,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA: name only; no new row.",
    "question": "Add the names to the Union of Brest row's search names?",
    "options": [
@@ -2109,8 +2283,10 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`rhodes_tunchinensis-historiae-libri-duo-lat_1652.txt`; `rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt`",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "AA: note the row's start; no new row.",
    "question": "Move Vietnam I's start to 1615?",
    "options": [
@@ -2134,8 +2310,10 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EU names.md: a search for \"John of Leiden\" needs that spelling as a search name (a label fix). Not in EU's candidates.json.",
    "question": "Add the spelling?",
    "options": [
@@ -2158,8 +2336,10 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": null,
    "recommendation": "EA names.md: search name only. Not in EA's candidates.json.",
    "question": "Add the name?",
    "options": [
@@ -2174,7 +2354,7 @@
     "era7-east-africa:C9"
    ],
    "name": "The Georgian Church, 1517-1650",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1517-1650; the Georgian break 1245-1660 is logged (Open-Gaps 142)",
@@ -2184,8 +2364,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": "Brosset pt2 livr2 (`brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt`). lacks: Brosset II.1 (1856).",
-   "library_lacks": null,
+   "library_holds": "Brosset pt2 livr2 (`brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt`)",
+   "library_lacks": "Brosset II.1 (1856)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "tradition (EA: \"A real tradition\")",
+    "where_it_would_sit": "era 7, between the Georgian Golden Age (to 1245) and the era 8 Georgian row (from 1650)",
+    "how_far_the_evidence_goes": "V for header only: one held Brosset file of the 1700s; nothing for 1517-1650 held or opened; eight archive.org Brosset items searched, none read through",
+    "source_wanted": "Brosset II.1 (1856); Dowling, The Eastern Churches",
+    "brief_entry": false
+   },
    "recommendation": "EA: hold, name the want: Brosset II.1 (1856); Dowling, The Eastern Churches.",
    "question": "Hold, or move the era 8 row's start?",
    "options": [
@@ -2201,7 +2389,7 @@
     "era7-east-africa:C10"
    ],
    "name": "Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1517-1650",
@@ -2211,8 +2399,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EA: Hold)",
+    "where_it_would_sit": "no row for these years: Ottoman Orthodoxy is Greek and Constantinopolitan; Peć is told from era 8; the Romanian Union row is 1698",
+    "how_far_the_evidence_goes": "V for one partisan pamphlet (Velimirovic 1915) whose lines read name no date before 1804; Miklosich not opened",
+    "source_wanted": "a Serbian church history (Slijepcevic) or Ottoman-period documents; a Romanian church history (Iorga or the Romanian Orthodox Church's own)",
+    "brief_entry": false
+   },
    "recommendation": "EA: hold; wanted a Serbian church history (Slijepcevic) or Ottoman-period documents; a Romanian church history (Iorga or the Romanian Orthodox Church's own).",
    "question": "Hold, or two lines in Ottoman Orthodoxy?",
    "options": [
@@ -2227,7 +2423,7 @@
     "era7-east-africa:C11"
    ],
    "name": "Ruthenian Orthodoxy before 1596: the brotherhoods and the Ostroh Bible",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "before 1596",
@@ -2237,8 +2433,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "`arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt`; `akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt`",
+   "library_lacks": "Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes (the pass's wants)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EA: Hold)",
+    "where_it_would_sit": "told by no row; the Ruthenian rows begin at Brest (1596) and the Kyiv school (1615)",
+    "how_far_the_evidence_goes": "V for two held files whose lines read are of the early seventeenth century (Vyshensky) and 1588 on; nothing before 1596 opened",
+    "source_wanted": "Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes",
+    "brief_entry": false
+   },
    "recommendation": "EA: hold; wanted Akty Zapadnoi Rossii vol. 3 (1544-1587); the Ostroh Bible; Lviv brotherhood statutes.",
    "question": "Hold, or move the Kyiv-Mohyla row's start?",
    "options": [
@@ -2253,7 +2457,7 @@
     "era7-east-africa:C13"
    ],
    "name": "Portuguese and friar missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1517-1650",
@@ -2261,8 +2465,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "Cavazzi (1687), Proyart (1776), Lopes (1591, Kongo); nothing earlier",
+   "library_lacks": "Theal vols. 1-3; Brasio, Monumenta Missionaria Africana (the pass's wants)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EA: Hold)",
+    "where_it_would_sit": "no row; Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650",
+    "how_far_the_evidence_goes": "[S] leads only; nothing opened",
+    "source_wanted": "Theal vols. 1-3; Brasio, Monumenta Missionaria Africana",
+    "brief_entry": false
+   },
    "recommendation": "EA: hold; wanted Theal vols. 1-3; Brasio, Monumenta Missionaria Africana. Depends on S-33.",
    "question": "Hold, or fold into S-33 as a \"Jesuit Africa\" set?",
    "options": [
@@ -2277,7 +2489,7 @@
     "era7-asia-americas:H-1"
    ],
    "name": "Brazil 1549-1650 and Dutch Brazil (1630-54)",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1549-1650",
@@ -2285,8 +2497,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row; the Jesuits row names Brazil only",
+    "how_far_the_evidence_goes": "nothing opened (AA: no archive.org record found for Dutch Brazil by one title search)",
+    "source_wanted": "Cardim, Anchieta, Nobrega letters; a Dutch Brazil source",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted Cardim, Anchieta, Nobrega letters; a Dutch Brazil source (no archive.org record found by one title search).",
    "question": "Hold?",
    "options": [
@@ -2302,7 +2522,7 @@
     "era7-asia-americas:NA-1 (start options)"
    ],
    "name": "Maryland, the Catholic colony of 1634 and the Act of 1649",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1634-1649",
@@ -2310,8 +2530,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row; meets S-11 (start options 1634 or 1650)",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "Andrew White's Relatio itineris (1634); the Act text",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted Andrew White's Relatio itineris (1634) and the Act text.",
    "question": "Hold, or fold into S-11's 1634 start?",
    "options": [
@@ -2326,7 +2554,7 @@
     "era7-asia-americas:H-3"
    ],
    "name": "Black Catholics of Cartagena (Sandoval and Claver)",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "not stated",
@@ -2334,8 +2562,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row",
+    "how_far_the_evidence_goes": "archive.org items exist for Sandoval (V-s); nothing opened",
+    "source_wanted": "Sandoval, De instauranda Aethiopum salute (1627); Claver's life by Fernandez",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted Sandoval, De instauranda Aethiopum salute (1627; archive.org items exist, V-s); Claver's life by Fernandez. Related: S-91, S-54, S-85.",
    "question": "Hold?",
    "options": [
@@ -2350,7 +2586,7 @@
     "era7-asia-americas:H-4"
    ],
    "name": "Palmares and the quilombos",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "not stated",
@@ -2358,8 +2594,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "a Portuguese colonial source",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted a Portuguese colonial source.",
    "question": "Hold?",
    "options": [
@@ -2374,7 +2618,7 @@
     "era7-asia-americas:H-5"
    ],
    "name": "Taki Onqoy and the Andean revival of the 1560s",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1560s",
@@ -2382,8 +2626,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "Albornoz's letters; Molina",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted Albornoz's letters; Molina.",
    "question": "Hold?",
    "options": [
@@ -2400,7 +2652,7 @@
     "eras8-9-north-america:NA-9 (see S-55)"
    ],
    "name": "The Franciscan missions of Spanish Florida and New Mexico, 1573-1704",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1573-1704",
@@ -2410,8 +2662,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA and NA: holds)",
+    "where_it_would_sit": "no row; S-55 holds the Pueblo Revolt of 1680 as a gap story pending a primary",
+    "how_far_the_evidence_goes": "V-s: Bolton's outline for Florida (NA); archive.org item for Benavides V-s (AA); no primary opened",
+    "source_wanted": "Benavides, Memorial of 1630; Pareja, Confesionario (1612) [S]; Hackett and Shelby for the Pueblo primary [S]",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted Benavides, Memorial of 1630 (archive.org, V-s). NA: Pareja, Confesionario (1612) [S]; Hackett and Shelby for the Pueblo primary.",
    "question": "One hold for both provinces?",
    "options": [
@@ -2426,16 +2686,24 @@
     "era7-asia-americas:H-7"
    ],
    "name": "The Caribbean before 1815",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "before 1815",
-   "row": "none.",
+   "row": "AA: none. My check: part is carried. `the-moravian-church-at-herrnhut` (VII.4) tells the Moravian mission to St Thomas of 1732 (Dober and Nitschmann, Rebecca Protten; census text). The G89 record ties \"the Caribbean missions before 1815\" to VII.4 and VII.16 (the Baptists; Step 0 Eras 8-9 sweep, line 275). Not told by those rows, as far as AA's search went: the Spanish, French, English and Dutch islands' own churches, and the years before 1650.",
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": "Step 0 Eras 8-9 sweep, line 275: the Caribbean missions before 1815 are tied to VII.4 and VII.16; LA8-1 (a cross-church row for the Caribbean churches of slavery and emancipation, 1815-1906) enters a row from 1815. Context for what a before-1815 item would change. Not a reason for or against.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "VII.4 and VII.16 carry part (see its entry); the rest has no row",
+    "how_far_the_evidence_goes": "nothing opened by AA; du Tertre is [S]",
+    "source_wanted": "du Tertre, Histoire generale des Antilles [S]",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted du Tertre, Histoire generale des Antilles [S].",
    "question": "Hold?",
    "options": [
@@ -2450,7 +2718,7 @@
     "era7-asia-americas:H-8"
    ],
    "name": "Japanese lay confraternities (the konfuraria) and the catechists",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "not stated",
@@ -2458,8 +2726,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (AA: hold)",
+    "where_it_would_sit": "no row",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "a Jesuit or Japanese source",
+    "brief_entry": false
+   },
    "recommendation": "AA: wanted a Jesuit or Japanese source.",
    "question": "Hold?",
    "options": [
@@ -2474,7 +2750,7 @@
     "era7-europe:EU7-17"
    ],
    "name": "The Spanish Protestants and the Bible of the Bear (1569)",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "sixteenth century",
@@ -2484,8 +2760,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU offers a gap story)",
+    "where_it_would_sit": "no row; VI.22's Carranza story touches it",
+    "how_far_the_evidence_goes": "V-s: McCrie's account of Perez, Reyna and Valera; the Biblia del Oso raw text did not download",
+    "source_wanted": "the Biblia del Oso with Reina's Amonestacion; an Inquisition record of the Seville and Valladolid autos",
+    "brief_entry": false
+   },
    "recommendation": "EU: hold; wanted the Biblia del Oso with Reina's Amonestacion; an Inquisition record of the Seville and Valladolid autos.",
    "question": "Hold, or admit as a gap story?",
    "options": [
@@ -2500,7 +2784,7 @@
     "era7-europe:EU7-19"
    ],
    "name": "The Black confraternities of Lisbon and Seville",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "sixteenth and seventeenth centuries [S]",
@@ -2508,8 +2792,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: Hold)",
+    "where_it_would_sit": "no row; the nearest \"slave-born Christianity\" in EU's region",
+    "how_far_the_evidence_goes": "[S] throughout; no source held or opened",
+    "source_wanted": "a compromisso of Our Lady of the Rosary of the Black Men, Lisbon; the Seville brotherhood's rule; a study (Lowe [S])",
+    "brief_entry": false
+   },
    "recommendation": "EU: wanted a compromisso of Our Lady of the Rosary of the Black Men, Lisbon; the Seville brotherhood's rule; a study (Lowe [S]).",
    "question": "Hold here, or pass to the Latin America and Africa passes?",
    "options": [
@@ -2524,7 +2816,7 @@
     "era7-europe:EU7-20"
    ],
    "name": "The radical sects of the English Revolution, 1640-1660",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1640-1660, across the 1650 line",
@@ -2534,8 +2826,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "Fox's Journal and Baxter's autobiography only",
+   "library_lacks": "Winstanley's Declaration from the Poor Oppressed People (1649); the Clarke Papers (the pass's wants)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: Hold)",
+    "where_it_would_sit": "the span crosses the 1650 line; EU handed it to the era 8 pass, which did not take it up",
+    "how_far_the_evidence_goes": "[S]; the Library holds Fox's Journal and Baxter's autobiography only",
+    "source_wanted": "Winstanley's Declaration from the Poor Oppressed People (1649); the Clarke Papers",
+    "brief_entry": false
+   },
    "recommendation": "EU: hold; hand to the era 8 pass; wanted Winstanley's Declaration from the Poor Oppressed People (1649) and the Clarke Papers.",
    "question": "Which pass or owner takes 1640-1660?",
    "options": [
@@ -2550,7 +2850,7 @@
     "eras8-9-north-america:H-1"
    ],
    "name": "Eastern Christians in North America before 1906",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1880s on",
@@ -2558,8 +2858,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "no row; the Uniate rows tell the homelands only",
+    "how_far_the_evidence_goes": "[S]; none held",
+    "source_wanted": "parish and diocesan records; an English life of Alexis Toth [S]",
+    "brief_entry": false
+   },
    "recommendation": "NA: Ruthenian Greek Catholics and Orthodox in Pennsylvania and Canada; Syrian Orthodox [S]; wanted parish and diocesan records; an English life of Alexis Toth [S].",
    "question": "Hold?",
    "options": [
@@ -2574,7 +2882,7 @@
     "eras8-9-north-america:H-2"
    ],
    "name": "French Louisiana and the Illinois country, 1699-1803",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1699-1803 [S]",
@@ -2582,8 +2890,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "no row",
+    "how_far_the_evidence_goes": "[S]; none held or opened",
+    "source_wanted": "Thwaites vols. 59-71; the 1724 Code Noir",
+    "brief_entry": false
+   },
    "recommendation": "NA: wanted Thwaites vols. 59-71; the 1724 Code Noir.",
    "question": "Hold?",
    "options": [
@@ -2597,7 +2913,7 @@
     "eras8-9-north-america:H-4"
    ],
    "name": "The Cherokee: Moravian and Presbyterian missions, Worcester, the Removal",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "not stated",
@@ -2605,8 +2921,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "no row; meets S-23",
+    "how_far_the_evidence_goes": "[S]; none held",
+    "source_wanted": "Springplace mission records [S]; Cherokee Phoenix [S]",
+    "brief_entry": false
+   },
    "recommendation": "NA: wanted Springplace mission records [S]; Cherokee Phoenix [S].",
    "question": "Hold?",
    "options": [
@@ -2621,7 +2945,7 @@
     "eras8-9-north-america:H-6"
    ],
    "name": "The Middle and Southern colonies' awakening (Log College, Davies, the Separate Baptists at Sandy Creek)",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "not stated",
@@ -2629,8 +2953,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "a phrase in the New England row; S-10 is where Tennent and Davies would sit",
+    "how_far_the_evidence_goes": "Davies is held (V, NA-2); the rest [S]",
+    "source_wanted": "the Separate Baptists' records [S]",
+    "brief_entry": false
+   },
    "recommendation": "NA: Davies is held (V); wanted the Separate Baptists' records [S].",
    "question": "Hold?",
    "options": [
@@ -2645,7 +2977,7 @@
     "eras8-9-north-america:H-7"
    ],
    "name": "A regional row of British North America after 1763 (Loyalists, Black Loyalists, Methodists of Upper Canada, the Kirk)",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "after 1763",
@@ -2653,8 +2985,16 @@
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "no row; S-56 waits on it as an option",
+    "how_far_the_evidence_goes": "the Library holds none; the 1885 History of the Presbyterian Church in the Dominion of Canada is located [S]",
+    "source_wanted": "records",
+    "brief_entry": false
+   },
    "recommendation": "NA: wanted records; the 1885 History of the Presbyterian Church in the Dominion of Canada is located [S].",
    "question": "Hold?",
    "options": [
@@ -2669,21 +3009,29 @@
     "eras8-9-north-america:H-8"
    ],
    "name": "The Doukhobors' move to Canada, 1899",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1899",
-   "row": "none. NA calls it outside its pass (the Russian pass); the era 7 passes cover 1517-1650 only, so no pass in this sweep carries it.",
+   "row": "none. NA calls it outside its pass (the Russian pass); the era 7 passes cover 1517-1650 only, so no pass in this sweep carries it. The Dukhobors are not told by any row in the census.",
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
-   "recommendation": "NA: located papersrelatingto00cana [S].",
-   "question": "Hold, or hand to the earlier Russia and Eastern Europe sweep's owner?",
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": "G89-46 (ME-6, 2026-11-10, ruled \"all recommended\"): assess each body (Dukhobors, Molokans) under Section A, then an era 9 row for what clears; ME-6's dates include the 1899 move to Canada. Admitting this candidate would bear on that ruling. Context, not a reason for or against.",
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (NA: hold)",
+    "where_it_would_sit": "no row (see its entry for the ME-6 context)",
+    "how_far_the_evidence_goes": "located papersrelatingto00cana [S]",
+    "source_wanted": "papersrelatingto00cana [S]",
+    "brief_entry": false
+   },
+   "recommendation": "NA: located papersrelatingto00cana [S]; the pass names it as a want and proposes nothing more.",
+   "question": "Name it as a want here, or hand it to the Russia owner?",
    "options": [
-    "(a) Hold.",
-    "(b) Hand on."
+    "(a) Name it with its want and wait for a source.",
+    "(b) Hand it to the earlier Russia and Eastern Europe sweep's owner."
    ],
    "recommended_option": "(a)."
   },
@@ -2693,7 +3041,7 @@
     "eras8-9-west-north-europe:C14"
    ],
    "name": "Catholic Spain and Portugal at home, 1650-1906",
-   "kind": "Hold",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
    "kind_note": "6 Hold",
    "span": "1650-1906",
@@ -2703,8 +3051,16 @@
    ],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
+   "library_holds": "Molinos, Teresa and John of the Cross, Vieira, `mercati_raccolta-di-concordati-ita-fra-lat_1919.txt` (header not read)",
+   "library_lacks": "an own-voice Spanish or Portuguese church text; a Spanish scholar's study (the pass's wants)",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (WN: hold)",
+    "where_it_would_sit": "no row; VII.19 names the Jesuit expulsions and the Inquisition",
+    "how_far_the_evidence_goes": "V (online) for two facts in Lea 1906; held: Molinos, Teresa and John of the Cross, Vieira, one concordats file (header not read)",
+    "source_wanted": "an own-voice Spanish or Portuguese church text; a Spanish scholar's study",
+    "brief_entry": false
+   },
    "recommendation": "WN: hold; wanted an own-voice Spanish or Portuguese church text and a Spanish scholar's study.",
    "question": "Put the want on the wants list, or treat Iberia as lines in VII.19?",
    "options": [
@@ -2716,26 +3072,703 @@
   {
    "id": "S-100",
    "pass_ids": [
-    "eras8-9-west-north-europe:notes 5 and \"Sorted without a candidate\""
+    "eras8-9-west-north-europe:notes 5 (logged but not assessed)"
    ],
-   "name": "Logged but not assessed in eras 8-9 Europe",
-   "kind": "Hold",
+   "name": "The Dutch Reformed Church (Hervormde Kerk) after 1650",
+   "kind": "Hold (named, no source held yet)",
    "kind_no": 6,
-   "kind_note": "6 Hold",
-   "span": "1650-1906",
-   "row": "none.",
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: not assessed here (the Dutch passes are outside its scope of sources); logged as an open question in its notes; not told",
    "evidence": [],
    "readings": [],
    "source_limits": null,
-   "library_holds": null,
-   "library_lacks": null,
-   "recommendation": "WN: no source opened for any: the Dutch Reformed Church after 1650 (Hervormde Kerk), the Labadists (1669-1732), the Swiss Reformed churches, the Church of Ireland and Ulster Presbyterians (see S-14), the nineteenth-century Catholic congregations (Salesians and others), the Prussian Union of 1817.",
-   "question": "Log them in the Open-Gaps record, or run a pass on them?",
-   "options": [
-    "(a) Log them.",
-    "(b) A further pass."
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened (WN: \"no source opened\")",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-101",
+   "pass_ids": [
+    "eras8-9-west-north-europe:names.md #46",
+    "eras8-9-west-north-europe:notes 5"
    ],
-   "recommended_option": "(a)."
+   "name": "The Labadists and Jean de Labadie",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: not told; hold, small, not assessed",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened (WN: \"none (small; no source opened)\")",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-102",
+   "pass_ids": [
+    "eras8-9-west-north-europe:notes 5"
+   ],
+   "name": "The Swiss Reformed churches",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: logged but not assessed",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-103",
+   "pass_ids": [
+    "eras8-9-west-north-europe:notes 5",
+    "eras8-9-west-north-europe:names.md #47 and C2 (question)"
+   ],
+   "name": "The Church of Ireland and the Ulster Presbyterians (with the Orange Order)",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: not told; the question of whether they are told with the Catholic majority is S-14",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (S-14 weighs separate rows or a log)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened (WN: \"no source opened\")",
+    "source_wanted": "no source named yet; see S-14 for what EU and WN name for Ireland",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-104",
+   "pass_ids": [
+    "eras8-9-west-north-europe:notes 5"
+   ],
+   "name": "The nineteenth-century Catholic congregations (Salesians and others)",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: logged but not assessed",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-105",
+   "pass_ids": [
+    "eras8-9-west-north-europe:notes 5"
+   ],
+   "name": "The Prussian Union of 1817",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: logged but not assessed",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-106",
+   "pass_ids": [
+    "era7-europe:names.md #14 and #15"
+   ],
+   "name": "Sir Thomas More and John Fisher",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told; \"A historian expects him; no candidate written\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "\"an English Catholic martyr line in VI.7 would be the home\" (EU)",
+    "how_far_the_evidence_goes": "nothing opened (\"no source held or opened\")",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-107",
+   "pass_ids": [
+    "era7-europe:names.md #17"
+   ],
+   "name": "The Dissolution of the monasteries and the Pilgrimage of Grace",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told; V.24 (Later Carthusians) ends 1534",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "\"A line in VI.4 is possible\" (EU)",
+    "how_far_the_evidence_goes": "no source opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-108",
+   "pass_ids": [
+    "era7-europe:names.md #23",
+    "era7-europe:notes"
+   ],
+   "name": "William Laud, the Caroline divines, Lancelot Andrewes and John Donne",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told; Little Gidding and George Herbert appear only in the Little Gidding gap story",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "\"Possible story inside VI.4\" (EU)",
+    "how_far_the_evidence_goes": "no source opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-109",
+   "pass_ids": [
+    "era7-europe:names.md #33"
+   ],
+   "name": "Jenny Geddes and the Prayer Book riot of 1637",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-110",
+   "pass_ids": [
+    "era7-europe:names.md #55",
+    "era7-europe:summary"
+   ],
+   "name": "The Venetian Interdict of 1606 (with Paolo Sarpi)",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: the Interdict is not told; Sarpi is named in VI.22 as a Trent historian",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-111",
+   "pass_ids": [
+    "era7-europe:names.md #54"
+   ],
+   "name": "Giordano Bruno",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told; \"Not proposed (no source; not a church body)\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: not a church body)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened (\"no source\")",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-112",
+   "pass_ids": [
+    "era7-europe:names.md #78"
+   ],
+   "name": "The Spanish Armada",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: not told; \"Not proposed; political, no source opened\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: political)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-113",
+   "pass_ids": [
+    "era7-europe:notes (also considered)"
+   ],
+   "name": "Moriscos and conversos in Spain",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: \"the Library holds no source, and the topic is not a church body. Not proposed.\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: not a church body)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source held or opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-114",
+   "pass_ids": [
+    "era7-europe:notes (also considered)"
+   ],
+   "name": "Rosicrucians and Paracelsus",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EU: \"Boehme is a gap story already; the others are not church bodies. Not proposed.\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (EU: not church bodies)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-115",
+   "pass_ids": [
+    "era7-east-africa:names.md"
+   ],
+   "name": "Primoz Trubar, Slovene and Croatian Protestant books",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EA: not told",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source opened; \"not proposed\"",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-116",
+   "pass_ids": [
+    "era7-east-africa:names.md"
+   ],
+   "name": "The Codex Alexandrinus (Lucaris's gift to Charles I)",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "EA: not told; no row names it",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "\"I did not open a source for the gift\" (EA)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-117",
+   "pass_ids": [
+    "era7-asia-americas:notes (Orthodox river)"
+   ],
+   "name": "The Armenians of India",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "AA: not on the tree",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "\"no source\" (AA)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-118",
+   "pass_ids": [
+    "era7-asia-americas:notes (Orthodox river)"
+   ],
+   "name": "Orthodoxy in Siberia",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "AA: no row covers it; AA hands it to the Russia pass",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "nothing opened by AA",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-119",
+   "pass_ids": [
+    "eras8-9-north-america:names.md #21",
+    "era7-asia-americas:names"
+   ],
+   "name": "Kateri Tekakwitha",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "NA: not told",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "\"no source held\" (NA)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-120",
+   "pass_ids": [
+    "eras8-9-north-america:names.md #18"
+   ],
+   "name": "The Acadians",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "NA: not told; the Quebec-era row names Acadia only for 1610; NA lists the Acadians among what the Library lacks (S-13)",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no source held (NA)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-121",
+   "pass_ids": [
+    "era7-asia-americas:names.md #29"
+   ],
+   "name": "Inca Garcilaso de la Vega",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "AA: not told; no census hit",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "kind not yet judged (a Who test has not been run by the pass)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "not stated by the pass",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-122",
+   "pass_ids": [
+    "eras8-9-west-north-europe:names.md #33"
+   ],
+   "name": "Soren Kierkegaard",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: not told; \"Who test not met on held sources\"",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "Who (WN applied the Who test; it is not met on held sources)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no held source (WN)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
+  },
+  {
+   "id": "S-123",
+   "pass_ids": [
+    "eras8-9-west-north-europe:names.md #34"
+   ],
+   "name": "N. F. S. Grundtvig",
+   "kind": "Hold (named, no source held yet)",
+   "kind_no": 6,
+   "kind_note": "6 Hold (named, no source held yet)",
+   "span": "not stated by the pass",
+   "row": "WN: not told",
+   "evidence": [],
+   "readings": [],
+   "source_limits": null,
+   "library_holds": "not stated by the pass",
+   "library_lacks": "not stated by the pass",
+   "earlier_ruling_on_this_ground": null,
+   "named_no_source_held_yet": {
+    "kind_once_sourced": "Who (WN names him with Kierkegaard; the Who test is not met on held sources)",
+    "where_it_would_sit": "not stated by the pass",
+    "how_far_the_evidence_goes": "no held source (WN)",
+    "source_wanted": "no source named yet",
+    "brief_entry": true
+   },
+   "recommendation": "named by the pass; no candidate written",
+   "question": "How does the tree show a named item with no source held? See cross-cutting question 9.",
+   "options": [],
+   "recommended_option": ""
   }
  ]
 }
