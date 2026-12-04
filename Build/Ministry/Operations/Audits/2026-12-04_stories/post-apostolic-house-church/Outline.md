@@ -4,7 +4,7 @@ Tradition, told in three parts (Mark's ruling, `Header.md`). Rows are `Source_Sh
 
 ## The heart
 
-- **The essence:** In the generations after the apostles died, from the late first century to the late second, Christians in Antioch, the cities of Asia and Rome each called their church "the church of God sojourning" in its city, living there as strangers. They gave themselves to the Lord's day thanksgiving over bread and cup and to caring for those in need, and, scattered as they were, held together by letters and messengers carried between them. S01-S04, S14, S23, S09, S22, S32. Documented; span Widely Accepted (S03).
+- **The essence:** In the generations after the apostles died, from the late first century to the late second, Christians met in Antioch, the cities of Asia, Corinth and Rome, and their churches wrote to one another as 'the church of God sojourning' in this city or that, living there as strangers (S01 holds the phrase for Rome, Corinth, Philippi, Smyrna and Philomelium; no held line from Antioch uses it). They gave themselves to the Lord's day thanksgiving over bread and cup and to caring for those in need, and, scattered as they were, held together by letters and messengers carried between them. S01-S04, S14, S23, S09, S22, S32. Documented; span Widely Accepted (S03).
 - **Who they were:** each city's church, "sojourning" there (S01). Documented.
 - **When and where:** S02, S03; brought into being by the apostles' death and the leaders appointed after them (S04). Documented.
 - **What they believed:** S11, S12, S21, S23. Documented.
@@ -29,7 +29,7 @@ Three parts. Planned: part one ~370 words, part two ~360, part three ~380; ~1,11
 
 ## Words to explain
 
-sojourning: living somewhere as strangers, not citizens (S01). Elders: the senior men who led a church together (S07). Two Ways: a teaching of two ways, life and death, learned before baptism (S11). Living water: running water (S13). Thanksgiving: the prayer of thanks over bread and cup, and sharing them (S14, S23). The Lord's day: Sunday (S15). Memoirs of the apostles: Justin's name for the Gospels (S23). President: the one who led the gathering (S23). *Ministrae*: "servers" (S16, G6). Proconsul: the Roman governor (S30). Caesar's fortune: the emperor's luck; swear by it and go free, the proconsul said (S30). Fourteenth day of the moon: the day the Jewish people were commanded to sacrifice the lamb (S34). Cut off: no longer sharing the thanksgiving (S35).
+sojourning: living somewhere as strangers, not citizens (S01). Elders: the senior men who led a church together (S07). Two Ways: a teaching of two ways, life and death, learned before baptism (S11). Living water: running water (S13). Thanksgiving: the prayer of thanks over bread and cup, and sharing them (S14, S23). The Lord's day: Sunday (S15). Memoirs of the apostles: Justin's name for the Gospels (S23). President: the one who led the gathering (S23). *Ministrae*: "servers" (S16, G6). Proconsul: the Roman governor (S30). Caesar's fortune: the emperor's luck; swear by it and go free, the proconsul said (S30). Fourteenth day of the moon: the day the Jewish people were commanded to sacrifice the lamb (S34). Cut off: no longer sharing the thanksgiving (S35). Birthday of his martyrdom: the yearly day of his death, which Smyrna called its birthday (S30a; the 1885 note, 'Literally, the birth-day'). The Saviour's passover: the feast of Christ's suffering and rising that the fast led up to; Asia ended the fast on the fourteenth day of the moon, other churches only on the day of the resurrection (S34).
 
 ## Shape
 
@@ -59,9 +59,9 @@ None (Header).
 
 1. Opening.
 2. Why: Corinth removed some elders; Rome blames envy and one or two persons; Corinth's side is lost (S06). Rome's reason: the chain from God to Christ to the apostles to leaders; blameless men appointed with the whole church's consent cannot justly be put out (S07). Outcome not held.
-3. Under Trajan, Pliny in Bithynia: three askings, then punishment, because obstinacy deserved it (S16). His test frees those who call on the gods, offer to the emperor's image and curse Christ, which true Christians, it was said, will not do (S16a). All of Bithynia credited to him as he comes in.
+3. Under Trajan, Pliny in Bithynia: three askings, then punishment, because obstinacy deserved it (S16). His test frees those who call on the gods, offer to the emperor's image and curse Christ, which true Christians, it was said, cannot be made to do (S16a). All of Bithynia credited to him as he comes in.
 4. What former members told him: hymn before dawn, oath against wrongdoing, common meal given up after his ban on associations; the two *ministrae* tortured to find the truth; many, everywhere (S16).
-5. Ignatius, bishop of Antioch, brought bound toward Rome for the name and hope Christians share, hoping to fight beasts (S18). His letters: widows, frequent meeting, slaves with the common-fund limit (S19); the bishop (S20, Contested, G1); Jesus truly born, suffered, raised, against those who deny it (S21); Smyrna's families and the house of Tavias greeted by name (S05).
+5. Ignatius, bishop of Antioch, brought bound toward Rome for the name and hope Christians share, hoping to fight beasts (S18). His letters: widows, frequent meeting, slaves with the common-fund limit (S19); his reason: that they may obtain from God a better liberty, and not be found slaves to their own desires (S19, ANF1 8693-8699); the bishop (S20, Contested, G1): nothing in the church without the bishop, and only a thanksgiving he leads or entrusts is proper; his reason: where the bishop appears let the people be, as where Jesus Christ is, there is the whole (catholic) church (S20, ANF1 8277-8288); Jesus truly born, suffered, raised, against those who deny it (S21); Smyrna's families and the house of Tavias greeted by name (S05).
 6. Close: Polycarp gathers Ignatius's letters and sends them to Philippi for their teaching of faith and patience (S22).
 
 **Ending.** The letters passed on (S22).
@@ -72,8 +72,8 @@ None (Header).
 
 1. Opening. Explain, in one clause: he was put to death because he would not swear by Caesar's fortune and curse Christ, after serving him eighty-six years (S30, narrator's words; his own story is his page's).
 2. There they hope to gather with joy, as they can, to keep the birthday of his martyrdom, for the dead and those to come; the twelfth to die there; the account sent farther on (S30, S30a).
-3. Corinth's bishop to Rome: Rome's letter read on the Lord's day and kept for reading, like the earlier one; Rome's gifts to many churches and to believers in the mines, kept up by its bishop (S32).
-4. Victor, presiding over Rome's church, tries to cut off Asia's churches, no longer sharing the thanksgiving with them. Explain: Asia ended the fast on the fourteenth day of the moon, from an older tradition; others only on the day of the resurrection (S34); Victor's reason, in Eusebius's report, that they held wrong teaching. Bishops rebuke him (S35).
+3. Corinth's bishop to Rome: Rome's letter read on the Lord's day and kept for reading, like the earlier one; Rome's gifts to many churches and to believers in the mines, kept up by its bishop (S32); a later witness: kept down to the persecution of his own day (S32, IV.23.9).
+4. Victor, presiding over Rome's church, tries to cut off Asia's churches, no longer sharing the thanksgiving with them. Explain: the fast before the feast they called the Saviour's passover; Asia ended the fast on the fourteenth day of the moon, from an older tradition; others only on the day of the resurrection (S34); Victor's reason, in Eusebius's report, that they held wrong teaching. Bishops rebuke him (S35).
 5. Irenaeus, keeping the Lord's day himself, writes from Gaul: their forebears fasted differently; Quote 3 (S36).
 6. Close: none cast out, and the elders before Victor sent the thanksgiving to those of other communities who kept the other day (S36). No outcome (G9).
 
@@ -101,7 +101,7 @@ Justin (Justin Martyr), Pliny (Pliny the Younger), Ignatius (Ignatius of Antioch
 
 ## Connection to carry into the story
 
-To Rome's church of the third century (continued as): Rome's gifts to many churches "from the beginning", kept up by its bishop (S32), and Victor presiding over that church in Irenaeus's day (S35). Through these acts the listener must see that Rome was one of these scattered churches and the one that carried their giving and leadership on. Between churches, letters passed: Rome's to Corinth, still read on the Lord's day (S32); Ignatius's, sent on by Polycarp (S22); Smyrna's, sent farther (S30).
+To Rome's church of the third century (continued as): Rome's gifts to many churches 'from the beginning', kept up by its bishop (S32), a custom a later witness says Rome still kept 'down to the persecution in our own days' (S32, NPNF1 25093-25096). And Victor presiding over that church in Irenaeus's day (S35). The listener must see that Rome was one of these scattered churches, and that its custom of giving was carried on past them. Between churches, letters passed: Rome's to Corinth, still read on the Lord's day (S32); Ignatius's, sent on by Polycarp (S22); Smyrna's, sent farther (S30).
 
 ## Links
 
@@ -118,6 +118,7 @@ Sheet section E. Credited in the story: Pliny, for all of Bithynia; Rome's lette
 - Any year: none (G2, G3, G5).
 - "deaconesses": "two slave women called *ministrae*, servers" (G6).
 - "as God": "as to a god" (S16).
+- 'true Christians will not / cannot do this' as Pliny's or the narrator's fact: 'which, it was said, true Christians cannot be made to do' (S16a).
 - "executed": "led away to punishment" (S16).
 - The hymn and oath as the faithful's own account: former members told Pliny (S16).
 - That Ignatius died in Rome or by beasts: he hoped to fight beasts (S18).

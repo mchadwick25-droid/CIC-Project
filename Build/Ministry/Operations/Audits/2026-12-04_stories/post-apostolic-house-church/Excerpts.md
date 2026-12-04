@@ -1001,7 +1001,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 19453: elder, was a man of great literary attainments and an intimate friend
 ```
 
-### NPNF1 19466-19516
+### NPNF1 19466-19551
 ```
 19466: treated in the same way as the strong; whether pardon should be granted
 19467: to the penitent, or he who has ever been a Christian gain nothing by
@@ -1054,6 +1054,41 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 19514: temples, which were almost deserted, are now beginning to be
 19515: frequented, and the sacred rites, which were for a long time
 19516: interrupted, to be resumed, and fodder for the victims to be sold, for
+19517: which previously hardly a purchaser was to be found. From which it is
+19518: easy to gather how great a multitude of men may be reformed if there is
+19519: given a chance for repentance.”</p>
+19520: 
+19521: <p class="MsoEndnoteText" id="iii.viii.xxxiii-p4">The reply of
+19522: Trajan—commonly called “Trajan’s
+19523: Rescript”—reads as follows: “Thou hast followed the
+19524: right course, my Secundus, in treating the cases of those who have been
+19525: brought before thee as Christians. For no fixed rule can be laid down
+19526: which shall be applicable to all cases. They are not to be searched
+19527: for; if they are accused and convicted, they are to be punished;
+19528: nevertheless, with the proviso that he who denies that he is a
+19529: Christian, and proves it by his act (<i>re ipsa</i>),—i.e. by
+19530: making supplication to our gods,—although suspected in regard to
+19531: the past, may by repentance obtain pardon. Anonymous accusations ought
+19532: not to be admitted in any proceedings; for they are of most evil
+19533: precedent, and are not in accord with our age.”</p></note> At the same time, he informed him in his
+19534: communication that he had not heard of their doing anything profane or
+19535: contrary to the laws,—except that they arose at dawn<note place="end" n="892" id="iii.viii.xxxiii-p4.1"><p class="endnote" id="iii.viii.xxxiii-p5"> <span lang="EL" class="Greek" id="iii.viii.xxxiii-p5.1">ἅμα
+19536: τῇ žῳ
+19537: διεγειρομένους</span>. See note 9, below.</p></note> and sang hymns to Christ as a God; but
+19538: that they renounced adultery and murder and like criminal offenses, and
+19539: did all things in accordance with the laws.</p>
+19540: 
+19541: <p id="iii.viii.xxxiii-p6">2. In reply to this Trajan made
+19542: the following decree: that the race of Christians should not be sought
+19543: after, but when found should be punished. On account of this the
+19544: persecution which had threatened to be a most terrible one was to a
+19545: certain degree checked, but there were still left plenty of pretexts
+19546: for those who wished to do us harm. Sometimes the people, sometimes the
+19547: rulers in various places, would lay plots against us, so that, although
+19548: no great persecutions took place, local persecutions were nevertheless
+19549: going on in particular provinces,<note place="end" n="893" id="iii.viii.xxxiii-p6.1"><p class="endnote" id="iii.viii.xxxiii-p7"> This is a very good statement of the case. There was nothing
+19550: approaching a universal persecution,—that is a persecution
+19551: simultaneously carried on in all parts of the empire, until the time of
 ```
 
 ### NPNF1 19736-19746
@@ -1449,7 +1484,7 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 
 ## MIRBT = `cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt`
 
-### MIRBT 2762-2805
+### MIRBT 2762-2823
 ```
 2762: SCHAEDEL,  Plinius  d.  J.  und  Cassiodorius  Senator  (Progr.),  Darmst.  87;  AJKleffnee,  Briefw. 
 2763: 
@@ -1495,6 +1530,24 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 2803: diu  intermissa  repeti  pastumque  venire  victimarum,  cuius  adhuc  rarissimus  emptor  in- 
 2804: veniebatur.   Ex  quo  facile  est  opinari,  quae  turba  hominum  emendari  possit,  si  sit  pae- 
 2805: nitentiae locus. 
+2806: 
+2807: 15.        2.  Reskript  des  Kaisers  Trajan  über  die  Christen. 
+2808: 
+2809: Traianus  Phnio.  Actum  quem  debuisti,  mi  Secunde,  in  excutiendis  causis  eorum,  qui  45 
+2810: Christiani  ad  te  delati  fuerant,  secutus  es.  Neque  enim  in  Universum  ahquid,  quod  quasi 
+2811: certam  formam  habeat,  constitui  potest.   Conquirendi  non  sunt:si  deferantur 
+2812: 
+2813: 
+2814: 6  Das  altrömische  Taufbekenntnis.  —  Das  Jüngere  „apostolische"  Symbol. 
+2815: 
+2816: et  argiiantur,  puniendi  sunt,  ita  tarnen,  ut  qui  negaverit  se  Christianum  esse  idque  re 
+2817: ipsa  manifestum  fecerit,  id  est  supplicando  dis  nostris,  quam\äs  suspectus  in  praeteritum, 
+2818: veniam  ex  paenitentia  impetret.  Sine  auctore  vero  propositi  libelli  in  nullo  crimine  locum 
+2819: habere  debent.  Nam  et  pessimi  exempli  nee  nostri  saeculi  est. 
+2820: 
+2821: 5         16.      Das  altrömische  Taufbekenntnis  (1.  Hälfte  des  2.  Jahrli.). 
+2822: 
+2823: Griechisch  überliefert  in  dem  sog.  Psalterium  d.  Königs  Aeihelstan  (f  941),  lateinisch  in  dem  Ox- 
 ```
 
 ## DISS = `cic/texts/disselhoff_jubilate-denkschrift-kaiserswerth-deu_1886.txt`
