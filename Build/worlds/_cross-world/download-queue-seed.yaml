@@ -33573,3 +33573,80 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: schleiermacher_ueber-die-religion-deu_unger1799.txt
+  - title: 'Methodistiaeth Cymru, vol. II (1854)'
+    author: 'John Hughes'
+    translator: ''
+    year: '1854'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: the Calvinistic Methodists'' own county-by-county history, written in the 1850s, about the Revival and its continuation after 1815; vol. II holds Cardigan, Caernarfon, Pembroke, Montgomery, Carmarthen and Anglesey.'
+    url: https://archive.org/details/methodistiaethcy02hughuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hughes-john_methodistiaeth-cymru-v2-cym_1854.txt
+  - title: 'Methodistiaeth Cymru, vol. III (1856)'
+    author: 'John Hughes'
+    translator: ''
+    year: '1856'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: the Calvinistic Methodists'' own history, last volume: the south and north-east Welsh counties, the Welsh Methodists in England and America, and an account of the connexion''s constitution and influence, written in 1856.'
+    url: https://archive.org/details/methodistiaethcy03hughuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hughes-john_methodistiaeth-cymru-v3-cym_1856.txt
+  - title: 'Hanes eglwysi annibynol Cymru, vol. IV (1875)'
+    author: 'Thomas Rees and John Thomas'
+    translator: ''
+    year: '1875'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: the Welsh Independents'' own church-by-church history, last volume (Denbigh, Cardigan, Flint, Brecon, the Welsh churches in England, with an appendix to 1874).'
+    url: https://archive.org/details/haneseglwysianni04rees
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt
+  - title: 'History of Protestant Nonconformity in Wales, 2nd edition (1883)'
+    author: 'Thomas Rees'
+    translator: ''
+    year: '1883'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: an English-language survey of Welsh nonconformity to 1882, with its chapters on 1735-1800 and on 1801-1882.'
+    url: https://archive.org/details/historyofprotest00rees
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883.txt
+  - title: 'Cofiant y Parchedig John Jones, Talsarn (preface 1874)'
+    author: 'Owen Thomas'
+    translator: ''
+    year: '1874'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: the life of a Calvinistic Methodist preacher, most of whose ministry fell after 1815, with a long survey of the doctrinal disputes of Wales to 1841.'
+    url: https://archive.org/details/O.ThomasCofiantJohnJonesTalsarn
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download; the title page gives no year, the preface is dated 28 March 1874'
+    status: downloaded
+    vendored_as: thomas-owen_cofiant-john-jones-talsarn-cym_1874.txt
+  - title: 'Sermons of Christmas Evans, with a memoir and portraiture by Joseph Cross (1849)'
+    author: 'Christmas Evans'
+    translator: 'Joseph Cross'
+    year: '1849'
+    world: 'the-welsh-revival-tradition (S-20, held ahead of its entry)'
+    why: 'S-20: a Welsh Baptist preacher''s sermons in an English translation of 1846, with a memoir of his life from 1766 to 1838.'
+    url: https://archive.org/details/sermonsofchristm00evan_1
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: evans-christmas_sermons_cross1849.txt
+  - title: 'The Welsh Disestablishment Bill, 1912, with explanatory notes'
+    author: 'R. W. Fowell and L. George Dibdin'
+    translator: ''
+    year: '1912'
+    world: 'no entry yet (S-20, held ahead of its entry)'
+    why: 'S-20: the text of the Welsh Disestablishment Bill of 1912 with notes from the Church-defence side, the law behind the Welsh chapels'' and the Church''s position after 1815.'
+    url: https://archive.org/details/welshdisestablis00fowe
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fowell-dibdin_welsh-disestablishment-bill_1912.txt

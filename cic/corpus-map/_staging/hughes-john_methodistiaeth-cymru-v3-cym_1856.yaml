@@ -1,0 +1,17 @@
+source_file: hughes-john_methodistiaeth-cymru-v3-cym_1856.txt
+assignments:
+- row_id: hughes-john_methodistiaeth-cymru-v3-cym_1856--methodistiaeth-cymru-vol-iii-the-county-histories-glamorgan
+  work: 'Methodistiaeth Cymru, vol. III: the county histories (Glamorgan, Denbigh, Flint, Radnor, Brecon,
+    Monmouth), the Welsh Methodists in England and America, and the fifth division on the connexion''s
+    constitution and influence'
+  author: hughes-john
+  locus: from file line 528 (the county histories begin at host line 516 with Glamorgan; the fifth division
+    from file line 26028)
+  atlas_ids:
+  - the-welsh-revival-tradition
+  role: context
+  confidence: provisional
+  note: The Calvinistic Methodists' own history, county by county, written in the 1850s after the entry's
+    window, about it and its continuation after 1815; vol. I (1851) is held on the same entry. Held ahead
+    of S-20.
+  language: cym
