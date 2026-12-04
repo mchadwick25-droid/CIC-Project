@@ -13,6 +13,11 @@
 
 Part one stands alone. Each later part can be started by itself, and one leads to the next, so that a listener who hears them all has the full story.
 
+- Each part has a title from the subject's own story: a place, a time or an act.
+- A later part opens with one sentence that says the center again, with who, where and when.
+- The break falls at a turn in the story.
+- No sentence only promises what comes next.
+
 ## Sentences
 
 - Sentences average 12 to 20 words.

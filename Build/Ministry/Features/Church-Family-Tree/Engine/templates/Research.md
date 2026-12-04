@@ -31,6 +31,11 @@ Where the surviving record is lopsided, and why:
 | Quote, as printed | File and lines | Original-language line, or "not held" | Rendering in today's English | Home |
 |---|---|---|---|---|
 
+## Connections
+
+| What passed to or from another entry on the tree | The other entry | Kind of tie (met, taught, wrote to, received from) | Rows |
+|---|---|---|---|
+
 ## Words to explain
 
 | Word | The plain word to say first |

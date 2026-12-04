@@ -7,7 +7,7 @@
 1. Write from the plan and the research file only. Every sentence stands on a row.
 2. Follow the plan's center, weights and parts. If the writing shows the plan is wrong, stop and say so. Do not write around it.
 3. Read the models of your kind for how a brief sounds, never for words to reuse.
-4. A brief of one part is `<slug>.brief.txt`. A brief in parts is `<slug>.part1.txt`, `<slug>.part2.txt` and so on. Separate paragraphs with a blank line.
+4. A brief of one part is `<slug>.brief.txt`. A brief in parts is `<slug>.part1.txt`, `<slug>.part2.txt` and so on, with `<slug>.titles.txt` holding one title to a line. Separate paragraphs with a blank line.
 5. Fill `Evidence.md` as you write.
 6. Run `python checks/check_brief.py work/<slug>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences).
 7. Re-read your work for the three faults (`standard/rigor.md`), then against each line of `Bar.md`.

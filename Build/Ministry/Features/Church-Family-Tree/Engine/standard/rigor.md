@@ -20,7 +20,7 @@ A claim is as large as its sources and no larger. One source in one city is told
 
 ## Quotes
 
-Use only the research file's quotes, word for word in the rendering it gives, and only where their words do what the narrator's cannot. A quote unclear in English by itself may stand with its plain sense alongside.
+Use only the research file's quotes, word for word in the rendering it gives, and only where their words do what the narrator's cannot. A quote unclear in English by itself may stand with its plain sense alongside. A quote another brief on the tree already uses may be used again only where its author or subject touched both people or traditions.
 
 ## The evidence record
 

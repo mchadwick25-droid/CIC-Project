@@ -16,7 +16,7 @@ If there is no room to explain it, leave it out. If the old sources never explai
 
 ## Names
 
-Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed.
+Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed. Spell each name as the census spells it.
 
 ## Nothing machine-made
 

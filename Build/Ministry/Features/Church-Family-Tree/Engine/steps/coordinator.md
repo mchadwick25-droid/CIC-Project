@@ -9,7 +9,7 @@
 2. **Plan** (`steps/plan.md`).
 3. **Plan test:** the source check and the six seats, side by side. Then `python checks/tally.py work/<slug> plan`.
 4. **Write** (`steps/write.md`), by the author who planned it.
-5. **Check:** the source check and the six seats, side by side. Then `python checks/tally.py work/<slug> brief`, which also runs the script.
+5. **Check:** the source check and the six seats, side by side, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the script.
 6. **Mend,** once, by the same author. Then the **recheck** by a fresh hand, and `python checks/tally.py work/<slug> recheck`.
 7. **Card** (`steps/card.md`), then the **card check** (`steps/card-check.md`).
 8. **Release** (`steps/release.md`).
@@ -24,7 +24,7 @@
 | A change applied word for word | Haiku |
 | Counting, limits, Mark's pages | Scripts |
 
-Every hand is fresh, except the author, who plans, writes and mends. Send each its step page and three facts: the subject, its kind and its folder. Send nothing more.
+How you run the thread, and what each hand is sent, is in `steps/thread.md`.
 
 ## Passing
 
@@ -38,7 +38,3 @@ Every hand is fresh, except the author, who plans, writes and mends. Send each i
 ## Three rounds
 
 Every plan test, check and recheck is a round, and a brief has three in all. After the third, a brief that has not passed goes to Mark with its reports. There is no fourth.
-
-## What you record
-
-After each hand, `python checks/tally.py work/<slug> usage <hand> <tokens>`. At the end, the same with `outcome <released|exception|pulled-back>`. Mark's rulings go in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, quoted.

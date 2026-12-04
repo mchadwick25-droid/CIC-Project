@@ -23,7 +23,7 @@ match: <yes|partly|no>
 
 ## On a brief
 
-Read the brief. Write `seats/brief-<seat>.md`, opening with:
+Read the brief. Where it has parts, answer question 1 for part one before hearing the rest. Write `seats/brief-<seat>.md`, opening with:
 
 ```
 seat: <seat>
@@ -35,18 +35,18 @@ match: <yes|partly|no>
 ```
 
 1. **Retell it:** who or what this was, what happened, what it was about, and why the connection matters.
-2. **Story or list?** A source named in place of what happened, a summary and then the same events again, or a run of dated one-line events makes a list.
+2. **Story or list?** A list names sources in place of what happened, sums up and then tells the events again, or runs dated one-line events.
 3. **Whose story was it:** the people's, or their recorders'?
 4. **Did it talk down?** `Bar.md` line 23 defines it.
-5. **Did the narrator stay a witness?** `Bar.md` line 24 says what breaks it.
+5. **Did the narrator stay a witness?** See `Bar.md` line 24.
 6. **Only now open `Center.txt`.** Does your retelling match it?
 
 Then one row for each line you would send back, under the heading `| Bar | Sentence | What you heard |`. The bar lines you listen for:
 
-- 11, 12: a late center, or an opening that did not pull you in.
+- 11, 12: a late center, or a weak opening.
 - 13: an event told twice, or out of order.
 - 16: a line flattened into words that fit anyone.
-- 17: a line that sounds machine-made, grand or old-fashioned.
+- 17: a machine-made, grand or old-fashioned line.
 - 19: an ending that left the subject.
 - 20: a sentence where you lost the thread.
 - 21: a word left unexplained.
@@ -55,4 +55,4 @@ A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: o
 
 ## The batch, heard in a row
 
-At a batch's end the skeptic's seat hears its briefs in a row, then reads the list from `checks/check_batch.py`. It writes `work/Batch-Seat.md`: each repeat, with the later brief that holds it.
+At a batch's end the skeptic's seat hears its briefs in a row, then reads the `checks/check_batch.py` list. It writes `work/Batch-Seat.md`: each repeat, with the later brief that holds it.

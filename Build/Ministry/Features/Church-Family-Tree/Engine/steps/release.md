@@ -20,6 +20,7 @@ It runs when `steps/batch.md` allows: in proving on Mark's word for that brief, 
    - `python tools/check_standard_lock.py`
 6. **`Release.md`:** what changed, each check's output line, and each ruling Mark made for this brief with where it now lives.
 7. `python checks/tally.py work/<slug> outcome released`.
+8. One pull request into `main` for the batch, merged when CI is green. Then check the brief at churchfamilytree.com.
 
 ## Recording
 
