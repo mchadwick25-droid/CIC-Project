@@ -13,6 +13,7 @@ The Library is shared. A text is brought in once, to the bar both products need 
 Mark, 2026-12-04: "we consider any open source in any language as primary source. so make sure you are looking for non-english original sources from different regions".
 
 - A public-domain text in its original language is a primary source on the same footing as an English one. An English translation does not replace the original; where both are open, both are brought in.
+- A translation counts in any language too. Mark, 2026-12-04: "or a german translation that is open source when english may not be". Where a text has no open English edition, an open German, French, Latin or other translation is brought in, and the record says which language it is in and that it is a translation.
 - For every candidate, search first for texts written in and by the region itself, in its own languages: Dutch for Leiden and New Netherland, French for New France, Spanish, Portuguese and Guaraní for the river missions, Hungarian, Polish, Latin, Irish, Welsh, Scots Gaelic, the Nordic languages, German, Armenian, Georgian, Arabic, Syriac, Ge'ez, Tamil, Chinese, Japanese, and the rest. Search the national and regional libraries' own hosts as well as archive.org.
 - The batch's section in `CFT-Wants.md` says, for each candidate, which original-language texts were found, which were searched for and not found, and where it looked.
 
