@@ -4,7 +4,7 @@ Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 ## Now
 
-- **The eras 7 to 9 completeness sweep is ruled** (Mark, 2026-12-04, "all recommended"; Decision-Log, "The eras 7 to 9 sweep ruled"). 123 candidates; outcomes in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`. Carried out as chunks E79-1 to E79-6 in `Build-Plan.md`; none started. Open items: Open-Gaps 494. The records are on branch `claude/compassionate-gauss-ew1ora`, not yet on `main`.
+- **The eras 7 to 9 completeness sweep is ruled** (Mark, 2026-12-04, "all recommended"; Decision-Log, "The eras 7 to 9 sweep ruled"). 123 candidates; outcomes in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`. Carried out as chunks E79-1 to E79-6 in `Build-Plan.md`; none started. Open items: Open-Gaps 495. The records are on branch `claude/compassionate-gauss-ew1ora`, not yet on `main`.
 - **The Brief Kit's focus is changed, traditions first** (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04). Its other parts are kept as they are. The changes are in `Brief-Kit/Kit.md` (Part 1, Part 2, bar lines 28 to 31) and `Brief-Kit/kinds/tradition.md`.
 - **Next:** the Scattered Households as the first tradition model under the changed kit, on Mark's word to start the batch; then a thin-record tradition. No model is frozen except on his word.
 - The hearts for a person, council, story, era and river are not yet changed. Open-Gaps 493.
