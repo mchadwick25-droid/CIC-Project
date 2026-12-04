@@ -83,3 +83,7 @@ Not settled, and not for this run to settle:
 2. Whether this re-plan counts as a new outline round. Open. Whatever the count, a blocking outline finding the fix pass does not apply stops for Mark.
 
 The context here is small, so this thread carries on rather than handing over to a fresh session; hand over at 200,000 tokens.
+
+### Parts and the readers: passed on by the launching session (2026-12-04)
+
+From `session_01JMNsSDvGsfLK1dVmhumQ87`, quoting Mark's words in its record: "the are indipendent starts, but one leads to the next so if they listen to all 3 then they get the full story". On the opening of a later part: "there needs to be a bridge introduction in 2 and 3", and, shown three ways to do it, "follow the kit" (the kit's one sentence that says the essence again stands unchanged). The tool change is in pull request #1908, not merged when it was sent. Step 4 does not run until it is on `main` and merged into this branch; then read `kinds/tradition.md` and the Decision-Log entry "Brief kit change order: how the readers are given a story in parts" and follow those, not this note. As reported: `{SLUG}.titles.txt` in the story folder (one title a line from the outline, by a Sonnet hand word for word); `build_set.py` then writes the whole under its titles and one packet per part. The round question (whether the re-plan counts as a new outline round) is still unruled.
