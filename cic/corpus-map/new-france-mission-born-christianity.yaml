@@ -45,6 +45,41 @@ works:
     of the letters in the first years fall within this entry's window (1610-1650); the later
     ones do not. Fair OCR beside the damaged Richaudeau volumes.
   source_file: marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929--ecrits-spirituels-t1
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. I (1929)
+  author: marie-de-l-incarnation-quebec
+  locus: the writings of Tours from file line 5694; the Relation of 1633 from 5787
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The Ursuline founder's writings from her years at Tours, before Quebec, in Jamet's
+    critical edition of 1929, set among Martin's narrative and Jamet's notes. The entry's
+    window is 1610-1650; whether her Tours writings belong on the New France entry is the
+    tree's question. OCR good. The writings of Quebec are in vol. II.
+  source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930--ecrits-spirituels-t2
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. II (1930)
+  author: marie-de-l-incarnation-quebec
+  locus: the spiritual writings of Quebec from file line 5869; the Relation of 1654 from 5983
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: The Ursuline founder's Relation of 1654, written at Quebec, in Jamet's critical edition
+    of 1930, with the retreats of 1634 and 1636 from Tours before it. Written after the entry's
+    window (1610-1650) about her life in it, as the 1681 Lettres are. OCR good.
+  source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt
+- row_id: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859--druillettes-embassy
+  work: Acts of the Commissioners of the United Colonies of New England, vol. I, the French
+    agents of 1650-1651
+  author: plymouth-colony
+  locus: from p. 199, file line 10706, to the answer to the French propositions (pp. 202-204)
+  role: context
+  confidence: needs-ruling
+  note: The New England record of d'Ailleboust's agent "Gabriell Derwellets" (Druillettes),
+    October 1650, and of the Commissioners' answer at New Haven in September 1651. The Commissioners'
+    record, not Plymouth's own court record. The other side of the embassy that Druillettes's
+    own journal records in Jesuit Relations vol. 36. S-53 is not yet on the tree.
+  source_file: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
 - row_id: sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632--grand-voyage-et-dictionaire-1632
   work: Sagard, Le Grand Voyage and Dictionaire de la langue huronne (1632 original)
   author: sagard-theodat

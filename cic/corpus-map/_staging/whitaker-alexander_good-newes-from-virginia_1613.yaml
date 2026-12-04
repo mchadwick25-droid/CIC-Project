@@ -1,0 +1,13 @@
+source_file: whitaker-alexander_good-newes-from-virginia_1613.txt
+assignments:
+- row_id: whitaker-alexander_good-newes-from-virginia_1613--good-newes-from-virginia
+  work: Whitaker, Good Newes from Virginia (1613)
+  author: whitaker-alexander
+  locus: the whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon and account of the Virginia colony by its minister at Henrico, printed in 1613, within
+    the entry's window (to 1650). S-47 is not yet on the tree; whether the colony's church belongs on this
+    entry is the tree's question. Long-s OCR, second witness.

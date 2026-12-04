@@ -13,3 +13,16 @@ assignments:
     window (to c. 1650), about its refuge scene. Context; the documents it prints are the Dutch-side record.
     Held ahead of S-01.
   language: nld
+- row_id: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881--smyth-and-helwys-confessions
+  work: Hoop Scheffer, De Brownisten te Amsterdam (1881), Bijlagen, the confessions of Smyth and Helwys
+  author: hoop-scheffer
+  locus: Smyth's earliest confession from file line 12794; the Helwys letter from 12987 and the Helwys
+    confession from 13027, to 13201
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: The earliest confessions of Smyth's and of Helwys's congregations at Amsterdam, and the Helwys congregation's
+    letter, printed in 1881 from the Amsterdam archives with Dutch headings, within the entry's window
+    by their date of writing. Held ahead of S-01.
+  language: nld

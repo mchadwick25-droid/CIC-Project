@@ -66,6 +66,19 @@ works:
   confidence: assigned
   note: The allegory the census names; the gathered churches' picture of the Christian life.
   source_file: bunyan_grace-abounding-relation-of-imprisonment-pilgrims-progress_brown1907.txt
+- row_id: burrage_early-english-dissenters-v2_1912--smyth-and-helwys-documents
+  work: Burrage, The Early English Dissenters, vol. 2, the Helwys letter of 1608 and the documents
+    of the earliest English Anabaptist congregations
+  author: burrage
+  locus: Helwys's letter from file line 9165; the earliest English Anabaptist congregations
+    from 9319
+  role: tradition
+  confidence: needs-ruling
+  note: Documents of Smyth's and Helwys's congregations at Amsterdam, 1608-1610 and after
+    (Smyth's short Latin confession, the Helwys congregation's letters and synopsis to the
+    Waterlanders), printed in 1912, within the entry's window by their date of writing. Some
+    are in Latin and Dutch. Held ahead of S-01.
+  source_file: burrage_early-english-dissenters-v2_1912.txt
 - row_id: carey-william_enquiry-into-the-obligations-of-christians_1792--an-enquiry-into-the-obligations-of-christians-to-use-means
   work: An Enquiry into the Obligations of Christians to use means for the conversion of the
     heathens (1792)
@@ -198,6 +211,32 @@ works:
   confidence: assigned
   note: The Particular Baptist wing in a northern church's own book.
   source_file: fenstanton-church_records-of-fenstanton-warboys-hexham_underhill1854.txt
+- row_id: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881--smyth-and-helwys-confessions
+  work: Hoop Scheffer, De Brownisten te Amsterdam (1881), Bijlagen, the confessions of Smyth
+    and Helwys
+  author: hoop-scheffer
+  locus: Smyth's earliest confession from file line 12794; the Helwys letter from 12987 and
+    the Helwys confession from 13027, to 13201
+  role: tradition
+  confidence: needs-ruling
+  language: nld
+  note: The earliest confessions of Smyth's and of Helwys's congregations at Amsterdam, and
+    the Helwys congregation's letter, printed in 1881 from the Amsterdam archives with Dutch
+    headings, within the entry's window by their date of writing. Held ahead of S-01.
+  source_file: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt
+- row_id: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922--smyth-and-helwys
+  work: Hoop Scheffer, History of the Free Churchmen (1922), the chapters on Smyth and Helwys
+    and the confessions in the appendices
+  author: hoop-scheffer
+  locus: chapter XII from file line 5226, XV from 6171, XIX to XXII from 7688; appendix B
+    (Smyth's Differences of the Churches) from 9873, appendices D to H (the confessions and
+    the Helwys letter) from 10518
+  role: context
+  confidence: needs-ruling
+  note: A study of 1922, after the entry's window, on Smyth, Helwys and the first English
+    Baptist congregations at Amsterdam, with their confessions in English in the appendices.
+    Context. Held ahead of S-01.
+  source_file: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt
 - row_id: james-samuel_abstract-of-the-gracious-dealings-of-god_1760--the-other-narratives-in-an-abstract-of-the-gracious-dealings
   work: The other narratives in An Abstract of the Gracious Dealings of God (1760)
   author: james-samuel
