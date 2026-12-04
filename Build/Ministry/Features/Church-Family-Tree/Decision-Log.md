@@ -7010,3 +7010,17 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 
 **Not changed.** The hearts for a person, council, story, era and river wait for the tradition model. The tradition length line is unchanged. `Brief-Engine/`, Kit 3 and the Stage Two Kit are untouched. No model is frozen except on Mark's word.
 
+
+---
+
+## 2026-12-04 — The eras 7 to 9 completeness sweep starts (Mark)
+
+**Decided (Mark, 2026-12-04).** "lets look at era 7 - 9 (ten will be another challents), i feel like we are missing a lot of movements, like pilgrims, great awakeinging?, what about other parts of the world". On what a find may be: "some may be stories, other may be a full fledged tradition. a story would be like brazil between the fransicans and jesuites at equasu", and "for story we also have gap documented stories that doesn't fit cleanly into a tradition on the map". Then: "yes, start the sweep".
+
+**Scope.** Era 7 worldwide, which has had no global sweep. For eras 8 and 9, North America and Western and Northern Europe, the regions the sweep of 2026-11-10 did not cover. Era 10 is not in scope.
+
+**Method.** That of the eras 8 and 9 sweep: read-only regional passes against the Library, every river, then an independent review capped at three rounds. Each candidate is sorted into one of six kinds: tradition, story inside a tradition, gap story, Who, label or search name, or hold. Each pass also lists the names a visitor would look for and the row that tells each.
+
+**Not changed.** The census and the map. Eras 7 to 9 are frozen, so every addition Mark admits is a change order after his ruling. The brief and the pass files are in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/`.
+
+**Open, for the gate.** The 62 gap stories live only in the map file, not in the census. Whether they move into the census before new ones are added comes to Mark with the sweep's list.
