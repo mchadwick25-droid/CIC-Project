@@ -3,6 +3,17 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-church-of-the-east-on-the-silk-road
 works:
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--stele-text-781
+  work: 景教流行中國碑頌并序 (781), as printed in 唐景教碑頌正詮 (Shanghai, 1878)
+  author: dias-manuel
+  locus: the section '景教流行中國碑頌〈并序〉 大秦寺僧景淨述', to the line naming 呂秀巖
+  role: tradition
+  confidence: needs-ruling
+  language: lzh
+  note: The Chinese text of the Church of the East's stele of 781, as the Jesuit edition of
+    1641 printed it (re-cut 1878); without the Syriac. The Library's Havret (1895-1902) gives
+    the stone's Chinese and Syriac. Checked against the scan before quoting.
+  source_file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
 - row_id: havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902--la-stele-chretienne-de-si-ngan-fou
   work: La stèle chrétienne de Si-Ngan-fou (Chang-hai, 1895-1902)
   author: havret-henri

@@ -1,0 +1,15 @@
+source_file: pages_histoire-religion-chretienne-japon-fra_1869.txt
+assignments:
+- row_id: pages_histoire-religion-chretienne-japon-fra_1869--histoire-narrative-1598-1651
+  work: Histoire de la religion chrétienne au Japon, première partie (Paris, 1869)
+  author: pages
+  locus: the narrative from file line 23 (host line 17); Chapter VII, 1638-1639, with the rising of Arima and
+    Shimabara, from file line 43617 (host line 43611), the insurrection at file line 43664
+  atlas_ids:
+  - kirishitan-japan
+  role: context
+  confidence: needs-ruling
+  note: Pagès's nineteenth-century narrative of the church in Japan, 1598-1651, compiled for the beatification
+    of 1867 from the missionaries' letters; a later historian's account, context for the Kirishitan years and
+    the only account of Shimabara the Library holds. The annexes volume is held beside it. OCR good.
+  language: fra

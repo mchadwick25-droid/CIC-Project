@@ -37191,8 +37191,8 @@ queue:
     url: https://archive.org/details/historia-do-brasil
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
-    status: downloaded
-    vendored_as: vicente-do-salvador_historia-do-brasil-1500-1627-por_capistrano1918.txt
+    status: superseded
+    hold_note: 'Superseded: this scan carries the Brasiliana USP usage notice (non-commercial use; asks not to republish online), which is set aside only when no other scan or earlier printing exists, and an unrestricted scan of the first printing of 1889 (vicente-salvador, Public Domain Mark) is vendored as vicente-do-salvador_historia-do-brazil-por_rio1889.txt. The retired file is in Archive/Retired-Library-Texts/.'
   - title: 'Explicación de el catechismo en lengua guaraní'
     author: 'Nicolás Yapuguay'
     translator: ''
@@ -40405,6 +40405,204 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
     status: downloaded
     vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt
+  - title: 'Historia do Brazil (Bibliotheca Nacional, 1889)'
+    author: 'Frei Vicente do Salvador'
+    translator: ''
+    year: '1889'
+    world: 'S-82'
+    why: 'The first history of Brazil, by a Bahian Franciscan in 1627, in its first printing; replaces the 1918 revised edition, whose scan carried a usage notice.'
+    url: https://archive.org/details/vicente-salvador
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: vicente-do-salvador_historia-do-brazil-por_rio1889.txt
+  - title: 'Historia Provinciae Paraquariae Societatis Iesu'
+    author: 'Nicolaus del Techo'
+    translator: ''
+    year: '1673'
+    world: 'the-society-of-jesus'
+    why: 'S-28: the Latin original (1673) of the Jesuit provincial history of Paraguay, the Guairá reductions and Montoya.'
+    url: https://archive.org/details/bub_gb_cgjo_kBxnd8C
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673.txt
+  - title: 'Kroniek van het Historisch Genootschap te Utrecht, 29e jaargang (1873), with the Classicale Acta van Brazilië'
+    author: 'Historisch Genootschap te Utrecht'
+    translator: ''
+    year: '1874'
+    world: 'S-82'
+    why: 'S-82: the acts of the Reformed classis of Brazil (Recife, 1636 on), printed from the Utrecht church archive.'
+    url: https://archive.org/details/kroniekvanhethi00deelgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: kroniek-historisch-genootschap_jaargang-29-1873-nld_utrecht1874.txt
+  - title: 'Altmexikanische Studien (1890)'
+    author: 'Eduard Seler'
+    translator: ''
+    year: '1890'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'S-40: a Nahuatl chapter of the Sahagún materials, printed with German.'
+    url: https://archive.org/details/BSG_DELTA859_1FA
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: seler-eduard_altmexikanische-studien-deu-nah_berlin1890.txt
+  - title: 'Altmexikanische Studien II (1899)'
+    author: 'Eduard Seler'
+    translator: ''
+    year: '1899'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'S-40: the Nahuatl Sahagún chapters on the yearly feasts, with German.'
+    url: https://archive.org/details/altmexikanisches00sele
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: seler-eduard_altmexikanische-studien-ii-deu-nah_berlin1899.txt
+  - title: 'Rig Veda Americanus (1890)'
+    author: 'Daniel G. Brinton (ed.)'
+    translator: ''
+    year: '1890'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'S-40: the sacred hymns in Nahuatl from Sahagún''s informants, with gloss and English.'
+    url: https://archive.org/details/rigvedaamericanu14993gut
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: Gutenberg #14993 fetched twice from its archive.org mirror, identical and equal to the listed size; keyed title page read; Gutenberg header and license stripped'
+    status: downloaded
+    vendored_as: brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890.txt
+  - title: 'Purchas his Pilgrimes, volume XVI (1906)'
+    author: 'Samuel Purchas'
+    translator: ''
+    year: '1906'
+    world: 'S-82'
+    why: 'S-82: the English of 1625 of Fernão Cardim''s treatise on the Indians of Brazil, with Knivet and Lery.'
+    url: https://archive.org/details/hakluytusposthum16purc
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: purchas_hakluytus-posthumus-pilgrimes-v16_1906.txt
+  - title: 'Archivo Portuguez-Oriental, fascículo 3 (Cartas e instrucções dos Reis de Portugal, século XVI)'
+    author: 'J. H. da Cunha Rivara (ed.)'
+    translator: ''
+    year: '1861'
+    world: 'S-08'
+    why: 'S-08: the kings'' letters and instructions to the viceroys and governors of India in the sixteenth century, from the Livros das Monções, touching the See of Goa, the archbishop, conversion and the pagodes.'
+    url: https://archive.org/details/in.ernet.dli.2015.344150
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: archivo-portuguez-oriental_fasciculo-3-por_cunha-rivara1861.txt
+  - title: 'Archivo Portuguez-Oriental, fascículo 5, parte 1'
+    author: 'J. H. da Cunha Rivara (ed.)'
+    translator: ''
+    year: '1865'
+    world: 'S-08'
+    why: 'S-08: sixteenth-century documents from the registers of Goa: the village charters with the servants of the pagodes, the settlement on the rents of the pagodes pulled down, and orders on the Christians and conversion.'
+    url: https://archive.org/details/in.ernet.dli.2015.344151
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: archivo-portuguez-oriental_fasciculo-5-parte-1-por_cunha-rivara1865.txt
+  - title: 'Archivo Portuguez-Oriental, fascículo 5, parte 2'
+    author: 'J. H. da Cunha Rivara (ed.)'
+    translator: ''
+    year: '1865'
+    world: 'S-08'
+    why: 'S-08: sixteenth-century documents for Goa: the royal provision confirming the chapters of the First Provincial Council of Goa (host line 11605), the king''s 1566 chapter on the infidels the archbishop names, and orders citing Trent.'
+    url: https://archive.org/details/in.ernet.dli.2015.344152
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: archivo-portuguez-oriental_fasciculo-5-parte-2-por_cunha-rivara1865.txt
+  - title: 'Primera parte de los Commentarios reales (Lisboa, 1609)'
+    author: 'Inca Garcilaso de la Vega'
+    translator: ''
+    year: '1609'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'S-121: the princeps of the Comentarios reales, Inca religion in Book II.'
+    url: https://archive.org/details/primerapartedelo00vega
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt
+  - title: 'Buenos Ayres, and the Provinces of the Rio de la Plata (London, 1839)'
+    author: 'Sir Woodbine Parish'
+    translator: ''
+    year: '1839'
+    world: 'society-of-jesus-1650-1814'
+    why: 'S-29: appendix no. 5, the San Luis cabildo''s memorial of 1768 in Guaraní, a Guaraní-written letter.'
+    url: https://archive.org/details/buenosayresprovi00pari
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839.txt
+  - title: 'Organización social de las doctrinas guaraníes, tomo II (1913)'
+    author: 'Pablo Hernández'
+    translator: ''
+    year: '1913'
+    world: 'society-of-jesus-1650-1814'
+    why: 'S-29: doc. 64, the San Luis memorial of 1768 in Spanish, with the documents of the Guaraní reductions.'
+    url: https://archive.org/details/organizacinsocia02hern
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913.txt
+  - title: 'Histoire de la religion chrétienne au Japon, première partie (1869)'
+    author: 'Léon Pagès'
+    translator: ''
+    year: '1869'
+    world: 'kirishitan-japan'
+    why: 'S-89: the narrative volume of Pagès, with the rising of Shimabara and Arima in 1638.'
+    url: https://archive.org/details/histoiredelareli01page
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: pages_histoire-religion-chretienne-japon-fra_1869.txt
+  - title: 'Do principio e origem dos indios do Brazil (Rio de Janeiro, 1881)'
+    author: 'Fernão Cardim'
+    translator: ''
+    year: '1881'
+    world: 'S-82'
+    why: 'S-82: Cardim''s treatise on the Indians of Brazil, first printed in Portuguese.'
+    url: https://digital.bbm.usp.br/bitstream/bbm/4787/1/003684_COMPLETO.pdf
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: PDF fetched twice and identical, title page read in the text layer, Brasiliana usage notice read and stripped as a last resort after a search for another scan, pdftotext extraction of both downloads identical'
+    status: downloaded
+    vendored_as: cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt
+  - title: 'Tratados da terra e gente do Brasil (Rio de Janeiro, 1925)'
+    author: 'Fernão Cardim'
+    translator: ''
+    year: '1925'
+    world: 'S-82'
+    why: 'S-82: Cardim''s three treatises, with the 1925 editors'' introductions and notes.'
+    url: https://digital.bbm.usp.br/bitstream/bbm/4788/1/021190_COMPLETO.pdf
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: PDF fetched twice and identical, title page read in the text layer, Brasiliana usage notice read and stripped as a last resort after a search for another scan, pdftotext extraction of both downloads identical'
+    status: downloaded
+    vendored_as: cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt
+  - title: '唐景教碑頌正詮 (Tang Jingjiao bei song zhengquan), with 讀景教碑書後'
+    author: '陽瑪諾 (Manuel Dias); 李之藻 (Li Zhizao)'
+    translator: ''
+    year: '1878'
+    world: 'china-mission-born-christianity'
+    why: 'S-51: the Chinese response of 1625 to the finding of the stele (Li Zhizao) and the Jesuit commentary of 1641, with the stele text.'
+    url: https://zh.wikisource.org/wiki/%E5%94%90%E6%99%AF%E6%95%99%E7%A2%91%E9%A0%8C%E6%AD%A3%E8%A9%AE
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: page revisions recorded, base edition and its date read from the page header and its scan record, fetched twice through the MediaWiki API, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+  - title: '破提宇子 (Ha Daiusu), print of 杞憂道人'
+    author: 'ハビアン (Fabian Fucan)'
+    translator: ''
+    year: '1869'
+    world: 'kirishitan-japan'
+    why: 'S-41: Fabian Fucan''s refutation of Christianity (1620), the Kirishitan century in Japanese from a former Christian.'
+    url: https://ja.wikisource.org/wiki/%E7%A0%B4%E6%8F%90%E5%AE%87%E5%AD%90_(%E6%9D%9E%E6%86%82%E9%81%93%E4%BA%BA%E5%88%8A)
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6 follow-up, 2026-12-04: page revisions recorded, base edition and its date read from the page header and its scan record, fetched twice through the MediaWiki API, the two conversions identical byte for byte'
+    status: downloaded
+    vendored_as: fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869.txt
   - title: 'Records of South-Eastern Africa, Vol. V'
     author: 'George McCall Theal (ed.)'
     translator: 'G. M. Theal (the English versions)'
