@@ -3,6 +3,33 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-baptists
 works:
+- row_id: alline-henry_sermon-preached-at-port-midway_1783--sermon-at-midway
+  work: Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway
+  author: alline-henry
+  locus: the sermon from file line 12
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR fair.
+  source_file: alline-henry_sermon-preached-at-port-midway_1783.txt
+- row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
+  work: Alline, Hymns and Spiritual Songs, third edition (1797)
+  author: alline-henry
+  locus: the hymns from file line 208
+  role: tradition
+  confidence: needs-ruling
+  note: Alline's hymns, third edition of 1797. Alline was a New Light preacher, not himself
+    a Baptist; many of his followers became Baptists. S-56 is not yet on the tree. OCR fair.
+  source_file: alline-henry_hymns-and-spiritual-songs_1797.txt
+- row_id: alline-henry_life-and-journal_1806--life-and-journal
+  work: Alline, The Life and Journal (1806)
+  author: alline-henry
+  locus: the journal; the April 1776 passage at file line 3018, "whole boat-loads" at 3144
+  role: tradition
+  confidence: needs-ruling
+  note: Alline's own life and journal, printed 1806. Alline was a New Light preacher, not
+    himself a Baptist; many of his followers became Baptists. S-56 is not yet on the tree.
+  source_file: alline-henry_life-and-journal_1806.txt
 - row_id: backus-isaac_appeal-to-the-public-for-religious-liberty_1773--an-appeal-to-the-public-for-religious-liberty-1773
   work: An Appeal to the Public for Religious Liberty (1773)
   author: backus-isaac
@@ -274,6 +301,15 @@ works:
   note: The denomination reporting on itself in the years of the BMS founding, which the census
     calls the record's own hinge.
   source_file: rippon_baptist-annual-register-1790-1793_1793.txt
+- row_id: saunders_history-of-the-baptists-of-the-maritime-provinces_1902--history-of-the-baptists
+  work: Saunders, History of the Baptists of the Maritime Provinces (1902)
+  author: saunders
+  locus: the text from file line 1238; chapter II, on Alline, at 1599
+  role: context
+  confidence: needs-ruling
+  note: A Baptist history of the Maritimes written in 1902, with the awakening under Henry
+    Alline in chapter II. S-56 is not yet on the tree. OCR good.
+  source_file: saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt
 - row_id: smyth_works-v2_whitley1915--corde-credimus-propositions-and-conclusions-defence-of-ries
   work: Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations
     and Confirmations (1610-1612)

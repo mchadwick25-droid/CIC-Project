@@ -1,0 +1,11 @@
+source_file: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907.txt
+assignments:
+- row_id: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907--constitutional-history-of-canada
+  work: 'Shortt and Doughty (eds.), Documents relating to the Constitutional History of Canada, 1759-1791 (1907)'
+  author: shortt-doughty
+  locus: 'the capitulations of 1759 and 1760 from file line 978; the Treaty of Paris from 7768; the Quebec Act from 33003'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: 'The British documents that settled the Catholic Church''s place in Canada after the conquest: the capitulations, the Treaty of Paris and the Quebec Act. Whether context on the ancien-régime entry is the right shelf is the tree''s question. OCR fair.'

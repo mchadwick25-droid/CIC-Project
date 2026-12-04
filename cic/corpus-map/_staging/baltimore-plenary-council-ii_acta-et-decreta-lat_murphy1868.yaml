@@ -1,0 +1,14 @@
+source_file: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt
+assignments:
+- row_id: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868--plenary-council-ii
+  work: Concilii plenarii Baltimorensis II, acta et decreta (1868)
+  author: baltimore-plenary-council-ii
+  locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 5808 to about
+    7062
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'The acts and decrees of the Second Plenary Council of Baltimore (1866), in Latin with an English
+    pastoral letter, printed in 1868. The candidate is not yet on the tree: whether this entry carries
+    the American bishops'' own legislation is the tree''s question. OCR fair.'
