@@ -15,7 +15,8 @@ Who or council text is written until he approves it.
 
 - **`Decision-Log.md`** — every ruling, with its reasoning. Start here.
 - **`Open-Gaps.md`** — known gaps and open items, numbered and append-only.
-- **`Brief-Engine/`** — how every narrated brief is made and checked, from 2026-12-03. Start with its `README.md`.
+- **`Engine/`** — how every narrated brief is made and checked, from the design Mark signed on 2026-12-04. Start with its `README.md`. In its first trial; no brief has run on it.
+- **`Brief-Kit/`, `Stage-Two-Kit/`, `Kit-3/`, `Brief-Engine/`** — the four earlier homes of the brief rules. Untouched until the engine's trial passes, then archived together. The Brief Kit governs any fix to a live text until then.
 - **`Lessons.md`** — the engine's running list of findings, ruled on by batch.
 - **`Launch-Prompts/CFT_Build_Launch_2026-11-06.md`** — the prompt that starts the build
   thread, with the build steps in order.

@@ -1,0 +1,39 @@
+# Focus
+
+The aim: they tell their story, so a listener has a feel for who they are.
+
+## The people are the subject
+
+The sentences are about the people, not about the writers who recorded them. A brief is never a tour of documents or a run of witnesses, one to a paragraph. The place and time in a sentence carry the limit of its claim (`standard/rigor.md`, The size of a claim). The witness goes to the evidence record.
+
+## Their own weight, in their own words
+
+- The research notes what the subject's own sources spend their words on.
+- The center is that, in one line, as they would say it.
+- The brief gives each thing about the room their own record gives it.
+- Some things will be like their neighbors and some will be theirs alone. Nothing is added to look unique, and nothing shared is dropped to look different.
+- Give their own reasons for what they believed and did, in their own words. Add no reason the old sources do not give.
+- An outsider's account is weighed as an outsider's. It does not set the proportions.
+- Where the surviving record is lopsided, say so once.
+
+## The record whole
+
+Leave out neither side of the record. What it holds on faith, generosity and daily life is told. Force, coercion, conflict and wrongdoing are told as plainly, where the record holds them. A reason is never cut before the act it explains. Tell what their way cost them where the record shows a cost. Where their own record is mostly hardship, the brief is too, and says the record is so.
+
+## Each kind's row
+
+| Kind | Whose story | Their own record | The center, in one line |
+|---|---|---|---|
+| Tradition | The community | What its own people wrote, prayed and told each other to do | What they gave themselves to, and why, as they said it |
+| Person | The person | Their own words and writings first, then those who knew them | What they gave their life to, and what they taught or wrote |
+| Council | The churches that met | Its own acts and letters, and those present on every side | What they met to settle, as each side saw it, and what they decided |
+| Story | The people in the one happening | The account nearest the event | What happened, and what it shows of them |
+
+A cross-church movement is told as a tradition. In a tradition brief, people appear as voices of the community; a person's own story goes to their own brief.
+
+## Eras and rivers
+
+- An era tells what the traditions in it faced and had to answer, inside the church and outside it, as their own records point to it.
+- A river tells what the traditions in it say they received and handed on, along the links the tree holds.
+- Historians' surveys help to place, date and join. They do not choose what matters.
+- Both are written after the traditions they hold, from those briefs' research.
