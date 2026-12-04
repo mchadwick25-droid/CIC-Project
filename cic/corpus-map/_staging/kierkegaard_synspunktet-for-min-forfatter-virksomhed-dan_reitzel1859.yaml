@@ -1,0 +1,16 @@
+source_file: kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859.txt
+assignments:
+- row_id: kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859--kierkegaard-synspunktet-for-min-forfatter-virksomhed-written
+  work: Kierkegaard, Synspunktet for min Forfatter-Virksomhed (written 1848, printed 1859)
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Kierkegaard''s account of his own authorship, written in the window and printed by his brother
+    in 1859. Placed under the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose
+    window (1844-1906) covers the date these words were written; whether Kierkegaard and Grundtvig belong
+    on it or on an entry of their own is the tree''s question. Held ahead of S-122 (brought in by batch
+    3).'
+  language: dan

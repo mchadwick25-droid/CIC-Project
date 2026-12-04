@@ -1,8 +1,8 @@
 Title: Vita di Giordano Bruno, con documenti editi e inediti, volume 2 (host record; this scan has no title leaf and begins at Chapter X)
 Creator: Vincenzo Spampanato (host record)
 Publisher: Messina: G. Principato (host record)
-Publication Date: 1921 (host record; no title leaf in this scan)
-Rights: Public Domain (pd-us-by-date: the archive.org record dates the item 1921; this scan has no title leaf to read the year from); the archive.org record carries no rights field.
+Publication Date: 1921 (host record; no title leaf in this scan. The title page of vol. 1, archive.org item vitadigiordanobr01spam, reads "VOLUME PRIMO ... MESSINA CASA EDITRICE GIUSEPPE PRINCIPATO MCMXXI" and the printer's line "Catania - Stab. Tip. S. Di Mattei <fe C. - 1921." in the OCR, at djvu lines 44-58)
+Rights: Public Domain (pd-us-by-date: the archive.org record dates the item 1921, and the title page of vol. 1 of the same work reads MCMXXI; this scan has no title leaf of its own); the archive.org record carries no rights field.
 Language: ita
 Source: archive.org item vitadigiordanobr02spam (collections: robarts, toronto, university_of_toronto), full text from the item's own djvu.txt at https://archive.org/download/vitadigiordanobr02spam/vitadigiordanobr02spam_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 7); the byte count of the downloaded file equals the size archive.org lists for it.
 Provenance note: The item's own text file is reproduced after this header but for two strips: host lines 1-21 (21 lines), cover noise and the Internet Archive's banner "Digitized by the Internet Archive in 2011 with funding from University of Toronto" (lines 14-21); and host lines 24806-24833 (28 lines) at the end, the library card-pocket text after the author's note on printing errors, not part of the book. The year comes from the host record because this scan has no title leaf. A host line number minus 9 gives this file's line number. Rights basis: public domain by date, on the host record's 1921. No notice against reproduction.

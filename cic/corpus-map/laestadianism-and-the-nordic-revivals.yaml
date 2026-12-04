@@ -3,6 +3,166 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: laestadianism-and-the-nordic-revivals
 works:
+- row_id: grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909--grundtvig-udvalgte-skrifter-vol-ix-begtrup-1909-writings-of
+  work: 'Grundtvig, Udvalgte Skrifter vol. IX (Begtrup 1909): writings of 1844-1861'
+  author: grundtvig
+  locus: from file line 157 (Albert Thorvaldsen, 1844) to the end, Den christelige Børnelærdom
+    (1855-61) included; the contents with dates at file line 23144
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Grundtvig''s writings of 1844-61 with Begtrup''s introductions of 1909. Povel Dons
+    (1843, file lines 33-156) falls before the window and is outside this row. Placed under
+    the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906)
+    covers the date these words were written; whether Kierkegaard and Grundtvig belong on
+    it or on an entry of their own is the tree''s question. Held ahead of S-123.'
+  source_file: grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt
+- row_id: kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846--kierkegaard-afsluttende-uvidenskabelig-efterskrift-first
+  work: Kierkegaard, Afsluttende uvidenskabelig Efterskrift (first printing, 1846)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Kierkegaard''s Concluding Unscientific Postscript (1846) as first printed, a clean
+    CC0 transcription with the modern apparatus stripped: primary, ready to quote once verified.
+    Placed under the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose
+    window (1844-1906) covers the date these words were written; whether Kierkegaard and Grundtvig
+    belong on it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846.txt
+- row_id: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923--kierkegaard-in-vino-veritas-from-stadier-paa-livets-vei
+  work: Kierkegaard, In Vino Veritas (from Stadier paa Livets Vei), English, Hollander 1923
+  author: kierkegaard
+  locus: file lines 1339-4034 (In Vino Veritas)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: 'Hollander''s English of the banquet from Stadier paa Livets Vei, a book a review
+    of 1845 already answers (file lines 826-827); a cross-check for the Danish. Diapsalmata
+    and Fear and Trembling (1843) fall before the window and have no row. Placed under the
+    Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906)
+    covers the date these words were written; whether Kierkegaard and Grundtvig belong on
+    it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt
+- row_id: kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850--kierkegaard-indvelse-i-christendom-first-printing-1850
+  work: Kierkegaard, Indøvelse i Christendom (first printing, 1850)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Kierkegaard''s Practice in Christianity (1850) as first printed, a clean CC0 transcription
+    with the modern apparatus stripped: primary, ready to quote once verified. Placed under
+    the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906)
+    covers the date these words were written; whether Kierkegaard and Grundtvig belong on
+    it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850.txt
+- row_id: kierkegaard_kjerlighedens-gjerninger-pt1-dan_reitzel1847--kierkegaard-kjerlighedens-gjerninger-part-1-1847
+  work: Kierkegaard, Kjerlighedens Gjerninger, part 1 (1847)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Works of Love (1847), part 1, OCR poor to fair. Placed under the Nordic shelf ruling
+    of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date
+    these words were written; whether Kierkegaard and Grundtvig belong on it or on an entry
+    of their own is the tree''s question. Held ahead of S-122 (brought in by batch 3).'
+  source_file: kierkegaard_kjerlighedens-gjerninger-pt1-dan_reitzel1847.txt
+- row_id: kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847--kierkegaard-kjerlighedens-gjerninger-part-2-1847
+  work: Kierkegaard, Kjerlighedens Gjerninger, part 2 (1847)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Works of Love (1847), part 2, OCR poor to fair. Placed under the Nordic shelf ruling
+    of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date
+    these words were written; whether Kierkegaard and Grundtvig belong on it or on an entry
+    of their own is the tree''s question. Held ahead of S-122 (brought in by batch 3).'
+  source_file: kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847.txt
+- row_id: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923--kierkegaard-preparation-for-a-christian-life-and-the-present
+  work: Kierkegaard, Preparation for a Christian Life and The Present Moment, English, Hollander
+    1923
+  author: kierkegaard
+  locus: from file line 5232 (Preparation for a Christian Life, from Indøvelse i Christendom,
+    1850; The Present Moment, from Øieblikket, file line 7588) to the end
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: 'Hollander''s English selections from Indøvelse i Christendom and Øieblikket; a cross-check
+    for the Danish. Placed under the Nordic shelf ruling of the batch 7 follow-up: the only
+    Nordic entry whose window (1844-1906) covers the date these words were written; whether
+    Kierkegaard and Grundtvig belong on it or on an entry of their own is the tree''s question.
+    Held ahead of S-122.'
+  source_file: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt
+- row_id: kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929--kierkegaard-samlede-vrker-2nd-ed-vol-xi-1929-writings-of
+  work: 'Kierkegaard, Samlede Værker 2nd ed. vol. XI (1929): writings of 1849-51'
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Writings of 1849-51 in the 1929 edition, OCR fair: a second witness beside the clean
+    first printing of Sygdommen til Døden. Placed under the Nordic shelf ruling of the batch
+    7 follow-up: the only Nordic entry whose window (1844-1906) covers the date these words
+    were written; whether Kierkegaard and Grundtvig belong on it or on an entry of their own
+    is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929.txt
+- row_id: kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929--kierkegaard-samlede-vrker-2nd-ed-vol-xii-1929-indvelse-i
+  work: 'Kierkegaard, Samlede Værker 2nd ed. vol. XII (1929): Indøvelse i Christendom and
+    writings of 1851'
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Indøvelse i Christendom (1850), Til Selvprøvelse (1851) and Dømmer selv! in the 1929
+    edition, OCR fair: a second witness beside the clean first printing of Indøvelse. Placed
+    under the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window
+    (1844-1906) covers the date these words were written; whether Kierkegaard and Grundtvig
+    belong on it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt
+- row_id: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906--kierkegaard-samlede-vrker-vol-xiv-1906-the-newspaper
+  work: 'Kierkegaard, Samlede Værker vol. XIV (1906): the newspaper articles and Øieblikket,
+    1854-55'
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'The attack on the established church of 1854-55, in the first collected edition.
+    Placed under the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose
+    window (1844-1906) covers the date these words were written; whether Kierkegaard and Grundtvig
+    belong on it or on an entry of their own is the tree''s question. Held ahead of S-122
+    (brought in by batch 3).'
+  source_file: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt
+- row_id: kierkegaard_sygdommen-til-doden-first-printing-dan_reitzel1849--kierkegaard-sygdommen-til-dden-first-printing-1849
+  work: Kierkegaard, Sygdommen til Døden (first printing, 1849)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Kierkegaard''s Sickness unto Death (1849) as first printed, a clean CC0 transcription
+    with the modern apparatus stripped: primary, ready to quote once verified. Placed under
+    the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906)
+    covers the date these words were written; whether Kierkegaard and Grundtvig belong on
+    it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  source_file: kierkegaard_sygdommen-til-doden-first-printing-dan_reitzel1849.txt
+- row_id: kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859--kierkegaard-synspunktet-for-min-forfatter-virksomhed-written
+  work: Kierkegaard, Synspunktet for min Forfatter-Virksomhed (written 1848, printed 1859)
+  author: kierkegaard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: dan
+  note: 'Kierkegaard''s account of his own authorship, written in the window and printed by
+    his brother in 1859. Placed under the Nordic shelf ruling of the batch 7 follow-up: the
+    only Nordic entry whose window (1844-1906) covers the date these words were written; whether
+    Kierkegaard and Grundtvig belong on it or on an entry of their own is the tree''s question.
+    Held ahead of S-122 (brought in by batch 3).'
+  source_file: kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859.txt
 - row_id: rosenius_pietisten-1847-swe_efs1877--rosenius-pietisten-year-1847-efs-reprint-1877
   work: Rosenius, Pietisten, year 1847 (EFS reprint, 1877)
   author: rosenius

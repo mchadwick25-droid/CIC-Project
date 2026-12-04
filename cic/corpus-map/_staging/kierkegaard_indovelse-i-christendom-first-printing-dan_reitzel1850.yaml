@@ -1,0 +1,16 @@
+source_file: kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850.txt
+assignments:
+- row_id: kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850--kierkegaard-indvelse-i-christendom-first-printing-1850
+  work: Kierkegaard, Indøvelse i Christendom (first printing, 1850)
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Kierkegaard''s Practice in Christianity (1850) as first printed, a clean CC0 transcription with
+    the modern apparatus stripped: primary, ready to quote once verified. Placed under the Nordic shelf
+    ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date these
+    words were written; whether Kierkegaard and Grundtvig belong on it or on an entry of their own is
+    the tree''s question. Held ahead of S-122.'
+  language: dan
