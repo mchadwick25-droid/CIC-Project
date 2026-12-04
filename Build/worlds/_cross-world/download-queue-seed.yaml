@@ -33232,3 +33232,58 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 1, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
     status: downloaded
     vendored_as: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt
+  - title: Écrits spirituels et historiques, tome I (Marie de l'Incarnation, ed. Jamet, 1929)
+    author: Marie de l'Incarnation; Albert Jamet (ed.)
+    translator: ''
+    year: '1929'
+    world: new-france-mission-born-christianity (S-62)
+    why: 'S-62: the critical edition of her spiritual writings, with the Relation of 1633; batch 1 had logged it not found, and the independent review found it open.'
+    url: https://archive.org/details/ecritsspirituels0001mari
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt
+  - title: Écrits spirituels et historiques, tome II (Marie de l'Incarnation, ed. Jamet, 1930)
+    author: Marie de l'Incarnation; Albert Jamet (ed.)
+    translator: ''
+    year: '1930'
+    world: new-france-mission-born-christianity (S-62)
+    why: 'S-62: the Relation of 1654, written at Quebec, in the critical edition; batch 1 had logged it not found, and the independent review found it open.'
+    url: https://archive.org/details/ecritsspirituels0002mari
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt
+  - title: Beschrijvinghe van Virginia, Nieuw Nederlandt (Hartgers, 1651), with Megapolensis, Kort ontwerp vande Mahakvase Indianen
+    author: Joost Hartgers (publisher); Johannes Megapolensis
+    translator: ''
+    year: '1651'
+    world: dutch-further-reformation-and-refuge-culture (S-39 and S-49, held ahead of their entries)
+    why: 'S-39 and S-49: the Dutch minister''s own Dutch account of the Mohawks, in its first printing, beside the English in Jameson; batch 1 had logged it not found.'
+    url: https://archive.org/details/beschrijvingheva00donc
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651.txt
+  - title: Tracts and Other Papers, vol. III (Force, 1844), with Strachey, For the Colony in Virginea Britannia. Lawes Diuine, Morall and Martiall (1612)
+    author: Peter Force (ed.); William Strachey
+    translator: ''
+    year: '1844'
+    world: the-english-reformation-and-elizabethan-settleme (S-47, held ahead of its entry)
+    why: 'S-47: the colony''s laws of 1610-1611 on worship and conduct, in Force''s reprint of 1844; the scan of the 1612 print carries a microfilm notice against reproduction.'
+    url: https://archive.org/details/tractsandotherp00forcgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title page read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844.txt
+  - title: Records of the Colony of New Plymouth, vols. IX-X, Acts of the Commissioners of the United Colonies (1859)
+    author: Commissioners of the United Colonies of New England; David Pulsifer (ed.)
+    translator: ''
+    year: '1859'
+    world: new-france-mission-born-christianity; puritanism (S-53, held ahead of its entry)
+    why: 'S-53: the New England record of the Jesuit''s embassy of 1650-1651, under the name "Gabriell Derwellets"; batch 1 had searched only Plymouth''s own court records.'
+    url: https://archive.org/details/recordsofcolonyo0910newp
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title pages read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
