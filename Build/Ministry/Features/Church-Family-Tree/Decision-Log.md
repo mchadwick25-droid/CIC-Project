@@ -7105,3 +7105,16 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 **The candidates.** Every recommendation on S-01 to S-123 is taken. For the Pilgrims (S-01) that is option (a): one entry for the Separatist line, from Browne through Scrooby, Amsterdam and Leiden to Plymouth, with the Massachusetts Bay churches left to the Puritanism entry and the Congregational candidate. Each item's ruled option is in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`.
 
 **What follows.** The rulings are carried out as chunks E79-1 to E79-6 in `Build-Plan.md`. Eras 7 to 9 are frozen, so each addition is a change order, drafted and reviewed under the three-round cap. Nothing is on the tree yet.
+
+---
+
+## 2026-12-04 — Dates may be general where the sources are unclear (Mark)
+
+**Decided (Mark, 2026-12-04).** "we dont have to have specific dates on things, if it is unclear then we say june of 1659, or use external sources to roughly place the time and be general (sometime during the late 1700s".
+
+**What follows.**
+- Where held sources differ on a day, the text gives what they agree on. Laval reached Quebec in June 1659.
+- Where no held source dates a thing, an outside source may place it roughly, and the text stays general: a decade, a part of a century, "the middle of the 1700s". The treaty behind the Seven Towns story is placed that way until a held text dates it.
+- An exact date still needs a source that was opened and read. A rough placing from an outside source is never sharpened into a year.
+- An item named with no source held may carry a rough period on the same footing, so a visitor can place it.
+- This sits beside "A date the old sources let us work out is given as 'about' that year" (2026-11-28), which stands.
