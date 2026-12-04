@@ -34266,3 +34266,553 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784.txt
+  - title: 'Troens rare Klenodie med Svane-Sang'
+    author: 'Hans Adolph Brorson'
+    translator: ''
+    year: '1894'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: a Danish-Norwegian church''s own hymns, written 1730s-1760s, in the 1894 revised impression; includes the passion hymns and the Svane-Sang.'
+    url: https://runeberg.org/bhklenodie/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: brorson_troens-rare-klenodie-med-svane-sang-dan_lynge1894.txt
+  - title: 'Sang-Værk til den danske Kirke, volume I (Salmer og aandelige Sange), third edition'
+    author: 'N. F. S. Grundtvig'
+    translator: ''
+    year: '1873'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Danish church''s own hymns in Grundtvig''s hymn book, third edition of 1873, with the hymn fund''s foreword and a table of sources.'
+    url: https://archive.org/details/salmerogaandelig01grun
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: grundtvig_sang-vaerk-til-den-danske-kirke-v1-dan_1873.txt
+  - title: 'Kjerlighedens Gjerninger. Nogle christelige Overveielser i Talers Form, part 1'
+    author: 'S. Kierkegaard'
+    translator: ''
+    year: '1847'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: Kierkegaard''s own Christian discourses on love, Danish text of 1847, part 1 of two.'
+    url: https://runeberg.org/kjerlighed/1/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_kjerlighedens-gjerninger-pt1-dan_reitzel1847.txt
+  - title: 'Kjerlighedens Gjerninger. Nogle christelige Overveielser i Talers Form, part 2'
+    author: 'S. Kierkegaard'
+    translator: ''
+    year: '1847'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: Kierkegaard''s own Christian discourses on love, Danish text of 1847, part 2 of two.'
+    url: https://runeberg.org/kjerlighed/2/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847.txt
+  - title: 'Synspunktet for min Forfatter-Virksomhed'
+    author: 'S. Kierkegaard'
+    translator: ''
+    year: '1859'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: Kierkegaard''s own account of his authorship, Danish text of 1859, bearing on the Danish church.'
+    url: https://runeberg.org/synspunkt/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_synspunktet-for-min-forfatter-virksomhed-dan_reitzel1859.txt
+  - title: 'Pietisten, Nytt och Gammalt från Nådens Rike, sjette årgången (1847), EFS reprint of 1877'
+    author: 'C. O. Rosenius'
+    translator: ''
+    year: '1877'
+    world: 'laestadianism-and-the-nordic-revivals (S-19, held ahead of its entry)'
+    why: 'S-19: Rosenius''s own monthly of the Swedish revival, the year 1847, in the EFS reprint of 1877 (imprint year 1877; the volume''s own year, 1847, is the host record''s).'
+    url: https://runeberg.org/pietisten/1847efs/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: rosenius_pietisten-1847-swe_efs1877.txt
+  - title: 'Den norsk-lutherske Kirkes Bekjendelsesskrifter (3die Oplag)'
+    author: 'C. P. Caspari and Gisle Johnson (editors and translators)'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Norwegian state church''s own confessional books in Norwegian, third impression of 1884.'
+    url: https://runeberg.org/bekjen84/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: Project Runeberg work page read, title page read in the OCR, rights read, OCR text fetched, body checked byte for byte against a second download (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: norwegian-lutheran-church_bekjendelsesskrifter-nor_caspari-johnson1884.txt
+  - title: 'Kong Christian den Femtis Danske Lov (1683), edited by V. A. Secher, 1891'
+    author: 'Christian V (law); V. A. Secher (editor)'
+    translator: ''
+    year: '1891'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Danish Law of 1683, whose Book 2 sets the religion and the church of the Danish realm, in Secher''s edition of 1891 with source references.'
+    url: https://archive.org/details/KongChristianDenFemtesDanskeLov1683
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: christian-v_danske-lov-1683-dan_secher1891.txt
+  - title: 'Explanation of Luther''s Small Catechism, based on Dr. Erick Pontoppidan'
+    author: 'H. U. Sverdrup'
+    translator: 'E. G. Lund'
+    year: '1900'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Norwegian state church''s authorized catechism explanation (Pontoppidan-Sverdrup), in the English of 1900 made for the Norwegian Lutherans of America.'
+    url: https://archive.org/details/explanationoflut00sver
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900.txt
+  - title: 'Den Svenska Psalmboken samt Evangelier och Epistler, 1797'
+    author: 'Johan Pehr Lindh (printer); the Church of Sweden''s psalmbook of 1695, revised'
+    translator: ''
+    year: '1797'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Swedish state church''s own psalmbook (the 1695 book revised), with its gospels and epistles, printed at Stockholm in 1797.'
+    url: https://archive.org/details/psalmbok1797lindh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: swedish-psalmbook_psalm-book-swe_1797.txt
+  - title: 'Fimmtíu Passíusálmar, 28th edition'
+    author: 'Hallgrímur Pétursson'
+    translator: ''
+    year: '1855'
+    world: 'no entry yet (S-19, held ahead of its entry)'
+    why: 'S-19: the Icelandic church''s own Passion hymns, 28th edition (year 1855 is the host record''s).'
+    url: https://archive.org/details/FimmtiuPassiuSal000158144v0HallReyk
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hallgrimur-petursson_fimmtiu-passiusalmar-28th-ed-isl_1855.txt
+  - title: 'A Description of Greenland'
+    author: 'Hans Egede'
+    translator: ''
+    year: '1745'
+    world: 'no entry yet (S-57, held ahead of its entry)'
+    why: 'S-57: Hans Egede''s description of Greenland and its people with the chapter on their religion and his account of the mission, in the English version of 1745.'
+    url: https://archive.org/details/descriptionofgre00eged
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: egede-hans_description-of-greenland_1745.txt
+  - title: 'Det gamle Grønlands nye Perlustration'
+    author: 'Hans Egede'
+    translator: ''
+    year: '1741'
+    world: 'no entry yet (S-57, held ahead of its entry)'
+    why: 'S-57: Hans Egede''s Danish natural history and description of Greenland, with its chapter on the Greenlanders'' religion, written by the missionary himself.'
+    url: https://archive.org/details/detgamlegrnlands00eged
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: egede-hans_det-gamle-gronlands-nye-perlustration-dan_groth1741.txt
+  - title: 'Efterretninger om Grønland, uddragne af en Journal holden fra 1721 til 1788'
+    author: 'Poul Egede'
+    translator: ''
+    year: '1788'
+    world: 'no entry yet (S-57, held ahead of its entry)'
+    why: 'S-57: Poul Egede''s journal of the Danish mission to Greenland from 1721, by the missionary''s son (year 1788 is the host record''s).'
+    url: https://archive.org/details/efterretningerom00eged
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: egede-poul_efterretninger-om-gronland-dan_1788.txt
+  - title: 'The History of Greenland, vol. II (London edition, 1820, with continuation)'
+    author: 'David Crantz'
+    translator: ''
+    year: '1820'
+    world: 'the-moravian-church-at-herrnhut (S-57, held ahead of its entry)'
+    why: 'S-57: the Moravian historian''s account of the Greenland mission, vol. II in the London edition of 1820, with a continuation to 1819 and a Labrador appendix; Egede''s Danish mission is told here from the Moravian side.'
+    url: https://archive.org/details/india.history.resource.71282
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cranz_history-of-greenland-v2_longman1820.txt
+  - title: 'Riassunto storico della evangelizzazione valdese durante i primi cinquant''anni di libertà 1848-1898'
+    author: 'A. Muston, G. Bonnet, E. Meynier (for the Comitato di Evangelizzazione)'
+    translator: ''
+    year: '1899'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian church''s own account of its first fifty years of evangelization in Italy after the emancipation of 1848, in Italian.'
+    url: https://archive.org/details/riassuntostorico00must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston-bonnet-meynier_riassunto-storico-evangelizzazione-valdese-ita_chiantore1899.txt
+  - title: 'L''Israël des Alpes, tome premier'
+    author: 'Alexis Muston'
+    translator: ''
+    year: '1851'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the French original of Muston''s Waldensian history, tome 1, the origins to the churches of Saluzzo.'
+    url: https://archive.org/details/lisraeldesalpes01must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston_israel-des-alpes-t1-fra_ducloux1851.txt
+  - title: 'L''Israël des Alpes, tome second'
+    author: 'Alexis Muston'
+    translator: ''
+    year: '1851'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the French original of Muston''s Waldensian history, tome 2, the persecutions to the expulsion of 1686 including the Easter of 1655.'
+    url: https://archive.org/details/lisraeldesalpes02must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston_israel-des-alpes-t2-fra_ducloux1851.txt
+  - title: 'L''Israël des Alpes, tome troisième'
+    author: 'Alexis Muston'
+    translator: ''
+    year: '1851'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the French original of Muston''s Waldensian history, tome 3, the Glorious Return, the colonies and Pragela.'
+    url: https://archive.org/details/lisraeldesalpes03must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston_israel-des-alpes-t3-fra_ducloux1851.txt
+  - title: 'L''Israël des Alpes, tome quatrième'
+    author: 'Alexis Muston'
+    translator: ''
+    year: '1851'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the French original of Muston''s Waldensian history, tome 4, from 1698 to the emancipation of 1848, with the French text of the Letters Patent of 17 February 1848.'
+    url: https://archive.org/details/lisraeldesalpes04must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston_israel-des-alpes-t4-fra_ducloux1851.txt
+  - title: 'The Israel of the Alps, vol. II'
+    author: 'Alexis Muston'
+    translator: 'John Montgomery'
+    year: '1866'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian history from the Glorious Return to the emancipation of 1848 in English, with the Letters Patent of 17 February 1848 printed in English.'
+    url: https://archive.org/details/israelofalpscom02must
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: muston_israel-of-the-alps-v2_montgomery1866.txt
+  - title: 'Bulletin du bicentenaire de la Glorieuse Rentrée 1689-1889'
+    author: 'Société d''histoire vaudoise'
+    translator: ''
+    year: '1889'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian historical society''s bicentenary volume of 1889 on the Glorious Return of 1689, with articles on Janavel, Arnaud and the siege of the Balsille.'
+    url: https://archive.org/details/bulletindubicent00soci_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: societe-histoire-vaudoise_bulletin-bicentenaire-glorieuse-rentree-fra_turin1889.txt
+  - title: 'Bollettino del Cinquantenario della Emancipazione 1848-1898 (Bulletin de la Société d''histoire vaudoise no. 15)'
+    author: 'Società di Storia Valdese'
+    translator: ''
+    year: '1898'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian historical society''s jubilee volume of 1898 on the emancipation of 1848, printing the Italian and French texts of the Letters Patent of 17 February 1848.'
+    url: https://archive.org/details/bulletindelasoci1518soci
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: societe-histoire-vaudoise_bulletin-no15-ita-fra_1898.txt
+  - title: 'Bulletin de la Société d''histoire vaudoise no. 18 (September 1900), with the acts of the synods of the Waldensian colonies of Württemberg, 1701-1769'
+    author: 'Société d''histoire vaudoise'
+    translator: ''
+    year: '1900'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian historical society''s Bulletin no. 18 (1900), printing the acts of the synods of the Waldensian colonies of Württemberg, 1701-1769, the church''s own acts after the return of 1689.'
+    url: https://archive.org/details/bulletindelasoci1819soci
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: societe-histoire-vaudoise_bulletin-no18-fra-ita_1900.txt
+  - title: 'Liturgia per il culto pubblico raccomandata alle chiese dal Venerabile Sinodo'
+    author: 'Chiesa Evangelica Valdese'
+    translator: ''
+    year: '1894'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian church''s own liturgy for public worship, in Italian, recommended by its Synod in 1894.'
+    url: https://archive.org/details/liturgiaperilcul00chie
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chiesa-evangelica-valdese_liturgia-per-il-culto-pubblico-ita_claudiana1894.txt
+  - title: 'Histoire de l''Église vaudoise, tome 1'
+    author: 'Antoine Monastier'
+    translator: ''
+    year: '1847'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian church''s history by a pastor of Vaudois origin, tome 1, the early church to the eve of 1655.'
+    url: https://archive.org/details/histoiredeleglis01mona
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt
+  - title: 'Histoire de l''Église vaudoise, tome 2'
+    author: 'Antoine Monastier'
+    translator: ''
+    year: '1847'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: the Waldensian church''s history by a pastor of Vaudois origin, tome 2, from the massacres and the treaty of Pignerol to 1846, with an appendix of old Waldensian texts.'
+    url: https://archive.org/details/histoiredeleglis02mona
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: monastier_histoire-eglise-vaudoise-t2-fra_delay1847.txt
+  - title: 'Narrative of an Excursion to the Mountains of Piemont, and Researches among the Vaudois, or Waldenses'
+    author: 'William Stephen Gilly'
+    translator: ''
+    year: '1824'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: an English clergyman''s narrative of a visit to the Waldensian valleys, narrated in 1824, with an appendix of documents.'
+    url: https://archive.org/details/india.history.resource.34940
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gilly_narrative-excursion-mountains-of-piemont_rivington1824.txt
+  - title: 'Storia de'' Valdesi'
+    author: 'Emilio Comba'
+    translator: ''
+    year: '1893'
+    world: 'no entry yet (S-18, held ahead of its entry)'
+    why: 'S-18: a Waldensian historian''s one-volume history in Italian, 1893, with chapters on the exile and the colonies, the years from the Revolution to the Restoration, and the opening of liberty.'
+    url: https://archive.org/details/storiadevaldesi00comb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: comba_storia-de-valdesi-ita_claudiana1893.txt
+  - title: 'Das Leben Jesu, kritisch bearbeitet, vol. 1'
+    author: 'David Friedrich Strauss'
+    translator: ''
+    year: '1835'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Strauss''s critical Life of Jesus, first volume (1835), held so the German liberal Protestant theology after Schleiermacher can be read in its own source.'
+    url: https://archive.org/details/daslebenjesu0001davi
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strauss_das-leben-jesu-v1-deu_osiander1835.txt
+  - title: 'Das Leben Jesu, kritisch bearbeitet, vol. 2'
+    author: 'David Friedrich Strauss'
+    translator: ''
+    year: '1836'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: second volume of Strauss''s critical Life of Jesus (1836), with the Schlussabhandlung on the dogmatic meaning of the life of Jesus.'
+    url: https://archive.org/details/bub_gb_vn4sAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strauss_das-leben-jesu-v2-deu_osiander1836.txt
+  - title: 'The Life of Jesus, Critically Examined, vol. 1'
+    author: 'David Friedrich Strauss'
+    translator: 'not named on the title page'
+    year: '1846'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1846) of Strauss''s Life of Jesus, first volume, a contemporary witness to how the work reached English readers.'
+    url: https://archive.org/details/lifeofjesus0001drda
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strauss_life-of-jesus-critically-examined-v1_chapman1846.txt
+  - title: 'The Life of Jesus, Critically Examined, vol. 2'
+    author: 'David Friedrich Strauss'
+    translator: 'not named on the title page (the host record names George Eliot)'
+    year: '1846'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1846) of Strauss''s Life of Jesus, second volume.'
+    url: https://archive.org/details/lifejesuscritic00eliogoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strauss_life-of-jesus-critically-examined-v2_chapman1846.txt
+  - title: 'The Life of Jesus, Critically Examined, vol. 3'
+    author: 'David Friedrich Strauss'
+    translator: 'not named on the title page (the host record names George Eliot)'
+    year: '1846'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1846) of Strauss''s Life of Jesus, third volume, with the Concluding Dissertation.'
+    url: https://archive.org/details/lifejesuscritic01eliogoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strauss_life-of-jesus-critically-examined-v3_chapman1846.txt
+  - title: 'The Church History of the First Three Centuries, vol. 1'
+    author: 'Ferdinand Christian Baur'
+    translator: 'Allan Menzies'
+    year: '1878'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation of Baur''s history of the first three centuries, first volume, in the Theological Translation Fund Library.'
+    url: https://archive.org/details/churchhistoryoff01baur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baur_church-history-of-the-first-three-centuries-v1_menzies1878.txt
+  - title: 'The Church History of the First Three Centuries, vol. 2'
+    author: 'Ferdinand Christian Baur'
+    translator: 'Allan Menzies'
+    year: '1879'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: second and last volume of the English translation of Baur''s history of the first three centuries, with its index.'
+    url: https://archive.org/details/churchhistoryoff02baur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baur_church-history-of-the-first-three-centuries-v2_menzies1879.txt
+  - title: 'Das Christenthum und die christliche Kirche der drei ersten Jahrhunderte'
+    author: 'Ferdinand Christian Baur'
+    translator: ''
+    year: '1853'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Baur''s history of the first three centuries of Christianity (1853, first edition), the Tübingen school''s account of the early church.'
+    url: https://archive.org/details/bub_gb_qEc_AAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baur_das-christenthum-und-die-christliche-kirche-der-drei-ersten-jahrhunderte-deu_fues1853.txt
+  - title: 'Paulus, der Apostel Jesu Christi'
+    author: 'Ferdinand Christian Baur'
+    translator: ''
+    year: '1845'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Baur''s study of Paul and the critical history of earliest Christianity (1845), a founding work of the Tübingen school.'
+    url: https://archive.org/details/paulusderapostel00baur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baur_paulus-der-apostel-jesu-christi-deu_becher-mueller1845.txt
+  - title: 'The Christian Doctrine of Justification and Reconciliation: the positive development of the doctrine'
+    author: 'Albrecht Ritschl'
+    translator: 'ed. H. R. Mackintosh and A. B. Macaulay'
+    year: '1900'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English edition (1900) of Ritschl''s positive development of the doctrine of justification and reconciliation, the volume that sets out his own dogmatic position.'
+    url: https://archive.org/details/cu31924029308058
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ritschl_christian-doctrine-of-justification-and-reconciliation_mackintosh-macaulay1900.txt
+  - title: 'A Critical History of the Christian Doctrine of Justification and Reconciliation'
+    author: 'Albrecht Ritschl'
+    translator: 'John S. Black'
+    year: '1872'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1872) of the first volume of Ritschl''s Rechtfertigung und Versöhnung, the history of the doctrine.'
+    url: https://archive.org/details/a606522000ritsuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ritschl_critical-history-of-justification-and-reconciliation_black1872.txt
+  - title: 'Die christliche Lehre von der Rechtfertigung und Versöhnung, vols. 1 and 2 (bound together)'
+    author: 'Albrecht Ritschl'
+    translator: ''
+    year: '1870'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Ritschl''s Rechtfertigung und Versöhnung, volume I (history of the doctrine, 1870) with volume II (the biblical material, 1874) in one scan.'
+    url: https://archive.org/details/bub_gb_YV0uAQAAIAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ritschl_rechtfertigung-und-versoehnung-v1-v2-deu_marcus1870-1874.txt
+  - title: 'Die christliche Lehre von der Rechtfertigung und Versöhnung, vol. 3 (2nd ed.)'
+    author: 'Albrecht Ritschl'
+    translator: ''
+    year: '1883'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Ritschl''s Rechtfertigung und Versöhnung, volume III (the positive development of the doctrine), second edition 1883, with the 1874 first-edition preface.'
+    url: https://archive.org/details/diechristlichele0000rits_z0o4
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ritschl_rechtfertigung-und-versoehnung-v3-2nd-ed-deu_marcus1883.txt
+  - title: 'Unterricht in der christlichen Religion'
+    author: 'Albrecht Ritschl'
+    translator: ''
+    year: '1875'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Ritschl''s short instruction in the Christian religion (1875, first edition), the compendium he wrote beside his large work on justification and reconciliation.'
+    url: https://archive.org/details/bub_gb_KdctAAAAYAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ritschl_unterricht-in-der-christlichen-religion-deu_marcus1875.txt
+  - title: 'Prolegomena to the History of Israel'
+    author: 'Julius Wellhausen'
+    translator: 'J. Sutherland Black and Allan Menzies'
+    year: '1885'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1885) of Wellhausen''s Prolegomena, with the reprinted Encyclopaedia Britannica article Israel and a preface by W. Robertson Smith.'
+    url: https://archive.org/details/bwb_C0-AVN-740
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wellhausen_prolegomena-to-the-history-of-israel_black-menzies1885.txt
+  - title: 'Prolegomena zur Geschichte Israels'
+    author: 'Julius Wellhausen'
+    translator: ''
+    year: '1883'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Wellhausen''s Prolegomena (1883, second edition), the source-critical history of Israel''s worship and law that the German liberal century turned on.'
+    url: https://archive.org/details/prolegomenazurge00well_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wellhausen_prolegomena-zur-geschichte-israels-deu_reimer1883.txt
+  - title: 'The Quest of the Historical Jesus (second English edition)'
+    author: 'Albert Schweitzer'
+    translator: 'W. Montgomery'
+    year: '1911'
+    world: 'the-mainline-century-liberal-and-neo-orthodox (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (second edition, 1911) of Schweitzer''s history of the Life-of-Jesus research.'
+    url: https://archive.org/details/questofhistorica00schwrich
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schweitzer_quest-of-the-historical-jesus_montgomery1911.txt
+  - title: 'Von Reimarus zu Wrede'
+    author: 'Albert Schweitzer'
+    translator: ''
+    year: '1906'
+    world: 'the-mainline-century-liberal-and-neo-orthodox (S-16, held ahead of its entry)'
+    why: 'S-16: Schweitzer''s history of the Life-of-Jesus research (1906, first edition), written inside the German liberal century it surveys; its place on the tree is the tree''s question.'
+    url: https://archive.org/details/vonreimaruszuwre0000schw
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schweitzer_von-reimarus-zu-wrede-deu_mohr1906.txt
+  - title: 'The Communion of the Christian with God: a discussion in agreement with the view of Luther'
+    author: 'Wilhelm Herrmann (title page: "Willibald")'
+    translator: 'J. Sandys Stanyon'
+    year: '1895'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the English translation (1895) of Herrmann''s Der Verkehr des Christen mit Gott, from the second German edition of 1892.'
+    url: https://archive.org/details/communionofchris00herr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: herrmann_communion-of-the-christian-with-god_stanyon1895.txt
+  - title: 'Der Verkehr des Christen mit Gott im Anschluss an Luther dargestellt (3rd ed.)'
+    author: 'Wilhelm Herrmann'
+    translator: ''
+    year: '1896'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Herrmann''s Der Verkehr des Christen mit Gott (third edition, 1896), the Marburg theologian''s principal work, in German.'
+    url: https://archive.org/details/derverkehrdeschr0000herr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: herrmann_der-verkehr-des-christen-mit-gott-deu_cotta1896.txt
+  - title: 'The Development of Theology in Germany since Kant, and its Progress in Great Britain since 1825'
+    author: 'Otto Pfleiderer'
+    translator: 'J. Frederick Smith'
+    year: '1890'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Pfleiderer''s survey (1890) of German theology since Kant, written by a theologian of the period.'
+    url: https://archive.org/details/developmentofthe00pfle
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: pfleiderer_development-of-theology-in-germany-since-kant_smith1890.txt

@@ -1,0 +1,15 @@
+source_file: muston_israel-des-alpes-t3-fra_ducloux1851.txt
+assignments:
+- row_id: muston_israel-des-alpes-t3-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-troisieme-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome troisième (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Glorious Return (Chapter
+    III) from file line 2776; the Wurtemberg colonies (Chapters VIII and IX) from file line 8092
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: The French original (Paris, 1851) of Muston's history. Tome 3 is the Third Part, from the Glorious
+    Return of 1689 through the colonies in Wurtemberg and Hesse and the history of Pragela. It quotes
+    Waldensian documents; Muston's own prose is a nineteenth-century historian's. Held ahead of S-18.
+  language: fra

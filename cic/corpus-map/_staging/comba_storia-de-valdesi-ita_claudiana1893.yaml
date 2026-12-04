@@ -1,0 +1,17 @@
+source_file: comba_storia-de-valdesi-ita_claudiana1893.txt
+assignments:
+- row_id: comba_storia-de-valdesi-ita_claudiana1893--emilio-comba-storia-de-valdesi-firenze-tipografia-claudiana
+  work: 'Emilio Comba, Storia de'' Valdesi (Firenze: Tipografia Claudiana, 1893)'
+  author: comba
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter VIII, L'Esilio, from
+    file line 8680; Chapter X, Porte Aperte, from file line 13281
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: A Waldensian historian's one-volume history, as the title page names him (Emilio Comba; the preface
+    is dated 31 August 1892), in ten chapters. By their headings, Chapters VIII to X cover the exile ("L'Esilio",
+    with "Il Rimpatrio" and "Le Colonie"), the years from the Revolution to the Restoration ("Albori")
+    and the opening of liberty ("Porte Aperte"). It is a nineteenth-century narrative, not a source of
+    the period, and its preface says it carries no critical notes or documents. Held ahead of S-18.
+  language: ita
