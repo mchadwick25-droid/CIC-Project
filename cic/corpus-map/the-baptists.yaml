@@ -3,6 +3,15 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-baptists
 works:
+- row_id: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782--thanksgiving-sermon-liverpool-1782
+  work: Alline, A Sermon on a Day of Thanksgiving preached at Liverpool, 21 November 1782
+  author: alline-henry
+  locus: the sermon from file line 15
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR fair to poor.
+  source_file: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt
 - row_id: alline-henry_sermon-preached-at-port-midway_1783--sermon-at-midway
   work: Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway
   author: alline-henry
@@ -12,6 +21,16 @@ works:
   note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
     followers became Baptists. S-56 is not yet on the tree. OCR fair.
   source_file: alline-henry_sermon-preached-at-port-midway_1783.txt
+- row_id: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782--sermon-to-young-men-liverpool-1782
+  work: Alline, A Sermon preached to a Religious Society of Young Men in Liverpool, 19 November
+    1782
+  author: alline-henry
+  locus: the address and sermon from file line 44
+  role: tradition
+  confidence: needs-ruling
+  note: 'A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR poor: second witness.'
+  source_file: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt
 - row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
   work: Alline, Hymns and Spiritual Songs, third edition (1797)
   author: alline-henry

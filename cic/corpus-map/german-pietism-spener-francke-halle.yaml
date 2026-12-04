@@ -203,6 +203,17 @@ works:
   note: The radical wing's confession, from a preacher formed at Halle under Francke and then
     separated from the church; the view from Halle's radical edge, not Halle's own.
   source_file: brumbaugh_history-german-baptist-brethren_1899.txt
+- row_id: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881--selbstbiographie
+  work: Muhlenberg, Selbstbiographie 1711-1743 (ed. Germann, 1881)
+  author: muhlenberg-henry-melchior
+  locus: the whole book
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Halle-trained Lutheran pastor''s own account of his life to 1743, from the Halle
+    mission archive, within the entry''s window of 1675-1750. S-22 is not yet on the tree;
+    whether the entry takes the text is the tree''s question. German. OCR poor (Fraktur):
+    second witness.'
+  source_file: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt
 - row_id: penn_account-of-travails-in-holland-and-germany_1694--an-account-of-w-penn-s-travails-in-holland-and-germany-1677-2
   work: An Account of W. Penn's Travails in Holland and Germany, 1677 (1694)
   author: penn

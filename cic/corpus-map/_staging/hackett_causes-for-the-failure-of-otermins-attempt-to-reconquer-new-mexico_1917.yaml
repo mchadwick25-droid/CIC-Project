@@ -1,0 +1,12 @@
+source_file: hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917.txt
+assignments:
+- row_id: hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917--causes-for-failure
+  work: Hackett, The Causes for the Failure of Otermín's Attempt to Reconquer New Mexico (1917)
+  author: hackett
+  locus: the whole text, from file line 26
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1917, written after the entry's window, drawn from the Spanish autos of
+    1681-1682. S-55 is not yet on the tree. OCR good.

@@ -1,0 +1,12 @@
+source_file: texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt
+assignments:
+- row_id: texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911--hackett-revolt-1680
+  work: Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (Quarterly XV.2, 1911)
+  author: texas-state-historical-association
+  locus: file lines 316-3875
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1911, written after the entry's window, drawn from the Spanish autos of
+    1680. S-55 is not yet on the tree. OCR good.

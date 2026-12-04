@@ -495,6 +495,38 @@ works:
   note: The restored Society enters the next century's church; on the boundary of the two
     windows.
   source_file: clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt
+- row_id: propagation-de-la-foi_annales-de-l-association-t1-fra_1827--annales-t1
+  work: Annales de la Propagation de la Foi, tome I (letters of 1822-1826)
+  author: propagation-de-la-foi
+  locus: the whole volume, from file line 136
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of Catholic bishops and missionaries printed in Lyon, among them those of
+    the dioceses of Louisiana, Bardstown and Baltimore, written within the entry's window.
+    S-11 is not yet on the tree; whether the entry takes the text is the tree's question.
+    French. OCR fair.
+  source_file: propagation-de-la-foi_annales-de-l-association-t1-fra_1827.txt
+- row_id: propagation-de-la-foi_annales-de-l-association-t4-fra_1830--annales-t4
+  work: Annales de la Propagation de la Foi, tome IV (1830)
+  author: propagation-de-la-foi
+  locus: the whole volume, from file line 76
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of Catholic bishops and missionaries printed in Lyon, among them those of
+    Baltimore, Cincinnati, Bardstown, New Orleans and Boston, written within the entry's window.
+    S-11 is not yet on the tree; whether the entry takes the text is the tree's question.
+    French. OCR fair.
+  source_file: propagation-de-la-foi_annales-de-l-association-t4-fra_1830.txt
+- row_id: propagation-de-la-foi_annales-de-l-association-t7-fra_1834--annales-t7
+  work: Annales de la Propagation de la Foi, tome VII (1834)
+  author: propagation-de-la-foi
+  locus: the whole volume, from file line 106
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of Catholic bishops and missionaries printed in Lyon, among them Bishop Flaget's
+    from Bardstown, written within the entry's window. S-11 is not yet on the tree; whether
+    the entry takes the text is the tree's question. French. OCR fair.
+  source_file: propagation-de-la-foi_annales-de-l-association-t7-fra_1834.txt
 - row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888--mandements-vol-3-after-1815
   work: Mandements des évêques de Québec, vol. III
   author: quebec-bishops
@@ -546,6 +578,16 @@ works:
   note: The Trappists' own law, issued by their general chapter in 1894. Within this entry's
     window (1815-1906).
   source_file: trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894.txt
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866--ursulines-t4
+  work: Les Ursulines de Québec, tome 4 (1866)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  role: tradition
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house from 1800, compiled from the convent's
+    annals within the entry's window. S-13 is not yet on the tree; whether the entry takes
+    the text is the tree's question. French. OCR good.
+  source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt
 - row_id: ward-bernard_eve-of-catholic-emancipation-v1_1911--ward-the-eve-of-catholic-emancipation-vol-i-1911
   work: Ward, The Eve of Catholic Emancipation, vol. I (1911)
   author: ward-bernard

@@ -1,0 +1,12 @@
+source_file: old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916.txt
+assignments:
+- row_id: old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916--hackett-otermin-1681-1682
+  work: Hackett, Otermín's Attempt to Reconquer New Mexico, 1681-1682 (Old Santa Fe III, 1916)
+  author: old-santa-fe
+  locus: part I, file lines 2451-4842; part II from 5564
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1916, written after the entry's window, that reports from the Spanish autos
+    what Pueblo prisoners declared in 1681, in English paraphrase. S-55 is not yet on the tree. OCR fair.
