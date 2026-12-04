@@ -32,7 +32,7 @@ Mark, 2026-12-04: "we consider any open source in any language as primary source
 4. Checks every file as batch 6 did: title page, OCR quality, dates of writing, the end, rights; the page image where an OCR year is doubtful. Two Opus reviewers split the files. Nothing about an office, place or role is written from memory.
 5. Records the batch in `CFT-Wants.md`: found and vendored, found and held, searched and not found (with where it looked), and what needs our own English. A host that blocks automated clients is logged for a person to fetch.
 6. Opens one pull request for the batch, as a draft; pushes once after the local checks pass; marks it ready; merges it when CI is green; checks the deploy.
-7. Reports to the coordinator, session `session_01JMNsS9fMpyQmb6GVXXxRQx`, with `send_message`: what was vendored, held and not found, and the pull request. Then stops. The next batch starts in a fresh session.
+7. Reports to the coordinator session named in its launch prompt, with `send_message`: what was vendored, held and not found, and the pull request. Then stops. The next batch starts in a fresh session.
 
 No metered model calls. Renderings into our own English are a later pass per era, authored by Opus, with a first sample shown to Mark; a batch only lists what will need one.
 
@@ -51,6 +51,15 @@ Mark: "if we find something that doesnt have a open source statement but is publ
 - "yes run all the batches through 7 full auto": each batch starts in a fresh session when the one before reports. The chain stops only for a licence held for Mark, a batch that failed or ran short of usage, or one of CLAUDE.md's escalation categories.
 - "launch the next batches in opus, i want high quality": batches 2 to 7 run as Opus sessions. This is Mark's change for these Library batches only; the standing rule that Sonnet drafts and Opus reviews is unchanged elsewhere. Batch 1 was already running on Sonnet and finishes there.
 - "let batch 1 finish then run the opus pass on every batch as an independent review": after each batch reports, a fresh Opus reviewer that took no part in the batch checks it: whether the search was wide enough, above all for original-language sources and open translations in other languages; the rights call, the dates and the shelf of each file; and the batch's "searched and not found" list, with a second search of its own. Its report goes in the batch's section of `CFT-Wants.md`. What it finds is brought in by a short follow-up before the next batch's results are relied on.
+
+## Keeping a batch within the week's usage (Mark, 2026-12-04: "follow your recomondations")
+
+Batch 1 reached about 300,000 tokens of context in 25 minutes and the week's allowance went to warning. From batch 2 on:
+
+- **Keep the main thread small.** Never read a large index file whole (`cic-website/data/world-census.json`, `download-queue-seed.yaml`, the registry, `Merged_Record.md`, `CFT-Wants.md`): search it, or read the lines needed. Hand each file-by-file check and each long read to a helper, and take back only its result.
+- **Split the work by kind.** The batch session runs on Opus and keeps for itself what judgement decides: the search, the rights and dating calls, the shelf of each text, and the "searched and not found" list. It hands the mechanical work to Sonnet or Haiku helpers: fetching the host text, writing the header, the registry entry, the queue row and the staging file from one spec file, and the byte-for-byte check against the host. The independent review after the batch stays on Opus.
+- **Spread the chain.** At most two batches in a day. No batch starts while the weekly allowance shows a warning; it waits for the reset (Fridays, 2:00 pm).
+- **The coordinator runs on Sonnet**, in a small context, and is restarted in a fresh session when its context grows.
 
 ## The batches, in order
 
