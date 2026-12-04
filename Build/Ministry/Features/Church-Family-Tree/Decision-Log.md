@@ -7213,3 +7213,17 @@ Batch 16, the Scattered Households in parts, stopped at the brief review: `Brief
 
 **Not changed.** `Kit.md`, the role prompts, the bar, `merge.py`, `grade.py` and `grade_whole.py`. The grade scores the read of the whole; a fault found in a part heard alone reaches the brief through the review's blocking findings. The design of the three extra listeners and where their reads go was put to Mark in chat and is the builder's reading of ruling 1; he did not rule on those details in his own words.
 
+## 2026-12-04 — Running the Library batches: no holds, spend before the reset, not too many at once (Mark)
+
+**Decided (Mark, 2026-12-04).** In order, said to the coordinator session:
+
+1. "so keep working through the batches full auto, if there is an issue log it and move on to the next batch". A failed step or a held item is logged in the batch's record and the chain goes on. It does not wait.
+2. "I'm trying to use tokens before reset not save them". The wait for the weekly allowance to reset (about 20:00 UTC) and the limit of two batches a day are set aside; batches start as soon as one can.
+3. "Stop 5 and 6 the quality dropps if we do to many at once". Batches 5 and 6 were stopped before they began. The rule since: no more than three batches run at once, and a follow-up from an independent review runs one at a time.
+4. Relayed by the session that first ran the chain, about 16:55 UTC: "ok you can start batches 5-7". Batches 5 and 6 are running. Batch 7 collects what batches 1 to 6 did not reach, so it starts when they report.
+
+**Why.** The week's allowance is spent or lost at the reset, so idle waiting costs more than it saves. Quality drops when many batches run together, so the number at once is held at three.
+
+**Held back.** Louise de Marillac's Lettres of 1890 (Library batch 4) and the choice to trim `cic/texts` (3.7 GB of a 4 GB planning trigger) stay Mark's to decide.
+
+**Where it stands.** `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md` and `COORDINATOR-eras7-9-sweep.md`; each batch's record is in `Build/Ministry/Features/Source-Library/CFT-Wants.md`.

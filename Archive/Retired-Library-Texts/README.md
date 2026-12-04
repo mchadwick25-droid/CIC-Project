@@ -19,3 +19,11 @@ The scan behind the file (Internet Archive item `MartyrsMirror`) is a Herald Pre
 The Library now holds the Elkhart printing of 1886 as `cic/texts/van-braght_martyrs-mirror_sohm-elkhart1886.txt` (Internet Archive item `bloodytheatreorm00brag`, the Library of Congress copy). The nine census sources and the shelf rows that cited the retired file cite the same passages there. Line numbers in the two files differ.
 
 `van-braght_martyrs-mirror_sohm1886.yaml` is the corpus-map staging file that assigned the retired text to its shelves.
+
+## swedish-psalmbook_psalm-book-swe_1797.txt
+
+Den Svenska Psalmboken, the Church of Sweden's psalmbook of 1695 as revised, with the gospels and epistles, printed at Stockholm by Johan Pehr Lindh in 1797. Retired on 2026-12-04 by the follow-up to the eras 7 to 9 sweep, batch 3.
+
+The scan behind the file (Internet Archive item `psalmbok1797lindh`) carries the uploader's licence CC BY-NC-ND 4.0. The batch set that licence aside on the book's date, saying no other copy with text was found. Mark's rule of 2026-12-04 sets a site's licence aside only as a last resort, after looking for another scan or an earlier printing. The independent review found one the batch had itself located: the Stockholm printing of 1796 (item `denswenskapsalmb01sven`, the Duke Divinity School copy), which carries no licence and has the cleaner OCR.
+
+The Library now holds the 1796 printing as `cic/texts/swedish-psalmbook_den-swenska-psalmboken-swe_stockholm1796.txt`. That scan holds the psalm book and its register only. The gospels and epistles and the pieces of the church handbook that the 1797 volume also printed are not held; no unrestricted scan of them was found, and Project Runeberg's page images of the 1797 book (runeberg.org/psalmbok/1797/) carry no text. No census source or shelf row cited the retired file.

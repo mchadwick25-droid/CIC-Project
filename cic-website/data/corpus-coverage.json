@@ -35249,6 +35249,14 @@
           "rights": "Public Domain (published 1834, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "The History, Constitution, Rules of Discipline, and Confession of Faith of the Calvinistic Methodists in Wales (English, 1827)",
+          "author": "calvinistic-methodists-wales",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1827). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no licence. No year from 1931 on appears in the text."
+        },
+        {
           "work": "Thomas Charles's diary and letters, as translated in the Cofiant (1816)",
           "author": "charles-thomas",
           "role": "tradition",
@@ -35265,12 +35273,28 @@
           "rights": "Public Domain (published 1778, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Christmas Evans, Marwnad er coffadwriaeth am y Parch. Samuel Breeze (printed 1846)",
+          "author": "evans-christmas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1846). The archive.org record carries the licence https://creativecommons.org/licenses/by-sa/4.0/ (Special Collections and Archives, Cardiff University, Welsh Ballads). A site's licence on a text open by date is set aside only when no other scan is found, so the Library looked for another scan first: archive.org holds only this one printing of Evans's elegy; the other Breeze elegy in the same collection (wg35-5-2, Aberystwyth 1812) is David Saunders's, not Evans's. So the text is brought in on its date. The licence asks only for attribution and share-alike; the attribution is given here: Special Collections and Archives, Cardiff University. No year from 1931 on appears in the text."
+        },
+        {
           "work": "Sermons of Christmas Evans: the memoir, the portraiture, the twenty-two sermons and the extracts",
           "author": "evans-christmas",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "evans-christmas_sermons_cross1849.txt",
           "rights": "Public Domain (pd-us-by-date: published 1849). The archive.org record carries no rights, licence or copyright-status field. The book prints 'Entered according to act of Congress, in the year 1846, by J. Harmstead, in the Clerk's Office of the District Court of the Eastern District of Pennsylvania;' (host lines 119-122; the line is cut short in the OCR, with no word 'copyright' in it); that entry is of 1846 and has lapsed in the United States by date. The host text holds no year after 1931."
+        },
+        {
+          "work": "Hanes Dechreuad a Chynydd y Methodistiaid Calfinaidd yn Ngwrecsam (Edward Francis, 1870)",
+          "author": "francis-edward",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "francis-edward_hanes-methodistiaid-calfinaidd-yn-ngwrecsam-cym_1870.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1870, on the evidence under Publication Date). The Wikisource page is marked PD-old; its banner is removed here as a site addition. No year from 1931 on appears in the text."
         },
         {
           "work": "The Hymns of Ann Griffiths (English verse, 1900)",
@@ -35393,6 +35417,14 @@
           "rights": "Public Domain (Project Gutenberg eBook #30370, released as public domain in the USA; the underlying edition was published 1854, more than 95 years ago)"
         },
         {
+          "work": "Adgofion am John Elias (Gwalchmai, 1859)",
+          "author": "parry-richard-gwalchmai",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "parry-richard-gwalchmai_adgofion-am-john-elias-cym_gee1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859). The Wikisource page is marked PD-old; its banner (\"Bu farw awdur y gwaith hwn cyn 1 Ionawr, 1926 ...\") is removed here as a site addition. No year from 1931 on appears in the text."
+        },
+        {
           "work": "Translator's preface (G. R. G. Pughe, 1900)",
           "author": "pughe-grg",
           "role": "context",
@@ -35479,6 +35511,14 @@
           "confidence": "assigned",
           "source_file": "williams-pantycelyn_gweithiau-v2-hymnau-a-rhyddiaith-cym_cynhafal-jones1891.txt",
           "rights": "Public Domain (published 1891, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'https://creativecommons.org/licenses/by-sa/4.0/')"
+        },
+        {
+          "work": "Crynodeb o Hanes Dechreuad a Chynydd yr Eglwysi Annibynol yn Mon (W. Williams, 1862)",
+          "author": "williams-william-cromwell",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "williams-william-cromwell_crynodeb-hanes-eglwysi-annibynol-yn-mon-cym_bethesda1862.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1862, on the evidence under Publication Date). The Wikisource page is marked PD-old; its banner is removed here as a site addition. No year from 1931 on appears in the kept text."
         },
         {
           "work": "Un Ymadrodd ar bumtheg (Welsh, 1760) as read in Wales",
@@ -35863,8 +35903,8 @@
           "author": "tafel",
           "role": "tradition",
           "confidence": "needs-ruling",
-          "source_file": "tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen.txt",
-          "rights": "Public Domain (pd-us-by-date: published in the nineteenth century, exact year not read). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The host record gives the author's dates as 1796-1863, and the latest imprint year the OCR shows is '1859' (host lines 6633 and 18129), itself a misreading of 1839 on the evidence under Publication Date; read as printed it is still long before 1932. A search of the text found no copyright or 'all rights reserved' line; the strings that look like years from 1931 to 2029 are paragraph and verse numbers (host lines 1234, 3184, 12691, 28040, 30048)."
+          "source_file": "tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen1824-1839.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1824 and 1839, on the title pages read on the page images). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. A search of the text found no copyright or 'all rights reserved' line; the strings that look like years from 1931 to 2029 are paragraph and verse numbers (host lines 1234, 3184, 12691, 28040, 30048)."
         }
       ]
     },
@@ -40546,6 +40586,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1877). The reprint of 1877 is of a volume first issued in 1847; both dates are before 1932. The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found) and no year from 1931 on appears in the text."
         },
         {
+          "work": "Rosenius, The Believer Free from the Law (English, Hult 1923)",
+          "author": "rosenius",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rosenius_believer-free-from-the-law_hult1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923). The book prints \"Copyright, 1923, by Augustana Book Concern\" and carries the Library of Congress deposit stamp \"MAR -5 '23\" (host line 53); a United States copyright of 1923 has run out by date. The record says \"The Library of Congress is unaware of any copyright restrictions for this item.\" The only later year in the scan was the 2005 deacidification label, stripped (see Provenance note)."
+        },
+        {
           "work": "The Blood of Jesus. What is its significance? Meditations on all the New Testament passages in which the",
           "author": "waldenstrom",
           "role": "tradition",
@@ -43962,7 +44010,7 @@
         {
           "work": "The Quest of the Historical Jesus, tr. W. Montgomery, second English edition (London: A. and C. Black 1911)",
           "author": "schweitzer",
-          "role": "context",
+          "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "schweitzer_quest-of-the-historical-jesus_montgomery1911.txt",
           "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright or reproduction notice."
@@ -43970,7 +44018,7 @@
         {
           "work": "Von Reimarus zu Wrede. Eine Geschichte der Leben-Jesu-Forschung (Tübingen: Mohr 1906)",
           "author": "schweitzer",
-          "role": "context",
+          "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "schweitzer_von-reimarus-zu-wrede-deu_mohr1906.txt",
           "rights": "Public Domain (pd-us-by-date: published 1906). The archive.org record carries no rights or possible-copyright-status field. The book prints \"Alle Rechte vorbehalten\" (host line 174); that right is of 1906 and has lapsed in the United States by date."
