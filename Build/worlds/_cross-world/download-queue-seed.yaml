@@ -34060,7 +34060,7 @@ queue:
   - title: 'Magazin für die Neue Kirche, Band I (Tübingen; year not read)'
     author: 'Johann Friedrich Immanuel Tafel'
     translator: ''
-    year: '1839 or earlier (title-page year illegible; the host record's 1824 contradicted by the text)'
+    year: '1839 or earlier (title-page year illegible; the host record''s 1824 contradicted by the text)'
     world: 'swedenborgian-new-church (S-21, held ahead of its entry)'
     why: 'S-21: the German New Church''s own periodical, edited by Tafel at Tübingen, with the Urkunden on Swedenborg''s life gathered in it.'
     url: https://archive.org/details/magazinfrdieneu00tafegoog
@@ -35356,7 +35356,7 @@ queue:
     status: downloaded
     vendored_as: shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt
   - title: 'Акты, относящіеся къ исторіи Западной Россіи, т. 2 (1506-1544) [Akty otnosiashchiesia k istorii Zapadnoi Rossii, vol. 2]'
-    author: 'Imperial Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
+    author: 'Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
     translator: ''
     year: '1848'
     world: 'no entry yet (S-80, held ahead of its entry)'
@@ -35367,7 +35367,7 @@ queue:
     status: downloaded
     vendored_as: akty-zapadnoi-rossii_t2-1506-1544-rus_1848.txt
   - title: 'Акты, относящіеся къ исторіи Западной Россіи, т. 3 (1544-1587) [Akty otnosiashchiesia k istorii Zapadnoi Rossii, vol. 3]'
-    author: 'Imperial Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
+    author: 'Archaeographic Commission (chief editor: Protoiereus Ioann Grigorovich)'
     translator: ''
     year: '1848'
     world: 'no entry yet (S-80, held ahead of its entry)'
@@ -35547,7 +35547,7 @@ queue:
     translator: ''
     year: '1913'
     world: 'no entry yet (S-04, held ahead of its entry)'
-    why: 'Four letters of the Hungarian preacher Fejértóy János to Bullinger in Zürich (1551-1555), two in the Latin original, with a Hungarian study of the correspondence.'
+    why: 'Four letters of the Hungarian Fejértóy János, secretary to Oláh Miklós at the Vienna court, to Bullinger in Zürich (1551-1555), two in the Latin original, with a Hungarian study of the correspondence.'
     url: https://dea.lib.unideb.hu/handle/2437/108218
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: repository metadata read, title page read in the extracted text, rights read, PDF fetched, MD5 equal to the listed checksum, text layer checked'
@@ -35569,7 +35569,7 @@ queue:
     translator: ''
     year: '1856'
     world: 'no entry yet (S-05, held ahead of its entry)'
-    why: 'A Posen Protestant pastor''s German history of the Reformation in Poland for 1586-1632, with documents and a treatment of the anti-Trinitarians.'
+    why: 'A Protestant pastor''s German history of the Reformation in Poland for 1586-1632, with documents and a treatment of the anti-Trinitarians.'
     url: https://archive.org/details/10449029bsb
     rights_basis: pd-us-by-date
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'

@@ -3,7 +3,7 @@ assignments:
 - row_id: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669--maravigliosa-conversione
   work: 'Francesco Maria Gioia, La maravigliosa conversione alla santa fede di Cristo della regina Singa (Napoli: Giacinto Passaro, 1669), from the report of Antonio da Gaeta'
   author: gioia
-  locus: 'The whole volume (file lines 1-27265); the queen named "chiamata prima Singa, & hora D. Anna" at file line 1936; her earlier baptism and falling away at file line 5922; her letter signed "La Regina Donn''Anna" at file lines 6730-6770; her confession at file line 7572. Host line plus 6 gives the file line.'
+  locus: 'The whole volume (file lines 13-27265); the queen named "chiamata prima Singa, & hora D. Anna" at file line 1936; her earlier baptism and falling away at file line 5922; her letter signed "La Regina Donn''Anna" at file lines 6730-6770; her confession at file line 7572. Host line plus 6 gives the file line.'
   atlas_ids:
   - kongo-christianity-after-1650
   role: tradition

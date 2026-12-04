@@ -8,7 +8,7 @@ assignments:
   - kongo-christianity-afonso-to-1650
   role: context
   confidence: needs-ruling
-  note: 'A French retelling of 1732, made by a Dominican from a Capuchin''s Italian history, so later context for Njinga''s baptism of 1622 and her wars before 1650, not a voice from the time. OCR is poor to fair, so this is a second witness until checked against the page image. Held ahead of S-46.'
+  note: 'A French retelling of 1732, made by a Dominican from P. Cavazzi''s Italian history, so later context for Njinga''s baptism of 1622 and her wars before 1650, not a voice from the time. OCR is poor to fair, so this is a second witness until checked against the page image. Held ahead of S-46.'
   language: fra
 - row_id: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732--njinga-after-1650
   work: 'Jean-Baptiste Labat, Relation historique de l''Éthiopie occidentale, Tome IV (Paris: Delespine le Fils, 1732), after Cavazzi'
@@ -18,5 +18,5 @@ assignments:
   - kongo-christianity-after-1650
   role: context
   confidence: needs-ruling
-  note: 'A French retelling of 1732 from a Capuchin''s Italian history, so later context for Matamba and the Capuchin mission after 1650, not a voice from the time. OCR is poor to fair, so this is a second witness until checked against the page image. Held ahead of S-46.'
+  note: 'A French retelling of 1732 from P. Cavazzi''s Italian history, so later context for Matamba and the Capuchin mission after 1650, not a voice from the time. OCR is poor to fair, so this is a second witness until checked against the page image. Held ahead of S-46.'
   language: fra
