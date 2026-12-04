@@ -41670,3 +41670,152 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: lansdell_through-siberia-5th-ed_sampson-low1883.txt
+  - title: 'Sygdommen til Døden (first printing)'
+    author: 'Søren Kierkegaard (Anti-Climacus)'
+    translator: ''
+    year: '1849'
+    world: 'laestadianism-and-the-nordic-revivals (S-122, needs-ruling, held ahead of its entry)'
+    why: 'S-122: the first printing of 1849 in a clean CC0 transcription, the reading text beside the 1929 OCR.'
+    url: https://tekster.kb.dk/text/sks-sd-txt-root
+    rights_basis: 'pd-us-by-date (first printing 1849); transcription CC0 1.0 on tekster.kb.dk'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: CC0 statement read, HTML text page fetched twice and converted twice, the conversions identical byte for byte'
+    status: downloaded
+    vendored_as: kierkegaard_sygdommen-til-doden-first-printing-dan_reitzel1849.txt
+  - title: 'Indøvelse i Christendom (first printing)'
+    author: 'Søren Kierkegaard (Anti-Climacus)'
+    translator: ''
+    year: '1850'
+    world: 'laestadianism-and-the-nordic-revivals (S-122, needs-ruling, held ahead of its entry)'
+    why: 'S-122: the first printing of 1850 in a clean CC0 transcription, the reading text beside the 1929 OCR.'
+    url: https://tekster.kb.dk/text/sks-ic-txt-root
+    rights_basis: 'pd-us-by-date (first printing 1850); transcription CC0 1.0 on tekster.kb.dk'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: CC0 statement read, HTML text page fetched twice and converted twice, the conversions identical byte for byte'
+    status: downloaded
+    vendored_as: kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850.txt
+  - title: 'Afsluttende uvidenskabelig Efterskrift (first printing)'
+    author: 'Søren Kierkegaard (Johannes Climacus)'
+    translator: ''
+    year: '1846'
+    world: 'laestadianism-and-the-nordic-revivals (S-122, needs-ruling, held ahead of its entry)'
+    why: 'S-122: the Efterskrift, which the batch did not take, from the first printing of 1846 in a clean CC0 transcription.'
+    url: https://tekster.kb.dk/text/sks-ae-txt-root
+    rights_basis: 'pd-us-by-date (first printing 1846); transcription CC0 1.0 on tekster.kb.dk'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: CC0 statement read, HTML text page fetched twice and converted twice, the conversions identical byte for byte'
+    status: downloaded
+    vendored_as: kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846.txt
+  - title: 'Kirkens Gienmæle mod Professor Theologiæ Dr. H. N. Clausen (first printing)'
+    author: 'N. F. S. Grundtvig'
+    translator: ''
+    year: '1825'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: the first printing of 1825 in a clean CC0 transcription, beside Begtrup vol. IV (1906, OCR).'
+    url: https://tekster.kb.dk/text/gv-1825_413A-txt-root
+    rights_basis: 'pd-us-by-date (first printing 1825); transcription CC0 1.0 on tekster.kb.dk'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: CC0 statement read, HTML text page fetched twice and converted twice, the conversions identical byte for byte'
+    status: downloaded
+    vendored_as: grundtvig_kirkens-gienmaele-first-printing-dan_wahl1825.txt
+  - title: 'Om Religions-Forfølgelse (in Udvalgte Skrifter vol. VIII)'
+    author: 'N. F. S. Grundtvig'
+    translator: 'Holger Begtrup (ed.)'
+    year: '1909'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: Grundtvig''s pamphlet of 1842 against the prosecution of the Baptists, in good OCR; the 1842 Google scan (omreligionsforf00grungoog) has unusable Fraktur OCR.'
+    url: https://runeberg.org/nfsgudv/8/
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: Runeberg work page and title page read, OCR text fetched twice and checked byte for byte; extract of host lines 18239-18819'
+    status: downloaded
+    vendored_as: grundtvig_om-religions-forfolgelse-dan_begtrup1909.txt
+  - title: 'Sämtliche Werke, II. Abteilung: Die theologischen und religionsphilosophischen Schriften, Bd. 1'
+    author: 'Paracelsus'
+    translator: 'Wilhelm Matthießen (ed.)'
+    year: '1923'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: Paracelsus''s own theological writings, which batch 7 logged as not found. The item dietheologischen0000para_d4r0 is a 1995 register volume, not a second scan.'
+    url: https://archive.org/details/dietheologischen0000para
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paracelsus_theologische-und-religionsphilosophische-schriften-bd1-deu_matthiessen1923.txt
+  - title: 'A Discourse concerninge the Spanishe fleete inuadinge Englande in the yeare 1588'
+    author: 'Petruccio Ubaldini (translated for Augustine Ryther)'
+    translator: ''
+    year: '1590'
+    world: 'no entry yet (S-112, named with no source held)'
+    why: 'S-112: the English Armada narrative of 1590 ("Ryther''s Discourse"), which batch 7 logged as not found.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_a-discourse-concerninge-_ubaldini-petruccio_1590
+    rights_basis: 'pd-us-by-date'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata read, title page read in the page image, first and last frames read for a notice (none), rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ubaldini_discourse-concerning-the-spanish-fleet-tr-for-ryther_hatfield1590.txt
+  - title: 'Sämtliche Werke, 1. Abteilung, Band 13'
+    author: 'Paracelsus'
+    translator: 'Karl Sudhoff (ed.)'
+    year: '1931'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: a 1931 imprint (title page "München und Berlin 1931", copyright 1931 by R. Oldenbourg, in the OCR); open under the 1932 line on 1 January 2027, and brought in then. The Wellcome record carries an InC statement, which the date rule overrides from that day.'
+    url: https://archive.org/details/b31365152_0013
+    rights_basis: 'pd-us-by-date from 2027-01-01 (published 1931)'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata read, title page year and copyright line read in the OCR; not downloaded (waits for 1 January 2027)'
+    status: not-yet-downloaded
+  - title: 'Une autobiographie de l''abbé Le Loutre (ed. Albert David), Nova Francia VI no. 1 (Jan.-Feb. 1931), pp. 1-34'
+    author: 'Jean-Louis Le Loutre'
+    translator: 'Albert David (ed.)'
+    year: '1931'
+    world: 'no entry yet (S-120, named with no source held)'
+    why: 'S-120: Le Loutre''s own account, first printed in Nova Francia (Paris) in 1931; open under the 1932 line on 1 January 2027. No digital copy of the issue was found here (BAnQ''s collections searched by web search; Gallica not tried); the citation is from the Université de Moncton''s Nova Francia bibliography. Webster''s English (Shediac, 1933) is not open.'
+    url: https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/novafr.pdf
+    rights_basis: 'pd-us-by-date from 2027-01-01 (published 1931)'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: citation read in the Moncton bibliography by web search; no scan located'
+    status: not-yet-downloaded
+  - title: 'The Dialogue concerning Tyndale (The English Works of Sir Thomas More, vol. II)'
+    author: 'Thomas More'
+    translator: 'W. E. Campbell and A. W. Reed (eds.)'
+    year: '1927'
+    world: 'no entry yet (S-106, named with no source held)'
+    why: 'S-106: the volume appears to have first appeared in 1927: web search results for The Spectator''s archive give a review of 24 December 1927 (p. 22) of The Dialogue Concerning Tyndale, ed. W. E. Campbell with an introduction by A. W. Reed (Eyre and Spottiswoode), and a review of vol. I of 16 May 1931 (p. 34) saying the second of the series, the Dialogue, appeared in 1927; the archive pages themselves did not load here, and no 1927 title page was seen. If confirmed, the 1927 printing is open now. No open scan found: archive.org has only the lending copy dated 1931 (englishworksofsi0000unse); the HathiTrust catalogue answered nothing by its OCLC numbers and its search page is behind a browser check. For a person with a browser.'
+    url: https://archive.org/details/englishworksofsi0000unse
+    rights_basis: 'pd-us-by-date (first published 1927), once a 1927 printing is in hand; the archive.org copy is lending-only'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata read (lending-only, dated 1931); reviews found by web search; no 1927 title page seen'
+    status: not-yet-downloaded
+  - title: 'Kratkoe opisanie o narode ostiatskom (1715)'
+    author: 'Grigorii Novitskii'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-118, named with no source held)'
+    why: 'S-118: Novitskii''s account of the Ostyaks and the Siberian mission, printed St Petersburg 1884. HathiTrust record 008972639, two copies in full view with rights code pd (coo.31924028469462, njp.32101068578978); the page viewer and text download refuse this client (403). For a person with a browser.'
+    url: https://catalog.hathitrust.org/Record/008972639
+    rights_basis: 'pd-us-by-date (published 1884); HathiTrust rights code pd'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: HathiTrust catalogue API read (Full view, pd, both copies); not downloaded'
+    status: not-yet-downloaded
+  - title: 'A Journal of the Rev. John Marrant, from August the 18th, 1785, to the 16th of March, 1790'
+    author: 'John Marrant'
+    translator: ''
+    year: '1790'
+    world: 'no entry yet (S-97, named with no source held)'
+    why: 'S-97: the archive.org item holds page images only (130 TIFF files with JPEG copies, no OCR), under the Public Domain Mark 1.0 (State Library of Pennsylvania). Not metadata only, as batch 7 logged. A text needs our own OCR run, logged as our transcription, or a person with Evans TCP.'
+    url: https://archive.org/details/00000037
+    rights_basis: 'pd-us-by-date (printed 1790); Public Domain Mark 1.0 on the item'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: archive.org metadata and file list read'
+    status: not-yet-downloaded
+  - title: 'Cherokee Phoenix, five issues of 1828-1829'
+    author: 'Elias Boudinot (ed.)'
+    translator: ''
+    year: '1828-1829'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the Cherokee Nation''s own newspaper, which batch 7 logged as not found as text: the constitution, the laws and the removal debate of 1828, with the syllabary columns.'
+    url: https://www.loc.gov/item/sn83020866/
+    rights_basis: 'pd-us-by-date; Library of Congress: public domain by age'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: loc.gov item record and rights read, mastheads read in the OCR, page OCR fetched twice and assembled twice, identical byte for byte'
+    status: downloaded
+    vendored_as: cherokee-phoenix_five-issues-1828-1829-eng-chr_new-echota1828.txt
+  - title: 'Cherokee Phoenix, and Indians'' Advocate, seven issues of 1829-1832'
+    author: 'Elias Boudinot (ed.) and his successor'
+    translator: ''
+    year: '1829-1832'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the removal bill, Georgia''s laws, the Supreme Court, the arrest and sentence of Worcester and the missionaries with Worcester''s own letters, and Boudinot''s resignation, in the Nation''s own paper.'
+    url: https://www.loc.gov/item/sn83020874/
+    rights_basis: 'pd-us-by-date; Library of Congress: public domain by age'
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: loc.gov item record and rights read, mastheads read in the OCR, page OCR fetched twice and assembled twice, identical byte for byte'
+    status: downloaded
+    vendored_as: cherokee-phoenix-and-indians-advocate_seven-issues-1829-1832-eng-chr_new-echota1829.txt
