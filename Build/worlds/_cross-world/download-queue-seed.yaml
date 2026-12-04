@@ -33430,3 +33430,146 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: amherst_history-of-catholic-emancipation-v2_1886.txt
+  - title: 'Brief Outline of the Study of Theology'
+    author: 'Friedrich Schleiermacher'
+    translator: 'William Farrer'
+    year: '1850'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Farrer''s English of the Kurze Darstellung on the 1830 text, with Lücke''s reminiscences of Schleiermacher.'
+    url: https://archive.org/details/briefoutlinetheo00schluoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_brief-outline-study-of-theology_farrer1850.txt
+  - title: 'Christmas Eve: A Dialogue on the Celebration of Christmas'
+    author: 'Friedrich Schleiermacher'
+    translator: 'W. Hastie'
+    year: '1890'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Hastie''s English of the Weihnachtsfeier, with a Schwarz appendix on its argument.'
+    url: https://archive.org/details/christmasevedial00schl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_christmas-eve_hastie1890.txt
+  - title: 'Der christliche Glaube nach den Grundsäzen der evangelischen Kirche im Zusammenhange dargestellt (second edition, vol. 1)'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1830'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the second edition (the text Mackintosh and Stewart translated), vol. 1, to be read against the first edition of 1821-22.'
+    url: https://archive.org/details/derchristlicheg02unkngoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_der-christliche-glaube-2-aufl-bd1-deu_reimer1830.txt
+  - title: 'Der christliche Glaube nach den Grundsäzen der evangelischen Kirche im Zusammenhange dargestellt (third unaltered edition, vol. 2)'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1836'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the second volume of the unaltered third edition, standing for the second-edition vol. 2 (1831), which no scan was found for.'
+    url: https://archive.org/details/10604614bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_der-christliche-glaube-3-aufl-bd2-deu_reimer1836.txt
+  - title: 'Der christliche Glaube nach den Grundsäzen der evangelischen Kirche im Zusammenhange dargestellt (first edition, vol. 1)'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1821'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the first-edition text of the Glaubenslehre, vol. 1, the base for reading what the second edition changed.'
+    url: https://archive.org/details/10916130bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_der-christliche-glaube-bd1-deu_reimer1821.txt
+  - title: 'Der christliche Glaube nach den Grundsätzen der evangelischen Kirche im Zusammenhange dargestellt (first edition, vol. 2)'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1822'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the first-edition text of the Glaubenslehre, vol. 2, the base for reading what the second edition changed.'
+    url: https://archive.org/details/11295326bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_der-christliche-glaube-bd2-deu_reimer1822.txt
+  - title: 'Die Weihnachtsfeier. Ein Gespräch'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1806'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the first edition of the Christmas dialogue, read beside Hastie''s English.'
+    url: https://archive.org/details/10702914bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_die-weihnachtsfeier-deu_halle1806.txt
+  - title: 'Kurze Darstellung des theologischen Studiums'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1811'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Schleiermacher''s own outline of theological study, the first edition, read beside Farrer''s English of the second.'
+    url: https://archive.org/details/10786327bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_kurze-darstellung-theologischen-studiums-deu_berlin1811.txt
+  - title: 'The Life of Schleiermacher as unfolded in his autobiography and letters, vol. 1'
+    author: 'Friedrich Schleiermacher'
+    translator: 'Frederica Rowan'
+    year: '1860'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Schleiermacher''s own autobiography and letters to 1804, in Rowan''s English, a first-person source for his life and thought.'
+    url: https://archive.org/details/lifeofschleierma01schl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_life-of-schleiermacher-vol1-autobiography-and-letters_rowan1860.txt
+  - title: 'The Life of Schleiermacher as unfolded in his autobiography and letters, vol. 2'
+    author: 'Friedrich Schleiermacher'
+    translator: 'Frederica Rowan'
+    year: '1860'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Schleiermacher''s letters from 1804 to his death in Rowan''s English, a first-person source for his later life.'
+    url: https://archive.org/details/lifeofschleierma02schl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_life-of-schleiermacher-vol2-autobiography-and-letters_rowan1860.txt
+  - title: 'On Religion: Speeches to its Cultured Despisers'
+    author: 'Friedrich Schleiermacher'
+    translator: 'John Oman'
+    year: '1893'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: Oman''s English of the Reden on the third-edition text, with an appendix on the 1799 differences; read beside the 1799 original.'
+    url: https://archive.org/details/onreligionspeech00schl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_on-religion_oman1893.txt
+  - title: 'The Christian Faith (English translation of the second German edition)'
+    author: 'Friedrich Schleiermacher'
+    translator: 'H. R. Mackintosh and J. S. Stewart (eds.), with other translators'
+    year: '1928'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the standard English of the Glaubenslehre on the second-edition text, the English a reader can check the German against.'
+    url: https://archive.org/details/christianfaithen0000frie
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_the-christian-faith_mackintosh-stewart1928.txt
+  - title: 'Über die Religion. Reden an die Gebildeten unter ihren Verächtern'
+    author: 'Friedrich Schleiermacher'
+    translator: ''
+    year: '1799'
+    world: 'no entry yet (S-16, held ahead of its entry)'
+    why: 'S-16: the first edition of the Reden, the text the later editions and Oman''s English are measured against.'
+    url: https://archive.org/details/berdiereligion00schl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schleiermacher_ueber-die-religion-deu_unger1799.txt
