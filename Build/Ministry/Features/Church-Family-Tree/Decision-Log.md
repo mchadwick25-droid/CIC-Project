@@ -7060,3 +7060,15 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 **Taken as unchanged, unless Mark says otherwise.** The system's tests themselves: what makes a tradition, the Who test, and the source rule that only a text opened and read carries a sentence. They are how "our system" tells history. Past case-by-case outcomes are what no longer bind.
 
 **Not changed.** The census and the map. An earlier ruling is reversed only when Mark admits a candidate at the gate, by change order.
+
+---
+
+## 2026-12-04 — What has no opened source is still named (Mark)
+
+**Decided (Mark, 2026-12-04).** "even if something doesnt have an opens source we need to name it and let people know we dont have sources".
+
+**What follows, for the eras 7 to 9 sweep.**
+- A candidate with no opened source is not left out of sight as a hold. It is named in the merged record, with the kind it would be once sourced, where it would sit, how far the evidence goes (a study's details only, or nothing opened), and the source wanted.
+- The rule that only a text opened and read carries a sentence stands. A named item says its name and that the Library holds no source for it yet. It tells no story.
+
+**Open, for the gate.** How the tree shows such an item to a visitor: where it appears, what it may say beyond its name (a date or place rests on a source too), and its wording. That is participant-facing design and comes to Mark with options. Nothing on the site changes until he rules.
