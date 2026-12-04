@@ -15,6 +15,20 @@ works:
     against the scan. The English Fioretti (Heywood, 1906) is vendored beside it; there is
     no public-domain English of the Actus itself.
   source_file: actus-beati-francisci_actus-beati-francisci-et-sociorum-eius-lat_sabatier1902.txt
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881--batinic-djelovanje-sv1
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak I: Vikarija 1235-1517
+    (Zagreb: Dionička tiskara, 1881)'
+  author: batinic
+  locus: 'The whole volume (file lines 13-11125): Predgovor at file line 293, chapters II-VII
+    from file line 2617, the list of vicars at file lines 11025-11068. A host line number
+    plus 3 gives the file line.'
+  role: context
+  confidence: needs-ruling
+  language: hrv
+  note: A later history written by a Bosnian Franciscan about his own vicariate to 1517; it
+    is context for the order's Bosnian province, not a witness from the period. Held ahead
+    of S-25. The OCR is good, so quotes can be checked against the text directly.
+  source_file: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881.txt
 - row_id: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926--manuel-de-l-inquisiteur-of-bernard-gui-tome-i-mollat-1926-2
   work: Manuel de l'Inquisiteur of Bernard Gui, tome I (Mollat, 1926)
   author: bernard-gui

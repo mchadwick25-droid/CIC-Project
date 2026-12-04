@@ -1,0 +1,12 @@
+source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903.txt
+assignments:
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903--stojanovic-stari-srpski-zapisi-2
+  work: 'Stojanović, Стари српски записи и натписи, књига II (Београд: Српска краљевска академија, 1903)'
+  author: stojanovic
+  locus: 'The undated ''XVI-XVII век'' scribal notes, nos. 4235-4311, file lines 23542-24322. The dated records (file line 726 onward) are 1701-1868, after the window. Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: tradition
+  confidence: needs-ruling
+  note: 'Notes written by Serbian scribes in their own books, printed by a Serbian scholar; the dated records here fall after 1700, and only the undated 16th-17th century notes touch the window. The OCR of the Slavonic is poor, so treat this as a second witness until checked against the page image. The Ottoman Orthodoxy entry is Greek-centred, so whether Serbian colophons sit under it is the tree''s question. Held also ahead of S-79.'
+  language: chu

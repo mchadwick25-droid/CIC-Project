@@ -222,6 +222,25 @@ works:
 
     '
   source_file: malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910.txt
+- row_id: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910--documents-inedits-chaldean-mission-1614
+  work: 'Rabbath (ed.), Documents inédits pour servir à l''histoire du christianisme en Orient,
+    tome second (Paris: A. Picard et Fils, 1910; last fascicule Beyrouth: Imprimerie catholique,
+    1921)'
+  author: rabbath
+  locus: 'The Chaldean mission of 1614-1617: file lines 20135-21732 (host 20169-21766), with
+    Tournebize''s introduction at file lines 20137-20660, the Abdjésus letter summary at 20661,
+    the relation of the two Jesuits at 20787 and the Italian ''Breve e compendioso raguaglio''
+    at 20853-21671. Subtract 34 from host line numbers (add 12, less the 46 stripped lines)
+    for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: 'A primary original-language voice (the Jesuit relation of 1614 in Italian, a Chaldean
+    patriarch''s letter (as summarised), and Tournebize''s French summary of the schism of
+    1552 and the later union) ready to quote once checked against the scan. OCR is fair, not
+    clean. The French introduction is Tournebize''s (fascicule 3: his notice is dated 1914,
+    and it was printed in 1921).'
+  source_file: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt
 - row_id: raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745--dissertatio-v-the-chaldean-bishops-after-sulaka
   work: 'Raulin, Historia Ecclesiae Malabaricae (1745), Dissertatio V: the Malabar bishops
     Joseph, Abraham and Simeon after the death of Sulaka'
@@ -237,6 +256,23 @@ works:
 
     '
   source_file: raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt
+- row_id: raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878--raynaldus-annales-ecclesiastici-tomus-33-schism-of-1552
+  work: 'Raynaldus, Annales ecclesiastici, tomus 33 (1542-1557) (Bar-le-Duc: ex typis Coelestinorum,
+    1878)'
+  author: raynaldus
+  locus: 'The year 1553: the section ''Assyrii ad unitatem redeunt'' at file lines 67371-67374,
+    the letter of the Assyrians to Julius III at file lines 67389-67394, the account of Simon
+    Sulaqa and his confirmation from file line 67547 to 68106 (the audience of 15 February
+    at 67720-67724; the pallium at 68092-68106). Add 12 to host line numbers for this file''s
+    own.'
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: 'The Roman record of the 1552-1553 union and of Sulaqa''s confirmation, in Latin,
+    with the Assyrians'' letter in translation. Roman side only: the Church of the East speaks
+    only through that one translated letter. OCR fair; second witness for exact wording until
+    checked against the scan.'
+  source_file: raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878.txt
 - row_id: scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907--colophons-of-the-sixteenth-century
   work: 'Notice sur les manuscrits syriaques du Patriarcat chaldéen de Mossoul (Scher, 1907):
     the colophons of 1521 to 1588'
@@ -280,6 +316,22 @@ works:
   note: Placed on the overland route to Malabar through Aleppo, Nineveh and Baghdad, where
     the author meets the Chaldean church; not read for that material.
   source_file: sebastiani_seconda-speditione-indie-orientali-ita_1672.txt
+- row_id: strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617--de-dogmatibus-chaldaeorum-disputatio
+  work: 'Strozza, De dogmatibus Chaldaeorum disputatio (Romae: Zannetti, 1617)'
+  author: strozza
+  locus: 'The history of the Chaldaean patriarchate (Sulaqa, Abdisho, Denha Simon): file lines
+    342-408 (host 330-396). The patriarch Elias''s profession of faith is at file line 726
+    (host 714); file line 10767 (host 10755) closes the legate Adam''s creed. Add 12 to host
+    line numbers for this file''s own.'
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: An account, printed at Rome, of the 1552 schism and of its patriarchs, in Latin, composed
+    by September 1616 for the Chaldaean legate and printed in 1617; later than the events.
+    A primary voice of the union party at Rome in Strozza's own text; the volume also prints
+    Chaldaean texts by the patriarch Elias and his legate Adam. OCR fair; second witness for
+    exact wording until checked against the scan.
+  source_file: strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617.txt
 - row_id: tavernier_six-voyages-through-turky-into-persia-and-the-east-indies_phillips1678--six-voyages-through-turky-into-persia-3
   work: 'The Six Voyages of John Baptista Tavernier (London, 1678): Nestorians, Jacobites
     and the Latin missions on the road'

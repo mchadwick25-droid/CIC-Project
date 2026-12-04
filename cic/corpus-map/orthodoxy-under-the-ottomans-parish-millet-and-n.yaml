@@ -362,6 +362,21 @@ works:
 
     '
   source_file: horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt
+- row_id: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909--iorga-istoria-bisericii-1517-1650
+  work: 'Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte:
+    Neamul Românesc, 1908-1909)'
+  author: iorga
+  locus: Volume I, from Cartea I Partea IV (file line 5421) through Cartea a II-a Partea a
+    V-a (to file line 18048), with Coresi's prints at Cartea a II-a, Partea I (file line 8501).
+    Subtract 113 from host line numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: ron
+  note: A later history by a Romanian historian; it is context for the Orthodox Church in
+    Wallachia, Moldavia and Transylvania in the 16th and early 17th centuries, not a voice
+    from the period. The Ottoman Orthodoxy entry is Greek-centred, so whether the Romanian
+    principalities sit under it is the tree's question. Held ahead of S-79.
+  source_file: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt
 - row_id: jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582--censura-orientalis-ecclesiae-first-answer-of-jeremias-ii-latin
   work: 'Censura Orientalis Ecclesiae: Patriarch Jeremias II''s first Answer to the Tuebingen
     theologians on the Augsburg Confession (1576), in Socolovius''s Latin'
@@ -569,6 +584,21 @@ works:
   confidence: assigned
   note: Same text and placement as the Kimmel and Overbeck rows for this entry.
   source_file: schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt
+- row_id: novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875--novakovic-srpski-pomenici
+  work: 'Novaković, Српски поменици XV-XVIII века (Београд: Државна штампарија, 1875)'
+  author: novakovic
+  locus: The whole study (file lines 13-13628); the dated marginal notes of the Peć pomenik
+    (1610s-1630s and later) at file lines 272-302; the registers from file line 1728. Add
+    12 to host line numbers for this file's own.
+  role: tradition
+  confidence: needs-ruling
+  language: chu
+  note: A study by a Serbian scholar of the church's own commemoration books, quoting them
+    in Church Slavonic with Serbian commentary. The OCR of the Slavonic is poor, so treat
+    this as a second witness until checked against the page image. The Ottoman Orthodoxy entry
+    is Greek-centred, so whether Serbian colophons sit under it is the tree's question. Held
+    also ahead of S-79.
+  source_file: novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875.txt
 - row_id: gedeon_kanonikai-diataxeis-v1-grc_1888--patriarchal-acts-before-1650-gedeon-kanonikai-diataxeis-i
   work: Patriarchal acts before 1650 (Gedeon, Kanonikai diataxeis I)
   author: patriarchate-of-constantinople
@@ -579,6 +609,23 @@ works:
   note: The sixteenth- and early seventeenth-century acts belong to the earlier Ottoman world;
     provisional pending a document-by-document reading.
   source_file: gedeon_kanonikai-diataxeis-v1-grc_1888.txt
+- row_id: roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740--negotiations-vol-i
+  work: 'Sir Thomas Roe, The Negotiations in his Embassy to the Ottoman Porte, 1621-1628,
+    vol. I (London: Samuel Richardson for the Society for the Encouragement of Learning, 1740)'
+  author: roe
+  locus: title page at file lines 336-401; table of contents at file line 1894; the Arundel
+    letter at file lines 71782-71938 (the bible at file lines 71905-71909); the Archbishop
+    of Canterbury letter at file lines 112522-112574 (the Bible at file lines 112538-112549).
+    Add 12 to the OCR line numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: An English ambassador's letters from Constantinople, with two letters of 1624 and
+    1626 on the Greek Bible that Patriarch Cyril Lucaris gave for the King. The ambassador
+    is an outsider to the Greek church, so this is context; the volume's front matter is the
+    eighteenth-century editor's. OCR fair, with long-s errors; check wording against the page
+    image. Held ahead of S-116.
+  source_file: roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt
 - row_id: rycaut_present-state-greek-armenian-churches_1679--the-present-state-of-the-greek-and-armenian-churches-anno
   work: The Present State of the Greek and Armenian Churches, Anno Christi 1678
   author: rycaut
@@ -680,6 +727,71 @@ works:
 
     '
   source_file: sphrantzes-cananus-anagnostes_chronicles-grc-lat_bekker1838.txt
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902--stojanovic-stari-srpski-zapisi-1
+  work: 'Stojanović, Стари српски записи и натписи, књига I (Београд: Српска краљевска академија,
+    1902)'
+  author: stojanovic
+  locus: 'The records dated 1517-1650: file lines 9286-26487 (16th century heading at file
+    line 8686; the entries for 1557 at file lines 13278-13314; the 17th century at file line
+    18909; the entries for 1650 from file line 26347). Subtract 39 from host line numbers
+    for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: chu
+  note: 'Dated colophons and inscriptions written by Serbian scribes, printed by a Serbian
+    scholar: a primary witness in Church Slavonic. The OCR of the Slavonic is poor, so treat
+    this as a second witness until checked against the page image. The Ottoman Orthodoxy entry
+    is Greek-centred, so whether Serbian colophons sit under it is the tree''s question. Held
+    also ahead of S-79.'
+  source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903--stojanovic-stari-srpski-zapisi-2
+  work: 'Stojanović, Стари српски записи и натписи, књига II (Београд: Српска краљевска академија,
+    1903)'
+  author: stojanovic
+  locus: The undated 'XVI-XVII век' scribal notes, nos. 4235-4311, file lines 23542-24322.
+    The dated records (file line 726 onward) are 1701-1868, after the window. Add 12 to host
+    line numbers for this file's own.
+  role: tradition
+  confidence: needs-ruling
+  language: chu
+  note: Notes written by Serbian scribes in their own books, printed by a Serbian scholar;
+    the dated records here fall after 1700, and only the undated 16th-17th century notes touch
+    the window. The OCR of the Slavonic is poor, so treat this as a second witness until checked
+    against the page image. The Ottoman Orthodoxy entry is Greek-centred, so whether Serbian
+    colophons sit under it is the tree's question. Held also ahead of S-79.
+  source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903.txt
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905--stojanovic-stari-srpski-zapisi-3
+  work: 'Stojanović, Стари српски записи и натписи, књига III (Београд: Српска краљевска академија,
+    1905)'
+  author: stojanovic
+  locus: 'The first supplement''s dated records of 1517-1650: file lines 9241-13664 (entry
+    dated 1519 at file line 9241; the first supplement begins at file line 8651). Add 12 to
+    host line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: chu
+  note: Further dated colophons and inscriptions by Serbian scribes, printed by a Serbian
+    scholar, with the registers for the whole work. The OCR of the Slavonic is poor, so treat
+    this as a second witness until checked against the page image. The Ottoman Orthodoxy entry
+    is Greek-centred, so whether Serbian colophons sit under it is the tree's question. Held
+    also ahead of S-79.
+  source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905.txt
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923--stojanovic-stari-srpski-zapisi-4
+  work: 'Stojanović, Стари српски записи и натписи, књига четврта (Сремски Карловци: Српска
+    манастирска штампарија, 1923)'
+  author: stojanovic
+  locus: 'The records dated 1517-1650: file lines 2775-9895 (XVI век heading at file line
+    2488; 1517 at file line 2775; XVII век at file line 5921; the entries for 1650 at file
+    lines 9834-9850). Add 12 to host line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: chu
+  note: Dated colophons and inscriptions by Serbian scribes, printed by a Serbian scholar,
+    with corrected readings of the earlier books. The OCR of the Slavonic is poor, so treat
+    this as a second witness until checked against the page image. The Ottoman Orthodoxy entry
+    is Greek-centred, so whether Serbian colophons sit under it is the tree's question. Held
+    also ahead of S-79.
+  source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923.txt
 - row_id: lucaris_confessio-and-synodal-censures-lat_1645--synodal-censures-of-the-confession-of-lucaris-by-cyril-of
   work: Synodal Censures of the Confession of Lucaris, by Cyril of Berrhoea (1639) and Parthenius
     (1642), Latin

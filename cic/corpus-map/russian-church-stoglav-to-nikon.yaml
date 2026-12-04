@@ -82,6 +82,21 @@ works:
     place of it. Clean OCR, Jacobean spelling. Horsey's Travels (from file line 12334) are
     a second outside voice.
   source_file: fletcher-giles-elder_russe-common-wealth-with-horsey-travels_bond1856.txt
+- row_id: golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911--istoriia-russkoi-tserkvi-t2-second-half
+  work: 'Е. Голубинскій, История русской церкви, Періодъ второй, Московскій, т. II, вторая
+    половина (Москва: Синодальная Типографія, 1911)'
+  author: golubinskii
+  locus: The Kazan eparchy passages at file lines 1108-1109, 1298-1299, 1383-1385 and 1530-1531
+    (a brief mention of the founding of the see in 1555, with a cross-reference to the first
+    half-volume, and a footnote that Gurii was chosen by lot). Add 12 to OCR line numbers
+    for this file's own.
+  role: context
+  confidence: provisional
+  language: rus
+  note: A scholarly later history of the Russian church. This half-volume holds only short
+    Kazan passages; the main account of the Kazan see is in the first half-volume, which is
+    not in the Library. Context only. Held ahead of S-42.
+  source_file: golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt
 - row_id: herberstein_notes-upon-russia-v1_major1851--notes-upon-russia-herberstein-s-rerum-moscoviticarum
   work: Notes upon Russia (Herberstein's Rerum Moscoviticarum Commentarii, Major's translation),
     Vol. I (1851)
@@ -195,6 +210,19 @@ works:
   note: 'Placed on window and place: the same history carries the Stoglav period, the Nikonian
     reform and the schism. Sampled by name counts only; not read for these entries.'
   source_file: mouravieff_history-of-the-church-of-russia_blackmore1842.txt
+- row_id: mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871--pokorenie-kazani
+  work: 'А. Можаровскій, Покореніе Казани русской державѣ и христіанству (Казань: Типографія
+    и Литографія М. А. Гладышевой, 1871)'
+  author: mozharovskii
+  locus: The whole essay (file lines 51-1548); Gurii chosen by lot at file lines 743-753 and
+    his foundations at file lines 1136-1153. Add 12 to OCR line numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: rus
+  note: A nineteenth-century Orthodox retelling of the conquest of Kazan and the mission under
+    Archbishop Gurii; later history, so context, not a primary witness. The OCR is fair. Held
+    ahead of S-42.
+  source_file: mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871.txt
 - row_id: polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906--additions-to-the-nikon-chronicle-for-1558-1567-the-synodal
   work: Additions to the Nikon Chronicle for 1558-1567 (the Synodal, Alexander Nevsky and
     Lebedev copies), 1906 edition
@@ -248,6 +276,23 @@ works:
     exact wording until a cleaner scan is found. Persia and Mandelslo''s East Indies in the
     same file are outside this world.'
   source_file: olearius_voyages-and-travels-of-the-ambassadors_davies1662.txt
+- row_id: polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903--kazan-chronicler
+  work: 'Полное собраніе русскихъ лѣтописей, т. 19, Исторія о Казанскомъ царствѣ (Казанскій
+    лѣтописецъ) (С.-Петербургъ: Типографія И. Н. Скороходова, 1903)'
+  author: polnoe-sobranie-russkikh-letopisei
+  locus: The appointment of Archbishop Gurii at file lines 41445-41459, with the variants
+    and chapter titles at file lines 41497-41516 and the illustration caption at file lines
+    41705-41709. The preface (file lines 89-297) lists the manuscripts. Add 12 to OCR line
+    numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: rus
+  note: A Muscovite chronicle of the conquest of Kazan, printed from manuscripts of the late
+    sixteenth to the eighteenth century per its preface; it gives the date of Gurii's appointment
+    (7 February 7063, i.e. 1555) and the sending of two archimandrites. Context for the Russian
+    church's mission on the Volga, not a mission voice. The OCR mixes the text with variant
+    readings; check quotations against the scan. Held ahead of S-42.
+  source_file: polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903.txt
 - row_id: polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910--povest-o-chestnem-zhitii-tsaria-feodora-ivanovicha-the-tale
   work: Povest' o chestnem zhitii tsaria Feodora Ivanovicha (the Tale of the honourable life
     of Tsar Feodor Ivanovich), 1910 edition
