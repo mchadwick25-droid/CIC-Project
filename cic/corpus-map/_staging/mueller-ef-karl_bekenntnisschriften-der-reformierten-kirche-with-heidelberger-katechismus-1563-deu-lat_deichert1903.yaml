@@ -1,0 +1,23 @@
+source_file: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt
+assignments:
+- row_id: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903--der-heidelberger-katechismus-von-1563-german
+  work: Der Heidelberger Katechismus von 1563 (German)
+  author: mueller-ef-karl
+  locus: file lines 51559-53962
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Heidelberg Catechism (1563) in its original German. Primary original-language text, OCR good.
+    Held for S-32, a story in VI.2.
+  language: deu-lat
+- row_id: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903--muller-die-bekenntnisschriften-der-reformierten-kirche-1903
+  work: Müller, Die Bekenntnisschriften der reformierten Kirche (1903)
+  author: mueller-ef-karl
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Reformed confessions in their authentic languages. Primary texts. Held for S-32.
+  language: deu-lat

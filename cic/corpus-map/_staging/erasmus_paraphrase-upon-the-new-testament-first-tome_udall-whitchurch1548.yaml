@@ -1,0 +1,12 @@
+source_file: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt
+assignments:
+- row_id: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548--erasmus-paraphrase-upon-the-new-testament-english-first-tome
+  work: Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)
+  author: erasmus
+  locus: Udall's dedication, file lines 173-1596
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The English Paraphrases (1548), ordered into every parish church by the injunctions of 1547, with
+    Udall's prefaces. The Edwardian church's book; OCR fair to poor. Held for S-59.

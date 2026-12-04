@@ -204,6 +204,25 @@ works:
   note: Baxter's Puritan ministry at Kidderminster and the army years, before the world's
     window opens in 1662; provisional for the Puritanism world.
   source_file: baxter_reliquiae-baxterianae_sylvester1696.txt
+- row_id: berens_digger-movement-in-the-days-of-the-commonwealth_1906--berens-the-digger-movement-1906
+  work: Berens, The Digger Movement (1906)
+  author: berens
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A study of Winstanley and the Diggers (1906). Context. Held for S-92.
+  source_file: berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt
+- row_id: berens_digger-movement-in-the-days-of-the-commonwealth_1906--winstanley-and-others-a-declaration-from-the-poor-oppressed
+  work: Winstanley and others, A Declaration from the Poor Oppressed People of England (1649),
+    in Berens
+  author: berens
+  locus: file lines 4175-4392
+  role: tradition
+  confidence: needs-ruling
+  note: The Diggers' Declaration of 1649, signed by Winstanley and his companions, as Berens
+    prints it (1906); the original print was not found open. Primary text in a later print.
+    Held for S-92.
+  source_file: berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt
 - row_id: beza_job-expounded_legatt1589--job-expounded-in-english-for-the-godly-reader-1589-puritanism
   work: Job Expounded by Theodore Beza, in the 1589 English translation printed by John Legatt,
     Cambridge
@@ -406,6 +425,15 @@ works:
 
     '
   source_file: church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910.txt
+- row_id: coppe_second-fiery-flying-roule_1649--coppe-a-second-fiery-flying-roule-1649
+  work: Coppe, A Second Fiery Flying Roule (1649)
+  author: coppe
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A Ranter's prophetic tract of 1649, its author named by the catalogue, not the print.
+    Primary voice, OCR fair. Held for S-92.
+  source_file: coppe_second-fiery-flying-roule_1649.txt
 - row_id: day-breaking-of-the-gospel-with-the-indians-in-new-england_1647--day-breaking
   work: The Day-Breaking, if not the Sun-Rising of the Gospell with the Indians in New-England
     (1647)
@@ -473,6 +501,15 @@ works:
     missionaries relate them. Held ahead of S-64. Second witness: OCR poor and the end may
     be cut off.'
   source_file: eliot-mayhew_tears-of-repentance_1653.txt
+- row_id: firth_clarke-papers-v1-putney-debates_camden1891--the-putney-debates-28-october-to-1-november-1647-clarke
+  work: The Putney debates, 28 October to 1 November 1647 (Clarke Papers I)
+  author: firth
+  locus: file lines 15059-23872
+  role: tradition
+  confidence: needs-ruling
+  note: The shorthand record of the Army's debates at Putney in 1647, with the Levellers'
+    Agreement of the People argued out. Primary record, OCR good. Held for S-92.
+  source_file: firth_clarke-papers-v1-putney-debates_camden1891.txt
 - row_id: foxe_acts-and-monuments-v8_cattley-townsend1837--the-marian-martyrs-as-read-by-the-godly-household-puritanism
   work: The Acts and Monuments of John Foxe, Vol. VIII (the Marian martyrs, 1555-1558)
   author: foxe
@@ -488,6 +525,15 @@ works:
 
     '
   source_file: foxe_acts-and-monuments-v8_cattley-townsend1837.txt
+- row_id: gardiner_constitutional-documents-of-the-puritan-revolution-1625-1660_3rd-ed1906--the-agreement-of-the-people-1647-and-1649-in-gardiner-s
+  work: The Agreement of the People (1647 and 1649), in Gardiner's documents
+  author: gardiner
+  locus: file lines 18726-18849 and 19987-20688
+  role: tradition
+  confidence: needs-ruling
+  note: The Levellers' Agreement of the People of 1647 and the officers' Agreement of 1649,
+    in full. Primary records, OCR good. Held for S-92.
+  source_file: gardiner_constitutional-documents-of-the-puritan-revolution-1625-1660_3rd-ed1906.txt
 - row_id: haak_dutch-annotations-narrative-and-front-matter_1657--haak-s-narrative-of-the-statenvertaling-how-the-synod-of-3
   work: 'Haak''s Narrative of the Statenvertaling: how the Synod of Dort and the States General
     made the Dutch Bible of 1637, with the ordinance prefixed to The Dutch Annotations (1657)'
@@ -1090,6 +1136,15 @@ works:
   note: Winslow writing in 1646 against a charge of schism, and on the Massachusetts proceedings
     against Gorton. Held ahead of S-01. Read the Leyden claims as an answer to that charge.
   source_file: winslow-edward_hypocrisie-unmasked_chapin1916.txt
+- row_id: winstanley_new-law-of-righteousnes_calvert1649--winstanley-the-new-law-of-righteousnes-1649
+  work: Winstanley, The New Law of Righteousnes (1649)
+  author: winstanley
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Digger Gerrard Winstanley's own tract of 1649. Primary voice, OCR fair. Held for
+    S-92, the radical sects; the sweep leaves their row to the era 8 owner.
+  source_file: winstanley_new-law-of-righteousnes_calvert1649.txt
 - row_id: winthrop_journal-v1_hosmer1908--winthrop-s-journal-history-of-new-england-vol-i-1630-1640
   work: Winthrop's Journal, 'History of New England', Vol. I (1630-1640)
   author: winthrop

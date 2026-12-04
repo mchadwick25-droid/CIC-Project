@@ -1,0 +1,14 @@
+source_file: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+assignments:
+- row_id: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648--friedens-schlu-zu-onabruck-german-1648
+  work: Friedens-Schluß zu Oßnabrück (German, 1648)
+  author: westphalia
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The treaty of Osnabrück in a German print of 1648. Second witness (Fraktur OCR) beside Zeumer's
+    Latin. Held for S-48.
+  language: deu

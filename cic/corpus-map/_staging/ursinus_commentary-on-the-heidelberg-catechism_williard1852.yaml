@@ -1,0 +1,12 @@
+source_file: ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt
+assignments:
+- row_id: ursinus_commentary-on-the-heidelberg-catechism_williard1852--ursinus-commentary-on-the-heidelberg-catechism-english
+  work: Ursinus, Commentary on the Heidelberg Catechism (English)
+  author: ursinus
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The chief author of the Heidelberg Catechism expounds it, in an English translation (1852). Held
+    for S-32.

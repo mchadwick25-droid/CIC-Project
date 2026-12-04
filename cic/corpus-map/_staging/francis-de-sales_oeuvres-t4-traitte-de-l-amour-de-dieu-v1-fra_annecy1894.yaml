@@ -1,0 +1,13 @@
+source_file: francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894.txt
+assignments:
+- row_id: francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894--francis-de-sales-traitte-de-l-amour-de-dieu-1616-books-i-vi
+  work: Francis de Sales, Traitté de l'Amour de Dieu (1616), Books I-VI
+  author: francis-de-sales
+  locus: the author's Préface from file line 4430; the books to the end
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Francis de Sales's treatise of 1616 in his French, Books I-VI. Primary original-language voice,
+    OCR good. Held for S-27, the French school.
+  language: fra
