@@ -1,0 +1,12 @@
+source_file: kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874.txt
+assignments:
+- row_id: kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874--urkundliche-beitraege-suedslaven
+  work: 'Ivan Kostrenčić (ed.), Urkundliche Beiträge zur Geschichte der protestantischen Literatur der Südslaven 1559-1565 (Vienna: Carl Gerold''s Sohn, 1874)'
+  author: kostrencic
+  locus: 'whole volume; preface at file lines 123-394; documents from file line 404 (no. I at file line 406); index at file line 10932. A host line number minus 39 gives this file''s line number.'
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: context
+  confidence: needs-ruling
+  note: 'A later editor''s collection of sixteenth-century documents on the Slovene, Croatian and Cyrillic Protestant printing, with his preface and summaries. The documents are the primary voices; the framing is the editor''s, so the role is context. OCR fair and worse on later pages; check each quote against the page image. Held ahead of S-115.'
+  language: deu

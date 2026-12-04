@@ -37,6 +37,51 @@ works:
 
     '
   source_file: cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt
+- row_id: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732--njinga-baptism-to-1650
+  work: 'Jean-Baptiste Labat, Relation historique de l''Éthiopie occidentale, Tome IV (Paris:
+    Delespine le Fils, 1732), after Cavazzi'
+  author: cavazzi
+  locus: The history of Njinga from her birth and her baptism at Loanda in 1622 (the baptism
+    at file lines 2770-2783) and the years that follow; the whole history runs file lines
+    1642-25572, and where 1650 falls in it is not fixed here. Add 12 to the host line numbers
+    in the header for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A French retelling of 1732, made by a Dominican from P. Cavazzi's Italian history,
+    so later context for Njinga's baptism of 1622 and her wars before 1650, not a voice from
+    the time. OCR is poor to fair, so this is a second witness until checked against the page
+    image. Held ahead of S-46.
+  source_file: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt
+- row_id: guerreiro_relacam-annal-1606-1607-por_lisboa1609--relacam-annal-angola
+  work: 'Fernão Guerreiro, Relaçam annal ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609),
+    Livro quarto, Angola'
+  author: guerreiro
+  locus: '"Das coufas de Angola", file lines 15858-16023 (Angola from file line 15864): the
+    Angola residence in 1605 and 1606 and the mission of Padre Gaspar de Azevedo to the sobas.'
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: A Jesuit's report on Angola for 1605 and 1606, compiled in Portugal from the missionaries'
+    letters, so context for the Kongo and Angola entry, not a voice from inside it. OCR is
+    poor, so this is a second witness until checked against the page image. Held ahead of
+    S-81.
+  source_file: guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt
+- row_id: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930--relacao-anual-angola
+  work: 'Fernão Guerreiro, Relação anual ... Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra:
+    Imprensa da Universidade, 1930), Livro quarto, chapter VII'
+  author: guerreiro
+  locus: Chapter VII, "Das coisas do reino de Angola", file lines 20395-20575 (the Jesuits
+    and the sobas of Angola, the governors Paulo Dias de Novais and João Rodrigues Coutinho,
+    as the chapter names them).
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: A Jesuit's report on Angola in 1602 to 1603, written from Portugal out of the missionaries'
+    letters, so context for the Kongo and Angola entry rather than a voice from inside it.
+    Modern spelling, with Viegas's notes; check any quote against the scan. Held ahead of
+    S-81.
+  source_file: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt
 - row_id: paiva-manso_historia-do-congo-documentos-por_1877--historia-do-congo-documentos-the-whole-corpo-diplomatico
   work: 'Historia do Congo (Documentos): the whole corpo diplomatico of the Kongo mission,
     1492 to the eighteenth century'

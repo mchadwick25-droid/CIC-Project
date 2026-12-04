@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v7-por-eng_1901.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v7-por-eng_1901--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. VII (London: William Clowes and Sons for the Government of the Cape Colony, 1901)'
+  author: theal
+  locus: 'The Dominican parts of Friar Joao dos Santos, Ethiopia Oriental: Book II chapter IX, Portuguese from file line 7563 (also file line 5494), English from file line 16985. Dos Santos as a whole: Portuguese file lines 84-9053, English file lines 9056-18492. Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'A friar''s own account in a Portuguese text that Theal says is a modernised 1891 reprint, so quote the English (from the 1609 edition) for sense and treat the Portuguese spelling as the nineteenth century''s; ready to use once checked against the scan; OCR fair. Held ahead of S-81.'
+  language: por

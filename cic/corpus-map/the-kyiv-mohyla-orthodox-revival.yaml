@@ -33,6 +33,59 @@ works:
     'academy records, brotherhood statutes' points to, as far as a printed public-domain series
     carries it. Clean OCR; read the headings (numbered and dated) to find a document.
   source_file: akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904--protocols-of-the-lviv-stauropegial-brotherhood-1599-1702
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 11, Протоколы и другія дѣловыя бумаги Львовскаго
+    Ставропигіальнаго братства (Кіевъ: Типографія Императорскаго Университета св. Владиміра,
+    1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The whole volume: the introduction from about file line 169, the record of levies
+    1599-1625 at file line 7513, the minutes of 1599-1650 at file line 9930 (the documents
+    of 1615-1650 lie inside it), the later minutes and the accounts per the contents at file
+    line 41801. Add 12 to OCR line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: rus
+  note: 'The brotherhood''s own record in Ruthenian chancery language and Polish: who sat,
+    what was voted, what the school, church and printing house cost. A second witness until
+    the OCR is checked against the page images, since the Polish passages are garbled.'
+  source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904--lviv-stauropegial-brotherhood-continuation-1586-1881
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 12, Акты, относящіеся къ исторіи Львовскаго
+    Ставропигіальнаго братства (продолженіе) (Кіевъ: Типографія Императорскаго Университета
+    св. Владиміра, 1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of 1615-1650: nos. 14 to 18 at file lines 29689-30649 (the 1617 quarrels,
+    the case with the magistrate over funerals, the 1644 royal order and the Strilets suit,
+    the 1648 receipt form), with the contents list from about file line 38727. Add 12 to OCR
+    line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: rus
+  note: The brotherhood's own letters and suits in the Mohyla years, in Ruthenian chancery
+    language and Polish. The volume also holds matter from before 1596 (the study of 1586-1593,
+    the member list of 1586, the 1590 letter of Metropolitan Rahoza, the 1586-1881 commemoration
+    book); that part is held ahead of S-80. Polish parts are garbled in the OCR; check quotations
+    against the scan.
+  source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904.txt
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-1620-hierarchy-and-mohyla
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ
+    в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of 1620-1648: the 1620-1621 acts at file lines 27509-28433 (the protest
+    of the Bishop of Lutsk of 14 January 1620 at file line 27512; the arrest order for Ioil
+    Kurtsevich of 15 March 1621 at file lines 28244-28274, whose text calls the patriarch
+    who consecrated him an impostor), the Kyiv brotherhood''s letter to the tsar of 10 April
+    1625 naming Patriarch Theophanes (file lines 30530-30582), and the documents on Peter
+    Mohyla as Pechersk archimandrite (file lines 31975-33341). Add 12 to OCR line numbers
+    for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: rus
+  note: Original acts in Ruthenian chancery language on the Orthodox hierarchy after 1620,
+    the Lutsk and Kyiv brotherhoods and Mohyla before he became metropolitan. A primary voice
+    ready to quote once checked against the scan; the OCR is fair. Also holds material for
+    S-74.
+  source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt
 - row_id: dimitrii-rostovskii_tvoreniia-rus_sytin1889--selections-2
   work: Творения святаго Димитрия, митрополита Ростовскаго (selections)
   author: dimitrii-rostovskii

@@ -1,0 +1,12 @@
+source_file: raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878.txt
+assignments:
+- row_id: raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878--raynaldus-annales-ecclesiastici-tomus-33-schism-of-1552
+  work: 'Raynaldus, Annales ecclesiastici, tomus 33 (1542-1557) (Bar-le-Duc: ex typis Coelestinorum, 1878)'
+  author: raynaldus
+  locus: 'The year 1553: the section ''Assyrii ad unitatem redeunt'' at file lines 67371-67374, the letter of the Assyrians to Julius III at file lines 67389-67394, the account of Simon Sulaqa and his confirmation from file line 67547 to 68106 (the audience of 15 February at 67720-67724; the pallium at 68092-68106). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - church-of-the-east-schism-of-1552
+  role: context
+  confidence: needs-ruling
+  note: 'The Roman record of the 1552-1553 union and of Sulaqa''s confirmation, in Latin, with the Assyrians'' letter in translation. Roman side only: the Church of the East speaks only through that one translated letter. OCR fair; second witness for exact wording until checked against the scan.'
+  language: lat

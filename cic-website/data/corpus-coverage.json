@@ -8,8 +8,8 @@
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
     "total_entries": 628,
-    "entries_with_coverage": 304,
-    "entries_zero_coverage": 324
+    "entries_with_coverage": 308,
+    "entries_zero_coverage": 320
   },
   "entries": {
     "post-apostolic-house-church": {
@@ -21226,6 +21226,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak I: Vikarija 1235-1517 (Zagreb: Dionička tiskara, 1881)",
+          "author": "batinic",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881). The archive.org record carries no rights field but a licence URL, http://creativecommons.org/publicdomain/mark/1.0/ (Creative Commons Public Domain Mark 1.0). Search of the kept text (host lines 10-11122) for the years 1931-2029: no hit (the host file's hits begin at line 11952, inside the removed volumes II and III). Google's digitisation notice in the removed host lines 1-9 states no restriction beyond its general wording."
+        },
+        {
           "work": "Manuel de l'Inquisiteur of Bernard Gui, tome I (Mollat, 1926)",
           "author": "bernard-gui",
           "role": "context",
@@ -22048,6 +22056,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1911); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
         },
         {
+          "work": "Ivan Kostrenčić (ed.), Urkundliche Beiträge zur Geschichte der protestantischen Literatur der Südslaven 1559-1565 (Vienna: Carl Gerold's Sohn, 1874)",
+          "author": "kostrencic",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the whole host text: no hits."
+        },
+        {
           "work": "Campeggio's letters from the Diet of Augsburg, 1530 (Laemmer), as an opponent's report",
           "author": "laemmer",
           "role": "context",
@@ -22566,6 +22582,30 @@
           "confidence": "provisional",
           "source_file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Primož Trubar, Catechismus (Ulrich Morhart, 1555)",
+          "author": "trubar",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "trubar_catechismus-slv_morhart1555.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1555). The dLib record's rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text; a search of archive.org (creator Trubar or Truber; the title words) found no other open scan of this print, so under Mark's rule (Rights by date) the text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits."
+        },
+        {
+          "work": "Primož Trubar, Catehismus sdveima islagama (Tübingen: Georg Gruppenbach, 1575)",
+          "author": "trubar",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1575). The dLib record's rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access); the record's origin line names the national project for the digitisation of Slovene and culturally important library material (2021-2030). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text; a search of archive.org (creator Trubar or Truber; the title words) found no other open scan of this print, so under Mark's rule (Rights by date) the text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits; the last lines (host lines 10999-11001) are the OCR of a binder's stamp reading 'RESTAVRIRAM' and a number string '19.1.118!', which is not a year."
+        },
+        {
+          "work": "Theodor Elze (ed.), Primus Trubers Briefe mit den dazu gehörigen Schriftstücken (Tübingen: Litterarischer Verein in Stuttgart, 1897)",
+          "author": "trubar",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. The title page carries 'Alle Rechte vorbehalten' (host line 198); the imprint year is the basis. Year grep 1931-2029 over the whole host text: one hit, host line 11357 ('2000 fl. vorgestreckt'), a sum of money."
         },
         {
           "work": "The Masses of Olavus and Laurentius Petri, Swedish with English",
@@ -26612,12 +26652,36 @@
           "rights": "Public Domain (published 1871; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Nicolaus Godinho, Vita patris Gonzali Sylveriae (Cologne: Ioannis Kinckij, 1616)",
+          "author": "godinho",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1616). The archive.org record carries no rights field; its licenseurl is http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); the imprint date is the basis. The 1931-2029 year grep over the host text finds no hits."
+        },
+        {
           "work": "Jornada do Arcebispo de Goa (Gouvea, 1606): the Jesuit college and prelates of the Serra",
           "author": "gouvea",
           "role": "context",
           "confidence": "provisional",
           "source_file": "gouvea_jornada-do-arcebispo-de-goa-por_1606.txt",
           "rights": "Public Domain (published 1606; public domain by date under the project's 95-year rule; the host, the Biblioteca Nacional de Portugal, marks the digital object \"PUBLIC DOMAIN. Obra no domínio público ... Public Domain Mark\")"
+        },
+        {
+          "work": "Fernão Guerreiro, Relaçam annal das cousas que fezeram os padres da Companhia de Iesus ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609)",
+          "author": "guerreiro",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1609). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds no hits."
+        },
+        {
+          "work": "Fernão Guerreiro, Relação anual das coisas que fizeram os Padres da Companhia de Jesus, Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930)",
+          "author": "guerreiro",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1930). The BNP purl page https://purl.pt/26224 lists the digital copy as \"Cópia pública\" and links BNP's terms page https://purl.pt/resources/public.html, which says: \"Dum modo geral, são disponibilizadas como cópias públicas imagens de obras digitalizadas que já estão no domínio público ou são obras orfãs ...\" and \"No caso de obras já caídas em domínio público, as imagens digitais são disponibilizadas com uma licença Public Domain e podem ser usadas livremente.\" The page gives no separate licence line for this item, so the 1930 imprint date is the basis. The 1931-2029 year grep over the extracted text finds only the two 1930 imprints (host lines 46 and 105, the title leaves)."
         },
         {
           "work": "Father Richard Holtby on Persecution in the North",
@@ -27004,6 +27068,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Kilger, Die erste Mission unter den Bantustämmen Ostafrikas (Münster: Aschendorff, 1917)",
+          "author": "kilger",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: host line 3 ('in 2010', the digitisation banner, not part of the work); host line 3410 ('etwa 2000 einheimische Christen', a number in the text); no other hit."
+        },
+        {
           "work": "Lainii Monumenta: Epistolae et Acta Patris Jacobi Lainii, Vol. I",
           "author": "lainez",
           "role": "tradition",
@@ -27348,6 +27420,22 @@
           "rights": "Public Domain (published 1904; public domain by date; the host record carries no rights field and no access restriction)"
         },
         {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. II (London: William Clowes and Sons for the Government of the Cape Colony, 1898)",
+          "author": "theal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1898). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 16 ('in 2014', the Internet Archive digitisation banner, not part of the work); host line 26297 ('2000 and according to the number of animals', a quantity in the English text of the Delagoa Bay accounts); no other hit."
+        },
+        {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. III (London: William Clowes and Sons for the Government of the Cape Colony, 1899)",
+          "author": "theal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v3-por-eng_1899.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 15 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit."
+        },
+        {
           "work": "De Christiana expeditione apud Sinas (Trigault, from Ricci)",
           "author": "trigault",
           "role": "tradition",
@@ -27571,6 +27659,30 @@
           "confidence": "provisional",
           "source_file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt",
           "rights": "Public Domain (published 1687, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Jean-Baptiste Labat, Relation historique de l'Éthiopie occidentale, Tome IV (Paris: Delespine le Fils, 1732), after Cavazzi",
+          "author": "cavazzi",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1732). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds one hit, host line 38926 (\"rie de Maramba, 1990\"), a page number in the index misread by the OCR, not a date."
+        },
+        {
+          "work": "Fernão Guerreiro, Relaçam annal ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609), Livro quarto, Angola",
+          "author": "guerreiro",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1609). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds no hits."
+        },
+        {
+          "work": "Fernão Guerreiro, Relação anual ... Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930), Livro quarto, chapter VII",
+          "author": "guerreiro",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1930). The BNP purl page https://purl.pt/26224 lists the digital copy as \"Cópia pública\" and links BNP's terms page https://purl.pt/resources/public.html, which says: \"Dum modo geral, são disponibilizadas como cópias públicas imagens de obras digitalizadas que já estão no domínio público ou são obras orfãs ...\" and \"No caso de obras já caídas em domínio público, as imagens digitais são disponibilizadas com uma licença Public Domain e podem ser usadas livremente.\" The page gives no separate licence line for this item, so the 1930 imprint date is the basis. The 1931-2029 year grep over the extracted text finds only the two 1930 imprints (host lines 46 and 105, the title leaves)."
         },
         {
           "work": "Historia do Congo (Documentos): the whole corpo diplomatico of the Kongo mission, 1492 to the eighteenth century",
@@ -27909,12 +28021,44 @@
           "rights": "Public Domain (published 1889, read off the title page in the OCR; past the 95-year rule)"
         },
         {
+          "work": "G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 1 (Grätz: Streisand, 1855)",
+          "author": "fischer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1855). Host field possible-copyright-status: NOT_IN_COPYRIGHT; no rights field. A search of the kept text for years 1931-2029 finds one hit, host line 5435 '1945', in a bibliographic note ('feppig 1945 L pag. 475'), a misread date of a Leipzig print and not a year of the book."
+        },
+        {
+          "work": "G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 2 (Grätz, 1856)",
+          "author": "fischer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856). The archive.org record carries no rights field, so the imprint date is the basis. A search of the text for years 1931-2029 finds one hit, host line 10812 '2000 polnische Gulden', which is a sum, not a year."
+        },
+        {
           "work": "A Defence of the Catholic Faith concerning the Satisfaction of Christ, against Faustus Socinus (Grotius, Leiden 1617; Foster's English, 1889)",
           "author": "grotius",
           "role": "context",
           "confidence": "provisional",
           "source_file": "grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889.txt",
           "rights": "Public Domain (published 1889, title page and copyright notice read in the file; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Valerian Krasinski, Historical Sketch of the Rise, Progress and Decline of the Reformation in Poland, vol. I (London, 1838)",
+          "author": "krasinski",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "krasinski_historical-sketch-reformation-poland-v1_london1838.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1838). Host field possible-copyright-status: NOT_IN_COPYRIGHT; no rights field. A search of the text for years 1931-2029 finds no hit."
+        },
+        {
+          "work": "Valerian Krasinski, Historical Sketch of the Rise, Progress and Decline of the Reformation in Poland, vol. II (London, 1840)",
+          "author": "krasinski",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "krasinski_historical-sketch-reformation-poland-v2_london1840.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1840). Host field possible-copyright-status: NOT_IN_COPYRIGHT; no rights field. A search of the text for years 1931-2029 finds no hit."
         },
         {
           "work": "Historia Reformationis Polonicae (1685)",
@@ -28029,12 +28173,92 @@
           "rights": "Public Domain (published 1876; public domain by date; the repository page carries no rights field)"
         },
         {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 1 (1540-1556) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1875)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1875). The REAL-EOD eprint page http://real-eod.mtak.hu/2886/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: six hits, all numbers and not dates: host lines 907, 1589, 1618, 5036, 8434 and 8504 read \"2000\" as a sum of florins or a count of men."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 10 (1637-1648) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1884)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-10-1637-1648-hun-lat_szilagyi1884.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1884). The REAL-EOD eprint page http://real-eod.mtak.hu/2895/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: six hits, all numbers and not dates: host lines 149, 11541, 19006, 19093, 19856 and 19862 read \"2000\" as a sum of florins or a count of oxhides, men or Cossacks."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 3 (1576-1596) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1877)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-3-1576-1596-hun-lat_szilagyi1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877). The REAL-EOD eprint page http://real-eod.mtak.hu/2888/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: six hits, all numbers and not dates: host lines 140, 176, 10972, 11141, 12253 and 13482 read \"2000\" as a count of men or florins."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 4 (1597-1601) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1878)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-4-1597-1601-hun-lat_szilagyi1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878). The REAL-EOD eprint page http://real-eod.mtak.hu/2889/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: seven hits, all numbers and not dates: host lines 206, 452, 453, 784, 1227, 6042 and 15952 read \"2000\" as a sum of florins or a count of men and jobbágyok."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 5 (1601-1607) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1879)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1879). The REAL-EOD eprint page http://real-eod.mtak.hu/2890/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: ten hits, all numbers and not dates: host lines 425, 2312, 5799, 12104, 12160, 13956, 22809 and 23314 read \"2000\" as a count of men or florins; host line 2759 \"Krauss, Keménynél 1951.\" is a footnote page reference; host line 8198 \"baarem geldt aber 1974 fl.\" is a sum of florins."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 6 (1608-1614) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1880)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-6-1608-1614-hun-lat_szilagyi1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880). The REAL-EOD eprint page http://real-eod.mtak.hu/2891/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: five hits, all numbers and not dates: host lines 930, 1238, 2345, 11802 and 19535 read \"2000\" as a sum or a count of men."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 7 (1614-1621) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1881)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-7-1614-1621-hun-lat_szilagyi1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881). The REAL-EOD eprint page http://real-eod.mtak.hu/2892/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: one hit, a number and not a date: host line 6344 reads \"2000 zu fuess\" (2000 foot soldiers)."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 8 (1621-1629) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1882)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-8-1621-1629-hun-lat_szilagyi1882.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1882). The REAL-EOD eprint page http://real-eod.mtak.hu/2893/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: seven hits, all numbers and not dates: host lines 2661, 3097, 5604, 10651, 16305, 21607 and 22106 read \"2000\" as a count of men or florins (host lines 5604, 16305, 21607 and 22106 sit in tax tables of the form \"Kolosvár adjon ... 2000\" or \"Várad adjon ... 2000\")."
+        },
+        {
+          "work": "Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 9 (1629-1637) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1883)",
+          "author": "transylvanian-diet",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The REAL-EOD eprint page http://real-eod.mtak.hu/2894/ carries no rights field and states no licence or copyright statement (no text on the page contains \"licen\", \"copyright\", \"rights\" or \"jogvéd\"). Year grep 1931-2029 over the whole extracted text: five hits, all numbers and not dates: host lines 659, 9719, 12156, 13749 and 21725 read \"2000\" as a count of men or guns or a tax-table sum."
+        },
+        {
           "work": "Voetius' Catechisatie over den Heidelbergschen Catechismus, v1: the answers against Socinus and the Socinians",
           "author": "voetius",
           "role": "context",
           "confidence": "provisional",
           "source_file": "voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt",
           "rights": "Public Domain (published 1891; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Volumina legum, Tom II (Petersburg: Ohryzko, 1859)",
+          "author": "volumina-legum",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "volumina-legum_t2-pol-lat_1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859). The archive.org record carries no rights field; it carries licenseurl https://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark 1.0). A search of the kept text for years 1931-2029 finds no hit."
         }
       ]
     },
@@ -28503,6 +28727,14 @@
           "rights": "Public Domain (pre-1930 publication); the item record carries no possible-copyright-status field and its date (1851) comes from the host's catalogue record, not from a printed year read in the OCR; see the Provenance note"
         },
         {
+          "work": "Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte: Neamul Românesc, 1908-1909)",
+          "author": "iorga",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908 and 1909). The archive.org record carries no rights field; its possible-copyright-status field reads 'NOT_IN_COPYRIGHT'. Search of the kept text for the years 1931-2029 finds 7 lines, none a date of the text: host 7672 ('3 Februar 19586', for 1586), 9837 ('1977', for 1577), 17848 ('1982'), 24568 ('pp. 2001', a page figure), 39332 ('la 1994'), 41627 ('II, 2023', a page figure), 53262 (a dotted leader with '200000'). The University of Michigan date-due slip at the end (host 53537-53545, OCR 'DATE DUE ... MAY12-39795') is a library stamp."
+        },
+        {
           "work": "Censura Orientalis Ecclesiae: Patriarch Jeremias II's first Answer to the Tuebingen theologians on the Augsburg Confession (1576), in Socolovius's Latin",
           "author": "jeremias-ii",
           "role": "tradition",
@@ -28623,12 +28855,28 @@
           "rights": "Public Domain (published in New York in 1878); the item page carries possible-copyright-status NOT_IN_COPYRIGHT"
         },
         {
+          "work": "Novaković, Српски поменици XV-XVIII века (Београд: Државна штампарија, 1875)",
+          "author": "novakovic",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1875). The archive.org record carries no rights field; its possible-copyright-status field reads 'NOT_IN_COPYRIGHT'. Search of the text for the years 1931-2029 finds no hit. The page images show a bookplate ('EX LIBRIS MILOŠA MLADENOVIĆA') and a University of Toronto Library stamp of 1998; the stamp's year is not in the OCR text."
+        },
+        {
           "work": "Patriarchal acts before 1650 (Gedeon, Kanonikai diataxeis I)",
           "author": "patriarchate-of-constantinople",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "gedeon_kanonikai-diataxeis-v1-grc_1888.txt",
           "rights": "Public Domain (published 1888, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Sir Thomas Roe, The Negotiations in his Embassy to the Ottoman Porte, 1621-1628, vol. I (London: Samuel Richardson for the Society for the Encouragement of Learning, 1740)",
+          "author": "roe",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1740). The archive.org record carries no rights field, so the imprint date is the basis. It is a microfilm-derived scan (collections pub_eighteenth-century and bim_microfilm). No notice against reproduction: the host text has no hit for 'reproduc'; the last leaves were read as page images (n913 to n917: handwritten notes, printed page 828 with 'END of Vol. I.' and a Museum Britannicum stamp, and blank leaves). Year grep 1931-2029 over the whole host text: the number 2000 fifty-two times (troop and money counts such as '2000 horſe' and '2000 dollers'), '2001' three times (host lines 11205, 77293, 84569; the first is a sum, 'a privy ſeal for 2001.'), and single OCR-noise or cipher numerals '1985' (host lines 38387, 57104), '1955' (75617), '1945' (133120, inside a cipher table), '1987' (123258), '2005' (125571); none is a date."
         },
         {
           "work": "The Present State of the Greek and Armenian Churches, Anno Christi 1678",
@@ -28685,6 +28933,38 @@
           "confidence": "assigned",
           "source_file": "sphrantzes-cananus-anagnostes_chronicles-grc-lat_bekker1838.txt",
           "rights": "Public Domain (pre-1930 publication); the item record carries the Public Domain Mark 1.0 licence (creativecommons.org/publicdomain/mark/1.0/)"
+        },
+        {
+          "work": "Stojanović, Стари српски записи и натписи, књига I (Београд: Српска краљевска академија, 1902)",
+          "author": "stojanovic",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902). The archive.org record carries no rights field; its possible-copyright-status field reads 'NOT_IN_COPYRIGHT'. Search of the kept text for the years 1931-2029 finds 108 lines, none a date of the text: most are entry numbers of the collection (it numbers its records 1-2186, e.g. host 19841 '1936', 32704 '1981'), OCR misreadings of 19th-century years in the editor's citations (5138 'Чтен. 1991', 8062 and 20778 'Г. З. М. 1991', 17989 '1994') and page or volume figures (1536, 1595, 17238, 17514); host line 113 ('ЕО 10 1970', with 'STACKS' above it) is a library stamp."
+        },
+        {
+          "work": "Stojanović, Стари српски записи и натписи, књига II (Београд: Српска краљевска академија, 1903)",
+          "author": "stojanovic",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903). The archive.org record carries no rights field, so the imprint date is the basis. Search of the text for the years 1931-2029 finds 7 lines, none a date of the text: host line 2 (the Internet Archive banner, 'in 2009 with funding from University of Toronto'), 782, 789 and 799 (entry numbers '2003', '[2004]', '2006'), 1317 ('1991, 384', a citation, OCR for 1891), 4253 ('Види бр. 1974', a cross-reference) and 11793 ('12000', a sum)."
+        },
+        {
+          "work": "Stojanović, Стари српски записи и натписи, књига III (Београд: Српска краљевска академија, 1905)",
+          "author": "stojanovic",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1905). The archive.org record carries no rights field, so the imprint date is the basis. Search of the text for the years 1931-2029 finds 447 lines, none a date of the text: host line 2 (the Internet Archive banner, 2009); 3758, 6191 and 11279 (figures in a citation, a sum and a cross-reference to entries 2077, 2078, 2020); and from host line 13841 to about 44400 (the registers) and again at 45782-45797 the numbers are entry numbers listed in the registers (e.g. 15811 'до 1763, 1932, 2158') or in the table of corrections ('1959 - 1692 года', '2021-2023 - пренети под г. 1697')."
+        },
+        {
+          "work": "Stojanović, Стари српски записи и натписи, књига четврта (Сремски Карловци: Српска манастирска штампарија, 1923)",
+          "author": "stojanovic",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923). The archive.org record carries no rights field, so the imprint date is the basis. Search of the text for the years 1931-2029 finds 18 lines, none a date of the text: host line 2 (the Internet Archive banner, 2009); 12692, 12699, 13064, 13235 and 13588 ('(2001)', '(2002)', '(1935)', '(1956)', '(2008)', bracketed entry numbers misread by the OCR); 13140, 13166, 13170, 13219, 13221, 13456, 13645, 13663, 13666, 13667, 13918 (cross-references to entries of the earlier books, 'бр. 1937' and the like); 13775 ('1998.', an OCR misreading of a year heading)."
         },
         {
           "work": "Synodal Censures of the Confession of Lucaris, by Cyril of Berrhoea (1639) and Parthenius (1642), Latin",
@@ -29081,6 +29361,22 @@
           "rights": "Public Domain (published 1851, more than 95 years before 2026; the Internet Archive item carries no rights field)"
         },
         {
+          "work": "Архивъ Юго-Западной Россіи, ч. 1, т. 10, Акты, относящіеся къ исторіи Галицко-русской православной церкви (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)",
+          "author": "arkhiv-iugo-zapadnoi-rossii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 17 hits, none a date of the book: host lines 961 and 1006 (OCR digits in citations of Akty Zapadnoi Rossii, for example 'Ак. З. Р., № 1983'), host lines 6351, 12637 and 24812 (page numbers such as '— 1967 —'), host lines 13880 and 14119 (archive page ranges 'т. 171, стр. 1930— 1943'), host line 38926 (an index run of page numbers), and host lines 9224, 9958, 13204, 19216, 19439, 19589, 22369, 25358 and 32212 (digits inside garbled Polish or Greek passages)."
+        },
+        {
+          "work": "Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)",
+          "author": "arkhiv-iugo-zapadnoi-rossii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 7 hits, none a date of the book: host lines 12320 and 46156 ('2000 копъ грошей', a sum of money), host lines 19679, 27027, 27142 and 41734 (OCR digits inside citations of court-book volumes, for example 'Книга гродская Луцкая, 1598 по 1600 1045, № 2016, листъ'), host line 46658 (a string of digits in a footnote)."
+        },
+        {
           "work": "Diarush (diary) of Afanasii Filippovich, hegumen of Brest, 1646",
           "author": "filippovich-afanasii",
           "role": "context",
@@ -29135,6 +29431,14 @@
           "confidence": "provisional",
           "source_file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
           "rights": "Public Domain (pre-1930 publication)"
+        },
+        {
+          "work": "Hodinka Antal, A munkácsi görög-katholikus püspökség története (Budapest: MTA, 1909)",
+          "author": "hodinka",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole text: 17 hits, none a date: host lines 31172, 31204, 31218, 31224, 31250-31251, 31277, 31283, 31337, 31358, 35597, 35695 and 35706 and 34755 read \"2000\" (or \"2000-2500\") as florins or men; line 31291 reads \"1970 hordó mész\" (barrels of lime) and line 32316 \"1956 kötet\" (a number of volumes); line 31344 holds \"1751-ben kapott 2000 forintot\" where 1751 is the date and 2000 the sum."
         },
         {
           "work": "Palinodiia, ili kniga oborony katholicheskoi (Palinodia, or the Book of Defence of the Catholic Church), 1621-1622",
@@ -29365,6 +29669,30 @@
           "confidence": "assigned",
           "source_file": "akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt",
           "rights": "Public Domain (published 1851, more than 95 years before 2026; the Internet Archive item carries no rights field)"
+        },
+        {
+          "work": "Архивъ Юго-Западной Россіи, ч. 1, т. 11, Протоколы и другія дѣловыя бумаги Львовскаго Ставропигіальнаго братства (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)",
+          "author": "arkhiv-iugo-zapadnoi-rossii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 36 hits, none a date of the book: sums of money in złoty and groszy ('2000 злотыхъ', host lines 4356, 6747, 7162, 36083; 'з. 1932, гр. 15', host line 16844; 'з. 1967, гр. 15', host line 29348; and others), page ranges of archive volumes ('Галицкая, т. 171, стр. 1921—1943', host lines 1398, 7131, 7138, 7139, 7173), page numbers ('— 1954 —', host line 18668; '= 1982', host line 42233), and OCR digits inside the garbled Polish passages (the rest, for example host lines 3825, 18188, 24777, 28335, 35127)."
+        },
+        {
+          "work": "Архивъ Юго-Западной Россіи, ч. 1, т. 12, Акты, относящіеся къ исторіи Львовскаго Ставропигіальнаго братства (продолженіе) (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)",
+          "author": "arkhiv-iugo-zapadnoi-rossii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 78 hits, none a date of the book: sums of money in złoty ('2000 злотыхъ', host lines 820, 1042, 1516, 18164 and others) and print runs ('въ колич. 2000 экз.', host lines 4987, 5230, 5238, 5398 and others), citations of the Commission's own volumes with page numbers ('Арх. Ю. З. Р., ч. I, т. 1, стр. 1959', host line 4703), runs of page numbers in the index (host lines 35687, 35756, 37982) and digits inside the garbled Polish accounts (host lines 14423 to 25212 and elsewhere)."
+        },
+        {
+          "work": "Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)",
+          "author": "arkhiv-iugo-zapadnoi-rossii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 7 hits, none a date of the book: host lines 12320 and 46156 ('2000 копъ грошей', a sum of money), host lines 19679, 27027, 27142 and 41734 (OCR digits inside citations of court-book volumes, for example 'Книга гродская Луцкая, 1598 по 1600 1045, № 2016, листъ'), host line 46658 (a string of digits in a footnote)."
         },
         {
           "work": "Творения святаго Димитрия, митрополита Ростовскаго (selections)",
@@ -29763,6 +30091,14 @@
           "confidence": "assigned",
           "source_file": "bascape_de-vita-et-rebus-gestis-caroli-lat_1592.txt",
           "rights": "Public Domain (published 1592; public domain by date)"
+        },
+        {
+          "work": "Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija 1517-1699 (Zagreb: Dionička tiskara, 1883)",
+          "author": "batinic",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The archive.org record carries no rights field but a licence URL, http://creativecommons.org/publicdomain/mark/1.0/ (Creative Commons Public Domain Mark 1.0). Search of the kept text for the years 1931-2029 finds 8 lines, none a date of the text: host line 2900 ('g. 1979. Turci upale samostan', an OCR misreading of a 16th-century year), 3514 and 4836 and 8996 ('2000 momaka', '2000 talira', '2000 familija', counts and sums), 6616 and 6631 ('120000', '20000'), 8402 ('52000 jasprica'), and 9073 ('14. studenog 1962.', in a letter, an OCR misreading since the volume ends in 1699)."
         },
         {
           "work": "The Eternal Happiness of the Saints",
@@ -31013,6 +31349,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1553, read on the title page at host line 81); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
+          "work": "Starine XXXVI, ur. Ferdo Šišić (Zagreb: Jugoslavenska akademija, 1918), with Jelenić, Spomenici kulturnoga rada bosanskih Franjevaca",
+          "author": "starine-jazu",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "starine-jazu_knjiga-36-hrv-lat-ita_sisic1918.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1918). The archive.org record carries no rights field but a licence URL, https://creativecommons.org/publicdomain/mark/1.0/ (Creative Commons Public Domain Mark 1.0). Search of the whole text for the years 1931-2029 finds 9 lines, all OCR misreadings or sums: host 390 ('27. januara 1994', for 1594), 1447 ('26 luglio 1996', for 1596), 1587 ('19368'), 1662 ('1982., 1845'), 4286 ('2000 komada'), 4561 ('1930', noise in a column of years above Jelenić's title), 16067 and 17332 ('2000 funti', '2000.'), and 18666 ('19. novembra 1948', in a letter of the 1847-49 correspondence, OCR for 1848)."
+        },
+        {
           "work": "Libro de la Vida (Silverio 1915), the Spanish of the chapters on the confessors and the Inquisition",
           "author": "teresa-of-avila",
           "role": "context",
@@ -31051,6 +31395,38 @@
           "confidence": "provisional",
           "source_file": "teresa-of-avila_way-of-perfection_stanbrook1919.txt",
           "rights": "Public Domain (published 1919; public domain by date; host possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. I (London: William Clowes and Sons for the Government of the Cape Colony, 1898)",
+          "author": "theal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v1-por-eng-nld_1898.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1898). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 2 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit."
+        },
+        {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. IV (London: William Clowes and Sons for the Government of the Cape Colony, 1899)",
+          "author": "theal",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v4-por-eng_1899.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 5 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit."
+        },
+        {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. VI (London: William Clowes and Sons for the Government of the Cape Colony, 1900)",
+          "author": "theal",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v6-por-eng-spa-nld_1900.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 15 ('in 2014', the Internet Archive digitisation banner, not part of the work); host line 22134 ('de 2000 gevvapende', a quantity in the Dutch text of the Naarstigheid); no other hit. The dates 1744 and 1760 in the text are before 1931."
+        },
+        {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. VII (London: William Clowes and Sons for the Government of the Cape Colony, 1901)",
+          "author": "theal",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v7-por-eng_1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1901). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 13 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit. The year 1891 in Theal's note (host line 89) is before 1931."
         },
         {
           "work": "The Union of Brest documents, 1595-1596: the Ruthenian bishops' articles, their professions of faith, the bull Magnus Dominus et laudabilis (Clement VIII) and the acts of the Synod of Brest (contemporary Latin versions)",
@@ -31259,6 +31635,14 @@
           "rights": "Public Domain (published 1856, more than 95 years before 2026; Internet Archive possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Е. Голубинскій, История русской церкви, Періодъ второй, Московскій, т. II, вторая половина (Москва: Синодальная Типографія, 1911)",
+          "author": "golubinskii",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 3 hits, none a date of the book: host line 3 ('2011', part of the Internet Archive banner 'in 2011 with funding from University of Toronto'), host line 66 ('2 0 1974', a library date stamp read in the page image as 'JUN 20 1974'), host line 3819 ('2000 р.', a sum of money)."
+        },
+        {
           "work": "Notes upon Russia (Herberstein's Rerum Moscoviticarum Commentarii, Major's translation), Vol. I (1851)",
           "author": "herberstein",
           "role": "context",
@@ -31323,6 +31707,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "А. Можаровскій, Покореніе Казани русской державѣ и христіанству (Казань: Типографія и Литографія М. А. Гладышевой, 1871)",
+          "author": "mozharovskii",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1871). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: no hits."
+        },
+        {
           "work": "Additions to the Nikon Chronicle for 1558-1567 (the Synodal, Alexander Nevsky and Lebedev copies), 1906 edition",
           "author": "nikonovskaia-letopis",
           "role": "tradition",
@@ -31353,6 +31745,14 @@
           "confidence": "assigned",
           "source_file": "olearius_voyages-and-travels-of-the-ambassadors_davies1662.txt",
           "rights": "Public Domain (printed 1662; Internet Archive licence URL: Public Domain Mark 1.0)"
+        },
+        {
+          "work": "Полное собраніе русскихъ лѣтописей, т. 19, Исторія о Казанскомъ царствѣ (Казанскій лѣтописецъ) (С.-Петербургъ: Типографія И. Н. Скороходова, 1903)",
+          "author": "polnoe-sobranie-russkikh-letopisei",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 4 hits, none a date of the book: host lines 883 ('1989') and 1694 ('1985'), column numbers in the contents list; host line 23278 ('Глава 2022', OCR for a chapter number); host line 41982 ('за 1980 и 1881 годы', OCR for 1880, in a footnote citing the supplements to the Kazan Messenger)."
         },
         {
           "work": "Povest' o chestnem zhitii tsaria Feodora Ivanovicha (the Tale of the honourable life of Tsar Feodor Ivanovich), 1910 edition",
@@ -31457,6 +31857,14 @@
           "rights": "Public Domain (published 1869; pd-us-by-date)"
         },
         {
+          "work": "Józef Łukaszewicz, O kościołach Braci czeskich w dawnej Wielkiejpolsce (Poznań: Pompejusz, 1835)",
+          "author": "lukaszewicz",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1835, on the host record's date). Host rights field: 'Domena publiczna (public domain)'. A search of the text for years 1931-2029 finds two hits, both OCR misreadings of sixteenth-century years in the running text: host line 1801 '(1951)' for a synod at Piotrkow, and host line 2147 'w r. 1947' for a decree of Ferdinand I; they are not years of the book."
+        },
+        {
           "work": "Acta Fratrum Unitatis in Anglia (1749)",
           "author": "moravian-church",
           "role": "context",
@@ -31489,6 +31897,14 @@
           "rights": "Public Domain (published 1840; pd-us-by-date)"
         },
         {
+          "work": "Pavel Skála ze Zhoře, Historie česká, díl II: 1617 a 1618 (Prague: I. L. Kober, 1866)",
+          "author": "skala",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the whole host text: ten hits, all the number 2000 in troop counts (e.g. host lines 10525, 12365, 17359, 29666), and one line 'NEH 1993' at host line 32253, near the end, which is a stamp-like line from the scanned copy and not the book's text."
+        },
+        {
           "work": "Pavla Skály ze Zhoře Historie česká, díl III (1619 to March 1620)",
           "author": "skala",
           "role": "context",
@@ -31503,6 +31919,14 @@
           "confidence": "assigned",
           "source_file": "slavata_pameti-1608-1619-dil1-ces_jirecek1866.txt",
           "rights": "Public Domain (published 1866; pd-us-by-date)"
+        },
+        {
+          "work": "Paměti Viléma Slavaty, díl II (1611, 1615, 1617-1619) (Prague: I. L. Kober, 1868)",
+          "author": "slavata",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1868). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the whole host text: three hits, all the number 2000 in troop counts (host lines 841, 11936, 11966)."
         },
         {
           "work": "Dekrety Jednoty bratrské (the Unity's decrees and synod rulings)",
@@ -31597,6 +32021,14 @@
           "confidence": "provisional",
           "source_file": "castanhoso_portuguese-expedition-to-abyssinia_whiteway1902.txt",
           "rights": "Public Domain (published 1902, more than 95 years ago; public domain in the United States by date)"
+        },
+        {
+          "work": "Carlo Conti Rossini (ed.), Vitae sanctorum indigenarum I: Acta S. Walatta Petros (Gadla 'Emna Walatta Petros), CSCO Scriptores Aethiopici, series altera, tomus XXV (Rome: Karolus de Luigi, 1912)",
+          "author": "gadla-walatta-petros",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds 14 hits: host line 68 (the Internet Archive banner, \"in 2011\"), host line 132 (a library stamp, \"JUN 12 1944\"), and twelve lines of garbled Ge'ez OCR that happen to look like numbers (host lines 1616, 1677, 1832, 2116, 2891, 3867, 5654, 6230, 7111, 8916, 12009, 13476); none is part of the text's own dating."
         },
         {
           "work": "Confession of Faith of King Claudius (Galawdewos) of Ethiopia, Ge'ez with Ludolf's Latin",
@@ -32453,12 +32885,28 @@
           "rights": "Public Domain (published 1910, United States; public domain by date under the project's 95-year rule); the item carries no rights field and no access restriction"
         },
         {
+          "work": "Rabbath (ed.), Documents inédits pour servir à l'histoire du christianisme en Orient, tome second (Paris: A. Picard et Fils, 1910; last fascicule Beyrouth: Imprimerie catholique, 1921)",
+          "author": "rabbath",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910, the last fascicule 1921; both before 1932). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and copyright-region US. Year grep 1931-2029 over the whole file: five hits, all quantities: host lines 1273, 1275, 1277, 1290 ('2000 piastres') and 8116 ('2000 hommes'); no date after 1921 is part of the text."
+        },
+        {
           "work": "Raulin, Historia Ecclesiae Malabaricae (1745), Dissertatio V: the Malabar bishops Joseph, Abraham and Simeon after the death of Sulaka",
           "author": "raulin",
           "role": "context",
           "confidence": "provisional",
           "source_file": "raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt",
           "rights": "Public Domain (published 1745, more than 95 years before 2026; public domain by date)"
+        },
+        {
+          "work": "Raynaldus, Annales ecclesiastici, tomus 33 (1542-1557) (Bar-le-Duc: ex typis Coelestinorum, 1878)",
+          "author": "raynaldus",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT; the record's date is 1864. The text's own reservation of rights by the publishers (host lines 25-36, quoted in the Publication Date field) is the nineteenth-century publishers' claim and is open by date. Year grep 1931-2029 over the whole file: two hits, both OCR noise in footnotes: host line 17495 ('num. 1977. p. 37') and line 76127 ('1961. p. dt')."
         },
         {
           "work": "Notice sur les manuscrits syriaques du Patriarcat chaldéen de Mossoul (Scher, 1907): the colophons of 1521 to 1588",
@@ -32483,6 +32931,14 @@
           "confidence": "provisional",
           "source_file": "sebastiani_seconda-speditione-indie-orientali-ita_1672.txt",
           "rights": "Public Domain (published 1671 or 1672, more than 95 years before 2026; public domain by date)"
+        },
+        {
+          "work": "Strozza, De dogmatibus Chaldaeorum disputatio (Romae: Zannetti, 1617)",
+          "author": "strozza",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1617). The archive.org record gives licenseurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark 1.0). Year grep 1931-2029 over the whole file: one hit, host line 10759 ('Anno 1974. Figis Graecorum', in the closing lines of the legate Adam's creed, a year of the Greek era)."
         },
         {
           "work": "The Six Voyages of John Baptista Tavernier (London, 1678): Nestorians, Jacobites and the Latin missions on the road",
@@ -36503,6 +36959,14 @@
           "confidence": "provisional",
           "source_file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
           "rights": "Public Domain (pre-1930 publication); the item record carries no possible-copyright-status field and its date (1851) comes from the host's catalogue record, not from a printed year read in the OCR; see the Provenance note"
+        },
+        {
+          "work": "Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte: Neamul Românesc, 1908-1909)",
+          "author": "iorga",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908 and 1909). The archive.org record carries no rights field; its possible-copyright-status field reads 'NOT_IN_COPYRIGHT'. Search of the kept text for the years 1931-2029 finds 7 lines, none a date of the text: host 7672 ('3 Februar 19586', for 1586), 9837 ('1977', for 1577), 17848 ('1982'), 24568 ('pp. 2001', a page figure), 39332 ('la 1994'), 41627 ('II, 2023', a page figure), 53262 (a dotted leader with '200000'). The University of Michigan date-due slip at the end (host 53537-53545, OCR 'DATE DUE ... MAY12-39795') is a library stamp."
         },
         {
           "work": "Mémoires du Levant, tome III: the Crimea and Circassia letters",
@@ -46113,7 +46577,24 @@
     "catholics-of-the-ottoman-balkans": {
       "name": "Catholics of the Ottoman Balkans: the Bosnian Franciscans",
       "status": "Pre-Survey Candidate",
-      "works": []
+      "works": [
+        {
+          "work": "Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija 1517-1699 (Zagreb: Dionička tiskara, 1883)",
+          "author": "batinic",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883). The archive.org record carries no rights field but a licence URL, http://creativecommons.org/publicdomain/mark/1.0/ (Creative Commons Public Domain Mark 1.0). Search of the kept text for the years 1931-2029 finds 8 lines, none a date of the text: host line 2900 ('g. 1979. Turci upale samostan', an OCR misreading of a 16th-century year), 3514 and 4836 and 8996 ('2000 momaka', '2000 talira', '2000 familija', counts and sums), 6616 and 6631 ('120000', '20000'), 8402 ('52000 jasprica'), and 9073 ('14. studenog 1962.', in a letter, an OCR misreading since the volume ends in 1699)."
+        },
+        {
+          "work": "Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak III: Provincija 1700-1835 (Zagreb: Dionička tiskara, 1887)",
+          "author": "batinic",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv3-provincija-1700-1835-hrv_zagreb1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887). The archive.org record carries no rights field but a licence URL, http://creativecommons.org/publicdomain/mark/1.0/ (Creative Commons Public Domain Mark 1.0). Search of the kept text for the years 1931-2029 finds 9 lines, none a date of the text: host line 5862 ('duša 1989'), 5864 ('20174'), 5889 ('1979') and 8278 ('19571') are counts of souls and houses in a census table; 6252 ('1932 groša'), 6257 ('10080', '2026 groša'), 7436 and 8605 ('2000 groša') are sums of money; 10262 ('2017') is a stray figure at a page head."
+        }
+      ]
     },
     "chinese-catholicism-1650-1906": {
       "name": "Chinese Catholics Under Edict and Treaty",
@@ -46220,7 +46701,16 @@
     "church-of-the-east-three-patriarchates": {
       "name": "The Church of the East — Three Patriarchates",
       "status": "Pre-Survey Candidate",
-      "works": []
+      "works": [
+        {
+          "work": "Rabbath (ed.), Documents inédits pour servir à l'histoire du christianisme en Orient, tome second, 3e fascicule, ed. F. Tournebize (Beyrouth: Imprimerie catholique, 1921)",
+          "author": "rabbath",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910, the last fascicule 1921; both before 1932). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and copyright-region US. Year grep 1931-2029 over the whole file: five hits, all quantities: host lines 1273, 1275, 1277, 1290 ('2000 piastres') and 8116 ('2000 hommes'); no date after 1921 is part of the text."
+        }
+      ]
     },
     "ethiopian-christianity-gondar-to-the-zemene-mesafint": {
       "name": "Ethiopian Christianity — Gondar to the Zemene Mesafint",
@@ -46267,6 +46757,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1912); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Carlo Conti Rossini (ed.), Vitae sanctorum indigenarum I: Acta S. Walatta Petros (Gadla 'Emna Walatta Petros), CSCO Scriptores Aethiopici, series altera, tomus XXV (Rome: Karolus de Luigi, 1912)",
+          "author": "gadla-walatta-petros",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds 14 hits: host line 68 (the Internet Archive banner, \"in 2011\"), host line 132 (a library stamp, \"JUN 12 1944\"), and twelve lines of garbled Ge'ez OCR that happen to look like numbers (host lines 1616, 1677, 1832, 2116, 2891, 3867, 5654, 6230, 7111, 8916, 12009, 13476); none is part of the text's own dating."
+        },
+        {
           "work": "Gobat, Journal of a Three Years' Residence in Abyssinia (1834)",
           "author": "gobat",
           "role": "context",
@@ -46287,12 +46785,54 @@
     "georgian-church-1650-1811": {
       "name": "The Georgian Church — Between Persia, the Ottomans and Russia",
       "status": "Pre-Survey Candidate",
-      "works": []
+      "works": [
+        {
+          "work": "Dowling, Sketches of Georgian Church History (London: SPCK, 1912)",
+          "author": "dowling",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912). The archive.org record carries no rights field, so the imprint date is the basis. The text carries a HathiTrust cover notice (host lines 15-40): 'Public Domain in the United States ... This work is deemed to be in the public domain in the United States of America. It may not be in the public domain in other countries. Copies are provided as a preservation service ...'; it states no restriction on use and is kept as part of the host's text; the author died in 1921 (host line 3). Year grep 1931-2029 over the whole file: three hits, none a date after 1931: host line 7 (the number '2027' inside the HathiTrust handle 'hdl.handle.net/2027/yale.39002053451275'), line 531 ('backwards 2000' years) and line 3795 ('2000 tomans')."
+        },
+        {
+          "work": "Ioselian, A Short History of the Georgian Church, translated and edited by S. C. Malan (London: Saunders, Otley and Co., 1866)",
+          "author": "ioselian",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "ioselian_short-history-of-the-georgian-church-eng_malan1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866). The archive.org record carries no rights field (it is an Internet Archive scan of a library copy, in the 'printdisabled' collection set), so the imprint date is the basis. The notice '[All rights reserved.]' on the title page (host line 79) is the 1866 publisher's own and is open by date. Year grep 1931-2029 over the whole file: three hits, none a date after 1931: host line 29 ('in 2022', the Internet Archive digitisation banner), line 2773 (OCR noise '2018?') and line 13491 ('2000 tumans')."
+        }
+      ]
     },
     "hungarian-and-transylvanian-protestantism-1650-1815": {
       "name": "Hungarian and Transylvanian Protestantism, 1650 to 1815",
       "status": "Pre-Survey Candidate",
-      "works": []
+      "works": [
+        {
+          "work": "[Bauhofer], History of the Protestant Church in Hungary, tr. J. Craig (London: Nisbet, 1854)",
+          "author": "bauhofer",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "bauhofer_history-of-the-protestant-church-in-hungary_craig1854.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1854). The host's rights field reads: \"possible-copyright-status: The Library of Congress is unaware of any copyright restrictions for this item.\" Year grep 1931-2029 over the whole text: two hits, both sums of money and not dates: host lines 7712 (\"2000 florins, equal to £200 per annum\") and 22112 (\"the Poldis foundation of 2000 florins\")."
+        },
+        {
+          "work": "Petrus Bod, Historia Hungarorum ecclesiastica, Tomus I, Lib. I-II (Leiden: Brill, 1888)",
+          "author": "bod-peter",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole text: two hits, neither a date: host line 12 (\"in 2010 with funding from\", the Internet Archive's own digitisation stamp on the Toronto copy) and host line 26434 (\"Civium 2000 extincti sunt\", a count of citizens)."
+        },
+        {
+          "work": "Petrus Bod, Historia Hungarorum ecclesiastica, Tomus III, Lib. IV (Leiden: Brill, 1889)",
+          "author": "bod-peter",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1889). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole text: one hit, host line 12 (\"in 2010 with funding from\", the Internet Archive's own digitisation stamp on the Toronto copy); no year of 1931 or later occurs in the text itself."
+        }
+      ]
     },
     "japans-hidden-christians": {
       "name": "Japan's Hidden Christians",
@@ -46351,6 +46891,22 @@
           "confidence": "provisional",
           "source_file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt",
           "rights": "Public Domain (published 1687, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Jean-Baptiste Labat, Relation historique de l'Éthiopie occidentale, Tome IV (Paris: Delespine le Fils, 1732), after Cavazzi",
+          "author": "cavazzi",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1732). The archive.org record carries no rights field, so the imprint date is the basis. The 1931-2029 year grep over the host text finds one hit, host line 38926 (\"rie de Maramba, 1990\"), a page number in the index misread by the OCR, not a date."
+        },
+        {
+          "work": "Francesco Maria Gioia, La maravigliosa conversione alla santa fede di Cristo della regina Singa (Napoli: Giacinto Passaro, 1669), from the report of Antonio da Gaeta",
+          "author": "gioia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1669). The archive.org record carries no rights field and no licence URL. It is a Google Books scan (Google cover and \"Digitized by Google\" page stamps) uploaded to archive.org's \"opensource\" community collection by an individual uploader, so nothing on the record grants or restricts use and the imprint date is the basis. The 1931-2029 year grep over the host text finds no hits."
         },
         {
           "work": "Breve e succinta relatione del viaggio nel regno di Congo (1692)",

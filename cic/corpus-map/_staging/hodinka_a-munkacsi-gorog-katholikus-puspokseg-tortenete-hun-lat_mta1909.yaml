@@ -1,0 +1,12 @@
+source_file: hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909.txt
+assignments:
+- row_id: hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909--a-munkacsi-gorog-katholikus-puspokseg-tortenete
+  work: 'Hodinka Antal, A munkácsi görög-katholikus püspökség története (Budapest: MTA, 1909)'
+  author: hodinka
+  locus: 'Chapter 1646-1652 at file line 13764 (host 13752); the versions of the union and the date argument at file lines 13848-14322 (63 priests at Ungvár: file lines 13860 and 13897; the 1649 date called mistaken: file lines 13872-13873 and 13950-13953); "Nos infrascripti" (the 1733 vote) at file line 11282. Add 12 to OCR (host) line numbers for this file''s own.'
+  atlas_ids:
+  - the-union-of-brest-and-ruthenian-greek-catholic-
+  role: context
+  confidence: needs-ruling
+  note: 'A history of 1909 about the church, in Hungarian; it quotes the documents of the union and argues from them that the date 1649 in the priests'' petition of 1652 is a slip for 1646. Needs a ruling on whether it serves as context for the entry or only for the S-72 date question. Held for S-72.'
+  language: hun

@@ -1,0 +1,12 @@
+source_file: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt
+assignments:
+- row_id: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917--erste-mission-bantustaemme
+  work: 'Kilger, Die erste Mission unter den Bantustämmen Ostafrikas (Münster: Aschendorff, 1917)'
+  author: kilger
+  locus: 'The Silveira mission study: source list file lines 280-3070, twelve chapters file lines 3072-10734, Schluss from file line 10735 (chapter 7, Silveira''s journey to the Monomotapa, file line 6143; chapter 9, his death, file line 7796). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: 'A later scholarly study (1917), so context, not a primary voice; its value is the source list and the guide to the Jesuit letters and the later literature, which is useful for checking what Theal prints. German; OCR fair. Held ahead of S-33.'
+  language: deu
