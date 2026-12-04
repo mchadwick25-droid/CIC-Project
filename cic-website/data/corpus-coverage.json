@@ -8,8 +8,8 @@
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
     "total_entries": 628,
-    "entries_with_coverage": 308,
-    "entries_zero_coverage": 320
+    "entries_with_coverage": 309,
+    "entries_zero_coverage": 319
   },
   "entries": {
     "post-apostolic-house-church": {
@@ -22589,7 +22589,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "trubar_catechismus-slv_morhart1555.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1555). The dLib record's rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text; a search of archive.org (creator Trubar or Truber; the title words) found no other open scan of this print, so under Mark's rule (Rights by date) the text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits."
+          "rights": "Public Domain (pd-us-by-date: published 1555). The holder, the Narodna in univerzitetna knjižnica, publishes this same record (URN:NBN:SI:DOC-YWVRXRGL, COBISS 59004928) to Europeana with the rights statement Public Domain Mark 1.0 (http://creativecommons.org/publicdomain/mark/1.0/; Europeana record 2020127/URN_NBN_SI_DOC_YWVRXRGL). The dLib record's own rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text, and the holder's own Public Domain Mark on the record settles it. Other scans of this print looked for: archive.org (creator Trubar or Truber; the title words), none; Europeana, which lists besides this record only the Austrian National Library's copy, marked NoC-NC (no copyright, non-commercial use only); MDZ, whose own search needs JavaScript, and whose Trubar prints listed on Europeana do not include this one; Tübingen OpenDigi, which gave no connection; Google Books, whose API quota was spent. The text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits."
         },
         {
           "work": "Primož Trubar, Catehismus sdveima islagama (Tübingen: Georg Gruppenbach, 1575)",
@@ -22597,7 +22597,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1575). The dLib record's rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access); the record's origin line names the national project for the digitisation of Slovene and culturally important library material (2021-2030). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text; a search of archive.org (creator Trubar or Truber; the title words) found no other open scan of this print, so under Mark's rule (Rights by date) the text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits; the last lines (host lines 10999-11001) are the OCR of a binder's stamp reading 'RESTAVRIRAM' and a number string '19.1.118!', which is not a year."
+          "rights": "Public Domain (pd-us-by-date: published 1575). The dLib record's rights field ('Pravice') is empty; its access label reads 'Prost dostop' (free access); the record's origin line names the national project for the digitisation of Slovene and culturally important library material (2021-2030). The dLib Help page (https://www.dlib.si/Help.aspx) says some records carry no rights data yet and asks that the source be named on every reuse ('Pri vsaki ponovni uporabi ... je potrebno kot vir obvezno navesti'); the page footer reads 'Vse pravice pridržane © 2026 Narodna in univerzitetna knjižnica'. The footer is the site's own notice on its pages, not a statement about the printed text. Other scans of this print looked for: archive.org (creator Trubar or Truber; the title words), none; Europeana, which lists only the Austrian National Library's copy, marked NoC-NC (no copyright, non-commercial use only), and does not list this dLib record; MDZ, whose own search needs JavaScript, and whose Trubar prints listed on Europeana do not include this one; Tübingen OpenDigi, which gave no connection; Google Books, whose API quota was spent. No unrestricted scan was found, so under the rights-by-date rule the text is brought in on its date, with dLib named as its source. Year grep 1931-2029 over the whole TXT: no hits; the last lines (host lines 10999-11001) are the OCR of a binder's stamp reading 'RESTAVRIRAM' and a number string '19.1.118!', which is not a year."
         },
         {
           "work": "Theodor Elze (ed.), Primus Trubers Briefe mit den dazu gehörigen Schriftstücken (Tübingen: Litterarischer Verein in Stuttgart, 1897)",
@@ -31413,6 +31413,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1899). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole file: Host line 5 ('in 2014', the Internet Archive digitisation banner, not part of the work); no other hit."
         },
         {
+          "work": "Theal (ed.), Records of South-Eastern Africa, Vol. V (London: William Clowes and Sons for the Government of the Cape Colony, 1901)",
+          "author": "theal",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "theal_records-of-south-eastern-africa-v5-por-eng_1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1901). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the whole host text: two hits, both on the library's return slip after the last page (host lines 23450 'MAY 0 4 2000' and 23461 '2000'), which is not part of the work."
+        },
+        {
           "work": "Theal (ed.), Records of South-Eastern Africa, Vol. VI (London: William Clowes and Sons for the Government of the Cape Colony, 1900)",
           "author": "theal",
           "role": "context",
@@ -31641,6 +31649,14 @@
           "confidence": "provisional",
           "source_file": "golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt",
           "rights": "Public Domain (pd-us-by-date: published 1911). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: 3 hits, none a date of the book: host line 3 ('2011', part of the Internet Archive banner 'in 2011 with funding from University of Toronto'), host line 66 ('2 0 1974', a library date stamp read in the page image as 'JUN 20 1974'), host line 3819 ('2000 р.', a sum of money)."
+        },
+        {
+          "work": "Е. Голубинскій, История русской церкви, Періодъ второй, Московскій, т. II, первая половина (Москва: Университетская типографія, 1900)",
+          "author": "golubinskii",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "golubinskii_istoriia-russkoi-tserkvi-t2-pervaia-polovina-rus_moskva1900.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole host text: one hit, host line 12 ('2011', part of the Internet Archive banner 'Digitized by the Internet Archive in 2011 with funding from University of Toronto', which the OCR reads in Cyrillic letters); the library date stamp at host line 65 reads 'ОШ 2 о 1374' in the OCR and 'JUN 20 1974' in the page image, not a date of the book."
         },
         {
           "work": "Notes upon Russia (Herberstein's Rerum Moscoviticarum Commentarii, Major's translation), Vol. I (1851)",
@@ -31911,6 +31927,14 @@
           "confidence": "assigned",
           "source_file": "skala_historie-ceska-1619-1620-ces_tieftrunk1867.txt",
           "rights": "Public Domain (published 1867; pd-us-by-date)"
+        },
+        {
+          "work": "The smaller apology of the Bohemian estates (May 1618), printed in Pavel Skála ze Zhoře, Historie česká, díl II (Prague: I. L. Kober, 1866)",
+          "author": "skala",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the whole host text: ten hits, all the number 2000 in troop counts (e.g. host lines 10525, 12365, 17359, 29666), and one line 'NEH 1993' at host line 32253, near the end, which is a stamp-like line from the scanned copy and not the book's text."
         },
         {
           "work": "Paměti Viléma Slavaty, díl I (1608-1609 and 1618-1619)",
@@ -32544,6 +32568,14 @@
       "name": "Armenian Christianity — Etchmiadzin and New Julfa",
       "status": "Pre-Survey Candidate",
       "works": [
+        {
+          "work": "Arakel of Tabriz, Girk' patmut'eants' (Amsterdam, 1669)",
+          "author": "arakel-davrizhetsi",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1669). The archive.org record carries no rights or licence field. The scan is of the copy of the Asiatic Society of Mumbai (the label 'Bombay Branch of the Royal Asiatic Society, Town Hall, Bombay' and the barcode 00047265, page images n0-n1), and the leaf after the label carries the digitiser's line 'Digitized with financial assistance from Observer Research Foundation on 11 March, 2020' (page image n1); neither is a notice against reproduction, and both are removed with the host's lines (see the provenance note). Year grep 1931-2029 over the text kept: two hits, both OCR noise in Armenian lines (host lines 9478 '2013.' and 18344 '2021\"'), not dates."
+        },
         {
           "work": "History of Armenia (Chamich; Avdall's English translation, 1827), volume II, Part VII: the Persian conquest, the expatriation and New Julfa",
           "author": "chamich",
@@ -38803,7 +38835,16 @@
     "armenian-apostolic-church-era-8": {
       "name": "Armenian Apostolic Church — Etchmiadzin and Constantinople",
       "status": "Pre-Survey Candidate",
-      "works": []
+      "works": [
+        {
+          "work": "Arakel of Tabriz, Girk' patmut'eants' (Amsterdam, 1669)",
+          "author": "arakel-davrizhetsi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1669). The archive.org record carries no rights or licence field. The scan is of the copy of the Asiatic Society of Mumbai (the label 'Bombay Branch of the Royal Asiatic Society, Town Hall, Bombay' and the barcode 00047265, page images n0-n1), and the leaf after the label carries the digitiser's line 'Digitized with financial assistance from Observer Research Foundation on 11 March, 2020' (page image n1); neither is a notice against reproduction, and both are removed with the host's lines (see the provenance note). Year grep 1931-2029 over the text kept: two hits, both OCR noise in Armenian lines (host lines 9478 '2013.' and 18344 '2021\"'), not dates."
+        }
+      ]
     },
     "armenian-christianity-era-8": {
       "name": "Armenian Christianity — the Mekhitarists and the Catholic Patriarchate",
@@ -46787,6 +46828,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Chronique géorgienne, traduite par M. Brosset jeune (Paris: Imprimerie royale, 1831), with the Georgian text (Paris, 1829)",
+          "author": "anonymous-georgia",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "anonymous-georgia_chronique-georgienne-fra-kat_brosset1831.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1831; the Georgian text 1829). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and carries no rights or licence field. Year grep 1931-2029 over the text kept: every hit is a column entry in Brosset's chronological tables (host lines 2162-4617, the years of the Georgian era set against years of the Christian era running past 2000) or in the paschal tables (host lines 9901-10708); none is a date of the book."
+        },
+        {
           "work": "Dowling, Sketches of Georgian Church History (London: SPCK, 1912)",
           "author": "dowling",
           "role": "context",
@@ -46823,6 +46872,14 @@
           "confidence": "needs-ruling",
           "source_file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
           "rights": "Public Domain (pd-us-by-date: published 1888). The archive.org record carries no rights field, so the imprint date is the basis. Year grep 1931-2029 over the whole text: two hits, neither a date: host line 12 (\"in 2010 with funding from\", the Internet Archive's own digitisation stamp on the Toronto copy) and host line 26434 (\"Civium 2000 extincti sunt\", a count of citizens)."
+        },
+        {
+          "work": "Petrus Bod, Historia Hungarorum ecclesiastica, Tomus II, Lib. III (Leiden: Brill, 1890)",
+          "author": "bod-peter",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "bod-peter_historia-hungarorum-ecclesiastica-t2-lib3-lat_prins1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890). The MEK catalogue card (https://mek.oszk.hu/12500/12582/cedula.html) gives the legal notice 'Jogi közlemény: Nem jogvédett.' (not protected by copyright). MEK's general copyright page (https://mek.oszk.hu/html/allando/copyright.htm), linked from every record, sets non-commercial terms for its documents in general; it is the site's notice, not a statement about this item, which the card marks as not protected. The label on the front pastedown, 'MAGYAR NEMZETI MUZEUM ORSZÁGOS SZÉCHÉNYI KÖNYVTÁRA ... KIKÖLCSÖNÖZNI NEM SZABAD' (host lines 8-14; in the page image it also reads 'Olvasótermi kézikönyvtár' and a number), is the library's handling label, 'not to be lent', from its reading-room reference collection, not a notice against reproduction. Year grep 1931-2029 over the whole extracted text: one hit, host line 20116 ('ad 2000 florenos Hungaricos', a sum of money)."
         },
         {
           "work": "Petrus Bod, Historia Hungarorum ecclesiastica, Tomus III, Lib. IV (Leiden: Brill, 1889)",

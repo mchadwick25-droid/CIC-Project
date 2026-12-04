@@ -10,3 +10,13 @@ assignments:
   confidence: assigned
   note: 'A Czech history of 1617 and 1618 that gives the defenestration of 23 May 1618 in full; the title page names Skála as author and does not give his confession. Staged as the held díl III is (context, assigned). Readable Czech with some lost diacritics; check wording against the page image before quoting.'
   language: ces
+- row_id: skala_historie-ceska-1617-1618-ces_tieftrunk1866--menshi-apologie-stavuv-1618
+  work: 'The smaller apology of the Bohemian estates (May 1618), printed in Pavel Skála ze Zhoře, Historie česká, díl II (Prague: I. L. Kober, 1866)'
+  author: skala
+  locus: 'Contents entry at file line 164; the directors correct the smaller apology and have it read to the commons at file lines 8084-8087; the apology''s text from file line 8089 to file line 8624 (printed pages 144-154); the twelve reasons attached to it on building churches from file line 8632. A host line number minus 31 gives this file''s line number.'
+  atlas_ids:
+  - czech-churches-last-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'The estates'' own apology of May 1618, given whole in Skála''s history as it was read out and then printed: the voice of the Protestant estates themselves, inside a later chronicler''s volume. Readable Czech with lost or swapped diacritics; check wording against the page image before quoting.'
+  language: ces
