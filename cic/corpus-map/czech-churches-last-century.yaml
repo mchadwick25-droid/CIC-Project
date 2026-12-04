@@ -172,6 +172,22 @@ works:
     Czech. It is a lay chronicle, not the church's own confession, so role is context. Quotable
     once each wording is checked against the page image. Only volume III is vendored.
   source_file: skala_historie-ceska-1619-1620-ces_tieftrunk1867.txt
+- row_id: skala_historie-ceska-1617-1618-ces_tieftrunk1866--menshi-apologie-stavuv-1618
+  work: 'The smaller apology of the Bohemian estates (May 1618), printed in Pavel Skála ze
+    Zhoře, Historie česká, díl II (Prague: I. L. Kober, 1866)'
+  author: skala
+  locus: Contents entry at file line 164; the directors correct the smaller apology and have
+    it read to the commons at file lines 8084-8087; the apology's text from file line 8089
+    to file line 8624 (printed pages 144-154); the twelve reasons attached to it on building
+    churches from file line 8632. A host line number minus 31 gives this file's line number.
+  role: tradition
+  confidence: needs-ruling
+  language: ces
+  note: 'The estates'' own apology of May 1618, given whole in Skála''s history as it was
+    read out and then printed: the voice of the Protestant estates themselves, inside a later
+    chronicler''s volume. Readable Czech with lost or swapped diacritics; check wording against
+    the page image before quoting.'
+  source_file: skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt
 - row_id: slavata_pameti-1608-1619-dil1-ces_jirecek1866--pam-ti-vil-ma-slavaty-d-l-i-1608-1609-and-1618-1619
   work: Paměti Viléma Slavaty, díl I (1608-1609 and 1618-1619)
   author: slavata

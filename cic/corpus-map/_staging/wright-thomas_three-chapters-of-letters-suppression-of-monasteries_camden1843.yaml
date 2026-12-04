@@ -1,0 +1,14 @@
+source_file: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt
+assignments:
+- row_id: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843--wright-three-chapters-of-letters-on-the-suppression-of-monasteries-1843
+  work: Wright, Three Chapters of Letters on the Suppression of Monasteries (1843)
+  author: wright-thomas
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of the 1530s on the suppression of the monasteries, edited by Thomas Wright for the
+    Camden Society in 1843. It sits on the nearest entry,
+    the-english-reformation-and-elizabethan-settleme, because S-107 is not on the tree. OCR good.
+    Held for S-107.

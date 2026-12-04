@@ -1,0 +1,13 @@
+source_file: ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923.txt
+assignments:
+- row_id: ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923--ribadeneira-confessiones-epistolae-t-2-1923
+  work: Ribadeneira, Confessiones, Epistolae, t. 2 (1923)
+  author: ribadeneira
+  locus: whole file
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: Ribadeneira's writings on the Armada, among them the soldiers' exhortation and letters of
+    1588 and 1589. It sits on the nearest entry because S-112 is not on the tree. OCR good. Held for
+    S-112.

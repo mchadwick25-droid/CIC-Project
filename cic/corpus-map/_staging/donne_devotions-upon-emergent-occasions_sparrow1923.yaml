@@ -1,0 +1,12 @@
+source_file: donne_devotions-upon-emergent-occasions_sparrow1923.txt
+assignments:
+- row_id: donne_devotions-upon-emergent-occasions_sparrow1923--donne-devotions-upon-emergent-occasions-1923
+  work: Donne, Devotions upon Emergent Occasions (1923)
+  author: donne
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Donne's Devotions in the Sparrow edition. It sits on the nearest entry because S-108 is not
+    on the tree. OCR good. Held for S-108.

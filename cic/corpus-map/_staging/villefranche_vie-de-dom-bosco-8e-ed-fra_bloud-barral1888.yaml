@@ -1,0 +1,12 @@
+source_file: villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888.txt
+assignments:
+- row_id: villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888--villefranche-vie-de-dom-bosco-1888
+  work: Villefranche, Vie de Dom Bosco (1888)
+  author: villefranche
+  locus: whole file
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: A French life of Don Bosco, eighth edition, dated 1888 by its preface. It sits on the
+    nearest entry as context because S-104 is not on the tree. OCR fair. Held for S-104.

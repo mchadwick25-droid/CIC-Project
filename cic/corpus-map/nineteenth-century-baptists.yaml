@@ -61,6 +61,16 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 242, John Clifford: a Life told by another.'
   source_file: marchant_dr-john-clifford_1924.txt
+- row_id: purefoy_history-of-the-sandy-creek-baptist-association_1859--purefoy-history-of-the-sandy-creek-baptist-association-1859
+  work: Purefoy, History of the Sandy Creek Baptist Association (1859)
+  author: purefoy
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: The Sandy Creek Association's own centenary history of 1859, with Shubal Stearns and
+    the first settlement. It sits on the nearest entry because S-96 is not on the tree. OCR
+    fair. Held for S-96.
+  source_file: purefoy_history-of-the-sandy-creek-baptist-association_1859.txt
 - row_id: spurgeon_autobiography-v1-1834-1854_1897--c-h-spurgeon-s-autobiography-compiled-from-his-diary-letters
   work: C. H. Spurgeon's Autobiography, compiled from his diary, letters, and records, by
     his wife and his private
