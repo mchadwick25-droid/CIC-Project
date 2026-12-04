@@ -28,7 +28,7 @@ Then say whether the heart is the right heart for its subject, from what the sou
 
 ## 4. The craft check
 
-Rigor and craft both have to pass; neither is traded for the other. Go through the bar's craft lines, 12 to 21, once, and mark each **MET** or **NOT MET**, quoting the words where it is not met.
+Rigor and craft both have to pass; neither is traded for the other. Go through the bar's craft lines, 12 to 21, and its focus lines, 28 to 31, once, and mark each **MET** or **NOT MET**, quoting the words where it is not met.
 
 Run `python -m engine.m1.profile_readability {FOLDER}/{SLUG}.brief.txt` and `python tools/check_brief_craft.py {FOLDER}/{SLUG}.brief.txt`, and judge each line the second lists by the bar. Their scores and lists are warnings, not findings. The check ends when every line is marked.
 
