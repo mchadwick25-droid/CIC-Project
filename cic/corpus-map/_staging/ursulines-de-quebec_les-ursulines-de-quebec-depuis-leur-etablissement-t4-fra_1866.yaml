@@ -1,0 +1,13 @@
+source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt
+assignments:
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866--ursulines-t4
+  work: Les Ursulines de Québec, tome 4 (1866)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house from 1800, compiled from the convent's annals
+    within the entry's window. S-13 is not yet on the tree; whether the entry takes the text is the tree's
+    question. French. OCR good.

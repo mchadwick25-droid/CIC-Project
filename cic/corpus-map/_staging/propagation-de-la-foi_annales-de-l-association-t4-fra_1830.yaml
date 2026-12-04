@@ -1,0 +1,13 @@
+source_file: propagation-de-la-foi_annales-de-l-association-t4-fra_1830.txt
+assignments:
+- row_id: propagation-de-la-foi_annales-de-l-association-t4-fra_1830--annales-t4
+  work: Annales de la Propagation de la Foi, tome IV (1830)
+  author: propagation-de-la-foi
+  locus: the whole volume, from file line 76
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of Catholic bishops and missionaries printed in Lyon, among them those of Baltimore, Cincinnati,
+    Bardstown, New Orleans and Boston, written within the entry's window. S-11 is not yet on the tree;
+    whether the entry takes the text is the tree's question. French. OCR fair.

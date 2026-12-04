@@ -338,6 +338,16 @@ works:
   note: A Moravian missionary's own diary among the Indian congregations of Ohio, translated
     1885; Loskiel is already on this entry. OCR good.
   source_file: zeisberger_diary-v2_bliss1885.txt
+- row_id: zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776--delaware-spelling-book
+  work: Zeisberger, Essay of a Delaware-Indian and English Spelling-Book (1776)
+  author: zeisberger
+  locus: the whole book, from file line 97
+  role: tradition
+  confidence: provisional
+  note: The Moravian mission's school book in Delaware and English, made for the Christian
+    Indian towns on the Muskingum, within the entry's window. S-23 is not yet on the tree.
+    OCR poor in the Delaware.
+  source_file: zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776.txt
 - row_id: zinzendorf_manual-of-doctrine_1742--a-manual-of-doctrine-zinzendorf-s-second-catechism-english
   work: A Manual of Doctrine (Zinzendorf's second catechism; English 1742)
   author: zinzendorf
