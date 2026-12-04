@@ -41,3 +41,22 @@ Open-Gaps 492 and 493 (`Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md`
 - Form ruling, passed on by the launching session (`session_01JMNsSDvGsfLK1dVmhumQ87`); Mark's words checked in that session's record: "yes follow your recomindation" (chat, 2026-12-04), choosing: send it back to the outline for form, not length. Full text is in `Header.md`. Second round of the kit's three.
 - Hold: Mark was asked "Shall I hold the batch until you bring a length and structure ruling back?" (launching session). His reply: "yes, hold the batch" (chat, 2026-12-04; checked in that session's record). The three length options stay unanswered. Mark is researching length and structure in another thread ("Brief length vs. story completeness").
 - Hand costs: writer (Opus): not yet read from the session record; to be filled in.
+
+## Fresh start in parts (2026-12-04)
+
+Run resumed on the branch `claude/cft-batch-16-scattered-households` after merging `origin/main` (which carries the told-in-parts change order). First trial of the form: Decision-Log, "Brief kit change order: a tradition told in parts", 2026-12-04. Kept: `Source_Sheet.md`, `Excerpts.md`. Renamed as round-2 records: `Outline_round2.md`, `Outline_Check_round2.md`, `Fixes_round2.md` (round 1 already `*_round1`). No hand is sent any earlier outline, check, fix or the draft record.
+
+Mark's rulings this run stands on (all 2026-12-04, his words):
+
+- The trial: "we will do scattered church as our first trial" (Decision-Log, told-in-parts entry, ruling 3). This story is told in parts.
+- The restart: asked "Shall I resume the batch as a fresh start in parts once pull request 1904 is merged?", he replied: "yes, resume as a fresh start in parts in a new thread" (chat with the launching session, `session_01JMNsSDvGsfLK1dVmhumQ87`). The earlier two outline rounds do not count against this run; the new outline's check is its first.
+- The hold he lifted: "yes, hold the batch" (his reply that held the batch; resumed by the restart above).
+- The earlier "1" (about 800 words) and "nothing more moves to the card for length" belonged to the single-brief run. The told-in-parts sizes in `kinds/tradition.md` now govern; the form still holds (one line of thought through moments; people as voices of the community; never a run of documents or witnesses).
+
+Open-Gaps 496 item (d) ("batch 16's outline has had two of its three rounds, so re-planning it in parts is its third") was written before the restart ruling above; its text is not edited. Noted against it in a new Open-Gaps entry at this stop.
+
+Limits: nothing in parts is recorded or released; no pull request into `main` except on Mark's word; no metered spend; one planned stop (the finished story in parts, as an Artifact).
+
+### Hand costs (this run)
+
+(filled in as each hand returns)
