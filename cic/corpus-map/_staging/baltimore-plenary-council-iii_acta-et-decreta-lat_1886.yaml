@@ -2,7 +2,7 @@ source_file: baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt
 assignments:
 - row_id: baltimore-plenary-council-iii_acta-et-decreta-lat_1886--plenary-council-iii
   work: Acta et decreta Concilii plenarii Baltimorensis tertii (1886)
-  author: baltimore-plenary-council
+  author: baltimore-plenary-council-iii
   locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 4814 to 6524
   atlas_ids:
   - catholic-church-long-nineteenth-century

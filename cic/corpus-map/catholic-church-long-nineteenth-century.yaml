@@ -13,21 +13,9 @@ works:
   note: The concordatory regime the next century's French church lived under, to its abolition
     in 1905.
   source_file: anderson-frank-maloy_constitutions-and-documents-history-of-france_1908.txt
-- row_id: baltimore-plenary-council-iii_acta-et-decreta-lat_1886--plenary-council-iii
-  work: Acta et decreta Concilii plenarii Baltimorensis tertii (1886)
-  author: baltimore-plenary-council
-  locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 4814
-    to 6524
-  role: tradition
-  confidence: needs-ruling
-  note: 'The acts and decrees of the Third Plenary Council of Baltimore (1884), in Latin with
-    an English pastoral letter, printed in 1886. The candidate is not yet on the tree: whether
-    this entry carries the American bishops'' own legislation is the tree''s question. OCR
-    fair.'
-  source_file: baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt
 - row_id: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868--plenary-council-ii
   work: Concilii plenarii Baltimorensis II, acta et decreta (1868)
-  author: baltimore-plenary-council
+  author: baltimore-plenary-council-ii
   locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 5808
     to about 7062
   role: tradition
@@ -37,6 +25,18 @@ works:
     whether this entry carries the American bishops'' own legislation is the tree''s question.
     OCR fair.'
   source_file: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt
+- row_id: baltimore-plenary-council-iii_acta-et-decreta-lat_1886--plenary-council-iii
+  work: Acta et decreta Concilii plenarii Baltimorensis tertii (1886)
+  author: baltimore-plenary-council-iii
+  locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 4814
+    to 6524
+  role: tradition
+  confidence: needs-ruling
+  note: 'The acts and decrees of the Third Plenary Council of Baltimore (1884), in Latin with
+    an English pastoral letter, printed in 1886. The candidate is not yet on the tree: whether
+    this entry carries the American bishops'' own legislation is the tree''s question. OCR
+    fair.'
+  source_file: baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt
 - row_id: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851--concilia-provincialia
   work: Concilia provincialia Baltimori habita ab anno 1829 usque ad annum 1849, editio altera
     (1851)

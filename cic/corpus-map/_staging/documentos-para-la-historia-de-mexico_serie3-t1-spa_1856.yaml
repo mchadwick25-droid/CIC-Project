@@ -2,7 +2,7 @@ source_file: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt
 assignments:
 - row_id: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856--documentos-serie3-t1
   work: 'Documentos para la historia de México, 3a serie, tomo 1 (1856): the New Mexico papers'
-  author: documentos-historia-mexico
+  author: documentos-para-la-historia-de-mexico
   locus: 'the New Mexico papers from file line 6351; the revolt of 1680 at 13026'
   atlas_ids:
   - colonial-latin-american-devotional-catholicism

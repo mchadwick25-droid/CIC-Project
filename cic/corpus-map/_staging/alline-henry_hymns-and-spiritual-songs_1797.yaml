@@ -2,7 +2,7 @@ source_file: alline-henry_hymns-and-spiritual-songs_1797.txt
 assignments:
 - row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
   work: 'Alline, Hymns and Spiritual Songs, third edition (1797)'
-  author: alline
+  author: alline-henry
   locus: 'the hymns from file line 208'
   atlas_ids:
   - the-baptists

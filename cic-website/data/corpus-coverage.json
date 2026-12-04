@@ -34086,7 +34086,7 @@
       "works": [
         {
           "work": "Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway",
-          "author": "alline",
+          "author": "alline-henry",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "alline-henry_sermon-preached-at-port-midway_1783.txt",
@@ -34094,7 +34094,7 @@
         },
         {
           "work": "Alline, Hymns and Spiritual Songs, third edition (1797)",
-          "author": "alline",
+          "author": "alline-henry",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "alline-henry_hymns-and-spiritual-songs_1797.txt",
@@ -34102,7 +34102,7 @@
         },
         {
           "work": "Alline, The Life and Journal (1806)",
-          "author": "alline",
+          "author": "alline-henry",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "alline-henry_life-and-journal_1806.txt",
@@ -34412,7 +34412,7 @@
         },
         {
           "work": "Documentos para la historia de México, 3a serie, tomo 1 (1856): the New Mexico papers",
-          "author": "documentos-historia-mexico",
+          "author": "documentos-para-la-historia-de-mexico",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt",
@@ -38708,20 +38708,20 @@
           "rights": "Public Domain (published 1908, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
-          "work": "Acta et decreta Concilii plenarii Baltimorensis tertii (1886)",
-          "author": "baltimore-plenary-council",
-          "role": "tradition",
-          "confidence": "needs-ruling",
-          "source_file": "baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1886)."
-        },
-        {
           "work": "Concilii plenarii Baltimorensis II, acta et decreta (1868)",
-          "author": "baltimore-plenary-council",
+          "author": "baltimore-plenary-council-ii",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt",
           "rights": "Public Domain (pd-us-by-date: published 1868)."
+        },
+        {
+          "work": "Acta et decreta Concilii plenarii Baltimorensis tertii (1886)",
+          "author": "baltimore-plenary-council-iii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886)."
         },
         {
           "work": "Concilia provincialia Baltimori habita ab anno 1829 usque ad annum 1849, editio altera (1851)",

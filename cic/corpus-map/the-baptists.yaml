@@ -5,7 +5,7 @@ atlas_id: the-baptists
 works:
 - row_id: alline-henry_sermon-preached-at-port-midway_1783--sermon-at-midway
   work: Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway
-  author: alline
+  author: alline-henry
   locus: the sermon from file line 12
   role: tradition
   confidence: needs-ruling
@@ -14,7 +14,7 @@ works:
   source_file: alline-henry_sermon-preached-at-port-midway_1783.txt
 - row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
   work: Alline, Hymns and Spiritual Songs, third edition (1797)
-  author: alline
+  author: alline-henry
   locus: the hymns from file line 208
   role: tradition
   confidence: needs-ruling
@@ -23,7 +23,7 @@ works:
   source_file: alline-henry_hymns-and-spiritual-songs_1797.txt
 - row_id: alline-henry_life-and-journal_1806--life-and-journal
   work: Alline, The Life and Journal (1806)
-  author: alline
+  author: alline-henry
   locus: the journal; the April 1776 passage at file line 3018, "whole boat-loads" at 3144
   role: tradition
   confidence: needs-ruling

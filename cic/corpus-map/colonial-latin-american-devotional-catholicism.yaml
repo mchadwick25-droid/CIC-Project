@@ -92,7 +92,7 @@ works:
   source_file: code-noir_recueil-des-reglemens-colonies-francoises-fra_prault1767.txt
 - row_id: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856--documentos-serie3-t1
   work: 'Documentos para la historia de México, 3a serie, tomo 1 (1856): the New Mexico papers'
-  author: documentos-historia-mexico
+  author: documentos-para-la-historia-de-mexico
   locus: the New Mexico papers from file line 6351; the revolt of 1680 at 13026
   role: tradition
   confidence: needs-ruling
