@@ -1,0 +1,13 @@
+source_file: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt
+assignments:
+- row_id: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922--history-of-the-free-churchmen
+  work: Hoop Scheffer, History of the Free Churchmen (1922)
+  author: hoop-scheffer
+  locus: the whole file
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: A Dutch church historian's study, in English of 1922, on the English Separatists in the Dutch
+    Republic after the entry's window (to c. 1650). Context. Held ahead of S-01. The Dutch of one part
+    is held as hoop-scheffer_de-brownisten-te-amsterdam.

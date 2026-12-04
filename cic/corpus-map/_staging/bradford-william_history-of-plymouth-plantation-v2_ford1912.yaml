@@ -1,0 +1,12 @@
+source_file: bradford-william_history-of-plymouth-plantation-v2_ford1912.txt
+assignments:
+- row_id: bradford-william_history-of-plymouth-plantation-v2_ford1912--history-of-plymouth-plantation-v2
+  work: Bradford, History of Plymouth Plantation, vol. II (1627-1646)
+  author: bradford-william
+  locus: the whole volume
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: The second half of the governor's account, 1627-1646. Held ahead of S-01; the entry is the tree's
+    question, as for volume I. Primary voice.

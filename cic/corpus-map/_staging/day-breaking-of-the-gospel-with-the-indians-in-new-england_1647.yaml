@@ -1,0 +1,12 @@
+source_file: day-breaking-of-the-gospel-with-the-indians-in-new-england_1647.txt
+assignments:
+- row_id: day-breaking-of-the-gospel-with-the-indians-in-new-england_1647--day-breaking
+  work: The Day-Breaking, if not the Sun-Rising of the Gospell with the Indians in New-England (1647)
+  author: day-breaking-of-the-gospel-with-the-indians-in-new-england
+  locus: the whole tract
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: 'A tract of 1647 on the New England Puritan mission to the Indians, the author unnamed on the
+    title page. Held ahead of S-64. Second witness: OCR poor.'

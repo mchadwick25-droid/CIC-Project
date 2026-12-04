@@ -1,0 +1,14 @@
+source_file: sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt
+assignments:
+- row_id: sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865--grand-voyage-1865
+  work: Sagard-Théodat, Le Grand Voyage du Pays des Hurons (the Tross reprint of the 1632 book)
+  author: sagard-theodat
+  locus: the whole file; the chapters on religion from file line 6411; the Dictionaire from 10565
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: assigned
+  note: 'A Recollet friar''s own French account, written about 1624-1632, of a stay among the Hurons and
+    of their religion and language: inside the entry''s window (1610-1650). The Huron wordlists are read
+    poorly in the OCR. Primary voice.'
+  language: fra-wdt

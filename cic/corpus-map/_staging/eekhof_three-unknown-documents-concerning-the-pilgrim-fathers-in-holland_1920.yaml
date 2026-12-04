@@ -1,0 +1,13 @@
+source_file: eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920.txt
+assignments:
+- row_id: eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920--three-unknown-documents
+  work: Eekhof, Three Unknown Documents concerning the Pilgrim Fathers in Holland (1920)
+  author: eekhof
+  locus: the Dutch transcripts from file line 763; the English translations from 836
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: tradition
+  confidence: needs-ruling
+  note: 'Dutch notarial acts of 1620, 1621 and 1643 transcribed in Dutch with English: the Dutch record''s
+    own voice on the Leyden congregation. Held ahead of S-01. OCR of the Dutch is fair.'
+  language: eng-nld

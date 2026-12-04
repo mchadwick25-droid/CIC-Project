@@ -1,0 +1,12 @@
+source_file: johnson-francis_christian-plea-three-treatises_1617.txt
+assignments:
+- row_id: johnson-francis_christian-plea-three-treatises_1617--christian-plea
+  work: Johnson, A Christian Plea conteyning three treatises (1617)
+  author: johnson-francis
+  locus: the whole file; treatise I from about file line 611, II from 21499, III from 23659
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Amsterdam English church''s pastor writing for it in 1617. Held ahead of S-01. Second witness:
+    the title page is unreadable and the margins are merged into the text.'
