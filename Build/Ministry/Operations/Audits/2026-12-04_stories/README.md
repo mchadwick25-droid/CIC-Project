@@ -16,8 +16,8 @@ Ruling 7, in his words: "1, the scattered households first, then a thin-record t
 | Step | State |
 |---|---|
 | 0 Slate | Done 2026-12-04. Census edges for the entry: continued as `roman-church-third-century`; argued against `montanism-the-new-prophecy`, `marcion-marcionism`, `valentinian-and-other-gnostic-christianities`. No census change or overlap to rule on. |
-| 1 Research (source sheet, outline) | Next |
-| 2 Outline check, fix pass | |
+| 1 Research (source sheet, outline) | Done 2026-12-04; heart under the 675-word line, no ruling needed |
+| 2 Outline check, fix pass | Outline check running |
 | 3 Write | |
 | 4 Brief review | |
 | 5 Card | |
