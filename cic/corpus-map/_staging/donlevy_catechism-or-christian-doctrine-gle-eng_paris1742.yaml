@@ -1,0 +1,18 @@
+source_file: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742.txt
+assignments:
+- row_id: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742--the-catechism-or-christian-doctrine-an-teagasg-criosduidhe
+  work: The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)
+  author: donlevy-andrew
+  locus: approbations of 1741-1742 from file line 1750; the bilingual catechism from file line 1969 (first
+    Irish heading) to file line 24959, Part One 'The Articles of Faith' at file line 2759, Part Two 'The
+    Commandments' at file line 4674; the Irish rhyme abridgment at file line 24960; the Elements of the
+    Irish Language at file line 25216
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: An Irish Catholic catechism in Irish and English, compiled by the prefect of the Irish Community
+    at Paris and printed at Paris in 1742 with the approbations of Irish bishops and doctors of the Sorbonne.
+    The English side is fair in this OCR; the Irish side, in Gaelic type, is unusable and needs a better
+    witness or re-keying. Held ahead of S-14 (Catholic Ireland rows).
+  language: gle-eng

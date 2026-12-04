@@ -1,0 +1,18 @@
+source_file: renehan_collections-on-irish-church-history-v1_mccarthy1861.txt
+assignments:
+- row_id: renehan_collections-on-irish-church-history-v1_mccarthy1861--collections-on-irish-church-history-vol-1-irish-archbishops
+  work: 'Collections on Irish Church History, vol. 1: Irish archbishops (Renehan and McCarthy, Dublin
+    1861)'
+  author: renehan-laurence
+  locus: 'the memoirs of archbishops who held their sees after 1650: Armagh from Edmond O''Reilly (file
+    line 3534) through Michael O''Reilly (file line 6324); Dublin (file line 9699 on: Fleming 11322, Talbot
+    11991, Russell 13456); Cashel (from Edmund Butler at file line 13979 on: Walsh 16111, Brennan 16785,
+    Comerford 17383); Tuam (file line 22673 on); the appendixes of statutes from file line 24391'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A Catholic historian's collection of memoirs and documents on the Irish archbishops, edited at
+    Maynooth in 1861 from Renehan's manuscripts; bracketed passages are the editor's. It is the frame
+    for the sees, not the voice of the sees. Held ahead of S-14 (Catholic Ireland rows).
+  language: eng

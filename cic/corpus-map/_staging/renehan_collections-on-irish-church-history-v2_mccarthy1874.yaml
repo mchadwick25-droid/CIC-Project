@@ -1,0 +1,17 @@
+source_file: renehan_collections-on-irish-church-history-v2_mccarthy1874.txt
+assignments:
+- row_id: renehan_collections-on-irish-church-history-v2_mccarthy1874--collections-on-irish-church-history-vol-2-irish-bishops
+  work: 'Collections on Irish Church History, vol. 2: Irish bishops, Parts I and II (Renehan and McCarthy,
+    Dublin 1874)'
+  author: renehan-laurence
+  locus: the bishops of Ferns from Nicholas French (file line 568) and the bishops of Limerick (from file
+    line 3814) to the end of the text at file line 8598; the earlier bishops of each see (Roche of Ferns,
+    file line 387) are before 1650
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A Catholic historian's notices of the bishops of two Irish sees, edited at Maynooth in 1873-1874;
+    the record's date of 1861 is wrong against the title leaves. It is the frame for the sees, not the
+    voice of the sees. Held ahead of S-14 (Catholic Ireland rows).
+  language: eng

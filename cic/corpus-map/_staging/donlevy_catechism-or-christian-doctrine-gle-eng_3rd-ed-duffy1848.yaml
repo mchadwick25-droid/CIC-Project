@@ -1,0 +1,18 @@
+source_file: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848.txt
+assignments:
+- row_id: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848--the-catechism-or-christian-doctrine-third-edition-dublin
+  work: 'The Catechism or Christian Doctrine, third edition (Dublin: Duffy, for Maynooth, 1848): Donlevy''s
+    text of 1742'
+  author: donlevy-andrew
+  locus: from file line 568 (the approbations of 1741) and file line 1037 (the author's preface) to file
+    line 23645; Part One at file line 1631, Part Two at file line 3505, Part Three at file line 11268,
+    Part Four at file line 16943; the editor's preface of 1848 (file lines 612-1036) is later material
+    printed in 1848 and is not the 1742 voice
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: The 1742 Irish Catholic catechism as reprinted for Maynooth in 1848, with a clean English side;
+    the editor's preface of 1848 is unsigned and is later material. The Irish side is poor in this OCR.
+    Held ahead of S-14 (Catholic Ireland rows).
+  language: gle-eng

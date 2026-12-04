@@ -34827,3 +34827,179 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt
+  - title: 'The Catechism, or Christian Doctrine (third edition, Dublin 1848)'
+    author: 'Andrew Donlevy'
+    translator: ''
+    year: '1848'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: the Maynooth reprint of the Irish Catholic catechism of 1742, with a clean English side and an unsigned editor''s preface of 1848.'
+    url: https://archive.org/details/TheCatechismOrChristianDoctrine
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848.txt
+  - title: 'The Catechism, or Christian Doctrine / An Teagasg Críosduidhe (first edition, Paris 1742)'
+    author: 'Andrew Donlevy'
+    translator: ''
+    year: '1742'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: an Irish Catholic catechism in Irish and English by the director of the Irish Community at Paris, printed in 1742, with the approbations of the Irish bishops and Sorbonne doctors of 1741-1742.'
+    url: https://archive.org/details/10389994bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742.txt
+  - title: 'Sermons in Irish-Gaelic (with English translation, vocabulary and a memoir of the Bishop)'
+    author: 'James O''Gallagher, ed. Ulick J. Bourke'
+    translator: ''
+    year: '1881'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: seventeen Irish-language sermons of a Catholic bishop of the penal era, first printed in 1736, with a facing English translation.'
+    url: https://archive.org/details/sermonsinirishga00gall
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt
+  - title: 'The Pious Miscellany'
+    author: 'Tadhg Gaelach Ó Súilleabháin (Timothy O''Sullivan), ed. John O''Daly'
+    translator: ''
+    year: '1868'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: the religious verse in Irish of an eighteenth-century Munster poet, known to the people in many printings, collected by John O''Daly.'
+    url: https://archive.org/details/piousmiscellanyo00suoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868.txt
+  - title: 'Memoirs of the Most Rev. Oliver Plunket, Archbishop of Armagh, compiled from original documents'
+    author: 'Patrick Francis Moran'
+    translator: ''
+    year: '1861'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: the life of the Catholic Primate martyred in 1681, with his own letters of 1670-1681 printed among Moran''s documents.'
+    url: https://archive.org/details/bub_gb_ZnB3TADqW8UC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_memoirs-of-oliver-plunket_duffy1861.txt
+  - title: 'Spicilegium Ossoriense, first series (original letters and papers on the Irish Church)'
+    author: 'Patrick Francis Moran'
+    translator: ''
+    year: '1874'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: original letters and papers of the Irish Catholic bishops and clergy, 1537 to 1673; the part from 1650 on is the Cromwellian and Restoration period.'
+    url: https://archive.org/details/spicilegiumossor01mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-v1_1874.txt
+  - title: 'Spicilegium Ossoriense, second series (original letters and papers on the Irish Church)'
+    author: 'Patrick Francis Moran'
+    translator: ''
+    year: '1878'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: original letters and papers of the Irish Catholic bishops, clergy and exiles, 1642 to 1714, covering the Confederation, the Cromwellian period, the reign of James II and the exile.'
+    url: https://archive.org/details/spicilegiumossor02mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-v2_1878.txt
+  - title: 'Spicilegium Ossoriense, third series (original letters and papers on the Irish Church)'
+    author: 'Patrick Francis Moran'
+    translator: ''
+    year: '1884'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: original letters, statutes and papers of the Irish Catholic bishops from 1650 to 1802, with the contemporary account of Archbishop Plunkett''s martyrdom.'
+    url: https://archive.org/details/spicilegiumossor03mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-v3_1884.txt
+  - title: 'Collections on Irish Church History, vol. 1 (the Irish archbishops)'
+    author: 'Laurence F. Renehan, ed. Daniel McCarthy'
+    translator: ''
+    year: '1861'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: Maynooth scholarship of 1861 on the Irish archbishops and the documents of their sees from the Reformation, with those of the period after 1650.'
+    url: https://archive.org/details/a606004801reneuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: renehan_collections-on-irish-church-history-v1_mccarthy1861.txt
+  - title: 'Collections on Irish Church History, vol. 2 (the Irish bishops, Parts I and II)'
+    author: 'Laurence F. Renehan, ed. Daniel McCarthy'
+    translator: ''
+    year: '1874'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: Maynooth scholarship of 1873-1874 on the Catholic bishops of Ferns and Limerick from 1600, including those of the period after 1650.'
+    url: https://archive.org/details/CollectionsOnIrishChurchHistoryV2
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: renehan_collections-on-irish-church-history-v2_mccarthy1874.txt
+  - title: 'The Irish Priests in the Penal Times (1660-1760)'
+    author: 'William P. Burke'
+    translator: ''
+    year: '1914'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: the state papers on the prosecution of Catholic priests in Ireland, 1660-1760, gathered by a priest-historian.'
+    url: https://archive.org/details/theirishpriestsi00burkuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: burke-william-p_irish-priests-in-the-penal-times_1914.txt
+  - title: 'Maynooth College: its centenary history'
+    author: 'John Healy'
+    translator: ''
+    year: '1899'
+    world: 'catholic-church-long-nineteenth-century (S-14, held ahead of its entry)'
+    why: 'S-14: a bishop''s history of the national seminary, 1795-1895, with its appendices of documents of the Irish Catholic Church in the nineteenth century.'
+    url: https://archive.org/details/maynoothcollege00healuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: healy-john_maynooth-college-centenary-history_1899.txt
+  - title: 'Correspondence of Daniel O''Connell, the Liberator, vol. 1'
+    author: 'Daniel O''Connell, ed. W. J. Fitzpatrick'
+    translator: ''
+    year: '1888'
+    world: 'catholic-church-long-nineteenth-century (S-14, held ahead of its entry)'
+    why: 'S-14: the letters of the leader of Catholic Emancipation, with Fitzpatrick''s linking narrative, to the early 1830s.'
+    url: https://archive.org/details/correspondenceof01oconuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: oconnell-daniel_correspondence-v1_fitzpatrick1888.txt
+  - title: 'Correspondence of Daniel O''Connell, the Liberator, vol. 2'
+    author: 'Daniel O''Connell, ed. W. J. Fitzpatrick'
+    translator: ''
+    year: '1888'
+    world: 'catholic-church-long-nineteenth-century (S-14, held ahead of its entry)'
+    why: 'S-14: the letters of the leader of Catholic Emancipation, with Fitzpatrick''s linking narrative, to O''Connell''s death in 1847.'
+    url: https://archive.org/details/correspondenceof02oconuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: oconnell-daniel_correspondence-v2_fitzpatrick1888.txt
+  - title: 'The History of the Great Irish Famine of 1847 (third edition)'
+    author: 'John O''Rourke'
+    translator: ''
+    year: '1902'
+    world: 'catholic-church-long-nineteenth-century (S-14, held ahead of its entry)'
+    why: 'S-14: a Catholic priest''s own history of the Famine, with the reports and letters he gathered, in its third edition of 1902.'
+    url: https://archive.org/details/historyofgreatir00orou
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902.txt
+  - title: 'An Teagasg Críosdaidhe a ngaoidhilg (Irish catechism, 1748)'
+    author: 'not named in the text (the host record gives James Pulleine, D.D., unverified)'
+    translator: ''
+    year: '1748'
+    world: 'catholic-church-ancien-regime (S-14, held ahead of its entry)'
+    why: 'S-14: a short Irish-language Catholic catechism of the penal period, with a preface to the reader on the state of the country.'
+    url: https://archive.org/details/bim_eighteenth-century_an-teagasg-criosdaidhe-a_pulleine-james-d-d_1748
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt
