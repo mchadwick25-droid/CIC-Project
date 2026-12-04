@@ -181,7 +181,7 @@ works:
 - row_id: schweitzer_von-reimarus-zu-wrede-deu_mohr1906--von-reimarus-zu-wrede-eine-geschichte-der-leben-jesu
   work: 'Von Reimarus zu Wrede. Eine Geschichte der Leben-Jesu-Forschung (Tübingen: Mohr 1906)'
   author: schweitzer
-  locus: from file line 596 (host 584, I. Das Problem) to file line 23984 (the last line of
+  locus: from file line 596 (host 584, I. Das Problem) to file line 23995 (the last line of
     Anhang II, before the library stamp and the publisher's list); Vorwort at file line 208,
     Inhaltsangabe at file line 288
   role: context

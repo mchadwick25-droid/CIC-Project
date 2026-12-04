@@ -31786,7 +31786,7 @@
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "cranz_history-of-greenland-v2_longman1820.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1820). The archive.org record gives no rights field and no licence. The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found); the only years from 1931 on in the text are page numbers and a count (\"1936\" at host line 1997 is a page number, \"2000 souls\" at host line 888), and the 2016 in the digitization banners (host lines 21-23 and 16330-16332)."
+          "rights": "Public Domain (pd-us-by-date: published 1820). The archive.org record gives no rights field and no licence. The scan prints no copyright line (searched for \"copyright\", \"reproduction\", \"rights reserved\"; none found); the only years from 1931 on in the text are page numbers and a count (\"1936\" at host line 1997 is the running-head year, an OCR misreading of 1736, \"2000 souls\" at host line 888), and the 2016 in the digitization banners (host lines 21-23 and 16330-16332)."
         },
         {
           "work": "The Ancient and Modern History of the Brethren (Brüder-Historie, 1771; English 1780)",
@@ -33454,7 +33454,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1875). The archive.org record carries no rights, licence or copyright-status field. The volume prints no copyright or 'all rights reserved' line, and the host text holds no year after 1931."
+          "rights": "Public Domain (pd-us-by-date: published 1875). The archive.org record carries no rights, licence or copyright-status field. The volume prints no copyright or 'all rights reserved' line, and the only strings in the host text that look like years after 1931 are the archive.org digitization line ('in 2009', host line 113) and sums of money ('2000p.', host lines 23611 and 24592), not dates of the text."
         },
         {
           "work": "History of Protestant Nonconformity in Wales, 2nd ed.: chapters V to VII (1735-1882)",
@@ -38897,7 +38897,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date (Mark's rule of 2026-12-04). The scan prints no copyright line."
+          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date. The scan prints no copyright line."
         },
         {
           "work": "Butler, Additions to the Historical Memoirs, vol. IV (1821)",
@@ -38905,7 +38905,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v4_1821.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date (Mark's rule of 2026-12-04). The scan prints no copyright line."
+          "rights": "Public Domain (pd-us-by-date: published 1821). The record carries the licence URL http://creativecommons.org/licenses/publicdomain/ (a public-domain dedication, added by the uploader); it restricts nothing, and the text is in any case open on its date. The scan prints no copyright line."
         },
         {
           "work": "Butler, Historical Memoirs of the English, Irish and Scottish Catholics, vol. I (2nd ed. 1819)",
