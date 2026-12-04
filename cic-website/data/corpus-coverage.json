@@ -14593,6 +14593,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "景教流行中國碑頌并序 (781), as printed in 唐景教碑頌正詮 (Shanghai, 1878)",
+          "author": "dias-manuel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+          "rights": "Public Domain (pd-us-by-date: the words kept were written in 781, 1625 and 1641, and the edition transcribed was cut in 1878). The Wikisource page marks the work public domain worldwide (its banner, removed here, says the author died more than 100 years ago and the work was published before 1 January 1931). The transcription is a work of the site's volunteers and adds no rights of its own to a text open by date."
+        },
+        {
           "work": "La stèle chrétienne de Si-Ngan-fou (Chang-hai, 1895-1902)",
           "author": "havret-henri",
           "role": "context",
@@ -26780,12 +26788,28 @@
           "rights": "Public Domain (pd-us-by-date: published about 1652, inferred as above, and in any case before 1931 because the latest date in the text is 1652). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark), contributor Biblioteca de la Universidad de Sevilla; no possible-copyright-status is recorded. Searched the whole text for copyright, reproduction and microfilm notices (none; only the library stamp \"UNIVERSIDAD DE SEVILLA\" at the very end) and for any year from 1931 to 2029 (none), and read the last 80 lines (the end of a leaf and the stamp, no notice)."
         },
         {
+          "work": "Do principio e origem dos indios do Brazil (Rio de Janeiro, 1881)",
+          "author": "cardim-fernao",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881, read on the title page at host line 29). The PDF ends with the Brasiliana Digital page 'ORIENTAÇÕES PARA O USO', which says that use of the work is only for non-commercial purposes (the library says its books, texts and images are public domain but forbids commercial use of its images), asks for credit to the author, to Brasiliana Digital and to the original collection, asks that the content not be republished on the internet without its express permission, and asks that any rights problem be reported to brasiliana@usp.br. This notice is stripped. Before setting it aside the Library looked for another scan: archive.org (title, creator and subject searches for Cardim, 'principio e origem dos indios' and 'tratados da terra e gente', which find no copy of either edition), Google Books (its API refused for quota) and HathiTrust (HTTP 403 to this client) found none. So the text is brought in on its date under Mark's rule of December 2026 (a text published before 1932 is open on its date), with the library's notice stripped; a website's restriction does not override United States copyright law, and is set aside only as a last resort. A search of the kept text for years 1931-2029 finds none (the two hits, '1998' and '1971', stand in the stripped notice)."
+        },
+        {
           "work": "Narrativa epistolar de uma viagem e missão jesuitica, 1583-1590 (Lisbon, 1847, the record's year)",
           "author": "cardim-fernao",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt",
           "rights": "Public Domain (pd-us-by-date: published 1847, the record's year). The archive.org record gives rights 'domaine public' and licenceurl http://creativecommons.org/publicdomain/mark/1.0/. The last 80 lines (OCR of a manuscript facsimile) and a grep for copyright, reproduction, microfilm and library wording found no notice, and the grep for years 1931-2029 found none."
+        },
+        {
+          "work": "Tratados da terra e gente do Brasil (Rio de Janeiro, 1925)",
+          "author": "cardim-fernao",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1925, read on the title page at host line 13 and in the colophon at host line 14343). Every part of the book, the editors' introductions and notes included, was printed in 1925. The PDF ends with the Brasiliana Digital page 'ORIENTAÇÕES PARA O USO', which says that use of the work is only for non-commercial purposes (the library says its books, texts and images are public domain but forbids commercial use of its images), asks for credit to the author, to Brasiliana Digital and to the original collection, asks that the content not be republished on the internet without its express permission, and asks that any rights problem be reported to brasiliana@usp.br. This notice is stripped. Before setting it aside the Library looked for another scan: archive.org (title, creator and subject searches for Cardim, 'principio e origem dos indios' and 'tratados da terra e gente', which find no copy of either edition), Google Books (its API refused for quota) and HathiTrust (HTTP 403 to this client) found none. So the text is brought in on its date under Mark's rule of December 2026 (a text published before 1932 is open on its date), with the library's notice stripped; a website's restriction does not override United States copyright law, and is set aside only as a last resort. A search of the kept text for years 1931-2029 finds only a page reference, '(pag. 2011)' at host line 6714 (the hits '1998' and '1971' stand in the stripped notice)."
         },
         {
           "work": "Unpublished Documents relating to the English Martyrs, Vol. I, 1584-1603: the Jesuit-written documents (letters of Weston, Walpole, Southwell and other Jesuits of the English mission)",
@@ -27596,6 +27620,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "A Treatise of Brasill, written by a Portugall which had long lived there (Purchas his Pilgrimes, XVI, 1906)",
+          "author": "purchas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "purchas_hakluytus-posthumus-pilgrimes-v16_1906.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1906, read on the title leaf at host line 79). The archive.org record gives no license. The library's stamps are left in place (below). A search for years 1931-2029 finds only '2000' as a sum or tonnage (host lines 1292, 2142 and 31033); no copyright or reproduction notice is in the text."
+        },
+        {
           "work": "The Jesuit China mission in English: Purchas's 1625 abridgement of Trigault's De Christiana expeditione (from Ricci) and Pantoja's letter from Peking of 1602 (Chapters V to VIII)",
           "author": "purchas",
           "role": "context",
@@ -27714,6 +27746,14 @@
           "confidence": "provisional",
           "source_file": "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
           "rights": "Public Domain (published 1694, more than 95 years before 2026; public domain by date)"
+        },
+        {
+          "work": "Historia Provinciae Paraquariae Societatis Iesu (Liège, 1673)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1673, read on the title page at host line 136 and in the colophon at host line 50257). The archive.org record carries the Public Domain Mark. A search for years 1931-2029 finds none; no copyright or reproduction notice is in the text."
         },
         {
           "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo I (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
@@ -28083,6 +28123,14 @@
           "rights": "Public Domain (published 1883, public domain by date under the project's 95-year rule; Project Gutenberg's own explicit public-domain-in-the-United-States declaration for eBook #46803; the archive.org scan of the 1883 edition, item diaryrichardcoc00unkngoog, is a separate witness)"
         },
         {
+          "work": "破提宇子 (Ha Daiusu, 1620; print of 1869)",
+          "author": "fabian-fucan",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869.txt",
+          "rights": "Public Domain (pd-us-by-date: written 1620; the print transcribed is of 1869 by its Commons record). The Wikisource page is marked PD-old; its banner is removed here. The same site holds a second transcription, '破提宇子 (吉利支丹史料)', made from a printing of 1935 (Commons file 'Hadaiusu(Kirishitan shiryō).pdf', dated 1935-07-20, NDL pid 1052534): it is not taken, because nothing printed in 1932 or later comes in and this print of 1869 serves."
+        },
+        {
           "work": "Monumenta Xaveriana, Tomus I: Xavier's letters and other writings",
           "author": "francis-xavier",
           "role": "context",
@@ -28115,6 +28163,14 @@
           "rights": "Public Domain (published 1870, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT; Google Books public-domain notice at the head of the scan)"
         },
         {
+          "work": "Histoire de la religion chrétienne au Japon, première partie (Paris, 1869)",
+          "author": "pages",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "pages_histoire-religion-chretienne-japon-fra_1869.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1869 by the record, after 1867 by the title page). The archive.org record gives no license. The Internet Archive's scanning lines (host lines 10-15) are stripped as a host addition; the Princeton Theological Seminary stamps are left in place (below). A search of the kept text for years 1931-2029 finds none."
+        },
+        {
           "work": "Memorials of the Empire of Japon: 'The Kingdome of Japonia' (Elizabethan description) and the Letters of William Adams, 1611-1617",
           "author": "rundall",
           "role": "context",
@@ -28135,6 +28191,22 @@
           "confidence": "provisional",
           "source_file": "chinese-repository_v19-no3-march-1850-paul-su-apology.txt",
           "rights": "Public Domain (pd-us-by-date: published 1850); the archive.org record carries no rights field, so the imprint date is the basis; the host record's date of 1832 is the series' first year, and its volume field says v.19, no.3 (Mar. 1850)"
+        },
+        {
+          "work": "李之藻, 讀景教碑書後 (1625), in 唐景教碑頌正詮 (Shanghai, 1878)",
+          "author": "dias-manuel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+          "rights": "Public Domain (pd-us-by-date: the words kept were written in 781, 1625 and 1641, and the edition transcribed was cut in 1878). The Wikisource page marks the work public domain worldwide (its banner, removed here, says the author died more than 100 years ago and the work was published before 1 January 1931). The transcription is a work of the site's volunteers and adds no rights of its own to a text open by date."
+        },
+        {
+          "work": "陽瑪諾 (Manuel Dias), 唐景教碑頌正詮 (1641; Shanghai re-cut, 1878)",
+          "author": "dias-manuel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+          "rights": "Public Domain (pd-us-by-date: the words kept were written in 781, 1625 and 1641, and the edition transcribed was cut in 1878). The Wikisource page marks the work public domain worldwide (its banner, removed here, says the author died more than 100 years ago and the work was published before 1 January 1931). The transcription is a work of the site's volunteers and adds no rights of its own to a text open by date."
         },
         {
           "work": "China monumentis ... illustrata (Amsterdam, 1667, Latin)",
@@ -28207,6 +28279,14 @@
           "rights": "Public Domain (pd-us-by-date: a printed Spanish book of the seventeenth century; the archive.org record gives 1630 and the text names the year 1630 in words)"
         },
         {
+          "work": "Rig Veda Americanus (1890), the hymns in Nahuatl with their gloss",
+          "author": "brinton-daniel-g",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890, read on the keyed title page at host line 64). The text is Project Gutenberg's transcription of the 1890 edition (eBook #14993, released 9 February 2005); a transcription adds no rights of its own to a text open by date. Project Gutenberg's header and license, its own additions, are stripped. The two years after 1930 in the host file ('2005' and '2001') stand in the stripped lines."
+        },
+        {
           "work": "Vida, virtudes y milagros de Francisco Solano (Madrid, 1643, the record's year)",
           "author": "cordova-salinas-diego-de",
           "role": "tradition",
@@ -28221,6 +28301,14 @@
           "confidence": "needs-ruling",
           "source_file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
           "rights": "Public Domain (pd-us-by-date: published 1918, host line 43 and the colophon). The archive.org record gives no possible-copyright-status and no licence. The Riva Agüero 'Elogio' and Urteaga's notes were printed in this 1918 book and are public domain by the same date. Searched the whole text for 'copyright', 'reproduc', 'Digitized' and 'Princeton' and for years 1931-2029: the only hits are '2014' in the removed Internet Archive notice (host line 47) and '2004' in a Princeton library date stamp (host line 110), which stays as a host stamp; no year of 1931 or later is printed in the book"
+        },
+        {
+          "work": "Primera parte de los Commentarios reales (Lisboa, 1609)",
+          "author": "garcilaso-de-la-vega",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1609, read on the title page at host line 144). The archive.org record gives no license. A search for years 1931-2029 finds none; no copyright or reproduction notice is in the text."
         },
         {
           "work": "Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)",
@@ -28373,6 +28461,22 @@
           "confidence": "provisional",
           "source_file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt",
           "rights": "Public Domain (pd-us-by-date: published 1830); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Altmexikanische Studien II (Berlin, 1899): the Sahagún chapters in Nahuatl with German",
+          "author": "seler-eduard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "seler-eduard_altmexikanische-studien-ii-deu-nah_berlin1899.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899, read on the title leaf at host lines 40 and 92). The archive.org record gives no license. The Internet Archive's scanning lines (host lines 45-51: 'Digitized by the Internet Archive in 2015' and the item's address) are stripped as a host addition; the publisher's label of 1902 or later names the firm only. A search of the kept text for years 1931-2029 finds none."
+        },
+        {
+          "work": "Ein Kapitel aus dem Geschichtswerk des P. Sahagun, in Seler, Altmexikanische Studien (Berlin, 1890)",
+          "author": "seler-eduard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "seler-eduard_altmexikanische-studien-deu-nah_berlin1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890, read on the title leaf at host line 27). The archive.org record's rights field reads 'Domaine public' (the Bibliothèque Sainte-Geneviève's upload). A search for years 1931-2029 finds none; no copyright or reproduction notice is in the text."
         },
         {
           "work": "Vitoria, De Indis and De iure belli relectiones (1539), Latin and English",
@@ -47946,6 +48050,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1836, the date on the title block, host line 46). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The transcription carries only Project Gutenberg's trademark licence, which is among the removed lines. I grepped the whole host file for copyright and reproduction notices and for years 1931 to 2029: the only hits are in the removed Gutenberg header and licence (2001, 2004); the body has none"
         },
         {
+          "work": "Organización social de las doctrinas guaraníes, tomo II (Barcelona, 1913), doc. 64: the San Luis memorial of 1768 in Spanish",
+          "author": "hernandez-pablo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913, read on the title page at host line 50). The archive.org record states possible-copyright-status NOT_IN_COPYRIGHT. The 'ES PROPIEDAD' line (host line 26) is the 1913 publisher's own claim, now expired. A search for years 1931-2029 finds only '2000' as a sum (host line 3331); no reproduction notice is in the text."
+        },
+        {
           "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 36: Lower Canada, Abenakis: 1650-1651",
           "author": "jesuit-relations",
           "role": "tradition",
@@ -48272,6 +48384,14 @@
           "confidence": "provisional",
           "source_file": "muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt",
           "rights": "Public Domain (pd-us-by-date: published 1743); the archive.org record carries the Public Domain Mark"
+        },
+        {
+          "work": "Memorial of the cabildo of San Luis, 28 February 1768, in Guaraní (Parish, Buenos Ayres, 1839, appendix no. 5)",
+          "author": "parish-woodbine",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1839, read on the title page at host line 189). The archive.org record says 'The Library of Congress is unaware of any copyright restrictions for this item.' A search for years 1931-2029 finds only figures in tables and quantities ('1962' at host line 2390, '2000' at 12326, 12784, 14065 and 16738); no copyright or reproduction notice is in the text."
         },
         {
           "work": "Pelleprat, Relation des missions des PP. de la Compagnie de Jésus dans les Isles et la terre ferme de l'Amérique (Paris, 1655)",
