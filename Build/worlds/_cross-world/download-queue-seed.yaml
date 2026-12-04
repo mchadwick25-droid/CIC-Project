@@ -33650,3 +33650,135 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: fowell-dibdin_welsh-disestablishment-bill_1912.txt
+  - title: 'Proceedings and Debates of the General Assembly of the Free Church of Scotland, 1843'
+    author: 'Free Church of Scotland, General Assembly'
+    translator: ''
+    year: '1843'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Free Assembly''s own report of the Disruption meetings, with the Protest of 18 May 1843, the Act of Separation, and the Residuary Assembly''s answer.'
+    url: https://archive.org/details/proceedingsdebat1843free
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: free-church-of-scotland_proceedings-and-debates-of-the-general-assembly_1843.txt
+  - title: 'Proceedings and Debates of the General Assembly of the Free Church of Scotland, May 1867'
+    author: 'Free Church of Scotland, General Assembly'
+    translator: ''
+    year: '1867'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Free Church''s own report of its Assembly of May 1867, with the full debate and divisions on union with other Presbyterian churches.'
+    url: https://archive.org/details/proceedingsdebat1867free
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: free-church-of-scotland_proceedings-and-debates-of-the-general-assembly_1867.txt
+  - title: 'The Subordinate Standards, and other Authoritative Documents of the Free Church of Scotland'
+    author: 'Free Church of Scotland, General Assembly'
+    translator: ''
+    year: 'c1867'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Free Church''s authorised book of standards, with the Claim of Right of 1842, the Protest of 1843 and the Act of Separation in their official text.'
+    url: https://archive.org/details/subordinatestand00unknuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: free-church-of-scotland_subordinate-standards-and-authoritative-documents_johnstone-hunter-c1867.txt
+  - title: 'Proceedings of the Free Church General Assembly, United Presbyterian Synod, and General Assembly of the United Free Church of Scotland, October-November 1900'
+    author: 'United Free Church of Scotland (ed. Thomas Crerar)'
+    translator: ''
+    year: '1900'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the printed record of the three assemblies that made the 1900 union, with the Uniting Act and the minority protest of the Free Church ministers who did not join.'
+    url: https://archive.org/details/proceedingsoffre00unit
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: united-free-church-of-scotland_proceedings-of-the-union-assemblies_crerar1900.txt
+  - title: 'Annals of the Disruption; with Extracts from the Narratives of Ministers who left the Scottish Establishment in 1843'
+    author: 'Thomas Brown'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the ministers'' own narratives of 1843, collected from the 1845 committee''s papers and printed in 1884, with the day of 18 May 1843 in chapter IX.'
+    url: https://archive.org/details/annalsofdisrupti1884brow
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: brown-thomas_annals-of-the-disruption_macniven-wallace1884.txt
+  - title: 'The Church of Scotland, Past and Present, vol. III (Book IV, from the Revolution to the present time)'
+    author: 'R. H. Story (ed.); Book IV by T. B. W. Niven'
+    translator: ''
+    year: '1890'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Established Church''s own account of the Revolution settlement to 1890 and of 1843 as a secession, not a ''Disruption''.'
+    url: https://archive.org/details/churchofscotland03stor
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: story-r-h_church-of-scotland-past-and-present-v3_1890.txt
+  - title: 'Memoirs of the Life and Writings of Thomas Chalmers, D.D., LL.D., vol. IV'
+    author: 'William Hanna'
+    translator: ''
+    year: '1852'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Chalmers''s life from 1830s to 1847 by his son-in-law, with the Disruption chapter, the Claim of Rights, the Convocation and the first Free Assembly.'
+    url: https://archive.org/details/memoirsoflifewri04hann
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hanna_memoirs-of-thomas-chalmers-v4_1852.txt
+  - title: 'The Ten Years'' Conflict; being the History of the Disruption of the Church of Scotland, vol. I'
+    author: 'Robert Buchanan'
+    translator: ''
+    year: '1849'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Free Church''s history of the Ten Years'' Conflict, vol. I, chapters I to VIII, the long run up to the Disruption.'
+    url: https://archive.org/details/tenyearsconflict184901buch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: buchanan-robert_ten-years-conflict-v1_1849.txt
+  - title: 'The Ten Years'' Conflict; being the History of the Disruption of the Church of Scotland, vol. II'
+    author: 'Robert Buchanan'
+    translator: ''
+    year: '1849'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Free Church''s history of the Ten Years'' Conflict, vol. II, chapters IX to XV, the final conflict, 18 May 1843 and the Appendix with the Claim of Rights and the Protest.'
+    url: https://archive.org/details/tenyearsconflict184902buch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: buchanan-robert_ten-years-conflict-v2_1849.txt
+  - title: 'The Church History of Scotland, from the Commencement of the Christian Era to the Present Century, vol. I'
+    author: 'John Cunningham'
+    translator: ''
+    year: '1859'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Cunningham''s one-author church history of 1859, vol. I (to 1603), the secondary frame the Free Church era read its own history through.'
+    url: https://archive.org/details/cu31924092464530
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cunningham-john_church-history-of-scotland-v1_1859.txt
+  - title: 'The Church History of Scotland, from the Commencement of the Christian Era to the Present Century, vol. II'
+    author: 'John Cunningham'
+    translator: ''
+    year: '1859'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Cunningham''s one-author church history of 1859, vol. II (1603 to the Veto Act of 1834), the secondary frame the Free Church era read its own history through.'
+    url: https://archive.org/details/cu31924092464548
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cunningham-john_church-history-of-scotland-v2_1859.txt
+  - title: 'The Records of the Commissions of the General Assemblies of the Church of Scotland, 1650-1652'
+    author: 'Church of Scotland, Commission of the General Assembly (ed. James Christie)'
+    translator: ''
+    year: '1909'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Commission''s own minute-register of 1650-52, the Resolutioner and Protester split, edited by the Scottish History Society.'
+    url: https://archive.org/details/recordsofcommiss03chur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
