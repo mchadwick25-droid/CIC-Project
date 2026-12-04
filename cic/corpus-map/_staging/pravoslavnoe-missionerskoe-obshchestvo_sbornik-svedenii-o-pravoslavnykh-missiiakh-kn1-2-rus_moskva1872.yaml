@@ -1,0 +1,13 @@
+source_file: pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872.txt
+assignments:
+- row_id: pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872--orthodox-missionary-society-sbornik-svedenii-o-pravoslavnykh-missiiakh-knizhki-1-2-1872
+  work: Orthodox Missionary Society, Sbornik svedenii o pravoslavnykh missiiakh, knizhki 1-2 (1872)
+  author: pravoslavnoe-missionerskoe-obshchestvo
+  locus: whole file
+  atlas_ids:
+  - russian-church-synodal-century
+  role: tradition
+  confidence: needs-ruling
+  note: The Society's own mission reports, Irkutsk, Transbaikal, Altai, Tobolsk and Chukotka, books
+    1 and 2 in one file. It sits on the nearest entry because S-118 is not on the tree. OCR fair to
+    poor. Held for S-118.

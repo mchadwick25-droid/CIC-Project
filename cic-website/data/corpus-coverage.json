@@ -23634,6 +23634,30 @@
           "rights": "Public Domain (published 1877; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Andrewes, Ninety-six Sermons v1 (1841)",
+          "author": "andrewes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "andrewes_ninety-six-sermons-v1_lact1841.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1841, read on the title page at host line 69); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Andrewes, Preces Privatae Gr/Lat (1848)",
+          "author": "andrewes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "andrewes_preces-privatae-grc-lat_pickering1848.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1848, read on the title page at host line 53); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Andrewes, Preces Privatae, tr. Brightman (1903)",
+          "author": "andrewes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "andrewes_preces-privatae_brightman1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host line 29); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Kerkeraads-protocollen der Hollandsche Gemeente te Londen, 1569-1571",
           "author": "austin-friars",
           "role": "context",
@@ -23842,6 +23866,38 @@
           "rights": "Public Domain (published 1846, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Dodds, Pilgrimage of Grace vol. 1 (1915)",
+          "author": "dodds",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1915, read on the title-page image n6); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
+        },
+        {
+          "work": "Dodds, Pilgrimage of Grace vol. 2 (1915)",
+          "author": "dodds",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1915, read on the title-page image n8); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
+        },
+        {
+          "work": "Donne, Devotions upon Emergent Occasions (1923)",
+          "author": "donne",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "donne_devotions-upon-emergent-occasions_sparrow1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page at host line 68); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "English Historical Review vol. 5, with Aske's narrative and examination (1890)",
+          "author": "english-historical-review",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890, read on the title page at host line 27); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
+        },
+        {
           "work": "Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)",
           "author": "erasmus",
           "role": "tradition",
@@ -24034,6 +24090,14 @@
           "rights": "Public Domain (published 1844, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Laud, Works vol. 3 (1853)",
+          "author": "laud",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1853, read on the title page at host line 56); the archive.org record carries no rights field."
+        },
+        {
           "work": "William Morgan, Latin dedication of the Welsh Bible to Elizabeth (1588), in Llewelyn's appendix",
           "author": "llewelyn",
           "role": "tradition",
@@ -24162,6 +24226,14 @@
           "rights": "Public Domain (published 1824; public domain by date; host possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Taylor, Rule and Exercises of Holy Living (1847)",
+          "author": "taylor-jeremy",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847, read on the title page at host line 38); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Tyndale's doctrinal treatises: A Pathway into the Holy Scripture (1525-32), The Parable of the Wicked Mammon (1527), The Obedience of a Christian Man (1527-8), A Brief Declaration of the Sacraments (1536)",
           "author": "tyndale",
           "role": "antecedent",
@@ -24250,6 +24322,14 @@
           "rights": "Public Domain (published 1579; public domain by date)"
         },
         {
+          "work": "Wright, Three Chapters of Letters on the Suppression of Monasteries (1843)",
+          "author": "wright-thomas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1843, read on the title page at host line 32); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
+        },
+        {
           "work": "Epistolae Tigurinae: the Latin originals of the first-series Zurich Letters",
           "author": "zurich-letters",
           "role": "tradition",
@@ -24278,6 +24358,14 @@
           "confidence": "needs-ruling",
           "source_file": "adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt",
           "rights": "Public Domain (pd-us-by-date: published 1866, read on the title page at host line 70); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Baillie, Letters and Journals v1 (1841)",
+          "author": "baillie",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "baillie_letters-and-journals-v1_bannatyne1841.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1841, read on the title page at host line 103); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Blair, Autobiography, with the Irish years at Bangor",
@@ -24320,12 +24408,28 @@
           "rights": "Public Domain (pd-us-by-date: published 1843); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Church of Scotland, Scottish Liturgy 1637, ed. Cooper (1904)",
+          "author": "church-of-scotland",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904, read on the title page at host line 81); the archive.org record carries no rights field."
+        },
+        {
           "work": "The Records of the Commissions of the General Assemblies of the Church of Scotland holden in Edinburgh in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652 (Scottish History Society, vol. LVIII, 1909)",
           "author": "church-of-scotland",
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt",
           "rights": "Public Domain (pd-us-by-date: published 1909). The archive.org record carries no possible-copyright-status or licence field. The book prints no copyright or 'all rights reserved' line in the OCR. The only later marks in the scan are library traces (a Massachusetts Historical Society bequest plate at host lines 1-17; a Boston College stamp and the Bapst Library label, host lines 68-72 and 37030-37033), with no year after 1931; the number '02167' at host line 37033 is a postal code, not a date."
+        },
+        {
+          "work": "Gordon, History of Scots Affairs v1 (1841)",
+          "author": "gordon-james",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gordon-james_history-of-scots-affairs-v1_spalding1841.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1841, read on the title page at host line 48); the archive.org record carries no rights field."
         },
         {
           "work": "A Directory for the Public Worship of God, agreed upon by the Assembly of Divines at Westminster (1645), with the Scottish Act of Assembly adopting it",
@@ -24470,6 +24574,14 @@
           "confidence": "needs-ruling",
           "source_file": "reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt",
           "rights": "Public Domain (pd-us-by-date: published 1867). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Rothes, Relation of Proceedings (1830)",
+          "author": "rothes",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1830, read on the title page at host line 169); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of his Life and Biographical Notices of his Correspondents",
@@ -24842,6 +24954,14 @@
           "confidence": "assigned",
           "source_file": "allen-william_true-sincere-and-modest-defence-v2_1914.txt",
           "rights": "Public Domain (published 1914, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Allen, Admonition to the Nobility and People of England (1588)",
+          "author": "allen-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1588, read on the title page at host line 30); the archive.org record carries no rights field."
         },
         {
           "work": "An Ancient Editor's Note Book (nineteen chapters on the penal laws, the prisons, the martyrdoms and the devotion of Catholics, compiled by an unnamed Elizabethan Catholic)",
@@ -27482,6 +27602,14 @@
           "confidence": "assigned",
           "source_file": "purchas_hakluytus-posthumus-pilgrimes-v12_1906.txt",
           "rights": "Public Domain (published 1906, more than 95 years ago; the archive.org item carries no copyright-status field; the Purchas text itself is of 1625)"
+        },
+        {
+          "work": "Ribadeneira, Confessiones, Epistolae, t. 2 (1923)",
+          "author": "ribadeneira",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923, read on the title-page image, the OCR at host line 42 being garbled; the approvals of December 1922 are at host lines 52 and 67); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Vita Ignatii Loiolae, Societatis Iesu Fundatoris",
@@ -30565,6 +30693,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1923, read on the title page at host line 191 (OCR \"19^3\"), with the imprimatur of 1921 at host line 212); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
+          "work": "Bridgett, Life and Writings of Sir Thomas More (1891)",
+          "author": "bridgett",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "bridgett_life-and-writings-of-sir-thomas-more_1891.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1891, read on the title page at host line 104); the archive.org record carries no rights field."
+        },
+        {
           "work": "Bullarium Romanum, tome XV (1629-1654)",
           "author": "bullarium-romanum",
           "role": "context",
@@ -30877,6 +31013,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host line 56); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
+          "work": "Fisher, English Works Part I (1876)",
+          "author": "fisher-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "fisher-john_english-works-pt1_mayor-eets1876.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1876, read on the title page at host line 142); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Fonseca, Iusta expulsion de los moriscos (1612)",
+          "author": "fonseca-damian",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1612, read on the title page at host line 100); the archive.org record carries the Public Domain Mark (licenseurl creativecommons.org/publicdomain/mark/1.0/)."
+        },
+        {
           "work": "Annals of the Four Masters, 1501-1588",
           "author": "four-masters",
           "role": "tradition",
@@ -31133,6 +31285,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1877, read on the title page at host line 130); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/ and has the rights field \"domaine public\"."
         },
         {
+          "work": "Janer, Condicion social de los moriscos de Espana (1857)",
+          "author": "janer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1857, read on the title page at host line 77); the archive.org record carries no rights field."
+        },
+        {
           "work": "Epistola ad virum nobilem D. Scipionem, patricium Venetum, de Concilio Tridentino (1562)",
           "author": "jewel",
           "role": "tradition",
@@ -31269,6 +31429,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Lea, Moriscos of Spain (1901)",
+          "author": "lea",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "lea_moriscos-of-spain_1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1901, read on the title page at host line 94); the archive.org record carries possible-copyright-status \"The Library of Congress is unaware of any copyright restrictions for this item.\""
+        },
+        {
           "work": "Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe",
           "author": "luis-de-granada",
           "role": "tradition",
@@ -31349,6 +31517,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1880 on the record's date, and in any case printed before 1883). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The title leaf prints \"(Con licencia de la Autoridad eclesiástica)\", an ecclesiastical printing licence and not a copyright notice. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\", \"propiedad literaria\", \"reservados\"; the hits are body words), and no year from 1931 on appears anywhere in the text."
         },
         {
+          "work": "Micanzio, Life of the most learned Father Paul (1651)",
+          "author": "micanzio",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "micanzio_life-of-the-most-learned-father-paul_moseley1651.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1651, read on the title page at host line 242); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Micanzio, Vita del Padre Paolo (1646)",
+          "author": "micanzio",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "micanzio_vita-del-padre-paolo-ita_leida1646.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1646, read on the title page image); the archive.org record carries the Public Domain Mark (licenseurl creativecommons.org/publicdomain/mark/1.0/)."
+        },
+        {
           "work": "Spicilegium Ossoriense, documents before 1650",
           "author": "moran",
           "role": "tradition",
@@ -31371,6 +31555,14 @@
           "confidence": "needs-ruling",
           "source_file": "moran_spicilegium-ossoriense-v3_1884.txt",
           "rights": "Public Domain (pd-us-by-date: published 1884). The archive.org record carries no rights field and no licence. The book prints no copyright line."
+        },
+        {
+          "work": "More, Dialogue of Comfort against Tribulation (1847)",
+          "author": "more-thomas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "more-thomas_dialogue-of-comfort-against-tribulation_dolman1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847, read on the title page at host line 28); the archive.org record carries possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
         },
         {
           "work": "Ochino, Sermons, English by Argentyne (1548)",
@@ -31645,12 +31837,36 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Roper, Life of Sir Thomas More (1822)",
+          "author": "roper-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "roper-william_life-of-sir-thomas-more_singer1822.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1822, read on the title-page image n5); the archive.org record carries no rights field."
+        },
+        {
           "work": "Epistolae P. Alphonsi Salmeronis, tomus primus (1536-1565)",
           "author": "salmeron",
           "role": "context",
           "confidence": "provisional",
           "source_file": "salmeron_epistolae-v2-lat_1906.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Sarpi, Historia particolare (1624)",
+          "author": "sarpi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1624, read on the title page image; OCR at host line 52); the archive.org record carries the Public Domain Mark (licenseurl creativecommons.org/publicdomain/mark/1.0/)."
+        },
+        {
+          "work": "Sarpi, History of the Quarrels of Pope Paul V (1626)",
+          "author": "sarpi",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1626, read on the title page at host line 58); the archive.org record carries no rights field."
         },
         {
           "work": "The History of the Council of Trent",
@@ -31851,6 +32067,14 @@
           "confidence": "provisional",
           "source_file": "valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586.txt",
           "rights": "Public Domain (published 1586; public domain by date; host licence Public Domain Mark 1.0)"
+        },
+        {
+          "work": "Raccolta degli scritti, Interdict, part 1 (1607)",
+          "author": "venetian-interdict",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1607, on the handwritten date and the host record; on the printed numeral read literally it would be earlier still); the archive.org record's rights field reads \"Domena publiczna (public domain)\"."
         },
         {
           "work": "Vincent de Paul, conferences to the Daughters of Charity (1634-1654)",
@@ -34651,6 +34875,14 @@
           "rights": "Public Domain (published 1798, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
         },
         {
+          "work": "Methodist Magazine, The Methodist Magazine for 1798 (1798)",
+          "author": "methodist-magazine",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "methodist-magazine_volume-for-1798-with-memoirs-of-boston-king_whitfield1798.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1798, read on the title page at host lines 37 and 81); the archive.org record carries no rights field."
+        },
+        {
           "work": "The Lives of Early Methodist Preachers, vol. I: the preachers' own narratives",
           "author": "methodist-preachers",
           "role": "tradition",
@@ -36893,6 +37125,14 @@
           "rights": "Public Domain (published 1793, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Paschal (ed.), North Carolina Historical Review 7:3 with Morgan Edwards' Materials (1930)",
+          "author": "north-carolina-historical-review",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt",
+          "rights": "Public Domain (pd-us-by-date: a periodical issue published in 1930, read at the masthead at host line 11); the archive.org record carries no rights field."
+        },
+        {
           "work": "The Baptist Annual Register, 1790-1793: association letters, church lists, the Baptist Missionary Society papers",
           "author": "rippon",
           "role": "tradition",
@@ -36907,6 +37147,14 @@
           "confidence": "needs-ruling",
           "source_file": "saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt",
           "rights": "Public Domain (pd-us-by-date: published 1902); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Semple, History of the Rise and Progress of the Baptists in Virginia (1810)",
+          "author": "semple",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1810, read on the title page at host line 183); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
         },
         {
           "work": "Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations and Confirmations (1610-1612)",
@@ -37871,6 +38119,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1922)."
         },
         {
+          "work": "Hachard, Relation du voyage des dames religieuses Ursulines (1872)",
+          "author": "hachard",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1872, read at the colophon at host line 6169 and on the title page image; the title page year is garbled in the OCR at line 46); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
+        },
+        {
           "work": "Allwydd neu agoriad (Welsh Catholic devotional book, 1670)",
           "author": "hughes-john-1615-1686",
           "role": "tradition",
@@ -37957,6 +38213,14 @@
           "confidence": "provisional",
           "source_file": "louis-xvi-france_edit-concernant-les-non-catholiques-fra_1788.txt",
           "rights": "Public Domain (published 1788, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Margry, Decouvertes et etablissements des Francais, part 4 (1880)",
+          "author": "margry",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "margry_decouvertes-et-etablissements-pt4-fra_1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880, read on the title page at host line 45); the archive.org record carries no rights field."
         },
         {
           "work": "Histoire des religieuses carmélites de Compiègne (posthumous, 1836)",
@@ -38253,6 +38517,22 @@
           "confidence": "provisional",
           "source_file": "soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt",
           "rights": "Public Domain (pd-us-by-date: published 1758); the archive.org record carries the Public Domain Mark"
+        },
+        {
+          "work": "Tranchepain, Account of the voyage of the first Ursulines (1887)",
+          "author": "tranchepain",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887.txt",
+          "rights": "Public Domain (pd-us-by-date: the translation is dated 1887 by the archive.org record, and its own note gives January 1877 for the magazine printing, both well before the US date line); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Tranchepain, Relation du voyage des premieres Ursulines (1859)",
+          "author": "tranchepain",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859, read on the title page at host line 32); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT and no rights field."
         },
         {
           "work": "Les Ursulines de Québec, tome 1 (1863)",
@@ -41733,6 +42013,30 @@
           "rights": "Public Domain (pd-us-by-date: published 1851)."
         },
         {
+          "work": "Bosco, Life of Dominic Savio (1915)",
+          "author": "bosco",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bosco_life-of-dominic-savio_salesian-press1915.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1915, read on the title page at host line 88); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Bosco, Storia ecclesiastica (1872)",
+          "author": "bosco",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bosco_storia-ecclesiastica-ad-uso-della-gioventu-ita_oratorio1872.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1872, read on the title page at host line 26); the archive.org record carries the Public Domain Mark (licenseurl creativecommons.org/publicdomain/mark/1.0/)."
+        },
+        {
+          "work": "Bosco, Storia sacra (1847)",
+          "author": "bosco",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bosco_storia-sacra-ita_speirani1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847, read on the title page at host line 45); the archive.org record carries no rights field."
+        },
+        {
           "work": "Butler, Additions to the Historical Memoirs, vol. III (1821)",
           "author": "butler-charles",
           "role": "tradition",
@@ -41819,6 +42123,14 @@
           "confidence": "needs-ruling",
           "source_file": "healy-john_maynooth-college-centenary-history_1899.txt",
           "rights": "Public Domain (pd-us-by-date: published 1899). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The book prints no copyright line."
+        },
+        {
+          "work": "Heimbucher, Orden und Kongregationen, vol. 3 (1908)",
+          "author": "heimbucher",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1908, read on the title page at host line 28); the archive.org record carries no rights field."
         },
         {
           "work": "Concordato of 1851 between the Holy See and Spain (Madrid, 1851)",
@@ -42027,6 +42339,14 @@
           "confidence": "needs-ruling",
           "source_file": "ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt",
           "rights": "Public Domain (pd-us-by-date: published 1866)."
+        },
+        {
+          "work": "Villefranche, Vie de Dom Bosco (1888)",
+          "author": "villefranche",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888.txt",
+          "rights": "Public Domain (pd-us-by-date: the preface is dated 1888 at host line 349 and the archive.org record dates the item 1888); the archive.org record carries no rights field."
         },
         {
           "work": "Ward, The Eve of Catholic Emancipation, vol. I (1911)",
@@ -42305,6 +42625,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Innokentii, Pisma kn. 2, 1855-1865 (1898)",
+          "author": "innokentii-veniaminov",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1898, read on the title page at host line 52); the archive.org record carries no rights field."
+        },
+        {
           "work": "MY LIFE IN CHRIST; or Moments of Spiritual Serenity and Contemplation, of Reverent Feeling, of Earnest",
           "author": "ioann-kronshtadtskii",
           "role": "tradition",
@@ -42319,6 +42647,22 @@
           "confidence": "provisional",
           "source_file": "ioann-kronshtadtskii_moia-zhizn-vo-khriste-t1-rus_1891.txt",
           "rights": "Public Domain (pd-us-by-date: published 1891); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Lansdell, Through Siberia (1883)",
+          "author": "lansdell",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "lansdell_through-siberia-5th-ed_sampson-low1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883, read on the title page at host line 53); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Makarii, Zapiski v Berezovskom okruge (1866)",
+          "author": "makarii-hieromonk",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1866, per the host record and the dated closing line at host line 738); the archive.org record carries no rights field and no licence."
         },
         {
           "work": "A History of the Church of Russia (1838; English 1842)",
@@ -42343,6 +42687,14 @@
           "confidence": "provisional",
           "source_file": "pravoslavie-v-iaponii_pravoslavie-v-iaponii-rus_1889.txt",
           "rights": "Public Domain (pd-us-by-date: published 1889); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Orthodox Missionary Society, Sbornik svedenii o pravoslavnykh missiiakh, knizhki 1-2 (1872)",
+          "author": "pravoslavnoe-missionerskoe-obshchestvo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1872, read on the title pages at host lines 64 and 10418); the archive.org record carries no rights field."
         },
         {
           "work": "Духовный регламент (1721) with the Прибавление (1722)",
@@ -42563,6 +42915,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1891); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Playter, History of Methodism in Canada (1862)",
+          "author": "playter",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "playter_history-of-methodism-in-canada_1862.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1862, read on the title page at host line 42); the archive.org record carries no rights field."
+        },
+        {
           "work": "A Short Account of the Rise and Progress of the African Methodist Episcopal Church in America; written by",
           "author": "rush",
           "role": "tradition",
@@ -42607,6 +42967,14 @@
           "confidence": "provisional",
           "source_file": "marchant_dr-john-clifford_1924.txt",
           "rights": "Public Domain (pd-us-by-date: published 1924); the archive.org record carries no rights field, so the date named here is the basis; the title page prints no year, and the date used is that of the line 'First published 1924' under the publisher's imprint (line 252) and the introduction, signed 'April, 1924' (line 720), with which the library catalogue's date agrees (Princeton Theological Seminary Library, on the archive.org record: 1924)"
+        },
+        {
+          "work": "Purefoy, History of the Sandy Creek Baptist Association (1859)",
+          "author": "purefoy",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "purefoy_history-of-the-sandy-creek-baptist-association_1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859, read on the title page at host line 50); the archive.org record carries a Duke University Libraries statement that the item is in the public domain or digitized with the holder's permission, and no rights field."
         },
         {
           "work": "C. H. Spurgeon's Autobiography, compiled from his diary, letters, and records, by his wife and his private",
@@ -42989,6 +43357,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Foerster, Die Entstehung der Preußischen Landeskirche, Bd. 1-2 (1905-1907)",
+          "author": "foerster-erich",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt",
+          "rights": "Public Domain (pd-us-by-date: Band 1 published 1905 and Band 2 published 1907, read on the title pages at host lines 62 and 21256); the archive.org record carries the Public Domain Mark."
+        },
+        {
           "work": "Three Books concerning the Church, offered to friends of the Lutheran Church, for consideration and",
           "author": "loehe",
           "role": "tradition",
@@ -42997,12 +43373,36 @@
           "rights": "Public Domain (pd-us-by-date: published 1908); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Nitzsch (ed.), Urkundenbuch der Evangelischen Union (1853)",
+          "author": "nitzsch",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1853, read on the title page at host line 80); the archive.org record carries the Public Domain Mark."
+        },
+        {
+          "work": "Scheibel, Nachrichten vom neuesten Zustande der lutherischen Kirche in Schlesien (1833)",
+          "author": "scheibel",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1833, read on the title page at host line 44); the archive.org record carries no rights field."
+        },
+        {
           "work": "Der Lutheraner [OCR garbled], 'Gottes Wort und Luthers Lehr' vergehet nun und nimmermehr.' Herausgegeben von",
           "author": "walther",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "walther_der-lutheraner-jg1-1844-1845-deu_st-louis1844.txt",
           "rights": "Public Domain (pd-us-by-date: published 1844); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Wangemann, Sieben Bücher Preussischer Kirchengeschichte, Bd. 3 (1860)",
+          "author": "wangemann",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1860, read on the title page at host line 221); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         }
       ]
     },
@@ -43271,6 +43671,14 @@
           "confidence": "provisional",
           "source_file": "hale_innocent-of-moscow-apostle-of-kamchatka-and-alaska_1888.txt",
           "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Russian Orthodox American Messenger, Years III and IV (1899-1900)",
+          "author": "russian-orthodox-american-messenger",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "russian-orthodox-american-messenger_1899-1900-rus-eng.txt",
+          "rights": "Public Domain (pd-us-by-date: issues dated 1899 and 1900, read at host lines 5316 and 138598); the archive.org record carries the Public Domain Mark (https://creativecommons.org/publicdomain/mark/1.0/)."
         },
         {
           "work": "Очеркъ изъ исторіи Американской православной духовной миссіи (Кадьякской миссіи 1794-1837 гг.)",
@@ -47464,6 +47872,22 @@
           "confidence": "provisional",
           "source_file": "muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt",
           "rights": "Public Domain (pd-us-by-date: published 1743); the archive.org record carries the Public Domain Mark"
+        },
+        {
+          "work": "Chauchetière, La vie de la B. Catherine Tegakouita (1887)",
+          "author": "chauchetiere",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887, read on the title page at host line 54); the archive.org record carries no rights field."
+        },
+        {
+          "work": "Cholenec, Catherine Tegahkouita, la sainte sauvagesse (1914)",
+          "author": "cholenec",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1914, read on the title page at host line 35); the archive.org record carries no rights field."
         },
         {
           "work": "Efemerides de la guerra de los Guaranies, Latin original (Ephemerides Belli Guaranici ab anno 1754) with Spanish version, in the same tome",

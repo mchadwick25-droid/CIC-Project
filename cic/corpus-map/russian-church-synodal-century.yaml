@@ -92,6 +92,15 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 296, Makary (Glukharev): materials for his biography.'
   source_file: filimonov_materialy-dlia-biografii-arkhimandrita-makariia-rus_1888.txt
+- row_id: innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898--innokentii-pisma-kn-2-1855-1865-1898
+  work: Innokentii, Pisma kn. 2, 1855-1865 (1898)
+  author: innokentii-veniaminov
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of 1855 to 1865 collected by Barsukov, with long passages on the Yakutsk region.
+    It sits on the nearest entry because S-118 is not on the tree. OCR fair. Held for S-118.
+  source_file: innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt
 - row_id: ioann-kronshtadtskii_my-life-in-christ_goulaeff1897--my-life-in-christ-or-moments-of-spiritual-serenity-and
   work: MY LIFE IN CHRIST; or Moments of Spiritual Serenity and Contemplation, of Reverent
     Feeling, of Earnest
@@ -135,6 +144,24 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 297, John of Kronstadt: extracts from his diary, in Russian, vol. 1.'
   source_file: ioann-kronshtadtskii_moia-zhizn-vo-khriste-t1-rus_1891.txt
+- row_id: lansdell_through-siberia-5th-ed_sampson-low1883--lansdell-through-siberia-1883
+  work: Lansdell, Through Siberia (1883)
+  author: lansdell
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: An English traveller's account with two chapters on the Siberian Church. It sits on
+    the nearest entry because S-118 is not on the tree. OCR good. Held for S-118.
+  source_file: lansdell_through-siberia-5th-ed_sampson-low1883.txt
+- row_id: makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866--makarii-zapiski-v-berezovskom-okruge-1866
+  work: Makarii, Zapiski v Berezovskom okruge (1866)
+  author: makarii-hieromonk
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A hieromonk's mission journal of 1832 printed in Strannik in 1866. It sits on the
+    nearest entry because S-118 is not on the tree. OCR fair. Held for S-118.
+  source_file: makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866.txt
 - row_id: mouravieff_history-of-the-church-of-russia_blackmore1842--a-history-of-the-church-of-russia-1838-english-1842-2
   work: A History of the Church of Russia (1838; English 1842)
   author: mouravieff
@@ -175,6 +202,17 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 198, Nikolai of Japan: a Russian account of the Japan mission.'
   source_file: pravoslavie-v-iaponii_pravoslavie-v-iaponii-rus_1889.txt
+- row_id: pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872--orthodox-missionary-society-sbornik-svedenii-o-pravoslavnykh-missiiakh-knizhki-1-2-1872
+  work: Orthodox Missionary Society, Sbornik svedenii o pravoslavnykh missiiakh, knizhki 1-2
+    (1872)
+  author: pravoslavnoe-missionerskoe-obshchestvo
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Society's own mission reports, Irkutsk, Transbaikal, Altai, Tobolsk and Chukotka,
+    books 1 and 2 in one file. It sits on the nearest entry because S-118 is not on the tree.
+    OCR fair to poor. Held for S-118.
+  source_file: pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872.txt
 - row_id: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856--1721-with-the-1722-2
   work: Духовный регламент (1721) with the Прибавление (1722)
   author: spiritual-regulation

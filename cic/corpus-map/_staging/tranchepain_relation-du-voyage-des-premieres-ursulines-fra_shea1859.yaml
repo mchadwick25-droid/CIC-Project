@@ -1,0 +1,13 @@
+source_file: tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859.txt
+assignments:
+- row_id: tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859--tranchepain-relation-du-voyage-des-premieres-ursulines-1859
+  work: Tranchepain, Relation du voyage des premieres Ursulines (1859)
+  author: tranchepain
+  locus: whole file
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: The first Ursuline Superior's own account of the 1727 voyage to New Orleans, in Shea's
+    Cramoisy Series edition. It sits on the nearest entry because S-94 is not on the tree. OCR fair.
+    Held for S-94.

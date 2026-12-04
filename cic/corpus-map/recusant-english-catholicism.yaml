@@ -60,6 +60,16 @@ works:
 
     '
   source_file: allen-william_true-sincere-and-modest-defence-v2_1914.txt
+- row_id: allen-william_admonition-to-the-nobility-and-people-of-england_1588--allen-admonition-to-the-nobility-and-people-of-england-1588
+  work: Allen, Admonition to the Nobility and People of England (1588)
+  author: allen-william
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Allen's Admonition of 1588 in support of the Spanish invasion, an EEBO microfilm copy.
+    It sits on the nearest entry because S-112 is not on the tree. OCR poor, so it is a second
+    witness only. Held for S-112.
+  source_file: allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt
 - row_id: morris-john_troubles-of-our-catholic-forefathers-ser3_1877--ancient-editors-note-book
   work: An Ancient Editor's Note Book (nineteen chapters on the penal laws, the prisons, the
     martyrdoms and the devotion of Catholics, compiled by an unnamed Elizabethan Catholic)

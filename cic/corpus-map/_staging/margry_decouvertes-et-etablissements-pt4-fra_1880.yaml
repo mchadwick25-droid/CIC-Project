@@ -1,0 +1,13 @@
+source_file: margry_decouvertes-et-etablissements-pt4-fra_1880.txt
+assignments:
+- row_id: margry_decouvertes-et-etablissements-pt4-fra_1880--margry-decouvertes-et-etablissements-des-francais-part-4-1880
+  work: Margry, Decouvertes et etablissements des Francais, part 4 (1880)
+  author: margry
+  locus: whole file
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: Original documents on d'Iberville's voyages and the founding of French Louisiana, 1694-1703,
+    giving the setting for the early church there. It sits on the nearest entry because S-94 is not
+    on the tree. OCR fair. Held for S-94.

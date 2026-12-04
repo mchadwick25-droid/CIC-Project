@@ -1,0 +1,12 @@
+source_file: lea_moriscos-of-spain_1901.txt
+assignments:
+- row_id: lea_moriscos-of-spain_1901--lea-moriscos-of-spain-1901
+  work: Lea, Moriscos of Spain (1901)
+  author: lea
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: Lea's English history of the Moriscos, Library of Congress copy. It sits on the nearest
+    entry as context because S-113 is not on the tree. OCR good. Held for S-113.

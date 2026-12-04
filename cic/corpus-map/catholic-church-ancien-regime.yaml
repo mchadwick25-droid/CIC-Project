@@ -352,6 +352,16 @@ works:
     this entry carries Carroll and the early American church is the tree''s question. OCR
     good.'
   source_file: guilday_life-and-times-of-john-carroll-v2_1922.txt
+- row_id: hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872--hachard-relation-du-voyage-des-dames-religieuses-ursulines-1872
+  work: Hachard, Relation du voyage des dames religieuses Ursulines (1872)
+  author: hachard
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The letters of an Ursuline novice from Rouen on the voyage to New Orleans in 1727,
+    in Gravier's edition. It sits on the nearest entry because S-94 is not on the tree. OCR
+    fair. Held for S-94.
+  source_file: hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872.txt
 - row_id: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670--allwydd-neu-agoriad-welsh-catholic-devotional-book-1670
   work: Allwydd neu agoriad (Welsh Catholic devotional book, 1670)
   author: hughes-john-1615-1686
@@ -462,6 +472,16 @@ works:
   note: The Catholic monarchy conceding civil existence to non-Catholics while affirming the
     Catholic religion alone as public; a turning point for the established church too.
   source_file: louis-xvi-france_edit-concernant-les-non-catholiques-fra_1788.txt
+- row_id: margry_decouvertes-et-etablissements-pt4-fra_1880--margry-decouvertes-et-etablissements-des-francais-part-4-1880
+  work: Margry, Decouvertes et etablissements des Francais, part 4 (1880)
+  author: margry
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Original documents on d'Iberville's voyages and the founding of French Louisiana,
+    1694-1703, giving the setting for the early church there. It sits on the nearest entry
+    because S-94 is not on the tree. OCR fair. Held for S-94.
+  source_file: margry_decouvertes-et-etablissements-pt4-fra_1880.txt
 - row_id: marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836--histoire-des-religieuses-carmelites-de-compiegne-posthumous
   work: Histoire des religieuses carmélites de Compiègne (posthumous, 1836)
   author: marie-de-l-incarnation-compiegne
@@ -925,6 +945,27 @@ works:
   note: Letters to and from Muratori and pieces by other hands. Each has its own writer, named
     at its head; none is Soli's.
   source_file: soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt
+- row_id: tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887--tranchepain-account-of-the-voyage-of-the-first-ursulines-1887
+  work: Tranchepain, Account of the voyage of the first Ursulines (1887)
+  author: tranchepain
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Shea's English translation of the first Ursuline Superior's account of the 1727 voyage
+    to New Orleans. It sits on the nearest entry because S-94 is not on the tree. The year
+    is the host record date and the record also names a 1877 magazine printing. OCR good.
+    Held for S-94.
+  source_file: tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887.txt
+- row_id: tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859--tranchepain-relation-du-voyage-des-premieres-ursulines-1859
+  work: Tranchepain, Relation du voyage des premieres Ursulines (1859)
+  author: tranchepain
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The first Ursuline Superior's own account of the 1727 voyage to New Orleans, in Shea's
+    Cramoisy Series edition. It sits on the nearest entry because S-94 is not on the tree.
+    OCR fair. Held for S-94.
+  source_file: tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859.txt
 - row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863--ursulines-t1
   work: Les Ursulines de Québec, tome 1 (1863)
   author: ursulines-de-quebec

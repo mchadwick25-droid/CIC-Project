@@ -242,6 +242,16 @@ works:
   note: American Methodism's constitution with its bishops' commentary; the Articles of Religion
     in the church's own book.
   source_file: methodist-episcopal-church_doctrines-and-discipline_coke-asbury1798.txt
+- row_id: methodist-magazine_volume-for-1798-with-memoirs-of-boston-king_whitfield1798--methodist-magazine-the-methodist-magazine-for-1798-1798
+  work: Methodist Magazine, The Methodist Magazine for 1798 (1798)
+  author: methodist-magazine
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Volume 21 of the Methodist Magazine for 1798, holding the Memoirs of Boston King,
+    a Black Preacher, in four instalments. It sits on the nearest entry the-methodist-revival
+    because S-97 is not on the tree. OCR fair. Held for S-97.
+  source_file: methodist-magazine_volume-for-1798-with-memoirs-of-boston-king_whitfield1798.txt
 - row_id: methodist-preachers_lives-of-early-methodist-preachers-v1_jackson1865--the-lives-of-early-methodist-preachers-vol-i-the-preachers
   work: 'The Lives of Early Methodist Preachers, vol. I: the preachers'' own narratives'
   author: methodist-preachers

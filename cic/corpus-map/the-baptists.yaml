@@ -310,6 +310,17 @@ works:
   note: A formerly enslaved preacher's own account of the first Black Baptist churches in
     Georgia and of his church in Kingston; census-named.
   source_file: rippon_baptist-annual-register-1790-1793_1793.txt
+- row_id: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930--paschal-ed-north-carolina-historical-review-7-3-with-morgan-edwards-materials-1930
+  work: Paschal (ed.), North Carolina Historical Review 7:3 with Morgan Edwards' Materials
+    (1930)
+  author: north-carolina-historical-review
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Morgan Edwards' account of the Baptist churches and associations of North Carolina,
+    including Sandy Creek, in Paschal's edition within a whole issue. It sits on the nearest
+    entry because S-96 is not on the tree. OCR fair. Held for S-96.
+  source_file: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt
 - row_id: rippon_baptist-annual-register-1790-1793_1793--the-baptist-annual-register-1790-1793-association-letters
   work: 'The Baptist Annual Register, 1790-1793: association letters, church lists, the Baptist
     Missionary Society papers'
@@ -329,6 +340,16 @@ works:
   note: A Baptist history of the Maritimes written in 1902, with the awakening under Henry
     Alline in chapter II. S-56 is not yet on the tree. OCR good.
   source_file: saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt
+- row_id: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810--semple-history-of-the-rise-and-progress-of-the-baptists-in-virginia-1810
+  work: Semple, History of the Rise and Progress of the Baptists in Virginia (1810)
+  author: semple
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia Baptists' own history of 1810, with the Separate Baptists and Sandy Creek.
+    It sits on the nearest entry because S-96 is not on the tree. OCR poor to fair. Held for
+    S-96.
+  source_file: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt
 - row_id: smyth_works-v2_whitley1915--corde-credimus-propositions-and-conclusions-defence-of-ries
   work: Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations
     and Confirmations (1610-1612)
