@@ -2436,6 +2436,135 @@ archive.org was searched by metadata and full text (the search service's `fts` b
 
 Every file above in Latin, German, Low German, French, Italian, Spanish, Irish (the Irish halves of the bilingual volumes too) and Welsh, and the Greek of the 1519 New Testament. The poor-OCR files (the black-letter Early English Books scans, the Fraktur German files, the Irish-type files, Cano 1563, the 1613 Introduction) are second witnesses: a quote needs the page image or a clean scan. English printed before 1931 is also given in modern English when quoted (INTAKE.md).
 
+## Eras 7 to 9 sweep, batch 5 (2026-12-04): Africa, the Middle East, the Caucasus, Russia and Eastern Europe, era 7
+
+87 files, 15,372,103 words (counted on the host text kept), for the sweep's candidates S-04 (the Reformed and Lutheran churches of Hungary and Transylvania, 1526-1650), S-05 (the Protestant churches of Poland-Lithuania), S-17 (the Maronites, 1517-1650), S-24 (the Syriac Orthodox Church, 1517-1650), S-25 (the Catholics of Bosnia and the Ottoman Balkans), S-33 (Silveira and the Mutapa mission), S-42 (Kazan and the Volga mission), S-43 (Mikael of Sebaste and the first Armenian press), S-46 (Njinga and the Capuchin mission), S-71 ("Chaldean Catholic Church"), S-72 ("Union of Uzhhorod, 1646"), S-73 ("Walatta Petros"), S-74 (Theophanes of Jerusalem and the hierarchy of 1620), S-77 ("Defenestration of Prague, 1618"), S-78 (the Georgian Church, 1517-1650), S-79 (Orthodox Slavs and Romanians under Ottoman and Habsburg rule), S-80 (Ruthenian Orthodoxy before 1596) and S-81 (the Portuguese and friar missions of the Swahili coast, Guinea, São Tomé and Cape Verde), with the era 7 pass's brief items S-115 (Trubar) and S-116 (the Codex Alexandrinus). The record of the search, the hosts reached and the checks is in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch5/Search_Log.md`.
+
+Every file was brought in the way the Library is populated: the header, the registry entry, the queue row and, where an entry covers the date of writing, a staging file. Each body was checked byte for byte against a second fresh download from the host; every archive.org download equals the size the host lists; for the PDF hosts (REAL-EOD, the Portuguese national library, the Debrecen repository) the PDF was fetched twice and extracted twice with pdftotext, and the two extractions agree. Every file has a printed or recorded date of 1930 or earlier; where the OCR loses the year, the header gives the page image it was read from, and where the year rests on the host record alone the header says so (Łukaszewicz 1835). None of these candidates is on the tree yet: rows on an existing entry are `needs-ruling` (or `provisional` where the entry plainly holds the text); where no entry covers the date of writing, the text is held with no shelf.
+
+**Mark's rules, as carried out.** An open source in any language is a primary source: by the Language line of each header, the batch holds files in Hungarian with Latin (13), Latin (7), Russian (9, four with Polish and one with Greek), Serbian with Church Slavonic (5), German (8, five with Latin), Portuguese (9, six of them Theal's volumes with English), Polish (5, with Latin in two), Croatian (4), Italian (3), French (5), Czech (2), Arabic (2), Romanian (1), Slovene (2), Ge'ez with Latin (1), Latin with Dutch (2), and English (9: three of them Wright's catalogue with Syriac, and Roe with Latin and Italian). Later material was stripped and named in each header: Google preambles; the other eight volumes of the 1859 Volumina legum (volume 2 is taken as an extract); the bound-in second part of Fischer's Erster Theil (taken from its own scan); volumes II and III of Batinić from the scan of volume I (each taken from its own file). A website's own notice was set aside only after looking for another scan: dLib's footer "Vse pravice pridržane © 2026 NUK" on the two Trubar prints (no other open scan on archive.org). MDZ's NoC-NC on Lampe (1728) was not set aside, because another scan exists on HathiTrust; it is logged for a person.
+
+### S-04: Hungary and Transylvania, 1526-1650 (no era 7 entry; texts written after 1650 on `hungarian-and-transylvanian-protestantism-1650-1815`)
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| A Reformed insider's church history with the synods and confessions | `bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt` | 1888 (title page) | lat | era 8 entry, tradition, needs-ruling | Bod, Reformed minister and synod notary by the title page; the synods of Erdőd 1545 to Debrecen 1567, the confessions received in Hungary, the Confessio Helvetica. OCR fair |
+| | `bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889.txt` | 1889 (title page; the host record says 1888) | lat | era 8 entry, tradition, provisional | Book IV, the eighteenth century. Vol. 2 (the seventeenth century) is on HathiTrust only (`chi.12458398`): for a person |
+| The diets' acts on religion, 1540-1648 | `transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875.txt` and vols. 3-10 (1877-1884) | each title page | hun, lat | `anti-trinitarian-currents-servetus-polish-brethr`, context, needs-ruling (as vol. 2, held) | Nine volumes from REAL-EOD; the four received religions (vol. 4, 1600), the Unitarian confession of 1638 (vol. 10). The state's law, not a church's voice. OCR good |
+| A synod's own canons | `mokos_herczegszollosi-kanonok-hun-lat_budapest1901.txt` | 1901 | hun, lat | none | A facsimile of the 1577 Pápa print of the Herczegszőllős canons of 1576, Latin and Hungarian, with other Reformed canons |
+| Bauhofer | `bauhofer_history-of-the-protestant-church-in-hungary_craig1854.txt` | 1854 | eng | era 8 entry, context, provisional | The cleanest of eight scans (Library of Congress); the author is named by the host record, not the title page |
+| The Lutheran side, 1520-1608 | `anonymous-hungary_die-wichtigsten-schicksale-der-evangelischen-kirche-in-ungarn-1520-1608-deu_hartmann1828.txt` | 1828 | deu | none | No author on the title page or the host record |
+| The peace of Vienna and Linz in the laws | `hungarian-diet_corpus-juris-hungarici-magyar-torvenytar-1608-1657-hun-lat_markus1900.txt` | 1900 | hun, lat | none | The 1608 decree's article on religion; the 1647 decree with the Linz diploma and the restored churches |
+| A Hungarian reformer's letters | `erdos-karoly_bullinger-henrik-es-fejertoy-janos-levelezese-hun-lat_debreczen1913.txt` | 1913 | hun, lat | none | Four letters of Fejértóy János to Bullinger, 1551-1555, in a 28-page study (the Debrecen repository) |
+
+### S-72: the Union of Uzhhorod
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| The date of the union in print | `hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909.txt` | 1909 (title page; the wrapper 1910) | hun, lat | `the-union-of-brest-and-ruthenian-greek-catholic-`, context, needs-ruling | Hodinka argues that the 1649 of the 1652 petition is a slip for 1646 (file lines from the header); 63 priests at Ungvár in 1646. His Okmánytár (1911) is on HathiTrust only (`hvd.hnvyl8`): for a person |
+
+### S-05: Poland-Lithuania (no entry for the Reformed and Lutheran churches; anti-Trinitarian matter on `anti-trinitarian-currents-servetus-polish-brethr`)
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| The churches' own Consensus | `consensus-sendomiriensis_consensus-in-fide-et-religione-lat-pol_baranow1628.txt` | 1628 (the page image; the OCR garbles the inner title's year) | lat, pol | none | The Consensus of Sendomir (1570), confirmed at Włodzisław 1583, in Latin and Polish in parallel |
+| The Warsaw Confederation of 1573 | `volumina-legum_t2-pol-lat_1859.txt` | 1859 | pol, lat | anti-Trinitarian entry, context, needs-ruling | Volume 2 (1550-1609) only, as an extract |
+| The Little Poland Reformed synods | `dalton_lasciana-synodalprotokolle-1555-61-deu-lat_berlin1898.txt` | 1898 | deu, lat | none | The oldest Protestant synod minutes of Poland, 1555-1561 |
+| Łaski's works | `lasco_opera-t1-lat-nld_kuyper1866.txt`, `-t2-` | 1866 | lat, nld | none | Kuyper's edition |
+| A Reformed history of the Slavonic churches | `wengerscius_slavonia-reformata-lat_amsterdam1679.txt` | 1679 (the page image) | lat | none | The title page gives "Andreae Wengerscii" |
+| The Kraków congregation's chronicle | `wegierski-wojciech_kronika-zboru-krakowskiego-pol_1817.txt` | written 1651, printed 1817 (title leaf) | pol | none | |
+| Polish histories of the Reformed and the Brethren | `lukaszewicz_dzieje-kosciolow-helweckich-mala-polska-pol_poznan1853.txt`; `lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835.txt` | 1853; 1835 (host record) | pol | none; `czech-churches-last-century`, context, needs-ruling | |
+| Krasinski | `krasinski_historical-sketch-reformation-poland-v1_london1838.txt`, `-v2_london1840.txt` | 1838; 1840 (title page; the host record says 1838) | eng | anti-Trinitarian entry, context, needs-ruling | |
+| Fischer | `fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855.txt`, `-t2-deu_graetz1856.txt` | 1855; 1856 | deu, lat | anti-Trinitarian entry, context, needs-ruling | |
+
+### S-80 and S-74: Ruthenian Orthodoxy before 1596, and the hierarchy of 1620
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| Akty Zapadnoi Rossii vol. 3, and vol. 2 | `akty-zapadnoi-rossii_t2-1506-1544-rus_1848.txt`; `akty-zapadnoi-rossii_t3-1544-1587-rus_1848.txt` | 1848 | rus | none (no entry covers Ruthenian Orthodoxy before 1596) | Vol. 3: the Orthodox merchants of Vilnius, the Mstislavl brotherhood, the patriarchs' letters on the Lviv school and brotherhood |
+| The church acts, 1322-1648 | `arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt` | 1883 | rus, pol | Brest and Kyiv-Mohyla entries, tradition, needs-ruling | The 1620-21 acts, the king's universal of 1621 against the "impostor" patriarch, the Kyiv brotherhood's letter of 1625 naming Theophanes |
+| The Galician church and the Lviv brotherhood | `arkhiv-iugo-zapadnoi-rossii_ch1-t10-...-1423-1714-rus_1904.txt`; `ch1-t11-...protokoly-1599-1702-rus_1904.txt`; `ch1-t12-...prodolzhenie-1586-1881-rus_1904.txt` | 1904 | rus, pol (t10 with grc) | Brest (t10), Kyiv-Mohyla (t11, t12), tradition, needs-ruling | T10 holds the Brest council decrees of 1591 and 1594 |
+
+### S-42: Kazan
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| A Russian source on Kazan | `polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903.txt` | 1903 (the page image; the OCR says 1908) | rus | `russian-church-stoglav-to-nikon`, context, needs-ruling | The Kazan chronicle; Gurii's appointment |
+| | `mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871.txt` | 1871 | rus | the same | A short Orthodox retelling |
+| | `golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt` | 1911 (title page; the host record says 1901) | rus | the same, provisional | Brief references only; the main account of 1555 is in the first half-volume, not open here |
+
+### S-25 and S-79: the Balkans
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| A Franciscan record | `batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-...-hrv_zagreb1881.txt`, `sv2-provincija-1517-1699-hrv_zagreb1883.txt`, `sv3-provincija-1700-1835-hrv_zagreb1887.txt` | 1881, 1883, 1887 | hrv | sv. I `franciscan-order-era-6`, sv. II `the-tridentine-church` (needs-ruling) and `catholics-of-the-ottoman-balkans`, sv. III the latter (context) | A Bosnian Franciscan's history by the title page |
+| Propaganda acts on Bosnia, 1600-1626 | `starine-jazu_knjiga-36-hrv-lat-ita_sisic1918.txt` | 1918 | hrv, lat, ita | `the-tridentine-church`, tradition, needs-ruling | Jelenić's "Spomenici" (to be continued in vol. 37, 1934, not open) |
+| A Romanian church history | `iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt` | 1908, 1909 (the page images) | ron | both Ottoman Orthodoxy entries, context, needs-ruling | Coresi's prints and the 1517-1650 chapters |
+| Serbian colophons by date | `stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt` and knj. 2 (1903), 3 (1905), 4 (Sremski Karlovci 1923) | each title page | srp, chu | `orthodoxy-under-the-ottomans-parish-millet-and-n`, tradition, needs-ruling | Poor OCR: second witness until checked against the page image |
+| | `novakovic_srpski-pomenici-xv-xviii-veka-srp-chu_beograd1875.txt` | 1875 (host record; no year on the title page) | srp, chu | the same | |
+
+### S-77, S-115 and S-116: Prague, Trubar and the Codex Alexandrinus
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| The defenestration in a Protestant contemporary's history | `skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt` | 1866 | ces | `czech-churches-last-century`, context, assigned (as the held díl III) | Díl II, 1617 and 1618 |
+| The victim's own account | `slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt` | 1868 | ces | the same (as díl 1) | Overlaps díl 1 in 1618-1619 |
+| Trubar's own texts | `trubar_primus-trubers-briefe-deu_elze1897.txt`; `trubar_catechismus-slv_morhart1555.txt`; `trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt` | 1897; 1555; 1575 | deu, lat; slv; slv, deu | `lutheran-wittenberg-and-its-congregations`, tradition, needs-ruling | The two prints from dLib, poor OCR, second witness |
+| | `kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874.txt` | 1874 | deu | the same, context | Documents I-CXLII, 1559-1564 |
+| The gift of the Codex | `roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt` | 1740 (the page image) | eng, lat, ita | `orthodoxy-under-the-ottomans-parish-millet-and-n`, context, needs-ruling | Roe's letters of January 1624 and February 1626 on the patriarch's bible |
+
+### S-17, S-24 and S-71: the Maronites, the Syriac Orthodox and the Chaldeans
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| The synod of 1596 | `dandini_missione-apostolica-al-patriarca-e-maroniti-del-monte-libano-ita_cesena1656.txt`; `dandini_voyage-du-mont-liban-fra_paris1685.txt` | 1656; 1685 (the page image) | ita; fra, lat | none (no Maronite entry for 1517-1815) | The nuncio's account, and the French translation with the two synods |
+| The Maronite councils, 1557-1644 | `revue-des-sciences-religieuses_t4-1924-fra_strasbourg1924.txt` | 1924 | fra, lat | none | Pierre Dib's article, in two parts |
+| Maronite synods in Arabic | `shartuni_al-majami-al-maruniyya-ara_beirut1904.txt`; `debs_al-jami-al-mufassal-fi-tarikh-al-mawarina-al-mu-assal-ara_beirut1905.txt` | 1904; 1905 (the page images) | ara | none | The synod of Day'at Musa (1598) and the note on Qannubin 1580; Debs's history |
+| Dated Syriac colophons | `wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt1-eng-syr_london1870.txt`, `pt2-..._london1871.txt`, `pt3-..._london1872.txt` | 1870-72 | eng, syr | none (S-24 is held by standing ruling) | Part III's table of dated manuscripts lists dates of 1518-1609 |
+| Leonard Abel's relation; Moses of Mardin | `assemani_bibliotheca-orientalis-tomus2-de-scriptoribus-syris-monophysitis-lat_1721.txt`; `masius_briefe-von-andreas-masius-und-seinen-freunden-1538-1573-deu-lat_lossen1886.txt` | 1721; 1886 | lat; deu, lat | none | |
+| Sulaqa's union of 1553 | `raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878.txt`; `strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617.txt` | 1878 (title page; the host record says 1864); 1617 (approbation 3 September 1616) | lat | `church-of-the-east-schism-of-1552`, context, needs-ruling | |
+| The Chaldean mission of 1614-1617 | `rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt` | 1910 (the third fascicule, ed. Tournebize, preface 1914, printed Beirut 1921) | fra, ita, lat | the same, tradition; `church-of-the-east-three-patriarchates`, context; both needs-ruling | The section and its introduction are in Tournebize's fascicule. Also the Maronite patriarch's letter to Charles V, 1527 |
+
+### S-78: Georgia
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| Dowling | `dowling_sketches-of-georgian-church-history_spck1912.txt` | 1912 | eng | `georgian-church-1650-1811`, context, needs-ruling | Ketevan |
+| A Georgian history in English | `ioselian_short-history-of-the-georgian-church-eng_malan1866.txt` | 1866 | eng | the same | Translated from the Russian of Ioselian |
+| Period witnesses | `gouvea_relation-des-grandes-guerres-et-victoires-du-roy-de-perse-cha-abbas-fra_rouen1646.txt`; `lamberti_relatione-della-colchide-ita_napoli1654.txt` | 1646 (Rouen, the page image); 1654 | fra; ita | none | Lamberti wrote after his return to Rome; the file gives no date of writing beyond the imprint, so it is held with no shelf |
+
+### S-33, S-81, S-46 and S-73: Africa
+
+| want | file | date read | language | shelf | note |
+|---|---|---|---|---|---|
+| Theal vols. 1-3, and more | `theal_records-of-south-eastern-africa-v1-por-eng-nld_1898.txt`, `v2-..._1898`, `v3-..._1899`, `v4-..._1899`, `v6-..._1900`, `v7-..._1901` | each title page (the host record gives no date) | por, eng (with spa, lat, ita, nld in some) | v2, v3 `the-society-of-jesus`, tradition; v1, v7 `the-tridentine-church`, tradition; v4, v6 the latter, context; all needs-ruling | Silveira's and Fernandes's letters and the account of his death (v2); Monclaro (v3); the Dominican matter (v1) and João dos Santos (v7, the Portuguese from the modernised 1891 text, as Theal says). Vol. 5 begins in 1700 and is not taken |
+| Silveira's life | `godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt` | 1616 (the page image) | lat | `the-society-of-jesus`, tradition, needs-ruling | OCR fair to poor |
+| | `kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt` | 1917 (the page image) | deu | the same, context | A study with its source list |
+| The Guinea and Cape Verde missions | `guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt` | 1930 | por | `the-society-of-jesus`, tradition; `kongo-christianity-afonso-to-1650`, context; needs-ruling | The Portuguese national library's PDF; Angola, Cabo Verde and Guiné, Serra Leoa, Barreira. Viegas modernised the spelling, so quotes are checked against the scan. Tomo II (1931) waits until 1 January 2027; Tomo III (1942) is not open |
+| | `guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt` | 1609 | por | the same | The only open witness for 1606-1607; OCR poor |
+| | `almada_tratado-breve-dos-rios-de-guine-por_kopke1841.txt` | 1841 (text dated 1594) | por | none (no Guinea entry) | The title page calls Almada a native of Santiago, Cape Verde |
+| Njinga | `gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt` | 1669 | ita | `kongo-christianity-after-1650`, tradition, needs-ruling | From Antonio da Gaeta's report; her letter signed "La Regina Donn'Anna" |
+| | `cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt` | 1732 (the page image) | fra | both Kongo entries, context, needs-ruling | Labat's French retelling of P. Cavazzi's Italian history; the 1622 baptism |
+| Walatta Petros | `gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912.txt` | 1912 (the title page; the host record says 1904) | gez, lat | `ethiopian-christianity-gondar-to-the-zemene-mesafint`, tradition; `ethiopian-christianity-gragn-to-fasilides`, context; needs-ruling | The editor dates the Life to 1673, by an unnamed disciple of her community. Ge'ez OCR garbled: second witness |
+
+### Original-language sources: found and not found
+
+Found and vendored: Hungarian and Latin (Bod, the diet records, Mokos, the Corpus Juris, Hodinka, Erdős); Polish and Latin (the Consensus, the Volumina legum, Łukaszewicz, Węgierski); Russian with Polish (the Akty and the Arkhiv, the Kazan chronicle); Croatian and Latin (Batinić, Starine); Romanian (Iorga); Serbian and Church Slavonic (Stojanović, Novaković); Czech (Skála, Slavata); Slovene (Trubar's catechisms of 1555 and 1575); Arabic (Shartuni, Debs); Ge'ez (Walatta Petros); Portuguese (Theal, Guerreiro, Almada); Italian (Dandini, Gioia, Lamberti). Not found as open text: Armenian (Zarbhanalian's history of printing has no Armenian in its OCR; arar.sci.am's PDFs failed); Georgian (the Kartlis tskhovreba of 1854 and Vakhushti of 1913 are on Wikimedia Commons, marked public domain, but its file server refused every download: logged for a later fetch); Syriac (no Syriac Orthodox chronicle after 1369 in an edition before 1931).
+
+### Searched and not found, located and not taken
+
+- **Not found:** Kiss Áron's synod acts (1881); the Debrecen confession of 1562 as a separate text; the Régi magyar költők tára; Milkowicz's Stauropegial documents (1895); Arkhiv Iugo-Zapadnoi Rossii ch. 1 t. 1 (1859); Germogen's Life of Gurii and Varsonofii; Anaissi's Bullarium Maronitarum (1911) and Collectio (1921); a Tarikh al-azmina before 1931; Giamil (1902); Abgar's colophon and the 1565 Psalter; Brosset's Histoire de la Géorgie, IIe partie, Ire livraison (1856); Tamarati (1910); Maravić's visitation (1650) and Divković's Besjede; Varlaam's Cazania (1643); the first Apology of May 1618; the Mombasa martyrs of 1631; Manuel Álvares's Etiópia Menor; the Latin version of the Walatta Petros Life (1912). Where each was looked for is in the search log.
+- **Located, not taken:** the Vizsoly Bible as page images from a 2006 facsimile's CD; the Brest (1563), Gdańsk (1632) and Ostroh (1581) Bibles and Coresi's Tetraevanghel (1561) and the Palia (1582) as scans with garbled OCR; Divković's Nauk of 1682 (garbled, partial); the Croatian catechism of 1561 (garbled); Cavazzi's German (1694) and Milan (1690) editions; João dos Santos's Évora 1609 and Lisbon 1891 editions (the text is in Theal vol. 7); Guerreiro's print of 1605 (the years of Viegas's Tomo I); the Dictionnaire de théologie catholique articles "Maronite" and "Géorgie" (1928, 1914); della Valle's Viaggi; the English Dandini (1698, microfilm, garbled); the ProQuest-marked scan of the Voyage du Mont Liban; Theal vol. 5 (after 1700); the 1964 Struik photo-reprint of Theal. Starine 37 (1934) and Guerreiro Tomo II (1931) are not open; Tomo II becomes open on 1 January 2027.
+- **For a person with a browser:** Bod vol. 2 (HathiTrust `chi.12458398`); Hodinka's Okmánytár (HathiTrust `hvd.hnvyl8`); Lampe's Historia ecclesiae reformatae in Hungaria (HathiTrust `mdp.39015030739422`); Ribini's Memorabilia T. 1 (MDZ `bsb10450521`, page by page only); Jabłoński's Historia Consensus Sendomiriensis (1731), Strimesius (1704), Węgierski's Systema (1652), Łukaszewicz's Litwa (1842-43) and the Baranów Confessia (1632) on Polona; the Georgian Kartlis tskhovreba (1854) and Vakhushti (1913) on Commons; Zarbhanalian in Bazmavep 1895 on arar.sci.am.
+- **Held for Mark:** nothing.
+
+### What will need our own English
+
+Every text above that is not in English: the Hungarian, Latin, Polish, Russian, Croatian, Romanian, Serbian and Church Slavonic, Czech, Slovene, Arabic, Ge'ez, Portuguese, Italian, French and German files. Theal prints an English beside each Portuguese document; it is a cross-check, not a replacement (INTAKE.md). The Ge'ez Walatta Petros, the Serbian colophons, the Trubar prints, Godinho, Guerreiro 1609 and the Consensus have poor OCR and need the page image or a clean scan before a quote is taken.
+
+### The header review (four Opus reviewers, 2026-12-04)
+
+Four Opus reviewers that took no part in the writing checked every header against its own file: the title page and year at the cited lines (and the page images the headers rely on), the rights date, two Content-note loci, the last 60 lines for a notice against reproduction, every year from 1931 to 2029 in the body, any Google preamble left in, and the staging loci. They found no file whose kept words are later than 1930, no notice against reproduction and no preamble left in. They found sixteen blocking statements, each a claim the file does not support, and all are corrected: "Imperial" before the Archaeographic Commission (Akty t. 2 and t. 3); Cavazzi called a Capuchin (Labat t. IV); Fejértóy called a preacher (Erdős); Fischer placed in Posen (t. 2); Baranya called Ottoman (Mokos); in Strozza, Adam's creed taken for Elias's profession and the Chaldaean voices unnamed; in Rabbath, the Chaldean section credited to Rabbath's 1910 tome rather than Tournebize's fascicule (preface 1914, printed 1921); a date of writing after 1650 for Lamberti that the file does not give (his shelf row is withdrawn); a hand-written "1864" in Raynaldus t. 33 that the page images do not show; the voice of Ioselian's notes; in Theal vols. II-VII, the preface signature of vol. I cited as if in each volume; in Theal vol. II, an anonymous piece called a Dominican letter and the letters said to be copied by the order, where Theal says only that they were formerly at the College of Évora and printed in 1892. The non-blocking findings (line numbers, the signers of the Arkhiv introductions, A. Krylovsky and Orest Levitsky, the diets under which the religion articles fall, the Consensus's inner title year read in the page image as 1628, quotations given exactly as the OCR reads) were corrected too. Each header edit kept the file's line count. The findings, file by file, are listed in the search log.
 ## Eras 7 to 9 sweep, batch 6 (2026-12-04): Asia and Latin America, era 7, and the Paraguay missions
 
 Fifty files, 7,632,121 words (counted on the host text kept), about 48 MB, for S-08, S-28, S-29, S-37, S-38, S-40, S-41, S-51, S-60, S-63 and the Asia and Latin America names of group F that batch 7 would otherwise take (S-82, S-84, S-85, S-86, S-88, S-89, S-117, S-121). The record of the search, the hosts reached and the second search is in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch6/Search_Log.md`. Every kept word was printed before 1931; where an imprint year is not legible in the OCR the table says whose year it is. Mark's charter: "load sorces into the library, we are completing for both church in conversation and church family tree build the library entries like the current library is populated."

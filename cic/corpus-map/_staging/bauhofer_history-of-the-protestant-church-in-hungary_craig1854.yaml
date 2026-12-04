@@ -1,0 +1,12 @@
+source_file: bauhofer_history-of-the-protestant-church-in-hungary_craig1854.txt
+assignments:
+- row_id: bauhofer_history-of-the-protestant-church-in-hungary_craig1854--history-of-the-protestant-church-in-hungary
+  work: '[Bauhofer], History of the Protestant Church in Hungary, tr. J. Craig (London: Nisbet, 1854)'
+  author: bauhofer
+  locus: 'Whole volume; the Pentapolitan confession at file line 4443, Czenger at file line 5156, the Peace of Linz at file line 8410, the Appendix at file line 22097. Add 12 to OCR (host) line numbers for this file''s own.'
+  atlas_ids:
+  - hungarian-and-transylvanian-protestantism-1650-1815
+  role: context
+  confidence: provisional
+  note: 'A book of 1854 about the church, in English, with a first introduction by Merle d''Aubigné; the title page does not name the author (the host record does). Context for the whole span 1526-1850 and already cited by the era 8 entry. Held also ahead of S-04.'
+  language: eng

@@ -1,0 +1,22 @@
+source_file: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt
+assignments:
+- row_id: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930--relacao-anual-jesuit-missions
+  work: 'Fernão Guerreiro, Relação anual das coisas que fizeram os Padres da Companhia de Jesus, Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930)'
+  author: guerreiro
+  locus: 'The Jesuits'' annual report for 1600 to 1603: Livro quarto, Brazil, Angola, Cabo Verde and Guiné, file lines 19325-21277 (Cabo Verde and Guiné from file line 20576, Barreira at file lines 20600 and 21114); the Ethiopia chapters in Livro terceiro of the second part (for example file line 18510). Viegas''s preface is file lines 121-1868. Add 12 to the host line numbers in the header for this file''s own.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Society''s own annual report, compiled by a Jesuit from his brothers'' letters, so a primary voice of the Society for these years. The text is a 1930 edition in modern spelling with the editor''s preface and notes (Viegas''s), not a letter-for-letter reprint of the 1603 to 1611 prints, so quotes must be checked against the scan. Held ahead of S-81.'
+  language: por
+- row_id: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930--relacao-anual-angola
+  work: 'Fernão Guerreiro, Relação anual ... Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930), Livro quarto, chapter VII'
+  author: guerreiro
+  locus: 'Chapter VII, "Das coisas do reino de Angola", file lines 20395-20575 (the Jesuits and the sobas of Angola, the governors Paulo Dias de Novais and João Rodrigues Coutinho, as the chapter names them).'
+  atlas_ids:
+  - kongo-christianity-afonso-to-1650
+  role: context
+  confidence: needs-ruling
+  note: 'A Jesuit''s report on Angola in 1602 to 1603, written from Portugal out of the missionaries'' letters, so context for the Kongo and Angola entry rather than a voice from inside it. Modern spelling, with Viegas''s notes; check any quote against the scan. Held ahead of S-81.'
+  language: por

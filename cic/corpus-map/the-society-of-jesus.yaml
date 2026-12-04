@@ -638,6 +638,20 @@ works:
 
     '
   source_file: gerard-john_condition-of-catholics-under-james-i_morris1871.txt
+- row_id: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616--vita-gonzali-sylveriae
+  work: 'Nicolaus Godinho, Vita patris Gonzali Sylveriae (Cologne: Ioannis Kinckij, 1616)'
+  author: godinho
+  locus: The whole volume (file lines 13-6870); Book II, the mission and the death, from file
+    line 2315, with the Muslim plot at file lines 4515-4537 and the death at file lines 4738-4773;
+    Book III, the saint's virtues, from file line 5031. Host line minus 7 gives the file line.
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: A Jesuit's own Latin life of Silveira, printed in 1616, so a primary voice of the
+    Society on the Mutapa mission once its quotes are checked against the scan. OCR is fair
+    to poor, so this is a second witness until checked against the page image. Held ahead
+    of S-33.
+  source_file: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt
 - row_id: gouvea_jornada-do-arcebispo-de-goa-por_1606--jornada-do-arcebispo-de-goa-the-serra-and-the-synod-of-diamper-2
   work: 'Jornada do Arcebispo de Goa (Gouvea, 1606): the Jesuit college and prelates of the
     Serra'
@@ -658,6 +672,39 @@ works:
 
     '
   source_file: gouvea_jornada-do-arcebispo-de-goa-por_1606.txt
+- row_id: guerreiro_relacam-annal-1606-1607-por_lisboa1609--relacam-annal-jesuit-missions
+  work: 'Fernão Guerreiro, Relaçam annal das cousas que fezeram os padres da Companhia de
+    Iesus ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609)'
+  author: guerreiro
+  locus: Livro quarto, Angola, Guiné and Brasil, file lines 15858-16942 (Angola from file
+    line 15864, Guiné from file line 16024, Brasil from about file line 16312); the other
+    books cover the Jesuits in Asia. Add 12 to the host line numbers in the header for this
+    file's own.
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: The Society's own annual report for 1606 and 1607, a Jesuit's compilation from his
+    brothers' letters, in the 1609 printing. OCR is poor, so this is a second witness until
+    checked against the page image. Held ahead of S-81.
+  source_file: guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt
+- row_id: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930--relacao-anual-jesuit-missions
+  work: 'Fernão Guerreiro, Relação anual das coisas que fizeram os Padres da Companhia de
+    Jesus, Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930)'
+  author: guerreiro
+  locus: 'The Jesuits'' annual report for 1600 to 1603: Livro quarto, Brazil, Angola, Cabo
+    Verde and Guiné, file lines 19325-21277 (Cabo Verde and Guiné from file line 20576, Barreira
+    at file lines 20600 and 21114); the Ethiopia chapters in Livro terceiro of the second
+    part (for example file line 18510). Viegas''s preface is file lines 121-1868. Add 12 to
+    the host line numbers in the header for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: The Society's own annual report, compiled by a Jesuit from his brothers' letters,
+    so a primary voice of the Society for these years. The text is a 1930 edition in modern
+    spelling with the editor's preface and notes (Viegas's), not a letter-for-letter reprint
+    of the 1603 to 1611 prints, so quotes must be checked against the scan. Held ahead of
+    S-81.
+  source_file: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt
 - row_id: morris-john_troubles-of-our-catholic-forefathers-ser3_1877--holtby-on-persecution-in-the-north-2
   work: Father Richard Holtby on Persecution in the North
   author: holtby-richard
@@ -1671,6 +1718,21 @@ works:
     carries occasional letter-level misreads, so quote from the French only after checking
     the scan. The Relations begin in 1610; volumes 1-35 fall inside the world's dates (1540-1650).
   source_file: jesuit-relations_thwaites-v09-fra-eng_1896-1901.txt
+- row_id: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917--erste-mission-bantustaemme
+  work: 'Kilger, Die erste Mission unter den Bantustämmen Ostafrikas (Münster: Aschendorff,
+    1917)'
+  author: kilger
+  locus: 'The Silveira mission study: source list file lines 280-3070, twelve chapters file
+    lines 3072-10734, Schluss from file line 10735 (chapter 7, Silveira''s journey to the
+    Monomotapa, file line 6143; chapter 9, his death, file line 7796). Add 12 to host line
+    numbers for this file''s own.'
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A later scholarly study (1917), so context, not a primary voice; its value is the
+    source list and the guide to the Jesuit letters and the later literature, which is useful
+    for checking what Theal prints. German; OCR fair. Held ahead of S-33.
+  source_file: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt
 - row_id: lainez_epistolae-et-acta-v1-lat_1912--lainii-monumenta-epistolae-et-acta-patris-jacobi-lainii-vol
   work: 'Lainii Monumenta: Epistolae et Acta Patris Jacobi Lainii, Vol. I'
   author: lainez
@@ -2657,6 +2719,38 @@ works:
     at line 1850 says she told everything to St Francis de Borja, who changed one point of
     her direction. Placed on word counts and that note, so provisional.
   source_file: teresa-of-avila_life_lewis1904.txt
+- row_id: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. II (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1898)'
+  author: theal
+  locus: 'The Jesuit letters and the account of Silveira''s voyage and death only: file lines
+    4006-9420 (Silveira 12 Feb 1560 at file line 4018; Silveira 9 Aug 1560 at file line 5911;
+    ''Da viagem do Padre D. Goncalo'' Portuguese at file line 6764, English at file line 7417).
+    Add 12 to host line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'A primary original-language voice: the Jesuit missionaries'' letters, the letter
+    of Antonio Caiado (no title given) and the Goa account of 15 Dec 1561, printed with Theal''s
+    English as Theal took them from Paiva e Pona''s 1892 edition of the papers formerly in
+    the College at Evora; ready to quote once the Portuguese is checked against the scan,
+    since the OCR is only fair. Held ahead of S-33.'
+  source_file: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt
+- row_id: theal_records-of-south-eastern-africa-v3-por-eng_1899--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. III (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1899)'
+  author: theal
+  locus: 'The lawyers'' ruling of 1569 and Monclaro''s relation only: file lines 7374-12556
+    (ruling Portuguese at file line 7374, English at file line 7541; Monclaro Portuguese at
+    file line 7712, English at file line 9917). Add 12 to host line numbers for this file''s
+    own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: A primary original-language voice (a Jesuit's own relation of 1569 and an official
+    legal ruling) with Theal's English beside it, ready to quote once the Portuguese is checked
+    against the scan, since the OCR is only fair. Held ahead of S-33.
+  source_file: theal_records-of-south-eastern-africa-v3-por-eng_1899.txt
 - row_id: trigault_de-christiana-expeditione-apud-sinas-lat_1615--de-christiana-expeditione-apud-sinas-trigault-from-ricci
   work: De Christiana expeditione apud Sinas (Trigault, from Ricci)
   author: trigault

@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v3-por-eng_1899.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v3-por-eng_1899--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. III (London: William Clowes and Sons for the Government of the Cape Colony, 1899)'
+  author: theal
+  locus: 'The lawyers'' ruling of 1569 and Monclaro''s relation only: file lines 7374-12556 (ruling Portuguese at file line 7374, English at file line 7541; Monclaro Portuguese at file line 7712, English at file line 9917). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'A primary original-language voice (a Jesuit''s own relation of 1569 and an official legal ruling) with Theal''s English beside it, ready to quote once the Portuguese is checked against the scan, since the OCR is only fair. Held ahead of S-33.'
+  language: por

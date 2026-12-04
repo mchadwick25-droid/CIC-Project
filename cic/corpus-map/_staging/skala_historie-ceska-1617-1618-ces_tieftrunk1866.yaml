@@ -1,0 +1,12 @@
+source_file: skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt
+assignments:
+- row_id: skala_historie-ceska-1617-1618-ces_tieftrunk1866--historie-ceska-dil-ii-1617-1618
+  work: 'Pavel Skála ze Zhoře, Historie česká, díl II: 1617 a 1618 (Prague: I. L. Kober, 1866)'
+  author: skala
+  locus: 'whole volume; contents at file line 61; the defenestration account at file lines 7371-7458 (host lines 7402-7489 less 31). A host line number minus 31 gives this file''s line number.'
+  atlas_ids:
+  - czech-churches-last-century
+  role: context
+  confidence: assigned
+  note: 'A Czech history of 1617 and 1618 that gives the defenestration of 23 May 1618 in full; the title page names Skála as author and does not give his confession. Staged as the held díl III is (context, assigned). Readable Czech with some lost diacritics; check wording against the page image before quoting.'
+  language: ces

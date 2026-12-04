@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. II (London: William Clowes and Sons for the Government of the Cape Colony, 1898)'
+  author: theal
+  locus: 'The Jesuit letters and the account of Silveira''s voyage and death only: file lines 4006-9420 (Silveira 12 Feb 1560 at file line 4018; Silveira 9 Aug 1560 at file line 5911; ''Da viagem do Padre D. Goncalo'' Portuguese at file line 6764, English at file line 7417). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'A primary original-language voice: the Jesuit missionaries'' letters, the letter of Antonio Caiado (no title given) and the Goa account of 15 Dec 1561, printed with Theal''s English as Theal took them from Paiva e Pona''s 1892 edition of the papers formerly in the College at Evora; ready to quote once the Portuguese is checked against the scan, since the OCR is only fair. Held ahead of S-33.'
+  language: por

@@ -1,0 +1,12 @@
+source_file: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt
+assignments:
+- row_id: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669--maravigliosa-conversione
+  work: 'Francesco Maria Gioia, La maravigliosa conversione alla santa fede di Cristo della regina Singa (Napoli: Giacinto Passaro, 1669), from the report of Antonio da Gaeta'
+  author: gioia
+  locus: 'The whole volume (file lines 13-27265); the queen named "chiamata prima Singa, & hora D. Anna" at file line 1936; her earlier baptism and falling away at file line 5922; her letter signed "La Regina Donn''Anna" at file lines 6730-6770; her confession at file line 7572. Host line plus 6 gives the file line.'
+  atlas_ids:
+  - kongo-christianity-after-1650
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Capuchin mission account of Matamba in the 1650s and 1660s, written in Naples from the report of the missionary who lived at Njinga''s court, so the Capuchins'' own voice on her baptism, apostasy and return, with her letter and confession reported in it. OCR is fair, so this is a second witness until checked against the page image; the scan is a Google copy uploaded by an individual with no rights field. Held ahead of S-46.'
+  language: ita
