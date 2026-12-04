@@ -3,7 +3,7 @@ assignments:
 - row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v4_1821--butler-additions-to-the-historical-memoirs-vol-iv-1821
   work: Butler, Additions to the Historical Memoirs, vol. IV (1821)
   author: butler-charles
-  locus: title page at file line 1162 (host 1150); chapters LVII-XC from file line 1746 (host 1734); appendix
+  locus: title page at file line 1162 (host 1150); chapter LVI from file line 1746 (host 1734), chapters LVII-XC from file line 4769 (host 4757); appendix
     Notes I-VI from file line 21824 (host 21812)
   atlas_ids:
   - catholic-church-long-nineteenth-century
