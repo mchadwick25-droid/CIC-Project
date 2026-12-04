@@ -1,0 +1,12 @@
+source_file: lamberti_relatione-della-colchide-ita_napoli1654.txt
+assignments:
+- row_id: lamberti_relatione-della-colchide-ita_napoli1654--relatione-della-colchide
+  work: 'Lamberti, Relatione della Colchide hoggi detta Mengrellia (Napoli: Camillo Cavalli, 1654)'
+  author: lamberti
+  locus: 'The whole volume: a description of Colchis (Mingrelia) after twenty years'' mission; the dedication at file lines 121-180 and the chapters from file line 911 (add 12 to host line numbers for this file''s own).'
+  atlas_ids:
+  - georgian-church-1650-1811
+  role: context
+  confidence: needs-ruling
+  note: 'A primary original-language voice (a missionary clerk regular, Naples 1654) giving the customs and church usages of Mingrelia in western Georgia, written after 1650. OCR poor to fair: second witness for exact wording until checked against the scan. Held ahead of S-78.'
+  language: ita

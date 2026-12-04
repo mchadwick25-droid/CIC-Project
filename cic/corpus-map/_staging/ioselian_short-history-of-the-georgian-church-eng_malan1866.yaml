@@ -1,0 +1,12 @@
+source_file: ioselian_short-history-of-the-georgian-church-eng_malan1866.txt
+assignments:
+- row_id: ioselian_short-history-of-the-georgian-church-eng_malan1866--short-history-of-the-georgian-church
+  work: 'Ioselian, A Short History of the Georgian Church, translated and edited by S. C. Malan (London: Saunders, Otley and Co., 1866)'
+  author: ioselian
+  locus: 'Ketevan: file lines 12782-12802 (host 12770-12790) and the list of writers at file lines 14228-14243 (host 14216-14231). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - georgian-church-1650-1811
+  role: context
+  confidence: needs-ruling
+  note: 'A later history (1866) by a Georgian author, in English translation, naming Queen Ketevan among the martyrs and the writers who sang her hymns. Context only: a nineteenth-century voice, in translation, not of the period. OCR fair. Held also ahead of S-78.'
+  language: eng

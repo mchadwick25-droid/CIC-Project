@@ -35949,3 +35949,190 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR and in the page image where noted, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: wengerscius_slavonia-reformata-lat_amsterdam1679.txt
+  - title: 'al-Majami'' al-Maruniyya (The Maronite synods), first fascicle'
+    author: 'Rashid Afandi al-Khuri al-Shartuni (ed.)'
+    translator: ''
+    year: '1904'
+    world: 'no entry yet (S-17, held ahead of its entry)'
+    why: 'The Maronite church''s own synod texts in Arabic, with the synod of Day''at Musa (1598, after the synod of 1596) and a note on the Qannubin synod of 1580.'
+    url: https://archive.org/details/AAlexandrina-142169
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: shartuni_al-majami-al-maruniyya-ara_beirut1904.txt
+  - title: 'Catalogue of the Syriac Manuscripts in the British Museum acquired since the year 1838, Part II'
+    author: 'William Wright'
+    translator: ''
+    year: '1871'
+    world: 'no entry yet (S-24, held ahead of its entry)'
+    why: 'The museum''s description of its Syriac manuscripts, in English, with scribes, owners and dates in each entry (Part II: Theology).'
+    url: https://archive.org/details/catalogueofsyria02brituoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt2-eng-syr_london1871.txt
+  - title: 'A Short History of the Georgian Church'
+    author: 'P. Ioselian (translated from the Russian; edited by S. C. Malan)'
+    translator: 'S. C. Malan'
+    year: '1866'
+    world: 'georgian-church-1650-1811 (S-78 held ahead of its entry)'
+    why: 'An English version of a Georgian author''s history of his church, with Queen Ketevan among the martyrs and the writers of her hymns.'
+    url: https://archive.org/details/shorthistoryofge0000revs
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ioselian_short-history-of-the-georgian-church-eng_malan1866.txt
+  - title: 'Missione apostolica al patriarca, e Maroniti del Monte Libano'
+    author: 'Girolamo Dandini'
+    translator: ''
+    year: '1656'
+    world: 'no entry yet (S-17, held ahead of its entry)'
+    why: 'A Jesuit''s own account of his visit to the Maronite patriarch, the synod he gathered and the profession of faith made there (Cap. XXVIII), in Italian.'
+    url: https://archive.org/details/bub_gb_7MKIUhrg5SIC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dandini_missione-apostolica-al-patriarca-e-maroniti-del-monte-libano-ita_cesena1656.txt
+  - title: 'Annales ecclesiastici, tomus 33 (1542-1557)'
+    author: 'Cesare Baronio, Odoric Raynaldus and Jacob Laderchi (the host record adds Augustin Theiner)'
+    translator: ''
+    year: '1878 (the host record gives 1864)'
+    world: 'church-of-the-east-schism-of-1552 (S-71)'
+    why: 'The papal record for 1553: the Assyrian Christians'' letter to Julius III and the confirmation of Simon Sulaqa as patriarch of Mosul.'
+    url: https://archive.org/details/annalesecclesias33barouoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: raynaldus_annales-ecclesiastici-tomus33-1542-1557-lat_theiner1878.txt
+  - title: 'Revue des sciences religieuses, tome 4 (1924), with Pierre Dib, ''Les conciles de l''Église maronite (de 1557 à 1644)'''
+    author: 'Université de Strasbourg (periodical); article by Pierre Dib'
+    translator: ''
+    year: '1924'
+    world: 'no entry yet (S-17, held ahead of its entry)'
+    why: 'A scholar''s survey of the Maronite synods from 1557 to 1644, citing the 1580 and 1596 synods and the 1644 synod, as a guide to the primary sources.'
+    url: https://archive.org/details/revuedessciencesreligieuses4
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: revue-des-sciences-religieuses_t4-1924-fra_strasbourg1924.txt
+  - title: 'De dogmatibus Chaldaeorum disputatio'
+    author: 'Pietro Strozzi'
+    translator: ''
+    year: '1617'
+    world: 'church-of-the-east-schism-of-1552 (S-71)'
+    why: 'A short history, printed at Rome, of the Chaldaean patriarchs after the schism of 1552 (Sulaqa, Abdisho, Denha Simon), with the Chaldaean profession of faith.'
+    url: https://archive.org/details/bub_gb_Ydf5FUITO0sC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617.txt
+  - title: 'Catalogue of the Syriac Manuscripts in the British Museum acquired since the year 1838, Part I'
+    author: 'William Wright'
+    translator: ''
+    year: '1870'
+    world: 'no entry yet (S-24, held ahead of its entry)'
+    why: 'The museum''s description of its Syriac manuscripts, in English, with scribes, owners and dates in each entry (Part I: Biblical manuscripts and service-books).'
+    url: https://archive.org/details/catalogueofsyria01brituoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt1-eng-syr_london1870.txt
+  - title: 'Bibliotheca orientalis Clementino-Vaticana, tomus II, De scriptoribus Syris monophysitis'
+    author: 'Joseph Simonius Assemanus'
+    translator: ''
+    year: '1721'
+    world: 'no entry yet (S-24, held ahead of its entry)'
+    why: 'Lives of the Jacobite (West Syriac) writers, with the references to the visit of Leonard Abel, bishop of Sidon, to the Jacobite patriarch David Ignatius in 1583.'
+    url: https://archive.org/details/bub_gb_wfPCZVMuiBgC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: assemani_bibliotheca-orientalis-tomus2-de-scriptoribus-syris-monophysitis-lat_1721.txt
+  - title: 'Voyage du Mont Liban, traduit de l''Italien du R. P. Jerome Dandini'
+    author: 'Girolamo Dandini'
+    translator: 'R. S. P. (initials only on the title page)'
+    year: '1685'
+    world: 'no entry yet (S-17, held ahead of its entry)'
+    why: 'A French version of Dandini''s Maronite mission, ending in the Latin acts of the two Maronite synods under the two patriarchs (Chap. XXXIV).'
+    url: https://archive.org/details/voyagedumontlib00ludogoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dandini_voyage-du-mont-liban-fra_paris1685.txt
+  - title: 'Sketches of Georgian Church History'
+    author: 'Archdeacon Dowling'
+    translator: ''
+    year: '1912'
+    world: 'georgian-church-1650-1811 (S-78 held ahead of its entry)'
+    why: 'An English history of the Georgian church with a chapter on Queen Ketevan''s martyrdom in 1627 and the saints'' calendar.'
+    url: https://archive.org/details/DowlingGeorgianChurchHist
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dowling_sketches-of-georgian-church-history_spck1912.txt
+  - title: 'Briefe von Andreas Masius und seinen Freunden 1538 bis 1573'
+    author: 'Max Lossen (ed.); letters of Andreas Masius'
+    translator: ''
+    year: '1886'
+    world: 'no entry yet (S-24, held ahead of its entry)'
+    why: 'Editor''s notes on the Jacobite envoy Moses of Mardin in Rome and Vienna in 1553-55, with Masius''s own letters, for the West Syriac church''s first contact with the West.'
+    url: https://archive.org/details/bub_gb_xj0OAAAAQAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: masius_briefe-von-andreas-masius-und-seinen-freunden-1538-1573-deu-lat_lossen1886.txt
+  - title: 'Catalogue of the Syriac Manuscripts in the British Museum acquired since the year 1838, Part III'
+    author: 'William Wright'
+    translator: ''
+    year: '1872'
+    world: 'no entry yet (S-24, held ahead of its entry)'
+    why: 'The museum''s description of its Syriac manuscripts, with scribes, owners and dates; Part III''s dated table lists the manuscripts written between 1518 and 1609 for the West Syriac church.'
+    url: https://archive.org/details/catalogueofsyria03brituoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt3-eng-syr_london1872.txt
+  - title: 'al-Jami'' al-mufassal fi tarikh al-Mawarina al-mu''assal'
+    author: 'Yusuf al-Debs'
+    translator: ''
+    year: '1905'
+    world: 'no entry yet (S-17, held ahead of its entry)'
+    why: 'A Maronite bishop''s history of his church in Arabic, quoting Dandini''s mission and the synod of the 1590s; a later voice that points to the primary sources.'
+    url: https://archive.org/details/olomnasb_ymail_20180122
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: debs_al-jami-al-mufassal-fi-tarikh-al-mawarina-al-mu-assal-ara_beirut1905.txt
+  - title: 'Relation des grandes guerres et victoires obtenues par le roy de Perse Cha Abbas'
+    author: 'Antonio de Gouvea'
+    translator: 'not named on the title page'
+    year: '1646'
+    world: 'no entry yet (S-78, held ahead of its entry)'
+    why: 'A friar''s own account of the Persian court and wars of Shah Abbas, with the Georgian princes'' part against the Turks (Chapter IX).'
+    url: https://archive.org/details/bub_gb_tCBkHavBcdYC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gouvea_relation-des-grandes-guerres-et-victoires-du-roy-de-perse-cha-abbas-fra_rouen1646.txt
+  - title: 'Relatione della Colchide hoggi detta Mengrellia'
+    author: 'Archangelo Lamberti'
+    translator: ''
+    year: '1654'
+    world: 'georgian-church-1650-1811 (S-78 held ahead of its entry)'
+    why: 'A clerk regular''s own description of Colchis (Mingrelia) after twenty years there as missionary, written after 1650.'
+    url: https://archive.org/details/bub_gb_tYxmx3czaloC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lamberti_relatione-della-colchide-ita_napoli1654.txt
+  - title: 'Documents inédits pour servir à l''histoire du christianisme en Orient (XVI-XIX siècle), tome second'
+    author: 'Antoine Rabbath (ed.); the third fascicule with notes and tables by François Tournebize'
+    translator: ''
+    year: '1910 (third fascicule 1921)'
+    world: 'church-of-the-east-schism-of-1552 (S-71)'
+    why: 'The Jesuit relation of the 1614 mission to the Chaldean patriarch Elie, with the editor''s account of the schism of 1552 and of the patriarchs after 1650.'
+    url: https://archive.org/details/documentsindits00rabbgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt

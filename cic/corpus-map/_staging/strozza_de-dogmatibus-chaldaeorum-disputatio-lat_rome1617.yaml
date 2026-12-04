@@ -1,0 +1,12 @@
+source_file: strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617.txt
+assignments:
+- row_id: strozza_de-dogmatibus-chaldaeorum-disputatio-lat_rome1617--de-dogmatibus-chaldaeorum-disputatio
+  work: 'Strozza, De dogmatibus Chaldaeorum disputatio (Romae: Zannetti, 1617)'
+  author: strozza
+  locus: 'The history of the Chaldaean patriarchate (Sulaqa, Abdisho, Denha Simon): file lines 342-408 (host 330-396). The patriarch Elias''s profession of faith is near file line 10767 (host 10755). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - church-of-the-east-schism-of-1552
+  role: context
+  confidence: needs-ruling
+  note: 'An account, printed at Rome, of the 1552 schism and of its patriarchs, in Latin, written for the Chaldaean legate in 1617; later than the events. A primary voice of the union party at Rome, not of the Church of the East itself. OCR fair; second witness for exact wording until checked against the scan.'
+  language: lat
