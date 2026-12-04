@@ -138,6 +138,8 @@ Table in Sheet E. All old unless marked. Credited: Justin (own words), Sunday an
 - "Ignatius was thrown to the beasts in Rome", "died in Rome" → "led under guard toward Rome" (S17, S18)
 - "Polycarp was burned alive", "burned at the stake" → "was put to death; his body was then burned" (S30b)
 - "Polycarp refuted Marcion's teaching" → "turned many away, Irenaeus writes" (S29)
+- "Bithynia, north of what is now Turkey" → "Bithynia, in the north-west of what is now Turkey" (Setting; S02, S16). The outline's own Setting line carries the error.
+- "some sold themselves as slaves" → "many sold themselves as slaves" (S08)
 
 ## Leave out
 
