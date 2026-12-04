@@ -19,7 +19,7 @@ Ruling 7, in his words: "1, the scattered households first, then a thin-record t
 | 1 Research (source sheet, outline) | Done 2026-12-04; heart under the 675-word line, no ruling needed |
 | 2 Outline check, fix pass | Check: FIX, 5 blocking. Fix pass: 8 applied verbatim, 5 worded by hand, 1 BLOCKING not applied (length, about 800 words against the 675 line). Stopped for Mark; ruled (below). See `Fixes.md`. |
 | 3 Write | Draft written (Opus hand): 1,141 words, grade 8.1, passes the scorer. Over the ruled about 800 words (about 7.6 minutes). Cut first list is empty, so the writer stopped. Stopped for Mark on length; ruled (below): outline rebuilt for form. First draft kept as `Draft_round1_record.txt`, not reviewed. |
-| 2b Rebuild (round 2 of 3) | Outline rebuilt by a fresh Opus researcher, then new outline check, fix pass, new write to about 800 words |
+| 2b Rebuild (round 2 of 3) | Outline rebuilt (about 880 words planned). Check: FIX, 4 blocking. Fix pass: 3 applied verbatim, 3 optional notes worded, 1 BLOCKING not applied (bar 25, length: checker counts about 950 words, about 890 after Cut first; its fix moves items to the card, which the form ruling forbids). Stopped for Mark. See `Fixes.md`. Write not started. |
 | 4 Brief review | |
 | 5 Card | |
 | 6 Final check, grade, blind comparison | |
