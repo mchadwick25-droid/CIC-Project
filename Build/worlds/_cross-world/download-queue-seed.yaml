@@ -36676,6 +36676,556 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt
+  - title: 'Arte de grammatica da lingua mais usada na costa do Brasil (Platzmann''s 1874 issue)'
+    author: 'José de Anchieta'
+    translator: ''
+    year: '1874'
+    world: 'S-82'
+    why: 'Anchieta''s own grammar of the Tupi language used in the Jesuit missions, the tool of the Jesuit villages (grammar from host line 571; Platzmann''s quotations on the language, host lines 320-561).'
+    url: https://archive.org/details/artedegrammatica00anch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874.txt
+  - title: 'Archivo Portuguez-Oriental, fascículo 6, Supplementos primeiro e segundo'
+    author: 'J. H. da Cunha Rivara (ed.)'
+    translator: ''
+    year: '1876'
+    world: 'S-08'
+    why: 'Supplemento primeiro prints sixteenth-century royal letters and alvarás for Goa of 1560-1608 on conversion, pagodes and the newly converted (host lines 146-1425, 922-951); the second supplement''s notes cite earlier laws and the Councils of Goa (3148, 3710, 5636-5800).'
+    url: https://archive.org/details/aes.archivoportuguiz0000jhda
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: archivo-portuguez-oriental_fasciculo-6-supplementos-por_cunha-rivara1876.txt
+  - title: 'Descripcion e historia del Paraguay y del Rio de la Plata, tomo I'
+    author: 'Felix de Azara'
+    translator: ''
+    year: '1847'
+    world: 'society-of-jesus-1650-1814 (S-29, the Seven Towns and the Guarani war after the treaty of 1750, held ahead of its entry)'
+    why: 'S-29: a Spanish crown officer''s description of the Jesuit reductions, Chapter XIII (host lines 9835-11222), with the Jesuits'' leaving the pueblos in 1768 (host lines 10421-10440); the treaty of 1750 and the war appear only in passing (host lines 2533-2535).'
+    url: https://archive.org/details/descripcionehist01azar
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847.txt
+  - title: 'Rerum per octennium in Brasilia et alibi nuper gestarum ... Historia'
+    author: 'Caspar Barlaeus'
+    translator: ''
+    year: '1647'
+    world: 'S-82'
+    why: 'The official Latin history of Dutch Brazil under Johan Maurits, with the names of the Reformed ministers and the church''s work among the Indians and the Portuguese (host lines 8780-8830).'
+    url: https://archive.org/details/casparisbarlirer01baer
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: barlaeus-caspar_rerum-per-octennium-in-brasilia-lat_amsterdam1647.txt
+  - title: 'La mission du Maduré d''après des documents inédits, tome II'
+    author: 'Joseph Bertrand'
+    translator: ''
+    year: '1848'
+    world: 'S-08'
+    why: 'Prints, in Bertrand''s French from the Italian, Portuguese and Latin originals, Roberto de Nobili''s letters of 1608-1610 and his Mémoire on the Malabar rites and the Madurai mission''s progress to 1651 (host lines 750-1632, 6159, 8010-15800).'
+    url: https://archive.org/details/lamissiondumadur0000unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: bertrand-joseph_la-mission-du-madure-t2-fra_paris1848.txt
+  - title: 'Memorial y defensorio al Rey nuestro Señor por el crédito, opinión y derechos episcopales de ... Don Fr. Bernardino de Cárdenas, Obispo del Paraguay'
+    author: 'Juan de San Diego Villalón (for Bernardino de Cárdenas)'
+    translator: ''
+    year: '1652'
+    world: 'the-society-of-jesus'
+    why: 'A Franciscan bishop''s printed case against the Jesuits of the Paraná and Uruguay reductions, with the charges at host lines 600-610 and the passages on the reductions and the São Paulo raids at host lines 1037-1044 and 4034-4095.'
+    url: https://archive.org/details/A10909401
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652.txt
+  - title: 'Narrativa epistolar de uma viagem e missão jesuitica (1583-1590)'
+    author: 'Fernão Cardim'
+    translator: ''
+    year: '1847'
+    world: 'S-82'
+    why: 'An eyewitness account of a Jesuit visitation of the Brazil colleges and Indian aldeias in 1583-1590 (first letter from host line 216).'
+    url: https://archive.org/details/DELTA53966FA
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt
+  - title: 'Coleccion general de documentos tocantes a la tercera epoca de las conmociones de los Regulares de la Compañia en el Paraguay, tomo IV (El reyno jesuitico del Paraguay, with Henis''s Efemerides)'
+    author: 'Bernardo Ibañez de Echavarri; Tadeo Henis'
+    translator: ''
+    year: '1770'
+    world: 'society-of-jesus-1650-1814 (S-29, the Seven Towns and the Guarani war after the treaty of 1750, held ahead of its entry)'
+    why: 'S-29: the crown-side voice, a Spanish crown printing of 1770 on the Jesuit missions and the war against the treaty (Ibañez, host lines 658-13688), with Henis''s diary of the war in its Latin original and a Spanish version (host lines 13689-24303).'
+    url: https://archive.org/details/colecciongeneral04unkn
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt
+  - title: 'Vida, virtudes y milagros del Apóstol del Perú, el Venerable P. Fray Francisco Solano'
+    author: 'Diego de Córdoba y Salinas'
+    translator: ''
+    year: '1643'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'A Franciscan life of Solano that places Franciscan work in Tucumán and the Río de la Plata (host lines 4276-4294) and names Fray Luis Bolaños as the apostle of the Río de la Plata who put the catechism into the native languages.'
+    url: https://archive.org/details/bub_gb_JI5i6Wwv_LwC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643.txt
+  - title: 'Histoire des martyrs (1619 edition), Tome II (Livres V-VII)'
+    author: 'Jean Crespin'
+    translator: ''
+    year: '1887'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'Crespin''s Genevan record of the Brazil mission and the three men drowned in 1558 (host lines 67232-70014 and 76215-78125), plus the French martyrs of 1553-1559 and the Piedmont Vaudois (host line 73225).'
+    url: https://archive.org/details/histoiredesmarty02cres
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt
+  - title: 'Histoire générale des Antilles habitées par les François, Tome I'
+    author: 'Jean-Baptiste du Tertre'
+    translator: ''
+    year: '1667'
+    world: 'S-88'
+    why: 'The Dominican missionary''s own history of the French settlement of the islands, with the mission to the Caribs (host lines 9354-9440) and the Negroes'' revolt (22540-22860).'
+    url: https://archive.org/details/histoiregenerale00dute_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: du-tertre-jean-baptiste_histoire-generale-des-antilles-t1-fra_paris1667.txt
+  - title: 'La vie du vénérable père Pierre Claver'
+    author: 'Bertrand-Gabriel Fleuriau'
+    translator: ''
+    year: '1751'
+    world: 'S-84'
+    why: 'The Jesuit life of Pedro Claver and his work among the enslaved at Cartagena, written in 1751 (the port of Cartagena and the slave ships, host lines 3058-3110; the life as a whole from 699).'
+    url: https://archive.org/details/lavieduvnrablepr00fleu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751.txt
+  - title: 'Histoire du Bresil francais au seizieme siecle'
+    author: 'Paul Gaffarel'
+    translator: ''
+    year: '1878'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'A learned 1878 history of the French settlement at Guanabara Bay with the Genevan colonists and the three drowned (host lines 9414-12330) and an appendix of Villegagnon''s letters, Barre''s letters and extracts from Crespin (host lines 15712-18022).'
+    url: https://archive.org/details/histoiredubrsi00gaff
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt
+  - title: 'Comentarios reales de los Incas, tomo I (Lima 1918 edition of the Primera parte, Libros I-III)'
+    author: 'Garcilaso Inca de la Vega'
+    translator: ''
+    year: '1918'
+    world: 'S-121'
+    why: 'Garcilaso''s own account of Inca religion and of how the Incas ''rastrearon a nuestro Dios verdadero'' (Libro segundo, host line 5071), in the Urteaga edition of 1918.'
+    url: https://archive.org/details/loscomentariosre01vega
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt
+  - title: 'Die Kirche der Thomaschristen: ein Beitrag zur Geschichte der orientalischen Kirchen'
+    author: 'Wilhelm Germann'
+    translator: ''
+    year: '1877'
+    world: 'S-37'
+    why: 'A full history of the Malabar church with chapters on Mar Joseph, Mar Abraham, the Chaldean bishops and the synod of Diamper (host lines 16484-21648), based on Gouvea, Assemani and the Portuguese records.'
+    url: https://archive.org/details/diekirchedertho00germgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt
+  - title: 'La stèle chrétienne de Si-Ngan-fou, parts I-III (Variétés sinologiques 7, 12, 20)'
+    author: 'Henri Havret'
+    translator: ''
+    year: '1895-1902'
+    world: 'S-51'
+    why: 'Part II, chapter I, "La découverte", tells the finding of the stele in 1625 and the first Jesuit accounts (host lines 1036-7329); part I gives the inscription and part III the commentary with the Syriac part.'
+    url: https://archive.org/details/lastlechrtienne01havrgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt
+  - title: 'Diario historico de la rebelion y guerra de los pueblos Guaranis, del año de 1754'
+    author: 'Tadeo Xavier Henis'
+    translator: ''
+    year: '1836'
+    world: 'society-of-jesus-1650-1814 (S-29, the Seven Towns and the Guarani war after the treaty of 1750, held ahead of its entry)'
+    why: 'S-29: a Jesuit parish priest''s day-by-day account of the Guarani resistance to the treaty of 1750 (paragraph 1, host line 284, to the abandoning and burning of San Miguel, paragraphs 114-115, host lines 3071-3110), in a Spanish version printed with a crown-side editor''s discourse (host lines 51-274).'
+    url: https://archive.org/details/diariohistoricod13216gut
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg.txt
+  - title: 'Orbe seráfico novo brasílico, Parte primeira (1761)'
+    author: 'Antonio de Santa Maria Jaboatão'
+    translator: ''
+    year: '1761'
+    world: 'S-82'
+    why: 'The chronicle of the Franciscan province of Brazil, the order''s own account of its houses, Indian missions and martyrs from 1500 (Livro anteprimeiro from host line 16970).'
+    url: https://archive.org/details/orbeseraficonovo00jabo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: jaboatao-antonio-de-santa-maria_novo-orbe-serafico-brasilico-por_lisboa1761.txt
+  - title: 'China monumentis, qua sacris qua profanis ... illustrata'
+    author: 'Athanasius Kircher'
+    translator: ''
+    year: '1667'
+    world: 'S-51'
+    why: 'Kircher''s Pars I interprets the Xi''an stone, with the finding of 1625, the Syriac names and a Latin word-by-word interpretation (host lines 747-10466, 7157).'
+    url: https://archive.org/details/A148146
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667.txt
+  - title: 'Historiadores de Indias, tomo I: Apologética historia de las Indias (Las Casas)'
+    author: 'Bartolomé de las Casas (ed. Manuel Serrano y Sanz)'
+    translator: ''
+    year: '1909'
+    world: 'S-60'
+    why: 'Las Casas''s Apologética historia sumaria in the 1909 Madrid edition, his argument that the Indians'' religion and culture stand with the peoples of antiquity (host lines 625-92532).'
+    url: https://archive.org/details/historiadoresdei01serr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt
+  - title: 'Histoire d''un voyage fait en la terre du Bresil, autrement dite Amerique'
+    author: 'Jean de Lery'
+    translator: ''
+    year: '1578'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'Lery''s own eyewitness account of the Genevan company at Fort Coligny, Villegagnon''s change in religion and the Eucharist quarrel (Chapter VI, host line 4218), and the three Genevans he reports drowned (host lines 19130-19142).'
+    url: https://archive.org/details/histoiredunvoyag06lryj
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578.txt
+  - title: 'Histoire d''un voyage faict en la terre du Bresil, tome I (Gaffarel''s edition)'
+    author: 'Jean de Lery'
+    translator: ''
+    year: '1880'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'Gaffarel''s 1880 edition of Lery''s 1580 text, tome I, with the Genevan company, Villegagnon''s letter to Calvin (host line 1424) and Chapter VI on the mission at Fort Coligny (host line 4025), in clean modern setting beside Lery''s own words.'
+    url: https://archive.org/details/histoiredunvoya00gaffgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880.txt
+  - title: 'Histoire d''un voyage faict en la terre du Bresil, tome II (Gaffarel''s edition)'
+    author: 'Jean de Lery'
+    translator: ''
+    year: '1880'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'Lery''s report of the five who went back to Fort Coligny and of the three Genevans Villegagnon had drowned (host lines 6290-6294 and 7484-7492), with the Tupi colloque (host line 5047).'
+    url: https://archive.org/details/histoiredunvoya01gaffgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880.txt
+  - title: 'Narratives of the Rites and Laws of the Yncas'
+    author: 'Cristobal de Molina; Santa Cruz Pachacuti; Francisco de Avila; Polo de Ondegardo (trans. Clements R. Markham)'
+    translator: 'Clements R. Markham'
+    year: '1873'
+    world: 'S-86'
+    why: 'Markham''s English of Molina''s Fables and Rites, with the Taki Onqoy passage on the Andean apostasy of the 1560s (host lines 3184-3320), plus Santa Cruz Pachacuti, Avila and Polo.'
+    url: https://archive.org/details/narrativesofrite00moli
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt
+  - title: 'Relación de las fábulas y ritos de los Incas (with the Relación de la conquista y población del Perú)'
+    author: 'Cristóbal de Molina'
+    translator: ''
+    year: '1916'
+    world: 'S-86'
+    why: 'Molina''s own Spanish, with Urteaga''s notes, including the Taki Onqoy account of the Parinacocha apostasy and the huacas that were said to have risen again (host lines 6099-6360).'
+    url: https://archive.org/details/relacion-de-la-fabulas-y-ritos-de-los-incas-relacion-de-la-conquista-y-poblacion-del-peru
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt
+  - title: 'Catecismo de la lengua guaraní'
+    author: 'Antonio Ruiz de Montoya'
+    translator: ''
+    year: '1640'
+    world: 'the-society-of-jesus'
+    why: 'Montoya''s Guaraní catechism with the Spanish in parallel lines, the Christian doctrine as the Guaraní of the reductions were taught it (the text from host line 748).'
+    url: https://archive.org/details/catecismodelalen00ruiz
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640.txt
+  - title: 'Conquista espiritual de la Compañía de Jesús del Paraguay, Paraná, Uruguay y Tape (Bilbao reprint)'
+    author: 'Antonio Ruiz de Montoya'
+    translator: ''
+    year: '1892'
+    world: 'the-society-of-jesus'
+    why: 'A clean modern-type reprint of Montoya''s book, so the Guairá chapters (host line 1236) and the flight down the Paraná (host line 6537) can be quoted in legible type beside the 1639 print.'
+    url: https://archive.org/details/conquistaespiri00montgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892.txt
+  - title: 'Conquista espiritual hecha por los religiosos de la Compañía de Jesús, en las provincias del Paraguay, Paraná, Uruguay y Tape'
+    author: 'Antonio Ruiz de Montoya'
+    translator: ''
+    year: '1639'
+    world: 'the-society-of-jesus'
+    why: 'Montoya''s own first-edition account of the Guairá towns, the São Paulo raids and the flight down the Paraná, with the entry into Guairá at host line 747 and the sack of Villa Rica at host line 4774.'
+    url: https://archive.org/details/A1100623
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639.txt
+  - title: 'Tesoro de la lengua guaraní'
+    author: 'Antonio Ruiz de Montoya'
+    translator: ''
+    year: '1639'
+    world: 'the-society-of-jesus'
+    why: 'Montoya''s Guaraní-Spanish dictionary, where Guaraní words for God, Church and the Christian life can be read as the missionaries fixed them (dictionary from host line 811, address to the priests at about host line 560).'
+    url: https://archive.org/details/tesorodelalengua00ruiz
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639.txt
+  - title: 'Cartas do Brasil do padre Manoel da Nobrega (1549-1560), Cartas Jesuiticas I'
+    author: 'Manuel da Nóbrega'
+    translator: ''
+    year: '1886'
+    world: 'S-82'
+    why: 'The Jesuit founder of the Brazil mission writing in 1549-1560 about the villages, the Indians and the settlers, with the editor''s notes and Franco''s life of him (letters from host line 8976).'
+    url: https://archive.org/details/cartaaaapdrmnelnobrg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886.txt
+  - title: 'Rituale, seu Manuale Peruanum'
+    author: 'Luis Jerónimo de Oré'
+    translator: ''
+    year: '1607'
+    world: 'new-spain-and-andes-mission-born-christianity'
+    why: 'A Franciscan sacramental manual with the rite''s formulae in Quechua, Aymara, Puquina, Mochica and Guaraní (Guaraní at host lines 6748-6765 and 24383-24560), the Franciscan side of the mission language work.'
+    url: https://archive.org/details/bub_gb_wzdqVUKOFEgC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt
+  - title: 'Relation des missions des PP. de la Compagnie de Jésus dans les Isles et dans la terre ferme de l''Amérique méridionale'
+    author: 'Pierre Pelleprat'
+    translator: ''
+    year: '1655'
+    world: 'S-88'
+    why: 'The Jesuit mission to the French Antilles and Guiana, with the chapter on teaching the enslaved Africans and Carib slaves (host lines 2310-2926).'
+    url: https://archive.org/details/relationdesmissi00pell_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655.txt
+  - title: 'Relacao abbreviada da republica, que os religiosos Jesuitas das provincias de Portugal, e Hespanha, estabeleceraõ nos dominios ultramarinos das duas monarchias'
+    author: 'Marques de Pombal (Sebastiao Jose de Carvalho e Melo; attribution by the record)'
+    translator: ''
+    year: '1757'
+    world: 'society-of-jesus-1650-1814 (S-29, the Seven Towns and the Guarani war after the treaty of 1750, held ahead of its entry)'
+    why: 'S-29: the Portuguese crown''s printed account of the Guarani war of 1754-56 blaming the Jesuits (host lines 66-1948, San Miguel at 769-775), with the attached documents (host lines 1950 ff.).'
+    url: https://archive.org/details/relaaabbrevi00pomb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757.txt
+  - title: 'Tratado de limites das conquistas entre D. Joao V e D. Fernando VI (Treaty of Madrid, 1750)'
+    author: 'Portugal and Spain (John V and Ferdinand VI)'
+    translator: ''
+    year: '1750'
+    world: 'society-of-jesus-1650-1814 (S-29, the Seven Towns and the Guarani war after the treaty of 1750, held ahead of its entry)'
+    why: 'S-29: the crown text that set the removal of the Jesuit missions'' Indians from the east bank of the Uruguay (Article XVI, host lines 1342-1370 Portuguese and 1384-1412 Spanish), in the printing of its own year.'
+    url: https://archive.org/details/tratadodelimites00port
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750.txt
+  - title: 'The Voyage of François Pyrard of Laval, vol. II part I (Goa)'
+    author: 'François Pyrard (tr. and ed. Albert Gray)'
+    translator: 'Albert Gray'
+    year: '1888'
+    world: 'S-08'
+    why: 'A visitor''s description of Goa in 1609 and after: its churches (host line 3884), the archbishop, the Inquisition and the ceremonies (6301, 6466) and the Portuguese and other Christians (7309).'
+    url: https://archive.org/details/voyageoffrancois02pyra
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: pyrard-francois_voyage-to-the-east-indies-v2-pt1_gray-hakluyt1888.txt
+  - title: 'Historia de la provincia de S. Vicente de Chiapa y Guatemala'
+    author: 'Antonio de Remesal'
+    translator: ''
+    year: '1619'
+    world: 'S-60'
+    why: 'The Dominican chronicle of Chiapa and Guatemala, with Las Casas''s life as friar and bishop of Chiapa (Libro tercero from host line 12672, Libro cuarto from 20980).'
+    url: https://archive.org/details/historiadelaprov00reme
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619.txt
+  - title: 'Historia da America Portugueza desde o anno de 1500 ate o de 1724'
+    author: 'Sebastião da Rocha Pitta'
+    translator: ''
+    year: '1730'
+    world: 'S-85'
+    why: 'The standard colonial history of Portuguese America, whose Book VIII tells the Palmares republic and its destruction (host lines 22398-23207).'
+    url: https://archive.org/details/historiadaameric00roch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: rocha-pitta-sebastiao-da_historia-da-america-portugueza-por_lisboa1730.txt
+  - title: 'The History of that Great and Renowned Monarchy of China'
+    author: 'Álvaro Semedo'
+    translator: 'an unnamed person of quality'
+    year: '1655'
+    world: 'S-51'
+    why: 'An English book of 1655 (title page: "Lately written in Italian") with Semedo''s account of the finding of the stone and its inscription (Part I, chapter 31, host lines 9462-10139).'
+    url: https://archive.org/details/historyofthatgre00seme
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt
+  - title: 'Imperio de la China i cultura evangélica en él'
+    author: 'Álvaro Semedo (pub. Manuel de Faria i Sousa)'
+    translator: ''
+    year: '1642'
+    world: 'S-51'
+    why: 'The Jesuit account of the finding of the stone near Siganfu and its inscription, in Spanish (Tercera parte, chapter I, host lines 8806-9662).'
+    url: https://archive.org/details/imperiodelachina00seme_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt
+  - title: 'Historia de la provincia del Paraguay de la Compania de Jesus, tomo I'
+    author: 'Nicolas del Techo'
+    translator: 'Manuel Serrano y Sanz'
+    year: '1897'
+    world: 'the-society-of-jesus (S-28, the Paraguay river missions to 1650, held ahead of its entry)'
+    why: 'S-28: tome I of the Jesuit Techo''s history, Books I and II, the background of the Paraguay missions from the first entries to about 1605 (Book I, host line 7197; Book II, host line 11235), with the editor''s prologue on the Latin edition of 1673 (host lines 240-6384).'
+    url: https://archive.org/details/historiadelapro00techgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897.txt
+  - title: 'Historia de la provincia del Paraguay de la Compania de Jesus, tomo II'
+    author: 'Nicolas del Techo'
+    translator: 'Manuel Serrano y Sanz'
+    year: '1897'
+    world: 'the-society-of-jesus (S-28, the Paraguay river missions to 1650, held ahead of its entry)'
+    why: 'S-28: tome II of the Jesuit Techo''s history, Books III-V (1607 to about 1617), with the founding of the first reductions of the Guaira (host lines 3655-3836) and the first mention of the Brazilian slave-hunters (host lines 5909-5915).'
+    url: https://archive.org/details/historiadelapro03techgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897.txt
+  - title: 'Historia de la provincia del Paraguay de la Compania de Jesus, tomo III'
+    author: 'Nicolas del Techo'
+    translator: 'Manuel Serrano y Sanz'
+    year: '1897'
+    world: 'the-society-of-jesus (S-28, the Paraguay river missions to 1650, held ahead of its entry)'
+    why: 'S-28: tome III of the Jesuit Techo''s history, Books VI-VIII (from 1618), the founding of reductions in the Guaira and Parana before the Mamaluco raids (host lines 1367, 2285, 2335, 3045-3660).'
+    url: https://archive.org/details/historiadelaprov03tech
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897.txt
+  - title: 'Historia de la provincia del Paraguay de la Compania de Jesus, tomo IV'
+    author: 'Nicolas del Techo'
+    translator: 'Manuel Serrano y Sanz'
+    year: '1897'
+    world: 'the-society-of-jesus (S-28, the Paraguay river missions to 1650, held ahead of its entry)'
+    why: 'S-28: tome IV of the Jesuit Techo''s history, Books IX-XI (from 1629), with the origin of the Mamelucos (host line 847) and the destruction of the Guaira reductions (host lines 1016-1351).'
+    url: https://archive.org/details/historiadelaprov04tech
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t4-spa_serrano1897.txt
+  - title: 'Historia de la provincia del Paraguay de la Compania de Jesus, tomo V'
+    author: 'Nicolas del Techo'
+    translator: 'Manuel Serrano y Sanz'
+    year: '1897'
+    world: 'the-society-of-jesus (S-28, the Paraguay river missions to 1650, held ahead of its entry)'
+    why: 'S-28: the last tome of the Jesuit Techo''s history, Books XII-XIV (about 1637-1645), with the Mamaluco raids on the Guaira and the move of its reductions (host lines 327-543).'
+    url: https://archive.org/details/historiadelapro04techgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897.txt
+  - title: 'Les Singularitez de la France Antarctique'
+    author: 'Andre Thevet'
+    translator: ''
+    year: '1558'
+    world: 'the-reformed-cities-zurich-and-geneva'
+    why: 'The Franciscan cosmographer who sailed with Villegagnon describes the French settlement at Guanabara Bay in 1558, before the break with the Genevans (host lines 4947-5130, 7510-7562): the contemporary Catholic side of the story Lery tells.'
+    url: https://archive.org/details/DELTA54095RES
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558.txt
+  - title: 'Chronica da Companhia de Jesu do Estado do Brasil, Tomo primeiro'
+    author: 'Simão de Vasconcellos'
+    translator: ''
+    year: '1663'
+    world: 'S-82'
+    why: 'The Jesuit province''s own chronicle of the founding of the Brazil mission and the life of Nóbrega, written in 1663 (Chronica Book I from host line 20532).'
+    url: https://archive.org/details/chronicadacompan02vasc
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663.txt
+  - title: 'Historia do Brasil 1500-1627 (revised by Capistrano de Abreu, 1918)'
+    author: 'Frei Vicente do Salvador'
+    translator: ''
+    year: '1918'
+    world: 'S-82'
+    why: 'The first history of Brazil, by a Bahian Franciscan in 1627, covering the settlement and the early colony (Books I-V from host line 2341).'
+    url: https://archive.org/details/historia-do-brasil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: vicente-do-salvador_historia-do-brasil-1500-1627-por_capistrano1918.txt
+  - title: 'Explicación de el catechismo en lengua guaraní'
+    author: 'Nicolás Yapuguay'
+    translator: ''
+    year: '1724'
+    world: 'society-of-jesus-1650-1814'
+    why: 'A Guaraní cacique''s own explanation of the catechism in Guaraní, printed at a reduction, praised in its preface at host lines 222-228, with the Franciscan Bolaños''s prayers at host line 268.'
+    url: https://archive.org/details/explicaciondeelc00yapu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724.txt
+  - title: 'Sermones y exemplos en lengua guaraní'
+    author: 'Nicolás Yapuguay'
+    translator: ''
+    year: '1727'
+    world: 'society-of-jesus-1650-1814'
+    why: 'Guaraní sermons and exempla attributed to a Guaraní cacique and printed at a reduction, with the Latin licence naming P. Paulo Restivo at host lines 71-74 and the Christmas sermon from host line 103.'
+    url: https://archive.org/details/sermonesyexemplo00yapu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727.txt
+  - title: 'Apostolica, y penitente vida de el V. P. Pedro Claver, de la Compañia de Iesus'
+    author: 'José Fernández'
+    translator: ''
+    year: '1666'
+    world: 'the-society-of-jesus (S-84, Black Catholics of Cartagena, held ahead of its entry)'
+    why: 'S-84: the Jesuit life of Pedro Claver from the Cartagena informations, with his ministry to the enslaved Africans arriving at Cartagena (host lines 6957-7060).'
+    url: https://archive.org/details/apostolicaypenit00fern_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 6, 2026-12-04: host metadata read, title page read in the OCR, rights read, host text fetched twice, byte count equal to the listed size, body checked byte for byte against the second download'
+    status: downloaded
+    vendored_as: fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt
   - title: 'Den Swenska Psalm-Boken (1695, revised), Stockholm 1796'
     author: 'The Church of Sweden''s psalmbook of 1695, revised'
     translator: ''

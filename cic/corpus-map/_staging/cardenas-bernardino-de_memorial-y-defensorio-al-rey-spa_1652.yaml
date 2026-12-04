@@ -1,0 +1,16 @@
+source_file: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652.txt
+assignments:
+- row_id: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652--memorial-y-defensorio
+  work: Memorial y defensorio al Rey (year 1652 inferred; the record gives 1640?)
+  author: cardenas-bernardino-de
+  locus: the sumario (about host line 311); the memorial (from 565); the reductions of the Paraná and
+    Uruguay (1037, 4034-4095, 8930, 13288)
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: A contemporary opponent's printed case against the Jesuits of the Paraguay reductions, written
+    by a Franciscan lay brother for the Franciscan bishop of Paraguay; a partisan primary source in its
+    own language, to be read against Montoya, not as a neutral account; the year is inferred and the OCR
+    is fair, so quotes need the page image. Held ahead of S-28 (the Paraguay river missions to 1650).
+  language: spa

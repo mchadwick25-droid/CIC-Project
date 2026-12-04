@@ -1,0 +1,14 @@
+source_file: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt
+assignments:
+- row_id: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847--narrativa-epistolar-de-uma-viagem-e-missao-jesuitica
+  work: Narrativa epistolar de uma viagem e missão jesuitica, 1583-1590 (Lisbon, 1847, the record's year)
+  author: cardim-fernao
+  locus: the two letters from file line 228 (host line 216) to file line 4377 (host line 4365)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: a Jesuit visitor''s companion writing home in 1583-1590 about the
+    colleges and Indian villages; OCR fair, so ready to quote only once checked against the scan. Held
+    ahead of S-82.'
+  language: por

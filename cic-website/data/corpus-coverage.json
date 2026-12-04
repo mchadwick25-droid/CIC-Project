@@ -14593,6 +14593,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "La stèle chrétienne de Si-Ngan-fou (Chang-hai, 1895-1902)",
+          "author": "havret-henri",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1895, 1897 and 1902, read at the title leaves). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the only hits are OCR noise and numbers: \"1624 ad 2020\" in a calendar of years at host line 739, \"1950 nouveaux noms\" at 3733, \"2000 et plus\" at 14925 and 14933; no year of 1931 or later in the printed text), and read the last 80 lines (the publisher's list of Variétés sinologiques and other works; no notice)."
+        },
+        {
           "work": "Ishoyahb III, Liber epistularum, tr. Duval (1905)",
           "author": "ishoyahb-iii",
           "role": "tradition",
@@ -14601,12 +14609,36 @@
           "rights": "Public Domain (pd-us-by-date: published 1905); the archive.org record carries the Public Domain Mark"
         },
         {
+          "work": "China monumentis ... illustrata (Amsterdam, 1667, Latin)",
+          "author": "kircher-athanasius",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1667, read at host line 48). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark), contributor Biblioteca de la Universidad de Sevilla; no possible-copyright-status. Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (none), and read the last 80 lines (the list of Kircher's works, numbers 29-33, the note to the reader and \"Juxta Exemplar ROMAE, Typis Varesii. Superiorum Permissu\"; no notice). Alternate scans of the same book exist (gri_33125008463396, Getty, record says NOT_IN_COPYRIGHT, djvu.txt 860,768 bytes; BIUSante_00988, 775,141; b33551364, 831,173; McGillLibrary-126082-3028, 880,907) and were NOT compared: archive.org refused the download of the Getty text on this day, so the Sevilla scan is taken without an OCR comparison."
+        },
+        {
           "work": "Legge's lecture on the Nestorian Monument, with his sketch of later Christian missions in China (1888)",
           "author": "legge",
           "role": "context",
           "confidence": "provisional",
           "source_file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt",
           "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record carries no rights field, so the imprint date is the basis. The scan carries no notice against reproduction."
+        },
+        {
+          "work": "Imperio de la China i cultura evangélica en él (Madrid, 1642)",
+          "author": "semedo-alvaro",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1642, read at host line 126). The archive.org record gives no licence and no possible-copyright-status; contributor Boston College Libraries (Burns Library copy), sponsor Boston Library Consortium Member Libraries. Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (none), and read the last 80 lines (the alphabetical index, ending at \"Zz\"; no notice)."
+        },
+        {
+          "work": "The History of that Great and Renowned Monarchy of China (London, 1655, English)",
+          "author": "semedo-alvaro",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1655, the record's year because the OCR of the date is damaged). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT; contributor University of California Libraries (Robert E. Gross Collection). Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (one hit, \"2006 years\" at host line 6683, which is a count of years in the text), and read the last 80 lines (the end of the text and plate and ornament noise; no notice)."
         },
         {
           "work": "Synodicon Orientale: appendix, the synods of Timothy I (late eighth century)",
@@ -22806,6 +22838,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Histoire des martyrs (1619 edition), Tome 2: the church in Brazil and the martyrdom of Jean du Bordel, Matthieu Vermeil and Pierre Bourdon (1556-58)",
+          "author": "crespin",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887, the title leaf). The archive.org record gives no rights, licence-url or possible-copyright-status field and the item is not access-restricted. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": no hit in the printed text. The grep for years 1931 to 2029 gives one hit, \"2010\", inside the Internet Archive notice at host line 6, which is stripped."
+        },
+        {
           "work": "Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension), Tome troisieme, Livres VIII-XII",
           "author": "crespin",
           "role": "context",
@@ -22828,6 +22868,14 @@
           "confidence": "provisional",
           "source_file": "quick_synodicon-in-gallia-reformata_1692.txt",
           "rights": "Public Domain (published 1692, read off the imprint in the OCR itself; far past the 95-year rule)"
+        },
+        {
+          "work": "Histoire du Bresil francais au seizieme siecle (1878)",
+          "author": "gaffarel-paul",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878, the title leaf). The archive.org record gives no rights, licence-url or possible-copyright-status field. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": no hit in the printed text. The grep for years 1931 to 2029 gives one hit, \"2010\", inside the Internet Archive notice at host line 51, which is stripped."
         },
         {
           "work": "Histoire ecclésiastique des Églises Vaudoises, Tome premier, the chapters on the synod of 1532 and the Geneva connection",
@@ -22916,6 +22964,30 @@
           "confidence": "provisional",
           "source_file": "knox_works-v2_laing1895.txt",
           "rights": "Public Domain (printed 1895, more than 95 years ago; Project Gutenberg's own catalogue line: \"Public domain in the USA.\")"
+        },
+        {
+          "work": "Histoire d'un voyage faict en la terre du Bresil, tome I (Gaffarel's edition of 1880, Lery's 1580 text)",
+          "author": "lery-jean-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1880, the title leaf and the record). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": the only hits are inside the Google preamble (host lines 1-125, stripped) and a Latin line of tome I (host line 8564, \"digitis\"). The grep for years 1931 to 2029 gives no hit."
+        },
+        {
+          "work": "Histoire d'un voyage faict en la terre du Bresil, tome II (Gaffarel's edition of 1880, Lery's 1580 text)",
+          "author": "lery-jean-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1879-1880, the colophon and the record). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": the hits are inside the Google preamble (host lines 1-111, stripped) and the OCR word \"abnfears\" (host line 4781), which contains the letters \"bnf\". The grep for years 1931 to 2029 gives no hit."
+        },
+        {
+          "work": "Histoire d'un voyage fait en la terre du Bresil (1578, first edition)",
+          "author": "lery-jean-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1578, the title leaf, host line 63). The archive.org record carries no rights, licence-url or possible-copyright-status field and the item is not access-restricted. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits\", \"creative commons\", \"http\": no hit. The grep for years 1931 to 2029 gives one hit, host line 543, \"Le fosse de pres de 2000. lieues de mer\", a distance in leagues in Lery's preface, not a date."
         },
         {
           "work": "Appendix: letters and papers of Cyril Lucaris in Latin, with an Italian 'Instruttione' and a 'Comandamento' (an Ottoman command concerning the Patriarch) in Italian",
@@ -23084,6 +23156,14 @@
           "confidence": "provisional",
           "source_file": "synod-of-dort_articles-with-history-of-events_scott1831.txt",
           "rights": "Public Domain (published 1831, title page and copyright notice read in the file; public domain by date)"
+        },
+        {
+          "work": "Les Singularitez de la France Antarctique (Paris, 1558, the record's year)",
+          "author": "thevet-andre",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1558, the record's date). The archive.org record gives rights \"domaine public\" and licenseurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); it carries no restriction notice and is not access-restricted. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits\", \"creative commons\", \"http\", \"gallica\", \"bnf\": no hit. The grep for years 1931 to 2029 gives no hit. Three other 1558 scans were looked at: lessingularitezd00thev_0 (John Carter Brown Library, a different printing, Antwerp: Plantin, 1558; no licence field; its OCR prints the long s as a special glyph and reads Villegagnon's name only in garbled forms (\"F ilegagnon\", \"Pillegagnon\"), so it was not taken); the Padua scan Les-singularitez-de-la-France-antarctique-...-PHAIDRA_o_400921 (Paris, heritiers de Maurice de la Porte, 1558, but its licenseurl is CC BY-NC-SA 4.0, a restriction, so it was not taken); and lessingularitez00thevgoog, which is not a 1558 scan at all (see the report: it is Paul Gaffarel's edition of 1878)."
         },
         {
           "work": "Ursinus, Commentary on the Heidelberg Catechism (English)",
@@ -24628,6 +24708,14 @@
           "confidence": "provisional",
           "source_file": "crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885.txt",
           "rights": "Public Domain (published 1885; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Histoire des martyrs (1619 edition), Tome 2: Livres V-VII, the French and other martyrs of 1553-1559",
+          "author": "crespin",
+          "role": "antecedent",
+          "confidence": "provisional",
+          "source_file": "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887, the title leaf). The archive.org record gives no rights, licence-url or possible-copyright-status field and the item is not access-restricted. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": no hit in the printed text. The grep for years 1931 to 2029 gives one hit, \"2010\", inside the Internet Archive notice at host line 6, which is stripped."
         },
         {
           "work": "Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension), Tome troisieme, Livres VIII-XII",
@@ -26374,6 +26462,14 @@
           "rights": "Public Domain (published 1885; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Histoire des martyrs (1619 edition), Tome 2: the Vaudois of Piedmont, 'Touchant quelques eglises des fideles en certains endroits de Piedmont'",
+          "author": "crespin",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1887, the title leaf). The archive.org record gives no rights, licence-url or possible-copyright-status field and the item is not access-restricted. I looked at the last 80 lines and grepped the whole file for \"reference only\", \"not for reproduction\", \"reproduced from\", \"microfilm\", \"copyright\", \"droits reserves\", \"creative commons\": no hit in the printed text. The grep for years 1931 to 2029 gives one hit, \"2010\", inside the Internet Archive notice at host line 6, which is stripped."
+        },
+        {
           "work": "Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension), Tome troisieme, Livres VIII-XII",
           "author": "crespin",
           "role": "context",
@@ -26564,6 +26660,14 @@
           "rights": "Public Domain (published 1907, more than 95 years ago; the host marks the item NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Arte de grammatica da lingua mais usada na costa do Brasil (Platzmann's 1874 issue)",
+          "author": "anchieta-jose-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874, where read: title page). The archive.org record gives possible-copyright-status 'The Library of Congress is unaware of any copyright restrictions for this item.' and no licenceurl. The last 80 lines and a grep for copyright, reproduction, Library of Congress, digitiz and Google found no notice, and the grep for years 1931-2029 found none."
+        },
+        {
           "work": "The Archpriest Controversy, Vol. I: the Jesuit and Archpriest side (Garnet's circular of 1598, Parsons to Garnet, Blackwell's letters and orders, Holtby's letter to a lady, 1601)",
           "author": "archpriest-controversy",
           "role": "tradition",
@@ -26652,6 +26756,22 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Memorial y defensorio al Rey (year 1652 inferred; the record gives 1640?)",
+          "author": "cardenas-bernardino-de",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652.txt",
+          "rights": "Public Domain (pd-us-by-date: published about 1652, inferred as above, and in any case before 1931 because the latest date in the text is 1652). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark), contributor Biblioteca de la Universidad de Sevilla; no possible-copyright-status is recorded. Searched the whole text for copyright, reproduction and microfilm notices (none; only the library stamp \"UNIVERSIDAD DE SEVILLA\" at the very end) and for any year from 1931 to 2029 (none), and read the last 80 lines (the end of a leaf and the stamp, no notice)."
+        },
+        {
+          "work": "Narrativa epistolar de uma viagem e missão jesuitica, 1583-1590 (Lisbon, 1847, the record's year)",
+          "author": "cardim-fernao",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847, the record's year). The archive.org record gives rights 'domaine public' and licenceurl http://creativecommons.org/publicdomain/mark/1.0/. The last 80 lines (OCR of a manuscript facsimile) and a grep for copyright, reproduction, microfilm and library wording found no notice, and the grep for years 1931-2029 found none."
+        },
+        {
           "work": "Unpublished Documents relating to the English Martyrs, Vol. I, 1584-1603: the Jesuit-written documents (letters of Weston, Walpole, Southwell and other Jesuits of the English mission)",
           "author": "catholic-record-society",
           "role": "tradition",
@@ -26722,6 +26842,22 @@
           "confidence": "assigned",
           "source_file": "faber_memoriale-lat_1873.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Apostolica, y penitente vida de el V. P. Pedro Claver (Zaragoza, 1666)",
+          "author": "fernandez-jose",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1666, the title page, host line 141). The archive.org record carries no licence, rights or possible-copyright-status field and the item is not access-restricted. The text was searched for copyright, reproduction, digitization and microfilm notices (none) and for years 1931-2029 (one hit, host line 27951, \"19865\", OCR noise: a garbled running head in the body of the text, not in the index); the last 80 lines are the end of the index of chapters, with no notice."
+        },
+        {
+          "work": "Fleuriau, La vie du vénérable père Pierre Claver (Paris, 1751)",
+          "author": "fleuriau-bertrand-gabriel",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1751, host line 58). The record gives no possible-copyright-status. Searched the whole text for 'copyright', 'reproduc', 'microfilm', 'John Carter' and 'digitized' (no hits) and read the last 80 lines (they hold the Latin office of the saint, with no notice), and searched for years 1931-2029 (no hits)"
         },
         {
           "work": "Monumenta Xaveriana, Tomus I: Xavier's letters and other writings",
@@ -27284,6 +27420,38 @@
           "rights": "Public Domain (published 1908, more than 95 years ago; the host marks the item NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Catecismo de la lengua guaraní (Madrid, 1640, the record's year)",
+          "author": "montoya-antonio-ruiz",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1640, the record's date, bounded below by the tax of 5 December 1639, host line 415). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (none), and read the last 80 lines (OCR noise from the end of the volume, no notice)."
+        },
+        {
+          "work": "Conquista espiritual (Madrid, 1639, first edition)",
+          "author": "montoya-antonio-ruiz",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1639, read from the privilege and tax, host lines 39 and 47). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark), contributor/publisher \"En Madrid : en la imprenta del Reyno\", collection bibliotecauniversitariadesevilla; no possible-copyright-status is recorded. Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (none), and read the last 80 lines (the end of the index and the printer's line, no notice). A second upload of the same edition (archive.org item conquista-espiritual-hecha-por-los-religiosos-de-la-compania-de-iesus, from the Fundación Ignacio Larramendi) carries CC BY-NC-ND 4.0 and was NOT used, because this unrestricted scan exists."
+        },
+        {
+          "work": "Conquista espiritual, Bilbao reprint (record's year 1892)",
+          "author": "montoya-antonio-ruiz",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1892, the record's date). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the kept text for copyright, reproduction and microfilm notices (none; the only hits are in the removed Google preamble) and for any year from 1931 to 2029 (none), and read the last 80 lines (the end of the index, no notice)."
+        },
+        {
+          "work": "Tesoro de la lengua guaraní (Madrid, 1639)",
+          "author": "montoya-antonio-ruiz",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1639, read from the privilege and tax, host lines 55 and 68). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (none), and read the last 80 lines (OCR noise from the end of the volume, no notice)."
+        },
+        {
           "work": "The Life of Father John Gerard (Morris's biography, built on long verbatim translated extracts from Gerard's Latin Autobiography)",
           "author": "morris-john",
           "role": "tradition",
@@ -27346,6 +27514,14 @@
           "confidence": "assigned",
           "source_file": "nadal_scholia-in-constitutiones-lat_1883.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Cartas do Brasil 1549-1560 (Cartas Jesuiticas I, Rio de Janeiro, 1886, ed. Valle Cabral)",
+          "author": "nobrega-manuel-da",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886, where read: title page and Preface). The archive.org record carries licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark) and no possible-copyright-status. The last 80 lines (the index) and a grep for copyright, reproduction, digital-library and microfilm wording found no notice. The grep for years 1931-2029 finds only two hits, host lines 17419 and 19720 ('DO BRASIL (1957)', running heads of pages 119 and 123): OCR noise for '(1557)', the year of the letters on those pages. No year after 1931 is printed in the work."
         },
         {
           "work": "Historia da Etiopia, Books III and IV (Paez), Portuguese text edited by Beccari",
@@ -27524,6 +27700,46 @@
           "rights": "Public Domain (published 1694, more than 95 years before 2026; public domain by date)"
         },
         {
+          "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo I (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record (the title leaf of this tome shows no year; the year 1897 is read on the title leaf of tome II); the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none: they hold the printer's colophon and a New York Public Library reference-department circulation label, \"This book is under no circumstances to be taken from the Building\" in garbled OCR, which is not a rights notice) and for years 1931 to 2029 (no hit)"
+        },
+        {
+          "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo II (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record and the title leaf; the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none) and for years 1931 to 2029 (no hit)"
+        },
+        {
+          "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo III (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record; the Latin original is of 1673). The archive.org record gives no possible-copyright-status (collections: Princeton, majorityworldcollection, americana). I grepped the host file for copyright and reproduction notices and for years 1931 to 2029. The one notice is the library bindery line at the foot (see the Provenance note), which says only that a replacement volume was made on acid-free paper; it is not a notice against copying and is removed as the library's own addition. The only years 1931 or later are in the Princeton library stamps ('JUN 10 2004', 'JAN 23 2004', 'in 2014' of the Internet Archive colophon) and the bindery's '2004', none of them in the printed text"
+        },
+        {
+          "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo IV (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t4-spa_serrano1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record; the Latin original is of 1673). The archive.org record gives no possible-copyright-status (collections: Princeton, majorityworldcollection, americana). I grepped the host file for copyright and reproduction notices and for years 1931 to 2029. The one notice is the library bindery line at the foot (see the Provenance note), which says only that a replacement volume was made on acid-free paper; it is not a notice against copying and is removed as the library's own addition. The only years 1931 or later are in the Princeton library stamps ('JUN 10 2004', 'JAN 23 2004', 'in 2014' of the Internet Archive colophon) and the bindery's '2004', none of them in the printed text"
+        },
+        {
+          "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo V and last (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
+          "author": "techo-nicolas-del",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record (the title leaf of this tome shows no year; the year 1897 is read on the title leaf of tome II); the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none) and for years 1931 to 2029 (no hit)"
+        },
+        {
           "work": "The Travels of the Jesuits in Ethiopia (English, 1710)",
           "author": "telles",
           "role": "context",
@@ -27570,6 +27786,14 @@
           "confidence": "assigned",
           "source_file": "trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Chronica da Companhia de Jesu do Estado do Brasil, Tomo primeiro (Lisbon, 1663)",
+          "author": "vasconcelos-simao-de",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1663, where read: title page). The archive.org record gives no possible-copyright-status and no licenceurl (a John Carter Brown Library scan). The last 80 lines (OCR noise from the end papers) and a grep for copyright, reproduction, microfilm, Harvard and library wording found no notice, and the grep for years 1931-2029 found none."
         },
         {
           "work": "The Life of Father William Weston, S.J. (Morris's Life, built on his English translation of Weston's Latin autobiography)",
@@ -27897,12 +28121,36 @@
           "rights": "Public Domain (pd-us-by-date: published 1850); the archive.org record carries no rights field, so the imprint date is the basis; the host record's date of 1832 is the series' first year, and its volume field says v.19, no.3 (Mar. 1850)"
         },
         {
+          "work": "China monumentis ... illustrata (Amsterdam, 1667, Latin)",
+          "author": "kircher-athanasius",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1667, read at host line 48). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark), contributor Biblioteca de la Universidad de Sevilla; no possible-copyright-status. Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (none), and read the last 80 lines (the list of Kircher's works, numbers 29-33, the note to the reader and \"Juxta Exemplar ROMAE, Typis Varesii. Superiorum Permissu\"; no notice). Alternate scans of the same book exist (gri_33125008463396, Getty, record says NOT_IN_COPYRIGHT, djvu.txt 860,768 bytes; BIUSante_00988, 775,141; b33551364, 831,173; McGillLibrary-126082-3028, 880,907) and were NOT compared: archive.org refused the download of the Getty text on this day, so the Sevilla scan is taken without an OCR comparison."
+        },
+        {
           "work": "The Jesuit China mission in English: Purchas's 1625 abridgement of Trigault's De Christiana expeditione (from Ricci) and Pantoja's letter from Peking of 1602 (Chapters V to VIII)",
           "author": "purchas",
           "role": "context",
           "confidence": "assigned",
           "source_file": "purchas_hakluytus-posthumus-pilgrimes-v12_1906.txt",
           "rights": "Public Domain (published 1906, more than 95 years ago; the archive.org item carries no copyright-status field; the Purchas text itself is of 1625)"
+        },
+        {
+          "work": "Imperio de la China i cultura evangélica en él (Madrid, 1642)",
+          "author": "semedo-alvaro",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1642, read at host line 126). The archive.org record gives no licence and no possible-copyright-status; contributor Boston College Libraries (Burns Library copy), sponsor Boston Library Consortium Member Libraries. Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (none), and read the last 80 lines (the alphabetical index, ending at \"Zz\"; no notice)."
+        },
+        {
+          "work": "The History of that Great and Renowned Monarchy of China (London, 1655, English)",
+          "author": "semedo-alvaro",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1655, the record's year because the OCR of the date is damaged). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT; contributor University of California Libraries (Robert E. Gross Collection). Searched the whole text for copyright, reproduction and microfilm notices (none) and for years from 1931 to 2029 (one hit, \"2006 years\" at host line 6683, which is a count of years in the text), and read the last 80 lines (the end of the text and plate and ornament noise; no notice)."
         },
         {
           "work": "De Christiana expeditione apud Sinas (Trigault, from Ricci)",
@@ -27941,6 +28189,30 @@
           "confidence": "needs-ruling",
           "source_file": "benavides_memorial-que-fray-juan-de-santander-spa_1630.txt",
           "rights": "Public Domain (pd-us-by-date: a printed Spanish book of the seventeenth century; the archive.org record gives 1630 and the text names the year 1630 in words)"
+        },
+        {
+          "work": "Vida, virtudes y milagros de Francisco Solano (Madrid, 1643, the record's year)",
+          "author": "cordova-salinas-diego-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1643, the record's date, with the text's own dates of 1642 at host lines 16121 and 34180). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); contributor National Central Library of Rome, sponsor Google. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are Google's \"Digitized by Google\" stamps) and for any year from 1931 to 2029 (none), and read the last 80 lines (the end of the table of chapters and Google stamps, no notice)."
+        },
+        {
+          "work": "Garcilaso, Comentarios reales de los Incas, Primera parte, Libros I-III (Lima, 1918 edition)",
+          "author": "garcilaso-de-la-vega",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1918, host line 43 and the colophon). The archive.org record gives no possible-copyright-status and no licence. The Riva Agüero 'Elogio' and Urteaga's notes were printed in this 1918 book and are public domain by the same date. Searched the whole text for 'copyright', 'reproduc', 'Digitized' and 'Princeton' and for years 1931-2029: the only hits are '2014' in the removed Internet Archive notice (host line 47) and '2004' in a Princeton library date stamp (host line 110), which stays as a host stamp; no year of 1931 or later is printed in the book"
+        },
+        {
+          "work": "Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)",
+          "author": "las-casas",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909, host line 126 and the record). The archive.org record (Robarts, University of Toronto) gives no possible-copyright-status and no licence. Searched the whole text for 'copyright', 'reproduc', 'microfilm', 'Robarts' and 'Toronto' (the only hits are the removed notice and library card and body words) and for years 1931-2029: the only hit is '2011' in the removed Internet Archive notice and 'MAY 2 5 1978' in the removed binding card (host line 92541); no year of 1931 or later is printed in the book"
         },
         {
           "work": "Las Casas, Brevissima relacion de la destruycion de las Indias (1552), Cadiz 1821",
@@ -28007,6 +28279,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1909); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees; a stamp of 1938 near the front is a library stamp"
         },
         {
+          "work": "Molina, Fables and Rites of the Yncas (Markham's English, Hakluyt Society, 1873)",
+          "author": "molina-cristobal-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1873, host line 14 and the record). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The host copy is a later photo-reprint by Burt Franklin (New York); its publisher's lines are removed, see the provenance note. Searched the whole text for 'copyright', 'reproduc', 'permission' and for years 1931-2029: no year of 1931 or later appears; the only hits for 'permission' are body words (host lines 2127, 2181, 2285), and 'reprinted by permission' is in the removed reprint lines"
+        },
+        {
+          "work": "Molina, Relación de las fábulas y ritos de los Incas (Lima, 1916 edition by Urteaga)",
+          "author": "molina-cristobal-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1916, read in the preface at host line 438). The archive.org record carries the uploader's licence, licenseurl https://creativecommons.org/licenses/by-nc-nd/4.0/ (uploader info@larramendi.es, the Fundación Ignacio Larramendi, record date 2020); that licence concerns the foundation's digital copy, not the 1916 text. A search of archive.org by title, creator and full text found no other scan of the 1916 edition (relacion-de-las-fabulas-y-ritos-de-los-incas is a modern critical edition and is not used), so the text is brought in on its date under Mark's rule of December 2026, with nothing of the uploader's kept. Searched the whole text for 'copyright', 'reproduc', 'larramendi', 'creative' and 'derechos' and for years 1931-2029: no notice and no such year appears (the 'reproduc' and 'derechos' hits are body words)"
+        },
+        {
           "work": "Historia de los indios de la Nueva Espana (written 1536-1541)",
           "author": "motolinia",
           "role": "context",
@@ -28015,12 +28303,28 @@
           "rights": "Public Domain (published 1914, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Rituale, seu Manuale Peruanum (Naples, 1607)",
+          "author": "ore-luis-jeronimo",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1607, read from the licence at host line 537 and the record). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); contributor National Central Library of Rome, sponsor Google. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are Google's \"Digitized by Google\" stamps between leaves) and for any year from 1931 to 2029 (none), and read the last 80 lines (Google stamps and the index leaf, no notice)."
+        },
+        {
           "work": "Pareja, Confessionario en lengua castellana y timuquana (1613)",
           "author": "pareja",
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt",
           "rights": "Public Domain (pd-us-by-date: a printed book of the seventeenth century; the archive.org record gives 1613; the year digits are not legible in the OCR)"
+        },
+        {
+          "work": "Remesal, Historia de la provincia de S. Vicente de Chiapa y Guatemala (Madrid, 1619)",
+          "author": "remesal-antonio-de",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1619, the record's date, consistent with the printed licences of 1619 and tasa of 1620). The archive.org record gives possible-copyright-status 'NOT IN COPYRIGHT' (contributor Biblioteca Ludwig von Mises, Universidad Francisco Marroquín; the record carries no licence line). Searched the whole text for 'copyright', 'reproduc', 'microfilm', 'Mises' and 'Universidad' (no hits; the 'Marroquín' hits are the Licenciado Francisco Marroquín of the 16th century) and read the last 80 lines (the end of the printed table, 'FIN DE LA TABLA', then OCR noise; no notice) and searched for years 1931-2029 (no hits)"
         },
         {
           "work": "Sahagun, Historia de la conquista de Mexico (Book XII of the Historia general; Bustamante)",
@@ -29179,6 +29483,14 @@
           "confidence": "assigned",
           "source_file": "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
           "rights": "Public Domain (published 1694, more than 95 years before 2026; public domain by date)"
+        },
+        {
+          "work": "Die Kirche der Thomaschristen (Gütersloh, 1877)",
+          "author": "germann-wilhelm",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the hits are numbers or misread words and none is a date, for example the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896, and \"2026 Schüler\", a count of pupils, at host line 35630), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
         },
         {
           "work": "Jornada do Arcebispo de Goa Dom Frey Aleixo de Menezes (Gouvea, Coimbra 1606): the journey to the Serra and the Synod of Diamper",
@@ -33067,6 +33379,14 @@
           "confidence": "assigned",
           "source_file": "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
           "rights": "Public Domain (published 1694, more than 95 years before 2026; public domain by date)"
+        },
+        {
+          "work": "Die Kirche der Thomaschristen (Gütersloh, 1877)",
+          "author": "germann-wilhelm",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the hits are numbers or misread words and none is a date, for example the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896, and \"2026 Schüler\", a count of pupils, at host line 35630), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
         },
         {
           "work": "Jornada do Arcebispo de Goa (Gouvea, 1606): the Chaldean bishops of Malabar and the break with Babylon",
@@ -47409,6 +47729,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Descripcion e historia del Paraguay y del Rio de la Plata, tomo I (Azara, written 1790s, printed Madrid 1847)",
+          "author": "azara-felix-de",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1847, per the record; the work was posthumous and the author died in 1821). The archive.org record gives no possible-copyright-status and notes 'No copyright page found'. I grepped the host file for copyright and reproduction notices (none; the last lines carry only the Getty Research Institute library stamp 'getty center library' and a barcode) and for years 1931 to 2029: the only hits are numbers in population and trade tables (for example '1973', '1986', '2000'), not dates"
+        },
+        {
           "work": "André de Barros, Vida do apostolico padre Antonio Vieyra (1746)",
           "author": "barros",
           "role": "tradition",
@@ -47441,6 +47769,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1914, read on the title page at host line 35); the archive.org record carries no rights field."
         },
         {
+          "work": "Efemerides de la guerra de los Guaranies, Latin original (Ephemerides Belli Guaranici ab anno 1754) with Spanish version, in the same tome",
+          "author": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the hits are host line 1136, a row of figures ('1919..1942') in a table of the pueblos, and host line 18320, 'exercitum 2000', a count of soldiers in the Latin; neither is a date"
+        },
+        {
+          "work": "El reyno jesuitico del Paraguay (Madrid, Imprenta Real de la Gazeta, 1770, tome IV of the Coleccion general)",
+          "author": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the hits are host line 1136, a row of figures ('1919..1942') in a table of the pueblos, and host line 18320, 'exercitum 2000', a count of soldiers in the Latin; neither is a date"
+        },
+        {
           "work": "Dobrizhoffer, An Account of the Abipones, vol. I: the Prefatory Book on the state of Paraguay (English, 1822)",
           "author": "dobrizhoffer",
           "role": "tradition",
@@ -47471,6 +47815,14 @@
           "confidence": "provisional",
           "source_file": "dobrizhoffer_historia-de-abiponibus-pars1-lat_1784.txt",
           "rights": "Public Domain (pd-us-by-date: published 1784); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Diario historico de la rebelion y guerra de los pueblos Guaranis, del año de 1754, version castellana (Henis; title block 1836, with Angelis's discourse of 1837)",
+          "author": "henis-tadeo-xavier",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1836, the date on the title block, host line 46). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The transcription carries only Project Gutenberg's trademark licence, which is among the removed lines. I grepped the whole host file for copyright and reproduction notices and for years 1931 to 2029: the only hits are in the removed Gutenberg header and licence (2001, 2004); the body has none"
         },
         {
           "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 36: Lower Canada, Abenakis: 1650-1651",
@@ -47801,6 +48153,30 @@
           "rights": "Public Domain (pd-us-by-date: published 1743); the archive.org record carries the Public Domain Mark"
         },
         {
+          "work": "Pelleprat, Relation des missions des PP. de la Compagnie de Jésus dans les Isles et la terre ferme de l'Amérique (Paris, 1655)",
+          "author": "pelleprat-pierre",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1655, host lines 39 and 8446). The archive.org record gives no possible-copyright-status ('There is no copyright page'). Searched the whole text for 'copyright', 'reproduc', 'microfilm', 'John Carter' and 'digitized' (no hits), read the last 80 lines (the privilege and then OCR noise; no notice) and searched for years 1931-2029 (no hits)"
+        },
+        {
+          "work": "Relacao abbreviada da republica dos Jesuitas (Lisbon, 1757, the record's year)",
+          "author": "pombal-marques-de",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1757 by the record; the text's own latest dated events are of 1756). The archive.org record gives no possible-copyright-status. I grepped the host file for copyright and reproduction notices (none, and the last 80 lines are the text of a treaty copied in Spanish) and for years 1931 to 2029 (no hit)"
+        },
+        {
+          "work": "Tratado de limites das conquistas (Treaty of Madrid, 1750), Lisbon printing",
+          "author": "portugal-espana",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1750, title page, host line 98). The archive.org record gives no possible-copyright-status. I grepped the host file for copyright and reproduction notices (none; the last 80 lines are the treaty's last text, the word FIN at host line 6030 and the list of errata) and for years 1931 to 2029 (no hit). The John Carter Brown Library's bookplate and stamp (host lines 17-31) are the library's mark on the copy and may stay"
+        },
+        {
           "work": "Vieira, Cartas, tomo 1 (1735)",
           "author": "vieira",
           "role": "tradition",
@@ -47855,6 +48231,22 @@
           "confidence": "provisional",
           "source_file": "vieira_sermoens-parte3-por_1683.txt",
           "rights": "Public Domain (pd-us-by-date: published 1683); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Explicación de el catechismo en lengua guaraní (Santa María la Mayor, 1724)",
+          "author": "yapuguay-nicolas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1724, read from the title page, host line 84). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (eight hits at host lines 562, 5494, 6991, 11316, 12194, 13332, 16435 and 17015, all OCR noise: the digits \"2001\" and \"2012\" standing for Guaraní words in the Guaraní text; the hit at host line 12194 reads \"2000\"), and read the last 80 lines (OCR noise from the end, no notice)."
+        },
+        {
+          "work": "Sermones y exemplos en lengua guaraní (San Francisco Xavier, 1727, the record's year)",
+          "author": "yapuguay-nicolas",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1727, the record's date, bounded below by the licences of 1722). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (seven hits at host lines 4740, 4873, 6140, 6182, 7312, 12678 and 14294, all OCR noise: digits standing for Guaraní letters), and read the last 80 lines (OCR noise from the end, no notice)."
         }
       ]
     },

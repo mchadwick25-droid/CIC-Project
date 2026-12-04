@@ -1,0 +1,15 @@
+source_file: portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750.txt
+assignments:
+- row_id: portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750--tratado-de-limites-de-madrid-1750
+  work: Tratado de limites das conquistas (Treaty of Madrid, 1750), Lisbon printing
+  author: portugal-espana
+  locus: the treaty articles (file lines 730 to 2017); Article XVI, the Uruguay villages and the removal
+    of the Indians (file lines 1354 to 1424)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: context
+  confidence: needs-ruling
+  note: The treaty text itself, in Portuguese and Spanish, in the printing of its own year; a primary
+    document of the two crowns. It never names the Seven Towns; Article XVI speaks of the villages on
+    the east bank of the Uruguay. OCR fair; quotations need the page image. Held ahead of S-29.
+  language: por

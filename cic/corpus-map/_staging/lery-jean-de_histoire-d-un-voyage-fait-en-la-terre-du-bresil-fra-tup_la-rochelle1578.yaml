@@ -1,0 +1,20 @@
+source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578.txt
+assignments:
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578--histoire-d-un-voyage-fait-en-la-terre-du-bresil-1578
+  work: Histoire d'un voyage fait en la terre du Bresil (1578, first edition)
+  author: lery-jean-de
+  locus: Chapter I, the Genevan company and the fourteen who left Geneva (file lines 1972-2061); Chapter
+    VI, Villegagnon's welcome and religion, with the Eucharist quarrel and Calvin (from file line 4230,
+    the passage on Calvin at 4972-5102); Villegagnon's letter to Calvin in the preface (from file line
+    599); the three drowned (file lines 19142-19154); the Tupi colloque of Chapter XX (from file line
+    15722)
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: 'The first edition of Lery''s narrative, by one of the Genevan company of 1556 who was a student
+    of Geneva at the time; his own words on the mission to Guanabara Bay, on Villegagnon''s turn against
+    the Reformed and on the three men put to death. The OCR is fair (long s read as f) and the second
+    JCB scan was compared and not used: ready to quote only after checking against the page image or the
+    Gaffarel edition.'
+  language: fra
