@@ -1,0 +1,13 @@
+source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt
+assignments:
+- work: 'Schäfer, Beiträge, vol. III: the Valladolid documents'
+  author: schaefer-ernst
+  locus: from file line 168
+  atlas_ids:
+  - the-tridentine-church
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Inquisition's record of the Valladolid Protestants, 1558-1560, with the trials of Marina de
+    Guevara and Pedro de Cazalla, in Spanish (1902). OCR fair. Held for S-90.
+  language: deu-spa

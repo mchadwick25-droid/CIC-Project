@@ -33947,3 +33947,542 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt
+  - title: Glorias religiosas de Sevilla
+    author: José Bermejo y Carballo
+    translator: ''
+    year: '1882'
+    world: the-tridentine-church (S-91, held ahead of its entry)
+    why: 'S-91: the nearest printed account of the Seville black brotherhood and its rule of 1554.'
+    url: https://archive.org/details/AL075
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt
+  - title: Les Annales des Frères Mineurs Capucins, tome I
+    author: Zacharias Boverius
+    translator: Antoine Caluze
+    year: '1675'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: the Capuchin annals in a seventeenth-century French translation.'
+    url: https://archive.org/details/annales-freres-mineurs-capucins-1675
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: boverius_annales-des-freres-mineurs-capucins-t1-fra_caluze1675.txt
+  - title: Annales Minorum Capucinorum, tomus primus
+    author: Zacharias Boverius
+    translator: ''
+    year: '1632'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: the official Capuchin annals, the order''s own account of its origins.'
+    url: https://archive.org/details/bub_gb__hyT2E1rMTMC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt
+  - title: De locis theologicis libri duodecim
+    author: Melchor Cano
+    translator: ''
+    year: '1563'
+    world: the-tridentine-church (S-07, held ahead of its entry)
+    why: 'S-07: Cano''s own text, which the Library lacked, in its first edition.'
+    url: https://archive.org/details/ARes092151
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cano-melchor_de-locis-theologicis-lat_gastius1563.txt
+  - title: 'The Capuchins: a contribution to the history of the Counter-Reformation, vol. I'
+    author: Father Cuthbert
+    translator: ''
+    year: '1928'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: the Capuchin narrative in a modern language the sweep names as lacking.'
+    url: https://archive.org/details/capuchinscontrib0001fath
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt
+  - title: 'The Capuchins: a contribution to the history of the Counter-Reformation, vol. II'
+    author: Father Cuthbert
+    translator: ''
+    year: '1928'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: the second volume, with the sources appendix and documents.'
+    url: https://archive.org/details/capuchinscontrib0002fath
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928.txt
+  - title: A discovery and playne declaration of sundry subtill practises of the Holy Inquisition of Spayne
+    author: Reginaldus Gonsalvius Montanus
+    translator: ''
+    year: '1568'
+    world: the-reformed-cities-zurich-and-geneva (S-90, held ahead of its entry)
+    why: 'S-90: the English of 1568, which made the Seville martyrs known in England.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_a-discovery-and-playne-d_gonsalvius-montanus-r_1568
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt
+  - title: Sanctae Inquisitionis Hispanicae artes aliquot detectae
+    author: Reginaldus Gonsalvius Montanus
+    translator: ''
+    year: '1567'
+    world: the-reformed-cities-zurich-and-geneva; the-tridentine-church (S-90, held ahead of its entry)
+    why: 'S-90: the exiles'' book on the Inquisition in its Latin first print.'
+    url: https://archive.org/details/bub_gb_Z01uoPbElloC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt
+  - title: Artes de la Inquisición española (Reformistas antiguos españoles, vol. V)
+    author: Reginaldo González de Montes
+    translator: Luis de Usoz i Río (ed.)
+    year: '1851'
+    world: the-reformed-cities-zurich-and-geneva; the-tridentine-church (S-90, held ahead of its entry)
+    why: 'S-90: the exiles'' account of the Seville Inquisition, in Spanish.'
+    url: https://archive.org/details/artesdelainquisi00gonz
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt
+  - title: Obras del V. P. M. Fr. Luis de Granada, tomo I (BAE 6)
+    author: Luis de Granada
+    translator: ''
+    year: '1848'
+    world: the-tridentine-church (S-07, held ahead of its entry)
+    why: 'S-07: a Dominican source of the era in Spanish: the Guía de pecadores.'
+    url: https://archive.org/details/obrasdelvpmfrayl61luis
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt
+  - title: Historia de los heterodoxos españoles, tomo II
+    author: Marcelino Menéndez Pelayo
+    translator: ''
+    year: '1880'
+    world: the-tridentine-church (S-90, held ahead of its entry)
+    why: 'S-90: the Catholic scholar''s account of the Seville and Valladolid Protestants.'
+    url: https://archive.org/details/historiadeloshet02men
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
+  - title: Annales eclesiásticos y seculares de Sevilla
+    author: Diego Ortiz de Zúñiga
+    translator: ''
+    year: '1677'
+    world: the-tridentine-church (S-91, held ahead of its entry)
+    why: 'S-91: a seventeenth-century Sevillian witness to the black confraternity.'
+    url: https://archive.org/details/A039308143
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt
+  - title: Escritores místicos españoles, tomo I (with Osuna, Tercer abecedario espiritual)
+    author: Miguel Mir (ed.)
+    translator: ''
+    year: '1911'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: a Franciscan voice of the 1520s: Osuna''s Third Spiritual Alphabet, in Spanish.'
+    url: https://archive.org/details/escritoresmistic01madruoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt
+  - title: La Biblia, que es, los sacros libros del Vieio y Nuevo Testamento (Biblia del Oso)
+    author: Casiodoro de Reina (tr.)
+    translator: ''
+    year: '1569'
+    world: the-reformed-cities-zurich-and-geneva (S-90, held ahead of its entry)
+    why: 'S-90: the Bible of the Bear with Reina''s Amonestación, the source the sweep names.'
+    url: https://archive.org/details/labibliaqveeslos00rein
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reina_biblia-del-oso-with-amonestacion-spa_1569.txt
+  - title: Beiträge zur Geschichte des spanischen Protestantismus und der Inquisition, vol. II
+    author: Ernst Schäfer
+    translator: ''
+    year: '1902'
+    world: the-tridentine-church; the-reformed-cities-zurich-and-geneva (S-90, held ahead of its entry)
+    why: 'S-90: an Inquisition record of the Seville autos, the want the sweep names.'
+    url: https://archive.org/details/beitrgezurgesch02schgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt
+  - title: Beiträge zur Geschichte des spanischen Protestantismus und der Inquisition, vol. III
+    author: Ernst Schäfer
+    translator: ''
+    year: '1902'
+    world: the-tridentine-church; the-reformed-cities-zurich-and-geneva (S-90, held ahead of its entry)
+    why: 'S-90: the Inquisition''s record of the Valladolid autos and trials.'
+    url: https://archive.org/details/beitrgezurgesch01schgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt
+  - title: De iustitia et iure libri decem
+    author: Domingo de Soto
+    translator: ''
+    year: '1553'
+    world: the-tridentine-church (S-07, held ahead of its entry)
+    why: 'S-07: the Salamanca Dominican Soto''s own text, which the Library lacked.'
+    url: https://archive.org/details/fratrisdominicis00soto
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt
+  - title: Los dos tratados del Papa, i de la Misa
+    author: Cipriano de Valera
+    translator: ''
+    year: '1851'
+    world: the-reformed-cities-zurich-and-geneva (S-90, held ahead of its entry)
+    why: 'S-90: a Seville exile''s own polemic, from the reviser of Reina''s Bible.'
+    url: https://archive.org/details/losdostratadosde00vale
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt
+  - title: De Indis et de iure belli relectiones
+    author: Francisco de Vitoria
+    translator: John Pawley Bate (tr.); Ernest Nys (ed.)
+    year: '1917'
+    world: the-tridentine-church; new-spain-and-andes-mission-born-christianity (S-07, held ahead of its entry)
+    why: 'S-07: Vitoria''s own text, which the Library lacked, in Latin with an English translation.'
+    url: https://archive.org/details/franciscidevicto0000vito
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917.txt
+  - title: Relecciones teológicas, tomo I (Spanish)
+    author: Francisco de Vitoria
+    translator: Jaime Torrubiano Ripoll
+    year: '1917'
+    world: the-tridentine-church (S-07, held ahead of its entry)
+    why: 'S-07: Vitoria''s lectures in Spanish, the language of his hearers.'
+    url: https://archive.org/details/releccionesteol01vito
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt
+  - title: Relectiones theologicae XII
+    author: Francisco de Vitoria
+    translator: ''
+    year: '1557'
+    world: the-tridentine-church (S-07, held ahead of its entry)
+    why: 'S-07: the first printing of all twelve relectiones.'
+    url: https://archive.org/details/reverendipatrisf00vito
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vitoria_relectiones-theologicae-xii-lat_boyer1557.txt
+  - title: Annales Minorum, tomus XVI (1517-1540)
+    author: Luke Wadding
+    translator: Joseph Maria Fonseca (ed.)
+    year: '1736'
+    world: the-tridentine-church (S-06, held ahead of its entry)
+    why: 'S-06: Wadding''s annals for 1517-1540, the want the sweep names, with the bull that divided the order.'
+    url: https://archive.org/details/bub_gb_yMCkfL-fkLEC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wadding_annales-minorum-t16-1517-1540-lat_fonseca1736.txt
+  - title: A True Narrative of the Rise and Progress of the Presbyterian Church in Ireland
+    author: Patrick Adair
+    translator: W. D. Killen (ed.)
+    year: '1866'
+    world: the-scottish-reformation-and-kirk (S-14, held ahead of its entry)
+    why: 'S-14: an Ulster Presbyterian minister''s own history from 1623.'
+    url: https://archive.org/details/truenarrativeofr00adai
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt
+  - title: The Life of Mr Robert Blair
+    author: Robert Blair
+    translator: Thomas M'Crie (ed.)
+    year: '1848'
+    world: the-scottish-reformation-and-kirk (S-14, held ahead of its entry)
+    why: 'S-14: a Scots minister''s own account of the Ulster revival at Bangor.'
+    url: https://archive.org/details/lifeofmrrobert00blai
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: blair-robert_life-autobiography-1593-1636_mcrie1848.txt
+  - title: Articles of Religion agreed upon by the Archbishops and Bishops ... of Ireland (1615)
+    author: Church of Ireland
+    translator: ''
+    year: '1615'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: the Church of Ireland''s own confession in its first print.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_articles-of-religion-agr_ireland-church-of_1615
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: church-of-ireland_articles-of-religion-1615_franckton1615.txt
+  - title: Annals of the Kingdom of Ireland by the Four Masters, vol. V
+    author: The Four Masters
+    translator: John O'Donovan (ed. and tr.)
+    year: '1856'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Irish annals for 1501-1588, which the sweep names as lacking.'
+    url: https://archive.org/details/annalsofkingdomo05ocle
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt
+  - title: Annals of the Kingdom of Ireland by the Four Masters, vol. VI
+    author: The Four Masters
+    translator: John O'Donovan (ed. and tr.)
+    year: '1856'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Irish annals for 1589-1616.'
+    url: https://archive.org/details/annalsofkingdomo06ocle
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: four-masters_annals-of-the-kingdom-of-ireland-v6-1589-1616-gle-eng_odonovan1856.txt
+  - title: Ireland in the Seventeenth Century, or the Irish Massacres of 1641-2, vol. I
+    author: Mary Hickson
+    translator: ''
+    year: '1884'
+    world: the-english-reformation-and-elizabethan-settleme; the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the 1641 depositions, the record of the rising from the settlers'' side.'
+    url: https://archive.org/details/irelandinsevente01hick
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt
+  - title: Ireland in the Seventeenth Century, or the Irish Massacres of 1641-2, vol. II
+    author: Mary Hickson
+    translator: ''
+    year: '1884'
+    world: the-english-reformation-and-elizabethan-settleme; the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the depositions continued and the Cromwellian court records.'
+    url: https://archive.org/details/irelandinsevente02hick_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt
+  - title: Tiomna Nuadh (the New Testament in Irish)
+    author: William Ó Domhnaill (tr.)
+    translator: ''
+    year: '1602'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: the Church of Ireland''s Irish New Testament of 1602.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_tiomna-nuadh-ar-d-tighea_bible-nt-irish_1602
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt
+  - title: 'Eochair-sgiath an Aifrinn: An Explanatory Defence of the Mass'
+    author: Geoffrey Keating
+    translator: ''
+    year: '1898'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: Keating''s defence of the Mass in Irish, written about 1615.'
+    url: https://archive.org/details/anexplanatorydef00keatuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt
+  - title: 'Foras Feasa ar Éirinn: The History of Ireland, vol. I'
+    author: Geoffrey Keating
+    translator: David Comyn (ed. and tr.)
+    year: '1902'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Catholic priest Keating''s history of Ireland in Irish, written about 1634.'
+    url: https://archive.org/details/historyofireland04keat
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902.txt
+  - title: 'Foras Feasa ar Éirinn: The History of Ireland, vol. II'
+    author: Geoffrey Keating
+    translator: Patrick S. Dinneen (ed. and tr.)
+    year: '1908'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Catholic priest Keating''s history of Ireland in Irish, written about 1634.'
+    url: https://archive.org/details/historyofireland08keat
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_foras-feasa-ar-eirinn-history-of-ireland-v2-gle-eng_dinneen1908.txt
+  - title: 'Foras Feasa ar Éirinn: The History of Ireland, vol. III'
+    author: Geoffrey Keating
+    translator: Patrick S. Dinneen (ed. and tr.)
+    year: '1908'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Catholic priest Keating''s history of Ireland in Irish, written about 1634.'
+    url: https://archive.org/details/historyofireland09keat
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_foras-feasa-ar-eirinn-history-of-ireland-v3-gle-eng_dinneen1908.txt
+  - title: 'Foras Feasa ar Éirinn: The History of Ireland, vol. IV'
+    author: Geoffrey Keating
+    translator: Patrick S. Dinneen (ed. and tr.)
+    year: '1914'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Catholic priest Keating''s history of Ireland in Irish, written about 1634.'
+    url: https://archive.org/details/historyofireland15keat
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_foras-feasa-ar-eirinn-history-of-ireland-v4-gle-eng_dinneen1914.txt
+  - title: Trí Bior-ghaoithe an Bháis (The Three Shafts of Death)
+    author: Geoffrey Keating
+    translator: Robert Atkinson (ed.)
+    year: '1890'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: an Irish Catholic voice of the age in Irish: Keating''s treatise on death.'
+    url: https://archive.org/details/trbiorgaoitb00keatuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: keating_tri-bior-ghaoithe-an-bhais-gle_atkinson1890.txt
+  - title: Spicilegium Ossoriense, first series
+    author: Patrick Francis Moran (ed.)
+    translator: ''
+    year: '1874'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: Irish Catholic sources of the age before 1650, which the sweep names as lacking.'
+    url: https://archive.org/details/spicilegiumossor01mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-series1_1874.txt
+  - title: Spicilegium Ossoriense, second series
+    author: Patrick Francis Moran (ed.)
+    translator: ''
+    year: '1878'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: Irish Catholic sources of the age before 1650, which the sweep names as lacking.'
+    url: https://archive.org/details/spicilegiumossor02mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-series2_1878.txt
+  - title: Spicilegium Ossoriense, third series
+    author: Patrick Francis Moran (ed.)
+    translator: ''
+    year: '1884'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: Irish Catholic sources of the age before 1650, which the sweep names as lacking.'
+    url: https://archive.org/details/spicilegiumossor03mora
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: moran_spicilegium-ossoriense-series3_1884.txt
+  - title: Aibidil Gaoidheilge & Caiticiosma
+    author: Seán Ó Cearnaigh
+    translator: ''
+    year: '1571'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: the first book printed in Irish, a Protestant catechism.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_aibidil-gaoidheilge-and-_okearney-john_1571
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt
+  - title: Historiae Catholicae Iberniae compendium
+    author: Philip O'Sullivan Beare
+    translator: Matthew Kelly (ed.)
+    year: '1850'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the Irish Catholic exile''s history of Catholic Ireland, in Latin.'
+    url: https://archive.org/details/historicatholic00kellgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt
+  - title: Ireland under Elizabeth
+    author: Philip O'Sullivan Beare
+    translator: Matthew J. Byrne
+    year: '1903'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the English of O''Sullivan Beare''s Elizabethan chapters.'
+    url: https://archive.org/details/irelandundereliz00osul
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: osullivan-beare_ireland-under-elizabeth_byrne1903.txt
+  - title: History of the Presbyterian Church in Ireland, vol. I
+    author: James Seaton Reid
+    translator: W. D. Killen (ed.)
+    year: '1867'
+    world: the-scottish-reformation-and-kirk (S-14, held ahead of its entry)
+    why: 'S-14: the standard history of the Ulster Presbyterians, with original papers.'
+    url: https://archive.org/details/historyofpresbyt01reiduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reid-james-seaton_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
+  - title: The Embassy in Ireland of Monsignor G. B. Rinuccini
+    author: Giovanni Battista Rinuccini
+    translator: Annie Hutton
+    year: '1873'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the papal nuncio''s own record of Confederate Catholic Ireland, in English.'
+    url: https://archive.org/details/theembassyinirel00rinuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rinuccini_embassy-in-ireland-1645-1649_hutton1873.txt
+  - title: Nunziatura in Irlanda
+    author: Giovanni Battista Rinuccini
+    translator: Giuseppe Aiazzi (ed.)
+    year: '1844'
+    world: the-tridentine-church (S-14, held ahead of its entry)
+    why: 'S-14: the nuncio''s papers in the original Italian.'
+    url: https://archive.org/details/bub_gb_oCWprh3S9A0C
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt
+  - title: The Creeds of Christendom, vol. III
+    author: Philip Schaff
+    translator: ''
+    year: '1877'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: a clean text of the Irish Articles; the Library held Schaff''s vol. II only.'
+    url: https://archive.org/details/creedsofchriste03scha
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt
+  - title: Select Biographies, vol. I
+    author: W. K. Tweedie (ed.)
+    translator: ''
+    year: '1845'
+    world: the-scottish-reformation-and-kirk (S-14, held ahead of its entry)
+    why: 'S-14: John Livingstone''s own life, with his ministry at Killinchy in Ulster.'
+    url: https://archive.org/details/selectbiograph01twee
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt
+  - title: The Whole Works of James Ussher, vol. III (An Answer to a Jesuit)
+    author: James Ussher
+    translator: Charles Richard Elrington (ed.)
+    year: '1864'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: Ussher''s answer to the Jesuit William Malone, the Irish controversy of the 1620s.'
+    url: https://archive.org/details/wholeworksofmost03ussh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt
+  - title: The Whole Works of James Ussher, vol. IV
+    author: James Ussher
+    translator: Charles Richard Elrington (ed.)
+    year: '1864'
+    world: the-english-reformation-and-elizabethan-settleme (S-14, held ahead of its entry)
+    why: 'S-14: the Church of Ireland''s primate on the old Irish church, 1631.'
+    url: https://archive.org/details/wholeworksofmost04ussh
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt

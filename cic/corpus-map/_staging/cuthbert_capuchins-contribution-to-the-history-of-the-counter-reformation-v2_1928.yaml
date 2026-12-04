@@ -1,0 +1,11 @@
+source_file: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928.txt
+assignments:
+- work: Cuthbert, The Capuchins, vol. II (1928)
+  author: cuthbert
+  locus: the appendix of documents, file lines 9746-10611
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The second volume of Cuthbert's history, with an appendix on the early Capuchin chronicles and
+    documents in English. Context. Held for S-06.

@@ -1,0 +1,13 @@
+source_file: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt
+assignments:
+- work: González de Montes, Artes de la Inquisición española (Spanish translation, 1851)
+  author: gonzalez-de-montes
+  locus: the examples, file lines 7516-12912
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Spanish of the exiles' book of 1567 on the Seville Inquisition, with the accounts of the victims
+    of 1559-1562. Held for S-90.
+  language: spa

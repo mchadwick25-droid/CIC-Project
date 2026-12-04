@@ -1,0 +1,12 @@
+source_file: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848.txt
+assignments:
+- work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
+  author: luis-de-granada
+  locus: the Guía, file lines 2174-28110
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Dominican Luis de Granada's guide for sinners (1556-67) and part of the Símbolo de la fe,
+    in Spanish. Primary original-language voice, OCR good. Held for S-07.
+  language: spa

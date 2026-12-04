@@ -1,0 +1,11 @@
+source_file: schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt
+assignments:
+- work: 'Schaff, The Creeds of Christendom, III: the Irish Articles of 1615'
+  author: schaff
+  locus: file lines 44824-45801
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: A clean text of the Irish Articles of 1615. Held for S-14; the volume holds the other Protestant
+    confessions too, not shelved here.

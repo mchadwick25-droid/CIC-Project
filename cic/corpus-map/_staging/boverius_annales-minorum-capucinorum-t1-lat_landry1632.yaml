@@ -1,0 +1,12 @@
+source_file: boverius_annales-minorum-capucinorum-t1-lat_landry1632.txt
+assignments:
+- work: Boverius, Annales Minorum Capucinorum, tome I (1632)
+  author: boverius
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Capuchins' own official annals (1632), on the reform's origins from 1525, in Latin. Primary
+    voice of the order; OCR fair. Held for S-06.
+  language: lat

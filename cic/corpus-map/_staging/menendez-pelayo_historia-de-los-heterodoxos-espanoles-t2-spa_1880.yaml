@@ -1,0 +1,12 @@
+source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
+assignments:
+- work: Menéndez Pelayo, Historia de los heterodoxos españoles, II (1880)
+  author: menendez-pelayo
+  locus: Book IV, file lines 16865-27952
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A Catholic scholar's history of the Spanish Protestants (1880), in Spanish. Context. Held for
+    S-90.
+  language: spa

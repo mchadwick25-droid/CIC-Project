@@ -1,0 +1,12 @@
+source_file: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt
+assignments:
+- work: Valera, Los dos tratados del Papa i de la Misa (1588/1599)
+  author: valera-cipriano
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: Cipriano de Valera, who fled Seville in 1557, on the Pope and the Mass, in Spanish. Primary voice,
+    OCR good. Held for S-90.
+  language: spa

@@ -1,0 +1,13 @@
+source_file: vitoria_relectiones-theologicae-xii-lat_boyer1557.txt
+assignments:
+- work: Vitoria, Relectiones theologicae XII (1557)
+  author: vitoria
+  locus: De Indis, file lines 10734-16282
+  atlas_ids:
+  - the-tridentine-church
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The first printing of Vitoria's twelve lectures (Lyon, 1557), in Latin. Second witness beside
+    the 1917 text; OCR fair. Held for S-07.
+  language: lat

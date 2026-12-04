@@ -1,0 +1,13 @@
+source_file: ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt
+assignments:
+- work: 'Ortiz de Zúñiga, Annales de Sevilla: the black people and their confraternity'
+  author: ortiz-de-zuniga
+  locus: file lines 46563-46652, 77485-77494, 89563-89572
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The annals of Seville (1677), with passages on the black people of the city, their mayoral and
+    their confraternity of Our Lady of the Angels; written after 1650, so context. OCR fair. Held for
+    S-91.
+  language: spa

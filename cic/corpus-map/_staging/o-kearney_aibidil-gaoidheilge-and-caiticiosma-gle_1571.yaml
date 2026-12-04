@@ -1,0 +1,12 @@
+source_file: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt
+assignments:
+- work: Ó Cearnaigh, Aibidil Gaoidheilge & Caiticiosma (1571)
+  author: o-kearney
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The first book printed in Irish (1571), an alphabet and catechism. Held as a pointer to the page
+    images; the OCR is unreadable. Held for S-14.
+  language: gle

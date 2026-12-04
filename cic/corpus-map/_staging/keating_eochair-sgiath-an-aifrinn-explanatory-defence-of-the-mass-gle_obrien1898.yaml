@@ -1,0 +1,12 @@
+source_file: keating_eochair-sgiath-an-aifrinn-explanatory-defence-of-the-mass-gle_obrien1898.txt
+assignments:
+- work: Keating, Eochair-sgiath an Aifrinn (Irish)
+  author: keating
+  locus: file lines 779-6835
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'Keating''s defence of the Mass in Irish (about 1615), for a Catholic people under Protestant
+    rule. Second witness: the Irish OCR is poor. Held for S-14.'
+  language: gle

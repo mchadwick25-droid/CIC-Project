@@ -1,0 +1,12 @@
+source_file: vitoria_relecciones-teologicas-t1-spa_torrubiano1917.txt
+assignments:
+- work: Vitoria, Relecciones teológicas, Spanish (1917), vol. I
+  author: vitoria
+  locus: De los indios, file lines 1954-7652
+  atlas_ids:
+  - the-tridentine-church
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: A Spanish translation of Vitoria's lectures (1917). Held for S-07.
+  language: spa

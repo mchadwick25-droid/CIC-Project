@@ -1,0 +1,12 @@
+source_file: rinuccini_nunziatura-in-irlanda-1645-1649-ita_aiazzi1844.txt
+assignments:
+- work: Rinuccini, Nunziatura in Irlanda (Italian)
+  author: rinuccini
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The nuncio's letters and report in the original Italian (1645-1649). Primary original-language
+    voice, OCR fair. Held for S-14.
+  language: ita

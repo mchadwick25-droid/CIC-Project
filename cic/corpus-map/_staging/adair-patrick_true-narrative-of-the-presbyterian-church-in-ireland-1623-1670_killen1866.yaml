@@ -1,0 +1,12 @@
+source_file: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt
+assignments:
+- work: Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland
+  author: adair-patrick
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: The Belfast minister Patrick Adair's own history of the Ulster Presbyterians from 1623, written
+    in the 1670s, with Andrew Stewart's account. The Scottish Kirk entry is the nearest; Ulster Presbyterians
+    have none. Primary voice, OCR good. Held for S-14.

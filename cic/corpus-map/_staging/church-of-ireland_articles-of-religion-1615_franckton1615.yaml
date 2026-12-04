@@ -1,0 +1,11 @@
+source_file: church-of-ireland_articles-of-religion-1615_franckton1615.txt
+assignments:
+- work: The Irish Articles of Religion (1615)
+  author: church-of-ireland
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The Church of Ireland's confession of 1615, drawn up largely by Ussher, in the Dublin print. Primary,
+    OCR fair; Schaff's text is the clean witness. Held for S-14.

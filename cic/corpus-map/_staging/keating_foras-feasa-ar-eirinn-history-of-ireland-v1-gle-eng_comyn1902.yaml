@@ -1,0 +1,13 @@
+source_file: keating_foras-feasa-ar-eirinn-history-of-ireland-v1-gle-eng_comyn1902.txt
+assignments:
+- work: Keating, Foras Feasa ar Éirinn, vol. I
+  author: keating
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Geoffrey Keating, a Catholic priest of Tipperary, wrote this history of Ireland in Irish about
+    1634 against the English writers' account. Primary original-language voice (the Irish is poor OCR;
+    the facing English reads well). Held for S-14.
+  language: gle-eng

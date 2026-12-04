@@ -1,0 +1,12 @@
+source_file: moran_spicilegium-ossoriense-series3_1884.txt
+assignments:
+- work: 'Moran, Spicilegium Ossoriense, third series: documents of the Irish Catholic church'
+  author: moran
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Letters and papers of Irish Catholic bishops, priests and Roman officials, printed from the archives,
+    mostly in Latin and English. Primary records; those after 1650 fall outside the entry's window. Held
+    for S-14.

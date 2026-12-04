@@ -1,0 +1,12 @@
+source_file: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt
+assignments:
+- work: Tiomna Nuadh, the New Testament in Irish (1602)
+  author: irish-bible
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: 'The first Irish New Testament (1602), made for the established church''s mission in Irish. Second
+    witness: the OCR of the Irish type is poor. Held for S-14.'
+  language: gle

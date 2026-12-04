@@ -1,0 +1,12 @@
+source_file: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt
+assignments:
+- work: Hickson (ed.), the 1641 depositions, vol. I
+  author: hickson
+  locus: the depositions, file lines 8133-19169
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Sworn depositions of Protestant settlers on the rising of 1641, printed with a hostile editorial
+    frame (1884). One side's testimony; contested. Held for S-14.
