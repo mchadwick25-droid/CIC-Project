@@ -1106,6 +1106,54 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 19746: fact that Ignatius was bishop of the church of Antioch in Syria is
 ```
 
+### NPNF1 23036-23079
+```
+23036: Lucius.<note place="end" n="1130" id="iii.ix.xiv-p29.1"><p class="endnote" id="iii.ix.xiv-p30"> Both
+23037: were adopted sons of Antoninus Pius. See above, chap. 12, note
+23038: 3.</p></note></p>
+23039: </div3>
+23040: 
+23041: <div3 type="Chapter" title="Under Verus, Polycarp with Others suffered Martyrdom at Smyrna." n="XV" shorttitle="Chapter XV" progress="31.07%" prev="iii.ix.xiv" next="iii.ix.xvi" id="iii.ix.xv"><p class="c47" id="iii.ix.xv-p1">
+23042: 
+23043: <span class="c11" id="iii.ix.xv-p1.1">Chapter</span> <span class="c13" id="iii.ix.xv-p1.2">XV.—</span><i>Under Verus,</i><note place="end" n="1131" id="iii.ix.xv-p1.3"><p class="endnote" id="iii.ix.xv-p2"> Marcus Aurelius Verus. See below, p. 390, note.</p></note><i>Polycarp with Others suffered Martyrdom
+23044: at Smyrna</i>.</p>
+23045: 
+23046: <p class="c18" id="iii.ix.xv-p3">1. <span class="c13" id="iii.ix.xv-p3.1">At</span>
+23047: this time,<note place="end" n="1132" id="iii.ix.xv-p3.2"><p class="endnote" id="iii.ix.xv-p4"> Polycarp’s martyrdom occurred in Smyrna, not during the
+23048: reign of Marcus Aurelius, as Eusebius says, but during the reign of
+23049: Antoninus Pius, between 154 and 156 (probably in 155). This has been
+23050: proved by Waddington in his <i>Memoire sur la Chronologie de la vie du
+23051: rheteur Ælius Aristide</i> (in <i>Mem. de l’acad. des
+23052: inscript. et belles lettres</i>, Tom. XXVI., part II., 1867, p. 232
+23053: sq.’ see, also, his <i>Fastes des provinces Asiatiques</i>, 1872,
+23054: p. 219 sq.), and the date is now almost universally accepted (for
+23055: example, by Renan, Ewald, Hilgenfeld, Lightfoot, Harnack, &amp;c.). But
+23056: the <i>Chron</i>. of Eusebius seems to put the martyrdom in the seventh
+23057: year of Marcus Aurelius (166–167 <span class="c13" id="iii.ix.xv-p4.1">a.d</span>.),
+23058: and this is the date given by Jerome and others, who based their
+23059: chronology upon Eusebius, and was commonly accepted until Waddington
+23060: proved it false. Lightfoot, however, shows that Eusebius did not mean
+23061: to assign Polycarp’s death to the seventh year of Marcus
+23062: Aurelius, but that he meant only to place it in the reign of that
+23063: emperor, and did not pretend to fix the year. How he made the mistake
+23064: of assigning it to the wrong emperor we do not know, but knowing
+23065: Eusebius’ common confusion of the various emperors that bore the
+23066: name of Antonine, we are not surprised at his error at this point. For
+23067: the best and most recent discussion of this whole subject, see
+23068: Lightfoot’s <i>Ignatius</i>, I. p. 629 sq. Since Waddington
+23069: published his researches, Wieseler (in his <i>Christenverfolgungen</i>,
+23070: 1878, p. 34–87) and Keim (<i>Aus dem Urchristenthum</i>, 1878, p.
+23071: 92–133) have ventured to dispute his conclusions and to advocate
+23072: the old date (167), but their arguments are worthless, and have been
+23073: completely refuted by Lightfoot (<i>ibid</i>. p. 655 sq.).</p></note> when the greatest persecutions were
+23074: exciting Asia, Polycarp ended his life by martyrdom. But I consider it
+23075: most important that his death, a written account of which is still
+23076: extant, should be recorded in this history.</p>
+23077: 
+23078: <p id="iii.ix.xv-p5">2. There is a letter, written in
+23079: the name of the church over which he himself presided,<note place="end" n="1133" id="iii.ix.xv-p5.1"><p class="endnote" id="iii.ix.xv-p6"> I.e. the church of Smyrna. This letter (the greater part of which
+```
+
 ### NPNF1 25089-25121
 ```
 25089: and finally in the papacy. The position of the Roman church, as well as
@@ -1141,6 +1189,66 @@ Cut by `tools/cut_source_excerpts.py` from the lines `Source_Sheet.md` and `Outl
 25119: <p id="iii.ix.xxiii-p32">12. The same writer also speaks
 25120: as follows concerning his own epistles, alleging that they had been
 25121: mutilated: “As the brethren desired me to write epistles, I
+```
+
+### NPNF1 26108-26116
+```
+26108: first and second book,<note place="end" n="1318" id="iii.ix.xxvii-p5.1"><p class="endnote" id="iii.ix.xxvii-p6"> No fragments of this work are extant, and its nature is unknown to
+26109: us. It may have resembled the work of Melito upon the same subject (see
+26110: the previous chapter). The work is mentioned by Photius as one of
+26111: three, which he had himself seen.</p></note> and those
+26112: which he subsequently wrote against the heresy of the Phrygians,<note place="end" n="1319" id="iii.ix.xxvii-p6.1"><p class="endnote" id="iii.ix.xxvii-p7"> Eusebius states here that the works against the Montanists were
+26113: written later than the other works mentioned. Where he got this
+26114: information we do not know; it is possible, as Harnack suggests, that
+26115: he saw from the writings themselves that Marcus Aurelius was no longer
+26116: alive when they were composed. Eusebius speaks very highly of these
+```
+
+### NPNF1 26142-26154
+```
+26142: translated it thus in Bk. VI. chap. 19. On the life and writings of
+26143: Apolinarius, see especially Salmon’s article in the <i>Dict. of
+26144: Christ. Biog.</i> and Harnack’s <i>Texte und Untersuch.</i> I. 1,
+26145: 232–239. The few extant fragments of his works are published by
+26146: Routh (I. 151–174), and by Otto (IX. 479–495); English
+26147: translation in the <i>Ante-Nicene Fathers,</i> VIII. 772.</p></note> which not long afterwards came out with
+26148: its innovations,<note place="end" n="1320" id="iii.ix.xxvii-p7.5"><p class="endnote" id="iii.ix.xxvii-p8"> <span lang="EL" class="Greek" id="iii.ix.xxvii-p8.1">καινοτομηθείσης</span></p></note> but at that time
+26149: was, as it were, in its incipiency, since Montanus, with his false
+26150: prophetesses, was then laying the foundations of his error.</p>
+26151: </div3>
+26152: 
+26153: <div3 type="Chapter" title="Musanus and His Writings." n="XXVIII" shorttitle="Chapter XXVIII" progress="35.37%" prev="iii.ix.xxvii" next="iii.ix.xxix" id="iii.ix.xxviii"><p class="c47" id="iii.ix.xxviii-p1">
+26154: 
+```
+
+### NPNF1 27651-27676
+```
+27651: partook of all things without restraint, giving thanks to God. For they
+27652: were not deprived of the grace of God, but the Holy Ghost was their
+27653: counselor.” Let this suffice for these matters.</p>
+27654: 
+27655: <p id="iii.x.iv-p6">4. The followers of Montanus,<note place="end" n="1407" id="iii.x.iv-p6.1"><p class="endnote" id="iii.x.iv-p7"> On
+27656: Montanus and the Montanists, see below, chap. 16 sq.</p></note> Alcibiades<note place="end" n="1408" id="iii.x.iv-p7.1"><p class="endnote" id="iii.x.iv-p8"> Of
+27657: this Montanist Alcibiades we know nothing. He is, of course, to be
+27658: distinguished from the confessor mentioned just above. The majority of
+27659: the editors of Eusebius substitute his name for that of Miltiades in
+27660: chap. 16, below, but the <span class="c13" id="iii.x.iv-p8.1">mss.</span> all read
+27661: <span lang="EL" class="Greek" id="iii.x.iv-p8.2">Μιλτι€δην</span>, and the emendation is unwarranted (see chap. 16, note 7).
+27662: Salmon suggests that we should read Miltiades instead of Alcibiades in
+27663: the present passage, supposing that the latter may have crept in
+27664: through a copyist’s error, under the influence of the name
+27665: Alcibiades mentioned just above. Such an error is possible, but not
+27666: probable (see chap. 16, note 7).</p></note>
+27667: and Theodotus<note place="end" n="1409" id="iii.x.iv-p8.3"><p class="endnote" id="iii.x.iv-p9"> Of
+27668: the Montanist Theodotus we know only what is told us here and in chap.
+27669: 16, below (see that chapter, note 25).</p></note> in Phrygia were
+27670: now first giving wide circulation to their assumption in regard to
+27671: prophecy,—for the many other miracles <pb n="219" href="/ccel/schaff/npnf201/Page_219.html" id="iii.x.iv-Page_219" />that, through the gift of God,
+27672: were still wrought in the different churches caused their prophesying
+27673: to be readily credited by many,—and as dissension arose
+27674: concerning them, the brethren in Gaul set forth their own prudent and
+27675: most orthodox judgment in the matter, and published also several
+27676: epistles from the witnesses that had been put to death among them.
 ```
 
 ### NPNF1 29717-29742
