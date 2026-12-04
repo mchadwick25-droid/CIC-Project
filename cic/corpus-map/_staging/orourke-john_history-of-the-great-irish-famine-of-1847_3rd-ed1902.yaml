@@ -1,0 +1,15 @@
+source_file: orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902.txt
+assignments:
+- row_id: orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902--the-history-of-the-great-irish-famine-of-1847-o-rourke-third
+  work: The History of the Great Irish Famine of 1847 (O'Rourke, third edition, Dublin 1902)
+  author: orourke-john
+  locus: Chapters I to XV from file line 1065 (host 1053) to the end; the preface (file lines 116-229)
+    and the contents (file lines 232-1062) come before
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic priest's history of the Great Famine, read here in its third edition of 1902 (the preface
+    is dated 1 December 1874), with contemporary letters and reports quoted in his text. Held ahead of
+    S-14 (Catholic Ireland rows).
+  language: eng

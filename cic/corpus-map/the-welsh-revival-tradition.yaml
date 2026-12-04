@@ -39,6 +39,18 @@ works:
   note: A contemporary witness to the monthly communion at Llangeitho and the quarterly meetings
     of the preachers.
   source_file: rowland-daniel_three-sermons-upon-practical-subjects_davies1778.txt
+- row_id: evans-christmas_sermons_cross1849--sermons-of-christmas-evans-the-memoir-the-portraiture-the
+  work: 'Sermons of Christmas Evans: the memoir, the portraiture, the twenty-two sermons and
+    the extracts'
+  author: evans-christmas
+  locus: from file line 933 (the memoir begins at host line 921; the portraiture from file
+    line 3032; Sermon I from file line 3977; the extracts from file line 13609)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: A Welsh Baptist preacher's sermons in English translation. The dates of preaching
+    are mostly not given. Held ahead of S-20.
+  source_file: evans-christmas_sermons_cross1849.txt
 - row_id: griffiths-ann_hymns-in-english-verse_pughe1900--the-hymns-of-ann-griffiths-english-verse-1900
   work: The Hymns of Ann Griffiths (English verse, 1900)
   author: griffiths-ann
@@ -98,6 +110,34 @@ works:
     them; provisional until each quoted document is checked against its manuscript or earlier
     print.
   source_file: hughes-john_methodistiaeth-cymru-v1-cym_1851.txt
+- row_id: hughes-john_methodistiaeth-cymru-v2-cym_1854--methodistiaeth-cymru-vol-ii-the-county-histories-cardigan
+  work: 'Methodistiaeth Cymru, vol. II: the county histories (Cardigan, Caernarfon, Pembroke,
+    Montgomery, Carmarthen, Anglesey)'
+  author: hughes-john
+  locus: from file line 455 (the county histories begin at host line 443 with Cardiganshire;
+    Caernarfonshire from file line 6952, Pembrokeshire 15237, Montgomeryshire 18229, Carmarthenshire
+    22679, Anglesey 26556)
+  role: context
+  confidence: provisional
+  language: cym
+  note: The Calvinistic Methodists' own history, county by county, written in the 1850s after
+    the entry's window, about it and its continuation after 1815; vol. I (1851) is held on
+    the same entry. Held ahead of S-20.
+  source_file: hughes-john_methodistiaeth-cymru-v2-cym_1854.txt
+- row_id: hughes-john_methodistiaeth-cymru-v3-cym_1856--methodistiaeth-cymru-vol-iii-the-county-histories-glamorgan
+  work: 'Methodistiaeth Cymru, vol. III: the county histories (Glamorgan, Denbigh, Flint,
+    Radnor, Brecon, Monmouth), the Welsh Methodists in England and America, and the fifth
+    division on the connexion''s constitution and influence'
+  author: hughes-john
+  locus: from file line 528 (the county histories begin at host line 516 with Glamorgan; the
+    fifth division from file line 26028)
+  role: context
+  confidence: provisional
+  language: cym
+  note: The Calvinistic Methodists' own history, county by county, written in the 1850s after
+    the entry's window, about it and its continuation after 1815; vol. I (1851) is held on
+    the same entry. Held ahead of S-20.
+  source_file: hughes-john_methodistiaeth-cymru-v3-cym_1856.txt
 - row_id: jones-edmund_account-of-the-parish-of-aberystruth_1779--a-geographical-historical-and-religious-account-of-the
   work: A Geographical, Historical, and Religious Account of the Parish of Aberystruth (1779)
   author: jones-edmund
@@ -171,6 +211,32 @@ works:
   confidence: assigned
   note: Victorian reception of Ann Griffiths in her own parish's memory.
   source_file: griffiths-ann_hymns-in-english-verse_pughe1900.txt
+- row_id: rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875--hanes-eglwysi-annibynol-cymru-vol-iv-the-independent
+  work: 'Hanes eglwysi annibynol Cymru, vol. IV: the Independent churches of Denbigh, Cardigan,
+    Flint and Brecon, the Welsh churches in England, and the Attodiad'
+  author: rees-thomas
+  locus: from file line 244 (Denbighshire begins at host line 232; Cardiganshire from file
+    line 4776, Flintshire 12268, Breconshire 15309, the Welsh churches in England 22552, the
+    Attodiad 25710)
+  role: context
+  confidence: needs-ruling
+  language: cym
+  note: The Welsh Independents' history of their own churches, written in 1875. Whether the
+    Independents belong on the revival entry or on S-20's row is the tree's question. Held
+    ahead of S-20.
+  source_file: rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt
+- row_id: rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883--history-of-protestant-nonconformity-in-wales-2nd-ed-chapters
+  work: 'History of Protestant Nonconformity in Wales, 2nd ed.: chapters V to VII (1735-1882)'
+  author: rees-thomas
+  locus: from file line 16678 (Chapter V, 1735-1800; Chapter VI, 1801-1861, from file line
+    21757; Chapter VII, 1861-1882, from file line 24024)
+  role: context
+  confidence: provisional
+  language: eng
+  note: A Welsh nonconformist minister's survey of his churches, written in 1883 in English.
+    Chapter V runs across the entry's window and chapters VI to VII follow it. Held ahead
+    of S-20.
+  source_file: rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883.txt
 - row_id: rowland-daniel_eight-sermons-upon-practical-subjects_1774--eight-sermons-upon-practical-subjects-preached-at-llangeitho
   work: Eight Sermons upon Practical Subjects, preached at Llangeitho (English, 1774)
   author: rowland-daniel
@@ -189,6 +255,19 @@ works:
   confidence: assigned
   note: Rowland's preaching in a second contemporary translation.
   source_file: rowland-daniel_three-sermons-upon-practical-subjects_davies1778.txt
+- row_id: thomas-owen_cofiant-john-jones-talsarn-cym_1874--cofiant-y-parchedig-john-jones-talsarn-the-life-and-the
+  work: 'Cofiant y Parchedig John Jones, Talsarn: the life and the survey of Welsh theological
+    disputes'
+  author: thomas-owen
+  locus: from file line 715 (the Cofiant proper begins at host line 711; Pennod XI, the doctrinal
+    disputes of Wales 1707-1841, from file line 12751)
+  role: context
+  confidence: needs-ruling
+  language: cym
+  note: The life of a Calvinistic Methodist preacher (as the title page names him), most of
+    whose ministry fell after 1815, by a Welsh Methodist minister writing in 1874. Held ahead
+    of S-20.
+  source_file: thomas-owen_cofiant-john-jones-talsarn-cym_1874.txt
 - row_id: williams-pantycelyn_gweithiau-v1-cym_cynhafal-jones1887--bywyd-a-marwolaeth-theomemphus-1764-and-golwg-ar-deyrnas
   work: Bywyd a Marwolaeth Theomemphus (1764) and Golwg ar Deyrnas Crist (1756)
   author: williams-pantycelyn

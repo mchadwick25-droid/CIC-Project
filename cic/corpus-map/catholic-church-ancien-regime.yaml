@@ -3,6 +3,44 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: catholic-church-ancien-regime
 works:
+- row_id: allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776--allwydd-y-nef-welsh-catholic-prayer-book-coghlan-1776
+  work: Allwydd y Nef (Welsh Catholic prayer book, Coghlan, 1776)
+  author: allwydd-y-nef
+  locus: preface from file line 82 (host 70); the Christian doctrine from file line 2313 (host
+    2301); contents table from file line 27398 (host 27386)
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: A Welsh-language Catholic prayer book of 1776 with a preface to the Welsh, the Christian
+    doctrine, prayers, litanies, Mass prayers and prayers for the sick. The title page names
+    no author; the host record names David Powell. The OCR is fair. Held ahead of S-15 (English
+    and Welsh Catholics after 1650).
+  source_file: allwydd-y-nef_welsh-catholic-prayer-book-cym_coghlan1776.txt
+- row_id: amherst_history-of-catholic-emancipation-v1_1886--amherst-the-history-of-catholic-emancipation-and-the
+  work: Amherst, The History of Catholic Emancipation and the Progress of the Catholic Church
+    in the British Isles (chiefly in England) from 1771 to 1820
+  author: amherst
+  locus: from file line 2491 (chapter I, the Acts of 1771 and 1774) through the end of volume
+    one
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A Jesuit's history of 1886 on the Catholic relief Acts and the Church in Britain from
+    1771 to 1820; a Catholic narrator of the period after the ancien regime. Held ahead of
+    S-15.
+  source_file: amherst_history-of-catholic-emancipation-v1_1886.txt
+- row_id: amherst_history-of-catholic-emancipation-v2_1886--amherst-the-history-of-catholic-emancipation-and-the
+  work: Amherst, The History of Catholic Emancipation and the Progress of the Catholic Church
+    in the British Isles (chiefly in England) from 1771 to 1820
+  author: amherst
+  locus: from file line 266 (chapter XIV) through the index at line 14370
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A Jesuit's history of 1886 on the Catholic relief Acts and the Church in Britain from
+    1771 to 1820; a Catholic narrator of the period after the ancien regime. Held ahead of
+    S-15.
+  source_file: amherst_history-of-catholic-emancipation-v2_1886.txt
 - row_id: anderson-frank-maloy_constitutions-and-documents-history-of-france_1908--civil-constitution-of-the-clergy-clerical-oath-decree
   work: Civil Constitution of the Clergy, clerical oath decree, Concordat and Organic Articles
     (Anderson's English, 1908)
@@ -33,6 +71,19 @@ works:
   note: The non-juring clergy telling their persecution; partisan and written within a year
     of the massacres, which is both its value and its limit.
   source_file: barruel_histoire-du-clerge-pendant-la-revolution-fra_1793.txt
+- row_id: berington_state-and-behaviour-of-english-catholics_1780--berington-the-state-and-behaviour-of-english-catholics-1780
+  work: Berington, The State and Behaviour of English Catholics (1780, first edition)
+  author: berington
+  locus: preface from file line 48 (host 36); Part I from file line 497 (host 485); Part II
+    from file line 4510 (host 4498)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: A Catholic's own account of the English Catholics from the Reformation to 1780, with
+    their number, wealth and character, written after the riots of that year. The print names
+    no author; the attribution to Joseph Berington is the host record's and needs a ruling.
+    The OCR reads the long s as f. Held ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: berington_state-and-behaviour-of-english-catholics_1780.txt
 - row_id: bossuet_oraisons-funebres-fra_doumic1928--oraisons-funebres-1656-1687
   work: Oraisons funèbres (1656-1687)
   author: bossuet
@@ -53,6 +104,45 @@ works:
   note: A Discalced Carmelite lay brother of Paris in his own letters, and in conversations
     recorded by another; written between 1666 and 1691. Within this entry's window (1650-1815).
   source_file: brother-lawrence_practice-of-the-presence-of-god_allenson1906.txt
+- row_id: burke-william-p_irish-priests-in-the-penal-times_1914--the-irish-priests-in-the-penal-times-1660-1760-burke
+  work: The Irish Priests in the Penal Times, 1660-1760 (Burke, Waterford 1914)
+  author: burke-william-p
+  locus: Chapters I to X from file line 218 (host 206) to the appendixes at file line 26047;
+    the introduction (file lines 82-218) is Burke's of 1914
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: 'State papers on the hunting of the Catholic clergy in Ireland, 1660-1760, printed
+    with Burke''s linking text: mostly a government voice, with a priest-historian''s commentary.
+    Held ahead of S-14 (Catholic Ireland rows).'
+  source_file: burke-william-p_irish-priests-in-the-penal-times_1914.txt
+- row_id: burton_life-and-times-of-bishop-challoner-v1_1909--burton-the-life-and-times-of-bishop-challoner-vol-i-1909
+  work: Burton, The Life and Times of Bishop Challoner, vol. I (1909)
+  author: burton
+  locus: introduction from file line 663 (host 651); Chapters I-XXII from file line 1366 (host
+    1354)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A life of Bishop Richard Challoner by a Catholic priest and college vice-president,
+    1909; this volume covers 1691-1758, with chapters on the state of English Catholics in
+    1730, the Garden of the Soul, the visitations and the quarrel with the Regulars. Context
+    for the English Catholics of the middle of the eighteenth century, not their own voice.
+    Held ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: burton_life-and-times-of-bishop-challoner-v1_1909.txt
+- row_id: burton_life-and-times-of-bishop-challoner-v2_1909--burton-the-life-and-times-of-bishop-challoner-vol-ii-1909
+  work: Burton, The Life and Times of Bishop Challoner, vol. II (1909)
+  author: burton
+  locus: Chapters XXIII-XXXIV from file line 264 (host 252); Milner's funeral discourse on
+    Challoner, Appendix K, from file line 14638 (host 14626)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A life of Bishop Richard Challoner by a Catholic priest and college vice-president,
+    1909; this volume covers 1758-1781, with the Relief Act of 1778 and the Gordon Riots,
+    and prints as an appendix John Milner's funeral discourse of 1781. Context, not the community's
+    own voice. Held ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: burton_life-and-times-of-bishop-challoner-v2_1909.txt
 - row_id: carthusian-statutes_nova-collectio-statutorum-ordinis-cartusiensis-lat_1681--nova-collectio-statutorum-ordinis-cartusiensis-1681
   work: Nova collectio statutorum ordinis Cartusiensis (1681)
   author: carthusian-statutes
@@ -62,6 +152,33 @@ works:
   note: The Carthusians' own law as their general chapter ordered it in 1679-1681. Within
     this entry's window (1650-1815).
   source_file: carthusian-statutes_nova-collectio-statutorum-ordinis-cartusiensis-lat_1681.txt
+- row_id: cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784--instruccao-pastoral-do-bispo-de-beja-ao-clero-e-ordenandos
+  work: Instrucção pastoral do Bispo de Beja ao clero e ordenandos da sua diecese (Lisboa,
+    1784)
+  author: cenaculo
+  locus: the whole pastoral letter, from file line 87 (host line 175) to its dating line and
+    signature at file lines 11979-11982 (host lines 12067-12070)
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: A bishop of Beja's pastoral letter to his clergy and ordinands, written 1783 and printed
+    1784; the Portuguese church's own voice in the later ancien regime. Held ahead of S-99
+    (Catholic Spain and Portugal at home).
+  source_file: cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784.txt
+- row_id: challoner_think-well-on-t_13th-ed1801--challoner-think-well-on-t-13th-ed-1801
+  work: Challoner, Think well on't (13th ed., 1801)
+  author: challoner
+  locus: introduction from file line 56 (host 44); reflections from file line 125 (host 113);
+    the Passion series from file line 4393 (host 4381)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: Bishop Challoner's own book of daily reflections for English Catholics, in the thirteenth
+    edition of 1801, printed by a London Catholic printing house; it reflects on death, judgment,
+    hell, heaven and sin, and ends with rules of life. The original was Challoner's own work,
+    so the 1801 text may differ from his in small ways; a first edition is not held. Held
+    ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: challoner_think-well-on-t_13th-ed1801.txt
 - row_id: challoner_garden-of-the-soul_1755--the-garden-of-the-soul-1740-1755-printing
   work: The Garden of the Soul (1740; 1755 printing)
   author: challoner
@@ -71,6 +188,19 @@ works:
   note: Catholic prayer in English under the penal laws; provisional because the census frames
     this world through France and Rome.
   source_file: challoner_garden-of-the-soul_1755.txt
+- row_id: challoner_grounds-of-the-catholick-doctrine_preston1775--the-grounds-of-the-catholick-doctrine-8th-ed-preston-1775
+  work: The Grounds of the Catholick Doctrine (8th ed., Preston, 1775)
+  author: challoner
+  locus: Profession of Faith from file line 63 (host 51); Chapters I-XI from file line 201
+    (host 189)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: An English Catholic catechism of the faith of the Council of Trent in question and
+    answer, in the eighth edition printed at Preston in 1775. The print names no author; the
+    attribution to Richard Challoner is the host record's and needs a ruling. Held ahead of
+    S-15 (English and Welsh Catholics after 1650).
+  source_file: challoner_grounds-of-the-catholick-doctrine_preston1775.txt
 - row_id: church-of-utrecht_recueil-de-divers-temoignages-fra_1763--recueil-de-divers-temoignages-1763-the-french-and-other
   work: 'Recueil de divers témoignages (1763): the French and other foreign testimonies'
   author: church-of-utrecht
@@ -130,6 +260,37 @@ works:
   note: The doctrinal decisions of the window as the Roman church collected them; a handbook
     of excerpts, not the full acts.
   source_file: denzinger_enchiridion-symbolorum-lat_bannwart1911.txt
+- row_id: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742--the-catechism-or-christian-doctrine-an-teagasg-criosduidhe
+  work: The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)
+  author: donlevy
+  locus: approbations of 1741-1742 from file line 1750; the bilingual catechism from file
+    line 1969 (first Irish heading) to file line 24959, Part One 'The Articles of Faith' at
+    file line 2759, Part Two 'The Commandments' at file line 4674; the Irish rhyme abridgment
+    at file line 24960; the Elements of the Irish Language at file line 25216
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: An Irish Catholic catechism in Irish and English, compiled by the prefect of the Irish
+    Community at Paris and printed at Paris in 1742 with the approbations of Irish bishops
+    and doctors of the Sorbonne. The English side is fair in this OCR; the Irish side, in
+    Gaelic type, is unusable and needs a better witness or re-keying. Held ahead of S-14 (Catholic
+    Ireland rows).
+  source_file: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742.txt
+- row_id: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848--the-catechism-or-christian-doctrine-third-edition-dublin
+  work: 'The Catechism or Christian Doctrine, third edition (Dublin: Duffy, for Maynooth,
+    1848): Donlevy''s text of 1742'
+  author: donlevy
+  locus: from file line 568 (the approbations of 1741) and file line 1037 (the author's preface)
+    to file line 23645; Part One at file line 1631, Part Two at file line 3505, Part Three
+    at file line 11268, Part Four at file line 16943; the editor's preface of 1848 (file lines
+    612-1036) is later material printed in 1848 and is not the 1742 voice
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: The 1742 Irish Catholic catechism as reprinted for Maynooth in 1848, with a clean
+    English side; the editor's preface of 1848 is unsigned and is later material. The Irish
+    side is poor in this OCR. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: donlevy_catechism-or-christian-doctrine-gle-eng_3rd-ed-duffy1848.txt
 - row_id: flechier_lettres-fra_1712--lettres-de-monsieur-flechier-1712-2
   work: Lettres de Monsieur Fléchier (1712)
   author: flechier
@@ -148,6 +309,20 @@ works:
   note: The Discalced Carmelites' own history, written by the order's general historian and
     printed in 1655. Within this entry's window (1650-1815).
   source_file: francisco-de-santa-maria_reforma-de-los-descalzos-t2-spa_1655.txt
+- row_id: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670--allwydd-neu-agoriad-welsh-catholic-devotional-book-1670
+  work: Allwydd neu agoriad (Welsh Catholic devotional book, 1670)
+  author: hughes-john-1615-1686
+  locus: prefatory leaves from file line 64 (host 52); morning prayers from file line 2332
+    (host 2320); night prayers from file line 3223 (host 3211)
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: A Welsh-language Catholic devotional book of 1670 (the text names the 'Eglwys Lan
+    Gatholic', host lines 274 and 351), attributed in the host record to John Hughes (1615-1686).
+    The title page is not legible, so the attribution rests on the record alone. The OCR is
+    poor and the text needs re-keying or a second scan before any passage is quoted. Held
+    ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670.txt
 - row_id: innocent-xii_cum-alias-with-fenelon-mandement-lat-fra_1699--cum-alias-and-the-french-reception-of-it-1699
   work: Cum alias and the French reception of it (1699)
   author: innocent-xii
@@ -157,6 +332,19 @@ works:
   note: The Gallican machinery of receiving a papal brief, assembly by assembly; serves the
     ancien-régime church entry as an instance of its own procedure.
   source_file: innocent-xii_cum-alias-with-fenelon-mandement-lat-fra_1699.txt
+- row_id: irish-catechism_an-teagasg-criosdaidhe-gle_1748--an-teagasg-criosdaidhe-a-ngaoidhilg-irish-catechism-of-1748
+  work: An Teagasg Críosdaidhe a ngaoidhilg (Irish catechism of 1748)
+  author: irish-catechism
+  locus: the preface to the reader from file line 46 and the catechism from file line 179
+    (the Creed at file line 279, the sacraments at file line 617) to file line 1315; the English
+    rules for reading Irish from file line 1316
+  role: tradition
+  confidence: needs-ruling
+  language: gle
+  note: A short Irish-language Catholic catechism of 1748 (the year is the host record's);
+    no author or printer is named in the legible text, and the record's James Pulleine, D.D.
+    is unverified. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt
 - row_id: liguori_letters-v1_grimm1891--letters-of-st-alphonsus-de-liguori-vol-i-english-1891
   work: Letters of St. Alphonsus de Liguori, vol. I (English, 1891)
   author: liguori
@@ -251,6 +439,105 @@ works:
   note: The western French missions' Marian spirituality in the missionary's own words; unpublished
     until the nineteenth century, which the reception history should note.
   source_file: montfort_true-devotion-to-the-blessed-virgin_faber1863.txt
+- row_id: montgeron_verite-des-miracles-t2-fra_cologne1747--la-verite-des-miracles-tome-second-cologne-1747
+  work: La vérité des miracles ..., tome second (Cologne 1747)
+  author: montgeron
+  locus: from file line 98 (title page); Avertissement from file line 168; the Observations
+    sur les convulsions from file line 36349
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: An appellant advocate's dossier of the cures at the tomb of the deacon Pâris and the
+    convulsionaries of Saint-Médard (1727-1732); the second volume of the 1747 Cologne edition,
+    with the Observations on the convulsions; the host record's date of 1739 is wrong, the
+    title page reads 1747. Mark ruled (S-45, a) that it is vendored and told as a named line
+    in this entry. Held ahead of S-45.
+  source_file: montgeron_verite-des-miracles-t2-fra_cologne1747.txt
+- row_id: montgeron_verite-des-miracles-t3-fra_cologne1747--la-verite-des-miracles-tome-troisieme-cologne-1747
+  work: La vérité des miracles ..., tome troisième (Cologne 1747)
+  author: montgeron
+  locus: from file line 71 (title page); the Table from file line 127; the Observations, fourth
+    part, from file line 2269; the Pièces justificatives from file line 62406
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: An appellant advocate's dossier of the cures at the tomb of the deacon Pâris and the
+    convulsionaries of Saint-Médard (1727-1732); the third volume of the 1747 Cologne edition,
+    on the violent 'secours' of the convulsionaries; the host record's date of 1739 is wrong,
+    the title page reads 1747. Mark ruled (S-45, a) that it is vendored and told as a named
+    line in this entry. Held ahead of S-45.
+  source_file: montgeron_verite-des-miracles-t3-fra_cologne1747.txt
+- row_id: montgeron_verite-des-miracles-t1-fra_utrecht1737--la-verite-des-miracles-operes-par-l-intercession-de-m-de
+  work: La vérité des miracles opérés par l'intercession de M. de Pâris, tome 1 (Utrecht 1737)
+  author: montgeron
+  locus: from file line 109 (Épître au Roy); the Relation of the author's conversion from
+    file line 1943; the Démonstrations from file line 4370
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: An appellant advocate's dossier of the cures at the tomb of the deacon Pâris and the
+    convulsionaries of Saint-Médard (1727-1732); the Utrecht volume of 1737. Mark ruled (S-45,
+    a) that it is vendored and told as a named line in this entry. Held ahead of S-45.
+  source_file: montgeron_verite-des-miracles-t1-fra_utrecht1737.txt
+- row_id: moran_memoirs-of-oliver-plunket_duffy1861--memoirs-of-the-most-rev-oliver-plunket-moran-dublin-1861
+  work: 'Memoirs of the Most Rev. Oliver Plunket (Moran, Dublin 1861): Plunket''s letters
+    of 1670-1681'
+  author: moran
+  locus: 'Plunket''s own letters, printed inside Moran''s narrative: file lines 14587 (30
+    December 1670, to Dr. Brennan), 12776 (29 September 1671, to the Internuncio), 14780 (sent
+    to Rome in October 1672), 14264 (close of 1673, on the revenues of the sees), 15416 (23
+    September 1674, to the Archbishop of Tuam, in the original English), 13481 (4 August 1677,
+    to the Secretary of the Sacred Congregation) and 20162 and 21206 (extracts of his last
+    letters, 22 June and 2 July 1681); the correspondence chapter (Chapter XXII) begins at
+    file line 18796'
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The frame, the narrative and the translations are Moran's of 1861; the voice of the
+    1669-1681 Archbishop of Armagh is in the letters printed within it (the earliest I located
+    is of 30 December 1670, the latest of 2 July 1681). Held ahead of S-14 (Catholic Ireland
+    rows).
+  source_file: moran_memoirs-of-oliver-plunket_duffy1861.txt
+- row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-first-series-moran-dublin-1874
+  work: 'Spicilegium Ossoriense, first series (Moran, Dublin 1874): documents dated 1650-1673'
+  author: moran
+  locus: from file line 19499 (item CLVII, 10 February 1650) to file line 28617 (item CCLXII,
+    5 February 1673) and the end of the series at file line 28675; items before it (file lines
+    1866-19498) are dated 1537 to 1649, the Plunkett diploma of 20 March 1670 is at file line
+    28116
+  role: tradition
+  confidence: needs-ruling
+  language: eng-lat-ita
+  note: Original letters and papers, mostly Latin, of Irish Catholic bishops, clergy and agents;
+    the frame and notes are Moran's of 1874. The part from 1650 covers the Cromwellian period
+    and the Restoration. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: moran_spicilegium-ossoriense-v1_1874.txt
+- row_id: moran_spicilegium-ossoriense-v2_1878--spicilegium-ossoriense-second-series-moran-dublin-1878
+  work: 'Spicilegium Ossoriense, second series (Moran, Dublin 1878): documents dated 1650-1714'
+  author: moran
+  locus: from file line 5055 (item XXI, February 1650) to the end of the volume at file line
+    26109; items I to XIX (file lines 1133-3387) are dated 1642 to 1649 and item XX (file
+    line 3388) is an account of the Jesuit missions 1641-1650
+  role: tradition
+  confidence: needs-ruling
+  language: eng-lat-ita-fra
+  note: Original letters and papers, mostly Latin with some Italian and French, of Irish Catholic
+    bishops, clergy, exiles and the Stuart court, 1642-1714; the frame and notes are Moran's
+    of 1878. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: moran_spicilegium-ossoriense-v2_1878.txt
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-third-series-moran-dublin-1884
+  work: 'Spicilegium Ossoriense, third series (Moran, Dublin 1884): documents dated 1650-1802'
+  author: moran
+  locus: from file line 4809 (item X, the Jamestown declaration of 12 August 1650) to the
+    end of the volume at file line 34932; items I to IX (file lines 822-4808) are dated before
+    1650; the account of Plunkett's martyrdom (item XV) is at file line 6166
+  role: tradition
+  confidence: needs-ruling
+  language: eng-lat-ita-fra
+  note: Original letters, statutes and papers of the Irish Catholic bishops and clergy, mostly
+    Latin with some Italian and French, from 1650 to 1802; the frame and notes are Moran's
+    of 1884. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: moran_spicilegium-ossoriense-v3_1884.txt
 - row_id: muratori_della-regolata-divozione-de-cristiani-ita_1748--della-regolata-divozione-de-cristiani-1747-trento-1748
   work: Della regolata divozione de' cristiani (1747; Trento, 1748)
   author: muratori
@@ -260,6 +547,49 @@ works:
   note: The reforming, Enlightenment Catholic voice inside the church; read beside Liguori
     for the era's two devotional temperaments.
   source_file: muratori_della-regolata-divozione-de-cristiani-ita_1748.txt
+- row_id: nouvelles-ecclesiastiques_1731-1733-fra--nouvelles-ecclesiastiques-for-1731-1732-and-1733
+  work: Nouvelles ecclésiastiques for 1731, 1732 and 1733
+  author: nouvelles-ecclesiastiques
+  locus: from file line 27 (title page of 1731); 1732 from file line 37574; the closing of
+    the cemetery of Saint-Médard and the royal ordinance from file line 40129 to file line
+    47813; 1733 from file line 73049
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: The appellants' clandestine weekly, here for the years 1731 to 1733, which runs through
+    the closing of the cemetery of Saint-Médard and the royal ordinance; vendored beside the
+    Montgeron dossier that Mark ruled (S-45, a) is told as a named line in this entry. Held
+    ahead of S-45.
+  source_file: nouvelles-ecclesiastiques_1731-1733-fra.txt
+- row_id: o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868--the-pious-miscellany-tadhg-gaelach-o-suilleabhain-collected
+  work: The Pious Miscellany (Tadhg Gaelach Ó Súilleabháin, collected by John O'Daly, Dublin
+    1868)
+  author: o-suilleabhain-tadhg-gaelach
+  locus: the poems from file line 430 (host 418) to file line 3573 ('End of the Miscellany');
+    the appendix of earlier pieces from file line 3576; O'Daly's preface of 1868 (file lines
+    52-280) is later frame
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Religious poems in Irish by an eighteenth-century Munster poet, in the edition collected
+    by John O'Daly in 1868 from a Clonmel copy of 1816. The English preface is good; the Irish
+    poems need re-keying. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868.txt
+- row_id: ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881--sermons-in-irish-gaelic-o-gallagher-bourke-s-edition-dublin
+  work: Sermons in Irish-Gaelic (O'Gallagher; Bourke's edition, Dublin 1881), sermons first
+    printed 1736
+  author: ogallagher-james
+  locus: the seventeen sermons, Irish and English, from file line 3133 (half-title before
+    Sermon I) to file line 19724 (start of the vocabulary); Bourke's memoir from file line
+    668 to file line 3105 (his words of 1877, not the Bishop's)
+  role: tradition
+  confidence: needs-ruling
+  language: gle-eng
+  note: Seventeen sermons in Irish by a Catholic bishop of the penal period, first printed
+    in 1736, given with a facing English translation; the frame, memoir, vocabulary and press
+    notices are Canon Bourke's of 1877-1881. The English side is good; the Irish is fair.
+    Held ahead of S-14 (Catholic Ireland rows).
+  source_file: ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt
 - row_id: pius-vi_auctorem-fidei-lat_1794--auctorem-fidei-28-august-1794
   work: Auctorem fidei (28 August 1794)
   author: pius-vi
@@ -348,6 +678,37 @@ works:
   note: Rancé's own sentences on the spiritual life, cut from his letters by an editor. The
     letters they come from are not named line by line.
   source_file: marsollier_vie-de-dom-armand-jean-le-bouthillier-de-rance-t2-fra_1758.txt
+- row_id: renehan_collections-on-irish-church-history-v1_mccarthy1861--collections-on-irish-church-history-vol-1-irish-archbishops
+  work: 'Collections on Irish Church History, vol. 1: Irish archbishops (Renehan and McCarthy,
+    Dublin 1861)'
+  author: renehan
+  locus: 'the memoirs of archbishops who held their sees after 1650: Armagh from Edmond O''Reilly
+    (file line 3534) through Michael O''Reilly (file line 6324); Dublin (file line 9699 on:
+    Fleming 11322, Talbot 11991, Russell 13456); Cashel (from Edmund Butler at file line 13979
+    on: Walsh 16111, Brennan 16785, Comerford 17383); Tuam (file line 22673 on); the appendixes
+    of statutes from file line 24391'
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A Catholic historian's collection of memoirs and documents on the Irish archbishops,
+    edited at Maynooth in 1861 from Renehan's manuscripts; bracketed passages are the editor's.
+    It is the frame for the sees, not the voice of the sees. Held ahead of S-14 (Catholic
+    Ireland rows).
+  source_file: renehan_collections-on-irish-church-history-v1_mccarthy1861.txt
+- row_id: renehan_collections-on-irish-church-history-v2_mccarthy1874--collections-on-irish-church-history-vol-2-irish-bishops
+  work: 'Collections on Irish Church History, vol. 2: Irish bishops, Parts I and II (Renehan
+    and McCarthy, Dublin 1874)'
+  author: renehan
+  locus: the bishops of Ferns from Nicholas French (file line 568) and the bishops of Limerick
+    (from file line 3814) to the end of the text at file line 8598; the earlier bishops of
+    each see (Roche of Ferns, file line 387) are before 1650
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A Catholic historian's notices of the bishops of two Irish sees, edited at Maynooth
+    in 1873-1874; the record's date of 1861 is wrong against the title leaves. It is the frame
+    for the sees, not the voice of the sees. Held ahead of S-14 (Catholic Ireland rows).
+  source_file: renehan_collections-on-irish-church-history-v2_mccarthy1874.txt
 - row_id: roman-missal_england1843--the-roman-missal-translated-into-the-english-language-for-2
   work: The Roman Missal, Translated into the English Language for the Use of the Laity
   author: roman-missal
@@ -395,3 +756,29 @@ works:
   note: Letters to and from Muratori and pieces by other hands. Each has its own writer, named
     at its head; none is Soli's.
   source_file: soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt
+- row_id: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909--ward-the-dawn-of-the-catholic-revival-in-england-vol-i-1909
+  work: Ward, The Dawn of the Catholic Revival in England, vol. I (1909)
+  author: ward-bernard
+  locus: introductory chapter from file line 718 (host 706); Chapters I-XVIII from file line
+    1054 (host 1042)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A secondary history of 1909 by a Catholic priest and college president, covering English
+    Catholics from 1781 to the Relief Act of 1791 and the mediation of 1792. Context for the
+    Catholic Committee, the Protestation and the oath; the author's account of the people,
+    not their own voice. Held ahead of S-15 (English and Welsh Catholics after 1650).
+  source_file: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909.txt
+- row_id: ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909--ward-the-dawn-of-the-catholic-revival-in-england-vol-ii-1909
+  work: Ward, The Dawn of the Catholic Revival in England, vol. II (1909)
+  author: ward-bernard
+  locus: Chapters XIX-XXXII from file line 270 (host 258); appendices from file line 12254
+    (host 12242)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: 'A secondary history of 1909 by a Catholic priest and college president, covering
+    English Catholics from 1792 to 1803: the French refugee priests, the Cisalpine Club, the
+    colleges and convents re-founded in England and the Concordat. Context, not the community''s
+    own voice. Held ahead of S-15 (English and Welsh Catholics after 1650).'
+  source_file: ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909.txt

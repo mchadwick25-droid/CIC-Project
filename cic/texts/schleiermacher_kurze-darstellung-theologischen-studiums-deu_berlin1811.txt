@@ -1,0 +1,3608 @@
+Title: Kurze Darstellung des theologischen Studiums (the host record's title; the title page in the OCR reads 'Kurze Darſtellung / theologifhen Studiums' at host lines 10-11 and '... Behuf einleitende Vorleſungen' at host line 14; the words between are lost in the OCR)
+Creator: Friedrich Schleiermacher (from the host record; the title page's name line, host line 21, is lost in the OCR ('F. „'); the lines at host lines 24-29 name the author's offices: doctor of divinity, public teacher at the university in Berlin, Reformed preacher at the Dreifaltigkeitskirche there, member of the Royal Prussian Academy of Sciences and corresponding member of the Royal Bavarian one)
+Publisher: Berlin (title page, host line 35: 'Berlin, 1811.'); the publisher's line at host line 36 ('In der ...') is illegible in the OCR and the host record names none, so none is given here
+Publication Date: 1811 (title page, host line 35: 'Berlin, 1811.'; the host record dates the item 1811)
+Rights: Public Domain (pd-us-by-date: published 1811). The archive.org record carries no rights or licence field. The scan prints no copyright line.
+Language: deu
+Source: archive.org item 10786327bsb (a Bayerische Staatsbibliothek copy, shelfmark Th.u. 342, as the record's description says; the scan is from the MDZ digitization), full text from the item's own djvu.txt at https://archive.org/download/10786327bsb/10786327bsb_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (91,169) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. Host traces left in place: the library barcode strings and a stamp at the top (host lines 1-7: '<36606922920015', 'Bayer. Staatsbibliothek') and the MDZ end label and catalogue card at the end (host lines 3581-3594: 'Th.u. 342', 'urn:nbn:de:bvb:12-bsb10786327-5'). A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year on the title page is 1811.
+Content note: The first edition of 1811. Vorrede from host line 53 (heading 'Vorrede.'); Einleitung from 103; 'Von der philoſophiſchen Theologie' (first part) at 478, its Einleitung at 481; 'Zweiter Theil. Von der hiſtoriſchen Theologie' at 931-932; 'Dritter Theil. Von der praktiſchen Theologie' at 2747-2750; the text ends on its closing sentence about practical theology and Apologetics, just before the MDZ label at 3581. OCR fair (Fraktur; a few garbled lines on the title page); check a quotation against the page image.
+
+______________________________________________________________________
+
+<36606922920015 
+
+
+<36606922920015 
+
+
+Bayer. Staatsbibliothek 
+
+
+| Kurze Darſtellung 
+theologifhen Studiums 
+
+
+Behuf einleitende Vorleſungen 
+entw dr fen 
+
+
+von 
+
+
+F. „ 
+
+
+der Gottesgelahrtheit Doctor und öffentl. ‚md. Lehrer an der unbberſtit 
+
+zu Berlin, evang. ref. Prediger an der Dreiſattigteits kirche daſelbſt, 
+
+ordentl. Mitglied der Königl. Preuß. und correſo. der Königl. 
+Vairiſchen Akademie der Wiſſenſchaften. 
+
+
+. — mee Zammmnmn 
+
+
+Berlin, 1811. 
+In der en 
+
+
+— 
+
+
+[ N 917 7 Tr 
+Y Ab: > 1 
+
+
+Or 
+5 x 
+
+
+PPP ˙ e GB 3 000 Zum — 
+
+
+Vorrede. 
+
+
+Es iſt mir immer ungemein ſchwierig erſchie⸗ 
+nen nach Anleitung eines fremden Handbuchs 
+akademiſche Vortraͤge zu halten, denn jede 
+abweichende Anſicht ſcheint zugleich eine Ab⸗ 
+weichung zu fordern von einer aus einem an⸗ 
+dern Geſichtspunkt entſtandenen Ordnung. 
+Freilich wird es um deſto leichter, je mehr die 
+eigenthuͤmlichen Anſichten der Einzelnen uͤber 
+Einzelnes einer gemeinſchaftlichen uͤber das 
+Ganze untergeordnet ſind, das heißt, je mehr 
+das beſteht, was man eine Schule nennt. Al⸗ 
+lein wie wenig dies jezt in der Theologie der 
+Fall iſt, weiß jedermann. Aus demſelben 
+Grunde alſo, der es mir zum Beduͤrfniß macht, 
+wenn ein Leitfaden gebraucht werden ſoll, was 
+doch in mancher Hinſicht nuͤzlich iſt, einen eige⸗ 
+nen zu entwerfen, bin ich unfaͤhig den Anſpruch 
+
+
+zu machen, daß andere Lehrer fich des meini⸗ 
+gen bedienen moͤgen. Scheint es mir daher zu 
+viel, was nur fuͤr meine jezigen und kuͤnftigen 
+Zuhoͤrer beſtimmt iſt, durch den Drukk in das 
+große Publikum zu bringen: ſo troͤſte ich mich 
+damit, daß dieſe wenigen Bogen meine ganze 
+dermalige Anſicht des theologiſchen Studiums 
+enthalten, welche, wie fie auch beſchaffen fei, 
+doch vielleicht ſchon durch ihre Abweichung 1 
+aufregend wirken und beſſeres erzeugen kann. 
+Andere pflegen in Encyclopaͤdien auch einen 
+kurzen Auszug der einzelnen dargeſtellten Diſci⸗ 
+plinen ſelbſt zu geben; mir ſchien es angemeſ⸗ 
+ſener denen zu folgen, welche in ſolchen Vor⸗ 
+traͤgen lieber alle Aufmerkſamkeit auf dem For: 
+malen feſthalten, damit die Bedeutung der 
+einzelnen Theile und ihr Zuſammenhang deſto 
+beſſer aufgefaßt werde. 
+Berlin, im Decemb. 1810. 
+D. F. Schleiermacher. 
+
+
+MONcHen 
+
+
+P 
+
+
+Einleitung. 
+
+
+— — * 4 1 
+7 nr N 1 7 1 20 
+u le AU om N: ; N u 
+1 4 ’ A 7 
+. 93 fat fan Ve Ar 
+7 tt 1 1 * 
+. mnie . * 
+
+
+* 
+
+
+verſchiedene Theile zu einem Ganzen nur verbun⸗ 
+
+
+den find durch die gemeinſame Beziehung auf er 3 
+eine beſtimmte Religion; die der chriſtlichen er 
+
+
+auf das Chriſtenthum. 
+
+
+2. 
+
+
+Jeder ahnten Religion wird o ſt ch, in dm 
+
+
+Maaß als ſie geſchichtliche Bedeutung und Selbſt⸗ 
+
+
+ſtaͤndigkeit erhält, das heißt ſich zur Kirche ger AR 
+ſtaltet, eine Theologie anbilden, deren Organifar " 
+
+
+tion nur aus der Eigenthuͤmlichkeit jener zu ver⸗ 
+ſtehen, und alſo für jede eine andere iſt. 
+3. 
+
+Die Theologie eignet nicht Allen, welche und 
+ſofern ſie zur Kirche gehoͤren, ſondern nur wel⸗ 
+chen und ſofern ſie die Kirche leiten. Der Gegen⸗ 
+
+ER 
+
+
+; 
+
+
+Die Theologie it eine 1e poſitibe Wiſſenſchaft, deren 
+
+
+— 2 — 
+
+
+ſaz zwiſchen ſolchen und der Maſſe und das Her⸗ 
+vortreten der Theologie bedingen ſich gegenſeitig. 
+
+43 
+
+Je mehr die Kirche ſich fortſchreitend ent⸗ 
+
+wikkelt, und durch je mehr Sprach- und Bil 
+
+dungsgebiete ſie ſich verbreitet, um deſto vielthei⸗ 
+
+liger und zuſammengeſezter organiſirt ſich auch die 
+
+Theologie. Daher iſt die chriſtliche die gebildetſte. 
+| 5 
+
+Die chriſtliche Theologie ift der Inbegrif der⸗ 
+jenigen wiſſenſchaftlichen Kenntniſſe und Kunſtre⸗ 
+geln, ohne deren Anwendung ein chriſtliches Kir 
+chenregiment nicht moͤglich iſt. 
+
+6. 
+
+Dieſelben Kenntniſſe ohne dieſe Beziehung 
+hoͤren auf theologiſche zu ſein, und fallen jede einer 
+andern Wiſſenſchaft anheim. 
+
+b; 
+
+Die Mannigfaltigkeit der Kenntniſſe iſt der 
+Leib, der Trieb zum Wohl der Kirche geſezmaͤßig 
+wirkſam zu ſein, iſt die Seele. 
+
+8. 
+
+Wie jene Kenntniſſe nur durch das Intereſſe 
+am Chriſtenthum zu dem Ganzen verknuͤpft wer⸗ 
+den, welches die Theologie bildet: ſo kann auch 
+
+
+* 
+! € 
+
+
+nur durch die Aneignung jener wiſſenſchaftlichen 
+
+Kenntniſſe das Intereſſe am Chriſtenthum zu der 
+
+zwekmaͤßigen Thaͤtigkeit gedeihen, durch welche die 
+
+Kirche wirklich erhalten und weiter gebildet wird. 
+9 
+
+Beides, religidſes Intereſſe und wiſſenſchaft⸗ 
+licher Geiſt, im hoͤchſten Grade und im moͤglich⸗ 
+ſten Gleichgewicht zur Theorie und Ausuͤbung ver⸗ 
+eint, iſt die Idee eines Kirchenfuͤrſten. 
+
+10. 
+
+In ſo fern jemand in Beziehung auf das 
+Chriſtenthum mehr das Wiſſen in ſich ausbildet, 
+iſt er ein Theologe, in ſo fern er mehr in der 
+unmittelbaren Ausbildung des Kirchenregimentes 
+begriffen iſt, iſt er ein Kleriker. 
+
+11. 
+
+Jedes reale Handeln mit den ſo geleiteten 
+wiſſenſchaftlichen Kenntniſſen gehoͤrt zum Kirchen⸗ 
+regiment, und jede Kenntniß der Regeln und Be⸗ 
+dingungen auch der unmittelbarſten Ausuͤbung 
+gehort zur Theologie. 
+
+12. 
+
+Wie alſo nur diejenigen im eigentlichen Sinne 
+Theologen ſind, welche auf irgend eine Weiſe auch 
+das Kirchenregiment ausüben, und nur diejenigen das 
+
+
+Kirchenregiment ausüben koͤnnen, welche wahrhaft 
+
+Theologen ſind: ſo muß auch bei der einſeitigen 
+
+Richtung dennoch beides, religidͤſes Intereſſe und 
+
+wiſſenſchaftlicher Geiſt, in Jedem vereinigt ſein. 
+13. 
+
+Welches von Beiden in ihm uͤberwiegt, dar⸗ 
+nach hat Jeder, der ſich zur leitenden Thaͤtigkeit 
+in der Kirche berufen fühlt, feine Wirkungsart zu 
+beſtimmen. 
+
+14. 
+
+Dieſe ſowohl als noch vielmehr die Theologie 
+ſelbſt iſt keinesweges davon abhaͤngig, daß das 
+Kirchenregiment die Baſis eines beſondern buͤrger⸗ 
+lichen Standes iſt. 
+
+15. 
+
+Niemand kann die ganze Aufgabe der Theo: 
+logie vollftändig loͤſen, theils wegen der Unend- 
+lichkeit der darunter befaßten Kenntniſſe, theils weil 
+die Verſchiedenheit der Diſciplinen auch eine Man⸗ 
+nigfaltigkeit von Talenten erfordert, die nicht in 
+gleichem Grade vereint ſein koͤnnen. | 
+
+
+j 16. 
+Wollte Jeder fich gänzlich auf Einen Theil 
+beſchraͤnken: fo wäre: das Ganze weder in Einem, 
+
+
+— 3 — 
+noch auch, weil kein lebendiges Zuſammenwirken 
+Statt faͤnde, in Allen zuſammen. 
+
+5 17 ACH 
+
+Jeder kann ſich, um es zur Vollkommenheit 
+darin zu bringen, nur Einem Theil der Theologie 
+zunaͤchſt widmen, muß aber, um vermittelſt dieſes 
+auf das Ganze zu wirken, auch das Ganze in 
+allgemeinem Sinn umfaſſen. 
+
+18. 
+
+Was Jeder von allen Theilen der Theologie 
+inne haben muß, iſt das Allgemeine nach der Ein⸗ 
+heit des Zweks hin liegende; was Jeder nur von 
+Einem Theil erwerben kann, iſt das Beſondere an 
+die Eigenthuͤmlichkeit des Talents und des Gegen⸗ 
+ſtandes gebundene. 
+
+19. 
+
+Je mehr jemand praktiſch ſein will, um deſto 
+univerſeller muß er ſein als Theologe; je mehr 
+als Gelehrter leiſten, um deſto mehr immer nur 
+mit Einem Theile ſich beſchaͤftigen. 
+
+20. 
+
+Jenes Allgemeine (18) iſt 1) richtige An⸗ 
+ſchauung von dem Zuſammenhange der verſchiede— 
+nen Theile der Theologie unter ſich und mit dem 
+
+
+Zwekk. 2) Wiſſenſchaft von demjenigen in jedem, 
+
+
+RE 
+
+
+was am meiften mit den übrigen und dem Zwekk 
+zuſammenhaͤngt. 3) Bekanntſchaft mit den Mit⸗ 
+teln um ſich jede noͤthige Kenntniß ſofort zu vers 
+ſchaffen, 4) und mit den noͤthigen Vorſichtsmaaß⸗ 
+regeln um das, was Andere geleiſtet haben, zu 
+benuzen. Das Beſondere iſt die Vollſtaͤndigkeit 
+in den einzelnen Diſciplinen, und das Ziel derſel⸗ 
+ben die Reinigung und Erweiterung des in ihnen 
+ſchon geleiſteten. 
+
+
+21. 
+
+Die encyelopädifche Darſtellung hat es mit 
+der Anſchauung des Weſens und Zuſammenhan⸗ 
+ges der verſchiedenen Theile zu thun, ohne ſich 
+mit dem materiellen ſelbſt zu befaſſen. 
+
+22. 
+
+Weder das Weſen des Chriſtenthums oder 
+einer beſtimmten Kirche uͤberhaupt, woraus im Ge⸗ 
+genſaz gegen das Zufaͤllige allein (2.) die Orga⸗ 
+niſation der Theologie zu verſtehen iſt, noch das 
+Weſen der Kirche im allgemeinen kann bloß em⸗ 
+piriſch aufgefaßt werden. 
+
+25: 
+
+Soll es überhaupt Kirchen geben: fo muß bie 
+
+Stiftung und das Beſtehen ſolcher Vereine als ein 
+
+
+—— 
+
+
+— 7 — 
+nothwendiges Element in der Entwikkelung des Men⸗ 
+ſchen koͤnnen in der Ethik nachgewieſen werden. 
+24. 
+
+Die lebendige Darſtellung dieſer Idee muß 
+auch das Gebiet des veraͤnderlichen darin nachwei⸗ 
+fen, welches die Keime alles individuellen enthält. 
+
+PER 
+
+Hieraus das Weſentliche in der geſammten 
+Erſcheinung der chriſtlichen Kirche zu verſtehen, 
+iſt die Aufgabe des philoſophiſchen Theiles der 
+Theologie. 5 
+
+26. 
+
+Die philoſophiſche Theologie iſt die Wurzel 
+
+der geſammten Theologie. 
+27⁴ f 
+
+Sie iſt ſo wenig bearbeitet, daß ihr ſogar 
+noch der beſtimmte und allgemeingeltende Name 
+fehlt. 
+
+28. 
+
+Der Zwekk des chriſtlichen Kirchenregimentes 
+kann nur dahin gehen, dem Chriſtenthum ſein zu⸗ 
+gehoriges Gebiet zu ſichern und immer vollſtaͤn⸗ 
+diger anzueignen, und innerhalb dieſes Gebietes 
+die Idee des Chriſtenthums immer reiner darzu⸗ 
+ſtellen. 
+
+
+29 
+
+Hierzu muß es eine Technik geben, welche 
+ſich auf den Beſiz der darzuſtellenden Idee, und 
+auf die Kenntniß des zu regierenden Ganzen gruͤn⸗ 
+det. 
+
+g 30. * 
+
+Die Darſtellung dieſer Technik iſt der prak⸗ 
+tiſche Theil der Theologie. 
+
+31. 
+
+Die praktiſche Theologie iſt die Krone des 
+
+theologiſchen Studiums. 
+32. 
+
+Sie iſt bisher mehr in Bezug auf das Kleine 
+und Einzelne, als auf das Große und Ganze als 
+Theorie behandelt. 
+
+a 
+
+Die chriſtliche Kirche als das zu Regierende 
+iſt ein Werdendes, in welchem die jedesmalige Ge⸗ 
+genwart begriffen werden muß als Produkt der 
+Vergangenheit und als Keim der Zukunft. 
+
+ai, ai 
+
+Dasjenige, worauf gewirkt werden ſoll, ift 
+alſo nicht zu verſtehen ohne ſeine Geſchichte, und 
+dieſe in ihrem ganzen Umfang bildet den arts 
+ſchen a der Theologie. 
+
+
+— 9 — 
+
+Indem die hitoriſche Theologie jeden Zeit⸗ 
+punkt darſtellt in Bezug auf das Princip, enthaͤlt 
+ſie die Bewaͤhrung der philoſophiſchen, indem in 
+Bezug auf den vorhergegangenen, enthaͤlt ſie die 
+Begruͤndung der praktiſchen. a 
+
+zu 
+
+Die hiſtoriſche Theologie iſt der eigentliche 
+Koͤrper des geſammten theologiſchen Studiums und 
+faßt auf ihre Art auch die andern beiden Theile 
+in ſich. 
+
+37. 
+
+Die Ethik iſt die Wiſſenſchaft der Principien 
+der Geſchichte; dieſe alſo wird bei jedem theolo⸗ 
+giſchen Studium vorausgeſezt, und es gruͤndet ſich 
+auf ſie. ö 
+
+58. 
+
+Für eines jeden theologiſches Studium müßte 
+der philoſophiſche Theil, wenn er ſchon zur Diſci⸗ 
+plin ausgebildet waͤre, der erſte ſein. So lange 
+jeder ihn ſich ſelbſt bilden muß, kann er nur neben 
+dem hiſtoriſchen gewonnen werden. 
+
+
+39. 
+Was ſich zunaͤchſt auf die Ausübung bezieht, 
+
+
+die praktiſche Theologie, iſt für das Studium das 
+lezte. 
+40. f 
+Es iſt alſo zu handeln zuerſt von der phi⸗ 
+loſophiſchen Theologie, dann von der hiſtoriſchen 
+und zulezt von der praktiſchen. In dieſen iſt das 
+ganze Studium beſchloſſen. 
+
+
+erſter Theil, 
+
+
+Von der philoſophiſchen Theologie. 
+
+
+Einleitung. 
+
+
+— — 
+
+
+1. 
+
+
+So wenig das eigenthuͤmliche Weſen des Chri⸗ 
+ſtenthums bloß empiriſch kann aufgefaßt werden 
+(Einl. 22.), eben ſo wenig laͤßt es ſich rein wiſ⸗ 
+ſenſchaftlich aus Ideen allein ableiten. 
+K 
+Es iſt alſo nur durch Gegeneinanderhalten 
+des geſchichtlich in ihm gegebenen, und des in der 
+Idee der Religion und der Kirche als veraͤnder⸗ 
+liche Größe geſezten zu beſtimmen. 
+8. 
+Da daſſelbe von allen geſchichtlich gegebenen 
+Religionsformen und Kirchen gilt: ſo iſt in die⸗ 
+ſem Sinn jede nur mit ihrem Verhaͤltniß des 
+
+
+Neben - und Nacheinanderſeins zu andern zugleich 
+zu verſtehen. 
+4 
+
+Der Standpunkt der philoſophiſchen Theolo⸗ 
+gie in Beziehung auf das Chriſtenthum uͤberhaupt 
+iſt nur uͤber demſelben zu nehmen. 
+
+5. 
+Das Verhaͤltniß des im Chriſtenthum geſchicht⸗ 
+lich gegebenen zu der Idee deſſelben, druͤkt ſich 
+nicht nur durch den Inhalt aus, ſondern auch durch 
+die Art des Werdens. 
+6. 
+
+Die Ethik als Wiſſenſchaft der Geſchichts⸗ 
+principien muß darſtellen, wie dasjenige wird, was 
+in einem geſchichtlichen Ganzen reiner Ausdruk der 
+Idee iſt. Sie kann es aber nur im Allgemeinen. 
+
+7. 
+
+Nur durch Gegeneinanderhaltung des Gege⸗ 
+benen mit den dort aufgeſtellten allgemeinen For⸗ 
+men laͤßt ſich von dieſer Seite erkennen, was in 
+dem geſchichtlich gegebenen Chriſtenthum reiner 
+Ausdruk der Idee deſſelben iſt. 
+
+8. 
+
+Wie keine geſchichtliche Erſcheinung ihrer Idee 
+
+rein entſpricht, ſondern Abweichungen enthaͤlt, die 
+
+
+17 
+
+
+— 13 — 
+
+
+in jener nicht aufgehn, und nur als Krankheitszu⸗ 
+ſtand zu begreifen ſind, ſo auch das Chriſtenthum. 
+9. : 
+
+Nur durch Gegeneinanderhaltung eines Ge⸗ 
+gebenen mit dem als Weſen des Chriſtenthums 
+erkannten, laͤßt ſich inne werden, was wirklich als 
+Krankheit zu ſezen iſt. 
+
+10. 
+
+Das Chriſtenthum, wie jede Kirche, theilt 
+ſich ſelbſt in Partheien, die unter ſich im relativen 
+Gegenſaze ſtehn, und ſich zur chriſtlichen Kirche 
+ſelbſt verhalten, wie dieſe und andere gegebene 
+Kirchen zur abſoluten Idee der Kirche. 
+
+11. 
+
+Alles bisher (1-9) Geſagte gilt alfo noth⸗ 
+wendig auch von ihnen. 
+
+e i 12. 
+
+Da die hier aufgeſtellten Aufgaben den In⸗ 
+halt der philoſophiſchen Theologie erſchöͤpfen: fo 
+iſt dieſe ihrem innern Weſen nach Kritik, und führe 
+jenen Namen nur in einem weitern Sinne, wegen 
+ihrer unmittelbaren Beziehung auf die Hauptſaͤze 
+der Ethik. 
+a 15. 
+Das lebendige Sein des Einzelnen in einer 
+
+
+2 14 — - 
+
+Kirche und Kirchenparthei iſt zugleich feine innere 
+
+Ueberzeugung von ihrer geſchichtlichen Guͤltigkeit. 
+14. 
+
+Die lebendige Thaͤtigkeit des Einzelnen im 
+Kirchenregiment iſt zugleich das Beſtreben, ihre 
+innere Guͤltlgkeit auch äußerlich geltend zu machen, 
+oder ſie zu vertheidigen. 
+
+15: 
+
+Das lebendige Sein des Einzelnen in einer 
+Kirche oder Kirchenparthei iſt zugleich ſein inne⸗ 
+res Mißfallen an den krankhaften Abweichungen, 
+die darin vorkommen. 
+
+16. 
+
+Zur Thaͤtigkeit des Einzelnen im Kirchenregi⸗ 
+ment gehört auch das Beſtreben, dieſe Abweichungen 
+als ſolche kenntlich zu machen und hinwegzuſchaffen. 
+
+45. 
+
+Als theologiſche Diſciplin nimmt die philo⸗ 
+ſophiſche Theologie ihre Form von dem Intereſſe 
+an dem Wohlbefinden und der Fortbildung der 
+Kirche. | 
+
+„ e de 18. 
+
+Als ſolche iſt ſie, jedesmal wenn ein ſolcher 
+Gegenſaz beſteht, auch weſentlich in einer Kirchen⸗ 
+partei befangen, und alſo fuͤr jede eine beſondere. 
+
+
+— 15 — 
+
+
+19% 
+Als ſolche enthaͤlt fie, dem Obigen zu Folge, 
+die Principien der Apologetik und der Polemik, 
+und iſt in dieſen ganz beſchloſſen. 
+
+
+Erſter Abſchnitt. 
+
+
+Von den Grundfäzen der Apologetik. 
+
+
+1. 
+Da die Idee der Kirche ſich nur in einer Mehr⸗ 
+heit geſchichtlicher Erſcheinungen realiſirt, welche in 
+jener Idee Eins, unter ſich aber verſchieden ſind: 
+ſo muß auch von dem Chriſtenthum, wenn es 
+als eine ſolche geltend gemacht werden ſoll, ſowol 
+jene Einheit als dieſe Differenz nachgewieſen wer⸗ 
+den. Dieſe Unterſuchung umfaßt die Wechſelbe⸗ 
+griffe des natuͤrlichen und poſitiven. 
+
+2. 
+
+Sie muß, auf allgemeine Beſtimmung dar⸗ 
+uͤber, worin das eigenthuͤmliche Weſen einer be⸗ 
+ſondern Religionsform und Kirche zu ſezen fei, 
+ſich gruͤndend, in dieſem Gebiet das Weſen des 
+Chriſtenthums nachweiſen. 
+
+
+3. 
+Da das eigenthuͤmliche Weſen einer beſon⸗ 
+dern Religionsform ſich auf der idealen Seite am 
+kenntlichſten in ihren Dogmen ausſpricht und auf 
+der realen in ihrer Verfaſſung: fo muß um die 
+innere Conſiſtenz des Chriſtenthums darzuſtellen 
+nachgewieſen werden, wie e ſi ch daſſelbige Weſen in 
+beiden ausſpricht. 
+
+; gie 
+
+Diefe Congruenz muß die Probe geben, daß 
+
+das Weſen des Chriſtenthums richtig aufgefaßt iſt. 
+5 
+
+Das Chriſtenthum als neue und urfprüng- 
+liche Thatſache muß ſich auch durch die Art, wie 
+es entſtanden iſt, (J. Einl. 5.) ausweiſen. Diefe 
+Unterſuchung umfaßt die Begriffe von Offenba⸗ 
+rung, Wunder und Eingebung. 
+
+6. 
+
+Da die ganze geſchichtliche es ber 
+Idee der Kirche auch als Eine fortlaufende Reihe 
+anzuſehen iſt: ſo muß eben fo auch auf der an⸗ 
+dern Seite das Hervorgehen des Chriſtenthums 
+aus dem Judenthum und Heidenthum dargeſtellt 
+werden. Dieſe Unterſuchung umfaßt die Begriffe 
+von Weiſſagung und Vorbild. 
+
+
+Pix 
+- 
+
+
+7. 
+
+Da die chriſtliche Kirche als geſchichtliche 
+Erſcheinung ein zeitliches alſo ſich veraͤnderndes iſt, 
+ſo iſt auch auszufuͤhren, woran unter dieſen Ver⸗ 
+änderungen die bleibende Einheit des Weſens, for 
+wol im Gebiet der Lehre als der Gemeinſchaft 
+kann erkannt werden. Dieſe Unterſuchung bezieht 
+ſich auf die Begriffe Kanon und Sakrament. 
+
+
+8. 
+
+Da die Kirche als nothwendiges Erzeugniß 
+auf einem und demſelben Grunde beruht mit al⸗ 
+len andern in der Entwikkelung der Menfchhete 
+ſich weſentlich ergebenden Organiſationen eines ge⸗ 
+meinſamen Lebens: ſo muß auch von dem Chri⸗ 
+ſtenthum nachgewieſen werden, daß es mit jenen 
+allen zuſammen beſtehen kann. Dieſes Beſtreben 
+geht aus auf richtige Beſtimmung der Begriffe 
+Hierarchie und Kirchengewalt. 
+
+
+9. 
+
+Auf gleiche Weiſe hat die Apologetik, wie⸗ 
+fern ſie ſich auf eine beſondere Kirchenpartei rich⸗ 
+tet, ſowol deren mit andern gemeinfames Sein 
+in der chriſtlichen Kirche, als auch ihr beſonderes 
+Fuͤr ſich beſtehn zu begruͤnden. Ihr Gegenſtand 
+
+2 
+
+
+— 18 — 
+
+
+iſt in dieſem Sinne vorzuͤglich alles, was unter 
+die Begriffe Confeſſion und Ritus gehört. 
+10. 
+
+Nicht nur kann jede Kirchenpartei nur ſich 
+ſelbſt und nicht auch die andere vertheidigen, ſon⸗ 
+dern ihre Anſicht wird ſich auch mehr oder we⸗ 
+niger durch das ganze Geſchaͤft der Apologetik 
+hindurchziehen. 
+
+1 
+
+Da Kirchenparteien als Gegenſaz nur ent⸗ 
+ſtehen koͤnnen aus einem Zuſtande, in welchem 
+kein Gegenſaz ſtatt findet: ſo hat jede ſich zu 
+vertheidigen gegen den Vorwurf entweder der Anar⸗ 
+chie oder der Corruption. 
+
+12. 
+
+Da ſolche Gegenſaͤze innerhalb des Chriſten⸗ 
+thums ſchon oft wieder verſchwunden ſind: ſo muß 
+die beſondere Apologetik auch ſich ſelbſt begren⸗ 
+zen, und wiſſen wo das abgeſonderte Daſein einer 
+Partei nicht mehr vermag als eigenthuͤmliche Dar⸗ 
+ſtellung des Chriſtenthums zu gelten. 
+
+
+N 
+
+
+— 19 — F 
+Zweiter Abſchnitt. 
+
+
+du - 
+Von den Grundſaͤzen der Polemik. 
+
+
+— a 
+
+
+1. 
+Die Principien der Polemik gehören zur philo⸗ 
+ſophiſchen Theologie als ihre negative Seite, als 
+die Auffindung und Anerkennung deſſen, was in 
+der Erſcheinung des Chriſtenthums feiner Idee nicht 
+entſpricht. 
+8. | 
+
+Es kann in der Erſcheinung ein allgemein 
+geſchwaͤchter Lebensprozeß nicht mehr der urſpruͤng⸗ 
+lichen Kraft der einwohnenden Idee entſprechen; es 
+kann theilweiſe etrbas abſterben, oder ſich nicht neu 
+entwikkeln, was zur Darſtellung der Idee gehört; 
+es kann endlich in der Erſcheinung ſich etwas ent: 
+wikkeln, was der Idee widerſpricht. 
+
+3 
+
+Die allgemeinſte Form des erſten Uebels iſt 
+der Indifferentismus. Wenn dieſer aus dem Prin⸗ 
+cip des Chriſtenthums hervorginge: ſo würde die⸗ 
+ſes ſich ſelbſt aufheben. Soll alſo dem Chriſten⸗ 
+thum eine nothwendige Exiſtenz zukommen: ſo muß 
+er nachgewieſen werden als Krankheitszuſtand. 
+
+
+4. 
+
+Die allgemeinſte Form des zweiten Uebels 
+iſt der Separatismus. Wenn dieſer dem Princip 
+des Chriſtenthums gemaͤß waͤre: ſo wuͤrde es die 
+Kirche, d. h. ſeine geſchichtliche Realitaͤt ſelbſt zer⸗ 
+ſtoͤren. Er muß alſo begriffen werden als Krank 
+heit. 
+
+8. 
+
+Wenn das dem Weſen des Chriſtenthums 
+zuwiderlaufende auch außer der Erſcheinung deſſel⸗ 
+ben geſezt wird: ſo iſt es kein Gegenſtand der 
+Polemik. Gegen den Atheismus oder gegen einen 
+antireligidſen Verein giebt es keine Polemik. 
+
+6. 
+
+Das innerhalb der Erſcheinung des Chri⸗ 
+ſtenthums ſeinem Weſen widerſtreitende iſt, wenn 
+es fi in der Lehre ſelbſtaͤndig organiſirt, Keze⸗ 
+rei, wenn in der Gemeinſchaft, Spaltung. 
+
+7. 
+
+Bermöge des Gegenſazes (I. Einl. 1. 2.) 
+muß gelten, daß weder bloß empiriſch aufgefaßt, 
+noch rein wiſſenſchaftlich abgeleitet werden kann, was 
+im Einzelnen Haͤreſis und Schisma iſt, ſondern 
+nur durch Gegeneinanderhalten des Gegebenen und 
+der Idee. 1 
+
+
+E 
+
+
+8. 
+
+Das polemiſche Verfahren iſt daher, die Aus⸗ 
+artung an dem Inhalt zu beweiſen, entweder durch 
+Widerſpruch gegen Kanon und Sakrament (Th. I. 
+Abſchn. I. 7.), in Bezug auf die Kirche und gegen 
+Confeſſion und Ritus (Ebend. 9.), in Bezug auf 
+die Partei, oder durch die natuͤrliche Congruenz 
+zwiſchen Härefis und Schisma (Ebend. 3.) 
+
+a 
+Das dem Weſen des Chriſtenthums wider⸗ 
+
+
+ſtreitende muß ſich auch kund thun durch ſeine 
+Entſtehungsart, (I. Einl. 5 — 7.) und die Prin⸗ 
+
+
+eipien der Polemik muͤſſen ſtreben dieſe zu ber 
+ſtimmen. 
+10. 
+
+Die erſten erſcheinenden Elemente der Haͤre⸗ 
+ſis ſind Meinungen Einzelner, die der Spaltung 
+Conventiculn. Die Principien der Polemik muͤſſen 
+ſtreben, das krankhafte auch ſchon an dieſen zu 
+erkennen. 
+
+g ö 11. * 
+
+Eine neue Kirchenpartei erſcheint zuerſt eben 
+ſo. Jede Kirche alſo, welche einen Unterſchied 
+zwiſchen Parthei und Schisma anerkennt, muß 
+beſtrebt ſein ihn in den erſten Elementen erkenn⸗ 
+
+
+bar zu beſtimmen. Dies ſcheint die höchfte Auf⸗ 
+gabe der Polemik. 
+
+
+Schlau ß. 
+? 1. 
+Die Principien der Apologetik und Polemik be⸗ 
+dingen ſich gegenſeitig, wie n Gebiete ſich aus⸗ 
+es 
+2 
+Die philoſophiſche Theologie ſezt das mate⸗ 
+riale der hiſtoriſchen voraus, begründet aber ſelbſt 
+das Urtheil uͤber das Einzelne und alſo die ge⸗ 
+ſamte geſchichtliche Anſchauung des Chriſtenthums. 
+
+
+5 3. “ 
+
+Der philoſophiſche Theil der Theologie und 
+
+der praktiſche ſtehen zuſammen dem hiſtoriſchen ent⸗ 
+
+gegen, weil ſie beide unmittelbar auf Ausuͤbung 
+
+gerichtet ſind, jener aber nur auf Betrachtung. Sie 
+
+ſtehen einander ſelbſt entgegen als erſtes und lez⸗ 
+
+tes, indem durch jenen erſt der Gegenſtand für 
+
+dieſen fixirt wird, und indem jener ſich an die 
+
+hoͤchſte wiſſenſchaftliche Conſtruction anſchließt, die⸗ 
+05 das ee der Technik in ſich faßt. 
+
+4. 
+Da der philoſophiſche Theil die beiden an⸗ 
+
+
+— 23 — 
+
+
+dern bedingt, ſelbſt aber nichts enthält, was jemand 
+nur von Andern uͤberkommen koͤnnte: ſo giebt es 
+in ihm nicht allgemeines und beſonderes zu tren— 
+nen: ſondern Jeder muß ihn ganz beſizen, und 
+ſelbſt für ſich erzeugt haben. 
+
+5. 
+
+Die philoſophiſche Theologie eines Jeden ent⸗ 
+haͤlt die geſamten Prineipien ſeiner theologiſchen 
+Denkungsart. | 
+
+
+6. 
+Es ift natürlich, daß fie eben deshalb nicht 
+leicht zu einer foͤrmlichen theologiſchen Diſciplin 
+wird ausgebildet werden. f 
+
+
+— 24 — 
+Zweiter Theil. 
+Von der hiſtoriſchen Theologie. 
+
+
+Einleitung. 
+
+
+— — 
+
+
+1. ’ 
+Ihrem Inhalt nach iſt die hiſtoriſche Theologie 
+
+
+ein Theil der neueren Geſchichte, vorzuͤglich der Sit⸗ 
+ten und Bildungsgeſchichte, und allen uͤbrigen na⸗ 
+tuͤrlichen Gliedern derſelben coordinirt. 
+
+a 2. g 
+
+Fuͤr jede Geſchichte iſt alles Huͤlfswiſſenſchaft, 
+was die Kentniß des Schauplazes oder der aͤuße⸗ 
+ren Verhaͤltniſſe des Gegenſtandes erleichtert, oder 
+zum Verſtehen der Monumente ndthig iſt. 
+
+5. 
+
+Als theologiſche Diſciplin iſt die geſchichtli⸗ 
+che Kentniß des Chriſtenthums zunaͤchſt die un⸗ 
+nachlaͤßliche Bedingung alles beſonnenen Einwir⸗ 
+kens auf die Fortbildung deſſelben, und die übris 
+
+
+rs 
+
+
+er 
+
+
+— 25 — 
+gen Theile deſſelben Geſchichtgebietes ſind ihr nur 
+ſubſidiariſch untergeordnet. Als Huͤlfswiſſenſchaft 
+eignet ſie ſich vorzuͤglich an, was zum v. 
+niß ihrer Documente gehört, 
+4. 
+
+Alles, was als ein Einzelnes im Gebiet der 
+Geſchichte hervortritt, kann angeſehen werden, ent⸗ 
+weder als ploͤzliches Entſtehen oder als allmaͤh⸗ 
+lige Fortbildung und Entwikkelung. 
+
+j 5 
+
+Beide Anfichten find aber einander nur rela⸗ 
+tiv entgegengeſezt, ſo daß jeder Zuſtand nur ein 
+Uebergewicht iſt, des einen von beiden uͤber das 
+andere. 5 
+
+6. 
+
+Der Verlauf eines geſchichtlichen Ganzen iſt 
+ein vielfacher Wechſel beider Zuſtaͤnde. 
+
+Hl 
+
+Ein Zeitraum, in welchem das ruhige Fort⸗ 
+bilden uͤberwiegt, ſtellt einen geſezmaͤßigen Zuſtand 
+dar, und bildet eine geſchichtliche Periode. Ein 
+ſolcher, in welchem das ploͤzliche Entſtehen übers 
+wiegt, ſtellt einen Wechſel oder Umkehrung der 
+Verhaͤltniſſe, eine Revolution dar, und bildet eine 
+
+
+geſchichtliche Epoche. 
+
+
+— Dh 
+nig. ’ 
+
+Da die Geſchichte überhaupt, und fo auch 
+beſonders die ganze Folge von Thaͤtigkeiten Einer 
+Kraft nur Ein Ganzes bildet: ſo kann jeder erſte 
+Zuſtand eines kleineren geſchichtlichen Ganzen zwie⸗ 
+fach angeſehen werden, als Entſtehen eines neuen 
+und als Ausbildung eines ſchon da geweſenen. 
+
+
+42019, 
+
+Die Geſchichte des Chriſtenthums laͤßt ſich 
+anſehen als eine einzelne Periode in der Religions— 
+gefehichte überhaupt. Aber es laßt ſich auch anſehn, 
+als ein eignes geſchichtliches Ganzes, ſein Anfang 
+als eine Entſtehung, und ſein ganzer Verlauf, als 
+eine Reihe durch Epochen getrennter Perioden. 
+
+10. 
+
+Die bitorich⸗ Theologie, mit ihrem gan⸗ 
+zen Zweck innerhalb des Chriſtenthums ſtehend, 
+faßt die leztere Anſi cht auf. 
+
+1 11 PER 
+
+Um das unendlich e Materiale 
+der Geſchichte zur Anſchaulichkeit zuſammenzufaſ⸗ 
+ſen, giebt es ein zwiefaches Verfahren. Man theilt 
+die Zeit und faßt alles zuſammen, was in einer 
+gewiſſen Zeiteinheit geſchehen iſt, oder man theilt 
+
+
+— 27 — 
+
+
+den Inhalt und faßt alles zuſammen, was in der 
+geſamten Zeit je einen einzelnen Theil betrift. 
+12. 
+
+In dem Gegenſtand ſelbſt iſt das erſte im⸗ 
+mer gegeben durch die Umkehrung der innern Ver⸗ 
+haͤltniſſe, woraus die Epochen ſich bilden, und das 
+lezte durch die Art, wie die Kraft ſelbſt, deren 
+Aeußerungen betrachtet werden, ſich darin urſpruͤng⸗ 
+lich theilt und gliedert. 
+
+13: 
+
+Während des ruhigen Fortſchreitens laſſen 
+ſich die coẽxiſtirenden organiſchen Theile des Gan⸗ 
+zen leichter geſondert in ihrer relativen Selbftäns 
+digkeit betrachten; in Zeiten der Umbildung hinge⸗ 
+gen iſt alle Wechſelwirkung lebendiger, und jedes 
+einzelne abhaͤngiger von dem gemeinſamen Zuſtande. 
+Daher eignet ſich die eine Darſtellungsart im All⸗ 
+gemeinen mehr fuͤr die Perioden, die andere fuͤr 
+die Epochen. 
+
+14: 
+
+Für das organifche Princip der Theologie 
+iſt das unmittelbarſte die Kentniß des gegenwaͤr⸗ 
+tigen Momentes, an welchen der Fünftige ſoll ge- 
+knuͤpft werden. Dieſe wird alſo auch beſonders 
+herausgehoben. 
+
+
+— 28 Bu 
+15. 
+
+Da aber die Gegenwart nur kann verſtan⸗ 
+den werden als Reſultat der Vergangenheit: ſo 
+ſezt jene Darſtellung die Kentniß von dieſer vor⸗ 
+aus. 
+
+16. 
+
+Da jeder geſchichtliche Verlauf die weitere 
+Entwiklung einer Kraft darſtellt in ihrem Zuſam⸗ 
+menſein mit andern: ſo waͤchſt mit der Zeit auch 
+die Einwirkung von dieſen, und es wird ſchwie- 
+riger die urſpruͤngliche Kraft in der Aeußerung 
+rein anzuſchauen. 
+
+17. 0 
+
+Aus demſelben Grunde erſcheint dieſe Kraft 
+
+am reinſten in ihren fruͤheſten Aeußerungen. 
+18. 
+
+Da es der lezte Zwek aller Theologie iſt, 
+das Weſen des Chriſtenthums in jedem kuͤnftigen 
+Augenblik reiner darzuſtellen: fo muß fie auch das; 
+jenige, worin es am reinſten anzuſchauen iſt, be⸗ 
+ſonders heraus heben. 5 
+
+19. 
+
+Die hiſtoriſche Theologie theilt ſich demnach 
+in die Kenntniß von dem Anfang des Chriſten⸗ 
+thums, in die Kenntniß von feinem weiteren Ver⸗ 
+
+
+A 
+ei 29 5 
+
+
+lauf, und in die Kenntniß von feinem Zuſtand 
+in dem gegenwaͤrtigen Augenblikk. 
+
+
+20. 
+Wenn der Gegenſtand der hiſtoriſchen Theo⸗ 
+/ logie organiſch getheilt (11. 12.) werden ſoll: fo 
+ſondern ſich zunaͤchſt Lehrbegriff und Kirchenver⸗ 
+faſſung. (1. Erſt. Abſchn. 3.) 
+a 21. 
+
+Das entſtehende Chriſtenthum, Urchriſtenthum, 
+umfaßt nur die Zeit, wo beide erſt wurden, alſo 
+nicht abgeſondert von einander ſchon waren. 
+
+1 22. 
+
+Wird es noch beſonders der theologiſchen Idee 
+gemaͤß als reinſter Repraͤſentant des chriſtlichen 
+Princips (17. 18.) angeſehen: ſo kann die Be⸗ 
+trachtung nicht nach jenen Theilen zerfallen; ſon⸗ 
+dern nur wenn man es als einen fruͤhern Moment 
+gleichartig mit den folgenden betrachtet. 
+
+23. N 
+
+Die für jenen Zwekk ausgeſonderte Kenntniß 
+des Urchriſtenthums iſt in den wenigen ſchriftlichen 
+Documenten enthalten, welche den Kanon bilden, 
+und beruht vornemlich auf deren richtigem Verſtaͤnd⸗ 
+niß. Daher der Namen exegetiſche Theologie. 
+
+
+ren 
+24. 
+
+. exegetiſche Theologie reiht ſich zunaͤchſt 
+an die philoſophiſche an, und iſt unter allen Thei⸗ 
+len der hiſtoriſchen Theologie fuͤr das Studium 
+der erſte. 
+
+5: 
+
+Ihrer Natur nach hat der Unterſchied des 
+Allgemeinen und Beſonderen (Einl. 20.) in ihr 
+den kleinſten Spielraum. | 
+
+26. 
+
+Die Darſtellung von dem weitern Verlauf 
+des Chriſtenthums, oder die eigentliche Geſchichte 
+deſſelben, enthält eine Unendlichkeit von Einzelhei⸗ 
+ten. Daher iſt in ihr der Gegenſaz zwiſchen dem 
+Allgemeinen und Beſondern am groͤßeſten. 
+
+279. b 
+
+Der Breite nach ſondert fie ſich in die Ge 
+ſchichte des Lehrbegriffs und die Geſchichte der Ber 
+faſſung. (20.) 
+
+a 28. 
+Der Laͤnge nach ſtellt jede von dieſen einen 
+ununterbrochenen Fluß dar, in welchem ſich nur 
+nach den Begriffen von Perioden und Epochen 
+(7.) feſte Punkte bilden, an denen man die Un 
+terſchiede ſixiren kann zwiſchen mehreren Punkten, 
+
+
+— 31 = 
+
+
+die durch Epochen geſchieden find, und zwiſchen 
+mehreren, die zwar zu Einer Periode gehoͤren, aber 
+fo, daß der eine mehr das Reſultat der vorherge⸗ 
+gangenen Epoche darſtellt, der andere mehr die 
+folgende vorbereitet. 
+
+29. 
+
+Die Kenntniß des gegenwaͤrtigen Augenbliks 
+ift, da fie ſich zunaͤchſt an die Ausübung anfnüpft, 
+unter allen Theilen der hiſtoriſchen Theologie für 
+das Studium der lezte. 
+
+30. 
+
+Je mehr ein Moment von einer Revolution 
+entfernt iſt, und das Reſultat der vorhergehenden 
+Epoche in ſeiner Vollendung enthaͤlt, um deſto 
+leichter ſondern ſich auch in feiner Darſtellung Lehr⸗ 
+begriff und Verfaſſung. Auch erhellt durch dieſe 
+Sonderung deſto beſſer, inwiefern beide denſelben 
+Charakter ausdruͤkken. 
+
+31. 
+
+Je mehr er noch in eine Epoche verwebt 
+iſt, um deſto weniger vermag er fuͤr ſich, ſondern 
+nur im ganzen en mit dieſer dar⸗ 
+geſtellt zu werden. 
+
+38. f 
+Die Darſtellung des Lehrbegriffs einer Kirche 
+
+
+— 32 — 
+
+
+oder Kirchenparthei in einem gegebenen Moment 
+iſt die Aufgabe der Dogmatik. 
+33 
+
+
+Die Darftellung der Verfaſſung der Kirche 
+
+
+in einem gegebenen Moment iſt die Aufgabe der 
+kirchlichen Statiſtik. 
+34. 
+
+Die erſte bleibt ihrer Natur nach mehr in den 
+Grenzen einer Partei ſtehen, die andere verbreitet 
+ſich ihrer Natur nach mehr uͤber das Ganze. 
+
+35 · l 
+
+Da man beide ebenfalls ins Unendliche ver⸗ 
+
+vollſtaͤndigen kann: fo ſtehn fie in Abſicht des 
+
+
+Gegenſazes zwiſchen dem Allgemeinen und Beſon⸗ 
+
+
+dern der eigentlichen Kirchengeſchichte gleich. 
+N 56. 
+
+Die geſchichtliche Anſchauung muß uͤberall 
+ſelbſt gebildet ſein, weil ſonſt auch die darauf be⸗ 
+ruhende Thaͤtigkeit in der e keine ſelbſtaͤndige 
+ſein würde, 
+
+5 57 
+
+Geſchichtliche Darſtellungen koͤnnen nie frei 
+ſein von eigenthuͤmlichen Anſichten und Urtheilen 
+des Darſtellenden. Soll alſo jemand vermittelſt 
+
+
+. fü * ſeine eigene geſchichtliche Anſchauung 
+bilden: 
+
+
+; 
+| 
+| 
+| 
+
+
+— 33 — 
+
+bilden: ſo muß er durch Kritik im Stande ſein, 
+das Materiale daraus fuͤr ſeine eigene Bearbei⸗ 
+tung rein auszuſcheiden. 
+a 38. 
+
+Die hiſtoriſche Kritik iſt die Vermittlerin alles 
+wahren Aneignens auf dem Gebiet der Geſchichte 
+uͤberhaupt, alſo auch der hiſtoriſchen Theologie. 
+
+
+Erſter Abſchnitt. 
+Von der exegetiſchen Theologie. 
+
+
+1. 
+
+Die exegetiſche Theologie als beſondere Difciplin 
+
+kann ſich nur auf die Idee des Kanon beziehen. 
+
+Die Idee des Kanon iſt, daß er die Samm⸗ 
+
+lung derjenigen Documente bildet, welche die ur⸗ 
+
+ſpruͤngliche abſolut reine und deshalb für alle Zei⸗ 
+
+ten normale Darſtellung des Chriſtenthums ent⸗ 
+
+halten. 
+
+3. 
+
+Den juͤdiſchen Coder mit in den Kanon zie; 
+
+hen, heißt das Chriſtenthum als eine Fortſezung 
+[3] 
+
+
+des Judenthums anfehn, und ſtreitet gegen die 
+Idee des Kanon. 
+4. 
+
+Die Kenntniß des juͤdiſchen Codex iſt die 
+allgemeine Huͤlfswiſſenſchaft fuͤr die geſammte hi⸗ 
+ſtoriſche Theologie. 
+
+5: 
+
+Da Entſtehen und Fortbilden (II. Einl. 5.) 
+unmerklich in einander uͤbergehn, und der Anfang 
+auch als ein früherer Punkt in der Fortbildung und 
+nach den Geſezen dieſer kann betrachtet werden: 
+ſo muß die Erſcheinung des Kanon, welche nur 
+
+
+die Documente der Entſtehungszeit enthalten kann, 
+
+
+nothwendig ſchwanken. 
+6. 
+
+Er enthaͤlt weſentlich die Documente von dem 
+Zuſammenſein Chriſti mit ſeinen Juͤngern, und die 
+von dem Zuſammenwirken der Juͤnger zur Gruͤn⸗ 
+dung des Chriſtenthums. 
+
+7. | 
+
+Durch das Zuſammenſein dieſer beiden Theile 
+im Kanon iſt ſchon die Unzertrennlichkeit des Ent⸗ 
+ſtehens und der Fortbildung auch in Bezug auf 
+dieſe Idee geſezt. 
+
+
+— 1 — 
+8. 
+
+Die Zeit der apoſtoliſchen Vaͤter liegt zwi⸗ 
+ſchen der wo der Kanon wurde, und der wo der 
+Kanon war. Die Grenze zwiſchen ihnen und dem 
+zweiten Theil des Kanon kann ſchwanken. 
+
+9. 
+
+Die Apokryphen find Schriften aus den Zeis 
+ten des Kanon, welche aber das chriſtliche Prin⸗ 
+eip nicht in feiner Reinheit darſtellen, ſondern an 
+irgend eine Ausartung grenzen. Der erſte Theil 
+des Kanon hat gegen fie naturlich nur eine uns 
+ſichere Grenze. 
+
+5 5 10. 
+
+In wiefern der Kanon ſeiner Idee rein ent⸗ 
+fprechen ſoll, muß die Kirche noch immer im Ber 
+ſtimmen deſſelben begriffen ſein, weil die vollſtaͤn⸗ 
+dige Congruenz nie mit Gewißheit zu erkennen iſt. 
+
+11. 
+
+Er bleibt alſo in ſofern immer ein Gegen: 
+ftand für beide Aufgaben der höheren Kritik, fos 
+wol Unerkanntes zur Anerkennung zu bringen, als 
+Verdaͤchtiges auszuſtoßen. 
+
+12. 
+
+Wie es fuͤr die hoͤhere Kritik in den meiſten 
+
+Fallen keine andere Gewißheit giebt als eine Ans 
+
+
+— 36 — 
+naͤherung, die durch moͤglichſtes Zuſammentreffen 
+der äußeren Kennzeichen und der innern erreicht 
+wird: fo koͤnnte auch hier an Außeren Zeichen nur 
+erkannt werden, daß etwas in die ſpaͤteren Zeiten 
+der apoſtoliſchen Vaͤter oder in das vom Mittel⸗ 
+punkt der Kirche ferne Gebiet der apokryphiſchen 
+Behandlungen fiele, und an inneren, daß es nicht 
+im unmittelbaren Zuſammenhang mit den weſent⸗ 
+lichen und herrſchenden Anſichten des Kanon ge⸗ 
+dacht waͤre. 
+13. 
+
+
+Daſſelbe gilt umgekehrt fuͤr den Fall, daß 
+
+
+noch etwas in den Kanon Aufzunehmendes gefun⸗ 
+den wuͤrde. 
+14. 
+
+Nicht nur ganze Schriften ſind in dieſem 
+Sinne der e die hoͤhere Kritik, ſon⸗ 
+dern auch einzelne Stellen. 
+
+15 
+Sieht man den Kanon als etwas hiſtoriſch 
+gegebenes an: ſo muß er bleiben wie er iſt. Der 
+Gedanke iſt nicht ſtatthaft, daß die erſte Kirche 
+im weſentlichen falſch daruͤber ſollte entſchieden 
+haben; und ſo waͤre, ſelbſt wenn es ausgemacht 
+werden koͤnnte, daß einzelne Schriften andere Ver⸗ 
+
+
+# 
+
+
+a 
+
+
+faſſer haben, als denen fie beigelegt werden, dies 
+kein Grund ſie zu entkanoniſiren. 
+
+111 16. g 
+
+Keine Rede kann vollſtaͤndig verſtanden wer⸗ 
+den als in der Urſprache. Auch die vollkommenſte 
+Ueberſezung hebt die Irrationalitaͤt der Sprache 
+nicht auf. u 
+
+17. 
+
+Auch Ueberſezungen verſteht nur derjenige voll⸗ 
+
+kommen, der zugleich mit der Urſprache bekannt iſt. 
+5 18. 
+
+Die Urſprache des Kanon iſt zwar griechiſch, 
+vieles aber iſt unmittelbar Ueberſezung aus dem 
+Aramaͤiſchen, und noch mehreres iſt mittelbar ſo 
+anzuſehn. 
+
+19. 
+
+Da auf dem richtigen Verſtaͤndniß des Kanon 
+überall das eigne Urtheil darüber, was urſpruͤng⸗ 
+lich Chriſtlich iſt beruht: ſo muß jeder Theologe 
+den Kanon auch durch ſich ſelbſt verſtehen. 
+
+20. 
+
+Da kein Dialekt vollkommen verſtanden wird 
+ohne ſeine verwandten Dialekte: ſo iſt auch die 
+vollſtaͤndigſte Kenntniß des Kanon nur durch die 
+Kenntniß aller Semitiſchen Dialekte moͤglich. 
+
+
+Nur diefer zweite Punkt (20.) nicht auch 
+der erſte (19.) kann zu der ſpeciellen Virtuoſitaͤt 
+auf dieſem Gebiet gehören, 
+
+
+22. 
+
+Auch hier iſt naͤchſt der Literatur Kritik der 
+Virtuoſen (Einl. 20, 3. 4.) eine nothwendige Er⸗ 
+gaͤnzung, um im Gebrauch das was einſeitige Lieb⸗ 
+haberei am Seltnen und Scharfſinnigen von dem 
+was Acht philologiſches Talent erzeugt hat, zu uns 
+terſcheiden. 
+
+25: 
+
+Alles Verſtehen einer Rede oder Schrift iff, 
+weil dazu eine ſelbſtthaͤtige Production gehoͤrt nach 
+Geſezen, deren Anwendung nicht wieder auf Ge⸗ 
+ſeze zu bringen iſt, eine Kunſt. 
+
+
+24. N 
+
+Die Auslegung des Kanons gehoͤrt zu den 
+ſchwierigſten, theils weil das Speculativreligidſe in 
+dem unbeſtimmten Sprachgebrauch nicht nationa⸗ 
+ler Schriftſteller aus einer im Ganzen un ebilde⸗ 
+ten Sphaͤre ſehr vielen Mißdeutungen ausgeſezt 
+iſt, theils weil die Umſtaͤnde, welche den Gedan⸗ 
+kengang des Schriftſtellers motivirten, uns haͤufig 
+
+
+ganz unbekannt find, und erſt durch die Schriften 
+ſelbſt muͤſſen errathen werden. 
+25 
+Da jeder Theologe zu einem eigenen Ders 
+ſtaͤndniß des Kanons gelangen ſoll: ſo muß auch 
+jeder dieſe Kunſt ſelbſt uͤben, und darf keine Aus⸗ 
+legung auf Autoritaͤt annehmen. 
+
+
+26% N 
+
+Die Auslegungskunſt iſt der Mittelpunkt der 
+exegetiſchen Theologie, und in Abſicht auf fie fin⸗ 
+det kein Unterſchied Statt zwiſchen allgemeinem 
+Beſiz und beſonderer Virtuoſitaͤwr. Auch da, wo 
+man die Sprachkenntniß nur als Notiz hat, muß 
+doch die Auslegung eigen ſein. 
+
+27. 
+
+Wer die Regeln der Auslegung nur als ein 
+Aggregat von Obſervationen beſizen will, muß ei⸗ 
+nem fremden unklaren Gefühl folgen. 
+
+} 28. 
+
+Die Auslegungskunſt iſt eine philologiſche 
+Diſciplin, die auf eben ſo feſten Principien als 
+irgend eine andere beruht. 
+
+f - 29 
+
+Es giebt keine Vorſtellungsart uͤber den Ka⸗ 
+
+
+— 40 — 
+
+
+non, welche die Anwendung der ſo gefundenen her⸗ 
+meneutiſchen Regeln auf denſelben aufhoͤbe. 
+
+
+30. 
+
+Die Specialhermeneutik des Kanon iſt nur 
+die naͤhere Beſtimmung jener Regeln in Bezug auf 
+die beſondere Sprache des Kanon, und auf die 
+beſondere Gattung, zu der die Schriften gehören, 
+aus denen er beſteht. 
+
+
+31. 
+
+Da das Ziel aller Auslegung darin beſteht, 
+jeden einzelnen Gedanken mit ſeinem Verhaͤltniß 
+zur Idee des Ganzen zugleich richtig aufzufaſſen, 
+und ſo den Akt des Schreibens nachzuconſtruiren: 
+ſo muß vorzuͤglich beſtimmt werden, in wiefern 
+fuͤr die Auslegung der Kanon als Ein Ganzes zu 
+nehmen, und in wiefern jede einzelne Schrift deſ⸗ 
+ſelben fuͤr ſich zu betrachten iſt. | 
+
+
+32. 
+
+Jede Schrift kann nur vollkommen verſtan⸗ 
+den werden durch die Kenntniß der Litteratur, der 
+ſie angehoͤrt, des Zeitalters und beſonders des Pu⸗ 
+licums, fuͤr welches ſie geſchrieben wurde, und der 
+beſondern Beziehungen, aus denen ſie hervorge⸗ 
+gangen iſt.“ g 
+
+
+1 
+
+
+33. 
+
+Keine Vorſtellungsart vom Kanon kann dieſe 
+Bedingungen des Verſtehens für uͤberflußig er⸗ 
+klaͤren. 
+
+34. 
+
+Da dieſe Bedingungen ein Unendliches ent⸗ 
+halten: ſo tritt hier der Unterſchied zwiſchen dem 
+Allgemeinen und Beſondern wieder vorzuͤglich ein. 
+
+
+35 · 
+
+Die großen Zuͤge zu kennen, wodurch das 
+Ganze klar wird, und ſich dadurch ein richtiges 
+Bild der Neuteſtamentiſchen Zeit zu entwerfen, iſt 
+die Pflicht eines Jeden; die Maſſe des einzelnen 
+zuſammenzubringen, wodurch Einzelnes und Klei⸗ 
+nes erlaͤutert wird, iſt die Sache der Virtuoſen 
+dieſes Faches. 
+
+86. 
+
+Der erſte Grund zum Beſiz dieſer Huͤlfs⸗ 
+kenntniſſe wird gelegt durch diejenigen Notizen, die 
+man in den Einleitungen in das N. Teſt. zu ver⸗ 
+
+
+einigen pflegt. 
+
+
+37. 
+Die Quellen, woraus Erlaͤuterungen zu neh⸗ 
+
+
+men waͤren, find noch lange nicht erſchoͤpft. 
+
+
+— 42 — 
+38. 
+
+Alles was er bedarf iſt dem Ausleger erſt 
+dann gegeben, wann er auch einen berichtigten 
+und zuverlaͤßigen Text vor ſich hat. Dies iſt die 
+Aufgabe der niedern Kritik. 
+
+
+5% 
+Die Grenze zwiſchen dieſer und der hoͤhern 
+iſt ſchwer, und uͤberall nicht nach der Groͤße des 
+Gegenſtandes, worauf es ankommt, zu beſtimmen. 
+
+
+, 40 
+Keine Vorſtellungsart vom Kanon kann laͤug⸗ 
+
+
+nen, daß der Text deſſelben den nemlichen Schik⸗ 
+ſalen muͤſſe unterworfen fein, wie jede andere ſchrift⸗ 
+liche Urkunde. 
+41. 
+Die Moͤglichkeit, daß die urfprüngliche Schreib⸗ 
+art konne verloren gegangen ſein, iſt beim Kanon 
+nicht geringer als bei jeder andern Schrift. 
+
+
+42. 
+Die Aufgabe der Kritik in ihrem ganzen 
+Umfange iſt eine unendliche. Daher ſie auch ein 
+Feld für eine beſondere Virtuoſitaͤt enthaͤlt. 
+
+
+** 10 
+Die vollkommene Wiederherſtellung des Ter- 
+
+
+— 43 — 
+tes hat beim Kanon nicht denſelben philologiſchen 
+Werth wie bei andern Schriftſtellern. 
+
+44. 
+
+Das Allgemeine fuͤr jeden nothwendige iſt die 
+Principien der Kritik zu kennen, um die Virtuo⸗ 
+fen der Kritik als Autorität in einzelnen Fällen 
+pruͤfen zu koͤnnen, und der Gruͤnde ſeines Urtheils 
+ſelbſt mächtig zu ſein. Daraus entſteht denn die 
+ebenfalls unentbehrliche Kenntniß ihrer Hauptre⸗ 
+ſultate. 
+
+45+ 
+
+Rein theologiſch betrachtet haben nur dieje⸗ 
+nigen Varianten unmittelbare Wichtigkeit, welche 
+irgend etwas zur urſpruͤnglichen Darſtellung des 
+Chriſtenthums gehoͤriges betreffen. Fuͤr den Kriti⸗ 
+ker find alle wichtig, weil jede ein Beitrag zur 
+Beurtheilung ſeiner Quellen iſt. 
+
+46. 
+
+Die naͤchſte Aufgabe der Kritik iſt die, eine 
+moͤglichſt richtige und genaue Geſchichte des Textes 
+zu liefern, welche aber auch noch nicht zu Stande 
+gebracht iſt. a 
+
+47. 
+
+Wie das Verſtaͤndniß des Kanon uͤberall noch 
+
+nicht vollendet iſt, ſo darf auch der einzelne Theo⸗ 
+
+
+loge fein Studium deſſelben nie als vollendet ans 
+ſehn. 
+i 48. 
+
+Der akademiſche Unterricht kann nur den 
+Grund dazu legen; muß aber auch ſchon beide 
+Richtungen, die auf die Univerſalitaͤt und die auf 
+die Virtuoſitaͤt, in ſich vereinigen. 
+
+49. 
+Ohne religidfes Intereſſe laͤßt ſich kein fort⸗ 
+geſeztes Studium des Kanon denken, es muͤßte 
+denn ein gegen ihn ſelbſt gerichtetes ſein. 
+50. 
+Ohne philologiſchen Geiſt kann die Beſchaͤf⸗ 
+tigung mit dem Kanon nur aſketiſch fein, oder ſie 
+wird ins Pſeudo⸗dogmatiſche ausarten. 
+
+
+Zweiter Abſchnitt. 
+
+
+Von der hiſtoriſchen Theologie im engeren Sinne oder der 
+Kirchengeſchichte. 0 
+
+
+1. 
+
+
+Der Gegenſtand der Kirchengeſchichte iſt der In⸗ 
+begriff alles deſſen, was das Chriſtenthum von 
+
+
+— 45 — 
+ſeinem Entſtehen bis jezt geworden iſt oder ge⸗ 
+wirkt hat. 
+
+2. . 
+
+Es laͤßt ſich anſehn von der einen Seite 
+als Eine einzige Anſchauung, von der andern als 
+ein Ganzes von unendlich vielen einzelnen An⸗ 
+ſchauungen. 
+
+
+5 
+
+Jede Thatſache als geſchichtliche Einzelheit 
+iſt ein aͤußeres, die raͤumliche Veraͤnderung, und 
+ein inneres, die Function der Kraft, welche be⸗ 
+trachtet wird, identiſch gedacht. 
+
+
+4. 8 
+Die Aneinanderreihung der raͤumlichen Ver⸗ 
+aͤnderungen fuͤr ſich iſt nicht Geſchichte, ſondern 
+Chronik. Es giebt viele Veraͤnderungen, die gar 
+nicht als geſchichtliche Elemente anzuſehen ſind. 
+
+
+6 
+
+Wie uͤberall auch die vollſtaͤndigſte Chronik 
+nur Vorarbeit iſt fuͤr die Geſchichte: ſo kann die 
+Chronik der chriſtlichen Kirche beſonders gar nicht 
+als theologiſche Diſciplin gedacht werden, weil ſie 
+mit dem Intereſſe an der Wirkſamkeit für das Chris 
+
+
+ſtenthum in gar keinem Zuſammenhange ſteht. 
+
+
+— 46 — 
+
+
+6. 
+
+Das Aneinanderfuͤgen wahrgenommener raͤum⸗ 
+licher Veraͤnderungen und ihr Feſthalten im Ge⸗ 
+daͤchtniß iſt Mechanismus; die Verknuͤpfung des 
+Innern und Aeußern zu einer geſchichtlichen An⸗ 
+ſchauung iſt Conſtruction, Thaͤtigkeit eines Talentes. 
+
+7. 
+
+Das Leben, die eigene geſchichtliche Exiſtenz 
+des einzelnen Menſchen entwikkelt dieſes Talent 
+von ſelbſt. 
+
+8. 
+
+Sobald das Chriſtenthum als thaͤtiges Prin⸗ 
+cip in die Welt eingetreten iſt, kann man die Bil⸗ 
+dung der gemeinſamen Lehre und die Bildung des 
+gemeinſamen Lebens als zwei Functionen deſſelben 
+unterſcheiden. 
+
+9. 
+
+Wie aber die Kirche die Gemeinſchaft der 
+Lehre ſowol als des Lebens iſt: ſo iſt auch keine 
+von beiden Functionen ohne die andre in ihrer 
+Thaͤtigkeit zu verſtehen, und jeder Moment iſt nur 
+in der ungetrennten Betrachtung lebendig und rich⸗ 
+tig aufzufaſſen. 
+
+10. 
+Die Kirchengeſchichte, als theologiſche Diſci⸗ 
+
+
+ee 
+
+
+plin, foll vorzüglich das, was fremden Einwirkun⸗ 
+
+gen zuzuſchreiben von dem, was rein aus dem 
+
+Princip ſelbſt hervorgegangen iſt, unterſcheiden. 
+11. 
+
+Die Bildung der Lehre wird vorzuͤglich affır 
+cirt durch die herrſchenden Philoſopheme und den 
+wiſſenſchaftlichen Zuſtand uͤberhaupt. 
+
+12. 
+
+Die Bildung des gemeinſamen chriſtlichen Le⸗ 
+bens wird vorzüglich afficirt durch die politiſchen 
+Verhaͤltniſſe und durch den geſeligen Zustand uͤber⸗ 
+haupt, 
+
+13. 
+
+Die Aufgabe, den geſchichtlichen Verlauf des 
+Chriſtenthums zu erkennen, kann nur durch die 
+vielſeitigſte Combination beider Verfahrungsarten 
+vollftändig gelöfer werden, indem jede ergänzen muß 
+was der andern fehlt. 
+
+14. 
+
+In der Bildung des gemeinſamen Lebens un⸗ 
+terſcheiden ſich wieder die Bildung der Sitte und 
+die Bildung des Cultus. 
+
+15. 
+
+Beides iſt aber auch in einander: denn jedes 
+
+kann auf das andere zurüfgeführt werden. 
+
+
+16, 
+
+Jedes, wenn es ſich iſolirt, verliert feinen 
+Charakter. Denn der Cultus ohne Sitte erſcheint 
+nur als Ceremonie oder Aberglauben, und die Sitte 
+ohne Cultus nur als ein Reſultat des geſelligen 
+Zuſtandes nicht des religidſen Princips. 
+
+17. 
+
+Da die kirchliche Verfaſſung ohne aͤußere 
+Sanction iſt, fälle fie ganz unter das Gebiet der 
+Sitten. 
+
+18. 
+
+An der Sitte zeigt ſich, wie die religidſe Ge⸗ 
+ſinnung in die verſchiedenen Theile des Handelns 
+hineintritt, und wie ſie ſich zu den uͤbrigen Mo⸗ 
+tiven verhaͤlt. 
+
+19. 
+
+In dieſem Zuſammenſein des religidfen Prin⸗ 
+cips mit den uͤbrigen Motiven begreift ſich allein 
+alles das, was zwar in der Kirche iſt, aber nicht 
+aus der Kirche hervorging, und wovon ſie ſich rei⸗ 
+nigen ſoll. 
+
+20. 
+Eben ſo auch die intenſive Verſchiedenheit mit 
+der das religidfe Princip ſich der verſchiedenen Ger 
+
+
+biete des Lebens bemaͤchtigt aus der jedesmaligen 
+mora⸗ 
+
+
+moraliſchen Conſtitution des Zeitalters oder der 
+Nation. N 
+21. 
+
+Der Cultus verhaͤlt ſich zu der Sitte wie 
+das beſchraͤnkte Gebiet der Kunſt zu dem groͤße⸗ 
+ren des geſelligen Lebens. 
+
+22. 
+
+In beiden ſind nur diejenigen Veraͤnderun⸗ 
+gen gruͤndlich, welche langſam vor ſich gehen; je 
+ſchneller deſto mehr ſcheinbares iſt darin. 
+
+23. 
+
+Die langſamen Veraͤnderungen ſind nicht in 
+einer ununterbrochen fortlaufenden Reihe aufzu⸗ 
+faffen, ſondern nur in diſereten Punkten, welche die 
+Fortſchritte von einer Zeit zur andern darſtellen. 
+
+24. 
+
+Die Entwiklung der kirchlichen Verfaſſung, 
+welche ihren nächften Bezug auf den Cultus hat, 
+ihre Haltung durch die Sitte bekommt, und zu⸗ 
+gleich das Verhaͤltniß der Kirche zum Staat aus⸗ 
+druͤkt, iſt allein geſchikt den fortlaufenden Faden 
+zu bilden, an den ſich das uͤbrige anreiht. 
+
+Dos 
+
+Da die größten Revolutionen in der Kir⸗ 
+
+chengeſchichte diejenigen find, welche nicht die Kir⸗ 
+[4] 
+
+
+— 50 — 
+
+
+che allein betreffen: ſo werden ſich auch dieſe am 
+ſtaͤrkſten in der Verfaſſung offenbaren. 
+26. 
+
+Nur wenn man die Bildung des Lehrbegriffs 
+iſolirt betrachtet, kann man ſich die Aufgabe ſtel⸗ 
+len, eine innere mit dem Weſen des Chriſtenthums 
+in Bezug ſtehende Geſezmaͤßigkeit in ſeiner Ent⸗ 
+wiklung aufzufinden. 
+
+25. 
+
+Vollig aͤußere Lebensverhaͤltniſſe koͤnnen nicht 
+den wahren Grund enthalten zu wichtigen Ent⸗ 
+ſcheidungen im Gebiet des Lehrbegriffs. 
+
+28. 
+
+Die allmaͤhlige Bildung des Bibi ift 
+auf der einen Seite die fortſchreitende Betrach⸗ 
+tung des chriſtlichen Princips nach allen Bezie⸗ 
+hungen, auf der andern das Aufſuchen des Ortes 
+fuͤr die Ausſagen des chriſtlichen Gefuͤhls in dem 
+8 philoſophiſchen Syſtem. 
+
+29. 
+
+Sense endet in der Deduction aus dem Ka⸗ 
+non, dieſes in der Uebereinſtimmung mit zuge⸗ 
+ſtandenen philoſophiſchen Saͤzen. 
+
+30. f 
+Da das Gleichgewicht beider Geſichtspunkte 
+
+
+hat. 
+
+
+— 51 — 
+
+
+faſt nirgends gegeben iſt: ſo iſt darauf zu achten, 
+wie der eine uͤber den andern das Uebergewicht 
+
+
+f 31. 
+
+Es konnen theils in derſelben Zeit verſchie⸗ 
+dene Parteien in dieſer Hinſicht einander gegen⸗ 
+über ſtehn, theils auch verſchiedene Zeiten durch 
+ein Uebergewicht des Einen uͤber das Andere ſich 
+unterſcheiden. 
+
+32. 
+
+Das Beſtreben philoſophiſche Syſteme in 
+die Theologie einzufuͤhren, pflegt mit der Anwen⸗ 
+dung einer richtigen Schriftauslegung im Gegen⸗ 
+ſaz zu ſtehen. 
+
+33. 
+
+Man kann in der Entwiklung des Lehrbe⸗ 
+griffs unterſcheiden, die Bildung der theoretiſchen 
+und der praktiſchen Dogmen. 
+
+34. 
+
+Es unterſcheiden ſich, wiewol im Ganzen die 
+praktiſche Seite zuruͤkſteht, immer Parteien oder 
+Schulen, welche vorzuͤglich das eine oder das andere 
+betreiben. ö 
+
+| 35. 
+Je mehr man die geſchichtlichen Functionen 
+
+
+— 52 — 
+
+
+ſo vereinzelt betrachtet, um deſto oͤfter muß man 
+auf Punkte kommen, wo man das Getrennte wie⸗ 
+der vereinigen muß; je mehr man ſich nur an die 
+großeren Glieder hält, um deſto laͤnger kann man 
+unaufgehalten fortſchreiten. 
+\ 36. 
+
+Es giebt eine zwiefache Art um das ges 
+ſchichtliche zu wiſſen, aus den Quellen ſelbſt und 
+aus geſchichtlichen Darſtellungen. 
+
+37. 
+
+Quellen im engern Sinne fuͤr einzelne That⸗ 
+ſachen ſind nur Monumente und Urkunden, welche 
+ſelbſt Theile der geſuchten Begebenheit ſind, oder 
+unmittelbar auf dieſelbe zuruͤkweiſen. Geſchicht- 
+liche Darſtellungen, wenn auch von Zeitgenoſſen, 
+ſind doch nur mittelbare Quellen. 
+
+58 
+Ein geſammter Zuſtand kann nur nachge⸗ 
+wieſen werden aus einer großen Bar analoger 
+des Thatſachen. 
+39: | 
+
+Hoͤlfswiſſenſchaften, um aus den Quellen zur 
+geſchichtlichen Anſchauung zu gelangen, ſind das 
+geſammte philologiſche Studium, diejenige Kritik, 
+welche uͤber die Aechtheit der Monumente entſchei⸗ 
+
+
+se 
+det, die hiſtoriſche Kritik überhaupt, und endlich 
+die ſaͤmmtliche uͤbrige Geſchichte. 
+40. 8 
+
+Was aus dem unendlichen Gebiet der Kir⸗ 
+chengeſchichte jeder Theolog inne haben muß, das 
+laßt ſich nur aus dem a Aan beur⸗ 
+theilen. a 
+
+
+. e ee, 
+Jeder muß alſo die Kirchengeſchichte inne ha⸗ 
+ben nach Maaßgabe des Intereſſe des gegenwaͤr⸗ 
+tigen Augenbliks. 
+
+
+42. 
+
+Jeder lezte Augenblik, an den ſich ein kuͤnf⸗ 
+tiger knuͤpfen ſoll, iſt vorzuͤglich gegruͤndet in der 
+lezten revolutionaͤren Begebenheit. Durch dieſe 
+hat ſich aber noch manches aus dem vorigen Zu⸗ 
+ſtande der Ruhe hinuͤbergeſchlichen, ja fie ift ſelbſt 
+in dieſem gegründet, u. ſ. f., fo daß die Kenntniß 
+aller Hauptrevolutionen nach Maaßgabe ihres Zu⸗ 
+mee mit dem ann. Augenblik 
+das erſte iſt. 
+
+
+43. 
+, 80 je zwei Epochen giebt es unterge⸗ 
+ordnete Hauptpunkte, aus denen man erkennen 
+
+
+kann, wie die Kraft von jeder abs oder zunimmt, 
+und dieſe ſind das zweite unentbehrliche. 
+
+
+44 
+Der gemeinfame Geiſt und Charakter eines 
+
+
+Zeitalters kann nur fixirt werden in einem großen 
+hiſtoriſchen Bilde. Wer ſich nicht ein ſolches von 
+jedem Zeitalter entwerfen kann, der lebt niche in 
+
+
+der Geſchichte. 
+
+
+105 45. 
+
+Was hieruͤber hinausgeht gehoͤrt zu demjeni⸗ 
+gen Betrieb der Kirchengeſchichte, welcher auf die 
+Vervollkomnung und Vollendung der einzelnen 
+Theile als ſolcher ausgeht. 
+
+
+46. N 
+Wer etwas als Virtuoſe in der Kuchenge⸗ 
+
+
+ſchichte leiſten will, bezwekt entweder Thatſachen 
+
+
+aus den Quellen auszumitteln und zu berichtigen, 
+oder einen Zeitraum richtiger und eigenthuͤmlich 
+darzuſtellen. 5 i 
+
+
+47 · 
+Es iſt in der Kirchengeſchichte ſchwerer als 
+
+
+anderwaͤrts zu treuen Darſtellungen der Thatſachen 
+
+
+zu gelangen. An geſchichtlichen Kunſtwerken man⸗ 
+
+
+gelt es noch überall. 
+
+
+48: 
+
+Die auf die Bereicherung der Wiſſenſchaft 
+
+Bezug habenden Arbeiten eines Jeden muͤſſen ein 
+
+gemeinſames Product feiner Neigung und der Ger 
+legenheiten ſein, die ſich ihm darbieten. 
+
+
+49. 
+
+Da das, was zum allgemeinen Bedarf ge⸗ 
+hört, zunaͤchſt nur aus abgeleiteten Quellen kann 
+geſchoͤpft werden, und die Kritik hiſtoriſcher Com⸗ 
+poſitionen, welche hiezu gehoͤrt, am beſten durch 
+eigne Uebungen dieſer Art gewonnen wird: ſo ſollte 
+jeder wenigſtens irgend einen kleinen Theil der 
+Kirchengeſchichte aus den Quellen ſtudieren, und 
+ſo viel von den Quellen eines jeden Zeitalters ge⸗ 
+leſen haben als noͤthig iſt, um ſich das Total⸗ 
+bild deſſelben recht zu beleben. 
+
+| 5% \ 
+
+Das religidfe Intereſſe und das wiſſenſchaft⸗ 
+liche koͤnnen einander beim Studium der Kirchen⸗ 
+geſchichte nie in den Weg treten. 
+
+0 51. 
+
+Wenn die Liebe, mit welcher ein Betrachten⸗ 
+der in einer Kirchenpartei ſteht, rechter Art iſt, 
+kann ſie nie blenden oder verfaͤlſchen. 
+
+
+Su 
+
+
+52 
+
+Die ſtrenge Unparteilichkeit, welche der wiſ⸗ 
+ſenſchaftliche Geiſt fodert, iſt weder Indiſſerentis⸗ 
+mus noch kann ſie je einer Kirche oder Partei 
+zum Schaden gereichen. 
+
+
+Dritter Abſchnitt. 
+
+
+Von der geſchichtlichen Kenntniß des Chriſtenthums in 
+ſeinem gegenwaͤrtigen Zuſtande. 
+
+
+1. 
+
+
+Die zuſammenfaſſende Darſtellung des lezten Mo⸗ 
+ments in der geſchichtlichen Kirche kann nur zei⸗ 
+gen wollen, in welchem Verhaͤltniß bis dahin das 
+Princip der laufenden Periode fü ich nach allen Sei⸗ 
+ten hin entwikkelt hat. 
+2. 
+
+Eben dieſes Zwekkes wegen darf auch hier 
+die Trennung in Verfaſſung und Lehrbegriff (II. 
+Einl. 20.) Statt finden, nur muß die Beziehung 
+beider 3 einander * vernachläſſigt werden. 
+
+
+Diejenige We Diſciplin, W N unter 
+
+
+— 57 — 
+dem Namen der thetiſchen oder dogmatiſchen Theo⸗ 
+logie bekannt iſt, hat es eben zu thun mit der 
+zuſammenhangenden Darſtellung des in der Kirche 
+jezt grade geltenden Lehrbegriffs. 
+1 N . f 
+
+Weder eine zuſammenhangende Darſtellung 
+einer abweichenden bloß ſubjectiven Ueberzeugung, 
+noch die Aufſtellung einer ſogenannten bibliſchen 
+Theologie, noch die gefliſſentliche friedliebende Bez 
+ſeitigung alles ſtreitigen entſpricht jenem Begriff. 
+5 | 4 i 
+
+Da jeder fuͤr ſich darſtellbare Moment (II. 
+Einl. 30.) zwiſchen zwei Epochen liegt, ſo iſt in 
+demſelben auch in Bezug auf den Lehrbegriff theils 
+das durch die erſtere geſezte in der Kirche vorhan⸗ 
+den, theils das die lezte vorbereitende. 
+
+˖ 6. 
+
+Das erſte aber tritt auf uͤberwiegend als das 
+
+kirchlich beſtimmte, das lezte nenen als das 
+
+
+von Einzelnen ausgehende. 7. 
+
+
+1 7. 
+Vergleichungsweiſe erſcheint das erſtere uͤber⸗ 
+all als ſich ſelbſt gleich, als Einheit, das zweite 
+als unter ſich verſchieden, als Vielheit. 
+
+
+g. 
+Joe mehr noch das Princip der fruͤhern Epoche 
+im Entwikkeln begriffen iſt, um deſto weniger 
+koͤnnen ſich die Elemente bemerklich machen, welche 
+die folgende vorbereiten. 
+f N 9 
+Jeder ganz oder partiell den Lehrbegriff aus⸗ 
+ſprechende, der ſich in der Relativitaͤt fuͤr eines 
+von beiden befindet, iſt nur ein unvollkommenes 
+
+
+Organ der Kirche. 
+
+
+10. 
+
+
+Jedes Element des Lehrbegriffs, welches in | 
+
+
+dem Sinn conſtruirt ift, das bereits beſtehende 
+und ſixirte zuſammt feinen natürlichen Folgerun⸗ 
+gen feſt zu halten, iſt orthodox. 
+11. 
+Jedes Element, welches in dem Sinne con⸗ 
+ſtruirt iſt, den Lehrbegriff beweglich zu erhalten 
+
+
+und neue Darſtellungen von dem Weſen des Chri⸗ 
+
+
+ſtenthums zu eroͤfnen iſt heterodox. 
+12. 
+Beide ſind für den geſchichtlichen Gang des 
+Chriſtenthums und fuͤr jeden Moment, der darin 
+Bedeutung haben ſoll, gleich wichtig. 
+
+
+| 1 18. inziend ur urdnct 
+
+Auch daaed e feſthalten wollen im ee 
+was bereits antiquirt iſt, und ſo die Fortſchrei⸗ 
+2 nen iſt die falſche W 
+
+m Ste ng 00 10 
+
+Alles beweglich machen Wella; Pr gebt. 
+bag Weſentliche des Chriſtenthums und feiner lau⸗ 
+fenden Periode zu ſchonen, zerſtoͤrt die Einheit der 
+geſchichtlichen rem und in die En 5 
+terodorie, 
+
+* N, 443. t an 7 1 
+
+n in einer Relativitaͤt — ee ii 
+Gefahr, was zum Wahren und Falſchen der ent⸗ 
+gegeſezten gehört zu W e 
+
+nge ena 3 6 N 
+
+Jede treue und den Zuſtand der Kirche wirk⸗ 
+lich umfaſſende Darſtellung des Lehrbegriffs muß 
+in ihrem Fundament und Hauptgebaͤude orthodox 
+ſein, eben ſo nothwendig aber auch in einzelnen 
+elm einzelnes Heterodoxe enthalten. 
+
+55 17. 
+
+Zur vollftändigen Kenntniß des gegenwaͤrti⸗ 
+gen Augenbliks gehoͤrt nicht nur dasjenige, was 
+in die Zukunft hinuͤbergenommen wird, und we⸗ 
+ſentlich in die weitere Fortbildung verflochten iſt: 
+
+
+fondern auch dasjenige, was eben fo erzeugt, als 
+rein Sede ges Anſicht wieder neee 
+0 1 8 1 20 
+
+Da bie Darſtellung des eee auch die 
+Richtung, welche das Ganze als ein bewegliches 
+mimt, bezeichnen ſoll: ſo muß ſie alles gleich⸗ 
+eig vorhandene verhaͤltnißmaͤßig eine 
+rl 19. 
+
+Keine Darſtellung des eubebtgife PER treu 
+
+
+Bei die nicht zugleich divinatoriſch iſt. Das Divi⸗ 
+
+
+natoriſche ift deſto reichhaltiger je weiter, und deſto 
+ſchwieriger je naͤher der zu beſchreibende Augen⸗ 
+blik dem Culminationspunkte einer amt liegt. 
+err u 
+Jedes in die Darſtellung e Ele 
+ment, muß die Art wie es beſtimmt iſt bewaͤh⸗ 
+ren, am ren ſowohl als an der zu 
+Was in Bezug auf das Ganze und den. ers 
+ften Anfang der Kanon ift, das iſt in Bezug auf 
+die laufende Periode und ihren Anfang das Symbol. 
+N aa. 
+Die Bewaͤhrung der orthodoxen Elemente 
+des Lehrbegriffs am Kanon iſt vermittelt 8 
+die am Symbol.. 
+
+
+23. 
+Die lezte Epoche in der Geſchichte des Chri⸗ 
+ſtenthums iſt die Reformation, durch welche ſich 
+der Gegenſaz zwiſchen Proteſtanten und Wa 
+ws ag hat. 
+24. | 
+
+Die Besieptng beider Partheien A 
+der muß bei der Darſtellung uberall ins Auge 
+gefaßt werden. 
+
+28. 
+
+Wenn die Behandlung des Kanon ſich aͤn⸗ 
+dert, muß ſich auch die Art der Bewaͤhrung ein⸗ 
+zelner Theile des Lehrbegriffs aͤndern, ohne jedoch 
+daß ſie ſelbſt ſich aͤnderten. 
+
+Kir 26. 
+
+Durch Beziehung auf verſchiedene philoſo⸗ 
+phiſche Syſteme entſteht ein verſchiedener Ausdruk 
+der einzelnen Lehren, ohne daß die Identitaͤt der 
+urfprünglichen religidſen Affection des Gemuͤthes, 
+welche durch die Lehre repraͤſentirt werden fol, 
+dadurch aufgehoben wuͤrde. 
+
+27. 
+An jedes wahrhaft philoſophiſche Syſtem 
+kann ſich die Darſtellung des Lehrbegriffs an⸗ 
+ſchließen. 
+
+
+— 62 — 
+
+
+28. 
+
+Da der Lehrbegriff der Kirche aus den Mei⸗ 
+nungen Einzelner entſteht, und in demſelben immer 
+durchgehende und bleibende Elemente mit einander 
+verbunden ſind: ſo iſt auch die Kenntniß ſeines 
+jedesmaligen Zuſtandes ein Unendliches, in welchem 
+die Gebiete des allgemeinen Beſizes und der be⸗ 
+ſonderen Virtuoſitaͤt zu unterſcheiden find. 
+
+29: 
+
+Zu dem allgemeinen Gebiet gehört die voll 
+ftändige Kenntniß alles desjenigen im Lehrbegriff 
+beider Kirchenpartheien, was ſich auf das Princip 
+der lezten Epoche bezieht, und die Kenntniß des⸗ 
+jenigen neuen, woran man erkennen kann, daß 
+es von geſchichtlicher Bedeutung iſt. 
+
+30. 
+
+Zur beſondern Virtuoſitaͤt gehort die genaue 
+Kenntniß aller einzelnen Streitigkeiten und gewag⸗ 
+ten Meinungen, auch diejenigen welche wieder ver⸗ 
+ſchwinden, ohne fuͤr ſich allein in die Geſchichte 
+eingegriffen zu haben. | 
+
+31. 
+
+Alles bisher (3 — 30) Geſagte gilt gleich 
+ſehr von der theoretiſchen Seite des Lehrbegriffs, 
+der chriſtlichen Glaubenslehre oder Dogmatik im 
+
+
+— 63 — 
+
+
+engern Sinne, und von ſeiner praktiſchen, der 
+chriſtlichen Sittenlehre. f 
+
+32. 
+
+Beide ſind nicht von Anfang her getrennte 
+Diſciplinen geweſen, ſtehen auch nicht immer mit 
+einander im Gleichgewicht, weder der innern Aus⸗ 
+bildung noch der äußeren Darſtellung. 
+
+35. 
+
+Je weniger eine genaue Correſpondenz in der 
+Organiſation der theoretiſchen und praktiſchen Phi⸗ 
+loſophie zu Tage liegt; je weniger im Leben ſelbſt 
+die ſpekulativen Meinungen auch die Lebensweiſe 
+beſtimmen oder von ihr beſtimmt werden; end⸗ 
+lich je weniger gleichfoͤrmig nach beiden Seiten 
+das Princip der leztvergangenen oder naͤchſtkuͤnf⸗ 
+tigen Epoche ſich ausbildet: um deſto zwekmaͤßi⸗ 
+ger iſt die Trennung beider Seiten des Lehrbegriffs 
+in zwei verſchiedene Diſciplinen. 
+
+34. 
+
+Die theoretiſche Seite des Lehrbegriffs ver⸗ 
+haͤlt ſich zur rationalen Theologie wie die prak⸗ 
+tiſche Seite zur Pflichtenlehre der rationalen Ethik. 
+
+| 36- 
+
+Was fih für rationale Theologie ausgiebt 
+
+ift oft nur Dogmatik, und was für rationale Ethik 
+
+
+iſt oft nur religiofe Moral, beides mit Abſonde⸗ 
+
+
+rung des eigenthuͤmlich chriſtlichen. 
+
+36. 
+Die theoretiſche und praktiſche Seite des Lehr⸗ 
+begriffs koͤnnen nicht ohne gaͤnzliche Ertodtung auf 
+verſchiedenartige philoſophiſche Syſteme bezogen 
+werden. j 
+
+39. 
+
+Der kirchliche Gegenſaz der jezigen Periode 
+hat ſich auf der praktiſchen Seite des Lehrbegriffs 
+fuͤr jezt noch nicht ſo ſtark ausgepraͤgt als auf 
+der theoretiſchen. 
+
+5 38. 
+
+Je mehr Wiſſenſchaft und buͤrgerliches Leben 
+in der Realitaͤt getrennt ſind, um deſto weniger 
+beſtimmen ſich auch Lehrmeinungen und Maximen 
+
+gegenſeitig. 
+/ 59 | 
+
+Wenn auch beide Seiten des Lehrbegriffs als 
+beſondere Diſciplinen behandelt werden: ſo entſteht 
+deſto nothwendiger die Aufgabe bei jedem einzel⸗ 
+nen Saz der einen auf das, was ſich daraus fuͤr 
+die andere ergiebt, zuruͤkzuweiſen. 
+
+. aan] 40. > 
+Da der Lehrbegriff als ein Ganzes ſoll ange⸗ 
+
+
+ſchaut 
+
+
+u A 
+
+
+ſchaut werden, und die Conſequenz weit leichter 
+auffälle an den mehr entwikkelten: fo muß das 
+Studium des gegenwaͤrtigen Zuſtandes des Lehr⸗ 
+begriffs anfangen, mit einer ſtreng zuſammenhan⸗ 
+genden Darſtellung des kirchlich fixirten als wei⸗ 
+terer Ausbildung der ihrer Natur nach nur frag⸗ 
+mentariſchen Symbole. 
+41. 
+
+Bei der Kenntniß des Neuen aus dem Sym⸗ 
+bol nicht verſtaͤndlichen muß man ſich gleich die 
+Aufgabe ſtellen, eine gemeinſame Haltung und 
+Abzwekkung darin zu finden. 
+
+42. 
+
+Eben ſo iſt fuͤr das, was ſich als krankhaft 
+zu erkennen giebt, ein in dem Geiſt des Zeital⸗ 
+ters liegendes antichriſtliches oder i Prin⸗ 
+cip aufzuſuchen. 
+
+43. 
+
+Die Kenntniß des gegenwärtigen Zuſtandes 
+der Kirche oder die kirchliche Statiſtik hat vor⸗ 
+zuͤglich zu betrachten die religioͤſe Entwiklung, die 
+kirchliche Verfaſſung und die aͤußeren Verhaͤltniſſe 
+der Kirche im geſamten Gebiet der Chriſtenheit. 
+
+44. 
+Wenn durch das Entwiklungsprincip einer 
+[5] 
+
+
+= DM = 
+
+
+Periode ein Gegenſaz mehrerer Kirchenpartheien 
+ſich gebildet hat: ſo iſt jeder in allen dieſen Be⸗ 
+ziehungen auch ein eigner Gang waͤhrend dieſer 
+Periode vorgezeichnet, und daher jede Parthei fuͤr 
+ſich und in Vergleichung mit den andern zu be⸗ 
+trachten. N 
+45. 
+Das Maaß und die Art der religidſen Ent⸗ 
+wiklung beſtimmt ſich theils nach dem Verhaͤlt⸗ 
+niß in welchem der Lehrbegriff zu dem religidſen 
+Bewußtſein der Gemeinheit ſteht, theils nach dem 
+in welchem ſich im Leben das religidſe Princip 
+jeder Parthei zu den herrſchenden ſinnlichen Moti⸗ 
+ven findet. 
+
+
+46. 
+Die Unterabtheilungen ſind alſo hier zu be⸗ 
+
+
+ſtimmen nach der Verſchiedenheit der gemeinfchafts 
+
+
+lich großen Maſſen einwohnenden Sinnesart. 
+47. 
+Das Weſen jeder kirchlichen Verfaſſung druͤkt 
+ſich aus durch das Verhaͤltniß, in welchem Laien 
+und Klerus gegeneinander ſtehen. 
+
+
+4 48. 0 f 
+Da hier die Analogie mit den politiſchen 
+
+
+Verhaͤltniſſen beſonders heraustritt, ſo beſtimmen 
+ſich auch nach dieſen die Unterabtheilungen. 
+
+15 49 
+
+Das weſentliche der äußeren Verhaͤltniſſe iſt 
+die Lage der Kirche gegen den Staat und gegen 
+die Wiſſenſchaft. 
+
+50. 
+
+Ein befonderes Gebiet wird alſo da ſein, wo 
+dieſe in ihrer Bildung und Einwirkung auf ein⸗ 
+ander einen eigenthuͤmlichen Gang genommen haben. 
+
+
+Aus dem bisherigen ebe ſich, daß die Un⸗ 
+terabtheilungen fuͤr dieſe Darſtellung nach dem Na⸗ 
+tionalcharakter vorzuͤglich muͤſſen genommen werden. 
+
+52. 
+
+Da jedes beſtimmte Gebiet innerhalb der 
+Kirche als ein organiſcher Theil des Ganzen an⸗ 
+zuſehen, und alſo bewußte Wirkſamkeit darauf 
+ohne Kenntniß des Ganzen nicht moͤglich iſt: ſo 
+iſt Kenntniß von dem dermaligen Zuſtande des 
+Ganzen nach Maaßgabe jenes Einfluſſes die un⸗ 
+erlaßliche Pflicht eines Jeden. 
+
+85. ö 
+Seine Kenntniß nur auf den Uumfing der 
+einzelnen Parthei der man angehoͤrt zu beſchraͤn⸗ 
+ken, iſt kaum fuͤr den Punkt, wo die Spannung 
+
+
+u 
+
+zwiſchen ihr und der entgegengeſezten am hoͤch⸗ 
+ſten geſtiegen iſt, zu rechtfertigen. 
+
+5 54. 
+Mangel an Kenntniß des gegenwaͤrtigen Zu⸗ 
+ſtandes ſowol des Lehrbegriffs als der kirchlichen 
+Geſellſchaft, iſt eine Haupturſache des todten Mer 
+chanismus in der Praxis. 
+55· | 
+
+Die lebendige. Thätigfeit in dem Gebiet Einer 
+Parthei kann nicht leiden durch Anerkennung des 
+Guten, welches ſich in der entgegengeſezten findet. 
+
+56. 
+
+Alles bloß topographiſche onomaſtiſche und bi⸗ 
+bliographiſche iſt nur als Huͤlfskenntniß anzuſehen. 
+57. 
+
+Eine ganz ins Einzelne gehende Kenntniß 
+auch des wirklich individuell gebildeten kann nur 
+die Virtuoſitaͤt Einzelner ſein. 
+
+rin 58. € 
+
+Da dieſe nie ganz ohne Einſeitigkeit fein 
+wird, ſo iſt auch zu ihrer richtigen Benuzung 
+Kritik unentbehrlich. 
+
+
+1 
+
+
+59 · 
+Ohne religidſes Intereſſe wird die Kenntniß 
+von einem gegebenen Zuſtande des Chriſtenthums 
+
+
+je weiter ins Einzelne verfolgt, um deſto geiſtlo⸗ 
+ſer und zur bloßen Gedaͤchtnißſache, und je wiſ⸗ 
+ſenſchaftlicher betrieben, um deſto ſkeptiſcher und 
+polemiſcher. 
+50 i rp 60. 
+
+Ohne philoſophiſchen und kritiſchen Geiſt wird 
+ſie nie ein treues Reſultat geben, ſondern nur der 
+Subjectivitaͤt der Perſon oder der Kirchenpartei 
+zur Erhoͤhung dienen. . 
+
+
+Sſch lau ß. 
+. 1» 
+Da die Symbole für eine einzelne Periode daſ⸗ 
+ſelbe ſind, was der Kanon fuͤr das geſamte Chri⸗ 
+ſtenthum: ſo pflegt man auch die Symbolik als 
+eine einzelne untergeordnete Diſciplin anzuſehen. 
+2 
+Nur iſt aus demſelben Grunde das Hiſto⸗ 
+riſche, was dort nur als Propaͤdeutik dient, bei 
+ihr die Hauptſache, und das philologiſche dage⸗ 
+gen untergeordnet. 
+3. 
+Will man einen Moment der Vergangenheit 
+firiren und ſich recht lebendig hinein verſezen: fo 
+muß man ſich ihn eben ſo wie die Dogmatik es mit 
+
+
+der Gegenwart macht, in einer zuſammenhangen⸗ 
+den Darſtellung vor Augen halten. 
+4. 
+
+Was man bibliſche Theologie nennt, iſt nur 
+eine ſolche Darſtellung des Lehrbegriffs in der ka⸗ 
+noniſchen Zeit, in ſofern man dieſe als Einen 
+Moment anſehen kann. 
+
+5 
+
+Die Elemente jeder hiſtoriſch theologiſchen 
+Darſtellung ſind weit mehr biographiſch, als in 
+irgend einem andern hiſtoriſchen Gebiet. 
+
+6. 
+
+Diejenige Kenntniß des Chriſtenthums, wel⸗ 
+che vorausgeſezt werden muß um zur philoſophi⸗ 
+ſchen Theologie zu gelangen, braucht nur die exo⸗ 
+toriſche zu ſein, welche dem eigentlichen theologi⸗ 
+ſchen Studium vorangeht; die ganze Organiſation 
+der hiſtoriſchen Theologie aber gruͤndet ſich auf 
+die Reſultate der philoſophiſchen. 
+
+7. 
+
+Die philoſophiſche Theologie nimmt ihren 
+Standpunkt immer uͤber dem Chriſtenthum, die 
+hiſtoriſche dagegen innerhalb deſſelben. 
+
+Bi 1 
+Darum kann und muß genau betrachtet jeder 
+
+
+Au 
+
+
+— u —— 
+
+
+—— — ͤ — 
+
+
+heit area 
+
+
+er Di 
+
+
+Gegenſtand der hiſtoriſchen Theologie auch Ges 
+genſtand fuͤr die philoſophiſche ſein, und die lez⸗ 
+tere iſt die beſtaͤndige en der erſteren. 
+
+
+Je weniger die e Theologie ſich 
+noch als Diſciplin anerkennen macht, um deſto 
+eher werden beide Behandlungsarten vermengt und 
+verwechſelt. 
+
+10. 
+
+Daher werden diejenigen, welche ſich mit dem 
+hiſtoriſchen Studium zugleich ihre philoſophiſche 
+Theologie bilden, ſo leicht von den Empirikern 
+beſchuldigt, daß ſie die Geſchichte nach ihren Hy⸗ 
+potheſen deuten. 
+
+11. 
+
+Eben ſo werden diejenigen, welche in der phi⸗ 
+loſophiſchen Theologie alles hiſtoriſch bewaͤhren wol⸗ 
+len, von denen, welche ſich die ihrige aus einem 
+fremden Standpunkt gebildet haben, fuͤr geiſtloſe 
+Empiriker angeſehn. . 
+
+12. 
+
+Philoſophiſche und hiſtoriſche Theologie kon; 
+
+nen nur mit und hergpinanner zur Vollkommen⸗ 
+
+
+Dritter Theil. 
+
+
+Von der praktiſchen Theologie. 
+
+
+Einleitung. 
+
+
+ö 1 
+Wie die philoſophiſche Theologie die Gefuͤhle der 
+Luſt und Unluſt an den Ereigniſſen in der Kirche 
+zur klaren Erkenntniß bringt: ſo bringt die prak⸗ 
+tiſche Theologie die aus ihnen entſtehenden Ge⸗ 
+muͤthsbewegungen in die Ordnung einer beſonne⸗ 
+nen Thaͤtigkeit. 
+2. 
+
+Das Beduͤrfniß der praktiſchen Theologie ent⸗ 
+ſteht alſo nur für den, in welchem religiöſes In⸗ 
+tereſſe und wiſſenſchaftlicher Geiſt vereint ſind. 
+
+3- 
+
+Jede Einwirkung auf die Kirche ohne wiſ⸗ 
+ſenſchaftlichen Geiſt iſt nur eine unbewußte, und 
+jede ohne Intereſſe am Chriſtenthum iſt nur eine 
+zufällige. 
+
+
+4. 
+
+Jedem beſonnen Einwirkenden entſte rt fein 
+jedesmaliger Zwekk durch die Art, wie ihm die 
+Ereigniſſe in der Kirche aus dem Standpunkt der 
+philoſophiſchen Theologie erſcheinen. | 
+
+8. 
+
+Ein Ereigniß als ſolches iſt aber nur in der 
+Verbindung des einzelnen mit dem allgemeinen und 
+in der Einheit der Gegenwart und Vergangenheit 
+geſezt. 
+
+6. 
+
+Die praktiſche Theologie beruht alſo ſowol 
+der Materie als der Form nach auf den beiden 
+vorigen Zweigen. 
+
+
+a 7. 
+
+Die techniſchen Vorſchriften, welche die prak⸗ 
+tiſche Theologie aufſtellt, haben alſo zum Gegen⸗ 
+ſtand die Wahl und Anwendung der Mittel zu 
+den einem jeden entſtehenden Zwekken. 
+
+8. 
+
+Keine dieſer Vorſchriften darf alſo wegen 
+der Unterordnung der Mittel unter den Zwekk etwas 
+in ſich haben, was beitragen muͤßte das Kirchen⸗ 
+band zu loͤſen, oder die Gewalt des chriſtlichen 
+Princips irgendwie zu ſchwaͤchen. 
+
+
+9. 
+
+Da jede wirkliche Anwendung eines Mittels 
+unter dem allgemeinen Princip des Handelnden 
+ſteht: fo darf auch nichts einem von beiden Ele⸗ 
+menten der theologiſchen Geſinnung zuwiderlaufen. 
+
+10. 5 
+
+Da es auf dem kirchlichen Gebiet kein an⸗ 
+deres Objekt des Einwirkens giebt als die Gemü- 
+ther: ſo fallen alle Regeln der praktiſchen Theo⸗ 
+logie unter die Form der Seelenleitung. 
+
+11. 
+
+Da auch der Zwekk aller Einwirkung auf 
+die Kirche nichts anders fein kann als Seelenlei⸗ 
+tung: ſo fallen Mittel und Zwekk voͤllig zuſammen. 
+
+12. 
+
+Alle praktiſch theologiſchen Vorſchriften koͤn⸗ 
+nen nur relativ und unbeſtimmt ausgedruͤkt wer⸗ 
+den, indem ſie erſt durch das individuelle jedes ge⸗ 
+gebenen Falles und nur für ihn völlig beſtimmt 
+und poſitiv werden. Be 1 
+
+f 13. 6 
+
+Daher koͤnnen ſie wie alle Kunſtregeln den 
+
+Kuͤnſtler nicht bilden, ſondern nur leiten. 
+14. 
+Die praktiſche Theologie kann in ihrem eigen⸗ 
+
+
+v—— 
+
+
+thuͤmlichen Charakter nur in dem Maaß fich ent 
+
+
+wikkeln, als in der Kirche der Gegegenſaz zwi⸗ 
+
+
+ſchen Klerus und Laien heraustritt. 
+
+
+15 
+
+Die möglichen Gegenftände der Einwirkung 
+laſſen ſich alſo eben fo zuſammenfaſſen wie die 
+Wahrnehmungen des Zuſtandes einer ausgebilde⸗ 
+ten Kirche in einem gegebenen Moment. 
+
+
+16. 
+
+Da die Kirche ein organiſches Ganzes iſt: 
+ſo iſt jede Einwirkung auf dieſelbe entweder eine 
+allgemeine oder eine lokale, jedoch ſo daß d 
+Gegenſaz immer nur ein relativer iſt. 
+
+17. 
+
+Der kleinſte organiſche Theil worauf eine 
+
+Einwirkung gerichtet ſein kann, iſt eine Gemeinde. 
+
+
+18. a 
+In einer Periode worin ein Gegenſaz domi⸗ 
+nirt, iſt die hoͤchſte unmittelbare Einheit fuͤr eine 
+reale Einwirkung die Kirchenparthei, und alſo die 
+Praxis eines Jeden durch den Geiſt ſeiner Par⸗ 
+thei bedingt. 5 
+19. 
+Dieſe Beſchraͤnkung der Praxis nimmt nur 
+
+
+— 76 — 
+ab, in ſofern die Spannung der Gegenfäze er 
+ſich auflöſt. 
+
+20. f d 
+
+Da die Elemente der theologiſchen Geſin⸗ 
+nung nirgends als im Gleichgewicht anzuſehen 
+ſind: ſo geht jede Einwirkung von einem Lebers 
+gewicht entweder der klerikaliſchen oder der rein 
+theologiſchen Thaͤtigkeit aus. 
+
+21. 
+N Die auf das Ganze gerichtete Thaͤtigkeit nen⸗ | 
+nen wir das Kirchenregiment im engeren Sinne, 
+als ein Uebergewicht des Einzelnen uͤber das Ganze 
+bezeichnend. 
+
+22. 
+
+Die auf das Einzelne gerichtete lokale, weil 
+fi ie nur im Namen des Ganzen ausgeübt werden 
+kann, nennen wir als Handlung des Einzelnen 
+den Kirchendienſt. 5 
+Lite 23. 
+
+Die praktiſche Theologie iſt demnach erſchoͤpft 
+in der Theorie des Kirchenregimentes im engeren 
+Sinn und des Kirchendienſtes. 
+
+
+= * 
+
+
+Erſter Abſchnitt. 
+
+
+Von der Theorie des Kirhenregiments. | 
+
+
+4 I wi 1. 41 2 en 
+Da das Kirchenregiment bei Proteſtanten und 
+Katholiken auf eine ganz verſchiedene Weiſe ge⸗ 
+fuͤhrt wird: ſo kann auch jede Theorie deſſelben 
+unmittelbar und in gleichem Sinne nur fuͤr eine 
+von beiden Partheien gelten. 
+An üunlnck 10 
+Jeäede alſo die in dieſer Periode ihre Anwen⸗ 
+wendung finden will, muß ſich an die lezten Re⸗ 
+ſultate der philoſophiſchen Theologie (I. Erſte Abth. 
+9 12) anſchließen, um das klare Bewußtſein 
+von dieſem Gegenſaz und ſeiner Bedeutung zum 
+Grunde zu legen. | | ! 
+Ä 3 
+
+Dieſes klare Bewußtſein fehle nicht nur, 
+wenn man den innern Grund der Verſchiedenheit 
+beider Partheien verkennt, ſondern eben ſo ſehr, 
+wenn man alles was ſich in beiden verſchieden 
+
+
+geſtaltet voreiligerweiſe als nothwendig aus dem 
+
+
+Gegenſaz entſprungen betrachtet. 
+
+
+44 4 * 
+
+Wenn auch mit und aus dem Gegenſaz zwi⸗ 
+ſchen Klerus und Laien ſich in der Kirche eine 
+aͤußere Autoritaͤt conſtituirt hat: ſo kann doch 
+nicht alle zum Kirchenregiment gehörige Thaͤtigkeit 
+auch von ihr ausgehn; ſondern es giebt dann eine 
+Thaͤtigkeit der Kirchengewalt und eine Thaͤtigkeit 
+Einzelner, welche oder ſofern f. ie nicht zur Kir⸗ 
+ni Bez | 
+
+5 
+
+Die Kirchengewalt geht natürlich im Sine 
+mehr auf Erhaltung und Ausbildung des durch 
+die lezte Epoche ſchon fixirten, die Einzelnen mehr 
+auf die fortſchreitende Vorbereitung des folgenden. 
+
+6. 
+
+Eben ſo zeigt ſich in der Thaͤtigkeit der Kir⸗ 
+chengewalt mehr das Uebergewicht des religidſen 
+Intereſſe, in der auf das Ganze gerichteten Thaͤ⸗ 
+tigkeit der Einzelnen mehr das Uebergewicht des 
+wiſſenſchaftlichen Geiſtes. 
+
+7. 
+
+Auf beiden Gebieten muß mit dem Bewußtſein 
+des Gegenſazes * ſie bilden Wan werden. 
+
+5 8. 
+
+Beide Thaͤtigkeiten muͤſſen aber b gegen⸗ 
+
+
+feitig in einander greifen, wenn das Kitchenregi⸗ 
+ment vollkommen ſein ſoll. 
+
+
+\ 9 
+Die natuͤrlichen Aufgaben fuͤr das Kirchen⸗ 
+
+
+tegiment ſind in beiden Kirchenpartheien dieſelben 
+
+
+der Form nach, fie geben aber bei der Auflöfung 
+in jeder ein verſchiedenes Reſultat dem Inhalte 
+nach, weil die Bedingungen verſchieden ſind. 
+
+10. 
+
+Alles was zur Darſtellung der Idee des 
+Chriſtenthums in der Kirche gehoͤrt, mag es nun 
+auf das innerſte Weſen deſſelben oder auch nur 
+auf feine natürlichen aͤußeren Verhaͤltniſſe fich bes _ 
+ziehen, ift ein Gegenſtand des Kirchenregimentes. 
+
+11. 
+Die Thaͤtigkeit der Kirchengewalt im Kir⸗ 
+chenregiment iſt vorzuͤglich eine geſezgebende. 
+12. 
+
+In Abſicht auf das religidſe Leben uberhaupt 
+hat die Kirchengewalt zu beſtimmen, wie das krank⸗ 
+hafte, was ſich in der ſichtbaren Kirche erzeugt, 
+aus derſelben auszuſcheiden if, 
+
+; > 13. 
+
+Die Aufgabe, ein Verfahren zu finden, wel⸗ 
+
+ches auf das fremdartige wirkt ohne ſelbſt ein 
+
+
+— 8 — 
+
+
+fremdartiges zu fein, muß richtig gelöft die wahre 
+Kirchenzucht darſtellen. 
+14. 
+
+Wie aber eine ausſchließende Gewalt geübt 
+werden kann, ohne eine fremde aͤußere Sanction 
+zu Huͤlfe zu nehmen, dies muß dargeſtellt wer⸗ 
+den durch den Kirchenbann. 
+
+a a 15 
+
+Die Geſezgebung für den Cultus muß dar⸗ 
+auf gerichtet fein, daß er der adäquate Ausdruk 
+des religidſen Sinnes je laͤnger je mehr werde 
+
+und bleibe. 
+. 16. N 
+
+In ſofern der religidſe Sinn ſich mannigfal⸗ 
+tig modificirt, und alles was Ausdruk iſt ſeinen 
+Werth und Bedeutſamkeit allmaͤhlig wechſelt, muß 
+auch der Cultus ſich mannigfaltig geſtalten koͤn⸗ 
+nen nach Erforderniß von Ort und Zeit, und alſo 
+muß ſtatutariſch begruͤndet werden ſeine Freiheit 
+und Beweglichkeit. 
+
+2. 
+
+In ſofern der religidſe Sinn in einer Kir⸗ 
+chenparthei immer und uͤberall ſich gleich iſt, und 
+der Cultus alſo auch deſſen Einheit auszudrüffen 
+hat, muß er überall erkannt werden konnen als 
+
+* a dieſe 
+
+
+— 81 — 
+
+
+dieſe Parthei repraͤſentirend, und alſo hat man 
+ſtatutariſch zu begründen feine Gleichfoͤrmigkeit. 
+18. 
+
+Soll beides in Einer Geſetzgebung nothwen⸗ 
+dig verbunden ſein: ſo darf die Freiheit nie in 
+Willkuͤhr und Subjectivitaͤt ausarten koͤnnen, und 
+die Gleichfoͤrmigkeit ſich nie in todte Form ver⸗ 
+wandeln. f 
+
+i 19 
+
+Die immer fortgehende Bildung des Lehrbe⸗ 
+
+griffs geht von den Thaͤtigkeiten der Einzelnen aus. 
+20. 
+
+Die geſezgebende Thaͤtigkeit der Kirchenge⸗ 
+walt muß den Einzelnen ihre freie Wirkſamkeit 
+auf dieſem Gebiet ſichern, und doch zugleich die 
+Lehre an dem Symbol, durch welches ſie conſti⸗ 
+tuirt iſt, feſthalten. 
+
+21. 
+
+Die Kirchengewalt hat ferner durch ihre ge⸗ 
+ſezgebende Thaͤtigkeit von Seiten der Kirche, de 
+ren Verhaͤltniß zum Staat zu bewahren oder zu 
+berichtigen. 
+
+22. 
+
+Das Verhaͤltniß beider zu einander iſt nie 
+
+als ein reines ruhiges Gleichgewicht vorauszuſezen. 
+61 
+
+
+23. 
+Die Aufgabe iſt daher den etwanigen Ein⸗ 
+griffen des Staats in das Gebiet der Kirche abs 
+
+
+zuhelfen, ſelbſt aber keine Eingriffe in das feinige - 
+
+
+zu thun. 
+24. 
+Die Theorie des Kirchenregimentes hat zu 
+zeigen, wie man dahin gelangen koͤnne, daß das 
+Verhaͤltniß der Kirche zum Staat weder eine kraft⸗ 
+
+
+loſe Unabhaͤngigkeit ſei noch eine angeſehene Dienſt⸗ 
+
+
+barkeit. 
+25 
+Die auf das Ganze gerichtete Thaͤtigkeit der 
+Einzelnen iſt im gegenwärtigen Zuſtande der Kir⸗ 
+
+
+che nur die des akademiſchen Lehrers und die des 
+
+
+Schriftſtellers. 
+36. 
+
+Da mit dem akademiſchen Studium der wifs 
+ſenſchaftliche Geiſt erſt recht zum Bewußtſein 
+kommt: ſo hat die Theorie fuͤr den akademiſchen 
+Lehrer die Aufgabe zu loͤſen, wie er den wiſſen— 
+ſchaftlichen Geiſt zu beleben habe, ohne das reli⸗ 
+gidfe Intereſſe zu ſchwaͤchen. 
+
+
+27. 
+
+
+Da in dem Maaß als erkannt wird was 
+4 
+
+
+SFR 
+
+
+2 
+
+
+. 
+
+
+re a 
+* 
+
+
+— —ͤ 
+noch zu leiſten iſt, das bisherige nicht genuͤgt: ſo 
+iſt auch die Aufgabe zu loͤſen, wie zum perſoͤnli⸗ 
+chen Vorwaͤrtsdringen aufzumuntern ſei ohne die 
+Anhaͤnglichkeit an das in der Kirche beſtehende 
+zu zerſtören. 
+28. 
+
+In wiefern die Thaͤtigkeit des Schriftſtellers 
+die Beſtreitung der Irrthuͤmer zum Zwekk hat, 
+das Falſche aber immer nur an dem Wahren ſein 
+kann: fo iſt die befondere Aufgabe des theologis 
+ſchen Schriftſtellers, das Wahre und Gute, wos 
+von der Irrthum ausgegangen iſt, zu ſchonen. 
+
+29. 
+
+Inſofern fie auf Verbreitung neuer Anſich⸗ 
+ten ausgeht, jedes Neue aber im Gegenſaz gegen 
+ein Altes ſteht: ſo iſt die Aufgabe das Neue ſo 
+darzuſtellen, daß der Gegenſaz weder verfehlt noch 
+zu weit ausgedehnt werde. 
+
+30. 
+
+Im Allgemeinen, da die Mittel der wiſſen⸗ 
+ſchaftlichen Mittheilung an ſich weiter reichen als 
+das Gebiet in dem fie im eigentlichen Sinne vers 
+ſtanden wird, und da jeder Leſende von dem feis _ 
+nigen bei der Auslegung dazuthut: fo iſt die Auf⸗ 
+gabe, die Darſtellung ſo einzurichten, daß ſie ſich 
+
+
+nicht weiter verbreitet als fie nüzen kann, und 
+daß ſie nicht anders ausgelegt wird als ſie ge⸗ 
+meint war. 
+
+51. 4 
+
+Beide die Kirchengewalt und die Einzelnen 
+muͤſſen ſich der Grenzen ihrer Thätigfeit im Kir⸗ 
+chenregiment bewußt ſein, um deſto richtiger in 
+einander zu greifen. 
+
+32. 
+
+Da die Kirchengewalt weder im vollen De: 
+wußtſein dieſes engeren Gegenſazes noch des wei⸗ 
+teren zwiſchen Klerus und Laien conſtituirt wor⸗ 
+den iſt: ſo muß ſie ſich ſelbſt beweglich erhalten 
+um der fortſchreitenden Einſicht zu entſprechen, und 
+ſich als vollen Ausdruk der jedesmaligen religid⸗ 
+ſen Kraft zu erhalten. 
+
+
+Zweiter Abſchnitt. 
+
+
+Von der Theorie des Kirchendienſtes. 
+
+
+1. 
+Die leitende Thaͤtigkeit welche nicht auf das Ganze 
+der Kirche gerichtet iſt, kann nur die Gemeine 
+
+
+TE 
+
+
+2 0 
+als die kleinſte vollkommne religioͤſe Organiſation 
+zum Gegenſtande haben. 
+2. 
+
+Da der leitenden Thaͤtigkeit ein Object ge⸗ 
+genuͤber ſtehen muß, in welchem ein Uebergewicht 
+von Receptivitaͤt geſezt iſt: fo kann der Kirchen⸗ 
+dienſt und alſo auch ſeine Theorie nur in dem 
+Maaß hervortreten, als der Gegenſaz zwiſchen 
+Klerus und Laien ſich wenigſtens der Verrichtung 
+nach gebildet hat. 
+
+8. 
+
+Im Cultus ſteht in dieſem Sinne die geſamm⸗ 
+te Gemeine dem Kleriker gegenüber; im religids 
+ſen Zuſammenleben uͤberhaupt Einzelne, aber als 
+Glieder der Gemeine und in Bezug auf ſie. 
+50 | 5 
+
+Da der Cultus in das Gebiet der Kunſt 
+fallt, und aus Kunſtelementen zuſammengeſezt iſt: 
+ſo iſt die Theorie des Cultus im allgemeinen die 
+religidſe Kunſtlehre. 
+
+6˙ 
+
+Sie hat theils den religidſen Styl in jeder 
+Kunſt zu beſtimmen, theils die Art wie aus ihs 
+nen insgeſamt das religioͤſe Kunſtwerk, der Cul⸗ 
+tus zu bilden iſt. 
+
+
+—— 86 —— 
+6. N 
+
+Was im Cultus in das Gebiet der Sprache 
+faͤllt, muß ſich reduciren laſſen auf den Lehrbegriff. 
+
+9. 
+
+Alſo iſt auch die Vollkommenheit aller die⸗ 
+ſer Elemente des Cultus zu beſtimmen nach ihrem 
+Verhaͤltniß zum Lehrbegriff, deſſen Feſtſezung das 
+her die beſondere Theorie dieſes Theiles ausmacht. 
+
+8 
+
+Der Kleriker ift im Cultus theils Repraͤſen⸗ 
+tant der conſtituirten kirchlichen Autorität als Li⸗ 
+turg, theils handelt er mit individueller Selbſt— 
+thaͤtigkeit als Prediger. 
+
+s | N 
+
+Beide Handlungsweiſen find eben fo wenig 
+außer einander als Freiheit und Gebundenheit des 
+Cultus ſich außereinander darſtellen; ſondern muͤſ— 
+
+
+ſen uͤberall in einander ſein, nur in verſchiedenem 
+
+
+Verhaͤltniß, und koͤnnen nur nach Maaßgabe des 
+Uebergewichtes der einen Function uͤber die andere 
+von einander geſondert werden. 
+
+10. 
+
+Daher iſt die doppelte Aufgabe zu loͤſen, wie 
+und wodurch auch in den liturgiſchen Verrichtun⸗ 
+gen die individuelle Freiheit ſich zu offenbaren habe, 
+und wie und wodurch auch in den freien die li⸗ 
+turgiſche Repraͤſentation. 
+
+
+ͤ—ü— . Fee 
+
+
+M 
+
+
+=.M 
+11. 
+
+In der repraͤſentativen Thaͤtigkeit muß das 
+kirchlich beſtimmte oder die Vergangenheit vor⸗ 
+herrſchen, in der individuellen hingegen das Be⸗ 
+ſtreben nach Fortbildung oder die Zukunft. 
+
+12. 1 
+
+Da nun jede Handlung aus beiden zuſam⸗ 
+mengeſezt fein ſoll: fo iſt die Aufgabe zu loͤſen, 
+wie ſich beides vereinigen laͤßt. 
+
+18. \ 
+
+Die religidfe Rede ift zwar ein weſentliches 
+Element des Cultus; aber ihre Form ſowohl als 
+der Grad ihres Hervortretens vor den uͤbrigen iſt 
+ſehr zufällig. 
+
+14. 5 5 
+
+Die Theorie ihrer Form iſt ein Theil der 
+
+
+religidſen Kunſtlehre, die ihrer Materie muß ſich 
+
+
+ergeben aus dem Verhaͤltniß der Elemente des 
+Cultus zum Lehrbegriff. 
+15. 
+
+Die klerikaliſche Thaͤtigkeit deren unmittelbarer 
+Gegenſtand die Einzelnen ſind, iſt die Seelſorge. 
+16. 
+
+Ohne Seelſorge kann eine Gemeine weder 
+beſtehen noch ſich reproduciren. 
+17. 1 . 
+Die Einzelnen koͤnnen nur in fofern Gegen⸗ 
+
+
+= u = 
+ſtand einer beſonderen klerikaliſchen Thaͤtigkeit wer: 
+den, als fie ſich nicht in der Identitat mit der 
+Gemeine befinden. 
+18. f 
+
+Die Seelſorge geht alſo zuerſt auf Hervor⸗ 
+bringung dieſer Identitaͤt bei denjenigen, welche 
+einen natuͤrlichen Anſpruch auf dieſelbe haben. 
+
+19. 
+
+Die Erwekkung des religiöfen Princips übers 
+haupt zum Bewußtſein und zur Selbſtthaͤtigkeit 
+iſt allemal zugleich auf Hervorbringung der indivi— 
+duellen Form der Religioſitaͤt in einer beſtimm⸗ 
+ten Kirchenparthei gerichtet. 
+
+20. 
+
+Sie iſt eben ſo allemal zugleich Aufregung 
+des veraͤnderlichen und den Augenblik charakteriſi— 
+renden und Einpflanzung des bleibenden und nor⸗ 
+malen. 
+
+21. e 
+
+Aus dieſen Beſtimmungen ſind alſo die ma⸗ 
+
+teriellen Principien der Katechetik abzuleiten. 
+2 2. ; 
+
+Da das Verhaͤltniß des Klerikers zu den 
+Katechumenen kein vollſtaͤndiges Zuſammenleben 
+iſt, und nur in der Realität des Lebens ſich augen⸗ 
+ſcheinlich zeigen kann, wieweit das religiöſe Prin— 
+cip jedesmal gebildet iſt: ſo kann die Aufgabe 
+
+
+u — — — un | * 
+— Sc 2 
+
+
+— 89 > 
+dieſen Mangel zu erſezen nur durch die Methodik 
+jenes Verhaͤltniſſes geloͤſet werden. 
+
+23. 
+
+In wie fern bei Nichtchriſten ein Verlangen 
+nach dieſer Identitaͤt nur durch das Anſchauen des 
+religidſen Lebens einer Gemeine lebendig erregt 
+werden kann, gehört hieher auch die Befriedigung 
+dieſes Verlangens oder die Vorbereitung der Con⸗ 
+vertenden. 
+
+24. e 
+
+Da dieſes Verlangen ſchon eine Regung des 
+religidſen Princips nicht nur, ſondern auch des 
+auf gewiſſe Weiſe beſtimmten ift: fo hat die Theo; 
+rie feſtzuſezen, was und wieviel von der Identi⸗ 
+taͤt mit der Gemeine ſchon da ſein muß, um einen 
+Anſpruch auf dieſen Theil der Seelſorge zu bes 
+gruͤnden, und auf welchem Wege das Fehlende zu 
+ergaͤnzen iſt. 
+
+2 6. 
+
+Bei denen welche ſchon zur Gemeine gehdͤ⸗ 
+ren, kann die Identitat mit derſelben innerlich 
+oder aͤußerlich verlezt fein, 
+
+26. 
+
+Das Beſtreben, den krankhaften Zuſtand 
+Einzelner, liege nun die Abweichung mehr im 
+theoretiſchen oder im praktiſchen, wieder aufzuhe⸗ 
+ben, iſt die Seelſorge im engern Sinn. 
+
+
+® 
+27. N 
+
+
+Da dieſes Verhaͤltniß angeknuͤpft werden 
+kann theils von dem Klerus theils von den Laien: 
+fo hat die Theorie zu beſtimmen, welches unter. 
+welchen Umſtaͤnden das rechte iſt. 
+
+28. 8 
+
+Da es enden kann entweded in Wiederherſtel⸗ 
+
+lung oder in Abbrechung bis auf weiteres oder 
+in gaͤnzliche Trennung: fo hat die Theorie zu zei— 
+gen, wie das erſte möglichft zu befoͤrdern und das 
+lezte moͤglichſt zu verhuͤten ſei, nebſt den Grenzen 
+dieſer Möglichkeit. 
+
+f 9. ö 
+
+Aeußerlich iſt die Identitaͤt derer mit der Ges 
+meine verlezt, welche außer Stand geſezt ſind an 
+ihrem gemeinſamen religidſen Leben Theil zu nehmen. 
+
+30. ö 
+
+Die Aufgabe der klerikaliſchen Kranken⸗ 
+pflege geht alſo dahin, jenen Mangel ſo zu er— 
+gaͤnzen, daß die innere Identitat darunter nicht 
+leide, ſondern ſich unter den gegebenen Umſtaͤnden 
+vollkommen offenbare. 
+
+31. 
+
+Kleriker und Laien, ſind nicht nur in der Ge⸗ 
+meine und in Bezug auf ſie zuſammen, ſondern 
+auch im Staat, in den allgemeinen geſelligen Berhält- 
+niſſen, und bisweilen im wiſſenſchaftlichen Verein. 
+
+
+— 
+
+
+8 32. 
+
+In wiefern dieſe Verhaͤltniſſe dem kirchlichen 
+entweder foͤrderlich ſein koͤnnen oder ihm entgegen⸗ 
+wirken: ſo hat die Theorie der klerikaliſchen Amts⸗ 
+klugheit zu beſtimmen, theils wie das Foͤrderliche 
+in ihnen vorzuͤglich koͤnne gehoben und geltend 
+gemacht werden; theils wie der Streit zwiſchen 
+ihnen entweder rein aufzuloſen iſt, oder wenn nicht, 
+wie die andern Verhaͤltniſſe dem kirchlichen ſo un⸗ 
+terzuordnen ſind, daß es nicht unter ihnen leide. 
+
+
+S e. 
+
+
+1. 
+
+
+Da kein Theologe ohne allen Antheil der leiten⸗ 
+den Thaͤtigkeit iſt, keiner aber auch alle Theile der 
+ſelben umfaßt: fo liegt jedem ob von der prakti⸗ 
+ſchen Theologie dasjenige inne zu haben, woraus 
+das richtige Verhaͤltniß eines jeden Theils der Praxis 
+zum Ganzen ſich erkennen laͤßt: ſo wie die Theorie 
+jeder einzelnen Art der Thaͤtigkeit das Gebiet des 
+Beſondern bildet. 
+2. 
+
+Das Allgemeine der praktiſchen Theologie wird 
+
+der am klarſten ſehen, der ſich die philoſophiſche 
+
+
+Theologie am meiſten angeeignet hat; das beſon⸗ 
+
+
+dere und der Ausfuͤhrung naͤchſte wird jeder um 
+
+
+= a - 
+
+
+4 ſchere dnn, je ihre er in der Ge⸗ 
+genwart lebt. 
+3 
+Schon hieraus läßt ſich ſchleßen, was ei 
+die Erfahrung ergiebt, daß die praktiſche Theologie 
+und beſonders die Theorie des Kirchenregimentes im 
+engeren Sinne noch nirgends recht ausgebildet fein. 
+kann. Was im Studium eines jeden Einzelnen 
+das lezte iſt, erſcheint auch als das lezte in der 
+Entwikkelung der Theologie überhaupt, 
+4s 82 
+Theorie des Kirchenregimentes ſowohl als des 
+Kirchendienſtes iſt nothwendig in jeder herrſchen⸗ 
+
+
+den Kirchenparthei eine andere. 
+
+
+i 5. 
+
+Die hoͤchſte Aufgabe für diefe Theorie ift daher 
+auch, fie fo zu ftellen, daß der jedesmal beftehende 
+Gegenſaz der Partheien durch ihre Ausübung we⸗ 
+der erſchlaffen konne, noch auch uͤber ſeine natuͤr⸗ 
+liche Dauer auf kuͤnſtliche Art verlängert werde, 
+
+
+um ſich zu uͤberleben. Hiedurch ſchließt ſich die 
+
+
+hoͤchſte Aufgabe für die praktiſche Theologie un⸗ 
+mittelbar an die hoͤchſte der erſten theologiſchen 
+Diſciplin, nemlich der Apologetik. 
+
+
+NÜNCHER 
+
+
+T 
+
+
+Sele MD Z Seller n een 
+taatsBibliothel Digitale Bibliothek 
+
+
+Schleiermacher, Friedrich, 
+
+
+Kurze Darstellung des theologischen Studiums 
+
+
+Berlin 1811 
+
+
+Thu. 342 
+um.nbn.de:bvb:12-bsb10786327-5 
+
+

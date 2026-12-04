@@ -1,0 +1,16 @@
+source_file: montgeron_verite-des-miracles-t3-fra_cologne1747.txt
+assignments:
+- row_id: montgeron_verite-des-miracles-t3-fra_cologne1747--la-verite-des-miracles-tome-troisieme-cologne-1747
+  work: La vérité des miracles ..., tome troisième (Cologne 1747)
+  author: montgeron
+  locus: from file line 71 (title page); the Table from file line 127; the Observations, fourth part,
+    from file line 2269; the Pièces justificatives from file line 62406
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: An appellant advocate's dossier of the cures at the tomb of the deacon Pâris and the convulsionaries
+    of Saint-Médard (1727-1732); the third volume of the 1747 Cologne edition, on the violent 'secours'
+    of the convulsionaries; the host record's date of 1739 is wrong, the title page reads 1747. Mark ruled
+    (S-45, a) that it is vendored and told as a named line in this entry. Held ahead of S-45.
+  language: fra

@@ -1,0 +1,17 @@
+source_file: new-church-general-conference_liturgy-eng_london1828.txt
+assignments:
+- row_id: new-church-general-conference_liturgy-eng_london1828--the-liturgy-of-the-new-church-prepared-by-order-of-the
+  work: The Liturgy of the New Church, prepared by order of the General Conference
+  author: new-church-general-conference
+  locus: from file line 69 (preface); Morning Service from file line 3815; Holy Supper from file line
+    7036; Nuptials from file line 7557; Burial of the Dead from file line 8611; Articles of Faith from
+    file line 9284; Creed from file line 9454; Catechism from file line 9491; Consecration of a Church
+    from file line 11906; Chants from file line 12815
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own liturgy (London, General Conference), of 1828, after the entry's window (1780-1815);
+    Mark ruled (S-21, a) that an era 9 row is entered in the floor-question register; until it exists
+    the text sits here, as Hargrove's sermon of 1816 does. Held ahead of S-21.
+  language: eng

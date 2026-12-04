@@ -1,0 +1,18 @@
+source_file: new-jerusalem-church_repository-v1-eng_philadelphia1818.txt
+assignments:
+- row_id: new-jerusalem-church_repository-v1-eng_philadelphia1818--the-new-jerusalem-church-repository-volume-i
+  work: The New Jerusalem Church Repository, volume I
+  author: new-jerusalem-church
+  locus: from file line 7638 (extracts from the Journal of the first annual convention, Philadelphia,
+    15-17 May 1817, to file line 7850); from file line 21043 (extracts from the Journal of the Second
+    General Convention, Baltimore, 1818, to file line 21244); the rest of the volume is the Society's
+    periodical
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own own periodical, with the extracts of the Journals of its first two General
+    Conventions (Philadelphia 1817, Baltimore 1818), of 1817-1818, after the entry's window (1780-1815);
+    Mark ruled (S-21, a) that an era 9 row is entered in the floor-question register; until it exists
+    the text sits here, as Hargrove's sermon of 1816 does. Held ahead of S-21.
+  language: eng
