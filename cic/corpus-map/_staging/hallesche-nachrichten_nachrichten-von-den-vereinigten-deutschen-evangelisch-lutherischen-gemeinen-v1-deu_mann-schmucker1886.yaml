@@ -1,0 +1,11 @@
+source_file: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt
+assignments:
+- row_id: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886--hallesche-nachrichten-v1
+  work: Hallesche Nachrichten, new edition, vol. 1 (1886)
+  author: schulze
+  locus: the whole volume; the contents list at file line 629
+  atlas_ids:
+  - german-pietism-spener-francke-halle
+  role: tradition
+  confidence: needs-ruling
+  note: The Halle Foundation's own printed reports from its pastors in Pennsylvania, chiefly Muhlenberg's, 1742 on; only the reports to 1750 fall in the entry's window. S-22 is not yet on the tree; whether the entry takes the text is the tree's question. OCR fair.

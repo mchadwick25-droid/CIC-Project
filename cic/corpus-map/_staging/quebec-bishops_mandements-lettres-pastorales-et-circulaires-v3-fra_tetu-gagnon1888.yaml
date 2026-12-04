@@ -1,0 +1,11 @@
+source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt
+assignments:
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888--mandements-vol-3
+  work: 'Mandements des évêques de Québec, vol. III'
+  author: quebec-bishops
+  locus: 'the mandements from the first bishop''s mandement d''entrée, file line 414'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: 'Vol. III of the Quebec bishops'' pastoral letters: Plessis, Panet and Signay, 1806 to 1850. Its first letters (from 1806) fall before 1815, so it is placed on the ancien-régime entry; most of the volume is later, which the tree may rule on.'
