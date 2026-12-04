@@ -1,0 +1,646 @@
+{
+ "pass_id": "eras8-9-west-north-europe",
+ "date": "2026-12-04",
+ "scope": "Western, Southern and Northern Europe, 1650-1906",
+ "candidates": [
+  {
+   "id": "C1",
+   "rank": 1,
+   "name": "The Scottish church after 1650",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "Scotland",
+   "river": "Protestant and Evangelical",
+   "logged_break": "Open-Gaps 135, 188",
+   "section_a": "Clears by continuity with VI.5 (floor note: No question)",
+   "b1": "strong",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "broad",
+   "b5": "large",
+   "tier": "Tier 1 (proposed)",
+   "four_marks": "not needed (church body)",
+   "living": "yes (VI.5 living evidence, not re-opened here)",
+   "evidence": [
+    {
+     "item": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt",
+     "state": "V"
+    },
+    {
+     "item": "Brown, Annals of the Disruption (1877), archive.org annalsofdisrupti01brow",
+     "state": "V"
+    },
+    {
+     "item": "Proceedings of the Free Church GA, UP Synod and UF GA, 1900, archive.org proceedingsoffre00unit",
+     "state": "V"
+    },
+    {
+     "item": "wodrow_history-of-the-sufferings-of-the-church-of-scotland-v3_burns1829.txt",
+     "state": "V (header and scope)"
+    },
+    {
+     "item": "boston_memoirs-of-the-life-time-and-writings_morrison1899.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "rutherford_letters_bonar1891.txt",
+     "state": "V (scope)"
+    },
+    {
+     "item": "story_memoir-of-the-life-of-the-rev-robert-story_1862.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt",
+    "wodrow_history-of-the-sufferings-of-the-church-of-scotland-v3_burns1829.txt",
+    "boston_memoirs-of-the-life-time-and-writings_morrison1899.txt",
+    "rutherford_letters_bonar1891.txt",
+    "story_memoir-of-the-life-of-the-rev-robert-story_1862.txt"
+   ],
+   "library_lacks": "Free Church Acts from 1843; Secession, Relief and United Presbyterian own voice; Highland evangelical voices; a Scottish scholar's study",
+   "overlap": [
+    "VI.5 (predecessor)",
+    "VII.26 (different church)",
+    "map gap story The Cambuslang Wark"
+   ],
+   "recommendation": "Enter as two rows (1650-1815; 1815-1906), continued as from VI.5",
+   "question": "One row per era with the Free Church inside, or a separate Free Church row?",
+   "options": [
+    "a: one row per era (recommended)",
+    "b: separate Free Church row",
+    "c: hold"
+   ]
+  },
+  {
+   "id": "C2",
+   "rank": 2,
+   "name": "The Catholic Church in Ireland",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "Ireland",
+   "river": "Catholic",
+   "logged_break": "Open-Gaps 158 (Irish church from 1169, wider)",
+   "section_a": "Clears (Catholic; floor as VII.19)",
+   "b1": "moderate",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "broad",
+   "b5": "large",
+   "tier": "Tier 1 (proposed) on condition one Irish study is opened",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "synod-of-thurles_decreta-synodi-plenariae-hiberniae-lat_1851.txt (council called for 15 Aug 1850, moved to 22 Aug)",
+     "state": "V"
+    },
+    {
+     "item": "Burke, The Irish Priests in the Penal Times (Waterford, 1914), archive.org theirishpriestsi00burkuoft",
+     "state": "V (scope and two passages)"
+    }
+   ],
+   "library_holds": [
+    "synod-of-thurles_decreta-synodi-plenariae-hiberniae-lat_1851.txt (unshelved)"
+   ],
+   "library_lacks": "own-voice before 1850; Maynooth; emancipation; Famine; English rendering of Thurles; an Irish scholar's study",
+   "overlap": [
+    "VII.19",
+    "VIII.29",
+    "VIII.5 (one line)"
+   ],
+   "recommendation": "Enter as two rows once one Irish study is opened",
+   "question": "Catholic-only row now, or all Irish churches in one?",
+   "options": [
+    "a: Catholic-only, others logged (recommended)",
+    "b: one row for all Irish churches",
+    "c: hold all"
+   ]
+  },
+  {
+   "id": "C3",
+   "rank": 3,
+   "name": "German liberal Protestant theology, Schleiermacher to Harnack",
+   "kind": "tradition (movement outside church bodies)",
+   "era": "9",
+   "dates": "1799-1906",
+   "region": "Germany",
+   "river": "Protestant and Evangelical",
+   "logged_break": null,
+   "section_a": "Not yet assessable (A3 question)",
+   "b1": "moderate",
+   "b2": "thin",
+   "b3": "high",
+   "b4": "academic and general",
+   "b5": "very large in effect",
+   "tier": "Tier 2 (proposed)",
+   "four_marks": "beginning V (1799); carriers, name, recognition [S]",
+   "living": "n/a [S]",
+   "evidence": [
+    {
+     "item": "Schleiermacher, On Religion, tr. Oman (1893), archive.org onreligionspeech00schl",
+     "state": "V"
+    },
+    {
+     "item": "harnack_das-wesen-des-christentums-deu_1900.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "harnack_das-wesen-des-christentums-deu_1900.txt",
+    "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt"
+   ],
+   "library_lacks": "Schleiermacher; Ritschl; Strauss; Tubingen school; Wellhausen; a survey",
+   "overlap": [
+    "IX.35 (reach-back)",
+    "VIII.30"
+   ],
+   "recommendation": "One era 9 row in the beyond-floor register; needs a floor ruling",
+   "question": "Own row, or only the reach-back of IX.35?",
+   "options": [
+    "a: own era 9 row (recommended)",
+    "b: lines in IX.35",
+    "c: hold for floor ruling"
+   ]
+  },
+  {
+   "id": "C4",
+   "rank": 4,
+   "name": "English and Welsh Catholics after 1650",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "England, Wales",
+   "river": "Catholic",
+   "logged_break": "Open-Gaps 158",
+   "section_a": "Clears (as VI.7, No question)",
+   "b1": "strong",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "broad",
+   "b5": "medium",
+   "tier": "Tier 1 (proposed)",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "wiseman_appeal-to-the-english-people-catholic-hierarchy_1850.txt",
+     "state": "V"
+    },
+    {
+     "item": "challoner_memoirs-of-missionary-priests_pollen1924.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "dodd_church-history-of-england-v5_tierney1843.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "wiseman_appeal-to-the-english-people-catholic-hierarchy_1850.txt",
+    "challoner_memoirs-of-missionary-priests_pollen1924.txt",
+    "dodd_church-history-of-england-v4_tierney1841.txt",
+    "dodd_church-history-of-england-v5_tierney1843.txt",
+    "milner_end-of-religious-controversy-part2_1818.txt",
+    "challoner_garden-of-the-soul_1755.txt",
+    "ward-wilfrid_life-and-times-of-cardinal-wiseman-v1_1897.txt"
+   ],
+   "library_lacks": "own voice 1684-1818; Relief Acts; Welsh Catholics; a scholar's study",
+   "overlap": [
+    "VI.7 (predecessor)",
+    "VIII.5",
+    "VIII.29"
+   ],
+   "recommendation": "Enter as two rows, continued as from VI.7",
+   "question": "Move the Wiseman shelf row from VIII.29 to the new row?",
+   "options": [
+    "a: yes (recommended)",
+    "b: keep and link",
+    "c: hold"
+   ]
+  },
+  {
+   "id": "C5",
+   "rank": 5,
+   "name": "The Scottish consecration of Samuel Seabury, Aberdeen, 14 November 1784",
+   "kind": "story inside a tradition",
+   "era": "8",
+   "dates": "1784",
+   "region": "Aberdeen",
+   "river": "Protestant and Evangelical (Anglican)",
+   "logged_break": null,
+   "tradition_row": "VII.20 (names nonjurors) or C1 if entered",
+   "evidence": [
+    {
+     "item": "Dowden, The Annotated Scottish Communion Office (1884), archive.org annotatedscottis00dowd",
+     "state": "V"
+    },
+    {
+     "item": "Overton, The Nonjurors (1902), archive.org nonjurorstheirli00overrich",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": "anything on Seabury",
+   "overlap": [
+    "VII.20"
+   ],
+   "recommendation": "Named line in C1, else VII.20",
+   "question": "Where should the Scottish Episcopal church be told?",
+   "options": [
+    "a: line in C1 (recommended)",
+    "b: line in VII.20",
+    "c: own small row"
+   ]
+  },
+  {
+   "id": "C6",
+   "rank": 6,
+   "name": "The Waldensians after 1655",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1655-1906",
+   "region": "Piedmont valleys, Switzerland, Italy",
+   "river": "Protestant and Evangelical (Reformed)",
+   "logged_break": "Open-Gaps 158; earlier sweep 'Not swept'",
+   "section_a": "Clears (as VI.10, No question)",
+   "b1": "strong",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "broad",
+   "b5": "small",
+   "tier": "Tier 1 (proposed)",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "arnaud_glorious-recovery-by-the-vaudois_acland1827.txt (oath of Sibaud)",
+     "state": "V"
+    },
+    {
+     "item": "muston_israel-of-the-alps-v1_montgomery1866.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "arnaud_histoire-de-la-glorieuse-rentree-des-vaudois-fra_1880.txt",
+     "state": "V (title)"
+    }
+   ],
+   "library_holds": [
+    "arnaud_glorious-recovery-by-the-vaudois_acland1827.txt",
+    "arnaud_histoire-de-la-glorieuse-rentree-des-vaudois-fra_1880.txt",
+    "muston_israel-of-the-alps-v1_montgomery1866.txt",
+    "leger_histoire-generale-eglises-vaudoises-livre1-fra_1669.txt",
+    "leger_histoire-generale-eglises-vaudoises-livre2-fra_1669.txt"
+   ],
+   "library_lacks": "Muston vol II; church acts after 1689; Letters Patent 1848; a scholar's study",
+   "overlap": [
+    "VI.10 (predecessor)",
+    "VII.22",
+    "VIII.41"
+   ],
+   "recommendation": "Enter as two rows",
+   "question": "One row or two?",
+   "options": [
+    "a: two rows (recommended)",
+    "b: extend VI.10 (not recommended)"
+   ]
+  },
+  {
+   "id": "C7",
+   "rank": 7,
+   "name": "The Nordic state churches after 1650",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "Denmark-Norway, Sweden-Finland, Iceland",
+   "river": "Protestant and Evangelical (Lutheran)",
+   "logged_break": "Open-Gaps 158",
+   "section_a": "Clears (as VI.27, No question)",
+   "b1": "moderate, mostly non-English",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "medium",
+   "b5": "medium",
+   "tier": "Tier 2 (proposed)",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886.txt (conventicle placard 12 Jan 1726)",
+     "state": "V"
+    },
+    {
+     "item": "helweg_den-danske-kirkes-historie-efter-reformationen-v2-dan_1855.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "waldenstrom_blood-of-jesus_princell1888.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "cranz_history-of-greenland-v1_1767.txt",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886.txt",
+    "helweg_den-danske-kirkes-historie-efter-reformationen-v1-dan_1851.txt",
+    "helweg_den-danske-kirkes-historie-efter-reformationen-v2-dan_1855.txt",
+    "waldenstrom_blood-of-jesus_princell1888.txt"
+   ],
+   "library_lacks": "own-voice Nordic text 1650-1900; English renderings; Grundtvig; Kierkegaard; a Nordic scholar's study",
+   "overlap": [
+    "VI.27",
+    "VIII.8",
+    "VIII.22"
+   ],
+   "recommendation": "Enter as two rows; state the limit on voice",
+   "question": "Enter now on histories, or hold for an own-voice text?",
+   "options": [
+    "a: hold for one own-voice text (recommended)",
+    "b: enter now"
+   ]
+  },
+  {
+   "id": "C8",
+   "rank": 8,
+   "name": "Welsh nonconformity after 1815, with the revival of 1904-05",
+   "kind": "tradition",
+   "era": "9",
+   "dates": "1815-1906",
+   "region": "Wales",
+   "river": "Protestant and Evangelical",
+   "logged_break": "Open-Gaps 158",
+   "section_a": "Clears (as VII.10, No question)",
+   "b1": "moderate",
+   "b2": "strong",
+   "b3": "high",
+   "b4": "broad",
+   "b5": "medium",
+   "tier": "Tier 2 (proposed)",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "The Story of the Welsh Revival as Told by Eyewitnesses (1905), archive.org storyofwelshrevi0000unse",
+     "state": "V"
+    },
+    {
+     "item": "calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt"
+   ],
+   "library_lacks": "Welsh-language voices after 1815; Evan Roberts in his own words; a Welsh scholar's study",
+   "overlap": [
+    "VII.10 (predecessor)",
+    "VIII.34"
+   ],
+   "recommendation": "One era 9 row",
+   "question": "1904-05 revival inside the row or its own gap story?",
+   "options": [
+    "a: inside (recommended)",
+    "b: gap story"
+   ]
+  },
+  {
+   "id": "C9",
+   "rank": 9,
+   "name": "The New Church (Swedenborgians) after 1815",
+   "kind": "tradition",
+   "era": "9",
+   "dates": "1815-1906",
+   "region": "England, United States",
+   "river": "Non-Nicene Traditions (register)",
+   "logged_break": "Open-Gaps 135, 188",
+   "section_a": "Not yet assessable; carries VII.13's floor question",
+   "b1": "moderate",
+   "b2": "thin to moderate",
+   "b3": "high",
+   "b4": "seekers and readers",
+   "b5": "small",
+   "tier": "Tier 3 (proposed)",
+   "four_marks": "not needed (church body)",
+   "living": "yes (VII.13 living evidence, 2025, not re-opened)",
+   "evidence": [
+    {
+     "item": "Journal of the 90th and 91st annual sessions of the General Convention (1910-11), archive.org journalannualse00amergoog: first meeting Philadelphia 15-17 May 1817, Rev. John Hargrove",
+     "state": "V"
+    },
+    {
+     "item": "Liturgy of the New Church, General Conference (London, 1828), archive.org liturgynewchurch00unknuoft",
+     "state": "V"
+    },
+    {
+     "item": "New Jerusalem Magazine 1868-69, vol. XLI, Boston, published by the General Convention, archive.org newjerusalemmag00uniogoog",
+     "state": "V"
+    },
+    {
+     "item": "hargrove_sermon-on-the-true-nature-of-the-resurrection-of-man_1816.txt",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "hargrove_sermon-on-the-true-nature-of-the-resurrection-of-man_1816.txt",
+    "hargrove_sermon-on-the-leading-doctrines-of-the-new-jerusalem-church_1803.txt",
+    "new-jerusalem-church_minutes-of-the-first-general-conference_hindmarsh1789.txt",
+    "new-jerusalem-church_confession-of-faith-jerusalem-chapel-birmingham_1800.txt",
+    "hindmarsh_letters-to-dr-priestley_1792.txt"
+   ],
+   "library_lacks": "all own-voice text 1817-1906; Boston New Jerusalem Magazine and Convention journals exist online and are not vendored",
+   "overlap": [
+    "VII.13 (predecessor)",
+    "VIII.20"
+   ],
+   "recommendation": "One era 9 row in the floor-question register once the scans are vendored",
+   "question": "What should the tree do with the New Church after 1815?",
+   "options": [
+    "a: era 9 row in the register, wants list updated (recommended)",
+    "b: extend VII.13 (not recommended)",
+    "c: hold for floor ruling"
+   ]
+  },
+  {
+   "id": "C10",
+   "rank": 10,
+   "name": "The Remonstrant Brotherhood after 1650",
+   "kind": "tradition",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "Netherlands",
+   "river": "Protestant and Evangelical",
+   "logged_break": "Open-Gaps 158",
+   "section_a": "Clears (VI.26 floor note); later liberal turn not checked",
+   "b1": "moderate",
+   "b2": "moderate",
+   "b3": "high",
+   "b4": "medium",
+   "b5": "small",
+   "tier": "Tier 3 (proposed)",
+   "four_marks": "not needed",
+   "living": "yes [S]",
+   "evidence": [
+    {
+     "item": "limborch_compleat-system-of-divinity-v1_1702.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt",
+     "state": "V (header)"
+    },
+    {
+     "item": "heering_de-remonstranten-gedenkboek-nld_1919.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "limborch_compleat-system-of-divinity-v1_1702.txt",
+    "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt",
+    "heering_de-remonstranten-gedenkboek-nld_1919.txt",
+    "tideman_remonstrantsche-broederschap-biographische-naamlijst-nld_rogge1905.txt"
+   ],
+   "library_lacks": "records after 1650 (register not opened); anything 1815-1906",
+   "overlap": [
+    "VI.26 (predecessor)"
+   ],
+   "recommendation": "Hold behind C1 to C9",
+   "question": "Enter now?",
+   "options": [
+    "a: hold behind the larger ones (recommended)",
+    "b: enter as one row"
+   ]
+  },
+  {
+   "id": "C11",
+   "rank": 11,
+   "name": "The convulsionnaires of Saint-Medard, Paris, 1727-1732",
+   "kind": "story inside a tradition",
+   "era": "8",
+   "dates": "1727-1732",
+   "region": "Paris",
+   "river": "Catholic",
+   "logged_break": null,
+   "tradition_row": "VII.19 (names Unigenitus); VII.9; VII.25",
+   "evidence": [
+    {
+     "item": "Montgeron, La verite des miracles (1737; 1739), archive.org laveritdesmira01mont",
+     "state": "V"
+    },
+    {
+     "item": "clement-xi_unigenitus-lat-eng_1713.txt",
+     "state": "V (header)"
+    }
+   ],
+   "library_holds": [
+    "clement-xi_unigenitus-lat-eng_1713.txt",
+    "quesnel_nouveau-testament-avec-des-reflexions-morales-t1-fra_1693.txt"
+   ],
+   "library_lacks": "Montgeron; any rendering",
+   "overlap": [
+    "VII.9",
+    "VII.19",
+    "VII.25"
+   ],
+   "recommendation": "Named line in VII.19 once Montgeron is vendored",
+   "question": "Source it now?",
+   "options": [
+    "a: vendor Montgeron and write the line (recommended)",
+    "b: leave inside Unigenitus",
+    "c: hold"
+   ]
+  },
+  {
+   "id": "C12",
+   "rank": 12,
+   "name": "Hans Egede and the Greenland mission, 1721",
+   "kind": "gap story",
+   "era": "8",
+   "dates": "1721",
+   "region": "Bergen, Greenland",
+   "river": "Protestant and Evangelical (Lutheran)",
+   "logged_break": null,
+   "evidence": [
+    {
+     "item": "cranz_history-of-greenland-v1_1767.txt (contents and sections 14 to 17 on Egede)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "cranz_history-of-greenland-v1_1767.txt"
+   ],
+   "library_lacks": "Egede's own Description",
+   "overlap": [
+    "VII.4",
+    "VIII.7"
+   ],
+   "recommendation": "Gap story, or inside C7 if C7 enters",
+   "question": "Write now or wait for C7?",
+   "options": [
+    "a: write now",
+    "b: wait for C7 (recommended)"
+   ]
+  },
+  {
+   "id": "C13",
+   "rank": 13,
+   "name": "Manuel Matamoros and the Spanish Protestants, 1860-1863",
+   "kind": "gap story",
+   "era": "9",
+   "dates": "1860-1863",
+   "region": "Barcelona, Granada",
+   "river": "Protestant and Evangelical",
+   "logged_break": null,
+   "evidence": [
+    {
+     "item": "Greene (comp.), Manuel Matamoros and his fellow-prisoners (1863), archive.org manuelmatamorosh00gree",
+     "state": "V (scope only)"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": "a Spanish source",
+   "overlap": [],
+   "recommendation": "Hold for a Spanish-language source",
+   "question": "Hold or write on Greene alone?",
+   "options": [
+    "a: hold (recommended)",
+    "b: write with caveat"
+   ]
+  },
+  {
+   "id": "C14",
+   "rank": 14,
+   "name": "Catholic Spain and Portugal at home, 1650-1906",
+   "kind": "hold",
+   "era": "8 and 9",
+   "dates": "1650-1906",
+   "region": "Spain, Portugal",
+   "river": "Catholic",
+   "logged_break": null,
+   "evidence": [
+    {
+     "item": "Lea, History of the Inquisition of Spain vol. IV (1906), archive.org historyofinquisi04leah: final dissolution 1834",
+     "state": "V (two facts)"
+    }
+   ],
+   "library_holds": [
+    "mercati_raccolta-di-concordati-ita-fra-lat_1919.txt (header not read)"
+   ],
+   "library_lacks": "own-voice Spanish or Portuguese church text 1650-1906; a Spanish scholar's study",
+   "overlap": [
+    "VII.19",
+    "VIII.29"
+   ],
+   "recommendation": "Hold; name the want",
+   "question": "Wants list or lines in VII.19?",
+   "options": [
+    "a: wants list (recommended)",
+    "b: lines in VII.19"
+   ]
+  }
+ ]
+}
