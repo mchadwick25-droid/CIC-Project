@@ -24482,6 +24482,14 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Adams (comp.), Antinomianism in the Colony of Massachusetts Bay, 1636-1638",
+          "author": "adams-charles-francis",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1894)."
+        },
+        {
           "work": "A Second Admonition to the Parliament (1572)",
           "author": "admonition-to-parliament",
           "role": "tradition",
@@ -24512,6 +24520,14 @@
           "confidence": "assigned",
           "source_file": "admonition-to-parliament_puritan-manifestoes_frere-douglas1907.txt",
           "rights": "Public Domain (published 1907, pd-us-by-date)"
+        },
+        {
+          "work": "A True Confession of the Faith (1596)",
+          "author": "ainsworth-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the sixteenth century; the year is read as 1596 in the OCR and the archive.org record gives 1596)"
         },
         {
           "work": "The Marrow of Sacred Divinity (the English of Ames's Medulla theologiae), 1639",
@@ -24552,6 +24568,14 @@
           "confidence": "assigned",
           "source_file": "barlow-william_summe-and-substance-hampton-court-conference_1804.txt",
           "rights": "Public Domain (reprint published 1804, public domain by date under the 95-year rule; the Library of Congress states it \"is unaware of any copyright restrictions for this item\")"
+        },
+        {
+          "work": "Barrow, A Briet discoverie of the false church (1590, host record title)",
+          "author": "barrow-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "barrow-henry_discoverie-of-the-false-church_1590.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the sixteenth century; the archive.org record gives 1590; the title page is unreadable, so the year rests on the host record)"
         },
         {
           "work": "Reliquiae Baxterianae abridged, Part One: Baxter's life 1615-1660 (childhood, Kidderminster, the army, the Commonwealth, his self-analysis and life-review)",
@@ -24602,12 +24626,60 @@
           "rights": "Public Domain (published 1848, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Bradford, History of Plymouth Plantation, vol. I (to 1626)",
+          "author": "bradford-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912)."
+        },
+        {
+          "work": "Bradford, History of Plymouth Plantation, vol. II (1627-1646)",
+          "author": "bradford-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "bradford-william_history-of-plymouth-plantation-v2_ford1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912)."
+        },
+        {
+          "work": "Browne, A Treatise of Reformation without Tarying for Anie (1582)",
+          "author": "browne-robert",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Burrage, The Early English Dissenters, vol. 1",
+          "author": "burrage",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "burrage_early-english-dissenters-v1_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Burrage, The Early English Dissenters, vol. 2",
+          "author": "burrage",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "burrage_early-english-dissenters-v2_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Cambridge Platform of Church Discipline (1648), preface extracts and chapters I-XVII",
           "author": "cambridge-synod",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt",
           "rights": "Public Domain (published 1850, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Mourt's Relation (1622) in Cheever's edition of 1849",
+          "author": "cheever",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "cheever_journal-of-the-pilgrims-at-plymouth-mourts-relation_2nd-ed1849.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1849)."
         },
         {
           "work": "Archbishop Parker's Advertisements (1566) and the Elizabethan visitation articles enforcing the surplice and ceremonies, 1559-1575",
@@ -24658,12 +24730,52 @@
           "rights": "Public Domain (published 1910, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "The Day-Breaking, if not the Sun-Rising of the Gospell with the Indians in New-England (1647)",
+          "author": "day-breaking-of-the-gospel-with-the-indians-in-new-england",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "day-breaking-of-the-gospel-with-the-indians-in-new-england_1647.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1647)."
+        },
+        {
           "work": "Minute Book of the Dedham Classis, 1582-1589, with the Letters and Papers of the classis",
           "author": "dedham-classis",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "dedham-classis_minute-book_usher1905.txt",
           "rights": "Public Domain (published 1905, pd-us-by-date)"
+        },
+        {
+          "work": "Dexter, The England and Holland of the Pilgrims (1905)",
+          "author": "dexter",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "dexter_england-and-holland-of-the-pilgrims_1905.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1905)."
+        },
+        {
+          "work": "Eliot, Mamusse Wunneetupanatamwe Up-Biblum God (the Massachusett Bible, 1663)",
+          "author": "eliot-john",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "eliot-john_mamusse-wunneetupanatamwe-up-biblum-god-wam_1663.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the seventeenth century; the archive.org record gives 1663; no year is legible on the title page, so the year rests on the host record)"
+        },
+        {
+          "work": "Eliot, The Indian Grammar Begun (1666)",
+          "author": "eliot-john",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "eliot-john_indian-grammar-begun_1666.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1666)."
+        },
+        {
+          "work": "Eliot and Mayhew, Tears of Repentance (1653)",
+          "author": "eliot-mayhew",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "eliot-mayhew_tears-of-repentance_1653.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1653)."
         },
         {
           "work": "The Acts and Monuments of John Foxe, Vol. VIII (the Marian martyrs, 1555-1558)",
@@ -24704,6 +24816,14 @@
           "confidence": "assigned",
           "source_file": "hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850.txt",
           "rights": "Public Domain (published 1850, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Johnson, A Christian Plea conteyning three treatises (1617)",
+          "author": "johnson-francis",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "johnson-francis_christian-plea-three-treatises_1617.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the seventeenth century; the archive.org record gives 1617; the title page is unreadable, so the year rests on the host record)"
         },
         {
           "work": "A Directory for the Public Worship of God, agreed upon by the Assembly of Divines at Westminster (1645), with the Scottish Act of Assembly adopting it",
@@ -24762,6 +24882,30 @@
           "rights": "Public Domain (published 1846, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Mather, Magnalia Christi Americana, vol. I (Hartford edition)",
+          "author": "mather-cotton",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "mather-cotton_magnalia-christi-americana-v1_1855.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1855); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Mather, Magnalia Christi Americana, vol. II (Hartford edition)",
+          "author": "mather-cotton",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "mather-cotton_magnalia-christi-americana-v2_1853.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1853); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Morton, New-Englands Memoriall (1669; the Club of Odd Volumes facsimile of 1903)",
+          "author": "morton",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "morton_new-englands-memoriall_club-of-odd-volumes1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "A Golden Chaine: or, the Description of Theologie (with Beza's table for comforting afflicted consciences)",
           "author": "perkins",
           "role": "tradition",
@@ -24776,6 +24920,30 @@
           "confidence": "provisional",
           "source_file": "perkins_golden-chaine-and-treatises_legat1600.txt",
           "rights": "Public Domain (printed 1600, pd-us-by-date)"
+        },
+        {
+          "work": "Robinson, Works, vol. I (Ashton 1851)",
+          "author": "robinson-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "robinson-john_works-v1_ashton1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Robinson, Works, vol. II (Ashton 1851)",
+          "author": "robinson-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "robinson-john_works-v2_ashton1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Robinson, Works, vol. III (Ashton 1851)",
+          "author": "robinson-john",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "robinson-john_works-v3_ashton1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Seven Treatises, containing such direction as is gathered out of the Holie Scriptures, leading and guiding to true happiness (the practise of Christianitie)",
@@ -24858,6 +25026,14 @@
           "rights": "Public Domain (published 1862, pd-us-by-date)"
         },
         {
+          "work": "Sumner, Memoirs of the Pilgrims at Leyden (1845)",
+          "author": "sumner",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "sumner_memoirs-of-the-pilgrims-at-leyden_1845.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1845); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Of the Markes of the Children of God (Prowse, 1599)",
           "author": "taffin",
           "role": "transmission",
@@ -24880,6 +25056,14 @@
           "confidence": "provisional",
           "source_file": "teellinck_resting-place-of-the-minde_1622.txt",
           "rights": "Public Domain (published 1622; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Walker, Creeds and Platforms of Congregationalism (1893)",
+          "author": "walker-williston",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1893)."
         },
         {
           "work": "Historical Notices of Events Occurring Chiefly in the Reign of Charles I, Vol. I (Wallington's own notebooks, chapters I-XXII)",
@@ -24930,12 +25114,36 @@
           "rights": "Public Domain (published 1846, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Williams, The Bloudy Tenent of Persecution (1644, Underhill's edition of 1848)",
+          "author": "williams-roger",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "williams-roger_bloudy-tenent-of-persecution_underhill1848.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1848)."
+        },
+        {
+          "work": "Winslow, Hypocrisie Unmasked (1646)",
+          "author": "winslow-edward",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "winslow-edward_hypocrisie-unmasked_chapin1916.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1916); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Winthrop's Journal, 'History of New England', Vol. I (1630-1640)",
           "author": "winthrop",
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "winthrop_journal-v1_hosmer1908.txt",
           "rights": "Public Domain (published 1908, copyright 1908 by Charles Scribner's Sons, pd-us-by-date)"
+        },
+        {
+          "work": "Young, Chronicles of the Pilgrim Fathers (1841)",
+          "author": "young-alexander",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "young-alexander_chronicles-of-the-pilgrim-fathers-1602-1625_1841.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1841)."
         },
         {
           "work": "The Zurich Letters, first series: the vestiarian and discipline letters of Sampson, Humphrey, Grindal, Horne and Cox, 1565-1575",
@@ -25008,6 +25216,22 @@
           "rights": "Public Domain (published 1889; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "Eekhof, De Hervormde Kerk in Noord-Amerika (1624-1664), part I",
+          "author": "eekhof",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1913)."
+        },
+        {
+          "work": "Eekhof, Three Unknown Documents concerning the Pilgrim Fathers in Holland (1920)",
+          "author": "eekhof",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1920)."
+        },
+        {
           "work": "Haak's Narrative of the Statenvertaling: how the Synod of Dort and the States General made the Dutch Bible of 1637, with the ordinance prefixed to The Dutch Annotations (1657)",
           "author": "haak",
           "role": "tradition",
@@ -25022,6 +25246,54 @@
           "confidence": "provisional",
           "source_file": "hales_letters-from-the-synod-of-dort_1765.txt",
           "rights": "Public Domain (published 1765; public domain by date)"
+        },
+        {
+          "work": "Harris and Jones, The Pilgrim Press (1922)",
+          "author": "harris-jones",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "The Pilgrim Fathers: Exhibition of Documents at Leiden (catalogue of August 1888)",
+          "author": "holland-society-of-new-york",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889.txt",
+          "rights": "Public Domain (pd-us-by-date: Year Book for 1888-1889, recording events to March 1890; the catalogue dated August 1888)"
+        },
+        {
+          "work": "Hoop Scheffer, De Brownisten te Amsterdam (1881)",
+          "author": "hoop-scheffer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881)."
+        },
+        {
+          "work": "Hoop Scheffer, History of the Free Churchmen (1922)",
+          "author": "hoop-scheffer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Hoornbeeck, Summa controversiarum religionis (Book X, the Brownists)",
+          "author": "hoornbeeck",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hoornbeeck_summa-controversiarum-religionis-lat_1658.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed Latin book of the seventeenth century; the archive.org record gives 1658 and possible-copyright-status NOT_IN_COPYRIGHT; the scan has no title leaf, so the year rests on the host record)"
+        },
+        {
+          "work": "Jameson (ed.), Narratives of New Netherland: Michaelius's letter of 1628 and Megapolensis's Short Account",
+          "author": "jameson",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909); the archive.org record gives possible-copyright-status 'The Library of Congress is unaware of any copyright restrictions for this item'."
         },
         {
           "work": "De Bijenkorf der H. Roomsche Kerke (1569; 1858 edition with introduction and variants)",
@@ -25062,6 +25334,14 @@
           "confidence": "provisional",
           "source_file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
           "rights": "Public Domain (published 1840; pd-us-by-date)"
+        },
+        {
+          "work": "Orlers, Beschrijvinge der stad Leyden (1614)",
+          "author": "orlers",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "orlers_beschrijvinge-der-stad-leyden-nld_1614.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1614, read from the title page chronogram); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "The Canons of the Synod of Dordrecht (1619), English, 1840 printing",
@@ -25682,6 +25962,14 @@
           "confidence": "assigned",
           "source_file": "ignatius-loyola_spiritual-exercises_mullan1914.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Jameson (ed.), Narratives of New Netherland: Jogues's Novum Belgium and letter",
+          "author": "jameson",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1909); the archive.org record gives possible-copyright-status 'The Library of Congress is unaware of any copyright restrictions for this item'."
         },
         {
           "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 10: Hurons, 1636",
@@ -26324,6 +26612,14 @@
           "rights": "Public Domain (published 1875; public domain by date under the project's 95-year rule)"
         },
         {
+          "work": "White, Relatio Itineris in Marylandiam (the 1874 edition with the English)",
+          "author": "white-andrew",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "white-andrew_relatio-itineris-in-marylandiam-lat_dalrymple1874.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1874); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Lingerings of Light in a Dark Land, chapters X-XII (the Jesuits in Malabar)",
           "author": "whitehouse",
           "role": "context",
@@ -26639,6 +26935,22 @@
           "rights": "Public Domain (published 1880, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
         },
         {
+          "work": "Benavides, Memorial of 1630 (Ayer's English, 1916)",
+          "author": "benavides",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1916; the title page carries Edward E. Ayer's copyright notice of 1916, which has expired by date)"
+        },
+        {
+          "work": "Benavides, Memorial of 1630 (Madrid, Spanish)",
+          "author": "benavides",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "benavides_memorial-que-fray-juan-de-santander-spa_1630.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed Spanish book of the seventeenth century; the archive.org record gives 1630 and the text names the year 1630 in words)"
+        },
+        {
           "work": "Las Casas, Brevissima relacion de la destruycion de las Indias (1552), Cadiz 1821",
           "author": "las-casas",
           "role": "tradition",
@@ -26709,6 +27021,14 @@
           "confidence": "assigned",
           "source_file": "motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914.txt",
           "rights": "Public Domain (published 1914, more than 95 years ago; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Pareja, Confessionario en lengua castellana y timuquana (1613)",
+          "author": "pareja",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the seventeenth century; the archive.org record gives 1613; the year digits are not legible in the OCR)"
         },
         {
           "work": "Sahagun, Historia de la conquista de Mexico (Book XII of the Historia general; Bustamante)",
@@ -42430,12 +42750,60 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Champlain, Les Voyages de la Nouvelle France occidentale (1632)",
+          "author": "champlain",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed French book of the seventeenth century; the archive.org record gives 1632; no year is legible in the OCR, so the year rests on the host record)"
+        },
+        {
+          "work": "Lescarbot, Histoire de la Nouvelle France (1611)",
+          "author": "lescarbot",
+          "role": "context",
+          "confidence": "assigned",
+          "source_file": "lescarbot_histoire-de-la-nouvelle-france-fra_millot1611.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1611)."
+        },
+        {
           "work": "Lettres de Marie de l'Incarnation, tome 1 (Richaudeau, 1876)",
           "author": "marie-de-l-incarnation-quebec",
           "role": "tradition",
           "confidence": "provisional",
           "source_file": "marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt",
           "rights": "Public Domain (pd-us-by-date: published 1876); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Marie de l'Incarnation, Lettres (Paris, 1681)",
+          "author": "marie-de-l-incarnation-quebec",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1681)."
+        },
+        {
+          "work": "Sagard, Le Grand Voyage and Dictionaire de la langue huronne (1632 original)",
+          "author": "sagard-theodat",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1632)."
+        },
+        {
+          "work": "Sagard-Théodat, Histoire du Canada (1636)",
+          "author": "sagard-theodat",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed French book of the seventeenth century; the archive.org record gives 1636; no year is legible on the title page)"
+        },
+        {
+          "work": "Sagard-Théodat, Le Grand Voyage du Pays des Hurons (the Tross reprint of the 1632 book)",
+          "author": "sagard-theodat",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1865); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         }
       ]
     },
