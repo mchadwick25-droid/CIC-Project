@@ -71,6 +71,33 @@ works:
 
     '
   source_file: morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt
+- row_id: andrewes_ninety-six-sermons-v1_lact1841--andrewes-ninety-six-sermons-v1-1841
+  work: Andrewes, Ninety-six Sermons v1 (1841)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's Nativity and Repentance sermons in the Parker edition. It sits on the nearest
+    entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: andrewes_ninety-six-sermons-v1_lact1841.txt
+- row_id: andrewes_preces-privatae-grc-lat_pickering1848--andrewes-preces-privatae-gr-lat-1848
+  work: Andrewes, Preces Privatae Gr/Lat (1848)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Greek and Latin, third edition. It sits on the nearest
+    entry because S-108 is not on the tree. OCR poor in the Greek. Held for S-108.
+  source_file: andrewes_preces-privatae-grc-lat_pickering1848.txt
+- row_id: andrewes_preces-privatae_brightman1903--andrewes-preces-privatae-tr-brightman-1903
+  work: Andrewes, Preces Privatae, tr. Brightman (1903)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Brightman's English translation. It sits on the nearest
+    entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: andrewes_preces-privatae_brightman1903.txt
 - row_id: austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870--kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-1569-1571-2
   work: Kerkeraads-protocollen der Hollandsche Gemeente te Londen, 1569-1571
   author: austin-friars
@@ -450,6 +477,46 @@ works:
 
     '
   source_file: cranmer_miscellaneous-writings-and-letters_cox1846.txt
+- row_id: dodds_pilgrimage-of-grace-1536-1537-v1_1915--dodds-pilgrimage-of-grace-vol-1-1915
+  work: Dodds, Pilgrimage of Grace vol. 1 (1915)
+  author: dodds
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Volume one of Madeleine Hope Dodds and Ruth Dodds on the Pilgrimage of Grace, 1915,
+    a scholarly history. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt
+- row_id: dodds_pilgrimage-of-grace-1536-1537-v2_1915--dodds-pilgrimage-of-grace-vol-2-1915
+  work: Dodds, Pilgrimage of Grace vol. 2 (1915)
+  author: dodds
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Volume two of Madeleine Hope Dodds and Ruth Dodds on the Pilgrimage of Grace, 1915,
+    a scholarly history. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt
+- row_id: donne_devotions-upon-emergent-occasions_sparrow1923--donne-devotions-upon-emergent-occasions-1923
+  work: Donne, Devotions upon Emergent Occasions (1923)
+  author: donne
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Donne's Devotions in the Sparrow edition. It sits on the nearest entry because S-108
+    is not on the tree. OCR good. Held for S-108.
+  source_file: donne_devotions-upon-emergent-occasions_sparrow1923.txt
+- row_id: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890--english-historical-review-vol-5-with-aske-s-narrative-and-examination-1890
+  work: English Historical Review vol. 5, with Aske's narrative and examination (1890)
+  author: english-historical-review
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A whole volume of the English Historical Review for 1890. It holds Robert Aske's narrative
+    of the Pilgrimage of Grace and his examination, edited by Mary Bateson (see the content
+    note in the header for host lines). It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt
 - row_id: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548--erasmus-paraphrase-upon-the-new-testament-english-first-tome
   work: Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)
   author: erasmus
@@ -786,6 +853,15 @@ works:
 
     '
   source_file: latimer_sermons_corrie1844.txt
+- row_id: laud_works-v3-devotions-diary-history-of-troubles_lact1853--laud-works-vol-3-1853
+  work: Laud, Works vol. 3 (1853)
+  author: laud
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Laud's devotions, diary and own account of his trial, in the Parker edition. It sits
+    on the nearest entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt
 - row_id: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768--william-morgan-latin-dedication-of-the-welsh-bible-to
   work: William Morgan, Latin dedication of the Welsh Bible to Elizabeth (1588), in Llewelyn's
     appendix
@@ -961,6 +1037,15 @@ works:
     proclamations and appendix papers of the Settlement church. Read at the Family of Love
     chapters only; the rest placed on window and place.'
   source_file: strype_annals-of-the-reformation-v2-pt2_1824.txt
+- row_id: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847--taylor-rule-and-exercises-of-holy-living-1847
+  work: Taylor, Rule and Exercises of Holy Living (1847)
+  author: taylor-jeremy
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Taylor's Holy Living in the Pickering edition. It sits on the nearest entry because
+    S-108 is not on the tree. OCR fair, long s read as f. Held for S-108.
+  source_file: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt
 - row_id: tyndale_doctrinal-treatises_walter1848--tyndale-s-doctrinal-treatises-a-pathway-into-the-holy-scripture-1525-3
   work: 'Tyndale''s doctrinal treatises: A Pathway into the Holy Scripture (1525-32), The
     Parable of the Wicked Mammon (1527), The Obedience of a Christian Man (1527-8), A Brief
@@ -1095,6 +1180,16 @@ works:
   confidence: provisional
   note: Placed on window and place; the English Reformation thread decides its weight.
   source_file: wilkinson-william_confutation-of-certaine-articles_daye1579.txt
+- row_id: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843--wright-three-chapters-of-letters-on-the-suppression-of-monasteries-1843
+  work: Wright, Three Chapters of Letters on the Suppression of Monasteries (1843)
+  author: wright-thomas
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of the 1530s on the suppression of the monasteries, edited by Thomas Wright
+    for the Camden Society in 1843. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt
 - row_id: zurich-letters_first-series-1558-1579_robinson1842--epistolae-tigurinae-the-latin-originals-of-the-first-series-zurich-let
   work: 'Epistolae Tigurinae: the Latin originals of the first-series Zurich Letters'
   author: zurich-letters

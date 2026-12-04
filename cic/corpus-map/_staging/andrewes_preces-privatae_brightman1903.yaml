@@ -1,0 +1,12 @@
+source_file: andrewes_preces-privatae_brightman1903.txt
+assignments:
+- row_id: andrewes_preces-privatae_brightman1903--andrewes-preces-privatae-tr-brightman-1903
+  work: Andrewes, Preces Privatae, tr. Brightman (1903)
+  author: andrewes
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Brightman's English translation. It sits on the nearest entry
+    because S-108 is not on the tree. OCR good. Held for S-108.

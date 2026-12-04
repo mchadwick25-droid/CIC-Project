@@ -1,0 +1,13 @@
+source_file: roper-william_life-of-sir-thomas-more_singer1822.txt
+assignments:
+- row_id: roper-william_life-of-sir-thomas-more_singer1822--roper-life-of-sir-thomas-more-1822
+  work: Roper, Life of Sir Thomas More (1822)
+  author: roper-william
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Roper's life of More, edited by S. W. Singer in 1822, with notes and an appendix of letters.
+    It sits on the nearest entry, the-tridentine-church, because S-106 is not on the tree. OCR good.
+    Held for S-106.

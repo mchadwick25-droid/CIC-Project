@@ -1,0 +1,13 @@
+source_file: heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt
+assignments:
+- row_id: heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908--heimbucher-orden-und-kongregationen-vol-3-1908
+  work: Heimbucher, Orden und Kongregationen, vol. 3 (1908)
+  author: heimbucher
+  locus: whole file
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: A German handbook of religious orders and congregations, third volume of the second edition.
+    It sits on the nearest entry as context because S-104 is not on the tree. OCR good. Held for
+    S-104.

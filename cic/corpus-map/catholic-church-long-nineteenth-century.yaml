@@ -91,6 +91,33 @@ works:
     in Latin in 1851. The candidate is not yet on the tree: whether this entry carries the
     American bishops'' own legislation is the tree''s question. OCR fair.'
   source_file: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt
+- row_id: bosco_life-of-dominic-savio_salesian-press1915--bosco-life-of-dominic-savio-1915
+  work: Bosco, Life of Dominic Savio (1915)
+  author: bosco
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Don Bosco's life of Dominic Savio in an English translation of 1915. It sits on the
+    nearest entry because S-104 is not on the tree. OCR good. Held for S-104.
+  source_file: bosco_life-of-dominic-savio_salesian-press1915.txt
+- row_id: bosco_storia-ecclesiastica-ad-uso-della-gioventu-ita_oratorio1872--bosco-storia-ecclesiastica-1872
+  work: Bosco, Storia ecclesiastica (1872)
+  author: bosco
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Don Bosco's church history for young readers, in Italian, a Google scan. It sits on
+    the nearest entry because S-104 is not on the tree. OCR fair to good. Held for S-104.
+  source_file: bosco_storia-ecclesiastica-ad-uso-della-gioventu-ita_oratorio1872.txt
+- row_id: bosco_storia-sacra-ita_speirani1847--bosco-storia-sacra-1847
+  work: Bosco, Storia sacra (1847)
+  author: bosco
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Don Bosco's school Bible history in Italian. It sits on the nearest entry because
+    S-104 is not on the tree. OCR good. Held for S-104.
+  source_file: bosco_storia-sacra-ita_speirani1847.txt
 - row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821--butler-additions-to-the-historical-memoirs-vol-iii-1821
   work: Butler, Additions to the Historical Memoirs, vol. III (1821)
   author: butler-charles
@@ -250,6 +277,16 @@ works:
     in 1899; the first period, 1795-1820, begins before 1815 and the rest runs through the
     nineteenth century. Held ahead of S-14 (Catholic Ireland rows).
   source_file: healy-john_maynooth-college-centenary-history_1899.txt
+- row_id: heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908--heimbucher-orden-und-kongregationen-vol-3-1908
+  work: Heimbucher, Orden und Kongregationen, vol. 3 (1908)
+  author: heimbucher
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A German handbook of religious orders and congregations, third volume of the second
+    edition. It sits on the nearest entry as context because S-104 is not on the tree. OCR
+    good. Held for S-104.
+  source_file: heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt
 - row_id: iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851--concordato-of-1851-between-the-holy-see-and-spain-madrid
   work: Concordato of 1851 between the Holy See and Spain (Madrid, 1851)
   author: iglesia-catolica
@@ -588,6 +625,15 @@ works:
     annals within the entry's window. S-13 is not yet on the tree; whether the entry takes
     the text is the tree's question. French. OCR good.
   source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt
+- row_id: villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888--villefranche-vie-de-dom-bosco-1888
+  work: Villefranche, Vie de Dom Bosco (1888)
+  author: villefranche
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A French life of Don Bosco, eighth edition, dated 1888 by its preface. It sits on
+    the nearest entry as context because S-104 is not on the tree. OCR fair. Held for S-104.
+  source_file: villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888.txt
 - row_id: ward-bernard_eve-of-catholic-emancipation-v1_1911--ward-the-eve-of-catholic-emancipation-vol-i-1911
   work: Ward, The Eve of Catholic Emancipation, vol. I (1911)
   author: ward-bernard

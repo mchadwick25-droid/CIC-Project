@@ -1,0 +1,12 @@
+source_file: andrewes_preces-privatae-grc-lat_pickering1848.txt
+assignments:
+- row_id: andrewes_preces-privatae-grc-lat_pickering1848--andrewes-preces-privatae-gr-lat-1848
+  work: Andrewes, Preces Privatae Gr/Lat (1848)
+  author: andrewes
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Greek and Latin, third edition. It sits on the nearest entry
+    because S-108 is not on the tree. OCR poor in the Greek. Held for S-108.

@@ -35,6 +35,26 @@ works:
   note: A Jesuit missionary writes home to his brother about the voyage and the reductions.
     Printed by Muratori thirteen years later; his editing was not checked.
   source_file: muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt
+- row_id: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887--chauchetiere-la-vie-de-la-b-catherine-tegakouita-1887
+  work: Chauchetière, La vie de la B. Catherine Tegakouita (1887)
+  author: chauchetiere
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Jesuit Claude Chauchetière's life of Kateri Tekakwitha in seventeenth-century
+    French, printed in 1887 from the autograph. It sits on the nearest entry society-of-jesus-1650-1814
+    because S-119 is not on the tree. OCR fair. Held for S-119.
+  source_file: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt
+- row_id: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914--cholenec-catherine-tegahkouita-la-sainte-sauvagesse-1914
+  work: Cholenec, Catherine Tegahkouita, la sainte sauvagesse (1914)
+  author: cholenec
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A French abridgment of the Jesuit Pierre Cholenec's Latin life of Kateri Tekakwitha,
+    with his dedication dated 1715. It sits on the nearest entry society-of-jesus-1650-1814
+    because S-119 is not on the tree. OCR good. Held for S-119.
+  source_file: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt
 - row_id: dobrizhoffer_account-of-the-abipones-v1_1822--dobrizhoffer-account-of-the-abipones-v1
   work: 'Dobrizhoffer, An Account of the Abipones, vol. I: the Prefatory Book on the state
     of Paraguay (English, 1822)'

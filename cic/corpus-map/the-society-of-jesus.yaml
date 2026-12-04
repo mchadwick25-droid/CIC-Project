@@ -2142,6 +2142,16 @@ works:
 
     '
   source_file: purchas_hakluytus-posthumus-pilgrimes-v12_1906.txt
+- row_id: ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923--ribadeneira-confessiones-epistolae-t-2-1923
+  work: Ribadeneira, Confessiones, Epistolae, t. 2 (1923)
+  author: ribadeneira
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Ribadeneira's writings on the Armada, among them the soldiers' exhortation and letters
+    of 1588 and 1589. It sits on the nearest entry because S-112 is not on the tree. OCR good.
+    Held for S-112.
+  source_file: ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923.txt
 - row_id: ribadeneira_vita-ignatii-loiolae-lat_1572--vita-ignatii-loiolae-societatis-iesu-fundatoris
   work: Vita Ignatii Loiolae, Societatis Iesu Fundatoris
   author: ribadeneira

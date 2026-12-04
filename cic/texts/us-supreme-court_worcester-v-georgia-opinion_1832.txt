@@ -1,0 +1,2860 @@
+Title: Opinion of the Supreme Court of the United States, at January Term, 1832, delivered by Mr. Chief Justice Marshall, together with the opinion of Mr. Justice McLean, in the case of Samuel A. Worcester, plaintiff in error, versus the State of Georgia, with a statement of the case (title page, host lines 1-37)
+Creator: The Supreme Court of the United States (Chief Justice Marshall's opinion and Justice McLean's opinion, title page, host lines 13-19)
+Publisher: Washington: printed by Gales and Seaton (title page, host lines 40-43)
+Publication Date: 1832 (title page, host line 45)
+Rights: Public Domain (pd-us-by-date: published 1832, read on the title page at host line 45; a court opinion); the archive.org record carries no rights field.
+Source: archive.org item opinionofsupreme00unit (collections: statelibrarypennsylvania, americana), full text from the item's own djvu.txt at https://archive.org/download/opinionofsupreme00unit/opinionofsupreme00unit_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 7); the byte count of the downloaded file equals the size archive.org lists for it.
+Provenance note: The item's own text file is reproduced after this header unaltered. A host line number plus 11 gives this file's line number. Rights basis: public domain by date. No notice against reproduction.
+Content note: The printed Worcester v. Georgia volume: the statement of the case from the record (from host line 69, naming Elizur Butler and Samuel A. Worcester, host lines 129-133, and Worcester as missionary of the American Board, host line 183), the date of Chief Justice Marshall's opinion, 3 March 1832 (host line 349), Justice McLean's opinion (host line 1421), and the treaties and Acts of Congress cited, to host line 2847. OCR fair: long s and stray marks in places.
+
+______________________________________________________________________
+
+OPIIKION  0 
+
+
+OF  THE 
+
+
+'StrPREME  COURT  OF  TUB  UITXTRD  STATES, 
+
+
+AT  JANUARY  TERM,  1832, 
+
+
+DELIVERED  BY  MR.  CHIEF  JUSTICE  MARSHALL 
+
+
+TOGETHER  WITH  THE 
+
+
+OPINION  OF*  MR.  JUSTICE  McLEAN, 
+
+
+Ilf  THE  CASE  OF 
+
+
+SAMUEL  A.  WORCESTER,  Plaintiff  in  Error, 
+
+versus 
+
+THE  STATE  OF  GEORGIA: 
+
+
+Witii  a  statement  of  the  case,  extracted  from  the  Records  of  the  Supreme 
+
+Court  of  the  United  States, 
+
+
+THIHTED  FROM  AUTHENTICATED  COPIES. 
+
+
+WASHINGTON: 
+
+
+PRINTED  BY  GALES  AND  SEATON. 
+
+1832. 
+
+
+•\\\ 
+
+
+I 
+
+
+( 
+
+
+t. 
+
+
+« 
+
+
+>,  <r- 
+
+
+i 
+
+
+OPINION,  &c. 
+
+
+Samuel  A.  Worcester,  Plaintiff  in  Error ^ 
+
+vs. 
+
+The  State  of  Georgia. 
+
+A  writ  of  error  was  issued  from  the  Supreme  Court  of  the  United  States, 
+directed  to  ‘‘the  honorable  the  Judges  of  the  Superior  Court  for  the  County 
+of  Gwinnett,^in  the  State  of  Georgia,”  commanding  them  to  “  send  to  the  said 
+Supreme  Court  of  the  United  States,  the  record  and  proceedings  in  the  said 
+Superior  Court  of  the  County  of  Gwinnett,  between  the  State  of  Georma, 
+Plaintiff,  and  Samuel  A.  Worcester,  Defendant,  on  an  indictment  in  that 
+Court.” 
+
+This  writ  of  error  was  returnable  on  the  second  Monday  of  January,  1832, 
+and  was  attested  by  the  Honorable  Henry  Baldwin,  one  of  the  Associate 
+Justices  of  the  Supreme  Court  of  the  United  States. 
+
+A  citation  was  issued,  directed  to  “  the  State  of  Georgia,”  dated  October 
+27,  1831,  and  signed  by  the  Honorable  Henry  Baldwin,  by  which  the  said 
+State  was  cited  to  show  cause  why  the  error  in  the  judgment  against  Samuel 
+A.  Worcester,  in  the  writ  of  error  mentioned,  if  there  was  any  error,  should 
+not  be  arrested,  and  why  speedy  justice  should  not  be  done  to  the  parties  in 
+that  behalf. 
+
+The  citation  was  served  on  his  Excellency  Wilson  Lumpkin,  Governor  of 
+the  State  of  Georgia,  on  the  24th  November,  1831,  and  on  Charles  J.  Jen¬ 
+kins,  Esq.  Attorney  General  of  the  said  State,  on  the  22d  November,  1831. 
+
+The  writ  of  error  was  returned  to  the  Supreme  Court  of  the  United  States, 
+with  the  record  of  the  proceedings  in  the  Court  for  the  County  of  Gwinnett 
+annexed  thereto,  and  with  the  following  certificate,  under  the  seal  of  the  Court: 
+
+Georgia,  Gwinnett  County.,  ss. 
+
+I,  John  G.  Park,  Clerk  of  the  Superior  Court  for  the  County  of  Gwinnett, 
+and  State  aforesaid,  do  certify  that  the  annexed  and  foregoing  is  a  full  and 
+complete  exemplification  ot  the  proceedings  and  judgment  had  in  said  Court, 
+against  Samuel  A.  Worcester,  one  of  the  Defendants  in  the  case  therein  men¬ 
+tioned  as  of  record  in  the  said  Superior  Court. 
+
+Given  under  my  hand,  and  the  seal  of  the  Court,  this  28th  day  of  Novem¬ 
+ber,  1831. 
+
+JOHN  G.  PARK,  Clerk. 
+
+The  following  is  a  copy  of  the  Record: 
+
+“  Georgia,  Gwinnett  county: 
+
+The  grand  jurors,  sworn,  chosen,  and  selected  for  the  county  of  Gwinnett, 
+to  wit:  John  S.  Wilson,  Isaac  Gilbert,  James  Wells,  Jr.,  Benjamin  S.  Smith, 
+James  W.  Moore,  Robert  Craig,  John  M.  Thompson,  Hamilton  Garmany, 
+Amos  Wellborn,  William  Green,  Buckner  Harris,  William  Rakestraw, 
+Jones  Douglass,  Wiley  Brogdon,  B.  F.  Johnson,  Wilson  Strickland,  Richard 
+J.  Watts,  and  John  White — 
+
+In  the  name  and  behalf  of  the  citizens  of  Georgia,  charge  and  accuse  Elizur 
+Butler,  Samuel  A.  Worcester,  James  Trott,  Samuel  Mays,  Surry  Eaton, 
+Austin  Copeland,  and  Edward  D.  Losure,  white  persons  of  said  county,  with 
+the  offence  of  ‘  residing  within  the  limits  of  the  Cherokee  nation,  without  a 
+licence:’  Fqji^hat  the  said  Elizur  Butler,  Samuel  A.  Worcester,  James 
+Trott,  Samum  Mays,  Surry  Eaton,  Austin  Copeland,  and  Edward  D.  Losure, 
+white  persons  as  aforesaid,  on  tlie  fifteenth  day  of  July,  eighteen  hundred  and 
+thirty  one,  did  reside  in  that  part  of  the  Cherokee  nation  attached  by  the  laws 
+of  said  State  to  the  said  county,  and  in  the  county  aforesaid,  without  a  li¬ 
+cence  or  permit  from  his  Excellency  the  Governor  of  said  State,  or  from  any 
+
+
+4 
+
+
+agent  authorized  bv  his  Excellency  the  Governor  aforesaid  to  grant  such  per¬ 
+mit  or  licence,  and  without  having  taken  the  oath  to  support  and  defend  the 
+constitution  and  laws  of  the  State  of  Georgia,  and  uprightly  to  demean  them¬ 
+selves  as  citizens  thereof,  contrary  to  the  laws  of  said  State,  the  good  order, 
+peace,  and  dignity,  thereof. 
+
+TURNER  H.  TRIPPE,  Sol.  GenH. 
+
+JNO.  W.  A.  SANFORD,  ProsV. 
+
+September^  1831. 
+
+True  bill: — John  S.  Wilson,  Foreman. 
+
+
+Witnesses  Sworn. — ^John  W.  A.  Sanford, Charles H.  Nelson,  Moses  Cant¬ 
+rell,  William  Wood,  Jacob  R.  Brooks,  Jno.  F.  Cox,  William  Tippins, Hub¬ 
+bard  Barker. 
+
+GWINNETT  SUPERIOR  COURT,  September  Term,  1831. 
+
+State  of  Georgia, 
+
+vs.  (  Indictment  for  a  mis- 
+
+Samuel  A.  Worcester,  Elizur  Butler,  and  /  demeanor^ 
+
+OTHERS.  J 
+
+And  the  said  Samuel  A.  Worcester,  in  his  own  proper  person,  comes  and 
+says,  that  this  Court  ought  not  to  take  further  cognizance  of  the  action  and 
+prosecution  aforesaid,  because,  he  says,  that,  on  the  15th  day  of  July,  in  the 
+year  1831,  he  was,  and  still  is,  a  resident  in  the  Cherokee  nation^  and  that 
+the  said  supposed  crime,  or  crimes,  and  each  of  them,  were  committed,  if 
+committed  at  all,  at  the  town  of  New  Echota,  in  the  said  Cherokee  nation, 
+out  of  the  jurisdiction  of  this  court,  and  notin  the  county  Gwinnett,  or 
+elsewhere  within  the  jurisdiction  of  this  Court.  And  this  defendant  saith,  that 
+he  is  a  citizen  of  the  State  of  Vermont,  one  of  the  United  States  of  America, 
+and  that  he  entered  the  aforesaid  Cherokee  nation  in  the  capacity  of  a  duly 
+authorized  missionary  of  the  American  Board  of  Commissioners  for  Foreign 
+Missions,  under  the  authority  of  the  President  of  the  United  States,  and  has 
+not  since  been  required  by  him  to  leave  it:  that  he  was,  at  the  time  of  his  ar¬ 
+rest,  engaged  in  preaching  the  Gospel  to  the  Cherokee  Indians,  and  in  trans¬ 
+lating  the  sacred  Scriptures  into  their  language,  with  the  permission  and 
+approval  of  the  said  Cherokee  nation,  and  in  accordance  with  the  humane 
+policy  of  the  Government  of  the  United  States,  for  the  civilization  and  im¬ 
+provement  of  the  Indians;  and  that  his  residence  there,  for  this  purpose,  is 
+the  residence  charged  in  the  aforesaid  indictment:  and  this  defendant  further 
+saith,  that  this  prosecution  the  State  of  Georgia  ought  not  to  have  or  main¬ 
+tain,  because,  he  saith,  that  several  treaties  have,  from  time  to  time,  been 
+entered  into  between  the  United  States  and  the  Cherokee  nation  of  Indians, 
+to  wit:  at  Hopewell,  on  the  28th  day  of  November,  1785;  at  Holston,  on  the 
+2d  day  of  July,  1791;  at  Philadelphia,  on  the  26th  day  of  June,  1794;  at 
+Tellico,  on  the  2d  day  of  October,  1798;  at  Tellico,  on  the  24th  day  of  Octo¬ 
+ber,  1804;  at  Tellico,  on  the  25th  day  of  October,  1805;  at  Tellico,  on  the 
+27th  day  of  October,  1805;  at  Washington  City,  on  the  7th  day  of  January, 
+1805;  at  Washington  City,  on  the22d  day  of  March,  1816;  at  the  Chickasaw 
+Council  House,  on  the  14th  day  of  September,  1816;  at  the  Cherokee  Agen¬ 
+cy,  on  the  8th  day  of  July,  1817,  and  at  Washington  City,  on  the  27th  day 
+of  February,  1819:  all  which  treaties  have  been  duly  ratified  by  the  Senate  of 
+the  United  States  of  America;  and,  by  which  treaties,  the  United  States  of 
+America  acknowledge  the  said  Cherokee  nation  to  be  a  sovereign  nation,  au¬ 
+thorized  to  govern  themselves,  and  all  persons  who  have  settled  within  their 
+territory,  free  from  any  right  of  legislative  interference  by  the  several  States 
+composing  the  United  States  of  America,  in  reference  to  acts  done  within  their 
+own  territory;  and,  by  which  treaties,  the  whole  of  the  territory  now  occu¬ 
+pied  by  the  Cherokee  nation,  on  the  East  of  the  Mississippi,  has  been  so¬ 
+lemnly  guarantied  to  them;  all  of  which  treaties  are  existing  treaties  at  this 
+day,  and  in  full  force.  By  these  treaties,  and  particularly  by  the  treaties 
+of  Hopewell  and  Holston,  the  aforesaid  territory  is  acknowledged  to  lie 
+without  the  jurisdiction  of  the  several  States  composing  the  Union  of  the 
+
+
+i 
+
+United  States^  and,  it  is  thereby  specially  stipulated,  that  the  citizens  of  the 
+United  States  shall  not  enter  the  aforesaid  territory,  even  on  a  visit,  without 
+a  passport  from  tlie  governor  of  a  State,  or  from  some  one  duly  authorized 
+thereto,  by  the  President  of  the  United  States:  all  of  \vhich  will  more  fully 
+and  at  large  appear,  by  reference  to  the  aforesaid  treaties.  And  this  defen¬ 
+dant  saith,  that  the  several  acts  charged  in  the  bill  of  indictment,  were  done, 
+or  omitted  to  be  done,  if  at  all,  within  the  said  territory  so  recognized  as  be¬ 
+longing  to  the  said  nation,  and  so,  as  aforesaid,  held  by  them,  under  the 
+guaranty  of  the  United  States:  that,  for  those  acts,  the  defendant  is  not  amen¬ 
+able  to  the  laws  of  Georgia,  nor  to  the  jurisdiction  of  the  courts  of  the  said 
+State;  and  that  the  laws  of  the  State  of  Georgia,  which  profess  to  add  the  said 
+territory  to  the  several  adjacent  counties  of  the  said  State,  and  to  extend  the 
+laws  of  Georgia  over  the  said  territory,  and  persons  inhabiting  the  same;  and, 
+in  particular,  the  act  on  which  this  indictment  us.  this  defendant  is  grounded, 
+to  wit:  “  An  act  entitled  an  act  to  prevent  the  exercise  of  assumed  and  arbi¬ 
+trary  power,  by  all  persons,  under  pretext  of  authority  from  the  Cherokee  In¬ 
+dians,  and  their  laws,  and  to  prevent  white  persons  from  residing  within  that 
+part  of  the  chartered  limits  of  Georgia,  occupied  by  the  Cherokee  Indians, 
+and  to  provide  a  guard  for  the  protection  of  the  gold  mines,  and  to  enforce  the 
+laws  of  the  State  within  the  aforesaid  territory,”  are  repugnant  to  the  afore¬ 
+said  treaties;  which,  according  to  the  constitution  of  the  United  States,  com¬ 
+pose  apart  of  the  supreme  law  of  the  land;  and  that  tliese  laws  of  Georgia  are, 
+therefore,  unconstitutional,  void,  and  of  no  effect:  that  the  said  laws  ot  Geor¬ 
+gia  are  also  unconstitutional  and  void,  because  they  impair  the  obligation  of 
+tiie  various  contracts  formed  by  and  between  the  aforesaid  Cherokee  nation 
+and  the  said  United  States  ojf  America,  as  above  recited:  also,  that  the  said 
+laws  of  Georgia  are  unconstitutional  and  void,  because  they  interfere  with, 
+and  attempt  to  regulate  and  control,  the  intercourse  with  the  said  Cherokee 
+nation,  which,  by  the  said  constitution,  belongs  exclusively  to  the  Congress 
+of  the  United  States;  and  because  the  said  laws  are  repugnant  to  the  statute 
+
+ot  the  United  States,  passed  on  the - day  of  March,  1802,  entitled  “An  act 
+
+to  regulate  trade  and  intercourse  with  the  Indian  tribes,  and  to  preserve  peace 
+on  the  frontiers:”  and  that,  therefore,  this  Court  has  no  jurisdiction  to  cause 
+this  defendant  to  make  further  or  other  answer  to  the  said  bill  of  indictment, 
+or  further  to  try  and  punish  this  defendant  for  the  said  supposed  offence  or  of¬ 
+fences  alleged  in  the  bill  of  indictment,  or  any  of  them:  And,  therefore,  this 
+defendant  prays  judgment  whether  he  shall  be  held  bound  to  answer  further 
+to  said  indictment  ? 
+
+
+Georgia,  Gwinnett  county: 
+
+Personally  appeared  in  open  court,  Samuel  A.  Worcester,  and,  being 
+sworn,  saith,  that  the  several  matters  and  things  contained  in  the  above  and 
+foregoing-  plea,  are  true  in  substance  and  in  fact. 
+
+Sworn  to,  and  subscribed  in  open  court,  this  15th  Septembers  1831. 
+
+SAMUEL  A.  WORCESTER. 
+
+JOHN  G.  PARK,  Clerk, 
+
+September  Term^  1831. 
+
+Pleas  to  the  jurisdiction,  &c.  overruled  by  the  court. 
+
+Arraigned,  and  pled  not  guilty. 
+
+Copy  bill,  and  list  of  witnesses,  waived. 
+
+T.  H.  TRIPPE,  Sol  Gen. 
+
+Jury  sworn  and  empannelled. 
+
+1.  J^mes  H.  Giireath^  2.  Benjamin  Towers,  3.  Joseph _Bolton, 
+
+5.  John  Moffett, 
+
+8.  Thomas  Burge, 
+
+11.  Matthew  Brown, 
+
+Verdict. 
+
+We,  the  jury,  find  the  defendants  guilty. 
+
+JAMES  II.  GILREATH,  Foreman. 
+
+September  1 5th,  1831. 
+
+
+4.  Thomas  Weems, 
+7.  John  L.  Tippens, 
+10.  Wm.  W.  Downs, 
+
+
+6.  Wade  Peavy, 
+
+9.  Eli  Elkins, 
+
+12,  Geo.  R.  Edwards. 
+
+
+The  State, 
+
+vs. 
+
+B.  F.  Thompson,  and  others. 
+
+
+Sentence. 
+
+Indictment  for  residing  in  the  Cherokee  na¬ 
+tion  without  license:  Verdict.,  “  Guilty-^^ 
+
+
+The  State, 
+
+vs.  Indictment  for  residing  in  the  Cherokee  na- 
+
+Elizur  Butler,  Samuel  A.  [  tion  without  license.  Verdict,*^  Guilty. 
+
+Worcester,  and  others.  J 
+
+The  defendants,  in  both  of  the  above  cases,  shall  be  kept  in  close  custody,  by 
+the  sheriff  of  this  county,  until  they  can  be  transported  to  the  penitentiary  of 
+this  State,  and  the  keeper  thereof  is  hereby  directed  to  receive  them,  and 
+each  of  them,  into  his  custody,  and  keep  them,  and  each  of  them,  at  hard 
+labor  in  said  penitentiary,  for  and  during  the  term  of  four  years.” 
+
+
+The  case  of  Elizur  Butler,  Plaintiff  in  Error,  versus  the  State  of  Georgia, 
+was  brought  before  the  Supreme  Court  in  the  same  manner. 
+
+Both  cases  came  on  for  argument  on  the  20th  of  February,  1832,  and  they 
+were  argued  by  Mr.  Sergeant  and  Mr.  Wirt,  for  the  Plaintiffs  in  Error.  There 
+was  no  appearance  for  the  State  of  Georgia. 
+
+On  the  3d  day  of  March,  1832,  Mr.  Chief  Justice  Marshall  delivered  the 
+opinion  of  the  Court. 
+
+
+Samuel  A.  W orcester, 
+vs. 
+
+The  State  of  Georgia. 
+
+
+Opinion  of  the  Supreme  Coart  of  the  United  States,  delirered  by 
+Mr.  chief  Justice  Marshall,  at  January  Tei-sn,  1832. 
+
+
+This  cause,  in  every  point  of  view  in  which  it  can  be  placed,  is  of  the  deep¬ 
+est  interest. 
+
+The  defendant  is  a  State,  a  member  of  the  Union,  which  has  exercised  the 
+powers  of  government  over  a  People  who  deny  its  jurisdiction,  and  are  un¬ 
+der  the  protection  of  the  United  States. 
+
+The  plaintiff  is  a  citizen  of  the  State  of  Vermont,  condemned  to  hard  labor 
+for  four  years  in  the  penitentiary  of  Georgia,  under  color  of  an  act  which  he 
+alleges  to  be  repugnant  to  the  constitution,  laws,  and  treaties,  of  the  United 
+States. 
+
+The  legislative  power  of  a  State,  the  controlling  power  of  the  constitution 
+and  laws  of  the  United  States,  the  rights,  if  they  have  any,  the  political  ex¬ 
+istence  of  a  once  numerous  and  powerful  People,  the  personal  liberty  of  a 
+citizen,  are  all  involved  in  the  subject  now  to  be  considered. 
+
+It  behooves  this  Court,  in  every  case,  more  especially  in  this,  to  examine 
+into  its  jurisdiction  with  scrutinizing  eyes,  before  it  proceeds  to  the  exercise 
+of  a  power  which  is  controverted. 
+
+The  first  step  in  the  performance  of  this  duty  is  the  inquiry  whether  the 
+record  is  properly  before  the  Court. 
+
+It  is  certified  by  the  clerk  of  the  Court  which  pronounced  the  judgment  of 
+condemnation  under  which  the  plaintiff  in  error  is  imprisoned,  and  is  also 
+authenticated  by  the  seal  of  the  Court.  It  is  returned  with,  and  annexed  to, 
+a  writ  of  error  issued  in  regular  form,  the  citation  being  signed  by  one  of  the 
+Associate  Justices  of  the  Supreme  Court,  and  served  on  the  Governor  and 
+Attorney  General  of  the  State  more  than  thirty  days  before  the  commence¬ 
+ment  of  the  term  to  which  the  writ  of  error  was  returnable. 
+
+The  Judicial  act,*  so  far  as  it  prescribes  the ’mode  of  proceeding,  appears  to 
+have  been  literally  pursued. 
+
+In  February,  1797,  a  rulef  was  made  on  this  subject,  in  the  following 
+words:  It  is  ordered  by  the  Court,  that  the  clerk  of  the  Court  to  which  any 
+writ  of  error  shall  be  directed,  may  make  return  of  the  same  by  transmitting 
+a  true  copy  of  the  record,  and  of  all  proceedings  in  the  same,  under  his  hand 
+and  the  seal  of  the  Court.” 
+
+
+*  Judicial  act,  sec.  22,  25,  v.  2.  pp.  64,  65. 
+
+
+t  6  Wh.  Rules. 
+
+
+7 
+
+This  has  been  done.  But  the  signature  of  die  Judge  has  not  been  added  to 
+tbat  of  the  Clerk.  The  law  does  not  require  it.  The  rule  does  not  require  it. 
+
+In  the  case  of  Martin  vs.  Hunter’s  lessee,  *  an  exception  was  taken  to  the 
+re  turn  of  the  refusal  of  the  State  Court  to  enter  a  prior  judgment  of  reversal  bv 
+this  Court,  because  it  was  not  made  b}^  the  Judge  of  the  State  Court  to  which 
+the  writ  was  directed;  but  the  exception  was  overruled,  and  the  return  was 
+held  sufficient.  In  Buel  vs.  Van  Ness,t  also  a  writ  of  error  to  a  State  Court, 
+the  record  was  authenticated  in  the  same  manner.  No  exception  was  taken 
+to  it.  These  were  civil  cases.  But  it  has  been  truly  said  at  the  bar,  that,  in 
+regard  to  this  process,  the  law  makes  no  distinction  between  a  criminal  and 
+civil  case.  The  same  return  is  required  in  both.  If  the  sanction  of  the  Court 
+could  be  necessary  for  the  establishment  of  this  position,  it  has  been  silently 
+given. 
+
+McCulloch  vs.  the  State  of  Maryland,:!:  was  a  qui  tain  action,  brought  to  re¬ 
+cover  a  penalty,  and  the  record  was  authenticated  by  the  seal  of  tlie  Court 
+and  the  signature  of  the  Clerk,  without  that  of  a  Judge.  Brown  et  al.  vs.  the 
+State  of  Maryland,  was  an  indictment  for  a  fine  and  forfeiture.  The  record 
+in  this  case,  too,  was  authenticate‘1  by  the  seal  of  the  Court  and  the  certificate 
+of  the  Clerk.  The  practice  is  both  ways. 
+
+The  record,  then,  according  to  the  Judiciary  act,  and  the  rule  and  the  prac¬ 
+tice  of  tlie  Court,  is  regularly  before  us.  The  more  important  inquiry  is, 
+does  it  exhibit  a  case  cognizable  by  this  tribunal? 
+
+The  indictment  charges ithe  plaintiff  in  error,  and  others,  being  white  per¬ 
+sons,  with  the  offence  of  “  residing  within  the  limits  of  the  Cherokee  nation 
+without  a  licence,”  and  “  without  having  taken  the  oath  to  support  and  de¬ 
+fend  the  constitution  and  laws  of  the  State  of  Georgia.” 
+
+The  defendant  in  the  State  Court  appeared  in  proper  person,  and  filed  the 
+following  plea: 
+
+“  And  the  said  Samuel  A.  Worcester,  in  his  own  proper  person,  comes  and 
+says,  that  this  court  ought  not  to  take  further  cognizance  of  the  action  and 
+prosecution  aforesaid,  because,  he  says,  that,  on  the  15th  day  of  July,  in  the 
+year  1831,  he  was,  and  still  is,  a  resident  in  the  Cherokee  nation;  and  that 
+the  said  supposed  crime  or  crimes,  and  each  of  them,  were  committed,  if 
+committed  at  all,  at  tlie  town  of  New  Echota,  in  the  said  Cherokee  nation, 
+out  of  the  jurisdiction  of  this  court,  and  not  in  the  county  Gwinnnett,  or  else¬ 
+where  within  the  jurisdiction  of  this  court:  And  this  defendant  saith,  that  he 
+is  a  citizen  of  the  State  of  Vermont,  one  of  the  United  States  of  America, 
+and  that  he  entered  the  aforesaid  Cherokee  nation  in  the  capacity  of  a  duly 
+authorized  missionary  of  the  American  Board  of  Commissioners  for  Foreign 
+Missions,  under  the  authority  of  the  President  of  the  United  States,  and  has 
+not  since  been  required  by  him  to  leave  it:  that  he  was,  at  the  time  of  his  ar¬ 
+rest,  engaged  in  preaching  the  Gospel  to  the  Cherokee  Indians,  and  in  trans¬ 
+lating  the  sacred  Scriptures  into  their  language,  with  the  permission  and  ap¬ 
+proval  of  the  said  Cherokee  nation,  and  in  accordance  with  the  humane  policy 
+of  the  Government  of  the  United  States  for  the  civilization  and  improvement 
+of  the  Indians;  and  that  his  residence  there,  for  this  purpose,  is  the  residence 
+charged  in  the  aforesaid  indictment:  and  this  defendant  further  saith,  that 
+tliis  prosecution  the  State  of  Georgia  ought  not  to  have  or  maintain,  because, 
+he  saith,  that  several  treaties  have,  from  time  to  time,  been  entered  into  be¬ 
+tween  the  United  States  and  the  Cherokee  nation  of  Indians,  to  wit:  at  Hope- 
+well,  on  the  28th  day  of  November,  1785;  at  Holston,  on  the  2d  day  of  July, 
+1791;  at  Philadelphia,  on  the  26th  day  of  June,  1794;  at  Tellico,  on  the  2d 
+day  of  October,  1798;  at  Tellico,  on  the  24th  day  of  October,  1804;  at  Telli¬ 
+co,  on  the  25th  day  of  October,  1805;  at  Tellico,  on  the  27th  day  of  October, 
+1805;  at  Washington  city,  on  the  7th  day  of  January,  1805;  at  Washington 
+city,  on  the  22d  day  of  March,  1816;  at  tne  Chickasaw  Council  House,  on  the 
+14th  day  of  September,  1816;  at  the  Cherokee  Agency,  on  the  8th  day  of  July, 
+I8I75  and  at  Washington  city,  on  the  27th  day  of  February,  1819:  all  which 
+treaties  have  been  duly  ratified  by  the  Senate  of  the  United  States  of  Ame- 
+
+
+♦  1st  Wh.  304,  361. 
+
+
+fSth  Wh.  313. 
+
+
+nth  Wh.  316. 
+
+
+lica;  and,  by  which  treaties,  the  United  States  of  America  acknowledge  the 
+said  Cherokee  nation  to  be  a  sovereign  nation,  authorized  to  govern  them*- 
+selves,  and  all  persons  who  have  settled  within  their  territory,  tree  from  any 
+right  of  legislative  interference  by  the  several  States  composing  the  United 
+States  of  America,  in  reference  to  acts  done  within  their  own  territory;  and, 
+by  which  treaties,  the  whole  of  the  territory  now  occupied  by  the  Cherokee 
+nation,  on  the  east  of  the  Mississippi,  has  been  solemnly  guarantied  to  them; 
+all  of  which  treaties  are  existing  treaties  at  this  day,  and  in  full  force.  By 
+these  treaties,  and  particularly  by  the  treaties  of  Hopewell  and  Holston,  the 
+aforesaid  territory  is  acknowledged  to  lie  without  the  jurisdiction  of  the  seve¬ 
+ral  States  composing  the  Union  of  the  United  States;  and,  it  is  thereby  spe¬ 
+cially  stipulated,  that  the  citizens  of  the  United  States  shall  not  enter  the 
+aforesaid  territory,  even  on  a  visit,  without  a  passport  from  the  governor  of  a 
+State,  or  from  some  one  duly  authorized  thereto,  by  the  President  of  the 
+United  States:  all  of  which  will  more  fully  and  at  large  appear,  by  reference 
+to  the  aforesaid  treaties.  And  this  defendant  saith,  that  the  several  acts 
+charged  in  the  bill  of  indictment,  were  done,  or  omitted  to  be  done,  if  at  all, 
+within  the  said  territory  so  recognized  as  belonging  to  the  said  nation,  and  so, 
+as  aforesaid,  held  by  them,  under  the  guaranty  of  the  United  States:  that,  tor 
+those  acts,  the  defendant  is  not  amenable  to  the  laws  .of  Georgia,  nor  to  the 
+jurisdiction  of  the  courts  of  the  said  State;  and  that  the  laws  of  the  State  of 
+Georgia,  which  profess  to  add  the  said  territoiy  to  the  several  adjacent  coun¬ 
+ties  of  the  said  State,  and  to  extend  the  laws  or  Georgia  over  the  said  territory, 
+arid  persons  inhabiting  the  same;  and.  in  particular,  the  act  on  which  this  in¬ 
+dictment  vs.  this  defendant  is  grounded,  to  wit:  “  An  act  entitled  an  act  to 
+prevent  the  exercise  of  assumed  and  arbitrary  power,  by  all  persons,  under 
+pretext  of  authority  from  the  Cherokee  Indians,  and  their  laws,  and  to  pre¬ 
+vent  white  persons  from  residing  within  that  part  of  the  chartered  limits  of 
+Georgia,  occupied  by  the  Cherokee  Indians,  and  to  provide  a  guard  for  the 
+protection  of  the  gold  mines,  and  to  enforce  the  laws  of  the  State  within  the 
+aforesaid  territory,”  are  repugnant  to  the  aforesaid  treaties;  which,  according 
+to  the  crinstitution  of  the  United  States,  compose  a  part  of  the  supreme  law 
+of  the  land;  and  that  these  laws  of  Georgia  are,  therefore,  unconstitutional, 
+void,  and  of  no  effect;  that  the  said  laws  of  Georgia  are  also  unconstitutional 
+and  void,  because  they  impair  the  obligation  of  the  various  contracts  formed 
+by  and  between  the  aforesaid  Cherokee  nation  and  the  said  United  States  of 
+America,  as  above  recited:  also,  that  the  said  laws  of  Georgia  are  unconsti¬ 
+tutional  and  void,  because  they  interfere  with,  and  attempt  to  regulate  and 
+control  the  intercourse  with  the  said  Cherokee  nation,  which,  by  the  said  con¬ 
+stitution,  belongs  exclusively  to  the  Congress  of  the  United  States;  and  be¬ 
+cause  the  said  laws  are  repugnant  to  the  statute  of  the  United  States,  passed 
+on  the - day  of  March,  1802,  entitled  “  An  act  to  regulate  trade  and  inter¬ 
+
+course  with  the  Indian  tribes,  and  to  preserve  peace  on  the  frontiers:”  and 
+that,  therefore,  this  Court  has  no  jurisdiction  to  cause  this  defendant  to  make 
+further  or  other  answer  to  the  said  bill  of  indictment,  or  further  to  try  and 
+punish  this  defendant  for  the  said  supposed  offence  or  offences  alleged  in  the 
+bill  of  indictment,  or  any  of  them:  And,  therefore,  this  defendant  prays  judg¬ 
+ment  whether  he  shall  be  held  bound  to  answer  further  to  said  indictment.” 
+
+This  plea  was  overruled  by  the  Court.  And  the  prisoner,  being  arraigned, 
+pleaded  not  guilty.  The  jury  found  a  verdict  against  him,  and  the  Court 
+sentenced  him  to  hard  labor,  in  the  penitentiary,  for  the  term  of  four  years. 
+
+By  overruling  this  plea,  the  Court  decided  that  the  matter  it  contained  was 
+not  a  bar  to  the  action.  The  plea,  therefore,  must  be  examined,  for  the  pur¬ 
+pose  of  determining  whether  it  makes  a  case  which  brings  the  party  within 
+the  provisions  of  the  25th  section  of  the  “Act  to  establish  the  judicial  courts 
+of  the  United  States.” 
+
+The  plea  avers  that  the  residence,  charged  in  the  indictment,  was  under 
+the  authority  of  the  President  of  the  United  States,  and  with  the  permission 
+and  approval  of  the  Cherokee  nation.  That  the  treaties,  subsisting  between 
+the  United  States  and  the  Cherokees,  acknowledge  their  right  as  a  sovereign 
+nation  to  govern  themselves  and  all  persons  who  have  settled  within  their 
+territory,  free  from  any  right  of  legislative  interference  by  the  several 
+
+
+9 
+
+States  composing  the  United  States  of  America.  That  the  act  under  which 
+the  prosecution  was  instituted  is  repugnant  to  the  said  treaties,  and  is,  there¬ 
+fore,  unconstitutfenqil  and  void.  That  the  said  act  is,  also,  unconstitutional  j 
+because  it  in^erf^es  with,  and  attempts  to  regulate  and  control,  the  intercourse 
+with  the  CheVqJkee  nation,  which  belongs,  exclusively,  to  Congress;  and,  be¬ 
+cause,  also,  it  is  repugnant  to  the  statute  of  the  United  States,  entitled  “  An 
+act  to  regulate  trade  and  intercourse  with  the  Indian  tribes,  and  to  preserve 
+peace  on  the  frontiers.” 
+
+Let  the  averments  of  this  plea  be  compared  with  the  25th  section  of  the 
+Judicial  act. 
+
+That  section  enumerates  the  cases  in  which  the  final  judgment  or  decree 
+of  a  State  Court  may  be  revised  in  the  Supreme  Court  of  the  United  States. 
+These  are,  ‘‘  where  is  drawn  in  question  the  validity  of  a  treaty,  or  statute  of, 
+or  an  authority  exercised  under,  the  United  States,  and  the  decision  is  against 
+their  validity;  or  where  is  drawn  in  question  the  validity  of  a  statute  of,  or  an 
+authority  exercised  under,  any  State,  on  the  ground  of  their  being  repugnant  to 
+the  constitution,  treaties,  or  laws,  of  the  United  States,  and  the  decision  is  in 
+favor  of  such  their  validity;  or  where  is  drawn  in  question  the  construction  of 
+any  clause  of  the  constitution,  or  of  a  treaty,  or  statute  of,  or  commission  held 
+under,  the  United  States,  and  the  decision  is  against  the  title,  right,  privilege, 
+or  exemption,  specially  set  up  or  claimed  by  either  party,  under  such 
+clause  ot  the  said  constitution,  treaty,  statute,  or  commission.” 
+
+The  indictment  and  plea,  in  this  case,  draw  in  q^uestion,  we  think,  the  va¬ 
+lidity  of  the  treaties  made  by  the  United  States  witti  the  Cherokee  Indians:  if 
+not  so,  their  construction  is  certainly  drawn  in  question;  and  the  decision  has 
+been,  if  not  against  their  validity,  “  against  the  right,  privilege,  or  exemption, 
+specially  set  up  and  claimed  under  them.”  They  also  draw  into  question  the 
+validity  of  a  statute  of  the  State  of  Georgia,  “  on  the  ground  of  its  being  re¬ 
+pugnant  to  the  constitution,  treaties,  and  laws,  of  the  United  States,  and  the 
+decision  is  in  favor  of  its  validity.” 
+
+It  is,  then,  we  think,  too  clear  for  controversy,  that  the  act  of  Congress,  by 
+which  this  court  is  constituted,  has  given  it  the  power,  and,  of  course,  im¬ 
+posed  on  it  the  duty,  of  exercising  jurisdiction  in  this  case.  This  duty,  how¬ 
+ever  unpleasant,  cannot  be  avoided.  Those  who  fill  the  Judicial  Department 
+have  no  discretion  in  selecting  the  subjects  to  be  brought  before  them.  We 
+must  examine  the  defence  set  up  in  this  plea.  We  must  inquire  and  decide 
+whether  the  act  of  the  Legislature  of  Georgia,  under  which  the  plaintiff  in 
+error  has  been  prosecuted  and  condemned,  be  consistent  with,  or  repugnant 
+'to,  the  constitution,  laws,  and  treaties,  of  the  United  States. 
+
+It  has  been  said  at  the  bar,  that  the  acts  of  the  Legislature  of  Georgia  seize 
+on  the  whole  Cherokee  country,  parcel  it  out  among  the  neighboring  counties 
+of  the  State,  extend  her  code  over  the  whole  country,  abolish  its  institutions 
+and  its  laws,  and  annihilate  its  political  existence. 
+
+If  this  be  the  general  effect  of  the  system,  let  us  inquire  into  the  effect  of 
+the  particular  statute  and  section  on  which  the  indictment  is  founded. 
+
+It  enacts  that  “  all  white  persons,  residing  within  the  limits  of  the  Cherokee 
+nation  on  the  first  day  of  March  next,  or  at  any  time  thereafter,  without  a 
+licence  or  permit  from  his  Excellency,  the  Governor,  or  from  such  agent  as  his 
+Excellency  the  Governor  shall  authorize  to  grant  such  permit  or  licence,  and 
+who  shall  not  have  taken  the  oath  hereinafter  required,  shall  be  guilty  of  a 
+high  misdemeanor,  and,  upon  conviction  thereof,  shall  be  punished  by  con¬ 
+finement  to  the  penitentiary,  at  hard  labor,  for  a  term  not  less  than  four 
+years.” 
+
+The  11th  section  authorizes  the  Governor,  “should  he  deem  it  necessary 
+for  the  protection  of  the  mines,  or  the  enforcement  of  the  laws  in  force  within 
+the  Cherokee  Nation,  to  raise  and  organize  a  guard,”  &c. 
+
+The  13th  section  enacts,  “  that  the  said  guard  or  any  member  of  them,  shall 
+be,  and  they  are  hereby,  authorized  and  empowered  to  arrest  any  person  legally 
+charged  with  or  detected  in  a  violation  of  the  laws  of  this  State,  and  to  con¬ 
+vey,  as  soon  as  practcable,  the  person  so  arrested,  before  a  justice  of  the  peace, 
+judge  of  the  superiorior,  justice  of  inferior  court  of  this  State,  to  be  dealt  with 
+according  to  law.” 
+
+
+10 
+
+The  extra-territorial  power  of  every  Legislature  being  limited  in  its  action, 
+to  its  own  citizens  or  subjects,  the  very  passage  of  this  act  is  an  assertion  of 
+j  urisdiction  over  the  Cherokee  Nation,  and  of  the  rights  a*?ld  powers  conse¬ 
+quent  on  jurisdiction. 
+
+The  first  step,  then,  in  the  inquiry,  which  the  constitution  and  laws  impose 
+on  this  Court,  is  an  examination  of  the  rightfulness  of  this  claim. 
+
+America,  separated  from  Europe  by  a  wide  ocean,  was  inhabited  by  a  dis¬ 
+tinct  People,  divided  into  separate  nations,  independent  of  each  other  and  of 
+the  rest  of  the  world,  having  institutions  of  their  own,  and  governing  them¬ 
+selves  bv  their  own  laws.  It  is  difficult  to  comprehend  the  proposition,  that 
+the  inhabitants  of  either  quarter  of  the  globe  couid  have  rightful  original  claims 
+of  dominion  over  the  inhabitants  of  the  other,  or  over  the  lands  they  occupied; 
+or  that  the  discovery  of  either  by  the  other  should  give  the  discoverer,  rights 
+in  the  country  discovered,  which  annulled  the  pre-existing  rights  of  its  ancient 
+possessors. 
+
+After  lying  concealed  for  a  series  of  ages,  the  enterprise  of  Europe,  guided 
+by  nautical  science,  conducted  some  of  her  adventurous  sons  into  this  Western 
+world.  They  found  it  in  possession  of  a  People  who  had  made  small  progress 
+in  agriculture  or  manufactures,  and  whose  general  employment  was  war, 
+hunting,  and  fishing. 
+
+Did  these  adventurers,  by  sailing  along  the  coast,  and  occasionally  landing 
+on  it,  acquire  for  the  several  Governments  to  whom  they  belonged,  or  by  whom 
+they  were  commissioned,  a  rightful  property  in  the  soil,  from  the  Atlantic  to 
+the  Pacific;  or  rightful  dominion  over  the  numerous  people  who  occupied  it.^ 
+Or  has  nature,  or  the  great  Creator  of  all  things,  conferred  these  rights  over 
+hunters  and  fishermen,  on  agriculturists  and  manufacturers.^ 
+
+But  power,  war,  conquest,  give  rights,  which,  after  possession,  are  conceded 
+by  the  world,  and  which  can  never  be  controverted  by  those  on  whom  they 
+descend.  We  proceed,  then,  to  the  actual  state  of  things,  having  glanced  at 
+their  origin;  because  holding  it  in  our  recollection  might  shed  some  light  on  ex¬ 
+isting  pretensions. 
+
+The  great  maritime  Powers  of  Europe  discovered  and  visited  different  parts 
+of  this  continent  at  nearly  the  same  time.  The  object  was  too  immense  for 
+any  one  of  them  to  grasp  the  whole;  and  the  claimants  were  too  powerful  to 
+submit  to  the  exclusive  or  unreasonable  pretensions  of  any  single  potentate. 
+To  avoid  bloody  conflicts,  which  might  terminate  disasterqusly  to  all,  it  was 
+necessary  for  the  nations  of  Europe  to  establish  some  principle  which  all 
+would  acknowledge,  and  which  should  decide  their  respective  rights  as  be¬ 
+tween  themselves.  This  principle,  suggested  by  the  actual  state  of  things, 
+was,  “  that  discovery  gave  title  to  the  Government  by  whose  subjects  or  by 
+whose  authority  it  was  made,  against  all  other  European  Governments,  which 
+title  might  be  consummated  by  possession.”* 
+
+This  principle,  acknowledged  by  all  Europeans, because  it  was  the  interest 
+of  all  to  acknowledge  it,  gave  to  the  nation  making  the  discovery,  as  its  inevi¬ 
+table  consequence,  the  sole  right  of  acquiring  the  soil  and  of  making  settlements 
+on  it.  It  was  an  exclusive  principle,  which  shut  out  the  right  of  competition 
+among  those  who  had  agreed  to  it;  not  one  which  could  annul  the  previous 
+rights  of  those  who  had  not  agreed  to  it.  It  regulated  the  right  given  by  dis¬ 
+covery  among  the  European  discoverers;  but  could  not  affect  the  rights  of  those 
+alreadfyin  possession,  either  as  aboriginal  occupants,  or  as  occupants  by  virtue 
+of  a  discovery  made  before  the  memory  of  man.  It  gave  the  exclusive  right  to  pur¬ 
+chase,  but  did  not  found  that  right  on  a  denial  of  the  rightof  the  possessor  to  sell- 
+
+The  relation  between  the  Europeans  and  the  natives  was  determined  in  each 
+case  by  the  particular  government  which  asserted  and  could  maintain  this  pre¬ 
+emptive  privilege  in  the  particular  place.  The  United  States  succeeded  to 
+all  the  claims  of  Great  Britain,  both  territorial  and  political,  but  no  attempt,  so 
+far  as  is  known,  has  been  made  to  enlarge  them.  So  far  as  they  existed  merely 
+in  theory,  or  were  in  their  nature  only  exclusive  of  the  claims  of  other  Euro¬ 
+pean  nations,  they  still  retain  their  original  character^  and  remain  dormant. 
+So  far  as  they  have  been  practically  exerted,  they  exist  in  fact,  are  under¬ 
+stood  by  both  parties,  are  asserted  by  the  one,  and  admitted  by  the  other. 
+
+Soon  after  Great  Britain  determined  on  planting  colonies  in  America,  the 
+
+»  8th  Wh.  573. 
+
+
+11 
+
+King  granted  charters  to  companies  of  his  subjects,  who  associated  for  the  pur¬ 
+pose  of  carrying  the  views  of  the  crown  into  effect,  and  of  enriching  themselves. 
+The  first  of  these  charters  was  made  before  possession  was  taken  of  any  part 
+of  the  country.  They  purport  generally  to  convey  the  soil,  from  the  Atlantic 
+to  the  South  Sea.  This  soil  was  occupied  by  numerous  and  warlike  nations, 
+equally  willing  and  able  to  defend  their  possessions.  The  extravagant  and 
+absurd  idea,  that  the  feeble  settlements  made  on  the  sea  coast,  or  the  companies 
+under  whom  they  were  made,  acquired  legitimate  power  by  them  to  govern 
+the  people,  or  occupy  the  lands  from  sea  to  sea,  did  not  enter  the  mind  of  any 
+man.  They  were  well  understood  to  convey  the  title  vvhich,  according  to  the 
+common  law  of  European  sovereigns  respecting  America,  they  might  rightful¬ 
+ly  convey,  and  no  more.  This  was  the  exclusive  right  of  purchasing  such 
+lands  as  the  natives  were  willing  to  sell.  The  crown  could  not  be  understood 
+to  grant  what  the  crown  did  not  affect  to  claim,  nor  was  it  so  understood. 
+
+The  power  of  making  war  is  conferred  by  these  charters  on  the  colonies,  but 
+defensive  war  alone  seenis  to  have  been  contemplated.  In  the  first  charter  to 
+the  first  and  second  colonies,  they  are  empowered,  “for  their  several  r/e/ei7ces,  to 
+encounter,  ex|iulse,  repel,  and  resist,  all  persons  \vhq  shall,  without  license,”  at¬ 
+tempt  to  inhabit  “  within  the  said  precincts  and  limits  of  the  said  several  colo¬ 
+nies,  or  that  shall  enterprise  or  attempt  at  any  time  hereafter  the  least  detri¬ 
+ment  or  annoyance  of  the  said  several  colonies  or  plantations.” 
+
+The  charter  to  Connecticut  concludes  a  general  power  to  make  defensive 
+war  with  these  terms:  “and  uponJw6^  causes  to  invade  and  destroy  the  natives 
+or  other  enemies  of  the  said  colony.” 
+
+The  same  power,  in  the  same  words,  is  conferred  on  the  government  of  Rhode 
+Island. 
+
+This  power  to  repel  invasion,  and,  upon  just  cause,  to  invade  and  destroy  the 
+natives,  authorizes  offensive  as  well  as  defensive  war,  but  only  “  on  just  cause.” 
+The  very  terms  imply  the  existence  of  a  country  to  be  invaded,  and  of  an  ene¬ 
+my  who  has  given  just  cause  of  war. 
+
+The  charter  to  William  Penn  contains  the  following  recital:  “and  because,  in 
+so  remote  a  country,  nearsomany  barbarous  nations,  the  incursions,  as  well  of 
+the  savages  themselves,  as  of  other  enemies,  pirates,  and  robbers,  may  probably 
+be  feared,  therefore  we  have  given,”  &c.  The  instrument  then  confers  the 
+power  of  war. 
+
+These  barbarous  nations,  whose  incursions  were  feared,  and  to  repel  whose  in¬ 
+cursions  the  power  to  make  war  was  given,  were  surely  not  considered  as  the 
+subjects  of  Penn,  or  occupying  his  lands  during  his  pleasure. 
+
+The  same  clause  is  introduced  into  the  charter  to  Lord  Baltimore. 
+
+The  charter  to  Georgia  professes  to  be  granted  for  the  charitable  purpose  of 
+enabling  poor  subjects  to  gain  a  comfortable  subsistence  by  cultivating  lands  in 
+the  American  provinces,  “at  present  waste  and  desolate.”  It  recites:  “  and 
+whereas  our  provinces  in  North  America  have  been  frequently  ravaged  by  In¬ 
+dian  enemies,  more  especially  that  of  South  Carolina,  which,  in  the  late  war  by 
+the  neighboring  savages,  was  laid  waste  by  fire  and  sword,  and  great  numbers 
+of  the  English  inhabitants  miserably  massacred;  and  our  loving  subjects,  who 
+now  inhamt  there,  by  reason  of  the  smallness  of  their  numbers,  will,  in  case  of 
+any  new  war,  be  exposed  to  the  like  calamities,  inasmuch  as  their  whole  South¬ 
+ern  frontier  continueth  unsettled,  and  lieth  open  to  the  said  savages.” 
+
+These  motives  for  planting  the  new  colony  are  incompatible  with  the  lofty 
+ideas  of  granting  the  soil  and  all  its  inhabitants  from  sea  to  sea.  They  de¬ 
+monstrate  the  truth,  that  these  grants  asserted  a  title  against  Europeans  only, 
+and  were  considered  as  blank  paper  so  far  as  the  rights  of  the  natives  were 
+concerned.  The  power  of  war  is  given  only  for  defence,  not  for  conquest. 
+
+The  charters  contain  passages  showing  one  of  their  objects  to  be  the  civili¬ 
+zation  of  the  Indians,  and  their  conversion  to  Christianity — objects  to  be  ac¬ 
+complished  by  conciliatory  conduct,  and  good  example;  not  by  extermination. 
+
+The  actual  state  of  things,  and  the  practice  of  European  nations,  on  so  much 
+of  the  American  continent  as  lies  between  the  Mississippi  and  the  Atlantic, 
+explain  their  claims  and  the  charters  they  granted .  Their  pretensions  unavoida¬ 
+bly  interfered  with  each  other;  though  the  discovery  of  one  was  admitted  by 
+all  to  exclude  the  claim  of  any  other,  the  extent  of  that  discovery  was  the  sub- 
+
+
+12 
+
+ject  of  unceasing  contest.  Bloody  conflicts  arose  between  them,  which  gave 
+importance  and  security  to  the  neighboring  nations.  Fierce  and  warlike  in 
+their  character,  they  might  be  formidable  enemies,  or  effective  friends.  Instead 
+of  rousing  their  resentments,  by  asserting  claims  to  their  lands,  or  to  dominion 
+over  their  persons,  their  alliance  was  sought  by  flattering  professions,  and 
+purchased  by  rich  presents.  The  English,  the  French,  and  the  Spaniards, 
+were  equally  competitors  for  their  friendship  and  their  aid.  Not  well  ac¬ 
+quainted  with  the  exact  meaning  of  words,  nor  supposing  it  to  be  material 
+whether  they  were  called  the  subjects,  or  the  children  of  their  father  in  Europe; 
+lavish  in  professions  of  duty  and  affection,  in  return  for  the  rich  presents  they 
+received;  so  long  as  their  actual  independence  was  untouched,  and  their  right 
+to  self  government  acknowledged,  they  were,  willing  to  profess  dependence 
+on  the  Power  w^hich  furnished  supplies  of  which  they  were  in  absolute  need, 
+and  restrained  dangerous  intruders  from  entering  their  country:  and  this  was 
+probably  the  sense  in  which  the  term  was  understood  by  them. 
+
+Certain  it  is,  that  our  history  furnishes  no  example,  from  the  first  settle¬ 
+ment  of  our  country,  of  any  attempt,  on  the  part  of  the  crown,  to  interfere  with 
+the  internal  affairs  of  the  Indians,  farther  than  to  keep  out  the  agents  of  for¬ 
+eign  Powers,  who,  as  traders  or  otherwise,  might  seduce  them  into  foreign  al¬ 
+liances.  The  King  purchased  their  lands  when  they  were  willing  to  sell,  at  a 
+price  they  were  willing  to  take;  but  never  coerced  a  surrender  of  them.  He 
+also  purchased  their  alliance  and  dependence  by  subsidies;  but  never  intrud¬ 
+ed  into  the  interior  of  their  affairs,  or  interfered  with  their  self  government, 
+so  far  as  respected  themselves  only. 
+
+The  general  views  of  Great  Britain,  with  regard  to  the  Indians,  were  de¬ 
+tailed  by  Mr.  Stuart,  superintendent  of  Indian  affairs,  in  a  speech  delivered 
+at  Mobile,  in  presence  of  several  persons  of  distinction,  soon  after  the  peace 
+of  1763.  Towards  the  conclusion  he  says,  “lastly,  I  inform  you  that  it  is  the 
+King’s  order  to  all  his  Governors  and  subjects  to  treat  the  Indians  with  justice 
+and  humanity,  and  to  forbear  all  encroachments  on  the  territories  allotted  to 
+them;  accordingly,  all  individuals  are  prohibited  from  purchasing  any  of  your 
+lands;  but,  as  you  know  that,  as  your  white  brethren  cannot  feed  you  when 
+you  visit  them,  unless  you  give  them  ground  to  plant,  it  is  expected  that  you 
+will  cede  lands  to  the  King  for  that  purpose.  But,  whenever  you  shall  be 
+pleased  to  surrender  any  of  your  territories  to  his  majesty,  it  must  be  done, 
+for  the  future,  at  a  public  meeting  of  your  nation,  when  the  governors  of  the 
+provinces,  or  the  superintendent  shall  be  present,  and  obtain  the  consent  of 
+all  your  people.  The  boundaries  of  your  hunting  grounds  will  be  accurate¬ 
+ly  fixed,  and  no  settlement  permitted  to  be  made  upon  them.  As  you  may 
+be  assured  that  all  treaties  with  you  will  be  faithfully  kept,  so  it  is  expected 
+that  you,  also,  will  be  careful  strictly  to  observe  them.” 
+
+The  proclamation  issued  by  the  King  of  Great  Britain,  in  1763,  soon  after 
+the  ratification  of  the  articles  of  peace,  forbids  the  governors  of  any  of  the 
+colonies  to  grant  warrants  of  survey,  or  pass  patents  upon  any  lands  whatever, 
+which,  not  having  been  ceded  to,  or  purchased  by,  us,  (the  King)  as  aforesaid, 
+are  reserved  to  the  said  Indians,  or  any  of  them. 
+
+The  proclamation  proceeds:  “and  we  do  further  declare  it  to  be  our  royal 
+will  and  pleasure,  for  the  present,  as  aforesaid,  to  reserve,  under  our  so¬ 
+vereignty,  protection,  and  dominion,  for  the  use  of  the  said  Indians,  all  the 
+lands  and  territories  lying  to  the  westward  of  the  sources  of  the  rivers  which 
+fall  into  the  sea,  from  the  west  and  northwest  as  aforesaid:  and  we  do  here¬ 
+by  strictly  forbid,  on  pain  of  our  displeasure,  all  our  loving  subjects  from  mak¬ 
+ing  any  purchases  or  settlements  whatever,  or  taking  possession  of  any  of 
+the  lands  above  reserved,  without  our  special  leave  and  licence  for  that  purpose 
+first  obtained. 
+
+“  And  we  do  further  strictly  enjoin  and  require  all  persons  whatever,  who 
+have,  either  wilfully  or  inadvertently,  seated  themselves  upon  any  lands 
+within  the  countries  above  described,  or  upon  any  other  lands  which,  not 
+having  been  ceded  to,  or  purchased  by  us,  are  still  reserved  to  the  said  In¬ 
+dians,  as  aforesaid,  forthwith  to  remove  themselves  from  such  settlements.” 
+
+A  proclamation,  issued  by  Governor  Gage,  in  1772,  contains  the  following 
+passage;  “  Whereas  many  persons,  contrary  to  the  positive  orders  of  the 
+
+
+18 
+
+King,  upon  this  subject,  have  undertaken  to  make  settlements  beyond  the 
+boundaries  fixed  by  the  treaties  made  with  the  Indian  nations,  which  boun¬ 
+daries  ought  to  serve  as  a  barrier  between  the  whites  and  the  said  nations;” 
+particularly  on  the  Ouabache,  the  proclamation  orders  such  persons  to  quit 
+those  countries  without  delay. 
+
+Such  was  the  policy  of  Great  Britain  towards  the  Indian  nations  inhabiting 
+the  territory  from  'which  she  excluded  all  other  Europeans;  such  her  claims, 
+and  such  her  practical  exposition  of  the  charters  she  had  granted:  she  con¬ 
+sidered  them  as  nations  capable  of  maintaining  the  relations  of  peace  and  war; 
+of  governing  themselves,  under  her  protection;  and  she  made  treaties  with 
+them,  the  obligation  of  which  she  acknowledged. 
+
+This  was  the  settled  state'of  things  when  the  war  of  our  Revolution  com¬ 
+menced.  The  influence  of  our  enemy  was  established;  her  resources  enabled 
+her  to  keep  up  that  influence;  and  the  colonists  had  much  cause  for  the  ap¬ 
+prehension  that  the  Indian  nations  would,  as  the  allies  of  Great  Britain,  and 
+their  arms  to  hers.  This,  as  was  to  be  expected,  became  an  object  of  great 
+solicitude  to  Congress,  Far  from  advancing  a  claim  to  their  lands,  or  assert- 
+ing'any  right  of  dominion  over  them,  Congress  resolved  “  that  the  securing 
+and  preserving*  the  friendship  of  the  Indian  nations  appears  to  be  a  subject  of 
+the  utmost  moment  to  these  colonies.” 
+
+The  early  journals  of  Congress  exhibit  the  most  anxious  desire  to  conciliate 
+the  Indian  nations.  Three  Indian  departments  were  established;  and 
+commissioners  appointed  in  each,  “  to  treat  with  the  Indians  in  their  respec¬ 
+tive  departments,  in  the  name  and  on  behalf  of  the  United  Colonies,  in  order 
+to  preserve  peace  and  friendship  with  the  said  Indians,  and  to  prevent  their 
+taking  any  part  in  the  present  commotions.  ” 
+
+The  most  strenuous  exertions  were  made  to  procure  those  supplies  on  which 
+Indian  friendships  were  supposed  to  depend,  and  everything  which  might  ex¬ 
+cite  hostility  was  avoided. 
+
+The  first  treaty  was  made  with  the  Delawares,  in  September,  1778. 
+
+The  language  of  equality  in  which  it  is  drawn,  evinces  the  temper  with 
+which  the  negotiation  was  undertaken,  and  the  opinion  whicli  then  prevailed 
+in  the  United  States. 
+
+“  1st.  Thatall  offences  or  acts  of  hostilities,  by  one  or  either  of  the  contracting 
+parties  against  the  other,  be  mutually  forgiven,  and  buried  in  the  depth  of 
+oblivion,  never  more  to  be  had  in  remembrance. 
+
+“  2d.  That  a  perpetual  peace  and  friendship  shall,  from  henceforth,  take 
+place  and  subsist  between  the  contracting  parties  aforesaid,  through  all  suc  ¬ 
+ceeding  generations:  and  if  either  of  the  parties  are  engaged  in  a  just  and  ne¬ 
+cessary  war,  with  any  other  nation  or  nations,  that  then  each  shall  assist  the 
+other,  in  due  proportion  to  their  abilities,  till  their  enemies  are  brought  to 
+reasonable  terms  of  accommodation,”  &c. 
+
+3d.  The  third  article  stipulates,  among  other  things,  a  free  passage  for  the 
+American  troops  through  the  Delaware  nation,  and  engages  that  they  shall  be 
+furnished  with  provisions  and  other  necessaries  at  their  value. 
+
+“  4th.  For  the  better  security  of  the  peace  and  friendship  now  entered  into 
+by  the  contracting  parties  against  all  infractions  of  the  same  by  the  citizens 
+of  either  party,  to  the  prejudice  of  the  other,  neither  party  shall  proceed  to 
+the  infliction  of  punishments  on  the  citizens  of  the  other,  otherwise  than  by 
+securing  the  offender  or  oftenders,  by  imprisonment,  or  any  other  competent 
+means,  till  a  fair  and  impartial  trial  can  be  had  by  judges  or  juries  of  both 
+parties,  as  near  as  can  be  to  the  laws,  customs,  ana  usages,  of  the  contracting 
+parties,  and  natural  justice,”  &c. 
+
+5th.  The  fifth  article  regulates  the  trade  between  the  contracting  parties, 
+in  a  manner  entirely  equal. 
+
+6th.  The  sixth  article  is  entitled  to  peculiar  attention,  as  it  contains  a  dis¬ 
+claimer  of  designs  which  were,  at  that  time,  ascribed  to  the  United  States, 
+by  their  enemies,  and  from  the  imputation  of  which  Congress  w'as  then  pecu¬ 
+liarly  anxious  to  free  the  Government.  It  is  in  these  words:  Whereas  the 
+enemies  of  the  United  States  have  endeavored,  by  every  artifice  in  their  pow¬ 
+er,  to  possess  the  Indians  in  general  with  an  opinion  that  it  is  the  design  of  the 
+States  aforesaid  to  extirpate  tlie  Ind.ians,  and  take  possession  of  their  country: 
+
+
+1 
+
+
+14 
+
+To  obviate  such  false  suggestion  the  United  States  do  engage  to  guaranty  to 
+the  aforesaid  nation  of  IMawares,  and  their  heirs,  all  their  territorial  rights, 
+in  the  fullest  and  most  ample  manner,  as  it  hath  been  bounded  by  former 
+treaties,  as  long  as  the  said  Delaware  nation  shall  abide  by,  and  holdfast,  the 
+chain  of  frieridsnip  now  entered  into.” 
+
+The  parties  further  agree,  that  other  tribes,  friendly  to  the  interest  of  tlie 
+United  States,  may  be  invited  to  form  a  State,  whereof  the  Delaware  nation 
+shall  be  the  heads,  and  have  a  representation  in  Congress. 
+
+This  treaty,  in  its  language,  and  in  its  provisions,  is  formed,  as  near  as  may 
+be,  on  the  model  of  treaties  between  the  crowned  heads  of  Europe.,, 
+
+The  sixth  article  shows  how  Congress  then  treated  the  injurious  calumny 
+ot  cherishing  deigns  unfriendly  to  the  political  and  civil  rights  of  the  Indians. 
+
+During  the  war  of  the  Revolution,  the  Cherokees  took  part  with  the  Bri¬ 
+tish.  Auer  its  termination,  the  United  States,  though  desirous  of  peace,  did 
+not  feel  its  necessity  so  strongly  as  while  the  war  continued.  Their  political 
+situation  being  changed,  they  might  very  well  think  it  advisable  to  assume  a 
+higher  tone,  and  to  impress  on  the  Cherokees  the  same  respect  for  Congress 
+which  was  before  felt  for  the  King  of  Great  Britain.  This  may  account  for 
+the  language  of  the  treaty  of  Hopewell.  There  is  the  more  reason  for  sup¬ 
+posing  that  the  Cherokee  chiefs  were  not  very  critical  judges  of  the  language, 
+from  the  fact  that  every  one  makes  his  mark;  no  chief  was  capable  of  signing 
+his  name.  It  is  probable  the  treaty  was  interpreted  to  them. 
+
+The  treaty  is  introduced  with  the  declaration,  that  “■  The  commissioners 
+plenipotentiary  of  the  United  States  give  peace  to  all  the  Cherokees,  and 
+receive  them  into  the  favor  and  protection  of  the  United  States  of  America, 
+on  the  following  conditions.” 
+
+When  the  United  States  gave  peace,  did  they  not  also  receive  it  ?  Were 
+not  both  parties  desirous  of  it  If  we  consult  the  history  of  the  day,  does  it 
+not  inform  us  that  the  United  States  were  at  least  as  anxious  to  obtain  it  as 
+the  Cherokees  ?  We  may  ask,  further:  Did  the  Cherokees  come  to  the  seat  of 
+the  American  Government  to  solicit  peace;  or,  did  the  American  commis¬ 
+sioners  go  to  them  to  obtain  it  ?  The  treaty  was  made  at  Hopewell,  not  at 
+New  York.  The  word  “  give,”  then,  has  no  real  importance  attached  to  it. 
+
+The  first  and  second  articles  stipulate  for  the  mutual  restoration  of  prison¬ 
+ers,  and  are  of  course  equal. 
+
+The  third  article  acknowledges  the  Cherokees  to  be  under  the  protection 
+of  the  United  States  of  America,  and  of  no  other  Power. 
+
+This  stipulation  is  found  in  Indian  treaties,  generally.  It  was  introduced 
+into  their  treaties  with  Great  Britain  ;  and  may  probably  be  found  in  those 
+with  other  European  Powers.  Its  origin  maybe  traced  to  the  nature  of  their 
+connexion  with  those  Powers;  and  its  true  meaning  is  discerned  in  their  rela¬ 
+tive  situation. 
+
+The  general  law  of  European  sovereigns,  respecting  their  claims  in  Ame¬ 
+rica,  limited  the  intercourse  of  Indians,  in  a  great  degree,  to  the  particular  po¬ 
+tentate,  whose  ultimate  right  of  domain  was  acknowledged  by  the  others. 
+This  was  the  general  state  of  things  in  time  ot  peace.  It  was  sometimes 
+changed  in  war.  The  consequence  was,  that  their  supplies  were  derived 
+chiefly  from  that  nation,  and  their  trade  confined  to  it.  Goods,  indispensable 
+to  their  comfort,  in  the  shape  of  presents,  were  received  from  the  same  hand. 
+What  was  of  still  more  importance,  the  strong  hand  of  Government  was  inter¬ 
+posed  to  restrain  the  disorderly  and  licentious  from  intrusions  into  their  coun¬ 
+try,  from  encroachments  on  their  lands,  and  from  those  acts  of  violence  which 
+were  often  attended  by  reciprocal  murder.  The  Indians  perceived  in  this 
+protection,  only  what  was  beneficial  to  themselves— -an  engagement  to  punish 
+aggressions  on  them.  It  involved  practically  no  claim  to  their  lands,  no  do¬ 
+minion  over  their  persons.  It  merely  bound  the  nation  to  the  British  crown, 
+as  a  dependent  ally,  claiming  the  protection  of  a  powerful  friend  and  neigh¬ 
+bor,  and  receiving  the  advantages  of  that  protection,  without  involving  a  sur¬ 
+render  of  their  national  character. 
+
+This  is  the  true  meaning  of  the  stipulation,  and  is  undoubtedly  the  sense  in 
+which  it  was  made.  Neither  the  British  Government,  nor  the  Cherokees,  evei^ 
+understood  it  otherwise. 
+
+
+15 
+
+The  same  stipulation  entered  into  with  the  United  States,  is  undoubtedly  to 
+be  construed  in  the  same  manner.  They  receive  the  Cherokee  nation  into 
+their  favor  and  protection.  The  Cherokees  acknowledge  themselves  to  be 
+under  the  protection  of  the  United  States,  and  of  no  other  Power.  Protection 
+does  not  imply  the  destruction  of  the  protected.  The  manner  in  which  this 
+stipulation  was  understood  by  the  American  Government,  is  explained  by  the 
+lai^age  and  acts  of  our  first  President. 
+
+The  fourth  article  draws  the  boundary  between  the  Indians  and  the  citi¬ 
+zens  of  the  United  States.  But,  in  describing  this  boundary,  the  term  ‘‘  allot¬ 
+ted”  and  the  term  “  hunting  ground”  are  used. 
+
+Is  it  reasonable  to  suppose,  that  the  Indians,  who  could  not  write,  and  most 
+probably  could  not  read,  who  certainly  were  not  critical  judges  of  our  lan¬ 
+guage,  should  distinguish  the  word  “allotted”  from  the  words  “marked  out.” 
+The  actual  subject  of  contract  was  the  dividing  line  between  the  two  nations, 
+and  their  attention  may  very  well  be  supposed  to  have  been  confined  to  that 
+subject.  When,  in  fact,  they  were  ceding  lands  to  the  United  States,  and  de¬ 
+scribing  the  extent  of  their  cession,  it  may  very  well  be  supposed  that  they 
+might  not  understand  the  term  employed,  as  indicating  that,  instead  of  grant¬ 
+ing,  they  were  receiving  lands.  If  the  term  would  admit  of  no  other  signifi¬ 
+cation,  which  is  not  conceded,  its  being  misunderstood  is  so  apparent,  results 
+so  necessarily  from  the  whole  transaction,  that  it  must,  we  think,  be  taken  in 
+the  sense  in  which  it  was  most  obviously  used. 
+
+So  with  respect  to  the  words  “  hunting  grounds.”  Hunting  was  at  that  time 
+the  principal  occupation  of  the  Indians,  and  their  land  was  more  used  for  that 
+purpose  than  for  any  other.  It  could  not,  however,  be  supposed,  that  any 
+intention  existed  of  restricting  the  full  use  of  the  lands  they  reserved. 
+
+To  the  United  States,  it  could  be  a  matter  of  no  concern,  whether  their 
+whole  territory  was  devoted  to  hunting  grounds,  or  whether  an  occasional  vil¬ 
+lage,  and  an  occasional  corn  field,  interrupted,  and  gave  some  variety  to  the 
+scene. 
+
+These  terms  had  been  used  in  their  treaties  with  Great  Britain,  and  had 
+never  been  misunderstood.  They  had  never  been  supposed  to  im  ply  a  right 
+in  the  British  Government  to  take  their  lands,  or  to  interfere  witn  their  in¬ 
+ternal  Government. 
+
+The  5th  article  withdraws  the  protection  of  the  United  States  from  any  ci¬ 
+tizen  who  has  settled,  or  shall  settle,  on  the  lands  allotted  to’the  Indians,  for 
+their  hunting  grounds;  and  stipulates  that,  if  he  shall  not  remove  mthin  six 
+months,  the  Indians  may  punish  him. 
+
+The  6th  and  7th  articles  stipulate  for  the  punishment  of  the  citizens  of  either 
+country,  who  may  commit  oflPences  on  or  against  the  citizens  of  the  other. 
+The  only  inference  to  be  drawn  from  them  is,  that  the  United  States  consider¬ 
+ed  the  Cherokees  as  a  nation. 
+
+The  9th  article  is  in  these  words:  “For  the  benefit  and  comfort  of  the  In¬ 
+dians,  and  for  the  prevention  of  injuries  or  oppressions  on  the  part  of  the  citi¬ 
+zens  or  Indians,  the  United  States,  in  Congress  assembled,  shall  have  the 
+sole  and  exclusive  right  of  regulating  the  trade  with  the  Indians,  and  manag¬ 
+ing  cdl  their  affairs,  as  they  think  proper.” 
+
+To  construe  the  expression  “  managing  all  their  affairs,”  into  a  surrender 
+of  self  government,  would  be,  we  think,  a  perversion  of  their  necessary 
+meaning,  and  a  departure  from  the  construction  *  which  has  been  uni¬ 
+formly  put  on  ^em.  The  great  subject  of  the  article  is  the  Indian  trade. 
+The  influence  it  gave,  made  it  desirable  that  Congress  should  possess  it.  The 
+commissioners  brought  forward  the  claim,  with  the  profession  that  their  motive 
+was,  “  the  benefit  and  comfort  of  the  Indians^  and  the  prevention  of  injuries 
+or  oppressions.”  This  may  be  true,  as  respects  the  reflation  of  their  trade, 
+and  as  respects  the  regulation  of  all  affairs  connected  with  their  trade,  but 
+cannot  be  true,  as  respects  the  management  of  all  their  affairs.  The  most  im¬ 
+portant  of  these,  is  the  cession  of  their  lands,  and  security  against  intruders  on 
+them.  Is  it  credible,  that  they  could  have  considered  themselves  as  surren¬ 
+dering  to  the  United  States,  the  right  to  dictate  their  future  cessions,  and  the 
+terms  on  which  they  should  be  made?  or  to  compel  their  submission  to  the 
+violence  of  disorderly  and  licentious  intruders?  It  is  equally  inconceivable 
+
+
+16 
+
+that  they  could  have  supposed  themselves,  by  a  phrase  thus  slipped  into  an 
+article,  on  another  and  most  interesting  subject,  to  have  divested  themselves 
+of  the  right  of  self  government  on  subjects  not  connected  with  trade.  Such  a 
+measure  could  not  oe  “  for  their  benefit  and  comfort,”  or  for  “  the  prevention 
+of  injuries  and  oppression.”  Such  a  construction  would  be  inconsistent  with 
+the  spirit  of  this  and  ()f  all  subsequent  treaties;  especially  of  those  articles 
+which  recognise  the  right  of  the  Cherokees  to  declare  hostilities,  and  to  make 
+war.  It  would  convert  a  treaty  of  peace  covertly  into  an  act,  annihilating 
+the  political  existence  of  one  of  the  parties.  Had  such  a  result  been  intend¬ 
+ed,  it  would  have  been  openly  avowed. 
+
+This  treaty  contains  a  few  terms  capable  of  being  used  in  a  sense  which 
+could  not  have  been  intended  at  the  time,  and  which  is  inconsistent  with  the 
+practical  construction  which  has  always  been  put  on  them;  but  its  essential 
+articles  treat  the  Cherokees  as  a  nation  capable  of  maintaining  the  relations 
+of  peace  and  war;  and  ascertain  the  boundaries  between  them  and  the  United 
+States. 
+
+The  treaty  of  Hopewell  seems  not  to  have  established  a  solid  peace.  To 
+accommodate  the  differences  still  existing  between  the  State  of  Georgia  and 
+the  Cherokee  nation,  the  treaty  of  Holston  was  negotiated,  in  July,  1791.  The 
+existing  constitution  of  the  United  States  had  been  then  adopted^  and  the 
+Government,  having  more  intrinsic  capacity  to  enforce  its  just  claims,  was 
+perhaps  less  mindful  of  high  sounding  expressions,  denoting  superiority.  We 
+hear  no  more  of  giving  peace  to  the  Cherokees.  The  mutual  desire  of  esta¬ 
+blishing  permanent  peace  and  friendship,  and  of  removing  all  causes  of  war,  is 
+honestly  avowed,  and,  in  pursuance  of  this  desire,  the  first  article  declares, 
+that  there  shall  be  perpetual  peace  and  friendship  between  all  the  citizens  of 
+the  United  States  of  America  and  all  the  individuals  composing  the  Cherokee 
+nation. 
+
+The  second  article  repeats  the  important  acknowledgment,  that  the  Chero¬ 
+kee  nation  is  under  the  protection  of  the  United  States  of  America,  and  of  no 
+other  sovereign  whosoever. 
+
+The  meaning  of  this  has  been  already  explained.  The  Indian  nations  were, 
+from  their  situation,  necessarily  dependent  on  some  foreign  potentate  for  the 
+supply  of  their  essential  wants,  and  for  their  protection  from  lawless  and 
+injurious  intrusions  into  their  country.  That  Power  was  naturally  termed  their 
+protector.  They  had  been  arranged  under  the  protection  of  Great  Britain: 
+but  the  extinguishment  of  the  British  power  in  their  neighborhood,  and  the  esta- 
+blishment  of  that  of  the  United  States,  in  its  place,  led  naturally  to  the  decla¬ 
+ration,  on  the  part  of  the  Cherokees,  that  they  were  under  the  protection  of  the 
+United  States,  and  of  no  other  Power.  They  assumed  the  relation  with  the 
+United  States  which  had  before  subsisted  with  Great  Britain. 
+
+This  relation  was  that  of  a  nation  claiming  and  receiving  the  protection  of 
+one  more  powerful:  not  that  of  individuals  abandoning  their  national  character, 
+and  submitting  as  subjects  to  the  laws  of  a  master. 
+
+The  third  article  contains  a  perfectly  equal  stipulation  for  the  surrender  of 
+prisoners. 
+
+The  fourth  article  declares,  that  “  the  boundary  between  the  United  States 
+and  the  Cherokee  nation  shall  be  as  follows:  Beginning,”  &c.  We  hear  no 
+more  of  “allotments”  ojr  of  “  hunting  grounds.”  A  foundary  is  described, 
+between  nation  and  nation,  b]^  mutual  consent.  The  national  character  of 
+each,  the  ability  of  each  to  establish  this  boundary,  is  acknowledged  by  the 
+other.  To  preclude  forever  all  disputes,  it  is  agreed  that  it  shall  be  plainly 
+marked  by  commissioners,  to  be  appointed  by  each  party;  and,'in  order  to  ex¬ 
+tinguish  forever,  all  claim  of  the  Cherokees  to  the  ceded  lands,  an  additional 
+consideration  is  to  be  paid  by  the  United  States.  For  this  additional  con¬ 
+sideration  the  Cherokees  release  all  right  to  the  ceded  land,  forever. 
+
+By  the  fifth  article,  the  Cherokees  allow  the  United  States  a  road  through 
+their  country,  and  the  navigation  of  the  Tennessee  river.  The  acceptance  of 
+these  cessions  is  an  acknowledgment  of  the  right  of  the  Cherokees  to  make  or 
+withhold  them. 
+
+By  the  sixth  article  it  is  agreed,  on  the  part  of  the  Cherokees,  that  the  United 
+States  shall  have  the  sole  and  exclusive  riglit  of  regulating  their  trade.  No 
+
+
+17 
+
+claim  is  made  to  the  management  of  all  their  aftairs.  This  stipulation  has 
+alreadj^  been  explained.  The  observation  may  be  repeated,  that  the  stipula¬ 
+tion  is  itself  an  admission  of  their  right  to  make  or  refuse  it. 
+
+By  the  seventh  article  the  United  States  solemnly  guaranty  to  the  Cherokee 
+nation  all  their  lands  not  hereby  ceded. 
+
+The  eighth  article  relinquishes  to  the  Cherokees  any  citizens  of  the  United 
+States  who  may  settle  on  their  lands;  and  the  ninth  forbids  any  citizen  of  the 
+United  States  to  hunt  on  their  lands,  or  to  enter  their  country  without  a  pass¬ 
+port. 
+
+The  2'emaining  articles  are  equal,  and  contain  stipulations  which  could  be 
+made  only  with  a  nation  admitted  to  be  capable  of  governing  itself. 
+
+This  treaty,  thus  explicitly  recognizing  the  national  character  of  the  Chero¬ 
+kees,  and  their  right  of  self  government;  thus  guarantying  their  lands;  assum¬ 
+ing  the  duty  of  protection,  and  of  course  pledging  the  faith  of  the  United 
+States  for  that  protection;  has  been  frequently  renewed,  and  is  now  in  full  force. 
+
+To  the  general  pledge  of  protection  have  been  added  several  specific  pledges, 
+deemed  valuable  by  the  Indians.  Some  of  these  restrain  the  citizens  of  the 
+United  States  from  encroachments  on  the  Cherokee  country,  and  provide  for 
+the  punishment  of  intruders. 
+
+From  the.commencement  of  our  Government,  Congress  has  passed  acts  to 
+regulate  trade  and  intercourse  with  the  Indians,  which  treat  them  as  nations, 
+respect  their  rights,  and  manifest  a  firm  purpose  to  aftbrd  that  protection 
+which  treaties  stipulate.  All  these  acts,  and  especially  that  of  1802,  which  is 
+still  in  force,  manifestly  consider  the  several  Indian  nations  as  distinct  poli¬ 
+tical  communities,  having  territorial  boundaries,  within  which  their  authoritv 
+is  exclusive,  and  having  a  right  to  all  the  lands  wnthin  those  boundaries,  which 
+is  not  only  acknowledged,  but  guai’antied  by  the  United  States. 
+
+In  1819,  Congress  passed  an  act  for  promoting  these  humane  designs  of  ci¬ 
+vilizing  the  neighboring  Indians,  which  had  long  been  cherished  by  the  Exe¬ 
+cutive.  It  enacts,  “  that,  for  the  purpose  of  providing  against  the  further  de¬ 
+cline  and  final  extinction  of  the  Indian  tribes  adjoining  to  the  frontier  settle¬ 
+ments  of  the  United  States,  and  for  introducing  among  them  the  habits  and 
+arts  of  civilization,  the  President  of  the  United  States  shall  be,  and  he  is 
+hereby,  authorized,  in  every  case  where  he  shall  judge  improvement  in  the 
+habits  and  condition  of  such  Indians  practicable,  and  that  the  means  of  in¬ 
+struction  can  be  introduced,  with  their  own  consent^  to  employ  capable  per¬ 
+sons,  of  good  moral  character,  to  instruct  them  in  the  mode  of  agriculture 
+suited  to  tlieir  situation;  and  for  teaching  their  children  in  reading,  writing, 
+and  arithmetic;  and  for  performing  such  other  duties  as  may  be  enjoined,  ac¬ 
+cording  to  such  instructions  and  rules  as  the  President  may  give  and  pre¬ 
+scribe  tor  the  regulation  of  their  conduct  in  the  discharge  of  their  duties.” 
+
+This  act  avowedly  contemplates  the  preservation  of  the  Indian  nations  as 
+an  object  sought  by  the  United  States,  and  propqsesto  eftect  this  object  by  civili  ¬ 
+zing  and  converting  them  from  hunters  into  agriculturists.  Though  the  Chero¬ 
+kees  had  already  made  considerable  progress  in  this  improvement,  it  cannot  be 
+doubted  that  the  general  words  of  the  act  comprehend  them.  Their  advance 
+in  the  “  habits  and  arts  of  civilization,”  rather  encouraged  perseverance  in  the 
+laudable  exertions  still  farther  to  meliorate  their  condition.  This  act  furnishes 
+strong  additional  evidence  of  a  settled  purpose  to  fix  the  Indians  in  their 
+country  by  giving  them  security  at  home. 
+
+The  treaties  and  laws  of  the  United  States  contemplate  the  Indian  territory 
+as  completely  separated  from  that  of  the  States;  and  provide  that  all  inter¬ 
+course  with  them  shall  be  carried  on  exclusively  by  the  Government  of  the 
+Union. 
+
+Is  this  the  rightful  exercise  of  power,  or  is  it  usurpation? 
+
+While  these  Spites  w'ere  colonies,  this  power,  in  its  utmost  extent,  was  ad¬ 
+mitted  to  reside  in  the  crowm.  When  our  Revolutionary  struggle  commenced, 
+Congress  was  composed  of  an  assemblage  of  deputies  acting  under  specific 
+powers  granted  by  the  Legislatures,  or  conventions  of  the  several  colonies.  It 
+was  a  great  popular  movement,  not  perfectly  organized,  nor  were  the  respec¬ 
+tive  powers  of  those  who  were  entrusted  with  the  management  of  aftairs  accu¬ 
+rately  defined.  The  necessities  of  our  situation  produced  a  general  convic- 
+2 
+
+
+18 
+
+tion  that  those  measures  whicli  coucerned  all,  must  be  transacted  by  a  body 
+in  which  the  representatives  of  all  were  assembled,  and  which  could  com¬ 
+mand  the  confidence  of  all;  Congress,  therefore,  was  considered  as  invested 
+with  all  the  powers  of  war  and  peace,  and  Congress  dissolved  our  connexion 
+with  the  mother  country,  and  declared  these  United  Colonies  to  be  indepen¬ 
+dent  States.  Without  any  written  definition  of  powers,  they  employed  di¬ 
+plomatic  agents  to  represent  the  United  States  at  the  several  Courts  of  Eu¬ 
+rope;  oftered  to  negotiate  treaties  with  them^  and  did  actually  negotiate  trea¬ 
+ties  with  Franco.  From  the  same  necessity,  and  on  the  same  principles, 
+Congress  assumed  the  management  of  Indian  affairs;  first  in  the  name  of  these 
+United  Colonies,  and  afterwards  in  the  name  of  the  United  States.  Early  at¬ 
+tempts  were  made  at  negotiation,  and  to  regulate  trade  with  them.  These 
+not  proving  successful,  war  was  carried  on  under  the  direction,  and  with  the 
+forces,  of  the  United  States,  and  the  efforts  to  make  peace,  by  treaty,  were 
+earnest  and  incessant.  The  Confederation  found  Congress  in  the  exercise  of  the 
+same  powers  of  peace  and  war,  in  our  relations  with  Indian  nations,  as  with 
+those  of  Europe.  Such  was  the  state  of  things  when  the  Confederation  was 
+adopted.  That  instrument  surrendered  the  powers  of  peace  and  war  to  Con- 
+gressj  and  prohibited  them  to  the  States,  respectively,  unless  a  State  be  actu¬ 
+ally  invaded,  “  or  shall  have  received  certain  advice  of  a  resolution  being 
+formed  by  some  nation  of  Indians  to  invade  such  State,  and  the  danger  is  so 
+imminent  as  not  to  admit  of  delay  till  the  United  States  in  Congress  assem¬ 
+bled  can  be  consulted.”  This  instrument  also  gave  the  United  States  in  Con¬ 
+gress  assembled  the  sole  and  exclusive  right  of  ‘  ‘  regulating  the  trade  and 
+managing  all  the  affairs  with  the  Indians,  not  members  of  any  of  the  States: 
+Provided^  That  the  legislative  power  of  any  State  within  its  own  limits  be 
+not  infringed  or  violated.” 
+
+The  ambiguous  phrases  which  follow  the  grant  of  power  to  the  United  States, 
+were  so  construed  by  the  States  of  North  Carolina  and  Georgia  as  to  annul 
+the  power  itself.  The  discontents  and  confusion  resulting  from  these  conflict¬ 
+ing  claims,  produced  representations  to  Congress,  which  were  referred  to  a 
+committee,  who  made  their  report  in  1787.  The  report  does  not  assent  to  the 
+construction  of  the  two  States,  but  recommends  an  accommodation,  by  liberal 
+cessions  of  territory,  or  by  an  admission,  on  their  part,  of  the  powers  claimed 
+by  Congress.  The  correct  exposition  of  this  article  is  rendered  unnecessary 
+by  the  adoption  of  our  existing  constitution.  That  instrument  confers  on  Con¬ 
+gress  the  powers  of  war  and  peace;  of  making  treaties,  and  of  regulating  com¬ 
+merce  with  foreign  nations,  and  among  the  several  States,  and  with  the  In¬ 
+dian  tribes.  These  powers  comprehend  all  that  is  required  for  the  regulation 
+of  our  intercourse  with  the  Indians.  They  are  not  limited  by  any  restrictions 
+on  their  free  actions.  The  shackles  imposed  on  this  power,  in  the  Confedera¬ 
+tion,  are  discarded. 
+
+The  Indian  nations  had  always  been  considered  as  distinct,  independent 
+political  communities,  retaining  their  original  natural  rights,  as  the  undis¬ 
+puted  possessors  of  the  soil,  from  time  immemorial,  with  the  single  ex¬ 
+ception  of  that  imposed  by  irresistible  power,  which  excluded  them  from 
+intercourse  with  any  other  European  potentate  than  the  first  discoverer 
+of  the  coast  of  the  particular  region  claimed:  and  this  was  a  restriction 
+which  those  European  potentates  imposed  on  themselves,  as  well  as  on  the 
+Indians.  The  very  term,  “nation,  ”  so  generally  applied  to  them,jneans  “ a 
+People  distinct  from  others.  ”  The  constitution,  by  declaring  treaties  al- 
+j-eady  made,  as  well  as  those  to  be  made,  to  be  the  supreme  law  of  the  land, 
+has  adopted  and  sanctioned  the  previous  treaties  with  the  Indian  nations,  and, 
+conseqentl^,  admits  their  rankamongthose  Powers  who  are  capable  of  making 
+treaties.  The  words  “treaty”  and  “nation”  are  words  ot  our  own  lan¬ 
+guage,  selected  in  our  diplomatic  and  legislative  proceedings,  by  ourselves, 
+liaving  each  a  definite  and  well  understood  meaning.  AVe  have  applied  them 
+to  Indians,  as  we  have  applied  them  to  the  other  nations  of  the  earth.  They 
+are  applied  to  all  in  the  same  sense. 
+
+Georgia,  herself,  has  furnished  conclusive  evidence  that  her  former  opinions 
+on  this  subject  concurred  with  those  entertained  by  her  sister  States,  and  by 
+the  Government  of  the  United  States.  Various  acts  of  her  Legislature  have 
+been  cited  in  the  aigument,  including  the  contract  of  cession  made  in  the  year 
+
+
+19 
+
+1802,  all  tending  to  prove  her  acquiescence  in  the  universal  conviction  tliat  the 
+Indian  nations  possessed  a  full  right  to  the  lands  they  occupied,  until  that 
+right  should  be  extinguished  by  the  United  States,  with  their  consent;  that 
+their  territory  was  separated  from  that  of  any  State  within  whose  chartered 
+limits  they  might  reside,  by  a  boundary  line,  established  by  treaties;  that, 
+within  their  boundaiy,  they  possessed  rights  with  which  no  State  could  inter¬ 
+fere;  and  that  the  whole  power  of  regulating  the  intercourse  with  them,  was 
+vested  in  the  United  States.  A  review  of  tneseacts,  on  the  part  of  Georgia, 
+would  occupy  too  much  time,  and  is  the  less  necessary,  because  they  have 
+been  accurately  detailed  in  tlie  argument  at  the  bar.  Her  new  series  of  laws, 
+rnanifesting  her  abandonment  of  these  opinions,  appears  to  have  commenced 
+in  December,  1828. 
+
+In  opposition  to  t^is  original  right,  possessed  by  tJie  undisputed  occupants  qf 
+every  country,  to  tiiis  recognition  of  that  right,  which  is  evidenced  by  our  history, 
+in  every  change  through  which  we  have  passed,  is  placed  the  charters  granted 
+by  the  monarch  of  a  distant  and  distinct  region,  parcelling  out  a  territory 
+in  possession  of  others,  whom  he  could  not  remove,  and  did  not  attempt  to 
+remove,  and  the  cession  made  of  his  claims,  by  the  treaty  of  peace. 
+
+The  actual  state  of  things  at  the  time,  and  all  history  since,  explain  these 
+charters;  and  the  King  of  Great  Britain,  at  the  treaty  of  peace,  could  cede 
+only  what  belonged  to  his  crown.  These  nevyly  asserted  titles  can  derive  no 
+aid  from  the  articles  so  often  repeated  in  Indian  treaties,  extending  to  them, 
+first,  the  protection  of  Great  Britain,  and  afterwards,  that  of  me  United 
+States.  These  articles  are  associated  with  others,  recognizing  their  title  to 
+self  government.  The  very  fact  of  repeated  treaties  with  them  recognizes  it; 
+and  the  settled  doctrine  of  thela\y  of  nations  is,  that  a  weaker  power  does  not 
+surrender  its  independence — its  right  to  self  government — by  associating  with 
+a  stronger,  and  taking  its  protection.  A  weak  State,  in  order  to  provide  for 
+its  safety,  may  place  itself  under  the  protection  of  one  more  powerful,  without 
+stripping  itself  of  the  right  of  government,  and  ceasing  to  be  a  State'.  Exam¬ 
+ples  of  this  kind  are  not  wanting  in  Europe.  “  Tributary  and  feudatory 
+States,”  says  Vattel,  “  do  not  thereby  cease  to  be  sovereign  and  independent 
+States,  so  long  as  self  government  and  sovereign  and  independent  authority 
+is  left  in  the  administi-ation  of  the  State.”  At  the  present  day,  more  than 
+one  State  may  be  considered  as  holding  its  right  of  self  government  under 
+the  guarantee  and  protection  of  one  or  more  allies.  ^ 
+
+The  Cherokee  nation,  then,  is  a  distinct  community,  occupying  its  own  ter¬ 
+ritory,  with  boundaries  accurately  described,  in  which  the  laws  of  Georgia  can 
+have  no  force,  and  which  the  citizens  of  Georgia  have  no  right  to  enter,  but 
+with  the  assent  of  the  Cherokees  themselves,  or  in  conformity  with  treaties, 
+and  with  the  acts  of  Congress.  The  whole  intercourse  between  the  United 
+States  and  this  nation,  is,  by  our  constitution  and  laws,  vested  in  the  Govern¬ 
+ment  of  the  United  States. 
+
+The  act  of  tlie  State  of  Georgia,  under  which  the  plaintiff  in  error  was  pro¬ 
+secuted,  is  consequently  void,  and  the  judgment  a  nullity.  Can  this  Court  re¬ 
+vise  and  reverse  it.^ 
+
+If  the  objection  to  the  system  of  legislation,  lately  adopted  by  the  Legisla¬ 
+ture  of  Georgia,  in  relation  to  the  Cherokee  nation,  was"cniifined  to  its  extra¬ 
+territorial  operation,  the  objection,  though  complete,  so  far  as  respected  mere 
+right,  would  give  this  Court  no  power  over  the  subject.  But  it  goes  much 
+further.  If  the  view  which  has  been  taken  be  correct,  and  we  think  it  is,  the 
+acts  of  Georgia  are  repugnant  to  the  constitution,  laws,  and  treaties,  of  the 
+United  States. 
+
+They  interfere  forcibly  with  the  relations  established  between  the  United 
+States  and  tlie  Cherokee  nation,  the  regulation  of  which,  according  to  the  set¬ 
+tled  principles  of  our  constitution,  are  committed  exclusively  to  the  Govern¬ 
+ment  of  the  Union. 
+
+They  are  indirect  hostility  with  treaties,  repeated  in  a  succession  of  years, 
+which  mark  out  the  boundary  that  separates  the  Cherokee  country  from 
+Georgia;  guaranty  to  them  all  the  land  within  their  boundary;  solemnly 
+pledge  the  faith  of  the  United  States  to  restrain  their  citizens  from  trespas¬ 
+sing  on  it;  and  recognize  the  pre-existing  power  of  the  nation  to  govern  itself. 
+
+
+20 
+
+They  are  in  equal  hostiliiy  with  the  acts  of  Congress  for  regulating  this  in- 
+lercourse  and  giving  effect  to  the  treaties. 
+
+The  forcible  sei/Aue  and  abduction  of  the  plaintiff'  in  error,  who  was  residing 
+in  the  nation,  with  its  permission,  and  by  authority  of  the  President  of  the 
+United  States,  is  also  a  violation  of  the  acts  which  authorize  the  Chief  Magis¬ 
+trate  to  exercise  this  authoritv. 
+
+Will  these  powerful  considerations  avail  the  plaintiff*  in  error?  We  think 
+they  will.  lie  was  seized,  and  forcibly  carried  away,  while  under  guardian¬ 
+ship  of  treaties  guarantying  the  country  in  which  he  resided,  and  taking  it 
+under  the  protection  of  the  United  States.  He  was  seized  while  performing, 
+under  the  sanction  of  the  Cliief  Magistrate  of  the  Union,  those  duties  whi^ 
+the  humane  policy  adopted  by  Congress  had  recommended.  lie  was  appre¬ 
+hended,  tried,  and  condemned,  under  color  of  a  law  which  has  been  shown  to 
+be  repugnant  to  the  constitution,  laws,  and  treaties,  of  the  United  States. 
+Had  a  judgment,  liable  to  the  same  objections,  been  rendered  for  properly, 
+none  would  question  the  jurisdiction  of  this  Court.  It  cannot  be  less  clear 
+when  the  judgment  aft'ects  personal  liberty,  and  inflicts  disgracefu  punish¬ 
+ment,  if  puni^ment  could  disgrace  when  inflicted  on  innocence.  The  plain¬ 
+tiff’  in  error  is  not  less  interested  in  the  operation  of  this  unconstitutional 
+law  than  if  it  aft'ected  his  property.  He  is  not  less  entitled  to  the  protection 
+of  the  constitution,  laws,  and  treaties,  of  his  country. 
+
+It  is  the  opinion  of  this  Court  that  the  judgment  of  the  Superior  Court  for 
+the  county  of  Gwinnett,  in  the  State  of  Georgia,  condemning  Samuel  A. 
+Worcester  to  hard  labor,  in  the  penitentiary  of  the  State  of  Georgia,  for  four 
+years,  was  pronounced  by  that  Court  under  color  of  a  law  which  is  void,  as 
+being  repugnant  to  the  constitution,  treaties,  and  laws  of  the  United  States, 
+and  ought,  therefore,  to  be  reversed  and  annulled. 
+
+
+Mr.  Justice  McLean.  As  this  case  involves  principles  of  the  highest  im¬ 
+portance,  and  may  lead  to  consequences  which  shall  have  an  enduring  influ¬ 
+ence  on  the  institutions  of  this  country;  and  as  there  are  some  points  in  the 
+case  on  which  I  wish  to  state,  distinctly,  ray  opinion,  I  embrace  the  privilege 
+of  doing  so. 
+
+With  the  decision,  just  given,  I  concur. 
+
+The  plaintiff*  in  error  was  indicted  under  a  law  of  Georgia,  “  for  residing  in 
+that  part  of  the  Cherokee  nation  attached,  by  the  laws  of  said  State,  to  the 
+county  of  Gwinnett,  without  a  licence  or  permit  from  his  Excellency  the 
+Governor  of  the  State,  or  from  any  agent  authorized  by  his  Excellency  the 
+Governor  to  grant  such  permit  or  licence,  and  without  having  taken  the  oath 
+to  support  and  defend  the  constitution  and  laws  of  the  State  of  Georgia,  and 
+uprightly  to  demean  himself  as  a  citizen  thereof.” 
+
+On  this  indictment  the  defendant  was  arrested,  and,  on  being  arraigned  be¬ 
+fore  the  Superior  Court  for  Gwinnett  county,  he  filed,  in  substance,  the 
+following  plea: 
+
+He  admits  that,  on  the  fifteenth  of  July,  eighteen  hundred  and  thirty-one, 
+he  was,  and  still  continued  to  be,  a  resident  in  the  Cherokee  nation,  and  that 
+the  crime,  if  any  were  committed,  was  committed  at  the  town  of  New  Echo- 
+ta,  in  said  nation,  out  of  the  jurisdiction  of  the  court.  That  he  is  a  citizen  of 
+Vermont,  and  that  he  entered  the  Indian  country  in  the  capacity  of  a  duly 
+authorized  missionary,  of  the  American  Board  of  Commissioners  lor  Foreign 
+Missions,  under  the  authority  of  the  President  of  the  United  States,  and  has 
+not  since  been  required  by  him  to  leave  it.  That  he  was,  at  the  time  of  his 
+arrest,  engaged  in  preaching  the  Gospel  to  the  Cherokee  Indians,  and  in  trans¬ 
+lating  the  sacred  scriptures  into  their  language,  with  the  permission  and 
+approval  of  the  Cherokee  nation,  and  in  accordance  with  the  humane  policy 
+of  the  Government  of  the  United  States,  for  the  improvement  of  the  Indians. 
+
+He  then  states,  as  a  bar  to  the  prosecution,  certairi  treaties  made  between 
+the  United  States  and  the  Cherokee  Indians,  by  which  the  possession  of  the 
+territory  they  now  inhabit  was  solemnly  guarantied  to  them;  and,  also,  by 
+a  certain  act  of  Congress,  passed  in  March,  eighteen  hundred  and  two,  en- 
+
+
+21 
+
+titled  “  An  act  to  regulate  trade  and  intercourse  with  the  Indian  tribes.”  He 
+also  alleges,  that  this  subject,  by  tlie  constitution  of  the  United  States,  is 
+exclusively  vested  in  Congress;  and  that  the  law  of  Georgia,  being  repug¬ 
+nant  to  the  constitution  of  the  United  States,  to  the  treaties  referred  to,  and 
+to  the  act  of  Congress  specified,  is  void,  and  cannot  be  enforced  against  hini. 
+
+This  plea  -was  overruled  by  the  court,  and  the  defendant  pleaded  not  guilty. 
+
+The  jury  returned  a  verdict  of  guilty;  and  the  defendant  was  sentenced,  by 
+the  Court,  to  be  kept  in  close  custody,  by  the  sheriff  of  the  county,  until  he 
+could  be  transported  to  the  penitentiary  of  the  State,  and  the  keeper  thereof 
+was  directed  to  receive  him  into  custody,  and  keep  him  at  hard  labor  in  tlie 
+penitentiary,  during  the  term  of  four  years. 
+
+Another  individual  was  included  in  the  same  indictment,  and  joined  in  the 
+plea  to  the  jurisdiction  of  the  court,  and  was  also  included  in  the  sentence, 
+but  his  name  is  not  adverted  to,  because  the  principles  of  the  case  are  fully 
+presented,  in  the  above  statement. 
+
+To  reverse  this  judgment,  a  wu'it  of  error  was  obtained,  wliich,  having  been 
+returned,  with  the  record  of  the  proceedings,  is  now  before  this  Court. 
+
+The  first  question  which  it  becomes  necessary  to  examine,  is,  whether  the 
+record  has  been  duly  certified,  so  as  to  bring  the  proceedings  regularly  before 
+this  tribunal. 
+
+A  writ  of  error  w'as  allowed,  in  this  case,  by  one  of  the  Justices  of  this 
+Court,  and  the  requisite  security  taken.  A  citation  was  also  issued,  in  the 
+form  pi-escribed,  to  the  State  of  Georgia,  a  true  copy  of  which,  as  appears  by 
+the  oath  of  William  Patten,  was  delivered  to  the  Governor,  on  the  twenty- 
+fourth  day  of  November  last;  and  that  another  true  copy  was  delivered,  on 
+tlie  twenty-second  day  of  the  same  month,  to  the  Attorney  General  of  the 
+State. 
+
+The  record  was  returned  by  the  clerk,  under  the  seal  of  the  Court,  who 
+certifies  that  it  is  a  full  and  complete  exemplification  of  the  proceedings  and 
+judgment  had  in  the  case;  and,>he  further  certifies,  that  the  original  bond, 
+and  a  copy  of  the  writ  of  error,  were  duly  deposited  and  filed  in  the  clerk’s 
+office  of  said  court,  on  the  tenth  day  of  November  last. 
+
+Is  it  necessary,  in  such  a  case,  that  the  record  should  be  certified  by  the 
+Judge  who  held  the  court? 
+
+In  the  case  of  Martin  vs.  Hunter’s  lessee,  which  was  a  w-rit  of  error  to  the 
+court  of  appeals  of  Virginia,  it  ’was  objected  that  tlie  return  to  the  writ  of 
+error  ’was  defective,  because  the  record  was  not  so  certified;  but  the  Court,  in 
+that  case,  said,  “  the  forms  of  process,  and  the  modes  of  proceeding  in  the  ex¬ 
+ercise  of  jurisdiction,  are,  with  few  exceptions,  left  by  the  Legislature  to  be 
+regulated  and  changed  as  this  court  may,  in  its  discretion,  deem  expedient.” 
+Bya  rule  of  this  Court,  “  the  return  of  a  copy  of  a  record  of  the  proper  Court, 
+annexed  to  the  writ  of  error,  is  declared  to  be  a  sufficient  compliance  with  the 
+mandate  of  the  writ.”  The  record,  in  this  case,  is  duly  certified  by  the  clerk 
+of  the  Court  of  Appeals,  and  annexed  to  the  writ  of  error.  The  objection, 
+therefore,  which  has  been  urged  to  the  sufficiency  of  the  return,  cannot  pre¬ 
+vail.” — (1  Wheat.  304.) 
+
+In  9  Wheat.  52G,  in  tiie  case  of  Stewart  vs.  Ingle  and  others,  which  was  a 
+writ  of  error  to  the  Circuit  Court  for  the  District  of  Columbia,  a  certiorari 
+was  issued,  upon  a  suggestion  of  diminution  in  the  record,  which  was  returned 
+by  the  clerk  with  another  record;  whereupon,  a  motion  was  made  for  a  new 
+certiorari,  on  the  ground  that  the  return  ought  to  have  been  made  by  the  judge 
+of  the  court  below,  and  not  by  the  clerk.  The  wa  it  of  certiorari,  it  is  known, 
+like  the  writ  of  error,  is  directetl  to  the  court. 
+
+Mr.  Justice  Washington,  after  consultation  with  the  Judges,  stated  that, 
+according  to  the  rules  and  practice  of  the  Court,  a  return  made  by  the  clerk 
+was  a  sufficient  return. 
+
+To  ascertain  wJiat  has  been  the  general  course  of  practice  on  this  subject, 
+an  examination  has  been  made  into  the  manner  in  which  records  have  been 
+certified  from  State  Courts  to  this  Court;  and  it  appears  that,  in  the  year 
+eighteen  hundred  and  seventeen,  six  causes  were  certified,  in  obedience  to 
+writs  of  error,  by  the  clerk,  under  the  seal  of  the  Court.  In  the  year  eighteen 
+
+
+22 
+
+hundred  and  nineteen,  two  were  so  certified,  one  of  them  being  the  case  of 
+McCullough  vs.  the  State  of  Maryland. 
+
+In  the  year  eighteen  hundred  and  twenty-one,  three  cases  were  so  certified; 
+and  in  the  year  eighteen  hundred  and  twenty-three,  there  was  one.  In 
+eighteen  hundred  and  twenty-seven,  there  were  five,  and  in  the  ensuing  year, 
+seven. 
+
+In  the  year  eighteen  hundred  and  thirty,  there  were  eight  causes  so  certi¬ 
+fied,  in  five  of  which,  a  State  was  a  party  on  the  record.  There  were  three 
+causes  thus  certified  in  the  year  eighteen  hundred  and  thirty-one,  and  five  in 
+the  present  year. 
+
+During  the  above  periods,  there  were  only  fifteen  causes  from  State  Courts, 
+where  the  records  were  certified  by  the  Court  or  the  presiding  Judge,  and  one 
+of  these  was  the  case  of  Cohens’  vs.  the  State  of  Virginia. 
+
+This  court  adopted  the  following  rule  on  this  subject,  in  seventeen  hundred 
+and  ninety -seven: 
+
+“  It  is  ordered  by  the  Court,  that  the  clerk  of  the  Court  to  which  any  writ 
+of  error  shall  be  directed,  may  make  the  return  of  the  same,  6y  transmitting 
+a  true  copy  of  the  record,  and  of  all  proceedings  in  the  cause,  under  his  hand, 
+and  the  seal  of  the  Court.” 
+
+The  power  of  the  Court  to  adopt  this  rule,  cannot  be  questioned: "and  it 
+seems  to  have  regulated  the  practice  ever,  since  its  adoption.  In  some  cases, 
+the  certificate  of  the  Court,  or  the  presiding  Judge,  has  been  affixed  to  the  re¬ 
+cord;  but  this  Court  has  decided,  where  the  question  has  been  raised,  that  such 
+
+certificate  is  unnecessary.  ^ 
+
+So  far  as  the  authentication  of  the  record  is  concerned,  it  is  impossible  to 
+make  a  distinction  between  a  civil  and  a  criminal  case.  What  may  be  suffi¬ 
+cient  to  autlienticate  the  proceedings  in  a  civil  case,  must  be  equally  so  in  a 
+criminal  one.  The  verity  of  the  record  is  of  as  much  importance  in  the  one 
+case  as  the  other. 
+
+This  is  a  question  of  practice,  and  it  would  seem  that,  if  any  one  point  in 
+the  practice  of  this  Court  can  be  considered  as  settled,  this  one  must  be  so 
+considered. 
+
+In  the  progress  of  the  investigation,  the  next  inquiry  which  seems  naturally 
+to  arise,  is,  whether  this  is  a  case  in  which  a  writ  of  error  may  be  issued. 
+
+By  the  twenty -fifth  section  of  the  Judiciary  act  of  seventeen  hundred  and 
+eighty-nine,  it  is  provided,  that  a  final  judgment  or  decree  in  any  suit  in  the 
+highest  court  of  law  or  equity  of  a  State,  in  which  a  decision  in  the  suit  could 
+be  had,  where  is  drawn  in  question  the  validity  of  a  treaty,  or  statute  of,  or 
+an  authority  exercised  under,  the  United  States,  and  the  decision  is  against 
+their  validity;  or  where  is  drawn  in  question  the  validity  of  a  statute  of,  or  an 
+autliority  exercised  under,  any  State,  on  the  ground  of  their  being  repugnant 
+to  the  constitution,  treaties,  or  laws,  of  the  United  States,  and  the  decision  is 
+in  favor  of  such  their  validity;  or  where  is  drawn  in  question  the  construction 
+of  any  clause  of  the  constitution,  or  of  a  treaty  or  statute  of,  or  commission 
+held  under,  the  United  States,  and  the  decision  is  against  the  title,  right,  pri¬ 
+vilege,  or  exemption,  specially  set  up  or  claimed  by  either  party,  under  such 
+clause  of  the  said  constitution,  treaty,  statute,  or  commission,  may  be  re-ex¬ 
+amined,  and  reversed  or  affirmed,  in  the  Supreme  Court  of  the  United 
+States.” 
+
+Doubts  have  been  expressed  whether  a  writ  of  error  to  a  State  Court  is  not 
+limited  to  civil  cases.  These  doubts  could  not  have  been  suggested  by  read¬ 
+ing  the  above  section.  Its  provisions  apply  as  well  to  criminal  as  to  civil 
+cases,  where  the  constitution,  treaties,  or  laws,  of  the  United  States,  come  in 
+conflict  with  the  laws  of  a  State;  and  the  latter  is  sustained  by  the  decision 
+of  the  Court. 
+
+It  has  been  said,  that  this  Court  can  have  no  power  to  arrest  the  proceed¬ 
+ings  of  a  State  tribunal,  in  the  enforcement  of  the  criminal  laws  of  the  State. 
+This  is  undoubtedly  true,  so  long  as  a  State  Court,  in  the  execution  of  its 
+penal  laws,  shall  not  infringe  upon  the  constitution  of  the  United  States,  or 
+some  treaty  or  law  of  the  Union. 
+
+Suppose  a  State  should  make  it  penal  for  an  officer  of  the  United  States 
+to  discharge  his  duties  within  its  jurisdiction;  as,  for  instance,  a  land  officer, 
+
+
+23 
+
+an  officer  of  the  customs,  or  a  Postmaster,  and  punish  tlie  offender  by  confine¬ 
+ment  in  the  penitentiary:  could  not  the  Supreme  Court  of  the  United  States 
+interpose  their  power,  and  arrest  or  reverse  the  State  proceedings?  Cases  of 
+this  kind  are  so  palpable,  that  they  need  only  to  be  stated,  to  gain  the  assent 
+of  every  judicious  mind.  And  would  not  this  be  an  interference  with  the 
+administration  of  the  criminal  laws  of  a  State? 
+
+This  Court  have  repeatedly  decided,  that  they  have  no  appellate  jurisdiction 
+in  criminal  cases,  from  the  Circuit  Courts  of  the  United  States:  writs  of  error 
+and  appeals  are  given  from  those  Courts  only  in  civil  cases.  But,  even  in 
+those  Courts,  where  the  Judges  are  divided  on  any  point,  in  a  criminal  case, 
+the  point  may  be  brought  before  this  Court,  under  a  general  provision  in  cases 
+of  division  of  opinion. 
+
+Jurisdiction  is  taken  in  the  case  under  consideration  exclusively,  by  the 
+provisions  of  the  25th  section  of  the  law  which  has  been  quoted.  These  pro¬ 
+visions,  as  has  been  remarked,  apply,  indiscriminately,  to  criminal  and  civil 
+cases,  wherever  a  right  is  claimed  under  the  constitution,  treaties,  or  laws,  ot 
+the  United  States,  and  the  decision,  by  the  State  Court,  is  against  such  right. 
+In  the  present  case,  the  decision  was  against  the  right  expressly  set  up  by 
+the  defendant,  and  it  was  made  by  the  highest  judicial  tribunal  ol  Georgia. 
+
+To  give  jurisdiction  in  such  a  case,  this  Court  need  look  no  further  than 
+to  ascertain,  whether  the  right,  thus  asserted,  was  decided  against  by  the 
+State  Court.  The  case  is  clear  of  difficulty  on  this  point. 
+
+The  name  of  the  State  of  Georgia  is  used  in  this  case,  because  such  was 
+the  designation  given  to  the  cause  in  the  State  Court.  No  one  ever  supposed, 
+that  the  State,  in  its  sovereign  capacity,  in  such  a  case,  is  a  party  to  the  cause. 
+The  form  of  the  prosecution  here,  must  be  the  same  as  it  was  in  the  State 
+Court;  but  so  far  as  the  name  of  the  State  is  used,  it  is  matter  of  form.  Under 
+a  rule  of  this  Court,  notice  was  given  to  the  Governor  and  Attorney  General 
+of  the  State,  because  it  is  a  part  of  their  duty  to  see  that  the  laws  of  the  State 
+are  executed.^ 
+
+In  prosecutions  for  violations  of  the  penal  laws  of  the  Union,  the  name  of 
+the  United  States  is  used  in  tlie  same  manner.  Whether  the  prosecution  be 
+Tinder  a  Federal  or  State  law,  the  defendant  has  a  right  to  question  the  con¬ 
+stitutionality  of  the  law. 
+
+Can  any  doubt  exist  as  to  the  power  of  Congress  to  pass  the  law,  under 
+which  jurisdiction  is  taken  in  this  case?  Since  its  passage,  in  seventeen  hun¬ 
+dred  and  eighty-nine,  it  has  been  the  law  of  the  land ;  and  has  been  sanctioned 
+by  an  uninterrupted  course  of  decisions  in  this  Court,  and  acquiesced  in  by 
+the  State  tribunals,  with  perhaps  a  solitary  exception:  and  whenever  the  atten¬ 
+tion  of  the  National  Legislature  has  been  called  to  the  subject,  their  sanction 
+has  been  given  to  the  law,  by  so  large  a  majority  as  to  approach  almost  to 
+unanimity. 
+
+Of  the  policy  of  this  act  there  can  be  as  little  doubt  as  of  the  right  of  Con¬ 
+gress  to  pass  it. 
+
+The  constitution  of  the  United  States  was  formed,  not,  in  my  opinion,  as 
+some  have  contended,  by  the  People  of  the  United  States,  nor,  as  others,  by 
+the  States;  but  b v  a  combined  power,  exercised  by  the  People,  through  their 
+delegates,  limited  in  their  sanctions,  to  the  respective  States. 
+
+Had  the  constitution  emanated  from  the  People,  and  the  States  had  been 
+referred  to,  merely  as  convenient  districts,  by  which  the  public  expression 
+could  be  ascertained,  the  popular  vote  throughout  the  Union  would  have  been 
+the  only  rule  for  the  adoption  of  the  constitution.  This  course  was  not  pur¬ 
+sued;  and  in  this  fact,  it  clearly  appears  that  our  fundamental  law  was  not 
+formed,  exclusive!}^,  by  the  popular  suffrage  of  the  People. 
+
+The  vote  of  the  People  w^as  limited  to  the  respective  States  in  w  hich  they 
+resided.  So  that  it  appears  there  was  an  expression  of  popular  suffrage  and 
+State  sanction,  most  happily  united,  in  the  adoption  of  the  constitution  of  the 
+Union. 
+
+Whatever  differences  of  opinion  may  exist,  as  to  the  means  by  which  the 
+constitution  w'as  adopted,  there  wmuld  seem  to  be  no  ground  for  any  differ¬ 
+ence  as  to  certain  powders  conferred  by  it. 
+
+
+24 
+
+Tliree  co-ordinate  branches  of  the  Government  were  estahlislied;  the  Exe¬ 
+cutive,  Legislative,  and  Judicial.  These  branches  are  essential  to  the  exist¬ 
+ence  of  any  free  government,  and  that  they  should  possess  powers,  in  their 
+respective  spheres,  co-extensive  with  each  other. 
+
+If  the  Executive  have  not  powers  which  will  enable  him  to  execute  the 
+functions  of  his  office,  the  system  is  essentially  defective;  as  those  duties 
+must,  in  such  case,  he  discharged  by  one  of  the  other  branches.  This  would 
+destroy  that  balance  which  is  admitted  to  be  essential  to  the  existence  of  free 
+government,  by  the  wisest  and  most  enlightened  statesmen  of  the  present 
+day. 
+
+It  is  not  less  important  that  the  Legislative  power  should  be  exercised  by 
+the  appropriate  branch  of  the  Goveimment,  than  that  the  Executive  duties 
+should  devolve  upon  the  proper  functionary.  And  if  the  Judicial  power  fall 
+short  of  giving  eftect  to  the  laws  of  the  Union,  the  existence  of  the  Federal 
+Government  is  at  an  end. 
+
+It  is  in  vain,  and  worse  than  in  vain,  that  the  National  Legislature  enact 
+laws,  if  those  laws  are  to  remain  upon  the  statute  book  as  monuments  of  the 
+imbecility  of  the  national  power.  It  is  in  vain  that  the  Executive  is  called  to 
+superintend  the  execution  of  the  laws,  if  he  have  no  power  to  aid  in  their  en¬ 
+forcement. 
+
+Sucli  weakness  and  folly  are,  in  nodegi’ee,  chargeable  to  the  distinguished 
+men  tlirough  whose  instrumentality  the  constitution  was  formed.  The  pow¬ 
+ers  given,  it  is  true,  are  limited;  and  no  powers,  which  are  not  expressly 
+given,  can  be  exercised  by  the  Federal  Government:  but,  where  given,  they 
+are  supreme.  Within  the  sphere  allotted  to  them,  the  co-ordinate  branches 
+of  the  General  Government  revolve,  unobstructed  by  any  legitimate  exercise 
+of  power  by  the  State  Governments.  The  powers  exclusively  given  to  the 
+Federal  Government  are  limitations  upon  the  State  authorities.  But,  with 
+the  exception  of  these  limitations,  the  States  are  supreme;  and  their  sove¬ 
+reignty  can  be  no  more  invaded  by  the  action  of  the  General  Government, 
+than  the  action  of  the  State  Governments  can  arrest,  or  obstruct,  the  course 
+of  the  national  power. 
+
+In  the  second  section  of  the  third  article  of  the  constitution,  it  is  declared, 
+that  the  Judicial  power  shall  extend  to  all  cases,  in  law  and  equity,  arising 
+under  the  constitution,  the  laws  of  the  United  States,  and  treaties  made,  or 
+which  shall  be  made,  under  their  authority. 
+
+Having  shown  that  a  writ  of  error  will  lie  in  this  case,  and  that  the  record 
+has  been  duly  certified,  the  next  inquiry  that  arises  is,  what  are  the  acts 
+of  the  United  States  which  relate  to  the  Cherokee  Indians  and  the  acts  of 
+Georgia;  and  were  these  acts  of  the  United  States  sanctioned  by  the  federal 
+constitution  ? 
+
+Among  the  enumerated  powers  of  Congress,  contained  in  the  eighth  section 
+of  the  first  article  of  the  constitution,  it  is  declared  “  that  Congress  shall  have 
+power  to  regulate  commerce  with  foreign  nations,  and  among  the  Indian 
+ti  ibes.”  By  the  Articles  of  Confederation,  which  were  adopted  on  the  ninth 
+day  of  July,  seventeen  hundred  and  seventy-eight,  it  was  provided  “  that 
+the  United  States,  in  Congress  assembled,  shall  also  have  the  sole  and  exclu¬ 
+sive  right  and  power  of  regulating  the  alloy  and  value  of  coin  struck,  by  their 
+own  authority,  or  by  that  of  the  respective  States;  fixing  the  standard  of 
+weights  and  measures  throughout  the  United  States;  regulating  the  trade  and 
+management  of  all  affairs  with  the  Indians,  not  members  of  any  of  the  States: 
+Provided^  that  the  legislative  right  of  any  State,  within  its  own  limits,  be  not 
+infringed  or  violated. 
+
+As  early  as  June,  seventeen  hundred  and  seventy- five,  and  before  the 
+adoption  of  the  Articles  of  Confederation,  Congress  took  into  their  considera¬ 
+tion  the  subject  of  Indian  affairs.  The  Indian  country  was  divided  into  three 
+departments,  and  the  superintendence  of  each  was  committed  to  commission¬ 
+ers,  who  were  authorized  to  hold  treaties  with  the  Indians,  make  disburse¬ 
+ments  of  money,  for  their  use,  and  to  discharge  various  duties,  designed  to 
+preserve  peace  and  cultivate  a  friendly  feeling  with  them  towards  the  colo¬ 
+nies.  No  person  was  permitted  to  trade  with  them  without  a  licence  from  one 
+or  more  of  the  commissioners  of  the  respective  departments. 
+
+
+25 
+
+In  April,  seventeen  hundred  and  seventj^-six,  it  was  “  Resolved,  That  tiie 
+commissioners  of  Indian  affairs  in  the  middle  department,  or  any  one  of  them, 
+be  desired  to  employ,  for  reasonable  salaries,  a  minister  of  the  gospel,  to  re¬ 
+side  among  the  Delaware  Indians,  and  instruct  them  in  the  Christian  religion; 
+a  school  master,  to  teach  their  youth  reading,  writing,  ancl  arithmetic;  also, 
+a  blacksmith,  to  do  the  work  of  the  Indians.*’  The  general  intercourse  with 
+the  Indians  continued  to  be  managed  under  the  superintendence  of  the  Con¬ 
+tinental  Congress. 
+
+On  the  twenty-eighth  of  November,  1785,  the  treaty  of  Hopewell  was  formed, 
+which  was  the  first  treaty  made  with  tlie  Cherokee  Indians.  The  commis- 
+sionei's  of  the  United  States  were  required  to  give  notice  to  the  Executives 
+of  Virginia,  North  Carolina,  South  Carolina,  and  Georgia,  in  order  that  each 
+might  appoint  one  or  more  persons  to  attend  the  treaty,  but  they  seem  to  have 
+had  no  power  to  act  on  the  occasion. 
+
+In  this  treaty  it  is  stipulated,  that  “  the  commissioners  plenipotentiary  of 
+the  United  States  in  Congress  assembled,  give  peace  to  all  the  Cherokee5,and 
+receive  them  into  the  favor  and  protection  of  the  United  States  of  America,  on 
+the  following  conditions:” 
+
+1.  The  Cherokees  to  restore  all  prisoners  and  property  taken  during  the 
+war. 
+
+2.  The  United  States  to  restore  to  the  Cherokees  all  prisoners. 
+
+3.  The  Cherokees  acknowledge  themselves  to  be  under  the  protection  of 
+the  United  States,  and  of  no  other  sovereign  whatsoever. 
+
+4.  The  boundary  line  between  the  Cherokees  and  the  citizens  of  the  United 
+States  was  agreed  to  as  designated. 
+
+5.  If  any  person,  not  being  an  Indian,  intrude  upon  the  land  “allotted” 
+to  the  Indians,  or,  being  settled  on  it,  shall  refuse  to  remove  \yithin  six 
+months  after  the  ratification  of  the  treaty,  he  forfeits  the  protection  of  the 
+United  States,  and  the  Indians  were  at  liberty  to  punish  him  as  they  might 
+think  proper. 
+
+6.  The  Indians  are  bound  to  deliver  up  to  the  United  States  any  Indian 
+who  shall  commit  robbery,  or  other  capital  crime,  on  a  white  person  living 
+within  their  protection. 
+
+7.  If  the  same  offence  be  committed  on  an  Indian  by  a  citizen  of  the  Unit¬ 
+ed  States,  he  is  to  be  punished. 
+
+8.  It  is  understood  that  the  punishment  of  the  innocent,  under  the  idea  of 
+retaliation,  is  unjust,  and  shall  not  be  practised  on  either  side,  except  where 
+there  is  a  manifest  violation  of  this  treaty;  and  then  it  shall  be  preceded, 
+first,  by  a  demand  of  justice;  and,  it  refused,  then  by  a  declaration  of  hos¬ 
+tilities. 
+
+12.  That  the  Indians  may  have  full  confidence  in  the  justice  of  the  United 
+States  respecting  their  interests,  they  shall  have  a  right  to  send  a  deputy  of 
+their  choice,  whenever  they  think  fit,  to  Congress. 
+
+The  treaty  of  Holston  was  entered  into  with  the  same  People,  on  the  se¬ 
+cond  day  of  July,  seventeen  hundred  and  ninety-one. 
+
+This  was  a  treaty  of  peace,  in  which  the  Cherokees  again  placed  themselves 
+under  the  protection  of  the  United  States,  and  engaged  to  hold  no  treaty  with 
+any  foreign  Power,  individual  State,  or  with  individuals  of  any  State.  Pri¬ 
+soners  were  agreed  to  be  delivered  up  on  both  sides;  a  new  Indian  boundary 
+was  fixed;  and  a  cession  of  land  made  to  the  United  States  on  the  payment 
+of  a  stipulated  consideration. 
+
+A  free,  unmolested  road,  was  agreed  to  be  given  through  the  Indian  lands, 
+and  the  free  navigation  of  the  Tennessee  river.  It  was  agreed,  that  the 
+United  States  should  have  the  exclusive  right  of  regulating  their  trade,  and 
+a  solemn  guarantee  of  their  land,  not  ceded,  was  made.  A  similar  provision 
+was  made,  as  to  the  punishment  of  offenders,  and  as  to  all  persons  who  might 
+enter  the  Indian  territory,  as  was  contained  in  the  treaty  of  Hopewell.  Also, 
+that  reprisal  or  retaliation  shall  not  be  committed,  until  satisfaction  shall  have 
+been  demanded  of  the  aggressor. 
+
+On  the  seventh  day  of  August,  seventeen  hundred  and  eighty-  six,  an  ordi¬ 
+nance  for  the  regulation  of  Indian  affairs  was  adopted;  which  repealed  the 
+former  system. 
+
+
+26 
+
+In  seventeen  hundred  and  ninety-four,  another  treaty  was  made  with  the 
+Cherokees,  the  object  ot  which  was  to  carry  into  effect  the  treaty  of  Holston. 
+And  on  the  j^lains  of  Tellico,  on  the  second  of  October,  seventeen  hundred 
+and  ninety-eightj  the  Cherokees,  in  another  treaty,  agreed  to  give  a  right  ot 
+way,  in  a  certain  direction,  over  their  lands.  Otlier  engagements  were  also 
+entered  into,  which  need  not  be  refei  red  to. 
+
+Various  otlier  treaties  were  made  by  the  United  States  with  the  Cherokee 
+Indians,  by  which,  among  other  arrangements,  cessions  of  territory  were  pro¬ 
+cured  and  boundaries  agreed  on. 
+
+In  a  treaty  made  in  eighteen  hundred  and  seventeen,  a  distinct  wish  is  ex¬ 
+pressed  by  the  Clierokees,  to  assume  a  more  regular  form  of  government,  in 
+which  they  are  encouraged  by  the  United  States.  By  a  treaty  lield  at  Wash¬ 
+ington,  on  tlie  twenty-seventh  day  ot  February,  eighteen  hundred  and  nine¬ 
+teen,  a  reservation  of  land  is  made  by  the  Cherokees,  for  a  school  fund,  which 
+was  to  be  surveyed  and  sold  by  the  United  States  for  that  purpose.  And  it 
+was  agreed,  that  all  white  persons,  who  had  intruded  on  the  Indian  lands, 
+should  be  renioved. 
+
+To  give  effect  to  various  treaties  with  this  People,  the  power  of  the  Execu¬ 
+tive  has  frequently  been  exercised;  and  at  one  time,  Gen.  Washington  ex¬ 
+pressed  a  firm  deterniination  to  resort  to  military  force,  to  remove  intruders 
+from  the  Indian  territories. 
+
+On  the  thirtieth  of  March,  eighteen  hundred  and  two.  Congress  passed 
+an  act  to  regulate  trade  and  intercourse  with  the  Indian  tribes,  and  to  pre¬ 
+serve  peace  on  the  frontiers.* 
+
+In  this  act,  it  is  provided,  that  any  citizen  or  resident  in  the  United  States, 
+who  shall  enter  into  the  Indian  lands,  to  hunt,  or  for  any  other  purpose,  with¬ 
+out  a  licence,  shall  be  subject  to  fine  and  imprisonment.  And  if  any  person 
+shall  attempt  to  survey,  or  actually  survey,  the  Indian  lands,  he  shall  be  lia¬ 
+ble  to  forfeit  a  sum  not  exceeding  one  thou.sand  dollars,  and  be  imprisoned 
+not  exceeding  twelve  months.  No  person  is  permitted  to  reside  as  a  trader 
+within  the  Indian  boundaries,  without  a  licence  or  permit.  All  persons  are 
+prohibited,  under  a  heavy  penalty,  from  purchasing  the  Indian  lands;  and  all 
+such  purchases  are  declared  to  be  void.  And  it  is  made  lawful  for  the  mili¬ 
+tary  force  of  the  United  States  to  arrest  offenders  against  the  provisions  of 
+the  act. 
+
+By  the  seventeenth  section,  it  is  provided,  that  the  act  shall  not  be  so  con¬ 
+strued  as  to  “prevent  any  trade  or  intercourse  with  Indians  living  on  lands 
+surrounded  by  settlements  of  the  citizens  of  the  United  States,  and  being 
+within  the  ordinary  jurisdiction  of  any  of  the  individual  States;  or  the  unmo¬ 
+lested  use  of  a  road,  from  Washington  district  to  Mem  district,  or  to  prevent 
+the  citizens  of  Tennessee  from  keeping  in  repair  said  road.”  Nor  was  the 
+act  to  be  so  construed  as  to  prevent  persons  from  travelling  from  Knoxville 
+to  Price’s  settlement,  provided  they  shall  travel  in  the  trace  or  path  which  is 
+usually  travelled,  and  the  Indians  do  not  object;  but  if  they  object,  then  all 
+travel  on  this  road  to  be  prohibited,  after  proclamation  by  the  President,  un¬ 
+der  the  penalties  provided  in  the  act. 
+
+Several  acts,  having  the  same  objects  in  view,  were  passed  prior  to  this 
+one;  but  as  they  \vere  repealed  either  before,  or  by  the  act  of  eighteen  hun¬ 
+dred  and  two,  their  provisions  need  not  be  specially  noticed. 
+
+The  acts  of  the  State  of  Georgia,  which  the  plaintiff  in  error  complains  of, 
+as  being  repugnant  to  the  constitution,  treaties,  and  laws  of  the  United  States, 
+are  found  in  two  statutes. 
+
+The  first  act  was  passed  the  twelfdi  of  December,  eighteen  hundred  and 
+twenty-nine;  and  is  entitled  “An  act  to  add  the  territory  lying  within  the 
+chartered  limits  of  Georgia,  and  now  in  the  occupancy  of  the  Cherokee  In¬ 
+dians,  to  the  counties  ot  Carroll,  Dekalb,  Gwinnett,  and  Habersham;  and  to 
+extend  the  laws  of  the  State  over  the  same,  and  to  annul  all  laws  made  by  the 
+Cherokee  nation  of  Indians,  and  to  provide  for  the  compensation  of  officers 
+serving  legal  process  in  said  territory,  and  to  regulate  the  testimony  of  In¬ 
+dians,  and  to  repeal  the  ninth  section  of  the  act  of  eighteen  hundred  and 
+twenty -eight,  on  this  subject.” 
+
+This  act  annexes  the  territory  of  the  Indians,  within  the  limits  of  Georgia 
+*  See  extracts  from  the  Act.  at  llie  end  of  the  case. 
+
+
+27 
+
+to  the  counties  named  in  the  title;  and  extends  the  jurisdiction  of  the  State 
+over  it.  It  annuls  the  laws,  ordinances,  orders,  and  regulations,  of  any  kind, 
+made  by  the  Cherokees,  either  in  Council  or  in  any  other  way,  and  they  are 
+not  permitted  to  be  given  in  evidence  in  the  courts  of  the  State.  By  this  law 
+no  Indian,  or  the  descendant  of  an  Indian,  residing  within  the  Creek  or 
+Cherokee  nations  of  Indians,  shall  be  deemed  a  competent  witness  in  any 
+court  of  the  State,  to  w  hich  a  white  person  may  be  a  party,  except  such  white 
+person  reside  mthin  the  nation.  Offences  under  the  act  are  to  be  punished 
+by  confinement  in  the  penitentiary,  in  some  cases  not  less  than  four  nor  more 
+than  six  years,  and  in  others,  not  exceeding  four  years. 
+
+The  second  act  w^as  passed  on  the  twenty-second  day  of  December,  eigh¬ 
+teen  hundred  and  thirty,  and  is  entitled  ‘‘  An  act  to  prevent  the  exercise  of 
+assumed  and  arbitrary  power,  by  all  persons,  under  pretext  of  authority  from 
+the  Cherokee  Indians,  and  their  laws;  and  to  prevent  white  persons  from 
+residing  wdthin  that  part  of  the  chartered  limits  of  Georgia,  occupied  by  the 
+Cherokee  Indians;  and  to  provide  a  guard  for  the  protection  of  the  gold  mines, 
+and  to  enforce  the  laws  of  the  State  wdthin  the  aforesaid  territory.” 
+
+By  the  first  section  of  this  act,  it  is  made  a  penitentiary  offence,  after  the 
+first  day  of  February,  eighteen  hundred  and  thirty-one,  for  any  person  or  per¬ 
+sons,  under  color  or  pretence  of  authority  from  die  said  Cherokee  tribe,  or  as 
+head  men,  chiefs,  or  warriors,  of  said  tribe,  to  cause  or  procure,  by  any  means, 
+the  assembling  of  any  Council  or  other  pretended  Legislative  body  of  the  said 
+Indians,  for  the  purpose  of  legislating,  &c. 
+
+They  are  prohibited  from  making  laws,  holding  courts  of  justice,  or  exe¬ 
+cuting  process.  And  all  white  persons,  after  the  first  of  March,  eighteen 
+hundred  and  thirty-one,  who  shall  reside  within  the  limits  of  the  Cherokee 
+nation,  without  a  licence  or  permit  from  his  Excellency  the  Governor,  or  from 
+such  agent  as  his  Excellency  the  Governor  shall  authorize  to  grant  such  permit 
+or  licence,  or  who  shall  not  have  taken  the  oath  hereinafter  required,  snail  be 
+guilty  of  a  high  misdemeanor;  and,  upon  conviction  thereof,  shall  be  punished 
+by  confinement  to  the  penitentiary,  at  hard  labor,  for  a  term  not  less  than  four 
+years.”  From  this  punishment,  agents  of  the  United  States  are  excepted, 
+white  females,  and  male  children  under  twenty-one  years  of  age. 
+
+Persons  who  have  obtained  licence,  are  required  to  take  the  following  oath: 
+
+I,  A  B,  do  solemnly  swear,  that  I  w’ill  support  and  defend  the  constitution 
+and  laws  of  the  State  of  Georgia,  and  uprightly  demean  myself  as  a  citizen 
+thereof.  So  help  me  God.” 
+
+The  Governor  is  authorized  to  organize  a  guard,  which  shall  not  consist  of 
+more  than  sixty  persons,  to  protect  the  mines  in  the  Indian  territory,  and  the 
+guard  is  authorized  to  arrest  all  offenders  under  the  act. 
+
+It  is  apparent  that  these  laws  are  repugnant  to  the  treaties  with  the  Chero¬ 
+kee  Indians  which  have  been  referred  to,  and  to  the  law  of  eighteen  hundred 
+and  two.  This  repugnance  is  made  so  clear  by  an  exhibition  of  the  respective 
+acts,  that  no  force  of  demonstration  can  make  it  more  palpable. 
+
+By  the  treaties  arid  laws  of  the  United  States,  rights  are  guarantied  to  the 
+Cherokees,  both  as  it  respects  their  territory  and  internal  polity.  By  the  laws 
+of  Georgia  these  rights  are  abolished;  and  not  only  abolished,  but  an  ignomini¬ 
+ous  punishment  is  inflicted  on  the  Indians,  and  others,  for  the  exercise  of  them. 
+The  important  question  then  arises.  Which  shall  stand  ,  the  laws  of  the  United 
+States,  or  the  laws  of  Georgia?  No  rule  of  construction,  or  subtilly  of  argu¬ 
+ment,  can  evade  an  answer  to  this  question.  The  response  must  be,  so  far  as 
+the  punishment  of  the  plaintiff  in  error  is  concerned,  in  favor  of  the  one  or  the 
+other. 
+
+Not  to  feel  the  full  weight  of  this  momentous  subject,  would  evidence  an 
+ignorance  of  that  high  responsibility  which  is  devolved  upon  this  tribunal,  and 
+upon  its  humblest  member,  in  giving  a  decision  in  this  case. 
+
+Are  the  treaties  and  law  which  have  been  cited,  in  force?  and  what,  if  any, 
+obligations,  do  they  impose  on  the  Federal  Government,  within  the  limits  of 
+Georgia? 
+
+A  reference  has  been  made  to  the  policy  of  the  United  States  on  the  sub¬ 
+ject  of  Indian  affairs,  before  the  adoption  of  the  constitution,  with  the  view 
+of  ascertaining  in  what  light  the  Indians  have  been  considered  by  the  first  of- 
+
+
+28 
+
+ficial  acts,  in  relation  to  them,  bv  tlie  United  States.  For  tliis  object,  it  might 
+not  be  improper  to  notice  how  they  were  considered  by  theKuropean  inhabi¬ 
+tants,  who  first  formed  settlements  in  tliis  part  of  the  continent  of  America. 
+
+The  abstract  rigid,  of  every  section  of  the  human  race  to  a  reasonable  por¬ 
+tion  of  the  soil,  by  which  to  acipiire  the  means  of  subsistence,  cannot  be  con¬ 
+troverted.  And  it  is  equally  clear,  that  the  range  of  nations  or  tribes,  who 
+exist  in  the  hunter  stale,  may  be  restricted  within  reasonable  limits.  'I'hey 
+shall  not  be  pei  iuitted  to  roam,  in  the  pursuit  of  game,  over  an  extensive  and 
+rich  country,  whilst,  in  other  parts,  human  beings  are  crowded  so  closely  to¬ 
+gether,  as  to  render  the  means  of  subsistence  pi  ecarious.  'J'he  law  of  nature, 
+which  is  p.'uamount  to  all  other  laws,  gives  the  right  to  every  nation,  to  the  en¬ 
+joyment  of  a  leasonable  extent  of  country,  so  as  to  derive  the  means  of  sub¬ 
+sistence  from  the  soil. 
+
+In  this  view,  perhaps,  our  ancestors,  when  they  first  migrated  to  this  coun¬ 
+try,  might  have  taken  possession  of  a  limited  extent  of  the  domain,  had  they 
+been  sufliciently  powerful,  without  negotiation  or  purchase  from  the  native 
+Indians.  Rut  tins  course  is  believed  to  have  been  nowhere  taken.  A  more 
+conciliatory  mode  was  prelerred,and  one  which  was  better  calculated  to  impress 
+the  Indians,  who  wei  e  then  powerful,  with  a  sense  of  the  justice  of  their  white 
+neighbors.  The  occupancy  of  their  lands  was  never  assumed,  except  upon 
+the  basis  of  contract,  and  on  the  payment  of  a  valuable  consideration. 
+
+This  policy  has  obtained  from  the  earliest  white  settlements  in  this  country, 
+down  to  the  present  time.  Some  cessions  of  territory  may  have  been  made, 
+by  the  Indians,  in  compliance  with  the  terms  on  which  peace  was  offered  by 
+the  whites;  but  the  soil,  thus  taken,  was  taken  by  the  laws  of  conquest,  and 
+always  as  an  indemnity  for  the  expenses  of  the  wai’,  commenced  by  the  In¬ 
+dians. 
+
+At  no  time  has  the  sovereignty  of  the  country  been  recognized  as  exist¬ 
+ing  in  the  Indians,  but  they  have  been  always  admitted  to  possess  many  of 
+the  attributes  of  sovereignty.  All  the  rights  which  belong  to  self  government 
+have  been  recognized  as  vested  in  them.  Their  right  of  occupancy  has  never 
+been  questioned,  but  the  fee  in  the  soil  has  been  considered  in  the  Government. 
+This  may  be  called  the  right  to  the  ultimate  domain,  but  the  Indians  have  a 
+present  right  of  possession. 
+
+In  some  of  the  old  States,  Massachusetts,  Connecticut,  Rhode  Island,  and 
+others,  where  small  remnants  of  tribes  remain,  surrounded  by  white  popula¬ 
+tion,  and  who,  by  their  reduced  numbers,  had  lost  the  power  of  self  govern¬ 
+ment,  the  laws  or  the  State  have  been  extended  over  them,  for  the  protection 
+of  their  persons  and  property. 
+
+Before  the  adoption  of  the  Constitution^  the  mode  of  treating  with  the  In¬ 
+dians  was  various.  After  the  formation  of  the  Confederacy,  this  subject  was 
+placed  under  the  special  superintendence  of  the  United  Colonies;  though,  sub¬ 
+sequent  to  that  time,  treaties  may  have  been  occasionally  entered  into  between 
+a  State  and  the  Indians  in  its  neighborhood.  It  is  not  considered  to  be  at  all 
+important  to  go  into  a  minute  inquiry  on  this  subject. 
+
+By  the  constitution,  the  regulation  of  commerce  among  the  Indian  tribes 
+is  given  to  Congress.  This  power  must  be  considered  as  exclusively  vested 
+in  Congress,  as  the  power  to  regulate  commerce  with  foreign  nations,  to  coin 
+money,  to  establish  post  offices,  and  to  declare  war.  It  is  enumerated  in  the 
+same  section,  and  belongs  to  the  same  class  of  powers. 
+
+I'his  investiture  of  power  has  been  exercised  in  the  regulation  of  commerce 
+with  the  Indians,  sometimes  by  treaty,  and,  at  other  times,  by  enactments  of 
+Congress.  In  this  respect,  they  have  been  treated  by  the  Federal  authority, 
+with  but  few  exceptions,  on  the  same  footing  as  foreign  nations. 
+
+It  is  said  that  these  treaties  are  nothing  more  than  compacts,  which  cannot 
+be  considered  as  obligatoiy  on  the  United  States,  from  a  want  of  power  in  the 
+Indians  to  enter  into  them. 
+
+What  is  a  treaty?  The  answer  is.  it  is  a  compact  formed  between  two  na¬ 
+tions  or  communities,  having  the  rignt  of  self  government. 
+
+Is  it  essential  that  each  party  shall  possess  the  same  attributes  of  sovereignty, 
+to  give  force  to  the  treaty?  This  will  not  be  pretended :  for,  on  this  ground,  very 
+few  valid  treaties  could  be  formed.  The  oidy  requisite  is,  that  each  of  the 
+
+
+29 
+
+contracting  parties  shall  possess  the  right  of  sell  government,  and  the  power 
+to  perform  the  stipulations  of  the  treaty. 
+
+Under  the  constitution,  no  State  can  enter  into  any  treaty;  and  it  is  believed 
+that,  since  its  adoption,  no  State,  under  its  own  authority,  has  held  a  treaty 
+with  the  Indians. 
+
+It  must  be  admitted,  that  the  Indians  sustain  a  peculiar  relation  to  the  Unit¬ 
+ed  States.  They  do  not  constitute,  as  was  decided  at  the  last  term,  a  foreign 
+State,  so  as  to  claim  the  right  to  sue  in  the  Supreme  Court  of  the  United  States: 
+and  yet,  having  the  right  of  self  government,  they,  in  some  sense,  form  a 
+State.  In  the  management  of  their  internal  concerns,  they  are  dependent  on 
+no  power.  They  punish  oftences  under  their  own  laws,  and,  in  doing  so,  they 
+are  responsible  to  no  earthly  tribunal.  They  make  war,  and  fonn  treaties  of 
+peace.  The  exercise  of  these,  and  other  powers,  gives  to  them  a  distinct  char¬ 
+acter  as  a  people,  and  constitutes  them,  in  some  respects,  a  state,  although 
+they  may  not  be  admitted  to  possess  the  right  of  soil. 
+
+By  various  treaties,  the  Cherokees  have  placed  themselves  under  the  protec- 
+tionfof  the  United  States;  they  have  agreed  to  trade  with  no  other  People,  nor 
+to  invoke  the  protection  of  any  other  sovereignty.  But  such  engagements  do 
+not  divest  them  of  the  right  of  self-government,  nor  destroy  their  capacity  to 
+enter  into  treaties  or  compacts. 
+
+Every  State  is  more  or  less  dependent  on  those  which  surround  it;  but,  un¬ 
+less  this  dependence  shall  extend  so  far  as  to  merge  the  political  existence  of 
+the  protected  people  into  that  of  their  protectors,  they  may  still  constitute  a 
+State.  They  may  exercise  the  po\vers  not  relinquished,  and  bind  themselves 
+as  a  distinct  and  separate  community. 
+
+The  language  used  in  treaties  with  the  Indians  should  never  be  construed 
+to  their  prejudice.  If  words  be  made  use  of  which  are  susceptible  of  a  more 
+extended  meaning  than  their  plain  import,  as  connected  with  the  tenor  of  the 
+treaty,  they  should  be  considered  as  used  only  in  the  latter  sense.  To  con¬ 
+tend  that  the  word  “  allotted,”  in  reference  to  the  land  guarantied  to  the 
+Indians  in  certain  treaties,  indicates  a  favor  conferred,  rather  than  a  right 
+acknowledged,  would,  it  would  seem  to  me,  do  injustice  to  the  understand¬ 
+ing  of  the  parties.  How  the  words  of  the  treaty  were  understood  by  this  un¬ 
+lettered  people,  rather  than  their  critical  meaning,  should  form  the  rule  of 
+construction. 
+
+The  question  may  be  asked.  Is  no  distinction  to  be  made  between  a  civiliz¬ 
+ed  and  savage  people  ?  Are  our  Indians  to  be  placed  upon  a  footing  with  the 
+nations  of  Europe,  with  whom  we  have  made  treaties  ? 
+
+The  inquiry  is  not.  What  station  shall  now  be  given  to  the  Indian  tribes  in 
+our  country.^  but,  What  relation  have  they  sustained  to  us,^since  the  com¬ 
+mencement  of  our  Government.^ 
+
+We  have  made  treaties  with  them;  and  are  those  treaties  to  be  disregarded 
+on  our  part,  because  they  were  entered  into  with  an  uncivilized  People?  Does 
+this  lessen  the  obligation  of  such  treaties  ?  By  entering  into  them,  liave  we 
+not  admitted  the  power  of  this  People  to  bind  themselves,  and  to  impose  obli¬ 
+gations  on  us? 
+
+The  President  and  Senate,  except  under  the  treaty-making  power,  cannot 
+enter  into  compacts  with  the  Indians,  or  with  foreign  nations.  This  power 
+has  been  uniformly  exercised  in  forming  treaties  with  the  Indians. 
+
+Nations  differ  from  each  other  in  condition,  and  that  of  the  same  nation 
+may  change  by  the  revolutions  of  time,  but  the  principles  of  justice  are  the 
+same.  They  rest  upon  a  base  which  will  remain  beyond  the  endurance  of 
+time. 
+
+After  a  lapse  of  more  than  forty  years  since  treaties  with  the  Indians  have 
+been  solemnly  ratified  by  the  General  Government,  it  is  too  late  to  deny  their 
+binding  force.  Have  the  numerous  treaties  which  have  been  formed  with 
+them,  and  the  ratifications  by  the  President  and  Senate,  been  nothing  more 
+than  an  idle  pageantry? 
+
+By  numerous  treaties  with  the  Indian  tribes,  we  have  acquired  accessions 
+of  territory,  of  incalculable  value  to  the  Union.  Except  by  compact,  w’e 
+have  not  even  claimed  a  right  of  w^ay  through  the  Indian  lands.  We  have  re¬ 
+cognized  in  them  the  right  to  make  war.  No  one  has  ever  supposed  that  the 
+
+
+30 
+
+Indians  could  commit  treason  against  tlie  United  States.  We  have  punished 
+them  for  their  violation  of  treaties;  but  we  have  indicted  the  punishment  on 
+them  as  a  nation,  and  not  on  individual  offenders  among  them  as  traitors. 
+
+In  the  Executive,  Legislative,  and  Judicial  branches  of  our  Government,  we 
+have  admitted,  by  the  most  solemn  sanctions,  the  existence  of  the  Indians  as 
+a  separate  ancl  distinct  People,  and  as  being  vested  with  rights  which  consti¬ 
+tute  them  a  State,  or  separate  community — not  a  foreign,  but  a  domestic  com- 
+munit}^ — not  as  belonging  to  the  Confederacy,  but  as  existing  within  it,  and,  of 
+necessity,  bearing  to  it  a  peculiar  relation. 
+
+But,  can  the  treaties  wiiich  have  been  referred  to,  and  the  law  of  eighteen 
+hundred  and  two,  be  considered  in  force  within  the  limits  of  the  State  of 
+Georgia? 
+
+In  the  act  of  cession,  made  by  Georgia  to  the  United  States,  in  eighteen 
+hundred  and  two,  of  all  lands  claimed  by  her  west  of  the  line  designated, 
+one  of  the  conditions  was,  “that  the  United  States  should,  at  their  own  ex¬ 
+pense,  extinguish,  for  the  use  of  Georgia,  as  early  as  the  same  can  be  peacea¬ 
+bly  obtained,  on  reasonable  terms,  the  Indian  title  to  lands  within  the  State 
+of  Georgia.” 
+
+One  of  the  counsel,  in  the  argument,  endeavored  to  show,  that  no  part  of 
+the  country  now  inhabited  by  the  Cherokee  Indians,  is  within,  what  is  called 
+the  chartered  limits  of  Georgia. 
+
+It  appears  that  the  charter  of  Georgia  was  surrendered  by  the  trustees, 
+and  that,  like  the  State  of  South  Carolina,  she  became  a  regal  colony.  The 
+effect  of  this  change  was,  to  authorize  the  crown  to  alter  the  boundaries,  in  the 
+exercise  of  its  discretion.  Certain  alterations,  it  seems,  were  subsequently 
+made:  but  I  do  not  conceive  it  can  be  of  any  importance  to  enter  into  a  minute 
+consideration  of  them.  Under  its  charter,  it  may  be  observed,  that  Geor- 
+
+fia  derived  a  right  to  the  soil,  subject  to  the  Indian  title,  by  occupancy, 
+ly  the  act  of  cession,  Georgia  designated  a  certain  line  as  the  limit  of  that 
+cession,  and  this  line,  unless  subsequently  altered,  with  the  assent  of  the  par¬ 
+ties  interested,  must  be  considered  as  the  boundary  of  the  State  of  Georgia, 
+This  line  having  been  thus  recognized,  cannot  be  contested  on  any  question 
+which  may  incidentally  arise  for  judicial  decision. 
+
+It  is  important,  on  this  part  of  the  case,  to  ascertain  in  what  light  Georgia 
+has  considered  the  Indian  title  to  lands,  generally,  and  particularly,  within  her 
+own  boundaries;  and  also,  as  to  the  right  of  the  Indians  to  self  government. 
+
+In  the.  first  place,  she  was  a  party  to  all  the  treaties  entered  into  between 
+the  Unitd®  States  and  the  Indians,  since  the  adoption  of  the  constitution. 
+And  prior  to  that  period,  she  was  represented  in  making  them,  and  was  bound 
+by  their  provisions,  although  it  is  alleged  that  she  remonstrated  against  the 
+treaty  of  Hopewell.  In  the  passage  ot  the  intercourse  law  of  eighteen  hun¬ 
+dred  and  two,  as  one  of  the  constituent  parts  of  the  Union,  she  was  also  a 
+party. 
+
+The  stipulation  made  in  her  act  of  cession,  that  the  United  States  should 
+extinguish  the  Indian  title  to  lands  within  the  State,  was  a  distinct  recogni¬ 
+tion  of  the  right  in  the  Federal  Government,  to  make  the  extinguishment;  and 
+also,  that,  until  it  should  be  made,  the  right  of  occupancy  would  remain  in  the 
+Indians. 
+
+In  a  law  of  the  State  of  Georgia,  “  for  opening  the  land  office  and  for  other 
+purposes,”  passed  in  seventeen  hundred  and  eighty-three,  it  is  declared  that 
+surveys  made  on  Indian  lands  were  null  and  void;  and  a  fine  was  inflicted  on 
+the  person  making  the  survey,  which,  if  not  paid  by  the  offender,  he  M^as  pun¬ 
+ished  by  imprisonment.  By  a  subsequent  act,  a  line  was  fixed  for  the  Iiidians, 
+which  was  a  boundary  between  them  and  the  whites.  A  similar  provision  is 
+found  in  other  laws  of  Georgia,  passed  before  the  adoption  of  the  constitution. 
+By  an  act  of  seventeen  hundred  and  eighty-seven,  severe  corporal  punish¬ 
+ment  was  inflicted  on  those  who  made  or  attempted  to  make  surveys,  “  beyond 
+the  temporary  line  designating  the  Indian  hunting  ground.” 
+
+On  the  nineteenth  ot  November,  eighteen  hundred  and  fourteen,  the  fol¬ 
+lowing  resolutions  were  adopted  by  the  Georgia  Legislature: 
+
+“  Whereas  many  of  the  citizens  of  this  State,  without  regard  to  existing 
+treaties  betw^een  the  friendly  Indians  and  the  United  States,  and  contrary  to 
+
+
+31 
+
+he  interest  and  good  policy  of  this  State,  have  gone,  and  are  frequently  going 
+over,  and  settling  and  cultivating  the  lands  allotted  to  the  friendly  Indians, 
+for  their  hunting  ground,  by  which  means  the  State  is  not  only  deprived  of 
+their  services  in  the  army,  but  considerable  feuds  are  engendered  between  us 
+and  our  friendly  neighboring  Indians: 
+
+^'"Resolved^  therefore,  hy  the  Senate  and  House  of  Representatives  of  the 
+State  of  Georgia  in  General  Assembly  met.  That  his  Excellency  the  Governor 
+be,  and  he  is  hereby,  requested  to  take  the  necessary  means  to  have  all  in¬ 
+truders  removed  off  the  Indian  lands,  and  that  proper  steps  be  taken  to  pre¬ 
+vent  future  aggressions.” 
+
+In  1817,  the  Legislature  refused  to  take  any  steps  to  dispose  of  lands  ac¬ 
+quired  by  treaty  with  the  Indians,  until  the  treaty  had  been  ratified  by  the 
+Senate^  and,  by  a  resolution,  the  Governor  was  directed  to  have  the  line  run 
+between  the  State  of  Georgia  and  the  Indians,  according  to  the  late  treaty, 
+'rhe  same  thing  was  again  done  in  the  year  1819,  under  a  recent  treaty. 
+
+In  a  memorial  to  the  President  of  the  United  States,  by  the  Legislature  of 
+Georgia,  in  1819,  they  say  “it  has  long  been  the  desire  of  Georgia,  that  her 
+settlements  should  be  extended  to  her  ultimate  limits.”  “  That  the  soil  within 
+her  boundaries  should  be  subjected  to  her  controlj  and,  that  her  police  organ¬ 
+ization  and  government  should  be  fixed  and  permanent.”  “That  the  State 
+of  Georgia  daims  a  right  to  the  jurisdiction  and  soil  of  the  territory  within 
+her  limits.”  “She  admits,  however,  that  the  right  is  inchoate — remaining 
+to  be  perfected  by  the  United  States,  in  the  extinction  of  the  Indian  titles  the 
+United  States  pro  hac  vice  as  their  agents.” 
+
+The  Indian  title  was  also  distinctly  acknowledged  by  the  act  ol  1796,  re¬ 
+pealing  the  Yazoo  act.  It  is  there  declared,  in  reference  to  certain  lands, 
+that  “  they  are  the  sole  property  of  the  State,  subject  only  to  the  right  of 
+the  treaty  of  the  United  States,  to  enable  the  State  to  purchase,  under  its 
+pre-emption  right,  the  Indian  title  to  the  same;”  and  also,  that  the  land  is 
+vested  in  the  “  State,  to  whom  the  right  of  pre-emption  to  the  same  belongs, 
+subject  only  to  the  controlling  power  of  the  United  States,  to  authorize  any 
+treaties  for,  and  to  superintend  the  same.”  This  language,  it  will  be  observ¬ 
+ed,  was  used  long  before  the  act  of  cession. 
+
+On  the  twenty-fifth  of  March,  eighteen  hundred  and  twenty-five,  the  Go¬ 
+vernor  of  Georgia,  issued  the  following  proclamation: 
+
+“  Whereas  it  is  provided  in  said  treaty,  that  the  United  States  shall  pro¬ 
+tect  the  Indians  against  the  encroachments,  hostilities,  and  impositions,  of  the 
+whites,  so  that  they  suffer  no  imposition,  molestation,  or  injury,  in  their  per¬ 
+sons,  goods,  effects,  their  dwellings,  or  the  lands  they  occupy,  until  their  re¬ 
+moval  shall  have  been  accomplished,  according  to  the  terms  of  the  treaty:” 
+which  had  been  recently  made  with  the  Indians- 
+
+“  I  have  therefore  thought  proper  to  issue  this  my  proclamation,  warning  all 
+persons,  citizens  of  Georgia  or  others,  against  trespassing  or  intruding  upon 
+lands  occupied  by  the  Indians,  within  the  limits  of  Georgia,  either  tor  the 
+purpose  of  settlement  or  otherwise,  as  every  such  act  will  be  in  direct  viola¬ 
+tion  of  the  provision's  of  the  treaty  atorc said,  and  will  expose  the  aggressors  to 
+the  most  certain  and  summary  punishment,  by  the  authorities  of  the  State, 
+and  the  United  States.”^  “  All  good  citizens,  therefore,  pursuing  the  dic¬ 
+tates  of  good  faith,  wull  unite  in  enforcing  the  obligations  of  the  treaty,  as  the 
+supreme  law,^^  &c. 
+
+Many  other  references  might  be  made  to  the  public  acts  of  the  State  of 
+Georgia,  to  show^,  that  she  admitted  the  obligation  of  Indian  treaties,  but  the 
+above  are  believed  to  be  sufficient.  These  acts  do  honor  to  the  character  of 
+that  highly  respectable  State. 
+
+Under  the  act  of  cession,  the  United  »States  were  bound,  in  good  faith,  to 
+extinguish  the  Indian  title  to  lands  within  the  limits  of  Georgia,  so  soon  as 
+it  could  be  done  peaceably  and  on  reasonable  terms. 
+
+The  State  of  Georgia  has  repeatedly  remonstrated  to  the  President  on  this 
+subject,  and  called  upon  the  Government  to  take  the  necessary  steps  to  fulfil 
+its  engagement.  She  complained  that,  whilst  the  Indian  title  to  immense 
+tracts  ot  country  had  been  extinguished  elsewhere,  within  the  limits  of  Geor¬ 
+gia  but  little  progress  had  been  made;  and  this  was  attributed,  either  to  a 
+
+
+32 
+
+want  of  effort  on  the  part  of  the  Federal  Government,  or  to  the  effect  of  its 
+policy  towards  the  Indians.  In  one  or  more  of  the  treaties,  titles  in  fee  sim¬ 
+ple  were  given  to  tlie  Indians,  to  certain  reservations  of  land;  and  this  was 
+complained  of,  by  Georgia,  as  a  direct  infraction  of  the  condition  of  the  ces¬ 
+sion.  It  has  also  been  asserted,  that  the  policy  of  the  Government,  in  ad¬ 
+vancing  the  cause  of  civilization  among  the  Cherokees,  and  inducing  them 
+to^assume  the  forms  of  a  regular  government  and  of  civilized  life,  were  calcu¬ 
+lated  to  increase  their  attachment  to  the  soil  they  inhabit,  and  to  render  the 
+purchase  of  their  title  more  difficult,  if  not  impracticable. 
+
+A  full  investigation  of  this  subject  may  not  be  considered  as  strictly  within 
+the  scope  of  (he  judicial  inquiry  which  belongs  to  the  present  case.  But,  to 
+some  extent,  it  has  a  direct  bearing  on  the  question  before  the  Court,  as  it 
+tends  to  show  hovy  the  rights  and  powers  of  Georgia  were  construed  by  her 
+public  functionaries. 
+
+By  the  first  President  of  the  United  States,  and  by  every  succeeding  one, 
+a  strong  solicitude  has  been  expressed  for  the  civilization  of  the  Indians. 
+Through  the  agency  of  the  Government,  they  have  been  partially  induced,  in 
+some  parts  of  the  Union,  to  change  the  hunter  state  for  that  of  the  agricultu¬ 
+rist  and  herdsman. 
+
+In  a  letter  addressed  by  Mr.  Jefterson  to  the  Cherokees,  dated  the  ninth  of 
+January,  eighteen  hundred  and  nine,  he  recommends  them  to  adopt  a  regular 
+Government,  that  crimes  might  be  punished  and  property  protected.  He 
+points  out  the  mode  by  which  a  council  should  be  chosen,  who  should  have 
+power  to  enact  laws;  and  he  also  recommended  the  appointment  of  judicial 
+and  executive  agents,  through  whom  the  laws  might  be  enforced.  The  agent 
+of  the  Government,  who  resided  among  them,  was  recommended  to  be  asso¬ 
+ciated  with  their  council,  that  he  might  give  the  necessary  advice  on  all  sub¬ 
+jects  relating  to  their  government. 
+
+In  the  treaty  of  eighteen  hundred  and  seventeen,  the  Cherokees  are  en¬ 
+couraged  to  adopt  a  regular  form  of  Government. 
+
+Since  that  time,  a  law  has  been  passed,  making  an  annual  appropriation  of 
+the  sum  of  ten  thousand  dollars,  as  a  school  funa,  for  the  education  of  Indian 
+youths,  which  has  been  distributed  among  the  different  tribes  where  schools 
+had  been  established.  Missionary  labors  among  the  Indians  have  also  been 
+sanctioned  by  the  Government,  by  granting  permits,  to  those  who  were  dis¬ 
+posed  to  engage  in  such  a  work,  to  reside  in  the  Indian  country. 
+
+That  the  means  adopted  by  the  General  Government  to  reclaim  the  savage 
+from  his  erratic  life,  and  induce  him  to  assume  the  forms  of  civilization,  have 
+had  a  tendency  to  increase  the  attachment  of  the  Cherokees  to  the  country 
+they  now  inhabit,  is  extremely  probable;  and  that  it  increased  the  difficulty 
+of  purchasing  their  lands,  as  by  act  of  cession  the  General  Government  agreed 
+to  do,  is  equally  probable. 
+
+Neither  Georgia  nor  the  United  vStates,  when  the  cession  was  made,  con¬ 
+templated  that  force  should  be  used  in  the  extingishment  of  the  Indian  title; 
+nor  that  it  should  be  procured  on  terms  that  are  not  reasonable.  But,  may  it 
+not  be  said,  with  equal  truth,  that  it  was  not  contemplated  by  either  party 
+that  any  obstructions  to  the  fulfilment  of  the  compact  should  be  allowed, 
+much  less  sanctioned,  by  the  United  States? 
+
+The  humane  policy  of  the  Government  towards  these  children  of  the  wil¬ 
+derness  must  afford  pleasure  to  eveiy  benevolent  feeling;  and  if  the  eftbrts 
+made  have  not  proved  as  successful  as  was  anticipated,  still  much  has  been 
+done.  Whether  the  advantages  of  this  policy  should  not  have  been  held  out 
+by  the  Government  to  the  Cherokees  within  the  limits  of  Georgia,  as  an  in¬ 
+ducement  for  them  to  change  their  residence  and  fix  it  elsewhere,  rather  than 
+by  such  means  to  increase  their  attachment  to  their  present  home,  as  has  been 
+insisted  on,  is  a  question  which  may  be  considered  by  another  branch  of  the 
+Government.  Such  a  course  might,  perhaps,  have  secured  to  the  Cherokee 
+Indians  all  the  advantages  they  have  realized  from  the  parental  superintend¬ 
+ence  of  the  Government,  and  have  enabled  it,  on  peaceable  and  reasonable 
+terms,  to  comply  with  the  act  of  cession. 
+
+Does  the  intercourse  law,  of  eighteen  hundred  and  two,  apply  to  the  Indians 
+who  live  within  the  limits  of  Georgia?  The  nineteenth  section  of  that  act 
+
+
+33 
+
+provides,  “  that  it  shall  not  be  construed  to  prevent  any  trade  or  intercourse 
+with  Indians  living  on  lands  surrounded  by  settlement  of  the  citizens  of  the 
+United  States,  and  being  within  the  ordinary  jurisdiction  of  any  of  the  indi¬ 
+vidual  States.”  This  provision,  it  has  been  supposed,  excepts  from  the  ope¬ 
+ration  of  the  law  the  Indian  lands  which  lie  within  any  State.  A  moment’s 
+reflection  will  show  that  this  construction  is  most  clearly  erroneous. 
+
+To  constitute  an  exception  to  the  provisions  of  this  act,  the  Indian  settle¬ 
+ment,  at  the  time  of  its  passage,  must  have  been  surrounded  by  settlements 
+of  the  citizens  of  the  United  States,  and  within  the  ordinary  jurisdiction  of 
+a  State;  not  only  within  the  limits  of  a  State,  but  within  the  common  exer¬ 
+cise  of  its  jurisdiction. 
+
+N?  one  will  pretend  that  this  was  the  situation  of  the  Cherokees  who  lived 
+within  the  State  of  Georgia  in  eighteen  hundred  and  two;  or,  indeed,  that  such 
+is  their  present  situation.  If,  then,  they  are  not  embraced  by  the  exception, 
+all  the  p^o^’isions  of  the  act  of  eighteen  hundred  and  t\vo  apply  to  them. 
+
+In  the  very  section  which  contains  the  exception,  it  is  provided,  that  the 
+use  of  the  road  from  Washington  district  to  Mero  district  should  be  enjoyed, 
+and  that  the  citizens  of  Tennessee,  under  the  orders  of  the  Governor,  might 
+keep  the  road  in  repair.  -And  in  the  same  section,  the  navigation  of  the  Ten¬ 
+nessee  river  is  reserved,  and  a  right  to  travel  from  Knoxville  to  Price’s  set¬ 
+tlement,  provided  the  Indians  should  not  object. 
+
+Now,  all  these  provisions  relate  to  the  Cherokee  country;  and  can  it  be  sup¬ 
+posed,  by  any  one,  that  such  provisions  would  have  been  made  in  the  act,  if 
+Congress  had  not  considered  it  as  applying  to  the  Cherokee  country,  whether 
+in  the  State  of  Georgia  or  in  the  State  of  Tennessee? 
+
+The  exception  applied,  exclusively,  to  those  fragments  of  tribes  which  are 
+found  in  several  of  the  States,  and  which  came  literally  within  the  descrip¬ 
+tion  used. 
+
+Much  has  been  said  against  the  existence  of  an  independent  power  within 
+a  sovereign  State;  and  the  conclusion  has  been  drawn,  that  the  Indians,  as  a 
+matter  of  right,  cannot  enforce  their  own  laws  within  the  territorial  limits  of 
+a  State.  The  refutation  of  this  argument  is  found  in  our  past  history. 
+
+That  fragments  of  tribes,  having  lost  the  powder  of  self  government,  and 
+who  lived  within  the  ordiimry  jurisdiction  of  a  State,  have  been  taken  under 
+the  protection  of  the  laws,  has  already  been  admitted.  But  there  has  been  no 
+instance,  where  the  State  law  s  have  been  generally  extended  over  a  numerous 
+tribe  of  Indians,  living  within  the  State,  and  exercising  the  right  of  self  go¬ 
+vernment,  until  recently. 
+
+Has  Georgia  ever,  before  her  late  laws,  attempted  to  regulate  the  Indian 
+communities  within  her  limits?  It  is  true,  New  York  extended  her  criminal 
+laws  over  the  remains  of  the  tribes  within  that  State,  nmre  for  their  protec¬ 
+tion  than  for  any  other  purpose-  These  tribes  were  few  in  number,  and  were 
+surrounded  by  a  white  population.  But,  even  the  State  of  New  York  has 
+never  asserted  the  pow’er,  it  is  believed,  to  regulate  their  concerns  beyond  the 
+iiuppression  of  crime. 
+
+Might  not  the  same  objection  to  this  interior  independent  power,  by  Geor- 
+^a,  have  been  urged,  with  as  much  force  as  at  present,  ever  since  the  adop¬ 
+tion  of  the  constitution?  Her  chartered  limits,  to  the  extent  claimed,  embraced 
+a  great  number  of  different  nations  of  Indians,  all  of  whom  were  governed  by 
+their  own  laws,  and  were  amenable  only  to  them.  Has  not  this  been  the  con¬ 
+dition  of  the  Indians  within  Tennessee,  Ohio,  and  other  States? 
+
+The  exercise  of  this  independent  power  surely  does  not  become  more  ob¬ 
+jectionable,  as  it  assumes  the  basis  of  justice  and  the  forms  of  civilization. 
+Would  it  not  be  a  singular  argument  to  admit,  that,  so  long  as  the  Indians  go¬ 
+vern  by  the  rifle  and  the  tomahaw^k,  their  government  may  be  tolerated; 
+butj  that  it  must  be  suppressed,  so  soon  as  it  shall  be  administered  upon  the 
+enlightened  principles  of  reason  and  justice? 
+
+Are  not  those  nations  of  Indians  who  have  made  some  advances  in  ciWliza- 
+tion,  better  neighbors  than  those  w'ho  are  still  in  a  savage  state?  And  is  not 
+the  principle,  as  to  their  self  government,  within  the  jurisdiction  of  a  State, 
+the  same? 
+
+When  Georgia  sanctioned  the  constitution,  and  confeiTed  on  tlie  National 
+
+
+84 
+
+Legislature  the  exclusive  right  to  regulate  commerce  or  intercourse  with  the 
+Indians,  did  she  reserve  the  right  to  regulate  intercourse  with  the  Indians 
+within  her  limits?  This  will  not  be  pretended.  If  such  had  been  the  con¬ 
+struction  of  her  own  powers,  would  they  not  have  been  exercised?  Did  her 
+Senators  object  to  the  numerous  treaties  which  have  been  formed  with  the 
+different  tribes,  who  lived  within  her  acknowledged  boundaries?  Why  did 
+she  apply  to  the  Executive  of  the  Union,  repeatedly,  to  have  the  Indian 
+title  extinguished;  to  establish  a  line  between  the  Indians  and  the  State,  and 
+to  procure  aright  of  way  through  the  Indian  lands? 
+
+The  residence  of  Indians,  governed  by  their  own  laws,  within  the  limits  of 
+a  State,  has  never  been  deemed  incompatible  with  State  sovereignty,  until  re¬ 
+cently.  And  yet,  this  has  been  the  condition  of  many  distinct  tribes  of  In¬ 
+dians,  since  the  foundation  of  the  Federal  Government. 
+
+How  is  the  question  varied  by  the  residence  of  the  Indians  in  a  territory  of 
+the  United  States.^  Are  not  the  United  States  sovereign  within  their  terri¬ 
+tories?  And  has  it  ever  been  conceived,  by  any  one,  that  the  Indian  govern¬ 
+ments,  which  exist  in  the  territories,  are  incompatible  with  the  sovereignty 
+of  the  Union? 
+
+A  state  claims  the  right  of  sovereignty,  commensurate  with  her  territory; 
+as  the  United  States  claim  it,  in  their  proper  sphere,  to  the  extent  of  the  Fe¬ 
+deral  limits.  This  right  or  power,  in  some  cases,  may  be  exercised,  but  riot  in 
+others.  Should  a  hostile  force  invade  the  country,  at  its  most  remote  bouii- 
+bary,  it  would  become  the  duty  of  the  General  Government  to  expel  the  in¬ 
+vaders.  But  it  would  violate  the  solemn  compacts  with  the  Indians,  without 
+cause,  to  dispossess  them  of  rights  which  they  possess  by  nature,  and  have 
+always  exercised;  and  which  have  been  uniformly  acknowledged  by  the  Fe¬ 
+deral  Government. 
+
+Is  it  incompatible  with  State  sovereignty  to  grant  exclusive  jurisdiction  to 
+the  Federal  Government  over  a  number  of  acres  of  land,  for  military  pur  ¬ 
+poses?  Our  forts  and  arsenals,  though  situated  in  the  different  States,  are 
+not  within  their  jurisdiction. 
+
+Does  not  the  constitution  give  to  the  United  States  as  exclusive  jurisdiction 
+in  regulating  intercourse  with  the  Indians,  as  has  been  given  to  them  over 
+any  other  subject?  Is  there  any  doubt  as  to  this  investiture  of  power?  Has  it 
+not  been  exercised  by  the  Federal  Government,  ever  since  its  formation,  not 
+only  without  objection,  but  under  the  express  sanction  of  all  the  States? 
+
+The  power  to  dispose  of  the  public  domain  is  an  attribute  of  sovereignty. 
+Can  the  new  States  dispose  of  the  lands  within  their  limits,  which  are  owned 
+by  the  Federal  Government?  The  power  to  tax  is  also  an  attribute  of  sove¬ 
+reignty;  but,  can  the  new  States  tax  the  lands  of  the  United  States?  Have 
+they  not  bound  themselves,  by  compact,  not  to  tax  the  public  lands,  nor  until 
+five  years  after  they  shall  have  been  sold?  May  they  violate  this  compact,  at 
+discretion? 
+
+Why  may  not  these  powers  be  exercised  by  the  respective  States  ?  The 
+answer  is,  because  they  have  parted  with  them,  expressly  for  the  general 
+good.  Why  may  not  a  State  coin  money,  issue  bills  of  credit,  enter  into  a 
+treaty  of  alliance  or  confederation,  or  regulate  commerce  with  foreign  nations? 
+Because  these  powers  have  been  expressly  and  exclusively  given  to  the  Fede¬ 
+ral  Government. 
+
+Has  not  the  power  been  as  expressly  conferred  on  the  Federal  Govern¬ 
+ment,  to  regulate  intercourse  with  the  Indians,  and  is  it  not  as  exclusively 
+given,  as  any  of  the  powers  above  enumerated?  There  being  no  exception  to 
+the  exercise  of  this  power,  it  must  operate  on  all  communities  of  Indians,  ex¬ 
+ercising  the  right  or  self  governtment;  and  consequently,  include  those  who 
+reside  within  the  limits  of  a  State,  as  well  as  others.  Such  has  been  the  uni¬ 
+form  construction  of  this  power,  by  the  Federal  Government  and  of  every 
+State  Government,  until  the  question  was  raised  by  the  State  of  Georgia. 
+
+But  the  inquiry  may  be  made,  is  there  no  end  to  the  exercise  of  this  power 
+over  Indians  within  the  limits  of  a  State,  by  the  General  Government  ?  The 
+answer  is,  that,  in  its  nature,  it  must  be  limited  by  circumstances. 
+
+If  a  tribe  of  Indians  shall  become  so  degraded  or  reduced  in  numbers,  as  to 
+lose  the  power  of  self  government,  the  protection  of  the  local  law,  of  neces- 
+
+
+35 
+
+sity^  must  be  extended  over  them.  The  point  at  ^yhich  this  exercise  of  power 
+by  a  State  wpuld  be  proper,  need  not  now  be  considered  :  if  indeed  it  be  a  ju¬ 
+dicial  question.  Such  a  question  does  not  seem  to  arise  in  this  case.  So  long 
+as  treaties  and  laws  remain  in  full  force,  and  apply  to  Indian  nations,  exer¬ 
+cising  the  right  of  self  government,  withyi  the  limits  of  a  State,  the  judicial 
+power  can  exercise  no  discretion  in  refusing  to  give  effect  to  those  laws,  when 
+questions  arise  under  them,  unless  they  shall  be  deemed  unconstitutional. 
+
+The  exercise  of  the  power  of  self-government  by  the  Indians,  within  a 
+State,  is  undoubtedly  contemplated  to  be  temporary.  This  is  shown  by  the 
+settled  policy  of.  the  Government,  in  the  extinguishment  of  their  title,  and 
+especially,  by  the  compact  with  the  State  of  Georgia.  It  is  a  question,  not  of 
+abstract  right,  but  of  public  policy.  I  do  not  mean  to  say,  that  the  same  mo¬ 
+ral  rule  which  should  regulate  the  affairs  of  private  life,  should  not  be  regarded 
+by  communities  or  nations.  But,  a  sound  national  policy  does  require  that 
+the  Indian  tribes  within  our  States  should  exchange  their  territories,  upon 
+equitable  principles,  or,  eventuaally,  consent  to  become  amalgamated  in  our 
+political  communities. 
+
+At  best,  they  can  enjoy  a  very  limited  independence  within  the  boundaries 
+of  a  State,  and  such  a  residence  must  always  subject  them  to  encroachments 
+from  the  settlements  around  them;  and  their  existence  within  a  Siate,  as  a 
+separate  and  independent  community,  may  seriously  embarrass  or  obstruct 
+tlie  operation  of  the  State  laws.  If,  therefore,  it  would  be  inconsistent  with 
+the  political  welfare  of  the  States,  and  the  social  advance  of  their  citizens, 
+that  an  independent  and  permanent  power  should  exist  within  their  limits, 
+this  power  must  give  way  to  the  greater  power  which  surrounds  it,  or  seek  its 
+exercise  beyond  the  sphere  of  State  authority. 
+
+This  state  of  things  can  only  be  producea  by  a  co-operation  of  the  State 
+and  Federal  Governments.  The  latter  has  the  exclusive  regulation  of  inter¬ 
+course  with  the  Indians;  and,  so  long  as  this  power  shall  be  exercised,  it  can¬ 
+not  be  obstructed  by  the  State.  It  is  a  power  given  by  the  constitution,  and 
+sanctioned  by  the  most  solemn  acts  of  both  the  Federal  and  State  Govern¬ 
+ments:  consequently,  it  cannot  be  abrogated  at  the  will  of  a  State.  It  is  one 
+of  tlie  powers  parted  with  by  the  States,  and  vested  in  the  Federal  Govern¬ 
+ment.  But,  it  a  contingency  shall  occur,  which  shall  render  the  Indians  who 
+reside  in  a  State,  incapable  of  self-government,  either  by  moral  degradation 
+or  a  reduction  of  their  numbers,  it  would  undoubtedly  be  in  the  power  of  a 
+State  Government  to  extend  to  them  the  aegis  of  its  laws.  Under  such  cir¬ 
+cumstances,  the  agency  of  the  General  Government,  of  necessity,  must  cease. 
+
+But,  if  it  shall  be  the  policy  of  the  Government  to  withdraw  its  protection 
+from  the  Indians  who  reside  within  the  limits  of  the  respective  States,  and 
+who  not  only  claim  the  right  of  self-government,  but  have  uniformly  exercised 
+it;  the  laws  and  treaties  which  impose  duties  and  obligations  on  the  General 
+Government  should  be  abrogated  by  the  powers  competent  to  do  so.  So  long 
+as  those  laws  and  treaties  exist,  having  been  forined  within  the  sphere  of  the 
+Federal  powers,  they  must  be  respected  and  enforced  by  the  appropriate  or¬ 
+gans  of  the  Federal  Government. 
+
+The  plain  tiff  who  prosecutes  this  writ  of  error,  entered  the  Cherokee  country, 
+as  it  appears,  with  the  express  permission  of  the  President,  and  under  the  protec¬ 
+tion  oi  the  treaties  of  the  United  States,  and  the  law  of  eighteen  hundred  and 
+two.  He  entered,  not  to  corrupt  the  morals  of  this  People,  nor  to  profit  by  their 
+substance;  but  to  teach  them,  by  precept  and  example,  the  Christian  religion. 
+If  he  be  unworthy  of  this  sacred  office;  if  he  had  any  other  object  than  the 
+one  professed ;  if  he  sought,  by  his  influence,  to  counteract  the  humane  policy 
+of  the  Federal  Government  towards  the  Indians,  and  to  embarrass  its  efforts 
+to  comply  with  its  solemn  engagement  with  Georgia;  though  his  sufferings  be 
+illegal,  he  is  not  a  proper  object  of  public  sympathy. 
+
+It  has  been  shown,  that  the  treaties  and  laws  referred  to  come  within  the 
+due  exercise  of  the  constitutional  powers  of  the  Federal  Government;  that 
+they  remain  in  full  force,  and  consequently,  must  be  considered  as  the  su- 
+weme  laws  of  the  land.  These  laws  throw  a  shield  over  the  Cherokee  Indians. 
+They  guarantied  to  them  their  rights  of  occupancy,  of  self-government,  and 
+the  fuirenjoyment  of  those  blessings  which  might  be  attained  in  their  humble 
+
+
+36 
+
+condition.  But.  by  the  enactments  of  the  State  of  Georgia,  this  shield  is  bro¬ 
+ken  in  pieces — trie  infant  institutions  of  the  Cherokeesare  abolished, and  their 
+laws  annulled.  Infamous  punishment  is  denounced  against  them,  for  the  ex¬ 
+ercise  of  those  rights  whicli  have  been  most  solemnly  guarantied  to  them  by 
+the  national  faith.  . 
+
+Of  these  enactments,  however,  the  plaintilF  in  error  has.no  right  to  com¬ 
+plain,  nor  can  he  question  their  validity,  except  in  so  far  as  they  affect  his^ 
+interests.  In  this  view,  and  in  this  view  only,  has  it  become  iiecessary,  in 
+the  present  case,  to  consider  the  repugnancy  of  the  laws  of  Georgia  to  those  of 
+the  Union. 
+
+Of  the  justice  or  policy  of  these  laws,  it  is  not  my  province  to  speak:  such 
+considerations  belong  to  the  Legislature  by  whom  they  were  passed.  They 
+have,  no  doubt,  been  enacted  under  a  conviction  of  right,  by  a  sovereign  and 
+independent  State,  and  their  pojicy  may  have  been  recommended,  by  a  sense 
+of  wrong,  under  the  compact.  Thirty  years  have  elapsed  since  the  Federal 
+Government  engaged  to  extinguish  the  Indian  title,  within  the  limits  of  Geor¬ 
+gia.  That  she  has  strong  ground  of  complaint,  arising  from  this  delay,  must 
+be  admitted^  but  such  considerations  are  not  involved  in  the  present  case ^ 
+they  belong  to  another  branch  of  the  Government.  We  can  look  only  to  the 
+law,  which  defines  our  power,  and  marks  out  the  path  of  our  duty. 
+
+Under  the  administration  of  the  laws  of  Georgia,  a  citizen  ot  the  United 
+States  has  been  deprived  of  his  liberty;  and,  claiming  protection  under  the 
+treaties  and  laws  of  the  United  .States,  he  makes  the  question,  as  he  has  a  right 
+to  make  it,  whether  the  laws  of  Georgia,  under  whicli  he  is  now  suffering  an 
+ignominious  punishment,  are  not  repugnant  to  the  constitution  of  the  United 
+States,  and  the  treaties  and  laws  made  under  it.  This  repugnancy  has  been 
+slmwn;  and  it  remains  only  to  say,  what  has  before  been  often  said  by  this 
+tribunal  of  the  local  laws  of  many  of  the  States  in  this  Union,  that,  being 
+repugnant  to  the  constitution  of  the  United  States^  and  to  the  laws  made  un¬ 
+der  it,  they  can  have  no  force  to  divest  the  plaintiff  in  error  of  his  prcmerty 
+or  liberty 
+
+
+Mr..  Justice  Baldwin  dissented:  stating  that,  in  his  opinion,  the  record 
+was  not  properly  returned  upon  the  writ  of  error;  and  ought  to  have  been  re¬ 
+turned  by  the  State  Court,  and  not  by  the  Clerk  of  that  Court.  As  to  the 
+merits,  he  said, his  opinion  remained  the  same  as  was  expressed  by  him  in  the 
+case  of  the  Cherokee  Nation  against  the  State  of  Georgia,  at  the  last  term. 
+
+Extracts  from  the  act  of  Congi'ess^  entitled  Jin  act  to  regulate  trade  and 
+
+intercourse  with  the  Indian  triheSy  and  to  preserve  peace  on  the  frontiers. 
+
+Approved  March  30,  1802. 
+
+[The  first  section  of  the  act  declares  that  “  the  boundary  line  established  by  treaty, 
+between  the  United  States  and  the  various  Intfian  tribes,  shall  be  clearly  ascertfiined, 
+and  distinctly  marked,  in  all  such  places  as  the  President  of  the  United  States  shall 
+deem  necessary,  and  in  such  manner  as  he  shall  direct.  It  then  describes  the  boun¬ 
+dary  line,  and  contains  the  following  proviso..] 
+
+“  Provided^  always^  That,  if  the  boundary  line  between  the  said  Indian 
+tribes  and  the  United  States,  shall,  at  any  time  hereafter,  be  varied,  by  any 
+treaty  which  shall  be  made  between  the  said  Indian  tribes  and  the  United 
+States,  then  all  the  provisions  contained  in  this  act  shall  be  construed  to  ap¬ 
+ply  to  the  said  line  so  to  be  varied,  in  the  same  manner  as  said  provisions  ap^- 
+ply,  by  force  of  this  act,  to  the  boundary  line  herein  before  recited.” 
+
+‘‘Sec.  2.  That  if  any  citizen  of,  or  other  person  resident  in,  the  United 
+States,  or  either  of  the  territorial  districts  of  the  United  States,  shall  cros& 
+over,  or  go  within,  the  said  boundary  line,  to  hunt,  or  in  anywise  destroy  the 
+game;  or  shall  drive,  or  otherwise  convey,  any  stock  of  horses  or  cattle,  to 
+range  on  any  lands  allotted  or  secured,  by  treaty  with  the  United  States,  to 
+any  Indian  tribes,  he  shall  forfeit  a  sum  not  exceeding  one  hundred  dollars, 
+or  be  imprisoned  not  exceeding  six  months. 
+
+
+37 
+
+“  Sec.  3.  That  if  any  such  citizen,  or  other  person j  shall  go  into  any  coun¬ 
+try  which  is  allotted  or  secured,  by  treaty,  as  aforesaid,  to^any  of  the  Indian 
+tnbes  south  of  the  river  Ohio,  without  a  passport  first  had  ana  obtained  from 
+the  Governor  of  some  one  of  the  United  States,  or  the  officer  of  the  troops  of 
+the  United  States  commanding  at  the  nearest  post  on  the  frontiers,  or  such 
+other  person  as  the  President  of  the  United  States  may,  from  time  to  time, 
+authorize  to  grant  the  same,  shall  forfeit  a  sum  not  exceeding  fifty  dollars,  or 
+be  imprisoned  not  exceeding  three  months. 
+
+“Sec.  4.  That  if  any  such  citizen,  or  other  person,  shall  go  into  any  town, 
+settlement,  or  territory,  belonging,  or  secured,  by  treaty  with  the  Unitea 
+States,  to  any  nation  or  tribe  of  Indians,  and  shall  there  commit  robbery,  lar¬ 
+ceny,  trespass,  or  other  crime,  against  the  person  or  property  of  any  fnendly 
+Indian  or  Indians,  which  would  be  punishable,  if  committed  within  the  juris¬ 
+diction  of  any  State  against  a  citizen  of  the  United  States;  or,  unauthorized 
+by  law,  and  with  a  hostile  intention,  shall  be  found  on  any  Indian  land;  such 
+oftender  shall  forfeit  a  sum  not  exceeding  one  hundred  dollars,  and  be  im¬ 
+prisoned  not  exceeding  twelve  months;  and  shall  also,  when  property  is  taken 
+or  destroyed,  forfeit  and  pay,  to  such  Indian  or  Indians,  to  whom  the  pro¬ 
+perty  taken  and  destroyed  belongs,  a  sum  equal  to  twice  the  just  value  of  the 
+property  so  taken  or  destroyed:  and  if  such  offender  shall  be  unable  to  pay  a 
+sum  at  least  equal  to  the  said  just  value,  whatever  such  payment  shall  fall 
+short  of  the  said  just  value  shall  be  paid  out  of  the  treasury  of  the  United 
+States:  Provided,  nevertheless.  That  no  such  Indian  shall  be  entitled  to  any 
+payment  out  of  the  treasury  of  the  United  States,  for  any  such  property  taken 
+or  destroyed,  if  he,  or  any  of  the  nation  to  which  he  belongs,  shall  have  sought 
+private  revenge,  or  attempted  to  obtain  satisfaction  by  any  force  or  violence. 
+
+“Sec.  5.  That  if  any  such  citizen,  or  other  person,  shall  make  a  settlement 
+on  any  lands  belonging,  or  secured,  or  granted,  by  treaty  with  the  United 
+States,  to  any  Indian  tribe,  or  shall  survey,  or  attempt  to  survey,  such  lands, 
+or  designate  any  of  the  boundaries,  by  marking  trees,  or  otherwise,  such  of¬ 
+fender  shall  forfeit  a  sum  not  exceeding  one  thousand  dollars,  and  suffer  im¬ 
+prisonment  not  exceeding  twelve  months.  And  it  shall,  moreover,  be  lawful 
+for  the  President  of  the  United  States  to  take  such  measures,  and  to  employ 
+such  military  force,  as  he  may  judge  necessary,  to  remove  from  lands  belong¬ 
+ing,  or  secured  by  treaty,  as  aforesaid,  to  any  Indian  tribe,  any  such  citizen, 
+or  other  person,  who  has  made,  or  shall  hereafter  make,  or  attempt  to  make, 
+a  settlement  thereon. 
+
+“Sec.  6.  That  if  any  such  citizen,  or  other  person,  shall  go  into  any  town, 
+settlement,  or  territory,  belonging  to  any  nation  or  tribe  of  Indians,  and  shall 
+there  commit  murder,  by  killing  any  Indian  or  Indians,  belonging  to  any  na¬ 
+tion  or  tribe  of  Indians  in  amity  with  the  United  States,  such  offender,  on  be¬ 
+ing  thereof  convicted,  shall  suffer  death. 
+
+“  Sec.  7.  That  no  such  citizen,  or  other  person,  shall  be  permitted  to  reside 
+at  any  of  the  towns,  or  hunting  camps,  of  any  of  the  Indian  tribes,  as  a  trader, 
+without  a  licence,  under  the  hand  and  seal  of  the  superintendent  of  the  de¬ 
+partment,  or  of  such  other  person  as  the  President  of  the  United  States  shall 
+authorize  to  grant  licences  for  that  purpose:  which  superintendent,  or  person 
+authorized,  ^all,  on  application,  issue  such  licence,  for  a  term  not  exceeding 
+two  years,  to  such  trader,  who  shall  enter  into  bond,  with  one  or  more  sure¬ 
+ties,  approved  of  by  the  superintendent,  or  person  issuing  such  licence,  or  by 
+the  President  of  the  United  States,  in  the  penal  sum  of  one  thousand  dollars, 
+conditioned  for  the  true  and  faithful  observance  of  such  regulations  and  re¬ 
+strictions  as  are,  or  shall  be,  made  for  the  government  of  trade  and  intercourse 
+with  the  Indian  tribes:  And  the  superintendent,  or  person  issuing  such  li¬ 
+cence,  shall  have  full  power  and  authority  to  recall  the  same,  if  the  person  so 
+licensed  shall  transgress  any  ot  the  regulations  or  restrictions  provided  for  the 
+government  of  trade  and  intercourse  with  the  Indian  tribes;  and  shall  put  in 
+suit  such  bonds  as  he  may  have  taken,  on  the  breach  of  any  condition  therein 
+contained.” 
+
+“  Sec.  14.  That  if  any  Indian  or  Indians,  belonging  to  any  tribe  in  amity 
+with  the  United  States,  shall  come  over  or  cross  the  said  boundary  line,  into  any 
+State  or  territory  inhabited  by  citizens  of  the  United  States,  and  there  take, 
+
+
+38 
+
+steal,  or  destroy,  any  horse,  horses,  or  other  property,  belonging  to  any  citizen 
+or  inhabitant  ot  the  United  States,  or  of  either  of  the  territorial  districts  of  the 
+United  States,  or  shall  cornmit  any  murder,  violence,  or  outrage,  upon  any 
+such  citizen  or  inhabitant,  it  shall  be  the  duty  of  such  citizen  or  inhabitant, 
+his  representative,  attorney,  or  agent,  to  make  application  to* the  sujperintend- 
+ent,  or  such  other  person  as  tlie  President  of  the  United  States  shall  authorize 
+for  that  purpose;  who,  upon  being  furnished  with  the  necessary  documents 
+and  proofs,  shall,  under  the  direction  or  instruction  of  the  President  of  the 
+United  States,  make  application  to  the  nation  or  tribe  to  which  such  Indian  or 
+Indians  shall  belong,  for  satisfaction;  and  if  such  nation  or  tribe  shall  neglect 
+or  refuse  to  make  satisfaction  in  a  reasonable  time,  not  exceeding  twelve 
+months,  then  it  shall  be  the  duty  of  such  superintendent,  or  other  person  au¬ 
+thorized  as  aforesaid,  to  make  return  of  his  doings  to  the  President  of  the 
+United  States,  and  forward  to  him  all  the  documents  and  proofs  in  the  case, 
+that  such  further  steps  may  be  ta.ken  as  shall  be  proper  to  obtain  satisfaction 
+for  the  injury:  and  in  the  mean  time,  in  respect  to  the  property  so  taken,  sto¬ 
+len,  or  destroyed,  the  United  States  guaranty  to  the  party  injured  an  eventual 
+indemnification:  Provided^  always^  That,  if  such  injured  party,  his  representa¬ 
+tive,  attorney,  or  agent,  shall,  in  any  way,  violate  any  of  the  provisions  of 
+this  act,  by  seeking,  or  attempting  to  obtain,  private  satisfaction  or  revenge, 
+by  crossing  over  the  line,  on  any  of  the  Indian  lands,  he  shall  forfeit  all  claim 
+upon  the  United  States  for  such  indemnification:  Jind  provided,  also,  Tliat 
+nothing  herein  contained  shall  prevent  the  legal  apprehension  or  arresting, 
+within  the  limits  of  any  State  or  district,  of  any  Indian  having  so  ofiended: 
+And  provided,  further.  That  i^  shall  be  lawful  for  the  President  of  the  Unit¬ 
+ed  States  to  deduct  such  sum  or  sums  as  shall  be  paid  for  the  property  taken, 
+stolen,  or  destroyed,  by  any  such  Indian,  out  of  the  annual  stipend  which  the 
+Uniteo.  States  are  bound  to  pay  to  the  tribe  to  which  such  Indian  shall  be¬ 
+long.” 
+
+“  Sec.  16.  That  it  shall  be  lawful  for  the  milita^  force  of  the  United  States 
+to  apprehend  every  person  who  shall  or  may  be  found  in  the  Indian  country, 
+over  and  beyond  the  said  boundary  line  between  the  United  States  and  tne 
+said  Indian  tribes,  in  violation  of  any  of  the  provisions  or  regulations  of  this 
+act,  and  him  or  them  immediately  to  convey,  in  the  nearest  convenient  and 
+safe  route,  to  the  civil  authority  of  the  United  States,  in  some  one  of  the  three 
+next  adjoining  States  or  districts,  to  be  proceeded  against  in  due  course  of 
+law:  Provided,  That  no  person  apprehended  by  military  force,  as  aforesaid, 
+shall  be  detained  longer  than  five  days  after  the  arrest,  and  before  removal. 
+And  all  officers  and  soldiers  who  may  have  any  such  person  or  persons  in 
+custody,  shall  treat  them  with  all  the  humanity  which  the  circumstances  will 
+possibly  permit;  and  every  officer  and  soldier  who  shall  be  guilty  of  maltreat¬ 
+ing  any  such  person  while  in  custody,  shall  suffer  such  punishment  as  a  court 
+martial  shall  direct:  Provided,  That  the  officer  having  custody  of  such  per¬ 
+son  or  persons,  shall,  if  required  by  such  person  or  persons,  conduct  him  or 
+them  to  the  nearest  judge  of  the  supreme  or  superior  court  of  any  State,  who, 
+if  the  offence  is  bailable,  shall  take  proper  bail,  if  offered^  returnable  to  the 
+district  court  next  to  be  holden  in  the  said  district;  which  bail  the  said  judge 
+is  hereby  authorized  to  take,  and  which  shall  be  liable  to  be  estreated  as  any 
+other  recognizance  for  bail  in  any  court  of  the  United  States;  and  if  said 
+judge  shall  refuse  to  act,  or  the  person  or  persons  fail  to  procure  satisfactory 
+bail,  then  the  said  person  or  persons  are  to  be  proceeded  with  according  to 
+the  directions  of  this  act. 
+
+“  Sec.  17.  That  if  any  person,  who  shall  be  charged  with  a  violation  of  any  of 
+the  provisions  or  regulations  of  this  act,  shall  be  found  ^^thin  any  of  the 
+United  States,  or  either  of  the  territorial  districts  of  the  United  States,  such 
+offender  may  be  there  apprehended  and  brought  to  trial,  in  the  same  manner 
+as  if  such  crime  or  offence  had  been  committed  within  such  State  or  district; 
+and  it  shall  be  the  duty  of  the  military  force  of  the  United  States,  when  called 
+upon  by  the  civil  magistrate,  or  any  proper  officer,  or  other  person  duly  autho¬ 
+rized  for  that  purpose,  and  having  a  lawful  warrant,  to  aid  and  assist  such 
+magistrate,  officer,  or  other  person,  authorized,  as  aforesaid,  in  arresting  such 
+offender,  and  him  committing  to  safe  custody,  for  trial,  according  to  law. 
+
+
+39 
+
+“  Sec.  19.  That  notlung  in  act  shall  be  construed  to  prevent  any  trade 
+or  intercourse  with  Indians  living  on  lands  surrounded  by  settlements  of  the 
+citizens  of  the  United  States,  and  being  within  the  ordinary  jurisdiction  of 
+any  of  the  individual  States;  or,  the  unmolested  use  of  a  road  from  'Washing¬ 
+ton  district  to  Mero  district,  or  to  prevent  the  citizens  of  Tennessee  from 
+keeping  in  repair  the  said  road,  under  the  direction  or  orders  of  the  Governor 
+of  said  State,  and  of  the  navigation  of  the  Tennessee  river,  as  reserved  and 
+secured  by  treaty;  nor  shall  this  act  be  construed  to  prevent  any  person  or 
+persons  travelling  from  Knoxville  to  Price’s  settlement^  or  to  the  settlement 
+on  Obed’s  river,  (so  called)  provided  they  shall  travel  m  the  trace  or  path 
+which  is  usually  travelletf,  and  provided  the  Indians  make  no  objection;  but, 
+if  the  Indians  (^ject,  the  President  of  the  United  States  is  hereby  authorized 
+to  issue  a  proclamation,  prohibiting  all  travelling  on  said  traces,  or  either  of 
+them,  as  the  case  may  be,  after  whuch  the  penalties  of  this  act  shall  be  incur¬ 
+red  every  person  travelling  or  being  found  on  said  traces,  or  either  of  them, 
+to  which  the  prohibition  may  apply,  within  the  Indian  boundary,  without  a 
+passport. 
+
+“Sec.  20.  That  the  President  of  the  United  States  be,  and  he  is  hereby,  au¬ 
+thorized  to  cause  to  be  clearly  ascertained,  and  distinctly  marked,  in  all  such 
+places  as  he  shall  deem  necessary,  and  in  such  manner  as  he  shalljdirect,  any 
+other  boundary  lines  between  the  Uiiited  States  and  any  Indian  tribe,  which 
+DOW  are,  or  hereafter  may  be,  established  by  treaty.” 
+
+
