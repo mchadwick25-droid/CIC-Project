@@ -1,0 +1,18 @@
+source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880.txt
+assignments:
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880--histoire-d-un-voyage-tome-i
+  work: Histoire d'un voyage faict en la terre du Bresil, tome I (Gaffarel's edition of 1880, Lery's 1580
+    text)
+  author: lery-jean-de
+  locus: Villegagnon's letter to Calvin in the author's preface (file lines 1311-1315 on); Chapter I,
+    the Genevan company (from file line 2079, the list of the fourteen at 2276-2281); Chapter VI, Villegagnon
+    at Fort Coligny and the Eucharist quarrel (from file line 3912); Gaffarel's notes citing Crespin (file
+    lines 8124-8400)
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: Lery's own words (the 1580 text) in a clean 1880 printing with Gaffarel's notes, which point to
+    Crespin and Thevet; the same witness as the 1578 first edition, easier to quote from. Ready to quote
+    once the line is checked against the scan.
+  language: fra

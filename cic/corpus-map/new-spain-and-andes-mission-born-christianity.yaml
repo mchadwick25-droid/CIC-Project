@@ -40,6 +40,48 @@ works:
   note: The Franciscan commissary's report of 1630 on the New Mexico missions, in Spanish.
     Whether New Mexico falls inside the New Spain entry (to 1650) is the tree's question (S-87).
   source_file: benavides_memorial-que-fray-juan-de-santander-spa_1630.txt
+- row_id: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643--vida-virtudes-y-milagros-de-francisco-solano
+  work: Vida, virtudes y milagros de Francisco Solano (Madrid, 1643, the record's year)
+  author: cordova-salinas-diego-de
+  locus: Chapter XI on Tucumán and the Río de la Plata (host lines 4251-4300), with the passage
+    on Luis Bolaños (4287-4294); depositions naming Paraguay (9410, 10788, 21378, 21452)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Franciscan hagiography of 1643, a primary source in its own language for how Franciscans
+    of Lima told the Tucumán and Río de la Plata missions, including Bolaños as apostle of
+    the Río de la Plata; it is not a source for the Guaraní themselves (the word does not
+    occur); the OCR is fair to poor, so quotes need the page image. Held ahead of S-28 (the
+    Paraguay river missions to 1650).
+  source_file: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643.txt
+- row_id: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918--comentarios-reales-primera-parte-libros-i-iii
+  work: Garcilaso, Comentarios reales de los Incas, Primera parte, Libros I-III (Lima, 1918
+    edition)
+  author: garcilaso-de-la-vega
+  locus: Libro segundo, Inca religion, from file line 5078 (host line 5071); Libro tercero
+    from file line 8577; the Elogio and the Inca's baptism and upbringing at file lines 640
+    to 866
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: 'Primary in its own language: the Primera parte of 1609 as printed in the Lima 1918
+    edition (with Urteaga''s notes and Riva Agüero''s Elogio, both of 1918). The passages
+    on Christianity and conversion beyond the Elogio and the Inca''s own baptism are in the
+    later volumes of the set (Libros IV-IX and the Segunda parte), not in this file. OCR good,
+    so ready to quote once checked against the scan.'
+  source_file: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt
+- row_id: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909--las-casas-apologetica-historia-sumaria
+  work: Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)
+  author: las-casas
+  locus: the whole volume; the work's text from file line 629 (host line 625); chapters not
+    mapped
+  role: tradition
+  confidence: provisional
+  language: spa
+  note: 'His own work, here in its first modern edition of 1909 by Serrano y Sanz: his case
+    that the Indians'' religion and culture compare with those of antiquity. Chapters not
+    mapped.'
+  source_file: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt
 - row_id: las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821--las-casas-brevissima-relacion-de-la-destruycion-de-las-indias-1552-cadiz-1821
   work: Las Casas, Brevissima relacion de la destruycion de las Indias (1552), Cadiz 1821
   author: las-casas
@@ -109,6 +151,33 @@ works:
   confidence: provisional
   note: A retelling of 1909; not his words.
   source_file: macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt
+- row_id: molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873--molina-fables-and-rites-of-the-yncas
+  work: Molina, Fables and Rites of the Yncas (Markham's English, Hakluyt Society, 1873)
+  author: molina-cristobal-de
+  locus: Molina's text from file line 669 (host line 681) to about host line 3400; the Taki
+    Onqoy passage at file lines 3172 to 3308 (host lines 3184-3320)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: Second witness in English for Molina's account of the Andean apostasy that is called
+    Taki Onqoy (here 'taqui uncu'), by the priest Luis de Olivera's report; a Victorian translation,
+    so quotations are checked against the Spanish of the 1916 Lima edition (molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt,
+    host lines 6099-6360) and the Quichua forms against the page image. Santa Cruz Pachacuti,
+    Avila and Polo are in the same volume and are not mapped.
+  source_file: molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt
+- row_id: molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916--relacion-de-las-fabulas-y-ritos-de-los-incas
+  work: Molina, Relación de las fábulas y ritos de los Incas (Lima, 1916 edition by Urteaga)
+  author: molina-cristobal-de
+  locus: the Fábulas y ritos from file line 1395 (host line 1383); the Taki Onqoy passage
+    at file lines 6111 to 6372 (host lines 6099-6360)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: 'Primary in its own language: Molina''s text of the 1570s (the priest of the Hospital
+    of the Natives in Cuzco), in Urteaga''s 1916 edition, with the earliest account of the
+    Andean apostasy called Taki Onqoy. The OCR is fair, so ready to quote only once checked
+    against the page image.'
+  source_file: molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt
 - row_id: motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914--historia-de-los-indios-de-la-nueva-espana
   work: Historia de los indios de la Nueva Espana (written 1536-1541)
   author: motolinia
@@ -126,6 +195,19 @@ works:
 
     '
   source_file: motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914.txt
+- row_id: ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607--rituale-seu-manuale-peruanum
+  work: Rituale, seu Manuale Peruanum (Naples, 1607)
+  author: ore-luis-jeronimo
+  locus: Oré's prologue (host lines 565-575); the rites with the Indian-language formulae
+    (693 on); the Guaraní passages (6748-6765, 14435-14445, 24383-24560)
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: A Franciscan ritual in Latin and Spanish with the sacramental formulae in the Indian
+    languages of the Andes and in Guaraní, a primary source in its own languages; the OCR
+    is poor and the Indian-language lines are garbled, so nothing is quoted without the page
+    image. Held ahead of S-28 (the Paraguay river missions to 1650).
+  source_file: ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt
 - row_id: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613--confessionario-timuquana
   work: Pareja, Confessionario en lengua castellana y timuquana (1613)
   author: pareja
@@ -138,6 +220,19 @@ works:
     missions. Whether Florida falls inside the New Spain entry is the tree''s question (S-87).
     Second witness: the Timucua is unreadable in the OCR.'
   source_file: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt
+- row_id: remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619--historia-de-la-provincia-de-chiapa-y-guatemala
+  work: Remesal, Historia de la provincia de S. Vicente de Chiapa y Guatemala (Madrid, 1619)
+  author: remesal-antonio-de
+  locus: Las Casas's life as a Dominican from Libro tercero, file line 12679 (host line 12672);
+    as bishop of Chiapa from Libro cuarto, file line 20987; named as Obispo de Chiapa at file
+    lines 21916 and 21947
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: 'Second witness for Las Casas: a Dominican chronicler of 1619 who used the province''s
+    archives, not an eyewitness of his own account. OCR fair (long s read as f), so quotes
+    need the page image.'
+  source_file: remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619.txt
 - row_id: sahagun_historia-de-la-conquista-de-mexico-libro-12-spa_bustamante1829--sahagun-historia-de-la-conquista-de-mexico-book-xii-of-the-historia-general-bustamante
   work: Sahagun, Historia de la conquista de Mexico (Book XII of the Historia general; Bustamante)
   author: sahagun

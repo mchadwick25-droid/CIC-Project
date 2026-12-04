@@ -1,0 +1,16 @@
+source_file: fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751.txt
+assignments:
+- row_id: fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751--vie-du-venerable-pere-pierre-claver
+  work: Fleuriau, La vie du vénérable père Pierre Claver (Paris, 1751)
+  author: fleuriau-bertrand-gabriel
+  locus: Livre second from file line 2982 (host line 2970), the port and the slave ships at file lines
+    3070 to 3122 (host lines 3058-3110); the whole life from file line 711
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: 'Context, not a witness from the time of Claver (d. 1654): a Jesuit biography written in 1751
+    for the beatification cause, in French, drawing on the earlier life by Fernández; use it for how the
+    Society told Claver''s story in the 18th century. OCR fair to good, so ready to quote once checked
+    against the scan.'
+  language: fra

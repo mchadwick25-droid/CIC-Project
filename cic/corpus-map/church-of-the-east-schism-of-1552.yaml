@@ -140,6 +140,19 @@ works:
 
     '
   source_file: geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt
+- row_id: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877--die-kirche-der-thomaschristen-bishops-from-the-east
+  work: Die Kirche der Thomaschristen (Gütersloh, 1877)
+  author: germann-wilhelm
+  locus: chapter II, on the East Syrian bishops sent to Malabar and the patriarchal succession,
+    Mar Joseph and Mar Abraham (file line 16435 to 19162, host lines 16484-19211)
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: The same German secondary history of 1877, here for the Chaldean bishops sent from
+    the Church of the East after 1552; a witness to the Malabar side of that schism, not a
+    source of the Church of the East itself. The OCR is poor (Fraktur) and quotes need the
+    page image.
+  source_file: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt
 - row_id: gouvea_jornada-do-arcebispo-de-goa-por_1606--jornada-do-arcebispo-de-goa-the-serra-and-the-synod-of-diamper-4
   work: 'Jornada do Arcebispo de Goa (Gouvea, 1606): the Chaldean bishops of Malabar and the
     break with Babylon'

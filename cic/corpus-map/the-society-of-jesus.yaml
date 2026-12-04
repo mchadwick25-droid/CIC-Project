@@ -60,6 +60,19 @@ works:
 
     '
   source_file: almeida_historia-aethiopiae-liber-5-8-por_beccari1907.txt
+- row_id: anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874--arte-de-grammatica-da-lingua-mais-usada-na-costa-do-brasil
+  work: Arte de grammatica da lingua mais usada na costa do Brasil (Platzmann's 1874 issue)
+  author: anchieta-jose-de
+  locus: the grammar from file line 576 (host line 564) to 'Laus Deo' at file line 4906 (host
+    line 4894); Platzmann's Prolegomena at file lines 332-573
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'Primary in its own language: a Jesuit missionary''s grammar of Tupi, in Platzmann''s
+    newly printed 1874 issue; a witness to how the mission worked in the Indians'' own language
+    rather than to doctrine. OCR good in the body; Tupi forms need the page image. Held ahead
+    of S-82.'
+  source_file: anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874.txt
 - row_id: archpriest-controversy_documents-v1-1597-1601_law1896--the-archpriest-controversy-vol-i-the-jesuit-and-archpriest-side-garnet
   work: 'The Archpriest Controversy, Vol. I: the Jesuit and Archpriest side (Garnet''s circular
     of 1598, Parsons to Garnet, Blackwell''s letters and orders, Holtby''s letter to a lady,
@@ -284,6 +297,32 @@ works:
     the main text in the OCR. A cleaner Latin edition would serve as the quotable witness.
     Word-form coverage against a clean Latin vocabulary is 0.62.'
   source_file: canisius_summa-doctrinae-christianae-lat_1573.txt
+- row_id: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652--memorial-y-defensorio
+  work: Memorial y defensorio al Rey (year 1652 inferred; the record gives 1640?)
+  author: cardenas-bernardino-de
+  locus: the sumario (about host line 311); the memorial (from 565); the reductions of the
+    Paraná and Uruguay (1037, 4034-4095, 8930, 13288)
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: A contemporary opponent's printed case against the Jesuits of the Paraguay reductions,
+    written by a Franciscan lay brother for the Franciscan bishop of Paraguay; a partisan
+    primary source in its own language, to be read against Montoya, not as a neutral account;
+    the year is inferred and the OCR is fair, so quotes need the page image. Held ahead of
+    S-28 (the Paraguay river missions to 1650).
+  source_file: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652.txt
+- row_id: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847--narrativa-epistolar-de-uma-viagem-e-missao-jesuitica
+  work: Narrativa epistolar de uma viagem e missão jesuitica, 1583-1590 (Lisbon, 1847, the
+    record's year)
+  author: cardim-fernao
+  locus: the two letters from file line 228 (host line 216) to file line 4377 (host line 4365)
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'Primary in its own language: a Jesuit visitor''s companion writing home in 1583-1590
+    about the colleges and Indian villages; OCR fair, so ready to quote only once checked
+    against the scan. Held ahead of S-82.'
+  source_file: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt
 - row_id: catholic-record-society_unpublished-documents-english-martyrs-v1_pollen1908--catholic-writers-documents-2
   work: 'Unpublished Documents relating to the English Martyrs, Vol. I, 1584-1603: the Jesuit-written
     documents (letters of Weston, Walpole, Southwell and other Jesuits of the English mission)'
@@ -460,6 +499,32 @@ works:
 
     '
   source_file: faber_memoriale-lat_1873.txt
+- row_id: fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666--apostolica-y-penitente-vida-de-pedro-claver
+  work: Apostolica, y penitente vida de el V. P. Pedro Claver (Zaragoza, 1666)
+  author: fernandez-jose
+  locus: 'the whole volume: title page from file line 123; the life from the dedication at
+    file line 155; index of chapters at the end'
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit life of Pedro Claver (d. 1654), written from the juridical informations
+    taken at Cartagena and printed in 1666, after the entry's window; Spanish in its own language,
+    OCR fair with long s, quotes need the page image. Held ahead of S-84 (Black Catholics
+    of Cartagena).
+  source_file: fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt
+- row_id: fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751--vie-du-venerable-pere-pierre-claver
+  work: Fleuriau, La vie du vénérable père Pierre Claver (Paris, 1751)
+  author: fleuriau-bertrand-gabriel
+  locus: Livre second from file line 2982 (host line 2970), the port and the slave ships at
+    file lines 3070 to 3122 (host lines 3058-3110); the whole life from file line 711
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: 'Context, not a witness from the time of Claver (d. 1654): a Jesuit biography written
+    in 1751 for the beatification cause, in French, drawing on the earlier life by Fernández;
+    use it for how the Society told Claver''s story in the 18th century. OCR fair to good,
+    so ready to quote once checked against the scan.'
+  source_file: fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751.txt
 - row_id: francis-xavier_monumenta-xaveriana-v1-lat_1899-1900--monumenta-xaveriana-tomus-i-xavier-s-letters-and-other
   work: 'Monumenta Xaveriana, Tomus I: Xavier''s letters and other writings'
   author: francis-xavier
@@ -1821,6 +1886,55 @@ works:
   note: The Jesuit patriarch's own account of the mission. Placed on window and subject without
     reading the whole volume.
   source_file: mendes_expeditio-aethiopica-liber-1-2-lat_beccari1908.txt
+- row_id: montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640--catecismo-de-la-lengua-guarani
+  work: Catecismo de la lengua guaraní (Madrid, 1640, the record's year)
+  author: montoya-antonio-ruiz
+  locus: the table of chapters (about host line 600); the doctrine in Guaraní and Spanish
+    (host lines 748-19026); the confession manual (host line 704 in the table)
+  role: tradition
+  confidence: needs-ruling
+  language: grn
+  note: Montoya's Guaraní catechism with the Spanish alongside, a primary source in its own
+    languages for what the reductions taught; the OCR is fair and the Guaraní forms need the
+    page image before they are quoted. Held ahead of S-28 (the Paraguay river missions to
+    1650).
+  source_file: montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640.txt
+- row_id: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639--conquista-espiritual
+  work: Conquista espiritual (Madrid, 1639, first edition)
+  author: montoya-antonio-ruiz
+  locus: Introducción (host line 213); Guairá (747-800); the São Paulo raids and the flight
+    down the Paraná (4774-5534); sections to §. LXXXI; index (9883)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: Montoya's first-edition account of the Jesuit reductions, a primary source in its
+    own language by a participant; the OCR is of long-s type, readable but damaged, so quotes
+    are ready to use once checked against the page image or against the 1892 reprint, a second
+    witness in clean type. Held ahead of S-28 (the Paraguay river missions to 1650).
+  source_file: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639.txt
+- row_id: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892--conquista-espiritual
+  work: Conquista espiritual, Bilbao reprint (record's year 1892)
+  author: montoya-antonio-ruiz
+  locus: the editors' prologue (host line 213); the book from host line 492; Guairá (1236);
+    the transmigration (6537); index (12775)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: Montoya's text in clean modern type with modernized spelling and editor's notes, a
+    quoting witness beside the 1639 print, which remains the source for his own spelling;
+    OCR good. Held ahead of S-28 (the Paraguay river missions to 1650).
+  source_file: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892.txt
+- row_id: montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639--tesoro-de-la-lengua-guarani
+  work: Tesoro de la lengua guaraní (Madrid, 1639)
+  author: montoya-antonio-ruiz
+  locus: the address to the priests (about host line 560); the dictionary (host lines 811-73594)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: Montoya's Guaraní-Spanish vocabulary, a primary source in its own languages for how
+    the Jesuits rendered Christian terms in Guaraní; the Guaraní forms need the page image
+    before they are quoted. Held ahead of S-28 (the Paraguay river missions to 1650).
+  source_file: montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639.txt
 - row_id: gerard-john_condition-of-catholics-under-james-i_morris1871--life-of-father-john-gerard-2
   work: The Life of Father John Gerard (Morris's biography, built on long verbatim translated
     extracts from Gerard's Latin Autobiography)
@@ -1983,6 +2097,18 @@ works:
 
     '
   source_file: nadal_scholia-in-constitutiones-lat_1883.txt
+- row_id: nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886--cartas-do-brasil-1549-1560
+  work: Cartas do Brasil 1549-1560 (Cartas Jesuiticas I, Rio de Janeiro, 1886, ed. Valle Cabral)
+  author: nobrega-manuel-da
+  locus: the letters from file line 8988 (host line 8976) to the index at file line 25659
+    (host line 25647); Franco's life of Nóbrega before them (host lines 832-8970)
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'Primary witness in its own language: the Jesuit superior''s own letters from Brazil,
+    1549-1560, in the 1886 edition with the editor''s notes; OCR fair to poor, so ready to
+    quote only once checked against the scan. Held ahead of S-82.'
+  source_file: nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886.txt
 - row_id: paez_historia-aethiopiae-liber-3-4-por_beccari1906--historia-da-etiopia-books-iii-and-iv-pae-2
   work: Historia da Etiopia, Books III and IV (Paez), Portuguese text edited by Beccari
   author: paez
@@ -2403,6 +2529,81 @@ works:
     run by the Jesuit-advised archbishop of Goa; the Society's part is in Hough and Whitehouse
     as well.
   source_file: geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-i
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo I (Techo, Latin
+    1673; Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 7108 to 13946 (Books I and II; the Guaira at file lines 9996 and 11402),
+    with the editor's prologue (file lines 151 to 6295)
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit provincial history of the Paraguay province, written by a Jesuit and printed
+    in Latin at Liege in 1673 (after the entry's window), here in the 1897 Spanish version;
+    context for the Guaira and the first reductions, a primary witness to how the Society
+    told its own mission story. Tome I covers the background to about 1605. OCR poor to fair;
+    quotations need the page image. Held ahead of S-28.
+  source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897.txt
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-ii
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo II (Techo, Latin
+    1673; Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 3562 to 3743 (the Guaira and the first two reductions) and 5831 to 9698
+    (the Guaira, later chapters); the whole tome is file lines 169 to 10881
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit provincial history, here the tome of the founding of the Guaira reductions
+    in the Spanish version of 1897 (Latin of 1673, after the entry's window); a primary witness
+    to how the Society told its own mission story. OCR fair to poor; quotations need the page
+    image. Held ahead of S-28.
+  source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t2-spa_serrano1897.txt
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-iii
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo III (Techo, Latin
+    1673; Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 67 to 8977 (Books VI-VIII); the Guaira and the reductions at file lines
+    1374, 2292, 2342 and 3052 to 3667
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit provincial history, here the tome of the reductions' growth from 1618 in
+    the Spanish version of 1897 (Latin of 1673, after the entry's window); a primary witness
+    to how the Society told its own mission story. The scan is a Princeton library replacement
+    volume (bindery notice stripped). OCR fair; quotations need the page image. Held ahead
+    of S-28.
+  source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897.txt
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t4-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-iv
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo IV (Techo, Latin
+    1673; Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 854 to 1358 (the Mamelucos and the destruction of the Guaira); the whole
+    tome is file lines 34 to 9203
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit provincial history, here the tome of the Mamaluco raids on the Guaira in
+    the Spanish version of 1897 (Latin of 1673, after the entry's window); a primary witness
+    to how the Society told its own mission story, and the key tome for the raids. The scan
+    is a Princeton library replacement volume (bindery notice stripped) with no title leaf.
+    OCR fair; quotations need the page image. Held ahead of S-28.
+  source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t4-spa_serrano1897.txt
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-v
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo V and last (Techo,
+    Latin 1673; Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 234 to 450 (the Guaira and the Mamaluco raids); the whole tome is file
+    lines 78 to 2703
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: The Jesuit provincial history, last tome, with the raids of the 'mamelucos' on the
+    Guaira and the move to the Parana and Uruguay in the Spanish version of 1897 (Latin of
+    1673, after the entry's window); a primary witness to how the Society told its own mission
+    story. The tome number and the translator are not printed in the OCR of this scan; they
+    are read from the series and from the index and closing line. OCR fair to poor; quotations
+    need the page image. Held ahead of S-28.
+  source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897.txt
 - row_id: telles_travels-of-the-jesuits-in-ethiopia_1710--the-travels-of-the-jesuits-in-ethiopia-e-2
   work: The Travels of the Jesuits in Ethiopia (English, 1710)
   author: telles
@@ -2479,6 +2680,18 @@ works:
     in this group. A quotation needs the page image, and this 1615 printing is the only Latin
     printing of the work found.'
   source_file: trigault_de-christiana-expeditione-apud-sinas-lat_1615.txt
+- row_id: vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663--chronica-da-companhia-de-jesu-do-estado-do-brasil-tomo-primeiro
+  work: Chronica da Companhia de Jesu do Estado do Brasil, Tomo primeiro (Lisbon, 1663)
+  author: vasconcelos-simao-de
+  locus: the Chronica proper, Books I-IV, from file line 20544 (host line 20532) to about
+    file line 74585 (host line 74573); the Noticias antecedentes before it (host lines 852-20500)
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: 'A Jesuit province historian writing in 1663, about a century after the events he
+    tells: context for the Brazil mission, not a first-hand witness; OCR fair, so a second
+    witness (the 1865 reprint) is wanted before quoting. Held ahead of S-82.'
+  source_file: vasconcelos-simao-de_chronica-da-companhia-de-jesu-do-estado-do-brasil-por_lisboa1663.txt
 - row_id: morris-john_troubles-of-our-catholic-forefathers-ser2_1875--life-of-father-william-weston-2
   work: The Life of Father William Weston, S.J. (Morris's Life, built on his English translation
     of Weston's Latin autobiography)

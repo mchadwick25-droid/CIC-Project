@@ -1,0 +1,16 @@
+source_file: yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724.txt
+assignments:
+- row_id: yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724--explicacion-de-el-catechismo
+  work: Explicación de el catechismo en lengua guaraní (Santa María la Mayor, 1724)
+  author: yapuguay-nicolas
+  locus: the preface on Yapuguay (host lines 222-257); the Bolaños prayers (268); the doctrines (from
+    1412); the Breve explicación (21575)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: A catechism explanation in Guaraní by a Guaraní cacique, printed at a reduction under Jesuit direction,
+    a primary source in its own language and the nearest thing the Library holds to a Guaraní voice; the
+    OCR is fair to poor and the Guaraní forms need the page image before they are quoted. Held ahead of
+    S-28 (the Paraguay river missions to 1650) and the Society of Jesus 1650-1814 world.
+  language: grn

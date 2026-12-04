@@ -1,0 +1,16 @@
+source_file: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639.txt
+assignments:
+- row_id: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_madrid1639--conquista-espiritual
+  work: Conquista espiritual (Madrid, 1639, first edition)
+  author: montoya-antonio-ruiz
+  locus: Introducción (host line 213); Guairá (747-800); the São Paulo raids and the flight down the Paraná
+    (4774-5534); sections to §. LXXXI; index (9883)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: Montoya's first-edition account of the Jesuit reductions, a primary source in its own language
+    by a participant; the OCR is of long-s type, readable but damaged, so quotes are ready to use once
+    checked against the page image or against the 1892 reprint, a second witness in clean type. Held ahead
+    of S-28 (the Paraguay river missions to 1650).
+  language: spa

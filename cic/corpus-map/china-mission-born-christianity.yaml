@@ -12,6 +12,19 @@ works:
   confidence: provisional
   note: A convert official's own memorial, in an unnamed translator's English of 1850.
   source_file: chinese-repository_v19-no3-march-1850-paul-su-apology.txt
+- row_id: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667--china-illustrata-stele
+  work: China monumentis ... illustrata (Amsterdam, 1667, Latin)
+  author: kircher-athanasius
+  locus: Pars I, the interpretation of the Syro-Chinese monument (file line 759 to 10478,
+    host lines 747-10466); the verbal Latin interpretation at file line 7169
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: 'Written in 1667, forty years after the finding, by a Jesuit in Rome who never saw
+    the stone: his reading of the stele and of the Jesuit mission it served, in Latin. A source
+    of how the stele was used, not of the mission''s first years. The OCR is fair, two columns
+    interleaved, and quotes need the page image.'
+  source_file: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667.txt
 - row_id: purchas_hakluytus-posthumus-pilgrimes-v12_1906--the-jesuit-china-mission-in-english-trigault-ricci-and-pantoja-chapters-v-viii
   work: 'The Jesuit China mission in English: Purchas''s 1625 abridgement of Trigault''s De
     Christiana expeditione (from Ricci) and Pantoja''s letter from Peking of 1602 (Chapters
@@ -32,6 +45,31 @@ works:
 
     '
   source_file: purchas_hakluytus-posthumus-pilgrimes-v12_1906.txt
+- row_id: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642--imperio-de-la-china-stele
+  work: Imperio de la China i cultura evangélica en él (Madrid, 1642)
+  author: semedo-alvaro
+  locus: Tercera parte, chapter I, on the ancient stone found near Siganfu and its inscription
+    (file line 8818 to 9674, host lines 8806-9662)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: Semedo's Jesuit account of the finding of the Xi'an stone and what the Society made
+    of it, in the Spanish of Faria e Sousa, written some fifteen years after the finding;
+    primary for the Jesuit reading, ready to quote once checked against the scan.
+  source_file: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt
+- row_id: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-stele
+  work: The History of that Great and Renowned Monarchy of China (London, 1655, English)
+  author: semedo-alvaro
+  locus: Part I, chapter 31, on the ancient stone found near Siganfu and its inscription (file
+    line 9473 to 10150, host lines 9462-10139)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The English translation of Semedo's Jesuit account of the finding of the stone, by
+    an unnamed translator; the English is the translator's, not Semedo's own words, so it
+    is a second witness beside the Spanish of 1642. The OCR is fair to poor and quotes need
+    the page image.
+  source_file: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt
 - row_id: trigault_de-christiana-expeditione-apud-sinas-lat_1615--de-christiana-expeditione-apud-sinas-trigault-from-ricci-2
   work: De Christiana expeditione apud Sinas (Trigault, from Ricci)
   author: trigault

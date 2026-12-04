@@ -1,0 +1,17 @@
+source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897.txt
+assignments:
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t3-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-iii
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo III (Techo, Latin 1673; Serrano
+    y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 67 to 8977 (Books VI-VIII); the Guaira and the reductions at file lines 1374, 2292,
+    2342 and 3052 to 3667
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Jesuit provincial history, here the tome of the reductions' growth from 1618 in the Spanish
+    version of 1897 (Latin of 1673, after the entry's window); a primary witness to how the Society told
+    its own mission story. The scan is a Princeton library replacement volume (bindery notice stripped).
+    OCR fair; quotations need the page image. Held ahead of S-28.
+  language: spa

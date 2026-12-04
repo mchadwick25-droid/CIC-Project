@@ -1,0 +1,2808 @@
+Title: Relacao abbreviada da republica, que os religiosos Jesuitas das Provincias de Portugal, e Hespanha, estabeleceraõ nos Dominios Ultramarinos das duas Monarchias, e da Guerra, que nelles tem movido, e sustentado contra os Exercitos Hespanhoes, e Portuguezes; formada pelos registos das Secretarias dos dous respectivos Principaes Commissarios, e Plenipotenciarios; e por outros Documentos authenticos (title page as read in the OCR, host lines 34-60)
+Creator: Sebastiao Jose de Carvalho e Melo, Marques de Pombal (the title page names no author; the archive.org record gives 'Pombal, Sebastiao Jose de Carvalho e Melo, Marques de, 1699-1782' and notes 'Author's name according to Sabin and Palau y Dulcet'). The attribution rests on the record, not on the text
+Publisher: not printed. The title page (host lines 34-60) carries no imprint, and no printer, place or date line appears anywhere in the text. The record gives '[Lisbon : s.n.]' and notes that 'Place and date of publication from Sabin, Streit and Palau y Dulcet'
+Publication Date: 1757, the host record's year (from the bibliographers cited by the record, not read from the text). The text itself is dated by its contents: events of 1755 and 1756 are told in it (for example 'de Fevereiro de 1756', host lines 593, 775; 'Junho do anno de 1756', host line 1743), and the Relacao ends with news that reached Para on 18 June (host lines 1945-1948). The book was printed after June 1756
+Rights: Public Domain (pd-us-by-date: published 1757 by the record; the text's own latest dated events are of 1756). The archive.org record gives no possible-copyright-status. I grepped the host file for copyright and reproduction notices (none, and the last 80 lines are the text of a treaty copied in Spanish) and for years 1931 to 2029 (no hit)
+Language: por (the Relacao is in Portuguese; the attached documents include Spanish texts, for example the copy of the convention of 14 November 1754 between Gomes Freire de Andrada and the Guarani chiefs, Num. IV, host lines 2614-2796)
+Source: archive.org item relaaabbrevi00pomb (John Carter Brown Library copy, record: [2], 85, [1] p., 8vo, 'First edition of the account of the republic established by the Jesuits in Paraguay and the conflict'), full text from the item's own djvu.txt at https://archive.org/download/relaaabbrevi00pomb/relaaabbrevi00pomb_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 6); the byte count of the downloaded file (81,881) equals the size archive.org lists for the djvu.txt. The item relaoabbreviadad00pomb is a different print and was not taken: the Paris 1758 edition in Portuguese and French in parallel columns, 68 pages, the French translated by Pierre Olivier Pinault (record: 'Portuguese text originally published Lisbon, 1757')
+Provenance note: The item's djvu.txt is reproduced after this header with nothing removed. Host traces: none that need removing. The first leaf (host lines 1-31) is an OCR of a page of handwriting or verse that is not the printed title page; the OCR is garbled, and the only legible line names 'Ignacio Jose de Alvarenga Peixoto, graduado na faculdade de Leis pela Universidade de Coimbra' (host lines 26-28) and a line that seems to read 'Vende-se na Loja de Paulo Martin' (host line 31). It may be a later owner's inscription; it is left in place. A host line number plus 12 gives this file's line number (nothing stripped). Rights basis: public domain by date; the record gives 1757
+Content note: The Portuguese crown's own account of the Jesuits' 'republic' and of the war against the treaty of 1750, as a printed manifesto. Located with host line numbers: the front leaf (1-31); the title page (34-60); the Relacao (66 to about 1948), which says that while the treaty of 16 January 1750 was being carried out, the Jesuits worked at both courts to make it fail (host lines 72-110), tells of the delivery of the Uruguay villages and the Colonia, the surprise of the two crowns at the Fathers' conduct (about 316-330), the four villages of San Luis, San Miguel, San Lorenzo and San Juan and the artillery found in San Miguel (480-495), the two armies at San Miguel on 16 May (769-775) and the war in the field to 1756 (to about 1945), then the attached documents, copies numbered I to IV (from 1950; the instructions to the Indians, letters of the Indian chiefs, and the convention of 14 November 1754 made in the camp on the Jacui between Gomes Freire de Andrada and the caciques to suspend arms, Num. IV, host lines 2614 to the end, in Spanish, which speaks of evacuating 'los siete Pueblos de la margen Oriental del Uruguai', host lines 2647-2649; OCR 'fiete'). Note that Pombal's text names the Jesuits as the cause of the war, so it is the crown's voice and an opposing witness to Henis. OCR quality fair to poor: long s as f, ligatures and accents noisy; quotations need the page image
+
+______________________________________________________________________
+
+(.^-5^4 
+
+
+^  ®  miui7r  vH  0  íi 
+
+
+/fv^  I^na  pelo^ Umgimf :  vejo  a  culmm^'        ■  - 
+JDas  navas  terras.:pon"mgerího'ciaro  9  :         - 
+Jl^as  djego  ao.Tempto  magmmo ,< *  p4«)  J^ 
+EmbebMo  nos  mf^s:âa  pinmra^^  ^  (j\^€ú 
+
+Vejo  erguer-se'  ã-^JR^MíM\  fujtm^^         "í^  oliV. 
+S,ph€:\Mmrces  de.hmn  dominlo  ^^àrm^*vi  ^v. 
+Vejo  distinctammè.^  se  reparo,    'h^;.m  o  a 
+De  Caco  murpador^^  cçva  escnràCt^i^n  WmA 
+
+Fanmol  Jlddes ,  aouem>bra^Joá.e^>  -^^«o\  oK 
+Toca  vingar  Gs-S£epros y'e  os  altares tiir'^.i\ 
+jlrrmKm  a^^espãúai^Yâesmnega  o^xóne, 
+
+E  tUyTermindo i  leva  pelos  ares  ■  .  .  )  »  .     1  '.. 
+„  1  jâ.;grande  ..ac^ãa  y  jd  que  te  coube^'  em  ^sorw 
+ui  gloriosa: pariej  deva  ^cantar es. 
+
+
+{x:í:3>q  íhíutor  Igoac^io,  José    de  Alvarenga  Peixoto  , 
+/igríKát^^do  na  faeiíMade  de  Leis  pela  Ujniversida- 
+de  de  Coimbra. 
+
+
+Vtíné^-sç  na  Loja  (h  Pmlo  Mortin  ,  ^Ihf. 
+
+
+RELAÇÃO 
+
+ABBREVIADA 
+
+REPUBLICA, 
+
+QJJE  OS  RELIGIOSOS  JESUÍTAS 
+
+Das  Provindas 
+
+D  E 
+
+PORTUGAL,  E  HESPANHA, 
+
+eílabelecerao  nos  Dominios  Ultrama- 
+rinos das  duas  Monarchias , 
+
+E  da  Guerra  ^  que  nelles  tem  movido  ^  e  fuf* 
+
+tentado  contra  os  Exércitos  Hefpanhoes  , 
+
+e  Portuguezes ; 
+
+J-ormaãa  ^elos  regijlos  das  Secretarias  dos 
+dons  refpeãi-uos  Frincipaes  Commijfarios^ 
+€  Plenipotenciários ;  epor  outros  Docu- 
+mentos mthentiços. 
+
+
+(I) 
+
+
+RELAÇÃO. 
+
+
+A 
+
+
+O  tempo  em  que  fe  nego- 
+ciava febre  a  execução  do  Traga- 
+do de  lemites  das  Conquiftas  ,  ce- 
+lebrado a  i6  de  Janeiro  de  1750. , 
+fe  romperão  na  Corte  de  Lisboa 
+(  da  qual  paffaraó  logo  a  de  Ma- 
+drid )  as  informaçoens  de  que  os 
+Religiofos  Jefuitas  fe  tinhaó  feito 
+de  muitos  annos  a  efta  parte  de  tal 
+forte  poderofos  na  America  Hef- 
+panhola ,  e  Portugueza ,  que  feria 
+fieceflario  romper  com  elles  huma 
+guerra  diíBcil ,  para  a  referida  exe- 
+cução ter  o  feu  devido  efteito. 
+
+Toda  a  certeza  daquelles  cer>- 
+tos  5  e  permanentes  fados  nao 
+bailou  para  que  os  mefmos  Reli- 
+giofos fe  nao  atreveíTem  a  procu- 
+rar encubrillos  aos  dous  refpeéli- 
+A  ii  vos 
+
+
+vos  Monarchas  :  Suggerindo  em 
+ambas  as  Cortes  por  fi,  e  pelos 
+feus  Fautores  ,  diíferentes  prejuí- 
+zos 5  e  impoíTibilidades  tendentes 
+a  invalidar  o  Tradado  :  E  traba- 
+lhando ao  mefmo  tempo  em  Ma- 
+drid 5  e  Lisboa ,  por  alienar  com 
+o  mefmo  fim  as  ditas  Cortes  da 
+boa  intelligencia  em  que  fe  con- 
+ferváraó  fempre  :  Para  que  a  exe- 
+cução do  mefmo  Tradado  naô 
+defcubriffe  os  feus  valHíTmios ,  e 
+perniciofiílimos  projectos^  que  já 
+na  mayor  parte  tinhaó  pofto  por 
+obra. 
+
+Pervalecendo  porém  contra 
+todos  aquelles  reprovados  artifí- 
+cios a  ReligiofiíTima  boa  fé  dos 
+dous  refpedivos  Monarchas ,  lo- 
+go que  os  feus  Exércitos  chegarão 
+aos  lugares  vizinhos  das  Demar- 
+caçoens  ,  fe  foy  manifeftando  pe- 
+los fados  ,  taó  eftranha  como 
+notoriamente  ,  aílim  da  parte  do 
+Sul  5  ou  dos  Rios  Paraguai  ,   e 
+
+Ura- 
+
+
+(  3  0 
+Vraguai ,  como  dn  parte  dò  Nor- 
+te ,  ou  dos  Rios  Negro ,  e  da  Ma- 
+deira ,  o  mefmo  ,  que  os  Padres 
+haviao  inutilmente  procurado  en- 
+cubrir  aos  olhos  do  Mundo. 
+
+Nos  Sertoens  dos  referidos  Repubií- 
+Rios  Vragmt,   e  Paraguai ,  ít^^^^J^^^^ 
+achou  eílnbelecida  huma  podero- i/^V'^/ , 
+fa  Republica  ,  a  qual  fó  nas  mar-  ^ g-j^^n . 
+gens  5  e  territórios  daquelles  douSaccende- 
+Rios  tinha  fundado  naô  menos  de^^õosPa. 
+trinta  e  huma  grandes  PovoaçoenSjauus.  ^' 
+habitadas  de  quafi  cem  mil  Almas; 
+e  tao  ricns ,  e  opulentas  em  fru- 
+dlros,  e  cabedáes  para  os  ditos  Pa- 
+dres 5  como  pobres  ,    e  infelices 
+para  os  difgraçados  índios,  que 
+nellas  fechavaó  como  Efcravos. 
+
+Para^íTim  o  confeguirem  de- 
+baixo do  Santo  pretexto  da  con- 
+verfaó  das  Almas,  depois  de  fe 
+valerem  de  muitos  y  muito  artifi- 
+ciofos  5  e  muito  plaufiveis  meyos 
+diremos  ,  e  obliquos  ,  eftabelece^ 
+raó  antes   de  tudo  como  funda- 
+
+men- 
+
+
+!i  I 
+
+
+(4) 
+mentos  eíTenciaes  daquella   clan- 
+deílina  ufurpaçao  as  máximas  fe^ 
+guintes. 
+
+Por  huma  parte  prohibiraô, 
+(  e  tiveraó  arte  para  nunca  fe  lhes 
+embaraçar  )  que  naquelles  Ser- 
+toens  entraíTem  nao  fó  Bifpos, 
+Governadores  ^  ou  quaefquer  ou- 
+tros Miniftros  ,  e  Officiaes  Eccíé- 
+£aftÍGos  5  ou  Seculares  ;  mas  nem 
+ainda  os  mefmos  particulares  Hef- 
+panhóes  :  Fazendo  fempre  de  hum 
+impenetrável  fegredo  tudo  o  que 
+paíTava  dentro  nos  taes  Sertoens  , 
+cujo  governo  ,  e  intereires  da  Re- 
+publica 5  que  nelles  lè  occultavai, 
+eraõ  fó  revelados  aos  Reh*giofos 
+da  fua  proíiíTaó  ,  que  fe  faziaô  ne- 
+cefFa rios  para  fe  fuftentar  aqueUa 
+grande  máquina. 
+
+Por  outra  parte  prohibiraô 
+também  (  com  fraude  ainda  mais 
+eftranha  )  que  na  mefma  Republi- 
+ca ,  edos  limites  delia  para  den- 
+tro >  fc  ufalíe  do  Idioma  Hefpa- 
+
+
+(?) 
+
+nhol ,  permittindo  fomente  a  ufo 
+dalingua,  que  elles  denominaó 
+Guarani  :  Para  aflim  impoífibUi- 
+tarem  toda  a  communicaçaó  entre 
+os  índios,  e  os  Hefpanhoes;  e  cori- 
+fervarem  occulto  ao  conhecimen* 
+to  dos  fegundos  ,  o  que  paflavaó 
+os  primeiros  naquelles  miferaveis 
+Sertoens. 
+
+Por  outra  parte  cathequizan-^ 
+do  os  índios  a  feu  modo ;  e  impri- 
+mindo na  innocencia  de  tddos^, 
+como  hum   dos  mais  invioláveis 
+principios  da  Religião  Ghriílâa, 
+a  que  os  aggregavaó^  a  illimitada, 
+e  cega  obeàiencia  a  todos  os  pre- 
+ceitos dos  feus  refpeâiivos  Miffio- 
+narios  ^íendotaó  duros  ,í  e  into- 
+leráveis,  como  logo  direi  5  con- 
+feguiraó  confervar  por  tantos  an- 
+nos  aquellcs  infelices  Racionaes 
+na  mais  extraordinária  ignorância, 
+eno  mais  duro,  e  infoffrivel  cati- 
+veiro ,  que  íe  vio  até  agora. 
+
+Pois  que  ignorando  os  mife- 
+..:;i  raveis 
+
+
+li  il:' 
+
+
+(6} 
+táveis  índios ,  que  havia  na  ierrá 
+poder  qee  foJIe  fiiperior  ao  poder 
+dos  Padres ,  criaó  que  elles  eraô 
+Soberanos  difpoticos  dos  feusCór* 
+pos  ,  e  Almas  :  Ignorando  que  ti^ 
+nhaó  Rey  a  quem  obedecer ,  criaó 
+que  no  Mundo  naó  havia  valTalla- 
+gem ,  mas  que  tudo  nelle  era  efr 
+cravidao  :  E  ignorando  em  fim  ^ 
+que  havia  Leys ,  que  naó  foílem  as 
+da  vontade  dos  feus  Santos  Padres 
+(  aílim  os  denominaó  )  tinhaó  por 
+€erto  ,  e  infallivel  que  tudo  o  que 
+elles  lhe  mandavaó  era  indefpen- 
+íavel  para  logo  obederem  fem  a 
+menor  hefitaçaó. 
+
+Mediante  efte  abfoluto  mo- 
+nopólio de  Corpos  ,  e  deAhnas, 
+eílabeleceraó  entre  os  índios  axio- 
+nias  taó  oppoftos  a  fociedade  Ci- 
+vil 5  e  caridade  Chriftãa  5  como  faó 
+os  que  vou  referir. 
+
+Primeiramente  lhes  fizeraó 
+crer ,  que  todos  os  Homens  bran- 
+cos Seculares  eraó  gentes  fem  Ley, 
+
+efem 
+
+
+è  íem  Religião ,  que  adoraVaÔ  ò 
+ouro  como  Deos  ,  e  traziaó  o  de* 
+monio  no  corpo;  fendo  inimigos 
+neceíTarios  naô  fó  dos  índios ,  mas 
+das  fagradas  Imagens ,  que  elles 
+veneravaó ;  de  forte  que  fe  humà 
+vez  entraíTem  naquelle  Território 
+o  poriaó  a  ferro  ,  e  a  fogo  ;  def-^ 
+truindo  primeiro  os  Altares  ;  e 
+facraficando  depois  Mulheres ,  € 
+Mininos.  {a) 
+
+Confequentemente  eílabelé- 
+ceraó  por  principies  geráes  entre 
+os  mefmos  índios  ;  o  Ódio  impla^ 
+cavei  contra  os  Brancos  Seculares; 
+a  anciofa  diligencia  em  os  bufcar 
+para  os  deítruir ;  e  as  barbaridades 
+de  os  matarem  fem  quartel  onde 
+os  encontralfem;  e  de  lhes  tira^ 
+rem  as  cabeças ,  para  naó  revive- 
+rem ,  porque  de  outra  forte  lhe 
+faziaó  crer  que  torna riaó  á  vida 
+por  arte  diabólica. 
+
+Ao 
+
+
+1 
+
+
+( a )    Confta  do  documento  numero  í. 
+vaõ  o&  fa^os. 
+
+
+e  o  ^-^ro- 
+
+
+:i^ 
+
+
+«8) 
+
+Ao  mefmo  tempo  os  foraô 
+exercitando  nas  armas ,  e  no  ma^ 
+nejodellas :  Introduzindolhes  pe* 
+ças  de  Artilharia  com  pólvora,  e 
+baila  ;  e  Engenheiros  disfarçados 
+com  a  mefma  roupeta ,  que  lhes 
+formaffem  campos ,  e  lhes  fortifi^ 
+caíTem  os  palTos  mais  difficeis ;  da 
+jiiefina  forte,  que  fe  pratica  nas 
+Guerras  de  Europa  :  Refultando 
+de  todas  eftas  pernicioíillimas  pre- 
+veiiçoens  as  confequencias  de  hu- 
+nia  guerra  promovida ,  e  fuftentá^ 
+da  pelos  mefmos  Padres  contra 
+dous  Monarchas  com  os  fucceíTos 
+qqe  vou  fubftanciar. 
+
+Ceando  as  Tropas  dos  mef- 
+mos dous  Monarchas  fe  achavaó 
+no  anno  de  1 752.  nos  termos  de 
+marcharem  no  fim  de  fe  fazerem 
+as  mutuas  entregas  díis  Aldeãs  da 
+iiiargem  Oriental  do  Rio  Uraguai, 
+e  da  Colónia  do  SantiíTímo  Sacra- 
+Iticnto  5  furprenderaõ  os  Padres  a 
+teu  1  c  das  duas  Cortes  pedindo 
+2í  ím;  ncJlas 
+
+
+i9) 
+nellas  a  fufpenfaó  neceíTaria  para 
+os  índios  das  referidas  Àldeás  go- 
+Iherem  os  feus  frufl:os ,  queefta- 
+vaó  pendentes  ,  e  fe  tranfmigra* 
+rem  mais  commodamente  ás  outras 
+Habitaçoens ,  que  lhes  haviaô  pre-- 
+yenido.  E  confeguindo  da  Reli- 
+giofiflima  Piedade  dos  refpeótivòs 
+Monarchas  a  dilação  pedida  ^  mof- 
+traraô  logo  os  faélos  fubfequen- 
+tes  y  que  debaixo  daquelles  pre- 
+textos haviaó  procurado  os  Padres 
+ganhar  tempo  para  melhor  fe  ar- 
+marem ,  e  mais  endurecerem  os 
+índios  na  Rebelião  ^  em  que  os 
+haviaó  creado^  e  de  que  ultima- 
+rnente  procuravaó  ferviffe  para  fe 
+confervarem  na  ufurpaçaó  daquel- 
+Jes  Territórios  ,  e  dos  feus  Habi- 
+tantes.   ,      , 
+
+Logo  que  ceifarão  aquelles 
+pretextos  ;  e  que  os  Commiírarios 
+das  duas  Cortes  intentarão  avan- 
+çarfe  no  Paiz  fuppGadp-o  de  boa 
+íé  j  para  fazerem  as  mutuas  entre- 
+gas. 
+
+
+1il/i 
+
+
+gas  ^  defcòbriraó  taes  5  e  taô  for- 
+tes oppoíiçoens  ,  que  toda  a  con- 
+fumada  prudência  do  General  Go- 
+mes Freire  de  Andrade  fe  naó  po- 
+de já  difpenfar  de  fe  explicar,  ef- 
+crevendo  ao  Marquez  deValdelí- 
+rios  em  24  de  Março  de  1753.  nas 
+palavras  feguintes. 
+
+V.  Excellencia  com  as  cartas , 
+que  recebe  ,   com  os  Avifos  ^ 
+ou  chegada  do  Padre  Altami- 
+rano ,  entendo  acabara  de  per- 
+fuadirfe  que   os    Padres   da 
+Companhia    fao    os  fubleva- 
+dos.   Se  lhes  nao  tirarem  das 
+Aldeãs  os  feus  Santos  Padres 
+X^^como   elles   os  denomijiao  ) 
+nao  experimentaremos  mais  do 
+-     que  Rebelioens  ,  infolencias  ^ 
+e  defprezos  ........... 
+
+JJlo   que  nos  fazia  horror  , 
+depois  da  experiência  da  Cam- 
+panha ó  temos  já  por  indubi- 
+tável. 
+Ao  tempo  èm  que  Gomes 
+
+Frei- 
+
+
+(TI) 
+
+Freire  cfcrevia  nefte  fentido  fe 
+achava  a  Rebelião  já  formalmente 
+declarada  defde  o  mez  de  Feverei- 
+ro próximo  precedente :  Tendofe 
+fublevado  todos  os  Povos  daquel- 
+la  parte  de  forte  que,  havendo  che- 
+gado alguns  Officiáes  Militares  ao 
+pofto  de  Santa  Tecla  para  faze- 
+rem as  Demarcaçoens  na  confide- 
+raçaó  de  que  achariao  tudo  de  paz- 
+cachando  que  os  índios  Ihe^ im~ 
+pedíaò  a  palFagem  ;  quando  na 
+dia  28  de  Fevereiro  lhes  commina- 
+raô  a  indignação  do  feu  Soberano^ 
+r^fponderaó  : 
+
+Que  ElRey  eftava  muito  longe ^ 
+e  que  elles  fo  conheciaS  o  feu 
+Bemdito  Padre; 
+obrigando  em  fim  os  Deftacamen- 
+tos  ,  que  feguiaó  os  ditos  Gom- 
+miíTarios  ,  a  fe  retirarem  á  Coló- 
+nia,  e  a  Monte  Yidio. 
+
+Sobre  aquelle  manifefto  de- 
+fengano  deliberarão  nos  mezes  de 
+Setembro ,  Outubro  ,  e  nos  mais . 
+
+que 
+
+
+lítl 
+
+
+\f 
+
+
+<}tiedecòrrefáÔ  até  o  fim  daquelíé 
+anoodei75'3.  e  principios  dofe^ 
+guinte ,  nas  conferencias  de  Caf*. 
+tçUos  ,  e  de  Martim  Garcia  os 
+dons  principáes  Commiirarios  Go^ 
+mes  Freire  de  Andrade  5  e  o  Mar* 
+quez  de  Valdelirios ,  marcharem 
+com  dous  Exércitos  a  evacuar 
+aquelle  Território  pela  força  das 
+armas  j  como  çoni  effeito  execu- 
+tarão pouco  tempo  depois  daquel- 
+las  conferencias. 
+
+E  affim  veyo  logo  a  manifef- 
+târfe  tanto  mais  neceífario,  que 
+em  quanto  os  ditos  Exércitos  fe 
+preparavaó  a  marchar  forao  os 
+índios  em  grande  numero  atacar 
+duas  vezes  a  Fortaleza  ,  que  os 
+Portuguezes  tem  fobre  o  Rio  Par- 
+do;: levando  quatro  peças  de  ar- 
+tilharia para  baterem  a  dita  For- 
+taleza. 
+
+^   Sendo  porém  rechaçados  ,  e 
+
+ítesfeitos  pela  guarnição  delia ,  e 
+
+fazenda  efta  cincoenta  prizionei- 
+
+-■^^■^■^  rosj 
+
+
+(n) 
+
+ros ;  avífaraô  o  Commandante  da 
+mefma  Fortaleza ,  e  Gomes  Freire 
+de  Andrade,  nas  datas  de  20  de 
+Abril ,  e  de  21  de  Junho  de  i75'4. 
+que  quando  foraó  perguntados  os 
+mefmos  índios  fobre  os  motivos 
+das  crueldades  ,  que  tinhao  prati- 
+cado ,  aífim  naquelles  ataques  co^ 
+mo  depois  de  fe  acharem  feitos 
+prizioneiros :  Refponderaó  eftas 
+formaes  palavras : 
+
+Os  índios  prizioneiros  declà- 
+rao  y  que  os  Padres  vierao  em 
+fua  companhia  até  o  Rio  Par- 
+do :  E  que  nelle  ficarão  da  ow^ 
+tra  banda.  Diz^m  que  JaÕ  das 
+quatro  Aldeãs  de  Sao  Ijm%\ 
+Sao  Miguel ,  Sao  Lourenço  ,  e 
+Sao  yoao.  Hum  delles  diz , 
+que  na  Aldeã  de  Sao  Miguel 
+ainda  ha  quinze  peças. 
+
+Pergmitandofelbe  a  razão 
+com  que  em  matando  algum 
+Portuguez  lhe  cortaô  logo  a 
+cabeça^  differao^  que  os  feus^ 
+
+Bea- 
+
+
+liLp 
+
+
+I,'  beatos  Padres  lhe  jeguravãoy 
+
+que  os  Portuguezes ,  pojio  fe 
+
+lhe  deffem   muitas  feridas  , 
+
+muitos  de  lies  refufcitavaS  ^  e 
+
+"    que  o  mais  fegtiro  era  cortar- 
+
+'lhes  a  cabeça, 
+
+O  General  Portuguez  fahin- 
+dò  do  Rio  grande  de  Saó  Pedro 
+em  28  dejunho  daquelleanno,  e 
+chegando  no  dia  30  de  Julho  á 
+Fortaleza  do  Rio  Pardo  ;   logo 
+qiíe  à  paíTou  fe  lhe  começarão  a 
+fiprefentar  os  índios  Rebeldes  em 
+hum  grande  numero  ,  para  ò  inco- 
+modarem na  marcha.    Nella  "foy 
+porém  continuando  fempre  com 
+o  Inimigo  ávifta,  e  as  armas  nâ 
+maô  até  que  efcreveo    o  mefmo 
+General  por  palavras  formáes  : 
+iSlo  dia  y{  de  Setembro)  che- 
+gando ao  principal  pofio  ^  que 
+o  dito  ^ãcui  tem  5  e  que  nao 
+ddvdoj  os  encontrei  nelle  for- 
+tificados (m?n  duas  trincheiras: 
+:  .^  ...  .  mndeilhe  f aliar  -^  e 
+'   ,  ^  me 
+
+
+(ir) 
+
+me  declararão  o  que  confia  dó 
+Termo  numero  I.  é^c. 
+Sendo  em  fubftancia  : 
+
+Refponderao  que  alli  fe  acha- 
+va o  feu  Meflre  de  Campo  cha-- 
+viado  Andres  ,  o  qual  tinha  or-* 
+devi  dos  feus  Superiores  para 
+naÔ  confentirem  ,   que  fem  li- 
+cença fua  pude  ff  em  os  Porfu^ 
+guezespaffar  adiante, 
+Affim  fe  paílou  em  Guerra  viva  atQ 
+o  dia  i6  de  Novembro  do  mefmo 
+annp  de  1754.  ^^  ^^  ^  ^i^^  Ge- 
+neral foy  forçado  a  convir  com  0$ 
+índios  de  hiima  tregoa  até  nova 
+determinação    de    Sua  Mageílade 
+Catholica  :  Sendo  entretanto  pro- 
+hibido  ao  General  Portuguez  adi^ 
+antarfe  no  Terreno  ,  e  aos  índios 
+infeftarem  o  que  o  mefmo  Gene- 
+ral havia  occupado  ,  paíTandofe 
+aftos  nefta  conformidade,  {b) 
+O  Exercito  Hefpaiihol ,  que 
+B  mar- 
+
+(h)     Vai  ccpiado  el^ç  ado  í)os  documento» 
+debaixo  do  nunaero  lY, 
+
+
+11 
+
+
+(réT) 
+
+líiarçhava  ao  mefmo  tempo  pela 
+outra  parte  de  Santa  Tecla  foy 
+igualmente  obrigado  a  retirarfô 
+para  as  margens  do  Rio  da  Prata , 
+em  razaô  de  achar  também  por 
+aquella  parte  fublevadas  as  Povoa- 
+çoens  dos  índios  com  forças  mui- 
+to fuperiores  ás  fuás ;  e  de  have- 
+rem os  mefmos  índios  eftereliza- 
+do  a  Campanha  de  tudo  o  neceíTa- 
+rio  para  a  fubíiftencia  das  Tropas \ 
+eom  difciplina  Militar,  que  cer- 
+tamente naô  cabia  na  fua  ignorân- 
+cia. 
+
+,  Chegando  ás  informaçoens 
+deftes  eftranhos  faótos  ás  refpedi- 
+vas  Cortes  ,  fe  expedirão  pela  de 
+Madrid  ao  Marquez  de  Valdelirios 
+as  ordens ,  que  eile  referio  a  Go- 
+mes Freire  de  Andrade  em  carta 
+#  9  de  Fevereiro  de  1756.  nas  pa- 
+lavras feguintes  : 
+
+En  la  carta  deOfficio^  que  ef- 
+çribo  a  V.  Ekcellejicia  ^  verá 
+que  Su  Magejlad  ha  defcubi- 
+
+ertOy 
+
+
+erto^  y  ajfeguradofe  de  que  los 
+Jefuitas  de  efta  Provinda  fon 
+la  catifa  total  de  la  rebeldia  de 
+los  índios.  Ya  mais  de  las  pro- 
+videncias 5  qtie  digo  en  ella  ha- 
+ber  tomado ,  dijpidiendo  a  fu 
+Confefjor  ,  y  mandando  que  fe 
+embien  mil  hombres  ;  me  hd 
+efcripto  una  carta  (própria  de 
+un  "Soberano  )  para  que  yó  ex- 
+horte  ai  Provincial  hec bando- 
+le  en  cara  el  deliõio  de  infídeli-^ 
+dad\  y  diciendo-le^  quefiluego 
+luego  no  entrega  los  Pueblospa^ 
+cificamente  fin  que  fe  derrame 
+una  gota  de  fangre  ;'  tendrd  Su 
+Mageftad  efta  prueba  mas  re^ 
+levante ;  procederá  contra  ely 
+los  de  mas  Padres  por  todas 
+las  Leyes  de  los  derechos  j  Ca- 
+nonico  ,  y  Civil -^  los  tratara 
+como  Reos  de  leza  Mageftad'^ 
+y  los  hard  refponfables  a  Dios 
+de  todas  las  vidas  innoc entes  j 
+qife  fe  facraficajfen  à^c, 
+
+B  ii  A  Corte 
+
+
+ei8) 
+
+A  Corte  de  Lisboa  mandou 
+inftruir  na  mefma  conformidade 
+a  Gomes  Freire  de  Andrade:  Orde- 
+nandolhe  Sua  Mageftade  Fideliífi- 
+ma,  que  na  conformidade  do  que 
+fe  havia  eftipulado  no  Tragado 
+de  lemites  auxiliaííe  com  todo  o 
+vigor  poffivel  o  General  Hefpa- 
+nhol  para  reduzir  a  fujeiçao  aquel- 
+la  efcandalofa  rebeldia. 
+
+Ceando  chegarão  as  referi- 
+das ordens  já  tinhaó  concordado 
+novamente  os  dous  refpeftivos  Ge- 
+neráes ,  juntaremfe  os  feus  Exér- 
+citos em  Santo  António  o  Velho 
+para  entrarem  por  Santa  Tecla  a 
+fujeitar  os  Povos  rebelados.  Ç 
+com  efteito  fe  havia  feito  ajunçaó 
+dos  ditos  dous  Exércitos  no  dia 
+i6  de  Janeiro  do  anno  próximo 
+paíTadode  175^6. 
+
+Sahindo  daquelle  porto  de 
+Santo  António  continuarão  os 
+dous  Generáes  a  fua  marcha  no 
+primeiro  de  Fevereiro  próximo  fe- 
+
+guinte. 
+
+
+(19) 
+guinte ,  a  tempo  em  que  fe  notou, 
+que  faltava  huma  partida  de  deza- 
+féis  Soldados  Gaftelhanos  ,  que 
+fe  haviaó  avançado  a  defcobrir  o 
+campo.  Cuidandofe  ,  que  havia 
+defertado ,  fe  foube  porém  logo  , 
+que  havendo  topado  outra  parti- 
+da mais  numerofa  de  índios ,  que 
+parecerão  de  paz;  e  convidando-os 
+cftes  com  bandeira  branca  para 
+os  refrefcarem  ;  a  penas  os  virão 
+apeados  quando  os  aífaífinaraó 
+cruelmente  ;  defpojando-os  de- 
+pois de  mortos  y  de  tudo  o  que 
+levavaó. 
+
+Profeguindo  os  raefmos  dous 
+Exércitos  unidos  a  referida  mar- 
+cha fempre  incomodados  pelos 
+Rebeldes  até  o  dia  dez  daquelle 
+mez  de  Fevereiro ,  os  forao  nelle 
+achar  intrincheirados  ,  e  furtifi- 
+cados  em  huma  Colina ,  que  lhes 
+dava  ventagem.  Nella  forao  po- 
+rém atacados  ,  e  desfeitos  depois 
+de  hum  renhido  combate  deixan- 
+do 
+
+
+m 
+
+
+(20) 
+
+do  no  campo  da  Batalha  mil  e  du- 
+zentos mortos  5  diíFerentes  peças 
+de  Artilharia  ,  e  outros  defpojos 
+de  armas  ,  e  bandeiras. 
+
+Aquelle  grande  eftrago  fez 
+com  que  os  índios  fe  naó  atreveA 
+fem  a  tentar  outra  Batalha  até  q 
+dia  22  de  Março  em  que  os  Exer-r, 
+çitòs  camparão  na  entrada  de  hu- 
+ma  altiffima  Moiítinha  quafi  inac^ 
+ceílivel. 
+
+Logo  porém ,  que  pertendê- 
+raô  montalla  para  paíTarem  aos  Pó-, 
+vos  5  que  eftavao  vizinhos  ,  acha- 
+rão outra  trincheira  formada  com 
+regularidade-para  defender  aquelle 
+paíTo  ;  e  guarnecida  com  algumas 
+peças  de  Artilharia  ,  e  com  outro 
+grande  numero  de  índios  arma- 
+dos. 
+
+Sendo  eíles  porém  batidos 
+nos  feus  intrincheiramentos  pela 
+Artilharia  de  Campanha  dos  dous 
+Exércitos  ,  e  logo  atacados  nos 
+flancos    pelas  Tropas  Regulares 
+
+com 
+
+
+GÒm  todo  o  vigor  ;  foraô  défalo- 
+jados  5  e  póftos  em  fuga  ,  deixan- 
+do livre  o  referido  monte.  Nelle 
+foy  com  tudo  neceífario  ,  que  os 
+Exércitos  fizeílem  alto ,  para  abri- 
+rem caminho  até  o  dia  3  de  Mayo 
+do  referido  anno. 
+
+Logo  5  que  o  Exercito  tor- 
+nou a  continuar  a  fua  marcha  -j 
+defcobrio  fobre  ella  outro  groíTo 
+de  mais  de  três  mil  índios  y  que 
+travarão  diíFerentes  efcaramuças 
+eom  as  guardas  ,  e  corpos  avança- 
+dos perdendo  fempre  gente  até  o 
+dia.  10  do  fobredito  mez. 
+
+Nelle  fe  avançavaô  os  Exér- 
+citos para  paífar  o  RioChurieby 
+quando  tornarão  a  encontrar  na 
+paíFagem  forteficados  os  Rebel- 
+des. Sendo  porém  atacados  com  o 
+mefmo  vigor  ,  foraó  outra  vez 
+derrotados  com  perda ,  concluin- 
+do o  General  Gomes  Freire  a  Re- 
+lação do  fucceíTo  deíle  dia  nas 
+palavras  feguintes : 
+
+
+A  Planta  bem  da  a  ver  ade- 
+fenfa  como  e flava  própria,  E 
+^    ]e  eJla  he  feita  por  Índios  ^  de* 
+vemos  perfiiadirnos  <f   qtie  em 
+lugar  da  Doutrina  ,  je  lhes 
+tem  enfmado  a  Architeâíura 
+Militar. 
+Chegstido  em  fim  ao  Povo 
+de  S.  Miguel  os  dous  Exércitos  no 
+dia  16  do  referido  mez  de  Mayo 
+acharão  nelie  (  com  horror  da  Re- 
+ligião ,  e  da  humanidade  )  o  que 
+Gomes  Freire  referío  á  Corte  de 
+Lisboa  em  carta  de  26  de  Junho 
+do  mefnío  anno  de  1756.  nas  pa- 
+lavras feguintes  : 
+^     Os  dias  13  ^e  14  efliverao 
+muito  mais  chuvofos ;  mas  naa 
+foy  baftante  a  apagar  o  fogo  , 
+em  quejd  viamos  arder  aquelle 
+Povo:  No  dia  16,  que  aelle 
+chegamos  \f  fe  mandou  a  Mef- 
+trança  acudir  ao  incêndio  f  que 
+tendo  jd  devorado  as  cafas  ef 
+timaveis^  prendia  com  força 
+
+na 
+
+
+( ^3 ) 
+na  Sacriftia  ;  confeguiofe  h- 
+njrar  o  templo  ^  que  certo  te 
+magnifico  y  mas  mofe  pode  in- 
+dultar dos  defacatos  ,  que  os 
+Rebeldes  jdnelle  havtaofeítOj 
+tanto  a  algumas  Imagens  ^  co- 
+mo na  barbaridade  ,  com  que 
+reduzir a8  a  pequenas  partes  , 
+o  mefmo  Sacrário ,  do  qual  Cou- 
+bemos ,  os  Padres  ha^iaô  ja 
+retirado  os  f agrados  Vazes  \  e 
+fendo  o  Templo  tao  magnifico , 
+como  mojlrard  a  Planta  de  que 
+agora  vai  o  Plano ,  e  o  Profpe- 
+ão  5  fe  naÕ  podia  eritrar  nelle 
+fem  enternecerfe  o  coração -^ 
+pafmados  os  olhos  nos  infultoSj 
+que  viao. 
+
+Nefla  noite  determinou  o  Ge- 
+neral foffe  fubprenderfe  o  Po- 
+vo de  Sao  Lourenço -,  que  efta 
+diftante  duas  legoas :  Comman- 
+dou  ejla  acçaô  o  Governador  de 
+Monte  Vídeo ,  e  o  Deftacamen- 
+to  de  quatro  peças  pequenas  de 
+
+Arti- 
+
+
+•  Anilharia  ,  é  oitocentos' ho- 
+mens ;  feiscentos  Cajtelhanos , 
+e  duzentos  Portuguezes  ^  e 
+de  fies  5  Cmnmandante  o  Tenen- 
+te Coronel  de  Dragoens  Jofeph 
+Ignacio  de  Almeida ;  felizmen- 
+
+"  te  ao  rayar  do  dia  entrarão  o 
+Povo  fem  ferem  fentidos  j  don- 
+de encontrarão  ainda  bafl antes 
+famílias^  e  três  Padres  ^  o  Cu- 
+ra que  he  o  Padre  Francifco 
+Xavier  Lamp.  e  o  Coadjuãor 
+o  celebre  Padre  Tedêo  {certo 
+efpirito  muito  aâíivo ,  )  e  hum 
+Leigo:  Tudo  cedeo  logo\^  e  os 
+dous  primeiros  Padres  for  ao 
+
+v^úTeinett idos  ao  Exercito  ^  donde 
+o  General  mandou  para  o  Povo 
+
+•  \M)  primeiro  yè  me  pedio  quizef- 
+-^fehofpedar  na  minha  Tenda  o 
+
+fegundo  ^  onde  fe  confervou 
+até  chegarmos  ao  Povo  de  SaÔ 
+João  ,  e  nelle  o  deixei  na  com- 
+panhia do  General ,  que  depois 
+de  alguns  dias  y  me  Jegurao  ^ 
+
+lha 
+
+
+(^5) 
+lhe  permittira  paj]ar  a  outra 
+parte  do  Urugai ,  e  he  certo  j 
+{jue  o  Governador  de  Monte 
+Vídeo  achou  no  feu   cubículo 
+papeis  ,  que  davao  a  ver  muito 
+efta  revolução.  O  Padre  Lou± 
+renço  Balda  ,  que  fe  diz  era 
+huma  das  cabeças  mais  tena- 
+zes 5  e  que  mais  animava  os  In-^ 
+dios  d  defenda ,  Çe  havia  reti- 
+rado para  os  Montes  com  os 
+de   Sao  Miguel  de    que  era. 
+Cura, 
+
+Os  Padres  hoje  como  no  pri-^ 
+meiro  dia  fentem  perder  ^  e  os 
+índios  vivem  a  eftes  em  huma 
+obediência  t ao  cega  ^  que  ao> 
+prefente  em  efte  Povo  eftou 
+vendo  mandar  o  Padre  Cura 
+aos  índios  ,  que  fe  lancem  por 
+terra  ,  efem  maisprizaÓ ,  que^ 
+o  refpeito  levaÕ  vinte  e  cinco: 
+açoutes  ,  e  levantandofe  vaã 
+dar  lhe  as  graças^  e  beijar  lhe 
+a  maô.  EJias  pobriffimas  fcmt- 
+
+lias 
+
+
+;     lias  vivem  na  mais  rígida  obe- 
+diência^ e  em  mayor  efcravi- 
+dao  ^  que  os  Negros  dos  Mi- 
+'     neiros. 
+
+Eftabelecendo  o  iiTefmo  Ge- 
+neral Portuguez  o  feu  quartel  no 
+dito  Povo  de  Saô  Miguel ,  e  o 
+Hefpanhol  no  outro  Povo  de  Saó 
+Joaõ  j  fe  acabarão  de  inanifeftar , 
+pela^refidencia  ,  que  as  Tropas  fi- 
+zeraô  nas  referidas  Aldeãs  ,  todas 
+as  idéas^dos  Padres  que  as  admi- 
+niftravao  :  achandofe  recopilados 
+os  enganos,  com  què  fubleváraó 
+os  índios,  e  com  que  os  fuílen- 
+taô  na  Rebeliaé  5  a  que  os  provo- 
+carão, por  três  papeis,  que  nos 
+feus  mefmos  origináes  vieraó  á 
+maó  de  quem  os  fez  traduzir  fiel- 
+mente da  lingua  Guarini  em  que 
+foraó  efcritos  na  lingua  Portugue- 
+za  ,  em  que  fe  achavaó  no  fim 
+defte  Gompendiò.  (c} 
+
+Con- 
+
+
+'*.-/; 
+
+
+c )     Debaixo  dos  números  I.  II.  III. 
+
+
+Gonfiftem  os  ditos  Papeis  em 
+huma  InftrtícçaÓ  ,  que  os  Chefes 
+das  Aldeãs  fublevadas  derao  aos 
+feus  refpeaivos  Capitaens  quando 
+os  mandarão  incorporar  no  Exer-^ 
+cito  da  Rebelião  •,  e  em  duas  wrtas 
+
+para  elle  efcritas  no  mez  de  ^eve^ 
+reiro  do  mefmo  anno  de  1756.  pe- 
+los  referidos  Chefes  da  fediçao:  ra^ 
+dicando  mais  com  eftes  facnlegosj 
+e  fediciofos  papeis  nos  coraçoens 
+dos  miferaveis  índios  os  enganos 
+com  que  os  haviaó  educado  ,  e  o 
+ódio  implacável  contra  todos  os 
+Portuguezes  ,  e  Hefpanhoes  ,  fem 
+fe  reparar  nos  meyos  ,  e  nos  mO' 
+dos ,  com  tanto  que  fe  confeguif- 
+fem  taó  deteftaveis  fins. 
+
+Depois  ,  que  os  dous  refpe- 
+aivos Generáes  entrarão  nas  fete 
+Aldeãs  da  margem  Oriental  da 
+Uraguai  ,  pela  força  das  armas , 
+naô  podendo  os  Padres  ,  que  nel- 
+las  dominavaó  negarlhe  a  força  da 
+obedieucia,  a  que  os  conítrange-' 
+
+rao; 
+
+
+rao  ;  acharão  ainda  affim  outros 
+mcjos  ,  e  modos  de  a  invalidar 
+com  dolo  temerário. 
+
+Quando  fe  devia  efperar ,  que 
+vendofe  rendidos  fe  lembraíTem  de 
+quedefde  os  principios  haviao  re- 
+prefentado,  que  o  tempo  da  de^ 
+mora,  que  pediraó  ,  fora  comos 
+declarados  motivos  ;  de  tranfmi^ 
+grarem  os  índios  para  os  Sertoens 
+da  parte  Occidental  do  Rio  Ura^ 
+guai  ;   e   de  lhes  fazerem  nelles 
+os  feus  novos   eftabelecimentos  ; 
+para  fe  difculparem  ao  menos  fin^ 
+gmdo  que  os  haviao  feito ;  o  pra- 
+ticáraó  muito  pelo  contrario  do 
+que  em  taes  circunftancias  fe  po- 
+dia crer. 
+
+~  Pois  que  obftinandofe  ainda 
+na  oufadia  ,  e  na  Rebelião  fe  atre^ 
+veo  o  Povo  de  Sao  Nicoláo  nos 
+hns  do  anno  próximo  precedente 
+de  I75'6.  a  fubievarfe  novamente 
+furprendendo  ,  e  aprezando  huma 
+Cavalhada  que  hia  para  o  Exercia 
+
+to 
+
+
+(i9) 
+to  do  General  Hefpanhol.  Maii-i 
+dou  efte  hum  grollb  de  trezen- 
+tos Soldados  de  Cavallo  caftigar 
+aquelles  Rebeldes.  Achou-os  po- 
+rém taó  atrevidos  ,  que  obrigarão 
+o  Commandante  do  dito  Deftaca- 
+mento  a  hum  choque  ,  no  qual 
+lhe  matarão  ainda  hum  Capitão , 
+e  alguns  Soldados. 
+
+Paflbu  ainda  a  oufadia  a  ou- 
+tro exceíTo  tanto  mayor  ,  e  tanto 
+mais  reprehenfivel  ,  que  ,  efque- 
+eendofe  de  tudo  o  que  tinha  paf- 
+fado  ,  fizerao  refugiar  os  índios  , 
+que  efcapárao  do  referido  choque, 
+nos  Bofques  defta  parte  Oriental 
+do  Rio  Uraguai  ;  e  lhes  foraa 
+aggregando  tantos  outros  ,  que 
+no  mez  de  Mayo  defte  prefente  an- 
+ilo fe  achavao  já  mais  de  quatorze 
+mil  índios  internados  naquelles 
+Sertoens  ,  para  onde  os  tinhaô  di- 
+rigido de  todas  as  Aldeãs ;  obri- 
+gando aíHm  os  dous  reípedivos, 
+Monarchas  ^  continuarem  ainda  a 
+.  Guerra 
+
+
+(30) 
+
+Guerra  em  que  fe  achaô  para  as 
+
+debelar. 
+Revoíu-  Na  outra  parte  do  Norte  da 
+
+çoens  dos  A.merica    Portugueza  ,   e  Hefpa- 
+
+meímos       ,      ,  ,        t^  •        xt  j 
+
+Padres  no  uliola  ,  OU  dos  Rios  Negro  5  e  da 
+Norte  do  j^adeira,naó  foraó  os  referidos 
+no""  Mara- Padres  ao  dito  refpeito  nada  mai^ 
+nhaõ  ,  e  moderados  em  quanto  as  íuas  for- 
+Negro^^^^eÇas  lhe  permittiraó ,  que  pudeíTem 
+da  Madei- exceder  as  Leys  Ecclefiafticas  5  e 
+^^'         Regias. 
+
+Achandofe  a  Corte  de  Lif- 
+boa  apartada  pelas  fimulaçoens  dos 
+mefmos  Padres  ,  de  toda  a  infor- 
+mação daquelles  vaftos  projectos 
+de  Conqiiifta  ,  que  elles  por  tan- 
+tos annos  paieáraó  com  o  fagra- 
+do  véo  do  zelo  da  propagação  do 
+Evangelho  y  e  da  dilatação  da  Fé 
+Catholica  •  lhes  naó  foy  difficii 
+obterem  delia  difíerentes  Privilé- 
+gios 5  e  confeguirem  muitas  mais 
+tolerâncias  ,  com  que  nos  Eílados 
+do  Grão  Pará  5  e  Maranhão  acu- 
+mullando  abufos?  a  abiifos,  vie- 
+
+raó 
+
+
+(30 
+raô  a  fazerfe  abfolutos  fcnhores 
+do  Governo  eípiritual,  e  tempo- 
+ral dos  índios  :  Pondo-os  no  mais 
+rigido  cativeiro  a  titulo  de  zela- 
+rem a  fua  liberdade:  E  uílirpan- 
+dolhes  naô  ío  todas  as  terras ,  e 
+fruíltos  5  que  delias  extraíaô  ,  mas 
+também  até  o  próprio  trabalho 
+corporal ;  de  forte  qae  íiem  tem- 
+po lhe  permittiaó  para  lavrarem  o 
+pouco  a  que  fe  reduz  o  feu  mife- 
+rabiliffimo  fuftento  ;  nem  lhes 
+iriiniílravaó  a  pouca,  e  infignifi- 
+cante  roupa  que  bailaria  para  co- 
+brirem a  defeudez  com  que  eíles 
+infelices  Racionáes  fe  expunhao 
+indecentiffimamente  aos  olhos  do 
+Povo. 
+
+Para  fuften tarem  hum  taó  def- 
+humano  ,  e  intolerável  difpotif- 
+mo  5  eílabeleceraó  as  meímas  má- 
+ximas ,  que  haviaó  praticado  na 
+outra  parte  do  Sul  :  Prohibindo 
+todo  o  ingreflb  dos  Portuguezes 
+nas  Aldeãs  dos  índios  ,  que  os 
+C  feus 
+
+
+mm 
+
+
+íeus  Religiofos  adminiftravaó ;  de- 
+baixo do  pretexto  de  que  os  Secu- 
+lares iriao  perverter  a  innocencia 
+dos  coftumes  dos  referidos  índios: 
+E  defendendo  nas  meímas  Aldeãs 
+o  uío  da  lingua  Portugueza  ;  para 
+líielhor  íegurarem  ,  que  naó  hou- 
+veíTe  communicaçaô  entre  os  refe- 
+ridos índios  ,  e  os  brancos  VaiTal- 
+los  de  Sua  MageftadeFidelilIima. 
+
+Por  eíles  ^  e  muitos  outros 
+iTieyos  da  mefma  natureza  j  que  fi- 
+cao  referidos ,  íe  arrogarão  os  di- 
+tos Religiofos  á  Ímpia  ufurpaçaó 
+da  liberdade  daquelíes  miferaveis 
+Racionáes  5  fem  que  fe  embaraçaf- 
+fem  das  ceníuras  fulminadas  nas 
+Bulias  dos  Santiflimos  Padres  Pau- 
+lo III.  5  e  Urbano  VIIL  ^  e  muito 
+m^enoS  das  muitas  Leys  ,  que  fo- 
+rao  promulgadas  no  Reynado  de 
+ElRey  D.  Sebaftíao  ,  e  em  todos 
+os  mais  que  feguiraó  para  defen- 
+derem a  efcravidao  dos  índios. 
+
+Daquella  ufurpaçaó  da  liber- 
+dade 
+
+
+(  22  ^ 
+
+Jade  dos  índios  ,  paíFáraõ  á  da 
+Agricultura ,  e  do  Commercio  da- 
+quelles  dons  Eftados  ,  contra  a 
+outra  refiftencia  de  Direito  Canó- 
+nico 5  e  das  tremendas  Coiifti- 
+tuiçoens  Apoftoliccs  eflabelecidas 
+contra  os  Regulares  ,  e  muito 
+mais  contra  os  Miífionarios  nego- 
+ciantes. Ultimam.ente  abíorberaó 
+em  fi  todo  o  referido  commercio ; 
+âpropriandofe  com  iiuma  abfoki- 
+ta  violência  nao  fó  o  de  todos  os 
+géneros  de-  negocio  ,  mas  até  o 
+dos  niííntimentos  da  "primeira  ne- 
+ceííidade  da  vida  humana  ^  com 
+muitos  monopólios ,  também  re- 
+provados por  Direito  natural  ^  e 
+Divino. 
+
+As  muitas ,  e  fucceffivas  quei- 
+xas  5  que  vieraô  em  íieceííarias  con- 
+fequencias  daquellas  extorfòeiis  ^ 
+clamarão  tanto  ^  e  taô  incefiàiite- 
+mente  deille  a  extrema  miíeria,  íi 
+que  os  niefinos  Religioíos  tiiihaô 
+redusido  aquelles  Povos  :  tsrivan- 
+Ca  do  os 
+
+
+(34) 
+do~os  dos  obreiros  ,  e  confequen- 
+temente  da  Agricultura  ,  e  do 
+Commercio  ,  que ,  naó  obftante , 
+que  fempre  houveffem  confeguido 
+CS  ditos  Padres  defviallos  doThro- 
+no  dos  Monarchas  de  Portugal , 
+foando  com  tudo  nelle  no  anno 
+de  1741.  defde  a  imminencia  do 
+Sólio  Pontifício  aos  ouvidos  de 
+hum  Príncipe  taó  zelofo  da  Reli- 
+gião como  o  foy  ElRey  D.  Joaó 
+o  V.  de  gloriofa  memoria  ,  fegurou 
+logo  aquelle  Fideliffimo  Rey  ao 
+Santiffimo  Padre  Benedido  XIV. 
+hora  Prefidente  na  Univerfal  Igre- 
+ja de  Deos  ,  que  cooperaria  para  a 
+liberdade  dos  índios  (  caufa  eíTen- 
+cial  de  todas  as  miferias  efpiri- 
+tuáes  5  e  temporáes  daquelles  Po- 
+vos) com  toda  aeíRcacia  do  feu 
+ardentiffimo  ^  e  exemplariíllmo  ze- 
+lo da  Propagação  da  Fé  Catholi- 
+ca  y  e  do  Bem  commum  dos  feus 
+Vairallos. 
+
+Sobre  efta  concordata  fe  ex- 
+
+pedio 
+
+
+(3?) 
+pedio  a  verdadeiramente  Apofto- 
+lica  j  e  tremenda  Bulia  de  20  de 
+Dezembro  do  mefmo  anno  de 
+1741.  com  a  exabundancia  de  pro- 
+videncia Pontifícia  5  que  fe  mani- 
+fefta  da  fua  contextura. 
+
+Na  conformidade  delia  fez 
+o  mefmo  Monarcha  expedir  para 
+aquelles  Eftados  ,  as  mais  urgen- 
+tes 5  e  apertadas  ordens  ^  para  nel- 
+les  fe  executar  em  tudo  5  e  por  tu- 
+do a  Decifaó  de  Sua  Santidade. 
+Nada  bailou  porém.  Porque  quan- 
+do o  notório  ,  e  exemplar  zelo  do 
+Bifpo  adlual  do  Graó  Pará  Dom 
+Fr.  Miguel  de  Bulhoens  digno  fi- 
+lho da  Sagrada  Ordem  dos  Prega- 
+dores ,  depois  de  haver  feito  mui- 
+tas diligencias  prévias ,  tratou  de 
+executar  a  mefma  Bulia ,  fe  conci- 
+tou contra  elle  huma  Sublevação  , 
+que  impedio  por  então  o  effeito 
+daquella  providencia  Apoílolica ; 
+porque  ao  mefmo  Prelado  nao  pa- 
+receo  participar   á  Corte  de  Lif- 
+
+boa 
+
+
+fxm 
+
+
+I': 
+
+
+( 30) 
+
+boa  Iiiima  taó  eílranha  clefordeíii 
+em  tempo  no  qual  a  noticia  de 
+hum  taó  efcandalofo  faclo  ,  te- 
+meo  que  alteraíTe  a  tranquilidade 
+do  animo  do  dito  Monarcha  ,  que 
+li  fe  achava  com  a  grave  enfermi- 
+dade de  que  veyo  a  folecerem  31 
+de  Julho  de  1750. 
+
+Efte  era  o  eftado ,  em  que  os 
+ditos  Religiofos  fe  achavaó  no 
+Grão  Pará  5  e  Maranhão,  quando 
+ElRey  Fideliffimo  felizm.ente  B.ey- 
+nante  ordenou  ao  Governador  ,  e 
+Capitão  General  das  mefmas  Ca« 
+pitanias  Francifco  Xavier  de  Men- 
+donça Furtado  por  deipachos  de 
+
+30  de  Abril  de  I75'3.  ^^  ^^^  ^  !^^" 
+meou  feu  Principal  Commiírario  , 
+e  Plenipotenciário  paia  as  confe- 
+rencias da  Demarcação  dos  Limi- 
+tes daqoella  parte  ,  que  paflaífe 
+logo  a  prevenir  na  fronteira  do 
+Río  Negro  os  alojamentos ,  e  os 
+viveres  ,  que  erao  necelfarios  para 
+alli  hofpedar  Ds  GommiíTarios  de 
+
+Sua 
+
+
+(37) 
+Sua  Mageftade  Catholica  ,   e   fe 
+proceder  com  elles   ás  Demarca- 
+çoens  na  forma  do  Traclado  de 
+Limites. 
+
+Porque  já  entaó  era  bem  no- 
+tório na  Corte  de  Lisboa  ,  qiie^os 
+referidos  Padres  fe  tinhaó  feito 
+abfolutos  fenhores  da  liberdade  , 
+do  trabalho  5  e  da  communicagaô 
+dos  índios  5  fem  os  quaesnadafe 
+podia  fazer  em  termos  competen- 
+tes :  E  que  também  fe  tinhaô  arrov. 
+gado  a  Agricultura  ^  e  o  Commer- 
+cio  :  Mandou  Sua  Mageftade  Fi- 
+deliílíma  efcrever  nos  termos  mais 
+urgentes  ao  Vice-Provincial  da 
+Companhia  do  GraôPará  ,  eMa^ 
+ranhaô  5  que  pela  fua  parte  contri- 
+buiífe  com  todos  os  Indiois  de  fer- 
+viço  ,  e  com  o  mais  ,  que  nelie  ef- 
+tivelfe  ,  para  que  o  dito  feu  Prin- 
+cipal Commillario ,  e  Plenipoten- 
+ciário fe  tranfportaífe  prompta ,  e 
+decorofamente  ao  lugar  das  Gon-. 
+ferencias. 
+
+,  As 
+
+
+(38) 
+As  execuçoens  5  que  áquellas 
+ordens  Regias  deraó  os  ditos  Re- 
+ligiofos  5  foraó  :  Hunia  ,  íubleva- 
+rem  os  índios  das  vizinhanças  da- 
+quelle  lugar  deftinado  para  as  Con- 
+ferencias 5  fazendo-os  defertardel- 
+le  pelas  induçoens  dos  Padres  ^ 
+António  Jofeph ,  Portuguez  ,  e 
+Roque  Hunderfund^  Alemão  5  que 
+snticipadamente  haviao  com  o  di- 
+to máo  fim  feito  eftabelecer  na- 
+quellas  partes  :  Outra  ir  feme- 
+Ihanteraente  outro  Padre  da  Com- 
+panhia por  nome  Manoel  dos  San- 
+tos ,  fobrinho  do  Vice-Provincial 
+eftabelecerfe  na  margem  do  Rio 
+Javari ,  e  declarar  nella  a  Guerra 
+aos  Religioíbs  de  Noíía  Senhora 
+do  Monte  do  Carmo  ,  que  exem- 
+plarmente eftavaô  regendo  as  Mif- 
+foens  daquella  parte  5  para  nella 
+fazer  huma  geral  perturbação ,  que 
+arruinaíTe  todo  o  Paiz  ,  e  o  fizeíTe 
+inhabitavel :  Outra  fublevarem  os 
+índios  na  mefma  Capital,  do  Graó 
+
+Pará, 
+
+
+(39) 
+Pará  5  de  forte  que  defertaíTem  das 
+obras  do  ferviço  deSuaMagefta- 
+de  5  que  fe  eftavao  fazendo  para  a 
+expedição  do  Rio  Negro  :  Outra 
+infultaíem  por  todo  o  interior  do 
+Eftado  os  Miniftros  ,  e  OíRciáes 
+de   Sua   Mageftade    Fideliffima  , 
+ameaçando-os  com  o  poder  da  Re- 
+ligião da  Companhia  no  Reyno  ; 
+e  com  Sublevaçoens  naquelle  Efta- 
+do para  naó  obfervarem  as  Leys, 
+e  Ordens  de  que  eraó  executores ; 
+e  allegando  para  aíTnn  o  perfuadi- 
+rem  ,  que  naquelle  Eftado  o  ha- 
+viaó  aftim  praticado    fernpre   os 
+feus  Anteceflbres  :  E  a  outra  em 
+fim  defpovoarem  as  Aldeãs  do  ca-^ 
+minho  do  Rio  Negro ,  e  extingui- 
+rem o  paô  5  e  mantimentos  delias, 
+e  de  muitas  outras,  para  que  na 
+falta  de  Remeiros ,  e  de  viveres 
+pereceflem  as  Tropas  que  deyiaó 
+palfar  ao  lugar  das  Conferencias  j 
+e  delias  ás  fronteiras  onde  fe  de- 
+viaô  fazer  as  demarcaçoçns  dos  Li- 
+mites 
+
+
+"    ,';! 
+
+
+(40) 
+miíes  dos  Domínios  dos  dóus  Mo- 
+narchas  contratantes. 
+
+A  certeza  deftes  eílranhos  fa- 
+âos  confirmados  uniformemente 
+pelas  Cartas  do  Bifpo  ,  do  Gover- 
+nador 5  e  dos  Miniftros ,  e  Offi- 
+ciaes  daquelle  Eftado  j  e  pelos 
+Aâ:os  5  e  Papeis  authenticos ,  que 
+as  acompanharão  ,  era  digna  de 
+muito  mais  feveras  demonftra- 
+çoens.  Prevalecendo  porém  ain- 
+da a  clemência  de  ElRey  FideliíTi- 
+mo  ,  e  efperando  aquelle  piiíllmo 
+Monarcha,  queeftamefma  exabun- 
+dancia  da  fua  Real  Benignidade  , 
+ferviíTe  de  confyfao ,  e  de  emen- 
+da aos  ditos  Podigiofos  :  Se  rcdu- 
+zio  ainda  a  mandar  advertir  féria-^ 
+mente  o  Vice-Provincial  do  Grão 
+Pará  fobre  os  referidos  abfurdos 
+para  os  cohibir ;  a  mandar  fahir 
+daquelle  Eftado  por  Carta  firmada 
+da  fua  Real  maó  em  3  de  Março 
+de  lys^,  os  Padres  António  Jo- 
+feph  5  Roque  Hunderfund  ,  Theo- 
+
+doro 
+
+
+(40 
+doro  da  Cruz ,  e  Manoel  Gonzaga, 
+que  nelle  tinhaó  dado  os  mayores 
+elcandalos;  e  a  mandar  por  outra 
+Carta  Regia  da  mefma  data  refti- 
+tuir  os  Religiofos  de  N.  Senhora 
+do  Monte  do  Carmo  á  inteira  ad- 
+miniftraçaó  das  Aldeãs  do  Rio  Ja- 
+vari  5  da'qual  o  fobrinlio  do  Vice- 
+Provincial  da  Companhia  os  tinha 
+pertendido  expulfar  pela  força  das 
+armas  ,   com  univerfal  efcandalo 
+de  todos  aquelles  Povos. 
+
+Em  quanto  ifto  paíTava  em 
+Lisboa,  havendo  o  dito  Principal 
+ComraiíTario  de  Sua  Mageftade 
+Fideliífima  fuperado  as  difficulda- 
+des  5  e  as  dilaçoens ,  que  fizerao 
+neceffarias  as  defordens  ,  que  fe 
+lhe  oppozeraó  para  o  embaraça- 
+rem :  Veyo  com  tudo  a  íahir  da 
+Capital  do  Graó  Pará  para  oRJo- 
+Negro  no  dia  2  de  Outubro  de 
+
+i75'4. 
+
+No  difcurfo  da  viagem  achou 
+
+fempre  coherentemente  da  parte 
+
+dos 
+
+
+i       í^ 
+
+
+i'    /:::' 
+
+
+(42) 
+
+dos  ditos  Religioíos  as  mefmas 
+maquinaçoens  5  e  os  outros  mayo- 
+res  abfurdos ,  que  conílaó  do  diá- 
+rio authentico  da  mefma  viagem. 
+Do  qual  fe  tranfcreveraó  aqui  al- 
+guns lugares ,  para  darem  huma 
+idéa  clara  do  que  palTou  naquella 
+trabalhofa  navegação  ;  aíTim  pelo 
+que  pertence  aos  índios  de  fervi- 
+ço  5  como  aos  mantimentos  para 
+a  expedição  fefuftentar. 
+
+Pelo  que  toca  aos  referidos 
+índios  fe  explica  aquelle  diário  na 
+maneira  feguinte : 
+
+No  dia  dez  de  Outubro  nos  le^ 
+vdmos  do  dito  Rio  pelas  féis 
+horas  da  manhã  a  bujcar  a  Al- 
+deã de  Guaricu ,  onde  chegamos 
+pelas  onze  horas  j  e  a  achamos 
+deferta  ,  fendo  das  mais  popu- 
+lofas  do  Sertão  ;  pois  nao  ejla- 
+vaÕnella  mais  do  que  o  Padre 
+Martinho  Sehtivari  ,  que  he 
+companheiro  do  Padre  MiJJio- 
+ndrio  \  três  índios  velhos ;  al- 
+guns 
+
+
+(43) 
+gims  Rapazes  \  e  poucas  ín- 
+dias 5   mulheres    de    alguns 
+Remeiros  ,    que    vinhaÕ    na 
+
+Tropa.  . 
+
+Para  fe  porem  promptos  J  ets 
+Indks  para  efquipaçaÔ  de  al- 
+gumas Canoas ,  que  hiao  mal 
+remadas,  foy  precifo  hum  ex- 
+ceffivo  trabalho  \  e  valer  fe  Sua 
+Excellencia  de  alguma  força  ^ 
+mandando  Soldados  pelas  Rof 
+fasf  e  pelos  matos  j  onde  todos 
+efiavao  metidos  \  e  os  poucos^  j 
+que  appareceraÔ  ^  confejfarao , 
+que  toda  a  gente  tinha  fugtdo 
+por  pratica ,  e  inducçaó  j  que 
+o  Padre  lhes  tinha  feito. 
+
+No  dia  onze  pela  huma  hora 
+e  meya  chegámos  d  Aldeã  de 
+Arucard ,  onde  achamos  o  Pa~ 
+dre  Mifftondrio  Manoel  Ribei- 
+ro^  com  pouca  mais  gente  que 
+na  paffada  :  E  fendonos  prect- 
+(os  alguns  índios  para  rema- 
+^rem  as  Canoas  ^  que  hiao  faltas 
+
+delks 
+
+
+(44) 
+delles  foynecejfario  mmdallos 
+bíijc ar  pelas   Rojfas, 
+
+A  vinte  e  féis  pela  manhã 
+pajfando  moftra  aos  índios  das 
+Canoas ,  fe  achou  terem  defer- 
+tãdo  na  noite  antecedente  trin- 
+ta efeisy  fendo  todos  das  Al- 
+deãs 5  que  adminiftrao  os  Reli- 
+giosos da  Companhia, 
+
+Junto  d  Fortaleza  do  Rio 
+Tapajós  efid  huma  populofa 
+Aldeã  da  adminiftraçaÔ  dos 
+Religiosos  da  Co?npanhia  de 
+gtie  he  Mifficndrio  o  Padre 
+Joaquim  de  Carvalho  ^  e  tam- 
+
+
+me 
+tar 
+
+
+bem  a  ãcM?nos  com  pouca  gen- 
+te ;  de  forte  ,  que  fendo  preci- 
+fos  índios  por  fugirem  aqui 
+dezoito  5  foy  neceflario  a  Sua 
+Excellencia  mãndãlhs  bufcar 
+ás  Aldeãs  do  Cumaru  ^  a  Bo- 
+bari  do  inefmò  Rio, 
+
+Em  fim  por  eíle  modo  diz  o 
+fmo  diário  ,  que  fizeraó  defer- 
+dnquella  expedição  nté  o  nu- 
+mero 
+
+
+e  cinco 
+aquelle 
+referin» 
+
+
+(4S) 
+íTiero  de  cento  e  feíTenta 
+índios  ;  de  modo  que 
+Principal  Commiffario  ; 
+do  o  que  na  fua  viagem  havia  paf- 
+fado  ao  dito  refpeito ,  concluhio 
+em  carta  de  6  de  Julho  de  1755. 
+tratando  de  huma  das  Aldeãs  de- 
+fertas  5  em  que  achara  a  gente  fu- 
+gida para  o  mato  ^  neftas  formaes 
+palavras : 
+
+Dejlã  Aldeã  pafei  a  Armar  d  j 
+que  fera  pomo  mais  de  três  le-^ 
+goas  de  difiancia ;   ê  a  achei 
+.     com  poma  ãifferença  ,  quafina 
+meffM  forma  :  E  efta  he  huma 
+regra  geral  de  todas  as  Aldeasj 
+por  nao  o  efiar  repetindo, 
+E  pelo  que  pertence  aos  man- 
+timentos 5  que  Sua  Mageftade  Fi- 
+deiiffima  havia  ordenado  ,  bailará 
+para  dar  huma  idéa  do  que  paílbu 
+ao  dito  refpeito  ^  íranfcrever  da 
+Carta  ^  que  o  Bifpo  do  Grão  Pará 
+dirigio  á  Corte  de  Lisboa  em  24 
+de  Julho  do  mefmo-aiino  de  i75fr^ 
+■  .    ,  ^      .  ( gover- 
+
+
+wm^mmti^smmswm 
+
+
+^46) 
+(governando   aquella  Capital  na 
+aufencia  do  General)  as  palavras 
+feguintes : 
+
+Chegou  nelles  (  Mífjionários  ) 
+a  tanto  excejfò  a  falta  de  obedi- 
+eiícta  5  e  caridade  jiefta  maté- 
+ria 5  que  em  todas  as  Aldeãs 
+do  Rio  Tapajós ,  fd  ellas  ftiffi- 
+cientes  para  prover  todo  o  Ar- 
+rayal  do  Rio  Negro  -^  houve 
+recomendação  exprejfa  dos  Pa- 
+dres MiJBondrios  para  que  iiaÔ 
+fabricaifem  Rojfas  defarinha^ 
+nem  de  outro  qualquer  legume^ 
+dizendo  claramente  aos  índios^ 
+que  na  occafiao  da  mayor  ne- 
+cefjidade  lhes  dariao  licença 
+par  a  ir  em  bufe  ar  ofeufujlen- 
+to  pelos  matos . 
+
+Efte  mefmo  excejfò  de  Cari- 
+dade praticarão  os  ditos  Mif 
+ftondrios  quaji  em  todas  as 
+fuás  Aldeãs  \  já  empregando 
+os  índios  nas  fuás  conveniên- 
+cias particulares ,  de  que  ne- 
+
+
+"^  ceffâriameMe  havia  cte  veful- 
+tar  o  nao  fabricar  em f ar  inhas\ 
+'  jd  orãenandolhes  pofttivamen- 
+•'  te  5  que  as  nao  véndejfem  aoé 
+'  brancos ,  como  fiicced?o  na  AU 
+'  de  a  de  Arucard  da  adminijira-- 
+çao  da  Companhia  :  Achavao- 
+'    fè  néjlu  Aldeã  alguns  Soldados 
+
+•  da  Guarnição,  do  Macapá  com 
+^    a  diligencia  de  comprarem  fa- 
+rinhas: E  afjifiindo  d  Mijfa  em 
+
+-    dia  do  Efpiríto  Santo  prefen- 
+
+•  cedtao  y  que  o  Miffiondrio  dei- 
+^  la  ^  chamado  o  Padre  Manoel 
+'  Ribeiro^  ajfentadonaquellelu- 
+'    gar  5  em  que  Je  cojlumaõ  ex- 
+
+•  plicar  os  f agrados  Dogmas  da 
+
+•  Fé  5  efe  deve  perfUadir  a  pra^ 
+'  tica  das  virtudes  ,  ordenava 
+'     aos  feús  índios  (  fallandolhes 
+
+nafualingua)  que  de  nenhum 
+modo  véndejfem  farinha  aos  di^ 
+
+'  tos  Soldados-^  nemfoccorrejfem 
+aVilla  do  Macapá-^  com  com- 
+
+'  minaçao ,  de  que  obrando  o  con^- 
+D  trariê 
+
+
+miuniji! 
+
+
+trarta  Ihes^  dariao  hum  exttn-^ 
+pjfãr  cajligo,  :  V 
+
+Ao  mefmo  tempa  fò  defco- 
+l^io ,  que  os  fobreditos  Rejigio- 
+fôs  com  outro  crime  atros  de  Leza 
+Mageftade  naó  fó  fe  tinhao  arro- 
+gado a  authoridade  de  fazerem 
+Traslados  com  as  Naçpens  Barba- 
+ras d^quelks  Sertoens  dos  Domi- 
+iiíos  da  Coroa  de  Portugal ,  fem 
+intervenção  do  Capitão  General , 
+e  Miniftros  de  Sua  Mageftade  Fi- 
+delilTima;  mas  também,  quejjef- 
+te  abominável  abfurdo  pafíaraô  ao 
+outro  ainda  mais  abominável ,  de 
+eftipularera  por  Condiçoems  dos 
+mefmos  Traétados  o  domínio  fu- 
+premo  ,  e  ferviço  dos  índios ,  ex- 
+clufivos  da  Coroa ,  e  dos  VaíTal- 
+Ipsde Sua  Mageftade ;  a  repugnân- 
+cia,  e  ódio  á  communicaçaô ,  e  fu- 
+jeiçaó  dos  Brancos  Seculares ;  ^  ^ 
+'deíprezo  das  ordens  do  Governa- 
+dor ,  e  das  PeíToas  dos  moradores 
+dp  Eftado ;  como  evidentemente 
+MHÁ  cont 
+
+
+confiou  dó  Tíra£|adò ,  que  o  Padre 
+©avid  Fay  Míflíonário  da  Aldea 
+de  S.  FfancifcD  Xavier  de  Acama 
+htívia  feito  no  mez  de  Agofto  do 
+ní€ífnio  annò  de  1755.  com  os  ín- 
+dios Amanajós  5  no  qual  fe  a^haó 
+efcritos  os  artigos  feguintes  : 
+
+Artigo  III. 
+Se  querem  fer  filhos  dos  Pa- 
+dres ;  ftijeitamhfe  ao  governo 
+"  ãelles  ;  obedecendúlhes  \  fican-^ 
+do  os  Padres  Morohmavas  ( ip- 
+to  he  Capitâens  Generaés  ^del- 
+les  j  que  haÔ  de  tratar  delles 
+como  de  feus  filhos}  Re f pende- 
+rão ^  que  qmrem  fer  filhos  dos 
+Padres. 
+
+
+Artigo  Ve 
+Se  querem  tratar  tamhem  dos 
+Jeus  Padres  coitiò  bons  filhos  t 
+RefponderaÔ ,  que  querem  fa- 
+zer grande  Roffa  para  os  Pa^ 
+dres, 
+
+D  ii  Ârti- 
+
+
+Artigo  VIIL 
+Se  querem  fer  obedientes  ao 
+Morabixava  Goaçu  dos  Bran- 
+cos (  iflo  he  o  Capitão  General 
+do  Eftado)  querendo  ir  para  o 
+trabalho  ,  quando  os  quizerem 
+mandar  \  Refponderao  geral- 
+mente que  por  nenhum  modo 
+querem  nada  com  os  Brancos. 
+
+Artigo  IX. 
+Se  for  alguma  coufa  extraor- 
+dinária 5  V.  g,  inimigo  j  e  que 
+quando  os  Goajajdras  ( ifto  he 
+Brancos )  derem  ir ,  fe  os  Ama- 
+najds  os  querem  ajudar  ?  Ref- 
+•      pofuleraÔ  ,  que  querem  fazer 
+boa  camaradagem ,  e  que  haô 
+de  ajudar  os  Goajajdras  ,  po- 
+rémqueijfo  Yiciffim  devem  fa- 
+'  '  zer  os  Goajajdras. 
+De  forte  5  que  o  Capitão  General, 
+e  Brancos  do  Eftado  ficavaó  nef- 
+tas  convençoens  iguaes  em  tudo 
+com  os  índios ;  e  os  Padres  como 
+
+Capi- 
+
+
+Gapitaens  Generáes  Ecciefiaftiçog 
+fuperiores  a  todos  :  Manifeftando- 
+fe  que  deftas  Condiçoens  ,  com 
+qxie  contratao  com  QS  índios  ,  he 
+qiie  tomaó  os  referidos  Padres 
+pretextos  para  aliienarem  os  mef- 
+ínos  índios  da  fiijeiçaó  5  e  ferviço 
+Real,  e  da  fociedade  Civil  dos 
+Brancos  Seculares. 
+
+Tirando  Sua  Mageftade  Fide- 
+liffima  das  claras  noçoens  de  to- 
+dos eftes  fados  adeciziva  confe- 
+quencia  de  que  as  deploráveis  en- 
+fermidades do  Corpo  daquelleEf- 
+tado  5  fendo  taó  inveteradas  ,  e 
+exffemas  ^  fe  naô  podiaó  já  curar 
+fem  remédios  rnayores  applicados 
+Gom  toda  a  efficacia  :  Mandou 
+avifar  por  huma  parte  ao  Bifpo  do 
+Grão  Pará  Dom  Fr.  Miguel  de  Bu- 
+llioens  5  que  fem  perder  mais  tern- 
+po  em  taó  meritória  obra  publi- 
+caíFe  logo  a  Bulia  Pontifícia  de  20 
+de  Dezembro  de  1741.  quç  havia 
+declarado  livres  todos  os  referi- 
+dos 
+
+
+( ^i  > 
+
+dos  índios ,  e  condenado  com  pe^ 
+na  de  excommiinhaó  Lat^  Senten^ 
+tia  os  que  praticaíTem  ,  dçfendef-* 
+fem  ^  enfinaíTem  ,  ou  prégaíTem  Oí 
+Gontrario :  Eftabeleçeo  juntamen-^ 
+te  por  outra  parte  as  duas  fantas^ 
+Leys  promulgadas  nos  dias  6^  Qf 
+de  Junho  do  anno  de  1756.  exçi^ 
+jando  a  favor  da  raefma  liberdade^ 
+e  do  Bem-  eommum  dos  índios  , 
+tadas  as  Leys ,  e  Ordens  de  feusí 
+Auguftos  Predeç^íTores  :  E  pela- 
+outra  parte  em  fim  determinou  ao 
+niéfmo  tcfnpo  ao  Governador ,  e? 
+Capitão  General  dequelle  Eftado^ 
+que  tudo  fizeíTe  exççutar  tao  effi-) 
+çaz  5  c  taó  exaílamente  como  Sua 
+Santidade  ^  e  Sua  Mageftade  çni) 
+caqfa  commua  haviao  ordenado. 
+
+Achando  aquellas  ordens  Re-. 
+gias  o  dito  Capitão  General  au^ 
+ferite  da  Cidade  do  Graó  Pará  no 
+lugar  deftinsdo  para  as  Conferen- 
+cias, teveoBifpG^,  que  governa-, 
+^y4  a  pefma  Capital  y  por  neçefla-) 
+-v^.t :  rio 
+
+
+(?5) 
+TÍb  íufrlfeider  aittda  a  éxecúçaô  del- 
+ks  até  á  chegada  do  Governador 
+Proprietário  •,  em  riazaó  dé^ue  os 
+Teferidos  Padres  dêfdé,  quevirao 
+fuperadas  aS  diffituldàdes  da  expe- 
+diçsb  do  Rio  Negro ,  que  antes 
+tnhaô  por   fupèriores  ,a  toda  a 
+providencia ,  haviaô  paflado  a  ler- 
+virfe  de  outros  tnèfOs  violentos, 
+àue  o  dito  Prelado  iachoil  que  fa- 
+eiàô  aquella  faa  eiíGuiifpecçaé  pre- 
+
+O  primeiro  dos  referidos 
+tfteyosfov  ó  de  procurarem  inci- 
+tar os  Officiáes  daquellas  Tropas 
+para  fe  fublevaretti  contra  ó  feu 
+General;  como  dlé  tinha  avifado 
+.ém  ^:  dê  Julho  de '170  :  Fazendo 
+■íiRelaçàódos  faftos  ,  qvie  affim  o 
+tinhaô  demonfti-adò  ;  e  cóiiclum- 
+•  do  lias  palavras  feguintçs:  _ 
+
+CoMinmndò  O  dito  PnareJkt- 
+tcò  Ântenio  a  me  fina  iãéà,  fe 
+fnéteo  cem  tnr.s  poíicos  de  Ojfi- 
+cides  ,  e  debuixo  do  'i;írtucfa 
+
+pfe- 
+
+
+■nvnonpwmm 
+
+
+(^4) 
+pretexto  de  que  lhe  queria  dar 
+os  exercícios  de  Santo  Ignacioj 
+ospoz  no  Gollegio  ãfuãdehío- 
+çao:  Dizendo  naquelle  tempo 
+aos  Engenheiros ,  que  todos  os 
+prommentos  /  que  SuaMagef- 
+tade  tinha  mandado  par  ai  fe 
+fervir  amefa^  que  aqui  {ijip 
+he  no  Arrayal  do  Rio  Negro) 
+mandou  prover  d  cufta  da  fua 
+Real  Fazenda  j  lhes  perten- 
+ciaÔ a  elles \  ena mej^maformfi 
+fe  lhes  deviaÕ  diftrtbuir  os  co- 
+bres ,  que  fervem  fia  cozinha -^ 
+e  quefe  affimfe  naÔ  executaffe^ 
+era  hum  roubo ,  que  fe  fazia 
+a  cada  hum  delles. 
+
+Depois  paffou  o  dito  Padre  ^ 
+e  outros  f eus  focios  ,  a  per  fua- 
+dir  a  efla  gente  ^  queeufahira 
+do  Para  f em  ordem  de  Sua  Ma- 
+geflade ;  e  por  hum  aâío  volun-^ 
+tario  os  vinha  meter  entre  ef 
+tes  matos  ^  nos  quaes  além  de 
+infinitos  incommodos  ^  que  nel- 
+
+les 
+
+
+íes  MviaÕ  de  padecer  ^  hài)iao 
+ultimamente  acabar  d  fome  \  E 
+ijlo  fem  mais  objeâío  ^  que  par- 
+que eu  queria ,  quando  as  dc" 
+\j  ,  marcaçoens    ejiavao    defman- 
+r      chadas^  e  fenao  haviaÔ  nunca 
+-fazer.  . 
+
+O  que  conflou  de  outras  differen- 
+tes  cartas  em  que  fe  contém  a  nar- 
+.raçaó  de  muitos  outros  faétos  ,  e 
+-luaquinaçoens  ordenadas  ao  mefr 
+mo  máo  fim  de  concitar  a.fedir* 
+■çoens  as  Tropas. 
+
+>  O  íegundp  meyo  fby^  o  de  ha^ 
+verem  já  paíTado  os  raefmos  Reli- 
+-giofos  Jéíuitas  das  maquinaçoens 
+artificiofas  ao  ufo  das  armas  :  Pro- 
+curando fuítentarfe  naquelles  Ser^ 
+toens  pela  via  da  força  >  de  açor-? 
+do  com  os  íeus  Rdigiofos  Hefpa^ 
+Jihóes,  que  fe  achao  éftabelecidos 
+naquella  fronteira  do  Norte  :  De 
+modo  que  indo  fundarfe  no  mez 
+de  Janeiro  de  i75'6.  a  Villa  de 
+Borb^  a  nova  ^  na  Àldea  anta§.chat 
+o^  ^  mada. 
+
+
+.lisLiMi!IWliiJ»lLJiJI./já^lP*%*>Jil^^ 
+
+
+inada  do  Trocaiio ;  fe  âdibiUnellít 
+o  Padre  Anfelmo  Et  círt  Alemão , 
+que  havk  chegado  poucos  mezes 
+ante^  como  Miflíónário ,  armado 
+com  duas  peças  de  Artilharia ,  e 
+unido  com  outro  Padre  também 
+Alemão  chamado  António  Meif- 
+4erburgo.  Ambos  praticarão  n^ 
+quelle  Território  dèfordens ,  e  ab^ 
+folutss ,  que  neceflitariaó  de  hu- 
+ma  diifufa  Relação  pârá  fe  referi- 
+rem 5  e  que  fi^ièrarô  verõfimil  a  fuf- 
+peita  de  que  em  V-êÊ  de  Religiofos 
+poderiaó  fer  dous  disfarçados  En- 
+genheiros. 
+
+;^  Neftas  urgentes  circunftan- 
+das  5  e  na  neceílidãdè  ,  em  que  o 
+Governador  ,  e  Câpitâó  General 
+daquelle  Eftadó  fe  âchôu  de  vir  á 
+Capital  bufcar  ó  femedio  de  al- 
+gumas queiítas  ,  que  padecia  ,  deí^ 
+ceo  á  Cidade  dõ  Pará  pára  nellâ 
+íinimarcom  â  fua  prefefí^a  a  pu- 
+blicação da  Paftóral  do  Bifpo  para 
+a  execução  da  Bulia  Pofltificiâ  dê 
+
+
+4o  ae  Dezembro  éêt^^tre^â^ 
+tíuas  Leys  Regias  de  6  ,  e  7  dejtir 
+fiho  do  aiino  próximo  paflado  de 
+
+e  Ambas  as  referidas  publicai 
+foens  fe  fizeraó  eííedivamente 
+éam  m  coftumadas  folemnidadés 
+pos  dias  :^8  de  Janeiro  ,  28,  e  29 
+deMayo  defte  prelente  anno  de 
+17 57.  com  grande  contentamento 
+dos  Moradores  da  referida  Capfc 
+f ai ,  que  pelas  providencias  Pon* 
+tíficias  ,  e  Regias^  virão  ceffar 
+ilaquelles  trcs  dias  as  calamidades^ 
+que  por  tantos  annos  haviaó  afílt- 
+gido  todo  aquelie  Eilado. 
+
+Naô  cefiaraô  porém  com  tu- 
+do ainda  os  ctFeitos  das  maquina^ 
+-çoens  fediciofas^  que  deixo  aci- 
+ma referidas.  Naó  podenda  eílas 
+obrar  na  honra,  e  na  fidelidade 
+dos  Officiáes  das  Tropas ;  obra- 
+rão com  tudo  de  forte  nos  Solda- 
+dos de  menos  obrigaçoens ,  e  de 
+
+
+reprovado    procedimento 
+
+
+que 
+logo 
+
+
+(52) 
+logo  que  o  Governador,  e  Gapi- 
+taó  General  fe  apartou  do  Arrayal 
+do  Rio  Negro ,  defertáraô  delle 
+naó  menos ,  que  cento  e  vinte  dos 
+i*eferidos  Soldados;  roubando  os 
+Armazéns  Reaes  ,  naó  fó  de  mo- 
+jiiçoens  de  Guerra ,  mas  de  mui- 
+tos dos  géneros ,  que  nelles  havia^ 
+faqueando  ao  mefmo  tempo  algu- 
+mas cafas  de  particulares ,  e  paC- 
+fando  com  todos  eftes  roubos  pa- 
+ra as  MiíToens  dos  Domínios  de 
+ElRey  Gatholico  na  Capitania  de 
+Omaguás ,  onde  ficavao  até  ás  ul- 
+timas noticias  ,  que  chegarão  ao 
+Pará  na  data  de  i8  de  Junho  pró- 
+ximo precedente  ,  em  que  fe  ter- 
+mina efta  Relação  ,  por  naó  haver 
+noticias  pofteriores  á  data  do  refe- 
+rido dia. 
+
+
+COPIA 
+
+
+COPIA 
+
+
+Num.tí 
+
+
+DAS 
+
+
+ÍNSTRUCQOENS, 
+
+QUE   OS   PADRES, 
+
+Que  eovcrnaô  os  índios  ^  lhes  deraõ  quanda 
+marcharão  para  o  Exercito  ^  efcritas  na 
+lingua  Guarani  ^  e  delia  traduzidas  fiel- 
+mente na  mefma  forma  ^   em  que  foraô 
+
+'    achadas  aos  referidos  índios. 
+
+JESUS. 
+
+EM  primeiro  lugar  todos  os 
+dias  quando  acordarmos  de-^ 
+vemos  manifeftar  que  fornos  filhos 
+deDeos  JVoffo  Senhor ,  e  da  Vir- 
+gem Santiffima  Nojfa  Senhora.  De 
+todo  o  nofjo  coração  nos  havemos  de 
+entregar  aNoJJo  Senhor^  dVirgem^ 
+Santiffima  ^  a  S.  Miguel^  aos. San- 
+tos Anjos  -^  e  a  todos  os  Santos  da. 
+Corte  Celefiial\  fazendo  Oraçoens^^ 
+para  que  j  otivindo-as  ,  confit gamos 
+que  attendao  amjfas  mijerias  ^  a^- 
+
+credo-' 
+
+
+k/^t^^és^^i^m^ 
+
+
+mm.h  credoras  "tíe  toda  a làjlílha ;  e nos 
+livrem  de  'efpirittiaes  ^e  tempo- 
+raes  dmnnes  ;  e  também  havemo^ 
+de  confe^'var  o  fanto  cvftume  de  re- 
+zar o  SantiJJímo  Rofario  a  No£a 
+"Penhora  \  devoção  que  tanto  lhe 
+agrada  y  e  com  a  qual  conseguire- 
+mos que  nos  veja  com  aquella  mi- 
+fericordia  ,  que  nojfas  mi  ferias 
+neceffitao  ;  e  affim  alcançaremos 
+com  a  fua  Sântíffimà  protecção 
+vemos  livres  de  tanto  mal  coma 
+f tos  ameaça, 
+
+/"'  Loga  que  fe  nos  opponhaS 
+tiquefías  Gentes ,  que  itos  aborre- 
+cei'' y  ha^vemos  de  invocar  todús^ 
+juntos  a  protecção  de  Noffa  Se- 
+nhora a  Virgem  Swttfjima  ,  a  de 
+S  Miguel^  deS  Jofeph  ,  e  de  to-- 
+dos  os  Santos  dos  no ffos  Povos.  E 
+fendo  ferver ofas  noffas  fuppticat 
+nos  haÔ  de  atiender  :  E  os  que  nos 
+■  dborrecení  quando  nos  pertendao 
+fâlfar  ,  havemos  de  efcufar  fua 
+õmverfaçao  fugindo  muito  da  dos 
+'v.í-^a.  ,.  Cafle- 
+
+
+yiflrç^,>^_ 
+
+
+i6i} 
+ÇrjleBcimr  ^  e  muito   mmf  ã)S^^^^ 
+Portuguezes,  Por  ejtes  Portugue- 
+zes  fe  nos  trazem  a  cafa  trd  jr  os 
+prefentes  prepiizos:\  Lembraii^tst^ 
+que  ms  tempos  pajfados  mctaraa 
+a  vojfes  defuntos  Avos.  Mtara$ 
+mats  milhares  delles  por  tcdcs  as- 
+partes  f em  refervar  as  innocentes 
+ereaturas ,  e  também  fizer  ao  zom-- 
+bar  ia. ,  e  mofa  das  Santas  Imagens 
+dos  Santos  ,  que  adornavao  os  Ah 
+tares  dedicados  a  Decs  N  ffo  Se^-* 
+nhor,  Ifio  mefmo^  que  enteio  paf^ 
+fou.  querem  fazello  agora  com  jíoJ^ 
+CO  ,  e  por  ifio  quanto  mais  empe^ 
+nhofaçao  nao  nos  hemos  deeiítre-^ 
+gar  a  elles. 
+
+Sj  acafo  nos  quizer  em  faltar 
+haode  fer  cinco  Ca  fie  lhanos  nada 
+mais.  Nao  fejao  Porttiguezes  ; 
+porque  fe  viefiem  alguns  dos  Por- 
+tuguezes ,  nm  lhes  ha  de  ir  bem^ 
+Nao  queimemos  a  vinda  de  Gomes^ 
+■Freire  \  porque  elle  ,  e  osfeusfao 
+gj:  que  por  obrando  demmiã  mstem 
+
+tanto 
+
+
+Nâm.f. 
+
+
+fMtó  tíbòrremnento.  EJle  Goine^ 
+Freire  he  o  Autor  de  tanto  deftur^ 
+bio^  e  ò  que  obra  t ao  mal  y  enga- 
+nando a  feu  Rey  \,  e  o  fiojjo  bom 
+Rey  :  por  cujo  motivo  nao  o  quere- 
+mos receber.  Dèos  Nojjo  Senhor 
+fôy  quem  nos  ãeo  eftas  terras^  e 
+ellè  anda  maquinando  para  nos  em- 
+pobrecer y  tomandonolas.  Para  o 
+que  nos  levanta  muitos  falfos  tef- 
+temtinhos ,  e  também  aos  bemditos 
+^os  Padres  ^  de  quem  diz  que  nos 
+dei X ao  morrer  fim  os  Santos  Sa^ 
+cr  amentos.  Por  eftas  coujas  jut-[ 
+gamos  que  a  vinda  dos  ditos  ^  nao 
+he  para  o  fervi ço  de  Deos.  Nos 
+èm  nada  temos  faltado  ao  fer- 
+viço  do  noffo  bom  Rey.  Sempre  ^ 
+fempre  ^  que  nos  ha  occupado  com 
+túda  a  vontade  ^  havemos  cumpri- 
+do fçus  mandados.  ComprovaÔ  ifto 
+as  repetidas  vezes  que  de  fua  or- 
+dem temos  expofto  as  no  ff  as  vi  das -^ 
+é  derramado  noffo  fàngue  nos  fi^ 
+fios  'j  que  na  Golonia  Portuguesa 
+
+
+(é3)     ^    
+
+fe  tem  feito  :  e  ijlo  fomente  por^'^^^'^- 
+cumprir  aftia  vontade  ,  fem  mani- 
+fe  fiarmos  fe  vao  grande  gofio  ,  em 
+^tie  fe  cumpraÔ  os  feus  mandados  : 
+Do  que  f ao  boas  teftemunhas  o  Se- 
+nhor Governador  Dom  Bruno  ,  e 
+outro  Governador  ,  que  lhe  fucce- 
+deo,  E  quando  o  noffò  bom  Rey  nos 
+nece [fitou  no  Paraguai  fomos  Id  ^ 
+e  muitos  que  fizer  ao  taofinalados 
+ferviços  afjim na  Colónia^  como  710 
+Paraguai  fe  achaÕ  hoje  entre  eftes 
+Soldados,  Noffo  bom  Rey  fempre 
+nos  ha  olhado  com  carinho  em  at- 
+tenção  a  nofibs  ferviços  porque  te- 
+mos cumprido  feus  mandados.  E 
+com  tudo  ifto  nos  dizeis  que  deixe- 
+mos noffas  terras  y  noffas  lavoirasy 
+nojjas  efi anciãs ,  e  em  fim  todo  o 
+terreno  inteiro.  Efia  ordem  7íaÔhe 
+de  Deos  fe  nao  do  demónio,  Noffo 
+Rey  fempre  anda  pelo  caminho  de 
+Deos ,  e  nao  do  demónio.  Ifto  he  o 
+que  fempre  ouvimos 'í  Noffo  Rey 
+ainda  que  ?niferaveis  j  ç  dt f graça- 
+E  dos 
+
+
+(64) 
+Niim.i.  dos  VãjJaUos  feus^  fempre  nos  teta 
+tldx)  armr  como  a  taes.  Nunca  o 
+noffo  homRejy  tem  querido  tyranni- 
+f ar  nos  ,   nem  prejudicamos  ^  at- 
+^ tendendo  d  no(ja  difgraça.  Saben- 
+do eftas  coufas  naÔ  havemos  de 
+crer ,  que  o  noffo  bom  Rey  mande 
+que  huns  infelices  fejaÔ  premdi- 
+cadosnas  fuás  fazendas  ^  e  dejler- 
+rados  fem  haver  mais  motivo^  que 
+ferviilo  fempre  quando  fe  tem  of- 
+ferecido.  E  affim  nao  o  creremos 
+nunca  ^  quando  diga  :  Vós  outros 
+índios  dai  voíías  terras  ,  e  quanto 
+tendes  aos  Portuguezes  ,   na6  o' 
+creremos  nunca.  Nao  ha  de  fer,' Se 
+ãcãfo  as  querem  comprar  como  f eu 
+fangue^  Jtds  outros  todos  os  índios 
+éíffim  as  havemos  de  comprar.  Vin- 
+te Povos  nos  temos  ajuntada  para 
+fahirlhes  ao  encontro.  E  com  gran- 
+ai [Jima  alegria  nos  entregaremos 
+d  morte  antes  do  que  entregar  as 
+mjfas  terras.  Porque  nao  dd  efle 
+noffo  Rej  aos  Portugu,ezes  Buenos 
+.1    .  v...  Ayres, 
+
+
+Ajre^j  Santa  Fé,  Còrrientes  ,  yNto% 
+Paraguai  ?  So  ha  de  recahir  ejla 
+erdem  fobre  os  pobres  Índios  y^ 
+quem  manda  que  deixem  as  fuás, 
+cafas  ,  fuás  Igrejas  ,  e  em  fim 
+quanto  tem  ,  e  Deos  lhe  ha  dado  ? 
+Wos  diaspajfados  criamos  que  vd^ 
+outros  vínheis  da  parte  do  nojjo 
+bom  Rey ,  e  ajjim  nos  acautelámos 
+para  o  que  havíamos  de  fazer . 
+NaÔ  queremos  ir  aonde  vós  e fiais 'j 
+porque 'nao  temos  confiança  de  vos 
+outros  \  e  ifio.  tem  na f eido  de  que 
+haveis  def prezado^  as  noffas  ra- 
+zoens.  NaÔ  queremos  dar  eftas 
+terras  ,  amda  que  vós  tenhaes  di- 
+to que  as  queremos  dar.  Quando 
+porém  quizerem  f aliar  com  nofco 
+venhaS  cinco  Cafielhams ,  que  fe 
+lhes  nao  fará  nada,  O  Padre  ^  que 
+he  o  dos  índios  ^  e  fabe  a  fua  lín- 
+gua 5  ha  defer  o  que  firva  de  In- 
+terprete ,  e  então  fe  fará  ttiãB\ 
+porque  defi.e  modo  fe  faraó  as  cou-^ 
+fãs  y  como  Deos  manda  ;  e  porque 
+
+'  l:\  :.}  Eii  fe 
+
+
+rmsmmÊmm-íijmmMui 
+
+
+(66) 
+^m,L  fe  nao  irão  as  coufas  por  onde  o 
+diabo  quizer,  E  nao  quereremos 
+andar  y  e  viver  por  donde  vós  que- 
+reis ^  que  andemos  7  e  vivemos. 
+Nós  nunca  pizdmos  vojfas  terras 
+para  matar  vos  5  e  empobrecervos  j 
+como  fazem  os  Infiéis  ;  e  vós  o 
+fraticaes  agora ;  e  vindes  a  empo- 
+brecemos -^  como  fe  ignora/féis  a 
+que  Deos  manda ;  e  o  que  o  nojja 
+bom  Rej  tem  ordenado  a  respeito 
+de  nós.  O  mejmo  provao  os  outros 
+documentos  >  que  adiante  fe  fe- 
+guem. 
+
+
+COPIA 
+
+
+COPIA 
+
+D  A  C  A  R  T  A 
+
+(VUE  G  POVOi 
+
+ou  ANTES  O  CUKA 
+
+t)a  Aldca  de  S.  Francifco  Xavier  efcreveq 
+
+em  5  de  Fevereiro  de  1756.  ao  chamado 
+
+Corregedor  que  Capitaniava    a  gente  da? 
+
+mefma  Aldeã  no  Exercito  da  Rebelião  ^ 
+
+'  «fcrita  na  língua  Guarani  y  e  delia  traduzi^ 
+
+.  da  fielmente  na  lingua  Portugueza. 
+
+Corregedor  Jofepb  Tiarayu  i 
+Beos  Noffo  Senhor^  e  a  Vir-* 
+gem  Santijjiwa  [em  mancha  ,  e 
+no jf o  Padre  S.  Miguel^  te  Jirvaa 
+de  companhia ,  e  de  todos  os  Sol- 
+dados vizinhos  defte  Povo.  O  nojja 
+Padre  Cura  recebeo  a  tua  Carta 
+no  dia  cinco  de  Fevereiro  nefta  Ef- 
+tancia  de  S.  Xavier.  Fica  intei-^ 
+rado  5  de  que  todos  ejlais  bons.  O 
+Padre  todos  os  dias  diz  aqui  MiÇ- 
+fa  diante  da  Santiffima  Imagem  de 
+Nojja  Senhora  do  Loreto  ,  para^ 
+que  interceda  por  vós  j  e  vos  dê 
+
+gcerto 
+
+
+|síum.lí 
+
+
+íl-ÍS 
+
+
+WgR 
+
+
+^^mBSSBBsam 
+
+
+m 
+
+
+UmiAL  acerto  efk  tudo  ,  e  vos  livre  ãeto^ 
+do  o  mãty  e  também  a  Deos  Padre 
+Eterno  y  e  bom.  O  bom  do  Padre, 
+Thedeoj  e  o  bom  do  Padre  Miguel j 
+também  fazem  o  mefmo ;  ceie  br  ao 
+todos  os  dias  Miffas ,  e  as  applicaS 
+por  vos ;  e  todos  os  Padres  dos  ou- 
+tros Povos  ejlao  com  feus  filhos 
+rezando  continuamente  ,  para  que 
+Deos  vos  dê  acerto.  Por  amor  de 
+Deos  vos  peço  que  tenhais  mtiao 
+entre  vos  os  do  Povo  '^  e  junta^ 
+mente  confiancia  nos  perigos  ,  e 
+fojfrimentú  pelo  que  podeis  expe-^, 
+rimentar.  Invocai  cgntinuamente  o 
+doce  Nome  de  Maria  Santiffima^^ 
+do  nojjh  Padre  S  Miguel ,  e  de  S^ 
+Jofeph  5  pedindo-lhús  que  vos  aju-^ 
+dem  em  voffas  emprezas  ,  e  vos 
+allumeem  para  ellas  5  e  vos  tirem 
+de  todo  0  7nalj  e  perigo.  SeaJJimo 
+fizerejn  nada  he  para  Deos  o  aju- 
+darvos ,  e  a  Virgem  ^antiffnna ,  e 
+todos  os  Anjos  da  Corte  Celefiial 
+f er ao  vo£ os  companheiros. 
+
+De- 
+
+
+(69) 
+Defejamos  faber  de  que  Povo  Num.iL 
+dijlante  do  nojfo  anda  gente  perto 
+de  vós,  Jffim  o  avifai.  Ignoramos 
+também  que:  Governador  vem  com 
+-^os  HefpanMes ;  fe  he  o  de^  Buenos 
+Ayres ;  ou  o  do  Moine  Vidio  ;  ou 
+i)s  dons  juntos  :  E  também  que  ca^ 
+7ninho  trazem  as  carretas  dosCaf 
+telhanos ;  ej[e  ejias  tem  chegado  a 
+Santo  António  :  E  osPortuguezes^ 
+que  caminho  trazem  ,   e  fe  eftaô 
+incorporados  com  os  Cafielhams  : 
+Avi fainas  de  tudo.  Se  os  dites  vos      • 
+mandarem  alguma  Carta  ^  defpa- 
+^hai-a  immediatamente  ao  Padre 
+'Cura. 
+
+•  Per  amor  de  Deos  vos  pedi- 
+mos ,  que  vos  nao  deixeis  enganar 
+deffas  Gentes  que  vos  aborrecem. 
+Se  por  ventura  lhe  efcremeres  al- 
+guma Carta  manifeftailhe  ogían- 
+\de  fentimento  \  que  de  fua  vinda 
+tendes  V  efazeilhe  coiíhecer  opoti^ 
+wnied-O .que'  vqs  caufãÔ  '^  e  íimtil- 
+tidãS  qtie  fornos '^£  que.  quando  efta 
+
+mtã- 
+
+
+wfmsL 
+
+
+itijyimjjif 
+
+
+js-um.ii.  multidão  vqffa  nao  fora  tanta  ^ 
+nao  os  temer  Íamos  ^  por  tervios  em 
+mffa  companhia  a  Santijjima  Vir- 
+gem ^  e  os  Santos  noffos  defenso- 
+res. Se  colheres  algum  .f  perguntai- 
+Ihe  bem  tudo  o  que  faz  ao  cafo.  O 
+que  me  ma^ídajles  pedir  para  Ar- 
+tilheiro j  agora  chega  do  Povo  ^  e 
+promptamente  volo  defpacharei. 
+Agora  vos  envio  huma  Bandeira 
+com  o  Retrato  de  Nojfa  Senhora. 
+No  nojjo  Povo  nao  ha  novidade 
+alguma  que  vos  participe.  Tende 
+grande  confiança  nas  Oraçoens  de 
+todos  os  do  Povo  yC  em  efpecial 
+das  cr e aturas  innoc entes ;  pois  to^ 
+dos  fe  empregão  em  encommendar^ 
+vos  a  Deos.  Nojfo  Padre  Cura  vos 
+envia  muitas  memorias  a  todos  ,  e 
+vos  encarrega  que  rezeis  mui  a 
+miúdo  a  Maria  Santiffima ,  e  ao 
+noJJo  Padre  S.  Miguel :  E  também 
+diz  fe  vos  faltar  alguma  coufa , 
+que  efcrevais  immediatamente  ao 
+Padre  Cura  ;  e  que  todos  os  dias 
+
+efcre^ 
+
+
+efcrévais  o  que  houver  de  no^oo :  ÉNum.ii* 
+ifio  fem  falta.  Todos  os  Povos  ef- 
+tao  defejandú  Jaber  por  inftantes 
+os  vofjos  acontecimentos,  Nojjo 
+Padre  j  o  Padre  Thedeo ,  e  o  bom 
+Padre  Miguel  ^f  vos  enviaÔ  muitas 
+faudades  a  todos.  Recebei  asmef- 
+mas  faudades  de  todos  nos  ;  tanto 
+dos  que  em  S.  Xavier  reftdimos^ 
+como  dos  que  no  Povo  eflamos. 
+Deos  NoJJo  Senhor  ,  a  Virgem 
+SantiJJima  j  e  nojfo  Padre  S,  Mi- 
+guel .-^fejaÕ  voffos  companheiros 
+Amen.  Povofmho  de  S.  Xavier  $ 
+de  Fevereiro  de  i75'6.  íz:  Mordo- 
+mo Valentim  Barrigua. 
+
+
+COPIA 
+
+
+1^'  ^ia?s 
+
+
+wm 
+
+
+mmsií 
+
+
+jfmn.in; 
+
+
+COPIA 
+
+DA    GARTA 
+
+SE  Dl  Cl  O  S  A, 
+
+E  FRAUDULENTA, 
+
+Que  íe  fingio  fer  efcríta  pelos  Cafiques  das 
+Aldeãs  Rebeldes  ao  Governador  de  Bue- 
+nos Ayres  :  Sendo  que  he  inverofimil , 
+que  fe  mandaíTe  ao  diro  Governador,  e 
+
+■  que  o  mais  natural  he  que  fc  compoz  de- 
+baixo daquçlle  pretexto  para  fe  efpalhar 
+
+,  entre  es  Índios  ,  ao  fim  de  lhe  fazer  criveis 
+os  enganos,  que  nella  fg. contém,  efcrita 
+na  lingua  Guarani  ;  e  deíla  traduzida  fieí- 
+
+'     mente  na  lingua  Portugueza. 
+
+SEnhor  Governador,  Efte  nojfo 
+escrita  o  mando  a  Tojjas  maos^ 
+para  que  nos  digaes  por  ultimo  o 
+qtiQ  ha  de  fer  de  Nós  ^  e  fó  para 
+que  vos  acordeis  bem  do  que  ha- 
+veis de  fazer.  Vede  como  o  anno 
+pajfado  veyo  ^a  efta  nojja  Terra  o 
+Padre  Commiffario  inquietamos^ 
+para  que  fayamos  dos  nojfos  Po- 
+vos y  e  das,  noffas  Terras ,  dizen- 
+do que  ifio  era  vontade  do  710 ffò 
+
+Rej. 
+
+
+(731 
+^.  Eãemais  difio  vostmhm^^^*^ 
+nos  màndcffies  huma  Carta  mui 
+ri  goro f a  ^  para  que  dejlruiffemos 
+com  fogo  todos  os  Pdms ,  todas  as 
+Chácaras^  emjfa Igreja  j  que  he 
+tao  linda  ,  e  que  nos  havieis  de 
+fnatar.  Também  dizeis  em  aCar^ 
+ta\,  {que  por  ifo  o  perguntamos  ) 
+^ueijto  he  também  vontade  donofi 
+fo  Rey:  Efeefiafcffeafua  vonta- 
+de ^  e  fe  a//Jm  o  mandajfe  ,  todos^ 
+fios  outros  em  o  amor  de  Deos  mor-r 
+Teremos  diante  do  Santifftmo  Sar 
+cramento.  Deixai ,  naò  toqueis  na 
+'Igreja  que  he  de  Deos  ,  porqm 
+■ainda  os  Infiéis  affim  ofaze^n.  E 
+he  efta  a  vontade  do  noffo  Re^^que 
+tomeis  .  e  arruineis  tudo  oquehe 
+m[fo !  Efia  he  a  vontade  de  Deos , 
+'e  jegund?  os  feus  Santos  Manda- 
+mentos ?  Ifto  que  temos  fo  he  do 
+mffo  trabalho  pejjoal  j  fiem  o  noffo 
+■Rey  nos  tem  dado  coifa  alguma. 
+E  pois  porque  razão  tcdo  o  Hefpa-^ 
+nhol  nos  aborrece  tanto  pelo  b^m 
+
+
+%.,4  i^wiWWIWgJJM»Ri.MiJjyMPHIk-jyL^^ 
+
+
+t74) 
+ÈumAiLguè  ejtàms,  Noffo  Rey  Jahe  tam^ 
+bem  que  e fias  terras  no  las  deo 
+Deos ,  e  anoffos  Avos ,  epor  iffo 
+fo  as  pefjuimos  em  o  amor  de  Deos. 
+O  Padre  Roque  Gonçalves  fe  hu* 
+milbou.  Todos  nós  outros  defde  os 
+tempos  paffados  fempre  temos  obe-^ 
+decido  aos  Rey s  de  Hefpanha^  até 
+ao  prefente.  E  fendo  iflo  ajjim  ca- 
+inú  creremos  o  que  dizeis  ^  jul- 
+gando Nós  que  ifto  nunca  pode  fer 
+a  vontade  do  noffo  Rey  ?  E  ainda 
+com  ifto  nos  humilhamos  a  ouvir  a 
+ultima  vontade  do  noffo  Rey,  Os 
+noffos  Papeis  jd  forao  aonde  elle 
+èfidpara  que  veja  d  verdade.  Tam- 
+bém haverá  potíco  fecebemos  feus 
+Papeis.  Se  he  que  forao  certos  nao 
+fe  affemelhavao  d  tua  Carta.  Q 
+homdefejo  dó  noffo  Rey  f abemos 
+bem  o  que  ha  de  fazer  em  vendo  Id 
+m noffos  Papeis-)  e  f ah endo  o  nof- 
+fo bom  procedimento.  Vós  também 
+jd  haveis  vifto  os  noffos  Papeis , 
+'0'vos  dizemos  nelles  afumma  ver- 
+dade. 
+
+
+K7S) 
+ãaãe.  Aqui  naÕ  hm) eis  de  achar^^^^^h 
+fará  Nós  terras ,  quanto  mais  pa- 
+ra os  noffos  animaes,  NaÕ  fomos 
+Nos  fós  os  dosfete  Povos ,  fe  nao 
+doze  mais  ejlao  deitados  a  perder y 
+quando  nos  queirais  tirar  ejlas 
+terras.  Senhor  Governador  fe  7íaõ  ' 
+quizeres  ouvir  ejlas  noffas  ra- 
+zoens  j  todos  Nós  nos  pomos  nas_ 
+mãos  de  Deos  ^porque  he  quem  faz 
+todas  as  coufas.  Elle  he  o  que  f abe 
+noffo  erro.  Ao  noffo  Reji  nao  lhe 
+havemos  faltado  em  nada ,  e  por 
+iffo  temos  nelle  confiança.  Elle  he 
+a  que  nos  ha  de  ajudar.  Por  iffo 
+'mefmo  havemos  de  mandar  noffas 
+Cartas ,  a  todas  as  Terras ,  e  que 
+faibaÕ  ainda  os  Infiéis  efia  no  ff  a 
+trifie  vida  y  e  que  fe  efpantem  de  fi- 
+tes voffos  feitos.  Também  vai  ao 
+noffo  Rey  que  faiba  o  Padre  Papa 
+efia  nojfa  vida ,  que  nao  ha  quem 
+a  veja.  Em  vós  outros  já  nao  há 
+confiança.  Ifio  he  o  mais  certo  di^ 
+§nte  dç  Deos  que  he  quem  todo  m 
+'      ,  fabcy 
+
+
+mmAiLfaSe  ,  e  tudo  vê.  Elle  vmi^  vida  ^ 
+e  a  Nós  também ,  para  que  vos 
+lembreis  bem   de  Nos.    Naquelle 
+amo  de  1742.  a\\  do mez  de  Maya 
+chegou  huma  Carta  do  fioflo  bom 
+Rey,  e  Senhor.  Preparoufe  dere^ 
+pente  huma  Lanchinha  mui  brn 
+Ihante  o  maftro  grande  era  de  pra- 
+ta. Qtiando  chegou  d  margem  dú 
+Rio  poz  na  ponta  hum  Papel '^  eao^ 
+deitalio  em  terra  firme  atirara^, 
+hum  tiro  de  espingarda ,  eje  voh 
+tou  para  Nós  correndo.  E  tornam. 
+doefiáEfnbarcação  para  traz  co^^ 
+mo  quem  hia  correndo  fe  pfdeo 
+íogodevifia  dos  que  a  viaÔ.  Ifta 
+Í)e  o  que  he  certo  ,  efoy  no  tempú 
+do  Governador  Dom  Domingos  Or-^ 
+tei  de  Roxas.   Também  fe  otmo 
+que  foy  huma  Embarcação  levan-. 
+do  a  ÈlRcy  quatro  mil  patacas  de 
+prata  que  lhe  der  ao    de  esmola. 
+Dejiemodoodizquemofabe^  que 
+he  o  Padre  Pedro  Amai  na  fua 
+€arta.  No  mez  dt  Setembro  d(h 
+ih..  -^  '  anno 
+
+
+^77)  ,^     ^      • 
+
+0mõ tífe  1 75' 2. chegou  ó PadreCo'^^m. Hll 
+miffario  chamado  Luiz  Altami^ 
+rano  de  Buenos  Ayres  ao  Povo  de 
+S.  Thomé.  Eftando  ãlli  inquietou 
+os  Povos  para  quefe  muda  ff  em.  E 
+ifto  nao  Je  effeituou.  Simfoyfó  a 
+Buenos  Ayres.  E  depois  que  Id 
+chegou  mandou  outra  vez  ao  Pa- 
+dre Ajfonfo  Fernandes ,  ao  Padre 
+Roque  Ballejler  ,  ao  Padre  Agof- 
+timo,  EJle  Padre  tornou  a  chegar 
+a  S,  Thomé  em  o  anno  de  lyj?.  a 
+i^domez  de  Agojto,  Cuidm  en- 
+trar nefies  Povos  ,  e  o  atalharão, 
+os  Soldados.  N^ã  lhe  der  ao  cami- 
+nho. Sim  foy  ^ó  MO  Povo  da  Can- 
+delária, Depois  pertendeo  vir  aô 
+Povo  da  Conceição  em  hum  dia  de 
+Fefta  5  que  fe  dizia  Mi ffa  j  e  os 
+Soldados  o  tornarão  a  embaraçar^ 
+CO  mandarão  outra  vez.  Depois, 
+difto  mandou  as  mãos  do  Padr^ 
+RomaÕ  de  Toledo  Cura  de  Santa 
+Maria  Mayor  huma  Carta  muip 
+wd'^  e  a  entregou  ahumCapitaS 
+
+
+^ismBmim 
+
+
+(78) 
+NumAih^e  Santa  Maria  chamado  Luiz 
+Etuairahi ;  e  a  paffou  as  mãos  dos 
+de  S.  Nico  Ido  \  e  a  deo  na  maÔ  do 
+Padre  Carlos ,  e  ao  Padre  Simão 
+Santo  a  j  de  Setembro.  Aquelle 
+mdo  Papel  que  tratava  de  que  fe 
+expulfajfem  os  Padres !  Então  f o- 
+raô  trinta  Soldados  de  S.  Luiz  ao 
+Povo  de  S.  Nicoldo  ^  e  a  ^  de  Se- 
+tembro por  fim  de  tudo  5  na  Igreja 
+em  prefença  de  todos  tomarão  os 
+ditos  Papeis  das  mãos  do  Padre 
+Carlos  ,  e  os  queimarão  na  Pra- 
+ça.  Jfto  he  o  que  tem  feito  os  de  S. 
+Luiz, 
+
+Efi^e  he  o  modo  com  que  qui- 
+zeraÔ  impedir  a  MiJJa  do  bom  Pa- 
+dre. QuizeraÔ  quebrar  o  Sacrá- 
+rio 5  e  o  atalharão  ^  Por  ifto  naô 
+entrao  neftes  Povos^  E  quem  quiz 
+fazer  ifto  fojy  o  Regedor  chamado 
+Miguel  Yãbãtti. 
+
+Mefire  de  Campo  ,   Miguel 
+
+Chepa  5   Secretario  Ermeregildo 
+
+Çurupi^  e  os  Cafigues  y  e  Dam 
+
+i^-r:  João 
+
+
+(79) 
+
+JoaÕ  Cumandiyu ,  ^uliaÕ  Ctéu-  Nura.  ui. 
+ca.  IJlo  he  o  que  ^e  tem  feito '.  Ser- 
+vidor. Primo  Ybavera  de  S.  Mi- 
+guei. 
+
+
+V 
+
+
+COPIA 
+
+
+aiosESsssan» 
+
+
+Num.IV. 
+
+
+(8o) 
+
+C  O  P  I  A 
+
+
+D  A 
+
+
+CONVENÇÃO 
+
+CELEBRADA  ENTRE 
+
+GOMES  FREIRE 
+
+DE  ANDRADA, 
+
+E  os  Caíliques  para  a  fufpenfaó  de 
+armas. 
+
+A  Los  quatorze  dias  dei  mez 
+de  Noviembre  de  mil  ftete- 
+delitos  cincoenta  y  quatro ,  en  efte 
+Campo  dei  Rio  Jacui  ,  en  donde 
+efià  campado  el  Illuftrijjtmo  ^  y  Ex- 
+celkntifjímo  Senor  Gomes  Freire 
+de  Andrada ,  Governador ,  y  Ca- 
+pitem Gefieral  de  la  Capitania  dei 
+Rio  de  Enêro  ,  y  Minas  Generales 
+con  las  Tropas  de  S.  M.  F,  para 
+auxiliar  las  de  S.  M.  C  a  finde 
+evacuar  los  fiete  Pueblos  de  la 
+margen  Oriental  dei  Uruguai  que 
+
+
+(Si) 
+fe  ceãen  a  nueftra  Corona  en  vir-  Num.iv. 
+tud  dei  tratado  de  limites  de  las 
+Conquiftas  venieron  à  la  pre fen- 
+da dei  dicho  Excellentiffimo  Senor 
+General  ,  D,  Francisco  António 
+Cafjique  dei  Pueblo  de  S,  Angel  ^ 
+D.  Chrijloval  Acatú  ,  y  D.  Bar-* 
+tolo  Candiú  ^  Caffiques  dei  Pueblo 
+de  S.  Luís  ^  y  D,  Francifco  Gua-^ 
+cú  5  Corrigidor ,  que  acabo  en  di- 
+cho Pueblo  de  S.  Luis  ^y  por  ellos 
+fué  dicho  le  permittiejje  el  dicho 
+Senor  que  ellos  fe  retirajfen  àfus 
+Pueblo s  en  paz  Jin  hazerles  da^o  ^ 
+ni  tan  poço  feguirles  ,  ni  aprifio- 
+fiar  los  5  y  afús  mugeres  ^  y  hijos 
+pues  ellos  no  querian  guerra  con 
+los  Portuguezes\  y  refpondiendo- 
+le  el  dicho  Senor  General  5  y  mas 
+Officiales  abaxo  firmados  ^  que  ellos 
+fe  hallavan  en  efie  Exercito  por  cr^ 
+den  defu  Soberano  ^  aguardando , 
+que  la  Cavallada  ,  y  Boyada  dei 
+Exercito  de  que  es  General  el  Se- 
+nor   D.  Jofeph   de  Andonaigue 
+
+
+'> 
+
+
+(82) 
+
+nn^AV-fueJfeeneftado  debolver  dfeguir 
+el  camino ,  que  por  falta  de  paftos 
+fué  obligado  a  retroceder  ,  y  qué 
+en  t entendo  orden  dei  dicho  Senor 
+General  ^  como  mandante  5  que  era 
+de  todo  5  fe  avançarian  ,  por  lo 
+que  nó  deter minavan  retirarfe  j 
+antes  fi  fortificar je  en  elpaffoen 
+que  efiaban  :  lo  que  oydo  por  los 
+dichos  Cafjiques ,  y  de  mas  índios , 
+que  prefieMtes  efiaban ,  pedieron 
+por  Dios  les  concedieffe  tiempo , 
+para  fu  recurfo  ,  y  aguar davan , 
+que  S,  MC.  mas  bien  informado 
+de  fu  miferable  efiado  ^  y  vida 
+aplicafie  fu  Real  Piedad  con  tal 
+remédio  ^  que  fervieffe  de  alivio  a 
+fu  mi  feria  ,  y  que  cafo  S.  M,  C 
+y  fu  General^  nó  oyejfen  fus  rue- 
+gos ,  y  fe  metieffe  otra  vez  en  cam- 
+pana ,  quedavan  ciertos  que  los 
+Portuguezes  los  feguian  en  cum- 
+plimiento  de  las  Re  ales  ordenes  de 
+fu  Soberano  ,  lo  que  oydo  por  el  di- 
+cho Senor  General  5  refpondió  nó 
+
+de- 
+
+
+(»3) 
+determinam  perder  nn  pajfo  ^  de^^^*P^' 
+lo  en  quefe  hallava  fu  Exercito ; 
+pêro  queriendo  tener  con  ellos  la 
+piedad  ^  que  le  rogavan ,  le  per- 
+metia  de  tregoas  el  tiempo  ,  que 
+mediaffe  hafia  que  el  Exercito  de 
+S  M.  C.  nuevamente  marchajje  a 
+la  Campana  fiendo  con  las  claufu- 
+las  feguientes  :  Que  fe  retirariaii 
+luego  los  Cafljques  con  los  Offi- 
+"ciales,  y  Soldados  afusPueblos, 
+y  el  Exercito  Portuguez  íin  hazer- 
+íes  dano,ó  hoftilidad  alguna  paíTa- 
+lia  el  Rio  pardo ,  confervandofe 
+de  una  parte  ,  y  otra  en  entera 
+páz,hafta  determinacion  de  los  dós 
+Soberanos ,  Fideliílímo ,  y  Catho- 
+lico  5  ó  bien  hafta  que  el  Exercito 
+Hefpanol  falga  á  Campina  ^  por- 
+que en  faliendo  ,  el  Exercito  Por- 
+tuguez  precifamente  ha  de  leguir 
+las  ordenes  dei  General  de  Buenos 
+Aires  ;  y  para  que  fe  nó  fucite  do- 
+da  alguna ,  fe  declara  es  la  Divi- 
+íion  interina  dei  Rio  de  Viamam 
+
+por 
+
+
+(84) 
+iium.iv.por  elGuayba  arriba  hafta  adonde 
+leentraeljacuhy,  que  es  efte  en 
+que  nos  aliamos  campados  ,  fegui- 
+cndole  hafta  íu  nafcimiento  por  el 
+braço  que  corre  de  Suduefte.  A  lo 
+que  en  efta  Divifion  de  Rios  que- 
+da a  la  parte  dei  Norte  nó  paíTará 
+ganado,  ó  índio  alguno,  y  fien- 
+do  encontrados  fe  poderá  tomar 
+€l  ganado  por  perdido  ,  y  caftigar 
+los  índios  que  fueren  bailados  ;  y 
+de  la  parte  dei  Sul  nó  paíTará  Por- 
+tuguez  5  y  íiendo  bailado  alguno 
+fera  caftigado  por  los  Gafliques  , 
+y  de  mas  Jufticias  de  dichos  Pue- 
+blos  en  la  mifma  forma,  excepto 
+los  que  fueren  mandados  con  car- 
+tas de  una,  ó  otraparte,  porque 
+eftos  feran  tratados  con  toda  fide- 
+lidad  :  y  de  como  aíE  lo  prome- 
+tieron  executar  tanto  el  dicho  Ex- 
+celleníiíFímo  Seiíor  General  por  fu 
+parte  como  los  referidos  Caífiques 
+por  la  fuyalo  firmaron*  todos ,  y 
+juraron   a  los  Santos  Evangelios 
+
+en 
+
+
+(85-) 
+cn  que  pufieron  Ais  manos  defe-Niim.iY. 
+chás  en  mano  dei  Reverendo  Pa- 
+dre Thomás  Clarque  ,  y  yó  Ma- 
+noel da  Sylva  Neves  Secretario 
+de  la  Expedicion  que  lo  efcrevi. 
+íi:  Gomes  Freire  de  Andraãa  íz: 
+i).  Martin  Jofeph  de  Echaure  {ri 
+D,  Miguel  Angelo  de  Blafco  !=: 
+Francifco  António  Cardofo  de  Me- 
+nezes e  Soufa  ir  Thomás  Luiz  Ofo- 
+rio  íz:  D.  Chrijloval  Acatú  í=: 
+Bertolomeu  Candy_  t:  Francifco 
+António  pFãbian  NaguaeW^  San- 
+tiago Findo. 
+
+
+C^  /a// {'ara.  /crôt^e  ^'^ff^^^^  ^J^^^ 
+^^^Uca,rz  <-ajp/<^^^j  ^/l*^í?w  ^^^>lM 
+
+
+7MM^^^^^ 
+
+
