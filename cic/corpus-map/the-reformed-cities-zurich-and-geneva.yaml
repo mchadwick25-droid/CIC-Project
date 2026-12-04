@@ -478,6 +478,23 @@ works:
 
     '
   source_file: calvin-zurich-pastors_consensus-tigurinus-mutual-consent-sacraments_beveridge1844.txt
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-the-brazil-mission-and-the-three-martyrs
+  work: 'Histoire des martyrs (1619 edition), Tome 2: the church in Brazil and the martyrdom
+    of Jean du Bordel, Matthieu Vermeil and Pierre Bourdon (1556-58)'
+  author: crespin
+  locus: '''Dieu recueille une eglise au pays du Bresil'' (file lines 67236-70018); the section
+    ''Iean du Bordel, Matthieu Vermeil et Pierre Bourdon'' (running head at file line 76302,
+    the section from about file line 76219 to 78129, the signed confession at 77324-77339)'
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: 'The Genevan martyrologist''s own record of the mission to Guanabara Bay and of the
+    three men Villegagnon had drowned, drawn from the anonymous account of 1561; Crespin is
+    the tradition''s own memory of it. SECOND WITNESS for exact wording (f for long s in the
+    OCR of the reprinted 1619 text): verify against the page images before quoting. Needs
+    a ruling on whether Crespin is the world''s own voice or context, as in the held tome
+    1.'
+  source_file: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt
 - row_id: crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii-3
   work: Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension),
     Tome troisieme, Livres VIII-XII
@@ -517,6 +534,21 @@ works:
 
     '
   source_file: quick_synodicon-in-gallia-reformata_1692.txt
+- row_id: gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878--histoire-du-bresil-francais-au-seizieme-siecle
+  work: Histoire du Bresil francais au seizieme siecle (1878)
+  author: gaffarel-paul
+  locus: 'the Genevan colonists (file lines 9418-11810); the execution of the three Genevans
+    (file lines 11947-12334); the appendix: Barre''s letters (from file line 15716), Villegaignon''s
+    correspondence including the letter to Calvin (file lines 16233-17304), extracts from
+    Crespin (from file line 18026)'
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A secondary study of 1878 by a French historian, valuable here for printing the documents
+    of the mission in its appendix (Villegaignon's letters, Barre's letters, Crespin's account);
+    a later reading, not a witness of 1556-58. The OCR is good; documents are quoted from
+    the primary editions where those are held.
+  source_file: gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt
 - row_id: gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881--histoire-ecclesiastique-des-eglises-vaudoises-tome-i-4
   work: Histoire ecclésiastique des Églises Vaudoises, Tome premier, the chapters on the synod
     of 1532 and the Geneva connection
@@ -1021,6 +1053,53 @@ works:
 
     '
   source_file: knox_works-v2_laing1895.txt
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880--histoire-d-un-voyage-tome-i
+  work: Histoire d'un voyage faict en la terre du Bresil, tome I (Gaffarel's edition of 1880,
+    Lery's 1580 text)
+  author: lery-jean-de
+  locus: Villegagnon's letter to Calvin in the author's preface (file lines 1311-1315 on);
+    Chapter I, the Genevan company (from file line 2079, the list of the fourteen at 2276-2281);
+    Chapter VI, Villegagnon at Fort Coligny and the Eucharist quarrel (from file line 3912);
+    Gaffarel's notes citing Crespin (file lines 8124-8400)
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: Lery's own words (the 1580 text) in a clean 1880 printing with Gaffarel's notes, which
+    point to Crespin and Thevet; the same witness as the 1578 first edition, easier to quote
+    from. Ready to quote once the line is checked against the scan.
+  source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t1-fra_gaffarel1880.txt
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880--histoire-d-un-voyage-tome-ii
+  work: Histoire d'un voyage faict en la terre du Bresil, tome II (Gaffarel's edition of 1880,
+    Lery's 1580 text)
+  author: lery-jean-de
+  locus: Chapter XXI, the five who went back to the fort (file lines 6191-6195); Chapter XXII,
+    the three drowned and the confession they left (file lines 7385-7393); the Tupi colloque
+    of Chapter XX (from file line 4948); Gaffarel's notes citing Crespin and Thevet (from
+    file line 7481)
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: 'Lery''s own words on the end of the Genevan mission: the five who turned back and
+    the three put to death, in a clean 1880 printing. Primary in its own language; ready to
+    quote once checked against the scan.'
+  source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880.txt
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578--histoire-d-un-voyage-fait-en-la-terre-du-bresil-1578
+  work: Histoire d'un voyage fait en la terre du Bresil (1578, first edition)
+  author: lery-jean-de
+  locus: Chapter I, the Genevan company and the fourteen who left Geneva (file lines 1972-2061);
+    Chapter VI, Villegagnon's welcome and religion, with the Eucharist quarrel and Calvin
+    (from file line 4230, the passage on Calvin at 4972-5102); Villegagnon's letter to Calvin
+    in the preface (from file line 599); the three drowned (file lines 19142-19154); the Tupi
+    colloque of Chapter XX (from file line 15722)
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: 'The first edition of Lery''s narrative, by one of the Genevan company of 1556 who
+    was a student of Geneva at the time; his own words on the mission to Guanabara Bay, on
+    Villegagnon''s turn against the Reformed and on the three men put to death. The OCR is
+    fair (long s read as f) and the second JCB scan was compared and not used: ready to quote
+    only after checking against the page image or the Gaffarel edition.'
+  source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-fra-tup_la-rochelle1578.txt
 - row_id: smith-thomas_collectanea-de-cyrillo-lucario-lat_1707--appendix-letters-and-papers-of-cyril-lucaris-with-ottoman-command-2
   work: 'Appendix: letters and papers of Cyril Lucaris in Latin, with an Italian ''Instruttione''
     and a ''Comandamento'' (an Ottoman command concerning the Patriarch) in Italian'
@@ -1254,6 +1333,20 @@ works:
 
     '
   source_file: synod-of-dort_articles-with-history-of-events_scott1831.txt
+- row_id: thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558--les-singularitez-de-la-france-antarctique-1558
+  work: Les Singularitez de la France Antarctique (Paris, 1558, the record's year)
+  author: thevet-andre
+  locus: Villegagnon's undertaking (file lines 883-904); the island of Colligny and the river
+    Ianaire, Villegagnon's fort (file lines 4959-4962 and 5134-5142); Villegagnon and the
+    native baptism and his order on native women (file lines 6736-6740 and 7522-7574)
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A contemporary Catholic eyewitness (Thevet, a Franciscan who was at Guanabara Bay
+    with Villegagnon), writing before the Genevan quarrel was public; the opponent's account
+    to set beside Lery. Primary in its own language; the OCR misreads the name Villegagnon,
+    so quotes are checked against the page image.
+  source_file: thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558.txt
 - row_id: ursinus_commentary-on-the-heidelberg-catechism_williard1852--ursinus-commentary-on-the-heidelberg-catechism-english
   work: Ursinus, Commentary on the Heidelberg Catechism (English)
   author: ursinus

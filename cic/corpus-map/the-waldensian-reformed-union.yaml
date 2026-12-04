@@ -96,6 +96,20 @@ works:
 
     '
   source_file: crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885.txt
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-piedmont-vaudois
+  work: 'Histoire des martyrs (1619 edition), Tome 2: the Vaudois of Piedmont, ''Touchant
+    quelques eglises des fideles en certains endroits de Piedmont'''
+  author: crespin
+  locus: the section from file line 73229 (Crespin 1564 p. 870, drawn from the Histoire des
+    persecutions et guerres faites depuis l'an 1555 contre le peuple appele Vaudois)
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: Crespin's account of the Piedmont Vaudois valleys in the years of French rule after
+    1555, the continuation of the Provencal Vaudois of the held tome 1; copied from that tome's
+    staging, with the same open question whether a Genevan martyrologist is this world's own
+    voice. SECOND WITNESS for exact wording.
+  source_file: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt
 - row_id: crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii-2
   work: Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension),
     Tome troisieme, Livres VIII-XII

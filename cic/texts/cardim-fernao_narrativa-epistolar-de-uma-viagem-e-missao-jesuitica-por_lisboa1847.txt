@@ -1,0 +1,4607 @@
+Title: Narrativa epistolar de uma viagem e missão jesuitica pela Bahia, Ilheos, Porto Seguro, Pernambuco, Espirito Santo, Rio de Janeiro, S. Vicente (S. Paulo), etc., desde o anno de 1583 ao de 1590, indo por visitador o P. Christovam de Gouvea, escripta em duas cartas ao P. Provincial em Portugal (title page, host lines 13-49; the OCR garbles the years as '! 3ÍIS' and 'liíGO', and the record's title gives 1583 to 1590)
+Creator: Fernão Cardim, S.J., 'Ministro do collegio d'Evora' (title page, host lines 38-41; the record gives 'Cardim, Fernão (1549?-1625)'). The Prologue of the editor (host lines 52-95) is unsigned and the editor is not named in the OCR; the lead's attribution of this edition to Varnhagen cannot be read in this host text or in the record.
+Publisher: Lisbon: Imprensa Nacional (title page, host lines 45-49; the record gives 'Impr. nacional (Lisboa)')
+Publication Date: 1847 (the record's date; the year is not legible on the title page in the OCR, host lines 45-50)
+Rights: Public Domain (pd-us-by-date: published 1847, the record's year). The archive.org record gives rights 'domaine public' and licenceurl http://creativecommons.org/publicdomain/mark/1.0/. The last 80 lines (OCR of a manuscript facsimile) and a grep for copyright, reproduction, microfilm and library wording found no notice, and the grep for years 1931-2029 found none.
+Language: por
+Source: archive.org item DELTA53966FA (Bibliothèque Sainte-Geneviève, shelfmark 'DELTA 53966 FA', Fonds Ferdinand Denis; uploaded by the library's digitisation team), file BSG_DELTA53966FA_djvu.txt, at https://archive.org/download/DELTA53966FA/BSG_DELTA53966FA_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 6); the byte count of the downloaded file (142,140) equals the size archive.org lists for that file.
+Provenance note: The item's own djvu.txt is reproduced after this header with nothing removed: the file carries no host preamble or usage notice. Host traces left in place: a stray scan line '5396:6' near the head (host line 2) and, from about host line 4395 to the end (host line 4595), OCR noise of handwritten pages (the record notes manuscript notes by Ferdinand Denis at the end of the volume). A host line number plus 12 gives this file's line number; for example the title (host line 13, file line 25), the first letter (host line 216, file line 228) and the second (host line 3950, file line 3962). Rights basis: public domain by date; the record gives 1847.
+Content note: Title page (host lines 13-49); 'Prologo do editor' (host lines 52-95); errata (host line 99); the first letter 'Ao P. e Provincial em Portugal' (host lines 216-3944), the voyage from Lisbon and the visitation by Gouvea and Cardim of the Jesuit colleges and the aldeias of the Indians in Bahia, Ilheos, Porto Seguro, Pernambuco, Espirito Santo, Rio de Janeiro and S. Vicente, signed from the college of Bahia in October of a year the OCR reads as '8ã' (host line 3947); a second letter, headed 'Prosegue' (the OCR reads 'PRGSEGXJE', host line 3949; the letter host lines 3950-4365), signed 'Bahia a 1 de Maio de 90'; the editor's 'Notas, advertencia accidental' (host lines 4373-4390), saying the notes were not written because the editor had to leave the capital. The aldeias of the Indians are described in many places (for example host lines 260, 734, 1053). OCR fair, in two-column lines hyphenated at line ends; names and years carry slips, so quotations need the page image.
+
+______________________________________________________________________
+
+
+5396:6 
+
+
+
+
+
+
+«V 
+
+
+
+NARRATIVA EPISTOLAR 
+
+
+
+DE 
+
+
+
+UMA VIAGEM E MISSÃO JESUÍTICA 
+
+PEl.A BUIU, ILHEOS, PORTO SEGURO, PERNAMBUCO, 
+ESPIRITO SANTO, RIO DE JANEIRO, 
+
+S* VICENTE, (S* PAULO), ETC* DESDE O ANNO DE ! 3ÍIS 
+AO DE liíGO, INDO POR VISITA DOR 
+O v. CHRISTOVAM OE GOUVEA 
+
+
+
+Cserípta em duas Cartas ao P. Proviu oi o ( em Portugal 
+
+PtLG 
+
+
+
+
+P. FERNÃO CARDIM 
+
+MINISTRO DO COI-LROIO U 
+
+
+
+LISBOA 
+
+
+
+NA IsmUiXSA NATIONAL. 
+
+
+
+PBOLOGO DO EDITOR. 
+
+
+
+1 lio trataremos de fazer a apo- 
+logia do escripto que offerecemos 
+ao publico, pois seria ella suspeita 
+sendo do Editor. 
+
+O leitor se comprazerá de certo 
+com as narrações animadas de Fer- 
+não Cardim, o terá por cilas uma 
+idéa clara que preciosidade já era 
+o Brazil, quando Filippe 2. o en- 
+castoou na sua Coroa. 
+
+
+
+Nesta parte o proprio contem- 
+porâneo Gabriel Soares de Sousa, 
+que escreveu muito mais extensa- 
+mente póde supprir bem as infor- 
+mações que Fernãó Cardim dá to- 
+das como testemunha de vista, ao 
+descrever com tanta arte os encan- 
+tos virgens de que seus olhos se 
+regalavam. 
+
+Parece-nos que Cardim era ho- 
+mem feito para viajar: devia ser 
+um bom missionário. Não é desses, 
+que estão sempre com saudades de 
+um quintal inho que não torna a 
+ver, de um bom prato que já não 
+prova! Deixando a terra em que 
+vivera até ali, deixou nella todas as 
+prevenções, e sabe apreciar a muita 
+hospitalidade, que dos indígenas e 
+colonos do hSrazil recebe. 
+
+De hoje em diante esperamos 
+não deixará de ser contado no nu- 
+mero dos cscriptores portuguezes. 
+
+
+
+ERRATAS. 
+
+
+
+Pag* 
+
+5 
+
+
+JJn. 
+
+18 
+
+
+Sr. 
+
+
+Irmão 
+
+
+8 
+
+
+ÍG 
+
+
+gnadamías 
+
+
+qmtdamieínj 
+
+
+14 
+
+
+1 
+
+
+e padres 
+
+
+se, padres 
+
+
+15 
+
+
+11 
+
+
+e meninos 
+
+
+se. meninos 
+
+
+21 
+
+
+14 
+
+
+apartados 
+
+
+apertados 
+
+
+s:s 
+
+
+n 
+
+
+quem 
+
+
+quando 
+
+
+32 
+
+
+16 
+
+
+ferve 
+
+
+ve 
+
+
+73 
+
+
+12 
+
+
+dez 
+
+
+50 
+
+
+GO 
+
+
+1G 
+
+
+Capita 
+
+
+Capitania 
+
+
+
+Ao P. e Provincial em Portugal. 
+
+
+
+J^este com o favor divino darei conta 
+a Vossa Reverendíssima da nossa viagem 
+e missão a esta província do Brazil , e 
+determino contar todo o principal que 
+nos tem succedido, não sómente na via- 
+gem , mas também em todo o tempo da 
+visita , para que Vossa Reverendíssima 
+tenha maior conhecimento das cousas 
+desta província , e para maior consola- 
+ção minha , porque em tudo desejo de 
+communicar-me com Vossa Reverendís- 
+sima e mais padres e irmãos desta pro- 
+vinda. 
+
+Recebendo o padre Christovão de 
+Gouvea patente de nosso padre geral, 
+Glaudio Aquaviva, para visitar esta pro- 
+
+
+
+vincia lhe foi dado por companheiro o pa- 
+dre Ferqâo Cardhn, ministro do collegio 
+d’Evora, e o irmão Barnabé Te] Io : jun tos 
+etn Lisboa no principio de Outnbrp de 'm 
+residimos ahi cinco mezes pela detenha 
+que fez o Sr. governador Manuel Telles 
+Barreto: em todo este tempo se apare- 
+lhava maialotagem e se negociaram mui- 
+tas cousas , ás quaes tinha ido o padre 
+Rodrigo de Freitas. O padre visitador 
+tratou por vezes com alguns prelados e 
+letrados casos de muita importância, so- 
+bre os cativeiros, baptismos e casamen- 
+tos dos Índios e escravos de Guiné, de 
+cujas resoluções se seguiu grande fructo 
+e augmento da christandade depois que 
+chegámos ao Brazii. Também fallou al- 
+gumas vezes com El Rei, o qual corn mui- 
+ta liberalidade lhe fez esmola de quinhen- 
+tos cruzados para os padres que residem 
+nas aldeas dos índios, e deu uma provi- 
+são para se darem Ornamentos a todas 
+as igrejas que os nossos tem nesta pro- 
+víncia, para frontaes e vestimentas de 
+damasco com o mais aparelho para os 
+altares, o que tudo importaria passante 
+de dous mil cruzados, e por sua grande 
+benignidade e zelo que tem da christan- 
+
+
+
+
+dade e protecção da Companhia, deu ao 
+padre cartas em seu favor e dos índios 
+para todas ascapitaes ecaraaras das ci- 
+dades e villas, encomendando-lhes muito 
+o padre e o augmento de nossa sancta 
+fé e que com elle tratassem particular- 
+mente todas as cousas pertencentes não 
+somente ao serviço de Deus, mas lam- 
+bem ao governo da terra e conservação 
+deste seu estado. 
+
+Chegado o tempo da partida nos 
+embarcámos com o Sr. governador na 
+náo Chagas S. Francisco, em companhia 
+de uma grande frota. Viemos bem aco- 
+modados em uma camera grande ebem 
+providos do necessário. Aos 5 de Mar- 
+ço de 83 levámos an chora , e com bom 
+tempo, em 9 dias arribámos á ilha da 
+Madeiro, onde fomos recebidos do padre 
+Rodrigues, Reitor, e dos mais padres e 
+irmãos, com grande alegria e caridade. 
+O governador saindo em terra , se aga- 
+salhou em o collegio e foi bem; servido, 
+etc. O padre visitou aquelle collegio co- 
+mo V, Rev. a tinha ordenado, declarou- 
+ibe as regras novas, e com práticas e 
+colloquios familiares ficaram todos mui 
+consolados: foi por vezes visitado do Sr. 
+
+
+
+— 4. — 
+
+
+
+Bispo 0 mais principaes da terra. Pas- 
+sados dez dias nos fizemos á velia aos 
+í24 de Março , vespera de N. Senhora 
+da Annunciação, e com tal guia eestrel- 
+la domar cursando as brizas, que são os 
+Nordestes geraes daquelia paragem, nem 
+tomando o Cabo Verde, em breve nos 
+achámos em 4 gráus da equinocial , 
+aonde por cinco ou seis dias tivemos gran- 
+des calmarias , trovoadas , e chuveiros 
+tão excessivos e medonhos, e tão fortes 
+ventos, que era cousa d’espanto, e no 
+meiodia ficavamos n’uma noite mui es- 
+cura. Neste tempo (pelas grandes cal- 
+mas, faltas de bons mantimentos, eabun- 
+dancia de pescado que se tomava e. co- 
+mia, por não ser nrnito sadio) adoeceram 
+muitos d’ umas febres tão coléricas e 
+agudas que em breve tempo os punham 
+em perigo manifesto de vida. Eram es- 
+tes doentes de nós ajudados em suas ne- 
+cessidades, os quaes com confissões, prá- 
+ticas, lição das vidas de sanctos, e ani- 
+mados de dia, e de noite, e no tempo- 
+ral ajudados corn medecinas, e outros 
+mimos de doentes, conforme as suas ne- 
+cessidades, e nossa pobreza e' possibili- 
+dade ; com elies houve não pequena ma- 
+
+
+
+teria de merecimento , e não pequena 
+consolação , porque com as diligencias 
+que se lhe faziam, foi Nosso Senhor ser- 
+vido que só um morresse , excepto ou- 
+tro que caiu ao mar , sem ihe podermos 
+
+ser bons. , . 
+
+Os nossos lambem participaram 
+desta visitação das mãos de Deus, o pri- 
+meiro que caiu foi o padre visjtador , 
+das mesmas febres lao agudas , e Tijas, 
+que nos parecia que não escapava da- 
+quella, foi sangrado tres vezes, enxa- 
+ropado , e purgado, provido de todas as 
+gallinhas, alcaparras, perrexil, chicórias, 
+e aifaces verdes , e cousas doces , e ou- 
+tros mimos necessários, que parecia es- 
+tarmos em ocollegio de Coimbra; e tu- 
+do se deve á caridade do Sr. Sebastião 
+Gonçalves , que com grande amor mais 
+que de pai , e mãi , provê a todos que 
+se embarcam para estas parles ; o segun- 
+do foi o padre Rodrigo de Freitas, que 
+adoecendo das mesmas febres chegou 
+a grande fraqueza, da qual com Ires 
+sangrias, e uma purga se convaleceu : 
+os mais companheiros tivemos saude, 
+nem nos pesou para os curar, e servir : 
+fracas ao Senhor, com tudo. Todo o tem- 
+
+
+
+— ti- 
+
+
+
+po de viagem exercitámos nossos miste- 
+res com osdànáu, confessando, prégan- 
+do, pondo em paz os discordes, impedin- 
+do juramentos e outras ofFensas de Deus, 
+que ern simdliantes viagens, se come- 
+tem todos os dias, á noite havia ladai- 
+nhas e míserere em canto d’orgao , a 
+inençáo da gloriosa RessureicSo se cele- 
+brou com muitos foguetes, arvores, e 
+rodas do fogo , disparando algumas pe- 
+ças (Partilharia, depois houve procissüo 
+pela náu, e prégaçao; O governador, com 
+todos os seus, trataram sempre o padre 
+com grande respeito e reverencia, al- 
+gumas vezes o convidava ajãhiar; oque 
+o padre vísitador llie aceitou algumas 
+vezes: toda a viagem se confessou co- 
+migo, e algumas vezes na Bahia ; mas 
+como chegaram os frades Bentos , logo 
+se confessou com elles- 
+
+Passada a equinocial entraram os 
+ventosgeraes, com que arribámos á Bahia 
+de todos os Sane tos , a 9 de Ma*rço de 
+33, gastámos na viagem com os dez d í as 
+de detença na ilha da Madeira 60 dias : 
+os padres visitadór, e Rodrigo de Frei- 
+tas, dons ou íres díaS antes da chegada, 
+tornaram a recair gr a emento, e tanto 
+
+
+
+— 7 — 
+
+
+
+que demos fundo veio á náu , o padre 
+Gregorio Serriio, Reitor, e outros padres: 
+saimos logo em terra na praia ; á porta 
+da nossa cerca* nos esperavam quasi os 
+mais padres e irmãos, que nos levaram 
+ao collegio com grande alvoroço, e con- 
+tentamento : estava um cubículo enra^ 
+ni ado e bem concertado , para o padre 
+visitador, no qual foi curado com gran- 
+de caridade, não faltando medico, e mui- 
+tos e diligentes enfermeiros , e os mais 
+mimos de todas as conservas , e cousas 
+necessários para sua síliídd, e com suar 
+cada dia tres ou quatro camizas nunca 
+faltavam. Dahi a tres ou quatro dias , 
+adoeceu o irmão Barnabé Tello , esteve 
+muito ao cabo, foi sangrado sete vezes* 
+e purgado; tinha grande fastio, e com 
+vinho se llie foi ; e pela bondade de Deus, 
+e diligencia grande, que com elles se 
+teve , todos recuperaram a saude dese- 
+jada, e a Deus com orações de todos pe- 
+dida. 
+
+Convalecido o padre, começou vi- 
+sitar o Collegio, lendo-se primeiro a pa- 
+tente na primeira prática; nella, e em 
+outras muitas que fez, emais colloquiòs 
+familiares, consolou muito a todos. Ou- 
+
+
+
+— 8 
+
+
+
+viu as confissões geraes , renovaram-se 
+os votos com devoção, e alegria; distri- 
+buiu a todos muitas relíquias, Agnus Dei, 
+relicários, imagens, e contas bentas, 
+deram-se a todos regras novas, e se pu- 
+zeram em execução as que ainda anão 
+tinham, com que todos ficaram em maior 
+luz, renovando-se no espirito de nosso, 
+instituto. Era matéria de grande conso- 
+lação , ver a alegria com que lodos de- 
+claravam suas consciências ao padre, o 
+fervor das penitencias, com outros exer- 
+cicios de virtude, e humildade. 
+
+Quando o padre visitou as classes , 
+foi recebido dos estudantes, com gran- 
+de alegria e festa ; estava todo o pateo 
+enramado, as classes bem armadas com 
+guadamias , painéis e varias sedas. O 
+padre Manuel de Barros, lente do cur- 
+so, teve uma eloquente oração, eos es- 
+tudantes duas em prosa, o verso : recila- 
+ram-se alguns epigramas, houve boa mu- 
+sica de vozes, cravo, e descantes: o pa- 
+dre visilador lhes mandou dar a todos 
+Agnus Dei, reliquias , e contas bentas, 
+de que ficaram agradecidos : dahi adous 
+ou tres dias, vindo o Sr. governador a 
+casa, os estudantes o receberam com a 
+
+
+
+— 9 — 
+
+
+
+mesma festa, recitando-lhe mmtos epi- 
+gramas ; o padre Manuel de Barros lhe 
+teve uma oração cheia de muitos louvo- 
+res, onde entraram lodos os troncos, e 
+avoengos dos IVÍonizcs, comas mais nia 
+ravilhas que tem feito na índia, de que 
+ficou muito satisfeito. - 
+
+Trouxe o padre uma cabeça das on- 
+ze mil virgens, com outras relíquias en- 
+gastadas em um meio corpo de prata , 
+peça rica ebem acabada : a cidade e os 
+estudantes lhe fizeram um grave e ale- 
+gre recebimento : trouxeram as sanctas 
+relíquias da Sé ao Collegio em procis- 
+são solemne, com fraulas, boa musica 
+ds vozes , e danças : a sé, íjue era um 
+estudante ri ca mente vestido, lhe fez unia 
+falia do contentamento, que tivera com 
+sua vinda; a cidade lhe entregou as cha- 
+ves ; as outras duas virgens, cujas ca- 
+beças já ca tinham, a receberam apor- 
+ia de nossa igreja, alguns anjos as acom- 
+panharam , porque tudo foi a modo de 
+dialogo; toda a festa causou grande ale- 
+gria no povo, que concorreu quasi lodo. 
+
+A Bahia é cidade, d’ El Rei, ea cor- 
+te do Brasil , nella residem os Sr. s bis- 
+po, governador, ouvidor geral, com ou- 
+
+
+
+tros officiaes, e justiças de Sua Mages- 
+tade : d is (a dá equinocial treze graus: 
+nao está muito» bem situada, mas por 
+ser sobre o mar é de vista aprazível 
+para a terra, e para o mar : a barra tem 
+quasi tres legoas de boca, e uma enseada 
+com algumas ilhas peio meio, que terá 
+em circuito quasi 40 léguas, ó terra far- 
+ta de mantimentos, carnes de vacca, 
+porco, galinlias, ovelhas, e outras cria- 
+qÕes ; tem engenhos , ntílles se faz o 
+melhor assticar de toda a casta, tem mui- 
+tas madeiras de páus de cheiro , de va- 
+rias cores, de grandes preços ; terá a ci- 
+dade com seu termo passante de tres mil 
+visinbos portuguezes , oito mil indios 
+christaos, e tres ou quatro mil escravos 
+de Guiné; tem seu cabido de conegos, 
+vigário geral provisor, etc. com dez ou 
+doze freguezias por fóra , ndo fallando 
+em muitas igrejas, e capellas que al- 
+guns senhores ricos tem em suas fazen- 
+das. 
+
+Os padres tem aqui collegio novo 
+quasi acabado, é uma quadra formosa 
+com boa eapella, livraria, e alguns tres 
+cubículos , os mais deli es tem as jahel- 
+las para o mar; o edifício é todo de pe- 
+
+
+
+— 11 — 
+
+
+
+dra., c cal d’oSlra , que é tão boa como 
+a de pedra de Portugal ■ os cubículos são 
+grandes, os portaes de pedra, as porias 
+iPangelim forradas de cedro; das janel- 
+las descobrimos grande parte daBíihia, 
+e vemos os cardumes dos peixes e ba- 
+leas andar saltando rdagoa, os navios 
+estarem tão perto quequasi ficam á fal- 
+ia ; a igreja é capaz , bem cheia de ri- 
+cos ornamentos de damasco branco e ro- 
+xo, veludo verde e carmesim, todos com 
+lelad^oiiro, tem uma-èruz o Üiuribuló de 
+prata, u m a bo a c us t od i a p a r a ase n d oe n - 
+ças, muitos edevotos painéis das divin- 
+dados e todos os Apostolos : lodosos tres 
+altares tem dóceis, com Suas cortinas 
+de tafetá crainesim , tem uma cruz de 
+prata dourada, de maravilhosa obra, 
+com sancto lenho, tres cabeças das onze 
+inil virgens, com outras murtas e gran- 
+des reliquias desanctos, euma imagem 
+de Nossa Senhora de S. Lucas mui for- 
+mosa e devota. 
+
+A cerca é mui grande, bate ornar 
+nella, por dentro se vãò os padres em- 
+barcar , tem uma fonte perenne de bua 
+agua com seu tanque, aonde se vão re- 
+crear; está cheia de arvores d’esjiinho, 
+
+
+
+— 12 — 
+
+
+
+parreiras de Portugal , as quaes se as 
+podam a seus tempos, todo o anno estão 
+verdes , com uvas , ou maduras ou em 
+agraço , a terra tem muitas fructas; 
+ananazes , pacobas , e todo o anuo ha 
+fructas no refeitório; o ananaz é fructa 
+real , dá-se em umas como pencas de 
+cardos ou folhas d’erva babosa , são da 
+feição e tamanho de pinhas, todos cheios 
+de olhos, e os quaes dão umas formosís- 
+simas flores de varias cores; são de bom 
+gosto, cheiram bem, para dor de pedra 
+sãosaluliferos : delies fazem os indios vi- 
+nho, e tem outras boas comodidades : a 
+maior parte do anno os ha: tem alguns 
+coqueiros, e uma arvore que chamam 
+cuhieíra que não dá mais que cabaças, 
+é fresca e muito para ver: legumes não 
+faltam da terra, e de Portugal ; bringel- 
+las, alfaces, couves, abobaras, rabãos , 
+e outros legumes, e hortaliça: fora de 
+casa tão longe como Vi 11a- Franca de 
+Coimbra tem um tanque mui fermoso , 
+em que andará um bom navio, anda cheio 
+de peixes: junto a elle ha muitos bos- 
+ques de arvoredos mui frescos, alli se vão 
+recrear os asuetos, e no tanque entram 
+algumas ribeiras d’agoa em grande quan- 
+tidade. 
+
+
+
+O Collegio tem tres mil cruzados 
+de renda, e algumas terras adonde fa- 
+zem os mantimentos ; residem nelle de 
+ordinário sessenta; sustentam-se bem dos 
+mantimentos, carnes e pescados da ter- 
+ra, nunca falta um copinho de vinho de 
+Portugal, sem o qual se nao sustenta 
+bem a natureza por a terra ser deleixa- 
+da , e os mantimentos fracos; vestem e 
+calçam como em Portugal , estão bem 
+empregados a uma lição de tbeologia , 
+outra de casos , um curso d’artes , duas 
+classes de humanidade , escola de lêr e 
+escrever, confissão, e prégar em nossa 
+igreja , sé , &c. outros empregam-se na 
+conversão dos indios, e todos procuram a 
+perfeição com grande cuidado, e serve- 
+se Nosso Senhor muito deste collegio 
+ao que será honra c gloria. 
+
+Depois da renovação dos votos, quiz 
+o padre vêr as aldêas dos indios breve- 
+mente para ter alguma noticia delias: 
+partimos para a aldêa do Espirito Sanc- 
+to, sete léguas da Bahia, com alguns 
+trinta indios, que com seus arcos e fre- 
+chas vieram para acompanhar o padre; 
+e revezados dedous em dous o levaram 
+n’uma rede, os mais companheiros ia- 
+
+
+
+mos a cavai lo, os lapyaras e padres mo- 
+radores iam a pé com suas abas na cin- 
+ta , descalços como de ordinário costu- 
+ma m : aquella noite nos agasalhou um 
+homem rico , honrado , devoto da Com- 
+panhia , em uma sua fazenda, com to- 
+das as aves, c caças, e outras muitas 
+iguarias, que nos ajudaram passar aquel- 
+Je dia muitos rios caudaes ; um delles 
+passaram os indios o padre na rede pon- 
+do-a sobre as cabeças, porque lhe dava a, 
+agua quasi pelo pescoço, os mais o pas- 
+saram .a cavallo com bem de trabalho; 
+passado este , chegamos ao grande rio 
+Joanes; este passámos em uma janga- 
+da de páus levíssimos, o padre visitador 
+ía na jangada sobre umasella, por se 
+náo molhar, o os indios a nado levaram 
+a jangada. Chegando o padre a terra , 
+começaram os flautistas tocar suas lVau- 
+tas com muita festa, o que também fi- 
+zeram em quanto jantámos debaixo de 
+um arvoredo de aroeiras mui altas. Os 
+meninos Índios, escondidos em um fres- 
+co bosque, cantaram varias cantigas de- 
+votas em quanto comemos , que causa- 
+ram devoção, no meio daquelles matos, 
+principalmente uma pastoril feita dono* 
+
+
+
+vo, para o recebimento do padre vis í- 
+tador, seu novo pastor : chegámos á al- 
+dêa á tarde; antes delia um bom quar- 
+to de legua , começaram as festas que 
+os indios tinham aparelhadas , as quaes 
+iizeram em uma rua de altíssimos e fres- 
+cos arvoredos, dos quaes saíam uns can- 
+tando e tangendo a seu modo , outros 
+em ciladas saíam com grande grita, ou- 
+tros que nos atroavam , e faziam estre- 
+mecer : os cu num is e meninos com muitos 
+molhos d e f re ch as le v a n í ad as para ci m a , 
+faziam seu motim de guerra , e davam 
+sua grita, e pintados de varias cores, nu- 
+sinhos, vinham com ás mãos levantadas 
+receber a benção do padre, dizendo em 
+portuguez, «-louvado seja Jesus Chrisfco;á 
+outros saíram com uma dança d’escudos 
+á tportUgueza, fazendo muitos trocados 
+e dançando ao som da viola , pandeiro, 
+e tamboril, e frauta, e j une ta mente re- 
+presentavam um breve dialogo, cantan- 
+do algumas cantigas patrias ; tudo cau- 
+sava devoção debaixo de taes bosques , 
+em terras estranhas, e muito mais por 
+não se esperarem taes festas de gente 
+tão barbara, nem faltou um Anhangá, sc- 
+diabo, que saiu de um mato, este era o 
+
+
+
+— 16 — 
+
+
+
+incito Ámbrosio Rodrigues , que a Lis- 
+boa foi com o padre Rodrigo de Faria j 
+a esta figura fazem os Índios nrnita fes- 
+ta por causa da sua formosura, gatima- 
+nhos, e tregeitos que faz; em todas as suas 
+festas mettem algum diabo, paraserdel- 
+les bem celebrada, Estas festas acaba- 
+das , os indios Murubixaba, se. princi- 
+paes, deram o Ereiupe ao padre que quer 
+dizer vieste? e beijando-lhe a mão, rece- 
+biam a benção : as m ulheres núas (cou- 
+sa para nós mui nova) com as mãos le- 
+vantadas ao Ceo , lambem davam seu 
+Ereiupe, dizendo em portuguez, * louva- 
+do seja Jesus Ghristo, » assim de toda a 
+aldêa fomos levados em procissão á igre- 
+ja com danças e boa musica de frauta, 
+com Te Deum laudamus : feita oração 
+lhes mandou o padre fazer uma falia na 
+lingua , de que ficaram muito consola- 
+dos e satisfeitos : aquella noite os indios 
+principaes , grandes línguas , pregaram 
+da vinda do padre a seu modo, que é da 
+maneira seguinte : começam aprégarna 
+rede por espaço de meia hora, depois se 
+alevantam , e correm toda a aldêa pé 
+ante pé rnui devagar, e o prégar tam- 
+bém é pausado, frei ma tico, e vagaroso, 
+
+
+
+repetem muitas vezes as palavras por 
+gravidade, contam nestas pregações to- 
+dos os trabalhos, tempestades, perigos 
+de morte que o padre padeceria, vindo 
+de tào longe para os visitar, e consolar, 
+e juncí amente os inciíao a louvar a Deos 
+pela mercê recebida, eque tragam seus 
+presentes ao padre, em agradecimento. 
+Era para os ver vir com suas cousas, sc. 
+patos, gallinhas, leitões, beijús com algu- 
+mas raizes, e legumes da terra : quando 
+dão estas cousas comumente, não dizem 
+nada, mas bota n do-as aos pés do padre 
+se tornam logo ; foi o padre delles visi- 
+tado muitas vezes, agradecendo-lhe a 
+caridade. O padre lhe dava das cousas 
+de Portugal, como facas, tezouras, pen- 
+tes, fitas, gualteiras, Agnus Dei em 
+no min as de seda; mas o com que mais 
+folgavam , era com uma vez de saguí- 
+eté. sc. vinho de Portugal. Ao dia se- 
+guinte da visitação de sancta Isabel , 
+precedendo as confissões geraes, renova- 
+ram os padres e irmãos das aldêas seus 
+votos, para que estavam todos alli jun- 
+tos, eo padre visitador disse missa can- 
+tada com diácono,- e subdiacono, pffi- 
+ciada cm canto tPorgao pelos indios , 
+
+
+
+com suas fraulas. Dnlli fomos á aldêa de 
+S. João, duas léguas desta, onde houve 
+semelhantes recebimentos e festas, com 
+muita consolação dos índios, e nossa. 
+
+E’ cousa de grande alegria ver os 
+muitos rios caudaes , e frescos bosques 
+de altissimos arvoredos, que sempre es^ 
+tao verdes, e cheios de fermosissimcs pás- 
+saros, que éin sua musica não dão mui- 
+ta aventagem aos canarios , rouxinoes, 
+e pintasilgos de Portugal , antes lha le- 
+vam na variedade e formosura de suas 
+pennas ; osindios caminhavam muito por 
+terra, levando o padre sempre de galope 
+passando muitos rios e atolleiros , e tão 
+depressa , que os de cavallo os não po- 
+díamos alcançar : nunca entre elles ha 
+desavença nem peleja sobre quem levou 
+mais tempo ou menos , etc. mas em tu- 
+do são muito amigos e conformes; outra 
+cousa me espantou não pouco, e foi , 
+que saímos de caza algumas quarenta 
+pessoas, sem cousa alguma de comer, 
+nem dinheiro ; porém onde quer que che- 
+gavamos, a qualquer hora, éramos aga- 
+salhados toda a gente de todo o neces- 
+sário de comer , carnes, pescados, ma- 
+riscos, com tanta abundancia, que não 
+
+
+
+fazia falta a ribeira cie Lisboa, nem fal- 
+tavam camas, porque as redes, que ser- 
+vem de cama, levavamos sempre com- 
+nosco , e este é cá o modo de peregri- 
+nar , sine pena, mas Nosso Senhor a to- 
+dos sustenta nestes desertos com abun- 
+dancia. 
+
+Passados tres mezes de visita depois 
+da nossa chegada aos 18 d’ Agosto par- 
+timos para Pernambuco: sc. o padre visi- 
+tador, padre provincial, padre Rodrigo de 
+Freitas, os irmãos Francisco Dias, e Bar- 
+nabé Tello e outros Padres e irmãos; e 
+logo ao dia seguinte com vento contrá- 
+rio , por mais não podermos, arribámos 
+á Bahia, tornando a partir o dia seguin- 
+te com o mesmo vento contrário , lançá- 
+mos a n chora em a barra do Carpamú, 
+terras docollegiodaBahia (que delia dis- 
+ta 18 léguas): aqui estivemos oito dias 
+esperando tempo , vendo aquellas ter- 
+ras. O Camamu sãodoze léguas de ter- 
+ra , por costa, e seis em quadra, pa- 
+ra o sertão : tem uma barra de tres lé- 
+guas de boca, com uma bahia e formo- 
+sa enseada, que terá passante de quin- 
+ze léguas, em roda e circuito : toda el- 
+lat está cheia de ilhotes mui aprazíveis, 
+
+2 « 
+
+
+
+cheios de muitos papagaios: dentro nel- 
+la entram tres rios eaudaes tamanhos, 
+ou maiores que o Mondego de Coim- 
+bra, afora outras muitas ribeiras aonde 
+ha agoas para oito engenhos copeiros, 
+e podem-se fazer outros rasteiros, e' tra- 
+piches. A.s terras sao muito boas; estão 
+por cultivar, por serem infestadas dos 
+■Guaimurés, gentio silvestre, tão barba- 
+ro que vivem como brutos animaes 
+nos matos, sem povoação, nem casas: 
+a enseada traz muitos peixes bons : os 
+lagostins, ostras, e mariscos não tem 
+conta: se estas terras fossem povoadas 
+bem poderiam sustentar lodos os colle- 
+gios desta provincia , e ainda fazer al- 
+gumas caridades maxioié de assucar a 
+esta provincia; mas como agora está, 
+rende pouco ou nada. O governador 
+Memde Sá fez doação destas terras ao 
+collegio da Bahia. 
+
+Do Gamam u tornámos a tentar a 
+viagem, e não podendo, arribámos á ca- 
+pital dos Ilhéus, donde temos casa, a 
+qual o padre visitpu por espaço de oito 
+dias que esperámos tempo: da visita fi- 
+carão os nossos mui consolados e ani- 
+mados. Os portuguezes maiores visitá- 
+
+
+
+ram por vezes o padre, com muitas mos- 
+tras de amor, e fazendo. os bastimentos 
+para a viagem, com galinhas, patos, e 
+farinhas e outras cousas, conforme a sua 
+caridade e possibilidade. 
+
+Os Ilhéus dista da Bahia 30 léguas : 
+he capitania do senhorio, sc. de Francis- 
+co Giraldes : é.villa intitulada dei?. Jor- 
+ge ; terá 50 vjsinhos com seu vigário: 
+tem tres engenhos de assucar : he terra 
+abastada de mantimentos, criações de 
+vaccas , porcos, galinhas, e algodões: 
+não tem aldèas dc indios, estão muito 
+apartados dos Guaimurés , e com elles 
+em continua guerra : mio se estendem 
+pelo sertão adentro mais de meia até 
+uma legua , e pela costa, de cada par- 
+le , duas ou tres léguas. 
+
+Os nossos tem aqui casa, onde re- 
+sidem de ordinário seis : tem quatro cu- 
+bículos de sobrado bem accomodados , 
+igreja, e oflicinas: está situada em lo- 
+g-ar alto sobre o mar : tem sua cerca apra- 
+sivel, com coqueiros, laranjeiras, e ou- 
+tras arvores de espinho efmctas da ter- 
+ra: as arvores de espinho são .nesta íí r- 
+ra tantas que os matos estão cheios de 
+laranjeiras e limoeiros de toda a sorte , 
+
+
+
+e por mais que cortam nSo ha deeinoa- 
+
+los. 
+
+Acabada a visita dos Ilhéus, tor- 
+námos a partir aos ãl de setembro, dia 
+do glorioso apostolo S. Matheus : ao dia 
+seguinte nos deitou o tempo em Porto 
+Seguro. E ainda que eram arribadas, tu- 
+do caía cm proveito, porque visitava o 
+padre de caminho estas casas, e o tem- 
+po contrário dava Jogar para tudo : fo- 
+mos recebidos de um innáo com muita 
+caridade ; porque os outros Ires esta- 
+vam na aldêa de S. Matheus com o Sr. 
+Administrador, que tinham ido á fes- 
+ta. Partimos logo para a mesma aldêa 
+visitar aquelles índios: passámos nmrio 
+caudal mui fermoso e grande: caminhá- 
+mos uma Iegoa a pé, em romaria a uma 
+nossa Senhora da Ajuda, queaníigamen- 
+te fundou um padre nosso; e a mesma 
+igreja foi da companhia: e cavando jun- 
+to delia o padre Vicente Rodrigues ir- 
+mão do padre Jorge Rijo — que é um 
+sancto velho, que dos primeiros que vie- 
+ram com o padre Manuel da Nobrega, 
+ellesóé vivo — cavando como digo, jun- 
+to da igreja, arrebentou uma fonte tPa- 
+gua , que sáe debaixo do altar da Se- 
+
+
+
+
+nhqra, c faz muitos milagres, ainda ago- 
+ra: tem um retábulo da Annuaciaçâ® 
+de maravilhosa pintura, e devotíssima : 
+o padre que edilicou a casa que lie um 
+velho de setenta annos , vai lá todos os 
+sabbados a pé dizer missa , e pregar a 
+quasi toda agente da villa, que alli cos- 
+tuma ir os sabbados em romaria, e pa- 
+ra sua consolação lhe deu o padre licen- 
+ça que se enterrasse naquella igreja 
+quem fallecesse ; e bem creio que reco- 
+lherá a Virgem um tal devoto e receberá 
+sua alma no Ceo, pois a tem tão bem ser- 
+vido. Chegámos á aldêa, que dista cin- 
+co leguas da villa, por caminho de uma 
+alegre praia : foi o padre recebido dos 
+índios com uma dança mui graciosa de 
+meninos todos empennados, com seus 
+diademas na cabeça , e outros atavios 
+das mesmas pennas, que os fazia mui- 
+to lustrosos, e faziam suas mudanças, 
+e invenções mui graciosas: d’alli torná- 
+mos á villa, e vindo encalmados por uma 
+praia, eis que desce de um alto monte 
+uma Índia vestida como elias costumam, 
+com uma porcelana da índia , cheia dc 
+queijadinhas d’assucar, com um gran- 
+de púcaro d’agua fria ; dizendo que 
+
+
+
+aqui 11o mandava seu serrhor ao padre 
+provincial José: tomamos o padre visi- 
+tador e cu a salva, e o mais dissemos 
+desse ao padre José, que vinha de traz 
+com as abas na cinta, descalço, bem 
+cançado : é este padre um sane to de 
+grande exemplo e oração , cheio de io- 
+da a perfeição , despresador de si c do 
+m u n do ; um a col u m na grande desta pro- 
+víncia , e tem feito grande chrislanda- 
+de e conservado grande exemplo : de or- 
+dinário anda a pé, nem ha refira-lo de an- 
+dar sendo muito enfermo, límfim , sua 
+vida êverè apostólica . 
+
+Depois que o padre visitou a ca- 
+sa , ouvindo as con fissões geraes com 
+muila consolação de todus , c deixan- 
+do os avisos necessários, partimos pa- 
+ra outra aldêa de S* André, dahi cin- 
+co léguas : está situada junto de um 
+rio caudal , c da vi] la Sancta Cruz , 
+que foi o primeiro porto que tomou Pe- 
+dr Alves Cabral noamio de mil e quinhen- 
+tos , indo para a índia ; o por ser botn 
+o po r I o , lhe c h a m o u Por to Seg u ro . l , 0 
+dia do anno preguei na matriz davilla: 
+houve muitas confissões, e communhões, 
+com extraordinária consolação do povo 
+
+
+
+por haver dias que não ouviam missa , 
+por estar seu vigário suspenso: dus mo- 
+radores porluguezes e Índios, fomos bom 
+agasalhados , com grandes si g naes d\a- 
+mor, e abundancia do necessário. 
+
+A capitania de Porto Seguro é do 
+Duque d’Aveiro: dista da Bahia 60 lé- 
+guas: avilia está situada entre dois rios 
+caudaes em um monte alto, mas tao 
+chão, e largo que pudéra ter uma gran- 
+de cidade : a barra é perigosa, toda cheia 
+de arrecifes : terá quarenta vjsinhos com 
+seu vigário : na misericórdia tem um cru- 
+cifixo de estatura de um homem, o mais 
+bem acabado , proporcionado , e devoto 
+que vi , e não sei como a tal terra veio 
+tão rica cousa. A gente é pobre, por es- 
+tar a terra já gastada, e estão aperta- 
+dos dos Guaimurés: as vaccas lhe mor- 
+rem por causa de certa herva , de que 
+ba copia, e comendo-a, logo arreben- 
+tam : tem um engenho de assucar : foi 
+fértil de algodão e farinhas , mas tam- 
+bém estas duas cousas lhe vão já faltan- 
+do , pelo que se despovôa a terra. 
+
+Aqui temos casa em que residem 
+de ordinário quatro: tem igreja bem ac- 
+comodada , e ornada ; o sitio é mui lar- 
+
+
+
+— ®tí — 
+
+
+
+go com uma fermosa cerca de todas as 
+arvores d’ espinhos, coqueiros, e outras 
+da terra, hortaliça, etc. toda a caza é 
+aprasiveí por estar edificada sobre o mar. 
+Os padres leni a seu cargo duas aldêas 
+de incíios , que terão passante duzentas 
+pessoas; e visitam outras cinco ou seis 
+aldêas, com muito perigo dos Guaiinu- 
+rés. 
+
+Junto a Porto Seguro quatro léguas, 
+está a villa chamada Santa Cruz, situa- 
+da sobre um formoso rio; terá quaren- 
+ta visinhos com seu vigário; he algum 
+tanto mais abastada, que Porto Segu- 
+ro. De Sancta Cruz partimos aos dois 
+de outubro, com um camboeiro que em 
+uni dia e noite nos deitou sessenta lé- 
+guas, e tornando a calmar, corremos 
+com nordeste franco toda a tarde para 
+a Bahia, já determinados dè não ir na- 
+quellas monções, que se iam acabando, 
+a Pernambuco, e lambem porque se che- 
+gara o tempo da congregação, que se 
+havia de começar a a de Dezembro. 
+
+Chegados á Bahia, vendo o padre 
+visitador que lodo aqueJle anno e o se- 
+guinte , até junho, não podíamos ir a 
+Pernambuco, começou de tratar muito 
+
+
+
+g7 
+
+
+
+mais de proposito dos negocios de to- 
+da a província; tomando mais noticia 
+das pessoas delia , e das mais cousas que 
+nella occorrem. Occupou-se muito tem- 
+po com os padres Ignacio Tolosa, e pa- 
+dres Quiricio Caxa , Luiz da Fonseca-* 
+e outros padres suppl entes e Tbeolo- 
+gos , e concluir algumas dúvidas de ca- 
+sos de consciência; e fez fazer um com- 
+pendio das principacs duvidas que por 
+cá occorrem, principal mente nos casa- 
+mentos e baptismos dos indios, e escra- 
+vos de Guiné, de que se seguio gran- 
+de fructo ; e os padres ficaram com maior 
+luz para se poderem haver em seme- 
+lhantes casos ; fez também compilar os 
+privilégios da companhia, declarando os 
+que estavam mal entendidos, e fez que 
+os confessores tivessem a parte distinc- 
+ta dos que lhe pertencem, para que en- 
+tendessem os poderes que tem; e de tu- 
+do se seguio muito frui to: gloria ao Se- 
+nhor. 
+
+Chegado o tempo da congregação, 
+se começou a 8 de Dezembro estando 
+presentes o padre provincial com os pro- 
+fessos de quatro votos que estavam iro 
+coliegio, que eram sómente quatro, e 
+
+
+
+o superior dos Ilhéus, com o padre A n- 
+tonio Gomes procurador da província'; 
+porque aos mais não chegaram as cartas 
+a lempo, nem poderá m vir por falia dás 
+monções, e embarcações: foi eleito o 
+padre Àntonio Gomes por procurador, 
+No tempo da congregação se recolheu 
+o padre visitadoi: em nossa Senhora da 
+Escada; ermida do collegio, que dista 
+duas léguas da cidade. Acabada a con- 
+gregação por ordem do padre visitador, 
+foi por reitor do collegio do Rio de Ja- 
+neiro o padre Ignacio de Tolosa com 
+Ires padres e alguns irmãos; foram bem 
+accommodados em nosso navio. Tam- 
+bém deu profissão de quatro votos ao pa- 
+dre Luiz da Fonseca , companheiro do 
+padre provincial , e quatro padres coa- 
+djutores espirituais, e ires irmãos têm- 
+pora es entre os quaes entrou o irmão 
+Barnabé Teilo. Eu fiquei uns quinze 
+dias com o cuidado dos noviços do pa- 
+dre Toloza , em quanto não vinha de 
+uma missão o padre Vicente Gonçal- 
+ves, que lhe havia desucceder: tivemos 
+pelo natal um devoto presepio na povoa- 
+ção , onde algumas vezes nos ajuntava- 
+mos com boa devota musica, qirmíoBar- 
+
+
+
+nabé nos alegrava com seu birimbáu. 
+Dia de Jesus , precedendo as confissões 
+geraes , que quasi todos fizemos com o 
+padre visitados^ se renovaram os votos : 
+pregou em nossa igreja o Sr. Bispo: ti- 
+nha o padre visilador já neste tempo 
+aviado de sua parte o padre Àntonio Go- 
+mes de todos os papeis, cartas, e avi- 
+sos necessários, para Lractar em Roma 
+com Portugal ; pelo que determinou vi- 
+sitar a segunda vez as aldêas dosindios 
+mais devagar. 
+
+Aos 3 de Janeiro partimos o pa- 
+dre visitador, padre provincial e ou- 
+tros padres e i mi aos ; fomos aquella 
+noite agazalhados em caza de um sa- 
+cerdote devoto da companhia, qub de- 
+pois entrou n’ella : fomos servidos de vá- 
+rias iguarias com todo o bom serviço de 
+porcelana da índia e prata, e o mes- 
+mo sacerdote servia a meza com gran- 
+de diligencia e caridade : todo o dia se- 
+guinte estivemos em sua casa , e á tar- 
+de nos levou a um rio caudal que esta- 
+va perto^ mui alegre e fresco, e para 
+que a agua, ainda que era fria e boa, 
+nao fizesse mal , mandou levar várias 
+cousas doces táo bem feitas, que pare- 
+
+
+
+— 30 — 
+
+
+
+ciam da Ilha da Madeira : ao dia se- 
+guinte depois da missa nos acompanhou 
+alé a aldêa , e no caminho da caxoei- 
+ra de outro fennoso rio nos deu um jan- 
+tar com o mesmo concerto e limpeza, 
+acompanhado de várias iguarias de aves, 
+e caças ; em quanto comemos, os indios 
+pescaram alguns peixes : eram tão des- 
+tros , que em chegando a um rio sua- 
+dos, logo se deitam a nadar e lavar; ti- 
+ram das linhas, tomam peixes, fazem 
+fogo , e se põe a assar , e comer ; e tu- 
+do com tanta presteza, que he cousa 
+d’ espanto. Também os frautistas nos 
+alegraram , que a! li vieram receber o 
+padre; junto da aldêa do Espirito Sanc- 
+to nos esperavam os padres que delia 
+tem cuidado, debaixo de uma fresca ra- 
+mada, que tinha uma fonte portátil, que 
+por fazer caí ma, além da boa graça, re- 
+frescava o lugar; debaixo da ramada se 
+representou pelos indios um dialogo pas- 
+toril , em língua brasílica, portugueza, 
+e castelhana , e tem elles muita graça 
+em fali ar iihguas peregrinas', maxi- 
+mé a castelhana : houve boa musica 
+de vozes, frautas , danças, e d\alli em 
+procissão fomos até á igreja, com Vtárias 
+
+
+
+invenções; e feita oração lhe deitou o 
+padre vísitador sua benção, com queel- 
+]es cuidam que ficam sanctificados, pe- 
+io muito que estimam uma benção do 
+Abarê-guaçú. 
+
+Dia dos Reis renovaram os votos 
+alguns irmãos; o padre vísitador antes 
+da missa, revestido em capa d 1 asperges 
+de damasco branco com diácono e sub- 
+diacono vestidos do mesmo damasco bap- 
+lisou alguns trinta adultos ; em todo o 
+■tempo do baptismo houve boa musica, 
+e motetes, e de quando em quando se to- 
+cavam as frautas : depois disse missa so- 
+lemne com diácono e subdiacono , offi- 
+ciada em canto d’orgão pelos indios , 
+com suas frautas , cravo , e descante : 
+cantou na missa um mancebo estudan- 
+te alguns psalmos e motetes , com ex- 
+traordinária devoção. 
+
+O padre na mesma missa, casou 
+alguns, em lei da graça, precedendo na 
+mesma missa os banhos: deu a eorainu- 
+nhão a cento e oitenta indios e indias , 
+dos quacs vinte e quatro, por ser a pri- 
+meira vez, coinmungaram á primeira 
+meza, com capella de flores na cabeça ; 
+depois da communhâo lhe deitou o pa- 
+
+
+
+(li'o ao pescoço algumas verônicas e no- 
+minas com A gnus Dei de varias sedas 
+com seus cordões e fitas, de que todos 
+ficaram mui consolados. Um destes era 
+um grande principal por nome Memde 
+Sá que havia vinte annos que era ch ris- 
+tao ^ foi tanta a consolação , que teve 
+de ter commungado , que não cabia de 
+alegria: todo o dia trouxe a capella na 
+cabeça , c a guardou , dizendo , que a 
+havia de ter guardada até morrer, pa- 
+ra se lembrar da mercê que Nosso Se- 
+nhor lhe fizera em o chjggai a poder 
+commungar. E’ muito para vêr, e lou- 
+var Nosso Senhor, a grande devoção de 
+fervor que se ferve nestes índios, quan- 
+do hão de commungar ; porque os homens 
+quasi todos se disciplinam á noite antes, 
+por espaço de um iniserere , preceden- 
+do ladainha , e sua exhor tação espiri- 
+tual na lingua : dão em si cruelmente; 
+nem tem necessidade de esperar peia 
+noite, porque muitos por sua devoção, 
+acabando-se de confessar ainda que se- 
+ja de dia, se disciplinam ria igreja, 
+djante de todos, e quasi todos tem dis- 
+ciplina, que sabem fazer muito boas. 
+
+As mulheres por sua devoção , je- 
+
+
+
+juam dous ou tres dias antes , e todos 
+ao coram ungar tem muita devoçãp , a 
+choram alguns muitas lagrimas : confes- 
+sam-se de coúsas mui miúdas, e ao dia 
+da communhào se tornam a reconciliar, 
+por levíssima que seja a matéria da ab- 
+solvição. Se ll>e dizem que não lie na- 
+da, que vão commungar , respondem: 
+pai , como bei de commungar sem me 
+absolveres. No meio da missa houve pre- 
+ga cão na lingua, c depois pregação so- 
+3 em ne com danças, e outras invenções: 
+o padre visitador levava o Sanctissimo 
+Sacramento em uma custodia de prata 
+debaixo do pallio, e as varas levavam 
+alguns principaes, 'e levam-nas tão aten- 
+to proposito, e vão tão devotos ou pas- 
+mados , que be para ver. Tive grande 
+consolação em confessar muitos indios e 
+indias, por interprete; são candidissi- 
+nios, e vivem com muito menos pecca- 
+dos que os portugüezes ; dava-lhes sua 
+penitencia leve, porque não são capa- 
+zes de mais, e depois da absolvição lhe 
+dizia: na lingua [xêrairtupà toçô de hi- 
+rumcrno) sc„ — filho, De os vá comtigo. 
+
+Acabada a festa espiritual lhe man- 
+dou o padre visitador fazer outra cor- 
+
+
+
+— 34 
+
+
+
+poral , dando-lhe um jantar a todos os 
+da aldêa, debaixo de uma grande ra- 
+mada: os homens comiam a uma parte, 
+as mulheres a outra: no jantar se gas- 
+tou uma vaca, alguns porcos mansos, 
+e do mato, com outras cagas, muitos 
+legumes, frqctas, e vinhos feitos de vá- 
+rias fructas, a seu modo. Em quanto co- 
+miam, lhe tangiam tambores, e gaitas. 
+A festa para elles foi grande, pelo que 
+determinaram á tarde alegrar o padre , 
+jogando as laranjadas, fazendo motins, 
+e serviços de guerra a seu modo , e á 
+portugueza ; quando estes fazem estes 
+motins, andam muito juntos em um cor- 
+po como em magote com seus arcos na 
+mão, o molhos de frechas levantados 
+para cima; alguns se pintam , e empe- 
+nam de varias cores : as mulheres os 
+acompanham ; e os mais delles nús , e 
+juntos andam correndo toda a povoação, 
+dando grandes urros, e juntamente vão 
+bailando, e cantando ao som de um ca- 
+baço cheio de pedrinhas (como os pan- 
+deirinhos dos meninos em Portugal) : vão 
+tão serenos, e por tal compasso que não 
+erram ponto com os pés , e calcam o 
+chão de maneira que fazem tremer a ter- 
+
+
+
+ra : andam tão inflammados em brave- 
+za, e mostram tanta ferocidade que é cou- 
+sa medonha e espantosa; as mulheres 
+e meninos também os ajudam n’estes 
+bailos, e cantos ; fazem seus trocados 
+e mudanças com tantos gatimanhos e 
+tregeitos que é cousa ridícula : de ordi- 
+nário não se bolem de um togar, mas 
+estando quedos em roda, fazem o mes- 
+mo com o corpo , mãos e pés , não se 
+lhe entende o que cantam , mas disse- 
+ram-me os padres que cantavam em tro- 
+va quantas façanhas e mortes tinham 
+feito seus antepassados *, arremedam pás- 
+saros, cobras, e outros animaes, tudo 
+trovado por comparações, para se inci- 
+tarem a pellejar. Estas trovas fazem de 
+repente, e as mulheres são insignes tro- 
+vadoras. Também quando fazem este 
+motim tiram um e um a terreiro, e 
+ambos se ensaiam até que algum can- 
+sa , e logo lhe vem outro acudir; algu- 
+mas vezes procuram de vir a braços e 
+amarrar o contrário , e tudo isto fazem 
+para se embravecer, emfira por milagre 
+tenho, domar-se gente tão fera ; mas tu- 
+do póde um zeloso e humilde, cheio de 
+amor de Deos , e das almas , etc. 
+
+
+
+Moravam os índios antes da sua con- 
+versão, em aldêas , em umas ocas ou 
+cazas mui compridas, de duzentos, tre- 
+zentos, ou quatrocentos palmos, e cin- 
+coenla ern largo, pouco mais ou menos, 
+fundadas sobre grandes esteios de ma- 
+deiras, com as paredes de palha ou de 
+taipa de mão cubertas de pindoba que 
+é certo genero de pai ma que veda bem 
+agua, edura tres ou quatro armos^ ca- 
+da caza destas tem dois ou tres buracos 
+sem portas nem fecho* : dentro nellas vi- 
+ve logo cento ou duzentas pessoas , ca- 
+da casai em seu rancho, sem repartimen- 
+to nenhum, e moram d’uma parte e ou- 
+tra , ficando grande largura pelo meio , 
+e iodos ficam como em communidade, 
+e entrando na casa se vê quanto nella 
+está, por que estão todos á vista uns 
+dos outros, sem repartimento nem divi- 
+são ; e como a gente é muita, costu- 
+mam ter fogo de dia e noite, verão e 
+inverno, porque o fogo é sua roupa, e 
+elles são mui coitados sem fogo ; parece 
+a casa um inferno ou labyrintho, uns 
+cantam, outros choram, outros comem, 
+outros fazem farinhas e vinhos, etc, e 
+toda a caza arde em fogos ; porem étan- 
+
+
+
+ta a conformidade entre ellcs, que em 
+todo anno nào ha uma pelleja , e com 
+não terem nada fechado não ha furtos ; 
+se fora outra qualquer naçao , não po- 
+dérão viver da maneira que vivem sem 
+muitos queixumes , desgostos, e ainda 
+mortes, o que se nao acha entre elies. 
+Este costume das casas guardam lam- 
+bem agora depois de ebristãos. Em ca- 
+da oca destas ha sempre um principal 
+a que tem alguma maneira de obrar, 
+(ainda que haja outros mais ou menos)* 
+Este os exhorta a fazerem suas ocos, e 
+mais serviços, etc, excíta-os á guerra; 
+e lhe tem em tudo respeito; faz-lhe es- 
+tas exbortaçoes por modo de pregação, 
+comeca de madrugada deitado na rede 
+por espaço de meia hora , em amanhe- 
+cendo se levanta, e corre, toda a aldêa 
+continuando suaprégaçâo, a qual faz 
+em voz alia, mui pausada, repetindo 
+muitas vezes as palavras. Éníre estes 
+seus principaes ou píégadores, ha alguns 
+velhos antigos de grande nome eautho- 
+ridade entre elles , q^ue tem fama por 
+todo o sertão trezentas e quatrocentas 
+léguas, e mais. Estimam tanto um bom 
+língua que lhe chamam o senhor dafaíla. 
+
+
+
+Em sua inao tem a morte e a vida, e 
+os levará por onde quizer sem contra- 
+dição* Quando querem experimentar um 
+e saber se é grande Jingua, ajuntam-se 
+muitos para ver se o podem cançar fat- 
+iando toda a noite em pezo com elle, e 
+ás vezes dois, ires dias, sem se enfada- 
+rem * 
+
+Estes prineipaes , quando o padre 
+visitador chegava, pregavam a seu mo- 
+do dos trabalhos que o padre padeceu 
+no caminho, passando as ondas domar, 
+e vindo de tào longe, exposto a tantos 
+perigos para os consolar , incitando a 
+todos que se alegrassem com tanto bem, 
+e lhe trouxessem suas cousas ^ dos prin- 
+cipies foi visitado muitas vezes, vindo 
+todos juntos , jper modum tmive? m si com 
+suas varas de meirinhos nas mãos, que 
+estimam em muito, porque depois dc 
+christãos se dão estas varas aos princi- 
+paes , para honra, e se parecerem com 
+os brancos $ esta é toda a sua honra se- 
+cular. 
+
+E’ cousa não somente nova, mas 
+de grande espanto, ver o modo que tem 
+em agasalhar os hospedes, os quaes 
+agasalham chorando por um modo es- 
+
+
+
+tranho , e a cousa passa desta manei- 
+ra. Entrando-lhe algum amigo , paren- 
+te, ou parenta pela porta, se é homem, 
+logo se vai deitar em sua rede sem fal- 
+lar palavra , as par en tas lambem sem 
+fallar, o cercam, deitando -lhe os cabei - 
+los sobre o rosto, e os braços ao pesco- 
+ço , lhe tocam com a mão em alguma 
+parte do seu corpo, «orno joelhos, h om- 
+bro , pescoço, etc. estando deste mo- 
+do tendo- no meio cercado, começam de 
+lhe fazer a festa que é a maior,. e de 
+maior honra que lho podem fazer-; cho- 
+ram todas com lagrimas a seus pés, 
+correndo-lho em íio, como se lhe mor- 
+rera o marido, mãi ou pai; e junta- 
+rnenle dizem em trova de repente to- 
+dos os trabalhos que no caminho po- 
+deria padecer tal hospede, e o que el- 
+las padecerão em sua ausência : nada 
+se lhe entende mais que uns gemidos 
+mni sentidos, e se o hospede ó algum 
+principal, também lhe conta os traba- 
+lhos que padeceu, e se é mulher cho- 
+ra da mesma maneira que as que a re- 
+cebem. Neste tempo do triste ou ale- 
+gre recebimento, a maior injuria que 
+lhe podem fazer é dizer-lhe que se ca- 
+
+
+
+lein , ou que basta com estes choros : 
+não havia quem se ouvisse nas aldêas 
+quando chegámos ^ acabada a festa e 
+recebimento alimpam as lagrimas com 
+as mãos o cabellus , ficando tão alegres 
+e serenas como que se nunca .choraram* 
+e depois se saudam com o seu Er empe 
+e comem , etc. 
+
+Para os mortos tem outro choro e 
+tom particular os quaes choram dias e 
+noites inteiras com abundancia de lagri- 
+mas, rnas tornando á festa dos hospe- 
+des , quando chegavamos , ou se fazia 
+alguma festa, se punham a chorar, di- 
+zendo em trova muitas lastimas, de co- 
+mo seus parentes, e antepassados não 
+ouviram os padres nem sua doutrina. 
+
+Os pais não tem cousa que mais 
+amem , que os filhos , e quem a seus fi- 
+lhos faz algum bem tem dos pais quan- 
+to quer; as rnãis os trazem em uns pe- 
+daços de redes, a que chamam typoya, 
+de ordinário os trazem ás costas ou na 
+ilharga escarranchados, e com elles an- 
+dam por onde quer que vão , com elles 
+ás costas trabalham, por calmas, chu- 
+vas c frio , nenhum genero de castiga 
+tem para os filhos; nem ha pai nem mâi 
+
+
+
+que em Ioda a vida castigue nem toque 
+em íilho, tanto os trazem nos olhos ; em 
+pequenos sâo obedientíssimos a seus pais 
+e inãis, e todos muito amaveis e apra- 
+ziveis : tem muitos jogos a Seu modo , 
+que fazem com muita mais festa e ale- 
+gria que os meninos portuguezes ; nes- 
+tes jogos arremedam vapos pássaros , 
+cobras, e outros animaes, etc. os jogos 
+são mui graciosos, e desenfadiços, nem 
+ha entre elles desavença , nem queixu- 
+mes , pellejas , nem se ouvem pulhas, 
+ou nomes ruins, e deshoneslos , todos 
+trazem seus arcos e frechas , e não lhe 
+escapa passarinho, nem peixe iihjgua, 
+que não frechem, pescam bem alinhas, 
+e são pacientíssimos em esperar, donde 
+vem em homens a ser grandes pescado- 
+res e caçadores , nem ha mato nem rio 
+que não saibam, e revolvam, e por se- 
+rem grandes nadadores não temem agua 
+nem ondas nem mares, haindio que com 
+uma braga ou grilhões nos pés nada duas 
+ou tres léguas: andando caminho, suados, 
+se bolam aos rios, os homens, mulhe- 
+res, e meninos, em se levantando se vão 
+lavar e nadar aos rios , por mais frio 
+que faça; as mulheres nadam e remam 
+
+
+
+— 42 
+
+
+
+como homens, e quando parem algumas 
+se vão lavar aos rios. 
+
+Tornando á viagem , partimos da 
+aldêa do Espirito Sane to para a de 
+Sancto Aníonio , passámos alguns rios 
+caudaes em jangadas, fomos jantar em 
+uma fazenda do collegio , onde um ir- 
+mão além d’outras muitas cousas ti- 
+nha muito leite, requeijões, e natas que 
+faziam esquecer Alem-tejo. Comemos 
+debaixo de um cajueiro muito fres- 
+co , carregado de acajús que são co- 
+mo peros repinaldos ou camoezes , são 
+uns amarelos, outros vermelhos, tem 
+sua -castanha no olho, que nasce pri- 
+meiro que o pero, da qual procede o pe- 
+ro ; é frueta gostosa, boa para tempo 
+de calma, e toda se desfaz em sumo, o 
+qual põe nodoas em roupa de linho ou 
+algodão que nunca se tira, Das casta- 
+nhas se faz maça pães, e outras cousas 
+doces, como de amêndoas : as castanhas 
+são melhores que as de Portugal, a ar- 
+vore é fresca , parece-se com os casta- 
+nheiros, perde a folha de todo, cousa 
+rara no Brasil , porque todo o armo as 
+arvores estão tão verdes e frescas como 
+as de Portugal na primavera. 
+
+
+
+Aquella noite fomos ter á casa de 
+um homem rico que esperava o padre 
+visilador : é nesta Bahia o 2.° em rique- 
+zas por ter sete ou oito léguas de terra por 
+costa, em a qual se acha o melhor arn- 
+bar que por cá ha, esó em um anno co- 
+lheu oito mH cruzados delle, sem lhe cus- 
+lar nada : tem tanto gado que lhe não 
+sabe o numero, e só do bravo e perdi- 
+do sustentou as armadas d’elrei. Agasa- 
+lhou o padre em sua caza armada de 
+guadamicis com uma rica cama, deu- 
+nos sempre de comer aves, perús, man- 
+jar branco, etc. elle mesmo, desbarreta- 
+do, servia á meza e nos ajudava á mis- 
+sa, em uma sua capella, a mais formo- 
+sa que ha no Brazil, feita toda de estu- 
+que e timtim de obra maravilhosa de 
+molduras, laçarias, e cornijas, é de 
+abobada sextavada com tres portas , e 
+tem- na mui bem provida de ornamen- 
+tos. Nesta e outras ermidas me lembra- 
+va de Vossa Reverendíssima, e de todos 
+dessa província. 
+
+Daqui partimos para aaldêa, atra- 
+vessando pelo sertão, caminhámos toda 
+a tarde por uns mangabaes que se pare- 
+cem alguma cousa com maceiras d’ana- 
+
+
+
+
+— — 
+
+
+
+fega, dão umas man gabas amare! Fas do 
+tamanho e feição dealborque, com mui- 
+tas pintas pardas que lhe duo uj ui ta gra- 
+ça ; nào lera caroço, mas urnas pevides 
+mui brandas que lambem se comem , 
+a írueía é de maravilhoso gosto, tão le- 
+ve e sadia que, por mais que uma pes- 
+soa corna , não ha fartar-se , sorvem-se 
+como sorvas, não amadurecem na arvo- 
+re , mas cahindo amadurecem no chão 
+ou pondo-as em madureirõs : dão no an- 
+uo duas camadas, a primeira se diz de 
+botão, e da flor, mas o mesmo botão e 
+a f ruela. Estas são as melhores, e maio- 
+res , e vem pelo natal , a 2'. a camada é 
+de flor alva como neve, da própria ma- 
+neira que a de jasmim, assim na feição, 
+tamanho, e cheiro. Estas arvores dão-se 
+nos campos, e com se queimarem cada 
+armo as mais delias dão no mesmo an- 
+no frueto; de quando em quando nos 
+ajudavamos delias para passar aquellcs 
+maios. Aquella noite nos agasalhou um 
+feitor do mesmo homem que acima fal- 
+lei, a quem elle tinha mandado recado ; 
+fomos providos de todo o necessário com 
+toda a limpeza de porcelanas e prata, 
+com grande caridade. 
+
+
+
+— 45 — 
+
+
+
+Ao dia seguinte ás dez horas pou- 
+co mais ou menos, chegámos á aldêa de 
+Sancto Antonio : dos índios fomos rece- 
+bidos com muitas festas a seu modo , 
+que deixo por brevidade, e ao domingo 
+seguinte baptkou o padre visitador an- 
+tes da missa sessenta adultos , vestido 
+de pontifical, com grande alegria e fes- 
+ta , e consolação de todos. Na missa , 
+que foi decanto d*orgão, casou amuitos 
+em lei de g raça, e d e u a c om m u n hão a 30, 
+e tudo se fez com as mesmas festas d 
+musica que na aldêa do Espirito Sanc- 
+to. A’ tarde lhe mandou dar o padre 
+um bom jantar em que se gastou uma 
+vaca, muiíos porcos do mato, que elles 
+mesmo traziam mortos e os deitavam 
+aos pés do padre (tem estes porcos o 
+embigo nas costas, e em algumas cou- 
+sas diíferem dos de Portugal) havia me- 
+za em que por banda cabiam cem pes- 
+soas : os indios á tarde para fazerem fes- 
+ta ao padre jogaram as laranjadas , fi- 
+zeram seus motins de guerra , e foram 
+a um rio de noite dar tinguí, sc. bar- 
+basco ao peixe, e ficando bem providos 
+trouxeram tantos ao padre, que enche- 
+ram duas mui grandes gamelas , que 
+
+
+
+— 46 — 
+
+
+
+era uma formosura de vêr. Ào dia se* 
+guiníe levou o padre visitador todos os 
+padres e irmãos a um rio caudal que 
+estava perto de caza, aonde ceamos; 
+iam comnosco alguns sessenta meninos 
+visinhos como costumam 5 pelo caminho 
+iizerain grande festa ao padre , umas 
+vezes o cercavam, outras o cativavam, 
+outras arremedavam passaros muito ao 
+natural : no rio fizeram muitos jogos ain- 
+da mais graciosos, e lem elles n^agua 
+muita graça em qualquer cousa que fa- 
+zem. Estas cousas de ordinário faziam 
+de si mesmos, que não é tão pouco em 
+hrazis e meninos achar-se habilidade 
+para saberem festejar e agasalhar o Pay- 
+guaçú. 
+
+"Desta aldêa fomos á de S. João , 
+dali sele léguas , tornando a dar volta 
+para o mar: ©caminho de grandes cam- 
+pos e desertos; antes da aldêa uma lé- 
+gua vieram 03 indios principaes, os quaes 
+revesando-se levavam o padre em uma 
+rede, e pelo caminho ser já breve, 
+cada passo se revesavam para que não 
+ficasse algum delles sem levar o padre, 
+e não cabiam de contentes tendo aquii- 
+lo por grande honra e favor : fomos re- 
+
+
+
+— 47 — 
+
+
+
+cebidos com muitas festas, e ao domin- 
+go seguinte baptisou o padre 30 adul- 
+tos, casou na missa outros tantos em 
+léi de graça e deu acommunhão a 120; 
+houve missa cantada; prégaçâo com 
+muita solemnidade, e depois das festas 
+espirituaes tiveram outro jantar como 
+os passados , e toda a tarde gastaram 
+em suas festas. 
+
+Em quanto aqui estivemos fomos 
+bem servidos de aves , rolas , e faisões 
+que tem tres ti telas uma sobre a outra, 
+é carne gostosa si mi I ha n te á de perdiz 
+mas mais sadia. 
+
+Em todas estas tres aldôas ha es- 
+cola de ler e escrever, aonde os padres 
+ensinam os meninos indios; e alguus 
+mais hábeis também ensinam a contar, 
+cantar e tanger; tudo tomam bem, e 
+ha já muitos que tangera frautas , vio- 
+las, cravo, e ofBciam missas em canto 
+d’orgão, cousa que os pais estimam mui- 
+to. Estes meninos faliam portuguez , 
+cantam a doutrina pelas ruas , e enco- 
+mendam as almas do purgatório. 
+
+Nas mesmas aldêas ha confrarias 
+do Sanctissimo Sacramento, de nossa 
+Senhora, e dos defu netos ; os mordomos 
+
+
+
+são os principaes, e mais virtuosos ; tem 
+sua meza na igreja com seu pano, eel- 
+les trazem suas opas de baeta ou outro 
+panno vermelho, branco e azul; servem 
+de visitar os enfermos , ajudar a enter- 
+rar os mortos , e ás missas , levando a 
+seus tempos os cirios acezos , o que ia- 
+zem com modesta devoção e mui lo a 
+ponto : d ao esmolas para as confrarias 
+as quaes tem bem providas de cera , e 
+os altares ornados com frontaes de va- 
+rias sedas ; em suas festas enramam as 
+igrejas com muita diligencia e fervor, 
+e certo que consola ver esta noya chris- 
+tandade. 
+
+Todos os das aldeas , grandes e pe- 
+quenos, ouvem missa muito cedo cada 
+dia antes de irem a seus serviços, e 
+antes ou depois da missa lhes ensinam 
+as orações em portuguez e na língua, 
+e á tarde são instruídos no dialogo da 
+fé, confissão e com munhão. Alguns, as- 
+sim homens como mulheres, mais ladi- 
+nos, resam o rosário de nossa Senhora ; 
+confessam-se a miudo; honram-se mui- 
+to de chegarem acommungar, e por is- 
+so fazem extremos, alé deixar seus vi- 
+nhos a que são muito dados, e é a obra 
+
+
+
+49 — 
+
+
+
+mais heroica que podem fazei* quando 
+os incitam a fazer algum peceado de vin- 
+gança ou deshonest idade , etc. respon- 
+dem’ que são de communhao, que não 
+hão de fazer tal cousa : empregam-se en- 
+tre elles os que commungam no exem- 
+plo da boa vida, modéstia e continua- 
+ção das doutrinas ; tem extraordinário 
+amor, credito e respeito aos padres, e 
+nada fazem sem seu conselho, E assinv 
+pedem licença para qualquer cousa por 
+pequena que seja , como se tossem no- 
+viços. Eatétics do sertão dahi duzentas, 
+íresentas e mais léguas, chega a fama 
+dos padres e igrejas , e se nào fossem 
+estorvos todo o sertão se, viria para as 
+igrejas, porque os que trazem os portu- 
+gtiezès todos vern com promessa e titu- 
+lo que os porão nas igrejas dos padres, 
+mas em chegando ao mar nada se lhes 
+cumpre. 
+
+Tres festas celebram estes índios 
+com grande alegria, aplauso, e gosto 
+particular, a primeira e as fogueiras de 
+S. João, porque suas aklèas ardem' em 
+fogos, e para saltarem as fogueiras não 
+os estorva a roupa, ainda que algumas 
+vezes chamusquem o couro. A segunda 
+
+
+
+50 — 
+
+
+
+é a festa dos ramos, porque é cousa pa- 
+ra vêr, as palmas, flores, e boninas que 
+buscam , a festa com que os tem nas 
+mãos auofficio, e procuram que lhe caia 
+agua benta nos ramos. A terceira que 
+roais que todas festejam , ó dia de cin- 
+za , e folgam que lhe ponham grande 
+cruz na testa, e se acontece o padre não 
+ir ás aldêas, por nãó ficarem sem cinza 
+elles a dào uns aos outros , como acon- 
+teceu a uma velha que, faltando o padre, 
+convocou toda a aldêa á igreja , e íhe 
+deu a cinza, dizendo que assim faziam 
+os Abarês, sc. padres, e que nao ha- 
+viam de ficar em tal soleinnidade sem 
+cinza. 
+
+Visitadas ás aldêas, determinou o 
+padre vêr algumas fazendas^e engenhos 
+dos portuguezes , visitando os senhores 
+delias, por alguns lhe terem pedido, e 
+outros porque os não tinha ainda visto, 
+e era necessário conciliar os ânimos d’al- 
+guns com a Companhia , por não esta- 
+rem muito benevolos. Partimos de S. 
+Joãõ para ornar: era para vêr neste ca- 
+minho a multidão , variedade das flores 
+das arvores, umas amarellas, outras ver- 
+melhas , outras roxas, com outras mui- 
+
+
+
+
+tas varias cures misturadas-, que era cou- 
+sa para louvar o Creador. Ví neste ca- 
+minho uma arvore carregada de ninhos 
+de passarinhos, pendente de seus fios de 
+comprimento de uma vara de medir ou 
+mais, que ficavam todos no ar com as 
+bocas para baixo ; tudo isto fazern os pás- 
+saros para nâo ficar frustrado seu traba- 
+lho, usam daquella industria que lhe en- 
+sinou o que os criou, para senão fiarem 
+das cobras , que lhe cornem os ovos e 
+filhos. 
+
+Folgara de saber descrever a formo- 
+sura de toda esta Bahia, e reconcavo, as 
+enseadas e esteiros que ornar bota Ires, 
+quatro léguas pela terra dentro, os mui- 
+to frescos e grandes rios caudaes que a 
+terra deita ao mar, todos cheios de mui- 
+ta fartura de pescados , lagostins , pol- 
+vos, ostras de muitas castas, caranguei- 
+jos e outros mariscos; sempre fizemos 
+caminho por mar em um barco da casa 
+bem esquipado, e quasi não ficou rio 
+nem esteiro que não víssemos, com as 
+mais e maiores fazendas, e engenhos, 
+que são muito para vêr. Grandes foram 
+as honras e gasalhados, que todos fize- 
+ram ao padre visitador, procurando cada 
+
+4 * 
+
+
+
+52 — 
+
+
+
+uni de se esmerar \ não sómente nas mos- 
+tras d^mor, grande respeito e reveren- 
+cia, que no tratamento e conversação lhe 
+mostravam , mas muito mais nos gran- 
+des pastos das iguarias, da limpeza e 
+concerto do serviço, nas ricas camas e 
+leitos de seda (que o padre não aceita- 
+va; porque trazia uma rede, que serve 
+de cama, e cousa costumada na terra) 
+os que menos faziam , e se tinham por 
+não muito devotos d a Companhia, faziam 
+mais gasalhados , do que costumam fa- 
+zer em Portugal os muito nossos ami- 
+gos e intrínsecos \ cousa que não sómen* 
+te nos edificava, mas também espanta- 
+va vêr o muito credito que por cá se tem á 
+Companhia. O padre Quiricio Caxa eeu 
+pregamos algumas vezes em as ermidas, 
+que quasi todos os senhores de engenhos 
+tem em suas fazendas, e alguns susten- 
+tam capelláo á sua custa, dando-lhe qua- 
+renta ou cincoenta mil réis cada anno, 
+ede comer ásua mesa. Ascapellas tem 
+bem concertadas, e providas de bons or- 
+namentos : não sómente os dias da prega- 
+ção, mas também em outros nos impor- 
+tunavam que disséssemos missa cedo , 
+para exercitarem sua caridade, em nos 
+
+
+
+— 53 — 
+
+fazer almoçar ovos reaes , e outros mi- 
+mos que nesta terra fazem muito bons, 
+nem faltava vinho de Portugal ; confes- 
+savamos os porluguezes, ouvindo confis- 
+sões geraes , e oMtras de muito serviço 
+de Nosso Senhor. Os dias de prégação 
+e festa, de ordinário havia muitas con- 
+fissões e communhões, e por todas che- 
+gariam a duzentas , afóra as que fazia 
+um padre, língua dos escravos deGuiné 
+e de índios da terra, prégando-lhes e 
+ensinando-lhes a doutrina, cazando-os, 
+baptizando-os, eem tudo sc colheu copio- 
+so fruclo, com grande edificação de lo- 
+dos, nem se contentavam estes senhores 
+de agasalhar o padre , mas também lhe 
+davam bogios , papagaios , e outros bi- 
+chos e aves que tinham em estima; elhe 
+mandavam depois a caza muitas e várias 
+conservas, com cartas de muito amor, 
+e quando vinham á cidade, o visifavatn 
+amiudando os devidos agradecimentos 
+pela consolação e visita que o padre lhes 
+fizera. 
+
+Os engenhos deste reconcavo sao trin- 
+ta eseis ; quasi todos vimos, com outras 
+muitas fazendas muito para ver; de uma 
+cousa me maravilhei nestajornada, efoi 
+
+
+
+a grande facilidade que íem em agasa- 
+lhar os hospedes, porque a qualquer ho- 
+ra da noute 011 dia que chegavamos em 
+brevíssimo espaço nos davam de comer 
+a cinco da Companhia (afora os moços) 
+todas as variedades de carnes, galinhas, 
+per ás , patos , leitões , cabritos , e tudo 
+íem de sua criação, etodo o genero de 
+pescado e mariscos de toda a sorte, dos 
+quaes sempre tem a casa cheia, por te- 
+rem deputados certos escravos pescado- 
+res para isso, e de tudo íem a casa Ião 
+cheia, que na fartura parecem uns con- 
+des, e gastam muito. Tornando aos en- 
+genhos cada um delles é uma macbiná 
+e fabrica incrível, uns são de agua ras- 
+teiros, outros de agua copeiros, os quaes 
+inovem mais ecom menos gasto, outros 
+não são d’agua, mas movem com bois, 
+e chamam-se trapiches ; estes tem mui- 
+to maior fabrica e gasto, ainda que moem 
+menos, moem todo o tempo do anno, o 
+que nao tem os d’agua, porque ás ve- 
+zes lhe falta. Em cada um delles, de or- 
+dinário ha seis, oito e mais fogos de bran- 
+cos, e ao menos sessenta escravos, que se 
+requerem para o serviço ordinário; mas 
+osmais delles tem cento, e duzentos es- 
+
+
+
+cravos de Guiné e da terra. Oa trapiches 
+requerem sessenta bois, osquaes moem 
+de doze em doze re ves a dos ; começa- se 
+de ordinário a tarefa á meia noite, e aca- 
+ba-se ao dia seguinte ás Ires ou quatro 
+horas depois do meio dia. Em cada ta- 
+refa se gasta uma barcada de lenha que 
+tem doze carradas, e deita sessenta e se- 
+tenta fôrmas de assucar branco, masca- 
+vado, maio ealto; cada fôrma lem pou- 
+co mais ou menos de meia arroba, ain- 
+da que em Pernambuco se usam já gran- 
+des de arroba. O serviço é insofrível, 
+sempre os serventes andam correndo, e 
+por isso morrem muitos escravos, queé 
+o que os endivida, sobre tudo este gas- 
+to ; tem necessidade cada engenho de 
+feitor , carpinteiro , ferreiro , mestre de 
+assucar com outros officiaes queserverri 
+de o purificar; os mestres de assucar são 
+os senhores de engenhos, porque em sua 
+mão está o rendimento, eíer o empenho 
+e fama, pelo que são tratados com mui- 
+tos mimos, e os senhores lhe dão meza, 
+e cem mil réis, e a outros mais, cada 
+anno. Ainda que estes gastos são mui 
+grandes , os rendimentos não são me- 
+nores , antes mui avantajados, porque 
+
+
+
+— 56 
+
+
+
+uní engenho lavra no anno quatro ou 
+cinoo mil arrobas, que pelo menos va- 
+lem era Pernambuco cinco mil cru- 
+zados-, e postas no Reino- por con- 
+ta dos mesmos senhores dos engenhos 
+(que não pagam direitos por dez annos 
+do assucar que mandam por sua conta, 
+e estes dez acabados não pagam mais 
+que meios direitos) valem tres em dobro. 
+Os encargos 'de consciência são muitos, 
+os peccados que seeomeltem nelles, não 
+tem conto; qitasi todos andam amance- 
+bados por causa das muitas occasiôes ; 
+bem cheio de peccados vai esse doce , 
+porque, tanto fazem : grande é a paciên- 
+cia de Deos , que tanto soflre. 
+
+Gastámos nesta missão Janeiro e 
+parte de Fevereiro, e a segunda feira de- 
+pois do primeiro domingo da quaresma 
+chegámos a casa, não sómente recrea- 
+dos, mas também mui consolados com o 
+frueto que se colheu : logo se deslribui- 
+ram as pregações , sc, o padre Quiricio 
+Caxa dos domingos peia manhãaem nos- 
+sa igreja; o padre Manuel de Castro á 
+tarde; estes dous padres eo padre Ma- 
+nuel de Barros são os melhores pregado- 
+res que ha nesta província: eu preguei 
+
+
+
+— 57 — 
+
+
+
+os domingos pela inanhãa na sé, aonde 
+se achava a maior parte da cidade ; das 
+prégações de todos se seguiu grande 
+írueto, seja Nosso Senhor com tudo lou- 
+vado. 
+
+Muitas missões se fizeram por or- 
+dem do padre vísitador, nestes dois an- 
+nos pelos engenhos 0 fazendas dos por- 
+tuguezes : nellas se colheu copioso inic- 
+io e se baptizaram passante detres mil 
+almas , e se casaram muitos em lei da 
+graça, tirando-os de amancebamentos, 
+ensinando-lhes a doutrina, pondo os dis- 
+cordes em paz, ese fizeram outros mui- 
+tos serviços a Nosso Senhor. Quando os 
+nossos padres voo a estas missões são 
+mui bem recebidos de todos , bem pro- 
+vidos do necessário, com grande amor, 
+e caridade. 
+
+Tornando ^quaresma, cm nossa ca- 
+sa tivemos um devoto e rico sepulcbro. 
+Á paixão foi lambem devota que concor- 
+reu toda a terra; os ofíicios divinos se 
+fizeram em casa com devoção. Sexta lei- 
+ra sancta ao desen cerrar do Senhor, cer- 
+tos mancebos vieram á nossa igreja ; tra- 
+ziam uma verônica deChristo mui devo- 
+ta, em pano de linho pintado, dousdei- 
+
+
+
+les a tinham , e junta mente com outros 
+dons se disciplinavam, fazendo seus tro- 
+cados, e mudanças. E como a dança se 
+fazia ao som dos cruéis açoutes , mos- 
+trando a verônica ensanguentada, não 
+havia quem tivesse as lagrimas com tal 
+espectáculo , pelo que foi notável a de- 
+voção que houve na gente. 
+
+O padre visitador Leve as endoen- 
+ças na aldêa do Espírito Saneio, aonde 
+os indios tiveram um fermoso e bem aca- 
+bado sepulehro de todas as columnas, cor- 
+nijas, frontespícios de obra de papei, as- 
+sentada sobre madeira, tão delicada e 
+de tão maravilhosa feitura, que não ha- 
+via mais que pedir, por haver alli um ir- 
+mão insigne em cortar, e para sepulchros 
+tem grande mão, e graça particular. Ti- 
+veram mandato em porluguez por haver 
+muitos brancos que alli se acharam ,• e 
+paixão nalingua, que causou muita de- 
+voção , e lagrimas nos indios. A procis- 
+são foi devotíssima com muitos fachos e 
+fogos, disciplinando-se a maior parte dos 
+indios, que dão em si cruelmentc, e tem 
+isto não sómente por virtude, mas tam- 
+bém por valentia, tirarem sangue de si 
+e serem Abaetê, sc. valentes. Levaram 
+
+
+
+— Ô9 
+
+
+
+na procissão muitas bandeiras que um 
+irmão, bom pintor, llie fez para aquel- 
+le dia, em pano, de boas tintas, edovo- 
+tas. Um principal velho levava um de- 
+voto crucifixo debaixo do pallio; o pa- 
+dre visiíador lhe fez todos osoffieios que 
+se offieiarain a vozes com seus bradados* 
+Ao dia da res urrei cão se fez uma pro- 
+cissão por ruas de arvoredo muito fres- 
+cas, com muitos fogos, danças, e outras 
+festas : conqpnungaram quasi todos os da 
+communhao, que são perto de duzenías 
+pessoas. Esquecin-me dizer quê os lava- 
+torios cheirosos e pós de murtinhos, com 
+que se curam estes índios , quando sg 
+disciplinam , são: irem-se logo meter e 
+lavar no mar ou rios, ecom isto saram, 
+e não morrem. 
+
+Aos tres de Maio, dia da invenção 
+da cruz, houve jubilèu plenário em nos- 
+sa casa, missa de cauto d’orgão , cili- 
+ciada pelos índios e outros cantores da 
+sé, com frautas e outros instrumentos 
+nmsicos ; préguei-lhe da cruz, por te- 
+rem aqui uma reüquia do sancto lenho 
+em uma cruz de prata dourada, que foi 
+de umas freiras de Alemanha, a qual a 
+imperatriz deu para este coSlegio , com 
+
+
+
+
+— 60 — 
+
+
+
+licença do Su mino Pontífice. Communga- 
+ram passante de trezentas pessoas, e tu- 
+do se fez com muita festa e devoção. 
+
+Tinha o padre visitador dado ordem 
+para se fazer um relicário para todas as 
+relíquias que estavam mal acomodadas. 
+Estava já neste tempo acabado : é gran- 
+de, tem dezeseis almarios com suas por- 
+tas de vidraças, e no meio um grande, 
+para a imagem de N. Snr. 11 - de S. Lucas * 
+os almarios são todos forrados dentro de 
+selim cramesim, as portas da banda de 
+dentro são forradas de sedas de várias 
+côres sc. damasco , veludo, setim , etc. 
+a madeira é de páo de cheiro de Jaca- 
+randá , e outras madeiras de preço, de 
+várias cores, de tal obra que se avaliou 
+sómente das mãos , em cem cruzados : 
+fê-)o u'm irmão' da casa, insigne official. 
+
+Es tá assentado na capei la dos irmãos, 
+que é uma casa grande nova, de pedra 
+e cal, bem guarnecida, forrada de ce- 
+dro. Ao dia da cruz, á tarde se fez uma 
+célebre trasladaçao da igreja para adi- 
+ta capei la • foi o padre visitador á igre- 
+ja, com sua capa d’asperges, e outros 
+dous padres com capas os mais , que 
+eram por todos dezoito, revestidos em 
+
+
+
+alvas e sobrepellizes : levava o padre de- 
+baixo do pallio o saneio lenho, seis pa- 
+dres as varas, dous a imagem de Nos- 
+sa Senhora, que também ficava debaixo 
+do palio; tres, as Lres cabeças das onze inii 
+virgens, e outras relíquias ; os mais leva- 
+vam suas velas de cera branca nas mãos, 
+e seguia-se a cruz de prata, ethuribulo. 
+Começando a procissão a entrar pela sa- 
+chrislia , a gente arrombou a grade , e 
+entrando os homens sómente , acompa- 
+nharam as relíquias, porque não sofriam 
+bem participarmos sem elles de tama- 
+nha alegria e consolação : a capelia e cor- 
+redores estavam mui bem ornados de vá- 
+rias sedas, alcatifas, guadamicís , pai- 
+mas com outros ramos frescos. Na pro- 
+cissão houve boá musica de vozes, frau- 
+tas, eorgãos; em alguns passos estavam 
+certos estudantes, com seus descantes, 
+e cravos, a que diziam ps a imos , c al- 
+guns motetes, e também recitaram epi- 
+grammas ássanctas reliquias. Com esta 
+solemnidade e devoção, chegamos áca- 
+pella aonde houve completas solemnes : 
+foi tanta a devoção dos cidadãos que-se 
+não fartavam devir muitas vezes visitar 
+as reliquias, e os estudantes continua- 
+
+
+
+— fiâ- 
+
+
+
+ram muitos dias, gastando muitas heras 
+em oracâo , rezando seus rosários. Os 
+padres e irmãos tem nésta cnpeJla mui- 
+ta devoção e oração contínua , e assim 
+as relíquias, como os painéis da paixão, 
+de que está cercada a capella o pedem. 
+Algumas pessoas de fóra fizeram algu- 
+mas esmolías, sc. um frontal, vestimen- 
+ta e sobreceo de veludo verde, uma cai- 
+xa de prata, em que está a relíquia de 
+8. ChriatuvSo,- outros deram algumas se- 
+das, e botijas de azeite para a alam- 
+patia \ as mulheres já que náo gosavam 
+da festa, por ser dentro do casa, mos- 
+traram a muita devoção que tem ás sane- 
+ias virgens, em darem os melhores es- 
+pelhos que t i n h a m para vi d raças , e al- 
+guns delles tinham mais de um palmo 
+em quadro. E o padre visilador nesta 
+parte fez mais frueto com seu rei Í cario 
+em tirar os espelhos, que os pregadores 
+com as pregações. 
+
+Chegadas outra vez as monções do 
+sul, no fim de Junho, partimos para 
+Pernambuco, padre visitador, padre Ro- 
+drigo de Freitas, com outros padres e 
+irmãos, que por todos éramos quatorze ; 
+não foi o padre Provincial, porque fica- 
+
+
+
+va muito mal na Bahia. A d segundo dia 
+com vento contrário, arribamos ao mor- 
+ro de S. Paulo, barra de Tinharê, do- 
+ze léguas da Bahia, aonde estivemos on- 
+ze dias, sem fazer tempo para continuar- 
+mos a viagem. Aqui tivemos dia de S. 
+Joao Bnplista , S. Pedro, e S, Paulo , 
+cm osquaes dizíamos missa em umTeU 
+jupaba de palha; os irmãos passageiros 
+e marinheiros, com mungaram nestas fes- 
+tas : passavamos estes dias com boa mu- 
+sica , que alguns irmãos de boas falias 
+faziam frequentemente ao som de uma 
+suave frauta, que de noite nos consola- 
+vam , e de madrugada nos espertavam 
+com devotos e saudosos psalmos e can- 
+tigas, Pelo navio ser de casa è andar- 
+mos bem acomodados, sempre fomos no 
+mar providos de todo o necessário, as- 
+sim na saude como enfermidades , tão 
+bem como em casa. E nestes dias o fo- 
+mos de vários pescados com que todo o 
+dia se fartava o navio: algumas vezes 
+hiamos gastar as tardes com boa musN 
+ca, e práticas espiriluaes, sobre um fres- 
+co rio á vista do mar ; e pelo lugar ser 
+solitário causava não pequena devoção: 
+de quando em quando pescavamos para 
+
+
+
+— 64 — 
+
+
+
+aliviar as moléstias que com sigo traz unia 
+arribada* Aqui nos visitou um padre nos- 
+so que risiUia no Caiuamü, com um 
+bom refresco de uma vítel la, porco, gal- 
+linhas, patos, e outras aves, e fruetas, 
+com muita caridade. 
+
+Daqui partimos o segundo de Ju- 
+lho, e aos 3 4 do mesmo, dia deS. Boa- 
+ventura, perto do meio dia, deitámos fer- 
+ro no arrecife de Pernambuco, que dis- 
+ta da villa uma boa légua. Logo vieram 
+dois irmãos com rede ecavaHos, em que 
+fomos, e no collegio fomos recebidos do 
+Padre Luiz da Graã, Reitor, e dos 
+mais padres e irmãos com extraordiná- 
+ria alegria e caridade* Ào dia seguinte 
+se festejou dentro de casa como cá é 
+costume o mar ty rio do padre Ignacío 
+{PAzevedo e seus companheiros , com 
+uma oração em verso no refeitório’, ou- 
+tra em lingua d’ Angola, que fez um 
+i r m ão de 14 a n nos , co ni t an ta graça, 
+que a todos nos alegrou , e tornando-a 
+em poríuguez com tanta devoção que 
+não havia quem se tivesse com lagri- 
+mas* No tempo do repouso, que estava 
+bem enramado o chão juncado d e man- 
+gericões, se explicaram alguns enigmas 
+
+
+
+e deram prêmios. A 1 tarde fomos me- 
+rendar á horta, que tem muito grande, 
+e dentro delia um jardim fechado com 
+muitas hervas cheirosas, eduasruas de 
+pilares de tijolo com parreiras , e uma 
+fructa que chamam maracujá, sadia, 
+gostosa , e refresca muito o sangue era 
+tempo de calma ; tem ponta d’azedo : é 
+fructa estimada. Tem um grande ru- 
+mei ral de que colhem carros de romaãs, 
+figueiras de Portugal , e outras fruclas 
+da terra. E tantos melões , que não ha 
+esgota-los, com muitos pepinos e outras 
+boas commodidades. Também tem um 
+poço , fonte e tanque , ainda que não é 
+necessário para as larangeiras , porque 
+o ceu as rega : o jardim é o melhor e 
+mais alegre que vi no Brazil , e se es- 
+tivera em Portugal também se podéra 
+chamar jardim. 
+
+Logo á quarta feira fizeram os ir- 
+mãos estudantes um recebimento ao pa- 
+dre visitador dentro em casa : no tem- 
+po do repouso recílou^se uma oratjíio em 
+prosa, outra em verso, outra em poriu- 
+guez, outra na lingua brazilica , com 
+muitos epigrammaa. Acabada a festa 
+lhe fez o padre outra, distribuindo por 
+
+5 
+
+
+
+todos relicários, A gnus-Dei, contas ben- 
+tas , relíquias, imagens , : etc. Também 
+se leu a patente, e todos deram a obra 
+ao padre tomando-lhe a benção. 
+
+boi. o padre mui frequentemente 
+visitado do tír. bispo, ouvidor geral, e 
+outros principaes da terra, edhe man- 
+daram muitas, vitellas , porcos, perus, 
+gallinhas e outras cousas, como conser- 
+vas, etc. ; e pessoa houve que da pri- 
+meda vez mandou passante de dez cru- 
+zados em carnes, farinhas de trigo de 
+Portugal , um quarto de vinho, etc. ; e 
+não contente com isto o levaram ás suas 
+fazendas algumas vezes, que são maio- 
+res e mais ricas que as da Bahia ; enes- 
+tás lhe fizeram grandes honras e gasa- 
+I ha dos, com tão grandes gastos que não 
+saberei contar; porque deixando apar- 
+te os grandes banquetes de extraordi- 
+nárias iguarias , o agasalhavam em lei- 
+tos de damasco cramesim, franjados de 
+ouro, e ricas colchas da índia; mas o 
+padre usava da sua rede como costu- 
+mava. Mandavam de ordinário caval- 
+los para seis dos nossos com seus feito- 
+res que nos acompanhassem todo o ca- 
+minho , e elles mesmos em pessoa vi- 
+
+
+
+
+— C7 — 
+
+hiiain receber o padre ao caminho duas, 
+Ires léguas, dando-nos pelo caminho 
+muitos jantares , almoços e merendas , 
+com grande abumlancia e mostras de 
+grande amor e respeito á Companhia. 
+Costumam elles a primeira vez que dei- 
+tam a moer os engenhos benze-los , e 
+neste dia fazem grande festa convidan- 
+do uns aos outros. O padre, a sua peti- 
+ção, lhes benzeu alguns, cousa que mui- 
+to estimaram. Vimos grande parte de 
+<16 engenhos que ha em Pernambuco , 
+com outras fazendas muito para ver. 
+Não fallo na frescura dos arvoredos, nem 
+
+
+
+
+nos muitos e grandes rios caudaes, por- 
+que é cousa ordinaria e com m um no 
+Brazil. 
+
+Trazia o padre visitador carias d’el- 
+rei para o capitão c ca m ara. Fizeram 
+grandes oferecimentos para tudo o que 
+o padre quizesse e ordenasse para bem 
+da christandade è governo da (erra. 
+
+Os estudantes de humanidades, que 
+são (ilhos dos principaes da terra, indo 
+o padre á sua classe, o receberam com 
+um breve dialogo, boa musica, tangen- 
+do e dançando mui bem \ porque se 
+prezam os pais de saberem elles esta 
+
+õ * 
+
+
+
+
+— 08 — 
+
+
+
+arte. O mestre fez umaoração em ]atim. 
+O padre lhes distribuiu coutas, relí- 
+quias , etc. 
+
+No fim de Julho se celebra no col- 
+legio a trasladação de uma cabeça das 
+onze mil virgens, que os padres alli 
+teem mui bem concertada, em uma tor- 
+re de prata : houve missa soíemne, pré- 
+guei-lhe das virgens com grande concur- 
+so de toda a terra, por haver jubileu, a 
+que commungou muita gente. O mes- 
+mo fiz na matriz dia da Assumpção de 
+Nossa Senhora, a petição dos mordomos, 
+que são os principaes da terra, e alguns 
+delles senhores d’engenhos de quatro e 
+mais mil cruzados de seu. Seis delles to- 
+dos vestidos de veludo e damasco de va- 
+rias cores o acompanharam até o púlpito, 
+e não é muito achar-se esta policia em 
+Pernambuco, pois é Olinda da Nova 
+Lusitania. 
+
+Alem do grande fructo, que se co- 
+lheu das missões que o padre fez a va- 
+rias partes aonde o padre Luiz daGraã 
+e eu pregavamos algumas vezes , con- 
+fessando muitos portuguezes e mulheres 
+fidalgas de dom , que não faltam nesta 
+terra. Dia havia em que commungayam 
+
+
+
+algumas trinta pessoas , afóra o grande 
+fruclo que um padre lingua fazia com 
+os iridios eeseravos deGuiné. Ordenou 
+o padre que andassem quatro padres em 
+missões uns quinze dias : fez-se grande 
+fructo, ba pti saram-se muitos indios e 
+escravos de Guiné , e muitos se casa- 
+ram em lei de graça, e ouviram grande 
+cópia de confissões , de que se seguiu 
+grande edificação para toda a terra. 
+
+O anno de üü houve tão grande sec- 
+ca e esterilidade nesta provincia (cousa 
+rara e desacostumada, porque é terra 
+de contínuas chuvas) que os engenhos 
+d’agua não moeram muito tempo , e as 
+fazendas de canaviaes e mandioca se 
+seccaram , por onde houve grande fo- 
+me , principalmente no sertão de Per- 
+nambuco, pelo que desceram do sertão 
+apertados pela fome soccorrendo-se aos 
+brancos quatro ou cinco mil Índios; po- 
+rém passado aquelle trabalho da fome , 
+os que poderam se tornaram ao sertão, 
+excepto os que ficaram em casa dos 
+brancos ou por sua ou sem sua vonta- 
+de. Também ficou um principal cha- 
+mado Mitaguaya , de grande nome en- 
+tre os indios do sertão , por ser grande 
+
+
+
+— 70 — 
+
+
+
+Jiiijhih e fallador. Este com intento e 
+desejo de ser chnsífio entregou um seu 
+filho ao padre Luiz da Graã , o qual 
+em breve tempo soube fallar portuguez, 
+ajud a r á missa , e aprendeu ler , es- 
+crever e contar* Tanto que o padre vi* 
+skadur chegou n Pernambuco logo o so- 
+bredito Mitagunya visitou por vezes o 
+padre, vestido de damasco com passa- 
+manes d T ouro , e sua espada na cinta, 
+pedindo-lhe com grande instancia qui- 
+zesse ir á sua aldeia e dar-lhe padres; 
+que se queria baptisar com lodos os 
+seus* Dando-lhe o padre boas esperan- 
+ças que os visitaria, fizeram-ihe cami- 
+nhos por m altos , e serras altíssimas 
+mais de uma légua, Quando lá fomos 
+nos vieram receber quasi duas léguas 
+da aldeia, e para gasalhado do padre 
+fizeram uma casa nova , mas por ser 
+em paragem de grande perigo por cau- 
+sa dos contrários, o padre Luiz daGraã 
+era de parecer que mio ficássemos al- 
+li aquella noite; mas o padre visita- 
+dor, para lhe agradecer a caridade da 
+casa nova , e os não desconsolar , antes 
+animar , dormiu alli aquella noite. EÍ- 
+)es nos deram a cear de sua pobreza 
+
+
+
+peixinhos de moqué assados, batatas, 
+cará, mangará, e outras fructas da ter- 
+ra , e o padre os convidou corá cousas 
+de Portugal. De noite tiveram seu so- 
+lemne e gracioso conselho defronte da 
+nossa casa, tendo uma grande fogueira 
+no meio como é costume , e juntos os 
+velhos principaes e grandes linguas, se 
+assentaram assim mis em uns pedaços 
+de páu , e alii com todo siso e maduro 
+conselho trataram certos pontos sobre 
+a sua estada naquelle sitio, vendo a 
+difficu Idade dos ma tios , a commod ida- 
+de do rio que tinham perto, a conjunc- 
+ção boa que tinham para se fazer chris- 
+tãos , com outras cousas que tratavam 
+com -muita graça. e gravidade, e resol- 
+veram' unoot-e que se fizesse tudo o que 
+o padre ordenasse para bem de sua es- 
+tada naquella terra, e poderem receber 
+nossa boa fé; e assim como o determi- 
+naram o cumpriram , porque estando 
+differenl.es nos pareceres, o sobredito 
+Milaguaya com outro grande principal 
+se ajuntaram por parecer do padre em 
+um sitio que o padre lhe assighalou , e 
+Logo se passaram paraelle, fundaram 
+a aldeia, e tem já feita igreja. Para is- 
+
+
+
+72 — 
+
+
+
+to foi destinado um padre lingua com 
+outro para companheiro, e dando or- 
+dem para que se acabasse a igreja com 
+diligencia, lhes começaram a ensinar 
+as cousas da fé. Sào passante de íiOO 
+almas as que se querem baplisar, e es- 
+pera-se que desça grande multidão de 
+gentios com a fama desta igreja. 
+
+Da visita se seguiu grande conso- 
+lação nos de casa com as muitas práti- 
+cas, avisos espirituaes, exhoríações das 
+regras, que o padre fez em quanto alli 
+os conversou. Deu profissão de quatro 
+votos aos padres Leonardo A rminio , 
+italiano, e ao padre Pero de Toledo, 
+hespanhol , que fora sete annos reitor 
+do collegio do Itio de Janeiro, ambos 
+bons letrados; e de coadjutores forma- 
+dos espirituaes a dois padres: a fes- 
+ta se fez dia de S. Jeronymo : pré- 
+gou o padre Luiz da Graã; tem mui- 
+to bom púlpito, e boas cousas e graça 
+em as propor: e assim nesta como nas 
+mais cousas é mui acceilo e amado de 
+todos da terra. Dia da Assumpção de 
+Nossa Senhora ordenou o Sr. bispo se- 
+te irmãos de missa, dando-lhe todas as 
+ordens em nossa igreja. 
+
+
+
+Não posso deixar de dizer nesta as 
+qualidades de Pernambuco, que dista 
+da equinocial para o sut oito graus, e 
+cem léguas da Bahia , que lhe fica ao 
+sul. Tem uma formosa igreja matriz de 
+tres naves , com muitas capei las ao re- 
+dor ; acabada ficára uma bua obra : lem 
+seu vigário com dois outros clérigos , 
+afora outros muitos que estão nas fa- 
+zendas dos porluguezes , que elles sus- 
+tentam á sua custa, dando-lhe meza 
+todo o armo e quarenta ou dez mil reis 
+de ordenado, afora outras aveniagens. 
+Tem passante de dois mil visinhos en- 
+tre viila e termo, com muita escrav;i- 
+ria de Guiné, que serão perlo de dois 
+mil escravos : os indios da terra são ja 
+poucos. A terra é toda muito chaã : o 
+serviço das fazendas é por terra e em 
+carros : a fertilidade dos canaviaes não 
+se póde contar ; tem 6(1 engenhos , que 
+cada um é uma boa povoação; lavram- 
+se alguns annos 300 mil arrobas de as- 
+sucar , e os engenhos não podem esgo- 
+tar a cana , porque em um anno se faz 
+dever para moer , e por esta causa a 
+não podem vencer , pelo que -moe cana 
+de Ires, quatro annos ; e com virem ca- 
+
+
+
+da anno quarenta navios oumííís n Per- 
+íiairibucq, náo podem levar todo o assa- 
+car : é terra de muitas creaçoes de va- 
+cas, porcos , gallinhas, etc.’ 
+
+A gente da terra é honrada : ha 
+homens muito grossos de 40 , 6o, e 80 
+mil cruzados de seu : alguns devem mui- 
+to pelas grandes perdas que teem com 
+esc ru varia de Guiné, que ihe morrem 
+muitos, e pelas demasias e gastos gran- 
+des que teem em seu tratamento." Ves- 
+tem-se e as mulheres e til hos de toda a 
+sorte de veludos, damascos e outras se- 
+das; e nisto teem grandes excessos: as 
+mulheres são muito senhoras, e nao mui- 
+to devotas. Também frequentam as mis- 
+sas, prégaçoes, confissões, etc. : os ho- 
+mens sáo tao briosos que compram gi- 
+netes de, §00 ej 300 cruzados, e alguns 
+teem tres, quatro cavallos dc preço. SSo 
+jnui dados a festas. Casando uma moça 
+honrada com um vianez, quesào os prin- 
+cipaes da terra , os parentes e amigos 
+se vestiram uns de veludo cramesim , 
+outros de verde, e outros de damasco 
+e sedas de várias cores , e os guiões e 
+sellas dos cavallos eram das mesmas se- 
+das de que iam vestidos. Aquelle dia 
+
+
+
+correram touros , jogaram canas , paio , 
+argolinha , e vieram dar vis (a ao colle- 
+gio para os ver o padre vjsilador ’ e por 
+esla festa sopóde julgar o que farão nas 
+mais , que são com m uns e ordinárias. 
+São sobre ludo dados a banquetes , em 
+que de ordinário andam comendo um 
+dia dez ou doze senhores de engenhos 
+juntos, e revésando-se desta maneira 
+gastam quanto leem, e de ordinário be- 
+bem cada anuo 10 mi! cruzados de vinhos 
+de Portugal ; e alguns annos bebèrão 
+oitenta mil cruzados dados em rol. Em- 
+fím em Pernambuco se acha mais vai- 
+dade que em Lisboa. Os vianezes são 
+senhores de Pernambuco, c quando se 
+faz algum arruido contra algum viancz 
+dizem em logar de ai que d’e!rei , ui 
+que de Viana , etc. 
+
+A villa está bem situada em logar 
+eminente de grande vista para o mar, 
+e para ã terra ; tem boa casaria de pe- 
+dra ecai, tijolo e telha: ternos aqui cot- 
+legio aonde resid'em vinte eum dos nos- 
+sos * sustentam-se bem, ainda que tudo 
+vai tresdobro do que em Portugal ; o edi- 
+fício é velho, mal acomodado, a igreja 
+pequena. Os padres leem uma lição de 
+
+
+
+— 7tí — 
+
+
+
+casos , outra de latim , e escola de lêr, 
+e escrever, prégam, confessam, e com 
+os índios , e negros de Guiné , se faz 
+muito íYucto ; dos portuguezes sâo mui 
+amados e lodos lhe tem grande respeito. 
+Nesta terra estão bem empregados, e 
+por seu meio faz Nosso Senhor muito, 
+louvado seja eile por tudo. 
+
+Acabada a visita de Pernambuco 
+aonde estivemos tres mezes, e chegadas 
+as monqâes dos Nordestes aos dezeseis 
+de Outubro, partimos para aBahia, no- 
+ve padres e tres irmãos acompanhando- 
+nos o padre Luiz da Grâa reitor, com 
+alguns padres do eollegio, até á barra, 
+que é uma legua : houve muitas lagrimas 
+e saudades á despedida, e não se po- 
+diam apartar do padre visilador, tao con- 
+solados e edificados os deixava, e com 
+estas saudades se tornaram cantando pe- 
+la praia as ladainhas, psalmos e outras 
+cantigas devotas. Estava já neste tempo 
+o nosso navio fóra da barra, e por o tem- 
+po ser algum tanto contrário para sair 
+andámos até alta noute aos bordos, não 
+podendo tomar o navio , e quando já o 
+tomámos foi á toa, e com calíir o padre 
+Rodrigo de Freitas ao mar, entre ona- 
+
+
+
+vio e barca donde o tirámos meio afo- 
+gado, mas foi Nosso Senhor servido que 
+não chegasse o desastre a mais : aquei- 
+la noule levámos a anchora, e com um 
+vento galerno, aos vinte chegámos a 
+Bahia. 
+
+Ao dia seguinte , por ser dia das 
+onze mil virgens, houve no collegio gran- 
+de festa da confraria das onze mil vir- 
+gens, que os estudantes tem a seu car- 
+go ; disse missa nova cantada um pa- 
+dre com diácono e subdiacono. Os pa- 
+drinhos foram o padre Luiz da Fonseca 
+reitor , e eu com nossas capas d’ asper- 
+ges. A missa foi offi ciada com boa ca- 
+peila dos indios, com suas frautas, e de 
+alguns cantores da sé , cora orgãos , e 
+cravo , e descantes ; e ella acabada , se 
+ordenou a procissão dos estudantes, aon- 
+de levámos debaixo do pallio tres cabe- 
+cas das onze mil virgens, e as varas le- 
+vavam os vereadores da cidade, eos so- 
+brinhos do Sr. governador. Saiu na pro- 
+cissão uma náu á vella por terra , mui 
+fermosa , toda embandeirada , cheia de 
+estudantes, e dentro nella iam as onze mil 
+virgens ricamente vestidas, celebrando 
+seu triumpho : de algumas janellas fal- 
+
+
+
+— 73 
+
+
+
+laratn á cidade , collegio , e uns anjos 
+todos mui ricamente vestidos ; da náu 
+se dispararam alguns tiros dHircabuzes : 
+eo dia cPantes houve muitas invenções 
+de fogo , na procissão houve danças , e 
+outras invenções devotas e curiosas. A’ 
+tarde se celebrou o maríyrio dentro da 
+mesma náu, desceu uma nuvem do Ceo, 
+e os mesmos anjos lhe fizeram um devo- 
+to enterramento, a obra foi devota e ale- 
+gre, concorreu toda a cidade por haver 
+jubileu e prégação, houve muitas confis- 
+sões, cummungarani perto de quinhen- 
+tas pessoas; e assim enjoados como ví- 
+nhamos , confessámos toda a mantida 2 
+Nosso Senhor seja com tudo louvado. 
+
+Tros semanas nos detivemos na Ba- 
+hia por o padre visiíador chegar mal 
+disposto d’ umas mordeduras de carrapa- 
+tos (que são tamaninos como piolhos do 
+gâllinha) dos quaes foi em Pernambuco 
+sangrado duas vezes, e se lhe encheu o 
+corpo todo de postem-as. Neste tempo foi 
+admiti ido na companhia um sacerdote 
+já homem de dias- que riella tinha vivido 
+perto de üO nnnos, E havendo um anno 
+que o Padre visita dor o dilatava^ mio 
+querendo aceitar sria fazenda, nunca 
+
+
+
+— 79 
+
+
+
+quiz entrar sem fazer primeiro adoaçfío 
+pública aoColiegio de toda a sua fazen- 
+da, escravaria^ terras, vuccas, e movei 
+que valeria tudo passante de oito mil 
+cruzados ; e náo quiz aceitar ser pro vi- 
+sor e adayão da sé, que o Sr. Bispo lho 
+mandou aceitasse sob pena d’ excomu- 
+nhão. 
+
+Aos 14 de Novembro partimos pa- 
+ra as partes do Sul, oito padres e qua- 
+tro irmãos; em aquelia tardo o dia se- 
+guinte, navegámos sessenta léguas com 
+bom tempo, e logo nos deu tal vento pe- 
+ia proa , que as tornamos quasi todas a 
+desandar. E tornando Nosso Senhor con- 
+tinuar com sua misericórdia , iios favo- 
+receu de maneira que aos $1 tom amos 
+a capital do Espirito. Sancto , que. dista 
+120 léguas da Bahia: fomos recebidos 
+dos padres com muita caridade, edoSr, 
+administrador, que estava na nossa cêi- 
+ca esperando o padre visHador, com 
+grande alvoroço e alegria: e logo man- 
+dou dous perús, eos da terra mandaram 
+vitellas, porcos, vaccas e outras mui- 
+tas cousas, conforme a possibilidade o 
+caridade de cada um : logo aos Wé se ce- 
+lebrou em casa a festa de Sane U Galha- 
+
+
+
+ri na , disse missa nova um dos padres 
+que vinha de Pernambuco , filho do go- 
+vernador do Paraguay; o qual sendo o 
+unico e herdeiro daquella governança, 
+fugiu ao pai , e entrou na Companhia : 
+o Sr. administrador foi seu padrinho, e 
+fez officiar a missa pelos de sua capella, 
+e os indios também ajudaram com suas 
+frautas : toda a inanhaa houve muitas 
+confissões, communhões e prégação. 
+
+Em quanto aqui estivemos foram os 
+nossos muito ajudados com a visita eex- 
+hórtaçÕes do padre visitador; fizeram 
+com elle suas confissões geraes : o padre 
+lhes fez praticas, e com ellas e mais 
+avisos espirituaes ficaram em extremo 
+. consolados. 
+
+Tem os padres nesta capital, tres lé- 
+guas da villa, duas aldèas de indios a 
+seu cargo , em que residem os nossos , 
+que terão tres mil almas espirituaes, afo- 
+ra outras aldêas que estão ao longo da 
+cosia, as quaes visitam algumas vezes, 
+que terão algumas duas mil pessoas en- 
+tre pagãos e christãos. Vespera da Con- 
+ceição da Senhora, por ser orago da al- 
+dèa mais principal, foi o padre visiíador 
+fazer-lhe a festa; os iudíos tarabem lhe 
+
+
+
+fizeram a sua : porque duas léguas da al- 
+dêa era um rio mui largo efermoso (por 
+ser o caminho por agua) vieram alguns 
+índios Murubixába, sc. principaes, com 
+muitos outros em vinte canoas mui bem 
+esquipadas, e algumas pintadas, enra- 
+madas e embandeiradas, com seus tam- 
+bores, pifa nos e fráutas, providos de mui 
+fermosos arcos e frechas mui galantes , 
+e faziam a modo de guerra naval, mui- 
+tas silladas em o rio arrebentando pou- 
+cos e poucos com grande grita , e pre- 
+passando pela canoa do padre lhe davam 
+o Ereiupe , fingindo que o cercavam e 
+cativavam: neste tempo um menino pres- 
+passando em uma canoa pelo padre vi- 
+siíador, lhe disse em sua lingua : Pay , 
+marápe guarimme nande popeçoari ? sc. 
+em tempo de guerra e cerco como estás 
+desarmado I e meteu-lhe um arco, e fre- 
+chas na mão. O padre assim armado, e 
+elles dando seus alaridos e urros, tocan- 
+do seus tambores, frautas e pifanos, le- 
+varam o padre até a aldêa , com algu- 
+mas danças que tinham prestes. O dia 
+da Virgem disse o Sr. administrador mis- 
+sa cantada, com sua capélla, e o padre 
+visitador pela manhãa cedo antes da mis- 
+
+
+
+sa baptizou sessenta e tres adultos, em 
+o qual tempo liou vo boa musica de vo- 
+zes c frautas, e na missa casou trinta e 
+seis em lei de graça , e deu a comnm- 
+nhão a trinta e- sete. 
+
+Por haver jubileu concorreu toda a 
+terra, e toda a manhaa confessámos ho- 
+mens e mulheres portuguezes ; houve 
+muitas communhões, e tudo se fez com 
+consolação dos moradores indios e nos- 
+sa. Acabado a missa houve procissão so- 
+lemne pela aldôa , com dança dos indios 
+a seu modo e á portugueza , e alguns 
+mancebos honrados também festejaram 
+o dia dançando na procissão, e repre- 
+sentaram um breve dialogo e devoto so- 
+bre cada palavra da Ave" Maria, e esta 
+obra dizem compoz o padre Álvaro Lo- 
+bo, e até ao BrazÜ chegam suas obras 
+c caridade. 
+
+Era para vêr os novos christãos, e 
+
+christãas sairem de suas ócm como co- 
+lônias , acompanhados de seus parentes 
+e amigos, com sua bandeira diante e 
+tamboril, depois do baptismo e casamen- 
+tos tornarem assim acompanhados para 
+suas casas. E as indias quando se vestem 
+vao tão modestas , serenas , direitas e 
+
+
+
+— 8 a — 
+
+
+
+pasmadas, que parecem estatuas encos- 
+tadas a seus pagens ; ea cada passo lhe 
+caem os pantufos, porque nao tem de cos- 
+tume* 
+
+Ao dia seguinte fomos a aldèa de 
+S. João, dahi meia legua por agua por 
+um rio acima mui fresco e gracioso, de 
+tantos bosques e arvoredos que se nao 
+via a terra , e escassa mente o Ceo : os 
+meninos da aldêa Unham feito algumas 
+siladas no rio, as quaes faziam a nado, 
+arrebentando de certos passos com gran- 
+de grita e urros , e faziam outros jogos 
+e festas n’agua a seu modo mui gracio- 
+sos , umas vezes tendo a canoa, outras 
+vezes mergulhando por baixo , e saindo 
+em terra todos com as maos levantadas 
+diziam, louvado seja Jesus: e vinham 
+tomar a benção do padre, os principaes 
+davam seu Ereiupe, pregando da vinda 
+do padre com grande fervor : chegámos 
+á igreja acompanhados dos índios , e os 
+meninos e mulheres com suas palmas 
+nas mãos, e outros ramalhetes de flores, 
+que tudo representava ao vivo o recebi- 
+mento do dia de Ramos. Porém neste 
+tempo ainda que os índios fazem a fes- 
+ta , tudo é pasmar tnaxíme as mulheres 
+
+6 # 
+
+
+
+
+— 84 — 
+
+
+
+do Payguaçu. Acabado o recebimento 
+houve outra festa de laranjadas, e não 
+lhe faltam laranjas , nem outras fructas 
+semelhantes com que as façam. Logo co- 
+meçaram com suas dadivas esão tao li- 
+beraes que lhes parece que não fazem 
+nada senão dão logo quanto tem : e é 
+grande injuria para elles não se lhe acei- 
+tar, e quando o dão não dizem nada, 
+mas pondo perús, gallinhas, leitões, pa- 
+pagaios, tuins reaes, Sec. aos pés do pa- 
+dre se tornavam logo. 
+
+Ao dia seguinte baptisou o padre 
+visitador trinta e ires adultos , e casou 
+na missa outros tantos em lei de graça, 
+eludo se fez com as mesmas festas. Es- 
+tavam estes indios em seu sitio maí ac- 
+comodados , e a igreja la caindo : fez o 
+padre que se mudassem a outra parte , 
+o que fizeram com grande consolação 
+sua. 
+
+Ha nesta terra mais gentio para con- 
+verter que em nenhuma outra capitania ; 
+deu o padre visitador ordem , com que 
+fossem dous padres dalii vinte eoito lé- 
+guas a petição dos indios, que queriam 
+ser christãos : espera-se grande frivcto 
+desta missão, e que deceram logo qua- 
+
+
+
+tro ou cinco mil almas, e ficará porta 
+aberta para decer grande multidão de 
+gentios : para o qual e fiei to o governador 
+desta terra Vasco Fernandes Coutinho 
+(filho daquelle Vasco Fernandes Couti- 
+nho que fez as maravilhas em Malaca 
+detendo o elefante que trazia a espada 
+na tromba) deu grandes provisões sobre 
+graves penas que ninguém os fosse sal- 
+tear ao caminho, deu-lhe tres léguas de 
+terra que os índios pediam , e perdão 
+geral d’a]gumas mortes de brancos e ale- 
+vántamentos que ti n hão antigamente fei- 
+to , e quando foi ao assinar da provisão 
+não na quiz lêr , nem viu o que dizia, 
+antes vindo-a sellar a nossa casa, disse 
+que tudo o que o padre visitador pozes- 
+se havia por bem , e que pedisse tudo 
+quanto quizesse em favor dos índios, que 
+elle o aprovaria logo. 
+
+Os portuguezes tem muita escrava- 
+ria destes indios christãos : tem elles 
+uma confraria dos Reis em nossa igreja, 
+e por ser antes do natal quizeram dar 
+vista ao padre visitador de suas festas. 
+Vieram um domingo com seus alardos á 
+portugueza c a seu modo, com muitas 
+danças, folias, bem vestidos, eo rei e 
+
+
+
+a rainha ricamente ataviados , com ou- 
+trcs principaes e confrades da di ta con- 
+fraria : fizeram no terreiro da nossa igre- 
+ja seus caracoes, abrindo e fechando com 
+graça por serem mui ligeiros, e os ves- 
+tidos não carregavam muito a alguns , 
+porque os nao tinham. O padre lhe man- 
+dou fazer uma pregação na lingua , de 
+como vinha a consola-los e trazer-lhes 
+padre para os doutrinarem , e do gran- 
+de amor com que Sua Magestade lhos 
+encomendava } ficaram consolados e ani- 
+mados, e muito mais com os relicários 
+que o padre deitou ao pescoço do rei , 
+rainha , e outros principaes. Os poríu- 
+guezes recebem o padre nesta terra com 
+tantas honras e mostras d’amoí, que não 
+ha mais que pedir. O Sr. governador e 
+mais principaes da terra o visitaram mui- 
+tas vezes, e porque o padre lhe trazia 
+carta d’ El Rei , e aos mais da camara 
+e governo davilla, fizeram quanto o pa- 
+dre lhe pediu para bem da cbristanda- 
+de : enao contentes com as dadivas pas- 
+sadas, levando o padre ás suas fazendas 
+lhe deram muitos banquetes de muitas, 
+exquisifas e várias iguarias. E em uin 
+delles , depois de sermos seis da Corri- 
+
+
+
+— íl7 — 
+
+
+
+panhia bem servidos, tirando as toalhas 
+de cima , começou o segundo , e este 
+acabado, o terceiro, tudo com tanta or- 
+dem, limpeza, concerto e gasto , que 
+nos espantava , e em quanto comemos 
+não faziam senão mandar como as es- 
+quipadas com varias iguarias ao padre, 
+que ficaram em casa, e por o caminho 
+ser por agua e breve, tudo chegava a 
+tempo. Este é o respeito que por cá se 
+tem ao padre e aos mais da Companhia. 
+Nosso Senhor lho pague. 
+
+Na barra deste porto está uma er- 
+mida de N. Senhora, chamada da Pe-: 
+na, e certo que representa a Senhora 
+da Pena de Cintra, por estar fundada 
+sobre uma altissima rocha de grande 
+vista para o mar e para a terra : a ca- 
+pella é de abobada pequena, mas de 
+obra graciosa e bem acabada. Aqui fo- 
+mos em romaria dia de S. André, e to- 
+dos dissemos missa com muita consola- 
+ção, e V, R. a foi bem encommendado 
+á Senhora com toda essa Província, o 
+que também fazíamos em as mais ro- 
+marias e continuam ente em nossos sa- 
+crifícios , e eu sou o que ganho pela 
+muita consolação que tenho com tai 
+
+
+
+— G8 — 
+
+
+
+lembrança ; e pois a devo a V. R. a e 
+aos mais padres e irmãos dessa Provín- 
+cia por tantas vias. Este dia nos aga- 
+salhou o Sr. governador com muita ca- 
+ridade. 
+
+Esta capitania do Espirito Santo é 
+rica de gado e algodões : tem seis en- 
+genhos de assucar e muitas madeiras 
+de cedros e paus de balsamo , que são 
+arvores altíssimas; picao-se primeiro e 
+dei tão um oleo suavíssimo de que fa- 
+zem rosários, e é unico remedio para, 
+feridas. A villa é de N. Senhora da Vic- 
+toi-ia : terá mais de 150 visinhos , com 
+seu vigário. Está mal situada em uma 
+ilha cercada de grandes montes e ser- 
+ras , e se não fora um rio muito fermo- 
+so que lhe corre pelo pé , ainda fora 
+mais manencolisada do que é, porque 
+pouca mais vista terá que a do rio. ■ 
+
+Os padres tem uma casa bem acom- 
+modada com sete cubiculos, e uma igre- 
+ja nova e capaz : a cerca é cheia de 
+muitas larangeiras , limeiras doces , ci- 
+dreiras , acajús e outras fructas da ter- 
+ra , com todo o genero de hortaliça de 
+Portugal. Vivem os nossos d’esmolas , 
+e são muito bem providos, e o collegio 
+
+
+
+— Sfl — 
+
+
+
+do Rio os ajuda com as cousas de Por- 
+tugal , como também faz ás duas casas 
+de Piratininga e S. Vicente, por serem 
+a elle annexas e entrarem no numero 
+das cincoenta para que tem dote. 
+
+Do Espirito Santo partimos para o 
+Rio de Janeiro que dista dahi oitenta 
+léguas. Dois ou Ires dias tivemos bom 
+tempo, e logo nos deu um temporal tão 
+forte , que foi necessário ficarmos arvo- 
+re secca quasi dois dias com muito pe- 
+rigo, por estarmos sobre uns baixos dos 
+Guaitacazes mui perigosos e nSo muito 
+longe da costa : alli estivemos a Deus 
+misericórdia, e cada um se encommen- 
+dava a N. Senhora quanto podia por 
+vermos perto a morte. Deste perigo nos 
+livrou Deos por sua bondade : e aos 20, 
+vespera de S. Thomé , arribámos ao 
+Rio : fomos recebidos do padre Ignacio 
+Tholosa , reitor, e mais padres, e do 
+Sr. governador , que manco de um pé 
+com os principaes da terra veio logo a 
+praia com muita alegria, e os da forta- 
+leza também a mostraram com a salva 
+do sua artilharia. Neste collegio tive- 
+mos o Natal com um presepio muito 
+devoto , que fazia esquecer os de Por- 
+
+
+
+— 00 — 
+
+
+
+tugal. Também cá N. Senhor dá as 
+mesmas consolações , e aventajadas. O 
+irmão Bernabé Telo fez a lapa, e ás 
+noites nos alegrava com seu birimbáu. 
+
+Trouxemos no navio uma relíquia 
+do glorioso Sebastião, engastada em 
+um braço de prata. Esta ficou no na- 
+vio para a festejarem os moradores e 
+estudantes como desejavam , por ser 
+esta cidade do seu nome , e ser elle o 
+padroeiro e protector. Uma das oitavas 
+á tarde se fez uma celebre festa. O Sr. 
+governador com os mais portuguezes 
+fizeram um lustroso alardo de arcabu- 
+zaria , e assim juntos com seus tambo- 
+res, pi faros e bandeiras foram á praia : 
+o padre visitador com o mesmo gover- 
+nador e os principaes da terra e alguns 
+padres nos embarcámos n’uma grande 
+barca bem embandeirada e enramada : 
+nella se armou um altar e alcatifou a 
+tolda com um pallio por cima ; acudi- 
+ram algumas vinte canoas bem esqui- 
+padas, algumas delias pintadas, outras 
+empennadas , e os remos de varias co- 
+res. Entre cilas vinha Marli m Affonso, 
+comnicndador de Christo, indio antigo 
+,Abaeíê e moçacára . sc. grande cavai- 
+
+
+
+leiro e valente , que ajudou muito os 
+portuguezes na tomada deste Rio. Hou- 
+ve no mar grande festa de escaramuça 
+naval, tambores, pi faros e frautas , 
+com grande grita dos índios ; e os por- 
+tuguezes da terra com sua arcabuzaria 
+e lambem os da fortaleza dispararam 
+algumas peças d^rtilharia grossa : com 
+esta festa andámos barlaveníeando um 
+pouco á vella , e a santa relíquia ia no 
+altar dentro de uma rica charola , com 
+grande apparato dc vellas accesas, mu- 
+sica de canto d’orgão , etc. Desembar- 
+cando viemos em procissão até á mise- 
+ricórdia , que está junto da praia , com 
+a relíquia debaixo do pallio : as varas 
+levaram os dacamara, cidadãos princi- 
+paes, antigos, e conquistadores daquel- 
+la terra. Estava um lhe atro á porta da 
+misericórdia com uma tolda de uma vel- 
+la , e a santa relíquia se poz sobre um 
+rico altar em quanto se representou um 
+devoto dialogo do martyrio do santo , 
+com choros e várias figuras muito ri- 
+camente vestidas; e foi asseteado um 
+moço atado a um páu : causou este es- 
+pectáculo muitas lagrimas de devoção 
+e alegria a toda a cidade por represen- 
+
+
+
+92 — 
+
+
+
+tar muito ao vivo o martírio do sancto, 
+nem faltou mulher que viesse á festa; 
+pur onde acabado o dialogo, por a nos- 
+sa igreja ser pequena Jbc préguei no 
+mesmo theátfo dos milagres e mercês, 
+que tinham recebido deste glorioso már- 
+tir na tomada deste Rio, a qual acaba- 
+da deu o padre visilador a beijar a re- 
+líquia a todo o povo e depois continuá- 
+mos com a procissão e dança até nossa 
+igreja; era para vêr uma dança de me- 
+ninos indios, o mais velho seria de oito 
+annos, todos nuzinhos, pintados de certas 
+cores aprazíveis com seus cascavéis nos 
+pés, e braços, pernas, cinta, e cabe- 
+ças, com varias invenções de diademas 
+de penas, colares e braceletes ; parece- 
+me que se os viram nesse reino, que an- 
+daram todo o dia a traz clles : foi amais 
+aprasivel dança que destes meninos cá 
+vi; chegados á igreja foi a sancta relí- 
+quia collocada no sacrario para consola- 
+ção dos moradores que assim o pediram. 
+
+Tem os padres duas aldêas de in- 
+dios, uma delias de S. Lourenço, unia 
+legua da cidade por mar, e a outra de 
+S. Barnabé, 7 léguas também por mar, 
+terão ambas tres mil indios christãos. 
+
+
+
+— 93 
+
+
+
+Foi o padre visilador á deS, Lourenço , 
+aonde residem os padres, e dia dos Reis 
+lhe disse -missa cantada oficiada pelos ín- 
+dios em canto tporgâo com suasdrautas : 
+casou alguns em lei da graça, e deu a 
+communhao a outros poucos, Eu bapti- 
+zei dois adultos somente, por os mais 
+serem todos christãos, 
+
+Esta capitania do Rio dista da Equi- 
+nocial i.3 graus para o sul , e da Bahia 
+130 léguas, é muito sadia, de muitos 
+bons ares e aguas : no verão tem boas 
+calmas algumas vezes, e no inverno mui 
+bons frios; mas em geral é temperada: 
+o inverno se parece com a primavera 
+de Portugal, tem uns dias formosíssimos 
+ião aprazíveis e saiu ti feros que parece 
+estão os corpos bebendo vida: é terra 
+mui fragosa e muito mais que a Serra 
+da Estrella ; tudo são serranias e roche- 
+dos espantosos , e tem alguns penedos 
+tão altos que com tres tiros de frecha 
+não chega um homem ao chão e ficam 
+todas as frechas pregadas na pedra por 
+causa da grande altura ; desta serra des- 
+cem muitos rios caudaes que de quatro 
+e sete léguas se vê alvejar por antre ma- 
+tos que se vão ás nuvens, e do pé de 
+
+
+
+— 94 — 
+
+algumas destas serras até riba ha uma 
+grande jornada ; são todas estas serras 
+cheias de muitas e grandes madeiras de 
+cedros de que se fazem canoas tão lar- 
+gas de um só páu, que cabe uma pipa 
+atravessada; e de comprimento que le- 
+vam dez, doze remei ros por banda e 
+carregam cem quintaes de qualquer cou- 
+sa, e outras muito mais. Ha muito? paus 
+de sandalos brancos, aquila e noz mas- 
+cada e outros páus reaes muito para vêr. 
+Agora se descubriu um páu que tinge 
+de amarello , como o brazil vermelho ; 
+é pau de preço é abundante de gados, 
+porcos e outras criações ; dãd-se nella 
+marmellos, figos, romeiras, e também 
+trigo se o semeam ; a um grão respon- 
+dem 800 e mais , e cada grão dá 10 e 
+sessenta espigas dos quaes umas estão 
+maduras, outras verdes, outras nascem ; 
+íambem se dão rosas, cravos vermelhos, 
+cebolas cecem , arvores d’espinho, to- 
+do o genero d’hortaliça de Portugal, as 
+canas também se dão bem , e tem tres 
+engenhos de assucar, èmfim é terra mui 
+farta. 
+
+À cidade está situada em um mon- 
+te de boa vista para o mar, e dentro da 
+
+
+
+barra tem uma bahia que bem parece 
+que a pintou o supremo pintor e archi- 
+tecto do mundo Deos nosso Senhor, e 
+assim é cousa fermosissima e a mais 
+aprasivel que ha em todo oBrazil, nem 
+lhe chega a vista do Mondego e T ejo; é tão 
+capaz que terá %Q léguas ern roda cheia 
+pelo meio de muitas ilhas frescas de gran- 
+des arvoredos, e não impedem a vista 
+umas ás outras que é o que lhe da gra- 
+ça ; tem a barra meia legua da cidade, 
+e no meio delia urna lagea de sessenta 
+braças de comprido, ebem larga que a 
+divide gelo- meio, e por ambas as partes 
+tem canal bastante paíanáus da Índia; 
+nesta lagea manda El-Rei fazer a forta- 
+leza, e ficará cousa inexpugnável, nem 
+se lhe poderá esconder um barco, a ci- 
+dade tem idOvisinhos com seu vigário, 
+e muita escra varia da terra. 
+
+Os padres tem aqui o melhor sitio 
+da cidade; tem grande vista com toda 
+esta enseada defronte dasjanellas : tem 
+começado o edifício novo, e tem já Vò 
+cubículos de pedra e cal que não dão 
+vantagem aos de Coimbra, antes lha 
+levam na boa vista; são forrados de ce- 
+dro ; a igreja é pequena , de taipa ve-. 
+
+
+
+— 96 
+
+
+
+lha ; agora se começa a nova de pedra 
+e cal, todavia tem bons ornamentos com 
+uma custodia de prata dourada para as 
+endoenças , uma cabeça das onze mil 
+virgens, o braço de S. Sebastião com 
+outras relíquias , uma imagem da Se- 
+nhora de S. Lucas. Á cerca é cousa 
+fermosa ; tem muitas mais laranjeiras 
+que as duas cercas d’Evora , com um 
+tanque e fonte; mas não se bebe delia 
+por a agua ser salobra; muitos marme- 
+leiros , romeiras, limeiras, limoeiros e 
+outras fructas da terra. Também tem 
+uma vinha que dá boas uvas, os me- 
+lões se dão no refeitório quasi meio an- 
+no, e são finos: nem faltam couves mer- 
+cíanas bem duras, alfaces, rabaos e ou- 
+tros generos d’hortaliça de Portugal em 
+abundancia : o refeitório é bem provido 
+do necessário ; a vacca na bondade e 
+gordura se parece com a d’Entre-Douro 
+e Minho; o pescado é vario e muito, 
+e são para vêr as pescarias da sexta fei- 
+ra , e quando se compra vai o arratel a 
+-quatro réis, e se é peixe sem escama a 
+real e meio, e com um tostão se farta 
+toda a casa, e residem nella de ordiná- 
+rio §8 padres e irmãos afora a gente, 
+
+
+
+que é muita, e para todos ha. Duvida- 
+va eu quai era melhor provido, se ore- 
+íeitorio de Coimbra se este , e não me 
+sei determinar : quanto ao espiritual se 
+parece na observância, bom concerto e 
+ordem com qualquer dos bem ordena- 
+dos de Portugal : e esfes padres velhos 
+são a mesma edificação e desprezo do 
+mundo, e esta frui ta colheram cá por 
+estes matos sem pratica nem conferen- 
+cias, e são um espelho de toda a virtu- 
+de , e muito temos os que de lá viemos 
+para andar, se havemos de chegar a 
+tanta perfeição da solida e verdadeira 
+virtude da Companhia. 
+
+Nasoitavas do Natal ouvio o padre 
+visitador as confissões geraes , e reno- 
+varam-se os votos dia de Jesus, eaquel- 
+le dia préguei em nossa igreja, houve 
+muitas confissões e communhões por cau- 
+sa da festa e jubileu. Por se irem aca- 
+bando as monções dos nordestes quiz o 
+Padre visilar primeiro a casa de S. Vi- 
+cente e Piratininga para na volta estar 
+n’esle coliegio de vagar : daqui partimos 
+depois dos íleis para S. Vicente que dei- 
+ta daqui 40 léguas, e é a derradeira ca- 
+pitania : fizemos o caminho á vista de 
+
+
+
+terra v e toda ó cheia de ilhas mui ler- 
+mos as, cheias do pássaros o pescado. 
+Chegámos em seis dias por termos sem- 
+pre calmarias á barra do Rio, nomea- 
+do dn JBuriquioea 7 sc. cova cios bogíos, 
+e por o nome corrupto Berlioga, aonde 
+está a nomeada fortaleza para que an- 
+tigamente degradavam os malfeitores: 
+a fortaleza é cousa fermosa , parece-se 
+ao longe com a de Beiem , e tem ou- 
+tra mais pequena defronte, e ambas se 
+ajudavam uma á outra no tempo das 
+guerras. Daqui á villa de Santos sáo 
+quatro ieguas : sabendo o padre Pedro 
+Soares superior daquella casa yeio pelo 
+rio duas léguas com outro padre, e che- 
+gou á villa já de noite: o capitão com 
+os prhicipaes da terra estavam esperan- 
+do o padre visitador na praia e o leva- 
+ram até á igreja matriz por não haver 
+nlli outra, a qual tinham bem allumia- 
+da , concertada e enramada , e dahi o 
+levaram a casa; depois mandaram a cea 
+de diversas aves com muitos doces. Ao 
+dia seguinte depois de jantar partimos 
+para 8. Vicente, e caminhando Ires lé- 
+guas por um grande e fennoso rjd cheio 
+de uns passaros vermelhos que chamam 
+
+
+
+
+— 99 
+
+
+
+Guará , dos fermosos desta terra , os? 
+quaes são como pegas: os bicos sao de um 
+bom palmo, e na ponta revoltos, e tera 
+omí compridas pernas: nascem estes pás- 
+saros pretos, depois so fazem pardos, de- 
+pois brancos , quarto loco ficam de um 
+encarnado gracioso , quinto ioco ficam 
+vermelhos mais que grâa , e nesta fer- 
+mosissima cor permanecem. Vivem jun^ 
+to d’ afftíta saltada è nella se criam esus- 
+tentam. Chegámos de noite a casa de 
+S. Vicente, fomos recebidos dos padres 
+e mais da terra com grande caridade. 
+Dia do martyr Sebastiáo, que lambem 
+era domingo do Sacramento e havia fes- 
+ta na matriz lhe préguei : concorreu to- 
+da a terra a ouvir o companheiro, do vi- 
+sitado 1 /, e padre rei riol : Houve muitas 
+confissões e commtinhÕes assim na nos- 
+sa- casa como na matriz. 
+
+Desejaram os padres de Piratinin- 
+ga que o padre visitado? se achasse na- 
+quella casa aos 2á de Janeiro, dia da 
+conversão de S. Paulo, por ser orago da 
+nossã igreja : partimos uma segunda fei- 
+ra, e caminhámos duas léguas por agua, 
+e- uma por terra, e fomos dormir em um 
+teijupaba ao pé de uma serra ao longo 
+
+
+
+— 100 — 
+
+
+
+de um fermoso rio de agua doce que des- 
+cia covn grande impelo de uma serra tão 
+alta, que ao dia seguinte caminhámos 
+até ao meio dia, chegando ao cume bem 
+cançados : o caminho é tão Íngreme, 
+que ás vezes iamos pegando com as mãos. 
+Chegando ao Paraná /râca&íí sc, lu- 
+gar donde se vê o mar , descubrimos 
+o mar largo quanto podíamos alcançar 
+com avista, euma enseada demangaes 
+e braços de rios de comprimento de oi- 
+to léguas, e duas etres de largo, cousa 
+muito para vêr; e parecia um pannode 
+armar : em toda esta terra enche a 
+maré e ficando vasia fica cheia de os- 
+tras 7 caranguejos , mexilhões , brigui- 
+gões e outras castas de mariscos : aquel- 
+le diá fomos dormir junto a um rio de 
+agua doce , e todo caminho é cheio de 
+tijucos, o peor que nunca vi, e sempre 
+iamos subindo e descendo serras altís- 
+sima s, e passando rios caudaes de agua 
+frigidíssima. Ào 3.° dia navegámos to- 
+do ô dia por um rio de agua doce, dei- 
+tados em uma canoa de casca de arvo- 
+re em a qual alem do fato iam até &ü 
+pessoas : iamos voando a remos, e da bor- 
+da dâ eanôa até áagua havia meio pai- 
+
+
+
+ino e ainda que não havia perigo de dar- 
+mos á costa não faltava um não peque- 
+no, que era dar nos paus e ás vezes 
+dando a canõa com grande impelo fica~- 
+va atravessada, Era necessário guardar 
+rosto a olhos ; porem a navegação é gra- 
+ciosa por o ser a embarcação, e o rio mui 
+alegre, cheio de muitas flores efructas, 
+do que iarnos tocando , quando a gran- 
+de corrente nos deixava : chegando a 
+peaçaba : sc* lugar onde se desembar- 
+cam, demos logo em uns campos cheios 
+de mentrastos. Aquella noite nos aga- 
+salhou um devoto , com galinhas , lei- 
+tões , muitas uvas, tigos de Portugal, 
+camarinhas brancas e pretas e umas 
+fructas amare! las de feição e tamanho 
+de cerejas, mas não tem os pés compri- 
+dos. Ao dia seguinte vieram os priiici- 
+pães da villa tres léguas receber o pa- 
+dre: todo o caminho foram escaramu- 
+çando ,e correndo seus ginetes , que os 
+têem bons, c os campos são fermosis- 
+simos , e assim acompanhados com al- 
+guns $0 de cavallo, e nós também a ca- 
+vallo chegámos a uma cruz, que está si- 
+tuada sobre a villa, adonde estava pres- 
+tes um altar debaixo de uma fresca ra- 
+
+
+
+mada, e todo mais caminho feito um 
+jardim dêramos: dali i levou o padre vi- 
+sitador uma cruz de prata doirada com 
+o sancto lenho e outras relíquias, que 
+o padre deu áquella casa; e eu levava 
+uma grande relíquia dos sanclos The- 
+banos : fomos em procissão até á igre- 
+ja com uma dança de homens de espa- 
+das ^ e outra dos meninos da escola ; 
+todos iam dizendo seus ditos ás sane- 
+las relíquias ; chegando á igreja demos a 
+beijar as relíquias ao povo. Ao dia se- 
+guinte disse o padre vis itad-or missa' com 
+diácono e subdiacono, oíhciada em can- 
+to d^rgão pelos mancebos da terra. Hou- 
+ve jubileu plenário, confessou-se ecom- 
+mungou muita gente: préguei-lhe cia 
+conversão do Apostolo, E em tudo se viu 
+grande alegria e consolaçáo no povo, e 
+muito mais dos nossos, que com gran- 
+de amor, no meio djnquelle sertão c ca- 
+bo do mundo, nos receberam e agasalha- 
+ram com extraordinária alegria e cari- 
+dade. 
+
+Em Piratininga esteve o padre visi- 
+íador qiiasi todo o inez de Fevereiro , 
+consolando e animando os nossos : ouviu 
+as confissões geraes ; foi visitado dos 
+
+
+
+— io;s — 
+
+
+
+principaes Ja terra, muitas vezes foi a 
+uma aldòa de Nossa Senhora dos Pi- 
+nheiros da Conceição. Osindios o rece- 
+beram com muita festa como u costu- 
+mam, mandando de sua pobreza* Tam- 
+bém foi a outra aidêa dahiduas léguas: 
+parte do caminho fomos navegando por 
+uns campos, por ler o rio espraiado mui- 
+to, eas vezes ficavamos em seceo. Mes- 
+ta a ! d êa b a pli zou o p ad r e l r í n t a a d ul tos 
+e casou em lei da graça outros tantos : 
+no fim de Fevereiro se partiu para S. 
+Vicente, aonde esteve quasi todo o mez 
+de Marco, e cu fiquei em P ira tini nga 
+ate ao segundo domingo da quaresma , 
+prégando e confessando, e quando par^ 
+tí para S* Vicente eram tantas as lagri- 
+mas das mulheres e homens , que me 
+confundiam; mnn daram -me gal linhas pa- 
+ra a matalütagcm , caixas de marmela- 
+da, e outras cousas; acompanhando-me 
+alguns de cavai lo ás Ires léguas aíé o 
+rio, e deram cavalgaduras para os com- 
+panheiros.. NossoSenhor lhe pague imir 
+ia caridade e amar* 
+
+í > i ra ti n i n g a é vi 1 1 a cl a i n v oeaçao da 
+conversão deS. Paulo : está domar \y&r 
+lo sertão dentro doze léguas; é (erra 
+
+
+
+muito sadia, ha nella grandes frios e 
+geadas eboas calmas, é cheia de velhos 
+mais que centanarios porque cm quatro 
+juntos e vivos se acharam quinhentos 
+annos* Vestem-se de burel , e pellotes 
+pardos e azues , depertinas compridas, 
+como antigamente se vestiam* Vão aos 
+domingos á igreja com roupões ou ber- 
+neos de cacheira sem capa* À villa está 
+situada em bom sitio, ao longo de um 
+rio- caudal ; teivá cento e vinte visinhqs, 
+com muita escra varia da terra, não tem 
+cura nem outros sacerdotes senão os da 
+Companhia, aosquaes tem grande amor 
+e respeito, e por nenhum modo querem 
+aceitar cura : os padres # os cazam, bap- 
+tizam, lhe dizem as missas cantadas, fa- 
+zem as procissões, e ministram todos os 
+sacramentos , e tudo por sua caridade : 
+não tem outra igreja na villa senão a 
+nossa* Os moradores sustentam seis ou 
+sete dos nossos, com suas esmollas com 
+grande abundancia : é terra de grandes 
+campos e muito semelhante ao sitio d’E- 
+vora, na boa graça, e campinas, que tra- 
+zem cheias deváccas, que é fermozura 
+de vêr. Tem muitas vinhas c fazem vi- 
+nho, e o bebem antes de ferver de to- 
+
+
+
+do: nunca vi crn Portugal tantas uvas 
+juntas, como vi nestas vinhas : tem gran- 
+des figueiras de toda sorte de figos, ber- 
+j aqotes , bebaras , e outras castas , mui- 
+tos marmeleiros que dão quatro cama- 
+das , uma apoz outra, e ha homem que 
+colhe doze mil marmelos, de que fazem 
+muitas m armei Jardas : tem muitas rozas 
+de Alexandria , e porque não tem das 
+outras rozas, das de Alexandria fazem 
+assucar rosado para mezinha, e das mes- 
+mas cozidas deitando-lhe a primeira agua 
+fóra, fazem assucar rosado para comer, 
+e fica soffrivel : dá-se trigo e cevada nos 
+campos: um homem semeou uma quar- 
+ta de cevada e colheu sessenta alquei- 
+res : é terra fertilíssima , muito abasta- 
+da ; quem tem sal é rico, porque as cria- 
+ções não fa! tam ; tem grande fal ta de ves- 
+tido, porque não vão os navios a S. Vi- 
+cente , senão tarde e poucos : ha mui- 
+tos pinheiros , as pinhas são maiores, 
+nem tão bicudas como as de Portugal : 
+e os pinhões são lambem maiores, mas 
+muito mais leves esadios, sem nenhum 
+extremo dc quentura e frialdade , e é 
+tanta a abundancia que grande parte 
+dos índios do sertão se sustentam com 
+
+
+
+— 106 — 
+
+
+
+pinhões: dam-se pelos matos amoras de 
+silva, pretas e brancas, e pelos campos, 
+bredos, beldroegas, almeirões bravos e 
+meu Iras tos, nãofallo nos fetos, que são 
+muitos, e de altura de uma Jança se os 
+deixam crescer. Em fim esta terra pa- 
+rece um novo Portugal. 
+
+Os padres tem uma casa bem aco- 
+modada, com um corredor e oito cubí- 
+culos de taipa, guarnecida decerto bar- 
+ro branco, e oílicinas bem acomodadas, 
+Uma cerca grande com muitos marmel- 
+los, figos, ia range iras, e outras arvores 
+tPespinho Roseiras , cravos vermelhos, 
+ceboJIas , ceeem , ervilhas , borrages , e 
+outros legumes da terra e de PorlugaL 
+A igreja é pequena, tem bons ornamen- 
+tos , e fica muito rica com o saneio le- 
+nho, e outras relíquias que lhe deu o 
+padre visiíador. 
+
+O padre em S. Vicente visitou os 
+padres, consolando muito a todos, e foi 
+dahi dez léguas pela praia a uma Nos- 
+sa Senhora da Conceição , que está na 
+v.illa de Itanhaern : também visitou o 
+forte que deixou D iogo Flores com cem 
+soldados , e do alcaide e capitão foi vi- 
+sitado muitas vezes, e lhe concedeu um 
+
+
+
+107 — 
+
+
+
+padre que os fosse confessar por ser qua- 
+resma. 
+
+S. A^iceníe é capitania : tem quatro 
+villas , a primeira é S. Vicente, viJia 
+de Nossa Senhora da Assumpção*, está 
+situada em lugar baixo, maneneolizado 
+e soturno; em uma ilha de duas léguas 
+de comprido. Esta foi a primeira vilia e 
+povoação de portuguezes que houve no 
+Brazil ; foi rica , agora é pobre por se 
+lhe fechar o porto de mar e barra anti- 
+ga, por onde entrou com sua frota Mar- 
+lim Aflbnso de Souza; e também por es- 
+tarem as terras gastadas, e faltarem ín- 
+dios que as cultivem, se vai despovoan- 
+do : terá oitenta visinhos , com seu vi- 
+gário. Aqui tem os padres uma casa on- 
+de residem de ordinário seis da Com- 
+panhia : o si Lio é mal assombrado, sem 
+vista, ainda que muito sadio:, tem boa 
+cerca com varias fructas .de Portugal e 
+da terra, euma fon*le de mui boa agua. 
+Estão como heremitas, por toda a sema- 
+na não haver gente, e aos domingos pou- 
+ca. A segunda é a vilia de Santos, si- 
+tuada na mesma ilha, é perto de mar; 
+tem duas barras, na principal está o for- 
+te que deixou Oiogo Flores , e a outra 
+
+
+
+é a barra da Bertioga , que dista desta 
+vi lia quatro léguas por um rio tão fer- 
+mozo, que podem navegar navios de ai- 
+to bordo: Lerá a viila de Santos oitenta 
+vizinhos, com seu vigário, A terceira é a 
+vil Ia de Mossa Senhora do Itanhaem , 
+que é a derradeira povoação da costa, que 
+lera eincoenta vizinhos, não fem vigário* 
+Os padres os vizitam , consolam e aju- 
+dam no que podem, ministrando-lhe os 
+sacramentos por sua caridade. A quar- 
+ta éa viila de Piratininga, que está do- 
+ze léguas pelo sertão adentro, terá cen- 
+to e vinte vizinhos ou mais. 
+
+No fim de Março ja despedidos de 
+S. Vicente, viemos para Santos, aonde 
+nos esperava já o nosso navio aparelha- 
+do * préguei na matriz dia de Nossa Se- 
+nhora da Anunciação : houve muitas 
+confissões e communhões : os desta vii- 
+la pediram ao padre lhes mudasse a ca- 
+sa de S. Vicente para aíli, o que o pa- 
+dre lhe concedeu: logo deram um sitio 
+bom ao longo do mar, ea cadêa publi- 
+ca, e umas casas novas, que tudo va- 
+lera cem cruzados, e começam o edifí- 
+cio com suas esmollas. 
+
+De Santos partimos acompanhando- 
+
+
+
+nos o capitão , o qual nunca se aparta- 
+va do padre visitador servindo-o com 
+tanto respeito e amor que me esponta- 
+va; estivemos dous ou tres dias na bar- 
+ra daBertioga, esperando tempo, servi- 
+dos de muitos e vários peixes : chegámos 
+ao Rio de Janeiro sabbado de ilominica 
+in pmnone^ a donde tivemos as en doen- 
+ças ; préguei o mandato, e outro padre 
+a paixão ; fez-se um sepulchro devoto e 
+bem acabado, com muita cera branca. 
+
+Tendo o padre visitado o collegio 
+do Rio, e assentado de invernar alli 
+aquelle anno , recebeu cartas de como 
+N. padre geral mandava doze a esta 
+província, eque estavam para partir de 
+Lisboa ; para os agasalhar e receber, se 
+partiu para a Bahia com seus compa- 
+nheiros, padre provincial, padre Igna- 
+cio Tolosa, e alguns irmãos ; gastamos 
+na viagem trinta edous dias, equiz-nos 
+Nosso Senhor mortificar, edar a enten- 
+der quam trabalhosa era a navegação 
+desta costa, porque até então todas as 
+viagens que o padre visitador fez furam 
+mui bem assombradas e mar bonança, 
+mas esta como era a derradeira, foi tal 
+tão contrários os ventos e laes as tem- 
+
+
+
+— í 10 — 
+
+
+
+péstádes , que vindo embocar na Bahia 
+e estando á vista de terra, nos deu Ido 
+forte tempo, que estivemos perdidos; 
+uma noite com o navio meio alaâàdo, e 
+o traquete desaparelhado, e nós confes- 
+sados, nos aparelhamos para morrer, e 
+se daquella fossemos, la hia a maior par- 
+te da província, nao em numero, mas 
+em qualidade. Eu nao no havia por mer- 
+cê, porque já me o fia teci a que me dei- 
+tassem ás ondas como Jonas , mas que- 
+ria acabar juntamente com os padres vi- 
+sitador, provincial, Ignacio Toldsa , e 
+outros irmãos de boas habilidades e vir- 
+tude, para ajudarem esta província : cer- 
+tamente que isto me desconsolava. Po- 
+rém foi Nosso Senhor servido consolar 
+esta província com denovo lhe conceder 
+os sobreditos. Chegados á Bahia nos 
+achámos sem os padres, que não foi pe- 
+quena mortificação, e eu em extremo 
+me consolei com saber que o padre Lou- 
+renço Cardim com tanto animo acabára 
+porobra em táo gloriosa empreza : tive- 
+ihe grande enveja, pois vai diante de 
+mim, eera tudo sem pré me levou a van- 
+tagem. 
+
+Chegados á Bahia mandou o padre 
+
+
+
+visiiatlor recado ao padre Luiz da Graã 
+que viesse a este collegio ? e foi o re- 
+cado em tão boa conjunção, que aos líl 
+de outubro chegou aqui. O padre visi- 
+tador com os mais padres, que para es- 
+se li tu aqui ajuntou, estão dando rema- 
+te euliima resolução a visita enegocíos 
+desta província. 
+
+Isto éoque se me òfiereceu da nos- 
+sa viagem e missão , para dar conta a 
+vossa Reverendíssima. Resta pedir os 
+santos sacriíicios e orações dos mais pa- 
+dres e irmãos dessa provi ri cia. Deste col- 
+]egio da Bahia a If> de Outubro de 8ã. 
+
+PRGSEGXJE : 
+
+Continuarei nesta o que succedeu 
+depois da visita que escrevia a vossa re- 
+verencia em 1 G de Outubro de 85, que 
+foi o seguinte. Tanto- que o padre visi- 
+tador teve aqui na Bahia juntos os rei- 
+tores dos collegios, e outros padres pro- 
+fessos, e antigos, attendeu dar a ulti- 
+ma mão á visita desta província , em a 
+qual ordenou cousas muito necessárias 
+ao bom meneio dos collegios e residên- 
+cias , akíêas dos indíos, missoSs., assen- 
+
+
+
+
+larnlo algumas cousas; a da visita para 
+todos poderem observar com grande glo- 
+ria divina, bom procedimento da Com- 
+panhia , e bem da conversão, a obser- 
+vância religiosa a mandou a nosso pa- 
+dre geral , e lhe veio toda aprovada , 
+sem lhe tirar cousa alguma, e assim se 
+pratica até agora com notável frucío ; 
+e ainda que depois se ventilaram sobre 
+ella algumas dúvidas, sempre uosso pa- 
+dre a sustentou, avjzando a todos por 
+suas cartas secretamente, que se guar- 
+dasse assim como estava , o que se faz 
+com boa satisfação, e assim mesmo apro- 
+vou outra visita particular do collegio 
+da Bahia , de que se não seguiu menos 
+fructo. 
+
+Depois disto teve o padre visiíador 
+carta de nosso padre geral, em que lhe 
+dizia que havia de ir para Portugal , e 
+eu havia de ser companheiro do padre 
+provincial, Marcai Belliavte ; porém se 
+não partisse para esse reino até a che- 
+gada do padre Marçal Belliarte, dahi a 
+um mez, ou pouco mais, recebeu outra 
+do nosso padre, pela qual lhe ordenava 
+que me encarregasse deste collegio da 
+Bahia. Veja vossa Reverendíssima qual 
+
+
+
+eu ficarei com um pezo tão sobre minhas 
+forças, mas suprirão, como espero da ca- 
+ridade de vossa Reverendíssima , seus 
+santos sacrifícios, em que muito me en- 
+comendo , etc. 
+
+Algumas cousas fez o padre dignas 
+de memória, e muito aceitas aos deste 
+collegio : a primeira foi um poço de no- 
+venta palmos de alto, e sessenta em ro- 
+da , todo empedrado, de boa agua, que 
+deu muito alivio a este collegio, que 
+por estar em um monte alto, carecia de 
+agua sufíi ciente para as officinas ; e tam- 
+bém fez um eirado sobre columnas de 
+pedra, aberto por todas as partes, e fi- 
+ca eminente ao mar, e vãos que estão 
+no porto que servem de repousos : e é 
+toda a recreação deste collegio; porque 
+delle vêem entrar as náus , descobrem 
+boa parte do mar largo, e ficamos se- 
+nhores de todo este reconeavo, que é 
+uma excelleníe , aprazível e desabafa- 
+da vista: fez uma quinta, e nella umas 
+casas com capella, refeitório, cozinha, 
+uma saila com suas varandas, e uni for- 
+moso terreiro com uma fonte que lança 
+mais de uma manilha de agua , muito 
+sadia para beber, mandou plantar ar- 
+
+8 . 
+
+
+
+— 114 — 
+
+
+
+vores de espinho e outras fructas , que 
+tudo faz uma boa quinta, que se pode 
+comparar com as boas de Portuga!. 
+
+Como o mar andava infestado de 
+francezes e inglezes se deteve o padre 
+Marca! Belliarle com seus companhei- 
+ros nessa província , até 7 de Maio de 
+37, em que chegaram a Pernambuco, 
+aonde se detiveram até ÜO de Janeiro de 
+33, que entraram nesta Bahia, e foram 
+recebidos dos nossos , com consolação g 
+alegria, principalmente do padre vi sita- 
+dor, que desejava descarrregar-se do, tra- 
+balho que exercitava havia tanto tem- 
+po} porem succedeu ao contrario, por- 
+que o padre Marçai Belliarte lhe deu 
+uma carta de nosso padre geral, em a qual 
+lhe mandava que lhe desse companhei- 
+ros e consultores, e fizesse reitores dos 
+collegios e superiores nas residências , 
+e depois de bem informado o padre pro- 
+vincial, havendo bons com modos de em- 
+barcação , se partisse para esse reino : 
+logo succedeu não haver embarcações 
+commodas no porto, e foi necessário es- 
+perar uma náu bem artilhada de um 
+André Nunes, visinbo do Porto : deter- 
+minando o padre de nella se partir , fo- 
+
+
+
+llô 
+
+
+
+ram tantas, as novas que correram dos 
+muitos inglezes e francezes que coalha* 
+vam o mar, e da armada do Sr, D, An- 
+lonio, qüe poz em consideração a parti- 
+da ; e como o padre aqui não tinha su- 
+perior , me mandou que a tratasse com 
+todos os padres deste collegio, osquaes 
+por escripto deram seus pareceres e ain- 
+da que a maior parte se inclinava anão 
+se parür pelas rasões apontadas, toda- 
+via como a náu era boa , com parecer 
+do Bispo e outros Srs* desta cidade se 
+fez á vella no principio de Março de 39, 
+e andando no mar 3 ou 4 dias sem se po- 
+derem em m arar mais que 18 até 30 lé- 
+guas, foi tão grande a tormenta e tem- 
+pestade desfeita, que tomou a náu de 
+luva e abriu uma agua tão grande, que 
+se viram de todo perdidos e tornaram a 
+arribar a esta Bahia: os padres, o Sr, Bis- 
+po e outras pessoas de conta acabaram 
+com elle que sé não fosse por então , e 
+assim esteve neste collegio com muita 
+consolação nossa , até 30 de Maio em 
+que se partiu pará Pernambuco em uma 
+náu do Porto sem artilharia. 
+
+Em Pernambuco esteve até á ves- 
+pera 1 de S. Pedro e S. Paulo, e toma- 
+
+8 * 
+
+
+
+— 116 — 
+
+
+
+dos os pareceres do padre Luiz daGraa, 
+reitor e mais padres por escripto , se 
+embarcou , dizendo ao padre Luiz da 
+Gr Sá que lhe parecia havia de ser to- 
+mado dos francezes - o que ouvindo o 
+padre Luiz da Grãa , pela efficaciacom 
+que o padre lho disse, lhe tornou a rogar 
+com outros padres que se não partisse : 
+respondeu- lhe o padre que já sua Reve- 
+rencia com os mais , tinham assentado, 
+e elle acceitado aquella obediência co- 
+mo da mão de Deos, e que já estava 
+oflerecido a tudo o que Deos delle or- 
+denasse , etc, e assim embarcando-se 
+vespera de S. Pedro e S, Paulo, ao seu 
+dia, com o terral da manhãa se fizeram 
+á vella para esse reino: tiveram sempre 
+prospera viagem até á altura de Por- 
+tuga! , em que foram tomados uma ma- 
+nhãa de um brelote francez , sem ha- 
+ver resistência, por a náu ser desarmada 
+sem nenhuma defensa : a ti de Setembro. 
+
+E posto que vossa Reverencia lá te- 
+rá plena informação dos particulares que 
+nella aconteceram, não deixarei de apon- 
+tar alguns mais principaes, assim como 
+mos relatou o mesmo padre por sua car- 
+ta, eo padre Francisco Soares seu com- 
+
+
+
+
+■ — 117 
+
+
+
+panheiro. Tanto que a náu foi entrada 
+de sete ou oito francezes, o padre se foi 
+ao capitão e lhe disse, que lhe daria al- 
+gumas cousas que trazia no seu escrip- 
+torio, que lhe pedia por mercê que lhe 
+deixasse alguns papeis que nelle tinha, 
+pois lhe não serviam; foi com isso con- 
+tente o capitão, e o padre mandou vir 
+o escriptorio , e lho deu , que era uma 
+peça de estima , de madeira de varias 
+cores , em obra bem acabada , por um 
+irmão nosso, e insigne carpinteiro e mar- 
+cineiro, ejuntameníe alguns rosairos de 
+cheiro, pelo que lhe deixou todos os pa- 
+peis, e lhe deu, para osmelter, um ba- 
+ríl do mesmo padre , que já outro fran- 
+cez tinha pilhado, e o capitão lhe pro- 
+meteu de lhe satisfazer. Nove dias os 
+trouxeram os francezes com sigo , nos 
+quaes padeceram muita sêde , fome e 
+frio, e máu agasalhado, com que ao pa- 
+dre deu um catarro rijo com febre, que 
+o tratou muito mal , e poz em risco da 
+vida, mas esta tinham elles tão arrisca- 
+da que cada dia esperavam pela morte 
+a que estavam offerecidòs. Andando com 
+elles appareceu uma fermosa náu ingle- 
+za, aqui de todo cuidaram não escapar, 
+
+
+
+mas livrou-nos Nosso Senhor, porque se 
+contentou o inglez com perguntar, «que 
+porta a náu » e respondendo-lhe os fran- 
+cezes que bacalháu , passou ; mas não 
+passou a fúria dos francezes , que ven- 
+do ir pela agua uns papeis, que por se- 
+rem de segredo o padre os mandou lan- 
+çar ao mar, e como elles sao desconfia- 
+dos, cuidaram que ía alli alguma traição 
+ou cartas para El Rei , e que por isso 
+os lançaram ao mar; saltou a furia nel- 
+les , e o capitão com outros tomaram 
+as achas de fogo, e deram uma boa a 
+cada mn dos nossos , ao irmão Barnabé 
+Tello pelo rosto, ao padre Francisco Soa- 
+res pelas costas , e ao padre por yma 
+coxa, estas são boas piculas sem post 
+pasto: mas não faltou este para o pa- 
+dre visitador, porque, não satisfeito, um 
+delles achou uma tijella de fogo , e lha 
+arremessou á cabeça com tanta força que 
+lhe tratou mal um olho; acudiu logo ou- 
+tro francez, e de um rollo que tinha to- 
+mado aos padres lhe fez uma pasta eiha 
+poz nelle.Veja vossa Reverendíssima que 
+caridade esta , não esperada de gente 
+que lhe tinham tomado até as vestes; e 
+porque o padre sem ellas por causa do mui- 
+
+
+
+— 1 J 9 — 
+
+
+
+to frio e catarro padecia muito , roga- 
+ram ao capitão que lhe desse um man- 
+to para se abrigar por causa do muito 
+frio: mas pouco lhe durou, porque indo 
+o padre para cima tomar ar e aquentar- 
+se um pouco ao sol, quando tornou, se 
+achou sem o manto, que nunca mais ap- 
+pareceu. Outra tribulação grande pade- 
+ceram espiritual , e foi desta maneira : 
+lançou o padre Francisco Soares uns pou- 
+cos de papeis do padre pelo bo toque de 
+uma pipa d’agua salgada, para que lhos 
+não vissem os francezes, e lhe tornas- 
+sem a dar outras poucas de pancadas* 
+Eis que o capitão manda fundir a náu 
+e vasar a pipa, os padres que estavam 
+temerosos, temendo que em sahindo os 
+papeis rotos, os francezes se indignas- 
+sem contra elles e os matassem , es- 
+tando já para sahir os papeis subita- 
+mente, o capitão e mais francezes se 
+alevan taram e foram para a tolda de 
+cima, deixando a pipa que se acabasse 
+de vazar de agua, e assim ficaram livres 
+e desasomhrados deste per%o ; mas não 
+d’outro em que um fráncéz íentou o pa- 
+dre visilador, porque dando-lhe em sex- 
+ta feira um pouco de toucinho, o padre 
+
+
+
+— InJO 
+
+
+
+o lançou fóra, e o francez desejoso que 
+o comesse lho mettia por força na boca; 
+e porque o padre o lançava fóra, ins la- 
+va o francez com uma faca na mão, que 
+lha queria meUer pelo rosto e olhos , 
+apertando que comesse, porém vencido 
+da conslancia do padre desistiu de seu 
+máu intento. Em outro perigo se viram 
+não menor que o passado, e foi que 
+achando um francez uma faca grande, 
+e uma moeda de prata junto dos padres, 
+entrou nelle a imaginação que tinham 
+alli aquella faca, para com ella lhe fa- 
+zerem traiçao, e os matarem.; porém 
+respondendo os padres com humildade, 
+que não sabiam quem alli puzera a faca, 
+se deram por satisfeitos; e chegando já 
+junto da Rochelia, encontraram um bra- 
+chote pequeno sem coberta , com tres 
+pescadores Bretões, quesahindó de Bor- 
+déus aonde foram vender pescados, com 
+tormenta andaram desgarrados por esse 
+mar qnasi de todo perdidos, lançaram 
+osfrancezes sua lancha fóra, e tomaram 
+os pobres pescadores e deram-lhe mui- 
+tas pancadas, tomaram-lhe o dinheiro e 
+mais que traziam. Nesta embarcação 
+lançaram os padres corn alguns mari- 
+
+
+
+nheiros e passageiros; mas primeiro tor- 
+naram a buscar os nossos , e abriram o 
+baul dos papeis e sacudiram todos folha 
+e folha, a vêr se achavam algum dinhei- 
+ro, mas não o achando, tornaram a raet- 
+ter os papeis no baul e os deram aos pa- 
+dres. Nâo queria o capitão largar o pa- 
+dre visitador , reservando-o para resga- 
+te em troco d’ alguns parentes seus que 
+foram tomados dos hespanhoes ; saben- 
+do isto Manuel Alvares, capitão da náu 
+porlugueza, lhe pediu que o largasse 
+que lhe não dariam nada por elle , que 
+era muito doente, e lhe morreria sem 
+alcançar o que pretendia. E um João 
+Alvares mestre da náu porlugueza, ir- 
+mão do dito capitão Manuel Alvares, 
+que estava muito ferido de uma arcabu- 
+zada pelo roslo , e uma cutilada pela. 
+cabeça, pediu lambem aocapitão fran- 
+cez que deixasse ir com elle , e com os 
+mais o padre , porque d’outra maneira 
+sem falta morreria; e assim o largou e 
+deixou embarcar. Estavam da costa se- 
+tenta até oitenta léguas, e com uma 
+fraca vella esfarrapada , e dous remos , 
+com um barril de cerveja bem negra , 
+eum pouco de biscoito pouco alvo equa- 
+
+
+
+— 1 Ct — • 
+
+
+
+si podre : veja vossa Reverendíssima que 
+deshumanidade esta , parece que os lar- 
+gava rã para morrer nesse mar, pois os 
+largaram em tão boa embarcação, e com 
+tal matalotagem ; começaram sua peri- 
+gosa e venturosa viagem : acudiu-lhes 
+Nosso Senhor com um bom vento ga- 
+lerno, que em dous dias e meio os le- 
+vou á Biscaia, porto de Santo André* 
+Subiram em terra muito desfigurados 
+de fome, rotos, mal tratados de frio, 
+e tão lastimosos que as vendedeiras pe- 
+las ruas offereciám aos padres das ma- 
+çãas e fructas que vendiam : iam elles 
+tão desfallectdos que nada lhe aceitaram 
+por estarem mais para morrer, do que 
+para comer* A esta tão urgente necessi- 
+dade lhes acudiu Nosso Senhor com sua 
+misericórdia , por meio de um abbade 
+de bago, izento administrador ecclesias- 
+tico , irmão do nosso padre Dessa , que 
+era como bispo naquella terra; este sa- 
+bendo queeram da Companhia, e foram 
+roubados, os mandou agasalhar cm uma 
+estalagem aquelle sabbado , 15 de Se- 
+tembro, elhes mandou dar um prato de 
+meudos, pão, vinho emaçãas, com que 
+de alguma maneira se refizeram ; e mos- 
+
+
+
+trando-lhe o padre a patente, como os 
+reconheceu de todo por da Companhia, 
+os levou para sua casa, e nielleu em 
+uma cama ra, onde os regalou com abun- 
+dancia, pondo-os á sua mesa por espa- 
+ço de cinco ou sçis dias, nos quaes se 
+refizeram de roupa, e tornaram em ca- 
+valgaduras até Burgos ; de Burgos a Va- 
+Ihadoli ; edalii até Bragança. Passaram 
+no caminho muitos frios e incomodida- 
+des , com que acabaram de perfeiçoar 
+sua viagem , e Nosso Senhor terá lem- 
+brança de lhe dar òs prêmios destes tra- 
+balhos em sua gloria. 
+
+Qitoniam beatus virqui mffert ten- 
+tationem : qui cum proba tus fuerit acci- 
+piet coronam viíae , etc. 
+
+Bahia a 1 de Maio de 90 . DeV. R. a 
+Filho indigno em Christo N . Senhor. 
+
+
+
+Fernão Carditn. 
+
+
+
+NOTAS, 
+
+
+
+advertência ÀCCIDENTAL. 
+
+
+
+Acha va-se esta obra no prelo, e nós com in- 
+tentos de concluir com vagar a sua publicação, 
+acompanhando-a dc notas, que quasi íhc duplica- 
+riam o Yolumc. 
+
+Mas as ordens superiores que acabamos de rece- 
+ber, fazendo-nos deisar cm poucos dias esta Capi- 
+pitai, obrigam-nos a pór termo aqui, vtsLa a impos- 
+síbídade dc a concluir, do modo que premeditavamos, 
+antes da nossa partida : pois não era justo que por 
+falta de ta es notas que a todo o tempo se poderão 
+fazer, ficasse tão curioso escripto quinhentista ainda 
+por mais tempo inédito, Á mesma pressa que demos 
+na impressão delle, foram talvez causa dc algumas 
+erratas que escaparam, 
+
+
+
+
+V. 
+
+
+
+
+
+
+x V'aL^y^ r ~r- ^5— 
+
+
+
+^íX*^íX <^V çnp-^j£- y £?*? ^ 
+
+■:'-' /CU 
+
+
+
+XX 4 ' 
+
+
+
+. s S- 
+
+^■c>'£-£ r ^' b '^ 
+
+S 
+
+
+
+
+
+
+/- 
+
+
+
+•* 
+
+L> y - cx / 
+
+' ****** í^^-í £= ^ 
+
+fezÉÀe- XX XL^. 
+
+íX^ yí^- J^ifs^*^ Jí ‘‘^- 
+
+: «4 ✓* S2^. ^ 
+
+&'**-*' v 
+
+- 'j£ML>j&-è?/~ — "■'" • 
+
+
+
+. _ 
+
+// xxí.x 
+
+/ . . / 
+fâ / s- fr»* .'* j&vvea^éz^^ 
+
+
+
+-, .. '*^’** , f ,! ^ 
+
+Ç~^ yíí " 
+
+* J 
+
+
+
+ffiéfeéíi íf' J- /^ ~ff 
+
+~~ 3 // / y° . > 
+
+„ y „* / ^ r>ufa TTi 
+
+/>■*££,*: ■£A r5C > >_ - *’““' 
+
+«Sâ~*, 
+
+
+
+
+
+
+
+
+
+& 
+
+
+
+
+
+
+A,/!; 
+
+
+
+r ' t r ^ ’<r 5 : yjh j-jl y-t-? £ ^ 
+
+0 r ^ " *& à Y +x £ jfr-f ^ >* ^ ^Jar 
+
+^ ^ 
+
+
+
+r ^5?y^ *' r ^V ±r£?£Z-^Z££ * £^&C^- m A y 
+
+¥Za*~^:Já~ . 21^^J iJ 
+
+
+
+s$? , 
+
+s+Z&SS yÚ- ‘ 
+
+^*^P^5»S^ >^(ííí /^' /■'í J ^ jí^ 
+
+t V- y-£^j \£ J ? ( 7 ^ -** ^ 5 Lz 
+
+^ ÍÍ*Í r , £ ± -Xf£ - ^ 
+
+
+
+r ^\^' ~ ~ ~ — ~ 
+
+Z<V. &&-TB, *'«**'-' 
+
+b~** À aA,. 7 ~< ãZ^<?^ ^ 
+
+( •' / 6 sl * v- // 
+
+**« <£4^Z?******7* £e ' 
+
+rD ^ ^ ^ ^ ~ 'l:..//^-;-^'- 
+
+
+
+
+
+
+
+
+
+V, 
+
+
+
+A ^ * - -w*- ^ £* ^ ^ 
+
+
+
+f 
+
+& ^rtfl*-f^ ffyÃ£^A£.rx*s- *'-•■"■ -' ■ 
+
+^-áMf &? — — ~~ 
+
+ÈÊÉÍL^ I 
+
+< ^Sl* Za ^ /***&' \ 
+
+
+
+r ' 
+
+/' ^ > / >^£ ■*** 
+
+
+
+.A 
+
+
+
+Ç/tf,Ce»« — ->-' ^ Mé&y**" ““~ ‘ A "• 
+
+**t£ /,S/.^y~ ^SA"V: ?<*? 
+
+/»*,a * as, ‘~ v 
+
+
+
+zJ ~z--tf^~ <7 * * //£?, 
+
+Jtju c ^/,l- írí ^ Ay,/^ Wrq, C*-<tf»i Sfr«7V *»#>-' A &#*>* 
+£■ £ 7 ft*r, ■ /Í^ /^/í 
+
+
+
+;/ 
+
+
+
+
