@@ -87,6 +87,19 @@ works:
     Latin 1649 original is not vendored. Placed on the title page and chapter headings; the
     chapters were not read in full.
   source_file: lasicki_obraz-jednoty-ceskobratrske-ces_1869.txt
+- row_id: lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835--o-koscielach-braci-czeskich
+  work: 'Józef Łukaszewicz, O kościołach Braci czeskich w dawnej Wielkiejpolsce (Poznań: Pompejusz,
+    1835)'
+  author: lukaszewicz
+  locus: 'The whole volume: file lines 13-30459 (a host line number plus 12 gives this file''s
+    line number); preface at file lines 72-122; chapters from file line 155.'
+  role: context
+  confidence: needs-ruling
+  language: pol
+  note: A later history (nineteenth century) of the Czech Brethren's churches in Great Poland,
+    built on the Leszno archive; context, not the Brethren's own voice. The year rests on
+    the host record; the OCR is fair. Held ahead of S-05.
+  source_file: lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835.txt
 - row_id: moravian-church_acta-fratrum-unitatis-in-anglia_1749--acta-fratrum-unitatis-in-anglia-1749-2
   work: Acta Fratrum Unitatis in Anglia (1749)
   author: moravian-church
@@ -135,6 +148,20 @@ works:
     is not in it. Provisional: placed on the headings and the editor''s notes, relevant passages
     not read. Second witness, noisy OCR.'
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: skala_historie-ceska-1617-1618-ces_tieftrunk1866--historie-ceska-dil-ii-1617-1618
+  work: 'Pavel Skála ze Zhoře, Historie česká, díl II: 1617 a 1618 (Prague: I. L. Kober, 1866)'
+  author: skala
+  locus: whole volume; contents at file line 61; the defenestration account at file lines
+    7371-7458 (host lines 7402-7489 less 31). A host line number minus 31 gives this file's
+    line number.
+  role: context
+  confidence: assigned
+  language: ces
+  note: A Czech history of 1617 and 1618 that gives the defenestration of 23 May 1618 in full;
+    the title page names Skála as author and does not give his confession. Staged as the held
+    díl III is (context, assigned). Readable Czech with some lost diacritics; check wording
+    against the page image before quoting.
+  source_file: skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt
 - row_id: skala_historie-ceska-1619-1620-ces_tieftrunk1867--pavla-sk-ly-ze-zho-e-historie-esk-d-l-iii-1619-to-march-1620
   work: Pavla Skály ze Zhoře Historie česká, díl III (1619 to March 1620)
   author: skala
@@ -156,6 +183,20 @@ works:
     diacritics; check wording against the page image. The Tridentine placement is on the author''s
     side only and is provisional.'
   source_file: slavata_pameti-1608-1619-dil1-ces_jirecek1866.txt
+- row_id: slavata_pameti-1608-1619-dil2-ces_jirecek1868--pameti-vilema-slavaty-dil-ii-1611-1615-1617-1619
+  work: 'Paměti Viléma Slavaty, díl II (1611, 1615, 1617-1619) (Prague: I. L. Kober, 1868)'
+  author: slavata
+  locus: whole volume; contents at file line 105; the 23 May 1618 contents item at file line
+    455; the account at file lines 4846-4901 and 5532-5606 (host lines 4880-4935 and 5566-5640
+    less 34). A host line number minus 34 gives this file's line number.
+  role: context
+  confidence: assigned
+  language: ces
+  note: The second volume of the memoirs the title page presents as Slavata's, sister to the
+    held díl I and overlapping it in 1618-1619. It points back to díl I for the morning of
+    the defenestration and adds the later account of how his written report was passed around.
+    Staged as díl I is. Readable Czech; check wording against the page image.
+  source_file: slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt
 - row_id: unity-of-the-brethren_dekrety-jednoty-bratrske-ces_gindely1865--dekrety-jednoty-bratrsk-the-unity-s-decrees-and-synod-ruling
   work: Dekrety Jednoty bratrské (the Unity's decrees and synod rulings)
   author: unity-of-the-brethren

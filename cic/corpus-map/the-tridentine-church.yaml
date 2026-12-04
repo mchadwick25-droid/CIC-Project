@@ -161,6 +161,19 @@ works:
 
     '
   source_file: bascape_de-vita-et-rebus-gestis-caroli-lat_1592.txt
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883--batinic-djelovanje-sv2-tridentine
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak II: Provincija 1517-1699
+    (Zagreb: Dionička tiskara, 1883)'
+  author: batinic
+  locus: The whole volume (file lines 13-9382); chapters XII-XIII (the Tridentine period,
+    1610-1669) from file line 4432. A host line number plus 3 gives the file line.
+  role: context
+  confidence: needs-ruling
+  language: hrv
+  note: A later history by a Bosnian Franciscan; it is context for how the Council of Trent's
+    reforms and the Propaganda reached Bosnia, not a witness from the period. Held ahead of
+    S-25. Whether it belongs under the Tridentine entry is the tree's question.
+  source_file: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt
 - row_id: bellarmine_eternal-happiness-of-the-saints_dalton--the-eternal-happiness-of-the-saints
   work: The Eternal Happiness of the Saints
   author: bellarmine
@@ -1935,6 +1948,23 @@ works:
   note: The Salamanca Dominican's treatise on justice and law (1553), in Latin. Primary voice;
     OCR fair. Held for S-07.
   source_file: soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt
+- row_id: starine-jazu_knjiga-36-hrv-lat-ita_sisic1918--starine-36-jelenic-spomenici
+  work: 'Starine XXXVI, ur. Ferdo Šišić (Zagreb: Jugoslavenska akademija, 1918), with Jelenić,
+    Spomenici kulturnoga rada bosanskih Franjevaca'
+  author: starine-jazu
+  locus: The Propaganda Fide acts on Bosnia 1600-1626 in Jelenić's Spomenici, file lines 4917-5627
+    (no. 10 of 20 Dec 1600 at file line 4917; no. 14 of 8 Sept 1623 at file line 4989, Latin
+    at 5000); the whole Spomenici at file lines 4576-8854. Add 12 to host line numbers for
+    this file's own.
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Documents of the Roman Congregation about the Bosnian church, printed in Latin from
+    the Propaganda archive by a Franciscan editor; a primary record of the Roman side, ready
+    to quote once checked against the printed page. Only part of Jelenić's collection is in
+    this volume (it ends 'to be continued'). Held ahead of S-25. Whether Propaganda acts on
+    Bosnia sit on the Tridentine entry is the tree's question.
+  source_file: starine-jazu_knjiga-36-hrv-lat-ita_sisic1918.txt
 - row_id: teresa-of-avila_libro-de-la-vida-spa_silverio1915--vida-tridentine
   work: Libro de la Vida (Silverio 1915), the Spanish of the chapters on the confessors and
     the Inquisition
@@ -1996,6 +2026,67 @@ works:
     enclosure took effect; context for the whole-church world on the same footing as the Life
     and the Foundations.
   source_file: teresa-of-avila_way-of-perfection_stanbrook1919.txt
+- row_id: theal_records-of-south-eastern-africa-v1-por-eng-nld_1898--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. I (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1898)'
+  author: theal
+  locus: 'The Dominican matter only: Cacegas, Historia de S. Domingos, Portuguese file lines
+    17802-19046, English file lines 19047-20342 (the martyrdom of Fr Nicolau do Rosario: Portuguese
+    file line 17962, English file line 19228). Add 12 to host line numbers for this file''s
+    own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: A primary original-language voice (a Dominican chronicler, Lisbon 1767, later than
+    the events of 1588-1592) with Theal's English beside it, ready to quote once the Portuguese
+    is checked against the scan; OCR is fair, not clean. The rest of the volume (letters,
+    wrecks, Dutch papers) is not shelved here. Held ahead of S-81.
+  source_file: theal_records-of-south-eastern-africa-v1-por-eng-nld_1898.txt
+- row_id: theal_records-of-south-eastern-africa-v4-por-eng_1899--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. IV (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1899)'
+  author: theal
+  locus: The whole volume, with Zevedo on Monomotapa (file lines 1757-1862), the 1619 report
+    (file lines 7380-7760) and the 1631 letter to the Monomotapa (file lines 11261-11342).
+    Add 12 to host line numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: 'Crown and viceregal papers in the original Portuguese with Theal''s English: context
+    for the friar missions, since the friars appear in them as subjects of royal orders, not
+    as authors (Zevedo''s memorial is the one friar''s voice). Ready to quote once checked
+    against the scan; OCR fair. Held ahead of S-81.'
+  source_file: theal_records-of-south-eastern-africa-v4-por-eng_1899.txt
+- row_id: theal_records-of-south-eastern-africa-v6-por-eng-spa-nld_1900--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. VI (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1900)'
+  author: theal
+  locus: The whole volume, with Barros (file lines 84-15147) and Couto (Portuguese file lines
+    15151-17588, English file lines 17589-20299). Add 12 to host line numbers for this file's
+    own.
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: 'Chronicle prose of the sixteenth and seventeenth centuries in the original Portuguese
+    with Theal''s English: context for the coast and mission background, not the friars''
+    own voices. Ready to quote once checked against the scan; OCR fair. Held ahead of S-81.'
+  source_file: theal_records-of-south-eastern-africa-v6-por-eng-spa-nld_1900.txt
+- row_id: theal_records-of-south-eastern-africa-v7-por-eng_1901--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. VII (London: William Clowes and
+    Sons for the Government of the Cape Colony, 1901)'
+  author: theal
+  locus: 'The Dominican parts of Friar Joao dos Santos, Ethiopia Oriental: Book II chapter
+    IX, Portuguese from file line 7563 (also file line 5494), English from file line 16985.
+    Dos Santos as a whole: Portuguese file lines 84-9053, English file lines 9056-18492. Add
+    12 to host line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: A friar's own account in a Portuguese text that Theal says is a modernised 1891 reprint,
+    so quote the English (from the 1609 edition) for sense and treat the Portuguese spelling
+    as the nineteenth century's; ready to use once checked against the scan; OCR fair. Held
+    ahead of S-81.
+  source_file: theal_records-of-south-eastern-africa-v7-por-eng_1901.txt
 - row_id: theiner_vetera-monumenta-poloniae-lithuaniae-v3-lat_1863--the-union-of-brest-documents-1595-1596-2
   work: 'The Union of Brest documents, 1595-1596: the Ruthenian bishops'' articles, their
     professions of faith, the bull Magnus Dominus et laudabilis (Clement VIII) and the acts

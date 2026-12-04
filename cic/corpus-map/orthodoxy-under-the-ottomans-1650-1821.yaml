@@ -159,6 +159,20 @@ works:
   note: Placed on the entry's window (1650-1821). Greek liturgical book; its year rests on
     the host catalogue (front matter suggests the 1830s), so provisional.
   source_file: horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt
+- row_id: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909--iorga-istoria-bisericii-1650-1821
+  work: 'Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte:
+    Neamul Românesc, 1908-1909)'
+  author: iorga
+  locus: Volume I from Cartea a II-a Partea a VI-a, 'dela 1653-88' (file line 18049) to the
+    end of volume I's text, and all of volume II (file line 22478 to the end). Subtract 113
+    from host line numbers for this file's own.
+  role: context
+  confidence: needs-ruling
+  language: ron
+  note: 'The same Iorga history, the part after 1653: the Romanian church under the Phanariot
+    and Habsburg rule, to the 19th century. It is context, not a voice from the period. Held
+    ahead of S-79 for its first part; the later parts follow the tree''s own entry.'
+  source_file: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt
 - row_id: lettres-edifiantes_memoires-du-levant-t3-fra_1780--memoires-du-levant-tome-iii-the-crimea-and-circassia-letters
   work: 'Mémoires du Levant, tome III: the Crimea and Circassia letters'
   author: lettres-edifiantes

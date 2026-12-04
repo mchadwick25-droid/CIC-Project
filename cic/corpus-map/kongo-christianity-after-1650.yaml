@@ -41,6 +41,40 @@ works:
   note: The Capuchin mission's leader on Kongo, printed 1687. The census entry's source; a
     missionary's view.
   source_file: cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt
+- row_id: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732--njinga-after-1650
+  work: 'Jean-Baptiste Labat, Relation historique de l''Éthiopie occidentale, Tome IV (Paris:
+    Delespine le Fils, 1732), after Cavazzi'
+  author: cavazzi
+  locus: The later part of the history of Njinga, the Capuchin mission in Matamba and her
+    death, within file lines 1642-25572 (where 1650 falls is not fixed here; her death is
+    spoken of as past at file line 24185), and the later chapters on the Capuchin missions,
+    file lines 25585-38500. Add 12 to the host line numbers in the header for this file's
+    own.
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: A French retelling of 1732 from P. Cavazzi's Italian history, so later context for
+    Matamba and the Capuchin mission after 1650, not a voice from the time. OCR is poor to
+    fair, so this is a second witness until checked against the page image. Held ahead of
+    S-46.
+  source_file: cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt
+- row_id: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669--maravigliosa-conversione
+  work: 'Francesco Maria Gioia, La maravigliosa conversione alla santa fede di Cristo della
+    regina Singa (Napoli: Giacinto Passaro, 1669), from the report of Antonio da Gaeta'
+  author: gioia
+  locus: The whole volume (file lines 13-27265); the queen named "chiamata prima Singa, &
+    hora D. Anna" at file line 1936; her earlier baptism and falling away at file line 5922;
+    her letter signed "La Regina Donn'Anna" at file lines 6730-6770; her confession at file
+    line 7572. Host line plus 6 gives the file line.
+  role: tradition
+  confidence: needs-ruling
+  language: ita
+  note: A Capuchin mission account of Matamba in the 1650s and 1660s, written in Naples from
+    the report of the missionary who lived at Njinga's court, so the Capuchins' own voice
+    on her baptism, apostasy and return, with her letter and confession reported in it. OCR
+    is fair, so this is a second witness until checked against the page image; the scan is
+    a Google copy uploaded by an individual with no rights field. Held ahead of S-46.
+  source_file: gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt
 - row_id: merolla_breve-e-succinta-relatione-viaggio-congo-ita_piccardo1692--kongo-christianity-after-1650-context
   work: Breve e succinta relatione del viaggio nel regno di Congo (1692)
   author: merolla

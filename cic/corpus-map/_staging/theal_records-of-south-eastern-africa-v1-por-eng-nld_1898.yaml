@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v1-por-eng-nld_1898.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v1-por-eng-nld_1898--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. I (London: William Clowes and Sons for the Government of the Cape Colony, 1898)'
+  author: theal
+  locus: 'The Dominican matter only: Cacegas, Historia de S. Domingos, Portuguese file lines 17802-19046, English file lines 19047-20342 (the martyrdom of Fr Nicolau do Rosario: Portuguese file line 17962, English file line 19228). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'A primary original-language voice (a Dominican chronicler, Lisbon 1767, later than the events of 1588-1592) with Theal''s English beside it, ready to quote once the Portuguese is checked against the scan; OCR is fair, not clean. The rest of the volume (letters, wrecks, Dutch papers) is not shelved here. Held ahead of S-81.'
+  language: por
