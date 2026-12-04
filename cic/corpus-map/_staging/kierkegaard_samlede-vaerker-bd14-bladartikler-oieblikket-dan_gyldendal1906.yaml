@@ -1,0 +1,15 @@
+source_file: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906.txt
+assignments:
+- row_id: kierkegaard_samlede-vaerker-bd14-bladartikler-oieblikket-dan_gyldendal1906--kierkegaard-samlede-vrker-vol-xiv-1906-the-newspaper
+  work: 'Kierkegaard, Samlede Værker vol. XIV (1906): the newspaper articles and Øieblikket, 1854-55'
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'The attack on the established church of 1854-55, in the first collected edition. Placed under
+    the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers
+    the date these words were written; whether Kierkegaard and Grundtvig belong on it or on an entry of
+    their own is the tree''s question. Held ahead of S-122 (brought in by batch 3).'
+  language: dan
