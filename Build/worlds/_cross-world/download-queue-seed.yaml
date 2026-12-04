@@ -19437,7 +19437,7 @@ queue:
       agent), October 2026: metadata read; text files present (1.3 MB each); not fetched.'
     status: downloaded
     vendored_as: wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt1-eng-syr_london1870.txt
-    hold_note: 'Vendored by the eras 7 to 9 sweep, Library batch 5 (2026-12-04), with parts II and III (wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt2-eng-syr_london1871.txt, -pt3-eng-syr_london1872.txt); see its own rows below.'
+    hold_note: 'Vendored by the eras 7 to 9 sweep, Library batch 5, with parts II and III (wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt2-eng-syr_london1871.txt, -pt3-eng-syr_london1872.txt); see its own rows below.'
   - title: Cathay and the Way Thither, vol. II (Odoric of Pordenone and others)
     author: Henry Yule and Henri Cordier
     translator: Yule, revised by Cordier
