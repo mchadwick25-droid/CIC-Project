@@ -1,0 +1,12 @@
+source_file: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt
+assignments:
+- work: Jane de Chantal, letters I-CCCLXI (c. 1606-1621)
+  author: jane-de-chantal
+  locus: the letters from file line 1296
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Jane de Chantal's own letters, c. 1606-1621, in French. Primary original-language voice; OCR fair.
+    Held for S-27.
+  language: fra

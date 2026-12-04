@@ -1,0 +1,12 @@
+source_file: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt
+assignments:
+- work: Vincent de Paul, letters 1-416 (1607-1639)
+  author: vincent-de-paul
+  locus: letters from file line 1587
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Vincent de Paul's own letters in French, 1607-1639, in Coste's edition. Primary original-language
+    voice; OCR fair. Held for S-27.
+  language: fra

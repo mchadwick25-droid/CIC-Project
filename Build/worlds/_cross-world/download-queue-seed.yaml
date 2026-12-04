@@ -33287,3 +33287,190 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title pages read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
+  - title: La Vie de S. Vincent de Paul, tome I
+    author: Louis Abelly
+    translator: ''
+    year: '1891'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Abelly''s Life of Vincent de Paul (1664), the source the sweep names, in its complete text.'
+    url: https://archive.org/details/laviedesvincentd01abel
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt
+  - title: La Vie de S. Vincent de Paul, tome II
+    author: Louis Abelly
+    translator: ''
+    year: '1891'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Abelly''s Life, Book II (Vincent''s works).'
+    url: https://archive.org/details/laviedesvincentd02abel
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: abelly_vie-de-s-vincent-de-paul-t2-fra_gaume1891.txt
+  - title: La Vie de S. Vincent de Paul, tome III
+    author: Louis Abelly
+    translator: ''
+    year: '1891'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Abelly''s Life, Book III (Vincent''s virtues and sayings).'
+    url: https://archive.org/details/laviedesvincentd03abel
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt
+  - title: Œuvres complètes de Bérulle
+    author: Pierre de Bérulle
+    translator: ''
+    year: '1856'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the founder of the French Oratory and of the French school, in his own French.'
+    url: https://archive.org/details/oeuvrescompl00br
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: berulle_oeuvres-completes-fra_migne1856.txt
+  - title: 'Histoire littéraire du sentiment religieux en France, tome III: L''École française'
+    author: Henri Bremond
+    translator: ''
+    year: '1923'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the scholar''s study that named the French school, in French.'
+    url: https://archive.org/details/histoirelittra03bremuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt
+  - title: 'A Literary History of Religious Thought in France, vol. I: Devout Humanism'
+    author: Henri Bremond
+    translator: K. L. Montgomery
+    year: '1928'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the English of Bremond''s first volume, on Francis de Sales and devout humanism.'
+    url: https://archive.org/details/literaryhistoryo0001unse_f1w0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928.txt
+  - title: 'Sainte Jeanne-Françoise Frémyot de Chantal, sa vie et ses œuvres, tome I: Mémoires (Chaugy)'
+    author: Françoise-Madeleine de Chaugy
+    translator: ''
+    year: '1874'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the first life of Jane de Chantal, by her secretary, in French.'
+    url: https://archive.org/details/8DSUP48_1
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chaugy_memoires-sur-la-vie-de-sainte-chantal-fra_plon1874.txt
+  - title: An Introduction to a Devoute Life (English translation by I.Y.)
+    author: Francis de Sales
+    translator: I.Y.
+    year: '1613'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the first English Introduction, printed for English Catholics in 1613.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_an-introduction-to-a-dev_francis-of-sales-saint_1613_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt
+  - title: 'Œuvres de saint François de Sales, tome XI: Lettres, vol. I'
+    author: Francis de Sales
+    translator: ''
+    year: '1900'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: his own letters, 1585-1598, in French.'
+    url: https://archive.org/details/oeuvresdesaintfr11fran
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt
+  - title: 'Œuvres de saint François de Sales, tome III: Introduction à la vie dévote'
+    author: Francis de Sales
+    translator: ''
+    year: '1893'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the founding text of the French school named as the source wanted, in French.'
+    url: https://archive.org/details/oeuvresdesaintfr03fran
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt
+  - title: 'Œuvres de saint François de Sales, tome IV: Traitté de l''Amour de Dieu, vol. I'
+    author: Francis de Sales
+    translator: ''
+    year: '1894'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Francis de Sales''s treatise on the love of God, in French.'
+    url: https://archive.org/details/oeuvresf04fran
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: francis-de-sales_oeuvres-t4-traitte-de-l-amour-de-dieu-v1-fra_annecy1894.txt
+  - title: 'Sainte Jeanne-Françoise Frémyot de Chantal, sa vie et ses œuvres, tome IV: Lettres I'
+    author: Jane Frances de Chantal
+    translator: ''
+    year: '1877'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Jane de Chantal''s own letters, c. 1606-1621, in French.'
+    url: https://archive.org/details/8DSUP48_4
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt
+  - title: Selected Letters of Saint Jane Frances de Chantal
+    author: Jane Frances de Chantal
+    translator: Sisters of the Visitation, Harrow
+    year: '1918'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: an English translation of her letters, beside the French.'
+    url: https://archive.org/details/selectedletterso00chanuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: jane-de-chantal_selected-letters_visitation-harrow1918.txt
+  - title: Œuvres complètes de M. Olier
+    author: Jean-Jacques Olier
+    translator: ''
+    year: '1856'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the founder of Saint-Sulpice, in his own French.'
+    url: https://archive.org/details/uvrescompltesd00olie
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: olier_oeuvres-completes-fra_migne1856.txt
+  - title: 'Saint Vincent de Paul: Correspondance, entretiens, documents, tome I'
+    author: Vincent de Paul
+    translator: Pierre Coste (ed.)
+    year: '1920'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Vincent de Paul''s own letters, 1607-1639, in French.'
+    url: https://archive.org/details/saintvincentdepa0001unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vincent-de-paul_correspondance-entretiens-documents-t1-1607-1639-fra_coste1920.txt
+  - title: 'Saint Vincent de Paul: Correspondance, entretiens, documents, tome IX (Entretiens)'
+    author: Vincent de Paul
+    translator: Pierre Coste (ed.)
+    year: '1923'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: Vincent''s spoken conferences to the Daughters of Charity, in French.'
+    url: https://archive.org/details/saintvincentdepa0009unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923.txt
+  - title: The Life of S. Vincent de Paul, with an appendix containing some of his letters
+    author: R. F. Wilson (ed.)
+    translator: ''
+    year: '1873'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: an English life with Vincent''s letters in English, a cross-check beside Coste.'
+    url: https://archive.org/details/lifeofsaintvince00wilsuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt

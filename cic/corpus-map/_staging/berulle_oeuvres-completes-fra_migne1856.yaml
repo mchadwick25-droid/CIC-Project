@@ -1,0 +1,12 @@
+source_file: berulle_oeuvres-completes-fra_migne1856.txt
+assignments:
+- work: Bérulle, Œuvres complètes, with the Discours de l'état et des grandeurs de Jésus
+  author: berulle
+  locus: the Discours, file lines 6744-28322
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The founder of the French Oratory, the head of the French school, in his French. Primary original-language
+    voice; OCR fair, two columns run together, so check the page image before quoting. Held for S-27.
+  language: fra

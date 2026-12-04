@@ -1,0 +1,12 @@
+source_file: olier_oeuvres-completes-fra_migne1856.txt
+assignments:
+- work: Olier, Œuvres complètes (Catéchisme chrétien, Journée chrétienne, letters)
+  author: olier
+  locus: the Catéchisme, file lines 36379-40525
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The founder of Saint-Sulpice, in his French; some works fall after 1650. Primary original-language
+    voice; OCR fair (columns). Held for S-27.
+  language: fra

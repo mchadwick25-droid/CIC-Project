@@ -1,0 +1,12 @@
+source_file: francis-de-sales_oeuvres-t11-lettres-v1-1585-1598-fra_annecy1900.txt
+assignments:
+- work: Francis de Sales, Letters I-CXX (1585-1598)
+  author: francis-de-sales
+  locus: letters from file line 1452
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: His own letters of 1585-1598 in French, from the years of the Chablais mission. Primary original-language
+    voice, OCR good. Held for S-27.
+  language: fra

@@ -1,0 +1,11 @@
+source_file: wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt
+assignments:
+- work: Wilson (ed.), The Life of S. Vincent de Paul (1873)
+  author: wilson-r-f
+  locus: the letters in English from file line 9947
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century English life with an appendix of Vincent's letters in English. Context and
+    an English cross-check. Held for S-27.

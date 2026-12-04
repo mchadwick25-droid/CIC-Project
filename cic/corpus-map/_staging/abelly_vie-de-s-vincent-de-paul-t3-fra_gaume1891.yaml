@@ -1,0 +1,12 @@
+source_file: abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891.txt
+assignments:
+- work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book III: the virtues'
+  author: abelly
+  locus: Abelly's text, file lines 187-21195
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: Abelly's Book III, built on Vincent's own words, in French (1664). Context. OCR good. Held for
+    S-27.
+  language: fra

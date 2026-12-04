@@ -1,0 +1,12 @@
+source_file: vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923.txt
+assignments:
+- work: Vincent de Paul, conferences to the Daughters of Charity (1634-1654)
+  author: vincent-de-paul
+  locus: the conferences from file line 1077
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Vincent's conferences to the Daughters of Charity, taken down as he spoke, in French; the later
+    ones pass the entry's 1650 line. Primary voice; OCR fair. Held for S-27.
+  language: fra

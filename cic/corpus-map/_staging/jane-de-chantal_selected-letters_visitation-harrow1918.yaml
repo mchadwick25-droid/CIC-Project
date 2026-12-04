@@ -1,0 +1,11 @@
+source_file: jane-de-chantal_selected-letters_visitation-harrow1918.txt
+assignments:
+- work: Jane de Chantal, Selected Letters (English, 1918)
+  author: jane-de-chantal
+  locus: letters from file line 547
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Her letters in an English translation of 1918; the French of the Plon edition is the original.
+    Held for S-27.
