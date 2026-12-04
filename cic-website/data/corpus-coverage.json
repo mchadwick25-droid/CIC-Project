@@ -23378,6 +23378,14 @@
           "rights": "Public Domain (printed 1606; public domain by date; the host item carries no rights field)"
         },
         {
+          "work": "Strachey, For the Colony in Virginea Britannia. Lawes Diuine, Morall and Martiall (1612), in Force, Tracts, vol. III (1844)",
+          "author": "force",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1844); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The copyright entry of 1844 has lapsed by date."
+        },
+        {
           "work": "Foxe, Acts and Monuments vol. IV (Cattley edition)",
           "author": "foxe",
           "role": "antecedent",
@@ -23408,6 +23416,22 @@
           "confidence": "provisional",
           "source_file": "gerard-john_condition-of-catholics-under-james-i_morris1871.txt",
           "rights": "Public Domain (published 1871; public domain by date under the project's 95-year rule)"
+        },
+        {
+          "work": "Hamor, A True Discourse of the Present Estate of Virginia (1615)",
+          "author": "hamor-ralph",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1615); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Hening, The Statutes at Large of Virginia, vol. I (1809)",
+          "author": "hening",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hening_statutes-at-large-of-virginia-v1_1809.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1809)."
         },
         {
           "work": "Diary of Lady Margaret Hoby, 1599-1605 (B.M. MS. Egerton 2614)",
@@ -23600,6 +23624,14 @@
           "confidence": "provisional",
           "source_file": "welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt",
           "rights": "Public Domain (pd-us-by-date: published 1588); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "Whitaker, Good Newes from Virginia (1613)",
+          "author": "whitaker-alexander",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "whitaker-alexander_good-newes-from-virginia_1613.txt",
+          "rights": "Public Domain (pd-us-by-date: a printed book of the seventeenth century; the archive.org record gives 1613; the title-page year is unreadable in the OCR, so the year rests on the host record)"
         },
         {
           "work": "A Confutation of Certaine Articles delivered unto the Familye of Love (1579)",
@@ -24922,6 +24954,14 @@
           "rights": "Public Domain (printed 1600, pd-us-by-date)"
         },
         {
+          "work": "Acts of the Commissioners of the United Colonies of New England, vols. I-II (1643-1679)",
+          "author": "plymouth-colony",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The words kept are those of the 1859 print; the photo-reprint of 1968 adds nothing but the lines stripped."
+        },
+        {
           "work": "Robinson, Works, vol. I (Ashton 1851)",
           "author": "robinson-john",
           "role": "tradition",
@@ -25254,6 +25294,14 @@
           "confidence": "needs-ruling",
           "source_file": "harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt",
           "rights": "Public Domain (pd-us-by-date: published 1922); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Megapolensis, Kort ontwerp vande Mahakvase Indianen (written 1644), in Hartgers, Beschrijvinghe van Virginia, Nieuw Nederlandt (1651)",
+          "author": "hartgers",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1651)."
         },
         {
           "work": "The Pilgrim Fathers: Exhibition of Documents at Leiden (catalogue of August 1888)",
@@ -34029,6 +34077,14 @@
           "rights": "Public Domain (published 1907, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'The Library of Congress is unaware of any copyright restrictions for this item.')"
         },
         {
+          "work": "Burrage, The Early English Dissenters, vol. 2, the Helwys letter of 1608 and the documents of the earliest English Anabaptist congregations",
+          "author": "burrage",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "burrage_early-english-dissenters-v2_1912.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1912); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "An Enquiry into the Obligations of Christians to use means for the conversion of the heathens (1792)",
           "author": "carey-william",
           "role": "tradition",
@@ -34131,6 +34187,22 @@
           "confidence": "assigned",
           "source_file": "fenstanton-church_records-of-fenstanton-warboys-hexham_underhill1854.txt",
           "rights": "Public Domain (published 1854, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "Hoop Scheffer, De Brownisten te Amsterdam (1881), Bijlagen, the confessions of Smyth and Helwys",
+          "author": "hoop-scheffer",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881)."
+        },
+        {
+          "work": "Hoop Scheffer, History of the Free Churchmen (1922), the chapters on Smyth and Helwys and the confessions in the appendices",
+          "author": "hoop-scheffer",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "The other narratives in An Abstract of the Gracious Dealings of God (1760)",
@@ -42780,6 +42852,30 @@
           "confidence": "provisional",
           "source_file": "marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt",
           "rights": "Public Domain (pd-us-by-date: published 1681)."
+        },
+        {
+          "work": "Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. I (1929)",
+          "author": "marie-de-l-incarnation-quebec",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1929, before the 1932 line). The verso prints \"Tous droits réservés\" and \"« Copyright » by Desclée De Brouwer & C°\" (host lines 106-108); that right is of 1929 and has lapsed in the United States by date. Jamet's apparatus is printed in the same volume of 1929 and is open with it; the volume holds nothing later."
+        },
+        {
+          "work": "Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. II (1930)",
+          "author": "marie-de-l-incarnation-quebec",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1930, with a copyright line of December 1929, both before the 1932 line). The verso's \"Tous droits réservés\" and copyright line (host lines 93-96) are of 1929-30 and have lapsed in the United States by date. Jamet's apparatus is printed in the same volume and is open with it; the volume holds nothing later."
+        },
+        {
+          "work": "Acts of the Commissioners of the United Colonies of New England, vol. I, the French agents of 1650-1651",
+          "author": "plymouth-colony",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1859); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The words kept are those of the 1859 print; the photo-reprint of 1968 adds nothing but the lines stripped."
         },
         {
           "work": "Sagard, Le Grand Voyage and Dictionaire de la langue huronne (1632 original)",

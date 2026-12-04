@@ -1,0 +1,13 @@
+source_file: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615.txt
+assignments:
+- row_id: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615--true-discourse
+  work: Hamor, A True Discourse of the Present Estate of Virginia (1615)
+  author: hamor-ralph
+  locus: the whole file; the letters of Dale, Whitaker and Rolfe from file line 2383
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: context
+  confidence: needs-ruling
+  note: The colony secretary's account to June 1614, printed in 1615, with Whitaker's letter and the christening
+    of Pocahontas. Within the entry's window (to 1650). S-47 is not yet on the tree; whether the colony's
+    church belongs on this entry is the tree's question. OCR fair.

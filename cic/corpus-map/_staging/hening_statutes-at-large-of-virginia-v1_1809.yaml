@@ -1,0 +1,13 @@
+source_file: hening_statutes-at-large-of-virginia-v1_1809.txt
+assignments:
+- row_id: hening_statutes-at-large-of-virginia-v1_1809--statutes-at-large-v1
+  work: Hening, The Statutes at Large of Virginia, vol. I (1809)
+  author: hening
+  locus: the acts from March 1623-24, file line 8329; Act 1 (a house for worship) at 8332
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia assembly's acts on the church and its ministers from 1623-24, printed by Hening in
+    1809. The acts to 1650 fall within the entry's window; the later ones do not. S-47 is not yet on the
+    tree; whether the colony's church belongs on this entry is the tree's question. OCR fair.

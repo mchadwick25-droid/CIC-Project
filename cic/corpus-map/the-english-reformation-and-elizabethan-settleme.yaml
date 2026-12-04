@@ -414,6 +414,18 @@ works:
     beside the 1579 polemics already proposed there. The English Reformation thread decides
     its weight.
   source_file: family-of-love_supplication-examined-and-confuted_1606.txt
+- row_id: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844--lawes-divine-morall-and-martiall
+  work: Strachey, For the Colony in Virginea Britannia. Lawes Diuine, Morall and Martiall
+    (1612), in Force, Tracts, vol. III (1844)
+  author: force
+  locus: file lines 1643-5102
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia colony's laws of 1610-1611 on worship and conduct, printed in 1612, here
+    in Force's reprint of 1844. The entry covers the Church of England at their date; S-47
+    is not yet on the tree, and whether the colony's church belongs on this entry is the tree's
+    question. OCR good.
+  source_file: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844.txt
 - row_id: foxe_acts-and-monuments-v4_cattley-townsend1837--foxe-acts-and-monuments-vol-iv-cattley-edition
   work: Foxe, Acts and Monuments vol. IV (Cattley edition)
   author: foxe
@@ -484,6 +496,28 @@ works:
 
     '
   source_file: gerard-john_condition-of-catholics-under-james-i_morris1871.txt
+- row_id: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615--true-discourse
+  work: Hamor, A True Discourse of the Present Estate of Virginia (1615)
+  author: hamor-ralph
+  locus: the whole file; the letters of Dale, Whitaker and Rolfe from file line 2383
+  role: context
+  confidence: needs-ruling
+  note: The colony secretary's account to June 1614, printed in 1615, with Whitaker's letter
+    and the christening of Pocahontas. Within the entry's window (to 1650). S-47 is not yet
+    on the tree; whether the colony's church belongs on this entry is the tree's question.
+    OCR fair.
+  source_file: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615.txt
+- row_id: hening_statutes-at-large-of-virginia-v1_1809--statutes-at-large-v1
+  work: Hening, The Statutes at Large of Virginia, vol. I (1809)
+  author: hening
+  locus: the acts from March 1623-24, file line 8329; Act 1 (a house for worship) at 8332
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia assembly's acts on the church and its ministers from 1623-24, printed
+    by Hening in 1809. The acts to 1650 fall within the entry's window; the later ones do
+    not. S-47 is not yet on the tree; whether the colony's church belongs on this entry is
+    the tree's question. OCR fair.
+  source_file: hening_statutes-at-large-of-virginia-v1_1809.txt
 - row_id: hoby_diary-1599-1605_meads1930--diary-of-lady-margaret-hoby-1599-1605-2
   work: Diary of Lady Margaret Hoby, 1599-1605 (B.M. MS. Egerton 2614)
   author: hoby
@@ -831,6 +865,16 @@ works:
     church's own Bible from 1588. Within this entry's window (1530s-1650). It also answers
     the Welsh church after 1282 (Open-Gaps 158). Poor OCR; second witness only.
   source_file: welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt
+- row_id: whitaker-alexander_good-newes-from-virginia_1613--good-newes-from-virginia
+  work: Whitaker, Good Newes from Virginia (1613)
+  author: whitaker-alexander
+  locus: the whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon and account of the Virginia colony by its minister at Henrico, printed in
+    1613, within the entry's window (to 1650). S-47 is not yet on the tree; whether the colony's
+    church belongs on this entry is the tree's question. Long-s OCR, second witness.
+  source_file: whitaker-alexander_good-newes-from-virginia_1613.txt
 - row_id: wilkinson-william-confutation-of-certaine-articles-daye1579-a-confutation-of-certaine-articles-delivered-unto-2
   work: A Confutation of Certaine Articles delivered unto the Familye of Love (1579)
   author: wilkinson-william

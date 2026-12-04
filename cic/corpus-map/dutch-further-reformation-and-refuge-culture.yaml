@@ -176,6 +176,19 @@ works:
   note: A bibliographical study of 1922 on the Leyden press of the Separatists, with Dutch
     record entries. Context. Held ahead of S-01.
   source_file: harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt
+- row_id: hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651--kort-ontwerp-vande-mahakvase-indianen
+  work: Megapolensis, Kort ontwerp vande Mahakvase Indianen (written 1644), in Hartgers, Beschrijvinghe
+    van Virginia, Nieuw Nederlandt (1651)
+  author: hartgers
+  locus: file lines 2469-2884
+  role: tradition
+  confidence: needs-ruling
+  language: nld
+  note: The Dutch Reformed minister's own Dutch account of the Mohawks, written in 1644, in
+    its first printing. S-39 and S-49 are not yet on the tree; the sweep named dutch-further-reformation-and-refuge-culture
+    as their nearest home. Black-letter OCR is poor, so this is a second witness only; the
+    English is in Jameson 1909.
+  source_file: hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651.txt
 - row_id: holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889--leiden-exhibition-catalogue
   work: 'The Pilgrim Fathers: Exhibition of Documents at Leiden (catalogue of August 1888)'
   author: holland-society-of-new-york
