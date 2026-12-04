@@ -26673,7 +26673,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1666, the title page, host line 141). The archive.org record carries no licence, rights or possible-copyright-status field and the item is not access-restricted. The text was searched for copyright, reproduction, digitization and microfilm notices (none) and for years 1931-2029 (one hit, host line 27951, \"19865\", OCR noise in the index of chapters); the last 80 lines are the end of the index of chapters, with no notice."
+          "rights": "Public Domain (pd-us-by-date: published 1666, the title page, host line 141). The archive.org record carries no licence, rights or possible-copyright-status field and the item is not access-restricted. The text was searched for copyright, reproduction, digitization and microfilm notices (none) and for years 1931-2029 (one hit, host line 27951, \"19865\", OCR noise: a garbled running head in the body of the text, not in the index); the last 80 lines are the end of the index of chapters, with no notice."
         },
         {
           "work": "Fleuriau, La vie du vénérable père Pierre Claver (Paris, 1751)",
@@ -27489,7 +27489,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1897, per the record and the title leaf; the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none) and for years 1931 to 2029 (no hit)"
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record (the title leaf of this tome shows no year; the year 1897 is read on the title leaf of tome II); the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none: they hold the printer's colophon and a New York Public Library reference-department circulation label, \"This book is under no circumstances to be taken from the Building\" in garbled OCR, which is not a rights notice) and for years 1931 to 2029 (no hit)"
         },
         {
           "work": "Historia de la provincia del Paraguay de la Compania de Jesus, tomo II (Techo, Latin 1673; Serrano y Sanz's Spanish version, 1897)",
@@ -27521,7 +27521,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1897, per the record and the title leaf; the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none) and for years 1931 to 2029 (no hit)"
+          "rights": "Public Domain (pd-us-by-date: published 1897, per the record (the title leaf of this tome shows no year; the year 1897 is read on the title leaf of tome II); the Latin original is of 1673). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none) and for years 1931 to 2029 (no hit)"
         },
         {
           "work": "The Travels of the Jesuits in Ethiopia (English, 1710)",
@@ -27948,7 +27948,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1918, host line 27 and the colophon). The archive.org record gives no possible-copyright-status and no licence. The Riva Agüero 'Elogio' and Urteaga's notes were printed in this 1918 book and are public domain by the same date. Searched the whole text for 'copyright', 'reproduc', 'Digitized' and 'Princeton' and for years 1931-2029: the only hits are '2014' in the removed Internet Archive notice (host line 47) and '2004' in a Princeton library date stamp (host line 110), which stays as a host stamp; no year of 1931 or later is printed in the book"
+          "rights": "Public Domain (pd-us-by-date: published 1918, host line 43 and the colophon). The archive.org record gives no possible-copyright-status and no licence. The Riva Agüero 'Elogio' and Urteaga's notes were printed in this 1918 book and are public domain by the same date. Searched the whole text for 'copyright', 'reproduc', 'Digitized' and 'Princeton' and for years 1931-2029: the only hits are '2014' in the removed Internet Archive notice (host line 47) and '2004' in a Princeton library date stamp (host line 110), which stays as a host stamp; no year of 1931 or later is printed in the book"
         },
         {
           "work": "Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)",
@@ -28052,7 +28052,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1607, read from the licence at host line 536 and the record). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); contributor National Central Library of Rome, sponsor Google. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are Google's \"Digitized by Google\" stamps between leaves) and for any year from 1931 to 2029 (none), and read the last 80 lines (Google stamps and the index leaf, no notice)."
+          "rights": "Public Domain (pd-us-by-date: published 1607, read from the licence at host line 537 and the record). The archive.org record gives licenceurl http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark); contributor National Central Library of Rome, sponsor Google. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are Google's \"Digitized by Google\" stamps between leaves) and for any year from 1931 to 2029 (none), and read the last 80 lines (Google stamps and the index leaf, no notice)."
         },
         {
           "work": "Pareja, Confessionario en lengua castellana y timuquana (1613)",
@@ -29066,7 +29066,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the only hits are OCR noise: the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
+          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the hits are numbers or misread words and none is a date, for example the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896, and \"2026 Schüler\", a count of pupils, at host line 35630), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
         },
         {
           "work": "Jornada do Arcebispo de Goa Dom Frey Aleixo de Menezes (Gouvea, Coimbra 1606): the journey to the Serra and the Synod of Diamper",
@@ -32714,7 +32714,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the only hits are OCR noise: the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
+          "rights": "Public Domain (pd-us-by-date: published 1877, read at host line 236). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. Searched the whole text for copyright, reproduction and microfilm notices (the only hits are in the Google preamble, which is stripped) and for years from 1931 to 2029 (the hits are numbers or misread words and none is a date, for example the number \"2000\" and \"2008\" read for the word \"Los\", at host lines 1993, 7113, 9030, 13897, 17651, 19173, 23489, 23492, 24448 and 28896, and \"2026 Schüler\", a count of pupils, at host line 35630), and read the last 80 lines (the end of the index, then watermark noise; no notice)."
         },
         {
           "work": "Jornada do Arcebispo de Goa (Gouvea, 1606): the Chaldean bishops of Malabar and the break with Babylon",
@@ -46578,7 +46578,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the only hit is host line 1136, a row of figures ('1919..1942') in a table of the pueblos, not a date"
+          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the hits are host line 1136, a row of figures ('1919..1942') in a table of the pueblos, and host line 18320, 'exercitum 2000', a count of soldiers in the Latin; neither is a date"
         },
         {
           "work": "El reyno jesuitico del Paraguay (Madrid, Imprenta Real de la Gazeta, 1770, tome IV of the Coleccion general)",
@@ -46586,7 +46586,7 @@
           "role": "context",
           "confidence": "needs-ruling",
           "source_file": "coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the only hit is host line 1136, a row of figures ('1919..1942') in a table of the pueblos, not a date"
+          "rights": "Public Domain (pd-us-by-date: published 1770 on the title page, or 1768 by the record; either way far before 1932). The archive.org record gives no possible-copyright-status and notes 'There is no copyright page'. I grepped the host file for copyright and reproduction notices (the last 80 lines carry none, and none appears elsewhere) and for years 1931 to 2029: the hits are host line 1136, a row of figures ('1919..1942') in a table of the pueblos, and host line 18320, 'exercitum 2000', a count of soldiers in the Latin; neither is a date"
         },
         {
           "work": "Dobrizhoffer, An Account of the Abipones, vol. I: the Prefatory Book on the state of Paraguay (English, 1822)",
@@ -47042,7 +47042,7 @@
           "role": "tradition",
           "confidence": "needs-ruling",
           "source_file": "yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1724, read from the title page, host line 84). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (eight hits at host lines 562, 5494, 6991, 11316, 12194, 13332, 16435 and 17015, all OCR noise: the digits \"2001\" and \"2012\" standing for Guaraní words in the Guaraní text), and read the last 80 lines (OCR noise from the end, no notice)."
+          "rights": "Public Domain (pd-us-by-date: published 1724, read from the title page, host line 84). The archive.org record gives no possible-copyright-status and no licence field (contributor and sponsor John Carter Brown Library). Searched the whole text for copyright, reproduction and microfilm notices (none) and for any year from 1931 to 2029 (eight hits at host lines 562, 5494, 6991, 11316, 12194, 13332, 16435 and 17015, all OCR noise: the digits \"2001\" and \"2012\" standing for Guaraní words in the Guaraní text; the hit at host line 12194 reads \"2000\"), and read the last 80 lines (OCR noise from the end, no notice)."
         },
         {
           "work": "Sermones y exemplos en lengua guaraní (San Francisco Xavier, 1727, the record's year)",
