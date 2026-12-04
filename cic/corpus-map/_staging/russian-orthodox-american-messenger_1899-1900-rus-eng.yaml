@@ -1,0 +1,13 @@
+source_file: russian-orthodox-american-messenger_1899-1900-rus-eng.txt
+assignments:
+- row_id: russian-orthodox-american-messenger_1899-1900-rus-eng--russian-orthodox-american-messenger-years-iii-and-iv-1899-1900
+  work: Russian Orthodox American Messenger, Years III and IV (1899-1900)
+  author: russian-orthodox-american-messenger
+  locus: whole file
+  atlas_ids:
+  - alaskan-mission-herman-veniaminov
+  role: context
+  confidence: needs-ruling
+  note: The bilingual journal of the Russian Orthodox mission in America for 1899 and 1900, with
+    news of the Alaska diocese. It sits on the nearest entry because S-93 is not on the tree. OCR
+    poor to fair. Held for S-93.

@@ -3,6 +3,16 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: confessional-lutheran-revival-emigrations
 works:
+- row_id: foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907--foerster-die-entstehung-der-preuischen-landeskirche-bd-1-2-1905-1907
+  work: Foerster, Die Entstehung der Preußischen Landeskirche, Bd. 1-2 (1905-1907)
+  author: foerster-erich
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Archival history of the Prussian church under Friedrich Wilhelm III, including the
+    Union of 1817. It sits on the nearest entry because S-105 is not on the tree. OCR good.
+    Held for S-105.
+  source_file: foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt
 - row_id: loehe_three-books-concerning-the-church_horn1908--three-books-concerning-the-church-offered-to-friends-of-the
   work: Three Books concerning the Church, offered to friends of the Lutheran Church, for
     consideration and
@@ -26,6 +36,25 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 276, Wilhelm Loehe: Three Books concerning the Church, in English.'
   source_file: loehe_three-books-concerning-the-church_horn1908.txt
+- row_id: nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853--nitzsch-ed-urkundenbuch-der-evangelischen-union-1853
+  work: Nitzsch (ed.), Urkundenbuch der Evangelischen Union (1853)
+  author: nitzsch
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Documentary collection on the Evangelical Union including the royal declaration of
+    27 September 1817. It sits on the nearest entry because S-105 is not on the tree. OCR
+    poor (fraktur garbled), page images good. Held for S-105.
+  source_file: nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt
+- row_id: scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833--scheibel-nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-1833
+  work: Scheibel, Nachrichten vom neuesten Zustande der lutherischen Kirche in Schlesien (1833)
+  author: scheibel
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: First-hand report on the Silesian Lutherans in 1832-1833, with original letters. It
+    sits on the nearest entry because S-105 is not on the tree. OCR good. Held for S-105.
+  source_file: scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt
 - row_id: walther_der-lutheraner-jg1-1844-1845-deu_st-louis1844--der-lutheraner-ocr-garbled-gottes-wort-und-luthers-lehr
   work: Der Lutheraner [OCR garbled], 'Gottes Wort und Luthers Lehr' vergehet nun und nimmermehr.'
     Herausgegeben von
@@ -45,3 +74,13 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 196, C. F. W. Walther: Der Lutheraner, the first year.'
   source_file: walther_der-lutheraner-jg1-1844-1845-deu_st-louis1844.txt
+- row_id: wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860--wangemann-sieben-bucher-preussischer-kirchengeschichte-bd-3-1860
+  work: Wangemann, Sieben Bücher Preussischer Kirchengeschichte, Bd. 3 (1860)
+  author: wangemann
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Documented account of the struggle for the Lutheran church in Prussia after the Union
+    of 1817. It sits on the nearest entry because S-105 is not on the tree. OCR good. Held
+    for S-105.
+  source_file: wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860.txt

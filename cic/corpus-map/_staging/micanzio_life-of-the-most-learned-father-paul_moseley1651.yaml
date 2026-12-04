@@ -1,0 +1,12 @@
+source_file: micanzio_life-of-the-most-learned-father-paul_moseley1651.txt
+assignments:
+- row_id: micanzio_life-of-the-most-learned-father-paul_moseley1651--micanzio-life-of-the-most-learned-father-paul-1651
+  work: Micanzio, Life of the most learned Father Paul (1651)
+  author: micanzio
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation of Micanzio's life of Sarpi. It sits on the nearest entry because
+    S-110 is not on the tree. OCR fair. Held for S-110.

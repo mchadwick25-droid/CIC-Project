@@ -1,0 +1,12 @@
+source_file: foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt
+assignments:
+- row_id: foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907--foerster-die-entstehung-der-preuischen-landeskirche-bd-1-2-1905-1907
+  work: Foerster, Die Entstehung der Preußischen Landeskirche, Bd. 1-2 (1905-1907)
+  author: foerster-erich
+  locus: whole file
+  atlas_ids:
+  - confessional-lutheran-revival-emigrations
+  role: context
+  confidence: needs-ruling
+  note: Archival history of the Prussian church under Friedrich Wilhelm III, including the Union of
+    1817. It sits on the nearest entry because S-105 is not on the tree. OCR good. Held for S-105.

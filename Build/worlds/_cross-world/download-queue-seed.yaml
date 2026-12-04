@@ -40405,3 +40405,1213 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
     status: downloaded
     vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt
+  - title: 'Søren Kierkegaards Samlede Værker, 2nd ed., vol. XII (Indøvelse i Christendom)'
+    author: 'Søren Kierkegaard'
+    translator: 'A. B. Drachmann, J. L. Heiberg and H. O. Lange (eds.)'
+    year: '1929'
+    world: 'no entry yet (S-122, named with no source held)'
+    why: 'S-122: Indøvelse i Christendom (1850) and Til Selvprøvelse in Danish, his church witness before the attack; the Library held only vol. XIV of the first edition.'
+    url: https://runeberg.org/kierkesaml/12/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Project Runeberg work page read, title page read, OCR text fetched twice and checked byte for byte (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt
+  - title: 'Søren Kierkegaards Samlede Værker, 2nd ed., vol. XI (Sygdommen til Døden)'
+    author: 'Søren Kierkegaard'
+    translator: 'A. B. Drachmann, J. L. Heiberg and H. O. Lange (eds.)'
+    year: '1929'
+    world: 'no entry yet (S-122, named with no source held)'
+    why: 'S-122: Sygdommen til Døden (1849) in Danish, with the discourses of 1849-51.'
+    url: https://runeberg.org/kierkesaml/11/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Project Runeberg work page read, title page read, OCR text fetched twice and checked byte for byte (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929.txt
+  - title: 'Selections from the Writings of Kierkegaard'
+    author: 'Søren Kierkegaard'
+    translator: 'L. M. Hollander'
+    year: '1923'
+    world: 'no entry yet (S-122, named with no source held)'
+    why: 'S-122: the open English of Kierkegaard before 1932, with selections from Indøvelse and Øieblikket.'
+    url: https://www.gutenberg.org/ebooks/60333
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Gutenberg record read, title page read, text fetched twice and checked byte for byte (Gutenberg lists no size)'
+    status: downloaded
+    vendored_as: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt
+  - title: 'Udvalgte Skrifter, vol. 4'
+    author: 'N. F. S. Grundtvig'
+    translator: 'Holger Begtrup (ed.)'
+    year: '1906'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: Kirkens Gienmæle (1825) and his writings of the 1820s in Danish; the Library held only the Sang-Værk.'
+    url: https://runeberg.org/nfsgudv/4/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Project Runeberg work page read, title page read, OCR text fetched twice and checked byte for byte (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: grundtvig_udvalgte-skrifter-bd4-kirkens-gienmaele-dan_begtrup1906.txt
+  - title: 'Udvalgte Skrifter, vol. 5'
+    author: 'N. F. S. Grundtvig'
+    translator: 'Holger Begtrup (ed.)'
+    year: '1907'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: his writings on religious freedom and the church, and his sermons, in Danish.'
+    url: https://runeberg.org/nfsgudv/5/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Project Runeberg work page read, title page read, OCR text fetched twice and checked byte for byte (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: grundtvig_udvalgte-skrifter-bd5-om-religions-frihed-dan_begtrup1907.txt
+  - title: 'Udvalgte Skrifter, vol. 9'
+    author: 'N. F. S. Grundtvig'
+    translator: 'Holger Begtrup (ed.)'
+    year: '1909'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: Den christelige Børnelærdom, his late teaching on the church and baptism, in Danish.'
+    url: https://runeberg.org/nfsgudv/9/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Project Runeberg work page read, title page read, OCR text fetched twice and checked byte for byte (Runeberg lists no size)'
+    status: downloaded
+    vendored_as: grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt
+  - title: 'Hymnal for Church and Home'
+    author: 'The Danish Evangelical Lutheran Synods in America'
+    translator: ''
+    year: '1927'
+    world: 'no entry yet (S-123, named with no source held)'
+    why: 'S-123: Grundtvig''s hymns in English before 1932, in the Danish-American churches'' own hymnal.'
+    url: https://archive.org/details/hymnalforchurchh0000unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: danish-evangelical-lutheran-synods-in-america_hymnal-for-church-and-home_blair1927.txt
+  - title: 'The Life and Times of Kateri Tekakwitha'
+    author: 'Ellen H. Walworth'
+    translator: ''
+    year: '1891'
+    world: 'no entry yet (S-119, named with no source held)'
+    why: 'S-119: an English life of 1891 drawn on the Jesuit lives.'
+    url: https://www.gutenberg.org/ebooks/37421
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: Gutenberg record read, title page read, text fetched twice and checked byte for byte (Gutenberg lists no size)'
+    status: downloaded
+    vendored_as: walworth-ellen_life-and-times-of-kateri-tekakwitha_peter-paul1891.txt
+  - title: 'The Utopia of Sir Thomas More, in Latin from the edition of March 1518 and in English from Ralph Robynson''s translation of 1551'
+    author: 'Sir Thomas More; edited by J. H. Lupton'
+    translator: 'Ralph Robynson (1551), with additional translations by J. H. Lupton'
+    year: '1895'
+    world: 'no entry yet (S-106, named with no source held)'
+    why: 'S-106: More''s own Latin Utopia of 1518 with Robynson''s English of 1551, one of More''s main works, with an editor''s introduction and notes.'
+    url: https://archive.org/details/utopiaofsirthom00more
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: more-thomas_utopia-lat-eng_lupton1895.txt
+  - title: 'A Dialogue of Comfort against Tribulation'
+    author: 'Sir Thomas More'
+    translator: ''
+    year: '1847'
+    world: 'the-tridentine-church (S-106, held ahead of its entry)'
+    why: 'S-106: More''s Dialogue of Comfort, written in the Tower in 1534, in a Catholic edition of 1847.'
+    url: https://archive.org/details/dialogueofcomfor00moreuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: more-thomas_dialogue-of-comfort-against-tribulation_dolman1847.txt
+  - title: 'The Life of Sir Thomas More'
+    author: 'William Roper'
+    translator: ''
+    year: '1822'
+    world: 'the-tridentine-church (S-106, held ahead of its entry)'
+    why: 'S-106: Roper''s life of More, by his son-in-law, with an appendix of letters.'
+    url: https://archive.org/details/lifeofsirthomas00rope
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: roper-william_life-of-sir-thomas-more_singer1822.txt
+  - title: 'The English Works of John Fisher, Part I'
+    author: 'John Fisher; edited by John E. B. Mayor'
+    translator: ''
+    year: '1876'
+    world: 'the-tridentine-church (S-106, held ahead of its entry)'
+    why: 'S-106: Fisher''s English sermons and devotional treatises (Part I), in the old printed texts.'
+    url: https://archive.org/details/englishworksofjo0000john
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fisher-john_english-works-pt1_mayor-eets1876.txt
+  - title: 'Life and Writings of Sir Thomas More'
+    author: 'T. E. Bridgett'
+    translator: ''
+    year: '1891'
+    world: 'the-tridentine-church (S-106, held ahead of its entry)'
+    why: 'S-106: a Catholic scholar''s life of More with a study of his writings, with the imprimatur of 1891 at host lines 32-51.'
+    url: https://archive.org/details/lifewritingsofs00brid
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bridgett_life-and-writings-of-sir-thomas-more_1891.txt
+  - title: 'Three Chapters of Letters relating to the Suppression of Monasteries'
+    author: 'Thomas Wright, editor (Camden Society)'
+    translator: ''
+    year: '1843'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-107, held ahead of its entry)'
+    why: 'S-107: letters from the British Museum on the suppression of the monasteries, printed from the originals.'
+    url: https://archive.org/details/threechaptersofl00camduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt
+  - title: 'The English Historical Review, Volume V (with Aske''s narrative and examination of the Pilgrimage of Grace, edited by Mary Bateson)'
+    author: 'English Historical Review, edited by Mandell Creighton'
+    translator: ''
+    year: '1890'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-107, held ahead of its entry)'
+    why: 'S-107: Robert Aske''s own narrative and examination on the Pilgrimage of Grace, first printed here from the Record Office papers.'
+    url: https://archive.org/details/englishhistorica05londuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt
+  - title: 'The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume I'
+    author: 'Madeleine Hope Dodds and Ruth Dodds'
+    translator: ''
+    year: '1915'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-107, held ahead of its entry)'
+    why: 'S-107: a scholarly history of the Pilgrimage of Grace (chapters I to XIV, to the Council at Pontefract), with the documents quoted.'
+    url: https://archive.org/details/pilgrimageofgrac01dodduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt
+  - title: 'The Pilgrimage of Grace, 1536-1537, and the Exeter Conspiracy, 1538, Volume II'
+    author: 'Madeleine Hope Dodds and Ruth Dodds'
+    translator: ''
+    year: '1915'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-107, held ahead of its entry)'
+    why: 'S-107: a scholarly history of the Pilgrimage of Grace (chapters XV to XXIV, to the Exeter Conspiracy), with the documents quoted.'
+    url: https://archive.org/details/pilgrimageofgrac02dodduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt
+  - title: 'The Works of Archbishop Laud, vol. III (Devotions, Diary, History of the Troubles)'
+    author: 'William Laud'
+    translator: ''
+    year: '1853'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Laud''s private devotions, his diary and his own account of the 1637 Scottish Service-book, in his own words.'
+    url: https://archive.org/details/worksofmostrever03laud_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt
+  - title: 'Ninety-six Sermons, vol. I'
+    author: 'Lancelot Andrewes'
+    translator: ''
+    year: '1841'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Andrewes''s Nativity and Fast-day sermons, the court preaching of the Caroline divines in his own words.'
+    url: https://archive.org/details/ninetysixsermons01andr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: andrewes_ninety-six-sermons-v1_lact1841.txt
+  - title: 'Preces Privatae Quotidianae (Greek and Latin)'
+    author: 'Lancelot Andrewes'
+    translator: ''
+    year: '1848'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Andrewes''s private prayers in the original Greek and Latin, the devotional text behind the Caroline divines.'
+    url: https://archive.org/details/reverendipatrisl00andr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: andrewes_preces-privatae-grc-lat_pickering1848.txt
+  - title: 'The Preces Privatae of Lancelot Andrewes'
+    author: 'Lancelot Andrewes, translated by F. E. Brightman'
+    translator: ''
+    year: '1903'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Andrewes''s private prayers in English with the sources marked, the devotional text of a Caroline divine.'
+    url: https://archive.org/details/theprecesprivata00andruoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: andrewes_preces-privatae_brightman1903.txt
+  - title: 'Devotions upon Emergent Occasions'
+    author: 'John Donne'
+    translator: ''
+    year: '1923'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Donne''s Devotions in a critical edition, the Dean of St Paul''s own prose of illness and prayer.'
+    url: https://archive.org/details/devotionsuponeme00donnuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: donne_devotions-upon-emergent-occasions_sparrow1923.txt
+  - title: 'The Rule and Exercises of Holy Living'
+    author: 'Jeremy Taylor'
+    translator: ''
+    year: '1847'
+    world: 'the-english-reformation-and-elizabethan-settleme (S-108, held ahead of its entry)'
+    why: 'S-108: Taylor''s Holy Living, the Caroline manual of daily devotion, in the Pickering edition.'
+    url: https://archive.org/details/ruleexercisesofh47tayl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt
+  - title: 'The Letters and Journals of Robert Baillie, vol. I'
+    author: 'Robert Baillie'
+    translator: ''
+    year: '1841'
+    world: 'the-scottish-reformation-and-kirk (S-109, held ahead of its entry)'
+    why: 'S-109: a Covenanter''s own letters from 1637, with the editor''s account of the Service-book tumult.'
+    url: https://archive.org/details/lettersandjour7301bailuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: baillie_letters-and-journals-v1_bannatyne1841.txt
+  - title: 'History of Scots Affairs, vol. I'
+    author: 'James Gordon'
+    translator: ''
+    year: '1841'
+    world: 'the-scottish-reformation-and-kirk (S-109, held ahead of its entry)'
+    why: 'S-109: a Scottish contemporary''s account of the 1637 St Giles riot, without the Jenny Geddes name.'
+    url: https://archive.org/details/historyofscotsaf01gord
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gordon-james_history-of-scots-affairs-v1_spalding1841.txt
+  - title: 'A Relation of Proceedings concerning the Affairs of the Kirk of Scotland'
+    author: 'John, Earl of Rothes'
+    translator: ''
+    year: '1830'
+    world: 'the-scottish-reformation-and-kirk (S-109, held ahead of its entry)'
+    why: 'S-109: a Covenanting leader''s own relation of 1637-38, with an editor''s note naming Jenny Geddes''s stool.'
+    url: https://archive.org/details/relationofproc3700rothuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830.txt
+  - title: 'The Scottish Liturgy of 1637 (Laud''s Liturgy)'
+    author: 'Church of Scotland, ed. James Cooper'
+    translator: ''
+    year: '1904'
+    world: 'the-scottish-reformation-and-kirk (S-109, held ahead of its entry)'
+    why: 'S-109: the 1637 Scottish Prayer Book itself, with Cooper''s introduction naming Jenny Geddes.'
+    url: https://archive.org/details/monpray00chur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt
+  - title: 'Storia sacra per uso delle scuole'
+    author: 'Giovanni Bosco'
+    translator: ''
+    year: '1847'
+    world: 'catholic-church-long-nineteenth-century (S-104, held ahead of its entry)'
+    why: 'S-104: a school Bible history by Don Bosco in Italian, 1847, the kind of text his schools used.'
+    url: https://archive.org/details/storia-sacra-pdf-bosco-san-gioanni
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bosco_storia-sacra-ita_speirani1847.txt
+  - title: 'Russian Orthodox American Messenger, Years III and IV'
+    author: 'The Russian Orthodox mission in America (editor A. Hotovitzky)'
+    translator: ''
+    year: '1899-1900'
+    world: 'alaskan-mission-herman-veniaminov (S-93, held ahead of its entry)'
+    why: 'S-93: the Orthodox mission''s own bilingual journal for 1899 and 1900, with the Alaska diocese under Bishops Nicholas and Tikhon.'
+    url: https://archive.org/details/russian-orthodox-american-messenger
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: russian-orthodox-american-messenger_1899-1900-rus-eng.txt
+  - title: 'The Methodist Magazine for 1798 (Volume 21)'
+    author: 'The Methodist Magazine (no author named)'
+    translator: ''
+    year: '1798'
+    world: 'the-methodist-revival (S-97, held ahead of its entry)'
+    why: 'S-97: Boston King''s memoirs, by himself, with Nova Scotia and Sierra Leone, in four instalments of the 1798 volume.'
+    url: https://archive.org/details/bim_eighteenth-century_the-methodist-magazine-_1798_1
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: methodist-magazine_volume-for-1798-with-memoirs-of-boston-king_whitfield1798.txt
+  - title: 'The History of Methodism in Canada'
+    author: 'George F. Playter'
+    translator: ''
+    year: '1862'
+    world: 'nineteenth-century-methodism (S-97, held ahead of its entry)'
+    why: 'S-97: Methodism among the Loyalist settlers of Upper Canada, the first preachers and the Bay of Quinte circuits.'
+    url: https://archive.org/details/historyofmethodi00play
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: playter_history-of-methodism-in-canada_1862.txt
+  - title: 'History of the Presbyterian Church in the Dominion of Canada, from the earliest times to 1834'
+    author: 'William Gregg'
+    translator: ''
+    year: '1885'
+    world: 'no entry yet (S-97, named with no source held)'
+    why: 'S-97: Presbyterians and the Kirk in British North America, with the Loyalist settlers, to 1834.'
+    url: https://archive.org/details/historyofpresbyt00greg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gregg_history-of-the-presbyterian-church-in-the-dominion-of-canada_1885.txt
+  - title: 'Papers relating to the holding of homestead entries by members of the Doukhobor community'
+    author: 'Canada, Department of the Interior'
+    translator: ''
+    year: '1907'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: the Canadian government''s own papers on the Doukhobors'' homesteads, the interview with Peter Veregin and the commission''s final report.'
+    url: https://archive.org/details/papersrelatingto00cana
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: canada-parliament_papers-relating-to-the-holding-of-homestead-entries-by-doukhobors_1907.txt
+  - title: 'Christian Martyrdom in Russia: persecution of the Spirit-Wrestlers (or Doukhobortsi) in the Caucasus'
+    author: 'Vladimir Tchertkoff (ed.)'
+    translator: ''
+    year: '1897'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: the Doukhobors in the Caucasus before the move, the burning of arms of 1895 and the exile, with Tolstoy''s chapter.'
+    url: https://archive.org/details/cihm_00600
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: tchertkoff_christian-martyrdom-in-russia_1897.txt
+  - title: 'A Peculiar People: The Doukhobors'
+    author: 'Aylmer Maude'
+    translator: ''
+    year: '1904'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: a first sketch in English of the Doukhobors'' history, with the author''s visit to Canada with the first pioneers.'
+    url: https://archive.org/details/apeculiarpeoplet00mauduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: maude-aylmer_peculiar-people-the-doukhobors_1904.txt
+  - title: 'О духоборцахъ'
+    author: 'Orest Novitskii'
+    translator: ''
+    year: '1832'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: the earliest Russian study of the Doukhobors, 1832, by a student of the Kiev Academy.'
+    url: https://archive.org/details/oduhobortsah34
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: novitskii_o-dukhobortsakh-rus_kiev1832.txt
+  - title: 'Духоборцы въ Канадскихъ преріяхъ'
+    author: 'Vladimir Bonch-Bruevich'
+    translator: ''
+    year: '1918'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: an eyewitness account of the Doukhobors'' settlement on the Canadian prairies, from the crossing to the first harvest.'
+    url: https://archive.org/details/P004372
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bonch-bruevich_dukhobortsy-v-kanadskikh-preriiakh-rus_1918.txt
+  - title: 'Духоборцы: сборникъ статей, воспоминаній, писемъ и другихъ документовъ'
+    author: 'P. Biriukov (comp.)'
+    translator: ''
+    year: '1908'
+    world: 'no entry yet (S-98, named with no source held)'
+    why: 'S-98: Doukhobor memoirs, letters and documents from the years of the Canadian move, with a selection of their psalms.'
+    url: https://archive.org/details/P003130
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: biriukov_dukhobortsy-sbornik-statei-rus_moskva1908.txt
+  - title: 'La vie de la B. Catherine Tegakouita dite à present la Saincte Sauuagesse'
+    author: 'Claude Chauchetière'
+    translator: ''
+    year: '1887'
+    world: 'society-of-jesus-1650-1814 (S-119, held ahead of its entry)'
+    why: 'S-119: the Jesuit missionary''s own life of Kateri Tekakwitha in seventeenth-century French, printed from his autograph.'
+    url: https://archive.org/details/laviedelabcather00chau
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt
+  - title: 'Catherine Tegahkouita, la sainte sauvagesse'
+    author: 'Pierre Cholenec'
+    translator: ''
+    year: '1914'
+    world: 'society-of-jesus-1650-1814 (S-119, held ahead of its entry)'
+    why: 'S-119: the first life of Kateri Tekakwitha, by the Jesuit Cholenec, here in a French abridgment with his dedication of 1715.'
+    url: https://archive.org/details/catherinetegahko00chol
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt
+  - title: 'Vie de Catherine Tekakwitha, vierge iroquoise'
+    author: 'R. P. Burtin'
+    translator: ''
+    year: '1894'
+    world: 'no entry yet (S-119, named with no source held)'
+    why: 'S-119: a nineteenth-century life of Kateri Tekakwitha by the missionary of Sault St-Louis, with notices on other Iroquois Christians.'
+    url: https://archive.org/details/viedecatherinet00burt
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: burtin_vie-de-catherine-tekakouitha-fra_1894.txt
+  - title: 'Collection de documents inédits sur le Canada et l''Amérique, Tome premier (Documents sur l''Acadie)'
+    author: 'Le Canada-Français (docs chosen by H.-R. Casgrain)'
+    translator: ''
+    year: '1888'
+    world: 'no entry yet (S-120, named with no source held)'
+    why: 'S-120: original French and English papers on the Acadians, from the memoir on their status to the oaths of allegiance.'
+    url: https://archive.org/details/cihm_05322
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: casgrain_collection-de-documents-inedits-sur-le-canada-t1-documents-sur-l-acadie-fra-eng_1888.txt
+  - title: 'Collection de documents inédits sur le Canada et l''Amérique, Tome deuxième (Documents sur l''Acadie)'
+    author: 'Le Canada-Français (ed. H.-R. Casgrain)'
+    translator: ''
+    year: '1889'
+    world: 'no entry yet (S-120, named with no source held)'
+    why: 'S-120: the second volume of original French and English papers on the Acadians, including the Council of the Marine on the oath of allegiance.'
+    url: https://archive.org/details/cihm_05323
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: casgrain_collection-de-documents-inedits-sur-le-canada-t2-fra-eng_1889.txt
+  - title: 'Urkundenbuch der Evangelischen Union, mit Erläuterungen'
+    author: 'Carl Immanuel Nitzsch (ed.)'
+    translator: ''
+    year: '1853'
+    world: 'confessional-lutheran-revival-emigrations (S-105, held ahead of its entry)'
+    why: 'S-105: the Union''s documents from the Confessio Marchica to the royal declaration of 27 September 1817 (host lines 6416-6417), with the editor''s explanations.'
+    url: https://archive.org/details/bub_gb_zMcCAAAAQAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt
+  - title: 'Die Entstehung der Preußischen Landeskirche unter der Regierung König Friedrich Wilhelms des Dritten, Bd. 1-2'
+    author: 'Erich Foerster'
+    translator: ''
+    year: '1905-1907'
+    world: 'confessional-lutheran-revival-emigrations (S-105, held ahead of its entry)'
+    why: 'S-105: the Union of 1817 and the Prussian church order told from the ministry''s archives, both volumes.'
+    url: https://archive.org/details/bub_gb_LxM_ng-leWkC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt
+  - title: 'Sieben Bücher Preussischer Kirchengeschichte, Dritter Band'
+    author: 'Wangemann'
+    translator: ''
+    year: '1860'
+    world: 'confessional-lutheran-revival-emigrations (S-105, held ahead of its entry)'
+    why: 'S-105: the Lutheran church''s side of the Prussian Union struggle, told from the files, third volume.'
+    url: https://archive.org/details/siebenbcherpreu02wanggoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860.txt
+  - title: 'Nachrichten vom neuesten Zustande der lutherischen Kirche in Schlesien, vom April 1832 bis Juni 1833'
+    author: 'Johann Gottfried Scheibel'
+    translator: ''
+    year: '1833'
+    world: 'confessional-lutheran-revival-emigrations (S-105, held ahead of its entry)'
+    why: 'S-105: Scheibel''s own report on the Silesian Lutherans under the Union''s pressure, April 1832 to June 1833, with letters.'
+    url: https://archive.org/details/00013551bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt
+  - title: 'Fama Fraternitatis, oder Entdeckung der Brüderschafft des löblichen Ordens deß RosenCreutzes, with the Confession'
+    author: 'Rosicrucian manifestos (Andreä, Haselmeyer and others, as catalogued)'
+    translator: ''
+    year: '1615'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: the Rosicrucian Fama and Confession in the Danzig print of 1615, with the early responses.'
+    url: https://archive.org/details/famafraternitati00andr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: rosicrucian-manifestos_fama-fraternitatis-und-confessio-deu_danzig1615.txt
+  - title: 'Chymische Hochzeit: Christiani Rosencreütz. Anno 1459'
+    author: 'Johann Valentin Andreä (catalogued; not printed on the title page)'
+    translator: ''
+    year: '1616'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: the Chymical Wedding of Christian Rosencreutz in its Strassburg print of 1616.'
+    url: https://archive.org/details/11920876bsb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: andreae-johann-valentin_chymische-hochzeit-christiani-rosencreutz-deu_zetzner1616.txt
+  - title: 'The Fame and Confession of the Fraternity of R:C:, commonly, of the Rosie Crosse'
+    author: 'Eugenius Philalethes (catalogued as Thomas Vaughan)'
+    translator: ''
+    year: '1652'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: the English Fame and Confession of 1652 with the translator-publisher''s preface.'
+    url: https://archive.org/details/fameconfessionof00vaug
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vaughan-thomas_fame-and-confession-of-the-fraternity-of-r-c_calvert1652.txt
+  - title: 'The Real History of the Rosicrucians'
+    author: 'Arthur Edward Waite'
+    translator: ''
+    year: '1887'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: a nineteenth-century history of the Rosicrucians built on their manifestos, with a contents analysis listing the Fama and Confession.'
+    url: https://archive.org/details/realhistoryofros00waituoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: waite_real-history-of-the-rosicrucians_redway1887.txt
+  - title: 'The Hermetic and Alchemical Writings of Paracelsus, Vol. II'
+    author: 'Paracelsus (tr. and ed. Arthur Edward Waite)'
+    translator: 'Arthur Edward Waite'
+    year: '1894'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: Paracelsus''s Archidoxies and other hermetic medicine in English, with Waite''s notes.'
+    url: https://archive.org/details/cu31924092287113
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paracelsus_hermetic-and-alchemical-writings-v2_waite1894.txt
+  - title: 'Aureoli Philippi Theophrasti Bombasts von Hohenheim Paracelsi Opera, Bücher vnd Schrifften, Ander Theyl'
+    author: 'Paracelsus (ed. Johannes Huser, per the record)'
+    translator: ''
+    year: '1616'
+    world: 'no entry yet (S-114, named with no source held)'
+    why: 'S-114: Paracelsus in German, second part of Zetzner''s 1616 edition (magical, astrological and stone treatises).'
+    url: https://archive.org/details/aureoliphilippit00para
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paracelsus_opera-buecher-und-schrifften-ander-theyl-deu_zetzner1616.txt
+  - title: 'Сибирскія лѣтописи [Sibirskie letopisi]'
+    author: 'Императорская Археографическая Коммиссія [Imperial Archaeographic Commission]'
+    translator: ''
+    year: '1907'
+    world: 'no entry yet (S-118, named with no source held)'
+    why: 'S-118: the Stroganov, Esipov (seven copies) and Remezov chronicles of the conquest and early Russian settlement of Siberia, in the Commission''s 1907 edition.'
+    url: https://archive.org/details/sibirskieletopisi87
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: imperial-archaeographic-commission_sibirskie-letopisi-rus_1907.txt
+  - title: 'Крещеніе остяковъ и вогуловъ при Петрѣ Великомъ [Kreshchenie ostiakov i vogulov pri Petre Velikom]'
+    author: 'П. Н. Буцинскій [P. N. Butsinskii]'
+    translator: ''
+    year: '1893'
+    world: 'no entry yet (S-118, named with no source held)'
+    why: 'S-118: the mass baptism of the Ostiaks and Voguls under Peter the Great, in a Kharkov professor''s 1893 study.'
+    url: https://archive.org/details/butsinskijpnkreschenieostjakovivogulov92
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: butsinskii_kreshchenie-ostiakov-i-vogulov-pri-petre-velikom-rus_kharkov1893.txt
+  - title: 'Записки находившихся въ Березовскомъ округѣ Тобольской епархіи для обращенія иновѣрцовъ къ христіанству іеромонаха Макарія [Zapiski ... ieromonakha Makariia]'
+    author: 'Іеромонахъ Макарій [Makarii], communicated by П. Абрамовъ'
+    translator: ''
+    year: '1866'
+    world: 'russian-church-synodal-century (S-118, held ahead of its entry)'
+    why: 'S-118: a mission party''s own record of 1832 from the Berezov district, with baptisms among Samoyeds and Ostiaks.'
+    url: https://archive.org/details/1866_20261011
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866.txt
+  - title: 'Geschiedenis der Nederlandsche Hervormde Kerk, Derde Deel'
+    author: 'A. Ypeij and I. J. Dermout'
+    translator: ''
+    year: '1824'
+    world: 'no entry yet (S-100, named with no source held)'
+    why: 'S-100: the Dutch Reformed Church from the Munster peace to 1795, in a history by a Groningen professor and the secretary of the General Synod, with a long treatment of the Labadists.'
+    url: https://archive.org/details/geschiedenisder04dermgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ypeij-dermout_geschiedenis-der-nederlandsche-hervormde-kerk-d3-nld_1824.txt
+  - title: 'Geschiedenis der Nederlandsche Hervormde Kerk, Vierde en laatste Deel'
+    author: 'A. Ypeij and I. J. Dermout'
+    translator: ''
+    year: '1827'
+    world: 'no entry yet (S-100, named with no source held)'
+    why: 'S-100: the Dutch Reformed Church from the 1795 upheaval through the French period to the general regulation of 1816, in the last volume of the Ypeij and Dermout history.'
+    url: https://archive.org/details/geschiedenisder05dermgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ypeij-dermout_geschiedenis-der-nederlandsche-hervormde-kerk-d4-nld_1827.txt
+  - title: 'Geschiedenis van de Hervorming en de Hervormde Kerk der Nederlanden (tweede, opnieuw bewerkte uitgave)'
+    author: 'J. Reitsma'
+    translator: ''
+    year: '1899'
+    world: 'no entry yet (S-100, named with no source held)'
+    why: 'S-100: a Dutch church professor''s one-volume history of the Reformation and the Reformed Church in the Netherlands, in its second edition.'
+    url: https://archive.org/details/geschiedenisvan00reitgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: reitsma_geschiedenis-van-de-hervorming-en-de-hervormde-kerk-der-nederlanden-2e-druk-nld_1899.txt
+  - title: 'The Reformed Church in the Netherlands, traced from A.D. 1340 to A.D. 1840'
+    author: 'Maurice G. Hansen'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-100, named with no source held)'
+    why: 'S-100: an American Reformed minister''s English sketches of the Dutch Reformed Church in four periods, with Labadie and the 1816 synod.'
+    url: https://archive.org/details/reformedchurchin00hans
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hansen-maurice_reformed-church-in-the-netherlands-1340-1840_1884.txt
+  - title: 'Eukleria seu Melioris Partis Electio'
+    author: 'Anna Maria van Schurman'
+    translator: ''
+    year: '1673'
+    world: 'no entry yet (S-101, named with no source held)'
+    why: 'S-101: her own Latin account of her turn to Labadie and the Labadist company, printed at Altona in 1673.'
+    url: https://archive.org/details/ldpd_14360158_000
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schurman_eukleria-seu-melioris-partis-electio-lat_altona1673.txt
+  - title: 'The Labadist Colony in Maryland'
+    author: 'Bartlett B. James'
+    translator: ''
+    year: '1899'
+    world: 'no entry yet (S-101, named with no source held)'
+    why: 'S-101: a Johns Hopkins study of the Labadist settlement in Maryland, with their doctrines, government and Labadie.'
+    url: https://archive.org/details/labadistcolonyin00jame
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: james-bartlett_labadist-colony-in-maryland_jhu1899.txt
+  - title: 'Journal of a Voyage to New York and a Tour in Several of the American Colonies in 1679-80'
+    author: 'Jaspar Dankers and Peter Sluyter'
+    translator: 'Henry C. Murphy'
+    year: '1867'
+    world: 'no entry yet (S-101, named with no source held)'
+    why: 'S-101: the journal of two Labadist travellers in America in 1679-80, in the Long Island Historical Society''s English translation, with an introduction on Labadie.'
+    url: https://archive.org/details/journalofvoyaget00danc_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: danckaerts-sluyter_journal-of-a-voyage-to-new-york-1679-80_murphy1867.txt
+  - title: 'Jean de Labadie, sa vie et ses écrits'
+    author: 'Félix Sambuc'
+    translator: ''
+    year: '1869'
+    world: 'no entry yet (S-101, named with no source held)'
+    why: 'S-101: a French Protestant thesis of 1869 on Labadie''s life and writings, with its sources named.'
+    url: https://archive.org/details/bub_gb_XwxVAAAAcAAJ
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: sambuc_jean-de-labadie-sa-vie-et-ses-ecrits-fra_strasbourg1869.txt
+  - title: 'Histoire curieuse de la vie, de la conduite, & des vrais sentimens du Sr. Jean de Labadie'
+    author: 'Samuel Desmarets (named in the archive.org record, not on the title page)'
+    translator: ''
+    year: '1670'
+    world: 'no entry yet (S-101, named with no source held)'
+    why: 'S-101: the Walloon pastors'' contemporary case against Labadie, with his Déclaration quoted, printed at The Hague in 1670.'
+    url: https://archive.org/details/bub_gb_4Sl7wudU56cC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: desmarets_histoire-curieuse-de-la-vie-de-jean-de-labadie-fra_la-haye1670.txt
+  - title: 'History of the Swiss Reformed Church since the Reformation'
+    author: 'James I. Good'
+    translator: ''
+    year: '1913'
+    world: 'no entry yet (S-102, named with no source held)'
+    why: 'S-102: the one English-language survey of the Swiss Reformed churches after the Reformation, with chapters on Malan and Vinet.'
+    url: https://archive.org/details/historyofswissre00good
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: good-james-i_history-of-the-swiss-reformed-church-since-the-reformation_1913.txt
+  - title: 'Essai sur la manifestation des convictions religieuses et sur la séparation de l''Église et de l''État'
+    author: 'Alexandre Vinet'
+    translator: ''
+    year: '1842'
+    world: 'no entry yet (S-102, named with no source held)'
+    why: 'S-102: Vinet''s case for free profession of faith and the separation of church and state, the Swiss Reformed theologian''s central work on the question.'
+    url: https://archive.org/details/essaisurlamanif01vinegoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vinet_essai-sur-la-manifestation-des-convictions-religieuses-fra_paris1842.txt
+  - title: 'An Essay on the Profession of Personal Religious Conviction, and upon the Separation of Church and State'
+    author: 'Alexandre Vinet'
+    translator: 'Charles Theodore Jones'
+    year: '1843'
+    world: 'no entry yet (S-102, named with no source held)'
+    why: 'S-102: the English translation of Vinet''s essay on free profession of faith and the separation of church and state.'
+    url: https://archive.org/details/essayontheprofes00vineuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vinet_essay-on-the-profession-of-personal-religious-conviction_1843.txt
+  - title: 'The Life, Labours, and Writings of Caesar Malan'
+    author: 'one of his sons (title page; the archive.org record names César Malan)'
+    translator: ''
+    year: '1869'
+    world: 'no entry yet (S-102, named with no source held)'
+    why: 'S-102: a son''s life of the Geneva revival preacher Malan, with his chapel, teaching and evangelising.'
+    url: https://archive.org/details/lifelabourswriti00mala
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: malan_life-labours-and-writings-of-caesar-malan_nisbet1869.txt
+  - title: 'Le Réveil religieux dans l''Église réformée à Genève et en France (1810-1850), tome 2'
+    author: 'Léon Maury'
+    translator: ''
+    year: '1892'
+    world: 'no entry yet (S-102, named with no source held)'
+    why: 'S-102: a French Protestant historian''s study of the Geneva Revival and its theology, with Malan, worship and the Christian societies (year from the host record).'
+    url: https://archive.org/details/lerveilreligieu00maurgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: maury-leon_le-reveil-religieux-dans-l-eglise-reformee-a-geneve-t2-fra_fischbacher1892.txt
+  - title: 'Algemeen Reglement voor het Bestuur der Hervormde Kerk, in het Koningrijk der Nederlanden'
+    author: 'no author named (a royal regulation, "besluit van 7 Januari 1816")'
+    translator: ''
+    year: '1816'
+    world: 'no entry yet (S-100, named with no source held)'
+    why: 'S-100: the 1816 general regulation that set the synodal government of the Dutch Reformed Church, in its printed text.'
+    url: https://www.delpher.nl/nl/boeken/view?identifier=MMUBVU02:000006162
+    rights_basis: pd-us-by-date
+    verified_by: 'Claude (Library thread, eras 7 to 9 sweep batch 7: located on Delpher, record read, title page read on the page image, page OCR fetched and assembled twice, the two assemblies identical byte for byte)'
+    status: downloaded
+    vendored_as: hervormde-kerk_algemeen-reglement-voor-het-bestuur-der-hervormde-kerk-nld_landsdrukkerij1816.txt
+  - title: 'Storia ecclesiastica ad uso della gioventu'
+    author: 'Giovanni Bosco'
+    translator: ''
+    year: '1872'
+    world: 'catholic-church-long-nineteenth-century (S-104, held ahead of its entry)'
+    why: 'S-104: Don Bosco''s church history for the young, 1872, down to Pius IX and the Vatican Council.'
+    url: https://archive.org/details/bub_gb_Zw_7Eu6vMYMC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bosco_storia-ecclesiastica-ad-uso-della-gioventu-ita_oratorio1872.txt
+  - title: 'La Armada Invencible, tomo I'
+    author: 'Cesareo Fernandez Duro'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-112, named with no source held)'
+    why: 'S-112: the Spanish side of the 1588 Armada, narrative and documents 1 to 93, in a Spanish naval historian''s work.'
+    url: https://archive.org/details/fernandez-duro-la-armada-invencible-v-1
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fernandez-duro_la-armada-invencible-t1-spa_rivadeneyra1884.txt
+  - title: 'La Armada Invencible, tomo II'
+    author: 'Cesareo Fernandez Duro'
+    translator: ''
+    year: '1885'
+    world: 'no entry yet (S-112, named with no source held)'
+    why: 'S-112: documents 94 onward of the Armada, including the King''s instructions and the Duke''s diary, from the Spanish archives.'
+    url: https://archive.org/details/fernandez-duro-la-armada-invencible-v-2
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fernandez-duro_la-armada-invencible-t2-spa_rivadeneyra1885.txt
+  - title: 'Confessiones, epistolae aliaque scripta inedita, tomus II'
+    author: 'Pedro de Ribadeneira'
+    translator: ''
+    year: '1923'
+    world: 'the-society-of-jesus (S-112, held ahead of its entry)'
+    why: 'S-112: Ribadeneira''s exhortation to the Armada soldiers and his letters of 1588-89 on the expedition and its failure, in Spanish and Latin.'
+    url: https://archive.org/details/patrispetriderib6402riba
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923.txt
+  - title: 'State Papers relating to the Defeat of the Spanish Armada, vol. I'
+    author: 'John Knox Laughton, ed.'
+    translator: ''
+    year: '1894'
+    world: 'no entry yet (S-112, named with no source held)'
+    why: 'S-112: the English state papers of 1588, with the editor''s introduction and the fleet list.'
+    url: https://archive.org/details/statepapersrelat01navyuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: laughton_state-papers-relating-to-the-defeat-of-the-spanish-armada-v1_navy-records1894.txt
+  - title: 'State Papers relating to the Defeat of the Spanish Armada, vol. II'
+    author: 'John Knox Laughton, ed.'
+    translator: ''
+    year: '1894'
+    world: 'no entry yet (S-112, named with no source held)'
+    why: 'S-112: the second volume of the English state papers of 1588, with Ubaldino''s narrative and its dedication to Howard.'
+    url: https://archive.org/details/statepapersrelat02navyuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: laughton_state-papers-relating-to-the-defeat-of-the-spanish-armada-v2_navy-records1894.txt
+  - title: 'An Admonition to the Nobility and People of England and Ireland'
+    author: 'William Allen'
+    translator: ''
+    year: '1588'
+    world: 'recusant-english-catholicism (S-112, held ahead of its entry)'
+    why: 'S-112: the Cardinal''s own call to support the Armada in 1588, as a second witness to the printed text.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_an-admonition-to-the-nob_w-allen-card_1588
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt
+  - title: 'The Life of Dominic Savio'
+    author: 'Giovanni Bosco'
+    translator: ''
+    year: '1915'
+    world: 'catholic-church-long-nineteenth-century (S-104, held ahead of its entry)'
+    why: 'S-104: Bosco''s life of his pupil Dominic Savio in English, 1915, Salesian Press.'
+    url: https://archive.org/details/lifeofdominicsav0000giov
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bosco_life-of-dominic-savio_salesian-press1915.txt
+  - title: 'Vie de Dom Bosco, fondateur de la Societe salesienne (8th edition)'
+    author: 'J.-M. Villefranche'
+    translator: ''
+    year: '1888'
+    world: 'catholic-church-long-nineteenth-century (S-104, held ahead of its entry)'
+    why: 'S-104: Don Bosco''s life in French, carried to his death in January 1888.'
+    url: https://archive.org/details/viededomboscofon00vill
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888.txt
+  - title: 'Die Orden und Kongregationen der katholischen Kirche, 2nd ed., vol. 3'
+    author: 'Max Heimbucher'
+    translator: ''
+    year: '1908'
+    world: 'catholic-church-long-nineteenth-century (S-104, held ahead of its entry)'
+    why: 'S-104: the closing volume of a German handbook of orders, with the Salesians, Marists and Little Sisters of the Poor.'
+    url: https://archive.org/details/dieordenundkongr0003drma
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt
+  - title: 'Raccolta degli scritti usciti fuori in istampa ... nella causa del P. Paolo V. co'' signori Venetiani (part 1)'
+    author: 'various (collection)'
+    translator: ''
+    year: '1607'
+    world: 'the-tridentine-church (S-110, held ahead of its entry)'
+    why: 'S-110: the papal brief and the Venetian and Roman pamphlets of the Interdict in one Italian-Latin volume, 1607.'
+    url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR044357
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607.txt
+  - title: 'Historia particolare delle cose passate tra''l sommo pontefice Paolo V. e la serenissima republica di Venetia'
+    author: 'Paolo Sarpi'
+    translator: ''
+    year: '1624'
+    world: 'the-tridentine-church (S-110, held ahead of its entry)'
+    why: 'S-110: Sarpi''s own history of the Interdict, 1605 to 1607, in seven books, in Italian.'
+    url: https://archive.org/details/bub_gb_13sqiUTXrzIC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624.txt
+  - title: 'The History of the Quarrels of Pope Paul V. with the State of Venice'
+    author: 'Paolo Sarpi'
+    translator: ''
+    year: '1626'
+    world: 'the-tridentine-church (S-110, held ahead of its entry)'
+    why: 'S-110: an English translation of 1626 of the history of the Interdict, in seven books.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-history-of-the-quarr_sarpi-paolo_1626
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626.txt
+  - title: 'Vita del Padre Paolo'
+    author: 'Fulgenzio Micanzio'
+    translator: ''
+    year: '1646'
+    world: 'the-tridentine-church (S-110, held ahead of its entry)'
+    why: 'S-110: Micanzio''s life of Sarpi in Italian, 1646.'
+    url: https://archive.org/details/bub_gb_Y1JvSQtVpgoC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: micanzio_vita-del-padre-paolo-ita_leida1646.txt
+  - title: 'The Life of the Most Learned Father Paul'
+    author: 'Fulgenzio Micanzio'
+    translator: 'a person of Quality (title page)'
+    year: '1651'
+    world: 'the-tridentine-church (S-110, held ahead of its entry)'
+    why: 'S-110: the English life of Sarpi, 1651, translated from Micanzio.'
+    url: https://archive.org/details/gpl_1649602
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: micanzio_life-of-the-most-learned-father-paul_moseley1651.txt
+  - title: 'Opere italiane, I: Dialoghi metafisici'
+    author: 'Giordano Bruno, ed. Giovanni Gentile'
+    translator: ''
+    year: '1907'
+    world: 'no entry yet (S-111, named with no source held)'
+    why: 'S-111: Bruno''s Cena de le ceneri, De la causa and De l''infinito in Italian, in Gentile''s edition.'
+    url: https://archive.org/details/opereitaliane00gentgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bruno-giordano_opere-italiane-v1-dialoghi-metafisici-ita_gentile1907.txt
+  - title: 'Opere italiane, II: Dialoghi morali'
+    author: 'Giordano Bruno, ed. Giovanni Gentile'
+    translator: ''
+    year: '1908'
+    world: 'no entry yet (S-111, named with no source held)'
+    why: 'S-111: Bruno''s Spaccio, Cabala and Eroici furori in Italian, in Gentile''s edition.'
+    url: https://archive.org/details/opereitaliane01gentgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bruno-giordano_opere-italiane-v2-dialoghi-morali-ita_gentile1908.txt
+  - title: 'Vita di Giordano Bruno, con documenti editi e inediti, vol. 2'
+    author: 'Vincenzo Spampanato'
+    translator: ''
+    year: '1921'
+    world: 'no entry yet (S-111, named with no source held)'
+    why: 'S-111: a life of Bruno (1921) with the Neapolitan, Venetian trial and Roman documents, volume 2.'
+    url: https://archive.org/details/vitadigiordanobr02spam
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: spampanato_vita-di-giordano-bruno-con-documenti-v2-ita_principato1921.txt
+  - title: 'Spaccio della bestia trionfante, or the Expulsion of the Triumphant Beast'
+    author: 'Giordano Bruno'
+    translator: ''
+    year: '1713'
+    world: 'no entry yet (S-111, named with no source held)'
+    why: 'S-111: Bruno''s Spaccio in an English translation of 1713.'
+    url: https://archive.org/details/bim_eighteenth-century_spaccio-della-bestia-tri_bruno-giordano_1713
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bruno-giordano_spaccio-della-bestia-trionfante-expulsion-of-the-triumphant-beast_1713.txt
+  - title: 'Condicion social de los moriscos de Espana'
+    author: 'Florencio Janer'
+    translator: ''
+    year: '1857'
+    world: 'the-tridentine-church (S-113, held ahead of its entry)'
+    why: 'S-113: a Spanish prize study of the Moriscos (1857) with about 150 documents, among them the Valencia expulsion order of 1609.'
+    url: https://archive.org/details/condicionsociald00jane
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857.txt
+  - title: 'Iusta expulsion de los moriscos de Espana'
+    author: 'Damian Fonseca'
+    translator: ''
+    year: '1612'
+    world: 'the-tridentine-church (S-113, held ahead of its entry)'
+    why: 'S-113: a Dominican''s defence of the expulsion of the Moriscos, printed in Rome, 1612.'
+    url: https://archive.org/details/bub_gb_NGhc_HvAp38C
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612.txt
+  - title: 'The Moriscos of Spain: their conversion and expulsion'
+    author: 'Henry Charles Lea'
+    translator: ''
+    year: '1901'
+    world: 'the-tridentine-church (S-113, held ahead of its entry)'
+    why: 'S-113: Lea''s history of the conversion and expulsion of the Moriscos, in English.'
+    url: https://archive.org/details/moriscosofspaint00leah
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lea_moriscos-of-spain_1901.txt
+  - title: 'Historia social, politica y religiosa de los judios de Espana y Portugal, tomo III'
+    author: 'Jose Amador de los Rios'
+    translator: ''
+    year: '1876'
+    world: 'no entry yet (S-113, named with no source held)'
+    why: 'S-113: a Spanish history of the Jews of Spain and Portugal (1876), volume III, with many pages on conversos.'
+    url: https://archive.org/details/historiasocialpo03amad
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: amador-de-los-rios_historia-de-los-judios-de-espana-y-portugal-t3-spa_1876.txt
+  - title: 'Relation du voyage des dames religieuses Ursulines de Rouen à la Nouvelle-Orléans'
+    author: 'Marie-Madeleine Hachard (ed. Gabriel Gravier)'
+    translator: ''
+    year: '1872'
+    world: 'catholic-church-ancien-regime (S-94, held ahead of its entry)'
+    why: 'S-94: the Ursuline novice''s own letters on the voyage to New Orleans in 1727 and the first years of the convent, with a Gravier introduction.'
+    url: https://archive.org/details/cihm_05138
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872.txt
+  - title: 'Relation du voyage des premières Ursulines à la Nouvelle Orléans'
+    author: 'Mother Saint-Augustin de Tranchepain'
+    translator: ''
+    year: '1859'
+    world: 'catholic-church-ancien-regime (S-94, held ahead of its entry)'
+    why: 'S-94: the first Superior''s account of the voyage of the Ursulines to Louisiana in 1727, with circular letters and the royal Brevet of 1726.'
+    url: https://archive.org/details/relationduvoyage08stau
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859.txt
+  - title: 'Account of the voyage of the Ursulines to New Orleans in 1727'
+    author: 'Mother Mary Tranchepain of St. Augustine'
+    translator: 'John Gilmary Shea'
+    year: '1887'
+    world: 'catholic-church-ancien-regime (S-94, held ahead of its entry)'
+    why: 'S-94: Shea''s English version of the first Superior''s account of the Ursulines'' voyage to Louisiana, the English companion to the 1859 French text.'
+    url: https://archive.org/details/cihm_52992
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887.txt
+  - title: 'Découvertes et établissements des Français dans l''ouest et dans le sud de l''Amérique septentrionale, quatrième partie (1694-1703)'
+    author: 'Pierre Margry'
+    translator: ''
+    year: '1880'
+    world: 'catholic-church-ancien-regime (S-94, held ahead of its entry)'
+    why: 'S-94: original documents on d''Iberville''s founding of Louisiana 1694-1703, including the Quebec seminary missionaries at the Taensas.'
+    url: https://archive.org/details/cihm_09944
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: margry_decouvertes-et-etablissements-pt4-fra_1880.txt
+  - title: 'Essays on the Present Crisis in the Condition of the American Indians'
+    author: 'Jeremiah Evarts (as "William Penn")'
+    translator: ''
+    year: '1829'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the 1829 treaty-based case for the Cherokee, written by a mission-board secretary, before the Worcester decision.'
+    url: https://archive.org/details/essaysonpresentc00evar
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: evarts-jeremiah_essays-on-the-present-crisis-william-penn_1829.txt
+  - title: 'Opinion of the Supreme Court of the United States, at January Term, 1832 (Worcester v. Georgia)'
+    author: 'United States Supreme Court'
+    translator: ''
+    year: '1832'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the printed opinion and statement of the case in the mission-board missionaries'' suit against Georgia.'
+    url: https://archive.org/details/opinionofsupreme00unit
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: us-supreme-court_worcester-v-georgia-opinion_1832.txt
+  - title: 'Memoir of Catharine Brown, a Christian Indian of the Cherokee Nation'
+    author: 'Rufus Anderson'
+    translator: ''
+    year: '1825'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the mission board''s own memoir of a Cherokee convert at the missions, 1825.'
+    url: https://archive.org/details/memoirofcatharin00ande
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: anderson-rufus_memoir-of-catharine-brown_1825.txt
+  - title: 'History of the Moravian Missions among Southern Indian Tribes of the United States'
+    author: 'Edmund Schwarze'
+    translator: ''
+    year: '1923'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the Moravian mission history of the Creeks and Cherokees, with the Springplace school and the Removal chapters.'
+    url: https://archive.org/details/historyofmoravia00schw
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: schwarze_history-of-the-moravian-missions-among-southern-indian-tribes_1923.txt
+  - title: 'The Acts of the Apostles translated into the Cherokee language'
+    author: 'S. A. Worcester and E. Boudinot'
+    translator: ''
+    year: '1833'
+    world: 'no entry yet (S-95, named with no source held)'
+    why: 'S-95: the 1833 New Echota printing of Acts in Cherokee, a second witness to the mission''s Cherokee scriptures (OCR poor, page images needed).'
+    url: https://archive.org/details/app-coll-bs-345-c-47-a-38-acts-of-the-apostles-1833-ac
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: worcester-boudinot_acts-of-the-apostles-chr_new-echota1833.txt
+  - title: 'Biographical Sketches of the Founder, and Principal Alumni of the Log College'
+    author: 'Archibald Alexander'
+    translator: ''
+    year: '1845'
+    world: 'no entry yet (S-96, named with no source held)'
+    why: 'S-96: memoirs of the Tennents, the Blairs, Finley, Rowland and others of the Log College and the revivals under their ministry.'
+    url: https://archive.org/details/sketchesoffounde00alex
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: alexander-archibald_biographical-sketches-of-the-log-college_1845.txt
+  - title: 'A History of the Rise and Progress of the Baptists in Virginia'
+    author: 'Robert B. Semple'
+    translator: ''
+    year: '1810'
+    world: 'the-baptists (S-96, held ahead of its entry)'
+    why: 'S-96: the Virginia Baptists'' own history of 1810, with the origin of the Separate Baptists and the Sandy Creek journey.'
+    url: https://archive.org/details/ahistoryriseand01sempgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt
+  - title: 'A History of the Sandy Creek Baptist Association, from its organization in A.D. 1758, to A.D. 1858'
+    author: 'George W. Purefoy'
+    translator: ''
+    year: '1859'
+    world: 'nineteenth-century-baptists (S-96, held ahead of its entry)'
+    why: 'S-96: the Association''s own centenary history, with Shubal Stearns and the Separate Baptist settlement at Sandy Creek.'
+    url: https://archive.org/details/historyofsandycr01pure
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: purefoy_history-of-the-sandy-creek-baptist-association_1859.txt
+  - title: 'The North Carolina Historical Review, Vol. 7 No. 3 (July 1930), with Morgan Edwards'' Materials towards a History of the Baptists in North Carolina'
+    author: 'G. W. Paschal (ed.), Morgan Edwards'
+    translator: ''
+    year: '1930'
+    world: 'the-baptists (S-96, held ahead of its entry)'
+    why: 'S-96: Morgan Edwards'' account of the Baptist churches of North Carolina, including Sandy Creek, in Paschal''s 1930 edition.'
+    url: https://archive.org/details/sim_north-carolina-historical-review_1930-07_7_3
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt
+  - title: 'Сборникъ свѣдѣній о православныхъ миссіяхъ ... книжка первая и вторая [Sbornik svedenii o pravoslavnykh missiiakh, knizhki 1-2]'
+    author: 'Православное миссіонерское общество [Orthodox Missionary Society]'
+    translator: ''
+    year: '1872'
+    world: 'russian-church-synodal-century (S-118, held ahead of its entry)'
+    why: 'S-118: the Orthodox Missionary Society''s reports of 1870 and before on its Siberian missions, in Russian.'
+    url: https://archive.org/details/sborniksvedenijopravoslavnyhmissijahidej53
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872.txt
+  - title: 'Письма Иннокентія, митрополита Московскаго и Коломенскаго, 1855-1865, книга вторая [Pisma Innokentiia, kn. 2]'
+    author: 'Иннокентій, митрополитъ Московскій; collected by Иванъ Барсуковъ [Innokentii; collected by Ivan Barsukov]'
+    translator: ''
+    year: '1898'
+    world: 'russian-church-synodal-century (S-118, held ahead of its entry)'
+    why: 'S-118: letters of 1855-1865 with long passages on the Yakutsk region and a separate eparchy there, in Russian.'
+    url: https://archive.org/details/pismainnokentijamitropolitamoskovskogo9
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt
+  - title: 'Through Siberia'
+    author: 'Henry Lansdell'
+    translator: ''
+    year: '1883'
+    world: 'russian-church-synodal-century (S-118, held ahead of its entry)'
+    why: 'S-118: two chapters on the Siberian Church, its clergy and services, by an English visitor.'
+    url: https://archive.org/details/throughsiberia00lans
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 7, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lansdell_through-siberia-5th-ed_sampson-low1883.txt

@@ -1,0 +1,13 @@
+source_file: playter_history-of-methodism-in-canada_1862.txt
+assignments:
+- row_id: playter_history-of-methodism-in-canada_1862--playter-history-of-methodism-in-canada-1862
+  work: Playter, History of Methodism in Canada (1862)
+  author: playter
+  locus: whole file
+  atlas_ids:
+  - nineteenth-century-methodism
+  role: context
+  confidence: needs-ruling
+  note: Playter's history of Methodism in Canada, with the Loyalist emigration and the first
+    preachers of Upper Canada. It sits on the nearest entry nineteenth-century-methodism because
+    S-97 is not on the tree. OCR good. Held for S-97.

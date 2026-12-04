@@ -1,0 +1,13 @@
+source_file: hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872.txt
+assignments:
+- row_id: hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872--hachard-relation-du-voyage-des-dames-religieuses-ursulines-1872
+  work: Hachard, Relation du voyage des dames religieuses Ursulines (1872)
+  author: hachard
+  locus: whole file
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: The letters of an Ursuline novice from Rouen on the voyage to New Orleans in 1727, in
+    Gravier's edition. It sits on the nearest entry because S-94 is not on the tree. OCR fair. Held
+    for S-94.

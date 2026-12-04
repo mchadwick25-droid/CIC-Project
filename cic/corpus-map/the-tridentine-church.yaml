@@ -353,6 +353,16 @@ works:
   note: The scholar's study that named the French school (1923), in French. Context. OCR good.
     Held for S-27.
   source_file: bremond_histoire-litteraire-du-sentiment-religieux-t3-ecole-francaise-fra_1923.txt
+- row_id: bridgett_life-and-writings-of-sir-thomas-more_1891--bridgett-life-and-writings-of-sir-thomas-more-1891
+  work: Bridgett, Life and Writings of Sir Thomas More (1891)
+  author: bridgett
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A Catholic life of More by T. E. Bridgett, 1891, with a study of his writings. It
+    sits on the nearest entry, the-tridentine-church, as context because S-106 is not on the
+    tree. OCR fair. Held for S-106.
+  source_file: bridgett_life-and-writings-of-sir-thomas-more_1891.txt
 - row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--bullarium-romanum-tome-xv-1629-1654
   work: Bullarium Romanum, tome XV (1629-1654)
   author: bullarium-romanum
@@ -759,6 +769,25 @@ works:
   confidence: needs-ruling
   note: A life of Galileo (1903). Context. Held for S-31.
   source_file: fahie_galileo-his-life-and-work_1903.txt
+- row_id: fisher-john_english-works-pt1_mayor-eets1876--fisher-english-works-part-i-1876
+  work: Fisher, English Works Part I (1876)
+  author: fisher-john
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The first part of Fisher's English works, edited by J. E. B. Mayor for the Early English
+    Text Society in 1876. It sits on the nearest entry, the-tridentine-church, because S-106
+    is not on the tree. OCR fair to poor. Held for S-106.
+  source_file: fisher-john_english-works-pt1_mayor-eets1876.txt
+- row_id: fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612--fonseca-iusta-expulsion-de-los-moriscos-1612
+  work: Fonseca, Iusta expulsion de los moriscos (1612)
+  author: fonseca-damian
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A Dominican's Spanish defence of the expulsion of the Moriscos, printed in Rome. It
+    sits on the nearest entry because S-113 is not on the tree. OCR fair. Held for S-113.
+  source_file: fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612.txt
 - row_id: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856--annals-of-the-four-masters-1501-1588
   work: Annals of the Four Masters, 1501-1588
   author: four-masters
@@ -1087,6 +1116,15 @@ works:
   note: Jane de Chantal's own letters, c. 1606-1621, in French. Primary original-language
     voice; OCR fair. Held for S-27.
   source_file: jane-de-chantal_lettres-t1-1606-1621-fra_plon1877.txt
+- row_id: janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857--janer-condicion-social-de-los-moriscos-de-espana-1857
+  work: Janer, Condicion social de los moriscos de Espana (1857)
+  author: janer
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A prize study of the Moriscos with an appendix of documents. It sits on the nearest
+    entry as context because S-113 is not on the tree. OCR good. Held for S-113.
+  source_file: janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857.txt
 - row_id: jewel_apologia-ecclesiae-anglicanae-lat_1838--epistola-ad-virum-nobilem-d-scipionem-patricium-venetum-de-concilio-tr
   work: Epistola ad virum nobilem D. Scipionem, patricium Venetum, de Concilio Tridentino
     (1562)
@@ -1267,6 +1305,15 @@ works:
     as its tradition text; cross-linked here as context only. Placed on a mention count; not
     read.
   source_file: lainez_epistolae-et-acta-v8-lat_1917.txt
+- row_id: lea_moriscos-of-spain_1901--lea-moriscos-of-spain-1901
+  work: Lea, Moriscos of Spain (1901)
+  author: lea
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Lea's English history of the Moriscos, Library of Congress copy. It sits on the nearest
+    entry as context because S-113 is not on the tree. OCR good. Held for S-113.
+  source_file: lea_moriscos-of-spain_1901.txt
 - row_id: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848--luis-de-granada-guia-de-pecadores-and-introduccion-del
   work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
   author: luis-de-granada
@@ -1377,6 +1424,24 @@ works:
   note: A Catholic scholar's history of the Spanish Protestants of 1557-1560 (1880), for S-90
     in era 7. Added by the eras 7 to 9 sweep, batch 4. Context.
   source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
+- row_id: micanzio_life-of-the-most-learned-father-paul_moseley1651--micanzio-life-of-the-most-learned-father-paul-1651
+  work: Micanzio, Life of the most learned Father Paul (1651)
+  author: micanzio
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation of Micanzio's life of Sarpi. It sits on the nearest entry
+    because S-110 is not on the tree. OCR fair. Held for S-110.
+  source_file: micanzio_life-of-the-most-learned-father-paul_moseley1651.txt
+- row_id: micanzio_vita-del-padre-paolo-ita_leida1646--micanzio-vita-del-padre-paolo-1646
+  work: Micanzio, Vita del Padre Paolo (1646)
+  author: micanzio
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: An Italian life of Paolo Sarpi, a Google scan. It sits on the nearest entry because
+    S-110 is not on the tree. OCR fair. Held for S-110.
+  source_file: micanzio_vita-del-padre-paolo-ita_leida1646.txt
 - row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-documents-before-1650
   work: Spicilegium Ossoriense, documents before 1650
   author: moran
@@ -1407,6 +1472,16 @@ works:
     has no entry; the eras 7 to 9 sweep, batch 4, adds this row. Primary records, mostly Latin
     and English.
   source_file: moran_spicilegium-ossoriense-v3_1884.txt
+- row_id: more-thomas_dialogue-of-comfort-against-tribulation_dolman1847--more-dialogue-of-comfort-against-tribulation-1847
+  work: More, Dialogue of Comfort against Tribulation (1847)
+  author: more-thomas
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic edition of More's Dialogue of Comfort, written in the Tower in 1534. It
+    sits on the nearest entry, the-tridentine-church, because S-106 is not on the tree. OCR
+    good. Held for S-106.
+  source_file: more-thomas_dialogue-of-comfort-against-tribulation_dolman1847.txt
 - row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
   work: Ochino, Sermons, English by Argentyne (1548)
   author: ochino
@@ -1790,6 +1865,16 @@ works:
 
     '
   source_file: roman-missal_england1843.txt
+- row_id: roper-william_life-of-sir-thomas-more_singer1822--roper-life-of-sir-thomas-more-1822
+  work: Roper, Life of Sir Thomas More (1822)
+  author: roper-william
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Roper's life of More, edited by S. W. Singer in 1822, with notes and an appendix of
+    letters. It sits on the nearest entry, the-tridentine-church, because S-106 is not on
+    the tree. OCR good. Held for S-106.
+  source_file: roper-william_life-of-sir-thomas-more_singer1822.txt
 - row_id: salmeron_epistolae-v2-lat_1906--jesuit-at-trent-tridentine-context
   work: Epistolae P. Alphonsi Salmeronis, tomus primus (1536-1565)
   author: salmeron
@@ -1801,6 +1886,25 @@ works:
     as its tradition text; cross-linked here as context only. Placed on a mention count; not
     read.
   source_file: salmeron_epistolae-v2-lat_1906.txt
+- row_id: sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624--sarpi-historia-particolare-1624
+  work: Sarpi, Historia particolare (1624)
+  author: sarpi
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Sarpi's history of the Venetian Interdict in Italian, a Google scan. It sits on the
+    nearest entry because S-110 is not on the tree. OCR fair. Held for S-110.
+  source_file: sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624.txt
+- row_id: sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626--sarpi-history-of-the-quarrels-of-pope-paul-v-1626
+  work: Sarpi, History of the Quarrels of Pope Paul V (1626)
+  author: sarpi
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: An English translation of the history of the Interdict, from an Early English Books
+    microfilm. It sits on the nearest entry because S-110 is not on the tree. OCR fair to
+    poor. Held for S-110.
+  source_file: sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626.txt
 - row_id: sarpi_history-of-the-council-of-trent_brent1676--the-history-of-the-council-of-trent
   work: The History of the Council of Trent
   author: sarpi
@@ -2101,6 +2205,16 @@ works:
     placed for the whole-church world as context on the same footing as the other Borromeo
     Lives, pending the Borromean Milan ruling in that dossier.
   source_file: valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586.txt
+- row_id: venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607--raccolta-degli-scritti-interdict-part-1-1607
+  work: Raccolta degli scritti, Interdict, part 1 (1607)
+  author: venetian-interdict
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A collected volume of the pamphlets and papers of the Venetian Interdict, printed
+    at Chur. It sits on the nearest entry because S-110 is not on the tree. OCR fair. Held
+    for S-110.
+  source_file: venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607.txt
 - row_id: vincent-de-paul_correspondance-entretiens-documents-t9-entretiens-aux-filles-de-la-charite-fra_coste1923--vincent-de-paul-conferences-to-the-daughters-of-charity-1634
   work: Vincent de Paul, conferences to the Daughters of Charity (1634-1654)
   author: vincent-de-paul

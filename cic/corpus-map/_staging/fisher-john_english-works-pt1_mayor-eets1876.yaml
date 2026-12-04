@@ -1,0 +1,13 @@
+source_file: fisher-john_english-works-pt1_mayor-eets1876.txt
+assignments:
+- row_id: fisher-john_english-works-pt1_mayor-eets1876--fisher-english-works-part-i-1876
+  work: Fisher, English Works Part I (1876)
+  author: fisher-john
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The first part of Fisher's English works, edited by J. E. B. Mayor for the Early English
+    Text Society in 1876. It sits on the nearest entry, the-tridentine-church, because S-106 is not
+    on the tree. OCR fair to poor. Held for S-106.

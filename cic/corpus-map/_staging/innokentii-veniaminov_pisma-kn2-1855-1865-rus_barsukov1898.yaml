@@ -1,0 +1,12 @@
+source_file: innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt
+assignments:
+- row_id: innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898--innokentii-pisma-kn-2-1855-1865-1898
+  work: Innokentii, Pisma kn. 2, 1855-1865 (1898)
+  author: innokentii-veniaminov
+  locus: whole file
+  atlas_ids:
+  - russian-church-synodal-century
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of 1855 to 1865 collected by Barsukov, with long passages on the Yakutsk region. It
+    sits on the nearest entry because S-118 is not on the tree. OCR fair. Held for S-118.

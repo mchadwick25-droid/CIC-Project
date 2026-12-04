@@ -23,6 +23,16 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 202, Ioann Veniaminov: an English account before 1931.'
   source_file: hale_innocent-of-moscow-apostle-of-kamchatka-and-alaska_1888.txt
+- row_id: russian-orthodox-american-messenger_1899-1900-rus-eng--russian-orthodox-american-messenger-years-iii-and-iv-1899-1900
+  work: Russian Orthodox American Messenger, Years III and IV (1899-1900)
+  author: russian-orthodox-american-messenger
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: The bilingual journal of the Russian Orthodox mission in America for 1899 and 1900,
+    with news of the Alaska diocese. It sits on the nearest entry because S-93 is not on the
+    tree. OCR poor to fair. Held for S-93.
+  source_file: russian-orthodox-american-messenger_1899-1900-rus-eng.txt
 - row_id: valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894--1794-1837
   work: Очеркъ изъ исторіи Американской православной духовной миссіи (Кадьякской миссіи 1794-1837
     гг.)

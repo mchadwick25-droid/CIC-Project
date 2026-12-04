@@ -156,6 +156,16 @@ works:
   note: 'Era 9 row 230, Daniel Coker: Payne''s history of his church, which tells of Coker
     (Coker''s own Dialogue and Journal were not found in print).'
   source_file: payne_history-of-the-african-methodist-episcopal-church-v1_1891.txt
+- row_id: playter_history-of-methodism-in-canada_1862--playter-history-of-methodism-in-canada-1862
+  work: Playter, History of Methodism in Canada (1862)
+  author: playter
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Playter's history of Methodism in Canada, with the Loyalist emigration and the first
+    preachers of Upper Canada. It sits on the nearest entry nineteenth-century-methodism because
+    S-97 is not on the tree. OCR good. Held for S-97.
+  source_file: playter_history-of-methodism-in-canada_1862.txt
 - row_id: rush_short-account-rise-and-progress-african-me-church_1843--a-short-account-of-the-rise-and-progress-of-the-african
   work: A Short Account of the Rise and Progress of the African Methodist Episcopal Church
     in America; written by

@@ -1,0 +1,12 @@
+source_file: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt
+assignments:
+- row_id: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847--taylor-rule-and-exercises-of-holy-living-1847
+  work: Taylor, Rule and Exercises of Holy Living (1847)
+  author: taylor-jeremy
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Taylor's Holy Living in the Pickering edition. It sits on the nearest entry because S-108 is
+    not on the tree. OCR fair, long s read as f. Held for S-108.

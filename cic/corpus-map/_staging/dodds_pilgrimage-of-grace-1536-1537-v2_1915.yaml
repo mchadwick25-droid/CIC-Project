@@ -1,0 +1,14 @@
+source_file: dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt
+assignments:
+- row_id: dodds_pilgrimage-of-grace-1536-1537-v2_1915--dodds-pilgrimage-of-grace-vol-2-1915
+  work: Dodds, Pilgrimage of Grace vol. 2 (1915)
+  author: dodds
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: context
+  confidence: needs-ruling
+  note: Volume two of Madeleine Hope Dodds and Ruth Dodds on the Pilgrimage of Grace, 1915, a
+    scholarly history. It sits on the nearest entry,
+    the-english-reformation-and-elizabethan-settleme, as context because S-107 is not on the tree.
+    OCR good. Held for S-107.
