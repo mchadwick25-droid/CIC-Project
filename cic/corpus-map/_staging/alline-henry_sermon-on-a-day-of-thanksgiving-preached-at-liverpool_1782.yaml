@@ -1,0 +1,12 @@
+source_file: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt
+assignments:
+- row_id: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782--thanksgiving-sermon-liverpool-1782
+  work: Alline, A Sermon on a Day of Thanksgiving preached at Liverpool, 21 November 1782
+  author: alline-henry
+  locus: the sermon from file line 15
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his followers
+    became Baptists. S-56 is not yet on the tree. OCR fair to poor.

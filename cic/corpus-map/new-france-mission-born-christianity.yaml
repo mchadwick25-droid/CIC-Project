@@ -14,6 +14,24 @@ works:
     Jesuits who came to the first mission: inside the entry''s window (1610-1650). A colonial
     governor, not the mission''s own voice. Second witness: a poor microfilm OCR.'
   source_file: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt
+- row_id: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871--histoire-du-montreal-new-france
+  work: Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)
+  author: dollier-de-casson
+  locus: the years 1640-1650
+  role: context
+  confidence: needs-ruling
+  note: Written about 1672, after the entry's window, about the founding of Montreal from
+    1640. Whether the entry takes it is the tree's question. French. OCR good.
+  source_file: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691--premier-etablissement-t1-new-france
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)
+  author: le-clercq-chrestien
+  locus: the mission from 1615 to 1650
+  role: context
+  confidence: needs-ruling
+  note: Written in 1691, after the entry's window, about the Récollet mission of 1615 and
+    after. Whether the entry takes it is the tree's question. French. OCR poor.
+  source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt
 - row_id: lescarbot_histoire-de-la-nouvelle-france-fra_millot1611--histoire-de-la-nouvelle-france-1611
   work: Lescarbot, Histoire de la Nouvelle France (1611)
   author: lescarbot

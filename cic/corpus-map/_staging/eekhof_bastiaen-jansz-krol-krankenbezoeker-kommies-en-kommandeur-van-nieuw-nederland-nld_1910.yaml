@@ -1,0 +1,13 @@
+source_file: eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt
+assignments:
+- row_id: eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910--krol
+  work: Eekhof, Bastiaen Jansz. Krol (1910), with documents
+  author: eekhof
+  locus: the whole book
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: A church historian's study of 1910, written after the entry's window, printing Dutch church documents
+    of the 1620s and 1630s on New Netherland's first lay reader. S-22 is not yet on the tree; whether
+    the entry takes the text is the tree's question. Dutch. OCR good.
