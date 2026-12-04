@@ -1,0 +1,17 @@
+source_file: kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt
+assignments:
+- row_id: kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929--kierkegaard-samlede-vrker-2nd-ed-vol-xii-1929-indvelse-i
+  work: 'Kierkegaard, Samlede Værker 2nd ed. vol. XII (1929): Indøvelse i Christendom and writings of
+    1851'
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Indøvelse i Christendom (1850), Til Selvprøvelse (1851) and Dømmer selv! in the 1929 edition,
+    OCR fair: a second witness beside the clean first printing of Indøvelse. Placed under the Nordic shelf
+    ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date these
+    words were written; whether Kierkegaard and Grundtvig belong on it or on an entry of their own is
+    the tree''s question. Held ahead of S-122.'
+  language: dan

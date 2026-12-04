@@ -1,0 +1,30 @@
+source_file: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt
+assignments:
+- row_id: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923--kierkegaard-in-vino-veritas-from-stadier-paa-livets-vei
+  work: Kierkegaard, In Vino Veritas (from Stadier paa Livets Vei), English, Hollander 1923
+  author: kierkegaard
+  locus: file lines 1339-4034 (In Vino Veritas)
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Hollander''s English of the banquet from Stadier paa Livets Vei, a book a review of 1845 already
+    answers (file lines 826-827); a cross-check for the Danish. Diapsalmata and Fear and Trembling (1843)
+    fall before the window and have no row. Placed under the Nordic shelf ruling of the batch 7 follow-up:
+    the only Nordic entry whose window (1844-1906) covers the date these words were written; whether Kierkegaard
+    and Grundtvig belong on it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  language: eng
+- row_id: kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923--kierkegaard-preparation-for-a-christian-life-and-the-present
+  work: Kierkegaard, Preparation for a Christian Life and The Present Moment, English, Hollander 1923
+  author: kierkegaard
+  locus: from file line 5232 (Preparation for a Christian Life, from Indøvelse i Christendom, 1850; The
+    Present Moment, from Øieblikket, file line 7588) to the end
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Hollander''s English selections from Indøvelse i Christendom and Øieblikket; a cross-check for
+    the Danish. Placed under the Nordic shelf ruling of the batch 7 follow-up: the only Nordic entry whose
+    window (1844-1906) covers the date these words were written; whether Kierkegaard and Grundtvig belong
+    on it or on an entry of their own is the tree''s question. Held ahead of S-122.'
+  language: eng
