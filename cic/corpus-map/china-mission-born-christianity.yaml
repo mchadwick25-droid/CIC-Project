@@ -12,6 +12,28 @@ works:
   confidence: provisional
   note: A convert official's own memorial, in an unnamed translator's English of 1850.
   source_file: chinese-repository_v19-no3-march-1850-paul-su-apology.txt
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--li-zhizao-du-jingjiao-bei-shuhou
+  work: 李之藻, 讀景教碑書後 (1625), in 唐景教碑頌正詮 (Shanghai, 1878)
+  author: dias-manuel
+  locus: the section '讀景教碑書後', signed by 李之藻 and dated 天啟五年 (1625)
+  role: tradition
+  confidence: needs-ruling
+  language: lzh
+  note: A Chinese Christian scholar's own response, in his own language, to the finding of
+    the stele, read as the teaching the Jesuits brought; primary, from a proofread transcription
+    of the 1878 re-cut, checked against the scan before quoting.
+  source_file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--dias-commentary-1641
+  work: 陽瑪諾 (Manuel Dias), 唐景教碑頌正詮 (1641; Shanghai re-cut, 1878)
+  author: dias-manuel
+  locus: the preface (file line 13) and the commentary from the line '景教流行中國碑頌正詮' to '景教流行中國碑頌正詮〈終〉'
+  role: tradition
+  confidence: needs-ruling
+  language: lzh
+  note: The Jesuit commentary of 1641 on the stele, phrase by phrase, in Chinese; primary
+    for the Jesuit reading in China, from a proofread transcription; checked against the scan
+    before quoting.
+  source_file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
 - row_id: kircher-athanasius_china-monumentis-illustrata-lat_amsterdam1667--china-illustrata-stele
   work: China monumentis ... illustrata (Amsterdam, 1667, Latin)
   author: kircher-athanasius
@@ -54,8 +76,8 @@ works:
   confidence: needs-ruling
   language: spa
   note: Semedo's Jesuit account of the finding of the Xi'an stone and what the Society made
-    of it, in the Spanish of Faria e Sousa, written some fifteen years after the finding;
-    primary for the Jesuit reading, ready to quote once checked against the scan.
+    of it, in Spanish, printed some seventeen years after the finding; primary for the Jesuit
+    reading, ready to quote once checked against the scan.
   source_file: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt
 - row_id: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-stele
   work: The History of that Great and Renowned Monarchy of China (London, 1655, English)

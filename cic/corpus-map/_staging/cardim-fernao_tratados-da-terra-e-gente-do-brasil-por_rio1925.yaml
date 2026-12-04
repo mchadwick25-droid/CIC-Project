@@ -1,0 +1,15 @@
+source_file: cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt
+assignments:
+- row_id: cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925--cardim-tratados-da-terra-e-gente-do-brasil-por
+  work: Tratados da terra e gente do Brasil (Rio de Janeiro, 1925)
+  author: cardim-fernao
+  locus: Cardim's three treatises with the editors' introduction and Rodolpho Garcia's notes, the whole file
+    from file line 13
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: the Jesuit Fernão Cardim''s three treatises on Brazil, the land, the
+    Indians and his visitation journey, in the collected edition of 1925 with its editors'' notes. OCR fair.
+    Held ahead of S-82.'
+  language: por

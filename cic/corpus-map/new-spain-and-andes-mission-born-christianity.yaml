@@ -40,6 +40,19 @@ works:
   note: The Franciscan commissary's report of 1630 on the New Mexico missions, in Spanish.
     Whether New Mexico falls inside the New Spain entry (to 1650) is the tree's question (S-87).
   source_file: benavides_memorial-que-fray-juan-de-santander-spa_1630.txt
+- row_id: brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890--rig-veda-americanus
+  work: Rig Veda Americanus (1890), the hymns in Nahuatl with their gloss
+  author: brinton-daniel-g
+  locus: the hymns, gloss and notes, file lines 54 to 2860 (host lines 69-2875)
+  role: tradition
+  confidence: needs-ruling
+  language: nah
+  note: The Nahuatl of Sahagún's Nahua informants, the sacred hymns with their Nahuatl gloss,
+    printed by Brinton with an English paraphrase; primary in its own language for the Nahua
+    account the friar gathered, read through Brinton's edition. It does not hold the Tepeyac
+    passage. A keyed transcription; the Nahuatl is checked against the scan of the printed
+    book before it is quoted. Held ahead of S-40.
+  source_file: brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890.txt
 - row_id: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643--vida-virtudes-y-milagros-de-francisco-solano
   work: Vida, virtudes y milagros de Francisco Solano (Madrid, 1643, the record's year)
   author: cordova-salinas-diego-de
@@ -70,6 +83,18 @@ works:
     later volumes of the set (Libros IV-IX and the Segunda parte), not in this file. OCR good,
     so ready to quote once checked against the scan.'
   source_file: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt
+- row_id: garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609--commentarios-reales-primera-parte-1609
+  work: Primera parte de los Commentarios reales (Lisboa, 1609)
+  author: garcilaso-de-la-vega
+  locus: the nine books from the Proemio, file line 325 (host line 313), to the colophon,
+    file line 67671
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: 'Primary in its own language: the first edition of the Inca Garcilaso''s Primera parte
+    (1609), the princeps of the text the Library also holds in the Lima edition of 1918 (tome
+    I). OCR poor to fair (long s as f); quotations need the page image.'
+  source_file: garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt
 - row_id: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909--las-casas-apologetica-historia-sumaria
   work: Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)
   author: las-casas
@@ -265,6 +290,32 @@ works:
   confidence: provisional
   note: The friar's Spanish text only; the Nahuatl of his informants is not in this edition.
   source_file: sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt
+- row_id: seler-eduard_altmexikanische-studien-ii-deu-nah_berlin1899--sahagun-nahuatl-feasts
+  work: 'Altmexikanische Studien II (Berlin, 1899): the Sahagún chapters in Nahuatl with German'
+  author: seler-eduard
+  locus: the whole volume from the Vorwort, file line 102 (host line 97)
+  role: tradition
+  confidence: needs-ruling
+  language: nah
+  note: The Nahuatl of Sahagún's Nahua informants, printed and translated into German by Seler
+    from the Madrid manuscript; primary in its own language for the Nahua account the friar
+    gathered, read through Seler's edition. It does not hold the Tepeyac passage. OCR good;
+    quotations need the page image for the Nahuatl. Held ahead of S-40.
+  source_file: seler-eduard_altmexikanische-studien-ii-deu-nah_berlin1899.txt
+- row_id: seler-eduard_altmexikanische-studien-deu-nah_berlin1890--sahagun-nahuatl-chapter
+  work: Ein Kapitel aus dem Geschichtswerk des P. Sahagun, in Seler, Altmexikanische Studien
+    (Berlin, 1890)
+  author: seler-eduard
+  locus: the Nahuatl chapter on the array of the gods with German, file lines 100 to 10355
+    (host lines 88-10343)
+  role: tradition
+  confidence: needs-ruling
+  language: nah
+  note: The Nahuatl of Sahagún's Nahua informants, printed and translated into German by Seler
+    from the Madrid manuscript; primary in its own language for the Nahua account the friar
+    gathered, read through Seler's edition. It does not hold the Tepeyac passage. OCR good;
+    quotations need the page image for the Nahuatl. Held ahead of S-40.
+  source_file: seler-eduard_altmexikanische-studien-deu-nah_berlin1890.txt
 - row_id: vitoria_de-indis-et-de-iure-belli-relectiones-lat-eng_nys-bate1917--vitoria-de-indis-and-de-iure-belli-relectiones-1539-latin
   work: Vitoria, De Indis and De iure belli relectiones (1539), Latin and English
   author: vitoria

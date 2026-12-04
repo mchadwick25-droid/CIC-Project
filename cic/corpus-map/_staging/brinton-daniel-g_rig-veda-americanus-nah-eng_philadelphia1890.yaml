@@ -1,0 +1,15 @@
+source_file: brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890.txt
+assignments:
+- row_id: brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890--rig-veda-americanus
+  work: Rig Veda Americanus (1890), the hymns in Nahuatl with their gloss
+  author: brinton-daniel-g
+  locus: the hymns, gloss and notes, file lines 54 to 2860 (host lines 69-2875)
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Nahuatl of Sahagún's Nahua informants, the sacred hymns with their Nahuatl gloss, printed by Brinton
+    with an English paraphrase; primary in its own language for the Nahua account the friar gathered, read
+    through Brinton's edition. It does not hold the Tepeyac passage. A keyed transcription; the Nahuatl is
+    checked against the scan of the printed book before it is quoted. Held ahead of S-40.
+  language: nah

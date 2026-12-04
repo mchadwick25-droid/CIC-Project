@@ -311,6 +311,17 @@ works:
     the year is inferred and the OCR is fair, so quotes need the page image. Held ahead of
     S-28 (the Paraguay river missions to 1650).
   source_file: cardenas-bernardino-de_memorial-y-defensorio-al-rey-spa_1652.txt
+- row_id: cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881--cardim-do-principio-e-origem-dos-indios-do-braz
+  work: Do principio e origem dos indios do Brazil (Rio de Janeiro, 1881)
+  author: cardim-fernao
+  locus: the treatise after the editors' note, the whole file to file line 4264
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'Primary in its own language: the Jesuit Fernão Cardim''s treatise on the origin,
+    customs and worship of the Indians of Brazil, first printed in Portuguese in 1881. OCR
+    good, so ready to quote once checked against the scan. Held ahead of S-82.'
+  source_file: cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt
 - row_id: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847--narrativa-epistolar-de-uma-viagem-e-missao-jesuitica
   work: Narrativa epistolar de uma viagem e missão jesuitica, 1583-1590 (Lisbon, 1847, the
     record's year)
@@ -323,6 +334,18 @@ works:
     about the colleges and Indian villages; OCR fair, so ready to quote only once checked
     against the scan. Held ahead of S-82.'
   source_file: cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt
+- row_id: cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925--cardim-tratados-da-terra-e-gente-do-brasil-por
+  work: Tratados da terra e gente do Brasil (Rio de Janeiro, 1925)
+  author: cardim-fernao
+  locus: Cardim's three treatises with the editors' introduction and Rodolpho Garcia's notes,
+    the whole file from file line 13
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: 'Primary in its own language: the Jesuit Fernão Cardim''s three treatises on Brazil,
+    the land, the Indians and his visitation journey, in the collected edition of 1925 with
+    its editors'' notes. OCR fair. Held ahead of S-82.'
+  source_file: cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt
 - row_id: catholic-record-society_unpublished-documents-english-martyrs-v1_pollen1908--catholic-writers-documents-2
   work: 'Unpublished Documents relating to the English Martyrs, Vol. I, 1584-1603: the Jesuit-written
     documents (letters of Weston, Walpole, Southwell and other Jesuits of the English mission)'
@@ -2311,6 +2334,19 @@ works:
 
     '
   source_file: polanco_chronicon-v1-lat_1894.txt
+- row_id: purchas_hakluytus-posthumus-pilgrimes-v16_1906--treatise-of-brasill
+  work: A Treatise of Brasill, written by a Portugall which had long lived there (Purchas
+    his Pilgrimes, XVI, 1906)
+  author: purchas
+  locus: Chap. I, the treatise, from file line 25339 (host line 25328), running head A TREATISE
+    OF BRAZIL
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The English of 1625, made for Purchas, of the Jesuit Fernão Cardim's treatise on the
+    Indians of Brazil; the Portuguese is held as Cardim 1881 and 1925. A translation, quoted
+    in our modern English with that disclosed. OCR good. Held ahead of S-82.
+  source_file: purchas_hakluytus-posthumus-pilgrimes-v16_1906.txt
 - row_id: purchas_hakluytus-posthumus-pilgrimes-v12_1906--the-jesuit-china-mission-in-english-trigault-ricci-and-pantoja-chapters-v-viii-2
   work: 'The Jesuit China mission in English: Purchas''s 1625 abridgement of Trigault''s De
     Christiana expeditione (from Ricci) and Pantoja''s letter from Peking of 1602 (Chapters
@@ -2591,6 +2627,20 @@ works:
     run by the Jesuit-advised archbishop of Goa; the Society's part is in Hough and Whitehouse
     as well.
   source_file: geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt
+- row_id: techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673--historia-provinciae-paraquariae
+  work: Historia Provinciae Paraquariae Societatis Iesu (Liège, 1673)
+  author: techo-nicolas-del
+  locus: Book I from file line 2794 (host line 2782), the Guairá at file lines 4085-4086 and
+    5238-5638; Montoya sent to the Guairá at file line 14675 (host line 14663); the whole
+    history is file lines 2794 to 48914
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: The Latin original of Techo's Jesuit provincial history, written after the entry's
+    window (1673); a primary witness to how the Society told its own mission story, of which
+    the Library also holds the Spanish of 1897. OCR fair (long s as f); quotations need the
+    page image. Held ahead of S-28.
+  source_file: techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673.txt
 - row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-i
   work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo I (Techo, Latin
     1673; Serrano y Sanz's Spanish version, 1897)
@@ -2625,7 +2675,10 @@ works:
     1673; Serrano y Sanz's Spanish version, 1897)
   author: techo-nicolas-del
   locus: file lines 67 to 8977 (Books VI-VIII); the Guaira and the reductions at file lines
-    1374, 2292, 2342 and 3052 to 3667 (the section opens on the Jesuits in the islands of Chiloé, file lines 3057-3058; the Guaira material begins about file line 3175; the chapter 'Fundación del pueblo de San Francisco Javier en el país de los Itirambetas' is at file lines 3514-3522, with the Guaira described at 3523-3528)
+    1374, 2292, 2342 and 3052 to 3667 (the section opens on the Jesuits in the islands of
+    Chiloé, file lines 3057-3058; the Guaira material begins about file line 3175; the chapter
+    'Fundación del pueblo de San Francisco Javier en el país de los Itirambetas' is at file
+    lines 3514-3522, with the Guaira described at 3523-3528)
   role: context
   confidence: needs-ruling
   language: spa

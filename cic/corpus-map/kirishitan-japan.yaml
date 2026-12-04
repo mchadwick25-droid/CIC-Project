@@ -19,6 +19,17 @@ works:
     (vendored) and against the Jesuit side in Pages. Not a Catholic or convert voice. Proofread
     Gutenberg text, clean. Volume II (1618-1622) is not vendored.'
   source_file: cocks_diary-v1_thompson1883.txt
+- row_id: fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869--ha-daiusu
+  work: 破提宇子 (Ha Daiusu, 1620; print of 1869)
+  author: fabian-fucan
+  locus: the whole text, from the heading 破提宇子 (file line 13) to the signature
+  role: context
+  confidence: needs-ruling
+  language: jpn
+  note: 'A Japanese former Christian''s refutation of the Christian teaching, in his own language,
+    1620: a contemporary opponent''s witness to what the Kirishitan were taught. From a transcription
+    of the 1869 print; checked against the scan before quoting.'
+  source_file: fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869.txt
 - row_id: francis-xavier_monumenta-xaveriana-v1-lat_1899-1900--monumenta-xaveriana-tomus-i-xavier-s-letters-and-other-2
   work: 'Monumenta Xaveriana, Tomus I: Xavier''s letters and other writings'
   author: francis-xavier
@@ -77,11 +88,25 @@ works:
   note: 'The missionary pen''s record of the persecution years: Jesuit, Franciscan, Dominican
     and Augustinian letters and relations, the bishop of Japan''s letters to the king of Spain,
     and papal briefs, compiled for the 1867 beatification of the 205 martyrs. Pages''s narrative
-    volume (premiere partie, 1869) is not vendored. The Spanish and Portuguese extracts near
-    the end have noisier OCR than the French.
+    volume (premiere partie, 1869) is held beside it. The Spanish and Portuguese extracts
+    near the end have noisier OCR than the French.
 
     '
   source_file: pages_histoire-religion-chretienne-japon-annexes-fra_1870.txt
+- row_id: pages_histoire-religion-chretienne-japon-fra_1869--histoire-narrative-1598-1651
+  work: Histoire de la religion chrétienne au Japon, première partie (Paris, 1869)
+  author: pages
+  locus: the narrative from file line 23 (host line 17); Chapter VII, 1638-1639, with the
+    rising of Arima and Shimabara, from file line 43617 (host line 43611), the insurrection
+    at file line 43664
+  role: context
+  confidence: needs-ruling
+  language: fra
+  note: Pagès's nineteenth-century narrative of the church in Japan, 1598-1651, compiled for
+    the beatification of 1867 from the missionaries' letters; a later historian's account,
+    context for the Kirishitan years and the only account of Shimabara the Library holds.
+    The annexes volume is held beside it. OCR good.
+  source_file: pages_histoire-religion-chretienne-japon-fra_1869.txt
 - row_id: rundall_memorials-of-the-empire-of-japon_1850--memorials-of-the-empire-of-japon-kingdome-of-japonia-and-letters-of-william-adams
   work: 'Memorials of the Empire of Japon: ''The Kingdome of Japonia'' (Elizabethan description)
     and the Letters of William Adams, 1611-1617'

@@ -160,6 +160,18 @@ works:
     front is a crown-side reading and must not be taken as Henis's voice. The printed edition
     behind the transcription is not named in the text. Held ahead of S-29.
   source_file: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg.txt
+- row_id: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913--san-luis-memorial-1768-spanish
+  work: 'Organización social de las doctrinas guaraníes, tomo II (Barcelona, 1913), doc. 64:
+    the San Luis memorial of 1768 in Spanish'
+  author: hernandez-pablo
+  locus: doc. 64, file lines 35759 to 35829 (host lines 35747-35817)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Spanish translation, printed in 1913, of the Guaraní cabildo's memorial of 1768
+    (the Guaraní is in Parish 1839, appendix no. 5); a cross-check for our rendering of the
+    Guaraní, not the original. OCR good.
+  source_file: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913.txt
 - row_id: jesuit-relations_thwaites-v36-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-36-lower-canada-abenakis-1650-1651
   work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 36: Lower Canada, Abenakis:
     1650-1651'
@@ -589,6 +601,20 @@ works:
   note: The Duke of Modena's librarian describes the Paraguay reductions from the missionaries'
     letters and reports. An admirer's account from outside the Society, not its own voice.
   source_file: muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt
+- row_id: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839--san-luis-memorial-1768-guarani
+  work: Memorial of the cabildo of San Luis, 28 February 1768, in Guaraní (Parish, Buenos
+    Ayres, 1839, appendix no. 5)
+  author: parish-woodbine
+  locus: appendix no. 5, file lines 18463 to 18529 (host lines 18451-18517)
+  role: tradition
+  confidence: needs-ruling
+  language: grn
+  note: 'Written in Guaraní by the cabildo and caciques of the mission town of San Luis at
+    the expulsion of the Jesuits, asking the governor to leave the Fathers with them: the
+    Guaraní voice in its own language, printed by Parish in 1839. The Guaraní OCR loses accents;
+    quotations need the page image. The Spanish translation is in Hernández 1913, tomo II,
+    doc. 64.'
+  source_file: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839.txt
 - row_id: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655--relation-des-missions
   work: Pelleprat, Relation des missions des PP. de la Compagnie de Jésus dans les Isles et
     la terre ferme de l'Amérique (Paris, 1655)
