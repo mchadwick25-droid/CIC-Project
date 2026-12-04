@@ -1,0 +1,16 @@
+source_file: cranz_history-of-greenland-v2_longman1820.txt
+assignments:
+- row_id: cranz_history-of-greenland-v2_longman1820--cranz-the-history-of-greenland-vol-ii-london-edition-1820
+  work: Cranz, The History of Greenland, vol. II (London edition, 1820)
+  author: cranz
+  locus: from file line 346 (Chapter I, 1733 to 1740); the continuation (Chapter VII) from file line 11676
+    and the Labrador appendix from file line 14265
+  atlas_ids:
+  - the-moravian-church-at-herrnhut
+  role: tradition
+  confidence: provisional
+  note: The Moravian historian's account of the Greenland mission, vol. II, in the London edition of 1820,
+    whose title page adds a continuation to the present time (Chapter VII, reaching 1819) and a Labrador
+    appendix. It is not of the same edition as the vol. I of 1767 that is held. Egede's Danish mission
+    (S-57) is told here from the Moravian side. Held ahead of S-57.
+  language: eng

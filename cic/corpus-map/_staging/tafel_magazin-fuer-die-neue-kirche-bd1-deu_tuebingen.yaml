@@ -1,0 +1,16 @@
+source_file: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen.txt
+assignments:
+- row_id: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen--magazin-fur-die-neue-kirche-band-i
+  work: Magazin für die Neue Kirche, Band I
+  author: tafel
+  locus: from file line 132 (first Heft title page); second title page from file line 646; Sammlung von
+    Urkunden title page from file line 6254
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own German periodical, of a year not read on the title pages (the text cites
+    works to 1838), after the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered
+    in the floor-question register; until it exists the text sits here, as Hargrove's sermon of 1816 does.
+    Held ahead of S-21.
+  language: deu

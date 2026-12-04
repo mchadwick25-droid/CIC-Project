@@ -1,0 +1,16 @@
+source_file: hughes-john_methodistiaeth-cymru-v2-cym_1854.txt
+assignments:
+- row_id: hughes-john_methodistiaeth-cymru-v2-cym_1854--methodistiaeth-cymru-vol-ii-the-county-histories-cardigan
+  work: 'Methodistiaeth Cymru, vol. II: the county histories (Cardigan, Caernarfon, Pembroke, Montgomery,
+    Carmarthen, Anglesey)'
+  author: hughes-john
+  locus: from file line 455 (the county histories begin at host line 443 with Cardiganshire; Caernarfonshire
+    from file line 6952, Pembrokeshire 15237, Montgomeryshire 18229, Carmarthenshire 22679, Anglesey 26556)
+  atlas_ids:
+  - the-welsh-revival-tradition
+  role: context
+  confidence: provisional
+  note: The Calvinistic Methodists' own history, county by county, written in the 1850s after the entry's
+    window, about it and its continuation after 1815; vol. I (1851) is held on the same entry. Held ahead
+    of S-20.
+  language: cym

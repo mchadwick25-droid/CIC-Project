@@ -1,0 +1,18 @@
+source_file: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
+assignments:
+- row_id: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909--the-records-of-the-commissions-of-the-general-assemblies-of
+  work: The Records of the Commissions of the General Assemblies of the Church of Scotland holden in Edinburgh
+    in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652 (Scottish History Society, vol.
+    LVIII, 1909)
+  author: church-of-scotland
+  locus: from file line 186 (the introduction by Lord Guthrie, host line 174) and file line 1191 (the
+    Register of the Commission of 1650, host line 1179); the 1651 register at file line 27587 (host 27575),
+    the 1652 register at file line 28427 (host 28415); Appendix I at file line 30404 (host 30392) and
+    the Rivet letter at file line 30683 (host 30671)
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: The Commission's own records of 1650-52, at the end of the entry's window (1560-1650) and the
+    start of S-02's era 8 row; the Resolutioner and Protester split. Held ahead of S-02.
+  language: eng

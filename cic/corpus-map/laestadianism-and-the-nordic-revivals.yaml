@@ -3,6 +3,18 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: laestadianism-and-the-nordic-revivals
 works:
+- row_id: rosenius_pietisten-1847-swe_efs1877--rosenius-pietisten-year-1847-efs-reprint-1877
+  work: Rosenius, Pietisten, year 1847 (EFS reprint, 1877)
+  author: rosenius
+  locus: from file line 13 (the title page; the six numbered issues begin at file line 99)
+  role: tradition
+  confidence: needs-ruling
+  language: swe
+  note: Rosenius's own monthly of the Swedish revival, the sixth year of the periodical (begun
+    1842, per the Runeberg series page), the year 1847, within the entry's window (1844-1906);
+    whether the Rosenian revival inside the Church of Sweden belongs on this entry or on a
+    Nordic state church row (S-19) is the tree's question. Held ahead of S-19.
+  source_file: rosenius_pietisten-1847-swe_efs1877.txt
 - row_id: waldenstrom_blood-of-jesus_princell1888--the-blood-of-jesus-what-is-its-significance-meditations-on
   work: The Blood of Jesus. What is its significance? Meditations on all the New Testament
     passages in which the

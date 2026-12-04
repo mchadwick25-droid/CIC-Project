@@ -1,0 +1,16 @@
+source_file: noble_appeal-eng_boston1830.txt
+assignments:
+- row_id: noble_appeal-eng_boston1830--an-appeal-in-behalf-of-the-views-of-the-eternal-world-and
+  work: An Appeal in behalf of the Views of the Eternal World and State
+  author: noble
+  locus: from file line 33 (title page); the Preface from file line 95; Section I from file line 314;
+    Section VII (the Trinity) from file line 10784
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own statement of its doctrines (Noble's Appeal, Boston edition), of 1830, after
+    the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. It is an abridged
+    Boston edition (the note at host lines 148-152). Held ahead of S-21.
+  language: eng

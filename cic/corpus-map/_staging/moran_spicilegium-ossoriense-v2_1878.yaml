@@ -1,0 +1,16 @@
+source_file: moran_spicilegium-ossoriense-v2_1878.txt
+assignments:
+- row_id: moran_spicilegium-ossoriense-v2_1878--spicilegium-ossoriense-second-series-moran-dublin-1878
+  work: 'Spicilegium Ossoriense, second series (Moran, Dublin 1878): documents dated 1650-1714'
+  author: moran
+  locus: from file line 5055 (item XXI, February 1650) to the end of the volume at file line 26109; items
+    I to XIX (file lines 1133-3387) are dated 1642 to 1649 and item XX (file line 3388) is an account
+    of the Jesuit missions 1641-1650
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Original letters and papers, mostly Latin with some Italian and French, of Irish Catholic bishops,
+    clergy, exiles and the Stuart court, 1642-1714; the frame and notes are Moran's of 1878. Held ahead
+    of S-14 (Catholic Ireland rows).
+  language: eng-lat-ita-fra

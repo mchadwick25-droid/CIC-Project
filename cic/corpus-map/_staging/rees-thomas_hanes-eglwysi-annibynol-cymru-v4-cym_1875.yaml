@@ -1,0 +1,15 @@
+source_file: rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875.txt
+assignments:
+- row_id: rees-thomas_hanes-eglwysi-annibynol-cymru-v4-cym_1875--hanes-eglwysi-annibynol-cymru-vol-iv-the-independent
+  work: 'Hanes eglwysi annibynol Cymru, vol. IV: the Independent churches of Denbigh, Cardigan, Flint
+    and Brecon, the Welsh churches in England, and the Attodiad'
+  author: rees-thomas
+  locus: from file line 244 (Denbighshire begins at host line 232; Cardiganshire from file line 4776,
+    Flintshire 12268, Breconshire 15309, the Welsh churches in England 22552, the Attodiad 25710)
+  atlas_ids:
+  - the-welsh-revival-tradition
+  role: context
+  confidence: needs-ruling
+  note: The Welsh Independents' history of their own churches, written in 1875. Whether the Independents
+    belong on the revival entry or on S-20's row is the tree's question. Held ahead of S-20.
+  language: cym

@@ -164,6 +164,33 @@ works:
   confidence: assigned
   note: His own book.
   source_file: niebuhr_moral-man-and-immoral-society_1936.txt
+- row_id: schweitzer_quest-of-the-historical-jesus_montgomery1911--the-quest-of-the-historical-jesus-tr-w-montgomery-second
+  work: 'The Quest of the Historical Jesus, tr. W. Montgomery, second English edition (London:
+    A. and C. Black 1911)'
+  author: schweitzer
+  locus: from file line 311 (host 299, I. The Problem) to file line 22026 (the end of chapter
+    XX, before the Index of Authors); Preface at file line 81, Contents at file line 208
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A history of the Life-of-Jesus research of the German liberal century, written in
+    1906 and here in the English of 1911, within the entry's window; whether it belongs here
+    or on an era 9 row for German liberal theology (S-16) is the tree's question. Held ahead
+    of S-16.
+  source_file: schweitzer_quest-of-the-historical-jesus_montgomery1911.txt
+- row_id: schweitzer_von-reimarus-zu-wrede-deu_mohr1906--von-reimarus-zu-wrede-eine-geschichte-der-leben-jesu
+  work: 'Von Reimarus zu Wrede. Eine Geschichte der Leben-Jesu-Forschung (Tübingen: Mohr 1906)'
+  author: schweitzer
+  locus: from file line 596 (host 584, I. Das Problem) to file line 23995 (the last line of
+    Anhang II, before the library stamp and the publisher's list); Vorwort at file line 208,
+    Inhaltsangabe at file line 288
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A history of the Life-of-Jesus research of the German liberal century, written in
+    1906, within the entry's window; whether it belongs here or on an era 9 row for German
+    liberal theology (S-16) is the tree's question. Held ahead of S-16.
+  source_file: schweitzer_von-reimarus-zu-wrede-deu_mohr1906.txt
 - row_id: tillich_religioese-lage-der-gegenwart-deu_1926--tillich-die-religioese-lage-der-gegenwart-1926
   work: Tillich, Die religioese Lage der Gegenwart (1926)
   author: tillich

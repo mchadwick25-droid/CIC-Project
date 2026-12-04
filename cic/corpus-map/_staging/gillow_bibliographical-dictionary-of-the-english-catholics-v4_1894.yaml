@@ -1,0 +1,16 @@
+source_file: gillow_bibliographical-dictionary-of-the-english-catholics-v4_1894.txt
+assignments:
+- row_id: gillow_bibliographical-dictionary-of-the-english-catholics-v4_1894--gillow-a-literary-and-biographical-history-or
+  work: Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics
+    (Burns & Oates)
+  author: gillow
+  locus: from file line 129 (the dictionary, Kem- to Met-)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: A Catholic reference work of the 1890s on the lives and writings of English Catholics from 1534;
+    volume 4 of 5, Kem- to Met-. Placed as context for the long-nineteenth-century English Catholic voice;
+    the year (1894) is read from a Publishers' Notice with a damaged digit, and the entry and role are
+    for ruling. Held ahead of S-15.
+  language: eng

@@ -38,6 +38,22 @@ works:
     the tree: whether this entry carries the American Episcopal church is the tree''s question.
     OCR good.'
   source_file: beardsley_life-and-correspondence-of-samuel-seabury_1881.txt
+- row_id: beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881--life-and-correspondence-of-the-right-reverend-samuel-seabury
+  work: Life and Correspondence of the Right Reverend Samuel Seabury, D.D., first Bishop of
+    Connecticut, and of the Episcopal Church in the United States of America (second edition,
+    Boston, 1881)
+  author: beardsley
+  locus: from file line 6167 (Chapter IX, host line 6155) with the consecration at Aberdeen
+    on 14 November 1784 at file line 6382 (host line 6370), and the Concordate of 15 November
+    1784 from file line 6591 (host line 6579) to file line 6749 (host line 6737)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: An American Episcopal life of Seabury (1881) printing the Concordat signed at Aberdeen
+    in 1784. Mark ruled (S-30, a) that the consecration is told as a named line in the Scottish
+    rows (S-02), which do not exist yet; this entry names the nonjurors whose heirs the Scottish
+    bishops were. Held ahead of S-02 and S-30.
+  source_file: beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt
 - row_id: burnet_discourse-of-the-pastoral-care_1692--a-discourse-of-the-pastoral-care-1692
   work: A Discourse of the Pastoral Care (1692)
   author: burnet
@@ -88,6 +104,23 @@ works:
 
     '
   source_file: bellarmine_notes-of-the-church_1688.txt
+- row_id: dowden_annotated-scottish-communion-office_grant1884--the-annotated-scottish-communion-office-edinburgh-1884
+  work: The Annotated Scottish Communion Office (Edinburgh, 1884)
+  author: dowden
+  locus: from file line 66 (the dedication naming Seabury's consecration by Scottish bishops
+    at Aberdeen on 14 November 1784, host lines 54-64), file line 4156 (Chapter V, the American
+    Communion Office, host line 4144) and file line 4198 (Article V of the Concordate, host
+    line 4186); the nonjurors chapter at file line 2327 (host line 2315)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A Scottish Episcopal theologian's annotated edition (1884) of the Communion Office
+    of 1764, with Seabury's consecration; the title page names him Principal and Pantonian
+    Professor of Theology and Canon of St. Mary's, Edinburgh, and the host record calls him
+    bishop of Edinburgh. Mark ruled (S-30, a) that the consecration is told as a named line
+    in the Scottish rows (S-02), which do not exist yet; this entry names the nonjurors whose
+    heirs the Scottish bishops were. Held ahead of S-02 and S-30.
+  source_file: dowden_annotated-scottish-communion-office_grant1884.txt
 - row_id: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817--journals-general-conventions
   work: Journals of the General Conventions of the Protestant Episcopal Church, 1784-1814
     (1817)
@@ -225,6 +258,18 @@ works:
     it held, printed with the sermon; the author slug follows the file, the abstract is the
     Society's.
   source_file: moss_sermon-before-the-spg-1772_1772.txt
+- row_id: overton_the-nonjurors_smith-elder1902--the-nonjurors-their-lives-principles-and-writings-london
+  work: 'The Nonjurors: their lives, principles, and writings (London, 1902)'
+  author: overton
+  locus: from file line 17679 (Chapter X, the nonjurors in Scotland, host line 17667) and
+    file line 15693 (the passage naming Seabury in Chapter VIII, host line 15681); the index
+    entry 'Seabury, Samuel, 369-71' at file line 24881 (host line 24869)
+  role: context
+  confidence: provisional
+  language: eng
+  note: An Anglican historian's study (1902) of the nonjurors, written after the entry's window
+    (1660-1815), about them; it carries the Scottish bishops and Seabury. Held ahead of S-30.
+  source_file: overton_the-nonjurors_smith-elder1902.txt
 - row_id: pascoe_two-hundred-years-of-the-spg-v1_1901--pascoe-spg-west-africa-thompson-and-quaque
   work: 'Pascoe, Two Hundred Years of the S.P.G., vol. I: West Africa (Thompson and Philip
     Quaque)'
@@ -379,6 +424,23 @@ works:
   note: The bishop's voice in governance, setting the standard of parish duty the diaries
     show being kept or missed.
   source_file: secker_eight-charges-to-the-clergy_porteus-stinton1790.txt
+- row_id: skinner_ecclesiastical-history-of-scotland-v2_evans1788--an-ecclesiastical-history-of-scotland-volume-ii-london-1788
+  work: An Ecclesiastical History of Scotland, volume II (London, 1788)
+  author: skinner
+  locus: from file line 31095 (Letter LX, host line 31129, whose contents summary names the
+    application of the Connecticut clergy and the consecration of Dr Seabury) and file lines
+    31382-31526 (host lines 31416-31560, the account of the application and the consecration
+    at Aberdeen)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A history of the Scottish church of 1788 by a presbyter of the Episcopal Church in
+    Scotland at Longside (as the title page names him), whose volume II carries the consecration
+    of Seabury at Aberdeen in 1784; the OCR is fair to poor, so this is a second witness to
+    the same event beside Beardsley and Dowden. Mark ruled (S-30, a) that the consecration
+    is told as a named line in the Scottish rows (S-02), which do not exist yet. Held ahead
+    of S-02 and S-30.
+  source_file: skinner_ecclesiastical-history-of-scotland-v2_evans1788.txt
 - row_id: todd-henry-john_publick-spirit-life-and-designs-of-thomas-bray_2nd-ed1808--bray-associates-designs-and-proceedings-1807
   work: Dr. Bray's Associates, Designs and Proceedings for the year 1807, with Todd's introduction
     (1808)

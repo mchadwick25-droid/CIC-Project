@@ -1,0 +1,16 @@
+source_file: ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881.txt
+assignments:
+- row_id: ogallagher-james_sermons-in-irish-gaelic-gle-eng_bourke1881--sermons-in-irish-gaelic-o-gallagher-bourke-s-edition-dublin
+  work: Sermons in Irish-Gaelic (O'Gallagher; Bourke's edition, Dublin 1881), sermons first printed 1736
+  author: ogallagher-james
+  locus: the seventeen sermons, Irish and English, from file line 3133 (half-title before Sermon I) to
+    file line 19724 (start of the vocabulary); Bourke's memoir from file line 668 to file line 3105 (his
+    words of 1877, not the Bishop's)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Seventeen sermons in Irish by a Catholic bishop of the penal period, first printed in 1736, given
+    with a facing English translation; the frame, memoir, vocabulary and press notices are Canon Bourke's
+    of 1877-1881. The English side is good; the Irish is fair. Held ahead of S-14 (Catholic Ireland rows).
+  language: gle-eng
