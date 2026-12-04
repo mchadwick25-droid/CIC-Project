@@ -18,7 +18,8 @@ assignments:
   locus: whole file
   atlas_ids:
   - the-tridentine-church
-  role: tradition
+  role: context
   confidence: needs-ruling
-  note: The papal bulls of Urban VIII and Innocent X. Primary records. Held for S-48.
+  note: The papal bulls of Urban VIII and Innocent X, 1629-1654; the tome runs past the entry's window,
+    so the whole volume is context. Zelo domus Dei has its own row. Held for S-48.
   language: lat

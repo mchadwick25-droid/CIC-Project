@@ -1,0 +1,25 @@
+source_file: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt
+assignments:
+- row_id: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769--gobillon-la-vie-de-la-venerable-louise-de-marillac-revised
+  work: Gobillon, La Vie de la vénérable Louise de Marillac, revised by Collet (1769)
+  author: gobillon
+  locus: Collet's Avertissement and the life, file lines 215-19883
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The earliest life of Louise de Marillac (first printed 1676), in Collet's revision of 1769,
+    in French; written after the entry's window, so context. OCR fair. Held for S-27.
+  language: fra
+- row_id: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769--pensees-de-la-venerable-louise-de-marillac-recueillies-de
+  work: Pensées de la vénérable Louise de Marillac, recueillies de ses méditations et de ses conférences
+  author: gobillon
+  locus: file lines 19884-33193
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Louise de Marillac's own meditations and conferences, in French, printed as in the first edition
+    of the life. Primary voice; undated in the book, so the date of writing, and the role, need a ruling.
+    OCR fair. Held for S-27.
+  language: fra
