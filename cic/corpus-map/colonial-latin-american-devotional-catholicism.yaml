@@ -156,6 +156,15 @@ works:
     years after Cancuc. A later witness for this entry; the Spanish church's side of the rising,
     not the movement's own voice.
   source_file: garcia-pelaez_memorias-historia-reyno-de-guatemala-t2-spa_1852.txt
+- row_id: hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917--causes-for-failure
+  work: Hackett, The Causes for the Failure of Otermín's Attempt to Reconquer New Mexico (1917)
+  author: hackett
+  locus: the whole text, from file line 26
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1917, written after the entry's window, drawn from the Spanish
+    autos of 1681-1682. S-55 is not yet on the tree. OCR good.
+  source_file: hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917.txt
 - row_id: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911--revolt-of-the-pueblo-indians
   work: Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (1911)
   author: hackett
@@ -244,6 +253,16 @@ works:
 
     '
   source_file: motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914.txt
+- row_id: old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916--hackett-otermin-1681-1682
+  work: Hackett, Otermín's Attempt to Reconquer New Mexico, 1681-1682 (Old Santa Fe III, 1916)
+  author: old-santa-fe
+  locus: part I, file lines 2451-4842; part II from 5564
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1916, written after the entry's window, that reports from the
+    Spanish autos what Pueblo prisoners declared in 1681, in English paraphrase. S-55 is not
+    yet on the tree. OCR fair.
+  source_file: old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916.txt
 - row_id: palou_life-and-apostolic-labors-of-junipero-serra_williams1913--life-and-apostolic-labors-of-junipero-serra-english-of-1913
   work: Life and Apostolic Labors of Junípero Serra, English of 1913
   author: palou
@@ -291,6 +310,24 @@ works:
 
     '
   source_file: pena-montenegro_itinerario-para-parochos-de-indios-spa_1668.txt
+- row_id: southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912--hackett-retreat-1680-pt1
+  work: Hackett, The Retreat of the Spaniards from New Mexico in 1680, I (SWHQ XVI.2, 1912)
+  author: southwestern-historical-quarterly
+  locus: file lines 1716-3811
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1912, written after the entry's window, drawn from the Spanish
+    autos of 1680. S-55 is not yet on the tree. OCR good.
+  source_file: southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912.txt
+- row_id: southwestern-historical-quarterly_v16-no3-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt2_1913--hackett-retreat-1680-pt2
+  work: Hackett, The Retreat of the Spaniards from New Mexico in 1680, II (SWHQ XVI.3, 1913)
+  author: southwestern-historical-quarterly
+  locus: file lines 2288-3416
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1913, written after the entry's window, drawn from the Spanish
+    autos of 1680-1681. S-55 is not yet on the tree. OCR good.
+  source_file: southwestern-historical-quarterly_v16-no3-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt2_1913.txt
 - row_id: teresa-of-avila_book-of-foundations_lewis1913--foundations-colonial
   work: The Book of the Foundations, the chapter on her brother Lorenzo's return from the
     Indies
@@ -303,6 +340,15 @@ works:
     reform. A few pages only, and outside this entry''s window of c. 1600-1810; needs a ruling
     on whether it belongs at all.'
   source_file: teresa-of-avila_book-of-foundations_lewis1913.txt
+- row_id: texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911--hackett-revolt-1680
+  work: Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (Quarterly XV.2, 1911)
+  author: texas-state-historical-association
+  locus: file lines 316-3875
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1911, written after the entry's window, drawn from the Spanish
+    autos of 1680. S-55 is not yet on the tree. OCR good.
+  source_file: texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt
 - row_id: toro_compendio-vida-juan-macias-spa_1689--compendio-de-la-prodigiosa-vida-de-fray-juan-macias-1689
   work: Compendio de la prodigiosa vida de Fray Juan Macías (1689)
   author: toro

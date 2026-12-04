@@ -109,6 +109,17 @@ works:
 
     '
   source_file: dutch-reformed-synods_acta-1568-1586-nld_rutgers1889.txt
+- row_id: eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910--krol
+  work: Eekhof, Bastiaen Jansz. Krol (1910), with documents
+  author: eekhof
+  locus: the whole book
+  role: context
+  confidence: needs-ruling
+  note: A church historian's study of 1910, written after the entry's window, printing Dutch
+    church documents of the 1620s and 1630s on New Netherland's first lay reader. S-22 is
+    not yet on the tree; whether the entry takes the text is the tree's question. Dutch. OCR
+    good.
+  source_file: eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt
 - row_id: eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913--hervormde-kerk-in-noord-amerika-v1
   work: Eekhof, De Hervormde Kerk in Noord-Amerika (1624-1664), part I
   author: eekhof
@@ -244,6 +255,17 @@ works:
     minister on the Mohawks in 1644, in English from the Dutch. S-39 is not yet on the tree;
     the sweep named this entry or the VOC entry as the nearest home.
   source_file: jameson_narratives-of-new-netherland-1609-1664_1909.txt
+- row_id: kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857--michaelius-letter-to-smoutius-1628
+  work: Michaëlius, letter to Adrianus Smoutius from Manhattan, 11 August 1628 (Kerkhistorisch
+    Archief I, 1857)
+  author: kist-moll
+  locus: the letter, file lines 17987-18631, within the article from 17788
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Dutch Reformed minister''s own letter from Manhattan in 1628, in Dutch, within
+    the entry''s window of 1570-1650. S-39 is not yet on the tree; whether the entry takes
+    the text is the tree''s question. OCR poor: second witness beside the English translation.'
+  source_file: kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857.txt
 - row_id: marnix_bijenkorf-der-h-roomsche-kerke-nld_1858--de-bijenkorf-der-h-roomsche-kerke
   work: De Bijenkorf der H. Roomsche Kerke (1569; 1858 edition with introduction and variants)
   author: marnix

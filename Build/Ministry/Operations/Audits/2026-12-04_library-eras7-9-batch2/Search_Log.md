@@ -10,16 +10,16 @@ The batch session (Opus) listed the texts its candidates need from the sweep's m
 
 - archive.org: the advanced search, item metadata, djvu.txt and page images. Every file comes from here.
 - The web search, for the Mercurio volante, Michaelius's letters and Alline's Two Mites.
-- Not reached by this client, logged for a person with a browser: HathiTrust (Alline's Two Mites, full view, record 100313019); the John Carter Brown Library (the Mercurio volante of 1693); ANNO of the Austrian National Library (the Leopoldinen Berichte); Canadiana's own viewer (oocihm.90803, a Liverpool thanksgiving sermon, author not read).
+- Not reached by this client, logged for a person with a browser: HathiTrust (Alline's Two Mites, full view, record 100313019); the John Carter Brown Library (the Mercurio volante of 1693); ANNO of the Austrian National Library (the Leopoldinen Berichte); Canadiana's own viewer (oocihm.90803, a Liverpool thanksgiving sermon, author not read). Correction (follow-up): Canadiana answers this client; oocihm.90803 is Alline's thanksgiving sermon, and oocihm.90802 a second Liverpool sermon, both vendored by the follow-up. ANNO broke the connection to this client again in the follow-up.
 
 ## Not found, with where it was looked
 
 - **Sigüenza y Góngora, Mercurio volante (México, 1693):** archive.org creator and title searches (only the Quivira Society edition of 1932 and later reprints, not open under the line); the web (a facsimile exists in that 1932 edition; no free scan of the 1693 print found).
 - **The Otermín autos (1680-1682):** only Hackett and Shelby, Revolt of the Pueblo Indians (1942, `revoltofpuebloin00hack`), not open. Hackett's article of 1911 and the Spanish of the Documentos (1856) were taken instead.
-- **Berichte der Leopoldinen-Stiftung (Vienna, 1831 on):** about fifteen archive.org searches by title, subject and full text; only the Verein's Regeln (1829, `regelndeszurunte00wien`) and Pletz's tract (1829, `berdenpflichtm00plet`), neither a Bericht.
+- **Berichte der Leopoldinen-Stiftung (Vienna, 1831 on):** about fifteen archive.org searches by title, subject and full text; only the Verein's Regeln (1829, `regelndeszurunte00wien`) and Pletz's tract (1829, `berdenpflichtm00plet`), neither a Bericht. Follow-up: located in Google Books full view (ids `1BlSAAAAcAAJ`, `qe0BAAAAcAAJ`, `EQ6sFiDIe8oC`, `N-4BAAAAcAAJ`, `dJv01N-woGsC`); books.google.com and its API refused this client, no `bub_gb_` copy exists on archive.org, and the Deutsche Digitale Bibliothek and the Munich digital collections gave no usable search here: held for a person with a browser.
 - **Eekhof, De Hervormde Kerk in Noord-Amerika, vol. 2 (1913):** title, creator and subject searches and guessed ids (`dehervormdekerki0001dree`, `dehervormdekerki02eekh`); only vol. 1.
-- **Michaelius's letter to Smoutius (11 August 1628) in Dutch:** not found; the English is in the Ecclesiastical Records vol. 1. Eekhof's Jonas Michaëlius (Leyden, 1926), which prints a Latin letter of 1630, was not found on archive.org. The Foreest letter of 8 August 1628 in Dutch was found and taken (Versteeg, 1904). `firstministerofd00mich` (1858) is English only.
-- **Alline, Two Mites (Halifax, 1781; Dover, 1804) and the Liverpool sermon (1782):** archive.org title, creator and subject searches and guessed ids; none. Scott's answer of 1784 (taken) quotes Two Mites at length.
+- **Michaelius's letter to Smoutius (11 August 1628) in Dutch:** not found; the English is in the Ecclesiastical Records vol. 1. Eekhof's Jonas Michaëlius (Leyden, 1926), which prints a Latin letter of 1630, was not found on archive.org. The Foreest letter of 8 August 1628 in Dutch was found and taken (Versteeg, 1904). `firstministerofd00mich` (1858) is English only. Correction (follow-up): found in Dutch in the Kerkhistorisch Archief I (Amsterdam, 1857), archive.org `bub_gb_oLwnAAAAYAAJ`, letter at host lines 17975-18619; vendored.
+- **Alline, Two Mites (Halifax, 1781; Dover, 1804) and the Liverpool sermon (1782):** archive.org title, creator and subject searches and guessed ids; none. Scott's answer of 1784 (taken) quotes Two Mites at length. Correction (follow-up): both Liverpool sermons of 1782 are on archive.org as `cihm_90803` and `cihm_90802`, under mislabelled records (an address of 1919, a pamphlet of 1916), and on Canadiana with correct records; vendored. Two Mites stays not found here.
 - **Occom, A Choice Collection of Hymns and Spiritual Songs (1774):** not found; `divinehymnsorsp00occogoog` and `divinehymnsorspi00smit` are Divine Hymns of 1803, a different book. Occom's own writings on archive.org are only the sermon of 1788, already held; `indianpreacherin00rich` is 1933.
 - **A Mohawk prayer book of 1769:** not found (1715 and 1787 found).
 - **Makemie's Narrative in the 1707 print:** `narrativeofnewun00make` is an incomplete later reprint (it starts at p. 9 with "Vol. IV.—No. 4"); Force's 1846 reprint was taken.
@@ -28,13 +28,13 @@ The batch session (Opus) listed the texts its candidates need from the sweep's m
 
 - Photo-reprints and later facsimiles: `tractsotherpaper04forc` (Peter Smith), `historicalcollec0045perr` (1969), `recordsofsalemwi0000unse` and `00012unse` (1969, 1972), the 1954 Guilday, the 1976 Mayhew facsimile (`indianconvertsor00mayh`), the 1999 Ayer Gookin (`archaeologiaamer0000unse`), the 1890 Remarkable Providences.
 - Scans with later matter at the head: `selectionsfrompu00nova` (a microfilm form of 1977), the umich Perry scans (Xerox front matter of 1967), the Smithsonian Wonders and Remarkable Providences (modern plates).
-- Scans labelled against photocopying, or without a readable title page: Hodge `constitutionalhih00hodg`, `constitutionalh02hodg`, the Columbia Part I copy; Hodge `pt1constitutionalhhodguoft` is the 1851 reissue.
+- Scans labelled against photocopying, or without a readable title page: Hodge `constitutionalhih00hodg`, `constitutionalh02hodg`, the Columbia Part I copy; Hodge `pt1constitutionalhhodguoft` is the 1851 reissue. Correction (follow-up): the label on the Columbia copies is a red handling stamp, "BRITTLE DO NOT PHOTOCOPY", a care label on fragile books, not a rights notice, and no reason to pass a scan over (the same stamp is on the Guilday and Coetus copies taken).
 - Later editions where the first is open: Baird's second edition (`collectionofacts00bair`, 1858/59); Alline's Hymns of 1802.
 - Every microfilm or microfiche scan taken (`bim_`, `cihm_`) had its last page image read: none carries a notice against reproduction.
 
 ## Located and not taken
 
-The Mohawk prayer book of 1715 (`ayer_421_m815_c54_1715`); Aupaumut's Narrative of an Embassy (1827, `memoirshistoric06penngoog`, p. 61); `collectionsv1mass` (the 1859 reprint of the Massachusetts Historical Society's Collections vol. I); Gosselin, Vie de Mgr de Laval (1890, `viedemgrdelavalp01gossuoft`, `02gossuoft`); Twitchell, The Spanish Archives of New Mexico (1914, `spanisharchiveso01twituoft`, `02twituoft`); Twitchell, Leading Facts of New Mexican History (1911); Greene, The Development of Religious Liberty in Connecticut (1905, `developmentofre00gree`); the 1787 Hallesche Nachrichten (`nachrichtenvonde00schu`, `02schu`); Dowden (1884, `annotatedscottis00dowd`) and Overton (1902, `nonjurorstheirli00overrich`), left for batch 3, which has since brought both in; the Relations' index, vols. 72-73; the documentos-para-la-historia-de-mexico 4a serie volumes (`documentosparal03` to `06unkngoog`), which hold no New Mexico text.
+The Mohawk prayer book of 1715 (`ayer_421_m815_c54_1715`); Aupaumut's Narrative of an Embassy (1827, `memoirshistoric06penngoog`, p. 61); `collectionsv1mass` (the 1859 reprint of the Massachusetts Historical Society's Collections vol. I); Gosselin, Vie de Mgr de Laval (1890, `viedemgrdelavalp01gossuoft`, `02gossuoft`); Twitchell, The Spanish Archives of New Mexico (1914, `spanisharchiveso01twituoft`, `02twituoft`); Twitchell, Leading Facts of New Mexican History (1911); Greene, The Development of Religious Liberty in Connecticut (1905, `developmentofre00gree`); the 1787 Hallesche Nachrichten (`nachrichtenvonde00schu`, `02schu`); Dowden (1884, `annotatedscottis00dowd`) and Overton (1902, `nonjurorstheirli00overrich`), left for batch 3, which has since brought both in; the Relations' index, vols. 72-73; the documentos-para-la-historia-de-mexico 4a serie volumes (`documentosparal03` to `06unkngoog`), which hold no New Mexico text. Follow-up: the 1715 prayer book is now vendored.
 
 ## Files and word counts
 
@@ -162,3 +162,42 @@ Words counted on the host text kept (below the header).
 - `zeisberger_diary-v2_bliss1885.txt`: 199940
 
 Total: 120 files, 19174558 words.
+
+## Follow-up (2026-12-04)
+
+The follow-up to the independent review searched archive.org (advanced search, item metadata, djvu.txt and page images), Canadiana (record pages and full-document PDFs), Google Books (refused: 429, and the API's quota at 0), the Deutsche Digitale Bibliothek and the Munich digital collections (no usable search to this client) and ANNO (connection broken). Each file below was fetched twice and the two downloads compared byte for byte; each byte count equals the size archive.org lists. The record is in `CFT-Wants.md`, batch 2, "Follow-up".
+
+Words counted on the host text kept (below the header).
+
+- `alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt`: 13240
+- `alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt`: 8768
+- `boudinot-elias_address-to-the-whites_1826.txt`: 4552
+- `carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785.txt`: 38767
+- `cherokee-nation_constitution-of-the-cherokee-nation-chr-eng_1828.txt`: 8274
+- `church-of-england_morning-and-evening-prayer-litany-catechism-in-mohawk-moh-eng_bradford1715.txt`: 25225
+- `claus-daniel_primer-for-the-use-of-the-mohawk-children-moh-eng_1781.txt`: 10666
+- `cusick-david_sketches-of-ancient-history-of-the-six-nations_1827.txt`: 13701
+- `dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt`: 69276
+- `eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt`: 38194
+- `hackett_causes-for-the-failure-of-otermins-attempt-to-reconquer-new-mexico_1917.txt`: 5205
+- `kist-moll_kerkhistorisch-archief-v1-with-michaelius-letter-to-smoutius-nld_1857.txt`: 435423
+- `le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt`: 79252
+- `le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt`: 89005
+- `le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691.txt`: 63226
+- `mohawk-hymns_collection-of-hymns-for-native-christians-of-the-mohawk-language-moh-eng_collord1829.txt`: 34283
+- `muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt`: 84737
+- `norton-john_gospel-according-to-saint-john-mohawk-moh-eng_1804.txt`: 40121
+- `old-santa-fe_magazine-v3-with-hackett-otermin-attempt-to-reconquer-new-mexico_1916.txt`: 185641
+- `propagation-de-la-foi_annales-de-l-association-t1-fra_1827.txt`: 149501
+- `propagation-de-la-foi_annales-de-l-association-t4-fra_1830.txt`: 212502
+- `propagation-de-la-foi_annales-de-l-association-t7-fra_1834.txt`: 195290
+- `southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912.txt`: 46454
+- `southwestern-historical-quarterly_v16-no3-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt2_1913.txt`: 44266
+- `texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt`: 34185
+- `ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863.txt`: 201575
+- `ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864.txt`: 132554
+- `ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t3-fra_1866.txt`: 144938
+- `ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t4-fra_1866.txt`: 136660
+- `zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776.txt`: 28790
+
+Total: 30 files, 2574271 words.

@@ -143,6 +143,17 @@ works:
     and prints as an appendix John Milner's funeral discourse of 1781. Context, not the community's
     own voice. Held ahead of S-15 (English and Welsh Catholics after 1650).
   source_file: burton_life-and-times-of-bishop-challoner-v2_1909.txt
+- row_id: carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785--address-to-the-roman-catholics
+  work: Carroll, An Address to the Roman Catholics of the United States of America (Worcester
+    reprint of the Annapolis edition, 1785)
+  author: carroll-john
+  locus: the whole text, from file line 12
+  role: tradition
+  confidence: needs-ruling
+  note: The first American Catholic bishop's own defence of Catholic teaching, written in
+    1784 within the entry's window of 1650-1815. S-11 is not yet on the tree; whether the
+    entry takes the text is the tree's question. OCR fair.
+  source_file: carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785.txt
 - row_id: carthusian-statutes_nova-collectio-statutorum-ordinis-cartusiensis-lat_1681--nova-collectio-statutorum-ordinis-cartusiensis-1681
   work: Nova collectio statutorum ordinis Cartusiensis (1681)
   author: carthusian-statutes
@@ -260,6 +271,16 @@ works:
   note: The doctrinal decisions of the window as the Roman church collected them; a handbook
     of excerpts, not the full acts.
   source_file: denzinger_enchiridion-symbolorum-lat_bannwart1911.txt
+- row_id: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871--histoire-du-montreal
+  work: Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)
+  author: dollier-de-casson
+  locus: the whole text, from file line 22
+  role: tradition
+  confidence: needs-ruling
+  note: A Sulpician's own history of Montreal, written about 1672 within the entry's window.
+    S-13 is not yet on the tree; whether the entry takes the text is the tree's question.
+    French. OCR good.
+  source_file: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt
 - row_id: donlevy_catechism-or-christian-doctrine-gle-eng_paris1742--the-catechism-or-christian-doctrine-an-teagasg-criosduidhe
   work: The Catechism or Christian Doctrine / An Teagasg Críosduidhe (Paris, 1742)
   author: donlevy
@@ -385,6 +406,36 @@ works:
   note: An eighteenth-century life of Laval, the first bishop of Quebec, printed in 1761 and
     attributed by the host record to Bertrand de La Tour. OCR fair.
   source_file: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt
+- row_id: le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691--gaspesie
+  work: Le Clercq, Nouvelle relation de la Gaspésie (1691)
+  author: le-clercq-chrestien
+  locus: the whole book, from file line 19
+  role: tradition
+  confidence: needs-ruling
+  note: A Récollet missionary's account of his mission among the Mi'kmaq, written within the
+    entry's window. S-13 is not yet on the tree; whether the entry takes the text is the tree's
+    question. French. OCR fair.
+  source_file: le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691--premier-etablissement-t1
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)
+  author: le-clercq-chrestien
+  locus: the whole volume
+  role: tradition
+  confidence: needs-ruling
+  note: A Récollet missionary's history of his order's mission in New France, written within
+    the entry's window. S-13 is not yet on the tree; whether the entry takes the text is the
+    tree's question. French. OCR poor.
+  source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691--premier-etablissement-t2
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome II (1691)
+  author: le-clercq-chrestien
+  locus: the whole volume
+  role: tradition
+  confidence: provisional
+  note: A Récollet missionary's history of the mission in New France to 1690, written within
+    the entry's window. S-13 is not yet on the tree; whether the entry takes the text is the
+    tree's question. French. OCR fair.
+  source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691.txt
 - row_id: liguori_letters-v1_grimm1891--letters-of-st-alphonsus-de-liguori-vol-i-english-1891
   work: Letters of St. Alphonsus de Liguori, vol. I (English, 1891)
   author: liguori
@@ -815,6 +866,19 @@ works:
     round John Carroll, printed in 1888. The candidate is not yet on the tree: whether this
     entry carries the Carroll-era American church is the tree''s question. OCR good.'
   source_file: shea_history-of-the-catholic-church-in-the-united-states-v2_1888.txt
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v1_1886--history-v1-colonial-days
+  work: Shea, The Catholic Church in Colonial Days, 1521-1763 (History of the Catholic Church
+    in the United States, vol. I), 1886
+  author: shea
+  locus: the chapters on the years 1650-1763
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the English colonies, the Ottawa and Illinois
+    country, Louisiana, Florida, Texas and New Mexico to 1763, printed in 1886, after the
+    entry''s window; its part from 1650 falls inside the window. The candidate is not yet
+    on the tree: whether this entry carries the colonial American church is the tree''s question.
+    OCR good.'
+  source_file: shea_history-of-the-catholic-church-in-the-united-states-v1_1886.txt
 - row_id: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907--constitutional-history-of-canada
   work: Shortt and Doughty (eds.), Documents relating to the Constitutional History of Canada,
     1759-1791 (1907)
@@ -861,6 +925,36 @@ works:
   note: Letters to and from Muratori and pieces by other hands. Each has its own writer, named
     at its head; none is Soli's.
   source_file: soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758.txt
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863--ursulines-t1
+  work: Les Ursulines de Québec, tome 1 (1863)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  role: context
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house, 1639-1700, compiled from the convent's
+    annals in the 1860s, after the entry's window. S-13 is not yet on the tree; whether the
+    entry takes the text is the tree's question. French. OCR good.
+  source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t1-fra_1863.txt
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864--ursulines-t2
+  work: Les Ursulines de Québec, tome 2 (1864)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  role: context
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house, 1700-1759, compiled from the convent's
+    annals in the 1860s, after the entry's window. S-13 is not yet on the tree; whether the
+    entry takes the text is the tree's question. French. OCR good.
+  source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864.txt
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t3-fra_1866--ursulines-t3
+  work: Les Ursulines de Québec, tome 3 (1866)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  role: context
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house, 1759-1800, compiled from the convent's
+    annals in the 1860s, after the entry's window. S-13 is not yet on the tree; whether the
+    entry takes the text is the tree's question. French. OCR good.
+  source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t3-fra_1866.txt
 - row_id: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909--ward-the-dawn-of-the-catholic-revival-in-england-vol-i-1909
   work: Ward, The Dawn of the Catholic Revival in England, vol. I (1909)
   author: ward-bernard
