@@ -1,0 +1,49 @@
+{
+ "held": {
+  "tree/post-apostolic-house-church": [
+   {
+    "quote": "Later they met for ordinary, harmless food, until his order against associations.",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Why did Pliny ban associations, and why did it stop their meals?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "supplies to brothers in the mines, sentenced to forced labor",
+    "missing": "why",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Sentenced for what, and by whom?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "In Asia, the faithful met often and in many places to test the sayings of new prophets.",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "What did these new prophets say?",
+    "bar": "15",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [],
+ "hearts": {
+  "tree/post-apostolic-house-church": "In the generations after the apostles, Christians lived as small household churches in Antioch, Asia Minor and Rome, held together by the shared Sunday thanksgiving and by the letters, messengers and gifts their churches carried to one another. Through their care for the needy, persecution, and quarrels over leaders and over Easter, they kept the peace with one another."
+ }
+}
