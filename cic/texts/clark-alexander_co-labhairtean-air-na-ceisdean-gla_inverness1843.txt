@@ -1,0 +1,974 @@
+Title: Co'-labhairtean air na ceisdean a tha 'san am so air an gluasad anns an Eaglais na h-Alba: Co'-labhairt I, air sgaradh bho'n Eaglais Dhuthchail (title leaf, host lines 10-26; the lines after it, 26-33, are garbled in the OCR)
+Creator: Alasdair Clarc (Alexander Clark), minister in Inverness (the dedication is signed 'Alasdair Clarc', host line 88; the title leaf, host lines 30-33, reads 'URRABIIACK AI.ASDAXRCIiil.ItC, MINISTE^R 'AN INBHrRNIS' in the OCR). The Gaelic is a translation, 'eadar-theangaichte chum Gaelic, le Rob Domhnullach, maighstear sgoil 'an Inbhirnis' (host lines 36-40, OCR rough). The host record gives Clark, Alexander, 1797-1852, and Macdonald, Robert, b. 1795
+Publisher: Inverness (Inbhirnis): on sale by the translator and by S. Smith, C. Douglas and D. Morrison, booksellers ('ri'n reic leis an eadar-theang'-ear ... luchd reic leabhraichean', host lines 51-59; the street address is garbled); 'Pris tri suilling' (host line 63)
+Publication Date: 1843 (the dedication is dated 'Inbhirnis, Mairt 16, 1843', host line 91; the title leaf date, host line 61, reads '1^43' in the OCR). The host record gives 1843.
+Rights: Public Domain (pd-us-by-date: published 1843). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The record carries http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/, added by the uploading library to its scan; it cannot restrict a text published in 1843. No other scan of this edition was found (searched: archive.org advancedsearch on the title words found only this item), so the text is taken on its date under Mark's rule of 2026-12-04 that a website's own restriction does not override the law; the uploader adds no text of its own to the djvu.txt. The book prints no copyright line.
+Language: gla
+Source: archive.org item colabhairteanair00clar (a National Library of Scotland copy, as the record's contributor and sponsor give), full text from the item's own djvu.txt at https://archive.org/download/colabhairteanair00clar/colabhairteanair00clar_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (57,029) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The host adds no preamble or banner. Host trace left in place: 'Lauriston Castle Library Accession' (host lines 94-95, a stamp of the scanned copy). The OCR of host lines 97-140 is badly garbled (probably a skewed or inverted leaf). A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year is 1843, read from the dedication. A search of the OCR for years from 1931 to 2029 and for 'copyright', 'reproduction', 'all rights reserved' found nothing; the last lines are an errata list and stray marks.
+Content note: Title leaf (host lines 10-63); dedication to the elders and congregation of the church of Inverness ('Eaglais Inbhirnis', host lines 72-76), signed Alasdair Clarc, 16 March 1843 (72-91); Co'-labhairt I, a dialogue between a 'Ministear' and a second speaker (the OCR reads 'FEAR-TEicniDH'), on separation from the established church (the first pages, host lines 97-140, are badly garbled; the text is legible from about 141 and runs to the farewell 'slan leibh' at 940); an errata list, 'Leasachdan a chlodh-bhualaidh' (943, OCR 'JEARACHDAX A CHLODH-BHUALAIDH'). OCR fair: the body reads well after host line 140, but the title leaf lines 26-33 and 36-40 and the leaf at 97-140 are garbled, so a quotation is checked against the page image.
+
+______________________________________________________________________
+
+ifY\.  X'f 
+
+
+■) 
+
+
+2-^"^ 
+
+
+CO'-LABHAIRTEAN 
+
+AIU  ^'A 
+
+SDEAN  A  TIIA  'SAN  AM  SO  AIR  AN  GLUASAD 
+
+ANN3  AN 
+
+EAGLAIS  NA  H-ALBA'. 
+
+
+CO'-LABirATRT 
+I. 
+
+IR  SGARADII  BHO'N  ÈAGLAIS  DHDTirCHAIL 
+
+..l^AJ-'OO^   ■ 
+
+
+■       ,    :     I>EI9-AN, 
+
+URRABIIACK  AI.ASDAXRCIiil.ItC, 
+
+MINISTE^R  'AN  INBHrRNIS.'"*'^  - 
+
+
+RAnAn-TTIEANGAICIITE    CnUM  GAELIO, 
+
+LE    ROB    DOMHNULLACH, 
+
+JMAIGSTEAR  SGOtl,  ''AN  INDÌIIRNIS. 
+
+
+Gun  clilacìn-lihroitli,  gnn  lctli-bhrcith,  gun  t.ilach,  pun  tnii, 
+LeuRh,  ranns.-iìch,  'u8  bieUhnicl\,  ct>  sam  bith  co  tliù, 
+Na  tha  'n  bo  nir  'labhairt,  mu  Eiiglaia  ilo  DhCith'ch. 
+'Si  'n  fhirlnil  a  Bhe.isas,  mu  dlicircadh  'sgach  cùis. 
+
+R  n 
+
+
+I  N  B  H  I  R  N  I  S : 
+
+RI'N  REIC  LEIS  AN  EADAR-TllEANa'-EAR, 
+
+AIG  4.3,  STRAID  MIIUIRTON, 
+
+S.    S  M  I  T  II,    C.    D  O  U  O-L  A  S,    Ap  Ù  8    D.    M  O  R  I  i-  O 
+
+LUr[ID  REIO  leXbhraichean. 
+
+-     1^43. 
+
+l'RTS  TRI  SUILLf.VN. 
+
+
+\.-e- 
+
+
+^  /I7u'i  l.}(ìAiiaA. 
+
+
+DO 
+
+SHEANAIREAN  AGUS  ìCHO'-THIONAIL  lAR  EAGLAI3 
+
+INBHmNIS, 
+
+THA   NA 
+
+CO'-LABHAIRTEAN  SO, 
+
+A  THA  AIR  AN  RUNACIIADH  GU  ARDACHADH 
+AOBHAIR  SITH',  GRAIDH,  AGUS  AONACHD  CHRIOSDAIL, 
+
+AIR  AN  SGRIOBHADH 
+LE  AN  CAIRID  AGXJS  AM  MINISTEAR  DILEAS  ANNS  AN  TIGHEARN, 
+
+ALASDAIR  CLARC. 
+
+
+Inbhirnis,  Mairt  16,  1843 
+
+
+lUMJRISTON  CASTLE 
+lllRRAtv/^OCESSIUWI 
+
+
+bihm^h.rj-ì  ...  ,'.,,yi'nì 
+
+tuì  bilo/iiuojrfl  ■lir.u  fto/ì  /iiJB  fbdoijIciiKral  niB'n  i!I>j;3indra  n  jDf.i 
+-ftiiiiHia  loft  /ii'jjxr  (tloBagiclfoJÌ'i  rlJiÌj;i{uC9-iic4"ioinrj  iia  aobiir^  itosirat 
+uy  Op,ii/-ii  iIoi;Ii;f>co  I/:fr;20!;e  lifjo  'i:  jIi'j;i^io!y.-+  ii;;  ìììjoìÌ<4 
+iri' 'jiiljijiioj  BiJOTini ill-- fi  ji]j)fiÌmi6ii  i'.';;)Jii  bdo-cyiijifMlorr,)  ii  lijsilifiiy 
+D^  iiid  iry  tiLi5orfoiubi6Vir>  £  lÌM  ai  ri  itioilJ  e  o.Ij^iwirii  on  ficuoa 
+ijiu  iiijo'iiity  mi  soiil'l  a  •irnr/n'  ,'ii>r>ii^/fjo/rifrnJiio  ìuj  lii:  liJiOjId-rlJiJ 
+tliu  iìlfiil/  ùr,  giiìfoi.'T.  rtiì  c;irij:  olioilo-ilaiioit  iryib  «  ,iiinilir.iiild 
+sllwni;g3  rifj  rra  lioijja'irrBi  irfiJ  .illdijfooojiilfniurlo-ih  iu:  lìn  jlìii 
+inr^j^  f'àu-^ii  ,■->  gfijftt  u  zh:  gf'fl  ri'r.!;  s;  'JibiiIbiiffla  eiclT^Ra  u  oikf 
+Hrj;L«a«oJE)  oi?  iMV'yùth  ."),  !"  .  >  ,  ,  'i.ifo  ì:  ihicf  mrj8  fljiu-iild 
+flbr^iIoprffitoinT  oif  .'iCI0'ftLABHAIBiT:I;>  s  -Jvj  lilnnixfilni 
+rl-.i.>:if  ^ir.'iiirLiloBO'iij'ì  'jj  ì:Ìì,ìI/ì;(/:  j/^i  iri:  ijiii  jift^ioffb  rlbrjliloofiilo  lic 
+jffwjfjoilri  fiirg.,c:ÌJffo  ol)  bi/fji'jl  ;:  ftri/ì  .Urjfu;}'^  tlnicb  nininin  W 
+m^  i'A'-i  ifofjg  il  [>.':'.!!;'.  ri<I'  .•■if  .  rh  oiir  ji:lv  :'f.''if'"'  iir;  'jtl'^iniiiii; 
+niliiiifùjju'  0l;[J-:      '[:  'ff.f  >:,■  ;:  ..  y.  ^;;  !.-!•> ;;];  ■,  .  '  '  '  .,  :ìi;i;  .il}ii.ni 
+
+;  illiME;.SGARA,Iltai-BaO'N.E.àGHuAiì^  DRVm'QW^l^h 
+
+.'.liijifbxiDJiiiJuo  '<;  ffoiJCiiioLiija  Oilo  jjrij  j;  iii;iii)£  -liij-lol)  na  fliiB  ftio 
+ii  illid  àn  O0fùb  .'ij^y-iol  •frnrf  n   f  :I)   ,i;fh.rfiijb  ii;'  tic'jÌ  e'  c  xUir.nr 
+
+ll;:rfr!:|i::.:r?o  :;  ■  ^  ■'il'f  fc";r  i[],i)fi;;,j  c  '  ',  ,.  ;  .  ,.  ;  l!  ifdfjffji 
+i.,I);j'ì'j  obiiV:'^  f.;f  :'■;;:' if(t  {:!!T     .•••'  :  xr.di 
+
+AGUS  LUCHD-SGIREACaaiiBpi'Si*  iijj,  ÌG^^!;'o  orld 
+
+,  .  Feap-tpichipii-— Èlia  .sirin  a',  ,QQMabb<'u^^',''à7a,r  jneasg' fejn, 
+
+^hairis  air  un  ceisjeaij  a  ,tli^  'san  àm-f  o  air.;  aij' a;£^^l|nsacliadh  ctip 
+dian,  iiju  .staid  aj^us  dlileasanas  |E;iglais' ar  fl-aitb^;icli'eaii,^l  a^V.3 
+gliabli;  .sinn  (fotlivpra  dbuinn-tein  ,dlieth  ',ur .  deoin-sa  gucuii-afi 
+cèillieòlas  air  iia  puiucean  so  do  'ur  lueUd-sgVre^  clio  fada  ri  jar- 
+ryaidh  fabhar  'ur  bariiii',air  na  cùisean  so.iiin  am  )jh'eU-sinn',d-eigh- 
+,eil  air  breith  t,liuigse<7ch  a  chuniadh.  A,n  f}iea,dli  '.s^  ta  nii  'g 
+laontncliadh  leis  an  ioipbnde.  na  rùintean  leisa,h  d'aontaich  aji  co'- 
+chniinneachadli  ?.lhiiiisteireau  a  bha  bhp  cluan  glioirid  air  a 
+cl^iUiifiail  anji  an  IXuireidin,  t!,ia  c  toirt  mi.r  thaitneas  dhomji  a  bhi 
+a'  toirt  fainear,  ann  'ur  te;igasg  follaiseach-sfl,  ^ir ^vir  slviiiigh^  iiack 
+do  tliionnd  sibh  an  aire  blio  na  nithe  mlra  'blmineas  do  an'  tearn- 
+adh,  a  cljum  an  suid!ieaeh;vdh  air'clìiscan,  aii  d^igh  na'  h-uile,  a 
+db'fheuniar  aideachadlr  a  bhi  moran  rfi's  iie'o-chuidt'amaich.  '  'T-ha 
+mi  a'  fiireachduinu,  e;idliou  fad  ira  se;ichdittn,  na  h-tirgUmaidea'a 
+"^sna 'h-iomaghinean  a  tha  neo-sg;iraiclite  bho  chotinsachadh'  mu 
+'riaghladh'an  Wth  muigh  de'Ti  E;iglais,  ,  crt'mliachdach  gli  tèòir? 'gà 
+tariùing  air.'falbh  mO  smu'aihte;in,  bh'6  f hiov  nifhe  n(?0  fhtiicsin- 
+neach  acli  a  tha  bithbhuan.  .  Agviis'tha  so  'g  am  dheaniàmh  tàih- 
+,geil  'nuair  a  dli'^th-g'hairmeas  .piiltiun  ,na  sabaid  ni'aire  gU  ciiepaiit- 
+ean  a's  àirdè,' a's  peai'sontà,  agus  a's  maireanàiehè.'  • ''  '       '-f' 
+
+^fiNj.STEAB— Tha  mi  gle  shubhach  'm"  faicinn  'ùi|e  'an'  so';-'èÌr 
+b'e  an,  ni  bvj.mhò  achuiiT   mi,  ^niis^  a  ch/:?njispoid  s'ò,   an''d<jfe'li 
+
+
+mhealltach  anns  an  d'f heuch  cuid  de  mhuinntir  li  e^s-^nact^  a 
+chuir-T-'B  ann  an  cuid  de  chùisean  ro  bliuadhach-p:fai^,air  »^iiiì«- 
+
+
+tolrean  'san  luchd-cisJcachd  ;  agus  so  uilc,  an  flieadli  's  naoh 
+d'fheuch  iad  a  rianih  ri  aicheadh,  nach  robh  iadsan,  a  dh'fheuch 
+iad  a  nihilleadh  n'am  feumalachd,  gun  aon  uair  fheòrachd  an 
+reuson  airson  an  gniomhaircachaidh  fhollaiseach,  na'm  fior  mhinis- 
+toirean  an  t-shoisgeil,  a'  cuir  saoghal  cadalach  h-uige  gu 
+gabhall  ri  tcachdaircachd  trccair  nèimhidh,  a  dh'imreas  toraidhean 
+sonais  no  truaighe  a  thoirt  a  mach  a  dh'òrduicheadh  gu  bhi  gu 
+bith-bhuan  air  an  cuimhneachadh,  'nuair  a  bhios  na  stri'ean  mu 
+bhriathran,  a  chuir  troimh-cheile  anns  an  EagLais  air  thala  mh, 
+uilc  air  an  di-chuimhneachadh.  Lan  rannsak-h  mi  an  sgaradh 
+bho'u  Eaglais  shuidhicht'  a  tha'n  tràs  air  a  thairgse,  agus,  gun 
+bhreith  sam  bith  a  chuir  an  ccill  air  rùintean  no  dcanadais 
+mhuinntir  eile  a  dh'f haodas .  emuainèachadh  no  gniomhachadh 
+air  chaochladh  dhoigh,  tha  mi  gu  domhain  a'  faircachduinn,  uach 
+b'  urrainn  domli  ceangal,  ann  a  leithid  dc  chùis,  gun  pheacadh 
+aithnicht'  an  aghaidh  soluis  mo  choguis.  Dheanadh  gach  aon  gu 
+maithj  ann  a  leithid  so  de  chìiis,  a  blii  gu  lan  dhearbhte  'na  inntinn 
+fein,  agus  sin  an  deigh  rannsachadh  'us  mebrachadh  iomchuidh  ; 
+oir,  ann  an  dol-air-adhart  a  tha  cho  cuideamach  a'  cuairteachadh 
+maith  a  's  fearr  'ar  dìitluiha,  cha  'n  urrar  leisgeil  duinc  air  bith  a 
+ghabhail  airson  leanmhuinn  pàirtidh  sam  bith  de  a  chompanaich 
+thar  dearbhachd  a  choguis  fuin.  Tha  mi  'saoilsinn  gu'n  do  chuala 
+sibh  air  a  radh  gu'n  do  chaochail  mise  mo  bheachdan,  agus  sin 
+bho  eagal  call'  saoghalt'. 
+
+FEAR-TEicniDH — Imridh  mi  'radh  gu'n  do  chuala  mi  sin  air  a 
+Itiaidh.  Ach  cha  do  choinnich  nii  ri  aon  'san  àite  so  a  thug  an 
+creideas  a's  lugha  dh'a.  Chuir  sibh  an  cèill  'ur  di-moladh  air 
+doighean  dol-air-aghaidh  a  mhòr-chuid  de  Ard  Sheanadh  na 
+h-Eaglais',  an  uair,  nach  do  smuainich  an  hichd-taic  air  gu'n 
+tachaireadh  an  leithide  de  thoraidhean  'sa  thachair  bho'n  uair  sin. 
+Thuirt  cuid  gu'n  robh  sibh  gu  h-ana-ceart  air  'ur  càramh,  le  buiU 
+neò-chialach  de  na  phàirtidh  ris  an  robh  aon  uair  co'chomuinn 
+agaibh,  agus  gu'n  d'  aobharaich  so  sibli  gu  taiTuing  air  ais  bho'n 
+cuideachd.  Agus,  imridh  mi  aideachadh,  gu'n  robh  giulan  cuid 
+dhiubh  do  'ur  taobh,  gle  oilbheumach  do  chuid  de  na  h-uile 
+phairtidhe^n  'san  àite  so. 
+
+MiNisTEAR — Gu  fheuchainn  nach'eil  rao  bhcachdan-sa  aìr  an 
+€Umadh  le  smuaintcan  shanntach  no  f  heineil,  faodaidh  e  'bhi  gu 
+leòir  shoiUeir  do  na  h-uilc  do'n  aithne  mi  'san  aite  so.  Bha  mi 
+«ir  m'òrduchadh  'chum  oifig  na  ministrcllcachd  anns  an  sgìre  so 
+bho  chian  fiphead  bliadhna,  gun  non  iarraidh  air  a  son  air  mo 
+thaobh  fein.  Dhiùlt  mi  ui  bu  mho  na  aon  tairgse  gu  m'  athar- 
+rachadh  gu  àitean  anns  am  faighinn  mòran  ni's  mn  de  dhuais  na 
+jnheal  mi.  Spar  mo  dhearhh  chairdeau  a  b'fhcarr  orm,  gu'n  robh 
+mo  mhor  shaothar  gach  lìi  's  gach  seachduin,  le  cuid  'us  cuid 
+a'pladhach  fo  mo  ncart.  'Nuair  a  thainig  an  coleua  agus  tin- 
+neasan  gabhaltach  cile  chum  a  bhailc  so,  cha  do  stad  mi  a  riamh 
+bho  mo  shPaint  's  rao  bhcath  fein  a  chuir  'an  cunnart  ann  am 
+frithcaladh  do'n  f  heodhain  bu  bhochda,  cho  raaith  a's  do'n  f  heodh- 
+aiu   bu   shuibhiro,   de   mo   hichd-cisdcachd.       Agus,    fhad    'sa 
+
+
+mhaìreas  mo  neart,  'sc  mo  Ihn  rùm  nach  bi  mi  gu  brà'ch  'an  eis 
+'a'nns  na  shaoileas  mi  cuideachail  chum  feum  an  t-shiuaigh  thairis 
+air  ara  bheil  mi  suidhichte,  agus  a  tha  mi  gu  treibhdhireach 
+a'gràdhachadh,  ciod  sam  bith  an  cunnart  a  dh'fhaodas  'bhi  ann 
+domh  fein.  'Nuair  a  bha  'n  lar  Eaglais  air  a  togail — chum  an 
+leasachadh  luachmhor  so  de  ghoireas  Eaglaise  na  Sgìre  so  a 
+dheanamh  cipnteach — cha  do  stad  mi  bho  ghabhail  orm,  air  mo 
+chunnart  phearsonta  fein,  a  dhol  an  urras  paigheadh  aig  a  ehuid 
+a's  lugha  trì  mìle  puind  Shasuinneach,  a  thuilleadh  air  a  ghabhail 
+orni  saothar  cuir  an  òrduigh  coi'thionail  nuadh'an  sin — leasacliadh 
+a  tha  glè  chuideamach,  mar  a  cheadaicheas  na  h-uile,  ri  mo  roimh 
+dhleasanais  agus  chùraimean.  Thug  so  orm  mo  chosdais  phcar- 
+sonta  a  lughdachadh,  ann  an  tomhas  nachbeag,  mar  an  aon  rathad 
+anns  am  b'un'ar  coinneachadh  ris  an  eallach  airgiod'  fo  'n  deach 
+mi  gxi  toileach  mar  so,  gun  lughdachadh  a  dheanamh  air  mo 
+chuideachaidhean  air  olrcheasachdan  fhollaiseach  a  bhaile  so, 
+agus  air  na  cùisean  lionmhor  de  dh'  eiginneau  uaingncach  a 
+thugadh  a  ghnà  fo  m'  aire  ann  an  ceuman  fa-Ieth  de  dhleasanas  na 
+ministreileachd.  Agus  ged  'tha  a  cheud  fheich  a  nis  air  a 
+lughdacliadh  gu  leth  an  t-suim  sin,  leis  na  tiodhlaicean  fialaidh  a 
+fhuaireas  bho  chaochladh  mhuiimtir  a  ghabli  taitneas  ann  am 
+feabhas  dhiadhaidh  àrd-bhaile  na  Ghaidhealtachd,  gidheadh  bha 
+dlù'  air  trì  cheathraimhean  dc  mo  stìpean  am  bliadhna  air  an 
+cuir  a  mach  air  a  chuspair  so,  a  rèir  mo  dheòin-cheangal  fèin. 
+An  t-suim  mhor  a  tha  orm  fathast,  tha  mi  a'  creidsinn  gu'm  bi  e 
+air  a  phaigheadh  ;  ach  airson  so  cha'nèil  urras  agam  thar  m'earbsa 
+ann  am  maitheas  an  aobhair,  agus  fialaidheachd  mhairsinneach 
+mo  luchd-dùthcha.  Tha  so  uile  mu'n  lar  Eaglais  aithnicht'  do 
+^theirc,  agus  cha  bhìodh  iad  so,  no  na  cùisean  eilc  a  chuir  mi  'n 
+tràs'  an  ceill,  air  an  luaidh  leam,  aig  an  àm  so,  mur  b'c  airson  ^ 
+bhuanachas  leis  an  d'fheuch  cuid,  nach  d'rainig  gu  aobhairean  ni's 
+àirde  iad-fein,  gu  toirt  a  chreidsinn  air  mo  luchd-eisdeachd,  gur  e 
+dèigh  air  duais  a  dh'aobharaich  an  suidheachadh,  a  dh'f  hairich  mi 
+na  dhleasanas  dhomh  a  ghabhail  anns  na  eonnspoidean  a  tlia  'n 
+tràs'  ann.  A  thaobh  na  bha  air  a  luaidh  mu  chàramh  ana-ceart 
+bho  na  phàirtidh  ris  an  robh  mi  a  roimh  co'-cheangailt'  laodaidh 
+mi  gun  jeagal  a  chuir  an  cèill  ann  an  eisdeachd  nan  uile  a  bheachd- 
+aich  air  mo  bheath  fhollaiseach,  nach  robh  mi  a  riamh  na  mo 
+bhall  de  phàirtidh  air  leth.  llinn  mi  mo  dhichioll  gu  gniomhach- 
+adh  bho  dhearbhachd  m'inntinn  fein,  agus  chuir  mi  gu  saor  an 
+^ghaidh  gach  pàirtidh  'san  Eaglais,  'n  uair  a  chreid  mi  gu'n  robli 
+iad  ann  am  raearachd.  Cha'n'eil  amharus  nach  d'oidhirpich  cuid, 
+bho  'n  robh  agam  reuson  gu  bhi  'n  dùil  ri  'chaochladh  charamh, 
+ri  m'  fheumalachd  agusmo  sheasamh  'an  so  amhilleadh,  ged  'sann 
+guu  mhòr  bhuaidh,  agus  sin  a  mhàin  a  chionn  nach  aontaichinn 
+gu  gcilleadh  mo  bhcachd  shuidhichte  fein  do  dheachdadh  luchd- 
+aimhreit.  Mu  na  so  cha'n'cil  mi  deigheil  air  labhairt,  a  thaobh 
+gu'm  bheil  iad-san  agus  mise  air  n-ar  slighe  gu  coinneachadh  aig 
+caithir-bhreitheanais  neo-leth-bhreitheacli,  far  am  feum  cunntadh 
+'bhi  air  a  thoirt,  cha  'n  e  'mhrùn  mu  u-ar  fcumakichd  fèiu,  ach 
+
+
+mu'n  tonihas  anuà  aii  do  cliuidich,  no  na  bhac  sinn  feun^ajchd 
+fheodhain  cilq.  ■  Tlia  xni  saor.gucheadachatU^,  'an  fhcadh  's  n^ch 
+fioìrach  mi  i\h-  niòr  cUiolaidli  sam  hith  a  bin  air  a  dheanamh 
+dhpiaih  le'n  leithide  sin,,dc  mhuiniitir,  gu'ra  hheil  mi  a'  faireachd- 
+uiun  so  'pi'Tu  chrathadh  fatliast  ni's  fuasgaiUe  :bho  ribeau  .pàirtiah 
+— ni  n-dii'iarr  mi  gu  dìirachdach  bho,  thoiscach  n:^o  rahinstreil- 
+.eiìfki],  ujfch  jbitii jji^i  ,aui  fi;asdrsi,ir  mo  chcan^^al  lco.f,  •  A^q  duine  a 
+tjia.''deaniiinh,'n,i;i4i"!l  inntinn^guydh^l  ..tiQÌr.th  thiugh  '-y^ ,  thana  de 
+ipAivtidli  sani  bitji.  ,;ipuidh  e  'bhi  jj.i^u  ,eiiQguLs  sam  hitjj,  air  .i^co  a 
+;bhi  'g  a  toirt.sciiicliadfinte  do  gl,i,k>jdh(^,dib  mlipjinutir,  eil^.  C'^it 
+,3n  robh  iivia^i^Ì)  ]ì;igìais,,mpran  ni's  Jugha  p^iitidh,  air.àn  taÌan^Ìi 
+sp,  nacl}.  de,aj[j)«  ,i«,ùiu  fjhada.sr.ip^'bith.a  riamji 'siiii-Pieaijachd,  e^g|\s 
+jiach  do  ghnio,i^>liaic-h,  no  uach  d'tljug  breith  'j^ì^  ,aghiiiil|trsaij..,  .gur 
+i  a  thoil  an  t-aon  r i«g|iaiit  ionracais  ?  .  ^j^^j^miQ^  .^,  ,  ^'  im,  ;  ^n-, 
+'•  ■MoDRRATACH— Achmch  dò  chaaGhailiabh  :;.'Mr[ibeachda(i!t'  Ud© 
+cliian  ghoirid,  ann  art-iomadh  chiìisonncuiddamacli  ?  Tha  'riii)i'n. 
+dòchas  gu'fti  Ijliell  e  mar  .sin  ;  oir,  leis  an  iiile'Spèis:  a  dh.'aUrum 
+sni  fadtaair  'iir  son,  tJia  mi  gu  coguisea«h  a'  di-mofadh  iomadh  de 
+na  fceadh'dan,  'm\»:'  riaghladh  ■  ira  h-Eaghùse/ii  thb  àii  ,4n  cumadl 
+ieò-sa-i  niaille'd8'amj4>''abh«ist  'ur'ii."aiiim-i$a.niiri;;'àgu3  thiiga 
+div.Tfs  ain-tijrhf-arnail  a  lean  iad  bhò  chiaSi.glijGÌTÌll  doithaobhDij^ti 
+muinntir'  ttd  a  Ibai'gu  coguJ^each  a'  diùbhrachadli 'ruàtba,''  k/rtìa 
+graiii  a  ghabhail  d<ì'm  pairtidh  ni's  niò.  na  bh'  agamla  fianih.    '..•!(; 
+
+■  ■.MrNiSTEiR-^Cha'li'eii  agàm  d'oigli.  ftli''Icliir'  an  'àgHaiQJh-  'cvlàìlid 
+nà  iie'o-Sheà.'fmlihcÌul.  h  dh'oidhirpWh''cuid  'a  cheanj^hF'WTTi,'  fcho 
+ealTainnean,  dc'aia'icht'de  lià  sg'nbli  no  Jabhdii''mi  biio  ciiiari  ìbnijid'h 
+'hHadhìia— ilir  sin,  a  dh'lh.iodar  ainuicacliad'ii  ìmilpnchdan'rihghUndh 
+Eaglaise.,  Ann  an  cìliscai'i  nàch'cil  tur  fbcLr/nhil 'gu  tcarndflli, 
+faodaidh  splus  nieudalchto,  nd  ìan  fhiiircachduiimj'gu  ee.art  caoCn- 
+ladh  boachd  a  thoiii  a  mach  anns  n  C'hriosduidh  ;i'.'^;soiIsicl;te  ag:irs 
+a's  coguisiche  a  th'ann.  Airson  .dyliiedo  thn<.-Jìir  nacli'eil  e  bu'ail- 
+teach  do  Qhn,ochl;idIi,  is'  e  "U  tag.iir  cpir  ajr  aon'de  na  'foirfcachrlati 
+a  bluiinèas  do  Dhia'Yi  m'hafn  aig.am  bhcil  còlas  uco-chriochnrtch  a 
+tha  ncò-chomasavh  aìr  mcudi^'b'hdh  s.i,m  bith. . '  Agtis  ma  tha'  ailn 
+uihc  Scàm  bitii  '{iir  am  bu  chdif  dq' dhaoino  ì^riiiKÙnteachail  am 
+ètVchdilji  a  ch'umaij  te'nl,6r  aire  agus  iri.^lcachd,  'sc  gu  cimitcach  a 
+a^kìtlijd  'sa  ìdiuincas  'do  ha  .  chooihhrfadh  a,  tha''a'  ■  roinn 
+uaciV(ìraùachd  high'  Kaghiiseif  bho''|a.ii^h(lranachd  lagif'  sìiipbhalta, 
+agùsii'a  doigiican  au  leth-muigh  nirson'tnyt  a  stehi.-h  do  ijilig  na 
+irlihistreileiiclid— air  dhoibh  so  .a  bhi  naui  jniincean'nm'n  rol^'h 
+^jubhr.as  mhòf  bcachd,  aun  an  iomadh  nithc,  hig'daoiiVo  foghliiimte 
+atì[Us  diadhwdh,  aig  au  i'obh  solus  domh;iiu  air  na  Sci'iobtuirean 
+'NaojUh.;'  '3ùrr,ainu  dulbli  lj;i)niis  a  'ghiìiliin  domh,  nacU  d''iig'air  tìii 
+a''fianili  bho  mo  Uichd-ei.'^deacbd  iad  do  ghabhail  rraofn  sam  'liith 
+ào'.mo  bhar;ilIo:in-.sa  aii  na  puincqan  sp  no  puincean'èam  bith  èile, 
+ach  an  leithidc  '.s  aig  ;in  robh'ctìir,  le'n  iti-gumaidoan,  air  a  blii  air 
+an  g;ibh;ùl  lc  inntinne.au  nco-^chc;dl<:fach.'  Hiuiiainich  mi  e  coatt  an 
+uifead  so  a  ràdh  mu  n;i  cliasaid  athanachaidh  barail  air  puincean 
+bheachd-smuainteachail,  agus  bu  tliric  a  ritin  cagal  roimh  chath- 
+achadh  ri'n  lcithide  sin,  muinntir  l.ig  inntinneach  a  thrèorachadh 
+
+
+gu  mairsinn'ianiis  a  chùrs  'sàn  deach  iad  aon  uair  a  steàcb,  eadhon 
+an  dèigh'do  thoiiiidhean  cunnartafch'a  leithid  sia  de  mhairsinn  a 
+bhi  neo-tìheilte  bho  am  beachd.      Ach  air  nio  shon  fèin  deth,  cha 
+d'thainig  caochladli  'sam-  =bitk  air  na  barailean  a  chiim  mi  bho 
+chian  iomadh  bliàdhua,  liiu  aomadli  chrouail   suidhehchaidheau 
+ain-neafrtach— mu  na  h-uiìè  a  thd'neo-s^araichte  bho  chunihachd 
+ntio-dhligheaeh    an-n    an    Gùirtean    Eagluise — agus    mù    thoradh 
+millteach  an  dbigh'riaghlaidh  a   lean  aphàirtidh  ^IùbtìÈKAT'ACn, 
+no  mheadhonach,  fh'ad  'sU  bha  iad  an  uachdar;     Àòh   au  f'Headh 
+'sa  ta  mi  a'  di  moladh  ah  doigh  riaghlaidh  a  lean  iad;  bha  rrti  fada 
+beò  ann  an  compaftaS'ri  iomft'dh  bhuill  de  naphairtidh' M:iot>£RA-  ' 
+TACH,  agus  bu  mhòr  mo  spèis  dhoibh  airson  an"cliu  'san' talunt. 
+Tha  na  beachda'h  mu  ughdclras  Eaglais  a  churù  ix  phàirtidh  Miio- 
+DfePvAtÀcii 'bho  chiàn  ceud  bliadhna,  agas  anìi  aih  mòr  thòmhas  a 
+dh'aobhàr^ich  an'  sgaradh  farsuing  a  tha  'nis   anri   bho'n  Eaglai^ 
+dhuth'chail,  a'   giùlan   dearbh  chbshiis   dè  iia   thaan  tvàs'  air  a 
+chumail  leò-Sctn  a  tha  'gan  ainmeaehadh  fein  à  phàirtidh  shoisi^  • 
+geulach,   agus  a  tha  a'  l)agradh   toraidhean  a  cheart   cho   calldach 
+do  aobhar  .aonachd  'nam  measg-sau  a  thà  coirdte  a  thaobh   uile 
+fhìor  phuinceau  Riaghlaidh   Piire.sciterianaicii.     Bha  daoiue, 
+ann  an   Uachdranachd,  anns   na  h-uile   lìnn,    gle    dhèigheil  gu 
+f heuchainn  an  dimeas    cheudna  aiirsòn  còir  f lieoghain    eile,  ni 
+mu'n  do  ghearan  iad  gu  ceart  'n  uair  a  bha  an  utuihdranachd 
+suidhÌGhte  ann  an  làrahaai  mhuinntir  eile.     An  fheadh  'sa  ta  mi 
+a  cheart  cho  dearbhte  'sa  bha  mi  a  riamh,   gum;  bheU  suidheacht- 
+adh  ttiihisteirean,   ann  an  dùlaa  do  phobull  diadhaidh,  a  tlia  gu 
+coguiaeach  a'  cuir  'nan  aghaidh,   na  olc  gle  throm,   cha  chuir  mi 
+am  feasd  leis  an  oidheirp ;  gu  eadhonso  fein  a  bhacadh,  le  togail 
+uachdi'anachd    ain-tigheamail   do-fhreagarrach    anu  an  Cùiitean 
+Eaglaise,  ni  a  thà  faireachduinn  rinnein  a'  fcuchainn  a  bhi,  anns  a 
+chrioch,  air  dccarbhadh  tur  sgriosail  do  shaorsainn  shìobhalt'  agus 
+dhiadhaidh.     Cha  mhò  a  's  urrainn  domh  aontachadh  gu  cuir  bith 
+na  h-Eaglais'  Shuidhichte  'an  cunnart  a  chum  cumail  an  àird  aou 
+air  bith  de  phuincean  ath-Ieasaichidh  eaglaiseil,  air  am  bheil  agam 
+fathast  meas  cho  àrd  'sa  bh'agam  a  cheud  uair  a  sheol  mi  aire  an 
+t-shluaigh  anns  an  earrainu  so  a  chum  Uca'n  leasaichidhean  so  ann 
+at  seòl  raighlaidh  Eaglaise.       'Nuair  a  thainig  mi  steach  do  Eag- 
+lais  na  h-Alba',  mar  aon  de  mhinisteirean  an  àitc  so,  chreid  mi  gu 
+f lor,   le  a  h-uile  neo-iomlanachd,  gu'm  b'i  an  Eaglais  a  b'fhearr 
+'san   t-saoghal,   agus  sin  a  thug  an  raon  bu  ghealltanaich  airson 
+feumalachd  mhinisteireach.  Smuainich  migu'n  robh  na  riaghailtean 
+ath-leasaichidh  airson  an  robhair  a'  tiagair,  fireagarrach  gu  leasach- 
+adh  a  suidheachaidh  ;  ach  a  dh'easbhuidh  gach  aon  's  na  h-uile 
+dhiubh  so,   smuainich  mi  gu  n  robh  i  cho  toilltinneach  air  mòr 
+mheas  na'n  Albainnich,  ris  an  t-suidheachadh  a  b'urramaiche  a 
+bha  aig  an  seann  rìgheachd. 
+
+FEAR-TEiCHicn — Ach  gu  cinntèach  iraridh  breithean  na'n 
+Cùirtein  shìobhait  bho  chian  ghoirid,  air  an  cuideachadh,  mar  a 
+nis  a  ta  iad,  le  ughdarras  na  Parlamaid,  fheuchain  dhiiibh  gu'm 
+bheil  i  na  nì  glè  mhi-choslach  ris  na  bha  i  an  uair  a  thainigsibhso 
+
+
+a  stoacli,  iiiTite.  '80  so  an  reuson  airson  an  do  cliiiir  aireatìiìi  clio 
+mòr  do  mliinistelrean  comasach  agus  dilcas  au  cèili  an  rùin  gu  a 
+iilgail  niar  Ivif;lais  a  tlia  air  tuitcam  agus  suarach.  C'ha'n  urra' 
+dhonih  coidadh  riu-san  a  tha  'cuir  an  cùiU  gu'ra  blieil  uile  thalant 
+ngus  dhiadliachd  na  h-Eaghiis'  Albainnich  'n  am  raeasg-san  a  rinn 
+n  a'ird  an  intinnoangu  afagail ;  agus  cha  'u  urra'  dliomh  leasach- 
+adh,  cuid  a  dh'uaircan,  sinuaintcan  cagalach  a  bhi  agam,  gu'm 
+f'aod  a  chainnt  fhaoin-ghloireach  a  chlcachd  Cuid  dhiubli, — raar 
+gu'ni  I)iodh  uile  dliiadhachd  na  h-Albainn  'n-am  meadhon-san — 
+a  bhi  na  aon  aobhar  airson  an  do  mheall  Dia  cho  soilleir  an 
+dùilean,  agus  sin  aivn  an  doigh  a  dh'fhaodas  a  mhain  a  bhi  na 
+riomh-bhlas  do  mlieallaidhean  ni's  cniitiche.  Tha  ann  ministeirean 
+a  ta  a  clieart  clio  diadliaidli,  foghluimte,  agus  ionmhuinn,  aruinich 
+seasamh  air  taobh  Eaglais'  an  aithrichean,  's  a  tha  ri  'm  faotainn 
+'n  am  measg-san  a  ruinich  a  fagail.  Acli,  tha  mi  'g  aideachadh, 
+nach  li-xu-rainn  domh  a  tlmigsinn  cionnus  a  's  urra*  dhoibh  an 
+inntinncan  a  dheanamli  'n  uird  gu  mairsinn  ann  an  Eaghvis  a  tha 
+clio  ìosaL 
+
+IMiNiSTEAU — Nam  b'  urra'  c  bhi  air  flieuchainn  gu'n  robii  uile 
+isleachadh  na  h-Eaglaiso,  mar  a  tha  daoine  'ga  ghairm,  air 
+aobhrachadh  le  am  mi-riaglihvdh-san  leis  an  robh  a  cùisean  air  an 
+seòhidh,  dh'fliaodadli  so  a  bhi  na  reuson  hiidir  airson  diùltadh 
+gèiUeadh  do  an  uachdranachd  mhaircanach,  ach  cha'n  urrainn  e 
+'hlii  na  reuson  airson  trèigcadh  na  h-Eaghiis',  a  dh'fhaodas  fo 
+riaghladh  glic,  raairsinn  fada,  mar  anns  na  timean  a  roimh  so  gu 
+deanamh  cinnteach  leannihuinneachd  sluagh  thaingeil  na  duth'cha, 
+a  rinn  a  morachd  mhodhail  agus  chialach  a  chuideachadh  cho 
+mor.  Thachair  na  cùiscan  uilo  a  dh'aobharaich  na  trioblaidean  a 
+th'aig  an  Eaglais  an  tràs'  an  taobh  stigh  de  na  deich  bliadhna  mu 
+dheireadh,  agus  na'n  treigear  iad,  'n  uair  a  tha  iad  a  nis  air  an 
+cuir  an  cèill  le  ughdarras  na  Parlamaid,  a  bhi  neo-fhreagarrach  ri 
+laghan  na  rìgheachd,  bhiodh  an  Eaglais  an  aon  uair  air  a  h-aisig  a 
+chum  an  suidhe.vchadh  inbhe  agus  feumalachd  anns  an  do  sheas  i 
+a  roimhe  ;  air  do'n  rathad  a  blii  fathast  fosgailte  gu  sireadh  athar- 
+rachadh  sam  bith  a  mheasar  fcumail  ann  an  oibir-suidheachaidh 
+na  h-Eaglaise  anns  an  dòigh  sin  a  tha  air  a  sheoladh  ann  an 
+suidheachadh  na  diith'clm.  Agus  tha  e  gu  nadurrach  a'  tighinn 
+gu  inntinncan  smuaintcachail  fhaighneachd,  co  dhiubh  n  tha 
+utharrachaidhean  a  thugadh  a  steach  bho  chian  ghoirid  agus  n 
+bha  neo-aithnichte  re  fad  cho  Hugha  ghinealaichean  a  cliaidh 
+romhainn,  an  deigh  na  h-uilc,  cho  tur  fheumail  gu  cumail  suas 
+fior  dhiadhachd  ann  a  Icithid  de  righcachd  'sa  tlia  so,  air  chor  as 
+do'n  casldmidh,  gu'm  biodh  an  Eaglais  nco-fhiùghail  air  a  bhi  air 
+a  cumail  suas.  Air  mo  shon  fein  dheth,  thainig  rai  a  steach  do'n 
+Eaglais  inus  d'roldi  na  h-atharrachaidhcan  so  air  an  toirt  a  steach 
+agus  an  uair  nach  do  labhair  ach  teirc  mu'n  Icithid  mar  a  bhi 
+taitneach ;  agus  an  uair  Psin  gheall  mi  mar.a  tha  na  h-uile  ndiin- 
+isteirean  aig  an  òrduchadh  a'  doanamh,  "  gun  oidhirpaUioirtgu 
+brà'ch,  gU;^  direach  no  gu  noo-dhireach,  gu  cron  noniilhìadh  a 
+dhoauamh  oirre,"   agus  gu'n  cumainn  an  .'iird  aouachd  'us  sith  na 
+
+
+9 
+
+h-Eagluise  so  'un  agliaulli  mearachcl  agus  roinn,  ged  air  blth 
+trioblaid  no  geùr-leanmhuinn  a  dh'fhaodas  èirigh ;  agus  "  nach 
+leanainn  cùrsan  roinnidh  sam  bith  bho  'n  teagasg,  an  adhradh,  an 
+oilean,  agus  an  riaghladh  a  tha  an  tràs'  air  an  suidhcachadh  leis 
+an  Eaglais  so  ;"  agus  mur  bi  an  Eaglais  air  a  toirt  gu  bhi  ach  na 
+bha  i  'n  uair  sin,  tha  mi  'faireachduinn  mo  gheallaidhean  òrduch- 
+aidh  gu  solaimte  'gam  clieangal  bho  nì  sam  bith  a  dheanamh  a 
+bhios  cronail  do  a  h-aonachd,  a  sìth,  agus  a  seas'mhachd, 
+
+FEAR-TEicniDH — Smuainich  mi  le  cùram  na  h-uiie  a  blia  air 
+a  sgrìobhadh  air  taobh  a  mhor-chuid  de'n  Ard-sheanadh  mu 
+dhcireadh ;  agus  cha'n  urrainn  domh  gun  smuaineachadh  gu'u 
+robh  Eaglais  na  h-Alba'  air  a  fàgail  le  riaghlaidhean  na'n 
+Cùirtein  Shìobhaltabhochianghoirid,  annan  suidheachadh  gle  mhi- 
+choslach  ris  na  bha  i  riamh  a  roimhe.  Nach  robh  Cleirean  air  an 
+aithneadh  le  Cùirt  an  t-Session  gu  suidheachadh  nam  minis- 
+teirean  ann  an  Sgìreachan  an  aghaidh  toil  choinseasach  an 
+t-shluaigh  ?  Nach  robh  ministcircan  air  an  grabadh,  le  ughdarras 
+shìobhalt ;  bho  shearmonachadh  an  t-SoisgciI  agus  bho  f hritheal- 
+adh  na'n  orduighean  ?  Nach  rolih  cùirtean  na  h-Eaglais  air  an 
+grabadh  bho  f  hcuchainn  ministeirean  a  bha  air  an  casaid  airson 
+oilbheumain  gle  mhdr  an  aghaidh  lagh  Dhè  ?  Agus  nach  robh 
+eadhon  breithcanasan  an  Ard  Shcanaidh — a'  cuir  ministeirean  as 
+an  dreuchd — air  an  atharrachadh  le  Cdirt  an  t-Session  ?  Tha  e 
+gucinnteachnanìùirabhi  a'faicinnughdarrasChùirtein  Eaglais  mar 
+so  air  an  cuir  an  di-meas  ;  agus  tha  mi  a'  faircachduinn  mar  gu'n 
+do  sheas  Eaglais  ainmeil  na  h-Alba'  an  lathair  na  dùthcha,  ilir  a 
+rusgadh  de  na  rinn  i  mcasail  'nan  sviilean. 
+
+MiNisTEAR — Tliulrt  mi  gu'n  do  shruth  uile  thrioblaidean  na 
+h-Eaglaise  gu  h-iomlan  bho  a  giulainean  fein  bho  chian  ghoirid. 
+Agus  is  furas  fheuchainn  gur  e  so  n  chùis  maillc  ris  na 
+h-uile  a  dh'ainmlch  sibh  an  tras',  Blia  sln  a  dh'alnmlch- 
+eadh  an  "lagh  veto"  alr  drduchadh  bho  chian  ni's  lugha 
+na  deich  bliadhna,  agus,  an  deigh  cùlscan-lagha  a  chleachd- 
+adh  fada,  bha  I  air  a  culr  an  cclll  a  bhi  mi-Iaghall  Ic  Tigh  nam 
+Morairein,  an  ughdarras  laghail  a's  àlrde  'san  rìgheachd  so.  Air- 
+son  ciirsaln  a  ghabhadh  ann  an  co'-chumadh  rls  a  bhreith 
+so,  bha  seachdnar  mhinisteirean  ann  an  Clelr  Shrathbdg- 
+aldh  an  toiscach  air  am  bacadh  car  ùin,  agus  an  deigh  siu 
+alr  an  cuir  a'  olflgean  na  mlnlstreileachd,  gun  aobhar  sam  blth  eile 
+a  chuir  'nan  aghaldh  acli  gu'n  do  shir  iad  dion  na'n  ciilrtein 
+shìobhalta  ann  an  gniomhachadh  a  relr  am  breitheanais-san.  Air~ 
+son  diiiltadh  umhachd  a  tholrt  do  lagh  a  rinn  Tigh  nam 
+Moraireln  a  chuir  an  cèlll  a  bhl  neo-laghail,  cha  'u  urrainn  minis- 
+tear  a  bhi  gu  laghall  air  a  chuir  bho  dhrcuchd  'san  dùthaich  so, 
+mur  'eil  sinn  ullamh  gu  gabhall  a  stcach  beachd  a  chuireadh  mu 
+dhcireadh  bun  os  ceann  ulle  uglidarras  an  lagha,  Rlnn  na 
+cùirtean  sìobhalta,  a  mhaln  alrson  gu'n  robh  na  mlnlsteirean  ud 
+alr  an  cuir  a  mach  alrson  umhlachd  a  thoirt  do  reachdan  na  rìgh- 
+eachd,  a  bhreith  atharrachadh,  mar  ni  a  bha  thar  cumhachd  lagh- 
+ail  Eaglais'  sam  bith  'san  tìr  so,  co  dliiubh  saor  no  suidhlchtc. 
+
+
+11) 
+
+AgU9  air  an  aobliav  clieudna  thainig  iad  'san  eaJraiginn  gu  gi'ab- 
+
+adh  aon  saiu  bith  bho  bhuntuinn  riu  mar  a  bhi  air  am  bacadh  car 
+
+ùin,  no  air  an  cuir  as  an  dreuclid.     Na'n  robh  iad  air  an  cuir  as  an 
+
+dreuchd  airsonoilblieum  sam  bith  anaghaidh  modhahichdno  diadh- 
+
+achd,  cha  tigcadh  na  culrtean  sìobhalt'  a  chaoidh  'san  cadraiginn  'sa 
+
+chùis,  ni's  fhaide  na  fhaighneachd,  mar  a  rinn  iad  ann  an  cùisean 
+
+eile,  cà  dhiubh  a  tha  no  nach  'eil  na  ciìirtean  'nan  leithidc  'sa  tha 
+
+laghan  na  rìgheachd  so  a'  ccadachadh  gu  cuir  an  cleachdadh  a 
+
+leithìd  a  dh'ughdarras.     Na'n  robh  an  "lagh  veto"  gun  a  bhi  air 
+
+a  h-orduchadh  ;  no,  na'n  robh  i  air  a  treigsinn  an  uair  a  chuireadh 
+
+an  cèiU,  gu'n  robh  i  mi-laghail,  gus  am  faigheadh  i  aont  an  Lagh- 
+
+chumhachd  ;  no,  na'n  robh  cùirtean  na  h-Eaglaise  air  tamh  bho  a 
+
+sparradh  le  peanasan  eaghiiseil,  ann  an  dùlan  fhoUaiscach  do  na 
+
+cuirtean  lagha  shìobhalt',  cha  chhxinnear  am  feasd  mu  na  h-uilo 
+
+chiirsain  phianail  a  thachair  'an   Strathbo'gaidh.     Cha'n'eil  mi  a' 
+
+dion  nani  ministeircan  a  chuireadh  as  an  dreuchd  'an  Strathbo'g- 
+
+aidh  anns  a  chùrs  a  lean  iad  'an  aghaidh  ughdarras  na  h-Eaglaise ; 
+
+— tha  mi  fathast  a'  cumail  ris  na  beachdan  a  chuir  mi  gu  follais- 
+
+each  an  cèill  air  caochhidh  aobhairean,  anns  na  ciiirtean  Eaglaise, 
+
+air  a  phuinc  so ; — Cha  mho'  a  's  urra  dhomh   a  chiirs  a  lean    a 
+
+rahor-chuid  de'n  Ard  Sheanadli  'an  aghaidh  ughdarras  na  Stàide  a 
+
+dhion.     Ach  tha  nii  airson  sibhse  do  chumail  ann  'ur    bcachd 
+
+an  fhìrinn  shimpìidh  so,  gu'n  robh  grabadh  searmonachaidh  an 
+
+t-soisgeil,  'us  frithealaidh  na'n  òrduighean  ann  an  sgireachan,  mar 
+
+gu'n  robh  na  miuisteirean  air  an  cuir  gu  highail  as   an  dreuchd, 
+
+ann  an  Clèir  Strathbogaidh  agus  'an  àitean  eile,  air  an  aobharach- 
+
+adhle  cumail  ris  an  "lagh  veto,"  agus  le  sparradh  gu  riinaichte  a 
+
+cumhaichean,  an  deigh  dh'i  a  bhi  air   a  cuir  an  cèiU,  leis  an 
+
+ughdarras    shiobhalt'    as    airde,    neo-fhreagarrach    ri    laghan    na 
+
+dùthcha  so.     Dh'èirich  cuid  a  chùiscan  grabaidh  air    feuchainn 
+
+ministeirean,  agus  grabaidh    breithcanais  chìiirtein  Eaglaise  bho 
+
+bhi  air  an  toirt  gu  crioch,  mu'n  robh  chomdr  air  a  radh,  bho  toirt 
+
+a  steach  ministeircan  quoad  sacra,   no  ministeirean  Sgireachain 
+
+nach  robh  air  an  suidhcachadh  le  ughdarrasna  Staide,  do  chaoch- 
+
+ladh  Chleirean.      Ehuair  Cùirt  an  t-Session  a  mach,  'an  deigh 
+
+deuchainn  fhada,  gu'n  robh  suidhcachadh  chlèircin  gu  brlgheil  air 
+
+a  mhillcadh  lcis  an  atharrachadh  so ;  agus  is  coslach  gu'm  bi  so 
+
+aìr  a  dhaighneachadh  le  Tigli  nam  Moraircan.     Mur  b'e  gu'n  robh 
+
+ministearcan  quoad  sacra  a'  suidhe  ann  a'  ciiirtean,  cha  bhiodh 
+
+an  Eaglais  idir  air  bcantainn  rithe,  ann  am  feuchainn  no  toirt 
+
+breith  air  buill  no  hichd-dreuchd  na  h-Eaghaise  airson  oilbheum- 
+
+ain    spioradail    no    modhail.       Bha   na   kiachan-calla,    anns    an 
+
+d'fhuairoadh  Clòir  Anchtorardeir  buailtcach,  air  an  agairt,  cha 
+
+b'ann  airson  gu'n  do  dliiiilt  iad  ministear  a  thairgeadli  a  shuidh- 
+
+eachadh,   nach  d'fhuair  iad  a  blii   gu  pcarsanta  neo-iomchuidh 
+
+airson  oifig  na  ministrcilcaclid,  anns  an  sgìre  do'n  robh  e  air  a 
+
+thairgsc,  ach  airson  gu'n  do  dliiùlt  iad  fheuchainn  idir  air  uidh- 
+
+eamachaidhean.       Na'n  robh  iad  air  fheuchaiim  agus  air  a  dhiult- 
+
+adh  raar  a  bhi,  'nam  breith-san,  na  mhinistear  ain-diadhaidh  no 
+
+mearachdach,  no  mi-flireagarrach  airson   oifig  ministeir  ann  an 
+
+
+11 
+
+Aucliterardeir,  cba  bhiodh  luachan-calla  a  riamh  air  an  agairt.. 
+Na'n  robh  an  Eaglais  air  cuir  air  cul  na'n  caochladh  ridghailtean 
+a  bha  air  an  deanamh  Ic  a  h-ughdarras  fcin  bho  chian  deich 
+bliadhna,  agus  rinn  na  cuirtean  shìobhalt,  le  ughdarras  Parlamaid 
+Bhreatuinn,  a  chuir  an  ceill  a  bhi  neo-aoutachailri  reachdannarigh- 
+eachd  so, — cha  bheanar  idir  ri  h-ughdarras  ann  an  dearbhadh 
+uidheamachaidhean  'us  iomchuidheachd  mhinisteirean  airson  a 
+caochladh  sgìreachan,  ann  an  cuir  luchd-giùlan-oifig  mhi-mhodh- 
+ail  'us  mhi-dhiadhaidh  as  an  dreuchdan,  uo  ann  an  tilgeadh  buiU 
+ain-diadhaidh  a  mach  as  a  comuinn,  Anns  na  cuisean  so  uile 
+mealaidh  si  an  t-aon  ughdarras  spioradail'us  neo-cisimcileach,  agus 
+an  t-aon  saorsa  bho  bhuntuinn  ri  le  uglidarras  shiobhalta,  a 
+sheilbhich  i  mar  shochair,  gun  dragh,  a  riamh  bho  'n  uair  a 
+thainig  i  a  macli  a  teine  a  gheur-Ieanmhuinn,  gus  an  d'eirich  na 
+co'-stri'ean  mhi-shona  so  :  air  do'n  uile  bheantainn  ri  'n  dol-air- 
+aghaidh,  mu'n  robli  cho  mòr  dc  ghcaran  air  a  dheanamh,  a  bhi 
+gu  neo-àiclieadhail,  gun  aobhar  sam  bith  eile  acli  a  mhòr-chuid 
+de'n  Aird  Sheanadh  a.bhi  a'  cumail  ri  atharrachaidhean  àraidh  a 
+rinneadh  bho  chian  deich  bliadhna,  agus,  sin,  an  dèigh  do'n  ugh- 
+darras  a's  airde  'san  rìghcachd  a  chuir  an  cèill  gu'ra  bheil  iad-sud 
+an  aghaidh  suidheachaidh  na  dùthcha  so.  Ma  bha  an  Eaglais, 
+le  cùisean  a  thachair  bho  chian  ghoirid,  air  a  taisbeanadh  ann  an 
+suidheachadhni's  ìslena  a  chunnaic  Albainnich  a  riamh  i  a  roimhe, 
+bha  so  air  aobh'rachadh  Icis  an  t-seasamh  mhi-Bhona  ann  an  dùlan 
+do  na  cùirtean  laglia  shìobhalt',  san  robh  i  gu  brais  air  a  suidh- 
+eachadh,  agus  sin  anns  nach  h-virrainn  ncach  sam  bith,  cia  sam 
+bith  cho  urramach,  a  bhi  air  a  cheadachadh  gun  pheanas  ann  an 
+dùthaich  a  tha  air  dheagh  riaghladh.  Na'n  robh  e  air  dhòigh  eile, 
+dh'fhaodadh  cumhachd  eaglaiseil  a  thighinn  gu  bhi  air  a  suidh- 
+eachadh  'san  righeachd  so,  a  bhiodh  lan  chomasach  gu  saltradh 
+gun  bhacadh,  air  na  coraichean  a's  coisrigte  a  th'aig  sluagh  na 
+tire.  An  fheadh  nach  h-urrainn  domh  a  rèiteach  risna  beachdan 
+a  bh'agam  bho  chian  fhada  mu  mo  dlileasanas  do'n  Eaglais  agus 
+do'n  dùthaich,  gu  sgaradh  bho'n  Eaglais  Shuidhichte  Dhùth'chail 
+a  mhain  airson  i  'bhi  a  dh'easbhuidli  na  bha  i  a  dh'casbhuidh  'n 
+uair  a  thainig  mise  gu  bhi  'nam  aon  dc  a  ministeirean,  agus  a 
+bhdidich  mi  gu  solaimte  a  cumail  suas  ann  a  glaine,  tha  mi  dedn- 
+ach  gu  dheanamh  na's  urrainn  dhomh  gu  tarruing  aire  na  co'- 
+f  hlaitheachd  agus  na  Lagh-chumhachd  a  chum  na'n  leasachaidhcan 
+ud  ann  a  h-uidheamachaidhean  an  leth-muigb,  a  thà  mi  cho 
+dearbhte  'sa  bhà  mi  riamh,  a  tha  gle  chiatach,  a  chum  a  deanamh 
+ni's  eifeachdaiche,  agus  gu  deanamh  cinnteach  a  scasmhachd  ann  an 
+timean  troimh-chèile  coslach  ris  an  tlm  so.  Agus  is  cinnteach  a 
+tà  mi,  ma  bhios  sluagh  na  tire  so  aontaichte  gu'm  biodh  an  leithide 
+dh'.atharrachaidhean  a  rireadh  cuideachail  do  mhaith  an  t-shluaigh, 
+bithidh  an  guth  air  a  h-èisdeachd  le  Parlamaid  Breatuinn. 
+
+MoDERATACii — Clia'n  'eil  mi  reidh  ribh  a  thaobh  iomadh  de  na 
+tomhasain  ath-Ieasaichidh  airson  an  do  thagair  sibh,  agus  iad-sin 
+a  tha  fhios  agara  a  tha  sibhse  a'  meas  gle  iomchuidh,  air  dhomh 
+a  bhi   sàsuichte  gu'm  bheil  laghan  na  h-Eaglais',  mar  a  ta  iad  an 
+
+
+12 
+
+tras,  agus  gu  lan  clioadaichtc  lcis  au  Staiil,  gu  leoir,  iia'm  frith- 
+ealar  iad  lc  Clcircan  naomh  agus  cudmhor,  gu  freagairt  uile 
+chriochan  Eaglais  fhaicsinneich,  Ach  ged  nach  'eil  mi  dheth 
+'ur  harail-sa  air  na  puiucean  so,  tha  mi  cinntcacli  gu'n  ccadaich 
+sibh  gu  toileach  gu'm  Ijheil  mi  a'  cumail  na'm  bcachdain  so  cho 
+coiuseasacli,  agus  lc  iaiTtas  cho  trcibhdhireach  airson  glòir  Dhè 
+agas  teamadh  mo  cho'-phcacaich  neo-bhasmhor,  'sa  tha  fhios 
+agam  gu'm  bheil  sibhsc  a'  cumail  a  chaocldadli  bheachdau,  air  na 
+puincean  ud,  a  tha,  an  deigh  na  h-uile,  a  mhain  na'n  cuiscan  a 
+bhuineas  do  earrainncan  an  leth-muigh  do  ordugh  Eaglais. 
+
+MiiMSTEAR — Air  cho  seasmhach  'sa  tha  mise  'cumail  mo 
+bheachdan  fein  air  na  puinccan  so,  tha  mi  gu  saor  ag  aideachadh 
+gu'n  d'ràinig  daoine  a  tha  cheart  cho  coinseasach  'sa  tha  mise  air 
+
+v.uaochh\dh  cho'-dhunaidhean.  Eadar  daoine  diadhaidh  agus 
+daoine  mi-dliiadhaidh,  ged  'san  leitli-muigh  a  bhuineas  iad  do'n 
+aon  phàirtidh,  tha'u  diubhras  cho  farsuing  'sa  tlia  eadar  solus 
+agus  dorchadas ;  ach  eadar  daoine  diadhaidh  a  tha  'cumail  barail- 
+ean  a  tha  'n  aghaidh  a  cheile,  a  thaobh  an  doigh  a's  fearr  airson 
+cuir-air-adhart  rìgheachd  Chriosd,  tha'n  diùbhras  na  leithid  's  nach 
+bu  chòir  d'i  am  feasd  scirbhisich  an  aon  Mhaighstir  beannaichte  a 
+dhealachadh.  'Nuair  a  ni  daoine  'n  àird  an  inntinuean  gu  di- 
+chuimhneachadli  pcacaidheachd  a  hnthid  a  dhol-air-aghaidh,  is 
+furasda  ainmcan  cruaidh  a  thoirt  do'n  leithide  'sa  tha  diubhraig- 
+cadh  uatha  anu  an  cuisean  riaghlaidh  Eaglaise,  agus  a  thoirt  air 
+sluagh  aineolach  a  chrcidsinn,  gu'm  bheil  au  leithidc  sin  uile 
+na'n  naimhdean  do  ionracas.  Ach  iadsan  a  tha  air  an  treo'rach- 
+adh  gu  cuir  an  cleachdadh,  agus  gu  bhi  measail  air  a  cho'-stri  so, 
+dheanadh  iad  gu  maith  a  smuaineachadh,  ma  tha  aig  buill  Eag- 
+lais'  na  h-Alba'  còir  air  labhairt  'san  doigh  so  umpa-san  a  tha 
+na'm  buill  de'n  aou  Eaglais  riu-fein,  agus  sin  a  mhain  airson  gu'm 
+blicil  iad  a'  diubhraigeadh  ann  am  mincacliadh  au  aon  aideach- 
+adh,  agus  an  aon  riaghailtean,  rìs  am  bheil  iad  uilc  'g  aideachadh 
+a  bhi  a'  leantainn,  cha  bhiodh  ann  a  leithid  de  nì  a's  aonachd  'am 
+measg  na'n  Eaglaisean  riiuoTESTANTACii,  a'  diubhraigeadh  'san 
+leth-muigh,  mar  a  ta  iad,  nioran  ni's  farsuing  bho  aou  cach  a 
+chcile  ;  ach  iraridh  an  t-ioralaiu  a  blii  air  am  faicinn,  ann  an  ùin 
+ath-ghcarr,  air  am  fdlcadh  anu  au  tur  mhi-riaghailt,  far  an  robh 
+brisidhean-stcach  naimhdean  chumant'  an  uilc  dhiadhachd  air  au 
+toirt  fainear,  'am  meadhon  na'm  mallachaidhean  fiadhaich  agus 
+searbh  a  thairncanaich  iad  'an  aghaidh  cach  a  cheile.  Tha  na 
+diubhrasan  a  tha  cadar  Eaglais  na  h-AIba',  agus  na  caochladh 
+roinncan  de  Clniosduidhcan  a  tha  a'  ini-chordadh  ri  a  co'-chom- 
+uinn,  moran  ni's  mo  na  na  diulihnisan  ud  a  tha  a'  roinn  a  buiU 
+fein  blio  aon  cach  a  cheile.  Agus  an  uair  a  bheirear  gu  ceart 
+fainear  e,  tha  cho  mo'r  ri  dhcarbluidh,  air  gach  taobli,  'sa  thrco'r- 
+aiclieadh  daoinc  smuaintcachail,  au  fhcadh  a  chumas  iad  ara  bar- 
+ailean  fein  gu  seasmhuch,  gu  snicadh  an  ccud  a's  làna  do  bhar- 
+ailcan  mhuinntir  cilc.  Chathaich  a  ]>hairtidh  Miioderatacii, 
+gu'm  bheil  an  lagh,  niar  a  tha  i  an  tràs'  air  a  clcachdadh,  gu 
+leo'ir  gu  dcanamh  miuistrealachd  chomasacli  cinntcach  do  sgir- 
+
+
+]3 
+
+caclian  Alba',  clio  fada  's  a's  urrainQ  laglian  dhuine  a  dlicanarali. 
+Dh'fhaodadh  nach  bi  iomadh  togaiieach  gu  so  a  dhcaspoireachd, 
+cia  air  hith  cho  dèigheil  'sa  tha  iad  gu  faicinn  a  chaochladh 
+shuidheachadh  air  a  thoirt  a  steach,  na'n  deanadh  na  Cùirtean 
+Eaglais'  a  rireadh  an  dleasanas.  Fo'u  lagh  a  ta  nis  ann,  nach  'eil 
+ann  an  seadh  sam  bith  air  a  briscadh  leis  na  cùirtean  shiobhalts, 
+cha'n  urrar  cead  searmonachaidh  a  thoirt  do  fhear  sam  bith,  nnlr 
+eil  an  Eaglais  làn  thoilichte  Ic  'uidheamachaidhean  airson  na  mi- 
+nistreileachd  naomh.  Agus  cha'n  urrainn  fear  sam  bith  a  bhi  air 
+a  shuidheachadh  na  mhinistear  sgìre,  ma  chuireas  an  Eaglais  an 
+cèill  gu'in  bheil  o  gupearsonta  neo-f  hrcagarrach  airson  coi'lionadh 
+dleasanais  a  leithid  sin  a  dhreuchd ;  agus  tha  na  buaidhean  air  am 
+bheil  còir  aig  na  cùirtean  Eaglais  air  a  bhi  toilichte,  air  an  aid- 
+eachadh  le  lagh  shoiUeir  na  righeachd  so,  mar  a  bhi  an  lcIJ  " 
+sa  bhuineas  do  'theagasg,  a  chliu,  agus  fhoghlum.  Ma  'se,  ii. 
+deigh  fheuchainn,  gu'm  faighear  leo  c  neo-fhallain  no  saobh- 
+chreideamhach  ann  an  teagasg,  no  mi-mhodhail,  saoghaltach,  no 
+mi-dhiadhaidh  'na  chliù,  no  neo-iomchuidh  gu  teagasg  pobuU 
+an  àite  flialaimh,  airson  ilor  uircasbhuidh  sam  bith,  faodaidh  a 
+chlèir  diùltadh  a  shuidheachadh,  agus  cha  bhean  aon  sam  bith  riu 
+airson  sin,  mur  bean  na  cùirtean  Eaglais  a's  àirde  riu.  'Se  'n 
+talach  a's  truimc  a  tha  an  aghaidh  a  leithid  so  de  riaghailt,  nach 
+'eil  e  'g  ullachadh  leigheas  'n  uair  a  tha  na  cùirtean  Eaglais  mi- 
+chreideasach  do'n  earbsa ;  ach,  ann  a  leithid  sin  do  chi\is,  a'  fhg- 
+ail  sgireachan  fosgailtc  do  chuir-'steach  gun  chuireadh  ministeir- 
+ean  neo-fhrcagarrach  airson  an  dreuchd.  Ach  gu  cinnteach  'sc'n 
+doigh  a  tliairg  Co'-chruinncachadh  an  luchd-teichidh  gu  so  a 
+leigheas,  aon  de  na  doighean  a's  mi-fhreagan-aichc  a's  urra  bhith 
+— gun  e  a  bhi  ni's  mò  no  ni's  lugha  na  gu'm  bi  na  cùirtean  Eag- 
+laise  air  an  cuii-  an  seilbh  air  cumhachd  mu  nacli  do  bhi-uadairich 
+iad  a  riamh  gus  a  nis,  blio  'n  uair  a  bha  an  riaghladh  Phresbi- 
+TERiANACH  air  a  shuidheachadh  aig  àm  an  Atharrachaidh:  *  curah- 
+achd  gu  deanamh  ann  an  cùiscan  spioradail  an  ni  a  thoilicheas  iad 
+fein,  cia  air  bith  cho  mòr  'sa  bhios  sin  an  aghaidh  reachdain  na 
+righeachd.  Bhiodh  so  eadhon  dearbh  olc  an  t-seann  riaghlaidh 
+MHODERATAicn,  ann  an  cumadh  mòran  ni's  miosa ;  agus  faod- 
+aidh  e  bhi,  an  deigh  na  h-ui!e,  gur  c  sin  an  reuson  airson  am 
+bheil  e  cho  dian  air  a  chumail  suas  le  cuid,  nach  robh  a  riamh 
+aithnichtc  mar  luchd-tagair  air  Icth  eudmhor  airson  co'raich- 
+ean  an  t-sluaigh.  Na'n  robh  a  bheachd  so  gu  làn  air  a  h-aid- 
+eachadh,  bhiodh  na  ciiirtean  Eaglaise  comasach  gu  saltradh 
+còraichean  an  t-shluaigh  fo  an  casain,  a  cheart  cho  èifeachdach 
+'sa  chuir  iad  a  riamh  'an  aghaidh  còraichean  nam  patroinean  : 
+agus  cha  b'  urra  laghan  na  rìglieachd  dion  sam  bith  a  thoirt 
+dhoibh.  Cha  'n  lurar  gu  ro  dhomhain  a  chuimhneachadh,  'àm 
+raeadhon  na'n  iomadh  chunntaisean  docharach  a  tha  'nis  a  muigh 
+air  gach  taobh,  nach  b'c  'n  ùrd  aobhar  airson  an  robh  cho  liuglia 
+de  mhinistcirean  neo-fhenmail  air  an  suidhcachadh  anu  an  Sgìr- 
+eachan,  nach  robh  air  a  chcadachadh  do'n  phobuU  an  diùltadh 
+
+*  RcvohUion. 
+
+
+14 
+
+f;un  icuson  fhrcagarracli  a  thoirt,  acli  nach  rohh  iadsan  a  thug 
+breith  air  na  reusoinean  ud  cùraniach  gu  leòir  mu  chòraichean  na 
+fìor  flhiadhachd  ann  an  coi'Iionadh  na  dleasanais  sholairate  so. 
+
+Fear-teiciiidii — Ach  nach  'eil  e  cinnteach,  mur  sgar  iad-san 
+aig  am  hheil  deadli  run  do  chòraichean  an  t-shluaigh,  bho  'n  Eag- 
+lais  Dhùth'chail  gu'm  faic  i  guh-ath-ghearr  innleachd-riaghlaidh  nam 
+JIoDERATAicu  air  a  h-aisig,  maiUe  ris  an  uile  mharbhalachd  bu 
+chhù  dh'i  bho  chian  ceud  bhadhna  ?  Agus  an  uair  a  dh'fhàgas 
+dlù  air  na  h-uile  mhinistcirean  dìleas  an  Eaglais,  mar  a  thuirt  iad 
+a  iiì  iad,  cò  a  dh'fhanas  ann  a  comuinn,  'nuair  nach  bi  i  dad  ni's 
+fearr  na  tòrr  marbh  ?  Nach  b'fhearr  a  bhi  far  am  blieil  a  mhùr- 
+chuid  de  na  phobull  a's  diadhaidh  ?  'Siad  so,  tha  fhios  agam,  na 
+reusoinean  a  chuir  impidh  air  an  àireamh  a's  mò  dliiubh-san  a 
+tha  mu'n  cuairt  do'n  Eaglais  Shuidhichte  fhagaiL  Ach  fathast, 
+ma  'se  's  nach  dean  am  ministeir  fo  theagasg  am  bheil  mi  a' 
+suidhe,  an  Eaglais  fliàgail,  imridh  mi  aideachadh  nach  foigh  mi 
+e  air  chor  sam  bith  soilleir  gu'ra  bu  chòir  dhomh  ministrealachd 
+fo'n  d'fhuair  mi  cho  mòr  de  mhaith  fhàgail,  agus  sin  a  dhol  gun 
+fhios  agam  c'aite.  Na'm  faighinn  sin  leis  an  d'fhuair  m'anam  a 
+rireadh  maith,  a  chum  cuidcachadh,  ciod  air  bith  cho  beag,  gu 
+cuir  air  adhart  nan  cùisean  a  tha  mi  'cluinntinn  gu  h-cudmhor 
+air  an  earalacliadh  mu'n  cuairt,  tha  mi  a'faireachduinn  mar  gu'm 
+bithinn  a'  dol  gu  cuir  air  adhart  aobhar  pàirtidh  air  cosd  mo 
+bhuannachdain  shiorruidh  fèin.  Tha  na  chuala  mi  a  nis,  a'  cuir 
+àrd  phuinc  na  co'-strì  so  ann  an  solus  a  tha  glè  mhi-choslach  ris 
+sin  anns  an  robli  mi  gus  a  so  air  mo  threòrachdadh  gu  a 
+bheachdachadh. 
+
+MiNisTEAR — 'Nuair  a  labhras  daoine  mu'n  eagal  bho  uachd- 
+ranachd  na'm  BIoderataicii,  mur  'eil  iad  a  ciallachadh  leis  so 
+ach  gu'm  bhcil  eagal  orra  gu'n  tcid  an  cumhachd  a  tha  iad  an  tràs'  a' 
+meaituinn  a  seachad  air  falbh  bho'm  pàirtidh  fein,  is  cùram  e  so 
+a  dheanadh  iad  gu  maith  fhuadach  bho  'n  inntinnean  cho  luath 
+'sa  's  urra  dlioibh.  Tha  ainmean  luchd-aimhreit  gu  minig  a' 
+mairsinn  mar  a  tha  iad,  an  fhcadh  'sa  ta  an  cuspairean  gu  tujc  air 
+an  caochladh.  'S  iad  firinnean  a  mlunn  a  tha  'mairsinn  gun 
+chaochladh.  Bha  glcachd  airson  buaidh  do  phairtidhcan  a  cheart 
+cho  cronail  do  dhiadhachd  bhcothail  'san  Eaglais,  'sa  bha  'n 
+aobhar  cheudna  do  fhior  shoirbheachadh  na  Staidc.  Ach  ma  'se  an 
+ni  bho  'm  bheil  cagal  orra  gu'm  buadhaich  ain-diadhachd,  fo  ainm 
+MoDERATACiiD,  tha  aig  cuirtean  na  h-Eaglaise,  an  deigh  na  h-uile 
+a  thachair,  mcadhonan  <;ho  eifcachdach  'sa  's  urrrainn  daoine  a 
+sheilbheacliadh  airson  so  a  bhacadh,  ma  ni  iad  an  cleachdadh  gu 
+ciallach  agus  gu  seasmhach.  Ma  thagaireas  duinc  sam  bith  gur 
+iad  caglaisean  nco-chcangailte  ris  an  Stàid  aig  am  bheil  curahachd 
+ni's  àirde  airf^on  dion  glaine  tcagaisg  no  oilein,  sealladh  e,  airson 
+làn  thosd  a  chuir  nir  a  Icithid  sin  dc  bharail,  ri  cor  na'n  eaglaiscan 
+PiiRESiìiTERiANAicii  anu  an  Sasuinn,  gus  bho  chian  glè  ghoirid : 
+far  an  d'fhàs,  rc  ùin  fbada,  iarmad  na'n  dearbh  dhaoine  a  bha, 
+le  riaghladh  mcarachdach,  air  an  tilgeadh  a  mach  bho'n  Eaglais 
+Shuidliichtc  airson  rai-chòrdadh,  cho  mòr  air  an  taoisncadh  le  So- 
+
+
+15 
+
+CINIANACHD,  a's  gu'ii  robli  Presbitkrianach  gu  cumanta  air  a 
+thuigsinn  ann  an  Sasuinn  gu  ciallachadh  aon  a  thoiblieumaich 
+Diadhachd  Chriosd.  Ged  dh'fhagadh  na  h-uile  mhinisteireau 
+soisgeulach  ann  an  Alba  an  Eaglais  Dhìith'chail  fo  bheachd  cuir 
+teagasgan  glan  an  t-soisgeil  ni's  cifeachdaichc  a  dh'ionnsuidh  na'n 
+ginealaichean  a  thig  'nan  deighe,  gheibheadh  faireachduinn 
+shluaigh  na  dùthcha  so  a  mach  gu  h-ath-ghearr,  gu'm  bheil  aig 
+Eaglais  a  tha  aìr  a  cumail  suas  le  co'-chuideachaidhean  thoileil  a 
+mhàin,  raeadhonan  ni's  teirce  gu  dion  no  gu  leudachadh  aidmheil 
+a  chreidimh  Chriosduidh  na  a  tha  aig  an  Eaglais  sin  a  threig  iad 
+cho  ro  bhrais.  Cha'n  'eil  e  fior,  gidheadh,  gu'n  do  rìinaich  a 
+mhòr-chuid  de  mhinisteìrcan  dUeas  iia  h-Alba'  an  Eaglais  Shuidh- 
+ichte  'threigsinn,  ged  a  dh'fhaodas  gur  e  so  a  chùis  ann  an  cuid  a 
+dh'  eanainnean  de'n  dùthaich.  Agus,  na'n  robh  e  mar  sin, 
+faodaidh  eachdraidh  mu  bhàs  losiah  maith,  a  bhi  na  rabhaidh  do 
+na  h-uile  a  leanas  eadhon  daoine  maith,  ni's  fhaide  na  'tha  an 
+ceuman  air  an  seòladh  le  facal  Dhè.  Chaidh  an  Rìgh  coisrigte  so 
+aig  ludah  gu  brais  'us  gu  neo-fheumail  a  choinneachadh  Necho, 
+rìgh  na  h-Eiphit,  ann  an  cogadh,  air  chor's  gu'n  d'aobharaich  e 
+'bhhs  fein  agus  bas  iomadh  a  lean  e,  agus  gu'n  d'thug  e  iomadh 
+truaighean  air  a  dhiithaich.  Do  dhuine  dheth  na  bhrcithneach- 
+adh  a's  lugha,  iraridh  e  taisbeanadh  na  thairgse  neo-chumant',  an 
+Eaglais  f  Ìiagail  airson  cuid  a  dh'aobhairean  cràidh ;  agus  so 
+uile  'chum  ceangal  ri  Eaglais  nuadh,  aig  nach  'eil  aon  air  bith  de 
+a  riaghailtean  fathast  air  a  dheilbh,  agus  anns  am  faod,  airson  ni 
+'sam  bith  a's  fios  do  neach,  aobhairean  cràidh  mòran  ni's  cuideam- 
+aich  a  bhi.  A  bhi  os  ceann  uachdranachd  na  lagha,  cha'n  urrainn 
+Eaglais  sam  bith,  'san  dùthaich  so  a  bhi.  Ma  chumas  Eaglais 
+seilbh  de  sheòrs'  sam  bith  co  dhiìibh  a  bhios  e  ann  an  togalaich- 
+ean  no  'an  tiodhlaicean,  air  cho  beag  a  luach,  èignichidh  an  lagh 
+iad  gu  coi'Iionadh  na'n  curahaichean  fo  'n  cum  siad  iad.  Agus  ma 
+sheilbhichear  iad  gun  a  bhi  fo  chumhaichean  ;  a  reisd  an  dearbh 
+bhliadhna  an  deigh  do'n  seilbheadairean  abhi  marbh,  faodaidh  iad 
+a  bhi  air  am  fiaradh  gu  cviisean  shaobh-chrcidimh  no  as-chreidimh. 
+Cha'n  urra  dhomh  impidh  a  chuir  orni  fèin  gu  fagail  Eaglais  na 
+h-Alba  :  no  gu  deanamh  ni  sam  bith  gu  lagachadh  gradh  an 
+t-sluaigh  dh'i,  air  a  h-uisgeachadh,  mar  a  bha  i,  le  fuil  ar  n-ath- 
+raichean,  a  dh'aindheoin  na'n  uile  mhaslaidhean  a  shireadh  gu'n 
+tilgeadh  oirre ;  agus  ann  an  so,  cha'n  'eil  mi  ach  aig  imeachd  ann 
+an  ceuman  na'n  soluis  bu  mhò  a  mheal  an  Eaglais  so  a  riamh. 
+Bha  'n  sgaradh,  a  thachair  bho  chian  ni's  inò  na  ceud  bliadhaa, 
+air  aobhrachadh  le  argumaidean  coslach  ris  na  tha  an  tràs'  air  an 
+sparradh,  cha  b'ann  gu  ceangal  ri  eaglaisean  a  bha  a  cheana  deal- 
+aiclìto,  ach  gu  toirt  a  mach  dealachadh  ùr,  mar  nach  d'robh  na 
+h-Eaglaisean  Phrotestantacii  air  an  cuir  gu  leoir  troimh  chèile 
+mar  tha.  Ged  bha  e  air  a  thoirt  mu'n  cualrt  le  an  leithide  dhaoine, 
+agus  bho  aobhairean  coinseasach,  cha  robh  aig  a  chuid  mhòr  de 
+jnhinisteiraan  dileas  na  h  Alba'  meas  air  a  chùrs  a  leanadh  ann 
+an  cumadh  an  Sgaradh.  Agus,  gun  chiallachadh  neo-spèis  sam 
+bith  do  na  beò,  c'àite  am  faigh  sibh  aig  an  am  so  daoine  coslach  ri 
+
+
+iaìiiailli  ile  na  iii;urbh  uinmeil  unamacli,  a  dium  blio  chian  ceutl 
+hliadlina,  ri  Eaglaise  an  athraichcan  ?  Dh'fliaotlainn  a  luaidh, 
+j)r.  lain  Erscine,  Mr.  UiUison,  Mr.  Porteus,  3Ir.  Seumas  Caldev, 
+^lr.  Murcha  Mac-Choinnich,  agus  iomadh  eile ;  agus,  aim  an 
+tìmean  bho  cliian  glioirid,  Dr.  Aindrea  Tomson,  Sir  Eanruig 
+MoncrieiF,  Mr.  Tcarlach  Cakler,  Dr.  Friseil,  Mr.  Lachlann  Mac- 
+Clioinuich,  agus  eeudau  eile,  luuinntir 'gam  bheil  an  cumhneachan 
+gu  h-ùvail  air  chuimhne  'nan  dùthaich.  Anns  na  Seapailban 
+Ease,  mus  d'  robh  iad  air  au  cuir  ann  an  suidheachadh  eaglaisean 
+s<rire  (IUOAJ)  sacra,  a  dh'aobhairich  cho  mòr  de  cho'-strì,  shaoth- 
+raicli,  air  lcth  fcum;iil,  Dr.  Love,  Dr.  Bàine,  Dr.  Gordon,  Mr. 
+Grea,  Dr.  lones,  agus  iomadh  eile,  a  sheilbhicli  ainm  a  's  àirde 
+ann  an  Eaglais  Chriosd  na  sheilbhich  aon  air  bith  de  na  thainig 
+'nan  deighe,  le  uile  bhuannachd  na'n  uile  uidhcaraachaidhean  ùr, 
+a  smuainich  cuìd,  a  mheudaichcadh  am  feumalachd.  Leis  nà 
+daoinc  so,  chord  mi  gu  mairsinn  anu  an  Eaglais  anns  an  robh 
+mòran  a  dh'iarr  mi  a  bhi  air  an  gluasad,  agus  tha  mi  dhe'n  inn- 
+tinn  cheudna  fathast.  Na  tha  mi  a'  mcas  mar  ath-Icasachaidhean 
+feumail  ann  a  h-uidhcamachaidhean  an  leth-muigh,  mairidh  mi 
+ri  seòladh  airo  mo  luchd-duthcha  Ii-uca,  ann  an  dochas,  gu'n  tig, 
+ann  an  àm  dligheach,  au  Lagh-chumhachd  'san  eadraiginn  gu'n 
+deònachadh.  Agus,  sin  a's  urrainn  Dia  a  mhain  a  dheanamh, 
+eadhon,  au  fhior  dhiadhachd  a  dhion,  ni  a  dh'fhaodas  seargadh  fo 
+na  h-uidheamachaidhean  a's  iomlaine  an  leth-muigh,  ni  mi  rao 
+dhìchioll  gu  spanadh  orm-fèin  agus  feodhainn  eile,  gu  sireadh,  le 
+ath-chuinich  aig  a  chaithir,  agus  le  imeachd  iriosal  maille  ris. 
+Agus  iadsan  a  dh'fhaodas  a  bhi  air  an  earlachadh  gu  trèigeadh 
+ministreileachd  nam  muinntir,  a  tha  'g  imeachd  mar  so,  dheanadh 
+iad  gu  maith  au  aire  a  thoirt  do  na  chunntas  a  bhcir  sinn  nile 
+Dha-san,  a  tha,  guu  spèis  do  na  h-inbhean  siubhlach,  neo-sheas- 
+rahach,  a  tha  air  an  aobhrachadh  le  boil'  no  claon-bhreith,  no 
+aineolas  dhaoine,  ag  aideachadh  a  mlihin  dk  roinn  'am  nieasg  uile 
+theacfhlaichean  na  talmhainu — iadsan  a  ta  ann  an  Criosd,  agus  a 
+tha  'g  iraeachd  auu  an  gaol,  agus  iadsan  nach  'eil  ann  an  Criosd, 
+agus  aig  nach  'eil  a  Spiorad.  'Am  measg  nan  iomadh  uilc  a 
+rinn  deispoireachd  mhi-stuaira  mu  chùisean  an  leth-muigh  de'n 
+diadhachd  a  thoirt  a  mach,  is  teirc  a  tha  ni's  uamhasaiche 
+na  iad  sin  a  dh'eirich  bho'n  tarchuis  f harsuing  a  sgaoileadh  mar 
+so  mu  nithe  brìgheil  na  bed-dhiadhachd.  Is  iomadh  a 
+dh'fhaodas  leiv-sgrios  shiorruidh  an  anaimean  a  chuir  as  leth  so, 
+nacli  h-urrainn  am  fcasd  a  bhi  air  an  teamadh,  an  fhcadh  'sa 
+bhios  iad  a  dh'easbhuidh  a  chrcidimh  sin  a  tha  ''  'g  oibreachadh 
+lc  gradh."  Agus  rinn  an  taisbcanadh  cagallach  a  rinn  an  t-aobhar 
+chcudna  gu  niinig,  air  braise  shearbh,  neo-naomhaichte,  agus 
+chorruicheil  a  chiidhe  naduirich,  fo  ainm  naomh  Chriosdaclid, 
+ni's  mò  gu  cruaidheachadh  iomadh  dhaoinc  nco-smuaintcachail 
+ann  an  cuir  cùl  ri  Dia,  na  rinn  uile  oidhirpean  naimhdean  fhol- 
+laiscach  an  t-soisgeil.  An  fheadh  'sa  ta  mi  a'  scalltuinn  le 
+uanihas  rìs  an  sgaradh  bho  Eaglais  na  h-Alba'  a  tha  tighinn  dlù, 
+mar  olc  f  hoUaiseach  lcis  nach  li-urrainn  donih  co'-aontachadh,  ged 
+
+
+17 
+
+
+a  tha  e  air  a  tliagair  le  daoine  maith,  agus  anns  nach  ceadaioh 
+mo  mhothachadh  mu  dhleasanas  do  mo  dhùthaich  agiis  do  mo 
+Dhia  dhomh  a  hhi  a'  cuideachadh,  cha'n  ann  airson  anlionmhor- 
+achd  a  dh'fhaodas  aonadh  aun — lionmhorachd  a  bhios  an  deioh 
+sin  moran  ni's  lugha  na  tha  iomadh  an  dùil— cha  mho  a  's  ann 
+airson  call'  maireanach  sam  bith  a  dh'fhaodas  mar  so  a  bhi  air  a 
+leagadh  air  dìdean  na  h-Eaglais'  shuidhichte.  Ach  'sann  a  tha 
+m'eagallan  gu  h-araidh  a  thaobh  an  cron  a  dh'fhaodas  a  bhi  air 
+aobh'rachadh  do  mhaith  chumant'  na  diadhachd,  leis  na  faireach- 
+duinean  shearbh  a  dh'fhaodas  mar  so  a  bhi  gu  farsuing  air  an  gin, 
+'am  measg  seirbhisich  an  aon  Mhaighstir,  agus  a  dI?fhaodas  gù 
+gle'  mho'r  an  oidhirpean  'an  aghaidh  meallaidhean  'us  ain-diadh- 
+achd  an  t-saoghail,  a  lughdachadh,  le  tionnda'  an  airm  an  agh- 
+aidh  cach  a  cheile.  Mur  bitheadh  a  chiìis  mar  so,  'sann  a 
+chuidicheadh  an  tomhas  meudaichte  de  dhealachadh  Chriosdail 
+gu  fior  leudachadh  Eaglais  Chriosd,  agus  dh'fhaodadh  e  buaidh 
+oirdhearc  a  bhi  aige  orra-san  an  leth-stigh  de'n  Eaglais  Shuidh- 
+ichte,  le  toirt  a  mach  tuilleadh  caithriseachd  ann  an  deanamh 
+maith  •  an  fheadh  'sa  dheanadh  teagasgan  'us  laghan  shuidhichte 
+na  h-Eaglais'  Shuidhichte,  fìUte  mar  a  ta  iad  ann  an  suidheach- 
+adh  na  rìghcachd,  drùdhadh  cumhachdach  ann  au  cumail  suas 
+aon-chumadh  teagaisg  'am  measg  an  fheodhain  a  tharruing  air  an 
+ais  uaithe.  Anns  an  t-seadh  so,  tha  mi  gu  lan  'a  creidsinn  gu'n 
+robh  agus  gu'm  bheil  an  tràs',  iarmad  dhiadhaidh  na'n  ceud- 
+Luchd-sgaraidh,  a'  cuuleachadh  gu  mor  gu  cuir  air  adhairt  diadh- 
+achd  na  tire  ;  gu  h-àraidh  bho  'nuair  a  chaidh  a  mhi-sheirc  agus 
+a  mhi-chordadh  a  chomharraich  gach  taobh  de  na  cho'-stri  sin  gu 
+mor  as  an  t-sealladh.  Ach  tha  mi  air  nio  ghaii-m  air  falbh. 
+Airson  an  àra  so,  slan  leibh  ! 
+
+
+JJEARACHDAX  A  CHLODH-BHUALAIDH. 
+Taobh-dnilleag  1  sreath  4  airson  anns  leugh  ann. 
+
+3 24  airson  MAiGf,TEAR  Jeugh  Maighsteah. 
+
+„,_  3  3  airsQn  Modertach  leugh  Moderatach, 
+
+
+,>•■« 
+
+
+m 
+
+
+# 
+
+
+^^*'^^^?^ 
+
+

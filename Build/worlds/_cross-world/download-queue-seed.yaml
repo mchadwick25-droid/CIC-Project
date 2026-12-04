@@ -35003,3 +35003,355 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt
+  - title: 'Beatha agus iompachadh Dhùghaill Bochannain, maille ra Laoidhean spioradail'
+    author: 'Dugald Buchanan'
+    translator: ''
+    year: '1844'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Dugald Buchanan''s life written by himself, with his hymns, in Gaelic, in a stereotype edition of 1844.'
+    url: https://archive.org/details/beathaagusiompac1844buch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: buchanan-dugald_beatha-agus-iompachadh-gla_edinburgh1844.txt
+  - title: 'Laoidh spioradail'
+    author: 'Dugald Buchanan'
+    translator: ''
+    year: '1773'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Dugald Buchanan''s spiritual hymns in Gaelic, in a printing of 1773.'
+    url: https://archive.org/details/laoidhspioradail1773buch
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: buchanan-dugald_laoidh-spioradail-gla_edinburgh1773.txt
+  - title: 'Dain spioradail'
+    author: 'Peter Grant'
+    translator: ''
+    year: '1820'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Peter Grant''s spiritual hymns in Gaelic, printed at Inverness in 1820.'
+    url: https://archive.org/details/dainspioradail1820gran
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: grant-peter_dain-spioradail-gla_inverness1820.txt
+  - title: 'Iomradh air obair an Spioraid ann an sluagh Dhe'
+    author: 'Eoin Domhnullach (John MacDonald, 1779-1849, per the host record)'
+    translator: ''
+    year: '1845'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic poem on the work of the Spirit by a Free Church minister, printed at Dingwall in 1845, bound with a second Gaelic work on Roman Catholicism.'
+    url: https://archive.org/details/iomradhairobairs1845macd
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: macdonald-john_iomradh-air-obair-an-spioraid-gla_dingwall1845.txt
+  - title: 'Marbhrainn, a rinneadh air diadhairibh urramach, nach maireann, agus dana spioradail eile'
+    author: 'Dr. Iain Domhnullach (John Macdonald, per the host record)'
+    translator: ''
+    year: '1858'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: Gaelic elegies on Highland ministers and spiritual poems by a Free Church minister, in the fourth thousand of 1858.'
+    url: https://archive.org/details/marbhrainnarinn02macdgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: macdonald-john_marbhrainn-gla_edinburgh1858.txt
+  - title: 'An t-uisge beo: searmoin'
+    author: 'Lachlan Mackenzie'
+    translator: ''
+    year: '1831'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic sermon preached in 1788 by Lachlan Mackenzie of Lochcarron, printed at Edinburgh in 1831.'
+    url: https://archive.org/details/tuisgebeosearmoi00mack
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mackenzie-lachlan_an-t-uisge-beo-gla_edinburgh1831.txt
+  - title: 'Criosd an t-eadarmheadhonair ''n a Righ: searmoin mu fhianuis Eaglaise Saoire na h-Alba'
+    author: 'Thomas Maclauchlan'
+    translator: ''
+    year: '1860'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic sermon on Christ as King and the Free Church''s witness, preached on 1 January 1860 by Thomas Maclauchlan.'
+    url: https://archive.org/details/criosdteadarmhea00macl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: maclauchlan-thomas_criosd-an-t-eadarmheadhonair-gla_edinburgh1860.txt
+  - title: 'Aonadh nan Eaglaisean: brigh oraid'
+    author: 'Sheriff Jameson (Andrew Jameson, Lord Ardwall, per the host record)'
+    translator: ''
+    year: '1899'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic version of Sheriff Jameson''s speech to the Free Church General Assembly of 25 May 1899 on union with the United Presbyterian Church.'
+    url: https://archive.org/details/aonadhnaneaglais00ardw
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: jameson-andrew_aonadh-nan-eaglaisean-gla_dingwall1899.txt
+  - title: 'Co''-labhairtean air na ceisdean a tha ''san am so air an gluasad anns an Eaglais na h-Alba (Co''-labhairt I, air sgaradh bho''n Eaglais Dhuthchail)'
+    author: 'Alexander Clark'
+    translator: 'Rob Domhnullach, schoolmaster in Inverness (title leaf, host lines 36-40)'
+    year: '1843'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic translation of a dialogue by Alexander Clark of Inverness on separating from the established church, dated 16 March 1843, on the eve of the Disruption.'
+    url: https://archive.org/details/colabhairteanair00clar
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: clark-alexander_co-labhairtean-air-na-ceisdean-gla_inverness1843.txt
+  - title: 'Eachdraidh aithghearr mu Eaglais na h-Alba, maille ri cunntas air dealachadh agus cur suas na h-Eaglaise Saoire'
+    author: 'Donald MacFarlane (the host record''s attribution; the title leaf names only the minister of Chilleathain)'
+    translator: ''
+    year: '1863'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A short Gaelic history of the Church of Scotland with the Disruption and the Cardross case, written from the established church''s side.'
+    url: https://archive.org/details/eachdraidhaithgh00macf
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: macfarlane-donald_eachdraidh-aithghearr-mu-eaglais-na-h-alba-gla_glasgow1863.txt
+  - title: 'An gluasad air son an Eaglais a dhealachadh o''n staid: earail do mhuinntir na h-Eaglais Shaoir anns a'' Ghaidhealtachd'
+    author: 'John Kennedy (1819-1884, per the host record)'
+    translator: ''
+    year: '1882'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic address of 1882 to the Free Church of the Highlands against the movement to separate Church and State.'
+    url: https://archive.org/details/gluasadairsoneag00kenn
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kennedy-john_gluasad-air-son-an-eaglais-gla_edinburgh1882.txt
+  - title: 'Cunntas athghearr riaghailtean Eaglais an t-Secession'
+    author: 'United Associate (Secession) Synod; the account of the union drawn from its minutes by William Kidston, D.D., clerk (host lines 649-652)'
+    translator: 'Alastair Munro and Uilleam Wood, ''teachdairean'' (title leaf, host lines 100-108)'
+    year: '1834'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic version of the United Secession Church''s short statement of rules of 1820, printed at Inverness in 1834.'
+    url: https://archive.org/details/cunntasathghearr00wood
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: munro-alexander-wood-william_cunntas-athghearr-eaglais-an-t-secession-gla_inverness1834.txt
+  - title: 'An Teachdaire Gaelach, volume 1 (May 1829 to April 1830)'
+    author: 'No editor named on the title leaf'
+    translator: ''
+    year: '1830'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: The first volume of the first Gaelic monthly periodical, with its sermons, 1829-1830.'
+    url: https://archive.org/details/teachdairegaelac03glas
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: teachdaire-gaelach_an-teachdaire-gaelach-v1-gla_glasgow1830.txt
+  - title: 'An Teachdaire Gaelach, volume 2 (May 1830 to April 1831)'
+    author: 'No editor named on the title leaf'
+    translator: ''
+    year: '1831'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: The second volume of the first Gaelic monthly periodical, with its sermons, 1830-1831.'
+    url: https://archive.org/details/teachdairegaelac04glas
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: teachdaire-gaelach_an-teachdaire-gaelach-v2-gla_glasgow1831.txt
+  - title: 'Cuairtear nan Gleann, volumes 1 to 3 (1840-1843)'
+    author: 'No editor named on the title leaves'
+    translator: ''
+    year: '1840-1843'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A Gaelic monthly of 1840 to 1843, general reading for Highlanders, from the years leading to the Disruption.'
+    url: https://archive.org/details/cuairtearnanglea00glas
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cuairtear-nan-gleann_cuairtear-nan-gleann-v1-3-gla_glasgow1840-1843.txt
+  - title: 'The Days of the Fathers in Ross-shire (second edition)'
+    author: 'Rev. John Kennedy, Dingwall'
+    translator: ''
+    year: '1861'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: John Kennedy''s portrait of the Ross-shire ministers and ''The Men'' of the Highland evangelical tradition, in English, with a memoir of the minister of Killearnan.'
+    url: https://archive.org/details/daysfathersinro00kenngoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kennedy-john_days-of-the-fathers-in-ross-shire_2nd-ed1861.txt
+  - title: 'Leabhar cheist air uachdaranachd agus oideas na h-Eaglais Cleireachail (no, Eaglais na h-Alba)'
+    author: 'Church of Scotland (the host record''s attribution; no author is named in the book)'
+    translator: ''
+    year: '1843'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: A catechism on the government and discipline of the Presbyterian Church in Gaelic, printed at Glasgow in 1843, the year of the Disruption.'
+    url: https://archive.org/details/leabharcheistair1843chur
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: leabhar-cheist_air-uachdaranachd-gla_macvean1843.txt
+  - title: 'Act, Declaration and Testimony for the Doctrine, Worship, Discipline and Government of the Church of Scotland (the Associate Presbytery, with the accession of Ralph Erskine and Thomas Mair)'
+    author: 'The Associate Presbytery'
+    translator: ''
+    year: '1751'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Secession''s founding testimony, passed at Perth in 1736, in the Associate Presbytery''s own words.'
+    url: https://archive.org/details/actdeclarationte00ersk
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: associate-presbytery_act-declaration-and-testimony_1751.txt
+  - title: 'Testimony of the United Associate Synod of the Secession Church, Historical and Doctrinal (second edition)'
+    author: 'United Associate Synod of the Secession Church'
+    translator: ''
+    year: '1828'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the united Secession''s own account of its rise and its doctrine, adopted by Synod in 1827.'
+    url: https://archive.org/details/testimonyofunite00unit
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: united-associate-synod_testimony_lothian1828.txt
+  - title: 'History of the Secession Church, vol. I'
+    author: 'John McKerrow'
+    translator: ''
+    year: '1839'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: a Secession minister''s history of the Secession from its beginning (1733) to the Antiburgher breach, written from the church''s records.'
+    url: https://archive.org/details/historyofsecessi01mcke
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mckerrow-john_history-of-the-secession-church-v1_oliphant1839.txt
+  - title: 'History of the Secession Church, vol. II'
+    author: 'John McKerrow'
+    translator: ''
+    year: '1839'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Secession''s history from the Burgher and Antiburgher synods through the union and the voluntary church controversy.'
+    url: https://archive.org/details/historyofsecessi02mcke
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: mckerrow-john_history-of-the-secession-church-v2_oliphant1839.txt
+  - title: 'The History of the Rise, Progress, and Principles of the Relief Church'
+    author: 'Gavin Struthers'
+    translator: ''
+    year: '1843'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the Relief Church''s own history, by a Relief minister, from Gillespie''s deposition (chapter VI) to the Campbelton case (chapter XXVII).'
+    url: https://archive.org/details/historyofrisepro00stru
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: struthers-gavin_history-of-the-relief-church_fullarton1843.txt
+  - title: 'Proceedings of the Synod of the United Presbyterian Church, vol. IV, 1870-73'
+    author: 'United Presbyterian Church (Scotland), Synod'
+    translator: ''
+    year: '1874'
+    world: 'no entry yet (S-02, held ahead of its entry)'
+    why: 'S-02: the United Presbyterian Synod''s own annual minutes for 1870 to 1873, the church that joined the Secession and the Relief.'
+    url: https://archive.org/details/proceedingssyno00scogoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: united-presbyterian-church_proceedings-of-the-synod-v4-1870-73_dunn-wright1874.txt
+  - title: 'Life and Correspondence of the Right Reverend Samuel Seabury, D.D., first Bishop of Connecticut (second edition)'
+    author: 'E. Edwards Beardsley'
+    translator: ''
+    year: '1881'
+    world: 'no entry yet (S-30, held ahead of its entry)'
+    why: 'S-30: an American Episcopal life of Seabury printing the Concordate signed with the Scottish bishops at Aberdeen in 1784.'
+    url: https://archive.org/details/lifecorresponden00bear
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt
+  - title: 'The Annotated Scottish Communion Office'
+    author: 'John Dowden'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-30, held ahead of its entry)'
+    why: 'S-30: a Scottish Episcopal study of the Communion Office of 1764 with Seabury''s consecration at Aberdeen in 1784 and the Concordate''s Article V.'
+    url: https://archive.org/details/annotatedscottis00dowd
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: dowden_annotated-scottish-communion-office_grant1884.txt
+  - title: 'An Ecclesiastical History of Scotland, vol. II (letters XXXI to LX)'
+    author: 'John Skinner'
+    translator: ''
+    year: '1788'
+    world: 'no entry yet (S-30, held ahead of its entry)'
+    why: 'S-30: a Scottish Episcopal presbyter''s history of 1788 whose last letter tells the consecration of Seabury by the Scotch bishops.'
+    url: https://archive.org/details/anecclesiastica03skingoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: skinner_ecclesiastical-history-of-scotland-v2_evans1788.txt
+  - title: 'The Nonjurors: their lives, principles, and writings'
+    author: 'J. H. Overton'
+    translator: ''
+    year: '1902'
+    world: 'no entry yet (S-30, held ahead of its entry)'
+    why: 'S-30: an Anglican historian''s study of the nonjurors, with a chapter on the nonjurors in Scotland and the passage naming Seabury.'
+    url: https://archive.org/details/a601285100overuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: overton_the-nonjurors_smith-elder1902.txt
+  - title: 'The History of the Sufferings of the Church of Scotland from the Restoration to the Revolution, vol. I'
+    author: 'Robert Wodrow (ed. Robert Burns)'
+    translator: ''
+    year: '1828'
+    world: 'no entry yet (S-70, held ahead of its entry)'
+    why: 'S-70: the Covenanters'' history in the Eastwood minister''s own pages, 1660 to 1666, with the memoir and letters; S-02 carries it from 1650 on.'
+    url: https://archive.org/details/historyofsufferi01wodr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wodrow_history-of-the-sufferings-of-the-church-of-scotland-v1_burns1828.txt
+  - title: 'The History of the Sufferings of the Church of Scotland from the Restoration to the Revolution, vol. II'
+    author: 'Robert Wodrow (ed. Robert Burns)'
+    translator: ''
+    year: '1830'
+    world: 'no entry yet (S-70, held ahead of its entry)'
+    why: 'S-70: the Covenanters'' history in the Eastwood minister''s own pages, the Pentland rising of 1666 to the Highland host of 1678.'
+    url: https://archive.org/details/historyofsufferi02wodr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wodrow_history-of-the-sufferings-of-the-church-of-scotland-v2_burns1830.txt
+  - title: 'The History of the Sufferings of the Church of Scotland from the Restoration to the Revolution, vol. IV'
+    author: 'Robert Wodrow (ed. Robert Burns)'
+    translator: ''
+    year: '1830'
+    world: 'no entry yet (S-70, held ahead of its entry)'
+    why: 'S-70: the Covenanters'' history in the Eastwood minister''s own pages, 1684 to the Revolution of 1688, with the index to all four volumes.'
+    url: https://archive.org/details/historyofsufferi04wodr_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wodrow_history-of-the-sufferings-of-the-church-of-scotland-v4_burns1830.txt
+  - title: 'A Cloud of Witnesses, for the Royal Prerogatives of Jesus Christ (first edition)'
+    author: '[anonymous collection]'
+    translator: ''
+    year: '1714'
+    world: 'no entry yet (S-70, held ahead of its entry)'
+    why: 'S-70: the Covenanters'' last speeches and testimonies in their own words, with the Queensferry Paper and the Torwood excommunication in the Appendix.'
+    url: https://archive.org/details/cloudofwitnesses00edin
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: cloud-of-witnesses_royal-prerogatives-of-jesus-christ_1714.txt
+  - title: 'A Hind Let Loose (the Glasgow edition of 1797, as transcribed by Project Gutenberg)'
+    author: 'Alexander Shields'
+    translator: ''
+    year: '1797'
+    world: 'no entry yet (S-70, held ahead of its entry)'
+    why: 'S-70: the Covenanters'' own historical and polemical statement of their testimony, in a text that carries the 1797 title page.'
+    url: https://archive.org/details/ahindletlooseora37137gut
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 3, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: shields-alexander_hind-let-loose_glasgow1797-gutenberg.txt
