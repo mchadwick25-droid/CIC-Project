@@ -1,0 +1,12 @@
+source_file: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt
+assignments:
+- work: Erasmus, letters 594-992 (1517-1519)
+  author: erasmus
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's own letters of 1517-1519 in Latin, in Allen's edition. Primary original-language voice,
+    OCR fair. Held for S-59.
+  language: lat

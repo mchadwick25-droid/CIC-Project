@@ -1,0 +1,12 @@
+source_file: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt
+assignments:
+- work: Vittoria Colonna, Carteggio
+  author: colonna-vittoria
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Vittoria Colonna's correspondence, with Pole, Ochino, Michelangelo and others, in Italian. Primary
+    voice, OCR fair. Held for S-52.
+  language: ita

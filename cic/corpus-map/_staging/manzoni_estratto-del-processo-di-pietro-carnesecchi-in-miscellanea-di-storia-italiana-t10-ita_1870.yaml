@@ -1,0 +1,12 @@
+source_file: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt
+assignments:
+- work: Estratto del processo di Pietro Carnesecchi (1566-1567), ed. Manzoni
+  author: manzoni
+  locus: file lines 8878-26740
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Roman Inquisition's record of Carnesecchi's trial, with his answers on Valdés, Colonna, Pole
+    and the Beneficio, in Italian. Primary record, OCR fair. Held for S-52.
+  language: ita

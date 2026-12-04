@@ -1,0 +1,12 @@
+source_file: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt
+assignments:
+- work: Galileo, The Systeme of the World (Dialogue) and the Letter to the Grand Duchess, English by Salusbury
+    (1661)
+  author: galileo
+  locus: Dialogue, file lines 992-32344; Letter, from 35951
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The English of 1661, a cross-check beside the Italian of Favaro's edition. OCR fair. Held for
+    S-31.

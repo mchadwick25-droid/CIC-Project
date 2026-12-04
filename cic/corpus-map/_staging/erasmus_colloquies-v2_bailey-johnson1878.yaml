@@ -1,0 +1,10 @@
+source_file: erasmus_colloquies-v2_bailey-johnson1878.txt
+assignments:
+- work: Erasmus, Colloquies, English by Bailey, vol. II
+  author: erasmus
+  locus: the Colloquies, file lines 310-19267
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Colloquies in Bailey's English, vol. II, with the Religious Pilgrimage. Held for S-59.

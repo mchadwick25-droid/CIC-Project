@@ -33474,3 +33474,476 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: wilson-r-f_life-of-s-vincent-de-paul-with-letters_1873.txt
+  - title: The Life of Saint Philip Neri, vol. I (Antrobus)
+    author: Pietro Giacomo Bacci
+    translator: Frederick Ignatius Antrobus (ed.)
+    year: '1902'
+    world: the-tridentine-church (S-66, held ahead of its entry)
+    why: 'S-66: Bacci''s Life in the revised English; the 1847 vol. 2 was not found.'
+    url: https://archive.org/details/lifeofsaintphili01bacc
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bacci_life-of-st-philip-neri-v1_antrobus1902.txt
+  - title: The Life of Saint Philip Neri, vol. II (Antrobus)
+    author: Pietro Giacomo Bacci
+    translator: Frederick Ignatius Antrobus (ed.)
+    year: '1902'
+    world: the-tridentine-church (S-66, held ahead of its entry)
+    why: 'S-66: the rest of Bacci''s Life and Philip''s own letters, the second witness the ruling waits for.'
+    url: https://archive.org/details/lifeofsaintphili02bacc
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt
+  - title: Vita del B. Filippo Neri
+    author: Pietro Giacomo Bacci
+    translator: ''
+    year: '1622'
+    world: the-tridentine-church (S-66, held ahead of its entry)
+    why: 'S-66: Bacci''s Life in its first Italian printing, from the processes.'
+    url: https://archive.org/details/bub_gb_gzPavP7g2ioC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt
+  - title: Bernardino Ochino, of Siena
+    author: Karl Benrath
+    translator: Helen Zimmern
+    year: '1876'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the scholar''s life of Ochino, Capuchin general and exile.'
+    url: https://archive.org/details/bernardinoochino00benr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: benrath_bernardino-ochino-of-siena_zimmern1876.txt
+  - title: La vita di S. Filippo Neri, vol. I
+    author: Alfonso Capecelatro
+    translator: ''
+    year: '1889'
+    world: the-tridentine-church (S-66, held ahead of its entry)
+    why: 'S-66: Philip Neri''s own letters in Italian, in the appendix.'
+    url: https://archive.org/details/lavitadisfilippo01capeuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt
+  - title: 'Vittoria Colonna: Carteggio (second edition)'
+    author: Vittoria Colonna
+    translator: Ermanno Ferrero, Giuseppe Müller, Domenico Tordi (eds.)
+    year: '1892'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: Vittoria Colonna''s letters, a voice of the Italian spirituali.'
+    url: https://archive.org/details/carteggioraccol00alicgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: colonna-vittoria_carteggio-ita_ferrero-mueller-tordi1892.txt
+  - title: Colloquia familiaria et Encomium moriae
+    author: Desiderius Erasmus
+    translator: ''
+    year: '1892'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: the Colloquies and the Praise of Folly in Erasmus''s Latin.'
+    url: https://archive.org/details/ErasmiColloquiaFamiliariaEtEncomiumMoriae
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt
+  - title: The Colloquies of Erasmus, vol. I
+    author: Desiderius Erasmus
+    translator: N. Bailey
+    year: '1878'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: the Colloquies in English, beside the Latin.'
+    url: https://archive.org/details/colloquiesoferas01eras
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_colloquies-v1_bailey-johnson1878.txt
+  - title: The Colloquies of Erasmus, vol. II
+    author: Desiderius Erasmus
+    translator: N. Bailey
+    year: '1878'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: the Colloquies in English, vol. II (the Pilgrimage, the Funeral, the Shipwreck).'
+    url: https://archive.org/details/colloquiesoferas02eras
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_colloquies-v2_bailey-johnson1878.txt
+  - title: The Complaint of Peace
+    author: Desiderius Erasmus
+    translator: ''
+    year: '1917'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus on peace, in English.'
+    url: https://archive.org/details/cu31924007361938
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_complaint-of-peace-querela-pacis_open-court1917.txt
+  - title: De libero arbitrio diatribe sive collatio
+    author: Desiderius Erasmus
+    translator: Johannes von Walter (ed.)
+    year: '1910'
+    world: the-tridentine-church; martin-luther (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own Latin on free will, the book Luther answered (the Library held only Luther''s reply).'
+    url: https://archive.org/details/ldpd_11710204_008
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt
+  - title: A Book called in Latin Enchiridion militis Christiani and in English The Manual of the Christian Knight
+    author: Desiderius Erasmus
+    translator: ''
+    year: '1905'
+    world: S-59, held with no shelf
+    why: 'S-59: the Enchiridion in its sixteenth-century English.'
+    url: https://archive.org/details/bookcalledinlati00erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_enchiridion-militis-christiani-manual-of-the-christian-knight_methuen1905.txt
+  - title: The Epistles of Erasmus, vol. 1
+    author: Desiderius Erasmus
+    translator: Francis Morgan Nichols
+    year: '1901'
+    world: S-59, held with no shelf
+    why: 'S-59: Erasmus''s letters to 1509 in English, beside Allen''s Latin.'
+    url: https://archive.org/details/epistlesoferasmu01erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_epistles-v1_nichols1901.txt
+  - title: The Epistles of Erasmus, vol. 2
+    author: Desiderius Erasmus
+    translator: Francis Morgan Nichols
+    year: '1904'
+    world: S-59, held with no shelf
+    why: 'S-59: Erasmus''s letters 1509 to August 1517 in English, beside Allen''s Latin.'
+    url: https://archive.org/details/epistlesoferasmu02erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_epistles-v2_nichols1904.txt
+  - title: The Epistles of Erasmus, vol. 3
+    author: Desiderius Erasmus
+    translator: Francis Morgan Nichols
+    year: '1917'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s letters to 1518 in English, beside Allen''s Latin.'
+    url: https://archive.org/details/epistlesoferasmu03eras
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_epistles-v3_nichols1917.txt
+  - title: Novum Testamentum omne (second edition)
+    author: Desiderius Erasmus
+    translator: ''
+    year: '1519'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own Greek-Latin New Testament with its prefaces; the 1516 first edition is images only.'
+    url: https://archive.org/details/novumtestamentum00eras
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_novum-testamentum-omne-grc-lat_froben1519.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. I
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1906'
+    world: S-59, held with no shelf
+    why: 'S-59: Erasmus''s own letters, 1484-1514, in Latin.'
+    url: https://archive.org/details/opusepistolarumd01eras
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t1-1484-1514-lat_allen1906.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. II
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1910'
+    world: S-59, held with no shelf
+    why: 'S-59: Erasmus''s own letters, 1514-1517, in Latin.'
+    url: https://archive.org/details/opusepistolarumd02erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. III
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1913'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own letters, 1517-1519, in Latin.'
+    url: https://archive.org/details/opusepistolarumd03erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t3-1517-1519-lat_allen1913.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. IV
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1922'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own letters, 1519-1521, in Latin.'
+    url: https://archive.org/details/opusepistolarumd04erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. V
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1924'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own letters, 1522-1524, in Latin.'
+    url: https://archive.org/details/opusepistolarumd05erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t5-1522-1524-lat_allen1924.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. VI
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1926'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own letters, 1525-1527, in Latin.'
+    url: https://archive.org/details/opusepistolarumd06erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt
+  - title: Opus epistolarum Des. Erasmi Roterodami, tom. VII
+    author: Desiderius Erasmus
+    translator: P. S. Allen (ed.)
+    year: '1928'
+    world: the-tridentine-church (S-59, held ahead of its entry)
+    why: 'S-59: Erasmus''s own letters, 1527-1528, in Latin.'
+    url: https://archive.org/details/opusepistolarumd07erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt
+  - title: The first tome or volume of the Paraphrase of Erasmus upon the newe testamente
+    author: Desiderius Erasmus
+    translator: Nicholas Udall (ed.) and others
+    year: '1548'
+    world: the-english-reformation-and-elizabethan-settleme (S-59, held ahead of its entry)
+    why: 'S-59: the English Paraphrases set up in parish churches under Edward VI.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-first-tome-or-volume_bible-new-testament-engl_1548
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt
+  - title: The seconde tome or volume of the Paraphrase of Erasmus vpon the newe testament
+    author: Desiderius Erasmus
+    translator: ''
+    year: '1549'
+    world: the-english-reformation-and-elizabethan-settleme (S-59, held ahead of its entry)
+    why: 'S-59: the second tome of the English Paraphrases.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-second-tome-or-volum_bible-new-testament-engl_1549
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt
+  - title: The Praise of Folly
+    author: Desiderius Erasmus
+    translator: John Wilson
+    year: '1913'
+    world: S-59, held with no shelf
+    why: 'S-59: the Praise of Folly in a seventeenth-century English.'
+    url: https://archive.org/details/thepraiseoffolly00erasuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: erasmus_praise-of-folly_wilson-allen1913.txt
+  - title: Galileo, his life and work
+    author: J. J. Fahie
+    translator: ''
+    year: '1903'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: a scholar''s life of Galileo in English.'
+    url: https://archive.org/details/galileohislifewo00fahi
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: fahie_galileo-his-life-and-work_1903.txt
+  - title: Dialogo sopra i due massimi sistemi del mondo (first edition)
+    author: Galileo Galilei
+    translator: ''
+    year: '1632'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: the condemned book in its own first printing.'
+    url: https://archive.org/details/dialogodigalileo00gali
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt
+  - title: Le opere di Galileo Galilei, edizione nazionale, vol. XIX (Documenti)
+    author: Antonio Favaro (ed.)
+    translator: ''
+    year: '1907'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: the Inquisition''s own record of the case, 1616-1633.'
+    url: https://archive.org/details/agh6462.0019.001.umich.edu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt
+  - title: Le opere di Galileo Galilei, edizione nazionale, vol. V
+    author: Galileo Galilei
+    translator: Antonio Favaro (ed.)
+    year: '1895'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: Galileo''s letter on Scripture and nature, 1615.'
+    url: https://archive.org/details/agh6462.0005.001.umich.edu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895.txt
+  - title: Le opere di Galileo Galilei, edizione nazionale, vol. VII
+    author: Galileo Galilei
+    translator: Antonio Favaro (ed.)
+    year: '1897'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: the Dialogue of 1632, the book the Inquisition condemned.'
+    url: https://archive.org/details/agh6462.0007.001.umich.edu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: galileo_opere-v7-dialogo-dei-massimi-sistemi-ita_favaro1897.txt
+  - title: Mathematical Collections and Translations (The Systeme of the World; the Letter to the Grand Duchess)
+    author: Galileo Galilei
+    translator: Thomas Salusbury
+    year: '1661'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: the seventeenth-century English of the Dialogue and the Letter to Christina.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_mathematical-collections_salusbury-thomas_1661
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661.txt
+  - title: Miscellanea di storia italiana, tomo X (with the Estratto del processo di Pietro Carnesecchi)
+    author: Regia Deputazione di storia patria; Giacomo Manzoni (ed.)
+    translator: ''
+    year: '1870'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the Roman Inquisition''s trial record of Carnesecchi, the Valdesian burned in 1567.'
+    url: https://archive.org/details/MiscellaneaDiStoriaItaliana10
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: manzoni_estratto-del-processo-di-pietro-carnesecchi-in-miscellanea-di-storia-italiana-t10-ita_1870.txt
+  - title: Sermons of Bernardine Ochine
+    author: Bernardino Ochino
+    translator: Richard Argentyne
+    year: '1548'
+    world: the-english-reformation-and-elizabethan-settleme; the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the former Capuchin general''s sermons, printed in England in 1548.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_sermons-_ochino-bernardino_1548
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: ochino_sermons_argentyne-scoloker1548.txt
+  - title: Opuscoli e lettere di riformatori italiani del Cinquecento, vol. I
+    author: Giuseppe Paladino (ed.)
+    translator: ''
+    year: '1913'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the Beneficio di Cristo in a clean Italian text, with the Valdesian letters and Ochino.'
+    url: https://archive.org/details/opuscolielettere01pala
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
+  - title: Opuscoli e lettere di riformatori italiani del Cinquecento, vol. II
+    author: Giuseppe Paladino (ed.)
+    translator: ''
+    year: '1927'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: Paleario, the reputed author of the Beneficio, and the Italian exiles'' letters.'
+    url: https://archive.org/details/opuscolielettere02pala
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt
+  - title: The Benefit of Christ's Death (Italian 1543, French 1551, English 1548)
+    author: attributed to Aonio Paleario
+    translator: Churchill Babington (ed.)
+    year: '1855'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the 1543 Italian in facsimile with its two sixteenth-century translations.'
+    url: https://archive.org/details/benefitchristsd00palegoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt
+  - title: Alfabeto christiano
+    author: Juan de Valdés
+    translator: Benjamin B. Wiffen
+    year: '1861'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: Valdés''s dialogue with Giulia Gonzaga at Naples.'
+    url: https://archive.org/details/alfabetochristia00vald
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt
+  - title: Le cento e dieci divine considerazioni
+    author: Juan de Valdés
+    translator: ''
+    year: '1860'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the CX Considerations in the Italian of 1550.'
+    url: https://archive.org/details/lecentoediecidiv00vald
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt
+  - title: Ziento i diez consideraziones
+    author: Juan de Valdés
+    translator: Luis de Usoz i Río (ed.)
+    year: '1862'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the Considerations in Spanish, the author''s own language.'
+    url: https://archive.org/details/zientoidiezcons00vald
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt
+  - title: The Common Places of Peter Martyr
+    author: Peter Martyr Vermigli
+    translator: Anthony Marten
+    year: '1583'
+    world: the-reformed-cities-zurich-and-geneva; the-english-reformation-and-elizabethan-settleme (S-52, held ahead of its entry)
+    why: 'S-52: the Italian evangelical who fled in 1542, in the English of his collected theology.'
+    url: https://archive.org/details/bim_early-english-books-1475-1640_the-common-places-of-_vermigli-pietro-martine_1583
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: vermigli_common-places_marten1583.txt
+  - title: Galileo Galilei and the Roman Curia
+    author: Karl von Gebler
+    translator: Mrs George Sturge
+    year: '1879'
+    world: the-tridentine-church (S-31, held ahead of its entry)
+    why: 'S-31: a scholar''s account of the trial from the documents, in English.'
+    url: https://archive.org/details/cu31924012301754
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: von-gebler_galileo-galilei-and-the-roman-curia_sturge1879.txt
+  - title: Life and Writings of Juan de Valdés, with the One Hundred and Ten Considerations
+    author: Benjamin B. Wiffen
+    translator: John T. Betts
+    year: '1865'
+    world: the-tridentine-church (S-52, held ahead of its entry)
+    why: 'S-52: the Considerations in English, with a life of Valdés.'
+    url: https://archive.org/details/lifeandwritingso00valduoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt

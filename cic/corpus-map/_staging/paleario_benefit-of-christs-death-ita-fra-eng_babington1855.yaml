@@ -1,0 +1,13 @@
+source_file: paleario_benefit-of-christs-death-ita-fra-eng_babington1855.txt
+assignments:
+- work: 'The Benefit of Christ''s Death: Italian 1543 (facsimile), French 1551, English 1548'
+  author: paleario
+  locus: Italian, file lines 4058-8738; English from about 12465
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The 1543 Venice print in facsimile with the French of 1551 and Courtenay's English of 1548; a
+    second witness to the Italian beside Paladino's text, and the sixteenth-century English. Held for
+    S-52.
+  language: ita-fra-eng

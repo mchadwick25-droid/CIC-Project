@@ -1,0 +1,12 @@
+source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v2-ita_laterza1927.txt
+assignments:
+- work: Paleario, Actio in pontifices Romanos; Morata and Curione, letters
+  author: paladino
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Paleario's Actio and the letters of Olimpia Morata and Celio Secondo Curione, in Latin. Primary
+    voices, OCR good. Held for S-52.
+  language: ita

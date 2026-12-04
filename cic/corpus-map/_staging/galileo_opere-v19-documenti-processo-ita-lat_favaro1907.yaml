@@ -1,0 +1,12 @@
+source_file: galileo_opere-v19-documenti-processo-ita-lat_favaro1907.txt
+assignments:
+- work: Processo di Galileo, 1611-1633 (the Inquisition record, the 1616 decree, the sentence and abjuration)
+  author: galileo
+  locus: file lines 17417-25894
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Holy Office''s own record of Galileo''s case: the 1616 precept and Index decree, the 1633
+    sentence and his abjuration, in Italian and Latin. Primary record, OCR good. Held for S-31.'
+  language: ita-lat

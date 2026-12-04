@@ -1,0 +1,10 @@
+source_file: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt
+assignments:
+- work: Erasmus, Paraphrase upon the New Testament, English, second tome (Epistles; Jud on Revelation)
+  author: erasmus
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The second tome of the English Paraphrases (1549). OCR fair to poor. Held for S-59.

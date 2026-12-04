@@ -1,0 +1,19 @@
+source_file: bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt
+assignments:
+- work: Bacci, The Life of Saint Philip Neri, English, vol. II
+  author: bacci
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The rest of Bacci's Life (Books III-VI). Held for S-66.
+- work: Philip Neri, Letters (English)
+  author: bacci
+  locus: file lines 13989-15971
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Philip Neri's own letters in English. Primary voice in translation; the Italian is in Capecelatro's
+    documents. Held for S-66.

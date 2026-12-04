@@ -1,0 +1,12 @@
+source_file: galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895.txt
+assignments:
+- work: Galileo, Lettera a Madama Cristina di Lorena (1615) and the Copernican writings
+  author: galileo
+  locus: file lines 12703-14692
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Galileo on Scripture and natural knowledge (1615), in Italian. Primary voice, OCR good. Held for
+    S-31.
+  language: ita

@@ -1,0 +1,18 @@
+source_file: wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt
+assignments:
+- work: Valdés, The Hundred and Ten Considerations, English by Betts
+  author: wiffen
+  locus: file lines 12610-27781
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Betts's English of the 110 Considerations (1865). Held for S-52.
+- work: Wiffen, Life of Juan de Valdés
+  author: wiffen
+  locus: file lines 574-12606
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century life of Valdés. Context. Held for S-52.

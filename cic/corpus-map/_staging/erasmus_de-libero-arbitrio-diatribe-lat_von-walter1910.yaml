@@ -1,0 +1,14 @@
+source_file: erasmus_de-libero-arbitrio-diatribe-lat_von-walter1910.txt
+assignments:
+- work: Erasmus, De libero arbitrio diatribe (1524)
+  author: erasmus
+  locus: the Latin text, file lines 1578-6188
+  atlas_ids:
+  - the-tridentine-church
+  - martin-luther
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's own Latin on free will (1524), the book Luther answered in De servo arbitrio. Primary
+    original-language voice, OCR good. On martin-luther as the outside voice his reply answers. Held for
+    S-59.
+  language: lat

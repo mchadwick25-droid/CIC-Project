@@ -1,0 +1,12 @@
+source_file: erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892.txt
+assignments:
+- work: Erasmus, Colloquia familiaria (Latin)
+  author: erasmus
+  locus: file lines 97-33458
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Colloquies (1518-1533) in Erasmus's Latin. Primary original-language voice, OCR fair. The
+    Moriae encomium in the same file was written in 1509, before any entry covers him. Held for S-59.
+  language: lat

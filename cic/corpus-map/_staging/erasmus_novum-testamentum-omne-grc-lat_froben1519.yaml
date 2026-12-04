@@ -1,0 +1,13 @@
+source_file: erasmus_novum-testamentum-omne-grc-lat_froben1519.txt
+assignments:
+- work: Erasmus, Novum Testamentum omne (1519), with the Paraclesis and the Ratio verae theologiae
+  author: erasmus
+  locus: the Paraclesis, file lines 592-962; the Ratio, 963-4017
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's Greek and Latin New Testament of 1519 with his prefaces, his own Latin. Primary voice;
+    the Latin prefaces are fair OCR, the Greek poor. Held for S-59 (Erasmus, a Who the sweep admits),
+    with no entry of his own yet.
+  language: grc-lat

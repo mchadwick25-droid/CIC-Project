@@ -1,0 +1,30 @@
+source_file: paladino_opuscoli-e-lettere-di-riformatori-italiani-v1-beneficio-di-cristo-ita_laterza1913.txt
+assignments:
+- work: Trattato utilissimo del beneficio di Giesù Cristo crocifisso (1543)
+  author: paladino
+  locus: file lines 74-2276
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Beneficio di Cristo (Venice, 1543), the book of the Italian evangelicals, in Italian. Primary
+    original-language voice, OCR good. Held for S-52, a gap story.
+  language: ita
+- work: Lettere di valdesiani (Colonna, Carnesecchi, Flaminio and others)
+  author: paladino
+  locus: file lines 2281-4268
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of Juan de Valdés's circle in Italian. Primary voices, OCR good. Held for S-52.
+  language: ita
+- work: Bernardino Ochino, from the Prediche
+  author: paladino
+  locus: file lines 4273-10541
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Ochino's sermons in Italian, in extracts. Primary voice, OCR good. Held for S-52.
+  language: ita
