@@ -169,6 +169,21 @@ works:
   note: Luther's answer at Worms in Latin, the fifteenth Marburg article in a Latin version
     with nine signatures, and Augsburg texts.
   source_file: kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt
+- row_id: kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874--urkundliche-beitraege-suedslaven
+  work: 'Ivan Kostrenčić (ed.), Urkundliche Beiträge zur Geschichte der protestantischen Literatur
+    der Südslaven 1559-1565 (Vienna: Carl Gerold''s Sohn, 1874)'
+  author: kostrencic
+  locus: whole volume; preface at file lines 123-394; documents from file line 404 (no. I
+    at file line 406); index at file line 10932. A host line number minus 39 gives this file's
+    line number.
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A later editor's collection of sixteenth-century documents on the Slovene, Croatian
+    and Cyrillic Protestant printing, with his preface and summaries. The documents are the
+    primary voices; the framing is the editor's, so the role is context. OCR fair and worse
+    on later pages; check each quote against the page image. Held ahead of S-115.
+  source_file: kostrencic_urkundliche-beitraege-protestantische-literatur-suedslaven-1559-1565-deu_wien1874.txt
 - row_id: laemmer_monumenta-vaticana-historiam-ecclesiasticam-saeculi-xvi-lat-ita_1861--campeggio-s-letters-from-the-diet-of-augsburg-1530-laemmer-as-an-opponent-s-report
   work: Campeggio's letters from the Diet of Augsburg, 1530 (Laemmer), as an opponent's report
   author: laemmer
@@ -937,6 +952,52 @@ works:
 
     '
   source_file: theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt
+- row_id: trubar_catechismus-slv_morhart1555--catechismus-1555
+  work: Primož Trubar, Catechismus (Ulrich Morhart, 1555)
+  author: trubar
+  locus: whole text; title page OCR at file lines 22-24; preface 'Vsem vernim' at file lines
+    25-39; the question-and-answer text from file line 41; 'KONEZ' at file line 646. A host
+    line number plus 12 gives this file's line number.
+  role: tradition
+  confidence: needs-ruling
+  language: slv
+  note: A primary Slovene voice, a Slovene Protestant catechism attributed to Trubar by the
+    dLib host record and not named by the title page. The OCR is poor to fair, so treat it
+    as a second witness until each wording is checked against the page image. Held ahead of
+    S-115.
+  source_file: trubar_catechismus-slv_morhart1555.txt
+- row_id: trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575--catehismus-sdveima-islagama-1575
+  work: 'Primož Trubar, Catehismus sdveima islagama (Tübingen: Georg Gruppenbach, 1575)'
+  author: trubar
+  locus: whole text; title page OCR at file lines 13-43 (garbled); the questions and answers
+    from file line 45; the sermons 'Pridiga od Starc Prane' (as the OCR reads it) from file
+    line 305; binder's stamp at file lines 11011-11013. A host line number plus 12 gives this
+    file's line number.
+  role: tradition
+  confidence: needs-ruling
+  language: slv
+  note: 'A Slovene text from late in Trubar''s life, which he translated and compiled (the
+    title page names him): the expositions are by Brenz and Vischer, with a sermon on the
+    true and false faith. The OCR is poor, so treat it as a second witness until each wording
+    is checked against the page image. Held ahead of S-115.'
+  source_file: trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt
+- row_id: trubar_primus-trubers-briefe-deu_elze1897--trubers-briefe
+  work: 'Theodor Elze (ed.), Primus Trubers Briefe mit den dazu gehörigen Schriftstücken (Tübingen:
+    Litterarischer Verein in Stuttgart, 1897)'
+  author: trubar
+  locus: whole volume; contents list at file line 276; letter 1 at file line 1322; letter
+    2 at file line 1514; Truber's register of his Windish books to 1560 at file line 3025;
+    letter 18 at file line 5929; name index at file line 27045. A host line number minus 80
+    gives this file's line number.
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The Slovene Lutheran reformer's own letters, in German with some Latin, ready to quote
+    once each wording is checked against the page image. The volume also prints replies and
+    papers by others, and Elze has modernised the spelling of scribal copies, so only the
+    autograph letters keep Truber's own spelling. No Slovene entry exists on the tree. Held
+    ahead of S-115.
+  source_file: trubar_primus-trubers-briefe-deu_elze1897.txt
 - row_id: yelverton_mass-in-sweden-lat-swe-eng_yelverton1920--masses-of-olavus-and-laurentius-petri-wittenberg
   work: The Masses of Olavus and Laurentius Petri, Swedish with English
   author: yelverton

@@ -36136,3 +36136,179 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt
+  - title: 'Die erste Mission unter den Bantustämmen Ostafrikas'
+    author: 'Laurenz Kilger'
+    translator: ''
+    year: '1917'
+    world: 'no entry yet (S-33, held ahead of its entry)'
+    why: 'A 1917 German study of the Silveira mission with a source list that names every document and early writer, a guide to the Jesuit letters and to the later literature.'
+    url: https://archive.org/details/dieerstemissionu00kilg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, imprimatur page read in the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: kilger_die-erste-mission-unter-den-bantustaemmen-ostafrikas-deu_muenster1917.txt
+  - title: 'Records of South-Eastern Africa, Vol. I'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1898'
+    world: 'no entry yet (S-81, held ahead of its entry)'
+    why: 'The Dominican chronicle extract (Cacegas, 1767) gives the martyrdom of Fr Nicolau do Rosario on the Cuama rivers in 1592, with the Portuguese original and Theal''s English, for the friar missions of the coast.'
+    url: https://archive.org/details/recordofsoutheas01gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v1-por-eng-nld_1898.txt
+  - title: 'Records of South-Eastern Africa, Vol. II'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1898'
+    world: 'no entry yet (S-33, held ahead of its entry)'
+    why: 'The Jesuit letters of 1560-1562 and the Goa account of 15 Dec 1561 give the Silveira mission in the missionaries'' own Portuguese, with Theal''s English.'
+    url: https://archive.org/details/recordofsoutheas02gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt
+  - title: 'Records of South-Eastern Africa, Vol. III'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1899'
+    world: 'no entry yet (S-33, held ahead of its entry)'
+    why: 'Monclaro''s Jesuit relation of the 1569 expedition and the lawyers'' ruling that names Dom Goncalo''s death give the Portuguese aftermath of the Silveira mission, with Theal''s English.'
+    url: https://archive.org/details/recordofsoutheas03gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v3-por-eng_1899.txt
+  - title: 'Records of South-Eastern Africa, Vol. IV'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1899'
+    world: 'no entry yet (S-81, held ahead of its entry)'
+    why: 'The crown''s letters on the Zambezi missions and mines, with Zevedo''s Augustinian memorial on Monomotapa and the 1631 letter to the Monomotapa, give the royal side of the friar missions.'
+    url: https://archive.org/details/recordofsoutheas04gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v4-por-eng_1899.txt
+  - title: 'Records of South-Eastern Africa, Vol. VI'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1900'
+    world: 'no entry yet (S-81, held ahead of its entry)'
+    why: 'Barros and Couto, the two great chroniclers of the Portuguese in the East, give the coast and the first missions in their own Portuguese with Theal''s English.'
+    url: https://archive.org/details/recordofsoutheas06gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v6-por-eng-spa-nld_1900.txt
+  - title: 'Records of South-Eastern Africa, Vol. VII'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1901'
+    world: 'no entry yet (S-81, held ahead of its entry)'
+    why: 'Friar Joao dos Santos gives the Dominican missions and their martyrs of the 1590s, in a modernised Portuguese text with Theal''s English from the 1609 edition.'
+    url: https://archive.org/details/recordofsoutheas07gmth
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v7-por-eng_1901.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), első kötet: 1540-1556'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1875'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1540-1556, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2886/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-1-1540-1556-hun-lat_szilagyi1875.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), tizedik kötet: 1637-1648'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1884'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1637-1648, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2895/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-10-1637-1648-hun-lat_szilagyi1884.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), harmadik kötet: 1576-1596'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1877'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1576-1596, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2888/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-3-1576-1596-hun-lat_szilagyi1877.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), negyedik kötet: 1597-1601'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1878'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1597-1601, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2889/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-4-1597-1601-hun-lat_szilagyi1878.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), ötödik kötet: 1601-1607'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1879'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1601-1607, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2890/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), hatodik kötet: 1608-1614'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1880'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1608-1614, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2891/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-6-1608-1614-hun-lat_szilagyi1880.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), hetedik kötet: 1614-1621'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1881'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1614-1621, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2892/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-7-1614-1621-hun-lat_szilagyi1881.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), nyolczadik kötet: 1621-1629'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1882'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1621-1629, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2893/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-8-1621-1629-hun-lat_szilagyi1882.txt
+  - title: 'Erdélyi Országgyűlési Emlékek (Monumenta Comitialia Regni Transylvaniae), kilenczedik kötet: 1629-1637'
+    author: 'Szilágyi Sándor (ed.)'
+    translator: ''
+    year: '1883'
+    world: 'no entry yet (S-04, held ahead of its entry)'
+    why: 'The Transylvanian diets'' own acts and the princes'' letters for 1629-1637, with the articles that fix the state''s law on the received religions, in Hungarian and Latin; the state''s voice, not a church''s own.'
+    url: http://real-eod.mtak.hu/2894/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
+    status: downloaded
+    vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt

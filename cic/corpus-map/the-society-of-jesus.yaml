@@ -573,6 +573,20 @@ works:
 
     '
   source_file: gerard-john_condition-of-catholics-under-james-i_morris1871.txt
+- row_id: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616--vita-gonzali-sylveriae
+  work: 'Nicolaus Godinho, Vita patris Gonzali Sylveriae (Cologne: Ioannis Kinckij, 1616)'
+  author: godinho
+  locus: The whole volume (file lines 13-6870); Book II, the mission and the death, from file
+    line 2315, with the Muslim plot at file lines 4515-4537 and the death at file lines 4738-4773;
+    Book III, the saint's virtues, from file line 5031. Host line minus 7 gives the file line.
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: A Jesuit's own Latin life of Silveira, printed in 1616, so a primary voice of the
+    Society on the Mutapa mission once its quotes are checked against the scan. OCR is fair
+    to poor, so this is a second witness until checked against the page image. Held ahead
+    of S-33.
+  source_file: godinho_vita-patris-gonzali-sylveriae-lat_cologne1616.txt
 - row_id: gouvea_jornada-do-arcebispo-de-goa-por_1606--jornada-do-arcebispo-de-goa-the-serra-and-the-synod-of-diamper-2
   work: 'Jornada do Arcebispo de Goa (Gouvea, 1606): the Jesuit college and prelates of the
     Serra'
@@ -593,6 +607,39 @@ works:
 
     '
   source_file: gouvea_jornada-do-arcebispo-de-goa-por_1606.txt
+- row_id: guerreiro_relacam-annal-1606-1607-por_lisboa1609--relacam-annal-jesuit-missions
+  work: 'Fernão Guerreiro, Relaçam annal das cousas que fezeram os padres da Companhia de
+    Iesus ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609)'
+  author: guerreiro
+  locus: Livro quarto, Angola, Guiné and Brasil, file lines 15858-16942 (Angola from file
+    line 15864, Guiné from file line 16024, Brasil from about file line 16312); the other
+    books cover the Jesuits in Asia. Add 12 to the host line numbers in the header for this
+    file's own.
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: The Society's own annual report for 1606 and 1607, a Jesuit's compilation from his
+    brothers' letters, in the 1609 printing. OCR is poor, so this is a second witness until
+    checked against the page image. Held ahead of S-81.
+  source_file: guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt
+- row_id: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930--relacao-anual-jesuit-missions
+  work: 'Fernão Guerreiro, Relação anual das coisas que fizeram os Padres da Companhia de
+    Jesus, Tomo I, 1600 a 1603, ed. Artur Viegas (Coimbra: Imprensa da Universidade, 1930)'
+  author: guerreiro
+  locus: 'The Jesuits'' annual report for 1600 to 1603: Livro quarto, Brazil, Angola, Cabo
+    Verde and Guiné, file lines 19325-21277 (Cabo Verde and Guiné from file line 20576, Barreira
+    at file lines 20600 and 21114); the Ethiopia chapters in Livro terceiro of the second
+    part (for example file line 18510). Viegas''s preface is file lines 121-1868. Add 12 to
+    the host line numbers in the header for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: por
+  note: The Society's own annual report, compiled by a Jesuit from his brothers' letters,
+    so a primary voice of the Society for these years. The text is a 1930 edition in modern
+    spelling with the editor's preface and notes (Viegas's), not a letter-for-letter reprint
+    of the 1603 to 1611 prints, so quotes must be checked against the scan. Held ahead of
+    S-81.
+  source_file: guerreiro_relacao-anual-1600-1603-tomo1-por_viegas1930.txt
 - row_id: morris-john_troubles-of-our-catholic-forefathers-ser3_1877--holtby-on-persecution-in-the-north-2
   work: Father Richard Holtby on Persecution in the North
   author: holtby-richard

@@ -1,0 +1,12 @@
+source_file: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879.txt
+assignments:
+- row_id: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-5-1601-1607-hun-lat_szilagyi1879--erdelyi-orszaggyulesi-emlekek-5-1601-1607
+  work: 'Szilágyi Sándor (ed.), Erdélyi Országgyűlési Emlékek 5 (1601-1607) (Budapest: A M. Tud. Akadémia Könyvkiadó-Hivatala, 1879)'
+  author: transylvanian-diet
+  locus: 'the whole volume (file lines 13 to 23448); the volume''s own contents list from file line 22918 to the end; add 12 to OCR (host) line numbers for this file''s own; religion articles at host lines 1362, 12196, 17901, 19285 (file lines 1374, 12208, 17913, 19297)'
+  atlas_ids:
+  - anti-trinitarian-currents-servetus-polish-brethr
+  role: context
+  confidence: needs-ruling
+  note: 'The Transylvanian diets'' own acts for 1601-1607, including the articles on the received religions, in Hungarian and Latin. Role context: the state''s law on religion, not a church''s voice; a primary original-language text ready to quote once each wording is checked against the page image. Held ahead of S-04.'
+  language: hun

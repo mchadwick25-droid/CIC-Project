@@ -115,6 +115,35 @@ works:
 
     '
   source_file: crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt
+- row_id: fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855--versuch-reformation-polen
+  work: 'G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 1 (Grätz:
+    Streisand, 1855)'
+  author: fischer
+  locus: 'The whole volume: file lines 13-16382 (a host line number minus 130 gives this file''s
+    line number; the preface at file line 163 and the title page at file lines 45-97), with
+    the Sandomierz synod at file lines 7595 and 7866 and the Anhang at file line 12721.'
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A later history (nineteenth century) in German, not a document of the period; it treats
+    the anti-Trinitarians. The Fraktur OCR is fair to poor, so use it to find passages and
+    read them in the page images. Held ahead of S-05.
+  source_file: fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855.txt
+- row_id: fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856--versuch-reformation-polen-t2
+  work: G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 2 (Grätz,
+    1856)
+  author: fischer
+  locus: 'The whole volume: file lines 13-19720 (a host line number plus 12 gives this file''s
+    line number); ''Dritter Abschnitt. Von 1586 bis 1632'' at file line 39; the Anhang at
+    file line 18464.'
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A later history (nineteenth century) in German, not a document of the period; it treats
+    the anti-Trinitarians. The Fraktur OCR is fair. The same text is bound into the Google
+    item versucheinerges00fiscgoog, whose vendored file keeps Erster Theil only. Held ahead
+    of S-05.
+  source_file: fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856.txt
 - row_id: grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889--a-defence-of-the-catholic-faith-concerning-the-satisfaction-2
   work: A Defence of the Catholic Faith concerning the Satisfaction of Christ, against Faustus
     Socinus (Grotius, Leiden 1617; Foster's English, 1889)
@@ -130,6 +159,33 @@ works:
 
     '
   source_file: grotius_defence-of-the-catholic-faith-satisfaction-of-christ_foster1889.txt
+- row_id: krasinski_historical-sketch-reformation-poland-v1_london1838--historical-sketch-reformation-in-poland-v1
+  work: Valerian Krasinski, Historical Sketch of the Rise, Progress and Decline of the Reformation
+    in Poland, vol. I (London, 1838)
+  author: krasinski
+  locus: 'The whole volume: file lines 13-16986 (a host line number plus 12 gives this file''s
+    line number); the Socinians and Arians at file lines 6452 on; the Consensus of Sendomir
+    at file lines 6783-6787.'
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A later history (nineteenth century) in English by a Polish Protestant, not a document
+    of the period; it treats the anti-Trinitarians (for example at file lines 6452 and 6597).
+    The OCR is good. Held ahead of S-05.
+  source_file: krasinski_historical-sketch-reformation-poland-v1_london1838.txt
+- row_id: krasinski_historical-sketch-reformation-poland-v2_london1840--historical-sketch-reformation-in-poland-v2
+  work: Valerian Krasinski, Historical Sketch of the Rise, Progress and Decline of the Reformation
+    in Poland, vol. II (London, 1840)
+  author: krasinski
+  locus: 'The whole volume: file lines 13-23132 (a host line number plus 12 gives this file''s
+    line number); the contents'' notices of the Socinians at file lines 473-569.'
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: A later history (nineteenth century) in English by a Polish Protestant, not a document
+    of the period; it treats the anti-Trinitarians (for example the contents entries at file
+    lines 473 and 563-569). The OCR is good. Held ahead of S-05.
+  source_file: krasinski_historical-sketch-reformation-poland-v2_london1840.txt
 - row_id: lubieniecki_historia-reformationis-polonicae-lat_1685--historia-reformationis-polonicae
   work: Historia Reformationis Polonicae (1685)
   author: lubieniecki
@@ -360,3 +416,18 @@ works:
 
     '
   source_file: voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891.txt
+- row_id: volumina-legum_t2-pol-lat_1859--volumina-legum-tom-ii
+  work: 'Volumina legum, Tom II (Petersburg: Ohryzko, 1859)'
+  author: volumina-legum
+  locus: 'The General Warsaw Confederation: file lines 19268 (heading CONFOEDERATIO GENERALIS
+    WARSAVIENSIS) to about 19345; the religious-peace clause at file lines 19326-19340 (host
+    lines 66102-66116 minus 46776); the running head at file line 19343. Whole volume: file
+    lines 13-77233. Rule: host line minus 46776.'
+  role: context
+  confidence: needs-ruling
+  language: pol
+  note: 'A state act, not a church''s voice: the law that protected the dissidents, in Polish
+    with Latin formulae. The OCR is good, but the confederation''s year is not stated in the
+    clause and the running head misreads it, so check the year on the page image before quoting.
+    Held ahead of S-05.'
+  source_file: volumina-legum_t2-pol-lat_1859.txt
