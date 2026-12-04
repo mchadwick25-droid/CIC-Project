@@ -1,0 +1,2797 @@
+Title: The Revolt of the Pueblo Indians of New Mexico in 1680 (the article as printed: "The Revolt of the Pueblo Indians of New Mexico in 1680"), The Quarterly of the Texas State Historical Association, vol. XV, no. 2, October 1911
+Creator: Charles Wilson Hackett (as printed under the title)
+Publisher: The Quarterly of the Texas State Historical Association (Austin); digitized as JSTOR Early Journal Content
+Publication Date: October 1911 (the printed heading of the article reads "Vol. XV October, 1911 No. 2"; the host record gives 1911-10-01)
+Rights: Public Domain (pd-us-by-date: published 1911). The item opens with JSTOR's Early Journal Content notice, which says the work is "made freely available to everyone in the world" and that "people may post this content online or redistribute in any way for non-commercial purposes"; the rights here rest on the date.
+Source: archive.org item jstor-30243029 (the single article from JSTOR's Early Journal Content, collection jstor_quartxstahista; the host file is named 30243029_djvu.txt), full text from the item's own djvu.txt at https://archive.org/download/jstor-30243029/30243029_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 2); the byte count of the downloaded file (141,301) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The JSTOR Early Journal Content notice at its head (host lines 1-26, with the rights statement quoted in the Rights line) is left in place as a host banner. A host line number plus 11 gives this file's line number. Rights basis: public domain by date; the printed date is October 1911. The whole article is held, not the whole issue; the issue-level scan sim_southwestern-historical-quarterly_1911-10_15_2 was not needed.
+Content note: Hackett's article on the revolt of 1680, from the original autos found in the Mexican archives. A bibliographical note opens at host line 43; the sections are I. Introduction (host line 151), II. The organization of the revolt (464), III. The outbreak in the pueblos (717) and IV. The defensive efforts of the Spaniards following the outbreak of the revolt (1975). The article ends with the retreat to La Toma near Guadalupe, the monastery at the pass of the Rio del Norte, at host line 2779, followed by two footnotes (2781-2784). OCR good.
+
+______________________________________________________________________
+
+
+Early Journal Content on JSTOR, Free to Anyone in the World 
+
+This article is one of nearly 500,000 scholarly works digitized and made freely available to everyone in 
+the world by JSTOR. 
+
+Known as the Early Journal Content, this set of works include research articles, news, letters, and other 
+writings published in more than 200 of the oldest leading academic journals. The works date from the 
+mid-seventeenth to the early twentieth centuries. 
+
+We encourage people to read and share the Early Journal Content openly and to tell others that this 
+resource exists. People may post this content online or redistribute in any way for non-commercial 
+purposes. 
+
+Read more about Early Journal Content at http://about.jstor.org/participate-jstor/individuals/early- 
+journal-content . 
+
+
+
+JSTOR is a digital library of academic journals, books, and primary source objects. JSTOR helps people 
+discover, use, and build upon a wide range of content through a powerful research and teaching 
+platform, and preserves this content for future generations. JSTOR is part of ITHAKA, a not-for-profit 
+organization that also includes Ithaka S+R and Portico. For more information about JSTOR, please 
+contact support@jstor.org. 
+
+
+
+THE QUARTERLY 
+
+OF THE 
+
+TEXAS STATE HISTORICAL ASSOCIATION 
+
+Vol. XV OCTOBER, 1911 No. 2 
+
+The publication committee and the editor disclaim responsibility for views 
+expressed by contributors to The Quarterly. 
+
+THE EEVOLT OF THE PUEBLO INDIANS OF NEW MEX- 
+ICO IN 1680 1 
+
+CHARLES WILSON HACKETT 
+BIBLIOGRAPHICAL NOTE 
+
+Since 1869, when W. W. H. Davis published his popular history 
+of The Spanish Conquest of New Mexico, practically no new light 
+has been thrown upon the events attending the revolt of the Pueblo 
+Indians of that province in 1680. For the preparation of that 
+part of his book dealing with this subject, Davis used principally 
+the Extractos of the original autos of the revolt and of the first 
+attempt at reconquest, which he found at Santa Fe. But there 
+have recently come to light in the Mexican archives the originals 
+of the autos themselves, and a comparison of them with the Ex- 
+tractos shows that the latter are relatively very meager indeed. 
+This fact, together with the renewed and growing interest in the 
+history of the Southwest, is ample justification for studying anew 
+this important period in the Spanish regime in New Mexico. 
+
+The autos referred to consist of documents drawn up, in offi- 
+cial and authentic form during the progress of the revolt, the 
+defence by* the Spaniards, the retreat, the reorganization at 
+Paso del Norte (Juarez), and the reconquest. They comprise 
+
+ir This paper was prepared in connection with Professor Bolton's seminar 
+in Southwestern History at Leland Stanford Junior University. 
+
+
+
+94 Texas Historical Association Quarterly 
+
+acts of the Cabildo of Santa Fe; sworn declarations of wit- 
+nesses to events; orders of the governor; letters written by 
+him, Father Ayeta, and other persons prominent in the period; 
+proceedings of juntas, or councils, held to discuss the difficulties; 
+acts of the government at Mexico, etc. Those covering the period 
+1680-1682 consist of 243 folios, or twice that number of pages, 
+small folio size, of original manuscript. They are contained in 
+two expedientes, or groups, of documents. The first is entitled: 
+Auttos tocantes; al Alsamiento de los Yndios de la Provincia de 
+la Nueba Mexico. 1 The title of the second is: Autos Pertene- 
+cientes a el algamiento de los Yndios de la Proua del Nuevo 
+Mexico y la entrada, Y subgesos de ella que se higo para su recu- 
+peracion. 2 These documents were found several years ago in the 
+archives of Mexico by Dr. Herbert E. Bolton, and a complete tran- 
+script of them, as well as of those for the period following, have 
+been secured by him. 3 The two expedientes are cited hereinafter 
+as Auttos tocantes and Autos Pertenecientes, respectively. 
+
+There are indications that Bandelier, the authority on matters 
+pertaining to early New Mexico, has had access to these docu- 
+ments, but as he has not yet revealed the source or the exact 
+nature of his materials for this period, this fact has not been 
+determined. 4 At any rate, no published history of the revolt has 
+been based upon the original autos. In contrast with these, the 
+
+*It is further described as Num 27. de los Papeles del Supor. Govno. 
+Ano de 1681. Segundo quademo de Numo. 6. Pa. remitir a leon. Brio. 
+Don Pedro Valesques de la Gadena. Expediente no. 6. N. fojas 123. 
+
+2 It is further described as Varios Hechos de los Indios de Nuevo Mejioo 
+Numo 2o Ano de 1682 Expediente no. 2 y fojas 120. Srio. D. Pedro 
+Valasquez de la Gadena. 
+
+3 The transcripts were made under the immediate supervision of Mr. W. 
+E. Dunn, Dr. Bolton's assistant in the Mexican archives. The manu- 
+script of these autos is very hard to decipher, and no small credit is due 
+to Mr. Dunn and his co-laborer, Miss Dolores Hurtado, for their excellent 
+and expert work in helping to make these manuscripts available. 
+
+*After this paper had been written, Bandelier published his "Biblio- 
+graphical Introduction" to a Documentary History of the Rio Grande 
+Pueblos of New Mexico (Papers of the American School of Archaeology, 
+Number Thirteen). In that paper he mentions in a general way docu- 
+ments in the archives of Mexico relating to the revolt of 1680, but gives 
+no definite statement of their character. Bandelier (op. dt., p. 15) says 
+that "we must remain more or less in the dark as to the conditions and 
+the details of events prior to 1692." From this we infer that he has not 
+seen the many hundreds of pages of original documents in the Mexican 
+archives dealing specifically with New Mexico between 1680 and 1692. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 95 
+
+Extractos, Davis's principal source, contain only summaries or 
+fragments of documents selected from the whole mass of originals, 
+and in bulk are only one-eighth or one-tenth as full as the orig- 
+inals, while the selection is not always the best. 1 
+
+With these and other available materials at my disposal, my 
+ultimate purpose is to give a fuller and more critical account of 
+the revolt as well as of the reconquest than either Davis or Ban- 
+croft were able to give with the sources at their command. The 
+aim of this paper, however, which is only a portion of a larger 
+and as yet incomplete monograph, is to tell only the story of the 
+organization and the outbreak of the revolt, together with the 
+defensive measures at once adopted by the Spaniards. It is not 
+purposed even to discuss, except in a summary and by no means 
+final manner, the actual conditions of the province at the time 
+of the revolt, nor the causes and events leading up to the out- 
+break. The sources used in this paper consist largely of the orig- 
+inal autos, as described above, for the period from August 9, 
+1680, to the 21st of that month. Some, however, dated as late as 
+the winter of 1680-1681, at which time Otermin was attempting a 
+reconquest of the province, have also been used. Other materials 
+have been secured from the Bancroft Collection. To a few docu- 
+ments for the period known to exist I have not yet had access, 
+but hope that they may be available for the revised and completed 
+monograph. 2 
+
+I. INTRODUCTION 
+
+That period of New Mexican history which may be called the 
+era of discovery and exploration lasted from 1540 to 1596. 3 Dur- 
+
+x My knowledge of the Extractos is based on the copy contained in the 
+Bancroft Collection, at the University of California, and on the notes 
+given by Bancroft and Bandelier. The title of these documents, as given 
+by Bancroft, is Otermin, Extractos de Doc. Hist. N. Mex., sacados de los 
+autos existentes en el oficio del Supremo gobierno de esta corte, que sobre 
+el Levantamiento del ano de 1680 formo Don Antonio de Otermin, gober- 
+nador y capitan general del mismo reino (Bancroft, Arizona and ~New 
+Mexico, 177). 
+
+2 See the catalogue of the Bandelier Collection, in the Report of the U. 8. 
+Commission to the Columbian Historical Exposition at Madrid, 1892-98, 
+pp. 305-326. Some of these are apparently documents contained in the 
+autos at my disposal. See also Bandelier's "Bibliographical Introduction/' 
+cited above, pp. 20-22, for other sources. 
+
+3 For the facts in this general summary of New Mexican history from 
+1540 to 1680 I am indebted largely to the following works: Bancroft, 
+
+
+
+96 Texas Historical Association Quarterly 
+
+ing those years there were several important exploring expeditions 
+into what is now New Mexico, the first and most significant of 
+which was that of Cc-ronado, 1540-42. Nothing permanent re- 
+sulted from this expedition, and partly because the Spaniards were 
+disappointed at not having found the great wealth which they had 
+come to believe existed in that country, New Mexico was practi- 
+cally forgotten for nearly forty years. With the expedition of 
+Father Rodriguez in 1581, however, interest was revived, and from 
+then until 1596 there were several expeditions into the territory, 
+the most important being that of Espejo in the years 1582-83. 
+The chief significance attached to these later entradas, aside from 
+the revival of interest, and additional ethnological and geographi- 
+cal knowledge gained, lies in the fact that a shorter route to the 
+New Mexican pueblos was opened up by crossing northern Chi- 
+huahua to the Rio Grande, and then proceeding up that river. 
+
+The actual conquest and occupation of New Mexico took place 
+in the years 1598-99 under Don Juan de Oiiate, a rich and promi- 
+nent citizen of Nueva Galicia. Omitting details, which are well 
+
+Arizona and New Mexico; Bandelier, "Contributions to the History of the 
+Southwestern Portion of the United States," in Papers of the Archaeologi- 
+cal Institute of America, American Series, V; Bandelier, "Historical In- 
+troduction to Studies Among the Sedentary Indians of New Mexico," in 
+Ibid., American Series, I; Davis, The Spanish Conquest of New Mexico; 
+Hakluyt, Early English Voyages to America, III; Lowery, Spanish Set- 
+tlements in the United States; Winship, "The Coronado Expedition," in 
+Fourteenth Annual Report of the Bureau of Ethnology, part I; Vetancur, 
+Chronica de la Provincia del Santo Evangelio de Mexico. Quarta parte 
+del Teatro Mexicano de los successos Beligiosos. Compuesta, etc. En 
+Mexico. Ano de 1697. 
+
+Concerning the spelling of the name of this author there is some con- 
+fusion. On the title-page, and also in the "Dedicatoria" of the edition of 
+the Cronica cited above, the author's name is given as Vetancur. In the 
+same volume the Menologio Franciscano is printed, but with a separate 
+title-page, undated, and with separate pagination. On this title-page, 
+and also in the "Protesta" of the Menologio the name is given as 
+Vetancurt. In 1698 the first, second and third parts of the Teatro 
+Mexicano were published in one volume; on the title-page, and in the 
+"Dedicatoria" of this volume the form Vetancurt is found again. In 1871 
+the Teatro Mexicano and the Menologio were reprinted in Mexico as vol- 
+umes VII, VIII, IX and X of the Biblioteca Historica de la Iberia, and 
+as volumes I, II, III and IV of Vetancurt's works. The first two volumes 
+(volumes VII and VIII of the Biblioteca) contain the first, second and 
+third parts of the Teatro. The third volume (volume IX of the Biblio- 
+teca) contains the Cronica . . . Cuarta Parte del Teatro Mexicano, 
+while the fourth volume (volume X of the Biblioteca) contains the 
+Menologio. In all four of these volumes, on the title-page and elsewhere, 
+the author's name is spelled Vetancurt. In the "Noticia sobre el Padre 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 97 
+
+known, it is sufficient here to state that according to the best 
+authorities Onate, with about four hundred men, of whom one 
+hundred and thirty were accompanied by their families, reached 
+the country of the Pueblo Indians in the early summer of 1598. 
+In July of that year they formally took possession of the province 
+at a junta of the representatives from thirty-four pueblos, and in 
+a short while the establishment of Spanish authority in ISTew 
+Mexico was complete. 
+
+The history of New Mexico as a Spanish province from 1598 to 
+1680 is little known in detail, due to the fact that when the 
+natives rose in revolt in the latter year they captured the archives 
+covering the events of that period and burned them in the plaza 
+of Santa Fe. From 1598 to 1620 the quarrels between the civil 
+and ecclesiastical authorities were the most noteworthy incidents, 
+and in the end they came near bringing destruction to the whole 
+colony. By 1630, however, the affairs were on a firmer footing, 
+and besides the fifty friars who ministered to many thousand 
+Christianized natives — more than 60,000 according to Bena- 
+vides 1 — there was also a garrison of two hundred and fifty sol- 
+diers stationed at Santa Fe. For the period from 1630 to 1680 
+
+Vetancurt," published in the first volume of the 1871 edition, the editor 
+states that the writer in question himself signed his name with the final 
+"t." From the foregoing, therefore, it seems that his name was Vetancurt. 
+Inasmuch as all the citations in this article are to the 1697 edition of the 
+Gronica, I have consistently spelled the author's name as it appears in 
+that book. Bancroft, in the list of authorities given in his Arizona and 
+New Mexico, spells the name Vetancurt, but in the text and footnotes 
+Vetancur. 
+
+Misleading statements in regard to the Teatro Mexicano have appeared 
+in the works of other modern writers. For instance, Bandelier says, 
+"Sixty-eight years after Benavides' time the Teatro Mexicano of the Fran- 
+ciscan Fray Agustin de Vetancurt was published. The third and fourth 
+parts of this important work, namely the Gronica de la Provincia del 
+Santo Evangelio de Mexico and the Menologio Franciscano are of the 
+highest value." (Papers of the American School of Archaeology, Number 
+13: Documentary History of the Rio Grande Pueblos, Bibliographical In- 
+troduction, p. 19.) As a matter of fact the whole of the Teatro was not 
+published in 1698, but only the first three parts; the fourth part, the 
+Gronica, as is pointed out above, was published in 1697. Moreover, the 
+Menologio is not a part of the Teatro, although it is bound with the 1697 
+edition of the Gronica. Hodge {Handbook of American Indians, Part II, 
+p. 1219) repeats the mistake by Bandelier just pointed out. I may add 
+that my knowledge of the Teatro Mexicano and the Menologio Franciscano 
+is based on an examination of the 1697, 1698 and 1871 editions of these 
+works. 
+
+benavides, "Memorial," translated in The Land of Sunshine, vol. XIII. 
+
+
+
+98 Texas Historical Association Quarterly 
+
+few authoritative sources have as yet come to light, and only occa- 
+sional references to what was going on. During this time there 
+were several expeditions to the Texas frontier, while the internal 
+dissensions were renewed. But most important of all was the 
+growing discontent of the natives. Interfered with in their eco- 
+nomic and religious activities, they frequently plotted how they 
+might throw off the yoke of oppression, and between 1645 and 
+1675 there were several attempts at armed rebellion. All of these, 
+however, were easily suppressed, and it was not until 1680 that a 
+revolt was successfully put into operation. 
+
+In this paper only a bare mention of what seems to have been 
+the underlying causes of the revolt will be attempted, the full dis- 
+cussion being reserved for the complete story. 1 In the first place, 
+as noted above, the efforts of the Spaniards to suppress not only 
+the religious beliefs but also the ancient habits and customs of 
+the Indians in other respects, and to make them conform to 
+European methods of living, created friction between the two 
+races. The Indians, however, continued well grounded in their 
+native religious beliefs and practices, 2 and the Spaniards found 
+it practically impossible to suppress them either by the number 
+of missionaries brought in, or by the severity of the punish- 
+ments inflicted. In 1675 these "superstitious practices" reached 
+such alarming extremes that Governor Trevino determined to 
+stamp them out for good. Having captured forty-seven medicine 
+men, who were alleged to be guilty of sorcery and withcraft, he 
+hanged three of them, as a warning to future soothsayers, and in- 
+flicted severe punishment upon the others, among whom was a 
+certain native named Pope. Davis 2 has a wrong impression of the 
+
+J The following original documents have been consulted for the causes 
+of the revolt: "(Declaracion) de diego Lopes," in Autos Pertenecientes, 
+55-56; "declaracion de un Yndio Xptiano de los alsados que se cojio en el 
+Camino," in Auttos tocantes, 12-13; Auto of Otermin, in Auttos tocantes, 
+1-2; Ibid., 13; "deelarasson del sarjento mor, luis de quintana," in Autos 
+Pertenecientes, 50-51; Auto of Ayeta, in Ibid., 59; "declaracion de Josephe 
+Yndio Ladino — ," in Ibid., 24; "declaracion de Po. gargia Yndio de nacion 
+tagno Natural de las Salinas," in Auttos tocantes, 10-11; "declaracion 
+(del Indio Juan)," in Autos Pertenecientes, 22; "Declarasion de Pedro 
+naranjo de nacion queres," in Ibid., 26-27; "Auto y diligengia (de 
+Otermin)," in Auttos tocantes, 5-7; "declaracion de un indio alsado," in 
+Ibid., 9. 
+
+2 "( Declaracion) de diego Lopes," in Autos Pertenecientes, 55-56. 
+
+s The Spanish Conquest of New Mexico, 285. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 99 
+
+part which Pope took in the affairs of 1675. He makes the state- 
+ment that this Indian was the leader of a band of seventy Tewa 
+warriors who went down to Santa Fe to demand the release of 
+the forty-seven imprisoned medicine men. Pope, however, was 
+one of the medicine men whose release the Tewa warriors effec- 
+tively demanded of Governor Trevino. 1 The story of the activities 
+of Pope from that time until 1680 are most interesting. On being 
+released from captivity in 1675, he returned to his pueblo, smarting 
+under the punishment he had received, and full of resentment 
+for the Spaniards. He at once began making preparations for a 
+general revolt, and being driven from San Juan by the continued 
+persecutions of the maestro de campo, Francisco Xavier, he moved 
+his base of operations to Taos. There he arrogated unto him- 
+self supernatural power, claiming to be directed in all his move- 
+ments by three infernal spirits named Caudi, Tilini, and Tleume, 
+who visited him in the estufa of that pueblo. These spirits, it 
+was believed, were working for a revolt in conjunction with the 
+lieutenant of their war god, Montezuma, in the far off land 
+of Po-he-yemu. The combined influences of all these beliefs 
+cannot be overestimated. Other miscellaneous influences, such as 
+the offering of prizes to the warriors by the chiefs; the belief 
+that the Spaniards could all be driven out of the country; and 
+the almost universal desire to return to their ancient customs, all 
+operated to make the revolt of the Indians general. 
+
+Before taking up the subject of the organization of the revolt, 
+a few words are necessary on the general conditions in New Mex- 
+ico in 1680. At that time there were approximately 2,800 Span- 
+ish inhabitants in the province. Of this number the majority 
+were settlers of the southern district, known as Eio Aba jo, while 
+the rest were for the most part living in the vicinity of the villa 
+of Santa Pe. The occupation of the people was largely stock 
+raising and intensive agriculture, and, while there was no regular 
+presidio, there were a number of regular soldiers with headquarters 
+at the villa. Besides the settlers and soldiers, there were the thir- 
+ty-two. 2 Franciscan missionaries distributed throughout the 
+
+1 See " ( Declaracion ) de diego Lopes," in Autos Pertenecientes, 56; Testi- 
+mony of Ayeta, in Ibid., 60. 
+
+2 Bancroft, Arizona and New Mexico, p. 179. 
+
+
+
+100 Texas Historical Association Quarterly 
+
+province. The Governor and Captain- General was Don Antonio 
+de Otermin, while his appointee, Alonso Garcia, served as Lieu- 
+tenant-Governor and Captain-General in Eio Abajo. 
+
+The Indian situation deserves a somewhat fuller treatment. The 
+number of Christianized natives was about 16,000. This did not 
+include the heathen tribes who were allied with the revolters, and 
+who occupied territory extending more than two hundred leagues 
+from Santa Fe. 1 The Pueblo Indians of New Mexico comprised 
+three linguistic groups or stocks — the Zunian, the Tanoan, and the 
+Keresean (Queres). The Zunian family occupied three pueblos 
+in the extreme western part of New Mexico, and its total popula- 
+tion numbered at that time about 2,500 inhabitants. The other 
+two families were located in the valley of the Eio Grande, where 
+they were divided into a number of tribes, or nations, as the Span- 
+iards spoke of them, each of which was practically independent of 
+any tribal or national domination, and free to act as its own coun- 
+cils saw fit. Of these two families the Tanoan was the largest, 
+and comprised the five important tribes of the Piros, Tigua 
+(Tiguas), Tanos (Tagnos), Jemez (X ernes or Hemes), and Tewa 
+(Teguas) Indians. 2 The Keresean family was not nearly so large. 
+It was divided into the Western and Eastern groups, the former 
+comprising the inhabitants of the pueblo of Acoma and its en- 
+virons, and the latter occupying the country north of the junction 
+of the Eio Grande and Eio Jemez, and commonly known as the 
+Queres nation. It is thus seen that there were six important 
+tribe-nations in the Eio Grande valley. Of these only the Piros 
+remained friendly to the Spaniards. Other details concerning in- 
+dividual tribes with citations of sources are given farther on. 
+
+No story connected with the Pueblo Indians of New Mexico 
+would be adequate without some description, however brief and 
+incomplete, of the large communal village-houses of these people, 
+known as pueblos, which have excited the admiration and wonder 
+of civilized men since Coronado's day. These houses, several of 
+which are still standing, much as they were in 1680, were fre- 
+
+1 Auto of the Cabildo of Santa F6, in Auttos tocantes, 73-75. 
+
+2 In the spelling of the names of the Indian tribes and pueblos I have 
+taken the forms used in Hodge, Handbook of American Indians, as my 
+standard. In the documentary matter used, there is, as a usual thing, 
+a variety of forms for all these names. Tewa and Tanos, however, are 
+practically always spelled Teguas and Tagnos. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 101 
+
+quently from three to seven stories high, and were built of adobe 
+brick, stone, and mortar with walls several feet thick. The ground 
+floor of a pueblo was used only for storerooms and granaries for 
+the whole tribe. They had no doors, windows, or other openings 
+in the walls, the only means of access being by ladders to the flat 
+roof above, and then down through a trap door. Several feet back 
+from the edge of the roof of the first story were erected the walls 
+of the second story, and above it similarly, in the manner of re- 
+treating terraces, were the other stories, decreasing in size as the 
+pueblo rose. These upper stories had doors and windows opening 
+out on the flat roofs of the ones just below them, though the only 
+means of access from one story to another consisted of ladders, 
+just as these were used also in getting to the first roof. The 
+object in this was purely a defensive one, since the Indians could 
+pull up their ladders behind them and thus convert their pueblo 
+into a veritable fortress, from the terraces of which they could 
+shoot arrows and hurl stones at an enemy without much danger to 
+themselves. Some of these pueblos had as many as six hundred 
+apartments, and were easily able to hold one thousand or more 
+persons. Sometimes there were three or four of these buildings 
+so arranged as to form a square or open court between them, in 
+the center of which was the estufa, or religious and social meeting 
+place of the whole tribe. It is thus seen that in the construction 
+of their pueblos the Indians of New Mexico combined with the 
+idea of defense that of adapting their houses to their communal 
+system of government. With danger from the wandering and war- 
+like Apache and Navajo Indians removed, however, and with mod- 
+ern influences surrounding these people, many of the pueblos are 
+now being abandoned and are rapidly falling into decay. 
+
+II. THE ORGANIZATION OF THE REVOLT 
+
+1. The Plans of the Allies 
+
+The many revolutionary meetings of the chiefs and medicine 
+men of the northern pueblos and the personal influence of Pope 
+finally resulted in the formulation of plans for a general revolt. 
+The greatest secrecy, however, was enjoined. Only the leaders 
+were entrusted with the plot until a short while before the out- 
+break; and because Pope believed that his own son-in-law, Nicolas 
+
+
+
+102 Texas Historical Association Quarterly 
+
+Bua, Indian governor of the pueblo of San Juan, was planning to 
+inform the Spaniards of their evil intentions, he killed him in 
+his own house. 1 The plans as arranged were for the Indians of 
+the different -pueblos all over the province at a set time, suddenly 
+to seize the arms of the unsuspecting Spaniards in their midst, 
+fall upon them, and put an end to as many of them as possible, 
+sparing neither men, women, children, nor missionaries. 2 All 
+the roads were to be guarded and every avenue of escape blocked 
+for the inhabitants of the outlying districts; while the villa of 
+Santa Pe was to be cut off from the more populous settlements 
+of Eio Aba jo, by the occupation of a district of more than thirty 
+leagues extent in the center of the province. 3 With all the pueblos, 
+mountain slopes, and paths infested by Pueblo warriors, who were 
+to be aided by their ancient enemies, the Apaches, 4 it was thought 
+that the destruction of the Governor, the people of the villa, and 
+the few settlers from outside who might take refuge there, would 
+be inevitable, while those who escaped the general slaughter in 
+Eio Abajo would be killed by the allies of the Pueblos, the Mansos 
+Indians to the south, 5 near El Paso. Having meted out their 
+vengeance on the settlers of the different jurisdictions, robbed 
+their houses, driven off the horses and cattle from their haciendas 
+and estancias, burned the churches, and profaned and destroyed 
+their sacred contents, the whole body of warriors from all over 
+the province was to assemble at Santa Fe, 6 where the final scenes 
+of the general slaughter, as they thought, would be enacted, and 
+the last vestige of Spanish authority in New Mexico overthrown, 
+after which the natives would return to their ancient customs. 
+
+ia Declaracion (del Indio Juan)," in Autos Pertenecientes, 21. 
+
+2 Auto of the Cabildo of Santa F§, in Auttos tocantes, 73-75. 
+
+3 "Autto de Junta de guerra," in Auttos tocantes, 61-62. 
+
+*Auto of Otermin, in Auttos tocantes, 1 ; "Auto y dilijencia," in Ibid., 6 ; 
+"Auto (de Otermin) : Salieron el dia 22," in Ibid., 7. Just how much aid 
+the Pueblos were expecting from the Apaches cannot be inferred. That 
+it was the current belief that aid was to be had from them, however, the 
+documents noted above, as well as others cited below, state clearly. On 
+the other hand it cannot be determined how many Apache tribes did take 
+sides with the Pueblos, nor just how much aid they were to them. It is 
+definitely stated, however, that the Apaches in Northern New Mexico took 
+part in the massacre of the Spaniards there (Auttos tocantes, 22). 
+
+5 Auto of the Cabildo of Santa Fe", in Auttos tocantes, 73-75. 
+
+6 "Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 7-8. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico m 1680 103 
+
+2. The Arrangement of the Date, and the Notification of the 
+
+Pueblos 
+
+With the plans for the rebellion formulated, and with practi- 
+cally all the natives of the entire province ready to obey his com- 
+mands, Pope had now only to name the day. Acting, as he said, 
+under the orders of the three infernal spirits in the estufa of 
+Taos, 1 he sent out a cord with some knots tied in it to represent 
+the number of days that should intervene before the revolt. 
+Davis 2 erroneously states that these knots designated the 10th as 
+the day for the uprising, while Bancroft 3 is under the impression 
+that the 13th was meant. The evidence shows conclusively, how- 
+ever, that the knots indicated the 11th of August as the date set 
+for the outbreak of the revolt. 4 The cord was carried from pueblo 
+
+lu Declarasion de Pedro naranjo de nacion queres," in Autos Pertene- 
+cientes, 27. 
+
+2 The Spanish Conquest of New Mexico, 288-290. 
+
+3 Arizona and New Mexico, 176. 
+
+4 Regarding the date originally arranged for the revolt, and the date 
+which the knotted cord signified, there is some confusion. The original 
+plan seems to have been to rise on the 13th, for on the 9th Otermin 
+in Santa Fe received three reports to that effect from three different 
+and widely separated sources. The first one of these was from the Father 
+Visitor Fray Juan Bernal at Galisteo, the second from the Father 
+Preacher Fray Fernando de Velasco at Pecos, and the third from the 
+alcalde mayor Marcos de Dehezas at Taos. On the same day, moreover, 
+the Indian governors and captains of the Tanos pueblos, and those of San 
+Marcos and La Ci6nega, who were all unwilling to agree to the plans as 
+presented to them by the representatives from Tesuque, named Catua and 
+Omtua, betrayed these plans to the Governor, stating to him that the 
+13th was the day set, but they made no reference to a knotted cord. 
+However, Catua and Omtua, on being arrested and brought before Oter- 
+min, testified, also on the 9th, that they had been given a cord with two 
+knots in it, to carry to the Tanos, San Marcos, and La Cienega chiefs, 
+and that this signified that only two days remained before they were 
+all to revolt. ( . . . "dandoles dos nudos en vna correa de gamusa 
+que significaban los dos dias que faltaban pa. la execusion de su traision.") 
+This would make the 11th the date settled upon, and that date is further 
+established by the testimony of a Queres Indian, named Pedro Naranjo, 
+who was examined by Otermin in 1681, when the latter was attempting a 
+reconquest of the province, and who testified definitely that Catua and 
+Omtua were captured two days before the time set for the revolt. 
+( . . . "y tteniendolo assi dispuesto dos dias antes de la ejecucion 
+por Tener noticia su ssa, y auer presso dos Yndios Conplices del pueblo 
+de tesuque.") 
+
+The question now arises, why did the Tanos chiefs who had just been 
+visited by Catua and Omtua tell Otermin that the date agreed upon was 
+the 13th? The following answer is suggested: As has already been 
+stated the original date agreed upon seems to have been the 13th, but 
+
+
+
+104 Texas Historical Association Quarterly 
+
+to pueblo by the swiftest runners, the chiefs of each receiving it 
+and passing it on to those in the next. 1 In this way the message 
+sped through the whole province as far south as Isleta, 2 only the 
+Piros nation being slighted. The bearers were enjoined to the 
+strictest secrecy, and were threatened with death if they revealed 
+to improper persons the significance of the cord. 3 
+
+evidently, for some reason not stated, this date was changed. Accord- 
+ingly, when Catua and Omtua reached the Tanos pueblos, finding their 
+chiefs opposed to the revolt, and fearing to divulge the new date, they 
+probably led them to believe that the 13th was still the date agreed upon, 
+in this way making excuse for their presence among them. Not know- 
+ing of their deception, therefore, the chiefs told Otermln that the date 
+for the revolt was the 13th. For the evidence on this subject see: Auto 
+of Otermln, in Auttos tocantes, 1-2; "declaration (del Indio Juan)," in 
+Autos Pertenecientes, 22; "Declaration de Pedro naranjo de nagion queres," 
+in Ibid., 27. 
+
+^'Declaracion (del Indio Juan)," in Autos Pertenecientes, 22; "Declara- 
+sion de Pedro naranjo de nagion queres," in Autos Pertenecientes, 27. 
+
+2 It is possible that the same cord did not pass to all the pueblos, for 
+it is mentioned in one place as being a leather strap (vna correa de 
+gamusa), and in another as being made of the fibers of plants (Un 
+mecate de palmilla) . 
+
+3 As to the full meaning of the knotted cord there is also some con- 
+fusion. All the testimony on this subject is plain in stating that the 
+number of knots signified the number of days that were to intervene be- 
+fore the revolt. (See: Testimony of Catua and Omtua, Auto of Otermin, 
+Auttos tocantes, 1-2; "declaration del Indio Juan)," in Autos Pertene- 
+cientes, 22; "Declarasion de Pedro naranjo de nagion queres," in Ibid., 
+27.) Pedro Naranjo, however, the last Indian deponent who makes any 
+reference to the subject, says, further, that the cord ran through all the 
+pueblos of the kingdom, in order that whatever pueblo might join in it 
+should untie a knot in sign of obedience, and by the remaining knots 
+they would know the days that were lacking for the revolt. ( . . . "y 
+le dijeron que hiciesse Un mecate de palmilla y en el amarrasse Vnos 
+nudos que era la Significacion de los dias que hauian de Tardar en 
+algarsse y que dho mecatte Corrio por Todos pueblos del reyno pa 
+aquel que Viniesse en ello desattasse Vn nudos en senal de obedegimiento 
+y por los demas nudos Congieran los dias falttauan y estto fue con pena 
+de muertte a los que no vinieran en ellos" . . .) The only explana- 
+tion for such a statement is that the Indian confused the time element 
+with the way the pueblos were to signify their obedience to the order of 
+the allies to make the revolt general. This inference is supported, fur- 
+ther along, by the statement of the same Indian to the effect that all 
+the pueblos had been instructed to make known their intention of joining 
+in the treason by smoke signals. ( ... "y en el senal de auisso 
+de hauer admittido la traycion Y alebossias lebantassen Vmos de lo dho 
+en cada Vno de por ssi" . . .) In drawing my conclusion on this sub- 
+ject I think, therefore, that the preponderance of evidence shows that the 
+knotted cord was primarily a means of notifying the pueblos of the date 
+determined upon, and that the sign of their obedience was not to be shown 
+by untying a knot, as Davis concluded. The evidence, however, does im- 
+ply that some knots in the cord were untied, for the Indian Juan stated 
+that Pope tied a number of knots in the cord, while Catua and Omtua 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 105 
+
+S. The Discovery of the Plot, and the Premature Uprising 
+
+Notwithstanding the strict secrecy that was enjoined upon the 
+bearers of the knotted cord, the plot was discovered on the 9th of 
+August, only two days before the uprising was to take place. 
+Davis says that "two days before the time fixed upon, two In- 
+dians of Tezuque went down to Santa Fe, and divulged the con- 
+spiracy to the Spanish governor. They were parties to it, but be- 
+trayed their country and the cause to the enemy / n In this state- 
+ment the writer has again conveyed a wrong impression, for the 
+two Indians of Tesuque did not voluntarily go down to Santa 
+Fe to divulge the plans of the allies. The facts in the case are 
+as follows: On August 9 Otermin learned from the Tanos, San 
+Marcos, and La Cienega chiefs that two Indians named Catua 
+and Omtua had brought them the order to take part in the con- 
+templated revolt. Immediately upon learning this, Otermin de- 
+spatched the maestro de campo, Francisco Gomez Eobledo, to 
+arrest Catua and Omtua, and by him on the same day they were 
+carried as prisoners before the Governor. Having been duly sworn 
+to tell the truth, these Indians stated all that they knew con- 
+cerning the revolt. They testified that two knots in a cord, which 
+signified the number of days that were to intervene before the re- 
+volt, had been given to them to carry in all secrecy to the Tanos, 
+San Marcos, and La Cienega chiefs; that with it they carried the 
+threat of the allies that any Indian or pueblo not taking part in 
+the revolt would be destroyed; and that the chiefs of some of the 
+pueblos had been unwilling to receive the message which they car- 
+ried. Concerning the causes of the revolt they stated that they 
+knew nothing, since they had not taken part in the councils of the 
+old men of the northern pueblos, where the plans for the revolt 
+were formulated. 2 
+
+testified that when it was given to them it had only two knots. It is 
+reasonable to suppose, therefore, that for every day that passed while the 
+cord was in the process of circulation, one knot was taken out in order to 
+avoid confusion in the matter of the date. This last testimony of Catua 
+and Omtua also implies that a knot was not to be taken out by each 
+pueblo in sign of obedience, for there were yet to be visited three Tanos 
+pueblos and those of San Marcos and La Ci&nega when Catua and Omtua 
+started on their mission from Tesuque, with only two knots in the cord. 
+
+x The Spanish Conquest of New Mexico, 290. 
+
+2 Auto of Otermin, in Auttos tocantes, I. 
+
+
+
+106 Texas Historical Association Quarterly 
+
+The capture of Catua and Omtua created consternation among 
+the other natives of Tesuque, and, believing that their plans were 
+discovered, they resolved upon haste as being their only hope to 
+successfully carry out the revolt. Accordingly, it was decided 
+that the plans should be put into execution prematurely that 
+night, 1 It took time to spread the news, but practically all the 
+northern pueblos, including San Juan and Taos, were notified in 
+time to begin the revolt at about daybreak of the morning of Sat- 
+urday, iiugust 10. 2 In the more distant pueblos, however, as 
+Santo Domingo and Jemez, and those of Bio Aba jo, the attack 
+began later in the day, since it took the messengers from Tesuque 
+longer to reach them. 3 It is plain, therefore, that the statement 
+of Otermin that at one hour of the same day the revolt began all 
+over the province, though essentially the fact, is not literally true. 4 
+
+III. THE OUTBREAK IN" THE PUEBLOS 
+
+The actual outbreak of the revolt, as has been stated, took place 
+on the morning of the 10th of August. It is my plan now to set 
+forth this revolt as it actually occurred in the different pueblos. 
+In many cases the evidence is far from being as full as is neces- 
+sary for a clear understanding, while in other places there are 
+conflicting statements not a little confusing. From all the avail- 
+able data bearing on each pueblo, however, an attempt has been 
+made to put together the story for that particular place. The 
+treatment of the subject has been from a purely geographical 
+standpoint, beginning at the north, the hotbed of discontent, and 
+proceeding south, though it has been found that in most cases the 
+geographical divisions agree with the tribal. 
+
+lu Declarasion de Pedro naranjo de nagion queres" in Autos Pertenecien- 
+tes, 27. . . . "y auer presso Yndios Conplices del pueblo de tesuque 
+executaron de ynprouisso aquella noche por parecerles eran ya descu- 
+biertos." . . . 
+
+2 "Auto y declarasion del mro de camPo Franco gomez," in Auttos 
+tocantes, 4; "declarasion de Po hidalgo . . . Soldado," in Ibid., 2. 
+
+% Auto of Garcia, in Auttos tocantes, 17-19; Auto of Garcia, in Ibid., 
+21-22. 
+
+*Auto of Otermin, in Auttos tocantes, 86-87. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 107 
+
+1. At Taos and Picuris 
+
+In the extreme northern part of the province of New Mexico 
+were the two large and populous Tigua pueblos of Taos and 
+Picuris (Pecuries) . These towns were only three leagues apart, the 
+former being situated in a fine valley, the latter upon a height. 
+The native populations in 1680 numbered 2,000 and 3,000 souls 
+respectively. 1 Being of the same tribal stock, these two pueblos 
+were closely and harmoniously allied in all their movements. A 
+previous attempt of the Taoans to free themselves from Spanish 
+rule, which attempt had been harshly suppressed, 2 had doubtless 
+taught them the strength and value of unity. In the organiza- 
+tion of the present revolt the chiefs and medicine men of these 
+pueblos, among whom El Saca of Taos and Don Luis Tupatu of 
+Picuris 3 deserve especial mention, played an important part in 
+the councils of the allies. It was to Taos, moreover, that Pope 
+moved his base of operations, when driven from his own pueblo 
+by the threats of the Secretary of Government and War, Francisco 
+Xavier, who desired to punish him for his alleged continued 
+witchcraft. 4 In an estufa of Taos also were the three infernal 
+spirits who were supposed to be guiding the movements of Pope, 
+and it was from here that the knotted cord, calling the Indians to 
+action on a certain day, was despatched to the other pueblos of the 
+province. 5 
+
+The Spanish settlers in the vicinity of these pueblos were not 
+altogether without warning that the Indians were planning a 
+revolt, but at these places, as at the others where the news leaked 
+out, there was confusion as to the date agreed upon; and whereas 
+the revolt was not expected until the night of the 13th, it actually 
+took place, 6 as has been seen, on the 10th of August. Early in 
+the morning of that day the Taoans and their allies, the Apaches, 
+
+^etancur, Chronica de la Provincia del Santo Evangelio de Mexico, 101. 
+
+2 Auto of the Cabildo of Santa Fe, in Auttos tocantes, 73-75. There is 
+no date given for this revolt. 
+
+3 "Declaracion (del Indio Juan)/' in Autos Pertenecientes, 21 and 23. 
+
+4 "Declarasion de Pedro naranjo de nagion queres," in Autos Pertene- 
+cientes, 27. 
+
+5 IUd. 
+
+6 Auto of Otermin, in Auttos tocantes, 1; "Dilijencia Y declaracion — ," 
+IUd., 4. 
+
+
+
+108 
+
+
+
+Texas Historical Association Quarterly 
+
+
+
+
+Pueblo Revolt of 1680. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 109 
+
+fell upon the settlers and missionaries of the valley, numbering 
+seventy or more persons in all/ and, in the general slaughter that 
+followed, only two escaped. These were the sarjentos mayores 
+Sebastian de Herrera and Don Fernando de Chavez, who, leaving 
+their wives and children dead in the pueblo, by righting and de- 
+fending themselves as best they could, finally made their way 
+through the devastated districts, and, on the seventh day after the 
+general convocation, came in sight of the villa, which was then 
+being besieged by a large force of the allied nations. 2 Being un- 
+able to enter, they continued on their way south, and on the 20th 
+of the month joined Garcia's division of refugees below Isleta. 3 
+At Picuris there was the same general slaughter of Spaniards and 
+missionaries, there being no record in my sources of any that 
+escaped from there, nor, in fact, of the number that were living 
+there at that time. In both Taos and Picuris the churches were 
+either burned or profaned, the fields and houses of the Spaniards 
+plundered, and many other devastations committed by the Indians. 4 
+Meanwhile the Taos and Picuris Indians, having meted out 
+vengeance on the Spaniards in their midst, and having laid waste 
+their fields and other property, joined the Tewa Indians and 
+moved on to Santa Fe, which was already under siege by the 
+Pecos and Tanos Indians. They reached it just in time to fur- 
+nish much needed reinforcements for the allies. 5 
+
+2. The Revolt of the Tewa Nation 
+
+(1) Location, Population, and Revolutionary Activities of the 
+Tewa Pueblos, — Extending north and northwest from the villa of 
+Santa Fe to the junction of Rio Grande and Eio Chama, forming 
+a kind of rough oval, though with no well defined boundaries, was, 
+
+x Auttos tocantes, 22-23. The documentary matter found in Auttos 
+tocantes, folios 17-29, consists of miscellaneous papers drawn up by the 
+lieutenant-governor, Alonso Garcia, and his subordinate officers in Rio 
+Abajo, following the outbreak of the revolt there. All this matter, aggre- 
+gating thirteen folios, was incorporated with the Autos and other official 
+records of Otermin. None of the Garcia documents, however, have cap- 
+tions or marginal titles; it has, therefore, not been practical to cite them 
+by title, but reference is made to them by their folio numbers. 
+
+2 Auto of Garcia, in Auttos tocantes, 21-22. 
+
+3 Ibid. 
+
+*"Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 7-8. 
+
+5 "Auto y diligencia (de Otermin )," in Auttos tocantes, 5-7. 
+
+
+
+110 Texas Historical Association Quarterly 
+
+and still is, the country of the Tewa Indians. 1 In 1680 the pop- 
+ulation of this nation amounted to about 2,200 people, distributed 
+among six pueblos and two small settlements. Three of the 
+pueblos, San Ildefonso, Santa Clara, and San Juan were on the 
+west bank of the Eio Grande. Of these the largest was that of 
+San Ildefonso, whose population was about eight hundred souls, 2 
+and, strange to say, it is the only pueblo of this nation whose part 
+in the revolt receives no mention in the documentary sources used, 
+except that one of its chiefs, Francisco, is mentioned as having 
+been a colleague of Pope. 3 The other pueblos, Tesuque, Pojoaque 
+(Posoaque), and Nambe (Nanve) — the population of the latter 
+included that of the small outlying settlements of Jacona and 
+Cuyamunque 4 {Guy a Mungue) — were all east of the river, and 
+north of the villa of Santa Fe. With respect to its allies — the 
+populous Jemez pueblos to the southwest, Pecos to the southeast, 
+and Taos and Picuris to the north 5 — the Tewa nation, therefore, 
+occupied a most strategic position for organizing and directing 
+the revolutionary movements ; and to its inhabitants must be given 
+the chief credit not only for the organization of the revolt, but 
+for its having been so successfully carried out, even when the dis- 
+covery of the plans called for immediate and premature action on 
+their part. 
+
+(2) The Outbreak at Tesuque and Cuyamunque. — About two 
+leagues north of the villa of Santa Fe was the small pueblo of 
+
+x Teguas in the contemporary documents of that period, though written 
+Tewa, or Tehuas by modern scholars. 
+
+2 For the population of all these pueblos, see Vetancur, Chronica de la 
+Prcvincia del Santo Evangelio de Mexico, 100-101. 
+
+3 "Declarasion de Josephe Yndio Ladino — ," in Autos Pertenecientes, 24. 
+
+4 Vetancur, Chronica de la Provincia del Santo Evangelio de Mexico, 
+100. 
+
+5 Vetancur gives the population of the northern pueblos in 1680 as fol- 
+lows: Picuris, 3,000; Taos, 2,000; Jemez Nation, 5,000; Tewa Nation, 
+2,200. He does not estimate the population of Pecos, though Hodge 
+(Handbook of the American Indians, Part 2, 325), places it at 2,000 for 
+that year. The total of all these is over 14,000, and does not necessarily 
+conflict with the estimate made by Otermfn and others that the Chris- 
+tian revolters of the entire province numbered 16,000, for it is hardly to 
+be supposed that all the Pueblo Indians were Christianized. With such 
+a force as these northern pueblos alone represented it is not surprising 
+that many of the Indians in the other nations joined in the revolt, who 
+would not otherwise have done so, especially when the invitation from 
+these pueblos was combined with the threat of destruction in case they 
+should refuse. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 HI 
+
+Tesuque, containing some two hundred inhabitants. Of all the 
+Tewa pueblos none was more revolutionary than this, whose 
+chiefs had long occupied a place in the councils of the allies. 1 It 
+is largely to the credit of this pueblo that plans for an immediate 
+revolt were determined upon when the two messengers, Catua and 
+Omtua, were arrested in Tesuque on August 9. For, believing 
+that the conspiracy was discovered, the Indians of Tesuque noti- 
+fied the other pueblos in the province in time to begin the revolt 
+at practically the same hour as had been the original plan. More- 
+over, Tesuque itself seems to have been the pueblo to strike the 
+first blow in the revolt, for as early as the evening of Friday the 
+9th — doubtless after the arrest of Catua and Omtua — a Spaniard 
+named Cristobal de Herrera was killed there, though no details 
+are recorded for this incident. 2 The real character of their deter- 
+mination, however, is shown by their attack the next morning on 
+Father Juan Pio and a soldier named Pedro Hidalgo. According 
+to the statement of the latter, before daybreak on the morning of 
+August 10, he started out from Santa Fe to Tesuque, accompany- 
+ing Father Pio, who was going there to say mass. 3 On reaching 
+that pueblo they found it entirely deserted. But, proceeding, they 
+overtook the inhabitants of Tesuque and Cuyamunque, 4 about a 
+quarter of a league from the former pueblo, where they found 
+many of the Indians painted in war colors, and armed with bows, 
+arrows, lances, and shields. Father Pio, when he had drawn near 
+to them, boldly asked, "What does this mean, my children, are 
+you crazy? Do not disquiet yourselves, for I will aid you and 
+will die a thousand deaths for you." And passing quickly on to 
+summon back to the pueblo the main body of the people, who 
+were going toward the mountain, in order that he might say mass 
+for them, he entered a ravine, while Hidalgo was stationed on a 
+
+1 Auto of Otermfn, in Auttos tocantes, 1; "auto y dilijencia," Ibid., 5-7. 
+
+2 "Declarasion de Po hidalgo . . . Soldado," in Auttos tocantes, 2. 
+
+3 According to Vetancur, Pio was the resident padre at Tesuque, but 
+owing to the fact that only the day before Otermin had learned of the 
+plot of the Indians, he had probably gone into the villa over night for 
+safety, and was returning the next morning, accompanied by a soldier as 
+a guard. 
+
+4 Cuyamunque was a small settlement about a league north of Tesuque, 
+and owing to the small number of its inhabitants they had doubtless 
+joined with those of Tesuque for protection. 
+
+
+
+l\2 Texas Historical Association Quarterly 
+
+knoll to intercept any who might pass that way. While waiting 
+there Hidalgo saw an Indian named El Obi come out of the 
+ravine with a shield which, the priest had carried, and also a little 
+later he saw the interpreter of the pueblo, named Nicolas, painted 
+with clay, and bespattered with blood, come out from the same 
+place. These and others approached him, caught his horse by the 
+bridle reins, and took away his sword and hat. Fearing injury 
+at their hands, he seized his arquebus, put spurs to his horse, and 
+was able to escape to the plain below, even dragging for some dis- 
+tance those who held on to him, while those from above shot many 
+arrows at him, without effect. The priest did not come out, and 
+Hidalgo judged, from what he had seen and experienced, that he 
+must have been killed, and so hastened back to the villa, reaching 
+there about seven o'clock in the morning. 1 
+
+(3) The Outbreak at Nambe and Pojoaque. — Closely associ- 
+ated with the neighboring pueblos, and with their chiefs repre- 
+sented in the councils of the allies, were the two small pueblos of 
+Nambe and Pojoaque. The latter was one of the smallest of the 
+Tewa pueblos, though its population at that time cannot be de- 
+termined, and it was situated less than a league west of Nambe. 
+The pueblo of Nambe was about three leagues from Tesuque, and, 
+including the nearby settlements of Jacona and Cuyamunque, had 
+a population of six hundred Indians. The Indians of Cuya- 
+munque, as has already been noted, joined the Tesuque Indians in 
+the revolt, and, though no mention is made of the fact, it is prob- 
+able that the small number at the settlement of Jacona joined 
+those of the pueblo of Nambe, doubtless feeling insecure at such a 
+time of unrest. 
+
+In both Nambe and Pojoaque (for which the available records 
+are very meagre), the revolt began at about the same time as in 
+the other pueblos. When the maestro de campo, Francisco Gomez, 
+who was despatched by Otermin with a squad of soldiers to re- 
+connoiter the Tewa pueblos, returned to the villa on August 12, 
+he reported among the dead at Nambe, Fray Tomas de Torres, 
+Sebastian de Torres and his wife, and others whose names he did 
+not give. At the same time he found that in the pueblo of 
+Pojoaque the Indians had killed Captain Francisco Ximenes and 
+
+^'Declarasion de Po hidalgo . . . Soldado," in Auttos tocantes, 2. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 113 
+
+his family, and also Don Joseph de Goitia; while, among others, 
+Dofia Pertonilla de Salas and her eight or ten children were 
+missing. 1 
+
+(.4) The Outbreak at Santa Clara and San Juan. — Situated 
+on the west bank of the Eio Grande, only a few leagues apart, 
+were the pueblos of Santa Clara and San Juan, while nearby was 
+the Spanish settlement of La Canada. 2 These two pueblos con- 
+tained in 1680 a population of three hundred Indians each, and 
+both were religious visitas of San Ildefonso, the large pueblo of 
+their nation further south. In the revolt both Santa Clara and 
+San Juan took a leading part, it being at the latter pueblo that 
+the first plans were formulated by Pope and the other northern 
+chiefs, before Pope was driven from there to Taos by the persecu- 
+tions of Francisco Xavier. But, notwithstanding the active part 
+played by these pueblos both before the revolt and afterward, the 
+story of the outbreak as it actually occurred in them is very in- 
+complete, and the few facts that are recorded must not be taken 
+as a complete narrative of the events at those places. It is merely 
+the best possible with the sources available. 
+
+The only recorded incidents of the uprising in Santa Clara took 
+place about dawn on the morning of Saturday, the 10th of August, 
+when the Indians of that pueblo attacked two soldiers, Marcos 
+Eamos and Felipe Lopez, who were in an escort with six other 
+men led by Captain Francisco de Anaya. The two soldiers in 
+question were slain in the pueblo, while the others, who were 
+guarding a herd of horses on the outside, were able to escape, 3 
+though the wife and children of Anaya were carried off by the 
+Indians, while a youth named Bartolome Griego was later re- 
+ported as having been killed. 4 
+
+Of the outbreak at San Juan no specific details are given, and 
+the only martyr priest mentioned as having met his fate there was 
+
+lu Auto y declarasion del mro de camPo gomez," in Auttos tocantes, 4. 
+
+2 The settlement of Spaniards known as La Canada (see, "Auto de 
+Otermin," in Auttos tocantes, 5; Autos of Garcia, his alcaldes and 
+others, Ibid., 23) was doubtless near, or identical with, the old Tewa 
+pueblo known as Santa Cruz de La Canada, which is not mentioned by 
+Vetancur, but which Hodge {Handbook of American Indians, Part 2, 458) 
+says was abandoned by the Indians about 1680. 
+
+3 "Dilijencia Y declaragion," in Auttos tocantes, 4. 
+
+*"Auto y declarasion del mro de camPo Franco gomez" . . ., in Auttos 
+tocantes, 4. 
+
+
+
+114 Texas Historical Association Quarterly 
+
+Father Juan de Morales; 1 yet we may judge that the scene there 
+was of the same character as that at Santa Clara. 
+
+Enough has already been said to show that it was the aim of 
+the Indians to utterly destroy all, and at San Juan and the other 
+Tewa pueblos there was practically nothing to obstruct the ven- 
+geance of the natives as it ran its full course. In the whole 
+nation more than thirty Spaniards were known to have been 
+killed, while a number of others were carried off and never 
+heard of again; 2 and there as elsewhere the churches were pro- 
+faned, the houses and haciendas robbed, and many other devasta- 
+tions committed. 
+
+(5) The Escape of the Spaniards at La Canada. — Of the 
+number of Spaniards living among the Tewa Indians in 1680 no 
+record is given, nor is there any record of any having escaped ex- 
+cept those who were able to assemble at La Canada. Following 
+the outbreak of the revolt the alcalde mayor of that jurisdiction, 
+Luis de Quintana, gathered as many of the settlers as possible at 
+his house, where they prepared to defend themselves. From there 
+on August 10 they sent news of the revolt of the Tewa Indians 
+to Otermin by two messengers from Taos, who halted at La 
+Canada for a short while on their way to the villa, having been 
+despatched thither by the alcalde mayor of that pueblo with fur- 
+ther news of the revolt and conspiracy of the Indians. 3 Davis 4 
+says that between the 10th and 13th of August the Indians at- 
+tacked La Canada, massacred the inhabitants, and drove off the 
+stock, while Bancroft 5 says that such was probably the case. 
+Otermin, however, settles this question by stating that all these 
+people were able to reach the villa on August 13th. 6 A few days 
+after this, the two survivors of Taos, Sebastian de Herrera and 
+Don Fernando de Chavez passed La Canada on their flight to the 
+south, but they found the whole district entirely depopulated and 
+in ruins. 7 
+
+x IUd. 
+
+n -IUd. 
+
+3 "Dilijencia Y declaration," in Auttos tocantes, 4. 
+
+*The Spanish Conquest of New Mexico, 291. 
+
+5 Arizona and New Mexico, 179. 
+
+6 "Auto (de Otermin)/' in Auttos tocantes, 5; Ibid., 32. 
+
+7 Auttos tocantes, 23. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 115 
+
+(6) Defensive and Offensive Measures of the Tewa Indians. — 
+Meanwhile all the inhabitants of the Tewa pueblos from Tesuque 
+to San Juan, having struck the decisive blow for their freedom in 
+their respective pueblos, now united in two divisions, one in the 
+pueblo of Santa Clara, and the other in the Sierra del Arroyo de 
+Tesuque, where they fortified themselves. 1 With those at Santa 
+Clara were gathered many of the rebels of the Jemez nation. In 
+the squares of the pueblo they collected the property of the dead 
+Spaniards, including a great many cattle, executing, as was said 
+by the erstwhile rulers, all such atrocities with unparalleled shame- 
+lessness. 2 Moreover, guards were stationed along the roads in 
+order to intercept any attempting to escape, and, in this way, 
+every avenue leading to the villa was blocked. 3 Having thus com- 
+pletely rid themselves of the Spaniards living in their midst, and 
+having robbed their fields and homes, all the Tewa warriors united 
+with those of Taos and Picuris, and joined in the siege of 
+Santa Fe. 4 
+
+8. The Revolt of the Tanos Pueblos, and of San Marcos, La 
+Cienega, and Pecos 
+
+(1) Location, Population, and Racial Affiliations of these 
+Pueblos. — Directly south of the villa of Santa Fe was the country 
+of the Tanos nation, containing the three pueblos of Galisteo, San 
+Cristobal, and San Lazaro. Southwest of the villa, and bordering 
+on the district of the Queres pueblos, were the two pueblos of San 
+Marcos and La Cienega, containing a mixed population of Tanos 
+and Queres Indians, 5 while seven leagues southeast of the villa 
+
+1 "Auto y declarasion del mro camPo Franco gomez" . . ., in Auttos 
+tocantes, 4. 
+
+2 "Dilijencia y declaration," in Auttos tocantes, 4. 
+
+s "Auto y declaracion del mro camPo Franco gomez" . . ., in Auttos 
+tocantes, 4. 
+
+4 "Auto y diligengia," in Auttos tocantes, 5-7. 
+
+5 In regard to the tribal affiliations of these two pueblos there are some 
+grounds for dispute. According to Vetancur {Chronica de la Provincia 
+del Santo Evangelio de Mexico, 102-103), who was contemporary with 
+the revolt, the pueblo of San Marcos contained in 1680 a population of 
+six hundred Queres Indians. Bandelier (quoted by Hodge, Handbook of 
+American Indians, part 2, 448), one of the best informed scholars on the 
+ethnology of the New Mexican Indians, on the other hand states that the 
+original inhabitants were Tanos, though there may have been some Queres 
+
+
+
+116 Texas Historical Association Quarterly 
+
+was the large and influential pueblo of Pecos. It is interesting 
+to note that while Pecos took a very active part with the Tewa 
+and other northern pueblos in the organization of the revolt, never- 
+theless, after the outbreak, the Pecos warriors co-operated with 
+those of Tanos, San Marcos, and La Cienega, all of which were 
+closely connected from a geographic and political standpoint, 
+though racially, as has just been shown, there was no close con- 
+nection. Of the Tanos pueblos Galisteo was the largest, 1 contain- 
+ing a population of eight hundred Indians, though Hodge 2 thinks 
+this number included the inhabitants of San Cristobal, which was 
+a visita of Galisteo. Of the other pueblos in this group, with the 
+exception of Pecos, San Marcos was the most important, having a 
+native population of six hundred. La Cienega and San Lazaro 
+were its visitas. Concerning Pecos in 1680 little can be learned, 
+though, according to Hodge, 3 its population at that time was ap- 
+proximately two thousand. 4 Being near the Tanos pueblos, Pecos 
+doubtless exerted a strong influence over them, for in Coronado's 
+
+among them. From the contemporary documents bearing on the revolt 
+which were used in the preparation of his paper, I conclude that the 
+natives of San Marcos were not considered by the Tanos Indians them- 
+selves as members of their tribe. For instance, in the "declarasion de Po 
+gargia Yndio de nation tagno Natural de las Salinas," in Auttos tocantes, 
+10-11, is found the following phrase: "dhos Yndios de todos los pueblos 
+de los tagnos pecos y Sn marcos." This would clearly imply that San 
+Marcos was not included among "todos los pueblos de los tagnos" even if 
+Pecos, which we know was a Jemez pueblo, was not mentioned. 
+
+The same confusion is true also of La Cienega. Modern scholars, as 
+Hodge and Bandelier (see Hodge, Handbook of American Indians, part 
+1, 299-300), differ somewhat in regard to the identity of its inhabitants, 
+Hodge holding that while formerly occupied by Tanos Indians La Cienega 
+apparently contained some Queres Indians, while Bandelier concludes that 
+the pueblo was a Tanos village. The documentary evidence, however, also 
+implies that La Cienega was not a Tanos village, and at the same time 
+supports the above conclusion in regard to San Marcos, as the following 
+phrases from the Auto of 0termm 3 in Auttos tocantes, 1, will show: 
+"los Yndios govres. y Gapitanes de los pueblos de los tagnos San Marcos 
+y la cienega" and "por los governadores y capitanes de tagnos Sn. marcos 
+y la cienega." On the same grounds as above in regard to Pecos and San 
+Marcos, it seems reasonable that if either San Marcos or La Cienega had 
+been Tanos pueblos they would not have received special comment apart 
+from "todos los pueblos de los tagnos" 
+
+*For the population of all these pueblos in 1680, see Vetancur, Chronica 
+de la Provincia del Santo Evangelio de Mexico, 102-103. 
+
+^Handbook of American Indians, part 2, 325. 
+
+9 IUd. 
+
+According to Benavides, "Memorial," translated in Land of Sunshine, 
+XIII, 286, its population in 1630 was 2,000 also. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 117 
+
+time it was the boast of this pueblo that it had never been con- 
+quered, and yet could conquer any of its neighbors. 1 
+
+(2) Hostility of the Tanos Chiefs, and the Friendly Attitude 
+of the Natives toward the Revolt. — Perhaps the most noteworthy 
+point in connection with the revolt of these Indians is that, al- 
+though the people as a whole seem to have been in a very revolu- 
+tionary attitude, their chiefs were hostile to, and refused co-opera- 
+tion in, the execution of the plans of the allies. Notwithstand- 
+ing that the captains of the Tanos had treated of rebellion for 
+more than twelve years, 2 yet when Catua and Omtua, the Indian 
+ambassadors from Tesuque, came to announce the plans that had 
+been agreed upon, they found the chiefs of the Tanos, to all of 
+whom they spoke, 3 none too enthusiastic about the revolt, while the 
+Indians of San Cristobal were unwilling to give assent to the mes- 
+sage which they brought, calling as it did for a general revolt. 4 
+As has been stated, the real date of the planned revolt was doubt- 
+less withheld by Catua and Omtua when they realized the opposi- 
+tion among the leading men. The chiefs at San Cristobal at once 
+advised those of the other pueblos of their unwillingness to join 
+in the rebellion, 5 and on the 9th of August the governors and cap- 
+tains of the Tanos, San Marcos, and La Cienega Indians appeared 
+in the villa to give an account of the treason, saying that it was 
+to be put into execution on the night of the 13th. 6 The same 
+opposition must have been met among the chiefs of Pecos at about 
+the same time, for on the very day that news came to Otermin 
+from Fray Juan Bernal at Galisteo of the plans as told by the 
+Tanos chiefs, he also received a similar report from Fray Fer- 
+nando de Velasco, the minister guardian at Pecos. 7 
+
+The questions now arise, why did the chiefs of the Tanos and 
+neighboring pueblos announce to Otermin that the day set for the 
+
+^Translation of the Narrative of Cantaneda" by Winship, in Fourteenth 
+Annual Report of the Bureau of Ethnology, part 2, 520. 
+% Auto of Otermin, in Auttos tocantes, 13. 
+
+3U Declaracion de Po gargia Yndio de naeion tagno Natural de las 
+Salinas," in Auttos tocantes, 11. 
+
+*Auto of Otermin, in Auttos tocantes, 1. 
+
+3 "Declaracion de Po gargia Yndio de naeion tagno Natural de las 
+Salinas," in Auttos tocantes, 11. 
+
+G Auto of Otermin, in Auttos tocantes, 1. 
+
+UUd, 
+
+
+
+118 Texas Historical Association Quarterly 
+
+revolt was the 13th, when as a matter of fact it was executed on 
+the morning of the 10th, and why did the inhabitants of these 
+pueblos take part in the revolt in spite of the unwillingness of their 
+chiefs to do so? The explanation of the first of these points has 
+already been attempted (see page 103, note 4) in another connec- 
+tion, and the following explanation of the second, while largely 
+inferential, seems reasonable. Since the Tanos pueblos and their 
+neighbors did take an active part in the revolt, it is probable that 
+the main body of the people were desirous of joining the allies from 
+the very first, though their chiefs were not, and accordingly, when 
+they departed for Santa Fe to divulge the plans to Otermin, the 
+main body of the people, either because they were really desirous 
+of revolting, or through fear of the threat which Catua and Omtua 
+brought them from the allies to the effect that the Indian or 
+pueblo which did not join in the revolt would be destroyed, 1 or for 
+some other reason, took matters into their own hands, fell into 
+line with the other revolters throughout the whole province, and, 
+as will be seen, carried out their part of the plans in no half- 
+hearted way. 
+
+(3) The Outbreak at Galisteo. — Following the news that the 
+Indians of the province were planning a general convocation, a 
+number of Spaniards living among the Tanos Indians assembled 
+at the pueblo of Gralisteo on August 9 in anticipation of any possi- 
+ble danger. But their number and strength were insignificant 
+compared with that of the rebel natives, and as a result not one 
+escaped. 2 The missionaries are the first mentioned among those 
+slain, 3 Father Antonio and Fray Domingo de Bera being killed 
+
+ia Declaracion de Po gargia Yndio de nacion tagno Natural de las 
+Salinas," in Anttos tocantes, 11, 
+
+2 "Auto (de Otermin)," in Auttos tocantes, 32-33. 
+
+s For the events of the revolt at Galisteo we are dependent almost en- 
+tirely upon the testimony of a Christian Indian, named Pedro Garcfa. 
+This Indian according to his own statement was working in the garden of 
+his master, Joseph Nieto, in whose house he had been raised, when he 
+was approached on the day of the revolt by Bartolome* Cantor, an In- 
+dian chief of Galisteo, who called out to him excitedly and asked him 
+what he was doing and if he did not know that the Indians wished to 
+kill the missionaries and Spaniards, and were even planning to do so. 
+Later having learned of the atrocities committed by those of his nation, 
+being a loyal Christian, and fearing to stay among his people, because 
+he had not taken part in the revolt, Garcia decided to try to escape with 
+his wife and an orphan girl to where the Spaniards were. On August 
+24, as Otermfrrs division was proceeding along the Rio Grande near the 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 ] 19 
+
+in the pueblo, while in a field in sight of it a similar fate befell 
+Fray Fernando de Velaseo and Fray Manuel Tinoco, minister 
+guardians of Pecos and San Marcos, who were doubtless going to 
+Galisteo to determine upon some action for the expected revolt of 
+August 13. Next the Indians took possession of the cattle and 
+property of the convent, and then falling upon the Spaniards, 
+killed Captain Joseph Meto, Juan de Leiva, Nicolas de Leiva, 
+their wives and sons, robbed at the same time their haciendas, and 
+later carried off three of the women. These three women, whom 
+Pedro Garcia designated as his mistresses 1 (amas), were named 
+Lucia, Maria, and Juana, and they were held in captivity until 
+after the siege of Santa Fe. In this siege the losses of the Tanos 
+were so heavy in killed and wounded that in revenge the warriors 
+who returned slew these captives, and likewise another girl, named 
+Dorotea, the daughter of the maestro de campo, Pedro de Leiva. 
+
+(If.) The Revolt in the Other Pueblos. — All that can be learned 
+from the documents of the revolt at the other pueblos in this 
+group is that after the uprising was agreed upon it was the aim 
+of the Indians to kill all the Spaniards and missionaries among 
+them, and, to encourage their warriors in this work, they were 
+promised one woman for every Spaniard killed. This does not 
+mean, as might be inferred, that they promised Spanish women 
+for wives. Having made this offer, they ordered the rosaries to 
+be taken off and burned, 2 after which the massacres began. At 
+Pecos, where the chiefs had planned for the revolt with the Tewa, 
+Taos, Picuris, and Jemez Indians for a long time, 3 the only death 
+specifically reported was that of Fray Juan de Pedrosa, 4 though 
+none are mentioned as having escaped, and the outrages perpe- 
+
+northern limits of Kio Abajo, Garcia himself, through the aid of the rear 
+guard of the retreating army, joined the Spaniards, though the two 
+women with him were captured by the revolters. (See: "Auto de marcha 
+y paraxez," in Auttos tocantes, 10; "declaracion de Po gargia Yndio de 
+nacion tagno Natural de las Salinas," in Ibid., 11.) 
+
+ir fhis would imply that they were the daughters of Joseph Leiva, whom 
+Garcia speaks of as his master. 
+
+2 "Declaracion de Po gargia Yndio de nacion tagno Natural de las 
+Salinas," in Auttos tocantes, 11. 
+
+3 "Declaracion de un Yndio Xptiano de los alsados que se cojio en el 
+Camino," in Auttos tocantes, 12-13. 
+
+4,i Auto y dilijengia (de Otermin)," in Auttos tocantes, 5-7. 
+
+
+
+120 Texas Historical Association Quarterly 
+
+trated there, as at many of the other pueblos, must simply be taken 
+for granted. 
+
+(5) The Escape of the Spaniards at Los Cerrillos. — The num- 
+ber of Spaniards in the Tanos and neighboring districts in 1680 
+is not recorded, though if any escaped the revolt of that year they 
+were doubtless among the refugees at Los Cerrillos. 1 These peo- 
+ple, mentioned as being "from the estancias and haciendas of Los 
+Serrillos," and whose numbers are not given, were defending them- 
+selves in the house of the sarjeuto mayor, Vernabe Marquez, when 
+on the 12th of August their situation became critical, and they 
+sent notice of their condition to the Governor^ asking that aid be 
+furnished them in order that they might be able to join him in 
+Santa Fe. 2 Otermin despatched the necessary aid to them that 
+night, and they and the Spaniards at La Canada are the only 
+two bodies of refugees that are mentioned by Otermin as being 
+able to join him in the villa after the outbreak of August 10. 3 
+
+Jf.. The Revolt of the\ Queres and Jemez Indians 
+
+(1) Location and Population of their Pueblos. — Occupying a 
+central position in the northern Eio Grande valley and extending 
+from the pueblo of Santo Domingo on the east to the Jemez Eiver 
+on the west, and from the junction of that river with the Eio 
+Grande in the south to the Tewa nation in the north was the 
+country of the Queres and Jemez Indians, which for administra- 
+tive purposes the Spaniards organized into one jurisdiction, known 
+as "La Jurisdicion de Yndios Xemes y Queres." 4 Of the Queres 
+pueblos Cochiti, Santo Domingo, and San Felipe were situated 
+on the Eio Grande; Santa Ana and Sia, two other small Queres 
+
+According to Bancroft, Arizona and New Mexico, 214, a settlement of 
+Los Cerrillos (spelled Los Serrillos in the contemporary documents) is 
+mentioned in the records as early as 1695, though he does not locate it. 
+The present Los Cerrillos is a few miles west of the pueblo of San Marcos, 
+while the sitio of the Los Cerrillos grant, the date of which is not given, 
+is only a few miles south of La Cieriega. The documents bearing on the 
+revolt of 1680 do not locate it; in fact they mention it only twice. I 
+judge that it was somewhere between San Marcos and La Ci£nega, It 
+is therefore a reasonable assumption that some of the refugees there 
+were inhabitants of the Tanos and neighboring districts. 
+
+2 "Auto (de Otermin)," in Auitos tocantes, 5. 
+
+s Ibid., 32. 
+
+*Auttos toeantes, 27. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 121 
+
+pueblos were on the north bank of the lower Kio Jemez; while 
+sixty miles west of the Eio Grande settlements was another large 
+pueblo of that tribe, called Acoma, Cochiti, the most northern 
+of the valley pueblos, was on the west bank of the Eio Grande, and 
+contained in 1680 a population of three hundred natives. 1 Three 
+leagues south, though on the opposite bank of the river, was the 
+pueblo of Santo Domingo, containing a population of one hundred 
+and fifty Indians. Here was located one of the oldest and best 
+convents in the province. Two leagues south of Santo Domingo 
+was the pueblo of San Felipe, 2 the population of which, including 
+that of the small pueblo of Santa Ana was six hundred. The 
+population of Sia cannot be determined, while Acoma, which con- 
+tained about fifteen hundred Indians, and which was the largest of 
+all the Keresean pueblos, was too far removed from the sphere of 
+activity of the valley pueblos to exert much, if any, influence upon 
+them. It would thus be safe to say that the total population of 
+the Queres taking an active part in the revolt of 1680 was ap- 
+proximately twelve hundred. 
+
+Concerning the Jemez pueblos, mention has already been made 
+of the fact that Pecos was of that nation, and the part which it 
+took in the affairs of 1680 and in the events leading up to them 
+has been noticed. The only other large Jemez pueblo was that of 
+San Diego de Jemez, the population of which, including that of 
+five smaller pueblos, was about five thousand. These Indians 
+according to Hodge abandoned their pueblos after the introduction 
+by the Spaniards of improved methods of irrigation, since in that 
+period their chief enemy, the Navajos, were not troublesome, and 
+the pueblos were not needed for defense, while smaller settlements 
+nearer their irrigated fields were more suitable. 
+
+(2) The Revolt at Cochiti and San Felipe. — For the events of 
+the revolt in the pueblo of Cochiti practically nothing is known. 
+
+a For the population and other data for these pueblos in 1680, see Vetan- 
+cur, Chronica de la Provincia del tfanto Evangelio de Mexico, 100-102. 
+
+2 According to Bancroft {Arizona and Neiv Mexico, 172), San Felipe was 
+apparently on the east bank of the river in 1680. This is also implied 
+in the sources at my disposal, as Otermin makes mention of his division 
+having visited San Felipe on its retreat from Santa Fe, which would 
+have been practically impossible, on account of the high water in the 
+river at that time, and altogether useless, had the pueblo been on the west 
+bank. Hodge and others, however, locate the pueblo on the west bank. 
+(See Hodge, Handbook of American Indians, part 2, 432.) 
+
+
+
+122 Texas Historical Association Quarterly 
+
+No mention whatever is made of any Spaniards having visited it 
+after the general outbreak and prior to their departure from the 
+province, nor was there any Indian testimony taken that throws 
+any light on the events attending the revolt there, except the state- 
+ment of an Indian ambassador at the pueblo of Jemez on August 
+10 to the effect that all the Spaniards at Coehiti, Santo Domingo, 
+and San Felipe had been killed. 1 
+
+For the outbreak at San Felipe the only other contemporary 
+reference is the statement of Otermin that when passed by him 
+on his retreat down the river, that pueblo was found deserted. 2 
+The testimony of two natives of San Felipe who were captured 
+the next year by Otermin, however, is interesting not only in re- 
+gard to the events as they occurred there, but also for the light 
+that it throws on the whole situation. These two Indians, who 
+were brothers, and whose names were Juan and Francisco Lorenzo, 
+were living at the time of the revolt on a small ranch near the 
+pueblo of San Felipe. Accoring to their testimony, on Saturday, 
+"the glorious day of San Lorenzo," they both went peaceably and 
+as Christians to the pueblo to hear the padre say mass. But they 
+were surprised on reaching San Felipe to be seized and held as 
+prisoners in the plaza, while a number of the natives set out for 
+Santo Domingo to kill, as was told them, the alcalde mayor, the 
+missionaries, and the rest of the people who might be there, as 
+indeed they did. And that same evening, near prayer time, there 
+arrived at the pueblo their elder brother named Bartolome Nar- 
+anjo, whom the Indians approached and asked if he would be on 
+their side in helping to kill all the Spaniards and missionaries^, to 
+which their brother replied : "You are crazy in what you do, and 
+I do not wish to join you because it is not right." Thereupon the 
+other Indians seized him and "treacherously" killed him. And 
+these Indians stated further that the cause of the revolt as they 
+heard it was that Francisco Xavier, and the sarjentos mayores 
+Luis de Quintana and Diego Lopez would not let them alone, and 
+burned their estufas, and that the order to revolt came to San 
+
+x Auto of Otermin, in Auttos tocantes, 18. 
+
+2 It is an interesting fact that immediately after the revolt a number 
+of pueblos, as San Felipe, Tesuque, Sandia, and others were deserted by 
+the natives, who betook themselves through fear to the mountains and 
+mesas, where at a safe distance they made jeer of the Spaniards as they 
+proceeded on their retreat. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 168Q 123 
+
+Felipe from the pueblos of the Tewa, having been planned, as was 
+generally said by a native of San Juan, named Pope. 1 
+
+(S) The Revolt at Santo Domingo. — For Santo Domingo and 
+the outlying districts the records are fuller, and quite a vivid pic- 
+ture of the revolt as it occurred there can be drawn. In the pueblo 
+itself the massacre began as elsewhere on August 10. 2 It cannot 
+be determined who were the first to fall there, though the deaths 
+of the Keverend Fathers Juan de Talaban, Antonio de Lorenzana, 
+the minister guardian of the convent, and Joseph Montes de Oca 
+are first mentioned. 3 These three fathers were in the convent 
+when attacked by the Indians, and from there, where were after- 
+wards found signs of resistance on their part, they were dragged 
+to the nearby church. Here all three were piled in a heap, and 
+their decaying bodies were found two weeks later by the straggling 
+army of refugees on its retreat from Santa Fe. Doubtless by thus 
+piling the dead bodies of the missionaries before the Christian 
+altars, which for eighty years had symbolized the hated domina- 
+tion of an unknown religion, the Indian idea of vengeance found 
+its fullest expression. On the other hand, it is doubtful if there 
+could have been for the padres a sweeter death, a grander sepul- 
+chre, or a crown of martyrdom quite so coveted or so glorious as 
+that which they earned for themselves while defending the Holy 
+Faith in the convent of Santo Domingo on San Lorenzo day. 
+
+But the slaughter was not confined to the missionaries alone, 
+and soon a similar fate befell the other Spaniards of the pueblo, 
+the bodies of the men later being thrown behind the church. 4 Of 
+those who fell there are mentioned the names of the sarjento mayor, 
+Andres de Peralta, Chief Justice and Captain of War of the 
+pueblo, the alferez Esteban Barcia and Nicolas Lopez, who were 
+commanding the small group of the besieged; and Joseph de 
+G-uadarrama and wife. The Indians were led in their attack on 
+these by an interpreter of the pueblo named Alonzo Catiti, 5 who 
+
+ia Declaracion de Juo lorenzo y franco lorenzo hermas," in Autos Per- 
+tenecientes, 31. 
+
+2 Auto of Garcia, in Auttos tocantes, 17. 
+
+4 "Auto de marcha y paraxez/' in Auttos tocantes, 10. 
+5 Auto of Garcia, in Auttos tocantes, 17. 
+
+
+
+124 Texas Historical Association Quarterly 
+
+came to exercise a great deal of authority and power after the 
+revolt. 1 
+
+In the outlying districts around Santo Domingo the devastations 
+and atrocities committed were typical of those in other parts of 
+the province. Between that pueblo and San Felipe, a distance of 
+two leagues, the bodies of six dead men were left in the road. 2 
+Below San Felipe a little more than two leagues, at the estancia 
+of the sarjento mayor Cristobal de Anaya, were afterwards found 
+the naked bodies of twelve persons, including Anaya himself, his 
+wife, Dona Leonor de Mendosa, two soldier sons, and three chil- 
+dren. A quarter of a league further on, the house of Pedro de 
+Cuellar was sacked and destroyed; and still a little distance fur- 
+ther, the house of Captain Augustin de Carbajal was robbed. 
+Here Carbajal, his wife, Dona Damiana Dominges de Mendosa, 
+a daughter, and another woman were killed, and their stripped 
+bodies left in the open house. 3 All these murders were committed 
+on Sunday, the day following the massacre in the pueblo of Santo 
+Domingo, 4 and the fact that as many as twelve persons had as- 
+sembled at one house indicates that they had done so in the futile 
+attempt to protect themselves after having learned of the move- 
+ments and plans of the Indians. 
+
+(4.) The Revolt at the Jemez Pueblos, and at Sia and Santa 
+Ana. — For the events of the revolt at the Jemez pueblos and at 
+the Queres pueblos of Sia and Santa Ana we have the testimony of 
+Louis de Granillo, alcalde mayor and captain of war of "La Juris- 
+dicion de Yndios Xemes y Queres, " who with several other soldiers 
+and one missionary escaped from the pueblo of San Diego de 
+Jemez, being aided in so doing by the Lieutenant-General of Eio 
+Abajo, Alonso Garcia, who also made two autos summarizing the 
+events of the revolt in those places. According to the testimony 
+of Granillo, he was advised by an Indian of the pueblo of Jemez, 
+named Lorenzo Musa, that all the natives of the province desire*} 
+
+^'Declaracion (del lndio Juan)/' in Autos Pertenecientes, 23. 
+2 "Notincasion y Prision," in Auttos tocantes, 14-15. 
+3 "Auto de marcha y paraxez," in Auttos tocantes, 10; "notifieasion y 
+Prision," Ibid., 14-15; Auto of Garcia, in Auttos tocantes, 17-18. 
+*Auto of Otermfn, in Auttos tocantes, 17. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 125 
+
+to revolt, and had set the night of August 10 to execute it. 1 
+About mid-day of the 10th of August an ambassador 2 of the 
+enemy rode up to the pueblo singing of victory and announcing to 
+the Indians there that already the Governor and all the Spaniards, 
+including the missionaries, women, and children from Taos to 
+Santo Domingo were dead; that their houses and fields had all 
+been robbed; that only the Eio Aba jo country was yet to be de- 
+vastated; and that even that district was at that very moment be- 
+ing sacked by the Indians. 3 "Since none of the Spaniards will 
+remain alive," he said, "because the number of their enemies, com- 
+posed of the heathen Apaches, as well as the Christian Indians, is 
+greater, seize, therefore, your arms and kill the Spaniards and 
+friars who are here." 4 The brief and terse statement of Granillo, 
+"and this in fact the said Jemez Indians did," 5 suggests all too 
+plainly with what receptiveness the message was received by these 
+people who for a number of years had longed and planned to 
+revolt. 6 
+
+In view of the manifest danger in which they were, leaving one 
+of the missionaries dead in the pueblo, 7 Granillo, in company with 
+the father preacher, Fray Francisco Munoz, and three 8 other sol- 
+diers attempted to escape. The Indians, however, who had already 
+
+1 Auto of Garcia, in Auttos tocantes, 18. Musa was evidently confused 
+in his dates, for as has been seen the outbreak was planned for August 11. 
+
+2 This was doubtles, the bearer of the news sent out from Tesuque the 
+evening before, following the arrest of Catua and Omtua in that pueblo. 
+
+3 This statement of the messenger in regard to the death of the Gov- 
+ernor and all the people of the northern districts was of course untrue. 
+It is interesting, however, in showing the confidence which the Indians 
+had in the undertaking, for according to his own statement, this Indian 
+believed that the northern pueblos had by that time already carried out 
+their part of the general plans, and that those in Rio Abajo, to whom the 
+message had come later, were also fulfilling their part. 
+
+4 Auttos tocantes, 27. 
+
+*Ibid. 
+
+'"Declaracion de un Yndio Xptiano de los alsados que se cojio en el 
+Camino," in Auttos tocantes, 13. 
+
+7 "Notifieasion y Prision," in Auttos tocantes, 14. 
+
+8 According to the statement of Garcia ( notifioasion y Prision," in 
+Auttos tocantes, 14) there was only one soldier, named Joaquin de 
+Bonilla, with Granillo at the time that Garcia met him, though in a 
+subsequent auto (Auttos tocantes, page 17) he says there were three 
+soldiers. This latter statement of Garcia's agrees with Granillo's own 
+account (Ibid., 27). 
+
+
+
+126 Texas Historical Association Quarterly 
+
+announced their intention to kill them/ on seeing them mount 
+their horses, attacked them and with the whole community of the 
+pueblo followed, fighting them as they fled across the fields, 2 for a 
+distance of more than two leagues, 3 when, as Granillo stated it, 
+God was pleased that they should meet the Lieutenant-General, 
+Alonso Garcia, with four soldiers, 4 to whom a despatch had pre- 
+viously been sent for aid. 5 It was past midnight on the night 
+of August 10 when Garcia met Granillo and his party with the 
+religious guardian, Fray Muhoz, fleeing in advance on horseback. 6 
+And the Indians, seeing the aid which the alcalde thus received, 
+ceased fighting and following them, 7 and the party made its way 
+to the pueblo of Sia. 
+
+At Sia they found the padre Nicolas Hurtado with three Span- 
+iards defending themselves in the strongest part of the convent, 
+with the beasts locked in with them. And "God was pleased" that 
+they should escape with Garcia and Granillo, though when the In- 
+dians noticed that they were going out, with great shouts and the 
+ringing of bells, "they attempted to execute their treason on the 
+said religious and Spaniards." Thus it was with much danger that 
+the entire party was able to make its way to the pueblo of Santa 
+Ana, which was found deserted by men, though the women there 
+said with much impudence that their husbands had gone to kill 
+all the Spaniards. Leaving this place, the refugees proceeded to 
+the pueblo of Sandia in the Eio Abajo country. 8 
+
+(5) The Revolt at A coma. — Acoma played no important part 
+
+lu Notificasion y Prision," in Auttos tocantes, 14. 
+
+2 Auto of Garcia, in Auttos tocantes, 17. 
+
+3 Garcia says (Auto of Garcia, in Auttos tocantes, 17) that the Indians 
+of Jemez followed them as far as the pueblo of Sia. Granillo (Auttos 
+tocantes, 27) says that they followed them more than two leagues. 
+
+4 Garcia upon the receipt of Granillo's call for help on August 10 had 
+started from Rio Abajo with eight soldiers (see "notificasion y Prision/' 
+in Auttos tocantes, 14) though only four are mentioned as being with 
+him when Granillo was met. (See Auto of Garcia, Ibid., 17.) It is 
+probable that the other four had gone on another rescue expedition in a 
+different direction. (See Auttos tocantes, 28.) 
+
+5 Auttos tocantes, 27. 
+8 "Notificasion y Prision," in Auttos tocantes, 14. 
+
+7 Auttos tocantes, 27. This statement does not agree with Garcia's state- 
+ment that the Jemez Indians followed them to the pueblo of Sia. (See 
+Auto of Garcia, in Ibid., 17.) 
+
+*IUd. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 127 
+
+in the events as related in the Spanish documents of 1680., since 
+it was too far away to successfully co-operate with the valley 
+pueblos. Otermin, however, learned from the Indian besiegers of 
+Santa Fe that all the Spaniards there were dead. 1 Vetancur says 
+the padre there in 1680 was Father Lucas Maldonado. 2 
+
+(6) The Number of Spaniards Escaping from these P.ueblos. 
+— As to the number of Spaniards who escaped from this jurisdic- 
+tion, it is almost impossible to make an estimate. The only ones 
+mentioned are those who were able to do so through the aid of 
+Garcia and Granillo, who spent the whole night of August 10 
+after their meeting, and the next day, in assisting refugees to a 
+place of safety, though their activities were confined chiefly to the 
+district of Eio Abajo. 8 It is very improbable, therefore, that 
+many of the Spaniards who assembled at Isleta were settlers liv- 
+ing outside of the Eio Abajo jurisdiction. 
+
+5. The Revolt of the Tigua Pueblos of Rio Abajo 
+
+(1) Location and Population of these Pueblos. — In 1680 the 
+Tigua Indians were divided into two geographic groups, one occu- 
+pying, as has already been noted, the pueblos of Taos and Picuris, 
+the most northerly of the New Mexican pueblos, and the other 
+located further south on the Eio Grande, and occupying the 
+pueblos of Puaray, Sandia, Alameda, and Isleta. The largest of 
+these latter pueblos was Sandia, with three thousand inhabitants, 
+while only one league north was the small pueblo of Puaray with 
+two hundred Indians, and about the same distance south was the 
+pueblo of Alameda, with about three hundred inhabitants. 4 Eight 
+leagues south of Alameda, where a small stream, with the Eio 
+Grande, enclosed a fertile tract containing seven Spanish ranchos, 
+was the pueblo and Spanish convent of Isleta, containing a native 
+population of two thousand Indians. It was in this latter pueblo, as 
+we shall see, that the Spanish inhabitants of Eio Abajo assembled 
+after the revolt under the Lieutenant-General, Alonzo Garcia, and 
+
+lu Auto (de Otermin)," in Auttos tocantes, 32-33. 
+
+2 Vetancur, Chronica de la Provincia del Santo Evangelio de Mexico, 101. 
+
+8 Auttos tocantes, 28. 
+
+4 Vetancur 3 Chronica de la Provincia del Santo Evangelio de Mexico, 99. 
+
+
+
+128 Texas Historical Association Quarterly 
+
+later went out from that place, marching toward Mexico, thinking 
+all the other Spaniards of the province were dead. 
+
+(2) The Outbreak at Puaray, Sandia, and Alameda. — In the 
+pueblos of Puaray, Sandia, and Alameda, all of which had been 
+planning a revolt for a long time, 1 and in the districts surround- 
+ing these pueblos, the atrocities and outrages committed were of 
+the same fierce and unrelenting character as elsewhere, though the 
+details for the outbreak in them were unfortunately omitted by 
+Garcia when he made autos summarizing the revolt in Rio Aba jo. 
+In connection with the general facts regarding the revolt of these 
+pueblos, mention has already been made of the small force of 
+refugees from Jemez and Si a having escaped from "La Juris- 
+dicion de Yndio Xemes y Queres," to Sandia in Eio Abajo, being 
+aided in doing so by Alonzo Garcia, to whom an appeal for aid 
+had been previously despatched. 2 Arriving at that pueblo Garcia 
+and his small body of refugees found that in his absence the news 
+of the revolt had been published among the Tigua Indians, and 
+that all the inhabitants of Puaray, Alameda, and Sandia were 
+under arms, having already killed many of the inhabitants of the 
+valley, and robbed their estancias of horses, cattle, and other prop- 
+erty, all of which they were collecting in the latter pueblo. 3 These 
+atrocities were begun in the afternoon of August 10, doubtless as 
+soon as news of the premature outbreak was received from Tesuque, 
+and were continued with unabated fury, until late the next day, 
+at which time all the settlers who had not been killed had taken 
+refuge in the pueblo of Isleta farther south. 
+
+(8) The Escape of the Spaniards to Isleta, and the Numbers 
+Killed in Rio Abajo. — Immediately upon arriving at Sandia on 
+the night of August 10, and finding that the Indians of Rio Abajo 
+were in full revolt as elsewhere, Garcia and his small force, as- 
+sisted by the two religious in their company, now formed them- 
+selves into rescue parties and that night and the following day 
+explored all of the nearby country, as far north as Santo Do- 
+
+^'Declaraeion de un Yndio Xptiano de los alsados que se cojio en el 
+Camino," in Auttos tocantes, 12. 
+
+2 Granillo was informed at Jemez by the Indians that Otermin and all 
+the Spaniards of the province except the inhabitants of Rio Abajo were 
+dead, which accounts for his having appealed to Garcia, when otherwise 
+he would naturally have appealed to Otermin at Santa Fe. 
+
+z Auttos tocantes, 28. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 129 
+
+mingo, 1 collecting the men, women, and children whom they 
+found alive. Without sparing the time to take anything at all 
+from the houses, by much effort and by literally "dragging them- 
+selves and the women and children along" in their haste, the 
+stragglers later in the day reached Isleta, 2 the large Tigua pueblo 
+which did not take part in the general revolt against the Span- 
+iards. 3 The number of settlers who were finally able to assemble 
+in Isleta, including seven missionaries, 4 was approximately fifteen 
+hundred. Of these there were only one hundred and twenty men 
+capable of bearing arms, 5 and these were poorly equipped, the 
+Indians having possessed themselves of more than two hundred 
+firearms and a large quantity of ammunition. 6 
+
+The total number killed, as reported by Garcia, was one hun- 
+dred and twenty, 7 or less than one-third of the total number killed 
+throughout the whole province. These must have been for the 
+most part inhabitants of Eio Abarjo, though some accounted for 
+by him were settlers of Santo Domingo and of other northern 
+jurisdictions. In the vicinity of Sandia, which was the real center 
+of the revolt in Eio Aba jo, the slaughter must have been terrible, 
+for this was one of the most thickly settled districts in the whole 
+province, mention being made in the documents of seventeen 
+haciendas and estancias on one side of the river alone from Ala- 
+meda to the estancia of Juan Dominguez, three leagues below that 
+pueblo.* All of these were completely devastated by the Indians, 
+and from many of them none of the settlers escaped. 
+
+6. The Revolt at Zuni and Other Outlying Pueblos 
+
+The part played in the revolt of the outlying pueblo of Acoma 
+has already been treated in connection with the uprising of the 
+
+^'Notification y Prision," in Auttos tocantes, 14. 
+
+2 Auto of Garcia, in Auttos tocantes, 17. 
+
+*Auto of Otermin, in Autos Pertenecientes, 72. 
+
+*The following were the missionaries who escaped to Isleta: Fray 
+Nicolas Hurtado, Fray Francisco Muiloz, Fray Tomas de Tobalina, Fray 
+Juan de Zabaleta, Fray Diego de Parraga, Fray Antonio de Ciera, and 
+Fray Jose" Bonillo. (See Auto of Garcia, in Auttos tocantes, 19.) 
+
+5 Autos of Garcia, in Auttos tocantes, 18. 
+
+6 Autos of Garcia, His Alcaldes, and Others, in Auttos tocantes, 25. 
+
+7 Autos of Garcia, in Auttos tocantes, 19. 
+
+9 Auto of Juan Huartte, in Autos Pertenecientes, 18; Ibid., 19. 
+
+
+
+130 Texas Historical Association Quarterly 
+
+Queres nation. The only mention made in the documentary 
+sources of 1680 concerning the part taken by the distant Zurli 
+pueblos is the statement of Otermin to the effect that the Indian 
+besiegers of Santa Fe told him that the Spanish inhabitants of 
+Zurli were all dead. 1 
+
+At the Moqui towns, in Arizona, inhabited by a tribe of In- 
+dians similar in their habits and customs to the Pueblos of New 
+Mexico, though speaking a Shoshonean dialect, and who had re- 
+fused on a former occasion to take part in another planned revolt 
+headed by the pueblo of Taos, the revolutionary influence was 
+also felt, and it resulted in the death of the four resident mis- 
+sionaries, and the destruction of the Christian churches. 3 
+
+Thus it will be seen how extensive was the revolt started by the 
+northern pueblos of the province of New Mexico, who had not 
+only these tribes as their allies, but also the inhabitants of other 
+districts distant as far as two hundred leagues from the villa} 
+
+7. The Condition of the Province Following the Outbreak in the 
+
+Pueblos 
+
+The condition of the province of New Mexico now beggared 
+description. From Taos to Isleta, a distance of over fifty leagues, 
+the whole country, with the exception of Santa Fe was devastated 
+and depopulated. The estancias and haciendas of the Spanish 
+settlers had been robbed both of household goods and of the 
+horses and cattle of the fields, while many of the houses had been 
+destroyed by fire. The churches, where not burned, had been 
+stripped of their sacred vessels, robbed of their ornaments, and in 
+every way as completely and foully desecrated as Indian sacri- 
+lege and indecency could suggest, 5 while the sacred vestments had 
+
+ia Auto (de Otermin) ," in Auttos tocantes, 32. Hodge (Handbook of 
+American Indians, part 2, 1018) mentions one missionary only as being 
+killed there, and Vetancur (Chronica de la Provincia del Santo Evangelio 
+de Mexico, 100) says the padre at Aguico, one of the Zuni pueblos, 
+escaped. 
+
+2 "Declarasion de Pedro naranjo de nagion queres/' in Autos Pertene- 
+cientes, 27. 
+
+3 Fewkes, in Handbook of American Indians, part 1, 561. 
+
+4 Auto of the Cabildo of Santa FS, in Auttos tocantes, 73. 
+
+5 " . . . en el Pueblo de sandia, se hallaron Vnos Santos corporales 
+escrementados y dos calises dentro de vna petaca, escondidos entre 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 131 
+
+been made use of by the Indians as trophies in the dances and 
+festivities celebrating their success. 1 But sadder and more seri- 
+ous than all this was the number that had been killed. Through- 
+out the entire province it had been the aim of the Indians to 
+totally exterminate the Spaniards, and consequently no mercy had 
+been shown, as the Spaniards never tired of telling, even to the 
+children at the breast, nor to the zealous padres who administered 
+the Holy Faith. In all there were more than three hundred and 
+eighty Spanish men, women, and children, including servants, 
+who were killed, while this number did not include the eighteen 
+priests, two lay religious, and the prelate of the church of Santa 
+Fe. 2 Those who were not killed, as quickly as possible after the 
+revolt began to assemble in Isleta and in the villa, and, in this 
+way, the Indians having got possession of more than thirty leagues 
+in the center of the province, 3 the two divisions of refugees were 
+completely cut off from each other, and each was led by the In- 
+dians to believe that the other had been destroyed. 4 
+
+Having thus seen how the Indians took measures to rid them- 
+selves of the Spaniards all over the province, the motives that 
+prompted them, the execution of their designs in the different 
+pueblos, and the resultant condition of the province, we come now 
+to the measures that were adopted by the refugees in Santa Fe 
+and Isleta for their defense. 
+
+IV. THE DEFENSIVE EFFORTS OF THE SPANIARDS FOLLOWING THE 
+OUTBREAK OF THE REVOLT 
+
+1. In the Northern Jurisdictions 
+
+{!) Receipt of the Nevjs of the Revolt, and Defensive* Meas- 
+ures Adopted at Santa Fe. — -The first recorded intimation that 
+Governor Otermin had concerning a general revolt of the natives 
+
+estiercol, y una echura de un crusifixo quitado a asotes la encarnacion y 
+el Varnis, — escrementado el lugar del aciento de la sacra ara del altar 
+maior, y una echura del Senor San Franco quitados los vrassos ajachassos, 
+. . . " (See Auto of the Cabildo of Santa Fe, in Auttos tocantes, 73.) 
+
+^uto of the Cabildo of Santa F6, in Auttos tocantes, 73. 
+
+2 Ibid. 
+
+3 "Autto de Junta de guerra/' in Auttos tocantes, 61. 
+
+4 "Auto Para pasar nuestra Resena de armas cavallos y otras cosas," in 
+Auttos tocantes, 45. 
+
+
+
+132 Texas Historical Association Quarterly 
+
+of New Mexico came to him, as previously noted, on the 9th day 
+of August in the form of three notices to that effect, one each 
+being received from Taos, Galisteo, and Pecos. At the same time 
+the Indian governors and captains of the Tanos and neighboring 
+pueblos appeared in the villa, corroborating the reports, and desig- 
+nating two Indians of Tesnque as the messengers who had deliv- 
+ered the order to them to take part in the revolt, which they stated 
+was to begin on the night of August 13. Upon the receipt of 
+this intelligence Otermin lost no time in taking the matter in 
+hand, and "with all the promptness which the case demanded" he 
+despatched the maestro de campo Francisco Gomez Eobledo to 
+Tesuque to arrest Catua and Omtua and bring them to the villa. 
+At the same time "with the least possible delay" he sent notices to 
+the alcaldes may ores of all the jurisdictions in the province with 
+instructions for them to notify the settlers in their respective dis- 
+tricts of the plans of the Indians, 1 "in order that the churches 
+might not be profaned," and that a force of men might be put 
+under arms upon the shortest possible notice. 2 
+
+In the meantime the arrest of Catua and Omtua resulted in the 
+premature outbreak of the Indians that night, and accordingly the 
+efforts of Otermin to thwart them in their plans proved of no 
+avail, for in a few hours after the capture of the messengers at 
+Tesuque the whole province, outside of the immediate jurisdiction 
+of Santa Fe, was in arms. As a result, only the settlers nearest the 
+villa received Otermin's orders, and the statement of Davis that 
+"the most vigorous measures were taken to roll back the tide of 
+rebellion," the settlers in the north being "ordered to repair to 
+Santa Fe," 3 is partly fictitious and altogether misleading. In the 
+first place, as we shall see later, Otermin was absolutely unaware 
+of the real seriousness of the revolt until August 12, and conse- 
+quently no effort was made by him prior to that time "to roll 
+back the tide of rebellion," and practically his only efforts after 
+that were in defense of the villa. In the second place, none of the 
+settlers of the province, outside the jurisdiction of Santa Fe, were 
+ordered to come to the villa until August 13, at which time 
+
+x Auto of Otermin, in Auttos tocantes, 1. 
+
+2 "Auto (de Otermin)," in Auttos tocantes, 3. 
+
+3 Davis, The Spanish Conquest of New Mexico, 290-291. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 133 
+
+Otermin decided to call in the settlers from La Canada, and these, 
+who were then the only inhabitants of the northern jurisdictions 
+alive outside of the villa, together with the inhabitants of Los 
+Cerillos, who reached Santa Fe the night before, were, according 
+to Otermin's sworn statement, the only inhabitants outside of the 
+environs of the villa who were able to reach there. 1 Conse- 
+quently, in those places where the settlers themselves did not 
+learn of the plans of the Indians, they were completely taken off 
+their guard by this sudden and unexpected revolt, with the results 
+as previously stated in the story of the outbreak in the different 
+pueblos. 
+
+Early on the morning of the next day (August 10) Otermin 
+became aware of the uprising of the Indians north of Santa Fe, 
+when the soldier named Pedro Hidalgo returned from Tesuque, 
+only two leagues north of the villa, with the news that all the in- 
+habitants of that pueblo and of Cuyamunque were in arms, having 
+already killed Fray Juan Pio as he was attempting to say mass to 
+the Christian apostates, while he himself narrowly escaped. Im- 
+mediately upon the receipt of this news Otermin took active meas- 
+ures for safeguarding his own jurisdiction against any possible 
+Indian hostilities. Having already dispatched his orders and ad- 
+vices to the different alcaldes ma/yores of the province, and as the 
+tenor of his auto 2 of that date shows, having no apparent anxiety 
+concerning their ability to cope successfully with any possible hos- 
+tilities in their respective jurisdictions, Otermin now took meas- 
+ures to put the villa in a better state of defense. Accordingly, 
+Francisco Xavier, the secretary of government and war, was in- 
+structed to assemble all the people of the jurisdiction of Santa Fe 
+and its environs in the royal houses (casas reales) in order that 
+offensive and defensive plans against the enemy might be adopted 
+if the nature of the case should demand it (si llegajre el caso). 
+At the same time all the royal arquebuses, blunderbusses, swords, 
+daggers, shields, and munitions which were in the armory and 
+
+lu Auto (de Otermin)/' in Auttos tocantes, 32. 
+
+2 "Auto (de Otermin)/' in Auttos tocantes, 3. This auto begins as 
+follows: "Luego Yncontinente en dho dia mes Y ano dhos su ssa el Sr 
+govor y Capn gen dijo que por qo tiene despachadas sus hordenes a los 
+alcaldes mayores pa que den abiso en sus partidos Y se asista a la defensa 
+de los Santos templos por que no sean profanados del henemigo . . . 
+mdo a el SSo de govon y gua aga rrecojer a estas casas Rs toda la Jente." 
+
+
+
+134 Texas Historical Association Quarterly 
+
+storehouse of the villa were taken out, that the servants who were 
+not so provided might be supplied. And at the approach of night 
+sentinels were placed around the villa, while a squad of soldiers 
+was stationed in the church to guard the "Holy Sacrament and 
+things of divine cult." 1 All these plans had been determined 
+upon following the arrival of Hidalgo in the villa about seven 
+o'clock in the morning, and in less than four hours Xavier noti- 
+fied the Governor that they had all been put into execution as he 
+had ordered. 2 
+
+Having adopted these defensive measures at Santa Fe, and 
+thinking that similar ones were being adopted in the various juris- 
+dictions, as he had ordered, it is clearly evident that Otermin be- 
+lieved all necessary precautions for the safety of the province had 
+been taken. Of the movements of the Indians, and the real seri- 
+ousness of the situation, however, he was in almost total ignorance, 
+and had he but known that at that very moment the Indians all 
+over the province were slaying the unprotected settlers, devastat- 
+ing their property, and profaning the churches and convents, with 
+the aim of putting an end to the villa last, his surprise would 
+doubtless have been as great as was his anxiety for his own and 
+his people's safety some days later. 
+
+It was probably the kindness of fate, therefore, that new reports 
+of the extent and character of the revolt came in gradually, as 
+they did during this and the succeeding days, until the worst was 
+learned and the actual siege of the villa was in progress, conducted 
+by a horde of savage demons, who having killed as many of the 
+settlers elsewhere as possible, now danced in their glee around the 
+besieged refugees in the government buildings, thinking that they 
+would fall as had the others in the neighboring jurisdictions. The 
+next report that Otermin received, following that brought in by 
+Hidalgo, reached him about five o'clock the same evening, when 
+there arrived at Santa Fe the alferez Nicolas Lusero and Antonio 
+Gomez, two soldiers who had been despatched previous to the re- 
+volt by the alcalde mayor at Taos with notices of the conspiracy 
+and rebellion of the Indians there, but who brought other and more 
+serious news than that forwarded from Taos. These soldiers, as 
+
+x "Auto (de Otermin)/' in Auttos tocantes, 3. 
+2 "Testimo (de Xavier)/' in Auttos tocantes, 3. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 135 
+
+before noted, had halted for a short while on their way to the 
+villa at the house of Luis de Quintana in the La Canada settle- 
+ment, where he and the people of his jurisdiction were gathered 
+to defend themselves from the Tewa Indians who had gone on the 
+war path that morning before day. Prom Quintana, Lusero and 
+Gomez brought to Otermin news of the murders, atrocities, and 
+devastations already committed in those districts. It was with 
+much danger and difficulty that they had finally been able to 
+reach the villa, many arrows and arquebuses having been shot at 
+them by the Indians as they fled through the woods north of 
+Santa Fe. 1 
+
+Otermin now determined to learn the full extent of the revolt, 
+and accordingly he ordered the maestro de campo, Francisco Gomez, 
+to take an escort of soldiers and reconnoiter all the pueblos of the 
+Tewa and the jurisdiction of La Canada in order to ascertain the 
+number of murders committed; the extent of damage done; and 
+what remedial measures might be adopted. 2 Taking the original 
+auto of Otermin as my authority, I find that there is no founda- 
+tion for the statement of Davis that Otermin instructed Gomez 
+to bring in the refugees assembled at La Canada. 3 Otermin did 
+not instruct these people to join him in the villa until August 13, 
+and then the order was sent to their leader and alcalde mayor, 
+Luis de Quintana, to bring them in, and not to the maestro de 
+campo, Francisco Gomez. 4 On the 12th of August Gomez and his 
+men returned to the villa with the report that more than thirty 
+deaths had been accounted for in the Tewa and La Canada juris- 
+dictions, and that the Indians, having committed many other 
+atrocities, were fortified in Santa Clara and the Sierra del Arroyo 
+de Tesuque. 5 There is no foundation in the original declaration 
+of Gomez for the statement of Davis that he reported that the in- 
+habitants of La Canada had all been massacred. 6 One incident 
+reported by Gomez, while not pertinent, is interesting. He stated 
+
+lu Dilijencia Y declaration/' in Auttos tocantes, 3-4. 
+
+HU&., 4. 
+
+3 Davis, The Spanish Conquest of New Mexico, 291. 
+
+4 "Auto (de Otermin )," in Auttos tocantes, 5. 
+
+5 "Auto y declarasion del mro de camPo Franco gomez," in Auttos 
+tocantes, 4. 
+
+6 Davis, The Spanish Conquest of New Mexico, 291. 
+
+
+
+136 Texas Historical Association Quarterly 
+
+that he and his soldiers captured an Indian revolter whom they 
+admonished many times "to surrender himself in peace," to which 
+the apostate replied that he had rather die and go to Ynfierno 
+than do such a thing. Accordingly the Spaniards killed him. 
+
+On the same day that Gomez returned with the report of the 
+revolt of the Tewa Indians the inhabitants of Los Cerrillos, who 
+were defending themselves in the house of the sarjento mayor, 
+Vernabe Marquez, near the pueblo of San Marcos/ appealed to 
+Otermin for aid. which was granted them that night/ thus mak- 
+ing it possible for them to join the main body of the people at 
+Santa Fe. 3 About the same time that this appeal came to Oter- 
+min, the news of the revolt of the Tanos, Pecos, San Marcos, and 
+La Cienega Indians was received. 4 This must have come as a 
+severe shock to the Spaniards, for only a few days previous the 
+chiefs of these pueblos had voluntarily come to Santa Fe to make 
+known the plans of the Indians, and they more than any other 
+would naturally have been regarded as friendly to the Spanish 
+cause. Still later in the same day, as a fitting climax to the news 
+that had already been received, came the first recorded intimation 
+that the Indians of the whole province, having already wreaked 
+their vengeance on the inhabitants in the other jurisdictions, were 
+now making preparations to lay siege to the v ilia. 5 
+
+The situation was now known to be critical in the extreme, and 
+the most energetic measures were deemed necessary in the light of 
+all this new information. Eealizing for the first time that the 
+revolt was general; that the Indians had already possessed them- 
+selves of the property and munitions of many murdered Span- 
+iards, whose numbers he could not estimate, through not having 
+been able to receive any replies to the dispatches that he had sent 
+to the alcaldes in the neighboring jurisdictions; and conscious 
+that the churches all over the province had been profaned, and 
+that similar outrages were likely to occur in the church and con- 
+vent at Santa Fe, Otermin issued orders to the Eeverend Padre 
+Predicador Fray Francisco Gomez de la Cadena "to consummate 
+
+^'Declarasion de un indio alsado ," in Auttos tocantes, 9. 
+
+2 "Auto (de Otermin)/' in Auttos tocantes, 5. 
+mid., 32. 
+*IMd., 5. 
+
+*im. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 137 
+
+the Holy Sacrament" and in conjunction with Padre Francisco 
+Farfan to collect the images, sacred vessels, and other things of the 
+church and bring them without delay to the governor's residence 
+(Palacio). And in anticipation of the premeditated attack on 
+the villa by the allied force of Indians, orders were issued to Quin- 
+tana and all the inhabitants at La Canada who were with him, 
+to come at once to Santa Fe, that, all together, they "might 
+resist the fury of the enemy" until expected aid should be received 
+from Garcia; 1 for it was not known that the inhabitants of Eio 
+Abajo under the latter's command at Isleta, thinking all the 
+northern settlers dead, were even then preparing to abandon the 
+province in the hope of saving their own lives. 
+
+With the inhabitants of La Cafiada, Los Cerrillos, and the 
+environs of the villa all collected at Santa Fe, the whole body of 
+refugees there numbered about one thousand persons, 2 of whom 
+less than one hundred were men capable of bearing arms, the rest 
+being for the most part women and children. 3 In such a pre- 
+carious condition every precaution and every possible means of 
+defense was now adopted. The entire body of the people, with 
+all the horses and cattle and other provisions and necessities for a 
+siege, were collected in the royal houses ; entrenchments were thrown 
+up, and fortifications and guards stationed around them; the roofs 
+of the houses were covered with armed soldiers; and in the doors 
+of the houses were placed the two pieces of cannon, mounted on 
+their carriages and pointing to the openings of the street where 
+the enemy were expected to attack. 4 In this way did the com- 
+paratively small band prepare itself ip withstand successfully the 
+attack of the combined forces of all the Indian allies. 
+
+Having taken every possible precaution in the villa, and being 
+anxious concerning the settlers, Otermin now made final efforts 
+to learn definitely of their fate, hoping that some of them might 
+yet be alive. Not having heard from the alcalde mayor of 
+Galisteo, to whom he had despatched an order three days previous 
+by two Indian servants, nor from Garcia in Rio Abajo, to whom 
+at the same time he had also despatched an order by a soldier 
+
+lu Auto (de Otermin )," in Auttos tocantes, 5. 
+
+2 "Testimonio Avisa pa salir," in Auttos tocantes, 8. 
+
+s "Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 8. 
+
+*"Auto (de Otermin)," in Auttos tocantes, 6. 
+
+
+
+138 Texas Historical Association Quarterly 
+
+named Lucas de Ganboa, Otermin determined to make confidants 
+of two Christian Indians, and send them to the jurisdictions of 
+the Tanos and Queres in order that he might learn for a certainty 
+of the true state of affairs there. Trusting these Indians because 
+they left their families in his care in the villa, and having be- 
+stowed upon them kindnesses and presents to enlist them in this 
+undertaking, Otermin despatched them "in the said confidence/' 
+on Thursday, August 13, with letters and orders to the alcaldes 
+mayores of the Tanos and Queres jurisdictions, in case they should 
+be found alive. 1 All that day and night the inhabitants of the 
+villa anxiously awaited the return of the messengers and the news 
+that they might bring. Nor did they have long to wait, for on 
+ihe next morning (August 14) the two Indians came fleeing into 
+the villa with news that confirmed the gravest fears of the Span- 
+iards. They reported that more than five hundred Indians from 
+Pecos, San Marcos, La Cienega, Galisteo, San Cristobal, and San 
+Lazaro, led by a Tanos Indian named Juan, to whom Otermin 
+had entrusted an order to be carried to the alcalde at Galisteo, 
+were less than a league away, and that they were only waiting for 
+the arrival of the Taos, Picuris, and Tewa Indians to begin the 
+attack on the villa. This they intended to level to the ground, 
+and after killing the Governor and all those with him they were 
+to return undisturbed to their ancient liberties and the adoration 
+and obedience of the gods of their fathers. 2 
+
+{2) The Siege of Santa Fe. — Completely cut off from the out- 
+side world, with the last hope of reinforcements from the nearby 
+jurisdictions gone, and surrounded on all sides by an overwhelm- 
+ing force of hostile Indians, the Spaniards in Santa Fe resigned 
+themselves to the siege. It began on Thursday, August 15. 3 
+
+14 'Auto y dilijengia," in Auttos tocantes, 5. 
+
+2 IUd., 5-6. 
+
+3 The original source for the events of the siege of Santa Fe is an auto 
+of Otermin dated August 13 at the beginning and August 20 at the end. 
+From this it would seem that the auto was a continuous one being 
+added to from day to day, though the events mentioned in it as occurring 
+after the 13th seem to have been recorded at one time, and undoubtedly 
+without any effort to fix accurately the dates thereafter mentioned. While 
+Otermin does not say definitely when the siege began, he does say that 
+after nine days, "during which time the siege lasted" (que duro el sitio, 
+see: "Auto (de Otermin)/' in Auttos tocantes, 32), he ceased fighting 
+with the Indians about the 11th hour of the 20th day of August. (See: 
+"Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 7.) This 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 139 
+
+Early that morning the enemy was discovered in the plain of Las 
+Milpas de San Miguel, south of Santa Fe, sacking the houses as 
+they approached the villa. 1 Otermin at once sent out a troop of 
+soldiers to reconnoiter the advancing enemy, when Juan, the 
+leader of the Indians, was seen on horseback, armed with an 
+arquebus, sword, dagger, and other Spanish military equipment, 
+and with a sash of red taffeta, which they recognized as belonging 
+to the convent of Galisteo, around his waist. By favoring him 
+the soldiers finally induced him to enter the plaza of the villa in 
+order to talk to the Governor. Here Otermin chided him for hav- 
+ing betrayed the confidence which had been imposed in him, to 
+which the Indian replied that it could not now be helped, since 
+already many religious and other Spaniards had been killed, and 
+that the Indians who came with him were fully determined to 
+complete their plans by sacking the villa and killing all the Span- 
+iards who were there, unless they were willing to withdraw from 
+the country. And that they might know the decision of the 
+Spaniards in this regard they had brought with them two crosses, 
+one red and the other white, between which the besieged must 
+choose, the former signifying resistance on their part, and the 
+latter that they would abandon the province. Otermin, however, 
+was unwilling even to consider this alternative, and instead ad- 
+monished them to cease their hostile actions and return to their 
+homes, promising to pardon them for their treason against the 
+king and for the crimes and sacrileges which they had already 
+
+would make the beginning of the siege the 11th day of August, though 
+as has been seen it was not until the 14th that the people in Santa Fe 
+actually became aware that a body of Indians was near the villa, and it 
+was not until the 15th that they were seen approaching. It thus appears 
+that Otermin considered the siege as beginning with the first measures 
+that were adopted for the defense of the villa, which were taken on 
+August 11 when Francisco Xavier was ordered to summon all the people 
+of the villa and its jurisdiction to the royal houses where they might be 
+able to defend themselves if the necessity should arise. It has seemed 
+more logical to me, however, to consider the siege as beginning with the 
+actual investment of Santa Fe by the Indians on August 15, and according 
+to this view it could only have lasted five days. In regard to this question 
+Bancroft seems to be unable to determine whether this siege lasted five or 
+seven days, while the statement of Davis ("Papers American Historical 
+Institute," III, 173) that the actual siege lasted ten days is without 
+foundation. 
+
+a For this and all other facts concerning the siege,, not otherwise re- 
+ferred to, see "auto y dilijengia," in Auttos tocantes, 5-7. 
+
+
+
+140 Texas Historical Association Quarterly 
+
+committed. But no such promise from the Spaniards, whom they 
+had come to distrust/ was to be considered, and accordingly Juan 
+returned to his people, who received him back in their midst with 
+great shouts, the ringing of bells, and the burning of the chapel 
+of San Miguel. 
+
+The die was now cast and nothing remained but to fight. 
+Thinking it best, therefore, to attack this body of Indians before 
+the main division of the allies came up, Otermin despatched a 
+troop of soldiers to dislodge them from the plain of San Miguel. 
+Immediately upon seeing the Spanish soldiers leave the royal 
+houses, the Indians met them on the outskirts of the villa, and so 
+furiously did they fight, that in order to save the day the Gov- 
+ernor was obliged to go in person with reinforcements for his men. 
+The Indians fortified themselves behind the houses of the villa, 
+however, where they fought with the arms and munitions of those 
+they had already killed elsewhere, and all day long the battle 
+raged. By evening the Indians were nearly conquered, and hav- 
+ing lost many of their warriors, they collected a large number of 
+cattle, set fire to the houses on that side of the villa, and, gather- 
+ing up their dead, withdrew. Not a single casualty is reported 
+on the side of the Spaniards, though the number of Indians killed 
+was considerable. Davis says that the Spaniards had a few killed 
+in this engagement, 2 but I can find no authority for such a state- 
+ment. The total loss on the side of the Spaniards during the 
+whole siege, as will be seen, was only five. 
+
+At just this critical moment, however, the expected aid arrived 
+from the Tewa, Taos, and Picuris Indians, who now threw them- 
+selves on the other side of the villa. In this extremity the Span- 
+iards, in order that the northern allies might not take complete 
+possession of the villa, were forced to abandon the pursuit of the 
+Tanos, who then escaped in flight. It was already past sundown 
+when the fresh warriors arrived. These at once began the attack 
+with such "shamelessness and daring" that they were able to gain 
+an eminence behind the royal houses, where they pitched their 
+camp, and from where they discharged many arquebuses at the 
+besieged in the houses. The attempt of the Spaniards to dislodge 
+
+lu (Declaracion) de diego Lopes," in Autos Pertenecientes, 53. 
+2 Davis, The Spanish Conquest of New Mexico, 294. 
+
+
+
+Revolt of the Pueblo Indians of Netv Mexico in 1680 141 
+
+them from this strategic position served only to increase their 
+fury, and soon afterward they became masters of the cemetery, at 
+the same time sacking and setting fire to the church and many 
+houses of the villa, in which work of destruction they were aided 
+by more and more people who kept assembling all the time. 1 
+
+The Spaniards during all this time continued to hold their own 
+until the Indians, failing in their attempt to set fire to the doors 
+of the "Hermita de Wuestra Sehora," which was situated in one 
+of the towers of the royal palace, 2 by a stratagem were able to cut 
+off the water supply, conducted from the river to the royal houses, 
+for a space of two days and one night, during which time the 
+cattle and horses began to die of thirst, not to mention the suffer- 
+ing of the people themselves. 
+
+Thinking that this was but the beginning of the end, the joy 
+of the Indians now knew no bounds, for they believed that all 
+must certainly perish the next day. Accordingly they took their 
+stand around the royal houses singing the victory song and shout- 
+ing loudly in their glee that "God the father of the Spaniards and 
+Santa Maria their mother were dead/' and that their own gods 
+whom they obeyed had never died. 3 
+
+Eealizing that no terms could be made with the Indians, who 
+during the siege had resented with redoubled fury every overture 
+of peace that had been made to them, and realizing further the im- 
+possibility, in their present precarious condition, of remaining an- 
+other day shut up in the royal houses, Otermin called a council of 
+war, at which it was decided that it would be better to die fighting 
+than of starvation and hunger. Accordingly, it was decided to offer 
+open battle to the enemy at daybreak the next morning (August 
+20). And at that time the small force of Spaniards "invoking the 
+name of the Virgin Santa Maria" rushed from the royal houses 
+upon the surprised Indians, running over them and trampling 
+them under their horses feet, and dislodging them from the streets 
+and houses in which they were. The Indians were completely 
+discomfited by this sudden and unexpected attack from the Span- 
+
+ir rhe document reads — "juntandose todos los dias mas y mas jente," 
+which indicates that the events recorded extended not only into the next 
+day but probably for several more. 
+
+2 "Auto (de Otermin)," in Auttos tocantes, 32. 
+
+3 "Declarasion de Josephe Yndio Ladino," in Auttos Pertenecientes, 24. 
+
+
+
+142 Texas Historical Association Quarterly 
+
+iards, and in a few hours (Otermin says he stopped fighting at 
+the 11th hour of the morning), after two small skirmishes/ more 
+than fifteen hundred of their number were in flight, three hundred 
+were left dead in the villa, and forty-seven others were captured; 
+while eleven firearms, more than eighty head of cattle, and other 
+spoils were regained by the Spaniards and taken back to the royal 
+houses. 2 
+
+Thus, after a period of five days, ended the siege of Santa Fe. 
+During this time the Spaniards had been surrounded by a body of 
+Indians nearly twice their total number. In the two pitched tat- 
+tles of this siege, as well as in the various skirmishes and minor 
+engagements, the casualties among the Indians had been heavy, 
+while the Spaniards during the whole time lost only the maestro 
+de campo, Andres Gomez, and four soldiers. A number, however, 
+were wounded, including the Governor, who received a painful 
+though not dangerous flesh wound in the breast. The heavy loss 
+of the Indians as compared with that of the Spaniards can be ac- 
+counted for by the fact that the latter were better trained in the 
+more improved and scientific tactics of war, and consequently 
+fought with more system and organization. The real strength of 
+the Indians, on the other hand, lay not in their organization as a 
+military body, but merely in their superior numbers. Neverthe- 
+less, it is not to be wondered at that the Spaniards considered the 
+outcome miraculous, and due to the "most serene Virgin," whose 
+name they had invoked in their skirmishes and attacks upon the 
+Christian apostates, 
+
+(S) The Decision to Retreat, and the Abandonment of Santa 
+Fe. — The condition of the Spaniards following the defeat and rout 
+of the Indians was hardly less critical than during the siege. 
+From the forty-seven captured Indians, who after having testified 
+concerning the revolt were shot by the Spaniards, Otermin learned 
+that the Christian apostates were allied in their work of destruc- 
+tion with their old enemies, the "infidel Apaches," and that al- 
+ready from Taos to Isleta, a distance of fifty-one leagues, they 
+had devastated the whole country and had killed all the people in 
+the province with the exception of those in the royal houses, and 
+
+lu Auto (de Otermin)/' in Auttos tocantes, 32. 
+*IMd., 33. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 143 
+
+the inhabitants of Eio Abajo, who had assembled at Isleta follow- 
+ing the general convocation and revolt of the natives. 1 Being thus 
+completely cut oft' from the other survivors of the ruined and pil- 
+laged country, and having to depend altogether on the resources 
+of the villa, which Otermin found to be scanty in the extreme, the 
+situation of the Spaniards was a perilous one. The food supply 
+in the villa was almost exhausted by a number of cattle having 
+died during the siege and those that were yet alive, together with 
+the tired and weakened horses, had to be driven daily to the river 
+for water. This necessitated a guard of soldiers to protect them 
+from the enemy, and this left the garrison practically unde- 
+fended. 2 Moreover, the houses of the villa had all been burned 
+and men, women, children, and beasts were crowded together in 
+the royal houses as the only place of shelter and of defense against 
+the Indians. 
+
+It was evident that it would be useless to attempt to maintain 
+themselves longer in such a condition. Hearkening, therefore, to 
+the unanimous plea of alcaldes, captains of war, soldiers, and mis- 
+sionaries, Otermin, looking as he said, "to the greater service of 
+the two majesties," determined on the 21st day of August to 
+abandon the villa and march towards Isleta, in the best military 
+order possible, before the Indians could recover from their losses, 
+ally themselves with the Apaches, and make another attack. 3 
+Accordingly, orders were issued to the secretary of government 
+and war, Francisco Xavier, to collect all the property of the Gov- 
+ernor's own hacienda and distribute it equally among the peo- 
+ple in the royal houses, that they might go out "protected and 
+sustained." 4 These provisions as distributed to the one thousand 
+and more men, women, and children, consisted chiefly of wearing 
+apparel, such as shoes, shirts, uniforms, overcoats, and other sup- 
+plies, together with all the horses that were left, for the use of 
+
+lu Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 7. This 
+was the first definite information that Otermin had concerning the escape 
+of the Rio Abajo people, since the Indians had led him to believe dur- 
+ing the siege that those in the villa were the only ones that had escaped 
+in the whole province. (See "Auto Parar pasar nuestra Resena de armas 
+cavallos y otras cosas," in Auttos tocantes, 45.) 
+
+2 "Auto (de Otermin)," in Auttos tocantes, 8. 
+
+*Ibid. 
+
+'Ibid. 
+
+
+
+144 Texas Historical Association Quarterly 
+
+the people in leaving the province. The value of all these things 
+which Otermin gave, free of charge, was according to the estimate 
+of Xavier, 8,000 pesos. 1 These supplies having been distributed 
+it was decided to set out the same day and march one league from 
+the villa. 2 
+
+Thus, turning their backs on the charred remains of what had 
+once been the houses and the church of the villa of Santa Fe, 3 
+this body of refugees, with their faces toward the south, started 
+out through the ruined districts to join their countrymen and fel- 
+low sufferers, who, as they thought, were at Isleta, but who, as will 
+be seen, had already left that pueblo in defense of their own lives 
+a week before. 
+
+2. Defensive Efforts in Rio Aoajo 
+
+(1) Efforts of Garcia to Communicate with the Northern 
+Refugees. — On Sunday, August 11, having collected as many of 
+the settlers of his jurisdiction as possible in Isleta, Garcia deter- 
+mined before turning his back for good on the devastated country 
+that stretched before him to the north, to make a last stand at 
+his house, three and one-half leagues below Sandia, 4 in order to 
+try to learn something definite and reliable of the fate of the 
+Governor and tbe inhabitants of the other jurisdictions. Here 
+for two whole days, "as loyal vassals of his majesty/' he and his 
+six sons attempted to fortify themselves, being completely cut off 
+from all outside aid by the besieging Indians who surrounded 
+their house in mounted squads. Nevertheless, three different mes- 
+sages were despatched to the Governor, but none of them came 
+into his hands, because the whole thirty leagues to the villa was 
+completely infested by the enemy. 5 
+
+At the same time, it will be remembered, Otermin in Santa Fe 
+was trying to get in communication with the Kio Abajo people. 
+
+ia Testimonio Avisa pa salir," in Auttos tocantes, 8. 
+
+2 "Autto (de Otermin) : Salieron el dia 22," in Auttos tocantes, 8. From 
+the title of this auto it appears that they started from the villa on the 
+22nd, but the auto is dated in the text the 21st, and states definitely 
+that it was determined to march a league that same day. (se determino 
+marchar oy dho dia hasta vna legua desta va.) 
+
+8 Ibid. 
+
+*Auto of Otermin, in Auttos tocantes, 12. 
+
+5 "Notificasion y Prision/' in Auttos tocantes, 14. 
+
+
+
+Revolt of the Pueblo Indians of New Mexico in 1680 145 
+
+Such efforts on either side, however, were futile, for, as it is defi- 
+nitely stated, no communication whatever passed between the two 
+divisions. 1 The statement of Davis, therefore, that Governor 
+Otermin "directed that the Spaniards in the south take refuge in 
+the pueblo of Isleta, under the command of the lieutenant-gov- 
+ernor, and there fortify themselves," which "summons the settlers 
+obeyed with alacrity," 2 is purely fictitious. Moreover, with the 
+very first attack of the Indians in Bio Abajo came the news that 
+the Governor and all the settlers as far south as Santo Domingo 
+were dead, and it would have been folly for the practically de- 
+fenseless inhabitants of the southern jurisdictions to have at- 
+tempted to assemble at any other place, since Isleta was the only 
+pueblo north of the Piros nation that remained friendly to the 
+Spaniards. On the night of the second day, therefore, having 
+received no reply from his dispatches, and having learned that the 
+people at Isleta were becoming restless and were beginning to set 
+out for Mexico because of the current report that the Governor and 
+the northern refugees were dead, 3 Garcia collected his horses, aban- 
+doned his hacienda, and joined the other citizens of his jurisdic- 
+tion in Isleta. 4 
+
+(2) The Decision to Abandon Isleta. — Having failed in his 
+desperate attempts to ascertain the fate of the Governor and his 
+division, and having every reason to believe the reports that they 
+were all dead, it now behooved Garcia to determine on some plans 
+for the safety of the fifteen hundred Spaniards at Isleta. The con- 
+dition of these people he found serious in the extreme when he 
+joined them in that pueblo on the night of August 13. Owing to 
+the great haste in which the refugees had assembled there the 
+
+x "Auto Para pasar nuestra Resena de armas cavallos y otras cosas," in 
+Auttos tocantes, 45; Auto of Otermin, in Ibid., 57; "Autto de Junta de 
+guerra," in Ibid., 68. 
+
+2 Davis, The Spanish Conquest of New Mexico, 290-291. 
+
+s The Rio Abajo people were told by the Indians that they were the 
+only ones in the province that had escaped the general slaughter, just as 
+the same story was told to those at Santa Fe" (see "Auto Para pasar 
+nuestra Resena de armas cavallos y otras cosas," in Auttos tocantes, 45), 
+and it is a peculiar co-incidence that each division learned of the preser- 
+vation of the other on the same day (August 20), after the former had 
+already retreated as far as Socorro (see Auto of Garcia, in Auttor, 
+tocantes, 21), and the latter had successfully withstood the siege of Santa 
+Fe. (See Auto of Otermin, in Auttos tocantes, 33.) 
+
+4 "Notificasion y Prision," in Auttos tocantes, 15. 
+
+
+
+146 Texas Historical Association Quarterly 
+
+Sunday previous, only a limited supply of provisions and muni- 
+tions were taken with them, and these were rapidly diminish- 
+ing, so that they could at that time count on their supply of ready 
+provisions lasting not longer than eight more days, 1 while of 
+munitions they possessed only the few rounds which they carried 
+in their pouches. 2 The Indians, on the other hand, were in pos- 
+session of large quantities of munitions, and had collected large 
+stores of provisions and other property. 3 It is thus seen how 
+poorly prepared were the refugees, who included only one hundred 
+and twenty able-bodied men, 4 for undergoing a siege, not to men- 
+tion the impossibility of attempting to send a force of men to 
+ascertain the fate of the Governor, or for a reconquest of the 
+province. 5 For, as was pointed out, to have attempted either 
+would only have resulted in the destruction of all, and especially 
+of the women and children who would have been left practically 
+undefended in the pueblo. 5 Moreover, the fear of an attack from 
+the Northern Indians at any time was paramount. Such an at- 
+tack would doubtless have been made had the siege of Santa Fe 
+not been in progress at that time, while the Indians of Isleta, the 
+natives of which pueblo alone outnumbered the refugees, were be- 
+coming restless and warlike, due to the threats that had come 
+to them from the other pueblos and especially those of their own 
+nation for not having taken part in the revolt. 7 
+
+In this situation, therefore, Garcia on August 14 called a coun- 
+cil of all the men-at-arms in his division, together with the seven 
+missionaries, in order that "as vassals of his majesty they might 
+give their opinions, God being their witness, as to what should be 
+done" in this extremity. 8 And it was the unanimous decision of 
+
+x Auttos tocantes, 24. 
+
+2 Auto of Garcia, in Auttos tocantes, 19. 
+
+z Ibid. 
+
+'According to the statement of Captain Joseph Telles Xiron thirty men 
+from Isleta were in the convoy despatched by the Governor to meet the 
+wagons of supplies and provisions which was being sent by the viceroy 
+from Mexico for the aid of the province, while others were reported as 
+being at Zuni. (See Auttos tocantes, 26.) 
+
+5 Auttos tocantes, 18. 
+
+"Ibid., 26. 
+
+mid., 22. 
+
+8 Auto of Garcia, in Auttos tocantes, 17. 
+
+
+
+Ik&iruciiQto of Historical Archives of Texas 147 
+
+the mastros de campos, sarjentos mayores, captains, missionaries, and 
+soldiers, who expressed their opinions, that, considering their weak 
+and impoverished condition, the pueblo should be abandoned and 
+the whole body of the people should retreat towards Mexico, in as 
+good military order as possible, until they should meet the wagons 
+of supplies 1 and the escort that went with it, which had been started 
+from Mexico the year previous for the aid and support of the 
+religious of the province. This was supposed by that time to be 
+not very far down the river. Garcia having heard the opinions 
+as expressed not only by the soldiers, but by the missionaries as 
+well, and looking as he said to the conservation of the lives of all 
+in that pueblo, at once, as Lieutenant-Governor and Captain-Gen- 
+eral, and with no superior authority above him in the whole 
+province, as he thought, gave the order for the retreat. 2 The 
+preparations were begun promptly, and on August 14, which was 
+the day before the actual siege of Santa Fe began, this weak and 
+impoverished division started on its march to the south. 
+
+It is not proposed to relate from this point the story of the 
+retreat of the Spaniards from the province. Suffice it here to say 
+that at Pray Cristobal on September 13 the division of Otermin 
+overtook the Eio Abajo people, to whom a message ordering them 
+to wait had been sent from below Isleta. From Fray Cristobal 
+the retreat was continued, and on September 29 was reached a 
+place called La Salineta, within the present limits of Texas, and 
+only four leagues above the monastery of Guadalupe at the pass 
+of the Rio del Norte. Here a junta de guerra was held, at which 
+it was decided to make a settlement on the opposite side of the 
+river, near the monastery of Guadalupe, at a place called La Toma 
+del Rio del Norte, and from there to send an account of the revolt 
+to the viceroy, asking him to aid in the reconquest of the province. 
+With the settlement of the Spanish refugees from New Mexico at 
+La Toma the real history of the civil and military settlements 
+around El Paso begins, but this story must be told in another 
+connection. 
+
+1 Auttos tocantes, 18. 
+
+2 Auto of Garcia, in Auttos tocantes, 19. 
+
+
+

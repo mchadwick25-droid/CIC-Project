@@ -1,0 +1,13 @@
+source_file: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt
+assignments:
+- row_id: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864--ussher-a-discourse-of-the-religion-anciently-professed-by
+  work: Ussher, A Discourse of the Religion anciently professed by the Irish and British (1631)
+  author: ussher
+  locus: file lines 11445-19009
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The Church of Ireland's primate argues that the early Irish church held the Protestant faith (1631).
+    The Church of Ireland has no entry of its own; the English Reformation entry is the nearest. Primary
+    voice, OCR good. Held for S-14.

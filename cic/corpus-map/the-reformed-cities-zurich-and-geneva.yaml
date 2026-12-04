@@ -88,6 +88,26 @@ works:
 
     '
   source_file: brandt_history-of-the-reformation-in-the-low-countries-v3_1722.txt
+- row_id: bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s
+  work: Bucer, De regno Christi, on marriage and divorce, in Milton's English (The Judgement
+    of Martin Bucer, 1644)
+  author: bucer
+  locus: file lines 6087-8514
+  role: tradition
+  confidence: needs-ruling
+  note: Part of Bucer's De regno Christi, written in Cambridge for Edward VI (1550), in Milton's
+    English of 1644. Held for S-67 (Martin Bucer, a Who).
+  source_file: bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt
+- row_id: bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524--bucer-grund-und-ursach-1524
+  work: Bucer, Grund und Ursach (1524)
+  author: bucer
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: Bucer's account of the reform of worship at Strasbourg (1524), in German. Primary
+    original-language voice, OCR fair. Held for S-67.
+  source_file: bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524.txt
 - row_id: schaff_second-helvetic-confession-heidelberg-catechism_1919--the-second-helvetic-confession-1566
   work: The Second Helvetic Confession (1566)
   author: bullinger
@@ -511,6 +531,34 @@ works:
 
     '
   source_file: gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt
+- row_id: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568--gonsalvius-montanus-a-discovery-and-playne-declaration
+  work: Gonsalvius Montanus, A discovery and playne declaration ... (English, 1568)
+  author: gonsalvius-montanus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation of 1568. Second witness, OCR poor. Held for S-90.
+  source_file: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt
+- row_id: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567--gonsalvius-montanus-sanctae-inquisitionis-hispanicae-artes
+  work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
+  author: gonsalvius-montanus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Latin first printing (Heidelberg, 1567) of the Spanish exiles' exposure of the
+    Inquisition, with accounts of the Seville martyrs. Primary voice, OCR fair. Held for S-90.
+  source_file: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt
+- row_id: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851--gonzalez-de-montes-artes-de-la-inquisicion-espanola-spanish
+  work: González de Montes, Artes de la Inquisición española (Spanish translation, 1851)
+  author: gonzalez-de-montes
+  locus: the examples, file lines 7516-12912
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The Spanish of the exiles' book of 1567 on the Seville Inquisition, with the accounts
+    of the victims of 1559-1562. Held for S-90.
+  source_file: gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt
 - row_id: herminjard_correspondance-des-reformateurs-t2-1527-1532-fra-lat_1868--letters-of-the-french-speaking-reformers-1527-1532-herminjard-2
   work: Letters of the French-speaking reformers, 1527-1532 (Herminjard 2)
   author: herminjard
@@ -1071,6 +1119,35 @@ works:
 
     '
   source_file: marot-beze_pseaumes-mis-en-rime-francoise-fra_1562.txt
+- row_id: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903--der-heidelberger-katechismus-von-1563-german
+  work: Der Heidelberger Katechismus von 1563 (German)
+  author: mueller-ef-karl
+  locus: file lines 51559-53962
+  role: tradition
+  confidence: needs-ruling
+  language: deu-lat
+  note: The Heidelberg Catechism (1563) in its original German. Primary original-language
+    text, OCR good. Held for S-32, a story in VI.2.
+  source_file: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt
+- row_id: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903--muller-die-bekenntnisschriften-der-reformierten-kirche-1903
+  work: Müller, Die Bekenntnisschriften der reformierten Kirche (1903)
+  author: mueller-ef-karl
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu-lat
+  note: The Reformed confessions in their authentic languages. Primary texts. Held for S-32.
+  source_file: mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt
+- row_id: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840--catechesis-palatina-1563-german-and-latin
+  work: Catechesis Palatina (1563), German and Latin
+  author: niemeyer
+  locus: file lines 30305-35407
+  role: tradition
+  confidence: needs-ruling
+  language: lat-deu
+  note: The Heidelberg Catechism in its German and in the Latin of 1563. Primary texts, OCR
+    fair. Held for S-32.
+  source_file: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt
 - row_id: niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-helvetica-posterior-second-helvetic-confession
   work: Confessio Helvetica posterior (Second Helvetic Confession)
   author: niemeyer
@@ -1089,6 +1166,36 @@ works:
   note: Zurich and Geneva's agreement on the Lord's Supper and the Geneva consensus on predestination,
     in Latin. Placed on the headings only. Second witness, noisy OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: olevian_exposition-of-the-symbole-of-the-apostles_fielde1581--olevian-an-exposition-of-the-symbole-of-the-apostles-english
+  work: Olevian, An Exposition of the Symbole of the Apostles (English, 1581)
+  author: olevian
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Heidelberg preacher Olevian's sermons on the Creed, in English (1581). OCR poor
+    to fair. Held for S-32.
+  source_file: olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt
+- row_id: olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575--olevian-german-pamphlet-on-the-lord-s-supper-1575
+  work: Olevian, German pamphlet on the Lord's Supper (1575)
+  author: olevian
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: A German pamphlet by the co-author of the Heidelberg Catechism. Second witness; the
+    Fraktur OCR is poor. Held for S-32.
+  source_file: olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt
+- row_id: reina_biblia-del-oso-with-amonestacion-spa_1569--reina-la-biblia-1569-with-the-amonestacion-del-interprete
+  work: Reina, La Biblia (1569), with the Amonestación del intérprete
+  author: reina
+  locus: the Amonestación, file lines 739-1490
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The first complete Spanish Bible, made in exile by the former Hieronymite of Seville
+    Casiodoro de Reina (Basel, 1569), with his preface to the reader. Primary voice of the
+    Spanish Protestants; OCR fair. Held for S-90.
+  source_file: reina_biblia-del-oso-with-amonestacion-spa_1569.txt
 - row_id: rilliet_calvin-and-servetus_tweedie1846--calvin-and-servetus-2
   work: 'Calvin and Servetus: the Reformer''s Share in the Trial of Michael Servetus (Rilliet,
     trans. Tweedie, 1846)'
@@ -1102,6 +1209,27 @@ works:
 
     '
   source_file: rilliet_calvin-and-servetus_tweedie1846.txt
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902--schafer-beitrage-vol-ii-the-inquisition-s-documents-with-the
+  work: 'Schäfer, Beiträge, vol. II: the Inquisition''s documents, with the Seville congregation'
+  author: schaefer-ernst
+  locus: the Seville documents, from file line 18256
+  role: tradition
+  confidence: needs-ruling
+  language: deu-spa
+  note: The Inquisition's own reports and trial summaries of the Seville autos of 1559-1562
+    and after, printed from the archives in Spanish (1902). The persecutors' record of the
+    Seville Protestants. OCR good. Held for S-90.
+  source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902--schafer-beitrage-vol-iii-the-valladolid-documents
+  work: 'Schäfer, Beiträge, vol. III: the Valladolid documents'
+  author: schaefer-ernst
+  locus: from file line 168
+  role: tradition
+  confidence: needs-ruling
+  language: deu-spa
+  note: The Inquisition's record of the Valladolid Protestants, 1558-1560, with the trials
+    of Marina de Guevara and Pedro de Cazalla, in Spanish (1902). OCR fair. Held for S-90.
+  source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v3-valladolid-deu-spa_1902.txt
 - row_id: schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876--acta-colloquii-marpurgensis-1529-from-aurifaber-s-manuscript-schirrmacher-as-the-other-side-s-hearing
   work: Acta colloquii Marpurgensis (1529), from Aurifaber's manuscript (Schirrmacher), as
     the other side's hearing
@@ -1126,6 +1254,34 @@ works:
 
     '
   source_file: synod-of-dort_articles-with-history-of-events_scott1831.txt
+- row_id: ursinus_commentary-on-the-heidelberg-catechism_williard1852--ursinus-commentary-on-the-heidelberg-catechism-english
+  work: Ursinus, Commentary on the Heidelberg Catechism (English)
+  author: ursinus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The chief author of the Heidelberg Catechism expounds it, in an English translation
+    (1852). Held for S-32.
+  source_file: ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt
+- row_id: ursinus_doctrinae-christianae-compendium-lat_thomas1585--ursinus-doctrinae-christianae-compendium-latin-1585
+  work: Ursinus, Doctrinae Christianae compendium (Latin, 1585)
+  author: ursinus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: Ursinus's Heidelberg lectures in Latin, as printed at Cambridge in 1585. Primary original-language
+    voice, OCR fair. Held for S-32.
+  source_file: ursinus_doctrinae-christianae-compendium-lat_thomas1585.txt
+- row_id: ursinus_summe-of-christian-religion_parry-barnes1591--ursinus-the-summe-of-christian-religion-english-by-parry
+  work: Ursinus, The Summe of Christian Religion, English by Parry (1591)
+  author: ursinus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Ursinus's lectures on the Heidelberg Catechism in Elizabethan English (Oxford, 1591).
+    OCR fair. Held for S-32.
+  source_file: ursinus_summe-of-christian-religion_parry-barnes1591.txt
 - row_id: schaff_second-helvetic-confession-heidelberg-catechism_1919--the-heidelberg-catechism-1563
   work: The Heidelberg Catechism (1563)
   author: ursinus-olevianus
@@ -1173,6 +1329,47 @@ works:
 
     '
   source_file: schaff_second-helvetic-confession-heidelberg-catechism_1919.txt
+- row_id: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851--valera-los-dos-tratados-del-papa-i-de-la-misa-1588-1599
+  work: Valera, Los dos tratados del Papa i de la Misa (1588/1599)
+  author: valera-cipriano
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: Cipriano de Valera, who fled Seville in 1557, on the Pope and the Mass, in Spanish.
+    Primary voice, OCR good. Held for S-90.
+  source_file: valera-cipriano_dos-tratados-del-papa-i-de-la-misa-reformistas-antiguos-v6-spa_usoz1851.txt
+- row_id: vermigli_common-places_marten1583--vermigli-the-common-places-english-by-marten-1583
+  work: Vermigli, The Common Places, English by Marten (1583)
+  author: vermigli
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Peter Martyr Vermigli, the Augustinian prior of Lucca who fled Italy in 1542, taught
+    at Strasbourg, Oxford and Zurich; his collected theology in English (1583). Second witness,
+    OCR poor. Held for S-52.
+  source_file: vermigli_common-places_marten1583.txt
+- row_id: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648--friedens-schlu-zu-onabruck-german-1648
+  work: Friedens-Schluß zu Oßnabrück (German, 1648)
+  author: westphalia
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The treaty of Osnabrück in a German print of 1648. Second witness (Fraktur OCR) beside
+    Zeumer's Latin. Held for S-48.
+  source_file: westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt
+- row_id: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913--instrumentum-pacis-osnabrugense-1648-with-article-v
+  work: Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense
+  author: zeumer
+  locus: file lines 29830-32880
+  role: tradition
+  confidence: needs-ruling
+  language: lat-deu
+  note: 'The Peace of Westphalia in its Latin text: Article V on the churches, the normal
+    year 1624, and the extension of the peace to the Reformed. Primary record, OCR fair. Held
+    for S-48, a gap story; shelved on the Catholic and Reformed entries it rules on.'
+  source_file: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt
 - row_id: zurich-council_actensammlung-zuercher-reformation-deu_egli1879--actensammlung-zur-geschichte-der-zuercher-reformation-1519-1533-2
   work: Actensammlung zur Geschichte der Zürcher Reformation in den Jahren 1519-1533 (Egli,
     1879)

@@ -1,0 +1,13 @@
+source_file: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850.txt
+assignments:
+- row_id: osullivan-beare_historiae-catholicae-iberniae-compendium-lat_kelly1850--o-sullivan-beare-historiae-catholicae-iberniae-compendium
+  work: O'Sullivan Beare, Historiae Catholicae Iberniae compendium (1621)
+  author: osullivan-beare
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: An Irish Catholic exile's history of Catholic Ireland under Elizabeth, written in Spain (Lisbon,
+    1621), in Latin. Primary voice, OCR fair. Held for S-14.
+  language: lat

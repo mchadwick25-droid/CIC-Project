@@ -45,6 +45,16 @@ works:
   confidence: provisional
   note: Luther at Worms as Aleander reported him.
   source_file: balan_monumenta-reformationis-lutheranae-1521-1525-lat-ita_1884.txt
+- row_id: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896--baumann-die-zwolf-artikel-der-oberschwabischen-bauern-1896
+  work: Baumann, Die zwölf Artikel der oberschwäbischen Bauern (1896), with the text
+  author: baumann-franz-ludwig
+  locus: the text, file lines 5747-6192
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A study of the Twelve Articles with their text (1896). Context, and a second witness
+    to the text. Held for S-50.
+  source_file: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt
 - row_id: bensow_svenska-kyrkans-bekannelseskrifter-swe_bensow1912--konkordieboken-in-swedish
   work: Konkordieboken (the Book of Concord, Concordia pia) in the Swedish tradition of Broocman's
     1730 translation, as revised for Bensow's 1912 edition
@@ -74,6 +84,35 @@ works:
     Augsburg Confession, Apology and the two Catechisms already vendored, and the corpus's
     only text of the Smalcald Articles and the Formula of Concord. English only.
   source_file: book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt
+- row_id: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582--chemnitz-a-discouerie-and-batterie-of-vnwritten-traditions
+  work: Chemnitz, A discouerie and batterie ... of vnwritten traditions (English, 1582)
+  author: chemnitz-martin
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Chemnitz's chapter on tradition in Elizabethan English (1582). Second witness, OCR
+    poor. Held for S-03.
+  source_file: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt
+- row_id: chemnitz-martin_examen-concilii-tridentini-lat_preuss1861--chemnitz-examen-concilii-tridentini-1565-1573
+  work: Chemnitz, Examen Concilii Tridentini (1565-1573)
+  author: chemnitz-martin
+  locus: file lines 1241-156102
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The Lutheran answer to Trent by Martin Chemnitz of Brunswick, a framer of the Formula
+    of Concord, in Latin. Primary voice, OCR good. On the Wittenberg entry, whose window it
+    falls in; held also for S-03.
+  source_file: chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt
+- row_id: chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884--chemnitz-examen-concilii-tridentini-german-abridged-1884
+  work: Chemnitz, Examen Concilii Tridentini, German (abridged, 1884)
+  author: chemnitz-martin
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: An abridged German translation of the Examen (1884). Held for S-03.
+  source_file: chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt
 - row_id: corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--melanchthon-apologia-confessionis-augustanae-with-the-confutatio-it-answers-corpus-reformatorum-27
   work: Melanchthon, Apologia Confessionis Augustanae, with the Confutatio it answers (Corpus
     Reformatorum 27)
@@ -105,6 +144,26 @@ works:
   confidence: provisional
   note: The accounts of his two appearances, in Latin and German.
   source_file: deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896.txt
+- row_id: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--luther-ein-brief-an-die-fursten-zu-sachsen-von-dem
+  work: Luther, Ein Brief an die Fürsten zu Sachsen von dem aufrührerischen Geist (1524);
+    Ickelsamer, Clag etlicher Brüder (1525)
+  author: enders
+  locus: Luther to about file line 1442; Ickelsamer from 2509
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The other two pamphlets of the quarrel, Luther's and Ickelsamer's. Held for S-50.
+  source_file: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt
+- row_id: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--thomas-muntzer-hochverursachte-schutzrede-1524
+  work: Thomas Müntzer, Hochverursachte Schutzrede (1524)
+  author: enders
+  locus: file lines 1461-2507
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: Müntzer's own reply to Luther (1524), months before the Peasants' War, in German.
+    Primary voice; Fraktur OCR, check the page image before quoting. Held for S-50.
+  source_file: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt
 - row_id: foerstemann_urkundenbuch-reichstag-zu-augsburg-1530-bd-2-deu-lat_1835--forstemann-urkundenbuch-of-the-diet-of-augsburg-1530-volume-2
   work: Forstemann, Urkundenbuch of the Diet of Augsburg 1530, volume 2
   author: foerstemann
@@ -137,6 +196,16 @@ works:
 
     '
   source_file: gerlach_tage-buch-deu_1674.txt
+- row_id: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902--die-zwolf-artikel-der-bauern-1525-ed-gotze
+  work: Die zwölf Artikel der Bauern (1525), ed. Götze
+  author: goetze
+  locus: file lines 554-2584
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The Twelve Articles of the Swabian peasants (Memmingen, March 1525) in a critical
+    text of the 1525 prints, in German. Primary voice, OCR good. Held for S-50, a gap story.
+  source_file: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt
 - row_id: jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582--censura-orientalis-ecclesiae-first-answer-of-jeremias-ii-latin-2
   work: 'Censura Orientalis Ecclesiae: Patriarch Jeremias II''s first Answer to the Tuebingen
     theologians on the Augsburg Confession (1576), in Socolovius''s Latin'
@@ -893,6 +962,14 @@ works:
 
     '
   source_file: olavus-petri_samlade-skrifter-v2-swe_hesselman1915.txt
+- row_id: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb--the-twelve-articles-of-the-peasants-english-in-translations
+  work: The Twelve Articles of the Peasants (English), in Translations and Reprints II.6
+  author: pennsylvania
+  locus: file lines 9214-9505
+  role: tradition
+  confidence: needs-ruling
+  note: The Twelve Articles of 1525 in English. Held for S-50.
+  source_file: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt
 - row_id: reu_augsburg-confession-collection-of-sources_1930--reu-the-augsburg-confession-a-collection-of-sources
   work: 'Reu, The Augsburg Confession: a collection of sources'
   author: reu
@@ -929,6 +1006,16 @@ works:
   confidence: provisional
   note: Latin letters and acts; the German reports after them are poorly read in the OCR.
   source_file: schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876.txt
+- row_id: seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842--seidemann-thomas-munzer-1842-with-the-beilagen-muntzer-s
+  work: Seidemann, Thomas Münzer (1842), with the Beilagen (Müntzer's letters)
+  author: seidemann
+  locus: the Beilagen, file lines 5434-9407
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: Letters of and to Müntzer, 1519-1525, printed from the Saxon archive (1842). Primary
+    documents; Fraktur OCR poor, second witness. Held for S-50.
+  source_file: seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt
 - row_id: theologia-germanica_theologia-germanica_winkworth1893--theologia-germanica-english-of-the-treatise-luther-printed
   work: Theologia Germanica (Winkworth's translation)
   author: theologia-germanica

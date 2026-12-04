@@ -1,0 +1,12 @@
+source_file: firth_clarke-papers-v1-putney-debates_camden1891.txt
+assignments:
+- row_id: firth_clarke-papers-v1-putney-debates_camden1891--the-putney-debates-28-october-to-1-november-1647-clarke
+  work: The Putney debates, 28 October to 1 November 1647 (Clarke Papers I)
+  author: firth
+  locus: file lines 15059-23872
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: The shorthand record of the Army's debates at Putney in 1647, with the Levellers' Agreement of
+    the People argued out. Primary record, OCR good. Held for S-92.

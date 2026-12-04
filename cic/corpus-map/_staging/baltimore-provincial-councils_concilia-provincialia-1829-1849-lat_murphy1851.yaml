@@ -1,0 +1,13 @@
+source_file: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt
+assignments:
+- row_id: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851--concilia-provincialia
+  work: Concilia provincialia Baltimori habita ab anno 1829 usque ad annum 1849, editio altera (1851)
+  author: baltimore-provincial-councils
+  locus: the decrees of the councils, from file line 961 (host line 999)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'The decrees of the seven provincial councils of Baltimore, 1829 to 1849, printed in Latin in
+    1851. The candidate is not yet on the tree: whether this entry carries the American bishops'' own
+    legislation is the tree''s question. OCR fair.'

@@ -1,0 +1,14 @@
+source_file: abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt
+assignments:
+- row_id: abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891--abelly-la-vie-de-s-vincent-de-paul-1664-book-i-the-life
+  work: 'Abelly, La Vie de S. Vincent de Paul (1664), Book I: the life'
+  author: abelly
+  locus: Abelly's text, file lines 399-15922
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The first Life of Vincent de Paul (1664), by a bishop who knew him, in French; written after the
+    entry's window, so context. The 1891 editor's notes and supplement are marked in the header. OCR good.
+    Held for S-27.
+  language: fra

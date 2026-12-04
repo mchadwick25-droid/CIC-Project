@@ -1,0 +1,13 @@
+source_file: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817.txt
+assignments:
+- row_id: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817--journals-general-conventions
+  work: Journals of the General Conventions of the Protestant Episcopal Church, 1784-1814 (1817)
+  author: episcopal-church-usa
+  locus: the whole volume, from file line 12
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: tradition
+  confidence: needs-ruling
+  note: 'The journals of the Episcopal Church''s General Conventions from 1784 to 1814, printed in 1817,
+    with the Constitution and Canons and three pastoral letters. The candidate is not yet on the tree:
+    whether this entry carries the American Episcopal church is the tree''s question. OCR good.'

@@ -295,6 +295,16 @@ works:
 
     '
   source_file: mcglothlin_baptist-confessions-of-faith_1911.txt
+- row_id: new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901--ecclesiastical-records-v1
+  work: Ecclesiastical Records, State of New York, vol. I (1901)
+  author: new-york-state-historian
+  locus: Michaelius's letter of 1628, file lines 4932-7149; the contents list at 166
+  role: tradition
+  confidence: needs-ruling
+  note: The Classis of Amsterdam's records and correspondence with its American churches from
+    1621, in English, with Michaelius's letter of 1628. S-22 and S-39 are not yet on the tree;
+    whether the entry takes the text is the tree's question. OCR good.
+  source_file: new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt
 - row_id: niemeyer_collectio-confessionum-lat_niemeyer1840--canones-synodi-dordrechtanae-the-canons-of-dort-latin-in-2
   work: Canones Synodi Dordrechtanae (the Canons of Dort), Latin, in Niemeyer's Collectio
     confessionum, second placement
@@ -533,6 +543,16 @@ works:
 
     '
   source_file: schaff_second-helvetic-confession-heidelberg-catechism_1919.txt
+- row_id: versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904--michaelius-letter-1628
+  work: Michaelius, letter from Manhattan, 8 August 1628 (Versteeg, 1904)
+  author: versteeg
+  locus: the Dutch transcript, file lines 1684-2280; the English translation, 2292-2876
+  role: tradition
+  confidence: needs-ruling
+  note: A Dutch Reformed minister's own letter from Manhattan in 1628, in Dutch and English,
+    within the entry's window of 1570-1650. S-39 is not yet on the tree; whether the entry
+    takes the text is the tree's question. OCR good.
+  source_file: versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt
 - row_id: voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891--voetius-catechisatie-over-den-heidelbergschen-catechismus-v1
   work: Voetius' Catechisatie over den Heidelbergschen Catechismus, v1 (catechism questions
     1-68 (misery, redemption, the creed through the ascension and the church))

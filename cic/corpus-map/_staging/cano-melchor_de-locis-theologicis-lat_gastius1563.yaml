@@ -1,0 +1,13 @@
+source_file: cano-melchor_de-locis-theologicis-lat_gastius1563.txt
+assignments:
+- row_id: cano-melchor_de-locis-theologicis-lat_gastius1563--cano-de-locis-theologicis-1563
+  work: Cano, De locis theologicis (1563)
+  author: cano-melchor
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Salamanca Dominican''s method of theology (1563), in Latin. Second witness: the OCR is poor.
+    Held for S-07.'
+  language: lat

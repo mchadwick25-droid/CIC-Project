@@ -1,0 +1,3042 @@
+Title: Ioannis Gerhardi Loci theologici ... opus praeclarissimum novem tomis comprehensum, denuo juxta editionem principem accurate typis exscribendum curavit ... vitam Io. Gerhardi adjecit Ed. Preuss (title page, host lines 1-55, abridged)
+Creator: Johann Gerhard; edited by Eduard Preuss (title page); the Life by Johann Friedrich Cotta
+Publisher: Berlin: Gustav Schlawitz (title page)
+Publication Date: 1863 (title page at host line 55; the file also holds the title leaves of the later tomes, dated 1864-1876; the host record's 1625 is wrong)
+Rights: Public Domain (pd-us-by-date: published 1863, read on the title page at host line 55); the archive.org record carries the licence URL http://creativecommons.org/publicdomain/mark/1.0/.
+Language: lat
+Source: archive.org item LociTheologici (collections: booksbylanguage_latin, booksbylanguage), full text from the item's own djvu.txt at https://archive.org/download/LociTheologici/0%20Dedicatio%20et%20vita%20gerhardi_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 4); the byte count of the downloaded file (141,341) equals the size archive.org lists for it.
+Provenance note: The item's own text file is reproduced after this header unaltered. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year 1863 is read on the title page at host line 55. This is the front-matter file of a nine-tome upload; the item carries the Public Domain Mark. "Digitized by Google" page marks are left in place; the uploader removed Google's preamble.
+Content note: The front matter of Preuss's edition: the title leaves of all nine tomes, the title of the first edition (Jena, Tobias Steinmann, 1610, host lines 745-775), the dedication to the Rostock theology faculty, and Cotta's Latin life of Gerhard (host lines 1741 to about 2960: born at Quedlinburg 17 October 1582, his work at Jena, his disputations). OCR good in the text.
+
+______________________________________________________________________
+
+7~ f 
+
+
+
+IOANNIS GERHARDI 
+
+LOCI THEOLOGICI 
+
+CUM PBO ADSTRUENDA VEKITATE 
+
+TUM FRO DESTRUENDA QUORUMVTS CONTRADICENTIUM 
+
+FAT.SITATE 
+
+PER THESES NERVOSE SOLIDE ET OOPIOSE EXPLICATI. 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMI8 COMPREHENSUM 
+
+DENUO 
+
+JXJXTA EDITIONEM PBINCIPEM ACCUBATE TTPIS EXSCRIBENDUM 
+
+coeavit 
+
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+EDITIONIBU8 ANN. 1657 BT 1767 COLLATI8 
+
+PAGINIS EDITIONIS COTTAE IN MARGINE DILIGENTER NOTATIS 
+
+PRAEFATIONEM 
+ENDIOES GENEBALES POST G. H. MULLERUM ADAUOTOS 
+
+AC 
+
+VITAM 10. GERHARDl 
+
+ADJECIT 
+
+ED. PREUSS 
+
+DB. PHIL. S. S. fHXOLOOIAB EVANQELICAE LICKNTIATU8 EAMQUE IN UNIVER8ITATE LITT. BEBOL. PBTV. DOCEN8. 
+
+
+
+
+BEROLINL 
+
+SUMTIBUS GUST. SCHLAWITZ. 
+
+1863. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+v : L «9,6 
+
+
+
+IOANNIS GERHAEDI 
+
+LOCI THEOLOGICI 
+
+CUM PEO ADSTRUENDA VEEITATE 
+
+TUM FRO DESTBUENDA QUORUMVIS CONTRADICENTTDM 
+
+PALSITATE 
+
+PEE THESES NERVOSE SOLIDE ET COPIOSE EXPLICATI. 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMIS COMPREHENSUM 
+
+DENUO 
+
+JUXTA EDITIONEM PRINCEPEM ACCUBATE TTPIS EXSCRTBENDUM 
+
+CURAVIT 
+
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+EDITIOHIBU8 ANH. 1657 ST 1767 COLLATI8 
+
+PAGINIS EDITIONIS COTTAE IN MARGINE DILIGENTER NOTATIS 
+
+PRAEFATIONEM 
+UTOICES GEREBALES POST G. H. MULLERUM ADAUCTOS 
+
+AO 
+
+VITAM 10. GERHARDI 
+
+ADJBCIT 
+
+ED. PREUSS 
+
+DB. PUIL. 8. 8. THEOLOGIAE EVANGELICAE LICEKTIATU8 EAMQUB IN UBIVEB8JTATE UTT. BBBOL. PBIV. DOCBNB. 
+
+
+
+TOMU8 SEOXJNDXJS. 
+
+
+
+
+B E R L I N I. 
+SUMTIBUS GUST. SCHLAWITZ. 
+1864. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GERHARDI 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM PRO DESTRUENDA QUORUMVIS CONTRADICENTIUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATI. 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMIS COMPREHENSUM 
+
+DENUO 
+
+JUXTA EDITIONEM PRINCIPEM ACCITRATE TYPIS EXSCRIBENDUM 
+
+CURAVIT 
+
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+KDITIONIBU8 AXN. 1657 ET 1767 COLLATIS 
+
+PAGINIS EDITIONIS COTTAE IN MARGINE DILIGENTER NOTATIS 
+
+PRAEFATIONEM 
+INDICES GENERALES POST G. H. MULLERUM ADAUCTOS 
+
+AC 
+
+VITAM 10. GERHAi/dI 
+
+ADJKCIT 
+
+ED. PREUSS 
+
+D R. IMIII.. S. 8. THSOLOOIAE EVANOKLICAB LICKNTIATUS KAMQUK IN UNlVKRtflTATK LITT. BBKOL. PKIV. DOCKN8. 
+
+
+
+TOMUS THRTITJS. 
+
+
+
+
+BEROLINI. 
+SUMTIBUS GUST. SCHLAWITZ. 
+1865. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+«' y ■ c 
+
+
+
+IOANNIS GEEHAEDI "• •* 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTBUENDA VERITATE 
+
+TUM PBO DESTRUENDA QUORUMVIS CONTBADICENTIUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATL 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMIS COMPREHEN8UM 
+
+DENUO 
+
+JTTXTA EDITIONEM PRINCIPEM ACCTTRATE TYPIS EXSCRIBENDUM 
+
+curavit 
+
+ADJECTIS NOTIS DPSIUS GEBHAEDI POSTHUMIS A FILIO COLLECTIS 
+
+■DITIOHIBU8 AflH. 1657 «T 1767 COLLATM 
+
+PAGINIS EDITIONI8 COTTAE IN MAEGINE DILIGENTEE NOTATIS 
+
+PEAEFATIONEM 
+INDICES GENERALES POST G. H. HULLERTTM ADAUCTOS 
+
+▲o 
+VITAM 10. GERHARDI 
+
+adjecit 
+
+ED. PREUSS 
+
+DB. PHIL. 8. 8. THXOLOOLIE EYANOELICAX UCEHTIATU8 EAMQUE Df UKTVEB8ITATE LITT. BEBOL. PETV. DOCEHS. 
+
+
+
+TOMTJS QTJ^RTTJS. 
+
+
+
+
+B E B L I N I. 
+
+SUMTIBU8 GUST. SCHLAWITZ. 
+
+1866. 
+
+
+
+Digitized by 
+
+
+
+Googl* 
+
+
+
+IOANNIS GEEHAEDI 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM FBO DESTBUENDA QUORUMVTS CONTRADICENTTUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATL 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMI8 COMPREHENSUM 
+
+DENUO 
+
+JUXTA EDITIONEM PRINCIPEM ACCURATE TTPIS EXSCRD3EHDUK 
+
+CURAVIT 
+
+ADJECTIS NOTIS D?SIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+■DRIOaiBUS AKK. 1657 BT 1767 OOLU.TU 
+
+PAGiNIS EDITIONIS COTTAE IN MARGINE DILIGENTER NOTATIS 
+
+PRAEFATIONEM 
+DXDICES QENERAIiES POST G. H. MULLERUM ADAUCTOS 
+
+AO 
+
+VITAM 10. GERHARDI 
+
+iOjKcrr 
+
+ED. PREUSS 
+
+DB. FHIL. S. S. TBKOLOOIAS EYAHOELICAB LICENTIATU8 EAMQUE IM UNIVEB6ITATE UTT. BEBOL. PBIY. DOCBM8. 
+
+
+
+TOMU8 QTJXNTTTJS. 
+
+
+
+
+B E R L I N I. 
+SUMTIBUS GUST. SCHLAWITZ. 
+1867. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GERHARDI 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM FBO DESTHUENDA QUORUMVTS CONTRADICENTIUM 
+
+PALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATL 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMIS COMPREHENSUM 
+
+DENUO 
+
+JHXTA EDITIONEM PRINCIPEM ACCURATE TTFIS EXSCRIBENDTJM 
+
+curavit 
+
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FIUO COLLECTIS 
+
+iDmonBUB aen. 1657 «r 1767 oollatxb 
+PAGENIS EDITIONIS COTTAp IN MARGINE DIIIGENTER NOTATIS 
+
+PRAEFATIONEM 
+INDICS8 QENEBAIiBS POST G. H. MULLEBUH ADAUOTOS 
+
+AC 
+
+VITAM 10. OERHARDI 
+
+ADJECIT 
+
+ED. PREUS8 
+
+M. PBIL. S. B. TBBOLOeiAE EYANGBLICAB LICENTIATUB EAMQUS IH UEIYBBBrTATE LITT. BEROL. FBJV. DOGBBB. 
+
+TO]VTXJ8 SEXTTJS. 
+
+
+
+
+B E R L I N I. 
+
+8UMTIBUS GU8T. 8CHLAWITZ. 
+
+1868. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+4 '*'> 
+
+7 ? 
+
+IOANNIS GERHARDI ' 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM PRO DESTRUENDA QUORUMVIS CONTRADICENTTUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATI. 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMIS COMPREHENSUM 
+
+DENUO 
+
+JUXTA ELITIONEM PRINCIPEM ACCURATE TTPIS EXSCRIPTUM 
+ADJECTIS NOTIS D7SIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+■DITIONBUS AHH. 1657 IT 1776 COLLATIS 
+
+PAGINIS EDITIONIS COTTAE IN MARGINE DDLIGENTER NOTATIS 
+
+PRAEFATIONE 
+HTDICIBU8 GBNEBALIBUS POST O. H. MTTLLEBUM ADAUCTIS 
+
+ADDITA DENIQUE 
+
+VITA 10. GERHARDI. 
+
+
+
+TOlSdCXJS SEiPTIMTJS. 
+
+
+
+
+B E R L I N I. 
+
+(UMTIBUS GUST. SCHLAWITZ. 
+
+1869. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+Q> C > •'■{ <* y j v. •■■*><? >''.« / y ?/£ 
+
+IOANNIS GERHARDI "' 
+
+
+
+f. 
+
+
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM FBO DESTRUENDA QUORUMVIS CONTKADICENTIUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATI. 
+
+
+
+OPUS PRAECLARISSIMUM 
+
+NOVEM TOMI8 COMPREHENSUM 
+
+DENUO 
+
+JTTXTA EDITIONEM PRINCIPEM ACCTJRATE TTPIS EXSCRIPTUM 
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+BDITIOHIBD8 AKK. 1657 KT 1776 COLLAT18 
+
+PAGINIS EDITIONIS COTTAE IN MARGINE DILIGENTER NOTATIS 
+
+PRAEFATIONE 
+INDICrBUS GENEBALIBUS POST G. H. MULLEBUM ADAUCTIS 
+
+ADDITA DENIQUF. 
+
+VITA 10. GERHARDI. 
+
+
+
+TOMXJS OCTAVU8. 
+
+
+
+
+B E R L I N I. 
+SUMTIBUS GUST. SCHLAWITZ. 
+
+1870. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GEEHAEDI 4 ~ ? 
+
+LOCI THEOLOGICI 
+
+CUM PRO ADSTRUENDA VERITATE 
+
+TUM FBO DESTRUENDA QUORUMVTS CONTRADICENTTUM 
+
+FALSITATE 
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATL 
+
+
+
+OPUIS PRAECLARISSIMUM 
+
+NOVEM TOMI8 COMPREHEN8UM 
+
+DENUO 
+
+JUXTA EDITIONEM PBJNCIPEM ACCTTRATE TYPIS EXSCBIPTTTM 
+ADJECTIS NOTIS IPSIUS GERHARDI POSTHUMIS A FILIO COLLECTIS 
+
+ESITIOHIBUB AMH. 1657 ET 1776 COLLATIS 
+
+PAGINIS EDITIONIS COTTANAE IN MARGINE DHIGENTER NOTATIS 
+
+PRAEFATIONE 
+nfDICIBUS aEITBBAIJBTJS FOST O. H. HULLEBUH ADATTCTIS 
+
+ADDITA DENIQUE 
+
+VITA 10. GERHARDI. 
+
+
+
+TOMU8 NONU8. 
+
+
+
+
+L I P S I A E. 
+
+J. C. HINRICHS. 
+
+1876. 
+
+
+
+6T 
+lo 
+
+v.l 
+
+ORDINI THEOLOGORUM ROSTOCHIENSI 
+
+
+
+• 
+
+SUMME VENERANDO 
+
+
+
+O. C. KRABBIO, F. A. PHn.TPPIO, J. BACHMANNIO, 
+
+A. G. DIECKHOFFIO * 
+
+
+
+D. D. 
+
+
+
+VIRI8 CLABISSIMIS 
+
+
+
+NOVAM HANG LOGORUM GERHARDINORUM EDITIONEH 
+
+
+
+SACRAM WLT ESSE 
+
+
+
+EDITOR. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+LECTUBIS SALTJTEM 
+
+L N. J. 
+
+
+
+Posteaquam annis 1861 et 1862 novam Chemniciani examinis editionem adornavimns, 
+majuB jam adgredimur opus, locos theologicos Io. Gerhardi edendos. Quos ut ederem, 
+non bibliopolae solum exhortatio movebat, non theologorum solum clarissimorum annuen- 
+tium consensus; verum ante omnia ardentissimus ecclesiae evangelicae sanaeque doctri- 
+nae amor et studium. Quandoquidem vero ecclesiae Dei ego infimus ac neotericus servus 
+proprio Marte vix me aliquid utilitatis afferre posse videbam, e re esse existimabam, 
+vivis ecclesiae membris, sanioris doctrinae studiosis, denuo me tradere locos Io. Gerhardi, 
+ut patrum orthodoxorum more instructi contra novatores in aciem prodirent. Quantum- 
+cunque enim ecclesia ex anno 1817 per spiritum sanctum profecit, quotcunque locis ratio- 
+nalismum evertit, quotcunque animas ex Satanae ore eripuit; haec omnia nec sufficient 
+nec diu constabunt, nisi si ipsa verbi Dei doctrina, a corruptelis purgata, sibi denuo 
+pastorum corda subjiciet. Non istam dicimus doctrinam, vel potius quasi - doctr inam, 
+quam sibi quisque pro lubito suo, ex laceratis s. scripturae effatis confinxit: sed illam, 
+quam annuntiaverunt prophetae, docuerunt apostoli, tradiderunt discipuli, redintegrarunt 
+reformatores, secundum analogiam fidei confessi sunt patres. Non enim ut rationalistae 
+sumus semper discentes et ad scientiam veritatis nunquam pervenientes 2. Tim. 3, 7. 
+Verum probe novimus et corde tenemus, quod s. Paulus non Timotheo soli sed nobis 
+etiam dixit: Tfjv naQa&rjxtjv tpvlaSov, ixTQenofievog tag fieftqlovQ xsvotpcoviag xal avu- 
+&£a€tg zijg tyevdcovifxov yvcooscog. Depositum, inquit, custodi. Quid est depositum? Id 
+quod tibi creditum est, ut ait s. Vincentius, non apud te inventum: quod accepisti, non 
+quod excogitasti: rem non ingenii sed doctrinae: non usurpationis privatae, sed publicae 
+traditionis: rem ad te perductam, non a te prolatam: in qua non auctor debes esse, sed 
+custos: non institutor, sed sectator; non ducens, sed sequens. 
+
+Ecce hanc naQafrrpriv , ex verbo Dei viventis infallibili haustam, patris suffragiis 
+munitam, contra veritatis hostes defensam, in locos apte digestam. Qui scire vult, quid 
+s. scriptura de re aliqua doceat, hunc librum evolvat. Qui textum sacrum aliquem 
+obscuriorem intelligere cupit, hoc in libro inveniet. Qui arma quaerit, quibus adversarios 
+ecclesiae devincat, heic adsunt collecta. Non patres vetusti solum ex hoc fonte hauserunt; 
+verum ii etiam, qui nostram infra memoriam post rationalismi errores sanam recuperarunt 
+doctrinam; veluti, ne de viventibus loquar, et Sartorius et Stahlius. 
+
+Quoad consilium, quo opus Gerhardinum denuo exscribendum curavi, haec addo: Tres 
+ejus sunt editiones praecipuae : princeps Jenae decem tomis impressa, Yorma quadripartita 
+annis 1610 — 1625. Alia cura lo. Ernesti Gerhardi filii Francofurti et Hamburgi a. 1657 
+prodiit, tribus tomis in folio, eique adnotationes accesserunt, quas b. Gerhardus pater in 
+ora exempli sui adscripserat, editor autem asterisco notatas textui suae editionis inseruit. 
+Tertia a I. Frid. Cotta theologo Tubingensi curata, annis 1762 — 1789 forma quadrifariam 
+partita viginti duobus tomis Tubingae lucem adspexit. Ex tribus his editionibus — aliae 
+enim minoris sunt pretii — una seligenda erat, ut nostrae editionis fundamentum. Selegimus 
+editionem principem, Jenae impressam, ut solam a Io. Gerhardo ipso revisam. Ex editione 
+autem, a Gerbardo filio curata, tum eos usurpavimus locos, quibus editor medicam textui 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+VI 
+
+manum admovit, tum notas lo. Gerhardi excerpsimus posthumas, excerptasque nostrae 
+editioni adjunximm Textus editionis Cottensis parnm nos juvit. Videtur enim non principem 
+sed Hambnrgensem secntns. Tamen enm contulimus, nbi obscurior aliquis genuini contextns 
+locus esse videbatur. Notas, a Io. Fr. Cotta conscriptas, integras multis de cansis rnrsus 
+imprimi non e re esse existimamus. Primum enim non universam illustrant doctrinam, sed 
+partes modo hinc illinc selectas. Qnin ipsae viri doctissimi adnotationes ultra tertiam sectionem 
+capitis octavi loci vigesimi septimi non progrediuntur. Ad reliquas loci ejusdem partes illu- 
+strandas una solum de exilio mortis Leibnitiano dissertatio accessit. Locus vigesimns octavus 
+duabus modo observationibus est adornatns; quatuor ultimi loci nec dissertationibus neque 
+observationibus , nec notis omnino. Deinde supradictae adnotationes, etiam ubi pleniorem 
+textus Gerhardini illustrationem exhibeant, nostri temporis desideriis tam parum sufficiunt, 
+ut continuationem exposcant, quam citra viginti annorum spatium vix doctissimus praestet. 
+Tertium Cottae labores, quamquam historiae dogmatum non sine laude inservinnt, tamen 
+non ita vitiis et erroribus carent, ut eos integros recudi sit licitum. Nostrae denique editio- 
+nis pretium eorum repetitione adeo augeretur, ut divulgandi libri maximum inde futurum 
+esset impedimentum. Quum autem multa et in Cottae v. cl. adnotationibus et in disser- 
+tationibus inveniantur, quae legentibus utilitatem afferre qneant, nos, suadente A. Twestenio 
+professore p. o. etc. etc. viro summe venerando, ita ageamus, nt primnm merum Io. Gerhardi 
+textnm (solis ipsius b. Gerhardi notis adjectis posthumis) exhibeamus, deinde, si Deus gratifi 
+sua opus progredi jubeat, accessionum Cottensium medullam addamus. Qui editioni 
+Tubingensi praecipuam famam ascivit et pretium, indicem copiosissimum nos non solnm 
+accuratissime recudendum curabimus, verum etiam amplificabimus. Unum restat, quod 
+praetermitti non debet: Quatuor primi totius systematis loci: De scriptura sacra, De natura 
+Dei, De s. trinitatis mysterio, De persona et officio Christi, bis in opere Gerhardino le- 
+guntur. Primo concisius, secnndo accuratius et fusius. Priorem illam ac breviorem ex- 
+plicationem Io. Gerhardus jam anno 1610 edidit, hanc accuratiorem, toto opere absoluto, 
+anno demum 1625 in lucem emisit. Quum autem bis proponi legentibus easdem quaestio- 
+nes superfluum esset, ipsumque libri pretium hac repetitione minus necessaria crevisset, 
+A. Twestenius v. cl. nobis exstitit auctor, ut, omissa tractatione breviore, fusiorem solam 
+daremus. 
+
+In calce denique nostrae editionis vitam b. Gerhardi, post Fischeri aliorumque curas 
+descriptam, cum effigie addemus. 
+
+Itaque librum huncce, ex somno septuagenario surgentem, ecclesiae reddimus, preca- 
+murque, ut Deus omnis gratiae eo rursus dignetur, per quod sanam sui verbi doctrinam 
+restauret et fundet. Cui sit gloria et imperium in secula seculorum. 
+
+Scr. Berolini Dom. Misericordias Domini a. s. MDCCCLXIII. 
+
+
+
+EDITOR 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+LOCORUM 
+
+
+
+THEOLOGICORUM 
+
+
+
+CUM PRO ADSTRUENDA VERITATE 
+
+
+
+TUM PBO DESTRUENDA QUORUMVIS OONTBADIOENTIUM FALSITATE 
+
+
+
+PER THESES NERVOSE SOLIDE ET COPIOSE EXPLICATORUM 
+
+
+
+TOMUS PRIMUS 
+
+
+
+AUCTORE 
+
+
+
+IOANNE GEBHABDO 
+
+S. S. THEOL. D. 
+
+
+
+CUM GRATIA ET PRIVILEG. ELECTOR. ET DUCUM SAXONIAE. 
+
+
+
+JENAE 
+
+TYPIS ET SUMTIBUS TOBIAE STEINMANNL 
+
+
+
+ANNO 1610. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+SERBNISSIMO AC CELSISSIMO PRINCIPI AC DOMINO 
+
+DN. GHBISTIANO II. 
+
+S. R. IMP. SEPTEMVIRO ET ARCfflMARESCALLO 
+
+DUCI SAXONIAE JULIAE CLIVIAE MONTIUM LANDGRAVIO THURINGIAE 
+
+MARCHIONI MISNIAE BURGGRAVIO MAGDEBURGENSI COMITl IN 
+
+MARCA ET RAVENSPURG DOMINO IN RAVENSTEIN 
+
+ELECTOEI ET DOMTNO MEO CLEMENTISSIMO 
+
+GRATIAM DEI PERPETUAM IMPERII TRANQUILLITATEM PERfiNNEM 
+CORPORIS AC ANIMAE SALUTEM SEMPITERNAM P. 
+
+
+
+&erenissime Elector, Prineeps celsissime, Domine clementissime! Praeclare scribit Cassianus 
+lib. 1. de Incarnat. Morbo resurgente nunquam cessare debet medicina, sed quanto major 
+est aegritudo, tanto constantior requiritur curatio. Nimirum gravi olim cum variarum 
+haeresium morbo colluctatum est mysticum Christi corpus; ecclesia, inquam, ab Arianis, 
+Photinianis, Nestorianis, Eutychianis, dliisve ejusmodi monstris oppugnata esl superioribus 
+seculis acerrime, sed provida l4qxi7toifxivog xai Hqxioctqov cura per pientissimorum impe- 
+ratorum patrocinium et fidele doctorum deodiddxtwv , praesertim Athanasii, Cyrilli, Auqu- 
+stini, Vigilii et aliorum ministerium ab hisce pestibus liberata pristinum obtinuit conservata 
+sanitate vigorem. Verum enim vero idem ille morbus resurgit hodie, idem virus pestilens 
+infernalis draco e suis hodieque exhdlat faucibus. Ut enim silentii nube involvam varias, 
+eas tamen omnes erroneas opiniones, quibus plurimi ipsissimum Neslorianismum et Euty- 
+chianismum postliminio in ecclesiam reducerc annituntur, an non ingentem minantur pestem 
+recentiores illi sive Samosateniani sive Photiniani, quos vulgus Neo-Arianos vocat, quibus 
+tamen illi longe pejores sunt et peslilentioresl Num hic cessabii medica manus? num taciti 
+ipectabimus plurima ecclesiae membra ferali hac peste corripi, aeternaeque morti tradi? 
+Sed enim ut appareat, quam omnino pestilens tdbes et quam virulentum carcinoma sit Pho- 
+timanorum istorum doctrina, age pressius dliquantulum eam considerabimus, ut juxta Magistri 
+nostri ductum et monitum ex fructibus hos pseudoprophetas cognoscamus, Matth. 7, v. 16. 
+Docent tfft, Christum Jesum non esse vcrum, naturalem ac aeternum DEl FILIUM ah 
+aeterno a Patre genitum, imo negant ante suam ex Maria nativitatem ipsum v<pio%dfiievo* 
+aKquod fuisse, asserunt contra Christum esse tpikov av&Qiortov, cui a Deo Patre divina 
+potentia ac scientia in tempore sit communicata, quo sensu ac respectu Deus Deique FiUus 
+in Scripturis quandoque dicatur, sic ergo aeternam Filii generationem impugnant, divinita- 
+tem ejus bkuphemant et sanctissimum Trinitatis mysterium proculcant. Hanc es%e genuinam 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+X EPISTOLA 
+
+ipsorum doctrinam ex publicis scriptis Laelii el Fausli Socinorum, Francisci Davidis, Gra- 
+tiani Turpiani, Georgii Craceri, Johannis Sommeri, Christophori Ostorodi, Valentini 
+SchmcUtzii et aliorum liquido cognosci potest. Illos sive Photinianos, sive Samosatenianos, 
+sive Servetianos appellemus, perinde est, siquidem Photinus (teste Augustino libr. de haeres. 
+ad Quodvultdeum c. 45. ex Philastrio) in omnibus Pauli Samosateni secntus fuit doctrinam. 
+Fdipsum etiam ex mutua dogmatum cotlatione apparet. Paulus Samosatenus Antiochiae 
+episcopus circa annum Christi 270. docuit, Christum non semper fuisse, sed ejns initium, 
+ex qno de Maria natns est, exsistere, nec eum aliqnid amplius quam hominem esse (ita 
+Augustin. de haeres. cap. 44. ejus haeresin describit) tbv loyov ita in DEO esse docuit, 
+sicut est iri eo bonitas, sapientia, justitia, et ut in hominis corde est verbum, h. e. negavit 
+Xoyov esse distinctam a Patre hypostasin. Epiph. lib. 2. tom. 2. haeres. 45. tripart. lib. 1. 
+c. 14. Niceph. lib. 6. c. 27. Ista haeresis (verba sunt Augustini loco dicto) aliquando 
+cujusdam Artemonii fnit, sed cum defecisset, instaurata est a Paulo et postea sic a Pho- 
+tino confirmata, ut Photiniani quam Pauliani celebrius nuncupentur. Photinus Syrmiensis 
+episcop. circa ann. 345. ante secula nativitatem et exsistentiam Filii dicere fugiebat, sed 
+Christum ex Maria initium habuisse dicebat, Athan. orat. de satut. adv. Christi. trip. 
+lib. 5. c. 5. Niceph. tib. 9. c. 31. etc. Michael Servetus Hispan. circa ann. 1532. finxit, 
+Xoyov fuisse meram ideam in mente Dei, non aliquid subsistens apud Patrem et JESUM 
+hominem in utero virginis vi S. s. fuisse ex loyy ceu ex divino semine et ex carne vir- 
+ginis tanqnam materia conceptum et natum. Videantur ejus libri de trinitate. Samosa- 
+tenus damnatus est in synodo Antiochena ann. 274. Photin. in concil. Syrmiensi ann. 356. 
+(vel ut alii scribunt 351 J. Servetus exustus est Genevae ann. 1555. Ex his omnibus de 
+ovyy€vei<p doctrinae Samosatenianae , Photinianae et Servetianae facile constare potest, ex 
+qua porro sequitur, recentiores illos in Transsylvania , Polonia et vicinis regionibus haere- 
+ticos, qui Christi divinitatem impugnant, et Samosatenianos et Photinianos et Servetianos 
+appellari posse; proxime tamen ad Phoiini insaniam accedunt, unde etiam ab eo sese de- 
+nominare non inviti ferunt. Sic enim scribit Faustus Socinus (cui plurimum tribuere illi con- 
+sueverunt) in disput. de Jesu Christi Filii Dei natura sive exsistentia, nec non de peccato- 
+rum per ipsum expiatione adversus Andream Volanum p. 239. Is fuit Photinus quondam 
+Syrmii episcopus, quem certum est ipsissimam nostram sententiam sermone et scriptis 
+acriter defendisse. Eodem pertinet , quod Ostorodus scribit in prooemio super librum Ger- 
+manicum, cujus titulus: Institutio de praecipuis articulis Christianae religionis in regno 
+Poloniae f. 12. „Praecipue vero ex eo intelligi potest, sententiam nostram de Christo non 
+esse Arianam (quod a benevolo lectore ditigenter observari petit) quia Ariani in concil. suo 
+Syrmiensi Photinum ejus civitatis episcopum una cum doctrina ipsius condemnarunt, cujus 
+doctrina (quoad articulum de Christo) ut ex historiis constat, omnino fuit eadem, quae 
+hodie nostra est" Hactenus Oslorodus. Sint ergo et dicantur, si ita collibitum ipsis fuerit, 
+Photiniani, et sic erunt in suo Photino damnati antequam nati. Quod enim Syrmiense con- 
+cilium Arianismi insimulat Ostorodus, ex parte falsum est, siquidem interfuerunt ei non 
+solum Ariani, sed etiam pii et catholici viri, utpote Hosius Cordubtnsis, Eusebius Nicome- 
+diensis et Marcus Arethusius episcopi, quorum postremus martyrii coronam postea adeptus, 
+egregiam fidei confessionem in concilio isto edidit. Videatur Hilar. lib. de synodis, tripart. 
+lib. 5. c. 6. Sozom. lib. 4. c. 5. Socrat lib. 2. c. 29. Apparet $ane diversas fidei confessio- 
+nes in Ulo concilio editas, quarum una favet Arianismo, altera vero adversatur, sed quod 
+Photini damnationem unanimi patrum islius concilii consensu factam attinet, ea ab omnibus 
+orthodoxis, non illis solum, sed el posterioribus lemporibus rata semper fuit habita. Sed 
+enim non tam de nomine quam de ipsa haeresi Photinianorum soUiciti erimus. Sic ergo 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+DEDICATORIA. XI 
+
+procedimus: Negata Filii Dei ab aeierno cum Patre subsistenlia, negatur protinus divina 
+ejus natura, negata divina Filii natura, negalur s. s. Trinitatis mysterium, negatur Spiritus 
+sancti aeterna et Patri ac Filio coessentiaiis hypostasis. Ullerius negala divina Christi 
+natura, totum redemtionis noslrae et satisfactionis per Christum praestilae mysterium ne- 
+gatur. Neque enim nudi hominis passio et mors lo6§f>onov kvcgov esse poterit pro peccatis 
+mundi, obedientia nudi hominis non poterit juslitiam et salutem aliis promereri, sanguis 
+nudi hominis non poterit ignem irae divinae exstinguere. Si in una lance (ait D. Luther. 
+Ub. de conc. et eccles. t. 7. Germ. Jen. p. 264.) peccata nostra et ira Dei peccatis nostris 
+debita appendantur, et in altera naturae tantnm humanae mors ponatur, aut homo tantum 
+pro peccatis nostris passus, tunc altera lanx deprimit nos ad infimum usque infernum. 
+Quod si vero in adversa lance ponatur Dei passio, Dei mors, Dei sanguis, seu Deus pro 
+nobis passus et mortuus, tunc gravior et ponderosior fiet lanx ista, quam omnia peccata 
+nostra et universa Dei ira. Porro negata salisfaclione pro peccatis nostris a Christo prae- 
+stita, nostrorum operum meritis ad salulem adspirandum esse relinquitur, alia namque 
+salutis via superest nulla. Posito operum noslrorum merito legis divinae perfecta et omni- 
+bus numeris absoluta impletio stabilitur. Posita legis perfecta per nos ipsos implelione 
+articulus de gratuita justificatione per fidem in Christum everlitur. Si enim ex operibus, 
+jam non ex gratia Rom. 11, v. 6. Subruto gratuitae justificationis fundamento, stabilitis 
+contra operum merilis et perfecta legis impletione, vires liberi arbitrii modis omnibus salvae 
+atque integrae asseruntur. Stabilita liberi arbitrii rectitudine, peccatum originale, ejusdem- 
+que in posteros Adae propagatio negatur: negato peccato originali virtus baptismi negatur, 
+et in externam quandam ceremoniam omnis spiritualis efficaciae expertem sacrum hoc la- 
+vacrum transformatur. Denique negata divina Christi natura, negatur etiam vera et scdu- 
+taris corporis ac sanguinis ipsius in s. coena y.oivcovia, neque enim nudi hominis caro absque 
+capernailica laniena manducari, mxdto minus vivifica esse potest; sed ideo et inde caro 
+Christi est vivifica, quia est verbi, omnia vivificare valentis, propria caro, ut recte pro- 
+nuntiat Conc. Ephesin. c. 11. Negata autem satisfactione pro peccatis nostris per Christum 
+praestita, negato Christi merito, negata gratuita per fidem in Christum justificatione, negata 
+baptismi efficacia, negata corporis et sanguinis Christi in coena praesentia, quid quaeso 
+spei, quid consolationis, imo quid salutis nobis miseris potest esse reliquum? et tamen por- 
+tentosos hosce ipsum salutis fundamentum directe evertentes furores potius quam errores ad 
+unum omnes Photiniani isti, diaQQydyv et absque ullis verborum fialdyfiaoi sive incrusta- 
+tionibus in publicis scriptis proponunl, spargunt, tuentur 9 eo audaciae et impudenliae nuper 
+progressi, ut illustri academiae Witebergensi catechesin quandam Racoviae excusam inscribere, 
+eandemque ampliss. senatui Gothano transmittere ac commendare non fuerint veriti. Hic 
+ergo religiosi istius silentii, quo Dd. orthodoxi non absque re hactenus usi, rumpenda sunt 
+claustra: hic totis viribus furori ipsorum obviam eundum: hic manus medica admovenda et 
+studio, quo potest fieri maximo, in prima herba venenata isthaec seges conculcanda. Quam- 
+vis vero tenuitatis meae, si quisquam alius, probe mihi conscius sim, nec me fugiat, alios 
+theologos, quibus nec eruditione, nec auctoritate, nec experientia ullo modo comparandus 
+sum, in hac palaestra sese exercere et porro etiam exercituros , tamen et meam qualemcun- 
+que drachmulam in usum ecclesiae insumere volui, ac proinde, serie disputationum in hoc 
+primo tomo ita ferente, prolixius contra Photinianos et quidem contra kqwtov xpevdog ipso- 
+rum, quo aeternam xov Xoyov a Patre generationem et personalem ejus subsistentiam im- 
+pugnant, disserere institui, quam ad rem calcar mihi non mediocre addidit reverendus et 
+clariss. vir Dn. Fridericus Balduinus theol. doctor eximius, ejusdemque in academia Wite- 
+bergensi professor, el ecclesiae ibidem superintendens , dominus et amicus meus singulariter 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+Xn EPISTOLA DEDICATOMA. 
+
+honorandus, qui honesto de chartulis hisce meis in literis suis prolato judicio subjungit haec 
+verba: Qnicquid sit de aliorum in catechesi Racoviensi examinanda institnto, labori tno 
+sanctissimo ex eo nihil decedet; perge itaqne et hunc tractatnm qnam primum in lucem 
+publicam emitte, facturus rem Deo gratam et ecclesiae Christi utilem, tibi vero ipsi ho- 
+norificam, iisque, qui te vel audiunt vel legunt, salutarem. Haec ille, quae in ipso hujus 
+scripti frontispicio clypei instar omnibus obtrectaloribus proponere volui. 
+
+Tuae vero, Serenissime Elector, Celsiludini hunc primum theologicorum locorum tomum 
+subjectissime inscribere debui ob causas numero plurimas, pondere gravissimas. Natus sum 
+ante annos 27 Quedlinburgi Saxonum, quod oppidum Sereniss. Celsit. V. imperio et pro- 
+tectione gaudet: institutus sum per triennium in illustri Sereniss. Cels. V. academia Wite- 
+bergensi, quam ut studiorum matrem merito veneror, siquidem ea primo coelestis doctrinae 
+lacte me imbutum ad alias postea academias ablegavit: Illustri insuper Domui Saxonicae, 
+cumprimis vero Illustr. et Celsissimo Principi ac Domino, Dn. Johanni Casimiro Saxoniae, 
+Juliae, Cliviae ac Montium Duci, Landgravio Thuringiae, Marchioni Misniae, etc. Principi 
+ac evergetae meo Gementissimo per quadriennium in ecclesiis et scholis servitia mea fuere 
+hactenus subjectissime parata, et ut spero ac precor, non omnino infrugifera: prodeunt deni- 
+que hae opellae electorali Sereniss. Vestr. Celsit. privilegio munitae. Tuae ergo Sereniss. 
+Celsitudini, tanquam Illustriss. Saxonicae Domus Capiti hae chartulae merito debebantur, 
+quarum auctor omnia omnino eidem se debere lubens profitetur. Quid quod instilutum hoc 
+meum videbatur facere ad publice testandum consensum illum, quem tum in aliis omnibus, 
+tum etiam in summo religionis capite per singularem Dei gratiam omnibus simultatum fibris 
+radicitus evulsis lllustriss. Saxonicae Domus hodie tuetur, ac ut porro tueatur, seriis gemi- 
+tibus omnes boni ac cordati precantur. Suscipe ergo Serenissime Elector, Dn. Clementissime 
+chartaceum hoc, quod fero, munusculum, ac patere, ut ex splendore nominis, quod propter 
+spectatum in coelesti veritate zelum, singularia magnificae munificcntiae in ecclesias et scho- 
+las documenta, providam pacis publicae conservationem, sinceram justitiae administrationem, 
+aliasve heroicas virtutes electore dignas Sereniss. V. Celsit. apud omnes jam pridem con- 
+secuta est, etiam huic opusculo lux aliqua concilietur, et plures ad illud evolvendum tnvi 
+tentur. Deus noster, qui valde exaltatur apud clypeos terrae Ps. 47, v. 10 concedat Sereniss. 
+V. Celsit. vitam prolixam, imperium securum, domum tutam, exercitus fortes, senatum 
+fidelem, populum probum, orbem quietum, et quaecunque hominis et principis vota sunl 
+(quibus verbis in primitiva ecclesia pro imperalorum salute Deo supplicare consueverunt, 
+teste Tertull in Apolog. c. 30.;. Perscript. Heldburgi Ccd. April. ann. MDCX. 
+
+Sereniss. V. Celsit. 
+
+Subjectissimus 
+
+
+
+IOANNES GERHABDUS D. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+AMPLISSIMIS CONSULTISSIMIS SPECTATISSIMIS 
+
+VIRTUTE ERUDITIONE PRUDENTIA AUCTORITATE 
+ET BEBUM USU CLARISSIMIS VIRIS 
+
+DNN. CONSULIBUS 
+
+DN. SYNDICO ET DNN. SENATORIBUS 
+
+INCLUTAB REIPUBLICAE QUE DLINBURGEN SIS 
+
+DOMINIS FAUTORTBUS AMICIS SYMPATRIOTIS AGNATIS ET AFFINIBUS MEIS 
+PLURIMUM HONORANDIS AC DILECTIS S. P. P. 
+
+
+
+Amplissimi , consitltissimi , spectatissimi , virtute 9 eruditione, prudentia 9 auctori- 
+tate et rerum usu clarissimi Viri 9 Domini Fautores, Amici 9 Sympatriotae, Agnati 
+et Affines p/urimum honorandi ac dilecti! Quamvis omnibus vere piis coelestis pa- 
+triae amor et desiderium cumprimis curae cordique sit 9 esse certe debeat 9 cum 
+Ttolirsvixa ipsorvm sit in coelo Philipp. 3, v. 20. ac peregrini tantum et hospites 
+sint in mundo Levit. 25, v. 23. Psalm. 119, v. 19. Hebr. 11, v. 13. unde cum 
+Davide saepius in suis ad Deum alloquiis repetunt: Peregrinus ego sum apud te 
+et incola, ut omnes patres mei Psalm. 39, v. 13. gelvog iyw xoo/now xal ovqavov 
+elpi ftoXkrjg: xnterim spiritualis ille coelestis politeumatos amor nequaquam ex- 
+cludit naturalem affectum 9 quo erga suam in his terris patriam ducantur, de quo 
+Hieronymus in comment. cap. 7. Jerem. super verba: Dirigite vias vestras etc. 
+sic disserit: Naturale est, ut unusquisque natale diligat solum, et nihil dulcius 
+habeat patria; quod desumtum videri potest ex illo Ewripidis in Phoenissis: 
+avayxalcog ex^t ftaiQidog i(>av anavrag, og d' allcog Xiyei, loyoioi %aiQei 9 %6v di vovv 
+iy.eio' exet, vel ex Ovidianis metris: 
+
+Nescio qua natale solum dulcedine cunctos 
+Ducit, et immemores non sinit esse sui. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+XIV EPISTOLA 
+
+Quemadmodum enim viator toto quidem animi impetu ad Lares patrios adspirat, 
+mterim non potest non sibi gratulari 9 si in via commodum nactus fuerit hospitium, 
+cujus beneficiis etiam grata mente utitur: sic in via hujus vitae, quae nihil aliud 
+est quam cursus ad veram in coetis vitam , gratis animis agnoscere debemus 9 si 
+benignissimus Deus talem nascendi et commorandi nobis assignavit locum, qui ob 
+beneficia in se divinitus collata omnibus facile sese commendat 9 quemque plures 
+exoptant sibi natalem obtigisse. Hanc felicitatem divinae benignitatis virgula mihi 
+quoque obvenisse 9 non sine tacita gratulatione et voluptatis sensu saepius recordor. 
+Natus enim sum Quedlinburgi Saxonum 9 (in illa ipsa scilicet urbe , cujus regimen 
+vestrae fidei et prudentiae, Patres conscripti est commissum) anno 1582. die 
+Octobri 17. patre Dn. Bartholomaeo Gerhardo 9 Vestri ordmis viro 9 anno 1598 
+propidie ascensionis Dominicae rebus humanis exemto, cujus candor et erga eccle- 
+siarwrn ac scholarum ministros benejicentia omnibus adhuc in ore; matre vero 
+Margaretha Berndes 9 Dn. Johannis Berndes Scabini reipubl. Halbcrstadensis p< 
+m. filia 9 quae anno proximo 1624. die Jan. 27. in vivis esse desiit 9 ac voce publica 
+matronalium virtutum exemptar audire meruit. Urbs isthaec unde nomen suum 
+sortita fuerit 9 de eo diversae exstant scriptorum sententiae 9 cum quidam a catella 
+in montis cacumine ibidem ab Henrici Aucupis Imper. conjuge inventa Quedella 
+dicta eam sic appeltatam censeant 9 conjectura permoti admodum levi^ quod videant 
+in senatus insignibus catellam pingi solitam; qvidam ab aquarum scaturiginibus 9 
+quibus locus ille abundat 9 denominatam eam arbitrantur 9 ac primum dictam Quel- 
+lenburgum; alii vero 9 quorum probabilior est opinio 9 pagi veteris 9 qui urbi origU 
+nem praebuit 9 nomen retictum ipsi esse existimant. Testantur enim annalium con- 
+ditores 9 fuisse olim pagum ea urbis parte situm, ubi hodie est parochia Blasiana 9 
+Quintilingum nuncupatum; eidemque vicinum fuisse pagum alium Nortingav ap- 
+pellatum 9 eo in loco situm 9 ubi hodie est parochia Egidiana. In medio istorum 
+pagorum, ubi nunc forum est et curia 9 fuisse ditiorum quorundam aedes 9 in quibus 
+praenominati imperatoris aulici ac satrapae habitarint 9 Curtes Quintilingas vocari 
+solitaSj in cujus rei memoriam atque antiquitatis significationem adhuc hodie in 
+domorum quarundqm frontispicio depictum et inscutptum lapidibus conspici homun- 
+cionem parvum et nudum suspicantur 9 inde ex Quintiinburgo 9 quod fuit antiquum 
+urbis nomen 9 Quedlinburgum postea esse formatum. Qui a Quadis ob incursiones 
+in has terras factas ex monumentis historiarum notis urbem dictam censent 9 eos 
+vix audiendos esse putarim 9 cum isti pessimi nominis poputi sedem suam ibi fixisse 
+nuspiam commemorentur. Sita est haec urbs maxima ex parte in p/anitie ad ra- 
+dices sitvae Hercyniae 9 eamque alluit feracissimum ac limpidissimum jtumerk Buda 
+dictum 9 cujus scaturigo in monte Bructero quatuor fere miliaribus ab urbe distat. 
+Aer propter montium et sitvarum vicinitatem atque aequalem temperiem salubris 9 
+solum nascendis frugibus fertile 9 unde nec lignorum 9 nec frugum^ nec piscium^ 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+DEDICATOBIA. XV 
+
+nee oHorttm ad vitae susteniationem necessariorum copia incolis deesse potest 9 ad 
+quam opportunitatem auspiciis Conradi III. Imp. ann. 1139. comitia imperialia in 
+hac urbe fuere celebrata. Circa ann. 930. jam saepius nominatus imperator coU 
+legium virginum illustrium et nobilium in hac urbe instituit 9 eidemque primam ab- 
+baiissam praefecit Mechtildam fiUam suam 9 cujus coenobii structurae satis magni- 
+fieae cum imperator extremam manum morte praeventus imponere non posset 9 (de* 
+eessii enim ann. 936 Minneslebiae prope IVernigerodam aetatis suae sexagesimo 9 
+imperii deeimo septimo 9 cum ex GosIaria 9 ubi sedes ipsi fuit imperatoria, Romam 
+versus iter susciperet et in itinere sontico morbo corriperetur) reiicta Augusta 
+MechtUda et efusdem nominis filia abbatissa ad umbiculum structuram illam per- 
+duxerunt et laudatissimi imperatoris exuvias in monasterio arcis 9 ut vocatiir 9 ho- 
+norifica sepultura reposuerunt. Ex illo tempore kuic abbatiae longa serie prae- 
+/uerunt imperatorum 9 regum 9 electorum 9 principum 9 comitum filiae 9 devota pie* 
+tatis et aliarum virtutum taude conspicuae 9 quo honore et munere hodie magno 
+cum subdiiorum bono fungiiur reverendissima ac illustr. princeps ac domina, 
+domina Dorothea Sophia Ducissa Saxoniae, Comitissa provincialis Thuringiae 9 
+Marchionissa Misniae 9 omnium bonorum amore et laude praeconio dignissima. 
+Quod si ab externo urbis situ et aedificiis ad interiorem ejus pulchritudinem ad 
+ecclesiastici sciHcet et politici regiminis statum oculos convertamus 9 longe adhuc 
+clarius conspidentur beneficia divina gratia huic urbi prae muliis aliis largiter con~ 
+ces8a. Si templa ingrediamur 9 quorum octo numerantur in hac urbe videL templum 
+arcis (Servatio olim per Bernhardum Episcopum Halberstadiensem consecratum) 
+Benedictinum 9 Nicolaiticum 9 Blasianum 9 Egidianum* 1Vipertinum 9 ad Spiritum «• 
+et Johanniticum 9 auditur in illis omnibus et singuUs Dei beneficio sonare vera 
+evangelii doctrina ab omnibus Pontificiis y Calvinianis et aliis haereticis corruptelis 
+repurgata. Cum ante centum annos lux evangelicae doctrinae ex Qmmeriis pa- 
+patus tenebris emicare incipere^ illius radii satis mature animos quotundam in 
+hac urbe civium colluslrarunt 9 constat enim ex collectaneis Joannis IVinnistadii 
+olim pastoris Blasiani 9 et ex relatione Marci Schulteti pastoris Neapolitani 9 quen- 
+dam monachum Augustinianum Vincentium in primo statim repurgatae b* Lutheri 
+ministerio doctrinae initio ardentissimo zelo eam non tantum amplexum esse 9 sed 
+etiam publice in coenobio Augustinianorum magno cum applausu proposuisse 9 ve- 
+rum a reliquis monachis ipsum veneno sublatum esse; cumque per magistratum et 
+sacrificulos cursus evangelii in hac urbe impediretur 9 Quedlinburgenses , Halber- 
+stadienses et alii catervatim in pagum vicinum IVesterhusium , ubi Henmngus 
+Radeken evangelium Christi pure docebat, confhixerunt 9 ibidemque sacra coena 
+juxta Christi institutionem sub utraque 9 ut vocant 9 specie usi sunt. Non multo 
+pbst in aede Blasiana evangelicam veritatem publice profiteri incipiebat Johannes 
+Sturke 9 is cum die palmarum habenda ad populum concione et distribuendo cor- 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+XVI EPISTOLA 
+
+poris et sanguinis Dominici sacramento pie occupatus esset 9 curabat eum etb ips* 
+altari per ministrum avoeari capitaneus PkiUppus Mosebueus 9 fine nimirum eo, 
+ut in arcem abductum 9 ad Ducem Saxoniae Georgium, captivum ipsum mitteret. 
+Sequebatur vero pastorem hunc suum copiosa cwium et opificum manuariorvm 
+turba contra vim injustam praesidio ipsi futura 9 illorum xetum capitaneus videns 
+ab amicis et ministris suis persuasus liberum eum dimisit, gravi prius interdicto 
+addito 9 ne ulterius conciouaretur. Postquam vero hac ratione purioris doclrinae 
+praeconibus intra urbis moenia silentium a magistraiu ex sacrificulorum et mma* 
+chorum impulsu esset impositum 9 excitavit Deus cotrfessores et praecones in pto* 
+chodocheo extra urbem 9 quod a D. Johanne nomen sortitum. Erat in eo vir senio 
+et pietate venerandus Benedictus Kirckefius 9 qui licet per atiquot annos caecus 
+fuerat 9 tamen oculos mentis ipsi Deus aperuerat, ut tueem evangeticae veritatis 
+videret eamque publice profiteri non metueret. Erat in eodem ptochodocheo cotlega, 
+atius Hermannus Dencus 9 qui vocis raucedine laborabat 9 qui pastoris fungebutur 
+munere in administrandis sacramentis juxta institutionem Dominicam. Sic ergo 
+raucus cantabat y caecus concionabatur ; Kirchofius enim Lutheri scripta ab aliis 
+sibi praelegi curabat 9 et quae ex iltis memoriae 9 qua praeditus erat feticissima 9 
+infigere poterat 9 poputo proponebat 9 Dencus vero cantionibus sacris collegae stU 
+condones excipiebat. Htc denuo concursus kominum ex Quedtinburgo et vicinis 
+urbibus ac pagis factus 9 unde cathedra kuic concionatori ex rudibus asseribus in 
+area coemeterii exstruebatur 9 eo quod templum alioqui satis angustum tot auditores 
+undiquaque magno numero confiuentes capere non posset; et quamquam capitaneus 
+Mosebucus equitibus armatis circa urbis moenia oberrans concursum illum civium 
+minis ac vi illata prohibere niteretur 9 nikd tamen quicquam proficere potuit. Sic 
+ergo cum veritatis adversarii intra urbem videntes et+ vocem suam sicut tubam 
+exattantes audire nollent 9 coacti sunt permittere 9 ut caeci et rauci extra urbem 
+sub dio Deum celebrarent 9 ac verbum ejus a pontificiis scoriis repurgatum populo 
+proponerent. Elapso temporis spatio iterum in ipsa urbe ad verbi divini propa- 
+gationem excitati sunt viri eruditione et pietate conspicui Jokannes Bethmanniis 
+in templo Neapolitano 9 Laurentius Donerus in aede D. Egidii et Jonas Hilde- 
+brandus in aede Spiritus s. pastor 9 qui non sine jortunarum et vitae periculo 
+puriorem evangelii doctrinam populo inculcarunt 9 ac saepius in templorum turribus 
+se abscondere coacti juerunt , ut ab insidiis et violentia kostium suorum immu- 
+nes esse possent. De Betkmanno memoriae proditum est 9 quod apud Principem 
+Saxoniae GEORGIUM anooxaolag ab ecclesia et haeresium in vulgus sparsarum 
+ab adversariis suis accusatus atque hoc nomine a principe vocatus animo irtfracto 
+et imperterrito ad eum accesserit 9 qui eodem tempore Quedlinburgi commorabatur. 
+Priusquam vero principem adiret 9 fratri, cognatis et amicis suis valedixit, veritus 
+scil. ipsos faciem suam in his terris non amptius visuros. Timebat enim vitae 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+DEDICATORIA. XVII 
+
+suae propter adversariorum minas et notam principis iUius vehementiam. Augebant 
+hunc timorem nm mediecriter rumuseuii miUtum et satel/itum principis, qui magno 
+agmine in foro et ante aedes, in quibus ducis hospitium erat 9 adstabant 9 per 
+quorum medium Bethmanno erut transeundum. IUi namque videntes Bethmannum 
+risum movebant, ronchos ducebant 9 naso adunco ipsum suspendebani 9 dira iUi 
+mmabmtur 9 vestes detrahendas et caput abscindendum esse clamabant. Ipse vero 
+forti et constanti animo principem accedebat, ac reverenter et submisse solito 
+more ad pedes ejus procumbebat 9 habens sequentem se puerum nepotem ex fratre, 
+qui sacrorum bibiiorum librum gestabat. Princeps, cum accusatores ejus tertia 
+etiam vice accersiti non comparerent, verbis asperioribus Bethmannum compeUare 
+ceepitj arguens eum 9 quod cum a Romana ecclesia formatum suum, uti vocant 9 
+aecepisset et ad iUius obedientiam juramento se adstrinxisset 9 ab ea tamen nqfarie 
+defecerit 9 sectae Lutheranae sese addixerit, falsa et ecclesiae Romano - Cathoticae 
+contraria dogmata in vulgus sparserit 9 sicque innumerabiles animas gehennae 
+incendio manciparit. Bethmannus qua poterat humilitate et submissione 9 ea tamen 
+gravitate, quae constantem Christi confessorem decebat, monstrato bibUorum codice 
+respondit: Jurasse se in sacra biblia, in canonica sciL prophetarum et apoetotorum 
+seripta, quae esse ipsum Dei verbum et viam salutis sine omni errore monstrare 
+universa fateatur ecciesia. Ex ittis sese hactenus docuisse 9 et verbum evangeh'i 9 
+quod Christi meritis unice con/idendum esse doceat, auditoribus suis sincere pro- 
+posuisse. Quod si ex sacris literis convinci possit 9 se falsi quippiam hactenus 
+sectatum alios seduxisse 9 non sotum pubtice se iUud retractaturum, sed etiam 
+peenis promeritis sese ultro objecturum; quibus dtctis subjecit: peccatorem coram 
+Deo me agnosco 9 principi Domino meo clementissimo omni submissione me subjicio. 
+Princeps 9 re atiquandm secum delibernta et pensitata 9 errorem ut agnosceret et 
+ad eccles. Rom: rediret 9 ipsum admonuit 9 mex vero addidit: Vade et tuo fungere 
+officio 9 donec aUud quid in mandatis a nobis acceperis. Mortuo Betkmanno surro- 
+gatus est pontificius sacrificulus Johannes Genth , cujus concionibus et sacris cum 
+auditores interesse recusarent ac publico verae religionis exercilio destituerentur 9 
+rector scholae NeapoUtanae Johannes Leo suis discipulis et civibus ipsum acceden- 
+tibus, evangelicam doctrinam ex scriptis Lutheri in schola praelegebat et pro 
+viriU explicabat. Haec sub initium repurgatae doctrinae fuere gesta 9 donec 
+tandem Principe Georgio ann. 1538. ex iliaca passione mortuo sacrificuU pontificii 
+sponte ex wrbe profugerent ac magistratus animadvertens 9 se non posse evangetii 
+cursum impedire 9 non tantum a persecutione desisteret 9 sed etiam agnita ex verbo 
+Dei doctrinae evangeUcae veritate negotwm reformationis summis viribus pro- 
+moveret 9 evocatis ad eam rem coneionatoribus idoneis sincerae religioni in 
+Augustana confessione expositae addictis 9 quos parochiis urbis praefecit 9 aecersito 
+etiam D. Tilemanno Pietenero ecclesiae Stoibergensis superintendente 9 qui usitatas 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+XVIII EPISTOLA 
+
+ceremomas et cantilenas in templo arcis emendare coepiL Ex illo tempore vera 
+et sincera doctrina evangelii sine ullo humanarum traditionum ac corruptelarum 
+Jermento in omnibus totius urbis templis semper hactenus fuit populo proposita 9 
+succedentibus in mtnisterio serie non interrupta viris eruditione et pietate claris- 
+simis 9 ex quibus mihi noti fuere M. Fridericus Abstorffius 9 M. Andreas Leopoldi 
+superintendentes et concionatores aulici; M. Bartholomaeus Bertramus 9 Andreas 
+Brandes 9 Johannes Arndius 9 Bartholdus Velsteinius, M. Georgius ScholUus (a quo 
+sacris Christianis initiatus sum) 9 Johannes fVeidlingius , Jacobus Apelius et alii 
+complures, qui postquam sua aetate inservierunt Dei consilio , pie placideque ob- 
+dortnwerunt et appositi sunt patribus suis 9 ut% Actor. 13, v. 36 Spiritus s. de 
+piorum obitu loquitur: Qui in irtioxonrj et ministerio illis successerunt 9 et adhuc 
+Dei gratia vivunt 9 non minoribus Spiritus s. donis ornati sunt 9 nec minore cum 
+fructu opus Domini faciunt praeclarae eruditionis cum vera pietate , kumanitate 
+et modestia conjunctae taude omnino dignissimi. Si a temptis ad curiam nos 
+eonferamus , deprehendemus in ea civitatis regimim hactenus praesedisse et ad* 
+huc praesidere viros aetate 9 prudentia 9 auctoritate et experientia spec/atissimos 
+fustitiae praesides 9 cultores et defensores vigilantissimos , qui civvm scdutem 
+omnitm suorum consiliorum et actionum legem supremam sibi statuerunt 9 ac 
+totis eo allaborant viribus 9 ut remp. patriam 9 quam a majoribus fhrentissimam 
+acceperunt 9 ih eodem statu posteris relinquant. Consulatum meo tempore gesserunt 
+Ambrosius Ruhelius , Petrus Sichelingius (qui ex sacro baptismatis fonte me 
+suscepit) 9 Nicolaus Tulickius 9 Johannes Steinackerus f Lotharius Liiderus 9 omnes 
+vvv iv ayloig; illi Vobis viri amplissimi 9 Tibi inquam Dn. Nicolae Schultzi 9 Tibi 
+J)n. Ckristopkore Norice 9 ac Tibi Dn. Bodo Bluethi et collegis vestris konora- 
+tisswris tampada regiminis civici tradiderunt 9 unde vobis nihil magis in votis optatis- 
+que, quam ut laudatissitnis antecessorum vestigiis fideliter insistentes civium salutem 
+et* incolumitatem sartam tectam conservetis 9 qua in re etiam votis ac consiliis vestris 
+felicissimus respondet eventus. Reipublicae enim fidei vestrae commissae navem ita 
+gubernatis 9 ut nec in ea dirigenda prudentia 9 nec in sustinendis laboribus cpikoTtovta, 
+nec in sustinendis adversis patientia 9 ?i6c in recto cursu tenendo animi praesentia 
+cuiquam Vestrum unquam probari possit dqfuisse. De Te consuttissime Dn. D. Jo- 
+kannes Mullere quid dicam? ultra tres annorum decurtas syndici munere in patria 
+rep. tanta industria , solicitudine et dexteritate fungeris , ut parem hac in re suc- 
+cessorem vix videarts habiturus 9 superiorem certe nemmem. Tuum in evolvendis 
+theologicis scriptis studium indefessum 9 de rebus sacris et politicis judicium accu- 
+ratum 9 erga ecclesiarum et scholarum minisiros ac quosvis eruditos affectum inte- 
+meratum nemo ignorare potest 9 cui antmus 9 vita 9 mores et actiones tuae pnulo 
+penitius sunt perspecta. Si ex curia ad scholam transeamus 9 ac superiorum tem- 
+porum historiam paulutum perlustremus , deprehendemus ex Quedlinburgensi sckola 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+DEDICATOBIA. XIX 
+
+velut ex equo Trojano innumetvs rei literariae milites logatos prodii$se 9 quorum 
+opera ecclesiae et reip. fuit maxime salutaris etfrugifera. Rectores semper habuit 
+eruditione ctarissimos, formandae juventuiis artifices iusignes 9 inter quos velut duae 
+faculae et olivae eminent Basilius Faber thesauri eruditionis scholasticae editione 
+per totam Europam notus et M. Henricus Faber, sub cujus disdplinam meam quoque 
+pueritiam et adolescenHam extgere mihi contigit 9 cujus imaginem ad vivum ex~ 
+pressam ob eximia in schotam et universam civitatem merita in ipso choro Bene- 
+dictini templi collocari Vos viri amplissimi haud praetet % rationem curastis. Jiemini, 
+ipso pestis tempore ann. 98. pie defuncto, sedecim doctores numerari potuisse, qui 
+ipsius institutioni magnam erudiiionis suae partem sese acceptam ferre haud inviti 
+fuerint confessi. Qui magnis illis scholasticae juventutis formatdribus in docendi 
+officio successerunt, eidemque adhuc praesunt, commissi muneris sui partes gnaviter 
+implere ac antecessorUm suorum laudem consequi etiam ipsi satagunt. Si ex schola 
+in privatas civium aedes nos conferamus, occurret animis atque oculis nostris patrum 
+familias in verae doctrinae studio constantia, singuiaris erga ministerium obser- 
+vantia, erga magistratum obedientia, erga pauperculos scholasticos gratis alendos 
+beneficentia 9 in liberis pie erudiendis iisque tn disciplina et correptione Domini 
+educandis diligehtia 9 ut de candore in conversatione familiari et justitia in con- 
+tractibus aliisque homileticis wrtutibus nihil qwcquam ulterius addam. Quamvis 
+enhn ut in roseto spinae et urticae, ita quoque in reip. corpore semper inveman- 
+tur vitiosi aliqui humores et vomicae y tamen cum provida vestra, Viri amplissimt) 
+cura et vigitantia ittis, quantum quidem fieri potest, matis occurratur, ideo reliquis 
+ad virtutem natis et formatis civibus istud fraudi esse et laudi ipsorum aliquid de- 
+trahere minime convenit. Merito igiiur Vobis, Consules honoratissimi et Sena- 
+tores spectatissimiy de illius reipubL patrtae hactenus a me utcunque descriptae 
+tmperio , mihi vero de ejusdem (ratione nativitatis et educationis) consortio ex 
+animo gratuior. Neque ab ullo homine mihi vitio verti posse exislimo, quod in 
+debitam patriae laudem, quae me nascentem sinu stto excepit, in qua infantia mea 
+vagiit, pueritia tusit, jttventus educata est, in qua longa serie cognatos, amicos, 
+sodatesy imo et patronos numerare possum, haec qualiacunque praefari voluerim. 
+Plura sunt et majora, quae patriae huic meae benignissimus Deus concessit bona y 
+quam ut digne a me possint recenseri, praedicari, aestimari. Vobis autem Viri 
+amplissimi hanc exegesin primi locorum theologicorum tomi inscribere votut, tum 
+ut meum erga rempubl. patriam et vos ejusdem praesides affectum publice testatum 
+redderem, tum ut pro vestro favore, honore et amore 9 quin et pro benefictis tum 
+mihi twn propinquis meis partim vita functis^ partim adhuc viventtbus nlovi /uhQ^ 
+a V. ampi. et spect. hactenus praestitis, aliquod duntaxat grati anwii indicium ex- 
+hiberem, tum ut debito itto 9 quo patriae et vobis ejus antistitibus ex promisso jampri- 
+dem obstrictus teneor 9 qualicunque hac moneta 9 cum in officina mea literaria meliorem 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+XX EPISTOLA DEDICATOBIA. 
+
+cudere non potuerim , vel tandem me exsoiverem. Deum bonitate optimum, potentia 
+maarimum, supplicibus oro gemitibus, ut bona^ quae in patriam hanc nostram contulit 
+uberrima , jubeat ipsi esse si non perpetua , cum in rebus humanis nihil sit per* 
+petuum, tamen diuturna 9 eademque quotidie augere non cesset, ae vobis, Viri 
+clarissimiy omnibus ac singutis, pacatam regrminis tranquittitatem , vitae longae- 
+vitatem, constantem sanitatem, omnem anvmae atque corporis prosperitatem ac 
+tandem exacto hujus vitae curriculo aeternam Jelicitatem betugnissime largiatur. 
+Dab. Jenae Cal. Aprilis anno 1625. 
+
+
+
+V. V. Amplit. et Spectab. 
+
+
+
+studiosissime observans y amans, aestimans 
+
+
+
+10. GERHARD. D. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GERHARDI 
+
+
+
+S. S. THEOL. D. 
+
+
+
+LOCORUM THEOLOGICORUM 
+
+
+
+TOMUS PRIMUS 
+
+
+
+IN QUO CONTINENTUR HAEC CAPITA: 
+
+
+
+1. De Scriptura Sacra. 
+
+2. De NcUura Dei. 
+
+
+
+3. De 8. 8. TrinitatU Mysterio. 
+
+4. De Pereona et Officio Chruti. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+10 
+
+/ 1LI 
+v. "U 
+
+
+
+IOANNIS GERHABDI 
+
+S. S. THEOL. D. 
+
+LOCORDM THEOLOGICORDM 
+
+TOMUS SECUNDUS 
+
+1N QUO CONTINENTUR HAEC CAPITA: 
+
+
+
+5. De Creatione et Angelis. I 8. De Imagine Dei in homine ante 
+
+6*. De Providentia. i lapsum. 
+
+7. De Electione et Reprobatione. \ 9. De Peccaio Originali. 
+
+10. De Peccatis Actualibus. 
+
+11. De Libero Arbitrio. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GERHARDI 
+
+
+
+& 8. TBEOL. D. 
+
+
+
+LOCORUM THE0L0GIC0R0M 
+
+
+
+TOMUS TERTIUS 
+
+
+
+IN QUO CONTINENTUB HAEC CAPITA: 
+
+
+
+12. De Lege Dei. 
+
+13. De Legibue Ceremomalibus et 
+Foreneibus. 
+
+
+
+14. De Evangelio. 
+
+15. De Poenitentia. 
+
+16. De Justificatione per Fidem. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+6T 
+
+10 
+
+
+
+IOANNIS QEBHABDI 
+
+S. 8. THEOL. D. 
+
+LOCORUM THEOLOGICORUM 
+
+TOMUS QUARTUS 
+
+IN QUO CONTINfeNTUR HAEC CAPITA: 
+
+
+
+17. De Bonis Operibus. I 19. De Circumcisione et Agno Paschali. 
+
+18. De Sacrcmentis. I 20. De Sacro Baptismo. 
+
+
+
+Digitized by 
+
+
+
+Googl* 
+
+
+
+6T 
+
+70 
+
+v,T 
+
+
+
+IOANNIS GERHARDI 
+
+
+
+S. S. THEOL. D. 
+
+
+
+LOCORUM THEOLOGICORUM 
+
+TOMUS QUINTUS 
+
+
+
+IN QUO CONTINENTUR HAEC CAPITA: 
+
+
+
+21. De Sacra Coena. I 22. De Ecclesia. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+IOANNIS GKRHARDI 
+
+
+
+S. S. THEOL. D. 
+
+
+
+LOCORUM THEOLOGICORUM 
+
+
+
+TOMUS SEXTUS 
+
+
+
+1N QUO CONTINENTUB HAEC CAPITA: 
+
+
+
+23. De Ministerio Ecclesiasttco. I 24. De Magistratu Politico. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+6T 
+
+/K2 
+
+
+
+V. 
+
+
+
+7 
+
+
+
+IOANNIS GERHARDI 
+
+
+
+S. S. THEOL. D. 
+
+
+
+LOCORUM THEOLOGICORUM 
+
+
+
+TOMUS SEPTIMUS 
+
+
+
+1N QUO CONTINENTUB HAEC CAPITA: 
+
+
+
+25. De Conjugio, Coflibatu et similibua argumentis. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+er 
+
+10 
+K * 
+
+IOANNIS GERHARDI 
+
+S. S. THEOL. D. 
+
+LOCORUM THEOLOGICORUM 
+
+TOMUS OCTAVUS 
+
+IN QUO CONTINENTUR HAEC CAPITA: 
+26. De Morte. 27. De Resurrectione Mortuorum. 
+
+
+
+Digitized by 
+
+
+
+Google 
+
+
+
+6T 
+
+■70 
+,6.4 
+
+v.1 
+
+
+
+IOANNIS GERHARDI 
+
+
+
+S. S. THEOL. D. 
+
+
+
+LOCORUM THEOLOGICORUM 
+
+TOMUS NONUS 
+
+
+
+IN QUO CONTINENTUR HAEC CAPITA: 
+
+
+
+28. De extremo judicio. I 30. De infemo seu morte aeterna. 
+
+29. De comtummatione seculi. 31. De vita aeterna. 
+
+
+
+JO. FRIDERICI COTTAE 
+
+8. THEOL. D. ET IK ACAD. TUBING. PP. 
+
+PRAEFATIO 
+
+QUA 
+
+DE VITA ET FATIS ET SCRIPTIS 
+
+JOANNIS GERHARDI 
+
+DISSERITUR 
+DENUO IN LUCEM EDITA. 
+
+Quum Locorum theologicorum a b. Gerhardo olim editorum praestantia dudum innotu- 
+erit omnibus, qui doctrinae sanctiori suam addixerunt operam, vix opus esse arbitramur, ut 
+rationee, quae ad Hbri hujus novam editionem nos praesertim impulerint, copiose hic ex- 
+ponamus. Id potius instituti nostri ratio exposcit, ut vitam, fata atque scripta auctoris, post 
+fata quoque celeberrimi deque republica litteraria atque eccleeia cumprimis puriori immor- 
+taliter meriti, ea, qua fieri poteet, brevitate enarremus. 
+
+Ut itaque a vita Jo. Gerhardi, quam paucis enarrare constituimue, dicendi faciamus 
+initiilm, naecendi sortem nactus est Noster anno 1582. die 17. Octobris Quedlinburgi, celebri 
+Superioris Saxoniae urbe, quam et poetea eemper amavit Noster, felicem sese praedicans, 
+locum hunc, ahtiquitate ac celebritate paucie in Saxonia secundum, se na9centem sinu suo 
+«xcepisse, in eo infantiam suam vagiieee, pueritiam lusiese, iuventutem educatam esse. 
+
+Patrem veneratus est Bartholomaeum Gerhardum, patricium et amplissimi senatorum 
+Quedlinburgensium ordinis assessorem aerariique senatorii praefectum, cuius mortem 
+praematuram anno 1598. acerbissime luxit. Matrem vero habuit Margaretham Berndeeiam, 
+virtutibus matronalibus maxime conspicuam, Jo. Berndesii, scabinatus Halberstadiensis as- 
+sessoris t filiam, cui anno 1624. Quedlinburgi decedenti, intimo moerore compunctus, iusta 
+solvit. Ex maioribus eius minime praetermittendus hic nobis est Andreas Gerhardue, avus 
+paternus, Abbatissae Quedlinburgensis quondam consiliarius, vir ab eruditione, prudentia et 
+pietate summopere commendabilis, cuius et filia, Gertruda, iam Quenstadtiorum gentem cum 
+Gerhardiana felici connubio copulavit. Praeter nostrum autem Jo. Gerhardum nati hisce 
+parentibus gunt filiolus adhuc unus, Andreas, anno 1580. filiae vero quinque; inter quas 
+secunda, Dorothea, Ludolpho Quenstadtio, patricio Quedlinburgensi, nupta Jo. Andream 
+Quenstadtium, magni nominis theologum, peperit. Frater Joannis noetri natu maior, 
+Andreas Gerhardus, quamvis nondum quadraginta tres annos plenos natus humanis prae- 
+inature nimis eriperetur rebus, tamen ad snmmum honorum culmen iam evaserat. Iurium 
+
+
+
+IV JO. FRID. COTTAE PRAEFATIO 
+
+enim doctoris dignitate ornatus, variis iisque lautis muneribus fuit admotus atque pro- 
+perante fortuna cancellarius tandem Schwarzburgicus creatus est. Huic debemus egregias 
+dissertationes de testamentis, itemque Quaestiones illustres super institutionee imperiales, quas 
+nepos ex fratre, Jo. Andreas Gerhardus, Jenae anno 1659. recudi curavit. 
+
+Ut vero ad Jo. Gerhardum nostrum redeamus, is, in tenera adhuc aetate constitutus, 
+in litterarum bonarumque artium seminaria ablegatus.a parentibus, cumprimis M. Henrico 
+Fabro, rectori scholac Quedlinburgensis , viro multis nominibus de re scholastica merito, 
+formandus traditus eet. Ipsemet Gerhardus noster in Epistola dedicatoria e.regeseos 
+locorum theologicorum refert, sedecim doctores numerari potuisse, qui huius Fabri institutioni 
+magnam eruditionis suae partem sese acceptam ferre haud inviti fuerint confessi. 
+
+Haesit autem hisce in scholis ad annum usque 1598. laudabili prorsus exemplo. 
+Neque enim ca fuit tarditas quaedam ingenii, quo plurimum valebat, quae ipsum hic de- 
+tinuit; sed, quanti sit, fundamenta in studiis solide iecisse atque probe instructum esse lin- 
+guarum notitia reliquisque adminiculie, priusquam ad academica studia appellamus animum, 
+suo hocce exemplo, eoque prorsus egregio, commonstrare voluit. Atque hoc ipsum eum 
+etiam permovit, ut mortuo suo Fabro lyceum Halberstadiense per semestre adhuc fre- 
+quentaret, in quo rectorem dexterrimum, M. Paulum Dolschium, sua pertinaci industria 
+profectibusque , quos in humanitatis 6tudiis fecerat, luculentissimis in sui rapuit admira- 
+tionem. Et sane de eruditione eius iuvenili abunde testatur exasciatum eius carmen la- 
+tinum, quo Historiam evangeUcam cecinit, et graecum praeterea, quo Passionts Jesu Christi 
+historiam cum insigni eruditionis apparatu affectuque animi pientissimo adumbravit. Hisce 
+8peciminibus insimul iam tum temporis talem sese demonstravit, qui par aliquando futurus 
+esset continuando immortali operi Harmoniae Chemnilio-Lyserianae. 
+
+Fata quaedam, cum quibus hac aetatis periodo conflictatus est Noster, hac occasione 
+praeterire non possumus. Vix decimum quintum aetatis annum expleverat, quum in gra- 
+vissimum incideret morbum, qui non tantum, cum diuturnus esset et per integrum anni 
+spatium depelli plane haud poseet, vires eius penitus exhausturus esse videbatur, sed et 
+animum eius ita affligebat, ut ecrupulis plenus et fere ab omni consolationis sensu vacuus 
+esset. Ipse alicubi fatetur, se tristi hac rerum suarum conditione libellum precationum con- 
+scripsisse, suis lacrumis uberrime humectatum. Psalmum Davidis sextum eodem tempore 
+sibi veluti proprium f ecit eique hancce posuit inscriptionem : Teutatio spiritualis de ira Dei 
+propter peccaia. Fructus tamen aliquis, isque insignis, pro ecclesia nostra evangelica ex 
+gravissimo hocce morbo enatue est. Quum enim Gerhardi nostri animus olim in medicinae 
+studia praecipue propenderet, iam intus fuisse videtur commonefactus, ut potius doctrinae 
+sanctioris studia ingrederetur. Votum idcirco nuncuparat, quo etiam sese, quamvis primum 
+a sua mente depulsus, liberavit. 
+
+Anno hasce calamitates insequenti corripiebatur peste, quae luctuosis istis temporibus 
+per Germaniam nostram valde multumque grassabatur. Verum, quae singularis plane su- 
+premi numinis fuit providentia, ex hac quoque morte evasit feliciter, quum duplicem casu 
+fortuito dJie^iqwtQfiaxnv sumeisset portionem. 
+
+Iactis rite fundamentis bene maturus iam erat Gerhardus noster ad subsellia aca- 
+demica. Proinde anno 1599. Vitembergam , matrem istam almam studiorum et foecundiesi- 
+mam, concessit. Curriculum philosophicum ingressus nullam earum partium, quae quidem 
+tum temporis pro ratione istius aevi tradi solebant, negligendam sibi esse oensuit. Audivit 
+igitur ex ore Wolffgangi Franzii historiam, logicam vero atque ethicam ex ore Antonii 
+Euonymi hausit. In rhetoricis Martino Helwigio praeceptore usus est^ in mathematicis Erasmo 
+Schmidio, in philosophia naturali Jo. Mehlf tirero. in anthropologia Jacobo Coco. Privata in- 
+super industria ex optimie, qui in Aristotelem commentati sunt, auctoribus ampla sibi fecit 
+collectanea suosque in studiis philosophicis profectus plane eximios in disputationibus 
+publicis commonstravit. IUud quoque notatu dignum est acerrimique iudicii praebet docu- 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUR. V 
+
+mentum, quod Gerhardus noeter ex ipsis philosophiae scholasticae tenebris lucem quandam, 
+illustrandis doctrinae sanctioris capitibus inservientem , elicuerit eandemque scriptis suis 
+eruditissimis postmodum intulerit. 
+
+Postquam accuratiori philosophiae scholasticae cognitione mentem suam probe im- 
+buisset Noster, voti, quod olim nuncupaverat, meraor, mox anno 1600. ad studia theologica 
+serio sese applicuit atque sub finem huius anni praelectiones publicas Leonhardi Hutteri, 
+theologi prorsus eximii, nec non Salomonis Gesneri, qui caput 12. Danielis exponebat, 
+eedulo frequentavit. Tanta quoque tum temporis proficiendi flagrabat cupiditate, ut in 
+disputationibus theologicis tum argumenta, quibus veritates divinae fuerunt impugnatae, tum 
+responsiones ad obiectiones datas peculiari volumine annotaverit. 
+
+Verum deturbatus iterum ab hocce instituto per biennii intervallum, suasore inprimis 
+cognato suo Andrea Rauchbaro, procancellario Electoris Saxoniae, medicae artis studia am- 
+plexus est Noster; in quibus etiam brevi admodum temporis spatio tantos fecit profectus, 
+ut ipse non solum propositiones medicas contra opponentes defendendas conscriberet, sed 
+et integrum volumen de rationibus curandi omnis generis morbos ex antiquis pariter ac re- 
+centioribus medendae artis magistris congereret, quin practicum agere multo cum applausu 
+ordiretur. Factum hinc est, ut postmodum, ubi muneri sacro fuit admotus, non lucri gratia, 
+eed ex mera caritate ac misericordia, absque ullo praemio, multos sua arte solaretur eos- 
+demque in vitam quasi reduceret. 
+
+Neque tamen, mortuo inprimis Rauchbaro, tenera Gerhardi nostri conscientia per- 
+misit, ut voti, quod quindecim annorum puer conceperat, exactam solutionem longius 
+differret. Igitur sollicitationibus eius ut obsecundaret , Jenam cum filio Rauchbari natu 
+maiore tanquam morum magister profectus, novo eoque pertinaci mentis fervore studia 
+sacra, per aliquod tempus plane seposita, reassumsit, consilio prius Jo. Arndii, viri in- 
+tegerrimi, expetito, qua potissimum ratione in hocce studiorum genere felicissime progredi 
+posset. Philologiam sacram atque studium biblicum cum ante omnia suasisset Arndius, 
+omnem curam atque cogitationem eo contulit Gerhardus noster, ut linguas sanctas solide 
+imbiberet, principia et regulas hermeneuticas ad amussim teneret easdemque ad sacras 
+litteras rite prudenterque applicaret. Tantam vero ex hocce instituto et utilitatem et suavi- 
+tatem percepit, ut postea alios quoque doctrinae sanctioris cultores, quos in museo suo 
+aluit, in horum studiorum amores atque amplexus multis exhortationibus rapere fuerit 
+annisus. Imprimis autem animum Salomonis Glassii, qui tum temporis studio sanctioris disci- 
+plinae in academia Jenensi incumbebat, hac occasione lucrifecit. Certe ipse Glassius in 
+praefatione Rltetoricae sacrae praemissa, quantopere sit devinctus Gerhardo, ingenue fatetur. 
+Uhri mei } inquit, te agnoscunt originem et fontfm. Tuo enim hortatu factum, quidquid in 
+philvlogia sacra per me studio qualicunque conscriptum et publicae luci expositum hactenus est 
+Cum 8acri autem codicis lectione, quam nunquam sine devotis ad Deum precibus instituit, 
+antiquos coetus christiani doctores, quos patres vocant, itemque scholasticos yconiunxit Ger- 
+hardus; in quorum tamen evolutione ita versatus est, ut nihil, nisi quod accuratiori iudicio 
+subiecisset, suo approbaret calculo. Audivit quoque in cursu suo theologico, Jenae cum- 
+primia, viros praestantissimos , Georgium Mylium, Ambrosium Reudenium ac Petrum 
+Piscatorem, ex quorum institutione ee plurimum profecisse, gratus agnovit. 
+
+Anno 1603. summos in philosophia honores, quibus iam dudum dignus erat, ab am- 
+plissimo philosophorum ordine modeste sibi expetiit. Quorum adeo non repulsam tulit, ut 
+potius inter duodecim candidatos principem obtineret locum. Precibus deinceps quorundam 
+studiosorum adductus tertio statim, postquam in gradum huncce promotus erat, die col- 
+legium logicum Aristotelicum instituit, cui mox politicum nec non metaphysicum, quale ante 
+ipsum in academia Salana nemo praelegerat, adiunxit. Coepit quoque mense Novembris 
+huius anni doctrinam sanctiorem intra suos parietes concessu superiorum profiteri. Nec 
+tamen labores hosce utilissimos diu continuare licuit Gerhardo nostro. Exeunte enim hoc 
+
+
+
+VI JO. FRID. COTTAE PRAEFATIO 
+
+anno valetudo eius adeo gravi morbo fuit infestata, ut ipse de ea recuperanda desperaret 
+Adornavit hac occasione testamentum aliquod, in quo plenam eandemque prorsus egregiam 
+fidei suae confessionem exhibuit, qua ratione sibi iusta solvi velit, disposuit atque cum 
+tenerrimo animi affectu caritatibus suis atque amicis valedixit*). Conscripsit quoque hoc 
+ipso tempore precationem istam, suavissimum veluti pietatis odorem spirantem, quae inter 
+meditationes eius sacras typis exscriptas sextum occupat locum hacque insignita est in- 
+scriptione: Consolatio poi nitentis ex passione Christi. 
+
+Praeter omnem spem atque exspectationem cum primum convaluisset Gerhardus 
+noster, theologorum Marpurgensium eius aetatis celebritas eum invitavit, ut anno 1604. cum 
+Michaele Rauchbaro, discipulo suo, Marpurgura concederet, amplissimum theologiae cam- 
+pum summa cum animi contentione denuo emensurus. Interfuit igitur in hacce musarum 
+sede praelectionibus Jo. Winckelmanni itemque Jo. Schollii, hebraeae linguae professoris. 
+Imprimis autem a Balthasare Menzero, theologo eximio, qui universam theologiam tum 
+temporis disputando pertractavit, nunquam sese avelli passus est. Sub huius quoque prae- 
+sidio conscripta a se theoremata de scripturae interpretatione publice defendit insuperque 
+Marpurgi itidem collegia philosophica multo cum applausu ipse instituit. 
+
+Menzerus, magni nominis theologus, cuius modo fecimus mentionem, adeo in deliciis 
+haluit Gerhardum, ut itineris, quod anno 1605. valetudinis gratia susceperat, eum comitem 
+sibi adiungere non dubitaret. Inviserunt igitur Giessam, Francofurtum, Darmstadium, 
+Heidelbergam, Stuttgardiam, Tubingam, Argentinam, Spiram, Wormatiam aliasque insuper 
+urbes et cum viris eruditissimis , Vietore, Giessensi, Pareo et Jano Grutero, Heidelber- 
+gensibus, Magiro et Bidembachio, Stuttgardianis, HafenrefFero, Gerlachio, Crusio, Lansio, 
+Tubingensibus, Pappis itemque Obrechto, Argentinensibus, aliisque collocuti eunt. Tantum 
+etiam amorem erga Tubingam nostram concepit Gerhardus, ut postmodum diu dubius hae- 
+serit, an non in hac universitate sedem suam figere vellet, donec providentia divina de 
+ipsius sorte certi quidpiam statuisset. 
+
+Quum reduces facti essent ex itinere Menzerus et Gerhardus, turbulentus erat rerum 
+Marpurgensium status, eo quod Mauritius, Hassiae Landgravius, sacra reformata in ecclcsiam 
+atque academiam Marpurgensem introducere aggrediebatur. Gerhardus igitur cum Rauch- 
+baro suo ex hocce tumultu discessit atque Hemsendorffiuro, praedium Rauchbarianum, ad 
+breve tempus sese contulit. Deposita hic privatae institutionis morumque praefecturae 
+sparta, quam insigniter hactenus ornarat, de academica denuo vita, quippe omnium sibi 
+iucundissima, cogitare coepit. 
+
+Aliis ergo omnibus posthabitis, deprecatus etiam rectoris scholae Quedlinburgensis 
+sat lautum munus, in desideratissimae sibi academiae Jenensis sinum, solidioris doctrinae 
+acquirendae studio penitus iniiammatus, vel tandem rediit, cum brevem excursionem Magde- 
+burgum, Brunsvigam, Guelpherbytum et Groningam antea fecisset. Jenae degens non 
+tantum ipse Petri Piscatoris collegio privato theologico interfuit, sed et in magno auditorum 
+coetu collegia cum philosophica, tum theologica habuit, mox propter communem applausum 
+in ordinem adiunctorum facultatis philosophicae cooptatus; id quod factum est sub finem 
+anni 1606. Ut vero spartam hanc legitime capesseret Gerhardus, diseertationem de vcro 
+conscripsit publiceque defendit; in qua sententiam Danielis Hoffmanni, theologi Helm- 
+stadiensis, cui in mentem venerat, philosophiam cum theologia pugnare, abrogandam 
+propterea penitus et tollendam esse**), sub examen revocavit Hancce disputationem anno 
+
+
+
+•) Hocce testamentum, lectu dignissimum, quod in bibliotheca Gothana diu latuerat, in lucem 
+publicam protraxit atque Vitae Gerhardi p. 20. seqq. inseruit Erdmannus Rudolphus Fiscberus. (Lipsiae 1727.) 
+
+**) Hoffmanno suffragati sunt Jo. Angelus Werdenhagenius, Jo. Miillerus aliique. Acriter tum in 
+academia Helmstadiensi alibique hac super re fiiit disputatum. Inter scripta vero, quibus usus philo- 
+sophiae contra Hoffmannum eiusque sectatores fuit propugnatus, eminent Alberti Graveri liber de untca 
+vtritate et Jacobi Martini Speculum rationis, sermone germanico conscriptum. 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUR VU 
+
+insequenti alin de necessitafe et contingentia est secuta, in academia Jenensi pariter publice 
+defensa. Atque ab hoc inde tempore aliis quoque scriptis, quae suo loco recensebimus, 
+manum admovit Gerhardus, quin et operum maiorum, quae nomini ipsius immortalitatem 
+conciliarunt, primas veluti lineas duxit. 
+
+Anno 1606. commendationeWolffgangiHeideri, logices atque ethices in academia Jenensi 
+professoris, factum est, ut Gerhardo, habita coram Jo. Casimiro, Principe Coburgensi, eius- 
+que aulicis concione, arduum munus superintendentis Heldburgensis offerretur. Equidem 
+varias caussas sibi obstare putabat Noster, quominus oblatam sibi conditionem mox ac- 
+ciperet. AUegabat inter alia et hoc, consensum optimae matris sibi adhuc deesse, quae 
+ipsum Quedlinburgi vivere exoptaret. Ast legati principis regerebant, huncce consensum 
+facile impetrari posse, cum iustae dissuadendi caussae matri non suppetant. Scripsit quo- 
+que ipsemet serenissimus Casimirus litteras sua manu exaratas ad Abbatissam Quedlinbur- 
+gensem, quae animum matris in vocationem hanc forsan non consensurae flectere annite- 
+retur. Consensit tandem Gerhardus, gravissimis expugnatus rationibus, atque acceptis vo- 
+cationis suae tabulis Jenam repetiit ibidemque, iussu celsissimi Principis sui, in candidatis 
+theologiae nomen suum professus est. Superato tentamine, ut vocant, habitaque lectione, 
+quam dicunt, cursoria publiceque defensa dissertatione inaugurali, pra?cipua8 de sacra coena 
+controversias, quae tum temporis in ecclesia agitabantur, complectente , cunctis suffragiis 
+dignus fuit habitue, cui insignia doctoris theologi conferrentur. Hisce ornatus honoribus 
+Heldburgum reversus est Noster ibidemque in novum suum munus solemniter fuit intro- 
+ductus. Licet vero labores cum ephoria Heldburgensi coniuncti per se sat ardui essent, 
+ea tamen lege huic muneri fuit admotus, ut, quotiescunque gravior caussa in consistorio 
+Coburgensi decidenda esset, Gerhardus arcesseretur insimulque singulis mensibus dis- 
+putationes theologicas in gymnasio Coburgensi, tanquam eius professor ac inspector, institueret. 
+Hie utriusque officii partibus ita assidue vacavit Noster, ut vel summa cum molestia, quando- 
+que et valetudinis damno, iter suum per novem annos statis temporibus Coburgum eme- 
+tiretur. Ceterum primus ipse fuit, qui operam suam disputationibus theologicis in gymnasio 
+Coburgensi habitis consecravit. 
+
+Quae intra istud temporis spatium, quo Gerhaidus superintendentis Heldburgensie 
+munus obiit, illi memorabilia maxime acciderunt, ea paucis complectemur momentis. Versa- 
+batur Heldburgi tum temporis Christina, filia Wilhelmi IV. Landgravii Ha?eiae, coniux 
+Jo. Ernesti, Ducis Saxoniae Isenacensis, princeps non pia duntaxat, sed et egregie docta. 
+In huius praesentia non solum complures habuit orationes sacras in nonnulla sacrac scriptu- 
+rae oracula, a serenissima Principe praescripta; sed et commercium litterarium de praeci- 
+puis Evangelicos inter et Reformatos controversis capitibus cum illa instituit idque ad an- 
+num usque 1611. continuavit. Kxpetiit quoque sibi Princeps Christina, verae doctrinae cu- 
+pidissima, a Gerhardo, ut librum quendam theologicum evulgaret hac adornatum methodo, 
+ut scilicet primum omnes religionis christianae articulos, cuivis christiano ad sempiternam 
+salutem scitu cognituque necessarios , in certa capita distributos , ordine consignaret ; hos 
+deinde solis sacrarum litterarum testimoniis, et quidem omnibus ac singulis, quae in veteris 
+novique testamenti libris exstant, confirmaret; cuncta denique sacri codicis dicta, quae 
+doctrinae puriori adversari viderentur, congereret dextreque explicaret et argumenta con- 
+traria e verbo divino solide confutaret, nulla tamen doctorum, sive veterum, sive recentiorum 
+mentione facta. Huic desiderio satisfacturus Gerhardus manum quidem operi admovit 
+atque unum alterumque articulum, nominatim de praedestinatione ac sacra eucharistia, hac 
+lege concinnatum Christinae exhibuit. Verum integro operi absolvendo multae eaeque gra- 
+vissimae obstiterunt occupationes. Praeter ordinarios enim labores, eosque sat graves, 
+privatamque in elucubrandis libris, quos suo loco recensebimus, industriam, responsa quo- 
+que bene multa hoc et sequentibus temporibus ab ipso elaborata esse constat. 
+
+Quum Jo. Caeimiro, Duci Saxoniae, eo tempore nonnulla itinera essent suscipienda 
+
+
+
+Vni JO. FRID. COTTAE PRAEPATIO 
+
+ieque idoneo sacrorum administro et fido consiliario ecclesiastico opus sibi esse intelligeret, 
+Gerhardum prae aliis dignum iudicavit, quem comitem sibi adiungeret. Ter itaque, nimirum 
+anno 1609. 1612. et 1613. principem hunc Dresdam proficiscentem comitatua est. Cumque 
+anno 1610. idem princeps gloriosissimae memoriae Coloniae Agrippinae colloquio de caussa 
+Juliacensi cum aliis principibus interesset, Gerhardum suum denuo ad latus hahuit. Anno 
+1612. Francofurtum ad Moenum cum eo profectus est, eligendi ac coronandi Imperatoris - 
+Matthiae solemnibus interfuturus. In omnibus hisce locis sermones sacros habuit Gerhardus 
+atque viris clarissimis diversorum ordinum innotuit. 
+
+Anno 1613. visitationem ecclesiarum suarum Thuringicarum et Franconicarum gene- 
+ralem Gerhardo imperavit Casimirus; quod quidem negotium tam promte tantaque cum 
+accuratione expediit, ut principem suum hac ratione plurimum sibi devinciret. Et eane 
+ipsa acta huius visitationis, quae sua ipsius manu verbose scripsit Gerhardus, abunde testan- 
+tur, ipsum nil quidquam in quavis paroecia omisisse, quod ad boni visitatoris officium per- 
+tinere arbitrabatur. Ut doctrinae purioris conservationem, absque morosiori tamen mentis 
+affectu, curae imprimis cordique habebat; ita disciplinae ecclesiasticae emendandae maximum 
+illum tenuit desiderium. Disciplinae enim ecclesiasticae nervos nimis laxatos atque luxatos 
+esse, in litteris ad Jo. Saubertum graviter querebatur. Sub praetextu abusuum illud ipsum, 
+quod ad conservandam disciplinam maxime utile erat et necessarium, per quandam osci- 
+tantiam abrogatum, vel saltim labefactatum esse pronuntiabat. Incassum tamen hic labo- 
+raturos esse omnes praedixit, nisi maior Moysis et Aaronis voluntatum exsistat consensio. 
+
+Heldburgi adhuc subsistens complures vocationis accepit epistolas, ut Dilherrus etiam, 
+professor olim Jenensis, postea theologus Noricus, in laudatione funebri his sese verbis ex- 
+presserit : Nulla est (fere) in orbe Europaeo Protestantium arademia, mdla celebriotis aUcuius 
+urbis ecclesia, quin hac Thuringiae lampade iUustrari expttierit et praecipuum hoc Europae 
+nomen liberali stipendio ad se vocarit. Ita anno 1608. Halam vocatus eat, ut Archiepiscopi 
+Magdeburgensis ecclesiastes esset. Eodem anno Hamburgum, ut pastoris ibidem munus 
+obiret. Anno 1609. praesulis Vinariensis dignitatem ei obtulit serenissiraa Princeps Doro- 
+thea Maria, Ducis Joannis vidua. Proceres autem evangelici locum in nova academia 
+Pragensi eidem destinarunt suoque petito aliquoties postmodum institerunt. Anno 1610. 
+professor theologiae in academia Giessensi, porro superintendens generalis Cdlensis, vel et 
+antistes IsUbunnis ac synedrii sacri praeses constitui potuisset. Anno 1611. Superioris 
+Austriae ordines evangelici illum Lentii superintendentis generalis et praesidis consistorii 
+dignitate ornare voluerunt, Comes MansUldensis decani, Quedlinburgenses sacrorum antistitis 
+honoribus. Anno 1606. Moravienses evangelici proceres illi officium ecclesiasticum prima- 
+rium destinarunt, et cancellarius Meiningensis ephoriam Schleusingensem. Anno 1613. aca- 
+demia AUorfina et Vitembergensis prima vice iilura suum esse cupiit. Anno 1614. ut Helm- 
+stadii professoris theologiae primarii munus susciperet, tertium invitatus est. Ut alias eius- 
+modi vocationes, quae maximam partem admodum lautae erant atque honorificae, haud 
+memoremu8. Licet vero Gerhardus academicis praecipue lubenti animo paruisset, tamen a 
+Casimiro, principe suo, qui ex intirais visceribus eum deamabat, dimissionem impetrare 
+haud potuit. Hoc duntaxat vel tandem obtinuit, ut spe aliquando Jenam redeundi, sibi 
+carissimam, lactaretur. 
+
+Casimiro interea Gerhardus vel Heldburgi vivens, nimis adhuc a se remotus videba- 
+tur. Post varia igitur alia tentamina tandem anno 1615. id effecit, ut superintendentis gene- 
+ralis Colurgensis munia, perquam onerosa, sibi imponi pateretur. In quo officio licet vale- 
+tudinem suam iam antea valde debilitatam esse sensisset, ita strenuum tamen sese praestitit, 
+ut Casimirus ecclesias sub hocce moderamine egregie florere, cum intima animi voluptate 
+animadverteret. Vel solam in rei fidem excitasse sufficiat constitutionem ecclesiasticam , quam 
+Gerhardus, hortatu principis sui, adhuc anno 1615. concinnavit atque anno subsequenti in 
+lucem publicam eraisit, quem laborem etiam munifice remuneratus est Casimirus, Princeps 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUR. IX 
+
+serenissimus. Recentissiraa huius constitufionis ecclesias'icae editio Coburgi anno 1713. pro- 
+diit, cui brevem expositionem de ordinationibus eccksiasticis addidit Ernestus Salomon Cy- 
+prianu8, theologus Gothanus, isque celeberrimus. 
+
+Ordinis ratio iam exposcit, ut de vocatione Jenensi, ad quam accipiendam ipse Ger- 
+hardus suam proclivitatem haud obscure prodidit, sigillatim nonnulla dicamus. Jam anno 1611. 
+academia Jenensis valde institerat, ut Gerhardus professor sibi theologiae concederetur. Neque 
+tamen tum temporis voti sui compos fieri potuit, siquidem sereniesimus Princeps Casimirus 
+nullis adduci potuit rationibus, ut Gerhardum Jenam dimitteret. Verum quum quadriennio 
+post Ambro8ius Reudenius, facultatis theologicae in academia Jenensi senior, rebus eximeretur 
+humanis, atque Gerhardus, ut eiusdem locum suppleret, denuo solemniter vocaretur, ipseque 
+insuper Elector Saxoniae Joannes Georgius I. die 18. Julii anni 1615. litteras hac de re ad 
+Principem Jo. Casimirum daret ; factum vel tandera est, ut Gerhardus, Electore Saxoniae im- 
+primis intercessore , dimissionem sui ad academiam Jenensem a Casimiro obtineret. Leges 
+tamen ipsi serenissimus hicce Princeps quasdam praescripsit, vi quarum adhuc quodam 
+modo suus permaneret; nimirum ut in posterum quoque consiliarium Gcclesiasticum apud 
+ipsum ageret, ut porro visitationibus, synodis aliisque deliberationibus, sicubi necessitas 
+id exposceret, neque tamen suis sumtibus, interesset, itemque ut quotannis examinibus 
+gymnasii Casimiriani assisteret atque ut denique peculiarem curam eorum gereret, qui 
+suis et fratri8 Jo. Ernesti Isenacensis stipendiis in litteras Jenae incumberent. Pro quibus 
+officiis illi annuum centum florenorum stipendium decrevit. 
+
+Atque ab hoc tempore nova iam vitae Gerhardi periodus orditur, quam inter exopta- 
+tissimas semper retulit atque de qua, quamvis videretur de altiori dignitatis gradu de- 
+ecendere, mirum in modum sibi gratulatus est. Tanto autem cum ardore sese statim prae- 
+lectionibus suis theologicis applicuit, ut nihil plane eorum praetermitteret , quae egregios 
+doctrinarum sanctarum consecraneos efformare possent. Nam praeter isagogicam locorum 
+theologicorum explicationem, quam subinde instituit, singulis quoque annis quosdam duntaxat 
+loco8 eosdemque praecipuos curatius sibi excutiendos sumsit. Contra omnis generis hostes, 
+quibuscum ecclesiae purioris doctoribus certamen subeundum est, invictum in veritate 
+tuenda defensorem egit. Imprimis contra Romanenses fortiter pugnavit eosdemque habitis 
+hanc in rem collegiis solide confutavit. Et sane post Lutherum atque Chemnitium prae- 
+stantior debellator ecclesiae romanae doctorum vix cogitari potest, qui arma ipsorum tam 
+egregie retunderet eosque suis ipsorum gladiis iugularet. Praeterea contra Jo. Calvini 
+asseclas auditores suos sollicite communire, suarum duxit esse partium. Descendit quoque 
+in arenam cum Photinianis, idque haud infeliciter, omni quippe armorum genere abunde 
+instructus. Disputatoriis collegiis multum statuit pretii inque iis discipulos suos diligen- 
+tissime exercuit. Horas tamen exegeticas omnibus fere reliquis antetulit. Pauci sunt libri 
+veteris novique testaraenti, quos non in praelectionibus suis academicis nervosissime ex- 
+posuerit. Kxpla,ua.tion\ JSpistolae ad Uebraeos, sed non prima demum vice institutae, immortuus 
+eet. Adiunxit hisce omnibus reliquas quoque lectiones et collegia, quae a theologo con- 
+summato fideique pleno exspectari possunt. Quum anno 1636. Jena Cahlam, vicinum 
+musis Salanis oppidulum, sese contulisset, ut morbos contagiosos Jenae grassantes effugeret, 
+in hoc quasi exsilio commorantibus ibi secum studiosis sex priora capita ApocaLypseos 
+exposuit huiusque explicationem postea Jenam reversus continuavit. Cum collegis Joanne 
+Maiore et Jo. Himmelio in maxima ac nunquam interrupta concordia vixit Fasces acade- 
+micos quater tenuit. Decani autem partibus crebrius magna cum dignitate defunctus est 
+honoribueque doctoralibus ornavit non multos quidem, sed graves ac dignos viros, ex 
+quibus Salomonem Glassium, theologum incomparabilem, Fridericum et Wilhelmum Lyseros, 
+Andr. Keslerum, superintendentem Eisfeldensem, et Christianum Weberum, pastorem Halen- 
+sem ; nominasse sufficiat. 
+
+
+
+X JO. FRID. COTTAE PRAEFATIO 
+
+Ex eo quoque capite Gerhardus insigniter de acaderoia Jenensi meritus est, quod 
+sua opera suisque precibus eftecit , ut dotibus non conteronendis augeretur. Quum enim 
+baronatum Rembda et arcem Apolda duo feuda aperta esse intellexisset , serenissimorum 
+Principum, Joannis Philippi et Wilhelmi, animum permovit, ut haec praedia cum omnibus 
+pagis, reditibus ac proventibus annuis academiae Salanae iure hereditario possidenda 
+traderentur. Ut gratum ideo animum academia erga Gerhardum, huius donationis ipsi 
+factae proxenetam, testaretur, perpetuum eorum praediorum provisorem illum anno 1634. 
+constituit. Persuasit quoque Gerhardus Joanni Casimiro, optimo principi, quem supra 
+iam laudavimus, nec non reverendissimae atque illustrissimae Abbatissae Quedlinburgensi, 
+Dorotheae Sophiae, ut academiae Jenensi legata valde munifica designarent. Et quis vel 
+bona omnia, quae a Gerhardo nostro in hanc academiam profecta sunt, enumeret ; vel quam 
+sollicite mala et pericula, quae in bello tristissimo tricennali saepius imminebant, ab ea 
+averruncare annisus sit, satis digne depraedjcet? Audiamus tantum Jo. Michaelem Dil- 
+herrum, qui merita Gerhardi in academiam Jenensem collata hisce verbis edisserit: Si 
+quis imminebat interitus , vindex erat Gerhardus. Si quia timebatur ictus, scutum erat Ger- 
+hardw. Si qua ingruebat tempestas , tectum erat Gerhardus. Si quis irruebat imber , sol 
+erat Gerhardus*). 
+
+Iam vero ubi de meritis Gerhardi nostri verba fecimus, haud praetermittendas esse 
+censemus legationes, quas is academiae nomine diversis temporibus administravit. Anno 
+1633. a senatu academico Vinariam fuit ablegatus, nuptiis Alberti, Ducis Saxoniae, cum 
+Dorothea, Friderici Guilelmi I. filia, academiae nomine interfuturus. Eodem anno ibidem 
+exsequiis Gustavi Adolphi, Suecorum Regis, tanquam legatus universitatis interfuit. Anno 
+subsequenti die 24. Mart., quo iusta funebria celsissimo Principi Joanni Casimiro, cui 
+27 annos omni fide inservierat Gerhardus, solverentur, rursus nomine publico ad ea per- 
+agenda missus est Noster Jenamque reversus optimo principi parentavit. 
+
+Ipsi etiam Principes eum ad legationes nonnullas ipsorum nomine administrandas 
+idoneum iudicarunt. Ita a lineae Vinariensis Principibus anno 1627. missus est ad f ratrem 
+Joannem Fridericum, qui a Tillio ad Mindam captus Oldenslebii in custodia asservabatur, 
+ut de certis quibusdam rcbus cum illo colloqueretur. Eodem anno iussu Principis Wil- 
+helmi Weidam Variecorum ad Electorem Saxoniae fuit ablegatus, a quo et perquam hono- 
+rifice habitus, et torque aureo, ex quo effigies eius dependit, ornatus rediit. Ut alias eius- 
+modi legationes brevitatis studio haud memoremus. 
+
+Illud vero silentio praeterire haud possuraus, varios theologorum conventus eo, quo 
+Gerhardus floruit, aevo fuisse habitoe, in quibus ipse praecipuas quasdam partes semper 
+habuerat. Anno 1621. interfuit conventui Jenensi, in quo eigillatim de comprimendis cona- 
+tibus Georgii Calixti et Cornelii Martini, professorum Helmstadiensium, qui in heterodoxiae 
+suspicionem veniebant, nec non de continuanda Harmonia Chemnitio-Lyseriana cumprimis 
+actum fiiit. Anno 1624. in conventu Lipsiensi comparuit Noster, ubi controversia de etatu 
+exinanitionis Christi, inter theologos Tubingenses ac Giessenses agitata, sub examen vocata 
+fuit. Anno 1628. alius Lipsiae celebratuB est conventus, in quo praeter alios doctores 
+theologos Gerhardus quoque praesto fuit. Inter multas alias deliberationes ecclesiae evange- 
+licae salutem concernentes praecipua fuit illa, quam de controversia Rathmanniana**) 
+
+
+
+*) In Laudatione funebr. p. 102. 
+
+**) Haec controversia ab Hermanno Rathmanno, verbi divioi apud Gedanenses ministro, viro alias 
+docto ac pio, excitata nomenque nacta est. Statuit is, 1) verbo divino non inesse vim quandam at- 
+que ejficaciam homines illuminandi atque convertendi, sed illi duntaxat adesse seu coexsistere; 
+2) mutationes salutares, quae opus conversionis constituerent , non omnes effici per verbum, sed 
+nonnullas a Spiritu sancto immediate, ante operationem verbi, aut cum iUa et iuxta illam y collateraliter ; 
+ita utalii effectus a verbo, alii vero a Spiritu S. immediate dependerent; 3) vim istam divinam homines 
+tUuminandi atque convertendi adesse quidem verbo divino in usu, sed non ante te extra usum. Hosce 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUR. XI 
+
+susceperunt theologi, qui et eiusdem decisionem, auctoritate Electoris institutam, in peculiari 
+scripto Lipsiae 1629. edito dederunt, ad quam plurimum contulit Gerhardus noster. Exami- 
+natae etiam fuerunt in hocce conventu quaestiones Jesuiticae Augustano ministerio propositae. 
+Criminabantur nimirum societatis Jesu sacerdotes, inprimis Dillingenses, Protestantes confes- 
+sionera Augustanam, anno 1530. Carolo V. exhibitam, vel deseruisse, vel vitiasse, hincque pacis 
+religiosae anno 1555. sanctae iuribus ac privilegiis non amplius frui posse, qua et penitus 
+sublata tranquillitati imperii Romano germanici optime consuli posset. Ab iniuriosis hisce 
+accusationibus ut ecclesia Lutherana solide defenderetur, theologi Saxonici ab Electore Jo. 
+Georgio scriptum apologeticum componere iussi sunt. Quod et nulla interposita mora 
+praestiterunt, edito opere, cui De/ensionis pupillae evangelicae nomen ad negotii gravitatem 
+declarandam imposuerunt *). Auctor huius scripti publica auctoritate in lucem editi erat 
+Matthias Hoe abHohenegg, adiutus tamen aliorum nostrorum doctorum, Polycarpi nempe 
+Lyseri, Henrici Hoepfneri, Guilelmi Lyseri, Jo. Hiilsemanni, ac cumprimis Gerhardi nostri 
+consiliis scriptionibusque. Certe Gerhardum scriptum hocce apologeticum primum delineasse, 
+elaboratumque seorsura abHoeoante conventum reliquorum theologorum accepisse,ex epistolis 
+quibusdam nondum editis ostendit Fischerus**), vir doctissimus. Vix dici autem potest, 
+quantas turbas fecerint Loiolitae, cum vindiciae hae in lucem publicam exiissent. Ediderunt 
+mox plurimo8 libellos inficeto plerumque et ludicro stilo exaratos, quibus malam exornare 
+caussam pergebant. Quare Elector Saxoniae anno 1630. ad diem 11. Aprilis denuo Lipsiam 
+evocavit theologos Saxonicos, directoris partibus Matthiae Hoe" datis. Huc itaque et Ger- 
+hardus noster ee dicto die contulit atque conventui isti interfuit, in quo tum de aliis rebus 
+ad ecclesiae evangelicae salutem spectantibus, tum et de nova imprimis apologia pupillae 
+evangelicae Forero cumprimis ac Dillingensibus opponenda deliberatio fuit instituta. Con- 
+venit vero inter theologos, qui hic aderant, ut Matthias Hoe, quem supra iam laudavimus, 
+scriptionis laborem in se susciperet, Gerhardus autem praecipua responsionis fundamenta 
+litteris consignata eidem suppeditaret, prout pluribus observat Fischerus, modo nobis lauda- 
+tus***). Atque sic vel tandem enata est Iterata fundamtntalis defensio pupi/lwf), una voce 
+a theologis Saxonicis, qui Lipsiae convenerant, approbata atque iussu Electoris Saxoniae 
+in lucem publicam edita. 
+
+
+
+errore8 ita tueri ac defendere conatus est Rathmannus, ut subinde ad b. Lutherum aliosque, qui idem sentirent, 
+provocaret. Quum vero bac ratione multorum perturbaret animos, et controversia baec, quae ab initio 
+privata duntaxat erat, in publicam deinceps erumperet inque omnibus fere academiis de bocce argumento 
+disputaretur, consultum esse videbatur Jo. Georgio, Electori Saxoniae, si errores isti Ratbmanniani scripto 
+quodam publico solide profligarentur. Hinc iussu ipsius atque auctoritate oppositum fuit Rathmanno 
+scriptum illud, quod supra innuimus et in fronte hanc gerit inscriptionem : Der reinen } wahren evangeli- 
+schen Kirchen und ungednderten augspurgischen Confession zugithaner Theologen wiederholte richtige y 
+grUndliche und vnwiderlegliche Lehre von der heiligen Schrift; oder dem heiligen geoffenbarten Worte 
+Gottts, was dasseibe seiner Natur und Eigenschafl nach sey, und dass es die Kraft und Vermogen zu 
+erleuchteny zu belehren und seelig zu machen, wahrhaftig vor vnd in dem Gebrauch in vnd bey 
+sich habe. 
+
+*) Prodiit bicce liber Lipsiae anno 1628 hac insignitus inscriptione : Nothwendige Vertheidigung 
+des heiligen romischen Reichs evangelischer Churfiirsten vnd Stdnde Augapfels, nemlich der wahren, 
+reinen, ungetinderten, Kayser Carln dem Jiinften, hochstlbblicher Gcddchtniss, anno 1530 iibergebenen 
+augspurgischen Confession und des auf dieselbe gerichtetcn hochstverponten Religionsfriedens etc. 
+
+•*) In Vita Jo. Gerhardi p. 130. 
+
+•*•) loc. excitato p. 131. 132. 
+
+t) Inscriptio libri haec est : Nochmalige, unvermeidentliche und grilndliche Hauptvertheidigvng des 
+heiligen romischen Reichs evangelucher Churfilrsten und Stdnde hochwerthesten Avgapfels und theuren 
+Kleinod, nemlich der wahren, reinen, vnverdnderten avgspurgiechen Confession und des darauf gerich- 
+teten hochverponten Religionsfriedens, cntgegengesezet allen denen giftigen, lermenbldserischen Scarteken 
+und Ldsterschriften , so bishero wider den chursdchsischen evangelischen Augapfel von Monchen und 
+Jesuiten ausgeflogen etc. Liber hic iuesu Electoris Saxoniae conscriptus publicique iuris factus est Lipsiae 
+anno 1630. fol. atque recusus annisl631. 4. 1673. 4. 
+
+
+
+XII JO. FKID. COTTAE PRAEFATIO 
+
+Iis, quae hactenus disseruimus, hoc quoque addi meretur, quod G-erhardus noster a 
+Principibus in variis caussis, iisque subinde gravissimis , de consilio suo fuerit rogatus. 
+Consultus certe fuit ab Electore Saxoniae Jo. Georgio L in caussa maxime ardua eo tem- 
+pore, quo ferale illud bellum inter Ferdinandum II. Imperatorem et Bohemos exardesceret. 
+Consultus etiam fuit a Wilhelmo Duce Vinariensi in variis caussis variisque temporibus, 
+cumprimis ubi deliberatum fuit, utrum pacificatio Pragensis a serenissimo Wilhelmo sit 
+acceptanda? quam quidem celsissimo Principi omni ratione suasit Gerhardus noster. Con- 
+sultus porro fuit a Jo. Philippo, Duce Altenburgensi , Ernesto, Duce Saxo-Gothano , cui 
+spectatissirna virtus Pii cognomen peperit, itemque a Georgio, Hassiae Landgravio, 
+aliisque, qui et frequentes ad eum litteras dederunt et familiaria saepe cum eo habuerunt 
+colloquia. 
+
+Quamvis ex tot Heldburgi adhuc datis repulsis tum academiae in Germania florentes, 
+tum ecclesiae celebriores facile intelligere potuissent, Gerhardum Jenam sibi carissimam 
+tandem translatum, inde nullo modo evocatum iri; tamen eximio Gerhardi desiderio captae 
+experiri id voluerunt. Anno 1616. ad superintendentis in comitatu Schaumburgico et 
+professoris in gymnasio Stadthagensi primarii dignitatem ei patuit aditus. Anno 1617. 
+consilia in Boruesia agitabantur de deferendo ei episcopatu Pomezaniensi. Annis 1620. et 
+1623. Lipsiensis academia, anno 1621. Argentoratensis, anno 1622. Rostochiensis, anno 1624. 
+Upsalieneis, 1626. Marpurgensis, denuo Evangelicis restituta, et anno 1627. Vitembergensis 
+Gerhardum suum esse voluerunt. Praeterea et Lubecenses et Halberstadienses et vel ipse 
+Daniae Rex Fridericus II., qui Soranum gymnasium ornare volebat, eundem frustra sibi 
+expetiemnt. Neque mirum est, tantam apud omnes sui excitasee attentionem, qui fere 
+totius Germaniae praeceptor celcbratissimus exstitit. Dabimus hic brevcm duntaxat cata- 
+logum eorum, qui in orbe litterario et christiano pariter inclaruerunt et vero praecipue a 
+Gerhardo formati esse dici possunt. In iis vero est Michael Waltherus, ecclesiarum Lube- 
+censium superintendens generalis, Salomon Glassius, dignissimus Gerhardi in cathedra 
+Jenensi successor, praesulis Gothani munere poetea ornatus, Jo. Georgius Dorscheus, theo- 
+logus primum Argentoratensis , postea Rostochiensis , Jo. Conradus Danhauerns, theologus 
+Argentoratensis , Petrus Haberkornius , Giessensis theologus, Petrus Winstrupius, Danus, 
+archiepiscopus Lundensis in Scania et academiae Carolinae cancellarius, Jo. Musaeus, theo- 
+logii8 Jenensis, Christianus Dreierus, Helmstadiensis theologus, Daniel Henrici, theologus 
+Lipsiensis, Jo. Matth. Meyfartus, theologus Erfurdensis, Caspar Sagittarius, historiarum in 
+academia Jenensi professor, Andr. Senertus, linguarum orientalium in academia Vitem- 
+bergensi professor, Christianus Cheranitius, theologus Jenensis, Theodor. HaCkspanius LL. 
+OO. professor in universitate Altorfina, Fridericus et Wilhelmus Lyserus, et quot non 
+alia celebria in orbe litterario nomina? Pauci profecto ea aetate floruerunt viri, praeclaris 
+in ecclesiam evangelicam ac rempublicam litterariam meritis conspicui, de quibus Ger- 
+hardus noster illud Senecae ad Lucilium non potuerit iure usurpare: Assero te milii, 
+meum opus es*). 
+
+Dedimus hactenus brevem historiam vitae praeclarae Gerhardi nostri publicae, nunc 
+breviorem vitae privatae dabimus. Vidimus theologum praestantissimum in cathedra aca- 
+demica sacros iuvenes formantem feliciter in viros Dei. Contemplati sumus non sine 
+admiratione insignia eius in universam ecclesiam puriorem, in orbem litterarium, in aca- 
+demiam Jenensem, quin in ipsas summorum principum aulas merita, nulla unquam oblivione 
+obscuranda. Nunc videamus eximium huncce theologum in propriis aedibus thalamisque 
+euis domum quoque sibi constituentem. 
+
+Primam thori sociam anno 1608. adscivit Barbaram Neumeyeram, virginem pudi- 
+*) Seneca epist. 34. 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUR. XJII 
+
+cissimam, Jo. Georgii Neumeyeri et Elisabethae, quae Jacobum Schroederum, coneulera 
+Vinariensem, patrem habuerat, filiam. Mater vero, iam tum defuncto primo marito, iterum 
+D. Jo. Stromero nupserat , et hoc quoque mortuo a D. Jo. Maiore in matrimonium cooptata 
+est. Cum hac igitur Barbara Gerhardus noster die 29. Aprilis sponsalia et die 19. Sep- 
+tembris nuptias Vinariae celebravit, quarum solemnitatibus serenissimorum Principum Jo* 
+Casimiri et Joannis Ernesti itemque illustrissimae Principis Vinariensis et reverendissimae 
+Abbatissae Quedlinburgensis legati interfuerunt. Licet vero exoptatissimum esset hocce 
+connubium ; diuturnum tamen non fuit. Postquam enim haec Gerhardi coniux exeunte 
+anno 1610. primo eoque difficillimo partu filiolum esset enixa, sub auspicium subsequentis 
+anni rursus denatum; ipsa in morbum gravissimum implicita anno aetatis decimo septimo, 
+coniugii vero tertio nondum completo, die 30. Maii anno 1611. vitam cuin morte commutavit. 
+Gerhardus noster, moestissimus iam factus viduus, et uxori desideratissimae, et unico, quem 
+illa pepererat, filiolo Heldburgi in templo oppidano posuit monumentum, in quo ipsius 
+quoque annus et dies emortualis inscribi aliquando posset, tanquam ingentis sui desiderii 
+tesseram. 
+
+Ad altera vota non transiit nisi triennio elapso, quo Mariam Mattenbcrgiam, patris 
+Jo. Mattenbergii, medicinae doctoris et consulis Gothani, matris vero Catharinae, ex Pezol 
+diorum gente oriundae, filiam, in thorum sibi adscivit. Nuptias celebravit in arce Held- 
+burgensi anno 1614. Kalendis Martii. Ipse Joannes Casimirus cum Electoris Saxonici 
+legato sponsum in templum deduxit atque per quadriduum nuptiarum solemnitates sua 
+praesentia illustravit. Haec coniux, quam tenerrimo nec unquam interrupto dilexit amore, 
+per tres et viginti annos illi fuit sociata totidemque annos ei superstes fuit, die demum 
+30. Martii anni 1660. rebus humanis exemta. Sobolem admodum numerosam ex hocce 
+matrimonio vidit Gerhardus, ex decem tamen liberis sex tantum, quum in patriam coelestem 
+intraret, reliquit impuberes. 
+
+Filiarum altera Elisabetha anno 1643. nupsit Simoni Trandorffio, pastori CahlenBi atque 
+ephoriae Orlamundanae adiuncto; altera vero, natu minor, primum anno 1652. nacta est 
+maritum Jo. Volckium, artis salutaris doctorem et practicum Gothanum, deinceps, hoc 
+mortuo, 1658 Christian. Chemnitium, professorem et superintendentem Jenensem, tum tem- 
+poris viduum. 
+
+Ex filiis natu maximus, Jo. Ernestus Gerhardus, magnam nominis nactus est cele- 
+britatem. Anno 1621. Jenae natus cum esset, mature litterarum bonarum praeceptoribua 
+traditus est atque iam 1637. ad subsellia academica sese contulit. In litteratura orientali 
+plurimum praestitit atque tum in aliis litterarum generibus, tum in hoc scripta edidit 
+minime contemnenda. Confecto itinere litterario primum professor historiarum publicus 
+in academia Jenensi fuit constitutus, deinde vero anno 1655. arduo professoris theologi 
+muneri admotus. Tandem anno 1668. insigne sui desiderium relinquens rebus hisce humanis 
+ereptus est. In matrimonio habuit Catharinam Elisabetham, viduam Schelhammeri, medi- 
+cinae in academia Jenensi professoris, ex qua praeter duas filias totidem suscepit filioe, 
+quorum alter Jo. Fridericus tandem comiti Schwarzburgico ab aulae et consistorii consiliis 
+fuit; alter vero Jo. Ernestus profeesionem theologicam Giessensem exornavit. Uterque 
+multis meriti8 inclutus magnamque famam consecutus est. 
+
+Secundus Gerhardi nostri filius, Joannes Gerhardus, natus Jenae anno 1625 cum in 
+omni eruditionis genere iam egregie esset versatus, ita ut cum eruditissimis istius aetatis 
+viris frequens ipsi intercederet commercium litterarium, in optimo aetatis flore pracmatura 
+morte abreptus est Jenae anno 1647. 
+
+Tertius eiusdem filius, Jo. Fridericus Gerhardus, Jenae anno 1631. in lucera 
+editus, in academia patria litteris operam dedit. Anno 1664. doctoris theologi dignitatem 
+
+
+
+XIV JO. FRID. COTTAE PBAEPATIO 
+
+eidem contulit ipsius frater Jo. Ernestus, brabeutes. Diu in academia Jenensi versatus, 
+praeter alia scripta, Speculum reUgionis pontificiae edidit. Tandem Eisenbergensiuni antistes 
+evasit atque anno 1667. praepropera morte obiit. 
+
+Superest quartus Nostri filius isque natu minimus, Joannes Andreas Ger- 
+hardus, qui lucem hanc adspexerat anno 1634. Is summis in iure honoribus Jenae im- 
+petratis, 1661. et sequentibus annis varia per Galliam, Angliam, Germaniam, immo et 
+Hungariam instituit itinera atque redux factus consiliarius aulicus primum Principis An- 
+haltini, Servestae sedem habentis; deinceps vero Altenburgi aulae et regiminis consiliarius 
+constitutus est, ubi et anno 1681. die 11. Septembris mortalitatem explevit. 
+
+Multa quoque alia dc stirpe Gerhardiana dici hi$ possent commemoratione haud 
+indigna; sed instituti nostri id prohibet brevitas. 
+
+Pergimus itaque ad reliqua Gerhardi nostri fata, tam prospera, quam adversa. 
+
+Meretur sane Gerhardus fortunatis accenseri viris, si consideremus, eum non tantum 
+niimcrosam habuisse prolem, sed et facultates suas, non turpi lucro ac sordida avaritia, sed 
+ampla coniugum dote, Principum munificentia aliisque rationibus longe honestissimis, plu- 
+rimum adauxisse adeoque et comparandae bibliothecae non exquisitae duntaxat, sed et 
+numerosae omnino parem fuisse. In tanta insuper apud summos imperii principes gratia 
+fuit, ut et familiaria saepe cum eo colloquia instituerent et frequentes ad eum litteras exa- 
+rarent singularis clementiae significatione plenissimas. Quin tanta apud omnes valuit 
+auctoritate, ut, cum saepissime sententia eius rogaretur, quosnam varii generis officiis prae- 
+ficiendos esse existimaret, ista nnnquam non oraculi instar haberetur. 
+
+Verum rebus hisce secundis sese quaedam, ut in humana hac rerum conditione fieri 
+assolet, adversitates immiscuerunt. Cum multis praesertim corporis infirmitatibus, quas 
+pertinacibus suis laboribus atque molestis etiam itineribus non tam contraxcrat sibi, quam 
+auxerat, saepius conflictatus est Noster. Accessere ad haec tristissima illa belli tricennalis 
+tempora, in quibus non tantum ii, qui in castris Imperatoris militabant, sed et milites 
+Suecici eum per insidias capere in animum induxerunt. Quod ad milites caesareanos at- 
+tinet, iis vel eapropter Gerhardus in magno fuit odio, quod is crassos romanae ecclesiae 
+errores solide confutaverat. Sueci vero illi eam maxime ob rationem erant infensi, quod 
+elegiam eucharisticam pro pace Pragensi, Suecis tantopere exosa, adornaverat. Quum vero 
+vitae Gerhardi nocere haud potuerint hostes, in bona ipsius varia intulerunt mala. Ita 
+Succi anno 1636. ex praedio Gerhardiano Roslaviensi omnia pecora abegerunt, bona di- 
+ripuerunt, duo eius horrea frugibus plena ut et armentorum stabula in cineres redegerunt. 
+Supervenerunt imperatorii milites, qui irruptione in urbem Jenam facta Gerhardi pretiosam 
+8upellectilem fere omnem, e vasis aureis atque argenteis constantem, depraedati sunt. Per 
+duplex hocce damnum quinquies mille aureorum iacturam se fecisse, ipse confirmavit Ger- 
+hardus. Neque tamen ideo fractus est eius animus: ad aliquos enim amicos cum scriberet, 
+verba Hiobi sibi propria fecit, quae leguntur cap. I. vers. 21. et aliquando exporrecta fronte 
+Joanni Maiori dixit: Me vero damnum datum minime angit et soUicitum habet; largiori 
+enim iam pecunia f quam antea unquam } fortunante divino numine affiuo. 
+
+Sub hiscc vero calamitatibus publicis, quae magis Gerhardi animum, quam privatae 
+affligebant, vir hic immortalis mcmoriae, cuius insimul labores indefessi sensim sensimque 
+exhauscrant vires, ad suae vitae finem properavit. Praesagiens animus ipsi, ad Glassium 
+amicum suum scribenti, sex racnsibus antequam in morbum implicaretur , haec verba in 
+calamum dictarat: Metae videor milii proximus; quae verba quum legisset Glassius, a 
+lacrumis sibi temj)erare haud potuit. 
+
+Anno 1637. mense Maio primum febrem ardentem sibi imminere sensit, quam vero 
+celeri adhibita medicina hac vice feliciter depulit. Mense vero Augusto recursavit omne 
+
+
+
+QUA DE VITA JO. GERHARDI DISSERITUB. XV 
+
+malum atque mox ita invaluit, ut intra quinque dierum spatium, penitus confectus viribus, 
+die 17. Augusti animam piam et Christi sanguine perpurgatam efflaret. Quam fidei plenus 
+suas caritates divinae commendarit providentiae; quanta cum animi contritione peccatorum 
+suorum ediderit confessionem ; quanta animi teneritudine optimis suis collegis , Jo. Maiori 
+et Jo. Himmelio, ideo ad se arcessitis valedixerit; quam sollicite, raro admodum exemplo, 
+de sufficiendo in suum locum theologo idoneo disposuerit, id quidem omne verbis vix ex- 
+primi potest 
+
+Ut tandem de funere beati viri aliquid subiungamus, notamus paucis ; factum illud 
+esse die vigesimo Augusti, atque exanime corpus templo S. Michaelis Jenae fuisse illatum. 
+Quantum ex obitu tanti theologi dolorem ceperit cuncta academia Salana, vix opus esse 
+arbitramur, ut copiose hic edisseramus. Programma exsequiale omnia complectitur ; dum ita 
+desinit: Concurrite, concurrite cives academici! fundamina academiae concussa sunt! Adeste! 
+lugete! funebri Gerhardi capulo humeros vestros supponite! exsequias catervatim, catervatim 
+honorate ! funus maioris theologi Jena non vidit, an visura ? lugete } plangite omnes boni ! 
+
+Ceterum Gerhardus, ut eundem ex vero descripsit amicus quidam, statura erat com- 
+mendabilis; vultus habitu gravis, sed tamen'liberalis } eloquio iucundus; gestibus inaffectatus. 
+Quam exceUenti ingenio, festivo etiam inter amicos, quam acri iudicio, quam stupenda memo- 
+ria valuerit, quam concatenato labore atque industria omnia negotia tractaverit > quam accura- 
+tus inmaximis et in minimis fuerit ; de eo quidem scripta 9 res gestae, vitae eius rationes omnes 
+uberrime testantur. Quod habitum illius moralem attinet, pius fuit supremique numinis reve- 
+rens ; beneficus , liberalis , misericors , humanus , mansuetus , socialis , concors , gratus , sobrius, 
+avzdnxrjc, patiens, constans. NuUi fere theologorum obtigit, quod ipsi, ut ab obtrectationibus 
+adeo tutus esset atque ut a dissentientibus ipsis tantis laudibus efferretur. Orthodoxiae ita fuit 
+studiosus, ut nec vehementius in adversarios inveheretur , et vero, si vel verbulum scripserat, 
+quod in sinistram trahi explicationem inaudiret, lubenti atque sedato animo omitteret cumque 
+aliis phrasibus commutareU 
+
+Possemus hoc loco copiose recensere varia elogia, quae viri doctissimi iure meritoque 
+tribuerunt Gerhardo nostro, si praefationis limites id paterentur. Dabimus tamen ex 
+multis unum duntaxat alterumque. Salomon Glassius, dignus Gerhardo successor, eum 
+nominavit principem theologorum, lumen et universitatis Jenensis, et totius christiani orbis, 
+columnam fortem firmamque in domo Domini, sidus illud in regno coelorum praelustre, Iieroem 
+illum in debeUandis devincendisque tot haereticorum phalangibus animosissimum, exemplar iUud 
+evidens eminensque pietatis omnis et veri dicini cuUus, speculum iUud purum tersumque qua- 
+rumcunque virtutum viros Dei decentium; carum iUud Deo praepotenti pectus, deUcias Ulas 
+mentium Jesu addictarum*) etc. Glassio adiungimus Matthiam Hoe ab Hohenegg, 
+magni pariter nominis theologum, qui Gerhardum in suis ad ipsum epistolis non aliter ap- 
+pellare solitus est, quam archi-theologum meritissimum et dignissimum: theologorum ante- 
+signanum: lumen et columen christianae reipublicae: theologorum antecessorem : theologorum 
+phosphorum: oculum theologorum. Quin et multi alii gravissimorum in ecclesia nostra vi- 
+rorum asserere non dubitarunt , tres palmam omnibus theologis praeripuisse, scilicet Luthe- 
+rum, Chemnitium atque Gerhardum. Ex ipsis ecclesiae romanae doetoribus Jacobus . 
+Benignus Bossuetus, episcopus quondam Meldensis, eundem ex ore Lutheranorum ap- 
+pellavit le troisilme homme de la lieforme aprfo JLuther et Chemnice**), et Ludov. Ellies 
+du Pin, celeberrimus iste doctor Sorbonnicus, eidem post Melanthonem inter Luthe- 
+ranos primas detulit***). Ut alia virorum praestantissimorum in Gerhardum nostrum 
+
+
+
+*) Vid. Gla8sium, in Anniversaina b. Gerhardi memoria t p. 69 seqq. 
+
+**) Vid. eius Histoire des variations des iglises protcstantcs, tom. II. p. 455. 
+
+***) Daus la biblioth&que des auteurs ecclesiast. du 17. siecle, tom. II. 
+
+
+
+XVI JO. FRrD. COTTAE PRAEPATIO 
+
+elogia, veluti Jo. Valentini Andreae, Samuelis Benedicti Carpzovii, Augusti Buchneri, 
+Viti Ludovici a Seckendorff, itemque theologorum reformatorum, Hoornbeckii, Riveti, Jo. 
+Ludovici Fabricii, Petri Juriaei aliorumque in rerum praesentia haud memoremus. 
+
+Non defuerunt tamen, ne quid dissimulemus, homines quidam malevoli ac calumnia- 
+tores, qui in optimum virum, verae sanaeque doctrinae tenacissimum, virus suum evomere 
+eundemque collusionis cum Weigelianis et fratribus Koseae crucis insimulare inque tiaoodoSiag 
+8U8picionera adducere neutiquam dubitarunt. Quam suspicionem quamvis scripta eius 
+omnia ab ipso satis superque removerent, caussas tamen sat graves se habere credidit vir 
+innocentissimus, quam ob rem svcophantis sequens carmen lectu dignissimum opponeret: 
+
+Qui studium hoc afvo putatis gnaviter urget 
+
+Et sophies partem tractai utramque sacrae; 
+Ille Rosae crucius et Weigelianus habetur, 
+
+Et nota turpis ei scriiitur haereseos. 
+De me non verita est virosa calumnia id ipsum 
+
+Spargere et hu nugis concUiare fidem. 
+coecas hominum mentes! o pectora coecal 
+
+sine iudicio debUe iudicium! 
+Discite quaeso prius, quis vere Weigelianust 
+
+Quisve Rosae crucius t discite quaeso prius. 
+DispeUuut radii solares nubUa coeli, 
+
+Lux veri e falsis clarior emicuit. 
+
+Nec hoc silentio praetermittendum hic est, Gerhardum nostrum nonnullos nactum 
+esse adversarios, ex Romanensibus quidem Gisbertum Lappium, qui Albertum Pighium, ex 
+scriptis contra b. Lutherum editis satis notum, contra Gerhardum defendere annisus est; 
+et Philippura Caroli, qui olim Altdorfi bonas litteras docuit, sed deserta professione sua 
+ad Romanensium sacra transiit atque Triumpkum antiquae fidei luci publicae exposuit; ex 
+coetus vero reformati doctoribus Marcum Fridericum Wendelinum, theologum haud in- 
+celebrem, qui CoUegio Gerhardi Anti- WendeUano opposuit Eterctiationes tkeologicas vindices 
+pro theologia christiana, excusas Casellis a. 1652., recusas 1669. in 4. 
+
+Verum haec quidem scripta, si fortassis Wendelini exercitationes modo excitatas, quas 
+vero Christophorus Franckius, theologus quondam Kiloniensis, confutavit, excipias, adeo 
+exigui pretii sunt, ut vix aliquam mereantur attentionem. 
+
+Id magis operae pretium esse arbitramur, ut de ipsius Gerhardi nostri libris in 
+lucem publicam editis nonnulla hic dicamus. Sunt enira multiplici eruditione referti acerri- 
+moque elaborati iudicio ac proinde lectu dignissimi. Tantus vero eorum est numerus, ut 
+dicere liceat cum Augusto Buchnero : 
+
+Ipse aufem tam multa stUo qui lecta regessit, 
+ScUicet esse unus bibliotheca potest. 
+
+Recensebimus autem primo loco maiora eius opera, de reliquis eius scriptis deinceps non- 
+nulla dicturi. 
+
+Primum inter illa locum merito damus eiusdem Locis theologicis, quos Gerhardus, 
+iuvenis 27 annorum, anno 1610. Heldburgi auspicatus est, cum sacrorum ibidem antistitis 
+munere fungeretur. Continuavit vero arduum hocce opus Coburgi finemque tandem eidem 
+imposuit Jenae a. 1621. dominica Reminiscere. Absolvitur illud 9 tomis, quos anno 1625. in- 
+secuta demum est Exegesis sive uberior explicatio articulorum in tomo 1. locorum concisius 
+tractatorum. Variae huius operis habentur editiones; prima est Jenensis, forma quadri- 
+
+
+
+QUA DB VITA JO. QERHABDI DI8SERITUR. XVII 
+
+fariam partita, annis 1610. — 1625. typis exsoripta, cui hodienum suum constat pretium. Hano 
+excepit Genevensis, tribus conetans voluminibus, quae anno 1639. in fol. lucem adspexit 
+publicam. Secuta deinceps est tertia eaque auctior, cura Jo. JSmesti Gerhardi, Jo. filii, 
+Francofurti et Hamburgi 1657 fol. itidem tribus voluminibus. Huic editioni accesserunt an- 
+notationes, quas b. auctor in ora exempli sui adscripserat , editor autem textui huius edi- 
+tionis inseruit; ita tamen, ut singulae asteriscis fuerint notatae. In votis equidem vir beatus 
+habuit, ut hocce opus, quod eius quasi primum et praecipuum est, denuo perlustrare et per- 
+polire posset; sed propter alia, quibus obrutuB erat, negotia hoc ei non licuit. Omnes 
+tamen, qui a partium studio sunt alieni, facile nobiscum fatebuntur, eximium hocce esse Ger- 
+hardi opus longeque praestantissimum et quod omnibus eiusdem geneiis dnbiam reddat palmam^ 
+in quo etiam diligentia stupenda } profunda et exquisita eruditio eluceat *). 
+
+Alterum Gerhardi opus, quod priori iure meritoque ad latus ponimus, hac insignitum 
+est inscriptione : Confeeeio catholica, in qua doctrina catholica et evangelica, quarn ecclesiae 
+Auguetanae addictae pro/itentur, ex romano-catholicorum scriptorum suffragiis con/irmatar. 
+Liber primus huius operis isque generalis, duabus constans partibus, prodiit Jenae exeunte 
+anno 1633. in 4. Libri autem secundi seu spasialis pars prima anno 1634. pars secunda 
+anno 1636. et pars tertia denique seu ultima anno 1637. Deficientibus primae editionis 
+exemplaribus, libri, separatim olim editi, iunctim fuerunt recusi Francofurti et Lipaiae, a. 1679. 
+in fol. Atque haec posterior editio priore longe est praestantior, eo quod accessionibus quibus- 
+dam est adaucta atque indice peculiari instructa. Maximam sumtuum partem in novam 
+hancce editionem fecit Fridericus I. Dux Saxoniae Gothanus, isque gloriosissimus, unde 
+et eidem eiusque coniugi, Magdalenae Sibyllae, opus hocce nuncupavit Jo. Andreas 
+Gerhardus, filius Gerhardi natu minimus. Christianus Chemnitius, eximius quondam 
+academiae Jenensis theologus, omnium Gerhardinorum laborum et librorum hunc esse optimum 
+iudicavit**); quin Gerhardum ceteris suis in scriptis alios, hoc vero in opere se ipsum 
+superasse, pronuntiarunt Hieronymus Praetorius atque Jo. Henricus Feustkingius. Ut alia 
+huius generis elogia, quae in scriptis nostrorum theologorum passim occurrunt, in rerum 
+praesentia taceamus ***). Ratio disputandi, quam Gerhardus hic adoptavit, eadem est, qua 
+antiqui coetus christiani doctores, Justinus, Tertullianus , Athenagoras, Clemens Alexan- 
+drinus, Arnobius aliique olim contra gentiles usi sunt, qui ex propria illorum doctrina 
+atque hypothesibus argumenta, quibus religionis christianae veritas comprobatur, de- 
+0um8erunt. Eandem viam ante Gerhardum ingressus est ex nostris theologis Matthias 
+Flacius Illyricus in Catalogo testium veritatis, et Andreas Osiander in Papa non papa. 
+Quin ipse Gerhardus in BeUarmino orthodoxiae teste****) specimen istius methodi iam 
+dederat; cuius exemplum deinceps secuti sunt Jo. Georgius Dorscheusf), Antonius 
+
+
+
+*) Utimur hic verbis b. Buddei, theologi iudiciosissimi , quae leguntur in eiusdem Isagog. hist. 
+theol. in theol. univers. p. 393. Plura testiroonia atque elogia qui legere voluerit, adeat HuUemannum in 
+Meth. stud. theoL p. 299, Jo. Benedictum Carpzovium Theol. exeg. 2, Jo. Fechtium in disput. de 
+stndU bihlici cum systemalico coniunctione $. 14, Jo. Guilelmum Zieroldum in Einleitung ssur 
+gr&ndlichen Kirchenhistorie, p. 396, Jo. Henricum Hottingerum in Dihliothtcario, quem vocat, qnadri- 
+partUo, p. 402, Jo. Fabricium in Hist. bibliothecae part. 2. p. 175 seqq., Michaelem Lilienthalium 
+in Theologuche Bibliothek tom 1. sect. 4. art. 8. p. 406 seqq. et cumprimis Fischerum saepius iam 
+laudatum in Vita Gerhardi p. 393 seqq. 
+
+**) Vid. praefationem novae editioni Confessionis catholicae praemissam. 
+
+***) Legi ea possunt apud Fischerum in Vita Gerhardi p. 405 seqq. 
+
+****) Tribus hoc opus partibus constat, quarum prima Jenae anno 1631. ultima anno 1633. ibidem 
+lncem adspexit publicam. 
+
+t) In Thoma Aquinaie, exhibito confessore veritatis evangelicae etc. Francofurti 1656. 4. 
+
+
+
+XVIII JO. PBID. OOTTAE PBABPATIO 
+
+Reieerus*), Melchior Nicolai**), Paulus Colomeaiufl***), Samuel StrycHuBf), Jo. Chri- 
+stoph. Pfaffiuaff), theologus Tubingensis, Ernefltufl Salomon Cyprianusfff), theologue 
+Gothanus, aliique, quos nominare eupersedemue. % 
+
+Tertium opus, quo Gerhardus theologiam cumprimis exegeticam egregie illustravit, 
+eet Harmoniae evangelicae Chemni&io-Lyserianae coiiiinuaiio. Constat, Martinum Chem- 
+nitium, theologum incomparabilem atque ecclesiae Brunsvicensis quondam superinteuden- 
+tem, conscripsisse Harmoniam evangelicam, sed morte praeventum vix dimidiam eius 
+partem absolvisse. Hinc Polycarpo Lysero, qui Chemnitio in munere sacro successit, nata 
+eet occasio, opus hocce eximium editis annis 1603. et 1608. aliquot adhuc libris ampli- 
+ficandi. Neque tamen laborem hunc ad finem perducere integrum viro optimo per fata 
+licuit. Reservatum id erat Gerhardo nostro, qui iam anno 1617. Commentarios in harmoniam 
+historiae evangelicae de passione, crucifiadone, morte et sepullura Christi etc. itemque in harmoniam 
+historiae evangeUcae de resurrectione et ascensione Christi salvatoris nostri etc. Jenae luci publi- 
+cae exposuit. Licet vero bini isti libri eadem methodo, quae in Harmonia Chemnitio-Lyseriana 
+deprehenditur , essent concinnati summoque iure nomen continuationis huiua harmoniae 
+mererentur, Gerhardus tamen, qua erat modestia, titulum hunc adhibere noluit, ingenue 
+prof essus , se neque ea ingenii praestantia, neque ea eruditionie copia instructum esse , ut 
+tantorum virorum labores plane eximios eadem dexteritate eodemque filo ac stilo continuare 
+possit*f). Tandem vero multorum magnorumque theologorum auctoritas commovit Ger- 
+hardum nostrum ad arduum hocce opus aggrediendum. • Finitis itaque locorum theologi- 
+corum tomis, anno 1624. manum operi admovere coepit idque intra triennii circiter epatium 
+absolvit feliciter. Constat verohaecGerhardi continuatio, qua harmoniae evangelicae colophonem 
+imposuit, tribus partibus, quarum prima anno 1626. secunda et tertia vero 1627. lucem 
+adspexit publicam. Atque hac ratione triumvirorum praestantissimorum labores in historiam 
+evangelicam insumti primum seorsim prodierunt, donec tandem opus integrum et Genevae 
+anno 1628. et Koterodami anno 1646. fol. excuderetur. Hasce vero editiones insecuta dein- 
+ceps est editio Hamburgensis, quae anno 1652. prodiit atque prioribus editionibus ceu plenior 
+et accuratior praeferenda est. Becentissima denique editio ea est, quae Hamburgi anno 
+1704. fol. in tres distincta tomos necessariisque instructa indicibus typis fuit exscripta. 
+Praeclare ut de integro opere, ita cumprimis de continuatione Gerhardi sensiese doctissimos 
+magnaeque auctoritatis viros, ex elogiis, quae partim in novissimis operis huius editionibus, 
+partim vero in Vita Gerhardi a Fischero concinnata leguntur, patet luoulenter **f ). Et 
+
+
+
+*) 18 causBam Dorschei contra Thom. Leonhardi, scriptorem pontificium, strenue egit in Vindiciis 
+cvangclico-thomisticis etc. Ulm. 1667. 4. 
+
+**) In Lutheranismo ante Lutherum, Francofurti 1658. 4. 
+
+***) Huc pertinet eius Kome protestante, ou temoignages de plusieurs catholiques Romain* en 
+faveur de la criance et de la pratique des protestants, Londin. 1635. 8. Insertus postea fuit hicce liber 
+eius Operibus a Fabricio Hamburgi 1709. editis, p. 731. 
+
+f) In Praesidio religionis evangelicae ex iure canonico, post mortem eius Francofurti 1722. edito. 
+
+tt) Is dudum ante Stryckium Dogmata protestanlium ex iure canonico et concUiis deducta, 
+Tubingae 1712. 4. edidit, recusa ibidem 1722. 4. cum praefatione Christophori Matthiae Piaffii, ubi et de 
+auctoribus disserit, qui testes veritatis in ecclesia romana data opera recensuerunt. 
+
+f|f) Pertinet huc praeter alia eius scripta cumprimis illud, quod primum Hilariis evangelicis 
+adiunxit, brevi post autem seorsim edidit, hac insignitum inscriptione: Ueberzeugende Belehrung vom Ur- 
+sprung undWachsthum dcs Papstthums etc. Gothae 1719. Lipsiae 1720. 1726. Prodiit quoque Franco- 
+furti cum accessionibus quibusdam 1736. 8. et belgice Hag. Comit. 1731. 8. 
+
+*t) Vid. Gerhardi Dedicationem commentario in hist, passionis praemissam, sub finem. 
+
+**t) Testimoniis a Fischero adductis adiungimus unicum idque Friderici Adolphi Lampii , theologi 
+reformati longe doctissimi, qui in Commentario in Joannem tom. 1. p. 264. opus Gerhardianum ita 
+congestum esse scribit, ut sigillatim in Joannis evangelium a cap. 11. ad finem usque commentarium 
+luculentum, litteralem et theologicum doctrinaque, varia refertum exhibeat. Eousque, ut eiv* commen- 
+
+
+
+QUA DE VITA JO. GERHAKDI DIS8ERITUR. XIX 
+
+eane si componamus symbolas, quas triumviri isti prorsus egregii, Chemnitius, Lyserus et 
+Gerhardus, ad opus hocce, quod vere aureum est, contulerunt, facile observabimus, Chem- 
+nitium in eo laborasse multum, Lyserum plus, Gerhardum plurimum, prout ex vero iudi- 
+cavit Jaoobus Fridericus Reimmannus*), vir doctissimus. 
+
+Recensitis maioribus Gerhardi nostri operibus de reliquis eius scriptis, iisque 
+minoribus, quibus varias eruditionis theologicae partes illustravit, pauca dicemus. Ut vero 
+ab iis, quae ad theologiam exegeticam spectant, dicendi capiamus initium, notamus paucis, 
+Gerhardum praeter Harmoniam evangelicam, modo nobis laudatam, complura alia Bcripsisse, 
+quae huic studio plurimum inserviant. Pertinet huc eiusdem Tractatus de legitima scripturae 
+sacrae interpretatione, qui seorsim primum Jenae a. 1610. 4. prodiit, mox vero ab eo tomo primo 
+locorum theologicorum totidem verbis insertus est. Cumprimis vero huc spectant eiusdem 
+commentarii in varios sacrae scripturae libros post obitum b. auctoris demum editi. Inter 
+hos principem locum tenet eius Commentarius super Genesin, in quo textus declaratur, 
+quaestiones dubiae solvuntur, observationes eruuntur et loca in speciem pugnantia conciliantur. 
+Est quidem hic foetus posthumus, ab ipso tamen b. auctore ad finem productus prae- 
+stantissimisque commentariis iure meritoque annumerandus, editus Jenae a. 1637. et 1654. 4. 
+Nec contemnendus est eiusdem Commentarius super Deuteronomium, quem b. auctoris filius 
+Jo. Ernestus Jenae a. 1657. 4. luci publicae exposuit. Licet enim Gerhardus noster morte 
+prohibitus eundem ad finem perdueere haud potuerit, sed in commate 8. capitis 27. sub- 
+stiterit, luculentus tamen ille est atque eruditus utilissimisque refertus observationibus 
+Prodierunt quoque Gerhardi noetri Annotationes posthumae in psalmos quinque priores 
+itemque tn prophetas Amos et Jonam , Jenae 1663 4. nec non eodem anno eiusdem An- 
+notationes posthumae in evangelium Matthaei, quas Jo. Ernestus Gerhardus analectis adauxit 
+Fuerunt tamen viri quidam docti, qui hasce annotationes b. auctoris famae haud respon- 
+dere iudicarunt. Exstant porro eiusdem Aphorismi ex evangelista Joanne seu coUegium 
+aphoristicum Joanneum, Jenae 1631 et 1633 4. nec non Annotationes posthumae in acta 
+apostolorum, auctae ancdectis Jo. Ernesti Gerhardi, Jenae 1669 et 1674, quas deinceps 
+recudi curavit Jo. Fechtius, theologus Rostochiensis, qui et Dan. Arcularii et Jo. Canuti 
+Lenaei in eadem Apostolorum acta observationes adiecit atque Hamburgi evulgavit 
+anno 1713. 4. Ipse tamen laudatissimus Fechtius in praefatione, quam huic libro praemisit, 
+haud potuit, nondum divitias in actorum libro repositas, sufficienti indagine diffiteri Jac 
+erutas esse et oculis expositas. Prodierunt porro Gerhardi nostri Annotationes posthumae 
+vn epistolam ad Homanos, cum analectis Jo. Ern. Gerhardi, Jenae 1666 et 1676 4. item- 
+que Annotationes posthumae in epistolam ad Colossenses, pariter cum Jo. Erneeti analectis, 
+Jenae 1660. 4. nec non Annotationes ad utramque Paidi ad Timotheum epistolam, quas 
+itidem Jo. Ernestus Gerhardus in publicum emisit , licet in epistola dedicatoria ingenue 
+fas8U8 sit, foetum hunc adhuc imperfectum esse. Magis sese commendat Commentarius in 
+Ebraeos , Jenae 1641 et 1661 4. excusus, qui satis plene a b. auctore fuit elaboratus. 
+Cumprimi8 vero Commentarius super priorem ac posteriorem Petri epistolam summo studio 
+atque diligentia a b. viro fuit concinnatus ceterisque eius scriptis exegeticis posthumis 
+palmam praeripit. Prodiit primum opera filii, Jo. Ern. Gerhardi, Jenae 1641 4. deinde 
+ibidem 1660 ac tandem Hamburgi 1692 et 1709 cum praefatione Jo. Frid. Mayeri. Nec 
+praetermittendae hic suntGerhardi noetnAnnotationesposthumae in epistolamJudae, ut et An- 
+notationes in apocalypsin Joannis , quas itidem filius Jo. Ernestus Gerhardus vulgavit. Adiun- 
+gimus vel tandem Glossam interlinearem Geneseos, prophetiae Danielis et apocalypseos Joannis, 
+
+
+
+tarii plerieque aliis, qui in hanc evangelicae historiae partem scripserunt, utUitate aeque ac rerum copia 
+anteponi mereantur. 
+
+*) In Catalogo bibliothecae theologicae p. 286. 
+
+
+
+XX JO. PBID. COTTAE PEAEFATIO 
+
+insertam eximio operi biblioo, quod Erneatmam itemque Vinariense alias appellari solet 
+atque anno 1640. primum lucem adspexit publicam, deinoeps vero plus simplioi vice fuit fe- 
+cusum*). Atquehaecsunt monumentaillaexegetica, quibuBmemoriamsuamad posteros propa- 
+gavit Gerhardus. Licet vero illa hodie adhuc eruditis sint in pretio suaque se commendent 
+utilitate, negandum tamen non e&t, posteriores ipsius in hac sacrae eruditi nis parte labores, 
+quoad diligentiam , iudicium, perfectionem , anteriores non exiguo intervallo post se relinquere, 
+nonnullos etiam affectos tantum esse et forte in privatos usus tumultuarie chartae Ulitos, quos 9 
+si vixisset, ut sub ipsius nomine publici iuris fierent^ nunquam juisset permissurus, prout recte 
+iudicavit Jo. Fechtius**), magni nominis theologus. 
+
+Iam et de iis Gerhardi libris, qui theologiam cumprimis dogmaticam seu theticam 
+tractant, aliquid dicendum nobis est. Praeter lacos eius theologicos, de quibus supra oopiose 
+disseruimus, conscripsit quoque Gerhardus noster Disputationes isagogicas % m quibus ea, quae 
+in tomi&t primo atque eius exegesi, et secundo locorum theologicorum uberius sunt exposita, m 
+compendium rediguntur, quae vero praetermissa, complentur. Prodierunt hae disputationes 
+Jenae anno 1634. 4. atque ibidem denuo editae sunt anno 1645. et 1673. 4. In censum 
+etiam hic veniunt eiusdem Aphorismi sucdneti et selecti, in 23 capitibus totius theologiae 
+nucleum continentes 9 Jenae 1611 8. editi, atque ibidem, ut et Wittebergae subinde recusi, 
+qui disputationes illas theologicas, quas b. auctor in gymnasio Coburgensi seorsim olim 
+habuit***), complectuntur. Edidit porro vir laudatissimus librum sermone gennanico exi^- 
+ratum, cui index: AusJUhrUche schriftmdssige Erklarwng der beyden Artikel von der heiligen 
+Taufe und von dem heiligen Abendmal etc. Exiit ille in lucem Jenae 1610 4 et rursus Stutgardiae 
+1662 4 (et denique Berolini 1868 4) atque inter scripta argumento huic illustrando inservientia 
+principem locum tuetur. Talem vero in eo concinnando servavit ordinem, ut puriorem de baptismo 
+et s. coena doctrinam e solis sacrae scripturae libris haustam proposuerit eaque codicis 
+sacri loca, quae eidem adversari videri poterant, dilucide explicaverit, nulla diseentientium 
+facta mentione. Exhibet proinde hocce scriptum specimen quoddam istius libri theologici, 
+cuius elaborationem ipsi Heldburgi adhuc versanti demandaverat serenissima Saxoniae 
+Princeps Christinaf). Huic libro alium adiungimus eundemque catecheticum , hao in- 
+signitum inscriptione: Frommer Hertzen geisUiches Kleinod, d.i. Vier unterschiedene Trac- 
+taetlein, deren das erste begreift eine JErklaerung des Catechixmi durch auserlesene Spruche: 
+das andere geistliche Gespraeche Gottes und einer glaeubigen Seele: das dritte Trostspruche 
+und Trostgrunde in aUerhand Noth: das vierdte die Utaney erklaeret. Scriptus est hicce 
+libellus plane egregius iussu Priacipis Vinariensis Guilelmi, qui et eundem suis sumtibus 
+typis exscribendum curavit et Gerhardo nostro donum 35 ducatorum, honorarii loco, gratio- 
+aissime contulitff). Prodiit primum Luneburgi anno 1634. ao deinoeps annis 1638. 1648. 
+1650. et 1715. 12. fuit recusus. 
+
+
+
+*) Haec biblia, quae inter glossata praecipuum. tenent locum, vocari alias solent Ernestina, eo 
+^quod auspfciis summi principis, Ernesti Pii, Ducis Saxoniae, in lucem prodierunt Vitam optimi huius 
+principiB egregie descriptit Elias Martinus Ejringius, editam Upsiae anno 1704. 8. Vinariensia autem 
+•dicuntur ab oppido et sede Principnm, qui Ernesto prozhna cognatione erant coniuncti. Auctores, 
+qui hunc vel illum sacrae scripturae librum in bibliis hisce Vinarienaibus illustrarunt, recenset lau- 
+datiflBimus Eyringius loc. dtat. cap. 16. Praecipuae vero in toto hocce opere recognoscendo atque 
+corrigendo Gerhardi nostri fuerunt partes, cui laborum socii atque adiutores dati sunt Joannes Msior, 
+Jo. Himmelius et Jo. Michael Dilherrus. Conferenda, quae hac de* re diligenter disserit Fischerus, saepius 
+am nobis landatus, in Vita Gerhardi p. 434 seqq. 
+
+**) Vid. eius praefationem, quam commentariis Gerhardi, Arcularii atque Lenaei super Acta 
+apostolica praemisit. 
+
+***) Vid. quae supra pag. VIL banc in rem diximus. 
+
+t) Dizimus hac de re supra pag. VII. 
+
+tt) Vid. Fischerum loco excitato p. 400. '« 
+
+
+
+QUA DE VITA JO. GERHARDI DIB8ERITUR. XXI 
+
+Pergimue ad scripta Gerhardi polemica, inter quae Confessio eius catholica, supra 
+nobis laudata, primum praecipuumque locum tenet. Eximio huic operi adiungi merentur 
+disputationes eius polemicae, quas separatim primum ventilatas in certa postea volumina 
+congessit atque sub variis titulis in lucem publicam emisit. Pertinet huc eiusdem Bellar- 
+minus orthodoxiae testis, cuius aupra iam feciraus mentionero. Pertinent huo porro eiusdem 
+Disputationes synopticae, *n quibus dogmata papaUa , iuxta seriem a Jiob. Bellarmino obser- 
+vatam, succincte ex^enduntur, Jenae 1620 8. Quin et huc commode refertur Phosphori con- 
+sideratio, h. e tre<fecim disputationes theologicae, libello pontificio sub titulo Phosphori ad claram 
+divinae veritatis lucem perducentis non ita prikm vernacula Ungua edito oppositae*), Jenae 
+1629 8. Ad controversias vero, quae nobis cum reformatae ecclesiae doctoribus intercedunt, 
+8pectat Disputationum theologicarum, in quibus dogmata Calvinianorum iuxta seriem Marci 
+Friderici Wendelini expenduntur, zeooaQadiytag etc. Jenae 1638 4. Quae quidem collectio 
+quatuordecim dissertationes non ab ipeo Gerhardo, ad eius tamen ductum a iuvenibus, qui 
+respondentium munere functi sunt, conscriptas complectitur**). Agmen scriptorum polemi- 
+corum tandem claudat Tractatus theologicus, in quo praecipua chiliasmi fundamenta solide 
+destruuntur pariterque de Gog et Magog, item de universali Judaeorum conversione 
+uberius disseritur. Oppositum est hocce scriptum Henrico Gebhardo, cancellario tum 
+temporis Rutheno-Gerano , qui varios libellos chiliasticos ediderat, ac post obitum demum 
+auctoris ab eiusdem filio, Jo. Ernesto Gerhardo, luci publicae fuit expositum Jenae 
+anno 1647. 4. 
+
+Ordo nos iam deducit ad ea Gerhardi scripta, quae ad excitandam alendamque 
+pietatem sunt comparata. Ad hancce classem pertinent eiusdem Meditationes sacrae f ad 
+veram pietafem eicitandam et inferioris kominis profectum promovendum accommodatae. 
+Huncce exiguae mohs libellum, omnium scriptorum theologicorum primum, evulgavit Ger- 
+liardus Jenae anno 1606. Quam egregie eiusdem lectio ad veram pietatem vitaeque 
+sanctitatem lectores non tantum informet, sed et veluti trahat, experti sunt omnes, qui 
+eundem debita cum attentione perlegerunt. Unde et omnes omnino viri pie docti eundem 
+lectu dignissimum iudicarunt, prout ex testimoniis a Fischero adductis luculenterpatet***). 
+Quin et saepissime typis exscriptae sunt hae meditationes inque varias Europae linguas, 
+germanicam cumprimis, gallicam, anglicanam, polonicam, euecicam, belgicam aliasque trans- 
+lataef). Nec praetermittendum hic est Exercitium pietatis qnotidianum quadripartitum } 
+peccatorum confessiones , gratiarum actiones, precationes et observationes complectens, quod 
+Coburgi 1612 latino et germanico sermone primum prodiit saepiusque deinceps fuit recusum. 
+Adiungimus eidem aliud, cuius index est: Schola pietatis , das ist, christliche und heilsame 
+Unterrichtung , was fur Ursachen einen jeden waliren Christen zur GottseUgkeit bewegen 
+sollen etc. Scopus b. auctoris in hocce libro fuit, resistere grassanti hominum securitati 
+atque impietati falsaeque de fide operibus vacua opinioni, nec non abusui evangelii, seque 
+ipsum atque aJios, studiosam cumprimis iuventutem, ad indefessum pietatis studium excitare. 
+Totum opus quinque absolvitur libris. qui singuli annis 1622. et 1623. separatim Jenae lucem 
+adspexerunt publicam, in 12. Deinde vero coniunctim uno volumine comprehensi evulgati 
+sunt iteratis vicibus, partim Jenae, partim vero Norimbergae. Nec defuerunt ex nostris 
+theologis, qui praeclare de hocce scripto senserunt, ex quibus vel solum b. Spenerumff) 
+hic commemorasse sufficiat. Praetermittimus Gerhardi nostri Hodegum evangelicum ad scholam 
+
+
+
+•) Vid. de hocce libro eundem Fischerum loco citato p. 409 seqq. et p. 477 seqq. 
+**) Hisce dissertationibas opposuit Wendelinus ExercUationes theologicas vindices etc. ut supra 
+p. XVI. obeervavimus. 
+
+***) Vid. eius Vitam Oerhardi p. 443 seqq. 
+
+f) Vid. Fischerum loco citato p. 444 seqq. 
+
+tt) Vid. Consilia eius theologica latina p. 322. 
+
+
+
+XXH JO. FRID. COTTAE E$A$FATIO . ; 
+
+pietatis, iussu serenissimi Saxoniae Ducis Wilheljni concinnatum , eiusdemque scripta 
+homiletica, diligenter enumerata a Fischero*) saepius iam nobis laudato. Ex iis enim, 
+quae modo diximus, satis intelligitur, Gerhardum cum systematica, in qua nemini aecundus 
+erat, theologiam, quam vocant, asceticam serio coniunxisse. 
+
+Ex reliquis Gerhardi scriptis duos duntaxat hic commemorabimus Kbellos, quorum 
+alter rationem atque ordinem addiscendae theologiae praescribit, alter vero scriptorum 
+ecclesiasticorum notitiae comparandae inservit. 
+
+Prior libellus ex publicis eius praelectionibus in academia Jenensi anno 1617. habitis 
+enatus est titulumque Methodi studii theohgici gerit. Prodiit primum Jenae a. 1620. 8. atque 
+recusus fuit anno 1622. itemque 1654. Tribus hicce liber constat partibus; quarum prima 
+requisita studii theologici generalia edisserit ; altera nooTccti&dav studio theologico praemitten- 
+dam exponit; tertia denique ipsum istius studii cursum dirigit, quem ad quinquennium 
+revocat. Postremae , quam modo indicavimus, editioni praefixit Jo. Ernestus Gerhardus, 
+filius, praefationem, in qua ostenditur, quinam b. parentis sui libri singulis spatii academici 
+annis a doctrinae sanctioris cultoribus sint legendi. Multis theologorum nostrorum plurimum sese 
+approbavit hicce libellus, ex quibus viros doctissimos Matthiam Hoe ab Hohenegg**), 
+Abrahamum Calovium***), Jo. Franciscum Buddeum f) atque Jo. Georgium Walchiumff) 
+hic nominasse sufficiat. Et sane doctrina, prudentia, perspicuitate atque ordine sese plurimum 
+commendat haec methodus a Gerhardo praescripta multaque suppeditat consilia theolo- 
+giae cultoribus oppido salutaria, licet talem rerum apparatum, qui in recentioribus huius 
+generis scriptis deprebenditur, haud praeferat eosque auctores, ex quibus proficere licet, 
+subinde commendet, qui nostra hac aetate, praestantioribus scriptoribus abundante, vix amplius 
+in censum veniunt. 
+
+Alter Gerhardi Hbellus, qui hic commemorari meretur, ad accuratam patrum scripto- 
+rumque ab iis confectorum notitiam comparandam viam pandit hacque insignitus est inscriptione : 
+Patrologiay sive de primitivae ecclesiae christianae doctorum vita ac lucubrationibus opusculum 
+posthumum. Accesserunt de scholasticis ac historiae ecclesiasticae scriptoribus y tum atiis quoque 
+recentioribus nonnullis iudicia varia etc. Hocce Gerhardi nostri opusculum cura filii eius Jo. 
+Erneeti Gerhardi anno 1653. primum prodiit in 8. deinceps aliquoties recusum. Ordo, quem 
+b. auctor in eo servavit, ita est comparatus, ut in eo nihil iure desiderari queat. Consistit 
+nimirum in eo, ut cuiusvis ecclesiae doctoris vitam, scripta laudesque tradat et maculas. 
+Imperfectam tamen esse hancce tractationem inque privatos usus, collectaneorum ritu, a b. 
+viro ex Bellarmino, Riveto et Coco adornatam, neutiquam vero eum in finem, ut 
+aliquando luci publicae exponeretur, dudum iam monuerunt viri eruditi. Ipse quoque editor 
+huius opusculi, Jo. Ernestus Gerhardus, in praefatione profitetur, se amicorum persuasione et 
+metu , ne ab aliquo alio fide non bona in lucem projerretur , illud prelo tradidisse. Quae 
+si rite expendantur, facile patebit, Jo. Andream Bosium, virum doctissimum, recte mo- 
+nuisse, non satis caussae habuisse Labbeum, cur toties Gerhardum plagii incusartt tamyue 
+acerbo sale, quoties illius meminit, optimum virum perfricaretfff). Profecto longe alia facie 
+in lucem publicam prodiisset hicce libellus, si viro beato ultimam huic labori imponere 
+manum licuisset. Auctiorem quidem atque emendatiorem hunc librum altera editione 
+
+
+
+*) loco excitato p. 456 seqq. 
+
+**) In Litteris ad Gerhardum datis apud Fischerum p. 384. 
+
+***) In Isagoa. theol. libr. 2. p. 10. 
+
+t) In Isagog. ad theoL univers. p. 7. 
+
+tt) In Biblioth. theol. select. tom. 1 p. 5. 
+
+ttt) Vid. Iandatis8imi Bosii Introductionem in notitiam scriptorum ecclesiasticorum cap. 3. §. 32. 
+p. 90. edit. ceL Walchu. Add. Jacobi Friderici Reimmanni CcUalogum bibliothecae theologicae systema- 
+tico-criticum p. 124. 
+
+
+
+QUA DE VITA JO. GERHABDI DISSEfilTUR. XXIII 
+
+daturum ae filiue promieerat, obserrante Fischero*), sed morte praematura impeditus conata 
+exsequi haud potuit. Supplere quoque huncce Gerhardi laborem voluit Jo. Gottfridus 
+Olearius in Abaco patrotogico y Jenae 1673 typis exscripto. Quiim Vero et hie libef 
+magna adhuo laboraret imperfeotione, novam eius editionem eandemque multis aocessionibus 
+adauctam adomavit auctoris filius, Jo. Gottlieb Olearius , antistes Arnetadiensis, quae sub 
+titulo: BibUotheca scriptorum ecclesiasticorum , Jenae 1711 4. cum praefatione Jo. Francisci 
+Buddei, lucem adspexit publicam. 
+
+Scriptis Gerhardi accensendae quoque sunt eiusdem Disputationes Uieologicae } diversis 
+temporibus editae. Sunt ex iis, quas separatim primum excusas in certa deinceps volumina 
+congessit. Sunt vero aliae, quae hodienum seorsim prostant certisque disputationum volumi- 
+nibus nunquam fuerunt insertae. Quae ad priorem classem pertinent, sunt sequentee: 
+/) JJecas ctisputationum tkeologicarum, in quibus gloriaDei per corruptelas pontificias, calvinianas 
+et photinianas labefactari ostenditur. Jenae 1618 4. II) Hexadecas disputationum theologi- 
+carum, in quibus studium verae et sincerae pietatis per ponti/lcias, calvinianas et photinianas 
+doctrinae coelestis corruptelas labefactari ostenditur. Jenae 1622 4. III) Disputationum 
+theologicarum a Jo. Gerhardo in academia Jenensi conxcriptarum et pubtice habitarum, pars 1 
+et II. Jenae 1625 8. IV) Disputationes svnopticae 9 supra p. XXI iam recensitae. V) Elnitg 
+disputationum theologicarum, in quibus dogmata papalia iuxta seriem Bellarmini £niTOiuifi.C)Q 
+expenduntur. Jenae 1629 4. VI) Diaputationum theologicarum in academia Jenensi conscrip- 
+tarum et publice habitarum partes tres 9 quarum duae priores antehac seorsim lucem adspexere } 
+tertia vero iam nunc demum accessit. Jenae 1655 4. Duae priores partes eas complectuntur 
+dissertationes, quas vir beatus ipse, dum adhuc in vivis esset, collegit atque evulgavit, 
+nosque supra numero III indicavimus ; tertia vero continet viginti disputationes Bellar- 
+mino oppositas numero V a nobis commemoratas. VII) Tredecim disputationes libello 
+pontif. sub tit. Phosphori edito oppositae } quarum supra pag. XXI iam fecimus mentionem. 
+VIII) BeUarminus oQ&odo&ag testis^ supra pag. X VII. a nobis laudatus. IX) Disputationes 
+isagogicae et X) Disputationes Anti- Wendelianae, quas itidem supra iam recensuimus. Reli- 
+quarum dissertationum separatim etiamnuui exstantium syllabum dedit Fischerus **) , nec 
+instituti nostri brevitas permittit, ut eundem cum lectoribus nostris hic communicemus. 
+
+Praetermittimus quoque orationes a Gerhardo nostro habitas typisque exscriptas, 
+itemque praefationes, quibus aliorum libros ornavit, codicesque manu ipsius scriptos, qui in 
+bibliotheca Gothana asservantur, de quibus omnibus copiose disseruit Fischerus***). 
+Praetermittimus denique dissertationes eius phUosophicas , ex quibus nonnullas supra iam 
+laudavimust). Hoc tantum paucis hic notamus, Gerhardum nostrum in peculiari tractatu 
+de fraudibus pseudo-chymicorum egisseff) magnamque eiusdem manibus iniuriam intulisse 
+Arnoldum^ qui ex libro quodam perperam Gerhardo nostro adscripto comprobare annisus 
+est, eundem partibus Rosae crucianorum fuisse addictum sibique revera persuasisse, lapidem 
+philosophorum non esse fictam et commentitiam fabulamfff). 
+
+
+
+*) ln Vita Oerhardi p. 473. 
+
+**) In VUa Oerhardi p. 481. 
+
+***) loco citato p. 483 seqq. 
+
+t) Vid. rapra p. VI. seqq. Add. Fischerum loco excitato p. 380 seqq. 
+
+tt) TeBtatur Loc ipsemet Gerhardus noBter tom. 6. locorum theologicorum loco de magistratu §. 428. 
+
+ttt) Vid. Godofredi Arnoldi Unpartheyische Kirchen- und Ketzer-Historie^ tom. 2. libr. 17. 
+cap. 18. §. 23. p. 263 edit in fol. quae Scaphusiae 1741 lucem adepexit publicam. Provocat ibidem 
+Arnoldus inter alia ad Exercitationes Gerhardi in Gebri, chymici Arabici, libros summae perfectionis, 
+in quibuB de metallis eorumque mutatione ac perfectione, de lapide quoque philosophorum agatur, item- 
+que analysin eius super Lullii partem practicam, qui libri Tubingae coniunctim prodierint. Verum 
+turpiter hic errat Arnoldus aliumque cognominem cum b. Gerhardo Jenensi confundit , quem ab eo 
+accurate distinguenduin esee, condocet Jo. Mollerus in Homonymoscopia cap. 7. §. 47. p. 677. Nimi- 
+
+
+
+XXIV JO. FBID. COTTAE PBAEFATIO QUA D£ VTTA JO. O^RHARDI DISSEMTUR. 
+
+Ceterum librorum, quos Gerhardus Doster conscripsit, multitudo non obstitit, quo- 
+minus is frequens oum suminis suae aetatis doctissimisque viris institueret litterarum com- 
+mercium. Insignem profecto virorum eruditorum, cum quibus Noster per litteras col- 
+locutus est, catalogum exhibet Fischerus*), quem saepius iam laudavimus. Quin amplius 
+decies mille epistolas ad viros principes doctosque exarasse beatum parentem suum, testis 
+est eiusdem filius, Jo. Ernestus Gerhardus**). 
+
+Atque haec sunt praecipua momenta ad vitam et fata et scripta theologi celeberrimi, 
+Joannis Gerhardi, spectantia, ez optimis documentis decerpta, quae praefaminis loco hic 
+indicare voluimus. 
+
+
+
+rum is, qui exercitatione» in Gebrum modo allegatas edidit, fuit Jo. Gerhardus, Stuttgardianus, artis 
+salutaris doctor eiusdeinque in academia Tubingensi professor, atque archiater Wurtembergicus, anno 
+1657. fatis functua. Scripta eius chymica recensuit Petr. Borellus in Bibliotheca chemica p. 98. 
+Martinus Lipenius in Bibliotheca medica /. 249 atque Fischerus in Vita Oerhardi p. 880. Conferri quo* 
+que meretur Programma ejus f**nebre Tubingae 1658 editum. 
+
+•) In Vita Oerhardi p. 498-501. 
+
+**) In Epistola dedicatoria commentoru parentis euper Genesin. Nonnullas Gerhardi nostri episto- 
+las eiusdem vitae p. 502 eeqq. subiunxit Fiseherus. 
+
+
+

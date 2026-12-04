@@ -1,0 +1,12 @@
+source_file: chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt
+assignments:
+- row_id: chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884--chemnitz-examen-concilii-tridentini-german-abridged-1884
+  work: Chemnitz, Examen Concilii Tridentini, German (abridged, 1884)
+  author: chemnitz-martin
+  locus: whole file
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: tradition
+  confidence: needs-ruling
+  note: An abridged German translation of the Examen (1884). Held for S-03.
+  language: deu

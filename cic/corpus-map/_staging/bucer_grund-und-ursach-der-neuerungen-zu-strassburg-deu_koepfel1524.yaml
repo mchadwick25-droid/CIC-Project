@@ -1,0 +1,13 @@
+source_file: bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524.txt
+assignments:
+- row_id: bucer_grund-und-ursach-der-neuerungen-zu-strassburg-deu_koepfel1524--bucer-grund-und-ursach-1524
+  work: Bucer, Grund und Ursach (1524)
+  author: bucer
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: Bucer's account of the reform of worship at Strasbourg (1524), in German. Primary original-language
+    voice, OCR fair. Held for S-67.
+  language: deu

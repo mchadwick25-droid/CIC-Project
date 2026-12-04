@@ -1,0 +1,13 @@
+source_file: olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt
+assignments:
+- row_id: olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575--olevian-german-pamphlet-on-the-lord-s-supper-1575
+  work: Olevian, German pamphlet on the Lord's Supper (1575)
+  author: olevian
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: A German pamphlet by the co-author of the Heidelberg Catechism. Second witness; the Fraktur OCR
+    is poor. Held for S-32.
+  language: deu

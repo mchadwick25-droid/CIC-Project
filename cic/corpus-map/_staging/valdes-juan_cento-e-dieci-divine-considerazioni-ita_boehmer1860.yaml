@@ -1,0 +1,13 @@
+source_file: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860.txt
+assignments:
+- row_id: valdes-juan_cento-e-dieci-divine-considerazioni-ita_boehmer1860--valdes-le-cento-e-dieci-divine-considerazioni-italian
+  work: Valdés, Le cento e dieci divine considerazioni (Italian)
+  author: valdes-juan
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Valdés's 110 Considerations in the Italian in which they first circulated (printed Basel, 1550).
+    Primary original-language voice, OCR good. Held for S-52.
+  language: ita

@@ -78,6 +78,17 @@ works:
     his son added. Printed by Cooley and by W. B. Haynes; the texts were not compared with
     the first printings.'
   source_file: cooley_sketches-of-the-life-and-character-of-lemuel-haynes_1837.txt
+- row_id: hening_statutes-at-large-of-virginia-v2_1823--act-1667-baptism-of-slaves-black-church
+  work: 'Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September
+    1667 declaring that baptism of slaves does not exempt them from bondage'
+  author: hening
+  locus: Act III of September 1667, file lines 18201-18224
+  role: antecedent
+  confidence: needs-ruling
+  note: The owners' law of 1667 on baptism and bondage; the enslaved appear in it only as
+    its subject, not as speakers. S-54 is not yet on the tree; whether it stands as an antecedent
+    of this entry is the tree's question. OCR fair.
+  source_file: hening_statutes-at-large-of-virginia-v2_1823.txt
 - row_id: humphreys_historical-account-of-the-spg_1730--an-historical-account-of-the-s-p-g-1730-the-chapters-on-the
   work: An Historical Account of the S.P.G. (1730), the chapters on the instruction of Negroes
     and the Codrington bequest

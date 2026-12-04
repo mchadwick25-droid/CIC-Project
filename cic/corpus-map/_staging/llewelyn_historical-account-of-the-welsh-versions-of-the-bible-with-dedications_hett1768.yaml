@@ -1,0 +1,12 @@
+source_file: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt
+assignments:
+- row_id: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768--william-morgan-latin-dedication-of-the-welsh-bible-to
+  work: William Morgan, Latin dedication of the Welsh Bible to Elizabeth (1588), in Llewelyn's appendix
+  author: llewelyn
+  locus: file lines 3276-3552
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: William Morgan's own Latin dedication of the 1588 Welsh Bible, in a clean print of 1768 (the Library's
+    1588 Bible is poor OCR). Primary voice, OCR good. Held for S-44.
