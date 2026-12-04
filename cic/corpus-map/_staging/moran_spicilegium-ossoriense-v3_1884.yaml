@@ -14,3 +14,13 @@ assignments:
     some Italian and French, from 1650 to 1802; the frame and notes are Moran's of 1884. Held ahead of
     S-14 (Catholic Ireland rows).
   language: eng-lat-ita-fra
+- row_id: moran_spicilegium-ossoriense-v3_1884--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which has no entry; the eras 7 to 9 sweep, batch
+    4, adds this row. Primary records, mostly Latin and English.

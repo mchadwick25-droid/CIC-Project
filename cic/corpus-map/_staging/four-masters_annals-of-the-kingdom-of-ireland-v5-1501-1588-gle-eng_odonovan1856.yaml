@@ -1,0 +1,15 @@
+source_file: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856.txt
+assignments:
+- row_id: four-masters_annals-of-the-kingdom-of-ireland-v5-1501-1588-gle-eng_odonovan1856--annals-of-the-four-masters-1501-1588
+  work: Annals of the Four Masters, 1501-1588
+  author: four-masters
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'The annals compiled by Irish Franciscans at Donegal in 1632-1636, for 1501-1588, in Irish with
+    O''Donovan''s English: Ireland''s own record of the Reformation years. The Irish is poor OCR; the
+    English is the text to read. Held for S-14, Catholic Ireland, which has no entry of its own in era
+    7.'
+  language: gle-eng

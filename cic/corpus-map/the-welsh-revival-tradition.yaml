@@ -21,6 +21,19 @@ works:
   note: The connexion's own history and its first confession, drawn up eight years after the
     window closes; reception of the revival by its heirs.
   source_file: calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt
+- row_id: calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827--the-history-constitution-rules-of-discipline-and-confession
+  work: The History, Constitution, Rules of Discipline, and Confession of Faith of the Calvinistic
+    Methodists in Wales (English, 1827)
+  author: calvinistic-methodists-wales
+  locus: from file line 213 (the Introduction; the Confession of Faith from file line 2646)
+  role: context
+  confidence: needs-ruling
+  language: eng
+  note: The Welsh Calvinistic Methodists' own Confession of 1823, with their history and rules,
+    in the English of 1827. Written after the entry's window (1735-1815), so context under
+    the shelf rule; whether it belongs on this entry or on S-20's row is the tree's question.
+    Held ahead of S-20.
+  source_file: calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827.txt
 - row_id: jones-thomas_cofiant-thomas-charles-cym_1816--thomas-charles-s-diary-and-letters-as-translated-in-the
   work: Thomas Charles's diary and letters, as translated in the Cofiant (1816)
   author: charles-thomas
@@ -39,6 +52,18 @@ works:
   note: A contemporary witness to the monthly communion at Llangeitho and the quarterly meetings
     of the preachers.
   source_file: rowland-daniel_three-sermons-upon-practical-subjects_davies1778.txt
+- row_id: evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846--christmas-evans-marwnad-er-coffadwriaeth-am-y-parch-samuel-b
+  work: Christmas Evans, Marwnad er coffadwriaeth am y Parch. Samuel Breeze (printed 1846)
+  author: evans-christmas
+  locus: from file line 13 (the title page; the life of Breeze from file line 64, the elegy
+    from file line 109)
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: A Welsh elegy by the Baptist preacher Christmas Evans on a minister who died in September
+    1812, within the entry's window (1735-1815); the date of writing is not printed and the
+    printing is of 1846. Placed as his Sermons are. Held ahead of S-20.
+  source_file: evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846.txt
 - row_id: evans-christmas_sermons_cross1849--sermons-of-christmas-evans-the-memoir-the-portraiture-the
   work: 'Sermons of Christmas Evans: the memoir, the portraiture, the twenty-two sermons and
     the extracts'
@@ -51,6 +76,18 @@ works:
   note: A Welsh Baptist preacher's sermons in English translation. The dates of preaching
     are mostly not given. Held ahead of S-20.
   source_file: evans-christmas_sermons_cross1849.txt
+- row_id: francis-edward_hanes-methodistiaid-calfinaidd-yn-ngwrecsam-cym_1870--hanes-dechreuad-a-chynydd-y-methodistiaid-calfinaidd-yn-ngwr
+  work: Hanes Dechreuad a Chynydd y Methodistiaid Calfinaidd yn Ngwrecsam (Edward Francis,
+    1870)
+  author: francis-edward
+  locus: from file line 13 (the title page; the history in periods follows the contents)
+  role: context
+  confidence: needs-ruling
+  language: cym
+  note: A deacon's history of the Wrexham Calvinistic Methodists from about 1769 to 1870,
+    written in 1870, after the entry's window (1735-1815), so context under the shelf rule.
+    Held ahead of S-20.
+  source_file: francis-edward_hanes-methodistiaid-calfinaidd-yn-ngwrecsam-cym_1870.txt
 - row_id: griffiths-ann_hymns-in-english-verse_pughe1900--the-hymns-of-ann-griffiths-english-verse-1900
   work: The Hymns of Ann Griffiths (English verse, 1900)
   author: griffiths-ann
@@ -203,6 +240,16 @@ works:
   note: Mid-nineteenth-century English translations of the revival's hymnody; reception, useful
     beside the Welsh originals in Gweithiau vol. II.
   source_file: morris-joseph_favourite-welsh-hymns-translated_1854.txt
+- row_id: parry-richard-gwalchmai_adgofion-am-john-elias-cym_gee1859--adgofion-am-john-elias-gwalchmai-1859
+  work: Adgofion am John Elias (Gwalchmai, 1859)
+  author: parry-richard-gwalchmai
+  locus: from file line 13 (the title page; the Anerchiad and chapters follow the contents)
+  role: context
+  confidence: needs-ruling
+  language: cym
+  note: Welsh recollections of John Elias (d. 1841), written in 1859, after the entry's window
+    (1735-1815), so context under the shelf rule. Held ahead of S-20.
+  source_file: parry-richard-gwalchmai_adgofion-am-john-elias-cym_gee1859.txt
 - row_id: griffiths-ann_hymns-in-english-verse_pughe1900--translator-s-preface-g-r-g-pughe-1900
   work: Translator's preface (G. R. G. Pughe, 1900)
   author: pughe-grg
@@ -313,6 +360,17 @@ works:
   note: The revival's hymnody as Williams printed it for the societies, Welsh and English;
     the census's 'national songbook'.
   source_file: williams-pantycelyn_gweithiau-v2-hymnau-a-rhyddiaith-cym_cynhafal-jones1891.txt
+- row_id: williams-william-cromwell_crynodeb-hanes-eglwysi-annibynol-yn-mon-cym_bethesda1862--crynodeb-o-hanes-dechreuad-a-chynydd-yr-eglwysi-annibynol-yn
+  work: Crynodeb o Hanes Dechreuad a Chynydd yr Eglwysi Annibynol yn Mon (W. Williams, 1862)
+  author: williams-william-cromwell
+  locus: from file line 13 (the title page; the Rhagdraeth and the churches follow)
+  role: context
+  confidence: needs-ruling
+  language: cym
+  note: The Anglesey Independents' history of their churches, written in 1862, after the entry's
+    window (1735-1815), so context under the shelf rule; whether the Independents belong on
+    this entry or on S-20's row is the tree's question. Held ahead of S-20.
+  source_file: williams-william-cromwell_crynodeb-hanes-eglwysi-annibynol-yn-mon-cym_bethesda1862.txt
 - row_id: zinzendorf_un-ymadrodd-ar-bumtheg-cym_williams1760--un-ymadrodd-ar-bumtheg-welsh-1760-as-read-in-wales
   work: Un Ymadrodd ar bumtheg (Welsh, 1760) as read in Wales
   author: zinzendorf

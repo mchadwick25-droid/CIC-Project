@@ -1,0 +1,12 @@
+source_file: olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt
+assignments:
+- row_id: olevian_exposition-of-the-symbole-of-the-apostles_fielde1581--olevian-an-exposition-of-the-symbole-of-the-apostles-english
+  work: Olevian, An Exposition of the Symbole of the Apostles (English, 1581)
+  author: olevian
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Heidelberg preacher Olevian's sermons on the Creed, in English (1581). OCR poor to fair. Held
+    for S-32.

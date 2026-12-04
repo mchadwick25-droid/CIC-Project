@@ -1,0 +1,11 @@
+source_file: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt
+assignments:
+- row_id: gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568--gonsalvius-montanus-a-discovery-and-playne-declaration
+  work: Gonsalvius Montanus, A discovery and playne declaration ... (English, 1568)
+  author: gonsalvius-montanus
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation of 1568. Second witness, OCR poor. Held for S-90.

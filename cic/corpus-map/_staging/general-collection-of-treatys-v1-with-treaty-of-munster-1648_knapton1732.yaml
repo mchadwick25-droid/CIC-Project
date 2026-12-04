@@ -1,0 +1,11 @@
+source_file: general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732.txt
+assignments:
+- row_id: general-collection-of-treatys-v1-with-treaty-of-munster-1648_knapton1732--the-treaty-of-munster-24-october-1648-english-1732
+  work: The Treaty of Munster, 24 October 1648 (English, 1732)
+  author: general-collection-of-treatys-v1-with-treaty-of-munster-1648
+  locus: file lines 1914-4201
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The treaty of Münster in an English translation printed in 1732. Held for S-48.

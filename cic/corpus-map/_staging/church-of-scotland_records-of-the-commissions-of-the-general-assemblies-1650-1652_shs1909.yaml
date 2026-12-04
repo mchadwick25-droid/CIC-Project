@@ -5,14 +5,14 @@ assignments:
     in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652 (Scottish History Society, vol.
     LVIII, 1909)
   author: church-of-scotland
-  locus: from file line 186 (the introduction by Lord Guthrie, host line 174) and file line 1191 (the
-    Register of the Commission of 1650, host line 1179); the 1651 register at file line 27587 (host 27575),
-    the 1652 register at file line 28427 (host 28415); Appendix I at file line 30404 (host 30392) and
-    the Rivet letter at file line 30683 (host 30671)
+  locus: file lines 1191-27586 (the Register of the Commission of 1650, host lines 1179-27574); the 1651
+    register (from file line 27587) and the 1652 register (from file line 28427) are not on this row
   atlas_ids:
   - the-scottish-reformation-and-kirk
   role: tradition
   confidence: needs-ruling
-  note: The Commission's own records of 1650-52, at the end of the entry's window (1560-1650) and the
-    start of S-02's era 8 row; the Resolutioner and Protester split. Held ahead of S-02.
+  note: The Commission's own register of 1650, the last year of the entry's window (1560-1650). By the
+    shelf rule (the date of writing decides the row), the registers of 1651 and 1652, written after the
+    window, are not shelved here; they wait, with no shelf, for S-02's era 8 row, as does Lord Guthrie's
+    introduction of 1909. Held ahead of S-02.
   language: eng

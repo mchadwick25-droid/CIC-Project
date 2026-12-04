@@ -1,0 +1,12 @@
+source_file: bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928.txt
+assignments:
+- row_id: bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928--bremond-a-literary-history-of-religious-thought-in-france-i
+  work: 'Bremond, A Literary History of Religious Thought in France, I: Devout Humanism (English, 1928)'
+  author: bremond
+  locus: Francis de Sales, file lines 3603 onward
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The English translation (1928) of Bremond's first volume, on Francis de Sales. Context. Held for
+    S-27.

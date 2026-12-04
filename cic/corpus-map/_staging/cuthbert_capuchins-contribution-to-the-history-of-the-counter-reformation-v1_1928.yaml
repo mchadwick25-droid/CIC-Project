@@ -1,0 +1,12 @@
+source_file: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt
+assignments:
+- row_id: cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928--cuthbert-the-capuchins-vol-i-1928
+  work: Cuthbert, The Capuchins, vol. I (1928)
+  author: cuthbert
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A history of the Capuchin reform from 1525, by a Capuchin scholar who worked from the order's
+    chronicles (1928). Context. Held for S-06, the Franciscans after 1517.

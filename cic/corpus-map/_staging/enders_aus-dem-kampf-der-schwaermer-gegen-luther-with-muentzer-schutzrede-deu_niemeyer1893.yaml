@@ -1,0 +1,26 @@
+source_file: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt
+assignments:
+- row_id: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--thomas-muntzer-hochverursachte-schutzrede-1524
+  work: Thomas Müntzer, Hochverursachte Schutzrede (1524)
+  author: enders
+  locus: file lines 1461-2507
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - martin-luther
+  role: tradition
+  confidence: needs-ruling
+  note: Müntzer's own reply to Luther (1524), months before the Peasants' War, in German. Primary voice;
+    Fraktur OCR, check the page image before quoting. Held for S-50.
+  language: deu
+- row_id: enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--luther-ein-brief-an-die-fursten-zu-sachsen-von-dem
+  work: Luther, Ein Brief an die Fürsten zu Sachsen von dem aufrührerischen Geist (1524); Ickelsamer,
+    Clag etlicher Brüder (1525)
+  author: enders
+  locus: Luther to about file line 1442; Ickelsamer from 2509
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - martin-luther
+  role: tradition
+  confidence: needs-ruling
+  note: The other two pamphlets of the quarrel, Luther's and Ickelsamer's. Held for S-50.
+  language: deu

@@ -1,0 +1,13 @@
+source_file: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt
+assignments:
+- row_id: niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840--catechesis-palatina-1563-german-and-latin
+  work: Catechesis Palatina (1563), German and Latin
+  author: niemeyer
+  locus: file lines 30305-35407
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Heidelberg Catechism in its German and in the Latin of 1563. Primary texts, OCR fair. Held
+    for S-32.
+  language: lat-deu

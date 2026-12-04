@@ -15,6 +15,18 @@ works:
     whether the Rosenian revival inside the Church of Sweden belongs on this entry or on a
     Nordic state church row (S-19) is the tree's question. Held ahead of S-19.
   source_file: rosenius_pietisten-1847-swe_efs1877.txt
+- row_id: rosenius_believer-free-from-the-law_hult1923--rosenius-the-believer-free-from-the-law-english-hult-1923
+  work: Rosenius, The Believer Free from the Law (English, Hult 1923)
+  author: rosenius
+  locus: from file line 106 (Hult's introduction; chapter I follows it)
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: A work of Rosenius, the Swedish revival's lay leader (d. 1868), in an English translation
+    of 1923; the date of the Swedish original is not given in the volume, so whether it was
+    written within the entry's window (1844-1906) is not settled here. Placed as his Pietisten
+    of 1847 is. Held ahead of S-19.
+  source_file: rosenius_believer-free-from-the-law_hult1923.txt
 - row_id: waldenstrom_blood-of-jesus_princell1888--the-blood-of-jesus-what-is-its-significance-meditations-on
   work: The Blood of Jesus. What is its significance? Meditations on all the New Testament
     passages in which the

@@ -1,0 +1,12 @@
+source_file: chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt
+assignments:
+- row_id: chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885--chambers-the-life-of-mary-ward-vol-ii-1885-with-her-letters
+  work: Chambers, The Life of Mary Ward, vol. II (1885), with her letters
+  author: chambers-mary-catharine-elizabeth
+  locus: whole file
+  atlas_ids:
+  - recusant-english-catholicism
+  role: context
+  confidence: needs-ruling
+  note: The second volume, with the suppression and Mary Ward's letters to her companions and to the Pope.
+    Context, with primary letters inside. Held for S-68.
