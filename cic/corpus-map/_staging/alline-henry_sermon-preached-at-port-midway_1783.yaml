@@ -1,0 +1,11 @@
+source_file: alline-henry_sermon-preached-at-port-midway_1783.txt
+assignments:
+- row_id: alline-henry_sermon-preached-at-port-midway_1783--sermon-at-midway
+  work: 'Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway'
+  author: alline
+  locus: 'the sermon from file line 12'
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: 'A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his followers became Baptists. S-56 is not yet on the tree. OCR fair.'

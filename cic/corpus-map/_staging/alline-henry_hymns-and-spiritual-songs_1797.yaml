@@ -1,0 +1,11 @@
+source_file: alline-henry_hymns-and-spiritual-songs_1797.txt
+assignments:
+- row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
+  work: 'Alline, Hymns and Spiritual Songs, third edition (1797)'
+  author: alline
+  locus: 'the hymns from file line 208'
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: 'Alline''s hymns, third edition of 1797. Alline was a New Light preacher, not himself a Baptist; many of his followers became Baptists. S-56 is not yet on the tree. OCR fair.'

@@ -1,0 +1,11 @@
+source_file: alline-henry_life-and-journal_1806.txt
+assignments:
+- row_id: alline-henry_life-and-journal_1806--life-and-journal
+  work: 'Alline, The Life and Journal (1806)'
+  author: alline
+  locus: 'the journal; the April 1776 passage at file line 3018, "whole boat-loads" at 3144'
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: 'Alline''s own life and journal, printed 1806. Alline was a New Light preacher, not himself a Baptist; many of his followers became Baptists. S-56 is not yet on the tree.'
