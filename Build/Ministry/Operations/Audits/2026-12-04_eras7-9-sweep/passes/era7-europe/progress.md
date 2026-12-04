@@ -5,3 +5,4 @@
 - 5. candidates.md written (21 candidates, river table, ranked list).
 - 6. names.md written (78 rows).
 - 7. candidates.json written (21).
+- 8. summary.md written. Pass complete.
