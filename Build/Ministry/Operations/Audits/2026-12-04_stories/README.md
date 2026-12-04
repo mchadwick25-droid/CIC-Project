@@ -1,0 +1,36 @@
+# Batch 16: the Scattered Households (era 1)
+
+Launched 2026-12-04. One story, the first tradition model under the focus change (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04, ruling 7).
+
+Mark's yes to the batch: "yes, start the batch for the scattered households" (chat, 2026-12-04).
+Ruling 7, in his words: "1, the scattered households first, then a thin-record tradition".
+
+## Story
+
+- Name: The Scattered Households (tradition); slug `post-apostolic-house-church`; census home its own entry `post-apostolic-house-church`; card: that entry in `cic-website/data/world-census.json`.
+- Folder: `Build/Ministry/Operations/Audits/2026-12-04_stories/post-apostolic-house-church/`. Grade folder: `.../grade-batch-16/`.
+- Approved before the change order; rebuilt here from the held texts. Built world, so `kinds/tradition.md` (Sources) applies.
+
+## Step
+
+| Step | State |
+|---|---|
+| 0 Slate | Done 2026-12-04. Census edges for the entry: continued as `roman-church-third-century`; argued against `montanism-the-new-prophecy`, `marcion-marcionism`, `valentinian-and-other-gnostic-christianities`. No census change or overlap to rule on. |
+| 1 Research (source sheet, outline) | Next |
+| 2 Outline check, fix pass | |
+| 3 Write | |
+| 4 Brief review | |
+| 5 Card | |
+| 6 Final check, grade, blind comparison | |
+| Stop for Mark: finished draft | |
+| 7 Release | Only on Mark's yes |
+
+## Open items carried
+
+Open-Gaps 492 and 493 (`Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md`): (c) whether the old sources for these generations show the household and a shared table; (d) the listener page's description of a story, Mark's to rule on, not changed here; (b) "one line of thought told through moments" is unproven until this story passes.
+
+## Rulings and spend
+
+- No metered model spend and no recording without Mark's approval by name, with a cap.
+- Whether this brief is frozen as the tradition model is Mark's separate ruling, not part of release.
+- Hand costs: none recorded yet.
