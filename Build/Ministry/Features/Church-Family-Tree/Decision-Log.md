@@ -7127,3 +7127,36 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 
 **What follows.** The Library batches for the eras 7 to 9 sweep search first for texts written in and by each region, in its own languages, and bring in the original beside any English translation. Each batch records which original-language texts it found, which it searched for and did not find, and where it looked. The rule is in `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md`. It carries forward the Library charter of 2026-11-10: "public domain in any language we can find it".
 - Added the same day (Mark): "or a german translation that is open source when english may not be". An open translation in any language is brought in where no open English edition exists. The record names its language and says it is a translation.
+
+## 2026-12-04 — Brief kit change order: a tradition told in parts (Mark)
+
+Batch 16, the Scattered Households, is on hold for a length and structure ruling (its batch README, on branch `claude/cft-batch-16-scattered-households`). Mark's question: "some have to large a story to be convered in 4 minutes, but when we trim we loose the most valuable things." Asked whether a trim usually costs a link in the main line or a self-standing episode, he said: "it's usually a link in the main line, so C, but how do we tell it well, when we cut we loose craft". Option C was a story of up to about eight minutes in two or three named parts of about three minutes.
+
+**His rulings, in his words:**
+
+1. The shape. Mark proposed: "do we shape each session around something like a summary, what they believed and lived, and what challenges and opposition they faced". The design that followed keeps his order with three changes he was shown: part one is a small whole story with the essence said plainly, in place of a summary; "what came of them" has a place; and "challenges and opposition" is widened to what that life met, so a tradition that held power is told whole.
+2. A later part opens with one sentence saying the essence again: "yes, its not really telling it twice if they are different segments".
+3. The first trial: "we will do scattered church as our first trial". Read here as the Scattered Households (`post-apostolic-house-church`), the model his focus ruling 7 put first; no entry is titled "scattered church".
+4. The change order: "yes, write the change order", to the question whether to write this entry and the new tier in the tradition kind kit so a kit session can run the Scattered Households in parts.
+
+The whole design was put to Mark on one page before ruling 4 (https://claude.ai/artifact/4SYtTACvah1A37Xs1B5ku5). Its parts he did not rule on in his own words are: each part about 2:00 to 2:30, a part's title from the tradition's own story, the listener starting each part, and the outline planning each part from the start.
+
+**Why.** The length cut is where the Brief Kit's House Church text lost its acts of care (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04). What was checked, and what was found, on 2026-12-04:
+
+- A review of 56 studies found a small-to-medium gain in memory and understanding when material comes in segments the learner starts, against one continuous unit (Rey and others, 2019, doi 10.1007/s10648-018-9456-4). Hence the listener starts each part.
+- Museum audio guides aim at about 90 seconds to two minutes a stop, and one analysis of visitor data gives two to five minutes as the common range; it also reports far shorter listening in a second language. Hence parts of about 2:00 to 2:30 and a part one that stands alone.
+- Studies comparing a summary-first order with a narrative one are mixed, and none found tested audio. The kit's opening moment followed by a plain essence is kept.
+- A review of second-language listening reports that repetition helps comprehension, depending on the listener's level. Hence the one sentence that says the essence again.
+- Not confirmed by any source found: that a title helps a listener, and that a later part should not recap. Both are judgment.
+
+**What changed.** `Brief-Kit/kinds/tradition.md`: one paragraph added to Length, and a new section, "A story told in parts". No role prompt changed: each role reads the kind kit.
+
+**Not changed.** The about three-minute aim and the 675-word line stand for every tradition not ruled into parts. `Brief-Kit/Kit.md`, the role prompts, the bar and the tools are untouched. Nothing is recorded or released in parts until the site can show and play them (Open-Gaps, "A tradition told in parts: items open at its start", 2026-12-04). The form stands or is undone on Mark's word once he has the Scattered Households in parts beside its earlier versions.
+
+**Ruled, not yet in the kit: the teaching segment.** It waits for a kind kit of its own, and no hand runs it until Mark approves that kit. His words:
+
+- What it is: "lets add one more segment which is the documented theology and doctrines that they wrote about, shaped, in a deeper way than the story, this would be more a academic analysis of what they authored".
+- Its two parts: "so it would be two parts, what they taught and what they disagreed with".
+- Its sources, length and choosing: "yes original sources and voices, modern can help us organize, but the text must come from origianal sources, this can be longer if needed and obviosly some have done books of commentary, we cant describe it all so then we look at what was a core teaching and what was unique to todays beliefs".
+- Asked whether "unique to todays beliefs" meant what most Christians today would find unfamiliar, or what they gave that is still believed today: "both".
+- Who gets it: "every tradition whose writings the library holds".
