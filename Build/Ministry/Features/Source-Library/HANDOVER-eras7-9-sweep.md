@@ -32,9 +32,34 @@ Mark, 2026-12-04: "we consider any open source in any language as primary source
 4. Checks every file as batch 6 did: title page, OCR quality, dates of writing, the end, rights; the page image where an OCR year is doubtful. Two Opus reviewers split the files. Nothing about an office, place or role is written from memory.
 5. Records the batch in `CFT-Wants.md`: found and vendored, found and held, searched and not found (with where it looked), and what needs our own English. A host that blocks automated clients is logged for a person to fetch.
 6. Opens one pull request for the batch, as a draft; pushes once after the local checks pass; marks it ready; merges it when CI is green; checks the deploy.
-7. Reports to the coordinator, session `session_01JMNsS9fMpyQmb6GVXXxRQx`, with `send_message`: what was vendored, held and not found, and the pull request. Then stops. The next batch starts in a fresh session.
+7. Reports to the coordinator session named in its launch prompt, with `send_message`: what was vendored, held and not found, and the pull request. Then stops. The next batch starts in a fresh session.
 
 No metered model calls. Renderings into our own English are a later pass per era, authored by Opus, with a first sample shown to Mark; a batch only lists what will need one.
+
+## Rights by date (Mark, 2026-12-04)
+
+Mark: "if we find something that doesnt have a open source statement but is published before 1930 then it is considered open source. also if the text is from before 1930 then we can strip what was added after that would be copyrighted and just use the open source text". Then, told that the United States line this year sits at the end of 1930 and moves each January: "then lets do 1932 because it is december and this will not be published until then for anything under US law. follow copywrite law, not a websites protection, but look deeper before using this as a last resort".
+
+- **The line is United States copyright law.** A text published before 1932 is brought in as open on its date. Texts published in 1930 or earlier are open now. Texts published in 1931 become open on 1 January 2027: a batch may find and log them now, and brings them into the repository, which is public, on or after that date. Nothing published in 1932 or later comes in on its date.
+- The date is read from the title page or the host record, never guessed. A missing rights statement on the host holds nothing back.
+- **Later additions are stripped.** Where a later book or upload carries an earlier text together with later material (a new introduction, notes, an index, a new title page), the later material is stripped and only the earlier text is kept. The file's header and the batch's section in `CFT-Wants.md` say which edition the text came from and what was stripped.
+- The date that counts is the date of the words kept. A translation or a newly edited text made after the line is not covered, whatever the age of the work behind it; the batch looks for the earlier print or an earlier translation in any language.
+- **A website's own restriction does not override the law, and is set aside only as a last resort.** Where an upload carries a licence or terms restricting a text that is open by date, the batch first looks deeper: another host or scan of the same edition without the restriction, an earlier printing, and what the stated licence actually covers. Only when none is found is the text brought in on its date, with anything the uploader added stripped. The record says what restriction the host stated, where else the batch looked, and why the date rule was used.
+
+## How the chain runs (Mark, 2026-12-04)
+
+- "yes run all the batches through 7 full auto": each batch starts in a fresh session when the one before reports. The chain stops only for a licence held for Mark, a batch that failed or ran short of usage, or one of CLAUDE.md's escalation categories.
+- "launch the next batches in opus, i want high quality": batches 2 to 7 run as Opus sessions. This is Mark's change for these Library batches only; the standing rule that Sonnet drafts and Opus reviews is unchanged elsewhere. Batch 1 was already running on Sonnet and finishes there.
+- "let batch 1 finish then run the opus pass on every batch as an independent review": after each batch reports, a fresh Opus reviewer that took no part in the batch checks it: whether the search was wide enough, above all for original-language sources and open translations in other languages; the rights call, the dates and the shelf of each file; and the batch's "searched and not found" list, with a second search of its own. Its report goes in the batch's section of `CFT-Wants.md`. What it finds is brought in by a short follow-up before the next batch's results are relied on.
+
+## Keeping a batch within the week's usage (Mark, 2026-12-04: "follow your recomondations")
+
+Batch 1 reached about 300,000 tokens of context in 25 minutes and the week's allowance went to warning. From batch 2 on:
+
+- **Keep the main thread small.** Never read a large index file whole (`cic-website/data/world-census.json`, `download-queue-seed.yaml`, the registry, `Merged_Record.md`, `CFT-Wants.md`): search it, or read the lines needed. Hand each file-by-file check and each long read to a helper, and take back only its result.
+- **Split the work by kind.** The batch session runs on Opus and keeps for itself what judgement decides: the search, the rights and dating calls, the shelf of each text, and the "searched and not found" list. It hands the mechanical work to Sonnet or Haiku helpers: fetching the host text, writing the header, the registry entry, the queue row and the staging file from one spec file, and the byte-for-byte check against the host. The independent review after the batch stays on Opus.
+- **Spread the chain.** At most two batches in a day. No batch starts while the weekly allowance shows a warning; it waits for the reset (Fridays, 2:00 pm).
+- **The coordinator runs on Sonnet**, in a small context, and is restarted in a fresh session when its context grows.
 
 ## The batches, in order
 
