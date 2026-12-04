@@ -36,6 +36,12 @@ Mark, 2026-12-04: "we consider any open source in any language as primary source
 
 No metered model calls. Renderings into our own English are a later pass per era, authored by Opus, with a first sample shown to Mark; a batch only lists what will need one.
 
+## How the chain runs (Mark, 2026-12-04)
+
+- "yes run all the batches through 7 full auto": each batch starts in a fresh session when the one before reports. The chain stops only for a licence held for Mark, a batch that failed or ran short of usage, or one of CLAUDE.md's escalation categories.
+- "launch the next batches in opus, i want high quality": batches 2 to 7 run as Opus sessions. This is Mark's change for these Library batches only; the standing rule that Sonnet drafts and Opus reviews is unchanged elsewhere. Batch 1 was already running on Sonnet and finishes there.
+- "let batch 1 finish then run the opus pass on every batch as an independent review": after each batch reports, a fresh Opus reviewer that took no part in the batch checks it: whether the search was wide enough, above all for original-language sources and open translations in other languages; the rights call, the dates and the shelf of each file; and the batch's "searched and not found" list, with a second search of its own. Its report goes in the batch's section of `CFT-Wants.md`. What it finds is brought in by a short follow-up before the next batch's results are relied on.
+
 ## The batches, in order
 
 | # | Ground | Candidates it serves (ids in `Merged_Record.md`) |
