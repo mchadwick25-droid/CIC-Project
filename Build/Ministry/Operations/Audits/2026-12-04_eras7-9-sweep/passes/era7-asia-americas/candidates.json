@@ -1,0 +1,492 @@
+{
+ "pass": "era7-asia-americas",
+ "era": 7,
+ "span": "1517-1650",
+ "candidates": [
+  {
+   "id": "E7AA-1",
+   "name": "Latin Catholics of Portuguese India and Ceylon, 1510-1650",
+   "kind": "tradition",
+   "tier": "Tier 2",
+   "dates": "1510-1650",
+   "countries": [
+    "India",
+    "Sri Lanka"
+   ],
+   "river": "Catholic (Latin)",
+   "evidence": [
+    "V: Coleridge, Xavier v1 lines 9190-9240, 9302-9307, 9560-9575"
+   ],
+   "library_holds": [
+    "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+    "francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt",
+    "gouvea_jornada-do-arcebispo-de-goa-por_1606.txt",
+    "baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt"
+   ],
+   "overlap_rows": [
+    "the-society-of-jesus",
+    "st-thomas-christians-under-portuguese-pressure-d",
+    "catholics-of-dutch-ceylon"
+   ],
+   "recommendation": "Hold the row until a Goa or Tamil primary is read",
+   "question": "Widen the 2026-11-10 Ceylon ruling to start in 1510? (a) wider row, (b) keep ruling and wait, (c) Paravar story only. Rec (b)"
+  },
+  {
+   "id": "E7AA-2",
+   "name": "The New England Way and the Pilgrims, 1606/1620-1650",
+   "kind": "tradition",
+   "tier": "Tier 1 provisional (uniqueness doubt)",
+   "dates": "1606-1650 (to 1691 for the row)",
+   "countries": [
+    "United Kingdom",
+    "Netherlands",
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Bradford 1912 (archive historyofplymout01brad) lines 2753-2757, 2765-2767, 8498-8520, 12387-12403",
+    "V: Winthrop v1 (Library)"
+   ],
+   "library_holds": [
+    "winthrop_journal-v1_hosmer1908.txt",
+    "young-alexander_chronicles-of-the-first-planters-1623-1636_1846.txt",
+    "smyth_works-v2_whitley1915.txt"
+   ],
+   "overlap_rows": [
+    "puritanism",
+    "the-baptists"
+   ],
+   "recommendation": "Enter as one row with the Europe pass's Separatist half merged in",
+   "question": "(a) one row 1581-1691 jointly with the Europe pass, (b) story in Puritanism, (c) named line. Rec (a)"
+  },
+  {
+   "id": "E7AA-3",
+   "name": "The Paraguay river missions to 1650: Franciscans first, then Jesuits (Iguazu lead)",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "c.1580s-1650 (treaty of 1750 is era 8)",
+   "countries": [
+    "Paraguay",
+    "Argentina",
+    "Brazil"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: Dobrizhoffer v1 lines 5811-5815, 5835-5855, 5860-5935, 6382-6386, 2215-2222, 1086-1095, 1270-1285",
+    "V: Muratori 1759 lines 3888-3900"
+   ],
+   "library_holds": [
+    "dobrizhoffer_account-of-the-abipones-v1_1822.txt",
+    "dobrizhoffer_historia-de-abiponibus-pars1-lat_1784.txt",
+    "muratori_relation-of-the-missions-of-paraguay_1759.txt"
+   ],
+   "overlap_rows": [
+    "the-society-of-jesus",
+    "society-of-jesus-1650-1814"
+   ],
+   "recommendation": "Enter 1609-1650 as a story in the Jesuits 1540-1650 row; treaty of 1750 to the eras 8-9 pass; Franciscan half waits for a Franciscan source",
+   "question": "(a) story in Jesuits row, (b) gap story, (c) hold Franciscan half. Rec (c) for Franciscans, (a) for the rest"
+  },
+  {
+   "id": "E7AA-4",
+   "name": "Bartolome de las Casas",
+   "kind": "who",
+   "tier": "",
+   "dates": "c.1502-1566",
+   "countries": [
+    "Spain",
+    "Dominican Republic",
+    "Mexico"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: MacNutt contents lines 1231-1237, 1310",
+    "V: file header Brevissima relacion"
+   ],
+   "library_holds": [
+    "macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt",
+    "las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821.txt",
+    "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+   ],
+   "overlap_rows": [
+    "new-spain-and-andes-mission-born-christianity"
+   ],
+   "recommendation": "Enter, told within New Spain, Andes",
+   "question": "Add the Valladolid debate as a story? (a) Who only, (b) Who plus story, (c) neither. Rec (a)"
+  },
+  {
+   "id": "E7AA-5",
+   "name": "The Thomas Christians 1517-1599: Mar Abraham and the Chaldean bishops of Malabar",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1556-1597",
+   "countries": [
+    "India"
+   ],
+   "river": "Syriac and other Eastern churches",
+   "evidence": [
+    "V: Geddes 1694 lines 3369-3374, 3430-3450, 4300-4312, 4440-4452"
+   ],
+   "library_holds": [
+    "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
+    "gouvea_jornada-do-arcebispo-de-goa-por_1606.txt",
+    "raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt"
+   ],
+   "overlap_rows": [
+    "st-thomas-christians-1300-1517",
+    "st-thomas-christians-under-portuguese-pressure-d",
+    "church-of-the-east-schism-of-1552"
+   ],
+   "recommendation": "Enter as a story in the Coonan row",
+   "question": "(a) move Coonan row start to 1517, (b) add story, (c) leave. Rec (b)"
+  },
+  {
+   "id": "E7AA-6",
+   "name": "The Genevan mission to Guanabara Bay, 1556-58",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1556-1558",
+   "countries": [
+    "Brazil",
+    "France",
+    "Switzerland"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Beza t1 lines 9826-9880",
+    "V: Lery 1880 ed. (archive histoiredunvoya00gaffgoog lines 326-355; histoiredunvoya01gaffgoog lines 3286-3290)"
+   ],
+   "library_holds": [
+    "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+    "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt"
+   ],
+   "overlap_rows": [
+    "the-reformed-cities-zurich-and-geneva",
+    "the-huguenots"
+   ],
+   "recommendation": "Enter as a story",
+   "question": "(a) story in Reformed cities, (b) gap story on Brazil, (c) hold for Crespin t2. Rec (a)"
+  },
+  {
+   "id": "E7AA-7",
+   "name": "The Xi'an stele found again, 1625",
+   "kind": "gap story",
+   "tier": "",
+   "dates": "1625 (stele of 781)",
+   "countries": [
+    "China"
+   ],
+   "river": "Syriac and other Eastern churches; Catholic",
+   "evidence": [
+    "V: Legge 1888 p.35 lines 3655-3670, 3837, 4385"
+   ],
+   "library_holds": [
+    "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+   ],
+   "overlap_rows": [
+    "the-church-of-the-east-on-the-silk-road",
+    "china-mission-born-christianity"
+   ],
+   "recommendation": "Enter after a Jesuit source on the finding is read",
+   "question": "(a) gap story, (b) story in Silk Road row, (c) wait. Rec (a)"
+  },
+  {
+   "id": "E7AA-8",
+   "name": "Isaac Jogues between the Mohawks and the Dutch, 1642-44",
+   "kind": "gap story",
+   "tier": "",
+   "dates": "1642-1644",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "river": "Catholic; Protestant",
+   "evidence": [
+    "V: Corwin 1895 lines 2242-2262, 2300-2320",
+    "V: Jesuit Relations v28 lines 316-318, 4478-4482"
+   ],
+   "library_holds": [
+    "corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt",
+    "jesuit-relations_thwaites-v28-fra-eng_1896-1901.txt"
+   ],
+   "overlap_rows": [
+    "the-society-of-jesus",
+    "new-france-mission-born-christianity"
+   ],
+   "recommendation": "Enter",
+   "question": "(a) gap story, (b) story in New France row, (c) wait for Megapolensis's tract. Rec (a)"
+  },
+  {
+   "id": "E7AA-9",
+   "name": "The Jesuit at Plymouth, December 1650",
+   "kind": "gap story",
+   "tier": "",
+   "dates": "December 1650 (boundary)",
+   "countries": [
+    "United States"
+   ],
+   "river": "Catholic; Protestant",
+   "evidence": [
+    "V: Jesuit Relations v36 lines 3920-3945, 3970-3984, 10085-10100"
+   ],
+   "library_holds": [
+    "jesuit-relations_thwaites-v36-fra-eng_1896-1901.txt"
+   ],
+   "overlap_rows": [
+    "the-society-of-jesus",
+    "puritanism"
+   ],
+   "recommendation": "Enter if 1650 is era 7",
+   "question": "(a) enter, (b) eras 8-9 pass, (c) fold into E7AA-2. Rec (a)"
+  },
+  {
+   "id": "E7AA-10",
+   "name": "The Antinomian crisis in Massachusetts, 1636-38",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1636-1638",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Winthrop v1 lines 9176-9215, contents 509, 578-616"
+   ],
+   "library_holds": [
+    "winthrop_journal-v1_hosmer1908.txt"
+   ],
+   "overlap_rows": [
+    "puritanism"
+   ],
+   "recommendation": "Enter as a story",
+   "question": "(a) Puritans row, (b) E7AA-2, (c) hold. Rec (b) if row made else (a)"
+  },
+  {
+   "id": "E7AA-11",
+   "name": "Roger Williams",
+   "kind": "who",
+   "tier": "",
+   "dates": "c.1603-1683",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Winthrop v1 lines 5742-5760",
+    "V: Bloudy Tenent 1848 (archive bloudytenentofpe00will_1) lines 7036-7052, 604-614"
+   ],
+   "library_holds": [
+    "winthrop_journal-v1_hosmer1908.txt"
+   ],
+   "overlap_rows": [
+    "the-baptists",
+    "puritanism"
+   ],
+   "recommendation": "Enter",
+   "question": "Home: (a) Baptists, (b) E7AA-2, (c) no tradition. Rec (b)"
+  },
+  {
+   "id": "E7AA-12",
+   "name": "Marie de l'Incarnation",
+   "kind": "who",
+   "tier": "",
+   "dates": "1639-1672",
+   "countries": [
+    "Canada"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: Lettres t1 dates only, lines 4883-5768"
+   ],
+   "library_holds": [
+    "marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt",
+    "marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt"
+   ],
+   "overlap_rows": [
+    "new-france-mission-born-christianity"
+   ],
+   "recommendation": "Enter after a letter on the Huron or Algonquin mission is read cleanly",
+   "question": "Enter now or after reading. Rec after"
+  },
+  {
+   "id": "E7AA-13",
+   "name": "The first Dutch Reformed church on Manhattan, 1628",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1628",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Corwin 1895 lines 1898-1940, 1946-2050"
+   ],
+   "library_holds": [
+    "corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt"
+   ],
+   "overlap_rows": [
+    "dutch-further-reformation-and-refuge-culture",
+    "protestant-churches-of-the-voc-world"
+   ],
+   "recommendation": "Enter as a story",
+   "question": "(a) story only, (b) joined VOC and West India Company row, (c) hold. Rec (a)"
+  },
+  {
+   "id": "E7AA-14",
+   "name": "Sahagun on the Mother of the Gods at Tepeyac",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "c.1576",
+   "countries": [
+    "Mexico"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: Sahagun t3 (Bustamante 1830) lines 14816-14835"
+   ],
+   "library_holds": [
+    "sahagun_historia-general-de-las-cosas-de-nueva-espana-t3-spa_bustamante1830.txt"
+   ],
+   "overlap_rows": [
+    "new-spain-and-andes-mission-born-christianity",
+    "colonial-latin-american-devotional-catholicism"
+   ],
+   "recommendation": "Enter",
+   "question": "Home: New Spain (era 7) or colonial row (era 8). Rec New Spain"
+  },
+  {
+   "id": "E7AA-15",
+   "name": "The Shimabara rising, 1637-38",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1637-1638",
+   "countries": [
+    "Japan"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: Marnas t1 lines 2674-2690, 2724-2735"
+   ],
+   "library_holds": [
+    "marnas_religion-de-jesus-ressuscitee-au-japon-t1-fra_1897.txt",
+    "rundall_memorials-of-the-empire-of-japon_1850.txt"
+   ],
+   "overlap_rows": [
+    "kirishitan-japan"
+   ],
+   "recommendation": "Enter with the dispute over causes stated",
+   "question": "Enter now or wait for a study. Rec enter, tagged Contested"
+  },
+  {
+   "id": "E7AA-16",
+   "name": "Vietnam 1615-1650 (row start)",
+   "kind": "label or search name",
+   "tier": "",
+   "dates": "1615-1650",
+   "countries": [
+    "Vietnam"
+   ],
+   "river": "Catholic",
+   "evidence": [
+    "V: Rhodes Tunchinensis header; Divers voyages lines 2913, 4851 (not read in context)"
+   ],
+   "library_holds": [
+    "rhodes_tunchinensis-historiae-libri-duo-lat_1652.txt",
+    "rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt",
+    "rhodes_cathechismus-in-octo-dies-divisus-lat-vie_1651.txt"
+   ],
+   "overlap_rows": [
+    "vietnamese-catholicism-to-1815"
+   ],
+   "recommendation": "Note the row's start",
+   "question": "(a) move start to 1615, (b) keep and add a line, (c) leave. Rec (b)"
+  },
+  {
+   "id": "E7AA-17",
+   "name": "The Church of England in Virginia, 1607-1650",
+   "kind": "story inside a tradition",
+   "tier": "",
+   "dates": "1607-1650",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant and Evangelical (Anglican)",
+   "evidence": [
+    "V: Whitaker 1613 (archive goodnewesfromvir00whit) lines 3646-3652"
+   ],
+   "library_holds": [],
+   "overlap_rows": [
+    "the-english-reformation-and-elizabethan-settleme",
+    "restoration-georgian-church-of-england"
+   ],
+   "recommendation": "Hold until a second Virginia source is read",
+   "question": "Story or hold. Rec hold"
+  },
+  {
+   "id": "E7AA-18",
+   "name": "John Eliot and the Algonquians, from 1646",
+   "kind": "who (conditional)",
+   "tier": "",
+   "dates": "1646-",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant and Evangelical",
+   "evidence": [
+    "V: Love 1899 lines 722-775",
+    "V: Jesuit Relations v36 line 3970"
+   ],
+   "library_holds": [
+    "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+   ],
+   "overlap_rows": [
+    "puritanism",
+    "the-evangelical-awakening-in-new-england"
+   ],
+   "recommendation": "Hold the Who for his own words",
+   "question": "Enter now on a study? Rec no"
+  }
+ ],
+ "holds": [
+  {
+   "id": "H-1",
+   "what": "Brazil 1549-1650 and Dutch Brazil",
+   "source_wanted": "Cardim, Anchieta, Nobrega letters; a Dutch Brazil source"
+  },
+  {
+   "id": "H-2",
+   "what": "Maryland 1634 and the Act of 1649",
+   "source_wanted": "Andrew White Relatio itineris; the Act text"
+  },
+  {
+   "id": "H-3",
+   "what": "Black Catholics of Cartagena",
+   "source_wanted": "Sandoval De instauranda Aethiopum salute (archive items exist, V-s); Claver life"
+  },
+  {
+   "id": "H-4",
+   "what": "Palmares",
+   "source_wanted": "a Portuguese colonial source"
+  },
+  {
+   "id": "H-5",
+   "what": "Taki Onqoy",
+   "source_wanted": "Albornoz; Molina"
+  },
+  {
+   "id": "H-6",
+   "what": "New Mexico and Florida Franciscan missions",
+   "source_wanted": "Benavides Memorial of 1630 (archive items exist, V-s)"
+  },
+  {
+   "id": "H-7",
+   "what": "The Caribbean before 1815",
+   "source_wanted": "du Tertre Histoire generale des Antilles [S]"
+  },
+  {
+   "id": "H-8",
+   "what": "Japanese lay confraternities",
+   "source_wanted": "a Jesuit or Japanese source"
+  }
+ ]
+}

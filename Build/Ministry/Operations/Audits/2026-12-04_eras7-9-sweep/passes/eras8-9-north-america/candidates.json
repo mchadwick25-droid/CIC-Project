@@ -1,0 +1,640 @@
+{
+ "pass": "eras8-9-north-america",
+ "date": "2026-12-04",
+ "candidates": [
+  {
+   "id": "NA-1",
+   "rank": 1,
+   "name": "The Catholic Church in the United States, Maryland to Baltimore",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "c.1650-1906",
+   "region": "Maryland, the colonies, the United States",
+   "countries": [
+    "United States"
+   ],
+   "river": "Latin West & Catholicism",
+   "tier": 1,
+   "sectionA": "by precedent (Catholic); no dated statement held",
+   "library_holds": [],
+   "library_lacks": [
+    "Carroll papers",
+    "Baltimore councils",
+    "Shea",
+    "Guilday"
+   ],
+   "evidence": [
+    {
+     "item": "Guilday, Life and Times of John Carroll (1922), archive.org lifetimesofjohnc00guiluoft, preface",
+     "state": "V-s"
+    },
+    {
+     "item": "Shea, History of the Catholic Church in the United States, archive.org historycatholic02sheagoog",
+     "state": "S"
+    }
+   ],
+   "overlaps": [
+    "catholic-church-long-nineteenth-century (one phrase)",
+    "society-of-jesus-1650-1814"
+   ],
+   "recommendation": "enter as tradition, Tier 1; source first",
+   "question": "Start at 1650, 1634, or 1784? Recommended: 1650"
+  },
+  {
+   "id": "NA-2",
+   "rank": 2,
+   "name": "The Presbyterian churches of America",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "c.1705-1906",
+   "region": "middle and southern colonies, then the United States",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "tier": 1,
+   "sectionA": "Westminster Confession adopted by the Synod 1729 (Hodge, V-s)",
+   "library_holds": [
+    "tennent-gilbert_twenty-three-sermons_bradford1744.txt",
+    "davies_sermons-on-important-subjects-v1_campbell1794.txt",
+    "davies_sermons-on-important-subjects-v3_allen1792.txt",
+    "presbyterian-review_v2-no6-april-1881-inspiration.txt",
+    "briggs_defence-before-the-presbytery-of-new-york_1893.txt"
+   ],
+   "library_lacks": [
+    "Adopting Act text",
+    "Synod minutes",
+    "Old and New School 1837",
+    "Cumberland Presbyterians"
+   ],
+   "evidence": [
+    {
+     "item": "Hodge, Constitutional History, Part I (1839), archive.org pt1constitutionalhhodguoft",
+     "state": "V-s"
+    },
+    {
+     "item": "Tennent 1744 (Library header)",
+     "state": "V"
+    },
+    {
+     "item": "Davies vol 1 lines 2058-2062 (Hanover letter 12 Sept 1757)",
+     "state": "V"
+    },
+    {
+     "item": "Briggs 1893 (Library)",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "the-evangelical-awakening-in-new-england",
+    "the-second-great-awakening-and-camp-meeting-worl",
+    "fundamentalism-1910-1970s"
+   ],
+   "recommendation": "enter as tradition, Tier 1",
+   "question": "One row or two? Recommended: one"
+  },
+  {
+   "id": "NA-3",
+   "rank": 3,
+   "name": "The Congregational churches of New England after 1650 (Pilgrims' churches included)",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "1650-1833 [S end]",
+   "region": "Massachusetts, Plymouth, Connecticut, New Hampshire",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "tier": 1,
+   "sectionA": "Cambridge Synod 1648 and Boston Synod 1680 statements, held (V)",
+   "library_holds": [
+    "cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt",
+    "walker-george-leon_some-aspects-of-the-religious-life-of-new-england_1897.txt",
+    "chauncy_seasonable-thoughts-on-the-state-of-religion-in-new-england_1743.txt",
+    "mayhew_seven-sermons_1749.txt",
+    "edwards works (nine files)"
+   ],
+   "library_lacks": [
+    "1662 synod text",
+    "Mather",
+    "Sewall diary",
+    "Saybrook Platform",
+    "disestablishment acts"
+   ],
+   "evidence": [
+    {
+     "item": "Cambridge Platform and 1680 Confession, Library lines 63-116, 1943-2049",
+     "state": "V"
+    },
+    {
+     "item": "Walker 1897, Library lines 205-255, 2136-2230",
+     "state": "V-s"
+    },
+    {
+     "item": "Bradford, Plymouth Plantation (1912 ed.), archive.org historyofplymout01brad, line 8563",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "puritanism",
+    "the-evangelical-awakening-in-new-england",
+    "early-american-unitarians-universalists",
+    "the-baptists"
+   ],
+   "recommendation": "enter as tradition, Tier 1; Pilgrims' pre-1650 story to era 7 pass",
+   "question": "Do the Pilgrims get their own row? Recommended: leave to the era 7 pass"
+  },
+  {
+   "id": "NA-4",
+   "rank": 4,
+   "name": "The Episcopal Church: Anglicans in the colonies and the United States",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "c.1650-1906",
+   "region": "Virginia, southern colonies, New England, middle colonies",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical (Anglican)",
+   "tier": 1,
+   "sectionA": "by precedent (VII.20); no dated statement held",
+   "library_holds": [
+    "church-of-england_book-of-common-prayer_oxford1706.txt",
+    "kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt"
+   ],
+   "library_lacks": [
+    "White",
+    "Seabury",
+    "Convention journals",
+    "SPG records"
+   ],
+   "evidence": [
+    {
+     "item": "White, Memoirs of the Protestant Episcopal Church (1820), archive.org memoirsofprotest01whit, lines 3015-3030, 4060-4110",
+     "state": "V"
+    },
+    {
+     "item": "Beardsley, Life of Seabury (1881), archive.org lifecorresponden00bearrich",
+     "state": "S"
+    }
+   ],
+   "overlaps": [
+    "restoration-georgian-church-of-england (region field only)",
+    "early-american-unitarians-universalists (Seabury named)",
+    "the-methodist-revival"
+   ],
+   "recommendation": "enter as tradition, Tier 1; flag Scottish link to North Europe pass",
+   "question": "One row or two? Recommended: one"
+  },
+  {
+   "id": "NA-5",
+   "rank": 5,
+   "name": "The Catholic Church in Canada after 1650",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "1650-1906",
+   "region": "Quebec, Saint Lawrence valley, Acadia, the West [S]",
+   "countries": [
+    "Canada"
+   ],
+   "river": "Latin West & Catholicism",
+   "tier": 1,
+   "sectionA": "by precedent (Catholic)",
+   "library_holds": [
+    "marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt",
+    "marie-de-l-incarnation-quebec_lettres-t2-fra_richaudeau1876.txt",
+    "jesuit-relations_thwaites-v01 to v40"
+   ],
+   "library_lacks": [
+    "Relations vols 41-73",
+    "Laval papers",
+    "Quebec Act",
+    "19th-century church",
+    "Acadians"
+   ],
+   "evidence": [
+    {
+     "item": "Marie de l'Incarnation tome 2, Library lines 8766-8773 (Laval enters Quebec 12 June 1659) and 14040-14075 (earthquake account)",
+     "state": "V"
+    },
+    {
+     "item": "Jesuit Relations vol 40 (1653), Library header",
+     "state": "V"
+    },
+    {
+     "item": "History of the Catholic Church in Western Canada (1910), archive.org historyofcatholi0002reva",
+     "state": "S"
+    }
+   ],
+   "overlaps": [
+    "new-france-mission-born-christianity (ends 1650)",
+    "society-of-jesus-1650-1814"
+   ],
+   "recommendation": "enter as tradition, Tier 1; source pass for 1654-1760",
+   "question": "Start 1650, 1659, or 1763? Recommended: 1650"
+  },
+  {
+   "id": "NA-6",
+   "rank": 6,
+   "name": "The German and Dutch Lutheran and Reformed churches of colonial America",
+   "kind": "tradition",
+   "era": "8-9",
+   "span": "c.1650-1830",
+   "region": "New Amsterdam and the Hudson, Pennsylvania",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "tier": 2,
+   "sectionA": "Lutheran and Reformed by precedent; first Lutheran Ministerium convention 1748 held (V)",
+   "library_holds": [
+    "corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt",
+    "acrelius_history-of-new-sweden_reynolds1874.txt"
+   ],
+   "library_lacks": [
+    "Muhlenberg journals",
+    "Hallesche Nachrichten",
+    "German Reformed Coetus minutes",
+    "Otterbein and Albright"
+   ],
+   "evidence": [
+    {
+     "item": "Corwin/Dubbs/Hamilton 1895, Library lines 1898-1912 (Michaelius 1628)",
+     "state": "V"
+    },
+    {
+     "item": "Documentary History of the Lutheran Ministerium, archive.org documentaryhist00unkngoog, lines 366-400 (first convention 1748)",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "radical-pietism-and-the-brethren-dunkers-ephrata",
+    "swedish-lutherans-of-new-sweden",
+    "confessional-lutheran-revival-emigrations",
+    "dutch-neo-calvinism-secession-churches"
+   ],
+   "recommendation": "enter as one regional row, Tier 2",
+   "question": "One row, two, or lines? Recommended: one"
+  },
+  {
+   "id": "NA-7",
+   "rank": 7,
+   "name": "Native Christian communities of eastern North America",
+   "kind": "tradition (regional, cross-church; four marks)",
+   "era": "8-9",
+   "span": "1651-c.1830",
+   "region": "Massachusetts, Connecticut, New York, the Delaware country",
+   "countries": [
+    "United States"
+   ],
+   "river": "Independent, indigenous",
+   "tier": 2,
+   "sectionA": "by carriers' confessions; no Native statement held",
+   "library_holds": [
+    "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt",
+    "loskiel_history-of-mission-among-indians_latrobe1794.txt",
+    "heckewelder_narrative-of-mission-delaware-mohegan_1820.txt",
+    "brainerd_mirabilia-dei-inter-indicos-journal_bradford1746.txt",
+    "edwards_account-of-the-life-of-david-brainerd_worcester1793.txt"
+   ],
+   "library_lacks": [
+    "Eliot's own tracts and Indian Bible",
+    "Occom papers in full",
+    "Cherokee mission papers"
+   ],
+   "evidence": [
+    {
+     "item": "Love 1899, Library lines 905-935 (Natick 1651; church 1660)",
+     "state": "V-s"
+    },
+    {
+     "item": "Gookin, Historical Collections (written 1674), archive.org bim_eighteenth-century_historical-collections-o_gookin-daniel_1792, lines 6575-6590, 7088-7112",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "puritanism",
+    "the-evangelical-awakening-in-new-england",
+    "the-moravian-church-at-herrnhut",
+    "gap story Gnadenhutten 1782"
+   ],
+   "recommendation": "Tier 2; shape for Mark",
+   "question": "One regional row, a Natick gap story, or lines? Recommended: one row (gap story is the safer start)",
+   "marks": {
+    "beginning": "Natick 1651; church 1660 (Love, V-s)",
+    "carriers": "Eliot; Native teachers and rulers named by Gookin (V)",
+    "name": "praying Indians, praying towns (Gookin, V)",
+    "study": "Love 1899 (V-s)"
+   }
+  },
+  {
+   "id": "NA-8",
+   "rank": 8,
+   "name": "The Seven Towns and the Guaraní war (treaty of 1750)",
+   "kind": "story inside a tradition (society-of-jesus-1650-1814)",
+   "era": "8",
+   "span": "c.1750-1756 [S]",
+   "region": "Uruguay river towns",
+   "countries": [
+    "Paraguay",
+    "Argentina",
+    "Brazil",
+    "Uruguay"
+   ],
+   "river": "Latin West & Catholicism",
+   "tier": null,
+   "library_holds": [
+    "dobrizhoffer_account-of-the-abipones-v1_1822.txt",
+    "dobrizhoffer_historia-de-abiponibus-pars1-lat_1784.txt",
+    "muratori_relation-of-the-missions-of-paraguay_1759.txt",
+    "muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt"
+   ],
+   "library_lacks": [
+    "Guaraní voice",
+    "treaty text",
+    "Spanish and Portuguese accounts"
+   ],
+   "evidence": [
+    {
+     "item": "Dobrizhoffer vol 1, Library lines 1215-1345, 4745-4753",
+     "state": "V"
+    },
+    {
+     "item": "Muratori English 1759, Library lines 1145-1156",
+     "state": "V"
+    },
+    {
+     "item": "Ganson 2003; Furlong 1962",
+     "state": "V-s (bibliographic, per earlier sweep)"
+    }
+   ],
+   "overlaps": [
+    "society-of-jesus-1650-1814 (reductions as a line; war not told)"
+   ],
+   "recommendation": "add as documented story from Dobrizhoffer, limit stated",
+   "question": "Tell from the Jesuit side now, or hold? Recommended: tell now"
+  },
+  {
+   "id": "NA-9",
+   "rank": 9,
+   "name": "The Pueblo Revolt, 1680",
+   "kind": "gap story",
+   "era": "8",
+   "span": "1680; reconquest 1692-1694",
+   "region": "upper Rio Grande",
+   "countries": [
+    "United States"
+   ],
+   "river": "Catholic and Indigenous",
+   "library_holds": [],
+   "library_lacks": [
+    "every primary"
+   ],
+   "evidence": [
+    {
+     "item": "Bolton, Spanish Borderlands (1921), archive.org spanishborderla00bolt, lines 5885-5990",
+     "state": "V-s"
+    },
+    {
+     "item": "Hackett and Shelby, Otermin autos (1942)",
+     "state": "S"
+    }
+   ],
+   "overlaps": [],
+   "recommendation": "add once a primary is opened",
+   "question": "Add now on Bolton or wait? Recommended: wait"
+  },
+  {
+   "id": "NA-10",
+   "rank": 10,
+   "name": "Virginia, 1667: baptism does not make a slave free",
+   "kind": "gap story",
+   "era": "8",
+   "span": "September 1667",
+   "region": "Virginia",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant (Anglican), slave-born",
+   "library_holds": [],
+   "library_lacks": [
+    "any enslaved person's words before 1770"
+   ],
+   "evidence": [
+    {
+     "item": "Hening, Statutes at Large of Virginia vol 2, archive.org statutesatlargeb02virg, lines 18190-18215",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "the-black-church-in-america (starts 1770s)",
+    "the-methodist-revival"
+   ],
+   "recommendation": "add as gap story; source is the owners' law",
+   "question": "Tell a story whose only source is the law? Recommended: yes, said plainly"
+  },
+  {
+   "id": "NA-11",
+   "rank": 11,
+   "name": "Henry Alline and the Nova Scotia New Lights",
+   "kind": "gap story",
+   "era": "8",
+   "span": "1776-1784",
+   "region": "Nova Scotia",
+   "countries": [
+    "Canada"
+   ],
+   "river": "Protestant & Evangelical",
+   "library_holds": [],
+   "library_lacks": [
+    "Maritime Baptist and Congregational records"
+   ],
+   "evidence": [
+    {
+     "item": "Life and Journal of Henry Alline (1806), archive.org cihm_27898, lines 3007-3012, 3128-3133",
+     "state": "V"
+    },
+    {
+     "item": "Saunders, History of the Baptists of the Maritime Provinces (1902), archive.org historyofthebapt00saunuoft",
+     "state": "S"
+    }
+   ],
+   "overlaps": [
+    "the-baptists (Nova Scotia named once)",
+    "the-evangelical-awakening-in-new-england"
+   ],
+   "recommendation": "add as gap story",
+   "question": "Gap story now or wait for a British North America row? Recommended: now"
+  },
+  {
+   "id": "NA-12",
+   "rank": 12,
+   "name": "Briggs before the Presbytery of New York, December 1892",
+   "kind": "story inside a tradition (NA-2, once entered)",
+   "era": "9",
+   "span": "1891-1893 [S]",
+   "region": "New York",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "library_holds": [
+    "briggs_defence-before-the-presbytery-of-new-york_1893.txt",
+    "presbyterian-review_v2-no6-april-1881-inspiration.txt"
+   ],
+   "library_lacks": [
+    "Assembly verdicts"
+   ],
+   "evidence": [
+    {
+     "item": "Briggs 1893, Library lines 35-125, 219-228",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "fundamentalism-1910-1970s (Warfield, era 10)"
+   ],
+   "recommendation": "add with NA-2",
+   "question": "Add before NA-2? Recommended: wait"
+  },
+  {
+   "id": "NA-13",
+   "rank": 13,
+   "name": "Salem, 1692",
+   "kind": "story inside a tradition (NA-3, once entered)",
+   "era": "8",
+   "span": "1692",
+   "region": "Salem, Massachusetts",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "library_holds": [],
+   "library_lacks": [
+    "Mather, Wonders",
+    "Sewall diary",
+    "court records"
+   ],
+   "evidence": [
+    {
+     "item": "Calef, More Wonders (1700), in Salem Witchcraft (1865), archive.org b24879642, lines 10160-10172",
+     "state": "V"
+    }
+   ],
+   "overlaps": [],
+   "recommendation": "add with NA-3, from Calef and Mather together",
+   "question": "As NA-12"
+  },
+  {
+   "id": "NA-14",
+   "rank": 14,
+   "name": "Who: Marie de l'Incarnation; Junipero Serra; John Eliot",
+   "kind": "Who",
+   "era": "8",
+   "span": "1639-1672; 1769-1784; 1646-1690 [S]",
+   "region": "Quebec; California; Massachusetts",
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "river": "Latin West & Catholicism; Protestant & Evangelical",
+   "library_holds": [
+    "marie-de-l-incarnation-quebec lettres t1, t2",
+    "palou_life-and-apostolic-labors-of-junipero-serra_williams1913.txt",
+    "palou_relacion-historica-vida-junipero-serra-spa_1787.txt"
+   ],
+   "library_lacks": [
+    "Eliot's own works"
+   ],
+   "evidence": [
+    {
+     "item": "Marie tome 2, Library",
+     "state": "V"
+    },
+    {
+     "item": "Palou 1913, Library line 4363 (Serra's letter from San Diego, 3 July 1769)",
+     "state": "V"
+    }
+   ],
+   "overlaps": [
+    "told within: Marie, none; Serra, colonial-latin-american-devotional-catholicism (one pointer); Eliot, none"
+   ],
+   "recommendation": "Marie and Serra: Who with their rows; Eliot: wanted",
+   "question": "Enter as Whos now or with rows? Recommended: with rows"
+  },
+  {
+   "id": "NA-15",
+   "rank": 15,
+   "name": "Labels: Pilgrims, Great Awakening, Second Great Awakening, Cane Ridge",
+   "kind": "label or search name",
+   "era": "7-9",
+   "span": "",
+   "region": "New England; the frontier",
+   "countries": [
+    "United States"
+   ],
+   "river": "Protestant & Evangelical",
+   "library_holds": [],
+   "library_lacks": [],
+   "evidence": [
+    {
+     "item": "world-census.json rows puritanism, the-evangelical-awakening-in-new-england, the-second-great-awakening-and-camp-meeting-worl; search-names.json (34 rows, none of these)",
+     "state": "V"
+    }
+   ],
+   "overlaps": [],
+   "recommendation": "add as search names",
+   "question": "none"
+  }
+ ],
+ "holds": [
+  {
+   "id": "H-1",
+   "name": "Eastern Christians in North America before 1906",
+   "kind": "hold",
+   "source_wanted": "parish and diocesan records; an English life of Alexis Toth [S]"
+  },
+  {
+   "id": "H-2",
+   "name": "French Louisiana and the Illinois country, 1699-1803",
+   "kind": "hold",
+   "source_wanted": "Thwaites vols 59-71; the 1724 Code Noir"
+  },
+  {
+   "id": "H-3",
+   "name": "Spanish Florida Franciscan missions, 1573-1704",
+   "kind": "hold",
+   "source_wanted": "Pareja, Confesionario (1612) [S]; Bolton gives outline (V-s)"
+  },
+  {
+   "id": "H-4",
+   "name": "The Cherokee: missions, Worcester, Removal",
+   "kind": "hold",
+   "source_wanted": "Springplace mission records; Cherokee Phoenix"
+  },
+  {
+   "id": "H-5",
+   "name": "The Pueblo Revolt primary",
+   "kind": "hold",
+   "source_wanted": "Hackett and Shelby, Otermin autos"
+  },
+  {
+   "id": "H-6",
+   "name": "Middle and Southern colonies' awakening; Separate Baptists",
+   "kind": "hold",
+   "source_wanted": "Separate Baptists' records; Davies held (V)"
+  },
+  {
+   "id": "H-7",
+   "name": "A regional row of British North America after 1763",
+   "kind": "hold",
+   "source_wanted": "Loyalist, Methodist and Kirk records; History of the Presbyterian Church in the Dominion of Canada (1885) located [S]"
+  },
+  {
+   "id": "H-8",
+   "name": "The Doukhobors' move to Canada, 1899",
+   "kind": "hold",
+   "source_wanted": "Russian pass; papersrelatingto00cana located [S]"
+  }
+ ]
+}
