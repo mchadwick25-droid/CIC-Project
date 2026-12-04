@@ -7309,3 +7309,16 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The first pass of the engine's pages was audited and found unfaithful to the signed design in places, so the pages were written again whole and hold only what Mark ruled. The table is how every other rule of the old homes gets his word.
 
 **Not changed.** The four old homes. No brief has run on the engine.
+
+## 2026-12-04 — The brief engine and the dark focus: the trial decides (Mark)
+
+**Asked (Mark, 2026-12-04).** "how are we protecting from the overly dark focus our kits one and two had. we want to speak from the sources, and the most dramatic is the suffering that we want to include, but we also want positive or less dard peices balanced, even earlier". Then: "if the new engine balances better then we can leave it".
+
+**What the engine holds.** The share of each theme comes from a count of the subject's own record (`Engine/Focus.md`), an outsider's account does not set the proportions, and bar 27 and 28 block a brief whose weight is not their record's or that leaves out the faith, generosity or daily life the record holds. Nothing sets where the lighter material falls. The carry-over table dropped Kit 3's line that the opening "leans positive"; that drop rested on F3, which governs how much and not where. No seat is asked whether a brief sounds darker than it would trust.
+
+**Options put.** A, leave the design as signed and let the trial show it. B, add now, by change order, a line that spreads each theme across the brief as their record spreads it, and a seat question on darkness. C, talk it through more.
+
+**Decided (Mark, 2026-12-04).** "a". The design stands. The trial tests it twice: the checks must block the Kit 1 Scattered Households, which he judged too dark, and he hears the Scattered Households written new. If it still opens or runs dark, option B is brought back with that brief as evidence.
+
+**Not changed.** No page of the engine.
+
