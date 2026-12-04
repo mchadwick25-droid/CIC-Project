@@ -439,6 +439,15 @@ works:
   confidence: assigned
   note: The awakening's Black poet in her own first edition, the Whitefield elegy included.
   source_file: wheatley_poems-on-various-subjects-religious-and-moral_bell1773.txt
+- row_id: wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763--plain-and-faithful-narrative
+  work: Wheelock, A Plain and Faithful Narrative of the Indian Charity-School (1763)
+  author: wheelock-eleazar
+  locus: the whole text
+  role: context
+  confidence: needs-ruling
+  note: Wheelock's own printed narrative of his school for Native pupils, 1763. S-23 is not
+    yet on the tree; whether the entry takes the text is the tree's question. OCR fair.
+  source_file: wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763.txt
 - row_id: whitefield_two-first-parts-of-his-life-with-journals_1756--the-two-first-parts-of-his-life-with-his-journals-whitefield-2
   work: The Two First Parts of his Life, with his Journals (Whitefield, 1756 revision)
   author: whitefield

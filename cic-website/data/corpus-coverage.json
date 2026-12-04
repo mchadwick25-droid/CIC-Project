@@ -25976,6 +25976,14 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Ecclesiastical Records, State of New York, vol. I (1901)",
+          "author": "new-york-state-historian",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1901)."
+        },
+        {
           "work": "Canones Synodi Dordrechtanae (the Canons of Dort), Latin, in Niemeyer's Collectio confessionum, second placement",
           "author": "niemeyer",
           "role": "tradition",
@@ -26110,6 +26118,14 @@
           "confidence": "assigned",
           "source_file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
           "rights": "Public Domain"
+        },
+        {
+          "work": "Michaelius, letter from Manhattan, 8 August 1628 (Versteeg, 1904)",
+          "author": "versteeg",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904); the letter itself is of 1628."
         },
         {
           "work": "Voetius' Catechisatie over den Heidelbergschen Catechismus, v1 (catechism questions 1-68 (misery, redemption, the creed through the ascension and the church))",
@@ -32897,6 +32913,30 @@
           "rights": "Public Domain (published 1837, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Hallesche Nachrichten, new edition, vol. 1 (1886)",
+          "author": "hallesche-nachrichten",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886)."
+        },
+        {
+          "work": "Hallesche Nachrichten, new edition, vol. 2 (1895)",
+          "author": "hallesche-nachrichten",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1895); the year 1895 is printed on the title page; the copyright line beneath it names the Ministerium and gives no year."
+        },
+        {
+          "work": "Hallesche Reports, new edition, vol. 1 (Schaeffer's English, 1882)",
+          "author": "hallesche-nachrichten",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1882); the title page's copyright line is of 1882 and has lapsed by date."
+        },
+        {
           "work": "Hochmann von Hochenau, Confession of Faith (Detmold, 1702), German facsimile with literal English",
           "author": "hochmann",
           "role": "context",
@@ -33419,6 +33459,22 @@
           "confidence": "assigned",
           "source_file": "wesley-j_journal-v2_curnock1909.txt",
           "rights": "Public Domain (published 1916, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'Permission Granted to Digitize Item')"
+        },
+        {
+          "work": "Zeisberger, Diary, vol. I (Bliss, 1885)",
+          "author": "zeisberger",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "zeisberger_diary-v1_bliss1885.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1885)."
+        },
+        {
+          "work": "Zeisberger, Diary, vol. II (Bliss, 1885)",
+          "author": "zeisberger",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "zeisberger_diary-v2_bliss1885.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1885)."
         },
         {
           "work": "A Manual of Doctrine (Zinzendorf's second catechism; English 1742)",
@@ -34247,6 +34303,14 @@
           "confidence": "assigned",
           "source_file": "wheatley_poems-on-various-subjects-religious-and-moral_bell1773.txt",
           "rights": "Public Domain (published 1773, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'Not in copyright. The Library knows of no copyright restrictions on this item.')"
+        },
+        {
+          "work": "Wheelock, A Plain and Faithful Narrative of the Indian Charity-School (1763)",
+          "author": "wheelock-eleazar",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1763)."
         },
         {
           "work": "The Two First Parts of his Life, with his Journals (Whitefield, 1756 revision)",
@@ -35637,6 +35701,30 @@
       "status": "Pre-Survey Candidate",
       "works": [
         {
+          "work": "Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway",
+          "author": "alline-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "alline-henry_sermon-preached-at-port-midway_1783.txt",
+          "rights": "Public Domain (pd-us-by-date: published in the 1780s, whichever digit is read, and before 1931)."
+        },
+        {
+          "work": "Alline, Hymns and Spiritual Songs, third edition (1797)",
+          "author": "alline-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "alline-henry_hymns-and-spiritual-songs_1797.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1797)."
+        },
+        {
+          "work": "Alline, The Life and Journal (1806)",
+          "author": "alline-henry",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "alline-henry_life-and-journal_1806.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1806); the page after the title prints a Massachusetts copyright deposit notice of 18 December of the thirtieth year of the Independence (Hayden & Shead), which is the original edition's own and has lapsed by date."
+        },
+        {
           "work": "An Appeal to the Public for Religious Liberty (1773)",
           "author": "backus-isaac",
           "role": "tradition",
@@ -35853,6 +35941,14 @@
           "rights": "Public Domain (published 1793, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
         },
         {
+          "work": "Saunders, History of the Baptists of the Maritime Provinces (1902)",
+          "author": "saunders",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1902); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations and Confirmations (1610-1612)",
           "author": "smyth",
           "role": "tradition",
@@ -35931,6 +36027,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1767); the archive.org record's rights field reads 'Domaine public' (Bibliothèque Sainte-Geneviève)"
         },
         {
+          "work": "Documentos para la historia de México, 3a serie, tomo 1 (1856): the New Mexico papers",
+          "author": "documentos-para-la-historia-de-mexico",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "The Life of Saint Rose of Lima (Faber's series, 1847; American edition 1855)",
           "author": "faber-fw",
           "role": "context",
@@ -35969,6 +36073,14 @@
           "confidence": "provisional",
           "source_file": "garcia-pelaez_memorias-historia-reyno-de-guatemala-t2-spa_1852.txt",
           "rights": "Public Domain (pd-us-by-date: published 1852); the archive.org record reads 'NOT IN COPYRIGHT'"
+        },
+        {
+          "work": "Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (1911)",
+          "author": "hackett",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1911). The item opens with JSTOR's Early Journal Content notice, which says the work is \"made freely available to everyone in the world\" and that \"people may post this content online or redistribute in any way for non-commercial purposes\"; the rights here rest on the date."
         },
         {
           "work": "Vita mirabilis et mors pretiosa Rosae de S. Maria Limensis (1664)",
@@ -36073,6 +36185,14 @@
           "confidence": "provisional",
           "source_file": "toro_compendio-vida-juan-macias-spa_1689.txt",
           "rights": "Public Domain (published 1689, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'http://creativecommons.org/publicdomain/mark/1.0/')"
+        },
+        {
+          "work": "Vetancurt, Teatro mexicano, vol. II: Chronica de la Provincia del Santo Evangelio de Mexico (1697)",
+          "author": "vetancurt",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1697)."
         },
         {
           "work": "Vieira, Cartas, tomo 1 (1735)",
@@ -36711,6 +36831,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1655); the archive.org record carries the Public Domain Mark (licenseurl publicdomain/mark/1.0)"
         },
         {
+          "work": "Guilday, The Life and Times of John Carroll, vol. I (1922)",
+          "author": "guilday",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "guilday_life-and-times-of-john-carroll-v1_1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922)."
+        },
+        {
+          "work": "Guilday, The Life and Times of John Carroll, vol. II (1922)",
+          "author": "guilday",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "guilday_life-and-times-of-john-carroll-v2_1922.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1922)."
+        },
+        {
           "work": "Allwydd neu agoriad (Welsh Catholic devotional book, 1670)",
           "author": "hughes-john-1615-1686",
           "role": "tradition",
@@ -36733,6 +36869,22 @@
           "confidence": "needs-ruling",
           "source_file": "irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt",
           "rights": "Public Domain (pd-us-by-date: published 1748). The archive.org record carries no rights field and no licence. No reproduction or microfilm notice is printed in the file: I read the last 60 lines and searched the whole file for 'microfilm', 'reproduc', 'reference only', 'filmed', 'copyright' and 'all rights', with no hit."
+        },
+        {
+          "work": "Histoire de l'Hôtel-Dieu de Québec (1751)",
+          "author": "juchereau",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1751); the archive.org record carries a public-domain mark (creativecommons.org/publicdomain/mark/1.0)."
+        },
+        {
+          "work": "La Tour, Mémoires sur la vie de M. de Laval, premier évêque de Québec (1761)",
+          "author": "la-tour-bertrand",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1761)."
         },
         {
           "work": "Letters of St. Alphonsus de Liguori, vol. I (English, 1891)",
@@ -36927,6 +37079,22 @@
           "rights": "Public Domain (pd-us-by-date: published 1887); the archive.org record is tagged NOT_IN_COPYRIGHT"
         },
         {
+          "work": "Mandements des évêques de Québec, vol. II",
+          "author": "quebec-bishops",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Mandements des évêques de Québec, vol. III",
+          "author": "quebec-bishops",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Quesnel, Réflexions morales, tome 1 (1693), as the book condemned by Unigenitus",
           "author": "quesnel",
           "role": "context",
@@ -36983,6 +37151,38 @@
           "rights": "Public Domain"
         },
         {
+          "work": "Saint-Vallier, Estat present de l'Eglise et de la colonie françoise dans la Nouvelle France (1688)",
+          "author": "saint-vallier",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1688)."
+        },
+        {
+          "work": "Saint-Vallier, Estat présent de l'Église et de la colonie française dans la Nouvelle-France (Quebec reprint, 1856)",
+          "author": "saint-vallier",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1856); the 1688 text it reprints is older still."
+        },
+        {
+          "work": "Shea, Life and Times of John Carroll (History of the Catholic Church in the United States, vol. II, 1763-1815), 1888",
+          "author": "shea",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "shea_history-of-the-catholic-church-in-the-united-states-v2_1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888)."
+        },
+        {
+          "work": "Shortt and Doughty (eds.), Documents relating to the Constitutional History of Canada, 1759-1791 (1907)",
+          "author": "shortt-doughty",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1907). The sibling archive.org record documentsrelatin00publuoft of the same 1907 printing is tagged NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Soli Muratori, Vita del proposto Lodovico Antonio Muratori (Naples, 1758): the Life",
           "author": "soli-muratori",
           "role": "tradition",
@@ -37035,6 +37235,14 @@
           "confidence": "provisional",
           "source_file": "baxter_reliquiae-baxterianae_sylvester1696.txt",
           "rights": "Public Domain (published 1696, more than 95 years ago; public domain by date under the project's rolling rule; the item's own rights statement reads 'NOT_IN_COPYRIGHT')"
+        },
+        {
+          "work": "Beardsley, Life and Correspondence of Samuel Seabury (1881)",
+          "author": "beardsley",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "beardsley_life-and-correspondence-of-samuel-seabury_1881.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1881)."
         },
         {
           "work": "Life and Correspondence of the Right Reverend Samuel Seabury, D.D., first Bishop of Connecticut, and of the Episcopal Church in the United States of America (second edition, Boston, 1881)",
@@ -37093,6 +37301,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1884). The archive.org record carries no possible-copyright-status or licence field. The book prints no copyright or 'all rights reserved' line in the OCR, and a search of the whole OCR for years 1931 to 2029 finds none."
         },
         {
+          "work": "Journals of the General Conventions of the Protestant Episcopal Church, 1784-1814 (1817)",
+          "author": "episcopal-church-usa",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1817)."
+        },
+        {
           "work": "Pietas Hallensis: the orphan-house narrative (1705 English)",
           "author": "francke",
           "role": "context",
@@ -37107,6 +37323,14 @@
           "confidence": "provisional",
           "source_file": "gregory-alfred_robert-raikes-journalist-and-philanthropist_1877.txt",
           "rights": "Public Domain (pd-us-by-date: published 1877); the archive.org record is tagged NOT_IN_COPYRIGHT"
+        },
+        {
+          "work": "Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September 1667 declaring that baptism of slaves does not exempt them from bondage",
+          "author": "hening",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "hening_statutes-at-large-of-virginia-v2_1823.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1823)."
         },
         {
           "work": "An Historical Account of the Incorporated Society for the Propagation of the Gospel in Foreign Parts (1730)",
@@ -37221,6 +37445,46 @@
           "rights": "Public Domain (pd-us-by-date: published 1901); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Perry (ed.), Historical Collections relating to the American Colonial Church, vol. I, Virginia (1870)",
+          "author": "perry",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "perry_historical-collections-american-colonial-church-v1-virginia_1870.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1870)."
+        },
+        {
+          "work": "Perry (ed.), Historical Collections relating to the American Colonial Church, vol. II, Pennsylvania (1871)",
+          "author": "perry",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "perry_historical-collections-american-colonial-church-v2-pennsylvania_1871.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1871)."
+        },
+        {
+          "work": "Perry (ed.), Historical Collections relating to the American Colonial Church, vol. III, Massachusetts (1873)",
+          "author": "perry",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "perry_historical-collections-american-colonial-church-v3-massachusetts_1873.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1873)."
+        },
+        {
+          "work": "Perry (ed.), Historical Collections relating to the American Colonial Church, vol. IV, Maryland (1878)",
+          "author": "perry",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "perry_historical-collections-american-colonial-church-v4-maryland_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878)."
+        },
+        {
+          "work": "Perry (ed.), Historical Collections relating to the American Colonial Church, vol. V, Delaware (1878)",
+          "author": "perry",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "perry_historical-collections-american-colonial-church-v5-delaware_1878.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1878)."
+        },
+        {
           "work": "A Candid Narrative of the Rise and Progress of the Herrnhuters (1753)",
           "author": "rimius",
           "role": "context",
@@ -37275,6 +37539,14 @@
           "confidence": "provisional",
           "source_file": "welsh-prayer-book_llyfr-gweddi-gyffredin-cym_1664.txt",
           "rights": "Public Domain (pd-us-by-date: published 1664); the archive.org record carries no rights field, so the imprint date is the basis"
+        },
+        {
+          "work": "White, Memoirs of the Protestant Episcopal Church in the United States of America (1820)",
+          "author": "white-william",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "white-william_memoirs-of-the-protestant-episcopal-church_1820.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1820)."
         },
         {
           "work": "A Practical View of the Prevailing Religious System of Professed Christians (1797)",
@@ -38734,6 +39006,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1837); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September 1667 declaring that baptism of slaves does not exempt them from bondage",
+          "author": "hening",
+          "role": "antecedent",
+          "confidence": "needs-ruling",
+          "source_file": "hening_statutes-at-large-of-virginia-v2_1823.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1823)."
+        },
+        {
           "work": "An Historical Account of the S.P.G. (1730), the chapters on the instruction of Negroes and the Codrington bequest",
           "author": "humphreys",
           "role": "antecedent",
@@ -38810,6 +39090,14 @@
           "confidence": "assigned",
           "source_file": "finney_memoirs-of-rev-charles-g-finney_1876.txt",
           "rights": "Public Domain (pd-us-by-date: published 1876); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
+        },
+        {
+          "work": "McDonnold, History of the Cumberland Presbyterian Church (Nashville, 1888)",
+          "author": "mcdonnold",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888)."
         },
         {
           "work": "McGready, Narrative of the Commencement and Progress of the Revival of 1800 (letter of 23 October 1801)",
@@ -40324,6 +40612,30 @@
           "rights": "Public Domain (pd-us-by-date: published 1849). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line and no reservation of rights (searched for \"copyright\", \"reproduction\", \"all rights reserved\"; none found beyond the Google preamble), and no year from 1931 on appears anywhere in the text."
         },
         {
+          "work": "Concilii plenarii Baltimorensis II, acta et decreta (1868)",
+          "author": "baltimore-plenary-council-ii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1868)."
+        },
+        {
+          "work": "Acta et decreta Concilii plenarii Baltimorensis tertii (1886)",
+          "author": "baltimore-plenary-council-iii",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1886)."
+        },
+        {
+          "work": "Concilia provincialia Baltimori habita ab anno 1829 usque ad annum 1849, editio altera (1851)",
+          "author": "baltimore-provincial-councils",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1851)."
+        },
+        {
           "work": "Butler, Additions to the Historical Memoirs, vol. III (1821)",
           "author": "butler-charles",
           "role": "tradition",
@@ -40444,6 +40756,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1870); the archive.org record says possible-copyright-status NOT_IN_COPYRIGHT, and the imprint date agrees"
         },
         {
+          "work": "Leo XIII, The Great Encyclical Letters (1903)",
+          "author": "leo-xiii",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "leo-xiii_great-encyclical-letters_benziger1903.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1903)."
+        },
+        {
           "work": "Histoire des religieuses carmélites de Compiègne (posthumous, 1836)",
           "author": "marie-de-l-incarnation-compiegne",
           "role": "tradition",
@@ -40538,6 +40858,38 @@
           "confidence": "provisional",
           "source_file": "clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt",
           "rights": "Public Domain (published 1814, more than 95 years ago; public domain by date under the project's rolling rule; the item carries no rights field, so the date rule alone applies)"
+        },
+        {
+          "work": "Mandements des évêques de Québec, vol. III",
+          "author": "quebec-bishops",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Mandements des évêques de Québec, vol. IV",
+          "author": "quebec-bishops",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1888); the archive.org record is tagged NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Shea, History of the Catholic Church in the United States, vol. III (1808/1815-1843), 1890",
+          "author": "shea",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "shea_history-of-the-catholic-church-in-the-united-states-v3_1890.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1890)."
+        },
+        {
+          "work": "Shea, History of the Catholic Church in the United States, vol. IV (1844-1866), 1892",
+          "author": "shea",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "shea_history-of-the-catholic-church-in-the-united-states-v4_1892.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1892)."
         },
         {
           "work": "Constitutions and Usages of the Reformed Cistercians of La Trappe (1894)",
@@ -41002,6 +41354,38 @@
           "rights": "Public Domain (pd-us-by-date: published 1872); the archive.org record carries no rights field, so the imprint date is the basis"
         },
         {
+          "work": "Apess, A Son of the Forest (1829)",
+          "author": "apess-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "apess-william_son-of-the-forest_1829.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1829)."
+        },
+        {
+          "work": "Apess, Eulogy on King Philip (1836)",
+          "author": "apess-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "apess-william_eulogy-on-king-philip_1836.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1836); the host record says the Library of Congress is unaware of any copyright restrictions."
+        },
+        {
+          "work": "Apess, Indian Nullification of the unconstitutional Laws of Massachusetts (1835)",
+          "author": "apess-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "apess-william_indian-nullification-marshpee_1835.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1835)."
+        },
+        {
+          "work": "Apess, The Experiences of Five Christian Indians of the Pequod Tribe (1833)",
+          "author": "apess-william",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1833)."
+        },
+        {
           "work": "The Life of Jabez Bunting, D.D., with notices of contemporary persons and events; by his son, Thomas Percival",
           "author": "bunting-t-p",
           "role": "context",
@@ -41024,6 +41408,14 @@
           "confidence": "provisional",
           "source_file": "clowes_journals-of-william-clowes_1844.txt",
           "rights": "Public Domain (pd-us-by-date: published 1844); the archive.org record says possible-copyright-status The Library of Congress is unaware of any copyright restrictions for this item., and the imprint date agrees"
+        },
+        {
+          "work": "Peter Jones, Life and Journals of Kah-ke-wa-quo-na-by (1860)",
+          "author": "jones-peter",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1860)."
         },
         {
           "work": "History of the African Methodist Episcopal Church; edited by Rev. C. S. Smith (vol. I)",
@@ -45875,6 +46267,254 @@
           "confidence": "provisional",
           "source_file": "jesuit-relations_thwaites-v40-fra-eng_1896-1901.txt",
           "rights": "Public Domain (pd-us-by-date: published 1898); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 41: Lower Canada, Iroquois: 1654-1656",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v41-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 42: Lower Canada, Iroquois: 1632-1657",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v42-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 43: Lower Canada, Iroquois: 1656-1657",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v43-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 44: Iroquois, Lower Canada: 1656-1658",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v44-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 45: Lower Canada, Acadia, Iroquois, Ottawas: 1659-1660",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v45-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 46: Lower Canada, Ottawas, Canadian Interior: 1659-1661",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v46-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 47: Iroquois, Lower Canada: 1661-1663",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v47-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 48: Lower Canada, Ottawas: 1662-1664",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v48-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 49: Lower Canada, Iroquois: 1663-1665",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v49-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 50: Lower Canada, Iroquois, Ottawas: 1664-1667",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v50-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 51: Ottawas, Lower Canada, Iroquois: 1666-1668",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v51-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 52: Lower Canada, Iroquois, Ottawas: 1667-1669",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v52-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 53: Lower Canada, Iroquois: 1669-1670",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v53-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 54: Iroquois, Ottawas, Lower Canada: 1669-1671",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v54-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 55: Lower Canada, Iroquois, Ottawas: 1670-1672",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v55-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 56: Lower Canada, Iroquois, Ottawas, Hudson Bay: 1671-1672",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v56-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 57: Hurons, Iroquois, Ottawas: 1672-73",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v57-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 58: Ottawas, Lower Canada, Iroquois: 1672-1674",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v58-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1899); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 59: Lower Canada, Illinois, Ottawas: 1673-1677",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v59-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 60: Lower Canada, Illinois, Iroquois, Ottawas: 1675-1677",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v60-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 61: All Missions: 1677-1680",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v61-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 62: Lower Canada, Iroquois, Ottawas: 1681-1683",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v62-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 63: Lower Canada, Iroquois: 1667-1687",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v63-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 64: Ottawas, Lower Canada, Iroquois, Illinois: 1689-1695",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v64-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 65: Lower Canada, Mississippi Valley: 1696-1702",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v65-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 66: Illinois, Louisiana, Iroquois, Lower Canada: 1702-1712",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v66-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 67: Lower Canada, Abenakis, Louisiana: 1716-1727",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v67-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 68: Lower Canada, Crees, Louisiana: 1720-1736",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v68-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 69: All Missions: 1710-1756",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v69-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 70: All Missions: 1747-1764",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v70-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1900); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
+        },
+        {
+          "work": "The Jesuit Relations and Allied Documents (Thwaites), Vol. 71: Lower Canada, Illinois: 1759-1791; Miscellaneous Data",
+          "author": "jesuit-relations",
+          "role": "tradition",
+          "confidence": "provisional",
+          "source_file": "jesuit-relations_thwaites-v71-fra-eng_1896-1901.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1901); the archive.org record carries a public-domain licenseurl (licenses/publicdomain)"
         },
         {
           "work": "Lettres edifiantes et curieuses: Memoires de la Chine, tome 19",

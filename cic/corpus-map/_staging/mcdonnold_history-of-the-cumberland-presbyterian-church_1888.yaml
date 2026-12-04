@@ -1,0 +1,13 @@
+source_file: mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt
+assignments:
+- row_id: mcdonnold_history-of-the-cumberland-presbyterian-church_1888--history-of-the-cumberland-presbyterian-church
+  work: McDonnold, History of the Cumberland Presbyterian Church (Nashville, 1888)
+  author: mcdonnold
+  locus: the whole text; Chapter I at file line 1331
+  atlas_ids:
+  - the-second-great-awakening-and-camp-meeting-worl
+  role: context
+  confidence: needs-ruling
+  note: A Cumberland Presbyterian's history of his church, which grew out of the revival of 1800. S-10
+    is not yet on the tree; whether this text belongs on the camp-meeting entry as context is the tree's
+    question. OCR good.

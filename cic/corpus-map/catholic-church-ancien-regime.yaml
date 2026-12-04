@@ -309,6 +309,28 @@ works:
   note: The Discalced Carmelites' own history, written by the order's general historian and
     printed in 1655. Within this entry's window (1650-1815).
   source_file: francisco-de-santa-maria_reforma-de-los-descalzos-t2-spa_1655.txt
+- row_id: guilday_life-and-times-of-john-carroll-v1_1922--life-and-times-v1
+  work: Guilday, The Life and Times of John Carroll, vol. I (1922)
+  author: guilday
+  locus: the whole volume, from file line 12
+  role: context
+  confidence: needs-ruling
+  note: 'Guilday''s 1922 life of John Carroll, first archbishop of Baltimore, with many of
+    Carroll''s own letters printed in the text. The candidate is not yet on the tree: whether
+    this entry carries Carroll and the early American church is the tree''s question. OCR
+    good.'
+  source_file: guilday_life-and-times-of-john-carroll-v1_1922.txt
+- row_id: guilday_life-and-times-of-john-carroll-v2_1922--life-and-times-v2
+  work: Guilday, The Life and Times of John Carroll, vol. II (1922)
+  author: guilday
+  locus: the whole volume, from file line 12
+  role: context
+  confidence: needs-ruling
+  note: 'Guilday''s 1922 life of John Carroll, first archbishop of Baltimore, with many of
+    Carroll''s own letters printed in the text. The candidate is not yet on the tree: whether
+    this entry carries Carroll and the early American church is the tree''s question. OCR
+    good.'
+  source_file: guilday_life-and-times-of-john-carroll-v2_1922.txt
 - row_id: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670--allwydd-neu-agoriad-welsh-catholic-devotional-book-1670
   work: Allwydd neu agoriad (Welsh Catholic devotional book, 1670)
   author: hughes-john-1615-1686
@@ -345,6 +367,24 @@ works:
     no author or printer is named in the legible text, and the record's James Pulleine, D.D.
     is unverified. Held ahead of S-14 (Catholic Ireland rows).
   source_file: irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt
+- row_id: juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751--histoire-hotel-dieu
+  work: Histoire de l'Hôtel-Dieu de Québec (1751)
+  author: juchereau
+  locus: the history from the avant-propos, file line 137
+  role: tradition
+  confidence: provisional
+  note: The Hôtel-Dieu nuns' history of their house, printed at Montauban in 1751; the title
+    page gives no author, the host record names Juchereau de Saint-Ignace. OCR fair.
+  source_file: juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751.txt
+- row_id: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761--memoires-laval
+  work: La Tour, Mémoires sur la vie de M. de Laval, premier évêque de Québec (1761)
+  author: la-tour-bertrand
+  locus: the twelve books from host line 200, file line 191
+  role: tradition
+  confidence: provisional
+  note: An eighteenth-century life of Laval, the first bishop of Quebec, printed in 1761 and
+    attributed by the host record to Bertrand de La Tour. OCR fair.
+  source_file: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt
 - row_id: liguori_letters-v1_grimm1891--letters-of-st-alphonsus-de-liguori-vol-i-english-1891
   work: Letters of St. Alphonsus de Liguori, vol. I (English, 1891)
   author: liguori
@@ -626,6 +666,25 @@ works:
   note: The New France church's bishops in their own pastoral letters from 1659. Within this
     entry's window (1650-1815); the tree has no New France entry after 1650.
   source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888--mandements-vol-2
+  work: Mandements des évêques de Québec, vol. II
+  author: quebec-bishops
+  locus: the mandements from the first bishop's mandement d'entrée, file line 261
+  role: tradition
+  confidence: provisional
+  note: 'Vol. II of the Quebec bishops'' pastoral letters: Pontbriand, Briand, d''Esglis,
+    Hubert and Bailly, 1741 to the early 1800s. Within this entry''s window (1650-1815).'
+  source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888.txt
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888--mandements-vol-3
+  work: Mandements des évêques de Québec, vol. III
+  author: quebec-bishops
+  locus: the mandements from the first bishop's mandement d'entrée, file line 414
+  role: tradition
+  confidence: provisional
+  note: 'Vol. III of the Quebec bishops'' pastoral letters: Plessis, Panet and Signay, 1806
+    to 1850. Its first letters (from 1806) fall before 1815, so it is placed on the ancien-régime
+    entry; most of the volume is later, which the tree may rule on.'
+  source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt
 - row_id: quesnel_nouveau-testament-avec-des-reflexions-morales-t1-fra_1693--quesnel-reflexions-morales-as-condemned-text
   work: Quesnel, Réflexions morales, tome 1 (1693), as the book condemned by Unigenitus
   author: quesnel
@@ -722,6 +781,52 @@ works:
 
     '
   source_file: roman-missal_england1843.txt
+- row_id: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688--estat-present-1688
+  work: Saint-Vallier, Estat present de l'Eglise et de la colonie françoise dans la Nouvelle
+    France (1688)
+  author: saint-vallier
+  locus: the bishop's letter from host line 156 (this file's line 168); add 12 to host line
+    numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The second bishop of Quebec's own printed report of his diocese and the colony, 1688.
+    The Paris printing; its OCR reads the long s as f, so the 1856 Quebec reprint is held
+    beside it.
+  source_file: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt
+- row_id: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856--estat-present-1856
+  work: Saint-Vallier, Estat présent de l'Église et de la colonie française dans la Nouvelle-France
+    (Quebec reprint, 1856)
+  author: saint-vallier
+  locus: the bishop's letter from host line 447 (this file's line 459); add 12 to host line
+    numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The 1856 Quebec reprint of the second bishop of Quebec's report of 1688, with good
+    OCR; the same text as the 1688 file.
+  source_file: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856.txt
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v2_1888--history-v2-carroll
+  work: Shea, Life and Times of John Carroll (History of the Catholic Church in the United
+    States, vol. II, 1763-1815), 1888
+  author: shea
+  locus: the whole volume, from file line 12
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the United States from 1763 to 1815, built
+    round John Carroll, printed in 1888. The candidate is not yet on the tree: whether this
+    entry carries the Carroll-era American church is the tree''s question. OCR good.'
+  source_file: shea_history-of-the-catholic-church-in-the-united-states-v2_1888.txt
+- row_id: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907--constitutional-history-of-canada
+  work: Shortt and Doughty (eds.), Documents relating to the Constitutional History of Canada,
+    1759-1791 (1907)
+  author: shortt-doughty
+  locus: the capitulations of 1759 and 1760 from file line 978; the Treaty of Paris from 7768;
+    the Quebec Act from 33003
+  role: context
+  confidence: needs-ruling
+  note: 'The British documents that settled the Catholic Church''s place in Canada after the
+    conquest: the capitulations, the Treaty of Paris and the Quebec Act. Whether context on
+    the ancien-régime entry is the right shelf is the tree''s question. OCR fair.'
+  source_file: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907.txt
 - row_id: soli-muratori_vita-del-proposto-lodovico-antonio-muratori-ita_napoli1758--soli-muratori-vita-del-muratori
   work: 'Soli Muratori, Vita del proposto Lodovico Antonio Muratori (Naples, 1758): the Life'
   author: soli-muratori

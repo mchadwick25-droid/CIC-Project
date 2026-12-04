@@ -1769,6 +1769,126 @@ A fresh Opus reviewer that took no part in the batch read all 49 headers, read t
 
 Rights sample (reviewer's table, condensed): Hening v1 1809, Hamor 1615 (host says 1860 reprint, flagged), Eekhof 1913 and 1920, Mather 1855/1853, Winslow 1916, Griffis 1922, Sumner 1845 and Browne 1903 (preambles stripped, Sumner byte-checked), Sagard 1865 (host record): all ok; the seventeenth-century prints are host-dated, as their headers say; White, Pareja and Winslow identical to the host. No file is dated 1931 or later, and no 1931 text is staged early.
 
+## Eras 7 to 9 sweep, batch 2 (2026-12-04): North America, eras 8 and 9
+
+120 files, 19,174,558 words (counted on the host text kept), for the North American candidates of the sweep's merged record: S-10 (the Presbyterians), S-11 (the Catholic Church in the United States), S-12 and S-30 (the Episcopal Church and Seabury), S-13 (the Catholic Church in Canada after 1650), S-22 (the German and Dutch churches), S-23 (the Native Christian communities), the stories S-35 (Salem), S-54 (Virginia, 1667), S-55 (the Pueblo Revolt) and S-56 (Alline), and what batch 1 left to it: S-09's Increase Mather, Stiles, Dwight and the disestablishment acts, Hening vol. II, and Bayly and Shepard in Massachusett. Each file came in the way the Library is populated: header, registry entry, queue row and, where an entry covers the date of writing, a staging row. Each body was checked byte for byte against a second fresh download from the host. The search, the hosts and the word count of every file are in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch2/Search_Log.md`. Every file has a printed or recorded date of 1930 or earlier; nothing dated 1931 is staged. None of these candidates is on the tree yet: where an entry covers the date of writing the staging row is `needs-ruling` (or `provisional` where an earlier volume of the same series already sits on that entry); where none does, the text is held with no shelf.
+
+**Mark's rules, as carried out.** An open source in any language is a primary source: the French, Latin, Spanish, German, Dutch, Massachusett and Mohawk texts below are held beside any English. The date is read from the title page, or the page image where the OCR loses it; where neither shows it, the header says the host record gave it. Later matter was stripped and named in each header: Google preambles (Akins, Archaeologia Americana vol. 2, Documentos, Schlatter, Concilia Baltimori, Baltimore III's front notice, Force vol. IV, Woodward vol. II), bound-in later matter in Beardsley (214 lines before the half-title, 53 lines of loan slips after the end), a pasted newspaper clipping in La Tour, a binder's card in the Alline sermon. Host banners and library stamps were left in place, as each header says.
+
+### S-09, S-35, S-54: New England after 1650, Salem, Virginia 1667
+
+| want | file | date read | note |
+|---|---|---|---|
+| S-54, the act of 1667 | `hening_statutes-at-large-of-virginia-v2_1823.txt` | 1823 (title page: the New-York printing; the host record says 1809) | The act "declaring that baptisme of slaves doth not exempt them from bondage", September 1667, host lines 18190-18213. Shelf: the Church of England entry (`tradition`) and `the-black-church-in-america` (`antecedent`), both `needs-ruling`. The source is the owners' law; the enslaved appear only as its subject |
+| S-35, S-09: Cotton Mather, Wonders of the Invisible World, with Increase Mather's Further Account and Cases of Conscience | `mather-cotton_wonders-of-the-invisible-world-with-increase-mather-further-account_smith1862.txt` | 1862 (title-page image) | Further Account from host line 7497, Cases of Conscience from 7520. No shelf |
+| S-35: Increase Mather, Cases of Conscience (Boston 1693) | `mather-increase_cases-of-conscience-concerning-evil-spirits_1693.txt` | 1693 (title-page image, last digit clipped; host record 1693) | Early English Books scan; last page image and OCR show no notice. OCR poor: the 1862 text above is the reading copy |
+| S-09: Increase Mather, Illustrious Providences (1684) | `mather-increase_remarkable-providences-essay-for-the-recording-of-illustrious-providences_offor1856.txt` | 1856 (title page) | Offor's introduction of 1855 kept (before the line). No shelf |
+| S-09: Increase Mather, The Order of the Gospel (Boston 1700) | `mather-increase_order-of-the-gospel_1700.txt` | 1700 (title-page image) | No notice; OCR poor. No shelf |
+| S-35: Burr, Narratives of the Witchcraft Cases | `burr_narratives-of-the-witchcraft-cases-1648-1706_1914.txt` | 1914 | Lawson (7578), Brattle (8464), Calef (14149), Hale (19823) and others, host lines in the header. No shelf |
+| S-35: Woodward, Records of Salem Witchcraft, vols. I-II | `woodward_records-of-salem-witchcraft-v1_1864.txt`; `-v2_1864.txt` | 1864 | Vol. I is cut from a scan that binds both volumes; vol. II is from another scan. The court papers. No shelf |
+| S-09: Stiles, Literary Diary, vols. 1-3 | `stiles_literary-diary-v1_dexter1901.txt` to `-v3` | 1901 | 1769 to 1795. No shelf |
+| S-09: Dwight, Travels in New-England and New-York, vols. 1-4 | `dwight-timothy_travels-in-new-england-and-new-york-v1_1821.txt`, `-v2_1821`, `-v3_1822`, `-v4_1822` | 1821-1822 (title pages; vol. 4's year is faint in the image) | Vol. 4 holds the letters on the religion of New England (host line 16625 on). No shelf |
+| S-09: the disestablishment acts | `thorpe_federal-and-state-constitutions-v1_1909.txt`; `-v3_1909.txt` | 1909 | Connecticut 1818, Art. VII "Of Religion" (vol. 1, host 36665-36700); Massachusetts 1780 Art. III and Amendment Art. XI of 1833 (vol. 3, host 40027-40050, 41645). No shelf |
+| S-09: Meyer, Church and State in Massachusetts 1740-1833 | `meyer-jacob_church-and-state-in-massachusetts-1740-1833_1930.txt` | 1930 (title page, copyright line, preface 20 May 1930) | First printing. No shelf |
+
+### S-10: the Presbyterian churches
+
+| want | file | date read | note |
+|---|---|---|---|
+| Synod minutes, the Adopting Act, the schism of 1741 | `presbyterian-church-usa_records-1706-1788_1841.txt` | 1841 (the dated Advertisement; the title page shows no year) | Adopting Act 1729 at host 6469-6620; the Protestation of 1741 at 11139. No shelf |
+| Hodge, Constitutional History, Parts I-II | `hodge_constitutional-history-of-the-presbyterian-church-pt1_1839.txt`; `-pt2_1840.txt` | 1839, 1840 | A partisan study. Scans with "do not photocopy" labels were passed over. No shelf |
+| The Old and New School division, 1837 | `baird-samuel_collection-of-the-acts-deliverances-and-testimonies-presbyterian_1856.txt` | 1856 (first edition; the 1858 second was passed over) | The acts of 1837 at host 52204-53781. No shelf |
+| Cumberland Presbyterians | `mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt` | 1888 | `the-second-great-awakening-and-camp-meeting-worl`, context, needs-ruling |
+| Makemie's Narrative (1707) | `force_tracts-and-other-papers-v4-with-makemie-narrative-of-a-new-and-unusual-american-imprisonment_1846.txt` | 1846 (title page; copyright entry 1847) | Force's reprint with the 1707 title page, host 9290-12199. The scan the host dates 1707 is an incomplete later reprint, and `tractsotherpaper04forc` is a photo-reprint: neither taken. No shelf |
+
+### S-11: the Catholic Church in the United States
+
+| want | file | date read | shelf |
+|---|---|---|---|
+| Shea, History, vols. 1-4 | `shea_history-of-the-catholic-church-in-the-united-states-v1_1886.txt`, `-v2_1888`, `-v3_1890`, `-v4_1892` | copyright 1886 (vol. 1, a printing not before July 1892: it carries Corrigan's introduction of 14 July 1892, kept, before the line); 1888, 1890, 1892 | vol. 1 none; vol. 2 (1763-1815) `catholic-church-ancien-regime`, context; vols. 3-4 `catholic-church-long-nineteenth-century`, context; all needs-ruling. Vol. 2 has no volume number on its title page |
+| Guilday, Life and Times of John Carroll, vols. 1-2 | `guilday_life-and-times-of-john-carroll-v1_1922.txt`; `-v2_1922.txt` | 1922 | `catholic-church-ancien-regime`, context, needs-ruling. Prints Carroll's letters |
+| The Baltimore councils (Latin) | `baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt`; `baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt`; `baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt` | 1851, 1868, 1886 | `catholic-church-long-nineteenth-century`, tradition, needs-ruling. The plenary councils carry their English pastoral letters |
+| The letter on "Americanism", 1899 | `leo-xiii_great-encyclical-letters_benziger1903.txt` | 1903 | Testem benevolentiae in English at host 19428; Longinqua oceani (1895) at 13999. `catholic-church-long-nineteenth-century`, tradition, provisional |
+
+### S-12 and S-30: the Episcopal Church
+
+| want | file | date read | shelf |
+|---|---|---|---|
+| White, Memoirs (1820) | `white-william_memoirs-of-the-protestant-episcopal-church_1820.txt` | 1820 (copyright page; the title page's year is garbled) | `restoration-georgian-church-of-england`, context (published after the window), needs-ruling. Seabury at host 3015-3030, 4060-4110 |
+| Beardsley, Seabury (1881) | `beardsley_life-and-correspondence-of-samuel-seabury_1881.txt` | 1881 | the same, context. The consecration at Aberdeen, 14 November 1784, host 6590-6600, 6748-6760; the Concordat 6808-6845. Batch 3, which merged first, holds the second edition of the same year (`beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt`); both are kept |
+| Convention journals 1784-1814 | `episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817.txt` | 1817 | the same, tradition, needs-ruling |
+| SPG and colonial church papers | `perry_historical-collections-american-colonial-church-v1-virginia_1870.txt`, `-v2-pennsylvania_1871`, `-v3-massachusetts_1873`, `-v4-maryland_1878`, `-v5-delaware_1878` | 1870-1878 | the same, tradition, provisional (Humphreys's SPG history sits there). Vol. 1 has papers on the baptism of slaves at host 13070-13078, 15637-15640, 16905-16925 (for S-54). Vol. 2's number is taken from a sibling scan |
+
+### S-13: the Catholic Church in Canada after 1650
+
+| want | file | date read | shelf |
+|---|---|---|---|
+| Relations vols. 41-71 | `jesuit-relations_thwaites-v41-fra-eng_1896-1901.txt` to `-v71-` (31 files) | 1899 (vols. 41-58), 1900 (59-70), 1901 (71), from the copyright line or the imprint | `society-of-jesus-1650-1814`, tradition, provisional, as vols. 36-40. 1654 to 1791: Lower Canada, the Iroquois and Ottawa missions, the Illinois country and Louisiana. Vols. 72-73 (index) not taken |
+| Saint-Vallier, Estat présent (1688), with the 1856 Quebec reprint | `saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt`; `-fra_1856.txt` | 1688 (title page and privilege); 1856 | `catholic-church-ancien-regime`, tradition, provisional (beside the mandements vol. 1). The 1688 OCR reads the long s as f; the 1856 reprint is the clean witness |
+| La Tour, Mémoires sur la vie de M. de Laval | `la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt` | 1761 | the same |
+| Histoire de l'Hôtel-Dieu de Québec | `juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751.txt` | 1751 (host record; the privilege registered 24 December 1751) | the same. The title page names no author; the dedication is signed by the nuns of the Hôtel-Dieu; the attribution is the host record's |
+| Mandements of the bishops of Quebec, vols. 2-4 | `quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888.txt`, `-v3-`, `-v4-` | 1888 | vol. 2 (1741-1804) ancien régime, provisional; vol. 3 (1806-1850) on both the ancien-régime entry (provisional) and the nineteenth-century entry (needs-ruling); vol. 4 (1850-1870) nineteenth century, needs-ruling |
+| The Conquest and the Quebec Act | `shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907.txt` | 1907 | `catholic-church-ancien-regime`, context, needs-ruling. The capitulations' articles on religion (host 1068, 1992), the Treaty of Paris (8608), the Quebec Act (33120-33145), French and English |
+| The Acadians | `casgrain_un-pelerinage-au-pays-d-evangeline-fra_1887.txt`; `akins_selections-from-the-public-documents-of-nova-scotia_1869.txt` | 1887; 1869 | No shelf. The Toronto scan of Akins opens with a microfilm form of 1977 and was passed over for the Google scan |
+
+### S-22: the German and Dutch churches
+
+| want | file | date read | language | shelf |
+|---|---|---|---|---|
+| Hallesche Nachrichten, vols. 1-2 | `hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt`; `-v2-deu_mann-schmucker1895.txt` | 1886; 1895 | deu | `german-pietism-spener-francke-halle`, tradition, needs-ruling (most reports fall after 1750) |
+| The same in English | `hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882.txt` | 1882 | eng (Schaeffer's translation) | the same |
+| Pennsylvania Ministerium | `lutheran-ministerium-of-pennsylvania_documentary-history-1748-1821_1898.txt` | 1898 | eng (translated from the German protocols) | none |
+| Coetus minutes | `german-reformed-coetus-of-pennsylvania_minutes-and-letters-1747-1792_1903.txt` | 1903 | eng | none |
+| Schlatter | `schlatter-michael_getrouw-verhaal-van-den-waren-toestant-nld_1751.txt`; `harbaugh_life-of-rev-michael-schlatter_1857.txt` | 1751 (Amsterdam, title-page image); 1857 | nld; eng | none |
+| Ecclesiastical Records of New York, vols. 1-6 | `new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt` to `-v6_1905.txt` | 1901-1905 | eng | vol. 1 `dutch-further-reformation-and-refuge-culture`, tradition, needs-ruling; vols. 2-6 none. Vol. 1 prints Michaelius's letter to Smoutius (11 August 1628) at host 4921 and Megapolensis's letters from 15760 |
+| **S-39, Michaelius in Dutch** (batch 1's "not found") | `versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt` | 1904 | nld, eng | `dutch-further-reformation-and-refuge-culture`, tradition, needs-ruling. The whole of Michaelius's letter of 8 August 1628 to Joannes Foreest in Dutch (host 1672-2268) and English (2280-2864). This is the Foreest letter, not the Smoutius letter of 11 August |
+
+### S-23: the Native Christian communities
+
+| want | file | date read | language | shelf |
+|---|---|---|---|---|
+| Bayly in Massachusett | `bayly-lewis_practice-of-piety-manitowompae-pomantamoonk-wam_eliot1685.txt` | 1685 (title-page image; the host record says 1665) | wam | none. OCR poor: a pointer to the page images |
+| Shepard in Massachusett | `shepard-thomas_sincere-convert-sampwutteahae-quinnuppekompauaenin-wam_1689.txt` | 1689 (title-page image) | wam | none. OCR poor |
+| Gookin, Doings and Sufferings of the Christian Indians (1677) | `american-antiquarian-society_archaeologia-americana-v2-with-gookin-doings-and-sufferings-of-the-christian-indians_1836.txt` | 1836 | eng | none. Gookin at host 60895-65738 |
+| Gookin, Historical Collections (1674) | `massachusetts-historical-society_collections-ser1-v1-v2-with-gookin-historical-collections-of-the-indians_1806.txt` | 1806 (vol. I); 1810 (vol. II, bound with it) | eng | none. The praying towns at host 13076 |
+| Mayhew, Indian Converts | `mayhew-experience_indian-converts_1727.txt` | 1727 | eng | none. The John Carter Brown copy; the other scan is a 1976 facsimile |
+| William Apess (Pequot), own voice | `apess-william_son-of-the-forest_1829.txt`; `apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833.txt`; `apess-william_indian-nullification-marshpee_1835.txt`; `apess-william_eulogy-on-king-philip_1836.txt` | 1829, 1833, 1835, 1836 | eng | `nineteenth-century-methodism`, tradition, needs-ruling |
+| Peter Jones (Kahkewaquonaby), own voice | `jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt` | 1860 | eng | the same |
+| Zeisberger's Diary, vols. 1-2 | `zeisberger_diary-v1_bliss1885.txt`; `-v2_bliss1885.txt` | 1885 | eng | `the-moravian-church-at-herrnhut`, tradition, provisional (as Loskiel) |
+| Mohawk: St John's Gospel | `norton-john_gospel-according-to-saint-john-mohawk-moh_1818.txt` | 1818 (title pages; the host record says 1812) | moh | none. The American Bible Society printing; no translator printed |
+| Mohawk: the Book of Common Prayer with Brant's Mark | `church-of-england_book-of-common-prayer-in-mohawk-and-english-moh-eng_brant1787.txt` | 1787 | moh, eng | none |
+| Wheelock, Plain and Faithful Narrative | `wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763.txt` | 1763 | eng | `the-evangelical-awakening-in-new-england`, context, needs-ruling (the second review's note: S-23 is the more natural home) |
+
+### S-55 and S-56: the Pueblo Revolt and Henry Alline
+
+| want | file | date read | language | shelf |
+|---|---|---|---|---|
+| S-55, Vetancurt, Teatro Mexicano: the Chronica | `vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697.txt` | 1697 (title-page image) | spa | `colonial-latin-american-devotional-catholicism`, tradition, needs-ruling. New Mexico at host 11780-12660, the rising of 1680 at 12109-12585. OCR poor. The Menologio is not in this volume; the 1870 reprint holds no New Mexico text |
+| S-55, Documentos para la historia de México, 3a serie, t. 1 | `documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt` | 1856 | spa | the same, tradition, needs-ruling. Zárate Salmerón's Relaciones (6376), Escalante's letter (12940) with the account of 1680 (13051) and Vargas's restoration (13470-14400) |
+| S-55, Hackett, "The Revolt of the Pueblo Indians of New Mexico in 1680" | `hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt` | October 1911 | eng | the same, context, needs-ruling |
+| S-56, Alline's own words | `alline-henry_life-and-journal_1806.txt`; `alline-henry_hymns-and-spiritual-songs_1797.txt`; `alline-henry_sermon-preached-at-port-midway_1783.txt` | 1806; 1797 (third edition, Dover); 1783 (host record; the year's last digit is smudged in the image) | eng | `the-baptists`, tradition, needs-ruling (Alline was a New Light preacher; many of his followers became Baptists). The journal's "13th or 14th day of April, 1776" at host 3007 and "whole boat-loads" at 3133. The sermon's title page reads "Port-Midway" |
+| S-56, the answer to Two Mites | `scott-jonathan_brief-view-of-the-religious-tenets-two-mites_1784.txt` | 1784 (title-page image) | eng | none. A Congregational minister's answer, quoting Two Mites at length |
+| S-56, Saunders | `saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt` | 1902 | eng | `the-baptists`, context, needs-ruling |
+
+### Original-language sources: found, and searched and not found
+
+- **Found and vendored:** French (Saint-Vallier 1688, La Tour 1761, the Hôtel-Dieu 1751, the mandements, Casgrain 1887, the Relations' originals, the French of Shortt and Doughty); Latin (the Baltimore councils, the Relations' Latin letters); Spanish (Vetancurt 1697, the Documentos of 1856); German (the Hallesche Nachrichten); Dutch (Schlatter 1751, Michaelius 1628 in Versteeg); Massachusett (Bayly 1685, Shepard 1689); Mohawk (St John 1818, the prayer book 1787).
+- **Searched, not found open:** Sigüenza y Góngora's Mercurio volante (1693) in Spanish (only Leonard's edition of 1932, not open under the line); the Otermín autos in Spanish or English before the line (Hackett and Shelby, 1942, is not open); the Berichte der Leopoldinen-Stiftung (German letters from Catholic missionaries in America), on archive.org; Eekhof's De Hervormde Kerk in Noord-Amerika vol. 2; Michaelius's letter to Smoutius in Dutch; Alline's Two Mites (1781) on archive.org; Occom's Choice Collection of Hymns (1774).
+
+### Searched and not found, located and not taken
+
+- **Not found** (where looked is in the search log): Two Mites on archive.org (a full-view scan is on HathiTrust, record 100313019, which refuses this client: for a person with a browser); Alline's Liverpool sermon of 1782 as a separate scan on archive.org (Canadiana's viewer lists "A sermon on a day of thanksgiving preached at Liverpool", oocihm.90803, not mirrored on archive.org; its author was not read: for a person with a browser); the Leopoldinen Berichte; Eekhof vol. 2; Occom's hymns of 1774; the Mercurio volante of 1693; any Pueblo voice of 1680 before the line (the declarations in the Otermín autos are printed in English only in 1942); a Wampanoag or Massachusett voice beyond the mission texts, apart from Apess (Pequot) and the Mashpee petitions inside Indian Nullification.
+- **Located, not taken:** the Mohawk prayer book of 1715 (`ayer_421_m815_c54_1715`), a readable earlier edition beside the 1787; Aupaumut's Narrative of an Embassy in the Memoirs of the Historical Society of Pennsylvania vol. II (1827, `memoirshistoric06penngoog`); the 1859 reprint of the Massachusetts Historical Society's Collections vol. I (`collectionsv1mass`, better OCR); Alline's Hymns of 1802; Gosselin, Vie de Mgr de Laval (1890, 2 vols.); Twitchell, Spanish Archives of New Mexico (1914, a calendar); Dowden (1884) and Overton (1902), left for batch 3's Scotland, which has since brought both in; the Relations' index, vols. 72-73.
+- **Hosts for a person with a browser:** HathiTrust (Two Mites), Canadiana's viewer, the John Carter Brown Library (the Mercurio volante), ANNO of the Austrian National Library (the Leopoldinen Berichte).
+- **Held for Mark:** nothing; no upload carries a licence that restricts a text open by date.
+
+### What will need our own English
+
+Every text above in French, Latin, Spanish, German and Dutch, and the Massachusett and Mohawk texts (the poor-OCR ones from the page images). English texts printed before 1931 are also given in modern English when quoted (INTAKE.md).
+
+### File checks (two Opus reviewers, 2026-12-04)
+
+Two Opus reviewers split the 89 files the helpers vendored; every body they downloaded (all 47 in the second half, 7 in the first) matched the host once the stated stripping was allowed for, and every located line they tried landed where claimed. They found three blocking points, all fixed: the Woodward vol. I header wrongly said vol. II came from the same scan; Shea vol. 1 was dated 1886 though it carries an introduction of 1892 (now "copyright 1886; this printing not before July 1892", the introduction kept, both before the line); the Massachusetts Historical Society file's vol. II is the reprint of 1810, not of 1806 (header, registry and queue row corrected). Shelf notes acted on: White's Memoirs moved to `context`; the Ecclesiastical Records vol. 1 and the Documentos moved to `tradition`; the Hallesche vol. 2 rights line reworded. Left for the tree's ruling: the Hening act and the Convention journals on the Church of England entry, the Hallesche reports after 1750 on the Halle entry, and Wheelock. The 31 Relations volumes were vendored by the batch thread from the same scan series as vols. 1-40: byte counts equal to the host's, two downloads identical, title pages read for subtitle and year.
 ## Eras 7 to 9 sweep, batch 3 (2026-12-04): Western and Northern Europe, eras 8 and 9
 
 188 files, 31,988,563 words (counted on the host text kept), for the sweep's candidates S-02 (Scotland after 1650, the Free Church inside the era 9 row), S-14 (Catholic Ireland 1650-1906) with S-103 (the Church of Ireland and the Ulster Presbyterians), S-15 (English and Welsh Catholics after 1650), S-16 (German liberal theology), S-18 (the Waldensians after 1655), S-19 (the Nordic state churches after 1650), S-20 (the Welsh chapels after 1815), S-21 (the New Church after 1815), and the stories S-30 (Seabury at Aberdeen), S-45 (Saint-Médard), S-57 (Egede), S-58 (Matamoros), S-70 ("Covenanters") and S-99 (Catholic Spain and Portugal at home). The record of the search, the hosts reached and the checks is in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch3/Search_Log.md`.

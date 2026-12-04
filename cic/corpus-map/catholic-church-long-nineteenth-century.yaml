@@ -56,6 +56,41 @@ works:
     Catholicity, by a Spanish Catholic writer of the 1840s; the English is the translators',
     not Balmes's own words. Held ahead of S-99 (Catholic Spain and Portugal at home).
   source_file: balmes_protestantism-and-catholicity-compared_burns1849.txt
+- row_id: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868--plenary-council-ii
+  work: Concilii plenarii Baltimorensis II, acta et decreta (1868)
+  author: baltimore-plenary-council-ii
+  locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 5808
+    to about 7062
+  role: tradition
+  confidence: needs-ruling
+  note: 'The acts and decrees of the Second Plenary Council of Baltimore (1866), in Latin
+    with an English pastoral letter, printed in 1868. The candidate is not yet on the tree:
+    whether this entry carries the American bishops'' own legislation is the tree''s question.
+    OCR fair.'
+  source_file: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt
+- row_id: baltimore-plenary-council-iii_acta-et-decreta-lat_1886--plenary-council-iii
+  work: Acta et decreta Concilii plenarii Baltimorensis tertii (1886)
+  author: baltimore-plenary-council-iii
+  locus: the whole volume, from file line 13; the English Pastoral Letter at file lines 4814
+    to 6524
+  role: tradition
+  confidence: needs-ruling
+  note: 'The acts and decrees of the Third Plenary Council of Baltimore (1884), in Latin with
+    an English pastoral letter, printed in 1886. The candidate is not yet on the tree: whether
+    this entry carries the American bishops'' own legislation is the tree''s question. OCR
+    fair.'
+  source_file: baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt
+- row_id: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851--concilia-provincialia
+  work: Concilia provincialia Baltimori habita ab anno 1829 usque ad annum 1849, editio altera
+    (1851)
+  author: baltimore-provincial-councils
+  locus: the decrees of the councils, from file line 961 (host line 999)
+  role: tradition
+  confidence: needs-ruling
+  note: 'The decrees of the seven provincial councils of Baltimore, 1829 to 1849, printed
+    in Latin in 1851. The candidate is not yet on the tree: whether this entry carries the
+    American bishops'' own legislation is the tree''s question. OCR fair.'
+  source_file: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt
 - row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821--butler-additions-to-the-historical-memoirs-vol-iii-1821
   work: Butler, Additions to the Historical Memoirs, vol. III (1821)
   author: butler-charles
@@ -287,6 +322,17 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 277, Bernadette Soubirous: Lasserre, Our Lady of Lourdes, in English.'
   source_file: lasserre_our-lady-of-lourdes_1870.txt
+- row_id: leo-xiii_great-encyclical-letters_benziger1903--great-encyclical-letters
+  work: Leo XIII, The Great Encyclical Letters (1903)
+  author: leo-xiii
+  locus: Testem benevolentiae (To Cardinal Gibbons, 22 January 1899), file lines 19439 to
+    about 19980
+  role: tradition
+  confidence: provisional
+  note: Leo XIII's encyclicals in English, 1903, including Testem benevolentiae (1899) to
+    the American hierarchy through Cardinal Gibbons, and Longinqua oceani (1895). The English
+    text is a translation. OCR fair.
+  source_file: leo-xiii_great-encyclical-letters_benziger1903.txt
 - row_id: marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836--histoire-des-religieuses-carmelites-de-compiegne-posthumous
   work: Histoire des religieuses carmélites de Compiègne (posthumous, 1836)
   author: marie-de-l-incarnation-compiegne
@@ -449,6 +495,48 @@ works:
   note: The restored Society enters the next century's church; on the boundary of the two
     windows.
   source_file: clement-xiv_bulls-suppression-and-restoration-of-the-jesuits-lat-eng_1814.txt
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888--mandements-vol-3-after-1815
+  work: Mandements des évêques de Québec, vol. III
+  author: quebec-bishops
+  locus: the letters from 1815 to 1850 in the same volume
+  role: tradition
+  confidence: needs-ruling
+  note: The same volume's letters from 1815 to 1850 (Plessis, Panet and Signay) fall within
+    this entry's window. S-13, the Catholic Church in Canada after 1650, is not yet on the
+    tree.
+  source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888--mandements-vol-4
+  work: Mandements des évêques de Québec, vol. IV
+  author: quebec-bishops
+  locus: the mandements from the first bishop's mandement d'entrée, file line 321
+  role: tradition
+  confidence: needs-ruling
+  note: 'Vol. IV of the Quebec bishops'' pastoral letters: Turgeon and Baillargeon, 1850 to
+    1870, wholly after 1815. The nineteenth-century entry is the candidate; this is not yet
+    confirmed.'
+  source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888.txt
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v3_1890--history-v3
+  work: Shea, History of the Catholic Church in the United States, vol. III (1808/1815-1843),
+    1890
+  author: shea
+  locus: the whole volume, from file line 12
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the United States from the division of
+    Baltimore (1808) and Carroll''s death (1815) to 1843, printed in 1890. The candidate is
+    not yet on the tree: whether this entry carries the American church of those years is
+    the tree''s question. OCR good.'
+  source_file: shea_history-of-the-catholic-church-in-the-united-states-v3_1890.txt
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v4_1892--history-v4
+  work: Shea, History of the Catholic Church in the United States, vol. IV (1844-1866), 1892
+  author: shea
+  locus: the whole volume, from file line 12
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the United States from 1844 to 1866, printed
+    in 1892. The candidate is not yet on the tree: whether this entry carries the American
+    church of those years is the tree''s question. OCR good.'
+  source_file: shea_history-of-the-catholic-church-in-the-united-states-v4_1892.txt
 - row_id: trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894--constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-1894
   work: Constitutions and Usages of the Reformed Cistercians of La Trappe (1894)
   author: trappists
