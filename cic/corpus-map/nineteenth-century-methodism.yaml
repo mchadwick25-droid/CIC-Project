@@ -21,6 +21,43 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 222, Hugh Bourne: a Life.'
   source_file: antliff_life-of-the-venerable-hugh-bourne_1872.txt
+- row_id: apess-william_son-of-the-forest_1829--son-of-the-forest
+  work: Apess, A Son of the Forest (1829)
+  author: apess-william
+  locus: the whole text
+  role: tradition
+  confidence: needs-ruling
+  note: A Pequot Methodist preacher's own account of his life and conversion, first printed
+    1829. S-23 is not yet on the tree; whether the entry takes the text is the tree's question.
+    OCR good.
+  source_file: apess-william_son-of-the-forest_1829.txt
+- row_id: apess-william_eulogy-on-king-philip_1836--eulogy-on-king-philip
+  work: Apess, Eulogy on King Philip (1836)
+  author: apess-william
+  locus: the whole text
+  role: tradition
+  confidence: needs-ruling
+  note: A Pequot Methodist preacher's address on King Philip, printed 1836. S-23 is not yet
+    on the tree; whether the entry takes the text is the tree's question. OCR good.
+  source_file: apess-william_eulogy-on-king-philip_1836.txt
+- row_id: apess-william_indian-nullification-marshpee_1835--indian-nullification
+  work: Apess, Indian Nullification of the unconstitutional Laws of Massachusetts (1835)
+  author: apess-william
+  locus: the whole text
+  role: tradition
+  confidence: needs-ruling
+  note: A Pequot Methodist preacher's account of the Marshpee affair, printed 1835. S-23 is
+    not yet on the tree; whether the entry takes the text is the tree's question. OCR good.
+  source_file: apess-william_indian-nullification-marshpee_1835.txt
+- row_id: apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833--five-christian-indians
+  work: Apess, The Experiences of Five Christian Indians of the Pequod Tribe (1833)
+  author: apess-william
+  locus: the whole text
+  role: tradition
+  confidence: needs-ruling
+  note: Apess's own experience and those of four other Pequot Christians, printed 1833. S-23
+    is not yet on the tree; whether the entry takes the text is the tree's question. OCR good.
+  source_file: apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833.txt
 - row_id: bunting-t-p_life-of-jabez-bunting-v1_1859--the-life-of-jabez-bunting-d-d-with-notices-of-contemporary
   work: The Life of Jabez Bunting, D.D., with notices of contemporary persons and events;
     by his son, Thomas Percival
@@ -78,6 +115,16 @@ works:
     formation_confidence: Documented
   note: 'Era 9 row 222, William Clowes: his Journals.'
   source_file: clowes_journals-of-william-clowes_1844.txt
+- row_id: jones-peter_life-and-journals-of-kahkewaquonaby_1860--life-and-journals
+  work: Peter Jones, Life and Journals of Kah-ke-wa-quo-na-by (1860)
+  author: jones-peter
+  locus: the whole text; his brief account of himself from file line 110
+  role: tradition
+  confidence: needs-ruling
+  note: An Ojibwe (Mississauga) Methodist missionary's own journals, from the 1820s, printed
+    1860. S-23 is not yet on the tree; whether the entry takes the text is the tree's question.
+    OCR good.
+  source_file: jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt
 - row_id: payne_history-of-the-african-methodist-episcopal-church-v1_1891--history-of-the-african-methodist-episcopal-church-edited-by
   work: History of the African Methodist Episcopal Church; edited by Rev. C. S. Smith (vol.
     I)

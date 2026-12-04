@@ -1,0 +1,13 @@
+source_file: perry_historical-collections-american-colonial-church-v5-delaware_1878.txt
+assignments:
+- row_id: perry_historical-collections-american-colonial-church-v5-delaware_1878--colonial-church-v5
+  work: Perry (ed.), Historical Collections relating to the American Colonial Church, vol. V, Delaware
+    (1878)
+  author: perry
+  locus: the whole volume, from file line 12
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: tradition
+  confidence: provisional
+  note: The Delaware volume of Perry's collection of the colonial church's own letters and papers, including
+    SPG papers, printed in 1878. Humphreys's SPG history is already on this entry. OCR fair.

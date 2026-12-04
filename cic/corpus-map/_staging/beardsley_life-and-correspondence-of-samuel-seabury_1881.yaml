@@ -1,0 +1,14 @@
+source_file: beardsley_life-and-correspondence-of-samuel-seabury_1881.txt
+assignments:
+- row_id: beardsley_life-and-correspondence-of-samuel-seabury_1881--life-and-correspondence
+  work: Beardsley, Life and Correspondence of Samuel Seabury (1881)
+  author: beardsley
+  locus: the consecration at Aberdeen (14 November 1784), file lines 6387-6397 and 6545-6557; the Concordate,
+    file lines 6559-6642
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: context
+  confidence: needs-ruling
+  note: 'Beardsley''s 1881 life of Samuel Seabury, with his consecration at Aberdeen on 14 November 1784
+    and the Concordate with the Scottish bishops. The candidate is not yet on the tree: whether this entry
+    carries the American Episcopal church is the tree''s question. OCR good.'

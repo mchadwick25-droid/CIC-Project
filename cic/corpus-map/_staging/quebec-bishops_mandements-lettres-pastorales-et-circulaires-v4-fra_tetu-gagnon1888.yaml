@@ -1,0 +1,11 @@
+source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888.txt
+assignments:
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888--mandements-vol-4
+  work: 'Mandements des évêques de Québec, vol. IV'
+  author: quebec-bishops
+  locus: 'the mandements from the first bishop''s mandement d''entrée, file line 321'
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'Vol. IV of the Quebec bishops'' pastoral letters: Turgeon and Baillargeon, 1850 to 1870, wholly after 1815. The nineteenth-century entry is the candidate; this is not yet confirmed.'

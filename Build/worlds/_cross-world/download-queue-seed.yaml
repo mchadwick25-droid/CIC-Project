@@ -33287,6 +33287,1326 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 1 follow-up, 2026-12-04: archive.org metadata read, title pages read, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
+  - title: Selections from the Public Documents of the Province of Nova Scotia
+    author: Thomas B. Akins (ed.)
+    translator: ''
+    year: '1869'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the provincial papers on the Acadians and their removal, 1714-1768.'
+    url: https://archive.org/details/selectionsfromp00akingoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: akins_selections-from-the-public-documents-of-nova-scotia_1869.txt
+  - title: Hymns and Spiritual Songs (third edition)
+    author: Henry Alline
+    translator: ''
+    year: '1797'
+    world: none (S-56, held ahead of its entry)
+    why: 'S-56: Alline''s hymns, the songs of the New Light movement in Nova Scotia.'
+    url: https://archive.org/details/sspiritualso00alli
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: alline-henry_hymns-and-spiritual-songs_1797.txt
+  - title: The Life and Journal of the Rev. Mr. Henry Alline
+    author: Henry Alline
+    translator: ''
+    year: '1806'
+    world: none (S-56, held ahead of its entry)
+    why: 'S-56: Alline''s own account of his conversion and the New Light awakening in Nova Scotia.'
+    url: https://archive.org/details/cihm_27898
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: alline-henry_life-and-journal_1806.txt
+  - title: A Sermon preached on the 19th of Feb. 1783 at Fort-Midway
+    author: Henry Alline
+    translator: ''
+    year: '1783'
+    world: none (S-56, held ahead of its entry)
+    why: 'S-56: a sermon by Alline, printed at Halifax.'
+    url: https://archive.org/details/cihm_92040
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: alline-henry_sermon-preached-at-port-midway_1783.txt
+  - title: 'Archaeologia Americana, vol. II (with Gookin, Doings and Sufferings of the Christian Indians)'
+    author: 'American Antiquarian Society; Daniel Gookin (paper)'
+    translator: ''
+    year: '1836'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: Gookin on the Praying Indians in King Philip''s War.'
+    url: https://archive.org/details/archaeologiaame00amergoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: american-antiquarian-society_archaeologia-americana-v2-with-gookin-doings-and-sufferings-of-the-christian-indians_1836.txt
+  - title: 'Eulogy on King Philip'
+    author: 'William Apes (Apess)'
+    translator: ''
+    year: '1836'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: Apess''s Eulogy on King Philip, 1836.'
+    url: https://archive.org/details/eulogyonkingphil00apes_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: apess-william_eulogy-on-king-philip_1836.txt
+  - title: 'The Experiences of Five Christian Indians of the Pequod Tribe'
+    author: 'William Apes (Apess)'
+    translator: ''
+    year: '1833'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: Pequot Christians'' own accounts, 1833.'
+    url: https://archive.org/details/bp_1327104
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833.txt
+  - title: 'Indian Nullification of the unconstitutional Laws of Massachusetts, relative to the Marshpee Tribe'
+    author: 'William Apes (Apess)'
+    translator: ''
+    year: '1835'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: Apess on the Marshpee Tribe, 1835.'
+    url: https://archive.org/details/indiannullificat00apesuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: apess-william_indian-nullification-marshpee_1835.txt
+  - title: 'A Son of the Forest. The Experience of William Apes, a Native of the Forest'
+    author: 'William Apes (Apess)'
+    translator: ''
+    year: '1829'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: a Pequot Methodist preacher''s own account.'
+    url: https://archive.org/details/sonofforestexper00inapes
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: apess-william_son-of-the-forest_1829.txt
+  - title: A Collection of the Acts, Deliverances, and Testimonies of the Supreme Judicatory of the Presbyterian Church
+    author: Samuel J. Baird (comp.)
+    translator: ''
+    year: '1856'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: the Presbyterian Church''s own acts, including the division of 1837.'
+    url: https://archive.org/details/collectionofacts00pres
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: baird-samuel_collection-of-the-acts-deliverances-and-testimonies-presbyterian_1856.txt
+  - title: Concilii plenarii Baltimorensis II, acta et decreta (1868)
+    author: Second Plenary Council of Baltimore
+    translator: ''
+    year: '1868'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the decrees of the Second Plenary Council of Baltimore (1866), with its pastoral letter.'
+    url: https://archive.org/details/conciliiplenarii0000cath_c1z9
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: baltimore-plenary-council-ii_acta-et-decreta-lat_murphy1868.txt
+  - title: Acta et decreta Concilii plenarii Baltimorensis tertii (1886)
+    author: Third Plenary Council of Baltimore
+    translator: ''
+    year: '1886'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the decrees of the Third Plenary Council of Baltimore (1884), with its pastoral letter.'
+    url: https://archive.org/details/ActaEtDecretaConciliiPlenariiBaltimorensis
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: baltimore-plenary-council-iii_acta-et-decreta-lat_1886.txt
+  - title: Concilia provincialia Baltimori habita 1829-1849 (editio altera, 1851)
+    author: Provincial Councils of Baltimore
+    translator: ''
+    year: '1851'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the decrees of the Baltimore provincial councils, 1829-1849.'
+    url: https://archive.org/details/conciliaprovinc00mdgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: baltimore-provincial-councils_concilia-provincialia-1829-1849-lat_murphy1851.txt
+  - title: 'Manitowompae pomantamoonk (Bayly, Practice of Piety in Massachusett, translated by John Eliot)'
+    author: 'Lewis Bayly; John Eliot (translator)'
+    translator: 'John Eliot'
+    year: '1685'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: Eliot''s Massachusett Practice of Piety, for the Native Christian communities.'
+    url: https://archive.org/details/manitowompaepoma00bayl
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: bayly-lewis_practice-of-piety-manitowompae-pomantamoonk-wam_eliot1685.txt
+  - title: Life and Correspondence of the Right Reverend Samuel Seabury (1881)
+    author: E. Edwards Beardsley
+    translator: ''
+    year: '1881'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Seabury''s consecration at Aberdeen in 1784 and the Concordate with the Scottish bishops.'
+    url: https://archive.org/details/lifecorresponden00bearrich
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: beardsley_life-and-correspondence-of-samuel-seabury_1881.txt
+  - title: Narratives of the Witchcraft Cases, 1648-1706
+    author: George Lincoln Burr (ed.)
+    translator: ''
+    year: '1914'
+    world: none (S-35, held ahead of its entry)
+    why: 'S-35: the Salem and other New England witchcraft narratives, edited with the original texts.'
+    url: https://archive.org/details/narrativesofwit00burr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: burr_narratives-of-the-witchcraft-cases-1648-1706_1914.txt
+  - title: Un pèlerinage au pays d'Évangéline
+    author: Henri-Raymond Casgrain
+    translator: ''
+    year: '1887'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the Acadians and their priests, told by a Quebec priest-historian in 1887.'
+    url: https://archive.org/details/cihm_00528
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: casgrain_un-pelerinage-au-pays-d-evangeline-fra_1887.txt
+  - title: 'The Book of Common Prayer in the Mohawk language (London, 1787), with the Gospel of Mark by Joseph Brant'
+    author: 'Church of England; Joseph Brant (Mark)'
+    translator: 'SPG missionaries; Joseph Brant (Mark)'
+    year: '1787'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: the Mohawk prayer book and Brant''s Mark, for the Native Christian communities.'
+    url: https://archive.org/details/neyakaweayondere00chur_1
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: church-of-england_book-of-common-prayer-in-mohawk-and-english-moh-eng_brant1787.txt
+  - title: Documentos para la historia de México, 3a serie, tomo 1
+    author: F. García Figueroa (ed.; host record)
+    translator: ''
+    year: '1856'
+    world: none (S-55, held ahead of its entry)
+    why: 'S-55: Spanish papers on New Mexico, the revolt of 1680 and Vargas''s restoration.'
+    url: https://archive.org/details/documentosparal11unkngoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: documentos-para-la-historia-de-mexico_serie3-t1-spa_1856.txt
+  - title: Travels in New-England and New-York, vol. 1
+    author: Timothy Dwight
+    translator: ''
+    year: '1821'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: Dwight''s account of New England, its churches and clergy, as the Congregational establishment ended.'
+    url: https://archive.org/details/travelsinnewengl01dwig
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: dwight-timothy_travels-in-new-england-and-new-york-v1_1821.txt
+  - title: Travels in New-England and New-York, vol. 2
+    author: Timothy Dwight
+    translator: ''
+    year: '1821'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: Dwight''s account of New England, its churches and clergy, as the Congregational establishment ended.'
+    url: https://archive.org/details/travelsinnewengl02dwig
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: dwight-timothy_travels-in-new-england-and-new-york-v2_1821.txt
+  - title: Travels in New-England and New-York, vol. 3
+    author: Timothy Dwight
+    translator: ''
+    year: '1822'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: Dwight''s account of New England, its churches and clergy, as the Congregational establishment ended.'
+    url: https://archive.org/details/travelsinnewengl03dwig
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: dwight-timothy_travels-in-new-england-and-new-york-v3_1822.txt
+  - title: Travels in New-England and New-York, vol. 4
+    author: Timothy Dwight
+    translator: ''
+    year: '1822'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: Dwight''s account of New England, its churches and clergy, as the Congregational establishment ended.'
+    url: https://archive.org/details/travelsinnewengl04dwig
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: dwight-timothy_travels-in-new-england-and-new-york-v4_1822.txt
+  - title: Journals of the General Conventions of the Protestant Episcopal Church, 1784-1814 (1817)
+    author: Protestant Episcopal Church, General Convention
+    translator: ''
+    year: '1817'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: the journals of the first thirty years of the Episcopal General Convention, 1784-1814.'
+    url: https://archive.org/details/journalsofgenera00epis
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: episcopal-church-usa_journals-of-the-general-conventions-1784-1814_bioren1817.txt
+  - title: Tracts and other Papers, vol. IV (with Makemie's Narrative of a New and Unusual American Imprisonment)
+    author: Peter Force (ed.); Francis Makemie
+    translator: ''
+    year: '1846'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: Makemie''s account of his 1707 arrest and trial in New York for preaching without a licence, as Force reprinted it.'
+    url: https://archive.org/details/tractsandotherp01forcgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: force_tracts-and-other-papers-v4-with-makemie-narrative-of-a-new-and-unusual-american-imprisonment_1846.txt
+  - title: 'Minutes and Letters of the Coetus of the German Reformed Congregations in Pennsylvania, 1747-1792'
+    author: 'Reformed Church in the United States (J. I. Good and W. J. Hinke, eds.)'
+    translator: ''
+    year: '1903'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the minutes and letters of the German Reformed Coetus of Pennsylvania, 1747 on.'
+    url: https://archive.org/details/minuteslettersof00refo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: german-reformed-coetus-of-pennsylvania_minutes-and-letters-1747-1792_1903.txt
+  - title: The Life and Times of John Carroll, vol. I
+    author: Peter Guilday
+    translator: ''
+    year: '1922'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: Carroll''s life and the church of his day, 1735-1815 (vol. 1 of two).'
+    url: https://archive.org/details/lifetimesofjohnc01guil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: guilday_life-and-times-of-john-carroll-v1_1922.txt
+  - title: The Life and Times of John Carroll, vol. II
+    author: Peter Guilday
+    translator: ''
+    year: '1922'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: Carroll''s life and the church of his day, 1735-1815 (vol. 2 of two).'
+    url: https://archive.org/details/lifetimesofjohnc02guil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: guilday_life-and-times-of-john-carroll-v2_1922.txt
+  - title: The Revolt of the Pueblo Indians of New Mexico in 1680
+    author: Charles Wilson Hackett
+    translator: ''
+    year: '1911'
+    world: none (S-55, held ahead of its entry)
+    why: 'S-55: a scholar''s account of the revolt of 1680 from the Spanish autos.'
+    url: https://archive.org/details/jstor-30243029
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt
+  - title: 'Nachrichten von den vereinigten deutschen evangelisch-lutherischen Gemeinen in Nord-America, vol. 1 (new edition)'
+    author: 'J. L. Schulze (ed. 1787); W. J. Mann and B. M. Schmucker (eds. 1886)'
+    translator: ''
+    year: '1886'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the Halle Foundation''s reports from its pastors in Pennsylvania, 1742 on.'
+    url: https://archive.org/details/nachrichtenvonde0001unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt
+  - title: 'Nachrichten von den vereinigten deutschen evangelisch-lutherischen Gemeinen in Nord-America, vol. 2 (new edition)'
+    author: 'J. L. Schulze (ed. 1787); W. J. Mann and W. Germann (eds. 1895)'
+    translator: ''
+    year: '1895'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the Halle Foundation''s reports from its pastors in Pennsylvania (volume 2 of the new edition).'
+    url: https://archive.org/details/nachrichtenvonde0002unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895.txt
+  - title: 'Reports of the United German Evangelical Lutheran Congregations in North America, specially in Pennsylvania (English, new edition, vol. 1)'
+    author: 'J. L. Schulze (preface); W. J. Mann and B. M. Schmucker (eds.)'
+    translator: 'C. W. Schaeffer'
+    year: '1882'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the Halle Foundation''s reports from its pastors in Pennsylvania, in English.'
+    url: https://archive.org/details/reportsofunitedg00unit
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882.txt
+  - title: 'The Life of Rev. Michael Schlatter'
+    author: 'Henry Harbaugh'
+    translator: ''
+    year: '1857'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: Schlatter''s life and his Journal of 1746-1751, in English.'
+    url: https://archive.org/details/lifeofrevmichael00harb
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: harbaugh_life-of-rev-michael-schlatter_1857.txt
+  - title: The Statutes at Large of Virginia, vol. II
+    author: William Waller Hening (ed.)
+    translator: ''
+    year: '1823'
+    world: none (S-54, held ahead of its entry)
+    why: 'S-54 and S-47 context: the act of September 1667 that baptism does not free a slave, and the church acts of 1660-1.'
+    url: https://archive.org/details/statutesatlargeb02virg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hening_statutes-at-large-of-virginia-v2_1823.txt
+  - title: The Constitutional History of the Presbyterian Church in the United States of America, Part I
+    author: Charles Hodge
+    translator: ''
+    year: '1839'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: Hodge''s account of the Presbyterian Church to 1741, including the Adopting Act of 1729.'
+    url: https://archive.org/details/constitutionalhi01hodg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hodge_constitutional-history-of-the-presbyterian-church-pt1_1839.txt
+  - title: The Constitutional History of the Presbyterian Church in the United States of America, Part II
+    author: Charles Hodge
+    translator: ''
+    year: '1840'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: Hodge''s account of the Presbyterian Church from the division of 1741 to 1788.'
+    url: https://archive.org/details/constitutional02hodg
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: hodge_constitutional-history-of-the-presbyterian-church-pt2_1840.txt
+  - title: 'Life and Journals of Kah-ke-wa-quo-na-by (Rev. Peter Jones), Wesleyan Missionary'
+    author: 'Peter Jones (Kahkewaquonaby)'
+    translator: ''
+    year: '1860'
+    world: 'nineteenth-century-methodism (S-23, not yet on the tree)'
+    why: 'S-23: an Ojibwe Methodist missionary''s own journals.'
+    url: https://archive.org/details/lifejournalsofka00jone
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt
+  - title: Histoire de l'Hôtel-Dieu de Québec
+    author: Jeanne-Françoise Juchereau de Saint-Ignace (host record; the title page names no author)
+    translator: ''
+    year: '1751'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the Quebec hospital nuns'' own history of their house, printed 1751.'
+    url: https://archive.org/details/bub_gb_sViG92TeL_UC
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751.txt
+  - title: Mémoires sur la vie de M. de Laval, premier évêque de Québec
+    author: Bertrand de La Tour
+    translator: ''
+    year: '1761'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: a life of the first bishop of Quebec, printed 1761.'
+    url: https://archive.org/details/mmoiressurlavied00lato
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt
+  - title: The Great Encyclical Letters of Pope Leo XIII (1903)
+    author: Pope Leo XIII
+    translator: ''
+    year: '1903'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: Leo XIII''s letters to the American church, among them Testem benevolentiae (1899).'
+    url: https://archive.org/details/greatencyclicall00cath_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: leo-xiii_great-encyclical-letters_benziger1903.txt
+  - title: 'Documentary History of the Evangelical Lutheran Ministerium of Pennsylvania and Adjacent States, 1748-1821'
+    author: 'Evangelical Lutheran Ministerium of Pennsylvania (A. Spaeth, H. E. Jacobs, G. F. Spieker, committee)'
+    translator: ''
+    year: '1898'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the minutes of the Lutheran Ministerium of Pennsylvania from its first convention, 1748.'
+    url: https://archive.org/details/documentaryhisto00evan
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: lutheran-ministerium-of-pennsylvania_documentary-history-1748-1821_1898.txt
+  - title: 'Collections of the Massachusetts Historical Society, first series, vol. I (with Gookin, Historical Collections of the Indians in New England), 1806 reprint, bound with vol. II (1810 reprint of 1793)'
+    author: 'Massachusetts Historical Society; Daniel Gookin (paper)'
+    translator: ''
+    year: '1806'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: Gookin on the praying towns, written 1674.'
+    url: https://archive.org/details/collectionsofmas00mass_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: massachusetts-historical-society_collections-ser1-v1-v2-with-gookin-historical-collections-of-the-indians_1806.txt
+  - title: The Wonders of the Invisible World, with a Further Account of the Tryals
+    author: Cotton Mather; Increase Mather
+    translator: ''
+    year: '1862'
+    world: none (S-35 and S-09, held ahead of its entry)
+    why: 'S-35: the Salem witchcraft trials of 1692 as Cotton and Increase Mather reported them, with the ministers'' Cases of Conscience.'
+    url: https://archive.org/details/wondersofinvisib00mathuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mather-cotton_wonders-of-the-invisible-world-with-increase-mather-further-account_smith1862.txt
+  - title: Cases of Conscience concerning Evil Spirits
+    author: Increase Mather
+    translator: ''
+    year: '1693'
+    world: none (S-35, held ahead of its entry)
+    why: 'S-35: the Boston ministers'' judgment on spectral evidence in the Salem trials, printed at Boston in 1693.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_cases-of-conscience-conc_mather-increase_1693
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mather-increase_cases-of-conscience-concerning-evil-spirits_1693.txt
+  - title: The Order of the Gospel, Professed and Practised by the Churches of Christ in New-England
+    author: Increase Mather
+    translator: ''
+    year: '1700'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the New England churches'' account of their own discipline in 1700, answering seventeen questions.'
+    url: https://archive.org/details/bim_early-english-books-1641-1700_the-order-of-the-gospel-_mather-increase_1700
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mather-increase_order-of-the-gospel_1700.txt
+  - title: Remarkable Providences illustrative of the earlier days of American colonisation (Mather's Essay for the Recording of Illustrious Providences)
+    author: Increase Mather; George Offor (ed.)
+    translator: ''
+    year: '1856'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: New England ministers'' record of providences, 1684, in the 1856 reprint.'
+    url: https://archive.org/details/remarkableprovid00math
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mather-increase_remarkable-providences-essay-for-the-recording-of-illustrious-providences_offor1856.txt
+  - title: 'Indian Converts: or, Some Account of the Lives and Dying Speeches of a considerable Number of the Christianized Indians of Martha''s Vineyard'
+    author: 'Experience Mayhew; Thomas Prince (account of the ministers)'
+    translator: ''
+    year: '1727'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: Mayhew''s accounts of Christian Indians of Martha''s Vineyard.'
+    url: https://archive.org/details/indianconvertsor00mayh_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mayhew-experience_indian-converts_1727.txt
+  - title: History of the Cumberland Presbyterian Church
+    author: B. W. McDonnold
+    translator: ''
+    year: '1888'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: the Cumberland Presbyterians'' own history, from the revival of 1800.'
+    url: https://archive.org/details/historyofcumberl00mcdo
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt
+  - title: Church and State in Massachusetts from 1740 to 1833
+    author: Jacob C. Meyer
+    translator: ''
+    year: '1930'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the scholarly account of the Massachusetts establishment''s end, 1740-1833.'
+    url: https://archive.org/details/churchstateinmas00meye
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: meyer-jacob_church-and-state-in-massachusetts-1740-1833_1930.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. I'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1901'
+    world: 'dutch-further-reformation-and-refuge-culture (S-22 and S-39, not yet on the tree)'
+    why: 'S-22 and S-39: the Classis of Amsterdam''s correspondence with its American churches from 1621, with Michaelius''s letter of 1628.'
+    url: https://archive.org/details/cu31924092329469
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. II'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1901'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the church records of New York, volume II.'
+    url: https://archive.org/details/cu31924092329477
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v2_1901.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. III'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1902'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the church records of New York, volume III.'
+    url: https://archive.org/details/ecclesiasticalre03unknuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v3_1902.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. IV'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1902'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the church records of New York, volume IV.'
+    url: https://archive.org/details/ecclesiasticalre04newy
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v4_1902.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. V'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1905'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the church records of New York, volume V.'
+    url: https://archive.org/details/ecclesiasticalre05newyuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v5_1905.txt
+  - title: 'Ecclesiastical Records, State of New York, vol. VI'
+    author: 'Hugh Hastings (State Historian, supervising); Edward T. Corwin (translator and editor, per the preface of vol. 1)'
+    translator: ''
+    year: '1905'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: the church records of New York, volume VI.'
+    url: https://archive.org/details/ecclesiasticalre06newy
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: new-york-state-historian_ecclesiastical-records-state-of-new-york-v6_1905.txt
+  - title: 'The Gospel according to Saint John in the Mohawk language'
+    author: 'John Norton (translator, per the host record)'
+    translator: 'John Norton'
+    year: '1818'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: the Mohawk Gospel of John, for the Native Christian communities.'
+    url: https://archive.org/details/Ayer_3A_564
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: norton-john_gospel-according-to-saint-john-mohawk-moh_1818.txt
+  - title: Historical Collections relating to the American Colonial Church, vol. 1 (Virginia, 1870)
+    author: William Stevens Perry (ed.)
+    translator: ''
+    year: '1870'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Perry''s Virginia volume of letters and papers of the colonial Church of England in America.'
+    url: https://archive.org/details/cu31924092469604
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: perry_historical-collections-american-colonial-church-v1-virginia_1870.txt
+  - title: Historical Collections relating to the American Colonial Church, vol. 2 (Pennsylvania, 1871)
+    author: William Stevens Perry (ed.)
+    translator: ''
+    year: '1871'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Perry''s Pennsylvania volume of letters and papers of the colonial Church of England in America.'
+    url: https://archive.org/details/cu31924092469612
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: perry_historical-collections-american-colonial-church-v2-pennsylvania_1871.txt
+  - title: Historical Collections relating to the American Colonial Church, vol. 3 (Massachusetts, 1873)
+    author: William Stevens Perry (ed.)
+    translator: ''
+    year: '1873'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Perry''s Massachusetts volume of letters and papers of the colonial Church of England in America.'
+    url: https://archive.org/details/historicalcollec03perr
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: perry_historical-collections-american-colonial-church-v3-massachusetts_1873.txt
+  - title: Historical Collections relating to the American Colonial Church, vol. 4 (Maryland, 1878)
+    author: William Stevens Perry (ed.)
+    translator: ''
+    year: '1878'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Perry''s Maryland volume of letters and papers of the colonial Church of England in America.'
+    url: https://archive.org/details/cu31924092469638
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: perry_historical-collections-american-colonial-church-v4-maryland_1878.txt
+  - title: Historical Collections relating to the American Colonial Church, vol. 5 (Delaware, 1878)
+    author: William Stevens Perry (ed.)
+    translator: ''
+    year: '1878'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: Perry''s Delaware volume of letters and papers of the colonial Church of England in America.'
+    url: https://archive.org/details/3537130.0005.001.umich.edu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: perry_historical-collections-american-colonial-church-v5-delaware_1878.txt
+  - title: Records of the Presbyterian Church in the United States of America, 1706-1788
+    author: Presbyterian Church in the U.S.A.; William M. Engles (ed.)
+    translator: ''
+    year: '1841'
+    world: none (S-10, held ahead of its entry)
+    why: 'S-10: the minutes of the first presbytery and synods, with the Adopting Act of 1729 and the Protestation of 1741.'
+    url: https://archive.org/details/recordsofthepres00unknuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: presbyterian-church-usa_records-1706-1788_1841.txt
+  - title: Mandements, lettres pastorales et circulaires des évêques de Québec, vol. II
+    author: Mgr H. Têtu and C.-O. Gagnon (eds.)
+    translator: ''
+    year: '1888'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the Quebec bishops'' own pastoral letters, 1741 to 1804.'
+    url: https://archive.org/details/mandementslettre02quebuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888.txt
+  - title: Mandements, lettres pastorales et circulaires des évêques de Québec, vol. III
+    author: Mgr H. Têtu and C.-O. Gagnon (eds.)
+    translator: ''
+    year: '1888'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the Quebec bishops'' own pastoral letters, 1806 to 1850.'
+    url: https://archive.org/details/mandementslettre03quebuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v3-fra_tetu-gagnon1888.txt
+  - title: Mandements, lettres pastorales et circulaires des évêques de Québec, vol. IV
+    author: Mgr H. Têtu and C.-O. Gagnon (eds.)
+    translator: ''
+    year: '1888'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the Quebec bishops'' own pastoral letters, 1850 to 1870.'
+    url: https://archive.org/details/mandementslettre04quebuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v4-fra_tetu-gagnon1888.txt
+  - title: Estat present de l'Eglise et de la colonie françoise dans la Nouvelle France
+    author: Jean-Baptiste de Saint-Vallier
+    translator: ''
+    year: '1688'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the second bishop of Quebec''s own report on his diocese and the colony, 1688.'
+    url: https://archive.org/details/estatpresentdele00sain_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt
+  - title: Estat présent de l'Église et de la colonie française dans la Nouvelle-France (Quebec reprint, 1856)
+    author: Jean-Baptiste de Saint-Vallier
+    translator: ''
+    year: '1856'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the second bishop of Quebec''s own report on his diocese and the colony, 1688.'
+    url: https://archive.org/details/estatprsentdelgl00sain
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856.txt
+  - title: History of the Baptists of the Maritime Provinces
+    author: Edward Manning Saunders
+    translator: ''
+    year: '1902'
+    world: none (S-56, held ahead of its entry)
+    why: 'S-56: the Baptist denominational history of the Maritimes, with Alline''s influence.'
+    url: https://archive.org/details/historyofthebapt00saunuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt
+  - title: 'Getrouw verhaal van den waren toestant der meest herderloze gemeentens in Pensylvanien'
+    author: 'Michael Schlatter'
+    translator: ''
+    year: '1751'
+    world: 'none (S-22, held ahead of its entry)'
+    why: 'S-22: Schlatter''s Dutch report of 1751 on the Reformed congregations of Pennsylvania.'
+    url: https://archive.org/details/getrouwverhaalv00schlgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: schlatter-michael_getrouw-verhaal-van-den-waren-toestant-nld_1751.txt
+  - title: A Brief View of the Religious Tenets and Sentiments ... in a Book entitled "Two Mites"
+    author: Jonathan Scott
+    translator: ''
+    year: '1784'
+    world: none (S-56, held ahead of its entry)
+    why: 'S-56: a Congregational minister''s answer to Alline, held for the Alline entry.'
+    url: https://archive.org/details/cihm_60187
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: scott-jonathan_brief-view-of-the-religious-tenets-two-mites_1784.txt
+  - title: History of the Catholic Church in the United States, vol. I (Colonial Days, 1521-1763)
+    author: John Gilmary Shea
+    translator: ''
+    year: '1886'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the Catholic Church in the United States, colonial period 1521-1763 (vol. I of four).'
+    url: https://archive.org/details/historyofcatholi11shea
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shea_history-of-the-catholic-church-in-the-united-states-v1_1886.txt
+  - title: Life and Times of the Most Rev. John Carroll (History of the Catholic Church in the United States, vol. II, 1763-1815)
+    author: John Gilmary Shea
+    translator: ''
+    year: '1888'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the Catholic Church in the United States under John Carroll, 1763-1815 (vol. II of four).'
+    url: https://archive.org/details/historyofcatholi02inshea
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shea_history-of-the-catholic-church-in-the-united-states-v2_1888.txt
+  - title: History of the Catholic Church in the United States, vol. III (1808-1843)
+    author: John Gilmary Shea
+    translator: ''
+    year: '1890'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the Catholic Church in the United States, 1808/1815 to 1843 (vol. III of four).'
+    url: https://archive.org/details/historyofcatholi33shea
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shea_history-of-the-catholic-church-in-the-united-states-v3_1890.txt
+  - title: History of the Catholic Church in the United States, vol. IV (1844-1866)
+    author: John Gilmary Shea
+    translator: ''
+    year: '1892'
+    world: none (S-11, held ahead of its entry)
+    why: 'S-11: the Catholic Church in the United States, 1844-1866 (vol. IV of four).'
+    url: https://archive.org/details/historyofcatholi44shea
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shea_history-of-the-catholic-church-in-the-united-states-v4_1892.txt
+  - title: 'Sampwutteahae quinnuppekompauaenin (Shepard, Sincere Convert in Massachusett)'
+    author: 'Thomas Shepard; John Eliot; Grindal Rawson'
+    translator: 'John Eliot (with Grindal Rawson)'
+    year: '1689'
+    world: 'none (S-23, no entry covers it at its date)'
+    why: 'S-23: the Massachusett Sincere Convert, for the Native Christian communities.'
+    url: https://archive.org/details/sampwutteahaequi00shep
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shepard-thomas_sincere-convert-sampwutteahae-quinnuppekompauaenin-wam_1689.txt
+  - title: Documents relating to the Constitutional History of Canada, 1759-1791
+    author: Adam Shortt and Arthur G. Doughty (eds.)
+    translator: ''
+    year: '1907'
+    world: none (S-13, held ahead of its entry)
+    why: 'S-13: the capitulations of 1759-60, the Treaty of Paris and the Quebec Act on religion.'
+    url: https://archive.org/details/documentsrelatin00shor
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: shortt-doughty_documents-relating-to-the-constitutional-history-of-canada-1759-1791_1907.txt
+  - title: The Literary Diary of Ezra Stiles, vol. 1
+    author: Ezra Stiles; Franklin Bowditch Dexter (ed.)
+    translator: ''
+    year: '1901'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the diary of the Newport and Yale minister and president, January 1, 1769 to March 13, 1776.'
+    url: https://archive.org/details/literarydiaryofe01stil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: stiles-ezra_literary-diary-v1_dexter1901.txt
+  - title: The Literary Diary of Ezra Stiles, vol. 2
+    author: Ezra Stiles; Franklin Bowditch Dexter (ed.)
+    translator: ''
+    year: '1901'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the diary of the Newport and Yale minister and president, March 14, 1776 to December 31, 1781.'
+    url: https://archive.org/details/literarydiaryofe02stil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: stiles-ezra_literary-diary-v2_dexter1901.txt
+  - title: The Literary Diary of Ezra Stiles, vol. 3
+    author: Ezra Stiles; Franklin Bowditch Dexter (ed.)
+    translator: ''
+    year: '1901'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the diary of the Newport and Yale minister and president, January 1, 1782 to May 6, 1795.'
+    url: https://archive.org/details/literarydiaryofe03stil
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: stiles-ezra_literary-diary-v3_dexter1901.txt
+  - title: The Federal and State Constitutions, Colonial Charters, and other Organic Laws, vol. I
+    author: Francis Newton Thorpe (ed.)
+    translator: ''
+    year: '1909'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the Connecticut constitution of 1818, with its article on religion that ended the establishment there.'
+    url: https://archive.org/details/federalstatecons01thoruoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: thorpe_federal-and-state-constitutions-v1_1909.txt
+  - title: The Federal and State Constitutions, Colonial Charters, and other Organic Laws, vol. III
+    author: Francis Newton Thorpe (ed.)
+    translator: ''
+    year: '1909'
+    world: none (S-09, held ahead of its entry)
+    why: 'S-09: the Connecticut and Massachusetts constitutional texts that ended the church establishments.'
+    url: https://archive.org/details/federalstatecons03thoruoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: thorpe_federal-and-state-constitutions-v3_1909.txt
+  - title: 'Manhattan in 1628, as described in the recently discovered Autograph Letter of Jonas Michaelius'
+    author: 'Dingman Versteeg (ed.); Jonas Michaelius (letter, 1628)'
+    translator: ''
+    year: '1904'
+    world: 'dutch-further-reformation-and-refuge-culture (S-39, not yet on the tree)'
+    why: 'S-39: the Reverend Jonas Michaelius''s own letter from Manhattan, 1628.'
+    url: https://archive.org/details/manhattanin162800mich
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt
+  - title: 'Teatro mexicano, vol. II: Chronica de la Provincia del Santo Evangelio de Mexico'
+    author: Agustín de Vetancurt
+    translator: ''
+    year: '1697'
+    world: none (S-55, held ahead of its entry)
+    why: 'S-55: the Franciscan chronicle with the friars'' account of New Mexico and the rising of 1680.'
+    url: https://archive.org/details/teatromexicanode02veta
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697.txt
+  - title: 'A Plain and Faithful Narrative of the Original Design, Rise, Progress and present State of the Indian Charity-School at Lebanon, in Connecticut'
+    author: 'Eleazar Wheelock'
+    translator: ''
+    year: '1763'
+    world: 'the-evangelical-awakening-in-new-england (S-23, not yet on the tree)'
+    why: 'S-23: Wheelock''s school for Native pupils, which trained Occom.'
+    url: https://archive.org/details/plainfaithfulnar00whee
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763.txt
+  - title: Memoirs of the Protestant Episcopal Church in the United States of America (1820)
+    author: William White
+    translator: ''
+    year: '1820'
+    world: none (S-12, held ahead of its entry)
+    why: 'S-12: White''s account of the founding of the Episcopal Church, including its Seabury passages.'
+    url: https://archive.org/details/memoirsofprotest01whit
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: white-william_memoirs-of-the-protestant-episcopal-church_1820.txt
+  - title: Records of Salem Witchcraft, copied from the original documents, vol. I
+    author: W. Elliot Woodward (ed.)
+    translator: ''
+    year: '1864'
+    world: none (S-35, held ahead of its entry)
+    why: 'S-35: the Salem court records of 1692 copied from the original documents.'
+    url: https://archive.org/details/recordsofsalemwi00unse
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: woodward_records-of-salem-witchcraft-v1_1864.txt
+  - title: Records of Salem Witchcraft, copied from the original documents, vol. II
+    author: W. Elliot Woodward (ed.)
+    translator: ''
+    year: '1864'
+    world: none (S-35, held ahead of its entry)
+    why: 'S-35: the Salem court records of 1692 copied from the original documents.'
+    url: https://archive.org/details/recordssalemwit00woodgoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: woodward_records-of-salem-witchcraft-v2_1864.txt
+  - title: 'Diary of David Zeisberger, a Moravian Missionary among the Indians of Ohio, vol. I'
+    author: 'David Zeisberger; Eugene F. Bliss (ed. and tr.)'
+    translator: 'Eugene F. Bliss'
+    year: '1885'
+    world: 'the-moravian-church-at-herrnhut (S-23, not yet on the tree)'
+    why: 'S-23: Zeisberger among the Moravian Indian congregations of Ohio.'
+    url: https://archive.org/details/cu31924088412964
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: zeisberger_diary-v1_bliss1885.txt
+  - title: 'Diary of David Zeisberger, a Moravian Missionary among the Indians of Ohio, vol. II'
+    author: 'David Zeisberger; Eugene F. Bliss (ed. and tr.)'
+    translator: 'Eugene F. Bliss'
+    year: '1885'
+    world: 'the-moravian-church-at-herrnhut (S-23, not yet on the tree)'
+    why: 'S-23: Zeisberger among the Moravian Indian congregations of Ohio.'
+    url: https://archive.org/details/cu31924088412972
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size'
+    status: downloaded
+    vendored_as: zeisberger_diary-v2_bliss1885.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 41: Lower Canada, Iroquois: 1654-1656'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits41jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v41-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 42: Lower Canada, Iroquois: 1632-1657'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits42jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v42-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 43: Lower Canada, Iroquois: 1656-1657'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits43jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v43-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 44: Iroquois, Lower Canada: 1656-1658'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits44jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v44-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 45: Lower Canada, Acadia, Iroquois, Ottawas: 1659-1660'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits45jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v45-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 46: Lower Canada, Ottawas, Canadian Interior: 1659-1661'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits46jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v46-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 47: Iroquois, Lower Canada: 1661-1663'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits47jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v47-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 48: Lower Canada, Ottawas: 1662-1664'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits48jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v48-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 49: Lower Canada, Iroquois: 1663-1665'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits49jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v49-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 50: Lower Canada, Iroquois, Ottawas: 1664-1667'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits50jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v50-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 51: Ottawas, Lower Canada, Iroquois: 1666-1668'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits51jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v51-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 52: Lower Canada, Iroquois, Ottawas: 1667-1669'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits52jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v52-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 53: Lower Canada, Iroquois: 1669-1670'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits53jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v53-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 54: Iroquois, Ottawas, Lower Canada: 1669-1671'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits54jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v54-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 55: Lower Canada, Iroquois, Ottawas: 1670-1672'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits55jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v55-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 56: Lower Canada, Iroquois, Ottawas, Hudson Bay: 1671-1672'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits56jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v56-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 57: Hurons, Iroquois, Ottawas: 1672-73'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits57jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v57-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 58: Ottawas, Lower Canada, Iroquois: 1672-1674'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1899'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits58jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v58-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 59: Lower Canada, Illinois, Ottawas: 1673-1677'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits59jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v59-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 60: Lower Canada, Illinois, Iroquois, Ottawas: 1675-1677'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits60jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v60-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 61: All Missions: 1677-1680'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits61jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v61-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 62: Lower Canada, Iroquois, Ottawas: 1681-1683'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits62jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v62-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 63: Lower Canada, Iroquois: 1667-1687'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits63jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v63-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 64: Ottawas, Lower Canada, Iroquois, Illinois: 1689-1695'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits64jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v64-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 65: Lower Canada, Mississippi Valley: 1696-1702'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits65jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v65-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 66: Illinois, Louisiana, Iroquois, Lower Canada: 1702-1712'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits66jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v66-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 67: Lower Canada, Abenakis, Louisiana: 1716-1727'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits67jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v67-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 68: Lower Canada, Crees, Louisiana: 1720-1736'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits68jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v68-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 69: All Missions: 1710-1756'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits69jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v69-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 70: All Missions: 1747-1764'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1900'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits70jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v70-fra-eng_1896-1901.txt
+  - title: 'The Jesuit Relations and Allied Documents, Vol. 71: Lower Canada, Illinois: 1759-1791; Miscellaneous Data'
+    author: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    translator: 'Jesuit missionaries of New France; R. G. Thwaites (editor)'
+    year: '1901'
+    world: society-of-jesus-1650-1814 (S-13 and S-23 held ahead of their entries)
+    why: 'S-13 and S-23: the Library held the Relations to vol. 40 (1653); the later volumes carry the Jesuits'' own record of New France and its Native missions after 1653.'
+    url: https://archive.org/details/jesuits71jesuuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 2, 2026-12-04: archive.org metadata read, title page read in the OCR, rights read, djvu.txt fetched, byte count equal to the listed size, second download identical'
+    status: downloaded
+    vendored_as: jesuit-relations_thwaites-v71-fra-eng_1896-1901.txt
   - title: 'History of the Church of Ireland, from the Reformation to the Revolution, vol. 1'
     author: 'Richard Mant (Lord Bishop of Down and Connor)'
     translator: ''

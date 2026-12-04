@@ -1,0 +1,11 @@
+source_file: vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697.txt
+assignments:
+- row_id: vetancurt_teatro-mexicano-chronica-de-la-provincia-del-santo-evangelio-spa_1697--chronica-santo-evangelio
+  work: 'Vetancurt, Teatro mexicano, vol. II: Chronica de la Provincia del Santo Evangelio de Mexico (1697)'
+  author: vetancurt
+  locus: 'the New Mexico pages from file line 11792 to 12672'
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Franciscan chronicle of the Province of the Holy Gospel; its New Mexico pages are the friars'' account of the revolt of 1680. S-55 is not yet on the tree. OCR poor.'
