@@ -39074,6 +39074,50 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 4, 2026-12-04: archive.org metadata read, title page read, rights read, text fetched, byte count equal to the listed size, body checked byte for byte against a second download'
     status: downloaded
     vendored_as: schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt
+  - title: Pax Germano-Svecica (the Instrument of Peace of Osnabrück, Latin)
+    author: the imperial and Swedish plenipotentiaries
+    translator: ''
+    year: '1648'
+    world: the-tridentine-church, the-reformed-cities-zurich-and-geneva (S-48, held ahead of its entry)
+    why: 'S-48: the Osnabrück instrument in a Latin print of 1648, which batch 4 logged as not found; the independent review located it.'
+    url: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGSTDR043721
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt
+  - title: A Fiery Flying Roll (with the second roll)
+    author: Abiezer Coppe
+    translator: ''
+    year: '1649'
+    world: puritanism (S-92, held ahead of its entry)
+    why: 'S-92: Coppe''s first roll, from the 1973 photographic facsimile of the 1649 print, its added leaves stripped; logged as not found by batch 4.'
+    url: https://archive.org/details/fieryflyingroll00coppuoft
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt
+  - title: La Vie de la vénérable Louise de Marillac
+    author: Nicolas Gobillon
+    translator: Pierre Collet (reviser)
+    year: '1769'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: the earliest life of Louise de Marillac, with her Pensées as first printed; a published witness beside the Lettres of 1890, which are held for Mark.'
+    url: https://archive.org/details/wotb_6743943
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt
+  - title: Histoire de Mademoiselle Le Gras (Louise de Marillac)
+    author: 'published anonymously (catalogues name the comtesse de Richemont)'
+    translator: ''
+    year: '1883'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: a life that quotes Louise de Marillac''s letters; a published witness beside the Lettres of 1890, which are held for Mark.'
+    url: https://archive.org/details/histoiredemademo00pari
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 4 follow-up, 2026-12-04: archive.org metadata read, title page read on the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt
   - title: 'Kerkhistorisch Archief, deel I (with the letter of Jonas Michaëlius to Adrianus Smoutius, 1628)'
     author: 'N. C. Kist and W. Moll (eds.); Jonas Michaëlius (letter, 1628)'
     translator: ''

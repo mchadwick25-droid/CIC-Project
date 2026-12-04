@@ -23064,7 +23064,7 @@
         {
           "work": "Müller, Die Bekenntnisschriften der reformierten Kirche (1903)",
           "author": "mueller-ef-karl",
-          "role": "tradition",
+          "role": "context",
           "confidence": "needs-ruling",
           "source_file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
           "rights": "Public Domain (pd-us-by-date: published 1903, read on the title page at host lines 152-153); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
@@ -23220,6 +23220,14 @@
           "confidence": "needs-ruling",
           "source_file": "westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt",
           "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page (garbled at host line 30) and in the MDZ record); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Pax Germano-Svecica, the Instrument of Peace of Osnabrück (Latin, Vienna 1648)",
+          "author": "westphalia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page); the archive.org record gives the rights as \"Domena publiczna (public domain)\"."
         },
         {
           "work": "Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense",
@@ -25464,6 +25472,14 @@
           "confidence": "provisional",
           "source_file": "church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910.txt",
           "rights": "Public Domain (published 1910, public domain by date under the 95-year rule; archive.org possible-copyright-status NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Coppe, A Fiery Flying Roll, with the second roll (1649)",
+          "author": "coppe",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1649, read on the title page at host line 189); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Coppe, A Second Fiery Flying Roule (1649)",
@@ -30551,7 +30567,7 @@
         {
           "work": "Bullarium Romanum, tome XV (1629-1654)",
           "author": "bullarium-romanum",
-          "role": "tradition",
+          "role": "context",
           "confidence": "needs-ruling",
           "source_file": "bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt",
           "rights": "Public Domain (pd-us-by-date: published 1868, read on the title page at host line 59); the archive.org record carries no rights field, so the imprint date is the basis."
@@ -30773,6 +30789,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1910, read on the title page at host line 66); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
+          "work": "Erasmus, Epistles, English by Nichols, vol. 2, chapters XXXIV-XXXVIII (January to August 1517)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_epistles-v2_nichols1904.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1904, read on the title page at host line 38); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
           "work": "Erasmus, Epistles, English by Nichols, vol. 3 (to 1518)",
           "author": "erasmus",
           "role": "tradition",
@@ -30819,6 +30843,14 @@
           "confidence": "needs-ruling",
           "source_file": "erasmus_opus-epistolarum-t7-1527-1528-lat_allen1928.txt",
           "rights": "Public Domain (pd-us-by-date: published 1928, read on the title page at host line 35 as MCMXXVIII); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
+        },
+        {
+          "work": "Erasmus, letters 507-593 (January to about June 1517)",
+          "author": "erasmus",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1910, read on the title page at host line 48 as MCMX); the archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT."
         },
         {
           "work": "Erasmus, letters 594-992 (1517-1519)",
@@ -30987,6 +31019,22 @@
           "confidence": "provisional",
           "source_file": "glostrup_visitatser-i-oslo-og-hamar-stifter-1617-1637-dan_daae-huitfeldt-kaas1895.txt",
           "rights": "Public Domain (published 1895; public domain by date under the project's 95-year rule; the host item carries the flag NOT_IN_COPYRIGHT)"
+        },
+        {
+          "work": "Gobillon, La Vie de la vénérable Louise de Marillac, revised by Collet (1769)",
+          "author": "gobillon",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1769, read on the title-page image and in the approbation at host line 33188); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Pensées de la vénérable Louise de Marillac, recueillies de ses méditations et de ses conférences",
+          "author": "gobillon",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "gobillon_vie-de-louise-de-marillac-with-her-pensees-fra_collet-de-hansy1769.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1769, read on the title-page image and in the approbation at host line 33188); the archive.org record carries no rights field, so the imprint date is the basis."
         },
         {
           "work": "Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)",
@@ -31549,6 +31597,14 @@
           "rights": "Public Domain (published 1886; the host also carries a Public Domain Mark 1.0)"
         },
         {
+          "work": "Histoire de Mademoiselle Le Gras (Louise de Marillac) (1883)",
+          "author": "richemont",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1883, read on the title page at host line 76); the archive.org record carries no rights field, so the imprint date is the basis. The printed \"Droits de traduction et de reproduction réservés\" (host line 78) is the publisher's own reservation and has lapsed by date."
+        },
+        {
           "work": "Rinuccini, Nunziatura in Irlanda (Italian)",
           "author": "rinuccini",
           "role": "tradition",
@@ -31859,6 +31915,14 @@
           "confidence": "needs-ruling",
           "source_file": "westphalia_friedens-schluss-zu-osnabrueck-deu_heyll-fischer1648.txt",
           "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page (garbled at host line 30) and in the MDZ record); the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
+          "work": "Pax Germano-Svecica, the Instrument of Peace of Osnabrück (Latin, Vienna 1648)",
+          "author": "westphalia",
+          "role": "tradition",
+          "confidence": "needs-ruling",
+          "source_file": "westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1648, read on the title page); the archive.org record gives the rights as \"Domena publiczna (public domain)\"."
         },
         {
           "work": "Valdés, The Hundred and Ten Considerations, English by Betts",
