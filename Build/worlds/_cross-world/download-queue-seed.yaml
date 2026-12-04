@@ -40405,6 +40405,61 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 5, 2026-12-04: REAL-EOD eprint page read (no rights field), title page read in the OCR and in the page image where doubtful, PDF fetched directly, text layer checked, pdftotext extraction counted'
     status: downloaded
     vendored_as: transylvanian-diet_erdelyi-orszaggyulesi-emlekek-9-1629-1637-hun-lat_szilagyi1883.txt
+  - title: 'Records of South-Eastern Africa, Vol. V'
+    author: 'George McCall Theal (ed.)'
+    translator: 'G. M. Theal (the English versions)'
+    year: '1901'
+    world: 'the-tridentine-church (S-33, S-81)'
+    why: 'Holds the papers of 1548-1608 from the Archivo Portuguez Oriental, the ecclesiastical administrator of Mozambique of 1563, and the treaty of 1629 with the Monomotapa, whose article lets the religious build churches and baptise, in Portuguese with Theal''s English.'
+    url: https://archive.org/details/recordsofsouthea05theaiala
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5 follow-up, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: theal_records-of-south-eastern-africa-v5-por-eng_1901.txt
+  - title: 'Historia Hungarorum ecclesiastica, Tomus II, Lib. III'
+    author: 'Petrus Bod (ed. J. J. Prins)'
+    translator: ''
+    year: '1890'
+    world: 'hungarian-and-transylvanian-protestantism-1650-1815 (S-04)'
+    why: 'Bod''s Book III, the Reformed minister''s history of the churches of Hungary and Transylvania from the Peace of Vienna of 1606 to Szatmár in 1711, the volume between the two already held.'
+    url: https://mek.oszk.hu/12500/12582/
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5 follow-up, 2026-12-04: MEK record page and catalogue card read (legal notice ''Nem jogvédett''), title leaves read in the extracted text and the page images, PDF fetched, byte count equal to the host''s Content-Length, body checked byte for byte against a second download and a second pdftotext extraction'
+    status: downloaded
+    vendored_as: bod-peter_historia-hungarorum-ecclesiastica-t2-lib3-lat_prins1890.txt
+  - title: 'История русской церкви, Періодъ второй, т. II, первая половина [Istoriia russkoi tserkvi, vol. 2, first half]'
+    author: 'E. Golubinsky'
+    translator: ''
+    year: '1900'
+    world: 'russian-church-stoglav-to-nikon (S-42)'
+    why: 'The main account of the founding of the Kazan see in 1555 and of Archbishop Gurii''s appointment and instruction, which the held second half only cross-refers to.'
+    url: https://archive.org/details/istoriiarusskoit03golu
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5 follow-up, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: golubinskii_istoriia-russkoi-tserkvi-t2-pervaia-polovina-rus_moskva1900.txt
+  - title: 'Chronique géorgienne (with the Georgian text, Paris 1829)'
+    author: 'anonymous (tr. M. Brosset jeune)'
+    translator: 'M. Brosset jeune (French)'
+    year: '1831'
+    world: 'georgian-church-1650-1811 (S-78)'
+    why: 'A Georgian chronicle of Karthli, 1373-1703, in Brosset''s French with the Georgian text bound in: the first open Georgian-language witness for the Georgian candidate, with the kings, catholicoi and Kéthéwan of era 7.'
+    url: https://archive.org/details/chroniquegorgie00unkngoog
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5 follow-up, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: anonymous-georgia_chronique-georgienne-fra-kat_brosset1831.txt
+  - title: 'Գիրք պատմութեանց [Girk'' patmut''eants'', Book of Histories]'
+    author: 'Arakel of Tabriz'
+    translator: ''
+    year: '1669'
+    world: 'armenian-apostolic-church-era-8; armenian-christianity-new-julfa'
+    why: 'The Armenian vardapet''s history of Armenia from 1605 in the Amsterdam print of 1669: the only Armenian-language text held for era 7, as a second witness because its OCR is very noisy.'
+    url: https://archive.org/details/india.history.resource.117162
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, eras 7 to 9 sweep batch 5 follow-up, 2026-12-04: archive.org metadata read, title page read in the OCR and the page image, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt
   - title: 'Søren Kierkegaards Samlede Værker, 2nd ed., vol. XII (Indøvelse i Christendom)'
     author: 'Søren Kierkegaard'
     translator: 'A. B. Drachmann, J. L. Heiberg and H. O. Lange (eds.)'

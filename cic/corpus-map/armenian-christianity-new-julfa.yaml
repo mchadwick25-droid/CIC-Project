@@ -3,6 +3,18 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: armenian-christianity-new-julfa
 works:
+- row_id: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants-new-julfa
+  work: Arakel of Tabriz, Girk' patmut'eants' (Amsterdam, 1669)
+  author: arakel-davrizhetsi
+  locus: 'Whole volume (no passage can be cited by line: the OCR is too noisy). For host lines
+    42-26076, subtract 29 for this file''s own.'
+  role: context
+  confidence: needs-ruling
+  language: xcl
+  note: 'The same history, printed after this entry''s window closes in 1650, for the years
+    from 1605 it covers. Second witness only: the OCR is very noisy, so every passage is read
+    in the page images before use.'
+  source_file: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt
 - row_id: chamich_history-of-armenia-v2_avdall1827--history-of-armenia-part-vii-the-expatriated-state
   work: 'History of Armenia (Chamich; Avdall''s English translation, 1827), volume II, Part
     VII: the Persian conquest, the expatriation and New Julfa'

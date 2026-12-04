@@ -35,6 +35,22 @@ works:
     falls within this entry's window as a source written in it; a ruling is needed on whether
     it counts as tradition for this entry. Held also ahead of S-04.
   source_file: bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt
+- row_id: bod-peter_historia-hungarorum-ecclesiastica-t2-lib3-lat_prins1890--historia-hungarorum-ecclesiastica
+  work: 'Petrus Bod, Historia Hungarorum ecclesiastica, Tomus II, Lib. III (Leiden: Brill,
+    1890)'
+  author: bod-peter
+  locus: Whole volume; Book III from file line 267 (Caput I at file line 277, Caput II, Ferdinand
+    II to Leopold, at file line 776, Caput III at file line 1824). Add 12 to the extracted
+    text's (host) line numbers for this file's own.
+  role: tradition
+  confidence: provisional
+  language: lat
+  note: A history in Latin by a Reformed minister and synod notary (title leaf), written in
+    the eighteenth century within this entry's window, covering 1606 to 1711; its first two
+    chapters (1606 to Leopold) also serve S-04's era 7 window when that row exists. Read Prins's
+    preface and the contents (file lines 175-266) as later matter. OCR fair to good; check
+    quotations against the page image.
+  source_file: bod-peter_historia-hungarorum-ecclesiastica-t2-lib3-lat_prins1890.txt
 - row_id: bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889--historia-hungarorum-ecclesiastica
   work: 'Petrus Bod, Historia Hungarorum ecclesiastica, Tomus III, Lib. IV (Leiden: Brill,
     1889)'
