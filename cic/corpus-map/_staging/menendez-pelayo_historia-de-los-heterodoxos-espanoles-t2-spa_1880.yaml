@@ -1,0 +1,15 @@
+source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt
+assignments:
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880--historia-de-los-heterodoxos-espanoles-tome-ii-madrid-1880
+  work: Historia de los heterodoxos españoles, tome II (Madrid, 1880, the record's year)
+  author: menendez-pelayo
+  locus: the whole of tome II, from Libro IV (file line 94, host line 82) to the index (file line 40738,
+    host line 40726); the Reformation, the Alumbrados and Molinos, Judaizers and Moriscos in Spain
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'Tome II of Menéndez Pelayo''s history of Spanish heterodoxy: the sixteenth-century Reformation
+    in Spain and the sects of the seventeenth, by a Catholic scholar; the year is the record''s, the licence
+    being of November 1880. Held ahead of S-99 (Catholic Spain and Portugal at home).'
+  language: spa

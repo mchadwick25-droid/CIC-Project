@@ -1,0 +1,4749 @@
+Title: Concordato celebrado en el año de 1851 entre Su Santidad y Su Magestad Católica Reina de las Españas, con la Ley de autorización al Gobierno de S. M. para ajustarlo y concluirlo, sus Plenipotencias, Ratificaciones, Cange de estas, Ley del Estado para su publicacion y observancia, Letras Apostólicas en su confirmación y corroboración, y Real decreto mandándolas publicar (title page, host lines 3-22, the OCR garbled in places; the record's title adds "Pio IX" and "Doña Isabel II")
+Creator: The Holy See and the Spanish crown: the instrument is between Pius IX and Isabel II, queen of Spain, negotiated by Juan Brunelli, archbishop of Thessalonica and nuncio, and Manuel Bertrán de Lis (host lines 105-106, 276 and 416-417); the archive.org record gives "Iglesia Católica", "Pío IX" and "España. Rey (1833-1868: Isabel II)". No individual author is named on the title page.
+Publisher: Madrid: Imprenta Nacional (title page, host lines 25-28)
+Publication Date: 1851 (title page, host line 28: "1851."). The host record also gives 1851. The text's own dates run to 1851: the concordat was signed at Madrid on 16 March (host lines 274, 372, 3155), the apostolic letters are dated at Rome on 5 September 1851 (host lines 4141-4144), the royal decree on qualifications 25 July 1851 (host line 4703), and the archive's certified copies 23 October 1851 (host line 260).
+Rights: Public Domain (pd-us-by-date: published 1851). The archive.org record carries the licence http://creativecommons.org/publicdomain/mark/1.0/ (a Public Domain Mark), which asserts public domain and restricts nothing. The scan prints no copyright line and no reservation of rights (searched for "copyright", "reproduction", "all rights reserved"; the "derechos" hits are body words), and no year from 1931 on appears anywhere in the text.
+Language: spa-lat-ita
+Source: archive.org item A11410811 (a copy of the Biblioteca de la Universidad de Sevilla), full text from the item's own djvu.txt at https://archive.org/download/A11410811/A11410811_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (189,580) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The host adds no preamble or banner; the facsimile pages of the royal and papal signatures read as OCR noise (for example host lines 31-35 and the last lines, 4707-4737), not text. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year on the title page is 1851.
+Content note: The official printing of the Spanish concordat of 1851 with the Holy See, in Spanish, Latin and Italian. Title page (host lines 3-28); the law of authorisation of Isabel II, articles 1-2 (host lines 38-100; dated at Aranjuez on 8 May, the OCR of the year cut off, and named in the Exposición as the law of 8 May 1849, host line 519); the plenipotentiary instrument of Pius IX to Brunelli, in Italian with a Spanish version (host lines 101-213); the queen's plenipotentiary instrument (host line 214); the queen's ratification (host line 268) and the pope's ratification (host line 309); the exchange of ratifications ("Cange de Ratificaciones", host line 413); "Ley del Concordato y Exposición que precedió á su publicación" (host line 440); the concordat itself, 46 articles in parallel Latin and Spanish, from the preamble "In nomine Sanctissimae et individuae Trinitatis" (Latin, host line 533) and "En el nombre de la Santísima é individua Trinidad" (Spanish, host line 556), with Article 1 on the Catholic religion as the sole religion of the Spanish nation (Latin host line 608, Spanish host line 661), Article 10, which opens with the archbishops and bishops (host lines 1015 and 1072), Articles 13-18 on the cathedral chapters (host lines 1211-1560) and Article 46, the exchange of ratifications (host line 3147); the Apostolic Letters "Quibus conventio cum Catholica Hispaniarum regina inita confirmatur" in Latin with Spanish (host line 3182), dated at Rome on 5 September 1851 (host line 4142); the royal decree publishing them (host line 4151); the royal decree setting up the Council of the ecclesiastical chamber (host line 4179); and the royal decree on qualities for ecclesiastical posts, with its articles (host lines 4375-4703). OCR fair: the Latin and Spanish columns lose letters and share line breaks, and the script facsimiles are garbled, so a clause is quoted only after checking the page image.
+
+______________________________________________________________________
+
+//  ■ 
+
+CONCORDATO 
+
+CELEBRADO  EN  EL  AÑO  DE  1851 
+
+ENTRE  SU  SANTIDAD 
+
+
+3^7220  3*3©  8S 
+
+
+y  SU  MAGESTAD  CATOLICA 
+
+
+REINA  DE  LAS  ESPAÑAS, 
+
+
+C0B  la  Ley  de  autorización  al  Gobierno  de  S.  M.  para  ajustarlo  )  conc  tur  o ,  sus 
+Plenipotencias ,  Ratificaciones,  Cange  de  estas,  Ley  del  Estallo  para  su  pujíeacíon  5 
+°bservancia ,  Letras  Apostólicas  en  su  confirmación  y  corroboración ,  y  ea  ec 
+mandándolas  publicar. 
+
+
+MADRID. 
+
+EN  LA  IMPRENTA  NACIONAL. 
+1851. 
+
+
+aa/or  ej.anc/  a/ ^o/ternc  fia  i  a  yac  con  acete  tc/a  c/é  /a  ¿/an/a  ¿/cc/c ,  en 
+/o(/o  tyue/á  yac  y&clc  ncceJaieo  ó  conuen/cn/e ,  wif^t'yae  e/  aiíyá  yuncía/ 
+
+
+c/e/  fá/efe. 
+
+
+Doña  Isabel  II ,  por  la  gracia  de  Dios  y  la  Constitución  de  la  Monarquía  española 
+Reina  de  las  Españas;  á  todos  los  que  las  presentes  vieren  y  entendieren,  sa3ec. 
+Que  las  tjórtes  han  decretado  y  Nos  sancionado  lo  siguiente: 
+
+Articulo  1?  Se  autoriza  al  Gobierno  para  que  con  acuerdo  de  la  Santa  Se  e,  en 
+l°do  aquello  que  fuere  necesario  ó  conveniente,  verifique  el  arreglo  geneial  e 
+Clero  y  procure  la  solución  de  las  cuestiones  eclesiásticas  pendientes,  concilianco 
+*as  necesidades  de  la  Iglesia  y  del  Estado.  Sin  perjuicio  de  cuanto  sea  opoituno 
+Para  conseguir  el  fin  propuesto,  y  de  que  el  Gobierno  obre  con  la  libertad  que  coi 
+responde  en  las  negociaciones  con  la  Santa  Sede  en  el  arreglo  general  in  icaco, 
+tendrá  presente  las  siguientes  bases: 
+
+te  Establecer  una  circunscripción  de  Diócesis  que  se  acomode,  en  cuanto  sea 
+Posible ,  á  la  mayor  utilidad  y  conveniencia  de  la  Iglesia  y  del  Estado,  procurarme 
+a  armonía  correspondiente  en  el  número  de  las  iglesias  metropolitanas  y  su  ia 
+
+§áneas. 
+
+^  Organizar  con  uniformidad,  en  cuanto  sea  dable,  el  Clero  catedial,  colegial 
+^  parroquial,  prescribiendo  los  requisitos  de  aptitud  é  idoneidad,  así  como  as  íe 
+^  as  de  residencia  é  incompatibilidad  de  beneficios.  _ 
+
+te  Establecer  convenientemente  la  enseñanza  é  instrucción  del  lero,  y  a  or 
+§aaizacion  de  Seminarios,  Casas  é  Institutos  de  misiones,  de  ejercicios  y  coi reccio 
+e  eclesiásticos,  y  dotar  de  un  Clero  ilustrado  y  de  condiciones  especia  es  a  as  po 
+piones  de  Ultramar  y  demas  establecimientos  que  sostiene  la  Nación  uera 
+
+España. 
+
+te  Regularizar  el  ejercicio  de  la  jurisdicción  eclesiástica,  robusteciendo  la  or 
+lnaria  de  los  Arzobispos  y  Obispos,  suprimiendo  las  privilegiadas  que  no  enr> 
+
+0  Meto ,  y  resolviendo  lo  que  sea  conveniente  sobre  las  demas  particulares ¡  e*en 
+te  Resolver  de  una  manera  definitiva  lo  que  convenga  respecto  e  os  ns 
+
+
+(te  Reí 
+
+
+ngiosas,  procurando  que  las  Casas  que  se 
+mPtetiva,  ejercicios  de  enseñanza  ó  de  caridad. 
+
+Articulo  2?  El  Gobierno  dará  cuenta  á  las  Córtes  del  uso  que  ncieie 
+
+
+conserven  añadan  á  la  vida  con 
+
+
+aut0l 
+
+
+rizacion. 
+
+
+,  Por  tanto,  mandamos  á  todos  los  Tribunales,  Justicias,  Gefes  y  Gobernad  y 
+flGmas  Autoridades,  así  civiles  como  militares  y  eclesiásticas,  de  cua  fiuie  ^ 
+
+ír*1.  «»*.  y  «.«i».  !,S'-yo  Kr»r-m 
+
+jlj.  .s  Sus  partes.  Dado  en  Aranjuez  á  8  de  Mayo  de 
+lni$tro  de  Gracia  y  Justicia,  Lorenzo  Arrazola. 
+
+
+Plenipotencia 
+
+PIUS  PP.  IX. 
+
+Monsignor  Giovanni  Brunelli ,  Arcivesco- 
+vo  di  Tessalonica,  nostro  Nunzio  presso 
+la  Real  Corte  di  Spagna.*=Le  viste  pro- 
+prie  del  nostro  Apostólico  Ministero  ren- 
+dendoci  somraamente  solleci ti  di  provve- 
+dere  al  regolare  riordinamento  delle  cose 
+religiose  ed  ecclesiastiche  negli  Stati  di 
+Sua  Maestá  Cattolica ,  dopo  i  disastri  che 
+ad  esse  derivarono  dalle  decorse  politiche 
+vicende,  punto  non  esitammo  ad  acco- 
+gliere  la  domanda  di  procederé  su  tale 
+importantíssimo  obbietto  ad  un  solenne 
+Concordato  con  la  stessa  Maestá  Sua. 
+
+E  poiche  Ci  si  oífre  in  Yoi,  Monsignore, 
+una  persona  pienamente  idónea  á  pres¬ 
+tará  queir  opera  che  si  richiede  in  tal 
+circostanza ,  siamo  percio  venuti  nella 
+determinazione  di  destinarvi ,  siccome  vi 
+destiniamo  col  presénte  atto  á  trattare 
+sulP  argomento  col  Personaggio  prescelto 
+peí  medesimo  fine  dall’  Augusta  Sovrana 
+á  suo  Plenipotenziario,  conferendovi  sí¬ 
+milmente  all’  uopo  per  la  nostra  parte  gli 
+occorrenti  pieni  poteri  per  istabilire  e 
+conchiudere  insieme  con  Lui  il  Concor¬ 
+dato  suddetto,  e  dichiarando  in  pari  tem¬ 
+po  di  aver  Noi  per  valido  e  fermo  quanto 
+con  esso  verrá  stabilito  e  conchiuso,  salva 
+sempre  la  Nostra  Pontificia  approvazione. 
+Dato  in  Roma  dal  Nostro  Palazzo  Apostó¬ 
+lico  Vaticano  li  10  Decembre  1850,  del 
+Nostro  Pontificato  Y  Anno  Quinto.  =Pius 
+PP.  IX. «  (L.  S.). 
+
+Don  Santiago  de  Cáceres  y  Zornoza, 
+Secretario  de  S.  M.  con  ejercicio  de  de¬ 
+cretos,  condecorado  con  varias  cruces,  y 
+Oficial  Archivero  del  Ministerio  de  Esta¬ 
+do,  &c.  &c.  =  Certifico:  que  la  copia  que 
+antecede  está  conforme  con  el  original 
+que  existe  en  este  Archivo  de  mi  cargo. 
+Y  para  que  conste,  y  de  órden  del  Exce¬ 
+lentísimo  Sr.  Subsecretario  de  este  Minis¬ 
+terio,  autorizado  al  efecto,  libro  la  pre¬ 
+sente  firmada  de  mi  mano  y  sellada  con 
+el  propio  de  este  Archivo,  en  Palacio  á 
+veinte  y  tres  de  Octubre  de  mil  ochocien¬ 
+tos  cincuenta  y  uno.  =  Santiago  de  Cáce¬ 
+res.  =  Hay  un  sello. 
+
+
+de  Su  Santidad. 
+
+PIO  IX  PAPA. 
+
+A  Monseñor  Juan  Brunelli,  Arzobispo  de 
+Tesalónica,  nuestro  Nuncio  cerca  de  la 
+Real  Corte  de  España.  =  Las  miras  pro- 
+pias  de  nuestro  ministerio  Apostólico,  ha¬ 
+ciéndonos  sumamente  solícitos  en  prove® 
+al  arreglo  de  los  asuntos  religiosos  y  ecle¬ 
+siásticos  en  los  Estados  de  S.  M.  Católica, 
+después  de  los  desastres  que  se  irrogaron 
+á  ellos  de  las  pasadas  vicisitudes  políti¬ 
+cas,  no  hemos  vacilado  un  momento  en 
+acoger  la  instancia  para  proceder  á  nn 
+Concordato  con  S.  M.  acerca  de  tan  i®" 
+portante  objeto.  Y  atendiendo  á  que  ha- 
+llamos  en  vos,  Monseñor,  una  persona 
+enteramente  idónea  para  llevar  á  cabo 
+cuanto  se  requiere  en  semejante  circunS' 
+tancia,  hemos  venido,  por  tanto,  en  Ia 
+determinación  de  destinaros ,  como  oS 
+destinamos  por  el  presente  instrumento, 
+á  tratar  del  asunto  con  el  Personaje  es¬ 
+cogido  por  la  Augusta  Soberana  por  sU 
+Plenipotenciario  para  el  mismo  fin,  con¬ 
+firiéndoos  igualmente  para  ello,  por  núes 
+tra  parte,  los  necesarios  plenos  poderes 
+para  establecer  y  concluir  con  el  mis®0’ 
+el  expresado  Concordato;  y  declara®0^ 
+al  mismo  tiempo  tener  por  válido  y  fir0). 
+cuanto  se  establezca  y  concluya  con  ^ 
+salva  empero  nuestra  aprobación  Ponti" 
+ficia.  Dado  en  Roma  en  nuestro  Pala®^ 
+Apostólico  del  Vaticano  el  diez  de  Dicie®' 
+bre  de  mil  ochocientos  cincuenta  ,  a|L 
+quinto  de  nuestro  Pontificado.  =Pi° 
+Papa.  =  ( Lugar  del  sello). 
+
+Don  Ceferino  de  Cebados,  Secreta^ 
+de  S.  M.  con  ejercicio  de  decretos,  y  ^ 
+la  Interpretación  de  Lenguas  en  la  ®a 
+de  Ministro  residente,  Canciller  del  i 
+nisterio  de  Estado  &c.= Certifico:  qu®  ^ 
+traducción  que  antecede  está  bien  y  bj3  _ 
+mente  hecha  al  castellano  del  ejemp1^ 
+italiano,  de  órden  del  Excmo.  Sr.  Secr 
+tario  de  Estado  y  del  Despacho  de  Gra 
+y  Justicia.  Madrid  veinte  y  cinco  de 
+tubre  de  mil  ochocientos  cincuenta 
+uno.  ==  Ceferino  de  Cebados.  «=*  Hay  1 
+sello. 
+
+
+o 
+
+
+Plenipotencia  de  Su  M apestad  Católica. 
+
+
+líos*  ISABEL  II,  por  ]«  gracia  de  Dios  y  la  Constitución  de  la  Monarquía  española 
+
+RE,Por  cuanto  ha8»  el  caso  de  celebrarse  en  Madrid  un  Concordato  entre  la 
+España  y  la  Santa  Sedo  Apostólica;  siendo  preciso  que  al  efecto  s°er““0 
+
+Patentemente  á  una  persona  que  por  su  capacidad ,  acre  P  concurriendo 
+
+Y  especiales  conocimientos  en  la  materia  merezca  mi  Real  ’  j  distinguida 
+
+vos  D.  Manuel  Bertrán  de  Lis,  Caballero  Gran  Cruz  de  to  tal  y 
+Orden  de  Cárlos  III,  de  la  de  San  Mauricio  y  San  Lázaro  de .aC^'d?"  ¿ Jado  \  del 
+francisco  I  de  Nápoles,  Diputado  á  Córtes  y  mi  primer  Secre  ,  tQ  ye_ 
+
+despacho  &c.,  las  circunstancias  que  á  este  fin  pueden  apetecer  .  •  ’tenc¡a_ 
+
+nido  en  elegiros  y  nombraros  para  que  revestido  del  carácter  e¡  pr0pio 
+
+no,  conferenciéis  y  convengáis  con  el  Plenipotenciario  no™  V  coüj-e_ 
+
+efecto  por  la  Santa  Sede  lo  mas  conveniente  y  acertado.  Y  o  b  rat0i  jQ 
+Ruciéis,  convengáis,  concluyáis  y  firméis,  lo  doy  desde  a  or  p  »  jQ  hubiese 
+observaré  y  cumpliré,  y  lo  haré  observar  y  cumplir  como  si  por 
+Werenciado,  convenido,  ajustado  y  firmado;  para  lo  cual  Aheleo 
+
+poder  en  la  mas  ámplia  forma  que  de  derecho  se  requiere.  refrendada 
+
+expedir  la  presente,  firmada  de  mi  mano,  sellada  con  mi  sebo  s  » }  en  palacio 
+P°r  el  infrascrito  mi  Secretario  del  Despacho  de  Gracia  y  Jus  i  •  REINA.= 
+
+diez  de  Febrero  de  mil  ochocientos  cincuenta  y  uno.==  Pinna 
+
+Refrendado :  Ventura  González  Romero.  =  (Lugar  del  sello).  eiercicio  decre- 
+
+Ron  Santiago  de  Cáceres  y  Zornoza,  Secretario  de  S. A*Mi nisterio  de  Estado. 
+os,  condecorado  con  varias  cruces  y  Oficial  Archiy°  ,  original  que  existe 
+
+Cektifico:  Que  la  copia  que  antecede  está  conforme  con  el  oug.  4 
+
+etl  este  Archivo  de  mi  cargo.  «..wretario  de  este  Ministerio, 
+
+Y  para  que  conste,  y  de  órden  del  Excmo.  Sr.  Subs  ,,  j  con  e]  propio 
+
+nto rizado  al  efecto,  libro  la  presente  firmada  de  mi  man  |  nrwient09  cincuenta 
+de  este  Archivo,  en  Palacio  á  veinte  y  tres  de  Octubre  de  mil  ochocientos 
+
+y  «no.  =  Santiago  de  Cáceres.  =Hay  un  sello. 
+
+
+G 
+
+
+Ratificación  de  Su  Magestad  Católica. 
+
+
+Uoña  Isabel  II ,  por  la  gracia  de  Dios  y  la  Constitución  de  la  Monarquía  española 
+Reina  de  las  Españas  &c. ,  &c. 
+
+Por  cuanto  se  ajustó,  concluyó  y  firmó  en  Madrid  el  dia  diez  y  seis  de  Marzo 
+del  presente  año  de  mil  ochocientos  cincuenta  y  uno,  por  Don  Juan  Brunelli  y  Don 
+Manuel  Bertrán  de  Lis,  Plenipotenciarios  nombrados  al  efecto  en  debida  forma,  un 
+Concordato  entre  la  Santa  Sede  y  la  España,  compuesto  de  cuarenta  y  seis  artículos 
+en  lengua  latina  y  castellana,  que  palabra  por  palabra  es  del  tenor  siguiente: 
+
+( Aquí  el  Concordato ). 
+
+Por  tanto,  habiendo  visto  y  examinado  uno  por  uno  los  cuarenta  y  seis  artículos 
+que  comprende  el  preinserto  Concordato,  hemos  venido  en  aprobar  y  ratificar  cuanto 
+en  ellos  se  contiene,  como  en  virtud  de  la  presente  lo  aprobamos  y  ratificamos  en 
+la  mejor  y  mas  ámplia  forma  que  podemos;  prometiendo  en  fé  de  Nuestra  palabra 
+Real  cumplirlo  y  observarlo  y  hacer  que  se  cumpla  y  observe  en  todas  sus  partes: 
+y  para  su  mayor  validación  y  firmeza  Mandamos  expedir  la  presente  firmada  de 
+Nuestra  Mano,  sellada  con  Nuestro  sello  secreto,  y  refrendada  de  Nuestro  infras¬ 
+crito  Secretario  del  Despacho  de  Gracia  y  Justicia.  Dada  en  el  Palacio  de  Madrid  á 
+primero  de  Abril  de  mil  ochocientos  cincuenta  y  uno.  =  YO  LA  REINA.  =  Refren¬ 
+dado  :  Ventura  González  Romero. 
+
+Don  Santiago  de  Cáceres  y  Zornoza,  Secretario  de  S.  M.  con  ejercicio  de  decre¬ 
+tos,  condecorado  con  varias  cruces  y  Oficial  Archivero  del  Ministerio  de  Esta¬ 
+do  &c. ,  &c. 
+
+Certifico:  Que  la  copia  que  antecede  está  conforme  con  el  original  que  existe 
+en  este  Archivo  de  mi  cargo. 
+
+Y  para  que  conste ,  y  de  órden  del  Excmo.  Sr.  Subsecretario  de  este  Ministerio, 
+autorizado  al  efecto,  libro  la  presente  firmada  de  mi  mano  y  sellada  con  el  propio 
+de  este  Archivo,  en  Palacio  á  veinte  y  tres  de  Octubre  de  mil  ochocientos  cincuenta 
+y  uno.  =  Santiago  de  Cáceres.  =  Hay  un  sello. 
+
+
+7 
+
+
+Ratificación  de  Su  Santidad. 
+
+
+PIUS  PP.  IX. 
+
+
+PIO  IX  PAPA. 
+
+
+^oannes  Brunelli,  Archiepiscopus  Thes- 
+salonicensis,  Noster  apud  Catholieam  Re- 
+Binam  Elisabeth  Secundam  Nuncius  cum 
+P°testate  Legati  á  La  tere,  et  Eques  Ernma- 
+^uel  Bertrán  de  Lis,  Majestatis  Suse  a 
+^cretis  Status,  in  vim  instrumentorum 
+respectivse  Plenipotentiae  sequentem  Con- 
+ventionem  sub  die  decima  sexta  Martii 
+Proxime  praeteriti  inierunt  et  subscripse- 
+
+
+( Tenor  Conventionis. ) 
+
+Praedictam  Conventionem  cum  ómnibus 
+Jj'bcubs  in  ea  contentis  á  Plenipotentiariis 
+ostro  et  Hispaniarum  Reginoe  Catholicae 
+r.atfiti  subscriptam  die  decima  sexta  Mar- 
+11  hujus  anni  ratificamus,  approbamus, 
+onfirmamus,  ac  pro  ratificata,  approbata, 
+confirmata  haberi  volumus.  In  quorum 
+******  ratificationem,  approbationem, 
+Qürmationem  manu  Nostra  subscripsi- 
+Usi  Nostroque  sigillo  muniri  mandavi- 
+v  !JS’  Pa^um  Romae  apud  S.  Petrum  die 
+^Sessima  tertia  Aprilis  anno  Domini  mi- 
+ssimo  octiDgentessimo  quinquagessimo 
+rp.Inioi  Pontificatus  Nostri  anno  quinto.= 
+Ornato.)  ==Pius  PP.  IX.=(L.  S.) 
+
+Spp  Santiago  de  Cáceres  y  Zornoza, 
+cetario  de  S.  M.  con  ejercicio  de  de- 
+?s>  condecorado  con  varias  cruces  y 
+tado9*  ^rc^^ver0  del  Ministerio  de  Es- 
+
+es.^ERTIfIC0:  Que  la  copia  que  antecede 
+eil  COnlorme  con  el  original  que  existe 
+pste  Archivo  de  mi  cargo, 
+celo  P?ra  ^ue  conste»  de  orden  del  Ex- 
+nistnt.ís^0  Sr.  Subsecretario  de  este  Mi- 
+pr  en°5  autorizado  al  efecto,  doy  la 
+Con  firmada  de  mi  mano  y  sellada 
+á  v  .  Propio  de  este  Archivo,  en  Palacio 
+ci  *te  y  tres  de  Octubre  de  mil  ocho- 
+fiácp°S  c*ncuenta  y  uno.  =  Santiago  de 
+res-  Hay  un  sello. 
+
+
+Juan  Brunelli,  Arzobispo  de  Tesalónica, 
+nuestro  Nuncio  con  facultad  de  Legado 
+á  latere  cerca  de  la  Reina  Católica  Isabel  II, 
+y  el  Caballero  Manuel  Bertrán  de  Lis, 
+Secretario  de  Estado  de  S.  M. ,  en  virtud 
+de  sus  respectivas  Plenipotencias  celebra¬ 
+ron  y  firmaron  el  siguiente  Convenio  el 
+dia  diez  y  seis  de  Marzo  próximo  pasado. 
+
+
+( Aquí  el  Concordato). 
+
+Cuyo  Convenio,  con  todos  los  artículos 
+que  en  él  se  contienen,  firmado  el  diez 
+y  seis  de  Marzo  del  presente  año  por 
+nuestro  Plenipotenciario  y  por  el  de  la 
+Reina  Católica  de  España,  ratificamos, 
+aprobamos,  confirmamos  y  queremos  que 
+se  tenga  por  ratificado,  aprobado  y  con¬ 
+firmado.  En  fé  de  lo  cual  hemos  firmado 
+de  nuestra  mano  y  mandado  sellar  con 
+nuestro  sello  dicha  ratificación,  aproba¬ 
+ción  y  confirmación.  Dado  en  Roma  en 
+San  Pedro  el  veinte  y  tres  de  Abril  del 
+año  del  Señor  mil  ochocientos  cincuenta 
+y  uno,  y  quinto  de  nuestro  Pontificado.= 
+( Firmado).  ==  Pió  IX  Papa.  (L.  S. ) 
+
+Don  Ceferino  de  Cevallos,  Secretario 
+de  S.  M.  con  ejercicio  de  decretos  y  de 
+
+la  Interpretación  de  Lenguas,  en  la  clase 
+de  Ministro  residente,  Canciller  del  Mi 
+nisterio  de  Estado  &c. 
+
+Certifico:  Que  la  traducción  que  an¬ 
+tecede  está  bien  y  fielmente  hecha  al 
+castellano  del  original  latino,  de  órden 
+del  Excmo.  Sr.  Secretario  de  Estado  y 
+del  Despacho  de  Gracia  y  Justicia.  Ma 
+drill  veinte  y  cinco  de  Octubre .de  mil 
+ochocientos  cincuenta  y  uno.-Cetenno 
+de  Ceballos.  Hay  un  sello. 
+
+
+8 
+
+
+Cange  de  Ratificaciones . 
+
+
+Don  Juan  Brunelli,  Plenipotenciario  del  Sumo  Pontífice  Romano,  y  Don  Manuel 
+Bertrán  de  Lis,  Plenipotenciario  de  S.  M.  la  Reina  de  las  Españas.— Certificamos  que 
+las  ratificaciones  del  Concordato  celebrado  entre  la  Santa  Sede  y  la  España  y  fir¬ 
+mado  en  Madrid  el  diez  y  seis  de  Marzo  del  presente  año,  por  Nos  los  Plenipoten¬ 
+ciarios,  acompañadas  de  todas  las  solemnidades  y  debidamente  cotejadas  la  una 
+con  la  otra  y  con  los  ejemplares  originales  de  dicho  Concordato,  compuesto  de  cua¬ 
+renta  y  seis  artículos ,  lian  sido  cangeadas  por  Nos  hoy  dia  de  la  fecha.  En  fé  de  lo 
+cual  hemos  firmado  la  presente  «por  duplicado,  sellada  con  nuestro  sello  respectivo 
+en  el  Palacio  de  Madrid  á  once  de  Mayo  de  mil  ochocientos  cincuenta  y  uno.*=Juan 
+Arzobispo  de  Tesalónica.=*Hay  un  sellos  Manuel  Bertrán  de  Lis.  ==  Hay  otro  sello- 
+
+Don  Santiago  de  Cáceres  y  Zornoza,  Secretario  de  S.  M.  con  ejercicio  de  decre¬ 
+tos,  condecorado  con  varias  cruces  y  Oficial  Archivero  del  Ministerio  de  Esta' 
+do  &c. ,  &c.  . 
+
+Certifico;  Que  la  copia  que  antecede  está  conforme  con  el  original  que  esisi 
+en  este  Archivo  de  mi  cargo. 
+
+Y  para  que  conste,  y  de  órden  del  Excmo.  Sr.  Subsecretario  de  este  Ministerio, 
+autorizado  al  efecto,  libro  la  presente  firmada  de  mi  mano  y  sellada  con  el  prop10 
+de  este  Archivo,  en  Palacio  á  veinte  y  tres  de  Octubre  de  mil  ochocientos  cincuenta 
+y  uno.— Santiago  de  Cáceres. « Hay  un  sello. 
+
+
+Ley  del  Concordato  y  Exposición  que  precedió  á  su  publicación. 
+
+
+Pesde  el  (lia  en  que  V.  M.  se  dignó  ratificar  el  Concorda  o  . 
+
+^tarzo  último,  el  Ministro  que  suscribe  se  ha  dedicado  sin  in  erj’ul? 
+a  preparar  los  trabajos  necesarios  y  los  medios  convenientes  para 
+Cabo  en  su  letra  v  espíritu  lo  concordado  solemnemente  con  la  an  a  ’ 
+deseoso  de  que  por  parte  del  Gobierno  de  V.  M.  no  se  demorase  su  pu 
+tual  cumplimiento.  Con  tal  objeto,  y  como  punto  de  partí  a,  •  • 
+
+jetado  ya  algunas  importantes  medidas  preparatorias,  de  as  cua 
+
+la'o  *ii  •  i  i  n  i  i~y  > _ _  „„  Aíilaeióctifa 
+
+
+^  correspondiente  Bula  de  confirmación ,  que  es  la  ley  eclesias  ica  ,_ 
+
+&ado  el  caso  de  publicar  dicha  solemne  Convención  como  ley  ele  s  c  , 
+y  el  de  proceder  á  su  ejecución  y  cumplimiento.  •  ,r 
+
+Para  ello  se  necesita  mucho  tiempo,  prudencia,  circunspeccio  y 
+perseverancia  por  parte  del  Gobierno  de  V.  M. ;  de  parte  e  o  os 
+tan  de  entender  en  obra  tan  importante  y  trascendente  ?  ce<^?jpv  m 
+c°nciliador  y  franca  cooperación,  circunstancias  que  el  Go  iein°  i  vp_ 
+espera  confiadamente  hallar  en  la  ilustrada  solicitud  pas  ora 
+Arables  y  dignos  Prelados  españoles.  _  ^  pi 
+
+En  este  Concordato,  el  mas  ámplio  de  cuantos  se  conoce 
+^tólico,  hay,  Señora,  disposiciones  importantes  y  de  no  esca  <  lpnos 
+^encia,  que  presuponen  un  estado  perfectamente  norma  ,  o  y  c 
+palizada  la  primera  organización  del  personal  de  las  iglesias.  J  , 
+a%unas  de  mucha  gravedad,  que  seguramente  no  pu^/J  poners  _P 
+lCa  sin  que  antes  se  verifique  la  circunscripción  de  Diócesis  y 
+Cacion  de  parroquias,  que  son  indudablemente  la  pie  ia  a  ^  i  g 
+edificio.  Y  se  encuentran  ademas  muchas  cosas  estrechamen  ^ 
+
+*íatre  sí ,  de  tal  manera  que  ninguna  de  ella§  puede  ejecutarse  c  un 
+
+a  110  introducir  perturbaciones  en  la  organización  exis  en  ,  aumentó 
+auniento  de  bastante  consideración  en  el  presupuesto  ec  esia  , 
+
+CíUe  ía  nación  no  podria  soportar  hoy  fácilmente.  deben 
+
+De  índole  distinta  son  pues  las  medidas  y  disposicio  ac0rdar 
+
+J«arse  para  plantear  el  Concordato.  A  V.  M. 
+
+aigunas;  mas  para  otras,  que  son  las  mas  esenciales»,  preparar 
+
+emente  la  concurrencia  de  ambas  Potestades.  is  111  $on  precisas 
+
+«  tránsito  de  lo  existente  á  lo  que  el  Conco¿f°XiaS  y  peculiares  del 
+Aposiciones  meramente  transitorias  unas,  y  otra  p  P  J  ,  ^ 
+est“do  normal,  debiendo  quedar  en  suspenso  algunas  hasta  el  día  que, 
+
+
+«o 
+
+preparado  lo  necesario  para  ello  ,  puedan  ponerse  en  práctica  sin  incon¬ 
+veniente. 
+
+El  Ministro  que  suscribe  presentará  al  intento ,  y  oportunamente  a 
+la  aprobación  de  V.  M. ,  la  conveniente  serie  de  resoluciones,  después  de 
+conferenciar  con  el  M.  R.  Nuncio  Apostólico  en  esta  corte  sobre  los  puntos 
+en  que  se  estime  ser  necesario  ó  conveniente;  mas  para  ello  y  ante  todo 
+procede  que  Y.  M.,  si  lo  tiene  á  bien,  se  digne  autorizar  la  ley  referente 
+á  la  publicación ,  olDservancia  y  ejecución  del  Concordato ,  que,  de  acuerdo 
+con  el  parecer  del  Consejo  de  Ministros ,  tengo  la  honra  de  presentar 
+
+á  V.  M. 
+
+Madrid  17  de  Octubre  de  i85i.=  Señora. = A  L.  R.  P.  de  V.  M. ^ 
+Ventura  González  Romero. 
+
+
+Doña  Isabel  II,  por  la  gracia  de  Dios  y  la  Constitución  de  la  Monarquía 
+española  Reina  de  las  Españas,  á  todos  los  que  las  presentes  vieren  y 
+entendieren,  sabed:  Que  en  uso  de  la  facultad  concedida  á  mi  Gobierno 
+por  la  ley  de  8  de  Mayo  de  1849  para  proceder,  de  acuerdo  con  la  Santa 
+Sede,  al  arreglo  general  del  clero  y  á  la  terminación  de  las  cuestiones 
+eclesiásticas,  vengo  en  mandar  se  publique  y  observe  como  ley  del  Estado 
+el  Concordato  celebrado  con  la  Santa  Sede  en  16  de  Marzo  y  ratificado 
+en  i.°  y  23  de  Abril  del  corriente  año,  cuyo  literal  contexto  es  como  sigue: 
+
+
+CONYENTIO 
+
+Inter  Sanctissimum  Dominum  Pium  IX 
+Summum  Pontificem ,  et  Majestatem  Suam 
+Elisabeth  II,  Hispaniarum  Reginam  Ca- 
+tholicam. 
+
+In  nomine  Sanctissimse  et  individua) 
+Trinitatis. 
+
+Sanctitas  Sua  SummusPontifexPius  IX, 
+pro  pastorali  quam  gerit  totius  Catholici 
+gregis  sollicitudine,  et  prsecipua  erga  in- 
+clytam  devotamque  Hispanicam  Nationem 
+benevolentia,  Religionis  bono,  Ecclesimque 
+utilitati  eodem  in  Regno  prospicere  summo- 
+pere  cupiens ;  et  Majestas  Sua  Regina  Ca- 
+tholica  Elisabeth  Secunda,  pro  avita  pie- 
+tate,  et  sincera  in  Apostolicam  Sedem 
+observantia,  pari  studio  affecta,  solemnem 
+Conventionem  celebrare  decreverunt,  qua 
+inibi  ecclesiastica  negotia  omnia  stabili  et 
+canónica  ratione  ordinarentur. 
+
+Hunc  in  finem  Sanctitas  Sua  Summus 
+Pontifex  in  suum  Plenipotentiarium  no- 
+minavit  Excellentissimum  Dominum  Joan- 
+nem  Brunelli,  Arcbiepiscopum  Thessa- 
+
+
+CONCORDATO 
+
+celebrado  entre  Su  Santidad  el  Sumo  Pont 1- 
+fice  Pío  IX  y  S.  M.  Católica  Doña  Isabel  II» 
+Reina  de  las  Españas. 
+
+En  el  nombre  de  la  Santísima  é  indi- 
+vidua  Trinidad. 
+
+Deseando  vivamente  Su  Santidad  e* 
+Sumo  Pontífice  Pió  IX  proveer  al  bien  de 
+la  religión  y  á  la  utilidad  de  la  Iglesia  de 
+España  con  la  solicitud  pastoral  con  fiue 
+atiende  á  todos  los  fieles  católicos,  y  con 
+especial  benevolencia  á  la  ínclita  y  devota 
+nación  española;  y  poseída  del  mis vdO 
+deseo  S.  M.  la  Reina  Católica  Doña  Isabel  i  R 
+por  la  piedad  y  sincera  adhesión  á  la  Sede 
+apostólica,  heredadas  de  sus  antecesores, 
+han  determinado  celebrar  un  solemne 
+Concordato,  en  el  cual  se  arreglen  tod°s 
+los  negocios  eclesiásticos  de  una  manera 
+estable  y  canónica. 
+
+A  este  fin  Su  Santidad  el  Sumo  P°n" 
+tífice  ha  tenido  á  bien  nombrar  por  sU 
+Plenipotenciario  al  Excmo.  Sr.  D.  JuaU 
+Brunelli ,  Arzobispo  de  Tesalónica ,  Pfe " 
+
+
+11 
+
+
+Jonicensem,  ejusdem  Sanctitatis  Suae  Prae 
+•atum  Domesticum  Pontificio  Solio  ad- 
+Slstentem  ,  et  in  Hispaniarum  Regáis  cum 
+potestate  Legati  a  Latere  Nuncium  Apos- 
+tolicum. 
+
+Et  Majestas  sua  Regina  Catholica  Ex- 
+cellentissimum  Dominum  Emmanuelem 
+bertran  de  Lis,  Magnae  Crucis  Equitem 
+:;eSÜ,  et  insignis  Ordinis  Hispanici  Caro- 
+1  IR,  nec  non  Sardiniensis  SS.  Mauritii  et 
+E^zari,  et  Neapolitani  Francisci  I,  penes 
+a'terum  ex  publicis  Regni  Consiliis  Depu- 
+atuna»  atque  ipsius  Majestatis  Suae  a  Se— 
+Cl>Gtis  Status. 
+
+Quos  inter,  post  invicem  tradila  ac 
+recognita  authentica  suae  plenipotentiae 
+10strunienta ,  de  sequentibus  conveoit. 
+Art.  1.®  Religio  Catholica  Apostólica 
+0ffiana,  quae  excluso  quocumque  alio 
+^ultu  esse  pergit  sola  Religio  Hispanicae 
+Mionis,  conservabitur  semper  in  tota 
+Rione  Catholicae  Majestatis  Suae  cum 
+®nibus  juribus,  ac  praerogativis,  quibus 
+P°bri  debet  juxta  Dei  legem,  et  Canoni- 
+cas  sanctiones. 
+
+Art.  2.®  Consequenter,  institutio  in 
+oiversitatibus,  Collegiis,  Seminariis  et 
+ch°lis  publicis  ac  privatis  quibuscum- 
+i.Ue»  erit  in  ómnibus  confortáis  doctrinae 
+i¿usdem  Religionis  Catholicae:  atque  huuc 
+íinem  Episcopi,  et  caeteri  Praesules 
+J;1Qecesani ,  quorum  munus  est  doctrinae 
+ei  et  morum,  ac  religiosa)  juvenum 
+e  UcaR°ni  invigilare,  in  hujus  muneris 
+^  erciti°  etiam  circa  sellólas  publicas  nu!- 
+enus  impedientur. 
+
+d>t.  3.°  Ñeque  ullum  prorsus  impe- 
+^  jnentum  ponetur,  quo  iidem  Antistites, 
+t^lcIUe  Sacri  Ministri  in  sui  officii  func- 
+0i  ne  Retineantur,  nec  quispiam  quovis 
+bu^tu  eos  molestia  afficiet  in  his  omni- 
+Irn  1  ^U9B  su*  munerIs  sunt,  adimplendis. 
+deb  Ver^  sinSuli  EeSnI  M  agis  tratas  stu- 
+q  unt  ipsi  adhibere,  suamque  operam 
+^a^a  Ut  omnes  debitara  juxta  divina 
+üli^ta  observantiam  ac  reverentiam 
+eor  a<*kikeant,  nec  adquid  fíat  quod  in 
+p0sll.m  dedecus,  ac  contemptum  vergere 
+du  Sp  ^derunt  ítem  Regia  Majestas  ejus- 
+eCubernium  potenti  patrocinio,  ac  pe¬ 
+
+
+lado  doméstico  de  Su  Santidad  asistente 
+al  Solio  pontificio  y  Nuncio  apostólico  en 
+los  reinos  de  España  con  facultades  de 
+Legado  a  latere ;  y  S.  M.  la  Reina  Católica 
+al  Excmo.  Sr.  D.  Manuel  Bertrán  de  Lis, 
+caballero  gran  cruz  de  la  Real  y  distin¬ 
+guida  órden  española  de  Cárlos  III,  de  la 
+de  San  Mauricio  y  San  Lázaro  deCerdeña, 
+y  de  la  de  Francisco  I  de  Nápoles,  Dipu¬ 
+tado  á  Córtes  y  su  Ministro  de  Estado, 
+quienes  después  de  entregadas  mutua¬ 
+mente  sus  respectivas  plenipotencias  y 
+reconocida  la  autenticidad  de  ellas,  han 
+convenido  en  lo  siguiente: 
+
+
+Art.  1.°  La  religión  católica,  apostó¬ 
+lica,  romana,  que  con  exclusión  de  cual¬ 
+quier  otro  culto  continúa  siendo  la  única 
+de  la  nación  española ,  se  conservará  siem¬ 
+pre  en  los  dominios  de  S.  M.  Católica ,  con 
+todos  los  derechos  y  prerogativas  de  que 
+debe  gozar  según  la  ley  de  Dios  y  lo  dis¬ 
+puesto  por  los  sagrados  cánones. 
+
+Art  2  o  En  su  consecuencia  la  instruc¬ 
+ción  en  las  Universidades,  colegios,  se¬ 
+minarios  y  escuelas  públicas  ó  privadas 
+de  cualquiera  clase  será  en  todo  conforme 
+á  la  doctrina  de  la  misma  religión  cató¬ 
+lica  ;  vá  este  fin  no  se  pondrá  impedimento 
+alguno  á  los  Obispos  y  demas  Prelados 
+diocesanos  encargados  por  su  ministerio 
+de  velar  sobre  la  pureza  de  la  doctrina 
+de  la  fe,  y  de  las  costumbres,  y  sobre  la 
+educación  religiosa  de  la  juventud  en  el 
+ejercicio  de  este  cargo,  aun  en  las  escuela 
+
+Tampoco  se  pondrá  impedi¬ 
+mento  alguno  á  dichos  Prelados  m  a  los 
+demas  sagrados  Ministros  en  el  ejercicio 
+de  sus  funciones,  ni  los  molestará  n 
+bajo  ningún  pretexto  en  cuanto  se  refiera 
+al  cumplimiento  de  los  deberes  de  su  car- 
+
+no  -  antes  bien  cuidaran  todas  las  A 
+dades  del  reino  de  guardarles  y  de  que 
+se  les  guarde  el  respeto  y  consideración 
+debidos,  según  los  divinos  preceptos,  y 
+de  que  ¿o  se  haga  cosa  alguna  que  pueda 
+causarles  desdoro  ó  menosprecio.  S.  M.  y 
+su  Real  Gobierno  dispensarán  asimismo  su 
+poderoso  patrocinio  y  apoyo  á  los  Obispos 
+
+
+12 
+
+
+sidio  suo  Episcopis  illud  pro  re  nata  pos- 
+tulantibus,  máxime  autem  ubi  improbi- 
+tati  obsistendum  sit  hominum,  qui  fide- 
+lium  mentes  pervertere,  vel  eorurn  mores 
+corrumpere  conentur,  aut  editio,  intro- 
+ductio  et  circumlatio  pravorum  noxio- 
+rumque  librorum  impedienda  sit. 
+
+Art.  4.°  In  reliquis  ómnibus,  quae  ad 
+jus,  et  exercitium  ecclesiasticse  auctori- 
+tatis,  sacrseque  ordinationis  ministerium 
+pertinent,  Episcopi,  eisque  subjectus  Cle- 
+rus  plena  illa  utentur  libértate,  quam 
+sacri  Cánones  statuunt. 
+
+Art.  5.°  Attentis  gravibus  causis,  quae 
+id  pro  spiri tuali  bono  et  majori  fidelium 
+commodo  neccessarium  et  conveniensesse 
+suadent,  nova  fiet  in  universa  Península 
+et  Insulisadjacentibus  Dioecesium  divisio 
+ac  circumscriptio.  Atque  ideo: 
+
+Metropolitanae,  quae  nuncsunt,  Sedes 
+Burgensis,  Caesaraugustana,  Compostel- 
+lana,  Granatensis,  Hispalensis,  Tarraco- 
+nensis,  Toletana  et  Valentina  conserva- 
+buntur,  et  ad  hunc  ipsum  gradum  Cathe- 
+dralis  Vallisolitana  evehetur. 
+
+Ita  pariter  conservabuntur  Episcopa¬ 
+les  Ecclesiae  Abulensis,  Almeriensis,  As- 
+turicensis,  Auriensis,  Barcinonensis,  Ca- 
+laguritana,  Canariensis,  Carthaginiensis, 
+Cauriensis,  Concbensis,  Cordubensis,  Der- 
+thusensis,  Gaditana,  Gerundensis,  Gie- 
+nensis,  Guadicensis,  Jacensis,  Illerdensis, 
+Legionensis,  Lucensis,  Majoricensis,  Ma¬ 
+lacitana  ,  Mindoniensis  ,  Minoricensis, 
+Oriolensis,  Oscensis,  Ovetensis,  Oxo- 
+miensis,  Pacensis,  Palentina,  Pampilo¬ 
+nense,  Placentina,  Salmaticensis,  San- 
+tanderiensis,  Segobricensis,  Segoviensis, 
+Seguntina,  Terulensis,  Tirasonensis,  Tu- 
+densis,  Urgellensis,  Vicensis,  etZamorensis. 
+
+Dioecesis  Albarracinensis  unielur  Teru- 
+lensi,  Barbastrensis  Oscensi,  Civitatensis 
+Salmaticensi ,  Celsonensis  Vicensi,  Ibu- 
+sensis  Majoricensi,  Nivariensis  (Tenerife) 
+Canariensi,  Septensis  Gaditanm,  et  Tude- 
+lensis  Pampilonensi. 
+
+Earum  Episcopi  Dioecesium,  quibus 
+altera  adjungetur,  hujus  etiam  titulum 
+gerent  una  cum  proprio  Ecclesiae,  quam 
+regunl. 
+
+
+en  los  casos  que  le  pidan,  principalmente 
+cuando  hayan  de  oponerse  á  la  malignidad 
+de  los  hombres  que  intenten  pervertir 
+los  ánimos  de  los  fieles  y  corromper  sus 
+costumbres,  ó  cuando  hubiere  de  impe" 
+dirse  la  publicación ,  introducción  ó  circu¬ 
+lación  de  libros  malos  y  nocivos. 
+
+Art.  4.°  En  todas  las  demas  cosas  que 
+pertenecen  al  derecho  y  ejercicio  de  la 
+Autoridad  eclesiástica  y  al  ministerio  de 
+las  órdenes  sagradas,  los  Obispos  y  el  clero 
+dependiente  de  ellos  gozarán  de  la  plena 
+libertad  que  establecen  los  sagrados  Cá¬ 
+nones. 
+
+Art.  5.°  En  atención  á  las  poderosas 
+razones  de  necesidad  y  conveniencia  qae 
+asi  lo  persuaden,  para  la  mayor  comodi¬ 
+dad  y  utilidad  espiritual  de  los  fieles,  se 
+hará  una  nueva  división  y  circunscripción 
+de  Diócesis  en  toda  la  Península  é  islaS 
+adyacentes.  Y  al  efecto  se  conservarán 
+las  actuales  Sillas  metropolitanas  de  To¬ 
+ledo,  Burgos,  Granada,  Santiago,  SeviH3’ 
+Tarragona,  Valencia  y  Zaragoza,  y  se 
+elevará  á  esta  clase  la  sufragánea  de  Va" 
+lladolid. 
+
+Asimismo  se  conservarán  las  Diócesi 
+sufragáneas  de  Almería,  Astorga,  Avila> 
+Badajoz,  Barcelona,  Cádiz,  Calahorra 
+Canarias ,  Cartagena ,  Córdoba ,  Cortfi 
+Cuenca,  Gerona,  Guadix,  Huesca,  JaeDj 
+Jaca,  León,  Lérida,  Lugo,  Málaga, 
+Horca,  Menorca,  Mondoñedo,  Orense,  Or^ 
+huela,  Osma,  Oviedo,  Palencia,  Pampi°" 
+na ,  Plasencia  ,  Salamanca  ,  Santander) 
+Segorbe,  Segovia,  Sigüenza,  Tarazón^ 
+Teruel,  Tortosa,  Tuy,  Urgel ,  Yich  j 
+Zamora. 
+
+
+La  Diócesi  de  Albarracin  quedará  unj' 
+da  á  la  de  Teruel :  la  de  Barbastro  a 
+de  Huesca:  la  de  Ceuta  á  la  de  Cádiz- 
+de  Ciudad-Rodrigo  á  la  de  Salamanca: 
+de  Ibiza  á  la  de  Mallorca:  la  de  Solson^ 
+á  la  de  Vich:  la  de  Tenerife  á  la  de  Ca 
+narias;  y  la  de  Tudela  á  la  de  Pamp!oD  ‘ 
+Los  Prelados  de  las  Sillas  á 
+reúnen  otras  añadirán  al  título  de  Oh1» 
+pos  de  la  Iglesia  que  presiden  el  de  aqn 
+lia  que  se  les  une. 
+
+
+15 
+
+
+Novse  erigentur  Ecclesia3  Cathedrales 
+Wuniae  (Ciudad-Real),  Matriti,  et  Vic- 
+toriae. 
+
+Episcopalis  Sedes  Calaguritana  et  Cal- 
+cea  tensis  transferetur  Lucronium,  Orio- 
+ensis  Alonium,  et  Segobricensis  Castilio- 
+ubi  primum  in  his  Civitatibus  om- 
+5la  .ad  rem  parata  sint,  et  Episcopis,  ac 
+^apitulis,  quorum  interest,  consultis,  op- 
+P°rtunum  existimetur. 
+
+Quod  si  accuratior  alicujus  Dioecesis 
+auministratio  Episcopum  Auxiliarem  ex- 
+P°scat,  hujusmodi  necessitati  consueta 
+0rnia  canónica  occurretur. 
+
+Similiter,  auditis  Episcopis,  consti- 
+uentur  Yicarii  generales  pro  iis  locis,  in 
+JMus  ob  praedispositam  hoc  articulo  Dice- 
+^sium  conjunctionem ,  vel  aliam  justam 
+^usam,  necessarii  yideantur. 
+
+autem,  et  Nivariae  Episcopi 
+statim  constituentur. 
+t  -KArt:  ®*°  Praedictarum  Dioecesium  dis- 
+^utio,  quod  ad  cujusque  subjectionem 
+Uls  Metropolitanis  attinet,  erit  quae  se- 
+quitur: 
+
+As^gnabuntur  in  Suffraganeas  Metro- 
+^  ltanae  Burgensi;  Ecclesiae  Calaguritana 
+si U  tUcroniensisi  Legionensis,  Oxomien- 
+,s’  Palentina ,  Santanderiensis,  et  Victo- 
+rieusis. 
+
+Eompostellanae;  Auriensis,  Lucensis, 
+lndoniensis,  Ovetensis,  et  Tudensis. 
+
+p  Caesarau  gustan®;  Jacensis,  Oscensis, 
+arupilonensis ,  Terulensis,  et  Tiraso- 
+Qensis. 
+
+qj  ^ranatensi;  Almeriensis,  Carthagi- 
+ensis  seu  Murciensis,  Gienensis,  Guadi- 
+eQsJs,  et  Malacitana. 
+
+n  spalensi ;  Canariensis,  Cordubensis, 
+ujtana,  et  Pacensis. 
+
+de  .rraconensi;  Barcinonensis,  Gerun- 
+■  Qsis,  Illerdensis,  Derthusensis,  Urgel- 
+,en8ls  “‘^ensis. 
+
+;  Cauriensis  ,  Cluniensis, 
+Matritensis,  Placentina,  et 
+
+'ouuuna. 
+
+Ori  ^lentinae;  Majoricensis,  Minoricensis, 
+8eü°p  S!S  seu  Aloniensis,  et  Segobricensis 
+Eastilioniensis. 
+
+^aliisolitanae;  Abulensis,  Asturiensis, 
+
+
+r  Aoletanse 
+°Qchensis . 
+
+
+A  Septae 
+Auxiliares 
+
+
+Se  erigirán  nuevas  Diócesis  sufragá¬ 
+neas  en  Ciudad-Real,  Madrid,  y  Vitoria. 
+
+
+La  Silla  episcopal  de  Calahorra  y  la 
+Calzada  se  trasladará  á  Logroño;  la  de 
+Oriliuela  á  Alicante,  y  la  de  Segorbe  á 
+Castellón  de  la  Plana,  cuando  en  estas 
+ciudades  se  halle  todo  dispuesto  al  efecto 
+y  se  estime  oportuno,  oidos  los  respectivos 
+Prelados  y  Cabildos. 
+
+En  los  casos  en  que  para  el  mejor  ser¬ 
+vicio  de  alguna  Diócesi  sea  necesario  un 
+Obispo  auxiliar,  se  proveerá  á  esta  nece¬ 
+sidad  en  la  forma  canónica  acostumbrada. 
+
+De  la  misma  manera  se  establecerán 
+Vicarios  generales  en  los  puntos  en  que, 
+con  motivo  de  la  agregación  de  Diócesis 
+prevenida  en  este  artículo,  ó  por  otra 
+justa  causa ,  se  creyeren  necesarios,  oyen¬ 
+do  á  los  respectivos  Prelados. 
+
+En  Ceuta  y  Tenerife  se  establecerán 
+desde  luego  Obispos  auxiliares. 
+
+Art.  6.¿  La  distribución  de  las  Dióce¬ 
+sis  referidas,  en  cuanto  á  la  dependencia 
+de  sus  respectivas  metropolitanas,  se  hará 
+como  sigue:  4  . 
+
+Serán  sufragáneas  de  la  iglesia  me¬ 
+tropolitana  de  Burgos  las  de  Calahorra 
+ó  Logroño,  León,  Osma  ,  Palencia  ,  San¬ 
+tander,  y  Vitoria. 
+
+
+De  la  de  Granada,  las  de  Almería, 
+Cartagena  ó  Murcia,  Guadix,  Jaén  y 
+
+Málaga  .y  M 
+
+De  la  de  Santiago,  las  de  Lugo,  Mon- 
+ioñedo,  Orense,  Oviedo  y  Tuy. 
+
+De  la  de  Sevilla,  las  de  Badajoz,  Cá¬ 
+liz,  Córdoba  é  islas  Canarias. 
+
+De  la  de  Tarragona,  las  de  Barcelona, 
+Jerona,  Lérida,  Tortosa,  Urge!  y  Vich. 
+
+De  la  de  Toledo,  las  de  Ciudad-Real, 
+’oria,  Cuenca,  Madrid,  Plasencia  y  Si- 
+
+3  De  la  de  Valencia,  las  de  Mallorca, 
+Menorca ,  Orihuela  ó  Alicante  y  Segorbe 
+>  Castellón  de  la  Plana. 
+
+De  la  de  ValJadolid,  las  de  Astorga, 
+Wila,  Salamanca,  Segovia  y  Zamora. 
+
+De  la  de  Zaragoza,  las  de  Huesca, 
+
+
+14 
+
+
+Salmaticensis ,  Segoviensis,  et  Zamorensis. 
+
+Art.  7.°  Novi  fines,  et  peculiaris  ea- 
+rumdem  Dioecesium  circumscriptio,  quo 
+citius  fieri  possit,  ac  servatis  servandis, 
+per  Apostolicam  Sedem  statuentur:  quam 
+ob  rem  Summus  Pontifex  suo,  et  ejus- 
+dem  Sedis  apud  Majestatem  Catholicam 
+Nuncio  necessarias  faculta  tes  delegabit  ad 
+opus,  collatis  cuna  Regio  Gubernio  consi- 
+liis,  perficiendum. 
+
+Art.  8.°  Singuli  Episcopi,  et  quibus 
+prsesunt  Ecclésise,  canonicana  suis  Metro- 
+politanis  subjectionem  prae  se  ferent;  ac 
+proinde  privilegium  exenaptionis ,  quo 
+Episcopatus  Legionensis  et  Ovetensis  pri- 
+dern  gaudebant,  cessabit. 
+
+Art.  9.°  Cum  ex  una  parte  necessitas 
+urgeat  opportune  medendi  gravibus  in- 
+conamodis,  quae  in  ecclesiastici  reginainis 
+detrimentuna  oriuntur  ex  dispersione  ter- 
+ritorii  ad  quatuor  Militias  Sancti  Jacobi, 
+Alcantarae,  Galatravae,  et  Montesiae  hac- 
+tenus  pertinentis,  ex  altera  vero  deceat 
+religiose  servare  et  naemoriam  Instituti 
+tantopere  de  Ecclesia,  ac  re  publica  me- 
+riti,  et  praerogativas  Catholicorum  Reguna 
+utpote  Magnum  ipsorum  Miütariurn  Ordi- 
+num  Magisterium  ex  Apostólica  conces- 
+sione  obtinentium ,  in  nova  Dioecesium 
+circunascriptione  definitus  quidam  assig- 
+nabitur  locorum  numerus  infra  certum 
+radium,  seu  circulum  consistentium,  que 
+formen  coto  redondo,  ut  ibi  Magnus  prae- 
+dictarum  Militiarum  Magister  ecclesiasti- 
+cam  jurisdictionem  exercere  pergat,  ad 
+omnimodam  eorum  normam,  quae  in  me¬ 
+mórala  concessione,  aiiisque  Pontificiis 
+Constitutionibus  praescribuntur. 
+
+Novum  hoc  territorium  Militarium  Or- 
+dinum  Prioratus  nuncupabitur,  et  Prior 
+charactere  Episcopali  titulo  Ecclesiae  in 
+partibus  insignitus  erit. 
+
+Loca  omnia,  quae  nunc  exemptae  eo- 
+rumdem  Ordinum  jurisdictioni  subjacent, 
+quaeque  territorio  illis,  ut  dictum  est,  as- 
+signando  minime  comprehendantur,  suis 
+seu  proximis  Dioccesíbus  aggregabuntur. 
+
+Art.  1 0.  Archiepiscopi  et  Episcopi  or- 
+dinariae  suae  auctoritatis  et  jurisdictionis 
+usum  ad  universum  proferent  territorium, 
+quod  uniuscujusque  Dicecesis  finibus  jux- 
+
+
+Jaca,  Pamplona,  Tarazona  y  Teruel. 
+
+Art.  7.°  Los  nuevos  límites  y  demar¬ 
+cación  particular  de  las  mencionadas  Dió¬ 
+cesis  se  determinarán  con  la  posible  bre¬ 
+vedad  y  del  modo  debido  ( servatis  servan¬ 
+dis)  por  la  Santa  Sede,  á  cuyo  efecto 
+delegará  en  el  Nuncio  apostólico  en  estos 
+reinos  las  facultades  necesarias  para  lle¬ 
+var  á  cabo  la  expresada  demarcación 
+entendiéndose  para  ello  ( collatis  consilús) 
+con  el  Gobierno  de  S.  M. 
+
+Art.  8.°  Todos  los  RR.  Obispos  y  suS 
+iglesias  reconocerán  la  dependencia  canó¬ 
+nica  de  los  respectivos  metropolitanos,  y 
+en  su  virtud  cesarán  las  exenciones  de 
+los  obispados  de  León  y  Oviedo. 
+
+Art.  9.°  Siendo  por  una  parte  nece¬ 
+sario  y  urgente  acudir  con  el  oportuno 
+remedio  á  los  graves  inconvenientes  que 
+produce  en  la  administración  eclesiástica 
+el  territorio  diseminado  de  las  cuatro  Or¬ 
+denes  militares  de  Santiago,  Calatrava, 
+Alcántara  y  Montesa,  y  debiendo  por  otra 
+parte  conservarse  cuidadosamente  los  gl°' 
+riosos  recuerdos  de  una  institución  que 
+tantos  servicios  ha  hecho  á  la  Iglesia  í 
+al  Estado,  y  las  prerogativas  de  los  ReyeS 
+de  España,  como  grandes  Maestres  de  laS 
+expresadas  Ordenes  por  concesión  apos¬ 
+tólica,  se  designará  en  la  nueva  demar¬ 
+cación  eclesiástica  un  determinado  númer° 
+de  pueblos  que  formen  coto  redondo  para 
+que  ejerza  en  él  como  hasta  aquí  el  graD 
+Maestre  la  jurisdicción  eclesiástica,  c°a 
+entero  arreglo  á  la  expresada  concesio0 
+y  Bulas  pontificias. 
+
+El  nuevo  territorio  se  titulará  Pri^c. 
+de  las  Ordenes  militares ,  y  el  Prior  tendr 
+el  carácter  episcopal  con  título  de  IgleS1 
+
+in  partibus. 
+
+Los  pueblos  que  actualmente  VeT^e" 
+necen  á  dichas  Ordenes  militares  y  no 
+incluyan  en  su  nuevo  territorio,  se  incor 
+porarán  á  las  Diócesis  respectivas. 
+
+Art.  1 0.  Los  M  RR.  Arzobispos  y  ^ 
+Obispos  extenderán  el  ejercicio  de  j 
+autoridad  y  jurisdicción  ordinaria  á  t0. 
+el  territorio  que  en  la  nueva  circunscnF 
+
+
+a  novam  circumscriptionem  contineatur: 
+cproptcrea,  qui  eum  usque  in  praesens, 
+Viftv§1?nes  abena  Dioecesi  conclusas  quo- 
+ítulo  protulerint,  ab  hujusmodi  exer- 
+Clb°  cessabunt. 
+
+Pri  Gmnes  etiam  jurisdictiones 
+
+sdp  •  ^lala3  et  exemptae,  cujuscumque 
+Pen?61  S1Dt’  et  <luomodocumque  nuncu- 
+J  tllr’ IJeQitus  ecssabuní,  ea  non  exclusa 
+A  i.  ad  Sancti  Joannis  Hierosolymitani 
+^  *n.ena. spectsit.  Subdita  autem  nunc  iis- 
+Seu  rJUnsdictioaihus  territoria,  propriis, 
+Pov  ]  lm,s  Dioecesibus  adjungentur  in 
+t¡  ?  haru71  circumscriptione,  prout  ar- 
+Sai  .°  septimo  statutum  est,  períicienda; 
+on  JS  tamen  ac  in  suo  robore  mansuris, 
+™  competunt : 
+
+Maió  Pr°-CaPPeHano  Majori  Catholicae 
+J^sta tis  Suoe. 
+
+•  Vicario  generali  castrensi. 
+
+latr  ^uatuor  Militiis  Sancti  Jacobi,  Ca- 
+S(Jmavae’  Alcantarae,  et  Montesiae,  ad  sen- 
+nis  *  e,.°rum  nono  bujusce  Conven  tio- 
+Ptticulo  praedisposita  sunt. 
+
+•  Praelatis  regularibus. 
+
+ciroA  p^^io  Apostólico  pro  tempore, 
+in  Kj,11.  1 esiam  et  Xenodochium  Italorum 
+a?  ipsa  urbe  erectum. 
+qugp  !¡?ebun.t  item  speciales  facultates, 
+rebu<?  r?”1ÍSSario  GeneraIi  Cruciatae  in 
+deie  ®  °.íficium  suum  respicientibus,  juxta 
+C0nÍat!Onis  btteras,  aliasque  Apostólicas 
+cessiones  respondent. 
+
+t  Oria  r  SuPPressa  declara  tur  Collec- 
+et  an  ^eaerabs  quae  á  spoliis,  vacantibus 
+mjSs  n?tls  audjt,  concredito  interim  Com- 
+iti¡n-  riae  Gruciatae  muñere  vacantia  ad- 
+dentiorandÍ insoluta  exigendi,  et  pen- 
+üegotia  ordinandi  et  conficiendi. 
+
+ac  modo  supprimitur  Apostolicum 
+cuSa¿mm  Tribunal  gratiae  vulgo  del  Ex- 
+
+Sct 13-  Unumquodque  Cathedralium 
+qui  ^  arum  Capitulum  constabit  Decano, 
+)eiaohrPer  primam  sedem  Post  Pontifica- 
+Pe  Ar  ¡lnebit;  quatuor  Dignitatibus,  nem- 
+t¡s  cbipresbyteri ,  Archidiaconi ,  Canto- 
+thes»  *7?^®  Praefecti,  nec  non  altera 
+
+
+15 
+
+
+cion  quede  comprendido  en  sus  respecti¬ 
+vas  Diócesis;  y  por  consiguiente  los  que 
+hasta  ahora  por  cualquier  título  la  ejer¬ 
+cían  en  distritos  enclavados  en  otras  Dió¬ 
+cesis,  cesarán  en  ella. 
+
+Art.  11,  Cesarán  también  todas  las 
+jurisdicciones  privilegiadas  y  exentas, 
+cualesquiera  que  sean  su  clase  y  deno¬ 
+minación  ,  inclusa  la  de  San  Juan  de  Jeru- 
+salen.  Sus  actuales  territorios  se  reunirán 
+á  las  respectivas  Diócesis  en  la  nueva 
+demarcación  que  se  hará  de  ellas,  según 
+el  artículo  7.°,  salvas  las  exenciones  si¬ 
+guientes: 
+
+
+1  f  La  del  Pro-Capellan  mayor  de  S.  M. 
+
+
+7uati 
+
+
+lesaurarii  m 
+
+
+Metropolitanis ; 
+
+
+hant^r  Ga*°nicis,  qui  de  oficio 
+
+
+insuper 
+
+nuncu- 
+
+
+scilicet  Magistrali,  Doctorali,  Lee- 
+
+
+2a  La  Castrense. 
+
+3?  La  de  las  cuatro  Ordenes  militares 
+de  Santiago,  Calatrava,  Alcántara  y  Mon- 
+tesa  en  los  términos  prefijados  en  el  ar¬ 
+tículo  9.°  de  este  Concordato. 
+
+4. a  La  de  los  Prelados  regulares. 
+
+5. a  La  del  Nuncio  apostólico  pro  tem- 
+pore  en  la  iglesia  y  hospital  de  Italianos 
+de  esta  corte. 
+
+Sé  conservarán  también  las  facultades 
+especiales  que  corresponden  á  la  Comisa¬ 
+ría  general  de  Cruzada  en  cosas  de  su 
+cargo,  en  virtud  del  Breve  de  delegación 
+y  otras  disposiciones  apostólicas. 
+
+Art.  \%  Se  suprime  la  Colecturía  ge¬ 
+neral  de  Espolios,  Vacantes  y  Anualida¬ 
+des,  quedando  por  ahora  unida  á  la  Co¬ 
+misaría  general  de  Cruzada  la  comisión 
+para  administrar  los  efectos  vacantes,  re¬ 
+caudar  los  atrasos  y  sustanciar  y  terminar 
+los  negocios  pendientes. 
+
+Queda  asimismo  suprimido  el  Tribunal 
+Apostólico  y  Real  de  la  Gracia  del  Ex¬ 
+cusado.  .  ,  . 
+
+Art.  1 3.  El  Cabildo  de  las  iglesias  ca¬ 
+tedrales  se  compondrá  del  Dean,  que 
+será  siempre  la  primera  Silla  post  ponli- 
+ñcalem ;  de  cuatro  Dignidades,  á  saber:  Ja 
+de  Arcipreste,  la  de  Arcediano,  ja  de 
+Chantre  y  la  de  Maestrescuela,  y  ademas 
+de  la  de  Tesorero  en  las  iglesias  metropo¬ 
+litanas;  de  cuatro  Canónigos  de  oficio,  á 
+saber:  el  Magistral,  el  Doctoral,  el  Lee- 
+
+
+16 
+
+
+torali,  ac  Poenitentiario ;  ac  demum  eo 
+numero  Canonicorum  vulgo  de  gracia , 
+quem  arliculus  decimus  septimus  prse- 
+íiniet. 
+
+Prmterea  Toletana  Ecclesia  duas  alias 
+habebit  Digaita  tes  titulo  Cappellani  Ma- 
+joris  Regum,  et  Cappellani  Majoris  Moza- 
+rabum;  Hispalensis  aliam  Cappellani  Majo¬ 
+ris  Sancti  Ferdinandi,  Granatensis  aliam 
+Cappellani  Majoris  Regura  Catholicorum, 
+et  Ovetensis  aliam  titulo  Abbatis  Sanctua- 
+rii  in  Ausenii  Montis  spelunga  posili  de 
+Covadonga . 
+
+Singuli  Capitulares  aequali  voce,  et 
+voto  in  posterum  gaudebunt. 
+
+Art.  1 4.  Archiepiscoporum  et  Episco- 
+porum  erit  convocare  Capitulum,  eique 
+prceesse  quoties  id  expedire  censuerint; 
+itemque  prceesse  experimentis,  seu  con- 
+cursibus  pro  iis  Prsebendis,  quse  hac  ser¬ 
+va  ta  forma  conferuntur.  In  bis,  ac  cmteris 
+quibuscumque  actibus,  erit  sernper  eisdem 
+Prsesulibus  prima  Sedes,  quin  privilegium, 
+aut  contrarius  usus  ullimode  obstent;  at- 
+que  ea  cura  illis  honoris,  et  obsequii  ratio 
+servabitur,  quse  sacrm  ipsorum  dignitati 
+et  principatui  Ecclesioe  ac  Capituli,  quem 
+gerunt,  debetur. 
+
+Quotiescumque  Capitulo  prsesint,  vo¬ 
+cera  et  votum  in  iis  ómnibus  negotiis 
+habebunt ,  quse  eorum  personam  directe 
+non  afficiant ;  ac  prseterea  ubi  Capitula- 
+rium  suffragia  sint  paria,  Episcopi  votum 
+
+
+toral  y  el  Penitenciario ,  y  del  número  de 
+Canónigos  de  gracia  que  se  expresan  en  el 
+art.  n. 
+
+Habrá  ademas  en  la  iglesia  de  Toledo 
+otras  dos  Dignidades  con  los  títulos  res- 
+peclivos  de  Capellán  mayor  de  ReyeS  ¿ 
+Capellán  mayor  de  Muzárabes;  en  la  a 
+Sevilla  la  Dignidad  de  Capellán  mayor  & 
+San  Fernando;  en  la  de  Granada  la 
+Capellán  mayor  de  los  Reyes  católicos, 
+y  en  la  de  Oviedo  la  de  Abad  de  Cova- 
+donga. 
+
+Todos  los  individuos  del  Cabildo  tea' 
+drán  en  él  igual  voz  y  voto. 
+
+Art.  1  4.  Los  Prelados  podrán  convo¬ 
+car  el  Cabildo  y  presidirle  cuando  lo  crean 
+conveniente:  del  mismo  modo  pour 
+presidir  los  ejercicios  de  oposición  á  pre' 
+bendas.  g 
+
+En  estos  y  en  cualesquiera  otros  acto  . 
+los  Prelados  tendrán  siempre  el  asien 
+preferente,  sin  que  obste  ningún  privileg^ 
+ni  costumbre  en  contrario;  y  se  les 
+butarán  todos  los  homenajes  de  consia 
+ración  y  respeto  que  se  deben  á  su  sagra 
+carácter  y  á  su  cualidad  de  cabeza  de  - 
+iglesia  y  Cabildo.  ,0 
+
+Cuando  presidan  tendrán  voz  y  vJj. 
+en  todos  los  asuntos  que  no  les  sean  o 
+rectamente  personales,  y  su  voto  adem 
+será  decisivo  en  caso  de  empate. 
+
+
+rem  deíiniet. 
+
+In  qualibet  personarum  electione  seu 
+^minatione  ad  Capitulum  spectante, 
+jSbut  Capitulares  fuerint  sexdecim,  vi- 
+ginti  aut  supra,  tria,  quatuor,  vel  quin¬ 
+qué  vota  habebit  Episcopus.  Quod  si  hic 
+Capitulo  minime  adsit,  aliqui  de  suo  gre¬ 
+mio  deputa  ti  illum  ad  vota  recipienda 
+conven  ient. 
+
+Episcopo  non  presidente,  prseerit  De¬ 
+can  us. 
+
+Art.  15.  Cum  Cathedralia  Capitula 
+Archiepiscoporum  et  Episcoporum  Sena- 
+tum,  Consiliumque  constituant,  requiren- 
+tur  ab  his,  vel  de  sententia ,  vel  de  con- 
+sensu,  quemadmodum  pro  varietate  ne- 
+gotiorum  et  circumstantiarum  canonice 
+leges ,  ac  speciatim  Sacra  Tridenlina  Sy- 
+nodus ,  decernunt.  Quapropter  cessabit 
+
+
+En  toda  elección  ó  nombramiento  ^ 
+personas  que  corresponda  al  Cabildo,  te 
+drá  el  Prelado  tres,  cuatro  ó  cinco  vo1^’ 
+según  que  el  número  de  los  capitula 
+sea  de  diez  y  seis,  veinte,  ó  mayor, 
+veinte.  En  estos  casos,  cuando  el  Pre.‘ ;  0 
+no  asista  al  Cabildo,  pasará  una  comí* 
+de  él  á  recibir  sus  votos.  ^ 
+
+Cuando  el  Prelado  no  presida  el 
+
+
+bildo,  lo  presidirá  el  Dean.  ]e¡ 
+
+■  ~  1  )losCabildoscatedral 
+
+
+Art.  1  o.  Siendo  íu»  - 
+
+1  Senado  y  Consejo  de  los  M.  Rib  ^ 
+úspos  y  RR.  Obispos,  serán  cónsul  ta 
+ior  estos  para  oir  su  dictámen  ó  P  ^ 
+ibtener  su  consentimiento,  en  los  1  ‘  joS 
+ios  en  que,  atendida  la  variedad  .^0 
+
+
+negocios  y  de  los  casos,  está  preV®te 
+por  el  derecho  canónico,  y  especial 
+
+
+ico  omnis  immunitas,  exemptio,  privi- 
+^eBiurn,  usus,  aut  abusus,  qui  in  ipso- 
+Un?  Gapitulorum  commodum,  cum  ordi- 
+3iJce  Prmsulum  auctoritatis  jactura,  per 
+ispaniarum  Ecclesias  auacumaue  ratio- 
+
+
+Ecclesias  quacumque  ratio- 
+
+
+ne  invaluerit. 
+
+
+n¡  Art-  Praeter  Dignitates  et  Cano- 
+c°s)  ex  quij3us  solummodo  efformatur 
+^Pitulum,  Ecclesiae  Cathedrales  habe- 
+tenf  Beneíiciat°s,  seu  Cappellanos  adsis- 
+es,  cum  proportionali  ministrorum  et 
+Pentium  numero. 
+
+en  ^UJ?  Bignitates  et  Canónicos,  tum 
+**  ^ciatos,  seu  Cappellanos  sin- 
+ser°S-  1ícet  "  Pr0  raelíori  Cathedralium 
+a •  Vltl°  ln  presby teros,  diáconos,  ac  sub¬ 
+iónos  distribuantur,  sacerdotio  insig- 
+0s  esse  debere  Sanctitas  Sua  decernit; 
+H  ique  in  possessionesuorum beneficiorum 
+3Uif1SCe*  a  Boc  ^rd*ne  caruerint,  infra 
+debeln  ^  initiari  SUÍ3  P®11*8  canonicis 
+
+rum1L  ^ '  Gapitularium  et  Beneficiato- 
+i  numerus  in  Ecclesiis  Metropolitanis 
+1  pt  sequitur: 
+
+sara^00^^30  ^etanai  Hispalensis,  et  Cae- 
+hah  ^ustana  viginti  et  octo  Capitulares 
+tan6311-0-’  ^  ^uod  ad  Beneficíalos,  Tole- 
+(jü  a  v,ginti  quatuor,  Hispalensis  viginti 
+j  s,  ac  Caesaraugustana  viginti  et  octo: 
+na  ^COn<3nsis>  Valentina,  et  Compostella- 
+nefi  •  lnti  sex  Capitulares,  ac  viginti  Be- 
+j|¡  patos:  Burgensis,  Granatensis,  et  Va- 
+vif>-  l^ana  viginti  quatuor  Capitulares,  ac 
+SlQti  beneficia  tos. 
+
+lar;,  n  s*n8ll|is  vero  Suffraganeis  Capitu- 
+
+Um  Ttonpfímnfnrnm  mimar» 
+
+
+an¡  ",  Beneficiatorum  numerus  erit 
+4Ul  sabjicitur: 
+
+na  Barcinonensi,  Cordubensi,  Gadita- 
+Vj¿  Begionensi ,  Malacitana,  et  Ovetensi 
+t¡  S  ti  Capitulares  et  sexdecim  Beneficia- 
+°ien  '  Pacensi  1  Calaguritana,  Carthagi- 
+pai  Sl?  Gonchensi ,  Gienensi,  Lucensi, 
+et  Qntlna  >  Pampilonensi ,  Salmaticensi, 
+laresantanderiensi  decem  et  octo  CaPitu" 
+nteri  (íuatuordecim  Beneficiati.  In  Al- 
+Asturicensi,  Abulensi,  Cana- 
+Gerulli^*u.n^ens^  Cauriensi,  Guadicensi, 
+ndensi,  Oscensi,  Jacensi,  Illerdensi, 
+
+
+17 
+
+por  el  Sagrado  Concilio  de  Trento.  Cesará 
+por  consiguiente  desde  luego  toda  inmu¬ 
+nidad,  exención,  privilegio,  uso  ó  abuso, 
+que  de  cualquier  modo  se  haya  introdu¬ 
+cido  en  las  diferentes  iglesias  de  España 
+en  favor  de  los  mismos  Cabildos,  con  per¬ 
+juicio  de  la  autoridad  ordinaria  de  los 
+Prelados. 
+
+Art.  \  6.  Ademas  de  los  Dignidades  y 
+Canónigos  que  componen  exclusivamente 
+el  Cabildo,  habrá  en  las  iglesias  catedra¬ 
+les  Beneficiados  ó  Capellanes  asistentes, 
+con  el  correspondiente  número  de  otros 
+Ministros  y  dependientes. 
+
+Así  los  Dignidades  y  Canónigos,  como 
+los  Beneficiados  y  Capellanes,  aunque 
+para  el  mejor  servicio  de  las  respectivas 
+Catedrales  se  hallen  divididos  en  Presbi¬ 
+terales,  Diaconales  y  Sub-diaconales,  de¬ 
+berán  ser  todos  Presbíteros,  según  lo  dis¬ 
+puesto  por  Su  Santidad;  y  los  que  no  lo 
+fueren  al  tomar  posesión  de  sus  beneficios, 
+deberán  serlo  precisamente  dentro  del 
+año,  bajo  las  penas  canónicas. 
+
+Art.  1 7.  El  número  de  Capitulares  y 
+Beneficiados  en  las  iglesias  metropolitanas 
+será  el  siguiente  : 
+
+Las  iglesias  de  Toledo,  Sevilla  y  Za¬ 
+ragoza  tendrán  veinte  y  ocho  Capitulares, 
+y  veinte  y  cuatro  Beneficiados  la  de  To¬ 
+ledo,  veinte  y  dos  la  de  Sevilla  y  veinte 
+y  ocho  la  de  Zaragoza. 
+
+Las  de  Tarragona ,  Valencia  y  San¬ 
+tiago  veinte  y  seis  Capitulares  y  veinte 
+Beneficiados,  y  las  de  Búrgos,  Granada  y 
+Valladolid  veinte  y  cuatro  Capitulares  y 
+veinte  Beneficiados. 
+
+Las  iglesias  sufragáneas  tendrán  res¬ 
+pectivamente  el  número  de  Capitulares  y 
+Beneficiados  que  se  expresa  á  continua- 
+
+Las  de  Barcelona,  Cádiz,  Córdoba, 
+León,  Málaga  y  Oviedo  tendrán  veinte 
+Capitulares  y  diez  y  seis  Beneficiados.  Las 
+de  Badajoz,  Calahorra,  Cartagena,  Cuenca, 
+Jaén,  Lugo,  Palencia,  Pamplona,  Salaman¬ 
+ca  y  Santander  diez  y  ocho  Capitulares  y 
+catorce  Beneficiados.  Las  de  Almería ,  As- 
+torga  ,  Avila,  Canarias,  Ciudad-Real,  Co¬ 
+ria,  Gerona,  Guadix,  Huesca,  Jaca,  Lérida, 
+
+Mallorca,  Mondoñedo,  Orense,  Orihuela, 
+Osma,  Piasen cia ,  Segorve,  Segovia,  Si- 
+3 
+
+
+«8 
+
+
+Majoricensi,  Mindoniensi,  Auriensi,  Orio- 
+lensi,  Oxomiensi,  Placentina,  Segobri- 
+censi,  Segoviensi,  Seguntina,  Tirasonensi, 
+Terulensi ,  Derlhusensi ,  Tudensi,  Urgel- 
+lensi,  Yicensi ,  Victoriensi,  et  Zamorensi 
+decem  et  sex  Capitulares,  et  duodecim 
+Beneficiati. 
+
+la  Ecclesia  Matritensi  erunt  viginti 
+Capitulares,  et  viginti  Beneficiati:  in  Mi- 
+noricensi  duodecim  Capitulares  et  decem 
+Beneficiati. 
+
+Art.  1 8.  Loco  duorum  supra  quinqua- 
+ginta  Beneficiorum,  de  quibus  in  tractatu 
+anni  1 *753  expressa  fit  mentio,  liberse  Ro- 
+mani  Pontificis  dispositioni  reservantur 
+Cantoris  Dignitas  in  singulis  Metropolita¬ 
+na,  itemque  in  Cathedralibus  Asturicen- 
+si,  Abulensi,  Pacensi,  Barcinonensi,  Ga¬ 
+ditana,  Cluniensi,  Conchensi,  Guadicensi, 
+Oscensi,  Gienensi,  Lucensi,  Malacitana, 
+Mindoniensi,  Ovetensi,  Oriolensi,  Palen¬ 
+tina,  Salmaticensi ,  Santanderiensi ,  Se¬ 
+guntina,  Tudensi,  Victoriensi,  et  Zamo— 
+rensi:  in  reliquis  autem  ómnibus  Canoni- 
+catus  vulgo  de  gracia ,  qui  prima  Sancti- 
+tatis  Suse  collatione  praefigetur.  Hujusmo- 
+di  vero  Beneficia  ad  formam  praedicti 
+tractatus  conferentur. 
+
+Ad  Dignitatem  Decani  in  cunctis  Ec- 
+clesiis,  et  quovis  tempore  ac  modo  vacet, 
+Regia  Majestas  perpetuo  nominabit.  Cano- 
+nicatuum  de  oficio  provisio  ad  Prselatos  et 
+Capitula,  praevio  concursa,  pertinebit. 
+Cseteris  Dignitatibus  ac  Canonicatibus  Ma¬ 
+jestas  Sua ,  et  Archiepiscopi  atque  Epis- 
+copi,  stricte  alternando  providebunt.  Be¬ 
+neficiati,  seu  Cappellani  adsistentes,  vi- 
+cissim  per  ipsam  Majestatem  Suam  ,  et 
+Prselatos  ac  Capitula  nominabuntur. 
+
+Prsebendarum,  Canonicatuum  et  Be¬ 
+neficiorum  eorumdem  nominado,  quoties 
+ob  possessoris  dimissionem,  vel  ad  alte- 
+rum  Beneficium  promotionem  vacent,  iis 
+exceptis,  qum  Summo  Pontifici  reservata 
+sunt,  ad  Regiam  Majestatem  semper  et 
+quandocumque  spectabit. 
+
+Idem  prorsus  servabitur  quoad  ea, 
+quae  vacent  Sede  Vacante,  aut  vacua  su- 
+persint  tempore  mortis,  translationis,  vel 
+resignationis  Praelati  cujus  erat  jus  con- 
+ferendi. 
+
+Regke  Majestati  Sute  similiter  compe- 
+
+
+güenza,  Tarazona,  Teruel ,  Tortosa ,  Tuv, 
+Urgel,  Vich,  Vitoria  y  Zamora,  diez  y 
+seis  Capitulares  y  doce  Beneficiados. 
+
+
+La  de  Madrid  tendrá  veinte  CapitU" 
+lares  y  veinte  Beneficiados,  y  la  de 
+norca  doce  Capitulares  y  diez  Beneficiado?- 
+
+
+Art.  1 8.  En  subrogación  de  los  cin¬ 
+cuenta  y  dos  beneficios  expresados  en  e 
+Concordato  de  1*753,  se  reservan  á  la  libre 
+provisión  de  Su  Santidad  la  dignidad 
+Chantre  en  todas  las  iglesias  metropolita' 
+ñas  y  en  las  sufragáneas  de  Astorga,  Avila» 
+Badajoz,  Barcelona,  Cádiz,  Ciudad-Rea  ’ 
+Cuenca,  Guadix,  Huesca,  Jaén,  Lugo» 
+Málaga,  Mondoñedo,  Orihuela,  Ovied  » 
+Plasencia,  Salamanca,  Santander, Sigüe^ 
+za,  Tuy,  Vitoria  y  Zamora;  y  en  las  de¬ 
+mas  sufragáneas  una  canongía  de  las  d 
+gracia  ,  que  quedará  determinada  por 
+primera  provisión  que  haga  Su  Santida  • 
+Estos  beneficios  se  conferirán  con  arreg10 
+al  mismo  Concordato. 
+
+
+La  dignidad  de  Dean  se  proveerá  sied1' 
+pre  por  S.  M.  en  todas  las  iglesias  y  e“ 
+cualquier  tiempo  y  forma  que  vaque.  L 
+canongías  de  oficio  se  proveerán,  prév 
+oposición,  por  los  Prelados  y  Cabil  c 
+Las  demas  dignidades  y  canongías  se  piT 
+veerán  en  rigorosa  alternativa  por  S.  1  ' 
+y  los  respectivos  Arzobispos  y  Obisp^' 
+Los  Beneficiados  ó  Capellanes  asisten 
+se  nombrarán  alternativamente  pt>r  S. 
+y  los  Prelados  y  Cabildos.  . 
+
+Las  prebendas,  canongías  y  benefid^ 
+expresados  que  resulten  vacantes  por r 
+signa  ó  por  promoción  del  poseedor  á  o 
+beneficio,  no  siendo  de  los  reservados  a 
+Santidad,  serán  siempre  y  en  todo  cQ- 
+provistos  por  S.  M. 
+
+Asimismo  lo  serán  los  que  vaque^ 
+sede  vacante ,  ó  los  que  hayan  dejado 
+proveer  los  Prelados  á  quienes  corresp 
+dia  proveerlos  al  tiempo  de  su  mue 
+traslación  ó  renuncia.  -  m  Ia 
+
+Corresponderá  asimismo  á  S.  M- 
+
+
+19 
+
+
+PTa  nominalio  ad  Dignitates,  Ca- 
+rmv!fatUS’  et  Genebcia  in  Cathedralibus 
+iter  engendis,  nec  non  ad  illa,  quae 
+
+bnn?°Va  ^ablsobd  Metropolitana  auge- 
+re  Ur’  Practer  tamen  Summo  Pontifici 
+rnn  rvata>  et  Canonicatus  de  oficio ,  quibus 
+consueta  forma  providebitur. 
+
+P°rro.  ad  praedicta  Beneficia 
+institutionem ,  et  collationem 
+et  n  nicam  a  propriis  Ordinariis  semper, 
+onmino  consequi  teneantur. 
+fum*1  Gravi  attenta  circumstantia- 
+rum  cai  ob  praeteritas  re- 
+
+jus  _Pub,lcarum  vicissitudines,  atque  hu- 
+nUo  p!am  Coaventionis  occasione,  Híspa¬ 
+te  ¡e,ais  obnoxius  est,  Summus  Ponti- 
+Partft61  Majestas,  pro  sua  quisque 
+
+Cann  ’•  COnsentiunt  nullam  Dignitatem, 
+
+sonar  1Catüm’  3Ut  Beneficium,  quod  per- 
+iis  J  ls  residentiae  onus  adjunctum  habeat, 
+ore  conferendum,  qui  cujuscumque 
+assirl  IS  aut  officii  causa  a,ibi  ^neantur 
+huincUG  Tesidere:  nec  C0Qtra,  ullum  ex 
+dem,  j)dl1muneribus  aut  officüs,  his 
+Penor  dandum’  qui  aIi9uod  ex  praedictis 
+alter  S  Possldeant ;  ni  forte  unum  vel 
+et  RpUmfidimUíant:  ^uaB  proinde  officia, 
+sus  nebc*a  deinceps  incomnatihüia  nmr_ 
+
+
+—  —  v .  vjuto  j^iuiuuc  uiucia, 
+
+eru  t  1  deincePs  incomPatibiiia  pror- 
+
+suA il0minus  sex  Cathedralium  Penin- 
+eos  1  r:cbendalis  locus  esse  poterit  ínter 
+addioíai  Sacello  Cappellani  muñere 
+
+^edom*  nunciuam  lamen  primam 
+
+^nim  obtmentes>  Canónicos  de  oficio ,  cura 
+%  Í!r,|Jm  adstrictosi  nec  dúos  simul  ex 
+eademque  Ecclesia  nominare  fas  erit. 
+
+Jnslih  f  ad  eOS’  qui  ad  Praesens  vi  cu- 
+dUo  v  I  §e,neraiis  sive  sPecialis  indulti 
+aut  nffi  Plura  ex  memoratis  Beneficiis 
+^nsii- 1Cns  •Possident’  °PP°rtuna  statim 
+dit¡0  -a  caPientuI\  ut  ipsorura  etiam  con¬ 
+sta  Ecclesiae  necessitates,  et  ca- 
+bUs  i  Marieta  tem,  iis  acommodetur  de  qui¬ 
+ne  articulo  conventual  est. 
+
+VeUb  20-  Sede  vacante ,  Metropolitana? 
+teHini  íra§ane.ae  Ecclesiae  Capitulum  infra 
+3s  praefinitum,  et  ad  normam  eorum, 
+deCr  J  Sacro  Concilio  Tridentino  in  rem 
+’’  a.  Slmt ,  unum  tantum  Vicarium 
+’  In  quem  tota  ejus  ordinaria  potes- 
+
+
+*1¡ 
+
+
+]§et 
+
+
+primera  provisión  de  las  dignidades,  ca- 
+nongías  y  capellanías  de  las  nuevas  Cate¬ 
+drales  y  de  las  que  se  aumenten  en  la 
+nueva  metropolitana  de  Valladolid,  á  ex¬ 
+cepción  de  las  reservadas  á  Su  Santidad 
+y  de  las  canongías  de  oficio,  que  se  pro¬ 
+veerán  como  de  ordinario. 
+
+En  todo  caso  los  nombrados  para  los 
+expresados  beneficios  deberán  recibir  la 
+institución  y  colación  canónicas  de  sus 
+respectivos  Ordinarios. 
+
+Art.  \  9.  En  atención  á  que,  tanto  por 
+efecto  de  las  pasadas  vicisitudes,  como  por 
+razón  de  las  disposiciones  del  presente 
+Concordato  han  variado  notablemente  las 
+circunstancias  del  clero  español,  Su  Santi¬ 
+dad  por  su  parte  y  S.  M.  la  Reina  por  la 
+suya  convienen  en  que  no  se  conferirá 
+ninguna  dignidad,  canongía  ó  beneficio 
+de  los  que  exigen  personal  residencia  á 
+los  que  por  razón  de  cualquier  otro  cargo 
+ó  comisión  esten  obligados  á  residir  con¬ 
+tinuamente  en  otra  parte.  Tampoco  se 
+conferirá  á  los  que  esten  en  posesión  de 
+algún  beneficio  de  la  clase  indicada  nin¬ 
+guno  de  aquellos  cargos  ó  comisiones,  á 
+no  ser  que  renuncien  uno  de  dichos  car¬ 
+gos  ó  beneficios,  los  cuales  se  declaran 
+por  consecuencia  de  todo  punto  incom¬ 
+patibles. 
+
+En  la  Capilla  Real  sin  embargo  podrá 
+haber  hasta  seis  Prebendados  de  las  igle¬ 
+sias  catedrales  de  la  Península;  pero  en 
+ningún  caso  podrán  ser  nombrados  los  que 
+ocupan  las  primeras  sillas,  los  Canónigos 
+de  oficio,  los  que  tienen  cura  de  almas, 
+ni  dos  de  una  misma  iglesia. 
+
+Respecto  de  los  que  en  la  actualidad 
+y  en  virtud  de  indultos  especiales  ó  ge¬ 
+nerales  se  hallen  en  posesión  de  dos  ó  mas 
+de  estos  beneficios,  cargos  ó  comisiones, 
+se  tomarán  desde  luego  las  disposiciones 
+necesarias  para  arreglar  su  situación  a  lo 
+prevenido  en  el  presente  artículo,  según 
+las  necesidades  de  Ja  iglesia  y  la  variedad 
+
+de  los  casos.  .  ... 
+
+Art.  20.  En  Sede  vacante,  el  Cabildo 
+de  la  iglesia  metropolitana  ó  sufragánea 
+en  el  término  marcado  y  con  arreglo  a  la 
+que  previene  el  sagrado  Concilio  de  Tren^ 
+to  nombrará  un  solo  Vicario  capitular, 
+en’ cuya  persona  se  refundirá  toda  la  po- 
+
+
+I 
+
+
+20 
+
+
+tas  transferetur,  quavis  ex  parte  Capituli 
+ipsius  reserva tione  aut  limitatione  penitus 
+exclusa,  et  quin  electio  semel  facta  revo- 
+cari ,  ñeque  ad  novam  procedí  possit; 
+abolitis  bine  oranino  quocumque  privile¬ 
+gio,  usu,  vel  consuetudine  adrainistrandi 
+in  corpore ,  plures  Vicarios  constituendi, 
+aut  quolibet  alio  quod  uteumque  Sacro- 
+rum  Ganonum  sanctionibus  adversetur. 
+
+Art.  21 .  Praeter  Collegium  Cappella- 
+norum  Regio  Sacello  inservientium,  con- 
+servabuntur : 
+
+1.  Quse  in  Toletana  Ecclesia  Regum, 
+et  Mozarabum,  in  Hispalensi  Sancti  Fer- 
+dinandi,  et  in  Granatensi  Regum  Catho- 
+licorum  nuncupantur. 
+
+2.  Collegiatae  in  Urbe  Provincise  prin¬ 
+cipe,  ubi  Episcopalis  Sedes  minime  exis- 
+tat. 
+
+3.  Collegiatae  patronatus  particularis, 
+quarum  patroni  onus  in  se  recipiant 
+supplendi  differentiae  sumptuum,  qui  ad 
+Collegiatae ,  prae  simplicis  Parochialis  sus- 
+tentationem  et  decus,  necessarii  fue- 
+rint. 
+
+4.  Collegiatae  Sanctuarii  in  Ausenio 
+Monte,  Roscidae  Vallis,  Sancti  Isidori  in 
+Civitate  Legionensi,  sacri  Montis  Granatae, 
+Sancti  Ildephonsi,  Compluti,  et  Caesa- 
+riani. 
+
+5.  Illae  ex  Cathedralibus  Ecclesiis, 
+quae,  ut  in  hac  Conventione  praestitutum 
+est,  aliis  sunt  conjungendae ,  tamquam 
+Collegiatae  conservabuntur. 
+
+Reliquae  omnes  Collegiatae,  cujuscum- 
+que  originis,  antiquitatis,  et  fundationis 
+sint,  dummodo  locorum  circurastantiae 
+haudquaquam  impediant,  ad  simplices 
+Parochiales  redigentur;  cura  eo  tamen 
+Beneficiatorum  numero,  qui  praeter  Pa- 
+rochum,  tura  ad  parochialis  ministerii 
+exercitium,  tum  etiam  ad  divini  cultus 
+splendorem,  necessarius  videatur. 
+
+Horum  tamen  Collegiorum  conservatio 
+ita  quidem  intelligenda  erit,  ut  ea  Prae- 
+latis  Dioecesanis,  in  quorum  territorio 
+existunt,  omnimode  subjiciantur;  dero¬ 
+gando  propterea  cuilibet  exemptioni,  et 
+j urisdictioni  vere  aut  quasi  nullius ,  quae 
+nativam  Ordinarii  vel  minimum  limitet. 
+
+Collegiatis  Ecclesiis  Parochia  adjecta 
+
+
+testad  ordinaria  del  Cabildo  sin  reserva 
+ó  limitación  alguna  por  parte  de  él ,  y  slU 
+que  pueda  revocar  el  nombramiento  una 
+vez  hecho  ni  hacer  otro  nuevo;  quedando 
+por  consiguiente  enteramente  abolido  todo 
+privilegio,  uso  ó  costumbre  de  admiuis 
+trar  en  cuerpo ,  de  nombrar  mas  de  un 
+Vicario  ó  cualquiera  otro  que  bajo  cua  - 
+quier  concepto  sea  contrario  á  lo  dispues 
+por  los  sagrados  cánones.  . 
+
+Art.  21 .  Ademas  de  la  Capilla  del  hea 
+Palacio  se  conservarán : 
+
+1. °  La  de  Reyes  y  la  Muzárabe  <je 
+Toledo  y  las  de  San  Fernando  de  Seviu3 
+y  de  los  Reyes  Católicos  de  Granada. 
+
+2. °  Las  Colegiatas  sitas  en  capitales 
+de  provincia  donde  no  exista  Silla  epig 
+
+3. °  Las  de  patronato  particular  cuy0® 
+patronos  aseguren  el  exceso  de  gasto 
+ocasionará  la  Colegiata  sobre  el  de  igleS1 
+parroquial. 
+
+4. °  Las  Colegiatas  deCovadonga,  R°^ 
+cesvalles,  San  Isidro  de  León,  Sacrom00 
+te  de  Granada,  San  Ildefonso,  Alcalá 
+Henares  y  Jerez  de  la  Frontera. 
+
+3.°  Las  Catedrales  de  las  Sillas  epi® 
+copales  que  se  agreguen  á  otras  en  vir 
+de  las  disposiciones  del  presente  Couco 
+dato,  se  conservarán  como  Colegiatas. 
+
+Todas  las  demas  Colegiatas,  cualqu*0 
+que  sea  su  origen,  antigüedad  y  fu° 0 
+cion,  quedarán  reducidas,  cuando  ^ 
+circunstancias  locales  no  lo  impidan  i 
+iglesias  parroquiales,  con  el  número 
+Beneficiados  que  ademas  del  Párroco 
+contemplen  necesarios,  tanto  para  el  s^j 
+vicio  parroquial ,  como  para  el  decoro 
+culto.  r  w 
+
+La  conservación  de  las  Capillas  y  y  ^ 
+giatas  expresadas  deberá  entenderse  ¡ 
+pre  con  sujeción  al  Prelado  de  la  D' 
+á  que  pertenezcan ,  y  con  derogación  • 
+toda  exención  y  jurisdicción  ven  6  0'  ^ 
+nultius,  que  limite  en  lo  mas  mínim 
+nativa  del  Ordinario.  .  pre 
+
+Las  iglesias  Colegiatas  serán  sie  r 
+
+
+21 
+
+
+sem.per  erit,  et  titulo  Parochiae  majoris 
+ls  mguetur,  ubi  alia  vel  aliae  erectoe  lia- 
+heantur. 
+
+Art.  22.  Uniuscujusque  Collegiatse  Ca- 
+1  uJum  constabit  ex  Abbate  Presidente, 
+tU1  aniraarum  cura  incumbet;  quin  prse- 
+rea  alia  auctoritate  ac  jurisdictione  po- 
+,a  Ur,  quam  ea,  que  directivam  et  ceco- 
+°aiicam  Ecclesie  ac  Capituli  administra- 
+onena  respicit :  insuper  duobus  Canonicis 
+QPt°r  ’  ^aSjstrali  aempe  et  Doctorad,  et 
+0  Canonicis  de  gratia.  Erunt  etiam  in 
+ciar11 1S  GolleSiatis  Ecclesiis  sex  Benefi- 
+seu  Cappellani  adsistentes. 
+lis  1,1  ^use  suPanoribus  articu- 
+
+et  pC1FCa  Praebendarum,  ac  Beneficiorum 
+t  |  aPPe^aniarum'  provissionem  et  Capi- 
+°rum  regimen  in  Ecclesiis  Cathedrali- 
+s  statuta  sunt,  etiam  in  Collegiatis  ple- 
+atque  ¡n  ómnibus  vigebunt,  ac  obser- 
+Vabuntur. 
+
+ciiltr-’  ^  ubique  locorum  in  Regno 
+
+n  Ul  religioso,  et  spiritualibus  fidelium 
+(jj  Cessitatíbus  integre  ac  debita  sollicitu- 
+s,p  6  sa^sfiat ,  Archiepiscopi  et  Episcopi  in 
+!s  quisque  Dicecesibus,  ad  novam  Paro- 
+,aruiu  ordinationem  et  circumscriptio- 
+t- m  absque  mora  devenient;  habita  ra- 
+r..ne  ad  extensionem  et  natura m  territo- 
+8t  ’  ap  populi,  ceterasque  locales  circum- 
+
+CaíhtlaS’  auditis  etiara  ad  hoc  Capitulis 
+nedralibus,  propriis  regionum  Archi- 
+,  esayfer¡s ,  et  Tribunalium  ecclesiastico- 
+(  m  Fiscalibus,  atque  ómnibus  demum, 
+resantum  \PS^S  6st,  curis  adhibitis,  ut 
+l,1  ^uam  primum  fieri  possit,  perfecta 
+vi  erC  et  Majestatis  Sue  Gubernio  pre- 
+accedente,  ad  effectum  perduci  valeat. 
+
+
+je  . rt-  25.  Nullum  Capitulum,  aut  Col- 
+8mm  ecclesiasticum  adnexam  habere 
+fie  Grit  curam  animarum:  adeoque  Bene- 
+a  ja  Curata  et  Vicarie  perpetúe,  que 
+er  ea  pleno  jure  alicui  Collegio  conjuncta 
+Su,at\  ^e‘ncePs  juri  communi  omnímodo 
+chi^1Clen^Ur*  Coadjutores  et  ceteri  Paro- 
+C|,.arum  administri,  cunctique  clerici  sa- 
+ruradbus  AMiculis,  Sanctuariis,  Ora- 
+p  lls’  Sacellis  publicis,  vel  Ecclesiis  non 
+ün‘°C  .übiis  inservientes,  per  proprium 
+,uscujusque  territorii  Parochum  diri— 
+
+
+parroquiales,  y  se  distinguirán  con  et 
+nombre  de  parroquia  mayor,  si  en  el  pue¬ 
+blo  hubiese  otra  ú  otras. 
+
+Art.  22.  El  Cabildo  de  las  Colegiatas 
+se  compondrá  de  un  Abad  presidente, 
+que  tendrá  aneja  la  cura  de  almas,  sin 
+mas  autoridad  ó  jurisdicción  que  la  di¬ 
+rectiva  y  económica  de  su  iglesia  y  Ca¬ 
+bildo;  de  dos  Canónigos  de  oficio  con  los 
+títulos  de  Magistral  y  Doctoral ,  y  de  ocho 
+Canónigos  de  gracia.  Habrá  ademas  seis 
+Beneficiados  ó  Capellanes  asistentes. 
+
+
+Art.  23.  Las  reglas  establecidas  en  los 
+artículos  anteriores ,  así  para  la  provisión 
+de  las  prebendas  y  beneficios  ó  capella¬ 
+nías  de  las  iglesias  catedrales ,  como  para 
+el  régimen  de  sus  Cabildos ,  se  observarán 
+puntualmente  en  todas  sus  partes  respecto 
+de  las  iglesias  Colegiatas. 
+
+Art.  24.  A  fin  de  que  en  todos  los 
+pueblos  del  reino  se  atienda  con  el  esmero 
+debido  al  culto  religioso  y  á  todas  las 
+necesidades  del  pasto  espiritual  ,  los  muy 
+Reverendos  Arzobispos  y  RR.  Obispos  pro¬ 
+cederán  desde  luego  á  formar  un  nuevo 
+arreglo  y  demarcación  parroquial  de  sus 
+respectivas  Diócesis,  teniendo  en  cuenta 
+la  extensión  y  naturaleza  del  territorio  y 
+de  la  población  y  las  demas  circunstancias 
+locales,  oyendo  á  los  Cabildos  catedrales, 
+á  los  respectivos  Arciprestes  y  á  los  Fis¬ 
+cales  de  los  Tribunales  eclesiásticos,  y 
+tomando  por  su  parte  todas  las  disposi¬ 
+ciones  necesarias  á  fin  de  que  pueda  darse 
+por  concluido  y  ponerse  en  ejecución  el 
+precitado  arreglo,  prévio  el  acuerdo  del 
+Sobierno  de  S.  M.,  en  el  menor  término 
+
+P°Art.  25.  Ningún  Cabildo  ni  Corpora¬ 
+tion  eclesiástica  podrá  tener  aneja  la  cura 
+le  almas,  y  los  curatos  y  vicarías  perpe¬ 
+tuas  que  antes  estaban  unidas  pleno  jure ;  á 
+ilguna  corporación,  quedarán  en  todo 
+sujetas  al  derecho  común.  Los  Coadjuto 
+^s  y  dependientes  de  las  parroquias  y 
+odos  los  Eclesiásticos  destinados  al  ser¬ 
+vicio  de  ermitas,  santuarios,  oratorios, 
+tapidas  públicas  ó  iglesias  no  parroquiales 
+iependerán  del  Cura  propio  de  su  respec¬ 
+to  territorio,  y  estarán  subordinados  á 
+
+
+gentur,  eique  ia  ómnibus  subjacebunt, 
+quee  ad  cultum  et  religiosas  functiones 
+referuntur. 
+
+Art.  26.  Parochiis  ómnibus,  absque 
+ullo  prorsus  ad  loca,  classes  et  vacationis 
+tempus  respectu,  providebitur  publico  in¬ 
+dicto  concursu,  serva ta  norma  á  Sacro 
+Concilio  Tridentino  proscripta ,  efforma- 
+tisque  per  Ordinarios  ternionibus  ex  con- 
+currentibus  adprobatis,  qui  ad  Majestatem 
+Suam  deferentur,  ut  Ínter  propósitos  no¬ 
+minare  queat. 
+
+Cessabit  idcirco  patrimonialitatis,  ut 
+dicitur  ,  et  exclusionis ,  sue  praelatio- 
+nis  privilegium ,  quo  ad  Parochias ,  alia— 
+que  Beneficia  assequenda  ,  nonnullis 
+in  partibus  patrimoniales  fruebantur. 
+Parochiis  ecclesiastici  patronatus  provi¬ 
+debitur  nominante  patrono  Ínter  tres, 
+quos,  enunciata  superius  forma,  Episcopi 
+proposuerint:  iis  vero  quo  patronatus  lai- 
+calis  sunt,  nominante  item  patrono  ínter 
+eos,  qui  in  publico  proprise  Dioecesis  con¬ 
+cursu  adprobatosse  fuisse  doceant,  pro- 
+fixo  ad  hoc  non  valentibus  quatuor  men- 
+sium  spatio,  ut  adprobationem  prsedicto 
+modo  assecutos  esse  demostrent,  ac  salvo 
+semper  Ordinarii  jure*  prosen  tatum  a 
+patrono  examinandi ,  siquidem  ita  conve- 
+niens  censuerit. 
+
+Parochiarum  Coadjutores  ab  Ordina- 
+riis,  praevio  Synodali  examine,  nomina- 
+buntur. 
+
+Art.  2*7.  Opportuna  consuletur  ratio- 
+ne,  ut  quoad  fieri  possit,  in  nova  hac  re- 
+rum  ecclesiasticarum  ordinatione  nequid- 
+quam  praejudicetur  juribus  actu  possiden- 
+tium  quascumque  Probendas,  Beneficia, 
+aut  Officia,  quae  ejusdem  ordinationis 
+causa  supprimenda  sint. 
+
+Art.  28.  B.egio  Majestatis  Catholicae 
+Gubernium,  firmo  alioquin  proposito  op- 
+portune,  et  quo  citius  circumstantiae  id 
+sinant,  reque  prius  cum  Apostólica  Sede 
+concordata,  Seminaria  generaba  insti— 
+tuendi,  in  quibus  latiori,  ut  par  est,  mo¬ 
+do  ecclesiastica  studia  excolantur;  provi- 
+de  pro  sui  parte  curabit,  ut  Seminaria 
+Conciliaria  in  Dioecesibus,  ubi  nunc  de- 
+sunt,  sine  mora  erigantur,  quo  nempe  in 
+
+
+él  en  todo  lo  tocante  al  culto  y  funciones 
+religiosas. 
+
+Art.  26.  Todos  los  Curatos,  sin  dife¬ 
+rencia  de  pueblos,  de  clases  ni  del  tiempo 
+en  que  vaquen ,  se  proveerán  en  concurso 
+abierto  con  arreglo  á  lo  dispuesto  por  el 
+Santo  Concilio  de  Trento,  formando  los 
+Ordinarios  ternas  de  los  opositores  apro¬ 
+bados,  y  dirigiéndolas  á  S.  M.  para  que 
+nombre  entre  los  propuestos.  Cesará  por 
+consiguiente  el  privilegio  de  patrimonia- 
+lidad  y  la  exclusiva  ó  preferencia  que  en 
+algunas  partes  tenían  los  patrimoniales 
+para  la  obtención  de  curatos  y  otros  be- 
+neficios. 
+
+Los  curatos  de  patronato  eclesiástico 
+se  proveerán  nombrando  el  Patrono  entre 
+los  de  la  terna  que  del  modo  ya  dicho 
+formen  los  Prelados,  y  los  de  patronato 
+laical  nombrando  el  Patrono  entre  aque¬ 
+llos  que  acrediten  haber  sido  aprobados 
+en  concurso  abierto  en  la  Diócesi  respec¬ 
+tiva  ,  señalándose  á  los  que  no  se  hallen 
+en  este  caso  el  término  de  cuatro  meses 
+para  que  hagan  constar  haber  sido  apro¬ 
+bados  sus  ejercicios  hechos  en  la  forma 
+indicada,  salvo  siempre  el  derecho  de 
+Ordinario  de  examinar  al  presentado  p°r 
+el  Patrono  si  lo  estima  conveniente. 
+
+Los  Coadjutores  de  las  parroquias  se¬ 
+rán  nombrados  por  los  Ordinarios,  prévi° 
+exámen  sinodal. 
+
+Art.  27.  Se  dictarán  las  medidas  con¬ 
+venientes  para  conseguir  ,  en  cuanto  sea 
+posible,  que  por  el  nuevo  arreglo  ecle¬ 
+siástico  no  queden  lastimados  los  derechos 
+de  los  actuales  poseedores  de  cualesquiera 
+prebendas,  beneficios  ó  cargos  que  hu¬ 
+bieren  de  suprimirse  á  consecuencia  d 
+lo  que  en  él  se  determina. 
+
+Art.  28.  El  Gobierno  de  S.  M.  Catón' 
+ca,  sin  perjuicio  de  establecer  oportuna 
+mente,  prévio  acuerdo  con  la  Santa  Sen 
+y  tan  pronto  como  las  circunstancias 
+permitan,  seminarios  generales  en  qne  s 
+dé  la  extensión  conveniente  á  los  estu^ 
+dios  eclesiásticos ,  adoptará  por  su  Par^ 
+las  disposiciones  oportunas  para  que 
+creen  sin  demora  seminarios  conciliar 
+en  las  Diócesis  donde  no  se  hallen  esta 
+
+
+posterum  nulla  in  Hispánica  ditione  Ec- 
+esia  sit,  quae  unum  saltem  Seminarium 
+ui  Lleri  educa tioni  sufficiens  non  habeat. 
+a  ^err,inariis  admittentur,  atque  ad  nor- 
+arn  Sacri  Concilii  Tridentini  informa- 
+untur,  ac  instituentur  adolescentes,  quos 
+rchiepiscopi  et  Episcopi,  pro  Dicecesium 
+Geessi tate  vel  utilitate,  in  eadem  reci- 
+1  endos  judicaverint.  In  ómnibus  vero 
+MucC  ad  Seminariorum  regimen,  doctri- 
+afa,  bonorumque  administrationem  per- 
+ncnt,  Tridentini  ipsius  Concilii  Decreta 
+servabuntur. 
+
+
+caí  ^  r°V93  ^‘oeC€s*um  circumscriptionis 
+Si  sa  yuo  Seminaria  in  aliquibus  super- 
+vit  1  a  teruni  *n  principe  Episcopatus  Ci- 
+utra  e’  alterum  in  Dioecesi  adgreganda, 
+Gu)Uni(^Ue  conservat»itur,  quamdiu  Regio 
+pnJCm*° 1  atRue  Episcopis'  id  unanimi 
+Consensu  utile  videatur. 
+pe  .r^  ^9.  Eum  in  finem  ut  in  universa 
+njstlasu*a  «dsint  sufíicienti  numero  Mi- 
+uti  n’  atRu®  Operarii  evangelici,  quibus 
+pro  Va  eant  Episcopi  ad  sacras  Missiones 
+par  Vaia¡s  suarum  Dicecesium  locis,  ad 
+o Dem  °rUm  su^s^ium,  ad  aegrotantium 
+c&  a(*  a^a  charitatis,  et  publi¬ 
+ca  opera;  Regium  Gubernium, 
+
+rUfn  GnS  me^oia  co^ditioni  Collegio- 
+
+d¡ti  *  a(*  Missiones  pro  ultramarina 
+
+cerene  instituta  sunt,  opportune  prospi- 
+Cürn’ p1Ulla  lnterPos*ta  mora,  reque  prius 
+ut  , . 1 raclatis  Dioecesanis  colla ta  efíiciet, 
+et  p31  necesse  sit,  constituantur  Domus, 
+eem-n§re§ati°nes  religiosa?  Sancti  Vin- 
+qUell.a  Paulo,  Sancti  Philippi  Nerii,  at- 
+batis  ter‘us  Eegularis  Ordinis  ex  adpro- 
+eccie  ?er  .APosto^cam  Sedem,  quae  simu' 
+hjs  aí^ticis  viris  ad  se  recolligendum. 
+age’n ,  11S(Iue  ad  spiritualia  exercitia  per- 
+ingQpv^  caeterisque  id  genus  piis  usibus 
+
+
+.,ajArt'  30 
+
+ran^0™"si  ubi  mulleres,  id  Deo  inspi 
+
+
+^oin  ^  ^  praesto  etiam  sint  religio- 
+
+
+tcmD]C"Plentes,  vacare  queant  vitae  con- 
+rujJ  a  1V0Eb  et  activae,  adsistendi  nimi- 
+°pCriL^rot*s’  puellas  instituendi,  aliisque 
+atteruiUs  ^Rue  piis  ac  populo  proficuis 
+Chari,endi;  *nstRutum  filiarum  quae  a 
+Cler¡0ate  nuncupantur,  sub  directione 
+0rum  Sancti  Vincentii  a  Paulo  con- 
+
+
+25 
+
+blecidos,  á  fin  de  que  en  lo  sucesivo  no 
+haya  en  los  dominios  españoles  iglesia  al¬ 
+guna  que  no  teDga  al  menos  un  seminario 
+suficiente  para  la  instrucción  del  clero. 
+
+Serán  admitidos  en  los  seminarios,  y 
+educados  é  instruidos  del  modo  que  es¬ 
+tablece  el  Sagrado  Concilio  de  Trento,  los 
+jóvenes  que  los  Arzobispos  y  Obispos  juz¬ 
+guen  conveniente  recibir,  según  la  nece¬ 
+sidad  ó  utilidad  de  las  Diócesis;  y  en  todo 
+lo  que  pertenece  al  arreglo  de  los  semi¬ 
+narios,  á  la  enseñanza  y  á  la  adminis¬ 
+tración  de  sus  bienes,  se  observarán  los 
+decretos  del  mismo  Concilio  de  Trento. 
+
+Si  de  resultas  de  la  nueva  circuns¬ 
+cripción  de  Diócesis  quedasen  en  algunas 
+dos  seminarios,  uno  en  la  capital  actual 
+del  Obispado  y  otro  en  la  que  se  le  ha 
+de  unir,  se  conservarán  ambos  mientras 
+el  Gobierno  y  los  Prelados  de  común 
+acuerdo  los  consideren  útiles. 
+
+Art.  29.  A  fin  de  que  en  toda  la  Pe¬ 
+nínsula  haya  el  número  suficiente  de  mi¬ 
+nistros  y  operarios  evangélicos  de  quienes 
+puedan  valerse  Jos  Prelados  para  hacer 
+misiones  en  los  pueblos  de  su  Diócesi, 
+auxiliar  á  los  Párrocos,  asistir  á  los  enfer¬ 
+mos,  y  para  otras  obras  de  caridad  y  uti¬ 
+lidad  pública,  el  Gobierno  de  S.  M.,  que 
+se  propone  mejorar  oportunamente  ios 
+colegios  de  Misiones  para  Ultramar,  to¬ 
+mará  desde  luego  las  disposiciones  con¬ 
+venientes  para  que  se  establezcan  donde 
+sea  necesario,  oyendo  previamente  á  los 
+Prelados  diocesanos,  Casas  y  Congregacio¬ 
+nes  religiosas  de  San  Vicente  de  Paul ,  San 
+Felipe  Ñeri  y  otra  Orden  de  las  aprobadas 
+por  la  Santa  Sede,  las  cuales  servirán  al 
+propio  tiempo  de  lugares  de  retiro  para 
+los  eclesiásticos,  para  hacer  ejercicios  es¬ 
+pirituales  y  para  otros  usos  piadosos. 
+
+
+Art.  30.  Para  que  haya  también  casas 
+eligiosas  de  mugeres,  en  las  cuales  pue- 
+an  seguir  su  vocación  las  que  sean  Ha- 
+jadas  á  la  vida  contemplativa  y  á  la  ac- 
+iva  de  la  asistencia  de  los  enfermos, 
+nseñanza  de  niñas  y  otras  obras  y  ocu- 
+aciones  tan  piadosas  como  útiles  á  os 
+ueblos,  se  conservará  el  instituto  de  las 
+[ijas  de  la  Caridad,  bajo  la  dirección  de 
+
+
+m 
+
+
+servabitur,  Regio  Gubernio  ad  ejus  incre- 
+mentum  cooperataro. 
+
+Conservabuntur  ítem  Religiosa  mu- 
+lierum  Domus ,  quse  contemplationi  puel- 
+larum  educationem  et  institutionem,  alia- 
+que  charitatis  opera  conjungent. 
+
+Quod  ad  reliqua  Sanctimonialium  Ins¬ 
+tituía,  Ordinarii  Praesules,  ad  omnes  sua- 
+rum  Dioecesium  circumstantias  respicien- 
+tes ,  illas  Religiosas  mulierum  Domus 
+proponent,  in  quibus  novitiarum  admis- 
+sionem  ac  professionem  expedire  censeant, 
+pariterque  instructionis,  et  charitatis  exer- 
+citia,  qua3  iisdem  convenire  dijudicent. 
+
+Nemini  ad  religiosam  professionem 
+aditus  pateBit,  *nisi  prius  ejus  sustenta- 
+tioni  debita  forma  provisum  sit. 
+
+Art.  31.  Reditus  annuus  cuique  Ar- 
+chiepiscoporum  in  dotem  adsignatus,  erit 
+ut  sequitur: 
+
+Toletano,  centum  sexaginta  millia  ar- 
+gentorum ,  vulgo  reales  de  vellón. 
+
+Hispalensi ,  et  Valentino ,  centum 
+quinquaginta  millium. 
+
+Compostellano,  et  Granatensi,  centum 
+quadraginta  millium. 
+
+Burgensi ,  Csesaraugustano,  Tarraco- 
+nensi,  et  Vallisolitano,  centum  triginta 
+millium. 
+
+Annuus  vero  reditus  singulis  Episco- 
+pis  atributus  erit,  Barcinonensi,  et  Matri- 
+tensi,  centum  decem  millium  argentorum 
+ut  supra. 
+
+Gaditano,  Carthaginiensi,  Cordubensi, 
+et  Malacitano,  centum  millium. 
+
+Almeriensi,  Abulensi,  Pacensi,  Cana- 
+riensi,  Conchensi,  Gerundensi,  Oscensi, 
+Gienensi,  Legionensi,  Illerdensi,  Lucensi, 
+Majoricensi,  Auriensi,  Ovetensi ,  Palen¬ 
+tino,  Pampilonensi,  Salmaticensi,  Santan- 
+deriensi,  Segoviensi,  Terulensi,  et  Zamo- 
+rensi,  nonaginta  millium. 
+
+Asturicensi,  Calaguritano,  Cluniensi, 
+Cauriensi,  Guadicensi,  Jacensi,  Minori- 
+censi,  Mindoniensi,  Oriolensi,  Oxomien- 
+si,  Placentino,  Segobricensi,  Seguntino, 
+Tirasonensi,  Derthusensi,  Tudensi,  Ur- 
+gellensi,  Vicensi,  et  Victoriensi,  octogin- 
+ta  millium. 
+
+Titulari  Indiarum  Patriarchae,  quando 
+Arcbiepiscopatum,  aut  Episcopatum  pro- 
+prium  non  liabeat,  centum  quinquaginta 
+
+
+los  Clérigos  de  San  Vicente  de  Paul,  pro¬ 
+curando  el  Gobierno  su  fomento. 
+
+También  se  conservarán  las  casas  de 
+religiosas  que  á  la  vida  contemplativa 
+reúnan  la  educación  y  enseñanza  de  ninas 
+ú  otras  obras  de  caridad. 
+
+Respecto  á  las  demas  Ordenes,  l°s 
+Prelados  ordinarios,  atendidas  todas  las 
+circunstancias  de  sus  respectivas  Diócesi», 
+propondrán  las  casas  de  religiosas  en  qne 
+convenga  la  admisión  y  profesión  de 
+novicias  y  los  ejercicios  de  enseñanza  o 
+de  caridad  que  sea  conveniente  estable¬ 
+cer  en  ellas. 
+
+No  se  procederá  á  la  profesión  de  •nin¬ 
+guna  religiosa,  sin  que  se  asegure  antes 
+su  subsistencia  en  debida  forma. 
+
+Art.  31.  La  dotación  del  M.  R.  Ar¬ 
+zobispo  de  Toledo  será  de  1 60,000  rea- 
+les  anuales. 
+
+
+La  de  los  de  Sevilla  y  Valencia  de 
+150,000. 
+
+La  de  los  de  Granada  y  Santiago  de 
+140,000. 
+
+Y  la  de  los  de  Burgos,  Tarragona 
+Valladolid  y  Zaragoza  de  130,000. 
+
+La  dotación  de  los  RR.  Obispos 
+Barcelona  y  Madrid  será  de  110,0 
+reales. 
+
+La  de  los  de  Cádiz,  Cartagena,  Cór¬ 
+doba  y  Málaga  de  1 00,000. 
+
+La  de  los  de  Almería ,  Avila ,  Badajo2’ 
+Canarias,  Cuenca,  Gerona,  Huesca,  Jae^’ 
+León,  Lérida,  Lugo,  Mallorca,  Orens » 
+Oviedo ,  Palencia ,  Pamplona ,  Salamanc  > 
+Santander,  Segovia,  Teruel  y  Zamora 
+90,000  rs. 
+
+La  de  los  de  Astorga,  Calahorra, 
+dad-Real,  Coria,  Guadix,  Jaca,  Menor  » 
+Mondoñedo,  Orihuela,  Osma,  Plasenc  ’ 
+Segorbe,  Sigüenza,  Tarazona,  Torto  * 
+Tuy,  Urgel,  Vich  y  Vitoria  de  80, ^ 
+reales. ' 
+
+IlO 
+
+La  del  Patriarca  de  las  Indias,  ^ 
+siendo  Arzobispo  ú  Obispo  propio, 
+
+1 50,000 ,  deduciéndose  en  su  caso  de  e 
+
+
+25 
+
+
+nnllium ,  deducta  ex  hac  quayis  alia  quan- 
+•tate,  quarn  ecclesiasticae  peosionis,  vel 
+a  tero  quocumque  titulo  a  publico  serario 
+Percipi^t. 
+
+
+Antistites  qui  Cardinalatus  honore 
+aucti  sint,  viginti  millia  argentorum  su- 
+Pra  adsignatara  sibi  dotem  obtinebunt. 
+
+Episcopis  Auxiliaribus  Septensi ,  et 
+tvariensi,  itemque  Priori  Ordinum  Mi- 
+1  anum ,  annuus  quadraginta  millium  ar- 
+bentorum  reditus  atribuetur. 
+
+Hujusmodi  reditus  nullam  prorsus  de- 
+líctionem  patientur,  ñeque  ob  sumptus 
+ul>arum,  quos  Gubernium  in  se  recipiet, 
+e(lue  ob  alios,  qui  in  Hispania  pro  iis 
+0ccurrerint. 
+
+
+p.  .^audebunt  insuper  Archiepiscopi  et 
+Piscopi  suis  palatiis,  pomariis,  hortis 
+u  aedibus,  quae  in  qualibet  Dioecesis 
+Papte  ipsorum  usui  ac  solatio  destinatae, 
+minime  alienatae  fuerint. 
+
+
+sd  ]^en^  derogatur  legislationi,  quae 
+r^°  !a.  Archiepiscoporum  et  Episcoporum 
+spicit:  hisproinde  fas  erit  libere,  prout 
+^.a  cuique  conscientia  suggeret,  de  illis 
+rjISP°nere  qua3  mortis  tempore  relique- 
+Qt;  lcgitimis  haeredibus  ab  intesta to  suc- 
+tigss^r*si  eodera  conscientiae  onere  grava- 
+0  ‘  troque  tamen  in  casu  excipiuntur 
+tr^aillenla  et  vestes  pontificales,  quae  Mi- 
+propria  censebuntur,  et  ad  successo- 
+s  ln  illam  transibunt. 
+
+diArt-  32.  Primae  post  Pontificalem  Se- 
+qu  la  Toletana'  Ecclesia  annuus  viginti 
+siat«°r  millium  argentorum  reditus  ad- 
+bOatur;  cceteris  in  aliis  Metropolitanis 
+Oct  011  f^ddum:  in  Suffraganeis  decem  et 
+iuin-  m*dium  :  in  Collegiatis  quindecim 
+
+gurDi8nitates  et  Canonici  de  oficio  in  sin- 
+turIS]  ^etroP°litanis  annuo  reditu  fruen- 
+$uff  eCem  etsex  millium  argentorum:  in 
+Car/a-neis  qualuordecim  millium;  et 
+H^nmi  de  oficio  in  Collegiatis  octo  mil- 
+
+arop^anon*ci  reliqui  quatuordecim  millia 
+d^um  in  Ecclesiis  Metropolitanis: 
+iqiipec‘m  millia  in  Suffraganeis;  et  sex 
+nebla  ac  sexcenta  in  Collegiatis  obti— 
+
+
+cantidad  cualquiera  otra  que  por  via  de 
+pensión  eclesiástica  ó  en  otro  concepto 
+percibiese  del  Estado. 
+
+Los  Prelados  que  sean  Cardenales  dis¬ 
+frutarán  de  20,000  rs.  sobre  su  dotación. 
+
+Los  Obispos  auxiliares  de  Ceuta  y  Te¬ 
+nerife  y  el  Prior  de  las  Ordenes  tendrán 
+40,000  rs.  anuales. 
+
+Estas  dotaciones  no  sufrirán  descuento 
+alguno  ni  por  razón  del  coste  de  las 
+Bulas,  que  sufragará  el  Gobierno,  ni  por 
+los  demas  gastos  que  por  estas  puedan 
+ocurrir  en  España. 
+
+Ademas  los  Arzobispos  y  Obispos  con¬ 
+servarán  sus  palacios  y  los  jardines,  huer¬ 
+tas  ó  casas  que  en  cualquiera  parte  de  la 
+Diócesis  hayan  estado  destinadas  para  su 
+uso  y  recreo,  y  no  hubiesen  sido  enage- 
+
+Queda  derogada  la  actual  legislación 
+relativa  á  Espolios  de  los  Arzobispos  y 
+Obispos,  y  en  su  consecuencia  podrán  dis¬ 
+poner  libremente,  según  Jes  dicte  su  con¬ 
+ciencia,  de  lo  que  dejaren  al  tiempo  de  su 
+fallecimiento,  sucediéndoles  abintestado 
+los  herederos  legítimos  con  la  misma  obli¬ 
+gación  de  conciencia:  exceptúanse  en  uno 
+y  otro  caso  los  ornamentos  y  pontificales, 
+que  se  considerarán  como  propiedad  de  la 
+Mitra ,  y  pasarán  á  sus  sucesores  en 
+
+Art.  32.  La  primera  silla  de  la  iglesia 
+Catedral  de  Toledo  tendrá  de  dotación 
+24  000  rs.,  las  de  las  demas  iglesias  me- 
+tropolitanas  20,000,  las  de  las  iglesias 
+sufragáneas  18,000,  y  las  de  las  Colegia- 
+tas  1 5,000. 
+
+
+Los  Dignidades  y  Canónigos  de  oficio 
+le  las  iglesias  metropolitanas  tendrán 
+1 6  000  rs. ,  los  de  las  sufragáneas  \  4,000, 
+t  íos  Canónigos  de  oficio  de  las  Colegia- 
+as  8,000. 
+
+Los  demas  Canónigos  tendrán  H,000 
+cales  en  las  iglesias  metropoldanas 
+2,000  en  las  sufragáneas,  y  6,600  en  las 
+Colegiatas. 
+
+
+26 
+
+Beneficiatis  seu  Cappellanis  adsisten- 
+tibus  annuus  reditus  adsígnatur  octo  mil— 
+lium  argentorum  iri  Metropolitanis:  sex 
+milliurri  i ri  Suffraganeis;  et  trium  millium 
+in  Collegiatis. 
+
+Art.  33.  Pro  Parochis  in  urbanis  Pa- 
+roeciis  annuus  reditus  intra  tria,  et  de- 
+cem  miilia  argentorun  constituitur :  in  ru- 
+raiibus  vero  mínimum  reditus  dúo  miilia 
+et  biscentum  attinget. 
+
+Coadjutores  et  OEconomi  intra  dúo  et 
+quatuor  miilia  argentorum  obtinebunt. 
+
+P  ríete  rea  tum  Parochi  proprii,  tum 
+Coadjutores,  fruentur  sedibus  eorum  habi- 
+tationi  addictis,  nec  non  hortis  seu  pos- 
+sessionibus,  quae  venditae  minime  fuerint, 
+et  vulgari  nomine  Iglesarios ,  Mansos ,  vel 
+alio  appellari  consueverunt. 
+
+Itemque  Parochi  proprii ,  et  sui  Coad¬ 
+jutores,  ex  juribus  stola?  et  oblationibus 
+vulgo  pié  de  altar ,  partem  cuique  respon- 
+dentem  percipient. 
+
+Art.  34.  Ad  sumptus  divini  cultus 
+explendos,  Ecclesia?  Metropolitana?  intra 
+nonaginta  et  centum  quadraginta  miilia: 
+Sufraganeíe  intra  septuaginta  et  nonagin¬ 
+ta;  ac  Collegiatse  intra  viginti  ac  triginta 
+miilia  argentorum  annuatim  habebunt. 
+Pro  iis  vero  qui  administrationis  et  sacrse 
+visita tionis  causa  extraordinario  requi- 
+runtur,  singulis  Metropolitanis  intra  vi¬ 
+ginti  et  triginta ,  et  Suffraganeis  intra  sex- 
+decim  et  viginti  miilia  argentorum  annua 
+vice  conferentur. 
+
+Ad  cultum  in  Paroeciis,  praeter  casua- 
+lia  emolumenta  ,  aíiaque  pro  nounullis 
+functionibus  in  Dioecesanis  taxis  praefixa, 
+vel  prsefigenda ,  annua  summa  mille  ar- 
+gentis  numquam  inferior  unicuique  Ec- 
+clesiae  assignabitur. 
+
+Art.  35.  Seminariis  Conciliaribus,  jux- 
+ta  necessitatum  et  circumstantiarum  va- 
+rietatem,  intra  nonaginta  et  centum  vi¬ 
+ginti  miilia  argentorum  quotannis  atri- 
+buentur. 
+
+Regium  Gubernium  sustentationi  Do- 
+morum  et  Reíigiosarum  Familiarum,  de 
+quibus  in  articulo  vigessimo  nono  mentio 
+fit,  aptiori,  quapar  erit,ratione  prospiciet. 
+
+Quod  ad  Ccenobia  Sanctimonialiüm 
+
+
+Los  Beneficiados  ó  Capellanes  asisten¬ 
+tes  de  las  iglesias  metropolitanas  tendrán 
+8,000  rs.;  6,000  los  de  las  sufragáneas, 
+y  3,000  los  de  las  Colegiatas. 
+
+Art.  33.  La  dotación  de  los  Curas  en 
+las  parroquias  urbanas  será  de  3,000  a 
+10,000  rs.:  en  las  parroquias  rurales  el 
+mínimum  de  la  dotación  será  de  2,200. 
+
+Los  Coadjutores  y  Ecónomos  tendrán 
+de  2,000  á  4,000  rs.° 
+
+Ademas  los  Curas  propios,  y  en  su 
+caso  los  Coadjutores,  disfrutarán  las  casas 
+destinadas  á  su  habitación  y  los  huertos 
+ó  heredades  que  no  se  hayan  enagenado, 
+y  que  son  conocidos  con  la  denominación 
+de  Iglesarios,  Mansos  ú  otras. 
+
+También  disfrutarán  los  Curas  propi°s 
+y  sus  Coadjutores  la  parte  que  les  cor¬ 
+responda  en  los  derechos  de  estola  y  Pie 
+de  altar.  , 
+
+Art.  34.  Para  sufragar  los  gastos  de 
+culto  tendrán  las  iglesias  metropolitanas 
+anualmente  de  90  á  140,000  rs.,  las  su 
+fragáneas  de  10  á  90,000 ,  y  las  Colegiatas 
+de  20  á  30,000. 
+
+Para  los  gastos  de  administración  j 
+extraordinarios  de  visita  tendrán  de  1 
+á  30,000  rs.  los  metropolitanos,  y  de  i 
+á  20,000  los  sufragáneos. 
+
+
+Para  los  gastos  del  culto  parroquial  s^ 
+asignará  á  las  iglesias  'respectivas  un 
+cantidad  anual  que  uo  bajará  de  1 ,000  r»-j 
+ademas  de  los  emolumentos  eventuales  j 
+de  los  derechos  que  por  ciertas  función 
+esten  fijados  ó  se  fijaren  para  este  °bJe, 
+en  los  aranceles  de  las  respectivas  L»0 
+cesis.  .  eS 
+
+Art.  35.  Los  seminarios  conciba  - 
+tendrán  de  90  á  120,000  rs.  anuales,  ^ 
+gun  sus  circunstancias  y  necesidades. 
+
+El  Gobierno  de  S.  M.  proveerá  por  ^ 
+medios  mas  conducentes  á  la  subsiste® 
+de  ¡as  casas  y  congregaciones  rehgi 
+de  que  habla  el  art.  29.  jaS 
+
+En  cuanto  al  mantenimiento  oe 
+
+
+27 
+
+
+sustenlanda  refertur,  quae  articulo  trigés¬ 
+imo  statuta  sunt,  servabuntur. 
+
+lisdem  praeterea,  eorumque  loco  Or- 
+( ¡oariis  Prsesulibus,  in  quorum  territorio 
+Coenobia  existant,  vel  ante  nuper- 
+!mas  Hispanice  vicissitudines  extiterint, 
+
+’  atim  et  sine  mora  restituentur  bona  ad 
+a  pertinentia,  quae  in  Gubernii  potes- 
+e  a(lhuc  manent,  et  alienata  nequa- 
+4uain  fuerunt.  Verum  Sanctitas  Sua,  per- 
+pensis  praesenti  ipsorum  bonorum  condi- 
+*one,  aliisque  peculiaribus  causis,  quo 
+^Psorum  reditu  ad  cultus ,  caeterasque 
+a?|m,llanes  ¡mpensas  majori  aequalitate 
+Pr^N  •  íIueaL’  pérmittit  ac  statuit  ut 
+miati  ad  hujusmodi  bonorum  vendi- 
+{J0l¡eni>.  nomine  Religiosarum  familiarum 
+1  ~.Us  illorum  proprietas  competit,  im- 
+ate  et  gjne  mora  deyeniant.  Vendi- 
+°nes  ad  hastam  publicam,  sérvala  forma 
+1  n°n*ca »  et  nominata  per  Regium  Gu- 
+turniUm  Pe.rsona  interveniente,  perficien- 
+rep  °Iu*dquid  ex  redibit ,  in  eos 
+
+fin  ]  convertet'ur  super  Regni  debito 
+
+in/ 1  a tos  i  qui  vulgo  audiunt  inscripciones 
+^Jusferibles  del  tres  por  ciento.  Eorum  por- 
+biaS°rS’  Gt  fructus  inter  memórala  Cceno- 
+c  ’  Pro  singulorum  necessitate,  et  cir- 
+tostantijs  distribuentur,  ad  faciendum 
+Si0ls^nuncialÍ8sumptibus,  pariterque  pen- 
+ne*11  .  pro  Religiosis,  quae  ad  ipsarúm 
+
+teeptionem  jus  habeant:  firma  Gubernii 
+'«■■«One  subministrandi,  ut  hactenus, 
+pe°  .  necesse  si t  ad  plenam  earumdem 
+^nsionum  solutionem,  quamdiu  partid- 
+P®8  vita  fruantur. 
+
+stai  * Quaj  ¡n  superioribus  arliculis 
+s¡  U^a  es.1  Gultui,  ac  Clero  redituum  as- 
+per*13^10’  (lu^ecn  intelligetur,  ut  cura 
+N¡h'|ClrC-UmStant’as  'meat,  augeri  possit. 
+Pee1  |°m‘nus  s*  quibusdam  in  casibus,  ob 
+})üsul,ares  causas  aliqua  ex  adsignationi- 
+jfjj  ar*'icul°  trigessimo  quarto  praestitu tis 
+u^|ar  dignoscatur,  Regium  Gubernium, 
+conveniens  fuerit,  rei  providebit. 
+l¡lnjaia  modo,  qua3  sumplibus  ad  repa- 
+dici  a  lempla,  aliaque  aediíicia  cultui  ad- 
+a  necessaria  fuerint,  suppedilabit. 
+
+
+JVje  1  ■  Rata  pars  redituum  cuilibet 
+de^ip0  Episcopali  pro  tempore  vacationis 
+a>  deduclis  tum  emoiumentis,  quae 
+
+
+comunidades  religiosas  se  observará  lo 
+dispuesto  en  el  art.  30. 
+
+Se  devolverán  desde  luego  y  sin  de¬ 
+mora  á  las  mismas,  y  en  su  representa¬ 
+ción  á  los  Prelados  diocesanos  en  cuyo 
+territorio  se  hallen  los  conventos  ó  se  ha¬ 
+llaban  antes  de  las  últimas  vicisitudes,  los 
+bienes  de  su  pertenencia  que  están  en 
+poder  del  Gobierno  ,  y  que  no  han  sido 
+enagenados.  Pero  teniendo  Su  Santidad 
+en  consideración  el  estado  actual  de  estos 
+bienes  y  otras  particulares  circunstancias, 
+á  fin  de  que  con  su  producto  pueda  aten¬ 
+derse  cón  mas  igualdad  á  los  gastos  del 
+culto  v  otros  generales,  dispone  que  los 
+Prelados,  en  nombre  de  las  comunidades 
+religiosas  propietarias,  procedan  inmedia¬ 
+tamente  y  sin  demora  á  la  venta  de  los 
+expresados  bienes  por  medio  de  subastas 
+públicas  hechas  en  la  forma  canónica  y 
+con  intervención  de  perdona  nombrada 
+por  el  Gobierno  de  S.  M.  El  producto  de 
+estas  ventas  se  convertirá  en  inscripciones 
+intrasferibles  de  la  Deuda  del  Estado  del 
+3  por  400,  cuyo  capital  é  intereses  se 
+distribuirán  entre  todos  los  referidos  con¬ 
+ventos  en  proporción  de  sus  necesidades 
+Y  circunstancias  para  atender  á  los  gastos 
+indicados  y  al  pago  de  las  pensiones  de 
+las  religiosas  que  tengan  derecho  á  per 
+cibirlas  ,  sin  perjuicio  de  que  el  Gobierno 
+supla  como  hasta  aqui  lo  que  fuere  nece- 
+¡ario  para  el  completo  pago  de  dichas 
+pensiones  hasta  el  fallecimiento  de  las 
+pensionadas. 
+
+Art.  36.  Las  dotaciones  asignadas  en 
+los  artículos  anteriores  para  los  gastos  del 
+mito  v  del  clero,  se  entenderán  sin  per 
+ateto  del  aumento  que  se  pueda  hacer 
+m  ellas  cuando  las  circunstancias  lo  per¬ 
+mitan  Sin  embargó  cuando  por  razones  . 
+•s  pedales  no  alcance  en  algún  caso  pa  - 
+
+icular  alguna  de  las  asignaciones  expre- 
+
+,  .i  34,  el  Gobierno  de  M. 
+Proveerá  lo  conveniente  al  efecto:  del  mis- 
+ño  modo  proveerá  á  los  gastos  de  as 
+eparacione!  de  los  templos  y  demas  edi- 
+irios  consagrados  al  culto. 
+
+?  t  37  D  j.;|  importe  de  la  renta  que 
+e  devengue  en  la  vacante  de  las  Sillas 
+•piscopales,  deducidos  los  emolumentos 
+
+
+28 
+
+
+respondeant  OEconomo  per  Capitulum 
+ipso  acta  electionis  Vicarii  Gapitularis 
+deputando,  tum  sumptibus  ad  urgentem 
+Episcopalis  palatii  restauralionem  requi- 
+sitis,  Ínter  Seminarium  Conciliare  et  fu- 
+turum  Proelatum  sequaliter  dividetur. 
+
+Simili  ratione  ex  reditibus ,  qui,  per¬ 
+durante  vacatione  Dignitatum ,  Canonica- 
+tuum,  Parochiarum,  et  Beneficiorum  in 
+singulis  Dioecesibus,  maturi  fiant,  subs¬ 
+traeos  uniuscujusque  oneribus,  cumulus 
+seu  fundas  efformabitur  Ordinarii  dispo- 
+sitioni  reservatus,  unde  extraordinariis 
+et  minime  praevisis  Ecclesiarum  ac  Cleri 
+sumptibus,  nec  non  urgentibus  gravibus- 
+que  Dioecesis  necessitalibus  occurratur. 
+Eumdem  in  finem  hujusmodi  fundus  seu 
+cumulus  augebitur  etiam  ex  summa  res- 
+pondente  duodecimse  partí  annui  cujus- 
+que  reditus,  quam  semel  infra  annum 
+recens  ad  Prebendas,  Parochias,  aliaque 
+Beneficia  nominati  conferre  debebunt, 
+cessando  propterea  qualibet  alia  deduc- 
+tione,  quovis  titulo,  usu,  statuto  aut  pri¬ 
+vilegio  antea  fieri  sólita. 
+
+Art.  38.  Fundí ,  quibus  assignatoe  Cul- 
+tui  et  Clero  doti  satisfiat,  erunt: 
+
+í .  Proventus  bonorum  stabilium,  quse 
+per  legem  die  3  Aprilis  1845  latam  Clero 
+ipsi  restituta  sunt. 
+
+2.  Proventus  Crucialoe. 
+
+3.  Proventus  bonorum  pridem  spec- 
+tantium  ad  Commendas ,  et  Magistratus 
+quatuor  Ordinum  Militarium ,  vacantes  et 
+vacaturos. 
+
+4.  Impositio  super  urbana ,  rustica  et 
+pecuaria  proprieta  te,  ea  rata,  qum  ad 
+prsedictae  dotis  complementum  necessaria 
+sit,  ratione  habita  proventuum  de  quibus 
+in  1?,  2?  et  3?  paragrapho  mentio  fit ,  alio- 
+rumque  redituum ,  qui  deinceps,  proevio 
+Sanctae  Sedis  assensu ,  in  id  ipsum  assig- 
+nentur. 
+
+Clerus  hujusmodi  impositionem  exi- 
+get,  sive  fructus,  si  ve  speciem,  si  ve  nu- 
+meratam  pecuniam  percipiendo,  juxta 
+conventiones  quas  praecedenter  cum  Pro- 
+vinciis ,  Populis,  Parochiis,  aut  privatis 
+personis  inire  poterit,  et  quoties  necesse 
+sit,  publici  Magistratus  ei  ad  ipsam  impo- 
+
+
+del  Ecónomo  ,  que  se  diputará  por  el  Ca¬ 
+bildo  en  el  acto  de  elegir  al  Vicario  capi¬ 
+tular,  y  los  gastos  para  los  reparos  pre¬ 
+cisos  del  palacio  episcopal ,  se  aplicará  por 
+iguales  partes  en  beneficio  del  seminario 
+conciliar  y  del  nuevo  Prelado. 
+
+Asimismo  de  las  rentas  que  se  deven¬ 
+guen  en  las  vacantes  de  dignidades,  ca- 
+nongías,  parroquias  y  beneficios  de  cada 
+Diócesi,  deducidas  las  respectivas  cargas, 
+se  formará  un  cúmulo  ó  fondo  de  reserva 
+á  disposición  del  Ordinario  para  atender 
+á  los  gastos  extraordinarios  é  imprevistos 
+de  las  iglesias  y  del  clero,  como  también 
+á  las  necesidades  graves  y  urgentes  de  la 
+Diócesi.  Al  propio  efecto  ingresará  igual' 
+mente  en  el  mencionado  fondo  de  reserva 
+la  cantidad  correspondiente  á  la  duodéci' 
+ma  parte  de  su  dotación  anual,  que  satis¬ 
+farán  por  una  vez  dentro  del  primer  ano 
+los  nuevamente  nombrados  para  preben¬ 
+das,  curatos  y  otros  beneficios;  debiendo 
+por  tanto  cesar  todo  otro  descuento  que 
+por  cualquier  concepto,  uso,  disposición 
+ó  privilegio  se  hiciese  anteriormente. 
+
+Art.  38.  Los  fondos  con  que  ha  de 
+atenderse  á  la  dotación  del  Culto  y  oe 
+Clero  serán : 
+
+1. °  El  producto  de  los  bienes  devuel' 
+tos  al  Clero  por  la  ley  de  3  de  Abr» 
+de  1845. 
+
+2. °  El  producto  de  las  limosnas  de  Ia 
+Santa  Cruzada. 
+
+3. °  Los  productos  de  las  Encomiendas 
+y  Maestrazgos  de  las  cuatro  Ordenes  m1" 
+litares  vacantes  y  que  vacaren. 
+
+4. °  Una  imposición  sobre  las  propie" 
+dades  rústicas  y  urbanas  y  riqueza  VT 
+cuaria  en  la  cuota  que  sea  necesan 
+para  completar  la  dotación,  tomando  e 
+cuenta  los  productos  expresados  en  1° 
+párrafos  1 .°,  2.°  y  3.°  y  demas  rentas 
+
+en  lo  sucesivo,  y  de  acuerdo  con  la  San 
+Sede',  se  asignen  á  este  objeto.  .  . 
+
+El  Clero  recaudará  esta  imposici0^ 
+percibiéndola  en  frutos,  en  especie  o  e 
+dinero,  prévio  concierto  que  podrá  cele'' 
+brar  con  las  provincias,  con  los  puebl  ’ 
+con  las  parroquias  ó  con  los  particular  ’ 
+y  en  los  casos  necesarios  será  auxiliadop 
+las  Autoridades  públicas  en  la  cobran 
+
+
+29 
+
+
+sitionem  exigendam  auxilio  erunt,  adhi— 
+Alisad  id  medíis,  quae  pro  vectigalium 
+exactione  proscripta  habentur. 
+
+Proterea  bona  omnia  ecclesiastica, 
+proecitata  anni  4  845  lege  haudquaquam 
+coioprehensa ,  et  nondum  aliena ta,  Ec- 
+plesiae  statim  et  sine  mora  restituentur, 
+118  *  quae  ex  spectantibus  ad  virorum  Cce- 
+?°hia  adhuc  remanent,  minime  exclusis. 
+uspectis  tamen  praesenti  utrorumqüe  bo- 
+^0rum  conditione,  ac  proinde  evidenti 
+J^cclesiae  utilitate,  Sanctitas  Sua  permit- 
+]}  uc  statuit,  ut  constitutum  ex  iis  pre- 
+1Ulü  statim  et  sine  mora  commutetur 
+reditibus  super  Regni  debito  funda- 
+ls  Vulgo  inscripciones  intransferibles  del  3 
+Y  ^00;  servatis  omnino  forma  ac  regu- 
+ls>  quoe  de  venditione  bonorum  ad  Sanc- 
+|nionialium  Familias  pertinentium  ar- 
+iculo  trigessimo  quinto  praefixae  sunt.  In 
+ls  exequendis,  quae  hoc  articulo  slatuun- 
+Ulj’  omnia  prodicta  bona  pro  suo  justo 
+alore,  et  quibuscumque  oneribus  de- 
+actis,  imputanda  erunt. 
+
+Art.  39.  Regium  Gubernium  quoad 
+uarum  partium  est,  salvo  coeteroquin 
+J  re  Pioecesanorum  Praesulum  proprio, 
+scessariis  a^hibitis  providentiis  efficiet, 
+.  a**,  quos  Ínter  bona  ad  Cappellanias, 
+Pasque  fundationes  spectantia  distribuía 
+ermt ,  caveant  de  mediis  ad  onera  adim- 
+enda  jpsis  bonis  adnexa. 
+bimiüter  providebit,  ut  pari  modo  piis 
+JPbus  satisfiat,  quibus  bona  ecclesias- 
+a  bac  cum  óbligatione  alienata  ,  affecta 
+tíXlstant. 
+
+
+Veh ^um  P°rro  Gubernium  semper  ca- 
+gj.lt  de  implemento  onerum  iis  bonis 
+obfctorum ,  quae  utpote  ab  hujusmodi 
+’gatione  immunia  divendita  fuerint. 
+pr-  rt-  40.  Omnia  memorata  bona  pro- 
+atis  jure  ad  Ecclesiam  pertinere,  ejus- 
+9ti  .n?niine  per  Glerum  usufruenda,  et 
+lnistranda  fore  declaratur. 
+
+les  ^ruc*atae  proventus.Ordinarii  Prosu- 
+Sua  quisque  Dicecesi,  utpote  facul- 
+tral)JUS  ad  hoc  instructi,  adminis- 
+ia  ad  eos  erogandos  juxta  normam 
+m  •  a  Pr0r0SaP°ne  Apostolici  ad  rem 
+111  praescriptam ;  salvis  obligationi- 
+
+
+de  esta  imposición,  aplicando  al  efecto 
+los  medios  establecidos  para  el  cobro  de 
+las  contribuciones.  . 
+
+Ademas  se  devolverán  á  la  Iglesia  des¬ 
+de  luego  y  sin  demora  todos  los  bienes 
+eclesiásticos  no  comprendidos  en  la  ex- 
+presada  ley  de  1845,  y  que  todavía  no 
+havan  sido  enagenados,  inclusos  los  que 
+restan  de  las  comunidades  religiosas  de 
+varones.  Pero  atendidas  las  circunstancias 
+actuales  de  unos  y  otros  bienes  y  la  evi¬ 
+dente  utilidad  que  ha  de  resultar  á  la 
+Iglesia  él  Santo  Padre  dispone  que  su 
+capital  se  convierta  inmediatamente  y  sin 
+demora  en  inscripciones  intransferibles  de 
+la  deuda  del  Estado  del  3  por  100,  obser¬ 
+vándose  exactamente  la  forma  y  reglas 
+establecidas  en  el  art,  35  con  referencia 
+á  la  venta  de  los  bienes  de  las  rehgiOMS 
+
+Todos  estos  bienes  serán  imputados 
+por  su  justo  valor,  rebajadas  cualesquiera 
+cargas,  para  los  efectos  de  las  disposic.o- 
+nes  contenidas  en  este  artículo. 
+
+Art  39  El  Gobierno  de  S.  M.  .salvo 
+el  derecho  propio  de  los  Prelados  dioce¬ 
+sanos,  dictará  las  disposiciones  necesarias 
+para  que  aquellos  entre  quienes  se  hayan 
+distribuido  los 'bienes  de  las  capellanías  y 
+fundaciones  piadosas  asegúren  los  «nedios 
+de  cumplir  las  cargas  á  que  dichos  bienes 
+
+eStlJguate¡  disposiciones  adoptará  para  que 
+se  cumplan  del  mismo  modo  las  cargas 
+piadosas  que  pesaren  sobre  los  bienes 
+eclesiásticos  que  han  sido  enagenados  con 
+
+e°teEÍ  Gobierno  responderá  siempre  y  ex¬ 
+clusivamente  de  las  impureslas  sobre  los 
+bienes  que  se  hubieren  vendido  por 
+
+Estado  libres  de  esta  ob,1S“l“n-  ¡ 
+
+Art  40  Se  declara  que  todos  los  ex 
+presados  bienes  y  rentas  pertenece^» 
+
+ran  en  cada  Diócesi  p  ^  de  ]m 
+
+cesanos,  com  para  aplicarlos  se- 
+
+facultades  d  venido  g-J  ’ja  ú|tima  próroga 
+
+de“a  relativa  concesión  apostólica ,  salvas 
+
+
+50 
+
+
+bus,  quibus  iidem  provenías  vi  conven- 
+tionum  cum  Sancta  Sede  initarum  ob- 
+noxii  sunt.  Ratio  et  forma  dictae  admi- 
+nistrationis  obeundse,  collatis  Ínter  Sanc- 
+titatem  Suam ,  et  Regiam  Majestatem  con- 
+siliis,  státuentur. 
+
+Itemque  Ordinarii  administrabunt  pro- 
+ventus  quadragessimalis  Indulti ,  eos  Be- 
+neficentim  institulis  et  charitatis  operibus 
+in  propriis  Dioecesibus  impendendo,  ser- 
+vata  forma  Apostolicarum  concessionum. 
+
+.  R'eliquse  facullates  Apostolicae  officio 
+adnexae  Commissarii  Cruciatse,  et  conse- 
+quentes  atributiones,  per  Archiepiscopum 
+Toletanum  ea  amplitudine  et  forma  exer- 
+cebuntur,  quam  Apostólica  Sedes  praefiniet. 
+
+Art.  41.  Ecclesia  insuper  jus  habebit 
+novas  legitimo  quovis  titulo  acquirendi 
+possessiones:  ejusque  proprietas  in  ómni¬ 
+bus,  quae  nunc  possidet,  vel  in  posterum 
+acquiret,  inviola  bilis  solemniter  erit.  Pro- 
+inde  quoad  antiquas  novasque  ecclesias- 
+ticas  fundalionés  nulla  vel  suppressio,  vel 
+uiiio  fieri  poterit  absque  intervenlu  aucto- 
+ritatis  Apostolicae  Sedis,  sal  vis  facultati- 
+bus  a  Sacro  Concilio  Tridentino  Episcopis 
+tributis. 
+
+Art.  42.  His  praehabitis,  attenta  uti— 
+litato  quae  in  causam  Religionis  ex  hac 
+Gonvenlione  diinanatura  erit,  Summus 
+Pontifex,  instante  Majestáte  Sua,  ad  pu- 
+blicam  tranquiílitatem  tuendam,  decernit 
+ac  declarat,  illos  qui  bona  ecclesiastica 
+in  praeteritis  Catholici  Regni  vicibus  juxta 
+latas  tune  civiles  ordinationes  eraerunt, 
+eorumque  possessionem  adepti  sunt,  atque 
+alios  ab  emptoribus  ipsis  causam  habentes; 
+nullam  ullo  tempore  molestiam  habituros, 
+ñeque  a  se,  ñeque  a  Romanis  Pontificibus 
+Successoribus  suis,  immo  vero  eorumdem 
+bonorum  proprietatem ,  reditus  et  emolu¬ 
+menta,  tula,  et  pacifica  fore  penes  ipsos, 
+atque  ab  iis  causam  habentes. 
+
+Art.  43.  Csetera  ad  res  et  personas 
+ecclésiasticas  pertineutia,  super  quibus 
+provisum  non  est  articulis  praecedentibus, 
+dirigentur  omnia,  et  administrabuntur 
+juxta  canonice  vigentem  Ecclesim  disci¬ 
+plinara. 
+
+
+las  obligaciones  que  pesan  sobre  este  ramo 
+por  convenios  celebrados  con  la  Santa  Se-- 
+de.  El  modo  y  forma  en  que  deberá  veri¬ 
+ficarse  dicha  administración  se  fijará  do 
+acuerdo  entre  el  Santo  Padre  y  S.  M.  Ca¬ 
+tólica. 
+
+Igualmente  administrarán  los  Prelados 
+diocesanos  los  fondos  del  indulto  cuadra¬ 
+gesimal,  aplicándolos  á  establecimientos 
+de  beneficencia  y  actos  de  caridad  en  las 
+Diócesis  respectivas,  con  arreglo  á  la» 
+concesiones  apostólicas. 
+
+Las  demas  facultades  apostólicas  rela¬ 
+tivas  á  este  ramo  y  las  atribuciones  a 
+ellas  consiguientes,  se  ejercerán  por  el  Ar¬ 
+zobispo  de  Toledo  en  la  extensión  y  f°r" 
+ma  que  se  determinará  por  la  Santa  Sede- 
+
+Art.  41.  Ademas  la  Iglesia  tendrá  o 
+derecho  de  adquirir  por  cualquier  tdu’° 
+legítimo,  y  su  propiedad  en  todo  lo  <lu® 
+posee  ahora  ó  adquiriere  en  adelante  ser 
+solem  nemente  respetada.  Por  consiguiente 
+en  cuanto  á  las  antiguas  y  nuevas  fn°" 
+daciones  eclesiásticas  no  podrá  hacerse 
+ninguna  supresión  ó  unión  sin  la  inter" 
+vención  de  la  autoridad  de  la  Santa  Sede 
+salvas  las  facultades  que  compelen  á  l°s 
+Obispos  según  el  Santo  Concilio  de  Trente- 
+
+Art.  42.  En  este  supuesto,  atendida  a 
+
+utilidad  que  ha  de  resultar  á  la  Relig10® 
+de  este  Convenio,  el  Santo  Padre,  á  inS 
+taneia  de  S.  M.  Católica  y  para  provee^ 
+á  la  tranquilidad  pública,  decreta  y  de^ 
+clara  que  los  que  durante  las  Pa 
+circunstancias  hubiesen  comprado  en 
+dominios  de  España  bienes  eclesiástico»’ 
+al  tenor  de  las  disposiciones  civiles  á  / 
+sazón  vigentes,  y  esten  en  posesión  d 
+ellos,  y  los  que  hayan  sucedido  ó  suceda 
+en  sus  derechos  á  dichos  compradores , 
+serán  molestados  en  ningún  tiempo  ni 
+neta  por  su  Santidad  ni  por  los  Sumos Po/* 
+tífices  sus  sucesores;  antes  bien,  asi  el 
+como  sus  causa-habientes,  disfrutarán  seg 
+ra  y  pacíficamente  la  propiedad  de  dich 
+bienes  y  sus  emolumentos  y  producto5- 
+
+Art.  43.  Todo  lo  demas  perteneció11^ 
+á  personas  ó  cosas  eclesiásticas,  sob'e 
+que  no  se  provee  en  los  artículos  anter1^ 
+
+res,  será  dirigido  y  administrado  se-,  ^ 
+la  disciplina  de  la  Iglesia  canónicaind1 
+
+I  vigente. 
+
+
+Art.  44.  SummusPontifex,  etCatholica 
+ajestas  declarant  Regales  Hispaniarum 
+projiae  praerogativas  sartas  teclas  mane- 
+e  ad  formara  Conventionurn ,  quae  ínter 
+ranique  potestatem  celebratae  anterius 
+'  Atque  ideo  enuntiatae  Gonventiones, 
+speciatim  ea  quoe  ínter  Summum  Pon- 
+Cem  Benedictura  XIV.  et  Regem  Catho- 
+e'Curn  Ferdinandum  VI.  anno  1753.  iuita 
+ss  i  confirmatae  declarantur,  ac  plene  in 
+Uo  r°bore  persistent,  quod  ad  eaomnia, 
+¡p?  Per'  praesentem  immutata,  aut  mo- 
+Ulílcata  minime  fuerint. 
+
+‘  rt*  45.  Per  solemnem  hanc  Conven- 
+°°era  Leges,  Ordinationes,  et  Decreta 
+2J?°T.1S  ®odoet  forma  in  Hispaniarum  do- 
+v  mi!s  hactenus  lata,  in  quantum  illi  ad- 
+rsantur,  abrogata  habebuntur:  ipsaque 
+in  !¡Ven.^?.  ut  Fex  Status  deinceps  eisdem 
+CQ  °miniis  perpetuo  vigebit.  Atque  idcir- 
+su pUtraque  contrahentium  pars  spondet  se 
+quc?essoresque  suos  omnia  et  singula,  de 
+t  *  Us  ar^cu^s  utrinque  coñven- 
+
+•  est,  sánete  servaturos.  Si  qua  vero 
+tit^°QterUm  suPervenerit  difficultas.Sanc- 
+fer S  ''U3’  Regia  Maj estas  invicem  con- 
+ent  ad  rem  amice  componendam. 
+
+^tificationum  hujus  Con¬ 
+tra  IOn*S-  traditio  fiet  intra  sexaginta  die- 
+spatium  á  die  hisce  articulis  apposita, 
+rcitius,  si  fieri  potest. 
+
+"  Ruprum  fidem  praedicti  Plenipoten- 
+
+
+In 
+
+
+Art.  44.  El  Santo  Padre  y  S.  M.  Ca¬ 
+tólica  declaran  quedar  salvas  é  ilesas  las 
+Reales  prerogativas  de  la  Corona  de  Es¬ 
+paña  en  conformidad  á  los  convenios  an¬ 
+teriormente  celebrados  entre  ambas  Po¬ 
+testades.  Y  por  tanto,  los  referidos  con¬ 
+venios,  y  en  especialidad  el  que  se  celebró 
+entre  el  Sumo  Pontífice  BenedictoXIV  y  el 
+Rey  Católico  Fernando  VI  en  el  año  1753, 
+se  declaran  confirmados  y  seguirán  en  su 
+pleno  vigor  en  todo  lo  que  no  se  altere  ó 
+modifique  por  el  presente. 
+
+Art.  45.  En  virtud  de  este  Concorda¬ 
+to  se  tendrán  por  revocadas,  en  cuanto 
+á  él  se  oponen ,  las  leyes,  órdenes  y  de¬ 
+cretos  publicados  hasta  ahora,  de  cual¬ 
+quier  modo  y  forma,  en  los  dominios  de 
+España,  y  el  mismo  Concordato  regirá 
+para  siempre  en  lo  sucesivo  como  ley  del 
+Estado  en  los  propios  dominios.  Y  por 
+tanto,  una  y  otra  de  Jas  partes  contra¬ 
+tantes  prometen  por  si  y  sus  sucesores  la 
+fiel  observancia  de  todos  y  cada  uno  de 
+los  artículos  de  que  consta.  Si  en  Jo  suce¬ 
+sivo  ocurriese  alguna  dificultad,  el  Santo 
+Padre  y  S.  M.  Católica  se  pondrán  de 
+acuerdo  para  resolverla  amigablemente. 
+
+Art  46  y  último.  El  cange  de  las  ra¬ 
+tificaciones  del  presente  Concordato  se 
+verificará  en  el  término  de  dos  meses,  ó 
+antes  si  fuere  posible. 
+
+En  fe  de  lo  cual  Nos  los  infrascritos 
+Plenipotenciarios  hemos  firmado  el  pre¬ 
+sente  Concordato,  y  selládolo  con  nuestro 
+propio  sello  en  Madrid  á  16  de  Marzo 
+de  1 851 .  =  ( Firmado. ) = Manuel  Bertrán 
+de  Lis. = Lugar  del  sello. 
+
+
+illa11  GonventioIji  subscripserunt, 
+
+Da.mcIUe  suo  quisque  sigillo  obsignavit. 
+annUm  •  die  decimasexta  Martii 
+
+geg  ^^blessimo  octingentessimo  quinqua- 
+
+( Firm.  )=Joannes  Brunelli ,  Archiepis- 
+Püs  Fhessalonicensis.=Loco  >J<  Sigilli. 
+
+hinto,  mandamos  á  todos  los  Tribunales,  Justicias,  Gefes,  Gobernadores  y  de 
+di  Autoridades,  así  civiles  como  militares  y  eclesiásticas,  de  cua  quier  »  y 
+Anidad ,  que  guarden  y  hagan  guardar  la  presente  ley  en  todas  sus  pai  e  .  ^ 
+
+^ado  en  Palacio  á  diez  y  siete  de  Octubre  de  mil  ochocientos  cmcuefltó  y  un  . 
+
+U  LA  REINA.=E1  Ministro  de  Gracia  y  Justicia-Ventura  González  Romero. 
+
+
+L1TTERE  apostolice 
+
+
+LETRAS  APOSTÓLICAS 
+
+
+QUIBÜS  CONVENTIO  CUM  CATÜOLICA  HISPANIARUM 
+REGINA  IN1TA  CONFIRMATÜR. 
+
+
+EN  QUE  SE  CONFIRMA  EL  CONYENIO  CONCLUIDO 
+CON  LA  REINA  CATOLICA  DE  ESPAÑA. 
+
+
+Pius  Episcopus  servus  servorum  Del :  ad  perpe- 
+tuam  rei  memoriam. 
+
+
+Pió ,  Obispo ,  siervo  de  los  siervos  de  Dios.  Para 
+perpétua  memoria. 
+
+
+Ad  vicariam  aeterm  Pastoris  procuratio- 
+nem  hic  in  terris  gcrendam,  ubi  primum 
+arcano  divinae  Providentiae  consilio,  licet 
+immerentes,  vocati  fuimus,  nihil  certe 
+antiquius  habuimus,  quam  ut  intentissi— 
+mo  studio  praecipuas  paternae  Nostre 
+charitatis,  et  Apostolicae  sollicitudinis  cu¬ 
+ras,  cogitationesque  ad  ínclytam  Hispa- 
+nam  Nationem,  et  regionum  amplitudine, 
+et  populorum  frequentia,  et  rerum  pre- 
+clare  gestarum  laude,  et  catholicae  pre- 
+sertim  religionis  gloria,,  et  suorum  ho- 
+minum  virtute,  sanctitate,  doctrina,  eru- 
+ditione  summopere  illustrium  multitudi- 
+ne,  ac  tot  aliis  nominibus  clarissimam 
+converteremus.  Dolebamus  enim,  ac  ve- 
+hementer  angebamur,  cum  nosceremus 
+amplissimum  illud  Regnum  tot  sane  gío- 
+riosis,  splendidisque  factis  de  catholica 
+Ecclesia,  et  bac  Apostólica  Sede  optime 
+meritum,  ita  postremis  hisce  temporibus 
+ob  luctuosissimas  rerum  conversiones 
+fuisse  perturbatum,  ut  illae  exinde  num- 
+quam  satis  lugendae  eruperint  calamita  tes, 
+quibus  cum  máximo  religionis,  et  ani- 
+marum  detrimento  omnes  ejusdem  Regni 
+Regiones,  Ecclesiae,  Sacrorum  Antistites, 
+Glerus,  Religiosi  Ordines,  eorumque  res, 
+et  bona  miserandum  in  modum  obnoxia 
+fuerunt.  Itaque  pro  Apostolici  Nostri  mi- 
+nisterii  muñere  gravissima  mala,  quibus 
+magna  illa  Dominici  gregis  portio  fuerat 
+oppressa ,  reparare  vehementissime  cu- 
+pientes,  et  illustribus  felicis  recordationis 
+Gregorii  XVI.  Praedecessoris  Nostri  vesti- 
+güs  insistentes ,  qui  modis  ómnibus  ad 
+religiosa,  et  ecclesiastica  in  i  lio  Regno 
+componenda  negotia  tantopere  incubue- 
+rat,  adlaboraverat ,  et  Conventionem  quo- 
+que  cum  illo  Gubernio  ineundam  susce- 
+
+
+Apenas,  por  un  designio  secreto  de  Ja 
+Divina  Providencia,  y  aunque  sin  merfr' 
+cerlo,  fuimos  llamados  á  ejercer  sobre  Ia 
+tierra  el  Vicariato  del  Pastor  Eterno,  nap3 
+consideramos  mas  preferenteque  el  dirig,r 
+con  la  mayor  atención  los  principales  ctt*| 
+dados  y  pensamiento  de  nuestro  paterna' 
+amor  y  solicitud  apostólica  hácia  la  ínchja 
+nación  española,  tan  esclarecida  por  'a 
+extensión  de  sus  dominios,  por  el  númer° 
+de  siis  habitantes,  por  la  clara  reputacio0 
+de  sus  hechos,  y  especialmente  por  'a 
+gloria  de  la  religión  católica,  el  cuantioso 
+número  dé  sus  hombres  en  gran  manera 
+ilustres  en  virtud,  santidad,  erudición  y 
+doctrina,  y  por  otros  tantos  títulos.  í'05 
+dolía  y  afligía  vehementemente,  emper°J 
+el  ver  aquel  vastísimo  reino  tan  henena6" 
+rito  de  la  Iglesia  católica  y  de  esta  San ¡ 
+Sede  por  infinitos  hechos  gloriosos  y  eS" 
+clarecidos,  tan  agitado  en  estos  últin10 
+tiempos  por  lamentables  revoluciones; ; 
+de  tal  modo,  que  diera  lugar  á  las  calan11 
+dades  nunca  bastante  deploradas,  ^ 
+fueron  harto  dolorosamente  desasfcrosa" 
+para  las  provincias,  Iglesias,  Pre.lad0^ 
+Clero  y  órdenes  religiosas  de  aquella  na^ 
+cion,  y  para  sus  intereses  y  bienes,  c0 
+notabilísimo  detrimento  de  la  Religión  ^ 
+de  las  almas.  Y  así,  en  cumplimiento  , 
+los  deberes  de  Nuestro  Ministerio  ap°s 
+lico,  deseando  ardientemente  reparar  ‘ 
+males  gravísimos  que  afligían  á  aqlie/ 
+gran  parte  de  la  grey  del  Señor,  y  ® 
+guiendo  las  ilustres  huellas  de  Nnes 
+Predecesor  Gregorio  XVI ,  de  feliz  rec°^ 
+dación,  que  tanto  se  ocupó  y  trabajo^ 
+mil  maneras  por  arreglar  los  negocios 
+ligiosos  y  eclesiásticos  en  aquel  rein0^ 
+que  emprendió  también  el  concluir 
+
+
+Pe>at,  qu®  optatum  exitum  haud  obti— 
+Ult  i  nullis  certe  ñeque  curis ,  ñeque 
+|C¡^S11**S  Parcere  existimavimus,  quo  Re- 
+‘8*o n¡s,  et  Ecclesira  res  in  Hispania  in¬ 
+durare  possemus.  Quamobrem  vixdura 
+p,.ris*lma  in  Christo  Filia  Nostra  Maria 
+^abeih  Hispaniarum  Regina  Catholica  a 
+cW,1S  e.n*xe  efflagitaverit,  ut  aliquem  ec- 
+Yirum  ad  ipsam  mittere  vel- 
+s  qui  Nostram  referens  Personam 
+t  r!s’  ecclesiasticisque  rebus  in  suoRegno 
+ret  aní^S’  et  coraP°nendis  operara  nava- 
+djj  ^u.smodi  pientissimis,  omnique  laude 
+No^1S  CarissimíB  iu  Christo  Fibra 
+cqS  ,r0e  desideriis  quam  libentissime  obse- 
+ber  •  V^mus’  P°stquam  tamen  illius  Gu- 
+gc  n!Um  per  officialia  scripta  Nobis  signi- 
+cauf1,  a  Se  exc*P*  et  admdti  condi tiones, 
+vel  ^n,esdue  a  Nobis  antea  prrascriptas, 
+dam?  bujus  8ravissimo0  tractationis  fun- 
+jus  Gnta’  at(Iue  iusuper  recognosci  tum 
+cet’  ^U°  ^cc^esia  pollet,  possidendi  scili- 
+ra  ^uoecumque  bona  stabilia,  et  frugife- 
+eúle  r  obl!Salionem  statim  restituendi 
+^ta  ?  b'c<des*3e  bona  i  qu3e  nondum  diven- 
+gru  uerant,  ac  si  muí  constituendi  con- 
+pro  firraamque  dotem,  qura  liberi,  ac 
+ja,'is  esset  Ecclessira.  Hiñe  ad  ip- 
+tram  bar^mam  Christo  Filiam  nos- 
+pis  venerabilis  Frater  Joannes  Archie- 
+trjs  Pus  Thessalonicensis  opportunis  Nos- 
+bis  et  oaandatis  instructus  a  No- 
+
+^a¡  a,t  ahlegatus,  ut  apud  Catholicam 
+Se¿  statemSuam,N°stri,  et  hujus Sanctra 
+iDu  ^oíegati,  ac  suo  tempore  Nuntii 
+Pe  P>er^.un8ens  suam  omnem  operam 
+et  p  lcj  s^udio,  ac  diligentia  in  Religionis, 
+P°Uenír  ^ .r?bus  procurandis,  et  com¬ 
+an^  a  *mPenderet.  Gum  autem  de 
+
+dem:„r-Um  salute  vel  máxime  solliciti  ar- 
+
+
+He¡ 
+
+
+optaremus  vastissimi  ejusdem 
+
+
+idoig*  ^cc^esbs  jamtbu  viduatis,  dignos, 
+tores  °S(^u.e  .cluam  Pr*mum  prraficere  Pas- 
+iw.„ 1  qui  il los  fideles  in  catholicra  fidei 
+
+
+Prof( 
+
+
+«d 
+
+
+iessione 
+
+
+s  .  -  juxta  Dei,  et  Ecclesira  leges 
+fent  J)lterna?  salutis  semitas  perduce- 
+lliaudat *UIn  eí^em  ^enerabili  Fratri  in 
+ficienej  1S  ^ecbrruis>  ut  ln  hanc  rem  per¬ 
+dis  jn  am  studiosissima  sedulitate  in  pri- 
+i^ndqmberet-  ^ec  non  mediocrem  certe 
+?alatarpatem  Percepimus,  cum  hrac  tam 
+s  res>  Deo  bene  juvante,  et  Caris- 
+
+
+aquel  Gobierno  un  Convenio ,  que  no 
+tuvo  el  éxito  deseado,  creimos  que  no  se 
+debía  perdonar  medio  ni  esfuerzo  de  nin¬ 
+gún  género  á  fin  de  poder  restablecer  en 
+España  las  cosas  de  la  Religión  y  de  la 
+Iglesia.  Por  lo  que,  inmediatamente  que 
+nuestra  muy  amada  en  Cristo  Hija  María 
+Isabel,  Reina  Católica  de  España,  nos  pi¬ 
+dió  con  instancias  que  consintiésemos  en 
+enviarle  algún  varón  eclesiástico  para 
+que,  representando  á  nuestra  Persona,  se 
+ocupase  de  tratar  y  arreglar  en  su  reino 
+los  asuntos  sagrados  y  eclesiásticos,  ac 
+cedimos  de  la  mejor  voluntad  á  los  pia¬ 
+dosos  y  laudables  deseos  de  la  misma 
+Nuestra  muy  amada  en  Cristo  Hija,  bien 
+que  después  que  su  Gobierno  nos  hubo 
+manifestado  en  escritos  oficiales  que  acep¬ 
+taba  y  admitia  las  condiciones  y  garan¬ 
+tías  prescritas  anteriormente  por  ms, 
+como  bases  de  aquella  gravísima  negocia¬ 
+ción,  y  que  reconocía,  tanto  el  derecho 
+que  tiene  la  Iglesia  de  poseer  cualesquiera 
+bienes  estables  y  fructíferos,  como  la 
+Obligación  de  restituir  á  la  misma  los 
+bienes  que  aun  no  habían  s,do  vendidos 
+V  la  de  consliluir  también  una  dotación 
+conveniente  y  estable  que  fuese  del  dere¬ 
+cho  propio  y  libre  de  la  Iglesia,  bnviamos 
+pues"  á  la  referida  muy  amada  en  Cristo 
+HHa  nuestra ,  al  Venerable  Hermano  Juan, 
+"So  de  Tesalónica ,  con  nuestras 
+órdenes  é  instrucciones  oportunas,  a  fin 
+de  que  desempeñando  cerca  de  Su  Mage 
+tad  Católica  el  cargo  de  Delegado  núes 
+y  de  esta  Santa  Sede,  y  a  su  t^mpo e  de 
+Nuncio,  emplease  lodos  sus  e=fuei  zos  par 
+tratar  y  arreglar  allí  los  negocios  de  la 
+Religión  y  déla  Iglesia  con .toda  d,  .gene, 
+y  atención.  Y  solícitos  sobre  todo  de  la 
+salvación  de  las  almas,  desei ando  t arda en 
+temente  ante  todas  cosas  el  proveer  á 
+Iglesias  de  aquel  vasto  reino,  por  ‘auto 
+tfempo  viudas,  de  Pastores  dignos  é  idó¬ 
+neo”  qué  guiasen  á  aquellos  flete. ¡en  ta 
+profesión  de  la  senda 
+
+dTía  éalvacioí.  etéroi  encargamos  al 
+mismo  Venerable  Hermano  que  se  ocupase 
+mismo  venua  ^  rea|izac,0n  de  este 
+
+objeto  con  la  aplicación  mas  diligente.  Y 
+grande  fue  en  verdad  nuestro  consuelo, 
+b  5 
+
+
+54 
+
+
+simse  in  Christo  Filia?  Nostrae  opera ,  ad 
+optatum  exitum  fuerit  perducta. 
+
+
+Jam  porro  post  tristissimas  rerum  vi- 
+cissitudines,  quibus  illud  Regnum  faerat 
+concussum,  ea  fuit  aliorum  negotiorum, 
+qua?  componenda  erant,  multitudo,  gra¬ 
+vitas,  et  difficultas,  ut  nonnisi  ex  longa, 
+operosaque  consultatione  Conventio  iniri 
+potuerit  ínter  Nos,  et  ipsam  Carissimam 
+in  Christo  Filiam  Nostram  Mariam  Elisa— 
+beth  Hispaniarum  Reginam  Catholicam, 
+cujus  propensam  in  religionis  bonum  vo- 
+luntatem,  et  pietatem  in  hoc  opere  confi- 
+ciendo  non  levi  certe  animi  Nostri  conso- 
+latione  experti  sumus.  Quam  Conventio- 
+nem  a  YY.  FF.  NN.  S.  R.  E.  Cardinalibus 
+Congregationis  Negotiis  Ecclesiasticis  ex- 
+traordinariis  praepositse  maturo  examine 
+perpensam  delecti  ex  utraque  parte  Ple- 
+nipotentiarii  die  décimo  sexto  proximi 
+mensis  Martii  subscripserunt ,  Nomine 
+quidem  Nostro  idem  Yenerabilis  Frater 
+Joannes  Archiepiscopus  Thessalonicensis, 
+nomine  autem  Regina?  Dilectus  Filius  No- 
+bilis  Yir  Eques  Emmanuel  Bertrán  de  Lis 
+a  publicis  Majestatis  Suae  negotiis.  Equi- 
+dem  ejusmodi  Conven tione  prse  ómnibus 
+constitutum  esse  voluimus,  ut  Religio 
+Catholica  Apostólica  Romana  cum  ómni¬ 
+bus  suis  juribus,  quibus  ex  divina  sua 
+institutione,  et  Sacrorum  Canonum  pro¬ 
+scripto  pollet,  in  toto  Hispaniarum  Regno, 
+sicut  antea  ita  unice  dominetur,  et  vigeat, 
+ut  nullum  ei  unquam  detrimentum  tem- 
+porum  injuria  possit  inferri ,  omnisque 
+alius  cultus  amovealur;  ut  in  singulisUni- 
+versitatibus,  Collegiis,  Seminariis,  ac  pu¬ 
+blicis  privatisque  scholis  doctrina  plañe 
+catholica  tradatur;  ut  Ecclesio  jura  ad 
+spiritualem  prsesertim  ordinem  pertinen- 
+tia,  integra  et  inviolata  serventur;  ut  An- 
+tistites,  Sacrique  Ministri,  ómnibus  diffi- 
+cultatibus  atque  impedimenlis  remotis, 
+plenam  in  episcopalis,  sacrique  ministerii 
+muniis  obeundis  habeant  libertatem  pro 
+custodienda  potissimum  fidei,  ac  morum 
+doctrina,  et  ecclesiastica  disciplina  tuen- 
+da;  ut  Ecclesiastico  auctoritati,  ac  digni- 
+tati  debitus  ab  ómnibus  exhibeatur  honor, 
+et  observantia.  Atque  ut  magis  magisque 
+
+
+cuando  con  el  auxilio  Divino  y  por  l°s 
+esfuerzos  de  nuestra  muy  amada  en  Cristo 
+Hija,  se  obtuvo  en  esta  saludable  materia 
+el  éxito  que  deseábamos. 
+
+Pero  después  de  las  muy  lamentables 
+vicisitudes  que  habían  afligido  á  aque 
+reino,  era  tal  la  multitud,  gravedad  y 
+dificultad  de  los  demas  negocios  que  de- 
+bian  arreglarse  $  que  no  fue  posible  venir 
+á  un  Convenio  entre  Nos  y  la  misma  fliuy 
+amada  en  Cristo  Hija  nuestra  María  Isa~ 
+bel,  Reina  Católica  de  España,  sino  des¬ 
+pués  de  una  deliberación  larga  y  Ia*30" 
+riosa,  habiendo  experimentado  Nop  ,aD 
+grande  consuelo  en  la  piedad  y  decidió® 
+voluntad  á  favor  de  la  Religión  mostré 
+das  por  aquella  Soberana  en  la  conclusi°a 
+de  este  Convenio.  Cuyo  Convenio,  exa' 
+minado  con  madurez  por  la  Congrega^ 
+de  nuestros  venerables  hermanos  los  Ca^ 
+denales  de  la  Santa  Iglesia  romana,  e°^ 
+cargada  de  los  negocios  eclesiásticos  eX^ 
+traordinarios,  lo  firmaron  los  Plenipoteo 
+ciarios  elegidos  por  ambas  partes  el  dia 
+del  próximo  pasado  mes  de  Marzo,  á  aa 
+ber:  en  nuestro  nombre,  el  veneran 
+hermano  Juan,  Arzobispo  de  Tesalómc  ’ 
+en  nombre  de  la  Reina ,  nuestro  ama 
+hijo  el  noble  Caballero  D.  Manuel  Bertr^ 
+de  Lis,  Secretario  de  Negocios  extranger 
+de  S.  M.  Quisimos  que  en  este  Conven 
+se  estableciese  ante  todas  cosas  que  & 
+Religión  católica,  apostólica,  romana, c 
+todos  los  derechos  de  que  goza  por  i°^ 
+tucion  divina,  y  por  sanción  de  los  sag 
+dos  Cánones,  rija  y  domine  exclusi 
+mente  como  antes  en  todo  el  reino  de 
+Españas,  de  modo  que  las  calamida^ 
+de  los  tiempos  no  puedan  nunca  causaap 
+ningún  detrimento,  y  se  destierre  ca 
+quier  otro  culto:  que  en  todas  laS  u 
+versidades ,  Colegios ,  Seminarios  y.esCc0u 
+las  públicas  y  privadas  se  enseñe 
+pureza  la  doctrina  católica;  que  se^ 
+serven  íntegros  é  inviolables  los 
+de  la  Iglesia  que  conciernen  priocip^ 
+mente  al  órden  espiritual:  que  los  Pf 
+dos  y  los  jMinislros  sagrados  tengan  h*3 
+tad  en  el  desempeño  de  sus  f.uríc'  rjo, 
+episcopales  y  en  las  del  sagrado  min>s 
+singularmente  para  custodiar  la  fe  Y  ja 
+fender  la  doctrina  de  las  costumbres  y 
+
+
+amovcretur  quidquid  Ecclesiae  bono  qua- 
+Vls  ratione  posset  obstare,  Ínter  caetera 
+^acitum  est,  ut  ea  omnia,  quoe  ad  ec- 
+esiasticas  personas,  et  res  spectant  de 
+íaibus  nulla  habetur  in  Conventione  raen- 
+!°>  juxta  Canonicam,  et  vigentem  Eccle- 
+disciplinam  plañe  exigantur,  adminis- 
+^^ntur,  et  omnes  Leges,  Ordinationes, 
+acreta  qusecumque  eidem  Conventioni 
+c„,v1ersantia  penitus  extincta,  ac  de  medio 
+8üi)lata  esse  debeant. 
+
+
+uia  ^  autem  Venerabiles  Fratres  Hispa- 
+Cuiruna  Antistites  ampliori  fruerentur  fa¬ 
+lle  a¡f-n  conferendis  suarum  Dioecesium 
+d  J16  lc^s>  dum  Conventionem  á  recolen- 
+sor  1?Temorise  Benedicto  XIV.  Prmdeces- 
+a:  e  Postro  cum  felicis  recordationis  Fer- 
+diean- 0  Hispaniarum  Rege  Catholico 
+Se  yicessimo  Februarii  anno  millessimo 
+jnj  lngentessimo  quinquagessimo  tertio 
+in  am  c°nfirmavimus,  nonnulla  adjeci- 
+qu  s\clU9e  in  Ecclesiasticae  auctoritatis  at- 
+ln  eorumdem  proesertim  Antistitum 
+av0rem  cedunt. 
+
+sPir'|Um  Vero  expositum  fuerit, 
+
+utilitUalem  *H°rum  fitlelium  populorum 
+tuja  ateni>  necessitatemque  omnino  pos- 
+Pera^’  Ut  nova  *n  Hispaniarum  Regno 
+reQl^atur  Dioecesium  divisio,  iccirco  bañe 
+qUo  Su?  tempore  perficiendam.censuimus, 
+j°r  an.lmarum  saluti,  et  indigentiis  ma¬ 
+ní  modum  consulatur.  Hac  sane  de 
+
+
+SUsa 
+
+
+Bioec  n°VÍ}e  1Q  Blo  Regno  constituentur 
+eoiíii  S6S’  dura  aliquae  cum  aliis  erunt 
+pr¿Uagendm ,  quoe,  uti  confidimus,  in 
+tGrum  Um  stalum  aliquando  restituí  po¬ 
+jas  Cura  in  praecipuis  Nostris,  et  hu- 
+aUm^°St0^Cí:e  votis  si t  Dioecesium 
+cUrn  tUni  auSei'i,  et  amplifican.  Yerum 
+ad  i  n.0ndum  ea  omnia  parata  sint,  qua? 
+panj  'l.Usm°di  statum  Ecclesiarum  in  His- 
+Ri0ec  ^mutandum ,  atque  ad  singularum 
+ttetq  G?U,m  fines  juxta  initam  Conventio- 
+HaUs  8.atnendos  sunt  necessaria,  decerni- 
+Uec  pl-  Etérea  esse  innovandum,  do- 
+°nventio  ipsa  perfeetse  executioni 
+
+
+disciplina  eclesiástica,  removiendo  cuales¬ 
+quiera  dificultades  é  impedimentos;  y  que 
+se  preste  por  todos  la  consideración  y 
+honor  que  se  deben  á  la  autoridad  y  dig¬ 
+nidad  eclesiásticas.  Y  á  fin  de  impedir  mas 
+V  mas  que  nada  pueda  por  cualquier  mo¬ 
+tivo  oponerse  al  bien  de  la  Iglesia ,  se  ha 
+sancionado,  entre  otros  artículos,  que 
+todo  aquello  que  se  refiere  á  las  personas 
+v  cosas  eclesiásticas  de  que  no  se  hace 
+mención  en  el  Convenio  se  trate  y  ad¬ 
+ministre  en  un  todo  conforme  á  la  dis¬ 
+ciplina  canónica  y  vigente  de  la  Iglesia, 
+y  que  cualesquiera  leyes,  órdenes  y  de¬ 
+cretos  contrarios  á  este  Convenio  deben 
+quedar  enteramente  anulados  y  supri¬ 
+midos.  , 
+
+y  para  que  los  venerables  hermanos 
+los  Prelados  de  España  gocen  de  mas 
+ámplia  facultad  en  conferir  los  beneficios 
+de  sus  Diócesis,  al  propio  tiempo  que  he¬ 
+mos  confirmado  el  Convenio  concluido  e[ 
+dia  20  de  Febrero  de  1153  por  nuestro 
+predecesor  Benedicto  XIV,  de  buena  me¬ 
+moria,  con  Fernando  VI,  Rey  Católico 
+de  España,  de  feliz  recuerdo,  hemos  aña¬ 
+dido  algunas  cosas  favorables  á  la  auto 
+ridad  eclesiástica ,  y  especialmente  á  sus 
+Prelados. 
+
+Y  habiéndosenos  expuesto  que  la  uti¬ 
+lidad  v  las  necesidades  de  aquellos  heles 
+pueblos  exigen  que  se  haga  en  el  remo  de 
+España  una  nueva  divis.on  de  las  Diócesis 
+hemos  juzgado  verificarla  á  su  tiempo,  de 
+manera  que  se  atienda  mejor  á  la  salta¬ 
+ción  v  necesidades  de  las  almas.  Por  esta 
+
+misma  razón  se  establecen  en  aquel  remo 
+
+nuevas  Diócesis,  al  propio  tiempo >  que 
+se  reúnen  algunas  con  otras  que,  según 
+confiamos,  podrán  restituirse  algún  d  a  a 
+su  estado  primitivo,  siendo  e  *“0  Pi  m 
+riml  nuestro  Y  de  esta  Santa  Sede  q 
+sTaumente  /amplíe  el  nümero  de^ 
+Diócesis.  Pero  no  estando  P^rado 
+vía  todo  lo  que  se  necesita  para  seme 
+jante  cambio  del  estado  w 
+
+Iglesias  en  España,  y  para  detei minar  ios 
+iTmites  de  cada  Diócesis  según  el  Conve 
+n!o ajustado,  hemos  decidido  que  no  se 
+Saga  innovación  ninguna  hasta  que  el 
+mismo  reciba  su  ejecución  completa ,  y  se 
+
+
+36 
+
+
+uerit  mandata,  et  alise  Nost rae  de  hac 
+nova  Dicecesium  circumscriptione  Apos- 
+tolicse  Litterse  editse  fuerint.  Quapropter 
+loca  omnia,  quse  ex  Gonventione  a  Dioe- 
+cesibus,  ad  quas  in  praesentia  pertinent, 
+erunt  sejungenda,  seu  dismembranda,  et 
+cum  aliis  Dioecesibus  conjungenda,  ab 
+actualibus  eorum  Ordinariis,  ac  si  opor- 
+tuerit  a  Vicariis  ab  Apostólica  hac  Sede 
+electis  gubernabuntur ,  doñee  per  com¬ 
+memora  tas  Nostras  abas  Apostólicas  Lit— 
+teras  finibus  prsestitu tis  novi  pastores  il- 
+larum  regionum  regimen  susceperint. 
+
+Qnod  vero  attinet  ad  temporales  Ec- 
+clesiarum  Hispaniae  rationes,  quae  méri¬ 
+to  atque  optimo  jure  Nostras  curas,  ac 
+sollicitudines  sibi  summopere  vindica- 
+bant,  haud  omissimus  juxta  conditiones 
+a  Nobis  praescriptas,  et  superius  com- 
+memoratas  omnia  Nostra  in  id  studia  in¬ 
+tendere,  ac  summopere  curare,  ut  me- 
+liori  quo  fieri  posset  modo  Episcopi  potis- 
+simum,  Capitula,  Seminaria,  et  Parochi 
+congruos,  stabilesque  habeant  reditus 
+Ecclesiae  perpetuo  addictos,  et  ab  ea  li¬ 
+bere  administrandos.  Et  quoniam  ex  fide 
+dignis  testimoniis  accepimus,  aliqua  ex 
+bonis  nondum  divenditis  ita  in  deterius 
+esse  prolapsa,  et  administra tionis  incom- 
+modis  obnoxia,  ut  evidens  constet  Eccle¬ 
+siae  utilitas,  si  illorum  pretium  in  publici 
+aeris  alieni  reditus  nunquam  quovis  alio 
+titulo  transferendos  convertantur,  iccirco 
+propter  hanc  Ecclesiae  utilitatem  Nobis 
+expositam,  eidem  permutationi  indul- 
+gendum  esse  existimavimus,  ea  tamen 
+conditione  ut  liaec  permutado  nomine  Ec¬ 
+clesiae  fíat,  cui  propterea  bona  illa  nulla 
+interposita  mora  sunt  restituenda. 
+
+
+Ad  Carissimae  vero  in  Christo  Filiae 
+Nostrae  Hispaniarum  Reginae  Catholicae 
+postulationes  quibus  ipsa  enixe  efflagita- 
+vit,  ut  sui  Regni  tranquillitati  cooperan 
+velimus,  quae  non  parum  turbaretur,  si 
+ecclesiastica  bona  alienata  essent  repe- 
+tenda,  Nos  prae  oculis  habentes  utilita¬ 
+tem  ,  quae  in  Ecclesiae  libertatem  redundat 
+ex  articulis  eapropter  conventis,  ac  Prae- 
+
+
+expidan  otras  letras  apostólicas  nuestras 
+sobre  esta  nueva  circunscripción  de  la» 
+Diócesis.  Por  consiguiente  todos  los  luga' 
+res  que,  según  el  Convenio,  deben  sepa' 
+rarse  ó  desmembrarse  de  las  Diócesis  a 
+que  pertenecen  actualmente,  y  unirse  a 
+otras,  serán  gobernados  por  sus  actual^ 
+Ordinarios,  y  si  fuese  menester  por  Vica¬ 
+rios  que  elija  esta  Sede  apostólica,  hasta 
+que,  fijados  los  límites  por  las  menciona' 
+das  otras  letras  nuestras  apostólicas , se 
+encarguen  nuevos  Pastores  de  la  adimnlS' 
+tracion  de  aquellos  territorios. 
+
+Por  lo  que  respecta  á  los  intereses 
+temporales  de  las  Iglesias  de  España,  que’ 
+con  razón,  y  muy  justamente,  ocupaba11 
+en  gran  manera  nuestros  cuidados  y  so*1' 
+citud ,  no  hemos  omitido  el  emplear  todos 
+nuestros  esfuerzos  y  procurar  con  toa 
+empeño  que,  conforme  á  las  condicioné 
+que  habíamos  prescrito  y  que  dejamé 
+mencionadas  ya,  los  Obispos  singular 
+mente,  y  los  Cabildos,  Seminarios  y  P*r' 
+roeos  tengan  de  la  manera  mejor  que  sé 
+posible  rentas  convenientes  y  establéj 
+dedicadas  perpétuamente  á  la  Iglesia  J 
+administradas  libremente  por  ella.  Y  ba' 
+hiendo  sabido  por  testigos  fidedignos  t}u 
+algunos  de  los  bienes  que  todavía  no  s 
+han  vendido  están  tan  deteriorados  y 
+han  hecho  tan  gravosos  por  las  dificulta 
+desde  su  administración,  que  apareC^ 
+evidente  la  utilidad  de  la  Iglesia  de  c0^ 
+vertir  su  precio  en  rentas  del  crédito  pu 
+blico  no  transferibles  por  título  algunJ 
+hemos  creído  deber  consentir  este  cafl^ 
+bio,  atendiendo  á  lo  que  se  nos  ha  ey 
+puesto  sobre  esta  utilidad  de  la  IgleS1  ’ 
+con  la  condición,  sin  embargo,  de  4 
+se  haga  la  permuta  en  nombre  de  la  'v 
+sia,  a  la  cual  por  esta  razón  deben  <* 
+volverse  aquellos  bienes  sin  dilación 
+guna. 
+
+Y  en  virtud  de  los  ruegos  de  nlieL^ 
+muy  amada  en  Cristo  Hija,  la  Reina  ^ 
+tólica  de  España,  con  los  que  nos 
+suplicado  vivamente  que  tuviésem0  ^ 
+bien  cooperar  á  la  tranquilidad  de 
+reino,  gravemente  expuesta  si  se  qa'V 
+sen  recuperar  ahora  los  bienes  eC^esl á  0te 
+eos  ya  enagenados,  teniendo  Nos  preS,  ^ 
+la  utilidad  que  redunda  á  la  liberta 
+
+
+57 
+
+
+decessorum  Nostrorum  exempla  seclan- 
+es)  atqúe  confisi  hujusmodi  deplorandas 
+.  cclesise  bonorum  direptiones  nunquam 
+ln  postcrum  eventuras,  declaramus,  eos, 
+^u|  Ecclesiae  bona  alienata  acquisiverunt, 
+?.u  am  molestia m  habituros  ñeque  a  No- 
+Js,  ñeque  a  Romanis  Pontificibus  Succes- 
+°nbus  Nostris,  et  consequen ter  proprie- 
+as  eorumdera  bonorum,  reditus,  et  jura 
+mhserentia,  immutabilia  penes  ipsos 
+runt,  atque  ab  ipsis  causam  habentes. 
+Um  autem  id  declaramus,  cautum  est, 
+sedulo  adimpleantur  onera,  quae  di- 
+enditis  bonis  erant  adj uñeta. 
+
+
+^  ínter  esetera  cum  idem  Gubernium  á 
+J?  .s  postulaverit,  ut  in  exigendis,  ad- 
+^jjaistrandisque  Bullrn  Gruciatae  redilibus 
+^1(luam  immutationem  permitiere  velle- 
+Xi  s’  ejusmodi  petitioni  annuendum  du¬ 
+do  ,as'  yerumtamen  etiamsi  hi  reditus 
+s  mati  fuerint  ad  Ecclesiae  dotem  ali— 
+nib  GX  constituendam ,  tamen  om- 
+NoUs  notum  esse  volumus,  nulla  idcirco 
+okV  • et .  ^uccessores  Nostros  obligatione 
+tj0  rin8i  quoad  ejusdem  Bullae  proroga- 
+ecHen?:  3t(íue  ^  absque  ullo  constitutse 
+esiasticae  dotis  detrimento. 
+
+
+COniNunc  vero  cum  omnia,  quse  eadem 
+í,raf1*i?ntur  ^onventione  a  Venerabilibus 
+íí 3US.  Nostris  Sanctae  Romanae  Eccle- 
+ÉCc,Ur(linalibus  Congrega tionis  Negotiis 
+8ed mSlaf^cís  extra°rdinariis  prsepositm 
+inat  0  *uei3nt  discussa,  et  a  Nobis  ipsis 
+Ven  r°  ^xamine  perpensa,  de  eorumdem 
+‘lio  , ‘^um  Fratrum  Nostrorum  consi- 
+anouat(íue  sententia  Conventioni  eidem 
+^°str‘  Um  exisí¡^avimus.  Hisce  igitur 
+qujo  ls  Apostolicis  Litteris  nota  facimus 
+Do)  Urri(lue  pro  Catholicae  Religionis  bo- 
+discipp0  cultus,  et  ecclesiasticae 
+
+incremento  in  Hispaniarum 
+Veuti  SUnt  COnstit^-  Initae  autem  Con- 
+nis  tenor  est  qui  sequitur,  videlicet. 
+
+
+la  Iglesia  de  los  artículos  ajustados  en 
+interés  suyo,  y  siguiendo  los  ejemplos  de 
+nuestros  predecesores,  y  confiados  en  que 
+no  se  repetirán  nunca  en  adelante  tales 
+despojos  deplorables  de  las  propiedades 
+de  la  Iglesia ,  declaramos  que  los  que  han 
+adquirido  los  bienes  vendidos  de  la  mis¬ 
+ma  no  serán  molestados  en  ningún  modo 
+por  Nos  ni  por  los  romanos  Pontífices 
+sucesores  nuestros;  y  que  por  consiguiente 
+la  perpetuidad  de  los  mismos  bienes,  las 
+rentas  y  derechos  inherentes  á  ellos  per¬ 
+manecerán  inmutables  en  poder  de  los 
+mismos  y  en  el  de  sus  causa-habien¬ 
+tes.  Pero"  al  mismo  tiempo  que  asi  lo 
+declaramos,  hemos  cuidado  de  que  se 
+cumplan  con  exactitud  las  cargas  que  se 
+hallaban  anejas  á  las  propiedades  ven¬ 
+didas. 
+
+También  nos  había  pedido,  entre  otras 
+cosas,  aquel  Gobierno  que  permitiésemos 
+cierta  variación  en  la  manera  de  exigir 
+y  administrar  los  productos  de  Ja  Bula 
+de  la  Cruzada,  á  cuya  petición  hemos 
+estimado  oportuno  dar  nuestro  consenti¬ 
+miento.  Queremos  sin  embargo  que,  aun¬ 
+que  estos  productos  han  sido  destinados 
+para  formar  una  parte  de  la  dotación  de 
+la  Iglesia,  tengan  todos  entendido  que  ni 
+Nos  ni  nuestros  sucesores  quedamos  á 
+causa  de  ello  ligados  por  obligación  de 
+ninguna  especie  en  cuanto  á  la  proroga- 
+cion  de  la  misma  Bula  ,  sin  que  esto  re¬ 
+dunde  en  detrimento  alguno  de  la  dota¬ 
+ción  eclesiástica  establecida. 
+
+Por  último,  habiendo  sido  detenida¬ 
+mente  discutido  por  nuestros  venerables 
+hermanos  los  Cardenales  de  la  Santa  Igle¬ 
+sia  Romana  que  componen  la  Congrega¬ 
+ción  designada  para  los  negocios  eclesiás¬ 
+ticos  extraordinarios,  todo  cuanto  se  con¬ 
+tiene  en  este  Convenio,  y  habiéndolo  Nos 
+meditado  también  con  maduro  examen, 
+de  parecer  y  acuerdo  de  los  mismos  ve 
+nerables  hermanos  nuestros,  hemos  ve¬ 
+nido  en  prestarle  nuestro  asentimiento. 
+Por  lo  tanto  publicamos  por  estas  Letras 
+apostólicas  todo  lo  que  se  ha  establecido 
+nara  el  bien  de  Ja  Religión  católica,  y 
+para  el  incremento  del  culto  divino  y  de 
+la  disciplina  eclesiástica.  Y  el  tenor  del 
+Convenio  ajustado  es  como  sigue : 
+
+
+58 
+
+
+(Fiat  insertio.) 
+
+
+( Aquí  el  Concordato.) 
+
+
+Cum  igitur  hujusmodi  Conventiones, 
+Pacta,  et  Concordata  in  ómnibus,  et  sin- 
+gulis  punctis,  clausulis,  articulis,  et  con- 
+ditionibus  cum  a  Nobis,  tum  a  Carissima 
+in  Christo  Filia  Nostra  María  Elisabeth 
+Hispaniarum  Regina  Catholica  fuerint  ap- 
+probata,  confírmala,  et  ratifica ta,  et  cum 
+laudata  Carissima  in  Christo  Filia  Nostra 
+enixe  postulaverit,  ut  pro  firmiori  eorum 
+subsistentia  robur  Apostolice  firmitatis 
+adjiceremus,  ac  solemniorem  Auctorita- 
+tem,  et  Decretum  interponeremus,  Nos 
+plañe  in  Domino  confidentes  fore,  ut  pro 
+sua  misericordia  studia  hec  Nostra  in 
+componendis  ecclesiasticis  rebus  in  His¬ 
+paniarum  Regno  copiosis  divine  sue  gra- 
+tie  muneribus  prosequi  dignetur,  ex 
+certa  scientia,  et  matura  deliberatione 
+Nostra,  deque  Apostolice  poteslatis  ple- 
+nitudine  supradictas  Conventiones,  Capi¬ 
+tula,  Pacta,  Concordata,  et  Concessiones 
+tenore  presentium  approbamus,  ratifica- 
+mus,  et  acceptamus,  illisque  Apostolici 
+muniminis,  et  firmitatis  robur,  et  effica- 
+ciam  adjungimus,  omniaque  in  iis  con¬ 
+tenta,  et  promissa  sincere,  et  inviolabili- 
+ter  ex  Nostra ,  et  Sánete  Sedis  parte 
+adimpletum,  et  servatum  iri  tam  Nostro, 
+quam  Successorum  Nostrorum  nomine 
+promittimus,  ac  spondemus. 
+
+Majori  autem  qua  possumus  conten- 
+tione  omnes ,  et  singulos  Antistites  in  His- 
+pania  nunc  degentes,  et  a  Nobis  postmo- 
+(lum  instituendos,  eorumque  Successores 
+monemus,  ét  hortamur  in  Domino,  ut 
+premissa  omnia  ad  majorem  Dei  gloriam, 
+Ejusque  Sánete  Ecclesie  utilitatem,  et 
+animarum  salutem  a  Nobis  decreta  in 
+iis,  que  ad  ipsos  pertinent  sedulo,  dili- 
+genterque  servent.  Cum  autem  Pastoralis 
+ministerii  libertas,  ómnibus  amotis  im- 
+pedimentis,  ut  par  erat,  restituía  fuerit, 
+non  dubitamus,  quin  omnes  iidem  Antis¬ 
+tites  illustria  tot  sanctorum  Episcopo- 
+rum,  quibus  Hispania  máxime  inclaruit, 
+vestigia  sedantes ,  exempla  emulantes, 
+alacriori  usque  industria,  studio,  con- 
+tentione  omnes  eorum  cogitationes,  curas, 
+consilia,  conatus  conferant,  quod  et  ca- 
+
+
+Y  habiendo,  tanto  Nos  como  nuestra 
+
+muy  amada  en  Cristo  Hija  María  Isabel, 
+Reina  Católica  de  España,  aprobado,  con¬ 
+firmado  y  ratificado  estas  convenciones, 
+pactos  y  concordatos  en  todos  y  cada  uno 
+de  sus  puntos ,  cláusulas  ,  artículos  y 
+condiciones,  y  habiéndonos  rogado  con 
+instancia  aquella  muy  amada  en  Cristo 
+Hija  nuestra ,  que  para  su  mas  firme  sub¬ 
+sistencia  le  diésemos  la  fuerza  de  la  esta¬ 
+bilidad  apostólica ,  y  le  añadiésemos  Ia 
+autoridad  y  decreto  mas  solemnes,  Nos, 
+en  la  entera  confianza  de  que  Dios  por  su 
+grande  misericordia  se  dignará  derramar 
+los  copiosos  frutos  de  su  divina  gracia  so¬ 
+bre  estos  esfuerzos  nuestros  para  arreglar 
+los  negocios  eclesiásticos  en  el  reino  c*e 
+España,  de  ciencia  cierta,  con  madura 
+deliberación  y  con  la  plenitud  de  la  p°" 
+testad  apostólica,  por  el  tenor  de  las  pre' 
+sentes  aprobamos,  ratificamos  y  acepta¬ 
+mos  los  capítulos,  convenciones,  conce¬ 
+siones,  pactos  y  concordatos  mencionados, 
+les  damos  la  fuerza  y  eficacia  de  la  esta¬ 
+bilidad  y  firmeza  apostólica,  y  promete¬ 
+mos  y  aseguramos,  tanto  en  nuestro 
+nombre  como  en  el  de  nuestros  sucesores> 
+que  por  parte  de  Nos  y  de  la  Santa  Se<^ 
+se  cumplirá  y  observará  sincera  é  invio¬ 
+lablemente  todo  cuanto  en  ellos  se  con¬ 
+tiene  y  promete.  , 
+
+Y  amonestamos  y  exhortamos  en  e 
+Señor  con  las  instancias  mayores  posible5 
+á  todos  y  á  cada  uno  de  los  actuales  Pre~ 
+lados  de  España,  y  á  los  que  instituyere^ 
+mos  en  adelante,  igualmente  que  á  su 
+sucesores,  á  que  observen  con  asidme3 
+y  diligencia,  en  lo  que  á  ellos  résped  ’ 
+todo  lo  que  hemos  aquí  decretado  PaI^ 
+mayor  gloria  de  Dios,  utilidad  de 
+Santa  Iglesia  y  salvación  de  las  almas- 
+
+Y  habiéndose  restablecido ,  según  e 
+justo,  la  libertad  del  Ministerio  Past°r  ’ 
+alejando  todo  impedimento,  no  dudain^ 
+de  que  todos  aquellos  Prelados,  siguien^ 
+las  ilustres  huellas  é  imitando  los  ejemp 
+de  tantos  santos  Obispos  con  los  coa 
+tanto  se  ilustró  la  España,  emplearán  c 
+el  mas  activo  celo,  empeño  é  insisten 
+todos  sus  pensamientos  ,  cuidados,  c 
+
+
+39 
+
+
+folíese  doctrinae  puritas,  et  divini  cultus 
+?llor»  et  ecclesiasticae  disciplinse  splen- 
+0r>  et  Ecclesia?  legura  observan  tia,  et 
+emm  honestas,  et  christian®  pietatis, 
+v,í[tut*s  amor,  et  opera  in  Hispaniarum 
+elibus  quotidie  magis  refulgeant. 
+
+
+Decernentes  easdecn  presentes  Litte- 
+n-s  nullo  unquam  tempore  de  subreptio- 
+’.  et  °breptionis ,  aut  nullitatis  vitio, 
+mtentionis  Nostrae,  aut  alio  quocum- 
+¡j  ?’  quamvis  magno,  aut  inexcogitato 
+®ctu  notari,  aut  impugnan  posse,  sed 
+Per  firmas,  validas,  et  efficaces  exis- 
+~*'e’  et  suosque  plenarios,  et  inte- 
+
+labTe^eCtUSSOr^ri’  et  °fi^nereí  et  invio- 
+^  1  ñer  observan  debere,  quousque  con- 
+Se  10nes>  et  pacta  in  Tractatu  expressa 
+Sv  Ve?tur’  non  obstantibus  Apostolicis,  et 
+san  al^us’  Provincialibus ,  et  Univer- 
+tifl' t.Us  Conciliis ,  editis  generalibus  Cons- 
+tris  10n‘^us’  et  Ordinationibus,  ac  nos- 
+p r  ’  et.  Cancellariae  Apostolice  Regulis, 
+pec  ertlm  de  jure  quesito  non  tollendo, 
+Canil  T11  fiuarymcum(Iue  Ecclesiarum, 
+funrl  f  °rUm’  afi°rum(Iue  piorum  locorum 
+toii  atl0nibus,  etiam  confirmatione  Apos- 
+prj  ?  V<^  fiuav*s  firmitate  alia  roboratis, 
+Ano<!  tr1®  >  Indultis,  et  Litteris 
+
+COn  0  !C1S  contrarium  quomodolibet 
+terisessis’  confirmatis,  et  innovatis,  ce- 
+°mn¡ÍUe  contrariis  quibuscumque.  Quibus 
+expre  U?’  et  singulis ,  illorum  tenores  pro 
+fifis  arS1S  ^  verl)um  insertis  habentes, 
+pr^m,las  *n  suo  r°fi°re  permansuris,  ad 
+fiter  1SSOrum  efiectum  dumtaxat  ,  specia- 
+’  expresse  derogamus. 
+
+
+Litterf  er,Ca-quia  ^*ffi°fie  fi)ret  presentes 
+fac¡Pn  f  r  si.nSulai  ln  quibus  de  eis  fides 
+t°fic  ?  luerit,  loca  deferri ,  eadem  Apos- 
+UCt0iatate  decern^as,  et  man- 
+prGssi  ’  Ut  earum  transumplis,  etiam  im- 
+scr¡mi^anu.tamen  P°Mici  Notarii  sub- 
+c^iast;  Gt  alicujus  Persone  in  Ec- 
+plGln  1(Ja  Eignitate  constitute  munitis, 
+ac  ublque  fides  adhibeatur,  perinde 
+Vel  0sPraeseutes  Littere  forent  exhibí  te, 
+et  ina  ens0G1,  Et  insuper  irritum  quoque, 
+e  decernimus  si  secus  super  his  a 
+
+
+sejos  y  conatos  para  que  brillen  mas  cada 
+dia  entre  los  fieles  de  España  la  pureza 
+de  la  Religión  Católica  ,  la  pompa  del 
+culto  divino,  el  esplendor  de  la  disciplina 
+eclesiástica,  la  observancia  de  las  leyes 
+de  la  Iglesia ,  la  honestidad  de  las  cos¬ 
+tumbres,  y  el  amor  y  la  práctica  de  la 
+virtud  y  de  la  piedad  cristiana. 
+
+Decretando  que  las  presentes  Letras 
+no  puedan  ser  notadas  ó  impugnadas  en 
+tiempo  alguno  por  vicio  de  subrepción, 
+obrepción  ó  nulidad,  ó  por  defecto  de 
+intención  nuestra,  ni  por  otro  cualquiera, 
+por  grande  é  impensado  que  sea,  sino  que 
+sean  siempre  firmes,  válidas  y  eficaces, 
+y  surtan  y  obtengan  sus  mas  plenos  e 
+íntegros  efectos,  y  sean  observadas  in¬ 
+violablemente  mientras  se  guarden  las 
+condiciones  y  pactos  que  en  el  tratado  se 
+expresan.  No  obstando  las  constituciones 
+y  ordenaciones  apostólicas  dadas  en  ge¬ 
+neral  ni  en  los  Concilios  sinodales,  pro¬ 
+vinciales  y  universales ,  ni  las  Reglas 
+nuestras  y  de  la  Cancelaría  apostólica, 
+principalmente  de  jure  queesiio  non  tollendo , 
+ni  las  fundaciones  de  cualesquiera  Igle¬ 
+sias,  Cabildos  y  otros  lugares  pios,  aun¬ 
+que  estuviesen  corroboradas  con  confir¬ 
+mación  apostólica  ó  cualquiera  otra  fir¬ 
+meza,  ni  los  privilegios,  indultos  y  Letras 
+apostólicas  concedidas,  confirmadas  ó  in¬ 
+novadas  en  contrario,  de  cualquiera  modo 
+que  sea,  ni  por  cualesquiera  otras  cosas 
+que  sean  en  contrario.  Todas  y  cada  una 
+de  las  cuales  cosas,  teniendo  el  tenor  de 
+ellas  por  expresado  é  inserto  palabra  por 
+palabra,  quedando  por  lo  demas  en  su 
+fuerza ,  las  derogamos  especial  y  expre¬ 
+samente  solo  para  los  efectos  que  se  men¬ 
+
+
+cionan.  ,  7. 
+
+En  atención,  ademas,  á  que  sena  cli- 
+icil  llevar  las  presentes  Letras  á  todos  los 
+u-ares  donde  hayan  de  hacer  fe,  decre¬ 
+amos  y  mandamos,  en  virtud  de  la  mis- 
+na  autoridad  apostólica,  que  sus  trasun 
+os,  aunque  sean  impresos,  con  tai  sin 
+embargo  de  que  esten  firmados  por  mano 
+le  un  notario  público  y  provistos  del 
+ello  de  alguna  persona  constituida  en 
+lenidad  eclesiástica,  merezcan  entera  fe 
+)0r  (odas  partes,  de  la  misma  manera 
+(ue  si  fuesen  exhibidas  ó  manifestadas 
+
+
+quoquam  quavis  auctoritate,  scienter,  vel 
+igooranter  contigerit  attentari. 
+
+
+Nulli  ergo  omnino  hominum  liceat 
+hanc  paginam  Nostr®  coucessionis,  adpro- 
+bationis,  ratificationis,  acceptationis,  pro- 
+raissionis,  sponsionis,  monitionis,  horta- 
+tionis,  decreti,  derogationis,  statuti,  man- 
+dati ,  voluntatis  infringere,  vel  ei  ausu 
+temerario  contraire.  Si  quis  autem  lioc 
+attentare  prmsumpserit ,  indignationem 
+Omnipotentis  Dei,  ac  Beatorum  Petri,  et 
+Pauli  Apostolorum  ejus  se  noverit  incur- 
+surum. 
+
+Datam  Romee  apnd  Sanctum  Petrum 
+Anno  Incarnationis  Dominicee  millessimo 
+octingentessimo  quinquagessimo  primo, 
+Ñoñis  Septembris,  Pontificatus  Nostri 
+Anno  Sexto. 
+
+U.  P.  Card.  Pro  Datarius.=A.  Card. 
+Lambruschini.  =Yisa  de  Curia  D.  Bruti.= 
+Loco  >J<  Plumbi.=V.  Cugnonius. 
+
+
+las  presentes  Letras.  Y  á  mayor  abunda¬ 
+miento  declaramos  nulo  y  de  ningún  valor 
+todo  lo  que  de  diferente  manera  se  inten¬ 
+tase  por  alguno  con  cualquiera  autoridad, 
+sabiéndolo  ó  ignorándolo. 
+
+No  sea  por  consiguiente  lícito  á  nin¬ 
+guno  el  infringir  ú  oponerse  con  temera¬ 
+ria  audacia  á  este  escrito  de  nuestra  con¬ 
+cesión,  aprobación,  ratificación,  acepta¬ 
+ción  ,  promesa,  ofrecimiento,  exhortación, 
+amonestación,  decreto,  derogación,  esta¬ 
+tuto,  mandato  y  voluntad.  Y  si  algun® 
+presumiere  intentarlo,  sepa  que  incurrirá 
+en  la  indignación  de  Dios  Omnipotente 
+y  de  sus  Apóstoles  San  Pedro  y  SaD 
+Pablo.  .  n 
+
+Dado  en  Roma  en  San  Pedro  á  cinc 
+de  Setiembre  del  año  de  la  Encarnación 
+del  Señor  mil  ochocientos  cincuenta  y 
+uno,  y  sexto  de  nuestro  Pontificado.^ 
+U.  P.  Cardenal  pro-Datario.=A.  Carden** 
+Lambruschini.  *=  Visto  de  la  Curia,  "• 
+Bruti.= Lugar  del  Sello  de  plomo-53* 
+Y  Cugnoni. 
+
+
+Real  decreto  mandando  publicar  las  anteriores  Letras  Apostólicas. 
+
+
+Conformándome  con  lo  que  de  acuerdo  con  mi  Consejo  de  Ministros,  y  01í^ 
+el  Consejo  Real  en  pleno,  Me  ha  propuesto  el  Ministro  de  Gracia  y  Justicia,  veng 
+en  decretar  lo  siguiente:  ,,  ¡m0 
+
+Artículo  1?  Las  Letras  apostólicas  expedidas  en  cinco  de  Setiembre  nlu 
+sobre  el  Concordato  celebrado  con  la  Santa  Sede  en  diez  y  seis  de  Marzo  del  pj® 
+sente  año  se  publicarán  en  la  forma  ordinaria,  sin  perjuicio  de  las  regalías,  derecn 
+y  facultades  de  mi  Real  Corona.  . 
+
+Art.  2?  Un  ejemplar  impreso  de  las  mismas  Letras  apostólicas,  de  la  ley  J® 
+rente  á  dicho  Concordato  y  de  sus  plenipotencias  y  ratificaciones,  se  remitirá  c 
+Real  cédula  á  los  M.  RR.  Arzobispos,  RR.  Obispos,  Abades  y  territorios  exentos,  J 
+asimismo  á  las  Iglesias  metropolitanas,  catedrales  y  colegiales,  para  que  se  conse 
+ven  en  sus  respectivos  archivos,  como  se  practicó  con  el  Concordato  de  mil  se 
+cientos  cincuenta  y  tres  y  con  la  Constitución  apostólica  que  á  su  virtud  expm 
+la  Santidad  de  Benedicto  XIV.  .  ¡on 
+
+Art.  3?  El  Ministro  de  Gracia  y  Justicia  dispondrá  lo  necesario  para  la  ejecu 
+del  presente  decreto.  ^ 
+
+Dado  en  Palacio  á  diez  y  siete  de  Octubre  de  mil  ochocientos  cincuenta  y  un  ' 
+Está  rubricado  de  la  Real  mano.=El  Ministro  de  Gracia  y  Justicia,  Ventura  Gon 
+lez  Romero. 
+
+
+Real  decreto  estableciendo  el  Consejo  de  la  Cámara  eclesiástica. 
+
+
+señora: 
+
+
+que  en  jUstos  Predecesores  de  V.  M.,  deseosos  de  regularizar  convenientemente  la  intervención 
+aPostóli  3S  C°Sas  ec^esÍ3sticas  corresponde  á  la  Corona  por  razón  del  Patronato,  por  concesiones 
+tales  ne"35  ^  P°r  °^ros  Íust°s  títulos,  encargaron  la  dirección  de  tan  importantes  y  trascenden- 
+Cl'a^enr°C*0S  **  ^°S  ^uPreraos  Consejos  y  sus  respectivas  Cámaras  de  Castilla  é  Indias,  espe¬ 
+rarle^  6  ^  *a  pr*mera  de  estasj  concediéndoles  atribuciones  propias  en  muchos  casos,  y  me- 
+^bien  T01 asub*vas  en  í°s  demas.  Estos  respetables  y  elevados  Cuerpos,  que  á  la  vez  eran 
+de  Co  ri^Unf^es  de  justicia,  correspondieron  dignamente  á  su  alta  misión  y  á  la  confianza 
+sia  y  ej  ^?na  ’  ejerciendo  generalmente  una  saludable  influencia  en  las  relaciones  entre  la  Igle- 
+cUnspecc-  Sta^°’  Porque  supieron  conciliar  la^.firmeza  con  la  prudencia  y  el  deber  con  la  cir- 
+para  mam*1’  n°  períbendo  de  vista  el  espíritu  de  paz  y  de  conciliación,  siempre  indispensable 
+La  n  Gner  cons^aQtemeute  la  concordia  entre  ambas  Potestades. 
+
+Jüsticia  ef.ad  de  un  Cuerpo  elevado  auxiliar,  en  esta  parte,  del  Ministerio  de  Gracia  y 
+cidas  en  1  ASld°  reconocida  en  todas  las  épocas  en  que,  por  virtud  de  las  reformas  introdu- 
+C0Qlerido  a  Administrac¡on  pública,  han  dejado  de  existir  dichos  Consejos,  y  por  ellos  se  han 
+tÍVa  ó  iudCaSl  t0daS  SUS  atribuciones  á  los  Cuerpos  mas  elevados  de  la  gerarquía  adminístra¬ 
+oste  ]a  1Cla1’  ó  se  ban  creado  Comisiones  especiales  para  determinadas  materias.  En  el  día 
+Gob¡erno  ?n^ultiva  eclesiástica,  y  al  Consejo  Real  compete  en  la  via  consultiva  aconsejar  al 
+Portantes  ^  V‘  M'  en  determinaos  asuntos,  entre  los  cuales  no  se  cuentan  muchos  muy  im- 
+Para  las  J  trascendentales ,  como  por  ejemplo,  la  designación  de  sugetos  beneméritos  y  dignos 
+C°rrespond  Ti98  y  para  las  Piezas  eclesiásticas  de  toda  clase  y  gerarquía,  cuya  presentación 
+§ad°  (ig  ®  a.  a  Corona.  Por  otra  parte  el  Consejo  Real  es  demasiado  numeroso,  está  recar- 
+eclesi . i=5^).Clos  ?  y  su  índole  no  es  ciertamente  la  mas  propia  para  entender  en  ciertos  nego- 
+^tervencinn  j°f  ’  porclue  en  sentir  del  que  suscribe,  para  que  sea  provechosa  y  benéfica  la 
+?as  teñe,  dd  Gobierno  en  tales  materias,  es  indispensable  que  el  Cuerpo  que  conozca  de 
+pGra  acción  UOa  or£anizacion  especial  en  relación  con  su  objeto ,  y  que  por  lo  tanto  se  le  con 
+G0llSejoRonlPnOpÍa  Gn  Ciert0s  casos>  lo  cual  no  cuadra  bien  á  la  naturaleza  constituida  del 
+Riendo  ni  iir.  °.r  estas  eonsideraciones  y  otras  que  no  se  ocultan  á  la  alta  penetración  de  .  •> 
+
+Cl°s  ecles:  •  inistro  que  suscribe  qué  es  útil  y  aun  necesario  establecer  un  Consejo  de  ego 
+Rieron  l,Spl0S*  Cuerpo  debe  tener  una  organización  análoga,  en  lo  posible,  á  a  que 
+Esticos  v  Si  amaras  de  los  Consejos  de  Castilla  é  Indias,  y  componerse  de  funcionarios  ece 
+C,rCUastanc¡  1  °rden  administralivo  y  judicial  que  por  su  elevada  posición  y  recomendables 
+r  1:1  misrrín  nSea  Una  §arantía  indestructible  para  los  intereses  legítimos  de  toda  clase. 
+
+>S  con  i!  Guerp°  ha  de  ser  también  el  depositario  fiel  de  las  tradiciones,  anudando  Jas  ni i- 
+<  r<,U! la  Variacion  de  •<*  liempos,  las  exigencias  de  la  época  y  el  réglen tactual 
+htos  eonn„fl¡!  de  e3tílbleccr  sobre  la  sólida  base  del  mútuo  respeto  de  los  resP“  , 
+
+>pior?  d0  arabas  Potestades,  por  cuyo  medio,  y  robusteciendo  «nvémentementeel 
+
+.  r°  las  a.  atondad  y  el  sentimiento  católico  que  tanta  y  tan  saludab  e  1 
+SttlNos TUmbres  PÜblÍcaS  y  Privadas>  50  obtendrán  seguramente  grandes  é  tmporlanles 
+Para  Ia  Wesia  y  para  el  Estado. 
+
+
+APÉNDICE. 
+
+
+Aunque  la  Cámara  intervenga  en  los  negocios  eclesiásticos,  no  por  eso  se  privará  al  G 
+bierno  de  Y.  M.  de  la  facultad  de  oir  en  los  asuntos  graves  y  mas  trascendentales  al  J 
+Real,  siempre  que  lo  estime  conveniente,  así  como  en  los  tiempos  antiguos  se  oía  a  e 
+en  muchas  6  importantes  cuestiones,  ademas  de  que  se  le  reserva,  como  es  indispensable, 
+conocimiento  de  aquellas  controversias  que,  versando  sobre  derechos  individuales,  peí  en 
+por  su  propia  índole  á  lo  contencioso-administrativo  y  los  demas  que  por  la  ley  le  correspe > 
+
+La  Cámara  no  será  gravosa  al  Estado,  porque  los  Camaristas  no  han  de  disfrutar  ni 
+ni  gratificación,  debiendo  ser  enteramente  gratuitos  estos  cargos,  y  también  porque 
+necesidad  de  crear  Oficina  especial  para  el  despacho  de  los  negocios,  debiendo  estar  a 
+de  la  Secretaría  del  Ministerio  de  Gracia  y  Justicia,  con  gran  ventaja  del  servicio  pu  >  • 
+Tales  son,  Señora,  ademas  de  la  urgente  necesidad  de  que  todo  esté  dispuesto  y  PreP  0D 
+para  que  se  ejecute  sin  demora  en  su  dia  el  plan  general  del  arreglo  del  Clero,  las  razo 
+que  se  funda  el  proyecto  de  decreto  que  tengo  la  honra  de  someter  á  la  aprobación  e 
+de  conformidad  con  el  parecer  del  Consejo  de  Ministros.  unmero* 
+
+Madrid  2  de  Mayo  de  1 851.==  Señora. = A  L.  R.  P.  de  V.  M.=Ventura  González  Rom 
+
+
+RE  AL  DECRETO. 
+
+En  vista  de  las  razones  que  me  ha  expuesto  el  Ministro  de  Gracia  y  Justicia ,  de  confort*1 
+dad  con  el  parecer  del  Consejo  de  Ministros,  vengo  en  decretar:  .  .  A  cá" 
+
+Artículo  1.°  Se  establece  un  Consejo  de  Negocios  eclesiásticos  con  la  denominación  a 
+
+mara  eclesiástica.  m  ,  ,  _  .,  pi  muí 
+
+Art.  2.°  Compondrán  la  Cámara  el  muy  reverendo  Arzobispo  de  Toledo, Presidente, 
+reverendo  Patriarca  de  las  Indias,  ambos  natos;  un  eclesiástico  constituido  en  digni i 
+tenga  su  residencia  canónica  en  la  Córte,  sin  perjuicio  de  poder  aumentar  en  o  su 
+número  de  esta  clase;  dos  Ministros  del  Tribunal  Supremo  de  Justicia,  y  cuatro  a  o  .ja. 
+
+narios  efectivos  ó  cesantes,  nombrados  por  Mí  á  propuesta  del  Ministro  de  Gracia  Y  p; 
+Uno  de  estos  será  Fiscal,  teniendo  solo  voto  consultivo  en  los  negocios  en  que  diere  r 
+
+pero  será  igual  en  lo  demas  á  los  otros  individuos.  Todos  estos  cargos  serán  puramente 
+
+ríficos  y  gratuitos.  *  ioS  ne' 
+
+Art.  3.°  Los  Empleados  del  Ministerio  de  Gracia  y  Justicia  que  tengan  a  su  c  g  c0ir 
+
+gocios  eclesiásticos,  y  los  que  están  hoy  á  las  órdenes  y  bajo  la  dependencia  de  a  u  oC¡oí 
+
+sultiva  eclesiástica,  despacharán  también  los  de  la  Cámara.  El  Gefe  de  a  sección 
+
+eclesiásticos  será  Secretario.  ,  c„w;vameIlt9 
+
+Art.  4.°  Ordenará  la  Cámara  la  instrucción  de  los  expedientes,  y  resolverá  de  ^ 
+
+los  negocios  que  no  sean  de  gran  trascendencia,  limitándose  á  emitir  su  parecer  en  los  de 
+
+Art.  5.°  Prévia  instrucción  de  los  expedientes  oportunos,  y  tomando  siempre  in 
+los  respectivos  Diocesanos,  y  en  su  caso  de  otras  personas  de  reconocida  piedad  y  celo, 
+anualmente  estados  nominales  de  los  sugetos  que  por  sus  virtudes  evangélicas ,  mei  it 
+cunstancias  personales,  sean  idóneos  para  las  prelacias.  jas 
+
+Art.  6."  Clasificará  según  sus  circunstancias  y  merecimientos,  y  en  contormi  rVa<)* 
+
+cías  que  se  dictarán  para  la  mas  acertada  provisión ,  los  eclesiásticos  que  por  a  V1  „ne  5® 
+deben  indicar  anualmente  los  muy  reverendos  Arzobispos  y  reverendos  Obispos  pa  ^ 
+¡es  promueva  en  su  carrero.  Asimismo  calificará  también  las  circunstancias  y  clasl',c  Dda » 
+los  que  pretendan  prebendas  ó  beneficios  de  toda  clase ,  cuya  libre  presentación  P 
+
+la  Art.™!"  Será  oida  precisamente  la  Cámara  en  los  expedientes  de  provisión  ie 
+
+beneficios  curados  que  por  oposición  y  á  propuesta  de  los  Diocesanos  correspon  a  a  ^.]iareS 
+
+en  las  permutas  y  resignas;  en  los  planes  beneficíales,  y  sobre  expedición  de  cedul,  &c¡> 
+á  favo/de  los  nombrados  por  los  Prelados  ó  Cabildos,  sede  vacante,  ^ra  ro  g  s  de^J  y 
+tura  eclesiástica;  en  todos  los  conflictos  y  encuentros  entre  las  Autoridades  ecles 
+
+
+APÉNDICE.  d 
+
+órden  administrativo  civil,  y  en  general  sobre  todo  lo  que  pueda  afectar  las  buenas  relaciones 
+Y  concordia  entre  la  Iglesia  y  el  Estado.  ,  M 
+
+.  ArL  8-°  A  toda  propuesta  que  para  prebendas  y  otros  beneficios  inferiores  no  curados,  Me 
+ha§a  el  Ministro  de  Gracia  y  Justicia,  deberá  preceder  el  anuncio  de  la  vacante  por  espacio  de 
+Un  mes  al  menos  en  la  Gaceta  de  Madrid,  y  no  Me  propondrá  sugeto  alguno,  cualquiera  que 
+sea  el  beneficio  de  que  se  trate,  sin  que  la  Cámara  hubiere  calificado  previamente  sus  cir 
+instancias,  precedido  informe  y  testimoniales  del  Diocesano.  Para.la  presentación  e  as  pie 
+zas  eclesiásticas  que  Yo  deba  hacer,  en  el  primer  arreglo  general  pendiente,  se  ^blece 
+i  a  forma  debida  las  reglas  especiales  que  su  propia  índole  requiere,  ota  proMS 
+mará  en  la  Gaceta  de  Madrid,  con  una  ligera  reseña  de  la  carrera  de  presen  a< 
+
+Art.  9.»  ge  formarán  y  publicarán  sin  demora  las  instrucciones  convenien  e  -P® 
+mrno  de  la  Cámara ,  teniendo  presentes  las  antiguas  insertas  en  la  Novísima 
+
+
+lo 
+
+
+que  exige  el  estado  actual  de  las  cosas. 
+
+
+Art.  lo.  Sin  perjuicio  de  lo  dispuesto  en  los  artículos  anteriores,  se  011a  a  tocará 
+
+mmpre  que  por  la  gravedad  y  trascendencia  del  negocio  se  estime  conv®n^P  f*  \  ,  prac¡a 
+
+mismo  Consejo  Real  conocer  y  consultar  en  la  forma  ordinaria  por  e  íius  en 
+y  usticia  en  los  negocios  contencioso-administrativos,  y  otros  que  le  esten  a  ri  ui 
+^te  por  la  ley.  ...  fnn_ 
+
+^  Art.  li.  Luego  que  se  instale  la  Cámara  cesará  la  Junta  consultiva  eclesiástica,  > 
+
+Clones  desempeñará  aquella.  ,  .  lo  nron_ 
+
+^  Art.  12.  El  Ministro  de  Gracia  y  Justicia  dictará  las  órdenes  conducen  es  pa 
+y  expedita  ejecución  del  presente  decreto.  r.  .  . 
+
+c«  ^ado  en  Palacio  á  2  de  Mayo  de  18o1.=Rubricado  de  la  Real  mano.  11 
+
+Cla  y  Justicia,  Ventura  González  Romero. 
+
+
+REAL  DECRETO. 
+
+A  fin  de  que  se  instale  sin  demora  el  Consejo  de  Negocios  ecle^1S!‘g0jn^¡(jUOs  natos,  al 
+estedia  Vengo  en  nombrar  para  que  le  compongan,  ademas  ,  presidente  del 
+
+Sués  de  Miraflores ,  Senador  del  Reino,  que  ha  sido  Minero  de  WjJ  T  ^  Junla  con. 
+
+^sejo  de  Ministros;  á  D.  Luis  López  Ballesteros,  Senador  de  ei  ,  &  Senador  del 
+
+ü  bva  eclesiástica  y  Ministro  que  ha  sido  de  Hacienda;  á  D.  ose  Consejo  de  Indias 
+
+e‘no,  que  ha  sido  Ministro  de  Gracia  y  Justicia,  Gobernador  e  ®UP  rramolino ?  Ministro  que 
+j  e.Cretario  de  la  extinguida  Cámara  de  Castilla;  á  D.  Juan  ar  1  riríienes  cuyas  funcio- 
+a  sido  de  la  Gobernación  y  actual  Fiscal  del  Tribunal  especia  e  Aeustin  Silvela, 
+
+es  desempeñará  en  la  Cámara;  á  D.  Pedro  Jiménez  Navarro  y  •  1  Arcediano -de  Santafé 
+«'■Rstros  del  Tribunal  Supremo  de  Justicia;  y  á  D.  Julián  Mana  Pmera  Arcema 
+een  iglesia  metropolitana  de  Granada,  y  Juez  Auditor  de  la  Rota  de  la  Nunc, atura  I 
+^  esta  Corte.  üi  Ministro  de  Gra- 
+
+c¡  Dado  en  Palacio  á  2  de  Mayo  de  1851.= Rubricado  de  la  Real  mano.— 
+a  y  Justicia,  Ventura  González  Romero. 
+
+
+Real  decreto  sobre  calidades  para  obtener  piezas 
+
+
+eclesiásticas. 
+
+
+de  Gracia  y  Justicia, 
+
+Teniendo  en  consideración  las  razones  expuestas  por  el  ^  Doder  ajustarse  en  la  pro- 
+*Íe.rca  de  la  necesidad  de  fijar  reglas  y  bases  determinadas  conformidad  con  lo  expuest 
+
+
+a<Jerca  ( 
+
+
+i  expuesto 
+
+
+^l0n  de  las  mitras,  dignidades  y  prebendas  eclesiásticas,  y 
+°^re  la  materia  por  la  Cámara,  Vengo  en  decretarlo  siguien  ^an  ¿g  ser  presentados  para 
+rtículo  1.°  En  la  clasificación  y  propuesta  de  sugetos  q ^  Mánones,  y  en  los  párrafos 
+
+s  mitras ,  se  tendrá  muy  presente  lo  dispuesto  en  los  a-,  * 
+
+
+4 
+
+
+APÉNDICE. 
+
+
+12,  43  y  14  de  la  ley  42,  título  XVIII,  libro  4.®  de  la  Novísima  Recopilación,  cuya  inviolable 
+observancia  encargo  muy  particularmente  á  la  Cámara  y  al  Ministro  de  Gracia  y  Justicia  (4)- 
+
+Art.  2.®  Para  las  primeras  Sillas  de  las  iglesias  metropolitanas,  sufragáneas  y  colegiales  se 
+propondrán  precisamente  capitulares  de  la  misma  ó  superior  categoría ,  que  ademas  de  estar 
+adornados  de  las  circunstancias  que  se  expresan  en  la  regla  4?,  art.  48,  ley  42,  título  XVIH» 
+libro  4.®  de  la  Novísima  Recopilación,  ya  citada,  tengan  también  el  grado  de  Doctor  ó  Licen- 
+ciado  en  teología  ó  jurisprudencia ,  y  hayan  servido  cuatro  años  dignidad  ó  prebenda  de  oficio» 
+ú  ocho  canonicatos  de  gracia. 
+
+Art.  3.®  Para  el  arcedianato  titular  se  propondrá  el  Canónigo  de  gracia  mas  antiguo 
+cualquiera  de  las  iglesias  de  la  misma  ó  superior  clase ,  con  tal  que  tenga  grado  mayor  en 
+teología  ó  derecho  y  seis  años  de  residencia. 
+
+Art.  4.®  Igualmente  se  propondrán  para  la  dignidad  de  Maestrescuela ,  prebendados  de  oficio 
+de  las  respectivas  iglesias  que  hayan  servido  su  prebenda  por  espacio  de  cuatro  años  al  menos- 
+
+Art.  5.°  Para  las  demas  dignidades  de  las  iglesias  metropolitanas  serán  propuestos: 
+
+1. ®  Canónigos  de  las  mismas  dignidades  de  las  sufragáneas,  ó  Abades  de  las  colegiatas  que 
+hayan  servido  su  prebenda,  cuatro  años  los  Dignidades,  Abades  y  Canónigos  de  oficio,  y  se'9 
+los  de  gracia ,  ú  ocho  no  teniendo  grado  mayor. 
+
+2. ®  Canónigos  de  las  iglesias  sufragáneas,  que  teniendo  grado  mayor,  hayan  residido  su  pi’e' 
+benda  ocho  años,  ó  diez  á  falta  de  dicho  requisito. 
+
+3. ®  Párrocos  que  al  grado  mayor  añadan  doce  años  de  servicio  en  el  ministerio  parroquia 
+de  los  cuales  durante  dos  han  de  haber  regido  parroquias  de  término,  ó  cuatro  de  ascenso.  A 
+los  que  no  tengan  grado  mayor  se  exigirán  quince  años  de  párroco. 
+
+4. °  Los  Jueces  metropolitanos,  los  Provisores  y  Vicarios  generales  que  con  la  correspofl" 
+diente  Real  cédula  auxiliatoria  hayan  desempeñado  estos  cargos  y  sus  fiscalías  por  doce  anos- 
+
+5. ®  Los  Fiscales  de  los  mismos  tribunales  eclesiásticos  que  lo  hayan  sido  por  quince  años. 
+
+6. ®  y  último.  Los  Catedráticos  de  teología  y  jurisprudencia  en  las  Universidades  y  Semio3' 
+rios  centrales  por  doce  años. 
+
+Art.  6.®  Para  dichas  dignidades  de  las  iglesias  sufragáneas  deberán  proponerse  Canónig05 
+de  las  mismas  iglesias,  que  cuenten  una  cuarta  parte  menos  del  tiempo  de  residencia  exigid 
+en  los  párrafos  1.®  y  2.®  del  artículo  precedente:  los  sugetos  de  que  tratan  los  otros  párraí°s 
+del  mismo  artículo,  deduciéndose  en  su  respectivo  caso  una  cuarta  parte  del  tiempo  de  servid0 
+allí  indicado. 
+
+
+R)  Párrafo  12.  Para  los  Arzobispados,  Obispados  y  Prelacias  con  territorio  y  jurisdicción  cuasi-episcopai ,  se 
+propondrán  personas  que  pasen  de  cuarenta  años  de  edad,  graduadas  en  teología  ó  cánones  en  Universidades  apr°' 
+badas,  ó  que  hayan  obtenido  los  magisterios  de  su  órden,  si  fueren  Regulares,  y  reputadas  comunmente  por  ^ 
+ejemplar  virtud  entre  las  gentes  timoratas  y  entendidas,  prefiriendo  las  ejercitadas  en  la  cura  de  almas  y  en  la  Pre" 
+dicacion  y  confesonario  con  frecuencia  y  fruto  conocido:  los  canónigos  de  oficio  en  las  Iglesias  llamadas  de  térmi0° 
+que  también  se  hubieren  ejercitado  en  estos  ministerios,  y  los  empleados  en  los  Tribunales  superiores  Eclesiásti¬ 
+cos  ,  en  el  gobierno  y  jurisdicción  de  las  Diócesis,  ó  en  prelacias  regulares,  con  tal  de  que  conste  haberse  condu- 
+cido  en  estos  encargos  con  notoria  prudencia,  rectitud,  desinterés,  paz  y  mansedumbre,  y  sin  pleitos,  dispulaS 
+ó  competencias  acaloradas;  de  modo  que  no  han  de  bastar  las  noticias  é  informes  de  buenas  costumbres,  literatura 
+y  graduación  para  que  la  Cámara  me  consulte  los  sugetos,  si  no  tiene  la  posible  seguridad  deque  se  han  ejerc1' 
+tado  en  dichos  ministerios  y  de  que  han  adquirido  y  acreditado  en  ellos  el  conocimiento  y  la  compasión  de  *aS 
+miserias  humanas,  y  la  prudencia  necesaria  para  el  consuelo,  gobierno  y  dirección  de  los  súbditos. 
+
+13.  No  puedo  dejar  de  inculcar  mucho  á  la  Cámara  el  encargo  que  le  hago  sobre  estos  puntos,  para  que  l0^ 
+consultados  á  prelacias  sean  muy  experimentados  y  prudentes  y  muy  caritativos,  pacíficos  y  enemigos  de  disco1' 
+dias  y  disputas,  aunque  sean  so  color  de  derechos  fundados;  y  así  cuidarán  tanto  la  Cámara  como  la  Secretar'3 
+respectiva  de  anotar  y  especificar  en  las  consultas  lo  que  constare  sobre  los  años  de  ejercicios  en  la  cura  do 
+almas,  predicación  y  confesonario,  ó  de  Tribunales,  jurisdicción  y  gobierno  que  hubieren  tenido  las  personas  coU' 
+sultadas,  y  la  opinión  que  hayan  logrado  de  su  conducta,  desempeño  y  mansedumbre,  y  de  quién  son  los  inf°r' 
+mes;  bien  entendido  que  no  proveeré  Obispado  ni  Prelacia  en  quien  no  se  verifiquen  aquellas  experiencias.  auD 
+que  sea  de  muy  buena  fama  sin  ellas. 
+
+1 4.  La  Cámara  en  las  traslaciones  se  arreglará  á  lo  dispuesto  por  los  Sagrados  Cánones  y  á  los  repetidos 
+decretos. que  se  han  expedido  en  esta  materia,  no  consultándome  Obispos  para  Obispados  y  Arzobispados  sino 
+los  casos  de  necesidad  y  utilidad  evidente  de  las  iglesias,  especificando  las  causas  en  las  consultas,  de  modo  H" 
+se  eviten  promociones  á  mayor  Diócesi  solo  por  serlo,  ó  por  el  aumento  de  renta  ó  dignidad. 
+
+
+rán  !!  Para  *a  ProPuesta  de  los  Canonicatos  vacantes  en  iglesias  metropolitanas,  se  forma-* 
+4  oas  categorías  siguientes: 
+
+resi-(j  Pos  dignidades  de  iglesias  sufragáneas  que  cuenten  dos  terceras  partes  del  tiempo  de 
+toismas01,3]^6  P?lra  0380  SG  PrefiJa  en  el  Parrafo  del  art.  5.°,  y  los  Canónigos  de  las 
+tículn  S  ^  e.s*as  Sufragáneas  adornados  de  los  requisitos  indicados  en  el  párrafo  l.°  del  ar- 
+U1°  anterior 
+
+2 0  T 
+
+m¡sin0  ^  Pa0rrocos  en  quienes  concurran  las  cualidades  que  se  expresan  en  el  párrafo  3.' 
+
+3  o  ^  »  con  rel>aja  de  una  cuarta  parte  del  tiempo  de  servicio. 
+
+
+del 
+
+
+la  cuarta38  perSOnas  designadas  en  los  demas  párrafos  del  propio  artículo,  con- igual  rebaja  de 
+de  todasa]P3rte  tíemP0  de  ^rvicio  que  respectivamente  se  exige.  De  seis  Canongías  vacantes 
+Para  las  3S  |^es*as’  una  se  conferirá  á  cada  una  de  las  precedentes  categorías,  proponiéndose 
+requisit  r?Stantes»  indistintamente  de  entre  todas  ellas,  ó  á  sugetos  que  careciendo  de  dichos 
+servicios^  }?an  prestado  servicios  importantes  en  utilidad  de  la  iglesia  ó  del  Estado,  cuyos 
+Oyendo  al  jPeran  ser  clasificados  préviamente  tales  por  la  Cámara  en  expediente  particular, 
+Prefo^^  •  locesano  ó  diocesanos  á  quienes  corresponda ,  pero  en  todo  caso  se  dará  la  debida 
+
+Art  o19  Ó  l0S  Párr°C0S- 
+
+que  V3a  '  Las  reSlas  contenidas  en  el  artículo  anterior  se  aplicarán  igualmente  á  las  Canongías 
+^auóni»Ueni  Gn  *as  *8^esias  sufragáneas,  entendiéndose  la  parte  primera  del  párrafo  l.°  con  los 
+se^  6  y  la  segunda  con  los  de  gracia  de  las  colegiatas,  rebajándose  el  tiempo  de 
+lugap  de  1  residencia  a  los  sugetos  comprendidos  en  las  otras  categorías  una  tercera  parte,  en 
+tamb¡en  3  CUarta  °iue  adl  se  dÍa'  -Ademas  de  lo  dispuesto  en  el  párrafo  anterior,  concurrirán 
+
+i.»  p0püIa  ^as  Pr°puestas  que  no  esten  sujetas  á  determinada  categoría: 
+
+1>esiden  • S  tíeneí'lciad°s  ó  Capellanes  asistentes  de  las  iglesias  metropolitanas  con  seis  anos  de 
+
+
+uencia , 
+
+2  o  ; este  grado. 
+
+
+falta  de^ps/  Cuabdo  tengan  al  menos  el  grado  de  Bachiller  en  ciencias  eclesiásticas,  ú  ocho  á 
+
+
+Centrales°S  Peclores  Y  Catedráticos  de  teología  en  los  Seminarios  conciliares  ó  de  filosofía  de  los 
+^^pieda  ]  qUG  C°n  g-rad°  mayor  académico  en  dichas  ciencias  eclesiásticas  hayan  servido  en 
+t°do  nacd  ,por  esPacm  de  seis  años,  ó  de  ocho  en  defecto  de  dicho  grado,  debiendo  tener  en 
+3 >0  asQ  d  de  Bachiller. 
+
+COíl  tal  c°S  Parrocos  de  ascenso  que  cuenten  respectivamente  este  mismo  tiempo  de  servicio, 
+4.°  /Uepa!  menos  dos  de  ellos  lo  sean  en  parroquias  de  ascenso. 
+eá  el  8  fárr°cos  de  entrada  que  en  cada  caso  cuenten  una  mitad  mas  del  tiempo  prefijado 
+5  »  1  arrar°  precedente. 
+
+(,Ue  tonieS  aI1Umnos  Pensl°nistas  á  expensas  de  sus  propias  familias,  de  los  Seminarios  centrales, 
+bota ,  ent  n  e¡  §rado  mayor  en  ciencias  eclesiásticas  y  hayan  obtenido  constantemente  buena 
+Art.  90°  p^as>  tres  menos  de  sobresalientes. 
+
+<ÍUe  cóm  Para  las  propuestas  de  Canongías  de  gracia  de  las  colegiatas,  se  formarán  listas 
+d°se  ¿  angan  las  cinco  categorías  de  que  habla  el  párrafo  2.°  del  artículo  anterior,  reducién¬ 
+donos  113  de^  ^emP°  de  servicio ,  y  á  dos  las  notas  de  sobresaliente  que  se  exige  á  los 
+
+c°n  las  cPensl°nlstas  de  los  Seminarios  centrales,  y  comprendiéndose  en  la  primera  categoría, 
+beas?  y  ®lrcunstancias  allí  expresadas,  los  Beneficiados  ó  Capellanes  asistentes  de  las  sufragá- 
+Art.  Iq1  anse»unda  a  l°s  Catedráticos  de  filosofía  de  los  Seminarios  conciliares. 
+
+
+Prej 
+
+
+De 
+
+
+Adidos  DUe.ve  Canon8ías  vacantes  en  las  iglesias  colegiales  se  conferirá  una  á  los  com- 
+U  l°s  de  j  en  la  Primera  categoría,  otra  á  los  de  la  segunda,  otra  á  los  de  la  tercera  y  otra 
+f^ta  Par  C|arta  7  qUÍnta>  laS  cuales  Para  l°s  efectos  formarán  una  sola,  siendo  libre  la  pro- 
+5  excencina  3S  deraas  ^cantes  entre  los  comprendidos  en  todas  las  expresadas  categorías,  con 
+i  i  ^"tenida  en  el  último  párrafo  del  art.  7.° 
+
+P°,itanas  ’  Para  obtener  las  plazas  de  Beneficiado  ó  Capellán  asistente  de  las  iglesias  metro- 
+.  ÍIiKSe  ex’S‘ran  algunos  de  los  requisitos  siguientes: 
+
+,íist¡cas  P  S,do  asistente  en  iglesia  sufragánea  cuatro  años,  siendo  Bachiller  en  ciencias  ecle- 
+Ihi°  SGl^  3  ^a^la  de  esta  circunstancia. 
+
+3,0  Ilah61*  SJd°  Cura  propio  en  Gurat0  urbano  por  el  mismo  período  respectivamente. 
+
+er  desempeñado  en  propiedad  cátedra  de  filosofía  en  Seminario  conciliar  tres  años 
+
+
+APÉNDICE. 
+
+
+6 
+
+teniendo  grado  mayor,  ó  cinco  con  solo  el  de  Bachiller,  ó  bien  dos  ó  cuatro  respectivamente 
+si  la  cátedra  fuere  de  teología,  ó  haber  sido  alumno  pensionado  en  Seminario  central  ó  conciliar 
+á  sus  propias  expensas  y  recibido  grado  de  Bachilleren  ciencias  eclesiásticas,  obteniendo  buena 
+nota  en  todos  los  exámenes  públicos  anuales. 
+
+Art.  12.  Las  mismas  reglas  se  observarán  para  las  propuestas  de  vacantes  de  la  misma 
+clase  en  iglesia  sufragánea,  reduciendo  á  dos  tercios  el  tiempo  de  servicio,  y  comprendiéndose 
+ademas  á  los  Párrocos  de  iglesia  rural,  y  los  coadjutores  que  tengan  respectivamente  cuatro  o 
+seis  anos  de  servicio  efectivo. 
+
+Art.  1  3.  Una  plaza  de  nueve  vacantes  se-  dará  precisamente  á  cada  categoría ,  tanto  en  Ia 
+iglesias  metropolitanas,  como  en  las  sufragáneas,  debiendo  proponerse  indistintamente  para  las 
+piezas  restantes  sugetos  de  cualquiera  categoría  ,  ó  asistentes  de  las  colegiales  que  por  sus  cir¬ 
+cunstancias  sean  acreedores  á  recompensa. 
+
+Art.  14.  Los  que  sirvieren  Economato  por  cuatro  años  efectivos;  los  coadjutores  que  cuenten 
+respectivamente  tres  ó  cuatro  años  de  servicio,  y  los  alumnos  de  los  Seminarios  conciliares  que 
+tengan  grado  de  Bachiller  en  filosofía,  ó  hayan  sacado  constantemente  durante  su  carrera  buena 
+nota  en  los  exámenes  públicos  anuales,  podrán  ser  propuestos  para  Beneficiados  ó  Capellán 
+asistentes  de  las  iglesias  colegiales. 
+
+Art.  15.  En  igualdad  de  circunstancias  disfrutarán  preferencia: 
+
+1 .°  Los  que  tengan  grado  superior  académico ,  y  el  que  cuente  alguno  de  ellos ,  al  que 
+rezca  de  todos.  , 
+
+2?  Los  que  por  razón  de  salud  ú  otra  justa  causa  soliciten  traslación  á  pieza  de  igual  categor 
+3?  Los  que  en  su  respectiva  categoría  y  clase  cuenten  mas  tiempo  de  servicio. 
+
+4.°  Los  que  soliciten  pieza  de  inferior  categoría  á  la  que  obtengan.  . 
+
+Art.  16.  Para  los  efectos  del  presente  decreto  los  Capellanes  castrenses  que  hayan  obtem 
+sus  cargos  en  concurso,  tendrán  la  consideración  de  Curas  propios,  y  únicamente  el  conccp 
+de  Ecónomos  los  que  carezcan  de  aquella  circunstancia.  f 
+
+Art.  17.  A  fin  de  poder  llevar  á  cabo  lo  mas  pronto  posible  el  Concordato  sin  perjud» 
+derechos  adquiridos ,  y  conciliando  también  en  lo  posible  los  intereses  individuales  con  l°s  ^ 
+Estado  en  su  caso,  según  su  espíritu  y  tendencia,  se  observarán  las  siguientes  disposicm 
+transitorias  para  el  solo  efecto  de  que  sirvan  de  regla  en  las  propuestas:  gU 
+
+1  ?  Se  considerará  grado  mayor  académico  el  título  de  lector  que  hubieren  obtenido  en 
+orden  los  exclaustrados  y  secularizados.  •„ 
+
+2?  La  enseñanza  dada  por  estos  en  el  concepto  expresado  se  reputará  como  tenida  en  se 
+nario  conciliar,  y  asimismo  se  contarán  á  los  exclaustrados  y  secularizados  como  tiempo  de  5  ^ 
+vicio  efectivo  en  el  ministerio  parroquial  los  años  que  hubieren  servido  en  su  dia  los  cu 
+de  su  respectiva  órden. 
+
+3*  Los  exclaustrados  y  secularizados  que  habiendo  recibido  grado  mayor  en  Universi  1 
+del  reino  hayan  desempeñado  en  los  mismos  establecimientos  cátedras  pertenecientes  á  su  orí 
+serán  tenidos  como  Catedráticos  propietarios  de  Universidad.  ^ 
+
+4?  El  tiempo  que  los  mismos  sugetos  hayan  servido  parroquias  en  Economato,  por  no  , 
+debidamente  autorizados  para  obtener  Curatos  prévio  concurso  de  oposición ,  se  consiu 
+servido  en  concepto  de  Cura  propio.  .  t0$ 
+
+5?  A  los  lectores  de  filosofía  que  hayan  desempeñado  cátedras  de  esta  facultad  en  Ins 1 
+de  segunda  enseñanza  del  Reino,  se  les  abonará  para  su  clasificación  el  tiempo  que  las 
+ren  desempeñado.  ^  ¿e 
+
+
+6?  Los  Prelados,  Vicarios  generales  ó  provinciales  y  los  Abades  mitrados  con  — 
+lector  en  teología,  se  considerarán  en  la  categoría  de  Dignidades  de  iglesia  metropolitana»  y 
+diendo  ser  propuestos  por  lo  tanto  para  prebendas  de  esta  clase  ó  de  las  inferiores ,  e% 
+las  primeras  sillas ,  según  sus  cualidades  y  merecimientos  personales.  ^  ó 
+
+7*  Los  Prelados  locales  con  el  mismo  título  de  Lector  que  después  de  la  exclaustra  ^ 
+secularización  hayan  servido  en  Economato  seis  años  parroquias  de  cualquiera  clase,  ^  ^ 
+nórmente  en  Curatos  de  su  órden,  se  considerarán  comprendidos  en  la  cuarta  catego 
+artículo  10. 
+
+
+Los  Abades  mitrados  de  las  colegiatas  que  no  tienen  carácter  episcopal,  los  Presidentes 
+Y  dignidades  de  las  mismas  iglesias,  los  Vicarios  y  cualesquiera  otros  que  ejerzan  jurisdicción 
+Ver^  Mllius  y  los  Capellanes  mayores  de  las  capillas  Reales,  tendrán  la  categoría  de  la  prebenda 
+a  ^e  en  el  Concordato  se  asigna  una  cantidad  igual,  cuando  menos,  á  la  que  correspondió  á 
+Sus  ^oficios  en  el  quinquenio  de  1829  á  1833. 
+
+9-  Los  Racioneros  de  las  iglesias  metropolitanas  que  en  el  indicado  quinquenio  disfrutaron 
+una  renta  igual  al  menos  á  la  que  se  señala  por  el  Concordato  á  los  Canónigos  de  las  mismas 
+pesias,  ó  que  ó  pesar  de  no  haber  gozado  aquella  renta  hayan  servido  por  mas  de  diez  y  seis 
+unos  en  prebendas  y  curatos,  tendrán  opcion  á  Canongías  de  iglesias  metropolitanas. 
+
+Los  mismos  prebendados  que  no  tengan  los  expresados  requisitos,  los  me  ío  racioneros 
+e  las  propias  iglesias  metropolitanas;  los  racioneros  y  medio-racioneros  de  las  su  ragáneas,  os 
+unónigos  de  colegiatas  y  Capellanes  de  Reales  capillas  en  quienes  concurra  re  ativamente  a 
+Suua  de  las  dos  circunstancias  que  se  expresan  en  el  artículo  anterior,  y  los  Digm  a  es  e 
+Regíalas  que  esten  comprendidos  en  el  artículo  8.°,  tendrán  opcion  á  Canonicato  eigesia 
+u  ragánea ;  pero  solo  á  plaza  de  asistente  de  metropolitana  ó  Canongía  de  colegiala  aque  os  en 
+quines  no  concurra  ninguna  de  dichas  dos  circunstancias,  y  los  racioneros  y  me  io-racioneros 
+G  as  mismas  iglesias  colegiales.  .  , 
+
+•  Los  Beneficiados  ó  Capellanes  de  las  iglesias  metropolitanas,  catedrales  y  coie-,iaes  se 
+^^P^uderán  entre  los  asistentes  de  la  respectiva  iglesia ,  cualquiera  que  hubiere  si  o  a  ren  a 
+6*ch°  quinquenio  y  el  tiempo  de  servicio  del  interesado. 
+
+Los  poseedores  de  beneficios  fundados  en  las  iglesias  parroquiales  que  real  y  electiva- 
+^*an  ^en^°  aneja  la  cura  de  almas ,  se  considerarán  como  Curas  propios  de  a  categoría 
+erior  inmediata  á  la  del  curato.  Los  que  no  esten  comprendidos  en  la  disposición  anterior  y 
+°S  P°Seedores  de  Capellanías  colativas,  serán  considerados  solamente  como  coadjutores,  nos  \ 
+sef.0S-  ^eran  atendidos  en  la  provisión  de  asistentes  de  iglesia  sufragánea  ó  colegiata,  se0un  sus 
+^vicios  y  circunstancias. 
+
+sil  i  rt,‘  A  fin  de  no  perjudicar  derechos  adquiridos,  respetando  ademas  en  cuan  °  saa  P° 
+e  basta  las  esperanzas  legítimas,  según  el  espíritu  del  Concordato,  se  propon  ra  e 
+i  ente  mientras  los  haya  idóneos  para  las  prebendas  y  beneficios  de  la  respec  iva  c  a 
+s.GSlas  metropolitanas ,  sufragáneas  y  colegiales,  los  actuales  poseedores  e  as  Jg 
+tío  S?Pliman  Y  los  demas  sugetos  comprendidos  en  las  reglas  transitorias  •  y  slSuie 
+u  0  17;  pero  colocados  estos,  las  piezas  que  en  cada  clase  resulten  todavía  vac  j 
+
+con  entera  sujecion  ¿  las  disposiciones  y  opcion  que  por  este  decre  o  s  ect0 
+
+de  lGrSaS  c*ases  Y  carreras ,  dando  entre  todas  ellas  la  debida  preferencia  a  os 
+
+as  piezas  que  no  correspondan  á  categoría  determinada.  m,. 
+
+tp  rt:  ^9-  Se  dirigirá  á  los  muy  reverendos  Arzobispos  y  reverendos  1SP0S  J  ,  en 
+1  Milanos,  sufragáneos  y  colegiales  cédula  de  ruego  y  encargo,  excitán  o  es  i  ¡s¡_ 
+
+tos  pr°v*si°nes  que  les  correspondan  elijan  sugetos  adornados  de  las  circuns  ancí  - 
+que  por  este  decreto  se  exigen,  y  observen  lo  dispuesto  en  el  artícu  o  an  n  ' 
+
+Sp  rt‘  Con  el  propio  objeto  se  excitará  también  á  los  patronos  de  las  ig  esia 
+
+Ien  ^  virtud  de  lo  dispuesto  en  el  párrafo  3.°  del  artículo  21  del  Concoi t  a  °-  ,  < 
+
+cia  Dad°  en  Palacio  á  25  de  Julio  de  1851.= Rubricado  de  la  Real  mano.*=EI  m 
+y  Justicia,  Ventura  González  Romero. 
+
+
+?  Gra- 
+
+
+' 
+
+
+■ 
+
+l>!  ;  i  '  ’  '  " 
+
+
+'  >  l.oi  3#  afc**  i .  \<r) 
+
+•) . ¿:r  ftcriQílOí ’jj  ni'  -  r  üb  « .■•.»  OÍ*  .  ruij  -:ifu  finin  '.;«//•  . 
+
+
+un.  ■  nh.l  •  M-Jíoq-  >  ó  ?.ob6t‘«;-inofl  ¿o-'*/  ,  ^ 
+
+íwqü í»  íiftiiacsi  üí-9  ó 
+
+'•>;  wim  >  ff  ■  '■*'!'  . 
+
+•  >  .¿t;:  lnk  :"  ..  i 
+
+
+' 
+
+
+■  .  • 
+
+

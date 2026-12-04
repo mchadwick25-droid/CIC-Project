@@ -1,0 +1,15 @@
+source_file: balmes_el-protestantismo-comparado-con-el-catolicismo-t1-spa_barcelona1842.txt
+assignments:
+- row_id: balmes_el-protestantismo-comparado-con-el-catolicismo-t1-spa_barcelona1842--el-protestantismo-comparado-con-el-catolicismo-tomo-i
+  work: El protestantismo comparado con el catolicismo, tomo I (Barcelona, 1842, the record's year)
+  author: balmes
+  locus: 'tomo I: from the author''s prologue (file line 68, host line 103) to ''Fin del tomo primero''
+    (file line 14006, host line 14041); the index follows at file line 14058'
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: Balmes's comparison of Protestantism and Catholicism and their effects on European civilisation,
+    in the Barcelona printing of the record, by a Spanish Catholic writer of the 1840s; the OCR is poor
+    and quotes need the page image. Held ahead of S-99 (Catholic Spain and Portugal at home).
+  language: spa
