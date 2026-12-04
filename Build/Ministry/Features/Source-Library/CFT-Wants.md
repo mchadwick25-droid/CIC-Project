@@ -29,6 +29,7 @@ One line per batch that vendored texts. Each batch's own section below holds its
 | 2026-11-15 | Era 8, batch 2 (British Isles and Methodists, North America, Catholic Europe) | 37 | #1698 | 298 |
 | 2026-11-16 | Era 9, the located volumes | 27 | #1699 | 299 |
 | 2026-11-16 | Era 10, batch 2b, the periodicals | 45 | #1704 | 300 |
+| 2026-12-04 | Eras 7 to 9 sweep, batch 1 (the Separatists and early New England) | 49 | batch 1 pull request | 497 |
 | | **Total** | **542** | | |
 
 ## Batch 1 — the later-worlds people gate (Open-Gaps 164, 2026-11-10)
@@ -1662,6 +1663,70 @@ scan's page image. Rows in the tables above are not rewritten.
 | Jerome's Latin Rule of Pachomius, Migne PL 23 | filled in part: part I only (the Rule and Jerome's preface); part II of the same scan prints no year and is cut off | `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` (1883) | 356,867 | lat | desert-monasticism, tradition (the Rule) and context (Jerome's preface) |
 | Legge, The Nestorian Monument of Hsî-an Fû (Alopen) | filled; the English is good, the Chinese characters are not in the OCR | `legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt` (1888) | 21,946 | eng | the-church-of-the-east-on-the-silk-road, tradition (the stele in Legge's English) and context (his lecture) |
 | Ladeuze, Étude sur le cénobitisme pakhomien (optional) | filled; a Google scan, the Google notice removed at intake | `ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt` (1898) | 167,199 | fra | desert-monasticism, context |
+
+## Eras 7 to 9 sweep, batch 1 (2026-12-04): the Separatists and early New England
+
+Forty-nine files, 7,213,951 words, for candidates S-01 (the English Separatists and the Pilgrims) and S-09 (the Congregational churches of New England after 1650) and the era 7 North America stories and people of the sweep's merged record. Mark's charter: "load sorces into the library, we are completing for both church in conversation and church family tree build the library entries like the current library is populated." The record of the search, the hosts reached and what the two Opus reviews found is in `Build/Ministry/Operations/Audits/2026-12-04_library-eras7-9-batch1/Search_Log.md`. Every file has a printed or recorded date of 1922 or earlier; no file carries later material, so nothing was stripped except the Google preambles named below. None of these candidates is on the tree yet: where an entry covers the date of writing the staging row is `needs-ruling`; where none does, the text is held with no shelf.
+
+**Mark's rules for this batch, as carried out.** An open source in any language is a primary source: the Dutch, Latin, French, Spanish, Timucua, Huron and Massachusett texts below are held beside any English. A work dated before 1930 comes in on its date; the date is read from the title page or, where the scan has no legible title leaf, taken from the host record and said so in the header.
+
+### S-01: the Separatist line (shelf: `puritanism` for the English writings, `dutch-further-reformation-and-refuge-culture` for the Dutch side; all `needs-ruling`)
+
+| want | state | file(s) | language | note |
+|---|---|---|---|---|
+| Bradford, History of Plymouth Plantation, vols. 1 and 2 | filled (Ford's edition, 1912) | `bradford-william_history-of-plymouth-plantation-v1_ford1912.txt`; `-v2_ford1912.txt` | eng | Vol. 1 to 1626 with the Mayflower Compact; vol. 2 1627-1646 with the passenger list. Primary |
+| Robinson, Works, vols. 1-3 | filled (Ashton, 1851) | `robinson-john_works-v1_ashton1851.txt` to `-v3` | eng | Vol. 1 holds the Defence of the Synod of Dort, vol. 2 the Justification of Separation, vol. 3 the Apology. Primary |
+| Winslow, Hypocrisie Unmasked | filled (reprint of 1646, 1916) | `winslow-edward_hypocrisie-unmasked_chapin1916.txt` | eng | Long-s OCR, second witness |
+| Browne, Treatise of Reformation without Tarying for Anie | filled (Crippen's edition, 1903; Google preamble removed, 55 lines) | `browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903.txt` | eng | Not a facsimile of the 1582 print |
+| Barrow, Ainsworth, Johnson in the original prints | filled | `barrow-henry_discoverie-of-the-false-church_1590.txt`; `ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle.txt`; `johnson-francis_christian-plea-three-treatises_1617.txt` | eng | Early English Books scans. Barrow's and Johnson's title pages are unreadable (year from the host record); Ainsworth's confession has Broughton's Epistle bound in. Second witnesses |
+| Burrage, The Early English Dissenters, vols. 1-2 | filled (1912) | `burrage_early-english-dissenters-v1_1912.txt`; `-v2_1912.txt` | eng | Vol. 2 prints Barrowist, Jacob, Smyth and Helwys documents, some Latin and Dutch |
+| Dexter, The England and Holland of the Pilgrims | filled (1905) | `dexter_england-and-holland-of-the-pilgrims_1905.txt` | eng | Prints the Leyden request and reply of 1609, the Walaeus certificate, the Kist footnote |
+| Sumner, Young, Cheever (Mourt's Relation), Morton | filled | `sumner_memoirs-of-the-pilgrims-at-leyden_1845.txt` (Google preamble removed, 47 lines); `young-alexander_chronicles-of-the-pilgrim-fathers-1602-1625_1841.txt`; `cheever_journal-of-the-pilgrims-at-plymouth-mourts-relation_2nd-ed1849.txt`; `morton_new-englands-memoriall_club-of-odd-volumes1903.txt` | eng | Morton is a facsimile of 1669 in poor OCR |
+| **Dutch: Orlers, Beschrijvinge der stad Leyden (1614)** | filled | `orlers_beschrijvinge-der-stad-leyden-nld_1614.txt` | nld | The Gothic body is unreadable in the OCR; no passage on an English congregation is found in the roman passages. Second witness; the page image or a clean scan is needed |
+| **Dutch: Hoop Scheffer, De Brownisten te Amsterdam (1881)** | filled | `hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt` | nld | Dutch article with Amsterdam documents (marriages of English people 1567-1617, Smyth's and Helwys's confessions in Latin). OCR good |
+| Hoop Scheffer, History of the Free Churchmen (English, 1922) | filled | `hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt` | eng | The English cross-check beside the Dutch |
+| **Dutch and English: Eekhof, Three Unknown Documents (1920)** | filled | `eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920.txt` | eng-nld | Dutch notarial acts naming Robinson (1621, 1643) and Bradford (1620), with English |
+| **Dutch and English: Harris and Jones, The Pilgrim Press (1922)** | filled | `harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt` | eng | Leyden record entries, most in Dutch with English |
+| Leiden exhibition catalogue (1888) | filled, in the scan that holds it: the Year Book of the Holland Society of New-York, whole | `holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889.txt` | eng-nld | Catalogue at host lines 6202-7433, Dutch with English, descriptions only |
+| **Latin: Hoornbeeck, Summa controversiarum religionis** | filled (no title leaf in the scan; Google preamble removed, 46 lines) | `hoornbeeck_summa-controversiarum-religionis-lat_1658.txt` | lat | Book X on the Brownists, with the Robinson sentences; the year 1658 is the host record's. OCR poor, second witness |
+
+### S-09: New England after 1650
+
+| want | state | file(s) | note |
+|---|---|---|---|
+| Mather, Magnalia Christi Americana | filled, vols. 1 (Books I-III) and 2 (Books IV-VII, with the Cambridge Platform) | `mather-cotton_magnalia-christi-americana-v1_1855.txt`; `-v2_1853.txt` | Year of vol. 1 differs inside the scan (1855 on the title leaf, 1853 on the Book II and III leaves). Shelved `puritanism`, context |
+| Sewall's Diary | filled, vol. 1 only (1673-1699) | `sewall-samuel_diary-v1-1674-1700_mhs1878.txt` | No entry covers New England 1673-1699: no shelf |
+| The 1662 Propositions, the Boston Confession, the Saybrook Platform | filled, in Walker's compilation | `walker-williston_creeds-and-platforms-of-congregationalism_1893.txt` | The later chapters wait for S-09 |
+| Not found for S-09 | Increase Mather, Stiles, Dwight, the disestablishment acts: not searched in this batch; the second batch of the North America ground should take them | | |
+
+### The era 7 North America stories and people
+
+| want | state | file(s) | language | shelf |
+|---|---|---|---|---|
+| S-34, Anne Hutchinson | filled | `adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894.txt` | eng | `puritanism`, needs-ruling. Examination and trial; the Short Story of 1644 |
+| S-39 and S-49, Michaelius, Megapolensis, Jogues | filled | `jameson_narratives-of-new-netherland-1609-1664_1909.txt`; Dutch beside it: `eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt` | eng; nld | Dutch Reformed entry and the Jesuits, needs-ruling. Eekhof quotes Michaelius in Dutch excerpt; the whole letter is in his appendices, not in this scan |
+| S-47, Virginia | filled | `whitaker-alexander_good-newes-from-virginia_1613.txt` (OCR poor); `hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615.txt`; `hening_statutes-at-large-of-virginia-v1_1809.txt` | eng | no shelf. Hening's volume 1 prints the acts from 1623-24; the act of 1619 is only described. The act of 1667 (S-54) is volume 2, left to batch 2 |
+| S-61, Roger Williams | filled | `williams-roger_bloudy-tenent-of-persecution_underhill1848.txt` | eng | `puritanism`, needs-ruling |
+| S-64, John Eliot | filled | `day-breaking-of-the-gospel-with-the-indians-in-new-england_1647.txt`; `eliot-mayhew_tears-of-repentance_1653.txt`; **Massachusett:** `eliot-john_mamusse-wunneetupanatamwe-up-biblum-god-wam_1663.txt`; `eliot-john_indian-grammar-begun_1666.txt` | eng; wam; eng-wam | `puritanism`, needs-ruling. The Bible holds the Old Testament, Psalms and a catechism, no New Testament; its OCR is too noisy to quote |
+| S-62, Marie de l'Incarnation | filled, a second witness | `marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt` | fra | `new-france-mission-born-christianity`. The first printing, beside the damaged Richaudeau volumes |
+| S-83, Maryland | filled | `white-andrew_relatio-itineris-in-marylandiam-lat_dalrymple1874.txt` | lat (English beside) | `the-society-of-jesus`, needs-ruling |
+| S-87, Florida and New Mexico | filled | `benavides_memorial-que-fray-juan-de-santander-spa_1630.txt` (Spanish original); `benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt` (English); `pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt` (Spanish and Timucua) | spa; eng; spa-tjm | `new-spain-and-andes-mission-born-christianity`, needs-ruling. The Timucua is unreadable in the OCR |
+| New France, French and Huron originals | filled | `sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt`; `sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632.txt`; `sagard-theodat_histoire-du-canada-fra_sonnius1636.txt`; `lescarbot_histoire-de-la-nouvelle-france-fra_millot1611.txt`; `champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt` | fra; fra-wdt | `new-france-mission-born-christianity`. The 1865 reprint scan has no reprint title leaf (date from the host record); the 1632 Huron wordlists are poor OCR |
+
+### Searched and not found, located and not taken
+
+- **Not found:** Kist's article of 1848; Dutch consistory or classis records of the English church; the whole of Michaelius's letter in Dutch; Megapolensis's Dutch tract; Strachey's Lawes Divine, Morall and Martiall; Marie de l'Incarnation in the Jamet edition; a Plymouth-side record of the Jesuit's visit of December 1650 (Plymouth Colony Records vols. 1-2 hold none; vol. 3 not read); any Wampanoag-side voice beyond Eliot's mission texts.
+- **Located, not taken:** the 1641 Orlers; Broes (1825); Kingsbury's Records of the Virginia Company; Greenwood's Answer (1590); Gookin; the Latin and German Benavides; Bayly and Shepard in Massachusett (for batch 2's Native communities). Where each was looked for is in the search log.
+- **Hosts for a person with a browser:** Delpher, Leiden University Digital Collections, MDZ and e-rara load but their searches are scripted; Gallica, Europeana, HathiTrust and DBNL refuse this client.
+- **Held for Mark:** nothing; no upload carries a licence.
+
+### What will need our own English
+
+Every text above in Dutch (Orlers, Hoop Scheffer 1881, Eekhof 1913 and the Dutch of Eekhof 1920 and Harris), Latin (Hoornbeeck; White's Relatio, with an English beside it), French (Sagard x3, Lescarbot, Champlain, Marie 1681), Spanish (Benavides 1630, Pareja) and Massachusett and Timucua. Each of the poor-OCR files needs the page image or a clean scan before a quote is taken. An English text printed before 1931 is also given in modern English when quoted (INTAKE.md).
+
+### Does batch 1 need a second session?
+
+The core is done. A short follow-up fits one of the later batches: S-09's Increase Mather, Stiles, Dwight and the disestablishment acts; the Dutch regional hosts through a browser; Kist's volume; a clean Champlain. Batch 2 should take volume 2 of Hening (S-54) and the Native-community texts.
 
 ## Later — queued
 

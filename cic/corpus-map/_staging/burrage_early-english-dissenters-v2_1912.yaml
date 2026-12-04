@@ -1,0 +1,12 @@
+source_file: burrage_early-english-dissenters-v2_1912.txt
+assignments:
+- row_id: burrage_early-english-dissenters-v2_1912--early-english-dissenters-v2
+  work: Burrage, The Early English Dissenters, vol. 2
+  author: burrage
+  locus: the whole volume
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: A study and document collection of 1912 on the English Separatists, after the entry's window,
+    about its Separatist line. Context. Held ahead of S-01.

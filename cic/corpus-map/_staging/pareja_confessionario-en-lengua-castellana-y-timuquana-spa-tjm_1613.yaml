@@ -1,0 +1,14 @@
+source_file: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt
+assignments:
+- row_id: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613--confessionario-timuquana
+  work: Pareja, Confessionario en lengua castellana y timuquana (1613)
+  author: pareja
+  locus: the whole book; licences from file line 167, the two-column Spanish and Timucua from about 9021
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: context
+  confidence: needs-ruling
+  note: 'A Franciscan''s confessional manual of 1613 in Spanish and Timucua for the Florida missions.
+    Whether Florida falls inside the New Spain entry is the tree''s question (S-87). Second witness: the
+    Timucua is unreadable in the OCR.'
+  language: spa-tjm

@@ -1,0 +1,14 @@
+source_file: hoornbeeck_summa-controversiarum-religionis-lat_1658.txt
+assignments:
+- row_id: hoornbeeck_summa-controversiarum-religionis-lat_1658--summa-controversiarum
+  work: Hoornbeeck, Summa controversiarum religionis (Book X, the Brownists)
+  author: hoornbeeck
+  locus: Book X on the Brownists from file line 37239 to 41749; the Robinson sentences near 37303, 37397
+    and 37463
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: 'A Leyden professor''s Latin account of the Separatists, written in the 1650s, after the entry''s
+    window (to c. 1650) but of its Dutch scene. Second witness: the OCR is poor. Held ahead of S-01.'
+  language: lat

@@ -1,0 +1,13 @@
+source_file: benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt
+assignments:
+- row_id: benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916--memorial-1630-eng
+  work: Benavides, Memorial of 1630 (Ayer's English, 1916)
+  author: benavides
+  locus: the English text and notes; the Spanish reprint is at file lines 4688-8361 and the notes from
+    8389
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Memorial of 1630 in Mrs. Ayer's English with Hodge and Lummis's notes (a translation of 1916
+    beside the Spanish original). The entry fit is the tree's question (S-87).

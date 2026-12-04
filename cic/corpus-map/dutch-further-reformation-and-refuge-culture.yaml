@@ -109,6 +109,29 @@ works:
 
     '
   source_file: dutch-reformed-synods_acta-1568-1586-nld_rutgers1889.txt
+- row_id: eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913--hervormde-kerk-in-noord-amerika-v1
+  work: Eekhof, De Hervormde Kerk in Noord-Amerika (1624-1664), part I
+  author: eekhof
+  locus: the whole volume; the Michaelius chapter from file line 1379
+  role: context
+  confidence: needs-ruling
+  language: nld
+  note: A Dutch scholar's history of 1913 of the Reformed church in New Netherland, quoting
+    Michaelius's letter of 1628 in Dutch excerpt. Context. S-39 is not yet on the tree; the
+    sweep named dutch-further-reformation-and-refuge-culture or the VOC entry as its nearest
+    home.
+  source_file: eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt
+- row_id: eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920--three-unknown-documents
+  work: Eekhof, Three Unknown Documents concerning the Pilgrim Fathers in Holland (1920)
+  author: eekhof
+  locus: the Dutch transcripts from file line 763; the English translations from 836
+  role: tradition
+  confidence: needs-ruling
+  language: eng-nld
+  note: 'Dutch notarial acts of 1620, 1621 and 1643 transcribed in Dutch with English: the
+    Dutch record''s own voice on the Leyden congregation. Held ahead of S-01. OCR of the Dutch
+    is fair.'
+  source_file: eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920.txt
 - row_id: haak_dutch-annotations-narrative-and-front-matter_1657--haak-s-narrative-of-the-statenvertaling-how-the-synod-of
   work: 'Haak''s Narrative of the Statenvertaling: how the Synod of Dort and the States General
     made the Dutch Bible of 1637, with the ordinance prefixed to The Dutch Annotations (1657)'
@@ -143,6 +166,71 @@ works:
 
     '
   source_file: hales_letters-from-the-synod-of-dort_1765.txt
+- row_id: harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922--the-pilgrim-press
+  work: Harris and Jones, The Pilgrim Press (1922)
+  author: harris-jones
+  locus: the whole book; the Leyden record entries at file lines 748, 754, 779, 869, 1100
+    and 1143
+  role: context
+  confidence: needs-ruling
+  note: A bibliographical study of 1922 on the Leyden press of the Separatists, with Dutch
+    record entries. Context. Held ahead of S-01.
+  source_file: harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt
+- row_id: holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889--leiden-exhibition-catalogue
+  work: 'The Pilgrim Fathers: Exhibition of Documents at Leiden (catalogue of August 1888)'
+  author: holland-society-of-new-york
+  locus: the catalogue only, file lines 6214 to 7445; the rest of the Year Book is not assigned
+  role: context
+  confidence: needs-ruling
+  language: nld-eng
+  note: A Leiden catalogue of 1888 describing the Leiden documents on the Pilgrims; Dutch
+    with English. A list of documents, not their text. Held ahead of S-01.
+  source_file: holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889.txt
+- row_id: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881--de-brownisten-te-amsterdam
+  work: Hoop Scheffer, De Brownisten te Amsterdam (1881)
+  author: hoop-scheffer
+  locus: the article from file line 2995 to 13201 (the two instalments with Academy minutes
+    between); the Bijlagen from 11916
+  role: context
+  confidence: needs-ruling
+  language: nld
+  note: A Dutch church historian's article of 1881 with Amsterdam documents, written after
+    the entry's window (to c. 1650), about its refuge scene. Context; the documents it prints
+    are the Dutch-side record. Held ahead of S-01.
+  source_file: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt
+- row_id: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922--history-of-the-free-churchmen
+  work: Hoop Scheffer, History of the Free Churchmen (1922)
+  author: hoop-scheffer
+  locus: the whole file
+  role: context
+  confidence: needs-ruling
+  note: A Dutch church historian's study, in English of 1922, on the English Separatists in
+    the Dutch Republic after the entry's window (to c. 1650). Context. Held ahead of S-01.
+    The Dutch of one part is held as hoop-scheffer_de-brownisten-te-amsterdam.
+  source_file: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt
+- row_id: hoornbeeck_summa-controversiarum-religionis-lat_1658--summa-controversiarum
+  work: Hoornbeeck, Summa controversiarum religionis (Book X, the Brownists)
+  author: hoornbeeck
+  locus: Book X on the Brownists from file line 37239 to 41749; the Robinson sentences near
+    37303, 37397 and 37463
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: 'A Leyden professor''s Latin account of the Separatists, written in the 1650s, after
+    the entry''s window (to c. 1650) but of its Dutch scene. Second witness: the OCR is poor.
+    Held ahead of S-01.'
+  source_file: hoornbeeck_summa-controversiarum-religionis-lat_1658.txt
+- row_id: jameson_narratives-of-new-netherland-1609-1664_1909--michaelius-and-megapolensis
+  work: 'Jameson (ed.), Narratives of New Netherland: Michaelius''s letter of 1628 and Megapolensis''s
+    Short Account'
+  author: jameson
+  locus: Michaelius from file line 5974; Megapolensis from 7860
+  role: tradition
+  confidence: needs-ruling
+  note: The first Reformed minister on Manhattan writing in 1628, and the Rensselaerswyck
+    minister on the Mohawks in 1644, in English from the Dutch. S-39 is not yet on the tree;
+    the sweep named this entry or the VOC entry as the nearest home.
+  source_file: jameson_narratives-of-new-netherland-1609-1664_1909.txt
 - row_id: marnix_bijenkorf-der-h-roomsche-kerke-nld_1858--de-bijenkorf-der-h-roomsche-kerke
   work: De Bijenkorf der H. Roomsche Kerke (1569; 1858 edition with introduction and variants)
   author: marnix
@@ -216,6 +304,18 @@ works:
   note: The Belgic Confession in Latin. Placed on the heading only. Second witness, noisy
     OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: orlers_beschrijvinge-der-stad-leyden-nld_1614--beschrijvinge-der-stad-leyden
+  work: Orlers, Beschrijvinge der stad Leyden (1614)
+  author: orlers
+  locus: the chapters on the churches (about file line 5598) and the university (about 9165)
+  role: context
+  confidence: needs-ruling
+  language: nld
+  note: 'A Dutch city history of 1614 by a Leyden burgher; it is the host city''s own voice
+    in the years just before and after the English congregation arrived. The pass found no
+    passage on that congregation in the readable parts. Second witness: the Gothic body is
+    unreadable in the OCR. Held ahead of S-01.'
+  source_file: orlers_beschrijvinge-der-stad-leyden-nld_1614.txt
 - row_id: reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840--the-canons-of-the-synod-of-dordrecht-2
   work: The Canons of the Synod of Dordrecht (1619), English, 1840 printing
   author: reformed-dutch-church

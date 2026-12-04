@@ -1,0 +1,25 @@
+source_file: jameson_narratives-of-new-netherland-1609-1664_1909.txt
+assignments:
+- row_id: jameson_narratives-of-new-netherland-1609-1664_1909--michaelius-and-megapolensis
+  work: 'Jameson (ed.), Narratives of New Netherland: Michaelius''s letter of 1628 and Megapolensis''s
+    Short Account'
+  author: jameson
+  locus: Michaelius from file line 5974; Megapolensis from 7860
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: tradition
+  confidence: needs-ruling
+  note: The first Reformed minister on Manhattan writing in 1628, and the Rensselaerswyck minister on
+    the Mohawks in 1644, in English from the Dutch. S-39 is not yet on the tree; the sweep named this
+    entry or the VOC entry as the nearest home.
+- row_id: jameson_narratives-of-new-netherland-1609-1664_1909--jogues-novum-belgium
+  work: 'Jameson (ed.), Narratives of New Netherland: Jogues''s Novum Belgium and letter'
+  author: jameson
+  locus: the Jogues letter from file line 11129 and Novum Belgium from 11651
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: A Jesuit captive describing the Dutch colony in 1646 (dated by the Library's Jesuit Relations
+    volume 28), and his letter. Whether this belongs on the Jesuits' entry or the Dutch colony's is the
+    tree's question (S-49).

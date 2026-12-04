@@ -1,0 +1,12 @@
+source_file: eliot-mayhew_tears-of-repentance_1653.txt
+assignments:
+- row_id: eliot-mayhew_tears-of-repentance_1653--tears-of-repentance
+  work: Eliot and Mayhew, Tears of Repentance (1653)
+  author: eliot-mayhew
+  locus: the confessions from file line 2434
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'The mission''s own report of 1653 with the confessions of Indian converts, as the missionaries
+    relate them. Held ahead of S-64. Second witness: OCR poor and the end may be cut off.'

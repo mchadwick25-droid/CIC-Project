@@ -1,0 +1,12 @@
+source_file: harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922.txt
+assignments:
+- row_id: harris-jones_pilgrim-press-bibliographical-and-historical-memorial_1922--the-pilgrim-press
+  work: Harris and Jones, The Pilgrim Press (1922)
+  author: harris-jones
+  locus: the whole book; the Leyden record entries at file lines 748, 754, 779, 869, 1100 and 1143
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: A bibliographical study of 1922 on the Leyden press of the Separatists, with Dutch record entries.
+    Context. Held ahead of S-01.

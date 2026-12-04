@@ -1,0 +1,12 @@
+source_file: winslow-edward_hypocrisie-unmasked_chapin1916.txt
+assignments:
+- row_id: winslow-edward_hypocrisie-unmasked_chapin1916--hypocrisie-unmasked
+  work: Winslow, Hypocrisie Unmasked (1646)
+  author: winslow-edward
+  locus: the whole book; the Leyden passages are near the end of the text
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: Winslow writing in 1646 against a charge of schism, and on the Massachusetts proceedings against
+    Gorton. Held ahead of S-01. Read the Leyden claims as an answer to that charge.

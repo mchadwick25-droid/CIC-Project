@@ -1,0 +1,13 @@
+source_file: robinson-john_works-v2_ashton1851.txt
+assignments:
+- row_id: robinson-john_works-v2_ashton1851--works-v2
+  work: Robinson, Works, vol. II (Ashton 1851)
+  author: robinson-john
+  locus: the whole volume; Ashton's memoir and annotations are editorial
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: The pastor of the Leyden church writing for it, 1610s to 1625. Held ahead of S-01; whether the
+    entry is puritanism or a Separatist entry of its own is the tree's question. Primary voice for the
+    Separatist line.

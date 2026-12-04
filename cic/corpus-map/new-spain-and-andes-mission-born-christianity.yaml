@@ -20,6 +20,26 @@ works:
 
     '
   source_file: acosta_natural-and-moral-history-of-the-indies-v2_grimston-markham1880.txt
+- row_id: benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916--memorial-1630-eng
+  work: Benavides, Memorial of 1630 (Ayer's English, 1916)
+  author: benavides
+  locus: the English text and notes; the Spanish reprint is at file lines 4688-8361 and the
+    notes from 8389
+  role: tradition
+  confidence: needs-ruling
+  note: The Memorial of 1630 in Mrs. Ayer's English with Hodge and Lummis's notes (a translation
+    of 1916 beside the Spanish original). The entry fit is the tree's question (S-87).
+  source_file: benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt
+- row_id: benavides_memorial-que-fray-juan-de-santander-spa_1630--memorial-1630-spa
+  work: Benavides, Memorial of 1630 (Madrid, Spanish)
+  author: benavides
+  locus: the whole file
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: The Franciscan commissary's report of 1630 on the New Mexico missions, in Spanish.
+    Whether New Mexico falls inside the New Spain entry (to 1650) is the tree's question (S-87).
+  source_file: benavides_memorial-que-fray-juan-de-santander-spa_1630.txt
 - row_id: las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821--las-casas-brevissima-relacion-de-la-destruycion-de-las-indias-1552-cadiz-1821
   work: Las Casas, Brevissima relacion de la destruycion de las Indias (1552), Cadiz 1821
   author: las-casas
@@ -106,6 +126,18 @@ works:
 
     '
   source_file: motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914.txt
+- row_id: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613--confessionario-timuquana
+  work: Pareja, Confessionario en lengua castellana y timuquana (1613)
+  author: pareja
+  locus: the whole book; licences from file line 167, the two-column Spanish and Timucua from
+    about 9021
+  role: context
+  confidence: needs-ruling
+  language: spa-tjm
+  note: 'A Franciscan''s confessional manual of 1613 in Spanish and Timucua for the Florida
+    missions. Whether Florida falls inside the New Spain entry is the tree''s question (S-87).
+    Second witness: the Timucua is unreadable in the OCR.'
+  source_file: pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt
 - row_id: sahagun_historia-de-la-conquista-de-mexico-libro-12-spa_bustamante1829--sahagun-historia-de-la-conquista-de-mexico-book-xii-of-the-historia-general-bustamante
   work: Sahagun, Historia de la conquista de Mexico (Book XII of the Historia general; Bustamante)
   author: sahagun

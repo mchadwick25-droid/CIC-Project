@@ -1,0 +1,12 @@
+source_file: young-alexander_chronicles-of-the-pilgrim-fathers-1602-1625_1841.txt
+assignments:
+- row_id: young-alexander_chronicles-of-the-pilgrim-fathers-1602-1625_1841--chronicles-of-the-pilgrim-fathers
+  work: Young, Chronicles of the Pilgrim Fathers (1841)
+  author: young-alexander
+  locus: the whole file
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: A collector's volume of 1841 reprinting documents of 1602-1625. Context; quote the documents from
+    the earliest witness the Library holds. Held ahead of S-01.
