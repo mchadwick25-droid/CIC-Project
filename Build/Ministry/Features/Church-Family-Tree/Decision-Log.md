@@ -7072,3 +7072,15 @@ After the brief engine's first run failed, Mark ruled to start from the Brief Ki
 - The rule that only a text opened and read carries a sentence stands. A named item says its name and that the Library holds no source for it yet. It tells no story.
 
 **Open, for the gate.** How the tree shows such an item to a visitor: where it appears, what it may say beyond its name (a date or place rests on a source too), and its wording. That is participant-facing design and comes to Mark with options. Nothing on the site changes until he rules.
+
+---
+
+## 2026-12-04 — The eras 7 to 9 sweep at Mark's gate
+
+**Done.** Five regional passes and one follow-up reading (the Pilgrims in Holland), merged into one record: `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Merged_Record.md`. An independent reviewer read it in three rounds (round 1 full, rounds 2 and 3 targeted). Round 3 approved it to proceed with no blocking findings, and the cap is reached. The pass files and the three reviews are in the same folder.
+
+**Found.** 123 candidates: traditions 25, stories inside a tradition 20, gap stories 11, Who 10, labels and search names 9, and 48 named with no source held yet. A names table of 209 well-known names gives the entry that tells each and the way in. Mark's three directions of this date are applied: the sources decide the story, earlier rulings are shown as context only, and what has no opened source is still named.
+
+**At the gate.** https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh — nine cross-cutting questions (Q1 to Q9), then each candidate (S-01 to S-123) with options and a recommendation.
+
+**Not changed.** The census, the map and the search names. Eras 7 to 9 are frozen, so every item Mark admits is a change order, drafted and reviewed after his ruling.
