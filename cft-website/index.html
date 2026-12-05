@@ -652,6 +652,19 @@ svg.strip-on #era-labels{display:none}
 #panel .brief-para.is-spoken{border-left-color:var(--gold-leaf)}
 #panel .bp-jump{display:inline-flex;align-items:center;vertical-align:baseline;margin:0 .45rem 0 0;min-height:28px;min-width:44px;justify-content:center;padding:0 .35rem;border:1px solid var(--rule);border-radius:4px;background:none;color:var(--ink-faded);font:600 .8125rem "Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums;cursor:pointer}
 #panel .bp-jump:hover{border-color:var(--gold-leaf);color:var(--gold-leaf)}
+#panel .brief-parts{display:flex;flex-wrap:wrap;gap:.4rem}
+#panel .brief-part{min-height:44px;padding:.3rem .85rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--iron-gall);font:600 .9375rem "Alegreya Sans",sans-serif;text-align:left;cursor:pointer}
+#panel .brief-part:hover{border-color:var(--gold-leaf)}
+#panel .brief-part[aria-current="true"]{border-color:var(--gold-leaf);background:color-mix(in srgb,var(--gold-leaf) 15%,transparent)}
+#panel .brief-part-time{margin-left:.2rem;font-weight:400;color:var(--ink-faded);font-variant-numeric:tabular-nums}
+#panel .brief-part:focus-visible,#panel .notes-link a:focus-visible,#panel .brief-part-title:focus-visible{outline:2px solid var(--madder);outline-offset:2px}
+#panel .brief-opts label.brief-stop{min-height:44px}
+#panel .brief-opts label.brief-stop[hidden]{display:none}
+#panel h4.brief-part-title{margin:1rem 0 .4rem;font:700 1rem "Alegreya Sans",sans-serif;color:var(--iron-gall)}
+#panel h4.brief-part-title:first-child{margin-top:.2rem}
+#panel .notes-link{margin:.8rem 0 0}
+#panel .notes-link[hidden]{display:none}
+#panel .notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 .9rem;border:1px solid var(--gold-leaf);border-radius:999px;color:var(--iron-gall);font:600 .9375rem "Alegreya Sans",sans-serif;text-decoration:none}
 #panel .tree-link{font-size:.875rem;color:var(--ink-faded)}
 #listenBar .lb-row{display:flex;align-items:center;gap:.3rem;min-width:0}
 #listenBar .lb-next{border-top:1px solid var(--rule);padding:.3rem .2rem .1rem;display:flex;flex-direction:column;gap:.3rem}
@@ -159317,16 +159330,28 @@ function briefSourcesHTML(list,heading='Sources for this brief'){
   return `<div class="brief-sources"><h4>${esc(heading)}</h4><ul class="person-list">${list.map(s=>`<li>${s.author&&!String(s.title).startsWith(s.author)?`${esc(s.author)}, `:''}${esc(s.title)}</li>`).join('')}</ul></div>`;
 }
 const QUOTES_NOTE='<p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p>';
-function briefReadHTML(text,quotesFrom,sources){
-  let read=briefTextHTML(text);
+// A released brief's sources-and-notes page sits at tree/notes/<id>.html. Its link shows once the page is found there.
+function notesLinkHTML(id){
+  return id?`<p class="notes-link" data-notes-id="${esc(id)}" hidden><a href="tree/notes/${esc(id)}.html">Open the sources and notes for this brief</a></p>`:'';
+}
+const notesFound=new Map();
+function wireNotesLink(){
+  const p=panelBody.querySelector('.notes-link[data-notes-id]');
+  if(!p)return;
+  const id=p.dataset.notesId;
+  if(!notesFound.has(id))notesFound.set(id,fetch(`tree/notes/${id}.html`,{method:'HEAD'}).then(r=>r.ok).catch(()=>false));
+  notesFound.get(id).then(ok=>{if(ok&&p.isConnected)p.hidden=false;});
+}
+function briefReadHTML(text,quotesFrom,sources,entry){
+  let read=briefTextHTML(text,entry&&entry.briefParts);
   if(quotesFrom&&quotesFrom.quotationOriginals&&quotesFrom.quotationOriginals.length)read+=QUOTES_NOTE;
   if(quotesFrom)read+=quotesPanel(quotesFrom);
-  return read+briefSourcesHTML(sources);
+  return read+briefSourcesHTML(sources)+notesLinkHTML(entry&&entry.id);
 }
 // The brief: in the player, behind Read along, when its recording is current; open on the card when it is not.
-function briefBlockHTML(src,len,read){
+function briefBlockHTML(src,len,read,entry){
   if(!read)return '';
-  return src?briefPlayerHTML(src,len,read):foldHTML('Read the brief',len,[['',read]],'brief-fold',true);
+  return src?briefPlayerHTML(src,len,read,entryParts(entry)):foldHTML('Read the brief',len,[['',read]],'brief-fold',true);
 }
 function timelineHTML(T){
   if(!T||!T.length)return '';
@@ -159344,6 +159369,7 @@ function modernWorksHTML(list){
 }
 function questionsFold(list){return foldHTML('Open questions',(list||[]).length,[['',list&&list.length?listHTML(list):'']],'fold-questions');}
 function wireCard(){
+  wireNotesLink();
   panelBody.querySelectorAll('.tl-all').forEach(b=>b.addEventListener('click',()=>{
     const ps=[...b.parentNode.querySelectorAll('details.tl-period')], open=ps.some(p=>!p.open);
     ps.forEach(p=>{p.open=open;}); b.textContent=open?'Close every period':'Open every period';
@@ -159369,7 +159395,7 @@ function openPersonCardNow(P){
   if(p&&p.longDescription){
     const recorded=treeAudioCurrent.has(p.id)&&treeAudioMeta[p.id];
     const readLen=recorded&&treeAudioMeta[p.id].bytes?clipLength(treeAudioMeta[p.id]):briefLength(p.longDescription.split(/\s+/).length/150*60);
-    h+=briefBlockHTML(recorded?'audio/tree/'+p.id+'.mp3':null,readLen,briefReadHTML(p.longDescription,card,card.briefSources));
+    h+=briefBlockHTML(recorded?'audio/tree/'+p.id+'.mp3':null,readLen,briefReadHTML(p.longDescription,card,card.briefSources,p),p);
   }
   let facts=`<dt>Dates</dt><dd>${esc(card.datesNote||personDates(P))}</dd>`;
   if(card.placeNote)facts+=`<dt>Place</dt><dd>${esc(card.placeNote)}</dd>`;
@@ -160042,7 +160068,8 @@ function startNarration(a){
 // The card's brief plays in one audio element that lives outside the card, so closing the card,
 // opening another or moving the map never cuts it off. Only Stop, or playing another brief, ends it.
 const briefAudio=document.getElementById('briefAudio');
-const brief={key:null,title:'',reopen:null,next:[],ended:false,times:null};
+const brief={key:null,title:'',reopen:null,next:[],ended:false,times:null,firsts:null,stopAt:Infinity};
+let stopAtPartEnd=false;
 let cardKey=null, cardReopen=null, cardNext=[];
 const CHAIN_KEY='cft.listen.chain';
 function chainOn(){try{return localStorage.getItem(CHAIN_KEY)==='1';}catch(e){return false;}}
@@ -160052,14 +160079,17 @@ const PAUSE_SVG='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><
 function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
 // The brief's text sits in the player: "Read along" opens it under the controls, so a visitor can
 // read with the voice or on their own.
-function briefPlayerHTML(src,len,text){
-  return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}">`
+// A brief in parts gets a button for each part above the controls, and the option to stop at the end of a part.
+function briefPlayerHTML(src,len,text,parts){
+  return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
+    +(parts?`<div class="brief-parts" role="group" aria-label="Parts of the brief">${parts.map((x,i)=>`<button type="button" class="brief-part">${i+1} · ${esc(x.title)}</button>`).join('')}</div>`:'')
     +`<div class="brief-row"><button type="button" class="brief-play"></button>`
     +`<p class="brief-head"><span class="brief-label">Audio brief</span><span class="brief-time"></span></p>`
     +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div>`
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="brief-fill"></span></div>`
     +`<div class="brief-opts"><label>Speed <select class="brief-rate">${NARR_RATES.map(r=>`<option value="${r}">${r}×</option>`).join('')}</select></label>`
-    +`<label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label></div>`
+    +`<label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
+    +(parts?`<label class="brief-stop" hidden><input type="checkbox" class="brief-part-stop"> Stop at the end of this part</label>`:'')+`</div>`
     +`<div class="brief-read" id="brief-read" hidden>${text||''}</div></div>`;
 }
 function setBriefText(el,html){
@@ -160111,19 +160141,20 @@ function loadBrief(el){
   brief.key=cardKey; brief.reopen=cardReopen; brief.next=cardNext||[]; brief.ended=false;
   const t=document.getElementById('panelTitle'); brief.title=t?t.textContent:'';
   brief.times=el.dataset.briefTimes?JSON.parse(el.dataset.briefTimes):null;
+  brief.firsts=el.dataset.partFirsts?JSON.parse(el.dataset.partFirsts):null;
   briefAudio.src=el.dataset.briefSrc; narrApplyRate(briefAudio);
 }
 function playBrief(){brief.ended=false;const p=briefAudio.play();if(p&&p.catch)p.catch(()=>{});}
 function stopBrief(){
   briefAudio.pause(); briefAudio.removeAttribute('src'); briefAudio.load();
-  brief.key=null; brief.reopen=null; brief.next=[]; brief.ended=false; brief.times=null;
+  brief.key=null; brief.reopen=null; brief.next=[]; brief.ended=false; brief.times=null; brief.firsts=null;
   syncBrief();
 }
 function chainBrief(n){
   const t=entryById(n.id), src=t&&briefSrcOf(t.id);
   if(!src)return false;
   brief.key=`tree/${t.id}`; brief.title=t.shortName||t.name; brief.reopen=()=>openEntry(t.id);
-  brief.next=lineNext(t); brief.times=null; briefAudio.src=src; narrApplyRate(briefAudio);
+  brief.next=lineNext(t); brief.times=null; brief.firsts=null; briefAudio.src=src; narrApplyRate(briefAudio);
   cftTally.next('chain',t.id); playBrief(); return true;
 }
 function syncBrief(){
@@ -160147,6 +160178,8 @@ function syncBrief(){
     panelBody.querySelectorAll('.brief-para').forEach((p,i)=>{
       const on=i===at; if(p.classList.contains('is-spoken')!==on){p.classList.toggle('is-spoken',on);if(on)p.setAttribute('aria-current','true');else p.removeAttribute('aria-current');}
     });
+    const part=at<0||!brief.firsts?-1:partOfParagraph(brief.firsts,at);
+    el.querySelectorAll('.brief-part').forEach((b,i)=>{if(i===part)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
   }
   syncListenBar();
 }
@@ -160180,6 +160213,7 @@ function wireBrief(){
     if(e.key==='ArrowRight'){briefAudio.currentTime=Math.min(briefAudio.duration||0,briefAudio.currentTime+5);e.preventDefault();}
     else if(e.key==='ArrowLeft'){briefAudio.currentTime=Math.max(0,briefAudio.currentTime-5);e.preventDefault();}
   });
+  wireBriefParts(el);
   wireBriefJumps(el);
   if(!el.dataset.briefLen){
     const probe=new Audio(); probe.preload='metadata';
@@ -160204,22 +160238,60 @@ function wireBriefJumps(el){
     const rec=all[id];
     if(cardKey!==key||!rec||rec.text_sha256!==meta.text_sha256||rec.starts.length!==paras.length)return;
     el.dataset.briefTimes=JSON.stringify(rec.starts);
-    if(brief.key===key)brief.times=rec.starts;
+    if(brief.key===key){brief.times=rec.starts;aimPartStop();}
     paras.forEach((p,i)=>{
       const b=document.createElement('button');
       b.type='button'; b.className='bp-jump'; b.textContent=clock(rec.starts[i]);
       b.setAttribute('aria-label',`Play the brief from here, at ${clock(rec.starts[i])}`);
-      b.addEventListener('click',()=>{
-        if(!(briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc))loadBrief(el);
-        if(briefAudio.readyState>=1)briefAudio.currentTime=rec.starts[i];
-        else briefAudio.addEventListener('loadedmetadata',()=>{briefAudio.currentTime=rec.starts[i];},{once:true});
-        playBrief();
-      });
+      b.addEventListener('click',()=>playBriefFrom(el,rec.starts[i]));
       p.prepend(b);
     });
+    showPartTimes(el,rec.starts);
     syncBrief();
   });
 }
+function playBriefFrom(el,at){
+  if(!(briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc))loadBrief(el);
+  if(briefAudio.readyState>=1)briefAudio.currentTime=at;
+  else briefAudio.addEventListener('loadedmetadata',()=>{briefAudio.currentTime=at;},{once:true});
+  playBrief();
+}
+// A brief in parts: a part button plays from the part's first paragraph once the paragraph times are known, and
+// before that opens the text at the part's heading. "Stop at the end of this part" pauses where the next part begins.
+function partOfParagraph(firsts,i){let at=0;firsts.forEach((f,k)=>{if(i>=f)at=k;});return at;}
+function wireBriefParts(el){
+  const buttons=[...el.querySelectorAll('.brief-part')];
+  if(!buttons.length)return;
+  const firsts=JSON.parse(el.dataset.partFirsts), heads=[...el.querySelectorAll('.brief-part-title')], stop=el.querySelector('.brief-part-stop');
+  stop.checked=stopAtPartEnd;
+  stop.addEventListener('change',()=>{stopAtPartEnd=stop.checked;aimPartStop();});
+  buttons.forEach((b,i)=>b.addEventListener('click',()=>{
+    if(el.dataset.briefTimes){playBriefFrom(el,JSON.parse(el.dataset.briefTimes)[firsts[i]]);return;}
+    const readBtn=el.querySelector('.brief-read-btn'), h=heads[i];
+    if(el.querySelector('.brief-read').hidden)readBtn.click();
+    if(h){h.scrollIntoView({block:'start'});h.focus({preventScroll:true});}
+  }));
+}
+function showPartTimes(el,starts){
+  const buttons=[...el.querySelectorAll('.brief-part')];
+  if(!buttons.length)return;
+  const firsts=JSON.parse(el.dataset.partFirsts);
+  el.querySelector('.brief-parts').setAttribute('aria-label','Play the brief from a part');
+  el.querySelector('.brief-stop').hidden=false;
+  buttons.forEach((b,i)=>{const t=document.createElement('span');t.className='brief-part-time';t.textContent=' '+clock(starts[firsts[i]]);b.append(t);});
+}
+function aimPartStop(){
+  brief.stopAt=Infinity;
+  if(!brief.times||!brief.firsts)return;
+  const t=briefAudio.currentTime; let para=0;
+  brief.times.forEach((s,i)=>{if(t>=s)para=i;});
+  const k=partOfParagraph(brief.firsts,para);
+  if(k+1<brief.firsts.length)brief.stopAt=brief.times[brief.firsts[k+1]];
+}
+['play','seeked'].forEach(t=>briefAudio.addEventListener(t,aimPartStop));
+briefAudio.addEventListener('timeupdate',()=>{
+  if(stopAtPartEnd&&!briefAudio.paused&&briefAudio.currentTime>=brief.stopAt){const end=brief.stopAt;briefAudio.pause();briefAudio.currentTime=end;}
+});
 ['play','pause','timeupdate','loadedmetadata','durationchange','emptied'].forEach(t=>briefAudio.addEventListener(t,syncBrief));
 briefAudio.addEventListener('ended',()=>{
   brief.ended=true;
@@ -160401,7 +160473,22 @@ function pinMovement(id){
   if(id)litMovement(id,true);
 }
 function paragraphsHTML(text){return text.split('\n\n').map(t=>`<p>${esc(t)}</p>`).join('');}
-function briefTextHTML(text){return text.split('\n\n').map(t=>`<p class="brief-para">${esc(t)}</p>`).join('');}
+// A brief's paragraphs split on a blank line, as Build/tools/align_tree_narration.py and the tree pages split them.
+const briefParagraphs=text=>text.split('\n\n');
+// A brief told in parts (census briefParts): each part's title, first paragraph and paragraph count, or null when
+// there are no parts or their counts do not add up to the brief's paragraphs.
+function briefPartsOf(list,count){
+  if(!Array.isArray(list)||list.length<2)return null;
+  let start=0;
+  const parts=list.map(p=>{const part={title:p.title,start,count:p.paragraphs};start+=p.paragraphs;return part;});
+  return start===count?parts:null;
+}
+const entryParts=entry=>entry&&entry.longDescription?briefPartsOf(entry.briefParts,briefParagraphs(entry.longDescription).length):null;
+function briefTextHTML(text,partList){
+  const paras=briefParagraphs(text), parts=briefPartsOf(partList,paras.length), para=t=>`<p class="brief-para">${esc(t)}</p>`;
+  if(!parts)return paras.map(para).join('');
+  return parts.map((x,i)=>`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`+paras.slice(x.start,x.start+x.count).map(para).join('')).join('');
+}
 // A card's sections after its first screen fold away. Each fold is a list of [heading, html] parts;
 // empty parts drop out, a lone part needs no heading of its own, and an empty fold is not shown.
 function foldHTML(title,count,parts,id,open){
@@ -160465,7 +160552,7 @@ function openCouncilCard(c){
   h+=stepLineHTML('Major councils before and after',councilStep(c,-1),c.shortName||c.name,councilStep(c,1));
   if(c.longDescription){
     const readLen=briefLenOf(c.id)||briefLength(c.longDescription.split(/\s+/).length/150*60);
-    h+=briefBlockHTML(treeAudioCurrent.has(c.id)?'audio/tree/'+c.id+'.mp3':null,readLen,briefReadHTML(c.longDescription,co,co.briefSources));
+    h+=briefBlockHTML(treeAudioCurrent.has(c.id)?'audio/tree/'+c.id+'.mp3':null,readLen,briefReadHTML(c.longDescription,co,co.briefSources,c),c);
   }
   const rivers=(co.rivers||[]);
   let facts=`<dt>Dates</dt><dd>${esc(co.datesNote||c.dates)}</dd>`;
@@ -160533,7 +160620,7 @@ function openPanelNow(m){
     const readLen=briefLenOf(m.id)||briefLength(m.longDescription.split(/\s+/).length/150*60);
     const recorded=treeAudioCurrent.has(m.id);
     if(!recorded&&isBuiltWorld)h+=worldPlayer();
-    h+=briefBlockHTML(recorded?'audio/tree/'+m.id+'.mp3':null,readLen,briefReadHTML(m.longDescription,m,m.briefSources));
+    h+=briefBlockHTML(recorded?'audio/tree/'+m.id+'.mp3':null,readLen,briefReadHTML(m.longDescription,m,m.briefSources,m),m);
   }
   const nLinks=inbound.length+outbound.length+(!isTraditionCard(m)&&m.continuesAs&&byId[m.continuesAs]?1:0);
   let conns=connButtonHTML(m)?`<div class="card-acts">${connButtonHTML(m)}</div>`:'';

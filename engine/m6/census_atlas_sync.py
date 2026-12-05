@@ -25,7 +25,8 @@ record) - BUILT_WORLD_FIELDS is the subset of that prose the Atlas still
 carries directly for them: their sources and their brief.
 
 CARD_LAYOUT_FIELDS (short description, the brief's old sources, timeline,
-open questions, quotation originals, modern works) sync for every movement,
+open questions, quotation originals, modern works) and BRIEF_FIELDS (the
+named parts of a brief told in more than one part) sync for every movement,
 built or not, and leave the Atlas when the census no longer holds them.
 
 Deliberately excluded from every list above: `legacySources`,
@@ -114,6 +115,10 @@ CARD_LAYOUT_FIELDS = (
     "modernWorks",
 )
 
+# A brief told in more than one part: its parts' titles and paragraph counts, on every kind of entry, beside its
+# longDescription. The card shows each part's heading and plays from each part.
+BRIEF_FIELDS = ("briefParts",)
+
 # Census fields the Atlas never carries: the dated evidence behind the living
 # mark stays in the census record only.
 CENSUS_ONLY_FIELDS = ("livingEvidence",)
@@ -132,8 +137,8 @@ def sync_atlas(census: dict, atlas_movements: list[dict]) -> tuple[list[dict], l
         cm = census_by_id.get(mid)
         if cm is None:
             continue
-        fields = STRUCTURAL_FIELDS + PEOPLE_FIELDS + CARD_LAYOUT_FIELDS + (BUILT_WORLD_FIELDS if cm.get("status") == LIVE_STATUS else NON_BUILT_WORLD_FIELDS)
-        for field in PEOPLE_FIELDS + CARD_LAYOUT_FIELDS:
+        fields = STRUCTURAL_FIELDS + PEOPLE_FIELDS + CARD_LAYOUT_FIELDS + BRIEF_FIELDS + (BUILT_WORLD_FIELDS if cm.get("status") == LIVE_STATUS else NON_BUILT_WORLD_FIELDS)
+        for field in PEOPLE_FIELDS + CARD_LAYOUT_FIELDS + BRIEF_FIELDS:
             # A field the census no longer holds is taken out of the Atlas (a tradition that gained
             # people loses its peopleNote).
             if field not in cm and field in m:

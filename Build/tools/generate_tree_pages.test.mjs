@@ -469,9 +469,9 @@ test('the map card shows the printed originals and references below the brief, c
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.match(map, /function quotesPanel\(card\)\{/);
   assert.match(map, /<details class="sources-panel quotes-panel"><summary>Quotations and references<\/summary>/);
-  assert.match(map, /function briefReadHTML\(text,quotesFrom,sources\)\{\n  let read=briefTextHTML\(text\);\n  if\(quotesFrom&&quotesFrom\.quotationOriginals&&quotesFrom\.quotationOriginals\.length\)read\+=QUOTES_NOTE;\n  if\(quotesFrom\)read\+=quotesPanel\(quotesFrom\);\n  return read\+briefSourcesHTML\(sources\);/);
-  assert.match(map, /return src\?briefPlayerHTML\(src,len,read\):foldHTML\('Read the brief',len,\[\['',read\]\],'brief-fold',true\);/);
-  assert.match(map, /briefReadHTML\(p\.longDescription,card,card\.briefSources\)/);
+  assert.match(map, /function briefReadHTML\(text,quotesFrom,sources,entry\)\{\n  let read=briefTextHTML\(text,entry&&entry\.briefParts\);\n  if\(quotesFrom&&quotesFrom\.quotationOriginals&&quotesFrom\.quotationOriginals\.length\)read\+=QUOTES_NOTE;\n  if\(quotesFrom\)read\+=quotesPanel\(quotesFrom\);\n  return read\+briefSourcesHTML\(sources\)\+notesLinkHTML\(entry&&entry\.id\);/);
+  assert.match(map, /return src\?briefPlayerHTML\(src,len,read,entryParts\(entry\)\):foldHTML\('Read the brief',len,\[\['',read\]\],'brief-fold',true\);/);
+  assert.match(map, /briefReadHTML\(p\.longDescription,card,card\.briefSources,p\),p\)/);
 });
 
 test('a council page shows how it worked, the printed wording behind its quotations, and its story with recording', () => {
@@ -645,5 +645,87 @@ test('the map card: one layout for every kind, the line opens the Family line vi
     const order = ["'Timeline'", "'People and stories'", "'Connections'", "'Open questions'", "'Sources'"].map(t => body.indexOf(`foldHTML(${t}`)).filter(i => i >= 0);
     assert.deepEqual(order, [...order].sort((a, b) => a - b), `${fn}: the menu runs in the kit's order`);
     assert.ok(body.indexOf('shortDescHTML(') < body.indexOf("foldHTML('Timeline'"), `${fn}: the short description comes first`);
+  }
+});
+
+// A brief in parts (census briefParts): one recording, the parts as chapters.
+const partsEntry = census.movements.find(x => x.longDescription && x.longDescription.split('\n\n').length >= 3 && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
+const partsCensus = () => {
+  const c = structuredClone(census), m = c.movements.find(x => x.id === partsEntry.id), n = m.longDescription.split('\n\n').length;
+  m.briefParts = [{ title: 'How it began', paragraphs: 1 }, { title: 'What it became & why', paragraphs: n - 1 }];
+  return c;
+};
+const recordedAudio = m => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+  fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ [m.id]: { file: `${m.id}.mp3`, bytes: 1, md5: 'x', text_sha256: crypto.createHash('sha256').update(m.longDescription, 'utf8').digest('hex') } }));
+  return dir;
+};
+
+test('a recorded brief in parts shows a button for each part above the player, the stop option, and a heading before each part', () => {
+  const page = generate(partsCensus(), recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`);
+  const paras = partsEntry.longDescription.split('\n\n');
+  const sha = crypto.createHash('sha256').update(partsEntry.longDescription, 'utf8').digest('hex');
+  assert.match(page, new RegExp(`<div class="narration" data-brief-id="${partsEntry.id}" data-text-sha256="${sha}" data-paragraphs="${paras.length}">`));
+  assert.match(page, new RegExp(`<div class="brief-parts" role="group" aria-label="Parts of the brief"><button type="button" class="brief-part" data-para="0">1 · How it began</button><button type="button" class="brief-part" data-para="1">2 · What it became &amp; why</button></div><audio controls preload="none" src="\\.\\./audio/tree/${partsEntry.id}\\.mp3"></audio><label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>`));
+  assert.match(page, /<div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3><p>[^<]+<\/p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · What it became &amp; why<\/h3><p>/);
+  assert.equal(page.match(/<div class="reading">[\s\S]*?<\/div>/)[0].match(/<p>/g).length, paras.length);
+  assert.match(page, /fetch\('\.\.\/audio\/tree\/paragraph-times\.json'\)/);
+  const script = page.match(/<script>(\(function\(\)\{\nvar box[\s\S]*?)<\/script>/)[1];
+  assert.doesNotThrow(() => new vm.Script(script), 'the parts script parses');
+});
+
+test('an unrecorded brief in parts shows its headings and no part buttons; a brief whose counts do not add up reads as one', () => {
+  const audio = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+  fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
+  const open = generate(partsCensus(), audio)(`tree/${partsEntry.id}.html`);
+  assert.match(open, /<h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3>/);
+  assert.doesNotMatch(open, /class="brief-part"|class="part-stop"|data-brief-id|paragraph-times\.json/);
+  const c = partsCensus();
+  c.movements.find(x => x.id === partsEntry.id).briefParts[0].paragraphs = 99;
+  assert.doesNotMatch(generate(c, recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`), /class="brief-part-title"|class="brief-part"|data-brief-id/);
+});
+
+test('a brief without parts renders as before: one paragraph for each blank-line paragraph, no part controls', () => {
+  const page = generate(census, recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`);
+  const paras = partsEntry.longDescription.split('\n\n');
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+  assert.ok(page.includes(`<div class="reading">${paras.map(p => `<p>${esc(p.trim())}</p>`).join('')}</div>`));
+  assert.match(page, /<div class="narration">\n/);
+  assert.doesNotMatch(page, /class="brief-part-title"|class="brief-part"|class="part-stop"|data-brief-id|class="notes-link"/);
+});
+
+test('the brief splits into paragraphs on a blank line only, as the map card and the paragraph times do', () => {
+  const c = structuredClone(census), m = c.movements.find(x => x.id === partsEntry.id);
+  m.longDescription = 'First line\nstill the first paragraph.\n\nThe second paragraph.';
+  const page = generate(c)(`tree/${m.id}.html`);
+  assert.ok(page.includes('<div class="reading"><p>First line\nstill the first paragraph.</p><p>The second paragraph.</p></div>'));
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  assert.match(map, /const briefParagraphs=text=>text\.split\('\\n\\n'\);/);
+  assert.match(fs.readFileSync(path.join(root, 'Build/tools/align_tree_narration.py'), 'utf8'), /return text\.split\("\\n\\n"\)/);
+});
+
+test('the notes switch shows at the end of the read-along only when the brief has a notes page', () => {
+  const notes = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-notes-'));
+  const page = () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-pages-'));
+    const file = path.join(dir, 'census.json');
+    fs.writeFileSync(file, JSON.stringify(census));
+    execFileSync('node', [path.join(root, 'Build/tools/generate_tree_pages.mjs'), '--census', file, '--out', dir, '--audio', recordedAudio(partsEntry), '--notes', notes], { stdio: 'ignore' });
+    return fs.readFileSync(path.join(dir, 'cft-website/tree', `${partsEntry.id}.html`), 'utf8');
+  };
+  assert.doesNotMatch(page(), /class="notes-link"/);
+  fs.writeFileSync(path.join(notes, `${partsEntry.id}.html`), '<!doctype html>');
+  assert.match(page(), new RegExp(`<p class="notes-link"><a href="notes/${partsEntry.id}\\.html">Open the sources and notes for this brief</a></p></details>`));
+});
+
+test('the map card shows part headings, part buttons above the controls, the stop option and the notes switch', () => {
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  assert.ok(map.includes('`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`'));
+  assert.ok(map.includes('<div class="brief-parts" role="group" aria-label="Parts of the brief">${parts.map((x,i)=>`<button type="button" class="brief-part">${i+1} · ${esc(x.title)}</button>`).join(\'\')}</div>`:\'\')\n    +`<div class="brief-row">'));
+  assert.ok(map.includes('<label class="brief-stop" hidden><input type="checkbox" class="brief-part-stop"> Stop at the end of this part</label>'));
+  assert.ok(map.includes('<a href="tree/notes/${esc(id)}.html">Open the sources and notes for this brief</a>'));
+  for (const fn of ['openPersonCardNow', 'openPanelNow', 'openCouncilCard']) {
+    const body = map.slice(map.indexOf(`function ${fn}(`), map.indexOf('\n}\n', map.indexOf(`function ${fn}(`)));
+    assert.match(body, /briefReadHTML\((\w)\.longDescription,\w+,\w+\.briefSources,\1\),\1\)/, `${fn} passes its entry for parts and notes`);
   }
 });
