@@ -1,0 +1,552 @@
+{
+ "rows": [
+  {
+   "id": "german-liberal-protestant-theology-schleiermacher-to-harnack",
+   "name": "German liberal Protestant theology, Schleiermacher to Harnack",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/schleiermacher_ueber-die-religion-deu_unger1799.txt",
+    "cic/texts/schleiermacher_on-religion_oman1893.txt",
+    "cic/texts/schleiermacher_der-christliche-glaube-bd1-deu_reimer1821.txt",
+    "cic/texts/ritschl_rechtfertigung-und-versoehnung-v1-v2-deu_marcus1870-1874.txt"
+   ]
+  },
+  {
+   "id": "the-french-school-of-spirituality",
+   "name": "The French school of spirituality",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893.txt",
+    "cic/texts/abelly_vie-de-s-vincent-de-paul-t1-fra_gaume1891.txt",
+    "cic/texts/berulle_oeuvres-completes-fra_migne1856.txt",
+    "cic/texts/olier_oeuvres-completes-fra_migne1856.txt"
+   ]
+  },
+  {
+   "id": "the-georgian-church-1517-1650",
+   "name": "The Georgian Church, 1517-1650",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/dowling_sketches-of-georgian-church-history_spck1912.txt",
+    "cic/texts/ioselian_short-history-of-the-georgian-church-eng_malan1866.txt"
+   ]
+  },
+  {
+   "id": "orthodox-slavs-and-romanians-under-ottoman-and-habsburg",
+   "name": "Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt",
+    "cic/texts/iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt",
+    "cic/texts/stojanovic_stari-srpski-zapisi-i-natpisi-knj1-srp-chu_beograd1902.txt"
+   ]
+  },
+  {
+   "id": "ruthenian-orthodoxy-before-1596-the-brotherhoods-and-the",
+   "name": "Ruthenian Orthodoxy before 1596: the brotherhoods and the Ostroh Bible",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/akty-zapadnoi-rossii_t3-1544-1587-rus_1848.txt",
+    "cic/texts/arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt"
+   ]
+  },
+  {
+   "id": "portuguese-and-friar-missions-of-the-swahili-coast-guinea",
+   "name": "Portuguese and friar missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/theal_records-of-south-eastern-africa-v2-por-eng-spa-lat-ita_1898.txt",
+    "cic/texts/guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt",
+    "cic/texts/almada_tratado-breve-dos-rios-de-guine-por_kopke1841.txt"
+   ]
+  },
+  {
+   "id": "brazil-and-dutch-brazil",
+   "name": "Brazil and Dutch Brazil",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/vicente-do-salvador_historia-do-brazil-por_rio1889.txt",
+    "cic/texts/kroniek-historisch-genootschap_jaargang-29-1873-nld_utrecht1874.txt",
+    "cic/texts/cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt",
+    "cic/texts/barlaeus-caspar_rerum-per-octennium-in-brasilia-lat_amsterdam1647.txt"
+   ]
+  },
+  {
+   "id": "maryland-the-catholic-colony-and-the-act",
+   "name": "Maryland, the Catholic colony and the Act",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/white-andrew_relatio-itineris-in-marylandiam-lat_dalrymple1874.txt"
+   ]
+  },
+  {
+   "id": "black-catholics-of-cartagena",
+   "name": "Black Catholics of Cartagena (Sandoval and Claver)",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt",
+    "cic/texts/fleuriau-bertrand-gabriel_vie-du-venerable-pere-pierre-claver-fra_paris1751.txt"
+   ]
+  },
+  {
+   "id": "palmares-and-the-quilombos",
+   "name": "Palmares and the quilombos",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/rocha-pitta-sebastiao-da_historia-da-america-portugueza-por_lisboa1730.txt"
+   ]
+  },
+  {
+   "id": "taki-onqoy-and-the-andean-revival",
+   "name": "Taki Onqoy and the Andean revival",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt",
+    "cic/texts/molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt"
+   ]
+  },
+  {
+   "id": "the-franciscan-missions-of-spanish-florida-and-new-mexico",
+   "name": "The Franciscan missions of Spanish Florida and New Mexico",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/benavides_memorial-que-fray-juan-de-santander-spa_1630.txt",
+    "cic/texts/benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+    "cic/texts/pareja_confessionario-en-lengua-castellana-y-timuquana-spa-tjm_1613.txt"
+   ]
+  },
+  {
+   "id": "the-caribbean-before-1815",
+   "name": "The Caribbean before 1815",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/du-tertre-jean-baptiste_histoire-generale-des-antilles-t1-fra_paris1667.txt",
+    "cic/texts/pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655.txt"
+   ]
+  },
+  {
+   "id": "japanese-lay-confraternities-and-the-catechists",
+   "name": "Japanese lay confraternities (the konfuraria) and the catechists",
+   "loggedIn": "era 7",
+   "sourceHeld": false,
+   "wanted": "a Jesuit or Japanese source on the lay confraternities and the catechists"
+  },
+  {
+   "id": "the-spanish-protestants-and-the-bible-of-the-bear",
+   "name": "The Spanish Protestants and the Bible of the Bear",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/reina_biblia-del-oso-with-amonestacion-spa_1569.txt",
+    "cic/texts/gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt",
+    "cic/texts/gonzalez-de-montes_artes-de-la-inquisicion-espanola-reformistas-antiguos-v5-spa_usoz1851.txt",
+    "cic/texts/schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt"
+   ]
+  },
+  {
+   "id": "the-black-confraternities-of-lisbon-and-seville",
+   "name": "The Black confraternities of Lisbon and Seville",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt",
+    "cic/texts/ortiz-de-zuniga_annales-eclesiasticos-y-seculares-de-sevilla-spa_1677.txt"
+   ]
+  },
+  {
+   "id": "the-radical-sects-of-the-english-revolution",
+   "name": "The radical sects of the English Revolution",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+    "cic/texts/berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt",
+    "cic/texts/winstanley_new-law-of-righteousnes_calvert1649.txt"
+   ]
+  },
+  {
+   "id": "eastern-christians-in-north-america-before-1906",
+   "name": "Eastern Christians in North America before 1906",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/russian-orthodox-american-messenger_1899-1900-rus-eng.txt"
+   ]
+  },
+  {
+   "id": "french-louisiana-and-the-illinois-country-1699-1803-s",
+   "name": "French Louisiana and the Illinois country, 1699-1803",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/hachard_relation-du-voyage-des-dames-religieuses-ursulines-fra_1872.txt",
+    "cic/texts/tranchepain_relation-du-voyage-des-premieres-ursulines-fra_shea1859.txt",
+    "cic/texts/tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887.txt",
+    "cic/texts/margry_decouvertes-et-etablissements-pt4-fra_1880.txt"
+   ]
+  },
+  {
+   "id": "the-cherokee-moravian-and-presbyterian-missions-worcester",
+   "name": "The Cherokee: Moravian and Presbyterian missions, Worcester, the Removal",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/boudinot-elias_address-to-the-whites_1826.txt",
+    "cic/texts/evarts-jeremiah_essays-on-the-present-crisis-william-penn_1829.txt",
+    "cic/texts/us-supreme-court_worcester-v-georgia-opinion_1832.txt",
+    "cic/texts/anderson-rufus_memoir-of-catharine-brown_1825.txt",
+    "cic/texts/schwarze_history-of-the-moravian-missions-among-southern-indian-tribes_1923.txt",
+    "cic/texts/worcester-boudinot_acts-of-the-apostles-chr_new-echota1833.txt"
+   ]
+  },
+  {
+   "id": "the-middle-and-southern-colonies-awakening",
+   "name": "The Middle and Southern colonies' awakening (Log College, Davies, the Separate Baptists at Sandy Creek)",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/alexander-archibald_biographical-sketches-of-the-log-college_1845.txt",
+    "cic/texts/semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt",
+    "cic/texts/purefoy_history-of-the-sandy-creek-baptist-association_1859.txt",
+    "cic/texts/north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt"
+   ]
+  },
+  {
+   "id": "a-regional-row-of-british-north-america-after-1763",
+   "name": "A regional row of British North America after 1763 (Loyalists, Black Loyalists, Methodists of Upper Canada, the Kirk)",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/methodist-magazine_volume-for-1798-with-memoirs-of-boston-king_whitfield1798.txt",
+    "cic/texts/playter_history-of-methodism-in-canada_1862.txt",
+    "cic/texts/gregg_history-of-the-presbyterian-church-in-the-dominion-of-canada_1885.txt"
+   ]
+  },
+  {
+   "id": "the-doukhobors-move-to-canada",
+   "name": "The Doukhobors' move to Canada",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/canada-parliament_papers-relating-to-the-holding-of-homestead-entries-by-doukhobors_1907.txt",
+    "cic/texts/tchertkoff_christian-martyrdom-in-russia_1897.txt",
+    "cic/texts/maude-aylmer_peculiar-people-the-doukhobors_1904.txt",
+    "cic/texts/novitskii_o-dukhobortsakh-rus_kiev1832.txt",
+    "cic/texts/bonch-bruevich_dukhobortsy-v-kanadskikh-preriiakh-rus_1918.txt",
+    "cic/texts/biriukov_dukhobortsy-sbornik-statei-rus_moskva1908.txt"
+   ]
+  },
+  {
+   "id": "catholic-spain-and-portugal-at-home-1650-1906",
+   "name": "Catholic Spain and Portugal at home, 1650-1906",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/menendez-pelayo_historia-de-los-heterodoxos-espanoles-t1-spa_1880.txt",
+    "cic/texts/balmes_el-protestantismo-comparado-con-el-catolicismo-t1-spa_barcelona1842.txt",
+    "cic/texts/iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851.txt"
+   ]
+  },
+  {
+   "id": "the-dutch-reformed-church-after-1650",
+   "name": "The Dutch Reformed Church after 1650",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/ypeij-dermout_geschiedenis-der-nederlandsche-hervormde-kerk-d3-nld_1824.txt",
+    "cic/texts/ypeij-dermout_geschiedenis-der-nederlandsche-hervormde-kerk-d4-nld_1827.txt",
+    "cic/texts/reitsma_geschiedenis-van-de-hervorming-en-de-hervormde-kerk-der-nederlanden-2e-druk-nld_1899.txt",
+    "cic/texts/hansen-maurice_reformed-church-in-the-netherlands-1340-1840_1884.txt",
+    "cic/texts/hervormde-kerk_algemeen-reglement-voor-het-bestuur-der-hervormde-kerk-nld_landsdrukkerij1816.txt"
+   ]
+  },
+  {
+   "id": "the-labadists-and-jean-de-labadie",
+   "name": "The Labadists and Jean de Labadie",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/schurman_eukleria-seu-melioris-partis-electio-lat_altona1673.txt",
+    "cic/texts/james-bartlett_labadist-colony-in-maryland_jhu1899.txt",
+    "cic/texts/danckaerts-sluyter_journal-of-a-voyage-to-new-york-1679-80_murphy1867.txt",
+    "cic/texts/sambuc_jean-de-labadie-sa-vie-et-ses-ecrits-fra_strasbourg1869.txt",
+    "cic/texts/desmarets_histoire-curieuse-de-la-vie-de-jean-de-labadie-fra_la-haye1670.txt"
+   ]
+  },
+  {
+   "id": "the-swiss-reformed-churches",
+   "name": "The Swiss Reformed churches",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/good-james-i_history-of-the-swiss-reformed-church-since-the-reformation_1913.txt",
+    "cic/texts/vinet_essai-sur-la-manifestation-des-convictions-religieuses-fra_paris1842.txt",
+    "cic/texts/vinet_essay-on-the-profession-of-personal-religious-conviction_1843.txt",
+    "cic/texts/malan_life-labours-and-writings-of-caesar-malan_nisbet1869.txt",
+    "cic/texts/maury-leon_le-reveil-religieux-dans-l-eglise-reformee-a-geneve-t2-fra_fischbacher1892.txt"
+   ]
+  },
+  {
+   "id": "the-church-of-ireland-and-the-ulster-presbyterians",
+   "name": "The Church of Ireland and the Ulster Presbyterians (with the Orange Order)",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/mant_history-of-the-church-of-ireland-v1_1840.txt",
+    "cic/texts/reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt"
+   ]
+  },
+  {
+   "id": "the-nineteenth-century-catholic-congregations",
+   "name": "The nineteenth-century Catholic congregations (Salesians and others)",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/bosco_storia-sacra-ita_speirani1847.txt",
+    "cic/texts/bosco_storia-ecclesiastica-ad-uso-della-gioventu-ita_oratorio1872.txt",
+    "cic/texts/bosco_life-of-dominic-savio_salesian-press1915.txt",
+    "cic/texts/villefranche_vie-de-dom-bosco-8e-ed-fra_bloud-barral1888.txt",
+    "cic/texts/heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt"
+   ]
+  },
+  {
+   "id": "the-prussian-union",
+   "name": "The Prussian Union",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt",
+    "cic/texts/foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt",
+    "cic/texts/wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860.txt",
+    "cic/texts/scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt"
+   ]
+  },
+  {
+   "id": "sir-thomas-more-and-john-fisher",
+   "name": "Sir Thomas More and John Fisher",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/more-thomas_utopia-lat-eng_lupton1895.txt",
+    "cic/texts/more-thomas_dialogue-of-comfort-against-tribulation_dolman1847.txt",
+    "cic/texts/roper-william_life-of-sir-thomas-more_singer1822.txt",
+    "cic/texts/fisher-john_english-works-pt1_mayor-eets1876.txt",
+    "cic/texts/bridgett_life-and-writings-of-sir-thomas-more_1891.txt"
+   ]
+  },
+  {
+   "id": "the-dissolution-of-the-monasteries-and-the-pilgrimage-of",
+   "name": "The Dissolution of the monasteries and the Pilgrimage of Grace",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt",
+    "cic/texts/english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt",
+    "cic/texts/dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt",
+    "cic/texts/dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt"
+   ]
+  },
+  {
+   "id": "william-laud-the-caroline-divines-lancelot-andrewes-and",
+   "name": "William Laud, the Caroline divines, Lancelot Andrewes and John Donne",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt",
+    "cic/texts/andrewes_ninety-six-sermons-v1_lact1841.txt",
+    "cic/texts/andrewes_preces-privatae-grc-lat_pickering1848.txt",
+    "cic/texts/andrewes_preces-privatae_brightman1903.txt",
+    "cic/texts/donne_devotions-upon-emergent-occasions_sparrow1923.txt",
+    "cic/texts/taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt"
+   ]
+  },
+  {
+   "id": "jenny-geddes-and-the-prayer-book-riot",
+   "name": "Jenny Geddes and the Prayer Book riot",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/baillie_letters-and-journals-v1_bannatyne1841.txt",
+    "cic/texts/gordon-james_history-of-scots-affairs-v1_spalding1841.txt",
+    "cic/texts/rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830.txt",
+    "cic/texts/church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt"
+   ]
+  },
+  {
+   "id": "the-venetian-interdict",
+   "name": "The Venetian Interdict (with Paolo Sarpi)",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607.txt",
+    "cic/texts/sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624.txt",
+    "cic/texts/sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626.txt",
+    "cic/texts/micanzio_vita-del-padre-paolo-ita_leida1646.txt",
+    "cic/texts/micanzio_life-of-the-most-learned-father-paul_moseley1651.txt"
+   ]
+  },
+  {
+   "id": "giordano-bruno",
+   "name": "Giordano Bruno",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/bruno-giordano_opere-italiane-v1-dialoghi-metafisici-ita_gentile1907.txt",
+    "cic/texts/bruno-giordano_opere-italiane-v2-dialoghi-morali-ita_gentile1908.txt",
+    "cic/texts/spampanato_vita-di-giordano-bruno-con-documenti-v2-ita_principato1921.txt",
+    "cic/texts/bruno-giordano_spaccio-della-bestia-trionfante-expulsion-of-the-triumphant-beast_1713.txt"
+   ]
+  },
+  {
+   "id": "the-spanish-armada",
+   "name": "The Spanish Armada",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/fernandez-duro_la-armada-invencible-t1-spa_rivadeneyra1884.txt",
+    "cic/texts/fernandez-duro_la-armada-invencible-t2-spa_rivadeneyra1885.txt",
+    "cic/texts/ribadeneira_confessiones-epistolae-aliaque-scripta-inedita-t2-spa-lat_mhsi1923.txt",
+    "cic/texts/laughton_state-papers-relating-to-the-defeat-of-the-spanish-armada-v1_navy-records1894.txt",
+    "cic/texts/laughton_state-papers-relating-to-the-defeat-of-the-spanish-armada-v2_navy-records1894.txt",
+    "cic/texts/allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt"
+   ]
+  },
+  {
+   "id": "moriscos-and-conversos-in-spain",
+   "name": "Moriscos and conversos in Spain",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857.txt",
+    "cic/texts/fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612.txt",
+    "cic/texts/lea_moriscos-of-spain_1901.txt",
+    "cic/texts/amador-de-los-rios_historia-de-los-judios-de-espana-y-portugal-t3-spa_1876.txt"
+   ]
+  },
+  {
+   "id": "rosicrucians-and-paracelsus",
+   "name": "Rosicrucians and Paracelsus",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/rosicrucian-manifestos_fama-fraternitatis-und-confessio-deu_danzig1615.txt",
+    "cic/texts/andreae-johann-valentin_chymische-hochzeit-christiani-rosencreutz-deu_zetzner1616.txt",
+    "cic/texts/vaughan-thomas_fame-and-confession-of-the-fraternity-of-r-c_calvert1652.txt",
+    "cic/texts/waite_real-history-of-the-rosicrucians_redway1887.txt",
+    "cic/texts/paracelsus_hermetic-and-alchemical-writings-v2_waite1894.txt",
+    "cic/texts/paracelsus_opera-buecher-und-schrifften-ander-theyl-deu_zetzner1616.txt"
+   ]
+  },
+  {
+   "id": "primoz-trubar-slovene-and-croatian-protestant-books",
+   "name": "Primoz Trubar, Slovene and Croatian Protestant books",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/trubar_primus-trubers-briefe-deu_elze1897.txt",
+    "cic/texts/trubar_catechismus-slv_morhart1555.txt",
+    "cic/texts/trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt"
+   ]
+  },
+  {
+   "id": "the-codex-alexandrinus",
+   "name": "The Codex Alexandrinus",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt"
+   ]
+  },
+  {
+   "id": "the-armenians-of-india",
+   "name": "The Armenians of India",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/seth_history-of-the-armenians-in-india_1897.txt"
+   ]
+  },
+  {
+   "id": "orthodoxy-in-siberia",
+   "name": "Orthodoxy in Siberia",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/imperial-archaeographic-commission_sibirskie-letopisi-rus_1907.txt",
+    "cic/texts/butsinskii_kreshchenie-ostiakov-i-vogulov-pri-petre-velikom-rus_kharkov1893.txt",
+    "cic/texts/makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866.txt",
+    "cic/texts/pravoslavnoe-missionerskoe-obshchestvo_sbornik-svedenii-o-pravoslavnykh-missiiakh-kn1-2-rus_moskva1872.txt",
+    "cic/texts/innokentii-veniaminov_pisma-kn2-1855-1865-rus_barsukov1898.txt",
+    "cic/texts/lansdell_through-siberia-5th-ed_sampson-low1883.txt"
+   ]
+  },
+  {
+   "id": "kateri-tekakwitha",
+   "name": "Kateri Tekakwitha",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/walworth-ellen_life-and-times-of-kateri-tekakwitha_peter-paul1891.txt",
+    "cic/texts/chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt",
+    "cic/texts/cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt",
+    "cic/texts/burtin_vie-de-catherine-tekakouitha-fra_1894.txt"
+   ]
+  },
+  {
+   "id": "the-acadians",
+   "name": "The Acadians",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/casgrain_collection-de-documents-inedits-sur-le-canada-t1-documents-sur-l-acadie-fra-eng_1888.txt",
+    "cic/texts/casgrain_collection-de-documents-inedits-sur-le-canada-t2-fra-eng_1889.txt"
+   ]
+  },
+  {
+   "id": "inca-garcilaso-de-la-vega",
+   "name": "Inca Garcilaso de la Vega",
+   "loggedIn": "era 7",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
+    "cic/texts/garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt"
+   ]
+  },
+  {
+   "id": "soren-kierkegaard",
+   "name": "Soren Kierkegaard",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt",
+    "cic/texts/kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929.txt",
+    "cic/texts/kierkegaard_selections-from-the-writings-of-kierkegaard_hollander1923.txt"
+   ]
+  },
+  {
+   "id": "n-f-s-grundtvig",
+   "name": "N. F. S. Grundtvig",
+   "loggedIn": "eras 8 and 9",
+   "sourceHeld": true,
+   "heldFiles": [
+    "cic/texts/grundtvig_udvalgte-skrifter-bd4-kirkens-gienmaele-dan_begtrup1906.txt",
+    "cic/texts/grundtvig_udvalgte-skrifter-bd5-om-religions-frihed-dan_begtrup1907.txt",
+    "cic/texts/grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt",
+    "cic/texts/danish-evangelical-lutheran-synods-in-america_hymnal-for-church-and-home_blair1927.txt"
+   ]
+  }
+ ]
+}

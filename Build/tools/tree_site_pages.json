@@ -244,6 +244,21 @@
     ]
    },
    {
+    "heading": "Named, with no source held yet",
+    "id": "named-no-source",
+    "paragraphs": [
+     "Some people, places and movements belong in the story, but the tree does not yet tell them. For these we hold no source that we have opened and read. So we give the name and no story.",
+     "A date or a place would need a source too. A name on this list has no date, no place and no claim.",
+     "A check of eras 7 to 9 named {{namedTotalCount}} such items. Since then the project's library has gathered texts for {{namedHeldCount}} of them. Those are waiting to be written up, and the list below leaves them out.",
+     "{{namedOpenSentence}}"
+    ],
+    "namedList": true,
+    "after": [
+     "The data file lists all {{namedTotalCount}}, and says which ones now have a source held:",
+     "https://www.churchfamilytree.com/data/named-no-source.json"
+    ]
+   },
+   {
     "heading": "Where the history ends",
     "paragraphs": [
      "The map runs to about 2010. Traditions that began after that will be added once enough time has passed.",
@@ -291,7 +306,9 @@
      "https://www.churchfamilytree.com/data/world-census.json",
      "https://churchinconversation.com/data/world-census.json",
      "The names that search accepts besides the tree's own, each with the line that shows it, sit in a second file with the same release number.",
-     "https://www.churchfamilytree.com/data/search-names.json"
+     "https://www.churchfamilytree.com/data/search-names.json",
+     "A third file, with the same release number, lists the items the tree names but does not yet tell. It says which of them have a source held.",
+     "https://www.churchfamilytree.com/data/named-no-source.json"
     ]
    },
    {

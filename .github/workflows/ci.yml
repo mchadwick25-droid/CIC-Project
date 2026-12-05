@@ -186,6 +186,7 @@ jobs:
               - 'tools/tests/validate_census_quotation_originals.test.mjs'
               - 'tools/tests/validate_census_card_layout.test.mjs'
               - 'tools/tests/validate_census_river_cards.test.mjs'
+              - 'tools/tests/validate_census_named_no_source.test.mjs'
               - 'tools/quote_renderings.json'
               - 'cic/texts/**'
               - 'cft-website/index.html'
