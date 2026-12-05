@@ -7399,3 +7399,310 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.
 
 **Approved (Mark, 2026-12-05).** Shown the method page's section and the data page's line as built, with three options (approve as written; name the 47 held items on the page too; change the wording), Mark chose "1": approved as written. The page names only the item with no source held; the 47 are given by count, and the data file names all 48.
+
+## Brief engine trial step one: the measure is the six live briefs, and the seats sit on Opus (Mark)
+
+**Date.** 2026-12-05
+
+**Mark's words.** On the six briefs the record listed as good: "i never saw these or approved them unless its a while ago". Asked to read them again: "a". On Polycarp, Nicaea and Tacitus, whose site text differed from the text in the judged set: "swap in the live versions". Then: "all six are good, why did they not pass the tests". On the seats' question of whose story a brief tells: "when we say the peoples story that is specificly for the traditions, profiles and stories are focused on people". On the failed briefs in the set: "stop looking back at failed attempts it is not helping". Later, on Nicaea: "yes nicia does need work".
+
+**What was done.** `Engine/judged/` holds the six as the site shows them, each with his verdict of 2026-12-05: five good, and Nicaea mixed. `Engine/steps/seats.md`: the seats ask whose story it was on a tradition only. The failed and mixed briefs stay in the folder and are no longer the measure.
+
+**Result.** Opus seats pass the five good briefs and block Nicaea: four of six hear it sum up the whole council in its second paragraph and then tell the same events again. Sonnet seats pass two of the five (Polycarp, Gregory of Tours). By Y4 the seats sit on Opus.
+
+**Not tested.** The plan check and the source check, since no brief in the set has research in the engine's form. Talking down: no seat answered yes on any brief.
+
+## Brief engine change order: a quote in modern English is tested for meaning, not wording (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "modern english is what is written that the review must allow for that and test the meaning, not literal word for word."
+
+**What changed.** Bar 8 no longer fails a quote for differing from the research file's wording. It fails a quote the research file does not hold, a rendering that drops or adds a clause, and a rendering a listener would understand differently from its original. `standard/rigor.md` says the same. The source checker already renders each quote from the original and compares; that step is unchanged.
+
+**Why.** The source checks on the six live briefs returned 21 sentences not held. Nine were quotes in modern English that kept the sense but differed from a printed translation or a source sheet's wording.
+
+**Not done.** The six source checks were run under the old wording and have not been rerun. The other twelve findings have not been confirmed against the sources.
+
+## Brief engine: a low reading grade asks the listeners, and the talking-down question was tested once (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark chose "a": a reading grade under 8 does not fail a brief. It asks the listeners whether the brief talks down, and their answer decides. Nothing in the engine changed.
+
+**Why.** Three of the six live briefs Mark judged good read under grade 8 (Polycarp 5.1, Nicaea 6.6, Basil 7.9), and on all three every listener answered that the brief does not talk down.
+
+**The test.** No listener had ever answered yes on any brief, so the question was unproven. A text was written to talk down on purpose, from the facts of the live Polycarp brief (`Engine/judged/polycarp-probe/`; reading grade 1.2, sentences averaging 5.9 words). Six Opus listeners heard it once. All six answered that it talks down, and the tally blocked it on bar 23.
+
+**Not tested.** The test text is an extreme case. Whether the listeners catch a brief that talks down only a little is not known.
+
+## Brief engine change order: a source finding stands only after a second reading (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked what should happen when the source check marks a sentence not held, Mark chose "a": a second fresh reader must fail to overturn the finding before it sends a brief back. Mark, the same day: "we are desining a self sustaining brief engine, not a specific brief."
+
+**What changed.** A new step page, `Engine/steps/second-reading.md`. It runs only when a source check has a finding. A fresh Opus hand starts from the view that the text is right and searches the whole Library for support. `Engine/checks/tally.py` counts a source finding only from the second reading's report, and stops if that report is owed and not written. The coordinator's order and pass rule say the same. The second reading belongs to its check's round and is not a round of its own.
+
+**Why.** On the six live briefs the first source check marked 13 sentences not held after the quote ruling. A second reading overturned seven of them. Most fell on Library lines the older research sheets did not hold.
+
+**Result on the six live briefs, after both readings.**
+
+| Brief | Sentences not held | Other findings that stand |
+|---|---|---|
+| Polycarp | 0 | none |
+| Montanism | 0 | none |
+| Basil of Caesarea | 0 | the reason he left Caesarea is missing (bar 15); Gregory's complaint against him is left out (bar 28) |
+| Tacitus | 2 | none |
+| Gregory of Tours | 2 | none |
+| Council of Nicaea | 2 | Arius's own side is left out; the hostility in Constantine's Easter letter is left out (bar 28) |
+
+**Not tested.** The engine's own research step. The second reading on a plan or a mend. Whether a second reading ever wrongly overturns a true finding: no third hand has read these.
+
+## Brief engine trial step two: the engine builds one tradition and one person from scratch, heard blind against our best (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "we need to test the engine, not old stuff." Then: "one tradition and one person, but do a blind test against our best one or each per our latest review strategy. build from scratch without any insight to the current build. this will give us a before and after against our best."
+
+**This replaces** the signed design's step two (Scattered Households plus one thin-record tradition, Opus and Fable authors).
+
+**How it runs.**
+
+- The best of each kind is the live brief that came through both source readings with nothing standing: Montanism (tradition) and Polycarp (person).
+- The engine builds both subjects through its own steps, in `Engine/work/`. Every hand is told it may read only the engine's pages, the Library and the brief's own work folder. No hand may open the live brief, the earlier research sheets, the judged set or the website.
+- The research hand gets the subject's identity from the census (name, kind, dates, place) and nothing else from it.
+- `Engine/models/` is empty, so the author has no model briefs.
+- Each new brief then gets the same tests the live one got: source check, second reading, six Opus listeners, the script. Mark hears each pair without being told which is which.
+
+**Not in this run.** The tree-overlap check, the card, the card check and release.
+
+**Added the same day.** Mark: "make sure they are written and reviewed independently, all tests before we compare". So: the author of one subject does not see the other; each checker and listener is a fresh hand that sees one text and no other report; no hand that tests a new brief sees the live one; and the new and live briefs are set side by side only after every test on the new brief is finished and its results are fixed in the work folder.
+
+## Brief engine change order: the plan and the brief each have two rounds (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked how the rounds should be counted, Mark chose "a": the plan and the brief each get their own rounds, two for the plan and then two for the brief.
+
+**What changed.** `Engine/steps/coordinator.md`, Rounds, and `Engine/checks/tally.py`. Before, a brief had three rounds in all and every plan test used one. Now a plan's rounds do not use the brief's. A plan or a brief that fails its second round goes to Mark.
+
+**Why.** In trial step two, Polycarp's plan failed its test twice on real faults. Under three rounds in all, a third plan test would have left no round to check the brief itself.
+
+**What it does not settle.** Polycarp's plan has now used both of its rounds, so under this rule it goes to Mark. Also found in the same run and not yet ruled on: the engine has no written step for a check that finds the research missed a held source; and at a plan test the listeners must be given the center as a separate file, opened only after their first answers.
+
+## Brief engine change order: the research is checked before any plan is written (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked where a missed source should be caught, Mark chose "a", and added: "give each plan one more round".
+
+**What changed.**
+
+- A new step, `Engine/steps/research-check.md`, after research and before the plan. A fresh Opus hand sweeps the Library its own way, lists each held source and each side the research file misses, and tests twelve rows and every Contested row. A research hand then completes the file.
+- `Engine/steps/source-check.md`, On a plan, no longer searches the Library for a missing source. A source found missing later is added to the research and is no fault of the plan.
+- `Engine/checks/tally.py` takes `ruling <plan|brief>`, which records one more round that Mark has ordered. `Engine/steps/coordinator.md` names both.
+
+**Cap ruling.** Polycarp's plan and Montanism's plan had each failed two rounds in trial step two. Mark ordered one more plan round for each. Each is recorded in its `Record.json`.
+
+**Why.** In trial step two each plan check searched the Library and found another held source the research had missed (for Polycarp, the Martyrdom of Pionius and a line of his own letter; for Montanism, five sources and then Clement). A missed source failed the plan, which its author could not mend.
+
+## Brief engine change order: research starts from the Library's map (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "we have done several rounds of research and source finding. so the library should be well sourced by tradition". Asked whether the engine's research should start from the Library's map, he chose "a for now, i will work with the library design thread to add other traditions links for future".
+
+**What changed.** `Engine/steps/research.md`, Sweep: the research hand first opens every work the Library's map lists for the subject (`cic/corpus-map/<census id>.yaml`; for a person, the entry it is told within), then searches the Library by name, and lists each held source the map lacks. `Engine/steps/research-check.md` checks the research file against the map too.
+
+**Why.** Every source the trial's checks called missed was already held. The research hand had searched the Library cold and not found it. The map lists 25 works for Montanism and 101 for the entry Polycarp is told within.
+
+**Known limit.** The map files a work under the traditions it was assigned to. Four sources the Montanism research missed (the Martyrdom of Pionius, Clement's Stromata, the Acts of Achatius, Justinian's Novels) are held but are not on the Montanism list. Mark is taking the links between traditions to the Library design thread. Until then the name search and the research check still carry that load.
+
+## Brief engine trial: cap ruling, one final check on the fixes (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans (Polycarp of Smyrna, Montanism) used the plan round he had ordered and did not pass. In both, all six listeners said the telling matches the center. Polycarp: three source findings stand (`Engine/work/polycarp-of-smyrna/round3/Plan-Second-Reading.md`). Montanism: five source findings stand, all on the plan's rows, and one listener heard a list (`Engine/work/montanism-the-new-prophecy/round3/Plan-Second-Reading.md`, `round3/seats/plan-skeptic.md`).
+
+**Ruling.** Offered a narrower plan test, one more full round, or no source check at the plan, Mark ruled: "one final check on the fixes".
+
+**What is done.** Each author mends only its standing findings and lists them in `Plan-Fixes.md`. A fresh checker tests those fixes and nothing else, and writes `Plan-Check.md`. The six listeners hear the short telling again, because the fixes touch it. The round is recorded with `tally.py ... ruling plan`. Under the cap ruling, these review files do not count toward the three.
+
+**Not changed.** The engine's plan test is as it was. Whether an ordered round should always be a check of the fixes is not ruled.
+
+## Brief engine change order: three full rounds, then one check of the fixes (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** When both trial plans had used their rounds, Mark ruled "one final check on the fixes", and then gave it as the rule: "after 3 full rounds of review and changes". Asked whether the rule holds for the plan only or for the plan and the brief, he chose both ("a").
+
+**What changed.**
+- `Engine/checks/tally.py`: the plan and the brief each have three full rounds (`ROUNDS = 3`). A third round that does not pass prints FIXES. `recheck <plan|brief>` records the one check of the fixes and prints PASS or MARK. `ruling` still records one more round Mark orders.
+- `Engine/steps/fixes.md` (new): the author mends only the findings that stand and lists each change; a fresh hand tests those changes and anything unlisted; the second reading runs on a finding; the six seats hear the mended text.
+- `Engine/steps/coordinator.md`, `steps/write.md`, `steps/plan.md`, `steps/source-check.md`, `steps/second-reading.md`: the order, the words the tally prints and the file names follow.
+- This replaces "the plan and the brief have two rounds each" (entry of the same date).
+
+**Why.** In the trial, each fresh full check of a plan found a new handful of faults, so full rounds alone did not end. A check held to the fixes did: both plans passed it with no finding and six of six seats.
+
+**Cost to watch.** A brief that fails now gets up to three full checks, where it had one and a recheck. The trial's usage ledgers will show what that costs.
+
+## Brief engine change order: a plan must fit its parts (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans passed their test, and both briefs written from them overran. Polycarp: two parts of 711 and 729 words, where a part runs to about 525; the author stopped and did not cut. Montanism: three parts at the limit, reached by moving thirteen of the plan's rows to the card, which `Engine/Length.md` forbids; the author reported it. The plan test had checked that each plan was true and was heard as a story. It had not checked that it fits.
+
+**Ruling.** Offered (a) fit as part of the plan, (b) higher tops for each kind, or (c) testing the briefs as they stood, Mark chose "a".
+
+**What changed.**
+- `Engine/steps/plan.md`: each part is told short in 110 words at most. A part that needs more will not fit its 525: the author sends the lightest pieces to their homes or adds a part inside the top, and does not squeeze the telling. Every row listed under a part is told in the brief.
+- `Engine/checks/tally.py`: the plan test fails a plan whose short telling of any part runs past 110 words (`TELLING = 110`).
+
+**Why 110.** In the trial, tellings of 115 to 154 words a part gave parts of 700 words and more.
+
+**For the two trial briefs.** Each author writes its plan again by weight to fit, inside the usual top, and the plan is tested again. The briefs already written are set aside unread by any checker.
+
+## Brief engine change order: the plan is small, and its test settles only what a plan settles (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans failed the one check of their fixes (`Engine/work/polycarp-of-smyrna/round6/Plan-Recheck-Second-Reading.md`, four findings; `Engine/work/montanism-the-new-prophecy/round6/Plan-Recheck-Second-Reading.md`, five). In every round all six seats heard each short telling as a story that matched its center, or came to after one mend. In every round the source check found about five new faults, nearly all in the plan's notes on what each row would be used for, and each mend made about as many again. The two plans had grown to 3,800 and 4,266 words. Usage stood near 4.2 and 4.9 million tokens with no tested brief.
+
+**Ruling.** Offered (a) a small plan tested only for what a plan settles, (b) one more plan round as it was, or (c) stopping the trial, Mark chose "A".
+
+**What changed.**
+- `Engine/steps/plan.md`, `Engine/templates/Plan.md`: a plan runs to 1,200 words at most. It names rows by number and never retells one. The out table names each piece and its home; the pointing clause is written in the brief.
+- `Engine/steps/source-check.md`, On a plan: the checker tests the center, the weights, the short telling and what is out, and nothing else. Rows are tested on the brief.
+- `Engine/checks/tally.py`: the plan test fails a plan past 1,200 words (`PLAN_WORDS`).
+
+**Why.** The plan's notes were a second draft of the brief that no listener hears. The brief says the same things in its final words and has its own three rounds of source checking, so the same claims were checked twice, and the first check could not finish.
+
+**For the two trial briefs.** Both plans go forward as they stand. Each author gets the findings that still stand as a list to mend while writing, and the brief's source checker is told to test each by name.
+
+## Brief engine change order: a list heard by one or two seats is mended in the brief (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Polycarp's brief failed its first full check. Two of six seats (reassessing, skeptic) heard part one as a list and named the sentences: paragraph two sums up his life and the brief then tells it again, and one sentence reports on the record (`Engine/work/polycarp-of-smyrna/seats/brief-reassessing.md`, `brief-skeptic.md`). The engine sent any list back to the plan, and the plan's rounds were spent.
+
+**Ruling.** Offered (a) mend it in the brief when fewer than three seats hear a list, (b) back to the plan as written, or (c) change the standard's rule that the center is said plainly in the first minute, Mark chose (a).
+
+**What changed.**
+- `Engine/checks/tally.py`: on a brief, a list heard by one or two seats gives MEND. Three or more, or the writers' story heard by three, gives PLAN.
+- `Engine/steps/coordinator.md`, `Engine/steps/write.md`, `Engine/steps/fixes.md`: the same rule in words.
+
+**Why.** A list one or two seats hear, at sentences they name, is a fault in those sentences. A list half the seats hear is a fault in the plan.
+
+## Brief engine change order: the lean order, with a token ceiling (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The two trial briefs spent 4.7 and 5.1 million tokens. On Polycarp, 60% went on testing the plan and gave the brief little: the seats heard a clean short telling almost every round, and the plan's source checks never settled. The research, the writing and the one full check of the brief cost about 1.7 million and gave nearly everything Mark preferred in his blind reading. An outside review then caught three faults the full check had missed: two were one witness's claim told as fact, and one was added in an unchecked mend.
+
+**Ruling.** Mark chose each of these, one at a time, then said "converged, auto mode".
+1. A plan is tested by two seats and the script, with no source check.
+2. No second reading. The author may dispute a finding, and the recheck rules on it.
+3. A brief has one full check, by two different checkers and six seats; one mend; one narrow recheck of what changed; then a short list to Mark.
+4. A ceiling the tally enforces: 2,000,000 tokens a brief, 2,500,000 for a tradition.
+
+**What changed.**
+- `Engine/steps/coordinator.md`: the new order, the four words (PASS, PLAN, MEND, MARK) and the ceiling.
+- `Engine/steps/claims-check.md` (new): the second checker. It opens no source and asks in whose voice each sentence is told, and what each date or order rests on.
+- `Engine/steps/recheck.md` (new): the one recheck of the mend. Only a seat whose answer blocked hears the brief again.
+- `Engine/steps/source-check.md`: On a plan is gone; On a mend is On a recheck.
+- `Engine/steps/plan.md`, `Engine/steps/write.md`, `Engine/steps/seats.md`, `Engine/steps/batch.md`: brought into line.
+- `Engine/checks/tally.py`, `Engine/checks/test_checks.py`, `Engine/checks/build_page.py`: `plan`, `brief` and `recheck` each count once (a plan twice); `Claims-Check.md` is required; three seats hearing a list goes to Mark; every step prints tokens spent beside the ceiling and none runs past it.
+- `Engine/steps/fixes.md` and `Engine/steps/second-reading.md` moved to `Archive/Church-Family-Tree-Brief-Engine-rounds-2026-12-05/`.
+
+**Replaces.** The entries of this date on three full rounds and a check of the fixes, on the second reading, and on the plan's source check.
+
+**Set by the thread, for Mark to change if he wishes.** The two plan seats are the seeker and the skeptic. A plan that fails is written again and tested once more before it goes to Mark. Kinds other than a tradition take the 2,000,000 ceiling.
+
+**Not yet tested.** The estimate of about 1.7 million tokens a brief. The first brief run in this order tests it.
+
+## Brief engine change order: a pointer only where it brings clarity or rigor; bar 29 (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** An outside review of the new Montanism brief flagged three sentences as interruptions: "who has his own page", "a teaching told in its own place", and "The reports tell of other customs among their women". Each was a pointing clause that bar 29 required for a piece the brief leaves out. Mark asked whether everything needs pointing when the supporting document is attached.
+
+**Ruling.** Not everything. Mark: "i dont mind a limited numer of pointers as it shows rigor, but not everything". Offered (a) at most one pointer in each part, woven into a sentence that also tells something, to a home that exists, (b) up to two, or (c) no fixed number, he chose (a), then weighed a floor of one, and settled it: "no, i don't want a minimun either, lets go with when it brings clairity or rigor".
+
+**What changed.**
+- `Engine/Bar.md`, line 29. Old: "A piece told in full whose home is another brief; or a piece left out with no clause that points to its home." New: "A piece told in full whose home is another brief; a pointer outside `Length.md`'s rule; a piece left out with no home listed."
+- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. The brief points to another home only where that makes the telling clearer or shows its rigor, with no number set. A pointer names the person or event in the story's own words, inside a sentence that also tells something. The brief never speaks of the site (Mark: "we do not talk system inside the brief"). The page gives one test question and four real sentences that pass or fail. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list gets no clause in the brief.
+- `Engine/templates/Card-Handover.md`: a new section, Told elsewhere, with each piece, its rows and its home.
+- `Engine/steps/write.md`: the author fills that section. `Engine/steps/card.md`: the card carries the list under Connections. `Engine/steps/claims-check.md`: the claims checker tests each pointer.
+
+**Why.** A pointer in every gap interrupts the telling and tells the listener nothing about the subject. One that clears up the telling, or shows the rigor behind it, earns its place. The card and the page's links carry the rest, so nothing left out is lost.
+
+**Replaces.** The line in this date's small-plan entry that the pointing clause is written in the brief.
+
+**For the two trial briefs.** Their pointing clauses are cut to this rule, and the other pieces go under Told elsewhere, when either brief next goes to its author.
+
+## Brief engine change order: the record check and the notes page, in code (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Eight outside suggestions for the engine. The thread's evaluation: two fit and cost no tokens a brief (cheap checks in code; a fixed notes page built by script), three are already in the engine, two would add hands or flatten the telling, and reusing verified passages waits until the lean order has run. Mark: "build 3 and 5".
+
+**What changed.**
+- `Engine/checks/check_record.py` (new). It finds a sentence of the brief with no row in `Evidence.md` and a row with no sentence; any talk of the site in the brief; and a source the brief stands on that the handover does not list, or one listed that no sentence uses. It also sets each research row's own words beside its source file at the lines cited, and prints what it does not find as `look` lines for the source checker to open first.
+- `Engine/checks/build_notes.py` (new). It builds the visitor's sources-and-notes page from `Card-Handover.md` and the Quotes table of `Evidence.md`, in five fixed sections: the old sources, the quotes, what the sources leave open, rough dates, told elsewhere. It copies and adds headings only, and leaves off the columns that hold rows, files and lines.
+- `Engine/checks/tally.py`: the full check and the recheck count a record out of step as a finding for the author.
+- `Engine/templates/Card-Handover.md`, `Engine/templates/Evidence.md`, `Engine/templates/Research.md`: the columns the notes page prints, written for a visitor; each source file named in backticks before its lines.
+- `Engine/steps/coordinator.md`, `Engine/steps/write.md`: where each script runs.
+
+**What the first run showed.** On the two trial briefs the script found 17 and 16 evidence rows out of step after their mends, and one source used by the Polycarp brief that its handover does not list. Of 105 research rows for Polycarp, all but four were found at their lines. Greek and Latin taken from scans often do not match letter for letter, which is why those are `look` lines and do not block.
+
+**Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does.
+
+**Where the notes page sits (Mark, the same day).** Asked whether a visitor sees the notes page or the card, Mark: "Both, the notes page as a switch to open in the read along text (end) that is set in the card". `Engine/steps/card.md`: the card holds the read-along text, and a switch at its end opens the notes page, in place of the short list of sources. The switch is not yet built on the site.
+
+## Brief engine change order: seventeen fixes from the Scattered Households run (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The first brief run in the lean order, a tradition (the Scattered Households), whose recheck passed. With it came the hands' own reports of what in the engine was wrong or unclear, Mark's own reading of the brief, and an outside review. Mark: "then put the engine fixes into an engine PR", and "i am not writing, this is about an engine building self sufficiant briefs". On sorting them: "just make sure they are problems and not shadows or nit picking". Shown seventeen items, each with options and a recommendation, Mark: "yes, approve as recommended, build the PR".
+
+**Bar change order.** Items 1 and 4 change Bar 7, 18 and 21, by Mark's named change order for `Engine/Bar.md`. To stay within its 1,100 words, three lines that only restated other pages were trimmed: line 3's "every check judges against it", Bar 14's "a seat hears this as a list" (said in `Engine/steps/seats.md`), and Bar 3's "a guess told as the record" (Inferential-Thin is named on the same line).
+
+**What changed.**
+1. A work is first spoken of by its own title, and an unknown writer, date or place is said plainly: `Engine/standard/witness-aloud.md`, `Engine/standard/craft.md` (Nothing machine-made), `Engine/Bar.md` 21.
+2. One writer's words are not stretched to every community, or a habit to always: `Engine/standard/rigor.md` (The size of a claim), `Engine/steps/claims-check.md` question 4.
+3. The short description says where the entry's name is the tree's own: `Engine/steps/card.md`, Census rules.
+4. Two writers of one place are told apart, and a source of unknown place never stands under a place: `Engine/standard/craft.md` (Names), `Engine/standard/rigor.md`, `Engine/Bar.md` 7 and 18.
+5. A recheck that sees a sentence leaving a listener believing something false outside the mend gives it as a finding, never a note: `Engine/steps/recheck.md`.
+6. A hand that runs on is counted by its rise since its last report (`usage --continued`): `Engine/checks/tally.py`, `Engine/steps/thread.md`. The run showed the reported number is cumulative: the author's resumed numbers rose from 292,241 to 294,865 over one turn of five tool calls.
+7. A seat opens part one alone and puts its answer on file before part two: `Engine/steps/seats.md`.
+8. The research hand searches the census by the subject's names for where it is already told: `Engine/steps/research.md`.
+9. The research check reads the census entry, counts a passage with no row as missed, and a fresh Opus hand mends: `Engine/steps/research-check.md`.
+10. The plan and the write read models only where any are held, and the batch page says how a model is filed once Mark names one: `Engine/steps/plan.md`, `Engine/steps/write.md`, `Engine/steps/batch.md`.
+11. A row listed under a part is told in that part, and a script gathers the waiting list (`tally.py --waiting`): `Engine/steps/plan.md`, `Engine/Length.md`, `Engine/steps/batch.md`, `Engine/checks/tally.py`.
+12. The claims check takes who a witness is from Sources held, and no longer reports `not_held`: `Engine/steps/claims-check.md`.
+13. The source check reads `Card-Handover.md`: `Engine/steps/source-check.md`.
+14. The coordinator, never the hand, runs the recheck count: `Engine/steps/recheck.md`.
+15. A word the census uses anywhere is no misspelling: `tools/check_tree_overlap.py`, with a test in `tools/tests/test_check_tree_overlap.py`.
+16. A reading-grade alarm prints beside the seats' talks-down count: `Engine/checks/tally.py`.
+
+Tests for `--continued`, `--waiting` and the alarm line are in `Engine/checks/test_checks.py`.
+
+**Not done.**
+- Item 17, shared lines in two briefs written in the same words, is not put in the engine. It would work against the sameness check (`Engine/steps/batch.md`, bar 17), the write step's rule that models are never read for words to reuse, and bar 29's one home for each piece. Two briefs that contradict each other are already blocked by bar 22, and item 8 lets the research note where another brief tells a piece.
+- Item 10: no brief is named a model. Mark has not named one, so `models/` stays empty.
+- The judged set (`Engine/README.md`, Changing the engine, step 3) has not been run on these changes. Mark to decide; the estimate is 1.4 to 2.1 million tokens for one sitting with a source check on each brief.
+
+## Brief engine change order: the close, and the core of their own sources (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Two gaps the seventeen fixes left open after the Scattered Households run. First, the engine's only route after a recheck with open findings was MARK, and Mark was asked to supply wording. Second, two of the four things Mark asked to recover from the live brief (the Didache's Two Ways; Ignatius on bishop, elders and deacons) were not in the research, though both sources were swept and used. A third (the Sunday reading of the apostles' memoirs and the prophets) was in the research and was cut for length, untested. Mark's words: "i am not writing, this is about an engine building self sufficiant briefs"; "just make sure they are problems and not shadows or nit picking"; "yes, draft the two fixes"; "yes, approve both as recommended" (the close runs whenever findings are open and no seat blocks; the research check opens the parts research set aside).
+
+**What changed.**
+- The close. `Engine/steps/recheck.md`: the recheck prints PASS, CLOSE or MARK; on CLOSE the close runs once, and what still stands reaches Mark as a choice for each line, the sentence as it stands or the checker's words, never wording to write. `Engine/steps/write.md`: the author's Close. `Engine/Bar.md`, How findings are given: the test for the close, misled or lost as the sentence stands (named change order; the notes sentence tightened to make room). `Engine/steps/coordinator.md`: the order and the hands. `Engine/templates/Evidence.md`: The close table. `Engine/checks/tally.py`: `close` and `settled`. `Engine/checks/build_page.py`: the close check on Mark's page. The three-round cap holds: three reviews, two revisions.
+- The core of their own sources. `Engine/Focus.md`: each of their own sources is weighed whole, with its core rows. `Engine/steps/research.md`, `Engine/templates/Research.md`: the Core of their own sources table. `Engine/steps/research-check.md`: a bearing part with no core row counts as missed. `Engine/checks/check_record.py`: a core row neither told nor sent home blocks (bar 29); one sent home is a `look` line. `Engine/steps/source-check.md`: the source check weighs each core row left out. `Engine/Length.md`: "Nothing is ever cut for length" moved out of a broken table row into its own paragraph, unchanged.
+
+**Cost per brief (estimates).** The close: nothing when the recheck passes; about 120,000 to 150,000 when it runs. The core table and its check: about 35,000 to 80,000.
+
+**Not done.** The judged set (README step 3) was not run for this change or the seventeen before it. Mark: "i am not concerned about what has been judged in the past, i want to know if the engine will give a significant improvement". The next brief tests the changes.

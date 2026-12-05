@@ -16,12 +16,12 @@ If there is no room to explain it, leave it out. If the old sources never explai
 
 ## Names
 
-Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed. Spell each name as the census spells it.
+Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed. Spell each name as the census spells it. Two writers of one place are told apart by more than the place: their time, their work or their side.
 
 ## Nothing machine-made
 
 - No moral or summing-up close.
-- No sentence that only says what is missing, except where Explain it allows one.
+- No sentence that only says what is missing, except where Explain it or `standard/witness-aloud.md` allows one.
 - No "not X but Y" turn, no dash for drama, no question asked only to answer it.
 - No stock word: legacy, profound, testament, tapestry, enduring, remarkable.
 - Hold the listener with what happened and what people said, never with the narrator's drama.

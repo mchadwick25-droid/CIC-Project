@@ -72,6 +72,22 @@ def tree_names(census: dict) -> set[str]:
     return names
 
 
+def strings(value) -> list[str]:
+    """Every string anywhere in a census value: card, timeline and notes included."""
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [s for v in value.values() for s in strings(v)]
+    if isinstance(value, list):
+        return [s for v in value for s in strings(v)]
+    return []
+
+
+def tree_words(census: dict) -> set[str]:
+    """Every word the census uses, folded: a word the tree already writes is no misspelling."""
+    return {w for s in strings(census) for w in fold(s).split()}
+
+
 def read_allow(path) -> dict[str, set[str]]:
     """slug -> folded quotes the slate allows that brief to reuse."""
     allow: dict[str, set[str]] = {}
@@ -95,8 +111,8 @@ def check(briefs: dict[str, str], census: dict, allow: dict[str, set[str]] | Non
     others = stories(census)
     for slug, text in briefs.items():
         others[slug] = text
-    known = tree_names(census)
-    candidates = {fold(k): k for k in known if len(k) >= MIN_NAME_LEN}
+    known = tree_words(census)
+    candidates = {fold(k): k for k in tree_names(census) if len(k) >= MIN_NAME_LEN}
     result = {}
     for slug, text in briefs.items():
         shared, reused = [], []
@@ -107,7 +123,7 @@ def check(briefs: dict[str, str], census: dict, allow: dict[str, set[str]] | Non
                 (reused if allowed(fq, (allow or {}).get(slug, set())) else shared).append({"quote": q, "in": hits})
         spelling = []
         for n in sorted(names_in(text)):
-            if len(n) < MIN_NAME_LEN or n in known:
+            if len(n) < MIN_NAME_LEN or fold(n) in known:
                 continue
             close = difflib.get_close_matches(fold(n), list(candidates), n=3, cutoff=CLOSE)
             if close:

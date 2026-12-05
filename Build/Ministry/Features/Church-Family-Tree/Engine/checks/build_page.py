@@ -21,10 +21,11 @@ import check_brief  # noqa: E402
 
 FILES = [
     ("The plan", "Plan.md"),
-    ("The plan, source-checked", "Plan-Check.md"),
     ("The source check", "Source-Check.md"),
+    ("The claims check", "Claims-Check.md"),
     ("The evidence record", "Evidence.md"),
     ("The recheck of the mend", "Recheck.md"),
+    ("The close", "Close-Check.md"),
     ("The card check", "Final_Check.md"),
 ]
 STYLE = (

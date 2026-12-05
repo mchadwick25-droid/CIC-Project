@@ -7,8 +7,10 @@ One line for each sentence of the brief, in order.
 
 ## Quotes
 
-| Quote as it stands in the brief | File and lines of the printed wording | Original-language line |
-|---|---|---|
+The first three columns are printed on the visitor's notes page as written.
+
+| Quote as it stands in the brief | Whose words, and the work that keeps them | Rendered from (Greek, Latin, the printed English) | Rows | File and lines of the printed wording | Original-language line |
+|---|---|---|---|---|---|
 
 ## Changed in the mend
 
@@ -19,3 +21,8 @@ One line for each sentence of the brief, in order.
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
+
+## The close
+
+| Finding, with its bar number | Changed or disputed | Before | After, or why no listener is misled or lost | Rows |
+|---|---|---|---|---|
