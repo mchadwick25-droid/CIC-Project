@@ -5,6 +5,10 @@
     {
       "stage": "plan",
       "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -15,6 +19,8 @@
     "author-plan": 152690,
     "plan-seeker": 20291,
     "plan-skeptic": 20485,
-    "author-plan2": 165662
+    "author-plan2": 165662,
+    "plan2-seeker": 20191,
+    "plan2-skeptic": 20601
   }
 }
