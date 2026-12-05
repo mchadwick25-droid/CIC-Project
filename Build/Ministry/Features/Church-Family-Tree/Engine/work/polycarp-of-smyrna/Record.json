@@ -72,9 +72,13 @@
     "source-check": 200000,
     "second-reading": 150000,
     "mend": 120000,
-    "mend-3-sentences": 45000
+    "mend-3-sentences": 45000,
+    "card": 342014
   },
   "ordered": {
     "plan": 2
+  },
+  "reported": {
+    "card": 342014
   }
 }
