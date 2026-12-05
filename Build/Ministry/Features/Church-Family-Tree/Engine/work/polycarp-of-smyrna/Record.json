@@ -76,7 +76,8 @@
     "card": 342014,
     "card-check": 197377,
     "tells-check": 97308,
-    "tells-mend": 132230
+    "tells-mend": 132230,
+    "ai-skeptic": 23387
   },
   "ordered": {
     "plan": 2
@@ -85,6 +86,7 @@
     "card": 342014,
     "card-check": 197377,
     "tells-check": 97308,
-    "tells-mend": 132230
+    "tells-mend": 132230,
+    "ai-skeptic": 23387
   }
 }

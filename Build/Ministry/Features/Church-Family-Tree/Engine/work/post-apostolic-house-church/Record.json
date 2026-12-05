@@ -49,7 +49,8 @@
     "card": 405400,
     "card-check": 227863,
     "tells-check": 100776,
-    "tells-mend": 140332
+    "tells-mend": 140332,
+    "ai-skeptic": 24759
   },
   "ordered": {
     "recheck": 1
@@ -58,6 +59,7 @@
     "card": 405400,
     "card-check": 227863,
     "tells-check": 100776,
-    "tells-mend": 140332
+    "tells-mend": 140332,
+    "ai-skeptic": 24759
   }
 }
