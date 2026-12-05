@@ -9,7 +9,7 @@
 3. Read the models of your kind, where any are held, for how a brief sounds, never for words to reuse.
 4. A brief of one part is `<slug>.brief.txt`. A brief in parts is `<slug>.part1.txt`, `<slug>.part2.txt` and so on, with `<slug>.titles.txt` holding one title to a line. Separate paragraphs with a blank line.
 5. Fill `Evidence.md` as you write, and keep it in step through every mend: `python checks/check_record.py work/<slug>` must find a row for each sentence.
-6. Run `python checks/check_brief.py work/<slug>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences).
+6. Run `python checks/check_brief.py work/<slug>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences), and each tell (`standard/craft.md`, Nothing machine-made).
 7. Re-read your work for the three faults (`standard/rigor.md`), then against each line of `Bar.md`.
 8. Fill `Card-Handover.md`. Under Told elsewhere, list every piece the plan sends out. Point to another home only where it brings clarity or rigor (`Length.md`).
 

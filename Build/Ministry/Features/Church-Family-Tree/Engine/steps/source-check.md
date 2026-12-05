@@ -27,7 +27,7 @@ Read the brief and `Evidence.md`. Write `Source-Check.md`.
 
 For `steps/recheck.md`. Read each sentence listed as changed or added, with the sentence on either side.
 
-1. Test each with the tests above, and against bar 6 and bar 4 as `steps/claims-check.md` reads them.
+1. Test each with the tests above, and against bar 4, 6 and 17 as `steps/claims-check.md` reads them.
 2. Rule on each finding listed under Disputed: it stands or falls, with one line of reason. One that stands unmended is open.
 3. Weigh each row the mend took out, as the `look` lines of `checks/check_record.py` list them. Out by weight to its one home is no finding. Cut for length is a bar 27 or 28 finding (`Length.md`).
 

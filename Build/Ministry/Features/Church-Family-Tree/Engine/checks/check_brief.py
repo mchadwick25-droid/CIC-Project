@@ -8,8 +8,9 @@ A folder named for its slug holds `<slug>.brief.txt`, or `<slug>.part1.txt`,
 Exit 1 when a hard limit is broken: reading grade past 10 or reading ease
 under 60, names left out (standard/accessibility.md, Reading level). Each
 sentence past 25 words is listed for the source checker (standard/telling.md,
-Sentences). A grade under 8 or an average sentence under 12 words is an alarm
-(standard/accessibility.md, The floor). Every other line is for the author.
+Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
+for the claims check to rule on (steps/claims-check.md). A grade under 8 or an
+average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Every other line is for the author.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ PART_WORDS = 525
 
 SENTENCE_END = re.compile(r"(?<=[.!?])[\"”’]?\s+")
 QUOTED = re.compile(r"\"[^\"]*\"|“[^”]*”")
+QUOTE_MARK = "[quote]"
 REPORTING = re.compile(r"\b(?:wrote|writes|told|tells|said|says|reported|reports|recorded|records|described|describes)\b", re.I)
 TELLS = {
     "stock word": re.compile(r"\b(?:legacy|profound(?:ly)?|testament|tapestry|enduring|remarkabl[ey])\b", re.I),
@@ -37,7 +39,27 @@ TELLS = {
     "dash": re.compile(r"(?<!\d)[—–](?!\d)|\s-\s"),
     "question": re.compile(r"\?"),
     "the Jews": re.compile(r"\bthe Jews\b"),
+    "filler word": re.compile(r"\b(?:simply|indeed|in fact|truly|very|really|actually|quite|clearly|certainly|of course|ultimately|deeply)\b", re.I),
+    "summing-up opener": re.compile(r"^(?:So|Thus|In short|In the end|In this way|(?:That|This|Such) (?:is|was|were))\b(?! that\b)"),
 }
+LIST_ITEM = 12
+OPENS_SETTING = re.compile(r"^(?:at|in|on|from|under|after|before|around|about|early|late|later|when|by|across|generations|centuries|half|writing)\b", re.I)
+WORD = re.compile(r"[A-Za-z0-9][A-Za-z0-9'’-]*")
+STOP = set("""a an the and or but nor so yet for of to in on at by from with as into onto upon over under about after before
+around across through than then that this these those there here it its he his him she her they them their we our us you your
+i me my who whom whose which what when where why how is was were be been being are am has had have do did does not no
+all any each every some such one also only own same other others more most very can could would should may might must shall
+will said says say wrote writes told tells""".split())
+SAID_AGAIN = 4
+DATE_WORDS = {"year", "years", "emperor", "reign", "century"}
+BARE = 9
+REPORT_TAG = re.compile(r"^(?:\S+ ){0,3}(?:wrote|writes|said|says|added|replied|reports|answered)$|^(?:by (?:his|her|their) own account|in (?:his|her|their) words)$", re.I)
+OPENS_CLAUSE = re.compile(r"^(?:who|whom|whose|which|where|when|since|because|though|although|while|if|as)\b", re.I)
+
+
+def unquote(text: str) -> str:
+    """The narrator's own words: each quote set to a mark, keeping the stop that ends it."""
+    return QUOTED.sub(lambda m: QUOTE_MARK + (m.group(0)[-2] if m.group(0)[-2:-1] in ".!?" else ""), text)
 
 
 def sentences(text: str) -> list[str]:
@@ -75,16 +97,85 @@ def check(text: str) -> tuple[list[str], list[str], list[str]]:
         count = len(sentences(paragraph))
         if count > PARAGRAPH_MAX:
             looks.append(f"paragraph {i} has {count} sentences (target 1 to {PARAGRAPH_MAX})")
-    unquoted = sentences(QUOTED.sub("", text))
+    unquoted = sentences(unquote(text))
     for s in unquoted:
         for label, pattern in TELLS.items():
             if pattern.search(s):
                 looks.append(f"{label}: {s[:70]}")
+        if is_list_of_three(s):
+            looks.append(f"pattern of three: {s[:70]}")
+        if is_bare(s):
+            looks.append(f"short line with no one in it: {s[:70]}")
     summary = f"{len(text.split())} words, {len(sents)} sentences, mean {mean:.1f}"
     if score:
         summary += f", grade {score.fk_names_out:.1f}, ease {score.fre_names_out:.1f} (names left out)"
     summary += f", {sum(1 for s in unquoted if REPORTING.search(s))} sentences with a reporting verb"
     return failures, alarms, [summary] + looks
+
+
+def content(sentence: str) -> set[str]:
+    """The sentence's own words, cut to their first five letters."""
+    return {w.lower()[:5] for w in WORD.findall(sentence) if w.lower() not in STOP}
+
+
+def is_list_of_three(sentence: str) -> bool:
+    """Three in a row (standard/craft.md, Nothing machine-made): short items, "X, Y and Z", or three clauses, "A, B, and C"."""
+    segments = [seg.strip() for seg in re.split(r"[,;:]", sentence.replace(QUOTE_MARK, "").rstrip(".!?")) if seg.strip() and not REPORT_TAG.match(seg.strip())]
+    for i in range(len(segments) - 1):
+        first, second = segments[i], segments[i + 1]
+        third = segments[i + 2] if i + 2 < len(segments) else ""
+        pair = re.fullmatch(r"(\S+(?: \S+){0,3}) (?:and|or) (\S+(?: \S+){0,4})", second)
+        if pair and not (i == 0 and OPENS_SETTING.match(first)):
+            return True
+        if len(second.split()) <= 4 and re.fullmatch(r"(?:and|or) \S+(?: \S+){0,4}", third) and not (i == 0 and OPENS_SETTING.match(first)):
+            return True
+        clauses = (first, second, third[4:] if third.startswith("and ") else "")
+        if all(3 <= len(c.split()) <= LIST_ITEM for c in clauses) and not OPENS_CLAUSE.match(first):
+            return True
+    return False
+
+
+def is_bare(sentence: str) -> bool:
+    """A short line with no name, number or quote in it: a signpost, a filler or a moral more often than an act."""
+    words = sentence.split()
+    return len(words) < BARE and QUOTE_MARK not in sentence and not re.search(r"\d", sentence) and not any(w[:1].isupper() for w in words[1:])
+
+
+def said_again(parts: list[tuple[str, str]]) -> list[str]:
+    """Each run of SAID_AGAIN words or more in the narrator's voice that an earlier sentence already used."""
+    seen: set[tuple[str, ...]] = set()
+    looks: list[str] = []
+    for label, text in parts:
+        for s in sentences(unquote(text)):
+            words = [w.lower() for w in WORD.findall(s.replace(QUOTE_MARK, " "))]
+            grams = [tuple(words[i:i + SAID_AGAIN]) for i in range(len(words) - SAID_AGAIN + 1)]
+            runs: list[list[int]] = []
+            for i in (i for i, g in enumerate(grams) if g in seen):
+                if runs and i <= runs[-1][1]:
+                    runs[-1][1] = i + SAID_AGAIN
+                else:
+                    runs.append([i, i + SAID_AGAIN])
+            runs = [r for r in runs if sum(w not in STOP | DATE_WORDS for w in words[r[0]:r[1]]) >= 2]
+            if runs:
+                said = "; ".join(" ".join(words[a:b]) for a, b in runs)
+                looks.append(f"phrase used again in {label} ({said}): {s[:70]}")
+            seen |= set(grams)
+    return looks
+
+
+def openings_and_closes(parts: list[tuple[str, str]]) -> list[str]:
+    """Each later part's first sentence beside part one's first minute, and each part's last sentence."""
+    looks: list[str] = []
+    first_minute = content(" ".join(parts[0][1].split()[:150])) if parts else set()
+    for i, (label, text) in enumerate(parts):
+        sents = sentences(text)
+        if not sents:
+            continue
+        if i:
+            shared = sorted(content(sents[0]) & first_minute)
+            looks.append(f"{label} opens (words of part one's first minute: {', '.join(shared) or 'none'}): {sents[0][:70]}")
+        looks.append(f"{label} closes: {sents[-1][:70]}")
+    return looks
 
 
 def parts_of(target: Path) -> tuple[Path, list[tuple[str, str]]]:
@@ -115,6 +206,7 @@ def run(target: Path) -> tuple[bool, list[str]]:
         lines += [f"FAIL  {line}" for line in failures]
         lines += [f"ALARM {line}" for line in alarms]
         lines += [f"look  {line}" for line in looks[1:]]
+    lines += [f"look  {line}" for line in openings_and_closes(parts) + said_again(parts)]
     return failed, lines
 
 
