@@ -1,0 +1,9 @@
+findings: 5
+
+| Part.Paragraph.Sentence | The sentence, quoted exactly | Bar (12 or 17) | The tell |
+|---|---|---|---|
+| 1.2.1 | Polycarp gave his long life to Christ and to the churches. | 17 | An abstract summing-up line. Nobody acts and nothing is said; it reads as the narrator's tribute, a wise-sounding eulogy, set in place of what he did. The concrete center that follows carries the sense without it. |
+| 1.2.2 | He held to the word handed down from the beginning, and urged the church at Philippi to mercy, honesty with money and Christ's own endurance. | 17 | A pattern of three the record does not set. The letter's counsel is spread across many rows (R4, R8, R13 and others), and the brief rounds it to three abstract virtues for rhythm. "Christ's own endurance" also comes back as the narrator's phrase in 1.7.3. |
+| 2.1.1 | Polycarp, bishop of Smyrna, was a very old man, still holding to the word handed down, when the crowd at the city's games turned on him. | 12 | The later part opens by saying the center again ("still holding to the word handed down", "a very old man"). The crowd turning on him comes only as a trailing clause, so the part does not open on one moment from the record. |
+| 2.1.1 | Polycarp, bishop of Smyrna, was a very old man, still holding to the word handed down, when the crowd at the city's games turned on him. | 17 | Phrases used again. "Polycarp, bishop of Smyrna", "a very old man" and "the word handed down" repeat the narrator's own words from part one (1.1.1, 1.2.3, 1.2.2). A later part may bring a person back only in fresh words. |
+| 2.5.2 | So Polycarp was betrayed by his own household. | 17 | A "So" summing-up line. It ties off the sentence before it (a servant confessed under torture) and adds nothing new. The row's "thus" belongs to "he could not stay hidden", which the brief drops. |
