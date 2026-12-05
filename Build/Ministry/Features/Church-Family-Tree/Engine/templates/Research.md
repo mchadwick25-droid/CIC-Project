@@ -11,8 +11,17 @@ Kind: · Census id: · Date gathered:
 
 ## Rows
 
+Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.
+
 | Row | The source's own lines, word for word | Rendering, where the lines are not modern English | The place and time it speaks of | Source id, file and lines | Confidence (Documented, Widely Accepted, Dominant Modern Reconstruction, Contested, Inferential-Thin) | Theme | Home | Told elsewhere on the tree |
 |---|---|---|---|---|---|---|---|---|
+
+## Core of their own sources
+
+Each of their own sources, whole (`Focus.md`, Their own weight).
+
+| Source id | What it is chiefly about, in a line | Its parts, with lines: what each is about, and its rows, or why it does not bear on the subject | Core rows: those that carry what it is chiefly about |
+|---|---|---|---|
 
 ## Their own weight
 
@@ -23,12 +32,12 @@ Where the surviving record is lopsided, and why:
 
 ## Dates, worded for the brief
 
-| Event | Wording the brief may use | Fixed, worked out, or rough | Rows |
-|---|---|---|---|
+| Event | Wording the brief may use | Fixed, worked out, or rough | Their own reckoning, for the notes page | Rows |
+|---|---|---|---|---|
 
 ## Quotes offered
 
-| Quote, as printed | File and lines | Original-language line, or "not held" | Rendering in today's English | Home |
+| Quote, as printed | File and lines | The original, with its file and lines, or "not held" once the Library is searched | Rendering in today's English, made from the original where held | Home |
 |---|---|---|---|---|
 
 ## Connections

@@ -125,6 +125,18 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
+.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+.brief-part:hover{color:var(--action-hover);border-color:currentColor}
+.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
+.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
+.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
+.part-stop[hidden]{display:none}
+.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
 .tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
 details.tl-period{border-bottom:1px solid var(--rule)}
 details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
@@ -556,6 +568,65 @@ function factsHtml(rows) {
 // The one control on a page's timeline: open or close every period at once. Without script the periods still open one by one.
 const TIMELINE_SCRIPT = "document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});";
 
+// A brief's paragraphs, split on a blank line, as the map card and Build/tools/align_tree_narration.py split them,
+// so the paragraph times line up with the page.
+const briefParagraphs = text => text.split('\n\n').map(p => p.trim());
+
+// A brief told in parts (census briefParts): each part's title, its first paragraph and how many it holds. A list
+// whose counts do not add up to the brief's paragraphs is ignored, and the brief reads as one.
+function briefPartsOf(movement, count) {
+  const list = movement.briefParts;
+  if (!Array.isArray(list) || list.length < 2) return null;
+  let start = 0;
+  const parts = list.map(p => { const part = { title: p.title, start, count: p.paragraphs }; start += p.paragraphs; return part; });
+  return start === count ? parts : null;
+}
+
+function readingHtml(paras, parts) {
+  const para = p => `<p>${escapeHtml(p)}</p>`;
+  if (!parts) return paras.map(para).join('');
+  return parts.map((part, i) => `<h3 class="brief-part-title" id="part-${i + 1}" tabindex="-1">${i + 1} · ${escapeHtml(part.title)}</h3>${paras.slice(part.start, part.start + part.count).map(para).join('')}`).join('');
+}
+
+function partButtonsHtml(parts) {
+  return `<div class="brief-parts" role="group" aria-label="Parts of the brief">${parts.map((part, i) => `<button type="button" class="brief-part" data-para="${part.start}">${i + 1} · ${escapeHtml(part.title)}</button>`).join('')}</div>`;
+}
+
+// A released brief's sources-and-notes page, built at release by the engine's checks/build_notes.py into tree/notes/.
+const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
+const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
+  ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';
+
+// A brief in parts: each part button plays the brief from that part, and "Stop at the end of this part" pauses where
+// the next part begins. Both need the paragraph start times, used only while their text hash matches the recording.
+// With no times, a part button opens the text at that part's heading.
+const BRIEF_PARTS_SCRIPT = `(function(){
+var box=document.querySelector('.narration[data-brief-id]');if(!box)return;
+var audio=box.querySelector('audio'),stop=box.querySelector('.part-stop'),check=stop.querySelector('input'),group=box.querySelector('.brief-parts');
+var buttons=[].slice.call(box.querySelectorAll('.brief-part')),heads=[].slice.call(document.querySelectorAll('.brief-part-title'));
+var firsts=buttons.map(function(b){return +b.getAttribute('data-para');}),starts=null,stopAt=Infinity;
+function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
+function partAt(t){var at=0;firsts.forEach(function(f,i){if(t>=starts[f])at=i;});return at;}
+function aim(){if(!starts)return;var i=partAt(audio.currentTime);stopAt=i+1<firsts.length?starts[firsts[i+1]]:Infinity;}
+function mark(){if(!starts)return;var on=audio.currentTime>0?partAt(audio.currentTime):-1;buttons.forEach(function(b,i){if(i===on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
+function showText(i){var h=heads[i];if(!h)return;var d=h.closest('details');if(d)d.open=true;h.scrollIntoView({block:'start'});h.focus({preventScroll:true});}
+buttons.forEach(function(b,i){b.addEventListener('click',function(){
+if(!starts){showText(i);return;}
+var at=starts[firsts[i]];
+if(audio.readyState>=1)audio.currentTime=at;else audio.addEventListener('loadedmetadata',function(){audio.currentTime=at;aim();},{once:true});
+aim();var p=audio.play();if(p&&p.catch)p.catch(function(){});
+});});
+['play','seeked'].forEach(function(t){audio.addEventListener(t,aim);});
+audio.addEventListener('timeupdate',function(){mark();if(check.checked&&!audio.paused&&audio.currentTime>=stopAt){var end=stopAt;audio.pause();audio.currentTime=end;}});
+fetch('../audio/tree/paragraph-times.json').then(function(r){return r.ok?r.json():{};}).then(function(all){
+var rec=all[box.getAttribute('data-brief-id')];
+if(!rec||rec.text_sha256!==box.getAttribute('data-text-sha256')||!rec.starts||rec.starts.length!==+box.getAttribute('data-paragraphs'))return;
+starts=rec.starts;stop.hidden=false;group.setAttribute('aria-label','Play the brief from a part');
+buttons.forEach(function(b,i){var s=document.createElement('span');s.className='brief-part-time';s.textContent=' '+clock(starts[firsts[i]]);b.appendChild(s);});
+aim();mark();
+}).catch(function(){});
+})();`;
+
 // The printed wording behind the brief's quotations and the references the brief draws on, below the brief.
 function quotesHtml(card) {
   const qo = card.quotationOriginals || [], refs = card.briefReferences || [];
@@ -668,6 +739,8 @@ function generatePageHtml(movement) {
   const isCouncil = movement.kind === 'major-council';
   const parts = cardParts(movement);
   const narrated = hasNarration(movement);
+  const paras = movement.longDescription ? briefParagraphs(movement.longDescription) : [];
+  const briefParts = movement.longDescription ? briefPartsOf(movement, paras.length) : null;
 
   // Get description for meta tag - use sourcing as fallback
   const metaDesc = truncateDescription(
@@ -721,12 +794,12 @@ ${siteHeader('../')}
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
     ${narrated ? `
-    <div class="narration">
+    <div class="narration"${briefParts ? ` data-brief-id="${movement.id}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}"` : ''}>
       <p class="narration-label">Audio Brief${briefClock(treeAudioManifest[movement.id]) ? ` <span>${briefClock(treeAudioManifest[movement.id])}</span>` : ''}</p>
-      <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>
+      ${briefParts ? partButtonsHtml(briefParts) : ''}<audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? '<label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>' : ''}
     </div>
     ` : ''}
-    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${escapeHtml(movement.longDescription).split('\n').map(p => p.trim()).filter(p => p).map(p => `<p>${p}</p>`).join('')}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
+    ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
   </section>
 
   ${section('Timeline', parts.timelineHead + timelineHtml(parts.card.timeline), 'timeline')}
@@ -741,7 +814,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${narrated ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}<script src="../assets/feedback.js" defer></script>
+${narrated ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated && briefParts ? `<script>${BRIEF_PARTS_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 

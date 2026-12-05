@@ -326,6 +326,29 @@ function checkCardLayout(obj, at) {
     });
   });
 }
+// A brief of more than one part keeps one recording and one longDescription, its parts joined by a blank line.
+// briefParts names each part in order, [{title, paragraphs}], paragraphs being how many of the brief's blank-line
+// paragraphs the part holds. The counts add up to the brief's paragraphs. The title shows as a heading and a button label.
+const BRIEF_PART_KEYS = ["title", "paragraphs"];
+function checkBriefParts(m) {
+  if (m.briefParts === undefined) return;
+  const at = p => `${m.id}: briefParts${p}`;
+  if (!Array.isArray(m.briefParts) || m.briefParts.length < 2) { errs.push(`${at("")} must be a list of two or more parts`); return; }
+  if (!plain(m.longDescription)) { errs.push(`${at("")} needs the brief itself in longDescription`); return; }
+  let total = 0;
+  m.briefParts.forEach((part, i) => {
+    const p = `[${i}]`;
+    if (!isObj(part)) { errs.push(`${at(p)} must be an object with title and paragraphs`); return; }
+    Object.keys(part).filter(k => !BRIEF_PART_KEYS.includes(k)).forEach(k => errs.push(`${at(`${p}.${k}`)} is not allowed (allowed: ${BRIEF_PART_KEYS.join(", ")})`));
+    if (!plain(part.title)) errs.push(`${at(`${p}.title`)} must be a non-empty string`);
+    else if (part.title !== part.title.trim() || /[\n\r\t<>*_`#|]/.test(part.title)) errs.push(`${at(`${p}.title`)} "${part.title}" must be plain text on one line, with no markup or surrounding spaces`);
+    if (!Number.isInteger(part.paragraphs) || part.paragraphs < 1) errs.push(`${at(`${p}.paragraphs`)} must be a whole number of 1 or more`);
+    else total += part.paragraphs;
+  });
+  const count = m.longDescription.split("\n\n").length;
+  if (m.briefParts.every(part => isObj(part) && Number.isInteger(part.paragraphs) && part.paragraphs > 0) && total !== count)
+    errs.push(`${at("")} counts ${total} paragraphs, but longDescription has ${count} (paragraphs are split on a blank line)`);
+}
 const ENTRY_LAYOUT_KEYS = ["shortDescription", "briefSources", "timeline", "uncertain", "quotationOriginals"];
 function checkEntryLayout(m) {
   const present = ENTRY_LAYOUT_KEYS.filter(k => m[k] !== undefined);
@@ -622,6 +645,7 @@ function finishQuotes() {
   if (isPerson(m) && m.peopleNote !== undefined) errs.push(`${m.id}: a person entry has no peopleNote`);
   if (m.card !== undefined) checkCard(m);
   checkEntryLayout(m);
+  checkBriefParts(m);
   checkModernWorks(m);
   if (isCouncil(m) || m.council !== undefined) checkCouncil(m);
   if (isPerson(m) || isCouncil(m)) checkQuotes(m);

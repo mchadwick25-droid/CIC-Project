@@ -2,6 +2,8 @@
 
 Kind: · Parts: <n> of a top of <n>
 
+A plan runs to 1,200 words at most. It names rows by number and does not retell them.
+
 **The center** (one line, as they would say it):
 
 **The weights**
@@ -13,29 +15,29 @@ Kind: · Parts: <n> of a top of <n>
 
 ## Part 1
 
-**Told short** (about a hundred words, the people as the subject):
+**Told short** (110 words at most, the people as the subject):
 
-**Rows:**
+**Rows** (numbers only):
 
 ## Part 2
 
 **Told short:**
 
-**Rows:**
+**Rows** (numbers only):
 
 ## Across the brief
 
-**Opening** (the moment, with rows):
+**Opening** (the moment in a line, with row numbers):
 
-**Quotes** (each with its job):
+**Quotes** (row number, and its job in a few words):
 
-**Ending** (with rows):
+**Ending** (in a line, with row numbers):
 
 **Out, and where it goes**
 
-| A piece of the record | Its one home | The clause that points there | Home exists? |
-|---|---|---|---|
+| A piece of the record (a few words, with row numbers) | Its one home | Home exists? |
+|---|---|---|
 
-**To the card:**
+**To the card** (a few words each, with row numbers):
 
 **Flags for Mark:**

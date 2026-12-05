@@ -44,6 +44,15 @@ def test_a_close_spelling_is_listed_and_a_known_name_is_not():
     assert r["new"]["spelling"] == [{"name": "Lothar", "tree": ["Chlothar"]}]
 
 
+def test_a_word_the_tree_uses_only_on_a_card_is_no_misspelling():
+    census = {"movements": CENSUS["movements"] + [
+        {"id": "origen", "name": "Origen", "longDescription": "", "card": {"summary": "He answered Celsus."}},
+        {"id": "census", "name": "Census Keepers", "longDescription": ""},
+    ]}
+    r = check({"new": "Celsus wrote against them. Censur ruled."}, census)
+    assert r["new"]["spelling"] == [{"name": "Censur", "tree": ["Census"]}]
+
+
 def test_main_exits_one_only_on_a_shared_quote(tmp_path):
     census = tmp_path / "census.json"
     census.write_text(json.dumps(CENSUS))

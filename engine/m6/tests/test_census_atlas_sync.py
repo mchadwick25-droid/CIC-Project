@@ -243,3 +243,15 @@ def test_stories_out_of_sync():
     assert stories_out_of_sync(census, []) is True
     assert stories_out_of_sync(census, [{"id": "story-a", "text": "One."}]) is False
     assert stories_out_of_sync({}, []) is False
+
+
+def test_brief_parts_sync_for_every_kind_and_leave_when_gone():
+    parts = [{"title": "How it began", "paragraphs": 2}, {"title": "What it became", "paragraphs": 3}]
+    census = {"movements": [{"id": "t", "status": "Pre-Survey Candidate", "briefParts": parts},
+                            {"id": "b", "status": LIVE_STATUS, "briefParts": parts},
+                            {"id": "p", "status": "Within Another World (A5)", "kind": "person", "briefParts": parts}]}
+    new_movements, _ = sync_atlas(census, [{"id": "t"}, {"id": "b", "status": LIVE_STATUS}, {"id": "p"}])
+    assert all(m["briefParts"] == parts for m in new_movements)
+    emptied, changes = sync_atlas({"movements": [{"id": "t", "status": "Pre-Survey Candidate"}]}, new_movements[:1])
+    assert "briefParts" not in emptied[0]
+    assert changes == [{"id": "t", "field": "briefParts", "old": parts, "new": None, "removed": True}]
