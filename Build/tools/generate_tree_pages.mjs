@@ -793,7 +793,15 @@ function mustFind(list, id, what) {
 const exampleMovement = mustFind(census.movements, siteContent.citationExamples.movement, 'movement');
 const exampleLink = mustFind(census.edges, siteContent.citationExamples.link, 'link');
 const nameOf = id => movementMap.get(id).name;
+const namedRows = JSON.parse(fs.readFileSync(path.join(rootDir, 'cic-website/data/named-no-source.json'), 'utf-8')).rows;
+const namedOpen = namedRows.filter(r => !r.sourceHeld);
+const namedOpenSentence = namedOpen.length === 0
+  ? 'Every one of them now has a source held, so nothing is left on this list.'
+  : `${namedOpen.length === 1 ? 'One item is' : `${namedOpen.length} items are`} still without a source held. ${namedOpen.length === 1 ? 'It is' : 'They are'} listed here, by era.`;
 const facts = {
+  namedTotalCount: String(namedRows.length),
+  namedHeldCount: String(namedRows.length - namedOpen.length),
+  namedOpenSentence,
   releaseNumber: String(release.number),
   releaseDate,
   movementCount: String(census.movements.length),
@@ -831,8 +839,24 @@ function lineSample(item) {
   const stroke = item.line.color ? `var(--link-${item.line.color})` : 'var(--text)';
   return `<svg width="34" height="10" viewBox="0 0 34 10" aria-hidden="true" focusable="false"><line x1="1" y1="5" x2="33" y2="5" stroke="${stroke}" stroke-width="2"${dash ? ` stroke-dasharray="${dash}"` : ''}/></svg>`;
 }
+// The items named with no source held, one list for each window the sweep looked at.
+function namedListHtml() {
+  const era = n => census.eras.find(e => e.num === n);
+  const windows = [
+    { key: 'era 7', label: `Era 7 (${era(7).dates})` },
+    { key: 'eras 8 and 9', label: `Eras 8 and 9 (${era(8).dates.split('-')[0]}-${era(9).dates.split('-')[1]})` },
+  ];
+  return windows.map(w => {
+    const rows = namedOpen.filter(r => r.loggedIn === w.key);
+    const body = rows.length
+      ? `  <ul>\n${rows.map(r => `    <li>${escapeHtml(r.name)}. Source wanted: ${escapeHtml(r.wanted)}.</li>`).join('\n')}\n  </ul>`
+      : '  <p class="lineage-none">Nothing is left on the list for these eras.</p>';
+    return `  <h3>${escapeHtml(w.label)}</h3>\n${body}`;
+  }).join('\n');
+}
 function sectionBody(sec, extra) {
   let html = sec.paragraphs.map(p => `  <p>${linkify(p)}</p>`).join('\n');
+  if (sec.namedList) html += '\n' + namedListHtml();
   if (sec.list) {
     html += `\n  <ul>\n${sec.list.map(item => `    <li>${linkify(item)}</li>`).join('\n')}\n  </ul>`;
   }

@@ -7393,3 +7393,9 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The corpus map lets one text sit on several shelves, but most texts sit on one. On `main` at this date, of 3,328 vendored files 3,031 are shelved, 2,027 of them on one entry only, and 297 are on no shelf; the eras 7 to 9 Library batches shelved each file on the nearest entry. A researcher who reads the subject's buckets never sees an outside witness filed under its own church, or a tradition's own writing filed under a neighbour. The name search could find them, but nothing listed them for a tradition, and nothing carried a confirmed find back onto the map. The researcher edits only inside the story folder, so the release hand, which already writes to the repository, lands the rows.
 
 **Not changed.** The bar (26 still judges the sweep) and the checker's spot-check. No bulk cross-shelving pass: the map fills in as briefs are researched. The brief engine on trial has its own sweep step (`Engine/steps/research.md`) and is not changed here; whether it takes the finder is Mark's call. Open-Gaps, "Most Library texts sit on one shelf", 2026-12-05.
+
+## 2026-12-05 — E79-4 built: the named list, waiting for Mark's wording
+
+**Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.
+
+**Waiting.** Mark approves the page's wording before merge. The wording is shown to him as an Artifact. The pull request stays a draft.
