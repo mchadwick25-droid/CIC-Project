@@ -7659,3 +7659,36 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does.
 
 **Where the notes page sits (Mark, the same day).** Asked whether a visitor sees the notes page or the card, Mark: "Both, the notes page as a switch to open in the read along text (end) that is set in the card". `Engine/steps/card.md`: the card holds the read-along text, and a switch at its end opens the notes page, in place of the short list of sources. The switch is not yet built on the site.
+
+## Brief engine change order: seventeen fixes from the Scattered Households run (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The first brief run in the lean order, a tradition (the Scattered Households), whose recheck passed. With it came the hands' own reports of what in the engine was wrong or unclear, Mark's own reading of the brief, and an outside review. Mark: "then put the engine fixes into an engine PR", and "i am not writing, this is about an engine building self sufficiant briefs". On sorting them: "just make sure they are problems and not shadows or nit picking". Shown seventeen items, each with options and a recommendation, Mark: "yes, approve as recommended, build the PR".
+
+**Bar change order.** Items 1 and 4 change Bar 7, 18 and 21, by Mark's named change order for `Engine/Bar.md`. To stay within its 1,100 words, three lines that only restated other pages were trimmed: line 3's "every check judges against it", Bar 14's "a seat hears this as a list" (said in `Engine/steps/seats.md`), and Bar 3's "a guess told as the record" (Inferential-Thin is named on the same line).
+
+**What changed.**
+1. A work is first spoken of by its own title, and an unknown writer, date or place is said plainly: `Engine/standard/witness-aloud.md`, `Engine/standard/craft.md` (Nothing machine-made), `Engine/Bar.md` 21.
+2. One writer's words are not stretched to every community, or a habit to always: `Engine/standard/rigor.md` (The size of a claim), `Engine/steps/claims-check.md` question 4.
+3. The short description says where the entry's name is the tree's own: `Engine/steps/card.md`, Census rules.
+4. Two writers of one place are told apart, and a source of unknown place never stands under a place: `Engine/standard/craft.md` (Names), `Engine/standard/rigor.md`, `Engine/Bar.md` 7 and 18.
+5. A recheck that sees a sentence leaving a listener believing something false outside the mend gives it as a finding, never a note: `Engine/steps/recheck.md`.
+6. A hand that runs on is counted by its rise since its last report (`usage --continued`): `Engine/checks/tally.py`, `Engine/steps/thread.md`. The run showed the reported number is cumulative: the author's resumed numbers rose from 292,241 to 294,865 over one turn of five tool calls.
+7. A seat opens part one alone and puts its answer on file before part two: `Engine/steps/seats.md`.
+8. The research hand searches the census by the subject's names for where it is already told: `Engine/steps/research.md`.
+9. The research check reads the census entry, counts a passage with no row as missed, and a fresh Opus hand mends: `Engine/steps/research-check.md`.
+10. The plan and the write read models only where any are held, and the batch page says how a model is filed once Mark names one: `Engine/steps/plan.md`, `Engine/steps/write.md`, `Engine/steps/batch.md`.
+11. A row listed under a part is told in that part, and a script gathers the waiting list (`tally.py --waiting`): `Engine/steps/plan.md`, `Engine/Length.md`, `Engine/steps/batch.md`, `Engine/checks/tally.py`.
+12. The claims check takes who a witness is from Sources held, and no longer reports `not_held`: `Engine/steps/claims-check.md`.
+13. The source check reads `Card-Handover.md`: `Engine/steps/source-check.md`.
+14. The coordinator, never the hand, runs the recheck count: `Engine/steps/recheck.md`.
+15. A word the census uses anywhere is no misspelling: `tools/check_tree_overlap.py`, with a test in `tools/tests/test_check_tree_overlap.py`.
+16. A reading-grade alarm prints beside the seats' talks-down count: `Engine/checks/tally.py`.
+
+Tests for `--continued`, `--waiting` and the alarm line are in `Engine/checks/test_checks.py`.
+
+**Not done.**
+- Item 17, shared lines in two briefs written in the same words, is not put in the engine. It would work against the sameness check (`Engine/steps/batch.md`, bar 17), the write step's rule that models are never read for words to reuse, and bar 29's one home for each piece. Two briefs that contradict each other are already blocked by bar 22, and item 8 lets the research note where another brief tells a piece.
+- Item 10: no brief is named a model. Mark has not named one, so `models/` stays empty.
+- The judged set (`Engine/README.md`, Changing the engine, step 3) has not been run on these changes. Mark to decide; the estimate is 1.4 to 2.1 million tokens for one sitting with a source check on each brief.
