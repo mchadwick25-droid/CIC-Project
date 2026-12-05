@@ -1,6 +1,6 @@
 seat: skeptic
 story_or_list: story
-match: pending
+match: yes
 
 1. Whose story is this? The people of the new prophecy: Montanus, Priscilla and Maximilla and the communities who followed them. It starts in Phrygia, spreads to Carthage and Constantinople, and ends with their churches burning under Justinian. The people stay at the center. Tertullian's circle appears as part of the movement, and the opponents (the bishop, Justinian) appear as people acting on them.
 
@@ -8,4 +8,4 @@ match: pending
 
 3. Is it a story or a list? A story, though a compressed one. Part 1 moves fast. It is people acting from trance to fire, but the jump from Constantinople to Justinian's agents comes with no bridge on one hearing. Part 2 is the strongest: the prophets' own images (the lyre and pick, the wolf driven from the sheep) and acts (the bishop stopped at Pepuza). Part 3 comes closest to a run of practices: fasting, dry meals, one marriage, the remarried put out. Each practice carries its reason, though, and the Paraclete speaks at the end, so it does not tip into a list. As a skeptic of machine writing I heard nothing that sounded generated. "Not of soft fevers in bed" and "just as they acknowledged one God" sound like their own voice. The second needs a moment's thought on one hearing.
 
-4. Center.txt: pending.
+4. Do my answers to 1 and 2 match Center.txt? Yes. The center is the Paraclete speaking again through new prophets, and a stricter life from those who hear him: more fasting, one marriage, standing firm under persecution. My answer 2 has the same two halves in the same order, the voice first and the strict life following from it. One small difference: I heard martyrdom as something they "sought as proof". The center says "stand firm when persecution comes". The text's "called them to die as martyrs" and "claimed many martyrs as proof of the Spirit" support my hearing, so this is a difference of emphasis, not a mismatch. My answer 1 (the prophets and their communities) is the "those who hear him" of the center.
