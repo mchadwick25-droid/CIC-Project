@@ -62,7 +62,7 @@ The whole picture: who they were across their whole time, what they gave themsel
 
 **Told short** (about a hundred words, the people as the subject):
 
-In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert named Montanus fell into a trance and spoke as if God were speaking through him. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called the town of Pepuza Jerusalem. Believers across Asia put them out of the church's fellowship, yet they spread as far as Carthage and Constantinople. Under Constantine they lost their meeting houses outside Phrygia. Under Justinian, in Phrygia, some set their own churches on fire and died in the flames. A last report says Leo III forced them to be baptized, and that they burned themselves alive.
+In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert named Montanus fell into a trance and spoke as if God were speaking through him. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called the town of Pepuza Jerusalem. Believers across Asia put them out of the church's fellowship, and they called those judges slayers of the prophets; still they carried the prophecy as far as Carthage and Constantinople. Under Constantine they lost their meeting houses outside Phrygia. Justinian ordered them to give up their faith and sent agents to force it, and in Phrygia they shut themselves in their churches, set them on fire and died in the flames. A last report says Leo III forced them to be baptized, and that they burned themselves alive.
 
 **Rows**, paragraph by paragraph:
 
@@ -94,8 +94,7 @@ In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert
      - R20: Apollonius' charge that the prophetess took gold, silver and costly clothes, his alone.
      - R9: a rumor that Montanus and Maximilla hanged themselves, which its teller said he could not vouch for: "perhaps … perhaps not".
 6. **Spread.**
-   - R7: Ancyra in Galatia, with R128: Jerome still found them there in the late 300s, under peg-nose names.
-   - R27: Thrace.
+   - R7: Ancyra in Galatia, with R128: in the late 300s Jerome, who had seen Ancyra, still named the Cataphrygians among its many sects. The peg-nose names in the same list are his separate groups and go to the card.
    - R30: the quarrel reached Gaul, whose Christians wrote to Asia, Phrygia and Rome, about 177.
    - R31: their leader at Rome argued their case, given by role.
    - R115: Alexandria.
@@ -111,7 +110,6 @@ In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert
      - R87 (415): no right to meet or to make clergy.
      - R120 (428): no right to meet or pray anywhere on Roman soil.
    - A clause pointing to rebaptism (R77).
-   - R91: at Carthage, in Augustine's own day, the last few joined the catholic church and handed over their basilica. An act, told as one.
 8. **Ending** (see Across the brief): R106, R96, R97, R99.
 
 ## Part 2: The prophets speak
@@ -127,7 +125,7 @@ About 500 words. It opens with one sentence that says the center again, with who
 
 **Told short:**
 
-Their prophets spoke in God's own voice. Speaking as the Lord, Montanus called a human being a lyre that he sweeps across like a pick on its strings. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told her hearers to listen to Christ, not to her. Her followers named Philip's prophesying daughters among their forerunners. At Pepuza her supporters stopped a bishop who came to refute her spirit. At Carthage a sister saw visions in a trance at Sunday worship, and Tertullian and others tested what she told them. In the 370s, in the branch called the Quintillians, women served as bishops, and people still waited at Pepuza to see Christ, who, they said, had appeared there to a prophetess.
+Their prophets spoke in God's own voice. Speaking as the Lord, Montanus called a human being a lyre that he sweeps across like a pick on its strings. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told her hearers to listen to Christ, not to her. Her followers named Philip's prophesying daughters among their forerunners, and when a bishop came to Pepuza to refute her spirit, her supporters stopped him. A generation later, prophecy went on at Carthage, where a sister saw visions in a trance at Sunday worship, and Tertullian and others tested what she told them. Two centuries on, in the 370s, in the branch called the Quintillians, women served as bishops, and people still waited at Pepuza to see Christ, who, they said, had appeared there to a prophetess.
 
 **Rows**, paragraph by paragraph:
 
@@ -155,7 +153,7 @@ Their prophets spoke in God's own voice. Speaking as the Lord, Montanus called a
 6. **The bishops' tests, each at its own size.**
    - R25: one bishop came to Pepuza to refute the spirit in Maximilla, and those who agreed with her prevented him.
    - R11: bishops of Phrygia, with no place given, tried the same and were stopped.
-   - R27: in Thrace, a bishop wished to drive a demon out of Priscilla, and "the hypocrites did not permit him".
+   - R27: a bishop who signed a letter from Thrace swore that the blessed Sotas, bishop in Anchialus, wished to drive the demon out of Priscilla, and "the hypocrites did not permit him". Where the attempt took place the line does not say, so the brief gives no place, and Thrace is not told as a place the movement reached.
    - The sources' verbs are kept. Bishops are given by role.
 7. **Carthage.**
    - R35: the sister's visions in a trance at Sunday worship, talking with angels and sometimes the Lord. After the service, when the people have been dismissed, she reports to "us", and everything is examined with great care. The examining goes to that smaller circle, never to the congregation. Quoted in part.
@@ -177,7 +175,7 @@ Montanus made laws for fasting, and at Rome his followers said the prophetesses 
 2. **Phrygia and Rome.**
    - R18: Montanus made laws for fasting. The fasting is Documented; the rest of Apollonius' framing is left out.
    - R56: at Rome they kept new fasts, feasts and dry meals, "saying the women taught them".
-   - R123: at Rome they claimed to have learned "more" through the women than from the Law, the Prophets and the Gospels. Told as Hippolytus' charge, with "some of them" kept.
+   - R123: at Rome they claimed to have learned "more" through the women than from the Law, the Prophets and the Gospels. Told as Hippolytus' charge against them all, as his Greek (Wendland 17561-17564) and his own summary (Wendland 20489-20495) make it. His "some of them" belongs only to the further charge that something greater than Christ came to be in the women, which goes to the card.
 3. **Asia's martyrs.**
    - R14: they claimed many martyrs as proof of the prophetic spirit.
    - R15: at Apamea on the Maeander, the other churches' martyrs separated from them and died without fellowship with them. Documented as an opponent tells it, so his "so-called martyrs" stays out of the narrator's voice.
@@ -231,7 +229,7 @@ The writer may drop any quote where the narrator's words do as well. No quote is
 Part 1 ends on the end of the reports. Each event is told with the people acting in it, and the emperors are kept to three names (Constantine, Justinian, Leo III), so the close does not run as a list of reigns.
 
 1. R106: in 537 Justinian's law kept Montanists who sat on town councils bound to all the council's duties, but gave them none of its honors. "Town councillors" is glossed.
-2. R96: under Justinian, in Phrygia, some shut themselves in their churches, set them on fire and died in the flames.
+2. R96, with Procopius' own lines before it (procopius 2168-2173, 2184-2197): Justinian ordered the heresies, the Montanists named among them, to be given up, seized their churches' property, and sent agents everywhere to force people to change their faith. The Montanists settled in Phrygia shut themselves up in their churches, set them on fire and perished in the flames. The order and the agents are told first, as Procopius gives them; the burning is told of the Montanists of Phrygia as a group, not "some".
 3. R97: at Pepuza, on the emperor's order, John of Asia had their meeting house burned. A marble reliquary marked "Of Montanus and his women" was found, and the bones were burned while they wept, "Now the world is ruined and will perish". Their books were burned, and the house became a church.
    - John acts in the scene and is named.
    - The report reaches us only in a 12th-century retelling, which the brief says once, aloud, since the source wrote long after.
@@ -254,7 +252,7 @@ The research did not check whether any home exists on the tree, and this run may
 
 | A piece of the record | Its one home | The clause that points there | Home exists? |
 |---|---|---|---|
-| Tertullian's own life: his turn, his writings, his later break, the Tertullianists' founding (R82, R91 on his break, R127, S8 as a body) | Tertullian person brief | Part 1: "Tertullian, whose own story is told on his page," (inside the lopsided-record sentence) | Not checked; waiting list if absent |
+| Tertullian's own life: his turn, his writings, his later break, the Tertullianists, a group Augustine names after Tertullian and says he founded after splitting from the Cataphrygians, and their end at Carthage in Augustine's day (R82, R91, R127, S8 as a body) | Tertullian person brief | Part 1: "Tertullian, whose own story is told on his page," (inside the lopsided-record sentence) | Not checked; waiting list if absent |
 | The bishop of Rome who recognized the gifts and then recalled his letter of peace under Praxeas' pressure (R42) | A story brief, or the teaching segment for Praxeas' teaching | Part 1: one sentence, ending "a story told on its own" | Not checked; waiting list |
 | Gaius' dialogue with Proclus at Rome (R31, R32) | A story brief, or the card of a Roman entry | Part 1: "their leader at Rome argued their case in public" | Not checked; waiting list |
 | The letter of the martyrs of Gaul to Asia, Phrygia and Rome (R30) | A Lyons and Vienne story brief | Part 1: "Christians in Gaul wrote about them to Asia and to Rome" | Not checked; waiting list |
@@ -268,7 +266,7 @@ The research did not check whether any home exists on the tree, and this run may
 - **The beginning.**
   - The year: about 157 (Epiphanius, R34) or about 171 or 172 (Jerome's *Chronicle*, R33). Epiphanius' own count of 290 years to his day (R64) agrees with neither.
   - Gratus' proconsulship (R1) gives no year. Apollonius gives "the fortieth year" (R24).
-  - Apolinarius of Hierapolis wrote against them at the beginning (R28). Serapion's letter carries the bishops' signatures (R26, R27).
+  - Apolinarius of Hierapolis wrote against them at the beginning (R28). Serapion's letter carries the bishops' signatures, one from a bishop of Thrace (R26, R27).
 - **People and charges from the first generations.**
   - Theodotus, their "first steward", and the rumor of his fall (R10).
   - Themiso's release from prison, the charge that he paid for it, and his general letter (R21).
@@ -287,13 +285,13 @@ The research did not check whether any home exists on the tree, and this run may
   - The rumor of a rite with a child's blood (R62, R71). Jerome refused to credit it, and Theodoret records that they denied it and called it slander.
   - Cyril's charge that Montanus called himself the Holy Spirit (R62). Didymus' wording, "I am the Father, and the Son, and the Paraclete" (R84). Eusebius' summary that they called Montanus the Paraclete (R29).
   - How they baptized, each witness told as his own: Basil (R76), Athanasius (R117) and Gregory (R124). Filastrius' charge that they baptized the dead (R83).
-  - Hippolytus' charge that some set the women above the apostles, and said something greater than Christ came to be in them (R123). It is set against Tertullian's word (R51).
+  - Hippolytus' charge that they set the women above the apostles and every gift of grace, and that some of them said something greater than Christ came to be in the women (R123). It is set against Tertullian's word (R51).
 - **Their books and sayings.**
   - Their prophets' books: countless (R55) and refused at Rome (R58). "Honored above the Gospel" is an opponent's judgment, set against Epiphanius' word that they accepted all Scripture (R95, R63, R31).
   - Prisca's oracle "They are flesh, and they hate the flesh" (R39). Its subject at Carthage is those who deny the resurrection of the flesh.
 - **Names and customs.**
   - The names others gave them: Phrygians, Cataphrygians, Pepuzians, Priscillianists, Quintillians.
-  - Tascodrugites and the finger on the nose, which Epiphanius cannot place (R70, R89). Artotyrites and the bread and cheese, with Augustine's report of their reason (R75). The two parties after Proclus and Aeschines (R59).
+  - Tascodrugites and the finger on the nose, which Epiphanius cannot place (R70, R89). Jerome's peg-nose people at Ancyra (R128), whom he lists apart from the Cataphrygians, as the law of 428 lists the Tascodrogites apart from the Montanists (codex-theodosianus 7262). Artotyrites and the bread and cheese, with Augustine's report of their reason (R75). The two parties after Proclus and Aeschines (R59).
   - Three Lents a year (R80) against Sozomen's two weeks (R94). Bishops even in villages in Phrygia (R94).
 - **Law and the end.**
   - The imperial laws of 383, 405, 410 and 423 (R89, R88, R86, R119).
@@ -303,7 +301,7 @@ The research did not check whether any home exists on the tree, and this run may
   - Jerome's motive for Tertullian's turn (R82), and Augustine's report of Tertullian's later break (R91). Each is its writer's alone.
   - The *Passion of Perpetua*'s editor (R54), with the note that the sources do not say whether he belonged to them.
   - Which prisoner at Smyrna was of their sect: Eutychian in the Greek (R102), Macedonia in one Latin copy (R130).
-- **The census.** The census gives the movement's end as the 6th century; the reports run to Leo III in the 700s (R99). The census region "Asia Minor" leaves out Rome, Carthage, Thrace and Alexandria.
+- **The census.** The census gives the movement's end as the 6th century; the reports run to Leo III in the 700s (R99). The census region "Asia Minor" leaves out Rome, Carthage and Alexandria.
 
 **How the findings of the second plan test are settled**
 

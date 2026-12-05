@@ -58,7 +58,7 @@ Quotes in part 1, each with its job:
 
 **Told short:**
 
-Polycarp, bishop of Smyrna, was a very old man when the crowd at the games called for him. His people persuaded him to leave the city, and at a farm he prayed for the churches across the world. Betrayed by a servant under torture, he would not escape, and set food before his captors. In the stadium he refused to swear by the emperor's guardian spirit, and told the governor, "You threaten me with a fire that burns for an hour and soon goes out. You do not know the fire of the judgment to come." His church wrote that the fire could not burn up his body, so an executioner stabbed him. They gathered his bones, to keep each year the day he died.
+Polycarp, bishop of Smyrna, was a very old man when the crowd at the games called for him. His people persuaded him to leave the city, and at a farm he prayed for the churches across the world. Betrayed by a servant under torture, he would not escape, and set food before his captors. In the stadium he refused to swear by the emperor's guardian spirit, and told the governor, "You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly." His church wrote that the fire could not burn up his body, so an executioner stabbed him. They gathered his bones to keep each year the day he died, in memory of those who had finished their race and to train those who would follow.
 
 **Rows:**
 
@@ -70,15 +70,15 @@ Polycarp, bishop of Smyrna, was a very old man when the crowd at the games calle
 - The arrest: R37 (could have escaped, refused: "God's will be done"; food and drink for his captors; an hour to pray), R38 (prayed two hours, remembering everyone he had ever met and the church across the world), R47 (one clause: his own people's reverence for him, as they tell it).
 - Pressure and force: R39 (officials in the carriage: "What harm is there in saying 'Caesar is Lord'?"; "I will not do what you advise"; thrown out, his leg hurt).
 - In the witness's voice: R40 (a voice heard by "those of our people who were there").
-- The trial: R41 (swear by the emperor's guardian spirit, glossed as the spirit people swore by; "Away with the atheists", glossed as the crowd's cry against Christians, turned back on the crowd), R42 (curse Christ; his refusal told by reference, the part 1 quote not repeated), R43 ("I am a Christian"; offer to teach the governor; honour due to rulers set in place by God, so long as it does no harm; the crowd not worth answering), R44 (quoted whole, as his own words to the governor, so no pronoun has to say whose fire or who does not know).
+- The trial: R41 (swear by the emperor's guardian spirit, glossed as the spirit people swore by; "Away with the atheists", glossed as the crowd's cry against Christians, turned back on the crowd), R42 (curse Christ; his refusal told by reference, the part 1 quote not repeated), R43 ("I am a Christian"; offer to teach the governor; honour due to rulers set in place by God, so long as it does no harm; the crowd not worth answering), R44 (quoted whole, every clause, "and of eternal punishment, kept for the ungodly" included, as his own words to the governor, so no pronoun has to say whose fire or who does not know).
 - The crowd's cry, in his church's voice: R45 ("the teacher of Asia, the father of the Christians, the man who pulls down our gods"; the letter names pagan and Jewish residents of Smyrna in that crowd; kept inside the letter's voice, never the narrator's).
 - The pyre: R48 ("Leave me as I am", without nails), R49 (his prayer, as his church records it: counted worthy of a share among the martyrs in the cup of Christ, for the rising of soul and body), R50 (the fire like a ship's sail filled with wind, he like bread baking; in the eyewitnesses' voice), R51 with `anf01…xml` 4158–4160 (his church writes that the fire could not burn up his body, so the officials ordered an executioner to stab him; in the witness's voice, in plain words; the dove to the card).
-- After: R53 (the body refused for burial, so that they would not worship him; the church's answer: "We worship Christ as the Son of God; the martyrs we love, as disciples and followers of the Lord"; who urged the refusal to the card), R54 (the centurion burned the body; bones gathered, "more precious than the finest jewels"; to meet with joy, as they are able, for the anniversary).
+- After: R53 (the body refused for burial, so that they would not worship him; the church's answer: "We worship Christ as the Son of God; the martyrs we love, as disciples and followers of the Lord"; who urged the refusal to the card), R54 (the centurion burned the body; bones gathered, "more precious than the finest jewels"; to meet with joy, as they are able, for the anniversary), with the church's own reason for keeping the day, told with the act: "in memory of those who have already finished their course, and for the exercising and preparation of those yet to walk in their steps" (`anf01…xml` 4225–4230; Greek Gebhardt 949–953; Eusebius's copy `npnf201…xml` 23596–23606). R54 should be widened to hold these lines. R55, in his church's voice, one clause: he was the twelfth to be martyred at Smyrna, counting those from Philadelphia, yet all remember him, and even pagans speak of him everywhere (`anf01…xml` 4238–4243); the count also points to the story brief on the martyrdom at Smyrna.
 - The close: R82 (generations later, in the persecution under the emperor Decius, glossed as the time Decius ordered Christians to sacrifice to the gods, Smyrna's church still named a day "the birthday of the blessed martyr Polycarp"; the gloss on "birthday", the day a martyr died, goes with it). Worded as the Do not say list allows: no feast or celebration, no Roman day, the arrested elder by role and never joined to the copyist Pionius (R58). One sentence, kept short, with the gloss in the sentence before it (R54's "birthday of his martyrdom").
 
 Quotes in part 2, each with its job:
 - R43, "Hear me say it plainly: I am a Christian." Job: his own plain confession at the center of the trial.
-- R44, "You threaten me with a fire that burns for an hour and soon goes out. You do not know the fire of the judgment to come." Job: his own reason for not fearing the fire, the judgment his letter also taught (R10).
+- R44, "You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly." Every clause kept, with "for" (γὰρ, Gebhardt 780; "for thou knowest not", Eusebius's copy) giving his reason. Job: his own reason for not fearing the fire, the judgment his letter also taught (R10).
 - R53, the church's answer on worship and the martyrs (the research's own rendering, in its rows). Job: their own reason for gathering his bones, given before the act it explains.
 - R82, "the birthday of the blessed martyr Polycarp". Job: the close, his church's own name for his day, generations on.
 
@@ -96,7 +96,7 @@ Part 2 opens on its one sentence that says the center again, with who, where and
 
 Part 1 ends on Polycarp's own answer, pressed as a very old man to curse Christ, given whole with the eighty-six years, and his death at Smyrna told as "put to death". Rows: R42, R60, R51, R54.
 
-Part 2 ends on his church gathering his bones to keep the day he died, which they called its birthday, and on that name still in use at Smyrna generations later. Rows: R54, R82.
+Part 2 ends on his church gathering his bones to keep the day he died, which they called its birthday, to remember those who had finished their race and to train those who would follow, and on that name still in use at Smyrna generations later. Rows: R54, R82.
 
 **Out, and where it goes**
 
@@ -141,6 +141,6 @@ Part 2 ends on his church gathering his bones to keep the day he died, which the
 **Flags for Mark:**
 
 - Two parts, at the person top of two. Part 1 is his whole life, his death told short; part 2 goes deeper into his last days, which hold most of the words written about him. Some listeners heard the death twice; the plan keeps it, since part 1 must stand alone and part 2 does not open on the death.
-- The short tellings run about 115 and 125 words. Each carries one whole quote that the center rests on, and the rule on quotes keeps every clause.
+- The short tellings run about 115 and 150 words. Each carries one whole quote that the center rests on, and the rule on quotes keeps every clause.
 - Every home outside this brief and the card is unchecked. The pieces in the out table go on `work/Waiting-List.md` where their homes are absent.
 - Who made him bishop: the brief credits Irenaeus (apostles in Asia) and the church of Smyrna's own records (John), without naming Tertullian, who reports the second.
