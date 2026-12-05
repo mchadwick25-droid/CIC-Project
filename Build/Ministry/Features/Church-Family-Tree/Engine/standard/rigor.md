@@ -11,7 +11,7 @@ It may clarify an old text (its edition, its translation, what a word or custom 
 ## Dates
 
 - A date the old sources fix, or one so settled it is Widely Accepted, is told plainly.
-- A date the old sources let us work out by plain counting from Widely Accepted dates is given as "about" that year, with their own reckoning beside it: "in the tenth year of the emperor Severus, about 202".
+- A date the old sources let us work out by plain counting from Widely Accepted dates is told as "about" that year: "about 202". Their own reckoning ("in the tenth year of the emperor Severus") is not spoken beside it. It goes in the research file's Dates table and on the notes page.
 - A date that rests only on one editor's guess is told as roughly as the old sources allow ("in his last years"), or left out.
 
 ## The size of a claim
@@ -20,7 +20,7 @@ A claim is as large as its sources and no larger. One source in one city is told
 
 ## Quotes
 
-Use only the research file's quotes, in today's English that keeps every clause and adds nothing, and only where their words do what the narrator's cannot. A quote unclear in English by itself may stand with its plain sense alongside. A quote another brief on the tree already uses may be used again only where its author or subject touched both people or traditions.
+Use only the research file's quotes, and only where their words do what the narrator's cannot. Each is rendered from the original wherever the Library holds it; otherwise from the printed English, and the notes page says which for that quote. A printed translation may guide the rendering, but the rendering is made from the original. A quote unclear in English by itself may stand with its plain sense alongside. A quote another brief on the tree already uses may be used again only where its author or subject touched both people or traditions.
 
 ## The evidence record
 

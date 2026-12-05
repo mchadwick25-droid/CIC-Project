@@ -52,4 +52,4 @@ The one list of what blocks. Each finding cites its number. A rule not on the li
 
 ## How findings are given
 
-A brief is judged against its kind's models, not perfection. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped; a script's score within hard limits. At the close, only what misleads or loses a listener, as the sentence stands, is a finding.
+A brief is judged against its kind's models. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped. At the outside review, a finding is only what misleads or loses a listener, or what the record holds and the brief lacks.

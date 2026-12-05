@@ -24,12 +24,3 @@ You mend once, after the full check.
 5. Run the script again.
 
 A list heard by one or two seats is mended at the sentences they name.
-
-## Close
-
-You close once, when the recheck prints CLOSE (`steps/recheck.md`).
-
-1. Take only the findings still open.
-2. Apply the test for the close (`Bar.md`, How findings are given) to each. Where a listener would be misled or lost, change the fewest words that settle it.
-3. Where not, leave the sentence, and list the finding as disputed under The close in `Evidence.md`, with one line of reason.
-4. List each changed sentence there too, with its rows. Run the script again.

@@ -5,7 +5,7 @@
 ## Before a batch
 
 - A kind's batch runs only when `models/<kind>/` holds two or three briefs Mark has approved, one of them from a thin record, each with its plan and evidence record. When Mark names an approved brief a model, copy its brief, `Plan.md` and `Evidence.md` to `models/<kind>/<slug>/`.
-- A batch is three or four briefs of one kind. The engine does not change while it runs.
+- A batch is three or four briefs of one kind.
 
 ## The two stages
 
@@ -33,4 +33,4 @@ Publish each page as an Artifact. Write none into the repo.
 
 ## What a brief's folder holds
 
-`work/<slug>/`: `Research.md`, `Plan.md`, `Center.txt`, `Short-Telling.txt`, the brief, `Evidence.md`, `Source-Check.md`, `Claims-Check.md`, `Recheck.md`, `seats/`, `Card-Handover.md`, `<slug>.card.json`, `Card_Edits.md`, `Final_Check.md`, `Open-Questions.md`, `Record.json` and `Release.md`.
+`work/<slug>/`: `Research.md`, `Plan.md`, `Center.txt`, `Short-Telling.txt`, the brief, `Evidence.md`, `Source-Check.md`, `Claims-Check.md`, `Recheck.md`, `seats/`, `checked/`, `For-Outside-Review.md`, `Outside-Review.md`, `Outside-Check.md`, `Card-Handover.md`, `<slug>.card.json`, `Card_Edits.md`, `Final_Check.md`, `Open-Questions.md`, `Record.json` and `Release.md`.
