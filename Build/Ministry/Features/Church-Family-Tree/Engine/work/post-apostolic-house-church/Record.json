@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -35,6 +39,7 @@
     "brief-skeptic": 25994,
     "claims-check": 101875,
     "source-check": 181790,
-    "author-mend": 249708
+    "author-mend": 249708,
+    "recheck": 138769
   }
 }
