@@ -70,7 +70,8 @@
     "recheck": 130000,
     "card": 430015,
     "card-check": 231116,
-    "tells-check": 103917
+    "tells-check": 103917,
+    "tells-mend": 174664
   },
   "ordered": {
     "plan": 2
@@ -78,6 +79,7 @@
   "reported": {
     "card": 430015,
     "card-check": 231116,
-    "tells-check": 103917
+    "tells-check": 103917,
+    "tells-mend": 174664
   }
 }
