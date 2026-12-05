@@ -242,3 +242,12 @@ def test_the_trend_page_counts_parts_by_kind(tmp_path):
         record = {"kind": "tradition", "parts": parts, "rounds": [{"stage": "brief", "result": "PASS"}], "outcome": "released", "usage": {"author": 10}}
         (tmp_path / slug / "Record.json").write_text(json.dumps(record), encoding="utf-8")
     assert "<td>tradition</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>30</td>" in page.trend(tmp_path)
+
+
+def test_a_round_mark_orders_is_one_more(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
+    for _ in range(2):
+        tally.main(["tally", str(folder), "brief"])
+    assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
+    (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "brief"]) == 0

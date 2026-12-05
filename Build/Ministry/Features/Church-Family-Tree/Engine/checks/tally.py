@@ -3,12 +3,14 @@
     python checks/tally.py <brief folder> start <kind>
     python checks/tally.py <brief folder> plan | brief | recheck
     python checks/tally.py <brief folder> usage <hand> <tokens>
+    python checks/tally.py <brief folder> ruling <plan|brief>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
     python checks/tally.py --lessons <work folder>
 
 `plan`, `brief` and `recheck` each record one round in `Record.json` and print
-PASS, MEND, PLAN or MARK with the counts behind it. A fourth round is refused.
+PASS, MEND, PLAN or MARK with the counts behind it. The plan and the brief have
+two rounds each; `ruling` records one more that Mark has ordered.
 `--judged` sets each check's answers beside Mark's verdicts (steps/judged-set.md).
 """
 from __future__ import annotations
@@ -147,18 +149,19 @@ def round_of(folder: Path, stage: str) -> int:
     record = read_record(folder)
     side = "plan" if stage == "plan" else "brief"
     used = sum(1 for r in record["rounds"] if ("plan" if r["stage"] == "plan" else "brief") == side)
-    if used >= ROUNDS:
-        print(f"MARK: the {side}'s {ROUNDS} rounds are used. No further round is tried.")
+    limit = ROUNDS + record.get("ordered", {}).get(side, 0)
+    if used >= limit:
+        print(f"MARK: the {side}'s {limit} rounds are used. No further round is tried.")
         return 1
     word, lines = judge(folder, stage)
-    if word not in ("PASS", "MARK") and used + 1 >= ROUNDS:
-        lines.append(f"round {ROUNDS} of {ROUNDS} for the {side} is used")
+    if word not in ("PASS", "MARK") and used + 1 >= limit:
+        lines.append(f"round {limit} of {limit} for the {side} is used")
         word = "MARK"
     record["rounds"].append({"stage": stage, "result": word})
     if stage == "brief":
         record["parts"] = len(check_brief.parts_of(folder)[1])
     write_record(folder, record)
-    print(f"{word}: round {used + 1} of {ROUNDS} for the {side}, {stage}")
+    print(f"{word}: round {used + 1} of {limit} for the {side}, {stage}")
     print("\n".join(lines))
     return 0 if word == "PASS" else 1
 
@@ -234,6 +237,8 @@ def main(argv: list[str]) -> int:
     record = read_record(folder)
     if command == "usage" and len(rest) == 2:
         record["usage"][rest[0]] = record["usage"].get(rest[0], 0) + int(rest[1])
+    elif command == "ruling" and rest in (["plan"], ["brief"]):
+        record.setdefault("ordered", {})[rest[0]] = record.get("ordered", {}).get(rest[0], 0) + 1
     elif command == "outcome" and rest and rest[0] in OUTCOMES:
         record["outcome"] = rest[0]
     else:

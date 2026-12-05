@@ -7453,3 +7453,19 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** In trial step two, Polycarp's plan failed its test twice on real faults. Under three rounds in all, a third plan test would have left no round to check the brief itself.
 
 **What it does not settle.** Polycarp's plan has now used both of its rounds, so under this rule it goes to Mark. Also found in the same run and not yet ruled on: the engine has no written step for a check that finds the research missed a held source; and at a plan test the listeners must be given the center as a separate file, opened only after their first answers.
+
+## Brief engine change order: the research is checked before any plan is written (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked where a missed source should be caught, Mark chose "a", and added: "give each plan one more round".
+
+**What changed.**
+
+- A new step, `Engine/steps/research-check.md`, after research and before the plan. A fresh Opus hand sweeps the Library its own way, lists each held source and each side the research file misses, and tests twelve rows and every Contested row. A research hand then completes the file.
+- `Engine/steps/source-check.md`, On a plan, no longer searches the Library for a missing source. A source found missing later is added to the research and is no fault of the plan.
+- `Engine/checks/tally.py` takes `ruling <plan|brief>`, which records one more round that Mark has ordered. `Engine/steps/coordinator.md` names both.
+
+**Cap ruling.** Polycarp's plan and Montanism's plan had each failed two rounds in trial step two. Mark ordered one more plan round for each. Each is recorded in its `Record.json`.
+
+**Why.** In trial step two each plan check searched the Library and found another held source the research had missed (for Polycarp, the Martyrdom of Pionius and a line of his own letter; for Montanism, five sources and then Clement). A missed source failed the plan, which its author could not mend.

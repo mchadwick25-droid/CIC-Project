@@ -22,7 +22,6 @@ Read `Plan.md`. Write `Plan-Check.md`.
 - Do the center and the weights match what the research counts in their own record (bar 27)? Does an outsider's account set them?
 - Is either side of the record left out (bar 28)?
 - Does each piece that is out have its one home (bar 29)?
-- Search the Library (`cic/texts/`) by each form of the subject's name. Is a held source missing (bar 28)?
 
 ## On a brief
 
