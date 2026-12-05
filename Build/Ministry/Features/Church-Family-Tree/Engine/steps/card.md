@@ -5,7 +5,7 @@
 ## The layout, the same for every kind
 
 1. **On screen first:** a short description of one or two sentences, written at this step; the direct line, which is the entries this one came from and led to, one step each way; then the player.
-2. **Below:** the brief's text for reading along, and under it a short list of the old sources the brief draws on.
+2. **Below:** the brief's text for reading along. At its end, a switch opens the notes page (`checks/build_notes.py`).
 3. **The menu, in this order:** Timeline; People and stories; the kind's own sections (Key works for a person, What happened for a council); Connections; Legacy and today; Open questions; Sources, with the Modern works list kept apart.
 
 ## The card's text

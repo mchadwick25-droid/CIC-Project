@@ -7619,4 +7619,6 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **What the first run showed.** On the two trial briefs the script found 17 and 16 evidence rows out of step after their mends, and one source used by the Polycarp brief that its handover does not list. Of 105 research rows for Polycarp, all but four were found at their lines. Greek and Latin taken from scans often do not match letter for letter, which is why those are `look` lines and do not block.
 
-**Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does. The notes page is not yet joined to the card step: which of the two a visitor sees is open.
+**Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does.
+
+**Where the notes page sits (Mark, the same day).** Asked whether a visitor sees the notes page or the card, Mark: "Both, the notes page as a switch to open in the read along text (end) that is set in the card". `Engine/steps/card.md`: the card holds the read-along text, and a switch at its end opens the notes page, in place of the short list of sources. The switch is not yet built on the site.
