@@ -1,0 +1,1023 @@
+{
+  "shortDescription": "The tree's own name for the Christians of Alexandria whose teachers, from the late second century on, held that Christ trains the whole of life. Clement and Origen speak of teachers and hearers, and Eusebius, a century later, calls it a school.",
+  "briefSources": [
+    {
+      "title": "Church History, Books V to VII, in English",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Church History, Books VI and VII, in Greek",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+    },
+    {
+      "title": "The Instructor",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Miscellanies (Stromata)",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Exhortation to the Heathen",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Who Is the Rich Man That Shall Be Saved?",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Prophetic Selections, which quote Pantaenus",
+      "author": "Clement of Alexandria",
+      "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+    },
+    {
+      "title": "On First Principles, Preface and Book III, in Rufinus's Latin",
+      "author": "Origen",
+      "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+      "title": "Philocalia, passages chosen from his works",
+      "author": "Origen",
+      "file": "cic/texts/origen_philocalia_lewis1911.txt"
+    },
+    {
+      "title": "Letter to Gregory",
+      "author": "Origen",
+      "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+      "title": "Against Celsus",
+      "author": "Origen",
+      "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+      "title": "A letter on Greek learning, as Eusebius keeps it",
+      "author": "Origen",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Letters, as Eusebius keeps them",
+      "author": "Dionysius of Alexandria",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Epistle to Basilides",
+      "author": "Dionysius of Alexandria",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+    },
+    {
+      "title": "Canonical Epistle",
+      "author": "Peter of Alexandria",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+    },
+    {
+      "title": "A saying on 1 Corinthians, kept by Jerome",
+      "author": "Pierius of Alexandria",
+      "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+    },
+    {
+      "title": "On the Incarnation",
+      "author": "Athanasius of Alexandria",
+      "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+      "title": "Panarion 64, in Greek",
+      "author": "Epiphanius of Salamis",
+      "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+    },
+    {
+      "title": "Library",
+      "author": "Photius of Constantinople",
+      "file": "cic/texts/photius_library-v1_freese1920.txt"
+    },
+    {
+      "title": "History of the Patriarchs of the Coptic Church of Alexandria, attributed to Severus ibn al-Muqaffa",
+      "file": "cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Late second century",
+      "headline": "Pantaenus, the first teacher the sources name",
+      "witness": "Eusebius of Caesarea, about a century later, and Jerome, about two centuries later; where they differ, each is named",
+      "lines": [
+        {
+          "when": "after the first year of Commodus, in Eusebius's order",
+          "text": "Pantaenus, trained among the Stoics, a school of Greek philosophers, has charge of the school of the faithful in Alexandria. Eusebius adds that a school of sacred learning was set up there in ancient times and still runs in his own day.",
+          "reference": "Eusebius, Church History V.10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28537-28539, 28561-28576; Jerome, Lives of Illustrious Men 36, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40206-40221",
+          "note": "Jerome, two centuries on, says the churchmen of Alexandria were teachers from the time of Mark the evangelist. No source names a founder.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "date unknown",
+          "text": "They say Pantaenus was sent as a herald of the gospel to the peoples of the East, as far as India. It is reported that he found there the Gospel of Matthew, left by the apostle Bartholomew.",
+          "reference": "Eusebius, Church History V.10.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28578-28581, 28620-28626; Jerome, Lives of Illustrious Men 36, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40206-40221; Jerome, Letter 70.4, cic/texts/npnf206_jerome-principal-works.xml lines 16620-16641",
+          "note": "Eusebius gives it as report and names no sender. Jerome says Demetrius, bishop of Alexandria, sent him at the request of envoys from India.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "date unknown",
+          "text": "Pantaenus finally becomes head of the school at Alexandria and teaches the riches of God's teaching both by speech and in writing.",
+          "reference": "Eusebius, Church History V.10.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28637-28645"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement reports a saying of Pantaenus: prophecy mostly speaks without fixing the time, and uses the present for the future and again for the past.",
+          "reference": "Clement, Prophetic Selections, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 4508-4512"
+        },
+        {
+          "when": "date unknown",
+          "text": "Pantaenus's followers answer learned outsiders who ask how Christians think God comes to know the universe: he knows what exists as the work of his own will.",
+          "reference": "Fragments of Pantaenus II, from the scholia of Maximus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 72928-72944",
+          "note": "Told by a writer of the seventh century, some four centuries later."
+        },
+        {
+          "when": "in the reigns of Severus and Caracalla, as Jerome has it",
+          "text": "Jerome calls Pantaenus a Stoic philosopher and says he taught in the reigns of Severus and Caracalla.",
+          "reference": "Jerome, Lives of Illustrious Men 36, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40206-40221",
+          "note": "Eusebius sets Pantaenus after the first year of Commodus, about 180.",
+          "confidence": "Contested"
+        }
+      ]
+    },
+    {
+      "when": "Around 200, under Severus",
+      "headline": "Clement teaches and names his own teachers",
+      "witness": "Clement, in his own books; Eusebius, about a century later",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Clement says his Miscellanies are notes stored up against old age, a likeness of the lively talks he heard from remarkable men.",
+          "reference": "Clement, Miscellanies I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27476-27481"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement says he tracked down a teacher hidden away in Egypt and found rest. He calls him a true Sicilian bee, gathering from the meadow of the prophets and apostles. His teachers kept the teaching handed down from the apostles Peter, James, John and Paul.",
+          "reference": "Clement, Miscellanies I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27489-27495, 27497-27501",
+          "note": "Clement does not name the teacher."
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius says Clement names Pantaenus as his teacher in his lost Outlines, and thinks the Sicilian bee is the same man.",
+          "reference": "Eusebius, Church History V.11.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28701-28704",
+          "note": "Only Eusebius makes the link, and he says it seems so to him.",
+          "confidence": "Inferential-Thin"
+        },
+        {
+          "when": "date unknown",
+          "text": "Alexander, later bishop of Jerusalem, calls Pantaenus a truly blessed man and teacher, and Clement his teacher and benefactor, in a letter to Origen.",
+          "reference": "Eusebius, Church History VI.14.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34353-34354",
+          "note": "Alexander's own words, written from Jerusalem and kept by Eusebius."
+        },
+        {
+          "when": "in the reign of Severus",
+          "text": "Eusebius says Clement followed Pantaenus and had charge of the teaching of the faith in Alexandria, so that Origen, still a boy, was one of his pupils. He dates Clement's Miscellanies to Severus's reign from a table of dates in its first book that runs to the death of Commodus.",
+          "reference": "Eusebius, Church History VI.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33040-33086",
+          "note": "The date is Eusebius's own working-out."
+        },
+        {
+          "when": "among the first years of Severus, in Jerome's table",
+          "text": "Jerome's Chronicle lists Clement, a presbyter of Alexandria, and Pantaenus, a Stoic philosopher, as most eloquent in arguing for the church's teaching.",
+          "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43374-43380",
+          "note": "Jerome wrote about two centuries later. The year is worked out from where the entry stands in his table."
+        },
+        {
+          "when": "date unknown",
+          "text": "Photius, in the ninth century, reads Clement's lost Outlines. He finds some passages sound and others irreverent, made-up tales, and says Clement was a pupil of Pantaenus, as Clement says himself.",
+          "reference": "Photius, Library 109, cic/texts/photius_library-v1_freese1920.txt lines 11081-11111",
+          "note": "A hostile later reader's judgment of a work now lost."
+        }
+      ]
+    },
+    {
+      "when": "In Clement's years, about 200",
+      "headline": "Clement's books: the Word trains the whole of life",
+      "witness": "Clement, in his own books; none gives a year",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "In The Instructor Clement writes that a sick soul needs first a trainer to heal it, then a teacher to guide it once it can take in the Word. So the kind Word first urges us on, then trains us, and last of all teaches us.",
+          "reference": "Clement, The Instructor I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18722-18729"
+        },
+        {
+          "when": "date unknown",
+          "text": "In the Exhortation to the Heathen Clement writes that the Word of God became a man, so that people may learn from a man how a man may become God.",
+          "reference": "Clement, Exhortation to the Heathen I, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15350-15351"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that the baptized are given light, become sons, are made complete, and are made immortal.",
+          "reference": "Clement, The Instructor I.6, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 19292-19294"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that the goodness of man and woman is the same: one God, one master, one church, one self-control, one modesty.",
+          "reference": "Clement, The Instructor I.4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 18902-18905"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that some people live to eat, but believers eat to live. Food and pleasure only serve a life that the Word is training for immortality.",
+          "reference": "Clement, The Instructor II.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 21225-21229"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that a seller should name one price and tell the truth. If he does not get his price, he gets the truth.",
+          "reference": "Clement, The Instructor III.11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 26375-26378"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that wealth is a tool, serving justice or wrong as its owner uses it. He tells the rich to set a man of God over themselves as trainer and guide, even when his words are harsh and healing at once.",
+          "reference": "Clement, Who Is the Rich Man That Shall Be Saved? 14, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 56499-56509; Clement, Who Is the Rich Man That Shall Be Saved? 40-41, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 57218-57226"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that men and women are to go to church modestly dressed, silent and ready to pray, and that the woman is to be fully covered unless she is at home.",
+          "reference": "Clement, The Instructor III.11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 26397-26402"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that those who cannot read have no excuse for not listening. Faith is taught without letters, and its handbook is called love.",
+          "reference": "Clement, The Instructor III.11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 26367-26372"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement defends marriage against people who refuse it out of contempt for the created world, and against people who live with no bridle. He writes that Peter and Philip had children, and that in illness a wife's care outlasts that of every friend.",
+          "reference": "Clement, Miscellanies III.6, in Latin, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 36050-36052; Clement, Miscellanies III.18, in Latin, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 36966-36975; Clement, Miscellanies II.23, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 34857-34861",
+          "note": "The third book of the Miscellanies is held here only in a Latin version. Clement's Greek is not held."
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that women are to study philosophy as men do, though he holds men better at everything.",
+          "reference": "Clement, Miscellanies IV.8, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 38643-38645"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that prayer is talking with God, even when it is silent. Believers keep festival all their lives, farming their fields with praise and sailing the sea with hymns.",
+          "reference": "Clement, Miscellanies VII.7, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 50725-50728, 50824-50826"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that whoever hands himself over to the judge shares the guilt of his own death, and as far as he can becomes the persecutor's partner in the crime.",
+          "reference": "Clement, Miscellanies IV.10, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 38881-38886"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement tells how the god Serapis came to Alexandria, and that his temple stood on the headland called Rhacotis.",
+          "reference": "Clement, Exhortation to the Heathen IV, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 16503-16510",
+          "note": "Clement gives the story of the statue as what some relate."
+        }
+      ]
+    },
+    {
+      "when": "In Clement's years, about 200",
+      "headline": "Clement's books: Greek learning and Scripture",
+      "witness": "Clement, in his own books; none gives a year",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Clement writes that before the Lord came, philosophy was a guardian that led the Greek mind to Christ, as the Law led the Hebrews.",
+          "reference": "Clement, Miscellanies I.5, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27881-27895"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that some who think themselves gifted will not touch philosophy and ask for faith alone, while most people fear Greek philosophy as children fear masks.",
+          "reference": "Clement, Miscellanies I.9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 28313-28315; Clement, Miscellanies VI.10, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 47241-47243"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that Greeks and others alike handed down the truth in riddles, symbols and figures of speech.",
+          "reference": "Clement, Miscellanies V.4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 41465-41468"
+        },
+        {
+          "when": "date unknown",
+          "text": "Clement writes that the gifts of wisdom are not for souls that have not been cleansed, and that the mysteries of the word are not to be explained to the unholy.",
+          "reference": "Clement, Miscellanies V.9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 42361-42365"
+        }
+      ]
+    },
+    {
+      "when": "The tenth year of Severus, about 202",
+      "headline": "Persecution empties the city of teachers, and pupils of Origen die",
+      "witness": "Eusebius of Caesarea, about a century later, from letters and from people still living who had known Origen",
+      "lines": [
+        {
+          "when": "the tenth year of Severus's reign, about 202",
+          "text": "Laetus is governor of Egypt, and Demetrius has lately become bishop of Alexandria. Believers from all Egypt are brought to Alexandria to die, among them Leonides, Origen's father, who is beheaded.",
+          "reference": "Eusebius, Church History VI.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32429-32460, 32523-32533"
+        },
+        {
+          "when": "the tenth year of Severus's reign, about 202",
+          "text": "With no one left in Alexandria to teach the faith, because the threat of persecution has driven them all away, some pagans come to Origen to hear the word of God.",
+          "reference": "Eusebius, Church History VI.3.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32670-32674; Eusebius, Church History VI.3.1, in Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 1216-1219",
+          "note": "Origen's own account, as Eusebius gives it."
+        },
+        {
+          "when": "in Origen's eighteenth year",
+          "text": "Origen is in his eighteenth year when he takes charge of the teaching of the faith. Demetrius puts the instruction in his hands alone, and Origen gives up teaching grammar as unfit for training in divine things.",
+          "reference": "Eusebius, Church History VI.3.3, VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32732-32733, 32796-32813"
+        },
+        {
+          "when": "date unknown",
+          "text": "The unbelievers hate Origen for the crowds he teaches in the faith, and post soldiers around the house where he lives.",
+          "reference": "Eusebius, Church History VI.3.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32773-32776"
+        },
+        {
+          "when": "date unknown",
+          "text": "Pupils of Origen are put to death: Plutarch, Serenus, Heraclides, still a learner not yet baptized, and Hero, only lately baptized, both beheaded, and Herais, still a learner, who received baptism by fire, as Origen says somewhere.",
+          "reference": "Eusebius, Church History VI.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32893-32925",
+          "note": "Origen's own letter on them is lost. Eusebius gives it."
+        },
+        {
+          "when": "date unknown",
+          "text": "Potamiaena, still famous in Eusebius's day, is put to death by fire with her mother, Marcella.",
+          "reference": "Eusebius, Church History VI.5.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32953-32961",
+          "note": "Eusebius also gives a vision of the man who led her to death, as what he is reported to have said."
+        },
+        {
+          "when": "date unknown",
+          "text": "Origen teaches women as well as men.",
+          "reference": "Eusebius, Church History VI.8.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33200-33202"
+        }
+      ]
+    },
+    {
+      "when": "From the tenth year of Severus until Origen leaves",
+      "headline": "Origen's classroom fills, and he teaches Scripture in layers",
+      "witness": "Eusebius of Caesarea, about a century later; Origen, in his own words",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Learners come one after another from morning to evening, so that Origen hardly has time to breathe. He gives the beginners to Heraclas and keeps the advanced.",
+          "reference": "Eusebius, Church History VI.15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34407-34418"
+        },
+        {
+          "when": "date unknown",
+          "text": "Origen teaches the gifted geometry, arithmetic and the philosophers, and the less learned the ordinary school subjects, saying both will help them understand Scripture.",
+          "reference": "Eusebius, Church History VI.18.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34825-34841"
+        },
+        {
+          "when": "date unknown",
+          "text": "In a letter, Origen says heretics and people trained in philosophy came to him, so he studied their teaching, following Pantaenus and Heraclas. Heraclas studied five years with a teacher of philosophy and still wears the philosopher's cloak as an elder of the church.",
+          "reference": "Eusebius, Church History VI.19.12-14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35259-35280",
+          "note": "Origen's own words, kept by Eusebius."
+        },
+        {
+          "when": "date unknown",
+          "text": "Porphyry, a pagan philosopher who wrote against the Christians, charges that Origen took the figurative reading of the Greek mysteries and applied it to the Jewish Scriptures. Eusebius answers that Porphyry lies when he says Origen came over from the pagans.",
+          "reference": "Eusebius, Church History VI.19.4-10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34974-34982, 35122-35124, 35189-35198",
+          "note": "An enemy's charge."
+        },
+        {
+          "when": "before leaving Alexandria",
+          "text": "Origen writes in On First Principles that only what agrees with the teaching handed down from the apostles is to be accepted as truth. The apostles spoke plainly where everyone needed it, and left the how and why of other things for lovers of wisdom to work at.",
+          "reference": "Origen, On First Principles, Preface 2-3, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 22434-22451",
+          "note": "The Preface survives in Rufinus's Latin, which Rufinus says he smoothed."
+        },
+        {
+          "when": "before leaving Alexandria",
+          "text": "Origen starts from the church's preaching that God judges justly, which moves those who believe it to live well.",
+          "reference": "Origen, On First Principles III.1.1, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 29020-29025"
+        },
+        {
+          "when": "before leaving Alexandria",
+          "text": "Origen writes that a person is body, soul and spirit, and so is Scripture: the plain sense builds up the simple, its soul those further on, and its spiritual law the complete.",
+          "reference": "Eusebius, Church History VI.24.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36068-36069; Origen, On First Principles IV.11, in the Philocalia, cic/texts/origen_philocalia_lewis1911.txt line 76"
+        },
+        {
+          "when": "before leaving Alexandria",
+          "text": "Origen writes that some refuse the work of thinking and read the promises by the letter alone, picturing bodily pleasure and the earthly Jerusalem rebuilt.",
+          "reference": "Origen, On First Principles II.11.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 27483-27495",
+          "note": "The same reading Dionysius meets later in Nepos."
+        }
+      ]
+    },
+    {
+      "when": "The tenth year of Alexander Severus, about 231",
+      "headline": "Origen leaves Alexandria, and the sources give five reasons",
+      "witness": "Eusebius, the bishops of Palestine, Pamphilus through Photius, Epiphanius and the History of the Patriarchs; none of them agrees with another",
+      "lines": [
+        {
+          "when": "the tenth year of Alexander Severus, about 231",
+          "text": "Origen moves from Alexandria to Caesarea and leaves the teaching in the city to Heraclas. Soon after, Demetrius dies after forty-three years as bishop, and Heraclas takes his place.",
+          "reference": "Eusebius, Church History VI.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36331-36339"
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius says Demetrius wrote to bishops everywhere that Origen's act of his youth was most foolish, after the bishops of Caesarea and Jerusalem ordained him a presbyter. He had nothing else to say against him.",
+          "reference": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33218-33230",
+          "note": "Eusebius's judgment that Demetrius was overcome by human weakness is his own.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "in Origen's earlier stay in Caesarea",
+          "text": "The bishops of Palestine quote Demetrius as saying it was never heard of that laymen should preach when bishops are present.",
+          "reference": "Eusebius, Church History VI.19.17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35391-35395",
+          "note": "This belongs to Origen's earlier stay in Caesarea, after which he returned to Alexandria.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "date unknown",
+          "text": "Pamphilus says, as Photius reports, that Theotecnus of Caesarea ordained Origen when he was about to leave for Athens without his bishop's leave. A synod decided he must not stay or teach in Alexandria but could keep his priesthood, and Demetrius and some Egyptian bishops took his priesthood from him too.",
+          "reference": "Photius, Library 118, reporting Pamphilus, cic/texts/photius_library-v1_freese1920.txt lines 11479-11493",
+          "note": "Told in the ninth century from Pamphilus's defense of Origen.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "told about 375",
+          "text": "Epiphanius says Origen agreed in the end to offer incense, and that the confessors and martyrs who judged him put him out of the church. He then withdrew from Alexandria.",
+          "reference": "Epiphanius, Panarion 64.2, in Greek, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 31299-31305",
+          "note": "Epiphanius wrote some 150 years on, was hostile, and says just before that Origen did not do it willingly.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "told in the tenth century",
+          "text": "The History of the Patriarchs says Demetrius cut Origen off for writing forbidden books of magic, and that Origen went away to Palestine.",
+          "reference": "History of the Patriarchs of the Coptic Church of Alexandria, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 10034-10046",
+          "note": "The church of Alexandria's own late memory, hostile to Origen, some seven centuries on.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "told in the tenth century",
+          "text": "The same history says Demetrius went to Thmuis, banished Origen and removed the bishop Ammonius, who had taken him in.",
+          "reference": "History of the Patriarchs of the Coptic Church of Alexandria, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11085-11106",
+          "note": "A late text. Its letter of Demetrius echoes the objection the bishops of Palestine quote.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "after Origen left Alexandria",
+          "text": "In a letter to a pupil, Origen asks him to take from Greek philosophy what can serve Christianity, and calls philosophy its servant. He compares it to the silver and gold the Hebrews took from Egypt for the worship of God.",
+          "reference": "Origen, Letter to Gregory 1-2, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 20215-20223, 20230-20234",
+          "note": "Written in Palestine. The held text gives no year."
+        }
+      ]
+    },
+    {
+      "when": "Under Heraclas and Dionysius, about 231 to about 257",
+      "headline": "Two of Origen's pupils lead the instruction and the church",
+      "witness": "Eusebius of Caesarea; Dionysius, in his own letters as Eusebius keeps them",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Dionysius, another of Origen's pupils, takes over the instruction from Heraclas.",
+          "reference": "Eusebius, Church History VI.29.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36552-36559"
+        },
+        {
+          "when": "under Heraclas",
+          "text": "Dionysius says he received from Heraclas the rule that people who came over from heresies were put out of the church until they told openly all they had heard from their opponents, and were then received without being baptized again.",
+          "reference": "Eusebius, Church History VII.7.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39635-39652",
+          "note": "Dionysius's own words, kept by Eusebius."
+        },
+        {
+          "when": "the third year of the emperor Philip, about 247",
+          "text": "Heraclas dies after sixteen years as bishop, and Dionysius becomes bishop of the churches of Alexandria.",
+          "reference": "Eusebius, Church History VI.35, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37071-37080"
+        },
+        {
+          "when": "about 249, a year before the emperor Decius's decree",
+          "text": "Dionysius writes that the persecution in Alexandria did not begin with the emperor's decree but a whole year before, when a prophet of evil stirred up the pagan crowds against the believers.",
+          "reference": "Eusebius, Church History VI.41.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37808-37838"
+        },
+        {
+          "when": "about 249",
+          "text": "The crowd seizes an old man named Metras and stones him after he refuses to speak against God. It loots the homes of believers, who slip away and accept the loss of their goods with joy. It seizes Apollonia, an old virgin, knocks out her teeth and threatens to burn her alive, and she leaps into the fire.",
+          "reference": "Eusebius, Church History VI.41.3-7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37845-37882"
+        },
+        {
+          "when": "about 250, under Decius's decree",
+          "text": "Many leading believers come forward at once out of fear. As their names are called they go up to the sacrifices, some pale and shaking.",
+          "reference": "Eusebius, Church History VI.41.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37919-37948"
+        },
+        {
+          "when": "after the Decian persecution, no year given",
+          "text": "The martyrs take back some of the fallen who had sacrificed, judging their repentance enough. After testing them, they pray and share meals with them.",
+          "reference": "Eusebius, Church History VI.42.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38138-38146"
+        },
+        {
+          "when": "under the emperors Valerian and Gallienus, about 257",
+          "text": "Before the prefect Aemilianus, Dionysius says his people honor and worship the one God, the Maker of all, who has given the empire to Valerian and Gallienus.",
+          "reference": "Eusebius, Church History VII.11.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40202-40206",
+          "note": "Dionysius's own record of the hearing."
+        },
+        {
+          "when": "in exile, about 257",
+          "text": "At Cephro in Libya a large church gathers around Dionysius, and a good number of pagans leave their idols for God. They had not heard the Word before.",
+          "reference": "Eusebius, Church History VII.11.12-13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40250-40258",
+          "note": "The only account is Dionysius's own."
+        }
+      ]
+    },
+    {
+      "when": "Mid-third century, years not given",
+      "headline": "Dionysius reads, argues, answers questions and writes to his churches",
+      "witness": "Dionysius, in his own letters as Eusebius keeps them; Athanasius, a century later, where named",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "Dionysius reads the works of the heretics. When a fellow presbyter warns him off, he says, a vision sent from God tells him to read everything he can take in hand.",
+          "reference": "Eusebius, Church History VII.7.1-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39561-39576",
+          "note": "A vision, in Dionysius's own voice."
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius asks whether the universe is one connected whole, and says it seems so to him and to the wisest of the Greek philosophers.",
+          "reference": "Dionysius of Alexandria, On Nature I, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 8358-8361"
+        },
+        {
+          "when": "the week before Easter",
+          "text": "Dionysius answers a bishop in Libya. Believers keep the fast before Easter in different ways, some through all six days and some not at all. He expects devout women not to come to the holy table in their monthly period, yet calls prayer in any state wholly blameless. Married couples are to judge for themselves when to keep apart for prayer. He gives it all as a talking over, not as a teacher.",
+          "reference": "Dionysius, Epistle to Basilides, Canons I-III and close, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 9695-9699, 9719-9735, 9739-9744, 9764-9766"
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius writes that in the persecutions every place of suffering became a place of festival for believers: field, desert, ship, inn, prison.",
+          "reference": "Eusebius, Church History VII.22.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41060-41063"
+        },
+        {
+          "when": "after the war, in the years of Gallienus; no year given",
+          "text": "As plague fills the city, Dionysius writes that most of the believers did not spare themselves. They visited the sick without fear, cared for them without stopping, and died with them.",
+          "reference": "Eusebius, Church History VII.22.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41084-41090"
+        },
+        {
+          "when": "in the plague",
+          "text": "Dionysius says some presbyters and deacons and the most respected of the people died this way, and that such a death fell short of martyrdom in nothing.",
+          "reference": "Eusebius, Church History VII.22.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41106-41110"
+        },
+        {
+          "when": "in the plague",
+          "text": "Of the pagans he writes the opposite: they abandoned those who began to fall sick and threw them half dead into the streets.",
+          "reference": "Eusebius, Church History VII.22.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41120-41124",
+          "note": "Dionysius's own picture of his neighbors. No pagan account is held."
+        },
+        {
+          "when": "date unknown",
+          "text": "Nepos, a bishop in Egypt, writes a book called Refutation of the Allegorists. As his opponents describe it, he teaches a thousand years of bodily pleasure on this earth, and he thinks the Revelation of John proves it.",
+          "reference": "Eusebius, Church History VII.24.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41288-41295",
+          "note": "The book is lost. Eusebius and Dionysius, who answered it, describe it."
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius says he approves of Nepos and loves him for his faith, his work on Scripture and his many hymns, but that the truth is to be honored most of all.",
+          "reference": "Eusebius, Church History VII.24.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41312-41318"
+        },
+        {
+          "when": "date unknown",
+          "text": "In the district of Arsinoe, where the teaching has split whole churches, Dionysius calls together the presbyters and teachers of the villages and sits with them from morning till evening for three days, going through the book. He says they were not ashamed to change their minds if the argument convinced them.",
+          "reference": "Eusebius, Church History VII.24.6-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41343-41369",
+          "note": "The only account is Dionysius's own. No held source says whether he was yet bishop."
+        },
+        {
+          "when": "date unknown",
+          "text": "Coracion, who started and led the teaching, says before all the believers there that he will no longer hold it, argue for it or teach it.",
+          "reference": "Eusebius, Church History VII.24.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41374-41378",
+          "note": "Dionysius's own report of his success. No other witness."
+        },
+        {
+          "when": "date unknown",
+          "text": "Dionysius writes that he could not bring himself to reject the Revelation of John, since many value it, and that a deeper sense may lie under words he does not grasp. He doubts only that its John was the apostle.",
+          "reference": "Eusebius, Church History VII.25.4, VII.25.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41418-41423, 41453-41456"
+        },
+        {
+          "when": "date unknown",
+          "text": "Some believers go to Rome and speak against Dionysius before the bishop of Rome, who is also named Dionysius. Dionysius writes that he has not found the word one in essence in Scripture, but that what he wrote after it does not clash with that belief.",
+          "reference": "Athanasius, Defence of Dionysius 13, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29872-29886; Athanasius, Defence of the Nicene Definition 25, cic/texts/npnf204_athanasius-select-works-letters.xml lines 28437-28443, 28446-28450",
+          "note": "Told a century later by Athanasius, who writes to defend Dionysius."
+        },
+        {
+          "when": "date unknown",
+          "text": "Some bishops of the Pentapolis in Libya side with Sabellius. Dionysius, who has charge of those churches, sends men to urge them to give up their error, and when they do not, answers them by letter.",
+          "reference": "Athanasius, Defence of Dionysius 5, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29577-29602",
+          "note": "Told a century later by Athanasius, who writes to defend Dionysius."
+        }
+      ]
+    },
+    {
+      "when": "Later third century",
+      "headline": "Pierius, Achillas, Anatolius and Theognostus",
+      "witness": "Eusebius of Caesarea, who knew some of these men; Jerome and Photius, later",
+      "lines": [
+        {
+          "when": "later third century",
+          "text": "Pierius stands out for his deep poverty, his learning in philosophy, and his work at explaining divine things and preaching in the church. Eusebius says he knew of him.",
+          "reference": "Eusebius, Church History VII.32.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43113-43116"
+        },
+        {
+          "when": "in the time of Theonas, bishop of Alexandria",
+          "text": "Achillas, made a presbyter at the same time as Pierius, is placed over the school of the sacred faith.",
+          "reference": "Eusebius, Church History VII.32.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43201-43212"
+        },
+        {
+          "when": "under Carus and Diocletian, as Jerome has it",
+          "text": "Jerome says Pierius, a presbyter of Alexandria while Theonas was bishop, taught the people with great success and was called Origen the Younger. He says that after the persecution Pierius spent the rest of his life at Rome.",
+          "reference": "Jerome, Lives of Illustrious Men 76, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40978-40985",
+          "note": "Photius gives martyrdom and Rome as two reports of his end.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "told in the ninth century",
+          "text": "Photius says Pierius taught Pamphilus and headed the teaching school at Alexandria. He reports both that Pierius died a martyr with his brother Isidore and that he lived on at Rome.",
+          "reference": "Photius, Library 118, 119, cic/texts/photius_library-v1_freese1920.txt lines 11504-11509, 11558-11560",
+          "note": "Eusebius gives neither report.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "date unknown",
+          "text": "Pierius, explaining Paul's wish that all men were as he himself was, says that in this Paul openly preaches the unmarried life.",
+          "reference": "Pierius, fragment, kept in Jerome's letter to Pammachius, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 16012-16017",
+          "note": "A short saying quoted by a later writer."
+        },
+        {
+          "when": "later third century",
+          "text": "Anatolius, born in Alexandria, stands first among the ablest men of his time in Greek learning. It is reported that the citizens asked him to set up a school of Aristotle's philosophy there.",
+          "reference": "Eusebius, Church History VII.32.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42684-42690"
+        },
+        {
+          "when": "during the siege of the palace quarter",
+          "text": "Anatolius arranges for people of every age to escape, first those of the church and then others in the city.",
+          "reference": "Eusebius, Church History VII.32.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42755-42759"
+        },
+        {
+          "when": "later third century",
+          "text": "Athanasius quotes Theognostus as writing that the Son was born of the Father's being, as light's brightness from light. Photius, six centuries later, reads the same Outlines as arguing that the Son is a thing created.",
+          "reference": "Theognostus, Outlines II, quoted by Athanasius, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 15871-15880; Photius, Library 106, cic/texts/photius_library-v1_freese1920.txt lines 10863-10869",
+          "note": "The two readings differ. Photius says the arguments may have been put forward as an exercise in debate.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "about 300",
+          "text": "Methodius, bishop of Olympus in Lycia, argues against Origen that the body's rising cannot be only in its outward form.",
+          "reference": "Methodius, On the Resurrection, as excerpted by Photius, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 36461-36468",
+          "note": "Kept only in a ninth-century excerpt."
+        }
+      ]
+    },
+    {
+      "when": "The Great Persecution, from 303",
+      "headline": "Peter sets terms for the fallen, and is beheaded",
+      "witness": "Peter, in his own canons; Eusebius of Caesarea; Phileas, as Eusebius quotes him",
+      "lines": [
+        {
+          "when": "at the fourth Easter of the persecution, about 306",
+          "text": "Peter sets terms for those who were arrested, bore torture past bearing, and were then betrayed by the weakness of the flesh. When they come back in humility, forty more days are set for them.",
+          "reference": "Peter of Alexandria, Canonical Epistle, Canon I, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 26607-26624"
+        },
+        {
+          "when": "date unknown",
+          "text": "Peter teaches from Christ's words that people are handed over, never to hand themselves over, so that believers are to move from place to place while they are persecuted for his name.",
+          "reference": "Peter of Alexandria, Canonical Epistle, Canon IX, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 27066-27071"
+        },
+        {
+          "when": "date unknown",
+          "text": "Phileas, bishop of Thmuis, writes that the martyrs at Alexandria turned the eye of the soul toward the God over all, set their minds on death for their faith, and held firmly to their calling.",
+          "reference": "Phileas, quoted in Eusebius, Church History VIII.10.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44372-44380",
+          "note": "An eyewitness's letter, as Eusebius quotes it."
+        },
+        {
+          "when": "in the ninth year of the persecution, about 311",
+          "text": "Peter, after twelve years as bishop, is beheaded and crowned as a martyr. Eusebius says it was because he took on a stricter life and cared openly for the churches.",
+          "reference": "Eusebius, Church History VII.32.31, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43215-43268"
+        }
+      ]
+    },
+    {
+      "when": "4th century",
+      "headline": "Athanasius, Didymus and what later readers made of Origen",
+      "lines": [
+        {
+          "when": "about 350",
+          "text": "Athanasius says that what Origen wrote as if asking questions, as an exercise, is not to be taken as his own view.",
+          "reference": "Athanasius, Defence of the Nicene Definition 27, cic/texts/npnf204_athanasius-select-works-letters.xml lines 28650-28654",
+          "note": "Athanasius's own reading of Origen."
+        },
+        {
+          "when": "date unknown",
+          "text": "Athanasius writes that his opponents have dared to slander the fathers too, smearing the blessed Dionysius, bishop of Alexandria, by calling him their partner and ally.",
+          "reference": "Athanasius, Defence of Dionysius 1, cic/texts/npnf204_athanasius-select-works-letters.xml lines 29445-29450",
+          "note": "One side of a dispute."
+        },
+        {
+          "when": "in his Easter letter of 367",
+          "text": "Athanasius names the books that are springs of salvation. He says other books, not in the list, were set by the Fathers to be read by those newly joining the church who want to be taught the word of true faith.",
+          "reference": "Athanasius, Festal Letter 39.6-7, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68808-68810, 68818-68821"
+        },
+        {
+          "when": "date unknown",
+          "text": "Athanasius writes that Christ became human so that we might become divine.",
+          "reference": "Athanasius, On the Incarnation 54, cic/texts/npnf204_athanasius-select-works-letters.xml lines 18743-18744"
+        },
+        {
+          "when": "date unknown",
+          "text": "Athanasius writes that those who turn to Christ scorn death, and that while still young they hurry to die, women as well as men. He also points to Christ's virgins and to young men who practice chastity.",
+          "reference": "Athanasius, On the Incarnation 27, 48, 51, cic/texts/npnf204_athanasius-select-works-letters.xml lines 17361-17378, 18480-18484, 18611-18616",
+          "note": "Athanasius's own praise, written long after Clement and Peter taught believers not to hand themselves over."
+        },
+        {
+          "when": "date unknown",
+          "text": "Athanasius writes that to search the Scriptures and truly know them one needs an honorable life, a pure soul and a life shaped after the saints.",
+          "reference": "Athanasius, On the Incarnation 57, cic/texts/npnf204_athanasius-select-works-letters.xml lines 18871-18878"
+        },
+        {
+          "when": "date unknown",
+          "text": "Didymus, blind from early childhood, learns by hearing and becomes the teacher of the church's school, approved by the bishop Athanasius.",
+          "reference": "Rufinus, Church History XI.7, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 29895-29905; Socrates, Church History IV.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 13797-13830"
+        },
+        {
+          "when": "fourth century",
+          "text": "Socrates says Didymus mastered grammar and rhetoric with ease and wrote three books on the Trinity and commentaries on Origen's On First Principles, in which he praises that work.",
+          "reference": "Socrates, Church History IV.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 13817-13833",
+          "note": "A later writer's report."
+        },
+        {
+          "when": "late fourth century",
+          "text": "Palladius, who met Didymus, says he lost his sight at four, never learned to read or went to school, and explained the Old and New Testaments word by word.",
+          "reference": "Palladius, Lausiac History 4, cic/texts/palladius_lausiac-history_clarke1918.txt line 211"
+        },
+        {
+          "when": "date unknown",
+          "text": "Sozomen calls Didymus president of the school of sacred learning in Alexandria.",
+          "reference": "Sozomen, Church History III.15, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 31948-31962",
+          "note": "Sozomen wrote in the fifth century."
+        },
+        {
+          "when": "date unknown",
+          "text": "Basil and Gregory of Nazianzus get hold of Origen's works and draw from them their reading of Scripture.",
+          "reference": "Socrates, Church History IV.26, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 13895-13915",
+          "note": "Socrates wrote in the fifth century."
+        },
+        {
+          "when": "date unknown",
+          "text": "Gregory of Nazianzus sends a friend the Philocalia of Origen, a book of passages chosen from his work.",
+          "reference": "Gregory of Nazianzus, Letter 115, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 47445-47451"
+        }
+      ]
+    },
+    {
+      "when": "Around 400",
+      "headline": "The quarrel over Origen",
+      "lines": [
+        {
+          "when": "in 397",
+          "text": "Rufinus defends Origen's books, asking how so learned a man could write, in the same passages, clauses that say the opposite of what he wrote elsewhere. He answers that others put them in.",
+          "reference": "Rufinus, Epilogue to Pamphilus's Apology for Origen, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 45260-45270",
+          "note": "The claim that others changed the copies is Rufinus's own, in Origen's defense. No other held source confirms it.",
+          "confidence": "Contested"
+        },
+        {
+          "when": "around 400, while John was bishop of Constantinople",
+          "text": "Socrates says some who listened to Theophilus of Alexandria called their brothers Origenists and impious, and others called those Theophilus had won over Anthropomorphites, people who think God has a body. Theophilus goes to Nitria and sets the monks against Dioscorus and his brothers.",
+          "reference": "Socrates, Church History VI.7, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17683-17693",
+          "note": "Socrates defends Origen and blames Theophilus."
+        },
+        {
+          "when": "fifth century, looking back",
+          "text": "Socrates counts four slanderers of Origen: Methodius, Eustathius, Apollinaris and Theophilus.",
+          "reference": "Socrates, Church History VI.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18140-18144"
+        },
+        {
+          "when": "about 400",
+          "text": "Anastasius, bishop of Rome, writes that Origen's aim was to break up the faith of the apostles by leading people down crooked paths.",
+          "reference": "Anastasius, letter to John of Jerusalem 3, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 46156-46168",
+          "note": "The volume's own note says he acted at the request of Theophilus of Alexandria."
+        }
+      ]
+    },
+    {
+      "when": "Much later",
+      "headline": "A later Coptic history honors Dionysius and condemns Origen's books",
+      "lines": [
+        {
+          "when": "date unknown",
+          "text": "The History of the Patriarchs says Heraclas gave the direction of studies at Alexandria to Dionysius, and tells how Dionysius, a pagan philosopher, read Paul's letters and was baptized. It calls Origen's books full of lies.",
+          "reference": "History of the Patriarchs of the Coptic Church of Alexandria, part 1, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 10942-10943, 11706-11720, 11884-11892",
+          "note": "A history compiled long afterward."
+        },
+        {
+          "when": "in 553",
+          "text": "At the Second Council of Constantinople, the eleventh anathema condemns anyone who does not condemn Arius, Eunomius, Macedonius, Apollinaris, Nestorius, Eutyches and Origen.",
+          "reference": "Second Council of Constantinople, anathema XI, cic/texts/npnf214_seven-ecumenical-councils.xml lines 23853-23860",
+          "note": "Whether Origen's name stood in the council's original text is argued in the volume's own notes."
+        }
+      ]
+    }
+  ],
+  "toldElsewhere": [
+    {
+      "piece": "Origen's own life: his father's teaching, his strict living, the books he sold, his note-takers, his Hebrew, his boyhood longing for martyrdom, the act of his youth",
+      "id": "origen",
+      "name": "Origen"
+    },
+    {
+      "piece": "Origen's storm in Alexandria, in his own words",
+      "id": "origen",
+      "name": "Origen"
+    },
+    {
+      "piece": "Demetrius's objection to lay preaching, from Origen's earlier visit to Caesarea",
+      "id": "origen",
+      "name": "Origen"
+    },
+    {
+      "piece": "Origen's later works and critics: Celsus and Origen's answer, teaching all, prayer, the Hebrew copies",
+      "id": "origen",
+      "name": "Origen"
+    },
+    {
+      "piece": "Not handing oneself over: Clement's and Peter's teaching, with their reasons",
+      "id": "peter-of-alexandria",
+      "name": "Peter of Alexandria"
+    },
+    {
+      "piece": "Dionysius reading the heretics, and his case for one ordered world",
+      "id": "dionysius-of-alexandria",
+      "name": "Dionysius of Alexandria"
+    },
+    {
+      "piece": "Dionysius on who wrote Revelation, Heraclas's rule for returning heretics, the Libyan quarrel and the charge at Rome",
+      "id": "dionysius-of-alexandria",
+      "name": "Dionysius of Alexandria"
+    },
+    {
+      "piece": "Athanasius's books for newcomers, his praise of Christ's virgins, his own teaching, his list of books and his praise of the young who hurry to die",
+      "id": "athanasius-of-alexandria",
+      "name": "Athanasius of Alexandria"
+    },
+    {
+      "piece": "Athanasius's defense of Dionysius, and his reading of Origen as one who inquired",
+      "id": "athanasius-of-alexandria",
+      "name": "Athanasius of Alexandria"
+    },
+    {
+      "piece": "Gregory, taught by Origen in Palestine",
+      "id": "anatolian-church-third-century",
+      "name": "The Anatolian Church in the Third Century"
+    },
+    {
+      "piece": "Alexander of Jerusalem's thanks to his teachers",
+      "id": "palestinian-church-pre-constantinian",
+      "name": "The Church of Roman Palestine before Constantine"
+    },
+    {
+      "piece": "Anatolius",
+      "id": "anatolius-of-alexandria-and-laodicea",
+      "name": "Anatolius of Alexandria and Laodicea"
+    },
+    {
+      "piece": "Didymus the Blind",
+      "id": "didymus-the-blind",
+      "name": "Didymus the Blind"
+    },
+    {
+      "piece": "Methodius against Origen, and Socrates on Origen's four slanderers",
+      "id": "methodius-of-olympus",
+      "name": "Methodius of Olympus"
+    },
+    {
+      "piece": "Origen named among heretics in 553",
+      "id": "second-council-of-constantinople-553",
+      "name": "Second Council of Constantinople"
+    },
+    {
+      "piece": "Potamiaena and Basilides",
+      "id": null,
+      "name": "No page on the tree yet"
+    },
+    {
+      "piece": "The martyrs of the Alexandrian riots: Metras, the looting, Apollonia",
+      "id": null,
+      "name": "No page on the tree yet"
+    },
+    {
+      "piece": "Pantaenus in India, and his circle's answer on God's knowledge",
+      "id": null,
+      "name": "No page on the tree yet"
+    },
+    {
+      "piece": "Doctrine in depth: Theognostus on the Son, baptism in the Trinity's name, judgment, hostile powers",
+      "id": null,
+      "name": "No page on the tree yet"
+    },
+    {
+      "piece": "The quarrel over Origen about 400: Theophilus, the monks of Nitria, Rufinus, Anastasius",
+      "id": null,
+      "name": "No page on the tree yet"
+    }
+  ],
+  "voices": [
+    "Pantaenus was the earliest teacher named in the tradition, remembered as a philosopher trained among the Stoics, a school of Greek philosophers. Clement of Alexandria later paid tribute to a beloved teacher as 'the true, the Sicilian bee,' though Clement himself never names him, and the identification with Pantaenus comes only from Eusebius of Caesarea.",
+    "Clement of Alexandria wrote for educated Greeks, arguing that philosophy had been a tutor leading them toward Christ.",
+    "Origen dominates the surviving record here: a commentator, a textual scholar, and the first Christian to attempt a systematic account of the faith.",
+    "Dionysius of Alexandria studied under Origen and later became bishop, steering the Egyptian church through persecution and plague. Of Christians who nursed the dying while an epidemic emptied the city, he wrote: they 'held fast to each other and visited the sick fearlessly... and died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves.'",
+    "Didymus the Blind lost his sight at four, yet taught in Alexandria for decades — the Latin church history of Rufinus says he became the teacher of the church's school, and the fifth-century historian Sozomen calls him its president. Jerome studied under him. Didymus's own books vanished for over fifteen centuries, until a cache of them turned up by chance in the Egyptian sand near Tura in 1941; none has yet been translated into English, so his voice here comes only through his students.",
+    "Most of the ordinary people who filled these classrooms and congregations left no words of their own. Potamiaena, a young woman the church remembered by name for her courage under execution, is typical of what survives: her story, never her own words. Everything that survives here was written by the literate few — teachers, bishops, and their own students."
+  ],
+  "legacy": "The Alexandrian way of reading Scripture — that the text has depths beneath its surface, and that reading it is a lifelong formation rather than an act of information-gathering — became one of Christianity's most influential approaches, shaping how the East and West alike read Scripture for centuries.\n\nOrigen worked closely on texts. He set the standard for taking seriously the languages they were first written in. Basil of Caesarea and Gregory of Nazianzus studied his books. A fifth-century church historian, Socrates, says they drew from them \"the right interpretation of the sacred Scriptures.\" Gregory sent a friend \"the volume of the Philocalia of Origen,\" a book of passages from his work that opens with chapters on Scripture and how to read it. Ambrose and Jerome read him closely too, even when they were careful about saying so.\n\nThe school ran on. In Eusebius's own day, Achillas, a presbyter, or elder, of Alexandria, \"was placed over the school of the sacred faith.\"\n\nWhether the tradition also fed Egypt's monks is still argued. In his Life of Antony, Athanasius of Alexandria shows the monk as a boy raised at home by Christian parents, a boy who would not be taught to read.\n\nThe church of Alexandria later remembered the school in two minds. Its History of the Patriarchs was put together much later, and it condemns the books of Origen. Yet the same book honors Dionysius of Alexandria as patriarch. It also tells a legend of how he came to the faith: a pagan philosopher, he bought some of Paul's letters from an old widow, read them, and was baptized.",
+  "sources": [
+    {
+      "work": "Clement of Alexandria, Stromata (Miscellanies)",
+      "type": "primary",
+      "note": "Clement's notes on his teachers, on philosophy as a guide to Christ, on marriage and on prayer.",
+      "url": "https://www.newadvent.org/fathers/0210.htm"
+    },
+    {
+      "work": "Origen, De Principiis (On First Principles)",
+      "type": "primary",
+      "note": "Origen's account of the teaching handed down from the apostles, of the questions left open, and of Scripture read in layers. Most of it survives in the Latin of Rufinus.",
+      "url": "https://www.newadvent.org/fathers/0412.htm"
+    },
+    {
+      "work": "Eusebius, Church History, Book VI",
+      "type": "primary",
+      "note": "The account of the teachers in order, drawn, Eusebius says, from letters and from people still living who knew Origen. It also keeps long letters of Dionysius.",
+      "url": "https://www.newadvent.org/fathers/250106.htm"
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Aux origines de l'École d'Alexandrie",
+      "author": "Gustave Bardy",
+      "note": "A study of the old accounts of the teaching at Alexandria and its first teachers."
+    }
+  ],
+  "uncertain": [
+    "Whether there was one school. Eusebius, writing a century later in Palestine, calls the teaching at Alexandria a school and names the teacher in charge of it in each generation. He says he works from letters and from people still living who knew Origen. Clement's and Origen's own surviving words describe teachers and hearers, never a head's office.",
+    "Who began it. Eusebius says a school of sacred learning was set up at Alexandria in ancient times. Jerome, two centuries on, says the churchmen there were teachers from the time of Mark the evangelist. No source names a founder.",
+    "When Pantaenus taught, and where he went. Eusebius sets him after the first year of Commodus, about 180. Jerome puts him under Severus and Caracalla. They differ on who sent him to India, and each gives the journey as a report.",
+    "Who the Sicilian bee was. Clement does not name the teacher he calls by that name. Eusebius thinks he meant Pantaenus, and no other held source says so.",
+    "Why Origen left Alexandria. Five accounts give five reasons: an act of his youth, preaching as a layman, an ordination without his bishop's leave, incense offered unwillingly, and books of magic. The last was written about seven centuries later. The objection to preaching comes from an earlier stay of Origen's in Caesarea, after which he went home.",
+    "How Pierius's life ended. Jerome says he lived out his life at Rome after the persecution. Photius, in the ninth century, gives two reports: that he died a martyr, and that he lived on at Rome.",
+    "What Theognostus taught about the Son. Athanasius quotes his Outlines as saying the Son was born of the Father's being. Photius, six centuries later, reads the same book as calling the Son a thing created.",
+    "What Origen wrote in On First Principles. Most of it survives in the Latin of Rufinus, who says he smoothed it. Rufinus also says others altered Origen's books, and no other held source confirms that.",
+    "How sound Clement's lost Outlines were. Photius, in the ninth century, calls parts of it irreverent, made-up tales. No other held source judges it.",
+    "Whether Origen's name stood in the text of the council of 553. The volume that prints the anathema says the point is argued.",
+    "How the plague looked from outside. Dionysius's picture of the pagans abandoning their sick is his own, and no pagan account is held.",
+    "What Nepos taught. His book is lost, so his teaching survives only as Eusebius and Dionysius, his opponents, describe it.",
+    "The three days at Arsinoe. The only account is Dionysius's own, of his own success, including that Coracion gave up the teaching. Eusebius gives no year, and no held source says whether Dionysius was yet bishop."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "The kind Word first urges us on, then trains us, and last of all teaches us.",
+      "printed": "the all-benignant Word, who first exhorts, then trains, and finally teaches.",
+      "work": "Clement of Alexandria, The Instructor I.1, tr. W. Wilson (Ante-Nicene Fathers 2)",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+      "lines": "18728-18729",
+      "secondReading": "minor",
+      "uncertain": "Clement's Greek is not held, so the English stands alone. Us is supplied from the sentence before, which speaks of we, and all- of all-benignant is dropped."
+    },
+    {
+      "modern": "there was no one left in Alexandria to teach the faith, because the threat of persecution had driven them all away.",
+      "printed": "there was no one at Alexandria to give instruction in the faith, as all were driven away by the threat of persecution",
+      "work": "Eusebius, Church History VI.3.1, citing Origen, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "32671-32673",
+      "secondReading": "same",
+      "original": "μηδενός te ἐπὶ τῆς ᾿Αλεξανδρείας τῷ χκατηχεῖν ἀναχειμένου. πάντων Ó ἀπεληλαμένων ὑπὸ τῆς ἀπειλῆς τοῦ διωγμοῦ",
+      "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+      "originalLines": "1216-1218",
+      "uncertain": "The rendering is made from Eusebius's Greek, printed here as Schwartz's scan reads it: te for τε, χκατηχεῖν for κατηχεῖν, ἀναχειμένου for ἀνακειμένου and Ó for δ᾽. McGiffert's English confirms the sense. The words are Eusebius's sentence for what Origen tells in writing."
+    },
+    {
+      "modern": "They held on to each other, visited the sick without fear, and cared for them without stopping, serving them in Christ.",
+      "printed": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ.",
+      "work": "Dionysius of Alexandria, letter on the plague, in Eusebius, Church History VII.22.7, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "41085-41087",
+      "secondReading": "minor",
+      "uncertain": "The Greek is held (Schwartz, lines 10280-10283) but the scan is too broken to print here. Its word for fearlessly means more nearly without guarding oneself; the sense stands."
+    },
+    {
+      "modern": "Faith is taught without letters. Its handbook, plain and divine at once, is called love, a spiritual book.",
+      "printed": "And faith is the possession not of the wise according to the world, but of those according to God; and it is taught without letters; and its handbook, at once rude and divine, is called love—a spiritual book.",
+      "work": "Clement of Alexandria, The Instructor III.11, tr. W. Wilson (Ante-Nicene Fathers 2)",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+      "lines": "26369-26372",
+      "secondReading": "minor",
+      "uncertain": "Clement's Greek is not held, so the English stands alone. The brief gives the sentence's last two clauses, whose subject is faith. Rude is rendered plain, since its modern sense misleads."
+    },
+    {
+      "modern": "A person is body, soul and spirit, and so is Scripture, which God gave to save people.",
+      "printed": "As man consists of body, soul, and spirit, so too does Scripture which has been granted by God for the salvation of men.",
+      "work": "Origen, On First Principles IV.11, in the Philocalia, tr. G. Lewis (1911)",
+      "file": "cic/texts/origen_philocalia_lewis1911.txt",
+      "lines": "76",
+      "secondReading": "same",
+      "uncertain": "Origen's Greek for this passage is not among the held files, so the English stands alone."
+    },
+    {
+      "modern": "If the argument convinced us, we were not ashamed to change our minds and agree with others.",
+      "printed": "if the reason given satisfied us, we were not ashamed to change our opinions and agree with others",
+      "work": "Dionysius of Alexandria, On the Promises, in Eusebius, Church History VII.24.8, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "41368-41369",
+      "secondReading": "same",
+      "original": "μήτε, εἰ λόγος cíooi, μεταπείϑεσϑαι καὶ συνομολογεῖν αἰδούσμεροι",
+      "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+      "originalLines": "10734-10735",
+      "uncertain": "The rendering is made from Dionysius's Greek as Eusebius keeps it, printed here as Schwartz's scan reads it: cíooi for αἱροίη, a word whose manuscript readings Schwartz's notes give, and αἰδούσμεροι, broken across two lines, for αἰδούμενοι. McGiffert's English confirms the sense. We is Dionysius and the believers together. Some manuscripts make the governing verb they, the believers, for we; Schwartz prints we."
+    }
+  ]
+}
