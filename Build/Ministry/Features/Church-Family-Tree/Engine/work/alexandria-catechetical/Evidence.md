@@ -26,7 +26,7 @@ One line for each sentence of the brief, in order.
 | 1 | 8 | 1 | Dionysius was brought before the Roman governor | R101 | R101: npnf201… 40202-40206 (HE VII.11.8) | R101: Alexandria, before the prefect Aemilianus, under Valerian and Gallienus | No (the governor's order: npnf201 40185-40188) |
 | 1 | 8 | 2 | He would worship only the one God, | R101, R102 | R101: npnf201… 40202-40206 (HE VII.11.8); R102: npnf201… 40250-40258 (HE VII.11.12-13) | R101: Alexandria, before the prefect Aemilianus, under Valerian and Gallienus; R102: Cephro in Libya, Dionysius's exile | No (Dionysius's answer and the sentence of exile: npnf201 40203-40222) |
 | 1 | 8 | 3 | There, by his own account, a church | R102 | R102: npnf201… 40250-40258 (HE VII.11.12-13) | R102: Cephro in Libya, Dionysius's exile | Yes: Dionysius's own account is the only one |
-| 1 | 9 | 1 | Then plague swept the city. | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | No |
+| 1 | 9 | 1 | Then plague broke out in Alexandria. | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | No |
 | 1 | 9 | 2 | Most believers, Dionysius wrote, did not spare | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | Yes: Dionysius, so that 'most' stays his |
 | 1 | 9 | 3 | "They held on to each other, visited | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | Yes: Dionysius, quoted |
 | 1 | 10 | 1 | Persecution returned in 303. | R80 | R80: anf06… 26607-26624 (Canon I) | R80: Alexandria, the fourth Easter of the Great Persecution | No: the persecution's start, 303, Widely Accepted (Research, Dates) |
@@ -34,7 +34,8 @@ One line for each sentence of the brief, in order.
 | 1 | 10 | 3 | In the persecution's ninth year, about 311, | R79 | R79: npnf201… 43215-43268 (HE VII.32.31) | R79: Alexandria, the Great Persecution | Yes: Eusebius gives the reason (npnf201 43262-43268) |
 | 2 | 1 | 1 | Some people live to eat, like animals, | R37 | R37: anf02… 21225-21229 (Instructor II.1) | R37: Alexandria, Clement's teaching | No |
 | 2 | 1 | 2 | Food and pleasure only serve a life | R37, R34 | R37: anf02… 21225-21229 (Instructor II.1); R34: anf02… 18722-18729 (Instructor I.1) | R37: Alexandria, Clement's teaching; R34: Alexandria, Clement's teaching | No |
-| 2 | 1 | 3 | Clement's book, written around 200 in | R10, R37, R38, R40 | R10: npnf201… 33040-33086 (HE VI.6); R37: anf02… 21225-21229 (Instructor II.1); R38: anf02… 26397-26402 (Instructor III.11); R40: anf02… 26375-26378 (Instructor III.11) | R10: Alexandria, reign of Severus; R37: Alexandria, Clement's teaching; R38: Alexandria, Clement's teaching; R40: Alexandria, Clement's teaching | No: the Instructor's Books II-III (Research, Core table, S2); the date is Eusebius's working-out from the reign (R10) |
+| 2 | 1 | 3 | Clement was teaching in Alexandria about | R10 | R10: npnf201… 33040-33086 (HE VI.6) | R10: Alexandria, reign of Severus | No: the date is Eusebius's working-out from the reign, given to Clement's teaching as Research.md, Dates, gives it (R10) |
+| 2 | 1 | 4 | The words come from his book | R37, R38, R40 | R37: anf02… 21225-21229 (Instructor II.1); R38: anf02… 26397-26402 (Instructor III.11); R40: anf02… 26375-26378 (Instructor III.11) | R37: Alexandria, Clement's teaching; R38: Alexandria, Clement's teaching; R40: Alexandria, Clement's teaching | No: the Instructor's Books II-III (Research, Core table, S2) |
 | 2 | 2 | 1 | A seller should name one price and | R40 | R40: anf02… 26375-26378 (Instructor III.11) | R40: Alexandria, Clement's teaching | No |
 | 2 | 2 | 2 | Wealth that helps a neighbour was not | R48 | R48: anf02… 56499-56509 (Rich Man 14) | R48: Alexandria, Clement's teaching | No |
 | 2 | 2 | 3 | It is a tool, Clement said, made | R48 | R48: anf02… 56499-56509 (Rich Man 14) | R48: Alexandria, Clement's teaching | No |
@@ -63,7 +64,7 @@ One line for each sentence of the brief, in order.
 | 3 | 1 | 3 | Writing in Alexandria in the reign of | R41, R10 | R41: anf02… 27881-27895 (Stromata I.5); R10: npnf201… 33040-33086 (HE VI.6) | R41: Alexandria, Clement's teaching; R10: Alexandria, reign of Severus | No: the date is Eusebius's working-out from the reign (R10) |
 | 3 | 1 | 4 | It was a guide that led them | R41 | R41: anf02… 27881-27895 (Stromata I.5) | R41: Alexandria, Clement's teaching | No |
 | 3 | 2 | 1 | Origen wrote that heretics, teachers the church | R24 | R24: npnf201… 35259-35274 (HE VI.19.12-13; Origen's own letter) | R24: Alexandria | Yes: Origen's own letter |
-| 3 | 2 | 2 | In this, he said, he followed | R24 | R24: npnf201… 35259-35274 (HE VI.19.12-13; Origen's own letter) | R24: Alexandria | Yes: Origen's own letter |
+| 3 | 2 | 2 | In this, he said, he followed | R24, R10 | R24: npnf201… 35259-35274 (HE VI.19.12-13; Origen's own letter); R10: npnf201… 33040-33086 (HE VI.6) | R24: Alexandria; R10: Alexandria, reign of Severus | Yes: Origen's own letter |
 | 3 | 2 | 3 | Heraclas had done it too, studying five | R24, R25 | R24: npnf201… 35259-35274 (HE VI.19.12-13; Origen's own letter); R25: npnf201… 35277-35280 (HE VI.19.14; Origen's own letter) | R24: Alexandria; R25: Alexandria, Heraclas as a presbyter | Yes: Origen's own letter |
 | 3 | 3 | 1 | Eusebius says learners came to Origen from | R22, R21 | R22: npnf201… 34407-34418 (HE VI.15); R21: npnf201… 33200-33202 (HE VI.8.1) | R22: Alexandria, after Origen's visit to Rome; R21: Alexandria, while he taught there | Yes: Eusebius, a later admirer |
 | 3 | 3 | 2 | Origen gave the beginners to Heraclas and | R22, R23 | R22: npnf201… 34407-34418 (HE VI.15); R23: npnf201… 34825-34841 (HE VI.18.3-4) | R22: Alexandria, after Origen's visit to Rome; R23: Alexandria, before he left | No |
@@ -76,11 +77,11 @@ One line for each sentence of the brief, in order.
 | 3 | 5 | 1 | Clement held that all who spoke of | R92 | R92: anf02… 41465-41468 (Stromata V.4) | R92: Alexandria, Clement's teaching | No |
 | 3 | 5 | 2 | Pantaenus had taught that prophecy often speaks | R9 | R9: anf08… 4508-4512 | R9: Alexandria, Pantaenus's teaching | No |
 | 3 | 5 | 3 | For Origen, simple believers are built up | R51 | R51: origen… 76-76 (On First Principles IV.11, from the Greek) | R51: Alexandria, before Origen left | No |
-| 3 | 5 | 4 | In his words, "A person is body, | R51 | R51: origen… 76-76 (On First Principles IV.11, from the Greek) | R51: Alexandria, before Origen left | Yes: Origen, quoted |
+| 3 | 5 | 4 | He wrote, "A person is body, | R51 | R51: origen… 76-76 (On First Principles IV.11, from the Greek) | R51: Alexandria, before Origen left | Yes: Origen, quoted |
 | 3 | 6 | 1 | Some read the promises by the letter | R141, R72 | R141: anf04… 27483-27495 (On First Principles II.11.2); R72: npnf201… 41288-41295 (HE VII.24.1-2) | R141: Alexandria, before Origen left; R72: Egypt, mid-third century | No |
 | 3 | 6 | 2 | In Egypt a bishop named Nepos taught | R72 | R72: npnf201… 41288-41295 (HE VII.24.1-2) | R72: Egypt, mid-third century | Yes: his opponents' account; his book is lost |
 | 3 | 6 | 3 | In the villages of the Arsinoe district, | R74 | R74: npnf201… 41343-41359 (HE VII.24.6-7) | R74: The villages of the Arsinoe district, Egypt; year not given | No |
-| 3 | 7 | 1 | By his own account, Dionysius called their | R74 | R74: npnf201… 41343-41359 (HE VII.24.6-7) | R74: The villages of the Arsinoe district, Egypt; year not given | Yes: Dionysius's own account |
+| 3 | 7 | 1 | Dionysius tells how he called their | R74 | R74: npnf201… 41343-41359 (HE VII.24.6-7) | R74: The villages of the Arsinoe district, Egypt; year not given | Yes: Dionysius's own account |
 | 3 | 7 | 2 | "If the argument convinced us," he wrote, | R75 | R75: npnf201… 41364-41369 (HE VII.24.8) | R75: Arsinoe district | Yes: Dionysius, quoted |
 | 3 | 7 | 3 | He still loved Nepos, he wrote, for | R73 | R73: npnf201… 41312-41318 (HE VII.24.4) | R73: Egypt, mid-third century | Yes: Dionysius's own account |
 | 3 | 7 | 4 | In the end, he reports, Coracion, who | R76 | R76: npnf201… 41374-41378 (HE VII.24.9) | R76: Arsinoe district | Yes: Dionysius's own report is the only account; Coracion named as the row names him |

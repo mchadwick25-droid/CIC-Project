@@ -22,9 +22,8 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 1 | 2 | 2 | Their followers called it the new | R7, R26, R41, R55, R63 | npnf201 29519-29541, 30557-30562; anf03 50882-50888; Wendland 17556-17560; Epiphanius 17080-17085 | Galatia, Antioch, Carthage, Rome, the East | No |
 | 1 | 2 | 3 | The movement arose in the second half | R33, R34; Dates table | Fotheringham 43046-43057; Epiphanius 17016-17018 | About 157 to about 172; no year given | No |
 | 1 | 3 | 1 | Apart from what their opponents quoted, | S8; R35-R53; Research, lopsided note; R55, R65, R12 | anf03, anf04 (S8); Research.md, Their own weight | Carthage, early 200s; all | Yes: the whole own-side record rests on one writer, said once, inside the sentence about him |
-| 1 | 4 | 1 | Their hearers lived more strictly. | R18, R56, R51, R53, R113 | npnf201 30225-30289; anf05 13127-13137; anf04 9771-9787, 7268-7271; Epiphanius 17954-17957 | Phrygia, Hippolytus (writing at Rome; no place for the practice), Carthage, the East | No |
-| 1 | 4 | 2 | Montanus, the opponent Apollonius wrote, gave | R18, R51 | npnf201 30225-30289; anf04 9771-9787 | Phrygia (Apollonius); Carthage | Yes, by role: the laws are Apollonius' word alone |
-| 1 | 4 | 3 | At Carthage and in the East, | R53, R113 | anf04 7268-7271; Epiphanius 17954-17957 | Carthage; the East about 375 | No |
+| 1 | 4 | 1 | Their hearers lived more strictly: Montanus, | R18, R56, R51, R53, R113 | npnf201 30225-30289; anf05 13127-13137; anf04 9771-9787, 7268-7271; Epiphanius 17954-17957 | Phrygia (Apollonius), Hippolytus (writing at Rome; no place for the practice), Carthage, the East | Yes, by role: the laws are Apollonius' word alone |
+| 1 | 4 | 2 | At Carthage and in the East, | R53, R113 | anf04 7268-7271; Epiphanius 17954-17957 | Carthage; the East about 375 | No |
 | 1 | 5 | 1 | In Asia they held up their | R14 | npnf201 29911-29915 | Asia | No |
 | 1 | 5 | 2 | Even opponents in Italy and the | R56, R63, R83 (S10 at Rome, S23 at Brescia, S16 on Cyprus) | anf05 13127-13137; Epiphanius 17024-17025; csel38 4163-4177 | Rome; the East; Brescia | No: opponents in more than one place agree |
 | 1 | 6 | 1 | Apollonius says Montanus named Pepuza | R18 | npnf201 30225-30289 | Pepuza and Tymion, Phrygia | Yes, by role: Apollonius alone |
@@ -42,18 +41,18 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 1 | 12 | 2 | One of 428 forbade them to | R120; R77 (pointer to the teaching segment) | codex-theodosianus 7262; npnf214 10765-10769 | The empire, 30 May 428; Laodicea, 4th c. | No |
 | 1 | 13 | 1 | Centuries later, a writer of the | Procopius' lines before R96 | procopius 2168-2173, 2184-2195 | The empire, under Justinian | Yes, by role: Procopius alone |
 | 1 | 13 | 2 | In Phrygia they shut themselves in | R96 | procopius 2195-2197 | Phrygia, under Justinian | No: the same writer, named in the sentence before |
-| 1 | 13 | 3 | A chronicle six centuries later reports | R97; S31 | Michael 20584-20653 | Pepuza, under Justinian; a 12th-century copy of a 6th-century report | Yes: one late chronicle |
+| 1 | 13 | 3 | A chronicle written six centuries afterward says | R97; S31 | Michael 20584-20653 | Pepuza, under Justinian; a 12th-century copy of a 6th-century report | Yes: one late chronicle |
 | 1 | 14 | 1 | They wept, "Now the world is | R97 | Michael 20584-20653 | Pepuza | No: the chronicle is named in the sentence before |
 | 1 | 14 | 2 | A last report says the emperor | R99 | PG108 72454, 72598-72600 ("sibi ipsis finem vaticinati die constituta") | The empire, under Leo III | Yes, as "a last report": a later chronicle |
 | 2 | 1 | 1 | One of Montanus' sayings pictured a | R65; Words to explain (plectrum: "the pick a player uses to strike a lyre's strings") | Epiphanius 17401-17402 ("ὁ Μοντανός φησιν"); Research.md | Montanus' oracle | No |
-| 2 | 1 | 2 | He prophesied in Phrygia after the | R1, R4; Dates table (R33, R34: "in the second half of the 100s") | npnf201 29577-29618, 29692-29714; Fotheringham 43046-43057; Epiphanius 17016-17018 | Phrygia, second half of the 100s; no year given | No |
+| 2 | 1 | 2 | He prophesied in Phrygia after the | R1, R4; names: R33, R51; Dates table (R33, R34: "in the second half of the 100s") | npnf201 29577-29618, 29692-29714; Fotheringham 43046-43057; anf04 9771-9776; Epiphanius 17016-17018 | Phrygia, second half of the 100s; no year given | No |
 | 2 | 2 | 1 | "Look, a human being is like | R65 | Epiphanius 17401-17402 | Montanus' oracle | No |
 | 2 | 2 | 2 | The human being sleeps, and I | R65 | Epiphanius 17401-17402 | Same | No |
 | 2 | 2 | 3 | Look, it is the Lord who | R65 | Epiphanius 17402, 17452-17453 | Same | No |
 | 2 | 3 | 1 | Montanus added another: "I am the | R66 | Epiphanius 18089-18091 ("Ἔτι δὲ προστίθησιν ὁ αὐτὸς Μοντανός") | Montanus' oracle | No |
 | 2 | 3 | 2 | Opponents kept about a dozen such | Research, lopsided note; R65, R66, R52; R67, R12 (some sayings in the prophet's own voice, so "some"); Do not say (R29, R66); pointer: R112, R68 (card) | Research.md, Their own weight; Epiphanius 17401-17402, 18089-18091, 18258-18260; npnf201 29849-29851; anf04 9468-9473 | All; the oracles | No: it tells the form of the sayings, not that God spoke |
 | 2 | 4 | 1 | Those opponents took them to mean | R29, R66, R84 | npnf201 29266-29269; Mingarelli 71058-71060 | Opponents, 4th c. | Yes, by role: the opponents' reading, set against Tertullian's |
-| 2 | 4 | 2 | At Carthage, Tertullian heard in them | R52, R45; Words to explain (Paraclete: the Holy Spirit whom Jesus promised) | anf04 9468-9473; anf03 51546-51548 | Carthage | Yes: the other reading |
+| 2 | 4 | 2 | At Carthage, Tertullian heard in them | R52, R45; Words to explain (Paraclete: the Holy Spirit whom Jesus promised in John's Gospel) | anf04 9468-9473; anf03 51546-51548 | Carthage | Yes: the other reading |
 | 2 | 4 | 3 | The prophets spoke in a trance, | R2, R100 | npnf201 29618-29629, 30100-30107 | Asia | Yes, by role: the old sources differ |
 | 2 | 4 | 4 | Tertullian answered that a trance belongs | R47 | anf03 32338-32351 | Carthage | Yes: the other side of the dispute |
 | 2 | 5 | 1 | Maximilla answered her rejection in her | R12 | npnf201 29849-29851 | Phrygia, Maximilla | No |
@@ -61,7 +60,6 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 2 | 5 | 3 | I am word, and spirit, and | R12 | npnf201 29849-29851 | Same | No |
 | 2 | 5 | 4 | She said, "Do not listen to | R67 | Epiphanius 18258-18260 | Maximilla's oracle | No |
 | 2 | 6 | 1 | After her, she said, there would | R64 | Epiphanius 17215-17217 | Maximilla's oracle | No |
-| 2 | 6 | 2 | Opponents wrote answers to her sayings. | Pointer: R13, R19 (card) | npnf201 29880-29890, 30303-30305 | After Maximilla's death; Phrygia | Yes, by role |
 | 2 | 7 | 1 | The followers saw themselves in a | R101, R17 | npnf201 30108-30127 | Asia | No |
 | 2 | 7 | 2 | At Rome, the man who led them | Pointer: R32 (card and the Gaius story) | npnf201 19204-19226 | Proclus, at Rome under Zephyrinus | No |
 | 2 | 8 | 1 | Bishops came to test Maximilla's spirit. | R11 (pointer to the card for names) | npnf201 29823-29826, 29853-29878 | Phrygia, in Maximilla's lifetime | No |
@@ -81,9 +79,8 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 3 | 1 | 2 | At Carthage, in the early 200s, Tertullian quoted | R40; Dates table (Tertullian, "in the early 200s") | anf04 5504-5511 ("through the holy prophetess Prisca the Gospel is thus preached") | Carthage, early 200s | Yes: Tertullian acts in the scene |
 | 3 | 2 | 1 | A writer at Rome said the prophecy's | R56 | anf05 13102-13137; Wendland 17556-17577 | No place given for the practice; Rome is where Hippolytus wrote | Yes, by role: Hippolytus alone |
 | 3 | 2 | 2 | He charged they claimed to have | R123 | Wendland 17561-17564; anf05 13123-13124 | Told at Rome, early 200s | Yes, by role: Hippolytus' charge, told of them all as he makes it |
-| 3 | 3 | 1 | In Asia they pointed to their | R14 | npnf201 29911-29915 | Asia | No |
-| 3 | 3 | 2 | At Apamea on the Maeander, an | R15 | npnf201 29935-29967 | Apamea on the Maeander | Yes, by role: the anonymous alone |
-| 3 | 4 | 1 | Tertullian set out why the Paraclete | R48, R50 | anf04 2723-2748, 5769-5809 | Carthage, early 200s | No (Tertullian acts in the brief) |
+| 3 | 3 | 1 | At Apamea on the Maeander, an | R15 | npnf201 29935-29967 | Apamea on the Maeander | Yes, by role: the anonymous alone |
+| 3 | 4 | 1 | Tertullian set out why the Paraclete | R48, R50; Words to explain (Paraclete: "the Helper") | anf04 2723-2748, 5769-5809 | Carthage, early 200s | No (Tertullian acts in the brief) |
 | 3 | 4 | 2 | Righteousness had grown up in stages: | R48 | anf04 2736-2744 | Carthage | No |
 | 3 | 4 | 3 | The Lord had left many things, | R50 | anf04 5769-5809 | Carthage | No |
 | 3 | 5 | 1 | At Rome, one of them pressed | R79 (place: Research R79) | npnf206 8283-8286; Marcella at Rome: npnf206 25964 (*Letter* 127, "Marcella the glory of her native Rome") | Rome, Jerome's day | No |
@@ -91,7 +88,7 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 3 | 5 | 3 | Paul's leave to marry again, they | R131 | npnf104 9139-9143 | Same | No |
 | 3 | 6 | 1 | The quarrel, Tertullian wrote, was never | R51 | anf04 9771-9776; csel20 15494-15499 | Carthage | No |
 | 3 | 6 | 2 | They taught more fasting than marrying. | R51 | anf04 9776-9777 | Carthage | No |
-| 3 | 7 | 1 | Tertullian's people kept fasts of their | R51 | anf04 9777-9787 | Carthage | No |
+| 3 | 7 | 1 | Tertullian and those with him kept | R51 | anf04 9777-9787 | Carthage | No |
 | 3 | 7 | 2 | They ate dry meals, with no | R51 | anf04 9777-9787 | Carthage | No |
 | 3 | 7 | 3 | They called themselves the Spiritual, and | R49; Words to explain (the Psychics) | anf04 5741-5751 | Carthage | No |
 | 3 | 7 | 4 | Those who preached this sober rule, | R111 | anf04 10573-10577; csel20 16401-16404 | Carthage | Yes: the names the others gave them, as Tertullian reports them |
@@ -101,7 +98,7 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 3 | 9 | 2 | An opponent answered that the church | R52 | anf04 9440-9469 (one addressee, "you", on adultery and murder) | Carthage | No |
 | 3 | 9 | 3 | Tertullian agreed, and said the Paraclete | R52 | anf04 9468-9473; csel20 15211-15214 | Carthage | No |
 | 3 | 10 | 1 | Tertullian wrote that the Paraclete urged | R36 | anf03 19466-19471; csel20 21916-21920 ("ut paracletus monet") | Carthage | Yes: the urging stands only in his sentence |
-| 3 | 10 | 2 | Those who rejected the prophecies, Tertullian | R110 | anf03 7727-7739; Oehler t1 40975-40976 | Carthage | Yes: his charge |
+| 3 | 10 | 2 | Those who rejected the prophecies, he | R110 | anf03 7727-7739; Oehler t1 40975-40976 | Carthage | Yes: his charge |
 | 3 | 10 | 3 | The Spirit branded those who ran | R38 | anf04 11537-11545 | Carthage | Yes: the leaders' rule is Tertullian's own conclusion |
 | 3 | 10 | 4 | He quoted the Paraclete: "Do not | R37 | anf04 11454-11466 | Carthage | No |
 
@@ -250,6 +247,21 @@ Tells mend (Mark's order, on Tells-Check.md and the AI-skeptic's rows). Paragrap
 | 3 | 7 | 3 | They called themselves the Spiritual, and other Christians the Psychics, the merely natural people. | They called themselves the Spiritual, and other Christians the Psychics, people without the Spirit. | Tells-Check 3.7.3, bar 17: part one's gloss used again; the fresh gloss follows R49, "since they receive not the Spirit" | R49; Words to explain |
 | 3 | 7 | 4 | The others called them false prophets and heretics. | Those who preached this sober rule, Tertullian wrote, were called false prophets, and those who kept it, heretics. | skeptic 3.7, bar 17: a pat mirror line; it now carries R111's reason for each name, as Tertullian gives it | R111 |
 
+Final mend (Mark's order, "1"). Tells-Recheck.md held no open finding; its notes and the AI-skeptic's rows were weighed. Paragraph numbers are as the brief now stands.
+
+| Part | Paragraph | Sentence | Before | After | Point it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 4 | 1 | Their hearers lived more strictly. Montanus, the opponent Apollonius wrote, gave laws for fasting, and at Carthage they kept extra fasts. | Their hearers lived more strictly: Montanus, the opponent Apollonius wrote, gave laws for fasting, and at Carthage they kept extra fasts. | AI-skeptic 1.7, bar 17: a lone signpost. The center's clause now leads the sentence that shows it (bar 11 kept) | R18, R51, R56, R53, R113 |
+| 1 | 11 | 1 | Christians in Gaul wrote of them to Asia and Rome, where their leader defended them in a dialogue. | Christians in Gaul wrote of them to Asia and Rome, and in time their leader at Rome defended them in a dialogue. | Tells-Recheck note 3: "where" let the letters of about 177 and Proclus' dialogue under Zephyrinus be heard as one moment | R30, R31 |
+| 1 | 13 | 3 | A chronicle six centuries later reports that at Pepuza, … | A chronicle written six centuries afterward says that at Pepuza, … | AI-skeptic 1.25, bar 17: "later … reports" repeated the frame two sentences before; the span is unchanged | R97; S31 |
+| 2 | 4 | 2 | At Carthage, Tertullian heard in them the Holy Spirit Jesus had promised, the Paraclete, speaking through the prophets. | At Carthage, Tertullian heard in them the Paraclete, the Holy Spirit of John's Gospel, speaking through the prophets. | AI-skeptic 2.7, bar 17: the gloss was near part one's words ("the Helper Jesus promised"); now fresh, from Words to explain | R52, R45; Words to explain |
+| 2 | 6 | 2 | Opponents wrote answers to her sayings. | (cut) | AI-skeptic 2.11, bar 17: an abstract line with nothing in it. R13 and R19 keep their home on the card (Card-Handover, Told elsewhere) | R13, R19 (card) |
+| 3 | 3 | 1 | In Asia they pointed to their many martyrs as proof of the prophetic Spirit's power. | (cut) | AI-skeptic 3.5, bar 17: part one's sentence (1 ¶5 S1) told again in near words; R14 stays told there, and Apamea now opens the paragraph | R14 (part 1) |
+| 3 | 4 | 1 | Tertullian set out why the Paraclete now asked more than before. | Tertullian set out why the Paraclete, the Spirit called the Helper, now asked more than before. | Tells-Recheck note 1: part 3's first "Paraclete" had no plain sense for a listener who starts there; fresh words, one gloss | R48, R50; Words to explain |
+| 3 | 7 | 1 | Tertullian's people kept fasts of their own, … | Tertullian and those with him kept fasts of their own, … | Tells-Recheck note 2: "Tertullian's people" could be heard as the later Tertullianists (R91, the Tertullian brief's) | R51 |
+| 3 | 10 | 2 | Those who rejected the prophecies, Tertullian said, shrank from martyrdom too; … | Those who rejected the prophecies, he said, shrank from martyrdom too; … | Tells-Recheck note 4: "Tertullian" named in four running sentences; S1 names him, so the witness stays plain | R110 |
+| 2 | 1 | 2 | (evidence line only) | The names now cite R33 and R51 (anf04 9771-9776), not only the npnf201 note | Tells-Recheck note 5 | R33, R51 |
+
 ## Disputed
 
 None from the source check: every finding was mended. From the tells mend:
@@ -257,3 +269,10 @@ None from the source check: every finding was mended. From the tells mend:
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
 | AI-skeptic, 3.6, bar 17: "never about God or Christ … They simply taught more fasting than marrying" forms a "not X but Y" turn | The turn is the source's own: R51, "not that Montanus and Priscilla and Maximilla preach another God … but that they plainly teach more frequent fasting than marrying" (anf04 9771-9777; csel20 15494-15499). `standard/craft.md` keeps a wording the source gives. "Simply" is cut. |
+
+From the final mend:
+
+| Point | Why left |
+|---|---|
+| AI-skeptic 1.5, bar 17: "Apart from what their opponents quoted, the longest inside writings come … from Tertullian at Carthage" is a stock how-we-know sentence | `standard/witness-aloud.md` asks that the one-witness point be said once, early, inside a sentence about that witness; this is that sentence, and Tells-Recheck held it |
+| Tells-Recheck note 4: "Tertullian wrote" in 3 ¶6, ¶7 and ¶10 | Each carries his own claim (the quarrel's ground, the names given them, the Paraclete's urging), which `standard/witness-aloud.md` keeps in his voice; only the ¶10 "Tertullian said" could go, and did |

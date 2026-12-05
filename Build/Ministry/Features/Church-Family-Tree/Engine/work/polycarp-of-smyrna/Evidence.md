@@ -10,7 +10,7 @@ One line for each sentence of the brief, in order. Files: S1–S4, S6 in `cic/te
 | 1 | 1 | 4 | "Stand firm, like an anvil | R25 | anf01 8649–8651 | Troas, to Smyrna | Yes, quoted as Ignatius's |
 | 1 | 1 | 5 | A great athlete takes blows | R25 | anf01 8649–8651 | Troas, to Smyrna | Yes, inside the quote |
 | 1 | 1 | 6 | He also told him how his church | R26 | anf01 8681–8699 | Smyrna's church, as Ignatius advised it | Yes, Ignatius |
-| 1 | 2 | 7 | Over a long life he kept to the word | R11, R61, R42 | anf01 3441–3452; 39865–39869; 3988–3992 | Smyrna to Philippi; Asia, told from Gaul | Center sentence; "long life" rests on his eighty-six years of service (R42) and the very old man of the stadium; the word handed down is his own letter's, his always teaching it is Irenaeus's (R61) |
+| 1 | 2 | 7 | Over a long life Polycarp kept to the word | R11, R61, R42 | anf01 3441–3452; 39865–39869; 3988–3992 | Smyrna to Philippi; Asia, told from Gaul | Center sentence, its subject named; "long life" rests on his eighty-six years of service (R42) and the very old man of the stadium; the word handed down is his own letter's, his always teaching it is Irenaeus's (R61) |
 | 1 | 2 | 8 | He wrote to the Christians at Philippi of mercy | R16, R8, R15, R4, R12 | anf01 3557–3562; 3403–3416; 3531–3534; 3334–3341; 3463–3476 | Smyrna to Philippi | His own letter; told plainly |
 | 1 | 2 | 9 | As a very old man, he would not curse | R42 | anf01 3988–3992; Gebhardt 738–746 | The stadium at Smyrna | "He said": the eighty-six years stay his words, not his age |
 | 1 | 3 | 10 | The church at Philippi, which had seen Ignatius pass | R13, R20 | anf01 3484–3488; 3608–3616 | Smyrna and Philippi | His own letter |
@@ -28,12 +28,12 @@ One line for each sentence of the brief, in order. Files: S1–S4, S6 in `cic/te
 | 1 | 7 | 22 | In Rome, Polycarp and its bishop Anicetus | R72 | anf01 54651–54661 | Rome, under Anicetus; told from Gaul | Irenaeus is named in paragraph 9; letter to Victor |
 | 1 | 7 | 23 | Polycarp kept it, his pupil Irenaeus wrote | R72 | anf01 54651–54661 | Rome, under Anicetus | Yes, Irenaeus |
 | 1 | 7 | 24 | Neither persuaded the other | R73 | anf01 54661–54664 | Rome | As above |
-| 1 | 8 | 25 | There, Irenaeus wrote, Polycarp turned many | R62 | anf01 39871–39875 | Rome, under Anicetus | Yes, Irenaeus; "teachers the church rejected" keeps his verdict his |
+| 1 | 8 | 25 | There, by Irenaeus's account, Polycarp turned many | R62 | anf01 39871–39875 | Rome, under Anicetus | Yes, "by Irenaeus's account": his praise kept his; "teachers the church rejected" keeps his verdict his |
 | 1 | 8 | 26 | Marcion, one such teacher, once asked | R64 | anf01 39882–39884 | Not placed by Irenaeus | Irenaeus carries over; no place given, since Rome is Jerome's alone |
 | 1 | 8 | 27 | He answered, "I know you | R64 | anf01 39882–39884 | As above | Quoted |
 | 1 | 9 | 28 | Late in his life, the boy Irenaeus | R67, R101 | anf01 54568–54572; npnf201 27953–27956 | Lower Asia, Irenaeus's boyhood | Yes, Irenaeus |
 | 1 | 9 | 29 | As a bishop in Gaul, Irenaeus remembered | R60, R68, R69 | anf01 39857–39865; 54575–54584 | Asia; told from Gaul decades later | Yes, "Irenaeus remembered": a memory, not a fact told plainly |
-| 1 | 9 | 30 | Polycarp always taught what he had learned | R61 | anf01 39865–39869 | Asia; told from Gaul | Yes, "Irenaeus wrote" |
+| 1 | 9 | 30 | He held that Polycarp always taught | R61 | anf01 39865–39869 | Asia; told from Gaul | Yes, "He held", where "He" is Irenaeus, subject of the sentence before: his claim kept his |
 | 1 | 9 | 31 | Irenaeus added that his companion Papias | R66 | anf01 54080–54081 | Asia | Irenaeus carries over; pointing to Papias's brief |
 | 1 | 10 | 32 | Irenaeus later told a fellow pupil | R70 | anf01 54588–54592 | As R68 | Yes, Irenaeus: what Polycarp "would have" done, his claim |
 | 2 | 1 | 1 | Others had already died at the games in Smyrna | R32 | anf01 3819–3822; 3834–3835 | Smyrna, the games | His church's letter; the crowd's cry quoted |
@@ -53,9 +53,9 @@ One line for each sentence of the brief, in order. Files: S1–S4, S6 in `cic/te
 | 2 | 6 | 15 | When the governor pressed him again | R43 | anf01 4003–4015; Gebhardt 752–762 | The stadium at Smyrna | Quoted |
 | 2 | 7 | 16 | Threatened with fire, he answered | R44 | anf01 4035–4038; Gebhardt 779–784 | The stadium at Smyrna | Quoted whole |
 | 2 | 7 | 17 | The crowd of pagans and Jewish residents | R45 | anf01 4053–4058; Gebhardt 794–800 | The stadium at Smyrna | Yes, "his church wrote": the crowd's make-up is the letter's |
-| 2 | 8 | 18 | His church wrote that the fire curved | R50 | anf01 4142–4148 | The pyre at Smyrna | Yes, "his church wrote": a wonder, kept in its voice |
+| 2 | 8 | 18 | The letter says the fire curved | R50 | anf01 4142–4148 | The pyre at Smyrna | Yes, "The letter says" (the Philomelium letter of 2.2): a wonder, kept in its voice |
 | 2 | 8 | 19 | So the officials ordered an executioner | R51 | anf01 4158–4165 | The pyre at Smyrna | As above; the dove goes to the card |
-| 2 | 9 | 20 | A quarrel broke out over the body | R54 | anf01 4189–4196; 4217–4219; Gebhardt 934–936 | Smyrna, after his death | Yes, "his church wrote" |
+| 2 | 9 | 20 | A quarrel broke out over the body | R54 | anf01 4189–4196; 4217–4219; Gebhardt 934–936 | Smyrna, after his death | No: the part rests on the church's letter, said once in 2.2; the quarrel is no wonder, praise or charge, since who stirred it stays on the card |
 | 2 | 9 | 21 | Afterwards its members gathered his bones | R54 | anf01 4217–4224 | Smyrna, after his death | His church's letter |
 | 2 | 9 | 22 | They meant to meet with joy each year | R54 | anf01 4224–4228 | Smyrna, after his death | As above |
 | 2 | 9 | 23 | They would keep it in memory | R54 | anf01 4228–4230 | Smyrna, after his death | As above: the reason told with the act (F1) |
@@ -129,8 +129,22 @@ The center paragraph (part 1, paragraph 2) stands: `standard/telling.md` require
 
 The Evidence table above was also brought in step with the text as it stood before this mend: its rows still opened on wordings that earlier mends had changed. The Quotes table now carries the template's columns, and Jerome (S10), cited inside R64's row, is listed in the handover.
 
+### Final mend
+
+| Part | Paragraph | Sentence | Before | After | Point it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 2 | 1 | "Over a long life he kept to the word handed down from the beginning." | "Over a long life Polycarp kept to the word handed down from the beginning." | Tells recheck 1.2.1, bar 20 (and bar 11): after paragraph 1's closing "he" (Ignatius), the center's subject is named | R11, R61, R42 (anf01 3441–3452; 39865–39869; 3988–3992) |
+| 1 | 8 | 1 | "There, Irenaeus wrote, Polycarp turned many back from teachers the church rejected." | "There, by Irenaeus's account, Polycarp turned many back from teachers the church rejected." | Skeptic 1.8, bar 17: "Irenaeus wrote" used again; the witness stays named (praise, `standard/witness-aloud.md`) in fresh words | R62 (anf01 39871–39875) |
+| 1 | 9 | 3 | "Polycarp always taught what he had learned from the apostles, Irenaeus wrote, as the churches of Asia bore witness." | "He held that Polycarp always taught what he had learned from the apostles, as the churches of Asia bore witness." | Skeptic 1.9, bar 17: the third "Irenaeus wrote"; the claim stays Irenaeus's ("He" is the sentence before's subject) | R61 (anf01 39865–39869) |
+| 2 | 8 | 1 | "His church wrote that the fire curved around him like a ship's sail filled with wind, and could not burn up his body." | "The letter says the fire curved around him like a ship's sail filled with wind, and could not burn up his body." | Skeptic 2.8, bar 17: "his church wrote" used again; the wonder stays in its witness's voice, the letter of 2.2 | R50 (anf01 4142–4148) |
+| 2 | 9 | 1 | "A quarrel broke out over the body, his church wrote, so the centurion burned it." | "A quarrel broke out over the body, so the centurion burned it." | Skeptic 2.9, bar 17: the third "his church wrote"; the witness rule does not need it here (one witness, said in 2.2; no wonder, praise or charge in the sentence) | R54 (anf01 4189–4196) |
+
+`Center.txt` brought in step with the mended center (tells recheck, note 1): the tribute wording is gone and the center now reads as the brief tells it, with no fact added or dropped. Part 1 stands at 532 words, part 2 at 516.
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
 | Skeptic 1.2, bar 17: the center paragraph "only previews what follows" | `standard/telling.md` requires the center said plainly within the first minute of part one (bar 11); the paragraph stays, mended at its two tells. |
+| Skeptic 1.2, bar 17: "Over a long life Polycarp kept to the word handed down…" a summing-up line that 1.9 repeats | It is the center, required in the first minute (bar 11); the recheck tested it as no tell, and 1.9 is Irenaeus's own claim in his voice (R61), a witness, not the narrator saying it again. |
+| Skeptic 1.2, bar 17: "As a very old man, he would not curse the King…" a callback to part 2 | It is part of the center (bar 11); part 2 must stand alone and tells it there in his own words (R42), which are the source's, never a tell. |
