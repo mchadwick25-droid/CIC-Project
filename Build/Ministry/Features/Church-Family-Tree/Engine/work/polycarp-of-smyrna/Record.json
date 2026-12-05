@@ -5,6 +5,10 @@
     {
       "stage": "plan",
       "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PLAN"
     }
   ],
   "outcome": "",
@@ -17,6 +21,7 @@
     "research-added": 153176,
     "plan-rewrite": 172967,
     "plan-seats-2": 131796,
-    "plan-check-2": 158093
+    "plan-check-2": 158093,
+    "plan-second-reading-2": 102780
   }
 }
