@@ -56,7 +56,7 @@ One line for each sentence of the brief, in order. Files: S1–S4, S6 in `cic/te
 | 2 | 8 | 18 | The letter says the fire curved | R50 | anf01 4142–4148 | The pyre at Smyrna | Yes, "The letter says" (the Philomelium letter of 2.2): a wonder, kept in its voice |
 | 2 | 8 | 19 | So the officials ordered an executioner | R51 | anf01 4158–4165 | The pyre at Smyrna | As above; the dove goes to the card |
 | 2 | 9 | 20 | A quarrel broke out over the body | R54 | anf01 4189–4196; 4217–4219; Gebhardt 934–936 | Smyrna, after his death | No: the part rests on the church's letter, said once in 2.2; the quarrel is no wonder, praise or charge, since who stirred it stays on the card |
-| 2 | 9 | 21 | Afterwards its members gathered his bones | R54 | anf01 4217–4224 | Smyrna, after his death | His church's letter |
+| 2 | 9 | 21 | Afterwards his church gathered his bones | R54 | anf01 4217–4224 | Smyrna, after his death | His church's letter |
 | 2 | 9 | 22 | They meant to meet with joy each year | R54 | anf01 4224–4228 | Smyrna, after his death | As above |
 | 2 | 9 | 23 | They would keep it in memory | R54 | anf01 4228–4230 | Smyrna, after his death | As above: the reason told with the act (F1) |
 | 2 | 10 | 24 | Generations later, when the emperor Decius | R82 | Gebhardt 4804–4809; Knopf 3624–3626 | Smyrna, under Decius | "An account from Smyrna": the account named as such |
@@ -138,6 +138,7 @@ The Evidence table above was also brought in step with the text as it stood befo
 | 1 | 9 | 3 | "Polycarp always taught what he had learned from the apostles, Irenaeus wrote, as the churches of Asia bore witness." | "He held that Polycarp always taught what he had learned from the apostles, as the churches of Asia bore witness." | Skeptic 1.9, bar 17: the third "Irenaeus wrote"; the claim stays Irenaeus's ("He" is the sentence before's subject) | R61 (anf01 39865–39869) |
 | 2 | 8 | 1 | "His church wrote that the fire curved around him like a ship's sail filled with wind, and could not burn up his body." | "The letter says the fire curved around him like a ship's sail filled with wind, and could not burn up his body." | Skeptic 2.8, bar 17: "his church wrote" used again; the wonder stays in its witness's voice, the letter of 2.2 | R50 (anf01 4142–4148) |
 | 2 | 9 | 1 | "A quarrel broke out over the body, his church wrote, so the centurion burned it." | "A quarrel broke out over the body, so the centurion burned it." | Skeptic 2.9, bar 17: the third "his church wrote"; the witness rule does not need it here (one witness, said in 2.2; no wonder, praise or charge in the sentence) | R54 (anf01 4189–4196) |
+| 2 | 9 | 2 | "Afterwards its members gathered his bones, "more precious than the finest jewels"." | "Afterwards his church gathered his bones, "more precious than the finest jewels"." | Final check, bar 20: with the tag cut from 2.9.1, "its" pointed at the body; the gatherers named, the letter's "we" (the church of Smyrna) | R54 (anf01 4217–4224) |
 
 `Center.txt` brought in step with the mended center (tells recheck, note 1): the tribute wording is gone and the center now reads as the brief tells it, with no fact added or dropped. Part 1 stands at 532 words, part 2 at 516.
 
