@@ -14,7 +14,7 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 
 | Part | Paragraph | Sentence | Sentence opens | Rows | File and lines | Place and time of the source | Witness named aloud? Why |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1 | People said, an opponent wrote, it | R1; S2 (an opponent) | npnf201 29577-29618 | Ardabau, where Mysia borders Phrygia; first years | Yes, by role and as "people said": the one writer who records it, an opponent, says "they say" of the beginning there |
+| 1 | 1 | 1 | It began, as an opponent heard it | R1; S2 (an opponent) | npnf201 29577-29618 | Ardabau, where Mysia borders Phrygia; first years | Yes, by role and as "people said": the one writer who records it, an opponent, says "they say" of the beginning there |
 | 1 | 1 | 2 | There, when Gratus governed the province | R1, R2 (trance only) | npnf201 29577-29629 | Ardabau, when Gratus was proconsul of Asia | No |
 | 1 | 1 | 3 | Some told him to be silent. | R3 | npnf201 29673-29686 | Same | No |
 | 1 | 1 | 4 | Others, feeling lifted by the Holy | R3 | npnf201 29678-29686 (Greek in note: ὡς ἁγίῳ πνεύματι καὶ προφητικῷ χαρίσματι) | Same | No |
