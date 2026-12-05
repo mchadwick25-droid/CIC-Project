@@ -4,7 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
-match: pending
+match: yes
 
 1. **Retell it.** (Part one, heard before the rest.) In the later 100s, at a village called Ardabau on the Mysia-Phrygia border, a new convert named Montanus fell into trances and spoke strange words. Some told him to be silent. Others believed the Holy Spirit spoke through him. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy: the Paraclete Jesus promised, speaking now. They lived more strictly than other Christians. They kept extra fasts, put out anyone who remarried after a spouse died, and held up their martyrs as proof the Spirit was with them. Montanus named Pepuza in Phrygia as Jerusalem, where the heavenly city would come down, and it became their centre. Churches in Asia judged the prophecy false and put them out of communion. The followers answered that the world cannot receive the Paraclete, and Tertullian at Carthage spoke for them. They spread through Asia Minor and to Constantinople. Imperial laws pressed them for centuries. Under Justinian, and again under Leo III, they were forced to give up their faith, and some burned themselves in their churches rather than submit. Montanus' bones were burned at Pepuza.
    Part one gave me the whole picture: the beginning, what they believed, how they lived, the break with the church, their spread and their end. Parts two and three then deepened it. Part two is the prophecy itself: the prophets spoke as God in a trance, opponents called it madness, Tertullian defended trance as God's gift, and prophecy went on at Carthage and among the Quintillians at Pepuza, where women served as clergy and waited for Christ. Part three is the strict life and its reason: righteousness growing to maturity under the Paraclete, so more fasting, one marriage as there is one God, and martyrdom sought, not fled.
@@ -17,6 +17,8 @@ match: pending
 4. **Did it talk down?** No. Sentences are linked with reasons and contrasts, and the hard ideas (trance as God's gift, the stages of righteousness, one marriage as one God) are kept whole.
 
 5. **Did the narrator stay a witness?** Kept. Charges of greed and "worse stories" are tied to opponents. Belief is told as belief ("Their followers called it", "His followers said"). The violence under Justinian and Leo III is told as fact, with no verdict. One line made me pause: part three's "To the end, the church's martyrs kept apart from them" is in the narrator's voice. It reads like an opponent's point, and the brief does not say whose. Not enough on its own for me to call the witness broken.
+
+6. **Does it match Center.txt?** Yes. The center is the Paraclete speaking again through new prophets, and their hearers living more strictly: more fasting, one marriage, standing firm under persecution. Part one says both within its first paragraphs (the Paraclete speaking now; "Their hearers lived more strictly", the fasts, the rule against remarriage, the martyrs as proof). Part two carries the first half and part three the second, and part three's opening sentence is almost the center word for word. My retelling holds both halves. It also carries the condemnation and the long end under the emperors, which the center does not name but which part one tells as the frame.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
