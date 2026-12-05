@@ -7394,6 +7394,11 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not changed.** The bar (26 still judges the sweep) and the checker's spot-check. No bulk cross-shelving pass: the map fills in as briefs are researched. The brief engine on trial has its own sweep step (`Engine/steps/research.md`) and is not changed here; whether it takes the finder is Mark's call. Open-Gaps, "Most Library texts sit on one shelf", 2026-12-05.
 
+## 2026-12-05 — E79-3 built: gap stories move into the census, waiting for Mark's look
+
+**Done (Q1 a).** The 62 gap stories are the census's `stories` list (data release 60), after `movements`. The validator checks each story (id, fields, year, river, five-level confidence, sources, related entries, place label and countries, reader text) and fails if the map page's copy differs from the census or a published story goes missing. `engine.m6.cli atlas-sync` and `atlas-check` mirror the list into the page. No story text changed: the page file is byte for byte as it was. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-3-gap-stories/Record.md`.
+
+**Waiting.** Mark sees before and after screenshots before merge. The pull request stays a draft. Open-Gaps, "Eras 7 to 9 sweep, E79-3 gap stories in the census", 2026-12-05.
 ## 2026-12-05 — E79-4 built: the named list, wording approved (Mark)
 
 **Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.

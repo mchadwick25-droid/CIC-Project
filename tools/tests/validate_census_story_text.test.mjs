@@ -8,20 +8,17 @@ import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
 const censusPath = "cic-website/data/world-census.json";
-const page = readFileSync("cft-website/index.html", "utf8");
-const at = page.indexOf('"stories":', page.indexOf("const DATA"));
-const open = page.indexOf("[", at);
-let end = open;
-for (let depth = 0; end < page.length; end++) { if (page[end] === "[") depth++; else if (page[end] === "]" && --depth === 0) break; }
-const stories = JSON.parse(page.slice(open, end + 1));
+const census = JSON.parse(readFileSync(censusPath, "utf8"));
+const stories = census.stories;
 
-function validate(list) {
+function run(list, extraArgs = []) {
   const dir = mkdtempSync(join(tmpdir(), "census-stories-"));
-  const atlas = join(dir, "index.html");
-  writeFileSync(atlas, page.slice(0, open) + JSON.stringify(list, null, 1) + page.slice(end + 1));
-  const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", censusPath, "--atlas", atlas], { encoding: "utf8" });
-  return run.stdout.split("\n").filter(l => l.startsWith("ERROR") && l.includes("story "));
+  const file = join(dir, "world-census.json");
+  writeFileSync(file, JSON.stringify({ ...census, stories: list }, null, 1));
+  const out = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", file, ...extraArgs], { encoding: "utf8" });
+  return out.stdout.split("\n").filter(l => l.startsWith("ERROR"));
 }
+const validate = list => run(list).filter(l => l.includes("story "));
 const withSummary = (i, text, field = "relationsSummary") => stories.map((s, j) => j === i ? { ...s, [field]: text } : s);
 
 test("every story card on the page reads as plain text", () => {
@@ -57,4 +54,44 @@ test("builder notes in How it connects fail", () => {
 
 test("history's own records are not builder notes", () => {
   assert.deepEqual(validate(withSummary(0, "Her trial record survives in Latin, with the French minute of the court.")), []);
+});
+
+test("the census holds the gap stories, and a missing list fails", () => {
+  assert.equal(stories.length, 62);
+  assert.ok(run([]).some(l => l.includes("stories: missing or empty")));
+});
+
+test("a story needs its fields, a river, a confidence and related entries that exist", () => {
+  const bad = (patch) => validate(stories.map((s, j) => j === 0 ? { ...s, ...patch } : s));
+  assert.equal(bad({ title: "" }).length, 1);
+  assert.equal(bad({ year: "1707" }).length, 1);
+  assert.equal(bad({ laneOrder: 99.5 }).length, 1);
+  assert.equal(bad({ confidence: "Certain" }).length, 1);
+  assert.equal(bad({ sources: [] }).length, 1);
+  assert.equal(bad({ sources: [{ work: "A", type: "blog", note: "n" }] }).length, 1);
+  assert.equal(bad({ relatedIds: ["no-such-entry"] }).length, 1);
+  assert.ok(bad({ placeLabel: "Nowhere" }).some(l => /placeLabel "Nowhere" is not in its region text/.test(l)));
+});
+
+test("a repeated story id fails", () => {
+  assert.equal(validate([...stories, stories[0]]).filter(l => /duplicate story id/.test(l)).length, 1);
+});
+
+test("a story published in the base census may not disappear", () => {
+  const dir = mkdtempSync(join(tmpdir(), "census-stories-base-"));
+  const base = join(dir, "base.json");
+  writeFileSync(base, JSON.stringify(census));
+  const errs = run(stories.slice(1), ["--base", base]);
+  assert.ok(errs.some(l => l.includes(`story ${stories[0].id} was published and is gone`)));
+});
+
+test("the map page's copy must equal the census's", () => {
+  const page = readFileSync("cft-website/index.html", "utf8");
+  const dir = mkdtempSync(join(tmpdir(), "census-stories-page-"));
+  const atlas = join(dir, "index.html");
+  const altered = page.replace(stories[0].teaser, stories[0].teaser + " Extra.");
+  assert.notEqual(altered, page);
+  writeFileSync(atlas, altered);
+  assert.ok(run(stories, ["--atlas", atlas]).some(l => l.includes("the map page's copy differs from the census")));
+  assert.deepEqual(run(stories, ["--atlas", "cft-website/index.html"]).filter(l => l.includes("copy differs")), []);
 });
