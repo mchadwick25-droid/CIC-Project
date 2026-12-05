@@ -4,7 +4,7 @@
 
 The author's only material is the research file. A source it misses is missing from the brief, and no later step can put it back cheaply. So the record is tested whole before anyone plans from it.
 
-1. **Sweep again, your own way.** Do not follow the research file's list of searches. Search the Library by every form of the subject's name, its people, its places, its opponents' names for it, and its key words in each language held. Search collections that gather many short texts: acts of martyrs, councils, laws, letters, chronicles.
+1. **Sweep again, your own way.** Do not follow the research file's list of searches. Check it against the Library's map (`steps/research.md`, Sweep). Then search the Library by every form of the subject's name, its people, its places, its opponents' names for it, and its key words in each language held. Search collections that gather many short texts: acts of martyrs, councils, laws, letters, chronicles.
 2. **List each held source the file misses.** Give the file and lines, quote the lines exactly, and say what they add: a new event, a second witness, an opposing account, the subject's own words.
 3. **List each side missed.** Their own voice, their opponents', outsiders', later writers' (`Focus.md`, The record whole).
 4. **Test twelve rows,** chosen across the sources. Open each at its file and lines. Is the line copied exactly? Is its confidence level right? Does the rendering keep every clause?

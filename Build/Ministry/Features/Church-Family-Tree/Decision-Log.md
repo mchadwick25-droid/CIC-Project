@@ -7469,3 +7469,15 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Cap ruling.** Polycarp's plan and Montanism's plan had each failed two rounds in trial step two. Mark ordered one more plan round for each. Each is recorded in its `Record.json`.
 
 **Why.** In trial step two each plan check searched the Library and found another held source the research had missed (for Polycarp, the Martyrdom of Pionius and a line of his own letter; for Montanism, five sources and then Clement). A missed source failed the plan, which its author could not mend.
+
+## Brief engine change order: research starts from the Library's map (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "we have done several rounds of research and source finding. so the library should be well sourced by tradition". Asked whether the engine's research should start from the Library's map, he chose "a for now, i will work with the library design thread to add other traditions links for future".
+
+**What changed.** `Engine/steps/research.md`, Sweep: the research hand first opens every work the Library's map lists for the subject (`cic/corpus-map/<census id>.yaml`; for a person, the entry it is told within), then searches the Library by name, and lists each held source the map lacks. `Engine/steps/research-check.md` checks the research file against the map too.
+
+**Why.** Every source the trial's checks called missed was already held. The research hand had searched the Library cold and not found it. The map lists 25 works for Montanism and 101 for the entry Polycarp is told within.
+
+**Known limit.** The map files a work under the traditions it was assigned to. Four sources the Montanism research missed (the Martyrdom of Pionius, Clement's Stromata, the Acts of Achatius, Justinian's Novels) are held but are not on the Montanism list. Mark is taking the links between traditions to the Library design thread. Until then the name search and the research check still carry that load.
