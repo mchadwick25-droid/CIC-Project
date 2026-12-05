@@ -1,12 +1,19 @@
 {
   "kind": "tradition",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 254110,
     "research-check": 177687,
     "research-mend": 292495,
-    "author-plan": 152690
+    "author-plan": 152690,
+    "plan-seeker": 20291,
+    "plan-skeptic": 20485
   }
 }
