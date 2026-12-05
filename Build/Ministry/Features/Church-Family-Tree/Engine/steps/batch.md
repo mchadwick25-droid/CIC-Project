@@ -33,4 +33,4 @@ Publish each page as an Artifact. Write none into the repo.
 
 ## What a brief's folder holds
 
-`work/<slug>/`: `Research.md`, `Plan.md`, `Center.txt`, `Short-Telling.txt`, the brief, `Evidence.md`, `Source-Check.md`, `Claims-Check.md`, `Recheck.md`, `seats/`, `checked/`, `For-Outside-Review.md`, `Outside-Review.md`, `Outside-Check.md`, `Card-Handover.md`, `<slug>.card.json`, `Card_Edits.md`, `Final_Check.md`, `Open-Questions.md`, `Record.json` and `Release.md`.
+`work/<slug>/`: `Research.md`, `Plan.md`, `Center.txt`, `Short-Telling.txt`, the brief, `Evidence.md`, `Source-Check.md`, `Claims-Check.md`, `Recheck.md`, `seats/`, `checked/`, `For-Outside-Review.md`, `AI-Skeptic.md`, `Outside-Review.md`, `Outside-Check.md`, `Card-Handover.md`, `<slug>.card.json`, `Card_Edits.md`, `Final_Check.md`, `Open-Questions.md`, `Record.json` and `Release.md`.

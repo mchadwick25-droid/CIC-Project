@@ -7749,3 +7749,7 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Cost per brief (estimate).** About 20,000 to 40,000 tokens more.
 
 **Not done.** The judged set (README step 3) was waived again, by Mark's approval above.
+
+**Added the same day, to the same change (Mark).** Asked whether the engine or the process needed fixing, the thread found the process gap was the larger one. The engine's checks and two outside reviews missed the tells; Mark caught them by ear after the recordings were made; the AI-skeptic reader found 25 for about 32,000 tokens across four briefs. Mark: "yes, add both to the tells PR".
+- `Engine/steps/ai-skeptic.md` (new): a fresh Opus reader in the AI-skeptic scholar's seat reads each brief once, after the recheck and before the outside review. Its rows go into the outside mend, and each is a finding only where it breaks bar 12 or 17. `Engine/steps/coordinator.md` (the order), `Engine/steps/outside-review.md` (the mend reads `AI-Skeptic.md`) and `Engine/steps/batch.md` (the folder list) follow it. About 8,000 tokens a brief.
+- `Engine/steps/release.md`, Recording: a recording is made only from the final text, after the outside review, the card check's fixes to the brief, and Mark's reading.
