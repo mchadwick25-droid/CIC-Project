@@ -17,7 +17,9 @@ The brief points to another home only where that makes the telling clearer or sh
 | Passes | "The longest inside writings come a generation or more later, from Tertullian at Carthage in North Africa." | It names a major voice and tells what he gave. The link carries the listener to him. |
 | Fails | "…from Tertullian at Carthage in North Africa, who has his own page." | It speaks of the site. |
 | Fails | "…a teaching told in its own place." | Nothing is lost by cutting it. |
-| Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. | What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+| Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. |
+
+What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
 
 | A piece of the record | Its one home |
 |---|---|

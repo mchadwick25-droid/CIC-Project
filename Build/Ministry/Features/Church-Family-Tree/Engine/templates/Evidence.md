@@ -21,3 +21,8 @@ The first three columns are printed on the visitor's notes page as written.
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
+
+## The close
+
+| Finding, with its bar number | Changed or disputed | Before | After, or why no listener is misled or lost | Rows |
+|---|---|---|---|---|

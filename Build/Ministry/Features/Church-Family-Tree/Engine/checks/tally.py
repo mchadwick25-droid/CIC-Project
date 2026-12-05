@@ -1,7 +1,8 @@
 """Count the reports on one brief and keep its record (steps/coordinator.md).
 
     python checks/tally.py <brief folder> start <kind>
-    python checks/tally.py <brief folder> plan | brief | recheck
+    python checks/tally.py <brief folder> plan | brief | recheck | close
+    python checks/tally.py <brief folder> settled
     python checks/tally.py <brief folder> usage <hand> <tokens> [--continued]
     python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
@@ -11,7 +12,9 @@
 
 `plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
-of the mend and prints PASS or MARK. Each prints the tokens spent beside the brief's
+of the mend and prints PASS, CLOSE or MARK. `close` records the one close check, after a
+recheck that printed CLOSE, and prints PASS or MARK. `settled` records that Mark chose
+on each line still open at the last MARK (steps/recheck.md). Each prints the tokens spent beside the brief's
 ceiling, and none runs once the ceiling is reached. `ruling` records one more plan
 test or recheck Mark has ordered. `usage --continued` counts, for a hand that runs on,
 only the rise since its last report.
@@ -32,7 +35,7 @@ import check_record  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 PLAN_SEATS = ("seeker", "skeptic")
-LIMIT = {"plan": 2, "brief": 1, "recheck": 1}
+LIMIT = {"plan": 2, "brief": 1, "recheck": 1, "close": 1}
 CEILING = {"tradition": 2_500_000}
 CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
@@ -154,7 +157,7 @@ def latest_hearing(folder: Path) -> dict[str, Path]:
 
 
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
-    """Return (PASS, PLAN, MEND or MARK, the lines behind it) for a plan test, the full check or the recheck."""
+    """Return (PASS, PLAN, MEND, CLOSE or MARK, the lines behind it) for a plan test, the full check, the recheck or the close."""
     if stage == "plan":
         lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder)
         return ("PLAN" if lines else "PASS"), lines
@@ -169,11 +172,16 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         if not lines:
             return "PASS", alarms
         return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
-    lines, _ = report_faults(folder, ("Recheck.md",))
+    lines, _ = report_faults(folder, ("Close-Check.md",) if stage == "close" else ("Recheck.md",))
     broken, alarms = script_faults(folder)
     alarms = beside_seats(alarms, latest_hearing(folder))
-    lines += seat_faults(needed(folder, "recheck", objectors(folder)))[0] + broken
-    return ("MARK" if lines else "PASS"), lines + alarms
+    lines += broken
+    if stage == "close":
+        return ("MARK" if lines else "PASS"), lines + alarms
+    seats = seat_faults(needed(folder, "recheck", objectors(folder)))[0]
+    if seats:
+        return "MARK", seats + lines + alarms
+    return ("CLOSE" if lines else "PASS"), lines + alarms
 
 
 def words_in(text: str) -> int:
@@ -209,8 +217,11 @@ def spent(record: dict) -> tuple[int, int]:
 
 
 def round_of(folder: Path, stage: str) -> int:
-    """A plan is tested, and tested once more if written again; a brief has one full check and one recheck."""
+    """A plan is tested, and tested once more if written again; a brief has one full check, one recheck and one close."""
     record = read_record(folder)
+    if stage == "close" and record["rounds"][-1:] != [{"stage": "recheck", "result": "CLOSE"}]:
+        print("the close runs only after a recheck that prints CLOSE (steps/recheck.md)")
+        return 1
     used, ceiling = spent(record)
     print(f"spent {used:,} of {ceiling:,} tokens")
     if used >= ceiling:
@@ -336,6 +347,8 @@ def main(argv: list[str]) -> int:
         print(f"spent {used:,} of {ceiling:,} tokens" + (": the ceiling is reached" if used >= ceiling else ""))
     elif command == "ruling" and rest in (["plan"], ["recheck"]):
         record.setdefault("ordered", {})[rest[0]] = record.get("ordered", {}).get(rest[0], 0) + 1
+    elif command == "settled" and not rest and record["rounds"][-1:] and record["rounds"][-1]["result"] == "MARK":
+        record.setdefault("settled", []).append(record["rounds"][-1]["stage"])
     elif command == "outcome" and rest and rest[0] in OUTCOMES:
         record["outcome"] = rest[0]
     else:

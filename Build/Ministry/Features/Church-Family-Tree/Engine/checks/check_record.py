@@ -6,7 +6,11 @@ It prints one line for each thing out of step:
 
 - `evidence` a sentence of the brief has no row in `Evidence.md`, or a row has no sentence;
 - `site`     the brief speaks of the site (`Length.md`, Pointing);
-- `source`   a source the brief's rows stand on is missing from the handover, or one listed there is unused.
+- `source`   a source the brief's rows stand on is missing from the handover, or one listed there is unused;
+- `core`     a core row (`Focus.md`, Their own weight) is neither told nor listed under Told elsewhere.
+
+A core row the brief sends to its home under Told elsewhere is printed as `look`, for the source
+checker to weigh (steps/source-check.md).
 
 It also sets each research row's own words beside its source file at the lines it cites. Words
 it does not find there are printed as `look`, for the source checker to open first: a scan's
@@ -167,12 +171,26 @@ def source_lines(folder: Path) -> list[str]:
     ]
 
 
+def core_lines(folder: Path) -> list[str]:
+    """Each core row of their own sources that no sentence of the brief stands on."""
+    research = (folder / "Research.md").read_text(encoding="utf-8")
+    core = {rid for row in table_after(research, "Core of their own sources")[1:] if row for rid in ROW_ID.findall(row[-1])}
+    told = {rid for row in table_after((folder / "Evidence.md").read_text(encoding="utf-8"), None)[1:] if len(row) > 4 for rid in ROW_ID.findall(row[4])}
+    handover = (folder / "Card-Handover.md").read_text(encoding="utf-8")
+    sent = {rid for row in table_after(handover, "Told elsewhere")[1:] if len(row) > 1 for rid in ROW_ID.findall(row[1])}
+    return [
+        f"look  core row {rid} is not told: weigh its leaving (bar 27, 28)" if rid in sent
+        else f"core  core row {rid} is not told and has no home under Told elsewhere (bar 29)"
+        for rid in sorted(core - told, key=lambda r: int(r[1:]))
+    ]
+
+
 def run(folder: Path) -> list[str]:
     for name in ("Research.md", "Evidence.md"):
         if not (folder / name).exists():
             return [f"evidence {name} is not written"]
     lines = quote_lines(folder) + evidence_lines(folder) + site_lines(folder)
-    return lines + (source_lines(folder) if (folder / "Card-Handover.md").exists() else [])
+    return lines + (source_lines(folder) + core_lines(folder) if (folder / "Card-Handover.md").exists() else [])
 
 
 def main(argv: list[str]) -> int:

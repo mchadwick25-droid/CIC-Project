@@ -229,11 +229,46 @@ def test_the_recheck_hears_the_seats_that_objected_and_runs_once(tmp_path):
     assert tally.main(["tally", str(folder), "recheck"]) == 0
 
 
-def test_a_finding_still_open_at_the_recheck_goes_to_mark(tmp_path):
+def test_a_finding_still_open_at_the_recheck_goes_to_the_close(tmp_path):
     tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
     tally.main(["tally", str(folder), "brief"])
     (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
-    assert tally.judge(folder, "recheck")[0] == "MARK"
+    assert tally.main(["tally", str(folder), "recheck"]) == 1
+    assert json.loads((folder / "Record.json").read_text())["rounds"][-1] == {"stage": "recheck", "result": "CLOSE"}
+    try:
+        tally.judge(folder, "close")
+    except SystemExit as stop:
+        assert "Close-Check.md" in str(stop)
+    else:
+        raise AssertionError("a close was counted with no close check")
+    (folder / "Close-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "close"]) == 0
+    assert tally.main(["tally", str(folder), "close"]) == 1
+
+
+def test_a_finding_that_stands_at_the_close_goes_to_mark_to_choose(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    tally.main(["tally", str(folder), "brief"])
+    assert tally.main(["tally", str(folder), "settled"]) == 2
+    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    tally.main(["tally", str(folder), "recheck"])
+    (folder / "Close-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "close"]) == 1
+    assert tally.main(["tally", str(folder), "settled"]) == 0
+    record = json.loads((folder / "Record.json").read_text())
+    assert record["rounds"][-1] == {"stage": "close", "result": "MARK"} and record["settled"] == ["close"]
+
+
+def test_the_close_runs_only_after_a_recheck_that_prints_close(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"pastor": TALKS_DOWN})
+    tally.main(["tally", str(folder), "brief"])
+    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    (folder / "seats" / "recheck-pastor.md").write_text(TALKS_DOWN.format(seat="pastor"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck"]) == 1
+    assert json.loads((folder / "Record.json").read_text())["rounds"][-1]["result"] == "MARK"
+    (folder / "Close-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "close"]) == 1
+    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 2
 
 
 def test_the_ceiling_stops_the_run(tmp_path, capsys):
@@ -408,3 +443,19 @@ def test_the_waiting_list_gathers_each_piece_with_no_home(tmp_path, capsys):
     rows = [line for line in out.splitlines() if line.startswith("| A story")]
     assert len(rows) == 1 and "Ignatius" not in out
     assert "R2 S2, `b.txt` 5-6" in rows[0] and "R3 not in Research.md" in rows[0] and rows[0].endswith("| one, two |")
+
+
+CORE = "\n## Core of their own sources\n\n| Source id | Chiefly about | Parts | Core rows |\n|---|---|---|---|\n| S1 | How to live | 1-40: the two ways, R1, R2; 41-60: the meal, R3 | R1, R2, R3 |\n"
+HANDOVER = "## Told elsewhere\n\n| A piece of the record | Rows | Its one home | Home exists? |\n|---|---|---|---|\n| The meal | R3 | A story on the meal | no |\n\n## Sources this brief stands on\n"
+
+
+def test_a_core_row_left_out_is_weighed_or_blocks(tmp_path):
+    record = load("check_record")
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Research.md").write_text(RESEARCH + CORE, encoding="utf-8")
+    (folder / "Card-Handover.md").write_text(HANDOVER, encoding="utf-8")
+    lines = record.run(folder)
+    assert not any("core row R1" in line for line in lines)
+    assert any(line.startswith("look  core row R3") for line in lines)
+    assert any(line.startswith("core  core row R2") and "bar 29" in line for line in lines)
+    assert tally.judge(folder, "brief")[0] == "MEND"
