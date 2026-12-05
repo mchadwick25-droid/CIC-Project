@@ -11,7 +11,7 @@ The one list of what blocks. Every check judges against it, and each finding cit
 5. **Later writer.** A later writer named for his argument about what happened, not for what he did with the text.
 6. **Witness.** Where the old sources differ, one told as fact; a wonder, praise or blame told as the narrator's; or an opponent's charge in the narrator's voice that no other old source in the brief makes.
 7. **Moved.** A date or detail moved onto the wrong event.
-8. **Quote.** A quote not word for word as the research file gives it; printed wording not as printed at its file and lines; or a rendering a listener would understand differently from its original; or a quote another brief on the tree uses, used again where `standard/rigor.md` does not allow it.
+8. **Quote.** A quote not in the research file; a rendering that drops or adds a clause, or that a listener would understand differently from its original; printed wording not as printed at its file and lines; or a quote another brief on the tree uses, used again where `standard/rigor.md` does not allow it.
 9. **Do not say.** A wording the research file's Do not say list bars.
 
 ## Craft

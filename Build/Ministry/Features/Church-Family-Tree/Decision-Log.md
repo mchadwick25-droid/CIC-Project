@@ -7374,3 +7374,15 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Result.** Opus seats pass the five good briefs and block Nicaea: four of six hear it sum up the whole council in its second paragraph and then tell the same events again. Sonnet seats pass two of the five (Polycarp, Gregory of Tours). By Y4 the seats sit on Opus.
 
 **Not tested.** The plan check and the source check, since no brief in the set has research in the engine's form. Talking down: no seat answered yes on any brief.
+
+## Brief engine change order: a quote in modern English is tested for meaning, not wording (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "modern english is what is written that the review must allow for that and test the meaning, not literal word for word."
+
+**What changed.** Bar 8 no longer fails a quote for differing from the research file's wording. It fails a quote the research file does not hold, a rendering that drops or adds a clause, and a rendering a listener would understand differently from its original. `standard/rigor.md` says the same. The source checker already renders each quote from the original and compares; that step is unchanged.
+
+**Why.** The source checks on the six live briefs returned 21 sentences not held. Nine were quotes in modern English that kept the sense but differed from a printed translation or a source sheet's wording.
+
+**Not done.** The six source checks were run under the old wording and have not been rerun. The other twelve findings have not been confirmed against the sources.
