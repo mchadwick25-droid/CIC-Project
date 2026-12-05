@@ -8,34 +8,35 @@ The Paraclete, the Helper Jesus promised, speaks again through new prophets, and
 
 Every clause of the center is held in more than one place:
 
-- The Paraclete speaking now: Phrygia and Asia (R4, R8, R17), Rome (R55), Carthage (R41), Alexandria (R115), the East (R63).
+- The Paraclete speaking now: Phrygia and Asia (R4, R8, R17), Rome (R55), Carthage (R41), Hippo (R131), Alexandria (R115), the East (R63).
 - More fasting: Phrygia (R18), Rome (R56), Carthage (R51).
 - One marriage: Carthage (R53), the East (R113).
 - Standing firm in persecution: Asia (R14, R15), Carthage (R36-R38).
 
 These belong to one place and are told only there:
 
-- At Carthage: the maturity of righteousness (R48), the refusal to flee (R38), the sister's visions (R35, R108).
+- At Hippo: the reading of John and Paul as fulfilled (R131).
+- At Carthage: the maturity of righteousness (R48), the refusal to flee (R38), the sister's visions (R35).
 - Of the Quintillian branch: the women bishops (R74).
 - Hippolytus' charge that they learned "more" than the Gospels (R123) is told at Rome, as his charge against them all. His "some of them" stays with his further charge, which goes to the card.
 
 **The weights**
 
-From the research's Their own weight table: 37 rows from their own sources, 92 from others, 129 in all. The brief runs about 1,575 words in three parts of about 525.
+From the research's Their own weight table: 39 rows from their own sources, 92 from others, 131 in all. The brief runs about 1,575 words in three parts of about 525.
 
 | What their own record dwells on | Share of the record | Share of the brief |
 |---|---|---|
-| Prophecy and the Spirit | 17 of 37 own (46%); 33 of 129 | 34% (Part 1 opening and center; most of Part 2) |
-| Discipline | 7 of 37 own (19%); 14 of 129 | 21% (a paragraph in Part 1; most of Part 3) |
-| Martyrdom and not fleeing | 5 of 37 own (14%); 9 of 129 | 13% (a sentence in Part 1; Asia and Carthage in Part 3) |
-| Their break with the other churches | 3 of 37 own (8%); 16 of 129 | 9% (Part 1; the bishops' test in Part 2; Apamea in Part 3) |
-| Pepuza as Jerusalem | 2 of 37 own (5%); 5 of 129 | 6% (Part 1; the end of Part 2) |
-| Belief about God | 2 of 37 own (5%); 6 of 129 | 2% (a clause in Part 1, one in Part 3; the depth goes to the teaching segment) |
-| Church order and worship | 1 of 37 own (3%); 8 of 129 | 1% (the Easter pointer, Part 1) |
+| Prophecy and the Spirit | 18 of 39 own (46%); 34 of 131 | 35% (Part 1 opening and center; most of Part 2; Hippo in Part 3) |
+| Discipline | 7 of 39 own (18%); 14 of 131 | 21% (a paragraph in Part 1; most of Part 3) |
+| Martyrdom and not fleeing | 5 of 39 own (13%); 9 of 131 | 13% (a sentence in Part 1; Asia and Carthage in Part 3) |
+| Their break with the other churches | 4 of 39 own (10%); 17 of 131 | 11% (Part 1, with their own side at Carthage and Hippo; the bishop's test in Part 2; Apamea in Part 3) |
+| Pepuza as Jerusalem | 2 of 39 own (5%); 5 of 131 | 6% (Part 1; the end of Part 2) |
+| Belief about God | 2 of 39 own (5%); 6 of 131 | 2% (a clause in Part 1, one in Part 3; the depth goes to the teaching segment) |
+| Church order and worship | 1 of 39 own (3%); 8 of 131 | 1% (the Easter pointer, Part 1) |
 | Women as prophets and leaders (counted within the themes above in the research) | 4 others | 3% (Part 2: the women's sayings, the bishop's test, the women bishops of one branch) |
-| Law, force, spread and end | 0 own; 18 of 129 | 9% (Part 1 only) |
-| Opponents' charges | 0 own; 10 of 129 | 1% (one sentence, Part 1) |
-| Origins and dates | 0 own; 6 of 129 | 1% (the opening) |
+| Law, force, spread and end | 0 own; 18 of 131 | 7% (Part 1 only) |
+| Opponents' charges | 0 own; 10 of 131 | 1% (one sentence, Part 1) |
+| Origins and dates | 0 own; 6 of 131 | 1% (the opening) |
 
 Where the record is lopsided, said once (Part 1, paragraph 3):
 
@@ -45,7 +46,7 @@ Where the record is lopsided, said once (Part 1, paragraph 3):
 
 The break, the charges and the law together (others' 44 rows, nearly half of theirs) get 19% of the brief.
 
-**How the plan fits.** The first draft told the rows below in 529, 525 and 526 words. Fitting it cost 13 pieces, moved out by weight: pieces from others' rows, or a further example of something a part already tells. Each moved piece has a home and a pointing clause, listed under Out, below.
+**How the plan fits.** The first draft told the rows below in 529, 525 and 526 words. Fitting it cost 13 pieces, and the round-5 fixes 5 more (R9, R27, R60 and R61, R108, and R79, which had no home), moved out by weight: pieces from others' rows, or a further example of something a part already tells. Each moved piece has a home and a pointing clause, listed under Out, below.
 
 **Whose record this is, and where the brief says so:** the community that called itself the new prophecy, and called its members "the Spiritual". Its voices are:
 
@@ -61,9 +62,9 @@ The whole picture: who they were, what they gave themselves to, how they lived, 
 
 **Told short:**
 
-In the second half of the 100s, at Ardabau on the edge of Phrygia, a recent convert, Montanus, fell into a trance and spoke as if God spoke through him. Two women, Priscilla and Maximilla, prophesied with him, and their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called Pepuza Jerusalem. Put out of the church's fellowship in Asia, they carried the prophecy to Carthage and Constantinople. Justinian ordered them to give up their faith and sent agents to force it, and in Phrygia they shut themselves in their churches, set them on fire and died in the flames.
+In the second half of the 100s, at Ardabau on the edge of Phrygia, Montanus fell into a trance and spoke as if God spoke through him. Two women, Priscilla and Maximilla, prophesied with him, and their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called Pepuza Jerusalem. Asia's churches put them out of fellowship. At Carthage they said they had left the unspiritual to defend the Paraclete. Justinian ordered them to give up their faith and sent agents to force it, and in Phrygia they shut themselves in their churches, set them on fire and died.
 
-**Rows** (35, with word budgets from the draft):
+**Rows** (34, with word budgets from the draft):
 
 1. **Opening, about 70 words:** R1, R2 (the trance only), R3.
 2. **The women and the center, about 50 words:**
@@ -79,23 +80,24 @@ In the second half of the 100s, at Ardabau on the edge of Phrygia, a recent conv
    - Martyrs held up as proof of the Spirit: R14 (Asia).
    - One clause: R56, R63 and R83 say their faith in God was the wider church's, a teaching told in its own place.
 5. **Pepuza, about 40 words:** R18 (Montanus named Pepuza and Tymion Jerusalem), R69 (the Jerusalem from above comes down there), and the R93 pointer clause ("they kept Easter by their own reckoning").
-6. **The break, about 60 words:**
+6. **The break, about 90 words:**
    - R6: put out of communion, glossed as the church's shared table.
    - R8: they called their judges slayers of the prophets.
+   - R43: their own side, at Carthage, told as Tertullian's words: they withdrew from the "unspiritual" because they recognized and defended the Paraclete. It is told as their act at Carthage, not as a group arriving from Asia.
+   - R132: at Hippo, about 400, when told that the church's authority condemned them, they answered that this fulfilled what was said of the Paraclete, that the world cannot receive him. Told as Augustine's report.
    - R42: a bishop of Rome recognized the prophets, then was pressed to take back his letter of peace; "a story told on its own".
-7. **Charges, one sentence of about 25 words:** R20 and R18. Opponents charged them with greed, and a prophetess with taking gold and fine clothes. R9 adds a rumor, doubted by its own teller, that Montanus and Maximilla hanged themselves.
-8. **Spread and law, about 80 words:**
+7. **Charges, one sentence of about 20 words:** R20 and R18. Opponents charged them with greed, and a prophetess with taking gold and fine clothes. The pointing clause "and told worse stories of the founders" sends R9 (the hanging rumor, doubted by its own teller) to the card.
+8. **Where they were found, and the law, about 55 words.** Told as where reports place them, never as who brought the prophecy there; no source says who did:
    - R30 (Gaul, a story told on its own).
    - R31 (their leader at Rome argued their case in public).
    - R115 (Alexandria).
    - R69 (Cappadocia, Cilicia, Constantinople by the 370s).
    - The pointing clause "reports place them in other cities of Asia Minor too".
-   - R60 and R61 (Constantine took their meeting houses everywhere but Phrygia and its neighbors).
-   - "Law after law pressed them", the pointing clause for the laws on the card, then R120 (428: no right to meet or pray anywhere in the empire).
+   - "Law after law pressed them", the pointing clause for the laws on the card (now with R60 and R61, Constantine's taking of their meeting houses), then R120 (428: no right to meet or pray anywhere in the empire).
    - R77 (councils required rebaptism, the pointer to the teaching segment).
 9. **Ending, about 95 words** (see Across the brief): R96 with Procopius 2168-2173 and 2184-2197, R97, R99.
 
-No quotes but R97's cry.
+No quotes but R97's cry, and R43's word "unspiritual".
 
 ## Part 2: The prophets speak
 
@@ -103,13 +105,13 @@ It goes deeper into the prophecy: how the prophets spoke, how they were tested, 
 
 **Told short:**
 
-Their prophets spoke in God's own voice. Montanus called a human being a lyre that he sweeps across like a pick on its strings. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told hearers to listen to Christ, not to her. When a bishop came to Pepuza to prove her spirit false, her supporters stopped him. A generation later, at Carthage, a sister saw visions in a trance at Sunday worship, and Tertullian's circle tested what she told them. About two hundred years after Montanus began, one branch still waited at Pepuza to see Christ.
+Their prophets spoke in God's own voice. Through Montanus, the Lord said a human being is a lyre that the Lord sweeps like a pick. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told hearers to listen to Christ, not to her. When a bishop came to Pepuza to test her spirit, her supporters stopped him. A generation later, at Carthage, a sister saw visions in a trance at Sunday worship, and Tertullian's circle tested what she told them. About two hundred years after Montanus began, one branch still waited at Pepuza to see Christ.
 
-**Rows** (22 told, with word budgets from the draft; the pointed-out rows are named only for their pointing clauses):
+**Rows** (21 told, with word budgets from the draft; the pointed-out rows are named only for their pointing clauses):
 
 1. **The restating sentence, about 30 words:** R4, R41, R55, R63.
-2. **God's voice, about 75 words:**
-   - R65, quoted, with the lyre glossed as a small harp and the plectrum as a pick.
+2. **God's voice, about 95 words:**
+   - R65, quoted whole, all three sentences, so that the Lord is the player and the human being the lyre. The lyre is glossed as a small harp and the plectrum as a pick.
    - R66, quoted.
    - The pointing clause "their opponents kept about a dozen such sayings": this sends R112, R68 and the rest of the oracles to the card.
 3. **Readings and trance, about 75 words:**
@@ -118,11 +120,10 @@ Their prophets spoke in God's own voice. Montanus called a human being a lyre th
    - R2, R100: opponents said a true prophet never loses his mind.
    - R47: Tertullian's answer.
 4. **Maximilla, about 60 words:** R12, quoted. R67, quoted. R64: after her, no more prophets, only the end. The pointing clause "Opponents answered her sayings" sends R13 and R19 to the card.
-5. **The line of prophets, about 35 words:** R101, R17: the prophets of Acts, the four daughters of the evangelist Philip, and prophets at Philadelphia. The pointing clause "and their leader at Rome argued the same" sends R32 to the card and the Gaius story.
-6. **The tests, about 60 words:**
-   - The pointing clause "Bishops tried more than once to test her" sends R11 to the card.
+5. **The line of prophets, about 35 words:** R101, R17: the prophets of Acts, the four daughters of the evangelist Philip, and prophets at Philadelphia. The pointing clause "and at Rome they argued the same from Scripture" sends R32 (to the card and the Gaius story) and R79 (a Montanist at Rome pressing Marcella with Philip's daughters and Agabus, in Jerome's letter) to the card.
+6. **The tests, about 40 words:**
+   - The pointing clause "Bishops tried more than once to test her" sends R11 and R27 (Sotas of Anchialus and Priscilla, sworn to by a bishop writing from Thrace) to the card.
    - R25: at Pepuza a bishop tried to prove her spirit false, and those who agreed with her stopped him.
-   - R27: a bishop writing from Thrace swore that the blessed Sotas of Anchialus wished to drive the demon out of Priscilla, and the hypocrites did not allow it. No place is given for the attempt, and Sotas is not called a bishop.
 7. **Carthage, about 75 words:**
    - R35, quoted in part: after the people had gone home, she told Tertullian and others, who examined it with great care.
    - The pointing clause "Tertullian wrote of other visions and signs among them" sends R46 and R109 to the card and the Tertullian brief.
@@ -144,12 +145,13 @@ Montanus made laws for fasting, and in Asia his followers claimed many martyrs a
    - R56: new fasts and dry meals, "the women taught them".
    - R123: told as Hippolytus' charge against them all.
 3. **Asia, about 40 words:** R14; R15 (at Apamea the church's martyrs kept apart from them to the end).
-4. **Why more, at Carthage, about 70 words:**
+4. **Why more, at Carthage and Hippo, about 95 words:**
    - R48: righteousness in stages, to maturity.
    - R50: many things put off until the Paraclete came.
-5. **Purity and the quarrel, about 75 words:**
+   - R131: at Hippo, about 400, they said they had received the promised Paraclete, and read Jesus' "he will lead you into all truth" and Paul's "we know in part" as now fulfilled in him. Told as Augustine's report; his "fell away" and "forced" stay his.
+5. **Purity and the quarrel, about 50 words:**
    - R40: Priscilla's saying on purity and visions.
-   - R108: the angel and the veil, as Tertullian's report.
+   - The pointing clause "Tertullian tells of other visions on such things" sends R108 (the angel and the veil) to the card and the Tertullian brief.
    - R51: the quarrel was never about God or Christ; they taught more fasting than marrying. No "since" joins the two halves.
 6. **How they lived, about 65 words:**
    - R51: fasts into the evening, dry meals, no wine, no baths.
@@ -178,7 +180,7 @@ Montanus made laws for fasting, and in Asia his followers claimed many martyrs a
 
 | Quote | Part | Row | Its job |
 |---|---|---|---|
-| "Look, a human being is like a lyre, and I swoop over it like a plectrum. The human being sleeps, and I stay awake." | 2 | R65 | What God's voice in a prophet sounded like |
+| "Look, a human being is like a lyre, and I swoop over it like a plectrum. The human being sleeps, and I stay awake. Look, it is the Lord who puts people's hearts out of themselves and gives people a heart." | 2 | R65 | What God's voice in a prophet sounded like: the Lord plays, the human being is the lyre |
 | "I am the Lord God Almighty, dwelling in a human being." | 2 | R66 | The words the opponents read as a claim to be God |
 | "I am driven away from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power." | 2 | R12 | A prophetess answering her rejection in her own images |
 | "Do not listen to me; listen to Christ." | 2 | R67 | The prophets pointing past themselves |
@@ -189,6 +191,7 @@ Montanus made laws for fasting, and in Asia his followers claimed many martyrs a
 | "lions in peace, deer in battle" | 3 | R110 | Tertullian's own charge against those who rejected the prophecies |
 | "Do not seek to die in bridal beds, or in miscarriages, or in soft fevers, but to die the martyr's death, so that he who suffered for you may be glorified." | 3 | R37 | The last line of Part 3 |
 | "Now the world is ruined and will perish." | 1 | R97 | Their cry at Pepuza |
+| the "unspiritual" | 1 | R43 | Their own name for those they withdrew from |
 
 **Ending:**
 
@@ -208,27 +211,30 @@ The research did not check whether these homes exist, and this run may not open 
 |---|---|---|---|
 | Tertullian's own life, the Tertullianists and their end at Carthage (R82, R91, R127, S8) | Tertullian person brief | Part 1: "Tertullian, whose own story is told on his page" | Not checked |
 | The bishop of Rome and Praxeas (R42) | Story brief, or the teaching segment | Part 1: "a story told on its own" | Not checked |
-| Gaius' dialogue with Proclus, and Proclus on the tomb of Philip's daughters (R31, R32) | Story brief, or a Roman entry's card | Part 1: "their leader at Rome argued their case in public"; Part 2: "and their leader at Rome argued the same" | Not checked |
+| Gaius' dialogue with Proclus, and Proclus on the tomb of Philip's daughters (R31, R32) | Story brief, or a Roman entry's card | Part 1: "their leader at Rome argued their case in public"; Part 2: "and at Rome they argued the same from Scripture" | Not checked |
 | The Gallic letter (R30) | Lyons and Vienne story brief | Part 1: "Christians in Gaul wrote about them to Asia and Rome" | Not checked |
 | The Paraclete's teaching on God (R44, R45, R59, R81) | Teaching segment | Part 1: "a teaching told in its own place" | Not checked |
 | Easter by the sun (R93, R119) | Teaching segment | Part 1: "they kept Easter by their own reckoning" | Not checked |
 | Rebaptism (R57, R76, R77, R78, R88, R117, R124) | Teaching segment | Part 1: "councils required those who left them to be baptized again" | Not checked |
 | Perpetua's editor (R54) | Perpetua story brief | None: it is Contested, so it goes to the card | Not checked |
-| The thirteen pieces moved out to fit (each is a lighter piece by weight: from others' rows, or a further example of what the part already tells) | The card | As follows | Card |
+| The eighteen pieces moved out to fit, or given a home in the round-5 fixes (each is a lighter piece by weight: from others' rows, or a further example of what the part already tells) | The card | As follows | Card |
 | R112, R68: two further oracles | Card | Part 2: "their opponents kept about a dozen such sayings" | Card |
-| R11: other bishops tried to test Maximilla | Card | Part 2: "Bishops tried more than once to test her" | Card |
-| R32: Proclus on the tomb at Hierapolis | Card, and the Gaius story | Part 2: "and their leader at Rome argued the same" | Card |
+| R11: other bishops tried to test Maximilla; R27: Sotas of Anchialus and Priscilla, sworn to by a bishop writing from Thrace | Card | Part 2: "Bishops tried more than once to test her" | Card |
+| R32: Proclus on the tomb at Hierapolis | Card, and the Gaius story | Part 2: "and at Rome they argued the same from Scripture" | Card |
+| R79: a Montanist at Rome pressing Marcella with Philip's daughters and Agabus (Jerome) | Card | Part 2: "and at Rome they argued the same from Scripture" | Card |
 | R46, R109: the city seen in the sky; women prophesying at Carthage | Card, and the Tertullian brief | Part 2: "Tertullian wrote of other visions and signs among them" | Card |
+| R108: the angel and the veil, as Tertullian's report | Card, and the Tertullian brief | Part 3: "Tertullian tells of other visions on such things" | Card |
 | R73: the lamp-bearing virgins, with Epiphanius' doubt | Card | Part 2: "and the reports tell of other customs among their women" | Card |
 | R102, R130, R114, R128: the Smyrna prisoner (the copies differ on which one), Thyatira (one opponent, undated), Ancyra in Jerome's day | Card | Part 1: "reports place them in other cities of Asia Minor too" | Card |
-| R106 (537) and the laws of 383 to 423 | Card | Part 1: "Law after law pressed them" | Card |
+| R106 (537), the laws of 383 to 423, and R60, R61: Constantine took their meeting houses everywhere but Phrygia and its neighbors | Card | Part 1: "Law after law pressed them" | Card |
+| R9: the rumor that Montanus and Maximilla hanged themselves, doubted by its own teller | Card | Part 1: "and told worse stories of the founders" | Card |
 | R18 (money, paid preachers) | Card | Part 1: folded into "Opponents charged them with greed" | Card |
 | R80: Pepuza's patriarchs above bishops | Card | Part 1, Pepuza sentence: "Pepuza, which became the seat of their leaders" | Card |
 | R13: the war that did not come; R19: the husbands, with both sides | Card | Part 2, Maximilla paragraph: "Opponents answered her sayings" | Card |
 
 **To the card:**
 
-- The thirteen pieces above.
+- The eighteen pieces above.
 - The year of the beginning: R33, R34, R64; Gratus gives no year (R1). Apollonius' "fortieth year" (R24). Apolinarius (R28). Serapion's signatures, one from a bishop of Thrace (R26, R27). Sotas is "the one in Anchialus", and calling him bishop is the editors' reading.
 - Theodotus (R10), Themiso (R21), Alexander (R22), Apollonius' questions (R23), Jerome's charge of rich, high-born prophetesses (R125). Alcibiades and their reply (R16), R100.
 - Origen (R103, R104). The *Acts of Achatius* (R105). Lactantius (R129). "The faith was first revealed to us" (R116, R92). Augustine on first and second marriage (R122). Jerome on Cyprian (R127) and on pardon (R126).
@@ -245,7 +251,7 @@ The research did not check whether these homes exist, and this run may not open 
 
 - The center the six listeners matched.
 - The five fixes of round 3:
-  - Thrace is never told as a place the movement reached.
+  - Thrace is never told as a place the movement reached (R27 now goes to the card).
   - Jerome's peg-nose names stay apart from the Cataphrygians.
   - Hippolytus' "more than the Gospels" is told of them all.
   - The Tertullianists go to Tertullian's brief.
@@ -255,4 +261,4 @@ The research did not check whether these homes exist, and this run may not open 
 
 1. Two quotes come from row renderings (R67, R97), and one (R37) was rendered from printed English whose Latin the research does not hold.
 2. No home could be checked under this run's rule.
-3. The card carries pointing clauses for thirteen moved pieces. If the card is not meant to be a pointed-to home, Length.md does not say.
+3. The card carries pointing clauses for eighteen moved pieces. If the card is not meant to be a pointed-to home, Length.md does not say.
