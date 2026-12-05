@@ -1,6 +1,6 @@
 seat: seeker
 story_or_list: story
-match: PENDING
+match: yes
 
 1. **Whose story is this?** It is the story of the people of the new prophecy. They began with Montanus and the two women, Priscilla and Maximilla, in Phrygia, and they lasted for centuries. Their followers spread to Carthage, Rome and Constantinople, until emperors forced them to give up their faith and some burned themselves in their churches. I heard it as the followers' story, not only Montanus's story.
 
@@ -8,7 +8,7 @@ match: PENDING
 
 3. **Is it a story or a list?** A story, mostly. Part 1 moves in order, from the first trance to the last burning, with people acting. Part 2 gives their prophets' own words and keeps the people acting. Part 3 is closer to a list of practices (fasts, one marriage, putting the remarried out), but each practice comes with their own reason, so I still followed it as their way of life, not a catalogue.
 
-4. **Do my answers match Center.txt?** PENDING
+4. **Do my answers match Center.txt?** Yes. The center says the Paraclete speaks again through new prophets, and those who hear him live more strictly: more fasting, one marriage, standing firm under persecution. My answer 2 has all three parts: the Spirit speaking again, the stricter fasts and single marriage, and readiness for martyrdom. My answer 1 names the same people, those who heard the prophets, as the subject. The only extra in my answers is Pepuza as their Jerusalem, which the center does not name but does not contradict.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

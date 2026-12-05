@@ -1,5 +1,6 @@
 seat: skeptic
 story_or_list: story
+match: yes
 
 1. Whose story is this? It is the story of the followers of the new prophecy. It starts with Montanus, Priscilla and Maximilla at Ardabau and Pepuza in Phrygia. It follows the movement they started: its prophets, the communities at Rome and Carthage, the Quintillians, and the last groups who burned themselves rather than give up their faith. Montanus opens it, but he is not the subject. The subject is the people who believed the Paraclete was speaking through their prophets.
 
@@ -7,7 +8,7 @@ story_or_list: story
 
 3. Is it a story or a list? A story, by a narrow margin. Part 1 has people acting in order, from the first trance to the fires under Justinian and Leo III. It moves fast, though. The last three sentences, one emperor after another, come close to dated one-line events. Part 2 and Part 3 lean toward a roll of places and sayings ("at Rome... in Asia... at Apamea... at Carthage"), each one a short claim. They hold together because each line is still people speaking or doing something, and each ties back to the prophecy. I did not hear a machine-made close or a summing-up line. Nothing in it sounded like a generic AI voice to me.
 
-4. (Answered after opening Center.txt; see below.)
+4. Do my answers to 1 and 2 match Center.txt? Yes. The center has the Paraclete speaking again through new prophets, and those who hear him living more strictly: more fasting, one marriage, standing firm under persecution. My answer to 2 has the same three practices and the same root, the Paraclete speaking now. My answer to 1 puts the people who heard him at the center, which matches "those who hear him." My answer also brings in Pepuza as a holy place, which the center leaves out. That adds to the center and does not contradict it.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

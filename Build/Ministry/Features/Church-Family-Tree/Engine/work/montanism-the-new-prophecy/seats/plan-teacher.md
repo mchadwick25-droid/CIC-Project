@@ -1,5 +1,6 @@
 seat: teacher
 story_or_list: story
+match: yes
 
 1. Whose story is this?
 The people of the New Prophecy: Montanus, Priscilla and Maximilla, and the believers who followed them, first in Phrygia around Ardabau and Pepuza, then out as far as Carthage, Rome and Constantinople. It follows them as a community over several centuries, from the first trance in the later 100s to the last report under Leo III. The prophets are at the front, but it is the movement's story and not one person's life.
@@ -9,6 +10,9 @@ That the Paraclete, the Helper Jesus promised, was speaking now through their pr
 
 3. Is it a story or a list?
 A story, mostly. People act all the way through: Montanus falls into a trance, the women prophesy, the bishops put them out, the supporters stop a bishop, the last groups burn their churches. As a teacher I could retell it to a class after one hearing. Where it leans toward a list: the end of Part 1 runs three rulers' measures one after another (Constantine, Justinian, Leo III), which sounds close to dated one-line events. Part 2 is a run of sayings and short episodes joined by time jumps ("A generation later", "Two centuries on"). Part 3 goes back in time to the early 200s after Part 2 has already reached the 370s.
+
+4. Do your answers to 1 and 2 match Center.txt?
+Yes. The center has the Paraclete, the Helper Jesus promised, speaking again through new prophets, and his hearers living more strictly: more fasting, one marriage, standing firm under persecution. My answer 2 has all three, held in the same order of cause, with the prophecy first and the strict life following from it. My answer 1 names the people the center calls "those who hear him" and the prophets it speaks through. Things I heard that the center leaves out: Pepuza as their Jerusalem, and the refusal to forgive the remarried. Both sit inside the strict life the center names, so nothing in my answers goes against it.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
