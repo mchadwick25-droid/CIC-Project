@@ -7530,7 +7530,7 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Date:** 2026-12-05
 
-**What came to Mark.** Both trial plans failed the one check of their fixes (`Engine/work/polycarp-of-smyrna/Plan-Recheck-Second-Reading.md`, four findings; `Engine/work/montanism-the-new-prophecy/Plan-Recheck-Second-Reading.md`, five). In every round all six seats heard each short telling as a story that matched its center, or came to after one mend. In every round the source check found about five new faults, nearly all in the plan's notes on what each row would be used for, and each mend made about as many again. The two plans had grown to 3,800 and 4,266 words. Usage stood near 4.2 and 4.9 million tokens with no tested brief.
+**What came to Mark.** Both trial plans failed the one check of their fixes (`Engine/work/polycarp-of-smyrna/round6/Plan-Recheck-Second-Reading.md`, four findings; `Engine/work/montanism-the-new-prophecy/round6/Plan-Recheck-Second-Reading.md`, five). In every round all six seats heard each short telling as a story that matched its center, or came to after one mend. In every round the source check found about five new faults, nearly all in the plan's notes on what each row would be used for, and each mend made about as many again. The two plans had grown to 3,800 and 4,266 words. Usage stood near 4.2 and 4.9 million tokens with no tested brief.
 
 **Ruling.** Offered (a) a small plan tested only for what a plan settles, (b) one more plan round as it was, or (c) stopping the trial, Mark chose "A".
 
