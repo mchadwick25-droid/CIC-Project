@@ -1,33 +1,30 @@
 seat: seeker
-story_or_list: story
+story_or_list: list
 whose: people
 part_one: one part
 talks_down: no
 witness: kept
 match:
 
-1. **Retell it.** This was the Council of Nicaea, in 325. A priest of Alexandria, Arius, was accused of teaching that the Son had a beginning: "there was a time when he was not", that he came from nothing and was a creature. The question was whether the Son is God the same way the Father is, or a being that was made. There was also a quarrel about Easter, which churches kept on different days. The emperor Constantine first tried a letter, and when that failed he called the bishops to Nicaea and paid for their travel. More than 250 came. Eusebius said Constantine asked for the word homoousios, "of one being". Athanasius said Arius's friends read the bishops' words in their own way and were caught whispering and winking. The bishops wrote a creed: the Son is "begotten, not made", of one being with the Father. Almost all signed. Arius was condemned and sent into exile, and Constantine made it a crime, punished by death, to hide Arius's books. The council also set one day for Easter and wrote twenty rules (canons) for church order. It matters because later councils, Constantinople in 381 and Chalcedon in 451, put this creed first, and its rules traveled as law as far as Persia and Africa. But it did not bring peace at once: Arius was called back, and the word "of one being" split the church for decades.
+1. **Retell it.** This was the Council of Nicaea, in 325. Arius, a priest in Alexandria, was teaching that the Son had a beginning: "there was a time when he was not." The question was whether the Son is God as the Father is God, or a being with a beginning. Egypt was also split, bishop against bishop, and churches kept Easter on different days. The emperor Constantine first wrote a letter, and when that failed he called the bishops to Nicaea, paying for their travel. More than 250 came. They wrote a creed that says the Son is "begotten, not made" and "of one being" with the Father. The three men who were there tell the debate differently. Arius and two bishops were condemned. Constantine exiled Arius and made hiding his books a crime punished by death. The council also fixed one Easter date, dealt with a rival leader in Egypt, and made twenty rules called canons. Later councils, Constantinople in 381 and Chalcedon in 451, put this creed first, but for decades it divided the church. Why the connection matters: the creed and the rules went out as church law, east to Persia and west to Africa, where the bishops at Carthage read it aloud as law. I could explain all four parts of the test after one hearing.
 
-2. **Story or list?** A story. People act: the emperor writes, calls, threatens; bishops argue, whisper, sign, tear up a paper. Paragraph 2 is a summary before the telling, which is allowed. The three witnesses in paragraph 4 come one after another, but each tells an act, so I still heard events. The last paragraph is closer to a report about copies of the record, but it has people acting (the African bishops write east, read aloud, one carries it home).
+2. **Story or list?** A list, by this page's own definition. The second paragraph sums up the whole council: the call to Nicaea, the creed, the condemnation, and the later councils with the decades of division. From the third paragraph on, the brief tells the same events again in more detail. Constantine calls the bishops to Nicaea a second time. The creed is signed again. The later councils and the division come back again in the seventh paragraph. So it "sums up and then tells the events again." The middle part does have people acting (Constantine writing, Arius's friends "whispering ... and winking", a statement torn up "in the sight of all"), and on its own that part felt like a story. But the shape as a whole is summary first, then the same events again. The last paragraph also turns into the story of copies of a document, more than of people.
 
-3. **Whose story?** Not a tradition. `whose: people`.
+3. **Whose story.** This is a council, not a tradition, so `whose: people`.
 
-4. **Did it talk down?** No. The sentences are linked and the idea of "of one being" is kept whole, not made simpler.
+4. **Did it talk down?** No. Most sentences carry two linked ideas, and the narrator links the causes ("When his letter to Alexandria failed, Constantine called..."). The thought is not made simpler.
 
-5. **Did the narrator stay a witness?** Kept. Each claim is put in someone's mouth: "the council's own letter said", "as Eusebius reports it", "a historian a century later says". Eusebius's admiration of the emperor is named so I can weigh him. The narrator does not say who was right about the Son. One note outside my listening lines, for the scholar seat: "a modern scholar reports" in the last paragraph names a modern source in the telling.
+5. **Did the narrator stay a witness?** Kept. Arius's teaching is given as "the council's own letter said", and "It charged him with more". Eusebius is shown as someone who "admired the emperor". The three witnesses are told as differing, and none is set over the others. Force is told as fact. One small point: "meeting over newer heresies" uses the council's word for its opponents in the narrator's own voice. I did not hear it as judging, but a listener from those groups might notice it.
 
-6. **Center.** No `Center.txt` for this text; skipped.
+6. Skipped. There is no `Center.txt`.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
-| 13 | "When his letter to Alexandria failed, Constantine called the bishops to Nicaea, in today's Turkey..." | I already heard "In 325 the emperor Constantine called bishops to Nicaea" one paragraph before. The story jumps back after the creed and the condemnation are told, and the calling is told twice. I had to stop and think: is this a second meeting? |
-| 13 | "But it did not hold at once. Arius was recalled, and the word 'of one being' divided those who held it..." | Paragraph 2 already said "for decades it divided the church". The division is told twice. |
-| 21 | "...and let them travel by the imperial post, with horses." | "Imperial post" is new for me. "With horses" helps a little, but I was not sure if it means letters or a travel service. |
-| 20 | "Athanasius ... says Arius's friends read the bishops' words, like 'from God', as true of every creature too." | Long, and the idea is hard. I lost what "read ... as true of every creature" means: did they agree, or trick? I only understood after "whispering and winking". |
-| 20 | "A third, who also opposed Arius, says a written statement was torn up 'in the sight of all'." | Whose statement? Torn up by whom? I could not follow why this matters. |
-| 20 | "In Egypt, a leader who had ordained clergy of his own kept his title but could ordain no one." | No name, and "ordained clergy" is a hard word for me. I did not know who this was or why it was a problem. |
-| 21 | "In 381 a council at Constantinople, meeting over newer heresies, ruled..." | "Heresies" has no plain word. |
-| 20 | "...ruled that the faith of the 318 fathers, its name for Nicaea..." | Before I heard "more than 250". Now 318. I was confused: are these the same bishops? |
-| 21 | "...and a Persian synod, a modern scholar reports, swore to accept them." | "Synod" has no plain word. |
-| 20 | "...found a disputed rule missing from their copy, and wrote east for exact copies. Their own copy held the creed and the twenty rules..." | It sounds like a contradiction: a rule is missing, but the copy holds all twenty rules. I lost which copy is which. |
-| 17 | "Later councils set this creed first, yet for decades it divided the church." | Sounds like a summing-up line placed early, before the story is told. |
+| 13 | "When his letter to Alexandria failed, Constantine called the bishops to Nicaea, in today's Turkey..." | I had already heard that Constantine called bishops to Nicaea in the second paragraph. Hearing it again made me think I had lost my place. |
+| 13 | "In 381 a council at Constantinople ... ruled that the faith of the 318 fathers ... 'shall not be set aside'... But it did not hold at once." | The second paragraph already told me later councils set the creed first and that it divided the church for decades. This felt like the ending told a second time. |
+| 20 | "Athanasius ... says Arius's friends read the bishops' words, like 'from God', as true of every creature too." | I had to stop and work this out. I did not understand at once why "from God" was a problem, so I lost the point of the winking. |
+| 20 | "the faith of the 318 fathers, its name for Nicaea" | Earlier I heard "more than 250". Then 318 came with no word on why. I thought I had misheard the number. |
+| 20 | "In Egypt, a leader who had ordained clergy of his own kept his title but could ordain no one." | I did not know who this leader was, or why ordaining his own clergy was wrong. It went past me. |
+| 21 | "mercy for those who had fallen away without being forced" | "Fallen away" from what? As a second-language listener I was not sure it meant leaving the faith, maybe under persecution. |
+| 21 | "let them travel by the imperial post, with horses" | "Imperial post" sounded like letters to me. "With horses" helped a little, but I was not sure if it meant the state's travel service. |
+| 20 | "The rules traveled as written law, and a Persian synod, a modern scholar reports, swore to accept them." | "Synod" was new to me here, and "a modern scholar reports" pulled me out of the story. I was not sure if this was a fact or only one person's opinion. |

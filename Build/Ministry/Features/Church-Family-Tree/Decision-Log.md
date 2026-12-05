@@ -7363,14 +7363,14 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Left open.** A narrower copy for the image (only the files that records and quotations cite) is possible and would leave every text in place; it is not started, and a change to the Dockerfile reaches production only through Mark's own promotion. The repository's size on GitHub, against the plan's 5 GB warning point, has not been read from GitHub.
 
-## Brief engine trial step one: the measure is the six good briefs, and the seats sit on Opus (Mark)
+## Brief engine trial step one: the measure is the six live briefs, and the seats sit on Opus (Mark)
 
 **Date.** 2026-12-05
 
-**Mark's words.** On the six briefs the record listed as good: "i never saw these or approved them unless its a while ago". Asked to read them again: "a". On Polycarp, Nicaea and Tacitus, whose site text differed from the text in the judged set: "swap in the live versions". Then: "all six are good, why did they not pass the tests". On the seats' question of whose story a brief tells: "when we say the peoples story that is specificly for the traditions, profiles and stories are focused on people". On the failed briefs in the set: "stop looking back at failed attempts it is not helping".
+**Mark's words.** On the six briefs the record listed as good: "i never saw these or approved them unless its a while ago". Asked to read them again: "a". On Polycarp, Nicaea and Tacitus, whose site text differed from the text in the judged set: "swap in the live versions". Then: "all six are good, why did they not pass the tests". On the seats' question of whose story a brief tells: "when we say the peoples story that is specificly for the traditions, profiles and stories are focused on people". On the failed briefs in the set: "stop looking back at failed attempts it is not helping". Later, on Nicaea: "yes nicia does need work".
 
-**What was done.** `Engine/judged/` holds the six as the site shows them, each with his verdict of 2026-12-05. `Engine/steps/seats.md`: the seats ask whose story it was on a tradition only; and the list definition no longer holds "sums up and then tells the events again", a clause that was not in bar 14 and that blocked Nicaea and Basil. The failed and mixed briefs stay in the folder and are no longer the measure.
+**What was done.** `Engine/judged/` holds the six as the site shows them, each with his verdict of 2026-12-05: five good, and Nicaea mixed. `Engine/steps/seats.md`: the seats ask whose story it was on a tradition only. The failed and mixed briefs stay in the folder and are no longer the measure.
 
-**Result.** Opus seats pass all six. Sonnet seats pass two of the six (Polycarp, Gregory of Tours), heard before the two changes to the seats' page. By Y4 the seats sit on Opus.
+**Result.** Opus seats pass the five good briefs and block Nicaea: four of six hear it sum up the whole council in its second paragraph and then tell the same events again. Sonnet seats pass two of the five (Polycarp, Gregory of Tours). By Y4 the seats sit on Opus.
 
 **Not tested.** The plan check and the source check, since no brief in the set has research in the engine's form. Talking down: no seat answered yes on any brief.
