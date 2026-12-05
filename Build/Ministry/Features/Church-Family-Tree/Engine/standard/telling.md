@@ -16,7 +16,7 @@ Part one stands alone. In a tradition or a cross-church movement, part one is th
 A later part goes deeper into something part one named. It is never a new story, and never the next stretch of years. Each later part can be started by itself.
 
 - Each part has a title from the subject's own story: a place, a time or an act.
-- A later part opens with one sentence that says the center again, with who, where and when.
+- A later part opens as part one does, on one moment, image or line from the record, and gives who, where and when through it by its third sentence. It never opens by saying the center or the brief's premise again.
 - No sentence only promises what comes next.
 
 ## Sentences

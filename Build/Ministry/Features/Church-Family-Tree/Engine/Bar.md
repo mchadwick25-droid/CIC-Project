@@ -1,6 +1,6 @@
 # The bar
 
-The one list of what blocks. Each finding cites its number. A rule not on the list is not a finding. Only Mark changes it, by named change order.
+The one list of what blocks. A rule not on the list is not a finding. Only Mark changes it, by named change order.
 
 ## Rigor
 
@@ -18,16 +18,16 @@ The one list of what blocks. Each finding cites its number. A rule not on the li
 
 10. **The test.** A line of the test the listener cannot fill after one hearing; a retelling that does not match the plan's center; or, in a tradition told in parts, a part one that gives an episode and not the whole picture.
 11. **Center.** The center not told plainly within the first minute of part one: about 150 words, 130 for a council.
-12. **Opening.** An opening that is not one moment, image or line from the record in about three sentences, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
+12. **Opening.** A part's opening that is not one moment, image or line from the record in about three sentences, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
 13. **Once, in order.** An event told twice, a jump back after the center, or the ending told and then back.
 14. **A story.** A summary of facts, offices or books in place of people acting; a report about the record; or quotations linked by commentary.
-15. **Explain it.** A thing named, or an act of conflict or punishment, with no plain word on what it was or why it happened where the old sources give it; "his ideas" or "his reforms" alone; or a reason added where they give only the act. A why the old sources never give is not a finding.
+15. **Explain it.** A thing named, or an act of conflict or punishment, with no plain word on what it was or why it happened where the old sources give it; "his ideas" or "his reforms" alone; or a reason added where they give only the act.
 16. **Its own voice.** A vivid, specific line of the record flattened into phrasing that could be about anyone.
-17. **A tell.** A moral or summing-up close; a sentence that only says what is missing, where `standard/craft.md` does not allow it; a "not X but Y" turn; a dash for drama; a question asked only to answer it; a stock word; the narrator's drama; a stock how-we-know sentence; a heroic, wise-sounding or old-sounding line; a line that sounds machine-made.
+17. **A tell.** A moral, summing-up or callback line; a pattern of three the record does not set; a word or sentence that adds nothing or repeats the one before; a phrase used again; a sentence that only says what is missing; a "not X but Y" turn; a dash for drama; a question asked only to answer it; a stock word; the narrator's drama; a stock how-we-know sentence; a heroic, wise-sounding or old-sounding line; a line that sounds machine-made. Each is a tell where `standard/craft.md` does not allow it.
 18. **Names.** A person named who neither acts in the brief nor links to another page on the tree, other than as `standard/craft.md` allows; a name not spelled as the census spells it; or two people a listener would hear as one.
 19. **Ending.** An ending not on the subject, or on a later writer where that is not the story's point.
 20. **The thread.** A sentence a listener cannot follow on one hearing, so that they lose where the brief is going; or a brief they would not stay with to the end.
-21. **Plain words.** A word on the research file's Words to explain used without its plain sense the first time; two glosses stacked in one sentence; older English left unrendered; "the Jews" in our own English; a work first spoken of without its own title, or given a later title in place of it; a reading level past grade 10 or under reading ease 60, names left out.
+21. **Plain words.** A word on the research file's Words to explain used without its plain sense the first time; two glosses stacked in one sentence; older English left unrendered; "the Jews" in our own English; a work first spoken of without its own title; a reading level past the hard limits of `standard/accessibility.md`.
 22. **False belief.** Any other sentence after which a listener would believe something false.
 
 ## The floor

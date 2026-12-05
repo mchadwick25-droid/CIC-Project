@@ -7730,3 +7730,22 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Cost per brief (estimates).** The outside review adds about 150,000 to 250,000 when the recheck passes. When the recheck leaves findings open, it costs about the same as the close did. Quotes from the original add about 10,000 to 30,000 in research.
 
 **Not done.** The judged set (README step 3) was not run. Mark: "i am not concerned about what has been judged in the past". Whether to waive it for good is a separate ruling.
+
+## Brief engine change order: AI tells caught and blocked (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Mark listened to four finished briefs (the Scattered Households, Alexandrian Christianity, Montanism, Polycarp of Smyrna) and heard AI tells: "they seem to still have ai tells, (patterns of three), extra words etc." A count found about one sentence in four with an "X, Y and Z" run. Mark: "just do a quick scan of an ai sceptic scholor". An Opus reader in that seat flagged 25 sentences across the four briefs. The three habits it heard most were template openings for later parts that restate the premise, summing-up or callback lines, and patterns of three used for rhythm. There were two root causes. Bar 17 named none of these, and no check that blocks owned bar 17: only the seats listened for it, as notes. And `standard/telling.md` told each later part to open by saying the center again, which produced the template openings. Mark chose option 1 ("yes option 1,"): fix the engine, then mend the four. On the drafted change he approved all three choices as recommended ("yes, approve all three as recommended"): later parts open on a moment from the record (A); the four are mended by a fresh Opus hand; the judged set is waived again.
+
+**What changed.**
+- `Engine/Bar.md` (named change order). Line 17 now names a moral, summing-up or callback line; a pattern of three the record does not set; a word or sentence that adds nothing or repeats the one before; and a phrase used again. Each is a tell where `standard/craft.md` does not allow it. Line 12 covers every part's opening. Four phrases that other pages already hold were trimmed to stay within the limit.
+- `Engine/standard/craft.md`: defines each new tell, with its exceptions (lists the source sets, words inside a quote, a later part bringing a person back in).
+- `Engine/standard/telling.md`: a later part opens as part one does, on one moment, image or line from the record, and gives who, where and when through it by its third sentence. It never opens by saying the center or the premise again.
+- `Engine/checks/check_brief.py`: free `look` lines for each likely tell: patterns of three, filler words, summing-up openers, short lines with no one in them, each later part's opening and closing sentence, and phrases used again. Quotes are never scanned. On the skeptic's 25 sentences it finds 20; the five it misses are abstract lines the claims check must find itself.
+- `Engine/steps/claims-check.md`: question 7 rules on each tell line and finds any other. A tell is a blocking bar 17 finding, and a list its rows give is none. The center no longer shields a tell.
+- `Engine/steps/source-check.md` (On a recheck) and `Engine/steps/write.md`: a mended sentence is tested against bar 17, and the author weighs each tell line before handing over.
+- `Engine/checks/test_checks.py`: three new tests.
+
+**Cost per brief (estimate).** About 20,000 to 40,000 tokens more.
+
+**Not done.** The judged set (README step 3) was waived again, by Mark's approval above.
