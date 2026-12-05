@@ -1,12 +1,18 @@
 {
   "kind": "person",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 234673,
     "plan": 130247,
     "plan-seats": 127271,
-    "plan-check": 145486
+    "plan-check": 145486,
+    "plan-second-reading": 133757
   }
 }
