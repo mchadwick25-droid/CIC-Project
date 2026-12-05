@@ -7556,3 +7556,30 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 - `Engine/steps/coordinator.md`, `Engine/steps/write.md`, `Engine/steps/fixes.md`: the same rule in words.
 
 **Why.** A list one or two seats hear, at sentences they name, is a fault in those sentences. A list half the seats hear is a fault in the plan.
+
+## Brief engine change order: the lean order, with a token ceiling (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The two trial briefs spent 4.7 and 5.1 million tokens. On Polycarp, 60% went on testing the plan and gave the brief little: the seats heard a clean short telling almost every round, and the plan's source checks never settled. The research, the writing and the one full check of the brief cost about 1.7 million and gave nearly everything Mark preferred in his blind reading. An outside review then caught three faults the full check had missed: two were one witness's claim told as fact, and one was added in an unchecked mend.
+
+**Ruling.** Mark chose each of these, one at a time, then said "converged, auto mode".
+1. A plan is tested by two seats and the script, with no source check.
+2. No second reading. The author may dispute a finding, and the recheck rules on it.
+3. A brief has one full check, by two different checkers and six seats; one mend; one narrow recheck of what changed; then a short list to Mark.
+4. A ceiling the tally enforces: 2,000,000 tokens a brief, 2,500,000 for a tradition.
+
+**What changed.**
+- `Engine/steps/coordinator.md`: the new order, the four words (PASS, PLAN, MEND, MARK) and the ceiling.
+- `Engine/steps/claims-check.md` (new): the second checker. It opens no source and asks in whose voice each sentence is told, and what each date or order rests on.
+- `Engine/steps/recheck.md` (new): the one recheck of the mend. Only a seat whose answer blocked hears the brief again.
+- `Engine/steps/source-check.md`: On a plan is gone; On a mend is On a recheck.
+- `Engine/steps/plan.md`, `Engine/steps/write.md`, `Engine/steps/seats.md`, `Engine/steps/batch.md`: brought into line.
+- `Engine/checks/tally.py`, `Engine/checks/test_checks.py`, `Engine/checks/build_page.py`: `plan`, `brief` and `recheck` each count once (a plan twice); `Claims-Check.md` is required; three seats hearing a list goes to Mark; every step prints tokens spent beside the ceiling and none runs past it.
+- `Engine/steps/fixes.md` and `Engine/steps/second-reading.md` moved to `Archive/Church-Family-Tree-Brief-Engine-rounds-2026-12-05/`.
+
+**Replaces.** The entries of this date on three full rounds and a check of the fixes, on the second reading, and on the plan's source check.
+
+**Set by the thread, for Mark to change if he wishes.** The two plan seats are the seeker and the skeptic. A plan that fails is written again and tested once more before it goes to Mark. Kinds other than a tradition take the 2,000,000 ceiling.
+
+**Not yet tested.** The estimate of about 1.7 million tokens a brief. The first brief run in this order tests it.

@@ -63,7 +63,8 @@
     "seat-seeker": 28000,
     "seat-scholar": 28000,
     "seat-reassessing": 28000,
-    "seat-skeptic": 28000
+    "seat-skeptic": 28000,
+    "source-check": 220000
   },
   "ordered": {
     "plan": 2

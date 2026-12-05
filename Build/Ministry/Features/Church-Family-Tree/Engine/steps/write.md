@@ -15,12 +15,12 @@
 
 ## Mend
 
-You mend after a check that does not pass.
+You mend once, after the full check.
 
 1. Take every finding. Each cites a bar number.
 2. Change the fewest words that settle it, keeping the sentence's source and its craft (`Foundation.md`).
-3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason. The next source checker rules on it.
+3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason and the lines. The recheck rules on it.
 4. List every sentence you changed or added under Changed in the mend, with its rows.
 5. Run the script again.
 
-A list heard by one or two seats is mended at the sentences they name. Heard by three or more, with bar 26, it goes back to the plan step.
+A list heard by one or two seats is mended at the sentences they name.

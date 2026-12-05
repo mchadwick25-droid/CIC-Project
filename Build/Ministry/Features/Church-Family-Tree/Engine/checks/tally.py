@@ -1,18 +1,18 @@
 """Count the reports on one brief and keep its record (steps/coordinator.md).
 
     python checks/tally.py <brief folder> start <kind>
-    python checks/tally.py <brief folder> plan | brief
-    python checks/tally.py <brief folder> recheck <plan|brief>
+    python checks/tally.py <brief folder> plan | brief | recheck
     python checks/tally.py <brief folder> usage <hand> <tokens>
-    python checks/tally.py <brief folder> ruling <plan|brief>
+    python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
     python checks/tally.py --lessons <work folder>
 
-`plan` and `brief` each record one full round in `Record.json` and print PASS,
-MEND, PLAN, FIXES or MARK with the counts behind it. The plan and the brief have
-three full rounds each. `recheck` records the one check of the fixes that follows
-the third and prints PASS or MARK. `ruling` records one more round Mark has ordered.
+`plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
+full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
+of the mend and prints PASS or MARK. Each prints the tokens spent beside the brief's
+ceiling, and none runs once the ceiling is reached. `ruling` records one more plan
+test or recheck Mark has ordered.
 `--judged` sets each check's answers beside Mark's verdicts (steps/judged-set.md).
 """
 from __future__ import annotations
@@ -26,7 +26,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_brief  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
-ROUNDS = 3
+PLAN_SEATS = ("seeker", "skeptic")
+LIMIT = {"plan": 2, "brief": 1, "recheck": 1}
+CEILING = {"tradition": 2_500_000}
+CEILING_OTHER = 2_000_000
+SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
 TELLING = 110
 PLAN_WORDS = 1200
@@ -63,7 +67,7 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
     """Return (one line for each blocking answer or shared point, the bar numbers cited).
 
     One seat blocks on a list, on talking down, or on a retelling that does not match.
-    A list heard by fewer than SEVERAL seats is mended in the brief; by SEVERAL, it goes back to the plan.
+    A list heard by fewer than SEVERAL seats is mended in the brief; by SEVERAL, it goes to Mark.
     The writers' story, a broken witness and an episode for part one block when SEVERAL seats give them.
     The rows a seat lists are notes for the author and do not block.
     """
@@ -99,53 +103,56 @@ def source_faults(path: Path) -> tuple[list[str], set[int]]:
     return lines, bars(head.get("bars", "")) if lines else set()
 
 
-RECHECK = {"plan": "Plan-Recheck.md", "brief": "Recheck.md"}
-SECOND = {
-    "Plan-Check.md": "Plan-Second-Reading.md",
-    "Source-Check.md": "Second-Reading.md",
-    "Plan-Recheck.md": "Plan-Recheck-Second-Reading.md",
-    "Recheck.md": "Recheck-Second-Reading.md",
-}
+def report_faults(folder: Path, names: tuple[str, ...]) -> tuple[list[str], set[int]]:
+    lines: list[str] = []
+    cited: set[int] = set()
+    for name in names:
+        if not (folder / name).exists():
+            raise SystemExit(f"{name} is not written (steps/coordinator.md, The order)")
+        found, bars_cited = source_faults(folder / name)
+        lines += found
+        cited |= bars_cited
+    return lines, cited
 
 
-def standing_faults(folder: Path, report: str) -> tuple[list[str], set[int]]:
-    """A source finding counts only once the second reading has failed to overturn it (steps/second-reading.md)."""
-    if not source_faults(folder / report)[0]:
-        return [], set()
-    second = folder / SECOND[report]
-    if not second.exists():
-        raise SystemExit(f"{report} has findings and {second.name} is not written: run steps/second-reading.md")
-    return source_faults(second)
-
-
-def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]]:
-    """Return (PASS, MEND, PLAN or MARK, the lines behind it). `fixes` judges the check of the fixes."""
-    report = RECHECK[stage] if fixes else "Plan-Check.md" if stage == "plan" else "Source-Check.md"
-    lines, cited = standing_faults(folder, report)
+def needed(folder: Path, stage: str, seats: tuple[str, ...]) -> dict[str, Path]:
     reports = seat_reports(folder, stage)
-    missing = [seat for seat in SEATS if seat not in reports]
+    missing = [seat for seat in seats if seat not in reports]
     if missing:
         raise SystemExit(f"no {stage} report from: {', '.join(missing)}")
-    seat_lines, seat_bars = seat_faults(reports)
-    lines += seat_lines
-    cited |= seat_bars
+    return {seat: reports[seat] for seat in seats}
+
+
+def objectors(folder: Path) -> tuple[str, ...]:
+    """The seats whose own answer blocked the brief: they hear the mend (steps/recheck.md)."""
+    reports = seat_reports(folder, "brief")
+    return tuple(seat for seat in SEATS if seat in reports and seat_faults({seat: reports[seat]})[0])
+
+
+def script_faults(folder: Path) -> tuple[list[str], list[str]]:
+    broken, counted = check_brief.run(folder)
+    alarms = [line for line in counted if line.startswith("ALARM")]
+    return (["check_brief.py: a hard limit is broken (bar 21)"] if broken else []), alarms
+
+
+def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
+    """Return (PASS, PLAN, MEND or MARK, the lines behind it) for a plan test, the full check or the recheck."""
     if stage == "plan":
-        lines += telling_faults(folder)
-    alarms: list[str] = []
+        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder)
+        return ("PLAN" if lines else "PASS"), lines
     if stage == "brief":
-        broken, counted = check_brief.run(folder)
-        alarms = [line for line in counted if line.startswith("ALARM")]
-        if broken:
-            lines.append("check_brief.py: a hard limit is broken (bar 21)")
-            cited.add(21)
-    if not lines:
-        return "PASS", alarms
-    if fixes:
-        return "MARK", lines + alarms
-    lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
-    if stage == "plan" or 26 in cited or lists >= SEVERAL:
-        return "PLAN", lines + alarms
-    return "MEND", lines + alarms
+        lines, _ = report_faults(folder, SOURCE_REPORTS)
+        seat_lines, seat_bars = seat_faults(needed(folder, "brief", SEATS))
+        broken, alarms = script_faults(folder)
+        lines += seat_lines + broken
+        lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
+        if not lines:
+            return "PASS", alarms
+        return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
+    lines, _ = report_faults(folder, ("Recheck.md",))
+    broken, alarms = script_faults(folder)
+    lines += seat_faults(needed(folder, "recheck", objectors(folder)))[0] + broken
+    return ("MARK" if lines else "PASS"), lines + alarms
 
 
 def words_in(text: str) -> int:
@@ -176,25 +183,31 @@ def write_record(folder: Path, record: dict) -> None:
     (folder / "Record.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
 
-def round_of(folder: Path, side: str, fixes: bool = False) -> int:
-    """Each side has ROUNDS full rounds, then one check of the fixes (steps/coordinator.md, Rounds)."""
+def spent(record: dict) -> tuple[int, int]:
+    return sum(record["usage"].values()), CEILING.get(record["kind"], CEILING_OTHER)
+
+
+def round_of(folder: Path, stage: str) -> int:
+    """A plan is tested, and tested once more if written again; a brief has one full check and one recheck."""
     record = read_record(folder)
-    ordered = record.get("ordered", {}).get(side, 0)
-    stage = f"{side} recheck" if fixes else side
-    used = sum(1 for r in record["rounds"] if r["stage"] == stage)
-    limit = (1 if fixes else ROUNDS) + ordered
-    if used >= limit:
-        print(f"MARK: the {side}'s {'check of the fixes is' if fixes else f'{limit} rounds are'} used. No further round is tried.")
+    used, ceiling = spent(record)
+    print(f"spent {used:,} of {ceiling:,} tokens")
+    if used >= ceiling:
+        print("MARK: the ceiling is reached. No further step is run.")
         return 1
-    word, lines = judge(folder, side, fixes)
-    if not fixes and word != "PASS" and used + 1 >= limit:
-        lines.append(f"round {limit} of {limit} for the {side} is used")
-        word = "MARK" if word == "PLAN" and side == "brief" else "FIXES"
+    limit = LIMIT[stage] + record.get("ordered", {}).get(stage, 0)
+    done = sum(1 for r in record["rounds"] if r["stage"] == stage)
+    if done >= limit:
+        print(f"MARK: the {stage} has had its {limit}. No further one is tried.")
+        return 1
+    word, lines = judge(folder, stage)
+    if word == "PLAN" and done + 1 >= limit:
+        word = "MARK"
     record["rounds"].append({"stage": stage, "result": word})
-    if side == "brief":
+    if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
     write_record(folder, record)
-    print(f"{word}: {'the check of the fixes' if fixes else f'round {used + 1} of {limit}'} for the {side}")
+    print(f"{word}: {stage} {done + 1} of {limit}")
     print("\n".join(lines))
     return 0 if word == "PASS" else 1
 
@@ -206,7 +219,7 @@ def judged(root: Path) -> int:
         verdict = header(folder / "Verdict.md")
         base: list[str] = []
         if (folder / "Source-Check.md").exists():
-            base += standing_faults(folder, "Source-Check.md")[0]
+            base += source_faults(folder / "Source-Check.md")[0]
         if check_brief.run(folder)[0]:
             base.append("check_brief.py: a hard limit is broken")
         for sitting in sorted(p.name for p in folder.iterdir() if p.is_dir() and p.name.startswith("seats")):
@@ -238,7 +251,7 @@ def lessons(work: Path) -> int:
     cited: dict[int, set[str]] = {}
     for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
         found: set[int] = set()
-        for name in ("Plan-Check.md", "Source-Check.md", "Plan-Recheck.md", "Recheck.md"):
+        for name in (*SOURCE_REPORTS, "Recheck.md"):
             if (folder / name).exists():
                 found |= source_faults(folder / name)[1]
         for stage in ("plan", "brief"):
@@ -265,14 +278,14 @@ def main(argv: list[str]) -> int:
         folder.mkdir(parents=True, exist_ok=True)
         write_record(folder, {"kind": rest[0], "parts": None, "rounds": [], "outcome": "", "usage": {}})
         return 0
-    if command in ("plan", "brief") and not rest:
+    if command in LIMIT and not rest:
         return round_of(folder, command)
-    if command == "recheck" and rest in (["plan"], ["brief"]):
-        return round_of(folder, rest[0], fixes=True)
     record = read_record(folder)
     if command == "usage" and len(rest) == 2:
         record["usage"][rest[0]] = record["usage"].get(rest[0], 0) + int(rest[1])
-    elif command == "ruling" and rest in (["plan"], ["brief"]):
+        used, ceiling = spent(record)
+        print(f"spent {used:,} of {ceiling:,} tokens" + (": the ceiling is reached" if used >= ceiling else ""))
+    elif command == "ruling" and rest in (["plan"], ["recheck"]):
         record.setdefault("ordered", {})[rest[0]] = record.get("ordered", {}).get(rest[0], 0) + 1
     elif command == "outcome" and rest and rest[0] in OUTCOMES:
         record["outcome"] = rest[0]

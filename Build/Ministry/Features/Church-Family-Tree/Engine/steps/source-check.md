@@ -13,16 +13,6 @@ findings: <n>
 bars: <each bar number cited, with commas>
 ```
 
-## On a plan
-
-Read `Plan.md`. Write `Plan-Check.md`. Test the center, the weights, the short telling and what is out, and nothing else: rows are tested on the brief.
-
-- Is each sentence of the short telling held by its rows (bar 1 to 9)?
-- Is each claim the size of its sources (bar 25)?
-- Do the center and the weights match what the research counts in their own record (bar 27)?
-- Is either side of the record left out (bar 28)?
-- Does each piece that is out have its one home (bar 29)?
-
 ## On a brief
 
 Read the brief and `Evidence.md`. Write `Source-Check.md`.
@@ -32,13 +22,12 @@ Read the brief and `Evidence.md`. Write `Source-Check.md`.
 3. Test the brief as a whole against bar 27, 28 and 29.
 4. Where you find a writer's error that the research left room for, add the wording to its Do not say list.
 5. Run `python checks/check_brief.py work/<slug>`. For each sentence past 25 words it lists, say whether it carries a chain of events or should be recast, and for each long paragraph, whether it holds one idea. One to recast is a bar 20 finding.
-6. Rule on each finding `Evidence.md` lists under Disputed, as On a mend says.
 
-## On a mend
+## On a recheck
 
-For the check of the fixes (`steps/fixes.md`). Read the sentences listed as changed or added, with the sentence on either side of each.
+For `steps/recheck.md`. Read each sentence listed as changed or added, with the sentence on either side.
 
-1. Test each with the tests above.
+1. Test each with the tests above, and against bar 6 and bar 4 as `steps/claims-check.md` reads them.
 2. Rule on each finding listed under Disputed: it stands or falls, with one line of reason. One that stands unmended is open.
 
 `findings` in this report counts what is still open.

@@ -25,6 +25,7 @@ def brief_folder(tmp_path, seats=None, source=CLEAN_SOURCE):
     assert tally.main(["tally", str(folder), "start", "tradition"]) == 0
     (folder / "a-church.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
     (folder / "Source-Check.md").write_text(source, encoding="utf-8")
+    (folder / "Claims-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
     (folder / "seats").mkdir()
     for seat in SEATS:
         text = (seats or {}).get(seat, CLEAN_SEAT).format(seat=seat)
@@ -117,9 +118,9 @@ def test_a_list_heard_by_one_seat_is_mended(tmp_path):
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
-def test_a_list_heard_by_three_seats_goes_back_to_the_plan(tmp_path):
+def test_a_list_heard_by_three_seats_goes_to_mark(tmp_path):
     tally, folder = brief_folder(tmp_path, {"seeker": LIST_SEAT, "pastor": LIST_SEAT, "skeptic": LIST_SEAT})
-    assert tally.judge(folder, "brief")[0] == "PLAN"
+    assert tally.judge(folder, "brief")[0] == "MARK"
 
 
 ROW = "\n| Bar | Sentence | What you heard |\n|---|---|---|\n| 21 | He kept the Pascha. | No word on what it was. |\n"
@@ -131,12 +132,12 @@ def test_the_rows_a_seat_lists_do_not_block(tmp_path):
     assert tally.judge(folder, "brief")[0] == "PASS"
 
 
-def test_three_seats_that_hear_the_writers_story_send_it_to_the_plan(tmp_path):
+def test_three_seats_that_hear_the_writers_story_send_it_to_mark(tmp_path):
     writers = CLEAN_SEAT.replace("whose: people", "whose: writers")
     tally, folder = brief_folder(tmp_path, {"teacher": writers, "seeker": writers})
     assert tally.judge(folder, "brief")[0] == "PASS"
     (folder / "seats" / "brief-pastor.md").write_text(writers.format(seat="pastor"), encoding="utf-8")
-    assert tally.judge(folder, "brief")[0] == "PLAN"
+    assert tally.judge(folder, "brief")[0] == "MARK"
 
 
 def test_a_part_one_that_three_seats_hear_as_an_episode_blocks(tmp_path):
@@ -160,26 +161,26 @@ def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys)
 FOUND_SOURCE = CLEAN_SOURCE.replace("not_held: 0\nfindings: 0\nbars:", "not_held: 1\nfindings: 1\nbars: 1")
 
 
-def test_a_source_finding_waits_for_the_second_reading(tmp_path):
+def test_a_source_finding_sends_the_brief_to_a_mend(tmp_path):
     tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
-    try:
-        tally.judge(folder, "brief")
-    except SystemExit as stop:
-        assert "Second-Reading.md" in str(stop)
-    else:
-        raise AssertionError("a source finding was counted with no second reading")
-
-
-def test_a_source_finding_that_stands_blocks(tmp_path):
-    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
-    (folder / "Second-Reading.md").write_text(FOUND_SOURCE, encoding="utf-8")
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
-def test_a_source_finding_that_falls_does_not_block(tmp_path):
-    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
-    (folder / "Second-Reading.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    assert tally.judge(folder, "brief")[0] == "PASS"
+def test_a_claims_finding_sends_the_brief_to_a_mend(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Claims-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+def test_a_brief_with_no_claims_check_is_not_counted(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Claims-Check.md").unlink()
+    try:
+        tally.judge(folder, "brief")
+    except SystemExit as stop:
+        assert "Claims-Check.md" in str(stop)
+    else:
+        raise AssertionError("a brief with one checker was counted")
 
 
 def test_a_missing_seat_stops_the_count(tmp_path):
@@ -193,35 +194,54 @@ def test_a_missing_seat_stops_the_count(tmp_path):
         raise AssertionError("a brief with five seats was counted")
 
 
-def test_the_third_round_asks_for_fixes_and_a_fourth_is_refused(tmp_path):
-    tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
-    for _ in range(3):
-        assert tally.main(["tally", str(folder), "brief"]) == 1
-    record = json.loads((folder / "Record.json").read_text())
-    assert [r["result"] for r in record["rounds"]] == ["MEND", "MEND", "FIXES"]
+TALKS_DOWN = CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")
+
+
+def test_a_brief_has_one_full_check(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"pastor": TALKS_DOWN})
     assert tally.main(["tally", str(folder), "brief"]) == 1
-    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 3
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    assert json.loads((folder / "Record.json").read_text())["rounds"] == [{"stage": "brief", "result": "MEND"}]
 
 
-def test_the_check_of_the_fixes_passes_or_goes_to_mark_and_runs_once(tmp_path):
-    tally, folder = brief_folder(tmp_path)
-    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
-    (folder / "Recheck-Second-Reading.md").write_text(FOUND_SOURCE, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 1
-    record = json.loads((folder / "Record.json").read_text())
-    assert record["rounds"] == [{"stage": "brief recheck", "result": "MARK"}]
+def test_the_recheck_hears_the_seats_that_objected_and_runs_once(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"pastor": TALKS_DOWN})
+    tally.main(["tally", str(folder), "brief"])
     (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 1
-    assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
-    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 0
+    try:
+        tally.judge(folder, "recheck")
+    except SystemExit as stop:
+        assert "pastor" in str(stop)
+    else:
+        raise AssertionError("a recheck was counted without the seat that objected")
+    (folder / "seats" / "recheck-pastor.md").write_text(TALKS_DOWN.format(seat="pastor"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck"]) == 1
+    assert json.loads((folder / "Record.json").read_text())["rounds"][-1] == {"stage": "recheck", "result": "MARK"}
+    (folder / "seats" / "recheck-pastor.md").write_text(CLEAN_SEAT.format(seat="pastor"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck"]) == 1
+    assert tally.main(["tally", str(folder), "ruling", "recheck"]) == 0
+    assert tally.main(["tally", str(folder), "recheck"]) == 0
 
 
-def test_the_plans_rounds_do_not_use_the_briefs(tmp_path):
+def test_a_finding_still_open_at_the_recheck_goes_to_mark(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    tally.main(["tally", str(folder), "brief"])
+    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.judge(folder, "recheck")[0] == "MARK"
+
+
+def test_the_ceiling_stops_the_run(tmp_path, capsys):
     tally, folder = brief_folder(tmp_path)
-    record = json.loads((folder / "Record.json").read_text())
-    record["rounds"] = [{"stage": "plan", "result": "PLAN"}, {"stage": "plan", "result": "PASS"}]
-    (folder / "Record.json").write_text(json.dumps(record), encoding="utf-8")
-    assert tally.main(["tally", str(folder), "brief"]) == 0
+    assert tally.main(["tally", str(folder), "usage", "research", "2500000"]) == 0
+    assert "the ceiling is reached" in capsys.readouterr().out
+    assert tally.main(["tally", str(folder), "brief"]) == 1
+    assert json.loads((folder / "Record.json").read_text())["rounds"] == []
+
+
+def test_a_person_has_a_lower_ceiling_than_a_tradition(tmp_path):
+    tally = load("tally")
+    assert tally.spent({"kind": "person", "usage": {"a": 5}}) == (5, 2_000_000)
+    assert tally.spent({"kind": "tradition", "usage": {}}) == (0, 2_500_000)
 
 
 def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsys):
@@ -232,8 +252,7 @@ def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsy
         (folder / f"{slug}.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
         (folder / "Verdict.md").write_text(f"verdict: {verdict}\ntalks_down: {talks_down}\n\nMark: words.\n", encoding="utf-8")
         source = CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 1\nbars: 15") if verdict == "failed" else CLEAN_SOURCE
-        for name in ("Source-Check.md", "Second-Reading.md"):
-            (folder / name).write_text(source, encoding="utf-8")
+        (folder / "Source-Check.md").write_text(source, encoding="utf-8")
         for seat in SEATS:
             text = CLEAN_SEAT.replace("match: yes", "match:").format(seat=seat)
             (folder / "seats-sonnet" / f"brief-{seat}.md").write_text(text, encoding="utf-8")
@@ -265,36 +284,37 @@ def test_the_trend_page_counts_parts_by_kind(tmp_path):
     assert "<td>tradition</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>30</td>" in page.trend(tmp_path)
 
 
-def test_a_round_mark_orders_is_one_more(tmp_path):
-    tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
-    for _ in range(3):
-        tally.main(["tally", str(folder), "brief"])
-    assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
-    (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "brief"]) == 0
+def plan_folder(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    for seat in ("seeker", "skeptic"):
+        (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 100, encoding="utf-8")
+    return tally, folder
+
+
+def test_a_plan_is_heard_by_two_seats_and_tested_twice_at_most(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    assert tally.judge(folder, "plan")[0] == "PASS"
+    (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    assert tally.main(["tally", str(folder), "plan"]) == 1
+    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "MARK"]
+    assert tally.main(["tally", str(folder), "ruling", "plan"]) == 0
+    (folder / "seats" / "plan-skeptic.md").write_text(CLEAN_SEAT.format(seat="skeptic"), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "plan"]) == 0
 
 
 def test_a_part_told_too_long_fails_the_plan(tmp_path):
-    tally, folder = brief_folder(tmp_path)
-    (folder / "Plan-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    for seat in SEATS:
-        (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
-    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 100, encoding="utf-8")
-    assert tally.judge(folder, "plan")[0] == "PASS"
+    tally, folder = plan_folder(tmp_path)
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
 
 
 def test_a_plan_that_retells_its_rows_fails(tmp_path):
-    tally, folder = brief_folder(tmp_path)
-    (folder / "Plan-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    for seat in SEATS:
-        (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
-    (folder / "Short-Telling.txt").write_text("word " * 100, encoding="utf-8")
+    tally, folder = plan_folder(tmp_path)
     (folder / "Plan.md").write_text("word " * 1200, encoding="utf-8")
     assert tally.judge(folder, "plan")[0] == "PASS"
     (folder / "Plan.md").write_text("word " * 1201, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("Plan.md has 1201 words" in line for line in lines)
-

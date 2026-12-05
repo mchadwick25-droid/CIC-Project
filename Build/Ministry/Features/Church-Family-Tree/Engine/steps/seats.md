@@ -1,14 +1,14 @@
 # Step: the six seats
 
-**Run by** six fresh hands, one for each seat. **Reads** this page, `Foundation.md`, `Bar.md` and the one text it is given. **Makes** one short report.
+**Run by** fresh hands, one for each seat. **Reads** this page, `Foundation.md`, `Bar.md` and the one text it is given. **Makes** one short report.
 
 The seats are `scholar`, `pastor`, `teacher`, `reassessing`, `seeker` and `skeptic` (`Foundation.md`). The seeker hears English as a second language.
 
-Read the text once, at speaking pace, never going back. Answer with no grade or rewrite.
+Read the text once, at speaking pace, never going back. Give no grade or rewrite.
 
 ## On a plan
 
-Read `Short-Telling.txt`. Write `seats/plan-<seat>.md`, opening with:
+The seeker and the skeptic read `Short-Telling.txt`. Write `seats/plan-<seat>.md`, opening with:
 
 ```
 seat: <seat>
@@ -42,9 +42,9 @@ match: <yes|partly|no>
 5. **Did the narrator stay a witness?** See `Bar.md` line 24.
 6. **Only now open `Center.txt`.** Does your retelling match it?
 
-Then one row for each line you stumbled on, under the heading `| Bar | Sentence | What you heard |`. Listen for bar lines 11 to 13, 16, 17 and 19 to 21 (`Bar.md`). The rows are notes for the author. They do not block a brief; when a brief goes back, they go with it.
+Then one row for each line you stumbled on, under the heading `| Bar | Sentence | What you heard |`. Listen for bar lines 11 to 13, 16, 17 and 19 to 21 (`Bar.md`). The rows are notes for the author and do not block.
 
-A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These three block only when three seats or more give the same answer.
+A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These three block only when three seats or more give the same answer. After a mend, only a seat whose answer blocked hears it again.
 
 ## The batch, heard in a row
 

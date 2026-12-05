@@ -26,4 +26,4 @@ Then copy the center, alone, into `Center.txt`, and the short tellings into `Sho
 
 ## The plan test
 
-A fresh source checker tests the plan against the research (`steps/source-check.md`). The six seats hear the short telling (`steps/seats.md`). A plan that does not pass comes back with the findings, and each return uses a round. Write it again whole. After the third round, `steps/fixes.md`.
+Two seats hear the short telling (`steps/seats.md`), and the script counts the fit. A plan that does not pass comes back with what they heard. Write it again whole. It is tested once more, then goes to Mark.
