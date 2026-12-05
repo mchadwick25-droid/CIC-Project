@@ -51,7 +51,8 @@
     "tells-check": 100776,
     "tells-mend": 140332,
     "ai-skeptic": 24759,
-    "tells-recheck": 114628
+    "tells-recheck": 114628,
+    "final-mend": 126910
   },
   "ordered": {
     "recheck": 1
@@ -62,6 +63,7 @@
     "tells-check": 100776,
     "tells-mend": 140332,
     "ai-skeptic": 24759,
-    "tells-recheck": 114628
+    "tells-recheck": 114628,
+    "final-mend": 126910
   }
 }
