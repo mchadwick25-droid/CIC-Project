@@ -7762,3 +7762,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Added the same day, to the same change (Mark).** Asked whether the engine or the process needed fixing, the thread found the process gap was the larger one. The engine's checks and two outside reviews missed the tells; Mark caught them by ear after the recordings were made; the AI-skeptic reader found 25 for about 32,000 tokens across four briefs. Mark: "yes, add both to the tells PR".
 - `Engine/steps/ai-skeptic.md` (new): a fresh Opus reader in the AI-skeptic scholar's seat reads each brief once, after the recheck and before the outside review. Its rows go into the outside mend, and each is a finding only where it breaks bar 12 or 17. `Engine/steps/coordinator.md` (the order), `Engine/steps/outside-review.md` (the mend reads `AI-Skeptic.md`) and `Engine/steps/batch.md` (the folder list) follow it. About 8,000 tokens a brief.
 - `Engine/steps/release.md`, Recording: a recording is made only from the final text, after the outside review, the card check's fixes to the brief, and Mark's reading.
+
+## The four tradition and person briefs held to the rules they were made under (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Polycarp of Smyrna, Montanism, the Scattered Households and Alexandrian Christianity were made before the lock set. After their tells mends, `checks/check_record.py` flags lines that only the newer rules raise. Their research has no "Core of their own sources" table, and some quotes are rendered from the printed English where the original is held. Earlier the same day, Mark ruled that their dates keep the reign-year phrasing: "its ok, that doesnt effect the quality". Offered three choices for the core table and the quotes (keep the rules they were made under; render the quotes from the originals now; both), Mark chose 1.
+
+**Ruling.** These four briefs are held to the rules they were made under. The core-table and quote-rendering rules apply from the next brief on. Their `core` and `quote` lines are waived for these four alone.
