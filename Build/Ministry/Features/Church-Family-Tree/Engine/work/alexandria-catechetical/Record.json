@@ -49,7 +49,8 @@
     "card-check": 193617,
     "tells-check": 98806,
     "tells-mend": 146530,
-    "ai-skeptic": 25609
+    "ai-skeptic": 25609,
+    "tells-recheck": 134302
   },
   "reported": {
     "research": 255639,
@@ -76,7 +77,8 @@
     "card-check": 193617,
     "tells-check": 98806,
     "tells-mend": 146530,
-    "ai-skeptic": 25609
+    "ai-skeptic": 25609,
+    "tells-recheck": 134302
   },
   "ordered": {
     "recheck": 1
