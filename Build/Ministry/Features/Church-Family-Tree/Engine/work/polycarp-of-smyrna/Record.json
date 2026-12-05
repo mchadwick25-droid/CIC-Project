@@ -74,13 +74,15 @@
     "mend": 120000,
     "mend-3-sentences": 45000,
     "card": 342014,
-    "card-check": 197377
+    "card-check": 197377,
+    "tells-check": 97308
   },
   "ordered": {
     "plan": 2
   },
   "reported": {
     "card": 342014,
-    "card-check": 197377
+    "card-check": 197377,
+    "tells-check": 97308
   }
 }

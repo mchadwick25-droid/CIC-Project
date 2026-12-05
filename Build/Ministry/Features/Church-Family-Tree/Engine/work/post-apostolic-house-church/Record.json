@@ -47,13 +47,15 @@
     "author-mend3-review": 294865,
     "recheck3": 98771,
     "card": 405400,
-    "card-check": 227863
+    "card-check": 227863,
+    "tells-check": 100776
   },
   "ordered": {
     "recheck": 1
   },
   "reported": {
     "card": 405400,
-    "card-check": 227863
+    "card-check": 227863,
+    "tells-check": 100776
   }
 }
