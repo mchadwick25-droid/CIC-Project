@@ -1,0 +1,12 @@
+source_file: eliot-john_indian-grammar-begun_1666.txt
+assignments:
+- row_id: eliot-john_indian-grammar-begun_1666--indian-grammar
+  work: Eliot, The Indian Grammar Begun (1666)
+  author: eliot-john
+  locus: the whole book
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: Eliot's grammar of 1666, after the entry's window (to c. 1660), about the mission he began in
+    1646. Context. Held ahead of S-64.

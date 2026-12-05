@@ -27,7 +27,7 @@ A built world's records (`cic-website/data/worlds/<id>.json`, with its forces, g
 
 At least about two minutes, unless the record is too thin to carry it. Length is a pressure, not a cap. Aim at about three minutes (about 450 words) and take what the story needs; about four and a half (675) is where the content has called for it. Never cut to reach a number.
 
-Where the story cannot be told in about four and a half minutes without cutting a link in its line of thought, the heart goes to Mark before writing (Kit, Part 3, step 1), and he may rule it told in parts: two or three parts, each about 2:00 to 2:30 (300 to 375 words), up to about 8:00 (1,200 words) in all. Its outline may run to about 1,800 words. A story is told in parts only on that ruling.
+Where the story cannot be told in about four and a half minutes without cutting a link in its line of thought, the heart goes to Mark before writing (Kit, Part 3, step 1), and he may rule it told in parts: two or three parts, each about 2:00 to 3:30 (300 to 525 words), three parts up to about 10:30 (1,575 words) in all. A part takes what its sources tell and no more: where the record gives a part two minutes, it is two minutes. Its outline may run to about 2,400 words. A story is told in parts only on that ruling.
 
 ## A story told in parts
 
@@ -41,8 +41,12 @@ One story, in the order of the line of thought. Each part is its own recording, 
 - **A later part opens with one sentence that says the essence again,** with who, where and when, and then goes on. Apart from that sentence, an event is told in one part only.
 - **Each part has a title from the tradition's own story:** a place, a time or an act, never the name of a field of the heart. It is shown and said before the part, and is not in the part's text.
 - **The outline plans each part:** its title, opening, beats and ending. Each part past the first says, in one line, what the listener would lose without it. The plan is made in parts from the start; a story is never written long and then divided.
-- **The files.** The writer writes each part as `{SLUG}.part1.txt`, `{SLUG}.part2.txt` and so on. `{SLUG}.brief.txt` is those parts in order, made from them again after any change, so every tool and later hand reads the whole story. The readability and craft tools are run on each part and on the whole.
+- **The tradition's story is always told.** No link in its line of thought is cut for length: what they believed, how they lived it, what that life met and endured, and what came of them.
+- **When the parts are full, people and happenings move first.** A person's own story goes to their person brief, and a happening that stands alone goes to a story brief. The tradition keeps one clause that names them. The outline lists each under Leave out with the brief that tells it; where that brief does not exist yet, it is named there as a brief to be written, and a new entry on the tree goes to Mark as a census change (Kit, Part 3).
+- **If a link is still out after that,** the outline goes to Mark with the heart, and he rules a further part or names what moves to the card.
+- **The files.** The writer writes each part as `{SLUG}.part1.txt`, `{SLUG}.part2.txt` and so on. `{SLUG}.brief.txt` is those parts in order, made from them again after any change, so every tool and later hand reads the whole story. The part titles go in `{SLUG}.titles.txt`, one a line, in order. The readability and craft tools are run on each part and on the whole.
 - **Every review judges each part as heard once by itself,** and then the whole. The bar holds for each part; bar 11 is judged on part one.
+- **At the brief review each part is also heard by itself.** `checks/build_set.py` gives the readers the parts in order, each under its title, and writes one packet for each part alone (`packets/P01.md` and on). A fresh listener (`checks/listener.md`) hears each of those packets and nothing else, and writes its read to `listener/parts/` in the grade folder, under the packet's name. The editor reads those reads with the others. Each fault in them that the bar upholds is a blocking finding of the review, listed in `Review.md`; the grade scores the read of the whole.
 
 ## Traps
 

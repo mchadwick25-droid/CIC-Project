@@ -1,0 +1,13 @@
+source_file: leo-xiii_great-encyclical-letters_benziger1903.txt
+assignments:
+- row_id: leo-xiii_great-encyclical-letters_benziger1903--great-encyclical-letters
+  work: Leo XIII, The Great Encyclical Letters (1903)
+  author: leo-xiii
+  locus: Testem benevolentiae (To Cardinal Gibbons, 22 January 1899), file lines 19439 to about 19980
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: provisional
+  note: Leo XIII's encyclicals in English, 1903, including Testem benevolentiae (1899) to the American
+    hierarchy through Cardinal Gibbons, and Longinqua oceani (1895). The English text is a translation.
+    OCR fair.

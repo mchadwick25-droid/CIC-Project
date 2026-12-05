@@ -71,6 +71,33 @@ works:
 
     '
   source_file: morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt
+- row_id: andrewes_ninety-six-sermons-v1_lact1841--andrewes-ninety-six-sermons-v1-1841
+  work: Andrewes, Ninety-six Sermons v1 (1841)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's Nativity and Repentance sermons in the Parker edition. It sits on the nearest
+    entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: andrewes_ninety-six-sermons-v1_lact1841.txt
+- row_id: andrewes_preces-privatae-grc-lat_pickering1848--andrewes-preces-privatae-gr-lat-1848
+  work: Andrewes, Preces Privatae Gr/Lat (1848)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Greek and Latin, third edition. It sits on the nearest
+    entry because S-108 is not on the tree. OCR poor in the Greek. Held for S-108.
+  source_file: andrewes_preces-privatae-grc-lat_pickering1848.txt
+- row_id: andrewes_preces-privatae_brightman1903--andrewes-preces-privatae-tr-brightman-1903
+  work: Andrewes, Preces Privatae, tr. Brightman (1903)
+  author: andrewes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's private prayers in Brightman's English translation. It sits on the nearest
+    entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: andrewes_preces-privatae_brightman1903.txt
 - row_id: austin-friars_kerkeraads-protocollen-1569-1571-nld_kuyper1870--kerkeraads-protocollen-der-hollandsche-gemeente-te-londen-1569-1571-2
   work: Kerkeraads-protocollen der Hollandsche Gemeente te Londen, 1569-1571
   author: austin-friars
@@ -118,6 +145,17 @@ works:
 
     '
   source_file: barlow-william_summe-and-substance-hampton-court-conference_1804.txt
+- row_id: bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908--an-act-for-the-translating-of-the-bible-and-the-divine
+  work: An Act for the Translating of the Bible and the Divine Service into the Welsh Tongue
+    (5 Eliz. c. 28, 1563)
+  author: bowen
+  locus: file lines 13798-13894
+  role: tradition
+  confidence: needs-ruling
+  note: The Act of Parliament of 1563 that ordered the Bible and the Prayer Book put into
+    Welsh, in Bowen's modern-spelling text (1908). Primary record, OCR good. Held for S-44,
+    the Welsh Bible story in VI.4.
+  source_file: bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908.txt
 - row_id: bradford-john_writings-v1_townsend1848--bradford-s-prison-letters-farewells-and-his-examinations-and-conferenc
   work: Bradford's prison letters, farewells, and his Examinations and conferences of 1555
   author: bradford-john
@@ -150,6 +188,25 @@ works:
 
     '
   source_file: bradford-john_writings-v1_townsend1848.txt
+- row_id: bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557--bucer-a-treatise-how-almose-ought-to-be-distributed-english
+  work: Bucer, A treatise how ... almose ought to be distributed (English, 1557)
+  author: bucer
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Bucer on the relief of the poor, from De regno Christi, in an English print of 1557.
+    OCR poor to fair. Held for S-67.
+  source_file: bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557.txt
+- row_id: bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s
+  work: Bucer, De regno Christi, on marriage and divorce, in Milton's English (The Judgement
+    of Martin Bucer, 1644)
+  author: bucer
+  locus: file lines 6087-8514
+  role: tradition
+  confidence: needs-ruling
+  note: Part of Bucer's De regno Christi, written in Cambridge for Edward VI (1550), in Milton's
+    English of 1644. Held for S-67 (Martin Bucer, a Who).
+  source_file: bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt
 - row_id: calvin_letters-vol2_bonnet1858--letters-to-somerset-edward-vi-and-cranmer-1548-1552
   work: 'Letters of John Calvin, Vol. II: the letters to the Protector Somerset (CCXXIX, CCLVII),
     to Edward VI (CCLXXIV) and to Archbishop Cranmer (CCXCVIII, CCCXIV), 1548-1552'
@@ -203,6 +260,15 @@ works:
 
     '
   source_file: challoner_memoirs-of-missionary-priests_pollen1924.txt
+- row_id: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582--chemnitz-a-discouerie-and-batterie-of-vnwritten-traditions
+  work: Chemnitz, A discouerie and batterie ... of vnwritten traditions (English, 1582)
+  author: chemnitz-martin
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Chemnitz's chapter on tradition in Elizabethan English (1582). Second witness, OCR
+    poor. Held for S-03.
+  source_file: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt
 - row_id: church-of-england_liturgical-services-elizabeth-1559_clay1847--occasional-forms-of-prayer-1560-1602
   work: Occasional Forms of Prayer and Thanksgiving issued in the reign of Elizabeth, 1560-1602
     (plague fasts, the Armada prayers of 1588, Accession Day and others)
@@ -367,6 +433,15 @@ works:
 
     '
   source_file: church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910.txt
+- row_id: church-of-ireland_articles-of-religion-1615_franckton1615--the-irish-articles-of-religion-1615
+  work: The Irish Articles of Religion (1615)
+  author: church-of-ireland
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Church of Ireland's confession of 1615, drawn up largely by Ussher, in the Dublin
+    print. Primary, OCR fair; Schaff's text is the clean witness. Held for S-14.
+  source_file: church-of-ireland_articles-of-religion-1615_franckton1615.txt
 - row_id: cranmer_miscellaneous-writings-and-letters_cox1846--letters-of-thomas-cranmer
   work: Letters of Thomas Cranmer, 1533-1556
   author: cranmer
@@ -402,6 +477,65 @@ works:
 
     '
   source_file: cranmer_miscellaneous-writings-and-letters_cox1846.txt
+- row_id: dodds_pilgrimage-of-grace-1536-1537-v1_1915--dodds-pilgrimage-of-grace-vol-1-1915
+  work: Dodds, Pilgrimage of Grace vol. 1 (1915)
+  author: dodds
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Volume one of Madeleine Hope Dodds and Ruth Dodds on the Pilgrimage of Grace, 1915,
+    a scholarly history. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt
+- row_id: dodds_pilgrimage-of-grace-1536-1537-v2_1915--dodds-pilgrimage-of-grace-vol-2-1915
+  work: Dodds, Pilgrimage of Grace vol. 2 (1915)
+  author: dodds
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Volume two of Madeleine Hope Dodds and Ruth Dodds on the Pilgrimage of Grace, 1915,
+    a scholarly history. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: dodds_pilgrimage-of-grace-1536-1537-v2_1915.txt
+- row_id: donne_devotions-upon-emergent-occasions_sparrow1923--donne-devotions-upon-emergent-occasions-1923
+  work: Donne, Devotions upon Emergent Occasions (1923)
+  author: donne
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Donne's Devotions in the Sparrow edition. It sits on the nearest entry because S-108
+    is not on the tree. OCR good. Held for S-108.
+  source_file: donne_devotions-upon-emergent-occasions_sparrow1923.txt
+- row_id: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890--english-historical-review-vol-5-with-aske-s-narrative-and-examination-1890
+  work: English Historical Review vol. 5, with Aske's narrative and examination (1890)
+  author: english-historical-review
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A whole volume of the English Historical Review for 1890. It holds Robert Aske's narrative
+    of the Pilgrimage of Grace and his examination, edited by Mary Bateson (see the content
+    note in the header for host lines). It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    as context because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt
+- row_id: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548--erasmus-paraphrase-upon-the-new-testament-english-first-tome
+  work: Erasmus, Paraphrase upon the New Testament, English, first tome (Gospels and Acts)
+  author: erasmus
+  locus: Udall's dedication, file lines 173-1596
+  role: tradition
+  confidence: needs-ruling
+  note: The English Paraphrases (1548), ordered into every parish church by the injunctions
+    of 1547, with Udall's prefaces. The Edwardian church's book; OCR fair to poor. Held for
+    S-59.
+  source_file: erasmus_paraphrase-upon-the-new-testament-first-tome_udall-whitchurch1548.txt
+- row_id: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549--erasmus-paraphrase-upon-the-new-testament-english-second
+  work: Erasmus, Paraphrase upon the New Testament, English, second tome (Epistles; Jud on
+    Revelation)
+  author: erasmus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The second tome of the English Paraphrases (1549). OCR fair to poor. Held for S-59.
+  source_file: erasmus_paraphrase-upon-the-new-testament-second-tome_whitchurch1549.txt
 - row_id: family-of-love_supplication-examined-and-confuted_1606--a-supplication-of-the-family-of-love-examined-and-confuted-1606-2
   work: A Supplication of the Family of Love, examined and confuted (1606)
   author: family-of-love
@@ -414,6 +548,18 @@ works:
     beside the 1579 polemics already proposed there. The English Reformation thread decides
     its weight.
   source_file: family-of-love_supplication-examined-and-confuted_1606.txt
+- row_id: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844--lawes-divine-morall-and-martiall
+  work: Strachey, For the Colony in Virginea Britannia. Lawes Diuine, Morall and Martiall
+    (1612), in Force, Tracts, vol. III (1844)
+  author: force
+  locus: file lines 1643-5102
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia colony's laws of 1610-1611 on worship and conduct, printed in 1612, here
+    in Force's reprint of 1844. The entry covers the Church of England at their date; S-47
+    is not yet on the tree, and whether the colony's church belongs on this entry is the tree's
+    question. OCR good.
+  source_file: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844.txt
 - row_id: foxe_acts-and-monuments-v4_cattley-townsend1837--foxe-acts-and-monuments-vol-iv-cattley-edition
   work: Foxe, Acts and Monuments vol. IV (Cattley edition)
   author: foxe
@@ -484,6 +630,46 @@ works:
 
     '
   source_file: gerard-john_condition-of-catholics-under-james-i_morris1871.txt
+- row_id: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615--true-discourse
+  work: Hamor, A True Discourse of the Present Estate of Virginia (1615)
+  author: hamor-ralph
+  locus: the whole file; the letters of Dale, Whitaker and Rolfe from file line 2383
+  role: context
+  confidence: needs-ruling
+  note: The colony secretary's account to June 1614, printed in 1615, with Whitaker's letter
+    and the christening of Pocahontas. Within the entry's window (to 1650). S-47 is not yet
+    on the tree; whether the colony's church belongs on this entry is the tree's question.
+    OCR fair.
+  source_file: hamor-ralph_true-discourse-of-the-present-estate-of-virginia_1615.txt
+- row_id: hening_statutes-at-large-of-virginia-v1_1809--statutes-at-large-v1
+  work: Hening, The Statutes at Large of Virginia, vol. I (1809)
+  author: hening
+  locus: the acts from March 1623-24, file line 8329; Act 1 (a house for worship) at 8332
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia assembly's acts on the church and its ministers from 1623-24, printed
+    by Hening in 1809. The acts to 1650 fall within the entry's window; the later ones do
+    not. S-47 is not yet on the tree; whether the colony's church belongs on this entry is
+    the tree's question. OCR fair.
+  source_file: hening_statutes-at-large-of-virginia-v1_1809.txt
+- row_id: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884--hickson-ed-the-1641-depositions-and-the-high-court-of
+  work: Hickson (ed.), the 1641 depositions and the High Court of Justice records, vol. II
+  author: hickson
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: More depositions and the Cromwellian court's records (1652-1654), in a hostile editorial
+    frame. Contested. Held for S-14.
+  source_file: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v2_1884.txt
+- row_id: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884--hickson-ed-the-1641-depositions-vol-i
+  work: Hickson (ed.), the 1641 depositions, vol. I
+  author: hickson
+  locus: the depositions, file lines 8133-19169
+  role: tradition
+  confidence: needs-ruling
+  note: Sworn depositions of Protestant settlers on the rising of 1641, printed with a hostile
+    editorial frame (1884). One side's testimony; contested. Held for S-14.
+  source_file: hickson_ireland-in-the-seventeenth-century-irish-massacres-of-1641-2-v1_1884.txt
 - row_id: hoby_diary-1599-1605_meads1930--diary-of-lady-margaret-hoby-1599-1605-2
   work: Diary of Lady Margaret Hoby, 1599-1605 (B.M. MS. Egerton 2614)
   author: hoby
@@ -514,6 +700,16 @@ works:
 
     '
   source_file: hooker_laws-of-ecclesiastical-polity-books-1-5_keble1850.txt
+- row_id: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602--tiomna-nuadh-the-new-testament-in-irish-1602
+  work: Tiomna Nuadh, the New Testament in Irish (1602)
+  author: irish-bible
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle
+  note: 'The first Irish New Testament (1602), made for the established church''s mission
+    in Irish. Second witness: the OCR of the Irish type is poor. Held for S-14.'
+  source_file: irish-bible_tiomna-nuadh-new-testament-gle_o-domhnaill-franckton1602.txt
 - row_id: jewel_apologia-ecclesiae-anglicanae-lat_1838--apologia-ecclesiae-anglicanae-1562-the-latin-original
   work: Apologia Ecclesiae Anglicanae (1562), the Latin original
   author: jewel
@@ -657,6 +853,25 @@ works:
 
     '
   source_file: latimer_sermons_corrie1844.txt
+- row_id: laud_works-v3-devotions-diary-history-of-troubles_lact1853--laud-works-vol-3-1853
+  work: Laud, Works vol. 3 (1853)
+  author: laud
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Laud's devotions, diary and own account of his trial, in the Parker edition. It sits
+    on the nearest entry because S-108 is not on the tree. OCR good. Held for S-108.
+  source_file: laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt
+- row_id: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768--william-morgan-latin-dedication-of-the-welsh-bible-to
+  work: William Morgan, Latin dedication of the Welsh Bible to Elizabeth (1588), in Llewelyn's
+    appendix
+  author: llewelyn
+  locus: file lines 3276-3552
+  role: tradition
+  confidence: needs-ruling
+  note: William Morgan's own Latin dedication of the 1588 Welsh Bible, in a clean print of
+    1768 (the Library's 1588 Bible is poor OCR). Primary voice, OCR good. Held for S-44.
+  source_file: llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt
 - row_id: marnix_beehive-of-the-romish-church_gilpin1623--the-bee-hive-of-the-romish-church-gilpin-s-english-of-the-3
   work: The Bee Hive of the Romish Church (Gilpin's English of the Bijenkorf, 1579; the 1623
     printing)
@@ -712,6 +927,25 @@ works:
   note: The Articles of the English church in Latin. Placed on the heading only. Second witness,
     noisy OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571--o-cearnaigh-aibidil-gaoidheilge-caiticiosma-1571
+  work: Ó Cearnaigh, Aibidil Gaoidheilge & Caiticiosma (1571)
+  author: o-kearney
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: gle
+  note: The first book printed in Irish (1571), an alphabet and catechism. Held as a pointer
+    to the page images; the OCR is unreadable. Held for S-14.
+  source_file: o-kearney_aibidil-gaoidheilge-and-caiticiosma-gle_1571.txt
+- row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
+  work: Ochino, Sermons, English by Argentyne (1548)
+  author: ochino
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Six sermons by Ochino, the Capuchin general who fled Italy in 1542, printed in English
+    at Ipswich in 1548. Second witness, OCR poor. Held for S-52 and S-06.
+  source_file: ochino_sermons_argentyne-scoloker1548.txt
 - row_id: perkins_golden-chaine-and-treatises_legat1600--a-golden-chaine-or-the-description-of-theologie-2
   work: 'A Golden Chaine: or, the Description of Theologie'
   author: perkins
@@ -734,6 +968,56 @@ works:
     The parts on the English Familist households were read; the English Reformation thread
     decides its weight there.'
   source_file: rogers-john_displaying-of-an-horrible-secte_bishop1579.txt
+- row_id: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850--richard-davies-epistol-at-y-cembru-1567
+  work: Richard Davies, Epistol at y Cembru (1567)
+  author: salesbury
+  locus: file lines 82-1050
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: Bishop Richard Davies's letter to the Welsh (1567), claiming the Reformation as the
+    return of the old British faith, in Welsh. Primary original-language voice, OCR fair.
+    Held for S-44.
+  source_file: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt
+- row_id: salesbury_kynniver-llith-a-ban-cym_crowley1551--salesbury-kynniver-llith-a-ban-1551
+  work: Salesbury, Kynniver llith a ban (1551)
+  author: salesbury
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: The Epistles and Gospels of the 1549 Prayer Book in Welsh (1551), Salesbury's first
+    Scripture in Welsh. Second witness, OCR poor. Held for S-44.
+  source_file: salesbury_kynniver-llith-a-ban-cym_crowley1551.txt
+- row_id: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850--salesbury-testament-newydd-1567-reprint
+  work: Salesbury, Testament Newydd (1567), reprint
+  author: salesbury
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: Salesbury's Welsh New Testament in a readable nineteenth-century reprint. Held for
+    S-44.
+  source_file: salesbury_testament-newydd-reprint-with-davies-epistol-cym_caernarfon1850.txt
+- row_id: salesbury_testament-newydd-1567-cym_denham1567--salesbury-testament-newydd-1567-with-davies-s-epistol-at-y
+  work: Salesbury, Testament Newydd (1567), with Davies's Epistol at y Cembru
+  author: salesbury
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: cym
+  note: 'The first Welsh New Testament (1567), made under the Act of 1563, with Bishop Davies''s
+    letter to the Welsh people. Second witness: the black-letter OCR is poor. Held for S-44.'
+  source_file: salesbury_testament-newydd-1567-cym_denham1567.txt
+- row_id: schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877--schaff-the-creeds-of-christendom-iii-the-irish-articles-of
+  work: 'Schaff, The Creeds of Christendom, III: the Irish Articles of 1615'
+  author: schaff
+  locus: file lines 44824-45801
+  role: tradition
+  confidence: needs-ruling
+  note: A clean text of the Irish Articles of 1615. Held for S-14; the volume holds the other
+    Protestant confessions too, not shelved here.
+  source_file: schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt
 - row_id: somerset-parishes_churchwardens-accounts-1349-1560-enm_hobhouse1890--church-wardens-accounts-of-six-somerset-parishes-1349-1560-ed-bishop-hobhouse
   work: Church-wardens' accounts of six Somerset parishes, 1349-1560, ed. Bishop Hobhouse
   author: somerset-parishes
@@ -753,6 +1037,15 @@ works:
     proclamations and appendix papers of the Settlement church. Read at the Family of Love
     chapters only; the rest placed on window and place.'
   source_file: strype_annals-of-the-reformation-v2-pt2_1824.txt
+- row_id: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847--taylor-rule-and-exercises-of-holy-living-1847
+  work: Taylor, Rule and Exercises of Holy Living (1847)
+  author: taylor-jeremy
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Taylor's Holy Living in the Pickering edition. It sits on the nearest entry because
+    S-108 is not on the tree. OCR fair, long s read as f. Held for S-108.
+  source_file: taylor-jeremy_rule-and-exercises-of-holy-living_pickering1847.txt
 - row_id: tyndale_doctrinal-treatises_walter1848--tyndale-s-doctrinal-treatises-a-pathway-into-the-holy-scripture-1525-3
   work: 'Tyndale''s doctrinal treatises: A Pathway into the Holy Scripture (1525-32), The
     Parable of the Wicked Mammon (1527), The Obedience of a Christian Man (1527-8), A Brief
@@ -792,6 +1085,44 @@ works:
     argued from is antecedent to it; a text from after the window is context here and tradition
     for the later entry.'
   source_file: tyndale_doctrinal-treatises_walter1848.txt
+- row_id: ursinus_summe-of-christian-religion_parry-barnes1591--ursinus-the-summe-of-christian-religion-english-by-parry
+  work: Ursinus, The Summe of Christian Religion, English by Parry (1591)
+  author: ursinus
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Ursinus's lectures on the Heidelberg Catechism in Elizabethan English (Oxford, 1591).
+    OCR fair. Held for S-32.
+  source_file: ursinus_summe-of-christian-religion_parry-barnes1591.txt
+- row_id: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864--ussher-a-discourse-of-the-religion-anciently-professed-by
+  work: Ussher, A Discourse of the Religion anciently professed by the Irish and British (1631)
+  author: ussher
+  locus: file lines 11445-19009
+  role: tradition
+  confidence: needs-ruling
+  note: The Church of Ireland's primate argues that the early Irish church held the Protestant
+    faith (1631). The Church of Ireland has no entry of its own; the English Reformation entry
+    is the nearest. Primary voice, OCR good. Held for S-14.
+  source_file: ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt
+- row_id: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864--ussher-an-answer-to-a-challenge-made-by-a-jesuit-in-ireland
+  work: Ussher, An Answer to a Challenge made by a Jesuit in Ireland (1625)
+  author: ussher
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Ussher's answer (1625) to the Irish Jesuit William Malone's challenge. Primary voice
+    of the Church of Ireland; OCR fair. Held for S-14.
+  source_file: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt
+- row_id: vermigli_common-places_marten1583--vermigli-the-common-places-english-by-marten-1583
+  work: Vermigli, The Common Places, English by Marten (1583)
+  author: vermigli
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Peter Martyr Vermigli, the Augustinian prior of Lucca who fled Italy in 1542, taught
+    at Strasbourg, Oxford and Zurich; his collected theology in English (1583). Second witness,
+    OCR poor. Held for S-52.
+  source_file: vermigli_common-places_marten1583.txt
 - row_id: tyndale_doctrinal-treatises_walter1848--walter-s-biographical-notice-of-william-tyndale-1848
   work: Walter's Biographical Notice of William Tyndale (1848)
   author: walter-henry
@@ -831,6 +1162,16 @@ works:
     church's own Bible from 1588. Within this entry's window (1530s-1650). It also answers
     the Welsh church after 1282 (Open-Gaps 158). Poor OCR; second witness only.
   source_file: welsh-bible_y-beibl-cyssegr-lan-cym_morgan1588.txt
+- row_id: whitaker-alexander_good-newes-from-virginia_1613--good-newes-from-virginia
+  work: Whitaker, Good Newes from Virginia (1613)
+  author: whitaker-alexander
+  locus: the whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon and account of the Virginia colony by its minister at Henrico, printed in
+    1613, within the entry's window (to 1650). S-47 is not yet on the tree; whether the colony's
+    church belongs on this entry is the tree's question. Long-s OCR, second witness.
+  source_file: whitaker-alexander_good-newes-from-virginia_1613.txt
 - row_id: wilkinson-william-confutation-of-certaine-articles-daye1579-a-confutation-of-certaine-articles-delivered-unto-2
   work: A Confutation of Certaine Articles delivered unto the Familye of Love (1579)
   author: wilkinson-william
@@ -839,6 +1180,16 @@ works:
   confidence: provisional
   note: Placed on window and place; the English Reformation thread decides its weight.
   source_file: wilkinson-william_confutation-of-certaine-articles_daye1579.txt
+- row_id: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843--wright-three-chapters-of-letters-on-the-suppression-of-monasteries-1843
+  work: Wright, Three Chapters of Letters on the Suppression of Monasteries (1843)
+  author: wright-thomas
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of the 1530s on the suppression of the monasteries, edited by Thomas Wright
+    for the Camden Society in 1843. It sits on the nearest entry, the-english-reformation-and-elizabethan-settleme,
+    because S-107 is not on the tree. OCR good. Held for S-107.
+  source_file: wright-thomas_three-chapters-of-letters-suppression-of-monasteries_camden1843.txt
 - row_id: zurich-letters_first-series-1558-1579_robinson1842--epistolae-tigurinae-the-latin-originals-of-the-first-series-zurich-let
   work: 'Epistolae Tigurinae: the Latin originals of the first-series Zurich Letters'
   author: zurich-letters

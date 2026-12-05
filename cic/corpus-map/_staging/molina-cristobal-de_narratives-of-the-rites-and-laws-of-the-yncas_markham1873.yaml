@@ -1,0 +1,17 @@
+source_file: molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt
+assignments:
+- row_id: molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873--molina-fables-and-rites-of-the-yncas
+  work: Molina, Fables and Rites of the Yncas (Markham's English, Hakluyt Society, 1873)
+  author: molina-cristobal-de
+  locus: Molina's text from file line 669 (host line 681) to about host line 3400; the Taki Onqoy passage
+    at file lines 3172 to 3308 (host lines 3184-3320)
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: Second witness in English for Molina's account of the Andean apostasy that is called Taki Onqoy
+    (here 'taqui uncu'), by the priest Luis de Olivera's report; a Victorian translation, so quotations
+    are checked against the Spanish of the 1916 Lima edition (molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt,
+    host lines 6099-6360) and the Quichua forms against the page image. Santa Cruz Pachacuti, Avila and
+    Polo are in the same volume and are not mapped.
+  language: eng

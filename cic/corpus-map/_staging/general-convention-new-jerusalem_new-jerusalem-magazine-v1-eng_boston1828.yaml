@@ -1,0 +1,15 @@
+source_file: general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828.txt
+assignments:
+- row_id: general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828--new-jerusalem-magazine-for-1827-8-volume-i
+  work: New Jerusalem Magazine for 1827-8, volume I
+  author: general-convention-new-jerusalem
+  locus: from file line 292 (No. I, September 1827); the review of Noble's Appeal from file line 10912;
+    the Articles of Faith of the New Church from file line 21216
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own magazine (Boston), first volume, of 1827-1828, after the entry's window (1780-1815);
+    Mark ruled (S-21, a) that an era 9 row is entered in the floor-question register; until it exists
+    the text sits here, as Hargrove's sermon of 1816 does. Held ahead of S-21.
+  language: eng

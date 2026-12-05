@@ -1,0 +1,26 @@
+source_file: moran_spicilegium-ossoriense-v1_1874.txt
+assignments:
+- row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-first-series-moran-dublin-1874
+  work: 'Spicilegium Ossoriense, first series (Moran, Dublin 1874): documents dated 1650-1673'
+  author: moran
+  locus: from file line 19499 (item CLVII, 10 February 1650) to file line 28617 (item CCLXII, 5 February
+    1673) and the end of the series at file line 28675; items before it (file lines 1866-19498) are dated
+    1537 to 1649, the Plunkett diploma of 20 March 1670 is at file line 28116
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Original letters and papers, mostly Latin, of Irish Catholic bishops, clergy and agents; the frame
+    and notes are Moran's of 1874. The part from 1650 covers the Cromwellian period and the Restoration.
+    Held ahead of S-14 (Catholic Ireland rows).
+  language: eng-lat-ita
+- row_id: moran_spicilegium-ossoriense-v1_1874--spicilegium-ossoriense-documents-before-1650
+  work: Spicilegium Ossoriense, documents before 1650
+  author: moran
+  locus: the documents dated before 1650
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Its documents dated before 1650 also serve S-14, Catholic Ireland in era 7, which has no entry; the eras 7 to 9 sweep, batch
+    4, adds this row. Primary records, mostly Latin and English.

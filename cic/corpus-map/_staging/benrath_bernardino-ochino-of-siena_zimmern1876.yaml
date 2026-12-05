@@ -1,0 +1,11 @@
+source_file: benrath_bernardino-ochino-of-siena_zimmern1876.txt
+assignments:
+- row_id: benrath_bernardino-ochino-of-siena_zimmern1876--benrath-bernardino-ochino-of-siena-english-1876
+  work: Benrath, Bernardino Ochino, of Siena (English, 1876)
+  author: benrath
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century life of Ochino from the sources. Context for S-52 and S-06 (the Capuchins).

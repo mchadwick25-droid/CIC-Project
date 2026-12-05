@@ -1,0 +1,13 @@
+source_file: benavides_memorial-que-fray-juan-de-santander-spa_1630.txt
+assignments:
+- row_id: benavides_memorial-que-fray-juan-de-santander-spa_1630--memorial-1630-spa
+  work: Benavides, Memorial of 1630 (Madrid, Spanish)
+  author: benavides
+  locus: the whole file
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Franciscan commissary's report of 1630 on the New Mexico missions, in Spanish. Whether New
+    Mexico falls inside the New Spain entry (to 1650) is the tree's question (S-87).
+  language: spa

@@ -1,0 +1,16 @@
+source_file: milner_supplementary-memoirs-of-english-catholics_1820.txt
+assignments:
+- row_id: milner_supplementary-memoirs-of-english-catholics_1820--milner-supplementary-memoirs-of-english-catholics-1820
+  work: Milner, Supplementary Memoirs of English Catholics (1820)
+  author: milner
+  locus: Part I from file line 253 (host 241); Part II, the Veto, from file line 4320 (host 4308); appendices
+    from file line 9622 (host 9610)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic Vicar Apostolic's own reply to Butler's history of 1819, on the Catholic Committee,
+    the Veto, the Board and the Bill of 1813. The title page gives only initials; the attribution to John
+    Milner is the host record's and needs a ruling. Held ahead of S-15 (English and Welsh Catholics after
+    1650).
+  language: eng

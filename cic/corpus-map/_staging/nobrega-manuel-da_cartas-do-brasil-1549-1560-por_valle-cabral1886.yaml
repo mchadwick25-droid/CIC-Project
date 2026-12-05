@@ -1,0 +1,15 @@
+source_file: nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886.txt
+assignments:
+- row_id: nobrega-manuel-da_cartas-do-brasil-1549-1560-por_valle-cabral1886--cartas-do-brasil-1549-1560
+  work: Cartas do Brasil 1549-1560 (Cartas Jesuiticas I, Rio de Janeiro, 1886, ed. Valle Cabral)
+  author: nobrega-manuel-da
+  locus: the letters from file line 8988 (host line 8976) to the index at file line 25659 (host line 25647);
+    Franco's life of Nóbrega before them (host lines 832-8970)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary witness in its own language: the Jesuit superior''s own letters from Brazil, 1549-1560,
+    in the 1886 edition with the editor''s notes; OCR fair to poor, so ready to quote only once checked
+    against the scan. Held ahead of S-82.'
+  language: por

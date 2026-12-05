@@ -1,0 +1,13 @@
+source_file: shea_history-of-the-catholic-church-in-the-united-states-v4_1892.txt
+assignments:
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v4_1892--history-v4
+  work: Shea, History of the Catholic Church in the United States, vol. IV (1844-1866), 1892
+  author: shea
+  locus: the whole volume, from file line 12
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the United States from 1844 to 1866, printed in 1892.
+    The candidate is not yet on the tree: whether this entry carries the American church of those years
+    is the tree''s question. OCR good.'

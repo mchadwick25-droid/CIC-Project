@@ -7174,3 +7174,206 @@ The whole design was put to Mark on one page before ruling 4 (https://claude.ai/
 **Also on this date (Mark), on running the batches.** "yes run all the batches through 7 full auto"; "launch the next batches in opus, i want high quality"; "let batch 1 finish then run the opus pass on every batch as an independent review". The Opus sessions are a change for these Library batches only.
 - Added the same day (Mark), told that the United States line sits at the end of 1930 this year and moves each January: "then lets do 1932 because it is december and this will not be published until then for anything under US law. follow copywrite law, not a websites protection, but look deeper before using this as a last resort". The line is a text published before 1932. Texts of 1930 or earlier are open now; texts of 1931 are found and logged now and brought into the public repository on or after 1 January 2027. This closes the open point above: a host's stated restriction on a text open by date is set aside only as a last resort, after the batch has looked for another host, scan or printing and at what the licence covers, and the record says so.
 - Added the same day (Mark), told that batch 1's context had grown large and the week's allowance showed a warning: "follow your recomondations and restart the coordinator on sonnet". The batches keep a small main thread, split the work by kind (Opus for the search, the rights and dating calls and the review; Sonnet or Haiku for the mechanical part), and run at most two in a day, none while the allowance shows a warning. The coordinator's work passes to a fresh Sonnet session; its handover is `Build/Ministry/Features/Source-Library/COORDINATOR-eras7-9-sweep.md`.
+
+## 2026-12-04 — Brief kit change order: the size of a part, and what moves when the parts are full (Mark)
+
+The first trial in parts, batch 16 (the Scattered Households, on branch `claude/cft-batch-16-scattered-households`), planned its outline to the kit's about 2:00 to 2:30 a part. Mark, on what it left out: "so with scattered house churches they still had to cut significant things on first pass to meet this". The batch's fix record leaves Trajan's reply to Pliny out of part two with the note "the part is at its length, and the card carries it", and its outline ranks five items to cut first.
+
+**His rulings, in his words:**
+
+1. To the batch, on the writer's length: "3 parts 2 1/2 to 3 1/2 minutes give us over 10 minutes total" (recorded in the batch README on its branch).
+2. Asked which of the two ranges stands, he asked for the evidence: "what does the research say not what we had before".
+3. What moves: "we move people to stories and people briefs if we need to, but still tell the story".
+4. The size, and the change order: "yes but lets go 2 to 3.5 so we dont streatch something that sources dont tell".
+
+**Why.** The about 2:00 to 2:30 in the entry "Brief kit change order: a tradition told in parts" rested on museum audio guides and one report of visitor data. A second check on 2026-12-04 found no evidence for a part of 2:30 over one of 3:30:
+
+- The review of 56 studies supports segments the learner starts (Rey and others, 2019, doi 10.1007/s10648-018-9456-4); what it found on a segment's length was not reached, and its full text was not read.
+- The edX study of 6.9 million video sessions recommends segments under six minutes (Guo, Kim and Rubin, 2014, doi 10.1145/2556325.2566239). It is the only ceiling found, and it is for lecture video.
+- Studies of second-language listening mostly find that a passage's length alone does not make it harder; the listener's knowledge of the language and working memory matter more (Kim, Nam and Crossley, 2022; the CASL review). So the earlier reason, that second-language listeners need shorter parts, does not stand.
+- Museum guides' 60 to 120 seconds a stop comes from vendors' guides with no published data, for visitors standing at an object.
+- That entry's "up to about 8:00 (1,200 words) in all" also did not match three parts of 2:30, which come to 7:30.
+
+All of it was read from search summaries, not from the papers.
+
+**What changed.** `Brief-Kit/kinds/tradition.md`: the part's size is about 2:00 to 3:30 (300 to 525 words), three parts up to about 10:30 (1,575 words), with the line that a part takes what its sources tell and no more; the outline may run to about 2,400 words (batch 16's outline in parts is about 2,350); and three lines are added to "A story told in parts": the tradition's story is always told, people and happenings move first to their own briefs, and a link still out after that goes to Mark.
+
+**Not changed.** The rest of "A story told in parts", `Brief-Kit/Kit.md`, the bar, the role prompts and the tools. Batch 16 is not touched from here: it takes up the new size on Mark's word to it.
+
+## 2026-12-04 — Brief kit change order: how the readers are given a story in parts (Mark)
+
+Batch 16, the Scattered Households in parts, stopped at the brief review: `Brief-Kit/checks/build_set.py` read only the joined draft, so the readers' packets held one text with no part titles or breaks, and no reader could judge a part by itself as `Brief-Kit/kinds/tradition.md` requires (the batch's Open-Gaps note, "Batch 16 in parts: restart ruled, and the grade's set tool cannot present parts", on its branch).
+
+**His rulings, in his words:**
+
+1. How the parts are heard. Asked which way the readers should be given the parts (one packet with the parts marked; each part as its own piece; or no tool change), Mark said: "the are indipendent starts, but one leads to the next so if they listen to all 3 then they get the full story". Read here as: each part is heard by itself by a listener who has heard nothing else, and the three are heard in order as the whole.
+2. The opening of a later part. Mark said: "there needs to be a bridge introduction in 2 and 3". Shown three ways to do it (two or three sentences in the part's text; the kit's one sentence that says the essence again; a bridge spoken before the part), he ruled: "follow the kit". So the kit's line stands unchanged: a later part opens with one sentence that says the essence again, with who, where and when.
+
+**What changed.** `Brief-Kit/checks/build_set.py`: for a story with part files it checks that the draft is its parts in order, reads the titles from `{SLUG}.titles.txt`, gives the scan and listener packets the parts in order under their titles, writes one packet for each part alone, and lists the parts in `Set.json`. Two tests added. `Brief-Kit/kinds/tradition.md`: the titles file is named, and one line says how each part is heard by itself at the brief review. A story not in parts is handled as before.
+
+**Not changed.** `Kit.md`, the role prompts, the bar, `merge.py`, `grade.py` and `grade_whole.py`. The grade scores the read of the whole; a fault found in a part heard alone reaches the brief through the review's blocking findings. The design of the three extra listeners and where their reads go was put to Mark in chat and is the builder's reading of ruling 1; he did not rule on those details in his own words.
+
+## 2026-12-04 — Running the Library batches: no holds, spend before the reset, not too many at once (Mark)
+
+**Decided (Mark, 2026-12-04).** In order, said to the coordinator session:
+
+1. "so keep working through the batches full auto, if there is an issue log it and move on to the next batch". A failed step or a held item is logged in the batch's record and the chain goes on. It does not wait.
+2. "I'm trying to use tokens before reset not save them". The wait for the weekly allowance to reset (about 20:00 UTC) and the limit of two batches a day are set aside; batches start as soon as one can.
+3. "Stop 5 and 6 the quality dropps if we do to many at once". Batches 5 and 6 were stopped before they began. The rule since: no more than three batches run at once, and a follow-up from an independent review runs one at a time.
+4. Relayed by the session that first ran the chain, about 16:55 UTC: "ok you can start batches 5-7". Batches 5 and 6 are running. Batch 7 collects what batches 1 to 6 did not reach, so it starts when they report.
+
+**Why.** The week's allowance is spent or lost at the reset, so idle waiting costs more than it saves. Quality drops when many batches run together, so the number at once is held at three.
+
+**Held back.** Louise de Marillac's Lettres of 1890 (Library batch 4) and the choice to trim `cic/texts` (3.7 GB of a 4 GB planning trigger) stay Mark's to decide.
+
+**Where it stands.** `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md` and `COORDINATOR-eras7-9-sweep.md`; each batch's record is in `Build/Ministry/Features/Source-Library/CFT-Wants.md`.
+
+## 2026-12-04 — One brief engine, designed whole: converged (Mark)
+
+**Asked (Mark, 2026-12-04).** "a clean system that 1) Rigor - this is a bar that a scholor would approve or appreciate, not perfection but high standard 2) Craft - we write well, no old or flowery or hero type talk, plain english that people will stay engaged 3) Accessability - as our standard also each brief builds the story from the matireal and is focused well and lastly we have the right lenghts to tell the story, keep peoples attention". "this is about building an engine that can reproduce over 1000 briefs in different catagories". "a clean system is what i want in the end so it holds over time". "the kits were so conviluted with fix on fix it became hard to reproduce consistantly the quality we needed". "No we are not fixing piece by piece".
+
+**Decided (Mark, 2026-12-04).** The design was put to him one question at a time on four pages. He chose "a" at each question unless his words are given below, signed each page with "yes", and closed with "Converged, auto mode".
+
+*The foundation.* The Brief Kit's Part 1 and bar lines 1 to 22 stand, with these changes.
+
+1. Sentences average 12 to 20 words, and each one past 25 is listed for the reviewer. This replaces "under about 30".
+2. One idea to a paragraph, in one to four sentences, as a target.
+3. Distinctive is named under craft, with the guard "Flavor is never a toll the reader pays to reach the truth".
+4. The kit's witness rule stays, and an evidence record behind every brief ties each sentence to its source line.
+5. The floor. Mark: "we have to have a floor, to many times we have digressed to simple english that reads like a kids book". "Talks down" is a blocking fault that a reader judges. A score under grade 8, or an average sentence under 12 words, is its alarm. Grade 10 and reading ease 60 stay hard limits.
+6. Two readers are named in the first line: any adult, and a scholar.
+7. A new word: the plain word first, one gloss to a sentence, never stacked.
+8. Active sentences, concrete verbs, no nested clauses. The passive stands where the source names no doer.
+9. Modern English. Mark: "will we get clear modern english (we translate sources to modern english, even old english), and heroic or attempts to be wise or old sounding". The narrator and every quote are in today's English, and nothing sounds heroic, wise or old.
+10. Six seats hear every brief. Mark: "a scholor, pastor, teacher, re-assessing faith, general seeker and an ai skeptic".
+11. A judged set: about a dozen briefs he has judged, good and failed, with his verdicts. Every check must reach his verdicts on it, and it is run again after every change.
+12. Two or three approved models for each kind, one of them a thin record. The writer sees only good work.
+13. A visitor can open what each paragraph stands on. This is site work of its own.
+14. Mark: "this is our most foundational rule, we are witnesses, not judge, recruiter". It stands first in the foundation.
+15. Sameness is checked across each batch, by a script and by the skeptic's seat hearing the batch in a row.
+16. Mark's pages are built from the files by a script. The coordinating thread describes no source in its own words.
+17. Mark: "we do want to test, but ultimatly be self sufficiant to produce briefs". A kind is in proving until two batches in a row pass with no change from him. Then it runs: the engine releases on its checks, and he gets the exceptions and the trend. It returns to proving if the judged set fails or he pulls a brief back.
+
+The medium. Mark: "this is all designed for audio and a read along brief".
+
+*Focus.* Mark: "we are trying to be witnesses, somethings will be similar and other will be unique. i want them to tell their story so an audience has a feel for who they are."
+
+- F1. The people are the subject of the sentences, at the size the sources allow.
+- F2. The center is what their own record dwells on, in their own words. Nothing is added to look unique.
+- F3. Their own weight sets the proportions. "Leave out neither" stays as the guard.
+- F4. One focus rule for a tradition, a person, a council and a story, each with its row.
+- F5. Eras and rivers take their weight from the traditions they hold, and are written after them.
+- F6. The plan is one page: the center, the weights, and the brief told in about a hundred words for each part. It is source-checked and heard by the seats before writing.
+
+*Selection and length.*
+
+- S1. In by weight, out to its one home with a clause that points there. Nothing is cut for length.
+- S2. The part, up to about 3:30 or 525 words, is the one unit for every kind.
+- S3. Tops: story 1, person 2, council 2, tradition and cross-church movement 3, era 2, river 10. A plan past its top comes to Mark.
+- S4. A waiting list for homes that do not exist. Mark rules on it when a batch ends.
+- S5. The teaching segment is a seventh kind, designed after the six have models.
+
+*The system.*
+
+- Y1. The earlier engine's frame is kept: one job a file, one home a rule, word limits held by a script, no history in the pages, no change during a batch. Every page is written new.
+- Y2. One author plans, writes and mends once. Every changed sentence is rechecked. A fault of form goes back to the plan.
+- Y3. Mark: "a, we do have a rule of 3 max review cycles before coming to me". A brief passes on the source check, the six seats and the script's limits. No letter grade and no blind comparison on each brief. Three rounds in all: the plan test, the check, and the recheck of the mend.
+- Y4. Mark asked: "ignor my rullings, i want a true value proposition, is using fable going to make the brief better over opus". The record holds no evidence that it does. Opus authors every brief unless a blind test shows he hears a difference. The seats are tried on the judged set on Sonnet first.
+- Y5. The first trial: the judged set, then two briefs of two kinds heard blind, then the count of usage that sets cost and pace.
+- Y6. `Brief-Kit/`, `Stage-Two-Kit/`, `Kit-3/` and `Brief-Engine/` stand untouched until the trial passes, and no new batch starts on them. Then all four go to `Archive/` in one change.
+- Y7. The judged set is drawn from the record in Mark's own words, and he corrects it on one page.
+
+**Named changes to earlier rulings.**
+
+- "Life leads ... first and fully" (this log, "Brief kit change order: the focus, traditions first", 2026-12-04) gives way to F3: the people's own weight sets the proportions.
+- "fable authors the six models" (this log, "The brief engine: one design from the ground up", 2026-12-03, ruling 2) is set aside by Y4 until the blind test is heard.
+- `CLAUDE.md` names the Brief Kit as the home of these rules. That line moves to the engine on the day the trial passes (Y6), by Mark's word then.
+
+**Why.** Twelve versions of one tradition brief and three kits had not given a brief that held rigor, craft and accessibility together. Mark said of a Scattered Households text that it did not feel like plain English. Which version he meant is not established: this thread first set the remark against the three-part text of 4 December (24 of its 79 sentences past 25 words), and on 2026-12-05 Mark read that text again and said it "reads much better and plainer. it may be a touch dry, but that is historical account"; his remark was about an older version, from before the parts. The rules were spread over four homes, and no check was tested against Mark's own ear.
+
+**Where it lives.** `Build/Ministry/Features/Church-Family-Tree/Engine/`. Start with its `README.md`. The four design pages Mark signed: https://claude.ai/artifact/LjnbT3dBqHBTvpRk7RU3by (foundation), https://claude.ai/artifact/PkWoSEt2LRU2H5gZaGNXsJ (focus), https://claude.ai/artifact/GSdNz3a8r3upaQxEckJkbW (selection and length), https://claude.ai/artifact/9dzFRs1G4gooDJ3wnRQ7Uo (system).
+
+**Not changed.** The four old homes, every published brief and card, the census, the site and the tools. CI gained one job step: it runs the engine's tests and page limits on a change to `Engine/`. No brief has run on the engine. No model was called for a test, and no metered money was spent.
+
+## 2026-12-04 — The brief engine's carry-over table: signed as recommended (Mark)
+
+**Asked.** Y1 of the engine's design: "The kit's rules and tools are carried over through one table Mark signs." An independent audit of the four old homes found 67 rules that no ruling carried or dropped, and the pages needed eight new lines. The table gave each row a recommendation, and asked: "Do you sign the table as recommended?" with A, "Signed as recommended".
+
+**Decided (Mark, 2026-12-04).** "a". The table as he signed it: https://claude.ai/artifact/UrKGL2TJ7ANZDcZopCypjF
+
+- **New lines, kept (A1 to A8).** `Bar.md` has a limit of 1,100 words. The engine's working files are in `Engine/work/`. A seat that answers "partly" on its retelling blocks. A failed brief of the judged set is reached when the checks block it and a seat gives each answer its verdict names; a good one when no check blocks it; a mixed one is shown to Mark. After a mend no seat hears the brief again. "Several seats" is three of the six. A batch is three or four briefs of one kind. The judged set has a "mixed" verdict.
+- **Carried.** Part titles, how a later part opens, and where the break falls (`Engine/standard/telling.md`). A seat retells part one before it hears the rest (`Engine/steps/seats.md`). Mark's rulings for one brief go in its header, quoted; the 200,000-token handover; read-and-write-only agents; open items to Open-Gaps (`Engine/steps/thread.md`). The connections field (`Engine/templates/Research.md`). Census spelling of names (`Engine/standard/craft.md`, bar 18). Quote reuse (`Engine/standard/rigor.md`, bar 8), with `tools/check_tree_overlap.py` run at the check. The Do not say feedback, and the Library sweep tested at the plan (`Engine/steps/source-check.md`, bar 28). Mark's own changes, approved text is settled, a fix to a live text, a source fault in a live text (`Engine/steps/changes.md`). Engine changes in one pull request apart from brief work (`Engine/README.md`); one pull request for a batch, and the site checked (`Engine/steps/release.md`).
+- **Dropped.** "Ordinary members come first" and the positive-leaning opening: F3 sets each thing's room by their own record. An attacking source's charge left out: the kit's Part 1 stands, a charge is "never dropped because only an opponent says it". The planted detail: the judged set proves the checks. The tradition's four counts. The modern cross-check. A question for each seat alone. "Use direct speech at the turning point." The sibling order. The launch prompt and the standing project manager's measures. Real people hearing a model. The line on the `live` branch, which CLAUDE.md holds. The kind kits' own test lines.
+- **Waits.** The rules for kinds the trial does not write, the census and card mechanics, the recording settings, and whether live briefs run again: Open-Gaps, "One brief engine: what is open at convergence", 2026-12-04, items (k), (l) and (n).
+
+**Why.** The first pass of the engine's pages was audited and found unfaithful to the signed design in places, so the pages were written again whole and hold only what Mark ruled. The table is how every other rule of the old homes gets his word.
+
+**Not changed.** The four old homes. No brief has run on the engine.
+
+## 2026-12-04 — The brief engine and the dark focus: the trial decides (Mark)
+
+**Asked (Mark, 2026-12-04).** "how are we protecting from the overly dark focus our kits one and two had. we want to speak from the sources, and the most dramatic is the suffering that we want to include, but we also want positive or less dard peices balanced, even earlier". Then: "if the new engine balances better then we can leave it".
+
+**What the engine holds.** The share of each theme comes from a count of the subject's own record (`Engine/Focus.md`), an outsider's account does not set the proportions, and bar 27 and 28 block a brief whose weight is not their record's or that leaves out the faith, generosity or daily life the record holds. Nothing sets where the lighter material falls. The carry-over table dropped Kit 3's line that the opening "leans positive"; that drop rested on F3, which governs how much and not where. No seat is asked whether a brief sounds darker than it would trust.
+
+**Options put.** A, leave the design as signed and let the trial show it. B, add now, by change order, a line that spreads each theme across the brief as their record spreads it, and a seat question on darkness. C, talk it through more.
+
+**Decided (Mark, 2026-12-04).** "a". The design stands. The trial tests it twice: the checks must block the Kit 1 Scattered Households, which he judged too dark, and he hears the Scattered Households written new. If it still opens or runs dark, option B is brought back with that brief as evidence.
+
+**Not changed.** No page of the engine.
+
+## 2026-12-05 — Brief engine change order: part one is the whole picture (Mark)
+
+**Asked (Mark, 2026-12-05).** On the Scattered Households in three parts, as he read it on 4 December: "i am conserned we have broken the tradition to three stories, but people really don't see the picture of who they are through their time".
+
+**What the record showed.** That text's part one is their Sunday gathering and manual, part two a letter carried to Corinth and a martyr's grave in Smyrna, part three Corinth's reply and what followed two centuries on. The engine's signed rule (S2) said "Part one stands alone" and did not say part one holds the whole picture, so an author could meet it with three episodes.
+
+**Options put.** A, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them; later parts go deeper into things part one named. B, no parts for a tradition. C, keep parts as chapters in time, each placing itself in the whole.
+
+**Decided (Mark, 2026-12-05).** "a".
+
+**The change, named.** This changes S2 for a tradition and a cross-church movement. `Engine/standard/telling.md`, Parts: part one is the whole picture; a later part goes deeper into something part one named, and is never a new story or the next stretch of years. The line "The break falls at a turn in the story" is removed, since parts no longer divide the story in time. `Engine/Bar.md`, line 10: a part one that gives an episode blocks. `Engine/steps/plan.md`: the plan says what each later part goes deeper into. `Engine/steps/seats.md`: each seat says whether part one gave the whole picture or an episode, and three seats block.
+
+**Not changed.** The part's size and each kind's top. Parts for a person, council, era and river: asked when their models are made. No recording exists of the three-part text, and none was made.
+
+
+## Brief engine change order: the seats' rows are notes and do not block (Mark)
+
+**Date.** 2026-12-05
+
+**What the trial showed.** Trial step one ran six Sonnet seats on each of the sixteen judged briefs (`Engine/judged/`). Under the signed pass rule every brief was blocked, the six with a good verdict among them, because three seats or more shared a bar line in their rows on every brief. A stricter rule tried on the same reports, three seats naming the same sentence, blocked the same sixteen. No seat in 96 Sonnet sittings and 24 Opus sittings answered that a brief talked down, the two briefs Mark judged as doing so included. The answers to "story or list" and "whose story" caught the five failed Scattered Households texts and passed Polycarp, Gregory of Tours and the last Nicaea; on Sonnet they went wrong on Montanism, Tacitus and Basil.
+
+**Options put.** A, the rows become notes for the author and do not block; only the named answers and the retelling block. B, drop the rows. C, keep them blocking with a tighter rule.
+
+**Decided (Mark, 2026-12-05).** "a".
+
+**The change, named.** This changes the "several seats" part of the pass rule (Y3, ruling 10) for the rows only. `Engine/steps/seats.md`: the rows are notes; they go with a brief that goes back and do not block. `Engine/steps/coordinator.md`, PASS and MEND. `Engine/checks/tally.py`: rows no longer count toward a block. The writers' story, a broken witness and a part one that is an episode still block at three seats.
+
+**Not changed, and still open.** How talking down is judged; "whose story" on a brief about an outside witness; which model the seats sit on. With this change the judged set reads: Sonnet seats reach 6 of 13 good and failed verdicts, so the trial's first step has not passed.
+## 2026-12-05 — The Library keeps growing past the 4 GB trigger; nothing is trimmed (Mark)
+
+**Decided (Mark, 2026-12-05).** Told that `cic/texts` had passed the planning trigger of `Build/worlds/_cross-world/PLAN-texts-store-scaling.md` (about 4.2 GB in decimal units, 3.9 GiB), Mark said the Library has no waste ("we have built our 100s of traditions over 2000 years") and, after seeing how production loads the texts: "lets just keep building, we are yet to build conversations engines for many of these and we will need the full range of sources to build the conversation model for church in conversation".
+
+**What this settles.**
+1. No text is trimmed or removed to save space. The trim candidates the batch reviews listed stay in the Library.
+2. No change to how the texts are stored: no separate store, no change to the image build. The trigger in the plan is read as a planning prompt that has been seen and answered, not a limit.
+3. The sweep's batches and their review follow-ups continue to add what they find.
+
+**What was checked.** The two Cloudflare sites do not serve the texts; the production engine's API does not read `cic/texts` while it answers (`engine/api` has no reference to it); the Dockerfile copies the whole folder into the image so that its restore step can check cited editions, addresses and quotations against the real files. The cost of size falls on image builds, CI checkouts and fresh working sessions, not on answering a participant. `live` was not read.
+
+**Left open.** A narrower copy for the image (only the files that records and quotations cite) is possible and would leave every text in place; it is not started, and a change to the Dockerfile reaches production only through Mark's own promotion. The repository's size on GitHub, against the plan's 5 GB warning point, has not been read from GitHub.
+
+## 2026-12-05 — The Library decisions after the eras 7 to 9 sweep (Mark)
+
+**Decided (Mark, 2026-12-05).** Shown the six open Library choices on a decision page (https://claude.ai/artifact/SVXjDmi7fUkteQiArNPZfb) with a recommendation for each, Mark said: "all recommended".
+
+1. **What to build next.** Start the chunks that need no writing standard: E79-1 (search names with their basis), E79-3 (gap stories move into the census) and E79-4 (the 48 named-but-unsourced items as data), plus a checking pass that uses the held texts on Open-Gaps 495 (c), (e) and (f). E79-5 and E79-6 still wait on the writing standard, which is not yet ruled.
+2. **Louise de Marillac, *Lettres* (1890).** Brought in on the date rule; the header names the printer's request not to copy it and says why it came in.
+3. **Sandoval, *De instauranda Aethiopum salute*.** A person fetches the Heidelberg scan first; the Larramendi upload is the fallback if Heidelberg is restricted. Held until then.
+4. **The four last-resort licence calls** (Unterberg 1735, Trubar 1575, Cardim, Molina 1916) are kept. The hosts that blocked automated tools go on the browser list.
+5. **Fetches only a person with a browser can do** are done in one session, in the order of `Build/Ministry/Features/Source-Library/BROWSER-FETCH-LIST.md`.
+6. **Our own English for non-English texts.** Waits. It is done per world, when that world's conversation engine is built, with a first sample shown to Mark.
+
+**Why.** The first chunks do not depend on his open question; the lives of Marillac already held quote her letters, which are the first-hand voice, and the law question is settled either way; a Heidelberg scan costs one browser visit and the rule asks for another scan first; reversing the four calls would lose sources the engines need.
+
+**Not changed.** The disk ruling of the same date stands: the Library keeps growing, nothing is trimmed.

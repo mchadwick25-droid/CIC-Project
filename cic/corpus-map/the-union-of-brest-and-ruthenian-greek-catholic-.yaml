@@ -31,6 +31,40 @@ works:
     confirmations and the first persecutions. The first-pass dossier left these as an open
     lead; this volume closes it. Clean OCR with doubled spaces; quote after a page-image check.'
   source_file: akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904--acts-of-the-galician-orthodox-church-1423-1714
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 10, Акты, относящіеся къ исторіи Галицко-русской
+    православной церкви (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of the years before and after the union: the 1590-1596 acts on the
+    Lviv and Rohatyn brotherhoods and the Brest councils (file lines 3748-5903, with the council
+    decrees at file lines 5148 and 5356, the instruction to the Brest envoys of 1594 at file
+    line 22005 and the Lviv brotherhood''s letter of 26 September 1596 at file line 5818),
+    then the letters and acts of 1596-1714. Add 12 to OCR line numbers for this file''s own.'
+  role: tradition
+  confidence: needs-ruling
+  language: rus
+  note: Original acts of the Orthodox church of Galicia in the chancery Ruthenian of the time,
+    including the pre-union councils at Brest. A primary voice ready to quote once checked
+    against the scan; the Polish and Greek passages are garbled in the OCR. Held ahead of
+    S-80.
+  source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904.txt
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-brest-years
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ
+    в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of the Brest years: the register of Bishop Terletsky''s lawsuits with
+    its entry for the protest at the Brest synod of 23 October 1596 (the document begins at
+    file line 13689; the entry is at file line 13848) and the 1597 Lutsk pleadings that cite
+    the Brest decree (file lines 14568 and 14857). Add 12 to OCR line numbers for this file''s
+    own.'
+  role: tradition
+  confidence: needs-ruling
+  language: rus
+  note: Original acts in Ruthenian chancery language, the voice of the Orthodox side in the
+    years after the union. The Brest protest appears only as an entry in a register, not as
+    its text. The OCR is fair; check quotations against the scan before use. Also holds material
+    for S-74 (Patriarch Theophanes and the hierarchy of 1620).
+  source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt
 - row_id: russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--diarush-diary-of-afanasii-filippovich-hegumen-of-brest-1646
   work: Diarush (diary) of Afanasii Filippovich, hegumen of Brest, 1646
   author: filippovich-afanasii
@@ -109,6 +143,22 @@ works:
     it so the reader can judge it. Provisional because the date is not settled in the OCR
     and the author is outside Ruthenia.
   source_file: russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt
+- row_id: hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909--a-munkacsi-gorog-katholikus-puspokseg-tortenete
+  work: 'Hodinka Antal, A munkácsi görög-katholikus püspökség története (Budapest: MTA, 1909)'
+  author: hodinka
+  locus: 'Chapter 1646-1652 at file line 13764 (host 13752); the versions of the union and
+    the date argument at file lines 13848-14322 (63 priests at Ungvár: file lines 13860 and
+    13897; the 1649 date called mistaken: file lines 13872-13873 and 13950-13953); "Nos infrascripti"
+    (the 1733 vote) at file line 11282. Add 12 to OCR (host) line numbers for this file''s
+    own.'
+  role: context
+  confidence: needs-ruling
+  language: hun
+  note: A history of 1909 about the church, in Hungarian; it quotes the documents of the union
+    and argues from them that the date 1649 in the priests' petition of 1652 is a slip for
+    1646. Needs a ruling on whether it serves as context for the entry or only for the S-72
+    date question. Held for S-72.
+  source_file: hodinka_a-munkacsi-gorog-katholikus-puspokseg-tortenete-hun-lat_mta1909.txt
 - row_id: russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--palinodiia-ili-kniga-oborony-katholicheskoi-palinodia-or-the-2
   work: Palinodiia, ili kniga oborony katholicheskoi (Palinodia, or the Book of Defence of
     the Catholic Church), 1621-1622

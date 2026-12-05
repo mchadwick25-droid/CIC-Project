@@ -1,0 +1,12 @@
+source_file: southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912.txt
+assignments:
+- row_id: southwestern-historical-quarterly_v16-no2-with-hackett-retreat-of-the-spaniards-from-new-mexico-pt1_1912--hackett-retreat-1680-pt1
+  work: Hackett, The Retreat of the Spaniards from New Mexico in 1680, I (SWHQ XVI.2, 1912)
+  author: southwestern-historical-quarterly
+  locus: file lines 1716-3811
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A historian's study of 1912, written after the entry's window, drawn from the Spanish autos of
+    1680. S-55 is not yet on the tree. OCR good.

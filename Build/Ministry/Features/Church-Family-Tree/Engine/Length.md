@@ -1,0 +1,37 @@
+# Selection and length
+
+## In by weight, out to its one home
+
+A piece is in the brief because their own record gives it weight. Every other piece goes to its one home, and the brief keeps a clause that points there. Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+
+| A piece of the record | Its one home |
+|---|---|
+| What a community believed, lived, met and handed on | Its tradition brief |
+| One person's own life and work | Their person brief |
+| One happening that stands by itself | A story brief |
+| A meeting of the churches | Its council brief |
+| The wider world of the age | The era |
+| What passed from one tradition to the next | The river, and the tree's links |
+| Teaching and doctrine in depth | The teaching segment |
+| Sources, their debates, fine points of dating, further reading | The card, and the evidence a visitor can open |
+
+## The part
+
+Every brief of every kind is one or more parts. A part runs up to about 3:30, which is 525 words. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
+
+## A top for each kind
+
+| Kind | Usual parts | Top |
+|---|---|---|
+| Story | 1 | 1 |
+| Person | 1 | 2 |
+| Council | 1 | 2 |
+| Tradition, cross-church movement | 1 or 2 | 3 |
+| Era | 1 | 2 |
+| River | 10 | 10 |
+
+Inside its top, the plan sets the number of parts. A plan that needs more than its top goes to Mark with the reason. That is the only length question he sees.
+
+## The waiting list
+
+A piece whose home does not exist yet still gets its one clause in the brief. The piece goes on `work/Waiting-List.md`, with the source lines that hold it and the briefs that point to it. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.

@@ -1,0 +1,11 @@
+source_file: zeisberger_diary-v2_bliss1885.txt
+assignments:
+- row_id: zeisberger_diary-v2_bliss1885--diary-v2
+  work: Zeisberger, Diary, vol. II (Bliss, 1885)
+  author: zeisberger
+  locus: the whole volume
+  atlas_ids:
+  - the-moravian-church-at-herrnhut
+  role: tradition
+  confidence: provisional
+  note: A Moravian missionary's own diary among the Indian congregations of Ohio, translated 1885; Loskiel is already on this entry. OCR good.

@@ -3,6 +3,52 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-baptists
 works:
+- row_id: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782--thanksgiving-sermon-liverpool-1782
+  work: Alline, A Sermon on a Day of Thanksgiving preached at Liverpool, 21 November 1782
+  author: alline-henry
+  locus: the sermon from file line 15
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR fair to poor.
+  source_file: alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782.txt
+- row_id: alline-henry_sermon-preached-at-port-midway_1783--sermon-at-midway
+  work: Alline, A Sermon preached on the 19th of Feb. 1783 at Fort-Midway
+  author: alline-henry
+  locus: the sermon from file line 12
+  role: tradition
+  confidence: needs-ruling
+  note: A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR fair.
+  source_file: alline-henry_sermon-preached-at-port-midway_1783.txt
+- row_id: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782--sermon-to-young-men-liverpool-1782
+  work: Alline, A Sermon preached to a Religious Society of Young Men in Liverpool, 19 November
+    1782
+  author: alline-henry
+  locus: the address and sermon from file line 44
+  role: tradition
+  confidence: needs-ruling
+  note: 'A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his
+    followers became Baptists. S-56 is not yet on the tree. OCR poor: second witness.'
+  source_file: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt
+- row_id: alline-henry_hymns-and-spiritual-songs_1797--hymns-and-spiritual-songs
+  work: Alline, Hymns and Spiritual Songs, third edition (1797)
+  author: alline-henry
+  locus: the hymns from file line 208
+  role: tradition
+  confidence: needs-ruling
+  note: Alline's hymns, third edition of 1797. Alline was a New Light preacher, not himself
+    a Baptist; many of his followers became Baptists. S-56 is not yet on the tree. OCR fair.
+  source_file: alline-henry_hymns-and-spiritual-songs_1797.txt
+- row_id: alline-henry_life-and-journal_1806--life-and-journal
+  work: Alline, The Life and Journal (1806)
+  author: alline-henry
+  locus: the journal; the April 1776 passage at file line 3018, "whole boat-loads" at 3144
+  role: tradition
+  confidence: needs-ruling
+  note: Alline's own life and journal, printed 1806. Alline was a New Light preacher, not
+    himself a Baptist; many of his followers became Baptists. S-56 is not yet on the tree.
+  source_file: alline-henry_life-and-journal_1806.txt
 - row_id: backus-isaac_appeal-to-the-public-for-religious-liberty_1773--an-appeal-to-the-public-for-religious-liberty-1773
   work: An Appeal to the Public for Religious Liberty (1773)
   author: backus-isaac
@@ -66,6 +112,19 @@ works:
   confidence: assigned
   note: The allegory the census names; the gathered churches' picture of the Christian life.
   source_file: bunyan_grace-abounding-relation-of-imprisonment-pilgrims-progress_brown1907.txt
+- row_id: burrage_early-english-dissenters-v2_1912--smyth-and-helwys-documents
+  work: Burrage, The Early English Dissenters, vol. 2, the Helwys letter of 1608 and the documents
+    of the earliest English Anabaptist congregations
+  author: burrage
+  locus: Helwys's letter from file line 9165; the earliest English Anabaptist congregations
+    from 9319
+  role: tradition
+  confidence: needs-ruling
+  note: Documents of Smyth's and Helwys's congregations at Amsterdam, 1608-1610 and after
+    (Smyth's short Latin confession, the Helwys congregation's letters and synopsis to the
+    Waterlanders), printed in 1912, within the entry's window by their date of writing. Some
+    are in Latin and Dutch. Held ahead of S-01.
+  source_file: burrage_early-english-dissenters-v2_1912.txt
 - row_id: carey-william_enquiry-into-the-obligations-of-christians_1792--an-enquiry-into-the-obligations-of-christians-to-use-means
   work: An Enquiry into the Obligations of Christians to use means for the conversion of the
     heathens (1792)
@@ -198,6 +257,32 @@ works:
   confidence: assigned
   note: The Particular Baptist wing in a northern church's own book.
   source_file: fenstanton-church_records-of-fenstanton-warboys-hexham_underhill1854.txt
+- row_id: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881--smyth-and-helwys-confessions
+  work: Hoop Scheffer, De Brownisten te Amsterdam (1881), Bijlagen, the confessions of Smyth
+    and Helwys
+  author: hoop-scheffer
+  locus: Smyth's earliest confession from file line 12794; the Helwys letter from 12987 and
+    the Helwys confession from 13027, to 13201
+  role: tradition
+  confidence: needs-ruling
+  language: nld
+  note: The earliest confessions of Smyth's and of Helwys's congregations at Amsterdam, and
+    the Helwys congregation's letter, printed in 1881 from the Amsterdam archives with Dutch
+    headings, within the entry's window by their date of writing. Held ahead of S-01.
+  source_file: hoop-scheffer_de-brownisten-te-amsterdam-nld_1881.txt
+- row_id: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922--smyth-and-helwys
+  work: Hoop Scheffer, History of the Free Churchmen (1922), the chapters on Smyth and Helwys
+    and the confessions in the appendices
+  author: hoop-scheffer
+  locus: chapter XII from file line 5226, XV from 6171, XIX to XXII from 7688; appendix B
+    (Smyth's Differences of the Churches) from 9873, appendices D to H (the confessions and
+    the Helwys letter) from 10518
+  role: context
+  confidence: needs-ruling
+  note: A study of 1922, after the entry's window, on Smyth, Helwys and the first English
+    Baptist congregations at Amsterdam, with their confessions in English in the appendices.
+    Context. Held ahead of S-01.
+  source_file: hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt
 - row_id: james-samuel_abstract-of-the-gracious-dealings-of-god_1760--the-other-narratives-in-an-abstract-of-the-gracious-dealings
   work: The other narratives in An Abstract of the Gracious Dealings of God (1760)
   author: james-samuel
@@ -225,6 +310,17 @@ works:
   note: A formerly enslaved preacher's own account of the first Black Baptist churches in
     Georgia and of his church in Kingston; census-named.
   source_file: rippon_baptist-annual-register-1790-1793_1793.txt
+- row_id: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930--paschal-ed-north-carolina-historical-review-7-3-with-morgan-edwards-materials-1930
+  work: Paschal (ed.), North Carolina Historical Review 7:3 with Morgan Edwards' Materials
+    (1930)
+  author: north-carolina-historical-review
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Morgan Edwards' account of the Baptist churches and associations of North Carolina,
+    including Sandy Creek, in Paschal's edition within a whole issue. It sits on the nearest
+    entry because S-96 is not on the tree. OCR fair. Held for S-96.
+  source_file: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt
 - row_id: rippon_baptist-annual-register-1790-1793_1793--the-baptist-annual-register-1790-1793-association-letters
   work: 'The Baptist Annual Register, 1790-1793: association letters, church lists, the Baptist
     Missionary Society papers'
@@ -235,6 +331,25 @@ works:
   note: The denomination reporting on itself in the years of the BMS founding, which the census
     calls the record's own hinge.
   source_file: rippon_baptist-annual-register-1790-1793_1793.txt
+- row_id: saunders_history-of-the-baptists-of-the-maritime-provinces_1902--history-of-the-baptists
+  work: Saunders, History of the Baptists of the Maritime Provinces (1902)
+  author: saunders
+  locus: the text from file line 1238; chapter II, on Alline, at 1599
+  role: context
+  confidence: needs-ruling
+  note: A Baptist history of the Maritimes written in 1902, with the awakening under Henry
+    Alline in chapter II. S-56 is not yet on the tree. OCR good.
+  source_file: saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt
+- row_id: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810--semple-history-of-the-rise-and-progress-of-the-baptists-in-virginia-1810
+  work: Semple, History of the Rise and Progress of the Baptists in Virginia (1810)
+  author: semple
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia Baptists' own history of 1810, with the Separate Baptists and Sandy Creek.
+    It sits on the nearest entry because S-96 is not on the tree. OCR poor to fair. Held for
+    S-96.
+  source_file: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt
 - row_id: smyth_works-v2_whitley1915--corde-credimus-propositions-and-conclusions-defence-of-ries
   work: Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations
     and Confirmations (1610-1612)

@@ -6,8 +6,11 @@ Facts only. Rulings are in `Decision-Log.md`; open gaps in `Open-Gaps.md`.
 
 - **The eras 7 to 9 completeness sweep is ruled** (Mark, 2026-12-04, "all recommended"; Decision-Log, "The eras 7 to 9 sweep ruled"). 123 candidates; outcomes in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`. Carried out as chunks E79-1 to E79-6 in `Build-Plan.md`; none started. Open items: Open-Gaps 495. The records are on branch `claude/compassionate-gauss-ew1ora`, not yet on `main`.
 - **The Brief Kit's focus is changed, traditions first** (Decision-Log, "Brief kit change order: the focus, traditions first", 2026-12-04). Its other parts are kept as they are. The changes are in `Brief-Kit/Kit.md` (Part 1, Part 2, bar lines 28 to 31) and `Brief-Kit/kinds/tradition.md`.
-- **Next:** the Scattered Households as the first tradition model under the changed kit, on Mark's word to start the batch; then a thin-record tradition. No model is frozen except on his word.
-- The hearts for a person, council, story, era and river are not yet changed. Open-Gaps 493.
+- **One brief engine is designed and converged** (Mark, 2026-12-04: "Converged, auto mode"; Decision-Log, "One brief engine, designed whole: converged"). Its pages are in `Engine/`. No brief has run on it.
+- **Next: the engine's first trial,** in three steps. First the judged set: about a dozen briefs Mark has judged, with his verdicts, on one page for him to correct; the checks are then run on it. Then the Scattered Households and one thin-record tradition, each by an Opus author and a Fable author, heard blind. Then the count of usage that sets cost and pace.
+- The carry-over table is signed and the judged set is corrected. **Trial step one ran and did not pass** (2026-12-05): the checks did not reach Mark's verdicts. The seats' rows are now notes (Decision-Log, "Brief engine change order: the seats' rows are notes and do not block"). **Waiting on Mark:** how talking down is judged. Open items: Open-Gaps, "One brief engine: what is open at convergence", 2026-12-04, item (t).
+- No new batch starts on the Brief Kit, the Stage Two Kit, Kit 3 or `Brief-Engine/`. They stand untouched until the trial passes. The Brief Kit still governs any fix to a live text until then.
+- The hearts for a person, council, story, era and river in the Brief Kit are not changed; the engine's `Focus.md` gives each kind its row. Open-Gaps 493.
 
 ## Earlier status, 2026-12-03 (the engine's first run)
 

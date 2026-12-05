@@ -1,0 +1,13 @@
+source_file: more-thomas_dialogue-of-comfort-against-tribulation_dolman1847.txt
+assignments:
+- row_id: more-thomas_dialogue-of-comfort-against-tribulation_dolman1847--more-dialogue-of-comfort-against-tribulation-1847
+  work: More, Dialogue of Comfort against Tribulation (1847)
+  author: more-thomas
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic edition of More's Dialogue of Comfort, written in the Tower in 1534. It sits on
+    the nearest entry, the-tridentine-church, because S-106 is not on the tree. OCR good. Held for
+    S-106.

@@ -1,0 +1,16 @@
+source_file: gillow_bibliographical-dictionary-of-the-english-catholics-v1_1885.txt
+assignments:
+- row_id: gillow_bibliographical-dictionary-of-the-english-catholics-v1_1885--gillow-a-literary-and-biographical-history-or
+  work: Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics
+    (Burns & Oates)
+  author: gillow
+  locus: from file line 860 (the dictionary, A to C), after the preface at line 125
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: A Catholic reference work of 1885 on the lives and writings of English Catholics from 1534, in
+    the Burns & Oates line; volume 1 of 5, A to C. Placed as context for the long-nineteenth-century English
+    Catholic voice (the work is of its own day, about earlier lives); the tradition-or-context role and
+    the entry are for ruling. Held ahead of S-15.
+  language: eng

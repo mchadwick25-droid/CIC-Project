@@ -3,6 +3,34 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: the-scottish-reformation-and-kirk
 works:
+- row_id: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866--adair-a-true-narrative-1623-1670-stewart-history-of-the
+  work: Adair, A True Narrative ... (1623-1670); Stewart, History of the Church in Ireland
+  author: adair-patrick
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Belfast minister Patrick Adair's own history of the Ulster Presbyterians from
+    1623, written in the 1670s, with Andrew Stewart's account. The Scottish Kirk entry is
+    the nearest; Ulster Presbyterians have none. Primary voice, OCR good. Held for S-14.
+  source_file: adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt
+- row_id: baillie_letters-and-journals-v1_bannatyne1841--baillie-letters-and-journals-v1-1841
+  work: Baillie, Letters and Journals v1 (1841)
+  author: baillie
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Baillie's letters of 1637 on the Service-book and the Covenant. It sits on the nearest
+    entry because S-109 is not on the tree. OCR good. Held for S-109.
+  source_file: baillie_letters-and-journals-v1_bannatyne1841.txt
+- row_id: blair-robert_life-autobiography-1593-1636_mcrie1848--blair-autobiography-with-the-irish-years-at-bangor
+  work: Blair, Autobiography, with the Irish years at Bangor
+  author: blair-robert
+  locus: the Irish years, file lines 3127-5382
+  role: tradition
+  confidence: needs-ruling
+  note: A Scots minister's own account of his ministry at Bangor, County Down, from 1623 and
+    the Six Mile Water revival. Primary voice, OCR good. Held for S-14.
+  source_file: blair-robert_life-autobiography-1593-1636_mcrie1848.txt
 - row_id: calderwood_history-of-the-kirk-v3-1570-1583_thomson1843--the-history-of-the-kirk-of-scotland-vol-iii-the-years-1570-1583-the-as
   work: 'The History of the Kirk of Scotland, Vol. III: the years 1570-1583 (the Assemblies
     under the Regents and the young King, the Leith agreement, the struggle over bishops,
@@ -67,6 +95,42 @@ works:
   note: The Kirk's own acts, reprinted from the original edition. Only the acts of 1638-1650
     fall inside this entry's window; the acts after 1650, to 1842, have no entry yet.
   source_file: church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt
+- row_id: church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904--church-of-scotland-scottish-liturgy-1637-ed-cooper-1904
+  work: Church of Scotland, Scottish Liturgy 1637, ed. Cooper (1904)
+  author: church-of-scotland
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The 1637 Scottish Prayer Book in Cooper's edition, with an introduction that names
+    Jenny Geddes. It sits on the nearest entry because S-109 is not on the tree. OCR good.
+    Held for S-109.
+  source_file: church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt
+- row_id: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909--the-records-of-the-commissions-of-the-general-assemblies-of
+  work: The Records of the Commissions of the General Assemblies of the Church of Scotland
+    holden in Edinburgh in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652
+    (Scottish History Society, vol. LVIII, 1909)
+  author: church-of-scotland
+  locus: file lines 1191-27586 (the Register of the Commission of 1650, host lines 1179-27574);
+    the 1651 register (from file line 27587) and the 1652 register (from file line 28427)
+    are not on this row
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The Commission's own register of 1650, the last year of the entry's window (1560-1650).
+    By the shelf rule (the date of writing decides the row), the registers of 1651 and 1652,
+    written after the window, are not shelved here; they wait, with no shelf, for S-02's era
+    8 row, as does Lord Guthrie's introduction of 1909. Held ahead of S-02.
+  source_file: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
+- row_id: gordon-james_history-of-scots-affairs-v1_spalding1841--gordon-history-of-scots-affairs-v1-1841
+  work: Gordon, History of Scots Affairs v1 (1841)
+  author: gordon-james
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A Scottish narrative of the 1637 troubles and the St Giles riot, written after the
+    event. It sits on the nearest entry because S-109 is not on the tree. OCR good. Held for
+    S-109.
+  source_file: gordon-james_history-of-scots-affairs-v1_spalding1841.txt
 - row_id: kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868--westminster-directory-1645
   work: A Directory for the Public Worship of God, agreed upon by the Assembly of Divines
     at Westminster (1645), with the Scottish Act of Assembly adopting it
@@ -364,6 +428,25 @@ works:
   note: The Scots Confession in Latin. Placed on the running head only. Second witness, noisy
     OCR.
   source_file: niemeyer_collectio-confessionum-lat_niemeyer1840.txt
+- row_id: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867--reid-history-of-the-presbyterian-church-in-ireland-vol-i
+  work: Reid, History of the Presbyterian Church in Ireland, vol. I (1867)
+  author: reid
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century history of the Ulster Presbyterians from 1603, with original
+    papers, for S-14 in era 7; the Scottish Kirk entry is the nearest, as Ulster Presbyterians
+    have none. Added by the eras 7 to 9 sweep, batch 4. Context.
+  source_file: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
+- row_id: rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830--rothes-relation-of-proceedings-1830
+  work: Rothes, Relation of Proceedings (1830)
+  author: rothes
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: Rothes's own relation of the Kirk's proceedings in 1637-38. It sits on the nearest
+    entry because S-109 is not on the tree. OCR good, long s read as f. Held for S-109.
+  source_file: rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830.txt
 - row_id: rutherford_letters_bonar1891--letters-of-samuel-rutherford
   work: Letters of Samuel Rutherford (Letters I-CCCLXV, 1627-1661), with Bonar's Sketch of
     his Life and Biographical Notices of his Correspondents
@@ -440,6 +523,16 @@ works:
 
     '
   source_file: st-andrews-kirk-session_register-pt2-1582-1600_hay-fleming1890.txt
+- row_id: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845--livingstone-a-brief-historical-relation-of-the-life-of-mr
+  work: Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone, written
+    by himself
+  author: tweedie
+  locus: file lines 5429-8301
+  role: tradition
+  confidence: needs-ruling
+  note: A Scots minister's life written by himself, with his years at Killinchy in Ulster
+    (1630-1635). Primary voice, OCR fair. Held for S-14.
+  source_file: tweedie_select-biographies-v1-with-life-of-john-livingstone_wodrow1845.txt
 - row_id: wariston_diary-1632-1639_paul1911--diary-of-sir-archibald-johnston-of-wariston-1632-1639
   work: Diary of Sir Archibald Johnston of Wariston, 1632-1639 (the 'Memento quamdiu vivas'
     of 1632-1634 and the diary of 1637-1639)

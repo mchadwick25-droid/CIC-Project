@@ -3,6 +3,21 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: society-of-jesus-1650-1814
 works:
+- row_id: azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847--descripcion-e-historia-del-paraguay-tomo-i
+  work: Descripcion e historia del Paraguay y del Rio de la Plata, tomo I (Azara, written
+    1790s, printed Madrid 1847)
+  author: azara-felix-de
+  locus: file lines 9841 to 11228 (Chapter XIII, the Jesuits' practice in reducing and governing
+    the Indians; paragraph 19 on 1768 at file line 10427); the pueblos in Chapters XVI-XVII
+    (file lines 12732 to the end)
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: A Spanish crown boundary officer's view of the Jesuit reductions in the 1790s, printed
+    in 1847 after his death; context, not eyewitness testimony of the war of 1754-56. Chapter
+    XIII is the one that matters. The treaty of 1750 and the war are barely mentioned. OCR
+    fair to poor; quotations need the page image. Held ahead of S-29.
+  source_file: azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847.txt
 - row_id: barros_vida-do-apostolico-padre-antonio-vieyra-por_1746--barros-vida-do-padre-antonio-vieyra
   work: André de Barros, Vida do apostolico padre Antonio Vieyra (1746)
   author: barros
@@ -35,6 +50,52 @@ works:
   note: A Jesuit missionary writes home to his brother about the voyage and the reductions.
     Printed by Muratori thirteen years later; his editing was not checked.
   source_file: muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt
+- row_id: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887--chauchetiere-la-vie-de-la-b-catherine-tegakouita-1887
+  work: Chauchetière, La vie de la B. Catherine Tegakouita (1887)
+  author: chauchetiere
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: The Jesuit Claude Chauchetière's life of Kateri Tekakwitha in seventeenth-century
+    French, printed in 1887 from the autograph. It sits on the nearest entry society-of-jesus-1650-1814
+    because S-119 is not on the tree. OCR fair. Held for S-119.
+  source_file: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt
+- row_id: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914--cholenec-catherine-tegahkouita-la-sainte-sauvagesse-1914
+  work: Cholenec, Catherine Tegahkouita, la sainte sauvagesse (1914)
+  author: cholenec
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  note: A French abridgment of the Jesuit Pierre Cholenec's Latin life of Kateri Tekakwitha,
+    with his dedication dated 1715. It sits on the nearest entry society-of-jesus-1650-1814
+    because S-119 is not on the tree. OCR good. Held for S-119.
+  source_file: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt
+- row_id: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770--efemerides-de-la-guerra-de-los-guaranies
+  work: Efemerides de la guerra de los Guaranies, Latin original (Ephemerides Belli Guaranici
+    ab anno 1754) with Spanish version, in the same tome
+  author: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat
+  locus: file lines 13701 to 24315
+  role: context
+  confidence: needs-ruling
+  language: lat
+  note: Henis's own Latin diary of the war with the Spanish version printed beside it, here
+    inside a crown publication against the Jesuits; the same diary is held as a tradition-side
+    witness in the Gutenberg Spanish version. A second witness for checking quotations, because
+    the OCR is poor. Held ahead of S-29.
+  source_file: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt
+- row_id: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770--el-reyno-jesuitico-del-paraguay
+  work: El reyno jesuitico del Paraguay (Madrid, Imprenta Real de la Gazeta, 1770, tome IV
+    of the Coleccion general)
+  author: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat
+  locus: prologue and Parts I-III (file lines 65 to 13700)
+  role: context
+  confidence: needs-ruling
+  language: spa
+  note: A crown-side attack on the Jesuit missions written by a former Jesuit in Spanish service
+    and printed by the crown at the time of the expulsion; a primary witness to how the crown
+    told the story, not to the missions themselves, and to be read as hostile testimony. OCR
+    poor to fair; quotations need the page image. Held ahead of S-29.
+  source_file: coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770.txt
 - row_id: dobrizhoffer_account-of-the-abipones-v1_1822--dobrizhoffer-account-of-the-abipones-v1
   work: 'Dobrizhoffer, An Account of the Abipones, vol. I: the Prefatory Book on the state
     of Paraguay (English, 1822)'
@@ -103,6 +164,34 @@ works:
   note: The missionary's own Latin, the text the English of 1822 shortens. Part 1 describes
     Paraguay and its missions; the Abipones come in the parts not held.
   source_file: dobrizhoffer_historia-de-abiponibus-pars1-lat_1784.txt
+- row_id: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg--diario-historico-de-la-guerra-guaranitica-de-1754
+  work: Diario historico de la rebelion y guerra de los pueblos Guaranis, del año de 1754,
+    version castellana (Henis; title block 1836, with Angelis's discourse of 1837)
+  author: henis-tadeo-xavier
+  locus: the diary, paragraphs 1-115 (file lines 257 to 3086), with Angelis's preliminary
+    discourse (file lines 27 to 250)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Jesuit missionary priest's own diary of the war against the Spanish-Portuguese troops
+    in 1754, in a Spanish version; a primary witness in Spanish from inside the Jesuit missions,
+    ready to quote once checked against a second witness (the Latin and Spanish text in the
+    Madrid Coleccion general, Imprenta Real de la Gazeta, 1770). The editor's discourse in
+    front is a crown-side reading and must not be taken as Henis's voice. The printed edition
+    behind the transcription is not named in the text. Held ahead of S-29.
+  source_file: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg.txt
+- row_id: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913--san-luis-memorial-1768-spanish
+  work: 'Organización social de las doctrinas guaraníes, tomo II (Barcelona, 1913), doc. 64:
+    the San Luis memorial of 1768 in Spanish'
+  author: hernandez-pablo
+  locus: doc. 64, file lines 35759 to 35829 (host lines 35747-35817)
+  role: tradition
+  confidence: needs-ruling
+  language: spa
+  note: A Spanish translation, printed in 1913, of the Guaraní cabildo's memorial of 1768
+    (the Guaraní is in Parish 1839, appendix no. 5); a cross-check for our rendering of the
+    Guaraní, not the original. OCR good.
+  source_file: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913.txt
 - row_id: jesuit-relations_thwaites-v36-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-36-lower-canada-abenakis-1650-1651
   work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 36: Lower Canada, Abenakis:
     1650-1651'
@@ -152,6 +241,326 @@ works:
   note: The Jesuits' own reports from New France, written after 1650; within this entry's
     window (1650-1814). Volume 35 and earlier are on the Society of Jesus shelf (1540-1650).
   source_file: jesuit-relations_thwaites-v40-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v41-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-41
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 41: Lower Canada, Iroquois:
+    1654-1656'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v41-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v42-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-42
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 42: Lower Canada, Iroquois:
+    1632-1657'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v42-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v43-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-43
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 43: Lower Canada, Iroquois:
+    1656-1657'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v43-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v44-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-44
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 44: Iroquois, Lower Canada:
+    1656-1658'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v44-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v45-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-45
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 45: Lower Canada, Acadia,
+    Iroquois, Ottawas: 1659-1660'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v45-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v46-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-46
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 46: Lower Canada, Ottawas,
+    Canadian Interior: 1659-1661'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v46-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v47-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-47
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 47: Iroquois, Lower Canada:
+    1661-1663'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v47-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v48-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-48
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 48: Lower Canada, Ottawas:
+    1662-1664'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v48-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v49-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-49
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 49: Lower Canada, Iroquois:
+    1663-1665'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v49-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v50-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-50
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 50: Lower Canada, Iroquois,
+    Ottawas: 1664-1667'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v50-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v51-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-51
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 51: Ottawas, Lower Canada,
+    Iroquois: 1666-1668'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v51-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v52-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-52
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 52: Lower Canada, Iroquois,
+    Ottawas: 1667-1669'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v52-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v53-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-53
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 53: Lower Canada, Iroquois:
+    1669-1670'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v53-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v54-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-54
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 54: Iroquois, Ottawas,
+    Lower Canada: 1669-1671'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v54-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v55-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-55
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 55: Lower Canada, Iroquois,
+    Ottawas: 1670-1672'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v55-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v56-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-56
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 56: Lower Canada, Iroquois,
+    Ottawas, Hudson Bay: 1671-1672'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v56-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v57-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-57
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 57: Hurons, Iroquois,
+    Ottawas: 1672-73'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v57-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v58-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-58
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 58: Ottawas, Lower Canada,
+    Iroquois: 1672-1674'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France, written after 1650; within this entry's
+    window (1650-1814). S-13 and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v58-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v59-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-59
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 59: Lower Canada, Illinois,
+    Ottawas: 1673-1677'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v59-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v60-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-60
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 60: Lower Canada, Illinois,
+    Iroquois, Ottawas: 1675-1677'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v60-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v61-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-61
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 61: All Missions: 1677-1680'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v61-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v62-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-62
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 62: Lower Canada, Iroquois,
+    Ottawas: 1681-1683'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v62-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v63-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-63
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 63: Lower Canada, Iroquois:
+    1667-1687'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v63-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v64-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-64
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 64: Ottawas, Lower Canada,
+    Iroquois, Illinois: 1689-1695'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v64-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v65-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-65
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 65: Lower Canada, Mississippi
+    Valley: 1696-1702'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v65-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v66-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-66
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 66: Illinois, Louisiana,
+    Iroquois, Lower Canada: 1702-1712'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v66-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v67-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-67
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 67: Lower Canada, Abenakis,
+    Louisiana: 1716-1727'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v67-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v68-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-68
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 68: Lower Canada, Crees,
+    Louisiana: 1720-1736'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v68-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v69-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-69
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 69: All Missions: 1710-1756'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v69-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v70-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-70
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 70: All Missions: 1747-1764'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v70-fra-eng_1896-1901.txt
+- row_id: jesuit-relations_thwaites-v71-fra-eng_1896-1901--the-jesuit-relations-and-allied-documents-thwaites-vol-71
+  work: 'The Jesuit Relations and Allied Documents (Thwaites), Vol. 71: Lower Canada, Illinois:
+    1759-1791; Miscellaneous Data'
+  author: jesuit-relations
+  locus: whole volume; add 12 to OCR line numbers for this file's own
+  role: tradition
+  confidence: provisional
+  note: The Jesuits' own reports from New France and, in the later volumes, from the Illinois
+    country and Louisiana, written after 1650; within this entry's window (1650-1814). S-13
+    and S-23 are not yet on the tree.
+  source_file: jesuit-relations_thwaites-v71-fra-eng_1896-1901.txt
 - row_id: lettres-edifiantes_memoires-de-la-chine-t19-fra_1781--lettres-edifiantes-et-curieuses-memoires-de-la-chine-tome-19
   work: 'Lettres edifiantes et curieuses: Memoires de la Chine, tome 19'
   author: lettres-edifiantes
@@ -212,6 +621,58 @@ works:
   note: The Duke of Modena's librarian describes the Paraguay reductions from the missionaries'
     letters and reports. An admirer's account from outside the Society, not its own voice.
   source_file: muratori_il-cristianesimo-felice-nelle-missioni-del-paraguai-ita_1743.txt
+- row_id: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839--san-luis-memorial-1768-guarani
+  work: Memorial of the cabildo of San Luis, 28 February 1768, in Guaraní (Parish, Buenos
+    Ayres, 1839, appendix no. 5)
+  author: parish-woodbine
+  locus: appendix no. 5, file lines 18463 to 18529 (host lines 18451-18517)
+  role: tradition
+  confidence: needs-ruling
+  language: grn
+  note: 'Written in Guaraní by the cabildo and caciques of the mission town of San Luis at
+    the expulsion of the Jesuits, asking the governor to leave the Fathers with them: the
+    Guaraní voice in its own language, printed by Parish in 1839. The Guaraní OCR loses accents;
+    quotations need the page image. The Spanish translation is in Hernández 1913, tomo II,
+    doc. 64.'
+  source_file: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839.txt
+- row_id: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655--relation-des-missions
+  work: Pelleprat, Relation des missions des PP. de la Compagnie de Jésus dans les Isles et
+    la terre ferme de l'Amérique (Paris, 1655)
+  author: pelleprat-pierre
+  locus: chapter VI on instructing the Negroes and enslaved Carib slaves at file lines 2322
+    to 2938 (host lines 2310-2926); the whole of the première partie from file line 491
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: 'Primary in its own language: a Jesuit missionary''s own report of 1655 on the mission
+    to the enslaved Africans and the Caribs in the French Antilles. OCR fair to good, so ready
+    to quote once checked against the scan.'
+  source_file: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655.txt
+- row_id: pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757--relacao-abbreviada-da-republica
+  work: Relacao abbreviada da republica dos Jesuitas (Lisbon, 1757, the record's year)
+  author: pombal-marques-de
+  locus: the Relacao (file lines 78 to 1960); attached documents from file line 1962
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: The Portuguese crown's printed manifesto against the Jesuits, giving its account of
+    the war of 1754-56; a primary witness to the crown's case, not a neutral account, and
+    the author is named only by the record. OCR fair to poor; quotations need the page image.
+    Held ahead of S-29.
+  source_file: pombal-marques-de_relacao-abbreviada-da-republica-dos-jesuitas-por_lisboa1757.txt
+- row_id: portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750--tratado-de-limites-de-madrid-1750
+  work: Tratado de limites das conquistas (Treaty of Madrid, 1750), Lisbon printing
+  author: portugal-espana
+  locus: the treaty articles (file lines 730 to 2017); Article XVI, the Uruguay villages and
+    the removal of the Indians (file lines 1354 to 1424)
+  role: context
+  confidence: needs-ruling
+  language: por
+  note: The treaty text itself, in Portuguese and Spanish, in the printing of its own year;
+    a primary document of the two crowns. It never names the Seven Towns; Article XVI speaks
+    of the villages on the east bank of the Uruguay. OCR fair; quotations need the page image.
+    Held ahead of S-29.
+  source_file: portugal-espana_tratado-de-limites-das-conquistas-1750-por-spa-lat_lisboa1750.txt
 - row_id: vieira_cartas-tomo1-por_1735--vieira-cartas-tomo-1
   work: Vieira, Cartas, tomo 1 (1735)
   author: vieira
@@ -320,3 +781,31 @@ works:
   note: The Jesuit preacher's sermons as printed at Lisbon in 1683; the Society's licence
     in the front matter is dated from Bahia. A printed text may differ from what was preached.
   source_file: vieira_sermoens-parte3-por_1683.txt
+- row_id: yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724--explicacion-de-el-catechismo
+  work: Explicación de el catechismo en lengua guaraní (Santa María la Mayor, 1724)
+  author: yapuguay-nicolas
+  locus: the preface on Yapuguay (host lines 222-257); the Bolaños prayers (268); the doctrines
+    (from 1412); the Breve explicación (21575)
+  role: tradition
+  confidence: needs-ruling
+  language: grn
+  note: A catechism explanation in Guaraní by a Guaraní cacique, printed at a reduction under
+    Jesuit direction, a primary source in its own language and the nearest thing the Library
+    holds to a Guaraní voice; the OCR is fair to poor and the Guaraní forms need the page
+    image before they are quoted. Held ahead of S-28 (the Paraguay river missions to 1650)
+    and the Society of Jesus 1650-1814 world.
+  source_file: yapuguay-nicolas_explicacion-de-el-catechismo-en-lengua-guarani-grn-spa_santa-maria-la-mayor1724.txt
+- row_id: yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727--sermones-y-exemplos
+  work: Sermones y exemplos en lengua guaraní (San Francisco Xavier, 1727, the record's year)
+  author: yapuguay-nicolas
+  locus: the licences (host lines 46-88); the Christmas sermon (103); the sermon of San Francisco
+    Xavier (6067); the exempla for Lent (8326)
+  role: tradition
+  confidence: needs-ruling
+  language: grn
+  note: A book of Guaraní sermons printed at a reduction and attributed to a Guaraní author
+    under Jesuit direction, a primary source in its own language; the attribution to Yapuguay
+    is the title page's and the record notes that Restivo may have been the editor; the OCR
+    is fair to poor and the Guaraní needs the page image before it is quoted. Held ahead of
+    S-28 (the Paraguay river missions to 1650) and the Society of Jesus 1650-1814 world.
+  source_file: yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727.txt

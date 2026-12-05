@@ -1,0 +1,18 @@
+source_file: monastier_histoire-eglise-vaudoise-t2-fra_delay1847.txt
+assignments:
+- row_id: monastier_histoire-eglise-vaudoise-t2-fra_delay1847--antoine-monastier-histoire-de-l-eglise-vaudoise-tome-2-paris
+  work: 'Antoine Monastier, Histoire de l''Église vaudoise, tome 2 (Paris: Delay; Toulouse: Tartanac,
+    1847)'
+  author: monastier
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter XXIII (the massacres
+    and the treaty of Pignerol) from file line 115; Chapter XXV (the Return) from file line 3785; the
+    appendix of old Waldensian writings from file line 9693
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: A history of the Waldensian church by a pastor of Vaudois origin, 1847. Tome 2 runs from the massacres
+    and the treaty of Pignerol through the exile, the Return of 1689, the eighteenth century and the French
+    period to 1846, and prints an appendix of geography, statistics and old Waldensian writings. It is
+    a nineteenth-century history, not a source of the period. Held ahead of S-18.
+  language: fra

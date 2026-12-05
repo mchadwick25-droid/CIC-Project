@@ -1,0 +1,14 @@
+source_file: marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt
+assignments:
+- row_id: marie-de-l-incarnation-quebec_lettres-fra_billaine1681--lettres-1681
+  work: Marie de l'Incarnation, Lettres (Paris, 1681)
+  author: marie-de-l-incarnation-quebec
+  locus: the whole file; the historical letters from file line 14229
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: provisional
+  note: The Ursuline founder's own letters from Quebec from 1639, in the first printing. Most of the letters
+    in the first years fall within this entry's window (1610-1650); the later ones do not. Fair OCR beside
+    the damaged Richaudeau volumes.
+  language: fra

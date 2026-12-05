@@ -1,0 +1,12 @@
+source_file: golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911.txt
+assignments:
+- row_id: golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911--istoriia-russkoi-tserkvi-t2-second-half
+  work: 'Е. Голубинскій, История русской церкви, Періодъ второй, Московскій, т. II, вторая половина (Москва: Синодальная Типографія, 1911)'
+  author: golubinskii
+  locus: 'The Kazan eparchy passages at file lines 1108-1109, 1298-1299, 1383-1385 and 1530-1531 (a brief mention of the founding of the see in 1555, with a cross-reference to the first half-volume, and a footnote that Gurii was chosen by lot). Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - russian-church-stoglav-to-nikon
+  role: context
+  confidence: provisional
+  note: 'A scholarly later history of the Russian church. This half-volume holds only short Kazan passages; the main account of the Kazan see is in the first half-volume, which is not in the Library. Context only. Held ahead of S-42.'
+  language: rus

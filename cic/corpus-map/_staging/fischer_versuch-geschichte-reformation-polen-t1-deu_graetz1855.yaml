@@ -1,0 +1,12 @@
+source_file: fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855.txt
+assignments:
+- row_id: fischer_versuch-geschichte-reformation-polen-t1-deu_graetz1855--versuch-reformation-polen
+  work: 'G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 1 (Grätz: Streisand, 1855)'
+  author: fischer
+  locus: 'The whole volume: file lines 13-16382 (a host line number minus 130 gives this file''s line number; the preface at file line 163 and the title page at file lines 45-97), with the Sandomierz synod at file lines 7595 and 7866 and the Anhang at file line 12721.'
+  atlas_ids:
+  - anti-trinitarian-currents-servetus-polish-brethr
+  role: context
+  confidence: needs-ruling
+  note: 'A later history (nineteenth century) in German, not a document of the period; it treats the anti-Trinitarians. The Fraktur OCR is fair to poor, so use it to find passages and read them in the page images. Held ahead of S-05.'
+  language: deu

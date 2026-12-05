@@ -1,0 +1,18 @@
+source_file: new-jerusalem-church_liturgy-eng_philadelphia1822.txt
+assignments:
+- row_id: new-jerusalem-church_liturgy-eng_philadelphia1822--liturgy-of-the-new-jerusalem-church-recommended-to-the
+  work: Liturgy of the New Jerusalem Church, recommended to the Societies of the New Church in the United
+    States
+  author: new-jerusalem-church
+  locus: from file line 95 (the Liturgy; Articles of Faith from file line 2336; Baptism of Infants from
+    file line 2531; Holy Supper from file line 3086); the Hymns from file line 3978; the book proper ends
+    at file line 15203, and the undated newspaper clippings that follow are not part of it
+  atlas_ids:
+  - swedenborgian-new-church
+  role: tradition
+  confidence: needs-ruling
+  note: The New Church's own liturgy and hymn book for the American societies (Philadelphia), of 1822,
+    after the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. The year rests on
+    the host record and the era year 66, as the title-page digits are garbled. Held ahead of S-21.
+  language: eng

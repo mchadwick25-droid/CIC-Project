@@ -1,0 +1,11 @@
+source_file: jones-peter_life-and-journals-of-kahkewaquonaby_1860.txt
+assignments:
+- row_id: jones-peter_life-and-journals-of-kahkewaquonaby_1860--life-and-journals
+  work: Peter Jones, Life and Journals of Kah-ke-wa-quo-na-by (1860)
+  author: jones-peter
+  locus: the whole text; his brief account of himself from file line 110
+  atlas_ids:
+  - nineteenth-century-methodism
+  role: tradition
+  confidence: needs-ruling
+  note: An Ojibwe (Mississauga) Methodist missionary's own journals, from the 1820s, printed 1860. S-23 is not yet on the tree; whether the entry takes the text is the tree's question. OCR good.

@@ -1,0 +1,11 @@
+source_file: sumner_memoirs-of-the-pilgrims-at-leyden_1845.txt
+assignments:
+- row_id: sumner_memoirs-of-the-pilgrims-at-leyden_1845--memoirs-of-the-pilgrims-at-leyden
+  work: Sumner, Memoirs of the Pilgrims at Leyden (1845)
+  author: sumner
+  locus: the whole file
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: A short study of 1845 with extracts from the Leyden registers. Context only. Held ahead of S-01.

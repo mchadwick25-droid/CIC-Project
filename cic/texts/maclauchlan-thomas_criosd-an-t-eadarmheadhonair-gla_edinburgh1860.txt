@@ -1,0 +1,789 @@
+Title: Criosd an t-eadarmheadhonair 'n a Righ: searmoin mu fhianuis Eaglaise Saoire na h-Alba, a rinneadh ann an Eaglais Shaoir Ghaidhealach Dhuneidin, air a cheud la de 'n bhliadhna 1860 (title leaf, host lines 27-38; the sermon text is Luke xxiii. 2, host line 81)
+Creator: 'Tomas M'Lachlainn' (Thomas Maclauchlan), minister of the Free Church of Scotland (title leaf, host lines 41-43, where the OCR of the office is garbled: 'MINIMDKAK NA H-KAdLAISE SAOIHK t: AIIlllKA I.AICII.' and the rest of the line cannot be read). The preface is signed 'T. M'L.' (host line 65). The host record gives Maclauchlan, Thomas, 1816-1886
+Publisher: Edinburgh (Duneidin): the printer's line reads in the OCR 'CLOHHUAILTK xVIKSON EOIN M'LAUIiAINN' (title leaf, host lines 46-47), partly illegible; the host record gives [Edinburgh: s.n.]
+Publication Date: 1860 ('MDCCCLX', title leaf, host line 53, OCR 'MDCGC L X.'; the sermon is dated 'air a cheud la de 'n bhliadhna 1860', host line 38, and the preface 'Duneidin, Ceud mios na bliadhna 186[0]', host lines 68-71). The host record gives 1860.
+Rights: Public Domain (pd-us-by-date: published 1860). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The record carries http://creativecommons.org/licenses/by-nc-sa/2.5/scotland/, added by the uploading library to its scan; it cannot restrict a text published in 1860. No other scan of this edition was found (searched: archive.org advancedsearch on the title words found only this item), so the text is taken on its date because a website's own restriction does not override the law; the uploader adds no text of its own to the djvu.txt. The book prints no copyright line.
+Language: gla
+Source: archive.org item criosdteadarmhea00macl (a National Library of Scotland copy, as the record's contributor and sponsor give), full text from the item's own djvu.txt at https://archive.org/download/criosdteadarmhea00macl/criosdteadarmhea00macl_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (41,058) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The host adds no preamble or banner; the OCR before the title leaf (host lines 1-24) is stray marks and a shelf mark. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year is 1860. A search of the OCR for years from 1931 to 2029 and for 'copyright', 'reproduction', 'all rights reserved' found nothing; the text ends with the word 'Amen' (host line 777).
+Content note: Title leaf (host lines 27-53); a short preface (56-71) saying the sermon is printed at the request of some who heard it; the sermon, 'Criosd an t-eadarmheadhonair 'n a Righ' (74-777), on Luke xxiii. 2 (81), with numbered points at host lines 149, 211, 255 (2., 3., 5.), 437, 474, 507 (2., 3., 4. of a later head) and a closing exhortation in two points (the second at 768). OCR good; the title leaf's printer and office lines are garbled.
+
+______________________________________________________________________
+
+^^^H 
+
+■^^;^%''.' 
+
+Hi^'''^  '"'-■■■: . 
+
+w . 
+
+■1     .  ''     ' 
+
+
+,v\  •^•■..•;'i."' 
+■■"■   ':^mV,>>^- 
+
+,*»  j  "'■  '*/o«. 
+
+
+7. 
+
+
+ri^- ' 
+
+
+WM.  zs. 
+
+
+^^HfOBI)  AN  T-EADARMHEADHONAIR 
+'N  A  RIGH. 
+
+
+SEAKMOm 
+
+
+FHIANUIS  EAGLAISE  SAOIRE  NA  H-ALBA,  A  RINNEADH  ANN 
+
+AN  EAGLAIS  SHAOIR  GHAIDHEALAICH  DHUNEIDIN, 
+
+AIR  A  CHEUD  LA  DE  'N  BHLIADHNA  1860. 
+
+
+TOMAS  M'LACHLAINN, 
+
+MINIMDKAK  NA  H-KAdLAISE  SAOIHK  t:  AIIlllKA  I.AICII. 
+
+
+DTTNEIDIN: 
+CLOHHUAILTK  xVIKSON  EOIN  M'LAUIiAINN. 
+
+
+f 
+
+
+MDCGC  L  X. 
+
+
+Tha  an  t-searmoin  so  air  a  cloljlmaladh  air  iarrtus  cuid 
+de  na  dh'èisd  rithe,  le  dùrachd  agus  ìiruuidh  gum 
+beannaich  an  Tighearn  dhoibhsan  a  chual'  e,  agus  do  a 
+luchd-leughaidh  air  feadh  na  Gaidhealtachd,  an  t-iomradh 
+a  tha  air  a  dheanamh  iunte  as  ìir  air  firinnibh  do  'n  tug 
+a  mhòr  chuid  d'  an  luchd-diithcha  aonta  cho  ealamh,  agus 
+ris  am  bheil  iad  a  leantuinn  le  eud  cho  beò. 
+
+
+T.  M'L. 
+
+
+Ddneidin, 
+
+Cedd  mios  na  bi.iadhna 
+•     186U. 
+
+
+CRIOSD  AN  T-EADARMHEADHONAIR 
+■N  A  RIGH. 
+
+
+k 
+
+
+Luc.  xxiii.  2. — "  Ag  ràdh  gur  e  fein  Criosd  an  rìgh." 
+
+Cha  d'  aidich  an  saoghal  riamh  le  toil  gur  rlgh  Criosd. 
+Cha-n  iirrainn  luchd-riaghlaidh  aimsireil  amharc  air  riogh- 
+achd  eile  'bhi  'n  am  measg,  nach  buin  doibh  'us  nach  'eil  a 
+deanamh  gnothuch  riu,  ach  le  mi-thlachd.  Agus  is  fhad 
+o  nochd  am  mi-thlachd  ud  e  fèin.  Bha  e  ann  ri  linn 
+còmhnuidh  Chriosd  air  an  talamh,  agus  cha  ruigear  a 
+leas  mar  dhearljhadh  air  so  ach  briathran  stèidh  ar  teagaisg. 
+Bha  na  h-Iudhaich  miannach  aii'  Criosd  a  chur  gu  bàs, 
+agus  ciod  e  an  àirde  a  ghabh  iad  ?  Chuir  iad  as  a  leth  'am 
+fianuis  an  Uachdarain  gun  do  ghabh  e  air  'bhi  'n  a  rìgh. 
+Cha  duilich  a  bhi  tuigsinn  mar  a  chuairtich  iad  a  chrioch 
+mharbhtach  a  bh'  a^ca,  no  mar  a  chuir  iad  seòl  anns  na 
+coinnimhean  uaigneach  aca  air  an  rùn  a  chur  'an  guiomh. 
+Bhitheadh  cuid  air  son  aon  àirde  'us  cuid  airson  àirde  'eile, 
+ach  faodaidh  sinn  a  chreidsinn  gun  robh  iad  anu  de  'n 
+dream  a's  glice  'bha  'n  am  measg,  a  bheireadh  a  chomhairle 
+dhoibh  a  thoirt  am  fianuis  an  Uachdarain  mar  neach 
+a  ghabh  air  bhi  'n  a  rìgh,  agus  aonta  an  lagha  fhaotainn 
+do  na  bhàs  a  dh'  fhuilingeadh  e.  Agus  bu  mhaith  bha 
+fios  aca  gur  ann  bu  docha  g\in  ruigeadh  iad  air  na  bha  uatha, 
+'us  am  mioruin  aingidh  bhi  air  a  sliàsuchadh,  nam  b'ann 
+
+
+mar  sud  a  tliigeaJh  iad  air.  Dh'  fhaodadh  iad  'chur  as  a 
+leth  guu  d'  agair  e  bhi  'n  a  fliàidh,  ach  cha  mhòr  feart 
+bheireadh  Pilat  air  sin  ;  bu  bheag  aigesan  ciod  e  cho 
+lionmhor  's  a  bha  an  cuid  fàidhean,  Cha  l)heanadh  sin 
+ri  cumhachd  no  ri  c\s  na  rioghachd  Romanaich.  No  dh' 
+fhaodadh  iad  'ràdh  gun  robh  e  a  gabhail  air  bhi  'n  a 
+shagart.  Ach  bu  bheag  aig  Pilat  ged  chuireadh  iad  aon 
+eile  ri  aireamh  an  cuid  sagartan,  agus  an  cuid  iobairtean. 
+Cha  bhitiieadh  spèis  aig  uachdaran  Romanach  do  na 
+nithean  ud,  agus  bha  na  h-Iudhaich  ro  ghhce  gu  fàth 
+casaid  a  dheanamh  dhiubh.  Ach  an  uair  a  chuir  iad  an 
+ire  dha  gun  robh  e  ag  ràdh  gum  bu  righ  e,  Iju  ni  eile  sin. 
+Bha  ni  an  sin  'bha  beantuinn  ri  còirichean  Cheasar.  Bha 
+ni  an  sin  a  bha  beantuinn  ri  maith  na  rioghachd,  agus 
+'cur  cumhachd  na  Roimh  'an  cunnart;  agus  sin  gu 
+h-àraidh  'measg  sluaigh'bha,mar  na  h-ludhaich,anabarrach 
+uile  mithoihchte  fo  riaghladh  arduachdarain  na  Roimh, 
+agiis  a  bha  ealamh  aig  àm  air  bith,  gu  oidheirp  a  thabhairt 
+air  iad  fhèin  a  shaoradh  o  a  riaghladh.  Dh'  èisd  Pilat  ris 
+a  chasaid,  agus  ged  a  tlia  ao1)har  a  bhi  creidsinn  gun 
+robh  na's  nio  dh'  eagal  air  as  fhèin,  mo  do  fliior  mhoth- 
+achadh  air  cunnart  a  bhi  ann  do  Cheasar,  thug  e  mach  a 
+bhinn,  agus  cheusadh  an  Tighearn  glòrmhor  airson  gun 
+dul)hairt  e  gum  bu  Rìgh  e.  Agus  b'  fhior  an  casaid; 
+bu  R\gh  e ;  agus  is  Righ  f hathasd  c,  agus  bitliidh  e  'n  a 
+Righ,  an  uair  'bhitheas  rioghachdan  an  t-saoghail  so  air 
+dol  seachad  mar  an  ceò. 
+
+Ach  amhairceamaid  air  na  tha  air  fhilleadh  ann  an 
+Criosd  bhi  'n  a  Rìgh. 
+
+1 .  Tha  Criosd,  mar  is  Dia  e,  'n  a  Rìgh  air  na  h-uile  ni  a 
+th'  ann.     "Tha  do  righ-chaithir,  0  Dhè,  gu  saoghal  nan 
+
+
+saoghal."  "  Is  e  clealradh  giòire  an  Athar,  agus  dearbh 
+iomhaidh  a  phearsa,  agus  tha  e  a  cumail  na  h-iiile  ni  suaa 
+le  focal  a  chumhachd."  Mar  is  Dia  e,  is  èigin  gun 
+righich  e  os  cionn  na  h-uile  bith;  feumaidh  'uachdaranachd 
+bhi  cho  farsuinn  ris  a  chmthachadh.  Ach  cha  ruigear  a 
+leas  fuireach  air  so.  Aidichear  an  fhìrinnse  leis  gach  neach 
+a  tha  'creidsinn  ann  a  bhith  mar  Dhia. 
+
+2.  Tha  Criosd,  mar  eadarmheadhonair,  n  a  Rìgh  air  na 
+h-uile  ni  a  th'  ann.  "  Chunnaic  mi  ann  an  aislingiljh  na 
+h-oidhche,  aous  feuch,  thainio;  neach  cosmhuil  ri  mac  an 
+duine  le  ueulaibh  nèimh,  agus  thainig  e  chum  Aosda 
+nan  laitheau  agus  thug  iad  e  dlù  'n  a  làthah\  Agus  thug- 
+adh  dha  uachcbanachd,  agus  glòir,  agus  rioghachd,  chum 
+gim  d'  thugadh  na  h-uile  shluagh,  chinneacha,  agus 
+theanganna  dha  seirbhis :  'uachdranachd,  is  uachdranachd 
+shiorruidh,  nach  siubhail  thairis  i,  agus  a  rioghachd  cha 
+sgriosar  i,"  Dan  vii.  13,  14.  Cha-n  e  mhain  gu  bheil  àrd- 
+thighearnas  aig  mar  Dhia,  ach  mar  an  Dia-duine,  agus 
+sin  cha-n  ann  a  mhàin  os  ceann  'eaglaise,  ach  os  ceann  na 
+h-uile  bith, — rioghachdan,  daoine,  agus  gach  dùile  eile. 
+Mar  so  leughar,  gun  do  chuir  Dia  e  "  gu  ro  àrd  os  ceann 
+gach  uile  uachdranachd,  agus  cumhachd,  agus  neirt  agus 
+tighearnais,  agus  gach  ainme  a  dh'  ainmichear,  cha-n  e 
+mhàin  's  an  t-saoghal  so,  ach  's  an  t-saoghal  ri  teachd  mar 
+an  ceudna."  Agus  a  thuilleadh  air  sin,  "  chuir  e  na 
+h-uile  nithean  fo  a  chosaibh."  Agus  chum  leigeadh 
+fhaicinn  gur  ann  do  a  ghloir  eadarmheadhonaireil  a 
+bhuineas  an  uachdranachd  so,  tha  e  air  innseadh  ann  an 
+coimhcheanoail  ris  na  briathraibh  ud,  's  am  bheil  iomradh 
+air  a  dheanamh  air  neo-chriochnachd  a  thighearnais,  gun 
+"  d'  thug  se  e  gu  bhi  'n  a  cheann  os  ceann  nan  uile 
+
+
+nithean  do  'n  eaglais,  a  tlia  'n  a  corp  aige.  Tha  so  a 
+teagasg  gu  bheil  an  t-Eadarmheadhonair  glòrmhor  'n  a 
+rìgh  os  ceann  nan  uile  nithean,  agus  gum  feum  gach  dùile 
+lilbadh  fa  chomhar  'uachdrauachd.  Air  an  aobhar  so,  's 
+ann  trid  Chriosd  mar  Eadarmheadhonair  tha  "  righrean  a 
+righeachadh,  agus  prionnsachan  ag  orduchadh  ceartais." 
+Tha  cumhachd  luchd-riaghlaidh  àimsireil,  agus  an  còii'  air 
+ùmhlachd  fhaotainn  a  sruthadh,  cha-n  ann  a  mliàin  o 
+Chi'iosd  mar  Dhia,  ach  troimh  Chriosd  mar  an  t-eadar- 
+mheadhonair.  Faodaidh  cuid  adhaoine  bhidiombach  air  an 
+teagasg  so,  ach  cha-n  atharraich  sin  an  fhìrinn,  agus  tha  e 
+soilleir  o  'n  fhìriun  so  mar  a  chuir  an  t-Athair  dion  mu 
+ghlòii-e  a  mhic,  agus  mu  theàruinteachd  eaglaise  ann  a 
+bhi  'cur  na  h-uile  ni  fo  thighearnas  Chriosd. 
+
+Tha  an  fhìrinn  so  air  a  fiUeadh  ann  an  Criosd  bhi  air 
+air  a  chomharrachadh  'n  a  Bhreitheamh.  Fhnair  e  an 
+dreuchdsa  mar  a  thuigear  o  Rom.  xi.  16,  "  Bheir  Dia  breth 
+air  nithibh  uaigneach  dhaoine  trid  losa  Criosd,"  agus  o 
+2  Tim.  iv.  1, — "  An  Tighearn  losa  Criosd  a  bheir  breth 
+air  na  beothaibh  agus  air  na  mairbh,  aig  a  theachd 
+dealrach,  agus  ann  a  rioghachd."  Mar  so  tha  cumhachd 
+breithimh  aig  Criosd.  Is  e  earrainn  de  a  gldoir  e ;  agus 
+sin,  cha-n  ann  a  mhàin  mar  bhreitheamh  'eaglaise,  ach 
+mar  bhreitheamh  nan  uile  dhaoine.  Is  ann  air  a  rìgh- 
+chai''hir  eadarmheadhonaireil  a  shuidhease  'n  uair  a  bheir 
+e  breth,  Is  ann  'an  sin  a  dhìteas  e  a  naimhdean,  is  ann 
+'an  sin  a  shaoras  e  a  phobuU.  Agus  cha-n  urrainn  a 
+chumhachd  mar  bhreitheamh  thighinn  o  ni  air  bith  ach 
+'uachdranachd  mar  rìgh.  Is  ann  do  brìgh  'us  gun  d' 
+fhuair  e  tighearnas  os  ceann  nan  aindiadhach  tha  udurras 
+
+
+aig  chiim  breth  a  thoirt  a  mach  'n  an  aghaidh ;  do  bhrìgh 
+'us  gur  e  "  Eìgh  nan  rìgh,  agus  Tighearn  nan  tighearn." 
+
+3.  Is  e  Criosd  Rìgh  na  h-eaglaise.  Tha  so  air  fhill- 
+eadh  ann  e  bhi  'n  a  cheann  dith.  Tha  tuilleadh  'us  sin 
+ann,  ach  tha  sin  ann.  Agus  tha  an  righeachadh  so  os 
+ceann  'eaglaise  dealaichte  o  gach  uachdranachd  eile  a  th' 
+aig,  a  chionn  's  gu  bheil  i  air  a  h-aonadh  ris — ^gur  earrainn 
+d'  a  chorp  i.  Tha  e  fhèin  a  cur  so  'an  cèill.  "  Is  mise  an 
+fhionan,  sibhse  na  geugan,"  mar  gun  abradh  e  "  is  earrainn 
+diomsa  sibhse."  Cha-n  'eil  Criosd  mar  eadarmheadhonair 
+coimhlionta  as  eugmhais  ua  h-eagiaise,  ni  mo  tha  ise  coimh- 
+liontaaseugmhaisChriosd,mar  nach'eil  an  corp  coimhlionta 
+as  eugmhais  a  chinn,  no  an  ceann  as  eugmhais  a  chuirp. 
+Ach  tha  so  r'a  thuigsinn,  'n  uair  tha  iad  mar  so  'n  an  aon 
+agus  ceann  air  a  cLur  air  an  iomlanachd  giòrmhor  ;  cha-n 
+6  corp  na  h-eaglaise  a  th'  ann,  ach  corp  Ciiriosd,  chum 
+gum  bitheadh  Criosd  mar  na  h-uile  agus  anns  na  h-uile. 
+Agus  is  le  Criosd  an  corp  so  air  dhòigh  tri-finte.  Is  leis 
+e  a  chionn  gur  e  a  chruithear  e,  mar  is  leis  na  h-uile 
+bith  eile  air  neamh  'us  air  thalamh.  Is  leis  e  a  chionn 
+gun  do  cheannaich  e  e.  Agiis  bu  mhòr  an  luach!  "  Cha 
+b'ann  le  nithibh  truaillidh  mar  a  tha  òr  agus  airgiod,  ach 
+le  fuil  phriseil  Chriosd  mar  uan  gun  smal  gun  phreasadh." 
+Is  maith  dh'  fhaodas  e  a  chuid  fhèin  'radh  ris.  Is  leis  e 
+thaobh  a  bheo-aonaidh  a  th'  aige  ris.  Is  le  Criosd  a 
+phobuil  mar  is  le  duine  a  ghairdean,  a  làmh,  a  chos ;  mar 
+a  bhuineas  geug  do  'n  chraoibh  air  a  Ijheil  i  'fàs,  no  mar 
+bhuineas  earrainn  àraidh  d  'i  do  'n  rioghachd  ris  am  bheil 
+ceangail  aice.  Cha-n  e  mhàin  gun  do  theàruinn  e  iad,  ach 
+rinn  e  earrainn  dheth  fhèin  diubh.  Agus  is  ann  an  so  a 
+gheibhearfàthsàbhailteachd'eaglaise.  Tha  i  sàbhailtonatha 
+
+
+esan  sàbhailt.  "  A  chiomi  gii  bheil  mise  beò,  bithidh  sibhse 
+beò  mar  an  ceudna."  Tha  i,  cha-n  e  mhàin  air  a  teàrnadh 
+leis,  ach  tha  i  air  a  teàrnadh  ann.  Agus  is  ann  an  so  a 
+gheibhear  fàth  cunnart  a  naimhdean.  Is  e  clach  a  shiil 
+'i,  oir  is  e  cuibhrionn  dheth  fhèin  i.  An  neach  a 
+bheanas  rithse,  tha  e  'beantuinn  ri  Criosd.  Gach  eas- 
+urram  a  gheibh  ise,  is  easurram  e  do  Chriosd.  Cha-n 
+fhaod  aon  neach  Ijuintinn  gu  h-olc  ris  an  aon  a's  suaraich 
+de  bhuill  'eaglaise,  gun  a  bhi  buintinn  gu  h-olc  ri  Criosd, 
+agus  mar  sin  'g  a  fhàgail  fhèin  Ijuailteach  d'a  fheirg 
+lasraich.  Is  e  am  peacadh  ud,  peacadh  na  muinntir  a  lot 
+a  làmhan  agus  a  chliabhaich. 
+
+5.  Tha  Criosd  mar  an  ceann  'n  a  Righ  os  ceann  na 
+h-eaglaise  neofhaicsinnich.  Is  e  glòire  nam  ball  aicese  air 
+mliodh  àraidh,  gur  e  "ceann  na  h-uile  duine  Criosd."  Is  ann 
+do  Chriosd  tha  iad  uile  a  toirt  gràidh  agus  timhlachd.  Ach 
+cha-n  èirich  eadardhealachadh  baraile  'measg  luchd-aid- 
+eachaidh  thaoljh  napuinnge  so,agus  marsin  tha  e  ro  fharasd 
+an  t-aideachadh  a  dheanamh.  Is  iongantach  cho  ealamh 
+'s  a  gheibhear  daoine  air  aideachadh  mòr  a  dheanamh  'n 
+uair  nach  bi  cunnart  ann.  Ach  cha-n  ann  ris  an  eaglais 
+neofhaicsiiniich,  niar  a  tha  i  neofhaicsinneach,  a  dh'  earb 
+Criosd  fianuis  fliaicsinneach  na  h-eaglaise.  Cha  b' 
+urrainn  e  l:)hi  'us  gu  bheil  i  neofhaicsinneach,  agus  mar 
+sin  'an  tomhas  mòr,  neo-aithnichte.  Cha  ghabh  e  àicheadh 
+gu  bheil  an  eaglais  dhiomhair  am  measg  na  h-eagiais' 
+f  hoUaisich,  ach  cha-n  ann  mar  a  tha  i  diomhair  a  dh'  earbadh 
+'aobhar  follaiseach  rithe.  Faodaidh  an  Tighearn  gnothuch 
+a  dheanamh  r'a  eagiais  dhiorahair  o-n  is  aithne  dha  i,  ach 
+cha-n  urrainn  daoine,  mur  gabh  iad  orra  gun  d'  thoir  iad 
+breth  air  a  chridhe. 
+
+
+6.  Is  e  Criosd  ceann  agus  Eìgh  na  h-eaglaise  faicsinnich. 
+Cha-n  'eil  e  an  comas  clhuinn  'dhol  stigh  anns  an  ni  mu 
+'m  bheil  an  t-Abstol  ag  ràdh  giu-  diomhaireachd  e — an 
+t-aonadh  'tha  eadar  an  eaglais  agus  Criosd.  Ach  a  thaobh 
+aonaidh  na  h-eaglaise  neofhaicsinnich  ris,  faodar  a  ràdh 
+gu  bheil  ceangail  aig  gach  ball  dhi  air  leth  ri  Criosd; 
+agus  a  thaobh  na  h-eaglaise  faicsinnich,  gur  ann  tha  an 
+eagiais,  mar  aon  chomunn,  air  a  h-aonadh  ris  ;  ionnan  'us 
+mar  a  bha  shiagh  Israeil.  Bha  iadsan  mar  shhochd  'n  an 
+sluagh  aig  an  Tighearn,  ach  cha  ghabhadh  e  ràdh  gum  bu 
+cheann  e  do  na  h-uile  duine  bha  dhiubh.  Nam  bitheadh 
+sin  mar  sin,  b'èigin  a  ràdh  gum  bu  cheann  spioradail  e  air 
+Corah  agus  air  Achan.  Ach  ged  nach  bitheadh  sin  rèir  na 
+firinn,  tha  e  fior  nach  'eil  Còrah  agus  Achan  bhi  'n  am 
+measg  'n  a  chomharradh  nach  b'esan  ceann  giòrmhor  a 
+phobuill-cimihnant,  Israeil.  An  uair  a  bha  an  Slanuidhear 
+beannaichte  flièin  air  an  talamh,  b'iad  an  dà  dlieisciobul 
+deuff  an  eao;lais  fliaicsinneach.  Dhiubh  sin  bha  aon  f hear 
+neo-dhìlis ;  gidheadh,  bhuin  an  Ceann  gHc  ris  mar  a  bhuin 
+e  ri  càch.  Dh'agair  e  bhi  mar  cheann  aig,  mar  aig  na 
+deisciobluibh  eile  ;  agus  ann  an  toirt  seachad  a  chuid 
+aitheantan  dhoibh,  fhuair  e  òrdugh  mar  a  fhuair  na 
+deisciobuil  eile.  'Nuair  a  thubhairt  e,  "Rachaibhse  uime 
+sin  dh'  ionnsuidh  na  h-uile  cinneach  'g  am  baisteadh,"  cha 
+d'thubhairt  e  nach  robh  an  aithnese  do  ludas.  Is  ann  mar 
+Rìgh  thug  e  seachad  i,  ach  labhair  i  ris  an  fhearbrathaidh 
+mar  a  labhair  i  ri  càch ;  agus  cha-n  'eil  sinn  a  faicinn  gun 
+robh  sochairean  faicsinneach  aig  a  chuid  eile  de  na 
+deisciobhiibh,  nach  d'ràinig  esan  ah'  a  chòir  bhi  aige  dhiùbh 
+mar  a  rainig  iadsan.  Am  bheil  sinn  a  faicinn  gur  ann 
+ris  an  easlais  neofhaicsinnich  tha  briathran  Chriosd  mar  is 
+
+
+10 
+
+tric  a  labliairt  1  Is  fada  uaith  ;  ach  so  tha  e  a  leigeadh 
+ris  le  soiUeireachd,  nach  deanar  an  eaglais  neofhaicsinneach 
+aithnichte  le  dearbhachd  oiis  an  tig:  an  la  mòr.  Ann  an 
+samliladh  an  achaidh  a  chuireadh  le  criothnachd,  'us  anns 
+na  chuir  an  namhaid  cogal,  1)ha  na  seirbhisich  airson  gum 
+bitheadh  an  cogal  air  a  spionadli  à  bun  air  ball,  ach  cha  do 
+cheadaich  an  Tighearn  sin,  ach  dh'aithn  e  fuireach  ach  an 
+tigeadh  am  fogharaidh,  'us  an  sin  ghaljhadh  iad  roinn. 
+Is  iomadh  neach  chuir  e  fhèin  gus  an  eaghiis  neo-fhaicsin- 
+neach  a  dheanamh  mach,  ach  ge  tric  's  bha  iad  air  am 
+mealladh,  a  faotainn  na  muinntir  a  's  mo  anns  na 
+chuir  iad  de  dhòchas,  glè  thric  "  'n  an  uaighibh  gealaichte 
+làn  de  chnamhan  dhaoine  marbh."  ]\[ar  'eil  Criosd  'na  rìgh 
+os  ceann  na  h-eaglaise  faicsinnich,  is  ionnan  e  agus  ged 
+nach  bitheadh  ceannas  idir  aige,  thaobh  fianuis  fhollasaich 
+na  h-eaglaise.  Oir  co  is  urrainn  an  neach  innseadh  do  'm 
+buin  an  fhiauuis  a  thogail?  Tha  creidmhich  gu  tric  iad 
+fhèin  aun  an  amharus  mu  thimchioll  an  cor,  agus  bithidh 
+daoine  eile  'g  an  cur  an  amharus  'n  uair  a  chi  iad  an 
+anmhuinneachd  agus  an  teachd-gearr.  Co  is  urrainn 
+innseadh  co  air  a  leigeadh  cudthom  an  dleasdanais  ì 
+Tha  e  soilleir  mu  their  sinn  nach  'eil  Criosd  'n  a  cheann 
+ach  air  an  eaglais  neo-fliaicsinnich,  gur  ionnan  sin  agus 
+a  bhi  ag  àicheadh  uachdranachd  idir  bhi  aig  aii'  'eaglais 
+anns  an  t-saoghal. 
+
+Tha  fios  againn  gu  bheil  iad  ann  'tha  ag  cumail  a  mach 
+gur  ann  air  an  eaglais  dhiomhair  a  mhàin  tha  Criosd  'n  a 
+Rìgh,  agus  gu  bheil  iad  ag  agradh  bhi  na  's  ro  spioradail, 
+a  chionn  a  bharail  ud  a  bhi  aca.  Tha  samhladh  againn 
+air  a  so  anns  an  Ardeasbuig  Leighton,  duine  a  chuir  cid 
+ri  fianuis  eagiais'  nah-A]l)a,  'n  a  ìa.     Blia  cuid  a  faotainn 
+
+
+»: 
+
+
+11 
+
+coire  dlia  airson  nach  robh  e  'searmonachadh  air  cor  an  la. 
+"  Uh  !"    ars'   esa   gii  ciùine,  "  'n  uaii'  a  tha  leithid    dh' 
+aireimh  agaibh  fhèin  a  searmonachadh  mu  chor  an   la, 
+nach  fhaod  sibh  leigeadh  le  aon  blu'àthair  bochd   'bhi 
+'searmonachadh  mu  chor  an  anama,'us  a  bhithbhuantachd." 
+Bha  neid  na  spioradalachd  air  na  briathraibh,  ach  's  e  bh' 
+ann  comhdach  do  mhidhilseachd  ri  aghaidh  dleasdanais. 
+Agus  is  tric  a  chithear  daoine  a  deanamh  aideachaidh 
+mhòir  mar  mheadhon  folaich  air  an  eucoir,  a  gabhail  orra 
+bhi    dìleas    do  Chriosd  gu  h-uaigneach,  agus  gu  bheil 
+comimn  aca  ris,'s  an  dearbh  àm  anns  a  bheil  iad  aleigeadh  le 
+'aobhar  bhi  air  a  chlaoidh  le  'chuid  naimhdean,   Chunnacas 
+cuid  nach  d  'thugadh  sgillinn  as  an  sporran  chum  furtachd 
+air  aobhar  Chriosd,  ach  co  bu  dìllse  na  iad  gu  h-uaigneach, 
+nan  creideadh  daoine  iad  f hèin.     Gun  amharus  mu'  s  e  so 
+toradh  a  bheachd  ud,  cha-n  urrainn  e  bhi  fallain  ;   no 
+ma  tha,  cha  robh  beachd  riamh  'measg  dhaoinibh  o  'm  bheil 
+na  's  mo  a  chunnart  ag  èiridh  do  fhìrinn,  agus  do  aobhar 
+Chriòsd.     Agus  a  thuilleadh  air  sin,  ma  tha  am  beachd 
+ud  fallain,  cha  robh  ach  rud  gun  aobhar  agus  gun  mhaith, 
+anns  na  h-uile  ni  a  dh'  fhuilingeadh  rianih  le  mairtirich 
+Chriosd.     Cha  b'  iad  na  daoine  fìrinneach  agus  soilleir 
+idir   Peadar    eudmhor,   agus    Pòl    dileas    a    chuir    seul 
+am  fola  ri  an  teisteas,  ach  leithid  Naaman  le  a  chuid 
+gliocais    saoghailt,  a  chreid  ann  an  Dia  Israeil,  ach  le 
+eagal  feòlmhor  a  lìib  a  ghlùn  do  iodhal  truagh  ann  an 
+teampul    Eimmoin.      Cha  robh   ach  uaill  agus    uabhar 
+ann  am  fianuis  nan  daoine  comharraichte  a  'thog  Dia  suas 
+mar  fhianuisean   ann    an  Alba,  ma   tha  sud   fìor.      B' 
+fhearr  dha  Uishart,  agus  Hamilton,  agus  Eoin    Broun, 
+agU3  Gutlirie,  agus  an  Cameronach  agus  MacAil,  à  dhoirt 
+
+
+12 
+
+am  fuil  air  sgàtli  Chiiosd  gun  do  chaomhaiu  iad  i,  ma 
+tha  sud  fìor  ;  oir  is  ann  airson  crìiin  agus  cìimhnant 
+r^hriosd  mar  cheann  na  li-eaglaise  faicsinnich  'thog  iad  am 
+fianuis,  eadhon  gu  hàs.  Mur  e  Criosd  ceann  na  h-eaglaise 
+faicsinnich,  faodaidh  am  Vàpa  no  an  Eìgh  a  bhi  ann.  Is 
+coma  co  th'  ann  mar  'eil  esa  ann,  agus  an  uair  a  dh' 
+àicheadh  ar  sinnsirean  striochdadh  do  na  rìghrean  Stiilbh- 
+artach  mar  chinn  na  h-eaglaise,  cha  bu  mhaith  a  rinn  iad. 
+Ach,  a  chairde,  bha  na  daoine  a  dh'  fhuiHng  ann  an  Alba 
+airson  na  puinng  ud,  ro  shoilleir  ann  am  focal  Dhia  gu 
+bhi  air  am  mealladh.  Shealbhaich  iad  gràs  ann  an  tomhas 
+na  's  paillte  na  giim  bitheadh  iad  gun  fhios  aca  air  an 
+fhìrinnud,agus  bha  iad  ro  eòlach  air  toraidheannan  nithean 
+'bha  iad  a  dìteadh  gu  bhi  gun  fhios  aca  nach  b'  urrainn 
+iad  'bhi  a  rèir  toil  fhoillsichte  Dhè. 
+
+Ach  a  nis  thugamaid  an  aire  mar  a  tha  Criosd  a  foills- 
+eachadh  gur  e  a's  uachdaran  air  an  eaglais  fhaicsinnich. 
+.  1.  Thug  e  laglian  dith.  "  Aithne  nuadh  tha  mi  a  toirt 
+duibh  gun  gràdhaich  sibh  a  cheile."  Is  e  guth  Rìgh  a  tha 
+an  sin,  an  guth  a  sheirm  niar  thairneanach  air  muUach 
+Shinai.  "  Uime  sin,  imichichse,  agus  deanaibh  deisciobuil 
+de  na  h-uile  chinneach,  'g  am  baisteadh  ann  an  ainm  an 
+Athar,  a  mhic,  agus  an  Spioraid  naoimh;  a  teagasg 
+dhoibh  gach  uile  nithean  a  dh'aithn  mise  dhuibh  a  choimh- 
+ead."  Sin  guth  an  rìgh  mar  an  ceudna.  Ann  am  Mat. 
+xviii.  1 7.  tha  e  'cur  ordugh  smachd  na  h-eaglaise  air  chois  ; 
+agus  ann  an  1  Cor.  v.  4,  5.  tha  e  leis  an  abstol  ag  aithueadh 
+an  neach  neoghlan  a  thilgeadh  a  mach.  Tha  againn, 
+uime  sin,  laghan  Chriosd  air  an  cur  an  ceill  gu  soilleir 
+leis  f  hèin  ;  cuid  diubh  ag  aithneadh  teagasg  na  h-eagiaise, 
+cuid  eile  a  smachd.     Agus  is  ann  do'n  eaglais  fhèin  thug 
+
+
+13 
+
+e  'aithne.  Buinidli  e  dhi.thse  an  f  hlrinn  a  thug  esan  dhi  a 
+theagasg,  agus  an  smachd  a  dh'earb  esan  rithe  a  chleachdadh ; 
+agus  ann  a  bhi  mar  so  a  tahhairt  àithne  dhi,  is  ann  d'a  fhèin 
+a  rinn  e  cunntasach  i.  Cha  d'thug  e  tighearnas  do  neach 
+eile  os  a  ceann,  agus  tha  e  soiUeir  nach  d'earb  e  ri  Herod, 
+no  ri  Pilat  'bhi  'riaghladh  oirre,  no  bhi  'toirt  an  aire  gun 
+d'thugadh  i  ilmhlachd  do  àithne  Chriosd.  Ni  mo  a 
+rinn  e  eadardliealachadh  eadar  a  teagasg  agus  a  smachd. 
+Is  ann  o  an  aon  udarras  a  thainia;  iad  sin  le  chèile,  ao;us 
+ma  tha  còir  aig  daoine  eile,  nach  buin  do'n  eaglais,  a  bhi 
+'riaghladh  os  a  ceann  'n  uair  a  tha  i  'smachdachadh  an 
+uilc,isduilich  fliaicinn  ciamarnachfhaodadh  iad  cuideachd, 
+a  bhi  ag  aithueadh  "s  a  cronachadh  a  teagaisg  ;  agus  is 
+eagal  leinne  gum  bu  shoilleir  a  chiteadh  so  leis  an  eaglais, 
+nan  èireadh  ceisd  m'a  teagasg  air  an  la  an  cliugh. 
+
+2.  Chomharraich  Criosd  luchd-dreuchd  's  an  eaglais. 
+Agus  cha-n  ann  's  an  eaglais  neof  haicsinnich.  Cha-n  'eil 
+dreuchdan  no  luchd-dreuchd  inntese,  no  feum  orra. 
+Tha  na  buill  aice  uile  'n  an  aon  ann  an  Criosd  gun 
+atharrachadh  dreuchd  no  sochaire.  Is  ann  's  an  eaglais 
+fhaicsinnich  'tha  an  luchd-dreuchd,  agus  is  ann  mu 
+choinnimh  obair  na  h-eaglaise  faicsinnich  a  chomh- 
+arraicheadh  iad.  Agus  cuimhnicheamaid  nach  'eil  daimh 
+air  bith  aig  na  dreuchdan  sin  ris  a  chumhachd  aimsireil. 
+Faodaidh  luchd-riaghlaidh  aimsireil  an  aideachadh  ach 
+cha-n  iad  a  dh'orduich  iad,  ni  mo  is  ann  leis  an  udarras 
+aca  tha  na  daoine  ud  a  riagliladh  na  h-eaglaise.  Tha  minis- 
+dearan,  eildearan  no  foirbhich,  agus  deaconan,  o  Chriosd. 
+Ge  b'  air  bith  e  suidheachadh  an  riaghlaidh  aimsireil  fo 
+'m  bheil  an  eaglais,  is  iad  an  ni  ceudna  iad  an  còmhnuidh, 
+agus  iad  a  riaghladh  a  rèir  an  cuid  fhèin  laghan.     Cha 
+
+
+14 
+
+ruig  fear-dreuchd  eaglais'  Dhe  a  leas  bhi  'n  a  fhear- 
+riaglilaidli  's  an  rioghachd.  Cha  ruig  am  fear-riaghlaidh 
+aimsii-eil  a  leas  bhi  'n  a  fhear-dreuchd  ann  an  eaglais  Dhe; 
+seadhjCharuig  e  leas  bhi'n  a  bhallinnte.  Faodaidhebhi  ann. 
+Faodaidh  an  rìgh  bhi  'n  a  fhear-dreuchd  anns  an  eaglais, 
+ach  ma  tha,  tha  udarras  aig  innte  mar  fhear-dreuchd  eile, 
+agus  cha-n  ann  mar  rìgh.  Agus  gun  amharus,  is  ann 
+mar  ordugh  Chriosd  'tha  dreuchd  'n  a  eaglais  gu  bhi  air 
+iarraidh  mar  ni  measail.  Cha-n  lu-rainn  minisdear,  no 
+eildear,  no  deacoin  dìleas  a  bhi  toilichte  mar  fhaic  e  an 
+t-udarras  ud  innte,  ni  mo  bhitheas  e  toilichte  a  bhi  air  a 
+mheas  cunntasach  do  neach  eile.  Tha  e  ag  aideachadh 
+uachdranachd  Chriosd,  agus  gu  bheil  còir  aig  air  umhlachd 
+'n  a  dhreuchd,  ach  cha-n  fhac  e  riamh  gun  d'fhuair  Ceasar 
+còir  air  cunntas  agradh  dheth-san  ann  an  gnothuichibh 
+rioghachd  Cln'iosd. 
+
+3.  Thug  Criosd  socliairean  d'a  eaglais.  Ann  a  so 
+cuideachd  breithnichear  guth  an  rìgh ;  agus  guth  a  tha 
+'labhairt  cha-n  ann  a  mhàin  ris  an  eaglais  neofhaicsinn- 
+ich,  ach  ris  an  eaglais  fhaicsinnich.  Tha  na  sochairean 
+lionmhor.  Tha  còir  aig  buill  na  h-eaglaise  faicsinnich 
+air  seulaibh  a  chumhnant  a  shealbhachadh.  Tha  na 
+sochairean  so  dhoibhsan  agus  do'n  clann.  Tha  còir  aig  an 
+clann  air  a  bhi  air  an  gabhail  a  steach  an  taobh  a  steach 
+de  dhorsaibh  na  h-eagiaise.  Tha  so  soilleir  o  1  Cor.  vii.  1 4. 
+"  oir  tha  am  fear  anacreidmheach  air  a  naomhachadh  leis 
+a  mhnaoi,  agus  tha  a  bhean  anacreidmheach  air  a 
+naomhachadh  leis  an  fhear;  no  bhitheadh  'ur  clann 
+neoghlan  ;  ach  nis  tha  iad  naomh."  Tha  rìs  còii-  aca  air 
+suidh  sios  maille  ris  aig  a  bhòrd,  agus  cuimhne  a  chumail 
+air   a   bhàs    a  rèir  na  h-àithne.     Tha  còir  aca  air   'na 
+
+
+15 
+
+epioradan  a  clhearbhadh,  an  ann  o  Dhia  a  tha  iad',  agus 
+sin  gu  h-àraidh  ann  a  bhi  taghadh  luchd-dreuchd.  Agus 
+faiceamaid  an  so  mar  a  tha  Pàtronachd  anns  an  eaglais  a 
+buntuinn  na  sochairse  o  dhaoinibh,  a  cheannaich  Criosd 
+dhoibh  le  'fhuil.  An  uair  a  tha  iadsan  ag  iarraidh  an 
+t-sochair  a  ghlacadh,  tha  daoine  'g  a  spionadh  uatha,  agus 
+a  diùltadh  a  chotlu-oim  dhoibh.  Tha  còir  aca  mar  an 
+ceudna  air  saorsa  coguis,  oir  "  carson  bheirear  breth  air 
+mo  shaorsa-sa  le  coguis  duine  eile  V'  Agus  tha  còir  aca 
+gum  bitheadh  an  àite  agus  am  focal  fhèin  aca  ann  an 
+riaghladh  na  h-eaglais'  do  'm  buin  iad.  Is  leo  na  sochairean 
+ud  uile  mar  thiodhlaicean  a  ràinig  orra  o  Chriosd  mar  an 
+rìgh. 
+
+4.  Bhuilich  Criosd  cumhachd-riaghlaidh  air  an  eaglais, 
+Bu  diomhain  gach  tiodhlac  eile  gun  so.  Tha  e  cho  soilleir 
+gun  d'fhuair  i  an  tiodlilac  so  'us  gun  d'fhuair  i  laghan, 
+dreuchdan,  agus  sochairean.  Bhitheadh  iad  sin  uile  gun 
+fheum  dhi  mar  d'fhuair  i  tighearnas.  Cha-n  'eil  meas  air 
+lagh  far  nach  bi  cumhachd.  Is  ann,  air  an  laimh  eile,  a 
+choisneas  e  tàii-e  dhaoine,  mar  gum  faicteadh  neach  a 
+gabhail  air  bhi  'n  a  rìgh,  agus  'toirt  laghan  seachad  do  nach 
+urrainn  e  ùmhlachd  agairt.  Ciod  e  th'ann  an  dreuchd  gun 
+udarras  ?  Ciamar  a  f  hreagTadh  e  gum  bitheadh  oifigich 
+air  an  comharrachadh  ann  an  armailte,  'us  nach  bitheadh 
+cumhachd  aca  chum  ìimhlachd  agairt  ì  Cha-n  ann  mar  sin 
+dh'fhàgadh  eaglais  Dhè.  Fhuair  i  dreuchdan,  agus 
+thugadh  na  h-iuchraichean  'n  an  cois  leis  a  gheaUadh 
+mhòr  ud,  "  cia  b'e  ni  cheanglas  sibhse  air  thalamh  bithidh 
+6  ceangailte  air  neamh,  agus  ge  b'e  ni  dh'fhuasglas  sibhse 
+air  thalamh  bithidh  e  fuasgailte  air  neamh."  Mat.  xvi. 
+1 9.     Tlia  e  fior,  anns  a  chumhachd  so  a  chleachdadh,  nach 
+
+
+16 
+
+'eil  còir  aig  an  eaglais  an  claidheamh  a  ghlacadh.  Cha-n 
+ann  ri  ciiii'p  dhaoine  tha  gnothuch  aice,  ach  ri  an 
+coguisiljh  agus  an  cridheachaibh.  Tha  a  smachdachadh 
+agus  a  duais  spioradail.  Buinidh  na  tha  an  leth  mach 
+de'n  duine  do'n  uachdarain  aimsireil.  Is  ann  da  bhuineas 
+gnotliuch  ri  cuii'p  dhaoine,  agus  faodaidh  e  am  fiosrachadh 
+le  daorsa,  agus  le  bàs  an  lor^;  an  cionta ;  ach  is  ann  ris  na 
+tha  an  taobh  a  stigh  de  'n  duine  'bhuineas  do  'n  oaglais 
+gnothuch  a  dheanamh ;  agus  ri  sin  cha-n  'eil  gnothuch  sam 
+bith  aig  an  uachdarain  aimsireil.  Ao;us  ann  an  cleachd- 
+adh  a  cumhachd,  cha-n  'eil  aice  ri  cunntas  a  thoirt  do 
+Cheasar,  ach  do  Chriosd. 
+
+Air  a  mhodh  so,  chithear  gun  d'thug  Criosd  do  'n  eaglais, 
+mar  a  ceann,  laghan,  dreuchdan,  sochairean,  agus  cumh- 
+achd-riaghlaidh,  aous  ann  an  iad  sin  aideachadh,  a 
+choimhead,  agus  a  chleachdadh  gu  h-iomchuidh,  tha  an 
+eaglais  'cumail  suas  na  fianuis,  gur  e  Criosd  an  Ceann. 
+Agus  cha  lèir  dhuinn,  ciamar  is  urrainn  e  bhi  air  a  ràdh 
+mu  eaglais  nach  'eil  a  coimhead  na  laghan  ud,  nach  èil  a 
+glacadh  na  sochairean,  agus  ged  a  tha  i  a  leantuinn  ris 
+na  dreuchdaibh,  a  tha  'toirt  seachad  a  chumhachd  a  cheang- 
+ail  Ciiosd  riu  do  dhaoinibh  eile,  an  taobh  mach  dhi  fhèin, 
+gu  bheil  i,  air  dhòigh  sam  bith  a  's  fhiù,  ag  aideachadh 
+Chriosd  mar  an  ceann — seadh,  nach  'eil  i  ag  àicheadh  na 
+fìrinn  mòire  sin.  Agus  is  ann  niar  so,  'tha  sinn  a  meas, 
+a  dh'  àicheadh  an  eaglais  stèidliichte  anns  an  rioghachd 
+so  uachdranachd  Chriosd  os  a  ceann. 
+
+Agus  a  thaobh  suidheachaidh  na  h-eaglaise  saoire, 
+cuimhnicheamaid,  gur  e  an  fhianuis  a  thug  i,  fianuis  air 
+son  Chriosd.  Tha  e  air  a  ràdh,  gur  e  th  'ann  fianuis  air 
+taobh  saorsa  coguis.     Agus  gun  amharus  tha  sin  ann. 
+
+
+17 
+
+Ach  tlia  tiiilleadh  mòr  ann.  Faodaidh  daoine  fianuis  a 
+thogail  air  taobh  an  coguis,  agus  an  fhianuis  bhi  neothait- 
+neach  an  làthair  Dhè.  Faodaidh  daoine  saorsa  iarraidh 
+do  'n  coguis,  agus  an  coguis  fhèin  'bhi  dorcha  agus  aineol- 
+ach.  Cha-n  ann  mar  sin  a  tha  an  fhianuis  so  a  th'  againn ; 
+oir  is  fìanuis  air  son  Chriosd  a  th'ann,  fianuis  air  a  shon 
+ann  an  aon  de  na  dreuchdaibh  glòrmhor  aige,  anns  an 
+d'thugadh  ionnsuidh  le  daoine  air  a  ghlòir  a  bhuntuinn 
+uaith.  Is  e  so  dh'fhàg  an  fhianuis  cho  luachmhor  aig  a 
+phobull — mar  b'e  sud  Iju  bheag  aca  i.  Bha  i  mòr  'n  an 
+sealladh  a  chionn  gun  robh  daimh  aice  ri  gloire  an  Fhir- 
+shaoraidh. 
+
+Agus  tha  e  air  a  ràdh  gur  e  bh'ann  am  fianuis  na  h- 
+eaglaise  saoire,  fianuis  air  taobh  saorsa  pobuill  Chriosd. 
+Agus  gun  teagamh  tha  sin  ann,  mar  a  tha  a  h-ainm  ag 
+innseadh  :  ach  eadhon  ann  a  so  tha  a  fianuis  a  beantuinn 
+ri  glòire  Chriosd,  oir  co  uaith  a  thàinig  an  t-saorsa  ud  ì 
+Co  bhuilich  oirre  i  ì  Gun  teagamh  is  e  Criosd.  Is  esan 
+a  rinn  pol:)ull  saor  dhiubh.  Agus  anns  na  h-uile  oidheirp 
+'bha  'g  a  thoirt  chum  a  saorsa  'dhion  agus  a  choimhead,  agus 
+gach  ni  chaidh  fhulang  anns  an  aobhar  sin,  bha  teisteas 
+fad  na  h-ùine  air  taobh  ard-uachdranachd  Chriosd.  Gun 
+teagamh  tha  tuilleadh  ann  an  saorsa  pobuill  Dhè  na  gu 
+bheil  toilinntinn  agus  buannachd  ann  an  i  bhi  aca.  Cha-n 
+f haod  e  blii  nach  'ed.  iad  a  faicinn  innte  a  h-aon  de  thiodh- 
+laicibh  Chriosd,  mu  'm  faodar  a  ràdh  gur  e  an  cuid-sa  e,  ach 
+gur  e  a  chuid-sa  cuideachd  e,  agus  cuid  nach  'eil  ceadaichte 
+dhoibhsan  dealachadh  ris,  air  sgàth  buannachd  no  goireis 
+air  bith  a  dh'fhaodas  bhi  air  a  thairgseadh  dhoibh.  Ann 
+an  saorsa  a  choimhead  tha  e  soilleir  dhoibh  gu  bheil  iad  a 
+
+
+18 
+
+'coiinhead  ciiid  au  Tighearna :  gur  e  earrainn  d  'a  fhionlios 
+a  th'  ann,  a  chaidh  earbsadh  riusan. 
+
+Tha  fios  gu  bheil  cuid  airson  eagal  àrach  ann  an  daoine 
+gu  bheil  na  beachdan  so  a  treòrachadh  a  dh'  ionnsuidh 
+cumhachd  ro  mhòr  agus  cunnai-tach  a  thoirt  do  'n  eaglais, 
+mar  a  bh'  aig  sagartan  na  h'eaglaise  Papanaich.  Ach, 
+moladh  do  Dhia,  cha-u  'eil  sagartan  againn  ann,  Tha 
+aon  Ard-Shagait  mòr  againn  a  bhitheas  beò  gu  bràth ; 
+agus  cha-n  'eil  amharus  ann  nach  ann  do  'n  uachdaranachd, 
+agus  do  'n  chumhachd  aigesan  a  tha  an  fhuath,  ged  a  tha 
+daoine  a  gabhail  orra  gur  e  cumhachd  na  h-eaglaise  tha 
+'n  a  chùis  eagail  aca.  Ach  a  thuilleadh  air  so,  nach  'eil 
+sagartan  againn  ach  minisdearan,  a  tha  'n  an  luchd  cobh- 
+air  a  mhàin  do  chreidimh  a  phobuill,  is  ni  do-dheanta 
+anns  an  eaglais  so  gum  bitheadh  an  sluagh  fo  riaghladh 
+foirèigneach  aig  an  eaglais.  Is  earrainn  de  'n  eaglais  an 
+sluagh  iad  fhèin.  Tha  an  còir  flièin  de  'n  chumhachd 
+aca,  agus  an  ùdurras  fèin  ann  'n  a  riagliladli.  Is  do- 
+dheanta  gum  bitheadh  foirneart  air  a  dheanamh  air  an 
+t-sluagh,  ami  am  fior  eaglais  Phresbiterianaich  air  bith. 
+Tha  an  cumhachd  fèin  aig  uile  bhuiU  na  h'  eaglaise  fo  àrd- 
+riaghladh  Chriosd.  Is  fior  gun  amharus,  gum  bi  meas  air 
+minisdearaibh  dileas  Chriosd,  agus  ùdurras  aca.  Cha  bu 
+mhaith  an  comharradh  air  an  la  mar  bitheadh  :  agus  tha 
+aobhar  againn  a  bhi  'moladh  an  Tighearna,  gu  bheil  minis- 
+dearan  againn  ann  ar  n-eaglais  a  tha  'cosnadh  le  'n  diadh- 
+achd,  an  soiUeireachd,  agus  an  comasan,  gràidh  agus 
+urraim  an  t-sluaigh.  Ma  tha  an  saoglial  ag  eudach  air  a  so, 
+cha-n'eil  comas  againn  doibh,  acl»  tha  sinn  dearbhta  as 
+nach  d'  fhàg  an  Tighearn  an  tìr,  fhad  's  a  tha  sud  fior. 
+
+Ach  cha-n  ann  o  chumhachd  midhUgheach  bhi  aig  an 
+
+
+19 
+
+eaglais  a  dh'f  huiling  an  tìr  so  riamh.  Tha  mi  ag  ràdh 
+riamh,  oir  eadhon  roimh  laithean  an  Ath-leasachaidh  cha 
+robh  daoine  Albainn  toileach  bhi  fo  thràillealachd  aig  an 
+eaglais  Phapanaich.  Chiiir  an  rìgh  Raibeart  Brus  agus 
+na  h-uaislean  aig  litir  a  dh'  ionnsuidh  a  Phapa  air  a 
+phuinng-sa,  a  tha  'dearbhadh  so  gu  soilleù',  Agus  'n  uair 
+a  thainig  an  Athleasachadh  cha  robh  leithid  a  chatha 
+aig  Alba  ann  a  bhi  'cur  uachdranachd  a  Phapa  uaith  's  a 
+bh'  aig  iomadh  tìr  eile ;  'us  ni  nach  d'  rinn  iadsan,  thilg  i 
+dhi  gu  buileach  i.  0  àm  an  Athleasachaidh  is  ann  o 
+thaobh  cumhachd  na  rioghachd  aimsireil  a  dh'  èirich  an 
+cunnart.  Is  ann  an  aghaidh  luchd-riaghlaidh  bha  an  tìr 
+air  a  gairm  gTi  bhi  'cogadh  o  cheann  trì  cheud  bliadhna, 
+agus  iad  a  bagradh  gach  saorsa  spioradail  a  thoirt  uaith : 
+agus  is  maith  a  dh'  aithnich  sluagh  na  rioghachd  so,  oir 
+nochd  iad  gu  soiUeir  gur  ann  air  taobh  na  h-eaglaise  bha 
+iad  a  breithneachadh  a  chòir  a  bhi,  agais  cha-n  ann  air 
+taobh  na  staid.     Is  ann  an  coman  na  h-eao-laise  tha  Alba 
+
+o 
+
+airson  earrainn  mhòr  de  'n  t-saorsa  a  th'  aice,  saorsa  a 
+choisinn  i  le  iomadh  bhadhna  de  shaothair,  agus  de  fhul- 
+angas.  Cha-n  aobhar  eagail,  air  chor  sam  bith,  anns  an 
+tìr  so  cumhachd  na  h-eagiaise.  Cha-n  ionnan  ar  cor  'us 
+cor  muinntir  thruaigh  na  h-Eadailt,  ach  an  dearbh  chaoch- 
+laidh.  Oir  an  uair  a  tha  iadsan  a  cogadh  airson  an  saorsa 
+aimsireil,  an  aghaidh  cumhachd  foirèigneachaidh  eaglaise 
+thruaillidh  agus  ainiochdmhoir ;  is  ann  tha  sinne  a  cogadh 
+airson  ar  saorsa  spioradail,  an  aghaidh  luchd  riaghlaidh 
+aimsireil  a  chuù'eadh  an  t-saorsa  ud  ann  an  neo-shuim, 
+agus  a  ghabhadh  na  h-uile  ni  a  's  luachmhoire  a  bhuineas 
+do  Chriosd,  agus  a  thilgeadh  fo  chosaibh  Cheasair  iad. 
+Agus  is  ro  iongantach  mar  a  tha  daoine  ann  a  mholas 
+
+
+20 
+
+muimitir  ua  li-Eadailt  le  gutli  àrd,  airsou  au  duiuealais, 
+agus  au  dùrachd,  agus  a  's  urraiun  caithreim-buaidli  a 
+dheauamh  an  uair  i  chi  iad  ann  an  Alba,  au  oiglireachd 
+luachmhor  ud  a  cheannaich  Criosd  do  phobull  saor  air 
+a  saltradh  fo  chosan  hichd-foirneirt. 
+
+Agus  cha-n  'eil  e  fior  a  ràdh  gu  bheil  na's  higha  dh'aobhar 
+eao-ail  ann  o  thaobh  ua  staid  uo  tha  o  thaobh  na  h-eaolaise. 
+
+o  o 
+
+Thaeachdraidh  na  rioghachdateagasgachaochlaidhdhuinn. 
+Is  ann  o  hichd-riaglilaidh  aimsireil  a  dh'fhuking  an  riogh- 
+achd  so  ua  dli'fhuihng  i  o  hiithibh  an  Ath-leasachaidh. 
+Ei  linn  an  dà  rìgh  Searhis,  agus  au  seachdamh  rìgh  Seumas, 
+chi  sinn  gur  ann  a  dh'fliuiling  an  tìr  so  a  chionn  nach 
+aidicheadh  i,  au  ni  uach  b'urrainu  i  le  coguis  maith  a 
+dheanamh,  gun  robh  uachdaranachd  aig  an  rìgh  anns  na 
+h-uile  cìiis,  aimsireil  agns  spioradail.  Is  e  an  cumhachd 
+aimsireil  a  leadair  agus  a  reub  an  f  headhain  a  b'urramaich 
+de  phobuU  an  Tighearu  air  dòigh  ceart  cho  cràiteach,  agus 
+cho  maslach  's  a  rinn  eaghiis  na  llòimh  riamh.  Agus  ri 
+hnn  an  dealachaidh  ainmeil,  agus  chomharraichte,  o  cheanu 
+shè  bhadhna  deug,  'n  uair  a  chaidh  ceithir  cheud  mhin- 
+isdearan  fhògradh  as  au  àite,  iomadh  maighistir-sgoile 
+agus  a  theaghlach  a  spùiUeadh  dhe  na  b'aca  'de  'n  t-saoghal, 
+iomadh  tuathanach  a  chur  à  'f  hearann,  agus  iomadh  seir- 
+bhiseach,  firionnaich  agus  boirionnaich,  a  chur  à  seilbh  an 
+araiu,  an  gabh  e  a  ràdh  gun  robh  am  fuhiugas  beag? 
+Tha  fios  aig  an  dream  air  an  d'thàinig  e  nach  robh,  ach 
+gum  bu  mhòr  e,  'us  gu  Ijheil  an  cuid  aig  àireamh  dheth 
+gus  an  la  an  diugh.  Bha  am  fuhingas  goirt,  agus  ged  a 
+theireadh  cuid  nach  do  chaiU  daoine  am  beatha  ris,  mar  a 
+rinn  iad  o  shean,  is  aobhar  eagail  gun  robh  iad  ro  Uonmhor 
+anu  a  chaiU  am  beatha  ris  an  fhouneart  a  lih'ann.     Tha 
+
+
+21 
+
+mòran  mii 'n  la  ud  nacli  foillsicliear,  ach  am  foillsich  la 
+a  bhreitheanais  e.  Ach  tha  aon  ni  follaiseach,  giir  anii  o 
+thaobh  na  staicl  a  thàinig  am  fulangas  ud,  agus  gun  do 
+chuireadh  an  eucoir  ud  an  gniomh  air  an  eaglais,  ann  an 
+oidheirp  air  a  lomadh  dhe  gach  saorsa  spioradail  a  fhuair 
+i  maraon  o  Chriosd  agus  o  lagh  na  rìoghachd.  Agus  cha 
+lèir  dhuinne  gu  bheil  e  ceum  na's  roghnaich  dhuinne 
+'bhi  mar  so  a  faicinn  ar  saorsa  spioradail  air  a  saltradh 
+fo  shail  ar  luchd-riaghlaidh  aimsireil,  no  'bhi  'faicinn  ar 
+saorsa  aimsireil  air  a  saltradh  fo  chosaibh  eaglaise 
+fhoireignich  agus  ainiochdmhoir.  Is  ann  o  Cliriosd  a 
+ràinig  an  da  chuid  oirrne,  agus  tha  iad  le  chèile  luachmhor 
+'n  an  àite  fèin.  Cha-n  'eil  e  neochoslach  nach  tig;  e  ou  so 
+a  dh'aithghearr,  mu  leanas  cìiisean  mar  a  tha  iad,  nach  bi 
+e  saor  do  eagiais  idir  anns  an  rioghachd  so,  toil  Chriosd  a 
+dheanamh,  ann  am  peacadh  a  chronachadh,  agus  fhiosra- 
+chadh  le  smachd  ;  gur  ann  a  bhitheas  an  eaglais  air  a 
+geur-leanmhuiun  air  son  i  bhi  dìleas,  agus  gur  ann  a 
+bhitheas  cliou  aii*  a  thoirt  do  luchd  dòbheart,  ge  mòr  'us  ge 
+maslach  an  deanadais,  an  uair  a  gheibh  ise  sàruchadh 
+airson  a  dùrachd  ann  an  euceart  a  cheannsachadh.  Agus 
+-is  e  an  ni  a  's  bochd  uile  ann  am  fianuis  coguis  shoiUsichte, 
+gu  bheil  na  daoine  a  tha  ag  iarraidh  leithicl  so  a  dh' 
+uachdranachci  air  eaglais  Dhè  'n  an  daoine  nach  ruig  a 
+leas  aon  bhuaidh  spioradail  bhi  orra  f  hèin.  FaodaicUi  iad 
+bhi'  gun  mhodh  gun  bheus.  Cha  ruig  iad  a  leas  uiread  a  's 
+aideachadh  gur  Criosduidhean  idir  iad.  Faodaidli  iad 
+bhi  'n  an  ludhaich,  'n  an  anacreidmhich,  'n  an  luchd- 
+aicheadh  eadhon  air  gu  bheil  Dia  idir  ann.  Agus  (;ha-n 
+'eil  sinne  dol  a  dh'  fliaotainn  coire  do  shuidheachadh  an 
+riaghlaidh  aimsireil  anns  an  tìr.     Tha  sinn  ag  ùrnuidh 
+
+
+22 
+
+airson  ar  n-uachdarain,  agus  a  teagasg  gur  coir  ùmhlachd 
+a  thoirt  doibh.  Ach  ma  's  ann  mar  sud  a  tha  e  air  a 
+shuidheachadh,  is  uamhasach  an  ni  gur  ann  fo  leithid 
+BÌn  a  riagliladh  a  bhitheadh  cùisean  eaglaise  Dhè. 
+
+Ach  is  èigin  codhùnadh.  1,  Thugadh  gach  duine  an 
+aire  gum  faighear  e  a  roghnachadh  Chriosd  mar  a  Cheann 
+glòrmhor  fhèin.  A  dh'easbhuidh  air  a  so,  is  diomhan  gach 
+aideachadh  eile  a  ni  e.  Is  e  gnothuch  an  anama  an 
+gnothuch  mòr  aig  gach  duine.  Gum  ma  fad  e  uainn  a 
+bhi  'cathachadh  cùraimairdaoinibhmumhaithna  h-eaglaise 
+faicsinnich,  mar  gum  bu  leòr  sin,  an  uair  a  tha  iad  gun 
+chùram  idir  mu  'n  anaman  neobhàsmhor — is  ann  a  b'fhearr 
+leinn  a  bhi  'cur  an  cuimhne  dhoibh,  gur  ann  ris  na  daoine 
+a  dh'aithnich  luach  an  anam  fhèin,  a  'dh'fheumas  an 
+eaglais  amharc,  mar  ua  daoine  a  ni  fìor  dhion  dith  thaobh 
+a  còirichean,  agus  a  saorsa  anns  an  t-saoghal. 
+
+2.  Cuimhicheamaid  gur  e  ceann  na  h-eaglaise  faic- 
+sinnich  e.  BhuiHch  e  sochairean  mòra  oirre.  Tha  iad 
+sin  a  fiHeadh  agartais  mhòir  annta.  larramaid  a  bhi 
+dileas,  agus  mar  l)hrosnuchadh  gu  so,  thuoamaid  an  aire, 
+gu  bheil  maith  na  h-eaglaise  neofhaicsinnich  ann  an  dlù- 
+dhaimh  ri  maith  na  h-eagiaise  faicsinnich — ann  an  aon 
+fhocal,  gun  seas  iad  no  gun  tuit  iad  ann  an  cuideachd  a 
+chèile.     Amen. 
+
+

@@ -33,6 +33,16 @@ works:
 
     '
   source_file: ausbund_lancaster1846-deu.txt
+- row_id: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896--baumann-die-zwolf-artikel-der-oberschwabischen-bauern-1896
+  work: Baumann, Die zwölf Artikel der oberschwäbischen Bauern (1896), with the text
+  author: baumann-franz-ludwig
+  locus: the text, file lines 5747-6192
+  role: context
+  confidence: needs-ruling
+  language: deu
+  note: A study of the Twelve Articles with their text (1896). Context, and a second witness
+    to the text. Held for S-50.
+  source_file: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt
 - row_id: book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911--formula-of-concord-article-xii-anabaptists
   work: The Formula of Concord, Article XII, the Erroneous Articles of the Anabaptists
   author: book-of-concord
@@ -84,6 +94,25 @@ works:
 
     '
   source_file: calvin_institutes-christian-religion-vol3_beveridge1845.txt
+- row_id: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--documents-and-confessions-of-the-munster-anabaptists-1534
+  work: Documents and confessions of the Münster Anabaptists (1534-1535)
+  author: cornelius
+  locus: from file line 15312
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: Letters and the confessions of captured Anabaptists. Primary records. Held for S-76.
+  source_file: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt
+- row_id: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--heinrich-gresbeck-bericht-von-der-wiedertaufe-in-munster
+  work: Heinrich Gresbeck, Bericht von der Wiedertaufe in Münster
+  author: cornelius
+  locus: file lines 5112-15302
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: An eyewitness's account from inside Münster under John of Leiden, by a joiner who
+    escaped in 1535, in Low German. Primary voice, OCR fair. Held for S-76.
+  source_file: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt
 - row_id: dirk-philips_enchiridion_kolb1910--enchiridion-or-hand-book-a-hand-book-of-the-christian
   work: 'Enchiridion, or Hand Book: A Hand Book of the Christian Doctrine and Religion'
   author: dirk-philips
@@ -128,6 +157,16 @@ works:
 
     '
   source_file: mcglothlin_baptist-confessions-of-faith_1911.txt
+- row_id: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902--die-zwolf-artikel-der-bauern-1525-ed-gotze
+  work: Die zwölf Artikel der Bauern (1525), ed. Götze
+  author: goetze
+  locus: file lines 554-2584
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The Twelve Articles of the Swabian peasants (Memmingen, March 1525) in a critical
+    text of the 1525 prints, in German. Primary voice, OCR good. Held for S-50, a gap story.
+  source_file: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt
 - row_id: hubmaier_freiwilligkeit-des-menschen-und-von-dem-schwert-deu_1527--das-ander-b-chlein-von-der-freiwilligkeit-des-menschen-von-dem-schwert
   work: Das ander Büchlein von der Freiwilligkeit des Menschen; Von dem Schwert (Nikolsburg,
     1527)
@@ -227,6 +266,26 @@ works:
 
     '
   source_file: hutterite-brethren_geschicht-buch-deu_wolkan1923.txt
+- row_id: kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900--kerssenbroch-anabaptistici-furoris-historica-narratio-first
+  work: Kerssenbroch, Anabaptistici furoris ... historica narratio, first half
+  author: kerssenbroch
+  locus: the Latin text from file line 23495
+  role: tradition
+  confidence: needs-ruling
+  language: lat-deu
+  note: A Catholic of Münster who saw the Anabaptist kingdom as a boy wrote its history (about
+    1573), in Latin. A hostile witness; primary, OCR good. Held for S-76 (John of Leiden).
+  source_file: kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt
+- row_id: kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899--kerssenbroch-anabaptistici-furoris-historica-narratio-second
+  work: Kerssenbroch, Anabaptistici furoris ... historica narratio, second half
+  author: kerssenbroch
+  locus: whole file
+  role: tradition
+  confidence: needs-ruling
+  language: lat
+  note: The second half of Kerssenbroch's history, with the reign of John of Leiden, in Latin.
+    Hostile witness; primary, OCR good. Held for S-76.
+  source_file: kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt
 - row_id: melanchthon_augsburg-confession_anon-pg275--augsburg-confession-condemnations-of-the-anabaptists
   work: 'The Augsburg Confession (1530): the condemnations of the Anabaptists in Articles
     V, IX, XII, XVI and XVII'
@@ -253,6 +312,14 @@ works:
 
     '
   source_file: menno-simons_complete-works_funk1871.txt
+- row_id: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb--the-twelve-articles-of-the-peasants-english-in-translations
+  work: The Twelve Articles of the Peasants (English), in Translations and Reprints II.6
+  author: pennsylvania
+  locus: file lines 9214-9505
+  role: tradition
+  confidence: needs-ruling
+  note: The Twelve Articles of 1525 in English. Held for S-50.
+  source_file: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt
 - row_id: riedemann_rechenschaft-deu_berne1902--rechenschaft-unsrer-religion-lehre-und-glaubens
   work: Rechenschaft unsrer Religion, Lehre und Glaubens (Riedemann; Berne, Indiana reprint,
     1902)
@@ -271,6 +338,26 @@ works:
 
     '
   source_file: riedemann_rechenschaft-deu_berne1902.txt
+- row_id: rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904--rothmann-bekentnisse-van-beyden-sacramenten-1533-and-van
+  work: Rothmann, Bekentnisse van beyden Sacramenten (1533) and Van verborgenheit der schrifft
+  author: rothmann
+  locus: from about file line 3312
+  role: tradition
+  confidence: needs-ruling
+  language: gml-deu
+  note: Rothmann's writings of 1533-1534, in Low German. Primary voice, OCR fair. Held for
+    S-76.
+  source_file: rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904.txt
+- row_id: rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888--rothmann-restitution-1534
+  work: Rothmann, Restitution (1534)
+  author: rothmann
+  locus: file lines 662-5899
+  role: tradition
+  confidence: needs-ruling
+  language: gml
+  note: The manifesto of the Münster kingdom by its preacher Bernhard Rothmann (1534), in
+    Low German. Primary voice, OCR fair. Held for S-76.
+  source_file: rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt
 - row_id: smyth_works-v2_whitley1915--corde-credimus-propositions-and-conclusions-defence-of-ries
   work: Corde Credimus, Propositions and Conclusions, Defence of Ries' Confession, Retractations
     and Confirmations (1610-1612)

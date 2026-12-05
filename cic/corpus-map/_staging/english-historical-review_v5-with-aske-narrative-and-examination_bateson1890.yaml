@@ -1,0 +1,15 @@
+source_file: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890.txt
+assignments:
+- row_id: english-historical-review_v5-with-aske-narrative-and-examination_bateson1890--english-historical-review-vol-5-with-aske-s-narrative-and-examination-1890
+  work: English Historical Review vol. 5, with Aske's narrative and examination (1890)
+  author: english-historical-review
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: context
+  confidence: needs-ruling
+  note: A whole volume of the English Historical Review for 1890. It holds Robert Aske's narrative
+    of the Pilgrimage of Grace and his examination, edited by Mary Bateson (see the content note in
+    the header for host lines). It sits on the nearest entry,
+    the-english-reformation-and-elizabethan-settleme, as context because S-107 is not on the tree.
+    OCR good. Held for S-107.

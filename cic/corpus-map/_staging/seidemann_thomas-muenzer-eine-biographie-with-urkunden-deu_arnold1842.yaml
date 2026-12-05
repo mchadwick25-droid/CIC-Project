@@ -1,0 +1,13 @@
+source_file: seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt
+assignments:
+- row_id: seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842--seidemann-thomas-munzer-1842-with-the-beilagen-muntzer-s
+  work: Seidemann, Thomas Münzer (1842), with the Beilagen (Müntzer's letters)
+  author: seidemann
+  locus: the Beilagen, file lines 5434-9407
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of and to Müntzer, 1519-1525, printed from the Saxon archive (1842). Primary documents;
+    Fraktur OCR poor, second witness. Held for S-50.
+  language: deu

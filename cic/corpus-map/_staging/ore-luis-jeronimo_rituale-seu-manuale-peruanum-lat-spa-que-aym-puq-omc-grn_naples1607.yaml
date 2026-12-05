@@ -1,0 +1,16 @@
+source_file: ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607.txt
+assignments:
+- row_id: ore-luis-jeronimo_rituale-seu-manuale-peruanum-lat-spa-que-aym-puq-omc-grn_naples1607--rituale-seu-manuale-peruanum
+  work: Rituale, seu Manuale Peruanum (Naples, 1607)
+  author: ore-luis-jeronimo
+  locus: Oré's prologue (host lines 565-575); the rites with the Indian-language formulae (693 on); the
+    Guaraní passages (6748-6765, 14435-14445, 24383-24560)
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: A Franciscan ritual in Latin and Spanish with the sacramental formulae in the Indian languages
+    of the Andes and in Guaraní, a primary source in its own languages; the OCR is poor and the Indian-language
+    lines are garbled, so nothing is quoted without the page image. Held ahead of S-28 (the Paraguay river
+    missions to 1650).
+  language: lat

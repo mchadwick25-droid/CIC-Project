@@ -1,0 +1,12 @@
+source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904.txt
+assignments:
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904--acts-of-the-galician-orthodox-church-1423-1714
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 10, Акты, относящіеся къ исторіи Галицко-русской православной церкви (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of the years before and after the union: the 1590-1596 acts on the Lviv and Rohatyn brotherhoods and the Brest councils (file lines 3748-5903, with the council decrees at file lines 5148 and 5356, the instruction to the Brest envoys of 1594 at file line 22005 and the Lviv brotherhood''s letter of 26 September 1596 at file line 5818), then the letters and acts of 1596-1714. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - the-union-of-brest-and-ruthenian-greek-catholic-
+  role: tradition
+  confidence: needs-ruling
+  note: 'Original acts of the Orthodox church of Galicia in the chancery Ruthenian of the time, including the pre-union councils at Brest. A primary voice ready to quote once checked against the scan; the Polish and Greek passages are garbled in the OCR. Held ahead of S-80.'
+  language: rus

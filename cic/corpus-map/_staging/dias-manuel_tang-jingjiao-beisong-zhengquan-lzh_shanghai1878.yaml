@@ -1,0 +1,37 @@
+source_file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+assignments:
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--li-zhizao-du-jingjiao-bei-shuhou
+  work: 李之藻, 讀景教碑書後 (1625), in 唐景教碑頌正詮 (Shanghai, 1878)
+  author: dias-manuel
+  locus: the section '讀景教碑書後', signed by 李之藻 and dated 天啟五年 (1625)
+  atlas_ids:
+  - china-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: A Chinese Christian scholar's own response, in his own language, to the finding of the stele, read
+    as the teaching the Jesuits brought; primary, from a proofread transcription of the 1878 re-cut, checked
+    against the scan before quoting.
+  language: lzh
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--dias-commentary-1641
+  work: 陽瑪諾 (Manuel Dias), 唐景教碑頌正詮 (1641; Shanghai re-cut, 1878)
+  author: dias-manuel
+  locus: the preface (file line 13) and the commentary from the line '景教流行中國碑頌正詮' to '景教流行中國碑頌正詮〈終〉'
+  atlas_ids:
+  - china-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Jesuit commentary of 1641 on the stele, phrase by phrase, in Chinese; primary for the Jesuit reading
+    in China, from a proofread transcription; checked against the scan before quoting.
+  language: lzh
+- row_id: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--stele-text-781
+  work: 景教流行中國碑頌并序 (781), as printed in 唐景教碑頌正詮 (Shanghai, 1878)
+  author: dias-manuel
+  locus: the section '景教流行中國碑頌〈并序〉 大秦寺僧景淨述', to the line naming 呂秀巖
+  atlas_ids:
+  - the-church-of-the-east-on-the-silk-road
+  role: tradition
+  confidence: needs-ruling
+  note: The Chinese text of the Church of the East's stele of 781, as the Jesuit edition of 1641 printed it
+    (re-cut 1878); without the Syriac. The Library's Havret (1895-1902) gives the stone's Chinese and Syriac.
+    Checked against the scan before quoting.
+  language: lzh

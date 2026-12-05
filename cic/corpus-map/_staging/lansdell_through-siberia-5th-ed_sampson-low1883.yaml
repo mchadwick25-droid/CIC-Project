@@ -1,0 +1,12 @@
+source_file: lansdell_through-siberia-5th-ed_sampson-low1883.txt
+assignments:
+- row_id: lansdell_through-siberia-5th-ed_sampson-low1883--lansdell-through-siberia-1883
+  work: Lansdell, Through Siberia (1883)
+  author: lansdell
+  locus: whole file
+  atlas_ids:
+  - russian-church-synodal-century
+  role: context
+  confidence: needs-ruling
+  note: An English traveller's account with two chapters on the Siberian Church. It sits on the
+    nearest entry because S-118 is not on the tree. OCR good. Held for S-118.

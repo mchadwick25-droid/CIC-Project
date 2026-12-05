@@ -1,0 +1,11 @@
+source_file: fahie_galileo-his-life-and-work_1903.txt
+assignments:
+- row_id: fahie_galileo-his-life-and-work_1903--fahie-galileo-his-life-and-work-1903
+  work: Fahie, Galileo, his life and work (1903)
+  author: fahie
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A life of Galileo (1903). Context. Held for S-31.

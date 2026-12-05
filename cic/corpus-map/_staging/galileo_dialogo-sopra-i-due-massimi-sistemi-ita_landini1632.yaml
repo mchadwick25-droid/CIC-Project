@@ -1,0 +1,13 @@
+source_file: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632.txt
+assignments:
+- row_id: galileo_dialogo-sopra-i-due-massimi-sistemi-ita_landini1632--galileo-dialogo-1632-the-first-printing
+  work: Galileo, Dialogo (1632), the first printing
+  author: galileo
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Dialogo in the Florence print of 1632. Second witness (long-s OCR); Favaro's edition is the
+    text to quote. Held for S-31.
+  language: ita

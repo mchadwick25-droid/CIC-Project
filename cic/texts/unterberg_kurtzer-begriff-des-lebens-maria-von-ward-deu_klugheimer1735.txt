@@ -1,0 +1,5085 @@
+Title: Kurtzer Begriff deß wunderbarlichen Lebens, der Ehrwürdigen und Hoch-Gebohrnen Frauen Frauen Maria von Ward, Stiffterin ... der Englischen Fräulen ... beschriben ... von dem Ehrwürdigen Herrn Joannes von Unterberg, weltlichen Priester (title page, host lines 1-34)
+Creator: Johannes von Unterberg
+Publisher: Augsburg: Franz Joseph Klugheimer (title page, host lines 37-38)
+Publication Date: 1735 (the approbation is dated Augsburg, 17 March 1735, at host line 62; the title page prints no year; the host record and the MDZ record agree)
+Rights: Public Domain (pd-us-by-date: published 1735, read in the approbation at host line 62, as the title page prints no year); the archive.org record carries no rights field, so the imprint date is the basis.
+Language: deu
+Source: archive.org item 11093059bsb (collections: german-online-libraries, booksbylanguage_german, booksbylanguage), full text from the item's own djvu.txt at https://archive.org/download/11093059bsb/11093059bsb_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 4); the byte count of the downloaded file (140,930) equals the size archive.org lists for it.
+Provenance note: The item's own text file is reproduced after this header unaltered; the Munich Digitization Center's catalogue block (host lines 5074-5091) is removed, nothing of the printed work. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year 1735 is read in the approbation at host line 62, as the title page prints no year. This archive.org item mirrors a scan of the Munich Digitization Center (MDZ), whose record states the rights as rightsstatements.org NoC-NC (no copyright, non-commercial use only). That is the host's terms, not a copyright: the print of 1735 is in the public domain under United States law. Another scan of this book was looked for on archive.org (metadata search), in the K10plus union catalogue (which lists the digitized copies of the GBV and SWB libraries, Dresden, Halle, Göttingen, Wolfenbüttel and Berlin among them), in Google Books (which also carries the Austrian National Library's Austrian Books Online scans) and by web search, and none was found; the Deutsche Digitale Bibliothek refuses automated clients with a browser check. So under Mark's rule of 2026-12-04 the text is taken on its date and the host's added block is stripped. The restriction is recorded in the batch's section of CFT-Wants.md.
+Content note: A short German life of Mary Ward (from about host line 181), written when Clement XI had confirmed the rules of her Institute, with the approbation and a dedication to the superiors. OCR fair (Fraktur).
+
+______________________________________________________________________
+
+Murtzer Begriff 
+Deß wunderbarlichen Lebens, 
+
+
+Der 5 a 
+a Ehrwuͤrdigen und Hoch⸗Gebohrnen 
+BE rauen Frauen | 
+
+
+MARIA 
+© Von Ward, 
+Stiffterin deß mehr als vor hundert 
+
+
+Jahren angefangenen / und unter 
+N denen von Pabft 
+
+
+CLEMEN TE ben XI 
+Gurtgeheiſſenen / aD beftätigten Regen, aufgeriche 
+
+
+Inſtituts MARIZ. 
+h Ing gemein unter dem Namen Ex 
+De Engliſchen Wraͤulen am 
+
+
+Beſchriben / und in Druck gegeben 
+
+
+* Von dem Ehrwuͤrdigen 
+Herrn] O ANN ES von Unterberg 
+* weltlichen Prieſter. E 
+
+
+— —— man 1 
+. f Augſpurg / n 
+Gedruckt beg Srang Joſeph Klugheimer / 
+
+
+1 
+1 
+0 
+1 
+
+
+N . N NSS 
+Art egg NEE, ik 2 
+SERIEN, 5 8 8 ak 
+
+
+APPROBATIO: 
+CENSORTIS. 
+
+
+u. S hæc re- 
+
+
+— latio vitæ Marie de 
+Ward imprimi poteſt. 
+Auguſtæ Vind. 17. Mar- 
+tu 1735. 4 
+
+
+FRANCISC. JOSEPH 
+de Handl, SS. Theol. 
+Licentiat. Rever. 4 
+Seren. Princip. & Epil. 
+cop. Auguſt. Conſil. 
+Eccl. Maj. Pœnit. & 
+librorum Cenſor, ne 
+non Inſign. Erde 
+ad S. Mauritium Ca- 
+non & Parochus. 7 
+
+
+Denen 
+
+
+28 7 
+— ve — . 
+
+
+ocwirdigen, Hoch⸗ und 
+Wohl⸗Edel⸗Gebohrnen 
+
+
+Grauen Frauen 
+Englischen lnſtituts Mariæ wohl⸗ 
+
+
+meritirten Regentinen. 
+Als gun Srauen Maria Magdalena There- 
+a Schneggin, def gantzen — oberſte 
+Wehe, iu Miuche ! 
+8 Maria Anna Welter Oberin zu 
+5 Augſpurg. 
+Hauen Catharina Compagni, Oberin zu 
+Bourghauſen. 5 
+Srauen Conſtantia v.Sickenhaufen, Dberin 
+u Mindelheim. 
+Frauen Maria Anna von Kriechbaum / Obe⸗ 
+2 rin zu S. Poelten in Oeſterreich. 
+rauen Maria Anna v. Rheling, Oberin zu 
+
+
+Bamberg. 
+0 Srauen Maria Elifabeth Giggenbach, Oberin 
+RE zu Alten⸗Oeting. 
+rauen —.— Hauferin, Oberin zu Meran 
+glauen Maria Barbara Sampfrisheim Obe⸗ 
+
+
+rin zu Crembs in Defterreich. 
+8 © 1 Oberin zu Fulda 
+
+
+mee Welbigen Frauen 
+auen. 
+* * 2 Hoch ⸗ 
+
+
+Dochroirdige Hoch⸗ und Wohl 
+1: Gebohrne 
+Frauen Frauen. 
+
+
+S hat Gott der Allmaͤchtige nit al⸗ 
+lein dem männlichen ; ſondern auch 
+dem weiblichen Geſchlecht groſſen 
+Verſtand und Staͤrcke / auch man⸗ 
+chen vile heroiſche Tugenden mitge⸗ 
+theilet / den Scepter zu fuͤhren / andere zu unters 
+weiſen / Land und Leuth zu regieren: wie man 
+leſet in der Heil. Schrifft von der bo i 
+en Debbora, welche das außerwoͤhlte 
+Atari nicht allen a N e ſondern 
+3 als eine weiſe Vorſteherin loͤblich gerichtet. 
+ifer hebraͤiſchen Debbora mögen gar wohl al⸗ 
+le jetzt regierende / hoͤchſte und nidere Oberin des 
+Engliſchen laſtituts Mariæ verglichen werden. 
+Dann gleichwie jene daß durch die 20. 1 
+dem Cananeiſchen König Jabin gepreßte 
+Iſrael aus der harten Sclavität hat entriſſen / 
+und den Feld⸗Herrn Barac im Streit hat unter⸗ 
+wiſen; Alſo thun meine gnaͤdige Bram Dberin 
+durch ihre lobwuͤrdige Unter weiſung vil 
+der weiblichen Jugend dem hoͤlliſchen Jabin guß 
+dem Rachen entreiſen. Debbora hat auch ge⸗ 
+wohnet unter einem Palm⸗Baum / welcher um 
+ter allen Baͤumen der nutzlichſte it. O wie vil 
+Palmen Zweig! theilen (ahanoertbefi Den 
+
+
+— 
+
+
+Vorſteherin! mit ihrem guten Exempel! mit 
+enge Ermahnungen mit fleißigen Nach⸗ 
+ehen / und ſo vil Tugenden als ihre Unter⸗ 
+ebne uͤben; ſo vil fruchtbare Palmen der 
+
+erdienſten thun ſie ihnen gewinnen und ein⸗ 
+ſamblen. O wie offt haben ſie dem hoffaͤrti⸗ 
+gen und hoͤlliſchen Silara den Nagel der De⸗ 
+
+
+muth durch den Kopff geſchlagen wie die 
+
+
+ſtarcks Jachel. Und weil fie edel ſeynd von 
+Gebluͤt / und noch vil edler von der Tugend? 
+Ein ſolcher Adel aber eines Weibs / wie 
+der weiſe Salomon ſpricht / zieret die inha⸗ 
+bende Wohnung GOttes / und der HErr 
+aller Ding hat fie lieb gehabt. Darumb hat 
+er fie auch fein kleines Voͤlcklein zu regieren / 
+von Ewigkeit erwoͤhlt und außerkohren. 
+ber wo will ich hinauf mit meinen wenigen / 
+doch billichen Wort⸗Gepraͤng? dahin. Weil 
+ich zu Augſpurg von dem Hauß diſes loͤblichen 
+Inſtituts durch 4. Jahr vil Gutes empfangen 
+abe / fo will ich zur Danckjagung und Beur⸗ 
+aubung allen Obrinnen diſes Englüchen Inſti- 
+tuts ins geſambt etwas verehren. Aber was? 
+
+
+übriges Gold / Geld und Kleinodien bedarf⸗ 
+
+
+en fie nicht; dann fie haben die Armuth ge⸗ 
+
+
+ſchworen / und ich auch; und weil ſie den 
+
+
+ER RN Himmels und der Erden beſitzen / 
+eynd ſie reich genug. Ich will ihnen verehren 
+
+
+etwas kleines / kurtzes und bekandtes; ob ſchon 
+
+
+die Welt ⸗ Kinder nur das unbekandte / ſeltz⸗ 
+ſame und groſſe hoch achten. Aber was iſt 
+Daffelbige? nur ein einige Nuß / eine Muſchel / 
+
+* 3 etliche 
+
+
+Proz 
+
+
+000 
+
+
+4 1 
+et u A1 
+
+
+etliche wenige rn iſt 
+beiſſen keck auf die Nuß / ſo werden 
+ſuͤſſen Kern genieſſen; machen die Mu 
+fo finden fie ein Pöftliches Perl; 
+einen kurtzen riff deß wunderbarlichen 
+bens Ihrer Hei en Stiffterin Maria 
+Ward, An diſer haben fie ein bild einer 
+1 reyßwuͤrdigen Regentin, n 
+ommenheit / nen. ſüſſen K ern der Andacht 
+— 2 ichkeit / einen koͤſtlichen Schatz 
+aller Tugenden. 
+Hoffe dahero meine 8 
+Frauen Frauen / werden diſe geringe 
+diſes kleine ee nicht verachten: num 
+auch denen Weltlichen zu ihrer Seelen Nutz 
+— —— die auge W — — 
+demuͤthigen Dienerin Maria War 
+285 et er a aber verbleibe al 
+och⸗ un s ohrnen Gnaͤdigen 
+Frauen Frauen Oberin N 
+N 
+; iu? 
+Be 7 
+
+
+ı 
+
+
+"  Demürbiger Capella 
+— 
+
+
+| * 9 
+Joannes von Unterberg. 
+
+
+Pro- 
+
+
++ 
+
+
+Sean a 
+
+
+| 818856580 85257855 
+
+
+s PROTESTATIO | 
+AUTHORIS. | 
+
+
+Ach dem Verlangen etlicher ge⸗ 
+
+9 lehrten Maͤnner / und denen 
+Engliſchen Fraͤulen wohlge⸗ 
+Bae Freunden / hab ich diſen kleinen 
+Begriff von dem Leben und Tugenden 
+der Engliſchen Stiffterin Maria von 
+Ward, und von der Beſchaffenheit ih⸗ 
+res Iaſtituts, theils auß Lateiniſchen / 
+ey theils auß teutſchen Büchern 
+und Schrifften zuſammen getragen: al⸗ 
+len / ſo wohl denen Inſtituts Genoßnen / 
+als andern weltlichen einfaͤltigen Leu⸗ 
+then zur Nachfolgung / und Nutzen ih⸗ 
+res Heyls. Doch gedencke ich nicht wi⸗ 
+der die Paͤbſtliche Bull Urbani deß Achten 
+Fran Seift weder die heilig⸗ mäßige 
+Stiffterin Maria von Ward vor 
+
+N außzuſprengen; ſondern nur 1 
+
+
+een e 
+RER dare re em 
+
+
+Fi 
+
+
+Hlaubens⸗ 
+
+
+an Tag zu 
+. 
+langet / u nachzufo 
+nicht verbotten iſt; ſondern Bo 
+N mehren wohl 
+an und ſeiner 
+iſt. Dahero w 10 Der amd 
+
+
+t meine 1 eng I Ai bt == 
+En 0 Volckres 
+
+
+| 
+\ 
+\ 
+1 
+1 
+
+
+ran 
+
+cc 1120 ed: an ner 
+
+6 
+
+2 LEIDER N DAN ZZ: 
+
+8 9 2 2 . 
+Das erſte Vapitel 
+
+
+Von dem Stammen, Be 
+
+
+burt, und Kindheit der Frauen 
+
+
+MARIZ v. Ward. 
+
+
+ra) Engelland ! O Engelland! hat vor 
+(5 N Zeiten der Roͤmiſche Kirchen-Rehree 
+
+N und Pabſt / der groffe heilige Grego 
+ee nus außgeſchryen. O Engelland ! 
+. ein Mutter der Engeln / als er zu 
+Nom auf dem Marckt Heydniſche ſchoͤne Kinder 
+auß Engelland zum Verkauff außgeſetzt ſahe: 
+ſchickte auch alſobald einen heiligen Mann Augu⸗ 
+ſtinum auß dem Orden deß heiligen Benedicti 
+mit etlichen ſeinen Ordens⸗Geiſtlichen in Engel⸗ 
+land / daſſelbige gantze Koͤnigreich zu dem wah⸗ 
+ren Catholiſchen Glauben zu bekehren; und es 
+iſt der Saamen deß Worts Gottes fo gut aufs 
+gegangen; daß diſes dreyfache Eyland mit 
+Schott und Irrland / ein Inſel der eyffrigen 
+Catholiſchen / ein Sig 4 ligen / ein 2 
+
+
+En bena of D Engels 
+der worden. 
+land em jenen 200 Anjetzo da 
+
+
+heydni 
+ten / — — und ob ſchon alle — 
+che Kirchen · Schaͤtz verlohren gangen / fo ſeynd 
+— * koͤſtliche Perl außgeſtreuet uͤberbli⸗ 
+den / welche das Evangeliſche Weiblein mit 8 
+angezuͤndten Latern deß Glaubens geſucht / das 
+e ae und fo vil als ſie koͤſtli⸗ 
+eißig verwahret / und aufs 
+
+
+diſen ware eine Hoch⸗ Edle Bräufe 
+Ma 0 — — = N" von 
+einer ichen uralten Eat 
+lie in Engelland entfproffen. Der Vatter Mar- 
+maduck Wart in Chindal, ein err der alten 
+und neuen Herrſchafft Molvvoth und Nambii, 
+Er wart Befreund mit denen Hertzogen in Nor- 
+mandia und Northumber⸗Land / und kunte ſei⸗ 
+ne Stamm⸗Rolle von Anno 1066. durch mehr 
+als 600. Jahr / als ein alter Cavalier darlegen. 
+
+
+Aber vil edler ware er an Tugenden. — 
+fein groſſer Eyffer und Beſtaͤndigkeit in dem 
+
+
+| 
+
+
+| 
+
+
+u) I ER 
+ndert betrangte Perſonen / in der groͤſten 
+
+
+Noth / Theurung und Verfolgung bey dem 
+
+
+Leben erhalten hat. Ihre Frau Mutter hieſſe 
+Urſula Wrigth, deß vornehmen und reichen 
+Cavalier Guilielmi Wrigth von Philand aͤlte⸗ 
+re Tochter. Diſes Guilielmi Haußfrau / als 
+eine Groß⸗Mutter Mariæ Wart, ware eine 
+auß dem uralten und edlen Geſchlecht deren Gra⸗ 
+fen von Rudſtein / welche 14. Jahr wegen deß 
+Catholiſchen Glaubens eingekaͤrckert geweſen. 
+Von diſen Hochedlen und frommen Ca⸗ 
+tholiſchen Eltern iſt Anno 158 f. nach Chriſti 
+Geburt / als Gregorius der XIII. die Catholi⸗ 
+che Kirchen / Rudolphus II. das Roͤmiſche 
+eich / und Eliſabetha das Königreich Engel 
+land verwaltete / den 23. Jenner Maria Wart 
+ebohren; Eben an dem Dag der reineſten 
+Sungiäulice Vermaͤhlung Marix mit Jo- 
+eph, damit fie in keine andere Vermaͤhlung 
+ſolte Einwilligen / als mit einem Jungfraͤuli⸗ 
+5 Geſponß / mit ihrem hertzallerliebſtin JE⸗ 
+U. Auch an dem Tag deren heiligen Januarif, 
+Emerentianæ, Ildephonſi, Joannis deß All 
+moſengebers / und Raymundi de Pennafort; 
+damit ſie gleich von der Geburt diſer Heiligen 
+ihre Tugenden möchte ererben: als die Stand⸗ 
+igkeit im eyden und Widerwaͤrkigkeit von 
+ligen Martyrer Januario, von der heiligen 
+Jungfrau Emerentiana i Rei⸗ 
+ba e von dem heiligen Biſchoff Ildephonſo 
+en Eyffer und 3 wohl zu regieren / “> 
+2 e 
+
+
+n | 
+dem heiligen Joanne die 4 en gegen 
+die Armen / von dem heiligen Raymundo die 
+Demuth / die Armuth und Verachtung ihrer 
+
+elbſt. Aber von Jugend auf ware ihr 8 
+Verlangen / denen Armen Verlaſſenen zu helf⸗ 
+fen / und umb den Catholiſchen Glauben ge⸗ 
+martert zu werden. 
+
+Sie ward gebohren und getaufft auf dem 
+Schloß Molvvoth in der Grafſchafft Jorg, 
+auf Latein Eboracum, und bekame den Namen 
+r in der Firmung aber Maria, welchen 
+
+etztern Namen ſie auß groſſer Andacht gegen der 
+allerſeeligſten Jungfrau Maria ihr lebtag 2 5 
+ten / und den erſten nach dem Lands⸗Brauch in 
+Engelland / allwo fie nur einen Namen fuͤhren / 
+fahren laſſen. 
+
+Unter ihren zwey Bruͤdern / und zwey 
+Schweſtern ware fie die Erſtgebohrne von ſehr 
+ey ichen Naturs⸗Gaaben / ſchoͤn von Ge 
+2 ’ S ee dem Leib und Seel nach 
+wohl beſtellt. un 
+
+In ihren erſten kindllchen Jahren als fie eis 
+nem gefaͤhrlichen Fall nahe ware / ſchrye ih⸗ 
+re Frau Mutter: IEEſus! bewahre und be⸗ 
+huͤte mein Rind! da wandte ſich das Toͤchter⸗ 
+lein gegen der Mutter mit lachenden Mund / und 
+widerholte S deutlich den allerheiligften Na⸗ 
+men JE SU S. Und diſes ware ihr erſtes 
+N Va 0 1 — 9558 5 
+
+er ſtill / daß fie durch etli onath 
+Wenne, ie c eliche Monath; ken 
+
+
+In 
+
+
+— — — — — 
+
+
+* 
+— 
+
+
+IJn dem fuͤnfften Jahr ihres Alters ward 
+ſie von ihrer Frau Groß⸗Mutter Wrigth auf⸗ 
+genommen / von welcher ſie gar fromm und be⸗ 
+hutſamb durch 3. Jahr iſt erzogen worden. Wie 
+fie aber hernach bey ihren Elteren das zehende 
+Jahr erreichet / iſt fie von einem gefaͤhrlichen 
+Fall ſtumm worden; da gedachte ſie bey ſich ſelbſt 
+zum oͤfftern / und wuͤnſchete / nur den allerſuͤſſe⸗ 
+en Namen JESUS einmahl außzuſprechen. 
+lſobald nach außgeſprochnen diſen hochheiligens 
+Namen / iſt ſie geſund und beredſamb worden 
+
+
+hat auch Zeit ihres Lebens eine beſondere Lieb 
+
+
+und Andacht zu diſem allerheiligſten Namen 
+JE SuS empfunden. Sonſten ware ihre 
+Kindheit ſehr ſtill und eingezogen / ihren Eltern 
+und Haußgenoſſen ſehr angenehm / und nahme 
+von Tag zu Tag in Tugenden zu. 
+
+
+Das andere Capitel. n 
+Wie Maria v. Ward in ih⸗ 
+rer Jugend fuͤnff Heyrathen abge⸗ 
+ſchlagen / und ſich mit JE Su al⸗ 
+Aleiin vermaͤhlet hat. 
+
+MY. die Verfolgung in Engelland ſehr zu⸗ 
+
+
+WIE) genommen flohen ihre Eltern in Nor⸗ 
+
+
+!flhumberland / und befahlen ihr Toͤch⸗ 
+terlein Mariam einer verwittibten andaͤchtigen 
+
+
+vornehmen Baaß / mit Namen Frau Arding- 
+ton de Harvvel, bey 5 als ſich Maria ae 
+F 3 vo 
+
+
+von dem Feſt Maria Himmelfahrt biß Maria Ge⸗ 
+burt zur erſten heiligen Communion bereitete / 
+kam eilends ein reutender Both / und gab ſich 
+auß vor einen Cammer⸗ Diener ihres Herrn 
+Vatters / mit Namen Frantz Carle, mit Ver⸗ 
+melden / ihr Herr Vatter wolle haben / ſie ſolte 
+mit dem Herrn Grafen Talbot de Grafften fich 
+ver ſprechen laſſen / und die vorgehabte heilige 
+erſte Eommunion vor dißmahl biß zu einer ande⸗ 
+ren gelegnern Zeit auffebieben. Maria erſchrack 
+uͤber diſes Einrathen hefftig; lieſſe ſich aber an 
+ihrer angefangenen Andacht nicht hindern / und 
+empfienge mit geöften Eyffer das Hochwuͤrdig⸗ 
+ſte Sacrament deß Altars. Bald darauf er⸗ 
+fahrte fie durch Brieff von ihrem Herrn Vat⸗ 
+tern / daß er ihr den verſtellten Cammer⸗Diener 
+nie mahl zugeſchickt / auch niemahl in Gedancken 
+gehabt / ſie von der erſten heiligen Communion 
+abzuhalten. Dar auß ſie abgenommen / daß der 
+. Feind ſelbſt / der verſtellte Cammer⸗ 
+ener geweſen / welcher ſie in einer ſo groſſen 
+Andacht hat verhindern wollen. 
+Maria fo wohl mit Leibs⸗ als Gemuͤths⸗ 
+Gaaben —— ig von HOTT gezieret; hatte 
+fuͤnff ei e —— mit ee 
+vermoͤglichen Herren fich zu verheyrathen; 
+aber tapffer g en / und ihre Jungfraͤuli 
+Reinigkeit ihrem himmliſchen Geſponß all 
+vorne vr a En ihn J > 
+mer un gellaͤndiſcher Juͤng⸗ 
+ling / mit Namen Redſche vv, deme fie 1 
+i ihren 
+
+
+ihren Willen im eilfften Jahr ihres Alters ver⸗ 
+ſprochen ware / ſo bald aber diſer fruͤhzeitig 
+bor der Hochzeit geſtorben / war ſie ſehr erfreuet / 
+Kasse GOTT allein zu dienen. Der andere 
+reyer ware Schaffto mit Namen / von Hoch⸗ 
+adelichen und reichen Eltern entſproſſen / der ſie 
+im 1 zten Jahr ihres Alters innbruͤnſtig zur Ehe 
+begehrte. Der dritte Werber ware der Engel⸗ 
+laͤndiſche Graf Talbot de Grafften, welcher 
+ſehr eyffrig umb ſie anhaltete. Der vierte Tun 
+ware Rudolphus Eldrington, ein gar eh⸗ 
+mer Engellaͤnder / der fie im 1zten Jahr ihres 
+Alters zur Ehe begehrte. Der fuͤnffte und maͤch⸗ 
+tigſte ware ein von uralten Graͤfllichen Stam⸗ 
+men entſproſſener Juͤngling / mit Namen Ne vel. 
+Eatholich und wohl erzogen / eintziger Erb der 
+völligen Grafſchafft Weſtmerland / welcher ſich 
+— bemuͤhet Mariam zu einer Sun Lieb zu 
+ewegen. Sie aber; weil ſie ihr kr ig vorge⸗ 
+nommen in einem heiligen Orden GOTT allein 
+zu dienen / hat auch diſen vornehmen Juͤngling 
+wider den Willen ihrer Eltern die Ehe rund ab⸗ 
+geſchlagen. Nachdem ſie alſo von jetztgedach⸗ 
+
+ten Buhlern frey worden / hat ſie angefa 
+ihren zarten Leib zu caſteyen / mit einer rauhen 
+haͤrinen Buß Guͤrtel ihre denden zu plagen / und 
+alles was der Sinnlichkeit zu wider / 75 ſie ihr 
+ſelbſt angethan / und ſich von dem 13. biß 1 sten 
+
+Jahr 15 Alters in Verachtung ihrer 
+
+elbſt / und u e ee 
+cken geuͤbet. 
+4 
+
+
+A Dos 
+
+
+Das dritte Capite. 
+Wie Maria Ward eine Cla⸗ 
+riſſerin worden; * pe eichen 
+Coſter ſelbſt geſtifftet; und zu dem Ma- 
+rianiſchen Inſtitut den An — 
+macht hat. 
+
+ARIA, nach einer vorher gethanen Ges 
+neral- Beicht hatte ihr vorgenommen 
+in einen ſtrengen geiſtlichen Orden 
+
+zu treten; aber die Eltern / alle ihre Befreund⸗ 
+te / und ihr Beicht⸗ Vatter haben ſie haͤfſtig das 
+von abgehalten / und wegen ihrerdeibs⸗Schwach⸗ 
+. das —— Leben gaͤntzlich widerrathen. 
+aber beſtaͤndig G Ott umb 22 
+ne ſtand hat angeruffen / fo iſt der 
+— 7 — auf folgende Weiß ihr zu eher 
+hat nemlichen in ihrer 
+Saus Capdnde heilige Meß geleſen / und aus 
+ngnuß G den Kelch umbgewo 
+Darüber er erſchrocken / und erkant durch himm⸗ 
+liſche zn. Mariam habe Chriſtus zu 
+ſeiner Braut auserkohren. Und als ſie nach 
+der — = Cd die Hand abzutruͤcknen dem 
+tter gereichet / hat er ihr verſpro⸗ 
+Aae nr. 2 zu helffen / in einen 
+gen nn kommen; wie er 
+Vattern die Er⸗ 
+
+
+f gr n t; daß ſie mit Conſena 
+
+
+An. 1606. nach denen 
+Pfingſt⸗ 
+
+
+(681188 
+Asse 
+
+
+9 
+
+ingſt⸗ Seyetägen aus Engelland in Nider⸗ 
+Land mit der Aderlichen Frauen Bentley auf 
+S. Omer, eine Stadt in Arteſien, hinüber ge⸗ 
+ſchiffet / und bey denen Cloſter⸗Frauen der hei⸗ 
+ligen Clara vor eine Leyen⸗Schweſter iſt an und 
+aufgenommen worden; bey denen ſie auch in 
+dem Novitiat eine Zeitlang ein frommes aufer⸗ 
+baͤuliches Leben gefuͤhrt hat. Als fi aber vers 
+mercket / daß die deyen von denen Chor⸗Schwe⸗ 
+ſtern in der Regel unterſchiden geweſen / und ſie 
+von GOtt zu einem andern feinen Dienſt beruf⸗ 
+Ten ſeye; iſt ſie noch vor der Profeſſion aus Dis 
+ſem Clariſſen⸗Cloſter getretten; auf Bruͤſſel / 
+hernach auf Greuelingen gereiſet / allwo ſie ein 
+neues Cloſter des Ordens der heiligen Clara mit 
+Conſens des Biſchoffs vor lauter Engellaͤndiſche 
+Jungfrauen geſtifftet. Eh aber diſes Gebau in 
+zwey Jahren fertig worden / hat ſie vor die aus 
+Engelland gekommene Jungfrauen / welche un⸗ 
+ter der Regel der heiligen Clara zu leben begehr⸗ 
+ten / in der Stadt S. Omer ein Hauß verdin⸗ 
+et / in welchem ſie mit ihnen in aller Streng⸗ 
+bi gelebet. Wie hernach das Cloſter zu Greue⸗ 
+ingen voͤllig ausgebaut ware / iſt ſie Maria von 
+dem daſigen Biſchoff als Ordinario mit ihren 
+neu⸗ angehenden Cloſter⸗Jung frauen von 8. O- 
+mer dorthin beruffen worden / und als die an⸗ 
+dern alle zu der Ordens⸗Negel der heiligen Clara 
+ſich bekennet / und die Stabilität geſchworen / 
+wolte Maria diſes Cloſters Fundatorin nicht da⸗ 
+
+
+ran; ſondern nachdem ſie durch geiſtliche Ubuns 
+a A 5 gen 
+
+
+to 
+
+
+gen / Faſten / Betten / und 
+
+umb groͤſſere Erleuchtung bey GOtt a 
+
+iſt fie durch zwey Stund verzuckt worden / — 
+welcher ſie die einige Keufehheit elobet / re 
+Beicht⸗Vatter 7 — bat; daß 
+
+Clariſſer⸗ Orden gaͤntzlich — m 
+
+fie denen in Gefahr ⸗ ſtehenden Sate in 
+nnd zu Hiff zu kommen von Gott be⸗ 
+
+
+ru 
+Darauf ſie gleich im —— 16059. 
+ihres Alters 24. Jahr in ee elland ü 
+allwo fie ein ſtrenges Leben angefangen / ER 
+it geliebet / alſo zwar; da daß fie alle 
+ng vornehmer Herren ed — die 
+r —— I 
+te Speiſen nicht hat angenommen 
+Gott die Gnad verlyhen / etliche 
+— Wei und Prædicanten 
+bekehren. Unter denen auch geweſen iſt eine 
+0 anverwante Fraͤule aus dem — Ge⸗ 
+t Gray; und eine andere verſtockte Ketze⸗ 
+rin / — 5 ſie in ihrem Todbeth uͤberredet den 
+Catholiſchen Glauben anzunehmen / wie auch 
+wey Predicanten/ die hernach auch ihre Mit⸗ 
+Geſellen En die 8 an 
+
+
+nen ge ſtlichen Orden zu kommen groſſes Ver⸗ 
+langen ar en Behſteuer zu Hilff 25 
+
+
+ö 
+| 
+| 
+| 
+| 
+| 
+
+
+hr 
+
+
+men woſte / überfiel Mariam gaͤhling eine Ver⸗ 
+
+
+zuckung / in welcher fie von GOtt erfahren / 
+daß ſie nicht in den Carmeliter⸗Orden / wie ihr 
+vorhero der Beicht⸗Vatter gerathen hatte / 
+weder in ein anders Frauen⸗Cloſter beruffen 
+ſeye; ſondern / dem in der Gefahr⸗ſtehenden und 
+nothleydenden weiblichen Geſchlecht zu Hilff zu 
+kom̃en gezwungen wäre. Und weil fie auch el 
+hen / daß fie in Engelland / wegen der ftäten har⸗ 
+ten Verfolgung wider die Catholiſche mit der 
+offentlichen Bekehrung ihres Geſchlechts nicht 
+fortkommen kunte; hat ſie zu Londen etliche Hoch⸗ 
+adeliche Frdͤulen aus denen Fall⸗Stricken der 
+Welt entriſſen; deren benanntlich ſiben gewe⸗ 
+en: als Maria Points von Fuͤrſtlichen Ge⸗ 
+chlecht / Winifrida Wigmor eine Graͤfin / 
+Suſanna Rokovvod eine Gräfin / Barbara 
+Babthorpe, und Joanna Braun von Hochade⸗ 
+lichen Eltern / Catharina Schmith eine Grufin / 
+Barbara Ward, eine leibliche Schweſter der 
+Fundatorin. Mit diſen Fraͤulen iſt ſie wider in 
+Niderland auf S. Omer gereiſet / allwo ſie in ei⸗ 
+nem verdingten Hauß / in freywilliger Armuth / 
+ſtrenger Caſteyung des deibs / mit ihnen gelebet. 
+Dann ihre Kleydung ware ſchwartz / und mo- 
+deft, wie anjetzo / doch nicht Moͤnchiſch / ihre 
+Lebens⸗Art ſtreng; dann ſie aſſen des Tags nur 
+einmahl / ihr Beth ein Stroh⸗Sack; jedoch 
+wegen Ungleichheit des Alters / und der Per⸗ 
+Lan ware alles nach Beſcheydenheit und 
+Difcretion eingerichtet. Maſſen der 9 
+. * 
+
+
+209 
+Maria ihr eintziges Zihl und End ware / 
+ch und die Ihrige zur rechten Vollko 
+zu bringen / und den Nutzen ihres 
+durch die Kinderzucht / und Unterweiſung der 
+Jugend juſuchen. bay j 
+Dahero fie gar eyffrig die arme Maͤgdlein 
+in Schreiben / Leſen / und in denen Glaubens⸗ 
+
+
+Articuln ohne einiger zeitlichen Bez unter · 
+* 
+gervachfen ; Auch die 
+
+
+auf ſechtzig an ; Au hat 
+ſich in denen Schulen haͤuffig gemaͤhret; daß 
+noch zu End diſes Jahrs 1609, ein lobwuͤrdiges 
+Inftitutum daraus 2 if Welches dem 
+Biſchoff zu S. Omer Jacobo Blafıo ſeht 
+len / die gantze Stadt einen mercklichen 
+daraus geſchoͤpffet / und gelobet; 1 1 
+Durchleuchtigſte Infantin von Spanien 
+la Clara, Eugenia die Engelländifche Fraͤulen 
+unter ihren Schug genommen / und weiter zu 
+befördern verſprochen. Auf diſe Weiß hat die 
+Geſellſchafft deren Engliſchen Hande uS. O- 
+mer in Niderland / durch die göttliche Vorſch⸗ 
+tigkeit zu ihrem Inſtituto den erſten 
+- Grund⸗Stein gelegt. 
+
+
+EHRT 
+25 
+
+
+Das 
+
+
+RR) 13 nen 
+
+
+0 Das vierte Capitel. 
+
+
+ien 1 f 2 
+Von Zunehmung des Inſti- 
+tuts in Niderland, und von der 
+
+Gefangenſchafft MARIZ in En⸗ 
+va gelland. | 
+
+Achdeme die eyffrige Frau Maria in ih⸗ 
+© ren erſten Inftiturs-Hauß zu S. Omer 
+
+alles nach der Regel wohl angeordnet / 
+hat ſie der guͤtige GOtt mit einem Hauß⸗Creutz 
+heimgeſucht. Dann Anno 611. bekammen die 
+meiſte ihre Fraͤulen und Haußgenoßne die Kin⸗ 
+der⸗Blatern; und da ſie ihnen mit groſſer Sorg 
+und Liebe hat aufgewartet / ward ſie . ge⸗ 
+faͤhrlich kranck; in welcher Kranckheit fie durch 
+göttliche Eingebung erfahren / daß ihr neu ans 
+gefangenes Inſtitutum GOtt angenehm ſeye / 
+welches fie auch ihren Beicht⸗Vatter geoffenbah⸗ 
+ret / der vom Himmel erleuchtet / ihr beygefal⸗ 
+len / und ihm kraͤfftig vorgenommen das lalti- 
+nut Weiß zubefördern. Diſes thate 
+auch der Biſchoff zu S. Omer, welcher den groß 
+ſen Nutzen aus der Unterweiſung der Jugend 
+vermerckend / nach Rom geſchriben / und von 
+dem Roͤmiſchen Pabſt Paulo dem V. die Appro- 
+bation diſer Engliſchen Geſellſchafft begehret. 
+Ihro Heiligkeit aber haben es in der heiligen 
+Congregation der Cardinaͤlen / dem Cardinal 
+Lancelloti deß Biſchoffs Begehren zu examini- 
+
+
+ren und zu unterſuchen anbefohlen. Mien 
+
+
+als der Biſchoff von S. Omer 2 favorable 
+
+gute Antwort wegen der Approbation diſes In- 
+
+ſtituti von Rom bekommen / e 
+
+fien zu Ihro Heiligkeit dem nah au 
+
+zu reifen ; allein fie ward von der 
+
+Kranckheit verhindert und mu — 
+
+ihres Medici. durch die Veranderung der Lufft / 
+
+eine beſſere Geſundheit zu erlangen / in 
+
+land in ihr Vatterland verreiſen. Allwo 
+
+obſchon kranck und unbaͤßlich / doch nicht 
+
+gecube vil 3 und man⸗ 
+tholiſche in der olgung erhal⸗ 
+
+ten / auch eine none Refidenz vor die bes 
+
+trangte Catholiſche ihres Geſchlechts aufge⸗ 
+
+richtet hat. 
+
+So bald ſie aber geſund worden / 12 
+Anno. 1615. wider zu ihr m Beulen na 
+Omer in Artheſien anbgncheg Allda überfiel 
+10 eine Verzuckung in welcher ſie eine mit himm⸗ 
+
+—4 220 umbgebene Seel ge gejehen / aus 
+Erſcheinung Maria vermercket / daß wel⸗ 
+or * 2 werden einig leben und nach 
+er Vollkommenheit trachten / einer ſolchen 
+binmiſchen Glory werden theilhafftig werden. 
+Iſt auch alſo in der Lieb GOttes entbrunnen; 
+daß ſie alles das Irrdiſche gantz verachtet / und 
+nur das iſche / und das Zunehmen der 
+Chehllch Tapolſcchen Kirchen / wie auch das 
+ET Die grafar e ste fe nad fue 
+em groſſen Eyffer reifete fie na 
+
+2 An, 1617, allwo fie von dem alldaſigen 
+
+g — 
+
+
+I EI KR 
+giftrat,und mit Erlaubnus deffelbigen Biſchoffs / 
+welcher der Churfuͤrſt zu Coͤlln ware / ein Ber 
+baufung mit Kirchen und Schulen vor die Kine 
+der bekommen / und alles nach Moͤglichkeit zur 
+Fortpflantzung ihres Ioſtituti angeordnet hat. 
+
+Als dann reifete ſie von Lüttich wider in En⸗ 
+gelland / mehrere Stelen zu gewinnen / und ihr 
+angefangene Miſſions- Refidenz vor die ver⸗ 
+IR Catholiſche beſſer einzurichten. Und wie 
+
+in der Bekehrung ihres Geſchlechts ambeſte n 
+begriffen ware / ward ſie von denen Ketzeriſchen 
+Feinden verrathen / auch von ihnen wegen des 
+Catholiſchen Glauben verwachtet / denen ſie 
+zweymahl durch GOttes Hilff entgangen. Zum 
+drittenmahl als ſie in einem Schiffen auf einra⸗ 
+then ihrer guten Freund / wider in Niderland 
+ſchiffen wolte iſt ſie von widrigen Wind / und 
+Ungeſtuͤmme des Meers zuruck in Engelland ge⸗ 
+triben / an dem Geſtatt gefangen / eingekerckert / 
+und wegen des Glaubens zum Tod verurtheilt s 
+aber von ihren Freunden mit einer gewiſſen Sum» 
+ma Gelds Anno. 1618. erlediget und auf freyen 
+
+ß geſtellet worden / welches die eyffrige Frau 
+
+Maria nicht gar gern geſehen; indeme fie willig 
+und bereit ware vor dem Catholiſchen Glauben 
+u ſterben / und die Marter⸗Cron zu erwerben. 
+och dem göttlichen Willen zufolgen ſchiffte fie 
+hinüber in Artheſien auf 8. Omer, und beſuch⸗ 
+te ihre verſammlete Fraͤulen und Jungfrauen / 
+und begabe ſich gleich darauf auf Lͤtich / von 
+dannen auf Trier und Coͤlln / glwo fie bh 
+
+
+\ 96 
+
+
+Oerthern / bey denen Chur-Fürfien/ Biſchof⸗ 
+fen / Fuͤrſten / und deß heiligen Apoſtoliſchen 
+Stuhls Nuntio ein gnaͤdiges Gehör g N 
+
+welche ihr fo wohl zu Trier / als zu be⸗ 
+
+quemliche nungen vor ihre Geſellſchafft vers 
+
+— auch mit Rath und Uf an di Sold ge 
+gangen. Und es ware kein Wunder; dann die 
+andaͤchtige Frau Maria hat durch ihren heilig⸗ 
+maͤßigen Wandel / und trefflich gut gegebenes 
+Exempel vil zu einer ſonderbahren Lieb GO ts 
+tes bewegt / und zu ihrer eigenen geiſtlichen Hoch⸗ 
+ſchaͤtzung gebracht. 
+
+
+f Das fuͤnffte Capitel. 
+Die Frau Maria v. Ward 
+
+
+reiſet nach Rom, und befördert 
+in Italien ihr Inſtitutum. 
+
+S warePaulus der V. Roͤmiſe Kun 
+in diſem Jahr geſtorben / 
+Engellaͤndiſchen ech cat Martefehe 
+
+ewogen / das Inftitutum zu approbixen ges 
+
+dachte te / auch ſelbige ſeinem e 
+Biſchoffen in Niderland recommen 
+ter ihren eien den nemmen / und ihnen zu helf⸗ 
+
+
+Be RR Und Si ni 100 ; 
+regorius der auf dem Roͤmiſchen 
+9 7 6 ſbale 
+
+
+worden / machte 11 Maria g 
+auf / bey dem neuen Pabſten umb die Appro- 
+bation ihres Inſtituti anzuhalten / und reifete 
+An. 1621. den 24. Oktobtis. mit vier n / 
+
+einer 
+
+
+r 
+
+
+— — — — 
+
+
+her 
+einer Magd / Diener / und Prieſter / in Pils 
+gers⸗Kleydern zu Fuß / durch Lothringen auf 
+om. Auf der Reiß aber unterhielte ſie ſich zu 
+Mayland / und zu Loreto / und befahle ihr gan⸗ 
+tzes heiliges Werck / Gott / Mariæ, und dem 
+heiligen Carolo Borromeo. 
+d fn Rom ward ſie zu dem Fuß⸗Kuß deß 
+Pabſten alſobald zugelaſſen / und von demſelben 
+, eee zur Fortſetzung ihres In- 
+ſtituts aufgemuntert: hernach von dem 170 5 
+Vieario Melini examinirt / und Ihro. Heilig⸗ 
+keit Gregorio dem XV. recomendirt / welcher 
+ihr nicht allein zu Rom / ſondern in gantz Italien, 
+Schulen vor die Maͤgdlein aufzurichten und ſie 
+in Chriſtlicher Lehr / und allerley Tugenden zu 
+unterweiſen / gnaͤdigſt erlaubet hat. 
+Wie der Frau Maria alles nach Wunſch 
+5 ob ſie ſchon vil Widerſacher und heim⸗ 
+liche Feind vermercket / wohl gelungen; eilete fie 
+voller Eyffer zu Fuß den 23. May. An. 1623. 
+auf Neapel, allwo fie mit ihren auferbaͤulichen 
+Lebens⸗Wandel die gantze Stadt / beſonders 
+den vornehmen Adel hat 1 alſo; daß 
+der Neapolitaniſche Vice- Re, der Hertzog de 
+Alva, der Cardingl und Ertz⸗Biſchoff Caraffa, 
+der damahlige Paͤbſtliche Nuntius Don Pam- 
+philius bewogen / ihr ein wohl eingerichtes Hauß 
+mit einer Hauß⸗ Capellen / und bequemmen 
+Schulen / die Weibliche Jugend zu unterwei⸗ 
+e eee Eeechr der endelig 
+0 as gute Gericht deren Engellaͤn 
+9 0 0 Fb . 
+
+
+2 
+Din u Neapel, breitete fich auch in die um⸗ 
+gende Oerter aus / und der Biſchoff zu Perus 
+Comitolus Napolione mit Namen / ladete die 
+tau Feu en a ein / mit ihrer Geſell⸗ 
+chafft in ſein Stadt zu kommen. Und als ſie 
+angekommen / hat er fie unter dem Stadt⸗Thor 
+in offentlicher Proceßion feiner 8 0 empfan⸗ 
+gen / in die Biſchoͤffliche Kirchen ge abet) und 
+das Ie Deum laudamu vor Freuden angeſtimmet / 
+auch ein groſſes Hauß mit einer ſchoͤnen Kir⸗ 
+chen zur beſtaͤndigen Wohnung Mariæ einge⸗ 
+raumet. 
+
+Indeſſen wird die Stiffterin Maria von der 
+Durchleuchtigſten Spaniſchen Infantin la- 
+bella bey dem Pabſten auf das beſte Schrifftlich 
+recomendirt. Auch der heiligmaͤßige P. Do- 
+minicus a Eſu Maria Carmeliter⸗Ordens ſtun⸗ 
+
+e nach der Prager⸗Schlacht bey dem Paͤbſtli⸗ 
+
+ichen Hof in groſſen anſehen / und redete gar gut 
+von der Frau Maria Ward. Dahero Pabſt 
+Gregorius der XV. der Spaniſchen Infantin Ifa- 
+bella gar ſchoͤn mit folgenden geantwortet: 
+Wir haben die geliebte Tochter Maria, die 
+Engellaͤnderin / und ihre Gefaͤhrten mit fol 
+cher Güte empfangen / als es dem Vatter 
+der allgemeinen Chriſtenbeit gebübrer, Es 
+iſt fur wahr ihre Gottſeeligkeit hoͤchſt zu los 
+ben / als welche zu diſer Zeit / da der Fuͤrſt 
+der Finſternuß fo vil Kriegs Heer der gott⸗ 
+loſen Menſchen wider den Catholiſchen 
+Glauben / entweder mit Gee 
+
+| afs 
+
+
+— 
+
+
+Bu FALSE. 
+Waffen oder mit wuͤttenden Laſtern zum 
+Streit anſtellet / mit groſſen Fleiß eine 
+Schaar zuſamm verſammlet / welche ſie 
+mit dem Schwerd des Seyls / und mit dem 
+Pantzer des Glaubens befeſtiget / und zu 
+Vermehrung der goͤttlichen Ehr darſtellet / 
+und anerbietet. Wir erfreuen uns / daß un⸗ 
+ter ihrem ahn nicht wenig edle Weibs Bil⸗ 
+der ſtehn / welche den Einfall der hoͤlliſchen 
+Feind mit der Eingezogenheit zuruck trei⸗ 
+ben / und mit der Keuſchheit abſchrecken. 
+
+
+Wir haben befohlen / daß ihr Inſtitut mit 
+
+
+gezimmenden Fleiß ſolle uͤberlegt werden / 
+und wir werden auf dein vorgebrachtes Vor⸗ 
+Wort / Mariæ der Engellaͤnderin / und ih⸗ 
+ren Geſellinen ſolchen Troſt verſchaffen / 
+wormit vorderſt der Ehre Gottes ſolle ge⸗ 
+ſteuert / und deinem Willen gnug gethan 
+werden. 
+
+Es iſt zwar diſer ein kurtzer Brieff / aber 
+voller Krafft und Safft vor die Engliſche Fraͤu⸗ 
+
+
+len. N 
+
+Auch der P. General der preyßwuͤrdigen 
+Suan alf IEſu Murius Vitslefeus x 5 er 
+gleich Mariæ zu Rom / nicht in allen hat bey⸗ 
+
+
+mr wollen / hat er doch in einem Send⸗ 
+r 
+
+
+eiben an feinen Miflionarium in Engeland / 
+von der Geſellſchafft Mariæ folgendes geſchri⸗ 
+ben: Pium vitæ genus, Deo non minus gra- 
+tum, & bono etiam publico magis utile. 
+Das iſt: Ein gottſeelige Lebens ⸗Art / ſo nit 
+
+
+n SEITC - 
+minder GOtt gefällig ; als dem gemeinen 
+Weſen nuglich iſt. Mit einem Wort; Es 
+ware Donna Maria della Guardia ( alſo nennte 
+man fie in Italien) in groſſen Anſehen / und 
+durch die fuͤnff Jahr / als fie ſich zu Perus und 
+Rom hat aufgehalten / hat fie ſtarck umb die 
+Approbation ihres Inftirts angehalten; aber 
+vil Widerſtand und Widerſacher gefunden. 
+Etliche unterſtunden fich ihr offentlich . nr 
+ſtehen; andere ſuchten unter dem Deck nt 
+einer Freundſchafft einen widerwaͤrtigen Streich 
+anzubringen. Gott der HErr aber hat feine 
+
+etreue Dienerin Mariam mit ſolcher Lieb / 
+Fheit/ und Staͤrcke verſehen; daß fie als 
+len und jeden mit möglichfter Lieblichkeit begeg⸗ 
+net. Ungeachtet aber / daß ihr nn 
+gewiſſe Somma on r Jaͤhrlichen Unterhal⸗ 
+tung aus der P Kammer hat 
+(bafft / auch ein gewiſſer mächtiger Herr Jo. 
+annes Baptiſta Milino ſich der SN ange⸗ 
+1 5 er N 50 — * — 
+erini des Pabſten Frau waͤgerin ſie m 
+lichſt verthaͤtiget / haben fich doch ihre und des 
+Iuſtituts Verfolger bey der deputierten Con- 
+gregation der Cardmallen haͤuffig gemaͤhret / 
+und alles gute Vornehmen unterbrochen. 5 
+wegen hat ihr die fromme Frau Maria vorge⸗ 
+nommen vor dißmahl Rom zu verlaſſen / und 
+wider in Niderland umb⸗ 
+zukehren. 
+
+
+- - Ri * * 
+4 Das 
+
+
+2 
+Das ſechste Capitel. 
+
+
+Von der Zunehmung des 
+Marianiſchen Inſtituts in 
+Teutſchlands. 
+
+
+GB: die Frau Maria An, 1626. imDecem- 
+
+
+ber von Rom abgereiſet / und ſchon uͤ⸗ 
+
+ber Florentz und Mayland durch 
+Graubinden im Tyroll angekommen, und 
+zu Pnnſpruck bey ſelbigen regierenden Ertz⸗ 
+herzoglichen Hof von der gefährlichen Reiß 
+ein wenig ausgeraſtet; hat fie aus Eingebung 
+Gottes ihre Reiß geaͤndert / und nicht in Ni⸗ 
+derland / wie fie ihr hatte vorgenommen; ſon⸗ 
+dern in Bayerland auf Muͤnchen gegangen. 
+Allwo fie An. 1627. von dem Churfuͤrſten Ma- 
+ximiliano, und der Churfuͤrſtin Maria mit 
+groſſen Ehrenzeichen empfangen / eine bequeme, 
+Wohnung und die Fundation vor zwoͤlff Fraͤu⸗ 
+len / welche die Stiffterin von Coͤln hat kom⸗ 
+men laſſen / erhalten. Anjetzo aber iſt das 
+Stifft⸗Hauß ein praͤchtiges Gebaͤu / und das 
+vornehmſte laſtituts. Hauß / weil die Vorſtehe⸗ 
+rin allda refidiret / und Zahlreich iſt an Pers 
+
+
+ſonen. N 2 
+Von jetzt gedachten Churfuͤrſten ift die Frau 
+Maria mit Recommendations- Brieffen zu 
+Da Kayſerliche Majeſtaͤt auf Wienn / und in 
+ungern auf Preiburg zu dem er. See 
+
+* * x 3 1 — N * 
+
+
+492 
+
+fen zu Gran / Petro de Pazınan geſchickt wor⸗ 
+den. Ge Aa in Oeſterreich / nachd eme auf 
+Befelch deß Kayſers von dem heiligmaͤßigen P. 
+Dominico, Garmeliters Ordens / chr Inſtitu- 
+tum examinirt / approbirt / und heylſam bes 
+funden worden / befame die Frau Maria Exlaub⸗ 
+nuß / Schulen zu Wienn / nach ihrer Commo- 
+ditdt aufzurichten: welche der Kayſer mit einer 
+erklecklichen Fundarion zu erhalten verſprochen; 
+und haben ſich gleich die erften zwey Monath biß 
+400. Schul⸗Kinder eingefunden. Zu Preßburg 
+— hat fie Anno 1627. eine taugliche 
+
+ohnung / die weibliche Jugend zu unterweiſen 
+aufgerichtet / darzu ihr der Hungriſche Ertz⸗ 
+Biſchoff und Cardinal Pazmanus die benoͤthig⸗ 
+te Fundatiom verſchaffet / und ein anderer Uns 
+Aber Biſchoff Thelegii 1600. Thaler geſchaͤn⸗ 
+
+t 
+
+
+et. 
+
+Auch auf Prag in Boͤhmen iſt Maria von 
+der Boͤhmiſchen Statthalterey hoͤflichſt einge⸗ 
+laden worden / allwo der Graf Althan eine ſchoͤ⸗ 
+ne Wohnung / und die Fundation 30. Perſo⸗ 
+nen zu erhalten verſprochen hatte. Aber der all⸗ 
+daſige Era Bifchofy Graf von ge hat die 
+wuͤrckliche Introduction der Engellaͤndiſchen 
+Fraͤulen / auß Urſachen / die bald folgen wer⸗ 
+den Mech Eben zu diſer Zeit ſeynd 
+D raͤulen von Neapel auf Catana in 
+Sicilien begehrt worden. Hatte alſo die from⸗ 
+me Frau Stiffterin Maria Ward wuͤrcklich be⸗ 
+wohnte Haͤuſer mit Schulen und ea en 
+
+ngels 
+
+
+88) 23 (. 
+Engelland / zu S. Omer und Luͤtich in Wider 
+land / zu Coͤln / Trier / Muͤnchen / zu Wienn 
+in Oeſterreich / zu Preßburg in Hungern / zu 
+Rom / zu Neapel, zu Perufia &c, maflen det 
+ute Ruff / und allgemeine Hochſchaͤtzung der 
+77 Stiffterin / wie auch das ruhmwuͤr⸗ 
+wuͤrdige Auffuͤhren und Schuller⸗Fleiß ihrer 
+Mit⸗Geſellinen / hat das Inſtitut allenthalben in 
+ein DEREN und Vermehrung ge 
+
+racht. e 
+
+
+Das ſibende Capitel. 
+Von der gꝛoſſen Verfolgung 
+
+
+Mariæ v. Ward, und Unterdru⸗ 
+ckung ihres Inſtituti. \ 
+A feichwie alle heilige Ordens: Stifter / 
+ehe fie einen rechten Grund⸗Stein ihres 
+Ordens geleget haben / vom boͤſen Feind 
+ſeynd verfolget / und verhindert worden; alſo 
+ergienge es auch der Frau Maria Ward in ihren 
+eyffrigen Inſtiruto. Dann auß Anftifftung deß 
+hoͤll 1 5 Sathans haben ſich unterſchidliche 
+Weltliche / und Ordens⸗ a unterſtan⸗ 
+den bey dem Pabſt Urbano dem VIII, gleich⸗ 
+wie vorhero Anno 1626. bey dem 1 8 Gre. 
+gorio dem XV. die gute Frau Stifterin in i ⸗ 
+rem guten Vorhaben zu verhindern; e 
+
+
+ſich Anno 1628. ihre Feind zu Wienn / zu Pra 
+und in andern Orthen vermehret / die gan; 
+B 4 Geſell⸗ 
+
+
+e 
+008% 
+
+
+24 ( 
+Geſellſchafft der Engliſchen Fraͤulen zu ver⸗ 
+a und zu verleimbden angefangen. 
+nd diſe ware eben die Urſach / warumb der Ertz⸗ 
+Biſchoff zu Prag die Graf Althaniſche Funda- 
+tion habe aufgeſchoben. So bald Maria ſol⸗ 
+ches vernommen / begabe fie ſich von Prag durch 
+Wienn auf Muͤnchen / allwo ſie widerumb neue 
+Verfolger fand. Deßwegen machte ſie ſich An. 
+1629. den 2. Januati von Muͤnchen auf die Reiß / 
+ob fie gleich ſehr ſchwach und kranck ware / vor 
+dem Paͤbſtlichen Stuhl zu Rom ihre Unſchuld 
+dar zu thun. 
+Alldort übergab die Frau Maria Ihre 
+keit Urbano dem VIII. die gantze af⸗ 
+heit ihres loſtituts ſchrifftlich; diſer aber bes 
+hle es dem Cardinal Melinus ſeinem General- 
+icario, und einem gewiſſen Ordens » General 
+zu unterſuchen. Darauf wurde eine Congre- 
+27 von vier Cardinaͤlen / in welcher der Car- 
+inal Borgias præſidirte / verordnet / Maria 
+della Guardia gantzes Leben / Thun und Laſſen 
+zu examiniren. Die Cardinaͤl / nachdeme fie 
+der Frau Mariæ groſſen Eyffer in Suchung der 
+G. Gottes vernommen / und befunden / die 
+ach ſeye von GOtt / und ein nutzliches noth⸗ 
+wendiges Inftitutum ; haben fe pi Ihro 
+Heiligkeit dem Pabſten hinterbracht / und zu⸗ 
+eich gebetten; ob fie ſchon in Maria und ihren 
+en nichts Arges gefunden haͤtten; doch 
+wegen der vilen und mächtigen Widerſachern / 
+ferneres Examen jemand andern aufinbirben, 
+
+
+ER) 25 
+
+Iſt alfo die eyffrige Frau Maria, weil ſie nichts 
+weiter erſahren kunte / unverrichter Sachen von 
+Rom nach München wider umbgekehrtt. 
+Jetzt fangt ſich an das deyden der guten auf⸗ 
+richtigen Stiffterin Mariæ, und es hat dem 
+barmhertzigen GOtt gefallen feine getreue Diez 
+nerin ein Weil quaͤlen zu laſſen / und in dem 
+Streit der Gedult ihr zuzuſehen. 
+Als Maria auf der Reiß zu Wienn / und 
+zwar in Geheim bey dem Paͤbſtlichen Nuntio 
+erfahren / daß vile boßhaffte Verleimbdungen 
+wider fie geſchmidet werden; gienge fie gedultig 
+nacher München. Dort erfahrte fie, daß ein vor⸗ 
+nehmer Geiſtlicher zu Rom wider die Engellaͤn⸗ 
+diſche Fraͤulen offentlich und übel geredet habe. 
+ara ſchupffet die Achs len / und bettet vor ihre 
+Feinde. Gedult! auch daß aus Teutſchland 
+dem Roͤmiſchen Stuhl ſeye zugeſchriben worden; 
+daß jetztgedachte Fraͤulen ein ketzeriſches / aͤrger⸗ 
+liches und ſchaͤndliches Leben fuͤhreten. Maria 
+ergibt ſich der Allmacht GOttes / ſchweiget ſtill 
+mit Gedult. Sie erfahret weiter / daß auf di⸗ 
+ſes Schreiben der Pabſt befohlen habe dem Car- 
+dinal Bonpagno ihre Geſellſchafft zu zertrennen / 
+und jedtvenere Fraͤule oder Jungfrau in ihr 
+Vatterland zu ihren Eltern zu ſchicken. Ma- 
+ria dancket G Ott umb diſe oc und 
+erfreuet fich in der Gedult. Das Paͤbſtliche 
+Decret iſt Anno 1630, denen Apoſtoliſchen 
+- Nuntijs wuͤrcklich zugeſchicket worden / ſolches 
+ins Werck zu richten / wie es auch an vilen Or⸗ 
+
+5 B 5 then 
+
+
+1 
+then fehnell bewerckſteliget worden. Maria bit⸗ 
+tet Ott noch mehr zu leyden / und tröͤſtet ſich 
+mit der Gedult. a 
+
+Ahe ſeynd die unſchuldige che 
+Fraͤulen bey hohen und nidern Stands⸗ Perſo⸗ 
+nen / welche dergleichen Verleimb ge⸗ 
+glaubet / in ein übels Credit umb ihr Lob und 
+Ehr beraubet / in die groͤſte Verlaſſenheit gera⸗ 
+then. Ob man ſchon nicht ſagen kunte / in was 
+vor einem Orth oder Stadt die außgeſtreite Aer⸗ 
+1050 wären vorbey gegangen? Etliche in 
+Teutſchland ſprachen: Es wäre das Ubel auß 
+Flandern gekommen. Die Flanderiſchen ſag⸗ 
+ten: Es mußte was Aergerliches zu Rom ges 
+kochen ſeyn. Die Romaner vermeynten zu 
+
+eapel hätte man ſich nicht wohl verhalten. 
+Die Neapolitaner wußten von ihren Engliſchen 
+Fraͤulen nichts als Gutes und Lobwuͤrdiges zu 
+reden. Nach allem Umbfragen fande man kein 
+Orth / kein Stadt / wo ſich bey denen is 
+17 41 ein aͤrgerliche oder ſchaͤndli 
+
+
+O Himmel! wie weit erſtrecket 19 9929 
+ach⸗ 
+
+
+N 
+
+
+Es 
+
+
+0 7 ( 
+
+Es ware noch nicht genug gelitten. Es wol⸗ 
+te der grundguͤtige GOTT feine geliebte Braut 
+Mariam wie das reine Gold in einem brennenden 
+Ofen noch mehr probiren. Er ſuchte ſie heim 
+mit einer ſchwaͤren Kranckheit / in welcher fie 
+durch etliche Wochen das Beth hüten mußte / 
+ſo bald ſie aber ſich von der Unbaͤßlichkeit ein we⸗ 
+nig zuſammen geklaubet: kame den 7,Februarij 
+Anno 1631, umb 4. Uhr Nachmittag der Herr 
+Dechant auß der Collegiat. Kirchen Unſer Lieben 
+
+rauen zu Muͤnchen mit ſeinem Herrn Pfarr⸗ 
+errn und ein paar Cano nicis als Zeugen in ih⸗ 
+re Behauſſung / und eröffnete ihr den Paͤbſtli⸗ 
+chen Befelch: Wie ſie nemlichen als eine febr 
+Verklagte / Ketzeriſche / Rebelliſche ſolte 
+gleich eingeſpoͤrt werden; darzu ſeye ſchon 
+ein verdeckter Wagen / die Verwunderung 
+deß Befehls zu verhindern / vor der Thuͤr / 
+in welchem fie zu ihren beſtimbten Rercher 
+ſolte überführt werden. 
+
+Diſen Paͤbſtlichen Befelch hat die Frau 
+Stiffterin Maria mit groͤſter Demuth und Re- 
+verenz angehört / und ſich anerbotten / auch zu 
+Fuß beym Tag / und im Geſicht alles Volcks in 
+dem beſtimbten Kercker zu gehen / und all ihr auf⸗ 
+d willig zu geöfferer Ehr GOttes 
+außzuftehen. £ . 
+
+Darauf ift fie in einem verdeckten Kobel⸗ 
+Wagen in 8. Clara Ordens⸗Cloſter auf dem 
+Auger gefuͤhrt / und in eine enge Zellen verſpoͤr⸗ 
+ret worden / allwo man ihr einteinige Juns auß 
+
+
+%% „ RE 
+Sn 
+
+
+a) 23 ( 
+auß ihrer Geſellſchafft zur Auſwartung hat zus 
+gelaſſen; die andere aber haben die Zeit — 
+ten Trauren und Gebett vor die Wohlfahrt ihrer 
+Ea Frau Mutter und Stiffterin zuges 
+racht. 
+
+Nach drey Tagen hat man den Areſt gelin⸗ 
+dert wegen ihrer Schwachheit / und in das 
+Krancken Zimmer gelegt. Die geſamte 
+Ländifche Fraͤulen aber haben einen 5 
+Brieſf von der Unſchuld und Zuſtand Maria 
+Wa en Urbano dem VIII. zugeſchriben. 
+Welcher ſo vil gefeuchtet ; daß der alſo⸗ 
+bald befohlen / Mariam zu München auf freuen 
+Fuß zu ſtellen / und entweder zu Rom / oder ans 
+derwaͤrtig ihr Unſchuld zu verhoͤren. 
+
+Indeſſen it Mariæ Kranckheit in ihren Clo⸗ 
+ſter⸗Areſt täglich gefährlicher worden / und eh 
+fie die heilige Sacrament empfangen / auf be⸗ 
+gehren des Herrn Dechand der Collegiat- Kits 
+chen zu München hat ſie eine . ſchrifft⸗ 
+liche Glaubens » Bekanntnus von ſich gegeben / 
+und alsdann ſich zum Tod bereitet. Bald da⸗ 
+rauf mit Erlaubnus der Cloſter. Vorfteherin bey 
+St. Clara hat fie ihre in der Kirchen verſammle⸗ 
+te Engelaͤndiſche Fraͤulen / von dem 5 5 ab 
+freundlich angeredet / und ſie faſt mit diſen Wor⸗ 
+ten getroͤſtet: Liebſte Rinder foͤrchtet euch 
+nicht; ſondern fest eure Hoffnung auf GOte 
+allein / welcher mich fuͤr dißmahl nicht wird 
+ſterben laſſen. Und ob ich gleich ſolte ſter⸗ 
+ben; So huͤtet euch; daß ihr kein wi 
+
+w 
+
+
+i 
+willen gegen meine und eure Seinde faſſet. 
+Sondern verzeyhet ihnen alles von Sertzen / 
+was ſie gegen mir gehandlet haben. Dittet 
+Gott inſtaͤndig daß er ihnen gleich fahls vers 
+zeyhen wolle. Hernach hat ſie ſich wider in 
+das Krancken⸗Zimmer tragen laſſen / allwo ſie 
+durch etliche Stund Sprach ⸗ und Krafftloß / 
+als wie für Tod gelegen. Endlichen iſt fie ers 
+wachet / geſund und friſch aufgeſtanden / nicht 
+ohne Verwunderung des Medici, und aller⸗ 
+wohlgeſinten; beſonders der Churfuͤrſtin / wel⸗ 
+che vor ihre Geſundheit Tag und Nacht geſor⸗ 
+
+
+get. N 
+
+Diſe Freud hat mercklich vermehret daß den 
+15. April angekomuene Paͤbſtliche Becret, wel⸗ 
+
+es befohlen Mariam auf freyen Fuß zu ſtellen. 
+ie aber wolte nicht auß dem Cloſter deren 
+
+Clariſſerin vor dem Palm⸗ Sonntag heraus 
+gehn; weilen diſer der Jahr⸗Tag geweſen / ihr 
+Geluͤbd der ewigen Keuſchheit zu erneyern. Den 
+andern Tag aber iſt ſie in einer Gutſchen unter 
+einem faſt allgemeinen Jubel⸗Geſchrey in ihr la⸗ 
+ftitat-Hauß wider zuruck gefahren. 
+
+Zu Hauß ob fie gleich von der Kranckheit 
+noch zimlich ſchwach ware; bereitete ſie ſich doch 
+auf die Reiß in Italien, zu Rom ihr Leben / Na⸗ 
+men und Unſchuld wider alle Verleimbder 
+
+vor dem pate zu defen - 
+b iren. x 
+
+
+Das 
+
+
+wa) 300 
+Das achte Capitel. 
+
+
+Wie MARIA zu Rom von 
+
+
+Pabſten gnaͤdig und in den Schutz 
+aufgenommen worden / auch glücklich 
+in Niderland zuruck ge⸗ 
+kommen. 
+
+Je ehrwoͤrdige Stiffterin Maria iſt auf 
+
+der Römer: Reiß bey allen Fuͤrſtlichen 
+Hoͤfen mit auserordentlicher Ehrbezei⸗ 
+gung / und auch von denen Cardin mit 
+groͤſſerer Wohlgewogenheit als vorhin 
+gen worden. Und fo bald fie die Stadt Rom 
+erreichet / ſprach fie bey der Audienz Fußfaͤllig 
+vor dem Pabſten: Heiliger Vatter! ich bin 
+von Catboliſchen Eltern gebohren und etzo⸗ 
+gen worden; Ich bin keine Reczetin / weder 
+bro Heiligkeit je mahls ungeborfam gewe⸗ 
+ſen. Darauf ihr gleich der Pabſt Ur 
+VIII. geantwortet: Wir glauben es gar gern 
+ſeynd auch einer ſolchen wohlgeſiteten und 
+fromm lebenden Perſon nicht 23 
+Allein wir haben ſie laſſen nach der 
+beit des Roͤmiſchen Stuhls / ob ſie in ihrem 
+Beruff beſtaͤndig ſey? brüffen und probiten; 
+wie alle andere Ordens ⸗Stiffter und Diener 
+Gottes ſeynd verſucht und probirt wor⸗ 
+den. Bald darauf erkranckte ſie zu Rom 
+chwaͤrlich / Theils wegen der langwuͤrigen Reiß 
+Theils wegen ihren altẽ Schmertzen des > 
+
+
+— 
+
+
+rs PERSE 
+
+
+Von denen Medicis aber ward ihr gerathen in 
+
+
+das Baad des heiligen Caſſiani zu reiſen. Der 
+Pabſt ob er fie gleich nicht gern entlaſſen; die 
+weil er befoͤrchtete / fie maͤchte vor Schwachheit 
+auf dem Weeg erligen. Sprach doch aufrich⸗ 
+tig: Sie iſt eine Dienerin GOttes. GOtt 
+der Err wird fie ſchon bewahren. Und gab 
+ihr zugleich die Paͤbſtliche Benediction. 
+
+i &n beſagten Baad nach erlangter Geſund⸗ 
+
+
+| heit begabe ſie ſich gleich wider nach Rom / J 
+
+
+25 Fan und a bittend / ſie wider ih⸗ 
+re heimliche und offentliche Verfolger zu ſchuͤ⸗ 
+gen. Auch das Winifrida Wigmor ihre Obe⸗ 
+rin zu Lütich moͤchte aus der Gefaͤngnuß auf 
+freyen Fuß geſtellet werden / und vil andere ihre 
+erſtreute Engellaͤndiſche Fraͤulen wider verfam- 
+et werden. Auf diſes kroͤſtete fie der Pabſt / 
+und befahle; die Frau Winikrida ſolte gleich zu 
+Luͤtich loß gelaſſen / und andere Engellaͤnderinen 
+nacher Rom beruffen werden. Weiter ſagte er: 
+Sie die Donna Maria della guardia ſolle in 
+goͤttlicher Zuverſicht ſicher leben. Es ſoll 
+ihr nichts Widerwaͤrtiges geſchehen. Er 
+wolle ſie vaͤtterlich ſchuͤtzen. Er hat auch zus 
+bung befohlen / die ihr verſprochene / und vor⸗ 
+
+in gegebene Penſion zu verdopplen. Und weil 
+ſie bald wider erkrancket / und von voriger 
+Schwachheit uͤberfallen worden: ſchickte er zu 
+ihr feinen Leib⸗Medicum, und Artzneyen aus 
+
+
+1 Hof⸗Apotecken / wie auch von feiner Taf. 
+
+
+el den Wein. a 
+sei Gs 
+
+
+us DErIE 
+haben fich zwar wider einige“ 
+
+= 86 damit keine Engelländerin te 
+
+— . 15 die — der Unter⸗ 
+truckung des Inftituri ihren Fortgang haben 
+möchte / in den Weeg gelegt / und alle Wohl⸗ 
+gervogenheit des Pabften 1 der frommen 
+
+ara zu hintertreiben g Aber der Pabſt 
+hat — zwey Vettern den Sardindien Barbe- 
+rini austrücklich befohlen: daß die 
+ern 9 die 2 I nach 
+
+Rom zu reiſen / oder bey ihren loſtituts⸗ Haͤu⸗ 
+ern zu verbleiben. Auch die Paͤbſtliche Nuntij 
+8 rn air 
+thigten Mitteln zu i uffent 
+lich ſeyn. Neben dem ** auch ſeine Heiligkeit 
+haben ‚ K 3 12 rn 
+rini feine * olte die Engellaͤndiſche 
+Frauen / fo offt eine auf Rom kommen moͤchte / 
+in ihrem zur Paͤbſtlichen Adienz 
+ren / und ihnen alles Gutes erweiſen. 
+wuͤrdig iſt auch / als vile vertribene Eng 
+tie Frau Maria v. Ward zu Rom buchten 
+ward ſie von denen falſchen Spionen und Aufſe⸗ 
+hern verklagt. Aber der Pabſt antwortete ih⸗ 
+nen: Wir ſeynd deſſen febr froh; dann an di⸗ 
+ſes Orth / wo Maria wohnet / kommt nie⸗ 
+mand / als er ſeye ſchon gut / oder er ‚wolle, 
+gut werden. 
+
+Eine ſo groſſe Hochachtung hatten Ihro 
+
+e von diſer frommen En Ge 
+Maria hat ſich zu Rom / und in denen numbiigen 
+
+
+— — — —— — — 
+
+
+Rs ) 33 
+
+
+den Orthen biß Anno 1636. fünff Jahr lobwuͤr⸗ 
+dig aufgehalten. Iſt aber von Sand und Stein / 
+Huͤfftweh / und allerley Fieber zum nn 
+ping! worden; alſo / daß fie auß Befelch 7 
+edici mußte die Lufft verändern’ und auf 
+Neptun, einen unweit von Rom entlegenen 
+Meer⸗Port ſich begeben. Nach Veraͤnderung 
+der Lufft wurd es mit ihr beſſer. So bald ſie a⸗ 
+ber wider auf Rom kommen / uͤberfiel ſie wider 
+ein gefährliches Fieber / und ward mit allen hei⸗ 
+ligen Sacramenten verſehen; empfienge auch 
+den Paͤbſtlichen vollkommenen Ablaß durch den 
+Cardinal des heiligen Onuphrij. In diſer 
+Kranckheit lag ſie durch drey Wochen gantz 
+
+
+Klrafftloß biß auf das Feſt des heiligen Laurentij 
+
+
+wie ſie hernach ein wenig geneſen / verlangte ſie 
+in das Spaabad in Niderland. Der Pabſt 
+entlieſſe ſie gar gern / und gabe ihr Recommen- 
+dations- Brieff mit an alle feine Nuntios und 
+Oerter / wo ſie ſolte durchreiſen / und begleitete 
+ſie mit diſem troſtreichen Worten / die er / weil 
+ſie zu Hauß kranck lage / zu ihren Reißgeſpa⸗ 
+nin geredet: Es iſt gewiß menſchlicher Weiß 
+zu reden / daß ſie diſe Reiß umbs Leben brin⸗ 
+gen wurde; allein ſie iſt eine Dienerin GOt⸗ 
+tes. Der wird ſie leiten / zu thun was das 
+
+e iſt; wir aber wiſſen nicht / was GOte 
+durch ſie thun will. Alle unſere Nuntij im 
+durchreiſen werden ſie aufnehmen; bey 
+ihnen kan fie verbleiben / wie lang fie 
+will. Dann wir * fie hoch / = 
+
+
+BE) ER 
+
+ein Weib vonboben Verſtand / von groſſer 
+Hertzbafftigkeit / und groſſen Geiſt / und 
+was daß meiſte iſt / eine groſſe Dienerin 
+
+Gottes. Ihr aber / die iht mit ihr reiſet / 
+
+gebotſamet ibr/ und bedienet ſie nach Moͤg⸗ 
+lichkeit; und fo lang ihr werdet diſes ıbun / 
+werdet iht der Sach techt thun. 
+
+Alfo machte ſich Maria gantz kranck in ei⸗ 
+ner Saͤnſſten getragen / von Rom hinweck An. 
+1637. den 10. Septembetis, und kame durch 
+die Lombardey auf Turon und Paris in Franck⸗ 
+
+; allwo fie ein Hauß vor die vertribene En⸗ 
+
+ndiſche 2 hat aufgerichtet. Von 
+dannen begabe fie fich über Luͤtich in das Spaa⸗ 
+Bad in Niderland / allwo ſie die Cur gebrau⸗ 
+chet / und ward in allen Orthen von hochen Adel 
+mit groſſer Lieb / und ehren empfangen. 
+
+
+Das neunte Capitel. 
+
+
+Maria reiſet das letztemahl 
+in Engelland, und ſtirbt ſeelig 
+
+in ihren Vatterland. . 
+
+5 9 bat Di Spa Maria nad ee ats 
+
+hur zu Spaa zu Kraͤ in kommen / 
+
+S uͤberſchiffte fie mit zwey Fraͤulen in En⸗ 
+gelland / und zwar theils / damit ſie alldor 
+
+2 Seelen ihres Geſchlechts bekehren / 
+eils damit fie den uͤblen Ruff von fich 
+
+als wann fie zu Rom waͤre auf ewig einge 
+
+
+| 
+
+
+ES) 3 
+
+ſpaͤrt worden / mit ihrer Gegenwart bey denen 
+Catholiſchen und Irrglaubigen vernichten koͤn⸗ 
+te. Die vonehmſte Urſach aber ware bey dem 
+Koͤnig die Erlaubnus zu erhalten / in gantz En⸗ 
+gelland vor das weibliche Geſchlecht Schulen 
+anfzurichten. Kaum hat ſie zu Londen bey ihrer 
+Geſellſchafft der Fraͤulen eingekehrt An. 1639. 
+den 20. May / ward ſie von dem Apoſtoliſchen 
+Nuntio Roſetus mit Namen / an deme ſie auch 
+Recommendation · Schreiben von Rom hatte 
+mitgebracht / wie auch von der Koͤnigin Maria 
+Henrieta ſelbſten / und der Koͤniglichen Prin⸗ 
+ceßin (Dann Bir beyde waren ren in Ens 
+gelland eyffrig Catholiſch) auf das hoͤfflichſte 
+mit groſſer Freud empfangen N 
+
+Es ſtunde aber zur ſelbigen ng das Koͤ⸗ 
+nigreich Engelland in einem ſehr verwirten 
+Stand. Weil ſich die Parlaments Haͤuſer 
+wider ihren oe Carolum den I. empaͤrten / 
+die Catholiſche offentlich verfolgten / beſonders 
+die Prieſter ur Marter und Tod überall auf⸗ 
+pe: Dahero mußte die Ehrwuͤrdige Frau 
+
+aria bald in diſe / bald in jene Stadt fliehen / 
+und durch fuͤnff Jahr vor dem Ketzeriſchen Ge⸗ 
+walt ſich verbergen. Sie ward auch zu Jorg 
+mit allen u raͤulen von denen Kegern bela⸗ 
+gert: doch unterlieſſe ſie nicht die Calviniſche 
+Maͤdel zu bekehren / die Betrangte zu troͤſten / 
+die verfolgte Prieſter iu erhalten / die Catholi⸗ 
+— im Glauben zu ſtaͤrcken und aufzumuntern. 
+In diſen ſo guten * gegen ihrem 
+5 } — 
+
+
+ku fie in der Engli 
+Stadt Hewarth wider toͤdtlich erkrancket / ſchick⸗ 
+te ſie zwey uon ihren fe u auf Londen ei⸗ 
+= 2 an mn zu hollen; kaum iſt 
+mmen / nach der heiligen 
+Meß; uus Goccht von denen Calviniſten ers 
+
+
+Endlichen bekommt die Todkrancke durch 
+— t Beyertäg 
+ba mer 8. N e 
+verborgene 
+f ban ge aber des heilis 
+
+
+e 
+
+
+* en a —— 
+von Lo 
+
+men / hat die gantz ſchwache Frau dem⸗ 
+4 — generaliter gebeichtet / und das hoch⸗ 
+—— des Altars / als die letzte 
+rung empfangen. Die letzte Oelung 
+
+ht bel nr ae e 
+ber nachfehleichenven Regen forteylend nicht ges 
+
+
+Darauf hat die beiligmäßige drau Pur | 
+
+
+le 
+
+
+RR) 37 CHR 
+
+durch dreyßig Taͤg ihre groſſe Schmertzen gantz 
+willig mit groſſer Gedult ausgeſtanden Und 
+als die Stund des Tods herzu nahete / lieſſe ſie 
+alle ihre Fraͤulen und Jungfrauen zu ſich 
+fen / die ſie Müͤtterlich ermahnete: Sie ſolten 
+ihre gantze Hoffnung und das Vertrau⸗ 
+en auf GDtt ſetzen / fo werden fie alle 
+Berg der Widerwaͤrtigkeit leicht über: 
+ſteigen. Sie ſolten in der Einigk 
+und Friden mit einander leben. Alle ih⸗ 
+nen angethane Unbild gedultig ertragen: 
+Niemand / auch ihre offentliche Feinde 
+nicht haſſen. GOtt uͤber alles und ih⸗ 
+ren Naͤchſten wegen G Ott / und wegen 
+des allgemeinen Nutzen lieben. Mit diſen 
+und dergleichen gab ſie allen Umbſtehenden den 
+Muͤtterlichen Seegen / und fienge gantz inn⸗ 
+bruͤnſtig und fröhlich an zu fingen. Kuͤßte ſeht 
+liebreich das Crucifir / und nach dre mahl aus⸗ 
+
+eſprochenen allerſuͤſſeſten Namen Elm, be⸗ 
+fahle ihren unſchuldigen Geiſt in die Hand 11 
+Seeligmachers / und 4177 e ſanfftig⸗ 
+lich in dem HErrn umb eilff Uhr zu Mittag den 
+30. Januarij. An. 1645. in ihren zu letzt aufge 
+richteten Inſtitut- Hauß zu Hevvart, in der 
+Octav ihres Geburts⸗Tags / a Babe alt. 
+Nach drey Tagen ward iht Leib vil ſchoͤner / als 
+durch die Zeit ihres Lebens. Den vierten Tag 
+
+
+nach ihrem Tod ward ſie in dem Calviniſchen 
+0 * Fa Dorff 
+
+
+035 
+Dorff Osbrige, unweit von der Stadt 
+Vvart begraben; weil zu Nevvart in ban 
+vor — Catholiſche ten Behr 
+
+
+Sie ware von der Perſon mittelmaͤßig / 
+durchaus wohl * zart von der Com- 
+lexion , und in Gebärden und Anſe⸗ 
+ernſthafft / cl lieblich / 83 
+ui in e lee ihres 
+tungen 
+
+
+eingezogen 
+Im 1 ten Hohe — Alters ha 
+N im ı 0 Jah here Nite e * 
+Gelubd der 2 acht: im zoten 
+
+fie Engeland verlaſſen im er ten Jahr hat 
+e das Cloſter⸗Leben der Clariſſerin 9 
+men; im zy ten Jahr ihr „ 
+angefangen; im zstenhabenfich allerley Kranck⸗ 
+heiten angemeldet; im zöten iſt fie zu 
+u Rom ele bene von — Jahr 
+
+ware abe 
+fünf und 2 in 3 Inſtitut eyf⸗ 
+
+0 en Jahr alt 
+
+
+EICHE 
+Das zehende Capitel. 
+
+
+Von denen drey Theolo- 
+
+
+giſchen Tugenden. Als Glauben 
+
+
+Hoffnung / Liebe. Und zwar 
+erſtlich a 
+Von dem Glauben Mari. 
+Er Glaub Mariæ als ein Grund⸗Stein 
+aller anderer Tugenden beſtunde in dem / 
+ö daß ſie von recht Catholiſchen Eltern ge⸗ 
+bohren und erzogen / nicht allein — Bruͤder 
+und Schweſtern in der Jugend; ſondern auch 
+andere Unwiſſende in denen nothwendigen Glau⸗ 
+bens⸗Artickeln unter ; auch fich auf alle 
+Weiß befliſſe / die Irrglaubige zu bekehren. Sie 
+communicirte taͤglich / fo o ke Gelegenheit o⸗ 
+
+
+der geiſtliche haben kunte / und bereitete ſich dar⸗ 
+
+
+durch zum Streit wider die Irrglaubige Was 
+den Gotts⸗Dienſt anbelanget in ihren Haͤuſern / 
+mußte alles glantzen und ſchunm ern und auf 
+das Beſte mas ſeyn. Sie erhielte in als 
+len Hauß⸗Capellen / auch in Engelland das 
+hochwuͤrdigſte Sacrament des Altars / vor 
+welchen fie zu gewiſſen Stunden gar enffeig bet⸗ 
+tete / und faſt auf diſe Weiß den Glauben er⸗ 
+neuerte: O hoͤchſter HErr Himmels und 
+der Erden! O warhafftiger GOtt! ein 
+unerſchoͤpfflicher Abgrund aller Güte! 
+ich bekenne und glaube veſtiglich an dich 
+
+
+WER 
+
+
+%% 
+
+und an dein heilige Roͤmiſche Catholiſche 
+Kirchen. Für die Bekanntnuß difer 
+Warheit dancke ich dir / und bin bereit 
+tanfend Leben herzugeben. O mein füß 
+IEſu! laſſe es geſchehen; das meine 
+egierd in der That erfolge. O wer 
+wird doch meinen armen Geiſt von diſem 
+
+todten Leib erledigen? wer wird mi 
+
+aufleſen! die ich eine ſo groſſe Begier 
+bey dir zu ſeyn / mein goͤttlicher Ge⸗ 
+onß. Du aber / O armſeeliges ver⸗ 
+hrtes Vatterland! O verwirtesEngel⸗ 
+d! warumb wuͤtteſt du uͤber das un⸗ 
+ſchuldige Blut der Catholiſchen: kan dir 
+dann anderſt nicht als durch Blut ge⸗ 
+polffen werden? So komme nur her! 
+ann in diſen Adern iſt noch ein wenig 
+Blut / ſo fuͤr dich will vergoſſen werden. 
+O liebſter GOtt! laß es doch zu / laß 
+mich dir zu lieb vor die jenige ſterben / für 
+welche du geſtorben / und dein koſtbah⸗ 
+res Blut vergoſſen haft. Maria hatte eis 
+nen fe brennenden / und zur Erweiterung der 
+ttlichen Ehr mit groſſen Verlangen abzihlen⸗ 
+en Glauben; daß ſie mit groſſen Unkoſten und 
+ie Gefahr des Lebens in Italien, 
+om und Neapel dreymahl; oͤffters in 
+Leutſchland / Ungern / Niderland / 5 
+N reich / 
+
+
+1 A lil 
+
+
+5 RR) NR fi 
+reich / und Engelland fuͤnffmahl reiſete; für. die 
+vertribene Engliſche Fraͤulein und Jungfrauen 
+Inſtituts- Häufer / und ein Clariſſerin Cloſter 
+zu Greuelingen aufrichtete / die Kinder im 3 
+bein und Tugenden unterwiſe. Kein harter un 
+weiter Weeg / keine Kranckheit / keine Verfol⸗ 
+giung kunte fie abſchrecken / nur ein einige Seel 
+diu gewinnen. Sie ware für den Catholiſchen 
+Glauben zweymahl gefangen und zum Tod ver⸗ 
+urtheilt; weil fie in Engelland nach Ausſag der 
+Ketzer / mehr Seelen weckfiſchte als fechs Mif- 
+fionarij, und insgemein ein Seelen  Sägerin 
+genennt wurde. So groß ware ihre Begierd 
+und Eyffer das Reichl Chriſti durch die gantze 
+Wilt auszubreiten / und alle Menſchen zur Er⸗ 
+kann nuß des wahren Glaubens zu bringen. 
+Von der Hoffnung. 
+7 Iſe andere Theologifche Tugend / iſt die 
+Ergebenheit in den Willen Gottes / und 
+in ſonderbahres Vertrauen auf Gott ⸗ 
+welches bey allen Dienern Gottes ein klares 
+Kennzeichen ift der zukuͤnfftigen Seeligkeit und 
+a n Heiligkeit. Die Ehrwuͤrdige 
+aria ware in diſer Tugend wohl fundirt. Dan 
+in allen betruͤbten und widerwaͤrtigen Zufällen 
+feat fie zu denen 7 ſagen: Kinder 
+f rchtet euch nicht; GOTT wird uns 
+helffen. Was iſt das / fo kleinmuͤthig 
+und verzagt ſeyn? da wir doch einem gu⸗ 
+ten HErrn dienen. Wir koͤnnen zwar 
+| ET nichts; 
+
+
+| 
+
+
+n 
+
+nichts; aber GO TT kan alles. Ley⸗ 
+den wir einen Mangel / GO T iſt reich 
+genug für uns alle. Er iſt auch getren / 
+
+aß er ehender die Voͤgel deß Luſtts ch 
+cken wird / als daß ſeinen Dienern an 
+der hie er - man —.— Der⸗ 
+
+leichen Troſt gabe ſie denen Kleinmuͤthigen. 
+a 965 ware eins mahls ein Inſtitut· auß ſo 
+arm worden / daß es nur etliche wenige Aerbes 
+zu kochen hatte / Maria befahle dieſelbe zu ko⸗ 
+chen / und denen Armen außzutheilen / welches 
+als die Köchin vollzogen / waren mehr Aerbes 
+üb erbliben / als vorhero gekocht worden. Auch 
+da Maria von Rom in Niderland reyſete / 
+und die kleine Weegzehrung fuͤr ſechs Perſonen 
+nicht erklecken wolte / nahm ſie ihr vor keinen 
+Bettler das Allmoſen zu verfagen ; und wie Dir 
+ſes geſchehen / waren ie uͤberall wohl bewirthet / 
+und gienge ihnen auf der Reyß nichts ab. Als 
+Matia mit denen Ihrigen auf dem Meer 
+und ein erſchroͤckliches Ungewitter alle in die Ge 
+fes ods ſetzte; war Maria unerſchrocken / 
+troͤſtete die andern / und warſſe ein Agnus Dei 
+mit guter Hoffnung zu Gott / in das Meer / 
+und verurſachte dardurch eine Windſtille. Ein 
+ander mahl als ſie auf der Reiß unter die Moͤrder 
+gerathen / und ſchon einer auf ihre Geſpannin 
+einen Streich führen wolte / erſchrack er uͤber 
+die Standhafftigkeit Mariæ fo ſehr / daß er oh⸗ 
+
+ne Leyd mit feinen Geſellen davon geflohen. Ja 
+
+
+43 
+in geöften Gefahren und Beſchwaͤrnuſſen war 
+fie unberzagt / und hat mit groſſer Zuverſicht 
+gegen GOtt / groſſe Werck behertzt angefan⸗ 
+gen. Dann der HE Rg bewahret alle / 
+nach Zeugnuß dep Koͤniglichen ſalmiſten / 
+die ihn lieben / und thut denen ihren Wil⸗ 
+len / die ihn foͤrchten. Pfal, 144. 
+Vonder Liebe. 
+
+In Menfch/ der Gott uͤber alles liebet / ſte⸗ 
+E et ſchon in der hoͤchſten Gluͤckſeeligkeit. 
+Dann er verachtet alles / was die Welt 
+bed achtet. Maria v. Ward hatte eine ſolche 
+
+iebe vollkommentlich; weil ſie G Ott zu gefallen 
+alles verlaſſen / alles verachtet; ihr Vaterland / 
+Vatter und Mutter / Bruͤder und Schweſter / 
+und all das Ihrige. Dann ſie wußte wohl / 
+was E.Hriftus bey Matthæo fagt: Wer Vat⸗ 
+ter und Mutter mehr liebet als mich / der 
+iſt meiner nicht werth Sie hat verlaffen 
+auch fich ſelbſt / da fie eine veraͤchtliche Lay⸗ 
+Schweſter worden iſt / und hat vor andere ar⸗ 
+me Clariſſerin offentlich Brod gebettelt. In 
+ihrem Marianiſchen Inſtitut ihre geliebte geiflis 
+che Töchter in der groͤſten Berfolgung willig 
+verlaſſen. Dann ihr gemeiner Kerr ware: 
+Schutze deine Ehre mehr als das Leben / 
+doch achte es gering / beyde umb die 
+Liebe CHriſti zu verliehren. Sie verhar⸗ 
+rete offt kuyend im Gebett gantze Naͤcht im 12 
+
+
+l 
+
+
+RE) 44 (DRB 
+en Winter u dlich / weil die innerliche 
+er der Liebe 68 war / als die aͤuſ⸗ 
+ſerliche Kaͤlte; an =. 455 
+83 Glidern nicht ſchaden; Weil 
+O TT lieben / nach Fe 
+deren alle Ding zum beſten. (ad — 
+Sie pflegte 2 72 ey agen 
+wir vermei aun / G 2 ver⸗ 
+laſſen / Ei a / ne 
+
+
+Liebs⸗Ubun — * Brendan 
+er e ey uns gegen w 
+
+5 dem HERRN / wann 
+at in de ſuchen. 
+
+Die Lieb deß Naͤchſten in Maria, kan 
+man in ihrem gantzen Leben abnemmen. Da fie 
+alle Muͤhe und Arbeit / alle Unkoͤſten 
+1 05 1 — lag 1 g 
+u N) en — — 
+die nwiffendesu de die ae 
+—— und & einer Erfanntnuß 
+
+
+Als zu 8. O ei ee 72 5 10 
+
+
+Wienn dem 
+einer kran — Gr u Rom einem 4 — 
+auf der Reyß Sri u und vilen u 255 
+
+
+v 
+! 
+| 
+ö 
+| 
+
+
+EI N 
+denen ſie durch ihre Wartung und Gebett / ent⸗ 
+weder die leibliche Geſundheit / oder die ewige 
+Seeligkeit zu wegen gebracht hat. Ihr bekan⸗ 
+ter Spruch ware: Liebet G O T / und den 
+Naͤchſten wegen GOTT. 
+
+
+Aber die Lieb gegen ihre Feind war et⸗ 
+was groſſes. Maſſen ſie taͤglich vor fie bettete / 
+und wann einer von ſelbigen erkrancket / auch die 
+heilige Communion mit andern Bußwercken 
+vor feine Geſundheit auf opfferte. Sie ermah⸗ 
+nete die Ihrige zum oͤfftern / fie ſolten ihren Wi⸗ 
+
+
+e nicht allein verzeyhen; ſondern auch 
+
+
+TTbitten / daß er ihnen verzeyhen wolle. 
+Ob ſchon ihre Verfolger vil waren / hat ſie kei⸗ 
+nen bey dem Namen genennet / auch fie nicht 
+kennen / weder von ihnen reden wollen; damit 
+fie ihr felbft keine Bitterkeit verurſachen / weder 
+ihren Feinden ſchaden moͤchte. Alle Verfol⸗ 
+gung und angethanes Leyd kame ihr vor liebreich 
+und nutzlich. Dahero ſie ihre Verfolger nicht 
+allein entſchuldiget; ſondern ſich auch gegen ih⸗ 
+nen verpflichtet zu ſeyn erachtet; alldieweilen 
+
+
+ſie ſelbe für die Beförderer ihrer Glory 
+
+
+im Himmel / und Vermehrung ihrer 
+Verdienſten auf Erden angeſehen / und 
+erkennet hat. Sie betrachtete offt jene Wort 
+
+
+CHriſti / da er an dem Creutz vor feine Creutzi⸗ 
+
+
+ger gebetten: Pater ignoſce illis; quia ne- 
+ſciunt, quid faciunt, Vatter! O him 
+liſcher 
+
+
+rn / ta Ener 
+liſcher Vatter! vergibe ihnen / dann fie 
+wiſſen nicht was ſie thun. Dahero kunte 
+man an ihr keine Bitterkeit weder Haß verſpuͤh⸗ 
+— ſondern eine en deen Par 
+eind. 7 
+
+
+Das elffte Capitel 105 
+
+
+Von andern vornehmen Tu⸗ 
+genden Marie. 
+
+
+Dee Gehorſamb ware ein Urſpru 
+a — ai on fie — 
+ihrer Kindheit im fünfften Jahr 
+tern / Groß⸗Mutter / auch — Maͤgden al⸗ 
+ſo gehorſamet; daß ſie keinen Tritt — 
+gewichen / wo man ihr zu fichen oder zu betten 
+befohlen hat. Ihren Vac Varterhat ſie wi⸗ 
+der ihre eigne innerliche Erleuchtungen j in 
+einen blinden Gehorſam gelei Er 
+GO TT kan nicht wider ſich 
+kn u 8 aA 00 589058 
+en / und den 
+ers ſchon von ein en ngen. Sie = 
+te vo vert keit weder wi fen 908 
+ſondern erklaͤrte fi bey dem g mi 
+gantz aufrichtig und einfältig we = de nt 
+te v fe Spes Hege Ar 
+geſchaͤtzt; weil fie Ihro Heilig 1 — 
+faͤngnuß / biß in den Tod ohne Widerred gehor⸗ 
+
+
+We 
+
+
+t 
+1 
+i 
+
+
+Re IN ö 
+fer ware. Durch diſen heldenmuͤthigen Ge⸗ 
+8 hat ſie ihre Verfolger gedaͤmpffet / und 
+das Inſtitut deſto mehr beveſtiget. 
+Die Armuth ware Mariz ſehr ange⸗ 
+nehm / welche ſie ſchon bey ihren Eltern / da ſie 
+
+
+wegen deß Glaubens von ihren Guͤrern offt ver⸗ 
+
+
+— 
+
+
+triben worden / erfahren hatte. Hat alles umb 
+Chriſti Willen verlaſſen / und ſich deß bettelns 
+nicht geſchaͤmet. In ihren Wohnungen war 
+der Haußrath gar ſchlecht / ja offt kein Blaͤt⸗ 
+lein Papier vorhanden. Ihr Speiß und 
+Tranck / und ihre geflickte innerliche Kleyder 
+waren auf Bettler⸗Arth eingerichtet; doch ſau⸗ 
+ber und ohne 1 Sie wuͤnſchte / daß 
+ihre Haͤuſer zur Geſundheit tauglich / 
+hingegen von allen Überfluß weit entfer⸗ 
+net waͤren. Sie hielte nichts von allzeit an⸗ 
+gefüllten Speiß⸗Gewaͤlbern / Keller und Ge⸗ 
+traid⸗Kaͤſten; dann bey ſolchem Haußhalten 
+kommt die Armuth in Gefahr. Auf der groſſen 
+Reyß aus Niderland auf Rom / hatte ſie mit 
+1 nur ein einiges Pferd zum reuten / 
+und ihr Proviant, uͤnd alle Reiß⸗Binckel dar⸗ 
+auf. Und wider in der Zuruck⸗Reyß auß⸗ 
+Waͤlſchland / da ſie alle Kae giengen / hat 
+ten mit einander nur ein paar Schuh / fo die 
+nige anlegen mußte / welche ſich etwann an Fuͤſ⸗ 
+fen verletzet hatte. Ein Saͤckel Haber⸗Mehl 
+und friſches Waſſer ware die Koſt durch gantz 
+Italien der Frau Mariæ, weil fie Die few 
+g 
+
+
+a) 
+
+ge Armuth über alle Schaͤtz der Welt ach» 
+tete. 
+
+Der Keuſchheit / und der 
+lichen Reinigkeit war Maria v. War erge⸗ 
+ben; daß ſie alle die jenige dale welche ſie zu 
+einer Heyrath bereden wolten / 45 ſchon im 
+raten Jahr ihres Alters in keinem Zimmer bey 
+einem 8 en allein . konte. Ja ſie 
+nahme ihr vor Mariæ, der allerreiniften Jung⸗ 
+frauen und Mutter CHriſti in der Reinigkeit 
+nachzufolgen / und die mindefte Unlauterkeit zu 
+fliehen. Von der ſie auch dur besondere Ans 
+dachten die Gnad erhalten / nicht allein keuſch 
+und rein zu leben; ſondern auch andere von weib⸗ 
+lichen Geſchlecht zur — deß Lebens und 
+Keuſchheit zu locken. Wie ſich dann manche / 
+zu vor in ihrer u diſe Tugend en 
+ten / vermittel e 
+oem) Leben ent 20 har hat ſie vil 
+edle Toͤchter au Fracht in ihr neu⸗ 
+8. ade — su 12 2 1 
+und noch vilmehr in ihr n ah 
+S. Omer uͤberſetzt / welche alle nach ihrem 1 
+pel die ewige Keuſchheit al dem 
+verlobt haben. 5 auch ſelbſt / 2 fa 
+Untergebene fleißig d u ermahnet / die 
+einfache Gelübd / als Keuſchheit / 
+
+
+und Gehorſamb Inſtitu 
+
+— ag an weten Sr — 
+
+1 En; BA 
+Die 
+
+
+CI) 49 \ a 
+
+
+Die Demuth lage Mariz wohl an / wie 
+ein Kleyd / ſo einem aller Orthen wohl anſtehet / 
+und ſchinen alle ihre Werck ein lautere Demuth 
+zu Jen. In drey Grad oder Staffel hat ſie ih⸗ 
+re Demuth abgetheilt. Erſtlichen / ſie verach⸗ 
+tete ſich / und hielte nichts von ihr ſelbſt. Das 
+rumb war ihr eine groſſe Peyn / wann ſie von ihr 
+ſelbſt reden mußte / geſetzt in der Beicht / wann 
+ſie von einer Tugend gefragt wurde: In einer 
+Entzuckung ſprach ſie: Du allein / du allein 
+DO GOTT! bit alles: ich aber bin 
+nichts. Diſes / O mein GOTT! iſt 
+nicht mein / ich will es nicht ſtehlen / umb 
+
+mich groß dardurch zu machen. Nimme 
+mir alles hinweck/ was ich mit deinen 
+Gaaben bin / und laß mich nur allweil 
+
+
+ſehen / was ich ohne dich bin. Ein anders 
+
+
+mahl fagte fie: Ich verwundere mich nicht 
+n die Schler anderer Leuth / ob ſie 
+
+
+| E Eee ſondern ich verwunde⸗ 
+
+
+ie 5 Gottes / daß 
+er mich groſſe Suͤnderin ohne meinen 
+Verdienſten / in vil Gefahren behütet 
+
+at. Zum andern / ſuchte ſie auch von andern 
+
+
+verachtet / und ſchlecht gehalten zu werden; deß⸗ 
+
+
+en gleich in ihre end verſpoͤrte ſie ſich in 
+Dee Diner, ud e 
+Converſation, legte 51 ſchoͤnen Aufputz bin 
+
+
+ci DALE 
+weck / und verrichtete der Hau ihren 
+Dienſt. Ja die = zu verliehren / — 
+fie ſich zu einer raudigen Magd; und auß einer 
+Hoch⸗Graͤflichen Sr dute ward 10 e eine Layen⸗ 
+Schweſter und Brodſammlerin der Clariſſerin 
+zu S. Omer. Durch dergleichen Uberwindung 
+ihrer ſelbſt / iſt ſie in der Demuth alſo geſtaͤrcket 
+worden; daß ihr hernach nicht ſchwer gefallen / 
+jene groffe und unbefchreibliche Verachtung / a 
+fie von allerhand En erfa 
+mit froͤlichem Gemuͤth zu übertragen * 
+dritten / war fie unveraͤnberlich in der 
+Ob ſie gleich ein gutes Werck hat verrichtet / hat 
+f ie ſelbiges ihr nicht zugeſchriben. Was will 
+ch 1. ſagte fie, zueignen / was nicht 
+mein iſt. Diſes Werd kan G OT 
+thun / durch wem er will. Was ſolte 
+ſich die Ruthen Moyſes als ein todtes 
+Holtz der Wunder ruͤhmen / ſo durch ſie 
+gewuͤrcket worden? Oder was ſoll ein 
+unmiffendes Schul: Kind der ſchoͤnen 
+ER Sch ihme 9 45 einbilden / Bir. 
+ihme der ul⸗ 
+and gefuͤhrt hat. 08 2 Talenten 
+alles / und wuͤrcket alles. Was will 
+dann arme Magd auß mir ma⸗ 
+chen? Die Demuth / bag He 
+groſſes Gut und Gnad / daß kein 
+muͤhung zu groß / ſondern allzu en und 
+tun - zu 
+
+
+u 7 halt N & 
+zu wenig felbe zu erhalten. eßwegen 
+muß man taͤglich und beſtaͤndig — 
+bitten / damit wir nicht durch die zeitli⸗ 
+f che Ehr zu der ewigen Schmach kommen. 
+1 5 eintzger Wunſch ware CHriſto dem 
+; Ern gleichfoͤrmig zu ſeyn / als welcher durch 
+die Vergchtung zu ſeiner Glory eingegangen iſt. 
+Die Abtoͤdtung ware zweyfach in Ma. 
+ria, wie ſie ſelbſt bekennet: Gleich im ı sten 
+A te ich mich in einigen Strengig⸗ 
+eiten ſowohl in innerlicher als aͤuſſerli⸗ 
+cher Abtoͤdtung / ſo vil ich mich erinnere / 
+bey allen fuͤrfallenden Gelegenheiten. 
+Die 1 Abtoͤdtung iſt eine Beſtreitung 
+der Anmuthungen oder Paßionen. Maria hat 
+Se mit Hindanſetzung alles deſſen / 
+
+
+was ihr ein Ehr verur ſachen kunte / gebrochen; 
+Darumb hat ſich ihr gantzes Hertz ob dem gege⸗ 
+benen Lob entſetzet. Den gaͤhen Zorn und Hi⸗ 
+ı Kigkeit im reden / hat fie gebändiget mit Stille 
+hweigen / oder mit langſamen wohlbedachten 
+und freundlichen Reden. Den Zorn⸗Wuth 
+daͤmpffte ſie durch die Sanfftmuth. Dann als 
+ein zornige Frau fie mit empfindlichen Worten 
+r gt angegriffen / ſchwige fie eine Weil ſtill; nach 
+m Zorn⸗Wetter aber hat ſie mit aller Lieb und 
+Demuth den Gegentheil eines Beſſern unterrichs 
+tet. Mit dem war die Frau gewonnen / und zu⸗ 
+recht gebracht. Die aͤuſſerliche Abtoͤdtung 
+D 2 beſtun⸗ 
+
+
+49 62 ( 
+beſtunde in Beſtreitung der Sinnlich keiten: in⸗ 
+deme ſie ihren zarten Leib durch vil Geißel treich / 
+härine Buß Kleyder ſpitzige eiſerne — 
+durch das oͤfftere Faſten / langwu 
+Kaͤlte / und auf dem Stroh 10 en „hi 
+met und abgemattet / alſo / da 15 ih dardurch 
+die Geſundheit hat verderbt/ und die Täg deß 
+Lebens verkuͤrtzet. Den Geſchmack und 8 
+hat ſis durch die Maͤhigkelt a ab 
+fiedas Saure von dem Suͤſſen / und bs 
+von dem Wohlriechenden kaum unterfcheiden 
+kunte; fie mortificirte ihre Augen ne 
+fo ſehr / daß fie von eitlen kürtzwellen Reden 
+nichts wolte hoͤren; und ob ſie zwar die nahm 
+haffteſte Orth in Europa durchgereyſet / kur 
+fie doch wenig erzehlen / was fie geſehen. Auch 
+wann fe aufigienge/ müßte man fie mahnen 
+wann ihr jemand Bekannter / oder von er 
+uͤrde begegnete / demſelben die geb 
+Ehrerbietigkeit zu erweiſen; weil ſie im 
+niemand angeſehen. 149 pflegte die 3 zu 
+ermahnen: Ein jede ſoll gedencken 
+wie lang lebe 6 ſchon in dem 
+ser! ei 1 050 e 
+utes gethan. te mi 
+
+ſo vil Jahr in Ubung der Tugend auf / 
+= bin doch fo unabgetoͤdtet. Weil an 
+
+ebung — — Begierlich kei⸗ 
+— T ein groͤſſers Wohlgefallen hat / als 
+wann man vil Todte erweckte. D 
+
+ie 
+
+
+) 73 Kir 
+
+
+Die Gedult ware groß in Maria v. Ward. 
+Erſtlichen in der Widerwaͤrtigkeit ihrer Freun⸗ 
+den; als von ihrer eignen Schweſter Eliſabeth / 
+und von der Schweſter Praxedes / welche die 
+Stiffterin verachteten ; von etlichen ihren 
+Beicht⸗Vaͤttern / die ſie in der Noth verlaſſen; 
+von ihren Untergebnen / dte einen andern Weeg 
+ſuchten. Groß ware ihr Gedult / in ſtaͤten 
+Kranckheiten und Leibs⸗Schmertzen / da fie ſelbſt 
+geſchriben: Ich will anfangen mit der Er⸗ 
+gebung in den Willen GOttes / wann 
+widerwaͤrtige Ding ankommen / abſon⸗ 
+derlich in allen Unpaͤßlichkeiten deß 
+Leibs. Groß ware ihre Gedult in der Duͤr⸗ 
+re deß Geiſts / welche ſie demuͤthig von dem 
+HERRN annahme / und mit froͤlichem Ges 
+muͤth ſunge Alleluja. Groß ware ihre Gedult 
+
+
+in der Verfolgung ihres Inftituts , da man fie an 
+
+
+Ehr und Leib hat angegriffen / und wuͤnſchte ze⸗ 
+hen tauſendmahl mehr wegen GOTT zu ley⸗ 
+den. Groß war ihre Gedult in allem Un⸗ 
+glück und Gefahr. Sie lieſſe fich nicht irren in 
+ihrer Verrichtung / nicht irren im Gebett / nicht 
+irren in ihrer Tags⸗Ordnung / ſondern verrich⸗ 
+tet alles freudig und unverdroſſen. 
+
+Die Barmhertzigkeit hat Maria von 
+ihren frommen Eltern ererbet / welche zu hundert 
+arme Verlaſſene auf ihren Guͤtern erhalten ha⸗ 
+ben. Sie hatte von Jug gd auf die Armen 4 
+. 3 
+
+
+11 
+52 
+
+
+: DEZEE 
+
+und kunte nicht dulden / daß man ihnen die 
+Speiß in unſaubern Geſchuͤrren darreichen / vil 
+weniger / daß man ſie unfreundlich und unwil⸗ 
+lig anreden ſolte. Sie hat auf einer Kirchfahrt 
+emen armen Geiſtlichen mitten in der Verfol⸗ 
+gung ein reichliches Allmoſen gegeben; einem 
+verdorbenen Kauffmann ihre Schuld von tau⸗ 
+ſend Cronen lieber ſchencken / als ſeiner Perſon 
+und Haußweeſen ſchaden wollen; einer armen 
+Fraͤule mit erklecklichen Mitteln in ein Cloſter ger 
+holffen; fie hat in Engelland in ihren Haͤuſern 
+2. 3. oder 4. Catholiſche Prieſter mit aller Ge⸗ 
+buͤhr erhalten; denen Patribus Miffionariis der 
+Societät JEfu mit aller Nothdurfft zu hilff kom⸗ 
+men; denen wegen deß Glaubens Verfolgten 
+beyderley Geſchlechts auf alle Weiß an die Hand 
+gegangen. Sie hat vil Geld zur Schiff⸗ fahrt 
+angewendet / die Catholiſche Jugend auß der 
+Gefahr in Engelland / in Sicherheit zu bringen; 
+aber noch mehr zur Aufrichtung der Taftitur- 
+Haͤuſer / die vertribene Engliſche Fraͤulen wohl 
+zu erziehen. Dann ſie pflegte zu ſagen: r 
+ſeynd ſchuldi 7 verbunden unſer Le⸗ 
+ben fuͤr das Heyl der Seelen unſers Ne⸗ 
+ben⸗Menſchen zu geben / und für das 
+Leben deſſelben all unſer bart 
+
+Maria ware auch ſehr barmhertzig und 
+ſorgfaͤltig gegen die — welche — lieb⸗ 
+reichen Worten getroͤſtet / und aufgewartet; 
+auch ihnen nichts lieſſe abgehen / rn 
+
+i 
+
+
+14 
+
+
+— —— | — ſ— 
+
+
+a) 1 
+Geiſtlichen Nutzen / und leiblicher dabung von⸗ 
+noͤthen ware. Da man einsmahls wegen der 
+Armuth deß Hauſes die Koften ſparen wolte: 
+Was wolt ihr / ſprache ſie / daß wir an 
+ihr die Koͤſten ſpahren / welche doch / da 
+es Zeit ware / in dem Dienſt 
+fd ſelbſt nicht geſpahret hat. umb die 
+
+ieb CHriſti batte fie zum oͤfftern die Krancken⸗ 
+Warterin / ihren Krancken Fraͤulen wohl zu 
+warten / und auch die Seel⸗Sorg in acht zu neh⸗ 
+men / damit ſie kein Urſach haben ſich zu bekla⸗ 
+gen / verlaſſen zu ſeyn. 
+
+Maria ware auch barmhertzig gegen die 
+Unwiſſende; indem ſie mit groſſer Lieb und Ge⸗ 
+dult / die Maͤgdlein fo wohl in denen Privat 
+5 als ihren Schulen in Tugenden und 
+
+tünften unterwiſe; die Ihrige oͤffters ermah⸗ 
+nete / die arme Kinder zu einer Zucht und Ehr⸗ 
+bahrkeit / und N Leben zu bringen. 
+Die letzten Jahr hat ſie in Engelland ſelbſt ve 
+beftändig Schul gehalten. Auch ſehr Hoch» 
+Verſtaͤndige haben durch ihren weiſen und tu⸗ 
+
+endreichen Difcurs in Erkanntnuß und Wiſſen⸗ 
+haft zugenommen. Ja verſtockte Sünder 
+und etliche hartnaͤckige Ketzer haben ſich in Glau⸗ 
+bens⸗Sachen von ihr unterrichten laſſen. 
+
+Maria ware barmhertzig auch gegen die 
+arme Seelen im Fegfeur / vor welche ſie taͤglich 
+gewiſe gute Werck / vil tauſend heilige Meſſen / 
+heilige Communion / Jeet / und Be 
+
+4 we 
+
+
+4 
+
+
+FOR 
+
+
+90 
+I 
+
+
+Er) sc (RR 
+
+
+werck nicht allein felbft hat aufgeopffert / ſondern 
+auch bey andern hat erbetten / und zu wegen ge. 
+bracht. So jemand von denen Ihrigen oder 
+Bekannten geſtorben / knyete ft aljobald nider / 
+und lieſſe auch andere vor deſſen Seel betten / 
+und heilige Meſſen leſen. Dann ſie wußte wohl / 
+1 diſes heilige Allmoſen ein kraͤfftiges Mittel 
+
+re der armen Seelen Quaal zu lindern / oder 
+fie gar Darauf zu erloͤſen. 
+
+In Anhoͤrung und Betrachtung 
+deß Worts Gottes zeigte Maria einen groſſen 
+Eyffer. Sintemahlen ihr gar wohl bekannt 
+ware daß wann wir betten / fo reden wir mit 
+Goss; da wir aber das Wort GOttes ans 
+hören oder betrachten / fo redet GOTT mit 
+uns. In Catholiſchen Landen verſaumbte Ma- 
+ria gar 2 wolte auch nicht geſtatten 
+wegen der Beicht oder Communion daß die 
+Ihrige eine Predig verſaumen ſolten. Unter wel⸗ 
+cher ſie ſich gemeiniglich ſtellte mitten unter die 
+Schul oder Koſt⸗Kinder / und ſtuude aufmerck⸗ 
+amb und unbeweglich / und ſchaffte ihr auß jes 
+
+er Predig einen groſſen Nutzen. denen 
+Exercitien oder 1 Ubungen deß heiligen 
+Ignatij, und in täglichen da see der 
+geliſchen Warheiten war ſie ſehr befliſſen / 
+
+zu einer groſſen Vollkommenheit zu gelangen / 
+und vil himmliſches Liecht zu erhalten. Sie be / 
+fahle denen Ihrigen taͤglich nicht allein zu be⸗ 
+trachten / ſondern auch eine Stund ein geiſtli⸗ 
+ches Buch zu leſen. Sie hielte auch vil von . 
+geiſt⸗ 
+
+
+N 
+145 f 5 
+
+
+RE) 57 (RR | 
+geiſtlichen Leſung zu dem Tiſch; damit gleichtoie 
+der Leib von der Speiß / alſo auch der Geiſt von 
+dem Leſen ſeine Nahrung habe / und zunemme. 
+Sie ware auch ſehr gehorſam denen innerlichen 
+goͤttlichen Einſprechungen / welche vorkommende 
+und aufweckende Gnaden ſeynd / wormit GOtt 
+den menſchlichen Willen beruͤhrt zu allen Guten. 
+Sie nahme ihr vor in allen Sachen das jenige zu 
+thun / was das Beſte / und Gott am wohl⸗ 
+gefaͤlligſten waͤre. Dahero ſie in der Beſchaͤu⸗ 
+lichkeit des innerlichen Gebetts alſo zugenommen; 
+daß ſie die Stimm des HEren und den Willen 
+Gottes offt verſtanden / und nach diſen ihre 
+Werck eingerichtet hat. | 
+
+Die Andacht gegen JEfu und Maria und 
+und andern vornehmen Heiligen hat die Frau 
+Maria v. Ward von ihren frommen Eltern mit 
+der Mutter⸗Milch geſogen. Daß der allerhei⸗ 
+ligſte Namen JESUS ihr erſtes Wort geweſen / 
+und ihr verlohrne Red wider gebracht / iſt eine 
+bekannte Sach; daß auch ihr letztes Wort ge⸗ 
+weſen / und ein Schutz und Schirm in allen Ge⸗ 
+fahren / iſt ſchon geſagt worden. Dahero wird 
+das Hertz Eſu hin und wider in denen Inftitur- 
+Haͤuſern verehret. Nach JESU hat ſie von Ju⸗ 
+
+end auf die allerreineſte Mutter GOttes mit 
+olcher Andacht verehrt / daß ihr im Hertzen 
+
+
+nichts liebers ware / und im Mund nichts ſuͤſ⸗ 
+
+
+ſers als MARIA. Deß wegen hat ſie anſtatt 
+ihres Tauff⸗Namen fa den . 
+88 f 5 e Ma- 
+
+
+u) sv Ce 
+
+MARIA angenommen / und machte einen ſteif⸗ 
+fen Fuͤrſatz in allen Marianifchen Tugenden bes 
+ſonders in ihrer Reinigkeit ſich zu üben. Ich 
+habs erfahren / ſprach die Stifterin / wie 
+hilfreich und gütig Maria gegen die Je⸗ 
+nige ſeye / die ihr nur ein wenig dienen. 
+Dann ſie verehren iſt ein GOtt gar an⸗ 
+genehme Sach. Sie hat auch andere zur 
+Verehrung M= RIÆ mit Worten und Wer; 
+cken angeftiſchet / und kunte nicht leyden / daß 
+man das Gerinaſte wider ihre Ehr handlen ſolte. 
+Darumb hat ſie einen Blut⸗Richter in Engel⸗ 
+land / der die Mutter Gottes laͤſterte / einen 
+ſcharſſen Verweiß gegeben: Was? fagte fies 
+Du O armſeeliger Menſch! du nichts⸗ 
+waͤrtiger Troff! ſollſt du die allerheilig⸗ 
+ſte goͤttliche Mutter als ein Frau a 
+Geſchoͤpff laͤſtern und ſchmaͤhen? Du O 
+todter Hund ſolſt mein Frau die Him⸗ 
+mels⸗Koͤnigen fluchen? Nein das leide 
+ich nicht. Dann ich bin bereit vor Ma- 
+riæ Ehr zu ſterben / und alle Marter aus⸗ 
+auszuſtehen Sie hatte auch in Mariani- 
+ha allfahrten beſondere Andachten ange 
+
+ellet / als zu Loreto / in Monte Giovino in 
+
+aͤlſchland / und auch zu monte Grace in En⸗ 
+
+* allwo fie von der Mutter GOttes er» 
+euchtet / groſſe Gnaden empfangen hat. 5 
+
+
+EIER 
+anderen heiligen Patronen / die fie verehret; 
+waren / der heilige Kirchen⸗Vatter Gregorius 
+der Groſſe / und der heilige Martyrer Tho- 
+mas Ertz⸗Biſchoff zu Candelberg / als Schutz⸗ 
+Patronen des Engellands / bey denen ſie inſtaͤn⸗ 
+digſt angehalten umb die Bekehrung ihres Vat⸗ 
+terlands. Auch dem heiligen 905 Geſponß 
+Mariæ die heilige Mutter Anna den heiligen Ig- 
+
+
+natium Stifter der Socictaͤt JEfu , und den 
+
+
+heiligen Carolum Borromeum, und die Hei⸗ 
+ligen ihres Geburts⸗Tags verebret ſie mit aller⸗ 
+ley Buß⸗Wercken / und Aufopfferung des gan⸗ 
+tzen Tags. Die Engel aber und Schug Engeß als 
+S. Michael, S. Gabriel, S. Raphael , und den 
+Schutz⸗Engel / ihren ſo wohl / als ihrer Freund 
+
+
+und Feind ehrte ſie taͤglich mit einer gewiſſen An⸗ 
+
+
+dacht. Ja ſie hatte ihr einen beſondern Schutz 
+Engel auserwoͤhlt / welchen ſie bate: Er wol⸗ 
+le verhindern / was etwann durch die 
+Unbeſcheidenheit der Ihrigen in dem 
+Dienſt Gottes verhinderlich vorfallen 
+koͤnte. Dahero ware es kein Wunder / daß 
+fie auf gefaͤhrlichen Reiſen / und Kriegs⸗ Zeiten / 
+wie auch zu Jorck in der Belagerung mit allen 
+denen Ihrigen / von den heiligen Engeln fo fleif- 
+ſig iſt bewahret worden; daß ihr gar kein deyd 
+widerfahren. Mit diſen und vilen andern ſchoͤ⸗ 
+nen Tugenden ware die andaͤchtige Frau Maria 
+v. Ward von Gott begabet / in denen ſie ſich 
+gar eyffrig geuͤbet / und ihr eigen gemacht 8.5 
+
+
+wu) co 
+Das zwölffte Capitel. 
+Von denen Lehrſtucken und 
+
+
+ſchoͤnen Spruͤchen der Frau 
+Mariæ v. Ward. 
+
+0 e ſehr diſe fromme Stiffterin Maria in 
+jetzt gemeldten . muß gegruͤn⸗ 
+det geweſen ſeyn / kan man 99 — 
+
+aus ihren heylſamen Lehr⸗Stucken und ſchoͤnen 
+Spruͤchen / welche ſie ihren Untergebenen zur 
+Vollziehung ihres Beruffs / theils in offentli⸗ 
+chen Ermahnungen / theils in beſondern Ge 
+fprächen und Schrifften gegeben hat. Die 
+man in drey Abſaͤtz füglich kan abtheilen. Als 
+erſtlich wie man ſich gegen GOtt? Wie gegen 
+dem Naͤchſten / wie gegen ſich / und in ſeinen 
+Geſchaͤfften verhalten ſoll? er 
+
+
+Erſter Abſatz. 
+Von der Liebe Gottes. 
+1. Je Iuſtituts. Verwandte muͤſſen einen 
+anziehenden und liebreitzenden Geiſt 
+a haben; damit ſie die Gemuͤther der 
+arten weiblichen Jugend an ſich / und mit 
+ſich iu der Lieb GOttes ziehen; damit ihr 
+Hertz mit andern Hertzen vereiniget / GOtt 
+deſtomehr liebe. 8 
+2. Das groͤſte Gefallen / ſo mir ein jide Jußen⸗ 
+r⸗ 
+
+
+ars ) EL A 
+
+derheit thun kan / ift die Lieb und Andacht zu 
+dem heiligſten Namen JeEſus. 
+
+3. Es iſt ein dreyfache Gattung der Lieb: die 
+erſte iſt eyfferſichtig und argwoͤhniſch / und 
+diſe zihlet mehr auf ſich ſelbſt / als auf das / 
+was man liebet. Die zweyte ift ein zertheilte 
+Lieb / ſo auf ſich ſelbſt / und auf das geliebte 
+zihlet. Die dritte iſt des geliebten allein; und 
+alſo muß man Gott allein / und dem Neben⸗ 
+Menſchen nur wegen GOtt lieben. Die erſte 
+Lieb iſt gefährlich! und ſehr unruhig; die ans 
+dere iſt ebnermaſſen gefaͤhrlich! und unbeſtaͤn⸗ 
+dig; die dritte Lieb gegen GOtt allein iſt die 
+beſte / die ſollen alle haben. b 
+
+4. Einer Seelen / die G Ott rechtſchaffen liebet / 
+fallen zwey Ding beſchwaͤrlich; erſtlich daß 
+ſie den jenigen / den ſie ſo inniglich liebet / nit 
+
+genieſſen kan: zweytens / daß fie ſehen muß / 
+daß ſich ſo vil andere von ihm zeitlich und e⸗ 
+wig abſoͤndern. 
+
+5. Die jenige ſeynd die Weiſeſte / welche GOtt 
+am beſten erkennen: Und die jenige (eg die 
+Staͤrckſte und Dapfferſte / die GOtt am 
+
+meiſten lieben. Welches auch das weibliche 
+Geſchlecht thun kan. 
+
+6. Es iſt zu beſorgen / es moͤchten einige Perſo⸗ 
+nen gar zu ſtarck nach der Liebe GOttes trach⸗ 
+ten. Welches zwar fuͤr ſich ſelber gut iſt / 
+allein es koͤnnte doch in denen Beruffs⸗Ver⸗ 
+
+richtungen verhinderlich ſeyn. 
+
+7. Ein Gottliebende Seel iſt wie ein 2 
+
+| Zunge 
+
+
+e — 
+ünglein an einem Compak ; dann ſie kan 
+5 ruhen auſſer G Ott ihren Mittel⸗Punct. 
+
+3. Wann man etwann iu der Lieb GOttes 
+zu ſehr erhitzt waͤre / daß man an e 
+abzehrte / und man an der Geſundheit ſcha⸗ 
+den leidete / halte ich darfuͤr / es waͤre beſſer 
+ſich auf aͤuſſerliche Liebs⸗Werck / oder kleine 
+doch auferbäuliche Werck verlegen. 
+
+9. Die beſte Weiß die Lieb GOttes zubekom⸗ 
+men iſt / wann wir uns na unſern Ge⸗ 
+muͤth auſſer Unruhe ſtellen. Dann in der Un⸗ 
+— wir nit genieſen / was wir lieben. 
+
+so. Die Lieb der Geſchoͤpff machet gar zu groſ⸗ 
+ſe Unruh / und gehet zu weit aus einander. 
+Darumb muß man alle Geſchoͤpff in GOtt 
+
+uſammen ziehen; gleichwie alle von 
+— alſo muß man dieſelbe alle in 
+Gott lieben. Auf diſe Weiß wird die Lieb 
+des Naͤchſten durch die Lieb GOttes vollkom⸗ 
+men gemacht. 
+
+11. Wir haben unſer Ruhe und Friden in 
+Gott / und nit in denen Menſchen. 
+
+12. Habe dein Ergoͤtzlichkeit in dem 
+ſagt die Schrifft: was man nicht liebet das 
+ergoͤtzet einen nicht / und was man nicht er⸗ 
+kennet / das liebet man nicht. Alſo 
+aus der Erkanntnuß Gottes die Lieb GOt⸗ 
+tes / und aus der Lieb GOttes / die Ergoͤtz⸗ 
+lichkeit in GOtt. 9 
+
+13. All unſere Werck muͤſſen wir mit einer inn⸗ 
+brünftigen Lieb GOttes thun / welche 2 5 
+
+
+7 
+
+
+en I IN SD 
+an das menfchliche Anſehen / weder an unſern 
+Nutzen angebunden ſeyn ſoll: alſo daß GOtt 
+der Anfang / das Mittel / und das End un⸗ 
+ſerer Wercken ſeye. - 
+14. Ein ſehr gute Weiß die Lieb GOttes zu er⸗ 
+langen iſt es / wann man ſeine Bildnuſſen 
+oͤffters liebreich anſihet. 
+15. Man ſoll umb keinen andern Abgang ſor⸗ 
+—5 als umb den Abgang der Liebe GOt⸗ 
+es. 
+
+
+Von dem Vertrauen auf GOtt. 
+
+
+1. Sept verſichert in euch ſelbſt / GOtt wird 
+euch allzeit das jenige geben / was am 
+beſten fuͤr euch iſt. 
+2. Es 0 eine der geöften Armſeeligkeiten wann 
+man ſolche Leuth ſehen muß / welche ſo klein⸗ 
+muͤthig und zaghafft ſeynd / daß ſie wegen 
+der ſchlechteſten Sachen das Hertz fallen laſ⸗ 
+fen: da ſie doch wiſſen / daß Gott fo md 
+tig iſt / daß er alles kan was er will; und jo 
+weiß und verſtaͤndig; das er alles erkennt / 
+was das Beſte iſt. 
+
+3. Gott wird ehender die unvernuͤnfftige Thier 
+zu Hilff ſchicken / ehe er die Seinige in der 
+Noth verlaſſen wird. Gleichwie er dem H. 
+Paulo und Antonio den Raben mit dem 
+Brod geſchickt hat. : 
+
+4. Der in Gott fein Vergnuͤgen nicht findet / 
+5 5 es in denen Geſchoͤpffen nimmermehr 
+
+n. i 1 1 
+
+
+5. Sn 
+
+
+ee ＋ 
+5. Sey willig und bereit zum Guten / 5 
+* * nicht. Kerfu 5 
+6. Es iſt ein allgemeine deß Teuf: 
+fels / daß Alsenene Defuiung BR 
+trauen auf G Ott anfechtet. 
+7. gr meiner Noth komm ich zu GOtt; daß 
+wann ich etwas brauch / ſo bitte ich GOtt 
+darumb. 
+3. Gehe zu GOtt / wie zu einem lieben Vatter / 
+gedaͤncke an ſeine Gutthaten / und erneure 
+. Vertrauen dardurch mit geöfter Hoff⸗ 
+
+
+at 
+
+
+Der Men mniemahl 7 
+Dee zu m besen 
+ihm ein ſolcher Gedancken einfällt / 
+nur mit deſto eyffriger Lieb zu GO T 
+
+
+ee und befenne die Guthaten GoOt⸗ 
+tes / und ſage ihm offt Danck darumb. 
+
+11. Stelle GOtt vertreulich vor was dir und 
+
+den Deinigen 127 5 und begehre es von 
+se wann es zu feiner groͤſſern Glory ges 
+
+
+12. Got ibt einen jeden 2 ige / was 
+zu dem Stand / worzu er be erfor⸗ 
+dert wird. 
+
+Von dem Kyffer n dem Dienſt 
+
+
+Ohl ein ſchlecht und veraͤchtl 
+. ee. c 
+2 in dem Dienſt GOttes nachlaͤßig is; 
+
+
+| . EC 
+2. In Anhörung des Wort GOttes / und 25 
+
+
+| fen Einſprechungen ſoll man eyffrig und bes 
+gierig ſeyn als ein Durſtiger u dem 
+Trunck. 
+
+3. Ein jede ſoll mit groſſen Fleiß krachten ſich 
+tauglich zu machen in allen Verrichtungen 
+und Aembtern des Inſtituts, GO T zu die⸗ 
+nen. 
+
+4 Einen / der in Himmel kommt / freuet ein 
+jeder Augenblick / den er in dem eyffrigen 
+Dienſt GOttes hat angewendet. Wann ihn 
+aber etwas ſchmertzen kunte ſo ſchmertzte ihn 
+3 1 übel angewendter Augenblick inſon⸗ 
+
+56. Zwey Ding ſeynd einem jeden / der GOtt 
+dienen will / abſonderlich zu mercken; und 
+
+wann er da nicht faͤhlet / iſt er faſt auſſer al 
+ler Gefahr / das Liecht des wahren Glaubens / 
+und der wahre Beruff. Auf diſe zwey Gaaben 
+e muß man mit allen Jleiß acht ha⸗ 
+
+
+6. ER tieffer ein jedes Werck in Gott gegruͤn⸗ 
+iſt / deſto ſicherer ſtehet es. 
+7. Haft du gute Freund und Gehuͤlffen / in 
+achen die GOttes Ehr antreffen / ſo erhalt 
+ie; haft du aber keine / ſo ſeye doch getroͤſt; 
+dann Gott wird ſein Sa Saß nicht laſſen i 
+Grund gehen. 
+8. Es iſt nichts auf der gantzen Welt / fo uns 
+am Dienſt GOttes verhindern ſoll “ weder 
+Vaſuchung weder 3 des —. 
+
+
+1 Zu 2 
+
+
+A 2 
+die S deß Leibs / weder Krücke 
+9. Es iſt ein Paſſion, Gott nur in groſſen 
+Sachen zu dienen verlangen / und —— 
+
+
+nit wollen zu friden g wann der Gehor⸗ 
+ſamb einem darvon ab 
+
+
+Von der ergehen in dem Wil⸗ 
+
+
+. agen / O wann ich nur wußte / was 
+ttes Will waͤre / ich wolts gern thun 
+
+beben me wie ſchlecht es 
+
+2. In zwey — kan man 26 ins 
+Gottes ee ſeyn; in dem Ge⸗ 
+luͤbd des Gehorſams nach Aus weiſung der 
+Obern: zweytens in dem Leyden; dann all di⸗ 
+ſes muͤſſen wir von GOtt um a 
+
+3. Ich verlange mir mein Jeg — 
+mindern / weder zu veraͤnderen; 
+will meine Suͤnden alſo buͤſſen / wie es GOtt 
+haben will / das iſt / die vollko laͤß / 
+die ich gewinne / opffere ich auf vor 
+me Seelen im Fegfeuer. 
+
+4. zn allen unſern Geſchaͤfften ga wi. wir, = 
+ee erden Wege! 
+
+mit Freuden ged 
+
+auf der gantzen Welt nichts 1 
+
+
+thun koͤnnen / als was wir Qufolgedes Bes 
+2 und unſers Berufs u 
+Don 
+
+
+— 
+
+
+F 
+
+
+MR 
+
+
+den zum Exempel: JEfu un 
+
+
+3 
+
+
+en / ſollen wir in der Krankheit oe" 
+e e e e 
+
+
+ee 
+Von der Gegenwart GGttes. 
+1. du zu per den eheſt / 
+erhebe zuvor dein Gemuͤth zu GOtt / ſo 
+- 4 thun kanſt; und ftelle dich ſo dann 
+mit Leib und Seel für ihn zu feinen Dien⸗ 
+2 5 
+
+
+2. Nichts kan machen / daß ich von GOtt auch 
+nur 1 blick wolte abgeſoͤndert ſeyn / 
+als nur ED ee agen ** 
+Ein laue Perſon ſoll ſi eiſen dur N 
+N drey Mittel die Gegenwart Gottes 
+ihr vorzuſtellen. Erſtlich durch aͤuſſerliche 
+leibliche Buß⸗Werck. Zweitens duech Be⸗ 
+trachtung wie GOTT Ben Sekchöpften 
+wuͤrcke. Drittens durch die Vorſtellung ſei⸗ 
+hei a IS UNI vor welche GOtt fo 
+vil gelitten hat. 8 
+4. Die Gegenwart GOttes kan durch allerleh 
+Schuß ⸗Gebettlein erneuert / un erhalten 5 
+Maria, ſehet 
+diß thu ich euch zu Leb / ohne e ich kan ich 
+ern., 
+5. Gedaͤncke offt in der Ruh deines Gemuͤths / 
+wie du dein Zeit angewendet / und wende dich 
+- fodann mit groſſer Sieb zu RS 2 
+6. In unſern auſſerlichen Gebaͤrden / ſollen wir 
+uns alſo verhalten / damit wir in der Gegen, 
+wart Gottes beſtehen / und auch unfen 
+
+
+2. 
+
+
+Beruff gemäß ein gutes Exempel geben. 
+
+
+7. An die Gegenwart GOttes uns recht zu he 
+
+
+4 
+
+
+4 
+
+
+4 
+
+
+* 
+
+
+0680 — 
+quemlichkeit / die uns abg 
+cken: und in der G alles Wo 
+ſo wir genieffen. 
+5. —— verrichten eg zu 
+damit du wider findeft/ was du bey 
+denen 1 Geſchsſe verlohren haſt: und verei⸗ 
+nige deinen Willen mit den Seinigen. 
+
+
+Anderter Abſatz. 
+
+
+Etliche Lehr⸗Stuck und ſchoͤ 
+Spruͤch den Naͤchſten b f 
+Erſtlich gegen denen Obern. 
+
+t. Er . muß nicht ein Nachfor⸗ 
+
+S ſcher und Richter der Ob * on⸗ 
+dern von ihnen ſich richten l 
+
+1. Gegen dem Obern ſoll man fi aufeichligens 
+
+152 A Ga ein Gemüth zuweilen demſelben 
+r en. 
+
+3. Vor denen Obern ſoll man ſich niemahl be⸗ 
+trübf und traurig erzeigen / als ob man von 
+ihnen Verdruß oder Angſt hätte. 
+
+4. Mit geiſtreichen 99 — oll man nichts von 
+einen Obern / oder der Regier⸗Art - 
+ondern nur / was ein jede ſelbſt angehet / und 
+
+r nutzlich iſt. 
+
+1 un die Obern ins gemein ein nerung 
+und Ermahnung thun / ſollen es A 
+8 ne a nicht 1 1 en als 
+
+es von 
+Kane we 9 r andern ihr waͤre n 
+
+
+4 % 
+c. Ein jede Oberin hat zwey Obligirung; nem⸗ 
+lichen andern zu ſchaffen / und andern gnug zu 
+thun. Wer auf das erſte ſihet / muß das an⸗ 
+dere nicht uͤberſehen. ' 
+7. Wer bey Gott angeſehen ift / der ſoll bey 
+denen Obern auch angeſehen ſeyn. Bey 
+G Ott aber ſeynd alle Obere angeſehen / weil 
+Gott die Obere erwaͤhler. 
+8. Die Novizen oder Anfangende haben dis als 
+lein zu thun / daß ſie nach der eygnen Voll⸗ 
+kommenheit trachten; nicht aber die Aembter 
+zu erlangen: die Obere hingegen muͤſſen ihr 
+Ambt wohl verrichten / und koͤnnen daſſelbe 
+wegen groͤſſerer Vollkommenheit nicht ver⸗ 
+laſſen. i | 
+9. Gegen denen Obern ſoll man aufrichtig / und 
+redlich ſeyn; gegen andere liebreich / und ge⸗ 
+en 92 ſelbſt abgetoͤdtet / voraus in kleinen 
+achen. 
+10, Drey Mittel ſeynd denen Obern vollkom⸗ 
+mentlich zu gehorſamen. Erſtlich ſeine eigne 
+Meynung und Witz nicht im geringſten haͤ⸗ 
+gen / was immer zu verrichten iſt; Zweytens 
+ein kraͤfftiger Fürſat ales o gut zu verrichten / 
+als es immer ſeyn kan; Drittens ſein eigne 
+Meynung und Kopff darnach zu richten / und 
+auf die vorhabende Sach zu wenden / ſo gut 
+es ſeyn kan. i f 
+11. Wann man den Geiſt einer 0 eh bruͤffen / 
+unnd erkennen will / e ch erkundige 
+* FR 3 
+
+
+a) DO 
+ob ein fol erſon ee 
+zu ein Sen erfordert gu, 
+fie dann 7 Luft und einen Fleiß in 
+Sachen habe. 
+
+
+12. ee in ber bie et Ok 
+ſiger ſeyn / als in i 
+
+
+* mn Sen Im 5 
+gate a hte Dil u 
+e 
+diſes anderſt gemacht. 
+
+
+14. Die Oberin ſollen migroſſenglehedeſchen 
+ob die jenige / die ſie aufnehmen / — — 
+ſtut beruffen ſeyn? Dann es kan wohl 
+daß man einen geiſtlichen Stand antretet; m 
+darzu beruffen zu ſeyn. 
+
+
+15. Die obere ſeynd durch das Wort Chriſti 
+ichert / daß ihnen Gott beyſtehen / und 
+en werde: und di . and iſt eine 
+50 5 2 5 g ſo 
+auch durch die Suͤnd der Pee 
+Fee ſeiner fo ien e 
+ert wird. 
+
+
+Wie man fich gegen ine Gleichen 
+A n ur 
+
+
+— 
+
+
+PR 
+
+
+4 
+
+
+* 
+
+
+9 
+
+
+9 
+
+
+wohl allein / als bey andern und di 
+
+
+7 
+
+dern alle gegen einander freygebig und liebreich 
+8 / doch mit guter Beſcheydenheit. 
+
+2. Sey gutwillig / wann dich andere ermahnen / 
+und dancke ihnen darfuͤr; vergibe aber deine 
+
+
+Freyheit nicht deswegen / und diſes mit Ver⸗ 
+and. . 
+
+
+3. Was am meiſten von denen Inftiturs- Genoſ⸗ 
+ſen zn beſorgen / iſt diſes; daß einige ſeyn 
+werden / die in ihnen ſelbſt zwar gut feynd ; aber 
+5 andern nicht mittheilen koͤnnen. Die in 
+N ſelbſt gut ſeynd / und andern guts thun 
+oͤnnen / diſe ſeynd die tauglichſte. 
+
+4. Es ſeynd Perſonen / die gut ſeynd / wann ſie 
+allein fend ; andere ſeynd gut / wann ſie bey 
+andern ſeynd. Einige aber ſeynd gut / fo 
+
+ie letztere 
+
+* 5 die tauglichſte. NE 
+
+5. 
+
+
+® 
+
+
+as wir in andern vollkommnen und heili⸗ 
+
+
+gen Perſonen nicht verſtehen koͤnnen / und et⸗ 
+wann für ſeltzam anſehen / daß ſollen wir nicht 
+urtheilen; ſondern gedencken / es geſchehe al⸗ 
+les auf Anordnung und Zulaſſung GoOt⸗ 
+
+
+tes. 
+6. Gegen die Krancke ſoll man groſſe Liebreichig⸗ 
+keit erzeigen. f 
+2. Unter denen Perſonen deß Inſtituts ſoll jeder⸗ 
+zeit ein groſſe Einigkeit feyn. Dann ſo lang 
+diſes geſchehen wird / wird ihnen niemand vi 
+
+
+3. Wann dir jemand einigen deinen Faͤh⸗ 
+
+
+ler . ſo d a alſobald mit 11 
+
+
+r 
+8 * 
+Ze Be 
+
+
+TE 
+me / und nimme feine Erinnerung und Rath 
+gern an. N 
+9. Keine ſoll von der andern Fehler hinterrucks / 
+und in Abweeſenheit derſelben reden. 
+10. Keine ſoll mit der andern hitzig oder zorn⸗ 
+ae reden / ſondern fanfft und gemaͤh⸗ 
+
+
+11. Miewand ſoll aus uns über der andern Faͤh⸗ 
+ler urtheilen / ſondern fo bald wir vermercken / 
+daß wir von andern urtheilen wollen / ſollen 
+wir auf unſere eigne Faͤhler ſehen; ingedenck 
+deſſen / was der heilige Vater Auguſtinus 
+ſagt: Die Suͤnd welche ein be⸗ 
+gehen kan der andere Menſch auch be⸗ 
+gehen. 
+
+12. Ein Perſon / welche ihren Beruff gemäß gegen 
+alle gutthaͤtig kn folle/ muß weder ſich / weder 
+andere . en. Weil in unſern Stand 
+mehr auf die Liebs⸗Werck / als auf die Be⸗ 
+ſchaulichkeit anzuwenden. 
+
+Wie man ſich gegen die Welt Leuth 
+
+zu verhalten habe. 
+
+1. J Rachtet alle zu gewinnen / und an euch zu 
+2 ziehen / nit wegen euer ſelbſt / daß ſie euch 
+loben und lieben; ſondern das ihr ſie zu GOtt 
+und zu ihrer Secligkeit führet, Dann wann 
+ihr andere Leuth nur wegen euch und für euch 
+Em ei werdet / werdet enge 
+
+dk ondern armſeelig ſeyn 
+einen ſo ig rend / als ich einen heut 
+
+
+* 
+
+
+| 
+
+
+I 
+
+
+| 
+
+
+| 
+
+
+97308 
+
+immer anſehe / und halte / muß ich mir doch 
+1 daß er morgen mein Feind 
+eyn kan. g N 
+
+3. Man muß eine groſſe Beſcheidenheit haben 
+mit denen Leuthen zu handeln. Dann es gibt 
+in von fo veraͤchtlichen und kleinen Ge 
+muͤth / an denen wenig zu gewinnen / ſondern 
+vilmehr zu verliehren. Doch läßt ſich bey ſol⸗ 
+
+f Hen Leuthen wenigſt ein Demuths⸗Werck 
+uͤben. 5 
+
+
+4. Zum oͤfftern kan man einen böfen Menſchen 
+beſſer im Zaum halten mit einem liebreichen 
+Anblick / als mit vilen ernſthafften Worten / 
+
+und Ermahnungen. a 
+
+7. Die beſte Weiß mit Leuthen von ungehalten 
+nen Anmuthungen zu handeln iſt / wann man 
+ſich ſelbſt ſo wohl in Worten! als Gebärden 
+gantz eingezogen auffuͤhret; Alſo / daß man 
+
+ſie vilmehr zahm / als wild mache; darumb 
+85 weit gefaͤhlt / wann man ſolche Leuth mit 
+
+Gewalt zwingen will. f 
+
+6. Von dreyen Dingen kan man gar nutzlich mit 
+denen Suͤndern reden; Erſtlich von der groſ⸗ 
+fen Guͤtigkeit GOttes / wordurch ſchon mans 
+
+cher groſſer Sünder ein groſſer . . wor⸗ 
+
+den. Zweitens von der Reu und Leyd über 
+
+die Suͤnden / wegen ihrer Haͤßlichkeit. Drit⸗ 
+
+tens von der Abbuͤſſung und Loßmachung von 
+denſelben durch die Beicht. 
+
+7. Die jenige iſt am tauglichſten zum ausgehen / 
+welche gern daheim ; und die mme 
+
+1 9 
+
+
+7 
+
+
+i 
+Pa en PER, Geſchaͤfft / 8 
+
+
+ke 228 A = 
+die gef hr GOttes nt 
+
+
+12. Ein nSoofi verhindern ift 
+
+
+nug für für. ale wude und Arbeit. ber 
+heilige Pater Ignatius. 
+13° Man muß alen Ott laben; und age, 
+
+
+N n Sn e ne —.— 
+achtet waͤre; dar 
+
+
+ein Rune unn . — HE 
+Dann in vollf 101 0 
+ten muß man 10 en 5 pr; 
+
+
+la rg 
+
+
+FOR ag, 
+
+
+* 
+
+
+! 
+
+
+el a 
+
+
+14. Die Anſpraͤchlich⸗ und Leydſeeligkeit muß 
+alſo beſchaffen ſeyn; daß andere nicht zu der 
+
+Ausgelaſſenheit / ſondern zu der Eingezogen⸗ 
+4 ren ee : lich 
+
+15. Man ſoll zwar mit allen aufrichtig handeln / 
+doch ſoll man nicht offenbahren ſeine 5 ne we⸗ 
+der der gantzen Gemeinde Geheimnuß / ohne 
+
+ſonderbahren geiſtlichen Nutzen. \ 
+
+16. Wann man in unferer Gegenwart von un 
+ſerer Verſammlung übel redet / ſollen wir es 
+
+mit Gedult anhoͤren / und darbey gedencken: 
+der Knecht iſt nicht beſſer / als fein Herr. 
+
+
+Dritter Abſaz. 
+Lehren, di | | 
+
+jr ö ie — 55 A ſich ſelbſt 
+Erſtlich in Sachen / ſo zu meyden. 
+
+
+1. ss werden niemahlen vollkommen 
+
+
+werden / ſo lang wir uns nicht vollig 
+enthalten / auf andere acht zu geben / 
+und nur allein auf uns ſelbſt ſehen. * 
+
+
+2. Die Bewegung oder Verwirrung des Ge⸗ 
+
+
+muͤths folk niemand in dem Aeuſſerlichen / 
+durch Reden / oder Veraͤnderung des Ange⸗ 
+ſichts an den Tag geben. 5 
+
+3. Wir ſollen uus zwar befleifen alles vollkom⸗ 
+mentlich recht zu thun. Wegen kleinen Faͤh⸗ 
+lern aber / fo man natürlicher Weiß nit all 
+
+
+IT itit ver meiden kan / ſollen wir uns itt e 
+
+
+* * 
+
+
+u 3 
+| mern / vil weniger 
+deswegen bande erzeigen / oder — 
+3 * — 
+en groſſe Unruhe verurſa 
+der Volfommenhet ſehr 3 ge⸗ 
+
+
+wir von andern etwas U an⸗ 
+* ſollen wir uns nicht daran 
+vil b werden / i 
+
+
+ee 
+in gleiche Faͤhler fallen. 
+3. du nicht im and bift groſſe Ding 
+
+
+Gott zu lieb zu thun / ſo thu kleine / und 
+
+nie gar muͤßig / voraus wann du 
+
+daß du in einer Verſuchung ſeyeſt. Dannal, 
+10 * du in kleinen —— einen Gewinn 
+
+
+U 
+4 a eee 
+
+
+bſt und andern di dige 
+
+eee 
+Wer recht let eon will / ue 
+
+£ ende er abe fer und > 
+
+
+t t 
+= een ghet a0 das 
+
+
+2 % 
+
+
+Ay 
+
+
+r 
+
+
+. %% BR 
+chen Stand leben / wo man gar gute Gele⸗ 
+genheit hat vollkommen zu werden / und doch 
+unvollkommen verbleiben. Dann diſes nimbt 
+ſelten ein gutes End. Er‘ 
+11. Wer nicht in groſſe Sünden fallen will) der 
+muß acht haben / daß er nicht in kleine falle. 
+12. Keine muß ihr einbilden / daß ſie zu Schwach 
+ſey fromm zu leben. Doch muß ſie ihr 
+Schwachheit erkennen und ſich demuͤthigen; 
+e e auf GOT ſi 
+* en, 188 nm ff * 
+13. Im reden ſoll man nicht geſchwind und hi⸗ 
+tzig ſeyn / welches niemahlen geſchicht ohne 
+Anmuthung der Paß ion. 
+14. Niemahlen ſoll man von einer Sach im 
+hoͤchſten Grad reden / oder ſchreiben. 
+15. Thu alles / was du thuſt / wohl / und ha⸗ 
+be ein hitziges Verlangen alles 11 775 was 
+du kanſt: wann du aber nicht kanſt / wie du 
+willſt / jo bekuͤmmere dich nit. Sey willig 
+zu allem / und binde dich an kein Zeit / Orth / 
+oder Perſon. . 
+16. Diſes ſollen alle wohl mercken / daß / wann 
+ſie 2900 ein Tugend oder Vollkommenheit 
+haben / ſie ſich doch niemahlen ſicher zu ſeyn 
+Glauben; dann die Gefahr gehet der Sicher⸗ 
+heit auf dem Fuß nach, und von der Tugend 
+felbft hat man gar nicht weit zu der Gefahr 
+des Laſters. RI RT 
+17. So groſſer Sünder du biſt / verzweiffle 
+
+
+me dich nit. 
+
+
+doch nit / und ſo heilig du biſt / fo uͤberneh⸗ 
+bebe e 18. Uber, 
+
+
+* 
+
+
+1 22 
+
+
+f 
+18. — — Bars dann alles iſt 
+naew d der Men Men 
+KN und Blut / onen: 
+alles her: der gibt / und n, wie er 
+
+
+will. 
+19 oc e a 105 . in 
+= en 
+
+
+Et ran geiftliche Ber en ehe gefähe 
+25 erheben / und nt al alles GOtt 2 
+
+
+21. eee 1 — ee 
+den Hindernuß oder 
+mmenheit der Tugend zu gan 
+Pe 
+rum ni 
+mi fo kan fie einer gantzen vil 
+
+
+ſcha 
+Manche geiſtliche Verſammlung iſt nur al⸗ 
+der K nee 
+man kleine Sachen nit mehr geachtet hat. 
+Darumb ſoll ein jede wohl acht daß ein 
+jede Verrichtung / es ſeye in klei oder groſſen 
+un ma fen ih rs 
+I e Suͤnd geſchehen / 
+einde uͤber 
+
+
+man ſich 
+d Tranck beſchweret: die 
+8 e e Tue 
+
+
+21. si gefährlich an einem * 
+
+
+%%% 
+
+
+une wo man täglich kan volltommener wer 
+den / und thut es nicht. 
+
+Bi Im Wohlergehen muß man ſich uicht erhe⸗ 
+5 und in Widerwaͤrtigkeit nicht verza⸗ 
+
+
+27. Hen der dir nit helffen kan / ſolſt du ni er 
+klagen: dann du macheſt dich hierdurch! 
+allen deinen Nutzen zu ſchanden / und si 
+dein Schwachheit an den Tag. 
+
+
+485 Man ſoll nach der Beſchaulichkeit oder er⸗ 
+
+
+hoͤchung des Geiſts zu GOtt — ſtarck 
+trachten / weil man in aͤuſſerlichen Verrich⸗ 
+tungen dardurch verhindert wird. Darumb 
+
+
+ö b ein geringes Liebs⸗Werck dem Be⸗ 
+
+
+gemaͤß / als auf eine Verzuckung des Ge⸗ 
+zu halten. 
+
+15 "Bern kleinen Sachen nicht fleißig iſt / wird 
+niemahl hinter groſſe Sachen kommen. 
+30. Denen die von Sünden frey ſeynd / kan 
+
+nichts ſchaden / als die . und 
+! d he aßion. 
+
+
+| Lehr S 5 achen / worin 
+
+
+5 an N 
+u Nd rn. verbunden die Vollkommen; 
+heit der Tugend wuͤrcklich zu haben; aber 
+alle ſeynd verbunden darnach zu trachen. 5 
+2. In dem lnſtitut ſoll ein jede die Freyheit h 
+ben / aber nit zu allem; das iſt die Freyheit 
+den Regeln gemaͤß. Item ſoll ein jede gantz 
+frey und ungezwungen nach der Tugend trach⸗ 
+
+
+PR Und diſe iſt die beſte Freyheit. 
+3. In 
+
+
+% N 
+3. In einem jedwedern Inſtitut muß man nit 
+ech ondern aus Lieb handeln. Dann 
+die Jorcht iſt in allen Verrichtungen hart und 
+ſtreng: die dieb aber macht alles füß und leicht. 
+4. Unſer groͤſſeres Gut muͤſſen wir vor dem 
+
+klemern erwaͤhlen; und das Wohlſe 
+gantzen Gemein muß unſern eignen Wobie⸗ 
+
+
+vorg 
+5. = welche unter denen erwachſe⸗ 
+then vil gutes thun will / muß 
+ein — groſſe Tugend 
+6. Gedencke oͤffters / voraus in der Betrach⸗ 
+ae daß diſes villeicht die ri ſeye / 
+4 Aer wird auf dich ſelbſt zu ge⸗ 
+
+
+ie aͤhler zu verbeſſern / und dei⸗ 
+x nen geiftl icen Suter e Bi 
+
+
+du D 
+Aid dich ſelbſt zu befreien u. Ben und 
+
+
+3. Das Still beftehet 
+ie edens; — Auen — 
+u 2 — a 3 
+
+9. Zu einer groſſen Vollkommen getan 
+u ift ſchier der befte Weeg fich — 
+
+ingen wohl befleifen. 
+
+10. Und ein guter Weeg iſt die uach Sees 
+
+fe zu erlangen / ſich umb die Freyheit in aͤuſ⸗ 
+ichen 1 anch boch b 
+
+en b ni er e 
+10 8 aus erord auſche Gnaden verly⸗ 
+en; 
+
+
+An 
+4 
+a 
++ 
+| 
+
+
+FÜRS GE) EL ER 
+
+hen; ſondern wann du dieſelbe Gnaden haſt 
+wohl angewendet. Wiebe 
+
+12. Darumb iſt Höher zu ſchaͤtzen ein Perſon in 
+Verrichtung auch nur kleiner Werck dem 
+
+Beruff gemaͤß / als eine / die ſeltzame Gna⸗ 
+den haͤtte / oder die Werck des Beruffs vers 
+abſaumete. Dann dergleichen Gnaden und 
+under / machen den Menſchen GOtt nit 
+angenehm / ſondern die Werck der Lieb 
+
+13. Nicht / der vil Gutes Weiß / und erkennet; 
+ſondern der vil Gutes 15 und GOtt mit 
+
+dem Werck liebet / iſt lobwuͤrdig. 
+
+14. Umb zwey Ding koͤnnen wir GOtt frey 
+bitten: umb unſere Seeligkeit / und umb un⸗ 
+ſer Vollkommenheit in dem Stand / zu dem 
+wir beruffen ſeynd. g 
+
+15. Ein recht himmliſches Ding ift es auf Er⸗ 
+den / ein geiſtreiche Perſon wohl gegruͤndet 
+von einer Sach Hiper pri i 
+16. Wer ihm ſelbſt nichts nutz iſt / der kan für 
+andere unmöglich gut ſeyhn. 
+
+17. Gut iſt es / da man allein iſt / und ſich in 
+kleinen Tugend⸗Wercken uͤbet. Dann es iſt 
+kein Winckel im Hauß / wo man nicht Gutes 
+thun kan / wann man nur will. 
+
+18. Drey Ding gefallen mir an einer Geiſt⸗be⸗ 
+flißnen Perſon: ein gute Natur / oder Hu- 
+mor, ein guter Verſtand / und ein groſſe 
+Neigung zur Tugend. Ein guter Humor 
+| = iſt zu unſern Tofticut vor allen vonnoͤ⸗ 
+
+. 
+
+
+Wars, 
+
+
+N 
+19. Ein jede ſoll gedaͤncken / daß fie in einer 
+immerwaͤhrenden Prob ſey / indem fie bald 
+in diſem / bald in jenem Ambt kan gebraucht 
+werden / welches keiner verdruͤßlich fallen 
+
+
+20. Diſes iſt die rechte Staͤrcke und T 
+daß man das jenige / daß man gut er⸗ 
+kennet / in allen Umbſtaͤnden ins ſe⸗ 
+tze / und ſich durch kein Widerwaͤrtig keit dar⸗ 
+von abwendig machen laſſe. ü 
+21. Wann man in der Tugend erſt anfanget / 
+ſoll man zum oͤfftern feine Sünden bereuen: 
+Im fortgehen ſoll man ſich üben in der Erge⸗ 
+benheit in den Willen GOttes: und wann 
+man ſchon weit kommen iſt / ſoll man ſich in 
+der Lieb Gottes üben, 
+22. O wie ſchoͤn waͤte es / wañ wir u dem Stand 
+unſerer erſten Unſchuld gelangen kunten! in 
+demſelben waͤren wir mit einem Ding / das 
+it mit G Ott allein zu friden; da wir jetzt 
+bald diſes / bald jenes perlangen / und dar⸗ 
+neben nie zufriden ſeyn. 27 
+23. Wer ſich ſelbſt auf ein heilige Weiß / und 
+ohne Gefahr lieben will / der muß ſich ſelbſt 
+verachten und haſſen. 4 * 
+24. Die Gnaden und Gaaben Gottes ſeynd 
+alle hochzuſchaͤtzen; zuweilen auch zu fürchten; 
+dann es ſeynd nit alle fuͤr alle. 1 
+25. Die jenige Perſon iſt zu naͤchſt an der Fi» 
+gend / welche verlaßt / was ſie liebt / und er⸗ 
+woͤhlet / was ihr nutz iſt. l 
+
+
+ch 0 2% ( 
+
+26. Umb Gottes willen laſſet uns doch frey / 
+geſcheid / und beſcheiden ſeyn. 
+
+27. Die Haͤfftigkeit unſerer Anmut hungen koͤn⸗ 
+nen wir am leichteſten uͤberwinden / wann wir 
+uns befleifen gan ſitſam und ruhig zu verhal⸗ 
+ten Dann alſo kan der Teuffel mit feinen Ver⸗ 
+ſuchungen wenig an uns gewinnen / ſondern 
+muß weichen. 
+
+28. In euren Verrichtungen ſeyd lebhafft / be⸗ 
+ſcheyden / und leuth ſeelig. Do ſcbhaff 
+
+29. Daß jenige / worzu ih GOtt beruffen hat / 
+ſchaͤtze allzeit ſehr hoch / und habe einen beſtaͤn⸗ 
+digen Eyffer darinn. 
+
+30. Mit Stillſchweigen kan man offt etwas ge⸗ 
+
+winnen / 1 bey den Ohren 
+ohne Antwort laßt vorbey gehen. 
+
+31. Wer ihme fuͤrnimbt nicht nachlaͤßig zu ſeyn / 
+der muß ihm auch fuͤrnehmen nit aͤngſtig zu 
+
+
+eyn. f 
+32. Die am meiſten wiſſen / thun offt zum aller 
+
+
+wenigſten. 
+33. Wer bey andern Gutes thun will / muß 
+in und bey ihm ſelbſt gut ſeyn. Dann fo 
+gut ein jeder in ſich ſelbſt iſt / fo vil wird er bey 
+andern gutes fchaffen. ü N 
+34 Drey Weeg ſeynd zur Vollkommenheit / 
+agt ein heiliger Mann: Die Flucht / das 
+St ſchweigen / und die Ruhe. 0 
+35. Was recht iſt 7 wir andern / und uns 
+ſelbſt anzuthun ſchu I Er 
+. 36, Ein 
+
+
+—— 
+
+
+dig. 
+F 2 
+
+
+u) 24 (FOR 
+
+36. Ein jedes 2 man alſo verrichten / 
+als ob es das letzte 
+
+37. Wann wir ausgehen / wir GOtt 
+bitten damit wir uns in allen au 
+baulich verhalten koͤnnen / ſonſt waͤre es beſ⸗ 
+ſer daheim zu bleiben. 
+
+38. Zu der Tugend kan man durch kleine / und 
+groſſe kommen. 
+
+39. e e Uns die truͤckne des 
+Geiſts iſt / ſich wi begeben / GOtt 
+loben / und umb noch mehr bitten. 
+
+
+42. un du hart leydeſt an Leib und Seel / 
+o demuͤthige dich / und bekenne / daß du tau⸗ 
+end mahl mehr zu leyden verdienet 
+
+weytens ſey willig allen Troſt / fo du vorh 
+gehabt / zu entbaͤhren. Drittens * 
+mit Freuden aus Liebe GOttes. Viertens 
+opffere es auf mit denen Verdienſten des Ley⸗ 
+
+43. Befſeiſſe dich oͤffters ſelbſt zu beſichtigen / 
+
+und deinen ae Stand zu erkennen / 
+wie du ſeyeſt / und wie du ſeyn ſolleſt ? an 
+8 un 
+
+
+F Be PREIS 
+
+und wo deine Verſuchungen herkommen? 
+wie du denſelben begegnen / und uͤbertragen 
+folleft. 
+
+Diſe heylſame Spruͤch und De r⸗Stuck haben 
+vile aus e genden Inſtitut 5 A Ba. 
+Vollkommenheit und Tugend gebracht / und können von 
+
+einem jedwedern Tugend⸗liebenden Menſchen leicht ge⸗ 
+uͤbet / und in das Werck gerichtet werden. 
+
+
+Das dreyzehende Capitel. 
+
+
+Von dem Inſtitut Mariæ 
+
+
+Ward und was diſes fuͤr hoͤchſte 
+Deä.ͤberin gehabt habe? 
+As lobwuͤrdige heilige Infticur deren Eng⸗ 
+| liſchen Fraͤulen und Jungfrauen von der 
+bheiligmaͤßigen Engellaͤnderin Frau Ma- 
+ria von Ward An. 1609. in Niderland zu 8. O- 
+mer ac. She 7 beftehet aus dreyerley Perſo⸗ 
+nen. Die erſten ſeynd von guten Adel / und 
+werden Fraͤulen genennet / welche die hoͤhern 
+Aembter des Inſtituts vertretten. Die andern 
+gm von burgerlichen guten Eltern / die man 
+ngfrauen nennet / welche auch die Jugend un⸗ 
+terweiſen / und mittelmäßige Hauß⸗Aembter 
+verrichten. Die dritten ond die Schwe⸗ 
+ſtern / welche fich in dem gemeinen Hauß Dienſt 
+uͤben / und mit diſen ihren Stand zu friden ſeyn 
+muͤſſen. Doch haben alle drey Gattung der 
+nen nur ein Regel / ein gleiche eebens⸗Art / 
+53 2. ern 
+
+
+* 
+
+
+Weg 
+
+
+tinerley Gelübd / ein gleiche Koſt / einerley 8 
+
+
+Heyls⸗Mittel ohne Unterſcheid. 
+Das Zihl und End des Inflituts * nicht 
+allein zur eee end zu gelan⸗ 
+
+
+An, 2 — ſeiner eignen wuͤr⸗ 
+cken; ſondern — a | die a 
+weiblichen Geſchlechts die Seelen und Seel 
+keit des Naͤchſten zu gewinnen. Dahero thu 
+man ſo wohl aderliche / burgerliche / —.— 
+verlaßne Maͤgdlein in ihren Schulen in denen 
+nothwendigen Glaubens ⸗Puncten / in der An⸗ 
+dacht / — . im S —— und Le⸗ 
+en gar eyffrig unterweiſen; au mb 
+Late Kuͤnſten / als Sprachen / kuͤnſtliches N 
+hen / Sticken / und Blumen⸗Arbeit umbſonſt / 
+ohne einiger Bezahlung zeigen und lehren. 
+
+
+Es iſt zwar diſes Inſtitut Mariæ kein Or⸗ 
+den / — die Inſtituts - Genoſſne Ordens⸗ 
+Leuth zu nennen: an weil fie ſammentlich nach 
+einer von dem Roͤmiſchen Stuhl approbirten 
+= 1 N 42 725 Koh Zl 
+
+e als die eit / Armuth / und 
+Gehorſamb / in die Haͤnd ihrer vorgeſetzten 
+Oberin ablegen; weil ſie und alle i —— 
+Haͤuſer dem Ordinario oder Biſchoffen des ſel⸗ 
+bigen Orths unterwor . ſeyn: ſeynd ſie 
+als gemeine Verſammlungen / oder w 
+7 — onen 2 8 
+
+ehren / wie ſie faſt in Biſtumen vor 
+elch gehe Paſenen 1 erklärt . g 
+nd Gi 
+
+
+BD d Jung 
+dec Jett 
+
+
+BE Fa 
+
+
+| nommen worden / welche der geiftlichen Güter 
+und Stifftungen ſaͤhig ſeynd. 5) 
+
+
+Und damit in diſem Iuſtitut alle Verrich⸗ 
+
+
+tungen ſo wohl des beſchaulichen Lebens / das 
+iſt / des innerlichen als aͤuſſerlichen Gebetts ; 
+als des wuͤrckenden Lebens / das iſt / der aͤuſſer⸗ 
+lichen Hauß / und Schul⸗Ubungen / moͤgen in 
+uter Ordnung ihren Fortgang haben: So 
+Ei ein jedes Intticar-Hauß ihre Hauß⸗ Oberin / 
+Hauß⸗Maiſterin / eine Vorgeſetzte der Schu⸗ 
+len / eine Vorgeſetzte der Koſt⸗Kinder. Aber uͤ⸗ 
+ber alle diſe iſt eine hoͤchſte Vorſteherin / welche 
+das gantze lnſtitut Mariæ regieret / und die hoͤ⸗ 
+hern Aembter vertheilet. Deren ſeynd ſchon ge⸗ 
+weſen acht / wie folget: 2 
+
+
+Nachdeme die gottſeelige Frau Stiffterin 
+Maria Ward ihr Inſtitutum durch 35. Jahr 
+verwaltet / hat ſie acht Tag vor ihren Tod / vor 
+die hoͤchſte Oberin benennet die Frau Barbara 
+Babthorpe, von der Geburt eine Engellaͤnderin 
+. Stammen / welche hernach von 
+der allgemeinen Wahl der andern Engliſchen 
+Fraͤulen ift beftättiget worden. Iſt dem loltitu⸗ 
+to 9. Jahr loͤblich vorgeſtanden / hat zu Rom 
+gewohnet / iſt auch alldort geſtorben An. 1654. 
+
+den 23. April. ihres Alters 62. Jahr / und iſt 
+nder Kirchen des Engliſchen Collegij begraben 
+worden. Diſer iſt nachgefolget Frau Maria 
+ee" A wech Ss ue rare 11 
+ſproſſen. wohl vorge n 13. Jahr / 
+RE 9 4 7 e 
+
+
+u 
+
+
+Dr Rt. 2 
+
+
+A 
+
+
+JA 
+
+
+s * 
+und geſtorben zu Augſpurg An. 1687. den 3. 
+September, ihres Alters 63. Jahr / ligt be 
+ben in St Joannes Kirchen. Diſe a- 
+ria hat in einem verſchloßnen vor ihre 
+Nachfolgerin verordnet die Frau Catharina 
+Dauton von hohen Schotlaͤndiſchen Geſchlecht / 
+fo hernach durch die offentliche Wahl iſt beſtaͤti⸗ 
+et worden. demuͤthig vorgeſtanden 30. 
+Jahe⸗ wohnete ftets zu Rom / allwo ſie auch 
+An. 1697. den 10. Februarij geſtorben / ihres 
+Alters 75. Jahr. diſe hat vor ihren Tod vor 
+ihre Nachfolgerin benennet die Fraublelena Ca- 
+tesbij von uralten Edlen Engliſchen / 
+welche nach 6. Monath / Alters wegen relig- 
+nirt 
+Diſer iſt durch allgemeine Wahl An. 1698. 
+den 3. September. gefolget die Frau Maria Bar- 
+bara Babthorpe aus Graͤflichen Geſchlecht / der 
+vorigen gleiches Namens / ihres Herrn Bru⸗ 
+dern Tochter / welche 13. Jahr 6. Monath weiß⸗ 
+lich vorgeſtanden / hat den Sitz der allgem 
+O wre 1 I A Be N 1 
+traniferirt / allwo fie nach 7. 1 
+— An. 1711. den 10. Martij ch 
+res Alters 64. Jahr. ar 
+Diſe hat vor ihrem Tod das BE — uͤ⸗ 
+bergeben der Frau Maria Anna von 1 
+von uhralten edlen ſchwaͤbiſchen Geſchlecht / Be 
+Dem 9. Monath die Stell der oberſten Re- 
+gentin —— vertreten / biß durch die 
+meine Wahl An. 1711. den 4. Decembe 
+
+
+cn une 
+
+
+III Uli n 
+
+
+„ 
+
+
+Frau Maria Agnes Bapthorpe, der vorigen dir 
+
+
+ Shusfücfien iſt (be 1 
+ZUR . F 5 
+
+
+ſes Namens leibliche Schweſter als hoͤchſte 
+Oberin iſt erklaͤret worden. Iſt tugendſam vor⸗ 
+geſtanden 9. Jahr / und iſt geſtorben zu Muͤn⸗ 
+chen An. 1720. den 20. Eeb. im 66. Jahr ihres 
+Alters. Diſe hat vor ihre Nachfolgerin beneñt die 
+Frau Maria Magdalena Thereſia Schnegg / 
+welche durch einſtimmige Wahl Anno 1720, 
+den 28. Martij in ihrem hoͤchſten Ambt iſt con · 
+firmirt worden. A 
+
+
+Das vierzehende Capitel. 
+
+
+Was für Bischoff und Für⸗ 
+
+
+ſten ſich des Inſtituts haben ange⸗ 
+
+nommen? und wie die Regel von 
+dem Pabſt Clemente Xl. ſeynd 
+
+cConfirmirt worden. 
+
+B ſchon unter Pabſt Urbano dem VIII. 
+
+
+9 I aus Angebung viler Mißgoͤnner diſes 
+O daoͤbliche Ioſtitut Mariæ ſehr gepreßt / 
+
+
+zerſtreuet / und getruckt iſt worden / doch nicht 
+untertruckt. Maſſen von Urbano ſelbſten und 
+ſeinen zwey Vorfahrern muͤndlich 9 5 / 
+und der gantzen Chriſtl. Catholiſchen Kirchen 
+vor ein Haubt nutzliches Werck iſt erkannt und 
+von denen nachfolgenden Stadt⸗Haltern CHri⸗ 
+
+
+| a worden. Hernach auch 
+
+
+lichen Biſchoffen / Fürſten 150 
+
+
+tecom - 
+
+
+250 
+recommendirt worden. Aus danch 
+und Recommendations Schreiben man leicht⸗ 
+05 abnemmen kan / wie ſich etliche ſehr eyffrig 
+
+des Inftirurs Mariæ angenommen haben. 
+Anno. 1617. ware der allererſte der hoch⸗ 
+wu. ele cg uS. Omer Jacobus 1 2 
+welcher nie An dtsch deren Engliſchen Fraͤu⸗ 
+len Verſammlung zu Rom u 
+und hinwiderumb von ea en 
+ein gut befundenes nutzliches Inſtitutum 
+ein offentliches Decrer unter feinen Schutz bat 
+angenommen. 
+’ 1250 0 5 iR 4 817 agg 
+dial und Fuͤrſt telius Fridrich von 
+lern hat die Engliſche Seen iu Rom und al⸗ 
+lenthalben recommendirt, 
+Anno, 1624. hat der 8 
+und Blſchoff zu Luͤtich Ferdinand ſolche —2 
+einem Schutz genommen. Eben in diſem Jahr 
+der 9715 Nuntius Petrus Franc iſcus 
+l u neu Cxfarea die Engliſche 
+alle Weh in Teutſchland recomme 
+Anno, 1826. hat der Cardinal Gabriel di 
+. jo . gi RN 1 — im Dann 
+Ihro eiligkeit der frommen Frau Ma- 
+4 dia und ihren Untergebnen ein 
+bse Zeugnuß ihres Verhaltens gehe⸗ 
+
+
+A gg. hat der und Bi 
+ae pur 5 Aer dla iel 
+ichen Hauß nde — 
+
+IF 0 N 
+
+
+. REIT ER 
+
+
+einen offentlichen Gnaden⸗Brieff ſie unter ſeinen 
+Schutz genom̃en / und für etliche eine kleine Fun- 
+
+
+dation gemacht. 5 ar 
+C'ben in diſem Jahr hat Albertus Sigis- 
+mundus Hertzog in Bayrn und Biſchoff zu 
+Freyſing und Preßlau die zu Muͤnchen wohnen⸗ 
+de Engliſche Fraͤulen unter feine Bifchöffliche 
+Protection aufgenommen / und der geiſtlichen 
+Stifft⸗Guͤter fähig gemacht. A 
+
+Auf diſe Weiß hat die zu Burghauſen An⸗ 
+kommende der Fuͤrſt und Ertz⸗Biſchoff zu Saltz⸗ 
+burg Maximilianus Gandoſphus in 1 em Jahr 
+1680. geiſtliche Fundationes anzunemmen / 
+pin feinem Schutz mit einem Decret bekraͤff⸗ 
+
+ge 
+
+
+Anno, 1689. hat der Biſchoff Maduren- 
+ſis, welcher daz umahl zu Londen als Paͤbſtlicher 
+Miſſionarius ſich aufgehalten / die zu Jorck 
+und Londen verſammelte Englifche Fraͤulen bey 
+dem Pabſt Alexandro dem VIII. auf das beſte 
+
+
+recommendirt / und umb die Confirmation 
+
+
+des Inſtituts angehalten. N 
+Anno. 1693. hat der Durchleuchtigſte 
+Wache zu 
+
+
+Hertzog von Paltz⸗Neuburg und 
+
+
+Augſpurg Alexander durch ein kraͤfftiges 
+Schreiben bey dem Pabſt Innocentio den Nl. 
+
+
+angehalten umb die Bekraͤfſtigung des Engli⸗ 
+
+
+chen Inftiturs, Eben au 55 at gethan 
+N zu Coͤlln und Biſchoff zu Frey⸗ 
+fing Joſeph Cl 
+
+
+emen bey dem Roͤmiſch. Stuhl / 
+und 
+
+
+we 
+und einen andern Brieff dem Cardinal Marefco- 
+ti zugeſchriben diſes hren zubefoͤrdern. 
+Anno. 1701. hat der in Bayrn 
+e „wie auch Vetter 
+Maximilianus Philippus Hertzog in Bayrn / 
+und Maria verwittibte Königin von Engelland / 
+Weyland Königs Jacobi des andern 
+Ihro Heiligkeit Pabſt Clementi dem XL. eigens 
+— geſchriben umb die Approbation des 
+r nutzlichen Engliſchen Ioftituts Marie, 
+Anno. 1703, haben alle jetzt gemeldte wis 
+derumb auf Rom geſchriben / wie auch der Bi⸗ 
+E Freyſing Joannes Franciſcus, und 
+iſchoff von Augſpurg Alexander Sigis- 
+mundus, und eyffrig gebetten umb die 
+tigung der Regeln die Inftituts. 
+auf bat der Pabſt Clemens der XI, 
+die Regeln deren Engliſchen Fraͤulen eben in di⸗ 
+en 8 1703. den 18. Junij. zu bey S. 
+ara Major durch eine offentliche Bulla oder 
+Beſlaͤttigungs⸗Brieff approbirt; mit diſen 
+Worten: Nachdeme die Sach mit denen 
+Eardinaͤlen der Congregation des Con- 
+cilij Tridentini wohl überlegt und der 
+Cardinal Coloredo, deme diſe Sach abs 
+ſonderlich zu durchſuchen uͤbergeben wor⸗ 
+0 Fa 22 und en Gut⸗ 
+achten darfuͤr gegeben. Mithin dann 
+beſtaͤttige er / Befräfftige / 1 
+
+
+0 93 ( 
+
+und confirmire diſe Regeln mit der 
+Macht und Gewalt des Apoſtoliſchen 
+Stuhls / Alſo! daß ſelbe ſollen beſtaͤtti⸗ 
+
+et ſeyn und verbleiben / und ein unver⸗ 
+aͤnderliche Krafft der Apoſtoliſchen Be⸗ 
+veſtigung ſamt allen / und denen voͤlli⸗ 
+gen Wuͤrckungen des Rechts haben / 
+und haben ſollen. Es wird auch in diſer 
+Bull Bu daß das Inſtitut Mariz unter die 
+
+
+Zahl der gottfeelig- und frommen Oerthern und 
+
+
+Staͤnd gerechnet werde. Solches wird 
+auch allen geiſtlichen Richtern / Cardi⸗ 
+
+
+naͤlen / Biſchoffen / und Paͤbſtlichen 
+
+
+Nunkijs gebotten / daß fie anderſt nicht 
+
+
+urtheilen / handlen / oder auslegen ſol⸗ 
+
+
+| 
+| 
+| 
+| 
+| 
+
+
+len / als da enthalten iſt. Uber diſes 
+
+
+werden alle ihre Hauß⸗Capellen Oratoria, und 
+
+
+Kirchen von dem Roͤmiſchen Stuhl mit allerley 
+Ablaß begnadet / und uͤberall ihre Wohnungen 
+geiſtliche Haͤuſer genennet. Wie zu leſen iſt 
+
+
+in denen Ablaßs Brieffen zu München Anno. 
+
+
+1714, An. 1719. 170%, zu Augſpurg Anno, 
+1723. zu Burghauſen / Bamberg ꝛce. f 
+Aus diſer Beſtaͤttigung hat das loͤbliche 
+Iuſtitut Mariæ nicht allein einen groſſen Troſt / 
+ſondern vil Fruͤcht und Nutzen erhalten / ine 
+deme vil Biſchoͤff und Fuͤrſten daſſelbe in ih⸗ 
+
+
+re Staͤdt verlanget / und ſich das lnſtitut durch 
+
+
+die Gnad GOttes mercklich vermehrt / ja 2 
+
+
+i 
+
+
+eit in zehen Haͤuſer hat ausgebreitet. Wir 
+rende 2 — en. 
+
+
+Das fuͤnffzehende Capitel. 
+
+
+Von denen Inſtituts-Hau⸗ 
+ſern in Teutſchland. 
+
+
+iſt da 
+S e e ss ve Bene 
+
+
+rin anjetzo ihren beſtaͤndigen hat. 
+ih Anno. 1627. von Ihro Chur. Du 
+eucht Maximiliano 1. funditt len Werse 
+wo die Engliſche Fraͤulen in groͤſten Verfol⸗ 
+gen / und im Schwaͤden⸗Krieg I) noch er⸗ 
+Iten / und zur 5855 die Schul⸗Kinder 
+unterwiſen haben. Vorhin ware diſes Hauß 
+denen Frey⸗Herrn Paradeyſer zugehoͤrig / her⸗ 
+2 mans unter der Oriſt⸗Vo ein Ma- 
+ria Barbara Babthorpe eingeriſſen / durch den 
+Churfuͤrſtlichen Bau⸗Meiſter Zigali von 
+auf gar 7 erbauet. Da iſt einefi 
+Hauß⸗Capellen der unbefleckten fängı 
+Mariz „ darinn aber drey heilige Leiber de 
+Mart 4 1 r meat En li- 
+mi, ſchoͤn und koſtbahr gefaßt zur Verehru 
+ſeynd ausgeiekt Es ift auch ein groſſer Sach 
+allda / wo vil heilige Meſſen geleſen werden / 
+und eine Verſammlung des andaͤchtigen weib⸗ 
+lichen Geſchlechts unter dem allerheiligſten Na⸗ 
+men JEſus / ihre Andacht verrichtet, Son 
+
+
+n 
+diſem Hauß hat die heiligmaͤßige Stifterin Ma- 
+ria geweiſaget / daß von ihren Fraͤulen zu Muͤn⸗ 
+chen / auch in gefaͤhrlichen Kriegs⸗Zeiten keine 
+wird vertriben werden / weder in der Peſt⸗Zeit 
+ſterben An, 163 5. wie es auch geſchehen. 
+
+| Von München aus iſt Maria Points 
+die dritte höchfte Vorſfeherin An. 1662. mit 
+fuͤnff Fraͤulen auf Augſpurg gereiſet / und hat 
+den Weldiſchen Hof bey S. Barbara Capellen 
+Zinsbar eingenommen / und gleich die Unter⸗ 
+weiſung des weiblichen Geſchlechts angefangen / 
+auch von ihren eignen Mitteln gelebet / biß An. 
+1666. Ihro Fuͤrſtl. Gnaden der Bifchoff zu 
+Augſpurg Joannes Chryſtophorus aus dem al 
+
+| n Geſchlecht von Freyberg ſie 
+unter ſeinen Schutz genommen / der geiſtlichen 
+Stifftungen fähig / auch ſelbſt eine kleine Funda- 
+tion gemacht / und etliche wochentliche Meſſen 
+in ihrer Capell geſtifftet. Genieſſen auch der 
+Freyheiten des alldaßigen Burgerrechts. Nach⸗ 
+gehends haben fie vor dem Frauen⸗Thor das 
+Graf Dietrichſteiniſche Hauß mit andern zu⸗ 
+ſammen gekaufft / und ein zierliche Kirchen ges 
+baut unter dem Ditl des Hertz JEſu / alwo 
+taͤglich Nachmittag vor dem ausgeſetzten hoͤch⸗ 
+ſten Gut der Roſenkrantz offentlich gebettet wird. 
+Da iſt auch eine Bruderſchafft unter din heilig⸗ 
+5 Namen Mariz bloß vor das andaͤchtige 
+eiber⸗Volck aufgerichtet. Unter denen Hei⸗ 
+ligt humen iſt ein anſehnlicher Partickel von hei⸗ 
+igen Creutz zierlich eingefaßt alle Sr 5 
+rn ereh⸗ 
+
+
+[4 
+
+
+s 
+Verehrung ausgeſetzt / und in einem Neben 
+Altar der gantzedeib der heiligen Jungfrauen und 
+Martyrin Placida zu fehen. 
+
+Das dritte Inttitur- Hauß zu Vurghauſen 
+hat An. 1683. die Frau Helena Catesbij mit 
+der Fraͤule Philippina Baunfelderin 2 
+gung 1300. Gulden umb das Baun 
+Hauß / aufgerichtet / und hat gleich n 
+ſechs Per ſonen von Muͤnchen / nach dem Inſti 
+— zu * e ene 
+
+2 Schutz ⸗Engel / eine eee 
+den H. Leib Vincentij e. De 
+
+Das vierte loſtitut 
+iſt von der Durchleuchtigſten Ae 
+gain Mauritia Febronia segerenden Seat zu 
+
+rckheim / Wailand Maximiliani N 
+Harze ertzogen aus Bayrn Ehgemahl Anno. 
+Heben N worden / ne Denen vonder 
+en Nation zum Guten / und 
+fie für die erſte geiſtliche Oberin / — — 
+ochaderliche Engelaͤnderin Maria Elilabeth 
+ae erwaͤhlet / welche auch I 
+ahr ihres Alters An. 1724. 
+She irchlein iſt gewidmet dem ESu 
+mit einer dergleichen Congregation, alln 
+
+der Leib des heiligen Feliciſſumi M 
+
+51 aßter verehret wird. 
+
+unffte loſtitut. Hauß iſt zu S. P 
+in one vonder Seh u 25 yin 
+von aum als geiſtlichen Stiffterin ange⸗ 
+legt und aufgerichtet An. 1706. zuvor = 
+
+
+90 % 
+Ihro Eminenz. Cardinal Lamberg Biſchoffen 
+85 Paſſau durch einen fuͤrtrefflichen Gnaden 
+rieff / auf ein beſondere Weiß in dem Schutz 
+genommen worden. ö 
+
+Das ſechſte Inſtitut . Hauß iſt An. 1717. in 
+der Hochfuͤrſtl. Reſidentz⸗ Stadt Bamberg aufs 
+gerichtet worden von der geiſtlichen Stiffterin / 
+und erſten Oberin Frau Maria Anna von Rhe⸗ 
+ling / welche mit etlichen Inftituts - Genoſſen 
+von Augſpurg kommen / und ein ſauberes 
+Gotts⸗Hauß der ſiben Zufluchten nebſt einer 
+ſchoͤnen Wohnung hat aufgebaut. 
+
+Das ſibende Ioftituts- Hauß in dem bes 
+ruͤhmten Gnaden⸗Orth zu Maria Alten Oeting / 
+iſt An. 1721. von der Frau Maria Eliſabeth 
+
+iggenbach als geiſtl. Stiffterin / und erſten 
+Oberin nicht ohne ſonderbahre Schickung Got⸗ 
+tes angelegt worden / mit einer Capellen zu eh⸗ 
+ren des heiligen Joſeph. 
+
+Das achte Inftituts- Hauß zu Meran in 
+Tyrol iſt eben in diſem Jahr 1721. aufgerichtet 
+und von dem Biſchoff zu Cur Sun ertheiltes 
+
+tent / in Form geiſtlicher Stifftungen in den 
+chutz genommen worden. Die erſte Oberin 
+
+
+ware Frau Magdalena Fleting. In ihrer 
+1 
+
+
+Capellen des heiligen Francifci Seraphici wird 
+das Gnaden ⸗ Bild Mariz , die liebreiche 
+Mutter genannt / verehret. Villeicht wird 
+bald aus ſonderbahrer Schickung Gottes all⸗ 
+dorten eine ſchoͤne geftiffte Kirchen zu ehren des 
+
+
+heiligen Martyrers Joannis Nepomuceni von 
+
+
+Wohltaͤtern e ee 
+
+
+we 
+2 2 
+
+
+ur 
+1 
+
+
+l A 
+Das neunte Inftituts-Hauß zu Crembs in 
+Oeſterreich iſt Anno. 1727. von der geiftlichen 
+Stifterin und erſten Oberin Frau Maria Bar- 
+bara Freyin von Lampfritzheim aufgerichtet 
+worden / welche mit etlichen Fraͤulen von 8. 
+Pölten aus daher gekommen / und unter dem 
+Schutz des Paſſaueriſchen Biſchoff ſtehet. 
+Das zehende Infhruts- Hauß iſt An. 1732. 
+in der Fuͤrſtlichen Reſidentz⸗Stadt Fulda in 
+Heſſen / von Ihro Fuͤrſt. Gnaden dem alldaßi⸗ 
+en Abbten kundirt worden. Die erſte O⸗ 
+erin iſt mit etlichen Fraͤulen von München / 
+Frau Anton'a Floderin dahin geſchickt worden. 
+Das eilffte nſtitats- Hauß zu Jorck in 
+Engelland / welches dem Alter 1 folte billich 
+allen andern in Teutſchland vorgezogen 
+werden. Weil es von denen Irrglaubigen 
+offt vertriben / und dannoch ſeine Geiſtliche 
+und Schul s Ubungen mitten unter denen 
+Verfolgungen nicht unterlaſſen hat. Gott 
+gebe; daß ſo wohl in Engelland / als durch 
+das ganze Roͤmiſche Reich diſes loͤbliche und 
+der Catholiſchen Kirchen ſehr nutzliche Infkirus 
+erweitert werde. K 
+Das ſechdehende und letzte Capitel. 
+Von dem Adel und beſondern Tugen⸗ 
+den deren erſten Sagen Seäuen di 
+ich von lauter En: 
+
+
+Inftituts , und zwar 75 
+
+
+gellaͤnderin. ee 
+Arbara Babthorpe die andere hoͤchſte O⸗ 
+I een eine gebohrne Gräfin / — — 
+4 Bruder wegen Catholiſchen 
+
+
+II SE 
+Engelland verlaſſen / und in Spaniſche Dien⸗ 
+ſte getretten / ware ſehr beredſam / und ei⸗ 
+ner ſo tieffen Demuth; daß ſie ihr hoͤch 
+Ambt reſignirt / und unter dem Gehor 
+1 inſtaͤndigſt gebetten hat. Ihre 
+leibliche Schweſter De Eliſabetha ware 
+in dem luſtitut gleicher Demuth / und eines 
+ſolchen Stillſchweigens / daß ſie nichts / als 
+nur das hoͤchſt nothwendige redete / ſtarb 
+auch zu Rom in 63. Jahr ihres Alters. Ma- 
+Zia Anna Barbara der vorigen ihres Bruders 
+Tochter ware die fünffte hoͤchſte Oberin; in ih⸗ 
+ren 20. Jaͤhrigen Schmertzen ſehr gedultig / 
+und in vilen Leibs⸗Gefahren / wunderbarlich 
+beym Leben erhalten. Maria Agnes der jetzt⸗ 
+gemeldten leibliche Schweſter und 7. hoͤchſte 
+Oberin / gleicher Gedult in Betruͤbnuß und 
+Kranckheiten / von groſſer Strengheit des 
+Lebens / alſo; daß ſie zu ehren unſer lieben 
+Frauen offt 9. Cilicia hat getragen. Seynd 
+bepyde geſtorben zu München. 8 
+‚Francifea Bedingfield eine gebohrne Graͤfn / 
+und Erhalterin des Inftiturs in Engelland / 
+weßtwegen ſie / und wegen ihres groſſen Eyf⸗ 
+fers / dreymahl zu Londen in ſtinckende Ker⸗ 
+ker ue en worden. Fraͤule Dorothea 
+ihres Bruders Tochter hat wegen des fleißis 
+gen Kinder⸗Lehrens auch eine harte Gefaͤng⸗ 
+nuß zu Londen und darinn Hunger / Durſt 
+und Kranckheit ausgeſtanden. Frau Wini- 
+frida gleiches Namens und Etammeng / aͤl⸗ 
+tere leibliche Schweſter der Franciſca, ware 
+2 G 2 Obe⸗ si 
+
+
+r 
+2 
+
+
+* 
+
+
+1 
+| 
+
+
+DACHTE 
+
+Oberin in denen haͤrteſten Zeiten 
+allwo ſie aus gaser Be Lieb —— 2 
+gen bem gecreutzigten JEſu 
+
+Maria Bortiogton von Kennen 
+men / von geoffer Vollko und vi⸗ 
+ler Sprachen fündig / u Jahr 
+Oberin in Engelland / allwo ſie auch ruhet. 
+
+
+anna Brau delichen Engliſt 
+Joe 7 8 Elbe 
+
+
+Sti / Beru eyffrig 
+und ee A zu Gange e denen 
+Carmelitern. 
+
+
+Francifca Brooxby von hohen Gebluͤt 
+3 am * Do dae 
+hat umb Chriſti will verlaſſen / war 
+in vilen Haͤuſern dur Pr 33 eine ben 
+und hat wegen ihres Seelen⸗Cy ffers in ihr en 
+Vatterland vil gelitten; ligt zu 
+
+Helena Catesby mit 19. A teſten und 3. Koͤ⸗ 
+niglichen Haͤuſern in Engelland befreund / 
+ware ein Model des Gehorſams / und ein 
+Muſter der Vollkommenheit / ein 
+hoͤchſte Oberin / und Stiffterin des 
+zu Burghauſen; ligt auch allda b 
+
+Maria Cliſton er ule von Aderlichen Lon⸗ 
+diniſchen Geſchlecht / ſehr abgetoͤdtet / und 
+embſig in Schulhalten / ſtirbt in Engelland. 
+
+Barbara Canſtable eine 832 Graͤfin / 72 
+re ein pr maps zeug die Menfcher 
+im dear nu been, See A Se 
+
+egreu re ältere 
+ſter aber Fr le Franciſca von Gehorſam und 
+
+
+— — — nn 
+
+
+RR) 10 ( 
+Haltung der Regeln ſehr beruͤhmt. Seynd 
+geſtorben in Engelland. 
+
+Cæcilia Cornvalis eine Mylordin, der Grafen 
+Arundel naͤchſte Befreundin; von aller Tu⸗ 
+gend / Abtoͤdtung / und Lebensſtrengheit groß; 
+iſt als eine Oberin in Engelland geſtorben. 
+
+Catharina Dauſon von hohen Schotlaͤndiſchen 
+Geſchlecht / ware die ate hoͤchſte Oberin / von 
+groſſer Demuth / und ſehr barmhertzig gegen 
+die Arme und Krancke / iſt zu Rom geſtorben. 
+
+Catharina Hamilton eine gebohrne Graͤfin und 
+anderte Oberin gu &ugfpurg von groſſer Tu⸗ 
+26 in eine Verachterin ihrer ſelbſt. Ligt 
+
+aſſelbſten. 
+
+Cecilia Morgan von ſehr edlen Catholiſchen 
+Geſchlecht in Engelland entſproſen / ware ſehr 
+demuͤthig und fleißig in Schulhalten. Ligt 
+
+en 
+
+
+zu Muͤnchen. 
+
+
+Carolina Mort ein gar edle Engelländeein / 
+
+
+von groſſer Abtoͤdung und Demuth / ſtirbt 
+zu Augſpurg. 
+
+Maria Poinz. von fürftlichen Geſchlecht / und dem Koͤnig⸗ 
+lichen Hauß auverwandt. Eine erſte Geſellin der Stif⸗ 
+terin / die erſte zu Augſpurg / und dritte hoͤchſte Vorſte⸗ 
+herin / ſtirbt auch allda / ein Frau von geoffen Verſtand 
+
+und Vollkommenheit. 
+
+Suſanna Rokvvod eine gebohrne Graͤfin / eine der erſten 
+
+8 der Stiffterin / hat vil zum wahren Ca⸗ 
+
+tholiſchen Glauben bekehrt / und deßwegen dreymahl 
+erſchrͤckliche Gefuͤngnuß in ihren Vatterland ausge⸗ 
+
+den / hernach zu Neapel als Oberin geſtorben. 
+aͤule Eliſabetha ihres Brudern Tochter / berühmt 
+von der Keuſchheit / ſtirbt in Engelland. 
+
+Catharina Schmid von ri Einmal war ein 
+Oberin in Niderland 455 ehorſam / und audi 
+
+‘03 
+
+
+1020 
+
+
+lich in der Verſol aus denen erſten Ge⸗ 
+Ya: der Shifter „Ste Pant 
+
+Mari Turner von hochadelt des 
+Eatholiſhen Glaubens 18 8 9a 2 
+iſt ſehr gedultig im re und Tod zu — 
+
+Barbara Ward erſte Geſellin nud | Schweſter 
+der Sn von einer groſſen due Söne . 
+ſtirbt zu Rom. 16% rl 
+
+Winifrıda Wig mor eine ge von r 
+ee Segeln und beftändige Reiß⸗ ES 
+
+br Liebte ſehr die dein Me aus 
+Demuth kein Oberin ſeyn / ſtirbt zu Pariß 
+* Talbot ein Gefuͤrſtete Gräfe von 
+aus tieffer Demuth kein Fr A 1 ; 
+ein Schweſter / Portnerin und Ku iſt hei⸗ 
+lig — in Engeland. zz Anna — 
+Namens und Stammens ein Tug 
+Inſtitut. 6 ne 
+
+Maria Eliſabetha Rantiene von ho 
+— — Abtoͤdtung / Luta 
+Nahen un h. — * ein Pr Be 
+
+urg un elheim / allwo ſie au 
+
+vie Laon eine edle Tochter des Burger: 
+
+Londen / verlaßt umb Chriſti willen 15 ir Erb 
+2 1 dienet 22 als eine Magd / 
+Catholiſchen Seeg . 
+
+
+— Che Monpelier von Graͤflichen es 
+ee / ned Tugenden fi ergeben / 
+berin zu 
+Icbende C ln d 
+ni — von 1 — esche 25 
+Augſp ie A 810 n Sem On a 
+au e Eliſabetha Wi u 
+— beyde Hochadelich. * 
+onen aͤulen des teutſchen Adele die mit 
+Tugenden a 2 2 
+
+
+. 
+
+
+88) 103 ( 
+
+
+Hilippina Baumfelderin von einem guten Bayriſchen 
+
+P Adel. Ware ſehr demuͤthig / und ſuchte von al⸗ 
+
+len verachtet zu werden / ein Anfangerin des Hau⸗ 
+ſes zu Burghauſen / allwo fie ſeelig geſtorben. 
+Maris Rofa von der uralten freyherrlichen Famil von 
+Donnersberg / war fehr beſcheiden und behutſamb 
+im reden / ſtarb als Oberin zu Burghauſen. 
+
+Maria Adelheid Gräfin Fiegerin / gebohrne Gräfin Stan- 
+
+| a, ware ein Jahr verheyratet / lebte hernach in groſ⸗ 
+je mei und Bußfertigkeit / ſtarbe ſeelig zu 
+nchen. 
+
+Adelheid Baronin von Freyb erg / berühmt von der De⸗ 
+muth und Abtoͤdtung / iſt geſtorben zu Auaſpurg es 
+lebt noch eine Fraͤule Erneſtina von diſem uralten frey⸗ 
+herrlichen . zu Augfpurg. ; 
+
+Joſepha Holtzapflin von made und Kotz / von einer 
+
+ochadelichen Schwaͤbiſchen Famil, bexuͤhmt von der 
+
+emuth und blinden Gehorſam. Stirbt ſeelig zu 
+Mindelheim. Es ſeynd noch von diſen Geſchlecht / 
+zwey lebende Fraͤule in dem Intticut, 
+
+Maria flag Lampfritzheim von alten freyherrlichen 
+Geſchlecht / hatte einen vollkommenen Gegorſamb 
+
+und groſſe Abtoͤdtung / ſtirbt ſcelig zu München: Es 
+
+iſt eine noch lebende von diſer Famili Frau Maria Bar- 
+bara Oberin zu Erembs in Oeſterreich. 
+
+Maria Elifabetha yon Cangenmantel von einer alten hoch⸗ 
+adelichen Fam li in Augſpurg / ware fehr demuͤthig / 
+uud fleißig im Schul halten / ſtirbt ſeelig zu Aug ö! 
+
+Adelheid Claudia Löſchin von einer aderlichen ſchwaͤbi⸗ 
+dm Famili , ware der Armut) / Demuth / und Ge⸗ 
+
+orſam gantz ergeben / ſtirbt zu Muͤnchen. 
+
+Maria Thereſia Mayrin von Augſpurgiſchen adelichen 
+Geſchlecht / ware viler Sprachen kuͤndig / fleißig / 
+e und in die aller iafen fünff Wunden 
+
+hriſti gantz verliebt. Stirbt ſeelig. 
+
+Chriſtina Moletin von adelichen Gnäbiihen Geſchlecht / 
+Se gottſeeligen Tugend⸗Wandels / ſtirbt zu Burg⸗ 
+
+haufen. N . 
+Auna Cunigunda v. Gatzenhoven / von Hochadelichen 
+Be: B ES 4 2 
+
+
+* 
+
+
+2 
+
+
+04 (FRE 
+lebte in 
+ee 7 ele n We 
+
+
+. 
+
+
+Beste en. 
+Mora Vi&oria von Welden aus gar edlen 
+ſchen Geſchlocht / eine Verachterin alles 
+und Uberwinderin ihrer ſelbſt / iu 
+
+
+— rd 
+eynd in Na ue gehorhen rutfchen Noch vil an⸗ 
+
+
+dere hi 1 / noch le⸗ 
+— 2 Freyherrliche Hehe noch 
+Und diſes ſſt der kurtze deß 
+Wunderbarlichen Lebens der und 
+ſehr eyffrigen Frauen Mariæ v. und 
+ihres Engliſchen Inititurs , welchen ich zu eh⸗ 
+ten deren Engliſchen Fraͤulen / und b 
+en des Naͤchſten aus 2 5 
+
+
+aber zur a oder Heil 8 der 
+Frau Mariæ Ward einen Weeg zu 
+weder wider die Bull E Urbani f III. 
+in A — im im enen U zu fü 
+ein GOtt 
+
+
+en — zu a 0 Ger 
+annemmen w 
+
+
+E R D E. 
+
+
+80 lo 
+Ack ck a ach aach chnck ck nd 
+Eee 
+Zu dem Anhang deß letzten Capitels / 
+auf anhalten einiger Oberin hat man etliche vers 
+ſtorbene Jungfrauen / und Lay⸗Schweſtern / welche 
+mit ſonderbahrer Tugend geleuchtet haben / noch 
+hinzu ſetzen wollen. 
+
+
+GM Ungfrau Anna Rerlin / war die 
+erſte aus allen Teutſchen / wel⸗ 
+che von der Stiffterin ſelbſt in das 
+
+Inſtitut iſt aufgenommen worden; ein 
+Spiegel des Gehorſams und der 
+Keuſchheit / hat im Schweden⸗Krieg 
+vor die Ihrige biß auf Landshut gebet⸗ 
+telt / das Hauß vor die arme Maͤgdlein 
+zu Muͤnchen aufgerichtet / allwo ſie 
+auch ſeelig geſtorben alt 62. Jahr / den 
+12. Mertzen. Anno. 1660. 
+
+Jungfrau Urſula Trolin / an Seel und 
+Leib mit ſchoͤnen Gaaben und Tugen⸗ 
+den gezieret / eines groſſen Fleiß / Ge⸗ 
+dult / und Beſtaͤndigkeit in dem laſti⸗ 
+
+ut, iſt ber 70: Jahr alt / den . Martij 
+1682. zu München feelig geſtorben. 
+
+Junfrau Sophia Bernardin bon der Lieb 
+
+egen die Armen und Krancken / denen 
+
+e fleißig. gewartet / und von der 
+
+trengheit deß Lebens beruͤhmt / ſtarb 
+
+den 27. October. 1688. 
+
+5 * 1 5 * Jung⸗ 
+
+
+* 
+
+
+82 
+n 
+
+
+Wes 
+Jungfrau Eliſabeth Kr gr 
+kommene Novitz⸗Meiſterin in Gaar 
+Verſammlung des Gemuͤths und mitt 
+a * gezieret / hat die An⸗ 
+dacht zu dem göttlichen Hertzen JEſu 
+zu Aug ung angefangen / allwo fie 
+auch heilig geſtorben. ı 22 
+Jungfrau Martha Hugelin mit ſchoͤnen 
+Tugenden geziert / w dal hen e 
+gezogen ade ug en e 
+nigkeit ein 1 1 . 
+ſpurg heilig geſtorben den 24. 
+en chr getr 
+gfrau Maria Saxin, ware eu 
+dem juſtitut, und ihren Oberin / demuͤ⸗ 
+thig / gedultig / arbeitſam / lebte die 
+Armuth und heilige Einfalt / ſtirbt fe 
+St 65. Jahr alt den 1. O&db. 1709 
+. Eva Reiſchbeckin / eine 
+5 See machte alle 
+acht eine N 
+Ott zu lieben / iſt in groſſer 
+kommenheit geſtorben zu Augſpurg 
+den 8. December, 1709, 
+Jungfrau Maria Anna S wan 110 
+
+
+BE 
+
+
+VERS ) 107 (Er 
+
+zu München den 10. December. 1609, 
+Jungfrau Eleonora Rißin / ware voll⸗ 
+kommen in dem Gehorſam / Einſam⸗ 
+keit deß Gemuͤths / und Gleichheit der 
+Ciebe gegen alle Naͤchſten / iſt ſeelig ge⸗ 
+ſtorben den 26. September. 1709. zu 
+
+Burghauſen. 
+Jungfrau Maria Anna Hoͤggin ware ei⸗ 
+ne liebreiche Kranckenwarterin durch 
+30. Jahr / wegen ihres blinden Gehor⸗ 
+ſam machte G Ott ein Wunder / daß 
+aus der offenſtehenden Bippen kein 
+
+
+Tropffen Dee biß ſie wider 
+arb 
+
+
+kommen / dultig in einer lang⸗ 
+wuͤrigen Kranckheit zu Bamberg den 
+22. Julij. 1725. 
+
+
+‚Die Achweſtern. 
+
+De uApoſtoliſche Schweſter Dorothea, wa; 
+
+re die erſte Schweſter in Engelland / und 
+und hat von Anno 1622. über hundert 
+erglaubige zum Catholiſchen Glauben be⸗ 
+hrt / deßwegen ſie offt vor gericht eitirt wor: 
+den / hat ſehr vil vor ihre Inſtitots Genoßne / 
+und arme Catholiſche gearbeitet / dahero 
+wird auch ben GOtt ihr Lohn groß ſeyn / iſt 
+in Engelland ſeelig geſtorben. 
+
+Die Schweſter Catharina Keckin ſehr Tugend» 
+reich / beſonders in der Verfolgung deß In- 
+ſtituts, ein Beyſpol der Gedult / iſt re 
+
+2 
+
+
+an 
+
+
+ſcheiden hat 
+r einen uͤbernatuͤr⸗ 
+Glantz an ihr vermercket. Welches 
+den 3 November. 
+
+
+Die Schweſter Clara Kuͤhlmayrin / von ſtet⸗ 
+
+
+ter Ar en Leben / groſſen Due 
+! de n g 
+480 14 r e 0 
+
+
+ar Em u Augfpurg Anno, 1704, 
+chweſter Anna Turner / ware eine Dienſt⸗ 
+willige getreue Reiß⸗ Gefaͤhrtin der Sn 
+Stiffterin „ ch in dem Kerck — 
+— 9 * N in Tur 
+D Och rb t ſeelig in Engellan 
+an lad, 80 Wagerin / Mara She 
+= Ro na dern / Magdalena Gruberin 
+in dem luſtitut ſehr gehorfam und 2 5 | 
+ſterben gantz verliebt in GN und Mariam 
+zu Burghauſen. 
+Und fo vil hat man Kuͤrtze 25 vn 
+peitläuffiger: ſeoruckten dehen her⸗ 
+aus gezogen. ö 
+
+

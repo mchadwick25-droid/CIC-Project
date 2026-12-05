@@ -1,0 +1,13 @@
+source_file: ochino_sermons_argentyne-scoloker1548.txt
+assignments:
+- row_id: ochino_sermons_argentyne-scoloker1548--ochino-sermons-english-by-argentyne-1548
+  work: Ochino, Sermons, English by Argentyne (1548)
+  author: ochino
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Six sermons by Ochino, the Capuchin general who fled Italy in 1542, printed in English at Ipswich
+    in 1548. Second witness, OCR poor. Held for S-52 and S-06.

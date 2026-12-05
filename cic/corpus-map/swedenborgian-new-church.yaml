@@ -3,6 +3,32 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: swedenborgian-new-church
 works:
+- row_id: general-convention-new-jerusalem_journal-69th-72nd-sessions-eng_boston1889-1892--journal-of-the-69th-to-72nd-annual-sessions-of-the-general
+  work: Journal of the 69th to 72nd annual sessions of the General Convention of the New Jerusalem
+  author: general-convention-new-jerusalem
+  locus: from file line 141 (69th session, 1889); 70th from file line 10068; 71st from file
+    line 21084; 72nd from file line 31761
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own Convention's annual journals (69th to 72nd sessions), of 1889
+    to 1892, after the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row
+    is entered in the floor-question register; until it exists the text sits here, as Hargrove's
+    sermon of 1816 does. Held ahead of S-21.
+  source_file: general-convention-new-jerusalem_journal-69th-72nd-sessions-eng_boston1889-1892.txt
+- row_id: general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828--new-jerusalem-magazine-for-1827-8-volume-i
+  work: New Jerusalem Magazine for 1827-8, volume I
+  author: general-convention-new-jerusalem
+  locus: from file line 292 (No. I, September 1827); the review of Noble's Appeal from file
+    line 10912; the Articles of Faith of the New Church from file line 21216
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own magazine (Boston), first volume, of 1827-1828, after the entry's
+    window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. Held
+    ahead of S-21.
+  source_file: general-convention-new-jerusalem_new-jerusalem-magazine-v1-eng_boston1828.txt
 - row_id: hargrove_sermon-on-the-true-nature-of-the-resurrection-of-man_1816--sermon-on-the-true-nature-of-the-resurrection-of-man-1816
   work: Sermon on the True Nature of the Resurrection of Man (1816)
   author: hargrove
@@ -28,6 +54,21 @@ works:
   note: The printer of the 1789 Conference minutes and a leader of the separation, defending
     the church's doctrine in his own words.
   source_file: hindmarsh_letters-to-dr-priestley_1792.txt
+- row_id: new-church-general-conference_liturgy-eng_london1828--the-liturgy-of-the-new-church-prepared-by-order-of-the
+  work: The Liturgy of the New Church, prepared by order of the General Conference
+  author: new-church-general-conference
+  locus: from file line 69 (preface); Morning Service from file line 3815; Holy Supper from
+    file line 7036; Nuptials from file line 7557; Burial of the Dead from file line 8611;
+    Articles of Faith from file line 9284; Creed from file line 9454; Catechism from file
+    line 9491; Consecration of a Church from file line 11906; Chants from file line 12815
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own liturgy (London, General Conference), of 1828, after the entry's
+    window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. Held
+    ahead of S-21.
+  source_file: new-church-general-conference_liturgy-eng_london1828.txt
 - row_id: new-jerusalem-church_confession-of-faith-jerusalem-chapel-birmingham_1800--a-confession-of-the-faith-and-expectations-of-the-lord-s-new
   work: A Confession of the Faith and Expectations of the Lord's New Church, Birmingham (1800)
   author: new-jerusalem-church
@@ -37,6 +78,23 @@ works:
   note: A congregation defining the place of Swedenborg's writings in its faith; the readers'
     church speaking for itself.
   source_file: new-jerusalem-church_confession-of-faith-jerusalem-chapel-birmingham_1800.txt
+- row_id: new-jerusalem-church_liturgy-eng_philadelphia1822--liturgy-of-the-new-jerusalem-church-recommended-to-the
+  work: Liturgy of the New Jerusalem Church, recommended to the Societies of the New Church
+    in the United States
+  author: new-jerusalem-church
+  locus: from file line 95 (the Liturgy; Articles of Faith from file line 2336; Baptism of
+    Infants from file line 2531; Holy Supper from file line 3086); the Hymns from file line
+    3978; the book proper ends at file line 15203, and the undated newspaper clippings that
+    follow are not part of it
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own liturgy and hymn book for the American societies (Philadelphia),
+    of 1822, after the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row
+    is entered in the floor-question register; until it exists the text sits here, as Hargrove's
+    sermon of 1816 does. The year rests on the host record and the era year 66, as the title-page
+    digits are garbled. Held ahead of S-21.
+  source_file: new-jerusalem-church_liturgy-eng_philadelphia1822.txt
 - row_id: new-jerusalem-church_minutes-of-the-first-general-conference_hindmarsh1789--minutes-of-a-general-conference-of-the-members-of-the-new
   work: Minutes of a General Conference of the Members of the New Church (1789)
   author: new-jerusalem-church
@@ -56,6 +114,36 @@ works:
   note: The church's own worship and catechism; the confession of the Lord's Divine Humanity
     in liturgical form.
   source_file: new-jerusalem-church_liturgy-with-proud-hymns-and-spiritual-songs_baltimore1793.txt
+- row_id: new-jerusalem-church_repository-v1-eng_philadelphia1818--the-new-jerusalem-church-repository-volume-i
+  work: The New Jerusalem Church Repository, volume I
+  author: new-jerusalem-church
+  locus: from file line 7638 (extracts from the Journal of the first annual convention, Philadelphia,
+    15-17 May 1817, to file line 7850); from file line 21043 (extracts from the Journal of
+    the Second General Convention, Baltimore, 1818, to file line 21244); the rest of the volume
+    is the Society's periodical
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own own periodical, with the extracts of the Journals of its first
+    two General Conventions (Philadelphia 1817, Baltimore 1818), of 1817-1818, after the entry's
+    window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. Held
+    ahead of S-21.
+  source_file: new-jerusalem-church_repository-v1-eng_philadelphia1818.txt
+- row_id: noble_appeal-eng_boston1830--an-appeal-in-behalf-of-the-views-of-the-eternal-world-and
+  work: An Appeal in behalf of the Views of the Eternal World and State
+  author: noble
+  locus: from file line 33 (title page); the Preface from file line 95; Section I from file
+    line 314; Section VII (the Trinity) from file line 10784
+  role: tradition
+  confidence: needs-ruling
+  language: eng
+  note: The New Church's own statement of its doctrines (Noble's Appeal, Boston edition),
+    of 1830, after the entry's window (1780-1815); Mark ruled (S-21, a) that an era 9 row
+    is entered in the floor-question register; until it exists the text sits here, as Hargrove's
+    sermon of 1816 does. It is an abridged Boston edition (the note at host lines 148-152).
+    Held ahead of S-21.
+  source_file: noble_appeal-eng_boston1830.txt
 - row_id: priestley_letters-to-the-members-of-the-new-jerusalem-church_1791--letters-to-the-members-of-the-new-jerusalem-church-1791
   work: Letters to the Members of the New Jerusalem Church (1791)
   author: priestley
@@ -134,3 +222,17 @@ works:
     floor question. Swedenborg died in 1772, before the church formed, so this is the founder's
     corpus, not the church's own record.
   source_file: swedenborg_vera-christiana-religio-lat_1771.txt
+- row_id: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen1824-1839--magazin-fur-die-neue-kirche-band-i
+  work: Magazin für die Neue Kirche, Band I
+  author: tafel
+  locus: from file line 132 (first Heft title page); second title page from file line 646;
+    Sammlung von Urkunden title page from file line 6254
+  role: tradition
+  confidence: needs-ruling
+  language: deu
+  note: The New Church's own German periodical, Band I, the first Heft of 1824 with the Sammlung
+    von Urkunden of 1839 bound in (title pages read on the page images), after the entry's
+    window (1780-1815); Mark ruled (S-21, a) that an era 9 row is entered in the floor-question
+    register; until it exists the text sits here, as Hargrove's sermon of 1816 does. Held
+    ahead of S-21.
+  source_file: tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen1824-1839.txt

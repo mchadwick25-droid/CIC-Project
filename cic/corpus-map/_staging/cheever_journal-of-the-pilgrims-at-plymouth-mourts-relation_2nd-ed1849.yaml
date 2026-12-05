@@ -1,0 +1,12 @@
+source_file: cheever_journal-of-the-pilgrims-at-plymouth-mourts-relation_2nd-ed1849.txt
+assignments:
+- row_id: cheever_journal-of-the-pilgrims-at-plymouth-mourts-relation_2nd-ed1849--journal-of-the-pilgrims
+  work: Mourt's Relation (1622) in Cheever's edition of 1849
+  author: cheever
+  locus: Part I (the Journal) at the start of the file; Part II is Cheever's own commentary
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: Mourt's Relation reprinted by Cheever. Part I is the Plymouth settlers' own journal of 1620-21.
+    Held ahead of S-01.

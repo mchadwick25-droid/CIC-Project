@@ -1,0 +1,13 @@
+source_file: ursinus_doctrinae-christianae-compendium-lat_thomas1585.txt
+assignments:
+- row_id: ursinus_doctrinae-christianae-compendium-lat_thomas1585--ursinus-doctrinae-christianae-compendium-latin-1585
+  work: Ursinus, Doctrinae Christianae compendium (Latin, 1585)
+  author: ursinus
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: Ursinus's Heidelberg lectures in Latin, as printed at Cambridge in 1585. Primary original-language
+    voice, OCR fair. Held for S-32.
+  language: lat

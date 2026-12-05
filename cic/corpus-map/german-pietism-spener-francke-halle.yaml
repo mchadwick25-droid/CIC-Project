@@ -162,6 +162,37 @@ works:
   note: Nineteenth-century scholarship quoting Francke's own prayers and letters; use to locate,
     then verify each quotation against a Francke text.
   source_file: guericke_life-of-francke_jackson1837.txt
+- row_id: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886--hallesche-nachrichten-v1
+  work: Hallesche Nachrichten, new edition, vol. 1 (1886)
+  author: hallesche-nachrichten
+  locus: the whole volume; the contents list at file line 629
+  role: tradition
+  confidence: needs-ruling
+  note: The Halle Foundation's own printed reports from its pastors in Pennsylvania, chiefly
+    Muhlenberg's, 1742 on; only the reports to 1750 fall in the entry's window. S-22 is not
+    yet on the tree; whether the entry takes the text is the tree's question. OCR fair.
+  source_file: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt
+- row_id: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895--hallesche-nachrichten-v2
+  work: Hallesche Nachrichten, new edition, vol. 2 (1895)
+  author: hallesche-nachrichten
+  locus: the whole volume; the preface at file line 143
+  role: tradition
+  confidence: needs-ruling
+  note: The Halle Foundation's own printed reports from its pastors in Pennsylvania; this
+    volume's reports fall mostly after the entry's window of reports to 1750. S-22 is not
+    yet on the tree; whether the entry takes the text is the tree's question. OCR fair.
+  source_file: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895.txt
+- row_id: hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882--hallesche-reports-v1
+  work: Hallesche Reports, new edition, vol. 1 (Schaeffer's English, 1882)
+  author: hallesche-nachrichten
+  locus: the whole volume; Schulze's preface at file line 163
+  role: tradition
+  confidence: needs-ruling
+  note: The Halle Foundation's own printed reports from its pastors in Pennsylvania, chiefly
+    Muhlenberg's, 1742 on, in English; only the reports to 1750 fall in the entry's window.
+    S-22 is not yet on the tree; whether the entry takes the text is the tree's question.
+    OCR fair.
+  source_file: hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882.txt
 - row_id: brumbaugh_history-german-baptist-brethren_1899--hochmann-von-hochenau-confession-of-faith-detmold-1702-2
   work: Hochmann von Hochenau, Confession of Faith (Detmold, 1702), German facsimile with
     literal English
@@ -172,6 +203,17 @@ works:
   note: The radical wing's confession, from a preacher formed at Halle under Francke and then
     separated from the church; the view from Halle's radical edge, not Halle's own.
   source_file: brumbaugh_history-german-baptist-brethren_1899.txt
+- row_id: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881--selbstbiographie
+  work: Muhlenberg, Selbstbiographie 1711-1743 (ed. Germann, 1881)
+  author: muhlenberg-henry-melchior
+  locus: the whole book
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Halle-trained Lutheran pastor''s own account of his life to 1743, from the Halle
+    mission archive, within the entry''s window of 1675-1750. S-22 is not yet on the tree;
+    whether the entry takes the text is the tree''s question. German. OCR poor (Fraktur):
+    second witness.'
+  source_file: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt
 - row_id: penn_account-of-travails-in-holland-and-germany_1694--an-account-of-w-penn-s-travails-in-holland-and-germany-1677-2
   work: An Account of W. Penn's Travails in Holland and Germany, 1677 (1694)
   author: penn

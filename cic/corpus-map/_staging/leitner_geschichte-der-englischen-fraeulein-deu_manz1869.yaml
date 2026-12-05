@@ -1,0 +1,23 @@
+source_file: leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt
+assignments:
+- row_id: leitner_geschichte-der-englischen-fraeulein-deu_manz1869--urban-viii-pastoralis-romani-pontificis-1631-in-leitner-s
+  work: Urban VIII, Pastoralis Romani Pontificis (1631), in Leitner's appendix
+  author: leitner
+  locus: file lines 41921-42215
+  atlas_ids:
+  - recusant-english-catholicism
+  role: tradition
+  confidence: needs-ruling
+  note: The papal bull of 1631 suppressing Mary Ward's Institute, in Latin. Primary record, OCR fair.
+    Held for S-68.
+  language: deu
+- row_id: leitner_geschichte-der-englischen-fraeulein-deu_manz1869--leitner-geschichte-der-englischen-fraulein-german
+  work: Leitner, Geschichte der englischen Fräulein (German)
+  author: leitner
+  locus: whole file
+  atlas_ids:
+  - recusant-english-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A German history of the English Ladies from the sources (1860s). Context. Held for S-68.
+  language: deu

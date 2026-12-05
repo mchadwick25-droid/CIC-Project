@@ -1,0 +1,15 @@
+source_file: balmes_el-protestantismo-comparado-con-el-catolicismo-t3-spa_barcelona1843.txt
+assignments:
+- row_id: balmes_el-protestantismo-comparado-con-el-catolicismo-t3-spa_barcelona1843--el-protestantismo-comparado-con-el-catolicismo-tomo-iii
+  work: El protestantismo comparado con el catolicismo, tomo III (Barcelona, 1843, the record's year)
+  author: balmes
+  locus: 'tomo III: from the chapter on religious institutes (file line 108, host line 143) to ''Fin del
+    tomo tercero'' (file line 14583, host line 14618); the index follows at file line 14624'
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: Balmes's comparison of Protestantism and Catholicism and their effects on European civilisation,
+    in the Barcelona printing of the record, by a Spanish Catholic writer of the 1840s; the OCR is poor
+    and quotes need the page image. Held ahead of S-99 (Catholic Spain and Portugal at home).
+  language: spa

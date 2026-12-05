@@ -1,0 +1,13 @@
+source_file: kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt
+assignments:
+- row_id: kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900--kerssenbroch-anabaptistici-furoris-historica-narratio-first
+  work: Kerssenbroch, Anabaptistici furoris ... historica narratio, first half
+  author: kerssenbroch
+  locus: the Latin text from file line 23495
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: A Catholic of Münster who saw the Anabaptist kingdom as a boy wrote its history (about 1573),
+    in Latin. A hostile witness; primary, OCR good. Held for S-76 (John of Leiden).
+  language: lat-deu

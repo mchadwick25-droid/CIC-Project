@@ -1,0 +1,15 @@
+source_file: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648.txt
+assignments:
+- row_id: westphalia_pax-germano-svecica-instrumentum-pacis-osnabrugensis-lat_cosmerovius1648--pax-germano-svecica-the-instrument-of-peace-of-osnabruck
+  work: Pax Germano-Svecica, the Instrument of Peace of Osnabrück (Latin, Vienna 1648)
+  author: westphalia
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The treaty of Osnabrück between the Emperor and Sweden in a Latin print of 1648, collated with
+    the authentic copy. Primary original-language text; OCR fair with long s, so check the page image
+    before quoting. Held for S-48.
+  language: lat

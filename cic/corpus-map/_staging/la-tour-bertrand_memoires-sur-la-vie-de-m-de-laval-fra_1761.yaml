@@ -1,0 +1,11 @@
+source_file: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761.txt
+assignments:
+- row_id: la-tour-bertrand_memoires-sur-la-vie-de-m-de-laval-fra_1761--memoires-laval
+  work: 'La Tour, Mémoires sur la vie de M. de Laval, premier évêque de Québec (1761)'
+  author: la-tour-bertrand
+  locus: 'the twelve books from host line 200, file line 191'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: 'An eighteenth-century life of Laval, the first bishop of Quebec, printed in 1761 and attributed by the host record to Bertrand de La Tour. OCR fair.'

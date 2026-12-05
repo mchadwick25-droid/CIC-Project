@@ -1,0 +1,18 @@
+source_file: beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt
+assignments:
+- row_id: beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881--life-and-correspondence-of-the-right-reverend-samuel-seabury
+  work: Life and Correspondence of the Right Reverend Samuel Seabury, D.D., first Bishop of Connecticut,
+    and of the Episcopal Church in the United States of America (second edition, Boston, 1881)
+  author: beardsley
+  locus: from file line 6167 (Chapter IX, host line 6155) with the consecration at Aberdeen on 14 November
+    1784 at file line 6382 (host line 6370), and the Concordate of 15 November 1784 from file line 6591
+    (host line 6579) to file line 6749 (host line 6737)
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: context
+  confidence: needs-ruling
+  note: An American Episcopal life of Seabury (1881) printing the Concordat signed at Aberdeen in 1784.
+    Mark ruled (S-30, a) that the consecration is told as a named line in the Scottish rows (S-02), which
+    do not exist yet; this entry names the nonjurors whose heirs the Scottish bishops were. Held ahead
+    of S-02 and S-30.
+  language: eng

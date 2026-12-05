@@ -1,0 +1,14 @@
+source_file: carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785.txt
+assignments:
+- row_id: carroll-john_address-to-the-roman-catholics-of-the-united-states_worcester1785--address-to-the-roman-catholics
+  work: Carroll, An Address to the Roman Catholics of the United States of America (Worcester reprint
+    of the Annapolis edition, 1785)
+  author: carroll-john
+  locus: the whole text, from file line 12
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: The first American Catholic bishop's own defence of Catholic teaching, written in 1784 within
+    the entry's window of 1650-1815. S-11 is not yet on the tree; whether the entry takes the text is
+    the tree's question. OCR fair.

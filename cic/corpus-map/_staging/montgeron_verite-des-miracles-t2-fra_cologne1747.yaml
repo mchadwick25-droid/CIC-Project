@@ -1,0 +1,16 @@
+source_file: montgeron_verite-des-miracles-t2-fra_cologne1747.txt
+assignments:
+- row_id: montgeron_verite-des-miracles-t2-fra_cologne1747--la-verite-des-miracles-tome-second-cologne-1747
+  work: La vérité des miracles ..., tome second (Cologne 1747)
+  author: montgeron
+  locus: from file line 98 (title page); Avertissement from file line 168; the Observations sur les convulsions
+    from file line 36349
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: An appellant advocate's dossier of the cures at the tomb of the deacon Pâris and the convulsionaries
+    of Saint-Médard (1727-1732); the second volume of the 1747 Cologne edition, with the Observations
+    on the convulsions; the host record's date of 1739 is wrong, the title page reads 1747. Mark ruled
+    (S-45, a) that it is vendored and told as a named line in this entry. Held ahead of S-45.
+  language: fra

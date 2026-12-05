@@ -1,0 +1,11 @@
+source_file: von-gebler_galileo-galilei-and-the-roman-curia_sturge1879.txt
+assignments:
+- row_id: von-gebler_galileo-galilei-and-the-roman-curia_sturge1879--von-gebler-galileo-galilei-and-the-roman-curia-english-1879
+  work: Von Gebler, Galileo Galilei and the Roman Curia (English, 1879)
+  author: von-gebler
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century study of the case from the Vatican record. Context. Held for S-31.

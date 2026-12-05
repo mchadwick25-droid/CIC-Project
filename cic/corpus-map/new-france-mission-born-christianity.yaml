@@ -3,6 +3,46 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: new-france-mission-born-christianity
 works:
+- row_id: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632--voyages-1632
+  work: Champlain, Les Voyages de la Nouvelle France occidentale (1632)
+  author: champlain
+  locus: the whole file; the first part from file line 858, the second part from 20064
+  role: context
+  confidence: assigned
+  language: fra
+  note: 'The founder of Quebec''s own French account, 1603-1629, naming the Recollets and
+    Jesuits who came to the first mission: inside the entry''s window (1610-1650). A colonial
+    governor, not the mission''s own voice. Second witness: a poor microfilm OCR.'
+  source_file: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt
+- row_id: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871--histoire-du-montreal-new-france
+  work: Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)
+  author: dollier-de-casson
+  locus: the years 1640-1650
+  role: context
+  confidence: needs-ruling
+  note: Written about 1672, after the entry's window, about the founding of Montreal from
+    1640. Whether the entry takes it is the tree's question. French. OCR good.
+  source_file: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691--premier-etablissement-t1-new-france
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)
+  author: le-clercq-chrestien
+  locus: the mission from 1615 to 1650
+  role: context
+  confidence: needs-ruling
+  note: Written in 1691, after the entry's window, about the Récollet mission of 1615 and
+    after. Whether the entry takes it is the tree's question. French. OCR poor.
+  source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt
+- row_id: lescarbot_histoire-de-la-nouvelle-france-fra_millot1611--histoire-de-la-nouvelle-france-1611
+  work: Lescarbot, Histoire de la Nouvelle France (1611)
+  author: lescarbot
+  locus: the whole file; the baptisms of 1610 in livre V at file lines 29829 to 29921
+  role: context
+  confidence: assigned
+  language: fra
+  note: 'A Paris lawyer who was at Port-Royal in 1606-07 writing in 1611 of the French in
+    New France; the entry''s window opens in 1610 with the baptisms. Context: a lay observer,
+    not the mission''s own voice. Second witness: poor OCR.'
+  source_file: lescarbot_histoire-de-la-nouvelle-france-fra_millot1611.txt
 - row_id: marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876--lettres-de-marie-de-l-incarnation-tome-1-richaudeau-1876
   work: Lettres de Marie de l'Incarnation, tome 1 (Richaudeau, 1876)
   author: marie-de-l-incarnation-quebec
@@ -12,3 +52,83 @@ works:
   note: The Ursuline founder's own letters from Quebec from 1639. Most of this tome falls
     within this entry's window (1610-1650).
   source_file: marie-de-l-incarnation-quebec_lettres-t1-fra_richaudeau1876.txt
+- row_id: marie-de-l-incarnation-quebec_lettres-fra_billaine1681--lettres-1681
+  work: Marie de l'Incarnation, Lettres (Paris, 1681)
+  author: marie-de-l-incarnation-quebec
+  locus: the whole file; the historical letters from file line 14229
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: The Ursuline founder's own letters from Quebec from 1639, in the first printing. Most
+    of the letters in the first years fall within this entry's window (1610-1650); the later
+    ones do not. Fair OCR beside the damaged Richaudeau volumes.
+  source_file: marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929--ecrits-spirituels-t1
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. I (1929)
+  author: marie-de-l-incarnation-quebec
+  locus: the writings of Tours from file line 5694; the Relation of 1633 from 5787
+  role: tradition
+  confidence: needs-ruling
+  language: fra
+  note: The Ursuline founder's writings from her years at Tours, before Quebec, in Jamet's
+    critical edition of 1929, set among Martin's narrative and Jamet's notes. The entry's
+    window is 1610-1650; whether her Tours writings belong on the New France entry is the
+    tree's question. OCR good. The writings of Quebec are in vol. II.
+  source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930--ecrits-spirituels-t2
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. II (1930)
+  author: marie-de-l-incarnation-quebec
+  locus: the spiritual writings of Quebec from file line 5869; the Relation of 1654 from 5983
+  role: tradition
+  confidence: provisional
+  language: fra
+  note: The Ursuline founder's Relation of 1654, written at Quebec, in Jamet's critical edition
+    of 1930, with the retreats of 1634 and 1636 from Tours before it. Written after the entry's
+    window (1610-1650) about her life in it, as the 1681 Lettres are. OCR good.
+  source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt
+- row_id: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859--druillettes-embassy
+  work: Acts of the Commissioners of the United Colonies of New England, vol. I, the French
+    agents of 1650-1651
+  author: plymouth-colony
+  locus: from p. 199, file line 10706, to the answer to the French propositions (pp. 202-204)
+  role: context
+  confidence: needs-ruling
+  note: The New England record of d'Ailleboust's agent "Gabriell Derwellets" (Druillettes),
+    October 1650, and of the Commissioners' answer at New Haven in September 1651. The Commissioners'
+    record, not Plymouth's own court record. The other side of the embassy that Druillettes's
+    own journal records in Jesuit Relations vol. 36. S-53 is not yet on the tree.
+  source_file: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
+- row_id: sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632--grand-voyage-et-dictionaire-1632
+  work: Sagard, Le Grand Voyage and Dictionaire de la langue huronne (1632 original)
+  author: sagard-theodat
+  locus: the whole file; the Dictionaire from file line 18103
+  role: tradition
+  confidence: assigned
+  language: fra-wdt
+  note: 'The original print of 1632 of the Recollet''s book and the first dictionary of Huron,
+    inside the entry''s window (1610-1650). Second witness: poor OCR; the Huron cannot be
+    read from it.'
+  source_file: sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632.txt
+- row_id: sagard-theodat_histoire-du-canada-fra_sonnius1636--histoire-du-canada
+  work: Sagard-Théodat, Histoire du Canada (1636)
+  author: sagard-theodat
+  locus: the whole file; livre II from file line 5156
+  role: tradition
+  confidence: assigned
+  language: fra
+  note: 'The Recollets'' history of their Canadian mission from 1615 to the English capture
+    of Quebec, written in the entry''s window (1610-1650). Second witness: OCR poor.'
+  source_file: sagard-theodat_histoire-du-canada-fra_sonnius1636.txt
+- row_id: sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865--grand-voyage-1865
+  work: Sagard-Théodat, Le Grand Voyage du Pays des Hurons (the Tross reprint of the 1632
+    book)
+  author: sagard-theodat
+  locus: the whole file; the chapters on religion from file line 6411; the Dictionaire from
+    10565
+  role: tradition
+  confidence: assigned
+  language: fra-wdt
+  note: 'A Recollet friar''s own French account, written about 1624-1632, of a stay among
+    the Hurons and of their religion and language: inside the entry''s window (1610-1650).
+    The Huron wordlists are read poorly in the OCR. Primary voice.'
+  source_file: sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt

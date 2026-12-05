@@ -118,6 +118,19 @@ works:
 
     '
   source_file: crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885.txt
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-livres-v-vii
+  work: 'Histoire des martyrs (1619 edition), Tome 2: Livres V-VII, the French and other martyrs
+    of 1553-1559'
+  author: crespin
+  locus: LIVRE CINQUIEME from file line 190, LIVRE SIXIEME from 30413, LIVRE SEPTIEME from
+    60722; the Avertissement from 71
+  role: antecedent
+  confidence: provisional
+  language: fra
+  note: The martyrs of the French churches in the six years before the first national synod
+    of 1559, where this world's window opens; copied from the held tome 1 staging, placed
+    as antecedent on the window alone. Second witness for exact wording.
+  source_file: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt
 - row_id: crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889--histoire-des-martyrs-tome-troisieme-livres-viii-xii
   work: Histoire des martyrs persecutez et mis a mort pour la verite de l'Evangile (1619 recension),
     Tome troisieme, Livres VIII-XII

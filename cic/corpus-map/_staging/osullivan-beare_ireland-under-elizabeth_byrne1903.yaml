@@ -1,0 +1,12 @@
+source_file: osullivan-beare_ireland-under-elizabeth_byrne1903.txt
+assignments:
+- row_id: osullivan-beare_ireland-under-elizabeth_byrne1903--o-sullivan-beare-ireland-under-elizabeth-english-1903
+  work: O'Sullivan Beare, Ireland under Elizabeth (English, 1903)
+  author: osullivan-beare
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: An English translation (1903) of the Elizabethan part of O'Sullivan Beare's history. Held for
+    S-14.
