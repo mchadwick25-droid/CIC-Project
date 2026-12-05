@@ -28,6 +28,7 @@ import check_brief  # noqa: E402
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 ROUNDS = 3
 SEVERAL = 3
+TELLING = 110
 FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -127,6 +128,8 @@ def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]
     seat_lines, seat_bars = seat_faults(reports)
     lines += seat_lines
     cited |= seat_bars
+    if stage == "plan":
+        lines += telling_faults(folder)
     alarms: list[str] = []
     if stage == "brief":
         broken, counted = check_brief.run(folder)
@@ -141,6 +144,20 @@ def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]
     if stage == "plan" or cited & FORM_BARS:
         return "PLAN", lines + alarms
     return "MEND", lines + alarms
+
+
+def telling_faults(folder: Path) -> list[str]:
+    """A part whose short telling runs past TELLING words will not fit its 525 (steps/plan.md, Length.md)."""
+    path = folder / "Short-Telling.txt"
+    if not path.exists():
+        raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
+    parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
+    counts = [sum(1 for token in part.split() if re.search(r"[A-Za-z0-9]", token)) for part in parts]
+    return [
+        f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
+        for n, words in enumerate(counts, 1)
+        if words > TELLING
+    ]
 
 
 def read_record(folder: Path) -> dict:

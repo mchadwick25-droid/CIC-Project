@@ -264,3 +264,15 @@ def test_a_round_mark_orders_is_one_more(tmp_path):
     assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
     (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT, encoding="utf-8")
     assert tally.main(["tally", str(folder), "brief"]) == 0
+
+
+def test_a_part_told_too_long_fails_the_plan(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Plan-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    for seat in SEATS:
+        (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 100, encoding="utf-8")
+    assert tally.judge(folder, "plan")[0] == "PASS"
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)

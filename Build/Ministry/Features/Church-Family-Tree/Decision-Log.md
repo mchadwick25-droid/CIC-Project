@@ -7509,3 +7509,19 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** In the trial, each fresh full check of a plan found a new handful of faults, so full rounds alone did not end. A check held to the fixes did: both plans passed it with no finding and six of six seats.
 
 **Cost to watch.** A brief that fails now gets up to three full checks, where it had one and a recheck. The trial's usage ledgers will show what that costs.
+
+## Brief engine change order: a plan must fit its parts (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans passed their test, and both briefs written from them overran. Polycarp: two parts of 711 and 729 words, where a part runs to about 525; the author stopped and did not cut. Montanism: three parts at the limit, reached by moving thirteen of the plan's rows to the card, which `Engine/Length.md` forbids; the author reported it. The plan test had checked that each plan was true and was heard as a story. It had not checked that it fits.
+
+**Ruling.** Offered (a) fit as part of the plan, (b) higher tops for each kind, or (c) testing the briefs as they stood, Mark chose "a".
+
+**What changed.**
+- `Engine/steps/plan.md`: each part is told short in 110 words at most. A part that needs more will not fit its 525: the author sends the lightest pieces to their homes or adds a part inside the top, and does not squeeze the telling. Every row listed under a part is told in the brief.
+- `Engine/checks/tally.py`: the plan test fails a plan whose short telling of any part runs past 110 words (`TELLING = 110`).
+
+**Why 110.** In the trial, tellings of 115 to 154 words a part gave parts of 700 words and more.
+
+**For the two trial briefs.** Each author writes its plan again by weight to fit, inside the usual top, and the plan is tested again. The briefs already written are set aside unread by any checker.
