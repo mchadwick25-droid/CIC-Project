@@ -26,7 +26,8 @@
     "brief-reassessing": 27399,
     "brief-skeptic": 28452,
     "brief-teacher": 28529,
-    "brief-scholar": 30064
+    "brief-scholar": 30064,
+    "claims-check": 104347
   },
   "reported": {
     "research": 255639,
@@ -42,6 +43,7 @@
     "brief-reassessing": 27399,
     "brief-skeptic": 28452,
     "brief-teacher": 28529,
-    "brief-scholar": 30064
+    "brief-scholar": 30064,
+    "claims-check": 104347
   }
 }
