@@ -20,84 +20,72 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 1 | 1 | 4 | Others, feeling lifted by the Holy | R3 | npnf201 29678-29686 (Greek in note: ὡς ἁγίῳ πνεύματι καὶ προφητικῷ χαρίσματι) | Same | No |
 | 1 | 2 | 1 | Two women, Priscilla and Maximilla, prophesied | R4 | npnf201 29692-29714 | Phrygia, first years | No |
 | 1 | 2 | 2 | Their followers called it the new | R7, R26, R41, R55, R63 | npnf201 29519-29541, 30557-30562; anf03 50882-50888; Wendland 17556-17560; Epiphanius 17080-17085 | Galatia, Antioch, Carthage, Rome, the East | No |
-| 1 | 2 | 3 | It began in the second half | R33, R34; Dates table | Fotheringham 43046-43057; Epiphanius 17016-17018 | About 157 to about 172; no year given | No |
-| 1 | 3 | 1 | Most of the prophets' own words | Research, lopsided note; R55, R65, R12 | Research.md, Their own weight | All | No |
-| 1 | 3 | 2 | The longest writings from inside come | S8; R35-R53 | anf03, anf04 (S8) | Carthage, early 200s | Yes: the whole own-side record rests on one writer, said once |
+| 1 | 2 | 3 | The movement arose in the second half | R33, R34; Dates table | Fotheringham 43046-43057; Epiphanius 17016-17018 | About 157 to about 172; no year given | No |
+| 1 | 3 | 1 | Apart from what their opponents quoted, | S8; R35-R53; Research, lopsided note; R55, R65, R12 | anf03, anf04 (S8); Research.md, Their own weight | Carthage, early 200s; all | Yes: the whole own-side record rests on one writer, said once, inside the sentence about him |
 | 1 | 4 | 1 | Their hearers lived more strictly. | R18, R56, R51, R53, R113 | npnf201 30225-30289; anf05 13127-13137; anf04 9771-9787, 7268-7271; Epiphanius 17954-17957 | Phrygia, Hippolytus (writing at Rome; no place for the practice), Carthage, the East | No |
-| 1 | 4 | 2 | Montanus, an opponent wrote, gave laws | R18, R51 | npnf201 30225-30289; anf04 9771-9787 | Phrygia (Apollonius); Carthage | Yes, by role: the laws are Apollonius' word alone |
+| 1 | 4 | 2 | Montanus, the opponent Apollonius wrote, gave | R18, R51 | npnf201 30225-30289; anf04 9771-9787 | Phrygia (Apollonius); Carthage | Yes, by role: the laws are Apollonius' word alone |
 | 1 | 4 | 3 | At Carthage and in the East, | R53, R113 | anf04 7268-7271; Epiphanius 17954-17957 | Carthage; the East about 375 | No |
 | 1 | 5 | 1 | In Asia they held up their | R14 | npnf201 29911-29915 | Asia | No |
 | 1 | 5 | 2 | Even opponents in Italy and the | R56, R63, R83 (S10 at Rome, S23 at Brescia, S16 on Cyprus) | anf05 13127-13137; Epiphanius 17024-17025; csel38 4163-4177 | Rome; the East; Brescia | No: opponents in more than one place agree |
-| 1 | 6 | 1 | That opponent says Montanus named Pepuza | R18 | npnf201 30225-30289 | Pepuza and Tymion, Phrygia | Yes, by role: Apollonius alone |
+| 1 | 6 | 1 | Apollonius says Montanus named Pepuza | R18 | npnf201 30225-30289 | Pepuza and Tymion, Phrygia | Yes, by role: Apollonius alone |
 | 1 | 6 | 2 | His followers said the Jerusalem from | R69; pointers: R80 (card), R93 (teaching segment) | Epiphanius 18466, 18512-18517; npnf206 8329-8349; npnf202 41731-41755 | Pepuza, about 375; Pepuza's churches, 4th c.; Phrygia, 5th c. | No |
 | 1 | 7 | 1 | Believers across Asia met often, judged | R6 | npnf201 29721-29738 | Asia, first generation | No |
 | 1 | 7 | 2 | They called their judges slayers of | R8 | npnf201 29745-29754 | Asia | No |
-| 1 | 7 | 3 | A bishop of Rome recognized the | R42 | anf03 51044-51057; csel47 11732-11739 | Rome, bishop unnamed | No |
+| 1 | 7 | 3 | Tertullian wrote that a bishop of | R42 | anf03 51044-51057; csel47 11732-11739 | Rome, bishop unnamed | No |
 | 1 | 8 | 1 | At Carthage, Tertullian gave his circle's | R43 | anf03 51074-51076; csel47 11745-11746 | Carthage, early 200s | Yes: their own side of the break, from one city, and from his circle |
-| 1 | 8 | 2 | Told that the church condemned them, | R132 | npnf104 9146 | No place or time given for them; Augustine's report | Yes: their reply reaches us only in an opponent's report |
-| 1 | 9 | 1 | An opponent charged that Montanus paid | R18, R20 (Apollonius) | npnf201 30225-30289, 30308-30312 | Phrygia | Yes, by role: Apollonius alone |
-| 1 | 10 | 1 | Christians in Gaul wrote of them | R30, R31, R115 | npnf201 27655-27680, 14017-14027, 35451-35457; Schwartz 3966-3969; anf02 39163-39169 | Gaul, about 177; Rome under Zephyrinus; Alexandria around 200 | No |
-| 1 | 10 | 2 | An opponent writing in the 370s | R69, R64 (date of writing); pointer: R102, R130, R114, R128 (card) | Epiphanius 18512-18517 | Cappadocia, Cilicia, Constantinople, about 375 | Yes, by role: Epiphanius alone, and the date is his writing |
-| 1 | 10 | 3 | Emperors passed law after law against | R60, R85, R87, R118, R119, R120, R106 (laws of several emperors, Constantine to Justinian); their detail and R61, R86, R88, R89 to the card | npnf201 66071-66128; codex-theodosianus 7128 and the other laws' lines | The empire, Constantine to Justinian | No |
-| 1 | 10 | 4 | One of 428 forbade them to | R120; R77 (pointer to the teaching segment) | codex-theodosianus 7262; npnf214 10765-10769 | The empire, 30 May 428; Laodicea, 4th c. | No |
-| 1 | 11 | 1 | Centuries later, a writer of the | Procopius' lines before R96 | procopius 2168-2173, 2184-2195 | The empire, under Justinian | Yes, by role: Procopius alone |
-| 1 | 11 | 2 | In Phrygia they shut themselves in | R96 | procopius 2195-2197 | Phrygia, under Justinian | No: the same writer, named in the sentence before |
-| 1 | 11 | 3 | A chronicle six centuries later reports | R97; S31 | Michael 20584-20653 | Pepuza, under Justinian; a 12th-century copy of a 6th-century report | Yes: one late chronicle |
-| 1 | 12 | 1 | They wept, "Now the world is | R97 | Michael 20584-20653 | Pepuza | No: the chronicle is named in the sentence before |
-| 1 | 12 | 2 | A last report says the emperor | R99 | PG108 72454, 72598-72600 ("sibi ipsis finem vaticinati die constituta") | The empire, under Leo III | Yes, as "a last report": a later chronicle |
-| 2 | 1 | 1 | In Phrygia, in the second half | R4, R41, R55, R63; Dates table | npnf201 29692-29714; anf03 50882-50888 | Phrygia, second half of the 100s | No |
-| 2 | 2 | 1 | Some of their prophets' sayings are | R65, R66, R52; R67, R12 (sayings in the prophet's own voice, so "some"); Do not say (R29, R66) | Epiphanius 17401-17402, 18089-18091, 18258-18260; npnf201 29849-29851; anf04 9468-9473 | The oracles | No: it tells the form of the sayings, not that God spoke |
-| 2 | 2 | 2 | One of Montanus' sayings pictured a | R65; Words to explain (plectrum: "the pick a player uses to strike a lyre's strings") | Epiphanius 17401-17402 ("ὁ Μοντανός φησιν"); Research.md | Montanus' oracle | No |
-| 2 | 3 | 1 | "Look, a human being is like | R65 | Epiphanius 17401-17402 | Montanus' oracle | No |
-| 2 | 3 | 2 | The human being sleeps, and I | R65 | Epiphanius 17401-17402 | Same | No |
-| 2 | 3 | 3 | Look, it is the Lord who | R65 | Epiphanius 17402, 17452-17453 | Same | No |
-| 2 | 4 | 1 | Montanus added another: "I am the | R66 | Epiphanius 18089-18091 ("Ἔτι δὲ προστίθησιν ὁ αὐτὸς Μοντανός") | Montanus' oracle | No |
-| 2 | 4 | 2 | Opponents kept about a dozen such | Research, lopsided note; pointer: R112, R68 (card) | Research.md, Their own weight | All | No |
-| 2 | 5 | 1 | Those opponents took them to mean | R29, R66, R84 | npnf201 29266-29269; Mingarelli 71058-71060 | Opponents, 4th c. | Yes, by role: the opponents' reading, set against Tertullian's |
-| 2 | 5 | 2 | At Carthage, Tertullian heard in them | R52, R45 | anf04 9468-9473; anf03 51546-51548 | Carthage | Yes: the other reading |
-| 2 | 5 | 3 | The prophets spoke in a trance, | R2, R100 | npnf201 29618-29629, 30100-30107 | Asia | Yes, by role: the old sources differ |
-| 2 | 5 | 4 | Tertullian answered that a trance belongs | R47 | anf03 32338-32351 | Carthage | Yes: the other side of the dispute |
-| 2 | 6 | 1 | Maximilla answered her rejection in her | R12 | npnf201 29849-29851 | Phrygia, Maximilla | No |
-| 2 | 6 | 2 | I am not a wolf. | R12 | npnf201 29849-29851 | Same | No |
-| 2 | 6 | 3 | I am word, and spirit, and | R12 | npnf201 29849-29851 | Same | No |
-| 2 | 6 | 4 | She said, "Do not listen to | R67 | Epiphanius 18258-18260 | Maximilla's oracle | No |
-| 2 | 7 | 1 | After her, she said, there would | R64 | Epiphanius 17215-17217 | Maximilla's oracle | No |
-| 2 | 7 | 2 | Opponents wrote answers to her sayings. | Pointer: R13, R19 (card) | npnf201 29880-29890, 30303-30305 | After Maximilla's death; Phrygia | Yes, by role |
-| 2 | 8 | 1 | The followers saw themselves in a | R101, R17 | npnf201 30108-30127 | Asia | No |
-| 2 | 8 | 2 | Their leader at Rome argued the | Pointer: R32 (card and the Gaius story) | npnf201 19204-19226 | Proclus, at Rome under Zephyrinus | No |
-| 2 | 9 | 1 | Bishops came to test Maximilla's spirit. | R11 (pointer to the card for names) | npnf201 29823-29826, 29853-29878 | Phrygia, in Maximilla's lifetime | No |
-| 2 | 9 | 2 | At Pepuza one of them tried | R25 | npnf201 30461-30469 ("Zoticus, who was mentioned by the former writer"); Routh 25658-25662 | Pepuza | No |
-| 2 | 9 | 3 | Another opponent told of an attempt | Pointer: R27 (card) | npnf201 30595-30601; Routh 24599-24604 | A signer writing from Thrace; the place of the attempt not given | Yes, by role: one signer's sworn report |
-| 2 | 10 | 1 | A generation later, prophecy went on | R35; Dates table | anf03 15802-15820 | Carthage, early 200s | No |
-| 2 | 10 | 2 | Tertullian wrote: "Today there is a | R35 | anf03 15805-15809; csel20 17469-17472 | Carthage | Yes: Tertullian speaks in the scene |
-| 2 | 10 | 3 | She receives them in the Spirit, | R35 | anf03 15805-15809 | Carthage | No |
-| 2 | 10 | 4 | She talks with angels, and sometimes | R35 | anf03 15805-15809 | Carthage | No |
-| 2 | 11 | 1 | After the people had gone home, | R35 | anf03 15815-15820; csel20 17477-17479 | Carthage | No |
-| 2 | 12 | 1 | Writing around 375, about two hundred | R72, R69, R64; Dates table | Epiphanius 18706, 18755-18766, 17215-17226 | Pepuza, in Epiphanius' day, about 375 | Yes, by role: Epiphanius alone, and the date is his writing |
-| 2 | 12 | 2 | Women served among them as bishops | R74 | Epiphanius 18832-18834; PL42 1636-1638 | The Quintillian branch, 4th-5th c. | No |
-| 2 | 13 | 1 | They said Christ had come to | R72, R121 | Epiphanius 18706, 18755-18758 ("φασὶ γὰρ οὗτοι"); PL42 1638 ("Dicunt enim") | Pepuza; told about 375, and by Augustine | Yes: the writers do not settle who saw it |
-| 2 | 13 | 2 | He put wisdom into me, and | R72 | Epiphanius 18758-18764 | Same | No |
-| 2 | 14 | 1 | So women and men still went | R72 | Epiphanius 18764-18766 | Pepuza, about 375 | No |
-| 3 | 1 | 1 | From its start in Phrygia in | R18, R56, R51, R113, R14, R36 | As their rows | Phrygia; Hippolytus, writing at Rome; Carthage; the East; Asia | No |
-| 3 | 1 | 2 | They fasted more, married only once, | R18, R56, R51; R49, R53, R113; R14, R15, R36-R38 | As their rows | Same | No |
-| 3 | 2 | 1 | Montanus, an opponent wrote, made laws | R18 | npnf201 30225-30289 | Phrygia | Yes, by role: Apollonius alone |
-| 3 | 2 | 2 | A writer at Rome said they | R56 | anf05 13102-13137; Wendland 17556-17577 | No place given for the practice; Rome is where Hippolytus wrote | Yes, by role: Hippolytus alone |
-| 3 | 2 | 3 | He charged they claimed to have | R123 | Wendland 17561-17564; anf05 13123-13124 | Told at Rome, early 200s | Yes, by role: Hippolytus' charge, told of them all as he makes it |
+| 1 | 9 | 1 | Augustine reports how the movement's followers | R131, R132 | npnf104 9146 | No place or time given for them; Augustine's report | Yes: their reply reaches us only in an opponent's report |
+| 1 | 10 | 1 | Apollonius charged that Montanus paid | R18, R20 (Apollonius) | npnf201 30225-30289, 30308-30312 | Phrygia | Yes, by role: Apollonius alone |
+| 1 | 11 | 1 | Christians in Gaul wrote of them | R30, R31 | npnf201 27655-27680, 14017-14027, 35451-35457; Schwartz 3966-3969 | Gaul, about 177; Rome under Zephyrinus | No |
+| 1 | 11 | 2 | A teacher at Alexandria knew their | R115; Dates table ("around 200") | anf02 39163-39169 | Alexandria, around 200 | No |
+| 1 | 11 | 3 | A later opponent placed them in | R69, R64 (date of writing); pointer: R102, R130, R114, R128 (card) | Epiphanius 18512-18517 | Cappadocia, Cilicia, Constantinople, about 375 | Yes, by role: Epiphanius alone, and the date is his writing |
+| 1 | 11 | 4 | Emperors passed law after law against | R60, R85, R87, R118, R119, R120, R106 (laws of several emperors, Constantine to Justinian); their detail and R61, R86, R88, R89 to the card | npnf201 66071-66128; codex-theodosianus 7128 and the other laws' lines | The empire, Constantine to Justinian | No |
+| 1 | 11 | 5 | One of 428 forbade them to | R120; R77 (pointer to the teaching segment) | codex-theodosianus 7262; npnf214 10765-10769 | The empire, 30 May 428; Laodicea, 4th c. | No |
+| 1 | 12 | 1 | Centuries later, a writer of the | Procopius' lines before R96 | procopius 2168-2173, 2184-2195 | The empire, under Justinian | Yes, by role: Procopius alone |
+| 1 | 12 | 2 | In Phrygia they shut themselves in | R96 | procopius 2195-2197 | Phrygia, under Justinian | No: the same writer, named in the sentence before |
+| 1 | 12 | 3 | A chronicle six centuries later reports | R97; S31 | Michael 20584-20653 | Pepuza, under Justinian; a 12th-century copy of a 6th-century report | Yes: one late chronicle |
+| 1 | 13 | 1 | They wept, "Now the world is | R97 | Michael 20584-20653 | Pepuza | No: the chronicle is named in the sentence before |
+| 2 | 1 | 1 | One of Montanus' sayings pictured a | R65; Words to explain (plectrum: "the pick a player uses to strike a lyre's strings") | Epiphanius 17401-17402 ("ὁ Μοντανός φησιν"); Research.md | Montanus' oracle | No |
+| 2 | 1 | 2 | He prophesied in Phrygia after the | R1, R4; Dates table (R33, R34: "in the second half of the 100s") | npnf201 29577-29618, 29692-29714; Fotheringham 43046-43057; Epiphanius 17016-17018 | Phrygia, second half of the 100s; no year given | No |
+| 2 | 2 | 1 | "Look, a human being is like | R65 | Epiphanius 17401-17402 | Montanus' oracle | No |
+| 2 | 3 | 1 | Montanus added another: "I am the | R66 | Epiphanius 18089-18091 ("Ἔτι δὲ προστίθησιν ὁ αὐτὸς Μοντανός") | Montanus' oracle | No |
+| 2 | 3 | 2 | Opponents kept about a dozen such | Research, lopsided note; R65, R66, R52; R67, R12 (some sayings in the prophet's own voice, so "some"); Do not say (R29, R66); pointer: R112, R68 (card) | Research.md, Their own weight; Epiphanius 17401-17402, 18089-18091, 18258-18260; npnf201 29849-29851; anf04 9468-9473 | All; the oracles | No: it tells the form of the sayings, not that God spoke |
+| 2 | 4 | 1 | Those opponents took them to mean | R29, R66, R84 | npnf201 29266-29269; Mingarelli 71058-71060 | Opponents, 4th c. | Yes, by role: the opponents' reading, set against Tertullian's |
+| 2 | 4 | 2 | At Carthage, Tertullian heard in them | R52, R45; Words to explain (Paraclete: the Holy Spirit whom Jesus promised) | anf04 9468-9473; anf03 51546-51548 | Carthage | Yes: the other reading |
+| 2 | 4 | 3 | The prophets spoke in a trance, | R2, R100 | npnf201 29618-29629, 30100-30107 | Asia | Yes, by role: the old sources differ |
+| 2 | 4 | 4 | Tertullian answered that a trance belongs | R47 | anf03 32338-32351 | Carthage | Yes: the other side of the dispute |
+| 2 | 5 | 1 | Maximilla answered her rejection in her | R12 | npnf201 29849-29851 | Phrygia, Maximilla | No |
+| 2 | 6 | 1 | After her, she said, there would | R64 | Epiphanius 17215-17217 | Maximilla's oracle | No |
+| 2 | 6 | 2 | Opponents wrote answers to her sayings. | Pointer: R13, R19 (card) | npnf201 29880-29890, 30303-30305 | After Maximilla's death; Phrygia | Yes, by role |
+| 2 | 7 | 1 | The followers saw themselves in a | R101, R17 | npnf201 30108-30127 | Asia | No |
+| 2 | 7 | 2 | At Rome, the man who led them | Pointer: R32 (card and the Gaius story) | npnf201 19204-19226 | Proclus, at Rome under Zephyrinus | No |
+| 2 | 8 | 1 | Bishops came to test Maximilla's spirit. | R11 (pointer to the card for names) | npnf201 29823-29826, 29853-29878 | Phrygia, in Maximilla's lifetime | No |
+| 2 | 8 | 2 | At Pepuza one of them tried | R25 | npnf201 30461-30469 ("Zoticus, who was mentioned by the former writer"); Routh 25658-25662 | Pepuza | No |
+| 2 | 8 | 3 | Another opponent told of an attempt | Pointer: R27 (card) | npnf201 30595-30601; Routh 24599-24604 | A signer writing from Thrace; the place of the attempt not given | Yes, by role: one signer's sworn report |
+| 2 | 9 | 1 | A generation later, prophecy went on | R35; Dates table | anf03 15802-15820 | Carthage, early 200s | No |
+| 2 | 9 | 2 | Tertullian wrote: "Today there is a | R35 | anf03 15805-15809; csel20 17469-17472 | Carthage | Yes: Tertullian speaks in the scene |
+| 2 | 10 | 1 | After the people had gone home, | R35 | anf03 15815-15820; csel20 17477-17479 | Carthage | No |
+| 2 | 11 | 1 | Writing in the twelfth year of the | R72, R69, R64; Dates table | Epiphanius 18706, 18755-18766, 17215-17226 | Pepuza, in Epiphanius' day, about 375 | Yes, by role: Epiphanius alone, and the date is his writing |
+| 2 | 11 | 2 | Women served among them as bishops | R74 | Epiphanius 18832-18834; PL42 1636-1638 | The Quintillian branch, 4th-5th c. | No |
+| 2 | 12 | 1 | They said Christ had come to | R72, R121 | Epiphanius 18706, 18755-18758 ("φασὶ γὰρ οὗτοι"); PL42 1638 ("Dicunt enim") | Pepuza; told about 375, and by Augustine | Yes: the writers do not settle who saw it |
+| 2 | 13 | 1 | For that reason, they said, women | R72 | Epiphanius 18764-18766 ("διό φασι") | Pepuza, about 375 | Yes: "they said", their own account as Epiphanius reports it |
+| 3 | 1 | 1 | Priscilla, one of the first prophetesses | R40, R4 | anf04 5504-5511; Oehler t1 68404-68407; npnf201 29692-29714 | Phrygia, the first years; Prisca's oracle, quoted at Carthage | No |
+| 3 | 1 | 2 | At Carthage, in the early 200s, Tertullian quoted | R40; Dates table (Tertullian, "in the early 200s") | anf04 5504-5511 ("through the holy prophetess Prisca the Gospel is thus preached") | Carthage, early 200s | Yes: Tertullian acts in the scene |
+| 3 | 2 | 1 | A writer at Rome said the prophecy's | R56 | anf05 13102-13137; Wendland 17556-17577 | No place given for the practice; Rome is where Hippolytus wrote | Yes, by role: Hippolytus alone |
+| 3 | 2 | 2 | He charged they claimed to have | R123 | Wendland 17561-17564; anf05 13123-13124 | Told at Rome, early 200s | Yes, by role: Hippolytus' charge, told of them all as he makes it |
 | 3 | 3 | 1 | In Asia they pointed to their | R14 | npnf201 29911-29915 | Asia | No |
 | 3 | 3 | 2 | At Apamea on the Maeander, an | R15 | npnf201 29935-29967 | Apamea on the Maeander | Yes, by role: the anonymous alone |
-| 3 | 4 | 1 | At Carthage, in the early 200s, | R48, R50 | anf04 2723-2748, 5769-5809 | Carthage, early 200s | No (Tertullian acts in the brief) |
+| 3 | 4 | 1 | Tertullian set out why the Paraclete | R48, R50 | anf04 2723-2748, 5769-5809 | Carthage, early 200s | No (Tertullian acts in the brief) |
 | 3 | 4 | 2 | Righteousness had grown up in stages: | R48 | anf04 2736-2744 | Carthage | No |
 | 3 | 4 | 3 | The Lord had left many things, | R50 | anf04 5769-5809 | Carthage | No |
 | 3 | 5 | 1 | At Rome, one of them pressed | R79 (place: Research R79) | npnf206 8283-8286; Marcella at Rome: npnf206 25964 (*Letter* 127, "Marcella the glory of her native Rome") | Rome, Jerome's day | No |
 | 3 | 5 | 2 | Augustine, an opponent, said they read | R131 | npnf104 9133-9143 | No place or time given for them; Augustine's report | Yes: their reading reaches us only in an opponent's report |
 | 3 | 5 | 3 | Paul's leave to marry again, they | R131 | npnf104 9139-9143 | Same | No |
-| 3 | 6 | 1 | Priscilla had said purity brings harmony, | R40 | anf04 5504-5511; Oehler t1 68404-68407 | Prisca's oracle, quoted at Carthage | No |
-| 3 | 6 | 2 | The quarrel, Tertullian wrote, was never | R51 | anf04 9771-9776; csel20 15494-15499 | Carthage | No |
-| 3 | 6 | 3 | They simply taught more fasting than | R51 | anf04 9776-9777 | Carthage | No |
-| 3 | 7 | 1 | At Carthage they kept fasts of | R51 | anf04 9777-9787 | Carthage | No |
+| 3 | 6 | 1 | The quarrel, Tertullian wrote, was never | R51 | anf04 9771-9776; csel20 15494-15499 | Carthage | No |
+| 3 | 6 | 2 | They taught more fasting than marrying. | R51 | anf04 9776-9777 | Carthage | No |
+| 3 | 7 | 1 | Tertullian's people kept fasts of their | R51 | anf04 9777-9787 | Carthage | No |
 | 3 | 7 | 2 | They ate dry meals, with no | R51 | anf04 9777-9787 | Carthage | No |
-| 3 | 7 | 3 | They called themselves the Spiritual, and | R49 | anf04 5741-5751 | Carthage | No |
-| 3 | 7 | 4 | The others called them false prophets | R111 | anf04 10573-10577; csel20 16401-16404 | Carthage | No |
+| 3 | 7 | 3 | They called themselves the Spiritual, and | R49; Words to explain (the Psychics) | anf04 5741-5751 | Carthage | No |
+| 3 | 7 | 4 | Those who preached this sober rule, | R111 | anf04 10573-10577; csel20 16401-16404 | Carthage | Yes: the names the others gave them, as Tertullian reports them |
 | 3 | 8 | 1 | They allowed one marriage in a | R49 | anf04 5741-5751 | Carthage | No |
 | 3 | 8 | 2 | Anyone who married again was put | R53 | anf04 7268-7271 | Carthage | No |
 | 3 | 9 | 1 | They put adulterers out of communion | R53 | anf04 7268-7272 ("The self-same liminal limit we fix for adulterers also … to regain from the Church no ampler return than the publication of their disgrace") | Carthage | No |
@@ -105,8 +93,6 @@ A sentence that is only a pointing clause gives the rows it points to and the ho
 | 3 | 9 | 3 | Tertullian agreed, and said the Paraclete | R52 | anf04 9468-9473; csel20 15211-15214 | Carthage | No |
 | 3 | 10 | 1 | Tertullian wrote that the Paraclete urged | R36 | anf03 19466-19471; csel20 21916-21920 ("ut paracletus monet") | Carthage | Yes: the urging stands only in his sentence |
 | 3 | 10 | 2 | Those who rejected the prophecies, Tertullian | R110 | anf03 7727-7739; Oehler t1 40975-40976 | Carthage | Yes: his charge |
-| 3 | 10 | 3 | The Spirit branded those who ran | R38 | anf04 11537-11545 | Carthage | Yes: the leaders' rule is Tertullian's own conclusion |
-| 3 | 10 | 4 | He quoted the Paraclete: "Do not | R37 | anf04 11454-11466 | Carthage | No |
 
 ## Quotes
 
