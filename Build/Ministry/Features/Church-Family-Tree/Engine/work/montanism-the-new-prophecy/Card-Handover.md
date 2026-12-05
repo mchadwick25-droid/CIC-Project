@@ -8,7 +8,7 @@ For the card writer: what this brief's work turned up that the card may not hold
   - The year: about 157 (Epiphanius, R34) or about 171 or 172 (Jerome's *Chronicle*, R33). Epiphanius' count of 290 years to his own day (R64) agrees with neither.
   - Gratus' proconsulship gives no year (R1). Apollonius wrote in "the fortieth year" (R24).
   - Apolinarius of Hierapolis wrote against them at the beginning (R28). Serapion's letter carries the bishops' signatures, one from a bishop of Debeltum in Thrace (R26, R27).
-  - The rumor that Montanus and Maximilla hanged themselves, with its teller's own "perhaps … perhaps not" (R9). Part 1 points to it: "Another told worse stories of the founders."
+  - The rumor that Montanus and Maximilla hanged themselves, with its teller's own "perhaps … perhaps not" (R9). Part 1 points to it: "and told worse stories of the founders".
 - **People and charges from the first generations.**
   - Theodotus, their "first steward", and the rumor of his fall (R10).
   - Themiso's release from prison, the charge that he paid for it, and his general letter (R21).
@@ -16,7 +16,7 @@ For the card writer: what this brief's work turned up that the card may not hold
   - Apollonius' questions on dyed hair, dice and usury (R23).
   - Jerome's later charge that the prophetesses were rich and high-born and bribed churches (R125).
   - Alcibiades' book that a prophet should not speak in ecstasy, and their written reply (R16). The opponent's fuller argument against ecstasy (R100).
-  - Apollonius on collectors of money, offerings and paid preachers (R18), folded in the brief into "One opponent charged them with greed".
+  - Apollonius on collectors of money, offerings and paid preachers (R18), and his charge that the prophetess took gold, silver and costly garments (R20). Both are folded in the brief into "Opponents charged them with greed".
 - **Other witnesses.**
   - Origen says some asked whether they were a heresy or a schism (R103). His wording of their prophets' boast of purity, no wife and no wine (R104) is not their own oracle.
   - The persecutor's claim, in the *Acts of Achatius*, that the Cataphrygians had turned to his rites under Decius (R105). The claim is his alone.
@@ -97,6 +97,8 @@ For the card writer: what this brief's work turned up that the card may not hold
 - **The Montanist at Rome (R79).** Jerome writes at Rome, in 385 by the translator's note (npnf206 8281). A votary of Montanus had pressed Marcella with the passages of John where the Saviour promises to send the Paraclete (8283-8286). Philip's daughters, Agabus and Paul are only Jerome's forecast of their reply (8307-8312). The brief tells the first and not the second.
 - **Augustine's report (R131, R132).** *Reply to Faustus* 32.17 gives no place or time for the Cataphrygians. Hippo, about 400, is where and when Augustine wrote, not where they were. The brief tells both rows as his report, with no place.
 - **The break at Carthage (R43).** Tertullian gives recognizing and defending the Paraclete as what separated his circle from the "psychics". That is a cause, not a purpose.
+- **Hippolytus on their fasts (R56).** He gives no place for their new fasts, feasts and dry meals; Rome is where he wrote. The research row's "Rome" is the writer's city.
+- **One bishops' test, not several (R11, R25).** Eusebius identifies Apollonius' Zoticus at Pepuza with the anonymous' Zoticus (npnf201 30461-30462).
 
 ## Dates the brief told roughly, with how each is reached
 
