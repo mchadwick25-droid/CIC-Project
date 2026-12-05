@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -34,7 +38,8 @@
     "claims-check": 104347,
     "source-check": 194430,
     "recheck-seeker": 25124,
-    "recheck-teacher": 25806
+    "recheck-teacher": 25806,
+    "recheck": 152338
   },
   "reported": {
     "research": 255639,
@@ -54,6 +59,7 @@
     "claims-check": 104347,
     "source-check": 194430,
     "recheck-seeker": 25124,
-    "recheck-teacher": 25806
+    "recheck-teacher": 25806,
+    "recheck": 152338
   }
 }
