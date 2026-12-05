@@ -187,6 +187,7 @@ The first three columns are printed on the visitor's notes page as written.
 | 2 | 7 | 1 | At Rome, Justin wrote, those who believed… | Justin wrote that those at Rome who believed… | AI-Skeptic 2.13, bar 17 (the "At Rome, … Justin wrote" opening used again); Justin stays named | R48 |
 | 3 | 2 | 1 | Early in the century, a Roman governor in Bithynia… | Early in the second century, a Roman governor in Bithynia… | AI-Skeptic 3.3, bar 17, weighed: the phrase stays as the Dates table's own wording, and "the century" now follows "the end of the first century" (3.1.1), so a listener would hear the wrong century (bar 22); the date itself is unchanged | R87, R89; Dates table, Pliny's letter |
 | 3 | 3 | 1 | At Rome, in the reign of Antoninus Pius, Justin wrote, a woman who had learned… | In the reign of Antoninus Pius, Justin wrote, a woman at Rome who had learned… | AI-Skeptic 3.5, bar 17 (the same "At Rome, … Justin wrote" opening); the reign phrase is kept; Justin stays named as the only witness | R92 |
+| 1 | 3 | 2 | …appear mostly when someone greets them, and women and slaves also… | …appear mostly when someone speaks of or greets them, and women and slaves also… | Final-Check 1.3.2, bar 1: no cited greeting names a slave; the research's Their own weight says "spoken of or greeted" | R26, R27, R54, R79, R111; Their own weight |
 
 Tells-Recheck: no open findings. Its notes were weighed; 2.2.2's gloss stays inside its sentence, to keep part two near its length.
 
