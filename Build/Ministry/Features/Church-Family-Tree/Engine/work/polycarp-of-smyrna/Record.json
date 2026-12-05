@@ -1,6 +1,6 @@
 {
   "kind": "person",
-  "parts": null,
+  "parts": 2,
   "rounds": [
     {
       "stage": "plan",
@@ -25,6 +25,10 @@
     {
       "stage": "plan recheck",
       "result": "MARK"
+    },
+    {
+      "stage": "brief",
+      "result": "PLAN"
     }
   ],
   "outcome": "",
@@ -65,7 +69,8 @@
     "seat-scholar": 27000,
     "seat-reassessing": 27000,
     "seat-skeptic": 27000,
-    "source-check": 200000
+    "source-check": 200000,
+    "second-reading": 150000
   },
   "ordered": {
     "plan": 2
