@@ -8,7 +8,7 @@ Begin from the view that the text is right. For each finding, search the Library
 
 Do not rewrite. Test no sentence the first report did not mark.
 
-Write `Plan-Second-Reading.md` for a plan, `Second-Reading.md` for a brief, and `Recheck-Second-Reading.md` for a mend. Open with the four lines `steps/source-check.md` gives, counting only what stands:
+Write `Plan-Second-Reading.md` for a plan and `Second-Reading.md` for a brief; for a check of the fixes, `Plan-Recheck-Second-Reading.md` or `Recheck-Second-Reading.md`. Open with the four lines `steps/source-check.md` gives, counting only what stands:
 
 ```
 sentences: <n>

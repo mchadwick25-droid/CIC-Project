@@ -15,11 +15,11 @@
 
 ## Mend
 
-You mend once, after the check.
+You mend after a check that does not pass.
 
 1. Take every finding. Each cites a bar number.
 2. Change the fewest words that settle it, keeping the sentence's source and its craft (`Foundation.md`).
-3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason. The fresh hand that rechecks rules on it.
+3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason. The next source checker rules on it.
 4. List every sentence you changed or added under Changed in the mend, with its rows.
 5. Run the script again.
 

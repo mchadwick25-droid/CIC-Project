@@ -7493,3 +7493,19 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **What is done.** Each author mends only its standing findings and lists them in `Plan-Fixes.md`. A fresh checker tests those fixes and nothing else, and writes `Plan-Check.md`. The six listeners hear the short telling again, because the fixes touch it. The round is recorded with `tally.py ... ruling plan`. Under the cap ruling, these review files do not count toward the three.
 
 **Not changed.** The engine's plan test is as it was. Whether an ordered round should always be a check of the fixes is not ruled.
+
+## Brief engine change order: three full rounds, then one check of the fixes (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** When both trial plans had used their rounds, Mark ruled "one final check on the fixes", and then gave it as the rule: "after 3 full rounds of review and changes". Asked whether the rule holds for the plan only or for the plan and the brief, he chose both ("a").
+
+**What changed.**
+- `Engine/checks/tally.py`: the plan and the brief each have three full rounds (`ROUNDS = 3`). A third round that does not pass prints FIXES. `recheck <plan|brief>` records the one check of the fixes and prints PASS or MARK. `ruling` still records one more round Mark orders.
+- `Engine/steps/fixes.md` (new): the author mends only the findings that stand and lists each change; a fresh hand tests those changes and anything unlisted; the second reading runs on a finding; the six seats hear the mended text.
+- `Engine/steps/coordinator.md`, `steps/write.md`, `steps/plan.md`, `steps/source-check.md`, `steps/second-reading.md`: the order, the words the tally prints and the file names follow.
+- This replaces "the plan and the brief have two rounds each" (entry of the same date).
+
+**Why.** In the trial, each fresh full check of a plan found a new handful of faults, so full rounds alone did not end. A check held to the fixes did: both plans passed it with no finding and six of six seats.
+
+**Cost to watch.** A brief that fails now gets up to three full checks, where it had one and a recheck. The trial's usage ledgers will show what that costs.

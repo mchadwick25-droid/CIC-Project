@@ -25,4 +25,4 @@ Then copy the center, alone, into `Center.txt`, and the short telling of every p
 
 ## The plan test
 
-A fresh source checker tests the plan against the research (`steps/source-check.md`). The six seats hear the short telling (`steps/seats.md`). A plan that does not pass comes back to you with the findings, and each return uses a round. Write the plan again whole. Do not patch it.
+A fresh source checker tests the plan against the research (`steps/source-check.md`). The six seats hear the short telling (`steps/seats.md`). A plan that does not pass comes back to you with the findings, and each return uses a round. Write the plan again whole. Do not patch it. After the third round, `steps/fixes.md`.

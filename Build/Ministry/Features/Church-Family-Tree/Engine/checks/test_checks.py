@@ -185,14 +185,27 @@ def test_a_missing_seat_stops_the_count(tmp_path):
         raise AssertionError("a brief with five seats was counted")
 
 
-def test_the_second_round_goes_to_mark_and_a_third_is_refused(tmp_path):
+def test_the_third_round_asks_for_fixes_and_a_fourth_is_refused(tmp_path):
     tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
-    for _ in range(2):
+    for _ in range(3):
         assert tally.main(["tally", str(folder), "brief"]) == 1
     record = json.loads((folder / "Record.json").read_text())
-    assert [r["result"] for r in record["rounds"]] == ["MEND", "MARK"]
+    assert [r["result"] for r in record["rounds"]] == ["MEND", "MEND", "FIXES"]
     assert tally.main(["tally", str(folder), "brief"]) == 1
-    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 2
+    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 3
+
+
+def test_the_check_of_the_fixes_passes_or_goes_to_mark_and_runs_once(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    (folder / "Recheck-Second-Reading.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 1
+    record = json.loads((folder / "Record.json").read_text())
+    assert record["rounds"] == [{"stage": "brief recheck", "result": "MARK"}]
+    (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 1
+    assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
+    assert tally.main(["tally", str(folder), "recheck", "brief"]) == 0
 
 
 def test_the_plans_rounds_do_not_use_the_briefs(tmp_path):
@@ -246,7 +259,7 @@ def test_the_trend_page_counts_parts_by_kind(tmp_path):
 
 def test_a_round_mark_orders_is_one_more(tmp_path):
     tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
-    for _ in range(2):
+    for _ in range(3):
         tally.main(["tally", str(folder), "brief"])
     assert tally.main(["tally", str(folder), "ruling", "brief"]) == 0
     (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT, encoding="utf-8")

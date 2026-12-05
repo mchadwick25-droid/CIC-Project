@@ -1,16 +1,18 @@
 """Count the reports on one brief and keep its record (steps/coordinator.md).
 
     python checks/tally.py <brief folder> start <kind>
-    python checks/tally.py <brief folder> plan | brief | recheck
+    python checks/tally.py <brief folder> plan | brief
+    python checks/tally.py <brief folder> recheck <plan|brief>
     python checks/tally.py <brief folder> usage <hand> <tokens>
     python checks/tally.py <brief folder> ruling <plan|brief>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
     python checks/tally.py --lessons <work folder>
 
-`plan`, `brief` and `recheck` each record one round in `Record.json` and print
-PASS, MEND, PLAN or MARK with the counts behind it. The plan and the brief have
-two rounds each; `ruling` records one more that Mark has ordered.
+`plan` and `brief` each record one full round in `Record.json` and print PASS,
+MEND, PLAN, FIXES or MARK with the counts behind it. The plan and the brief have
+three full rounds each. `recheck` records the one check of the fixes that follows
+the third and prints PASS or MARK. `ruling` records one more round Mark has ordered.
 `--judged` sets each check's answers beside Mark's verdicts (steps/judged-set.md).
 """
 from __future__ import annotations
@@ -24,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_brief  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
-ROUNDS = 2
+ROUNDS = 3
 SEVERAL = 3
 FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
@@ -95,7 +97,13 @@ def source_faults(path: Path) -> tuple[list[str], set[int]]:
     return lines, bars(head.get("bars", "")) if lines else set()
 
 
-SECOND = {"Plan-Check.md": "Plan-Second-Reading.md", "Source-Check.md": "Second-Reading.md", "Recheck.md": "Recheck-Second-Reading.md"}
+RECHECK = {"plan": "Plan-Recheck.md", "brief": "Recheck.md"}
+SECOND = {
+    "Plan-Check.md": "Plan-Second-Reading.md",
+    "Source-Check.md": "Second-Reading.md",
+    "Plan-Recheck.md": "Plan-Recheck-Second-Reading.md",
+    "Recheck.md": "Recheck-Second-Reading.md",
+}
 
 
 def standing_faults(folder: Path, report: str) -> tuple[list[str], set[int]]:
@@ -108,12 +116,9 @@ def standing_faults(folder: Path, report: str) -> tuple[list[str], set[int]]:
     return source_faults(second)
 
 
-def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
-    """Return (PASS, MEND or PLAN, the lines behind it)."""
-    if stage == "recheck":
-        lines, _ = standing_faults(folder, "Recheck.md")
-        return ("MARK" if lines else "PASS"), lines
-    report = "Plan-Check.md" if stage == "plan" else "Source-Check.md"
+def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]]:
+    """Return (PASS, MEND, PLAN or MARK, the lines behind it). `fixes` judges the check of the fixes."""
+    report = RECHECK[stage] if fixes else "Plan-Check.md" if stage == "plan" else "Source-Check.md"
     lines, cited = standing_faults(folder, report)
     reports = seat_reports(folder, stage)
     missing = [seat for seat in SEATS if seat not in reports]
@@ -131,6 +136,8 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
             cited.add(21)
     if not lines:
         return "PASS", alarms
+    if fixes:
+        return "MARK", lines + alarms
     if stage == "plan" or cited & FORM_BARS:
         return "PLAN", lines + alarms
     return "MEND", lines + alarms
@@ -144,24 +151,25 @@ def write_record(folder: Path, record: dict) -> None:
     (folder / "Record.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
 
-def round_of(folder: Path, stage: str) -> int:
-    """The plan has ROUNDS rounds and the brief has ROUNDS of its own (steps/coordinator.md, Rounds)."""
+def round_of(folder: Path, side: str, fixes: bool = False) -> int:
+    """Each side has ROUNDS full rounds, then one check of the fixes (steps/coordinator.md, Rounds)."""
     record = read_record(folder)
-    side = "plan" if stage == "plan" else "brief"
-    used = sum(1 for r in record["rounds"] if ("plan" if r["stage"] == "plan" else "brief") == side)
-    limit = ROUNDS + record.get("ordered", {}).get(side, 0)
+    ordered = record.get("ordered", {}).get(side, 0)
+    stage = f"{side} recheck" if fixes else side
+    used = sum(1 for r in record["rounds"] if r["stage"] == stage)
+    limit = (1 if fixes else ROUNDS) + ordered
     if used >= limit:
-        print(f"MARK: the {side}'s {limit} rounds are used. No further round is tried.")
+        print(f"MARK: the {side}'s {'check of the fixes is' if fixes else f'{limit} rounds are'} used. No further round is tried.")
         return 1
-    word, lines = judge(folder, stage)
-    if word not in ("PASS", "MARK") and used + 1 >= limit:
+    word, lines = judge(folder, side, fixes)
+    if not fixes and word != "PASS" and used + 1 >= limit:
         lines.append(f"round {limit} of {limit} for the {side} is used")
-        word = "MARK"
+        word = "MARK" if word == "PLAN" and side == "brief" else "FIXES"
     record["rounds"].append({"stage": stage, "result": word})
-    if stage == "brief":
+    if side == "brief":
         record["parts"] = len(check_brief.parts_of(folder)[1])
     write_record(folder, record)
-    print(f"{word}: round {used + 1} of {limit} for the {side}, {stage}")
+    print(f"{word}: {'the check of the fixes' if fixes else f'round {used + 1} of {limit}'} for the {side}")
     print("\n".join(lines))
     return 0 if word == "PASS" else 1
 
@@ -205,7 +213,7 @@ def lessons(work: Path) -> int:
     cited: dict[int, set[str]] = {}
     for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
         found: set[int] = set()
-        for name in ("Plan-Check.md", "Source-Check.md", "Recheck.md"):
+        for name in ("Plan-Check.md", "Source-Check.md", "Plan-Recheck.md", "Recheck.md"):
             if (folder / name).exists():
                 found |= source_faults(folder / name)[1]
         for stage in ("plan", "brief"):
@@ -232,8 +240,10 @@ def main(argv: list[str]) -> int:
         folder.mkdir(parents=True, exist_ok=True)
         write_record(folder, {"kind": rest[0], "parts": None, "rounds": [], "outcome": "", "usage": {}})
         return 0
-    if command in ("plan", "brief", "recheck") and not rest:
+    if command in ("plan", "brief") and not rest:
         return round_of(folder, command)
+    if command == "recheck" and rest in (["plan"], ["brief"]):
+        return round_of(folder, rest[0], fixes=True)
     record = read_record(folder)
     if command == "usage" and len(rest) == 2:
         record["usage"][rest[0]] = record["usage"].get(rest[0], 0) + int(rest[1])

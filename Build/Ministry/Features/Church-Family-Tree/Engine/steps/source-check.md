@@ -32,10 +32,11 @@ Read the brief and `Evidence.md`. Write `Source-Check.md`.
 3. Test the brief as a whole against bar 27, 28 and 29.
 4. Where you find a writer's error that the research left room for, add the wording to its Do not say list.
 5. Run `python checks/check_brief.py work/<slug>`. For each sentence past 25 words it lists, say whether it carries a chain of events or should be recast, and for each long paragraph, whether it holds one idea. A sentence or paragraph to recast is a bar 20 finding.
+6. Rule on each finding `Evidence.md` lists under Disputed, as On a mend says.
 
 ## On a mend
 
-Read the sentences `Evidence.md` lists as changed or added, with the sentence on either side of each. Write `Recheck.md`.
+For the check of the fixes (`steps/fixes.md`). Read the sentences listed as changed or added, with the sentence on either side of each.
 
 1. Test each with the tests above.
 2. Rule on each finding listed under Disputed: it stands, or it falls, with one line of reason. A finding that stands and was not mended counts as open.
