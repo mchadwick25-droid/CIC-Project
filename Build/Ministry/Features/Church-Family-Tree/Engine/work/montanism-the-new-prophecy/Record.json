@@ -74,7 +74,8 @@
     "tells-mend": 174664,
     "ai-skeptic": 24816,
     "tells-recheck": 164487,
-    "final-mend": 138188
+    "final-mend": 138188,
+    "final-check": 134664
   },
   "ordered": {
     "plan": 2
@@ -86,6 +87,7 @@
     "tells-mend": 174664,
     "ai-skeptic": 24816,
     "tells-recheck": 164487,
-    "final-mend": 138188
+    "final-mend": 138188,
+    "final-check": 134664
   }
 }
