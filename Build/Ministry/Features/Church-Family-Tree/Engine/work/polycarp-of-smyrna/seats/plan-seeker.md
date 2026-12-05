@@ -1,0 +1,11 @@
+seat: seeker
+story_or_list: story
+match: yes
+
+1. **Whose story is this?** It is the story of Polycarp, the bishop of Smyrna, an old church leader. He met Ignatius, a prisoner on the way to Rome, and wrote a letter to the church at Philippi. At the end, when he was very old, the crowd and the governor wanted him to curse Christ. He said no and was killed in the stadium at Smyrna. His church also matters here: they asked him to hide, they wrote down what happened, and they kept his bones and remembered the day each year.
+
+2. **What did these people care about most?** Staying faithful to Christ, even when it meant death. Polycarp would not curse "my King, who saved me" after serving him eighty-six years, and he would not swear by the emperor's spirit. They also cared about how the church lives day to day: giving to the poor quickly, not loving money, bringing back a leader who had fallen, and keeping the teaching handed down from the start. They cared for each other: he prayed for churches across the world, and he fed the men who came to take him.
+
+3. **Is it a story or a list?** A story, mostly. Part 2 is clearly a story: I could follow him from the city to the farm, to the stadium, to the fire, and I remember the food for the captors and the fire "for an hour." Part 1 is closer to a list. The letter comes as five things in a row (give to the poor, shun money, call back the elder, hold the word, copy Christ), and I heard them as a list, not as people acting. Part 1 also tells his death, then Part 2 tells the old man and his death again, so I heard the ending twice. I still say "story" for the whole, because the people act and I could retell it.
+
+4. **Does it match Center.txt?** Yes. The center is Polycarp: a long life given to Christ and to the churches, holding to the word handed down from the beginning, urging Philippi to mercy, honesty with money and Christ's endurance, and refusing to curse the King he served eighty-six years. My answer 1 names the same person, and my answer 2 has every part of it: the word handed down, giving to the poor, not loving money, copying Christ's endurance, and the eighty-six years and "my King." The center puts "to the churches" a little more in front than I did, but I had his care for the churches (his letter, his prayer for churches across the world), so I count it as a match.

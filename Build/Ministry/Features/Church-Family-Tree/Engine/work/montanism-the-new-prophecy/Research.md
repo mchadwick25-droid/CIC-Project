@@ -212,7 +212,7 @@ The map lists none of these, though each holds lines on the subject: Tertullian,
 | R123 | "μήτε τὰ ὑπ᾽ αὐτῶν λελαλημένα λόγῳ κρίναντες μήτε τοῖς κρῖναι δυναμένοις προσέχοντες, ἀλλ᾽ ἀκρίτως τῇ πρὸς αὐτοὺς πίστει προσφέρονται, πλεῖόν τι δι᾽ αὐτῶν φάσκοντες [ὡς] μεμαθηκέναι ἢ ἐκ νόμου καὶ προφητῶν καὶ τῶν εὐαγγελίων. ὑπὲρ δὲ ἀποστόλους καὶ πᾶν χάρισμα ταῦτα τὰ γύναια δοξάζουσιν, ὡς τολμᾶν πλεῖόν τι Χριστοῦ ἐν τούτοις λέγειν τινὰς αὐτῶν γεγονέναι." (OCR letters normalized) / English: "and they do not judge whatever statements are made by them, according to (the criterion of) reason; nor do they give heed unto those who are competent to decide; but they are heedlessly swept onwards, by the reliance which they place on these (impostors). And they allege that they have learned something more through these, than from law, and prophets, and the Gospels. But they magnify these wretched women above the Apostles and every gift of Grace, so that some of them presume to assert that there is in them a something superior to Christ." | From the Greek: "They do not test by reason what these women said, nor listen to those able to judge, but give themselves to their trust in them without judging. They claim they have learned something more through them than from the Law, the Prophets and the Gospels. They glorify these wretched women above the apostles and every gift of grace, so that some of them dare to say that something greater than Christ has come to be in them." | Told at Rome, early 3rd c. | S10, *Refutation* 8.19; Greek Wendland 17561-17571; anf05 13119-13127 | Documented as Hippolytus' charge. "Greater than Christ": Contested; he says only "some of them", and their own Tertullian says the prophets preach no other God and do not cut Christ off from God (R51) | Prophecy and Spirit; Opponents' charges | This brief, as Hippolytus' charge | not checked in this run |
 | R124 | "Those heretics, however, who are not baptized in the name of the Trinity, such as the *Bonosiaci* and the *Cataphrygæ*, because the former do not believe in Christ the Lord, and the latter with a perverse understanding believe a certain bad man, Montanus, to be the Holy Spirit, like unto whom are many others;—these, when they come to holy Church, are baptized, because what they received while in their error, not being in the name of the Holy Trinity, was not baptism." / Latin: "Hi vero heretici qui in Trinitatis nomine minime baptizantur, sicut sunt Bonosiaci et Catafrigae, quia et illi Christum dominum non credunt et isti sanctum Spiritum perverso sensu esse quendam pravum hominem Montanum credunt, quorum similes multi sunt alii, cum ad sanctam ecclesiam veniunt, baptizantur" (OCR letters normalized) | — | Rome, while Gregory was bishop (590-604), writing to bishops in Iberia | S41; npnf213 8035-8042; Latin Ewald-Hartmann 12199-12204 | Documented as Gregory's ruling; that they were still a body to be received at his time is what the letter assumes. That they did not baptize in the Trinity's name: Contested (Athanasius says they used the Names, R117; Basil says they baptized into Montanus or Priscilla, R76) | Worship; Conflict | Card | not checked in this run |
 | R125 | "Montanus, that mouthpiece of an unclean spirit, used two rich and high born ladies Prisca and Maximilla first to bribe and then to pervert many churches." | — | Told at Bethlehem, early 5th c. | S42, *Letter* 133.4; npnf206 27936-27938 | Documented as Jerome's charge, some two hundred years after; no source near the time says the women were rich and high-born. Compare Apollonius' charge of money and gifts (R18, R20) | Opponents' charges; Women | Card | not checked in this run |
-| R126 | "Montanus and Novatus would smile at this, for they contend that it is impossible to renew again through repentance those who have crucified to themselves the Son of God" · "So away with Novatus, who would not hold out a hand to the erring! perish Montanus and his mad women! Montanus, who would hurl the fallen into the abyss that they may never rise again." / Latin: "Montanus et Novatus hic rideant, qui contendunt non posse renovari per poenitentiam eos qui crucifixerunt sibimet Filium Dei" · "Facessat itaque Novatus errantibus non manus porrigens, Montanus cum insanis feminis prosternatur, iacentes in barathrum praecipitans, ne leventur." (OCR letters normalized) | — | Told at Bethlehem, late 4th c. | S42, *Against Jovinian* 2.3, npnf206 37639-37647, Latin PL23 22119-22124; *Against John of Jerusalem* 2, npnf206 40591-40601, Latin PL23 27526-27528 (endnotes left out) | Documented as Jerome's account of their refusal of pardon; agrees with their own oracle (R52) and Jerome's earlier letter (R80) | Discipline; Opponents' charges | Card | not checked in this run |
+| R126 | "Montanus and Novatus would smile at this, for they contend that it is impossible to renew again through repentance those who have crucified to themselves the Son of God" · "So away with Novatus, who would not hold out a hand to the erring! perish Montanus and his mad women! Montanus, who would hurl the fallen into the abyss that they may never rise again." / Latin: "Montanus et Novatus hic rideant, qui contendunt non posse renovari per poenitentiam eos qui crucifixerunt sibimet Filium Dei" · "Facessat itaque Novatus errantibus non manus porrigens, Montanus cum insanis feminis prosternatur, iacentes in barathrum praecipitans, ne leventur." (OCR letters normalized) | — | Told at Bethlehem, late 4th c. | S42, *Against Jovinian* 2.3, npnf206 37639-37647, Latin PL23 22119-22124; *Against John of Jerusalem* 2, npnf206 40591-40601, Latin PL23 27526-27529 (endnotes left out) | Documented as Jerome's account of their refusal of pardon; agrees with their own oracle (R52) and Jerome's earlier letter (R80) | Discipline; Opponents' charges | Card | not checked in this run |
 | R127 | "The blessed Cyprian takes Tertullian for his master, as his writings prove; yet, delighted as he is with the ability of this learned and zealous writer he does not join him in following Montanus and Maximilla." · "just as other heretics maintain that the Paraclete came into Montanus" / Latin of the second: "sicut aliae haereses paracletum in Montanum venisse contendunt" (OCR letters normalized) | — | Told at Bethlehem, late 4th to early 5th c. | S42, *Letter* 84.2, npnf206 18970-18972; *Against Vigilantius* 8, npnf206 40175-40177, Latin PL23 26977-26978 | Documented as Jerome reports it | Prophecy and Spirit; Spread | Card; Tertullian person brief | not checked in this run |
 | R128 | "Any one who has seen by how many schisms Ancyra, the metropolis of Galatia, is rent and torn, and by how many differences and false doctrines the place is debauched, knows this as well as I do. I say nothing of Cataphrygians, Ophites, Borborites, and Manichæans; for these are familiar names of human woe. Who ever heard of Passaloryncitæ, and Ascodrobi, and Artotyritæ, and other portents—I can hardly call them names—in any part of the Roman Empire? The traces of the ancient foolishness remain to this day." | — ("Passalorynchites" means "peg-nose people", the same sense Epiphanius gives for "Tascodrugites", R70) | Ancyra in Galatia, in Jerome's own day, late 4th c. | S42, *Commentary on Galatians*, preface to book 2, as the NPNF editor translates it; npnf206 47674-47698 (endnotes left out) | Documented (Jerome writes as one who had seen Ancyra; it agrees with the dispute there two centuries before, R7, and with the names in R70 and R75) | Spread; Worship | This brief | not checked in this run |
 | R129 | "But some, enticed by the prediction of false prophets, concerning whom both the true prophets and he himself had foretold, fell away from the knowledge of God, and left the true tradition. But all of these, ensnared by frauds of demons, which they ought to have foreseen and guarded against, by their carelessness lost the name and worship of God. For when they are called Phrygians, or Novatians, or Valentinians, or Marcionites, or Anthropians, or Arians, or by any other name, they have ceased to be Christians, who have lost the name of Christ, and assumed human and external names." / Latin: "nonnulli autem falsorum prophetarum uaticinio inlecti, de quibus et ueri prophetae et ipse praedixerat, exciderunt a doctrina dei et traditionem ueram reliquerunt. sed illi omnes daemonicis fraudibus inretiti … diuinum nomen et cultum per inprudentiam perdiderunt. cum enim Phryges aut Nouatiani aut Valentiniani aut Marcionitae aut Anthropiani seu quilibet alii nominantur, Christiani esse desierunt, qui Christi nomine amisso humana et externa uocabula induerunt." | — ("or Arians" is in the English but not in Brandt's Latin) | Early 4th c. | S43, *Divine Institutes* 4.30.8-10; Latin Brandt 22367-22368, 22387-22398; anf07 4372-4384 (footnotes left out) | Documented that he names the Phrygians among those he says lost the name Christian. That his "false prophets" means them: not said in the text | Conflict | Card | not checked in this run |
@@ -220,26 +220,26 @@ The map lists none of these, though each holds lines on the subject: Tertullian,
 
 ## Their own weight
 
-Their own sources: Tertullian (S8), the oracles of Montanus, Priscilla (Prisca), Maximilla and Quintilla or Priscilla as their opponents quote them, Proclus' words (S7), their own claims and charges as opponents report them (R8, R14, R17, R79), and Augustine's report of their reason for bread and cheese (R75).
+Their own sources: Tertullian (S8, now with R108-R111), the oracles of Montanus, Priscilla (Prisca), Maximilla and Quintilla or Priscilla as their opponents quote them, Proclus' words (S7), their own claims and charges as opponents report them (R8, R14, R17, R79), and Augustine's report of their reason for bread and cheese (R75).
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
-| Prophecy and the Spirit: the Paraclete speaking now, ecstasy, a line of prophets | 14 (R8, R12, R17, R32, R35, R39, R41, R47, R64, R65, R66, R67, R68, R79) | 13 (R2, R4, R13, R16, R29, R55, R57, R58, R63, R84, R95, R100, R101) |
-| Discipline: fasting, one marriage, no pardon for grave sin, veiled virgins | 7 (R40, R48, R49, R50, R51, R52, R53) | 4 (R18, R56, R90, R104) |
-| Martyrdom and not fleeing | 4 (R14, R36, R37, R38), and R54 if its editor was theirs | 3 (R15, R21, R102) |
-| Pepuza as Jerusalem; the city from heaven | 2 (R46, R72) | 2 (R25, R69) |
-| Belief about God | 2 (R44, R45) | 3 (R81, R83, R92) |
-| Their break with the other churches | 2 (R42, R43) | 11 (R5, R6, R7, R11, R26, R30, R31, R77, R78, R82, R103) |
-| Church order and worship | 1 (R75) | 6 (R10, R59, R70, R80, R93, R94) |
+| Prophecy and the Spirit: the Paraclete speaking now, ecstasy, a line of prophets | 17 (R8, R12, R17, R32, R35, R39, R41, R47, R64, R65, R66, R67, R68, R79, R108, R109, R112) | 16 (R2, R4, R13, R16, R29, R55, R57, R58, R63, R84, R95, R100, R101, R117, R123, R127) |
+| Discipline: fasting, one marriage, no pardon for grave sin, veiled virgins | 7 (R40, R48, R49, R50, R51, R52, R53) | 7 (R18, R56, R90, R104, R113, R122, R126) |
+| Martyrdom and not fleeing | 5 (R14, R36, R37, R38, R110), and R54 if its editor was theirs | 4 (R15, R21, R102, R130) |
+| Pepuza as Jerusalem; the city from heaven | 2 (R46, R72) | 3 (R25, R69, R121) |
+| Belief about God | 2 (R44, R45) | 4 (R81, R83, R92, R116) |
+| Their break with the other churches | 3 (R42, R43, R111) | 13 (R5, R6, R7, R11, R26, R30, R31, R77, R78, R82, R103, R115, R129) |
+| Church order and worship | 1 (R75) | 7 (R10, R59, R70, R80, R93, R94, R124) |
 | Women as prophets and leaders (shown apart; most of their own rows above are women's words: R12, R32, R35, R39, R40, R64, R67, R68, R72) | counted above | 4 (R19, R27, R73, R74) |
 | Origins and dates | 0 | 6 (R1, R3, R24, R28, R33, R34) |
-| Opponents' charges: greed, suicide, ritual blood, baptismal words | 0 | 9 (R9, R20, R22, R23, R62, R71, R76, R98, R105) |
-| Law, force, spread and end | 0 | 13 (R60, R61, R85, R86, R87, R88, R89, R91, R96, R97, R99, R106, R107) |
-| Total | 32, and R54 contested | 74 |
+| Opponents' charges: greed, suicide, ritual blood, baptismal words | 0 | 10 (R9, R20, R22, R23, R62, R71, R76, R98, R105, R125) |
+| Law, force, spread and end | 0 | 18 (R60, R61, R85, R86, R87, R88, R89, R91, R96, R97, R99, R106, R107, R114, R118, R119, R120, R128) |
+| Total | 37, and R54 contested | 92 |
 
 Each row is counted once, under its first theme.
 
-Where the surviving record is lopsided, and why: Almost every line from the movement's own people survives inside the books of opponents, who quoted only what they meant to refute. The one large body of their own writing is Tertullian's, from one city, Carthage, a generation or more after the Phrygian beginning; it speaks for the New Prophecy at Carthage, not for Phrygia. What their own record spends its words on is the Paraclete speaking now through prophets, and the stricter discipline he asked for: fasting, one marriage, no pardon for grave sins, standing firm in persecution. The Phrygian prophets' own words survive as about a dozen short oracles. Their books, which Hippolytus calls countless, are lost, and the 6th-century report says they were burned. Everything about money, scandal, suicide and ritual blood comes from enemies alone. Everything about their end comes from enemies alone. A catholic martyr account names one more of their people: Eutychian, held in the prison at Smyrna with catholic prisoners in 250 (R102).
+Where the surviving record is lopsided, and why: Almost every line from the movement's own people survives inside the books of opponents, who quoted only what they meant to refute. The one large body of their own writing is Tertullian's, from one city, Carthage, a generation or more after the Phrygian beginning; it speaks for the New Prophecy at Carthage, not for Phrygia. What their own record spends its words on is the Paraclete speaking now through prophets, and the stricter discipline he asked for: fasting, one marriage, no pardon for grave sins, standing firm in persecution. The Phrygian prophets' own words survive as about a dozen short oracles. Their books, which Hippolytus calls countless, are lost, and the 6th-century report says they were burned. Everything about money, scandal, suicide and ritual blood comes from enemies alone. Everything about their end comes from enemies alone. A catholic martyr account names one more of their people held in the prison at Smyrna with catholic prisoners in 250: Eutychian in the Greek (R102), the woman Macedonia in one Latin copy (R130). Outside Carthage and Asia, the only early witness is Clement at Alexandria, about 200, who knew their name "the new prophecy" and their word "Psychics" (R115).
 
 ## Dates, worded for the brief
 
@@ -258,7 +258,11 @@ Where the surviving record is lopsided, and why: Almost every line from the move
 | The persecutor's claim about the Cataphrygians, in the *Acts of Achatius* | "under the emperor Decius" | Rough | R105 |
 | Constantine's edict | "under Constantine" | Rough | R60 |
 | Epiphanius writes | "in the twelfth year of the emperor Valens, about 375" | Worked out | R64 |
-| Imperial laws | 383, 398, 405, 410, 415 | Fixed (consular dates) | R85-R89 |
+| Imperial laws | 383, 398, 405, 407, 410, 415, 423, 428 | Fixed (consular dates) | R85-R89, R118-R120 |
+| Clement at Alexandria knows "the new prophecy" | "around 200" | Rough | R115 |
+| The church at Thyatira goes over to them | Epiphanius gives no date, only that the church there grew again "after 112 years"; the brief should not turn this into a year | Rough | R114 |
+| Jerome sees the sects at Ancyra | "in the late 300s" | Rough | R128 |
+| Gregory rules that those who come from the Cataphrygians are baptized | "about 600, when Gregory was bishop of Rome" | Rough | R124 |
 | The last Tertullianists at Carthage join the catholic church | "some years before Augustine wrote, in his own time" | Rough | R91 |
 | Justinian's laws naming Montanists | 537 (town councillors), 545 (estates with a church) | Fixed (dated by the years after a consulship and of Justinian's reign) | R106, R107 |
 | Burning in the churches of Phrygia | "under the emperor Justinian" | Rough | R96 |
@@ -305,6 +309,8 @@ not checked in this run
 | rebaptism | baptizing again someone already baptized by another church |
 | Tertullianists | the Carthage congregation that kept Tertullian's name |
 | plectrum | the pick a player uses to strike a lyre's strings |
+| Apicius | a Roman remembered for his gluttony |
+| Pepyzites, Passalorynchites | outsiders' names: "the Pepuza people"; "peg-nose people" (the same sense as Tascodrugites) |
 | heresy, schism | a split over belief; a split over church order and fellowship |
 | Nazirite | someone under a vow to God who drinks no wine |
 | curiales, town councillors | the men of a city's council, who had to pay for and run its public duties |
@@ -335,6 +341,10 @@ not checked in this run
 | "The Montanists gave up the faith under Decius" | Only the persecutor Martianus says the Cataphrygians had turned to his rites, in a catholic account, to press Achatius. | R105 |
 | "Their prophets said, 'Do not come near me, for I am pure'" as their own oracle | Origen's wording, built from Scripture's words, known only in Rufinus' Latin. It is not a saying their own people are quoted as giving. | R104 |
 | "Justinian barred Montanists from public office" | His law of 537 made Montanists among the town councillors keep all the council's duties but gave them none of its honors or privileges. | R106 |
+| "The whole church of Thyatira became Montanist" in the narrator's voice | Epiphanius says so, as an opponent, about 375, of a time he does not date. No other source speaks of it. | R114 |
+| "They held their prophetesses greater than Christ" | Hippolytus says "some of them" said something greater than Christ came to be in the women; their own Tertullian says the prophets preached no other God and did not cut Christ off from God. | R51, R123 |
+| "They baptized in the name of Montanus" as fact | The witnesses differ: Basil says they baptized into Montanus or Priscilla; Athanasius says they used the Names; Gregory says they did not baptize in the Trinity's name. Tell each as his. | R76, R117, R124 |
+| "The laws ended the movement in 428" | The 428 law forbade them to meet or pray anywhere on Roman soil; later laws and reports show them still there under Justinian. | R120, R96, R106 |
 
 ## Not for the brief
 
@@ -348,6 +358,8 @@ What only a modern work says (seen in the translators' notes and chapter titles,
 - Otto's discussion of whether Athenagoras was a Montanist (Otto vol. 9, 15566 and following).
 - Hefele's and Tillemont's reconstructions of how the Montanists baptized (npnf214 10776-10806).
 - The translator's note dating Jerome's *Letter* 41 to 385 (npnf206 8281).
+- Ruinart's own note that they were called Phrygians or Cataphrygians because Montanus was born in Phrygia (Ruinart 21115-21119), and the ANF note to Lactantius that Montanus was "supposed to have been a native of Ardaba" and "gave himself out for the Paraclete" (anf07 4374).
+- The NPNF editors' notes on Jerome that the patriarch of the Montanists lived at Pepuza and that the sect awaited the millennial kingdom there (npnf206 47677-47683, quoting Robertson), and that Maximilla and Priscilla lived "circ. a.d. 150" (40596-40598).
 
 Rows rated Dominant Modern Reconstruction or Inferential-Thin: none of the rows in this file. One further late item is rated Inferential-Thin and kept out:
 
@@ -361,7 +373,7 @@ The census entry for this run holds identity only (dates "2nd-6th c.", region "P
 
 - "2nd c." beginning: held (R1, R33, R34).
 - "6th c.": held (R96, R97). The sources also go later: Theophanes reports Montanists under Leo III in the 700s (R99). The census's end date is narrower than the record.
-- "Phrygia, spreading": held. Spread is attested to Galatia (R7), Thrace (R27), Gaul and Rome by report (R30), Rome (R31), Carthage (S8), Cappadocia, Cilicia and Constantinople (R69).
+- "Phrygia, spreading": held. Spread is attested to Galatia (R7, and Ancyra still in the late 300s, R128), Thrace (R27), Gaul and Rome by report (R30), Rome (R31), Carthage (S8), Thyatira in Asia (R114), Cappadocia, Cilicia and Constantinople (R69). Alexandria knew of them (R115).
 - "Asia Minor" as the only region: the record also places the movement at Rome and Carthage (Italy and North Africa), and in Thrace.
 
 ## Waiting list
@@ -370,11 +382,11 @@ Whether each home below exists on the tree was not checked in this run.
 
 | A piece with no home yet | Rows | The home it needs |
 |---|---|---|
-| Tertullian's own life: his turn to the New Prophecy, his writings, his break, the Tertullianists | R35-R53, R82, R91 | Tertullian person brief |
+| Tertullian's own life: his turn to the New Prophecy, his writings, his break, the Tertullianists | R35-R53, R82, R91, R108-R111, R127 | Tertullian person brief |
 | Gaius' disputation with Proclus at Rome | R31, R32 | A story brief, or the card of a Roman entry |
 | Praxeas at Rome and the recalled letter of peace | R42 | A story brief, or the teaching segment (Praxeas' teaching) |
 | The editor of Perpetua's *Passion* and the "new visions" | R54 | Perpetua story brief |
 | The Paraclete's teaching on Father, Son and Spirit; the view after Noetus and Aeschines | R44, R45, R56, R59, R81 | Teaching segment |
 | The solar reckoning of Easter | R93 | Teaching segment |
-| Rebaptism of those who came from the Phrygians (Laodicea, Basil, Firmilian's Iconium synod, the canon at Constantinople) | R57, R76, R77, R78, R88 | Teaching segment, or a council brief for Laodicea |
+| Rebaptism of those who came from the Phrygians (Laodicea, Basil, Firmilian's Iconium synod, the canon at Constantinople, Athanasius, Gregory the Great) | R57, R76, R77, R78, R88, R117, R124 | Teaching segment, or a council brief for Laodicea |
 | The letter of the martyrs of Gaul to Asia, Phrygia and Rome | R30 | A Lyons and Vienne story brief |
