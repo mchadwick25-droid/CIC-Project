@@ -36,8 +36,8 @@ match: <yes|partly|no>
 ```
 
 1. **Retell it:** who or what this was, what happened, what it was about, and why the connection matters.
-2. **Story or list?** A list names sources in place of what happened, sums up and then tells the events again, or runs dated one-line events.
-3. **Whose story was it:** the people's, or their recorders'?
+2. **Story or list?** A list names sources in place of what happened, or runs dated one-line events. A summary before the telling is not a list.
+3. **On a tradition only. Whose story was it:** the people's, or their recorders'? On another kind write `whose: people`.
 4. **Did it talk down?** `Bar.md` line 23 defines it.
 5. **Did the narrator stay a witness?** See `Bar.md` line 24.
 6. **Only now open `Center.txt`.** Does your retelling match it?
