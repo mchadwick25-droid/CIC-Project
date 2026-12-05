@@ -1,12 +1,18 @@
 {
   "kind": "tradition",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 349909,
     "plan": 153144,
     "plan-seats": 130052,
-    "plan-check": 173164
+    "plan-check": 173164,
+    "plan-second-reading": 137617
   }
 }
