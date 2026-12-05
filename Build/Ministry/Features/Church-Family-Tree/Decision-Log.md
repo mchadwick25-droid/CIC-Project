@@ -7380,7 +7380,7 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 ## 2026-12-05 — E79-1 search names done
 
-**Done.** Six rows added (Great Awakening, Second Great Awakening, Cane Ridge, Chaldean Catholic Church on two entries, John of Leiden), data release 59. Opus round 1 held four rows whose basis did not show the link; they and the rest are in Open-Gaps 513.
+**Done.** Six rows added (Great Awakening, Second Great Awakening, Cane Ridge, Chaldean Catholic Church on two entries, John of Leiden), data release 59. Opus round 1 held four rows whose basis did not show the link; they and the rest are in Open-Gaps 514.
 ## 2026-12-05 — Brief Kit change order: shelf leads in the Library sweep, and confirmed leads carried back to the shelves (Mark)
 
 **Decided (Mark, 2026-12-05).** Mark: "we are finding the research on building briefs is missing things because several of the sources needed are attatched to other primary traditions. we need a way to identify all traditions that a source may inform while still living in the primary tradition." Shown a three-part plan (a mechanical finder, confirmed leads carried back as shelf rows, and a rule for the researcher), he said: "yes follow your recmmendation".
