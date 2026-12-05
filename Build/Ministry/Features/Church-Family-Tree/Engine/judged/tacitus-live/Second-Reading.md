@@ -1,4 +1,7 @@
-confirmed: 2, overturned: 2, partly: 0
+sentences: 26
+not_held: 2
+findings: 2
+bars: 1, 2
 
 Second reading of rows 2, 6, 7 and 24 of Source-Check.md. "Confirmed" means the first reader's finding stands as stated. "Overturned" means held lines support the sentence.
 

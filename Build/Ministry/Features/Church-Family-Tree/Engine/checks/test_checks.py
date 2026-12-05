@@ -149,9 +149,29 @@ def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys)
     assert capsys.readouterr().out.splitlines()[2:] == ["| 25 | one, two | |"]
 
 
-def test_a_sentence_not_held_blocks(tmp_path):
-    tally, folder = brief_folder(tmp_path, source=CLEAN_SOURCE.replace("not_held: 0\nfindings: 0\nbars:", "not_held: 1\nfindings: 1\nbars: 1"))
+FOUND_SOURCE = CLEAN_SOURCE.replace("not_held: 0\nfindings: 0\nbars:", "not_held: 1\nfindings: 1\nbars: 1")
+
+
+def test_a_source_finding_waits_for_the_second_reading(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    try:
+        tally.judge(folder, "brief")
+    except SystemExit as stop:
+        assert "Second-Reading.md" in str(stop)
+    else:
+        raise AssertionError("a source finding was counted with no second reading")
+
+
+def test_a_source_finding_that_stands_blocks(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    (folder / "Second-Reading.md").write_text(FOUND_SOURCE, encoding="utf-8")
     assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+def test_a_source_finding_that_falls_does_not_block(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    (folder / "Second-Reading.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.judge(folder, "brief")[0] == "PASS"
 
 
 def test_a_missing_seat_stops_the_count(tmp_path):
@@ -182,7 +202,9 @@ def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsy
         (folder / "seats-sonnet").mkdir(parents=True)
         (folder / f"{slug}.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
         (folder / "Verdict.md").write_text(f"verdict: {verdict}\ntalks_down: {talks_down}\n\nMark: words.\n", encoding="utf-8")
-        (folder / "Source-Check.md").write_text(CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 1\nbars: 15") if verdict == "failed" else CLEAN_SOURCE, encoding="utf-8")
+        source = CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 1\nbars: 15") if verdict == "failed" else CLEAN_SOURCE
+        for name in ("Source-Check.md", "Second-Reading.md"):
+            (folder / name).write_text(source, encoding="utf-8")
         for seat in SEATS:
             text = CLEAN_SEAT.replace("match: yes", "match:").format(seat=seat)
             (folder / "seats-sonnet" / f"brief-{seat}.md").write_text(text, encoding="utf-8")

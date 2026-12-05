@@ -93,13 +93,26 @@ def source_faults(path: Path) -> tuple[list[str], set[int]]:
     return lines, bars(head.get("bars", "")) if lines else set()
 
 
+SECOND = {"Plan-Check.md": "Plan-Second-Reading.md", "Source-Check.md": "Second-Reading.md", "Recheck.md": "Recheck-Second-Reading.md"}
+
+
+def standing_faults(folder: Path, report: str) -> tuple[list[str], set[int]]:
+    """A source finding counts only once the second reading has failed to overturn it (steps/second-reading.md)."""
+    if not source_faults(folder / report)[0]:
+        return [], set()
+    second = folder / SECOND[report]
+    if not second.exists():
+        raise SystemExit(f"{report} has findings and {second.name} is not written: run steps/second-reading.md")
+    return source_faults(second)
+
+
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, MEND or PLAN, the lines behind it)."""
     if stage == "recheck":
-        lines, _ = source_faults(folder / "Recheck.md")
+        lines, _ = standing_faults(folder, "Recheck.md")
         return ("MARK" if lines else "PASS"), lines
     report = "Plan-Check.md" if stage == "plan" else "Source-Check.md"
-    lines, cited = source_faults(folder / report)
+    lines, cited = standing_faults(folder, report)
     reports = seat_reports(folder, stage)
     missing = [seat for seat in SEATS if seat not in reports]
     if missing:
@@ -154,7 +167,7 @@ def judged(root: Path) -> int:
         verdict = header(folder / "Verdict.md")
         base: list[str] = []
         if (folder / "Source-Check.md").exists():
-            base += source_faults(folder / "Source-Check.md")[0]
+            base += standing_faults(folder, "Source-Check.md")[0]
         if check_brief.run(folder)[0]:
             base.append("check_brief.py: a hard limit is broken")
         for sitting in sorted(p.name for p in folder.iterdir() if p.is_dir() and p.name.startswith("seats")):

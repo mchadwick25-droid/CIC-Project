@@ -1,4 +1,7 @@
-confirmed: 1, overturned: 1, partly: 1
+sentences: 34
+not_held: 2
+findings: 4
+bars: 1, 3, 28
 
 Short names follow the Source Sheet: NC, EUS, NP3, SOC, ATH, MAR. Two files outside the sheet are cited for row 31: SYN-B = `synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt` and SYN-C = `synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt`. All files are in `cic/texts/`. SOZ lines are in the SOC file.
 

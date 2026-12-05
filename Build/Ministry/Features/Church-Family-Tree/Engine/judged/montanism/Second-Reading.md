@@ -1,6 +1,7 @@
-confirmed: 0
-overturned: 2
-partly: 0
+sentences: 29
+not_held: 0
+findings: 0
+bars: 
 
 # Montanism: second reading of Source-Check rows 7 and 8
 

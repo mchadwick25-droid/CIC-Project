@@ -7,7 +7,7 @@
 0. **Start.** `python checks/tally.py work/<slug> start <kind>`. Read `steps/batch.md`, Before a batch.
 1. **Research** (`steps/research.md`).
 2. **Plan** (`steps/plan.md`).
-3. **Plan test:** the source check and the six seats, side by side. Then `python checks/tally.py work/<slug> plan`.
+3. **Plan test:** the source check and the six seats, side by side; then the second reading (`steps/second-reading.md`) if the source check has a finding. Then `python checks/tally.py work/<slug> plan`.
 4. **Write** (`steps/write.md`), by the author who planned it.
 5. **Check:** the source check and the six seats, side by side, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the script.
 6. **Mend,** once, by the same author. Then the **recheck** by a fresh hand, and `python checks/tally.py work/<slug> recheck`.
@@ -18,7 +18,7 @@
 
 | Work | Model |
 |---|---|
-| Research, every rendering, the author, the source check, the recheck, the card check | Opus; the recheck at lower effort |
+| Research, every rendering, the author, the source check, the second reading, the recheck, the card check | Opus; the recheck at lower effort |
 | The six seats | Sonnet or Opus, as `steps/judged-set.md` settles |
 | The card, release, this thread | Sonnet |
 | A change applied word for word | Haiku |
@@ -30,7 +30,7 @@ How you run the thread, and what each hand is sent, is in `steps/thread.md`.
 
 `tally.py` prints one word.
 
-- **PASS.** On a plan: the plan check has no finding, no seat hears a list, and each seat's answers match the center. On a brief: no hard limit is broken; the source check leaves no sentence not held and no claim larger than its sources; no seat hears a list or a brief that talks down; each retelling matches the plan's center; and no three seats hear the writers' story, a broken witness, or a part one that is an episode.
+- **PASS.** On a plan: no source finding stands, no seat hears a list, and each seat's answers match the center. On a brief: no hard limit is broken; no source finding stands after the second reading; no seat hears a list or a brief that talks down; each retelling matches the plan's center; and no three seats hear the writers' story, a broken witness, or a part one that is an episode.
 - **MEND.** The findings go to the author in the checker's or the seat's own words, with the seats' rows as notes.
 - **PLAN.** A fault of form, bar 14 or 26: the brief goes back to the plan step.
 - **MARK.** The rounds are used and the brief has not passed.

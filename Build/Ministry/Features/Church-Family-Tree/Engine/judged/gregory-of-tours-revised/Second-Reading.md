@@ -1,4 +1,7 @@
-confirmed: 1, overturned: 1, partly: 1
+sentences: 16
+not_held: 2
+findings: 2
+bars: 3, 8
 
 Files: D = gregory-tours_history-of-the-franks-v2_dalton1927.txt; B = gregory-tours_history-of-the-franks-selections_brehaut1916.txt; L = gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt; F = paul-the-deacon_history-of-the-langobards_foulke1907.txt (all in cic/texts/). The research file is references.md, "Gregory of Tours" (Build/Ministry/Operations/Audits/2026-11-15_standard-v1-test/). Latin is quoted from L with its OCR errors read through.
 
