@@ -4,7 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
-match: pending
+match: yes
 
 1. **Retell it.** Part one, heard before the rest: In Phrygia in Asia Minor, in the second half of the 100s, a new convert called Montanus fell into trances and prophesied. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy, and believed the Paraclete, the Helper Jesus promised, was speaking now through them. They lived more strictly than other Christians. They kept extra fasts and put out anyone who remarried. They held up their martyrs as proof that the Spirit was with them, and they held Pepuza in Phrygia as the place where the heavenly Jerusalem would come down. The churches of Asia judged the prophecy false and put them out of communion. They answered that the world cannot receive the Paraclete. Tertullian at Carthage defended them. They spread to Rome, Carthage, Constantinople and beyond, while imperial laws pressed them harder. Under Justinian they were forced to give up their faith. Some burned themselves in their churches, and John of Asia burned the bones of Montanus at Pepuza. The connection that matters: this was a movement inside the church, sharing its faith in God, that claimed living prophecy from the Spirit and a stricter life. The wider church rejected it and the empire in the end destroyed it.
    Part one gave me the whole picture: the beginning, what they believed, how they lived, the break, the spread and the end. Parts two and three then went deeper. Part two covered the prophecy itself: the sayings in God's "I", the trance and the argument over it, Maximilla's "I am not a wolf", the Carthage sister's visions, and women clergy among the Quintillians at Pepuza. Part three covered the stricter life and the reason they gave for it: righteousness growing up to maturity through the Paraclete, one marriage as there is one God, and martyrdom.
@@ -16,6 +16,8 @@ match: pending
 4. **Did it talk down?** No. The sentences link causes and answers ("because they recognized and defended the Paraclete"; "Tertullian answered that a trance belongs to God's gift"). The thought on stages of righteousness is kept whole, not made simpler.
 
 5. **Did the narrator stay a witness?** Kept. Beliefs are told as theirs ("Their followers called it", "His followers said", "they said"). Opponents' charges are given to opponents ("One opponent charged them with greed"). The final burning is given to "a last report". The narrator neither defends nor condemns them. One phrase is noted in the table below ("Montanus and his women"), as it sounds slighting in the narrator's voice.
+
+6. **Does the retelling match Center.txt?** Yes. The center is that the Paraclete speaks again through new prophets, and that those who hear him live more strictly: more fasting, one marriage, standing firm in persecution. My retelling has the Paraclete speaking now through Montanus, Priscilla and Maximilla, and the stricter life of fasting, no remarriage and martyrs as proof. Part one gives the center in its second paragraph and fourth to fifth paragraphs, and part three opens on it almost word for word. Of the three marks of the stricter life, "stand firm when persecution comes" was the weakest in part one, where it comes only as "they held up their martyrs as proof". Part three makes it plain.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

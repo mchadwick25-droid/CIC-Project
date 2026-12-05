@@ -4,7 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
-match: (pending)
+match: yes
 
 1. **Retell it.**
 
@@ -22,7 +22,7 @@ Why it matters: this is the church's first great quarrel over whether the Spirit
 
 5. **Did the narrator stay a witness?** Kept. Their belief is told as their belief ("Their followers called it," "they said"), and the opponents' charges of greed and worse stories are named as opponents' charges. The condemnation is told as what the church in Asia did, not as the narrator's verdict, and their own reply is given. One phrase gave me pause: "the bones of Montanus and his women" sounds like the hostile source's dismissive wording rather than ours; if it is the chronicler's, it reads as the narrator's. Followers would recognize this account of themselves, and the ending under Justinian is told with weight, not judgment.
 
-6. (pending)
+6. **Does it match Center.txt?** Yes. The center is the Paraclete speaking again through new prophets, and those who hear him living more strictly: more fasting, one marriage, standing firm in persecution. My retelling holds all of it. Part one tells the first half plainly in its second paragraph and the strict life soon after. Part three opens on the three practices almost word for word. Part two carries the prophecy half. The martyrdom strand is the lightest in part one (one sentence on martyrs as proof), but the self-burnings at the end and part three's close make it land.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
