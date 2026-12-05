@@ -8,7 +8,8 @@ For the card writer: what this brief's work turned up that the card may not hold
 - How Rome was led: a later list names one bishop at each step from the apostles, while Rome's own letter and Hermas speak of overseers, deacons and elders; Ignatius urges the churches of Asia to do nothing without the bishop (R5, R24, R58, R69).
 - What Ignatius meant by Rome "presiding over love" (R31); the women called Danaids and Dircae (R2, R4); Telesphorus (R109).
 - Hermas on household troubles, rivalry, rich and poor, hospitable homes and bishops who protected widows (R59, R60, R61, R62, R63); elders told to visit the sick (R107); widows as God's altar (R33); Ignatius on widows and on slaves freed at the common fund's cost (R28).
-- Dionysius of Corinth: take back the fallen, lay no forced celibacy on believers (R83); Corinth reads Rome's letters on the Lord's day (R68).
+- Dionysius of Corinth: take back the fallen, lay no forced celibacy on believers (R83).
+- Sent to the card in Mark's mend, for room: Justin on lives changed by sharing and living beside other races (R46); "they love everyone, and everyone persecutes them" (R45); Anicetus letting Polycarp lead the thanksgiving at Rome (R76); Justin on abandoned babies (R47); those who sold themselves to feed others (R8).
 - Pliny on the spread to villages (R89); Lucian's mocking picture of prison visits, an outsider's satire (R84).
 - Ignatius and Polycarp against rival teachers (R25, R36).
 - Marriage with the bishop's approval (R29); the manual against abortion (R14); sharing in Barnabas (R101); workmen and old women (R105); Tatian on the poor taught free and girls singing at their spinning (R96); other household greetings (R27).
