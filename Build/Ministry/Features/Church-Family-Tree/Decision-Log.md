@@ -7399,3 +7399,8 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Done (Q1 a).** The 62 gap stories are the census's `stories` list (data release 60), after `movements`. The validator checks each story (id, fields, year, river, five-level confidence, sources, related entries, place label and countries, reader text) and fails if the map page's copy differs from the census or a published story goes missing. `engine.m6.cli atlas-sync` and `atlas-check` mirror the list into the page. No story text changed: the page file is byte for byte as it was. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-3-gap-stories/Record.md`.
 
 **Waiting.** Mark sees before and after screenshots before merge. The pull request stays a draft. Open-Gaps, "Eras 7 to 9 sweep, E79-3 gap stories in the census", 2026-12-05.
+## 2026-12-05 — E79-4 built: the named list, wording approved (Mark)
+
+**Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.
+
+**Approved (Mark, 2026-12-05).** Shown the method page's section and the data page's line as built, with three options (approve as written; name the 47 held items on the page too; change the wording), Mark chose "1": approved as written. The page names only the item with no source held; the 47 are given by count, and the data file names all 48.

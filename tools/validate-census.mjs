@@ -1128,6 +1128,41 @@ if (treeDir) {
   }
 }
 
+// --- items named with no source held: a name, where the sweep looked, and one plain fact about the Library ---
+{
+  const listPath = new URL("named-no-source.json", new URL(path, `file://${process.cwd()}/`)).pathname;
+  if (existsSync(listPath)) {
+    let nf;
+    try { nf = JSON.parse(readFileSync(listPath, "utf8")); } catch (e) { errs.push(`named-no-source.json: ${e.message}`); }
+    const rows = Array.isArray(nf) ? nf : nf?.rows;
+    if (nf && !Array.isArray(rows)) errs.push("named-no-source.json: holds no list of rows");
+    const windows = new Set(["era 7", "eras 8 and 9"]);
+    const allowed = new Set(["id", "name", "loggedIn", "sourceHeld", "heldFiles", "wanted"]);
+    const seen = new Set();
+    (rows ?? []).forEach((r, i) => {
+      const at = `named-no-source.json row ${i} (${r?.name ?? "no name"})`;
+      if (!r || typeof r.name !== "string" || !r.name.trim()) { errs.push(`${at}: no name`); return; }
+      for (const k of Object.keys(r)) if (!allowed.has(k)) errs.push(`${at}: field ${k} is not allowed (a named item says its name and whether a source is held, nothing more)`);
+      if (typeof r.id !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.id)) errs.push(`${at}: id must be lower-case words joined by hyphens`);
+      else if (seen.has(r.id)) errs.push(`${at}: the id ${r.id} is used twice`);
+      else seen.add(r.id);
+      if (!windows.has(r.loggedIn)) errs.push(`${at}: loggedIn must be one of ${[...windows].join(", ")}`);
+      if (typeof r.sourceHeld !== "boolean") { errs.push(`${at}: sourceHeld must be true or false`); return; }
+      if (r.sourceHeld) {
+        if (r.wanted != null) errs.push(`${at}: an item with a source held carries no wanted line`);
+        if (!Array.isArray(r.heldFiles) || !r.heldFiles.length) { errs.push(`${at}: a source held needs heldFiles`); return; }
+        for (const f of r.heldFiles) {
+          if (typeof f !== "string" || !f.startsWith("cic/texts/")) errs.push(`${at}: heldFile ${f} must be a cic/texts file`);
+          else if (!existsSync(f)) errs.push(`${at}: heldFile ${f} does not exist`);
+        }
+      } else {
+        if (r.heldFiles != null) errs.push(`${at}: an item with no source held carries no heldFiles`);
+        if (typeof r.wanted !== "string" || !r.wanted.trim()) errs.push(`${at}: an item with no source held says what source is wanted`);
+      }
+    });
+  }
+}
+
 // --- report ---
 warn.forEach(w => console.log("WARN  " + w));
 errs.forEach(e => console.log("ERROR " + e));
