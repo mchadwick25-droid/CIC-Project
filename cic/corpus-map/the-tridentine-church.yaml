@@ -1314,6 +1314,16 @@ works:
   note: Lea's English history of the Moriscos, Library of Congress copy. It sits on the nearest
     entry as context because S-113 is not on the tree. OCR good. Held for S-113.
   source_file: lea_moriscos-of-spain_1901.txt
+- row_id: lovat_life-of-the-venerable-louise-de-marillac_longmans1917--life-of-the-venerable-louise-de-marillac-1917
+  work: Life of the Venerable Louise de Marillac (Mademoiselle Le Gras) (1917)
+  author: lovat
+  locus: whole file
+  role: context
+  confidence: needs-ruling
+  note: Alice Lady Lovat's life of Louise de Marillac, in English, printing her letters at
+    length (the English is the author's, from the French); written long after the entry's
+    window, so context. OCR good. Held for S-27.
+  source_file: lovat_life-of-the-venerable-louise-de-marillac_longmans1917.txt
 - row_id: luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848--luis-de-granada-guia-de-pecadores-and-introduccion-del
   work: Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe
   author: luis-de-granada

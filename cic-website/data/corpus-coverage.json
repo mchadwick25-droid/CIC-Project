@@ -31541,6 +31541,14 @@
           "rights": "Public Domain (pd-us-by-date: published 1901, read on the title page at host line 94); the archive.org record carries possible-copyright-status \"The Library of Congress is unaware of any copyright restrictions for this item.\""
         },
         {
+          "work": "Life of the Venerable Louise de Marillac (Mademoiselle Le Gras) (1917)",
+          "author": "lovat",
+          "role": "context",
+          "confidence": "needs-ruling",
+          "source_file": "lovat_life-of-the-venerable-louise-de-marillac_longmans1917.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1917, read on the title page at host line 55); the volume prints no copyright notice, and the archive.org record carries no rights field, so the imprint date is the basis."
+        },
+        {
           "work": "Luis de Granada, Guía de pecadores and Introducción del símbolo de la fe",
           "author": "luis-de-granada",
           "role": "tradition",
