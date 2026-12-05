@@ -7421,3 +7421,21 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 | Council of Nicaea | 2 | Arius's own side is left out; the hostility in Constantine's Easter letter is left out (bar 28) |
 
 **Not tested.** The engine's own research step. The second reading on a plan or a mend. Whether a second reading ever wrongly overturns a true finding: no third hand has read these.
+
+## Brief engine trial step two: the engine builds one tradition and one person from scratch, heard blind against our best (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark: "we need to test the engine, not old stuff." Then: "one tradition and one person, but do a blind test against our best one or each per our latest review strategy. build from scratch without any insight to the current build. this will give us a before and after against our best."
+
+**This replaces** the signed design's step two (Scattered Households plus one thin-record tradition, Opus and Fable authors).
+
+**How it runs.**
+
+- The best of each kind is the live brief that came through both source readings with nothing standing: Montanism (tradition) and Polycarp (person).
+- The engine builds both subjects through its own steps, in `Engine/work/`. Every hand is told it may read only the engine's pages, the Library and the brief's own work folder. No hand may open the live brief, the earlier research sheets, the judged set or the website.
+- The research hand gets the subject's identity from the census (name, kind, dates, place) and nothing else from it.
+- `Engine/models/` is empty, so the author has no model briefs.
+- Each new brief then gets the same tests the live one got: source check, second reading, six Opus listeners, the script. Mark hears each pair without being told which is which.
+
+**Not in this run.** The tree-overlap check, the card, the card check and release.
