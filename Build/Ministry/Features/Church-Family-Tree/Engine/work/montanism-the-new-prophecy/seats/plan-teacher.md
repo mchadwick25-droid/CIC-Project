@@ -1,6 +1,6 @@
 seat: teacher
 story_or_list: story
-match: pending
+match: yes
 
 1. **Whose story is this?** It belongs to the followers of the New Prophecy. That means Montanus, Priscilla and Maximilla in Phrygia, the people who followed them there, and the later circle at Carthage around Tertullian. It follows them from the first trance at Ardabau to the last branch waiting at Pepuza and the burning churches under Justinian. The other churches and the bishops are there, but as the people who pushed back against them. The story is told from the side of the people who believed.
 
@@ -8,7 +8,7 @@ match: pending
 
 3. **Is it a story or a list?** A story, mostly. People act: Montanus falls into a trance, Maximilla speaks, supporters stop a bishop, a sister sees visions, and believers shut themselves in their churches and set them on fire. Two things pulled me toward "list", but not over the line. Part 1 runs through the whole history in quick one-act sentences and ends with the deaths under Justinian. Then Part 2 goes back to the early prophets, so the ending comes first and then the story goes back. Part 3 is mostly a run of practices (fasts, dry meals, one marriage, putting people out of communion). Each practice comes with its reason, though, so it still sounds like people with convictions and not a catalogue.
 
-4. **Do answers 1 and 2 match Center.txt?** (pending)
+4. **Do answers 1 and 2 match Center.txt?** Yes. The center is the Paraclete speaking again through new prophets, and those who hear him living more strictly: more fasting, one marriage, standing firm under persecution. My answer 2 has all three parts in the same order of weight, with the Spirit speaking first and the strict life following from it. My answer 1 names the hearers of that prophecy, the same people the center describes.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
