@@ -219,6 +219,7 @@ Second mend (coordinator's list): wording, pointers cut under `Length.md`, Point
 | 3 | 6 | 2 | Tertullian tells of other visions on such things. | (cut) | Bar 29: it hints and tells nothing; R108 to Told elsewhere | R108 |
 | 3 | 7 | 1 | At Carthage they kept fasts of their own, carrying fast days into the evening. | At Carthage they kept fasts of their own and continued fasting into the evening. | Wording; R51 "prolonging our Stations generally into the evening" (anf04 9777-9787) | R51 |
 | 3 | 9 | 1-2 | They shut out adulterers in the same way. Opponents answered that the church can forgive such sins. | They put adulterers out of communion too, and never took them back. An opponent answered that the church has the power to forgive sins. | Bar 15: what they were shut out from, and for how long (anf04 7268-7272); bar 25: one addressee, and his words as given (anf04 9468-9469) | R53, R52 |
+| 1 | 1 | 1 | People said, an opponent wrote, it began at Ardabau, a village where Mysia borders Phrygia, in Asia Minor. | It began, as an opponent heard it, at Ardabau, a village where Mysia borders Phrygia, in Asia Minor. | Mark: the sentence read awkwardly. R1: the writer, an opponent, says "there is said to be" and "they say" | R1; npnf201 29577-29618 |
 
 ## Disputed
 
