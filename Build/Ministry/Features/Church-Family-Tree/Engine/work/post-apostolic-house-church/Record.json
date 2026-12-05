@@ -1,0 +1,53 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "research": 254110,
+    "research-check": 177687,
+    "research-mend": 292495,
+    "author-plan": 152690,
+    "plan-seeker": 20291,
+    "plan-skeptic": 20485,
+    "author-plan2": 165662,
+    "plan2-seeker": 20191,
+    "plan2-skeptic": 20601,
+    "author-write": 214850,
+    "brief-reassessing": 23938,
+    "brief-teacher": 24617,
+    "brief-seeker": 25256,
+    "brief-scholar": 25632,
+    "brief-pastor": 25615,
+    "brief-skeptic": 25994,
+    "claims-check": 101875,
+    "source-check": 181790,
+    "author-mend": 249708,
+    "recheck": 138769,
+    "author-mend2": 286430,
+    "recheck2": 135406,
+    "author-mend3": 292241,
+    "author-mend3-review": 294865,
+    "recheck3": 98771
+  },
+  "ordered": {
+    "recheck": 1
+  }
+}

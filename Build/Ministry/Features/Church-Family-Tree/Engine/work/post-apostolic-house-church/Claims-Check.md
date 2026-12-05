@@ -1,0 +1,22 @@
+sentences: 89
+not_held: 9
+findings: 9
+bars: 4, 6, 22, 25
+
+| # | Sentence | Bar | Witness or table row it rests on | What a listener would wrongly take from it |
+|---|---|---|---|---|
+| 1 | "From near the end of the first century to the end of the second, Christians met like this, wherever each could." | 25, 4 | Justin at his trial (S8), speaking of Rome in his own day. Dates table: "near the end of the first century" belongs only to Rome's letter to Corinth (rough); the table has no row for "the end of the second century". | That one Roman's word about Rome in his own time describes how Christians met everywhere for a hundred years, over a span the Dates table does not give. |
+| 2 | "Rome's gifts also went out to churches in every city, and to believers in the mines." | 6 | Dionysius of Corinth (S12), a friend writing to thank Rome's bishop Soter, preserved by Eusebius. | That Rome's giving "in every city" is our fact, when it is one grateful church's praise in a letter to Rome. |
+| 3 | "At Corinth, because of one or two people, the church rose against its elders and removed men who had served without blame." | 6 | Rome's letter (S1), one side of the dispute; the Corinthians' own account is not held. | That the cause ("one or two people") and the elders' blamelessness are settled, when they are Rome's judgment in a letter written to rebuke Corinth. |
+| 4 | "The news reached even outsiders." | 6 | Rome's letter (S1) only. | That the scandal was public knowledge as a fact, when it is Rome's own claim, made to shame Corinth. |
+| 5 | "By an older tradition, the churches of Asia kept Easter on the date of the Jewish Passover, while others kept it only on a Sunday." | 6 | Polycrates of Ephesus (S15) claims the older tradition for Asia; Eusebius (S17), a later writer, narrates it so; the other side claimed its own custom from the apostles. The sources differ. | That Asia's custom was the older one, a disputed claim of one side told as the narrator's fact. |
+| 6 | "The same believer wrote that they love everyone, and everyone persecutes them." (and with it the next two sentences, "He gave his picture of them: …") | 22 | The list of charges (atheism, eating children, incest) is the Christian at Athens, Athenagoras (S11). "They love all, and are persecuted by all" and the soul image are the Epistle to Diognetus (S6), whose writer, place and date are not known, and whom the brief already brought in as "one believer, explaining Christians to an outsider". | That one Athenian wrote both, so that the soul image gains a place and an author the record does not give, and two witnesses become one. |
+| 7 | "At Athens, believers took a stranger home as a brother." | 6 | Aristides (S10), an insider's defence addressed to an emperor, describing Christians as a whole. | That this is a reported event among the Christians of Athens, when it is an apologist's praise of Christians in general, told to win a ruler. |
+| 8 | "When someone was poor and they had no food to spare, they fasted two or three days to feed him." | 6 | Aristides (S10), as in row 7. | That this fasting is the narrator's fact about real Athenian believers, when it is the apologist's own picture of his people. |
+| 9 | "At Rome, in the reign of Antoninus Pius, a woman who had learned Christ's teaching divorced her husband so as not to share in his wickedness." | 6 | Justin, Second Apology (S25), the only account; the husband's side is not held. | That the husband's "wickedness" is the narrator's verdict, when it is the blame of Justin, writing for her side. |
+
+Notes (not findings):
+
+1. "At Philippi, a former elder named Valens fell into greed." The blame rests on Polycarp alone (S4). He is named in the next sentence, so the voice is nearly heard; naming him in this sentence would close it.
+2. "In the cities of the second century, Christians who called themselves foreigners held to Christ when they were brought before a governor." The center's last clause, told again in the narrator's voice at the head of part three, where the part goes on to show Pliny's lapsed, Quintus and about ten at Lyons who gave way. Told once, it is the center. Told a second time as a general fact, it comes close to praise in the narrator's voice.
+3. "The newly baptized were led to where the believers were gathered." This is Justin's Rome (S7), but the sentence comes between two sentences about the manual and before "At Rome", so a listener may hear it as everywhere (bar 25). Putting "At Rome" first in this sentence would place it.
