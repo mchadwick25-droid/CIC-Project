@@ -1,4 +1,4 @@
-from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, river_cards_out_of_sync, sync_atlas, sync_roster
+from engine.m6.census_atlas_sync import LIVE_STATUS, eras_out_of_sync, river_cards_out_of_sync, stories_out_of_sync, sync_atlas, sync_roster
 
 
 def _census():
@@ -235,3 +235,11 @@ def test_card_layout_fields_sync_for_every_movement_and_leave_when_gone():
     emptied, changes = sync_atlas({"movements": [{"id": "t", "status": "Pre-Survey Candidate"}]}, new_movements[:1])
     assert not any(k in emptied[0] for k in layout)
     assert all(c.get("removed") for c in changes)
+
+
+def test_stories_out_of_sync():
+    census = {"stories": [{"id": "story-a", "text": "One."}]}
+    assert stories_out_of_sync(census, [{"id": "story-a", "text": "Two."}]) is True
+    assert stories_out_of_sync(census, []) is True
+    assert stories_out_of_sync(census, [{"id": "story-a", "text": "One."}]) is False
+    assert stories_out_of_sync({}, []) is False

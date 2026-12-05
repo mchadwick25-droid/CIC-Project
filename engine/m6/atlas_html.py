@@ -233,6 +233,16 @@ def read_river_cards(path) -> list[dict]:
     return json.loads(text[arr_start:arr_end])
 
 
+def read_stories(path) -> list[dict]:
+    """The embedded gap stories (the map's book icons); a page that does not hold the key holds none."""
+    text = open(path, encoding="utf-8").read()
+    try:
+        arr_start, arr_end = _find_array_span(text, '"stories":', from_const_data=True)
+    except ValueError:
+        return []
+    return json.loads(text[arr_start:arr_end])
+
+
 def _write_array(path, key: str, value: list, after: str | None = None) -> bool:
     """Replaces the embedded `key` array with `value`. A key the file does not hold yet is
     inserted straight after the `after` array, as the census orders its top-level keys."""
@@ -270,6 +280,12 @@ def write_river_cards(path, cards: list[dict]) -> bool:
     """Replaces the embedded riverCards array with `cards`, adding the key after eras if the file
     lacks it. Returns True if the file changed."""
     return _write_array(path, "riverCards", cards, after="eras")
+
+
+def write_stories(path, stories: list[dict]) -> bool:
+    """Replaces the embedded stories array with `stories`, adding the key after movements if the file
+    lacks it. Returns True if the file changed."""
+    return _write_array(path, "stories", stories, after="movements")
 
 
 def write_roster(path, movements: list[dict]) -> bool:

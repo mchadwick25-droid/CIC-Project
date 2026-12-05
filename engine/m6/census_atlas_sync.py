@@ -194,3 +194,8 @@ def river_cards_out_of_sync(census: dict, atlas_river_cards: list[dict]) -> bool
 def edges_out_of_sync(census: dict, atlas_edges: list[dict]) -> bool:
     """The Atlas's edges are a plain mirror of the census's, whole."""
     return census.get("edges", []) != atlas_edges
+
+
+def stories_out_of_sync(census: dict, atlas_stories: list[dict]) -> bool:
+    """The Atlas's gap stories are a plain mirror of the census's, whole."""
+    return census.get("stories", []) != atlas_stories
