@@ -41,7 +41,8 @@
     "plan-seats-4": 131227,
     "plan-fix-check": 94721,
     "research-rows": 77556,
-    "write": 301206
+    "write": 301206,
+    "plan-rewrite-fit": 20000
   },
   "ordered": {
     "plan": 2
