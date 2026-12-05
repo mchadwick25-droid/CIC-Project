@@ -44,7 +44,7 @@ The one list of what blocks. Every check judges against it, and each finding cit
 26. **Whose story.** Sentences about the writers in place of the people; a run of documents or witnesses, one to a paragraph; a tradition brief that tells a person's own story.
 27. **Their weight.** Proportions that differ from their own record's; an outsider's account setting them; something added to look unique, or something shared dropped to look different; a belief or practice told without the reason their sources give for it.
 28. **Whole.** Faith, generosity or daily life that the record holds, left out; force, coercion, conflict or wrongdoing left out; a reason cut before its act; or a held source on the subject that the research missed.
-29. **Home.** A piece told in full whose home is another brief; or a piece left out with no clause that points to its home.
+29. **Home.** A piece told in full whose home is another brief; a sentence only pointing elsewhere; a piece left out with no home listed.
 
 ## The card
 

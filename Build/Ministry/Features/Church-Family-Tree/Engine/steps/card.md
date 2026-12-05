@@ -10,9 +10,9 @@
 
 ## The card's text
 
-- Start from the existing card and keep what still holds. List each change in `Card_Edits.md` with its old words, new words and evidence.
+- Start from the existing card and keep what still holds. List each change in `Card_Edits.md`: old words, new words, evidence.
 - Add each quote with the brief's rendering and its printed wording as printed, and the sources the brief stands on.
-- Work in what the plan sent to the card, each item at its cited line.
+- Work in what the plan sent to the card, each at its cited line. Put the handover's Told elsewhere list under Connections.
 - Correct a statement only where a held source or the brief contradicts it. A claim with no support found stays, listed as not found.
 - The standard governs every text on the card and the entry's short texts. None repeats a claim the brief no longer makes.
 
@@ -25,7 +25,7 @@
 
 ## The timeline
 
-- It holds every part of the subject in time order, from all the research: a map of events, not a story.
+- It holds every part of the subject in time order, from all the research: a map, not a story.
 - A line is dated as `standard/rigor.md` dates it. Otherwise it says "date unknown" or gives the record's own phrase, and sits where it falls.
 - Every line carries its reference.
 - Lines are grouped in periods, each with a date and a one-line headline. Where one witness carries a period, name it once at the head.

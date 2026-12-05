@@ -7583,3 +7583,23 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Set by the thread, for Mark to change if he wishes.** The two plan seats are the seeker and the skeptic. A plan that fails is written again and tested once more before it goes to Mark. Kinds other than a tradition take the 2,000,000 ceiling.
 
 **Not yet tested.** The estimate of about 1.7 million tokens a brief. The first brief run in this order tests it.
+
+## Brief engine change order: the brief tells and never points; bar 29 (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** An outside review of the new Montanism brief flagged three sentences as interruptions: "who has his own page", "a teaching told in its own place", and "The reports tell of other customs among their women". Each was a pointing clause that bar 29 required for a piece the brief leaves out. Mark asked whether everything needs pointing when the supporting document is attached.
+
+**Ruling.** No. Mark: "agreed, write the change order".
+
+**What changed.**
+- `Engine/Bar.md`, line 29. Old: "A piece told in full whose home is another brief; or a piece left out with no clause that points to its home." New: "A piece told in full whose home is another brief; a sentence only pointing elsewhere; a piece left out with no home listed."
+- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. The brief tells and never points. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list no longer gets a clause in the brief.
+- `Engine/templates/Card-Handover.md`: a new section, Told elsewhere, with each piece, its rows and its home.
+- `Engine/steps/write.md`: the author fills that section. `Engine/steps/card.md`: the card carries the list under Connections.
+
+**Why.** The pointing clause was there so that nothing left out is lost and the listener knows more exists. The card and the page's links do both. Spoken aloud, a pointer tells the listener nothing about the subject.
+
+**Replaces.** The line in this date's small-plan entry that the pointing clause is written in the brief.
+
+**For the two trial briefs.** Their pointing clauses come out, and the pieces go under Told elsewhere, when either brief next goes to its author.

@@ -11,7 +11,7 @@
 5. Fill `Evidence.md` as you write.
 6. Run `python checks/check_brief.py work/<slug>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences).
 7. Re-read your work for the three faults (`standard/rigor.md`), then against each line of `Bar.md`.
-8. Fill `Card-Handover.md`.
+8. Fill `Card-Handover.md`. Under Told elsewhere, list every piece the plan sends out. The brief itself never points to another page.
 
 ## Mend
 
