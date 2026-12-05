@@ -4,16 +4,18 @@ One line for each sentence of the brief, in order.
 
 | Part | Paragraph | Sentence | Sentence opens | Rows | File and lines | Place and time of the source | Witness named aloud? Why |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1 | In Alexandria around 200, under the emperor | R5, R6, R10 | R5: anf02… 27476-27481 (Stromata I.1); R6: anf02… 27489-27495 (Stromata I.1); R10: npnf201… 33040-33086 (HE VI.6) | R5: Alexandria, Clement's years; R6: Egypt, before Clement wrote; R10: Alexandria, reign of Severus | Witness named: Clement, the person acting |
-| 1 | 1 | 2 | Without naming him, he called that teacher | R6, R7 | R6: anf02… 27489-27495 (Stromata I.1); R7: npnf201… 28701-28704 (HE V.11.2) | R6: Egypt, before Clement wrote; R7: Alexandria, Clement's years | No: Clement speaks; he does not name the teacher (R7), so the bee is left unnamed |
+| 1 | 1 | 1 | Clement taught the Christian faith in Alexandria | R10, R5 | R10: npnf201… 33040-33086 (HE VI.6); R5: anf02… 27476-27481 (Stromata I.1) | R10: Alexandria, reign of Severus; R5: Alexandria, Clement's years | No |
+| 1 | 1 | 2 | He had once gone looking for a | R6 | R6: anf02… 27489-27495 (Stromata I.1) | R6: Egypt, before Clement wrote | Witness: Clement's own words |
+| 1 | 1 | 3 | Without naming him, Clement called that teacher | R6, R7 | R6: anf02… 27489-27495 (Stromata I.1); R7: npnf201… 28701-28704 (HE V.11.2) | R6: Egypt, before Clement wrote; R7: Alexandria, Clement's years | No: Clement does not name the teacher (R7), so the bee is left unnamed |
 | 1 | 2 | 1 | Clement and the Christians he taught gave | R34, R47 | R34: anf02… 18722-18729 (Instructor I.1); R47: anf02… 15350-15351 (Exhortation I) | R34: Alexandria, Clement's teaching; R47: Alexandria, Clement's teaching | No |
 | 1 | 2 | 2 | In Clement's words, "The kind Word first | R34 | R34: anf02… 18722-18729 (Instructor I.1) | R34: Alexandria, Clement's teaching | Yes: Clement, quoted |
 | 1 | 2 | 3 | That training reached every part of life, | R34, R37, R40, R51, R41, R52 | R34: anf02… 18722-18729 (Instructor I.1); R37: anf02… 21225-21229 (Instructor II.1); R40: anf02… 26375-26378 (Instructor III.11); R51: origen… 76-76 (On First Principles IV.11, from the Greek); R41: anf02… 27881-27895 (Stromata I.5); R52: anf09… 20215-20223 (Letter to Gregory 1) | R34: Alexandria, Clement's teaching; R37: Alexandria, Clement's teaching; R40: Alexandria, Clement's teaching; R51: Alexandria, before Origen left; R41: Alexandria, Clement's teaching; R52: Written to a pupil, after Origen left Alexandria | No |
 | 1 | 3 | 1 | Their teachers and bishops wrote nearly all | R5, R60, R69 | R5: anf02… 27476-27481 (Stromata I.1); R60: npnf201… 32893-32925 (HE VI.4); R69: npnf201… 41084-41090 (HE VII.22.7) | R5: Alexandria, Clement's years; R60: Alexandria, persecution under Severus; R69: Alexandria, the plague after the war | No: the lopsided record, said once (Research, Their own weight) |
-| 1 | 3 | 2 | Eusebius, writing a century later, says Clement | R10 | R10: npnf201… 33040-33086 (HE VI.6) | R10: Alexandria, reign of Severus | Yes: Eusebius wrote a century on |
-| 1 | 4 | 1 | In that emperor's tenth year, about 202, | R14, R58 | R14: npnf201… 32523-32533 (HE VI.2.2); R58: npnf201… 32429-32460 (HE VI.1) | R14: Alexandria, the tenth year of Severus; R58: Alexandria, persecution under Severus | No |
+| 1 | 3 | 2 | Eusebius, writing a century later, says that | R10 | R10: npnf201… 33040-33086 (HE VI.6) | R10: Alexandria, reign of Severus | Yes: Eusebius wrote a century on |
+| 1 | 4 | 1 | About 202, in the tenth year of | R14, R58 | R14: npnf201… 32523-32533 (HE VI.2.2); R58: npnf201… 32429-32460 (HE VI.1) | R14: Alexandria, the tenth year of Severus; R58: Alexandria, persecution under Severus | No |
 | 1 | 4 | 2 | In Origen's own account, as Eusebius gives | R12 | R12: npnf201… 32670-32674 (HE VI.3.1) | R12: Alexandria, the tenth year of Severus | Yes: Eusebius gives Origen's lost account |
 | 1 | 4 | 3 | Pagans still came to the young Origen | R12, R15, R60 | R12: npnf201… 32670-32674 (HE VI.3.1); R15: npnf201… 32732-32733 (HE VI.3.3); R60: npnf201… 32893-32925 (HE VI.4) | R12: Alexandria, the tenth year of Severus; R15: Alexandria, reign of Severus; R60: Alexandria, persecution under Severus | No |
+| 1 | 4 | 4 | One was a woman, Herais, still preparing | R60 | R60: npnf201… 32893-32925 (HE VI.4) | R60: Alexandria, persecution under Severus | Yes: Origen's own phrase, as Eusebius gives it |
 | 1 | 5 | 1 | Origen left for Caesarea in Palestine about | R30 | R30: npnf201… 36331-36339 (HE VI.26) | R30: Alexandria, the tenth year of Alexander Severus | No |
 | 1 | 5 | 2 | Others tell why, and they differ. | R29, R124, R123, R125 | R29: npnf201… 33218-33230 (HE VI.8.4-5); R124: photius… 11479-11493 (Library 118, reporting Pamphilus's Apology); R123: epiphanius… 31299-31305 (Panarion 64.2); R125: severus-al-muqaffa… 10034-10046 | R29: Alexandria and Palestine; R124: Alexandria, Origen's last years there; R123: Alexandria, Origen's last years there, told about 375; R125: Alexandria, Origen's last years there, told in the tenth century | Yes: the sources differ |
 | 1 | 5 | 3 | His defender Pamphilus said bishops in Palestine | R124 | R124: photius… 11479-11493 (Library 118, reporting Pamphilus's Apology) | R124: Alexandria, Origen's last years there | Yes: Pamphilus, as Photius sums him up; the accounts differ |
@@ -28,7 +30,6 @@ One line for each sentence of the brief, in order.
 | 1 | 9 | 1 | Then plague swept the city. | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | No |
 | 1 | 9 | 2 | Most believers, Dionysius wrote, did not spare | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | Yes: Dionysius, so that 'most' stays his |
 | 1 | 9 | 3 | "They held on to each other, visited | R69 | R69: npnf201… 41084-41090 (HE VII.22.7) | R69: Alexandria, the plague after the war | Yes: Dionysius, quoted |
-| 1 | 9 | 4 | Some of the church's elders and deacons | R70 | R70: npnf201… 41106-41110 (HE VII.22.8) | R70: Alexandria, the plague | No |
 | 1 | 10 | 1 | Persecution returned in 303. | R80 | R80: anf06… 26607-26624 (Canon I) | R80: Alexandria, the fourth Easter of the Great Persecution | No: the persecution's start, 303, Widely Accepted (Research, Dates) |
 | 1 | 10 | 2 | At the fourth Easter of this Great | R80 | R80: anf06… 26607-26624 (Canon I) | R80: Alexandria, the fourth Easter of the Great Persecution | No |
 | 1 | 10 | 3 | In the persecution's ninth year, about 311, | R79 | R79: npnf201… 43215-43268 (HE VII.32.31) | R79: Alexandria, the Great Persecution | Yes: Eusebius gives the reason (npnf201 43262-43268) |
@@ -51,10 +52,10 @@ One line for each sentence of the brief, in order.
 | 2 | 7 | 1 | Some Christians, Clement wrote, refused marriage out | R90 | R90: anf02… 36966-36975 (Stromata III.18, in Latin) | R90: Alexandria, Clement's teaching | Yes: Clement's own charge against his opponents |
 | 2 | 7 | 2 | Against the first he said that the | R90, R89 | R90: anf02… 36966-36975 (Stromata III.18, in Latin); R89: anf02… 36050-36052 (Stromata III.6, in Latin) | R90: Alexandria, Clement's teaching; R89: Alexandria, Clement's teaching | No |
 | 2 | 7 | 3 | In illness, he wrote, a wife's care | R91 | R91: anf02… 34857-34861 (Stromata II.23) | R91: Alexandria, Clement's teaching | No |
-| 2 | 7 | 4 | A later teacher read Paul as openly | R121 | R121: anf06… 16012-16017 (Pierius, fragment I, kept in Jerome's letter to Pammachius, as the volume's note says) | R121: Alexandria, later third century | No |
+| 2 | 7 | 4 | Pierius, a later teacher in the city, | R121 | R121: anf06… 16012-16017 (Pierius, fragment I, kept in Jerome's letter to Pammachius, as the volume's note says) | R121: Alexandria, later third century | No: Pierius's own saying, kept by Jerome |
 | 2 | 8 | 1 | Around them the city honoured its own | R94 | R94: anf02… 16503-16510 (Exhortation IV) | R94: Alexandria, the city's own god, as Clement saw it | No |
 | 2 | 8 | 2 | Long after he left, Origen compared the | R97 | R97: anf04… 43862-43869 (Against Celsus III.30) | R97: Origen in Caesarea, late in life, comparing churches with their cities | No: Origen's own claim, told as his |
-| 2 | 9 | 1 | Half a century later, a bishop in | R112 | R112: anf06… 9695-9699 (Epistle to Basilides, Canon I) | R112: Egypt and Libya, the week before Easter, mid-third century | No |
+| 2 | 9 | 1 | Half a century after Clement, a bishop | R112 | R112: anf06… 9695-9699 (Epistle to Basilides, Canon I) | R112: Egypt and Libya, the week before Easter, mid-third century | No |
 | 2 | 9 | 2 | Believers kept the fast before Easter in | R112 | R112: anf06… 9695-9699 (Epistle to Basilides, Canon I) | R112: Egypt and Libya, the week before Easter, mid-third century | No |
 | 2 | 9 | 3 | He thought devout women would not come | R113 | R113: anf06… 9719-9735 (Epistle to Basilides, Canon II) | R113: Egypt and Libya, mid-third century | No |
 | 2 | 9 | 4 | Married couples could judge for themselves when | R114, R115 | R114: anf06… 9739-9744 (Epistle to Basilides, Canon III); R115: anf06… 9764-9766 (Epistle to Basilides, close) | R114: Egypt and Libya, mid-third century; R115: Egypt and Libya, mid-third century | No |
@@ -87,8 +88,8 @@ One line for each sentence of the brief, in order.
 | 3 | 8 | 1 | By his own account, Dionysius called their | R74 | R74: npnf201… 41343-41359 (HE VII.24.6-7) | R74: The villages of the Arsinoe district, Egypt; year not given | Yes: Dionysius's own account |
 | 3 | 8 | 2 | "If the argument convinced us," he wrote, | R75 | R75: npnf201… 41364-41369 (HE VII.24.8) | R75: Arsinoe district | Yes: Dionysius, quoted |
 | 3 | 8 | 3 | He still loved Nepos, he wrote, for | R73 | R73: npnf201… 41312-41318 (HE VII.24.4) | R73: Egypt, mid-third century | Yes: Dionysius's own account |
-| 3 | 8 | 4 | And the man who led the teaching, | R76 | R76: npnf201… 41374-41378 (HE VII.24.9) | R76: Arsinoe district | Yes: Dionysius's own report is the only account |
-| 3 | 9 | 1 | A century later the bishop Athanasius tied | R147 | R147: npnf204… 18871-18878 (On the Incarnation 57) | R147: Athanasius's teaching, Alexandria, fourth century | No |
+| 3 | 8 | 4 | In the end, he reports, Coracion, who | R76 | R76: npnf201… 41374-41378 (HE VII.24.9) | R76: Arsinoe district | Yes: Dionysius's own report is the only account; Coracion named as the row names him |
+| 3 | 9 | 1 | Later, the bishop Athanasius tied such reading | R147 | R147: npnf204… 18871-18878 (On the Incarnation 57) | R147: Athanasius's teaching, Alexandria, fourth century | No |
 | 3 | 9 | 2 | To know the Scriptures, he wrote, a | R147 | R147: npnf204… 18871-18878 (On the Incarnation 57) | R147: Athanasius's teaching, Alexandria, fourth century | No |
 
 ## Quotes
@@ -177,10 +178,32 @@ The first three columns are printed on the visitor's notes page as written.
 | 3 | | | Dionysius, a generation on, read the heretics' books as well, to refute them for himself. | (cut) | Length, after the findings; R99 goes to dionysius-of-alexandria | |
 | 3 | | | He set his own case for one ordered world beside Plato and Pythagoras, the Stoics and Heraclitus. | (cut) | Length, after the findings; R111 goes to dionysius-of-alexandria | |
 
+### Second mend
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 1 | (new) | Clement taught the Christian faith in Alexandria around 200, under the emperor Severus. | Review 3: opening hard to follow by ear | R10, R5 |
+| 1 | 1 | 2 | (new) | He had once gone looking for a teacher himself, and found rest with one hidden away in Egypt. | Review 3 | R6 |
+| 1 | 1 | 3 | Without naming him, he called that teacher a true Sicilian bee, who gathered from the meadow of the prophets and apostles and planted a knowledge that does not die. | Without naming him, Clement called that teacher a true Sicilian bee, who gathered from the meadow of the prophets and apostles and planted a knowledge that does not die. | Review 3 | R6, R7 |
+| 1 | 3 | 2 | Eusebius, writing a century later, says Clement had charge of teaching the faith, and among his pupils was a boy named Origen. | Eusebius, writing a century later, says that among Clement's pupils was a boy named Origen. | Length, after review 1 and 3 (Clement's charge of the teaching now in the opening) | R10 |
+| 1 | 4 | 1 | In that emperor's tenth year, about 202, persecution struck the city. | About 202, in the tenth year of Severus's reign, persecution struck the city. | Review 4, in part: the year leads; the reign stays (Disputed) | R14, R58 |
+| 1 | 4 | 4 | (new) | One was a woman, Herais, still preparing for baptism; Origen called her death a baptism by fire. | Review 1: Herais (R60) | R60 |
+| 1 | 6 | 1 | Heraclas, whom Origen left in charge of the teaching, soon became bishop, and Dionysius followed him in the third year of the emperor Philip, about 247. | Heraclas, whom Origen left in charge of the teaching, soon became bishop, and Dionysius followed him about 247, in the third year of the emperor Philip. | Review 4, in part: the year leads; the reign stays | R30, R31 |
+| 1 | 9 | | Some of the church's elders and deacons died this way. | (cut) | Length, after review 1 (Herais added): the lightest row, R70, goes to the card | R70 |
+| 1 | | | In Alexandria around 200, under the emperor Severus, a teacher named Clement wrote of how he had tracked down a teacher of his own, hidden away in Egypt, and found rest. | (cut) | Review 3: recast as part 1, paragraph 1, sentences 1-2 | R5, R6, R10 |
+| 2 | 7 | 4 | A later teacher read Paul as openly preaching the unmarried life. | Pierius, a later teacher in the city, read Paul as openly preaching the unmarried life. | Review 7: Pierius named (R121) | R121 |
+| 2 | 9 | 1 | Half a century later, a bishop in Libya asked Dionysius about such things. | Half a century after Clement, a bishop in Libya asked Dionysius about questions of daily life. | Review 9: 'such things' and 'Half a century later' had lost their reference | R112 |
+| 3 | 8 | 4 | And the man who led the teaching, he reports, gave it up before them all. | In the end, he reports, Coracion, who had led the teaching there, gave it up before them all. | Review 2: Coracion named; the story ends on his giving way (R76) | R76 |
+| 3 | 9 | 1 | A century later the bishop Athanasius tied such reading to a way of life. | Later, the bishop Athanasius tied such reading to a way of life. | Review 6: 'A century later' was loose | R147 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
+| Review 4: drop the reign-years and say only "about 202" | Taken in part. standard/rigor.md, Dates, and Bar.md line 4 require a date worked out from a reign to carry its own reckoning beside it ("in the tenth year of the emperor Severus, about 202"); only Mark changes that by change order. The year now comes first, so the listener hears it before the reign. |
+| Review 5: Serapis "in a temple on a headland" | Held as it stands. Clement says Ptolemy "placed it on the promontory which is now called Racotis; where the temple of Serapis was held in honour" (R94, `anf02…` 16507-16509). A headland is a promontory. |
+| Review 5: Peter beheaded for "his strict life and his open care for the churches" | Held as it stands. Eusebius: "he subjected himself to a more rigid discipline and cared in no secret manner for the general interest of the churches. On this account he was beheaded" (R79, `npnf201…` 43262-43268). |
+| Review 8: a caveat where the brief calls it a "school" | The brief does not call it a school. The one use of the word is "the ordinary school subjects" (part 3). Its account of Clement's and Origen's classrooms already names Eusebius, writing a century later (part 1, paragraph 3; part 3, paragraph 4). |
 | Teacher seat: whose is "writers" (bar 26 note, one seat) | Not taken as a finding: one seat, and bar 26 blocks only at three. The teachers here are the community's own voices; their sentences now tell what the people did and faced, and attribution was added only where the claims check asked for a witness. |
 | Scholar seat: Serapis's temple stood on a hill, not a headland (bar 20 note) | The sentence follows the research row: Clement says the statue was set on "the headland now called Rhacotis" (R94, `anf02…` 16503-16510). |
 

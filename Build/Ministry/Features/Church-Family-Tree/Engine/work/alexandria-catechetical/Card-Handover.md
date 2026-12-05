@@ -16,7 +16,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 - On First Principles in Rufinus's Latin, and his claim that Origen's books were altered (R49, R50, R135).
 - Photius's judgment of Clement's lost Outlines (R132).
 - Whether Origen's name stood in the 553 council's text (R88).
-- Dionysius's own picture of the pagans in the plague, and his own report of Coracion's change of mind (R71, R76).
+- Dionysius's own picture of the pagans in the plague (R71); some of the church's elders and deacons died nursing the sick (R70).
 - Achillas, placed over the teaching in Theonas's time (R33).
 - Demetrius's objection to a layman preaching before bishops, from Origen's earlier stay in Caesarea, after which he returned home (R107).
 - What Eusebius calls the school of the faithful, with Pantaenus in charge of it (R1, R2, R4).
@@ -52,7 +52,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The quarrel over Origen about 400: Theophilus, the monks of Nitria, Rufinus, Anastasius | R127, R135, R136 | a story | no: waiting list |
 | Origen named among heretics in 553 | R88 | second-council-of-constantinople-553 | yes |
 | Pierius's fame and end; Achillas | R32, R33, R130, R131 | the card | yes |
-| The pagans in the plague, as Dionysius saw them; Coracion's change of mind | R71, R76 | the card | yes |
+| Elders and deacons who died nursing the sick in the plague | R70 | the card | yes |
+| The pagans in the plague, as Dionysius saw them | R71 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -94,7 +95,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The brief says | How it is reached | Rows |
 |---|---|---|
 | around 200, under the emperor Severus | Eusebius dates Clement's Miscellanies to the reign of Severus from its own table of dates | R10 |
-| in that emperor's (Severus's) tenth year, about 202 | Counted from the start of Severus's reign | R14 |
+| about 202, in the tenth year of Severus's reign | Counted from the start of Severus's reign | R14 |
 | in the tenth year of a later emperor, Alexander Severus, about 231 | Counted from the start of his reign | R30 |
 | in the third year of the emperor Philip, about 247 | Counted from the start of Philip's reign | R31 |
 | about 249, a year before the emperor Decius's decree | Counted back from the decree of 250 | R62 |
@@ -102,7 +103,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | then (the plague, after the exile) | Eusebius's order of chapters, in the years of Gallienus; no year | R69 |
 | persecution returned in 303; at the fourth Easter of this Great Persecution, about 306 | Counted from the persecution's start in 303 | R80 |
 | in the persecution's ninth year, about 311 | Counted from 303 | R79 |
-| half a century later | Dionysius as bishop from about 247, after Clement about 200 | R31, R10 |
+| half a century after Clement | Dionysius as bishop from about 247, after Clement about 200 | R31, R10 |
 
 ## Census leads the sources do not hold
 
