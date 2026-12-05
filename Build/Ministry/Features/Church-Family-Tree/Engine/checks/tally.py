@@ -29,6 +29,7 @@ SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 ROUNDS = 3
 SEVERAL = 3
 TELLING = 110
+PLAN_WORDS = 1200
 FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -146,14 +147,20 @@ def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]
     return "MEND", lines + alarms
 
 
+def words_in(text: str) -> int:
+    return sum(1 for token in text.split() if re.search(r"[A-Za-z0-9]", token))
+
+
 def telling_faults(folder: Path) -> list[str]:
-    """A part whose short telling runs past TELLING words will not fit its 525 (steps/plan.md, Length.md)."""
+    """A part told past TELLING words will not fit its 525; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
     path = folder / "Short-Telling.txt"
     if not path.exists():
         raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
     parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
-    counts = [sum(1 for token in part.split() if re.search(r"[A-Za-z0-9]", token)) for part in parts]
-    return [
+    counts = [words_in(part) for part in parts]
+    plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
+    long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
+    return long_plan + [
         f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
         for n, words in enumerate(counts, 1)
         if words > TELLING

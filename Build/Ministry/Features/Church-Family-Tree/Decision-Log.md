@@ -7525,3 +7525,20 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why 110.** In the trial, tellings of 115 to 154 words a part gave parts of 700 words and more.
 
 **For the two trial briefs.** Each author writes its plan again by weight to fit, inside the usual top, and the plan is tested again. The briefs already written are set aside unread by any checker.
+
+## Brief engine change order: the plan is small, and its test settles only what a plan settles (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans failed the one check of their fixes (`Engine/work/polycarp-of-smyrna/Plan-Recheck-Second-Reading.md`, four findings; `Engine/work/montanism-the-new-prophecy/Plan-Recheck-Second-Reading.md`, five). In every round all six seats heard each short telling as a story that matched its center, or came to after one mend. In every round the source check found about five new faults, nearly all in the plan's notes on what each row would be used for, and each mend made about as many again. The two plans had grown to 3,800 and 4,266 words. Usage stood near 4.2 and 4.9 million tokens with no tested brief.
+
+**Ruling.** Offered (a) a small plan tested only for what a plan settles, (b) one more plan round as it was, or (c) stopping the trial, Mark chose "A".
+
+**What changed.**
+- `Engine/steps/plan.md`, `Engine/templates/Plan.md`: a plan runs to 1,200 words at most. It names rows by number and never retells one. The out table names each piece and its home; the pointing clause is written in the brief.
+- `Engine/steps/source-check.md`, On a plan: the checker tests the center, the weights, the short telling and what is out, and nothing else. Rows are tested on the brief.
+- `Engine/checks/tally.py`: the plan test fails a plan past 1,200 words (`PLAN_WORDS`).
+
+**Why.** The plan's notes were a second draft of the brief that no listener hears. The brief says the same things in its final words and has its own three rounds of source checking, so the same claims were checked twice, and the first check could not finish.
+
+**For the two trial briefs.** Both plans go forward as they stand. Each author gets the findings that still stand as a list to mend while writing, and the brief's source checker is told to test each by name.

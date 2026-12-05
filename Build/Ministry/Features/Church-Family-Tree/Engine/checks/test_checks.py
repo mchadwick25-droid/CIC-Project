@@ -276,3 +276,17 @@ def test_a_part_told_too_long_fails_the_plan(tmp_path):
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
+
+
+def test_a_plan_that_retells_its_rows_fails(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Plan-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    for seat in SEATS:
+        (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("word " * 100, encoding="utf-8")
+    (folder / "Plan.md").write_text("word " * 1200, encoding="utf-8")
+    assert tally.judge(folder, "plan")[0] == "PASS"
+    (folder / "Plan.md").write_text("word " * 1201, encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PLAN" and any("Plan.md has 1201 words" in line for line in lines)
+
