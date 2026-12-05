@@ -51,7 +51,8 @@
     "tells-mend": 146530,
     "ai-skeptic": 25609,
     "tells-recheck": 134302,
-    "final-mend": 134444
+    "final-mend": 134444,
+    "final-check": 135837
   },
   "reported": {
     "research": 255639,
@@ -80,7 +81,8 @@
     "tells-mend": 146530,
     "ai-skeptic": 25609,
     "tells-recheck": 134302,
-    "final-mend": 134444
+    "final-mend": 134444,
+    "final-check": 135837
   },
   "ordered": {
     "recheck": 1
