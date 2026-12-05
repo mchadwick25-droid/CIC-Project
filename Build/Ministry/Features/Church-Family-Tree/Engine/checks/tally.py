@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_brief  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
-ROUNDS = 3
+ROUNDS = 2
 SEVERAL = 3
 FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
@@ -143,19 +143,22 @@ def write_record(folder: Path, record: dict) -> None:
 
 
 def round_of(folder: Path, stage: str) -> int:
+    """The plan has ROUNDS rounds and the brief has ROUNDS of its own (steps/coordinator.md, Rounds)."""
     record = read_record(folder)
-    if len(record["rounds"]) >= ROUNDS:
-        print(f"MARK: {ROUNDS} rounds are used. No fourth round is tried.")
+    side = "plan" if stage == "plan" else "brief"
+    used = sum(1 for r in record["rounds"] if ("plan" if r["stage"] == "plan" else "brief") == side)
+    if used >= ROUNDS:
+        print(f"MARK: the {side}'s {ROUNDS} rounds are used. No further round is tried.")
         return 1
     word, lines = judge(folder, stage)
-    if word not in ("PASS", "MARK") and len(record["rounds"]) + 1 >= ROUNDS:
-        lines.append(f"round {ROUNDS} of {ROUNDS} is used")
+    if word not in ("PASS", "MARK") and used + 1 >= ROUNDS:
+        lines.append(f"round {ROUNDS} of {ROUNDS} for the {side} is used")
         word = "MARK"
     record["rounds"].append({"stage": stage, "result": word})
     if stage == "brief":
         record["parts"] = len(check_brief.parts_of(folder)[1])
     write_record(folder, record)
-    print(f"{word}: round {len(record['rounds'])} of {ROUNDS}, {stage}")
+    print(f"{word}: round {used + 1} of {ROUNDS} for the {side}, {stage}")
     print("\n".join(lines))
     return 0 if word == "PASS" else 1
 

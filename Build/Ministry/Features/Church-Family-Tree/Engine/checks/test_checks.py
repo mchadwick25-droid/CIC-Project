@@ -185,14 +185,22 @@ def test_a_missing_seat_stops_the_count(tmp_path):
         raise AssertionError("a brief with five seats was counted")
 
 
-def test_the_third_round_goes_to_mark_and_a_fourth_is_refused(tmp_path):
+def test_the_second_round_goes_to_mark_and_a_third_is_refused(tmp_path):
     tally, folder = brief_folder(tmp_path, {"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
-    for _ in range(3):
+    for _ in range(2):
         assert tally.main(["tally", str(folder), "brief"]) == 1
     record = json.loads((folder / "Record.json").read_text())
-    assert [r["result"] for r in record["rounds"]] == ["MEND", "MEND", "MARK"]
+    assert [r["result"] for r in record["rounds"]] == ["MEND", "MARK"]
     assert tally.main(["tally", str(folder), "brief"]) == 1
-    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 3
+    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 2
+
+
+def test_the_plans_rounds_do_not_use_the_briefs(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    record = json.loads((folder / "Record.json").read_text())
+    record["rounds"] = [{"stage": "plan", "result": "PLAN"}, {"stage": "plan", "result": "PASS"}]
+    (folder / "Record.json").write_text(json.dumps(record), encoding="utf-8")
+    assert tally.main(["tally", str(folder), "brief"]) == 0
 
 
 def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsys):

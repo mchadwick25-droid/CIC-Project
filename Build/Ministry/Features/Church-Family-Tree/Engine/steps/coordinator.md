@@ -35,6 +35,6 @@ How you run the thread, and what each hand is sent, is in `steps/thread.md`.
 - **PLAN.** A fault of form, bar 14 or 26: the brief goes back to the plan step.
 - **MARK.** The rounds are used and the brief has not passed.
 
-## Three rounds
+## Rounds
 
-Every plan test, check and recheck is a round, and a brief has three in all. After the third, a brief that has not passed goes to Mark with its reports. There is no fourth.
+The plan has two rounds: its test, and the test of the plan written again. The brief has two of its own: its check and its recheck. Either that fails its second round goes to Mark with its reports.

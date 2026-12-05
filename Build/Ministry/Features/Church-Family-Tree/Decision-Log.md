@@ -7441,3 +7441,15 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Not in this run.** The tree-overlap check, the card, the card check and release.
 
 **Added the same day.** Mark: "make sure they are written and reviewed independently, all tests before we compare". So: the author of one subject does not see the other; each checker and listener is a fresh hand that sees one text and no other report; no hand that tests a new brief sees the live one; and the new and live briefs are set side by side only after every test on the new brief is finished and its results are fixed in the work folder.
+
+## Brief engine change order: the plan and the brief each have two rounds (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked how the rounds should be counted, Mark chose "a": the plan and the brief each get their own rounds, two for the plan and then two for the brief.
+
+**What changed.** `Engine/steps/coordinator.md`, Rounds, and `Engine/checks/tally.py`. Before, a brief had three rounds in all and every plan test used one. Now a plan's rounds do not use the brief's. A plan or a brief that fails its second round goes to Mark.
+
+**Why.** In trial step two, Polycarp's plan failed its test twice on real faults. Under three rounds in all, a third plan test would have left no round to check the brief itself.
+
+**What it does not settle.** Polycarp's plan has now used both of its rounds, so under this rule it goes to Mark. Also found in the same run and not yet ruled on: the engine has no written step for a check that finds the research missed a held source; and at a plan test the listeners must be given the center as a separate file, opened only after their first answers.
