@@ -70,7 +70,8 @@
     "seat-reassessing": 27000,
     "seat-skeptic": 27000,
     "source-check": 200000,
-    "second-reading": 150000
+    "second-reading": 150000,
+    "mend": 120000
   },
   "ordered": {
     "plan": 2
