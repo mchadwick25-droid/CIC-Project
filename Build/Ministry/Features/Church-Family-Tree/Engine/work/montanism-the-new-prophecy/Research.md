@@ -43,6 +43,10 @@ Names. The census spells only the movement's names: "Montanism", "the New Prophe
 | S31 | Michael the Syrian, *Chronicle* (French tr. Chabot), retelling John of Ephesus | Syria, 12th c., retelling a 6th-c. account | Later writer, hostile | `michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt` |
 | S32 | Theophanes, *Chronicle* (Latin column, PG 108) | Constantinople, early 9th c. | Later writer | `theophanes-confessor_chronographia-pg108-grc-lat_migne1863.txt` |
 | S33 | *Libellus Synodicus*, as Routh quotes it | Late Byzantine compilation | Later writer | Routh vol. 1 |
+| S34 | *Martyrdom of Pionius* 11.2 | Smyrna; the martyrdom dated by the consuls of 250, under Decius (Gebhardt 5655-5658); the account says Pionius left a writing of his own (4797-4803); some 80 to 95 years after Montanus began | Outsiders: a catholic martyr account | Greek `acta-martyrum-selecta_gebhardt1902.txt` (OCR); the Latin in `ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt` 21096-21099 lacks the line on Eutychian, which Ruinart's note gives from the Bollandists (21113-21115) |
+| S35 | Origen, *Commentary on Titus*, quoted in Pamphilus' *Apology for Origen* | Origen, first half of the 3rd c.; where he wrote it the file does not say; held only in Rufinus' Latin of Pamphilus | Opponent | `origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857.txt`; also `origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt` |
+| S36 | *Acts of Achatius* (the dispute of Achatius with Martianus) | Under Decius, dated "the fourth day before the Kalends of April" (Gebhardt 5898-5899); the place not named in this text (Ruinart's copy reads "of the region of Antioch", apparatus 5699-5701) | Outsiders: a catholic martyr account; the line on the subject is the persecutor's | `acta-martyrum-selecta_gebhardt1902.txt` |
+| S37 | Justinian, *Novels* 45 and 131 | Constantinople, 537 and 545 | Ruler, hostile | `justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895.txt` (Latin readable; Greek garbled in the OCR) |
 
 ## Not held
 
@@ -53,6 +57,8 @@ Names. The census spells only the movement's names: "Montanism", "the New Prophe
 - The Latin of Tertullian, *On Flight* 9 and 11: the Oehler OCR does not yield it. English only.
 - Inscriptions from Phrygia: none held.
 - No source in Syriac, Coptic or Armenian on the movement found in the Library apart from S31 (in French).
+- Justinian's *Code* (*Codex Iustinianus*): not held. Only his *Novels* (S37).
+- Origen's Greek of the passage on the Cataphrygians (S35): not held. Only Rufinus' Latin.
 
 ## Rows
 
@@ -157,6 +163,14 @@ Names. The census spells only the movement's names: "Montanism", "the New Prophe
 | R97 | "Dans le pays de Phrygie, il y a un lieu appelé Pépouza où les Montanistes avaient un évêque et des clercs ; ils l'appelaient Jérusalem … Jean d'Asie s'y rendit et fit brûler leur synagogue, sur l'ordre de l'empereur. On trouva dans cette maison un grand reliquaire de marbre … Sur le dessus était écrit : « De Montanus et de ses femmes ». … et Priscilla, qui avaient des lames d'or sur la bouche. … Et on brûla les ossements. — Les Montanistes firent entendre des gémissements et des pleurs. « Maintenant, disaient-ils, le monde est ruiné et va périr. » — On trouva aussi leurs livres honteux et on les brûla. La maison fut purifiée et devint une église." | "In Phrygia there is a place called Pepuza, where the Montanists had a bishop and clergy; they called it Jerusalem … John of Asia went there and had their meeting-house burned, on the emperor's order. In the building they found a large marble reliquary … On the top was written: 'Of Montanus and his women.' … and Priscilla, who had plates of gold on their mouths. … And the bones were burned. The Montanists wailed and wept. 'Now,' they said, 'the world is ruined and will perish.' Their books were found too, and burned. The house was purified and became a church." | Pepuza, under Justinian | S31, retelling John of Ephesus; Michael file 20584-20653 | Documented as John of Ephesus' report, at 600 years' remove in this copy; the charge in the same passage that "they killed Christians" there (20587): Contested | End; Pepuza; Law and force | This brief | not checked in this run |
 | R98 | "Ses partisans … répandaient faussement le bruit que ses ossements chassaient les démons … L'empereur écrivit à l'évêque de l'endroit. Celui-ci fit creuser profondément et retirer les ossements de Montanus et ceux de ses femmes, pour les brûler. Alors, les Montanistes vinrent trouver l'évêque pendant la nuit, et lui donnèrent cinq cents dariques d'or ; ils emportèrent les ossements" | "His followers … spread the report that his bones drove out demons … The emperor wrote to the local bishop, who had the bones of Montanus and his women dug up to burn them. Then the Montanists came to the bishop at night and gave him five hundred gold darics, and they carried the bones away" | Pepuza, under Justin, before R97 | S31; Michael file 20662-20675 | Contested (late copy; the healing claim told as a lie by a hostile writer) | End; Worship | Card | not checked in this run |
 | R99 | "Montanistas ad baptismum subeundum coegit. … Montanistae vero sibi ipsis finem vaticinati die constituta domos errori suo deputatas ingressi, vivos sese combussere." | "[The emperor Leo] forced the Montanists to receive baptism. … The Montanists, foretelling their own end, went into the houses given over to their faith on an appointed day and burned themselves alive." | The empire, under Leo III | S32, Theophanes; PG108 72454, 72598-72600 (Latin column, OCR) | Documented as Theophanes reports it, a later writer about a century after | End; Law and force | This brief | not checked in this run |
+| R100 | "But the false prophet falls into an ecstasy, in which he is without shame or fear. Beginning with purposed ignorance, he passes on, as has been stated, to involuntary madness of soul. … They cannot show that one of the old or one of the new prophets was thus carried away in spirit." | — | Asia | S2 in S1 5.17.2-3; npnf201 30100-30107 | Documented that the opponent argued it. Whether a true prophet speaks in ecstasy: Contested (R47 holds that ecstasy belongs to grace) | Prophecy and Spirit | Card | not checked in this run |
+| R101 | "Neither can they boast of Agabus, or Judas, or Silas, or the daughters of Philip, or Ammia in Philadelphia, or Quadratus, or any others not belonging to them." | — | Asia; the earlier prophets of Acts, of Philadelphia, and Philip's daughters | S2 in S1 5.17.3; npnf201 30108-30119 (endnotes left out) | Documented (they named the earlier prophets, Philip's daughters among them, as their forerunners; the opponent denies they belong to them). Agrees with R17, R32, R73, R79 | Prophecy and Spirit | This brief | not checked in this run |
+| R102 | "εἰσελθόντες δὲ εὗρον κατακεκλεισμένον πρεσβύτερον τῆς καθολικῆς ἐκκλησίας ὀνόματι Λίμνον καὶ γυναῖκα Μακεδονίαν ἀπὸ κώμης Καρίνης καὶ ἕνα ἐκ τῆς αἱρέσεως τῶν Φρυγῶν ὀνόματι Εὐτυχιανόν." (OCR letters normalized) | "When they went in, they found locked up there a presbyter of the catholic church named Limnus, a woman named Macedonia from the village of Karina, and one man of the sect of the Phrygians named Eutychian." | The prison at Smyrna, in the persecution under Decius, 250 | S34, *Martyrdom of Pionius* 11.2; Gebhardt 5196-5200 | Documented (a Phrygian held in the same prison as the catholic prisoners). Why he was held and what became of him: not given | Martyrdom; Spread | This brief, beside R15; one clause | not checked in this run |
+| R103 | "Requisierunt sane quidam utrum hæresim, an schisma oporteat vocari eos qui Cataphrygæ nominantur" (OCR letters normalized) | "Some people have asked whether those called Cataphrygians should be called a heresy or a schism" | Origen's time, the first half of the 3rd c. | S35; PG17 43076-43078; Lommatzsch 17948-17950 | Documented (the question was asked) | Conflict | Card | not checked in this run |
+| R104 | "observantes falsos prophetas et dicentes : Ne accedas ad me, quoniam mundus sum : non enim accepi uxorem, nec est sepulcrum patens guttur meum, sed sum Nazaræus Dei, non bibens vinum sicut illi." (OCR letters normalized) | "They heed false prophets, and say: 'Do not come near me, for I am pure. I have not taken a wife, and my throat is not an open grave. I am a Nazirite of God, and I do not drink wine as they do.'" | Origen's time | S35; PG17 43078-43082; Lommatzsch 17950-17964 | Contested: Origen's wording, built from Scripture's words ("do not come near me, for I am pure", Isaiah 65:5; "an open grave", Psalm 5:9), in Rufinus' Latin. Keeping from wine agrees with their own rule (R51); "I have not taken a wife" goes past their own rule of one marriage (R49) | Discipline | Card | not checked in this run |
+| R105 | "Martianus ait: Cataphryges aspice, homines religionis antiquae, ad mea sacra conuersos reliquisse quae fuerant, et nobiscum diis uota persoluere: et tu similiter parere festina." | "Martianus said: 'Look at the Cataphrygians, men of an old religion. They have turned to my rites, left what they were, and pay their vows to the gods with us. You too, hurry to obey in the same way.'" | Under Decius; the place not named in this text | S36, *Acts of Achatius* 4; Gebhardt 5844-5848 | Contested (the persecutor's claim, used to press Achatius; no other source says it) | Opponents' charges; Law and force | Card | not checked in this run |
+| R106 | "Verbo nobis tua retulit eminentia, quosdam inter curiales esse Iudaeos forte aut Samaritas aut Montanistas aut aliter respuendos homines, quibus nondum hactenus recta et immaculata fides illuxit … Quapropter curiam exerceant huiusmodi omnes etiam nimis ingemiscentes et curialibus subiaceant functionibus … honore vero fruantur nullo, sed sint in turpitudine fortunae, in qua et animam volunt esse." | "Your Eminence has told us that among the town councillors there are some Jews, perhaps, or Samaritans or Montanists, or other people to be rejected, on whom the right and spotless faith has not yet shone. … So all such people are to serve on the council, however much they groan, and to carry the council's duties … but they are to have no honor at all, and to stay in a station of disgrace, as they wish their souls to be." | Constantinople, 537 | S37, *Novel* 45 preface (Latin version); Schoell-Kroll 58977-58981, 58993-58994, 59136-59138, 59163-59164, 59158; date 59365-59366, 59372 | Documented | Law and force | This brief, with R96-R97 | not checked in this run |
+| R107 | "Si autem orthodoxus possessionem habens, in qua est sancta ecclesia, eam alienaverit vel reliquerit vel in emphyteusin vel conductionem vel in qualemcumque administrationem Iudaeo vel Samaritae vel pagano vel Montanistae vel Ariano vel alii haeretico dederit, sanctissima eiusdem vici ecclesia horum dominium vindicet." | "If an orthodox owner of an estate on which a holy church stands sells it, or leaves it, or gives it on a long lease, or rents it, or hands it over to be managed in any way, to a Jew, a Samaritan, a pagan, a Montanist, an Arian or any other heretic, the most holy church of that village is to claim it as its own." | Constantinople, 18 March 545 | S37, *Novel* 131.14; Schoell-Kroll 136456-136459; date 136647-136648 | Documented | Law and force | Card | not checked in this run |
 
 ## Their own weight
 
@@ -164,22 +178,22 @@ Their own sources: Tertullian (S8), the oracles of Montanus, Priscilla (Prisca),
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
-| Prophecy and the Spirit: the Paraclete speaking now, ecstasy, a line of prophets | 14 (R8, R12, R17, R32, R35, R39, R41, R47, R64, R65, R66, R67, R68, R79) | 11 (R2, R4, R13, R16, R29, R55, R57, R58, R63, R84, R95) |
-| Discipline: fasting, one marriage, no pardon for grave sin, veiled virgins | 7 (R40, R48, R49, R50, R51, R52, R53) | 3 (R18, R56, R90) |
-| Martyrdom and not fleeing | 4 (R14, R36, R37, R38), and R54 if its editor was theirs | 2 (R15, R21) |
+| Prophecy and the Spirit: the Paraclete speaking now, ecstasy, a line of prophets | 14 (R8, R12, R17, R32, R35, R39, R41, R47, R64, R65, R66, R67, R68, R79) | 13 (R2, R4, R13, R16, R29, R55, R57, R58, R63, R84, R95, R100, R101) |
+| Discipline: fasting, one marriage, no pardon for grave sin, veiled virgins | 7 (R40, R48, R49, R50, R51, R52, R53) | 4 (R18, R56, R90, R104) |
+| Martyrdom and not fleeing | 4 (R14, R36, R37, R38), and R54 if its editor was theirs | 3 (R15, R21, R102) |
 | Pepuza as Jerusalem; the city from heaven | 2 (R46, R72) | 2 (R25, R69) |
 | Belief about God | 2 (R44, R45) | 3 (R81, R83, R92) |
-| Their break with the other churches | 2 (R42, R43) | 10 (R5, R6, R7, R11, R26, R30, R31, R77, R78, R82) |
+| Their break with the other churches | 2 (R42, R43) | 11 (R5, R6, R7, R11, R26, R30, R31, R77, R78, R82, R103) |
 | Church order and worship | 1 (R75) | 6 (R10, R59, R70, R80, R93, R94) |
 | Women as prophets and leaders (shown apart; most of their own rows above are women's words: R12, R32, R35, R39, R40, R64, R67, R68, R72) | counted above | 4 (R19, R27, R73, R74) |
 | Origins and dates | 0 | 6 (R1, R3, R24, R28, R33, R34) |
-| Opponents' charges: greed, suicide, ritual blood, baptismal words | 0 | 8 (R9, R20, R22, R23, R62, R71, R76, R98) |
-| Law, force, spread and end | 0 | 11 (R60, R61, R85, R86, R87, R88, R89, R91, R96, R97, R99) |
-| Total | 32, and R54 contested | 66 |
+| Opponents' charges: greed, suicide, ritual blood, baptismal words | 0 | 9 (R9, R20, R22, R23, R62, R71, R76, R98, R105) |
+| Law, force, spread and end | 0 | 13 (R60, R61, R85, R86, R87, R88, R89, R91, R96, R97, R99, R106, R107) |
+| Total | 32, and R54 contested | 74 |
 
 Each row is counted once, under its first theme.
 
-Where the surviving record is lopsided, and why: Almost every line from the movement's own people survives inside the books of opponents, who quoted only what they meant to refute. The one large body of their own writing is Tertullian's, from one city, Carthage, a generation or more after the Phrygian beginning; it speaks for the New Prophecy at Carthage, not for Phrygia. What their own record spends its words on is the Paraclete speaking now through prophets, and the stricter discipline he asked for: fasting, one marriage, no pardon for grave sins, standing firm in persecution. The Phrygian prophets' own words survive as about a dozen short oracles. Their books, which Hippolytus calls countless, are lost, and the 6th-century report says they were burned. Everything about money, scandal, suicide and ritual blood comes from enemies alone. Everything about their end comes from enemies alone.
+Where the surviving record is lopsided, and why: Almost every line from the movement's own people survives inside the books of opponents, who quoted only what they meant to refute. The one large body of their own writing is Tertullian's, from one city, Carthage, a generation or more after the Phrygian beginning; it speaks for the New Prophecy at Carthage, not for Phrygia. What their own record spends its words on is the Paraclete speaking now through prophets, and the stricter discipline he asked for: fasting, one marriage, no pardon for grave sins, standing firm in persecution. The Phrygian prophets' own words survive as about a dozen short oracles. Their books, which Hippolytus calls countless, are lost, and the 6th-century report says they were burned. Everything about money, scandal, suicide and ritual blood comes from enemies alone. Everything about their end comes from enemies alone. A catholic martyr account names one more of their people: Eutychian, held in the prison at Smyrna with catholic prisoners in 250 (R102).
 
 ## Dates, worded for the brief
 
@@ -193,10 +207,14 @@ Where the surviving record is lopsided, and why: Almost every line from the move
 | Apollonius writes | "forty years after Montanus began" | Worked out from an unfixed start; rough | R24 |
 | Proclus in Rome | "in the time of Zephyrinus, bishop of Rome" | Rough | R31 |
 | Tertullian writes for the New Prophecy at Carthage | "in the reigns of Severus and Caracalla, in the early 200s" | Rough | R35-R53, R82 |
+| Origen asks whether they are a heresy or a schism | "in the first half of the 200s" | Rough | R103, R104 |
+| A Phrygian named Eutychian in the prison at Smyrna | "in 250, under the emperor Decius" | Fixed (consular date, Gebhardt 5655-5658) | R102 |
+| The persecutor's claim about the Cataphrygians, in the *Acts of Achatius* | "under the emperor Decius" | Rough | R105 |
 | Constantine's edict | "under Constantine" | Rough | R60 |
 | Epiphanius writes | "in the twelfth year of the emperor Valens, about 375" | Worked out | R64 |
 | Imperial laws | 383, 398, 405, 410, 415 | Fixed (consular dates) | R85-R89 |
 | The last Tertullianists at Carthage join the catholic church | "some years before Augustine wrote, in his own time" | Rough | R91 |
+| Justinian's laws naming Montanists | 537 (town councillors), 545 (estates with a church) | Fixed (dated by the years after a consulship and of Justinian's reign) | R106, R107 |
 | Burning in the churches of Phrygia | "under the emperor Justinian" | Rough | R96 |
 | Pepuza's meeting-house burned, the bones burned | "under Justinian" | Rough | R97 |
 | The last report | "under the emperor Leo III, in the 700s" | Rough | R99 |
@@ -241,6 +259,9 @@ not checked in this run
 | rebaptism | baptizing again someone already baptized by another church |
 | Tertullianists | the Carthage congregation that kept Tertullian's name |
 | plectrum | the pick a player uses to strike a lyre's strings |
+| heresy, schism | a split over belief; a split over church order and fellowship |
+| Nazirite | someone under a vow to God who drinks no wine |
+| curiales, town councillors | the men of a city's council, who had to pay for and run its public duties |
 
 ## Do not say
 
@@ -264,6 +285,10 @@ not checked in this run
 | "Frenzied", "raving", "babbling" in the narrator's voice | The opponent's words for their trance; say "trance" or "ecstasy", and give "raved" only as his. | R2, R47 |
 | "Perpetua was a Montanist" | The *Passion*'s editor honors "new prophecies" and "new visions"; whether he or the martyrs belonged to the New Prophecy the sources do not say. | R54 |
 | "Few people followed them" as fact | "Few" is the first opponent's word for the first years; Sozomen says they were numerous in Phrygia into his own day. | R4, R61 |
+| "Eutychian died a martyr with Pionius" | The account says only that a man of the Phrygians' sect named Eutychian was found held in the prison at Smyrna with a catholic presbyter and a woman. It does not say why he was held or what became of him. | R102 |
+| "The Montanists gave up the faith under Decius" | Only the persecutor Martianus says the Cataphrygians had turned to his rites, in a catholic account, to press Achatius. | R105 |
+| "Their prophets said, 'Do not come near me, for I am pure'" as their own oracle | Origen's wording, built from Scripture's words, known only in Rufinus' Latin. It is not a saying their own people are quoted as giving. | R104 |
+| "Justinian barred Montanists from public office" | His law of 537 made Montanists among the town councillors keep all the council's duties but gave them none of its honors or privileges. | R106 |
 
 ## Not for the brief
 
