@@ -1,0 +1,7 @@
+seat: skeptic
+
+## Part one, before part two
+
+**Question 1, part one only.** This was the Christian teaching circle in Alexandria from about 200 to the 300s. Clement, Pantaenus before him and Origen after him trained believers and inquirers. They spoke of being trained by Christ, God's Word, in every part of life: the table, the market, and reading Scripture beneath its letter, with all good learning put to its use. Then the part runs through the city's church under pressure. Persecution came in 202 and Origen kept teaching while pupils died. Origen left for Caesarea about 231, and the sources disagree on why. Under Decius many gave way, and the martyrs took the fallen back. Bishop Dionysius was exiled, and in the plague believers nursed the sick and some clergy died of it. Bishop Peter set terms for the lapsed and was beheaded about 311. In 367 Athanasius still named books for newcomers. Why it matters: this is a teaching tradition that tied learning and Scripture to Christ as teacher, and it held through persecution and plague.
+
+**Whole picture or episode:** whole. It gives the center (paragraph 2) and the full span from Clement to Athanasius. My worry as the skeptic: after paragraph 7 it reads like a run of dated reigns, "in the tenth year of...", "in the third year of...", each with one or two acts. Clement's training idea, the center, drops out of sight after paragraph 3. Only Peter's "like Clement" ties back to it.
