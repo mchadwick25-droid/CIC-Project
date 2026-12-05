@@ -13,6 +13,10 @@
     {
       "stage": "plan",
       "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -34,7 +38,8 @@
     "plan-check-3": 182882,
     "plan-second-reading-3": 120403,
     "plan-fixes": 19822,
-    "plan-seats-4": 136442
+    "plan-seats-4": 136442,
+    "plan-fix-check": 110000
   },
   "ordered": {
     "plan": 2
