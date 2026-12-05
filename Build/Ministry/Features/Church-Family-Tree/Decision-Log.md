@@ -7622,3 +7622,11 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does.
 
 **Where the notes page sits (Mark, the same day).** Asked whether a visitor sees the notes page or the card, Mark: "Both, the notes page as a switch to open in the read along text (end) that is set in the card". `Engine/steps/card.md`: the card holds the read-along text, and a switch at its end opens the notes page, in place of the short list of sources. The switch is not yet built on the site.
+
+## Scattered Households brief: one more mend and recheck (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The first brief under the lean order (`post-apostolic-house-church`) passed its recheck at 2,162,256 tokens against the 1.7 million estimate. Mark read it blind beside the live brief, and chose the new one as the stronger. He then brought an outside review of both. He asked for these changes in the brief: recover from the live brief "The Didache's opening description of the Two Ways", "Reading the apostles' memoirs and prophets during worship", "Ignatius's emphasis on bishops, elders and deacons" and "Corinth continuing to read Rome's earlier letter"; check seven generalizations; name the Didache at its first appearance. The thread added two points the notes page cannot settle for a listener: the two writers at Athens heard as one, and the church manual's line set under "At Rome". The extra mend takes the ledger past the 2,500,000 ceiling.
+
+**Ruling.** Mark: "yes, run the mend, keep Easter in Part 1". Recorded with `tally.py ... ruling recheck`.
