@@ -7386,3 +7386,15 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The source checks on the six live briefs returned 21 sentences not held. Nine were quotes in modern English that kept the sense but differed from a printed translation or a source sheet's wording.
 
 **Not done.** The six source checks were run under the old wording and have not been rerun. The other twelve findings have not been confirmed against the sources.
+
+## Brief engine: a low reading grade asks the listeners, and the talking-down question was tested once (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Mark chose "a": a reading grade under 8 does not fail a brief. It asks the listeners whether the brief talks down, and their answer decides. Nothing in the engine changed.
+
+**Why.** Three of the six live briefs Mark judged good read under grade 8 (Polycarp 5.1, Nicaea 6.6, Basil 7.9), and on all three every listener answered that the brief does not talk down.
+
+**The test.** No listener had ever answered yes on any brief, so the question was unproven. A text was written to talk down on purpose, from the facts of the live Polycarp brief (`Engine/judged/polycarp-probe/`; reading grade 1.2, sentences averaging 5.9 words). Six Opus listeners heard it once. All six answered that it talks down, and the tally blocked it on bar 23.
+
+**Not tested.** The test text is an extreme case. Whether the listeners catch a brief that talks down only a little is not known.
