@@ -1,6 +1,6 @@
 {
   "kind": "tradition",
-  "parts": null,
+  "parts": 3,
   "rounds": [
     {
       "stage": "plan",
@@ -9,6 +9,10 @@
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -29,6 +33,7 @@
     "brief-scholar": 25632,
     "brief-pastor": 25615,
     "brief-skeptic": 25994,
-    "claims-check": 101875
+    "claims-check": 101875,
+    "source-check": 181790
   }
 }
