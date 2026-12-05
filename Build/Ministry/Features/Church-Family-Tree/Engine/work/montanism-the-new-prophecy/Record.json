@@ -66,7 +66,8 @@
     "seat-skeptic": 28000,
     "source-check": 220000,
     "mend": 150000,
-    "review-edits": 120000
+    "review-edits": 120000,
+    "recheck": 130000
   },
   "ordered": {
     "plan": 2
