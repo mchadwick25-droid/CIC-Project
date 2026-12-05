@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "PASS"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -39,7 +43,8 @@
     "source-check": 194430,
     "recheck-seeker": 25124,
     "recheck-teacher": 25806,
-    "recheck": 152338
+    "recheck": 152338,
+    "recheck2": 111870
   },
   "reported": {
     "research": 255639,
@@ -60,7 +65,8 @@
     "source-check": 194430,
     "recheck-seeker": 25124,
     "recheck-teacher": 25806,
-    "recheck": 152338
+    "recheck": 152338,
+    "recheck2": 111870
   },
   "ordered": {
     "recheck": 1
