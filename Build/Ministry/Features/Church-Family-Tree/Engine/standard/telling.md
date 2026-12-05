@@ -11,11 +11,12 @@
 
 ## Parts
 
-Part one stands alone. Each later part can be started by itself, and one leads to the next, so that a listener who hears them all has the full story.
+Part one stands alone. In a tradition or a cross-church movement, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them. A listener who stops there has the tradition.
+
+A later part goes deeper into something part one named. It is never a new story, and never the next stretch of years. Each later part can be started by itself.
 
 - Each part has a title from the subject's own story: a place, a time or an act.
 - A later part opens with one sentence that says the center again, with who, where and when.
-- The break falls at a turn in the story.
 - No sentence only promises what comes next.
 
 ## Sentences

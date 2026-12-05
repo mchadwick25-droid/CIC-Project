@@ -16,7 +16,7 @@ The one list of what blocks. Every check judges against it, and each finding cit
 
 ## Craft
 
-10. **The test.** A line of the test the listener cannot fill after one hearing, or a retelling that does not match the plan's center.
+10. **The test.** A line of the test the listener cannot fill after one hearing; a retelling that does not match the plan's center; or, in a tradition told in parts, a part one that gives an episode and not the whole picture.
 11. **Center.** The center not told plainly within the first minute of part one: about 150 words, 130 for a council.
 12. **Opening.** An opening that is not one moment, image or line from the record in about three sentences, that holds the name back as a reveal, that does not pull the listener in, or that gives who, where or when later than `standard/telling.md` sets them.
 13. **Once, in order.** An event told twice, a jump back after the center, or the ending told and then back.

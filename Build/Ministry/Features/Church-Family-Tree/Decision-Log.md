@@ -7322,3 +7322,17 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not changed.** No page of the engine.
 
+## 2026-12-05 — Brief engine change order: part one is the whole picture (Mark)
+
+**Asked (Mark, 2026-12-05).** On the Scattered Households in three parts, as he read it on 4 December: "i am conserned we have broken the tradition to three stories, but people really don't see the picture of who they are through their time".
+
+**What the record showed.** That text's part one is their Sunday gathering and manual, part two a letter carried to Corinth and a martyr's grave in Smyrna, part three Corinth's reply and what followed two centuries on. The engine's signed rule (S2) said "Part one stands alone" and did not say part one holds the whole picture, so an author could meet it with three episodes.
+
+**Options put.** A, part one is the whole picture: who they were across their whole time, what they gave themselves to, how they lived, what pressed on them and what came of them; later parts go deeper into things part one named. B, no parts for a tradition. C, keep parts as chapters in time, each placing itself in the whole.
+
+**Decided (Mark, 2026-12-05).** "a".
+
+**The change, named.** This changes S2 for a tradition and a cross-church movement. `Engine/standard/telling.md`, Parts: part one is the whole picture; a later part goes deeper into something part one named, and is never a new story or the next stretch of years. The line "The break falls at a turn in the story" is removed, since parts no longer divide the story in time. `Engine/Bar.md`, line 10: a part one that gives an episode blocks. `Engine/steps/plan.md`: the plan says what each later part goes deeper into. `Engine/steps/seats.md`: each seat says whether part one gave the whole picture or an episode, and three seats block.
+
+**Not changed.** The part's size and each kind's top. Parts for a person, council, era and river: asked when their models are made. No recording exists of the three-part text, and none was made.
+

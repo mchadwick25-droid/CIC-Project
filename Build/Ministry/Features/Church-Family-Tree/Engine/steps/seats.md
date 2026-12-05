@@ -23,12 +23,13 @@ match: <yes|partly|no>
 
 ## On a brief
 
-Read the brief. Where it has parts, answer question 1 for part one before hearing the rest. Write `seats/brief-<seat>.md`, opening with:
+Read the brief. Where it has parts, answer question 1 for part one before hearing the rest, and say whether part one gave you the whole picture or an episode. Write `seats/brief-<seat>.md`, opening with:
 
 ```
 seat: <seat>
 story_or_list: <story|list>
 whose: <people|writers>
+part_one: <whole|episode|one part>
 talks_down: <yes|no>
 witness: <kept|broken>
 match: <yes|partly|no>
@@ -41,17 +42,9 @@ match: <yes|partly|no>
 5. **Did the narrator stay a witness?** See `Bar.md` line 24.
 6. **Only now open `Center.txt`.** Does your retelling match it?
 
-Then one row for each line you would send back, under the heading `| Bar | Sentence | What you heard |`. The bar lines you listen for:
+Then one row for each line you would send back, under the heading `| Bar | Sentence | What you heard |`. Listen for bar lines 11 to 13, 16, 17 and 19 to 21 (`Bar.md`).
 
-- 11, 12: a late center, or a weak opening.
-- 13: an event told twice, or out of order.
-- 16: a line flattened into words that fit anyone.
-- 17: a machine-made, grand or old-fashioned line.
-- 19: an ending that left the subject.
-- 20: a sentence where you lost the thread.
-- 21: a word left unexplained.
-
-A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26 and "broken" bar 24. These, and each row, go back to the author only when three seats or more share the bar line.
+A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: one seat's answer blocks. "Writers" is bar 26, "broken" bar 24 and "episode" bar 10. These, and each row, go back to the author only when three seats or more share the bar line.
 
 ## The batch, heard in a row
 

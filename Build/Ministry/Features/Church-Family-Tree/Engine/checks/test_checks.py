@@ -125,6 +125,13 @@ def test_a_point_goes_back_only_when_three_seats_share_it(tmp_path):
     assert word == "MEND" and lines[0] == "bar 21 is cited by 3 seats: pastor, seeker, teacher"
 
 
+def test_a_part_one_that_three_seats_hear_as_an_episode_blocks(tmp_path):
+    episode = CLEAN_SEAT.replace("whose: people", "whose: people\npart_one: episode")
+    tally, folder = brief_folder(tmp_path, {"teacher": episode, "seeker": episode, "pastor": episode})
+    word, lines = tally.judge(folder, "brief")
+    assert word == "MEND" and lines[0].startswith("bar 10 is cited by 3 seats")
+
+
 def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):
     tally = load("tally")
     for slug in ("one", "two"):

@@ -7,7 +7,7 @@ The plan is the brief told short. What is wrong in it will be wrong in the brief
 1. **The center.** One line: what their own record dwells on, as they would say it. Take it from the research's weights, never from what the subject is famous for.
 2. **The weights.** List what their own record spends its words on, heaviest first, with the share the brief gives each. Say once where the record is lopsided.
 3. **Whose record this is,** and where the brief says so.
-4. **The parts.** Say how many parts the weighted story needs. If it needs more than the kind's top (`Length.md`), stop and flag it for Mark.
+4. **The parts.** Say how many parts the weighted story needs, and what each later part goes deeper into (`standard/telling.md`, Parts). If it needs more than the kind's top (`Length.md`), stop and flag it for Mark.
 5. **Tell each part short,** in about a hundred words, with the people as the subject of the sentences. Write it as you would tell it aloud. Do not list sources or scenes.
 6. **Under each part, the rows** it stands on, and its quotes, each with its job.
 7. **The opening and the ending,** each from the record, with rows.
