@@ -58,7 +58,8 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
     """Return (one line for each blocking answer or shared point, the bar numbers cited).
 
     One seat blocks on a list, on talking down, or on a retelling that does not match.
-    Any other point blocks when SEVERAL seats cite its bar line.
+    The writers' story, a broken witness and an episode for part one block when SEVERAL seats give them.
+    The rows a seat lists are notes for the author and do not block.
     """
     lines: list[str] = []
     cited: set[int] = set()
@@ -74,15 +75,14 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
             if hit:
                 lines.append(f"{seat} {what} (bar {bar})")
                 cited.add(bar)
-        points = [bar for row in finding_rows(path) for bar in row]
-        points += [26] if head.get("whose") == "writers" else []
+        points = [26] if head.get("whose") == "writers" else []
         points += [24] if head.get("witness") == "broken" else []
         points += [10] if head.get("part_one") == "episode" else []
         for bar in points:
             shared.setdefault(bar, set()).add(seat)
     for bar, seats in sorted(shared.items()):
         if len(seats) >= SEVERAL:
-            lines.append(f"bar {bar} is cited by {len(seats)} seats: {', '.join(sorted(seats))}")
+            lines.append(f"bar {bar} is heard by {len(seats)} seats: {', '.join(sorted(seats))}")
             cited.add(bar)
     return lines, cited
 

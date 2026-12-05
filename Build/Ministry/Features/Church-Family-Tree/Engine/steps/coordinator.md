@@ -30,8 +30,8 @@ How you run the thread, and what each hand is sent, is in `steps/thread.md`.
 
 `tally.py` prints one word.
 
-- **PASS.** On a plan: the plan check has no finding, no seat hears a list, and each seat's answers match the center. On a brief: no hard limit is broken; the source check leaves no sentence not held and no claim larger than its sources; no seat hears a list or a brief that talks down; each retelling matches the plan's center; and no point is shared by three seats or more.
-- **MEND.** The findings go to the author in the checker's or the seat's own words.
+- **PASS.** On a plan: the plan check has no finding, no seat hears a list, and each seat's answers match the center. On a brief: no hard limit is broken; the source check leaves no sentence not held and no claim larger than its sources; no seat hears a list or a brief that talks down; each retelling matches the plan's center; and no three seats hear the writers' story, a broken witness, or a part one that is an episode.
+- **MEND.** The findings go to the author in the checker's or the seat's own words, with the seats' rows as notes.
 - **PLAN.** A fault of form, bar 14 or 26: the brief goes back to the plan step.
 - **MARK.** The rounds are used and the brief has not passed.
 

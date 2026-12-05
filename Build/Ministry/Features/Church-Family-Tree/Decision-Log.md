@@ -7336,3 +7336,17 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not changed.** The part's size and each kind's top. Parts for a person, council, era and river: asked when their models are made. No recording exists of the three-part text, and none was made.
 
+
+## Brief engine change order: the seats' rows are notes and do not block (Mark)
+
+**Date.** 2026-12-05
+
+**What the trial showed.** Trial step one ran six Sonnet seats on each of the sixteen judged briefs (`Engine/judged/`). Under the signed pass rule every brief was blocked, the six with a good verdict among them, because three seats or more shared a bar line in their rows on every brief. A stricter rule tried on the same reports, three seats naming the same sentence, blocked the same sixteen. No seat in 96 Sonnet sittings and 24 Opus sittings answered that a brief talked down, the two briefs Mark judged as doing so included. The answers to "story or list" and "whose story" caught the five failed Scattered Households texts and passed Polycarp, Gregory of Tours and the last Nicaea; on Sonnet they went wrong on Montanism, Tacitus and Basil.
+
+**Options put.** A, the rows become notes for the author and do not block; only the named answers and the retelling block. B, drop the rows. C, keep them blocking with a tighter rule.
+
+**Decided (Mark, 2026-12-05).** "a".
+
+**The change, named.** This changes the "several seats" part of the pass rule (Y3, ruling 10) for the rows only. `Engine/steps/seats.md`: the rows are notes; they go with a brief that goes back and do not block. `Engine/steps/coordinator.md`, PASS and MEND. `Engine/checks/tally.py`: rows no longer count toward a block. The writers' story, a broken witness and a part one that is an episode still block at three seats.
+
+**Not changed, and still open.** How talking down is judged; "whose story" on a brief about an outside witness; which model the seats sit on. With this change the judged set reads: Sonnet seats reach 6 of 13 good and failed verdicts, so the trial's first step has not passed.

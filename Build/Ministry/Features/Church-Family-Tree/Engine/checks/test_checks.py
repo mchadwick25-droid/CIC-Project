@@ -117,19 +117,25 @@ def test_a_list_goes_back_to_the_plan(tmp_path):
 ROW = "\n| Bar | Sentence | What you heard |\n|---|---|---|\n| 21 | He kept the Pascha. | No word on what it was. |\n"
 
 
-def test_a_point_goes_back_only_when_three_seats_share_it(tmp_path):
-    tally, folder = brief_folder(tmp_path, {"teacher": CLEAN_SEAT + ROW, "seeker": CLEAN_SEAT + ROW})
+def test_the_rows_a_seat_lists_do_not_block(tmp_path):
+    seats = {seat: CLEAN_SEAT + ROW for seat in ("teacher", "seeker", "pastor", "scholar")}
+    tally, folder = brief_folder(tmp_path, seats)
     assert tally.judge(folder, "brief")[0] == "PASS"
-    (folder / "seats" / "brief-pastor.md").write_text(CLEAN_SEAT.format(seat="pastor") + ROW, encoding="utf-8")
-    word, lines = tally.judge(folder, "brief")
-    assert word == "MEND" and lines[0] == "bar 21 is cited by 3 seats: pastor, seeker, teacher"
+
+
+def test_three_seats_that_hear_the_writers_story_send_it_to_the_plan(tmp_path):
+    writers = CLEAN_SEAT.replace("whose: people", "whose: writers")
+    tally, folder = brief_folder(tmp_path, {"teacher": writers, "seeker": writers})
+    assert tally.judge(folder, "brief")[0] == "PASS"
+    (folder / "seats" / "brief-pastor.md").write_text(writers.format(seat="pastor"), encoding="utf-8")
+    assert tally.judge(folder, "brief")[0] == "PLAN"
 
 
 def test_a_part_one_that_three_seats_hear_as_an_episode_blocks(tmp_path):
     episode = CLEAN_SEAT.replace("whose: people", "whose: people\npart_one: episode")
     tally, folder = brief_folder(tmp_path, {"teacher": episode, "seeker": episode, "pastor": episode})
     word, lines = tally.judge(folder, "brief")
-    assert word == "MEND" and lines[0].startswith("bar 10 is cited by 3 seats")
+    assert word == "MEND" and lines[0].startswith("bar 10 is heard by 3 seats")
 
 
 def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):
