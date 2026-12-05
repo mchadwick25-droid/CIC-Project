@@ -40,7 +40,8 @@
     "claims-check": 101875,
     "source-check": 181790,
     "author-mend": 249708,
-    "recheck": 138769
+    "recheck": 138769,
+    "author-mend2": 286430
   },
   "ordered": {
     "recheck": 1
