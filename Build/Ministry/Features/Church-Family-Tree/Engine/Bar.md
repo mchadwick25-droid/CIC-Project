@@ -11,7 +11,7 @@ The one list of what blocks. Every check judges against it, and each finding cit
 5. **Later writer.** A later writer named for his argument about what happened, not for what he did with the text.
 6. **Witness.** Where the old sources differ, one told as fact; a wonder, praise or blame told as the narrator's; or an opponent's charge in the narrator's voice that no other old source in the brief makes.
 7. **Moved.** A date or detail moved onto the wrong event.
-8. **Quote.** A quote not word for word as the research file gives it; printed wording not as printed at its file and lines; or a rendering a listener would understand differently from its original; or a quote another brief on the tree uses, used again where `standard/rigor.md` does not allow it.
+8. **Quote.** A quote not in the research file; a rendering that drops or adds a clause, or that a listener would understand differently from its original; printed wording not as printed at its file and lines; or a quote another brief on the tree uses, used again where `standard/rigor.md` does not allow it.
 9. **Do not say.** A wording the research file's Do not say list bars.
 
 ## Craft
@@ -44,7 +44,7 @@ The one list of what blocks. Every check judges against it, and each finding cit
 26. **Whose story.** Sentences about the writers in place of the people; a run of documents or witnesses, one to a paragraph; a tradition brief that tells a person's own story.
 27. **Their weight.** Proportions that differ from their own record's; an outsider's account setting them; something added to look unique, or something shared dropped to look different; a belief or practice told without the reason their sources give for it.
 28. **Whole.** Faith, generosity or daily life that the record holds, left out; force, coercion, conflict or wrongdoing left out; a reason cut before its act; or a held source on the subject that the research missed.
-29. **Home.** A piece told in full whose home is another brief; or a piece left out with no clause that points to its home.
+29. **Home.** A piece told in full whose home is another brief; a pointer outside `Length.md`'s rule; a piece left out with no home listed.
 
 ## The card
 

@@ -1,10 +1,12 @@
-verdict: pending
+verdict: good
 talks_down: not judged
 story_or_list: not judged
 witness: not judged
 
 Kind: person
 
-Mark, 2026-12-05: "swap in the live versions". He has not yet given a verdict on this text.
+Mark, 2026-12-05: "swap in the live versions".
+
+Mark, 2026-12-05, on the six briefs as the site shows them: "all six are good"
 
 Text from: `cft-website/tree/tacitus.html`, the brief as the site shows it. It replaces the earlier text in this set, which was not the one on the site.
