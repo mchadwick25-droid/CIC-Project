@@ -13,7 +13,7 @@ Read the brief sentence by sentence. For each sentence in the narrator's own voi
 3. **Does it give a date, an age, a span or an order of events?** "Soon after", "later", "by then", "first". Set it beside the Dates table. It may say no more than the table allows (bar 4, bar 1).
 4. **Is it one place or one witness told as many?** (bar 25).
 5. **Does it use a wording the Do not say list bars?** (bar 9).
-6. **Does a part point more than once, or in a sentence that tells nothing?** (bar 29, `Length.md`).
+6. **Does each part point once? Is every further pointer one a listener would be confused without? Does any sit in a sentence that tells nothing?** (bar 29, `Length.md`).
 
 Open the report with these lines, then one row for each finding: the sentence in full, its bar number, the witness or table row it rests on, and what a listener would wrongly take from it.
 
