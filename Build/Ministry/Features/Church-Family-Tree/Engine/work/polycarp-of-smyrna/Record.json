@@ -71,7 +71,8 @@
     "seat-skeptic": 27000,
     "source-check": 200000,
     "second-reading": 150000,
-    "mend": 120000
+    "mend": 120000,
+    "mend-3-sentences": 45000
   },
   "ordered": {
     "plan": 2
