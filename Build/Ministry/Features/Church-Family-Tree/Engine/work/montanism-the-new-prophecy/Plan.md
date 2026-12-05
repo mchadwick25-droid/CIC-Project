@@ -62,7 +62,7 @@ The whole picture: who they were across their whole time, what they gave themsel
 
 **Told short** (about a hundred words, the people as the subject):
 
-In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert named Montanus fell into a trance and spoke as if God were speaking through him. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called the small town of Pepuza Jerusalem. Believers across Asia put them out of the church's fellowship, yet they spread as far as Carthage and Constantinople. Under Constantine they lost their meeting houses outside Phrygia. Under Justinian, in Phrygia, some set their own churches on fire and died in the flames. A last report says that Leo III forced them to be baptized, and that they burned themselves alive.
+In the second half of the 100s, at Ardabau on the edge of Phrygia, a new convert named Montanus fell into a trance and spoke as if God were speaking through him. Two women, Priscilla and Maximilla, prophesied with him. Their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called the town of Pepuza Jerusalem. Believers across Asia put them out of the church's fellowship, yet they spread as far as Carthage and Constantinople. Under Constantine they lost their meeting houses outside Phrygia. Under Justinian, in Phrygia, some set their own churches on fire and died in the flames. A last report says Leo III forced them to be baptized, and that they burned themselves alive.
 
 **Rows**, paragraph by paragraph:
 
@@ -127,7 +127,7 @@ About 500 words. It opens with one sentence that says the center again, with who
 
 **Told short:**
 
-Their prophets spoke in God's own voice. Speaking as the Lord, Montanus called a human being a lyre that he sweeps across like a pick on its strings; opponents took this to mean he called himself God. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told her hearers to listen to Christ, not to her. Her followers named Philip's prophesying daughters among their forerunners. At Pepuza, a bishop who came to refute her spirit was stopped by her supporters. At Carthage a sister saw visions in a trance at Sunday worship, and Tertullian and others tested what she told them. In the 370s, in the branch called the Quintillians, women served as bishops, and its people still waited at Pepuza to see Christ, who, they said, had appeared there to a prophetess.
+Their prophets spoke in God's own voice. Speaking as the Lord, Montanus called a human being a lyre that he sweeps across like a pick on its strings. Maximilla said she was driven from the sheep like a wolf, but was no wolf: she was word and spirit and power. She told her hearers to listen to Christ, not to her. Her followers named Philip's prophesying daughters among their forerunners. At Pepuza her supporters stopped a bishop who came to refute her spirit. At Carthage a sister saw visions in a trance at Sunday worship, and Tertullian and others tested what she told them. In the 370s, in the branch called the Quintillians, women served as bishops, and people still waited at Pepuza to see Christ, who, they said, had appeared there to a prophetess.
 
 **Rows**, paragraph by paragraph:
 
@@ -169,7 +169,7 @@ This part goes deeper into the stricter life Part 1 named: the discipline, the r
 
 **Told short:**
 
-Montanus made laws for fasting, and at Rome his followers said the prophetesses had taught them new fasts. In Asia they claimed many martyrs as proof of the Spirit, and at Apamea their martyrs died beside the other churches' martyrs, who kept apart from them. At Carthage in the early 200s, they said the Paraclete was now bringing righteousness to maturity. They fasted on into the evening, and allowed only one marriage in a lifetime, as they held to one God. They put the remarried out of communion, since such lives shamed the Paraclete, who said that the church could forgive sins but he would not. He called them to die as martyrs, and not of soft fevers in their beds.
+Montanus made laws for fasting, and at Rome his followers said the prophetesses had taught them new fasts. In Asia they claimed many martyrs as proof of the Spirit, and at Apamea their martyrs died beside the other churches' martyrs, who kept apart from them. At Carthage in the early 200s, they said the Paraclete was bringing righteousness to maturity. They fasted on into the evening, and allowed only one marriage in a lifetime, as they held to one God. They put the remarried out of communion, since such lives shamed the Paraclete, who said that the church could forgive sins but he would not. He called them to die as martyrs, and not of soft fevers in their beds.
 
 **Rows**, paragraph by paragraph:
 
