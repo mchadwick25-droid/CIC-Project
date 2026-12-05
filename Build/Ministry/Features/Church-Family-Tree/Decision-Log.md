@@ -7377,3 +7377,16 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The first chunks do not depend on his open question; the lives of Marillac already held quote her letters, which are the first-hand voice, and the law question is settled either way; a Heidelberg scan costs one browser visit and the rule asks for another scan first; reversing the four calls would lose sources the engines need.
 
 **Not changed.** The disk ruling of the same date stands: the Library keeps growing, nothing is trimmed.
+
+## 2026-12-05 — Brief Kit change order: shelf leads in the Library sweep, and confirmed leads carried back to the shelves (Mark)
+
+**Decided (Mark, 2026-12-05).** Mark: "we are finding the research on building briefs is missing things because several of the sources needed are attatched to other primary traditions. we need a way to identify all traditions that a source may inform while still living in the primary tradition." Shown a three-part plan (a mechanical finder, confirmed leads carried back as shelf rows, and a rule for the researcher), he said: "yes follow your recmmendation".
+
+**The change, named.** Three places in the Brief Kit change.
+1. `roles/researcher.md`, the Library sweep: beside the name search, the researcher runs `python cic/engine/shelf_leads.py <census id>` for the subject's tradition and any other tradition it belongs to. The finder lists texts that name the tradition but sit on another shelf or on none; each is a lead to open, never a finding. The researcher adds the forms the texts use (`*` for an inflected ending) and reads a noisy form's top leads before excluding it.
+2. `roles/researcher.md`, `Source_Sheet.md`: the Library sweep ends with a **Shelf rows to add** list. For each lead that held when read: the census id, file, work, author, locus, role, a note, and `voice_of` where `cic/corpus-map/README.md` calls for it.
+3. `roles/release.md`, step 4, and Kit Part 3, step 7: release adds those rows to `cic/corpus-map/_staging/`, checks the merge and writes the touched shelves before the rebuild.
+
+**Why.** The corpus map lets one text sit on several shelves, but most texts sit on one. On `main` at this date, of 3,328 vendored files 3,031 are shelved, 2,027 of them on one entry only, and 297 are on no shelf; the eras 7 to 9 Library batches shelved each file on the nearest entry. A researcher who reads the subject's buckets never sees an outside witness filed under its own church, or a tradition's own writing filed under a neighbour. The name search could find them, but nothing listed them for a tradition, and nothing carried a confirmed find back onto the map. The researcher edits only inside the story folder, so the release hand, which already writes to the repository, lands the rows.
+
+**Not changed.** The bar (26 still judges the sweep) and the checker's spot-check. No bulk cross-shelving pass: the map fills in as briefs are researched. The brief engine on trial has its own sweep step (`Engine/steps/research.md`) and is not changed here; whether it takes the finder is Mark's call. Open-Gaps, "Most Library texts sit on one shelf", 2026-12-05.
