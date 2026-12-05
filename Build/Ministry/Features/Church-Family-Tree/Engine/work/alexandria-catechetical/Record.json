@@ -23,7 +23,9 @@
     "plan2-skeptic": 20199,
     "brief-pastor": 26427,
     "brief-seeker": 26569,
-    "brief-reassessing": 27399
+    "brief-reassessing": 27399,
+    "brief-skeptic": 28452,
+    "brief-teacher": 28529
   },
   "reported": {
     "research": 255639,
@@ -36,6 +38,8 @@
     "plan2-skeptic": 20199,
     "brief-pastor": 26427,
     "brief-seeker": 26569,
-    "brief-reassessing": 27399
+    "brief-reassessing": 27399,
+    "brief-skeptic": 28452,
+    "brief-teacher": 28529
   }
 }
