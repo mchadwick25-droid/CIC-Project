@@ -9,3 +9,5 @@ Tell what the old sources agree on in the narrator's own voice. Name a witness o
 - where the source wrote long after.
 
 When the whole brief rests on one witness, say so once, early, inside a sentence about that witness, never as a stock how-we-know sentence. Where the doubt is itself the story, make it a scene. People who speak and act in the brief are part of it, not citations. Give an opponent's charge in its own content, never dropped because only an opponent says it. Never carry one side's view forward. Say plainly what is uncertain, without hedging.
+
+The first time the brief speaks of a work, give its own title with its plain sense: "a church manual called the Didache". Where its writer, date or place is unknown, say so there, plainly: "No one knows who wrote it, or where."

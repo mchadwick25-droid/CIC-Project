@@ -16,7 +16,7 @@ It may clarify an old text (its edition, its translation, what a word or custom 
 
 ## The size of a claim
 
-A claim is as large as its sources and no larger. One source in one city is told as that city at that time. "They" in general is said only where sources from more than one place agree.
+A claim is as large as its sources and no larger. One source in one city is told as that city at that time, never as every community or the whole period. "They" in general, or a habit told as always ("each Sunday they"), is said only where sources from more than one place and time agree. A source whose place is unknown never stands in a sentence or paragraph that a place heads.
 
 ## Quotes
 
@@ -32,4 +32,4 @@ Every hand re-reads its own work for these:
 
 - a claim told as fact where the old sources differ, or a wonder, praise or blame told as the narrator's;
 - a modern view told as the record, named or not;
-- a date or detail moved onto the wrong event.
+- a date or detail moved onto the wrong event, place or writer.

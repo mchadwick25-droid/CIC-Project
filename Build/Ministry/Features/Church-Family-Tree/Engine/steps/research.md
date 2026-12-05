@@ -8,9 +8,9 @@
 4. **Say who tells it.** For each source: who wrote it, where, how long after, and whether its own, a friend's, an outsider's, an opponent's or a later writer's.
 5. **Old sources only.** List apart, not for the brief: what only a modern work claims, and each row rated Dominant Modern Reconstruction or Inferential-Thin.
 6. **Word each date** as the brief may say it (`standard/rigor.md`, Dates).
-7. **Offer up to six quotes.** Each as printed, with file and lines, its original-language line where held, and a rendering (`standard/accessibility.md`, Today's English).
+7. **Offer up to six quotes,** in the template's columns, each rendered as `standard/accessibility.md` (Today's English) asks.
 8. **Weigh their own record.** Count the rows from their own sources, theme by theme. Say where it is lopsided, and why.
-9. **Give every row its one home** (`Length.md`). Note any census entry or story that already tells it. A piece whose home does not exist goes under Waiting list.
+9. **Give every row its one home** (`Length.md`). Search the census by its names, and note each other entry or story that already tells it. A piece whose home does not exist goes under Waiting list.
 10. **List the connections:** what passed between this subject and another entry, with rows.
 11. **List the words to explain,** each with the plain word to say first.
 12. **List what not to say:** each wording easily got wrong, with the right one. A wonder that must stay in its witness's voice; a qualifier that must not be dropped; a motive or outcome the record does not give.

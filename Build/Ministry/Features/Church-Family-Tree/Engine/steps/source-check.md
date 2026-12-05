@@ -1,6 +1,6 @@
 # Step: the source check
 
-**Run by** a fresh Opus hand that has seen no draft or report. **Reads** this page, `Bar.md`, `standard/rigor.md`, `Focus.md`, `Length.md`, the research file, and the source files at the lines cited. **Makes** one report.
+**Run by** a fresh Opus hand that has seen no draft or report. **Reads** this page, `Bar.md`, `standard/rigor.md`, `Focus.md`, `Length.md`, the research file, `Card-Handover.md`, and the source files at the lines cited. **Makes** one report.
 
 Do not rewrite: the author mends. Give findings as `Bar.md` says.
 

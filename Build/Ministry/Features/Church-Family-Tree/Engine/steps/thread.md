@@ -17,7 +17,7 @@ Keep each hand's short reply and each script's printed lines, and nothing else. 
 
 ## What you record
 
-- After each hand, `python checks/tally.py work/<slug> usage <hand> <tokens>`, from the hand's own usage line.
+- After each hand, `python checks/tally.py work/<slug> usage <hand> <tokens>`, from the hand's own usage line. For a hand that runs on, as the author does, add `--continued`: the tally then counts only the rise since its last report.
 - At the end, `python checks/tally.py work/<slug> outcome <released|exception|pulled-back>`.
 - Mark's rulings go in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, quoted.
 - Each open item goes in `Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md` at the next free number.

@@ -18,7 +18,8 @@
 
 ## Census rules
 
-- A modern view, date or identification comes out of the card's own text. A modern work goes in `modernWorks`, with one line on what it covers, never what it argues.
+- A modern work goes in `modernWorks`, with one line on what it covers, never what it argues.
+- Where the entry's name is the tree's own, the short description says so.
 - Put quotation marks only around a source's own words. Name no audit file, review or ruling. Use American spelling.
 - The card must pass `node tools/validate-census.mjs`.
 - Do not edit the census. List each change an entry field needs under Entry fields in `Card_Edits.md`.
