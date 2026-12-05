@@ -23,4 +23,4 @@ You mend after a check that does not pass.
 4. List every sentence you changed or added under Changed in the mend, with its rows.
 5. Run the script again.
 
-A fault of form, bar 14 or bar 26, is not mended. The brief goes back to the plan step.
+A list heard by one or two seats is mended at the sentences they name. Heard by three or more, with bar 26, it goes back to the plan step.

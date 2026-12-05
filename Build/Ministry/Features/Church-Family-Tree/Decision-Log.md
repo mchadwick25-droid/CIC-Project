@@ -7542,3 +7542,17 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The plan's notes were a second draft of the brief that no listener hears. The brief says the same things in its final words and has its own three rounds of source checking, so the same claims were checked twice, and the first check could not finish.
 
 **For the two trial briefs.** Both plans go forward as they stand. Each author gets the findings that still stand as a list to mend while writing, and the brief's source checker is told to test each by name.
+
+## Brief engine change order: a list heard by one or two seats is mended in the brief (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Polycarp's brief failed its first full check. Two of six seats (reassessing, skeptic) heard part one as a list and named the sentences: paragraph two sums up his life and the brief then tells it again, and one sentence reports on the record (`Engine/work/polycarp-of-smyrna/seats/brief-reassessing.md`, `brief-skeptic.md`). The engine sent any list back to the plan, and the plan's rounds were spent.
+
+**Ruling.** Offered (a) mend it in the brief when fewer than three seats hear a list, (b) back to the plan as written, or (c) change the standard's rule that the center is said plainly in the first minute, Mark chose (a).
+
+**What changed.**
+- `Engine/checks/tally.py`: on a brief, a list heard by one or two seats gives MEND. Three or more, or the writers' story heard by three, gives PLAN.
+- `Engine/steps/coordinator.md`, `Engine/steps/write.md`, `Engine/steps/fixes.md`: the same rule in words.
+
+**Why.** A list one or two seats hear, at sentences they name, is a fault in those sentences. A list half the seats hear is a fault in the plan.

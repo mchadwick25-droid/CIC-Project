@@ -349,6 +349,11 @@ not checked in this run
 | "They held their prophetesses greater than Christ" | Hippolytus says "some of them" said something greater than Christ came to be in the women; their own Tertullian says the prophets preached no other God and did not cut Christ off from God. | R51, R123 |
 | "They baptized in the name of Montanus" as fact | The witnesses differ: Basil says they baptized into Montanus or Priscilla; Athanasius says they used the Names; Gregory says they did not baptize in the Trinity's name. Tell each as his. | R76, R117, R124 |
 | "The laws ended the movement in 428" | The 428 law forbade them to meet or pray anywhere on Roman soil; later laws and reports show them still there under Justinian. | R120, R96, R106 |
+| "At Rome they kept new fasts and feasts" | Hippolytus wrote at Rome, but he gives no place for the Phrygians' fasts, feasts and dry meals. Say "a writer at Rome said they …". | R55, R56, R123 |
+| "Bishops tried more than once to test Maximilla" | The anonymous writer tells one occasion (Zoticus and Julian), and Eusebius says Apollonius' Zoticus at Pepuza is the same man (npnf201 30461-30462). Tell it once. | R11, R25 |
+| "A prophetess saw Christ at Pepuza" in the narrator's voice | They said Christ came to her. Epiphanius and Augustine report it as what they say. | R72, R121 |
+| "The Paraclete urged / said / called them …" in the narrator's voice | Their prophets spoke in the Paraclete's name, and Tertullian wrote that the Paraclete urged it. Tell it as theirs. | R36, R37, R38, R52 |
+| "Opponents answered that the church can forgive sins" set as a reply about second marriage | In *On Modesty* 21 the plea answers Tertullian on pardon for adultery and murder. Tie it to those sins. | R52, R53 |
 
 ## Not for the brief
 

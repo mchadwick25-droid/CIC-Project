@@ -109,8 +109,16 @@ def test_one_seat_that_only_partly_matches_sends_the_brief_to_a_mend(tmp_path):
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
-def test_a_list_goes_back_to_the_plan(tmp_path):
-    tally, folder = brief_folder(tmp_path, {"seeker": CLEAN_SEAT.replace("story_or_list: story", "story_or_list: list")})
+LIST_SEAT = CLEAN_SEAT.replace("story_or_list: story", "story_or_list: list")
+
+
+def test_a_list_heard_by_one_seat_is_mended(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"seeker": LIST_SEAT})
+    assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+def test_a_list_heard_by_three_seats_goes_back_to_the_plan(tmp_path):
+    tally, folder = brief_folder(tmp_path, {"seeker": LIST_SEAT, "pastor": LIST_SEAT, "skeptic": LIST_SEAT})
     assert tally.judge(folder, "brief")[0] == "PLAN"
 
 

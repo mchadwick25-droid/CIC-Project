@@ -26,4 +26,4 @@ A plan or a brief has three full rounds. When the third does not pass, `tally.py
 - **PASS.** The work goes on to its next step.
 - **MARK.** It goes to Mark with its reports. He may order one more round: `python checks/tally.py work/<slug> ruling <plan|brief>`.
 
-A fault of form in a brief, bar 14 or bar 26, is not a fix. It goes to Mark.
+A fault of form in a brief that three seats or more hear, bar 14 or bar 26, is not a fix. It goes to Mark.

@@ -30,7 +30,6 @@ ROUNDS = 3
 SEVERAL = 3
 TELLING = 110
 PLAN_WORDS = 1200
-FORM_BARS = {14, 26}
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
 FINDING_ROW = re.compile(r"^\|\s*(\d+(?:\s*,\s*\d+)*)\s*\|")
@@ -64,6 +63,7 @@ def seat_faults(reports: dict[str, Path], needs_match: bool = True) -> tuple[lis
     """Return (one line for each blocking answer or shared point, the bar numbers cited).
 
     One seat blocks on a list, on talking down, or on a retelling that does not match.
+    A list heard by fewer than SEVERAL seats is mended in the brief; by SEVERAL, it goes back to the plan.
     The writers' story, a broken witness and an episode for part one block when SEVERAL seats give them.
     The rows a seat lists are notes for the author and do not block.
     """
@@ -142,7 +142,8 @@ def judge(folder: Path, stage: str, fixes: bool = False) -> tuple[str, list[str]
         return "PASS", alarms
     if fixes:
         return "MARK", lines + alarms
-    if stage == "plan" or cited & FORM_BARS:
+    lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
+    if stage == "plan" or 26 in cited or lists >= SEVERAL:
         return "PLAN", lines + alarms
     return "MEND", lines + alarms
 
