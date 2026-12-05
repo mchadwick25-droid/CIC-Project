@@ -1,0 +1,75 @@
+{
+  "kind": "tradition",
+  "parts": null,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "plan",
+      "result": "FIXES"
+    },
+    {
+      "stage": "plan recheck",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "research": 349909,
+    "plan": 153144,
+    "plan-seats": 130052,
+    "plan-check": 173164,
+    "plan-second-reading": 137617,
+    "research-added": 295495,
+    "plan-rewrite": 197441,
+    "plan-seats-2": 269618,
+    "plan-check-2": 197668,
+    "plan-second-reading-2": 114356,
+    "research-check": 250462,
+    "research-completed": 272589,
+    "plan-rewrite-2": 266346,
+    "plan-seats-3": 134438,
+    "plan-check-3": 182882,
+    "plan-second-reading-3": 120403,
+    "plan-fixes": 19822,
+    "plan-seats-4": 136442,
+    "plan-fix-check": 110000,
+    "write": 320000,
+    "plan-rewrite-fit": 22000,
+    "plan-seats-5": 132127,
+    "plan-check-5": 170942,
+    "plan-second-reading-5": 125000,
+    "plan-fixes-2": 25000,
+    "plan-seats-6": 134507,
+    "plan-recheck": 170000,
+    "plan-recheck-second": 110000,
+    "author": 212203,
+    "seat-pastor": 28000,
+    "seat-teacher": 28000,
+    "seat-seeker": 28000,
+    "seat-scholar": 28000,
+    "seat-reassessing": 28000,
+    "seat-skeptic": 28000,
+    "source-check": 220000,
+    "mend": 150000,
+    "review-edits": 120000,
+    "recheck": 130000
+  },
+  "ordered": {
+    "plan": 2
+  }
+}

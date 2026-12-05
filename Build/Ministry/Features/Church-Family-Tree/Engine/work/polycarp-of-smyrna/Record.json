@@ -1,0 +1,80 @@
+{
+  "kind": "person",
+  "parts": 2,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "plan",
+      "result": "FIXES"
+    },
+    {
+      "stage": "plan recheck",
+      "result": "MARK"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "research": 234673,
+    "plan": 130247,
+    "plan-seats": 127271,
+    "plan-check": 145486,
+    "plan-second-reading": 133757,
+    "research-added": 153176,
+    "plan-rewrite": 172967,
+    "plan-seats-2": 131796,
+    "plan-check-2": 158093,
+    "plan-second-reading-2": 102780,
+    "research-check": 175015,
+    "research-completed": 237382,
+    "plan-rewrite-2": 246627,
+    "plan-seats-3": 128745,
+    "plan-check-3": 151057,
+    "plan-second-reading-3": 106856,
+    "plan-fixes": 12084,
+    "plan-seats-4": 131227,
+    "plan-fix-check": 94721,
+    "research-rows": 77556,
+    "write": 301206,
+    "plan-rewrite-fit": 20000,
+    "plan-seats-5": 131734,
+    "plan-check-5": 148897,
+    "plan-second-reading-5": 110000,
+    "plan-fixes-2": 25000,
+    "plan-seats-6": 128786,
+    "plan-recheck": 172826,
+    "plan-recheck-second": 110000,
+    "write-2": 40000,
+    "seat-pastor": 27000,
+    "seat-teacher": 27000,
+    "seat-seeker": 27000,
+    "seat-scholar": 27000,
+    "seat-reassessing": 27000,
+    "seat-skeptic": 27000,
+    "source-check": 200000,
+    "second-reading": 150000,
+    "mend": 120000,
+    "mend-3-sentences": 45000
+  },
+  "ordered": {
+    "plan": 2
+  }
+}

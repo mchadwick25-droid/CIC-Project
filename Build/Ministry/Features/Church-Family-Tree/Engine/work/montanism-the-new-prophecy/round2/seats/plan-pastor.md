@@ -1,0 +1,11 @@
+seat: pastor
+story_or_list: story
+match: yes
+
+1. Whose story is this? It is the story of the followers of the new prophecy: the people around Montanus, Priscilla and Maximilla. It starts with their trances at Ardabau and follows them to Pepuza. They spread to Carthage, Rome and Constantinople, and they are pushed out and then hunted down until the last of them burned in their own houses of worship. The prophets speak in it, but it belongs to the community. The bishops, Tertullian and the emperors come in only where they meet that community.
+
+2. What did these people care about most? They cared that the Paraclete, the Helper Jesus promised, was speaking to them now through their prophets. They also cared about living by the stricter discipline they believed he asked for. That meant more fasting, fasts carried into the evening, one marriage in a lifetime, and no forgiveness for those who sinned again. It meant facing martyrdom and not running from it. They held their martyrs up as proof that the Spirit was with them. They said they kept the same God as the other churches, and that righteousness was growing up into its maturity. Pepuza, their Jerusalem, was the place where they waited for Christ.
+
+3. Is it a story or a list? It is a story. Parts 2 and 3 are people acting: prophets speaking, followers stopping bishops at the door, a sister telling her visions after worship, two men locked in one prison at Smyrna. Part 1 comes closest to a list. It covers five centuries in one paragraph, and from Constantine on it moves one ruler to one blow per sentence. It still holds together as one line, from the first trance to the last fire, with the people acting at each step.
+
+4. Do your answers to 1 and 2 match Center.txt? Yes. The center is the Paraclete speaking again through new prophets and asking for a stricter, more grown-up discipline: more fasting, one marriage, and readiness to die as martyrs. My answer to 2 names each of these, in nearly the same words. My answer to 1, the people who heard those prophets, is the "those who hear him" of the center. The center does not mention Pepuza or the long end under the emperors. That fits, since those parts tell what happened to the people who held the center rather than adding a second one.

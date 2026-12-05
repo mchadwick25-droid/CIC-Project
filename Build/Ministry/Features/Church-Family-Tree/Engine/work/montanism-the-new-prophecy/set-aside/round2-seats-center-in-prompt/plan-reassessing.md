@@ -1,0 +1,20 @@
+seat: reassessing
+story_or_list: story
+match: yes
+
+1. **Whose story is this?** It belongs to the people of the new prophecy. That means Montanus, Priscilla and Maximilla, and the followers who believed the Spirit spoke through them, from Ardabau and Pepuza out to Carthage. It is told from their side: their prophets' own words, their reasons for fasting and for one marriage, their martyrs. Their opponents come in as the people who judged and shut them out. They do not tell the story. As someone reassessing my own faith, I heard a community that thought it was being more faithful, not less. That was what held me.
+
+2. **What did these people care about most?** They cared that the Paraclete, the Helper Jesus promised, was speaking again, now, through living prophets. Out of that came a stricter life, which they called more grown-up: longer fasts and dry meals, one marriage in a lifetime, and readiness to die as martyrs and not to flee. Pepuza mattered to them as a holy place, "Jerusalem," where they waited for Christ. They held their discipline to the very end. The last scenes, where they burn themselves in their own churches before being forced into baptism, show how much it mattered.
+
+3. **Is it a story or a list?** A story, mostly. Part 2 is the strongest: the lyre and the pick, Maximilla driven off "like a wolf," the bishops stopped at Pepuza, the sister in Carthage telling her vision after the people had gone home. People act in it. Part 1 is a story too, but it moves fast across six hundred years, and in its middle (Constantine, Justinian, Leo III) it starts to sound like dated one-line events. It stays on the right side because each line shows people doing something: meeting, spreading, weeping, burning. Part 3 leans toward a list of practices, but it gives their own reasons for each, and the Apamea and Smyrna prison scenes keep people in it. Some things come back across the parts. Martyrs as proof of the Spirit, one marriage, and stricter fasting are each told in Part 1 and again in Part 3. I noticed the repeat on one hearing.
+
+4. **Against `Center.txt`:** My answers match. The center names the Paraclete speaking again through new prophets and asking for a stricter, more grown-up discipline: more fasting, one marriage, readiness for martyrdom. My answer to 2 names the same three things for the same reason. My answer to 1 adds Pepuza and the end of the movement. Those are part of the people's story, and they do not pull against the center.
+
+| Bar | Sentence | What you heard |
+|---|---|---|
+| 13 | Part 1, from "Under Justinian some of them shut themselves in their churches" to the end of the part, then Part 2: "Their prophets spoke in God's own voice." | Part 1 tells how they ended, then Part 2 goes back to the first prophets. That is how the parts are built, but the ending is told first and then we go back. |
+| 13 | Part 3: "in Asia they pointed to their many martyrs as proof that the Spirit was with them" and "They allowed one marriage in a lifetime" | I had already heard both in Part 1 in almost the same words. They felt like the same thing told again. |
+| 20 | "Speaking as the Lord, Montanus said that a human being is like a lyre, and he is the pick that sweeps across its strings" | I lost who "he" was, Montanus or the Lord. That matters, because the next clause is about opponents saying Montanus called himself God. |
+| 20 | "In the 370s, in one branch, which others called the Quintillians, women with lamps prophesied and women served as bishops, and men and women still waited at Pepuza to see Christ, who, they said, had come to a prophetess there." | Too long to hold on one hearing. By the end I had lost the opening clauses. |
+| 21 | "with a presbyter of the catholic church" | "Presbyter" gets no plain word. "Catholic church" can sound like the Roman Catholic Church today, not the main body of churches. |
+| 21 | "In Asia they held up their martyrs as proof of the Spirit" | "Asia" on its own can sound like the continent. The text said Asia Minor once, but by this point I was no longer sure which was meant. |
