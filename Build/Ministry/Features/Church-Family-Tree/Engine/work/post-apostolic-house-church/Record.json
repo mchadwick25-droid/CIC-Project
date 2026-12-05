@@ -50,7 +50,8 @@
     "card-check": 227863,
     "tells-check": 100776,
     "tells-mend": 140332,
-    "ai-skeptic": 24759
+    "ai-skeptic": 24759,
+    "tells-recheck": 114628
   },
   "ordered": {
     "recheck": 1
@@ -60,6 +61,7 @@
     "card-check": 227863,
     "tells-check": 100776,
     "tells-mend": 140332,
-    "ai-skeptic": 24759
+    "ai-skeptic": 24759,
+    "tells-recheck": 114628
   }
 }
