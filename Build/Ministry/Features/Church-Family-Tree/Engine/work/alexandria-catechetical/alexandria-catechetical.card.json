@@ -324,8 +324,14 @@
         },
         {
           "when": "date unknown",
-          "text": "The unbelievers hate Origen for the crowds he teaches in the faith, and post soldiers around the house where he lives.",
-          "reference": "Eusebius, Church History VI.3.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32773-32776"
+          "text": "The first to come to Origen is Plutarch, and the second his brother Heraclas.",
+          "reference": "Eusebius, Church History VI.3.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32670-32733"
+        },
+        {
+          "when": "date unknown",
+          "text": "Origen stays beside the martyrs in prison and on the way to death, and greets them with a kiss. The crowds turn on him, and soldiers are set around his house, because of the many he teaches in the faith.",
+          "reference": "Eusebius, Church History VI.3.4-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32758-32784",
+          "note": "Eusebius says God's hand guarded him."
         },
         {
           "when": "date unknown",
@@ -448,6 +454,12 @@
           "reference": "History of the Patriarchs of the Coptic Church of Alexandria, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11085-11106",
           "note": "A late text. Its letter of Demetrius echoes the objection the bishops of Palestine quote.",
           "confidence": "Contested"
+        },
+        {
+          "when": "late in Origen's life, in Caesarea",
+          "text": "Origen compares the church of God at Alexandria, gentle and steady, with the restless public assembly of the city.",
+          "reference": "Origen, Against Celsus III.30, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 43862-43869",
+          "note": "Origen's own claim, made long after he left."
         },
         {
           "when": "after Origen left Alexandria",
@@ -603,7 +615,7 @@
       "lines": [
         {
           "when": "later third century",
-          "text": "Pierius stands out for his deep poverty, his learning in philosophy, and his work at explaining divine things and preaching in the church. Eusebius says he knew of him.",
+          "text": "Pierius stands out for his deep poverty, his learning in philosophy, and his work at explaining divine things and preaching in the church.",
           "reference": "Eusebius, Church History VII.32.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43113-43116"
         },
         {
