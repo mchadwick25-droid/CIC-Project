@@ -115,7 +115,7 @@ applied to every shared file, not only the census.
 | P2-K2 | Marks, floor, tap areas; phone, light and color-vision test | none | todo |
 | P2-Z | Launch gates, numbered release, announcement draft | gates 5 and 6 belong to other threads | todo |
 | E79-0 | Eras 7 to 9 completeness sweep: five passes, the Pilgrims in Holland reading, the merged record, three review rounds | Mark's gate (https://claude.ai/artifact/EgvawgCoa8L86qxEqtrojh) | ruled (Mark, 2026-12-04, "all recommended"); outcomes in `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json`; carried out as E79-1 to E79-6 |
-| E79-1 | Search names for what the tree already tells (Q8 a; S-69 to S-77): each name with its basis in the entry's own text | none | todo |
+| E79-1 | Search names for what the tree already tells (Q8 a; S-69 to S-77): each name with its basis in the entry's own text | none | done: six rows, data release 59; four held and the rest not names (`Build/Ministry/Operations/Audits/2026-12-05_e79-1-search-names/Record.md`) |
 | E79-2 | Source pass (Q3 a): the texts the ruled candidates need, rights-checked and vendored, the Pilgrims' own texts first; the other wants queued | none (the Library thread, one batch per fresh session) | todo |
 | E79-3 | Gap stories move into the census (Q1 a): schema, validator, the map reads them from the census; no story text changes | Mark sees screenshots | todo |
 | E79-4 | Named, no source held yet (Q9 b): the 48 items as data, and a list per era on the method or data page | Mark approves the page's wording | todo |
