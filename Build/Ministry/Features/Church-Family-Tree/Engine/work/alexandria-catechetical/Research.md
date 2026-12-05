@@ -398,6 +398,8 @@ Where the surviving record is lopsided, and why:
 | Celsus's picture of Christian teachers as a description | It is an opponent's charge, about Christians at large | R98 |
 | "Clement opposed marriage" or "Clement praised celibacy over marriage" | He defends marriage against those who refuse it out of hatred of creation, and against licence | R89, R90, R91 |
 | Porphyry's charge told as the narrator's | It is an opponent's account; Eusebius calls part of it false | R26 |
+| Demetrius's objection to lay preaching told as why Origen left about 231 | It belongs to Origen's earlier stay in Caesarea, when war drove him from Alexandria; Demetrius called him back and he returned (HE VI.19.15-19) | R107 |
+| "Nepos taught a thousand years of bodily pleasure" in the narrator's voice | "Bodily luxury" is Eusebius's description, and Nepos's book is lost; say whose words they are | R72 |
 
 ## Not for the brief
 
