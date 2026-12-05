@@ -69,13 +69,15 @@
     "review-edits": 120000,
     "recheck": 130000,
     "card": 430015,
-    "card-check": 231116
+    "card-check": 231116,
+    "tells-check": 103917
   },
   "ordered": {
     "plan": 2
   },
   "reported": {
     "card": 430015,
-    "card-check": 231116
+    "card-check": 231116,
+    "tells-check": 103917
   }
 }

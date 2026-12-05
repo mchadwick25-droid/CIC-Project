@@ -1,0 +1,15 @@
+findings: 11
+
+| Part.Paragraph.Sentence | The sentence, quoted exactly | Bar (12 or 17) | The tell |
+|---|---|---|---|
+| 1.2.3 | It began in the second half of the 100s. | 17 | Phrase used again: "It began" repeats the brief's opening words two sentences earlier ("It began, as an opponent heard it"), heard as an echo. |
+| 1.3.1 | Most of the prophets' own words survive because their opponents quoted them. | 17 | A stock how-we-know sentence standing alone as a report about the record, not set inside a sentence where a witness acts (`standard/witness-aloud.md`). |
+| 2.1.1 | In Phrygia, in the second half of the 100s, the followers of Montanus, Priscilla and Maximilla believed the Paraclete, the Helper Jesus promised, was speaking again through their prophets. | 12 | The opening says the brief's center and premise again instead of opening on one moment, image or line from the record; the lyre saying, the first line from the record, comes only in sentence three. |
+| 2.1.1 | In Phrygia, in the second half of the 100s, the followers of Montanus, Priscilla and Maximilla believed the Paraclete, the Helper Jesus promised, was speaking again through their prophets. | 17 | Phrases used again from part one: "in the second half of the 100s" and the gloss "the Paraclete, the Helper Jesus promised" (1.2.2-1.2.3), not in fresh words. |
+| 2.8.2 | Their leader at Rome argued the same. | 17 | Phrase used again: "their leader at Rome" repeats part one (1.10.1), not in fresh words. |
+| 3.1.1 | From its start in Phrygia in the second half of the 100s, the new prophecy asked more of its hearers. | 12 | The opening says the premise again ("asked more of its hearers", the center's second half) instead of one moment, image or line from the record. |
+| 3.1.1 | From its start in Phrygia in the second half of the 100s, the new prophecy asked more of its hearers. | 17 | Phrase used again: "in Phrygia ... in the second half of the 100s" is part one's and part two's wording a third time. |
+| 3.1.2 | They fasted more often, married only once, and stood firm when persecution came. | 12 | Still the opening: it tells the center's own three again (`Center.txt`: "they fast more, marry only once, and stand firm when persecution comes"), and works as a summary of what the part will cover. |
+| 3.2.1 | Montanus, an opponent wrote, made laws for fasting. | 17 | Sentence used again: it retells part one's "Montanus, the opponent Apollonius wrote, gave laws for fasting" (1.4.2) in the same frame and nearly the same words, not fresh ones. |
+| 3.7.1 | At Carthage they kept fasts of their own and continued fasting into the evening. | 17 | Phrase used again: "At Carthage they kept" repeats part one's "at Carthage they kept extra fasts" (1.4.2). |
+| 3.7.3 | They called themselves the Spiritual, and other Christians the Psychics, the merely natural people. | 17 | Phrase used again: the gloss "merely natural people" repeats part one (1.8.1) word for word; the term may come back, but in fresh words. |
