@@ -7362,3 +7362,18 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **What was checked.** The two Cloudflare sites do not serve the texts; the production engine's API does not read `cic/texts` while it answers (`engine/api` has no reference to it); the Dockerfile copies the whole folder into the image so that its restore step can check cited editions, addresses and quotations against the real files. The cost of size falls on image builds, CI checkouts and fresh working sessions, not on answering a participant. `live` was not read.
 
 **Left open.** A narrower copy for the image (only the files that records and quotations cite) is possible and would leave every text in place; it is not started, and a change to the Dockerfile reaches production only through Mark's own promotion. The repository's size on GitHub, against the plan's 5 GB warning point, has not been read from GitHub.
+
+## 2026-12-05 — The Library decisions after the eras 7 to 9 sweep (Mark)
+
+**Decided (Mark, 2026-12-05).** Shown the six open Library choices on a decision page (https://claude.ai/artifact/SVXjDmi7fUkteQiArNPZfb) with a recommendation for each, Mark said: "all recommended".
+
+1. **What to build next.** Start the chunks that need no writing standard: E79-1 (search names with their basis), E79-3 (gap stories move into the census) and E79-4 (the 48 named-but-unsourced items as data), plus a checking pass that uses the held texts on Open-Gaps 495 (c), (e) and (f). E79-5 and E79-6 still wait on the writing standard, which is not yet ruled.
+2. **Louise de Marillac, *Lettres* (1890).** Brought in on the date rule; the header names the printer's request not to copy it and says why it came in.
+3. **Sandoval, *De instauranda Aethiopum salute*.** A person fetches the Heidelberg scan first; the Larramendi upload is the fallback if Heidelberg is restricted. Held until then.
+4. **The four last-resort licence calls** (Unterberg 1735, Trubar 1575, Cardim, Molina 1916) are kept. The hosts that blocked automated tools go on the browser list.
+5. **Fetches only a person with a browser can do** are done in one session, in the order of `Build/Ministry/Features/Source-Library/BROWSER-FETCH-LIST.md`.
+6. **Our own English for non-English texts.** Waits. It is done per world, when that world's conversation engine is built, with a first sample shown to Mark.
+
+**Why.** The first chunks do not depend on his open question; the lives of Marillac already held quote her letters, which are the first-hand voice, and the law question is settled either way; a Heidelberg scan costs one browser visit and the rule asks for another scan first; reversing the four calls would lose sources the engines need.
+
+**Not changed.** The disk ruling of the same date stands: the Library keeps growing, nothing is trimmed.
