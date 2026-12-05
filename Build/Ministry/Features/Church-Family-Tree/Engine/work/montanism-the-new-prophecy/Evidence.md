@@ -220,6 +220,13 @@ Second mend (coordinator's list): wording, pointers cut under `Length.md`, Point
 | 3 | 7 | 1 | At Carthage they kept fasts of their own, carrying fast days into the evening. | At Carthage they kept fasts of their own and continued fasting into the evening. | Wording; R51 "prolonging our Stations generally into the evening" (anf04 9777-9787) | R51 |
 | 3 | 9 | 1-2 | They shut out adulterers in the same way. Opponents answered that the church can forgive such sins. | They put adulterers out of communion too, and never took them back. An opponent answered that the church has the power to forgive sins. | Bar 15: what they were shut out from, and for how long (anf04 7268-7272); bar 25: one addressee, and his words as given (anf04 9468-9469) | R53, R52 |
 | 1 | 1 | 1 | People said, an opponent wrote, it began at Ardabau, a village where Mysia borders Phrygia, in Asia Minor. | It began, as an opponent heard it, at Ardabau, a village where Mysia borders Phrygia, in Asia Minor. | Mark: the sentence read awkwardly. R1: the writer, an opponent, says "there is said to be" and "they say" | R1; npnf201 29577-29618 |
+| 1 | | | Montanus, an opponent wrote, gave laws for fasting | Montanus, the opponent Apollonius wrote, gave laws for fasting | Recheck note 1: one opponent heard as two | R18 |
+| 1 | | | That opponent says Montanus named | Apollonius says Montanus named | Recheck note 1 | R18 |
+| 1 | | | An opponent charged that Montanus paid | Apollonius charged that Montanus paid | Recheck note 1 | R18, R20 |
+| 1 | | | A bishop of Rome recognized the prophets, then was pressed to withdraw his letter of peace. | Tertullian wrote that a bishop of Rome recognized the prophets, then was pressed to withdraw his letter of peace. | Recheck F1, bar 6 | R42; anf03 51044-51050 |
+| 1 | | | Told the church condemned them, they replied, Augustine reports, that this fulfilled the saying that the world cannot receive the Paraclete. | Augustine reports how the movement's followers answered the church's condemnation: it fulfilled the saying that the world cannot receive the Paraclete. | Recheck F2, bar 7 | R131, R132; npnf104 9133-9146 |
+| 1 | | | An opponent writing in the 370s placed them | A later opponent placed them | Recheck F3, bar 4 | R69 |
+| 2 | | | Writing around 375, about two hundred years after Montanus began, an opponent says | Writing in the twelfth year of the emperor Valens, about 375, some two hundred years after Montanus began, an opponent says | Recheck F4, bar 4 | R64; Epiphanius 17215-17226 |
 
 ## Disputed
 
