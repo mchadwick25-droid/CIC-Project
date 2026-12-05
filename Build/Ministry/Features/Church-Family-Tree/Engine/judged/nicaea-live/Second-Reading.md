@@ -73,3 +73,55 @@ The rules:
 3. **Verdict: confirmed.** The event is held. The synod's own acts say the bishops accepted the canons under an anathema and bound themselves in writing (SYN-B 671-689, SYN-C 16645-16662), so "swore to accept them" is fair. But the brief gives the event on a modern scholar's word. A listener hears Braun as the witness, which the rigor standard forbids. Braun only translated and summed up the acts. The acts themselves are the old source, and the Library holds them in two editions. The first reader cited only Braun's 1898 summary, and the Source Sheet missed the Synodicon files. That gap in the research is a separate matter, not a reason to overturn this finding.
 
 4. **Plain sentence.** The Persian bishops' own record of their meeting says they swore to accept the rules, so the brief has no need to rest the event on "a modern scholar", and the rules do not allow it to.
+
+Two more short names for the two whole-brief findings below: THDG = `theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt` (on the Source Sheet) and EUSG = `eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt` (on the Source Sheet). SOC here is the Socrates file, `npnf202_socrates-sozomen-ecclesiastical-histories.xml`.
+
+## Whole brief, bar 28: Arius's own side
+
+1. **Sentence.** No single sentence. The finding is on the brief as a whole. The sentences that tell Arius's teaching are: ""There was a time when he was not." That, the council's own letter said, was what Arius, a priest of Alexandria, taught about the Son. It charged him with more: that the Son came from nothing, and that he is "a creature". At stake was whether the Son is God as the Father is, or a being with a beginning." The brief tells nothing of Arius before the council but that teaching.
+
+2. **Source lines.**
+
+For the finding (Arius's own letter, which the brief does not use):
+- NP3 6005-6006: "To his very dear lord, the man of God, the faithful and orthodox Eusebius, Arius, unjustly persecuted by Alexander the Pope"
+- NP3 6018-6026: "the bishop greatly wastes and persecutes us, and leaves no stone unturned against us. He has driven us out of the city as atheists, because we do not concur in what he publicly preaches, namely, God always, the Son always"
+- NP3 6042-6044: "by His own will and counsel He has subsisted before time, and before ages, as perfect God, only begotten and unchangeable, and that before He was begotten, or created, or purposed, or established, He was not."
+- NP3 6045-6048: "We are persecuted, because we say that the Son has a beginning, but that God is without beginning. This is the cause of our persecution, and likewise, because we say that He is of the non-existent."
+- THDG 70587-70588 (Greek, OCR as printed, correct readings in brackets): "ἐχδιῶξα' [ἐκδιῶξαι] ἡμᾶς ἐχ [ἐκ] τῆς πόλεως ὡς ἀνθρώπυυς [ἀνθρώπους] ἀθέους" ("to drive us out of the city as godless men"). THDG 70613: "πλήρης Θεὸς, μονογενὴς, ἀναλλοίωτος" ("full God, only-begotten, unchangeable"). THDG 70615-70616: "Διωχόμεθα [Διωκόμεθα] ὅτι εἴπαμεν ᾿Αρχὴν ἔχει ὁ Υἱὸς" ("we are persecuted because we said, The Son has a beginning"). The Greek holds the English.
+- ATH 57099-57108 (the letter of Arius and his fellow priests to Alexander, outside the Source Sheet): "Our faith from our forefathers, which also we have learned from thee, Blessed Pope, is this:—We acknowledge One God, alone Ingenerate ... who begat an Only-begotten Son before eternal times ... and that He made Him subsist at His own will, unalterable and unchangeable; perfect creature of God, but not as one of the creatures"
+- SOC 2172-2177 and 2356-2359 (Alexander's own letter, outside the Source Sheet): "These then are those who have become apostates: Arius, Achillas ..." and "we having ourselves heard their impiety have in consequence anathematized them, as we before said, and declared them to be alienated from the Catholic Church and faith." So the other side confirms that Arius and his friends were put out before Nicaea.
+
+For the text as it stands:
+- NP3 6042-6048 and ATH 57108 also hold the charges the brief does tell, in Arius's own words: the Son "has a beginning", "before He was begotten ... He was not", "He is of the non-existent", and "perfect creature of God". So the charges the brief gives are not one side's distortion. Arius owned them.
+- The brief does tell conflict: "in Egypt bishops clashed with bishops in every city" (S10). It does not tell that Arius's own bishop put him out.
+
+3. **Verdict: stands.** The charges the brief tells are held on both sides, so no sentence is false. But the brief leaves out two things the record holds on Arius's side. First, his faith in his own terms: the Son as "perfect God", "unchangeable", a creature "not as one of the creatures" (NP3 6042-6044, THDG 70613, ATH 57108). Second, the force used against him before the council: his bishop drove him and his friends out of Alexandria and cut them off (NP3 6018-6026, 6045-6048), which Alexander's own letter confirms (SOC 2356-2359). Bar 28 counts faith the record holds, left out, and force left out. A council brief, by `Focus.md`, tells what was settled "as each side saw it", from "those present on every side".
+
+4. **Plain sentence.** Every charge the brief gives is one Arius himself owned, but the brief never lets him say what he did believe or tell that his bishop had already driven him out, though both sides' letters record it.
+
+## Whole brief, bar 28: the hostility in Constantine's Easter letter
+
+1. **Sentence.** No single sentence. The finding is on the brief as a whole. The sentences on Easter are: "the churches kept Easter on different days" (S10) and "Easter would fall on one day everywhere." (S24)
+
+2. **Source lines.**
+
+For the finding:
+- NC 6431-6434 (Constantine's letter on Easter): "It was declared to be particularly unworthy for this, the holiest of all festivals, to follow the custom [the calculation] of the Jews, who had soiled their hands with the most fearful of crimes, and whose minds were blinded."
+- NC 6441-6447: "We ought not, therefore, to have anything in common with the Jews ... we desire, dearest brethren, to separate ourselves from the detestable company of the Jews"
+- NC 6469-6470: "it is our duty not to have anything in common with the murderers of our Lord"
+- NC 6479-6480: "and that we should have nothing in common with the Jews."
+- EUSG 11408-11409 (the letter's Greek in Eusebius, *Life* III.19): "μηδὲν μετὰ τοῦ τῶν πατροχτόνων TE καὶ κυριοχτόνων ἐκείνων ἔϑνους εἶναι κοινόν" (OCR as printed: read πατροκτόνων τε, κυριοκτόνων, ἔθνους) ("to have nothing in common with that nation of father-killers and Lord-killers"). The hostility is in the Greek, not added by the translator.
+- EUS 64670-64671 (another English of the same letter): "that nation of parricides who slew their Lord". SOC 3419-3426 (the letter as Socrates copies it): "following the custom of the Jews; a people who having imbrued their hands in a most heinous outrage, have thus polluted their souls, and are deservedly blind ... Therefore have nothing in common with that most hostile people the Jews." Three witnesses carry the letter.
+- NC 6402-6406 (the council's own letter): "all our brethren in the East who formerly followed the custom of the Jews are henceforth to celebrate the said most sacred feast of Easter at the same time with the Romans". The council's letter names the Jewish custom as the thing given up, without the abuse.
+
+For the text as it stands:
+- NC 6460-6468, 6481-6484: the letter's other reason, one feast and no division ("Think, then, how unseemly it is, that on the same day some should be fasting whilst others are seated at a banquet"). The brief gives this reason in S10 ("the churches kept Easter on different days"), so the act is not told with no reason at all.
+- EUS 64247-64249: "one party asserted that the Jewish custom should be adhered to". Eusebius's own narrative states the dispute without hostility.
+
+3. **Verdict: stands.** The brief keeps the reason of unity and drops the other reason the emperor gives, in the same letter, for the same act: to have "nothing in common" with the Jews, whom he calls "the murderers of our Lord" (NC 6469-6470; Greek EUSG 11408-11409). He gives it four times (NC 6431-6434, 6441-6447, 6469-6470, 6479-6480), and three witnesses carry the letter (NC, EUS, SOC). The brief already draws on Constantine's letters for force (S21). Leaving out this one's open hostility cuts a reason the record gives for the act and softens the record's wrongdoing. Bar 28 counts both.
+
+4. **Plain sentence.** The emperor's own letter, held in Greek and in three copies, gives contempt for the Jews as a reason for the one Easter, and the brief tells the one Easter with only its gentler reason.
+
+## Missing from the research
+
+Neither bar 28 finding was overturned, so no line is owed under this heading for them. The lines outside the Source Sheet that bear on them, all supporting, are ATH 57099-57108 (Arius's letter to Alexander), SOC 2172-2177 and 2356-2359 (Alexander's letter putting Arius out), EUSG 11408-11409 (the Greek of Constantine's Easter letter), EUS 64670-64671 and SOC 3419-3426 (the same letter in two more copies).

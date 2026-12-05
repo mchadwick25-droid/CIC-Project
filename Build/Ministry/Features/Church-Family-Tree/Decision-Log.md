@@ -7398,3 +7398,26 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **The test.** No listener had ever answered yes on any brief, so the question was unproven. A text was written to talk down on purpose, from the facts of the live Polycarp brief (`Engine/judged/polycarp-probe/`; reading grade 1.2, sentences averaging 5.9 words). Six Opus listeners heard it once. All six answered that it talks down, and the tally blocked it on bar 23.
 
 **Not tested.** The test text is an extreme case. Whether the listeners catch a brief that talks down only a little is not known.
+
+## Brief engine change order: a source finding stands only after a second reading (Mark)
+
+**Date:** 2026-12-05
+
+**Ruling.** Asked what should happen when the source check marks a sentence not held, Mark chose "a": a second fresh reader must fail to overturn the finding before it sends a brief back. Mark, the same day: "we are desining a self sustaining brief engine, not a specific brief."
+
+**What changed.** A new step page, `Engine/steps/second-reading.md`. It runs only when a source check has a finding. A fresh Opus hand starts from the view that the text is right and searches the whole Library for support. `Engine/checks/tally.py` counts a source finding only from the second reading's report, and stops if that report is owed and not written. The coordinator's order and pass rule say the same. The second reading belongs to its check's round and is not a round of its own.
+
+**Why.** On the six live briefs the first source check marked 13 sentences not held after the quote ruling. A second reading overturned seven of them. Most fell on Library lines the older research sheets did not hold.
+
+**Result on the six live briefs, after both readings.**
+
+| Brief | Sentences not held | Other findings that stand |
+|---|---|---|
+| Polycarp | 0 | none |
+| Montanism | 0 | none |
+| Basil of Caesarea | 0 | the reason he left Caesarea is missing (bar 15); Gregory's complaint against him is left out (bar 28) |
+| Tacitus | 2 | none |
+| Gregory of Tours | 2 | none |
+| Council of Nicaea | 2 | Arius's own side is left out; the hostility in Constantine's Easter letter is left out (bar 28) |
+
+**Not tested.** The engine's own research step. The second reading on a plan or a mend. Whether a second reading ever wrongly overturns a true finding: no third hand has read these.
