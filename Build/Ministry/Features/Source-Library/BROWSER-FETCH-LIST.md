@@ -24,6 +24,7 @@ The person fetches the text, saves it into a new empty folder, and gives the fil
 - **Valdés, *Diálogo de doctrina cristiana*.** Bataillon's 1925 facsimile of the 1529 print, page images at HathiTrust.
 - **Bérulle 1623 and 1644; Abelly 1664.** Gallica and Google Books (ids are in the batch 4 follow-up).
 - **Muraoka, *Kirishitan bungaku shō* (1926).** Japanese Wikisource, rate-limited to the Library client; five of its fourteen pages were not fetched. Source: batch 6 follow-up.
+- **Louise de Marillac's letters, the Bruges edition (1886).** *Louise de Marillac, veuve de M. Le Gras: sa vie, ses vertus, son esprit* (Bruges: Société Saint-Augustin, 1886); volumes III and IV are her letters. Not on archive.org. Look for a scan with a printed year at Gallica, Google Books and HathiTrust, and read the title page and any notice. Source: the Marillac follow-up to batch 4, `CFT-Wants.md`.
 - **Adami, *Relatio historica* (1737).** SLUB Dresden, `digital.slub-dresden.de/id323477208`, public domain, page images only.
 - **Hosts that refused the client:** Gallica, the Biblioteca Digital Hispánica, HathiTrust's page viewer, Evans TCP (Tennent 1740), Delpher's search, Leiden Digital Collections, MDZ and e-rara's text search, DBNL, nb.no, litteraturbanken.
 

@@ -42017,3 +42017,14 @@ queue:
     verified_by: 'Library thread, eras 7 to 9 sweep batch 7 follow-up, 2026-12-04: loc.gov item record and rights read, mastheads read in the OCR, page OCR fetched twice and assembled twice, identical byte for byte'
     status: downloaded
     vendored_as: cherokee-phoenix-and-indians-advocate_seven-issues-1829-1832-eng-chr_new-echota1829.txt
+  - title: Life of the Venerable Louise de Marillac (Mademoiselle Le Gras)
+    author: 'Alice Lady Lovat; preface by Bernard Vaughan, S.J.'
+    translator: ''
+    year: '1917'
+    world: the-tridentine-church (S-27, held ahead of its entry)
+    why: 'S-27: a dated, published English life that prints Louise de Marillac''s letters at length; the published witness Mark chose while the Lettres stay held.'
+    url: https://archive.org/details/lifeofvenerablel00lova_0
+    rights_basis: pd-us-by-date
+    verified_by: 'Library thread, Marillac follow-up to the eras 7 to 9 sweep batch 4, 2026-12-05: archive.org metadata read, title page and last pages read on the page images, rights read, djvu.txt fetched, byte count equal to the listed size, body checked byte for byte against a second download'
+    status: downloaded
+    vendored_as: lovat_life-of-the-venerable-louise-de-marillac_longmans1917.txt
