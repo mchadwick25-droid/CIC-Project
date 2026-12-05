@@ -9,6 +9,10 @@
     {
       "stage": "plan",
       "result": "MARK"
+    },
+    {
+      "stage": "plan",
+      "result": "MARK"
     }
   ],
   "outcome": "",
