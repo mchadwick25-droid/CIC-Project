@@ -7481,3 +7481,15 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** Every source the trial's checks called missed was already held. The research hand had searched the Library cold and not found it. The map lists 25 works for Montanism and 101 for the entry Polycarp is told within.
 
 **Known limit.** The map files a work under the traditions it was assigned to. Four sources the Montanism research missed (the Martyrdom of Pionius, Clement's Stromata, the Acts of Achatius, Justinian's Novels) are held but are not on the Montanism list. Mark is taking the links between traditions to the Library design thread. Until then the name search and the research check still carry that load.
+
+## Brief engine trial: cap ruling, one final check on the fixes (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Both trial plans (Polycarp of Smyrna, Montanism) used the plan round he had ordered and did not pass. In both, all six listeners said the telling matches the center. Polycarp: three source findings stand (`Engine/work/polycarp-of-smyrna/round3/Plan-Second-Reading.md`). Montanism: five source findings stand, all on the plan's rows, and one listener heard a list (`Engine/work/montanism-the-new-prophecy/round3/Plan-Second-Reading.md`, `round3/seats/plan-skeptic.md`).
+
+**Ruling.** Offered a narrower plan test, one more full round, or no source check at the plan, Mark ruled: "one final check on the fixes".
+
+**What is done.** Each author mends only its standing findings and lists them in `Plan-Fixes.md`. A fresh checker tests those fixes and nothing else, and writes `Plan-Check.md`. The six listeners hear the short telling again, because the fixes touch it. The round is recorded with `tally.py ... ruling plan`. Under the cap ruling, these review files do not count toward the three.
+
+**Not changed.** The engine's plan test is as it was. Whether an ordered round should always be a check of the fixes is not ruled.
