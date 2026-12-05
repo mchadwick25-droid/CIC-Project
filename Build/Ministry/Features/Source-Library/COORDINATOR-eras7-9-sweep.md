@@ -29,3 +29,8 @@ A batch that failed or ran short of usage; one of CLAUDE.md's escalation categor
 ## What comes after batch 7
 
 The rest of the sweep's carry-out is in `Build/Ministry/Features/Church-Family-Tree/Build-Plan.md`, chunks E79-1 to E79-6. One question is still Mark's: under which writing standard the new entries, stories and people are drafted while the brief process is being rebuilt (Open-Gaps, "Eras 7 to 9 sweep ruled", 2026-12-04). Do not start that work; raise it with him when batch 7 is reviewed.
+
+## Finished (2026-12-05)
+
+All seven batches ran, each with its independent Opus review and a follow-up that brought in what the review found; every pull request is merged. The record of each is its section in `CFT-Wants.md`. Mark's rulings on how they ran and on what came after are in the Church Family Tree Decision-Log, 2026-12-04 and 2026-12-05. The work that follows is in `Build/Ministry/Features/Church-Family-Tree/Build-Plan.md` (chunks E79-1 to E79-6) and `BROWSER-FETCH-LIST.md` beside this file.
+
