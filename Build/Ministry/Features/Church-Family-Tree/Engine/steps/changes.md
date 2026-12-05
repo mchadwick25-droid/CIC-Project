@@ -4,7 +4,7 @@
 
 ## Mark's own changes
 
-In proving, Mark may change any brief, and may rule on any finding by named change order. A Haiku hand applies his words exactly. A fresh source checker then tests each changed sentence against its source (`steps/source-check.md`, On a mend). His ruling goes in the Decision-Log, quoted.
+In proving, Mark may change any brief, and may rule on any finding by named change order. A Haiku hand applies his words exactly. A fresh source checker then tests each changed sentence against its source (`steps/source-check.md`, On a recheck). His ruling goes in the Decision-Log, quoted.
 
 ## Approved is settled
 

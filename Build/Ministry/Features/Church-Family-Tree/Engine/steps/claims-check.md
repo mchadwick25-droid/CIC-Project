@@ -1,6 +1,6 @@
 # Step: the claims check
 
-**Run by** a fresh Opus hand that has seen no draft or report, beside the source check. **Reads** this page, `Bar.md`, `standard/rigor.md`, the brief, and three tables of the research file: Sources held, Dates and Do not say. **Makes** `Claims-Check.md`.
+**Run by** a fresh Opus hand that has seen no draft or report, beside the source check. **Reads** this page, `Bar.md`, `standard/rigor.md`, the brief, `Center.txt`, and three tables of the research file: Sources held, Dates and Do not say. **Makes** `work/<slug>/Claims-Check.md`.
 
 The source check asks whether each sentence says what its lines say. This check asks a different question: in whose voice is it told? Open no source file. Work from the brief as a listener hears it. Take who each witness is from Sources held, never from memory. Where you doubt that table, say so in your reply, not as a finding.
 
@@ -23,4 +23,4 @@ findings: <n>
 bars: <each bar number cited, with commas>
 ```
 
-A sentence that names its witness aloud is not a finding. Neither is the plan's center, told once in the brief's own voice.
+A sentence that names its witness aloud is not a finding. Neither is the center in `Center.txt`, told once in the brief's own voice.

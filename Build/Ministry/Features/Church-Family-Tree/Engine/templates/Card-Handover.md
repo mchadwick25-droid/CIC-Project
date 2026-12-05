@@ -24,7 +24,7 @@ One plain sentence or two for each, as a list.
 
 ## Dates the brief told roughly, with how each is reached
 
-| The brief says | How it is reached | Rows |
-|---|---|---|
+| The brief says | Their own reckoning | How it is reached | Rows |
+|---|---|---|---|
 
 ## Census leads the sources do not hold

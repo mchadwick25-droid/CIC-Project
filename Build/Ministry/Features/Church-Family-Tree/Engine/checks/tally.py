@@ -1,7 +1,7 @@
 """Count the reports on one brief and keep its record (steps/coordinator.md).
 
     python checks/tally.py <brief folder> start <kind>
-    python checks/tally.py <brief folder> plan | brief | recheck | close
+    python checks/tally.py <brief folder> plan | brief | recheck | outside
     python checks/tally.py <brief folder> settled
     python checks/tally.py <brief folder> usage <hand> <tokens> [--continued]
     python checks/tally.py <brief folder> ruling <plan|recheck>
@@ -12,9 +12,11 @@
 
 `plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
-of the mend and prints PASS, CLOSE or MARK. `close` records the one close check, after a
-recheck that printed CLOSE, and prints PASS or MARK. `settled` records that Mark chose
-on each line still open at the last MARK (steps/recheck.md). Each prints the tokens spent beside the brief's
+of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
+check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
+prints PASS or MARK (steps/outside-review.md). `brief` and `recheck` keep the brief and its
+`Evidence.md`, as checked, in `checked/`. `settled` records that Mark chose on each line
+still open at the last MARK. Each prints the tokens spent beside the brief's
 ceiling, and none runs once the ceiling is reached. `ruling` records one more plan
 test or recheck Mark has ordered. `usage --continued` counts, for a hand that runs on,
 only the rise since its last report.
@@ -26,6 +28,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -35,7 +38,7 @@ import check_record  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 PLAN_SEATS = ("seeker", "skeptic")
-LIMIT = {"plan": 2, "brief": 1, "recheck": 1, "close": 1}
+LIMIT = {"plan": 2, "brief": 1, "recheck": 1, "outside": 1}
 CEILING = {"tradition": 2_500_000}
 CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
@@ -157,7 +160,7 @@ def latest_hearing(folder: Path) -> dict[str, Path]:
 
 
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
-    """Return (PASS, PLAN, MEND, CLOSE or MARK, the lines behind it) for a plan test, the full check, the recheck or the close."""
+    """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
         lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder)
         return ("PLAN" if lines else "PASS"), lines
@@ -172,16 +175,22 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         if not lines:
             return "PASS", alarms
         return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
-    lines, _ = report_faults(folder, ("Close-Check.md",) if stage == "close" else ("Recheck.md",))
+    if stage == "outside":
+        if not (folder / "Outside-Review.md").exists():
+            raise SystemExit("Outside-Review.md is not written: Mark pastes the review there (steps/outside-review.md)")
+        answered = check_record.table_after((folder / "Evidence.md").read_text(encoding="utf-8"), "The outside review")[1:]
+        lines = report_faults(folder, ("Outside-Check.md",))[0] if answered else []
+    else:
+        lines, _ = report_faults(folder, ("Recheck.md",))
     broken, alarms = script_faults(folder)
     alarms = beside_seats(alarms, latest_hearing(folder))
     lines += broken
-    if stage == "close":
+    if stage == "outside":
         return ("MARK" if lines else "PASS"), lines + alarms
     seats = seat_faults(needed(folder, "recheck", objectors(folder)))[0]
     if seats:
         return "MARK", seats + lines + alarms
-    return ("CLOSE" if lines else "PASS"), lines + alarms
+    return ("OPEN" if lines else "PASS"), lines + alarms
 
 
 def words_in(text: str) -> int:
@@ -216,11 +225,31 @@ def spent(record: dict) -> tuple[int, int]:
     return sum(record["usage"].values()), CEILING.get(record["kind"], CEILING_OTHER)
 
 
+def after_recheck(record: dict) -> bool:
+    """The outside review follows a recheck that printed PASS or OPEN, or whose MARK Mark settled."""
+    last = record["rounds"][-1:]
+    if not last or last[0]["stage"] != "recheck":
+        return False
+    return last[0]["result"] != "MARK" or record.get("settled", [])[-1:] == ["recheck"]
+
+
+def keep_checked(folder: Path) -> None:
+    """Keep the brief and its record as checked, for the next check to set beside the mend (checks/check_record.py)."""
+    kept = folder / "checked"
+    shutil.rmtree(kept, ignore_errors=True)
+    kept.mkdir()
+    whole, parts = check_brief.parts_of(folder)
+    names = [whole.name] + [f"{folder.name}.part{n}.txt" for n in range(1, len(parts) + 1) if len(parts) > 1]
+    for name in [*names, "Evidence.md"]:
+        if (folder / name).exists():
+            shutil.copy2(folder / name, kept / name)
+
+
 def round_of(folder: Path, stage: str) -> int:
-    """A plan is tested, and tested once more if written again; a brief has one full check, one recheck and one close."""
+    """A plan is tested, and tested once more if written again; a brief has one full check, one recheck and one outside review."""
     record = read_record(folder)
-    if stage == "close" and record["rounds"][-1:] != [{"stage": "recheck", "result": "CLOSE"}]:
-        print("the close runs only after a recheck that prints CLOSE (steps/recheck.md)")
+    if stage == "outside" and not after_recheck(record):
+        print("the outside review runs only after a recheck that printed PASS or OPEN, or whose MARK Mark settled (steps/outside-review.md)")
         return 1
     used, ceiling = spent(record)
     print(f"spent {used:,} of {ceiling:,} tokens")
@@ -238,6 +267,8 @@ def round_of(folder: Path, stage: str) -> int:
     record["rounds"].append({"stage": stage, "result": word})
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
+    if stage in ("brief", "recheck"):
+        keep_checked(folder)
     write_record(folder, record)
     print(f"{word}: {stage} {done + 1} of {limit}")
     print("\n".join(lines))
@@ -283,7 +314,7 @@ def lessons(work: Path) -> int:
     cited: dict[int, set[str]] = {}
     for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
         found: set[int] = set()
-        for name in (*SOURCE_REPORTS, "Recheck.md"):
+        for name in (*SOURCE_REPORTS, "Recheck.md", "Outside-Check.md"):
             if (folder / name).exists():
                 found |= source_faults(folder / name)[1]
         for stage in ("plan", "brief"):

@@ -15,7 +15,7 @@ The sentences are about the people, not about the writers who recorded them. A b
 - Give their own reasons for what they believed and did, in their own words. Add no reason the old sources do not give.
 - An outsider's account is weighed as an outsider's. It does not set the proportions.
 - Where the surviving record is lopsided, say so once.
-- Each of their own sources is weighed whole, not only where it names the subject. Each part that bears on the subject has its rows. The rows that carry what the source is chiefly about are its core rows.
+- Each of their own sources is weighed whole, not only where it names the subject. Each part that bears on the subject has its rows. The rows that carry what the source is chiefly about are its core rows. No source of their own is left without them.
 
 ## The record whole
 

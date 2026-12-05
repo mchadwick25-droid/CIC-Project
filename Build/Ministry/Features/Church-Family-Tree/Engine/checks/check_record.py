@@ -1,20 +1,29 @@
 """Check a brief's record against itself and the Library, with no judgment (steps/coordinator.md).
 
     python checks/check_record.py <brief folder>
+    python checks/check_record.py --research <brief folder>
 
 It prints one line for each thing out of step:
 
 - `evidence` a sentence of the brief has no row in `Evidence.md`, or a row has no sentence;
 - `site`     the brief speaks of the site (`Length.md`, Pointing);
 - `source`   a source the brief's rows stand on is missing from the handover, or one listed there is unused;
-- `core`     a core row (`Focus.md`, Their own weight) is neither told nor listed under Told elsewhere.
+- `core`     a core row (`Focus.md`, Their own weight) is neither told nor listed under Told elsewhere,
+             or one of their own sources in Sources held has no core rows;
+- `quote`    a quote's Rendered from does not fit its original: the printed English where the original
+             is given, or a language where none is (`standard/rigor.md`, Quotes);
+- `date`     a year the Dates table works out as "about" is told without it (`standard/rigor.md`, Dates).
 
 A core row the brief sends to its home under Told elsewhere is printed as `look`, for the source
-checker to weigh (steps/source-check.md).
+checker to weigh (steps/source-check.md). So is each row told in the checked brief (`checked/`,
+kept by `tally.py`) that is no longer told, for the recheck to weigh: out by weight, or cut for length.
 
-It also sets each research row's own words beside its source file at the lines it cites. Words
-it does not find there are printed as `look`, for the source checker to open first: a scan's
-Greek or Latin often will not match letter for letter. Exit 1 when any line but `look` is printed.
+It also sets each research row's own words, and each offered quote's original, beside its source
+file at the lines it cites. Words it does not find there are printed as `look`, for the checker to
+open first: a scan's Greek or Latin often will not match letter for letter.
+
+`--research` runs only the tests on the research file, before any brief is written: the words
+beside the Library, and the core rows of their own sources. Exit 1 when any line but `look` is printed.
 """
 from __future__ import annotations
 
@@ -37,6 +46,13 @@ RANGE = re.compile(r"(\d{2,})\s*[-–]\s*(\d{2,})|(?<![\w.])(\d{3,})(?![\w.])")
 SOURCE_ID = re.compile(r"\bS\d+[a-z]?\b")
 PATH = re.compile(r"`([^`]+)`")
 ROW_ID = re.compile(r"\bR\d+\b")
+OWN = re.compile(r"^(?:their |his |her |its )?own\b", re.I)
+ABOUT = re.compile(r"\babout (\d{2,4})\b", re.I)
+
+
+def column(header: list[str], word: str) -> int | None:
+    """The first column whose name holds `word`."""
+    return next((i for i, name in enumerate(header) if word in name.lower()), None)
 
 
 def table_after(text: str, heading: str | None) -> list[list[str]]:
@@ -101,6 +117,24 @@ def fragments(cell: str) -> list[str]:
     return [p for p in (letters(part) for part in parts) if len(p) >= 12]
 
 
+def spans_of(where: str) -> list[tuple[int, int]]:
+    return [(int(a), int(b)) if a else (int(c), int(c)) for a, b, c in RANGE.findall(re.sub(r'"[^"]*"', " ", where))]
+
+
+def unfound(label: str, words: str, candidates: list[Path], where: str, cache: dict[Path, list[str]]) -> list[str]:
+    """A `look` line where the quoted words are not at the cited lines of any candidate file."""
+    spans = spans_of(where)
+    if not candidates or not spans:
+        return [f"look  {label}: no file or no lines to test in \"{where[:60]}\""]
+    held = [window(p, a, b, cache) for p in dict.fromkeys(candidates) for a, b in spans]
+    missing = [f for f in fragments(words) if not any(f in text for text in held)]
+    return [f"look  {label}: not found at its lines, for the checker: \"{missing[0][:50]}\" ({where[:50]})"] if missing else []
+
+
+def not_held(cell: str) -> bool:
+    return not cell.strip() or cell.strip(' "').lower().startswith("not held")
+
+
 def quote_lines(folder: Path) -> list[str]:
     research = (folder / "Research.md").read_text(encoding="utf-8")
     files = source_files(research)
@@ -113,14 +147,63 @@ def quote_lines(folder: Path) -> list[str]:
         where = row[4]
         candidates = [p for sid in SOURCE_ID.findall(where) for p in files.get(sid, [])]
         candidates += [p for name in PATH.findall(where) for p in resolve(name)] + named_files(where, every)
-        spans = [(int(a), int(b)) if a else (int(c), int(c)) for a, b, c in RANGE.findall(where)]
-        if not candidates or not spans:
-            out.append(f"look  {row[0]}: no file or no lines to test in \"{where[:60]}\"")
-            continue
-        held = [window(p, a, b, cache) for p in dict.fromkeys(candidates) for a, b in spans]
-        missing = [f for f in fragments(row[1]) if not any(f in text for text in held)]
-        if missing:
-            out.append(f"look  {row[0]}: not found at its lines, for the source checker: \"{missing[0][:50]}\" ({where[:50]})")
+        out += unfound(row[0], row[1], candidates, where, cache)
+    offered = table_after(research, "Quotes offered")
+    at = column(offered[0], "original") if offered else None
+    for n, row in enumerate(offered[1:], 1):
+        cell = row[at] if at is not None and at < len(row) else ""
+        if not not_held(cell):
+            out += unfound(f"quote {n}'s original", cell, [p for name in PATH.findall(cell) for p in resolve(name)], cell, cache)
+    return out
+
+
+def own_source_lines(research: str) -> list[str]:
+    """Each of their own sources in Sources held with no core rows (Focus.md, Their own weight)."""
+    held = table_after(research, "Sources held")
+    whose = column(held[0], "whose") if held else None
+    if whose is None:
+        return []
+    own = [row[0] for row in held[1:] if whose < len(row) and OWN.match(row[whose]) and SOURCE_ID.fullmatch(row[0])]
+    cored = {sid for row in table_after(research, "Core of their own sources")[1:] if row and ROW_ID.search(row[-1]) for sid in SOURCE_ID.findall(row[0])}
+    return [f"core  source {sid} is their own and has no core rows (Focus.md, Their own weight)" for sid in own if sid not in cored]
+
+
+def rendered_lines(folder: Path) -> list[str]:
+    """Each quote whose Rendered from does not fit its original (standard/rigor.md, Quotes)."""
+    quotes = table_after((folder / "Evidence.md").read_text(encoding="utf-8"), "Quotes")
+    if len(quotes) < 2:
+        return []
+    said_at, original_at = column(quotes[0], "rendered from"), column(quotes[0], "original")
+    if said_at is None or original_at is None:
+        return ["quote the Quotes table has no Rendered from or original column (templates/Evidence.md)"]
+    out: list[str] = []
+    for row in quotes[1:]:
+        said = row[said_at].lower() if said_at < len(row) else ""
+        held = not not_held(row[original_at] if original_at < len(row) else "")
+        if not said:
+            out.append(f"quote {row[0][:50]}: Rendered from is empty")
+        elif "printed" in said and held:
+            out.append(f"quote {row[0][:50]}: rendered from the printed English, though its original is given (standard/rigor.md, Quotes)")
+        elif "printed" not in said and not held:
+            out.append(f"quote {row[0][:50]}: rendered from {said}, but no original is given")
+    return out
+
+
+def date_lines(folder: Path) -> list[str]:
+    """Each year the Dates table works out as "about" that the brief tells without it (standard/rigor.md, Dates)."""
+    dates = table_after((folder / "Research.md").read_text(encoding="utf-8"), "Dates")
+    kind, wording = (column(dates[0], "worked out"), column(dates[0], "wording")) if dates else (None, None)
+    if kind is None or wording is None:
+        return []
+    years = {y for row in dates[1:] if max(kind, wording) < len(row) and row[kind].lower().startswith("worked") for y in ABOUT.findall(row[wording])}
+    text = " ".join(t for _, t in check_brief.parts_of(folder)[1])
+    out: list[str] = []
+    for year in sorted(years):
+        for found in re.finditer(rf"(?<![\w.,]){year}(?!\w|[.,]\d)", text):
+            before = re.findall(r"[A-Za-z]+", text[max(found.start() - 12, 0): found.start()])
+            if not before or before[-1].lower() != "about":
+                out.append(f'date  {year} is told without "about": the old sources only let it be worked out (standard/rigor.md, Dates)')
+                break
     return out
 
 
@@ -171,11 +254,27 @@ def source_lines(folder: Path) -> list[str]:
     ]
 
 
+def told_rows(evidence: Path) -> set[str]:
+    return {rid for row in table_after(evidence.read_text(encoding="utf-8"), None)[1:] if len(row) > 4 for rid in ROW_ID.findall(row[4])}
+
+
+def left_lines(folder: Path) -> list[str]:
+    """Each row told in the checked brief and not told now: the recheck weighs it (Length.md, bar 27, 28)."""
+    then = folder / "checked" / "Evidence.md"
+    if not then.exists():
+        return []
+    gone = told_rows(then) - told_rows(folder / "Evidence.md")
+    return [
+        f"look  row {rid} was told in the checked brief and is not told now: out by weight, or cut for length (bar 27, 28)"
+        for rid in sorted(gone, key=lambda r: int(r[1:]))
+    ]
+
+
 def core_lines(folder: Path) -> list[str]:
     """Each core row of their own sources that no sentence of the brief stands on."""
     research = (folder / "Research.md").read_text(encoding="utf-8")
     core = {rid for row in table_after(research, "Core of their own sources")[1:] if row for rid in ROW_ID.findall(row[-1])}
-    told = {rid for row in table_after((folder / "Evidence.md").read_text(encoding="utf-8"), None)[1:] if len(row) > 4 for rid in ROW_ID.findall(row[4])}
+    told = told_rows(folder / "Evidence.md")
     handover = (folder / "Card-Handover.md").read_text(encoding="utf-8")
     sent = {rid for row in table_after(handover, "Told elsewhere")[1:] if len(row) > 1 for rid in ROW_ID.findall(row[1])}
     return [
@@ -185,19 +284,25 @@ def core_lines(folder: Path) -> list[str]:
     ]
 
 
-def run(folder: Path) -> list[str]:
-    for name in ("Research.md", "Evidence.md"):
-        if not (folder / name).exists():
-            return [f"evidence {name} is not written"]
-    lines = quote_lines(folder) + evidence_lines(folder) + site_lines(folder)
+def run(folder: Path, research_only: bool = False) -> list[str]:
+    if not (folder / "Research.md").exists():
+        return ["evidence Research.md is not written"]
+    lines = quote_lines(folder) + own_source_lines((folder / "Research.md").read_text(encoding="utf-8"))
+    if research_only:
+        return lines
+    if not (folder / "Evidence.md").exists():
+        return lines + ["evidence Evidence.md is not written"]
+    lines += evidence_lines(folder) + site_lines(folder) + rendered_lines(folder) + date_lines(folder) + left_lines(folder)
     return lines + (source_lines(folder) + core_lines(folder) if (folder / "Card-Handover.md").exists() else [])
 
 
 def main(argv: list[str]) -> int:
+    research_only = argv[1:2] == ["--research"]
+    argv = [argv[0], *argv[1 + research_only:]]
     if len(argv) != 2:
         print(__doc__)
         return 2
-    lines = run(Path(argv[1]))
+    lines = run(Path(argv[1]), research_only)
     print("\n".join(lines) if lines else "the record is in step")
     return 1 if any(not line.startswith("look") for line in lines) else 0
 
