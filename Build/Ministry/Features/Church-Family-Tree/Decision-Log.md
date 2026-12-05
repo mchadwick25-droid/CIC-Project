@@ -7227,3 +7227,16 @@ Batch 16, the Scattered Households in parts, stopped at the brief review: `Brief
 **Held back.** Louise de Marillac's Lettres of 1890 (Library batch 4) and the choice to trim `cic/texts` (3.7 GB of a 4 GB planning trigger) stay Mark's to decide.
 
 **Where it stands.** `Build/Ministry/Features/Source-Library/HANDOVER-eras7-9-sweep.md` and `COORDINATOR-eras7-9-sweep.md`; each batch's record is in `Build/Ministry/Features/Source-Library/CFT-Wants.md`.
+
+## 2026-12-05 — The Library keeps growing past the 4 GB trigger; nothing is trimmed (Mark)
+
+**Decided (Mark, 2026-12-05).** Told that `cic/texts` had passed the planning trigger of `Build/worlds/_cross-world/PLAN-texts-store-scaling.md` (about 4.2 GB in decimal units, 3.9 GiB), Mark said the Library has no waste ("we have built our 100s of traditions over 2000 years") and, after seeing how production loads the texts: "lets just keep building, we are yet to build conversations engines for many of these and we will need the full range of sources to build the conversation model for church in conversation".
+
+**What this settles.**
+1. No text is trimmed or removed to save space. The trim candidates the batch reviews listed stay in the Library.
+2. No change to how the texts are stored: no separate store, no change to the image build. The trigger in the plan is read as a planning prompt that has been seen and answered, not a limit.
+3. The sweep's batches and their review follow-ups continue to add what they find.
+
+**What was checked.** The two Cloudflare sites do not serve the texts; the production engine's API does not read `cic/texts` while it answers (`engine/api` has no reference to it); the Dockerfile copies the whole folder into the image so that its restore step can check cited editions, addresses and quotations against the real files. The cost of size falls on image builds, CI checkouts and fresh working sessions, not on answering a participant. `live` was not read.
+
+**Left open.** A narrower copy for the image (only the files that records and quotations cite) is possible and would leave every text in place; it is not started, and a change to the Dockerfile reaches production only through Mark's own promotion. The repository's size on GitHub, against the plan's 5 GB warning point, has not been read from GitHub.
