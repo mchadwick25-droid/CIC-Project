@@ -46,7 +46,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S3 Ignatius of Antioch, letters | On his way under guard to Rome, early second century | A bishop | Greetings to households; his wish to die; one bishop | `anf01_apostolic-fathers-justin-irenaeus.xml` 7036-8869 |
 | S4 Polycarp, Letter to the Philippians | Smyrna, to Philippi | A bishop | Valens; prayer for kings and persecutors | `anf01_apostolic-fathers-justin-irenaeus.xml` 3345-3598 |
 | S5 The Martyrdom of Polycarp | Smyrna, within a year of his death | His church | The crowd; Quintus; his answer; his bones | `anf01_apostolic-fathers-justin-irenaeus.xml` 3749-4225 |
-| S6 Epistle to Diognetus | Not known | An unnamed believer | Foreigners; babies; persecuted; the soul in the body | `anf01_apostolic-fathers-justin-irenaeus.xml` 2735-2777 |
+| S6 Epistle to Diognetus | Not known | An unnamed believer | Foreigners; persecuted; the soul in the body | `anf01_apostolic-fathers-justin-irenaeus.xml` 2735-2777 |
 | S7 Justin, First Apology | Rome, about 150 | A Roman Christian teacher | Changed lives; the Sunday fund; babies; baptism; the meal; why Sunday | `anf01_apostolic-fathers-justin-irenaeus.xml` 13961-16530 |
 | S8 The Martyrdom of Justin and his companions | Rome, his trial | The community's record | Where they met | `anf01_apostolic-fathers-justin-irenaeus.xml` 29302-29312 |
 | S9 Hermas, The Shepherd | Rome | A Roman Christian | Sold to Rhoda; deacons who robbed widows | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 648-4912 |
@@ -69,6 +69,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - Pliny's English is an editor's translation; "ministers" renders the Latin ministrae, which the editor gives as "deaconesses".
 - What the "sudden disasters" behind Rome's letter were is not said.
 - The record does not say how the Easter quarrel ended.
+- Each side of the Easter quarrel claimed its custom as the older one; the brief gives Asia's claim as Asia's.
+- The Corinth dispute is known only from Rome's letter; the Corinthians' own account does not survive.
+- The Diognetus writer's sayings (the soul in the body) are not tied to Athens or to any named writer.
 - Lucian, a satirist, pictured Christians as easy to cheat; his details are an outsider's mockery.
 
 ## Dates the brief told roughly, with how each is reached
