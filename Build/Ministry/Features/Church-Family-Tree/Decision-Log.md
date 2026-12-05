@@ -7439,3 +7439,5 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 - Each new brief then gets the same tests the live one got: source check, second reading, six Opus listeners, the script. Mark hears each pair without being told which is which.
 
 **Not in this run.** The tree-overlap check, the card, the card check and release.
+
+**Added the same day.** Mark: "make sure they are written and reviewed independently, all tests before we compare". So: the author of one subject does not see the other; each checker and listener is a fresh hand that sees one text and no other report; no hand that tests a new brief sees the live one; and the new and live briefs are set side by side only after every test on the new brief is finished and its results are fixed in the work folder.
