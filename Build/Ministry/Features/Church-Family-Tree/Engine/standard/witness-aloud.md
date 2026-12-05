@@ -1,0 +1,11 @@
+# Rigor: naming a witness aloud
+
+Tell what the old sources agree on in the narrator's own voice. Name a witness only where the listener would otherwise be misled:
+
+- where the old sources differ: say so, and credit each;
+- for a wonder: it stays in its witness's voice;
+- for a judgment of praise or blame: the facts the same witness reports are told plainly;
+- for an opponent's charge that no other old source in the brief makes;
+- where the source wrote long after.
+
+When the whole brief rests on one witness, say so once, early, inside a sentence about that witness, never as a stock how-we-know sentence. Where the doubt is itself the story, make it a scene. People who speak and act in the brief are part of it, not citations. Give an opponent's charge in its own content, never dropped because only an opponent says it. Never carry one side's view forward. Say plainly what is uncertain, without hedging.

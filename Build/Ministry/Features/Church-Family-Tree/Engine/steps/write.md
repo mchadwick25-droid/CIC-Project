@@ -1,0 +1,26 @@
+# Step: write
+
+**Run by** the author who made the plan. **Reads** what the plan step read, the plan, the plan test's reports, `Bar.md` and `templates/Evidence.md`. **Makes** the brief, `Evidence.md` and `Card-Handover.md`.
+
+## Write
+
+1. Write from the plan and the research file only. Every sentence stands on a row.
+2. Follow the plan's center, weights and parts. If the writing shows the plan is wrong, stop and say so. Do not write around it.
+3. Read the models of your kind for how a brief sounds, never for words to reuse.
+4. A brief of one part is `<slug>.brief.txt`. A brief in parts is `<slug>.part1.txt`, `<slug>.part2.txt` and so on, with `<slug>.titles.txt` holding one title to a line. Separate paragraphs with a blank line.
+5. Fill `Evidence.md` as you write.
+6. Run `python checks/check_brief.py work/<slug>`. Fix a broken hard limit. Weigh each long sentence it lists (`standard/telling.md`, Sentences).
+7. Re-read your work for the three faults (`standard/rigor.md`), then against each line of `Bar.md`.
+8. Fill `Card-Handover.md`.
+
+## Mend
+
+You mend once, after the check.
+
+1. Take every finding. Each cites a bar number.
+2. Change the fewest words that settle it, keeping the sentence's source and its craft (`Foundation.md`).
+3. You may not set a finding aside. Where you think one is wrong, leave the sentence, and list the finding under Disputed in `Evidence.md` with your reason. The fresh hand that rechecks rules on it.
+4. List every sentence you changed or added under Changed in the mend, with its rows.
+5. Run the script again.
+
+A fault of form, bar 14 or bar 26, is not mended. The brief goes back to the plan step.

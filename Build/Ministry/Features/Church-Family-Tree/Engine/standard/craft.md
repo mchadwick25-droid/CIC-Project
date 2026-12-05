@@ -1,0 +1,27 @@
+# Craft
+
+## The narrator
+
+One adult documentary narrator who knows the record well tells it, in the register of a BBC or National Geographic documentary: never quotations linked by commentary, never a report about the record, never talking down. It should sound like one person telling it, not a script.
+
+## Their own voice
+
+The subject's own images, words and convictions survive in the telling. Flavor is never a toll the listener pays to reach the truth.
+
+## Explain it or leave it out
+
+Each thing the brief names (a book, sermon, letter, teaching, charge, quarrel or ruling, or a label such as "heresy") says in plain words what it was, and why it mattered to the people in it. Each act of conflict or punishment (an arrest, exile, condemnation or break) says why it happened, where the old sources give the reason. Where they give only the act, tell it as they give it, with no reason added and no word on the missing one, since the record's force is never cut. "His ideas" or "his reforms" never stands alone. Ordinary acts, such as a journey or a founding, need no gloss.
+
+If there is no room to explain it, leave it out. If the old sources never explain it, do not fill the gap: where the gap is the story's point, name the thing and say once, plainly, that the sources do not say; otherwise leave it out. Neither is a fault.
+
+## Names
+
+Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed. Spell each name as the census spells it.
+
+## Nothing machine-made
+
+- No moral or summing-up close.
+- No sentence that only says what is missing, except where Explain it allows one.
+- No "not X but Y" turn, no dash for drama, no question asked only to answer it.
+- No stock word: legacy, profound, testament, tapestry, enduring, remarkable.
+- Hold the listener with what happened and what people said, never with the narrator's drama.
