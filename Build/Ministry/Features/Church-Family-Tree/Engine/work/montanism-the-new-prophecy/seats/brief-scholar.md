@@ -4,6 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
+match: yes
 
 1. **Retell it.**
 
@@ -20,6 +21,8 @@ witness: kept
 5. **Did the narrator stay a witness?** Kept. The charges (greed, gold and fine clothes, "worse stories", the demon in Priscilla) are given to opponents. The visions and prophecies are given as what the followers believed. The persecution is told as acts. The narrator never says whether the Spirit spoke. A follower of the new prophecy would recognize themselves here, especially in parts two and three.
 
 A note outside my stumble rows, for the evidence record: in part three, the scene of "one of them" at Rome pressing a Christian woman with John's Gospel reads like Jerome's letter to Marcella. Yet the next sentence credits the reading of "into all truth" and "in part" to Augustine. The research file should confirm which source holds which claim. Also, in part one, "Jerusalem from above would come down at Pepuza" is assigned to "his followers" in Montanus' own time. The explicit form of that claim comes from the later Quintillian prophetess (part two), so check that the attribution holds for the early period.
+
+6. **Does the retelling match Center.txt?** Yes. The center says the Paraclete speaks again through new prophets, and those who hear him live more strictly: more fasting, one marriage, standing firm under persecution. My retelling has both halves: the prophecy as the Paraclete speaking now, and the stricter life with all three marks. Part three carries the three marks almost exactly as the center words them. Part one has them too, in the fasts, the expulsion for remarriage and the martyrs held up as proof. Part one adds the long arc of condemnation and destruction, which the center does not name. That is the consequence of the center, not a different center.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

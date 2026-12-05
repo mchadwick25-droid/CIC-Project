@@ -260,6 +260,11 @@ not checked in this run
 | "Ignatius told Polycarp that slaves should not be freed" | Keep the act and its reason together: slaves should not long to be freed at the church's expense, "that they be not found slaves to their own desires", and should serve "that they may obtain from God a better liberty" | R26 |
 | "Polycarp and Ignatius were fellow disciples of John" (as the narrator's fact) | A later account of Ignatius's martyrdom says so. Keep it in that account's voice, on the card | R89 |
 | "Ignatius handed the church of Antioch to Polycarp" | Only letters written later in Ignatius's name say he entrusted Antioch's people to Polycarp. In his own letter Ignatius asks Polycarp to choose someone to go to Syria | R27, R87, R90 |
+| "Ignatius wrote to him about the care of his church's widows and slaves" | "how his church should treat its widows and its slaves". The widows are to be protected; the slaves are not to be despised, nor to grow proud, nor to seek freedom at the church's expense | R26 |
+| "Because of Valens, he urged them to keep from greed", followed in the same run by "the love of money is the root of all evils" or the elders' duties | Chapter XI gives its own reason with the counsel: one who cannot govern himself cannot charge others, and greed defiles like idolatry (`anf01…xml` 3540–3545). The saying on the love of money (chapter IV) and the elders' duties (chapter VI) are general counsel and do not name Valens; keep them apart from him | R4, R8, R15 |
+| "Polycarp kept Easter as he had with John and other apostles" in the narrator's voice | "as, Irenaeus wrote, John and the other apostles he had known had always kept it" | R72 |
+| "Anicetus let him lead the Eucharist" with no reason | "as a mark of respect", as Irenaeus gives it | R73 |
+| "The centurion burned the body" with no reason | His church wrote that the centurion did so on seeing the quarrel over the body. Who stirred it is the letter's charge, kept for the card | R53, R54 |
 
 ## Not for the brief
 

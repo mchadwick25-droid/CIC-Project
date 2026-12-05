@@ -57,7 +57,13 @@
     "plan-seats-6": 134507,
     "plan-recheck": 170000,
     "plan-recheck-second": 110000,
-    "author": 212203
+    "author": 212203,
+    "seat-pastor": 28000,
+    "seat-teacher": 28000,
+    "seat-seeker": 28000,
+    "seat-scholar": 28000,
+    "seat-reassessing": 28000,
+    "seat-skeptic": 28000
   },
   "ordered": {
     "plan": 2
