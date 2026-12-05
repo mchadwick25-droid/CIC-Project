@@ -7706,3 +7706,27 @@ Tests for `--continued`, `--waiting` and the alarm line are in `Engine/checks/te
 **Cost per brief (estimates).** The close: nothing when the recheck passes; about 120,000 to 150,000 when it runs. The core table and its check: about 35,000 to 80,000.
 
 **Not done.** The judged set (README step 3) was not run for this change or the seventeen before it. Mark: "i am not concerned about what has been judged in the past, i want to know if the engine will give a significant improvement". The next brief tests the changes.
+
+## Brief engine change order: the lock set: quotes from the original, plain dates, the outside review, four gaps (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** After two lean-order briefs that both beat the live ones in his blind reading, Mark asked whether the engine and process are ready to lock for production, "with one external chat gpt or perplexity review before final release and audio". The thread's evaluation proposed a short path: two rulings, one engine change, the card and release run on the two briefs, the two named as the first tradition models, then the lock. Mark: "short path to lock". The two rulings:
+- Quotes. Asked which rule, Mark chose 1: rendered from the original wherever the Library holds it, otherwise from the printed English, with the notes page saying which.
+- Dates. Asked which rule, Mark chose 1: the brief says "about 202", and the reckoning goes on the notes page.
+On the drafted change set, with five choices, Mark: "yes, approve all five as recommended".
+
+**What changed.**
+- Quotes. `Engine/standard/rigor.md` (Quotes) is the rule's one home. `Engine/standard/accessibility.md` points to it. `Engine/steps/research.md` step 7, `Engine/steps/source-check.md` step 1, and the quote columns in `Engine/templates/Research.md` and `Engine/templates/Evidence.md` follow it. `Engine/checks/check_record.py` adds a `quote` line (blocks) for a Rendered from that does not match what is held, and sets each offered original beside the Library. `Engine/checks/build_notes.py` hides the original's file and lines from the visitor.
+- Dates. `Engine/standard/rigor.md` (Dates): a worked-out year is told as "about" that year, and its reckoning is not spoken beside it. The reckoning goes in the Dates tables (`Engine/templates/Research.md`, `Engine/templates/Card-Handover.md`) and on the notes page. `Engine/checks/check_record.py` adds a `date` line that blocks a worked-out year without its "about" (choice 1, A).
+- The outside review. There is a new page, `Engine/steps/outside-review.md`. Mark runs one outside review in ChatGPT or Perplexity, from one file built by `Engine/checks/build_notes.py --paste` with a fixed request (choice 3, A). The same author mends from the research and the Library only, under the test now on `Engine/Bar.md` line 55: a finding is only what misleads or loses a listener, or what the record holds and the brief lacks (a named change order). One fresh check follows, and what stands reaches Mark as a choice for each line. It takes the place of the close, so a brief always has three reviews and two revisions (choice 2, A). In `Engine/steps/recheck.md` the recheck prints PASS, OPEN or MARK, and its close section is removed. `Engine/steps/write.md` loses its Close section. `Engine/steps/coordinator.md` sets the new order, `Engine/steps/batch.md` lists the new files, and `Engine/checks/tally.py` changes the `close` stage to `outside`. `Engine/checks/build_page.py` shows the review and its check on Mark's page. The token ceilings are unchanged (choice 4, A).
+- Own sources. `Engine/Focus.md`: no source of their own is left without core rows. `Engine/checks/check_record.py` blocks one that is.
+- Research mode. `Engine/checks/check_record.py --research` runs the quote, original and core checks with no `Evidence.md`. `Engine/steps/research.md` and `Engine/steps/research-check.md` require it to be clean before handing over.
+- Cuts at a mend. `Engine/checks/tally.py` keeps the brief as checked in `checked/`. `Engine/checks/check_record.py` lists each row that left at a mend as a `look` line. `Engine/steps/source-check.md` (On a recheck) weighs each: out by weight, or cut for length.
+- A lost listener. `Engine/steps/recheck.md`: outside the mend, a bar 20 fault (lost) counts as a finding, as a bar 22 fault does (choice 5, A).
+- The claims check. `Engine/steps/claims-check.md` reads `Center.txt` and names its report's path.
+- Hygiene. A line in `Engine/steps/batch.md` that repeated README step 6 is removed, and a stale section name in `Engine/steps/changes.md` is corrected.
+
+**Cost per brief (estimates).** The outside review adds about 150,000 to 250,000 when the recheck passes. When the recheck leaves findings open, it costs about the same as the close did. Quotes from the original add about 10,000 to 30,000 in research.
+
+**Not done.** The judged set (README step 3) was not run. Mark: "i am not concerned about what has been judged in the past". Whether to waive it for good is a separate ruling.

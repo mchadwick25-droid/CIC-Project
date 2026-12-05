@@ -25,7 +25,8 @@ FILES = [
     ("The claims check", "Claims-Check.md"),
     ("The evidence record", "Evidence.md"),
     ("The recheck of the mend", "Recheck.md"),
-    ("The close", "Close-Check.md"),
+    ("The outside review", "Outside-Review.md"),
+    ("The check of the outside mend", "Outside-Check.md"),
     ("The card check", "Final_Check.md"),
 ]
 STYLE = (

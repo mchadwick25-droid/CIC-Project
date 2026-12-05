@@ -9,11 +9,12 @@
 2. **Plan** (`steps/plan.md`).
 3. **Plan test:** the seeker and the skeptic hear the short telling (`steps/seats.md`). Then `python checks/tally.py work/<slug> plan`, which also counts the fit.
 4. **Write** (`steps/write.md`), by the author who planned it.
-5. **Check,** side by side: the source check (`steps/source-check.md`), the claims check (`steps/claims-check.md`), the six seats, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the scripts. First give the source checker the `look` lines of `python checks/check_record.py work/<slug>`.
+5. **Check,** side by side: the source check (`steps/source-check.md`), the claims check (`steps/claims-check.md`), the six seats, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the scripts. Give each checking hand, here and later, the `look` lines of `python checks/check_record.py work/<slug>`.
 6. **Mend,** once, by the same author.
-7. **Recheck,** and on CLOSE the close (`steps/recheck.md`).
-8. **Notes page:** `python checks/build_notes.py <out.html> work/<slug>`. Then the **card** (`steps/card.md`) and the **card check** (`steps/card-check.md`).
-9. **Release** (`steps/release.md`).
+7. **Recheck** (`steps/recheck.md`).
+8. **Outside review** (`steps/outside-review.md`).
+9. **Notes page:** `python checks/build_notes.py <out.html> work/<slug>`. Then the **card** (`steps/card.md`) and the **card check** (`steps/card-check.md`).
+10. **Release** (`steps/release.md`).
 
 ## Who runs what
 
@@ -34,7 +35,7 @@ Running the thread: `steps/thread.md`.
 - **PASS.** The work goes on to its next step.
 - **PLAN.** A seat hears the short telling as a list or misses the center, or a part will not fit. The author writes the plan again, and it is tested once more.
 - **MEND.** The full check has a finding, or a seat's answer blocks. Every finding goes to the author in the checker's or the seat's own words, with the seats' rows as notes.
-- **MARK.** The work goes to Mark with its reports, as a short list of what is open: a second plan test, the recheck's seats or the close did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
+- **MARK.** The work goes to Mark with its reports, as a short list of what is open: a second plan test, the recheck's seats or the outside check did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
 
 Mark may order one more: `python checks/tally.py work/<slug> ruling <plan|recheck>`.
 

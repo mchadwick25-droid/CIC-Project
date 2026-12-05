@@ -7,9 +7,9 @@ One line for each sentence of the brief, in order.
 
 ## Quotes
 
-The first three columns are printed on the visitor's notes page as written.
+The first three columns are printed on the visitor's notes page as written. Under Rendered from, give the original's language, or "the printed English" where the Library holds no original.
 
-| Quote as it stands in the brief | Whose words, and the work that keeps them | Rendered from (Greek, Latin, the printed English) | Rows | File and lines of the printed wording | Original-language line |
+| Quote as it stands in the brief | Whose words, and the work that keeps them | Rendered from | Rows | File and lines of the printed wording | The original, with its file and lines, or "not held" |
 |---|---|---|---|---|---|
 
 ## Changed in the mend
@@ -22,7 +22,9 @@ The first three columns are printed on the visitor's notes page as written.
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
 
-## The close
+## The outside review
 
-| Finding, with its bar number | Changed or disputed | Before | After, or why no listener is misled or lost | Rows |
+Each point of the review, and each finding the recheck left open.
+
+| Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|

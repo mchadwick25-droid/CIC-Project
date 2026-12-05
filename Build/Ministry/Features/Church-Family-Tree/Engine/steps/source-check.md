@@ -17,7 +17,7 @@ bars: <each bar number cited, with commas>
 
 Read the brief and `Evidence.md`. Write `Source-Check.md`.
 
-1. Render each quote into today's English yourself, from its original-language line, or from the printed wording where none is held. Then compare the brief's rendering. Keep yours in the report.
+1. Render each quote into today's English yourself, from its original at its file and lines, or from the printed wording where the original is not held. Then compare the brief's rendering. Keep yours in the report.
 2. Test every sentence against bar 1 to 9, 15, 18, 22 and 25.
 3. Test the brief as a whole against bar 27, 28 and 29. Weigh each core row the brief does not tell, as `checks/check_record.py` lists them: is it out by weight, to its one home?
 4. Where you find a writer's error that the research left room for, add the wording to its Do not say list.
@@ -29,5 +29,6 @@ For `steps/recheck.md`. Read each sentence listed as changed or added, with the 
 
 1. Test each with the tests above, and against bar 6 and bar 4 as `steps/claims-check.md` reads them.
 2. Rule on each finding listed under Disputed: it stands or falls, with one line of reason. One that stands unmended is open.
+3. Weigh each row the mend took out, as the `look` lines of `checks/check_record.py` list them. Out by weight to its one home is no finding. Cut for length is a bar 27 or 28 finding (`Length.md`).
 
 `findings` in this report counts what is still open.

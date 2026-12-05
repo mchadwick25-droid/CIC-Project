@@ -229,46 +229,85 @@ def test_the_recheck_hears_the_seats_that_objected_and_runs_once(tmp_path):
     assert tally.main(["tally", str(folder), "recheck"]) == 0
 
 
-def test_a_finding_still_open_at_the_recheck_goes_to_the_close(tmp_path):
+OUTSIDE = "\n## The outside review\n\n| Point | Changed or disputed | Before | After | Rows |\n|---|---|---|---|---|\n| Half a century later (bar 20) | changed | Half a century later | By 250 | R1 |\n"
+
+
+def test_a_finding_still_open_at_the_recheck_goes_to_the_outside_review(tmp_path):
     tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
     tally.main(["tally", str(folder), "brief"])
     (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
     assert tally.main(["tally", str(folder), "recheck"]) == 1
-    assert json.loads((folder / "Record.json").read_text())["rounds"][-1] == {"stage": "recheck", "result": "CLOSE"}
+    assert json.loads((folder / "Record.json").read_text())["rounds"][-1] == {"stage": "recheck", "result": "OPEN"}
     try:
-        tally.judge(folder, "close")
+        tally.judge(folder, "outside")
     except SystemExit as stop:
-        assert "Close-Check.md" in str(stop)
+        assert "Outside-Review.md" in str(stop)
     else:
-        raise AssertionError("a close was counted with no close check")
-    (folder / "Close-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "close"]) == 0
-    assert tally.main(["tally", str(folder), "close"]) == 1
+        raise AssertionError("an outside review was counted with no review pasted")
+    (folder / "Outside-Review.md").write_text("1. The second paragraph loses me.\n", encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE + OUTSIDE, encoding="utf-8")
+    try:
+        tally.judge(folder, "outside")
+    except SystemExit as stop:
+        assert "Outside-Check.md" in str(stop)
+    else:
+        raise AssertionError("an outside mend was counted with no check of it")
+    (folder / "Outside-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "outside"]) == 0
+    assert tally.main(["tally", str(folder), "outside"]) == 1
 
 
-def test_a_finding_that_stands_at_the_close_goes_to_mark_to_choose(tmp_path):
+def test_an_outside_review_with_nothing_to_mend_passes_with_no_check(tmp_path):
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    tally.main(["tally", str(folder), "brief"])
+    (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "recheck"]) == 0
+    (folder / "Outside-Review.md").write_text("Nothing would mislead a listener.\n", encoding="utf-8")
+    assert tally.main(["tally", str(folder), "outside"]) == 0
+    assert [r["stage"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["brief", "recheck", "outside"]
+
+
+def test_a_finding_that_stands_after_the_outside_review_goes_to_mark_to_choose(tmp_path):
     tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
     tally.main(["tally", str(folder), "brief"])
     assert tally.main(["tally", str(folder), "settled"]) == 2
     (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
     tally.main(["tally", str(folder), "recheck"])
-    (folder / "Close-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "close"]) == 1
+    (folder / "Outside-Review.md").write_text("1. The date is wrong.\n", encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE + OUTSIDE, encoding="utf-8")
+    (folder / "Outside-Check.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    assert tally.main(["tally", str(folder), "outside"]) == 1
     assert tally.main(["tally", str(folder), "settled"]) == 0
     record = json.loads((folder / "Record.json").read_text())
-    assert record["rounds"][-1] == {"stage": "close", "result": "MARK"} and record["settled"] == ["close"]
+    assert record["rounds"][-1] == {"stage": "outside", "result": "MARK"} and record["settled"] == ["outside"]
 
 
-def test_the_close_runs_only_after_a_recheck_that_prints_close(tmp_path):
+def test_the_outside_review_waits_for_mark_when_a_seat_still_blocks(tmp_path):
     tally, folder = brief_folder(tmp_path, {"pastor": TALKS_DOWN})
     tally.main(["tally", str(folder), "brief"])
-    (folder / "Recheck.md").write_text(FOUND_SOURCE, encoding="utf-8")
+    (folder / "Recheck.md").write_text(CLEAN_SOURCE, encoding="utf-8")
     (folder / "seats" / "recheck-pastor.md").write_text(TALKS_DOWN.format(seat="pastor"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "recheck"]) == 1
-    assert json.loads((folder / "Record.json").read_text())["rounds"][-1]["result"] == "MARK"
-    (folder / "Close-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
-    assert tally.main(["tally", str(folder), "close"]) == 1
+    (folder / "Outside-Review.md").write_text("Nothing would mislead a listener.\n", encoding="utf-8")
+    assert tally.main(["tally", str(folder), "outside"]) == 1
     assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 2
+    assert tally.main(["tally", str(folder), "settled"]) == 0
+    assert tally.main(["tally", str(folder), "outside"]) == 0
+
+
+def test_a_row_the_mend_takes_out_is_weighed_at_the_recheck(tmp_path):
+    record = load("check_record")
+    tally, folder = brief_folder(tmp_path, source=FOUND_SOURCE)
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20 + "They fasted on Fridays.", encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE + "| 1 | 1 | 2 | They fasted on Fridays | R2 | x 3-4 |\n", encoding="utf-8")
+    tally.main(["tally", str(folder), "brief"])
+    assert (folder / "checked" / "a-church.brief.txt").read_text().endswith("They fasted on Fridays.")
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE, encoding="utf-8")
+    lines = record.run(folder)
+    assert any(line.startswith("look  row R2 was told in the checked brief") for line in lines)
+    assert not any("row R1" in line for line in lines)
+    assert tally.judge(folder, "brief")[0] == "MEND"
 
 
 def test_the_ceiling_stops_the_run(tmp_path, capsys):
@@ -459,3 +498,94 @@ def test_a_core_row_left_out_is_weighed_or_blocks(tmp_path):
     assert any(line.startswith("look  core row R3") for line in lines)
     assert any(line.startswith("core  core row R2") and "bar 29" in line for line in lines)
     assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+OWN_RESEARCH = (
+    "## Sources held\n\n| Id | Work | Whose: own, friend, outsider | File |\n|---|---|---|---|\n"
+    "| S1 | On First Principles | own | x |\n| S2 | A letter | own | x |\n| S3 | Against him | opponent | x |\n\n"
+    "## Rows\n\n| Row | Lines | Rendering | Place | Source id, file and lines |\n|---|---|---|---|---|\n"
+    "\n## Core of their own sources\n\n| Source id | Chiefly about | Parts | Core rows |\n|---|---|---|---|\n"
+    "| S1 | God and the soul | 1-40: R1 | R1 |\n| S2 | A visit | open | open |\n"
+)
+
+
+def test_the_research_is_checked_before_any_brief_and_each_own_source_has_core_rows(tmp_path):
+    record = load("check_record")
+    folder = tmp_path / "a-church"
+    folder.mkdir()
+    (folder / "Research.md").write_text(OWN_RESEARCH, encoding="utf-8")
+    lines = record.run(folder, research_only=True)
+    assert lines == ["core  source S2 is their own and has no core rows (Focus.md, Their own weight)"]
+    assert record.main(["check_record", "--research", str(folder)]) == 1
+    assert any("Evidence.md is not written" in line for line in record.run(folder))
+
+
+QUOTES = "\n## Quotes\n\n| Quote | Whose words | Rendered from | Rows | File and lines of the printed wording | The original, with its file and lines, or \"not held\" |\n|---|---|---|---|---|---|\n"
+
+
+def test_a_quote_is_rendered_from_its_original_where_one_is_given(tmp_path):
+    record = load("check_record")
+    tally, folder = brief_folder(tmp_path)
+    rows = (
+        '| "Hold fast" | Ignatius, To Polycarp | the printed English | R1 | x 1-2 | "στῆθι ἑδραῖος" `y.xml` 4 |\n'
+        '| "Stand firm" | Ignatius, To Polycarp | Greek | R1 | x 1-2 | "στῆθι ἑδραῖος" `y.xml` 4 |\n'
+        '| "Be sober" | A letter | Latin | R1 | x 3 | not held |\n'
+        '| "Pray" | A letter | the printed English | R1 | x 5 | not held |\n'
+    )
+    (folder / "Evidence.md").write_text(EVIDENCE + QUOTES + rows, encoding="utf-8")
+    quotes = [line for line in record.run(folder) if line.startswith("quote")]
+    assert len(quotes) == 2 and "Hold fast" in quotes[0] and "Be sober" in quotes[1]
+    assert tally.judge(folder, "brief")[0] == "MEND"
+
+
+def test_a_quotes_original_is_set_beside_the_library(tmp_path, monkeypatch):
+    record = load("check_record")
+    monkeypatch.setattr(record, "TEXTS", tmp_path)
+    (tmp_path / "greek.txt").write_text("filler\n" * 105 + "sta hedraios hos akmon typtomenos\n", encoding="utf-8")
+    folder = tmp_path / "a-church"
+    folder.mkdir()
+    offered = (
+        "\n## Quotes offered\n\n| Quote, as printed | File and lines | The original, with its file and lines, or \"not held\" | Rendering | Home |\n|---|---|---|---|---|\n"
+        '| "Stand firm" | x 1 | "sta hedraios hos akmon typtomenos" `greek.txt` 106 | Stand firm | here |\n'
+        '| "Be sober" | x 2 | "nephe hos theou athletes" `greek.txt` 106 | Be sober | here |\n'
+        "| \"Pray\" | x 3 | not held | Pray | here |\n"
+    )
+    (folder / "Research.md").write_text(RESEARCH + offered, encoding="utf-8")
+    lines = record.run(folder, research_only=True)
+    assert lines and all(line.startswith("look  quote 2's original") for line in lines)
+
+
+DATES = "\n## Dates, worded for the brief\n\n| Event | Wording the brief may use | Fixed, worked out, or rough | Their own reckoning, for the notes page | Rows |\n|---|---|---|---|---|\n| The edict | about 202 | worked out | the tenth year of Severus | R1 |\n| The council | 325 | fixed | | R2 |\n"
+
+
+def test_a_worked_out_year_keeps_its_about(tmp_path):
+    record = load("check_record")
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Research.md").write_text(RESEARCH + DATES, encoding="utf-8")
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20 + "The edict came about 202. The council met in 325.", encoding="utf-8")
+    assert not any(line.startswith("date") for line in record.run(folder))
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20 + "The edict came in 202. The council met in 325.", encoding="utf-8")
+    assert [line for line in record.run(folder) if line.startswith("date")] == [
+        'date  202 is told without "about": the old sources only let it be worked out (standard/rigor.md, Dates)'
+    ]
+
+
+def test_the_outside_review_gets_one_file_with_the_brief_as_heard_and_its_notes(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "a-church.brief.txt").unlink()
+    (folder / "a-church.part1.txt").write_text("They met at dawn.", encoding="utf-8")
+    (folder / "a-church.part2.txt").write_text("They sang in turns.", encoding="utf-8")
+    (folder / "a-church.titles.txt").write_text("The meeting\nThe hymn\n", encoding="utf-8")
+    (folder / "Card-Handover.md").write_text(
+        "# Card handover: A church\n\n## Sources this brief stands on\n\n| Work and author, with its source id | Whose voice | File and lines |\n|---|---|---|\n| A letter (S1) | Their own | x 1-2 |\n\n"
+        "## Dates the brief told roughly, with how each is reached\n\n| The brief says | Their own reckoning | How it is reached | Rows |\n|---|---|---|---|\n| about 202 | the tenth year of Severus | Severus reigned from 193 | R1 |\n",
+        encoding="utf-8",
+    )
+    (folder / "Evidence.md").write_text(EVIDENCE + QUOTES + '| "Stand firm" | Ignatius | Greek | R1 | x 1-2 | "sta" `y.xml` 4 |\n', encoding="utf-8")
+    notes = load("build_notes")
+    text = notes.paste(folder)
+    assert text.startswith(notes.REQUEST) and "## Part 2: The hymn\n\nThey sang in turns." in text
+    assert "| about 202 | the tenth year of Severus | Severus reigned from 193 |" in text and "| \"Stand firm\" | Ignatius | Greek |" in text
+    assert "R1" not in text and "x 1-2" not in text and "y.xml" not in text
+    built = notes.build(folder)
+    assert "<th>Rendered from</th>" in built and "y.xml" not in built

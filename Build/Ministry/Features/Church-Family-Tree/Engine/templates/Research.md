@@ -32,12 +32,12 @@ Where the surviving record is lopsided, and why:
 
 ## Dates, worded for the brief
 
-| Event | Wording the brief may use | Fixed, worked out, or rough | Rows |
-|---|---|---|---|
+| Event | Wording the brief may use | Fixed, worked out, or rough | Their own reckoning, for the notes page | Rows |
+|---|---|---|---|---|
 
 ## Quotes offered
 
-| Quote, as printed | File and lines | Original-language line, or "not held" | Rendering in today's English | Home |
+| Quote, as printed | File and lines | The original, with its file and lines, or "not held" once the Library is searched | Rendering in today's English, made from the original where held | Home |
 |---|---|---|---|---|
 
 ## Connections
