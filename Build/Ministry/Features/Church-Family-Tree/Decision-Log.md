@@ -7594,7 +7594,7 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **What changed.**
 - `Engine/Bar.md`, line 29. Old: "A piece told in full whose home is another brief; or a piece left out with no clause that points to its home." New: "A piece told in full whose home is another brief; a pointer outside `Length.md`'s rule; a piece left out with no home listed."
-- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. The brief points to another home only where the pointer makes the telling clearer or shows its rigor, with no number set. A pointer sits inside a sentence that also tells something, and names a home that exists. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list gets no clause in the brief.
+- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. The brief points to another home only where that makes the telling clearer or shows its rigor, with no number set. A pointer names the person or event in the story's own words, inside a sentence that also tells something. The brief never speaks of the site (Mark: "we do not talk system inside the brief"). The page gives one test question and four real sentences that pass or fail. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list gets no clause in the brief.
 - `Engine/templates/Card-Handover.md`: a new section, Told elsewhere, with each piece, its rows and its home.
 - `Engine/steps/write.md`: the author fills that section. `Engine/steps/card.md`: the card carries the list under Connections. `Engine/steps/claims-check.md`: the claims checker tests each pointer.
 

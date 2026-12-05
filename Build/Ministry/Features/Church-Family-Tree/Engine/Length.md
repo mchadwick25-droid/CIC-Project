@@ -2,7 +2,22 @@
 
 ## In by weight, out to its one home
 
-A piece is in the brief because their own record gives it weight. Every other piece goes to its one home, listed in the handover (`templates/Card-Handover.md`, Told elsewhere). The brief points to another home only where the pointer makes the telling clearer or shows its rigor, with no number set. A pointer sits inside a sentence that also tells something, and names a home that exists. The card and the page's links carry every other piece. What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+A piece is in the brief because their own record gives it weight. Every other piece goes to its one home, listed in the handover (`templates/Card-Handover.md`, Told elsewhere). The card and the page's links carry every piece that is out.
+
+## Pointing
+
+The brief points to another home only where that makes the telling clearer or shows its rigor. No number is set.
+
+- A pointer names the person or the event in the story's own words, inside a sentence that also tells something. The page's link does the rest.
+- The brief never speaks of the site: no page, brief, card, link or "told elsewhere".
+- The test: if the pointer were cut, would a listener be confused, or lose the sense that evidence stands behind the sentence? If not, cut it.
+
+| | Sentence | Why |
+|---|---|---|
+| Passes | "The longest inside writings come a generation or more later, from Tertullian at Carthage in North Africa." | It names a major voice and tells what he gave. The link carries the listener to him. |
+| Fails | "…from Tertullian at Carthage in North Africa, who has his own page." | It speaks of the site. |
+| Fails | "…a teaching told in its own place." | Nothing is lost by cutting it. |
+| Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. | What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
 
 | A piece of the record | Its one home |
 |---|---|
