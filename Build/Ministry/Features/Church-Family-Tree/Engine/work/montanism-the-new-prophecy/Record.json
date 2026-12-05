@@ -21,6 +21,10 @@
     {
       "stage": "plan",
       "result": "FIXES"
+    },
+    {
+      "stage": "plan recheck",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -51,7 +55,8 @@
     "plan-second-reading-5": 125000,
     "plan-fixes-2": 25000,
     "plan-seats-6": 134507,
-    "plan-recheck": 170000
+    "plan-recheck": 170000,
+    "plan-recheck-second": 110000
   },
   "ordered": {
     "plan": 2
