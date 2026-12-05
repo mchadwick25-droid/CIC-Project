@@ -40,7 +40,8 @@
     "plan-fixes": 19822,
     "plan-seats-4": 136442,
     "plan-fix-check": 110000,
-    "write": 320000
+    "write": 320000,
+    "plan-rewrite-fit": 22000
   },
   "ordered": {
     "plan": 2
