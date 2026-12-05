@@ -12,6 +12,10 @@ CLEAN_SEAT = "seat: {seat}\nstory_or_list: story\nwhose: people\ntalks_down: no\
 CLEAN_SOURCE = "sentences: 20\nnot_held: 0\nfindings: 0\nbars:\n\n| # | Sentence | Held |\n|---|---|---|\n| 1 | The church met | held |\n"
 
 
+RESEARCH = "## Sources held\n\n| Id | Work | File |\n|---|---|---|\n\n## Rows\n\n| Row | Lines | Rendering | Place | Source id, file and lines |\n|---|---|---|---|---|\n"
+EVIDENCE = "| Part | Paragraph | Sentence | Sentence opens | Rows | File and lines |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | The church met at dawn | R1 | x 1-2 |\n"
+
+
 def load(name):
     spec = importlib.util.spec_from_file_location(name, HERE / f"{name}.py")
     module = importlib.util.module_from_spec(spec)
@@ -26,6 +30,8 @@ def brief_folder(tmp_path, seats=None, source=CLEAN_SOURCE):
     (folder / "a-church.brief.txt").write_text(PLAIN * 20, encoding="utf-8")
     (folder / "Source-Check.md").write_text(source, encoding="utf-8")
     (folder / "Claims-Check.md").write_text(CLEAN_SOURCE, encoding="utf-8")
+    (folder / "Research.md").write_text(RESEARCH, encoding="utf-8")
+    (folder / "Evidence.md").write_text(EVIDENCE, encoding="utf-8")
     (folder / "seats").mkdir()
     for seat in SEATS:
         text = (seats or {}).get(seat, CLEAN_SEAT).format(seat=seat)
@@ -318,3 +324,46 @@ def test_a_plan_that_retells_its_rows_fails(tmp_path):
     (folder / "Plan.md").write_text("word " * 1201, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("Plan.md has 1201 words" in line for line in lines)
+
+
+def test_a_sentence_with_no_evidence_row_sends_the_brief_to_a_mend(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20 + "They kept a second feast in spring.", encoding="utf-8")
+    word, lines = tally.judge(folder, "brief")
+    assert word == "MEND" and any("no row for the sentence: They kept a second feast" in line for line in lines)
+
+
+def test_a_stale_evidence_row_is_found(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Evidence.md").write_text(EVIDENCE + "| 1 | 1 | 2 | They fasted on Fridays | R2 | x 3-4 |\n", encoding="utf-8")
+    assert any("a row with no sentence: They fasted on Fridays" in line for line in load("check_record").run(folder))
+
+
+def test_talk_of_the_site_is_found(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "a-church.brief.txt").write_text(PLAIN * 20 + "The church met at dawn with Tertullian, who has his own page.", encoding="utf-8")
+    assert any(line.startswith("site") and "his own page" in line for line in load("check_record").run(folder))
+
+
+def test_a_rows_words_are_set_beside_its_source_lines(tmp_path, monkeypatch):
+    record = load("check_record")
+    monkeypatch.setattr(record, "TEXTS", tmp_path)
+    (tmp_path / "old-book.txt").write_text("filler\n" * 10 + "first line\nStand firm, as does an <i>anvil</i> which is\nbeaten.\nlast line\n", encoding="utf-8")
+    tally, folder = brief_folder(tmp_path)
+    rows = '| R1 | "Stand firm, as does an anvil which is beaten." | | | S1, `old-book.txt` 12-13 |\n| R2 | "Stand loose and do not hold." | | | S1, `old-book.txt` 12-13 |\n'
+    (folder / "Research.md").write_text(RESEARCH + rows, encoding="utf-8")
+    lines = record.run(folder)
+    assert not any("R1" in line for line in lines) and any(line.startswith("look  R2") for line in lines)
+
+
+def test_the_notes_page_copies_the_record_and_leaves_off_the_engines_columns(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    (folder / "Card-Handover.md").write_text(
+        "# Card handover: A church\n\n## Told elsewhere\n\n| A piece of the record | Rows | Its one home | Home exists? |\n|---|---|---|---|\n| The feast | R9 | A story | no |\n\n"
+        "## Sources this brief stands on\n\n| Work and author, with its source id | Whose voice | File and lines |\n|---|---|---|\n| A letter (S1) | Their own | x 1-2 |\n\n"
+        "## Qualifications and disputes the brief left out\n\n- No year is given.\n",
+        encoding="utf-8",
+    )
+    built = load("build_notes").build(folder)
+    assert "A church: sources and notes" in built and "<td>Their own</td>" in built and "No year is given." in built
+    assert "x 1-2" not in built and "R9" not in built and built.index("The old sources") < built.index("Told elsewhere")

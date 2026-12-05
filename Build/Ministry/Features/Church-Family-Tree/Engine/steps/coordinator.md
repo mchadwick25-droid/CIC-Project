@@ -1,18 +1,18 @@
 # Step: the coordinator
 
-**Run by** a Sonnet thread. It sends each hand its work and runs the scripts. It writes no text for a brief, judges none, and opens no source, draft or report: `checks/tally.py` reads them.
+**Run by** a Sonnet thread. It sends each hand its work and runs the scripts. It writes and judges no text, and opens no source, draft or report: `checks/tally.py` reads them.
 
 ## The order
 
-0. **Start.** `python checks/tally.py work/<slug> start <kind>`. Read `steps/batch.md`, Before a batch.
+0. **Start.** `python checks/tally.py work/<slug> start <kind>`. Read `steps/batch.md`.
 1. **Research** (`steps/research.md`), then the **research check** (`steps/research-check.md`).
 2. **Plan** (`steps/plan.md`).
 3. **Plan test:** the seeker and the skeptic hear the short telling (`steps/seats.md`). Then `python checks/tally.py work/<slug> plan`, which also counts the fit.
 4. **Write** (`steps/write.md`), by the author who planned it.
-5. **Check,** side by side: the source check (`steps/source-check.md`), the claims check (`steps/claims-check.md`), the six seats, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the script.
+5. **Check,** side by side: the source check (`steps/source-check.md`), the claims check (`steps/claims-check.md`), the six seats, and `python tools/check_tree_overlap.py <the brief>`, whose findings go to the author as bar 8 and bar 18. Then `python checks/tally.py work/<slug> brief`, which also runs the scripts. First give the source checker the `look` lines of `python checks/check_record.py work/<slug>`.
 6. **Mend,** once, by the same author.
 7. **Recheck** (`steps/recheck.md`). Then `python checks/tally.py work/<slug> recheck`.
-8. **Card** (`steps/card.md`), then the **card check** (`steps/card-check.md`).
+8. **Notes page:** `python checks/build_notes.py <out.html> work/<slug>`. Then the **card** (`steps/card.md`) and the **card check** (`steps/card-check.md`).
 9. **Release** (`steps/release.md`).
 
 ## Who runs what
@@ -36,8 +36,8 @@ Running the thread: `steps/thread.md`.
 - **MEND.** The full check has a finding, or a seat's answer blocks. Every finding goes to the author in the checker's or the seat's own words, with the seats' rows as notes.
 - **MARK.** The work goes to Mark with its reports, as a short list of what is open: a second plan test or the recheck did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
 
-Mark may order one more plan test or recheck: `python checks/tally.py work/<slug> ruling <plan|recheck>`.
+Mark may order one more: `python checks/tally.py work/<slug> ruling <plan|recheck>`.
 
 ## The ceiling
 
-A brief may spend 2,000,000 tokens, and a tradition 2,500,000. After each hand reports, record its tokens: `python checks/tally.py work/<slug> usage <hand> <tokens>`. The tally prints the total at every step. At the ceiling it prints MARK and runs no further step.
+A brief may spend 2,000,000 tokens, and a tradition 2,500,000. After each hand reports, record its tokens: `python checks/tally.py work/<slug> usage <hand> <tokens>`. The tally prints the total at every step, and at the ceiling prints MARK and stops.

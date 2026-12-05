@@ -11,6 +11,8 @@ Kind: · Census id: · Date gathered:
 
 ## Rows
 
+Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.
+
 | Row | The source's own lines, word for word | Rendering, where the lines are not modern English | The place and time it speaks of | Source id, file and lines | Confidence (Documented, Widely Accepted, Dominant Modern Reconstruction, Contested, Inferential-Thin) | Theme | Home | Told elsewhere on the tree |
 |---|---|---|---|---|---|---|---|---|
 

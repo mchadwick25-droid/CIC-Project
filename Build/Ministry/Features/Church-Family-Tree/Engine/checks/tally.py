@@ -24,6 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_brief  # noqa: E402
+import check_record  # noqa: E402
 
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 PLAN_SEATS = ("seeker", "skeptic")
@@ -130,9 +131,11 @@ def objectors(folder: Path) -> tuple[str, ...]:
 
 
 def script_faults(folder: Path) -> tuple[list[str], list[str]]:
+    """What the two scripts find: a broken limit, and a record out of step with its brief (checks/check_record.py)."""
     broken, counted = check_brief.run(folder)
     alarms = [line for line in counted if line.startswith("ALARM")]
-    return (["check_brief.py: a hard limit is broken (bar 21)"] if broken else []), alarms
+    record = [f"check_record.py: {line}" for line in check_record.run(folder) if not line.startswith("look")]
+    return (["check_brief.py: a hard limit is broken (bar 21)"] if broken else []) + record, alarms
 
 
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:

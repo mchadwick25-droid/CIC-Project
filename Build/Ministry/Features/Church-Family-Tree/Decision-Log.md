@@ -7603,3 +7603,20 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Replaces.** The line in this date's small-plan entry that the pointing clause is written in the brief.
 
 **For the two trial briefs.** Their pointing clauses are cut to this rule, and the other pieces go under Told elsewhere, when either brief next goes to its author.
+
+## Brief engine change order: the record check and the notes page, in code (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** Eight outside suggestions for the engine. The thread's evaluation: two fit and cost no tokens a brief (cheap checks in code; a fixed notes page built by script), three are already in the engine, two would add hands or flatten the telling, and reusing verified passages waits until the lean order has run. Mark: "build 3 and 5".
+
+**What changed.**
+- `Engine/checks/check_record.py` (new). It finds a sentence of the brief with no row in `Evidence.md` and a row with no sentence; any talk of the site in the brief; and a source the brief stands on that the handover does not list, or one listed that no sentence uses. It also sets each research row's own words beside its source file at the lines cited, and prints what it does not find as `look` lines for the source checker to open first.
+- `Engine/checks/build_notes.py` (new). It builds the visitor's sources-and-notes page from `Card-Handover.md` and the Quotes table of `Evidence.md`, in five fixed sections: the old sources, the quotes, what the sources leave open, rough dates, told elsewhere. It copies and adds headings only, and leaves off the columns that hold rows, files and lines.
+- `Engine/checks/tally.py`: the full check and the recheck count a record out of step as a finding for the author.
+- `Engine/templates/Card-Handover.md`, `Engine/templates/Evidence.md`, `Engine/templates/Research.md`: the columns the notes page prints, written for a visitor; each source file named in backticks before its lines.
+- `Engine/steps/coordinator.md`, `Engine/steps/write.md`: where each script runs.
+
+**What the first run showed.** On the two trial briefs the script found 17 and 16 evidence rows out of step after their mends, and one source used by the Polycarp brief that its handover does not list. Of 105 research rows for Polycarp, all but four were found at their lines. Greek and Latin taken from scans often do not match letter for letter, which is why those are `look` lines and do not block.
+
+**Not done.** The script cannot tell whether "an opponent" is one man or two; the claims check does. The notes page is not yet joined to the card step: which of the two a visitor sees is open.
