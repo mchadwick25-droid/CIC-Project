@@ -7394,8 +7394,8 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not changed.** The bar (26 still judges the sweep) and the checker's spot-check. No bulk cross-shelving pass: the map fills in as briefs are researched. The brief engine on trial has its own sweep step (`Engine/steps/research.md`) and is not changed here; whether it takes the finder is Mark's call. Open-Gaps, "Most Library texts sit on one shelf", 2026-12-05.
 
-## 2026-12-05 — E79-4 built: the named list, waiting for Mark's wording
+## 2026-12-05 — E79-4 built: the named list, wording approved (Mark)
 
 **Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.
 
-**Waiting.** Mark approves the page's wording before merge. The wording is shown to him as an Artifact. The pull request stays a draft.
+**Approved (Mark, 2026-12-05).** Shown the method page's section and the data page's line as built, with three options (approve as written; name the 47 held items on the page too; change the wording), Mark chose "1": approved as written. The page names only the item with no source held; the 47 are given by count, and the data file names all 48.

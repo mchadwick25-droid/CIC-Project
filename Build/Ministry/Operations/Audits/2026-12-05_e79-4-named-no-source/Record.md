@@ -6,7 +6,7 @@ Ruling: the eras 7 to 9 sweep, Q9 (b), Mark "all recommended" (Decision-Log, "Th
 
 - `cic-website/data/named-no-source.json`: the 48 items, each with an id, the name, `loggedIn` (the sweep pass that logged it: "era 7" or "eras 8 and 9", not a date), `sourceHeld`, and either `heldFiles` (Library files under `cic/texts/`) or a `wanted` line. No date, place, kind or story is carried: a named item says its name and whether the Library holds a source.
 - `tools/validate-census.mjs` checks the file (allowed fields only, a held item names files that exist, an open item says what is wanted); `tools/tests/validate_census_named_no_source.test.mjs` tests it; the file is served beside the census (`tools/build_tree_site.mjs`).
-- The method page has a new section, "Named, with no source held yet", generated from the file; the data page names the file. Data release 60. Page wording waits for Mark.
+- The method page has a new section, "Named, with no source held yet", generated from the file; the data page names the file. Data release 60. Mark approved the page's wording as written on 2026-12-05 (Decision-Log, same date).
 
 ## How "source held" was set
 
