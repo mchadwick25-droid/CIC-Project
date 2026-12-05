@@ -367,3 +367,44 @@ def test_the_notes_page_copies_the_record_and_leaves_off_the_engines_columns(tmp
     built = load("build_notes").build(folder)
     assert "A church: sources and notes" in built and "<td>Their own</td>" in built and "No year is given." in built
     assert "x 1-2" not in built and "R9" not in built and built.index("The old sources") < built.index("Told elsewhere")
+
+
+def test_a_hand_that_runs_on_is_counted_by_its_rise(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    assert tally.main(["tally", str(folder), "usage", "author", "292241"]) == 0
+    assert tally.main(["tally", str(folder), "usage", "author", "294865", "--continued"]) == 0
+    assert tally.main(["tally", str(folder), "usage", "author", "290000", "--continued"]) == 0
+    assert json.loads((folder / "Record.json").read_text())["usage"]["author"] == 294865
+
+
+def test_two_fresh_hands_of_one_name_are_both_counted(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    tally.main(["tally", str(folder), "usage", "seat", "20000"])
+    tally.main(["tally", str(folder), "usage", "seat", "20000"])
+    assert json.loads((folder / "Record.json").read_text())["usage"]["seat"] == 40000
+    assert tally.main(["tally", str(folder), "usage", "seat", "1", "--later"]) == 2
+
+
+def test_a_reading_grade_alarm_is_shown_beside_the_seats(tmp_path):
+    tally, folder = brief_folder(tmp_path, seats={"pastor": CLEAN_SEAT.replace("talks_down: no", "talks_down: yes")})
+    word, lines = tally.judge(folder, "brief")
+    alarm = [line for line in lines if line.startswith("ALARM reading grade")]
+    assert word == "MEND" and alarm and alarm[0].endswith("(talks down: 1 of 6 seats)")
+    tally, folder = brief_folder(tmp_path / "clean")
+    assert tally.judge(folder, "brief")[1][0].endswith("(talks down: 0 of 6 seats)")
+
+
+def test_the_waiting_list_gathers_each_piece_with_no_home(tmp_path, capsys):
+    tally = load("tally")
+    told = "## Told elsewhere\n\n| A piece of the record | Rows | Its one home | Home exists? |\n|---|---|---|---|\n"
+    for slug, rows in (("one", "| The feast | R2 | A story on the Feast | no |\n| The bishop | R1 | Ignatius | yes |\n"), ("two", "| The feast day | R1, R3 | A story on the feast | no |\n")):
+        folder = tmp_path / slug
+        folder.mkdir()
+        (folder / "Card-Handover.md").write_text(told + rows + "\n## Sources this brief stands on\n", encoding="utf-8")
+        research = RESEARCH + "| R1 | a | | | S1, `a.txt` 1-2 |\n| R2 | b | | | S2, `b.txt` 5-6 |\n"
+        (folder / "Research.md").write_text(research, encoding="utf-8")
+    assert tally.main(["tally", "--waiting", str(tmp_path)]) == 0
+    out = capsys.readouterr().out
+    rows = [line for line in out.splitlines() if line.startswith("| A story")]
+    assert len(rows) == 1 and "Ignatius" not in out
+    assert "R2 S2, `b.txt` 5-6" in rows[0] and "R3 not in Research.md" in rows[0] and rows[0].endswith("| one, two |")

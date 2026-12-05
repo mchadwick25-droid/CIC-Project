@@ -2,17 +2,21 @@
 
     python checks/tally.py <brief folder> start <kind>
     python checks/tally.py <brief folder> plan | brief | recheck
-    python checks/tally.py <brief folder> usage <hand> <tokens>
+    python checks/tally.py <brief folder> usage <hand> <tokens> [--continued]
     python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
     python checks/tally.py --lessons <work folder>
+    python checks/tally.py --waiting <work folder>
 
 `plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
 of the mend and prints PASS or MARK. Each prints the tokens spent beside the brief's
 ceiling, and none runs once the ceiling is reached. `ruling` records one more plan
-test or recheck Mark has ordered.
+test or recheck Mark has ordered. `usage --continued` counts, for a hand that runs on,
+only the rise since its last report.
+`--waiting` prints the waiting list: each Told elsewhere piece whose home does not exist,
+with its source lines and the briefs that leave it out (Length.md).
 `--judged` sets each check's answers beside Mark's verdicts (steps/judged-set.md).
 """
 from __future__ import annotations
@@ -138,6 +142,17 @@ def script_faults(folder: Path) -> tuple[list[str], list[str]]:
     return (["check_brief.py: a hard limit is broken (bar 21)"] if broken else []) + record, alarms
 
 
+def beside_seats(alarms: list[str], reports: dict[str, Path]) -> list[str]:
+    """Each alarm with the seats' answer on talking down, which settles it (standard/accessibility.md, The floor)."""
+    down = sum(1 for path in reports.values() if header(path).get("talks_down") == "yes")
+    return [f"{alarm} (talks down: {down} of {len(reports)} seats)" for alarm in alarms]
+
+
+def latest_hearing(folder: Path) -> dict[str, Path]:
+    """Each seat's last hearing of the brief: its recheck report where it heard the mend, else its full check."""
+    return {**seat_reports(folder, "brief"), **seat_reports(folder, "recheck")}
+
+
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND or MARK, the lines behind it) for a plan test, the full check or the recheck."""
     if stage == "plan":
@@ -145,8 +160,10 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         return ("PLAN" if lines else "PASS"), lines
     if stage == "brief":
         lines, _ = report_faults(folder, SOURCE_REPORTS)
-        seat_lines, seat_bars = seat_faults(needed(folder, "brief", SEATS))
+        reports = needed(folder, "brief", SEATS)
+        seat_lines, seat_bars = seat_faults(reports)
         broken, alarms = script_faults(folder)
+        alarms = beside_seats(alarms, reports)
         lines += seat_lines + broken
         lists = sum(1 for line in seat_lines if line.endswith("hears a list (bar 14)"))
         if not lines:
@@ -154,6 +171,7 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
         return ("MARK" if 26 in seat_bars or lists >= SEVERAL else "MEND"), lines + alarms
     lines, _ = report_faults(folder, ("Recheck.md",))
     broken, alarms = script_faults(folder)
+    alarms = beside_seats(alarms, latest_hearing(folder))
     lines += seat_faults(needed(folder, "recheck", objectors(folder)))[0] + broken
     return ("MARK" if lines else "PASS"), lines + alarms
 
@@ -268,11 +286,35 @@ def lessons(work: Path) -> int:
     return 0
 
 
+def waiting(work: Path) -> int:
+    """Print the waiting list from each handover's Told elsewhere rows whose home does not exist (Length.md)."""
+    homes: dict[str, dict[str, list[str]]] = {}
+    for folder in sorted(p for p in work.iterdir() if (p / "Card-Handover.md").exists()):
+        told = check_record.table_after((folder / "Card-Handover.md").read_text(encoding="utf-8"), "Told elsewhere")[1:]
+        research = folder / "Research.md"
+        held = check_record.table_after(research.read_text(encoding="utf-8"), "Rows")[1:] if research.exists() else []
+        where = {row[0]: row[4] for row in held if len(row) > 4}
+        for piece, rows, home, exists in (row[:4] for row in told if len(row) >= 4):
+            if not exists.lower().startswith("no"):
+                continue
+            entry = homes.setdefault(" ".join(home.lower().split()), {"home": [home], "pieces": [], "lines": [], "briefs": []})
+            entry["pieces"].append(piece)
+            entry["lines"] += [f"{row} {where.get(row, 'not in Research.md')}" for row in check_record.ROW_ID.findall(rows)]
+            entry["briefs"].append(folder.name)
+    print("# Waiting list\n\n| The home it needs | A piece of the record | Source lines | Briefs that leave it out |\n|---|---|---|---|")
+    for entry in homes.values():
+        cells = (entry["home"][0], "; ".join(entry["pieces"]), "; ".join(entry["lines"]), ", ".join(sorted(set(entry["briefs"]))))
+        print("| " + " | ".join(cells) + " |")
+    return 0
+
+
 def main(argv: list[str]) -> int:
     if len(argv) == 3 and argv[1] == "--judged":
         return judged(Path(argv[2]))
     if len(argv) == 3 and argv[1] == "--lessons":
         return lessons(Path(argv[2]))
+    if len(argv) == 3 and argv[1] == "--waiting":
+        return waiting(Path(argv[2]))
     if len(argv) < 3:
         print(__doc__)
         return 2
@@ -284,8 +326,12 @@ def main(argv: list[str]) -> int:
     if command in LIMIT and not rest:
         return round_of(folder, command)
     record = read_record(folder)
-    if command == "usage" and len(rest) == 2:
-        record["usage"][rest[0]] = record["usage"].get(rest[0], 0) + int(rest[1])
+    if command == "usage" and len(rest) in (2, 3) and rest[2:] in ([], ["--continued"]):
+        hand, total = rest[0], int(rest[1])
+        reported = record.setdefault("reported", {})
+        last = reported.get(hand, 0) if rest[2:] else 0
+        record["usage"][hand] = record["usage"].get(hand, 0) + max(total - last, 0)
+        reported[hand] = total
         used, ceiling = spent(record)
         print(f"spent {used:,} of {ceiling:,} tokens" + (": the ceiling is reached" if used >= ceiling else ""))
     elif command == "ruling" and rest in (["plan"], ["recheck"]):
