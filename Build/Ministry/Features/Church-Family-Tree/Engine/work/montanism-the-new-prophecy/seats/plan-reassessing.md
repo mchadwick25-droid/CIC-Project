@@ -1,6 +1,6 @@
 seat: reassessing
 story_or_list: story
-match: PENDING
+match: yes
 
 1. **Whose story is this?** It belongs to the followers of the new prophecy: Montanus, Priscilla and Maximilla, and the communities that gathered round them, from the trance at Ardabau to the last burnings under Leo III. Part 1 follows them as a people over centuries: they spread, are shut out, lose their meeting houses, and hold on in Phrygia. Parts 2 and 3 stay with them too, through their prophets' own words and their own reasons for their discipline. Their opponents (the bishops, the councils, the emperors) appear, but they act on these people. The story is not told through them.
 
@@ -8,7 +8,7 @@ match: PENDING
 
 3. **Is it a story or a list?** A story, mostly. Part 1 is clearly a story: one arc in order, from a trance in a village to a people burning themselves in their own houses of worship. Part 2 is a run of scenes rather than one line of events, but each scene has people acting: prophets speaking, bishops coming to Pepuza and being stopped, a sister telling Tertullian her vision. Part 3 leans furthest toward a list of practices. It holds together because each practice comes with their own reason for it. The last sentence, Eutychian locked in the Smyrna prison with a catholic presbyter, came as a single image with nothing before it to lead into it.
 
-4. **Do my answers to 1 and 2 match Center.txt?** PENDING
+4. **Do my answers to 1 and 2 match Center.txt?** Yes. The center is the Paraclete speaking again through new prophets and asking for a stricter, more grown-up discipline: more fasting, one marriage, readiness for martyrdom. My answer to 2 names exactly these things, in the same order of weight. My answer to 1 places the story with the people who heard that voice, which the center assumes. The one thing I carried away that the center does not name is Pepuza as their holy place. That is an addition from the telling, not a different center.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
