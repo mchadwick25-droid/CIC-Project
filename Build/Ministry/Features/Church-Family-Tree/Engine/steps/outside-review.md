@@ -11,9 +11,9 @@ One reading from outside the engine, before the card and any recording: the thir
 
 ## The mend
 
-**Run by** the author. **Reads** this page, `Bar.md`, `Outside-Review.md`, the open findings in `Recheck.md`, the research file and the Library, and never another brief's words.
+**Run by** the author. **Reads** this page, `Bar.md`, `Outside-Review.md`, `AI-Skeptic.md`, the open findings in `Recheck.md`, the research file and the Library, and never another brief's words.
 
-1. Take each point of the review and each finding still open.
+1. Take each point of the review, each row of `AI-Skeptic.md`, and each finding still open.
 2. A point is a finding only by the test for the outside review (`Bar.md`, How findings are given), with the bar number it breaks. A shadow or a preference is not one.
 3. Where it is a finding, change the fewest words that settle it. A point on the notes page is mended in `Card-Handover.md`.
 4. Where it is not, leave the sentence and give one line of reason.

@@ -20,8 +20,13 @@ Name a person only when they act in the brief or link to another page on the tre
 
 ## Nothing machine-made
 
-- No moral or summing-up close.
+- No moral, summing-up or callback line, at a close or anywhere: no "So" or "That was" line that ties off what the listener has just heard.
+- No pattern of three the record does not set. Give as many items, acts or clauses as the source gives. Never round a list to three, or build three clauses for rhythm.
+- No word, phrase or sentence that adds nothing: no filler such as "simply", "indeed" or "in fact", no line that says the one before again, and no signpost that announces what the next sentence shows.
+- No phrase of the narrator's used twice. A later part may bring in a person or a term again so that it can be started alone, but in fresh words.
 - No sentence that only says what is missing, except where Explain it or `standard/witness-aloud.md` allows one.
 - No "not X but Y" turn, no dash for drama, no question asked only to answer it.
 - No stock word: legacy, profound, testament, tapestry, enduring, remarkable.
 - Hold the listener with what happened and what people said, never with the narrator's drama.
+
+A list or wording the source itself gives is its own, never a tell; so is every word inside a quote.

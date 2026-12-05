@@ -62,6 +62,39 @@ def test_a_plain_brief_passes_and_tells_are_listed():
     assert any(line.startswith("stock word") for line in looks)
 
 
+def test_the_tells_of_bar_17_are_listed_and_never_fail():
+    brief = load("check_brief")
+    text = PLAIN * 5 + (
+        "Ordinary believers appear mostly as people taught, nursed or martyred. "
+        "So Polycarp was betrayed by his own household. "
+        "They simply taught more fasting than marrying. "
+        "Not every leader kept faith with this."
+    )
+    failures, _, looks = brief.check(text)
+    assert not failures
+    for label in ("pattern of three", "summing-up opener", "filler word", "short line with no one in it"):
+        assert any(line.startswith(label) for line in looks), label
+
+
+def test_a_list_the_source_sets_inside_a_quote_is_not_listed():
+    brief = load("check_brief")
+    _, _, looks = brief.check(PLAIN * 5 + 'The manual told them, "Bless, pray and fast for those who curse you."')
+    assert not any(line.startswith("pattern of three") for line in looks)
+
+
+def test_a_later_parts_opening_and_a_phrase_used_again_are_listed(tmp_path):
+    brief = load("check_brief")
+    folder = tmp_path / "a-church"
+    folder.mkdir()
+    (folder / "a-church.part1.txt").write_text("In the cities of the second century, the church met at dawn. " + PLAIN * 5, encoding="utf-8")
+    (folder / "a-church.part2.txt").write_text("Across the cities of the second century, they sang a hymn. " + PLAIN, encoding="utf-8")
+    failed, lines = brief.run(folder)
+    assert not failed
+    assert any(line.startswith("look  part 2 opens") and "citie" in line for line in lines)
+    assert any(line.startswith("look  part 2 closes") for line in lines)
+    assert any("phrase used again in part 2 (the cities of the second century)" in line for line in lines)
+
+
 def test_short_simple_sentences_raise_the_alarm():
     brief = load("check_brief")
     failures, alarms, _ = brief.check("They met at dawn. They sang a hymn. They ate bread. " * 6)
