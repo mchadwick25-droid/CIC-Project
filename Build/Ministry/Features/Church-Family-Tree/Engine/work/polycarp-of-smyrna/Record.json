@@ -17,6 +17,10 @@
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "plan",
+      "result": "FIXES"
     }
   ],
   "outcome": "",
@@ -44,7 +48,8 @@
     "write": 301206,
     "plan-rewrite-fit": 20000,
     "plan-seats-5": 131734,
-    "plan-check-5": 148897
+    "plan-check-5": 148897,
+    "plan-second-reading-5": 110000
   },
   "ordered": {
     "plan": 2
