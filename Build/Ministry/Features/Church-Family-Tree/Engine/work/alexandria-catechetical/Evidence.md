@@ -220,6 +220,22 @@ Part, paragraph and sentence numbers are those after this mend; a cut sentence c
 | 3 | 8 | 1 (before) | Later, the bishop Athanasius tied such reading to a way of life. | (cut; folded into the next sentence) | Tells check 3.9.1, skeptic 3.9 (bar 17): summing-up signpost | R147 |
 | 3 | 8 | 1 | To know the Scriptures, he wrote, a person needs a pure soul and a life shaped after the saints. | Later, the bishop Athanasius wrote that to know the Scriptures, a person needs a pure soul and a life shaped after the saints. | Tells check 3.9.1 (bar 17): Athanasius's own words, with no narrator's line before them | R147 |
 
+### Final mend
+
+Part, paragraph and sentence numbers are those after this mend.
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 3 | 1 | Clement and the teachers and bishops after him wrote nearly all that survives; in it, ordinary believers appear mostly as people taught, martyred or nursed. | Clement and the teachers and bishops after him wrote nearly all of the community's own words that survive; in them, ordinary believers appear mostly as people taught, martyred or nursed. | Tells recheck note 3 (bar 22): "all that survives" heard more widely than Research.md's "the own record" | R5, R60, R69 |
+| 1 | 9 | 1 | Then plague swept the city. | Then plague broke out in Alexandria. | Skeptic 1.17 (bar 17): stock phrase in the shape of "persecution struck the city" | R69 |
+| 1 | 10 | 2 | At the fourth Easter of this Great Persecution, about 306, the bishop Peter set terms for the return of those who had given way under torture. | At the fourth Easter of this Great Persecution, about 306, the bishop Peter set terms for the return of those who had broken under torture. | Bar 17: the narrator's "gave way" used again from part 1, paragraph 7 | R80 |
+| 2 | 1 | 3 | Clement's book, written around 200 in Alexandria, under the emperor Severus, is called The Instructor, after the guardian who brought up a child. | Clement was teaching in Alexandria about the year 200, while Severus was emperor. | Tells recheck 2.1.3 (bar 7): the date moved onto The Instructor; now on Clement's teaching, as Research.md, Dates, gives it, in fresh words (recheck note 1; skeptic 2.1, bar 17) | R10 |
+| 2 | 1 | 4 | (split from the sentence above) | The words come from his book The Instructor, named after the guardian who brought up a child. | Tells recheck 2.1.3 (bar 7): the book keeps its name and no date | R37, R38, R40 |
+| 2 | 5 | 1 | Those who could not read still had to listen, for in his words, "Faith is taught without letters. | Those who could not read still had to listen, for, as he put it, "Faith is taught without letters. | Skeptic 3.9 (bar 17): the lead-in "in his words" used again | R39 |
+| 3 | 5 | 4 | In his words, "A person is body, soul and spirit, and so is Scripture, which God gave to save people." | He wrote, "A person is body, soul and spirit, and so is Scripture, which God gave to save people." | Skeptic 3.9 (bar 17): the lead-in "in his words" used again | R51 |
+| 3 | 7 | 1 | By his own account, Dionysius called their elders and teachers together, and sat with them from morning till evening for three days. | Dionysius tells how he called their elders and teachers together, and sat with them from morning till evening for three days. | Skeptic 3.13 (bar 17): "by his own account" used again from part 1; the witness stays named (`standard/witness-aloud.md`) | R74 |
+| 3 | 2 | 2 | (sentence unchanged) | (rows only: R10 added) | Tells recheck note 2: "taught there" rests on R10 as well | R24, R10 |
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
@@ -234,6 +250,10 @@ Part, paragraph and sentence numbers are those after this mend; a cut sentence c
 | Skeptic 1.2: "Clement and the Christians he taught gave themselves to being trained by Christ" as an abstract thesis | It is the plan's center, which bar 11 requires told plainly within part one's first minute (`standard/telling.md`); it is not a bar 12 or 17 tell. |
 | Skeptic 1.2: "That training reached every part of life..." as a three-part sweep | It names four things, each on a row (R37, R40, R51, R41), and part one must give the whole picture (`standard/telling.md`, Parts). The recycling the skeptic notes is mended where it fell, in part 3's old opening. |
 | Skeptic 3.9: Athanasius's sentence as a wise-sounding moral close | The words are Athanasius's own (R147, `npnf204…` 18871-18878), and an ending on the subject's own words is allowed (`standard/telling.md`); the narrator's summing-up line before it is cut. |
+| Skeptic 1.1 (bar 12): part one opens on a who-where-when premise | The three sentences are one moment from the record, the teacher who once went looking for a teacher, and give who, where and when at once as `standard/telling.md` sets; Review 3 put the scene in this order because the image-first opening was hard to follow by ear. |
+| Skeptic 1.5 (bar 17): "taught, martyred or nursed" and a how-we-know sentence | Ruled to fall at the Tells recheck: the three are Research.md's own line, each on a row (R5, R60, R69), in a sentence about the writers themselves. |
+| Skeptic 2.17 (bar 17): Dionysius's festival line as a callback close | The words and the list are Dionysius's own (R68), and an ending on the subject's own words is allowed (`standard/telling.md`); the Tells recheck ruled the callback gone. |
+| Skeptic 3.15 (bar 17): Athanasius's sentence as a moral close | Ruled to fall at the Tells recheck: the words are Athanasius's own (R147), with no narrator's line before them. |
 
 ## The close
 

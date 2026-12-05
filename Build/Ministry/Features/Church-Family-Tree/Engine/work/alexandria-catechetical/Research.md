@@ -395,6 +395,7 @@ Where the surviving record is lopsided, and why:
 | "Theophilus made war on the Origenists" as a neutral record | It is Socrates' account, and Socrates defends Origen | R127, R128 |
 | "Clement's Outlines were heretical" as fact | It is Photius's judgment of a work now lost | R132 |
 | "Origen's books were tampered with" as fact | It is Rufinus's claim in Origen's defence | R135 |
+| The Instructor itself dated "around 200" or "under Severus" | Eusebius dates only the first book of the Miscellanies to Severus; give the date to Clement's teaching | R10 |
 | Celsus's picture of Christian teachers as a description | It is an opponent's charge, about Christians at large | R98 |
 | "Clement opposed marriage" or "Clement praised celibacy over marriage" | He defends marriage against those who refuse it out of hatred of creation, and against licence | R89, R90, R91 |
 | Porphyry's charge told as the narrator's | It is an opponent's account; Eusebius calls part of it false | R26 |
