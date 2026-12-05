@@ -25,6 +25,7 @@ For the card writer: what this brief's work turned up that the card may not hold
 | Irenaeus, *Letter to Victor* (S6) | `anf01…xml` 54651–54664 | Easter with Anicetus; the Eucharist yielded |
 | Eusebius, *Church History* (S8) | `npnf201…xml` 27953–27956 | Irenaeus a hearer of Polycarp |
 | *Martyrdom of Pionius* (S13) | Gebhardt 4804–4809; Knopf 3624–3626 | An arrest dated to Polycarp's birthday, under Decius |
+| Jerome, *Lives of Illustrious Men* 17 (S10) | `npnf203…xml` 39836–39855 | Cited within R64's row; he alone sets the Marcion meeting at Rome, which the brief does not tell |
 
 ## Qualifications and disputes the brief left out
 
