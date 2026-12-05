@@ -61,5 +61,8 @@
     "recheck-seeker": 25124,
     "recheck-teacher": 25806,
     "recheck": 152338
+  },
+  "ordered": {
+    "recheck": 1
   }
 }

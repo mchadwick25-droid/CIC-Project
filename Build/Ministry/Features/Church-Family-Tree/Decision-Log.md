@@ -7706,3 +7706,13 @@ Tests for `--continued`, `--waiting` and the alarm line are in `Engine/checks/te
 **Cost per brief (estimates).** The close: nothing when the recheck passes; about 120,000 to 150,000 when it runs. The core table and its check: about 35,000 to 80,000.
 
 **Not done.** The judged set (README step 3) was not run for this change or the seventeen before it. Mark: "i am not concerned about what has been judged in the past, i want to know if the engine will give a significant improvement". The next brief tests the changes.
+
+## Alexandrian Christianity brief: one more mend and recheck, from an outside review (Mark)
+
+**Date:** 2026-12-05
+
+**What came to Mark.** The second lean-order brief (`alexandria-catechetical`) passed its recheck at 1,840,393 tokens. Read blind beside the live brief, Mark chose the new one ("b is better"). He brought an outside review and asked: "Show me how to merge them into one text". The same author then mended from the review's points, working from the research and the Library only, never from the live brief's words, under Mark's earlier test ("make sure they are problems and not shadows or nit picking"). The thread asked Mark whether he ordered that mend and a recheck before recording it.
+
+**Ruling.** Mark: "yes, run the recheck and show me". Recorded with `tally.py ... ruling recheck`.
+
+**Open for a later ruling.** The author kept each reign-year beside its plain year, as `Engine/standard/rigor.md` and bar 4 require; the review asked for the plain year alone.
