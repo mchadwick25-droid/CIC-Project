@@ -47,7 +47,8 @@
     "recheck2": 111870,
     "card": 298631,
     "card-check": 193617,
-    "tells-check": 98806
+    "tells-check": 98806,
+    "tells-mend": 146530
   },
   "reported": {
     "research": 255639,
@@ -72,7 +73,8 @@
     "recheck2": 111870,
     "card": 298631,
     "card-check": 193617,
-    "tells-check": 98806
+    "tells-check": 98806,
+    "tells-mend": 146530
   },
   "ordered": {
     "recheck": 1
