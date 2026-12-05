@@ -32,7 +32,9 @@
     "brief-teacher": 28529,
     "brief-scholar": 30064,
     "claims-check": 104347,
-    "source-check": 194430
+    "source-check": 194430,
+    "recheck-seeker": 25124,
+    "recheck-teacher": 25806
   },
   "reported": {
     "research": 255639,
@@ -50,6 +52,8 @@
     "brief-teacher": 28529,
     "brief-scholar": 30064,
     "claims-check": 104347,
-    "source-check": 194430
+    "source-check": 194430,
+    "recheck-seeker": 25124,
+    "recheck-teacher": 25806
   }
 }
