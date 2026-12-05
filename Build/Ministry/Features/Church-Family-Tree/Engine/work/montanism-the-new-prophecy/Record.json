@@ -67,9 +67,13 @@
     "source-check": 220000,
     "mend": 150000,
     "review-edits": 120000,
-    "recheck": 130000
+    "recheck": 130000,
+    "card": 430015
   },
   "ordered": {
     "plan": 2
+  },
+  "reported": {
+    "card": 430015
   }
 }
