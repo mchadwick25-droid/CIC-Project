@@ -1,0 +1,1108 @@
+{
+ "shortDescription": "The tree calls this movement Montanism, a name others gave it; its own people called it the new prophecy. Beginning in Phrygia in the second half of the 100s, it held that the Paraclete, the Helper Jesus promised, was speaking again through new prophets, and asked those who heard him for a stricter life.",
+ "briefSources": [
+  {
+   "title": "Church History, Book V, with the anonymous writer's account of the new prophecy and Apollonius's, and the Life of Constantine",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "On the Soul, On the Resurrection of the Flesh, Against Praxeas, Against Marcion and The Chaplet, in English",
+   "author": "Tertullian",
+   "file": "cic/texts/anf03_tertullian.xml"
+  },
+  {
+   "title": "On the Veiling of Virgins, On Monogamy, On Modesty, On Fasting and On Flight in Persecution, in English",
+   "author": "Tertullian",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  },
+  {
+   "title": "On the Soul, On Modesty and On Fasting, in Latin",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+  },
+  {
+   "title": "Against Praxeas and On the Resurrection of the Flesh, in Latin",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt"
+  },
+  {
+   "title": "The Chaplet and On the Veiling of Virgins, in Latin",
+   "author": "Tertullian",
+   "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+  },
+  {
+   "title": "Panarion 48-49, in Greek",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "Panarion 48-49, in Greek with a Latin translation",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt"
+  },
+  {
+   "title": "Refutation of All Heresies, in Greek",
+   "author": "Hippolytus of Rome",
+   "file": "cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt"
+  },
+  {
+   "title": "Refutation of All Heresies, in English",
+   "author": "Hippolytus of Rome",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Stromata, in English",
+   "author": "Clement of Alexandria",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Reply to Faustus the Manichaean, in English",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml"
+  },
+  {
+   "title": "On Heresies, in Latin",
+   "author": "Augustine of Hippo",
+   "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt"
+  },
+  {
+   "title": "Letter 41, in English",
+   "author": "Jerome",
+   "file": "cic/texts/npnf206_jerome-principal-works.xml"
+  },
+  {
+   "title": "Book of Heresies, in Latin",
+   "author": "Filastrius of Brescia",
+   "file": "cic/texts/filastrius_diversarum-hereseon-liber-lat_marx-csel38-1898.txt"
+  },
+  {
+   "title": "Church History, in English",
+   "author": "Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "The Theodosian Code, in Latin",
+   "file": "cic/texts/codex-theodosianus_latinlibrary.txt"
+  },
+  {
+   "title": "The canons of the Council of Laodicea, in English",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  },
+  {
+   "title": "Secret History, in English",
+   "author": "Procopius of Caesarea",
+   "file": "cic/texts/procopius_secret-history_athenian-society1896.txt"
+  },
+  {
+   "title": "Chronicle, in French, retelling John of Ephesus",
+   "author": "Michael the Syrian",
+   "file": "cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt"
+  },
+  {
+   "title": "Chronicle, in Latin and Greek",
+   "author": "Theophanes the Confessor",
+   "file": "cic/texts/theophanes-confessor_chronographia-pg108-grc-lat_migne1863.txt"
+  },
+  {
+   "title": "Chronicle, in Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Second half of the 100s",
+   "headline": "Montanus, then Priscilla and Maximilla, begin to prophesy in Phrygia",
+   "witness": "The anonymous writer whom Eusebius quotes, an opponent writing while the movement was new",
+   "lines": [
+    {
+     "when": "\"when Gratus was proconsul of Asia\"",
+     "text": "At Ardabau, a village of Mysia on the border of Phrygia, a recent convert, Montanus, falls into a trance and begins to prophesy. The writer says people tell it so. He says Montanus raved and uttered strange things, blames his longing to lead, and says he prophesied against the church's custom handed down from the beginning.",
+     "reference": "Eusebius, Church History V.16.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29577-29629",
+     "note": "The writer gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "Some who hear him call him possessed and forbid him to speak. Others, who think themselves filled with the Holy Spirit and a gift of prophecy, urge him on, and he can no longer be kept silent.",
+     "reference": "Eusebius, Church History V.16.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29673-29686"
+    },
+    {
+     "when": "date unknown",
+     "text": "The writer says Montanus stirred up two women, Priscilla and Maximilla, who talked in the same way. The spirit, he says, pronounced them blessed and sometimes rebuked them. The Phrygians he calls deceived were few, in his word.",
+     "reference": "Eusebius, Church History V.16.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29692-29714"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says some go about Asia and Phrygia boasting that Montanus is the Paraclete, the Helper Jesus promised, and that the women are his prophetesses.",
+     "reference": "Eusebius, Church History V.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29266-29269",
+     "note": "Eusebius's own words, not the writer's.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "\"about the nineteenth year of Antoninus Pius\", about 156 or 157",
+     "text": "Epiphanius dates the rise of the movement to this year.",
+     "reference": "Epiphanius, Panarion 48.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17016-17018",
+     "note": "Epiphanius wrote about two centuries later. The writer gives no year. The year is counted from the start of Antoninus's reign in 138.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "year 11 of Marcus Antoninus, about 171 or 172",
+     "text": "Jerome's Latin version of Eusebius's Chronicle puts the beginning of the prophecy, which it calls the one of the Phrygians, under Montanus, Priscilla and Maximilla, in this year.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43046, 43052-43057",
+     "note": "This is about fifteen years after Epiphanius's date. Each is worked out from a regnal year, and no old writer settles it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Claudius Apolinarius, bishop of Hierapolis, later writes against the heresy of the Phrygians. Eusebius says it was then, as it were, in its beginning, with Montanus and his false prophetesses laying its foundations.",
+     "reference": "Eusebius, Church History IV.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26112-26150"
+    }
+   ]
+  },
+  {
+   "when": "Second half of the 100s",
+   "headline": "The prophets' sayings, as opponents quote them",
+   "witness": "Epiphanius, who quotes most of them about 375",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Montanus says a human being is like a lyre and the speaker is the plectrum that strikes it. The human being sleeps while the speaker stays awake, and it is the Lord who puts people's hearts out of themselves and gives them a heart.",
+     "reference": "Epiphanius, Panarion 48.4, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17401-17402, 17452-17453",
+     "note": "The Greek is printed across a page break, so the saying stands at two places in the scan."
+    },
+    {
+     "when": "date unknown",
+     "text": "Montanus adds, in the first person, that he is the Lord God Almighty, dwelling in a human being. In another saying, as Epiphanius gives it, the speaker says that neither an angel nor an envoy but he, the Lord God the Father, has come.",
+     "reference": "Epiphanius, Panarion 48.11, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18089-18091, 18239-18240"
+    },
+    {
+     "when": "date unknown",
+     "text": "Montanus says, in what Epiphanius calls his so-called prophecy, that the righteous will shine a hundred times brighter than the sun, and the little ones among them a hundred times brighter than the moon.",
+     "reference": "Epiphanius, Panarion 48.10, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18014-18020, 18059"
+    },
+    {
+     "when": "date unknown",
+     "text": "Maximilla says she is driven away from the sheep like a wolf, but is no wolf: she is word and spirit and power.",
+     "reference": "Eusebius, Church History V.16.17, quoting Maximilla, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29849-29851"
+    },
+    {
+     "when": "date unknown",
+     "text": "Maximilla says, as Epiphanius quotes her, to listen to Christ and not to her.",
+     "reference": "Epiphanius, Panarion 48.12, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18258-18260"
+    },
+    {
+     "when": "date unknown",
+     "text": "Maximilla says, in another saying, that the Lord sent her, willing or not, as the follower, revealer and interpreter of this labor, covenant and promise.",
+     "reference": "Epiphanius, Panarion 48.13, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18385-18389"
+    },
+    {
+     "when": "date unknown",
+     "text": "Maximilla says that after her there will be no prophet any more, but the end.",
+     "reference": "Epiphanius, Panarion 48.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17215-17226",
+     "note": "Kept by Epiphanius, writing about two centuries later. He counts about 290 years from then to his own day, about 375, a count that agrees with neither date for the beginning."
+    }
+   ]
+  },
+  {
+   "when": "Second half of the 100s",
+   "headline": "The churches judge the new prophecy, and those of Asia shut its followers out",
+   "witness": "The anonymous writer, unless a line says otherwise",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The writer, at Ancyra in Galatia, finds the church there stirred up by what its followers call prophecy, and he disputes with them in the church for many days.",
+     "reference": "Eusebius, Church History V.16.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29519-29541",
+     "note": "Their own name for it is the new prophecy; he calls it a novelty and false prophecy."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the spirit taught them to revile the whole church under heaven, because the spirit of false prophecy found neither honor nor entrance in it.",
+     "reference": "Eusebius, Church History V.16.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29716-29719",
+     "note": "Tertullian, at Carthage, gives another reason for the break.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The faithful of Asia meet often, in many places. They examine the new sayings, judge them profane, and drive the followers out of the church, barred from communion.",
+     "reference": "Eusebius, Church History V.16.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29721-29738"
+    },
+    {
+     "when": "date unknown",
+     "text": "The prophets' followers call their opponents slayers of the prophets, for refusing the prophets the Lord had promised to send.",
+     "reference": "Eusebius, Church History V.16.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29745-29754"
+    },
+    {
+     "when": "date unknown",
+     "text": "The bishops Zoticus of Comana and Julian of Apamea come to refute the spirit in Maximilla, and the followers of Themiso stop them.",
+     "reference": "Eusebius, Church History V.16.16-17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29823-29826, 29855-29878"
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius says Zoticus tried to refute the spirit in Maximilla at Pepuza, and was prevented by those who agreed with her.",
+     "reference": "Eusebius, Church History V.18.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30461-30469",
+     "note": "Apollonius, a second opponent, writing forty years after Montanus began. Eusebius says this Zoticus is the one the first writer named."
+    },
+    {
+     "when": "date unknown",
+     "text": "A bishop of Debeltum in Thrace swears that Sotas of Anchialus wanted to cast the demon out of Priscilla, and was not allowed by the hypocrites.",
+     "reference": "Eusebius, Church History V.19.3, Serapion's letter, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30595-30601",
+     "note": "From a bishop's signature on a letter of Serapion of Antioch. The line calls Sotas the one in Anchialus and does not call him a bishop."
+    },
+    {
+     "when": "date unknown",
+     "text": "Their followers hold up their martyrs, saying they have many, as sure evidence of the power of the prophetic spirit that is with them.",
+     "reference": "Eusebius, Church History V.16.20, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29911-29915"
+    },
+    {
+     "when": "\"in our own time\"",
+     "text": "At Apamea on the Maeander, martyrs from the church refuse to die in fellowship with the martyrs of the new prophecy, and the two kinds die side by side.",
+     "reference": "Eusebius, Church History V.16.20-22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29935-29967"
+    },
+    {
+     "when": "date unknown",
+     "text": "The writer finds, in a work of theirs, an answer to the brother Alcibiades, who had shown that a prophet ought not to speak in ecstasy, and he makes an abridgment of it.",
+     "reference": "Eusebius, Church History V.17, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30064-30078",
+     "note": "The writer also argues that a true prophet does not fall into ecstasy (Church History V.17.2-3, lines 30100-30107). Tertullian argues the other way, at Carthage."
+    },
+    {
+     "when": "date unknown",
+     "text": "The followers see themselves in a line of earlier prophets. The writer answers that they cannot claim Agabus, Judas, Silas, the daughters of Philip, Ammia at Philadelphia or Quadratus as their own.",
+     "reference": "Eusebius, Church History V.17.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30108-30119"
+    },
+    {
+     "when": "\"the seventeenth year of Antoninus Verus\", about 177",
+     "text": "As quarrels over the followers of Montanus spread, the Christians of Gaul send their judgment, with letters of their martyrs, to the churches of Asia and Phrygia and to Eleutherus, bishop of Rome.",
+     "reference": "Eusebius, Church History V.3.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27655-27690",
+     "note": "Eusebius sets the persecution in Gaul in the seventeenth year of Antoninus Verus (Church History V.1, lines 26706-26707). He does not give the judgment."
+    },
+    {
+     "when": "date unknown",
+     "text": "A bishop of Rome, whom Tertullian does not name, acknowledges the prophetic gifts of Montanus, Prisca and Maximilla and sends a letter of peace to the churches of Asia and Phrygia. Praxeas, who had brought his own teaching to Rome from Asia, presses false charges against them, and the bishop recalls the letter.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51044-51057",
+     "note": "Only Tertullian tells it."
+    }
+   ]
+  },
+  {
+   "when": "Late 100s and early 200s",
+   "headline": "Maximilla dies, and her opponents say what she foretold has not come",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The writer reports that Montanus and Maximilla hanged themselves, and says he does not know whether it is true.",
+     "reference": "Eusebius, Church History V.16.13-15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29775-29821",
+     "note": "A rumor the writer will not vouch for.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The writer tells of Theodotus, whom he calls the first steward of their so-called prophecy. He says Theodotus fell into trances as if taken up into heaven and died wretchedly.",
+     "reference": "Eusebius, Church History V.16.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29784-29807",
+     "note": "A rumor, which the writer himself doubts.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "\"more than thirteen years since the woman died\"",
+     "text": "The writer says Maximilla foretold wars and anarchy, and that in all that time there has been neither a partial nor a general war, but continued peace even for the Christians.",
+     "reference": "Eusebius, Church History V.16.18-19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29880-29890"
+    },
+    {
+     "when": "\"the fourteenth year since the death of Maximilla\"",
+     "text": "The writer challenges them to show who received the prophetic gift from Montanus and the women.",
+     "reference": "Eusebius, Church History V.17.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30121-30127"
+    },
+    {
+     "when": "\"the fortieth year since Montanus had begun\"",
+     "text": "Apollonius writes against them. He says Montanus taught the dissolution of marriages and made laws for fasting. He says Montanus named Pepuza and Tymion, small towns in Phrygia, Jerusalem, to gather people there from every direction. He adds that Montanus appointed collectors of money, took gifts under the name of offerings, and paid his preachers.",
+     "reference": "Eusebius, Church History V.18.2 and V.18.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30225-30289, 30456-30458",
+     "note": "An opponent's charges. Jerome puts Apollonius in the reigns of Commodus and Severus (Lives of Illustrious Men 40, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40318-40319).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius says the first prophetesses left their husbands as soon as they were filled with the Spirit, and that those who call Prisca a virgin speak falsely.",
+     "reference": "Eusebius, Church History V.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30303-30305",
+     "note": "Their own people called Prisca a virgin.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius asks how he can avoid reproving the prophetess when he sees her receiving gold, silver and costly garments.",
+     "reference": "Eusebius, Church History V.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30308-30312",
+     "note": "His charge alone; no source near the time confirms or answers it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius says Themiso, a confessor whose greed looked trustworthy, paid a great deal to be freed from his chains. He says Themiso dared to boast like a martyr and wrote a general letter to the churches in imitation of the apostle.",
+     "reference": "Eusebius, Church History V.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30317-30332",
+     "note": "That Themiso was a confessor who was freed and wrote such a letter is not disputed. That he bought his freedom is Apollonius's charge alone.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius says Alexander, honored among them as a martyr, was tried by the proconsul Aemilius Frontinus at Ephesus not for the Name but for robberies he had committed.",
+     "reference": "Eusebius, Church History V.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30338-30390",
+     "note": "His charge alone; no other source speaks of Alexander."
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius asks whether a prophet dyes his hair, stains his eyelids, delights in adornment, plays with tables and dice, or lends on usury, and says he will show that they have done these things.",
+     "reference": "Eusebius, Church History V.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30437-30445",
+     "note": "His charge alone; no other source speaks to it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Serapion, bishop of Antioch, sends writings of Claudius Apolinarius, bishop of Hierapolis, against the new prophecy, so called, to show that its doings are an abomination to all the brethren throughout the world.",
+     "reference": "Eusebius, Church History V.19.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30520-30562"
+    }
+   ]
+  },
+  {
+   "when": "Around 200 and the early 200s",
+   "headline": "At Rome and Alexandria, opponents answer them",
+   "lines": [
+    {
+     "when": "in the time of Zephyrinus, bishop of Rome",
+     "text": "Gaius, at Rome, holds a dialogue with Proclus, who contends for the Phrygian heresy. Eusebius says Gaius curbs his opponents' boldness in setting forth new Scriptures.",
+     "reference": "Eusebius, Church History II.25.6 and VI.20.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 14017-14027, 35451-35457",
+     "note": "\"New Scriptures\" is Eusebius's summary of Gaius. Epiphanius says they accept all the Scripture of the Old and New Testament.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Proclus, in his own words as Eusebius quotes them, says that after the evangelist Philip came his four prophesying daughters at Hierapolis in Asia, and that their tomb and their father's tomb are there.",
+     "reference": "Eusebius, Church History III.31.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19204-19226"
+    },
+    {
+     "when": "around 200",
+     "text": "Clement, at Alexandria, knows the name of the new prophecy. He says they now call those who do not accept it Psychics, a word for the merely natural.",
+     "reference": "Clement of Alexandria, Stromata IV.13 and VII.17, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 39163-39169, 53019-53020"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus, writing at Rome, says they have been taken in by two women, Priscilla and Maximilla, whom they hold to be prophetesses. He says they say the Paraclete Spirit has come to dwell in these women, that they honor Montanus as a prophet in the same way, and that they have countless books of theirs.",
+     "reference": "Hippolytus, Refutation VIII.19, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13112-13118"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus says they confess God the Father and Creator of all as the church does, and receive what the Gospel says of Christ. They bring in new fasts, feasts and dry meals, he says, and say the women taught them. He says some of them join the teaching of Noetus, that the Father is himself the Son.",
+     "reference": "Hippolytus, Refutation VIII.19, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13127-13137",
+     "note": "He gives no place for the fasts. Rome is where he wrote."
+    },
+    {
+     "when": "date unknown",
+     "text": "Hippolytus charges that they do not test the women's words. They claim, he says, to have learned more through the women than from the Law, the Prophets and the Gospels. He says they glorify the women above the apostles and every gift of grace, so that some of them say something greater than Christ has come to be in the women.",
+     "reference": "Hippolytus, Refutation VIII.19, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13119-13127",
+     "note": "His charge. He says \"some of them\" for the last claim. Tertullian says the prophets preach no other God.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "A list of accepted writings, probably from Rome, refuses the writings of the founder of the Asian Cataphrygians along with those of Marcion and Basilides.",
+     "reference": "Muratorian fragment, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 60186-60189",
+     "note": "The date of the list is disputed."
+    }
+   ]
+  },
+  {
+   "when": "Early 200s, under the emperors Severus and Caracalla",
+   "headline": "Tertullian takes up their cause in Latin at Carthage",
+   "witness": "Tertullian of Carthage, who took the new prophecy's side",
+   "lines": [
+    {
+     "when": "in the reigns of Severus and Antoninus Caracalla",
+     "text": "Jerome says Tertullian, a presbyter of Carthage, flourished in these reigns. In middle life, Jerome says, he turned to the teaching of Montanus, driven by the envy and abuse of the Roman clergy. Jerome says he wrote against the church, naming On Modesty, On Persecution, On Fasts and On Monogamy, and six books On Ecstasy with a seventh against Apollonius.",
+     "reference": "Jerome, Lives of Illustrious Men 53 and 40, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40492-40530, 40315-40318",
+     "note": "Jerome wrote in the late fourth century. The motive is his alone; Tertullian gives his own reason below. The books On Ecstasy and against Apollonius are not held.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On the Resurrection of the Flesh, Tertullian says the Paraclete has cleared away the old confusions through the new prophecy, which pours down in full streams from the Paraclete.",
+     "reference": "Tertullian, On the Resurrection of the Flesh 63, cic/texts/anf03_tertullian.xml lines 50882-50888"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On Fasting, he says the new prophecies are not rejected for preaching another God or cutting Jesus Christ off from God. They are rejected, he says, because they plainly teach fasting more often than marrying. He says the main church blamed them for fasts of their own, kept on into the evening, and for dry meals with no meat, juice or wine. Others, he says, call them false prophets and heretics.",
+     "reference": "Tertullian, On Fasting 1 and 12, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 9763-9787, 10573-10577"
+    },
+    {
+     "when": "date unknown",
+     "text": "In Against Praxeas, he says that recognizing and defending the Paraclete separated his side from the Psychics, the merely natural, whom the English prints as the carnally minded.",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51074-51076",
+     "note": "Latin: cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11745-11746."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they believe in one God and, with the addition of the Holy Spirit, three, being followers of the Paraclete and not of human teachers. He says the Paraclete also teaches that God sent out the Word as a root puts out a tree.",
+     "reference": "Tertullian, Against Praxeas 2, 8 and 13, cic/texts/anf03_tertullian.xml lines 51097-51100, 51546-51548, 51967-51972"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On the Veiling of Virgins, he sets out the rule of faith, a short creed that does not change, and says the Paraclete leads discipline on, little by little. He says righteousness grew in stages. It began as a natural fear of God, reached its infancy through the Law and the Prophets and its youth through the Gospel, and now reaches maturity through the Paraclete.",
+     "reference": "Tertullian, On the Veiling of Virgins 1, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 2701-2748"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On Monogamy, he says they call themselves the Spiritual and the others the Psychics, and that they allow one marriage, as they hold one God, which means no second marriage after a husband or wife has died. He says the others attack the rule of one marriage because they think the Paraclete brings a new and hard discipline. The Paraclete, he says, has many things to teach that the Lord put off until he came.",
+     "reference": "Tertullian, On Monogamy 1 and 2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 5741-5751, 5769-5809"
+    },
+    {
+     "when": "date unknown",
+     "text": "In Against Marcion, he defends ecstasy, a person carried out of their own senses while God speaks through them, as belonging to true prophecy.",
+     "reference": "Tertullian, Against Marcion IV.22, cic/texts/anf03_tertullian.xml lines 32338-32351"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that, as their prophecy foretold, a picture of the city of Jerusalem hung in the sky over Judea early every morning for forty days, a sign of the heavenly Jerusalem to come.",
+     "reference": "Tertullian, Against Marcion III.24, cic/texts/anf03_tertullian.xml lines 28736-28762",
+     "note": "A wonder in Tertullian's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "In On the Soul, he tells of a sister in his church who sees visions during the Sunday service, reports them after the people have gone, and has every one examined with great care.",
+     "reference": "Tertullian, On the Soul 9, cic/texts/anf03_tertullian.xml lines 15802-15820"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Paraclete counsels that anyone who must give up his life for God should die in martyrdom and not in gentle fevers on soft beds. His own blood, he says, is the whole key to Paradise.",
+     "reference": "Tertullian, On the Soul 55, cic/texts/anf03_tertullian.xml lines 19466-19471"
+    },
+    {
+     "when": "date unknown",
+     "text": "He gives an oracle of the prophetess Prisca: purity brings harmony, and the pure see visions and hear clear voices. In another oracle, the Paraclete says through Prisca of some people that they are flesh and hate the flesh.",
+     "reference": "Tertullian, Exhortation to Chastity 10 and On the Resurrection of the Flesh 11, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 5504-5511",
+     "note": "The second oracle is in cic/texts/anf03_tertullian.xml lines 47250-47256."
+    },
+    {
+     "when": "date unknown",
+     "text": "In On Modesty, he says they put out of communion those who marry a second time, because such lives bring shame on the Paraclete, and put adulterers and fornicators out of the same communion. He says the Paraclete, speaking through the new prophets, says the church has the power to forgive sins but he will not do it.",
+     "reference": "Tertullian, On Modesty 1 and 21, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 7265-7271, 9468-9473"
+    },
+    {
+     "when": "date unknown",
+     "text": "In On Flight in Persecution, he urges Christians to face death rather than flee, and quotes an oracle of the Spirit to die the martyr's death and not in beds, miscarriages or fevers. He says the Spirit brands the runaways, so that those set over the church must not flee.",
+     "reference": "Tertullian, On Flight in Persecution 9 and 11, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 11454-11466, 11537-11545"
+    },
+    {
+     "when": "date unknown",
+     "text": "In The Chaplet, he says that those who have rejected the prophecies of the Holy Spirit now plan to refuse martyrdom too. He knows, he says, that their pastors are lions in peace and deer in the fight.",
+     "reference": "Tertullian, The Chaplet 1, cic/texts/anf03_tertullian.xml lines 7727-7739"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells of an angel who spoke to a sister of his congregation in her sleep, striking her neck, about how far a veil should reach.",
+     "reference": "Tertullian, On the Veiling of Virgins 17, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 3691-3697",
+     "note": "A vision, told in Tertullian's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "In Against Marcion, he challenges Marcion's side to produce a psalm, a vision or a prayer by the Spirit, in ecstasy. He asks them to show him a woman of boastful tongue in their community who has prophesied.",
+     "reference": "Tertullian, Against Marcion V.8, cic/texts/anf03_tertullian.xml lines 37891-37904"
+    },
+    {
+     "when": "early 200s",
+     "text": "The editor of the Passion of Perpetua and Felicitas says that as he recognizes and honors prophecies, so he recognizes and honors new visions, promised alike.",
+     "reference": "Passion of Perpetua and Felicitas, preface, cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt lines 3617-3622",
+     "note": "Whether the editor, or the martyrs, belonged to the new prophecy, the sources do not say.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "200s",
+   "headline": "Outsiders weigh their teaching and baptism, and some of them are held in prison",
+   "lines": [
+    {
+     "when": "in the first half of the 200s",
+     "text": "Origen is told that some have asked whether those called Cataphrygians should be called a heresy or a schism.",
+     "reference": "Origen, Commentary on Titus, in Pamphilus's Apology (Rufinus's Latin), cic/texts/origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857.txt lines 43076-43078"
+    },
+    {
+     "when": "in the first half of the 200s",
+     "text": "In Rufinus's Latin, Origen has them say, \"Do not come near me, for I am pure\", keeping from a wife and from wine.",
+     "reference": "Origen, Commentary on Titus, in Pamphilus's Apology (Rufinus's Latin), cic/texts/origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857.txt lines 43078-43082",
+     "note": "His wording, built from Scripture's words; it is not a saying their own people are quoted as giving.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Other heretics, the Cataphrygians, are said not to hold one teaching. Some are called Cataproclans, after Proclus, and others Cataeschinetans, after Aeschines. They say the Paraclete spoke in Montanus more, and better and greater, than Christ brought forward in the Gospel, and the followers of Aeschines add that Christ is himself Son and Father.",
+     "reference": "Pseudo-Tertullian, Against All Heresies 7, cic/texts/anf03_tertullian.xml lines 55827-55841"
+    },
+    {
+     "when": "\"some time back\", before Firmilian's letter to Cyprian",
+     "text": "Firmilian writes that the Cataphrygians, who claim new prophecies, can have neither the Father nor the Son. Bishops gathered at Iconium in Phrygia, he among them, had confirmed that heretics cannot baptize. Asked what Christ they preach, they reply that they preach him who sent the Spirit that speaks by Montanus and Prisca.",
+     "reference": "Firmilian, in Cyprian, Letter 75, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 39619-39640"
+    },
+    {
+     "when": "250, under the emperor Decius",
+     "text": "In the prison at Smyrna, with Pionius and the catholic prisoners, the Greek account names one man of the sect of the Phrygians, Eutychian. One Latin copy gives that sect to the woman Macedonia instead.",
+     "reference": "Martyrdom of Pionius 11, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 5196-5200",
+     "note": "Neither copy says why the prisoner was held or what became of him or her.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "under the emperor Decius",
+     "text": "In the Acts of Achatius, the persecutor Martianus says the Cataphrygians, men of an old religion, have turned to his rites and pay their vows to the gods with him.",
+     "reference": "Acts of Achatius 4, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 5844-5848",
+     "note": "The persecutor's claim alone, in a catholic account."
+    }
+   ]
+  },
+  {
+   "when": "300s",
+   "headline": "Imperial law takes their meeting houses, and bishops and councils rule on their baptism",
+   "lines": [
+    {
+     "when": "early 300s",
+     "text": "Lactantius names the Phrygians among those who, enticed by false prophets, fell away from the true tradition and lost the name Christian.",
+     "reference": "Lactantius, Divine Institutes IV.30, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 4372-4384",
+     "note": "His text does not say that the false prophets he means are the Phrygians."
+    },
+    {
+     "when": "under Constantine",
+     "text": "Constantine's law, addressed to the Cataphrygians among others, takes away their meeting houses and forbids them to meet, even in private.",
+     "reference": "Eusebius, Life of Constantine III.64-65, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 66068-66131"
+    },
+    {
+     "when": "\"to the present day\"",
+     "text": "Under Constantine's law, Sozomen writes, they suffered what other heretics suffered everywhere but in Phrygia and the lands around it, where they had been many since Montanus and still were in his day.",
+     "reference": "Sozomen, Church History II.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 30574-30577"
+    },
+    {
+     "when": "date unknown",
+     "text": "Cyril of Jerusalem charges that Montanus called himself the Holy Spirit, named Pepuza, a very small place in Phrygia, Jerusalem, and killed small children for their mysteries.",
+     "reference": "Cyril of Jerusalem, Catechetical Lecture 16.8, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 17994-18008",
+     "note": "Pepuza as Jerusalem is held by other writers. Cyril's other charges are his alone, and he says the same charge was laid on all Christians in persecution. Jerome, of the Montanists of his day, prefers not to believe it (Letter 41, cic/texts/npnf206_jerome-principal-works.xml lines 8355-8358).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "A council at Laodicea in Phrygia orders that those who come from the heresy of those called Phrygians, even their reputed clergy, be instructed and baptized.",
+     "reference": "Council of Laodicea, canon 8, cic/texts/npnf214_seven-ecumenical-councils.xml lines 10765-10769"
+    },
+    {
+     "when": "date unknown",
+     "text": "Athanasius, at Alexandria, says the Phrygians use the Names of the Father, Son and Spirit in baptism, and that they hold that the prophets did not know what they announced. He says that those who add 'of the catholic faith' fall into the madness of the Phrygians, who say the faith of Christians began with them and write Maximilla and Montanus at its head.",
+     "reference": "Athanasius, Discourses against the Arians II.43 and III.47, and On the Councils 4, cic/texts/npnf204_athanasius-select-works-letters.xml lines 48111-48114, 53256-53271, 56488-56494",
+     "note": "Basil says they baptized into Montanus or Priscilla, and Gregory the Great that they did not baptize in the Trinity's name.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Basil of Caesarea says the Pepuzeni are plainly heretical for applying the title of the Paraclete to Montanus and Priscilla, and that their baptism is not to be accepted.",
+     "reference": "Basil, Letter 188, canon 1, cic/texts/npnf208_basil-letters-select-works.xml lines 34871-34883",
+     "note": "Basil alone gives the baptismal words he reports.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Didymus of Alexandria reports an oracle of Montanus, \"I am the Father, and the Son, and the Paraclete.\"",
+     "reference": "Didymus, On the Trinity III.41, in a Latin version, cic/texts/didymus-alexandria_de-trinitate-lat-grc_mingarelli1769.txt lines 71058-71060",
+     "note": "His wording differs from Epiphanius's, who reads Montanus's saying as that he is the Lord God.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "late 300s",
+     "text": "Filastrius, at Brescia, writes that they accept the prophets and the Law, confess Father, Son and Spirit, and await the resurrection of the flesh. He charges that they baptize the dead and call their estate Pepuza, in Phrygia, Jerusalem.",
+     "reference": "Filastrius, Book of Heresies 49, cic/texts/filastrius_diversarum-hereseon-liber-lat_marx-csel38-1898.txt lines 4163-4177",
+     "note": "That they baptize the dead is Filastrius's charge alone.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "20 June 383",
+     "text": "A law says the Tascodrogites are not to be driven from their homes, but their crowd is not to gather at any church of their sect.",
+     "reference": "Theodosian Code XVI.5.10, cic/texts/codex-theodosianus_latinlibrary.txt lines 7072"
+    },
+    {
+     "when": "4 March 398",
+     "text": "A law drives Montanist clergy out of all cities and towns, and if they live in the country and gather people or hold meetings, sends them into permanent exile.",
+     "reference": "Theodosian Code XVI.5.34, cic/texts/codex-theodosianus_latinlibrary.txt lines 7128"
+    }
+   ]
+  },
+  {
+   "when": "About 375",
+   "headline": "Epiphanius writes down what he knows of the Phrygians and the Quintillians",
+   "witness": "Epiphanius of Salamis, writing in the twelfth year of Valentinian and Valens and the eighth of Gratian",
+   "lines": [
+    {
+     "when": "\"the twelfth year of Valentinian and Valens and the eighth of Gratian\", about 375",
+     "text": "Epiphanius writes that Pepuza lies deserted and razed, yet the believers still go there for their rites, saying the Jerusalem from above comes down there.",
+     "reference": "Epiphanius, Panarion 48.14, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18466, 18512-18517",
+     "note": "About 375: counted from the start of the reign of Valentinian and Valens in 364. He says the sect is found in Cappadocia, Galatia and Phrygia, in Cilicia, and most of all in Constantinople."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says they accept all the Scripture of the Old and New Testament and the resurrection of the dead, and think of Father, Son and Holy Spirit as the church does. They split themselves off, he says, by saying that the church must also receive the gifts.",
+     "reference": "Epiphanius, Panarion 48.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17024-17025, 17080-17085"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says they forbid a second marriage, putting out anyone who has entered one and compelling people not to marry a second time.",
+     "reference": "Epiphanius, Panarion 48.9, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17952-17956"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says they are called Tascodrugites because they put a forefinger on the nose when they pray. He cannot say whether the name belongs to this sect or to the next.",
+     "reference": "Epiphanius, Panarion 48.14, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18519-18528",
+     "note": "Jerome later lists the peg-nose people apart from the Cataphrygians, and the law of 428 lists the Tascodrogites apart from the Montanists.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius reports that they are said to prick a very young child all over with bronze needles at a feast, and take its blood.",
+     "reference": "Epiphanius, Panarion 48.14, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18584-18587",
+     "note": "A rumor ('they say'). Jerome declines to believe it, and Theodoret records that they deny it and call it slander (Lives, Compendium of Heretical Fables III.2, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 32194-32197).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says a branch of his own day, the Quintillians, also called Pepuzians, say either Quintilla or Priscilla slept at Pepuza and Christ came to her in the form of a woman, in a bright robe. They say he told her the place is holy and Jerusalem will come down there.",
+     "reference": "Epiphanius, Panarion 49.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18706, 18755-18766",
+     "note": "Epiphanius says he cannot say exactly which of the two it was.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says that among them women are bishops and women are presbyters, because, they say, in Christ Jesus there is neither male nor female, and that women are called prophetesses. He says he does not know clearly whether this is among these or among the Phrygians.",
+     "reference": "Epiphanius, Panarion 49.1-2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18766-18774, 18825-18834",
+     "note": "Said of the Quintillian branch, by Epiphanius and by Augustine.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says seven virgins in white come into their church with lamps to prophesy, weeping and leading the people to repentance.",
+     "reference": "Epiphanius, Panarion 49.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18825-18832",
+     "note": "He doubts which group keeps the custom.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says they are called Artotyrites because they set bread and cheese in their rites.",
+     "reference": "Epiphanius, Panarion 49.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 18835-18837"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says the church at Thyatira in Asia was brought over to them whole, when the Phrygians settled there, and that it grew again by Christ's grace after 112 years.",
+     "reference": "Epiphanius, Panarion 51.33, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 23933-23940",
+     "note": "His report alone, and he gives no date.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "Late 300s and early 400s",
+   "headline": "Jerome describes their order and their refusal of pardon",
+   "witness": "Jerome, writing as an opponent",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "A follower of Montanus presses Marcella at Rome with the passages of John's Gospel in which the Savior promises to send the Paraclete.",
+     "reference": "Jerome, Letter 41.2, cic/texts/npnf206_jerome-principal-works.xml lines 8283-8286",
+     "note": "Marcella is at Rome (Jerome, Letter 127, lines 25964). Jerome's forecast of what they would say next, about Philip's daughters and Agabus, is not their own reply (lines 8307-8312)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says they keep three Lents a year, as if three saviors had suffered, and count a second marriage as adultery. He says they set the patriarchs of Pepuza first, then those they call koinonoi, partners, with bishops third.",
+     "reference": "Jerome, Letter 41.3, cic/texts/npnf206_jerome-principal-works.xml lines 8329-8349",
+     "note": "Sozomen says in his own day they fasted two weeks, which differs.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says they force the Trinity into one person. He passes over the stories told of their rites, which he calls sacraments of sin, and prefers not to believe them.",
+     "reference": "Jerome, Letter 41.4, cic/texts/npnf206_jerome-principal-works.xml lines 8355-8365",
+     "note": "Epiphanius and Hippolytus say most of them agreed with the church on Father, Son and Spirit.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says they contend it is impossible to renew through repentance those who have crucified to themselves the Son of God. He says of Montanus that he would hurl the fallen into the abyss that they may never rise again.",
+     "reference": "Jerome, Against Jovinian II.3 and Against John of Jerusalem 2, cic/texts/npnf206_jerome-principal-works.xml lines 37639-37647, 40591-40601"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says the blessed Cyprian took Tertullian for his master but did not join him in following Montanus and Maximilla.",
+     "reference": "Jerome, Letter 84.2, cic/texts/npnf206_jerome-principal-works.xml lines 18970-18972"
+    },
+    {
+     "when": "late 300s",
+     "text": "Jerome says anyone who has seen by how many schisms Ancyra, the metropolis of Galatia, is rent knows it as well as he does. He names the Cataphrygians among them, with the Passalorynchites, the peg-nose people.",
+     "reference": "Jerome, Commentary on Galatians, preface to book 2, cic/texts/npnf206_jerome-principal-works.xml lines 47674-47698",
+     "note": "He writes as one who had seen Ancyra."
+    }
+   ]
+  },
+  {
+   "when": "400s",
+   "headline": "Augustine and others report their answers; the empire forbids them to meet, and the laws keep coming",
+   "lines": [
+    {
+     "when": "about 400",
+     "text": "Augustine writes that the Cataphrygians said they had received the promised Paraclete, and forbade second marriages. They read Jesus' promise that the Spirit will lead into all truth, and Paul's saying that we know in part, as now fulfilled in their Paraclete.",
+     "reference": "Augustine, Reply to Faustus 32.17, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 9133-9143",
+     "note": "Augustine gives no place or year for them. 'Fell away' and 'forced' are his judgments."
+    },
+    {
+     "when": "about 400",
+     "text": "Augustine says that when they are told the church's authority condemns them, they reply that this exactly fulfills what is said of the Paraclete, that the world cannot receive him.",
+     "reference": "Augustine, Reply to Faustus 32.17, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 9146"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says the province of Phrygia gave them their name, and that they still have congregations there. They claim, he says, that the Holy Spirit promised by the Lord came in them rather than in the apostles, and they count second marriages as fornication.",
+     "reference": "Augustine, On Heresies 26, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1571-1579"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says the Pepuzians give women so much authority that women are honored among them with the priesthood. He says they say Christ was revealed in woman's form to Quintilla and Priscilla at Pepuza, so that they are also called Quintillians. Others, he says, call Pepuza the estate of Montanus and his prophetesses.",
+     "reference": "Augustine, On Heresies 27, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1636-1646",
+     "note": "Who saw Christ is not settled: Augustine names both women.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says they offer bread and cheese, saying the earliest people offered the fruits of the earth and of the flocks.",
+     "reference": "Augustine, On Heresies 28, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1648-1652"
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says the Tertullianists, dwindling little by little, lasted in a last remnant at Carthage. Some years before he wrote, when he was there, the very few who remained went over to the catholic church.",
+     "reference": "Augustine, On Heresies 86, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 2827-2835, 2869-2873",
+     "note": "Augustine saw this himself. His report of Tertullian's own break is his alone."
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine says they condemned second marriage, but did not call first marriage base.",
+     "reference": "Augustine, On the Good of Widowhood, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 35946-35950, 35977-35979"
+    },
+    {
+     "when": "in Sozomen's own day",
+     "text": "Sozomen says they celebrate Easter by the cycles of the sun, and that among the Montanists of Phrygia a bishop serves even a village.",
+     "reference": "Sozomen, Church History VII.18 and VII.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 41731-41755, 41788-41790",
+     "note": "He writes of his own day."
+    },
+    {
+     "when": "date unknown",
+     "text": "Socrates writes that others fell into the extravagance of the Cataphrygians in saying that the Christian faith was first revealed to them and began with them.",
+     "reference": "Socrates, Church History II.37, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 8689-8693"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret says the prophecies of Priscilla and Maximilla are honored among them above the divine Gospel, and that he calls their writings prophetic books.",
+     "reference": "Theodoret, Compendium of Heretical Fables III.2, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 32150, 32183, 32191-32193",
+     "note": "\"Above the Gospel\" is his judgment; Epiphanius says they accept all Scripture.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome charges that Montanus, a mouthpiece of an unclean spirit, used two rich and high-born ladies, Prisca and Maximilla, first to bribe and then to pervert many churches.",
+     "reference": "Jerome, Letter 133.4, cic/texts/npnf206_jerome-principal-works.xml lines 27936-27938",
+     "note": "Some two hundred years after; no source near the time says the women were rich and high-born.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "12 February 405",
+     "text": "A law punishes anyone found baptizing again, so that the sect of the Donatists or Montanists may not defile God's grace, by seizure of all his property.",
+     "reference": "Theodosian Code XVI.6.4, cic/texts/codex-theodosianus_latinlibrary.txt lines 7295"
+    },
+    {
+     "when": "22 February 407",
+     "text": "A law says the Manichees, Phrygians and Priscillianists are pursued with severity, and that this kind of people is to have nothing in common with others in customs or in laws.",
+     "reference": "Theodosian Code XVI.5.40, cic/texts/codex-theodosianus_latinlibrary.txt lines 7146-7156"
+    },
+    {
+     "when": "21 February 410",
+     "text": "A law says Montanists and Priscillianists are not admitted to the oath of military service.",
+     "reference": "Theodosian Code XVI.5.48, cic/texts/codex-theodosianus_latinlibrary.txt lines 7178"
+    },
+    {
+     "when": "31 October 415",
+     "text": "A law says Montanists have no right to meet, hold services, or make clergy, on pain of deportation, and that any buildings of theirs are given to the church.",
+     "reference": "Theodosian Code XVI.5.57, cic/texts/codex-theodosianus_latinlibrary.txt lines 7224-7228"
+    },
+    {
+     "when": "9 April and 8 June 423",
+     "text": "Laws deny to the Manichees and Phrygians, whom they call Pepyzites or Priscillianists, everything the general laws have forbidden. They punish with the seizure of goods and exile those who differ from everyone on Easter.",
+     "reference": "Theodosian Code XVI.5.59 and XVI.10.24, cic/texts/codex-theodosianus_latinlibrary.txt lines 7246, 7490",
+     "note": "The second law names those who differ on Easter apart from the Pepyzites; it does not say they are the same people."
+    },
+    {
+     "when": "30 May 428",
+     "text": "A law forbids the Montanists, among many other sects, to gather or pray anywhere on Roman soil.",
+     "reference": "Theodosian Code XVI.5.65, cic/texts/codex-theodosianus_latinlibrary.txt lines 7262"
+    },
+    {
+     "when": "date unknown",
+     "text": "A canon attached to a council at Constantinople says that Montanists, who are here called Phrygians, are received as heathen when they turn to orthodoxy.",
+     "reference": "Council of Constantinople, canon 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 14988-14994",
+     "note": "The translation's note puts this canon decades after 381."
+    }
+   ]
+  },
+  {
+   "when": "500s, under Justinian",
+   "headline": "Justinian orders them to give up their faith, and in Phrygia they burn themselves in their churches",
+   "lines": [
+    {
+     "when": "537",
+     "text": "A law of Justinian says Jewish people, Samaritans and Montanists among the town councillors must keep all the duties of the council, with none of its honors or privileges.",
+     "reference": "Justinian, Novel 45, cic/texts/justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895.txt lines 58977-58981, 58993-58994, 59136-59138, 59365-59372"
+    },
+    {
+     "when": "18 March 545",
+     "text": "A law of Justinian forbids an orthodox owner of an estate on which a church stands to hand it over to a Jewish person, a Samaritan, a pagan, a Montanist, an Arian or another heretic.",
+     "reference": "Justinian, Novel 131.14, cic/texts/justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895.txt lines 136456-136459, 136647-136648"
+    },
+    {
+     "when": "date unknown",
+     "text": "Procopius says Justinian orders the Montanists and others whose teachings are called heresies to give up their beliefs for the established faith, and threatens those who refuse with losing the right to leave their property to their wives and children. He says the emperor then seizes the property of their churches and sends agents everywhere to force a change of faith.",
+     "reference": "Procopius, Secret History XI, cic/texts/procopius_secret-history_athenian-society1896.txt lines 2164-2173, 2184-2195",
+     "note": "Procopius was hostile to Justinian, and says he wanted blood and riches."
+    },
+    {
+     "when": "date unknown",
+     "text": "In Phrygia the Montanists shut themselves inside their churches, set them alight and die in the flames.",
+     "reference": "Procopius, Secret History XI, cic/texts/procopius_secret-history_athenian-society1896.txt lines 2195-2198"
+    },
+    {
+     "when": "date unknown",
+     "text": "John of Asia burns their house at Pepuza on the emperor's order. A marble chest marked as holding Montanus and his women is found there, and the bones are burned. The Montanists wail and weep, saying now the world is ruined and will perish. Their books are found and burned too, and the house is purified and made a church.",
+     "reference": "Michael the Syrian, Chronicle, retelling John of Ephesus, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 20584-20653",
+     "note": "A report kept by Michael the Syrian, who wrote some six hundred years later. The charge in the same passage that they killed Christians is his source's alone.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "under Justin, before the burning",
+     "text": "Their followers spread the report that Montanus's bones drive out demons. The emperor writes to the local bishop, who has the bones of Montanus and his women dug up to burn them. The Montanists come to the bishop at night and give him five hundred gold darics to carry them away.",
+     "reference": "Michael the Syrian, Chronicle, retelling John of Ephesus, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 20662-20675",
+     "note": "The writer calls the report of the bones false."
+    }
+   ]
+  },
+  {
+   "when": "About 600",
+   "headline": "A bishop of Rome rules on their baptism",
+   "lines": [
+    {
+     "when": "about 600, while Gregory was bishop of Rome (590-604)",
+     "text": "Gregory the Great, writing to bishops in Iberia, rules that the Cataphrygians are baptized when they come to the church. He says they believe a certain bad man, Montanus, to be the Holy Spirit, and that what they received was not baptism in the name of the Trinity.",
+     "reference": "Gregory the Great, letter to Quiricus and the bishops in Iberia, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 8035-8042",
+     "note": "Athanasius says they used the Names, and Basil says they baptized into Montanus or Priscilla.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "700s, under the emperor Leo III",
+   "headline": "A last report: forced baptism, and they burn themselves alive",
+   "lines": [
+    {
+     "when": "under the emperor Leo III, in the 700s",
+     "text": "Theophanes writes that the emperor forced the Montanists to receive baptism, and that, foretelling their own end, they went into the houses given to their faith on an appointed day and burned themselves alive.",
+     "reference": "Theophanes, Chronicle, cic/texts/theophanes-confessor_chronographia-pg108-grc-lat_migne1863.txt lines 72454, 72598-72600",
+     "note": "A later writer, about a century after the event."
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "When it began. The anonymous writer says it began when Gratus was proconsul of Asia, and gives no year. Epiphanius says about the nineteenth year of Antoninus Pius, around 156 or 157. Jerome's Latin Chronicle says the eleventh year of Marcus Antoninus, around 171 or 172. Apollonius wrote in the fortieth year after Montanus began, which does not settle it. Epiphanius also counts about 290 years from then to his own day, about 375, a count that agrees with neither date.",
+  "The letter from Gaul. Eusebius says the churches of Gaul sent their judgment on the followers of Montanus to Asia and Phrygia and to the bishop of Rome, but he does not give it.",
+  "What they believed about God. Tertullian says the quarrel was not over God or Christ. Hippolytus allows that they confess God the Father and Creator as the church does, and receive what the Gospel says of Christ. He says some of them followed Noetus in making the Father the Son. Filastrius says they confess Father, Son and Spirit and await the resurrection of the flesh. Epiphanius says they think as the catholic church does of Father, Son and Holy Spirit. He then reads oracles of Montanus in which God speaks in the first person, among them the oracle of the lyre, as claims to be God. Jerome says they force the Trinity into one person.",
+  "Who the Paraclete spoke through. Eusebius says some boasted that Montanus was the Paraclete. Cyril of Jerusalem says Montanus called himself the Holy Spirit, and Didymus gives an oracle, \"I am the Father, and the Son, and the Paraclete,\" which differs from Epiphanius's wording. Basil says they gave the title to Montanus and Priscilla. Tertullian says the Paraclete spoke through the prophets, and through the prophetess Prisca.",
+  "Apollonius's charges. He says Montanus taught that marriages be dissolved, made laws for fasting, appointed collectors of money, took gifts as offerings and paid his preachers. He says the prophetesses left their husbands, and that a prophetess took gold, silver and costly clothes. He says Themiso bought his way out of prison and wrote a letter to the churches as if he were an apostle. He says Alexander, honored by them as a martyr, had been condemned as a robber. These are an opponent's charges. Jerome, much later, says two rich and high-born women bribed many churches.",
+  "Other bishops who tried. The anonymous writer names Zoticus of Comana and Julian of Apamea, and Apollonius says Zoticus tried at Pepuza; Eusebius takes the two Zoticuses to be one man. A letter of Serapion of Antioch carries the signature of a bishop of Debeltum in Thrace, who swears that Sotas of Anchialus wanted to cast the demon out of Priscilla and was not allowed. The line does not call Sotas a bishop.",
+  "Martyrs. The anonymous writer says they claimed many martyrs, and that at Apamea on the Maeander martyrs from the church would not die in fellowship with theirs. In the prison at Smyrna in 250, the Greek account of Pionius names a man of the sect of the Phrygians, Eutychian, and one Latin copy gives that sect to the woman Macedonia. Neither says why the prisoner was held or what became of him or her.",
+  "Rome. Only Tertullian tells it. A bishop of Rome, whom he does not name, acknowledged the prophetic gifts of Montanus, Prisca and Maximilla and sent his letter of peace to the churches of Asia and Phrygia. Praxeas then pressed false charges and the authority of the bishop's predecessors, and the bishop recalled it.",
+  "Oracles Tertullian keeps. Through Prisca, he says, the Spirit taught that purity brings visions and voices, and said of some people that they are flesh and hate the flesh. An oracle of the Spirit urged believers to die as martyrs, not on beds or in fevers. He also says that, as their prophecy foretold, a city hung in the sky over Judea every morning for forty days, a wonder in his own voice. He says an angel told a sister of his congregation in her sleep how far a veil should reach.",
+  "Maximilla's oracle of the end. Epiphanius gives it, writing about two centuries later. Holl's print of his Greek reads no prophet after her; Oehler's print reads no prophetess.",
+  "Which prophetess saw Christ at Pepuza. Epiphanius says Quintilla or Priscilla, and he cannot say which. Augustine names both. Augustine adds that others call Pepuza not a town but the estate of Montanus and his prophetesses, and Filastrius calls it their estate.",
+  "Women among them. Epiphanius says that in a branch of his own day, the Quintillians, also called Pepuzians, women were bishops and presbyters, and seven virgins dressed in white came into their church with lamps to prophesy. He says their women were called prophetesses, though he is not sure whether this was among them or among the Phrygians. Augustine says the Pepuzians gave women the priesthood. Both write of that branch.",
+  "A charge of child murder. Cyril of Jerusalem says Montanus killed small children for their mysteries. Epiphanius says they are said to prick a child with bronze needles at a feast and take its blood. Jerome prefers not to believe it, Theodoret says they deny it and call it slander, and Cyril himself says the same charge was laid on all Christians in time of persecution.",
+  "How they baptized. Basil says they baptized into Montanus or Priscilla and refuses their baptism. Athanasius says they used the Names of the Father, Son and Spirit. Gregory the Great says they did not baptize in the name of the Trinity. Filastrius charges that they baptized the dead. Firmilian says bishops gathered at Iconium confirmed that heretics cannot baptize, and the council at Laodicea and a canon at Constantinople had those who came from them baptized. A law of 405 punishes the sect for baptizing again.",
+  "Their order and seasons. Jerome says they put the patriarchs of Pepuza first, then those they call koinonoi, and bishops third, and kept three Lents a year. Sozomen says some kept two weeks, and that a bishop served even a village among the Montanists of Phrygia.",
+  "Where they were found. Epiphanius says the whole church at Thyatira once went over to them, and no other held source speaks of it; he gives no date. Jerome says Ancyra still held Cataphrygians in his day. Epiphanius places them in Cappadocia, Cilicia and, most of all, Constantinople.",
+  "What they were called. They called it the new prophecy, and themselves the Spiritual. Others called them Phrygians, Cataphrygians, Pepuzians, Montanists, Priscillianists and Quintillians. Epiphanius says they were called Tascodrugites for putting a forefinger on the nose in prayer, and cannot say whether the name belongs to them or to the next sect. He says the Artotyrites are so called for setting bread and cheese in their rites. Jerome lists his peg-nose people apart from the Cataphrygians, as the law of 428 lists the Tascodrogites apart from the Montanists.",
+  "Their own books. Hippolytus says they had countless books. Theodoret says their prophecies were honored above the Gospel, and Epiphanius says they accepted all Scripture. None of the books is held. A chronicle says their books were burned at Pepuza.",
+  "Tertullian. Jerome says envy and abuse by the Roman clergy drove Tertullian to Montanus. Tertullian says recognizing and defending the Paraclete separated his side from the Psychics. Augustine says the Tertullianists of Carthage dwindled and went over to the catholic church some years before he wrote.",
+  "What Hippolytus charged. He says they set the women above the apostles and every gift of grace, and that some of them said something greater than Christ had come to be in the women. Tertullian says the prophets preach no other God and do not cut Christ off from God.",
+  "The editor of the Passion of Perpetua and Felicitas. He honors prophecies and new visions. Whether he, or the martyrs, belonged to the new prophecy, the sources do not say.",
+  "The end. Procopius says Justinian ordered them to give up their faith, sent agents to force it, and that in Phrygia they shut themselves in their churches, set them on fire and died. A chronicle written some six hundred years later says John of Asia burned their house at Pepuza, and the bones of Montanus and his women, on the emperor's order. Theophanes says the emperor Leo III forced them into baptism, and that they burned themselves alive in their houses on a day they had foretold for their end. The first is from a writer of the time who was hostile to Justinian; the others come long after."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Psychics",
+   "printed": "a psychicis",
+   "work": "Tertullian, Against Praxeas 1, ed. Kroymann",
+   "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt",
+   "lines": "11746",
+   "englishPrinted": "carnally-minded",
+   "englishFile": "cic/texts/anf03_tertullian.xml",
+   "englishLines": "51075",
+   "secondReading": "checked at card"
+  },
+  {
+   "modern": "Now the world is ruined and will perish.",
+   "printed": "Maintenant, disaient-ils, le monde est ruiné et va périr.",
+   "work": "Michael the Syrian, Chronicle, retelling John of Ephesus, tr. Chabot",
+   "file": "cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt",
+   "lines": "20650-20651",
+   "uncertain": "The French is Chabot's translation of a Syriac chronicle written some six hundred years after the events; the Syriac is not held.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Look, a human being is like a lyre, and I swoop over it like a plectrum. The human being sleeps, and I stay awake. Look, it is the Lord who puts people's hearts out of themselves and gives people a heart.",
+   "printed": "ἷδού, ὃ ἄνϑρωπος ὡσεὶ λύρα χἀγὼ ἐφίπταμαι ὡσεὶ πλῆκτρον: 6 ἄνθρωπος χοιμᾶται χἀγὼ γρηγορῶ.",
+   "work": "Epiphanius, Panarion 48.4, ed. Holl",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+   "lines": "17401-17402",
+   "uncertain": "Spelled as the scan of Holl's print reads, with 6 for ὁ and χ for κ. The scan breaks the saying with a page of notes: its last sentence stands at lines 17452-17453 and reads, as scanned, ἰδού, χύριός ἐστιν. ὁ ἐξιστάνων καρδίας ἀνθρώπων χαὶ διδοὺς καρδίαν ἀνϑρώποιςς. Oehler's print, in cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 1691-1695, reads ἵπταμαι for ἐφίπταμαι.",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "I am the Lord God Almighty, dwelling in a human being.",
+   "printed": "χύριος ὃ ϑεὸς ὃ παντοχράτωρ χαταγινόμενος ἐν ἀνϑρώπῳ",
+   "work": "Epiphanius, Panarion 48.11, ed. Holl",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+   "lines": "18091",
+   "uncertain": "Spelled as the scan reads, with χ for κ. The saying opens with ἐγὼ (I) at the end of line 18089, and a line of scan noise stands between it and the words printed here. Epiphanius introduces it with the words the same Montanus adds.",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "I am driven away from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power.",
+   "printed": "I am driven away from the sheep like a wolf. I am not a wolf. I am word and spirit and power.",
+   "work": "The anonymous writer against the Montanists, in Eusebius, Church History V.16.17, tr. McGiffert",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "29849-29852",
+   "uncertain": "The Greek of this book of Eusebius is not held. A second English, in Ante-Nicene Fathers 7 at line 11336, gives the same saying in other words.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Do not listen to me; listen to Christ.",
+   "printed": "ἐμοῦ μὴ ἀκούσητε, ἀλλὰ Χριστοῦ ἀχούσατες",
+   "work": "Epiphanius, Panarion 48.12, ed. Holl",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+   "lines": "18259-18260",
+   "uncertain": "Spelled as the scan reads: ἀχούσατες stands for ἀκούσατε.",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "Today there is a sister among us who has been given gifts of revelation. She receives them in the Spirit, in ecstasy, during the Sunday services in church. She talks with angels, and sometimes with the Lord.",
+   "printed": "est hodie soror apud nos reuelationum 20 charismata sortita, quas in ecclesia inter dominica sollemnia per ecstasin in spiritu patitur; conuersatur cum angelis, aliquando etiam cum domino",
+   "work": "Tertullian, On the Soul 9, ed. Reifferscheid and Wissowa",
+   "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+   "lines": "17469-17472",
+   "uncertain": "The 20 inside the sentence is the edition's own line number, printed in the margin of the scan.",
+   "englishPrinted": "We have now amongst us a sister whose lot it has been to be favoured with sundry gifts of revelation, which she experiences in the Spirit by ecstatic vision amidst the sacred rites of the Lord’s day in the church: she converses with angels, and sometimes even with the Lord",
+   "englishFile": "cic/texts/anf03_tertullian.xml",
+   "englishLines": "15805-15809",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "in Christ Jesus there is neither male nor female.",
+   "printed": "ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε ἄρσεν οὔτε ϑῆλυς",
+   "work": "Epiphanius, Panarion 49.2, ed. Holl",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+   "lines": "18834",
+   "uncertain": "Spelled as the scan reads: ϑῆλυς for θῆλυς, with the scan's line number 10 before the line. Said of the Quintillian branch.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Christ came to me in the form of a woman, clothed in a bright robe. He put wisdom into me, and revealed to me that this place is holy, and that here Jerusalem will come down from heaven.",
+   "printed": "ἐν ἰδέᾳ, φησί, γυναικός, ἐσχηματισμένος ἐν στολῇ λαμπρᾷ ἦλθε πρός με Χριστὸς χαὶ ἐνέβαλεν ἐν ἐμοὶ τὴν σοφίαν χαὶ ἀπεχάλυψέ μοι τουτονὶ τὸν τόπον εἶναι ἅγιον χαὶ ὧδε τὴν Ἱερουσαλὴμ ἐκ τοῦ οὐρανοῦ χατιένγαις",
+   "work": "Epiphanius, Panarion 49.1, ed. Holl",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+   "lines": "18758-18764",
+   "uncertain": "Spelled as the scan of Holl's print reads: χαὶ, ἀπεχάλυψέ and χατιένγαις stand for καὶ, ἀπεκάλυψέ and κατιέναι, the last broken across two lines. Oehler's print, lines 3281-3287, gives the same words, with τύπον for τόπον, and its Latin, hunc locum sanctum esse, confirms the place.",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "will lead you into all truth",
+   "printed": "He shall lead you into all truth",
+   "work": "Augustine, Reply to Faustus the Manichaean 32.17, tr. Stothert",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "lines": "9136",
+   "uncertain": "The Latin is not held. Augustine gives the words as the Cataphrygians used them.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "in part",
+   "printed": "in part",
+   "work": "Augustine, Reply to Faustus the Manichaean 32.17, tr. Stothert",
+   "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "lines": "9137",
+   "uncertain": "The Latin is not held. The words are Paul's, as Augustine says the Cataphrygians read them.",
+   "secondReading": "checked at card"
+  },
+  {
+   "modern": "The church can forgive sins, but I will not do it, so that they do not commit others too.",
+   "printed": "potest ecclesia donare delictum, sed non faciam, ne et alia delinquant",
+   "work": "Tertullian, On Modesty 21, ed. Reifferscheid and Wissowa",
+   "file": "cic/texts/tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+   "lines": "15213-15214",
+   "englishPrinted": "The Church has the power to forgive sins; but I will not do it, lest they commit others withal.",
+   "englishFile": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "englishLines": "9471-9473",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "lions in peace, deer in battle.",
+   "printed": "in pace leones, in praelio cervos",
+   "work": "Tertullian, The Chaplet 1, ed. Oehler",
+   "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+   "lines": "40975-40976",
+   "uncertain": "Spelled as the scan of Oehler's print reads, which carries stray marks around the words.",
+   "englishPrinted": "lions in peace, deer in the fight",
+   "englishFile": "cic/texts/anf03_tertullian.xml",
+   "englishLines": "7739",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Do not seek to die in bridal beds, or in miscarriages, or in soft fevers, but to die the martyr's death, so that he who suffered for you may be glorified.",
+   "printed": "seek not to die on bridal beds, nor in miscarriages, nor in soft fevers, but to die the martyr’s death, that He may be glorified who has suffered for you.",
+   "work": "Tertullian, On Flight in Persecution 9, tr. Thelwall",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "lines": "11463-11466",
+   "uncertain": "The Latin of On Flight in Persecution is not held; the rendering is made from this English.",
+   "secondReading": "minor"
+  }
+ ],
+ "toldElsewhere": [
+  {
+   "piece": "Tertullian's own life, his turn to the new prophecy, and the Tertullianists and their end at Carthage",
+   "home": "The page on Tertullian"
+  },
+  {
+   "piece": "The bishop of Rome and Praxeas, and the recalled letter of peace",
+   "home": "A story of its own, or the page on the teaching"
+  },
+  {
+   "piece": "Gaius's dialogue with Proclus at Rome, and Proclus on the tomb of Philip's daughters",
+   "home": "A story of its own, or the card of a Roman entry"
+  },
+  {
+   "piece": "The letter from the churches of Gaul",
+   "home": "The story of Lyons and Vienne"
+  },
+  {
+   "piece": "What the Paraclete taught about God",
+   "home": "The page on the teaching"
+  },
+  {
+   "piece": "Easter by the sun",
+   "home": "The page on the teaching"
+  },
+  {
+   "piece": "Baptizing again those who left them",
+   "home": "The page on the teaching"
+  },
+  {
+   "piece": "The Passion of Perpetua and Felicitas, and its editor's words on new visions",
+   "home": "The story of Perpetua"
+  }
+ ]
+}
