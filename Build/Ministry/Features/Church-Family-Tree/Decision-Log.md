@@ -7377,3 +7377,7 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 **Why.** The first chunks do not depend on his open question; the lives of Marillac already held quote her letters, which are the first-hand voice, and the law question is settled either way; a Heidelberg scan costs one browser visit and the rule asks for another scan first; reversing the four calls would lose sources the engines need.
 
 **Not changed.** The disk ruling of the same date stands: the Library keeps growing, nothing is trimmed.
+
+## 2026-12-05 — E79-1 search names done
+
+**Done.** Six rows added (Great Awakening, Second Great Awakening, Cane Ridge, Chaldean Catholic Church on two entries, John of Leiden), data release 59. Opus round 1 held four rows whose basis did not show the link; they and the rest are in Open-Gaps 513.

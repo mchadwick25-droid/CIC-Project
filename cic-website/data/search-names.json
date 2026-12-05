@@ -373,6 +373,72 @@
     "lines": "38268-38270",
     "text": "call themselves Cathari."
    }
+  },
+  {
+   "name": "Great Awakening",
+   "kind": "other name",
+   "entry": "the-evangelical-awakening-in-new-england",
+   "basis": {
+    "source": "library",
+    "file": "cic/texts/meyer-jacob_church-and-state-in-massachusetts-1740-1833_1930.txt",
+    "lines": "1182-1186",
+    "text": "Following that decline came the Great Awakening in America and the Methodist movement in the mother country. The revival in America seems to have begun in Northampton in the Connecticut valley in the church of the Reverend Jonathan Edwards."
+   }
+  },
+  {
+   "name": "Second Great Awakening",
+   "kind": "other name",
+   "entry": "the-second-great-awakening-and-camp-meeting-worl",
+   "basis": {
+    "source": "tree",
+    "entry": "the-second-great-awakening-and-camp-meeting-worl",
+    "field": "informalName",
+    "text": "The Second Great Awakening"
+   }
+  },
+  {
+   "name": "Cane Ridge",
+   "kind": "other name",
+   "entry": "the-second-great-awakening-and-camp-meeting-worl",
+   "basis": {
+    "source": "tree",
+    "entry": "the-second-great-awakening-and-camp-meeting-worl",
+    "field": "longDescription",
+    "text": "At Cane Ridge in August 1801 the crowd was estimated at anywhere from ten to twenty thousand people"
+   }
+  },
+  {
+   "name": "Chaldean Catholic Church",
+   "kind": "other name",
+   "entry": "church-of-the-east-schism-of-1552",
+   "basis": {
+    "source": "tree",
+    "entry": "church-of-the-east-schism-of-1552",
+    "field": "legacy",
+    "text": "It became the Chaldean Catholic Church, today the largest Christian body in Iraq."
+   }
+  },
+  {
+   "name": "Chaldean Catholic Church",
+   "kind": "other name",
+   "entry": "church-of-the-east-chaldean-consolidation",
+   "basis": {
+    "source": "tree",
+    "entry": "church-of-the-east-chaldean-consolidation",
+    "field": "relationsSummary",
+    "text": "John Hormizd was confirmed as Chaldean patriarch in 1830, consolidating the modern Chaldean Catholic Church as a single body in communion with Rome."
+   }
+  },
+  {
+   "name": "John of Leiden",
+   "kind": "spelling",
+   "entry": "the-anabaptist-movements",
+   "basis": {
+    "source": "tree",
+    "entry": "the-anabaptist-movements",
+    "field": "documentedStories.1.text",
+    "text": "Jan van Leiden, a tailor from Leiden, took his place"
+   }
   }
  ]
 }
