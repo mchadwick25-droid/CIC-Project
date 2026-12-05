@@ -8,7 +8,7 @@ For the card writer: what this brief's work turned up that the card may not hold
   - The year: about 157 (Epiphanius, R34) or about 171 or 172 (Jerome's *Chronicle*, R33). Epiphanius' count of 290 years to his own day (R64) agrees with neither.
   - Gratus' proconsulship gives no year (R1). Apollonius wrote in "the fortieth year" (R24).
   - Apolinarius of Hierapolis wrote against them at the beginning (R28). Serapion's letter carries the bishops' signatures, one from a bishop of Debeltum in Thrace (R26, R27).
-  - The rumor that Montanus and Maximilla hanged themselves, with its teller's own "perhaps … perhaps not" (R9). Part 1 points to it: "and told worse stories of the founders".
+  - The rumor that Montanus and Maximilla hanged themselves, with its teller's own "perhaps … perhaps not" (R9). The brief leaves it out (Told elsewhere).
 - **People and charges from the first generations.**
   - Theodotus, their "first steward", and the rumor of his fall (R10).
   - Themiso's release from prison, the charge that he paid for it, and his general letter (R21).
@@ -16,7 +16,7 @@ For the card writer: what this brief's work turned up that the card may not hold
   - Apollonius' questions on dyed hair, dice and usury (R23).
   - Jerome's later charge that the prophetesses were rich and high-born and bribed churches (R125).
   - Alcibiades' book that a prophet should not speak in ecstasy, and their written reply (R16). The opponent's fuller argument against ecstasy (R100).
-  - Apollonius on collectors of money, offerings and paid preachers (R18), and his charge that the prophetess took gold, silver and costly garments (R20). Both are folded in the brief into "Opponents charged them with greed".
+  - Apollonius on collectors of money, offerings and paid preachers (R18), and his charge that the prophetess took gold, silver and costly garments (R20). Part 1 tells the paid preachers and the gold, silver and costly clothes as one opponent's charge.
 - **Other witnesses.**
   - Origen says some asked whether they were a heresy or a schism (R103). His wording of their prophets' boast of purity, no wife and no wine (R104) is not their own oracle.
   - The persecutor's claim, in the *Acts of Achatius*, that the Cataphrygians had turned to his rites under Decius (R105). The claim is his alone.
@@ -34,12 +34,12 @@ For the card writer: what this brief's work turned up that the card may not hold
   - Montanus' oracle that the righteous will shine a hundred times brighter than the sun (R112), and Maximilla's that the Lord sent her "willing or not" (R68). Part 2 points to them: "Opponents kept about a dozen such sayings."
   - Prisca's oracle "They are flesh, and they hate the flesh" (R39).
 - **Prophecy at Carthage, at Rome and in Asia, each with its pointing clause in the brief.**
-  - Tertullian's report of a city seen in the sky over Judea, as a sign foretold by the new prophecy (R46). It is his wonder. With his claim that women prophesied among them (R109): "Tertullian wrote of other visions and signs among them."
-  - The angel who showed a sister at Carthage, in her sleep, how far a veil should reach (R108), in Tertullian's report: "Tertullian tells of other visions on such things."
+  - Tertullian's report of a city seen in the sky over Judea, as a sign foretold by the new prophecy (R46). It is his wonder. With his claim that women prophesied among them (R109). The brief leaves both out.
+  - The angel who showed a sister at Carthage, in her sleep, how far a veil should reach (R108), in Tertullian's report. The brief leaves it out.
   - The bishops Zoticus of Comana and Julian of Apamea, whose mouths, the opponent says, the followers of Themiso "muzzled" (R11): "Bishops tried more than once to test Maximilla's spirit."
   - The blessed Sotas "in Anchialus", who wished to cast the demon out of Priscilla, and "the hypocrites" who did not let him, as sworn by Aelius Publius Julius, bishop of Debeltum in Thrace (R27). The old line does not call Sotas a bishop. This is about Priscilla, not Maximilla, and an exorcism, not a test: "Another opponent told of an attempt to drive a demon out of Priscilla."
   - Proclus on the tomb of Philip's daughters at Hierapolis (R32): "Their leader at Rome argued the same." He argues from the tomb, not from Scripture.
-  - Epiphanius' report of seven virgins in white carrying lamps to prophesy, with his doubt about which group kept the custom (R73): "The reports tell of other customs among their women."
+  - Epiphanius' report of seven virgins in white carrying lamps to prophesy, with his doubt about which group kept the custom (R73). The brief leaves it out.
 - **Names and customs.**
   - The names others gave them: Phrygians, Cataphrygians, Pepuzians, Priscillianists, Quintillians.
   - Tascodrugites and the finger on the nose, which Epiphanius cannot place (R70, R89).
@@ -53,7 +53,7 @@ For the card writer: what this brief's work turned up that the card may not hold
   - The prisoner at Smyrna in 250 (R102, R130): the Greek names Eutychian as the one of their sect, and one Latin copy gives the sect to the woman Macedonia. Neither says why the prisoner was held or what became of him.
   - Thyatira, where Epiphanius says the whole church once went over to them (R114). The claim is his, and he gives no date.
   - Ancyra still holding Cataphrygians in Jerome's day (R128).
-- **Law and the end. Part 1 points here: "Law after law pressed them."**
+- **Law and the end. Part 1 says only: "Emperors passed law after law against them."**
   - Constantine's edict taking their meeting houses, and Sozomen's word that Phrygia and its neighbors were spared, where they were many (R60, R61).
   - Laws of 383, 398, 405, 407, 410, 415 and 423 (R89, R85, R88, R118, R86, R87, R119).
   - Justinian's law of 537 on town councillors (R106): all the duties, none of the honors.
@@ -64,6 +64,33 @@ For the card writer: what this brief's work turned up that the card may not hold
 - **Tertullian and the *Passion of Perpetua*.**
   - Jerome's motive for Tertullian's turn (R82), and Augustine's report of Tertullian's later break and of the Tertullianists' end at Carthage (R91).
   - The *Passion of Perpetua*'s editor (R54). Whether he belonged to them, the sources do not say.
+
+## Told elsewhere
+
+Every piece the brief leaves out, with its one home. The brief does not point to these: the card does. Homes are taken from the plan's out table.
+
+| A piece of the record | Rows | Its one home | Home exists? |
+|---|---|---|---|
+| Tertullian's own life, the Tertullianists and their end at Carthage | R82, R91, R127, S8 | Tertullian person brief | Not checked |
+| The bishop of Rome and Praxeas | R42 | Story brief, or the teaching segment | Not checked |
+| Gaius' dialogue with Proclus, and Proclus on the tomb of Philip's daughters at Hierapolis | R31, R32 | Story brief, or a Roman entry's card | Not checked |
+| The Gallic letter | R30 | Lyons and Vienne story brief | Not checked |
+| The Paraclete's teaching on God | R44, R45, R59, R81 | Teaching segment | Not checked |
+| Easter by the sun | R93, R119 | Teaching segment | Not checked |
+| Rebaptism | R57, R76, R77, R78, R88, R117, R124 | Teaching segment | Not checked |
+| The *Passion of Perpetua*'s editor | R54 | Perpetua story brief | Not checked |
+| Two further oracles | R112, R68 | Card | Card |
+| Other bishops who tried to test Maximilla, Zoticus of Comana and Julian of Apamea | R11 | Card | Card |
+| A Montanist at Rome pressing Marcella with Philip's daughters and Agabus (Jerome's forecast) | R79 | Card | Card |
+| The city seen in the sky; women prophesying at Carthage | R46, R109 | Card, and the Tertullian brief | Card |
+| The angel and the veil, as Tertullian's report | R108 | Card, and the Tertullian brief | Card |
+| The lamp-bearing virgins, with Epiphanius' doubt | R73 | Card | Card |
+| The Smyrna prisoner (the copies differ on which one), Thyatira (one opponent, undated), Ancyra in Jerome's day | R102, R130, R114, R128 | Card | Card |
+| The laws one by one: Constantine's edict and Phrygia spared, 383 to 423, 537 | R60, R61, R85-R89, R118, R119, R106 | Card | Card |
+| The rumor that Montanus and Maximilla hanged themselves, doubted by its own teller | R9 | Card | Card |
+| Collectors of money and gifts called offerings | R18 | Card | Card |
+| Pepuza's patriarchs above bishops | R80 | Card | Card |
+| The war that did not come; the husbands, with both sides | R13, R19 | Card | Card |
 
 ## Sources this brief stands on
 
