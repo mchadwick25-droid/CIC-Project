@@ -7584,22 +7584,22 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not yet tested.** The estimate of about 1.7 million tokens a brief. The first brief run in this order tests it.
 
-## Brief engine change order: the brief tells and never points; bar 29 (Mark)
+## Brief engine change order: one pointer a part, the rest in the supporting document; bar 29 (Mark)
 
 **Date:** 2026-12-05
 
 **What came to Mark.** An outside review of the new Montanism brief flagged three sentences as interruptions: "who has his own page", "a teaching told in its own place", and "The reports tell of other customs among their women". Each was a pointing clause that bar 29 required for a piece the brief leaves out. Mark asked whether everything needs pointing when the supporting document is attached.
 
-**Ruling.** No. Mark: "agreed, write the change order".
+**Ruling.** Not everything. Mark: "i dont mind a limited numer of pointers as it shows rigor, but not everything". Offered (a) at most one pointer in each part, woven into a sentence that also tells something, to a home that exists, (b) up to two, or (c) no fixed number, he chose (a).
 
 **What changed.**
-- `Engine/Bar.md`, line 29. Old: "A piece told in full whose home is another brief; or a piece left out with no clause that points to its home." New: "A piece told in full whose home is another brief; a sentence only pointing elsewhere; a piece left out with no home listed."
-- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. The brief tells and never points. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list no longer gets a clause in the brief.
+- `Engine/Bar.md`, line 29. Old: "A piece told in full whose home is another brief; or a piece left out with no clause that points to its home." New: "A piece told in full whose home is another brief; a pointer outside `Length.md`'s rule; a piece left out with no home listed."
+- `Engine/Length.md`: every piece left out goes to its one home, listed in the handover. A part may point once, to the home a listener would most want to follow, inside a sentence that also tells something, and only where that home exists. What a listener needs in order not to be misled is still spoken (bar 22). A piece on the waiting list gets no clause in the brief.
 - `Engine/templates/Card-Handover.md`: a new section, Told elsewhere, with each piece, its rows and its home.
-- `Engine/steps/write.md`: the author fills that section. `Engine/steps/card.md`: the card carries the list under Connections.
+- `Engine/steps/write.md`: the author fills that section. `Engine/steps/card.md`: the card carries the list under Connections. `Engine/steps/claims-check.md`: the claims checker counts the pointers.
 
-**Why.** The pointing clause was there so that nothing left out is lost and the listener knows more exists. The card and the page's links do both. Spoken aloud, a pointer tells the listener nothing about the subject.
+**Why.** A pointer in every gap interrupts the telling and tells the listener nothing about the subject. One in a part shows there is more behind the brief. The card and the page's links carry the rest, so nothing left out is lost.
 
 **Replaces.** The line in this date's small-plan entry that the pointing clause is written in the brief.
 
-**For the two trial briefs.** Their pointing clauses come out, and the pieces go under Told elsewhere, when either brief next goes to its author.
+**For the two trial briefs.** Their pointing clauses are cut to one a part, and the other pieces go under Told elsewhere, when either brief next goes to its author.

@@ -2,7 +2,7 @@
 
 ## In by weight, out to its one home
 
-A piece is in the brief because their own record gives it weight. Every other piece goes to its one home, listed in the handover (`templates/Card-Handover.md`, Told elsewhere). The brief tells and never points: the card and the page's links carry what is told elsewhere. What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+A piece is in the brief because their own record gives it weight. Every other piece goes to its one home, listed in the handover (`templates/Card-Handover.md`, Told elsewhere). A part may point once, to the home a listener would most want to follow: inside a sentence that also tells something, and only where that home exists. The card and the page's links carry every other piece. What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
 
 | A piece of the record | Its one home |
 |---|---|
