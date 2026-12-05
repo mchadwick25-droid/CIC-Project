@@ -4,6 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
+match: yes
 
 1. **Retell it.**
 
@@ -20,6 +21,8 @@ Why the connection matters: he is a living chain. He joins the apostles (John) a
 4. **Did it talk down?** No. The sentences are linked and the thought is kept whole: Easter, the Valens case and the Christ-in-the-flesh dispute are told at adult level.
 
 5. **Did the narrator stay a witness?** Kept. The wonder of the fire is given as "His church wrote." The crowd's charge is given as the church's report. "Antichrist" and "firstborn of Satan" are Polycarp's words, and Marcion's teachers are described as "teachers the church rejected," so the narrator's own voice stays neutral. Irenaeus's claims are given to Irenaeus.
+
+6. **Does the retelling match Center.txt?** Yes. The center has three parts, and my retelling holds all of them: he held to the word handed down, he urged Philippi to mercy, honesty with money and endurance (the Valens case and the warning against greed), and he would not curse the King he had served for eighty-six years. The center is also told, almost word for word, as paragraph 2 of part one, well inside the first minute.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

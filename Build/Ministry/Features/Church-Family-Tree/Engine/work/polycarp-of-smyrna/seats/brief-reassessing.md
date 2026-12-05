@@ -2,6 +2,9 @@ seat: reassessing
 story_or_list: list
 whose: people
 part_one: whole
+talks_down: no
+witness: kept
+match: yes
 
 1. **Retell it.**
 
@@ -16,6 +19,8 @@ part_one: whole
 4. **Did it talk down?** No. The sentences are linked and adult. Hard sayings ("firstborn of Satan", "antichrist", eternal fire) are left in, not softened. I felt trusted with them.
 
 5. **Did the narrator stay a witness?** Kept. The wonder of the fire is told as "His church wrote". The crowd's charge is the church's report. The letter to Philomelium is named as a telling by people who saw it, and its reason ("a death that fit the gospel") is given as theirs. Nobody told me what to believe, and nothing was mocked. Two lines came close in the narrator's own voice: "Polycarp gave his long life to Christ and to the churches" sounds a little like praise, and "So Polycarp was betrayed by his own household" takes over the church's framing. Neither felt like preaching.
+
+6. **Does the retelling match Center.txt?** Yes. My retelling holds every piece of the center: a long life given to Christ and the churches, holding to the word handed down, the letter to Philippi on mercy and money, and refusing to curse the King he had served eighty-six years. Christ's endurance came through less clearly as a named theme. I took it from the anvil line and from the death, not from the letter. The center is close to word for word the second paragraph of part one. That explains why that paragraph sounded to me like a summary, which the following paragraphs then told again (see answer 2).
 
 | Bar | Sentence | What you heard |
 |---|---|---|

@@ -56,7 +56,8 @@
     "plan-fixes-2": 25000,
     "plan-seats-6": 134507,
     "plan-recheck": 170000,
-    "plan-recheck-second": 110000
+    "plan-recheck-second": 110000,
+    "author": 212203
   },
   "ordered": {
     "plan": 2

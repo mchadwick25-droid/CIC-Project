@@ -4,6 +4,7 @@ whose: people
 part_one: whole
 talks_down: no
 witness: kept
+match: yes
 
 1. **Retell it.**
 
@@ -18,6 +19,8 @@ Part two: as a very old man he was hunted when the crowd at Smyrna's games deman
 4. **Did it talk down?** No. Sentences are linked with reasons and contrasts ("Because of Valens", "Neither persuaded the other, yet...", "He could have escaped, but..."). The thoughts are kept whole, including the hard ones (the "firstborn of Satan" lines, the threat of eternal fire).
 
 5. **Did the narrator stay a witness?** Kept. The wonder of the fire is given as "His church wrote". The gospel shape of the death is given as how his church told it. The crowd's charge is quoted and attributed. The harsh words against Marcion and the false teachers are Polycarp's, in quotation. "The King he said he had served" keeps his claim as his. I heard no line where the narrator preached or debunked.
+
+6. **Center.txt.** Yes, it matches. My retelling holds every clause of the center: a long life given to Christ and the churches, holding to the word handed down, the Philippi letter's mercy, honesty with money and Christ's endurance, and the refusal to curse the King after eighty-six years. One remark from this seat: the brief's paragraph two is the center almost word for word. That is why it is told plainly in the first minute. It is also why it reads as a summary that the brief then tells again, which is the ground for my "list" answer in question 2.
 
 | Bar | Sentence | What you heard |
 |---|---|---|
