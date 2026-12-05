@@ -299,6 +299,10 @@ Where the surviving record is lopsided, and why:
 | "The synagogues persecuted the Christians" | Justin charges that Jewish teachers cursed believers in synagogues; the other side's words are not held | R100 |
 | Tertullian's common chest told as Rome's or as this period's | Told only as Carthage, about 197 | R106 |
 | "About ten apostatized" told without what followed | About ten gave way; the letter says many who had denied were brought back and confessed | R110, R113 |
+| "Christians met wherever each could" told of every city or of the whole period | Justin's answer at his trial at Rome, in his voice. His Apology says that at Rome on Sunday all gather "to one place" | R53, R50 |
+| Diognetus's lines (they love everyone and are persecuted; the soul in the body) given to the believer at Athens, or to Aristides | Diognetus's writer is unnamed and unplaced; the Athens writers are Athenagoras (the three charges) and Aristides (slaves, strangers, fasting) | R43-R45, R65, R66 |
+| "Give what each one wants" (Justin's collection) | Each gives what he chooses, as much as he wishes | R50 |
+| Lyons servants who "falsely accused" told without their fear | Fearing the tortures they saw, and urged on by soldiers, they made false charges | R78 |
 
 ## Not for the brief
 
