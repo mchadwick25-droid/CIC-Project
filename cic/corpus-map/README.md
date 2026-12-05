@@ -167,6 +167,7 @@ python cic/engine/passage_index.py "Romans 5:12" # who treats or cites it, with 
 python cic/engine/passage_index.py --readings "Acts 2:14a, 22-32; Ps 16"  # the same, for a pastor's list of readings
 python cic/engine/corpus_index.py --build       # (re)build cic/texts/INDEX.sqlite — NOT committed, see .gitignore
 python cic/engine/corpus_index.py "QUERY" [--entry ID] [--limit N]   # full-text search, ranked, with canonical addresses
+python cic/engine/shelf_leads.py ENTRY [--form F] [--exclude F]    # texts that name an entry but sit off its shelf: leads to open, not findings
 python cic/engine/corpus_coverage.py            # cic-website/data/corpus-coverage.json — Atlas-facing vendored-coverage feed
 ```
 
