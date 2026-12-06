@@ -1,12 +1,62 @@
 {
+  "readme": "One table for every voice (Alice and Daniel, eleven_multilingual_v2). tag: ruled = Mark said it; settled = one standard English way, drafted under his documentary-narrator rule and spot-checked; contested = held, never spoken, until Mark rules. voices: optional {voiceId: respelling} where one voice needs a different respelling. Rulings are quoted in the Decision-Log.",
   "paragraphPause": "[pause]",
   "entries": [
-    { "written": "Origen", "say": "OR-ih-jen", "form": "respelling" },
-    { "written": "Eusebius", "say": "yoo-SEE-bee-us", "form": "respelling" },
-    { "written": "Hexapla", "say": "HEK-suh-pluh", "form": "respelling" },
-    { "written": "Rufinus", "say": "roo-FY-nus", "form": "respelling" },
-    { "written": "Caesarea", "say": "sess-uh-REE-uh", "form": "respelling" },
-    { "written": "Decius", "say": "DEE-shus", "form": "respelling" },
-    { "written": "Nazianzus", "say": "naz-ee-AN-zus", "form": "respelling" }
+    {
+      "written": "Origen",
+      "say": "OR-ih-jen",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Eusebius",
+      "say": "yoo-SEE-bee-us",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Hexapla",
+      "say": "HEK-suh-pluh",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Rufinus",
+      "say": "roo-FY-nus",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Caesarea",
+      "say": "sess-uh-REE-uh",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Decius",
+      "say": "DEE-shus",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    },
+    {
+      "written": "Nazianzus",
+      "say": "naz-ee-AN-zus",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-11-12"
+    }
   ]
 }

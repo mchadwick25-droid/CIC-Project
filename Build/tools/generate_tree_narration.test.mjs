@@ -4,7 +4,7 @@ import path from 'path';
 import fs from 'fs';
 import os from 'os';
 import { levelAndEncode, parseEbur128Summary, LOUDNESS_TARGET_LUFS, MAX_BRIEF_ATTEMPTS, recordWhole, wholeManifestEntry, describeGain, pickAttempt, closestAttempt, reserveChars, CharCapReached, loudnessGain, applyGain, assembleBrief, recordChunk, chunkTextHash, chunkSettingsHash, writeCachedChunk, readCachedChunk, retakeCacheStatus, cacheDirFor, joinsPathFor, loadVoiceReferences, MAX_CHUNK_ATTEMPTS, TRUE_PEAK_CEILING_DBTP, splitParagraphs, chunkParagraphs, chunkRequestsFor, continuityFields, segmentFormatForTier, requireFfmpeg, tailKeepSeconds, equalPowerCrossfade, trimSegment, joinSegments, soundBounds, frameLevelsDb, floatToPcm16, pcm16ToFloat, recordChunked, describeChunks, wordCount, speechSeconds, WORDS_PER_MINUTE, CHUNK_MAX_SECONDS, JOIN_PAUSE_SECONDS, JOIN_LEAD_SECONDS, JOIN_CROSSFADE_SECONDS, SEGMENT_SAMPLE_RATE } from './generate_tree_narration.mjs';
-import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory, eraAudioId, eraRows } from './generate_tree_narration.mjs';
+import { readsAudioTags, parseArgs, requireApprovedRun, requirePaidSettings, parseVoiceSettings, parseOutputFormat, parseAudioTag, requestTextFor, applyPronunciations, pronunciationsUsed, loadPronunciations, lastSentenceStart, onlyIds, planNarration, synthesize, synthesizeWithCost, audioPathFor, audioDir, resolveVoiceId, narrationTextFor, defaultVoiceSettings, narrationFingerprint, recordingMatchesText, hasOwnWorldStory, eraAudioId, eraRows } from './generate_tree_narration.mjs';
 
 function movement(id, overrides = {}) {
   return { id, name: id, longDescription: `The story of ${id}.`, ...overrides };
@@ -1053,4 +1053,43 @@ test('eras: --eras is its own run and no census movement id can collide with an 
   assert.throws(() => parseArgs(['--eras', '--people']), /separate runs/);
   const census = JSON.parse(fs.readFileSync(new URL('../../cic-website/data/world-census.json', import.meta.url), 'utf-8'));
   assert.deepEqual(census.movements.map((m) => m.id).filter((id) => /^(era|river)-/.test(id)), []);
+});
+
+test('pronunciation list: every entry carries who set it and when; contested entries are held, not spoken', () => {
+  const list = loadPronunciations();
+  assert.ok(list.entries.every((e) => e.tag === 'ruled' && e.setBy === 'Mark' && e.date));
+  assert.deepEqual(list.held, []);
+  const file = path.join(os.tmpdir(), `pron-${process.pid}.json`);
+  fs.writeFileSync(file, JSON.stringify({ entries: [
+    { written: 'Athanasius', say: 'ath-uh-NAY-shus', form: 'respelling', tag: 'settled' },
+    { written: 'Nicaea', say: 'nye-SEE-uh', form: 'respelling', tag: 'contested' },
+  ] }));
+  const got = loadPronunciations(file);
+  assert.deepEqual(got.entries.map((e) => e.written), ['Athanasius']);
+  assert.deepEqual(got.held.map((e) => e.written), ['Nicaea']);
+  fs.writeFileSync(file, JSON.stringify({ entries: [{ written: 'A', say: 'a', form: 'respelling', tag: 'maybe' }] }));
+  assert.throws(() => loadPronunciations(file), /tag must be one of/);
+  fs.writeFileSync(file, JSON.stringify({ entries: [{ written: 'A', say: 'a', form: 'x' }, { written: 'A', say: 'b', form: 'x' }] }));
+  assert.throws(() => loadPronunciations(file), /listed twice/);
+  fs.unlinkSync(file);
+});
+
+test('applyPronunciations: a per-voice override applies only to that voice', () => {
+  const entries = [{ written: 'Basil', say: 'BAZ-il', form: 'respelling', voices: { daniel: 'BAY-zil' } }];
+  assert.equal(applyPronunciations('Basil wrote.', entries), 'BAZ-il wrote.');
+  assert.equal(applyPronunciations('Basil wrote.', entries, 'alice'), 'BAZ-il wrote.');
+  assert.equal(applyPronunciations('Basil wrote.', entries, 'daniel'), 'BAY-zil wrote.');
+  assert.equal(requestTextFor('Basil wrote.', { pronunciations: { paragraphPause: null, entries }, voiceId: 'daniel' }), 'BAY-zil wrote.');
+});
+
+test('a tradition run sends the same respellings as a person run, and no tags', () => {
+  const pronunciations = { paragraphPause: '[pause]', entries: sevenEntries };
+  const text = 'Origen left Caesarea.\n\nRufinus translated him.';
+  const daniel = requestTextFor(text, { pronunciations, model: 'eleven_multilingual_v2', voiceId: 'onwK4e9ZLuTAKqWW03F9' });
+  assert.equal(daniel, 'OR-ih-jen left sess-uh-REE-uh.\n\nroo-FY-nus translated him.');
+});
+
+test('pronunciationsUsed: lists each respelling a text receives, with its count', () => {
+  assert.deepEqual(pronunciationsUsed("Origen's pupil met Origen. Decius came.", sevenEntries), [['Origen', 'OR-ih-jen', 2], ['Decius', 'DEE-shus', 1]]);
+  assert.deepEqual(pronunciationsUsed('Nothing here.', sevenEntries), []);
 });

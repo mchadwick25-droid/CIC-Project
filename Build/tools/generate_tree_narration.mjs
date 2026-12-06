@@ -281,14 +281,34 @@ export function lastSentenceStart(text) {
 
 export const pronunciationsPath = path.join(__dirname, 'tree-narration-pronunciations.json');
 
-/** The pronunciation list: whole-word respellings and the paragraph pause tag. */
+/**
+ * How an entry came to be, and whether it is spoken.
+ * ruled: Mark said it. settled: one standard English way, drafted under Mark's
+ * documentary-narrator rule and spot-checked. contested: real variants, held
+ * until Mark rules; a held entry is listed but never sent to the voice.
+ */
+export const PRONUNCIATION_TAGS = ['ruled', 'settled', 'contested'];
+export const LIVE_PRONUNCIATION_TAGS = new Set(['ruled', 'settled']);
+
+/**
+ * The pronunciation list: whole-word respellings and the paragraph pause tag.
+ * One table serves every voice. An entry may carry `voices`, a map of voice id
+ * to a different respelling, for a name that sounds right in one voice and
+ * wrong in another. `entries` is what is spoken; `held` is contested entries
+ * waiting for a ruling.
+ */
 export function loadPronunciations(file = pronunciationsPath) {
   const data = JSON.parse(fs.readFileSync(file, 'utf-8'));
   if (!Array.isArray(data.entries)) throw new Error(`${file} needs an "entries" array.`);
+  const seen = new Set();
   for (const e of data.entries) {
     if (!e.written || !e.say || !e.form) throw new Error(`${file}: every entry needs written, say and form: ${JSON.stringify(e)}`);
+    if (e.tag !== undefined && !PRONUNCIATION_TAGS.includes(e.tag)) throw new Error(`${file}: tag must be one of ${PRONUNCIATION_TAGS.join(', ')}: ${JSON.stringify(e)}`);
+    if (seen.has(e.written)) throw new Error(`${file}: "${e.written}" is listed twice.`);
+    seen.add(e.written);
   }
-  return { paragraphPause: data.paragraphPause || null, entries: data.entries };
+  const live = (e) => LIVE_PRONUNCIATION_TAGS.has(e.tag || 'ruled');
+  return { paragraphPause: data.paragraphPause || null, entries: data.entries.filter(live), held: data.entries.filter((e) => !live(e)) };
 }
 
 const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -299,16 +319,28 @@ const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
  * which gets the respelling in capitals). A possessive keeps its ending:
  * "Origen's" becomes "OR-ih-jen's". The longest written form is tried first.
  */
-export function applyPronunciations(text, entries) {
+export function applyPronunciations(text, entries, voiceId = null) {
   const byWritten = new Map();
   for (const e of entries) {
-    byWritten.set(e.written, e.say);
-    byWritten.set(e.written.toUpperCase(), e.say.toUpperCase());
+    const say = (voiceId && e.voices?.[voiceId]) || e.say;
+    byWritten.set(e.written, say);
+    byWritten.set(e.written.toUpperCase(), say.toUpperCase());
   }
   const forms = [...byWritten.keys()].sort((a, b) => b.length - a.length).map(escapeRegExp);
   if (forms.length === 0) return text;
   const re = new RegExp(`(?<![\\p{L}\\p{M}\\p{N}_])(?:${forms.join('|')})(?![\\p{L}\\p{M}\\p{N}_])`, 'gu');
   return text.replace(re, (m) => byWritten.get(m));
+}
+
+/** The respellings a text would receive: [written, said, count], for the run's printout. */
+export function pronunciationsUsed(text, entries, voiceId = null) {
+  const out = [];
+  for (const e of entries) {
+    const say = (voiceId && e.voices?.[voiceId]) || e.say;
+    const count = (text.match(new RegExp(`(?<![\\p{L}\\p{M}\\p{N}_])(?:${escapeRegExp(e.written)}|${escapeRegExp(e.written.toUpperCase())})(?![\\p{L}\\p{M}\\p{N}_])`, 'gu')) || []).length;
+    if (count > 0) out.push([e.written, say, count]);
+  }
+  return out;
 }
 
 /**
@@ -326,8 +358,8 @@ export const readsAudioTags = (model) => AUDIO_TAG_MODELS.has(model);
  * does not read audio tags, only the respellings apply. With no options it is
  * the text itself.
  */
-export function requestTextFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null } = {}) {
-  let out = pronunciations ? applyPronunciations(text, pronunciations.entries) : text;
+export function requestTextFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null, voiceId = null } = {}) {
+  let out = pronunciations ? applyPronunciations(text, pronunciations.entries, voiceId) : text;
   if (model && !readsAudioTags(model)) return out;
   if (closingTag) {
     const at = lastSentenceStart(out);
@@ -636,16 +668,16 @@ export function chunkParagraphs(paragraphs, { wpm = WORDS_PER_MINUTE, target = C
  * neighbouring chunks, respelled and without tags, so the voice reads each
  * chunk as part of the whole.
  */
-export function chunkRequestsFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null } = {}) {
+export function chunkRequestsFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null, voiceId = null } = {}) {
   const paras = splitParagraphs(text);
   const chunks = chunkParagraphs(paras);
   const raw = chunks.map((c) => paras.slice(c.first, c.last + 1).join('\n\n'));
-  const context = (t) => (pronunciations ? applyPronunciations(t, pronunciations.entries) : t);
+  const context = (t) => (pronunciations ? applyPronunciations(t, pronunciations.entries, voiceId) : t);
   const last = chunks.length - 1;
   return chunks.map((c, i) => ({
     ...c,
     chars: raw[i].length,
-    text: requestTextFor(raw[i], { openTag: i === 0 ? openTag : null, closingTag: i === last ? closingTag : null, pronunciations, model }),
+    text: requestTextFor(raw[i], { openTag: i === 0 ? openTag : null, closingTag: i === last ? closingTag : null, pronunciations, model, voiceId }),
     previous_text: i > 0 ? context(raw[i - 1]) : null,
     next_text: i < last ? context(raw[i + 1]) : null,
   }));
@@ -1281,11 +1313,14 @@ async function run() {
 
   const defaultVoiceId = opts.voiceId;
   const formatSent = opts.outputFormat || NARRATION_OUTPUT_FORMAT;
-  const tags = opts.people ? { openTag: opts.openTag, closingTag: opts.closingTag, pronunciations: loadPronunciations(), model: opts.model } : {};
+  // One table serves every voice: every run, person or tradition, respells its names.
+  const pronunciations = loadPronunciations();
+  const voiceFor = (id) => (opts.people ? opts.personVoiceId : resolveVoiceId(id, { defaultVoiceId }));
+  const tagsFor = (id) => ({ openTag: opts.people ? opts.openTag : null, closingTag: opts.people ? opts.closingTag : null, pronunciations, model: opts.model, voiceId: voiceFor(id) });
   // Each item's requests: its chunks in a chunked run, else the whole brief as one.
   const requestsFor = new Map(toGenerate.map((m) => {
     const text = narrationTextFor(m);
-    return [m.id, opts.chunked ? chunkRequestsFor(text, tags) : [{ text: requestTextFor(text, tags) }]];
+    return [m.id, opts.chunked ? chunkRequestsFor(text, tagsFor(m.id)) : [{ text: requestTextFor(text, tagsFor(m.id)) }]];
   }));
   // A retake sends chunk n alone; the others come from the cache.
   const sentRequestsFor = (id) => (opts.retakeChunk !== null ? requestsFor.get(id).slice(opts.retakeChunk - 1, opts.retakeChunk) : requestsFor.get(id));
@@ -1293,7 +1328,6 @@ async function run() {
   const requestChars = allRequests.reduce((sum, r) => sum + r.text.length, 0);
   const contextChars = allRequests.reduce((sum, r) => sum + (r.previous_text || '').length + (r.next_text || '').length, 0);
   const settingsSent = opts.voiceSettings || defaultVoiceSettings;
-  const voiceFor = (id) => (opts.people ? opts.personVoiceId : resolveVoiceId(id, { defaultVoiceId }));
   if (opts.retakeChunk !== null && opts.retakeChunk > requestsFor.get(toGenerate[0].id).length) {
     throw new Error(`--retake-chunk ${opts.retakeChunk}, but ${toGenerate[0].id} has ${requestsFor.get(toGenerate[0].id).length} chunks.`);
   }
@@ -1360,7 +1394,12 @@ async function run() {
   console.log(`${opts.chunked ? 'segment' : 'request'} format   : ${segment.format} (${segment.note})`);
   console.log(`model            : ${opts.model}`);
   console.log(`settings         : ${JSON.stringify(settingsSent)}`);
-  if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && tags.pronunciations.paragraphPause) || '(none)'}, ${tags.pronunciations.entries.length} respellings`);
+  if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && pronunciations.paragraphPause) || '(none)'}`);
+  console.log(`respellings      : ${pronunciations.entries.length} live, ${pronunciations.held.length} held for a ruling`);
+  for (const m of toGenerate) {
+    const used = pronunciationsUsed(narrationTextFor(m), pronunciations.entries, voiceFor(m.id));
+    console.log(`  ${m.id}: ${used.length ? used.map(([w, say, n]) => `${w} -> ${say} x${n}`).join(', ') : '(none)'}`);
+  }
   console.log(`recording        : ${opts.chunked ? `chunked; joins ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade` : 'one request a brief, no joins'}`);
   console.log(`loudness         : ${gainLine}`);
   [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`${unit} check      : ${checkLine(v)}`));
