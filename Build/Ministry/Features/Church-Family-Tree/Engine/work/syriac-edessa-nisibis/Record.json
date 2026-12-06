@@ -32,7 +32,10 @@
     "seat-reassessing": 31202,
     "seat-scholar": 35398,
     "claims-check": 104067,
-    "source-check": 223582
+    "source-check": 223582,
+    "recheck-teacher": 84763,
+    "recheck-skeptic": 86431,
+    "recheck-scholar": 86473
   },
   "reported": {
     "research": 118278,
@@ -50,7 +53,10 @@
     "seat-reassessing": 31202,
     "seat-scholar": 35398,
     "claims-check": 104067,
-    "source-check": 223582
+    "source-check": 223582,
+    "recheck-teacher": 84763,
+    "recheck-skeptic": 86431,
+    "recheck-scholar": 86473
   },
   "settled": [
     "plan",
