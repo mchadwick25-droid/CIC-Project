@@ -7929,3 +7929,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 ## 2026-12-06 — The Syriac brief joins the Scattered Households as a standard (Mark)
 
 **Ruling.** Mark: "i think we can set syriac as a standard now too". The engine's Syriac brief (`Engine/work/syriac-edessa-nisibis/`, four parts, locked and recorded today) is a standard beside the Scattered Households brief: briefs are judged against both. Like the Scattered brief, it is now a subject the engine has been shaped on, so it is no longer an unseen subject for any blind test, and no hand building a blind brief opens it. Nothing is promoted to `live` by this ruling.
+
+## 2026-12-06 — Engine proof, Antioch: the brief goes to its one mend after the full check (Mark)
+
+**What came to Mark.** The full check printed MARK: four seats heard a list (scholar, pastor, teacher, skeptic), all naming part 1's dated summary that parts 2 and 3 then tell again; the source check had 14 findings (11 sentences not held) and the claims check 15. All six seats heard the people's story, no talking down, the witness kept and the center matched. Choices: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject. Tokens then: 2,079,081 of 2,500,000.
+
+**Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** The brief's seats heard a list on all three subjects run (Scattered, Syriac, Antioch); here from a part 1 that sums up the span and later parts that tell it again, though the plan's second test heard a story. The tally read the reassessing seat's two-line early header and printed "match is not given" though its full header gives "match: yes"; `seats.md` lets a seat write part one's answers before the header. The author reported a blind-rule slip: a census lookup showed part of the entry's tree text.

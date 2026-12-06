@@ -51,5 +51,8 @@
     "seat-scholar-brief": 84576,
     "claims-check": 121402,
     "source-check": 204961
-  }
+  },
+  "settled": [
+    "brief"
+  ]
 }

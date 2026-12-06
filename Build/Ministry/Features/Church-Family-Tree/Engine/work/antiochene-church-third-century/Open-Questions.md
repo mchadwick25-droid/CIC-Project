@@ -26,3 +26,5 @@ ALARM reading grade 7.7 is under 8.0: ask whether it talks down (talks down: 0 o
 The reassessing seat's file opens with a two-line header before its full header, which gives `match: yes`; the tally read the first. Tokens: 2,079,081 of 2,500,000.
 
 Question for Mark: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject.
+
+**Mark's answer (2026-12-06):** "a". The one mend and the one recheck.
