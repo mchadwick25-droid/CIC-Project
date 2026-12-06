@@ -68,3 +68,14 @@ The choices (`steps/recheck.md`, The count):
 `check_brief.py` printed the under-8 alarm on all three parts (grades 6.7, 7.6 and 6.8; ease 78.9, 76.1 and 77.6): "ask whether it talks down". No seat has heard the brief since the outside mend.
 
 **Mark's reading (2026-12-06):** "when i read it it doesn't feel to simple". Bar 23 is not broken; the alarm is closed on his reading.
+
+## 5. After the blind reading
+
+Mark chose Y (the engine's brief) over X (the live text). The outside reading of the comparison (`Blind-Comparison-Review.md`) found the covenant (qyama) missing, congregational singing only half told, and the woven Gospel thin; it asked whether the flood entry of about 201 is disputed. `Research.md` has no covenant row.
+
+The choices:
+- A. One ordered fix before recording: a research hand searches the held Library (Aphrahat first) for the covenant, congregational singing and the flood entry, within the subject's dates; the author works in only what is held, never X's words, within about 525 words a part; a fresh checker tests the changes; then the recording.
+- B. Record as it stands; the covenant gap goes on the list after the five.
+- C. Hold the fix until after the other four subjects.
+
+**Mark's answer (2026-12-06):** "a". Ordered past the ceiling: the tally's spend is recorded for each hand as before.
