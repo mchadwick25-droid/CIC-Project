@@ -62,3 +62,9 @@ The choices (`steps/recheck.md`, The count):
 - C. Overrule the block; only the ten findings go to the outside mend.
 
 **Mark's answer (2026-12-06):** "a". The AI-skeptic and the outside review follow; the outside mend fixes the repeats with the ten findings.
+
+## 4. Reading grade after the outside mend
+
+`check_brief.py` printed the under-8 alarm on all three parts (grades 6.7, 7.6 and 6.8; ease 78.9, 76.1 and 77.6): "ask whether it talks down". No seat has heard the brief since the outside mend.
+
+**Mark's reading (2026-12-06):** "when i read it it doesn't feel to simple". Bar 23 is not broken; the alarm is closed on his reading.
