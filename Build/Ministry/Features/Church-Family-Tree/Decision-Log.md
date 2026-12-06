@@ -7831,3 +7831,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **For the list after the five (not acted on; the engine is frozen).** On both subjects run so far the brief's seats heard a list; on this one three did, and the plan test's seats had not settled it. Here the cause the seats name is paragraphs opening on a source or a book ("their founding book says") rather than people acting.
 
 **Usage reading (Mark, 2026-12-06).** Mark gave the weekly usage as 28% when the Syriac run started and "30%" after the full check, when the hands had spent about 1,520,000 tokens. The meter shows whole percentages and counts every surface in use (the coordinator thread and the new voice-quality thread ran meanwhile), so this is a rough first figure: about 2.5 to 3% of a week for a brief of about 2,000,000 tokens. A clean figure needs readings at the start and end of one brief with nothing else running.
+
+## 2026-12-06 — Engine proof, Syriac: the recheck's list block is settled as a fault for the outside mend (Mark)
+
+**What came to Mark.** The recheck printed MARK: the scholar still heard a list; the teacher and skeptic now heard a story. The change checker left ten findings open, one at bar 22. All three seats heard parts 2 and 3 tell part 1's events again and part 2 run book by book. Choices: A, settle it as a real fault mended in the outside mend; B, one more recheck (about 0.4M, which would reach the ceiling before the outside review); C, overrule the block.
+
+**Ruling.** Mark: "a". The AI-skeptic reading and the outside review go ahead; the one outside mend cuts the repeats and closes the ten findings, and the outside check tests them.
+
+**For the list after the five (not acted on; the engine is frozen).** A list block from repeated events or source-led paragraphs has now come on both subjects run (Scattered and Syriac), so it counts as a design fault.

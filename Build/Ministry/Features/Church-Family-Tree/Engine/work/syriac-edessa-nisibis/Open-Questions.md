@@ -42,3 +42,23 @@ The choices (`steps/coordinator.md`, Passing):
 - B. Stop the brief here and count it as the engine's result on this subject.
 
 **Mark's answer (2026-12-06):** "a". The one mend, then the one recheck.
+
+## 3. The brief after its recheck
+
+`tally.py` printed, at the recheck:
+
+```
+MARK: recheck 1 of 1
+scholar hears a list (bar 14)
+Recheck.md: not_held 3
+Recheck.md: findings 10
+```
+
+The reports: `Recheck.md`, `seats/recheck-scholar.md`, `seats/recheck-teacher.md`, `seats/recheck-skeptic.md`. The teacher and skeptic now hear a story. All three seats heard events told twice (Habib's burning, the sieges and "no wall, no king", 363 with Ammianus) and part 2 going through the founding book paragraph by paragraph; the scholar counts it a list.
+
+The choices (`steps/recheck.md`, The count):
+- A. Settle the scholar's list as a real fault: the repeated events and the book-by-book run join the ten open findings, and are fixed in the one outside mend.
+- B. Order one more recheck (`tally.py ... ruling recheck`).
+- C. Overrule the block; only the ten findings go to the outside mend.
+
+**Mark's answer (2026-12-06):** "a". The AI-skeptic and the outside review follow; the outside mend fixes the repeats with the ten findings.
