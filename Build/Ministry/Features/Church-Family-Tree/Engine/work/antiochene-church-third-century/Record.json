@@ -5,10 +5,12 @@
   "outcome": "",
   "usage": {
     "research": 266258,
-    "research-check": 214845
+    "research-check": 214845,
+    "research-mend": 222299
   },
   "reported": {
     "research": 266258,
-    "research-check": 214845
+    "research-check": 214845,
+    "research-mend": 222299
   }
 }
