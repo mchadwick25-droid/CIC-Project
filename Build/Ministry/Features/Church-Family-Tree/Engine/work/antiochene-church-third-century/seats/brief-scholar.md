@@ -1,3 +1,25 @@
+seat: scholar
+story_or_list: list
+whose: people
+part_one: whole
+talks_down: no
+witness: kept
+match: yes
+
+1. Retelling. The Christians of Antioch, about 190 to 312, held the faith handed down about Christ and asked their bishop and clergy to be a pattern of it for the people. Serapion refused a gospel put out under Peter's name and warned against the New Prophecy. Under persecution some gave way, others held, and Babylas, Romanus, Lucian and nameless martyrs suffered under Decius, in 303 and about 311. The clergy removed Paul of Samosata, bishop from about 260, after meetings of bishops. Their letter charged him with greed, vanity, scandal in his household and a teaching that Jesus Christ was "from below". Aurelian settled who held the building. The connection: they put out their own bishop because the faith asked it of him.
+2. Part one sums the whole span in dated one-line events (Nicaea 325, 359, the 500s), and parts two and three then tell Paul, Babylas, Romanus and Lucian again. That is a summary followed by retelling, so I heard a list in part one, though parts two and three are stories.
+3. People's story, mostly in the clergy's own letter and Eusebius, but about the people.
+4. No.
+5. Kept.
+6. Center matches.
+
+| Bar | Sentence | What you heard |
+|---|---|---|
+| 13 | Part one: Lucian, Paul, Domnus, Demetrianus | Events told in part one, then again in parts two and three |
+| 14 | Part one, from "In the 250s" to "a few lines of Paul's own voice survive" | A run of dated one-line events and a report about the record |
+| 17 | "In time they put out their own bishop for failing it." | Sounds like a summing-up line |
+| 22 | "Paul was driven from the church by the power of the state." | Heard as the narrator's fact, with no source named |
+| 17 | Part three, "as Eusebius tells it with praise" and "Theotecnus, who was behind it all" | Stock, narrator-voiced praise and blame |
 # Part one, heard alone (scholar)
 
 part_one: whole

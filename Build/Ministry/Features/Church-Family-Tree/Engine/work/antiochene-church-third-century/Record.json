@@ -20,7 +20,13 @@
     "seat-seeker-plan": 79809,
     "seat-skeptic-plan": 79755,
     "seat-seeker-plan2": 79712,
-    "seat-skeptic-plan2": 80085
+    "seat-skeptic-plan2": 80085,
+    "seat-seeker-brief": 83322,
+    "seat-reassessing-brief": 84793,
+    "seat-pastor-brief": 83282,
+    "seat-skeptic-brief": 86625,
+    "seat-teacher-brief": 85206,
+    "seat-scholar-brief": 84576
   },
   "reported": {
     "research": 266258,
@@ -30,6 +36,12 @@
     "seat-seeker-plan": 79809,
     "seat-skeptic-plan": 79755,
     "seat-seeker-plan2": 79712,
-    "seat-skeptic-plan2": 80085
+    "seat-skeptic-plan2": 80085,
+    "seat-seeker-brief": 83322,
+    "seat-reassessing-brief": 84793,
+    "seat-pastor-brief": 83282,
+    "seat-skeptic-brief": 86625,
+    "seat-teacher-brief": 85206,
+    "seat-scholar-brief": 84576
   }
 }
