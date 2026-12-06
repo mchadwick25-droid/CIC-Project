@@ -80,11 +80,11 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
-| in the second century | Pliny writes to Trajan; Justin writes to Antoninus Pius | Trajan's reign is widely accepted; Justin says Christ was born 150 years before | R40, R87 |
+| in the second century | Pliny writes to Trajan; Justin writes to Antoninus Pius | from Pliny's own address to Trajan, and Justin's count that Christ was born 150 years before | R40, R87 |
 | about 150 | Justin: Christ born 150 years before; addressed to Antoninus Pius | worked out from Justin's own count | R87-R96 |
 | about 177 | Eusebius: the seventeenth year of the emperor Antoninus Verus | worked out from Eusebius's reckoning | R127-R131 |
 | under the emperor Trajan | Pliny writes to Trajan as emperor | the letter's own address | R36-R41 |
-| early in the fourth century | Eusebius's own day | widely accepted | R19 |
+| early in the fourth century | Eusebius's own day | from Eusebius's own account of his time | R19 |
 
 ## Census leads the sources do not hold
 
