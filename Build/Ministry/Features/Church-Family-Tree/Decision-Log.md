@@ -7942,3 +7942,16 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
 
 **For the list after the five (not acted on; the engine is frozen).** The brief's seats heard a list on all three subjects run (Scattered, Syriac, Antioch); here from a part 1 that sums up the span and later parts that tell it again, though the plan's second test heard a story. The tally read the reassessing seat's two-line early header and printed "match is not given" though its full header gives "match: yes"; `seats.md` lets a seat write part one's answers before the header. The author reported a blind-rule slip: a census lookup showed part of the entry's tree text.
+
+## 2026-12-06 — The order of work: every kind tested, then traditions, then era and river, then people and stories (Mark)
+
+**What came to Mark.** With the era 1 work chart's four lanes agreed ("the lanes look right"), how the work is ordered after the testing cycle. Choices: A, one tradition at a time in all lanes; B, lane by lane across era 1; C, martyrs across era 1 first.
+
+**Ruling.** Mark, in his own order: "i think i want to finish testing of each kind of brief, make sure the engine works for them all. then we finish all traditions, then era and river, (these are on the era one landing, then people and stories". None of A, B or C; the order is by kind of brief:
+
+1. Test the engine on each kind of brief the kit holds (`Brief-Kit/kinds/`: tradition, story, person, council, era, river), so it is known to work for all of them.
+2. Finish all era 1 traditions.
+3. The era brief and the river, which sit on the era 1 landing page.
+4. People and stories.
+
+Martyr priority (ruled earlier today) holds inside the people-and-stories stage. The engine's fault list still comes after the tests. How the era and river kinds are tested, given that both draw on the finished traditions, is the next question.
