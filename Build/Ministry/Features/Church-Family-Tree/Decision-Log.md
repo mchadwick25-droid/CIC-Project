@@ -7877,3 +7877,5 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** On the three findings of the recheck of the four-part fix, Mark chose the checker's words on all three ("checker, checker, checker"). Applied word for word; both scripts clean. The Syriac brief is locked in four parts (507, 537, 383 and 431 words) and goes to recording with the settings of the sample he heard (Daniel, eleven_multilingual_v2, mp3_44100_64, stability 0.95, similarity 0.68, style 0, speaker boost on).
 
 **Cost note for the list after the five.** The usage figure reported for a hand that runs again looks like its context size at the end, not its spend; counting each run in full put the tally at about 3.55 million, which overstates it. Mark's meter read 28% at the start and 30% after the outside check.
+
+**Recording (2026-12-06).** Four parts recorded with the printed settings above: 10,369 characters against a cap of 10,500, 5,028 ElevenLabs credits (1,388 + 1,439 + 1,020 + 1,181), after the 312-credit sample. The files are a private listening copy for Mark; nothing is published and nothing goes to `live`.
