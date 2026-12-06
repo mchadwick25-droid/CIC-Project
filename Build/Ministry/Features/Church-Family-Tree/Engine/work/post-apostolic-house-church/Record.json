@@ -20,7 +20,13 @@
     "plan-seeker": 20013,
     "plan-skeptic": 20415,
     "plan2-seeker": 19782,
-    "plan2-skeptic": 20494
+    "plan2-skeptic": 20494,
+    "seat-scholar": 28507,
+    "seat-pastor": 26476,
+    "seat-teacher": 25112,
+    "seat-reassessing": 26700,
+    "seat-seeker": 25766,
+    "seat-skeptic": 26454
   },
   "reported": {
     "research": 363257,
@@ -30,6 +36,12 @@
     "plan-seeker": 20013,
     "plan-skeptic": 20415,
     "plan2-seeker": 19782,
-    "plan2-skeptic": 20494
+    "plan2-skeptic": 20494,
+    "seat-scholar": 28507,
+    "seat-pastor": 26476,
+    "seat-teacher": 25112,
+    "seat-reassessing": 26700,
+    "seat-seeker": 25766,
+    "seat-skeptic": 26454
   }
 }
