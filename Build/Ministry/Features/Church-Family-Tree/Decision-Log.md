@@ -7849,3 +7849,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Applied to.** The Syriac proof brief: its parts sit at 6.7 to 7.6, inside the final standard.
 
 **Usage reading at the end of Syriac (Mark, 2026-12-06).** Mark gave the weekly usage as "still at 30%" after the outside check, when the hands had spent about 2.3 to 2.5 million tokens: no visible rise across the last million or so. With 28% at the start, the whole Syriac brief cost about 2% of a week on the meter's whole percentages.
+
+## 2026-12-06 — Engine proof, Syriac: Mark's blind reading prefers the engine's brief (Mark)
+
+**What came to Mark.** The live tree text (story and legacy line, about 725 words) and the engine's brief (three parts, about 1,520 words, part titles removed), labelled X and Y in an order drawn at random, the key kept aside until his verdict. The length could not be hidden.
+
+**Ruling.** Mark: "y is better". The key: X was the live text, Y the engine's brief. On the first of the three measures, the engine's Syriac brief is judged better than the live text by the Scattered standard. The other two: tokens about 2.3 to 2.5 million (the 2.5 million ceiling was reached at the outside tally, after the last step had run; the author's last run was counted in full), and four stops for Mark (plan test, full check, recheck, ceiling).
