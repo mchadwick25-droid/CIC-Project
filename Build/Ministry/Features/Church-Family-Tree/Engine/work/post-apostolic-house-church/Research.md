@@ -434,6 +434,9 @@ Where the surviving record is lopsided, and why:
 | "Jude's grandsons were bishops" | Hegesippus says they led the churches as witnesses and as the Lord's relatives | R177 |
 | "No ordinary Christian's words survive" | They speak, mostly at their trials, as their churches wrote them down | R100, R129, R142-R144, R149-R151, R178 |
 | "the Didache tells Christians to keep the whole Jewish law" | It says: bear the whole yoke of the Lord if you can, and if not, do what you can; it does not name the law | R157 |
+| "They met in one another's houses" (as a habit everywhere), or "small gatherings" | At Rome Justin knew no meeting but the one at Martinus's, where he lived; Justin's Apology says all from town and country gathered in one place; Celsus, an opponent, speaks of private houses. No old source gives their size | R94, R99, R135 |
+| "elders chosen by the church" (Rome's letter) | Rome's letter says men appointed by the apostles, or afterwards by other eminent men, with the whole church's consent | R8, R9, R10 |
+| "Christian slaves tortured", or "made to confess to crimes charged against them" (Justin) | Justin says the persecutors dragged "our" household slaves, children or frail women, to torture, to make them admit the made-up crimes charged against the Christians; he does not say the slaves were Christians | R174 |
 
 ## Not for the brief
 

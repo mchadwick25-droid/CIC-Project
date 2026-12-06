@@ -1,6 +1,6 @@
 {
   "kind": "tradition",
-  "parts": null,
+  "parts": 3,
   "rounds": [
     {
       "stage": "plan",
@@ -9,6 +9,10 @@
     {
       "stage": "plan",
       "result": "MARK"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -27,7 +31,8 @@
     "seat-reassessing": 26700,
     "seat-seeker": 25766,
     "seat-skeptic": 26454,
-    "claims-check": 120031
+    "claims-check": 120031,
+    "source-check": 207814
   },
   "reported": {
     "research": 363257,
@@ -44,6 +49,7 @@
     "seat-reassessing": 26700,
     "seat-seeker": 25766,
     "seat-skeptic": 26454,
-    "claims-check": 120031
+    "claims-check": 120031,
+    "source-check": 207814
   }
 }
