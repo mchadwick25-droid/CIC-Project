@@ -47,7 +47,8 @@
     "fix-research": 238224,
     "fix-author": 245682,
     "fix-check": 118056,
-    "fix-author-four": 278467
+    "fix-author-four": 278467,
+    "fix-recheck": 160841
   },
   "reported": {
     "research": 118278,
@@ -76,7 +77,8 @@
     "fix-research": 238224,
     "fix-author": 245682,
     "fix-check": 118056,
-    "fix-author-four": 278467
+    "fix-author-four": 278467,
+    "fix-recheck": 160841
   },
   "settled": [
     "plan",
