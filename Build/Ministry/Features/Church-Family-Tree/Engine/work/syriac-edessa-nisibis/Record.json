@@ -83,6 +83,7 @@
   "settled": [
     "plan",
     "brief",
+    "recheck",
     "recheck"
   ]
 }

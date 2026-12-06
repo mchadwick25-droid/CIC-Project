@@ -87,3 +87,9 @@ The choices:
 The choices: A, a fourth part (part 3 the sieges and bishops, nothing cut; part 4 the vowed life, Julian's refusal, 363 and 410); B, three parts with part 3 at about 600 words; C, keep the cuts, homed to a story and the era.
 
 **Mark's answer (2026-12-06):** "a". A fourth part, past the tradition's top of three. The three wording findings in `Fix-Check.md` are mended with it.
+
+## 7. The last three lines
+
+`Fix-Recheck.md` left three findings, each with the checker's settling words (4.2.2, 4.1.2, 4.7.4). Mark chose, line by line, the sentence as it stands or the checker's words.
+
+**Mark's answer (2026-12-06):** "checker, checker, checker". Applied word for word; both scripts run clean. The text is locked.

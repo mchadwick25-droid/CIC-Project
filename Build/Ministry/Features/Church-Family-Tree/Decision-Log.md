@@ -7871,3 +7871,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". The Syriac brief gets a fourth part: part 3 the sieges and Ephrem's bishops with nothing cut, part 4 the vowed life, Julian's refusal, 363 and 410.
 
 **For the list after the five (not acted on).** The coordinator page should carry Length.md's "nothing is cut for length" so a coordinator never instructs a cut to fit a part.
+
+## 2026-12-06 — Engine proof, Syriac: the text is locked and goes to recording (Mark)
+
+**Ruling.** On the three findings of the recheck of the four-part fix, Mark chose the checker's words on all three ("checker, checker, checker"). Applied word for word; both scripts clean. The Syriac brief is locked in four parts (507, 537, 383 and 431 words) and goes to recording with the settings of the sample he heard (Daniel, eleven_multilingual_v2, mp3_44100_64, stability 0.95, similarity 0.68, style 0, speaker boost on).
+
+**Cost note for the list after the five.** The usage figure reported for a hand that runs again looks like its context size at the end, not its spend; counting each run in full put the tally at about 3.55 million, which overstates it. Mark's meter read 28% at the start and 30% after the outside check.
