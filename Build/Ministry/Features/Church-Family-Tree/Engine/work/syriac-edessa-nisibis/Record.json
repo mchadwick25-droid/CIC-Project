@@ -23,7 +23,9 @@
     "plan2-skeptic": 22699,
     "seat-seeker": 27922,
     "seat-pastor": 27804,
-    "seat-teacher": 29349
+    "seat-teacher": 29349,
+    "seat-skeptic": 30776,
+    "seat-reassessing": 31202
   },
   "reported": {
     "research": 118278,
@@ -36,7 +38,9 @@
     "plan2-skeptic": 22699,
     "seat-seeker": 27922,
     "seat-pastor": 27804,
-    "seat-teacher": 29349
+    "seat-teacher": 29349,
+    "seat-skeptic": 30776,
+    "seat-reassessing": 31202
   },
   "settled": [
     "plan"
