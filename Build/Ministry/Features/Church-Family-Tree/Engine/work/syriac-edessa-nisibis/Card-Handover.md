@@ -19,7 +19,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The chronicle's notes of Marcion, Bardaisan and Mani; their teachings in depth | R29 | marcion-marcionism, manichaeism | yes |
 | Thomas's mission and death in India, in the Acts of Thomas | R62, R63, R64, R65, R66, R67 | st-thomas-christians-of-india, apocryphal-and-pseudepigraphal-literature | yes |
 | The bishops of Edessa and Nisibis at Nicaea | R133, R215 | council-of-nicaea-325 | yes |
-| The synod of 410's date, and Aphrahat | R134, R136 | persian-church-of-the-east-early | yes |
+| The synod of 410's date, and Aphrahat; the synod's rule that a son of the covenant live apart from women | R134, R136, R224 | persian-church-of-the-east-early | yes |
+| Ephrem's charge that Bardaisan wrote odes and psalms to carry his teaching | R227 | bardaisan-of-edessa, bardaisanite-current | yes |
 | Tatian; Basil's Syrian informant | R140, R141 | tatian, basil-of-caesarea | yes |
 | Julian's Persian war, the treaty of 363, Edessa's walls under Diocletian, Nisibis closed to Romans | R147, R162, R166, R190, R213, R214 | the era | yes |
 | Rabbula, bishop of Edessa after 410 | R39 | the next era | yes |
@@ -38,6 +39,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Arguments against Bardaisan in Ephrem's prose | R2, R3 | card | yes |
 | Addai's word that the clergy take no other work, and keep from fate and the stars; the bishops' line through Palut; the church of the Confessors; Ephrem's lines to Bishop Abraham on fasting and prayer | R19, R20, R52, R33, R82 | card | yes |
 | Eusebius's judgment that the whole city was devoted to Christ; Ammianus on the grief at Nisibis when the news came | R186, R129 | card | yes |
+| The grazers, monks near Nisibis; Julian's refusal to help a Christian city; Ephrem's plea that the church own no wealth and bury its dead in hope; the rival temple in the invaded land; Aphrahat's warning to the covenant before baptism | R181, R177, R84, R204, R220 | card | yes |
 | What only the Chronicle of Arbela or the Chronicle of Seert tells | R167, R168, R169, R171 | none: late and thinly supported, kept off brief and card | no |
 
 ## Sources this brief stands on
@@ -45,9 +47,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
 | S1 The Teaching of Addai, anonymous; George Phillips's English (London, 1876) | Edessa; date unknown | their own | the founding story, Addai's charge, church life, Palut | `addai_doctrine-of-addai.txt` 25-91 |
-| S2 The Chronicle of Edessa, anonymous; B. H. Cowper's English | Edessa, ending in the 540s | their own, later | the flood of about 201, bishops, buildings, the exile and return, Thomas's coffin | `chronicle-of-edessa_cowper.txt` 53-119 |
+| S2 The Chronicle of Edessa, anonymous; B. H. Cowper's English, with I. Guidi's Latin (1903) for the flood | Edessa, ending in the 540s | their own, later | the flood of about 201, bishops, buildings, the exile and return, Thomas's coffin | `chronicle-of-edessa_cowper.txt` 53-119 |
 | S3 Ephrem, Nisibene Hymns; J. T. Sarsfield Stopford's English, Nicene and Post-Nicene Fathers, second series, vol. 13 (1898) | Nisibis and Edessa, 4th century | their own | the sieges, the bishops, the war's cost, Thomas's bones | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 13733-16509 |
-| S4 Ephrem, Hymns on the Nativity; J. B. Morris's English as revised, with A. E. Johnston's, same volume | Nisibis or Edessa, mid-4th century; place not stated | their own | Mary on the child who lived in her and outside her | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 18849-18851 |
+| S4 Ephrem, Hymns on the Nativity; J. B. Morris's English as revised, with A. E. Johnston's, same volume | Nisibis or Edessa, mid-4th century; place not stated | their own | Mary on the child who lived in her and outside her; the voice of chaste women at the feast | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 18849-18851 |
 | S5 Hymns for the Feast of the Epiphany, printed under Ephrem's name; A. E. Johnston's English, same volume | place and year not stated | their own, as attributed | what baptism meant: the oil and Christ's seal, the newly baptised in white | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 20319-20321, 21295-21296 |
 | S6 Ephrem, The Pearl: Hymns on the Faith; J. B. Morris's English, same volume | Ephrem's lifetime, place not stated | their own | praise over prying | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 21833-21834 |
 | S8 Ephrem, Prose Refutations | Edessa, Ephrem's lifetime | their own | his writing against rival teachers | `ephraim_prose-refutations_mitchell1912-1921.txt` 1015-2496 |
@@ -57,16 +59,19 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S16 Eusebius, Church History | Caesarea, early 4th century | outsider | the city devoted to Christ; his copy of the letter | `npnf201_eusebius-church-history-life-of-constantine.xml` 9520-10057 |
 | S17 Egeria, Pilgrimage | Edessa, late 4th century | outsider, a pilgrim | the letter read at the gate | `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3343-3520 |
 | S19 Sozomen, Church History; Hartranft's English, Nicene and Post-Nicene Fathers, second series, vol. 2, with Hussey's Greek for the monks' name | Constantinople, two generations later | outsider | Valens at Edessa, Ephrem's songs and Harmonius's tunes, monks near Nisibis called grazers, Julian's refusal | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 32051-39857; `sozomen_historia-ecclesiastica-tomus2-libri-5-9-grc-lat_hussey1860.txt` 16516-16531 |
-| S20 Theodoret, Church History | Cyrrhus, two generations later | outsider, a neighbour | the river turned on the wall; Nisibis on the border | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 11065-11147 |
+| S20 Theodoret, Church History | Cyrrhus, two generations later | outsider, a neighbour | the river turned on the wall; Nisibis on the border; Ephrem's songs at the martyrs' feasts | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 11065-11147 |
 | S21 Theodoret, Religious History | Cyrrhus, about a century later | outsider, a neighbour | Jacob's body carried out | `theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt` 101189-101194 |
 | S24 Ammianus Marcellinus, History; C. D. Yonge's English (1862) | an officer who saw Nisibis in 363 | outsider, eyewitness | the surrender, the people's plea and grief | `ammianus-marcellinus_roman-history_yonge1862.txt` 12175-21078 |
 | S27 Synodicon Orientale, the synod of Isaac; J.-B. Chabot's French (1902) | Seleucia-Ctesiphon, 410 | neighbour, the church in Persia | Nisibis the second metropolitan see, over five lands; Hosea | `synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt` 16155-17746 |
+| S28 Aphrahat, Demonstrations 6 and 7; Gwynn's English, Nicene and Post-Nicene Fathers, second series, vol. 13; Hallock's English of Demonstration 7 (1932); Parisot's Latin (1894) | Persia, 337 | neighbour, the Syriac church across the border | the vowed life of the sons of the covenant and the virgins | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 25835-25999; `aphrahat_demonstrations-2-7_hallock1932.txt` 62; `aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt` 17563-18152 |
 | S37 Jerome, Chronicle; Fotheringham's Latin (1923) | Constantinople, about 380 | outsider | the sieges under Constantius; the surrender, by Jovian | `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 45313-45981 |
 
 ## Qualifications and disputes the brief left out
 
 Four works named below stand behind no sentence of the brief and are card items: Julian's letter to Hecebolius (W. C. Wright's English, 1923); the Greek Acts of the Holy Apostle Thaddaeus (Pratten's English, Ante-Nicene Fathers vol. 8); Basil's Letters 264 and 267 (Nicene and Post-Nicene Fathers, second series, vol. 8); Procopius, Wars II.12 (H. B. Dewing's English, 1914).
 
+- Cowper's English of the Chronicle of Edessa has the flood of about 201 destroy the church; Guidi's Latin has the waters burst into its nave.
+- Aphrahat's English prints "monks" where Parisot's Latin has "sons of the covenant"; the Syriac is not readable in the held scan. Ephrem's word "covenant" is held in English only.
 - The founding book says the archivist Hannan carried Abgar's letter; Egeria and the Greek Acts of Thaddaeus name Ananias.
 - Their book says Addai, one of the seventy-two, came; a later Greek telling says Thaddaeus of the twelve; Egeria heard that Jesus promised to send Thomas.
 - Eusebius's copy of Jesus' letter has no promise that the city would never be taken. Procopius, in the 500s, says the men of Edessa held it, though older histories lacked it.
