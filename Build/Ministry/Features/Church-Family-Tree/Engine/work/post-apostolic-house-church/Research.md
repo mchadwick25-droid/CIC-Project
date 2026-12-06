@@ -469,8 +469,8 @@ What only a modern work says, and rows rated Dominant Modern Reconstruction or I
 | A piece with no home yet | Rows | The home it needs |
 |---|---|---|
 | Rome's martyrs of the apostles' generation, the women called Danaids and Dircae | R7 | an apostolic-era entry, or a story on `roman-church-third-century`'s card; Mark to rule |
-| The witnesses of Vienne and Lyon: Blandina, Sanctus, the fallen restored | R127-R131 | a story brief (Gaul, about 177) |
+| The witnesses of Vienne and Lyon one by one: Blandina's, Sanctus's and Pothinus's deaths, Attalus, the arena | R129 | a story brief (Gaul, about 177); the shutting out, the charges, the fall and the return (R127, R128, R130, R131) are told in this brief |
 | The quarrel over the Easter day under Victor | R116-R123 | a story brief, or the `polycrates-of-ephesus` and `irenaeus-of-lyon` briefs as now |
 | The Scillitan martyrs of Carthage | R149-R151, R184 | an entry for the Latin church of Africa before Tertullian, or `tertullian-s-voice`'s card; Mark to rule |
 | The grandsons of Jude, farmers of Palestine who led churches | R177 | an entry for the churches of Palestine in the apostles' grandchildren's time; `ebionite-nazoraean-current` begins later; Mark to rule |
-| The witnesses of Lyon beyond Blandina: Biblias, Pothinus, the mercy to the fallen, Alcibiades | R178-R181 | the same story brief as the witnesses of Vienne and Lyon, or this brief as now |
+| The witnesses of Lyon beyond Blandina: Biblias, Pothinus, the mercy to the fallen, Alcibiades | R178-R181 | this brief (settled at the mend, bar 29); the story brief may tell them again in its own scenes |

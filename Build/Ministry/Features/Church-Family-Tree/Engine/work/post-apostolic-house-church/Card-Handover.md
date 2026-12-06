@@ -22,22 +22,23 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Polycarp's arrest, his answer in the stadium, his death and its year; the crowd; his word to Marcion | R67, R69, R70, R72, R73, R76, R115, R147, R148, R163 | polycarp-of-smyrna | yes |
 | Smyrna's letter on its witnesses: Quintus, the gathered bones, the letter sent on | R65, R66, R68, R71, R74, R75, R164 | polycarp-of-smyrna | yes |
-| Ignatius on the road to Rome, his letter to Rome, and his quarrel at Philadelphia | R43, R44, R45, R47, R48, R49, R50, R51, R52, R55, R159, R160, R161, R162 | ignatius-of-antioch | yes |
-| Justin's own turn to the Christians, his plea, and his fear of Crescens; the woman, Ptolemaeus and Lucius under Urbicus | R87, R97, R98, R169, R170, R171, R172, R173 | justin-martyr | yes |
+| Ignatius's letter to Rome, and his quarrel at Philadelphia | R44, R45, R47, R50, R51, R52, R55, R159, R160, R161, R162 | ignatius-of-antioch | yes |
+| Justin's own turn to the Christians, and his fear of Crescens; the woman, Ptolemaeus and Lucius under Urbicus | R97, R98, R169, R170, R171, R172, R173 | justin-martyr | yes |
 | Hermas's own life and household, his rules on marriage and repentance, the prophet tested, and his book's later reading | R77, R79, R80, R81, R83, R84, R86, R165, R166, R167 | hermas | yes |
 | Pliny's letter in full, and Trajan's reply | R38, R39, R41 | pliny-the-younger | yes |
 | The quarrel over the Easter fast under Victor, with Polycarp and Anicetus, Polycrates and Irenaeus | R116, R117, R118, R119, R120, R121, R122, R123, R126 | waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now | waiting list |
 | The New Prophecy put out by the churches of Asia | R133 | montanism-the-new-prophecy | yes |
 | Octavius's answer, Caecilius's charges citing Fronto | R137, R138, R139, R140 | latin-apologists | yes |
 | Rome's line of overseers, its gifts to other churches, and its converted households under Commodus | R111, R114, R145, R146 | roman-church-third-century | yes |
+| The witnesses of Vienne and Lyon one by one: the deaths of Blandina, Sanctus and Pothinus, Attalus, the arena | R129 | waiting list (a story brief, Gaul, about 177); this brief tells the shutting out, the charges, the fall and the return | waiting list |
 | The witnesses of Pergamum: Carpus, Papylus, Agathonice | R141, R142, R143, R182, R183 | waiting list (a story brief) | waiting list |
 | Rome's martyrs of the apostles' generation | R7 | waiting list (an apostolic-era entry) | waiting list |
 | The Scillitan martyrs of Carthage | R149, R150, R151, R184 | waiting list (Latin Africa before Tertullian) | waiting list |
 | The grandsons of Jude, farmers who led churches | R177 | waiting list (the churches of Palestine) | waiting list |
 | Christ as God, in an old sermon | R102 | the teaching segment | yes |
-| The rest of Rome's letter: Corinth's good past, the quarrel's course, the apostles' appointments, rich and poor, the closing prayer | R2, R3, R4, R5, R6, R8, R9, R11, R12, R14, R15, R155, R156 | the card | yes |
-| The rest of the Teaching: the Two Ways, baptism, fasting, prayer, travellers and prophets, leaders, correction | R21, R22, R24, R25, R26, R27, R29, R30, R31, R32, R34, R35, R157, R158 | the card | yes |
-| Polycarp's counsel to Philippi and Valens's fall | R57, R58, R59, R60, R61, R63, R64 | the card | yes |
+| The rest of Rome's letter: Corinth's good past, the quarrel's course, rich and poor, the closing prayer, and the three messengers who carried it | R3, R4, R5, R6, R11, R12, R14, R15, R16, R155, R156 | the card | yes |
+| The rest of the Teaching: the Two Ways, baptism, travellers and prophets, leaders, correction | R21, R22, R24, R25, R26, R29, R30, R31, R32, R34, R35, R157, R158 | the card | yes |
+| Polycarp's counsel to Philippi and Valens's fall | R57, R59, R60, R63, R64 | the card | yes |
 | Justin on prayer, taxes and newborns | R89, R90 | the card | yes |
 | Rome's letter read at Corinth; Dionysius's letters, Athens, Pinytus; Hegesippus at Corinth | R17, R110, R112, R113, R175, R176 | the card | yes |
 | Melito's petition for the plundered Christians of Asia | R152 | the card | yes |
@@ -49,13 +50,13 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| S1: the letter of the church of Rome to the church at Corinth (1 Clement) | Rome, in the time of Clement; no year in the letter | their own: the church of Rome | living as strangers; those who ransomed and fed others; the elders put out at Corinth; the three messengers | `anf01_apostolic-fathers-justin-irenaeus.xml` 519-520, 1932-1943, 2260-2265, 2395-2397; `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 17638-17640 |
+| S1: the letter of the church of Rome to the church at Corinth (1 Clement) | Rome, in the time of Clement; no year in the letter | their own: the church of Rome | living as strangers; those who ransomed and fed others; the elders put out at Corinth, and Rome's reason | `anf01_apostolic-fathers-justin-irenaeus.xml` 519-520, 1932-1943, 2260-2265, 2395-2397; `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 17638-17640 |
 | S2: the Teaching of the Twelve Apostles | writer, place and date unknown | their own: an unnamed community's handbook | the Lord's day gathering, sharing, the prayer over the bread | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12700-12706, 12827, 12960-12970, 13087-13095 |
-| S3: Ignatius, overseer of Antioch, his letters | on the road from Syria to Rome, a prisoner | their own: an overseer writing to churches | the overseer; the council and messengers; the households of Smyrna | `anf01_apostolic-fathers-justin-irenaeus.xml` 4703-4704, 8277-8287, 8503-8507, 8806-8863, 8869 |
-| S4: Polycarp and the elders, letter to Philippi | Smyrna, soon after Ignatius passed | their own | the elders send Ignatius's letters on | `anf01_apostolic-fathers-justin-irenaeus.xml` 3232-3234, 3613-3616 |
+| S3: Ignatius, overseer of Antioch, his letters | on the road from Syria to Rome, a prisoner | their own: an overseer writing to churches | the overseer; the teachers he warned against; the council and messenger; the households of Smyrna | `anf01_apostolic-fathers-justin-irenaeus.xml` 4703-4704, 8277-8287, 8503-8507, 8806-8863, 8869 |
+| S4: Polycarp and the elders, letter to Philippi | Smyrna, soon after Ignatius passed | their own | the elders send Ignatius's letters on; the elders' care; prayer for rulers and persecutors | `anf01_apostolic-fathers-justin-irenaeus.xml` 3232-3234, 3403-3405, 3594-3597, 3613-3616 |
 | S6: Hermas, the Shepherd | Rome | their own: a Roman Christian's visions | overseers who welcome; giving; deacons who robbed widows | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 2903-2907, 4908-4911, 4946-4953 |
 | S7: Justin, First Apology | Rome, about 150, to Antoninus Pius | their own: a Christian teacher | baptism, the thanksgiving, Sunday, the common fund | `anf01_apostolic-fathers-justin-irenaeus.xml` 14416-14423, 16234-16265, 16407-16530 |
-| S8: Justin, Second Apology | Rome, after the trials under Urbicus | their own | household slaves tortured | `anf01_apostolic-fathers-justin-irenaeus.xml` 17182-17186 |
+| S8: Justin, Second Apology | Rome, after the trials under Urbicus | their own | the household slaves of Christians tortured (part three) | `anf01_apostolic-fathers-justin-irenaeus.xml` 17182-17186 |
 | S9: the trial of Justin and his companions | Rome, before the prefect Rusticus; writer unknown | their own: a Christian record of the trial | where they met; the companions' answers; the deaths and burial | `anf01_apostolic-fathers-justin-irenaeus.xml` 29303-29406; Greek `acta-martyrum-selecta_gebhardt1902.txt` 1340-1442 |
 | S11: the Letter to Diognetus | writer, place and date unknown | their own | living as resident foreigners | `anf01_apostolic-fathers-justin-irenaeus.xml` 2723-2746 |
 | S12: Aristides of Athens, Apology | to an emperor; no place given for what it describes | their own | fasting to feed the poor; slaves called brothers | `aristides_apology-syriac-grc-eng_harris-robinson1893.txt` 2840-2860 |
@@ -68,7 +69,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 ## Qualifications and disputes the brief left out
 
 - The sources differ on who led each church. Ignatius urges one overseer with elders and helpers; Rome's letter, Hermas and Polycarp speak of elders who lead; the Teaching tells a church to choose its own overseers and helpers.
-- Only Rome's side of the quarrel at Corinth survives. Rome blamed a few rash, headstrong people.
+- Only Rome's side of the quarrel at Corinth survives.
 - The old sources give no year for Rome's letter, for Ignatius's journey or for Polycarp's death.
 - Pliny calls two slave women ministrae, servers. Whether that was a title is not known.
 - The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.
