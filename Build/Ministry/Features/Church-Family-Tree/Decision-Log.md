@@ -7897,3 +7897,13 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "i want people stories that include martyr and hard stories. some people are martyr, others are stories. i dont want another catagory". A tradition in full is its tradition brief, its people and its stories. Martyr and hard stories are included, each as a person entry where the martyr is a person, or as a story where it is a story; there is no separate martyr category.
 
 **Still to settle, one question at a time.** What happens to the running proof (Antioch); the order of the traditions; whether the engine's faults are fixed before the bulk of this work.
+
+## 2026-12-06 — What makes a person and what makes a story (Mark)
+
+**What came to Mark.** Asked for clear definitions, Mark was shown the kit's current wording (a person: "what they did, what it changed, and why they are on the tree", six shapes including martyr; a story: one happening and what it shows) and three dividing rules (the record decides; importance decides; both).
+
+**Mark's definition, in his words.** "People are who led and shaped the tradition or the faith, they have more than a scene, but they have teachings and others recognize them as a significant part of shaping a tradition or the faith, and the profile has the ability to share what they taught, not just what they did (like authors, aplogists, leaders etc.). a story is a person or group of people who live out their faith in a memorable way, including martyrs, faithful, impact but not meeting the level of a person"
+
+**In short.** A person: led or shaped the tradition or the faith, recognized by others as doing so, with teachings the profile can share as well as acts (authors, apologists, leaders). A story: a person or group who lived out their faith in a memorable way (martyrs, the faithful, those whose impact does not reach the level of a person). Martyrs are stories unless they also meet the person test. Not yet written into the Brief Kit or the engine (both frozen pending the list after the five).
+
+**Next, one question at a time.** The kinds of story.
