@@ -1058,7 +1058,8 @@ test('eras: --eras is its own run and no census movement id can collide with an 
 test('pronunciation list: every entry carries who set it and when; contested entries are held, not spoken', () => {
   const list = loadPronunciations();
   assert.ok(list.entries.every((e) => e.tag === 'ruled' && e.setBy === 'Mark' && e.date));
-  assert.deepEqual(list.held, []);
+  assert.ok(list.held.every((e) => e.tag === 'contested' && e.setBy === 'Claude draft' && e.date), 'held entries are drafts waiting for a ruling');
+  assert.ok(!list.entries.some((e) => list.held.some((h) => h.written === e.written)));
   const file = path.join(os.tmpdir(), `pron-${process.pid}.json`);
   fs.writeFileSync(file, JSON.stringify({ entries: [
     { written: 'Athanasius', say: 'ath-uh-NAY-shus', form: 'respelling', tag: 'settled' },
