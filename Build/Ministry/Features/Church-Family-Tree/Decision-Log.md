@@ -7919,3 +7919,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **What came to Mark.** With Syriac done and Antioch started, whether the five-subject proof goes on (Marcion of Pontus, the councils of 251, the Edessa flood), or the work turns to finishing traditions in full. Choices: A, fold the proof into the new plan; B, finish the five first; C, stop the proof now.
 
 **Ruling.** Mark: "a". Antioch carries on as an era 1 tradition. The Edessa flood of 201 becomes the first story of Syriac in full and tests the story kind. The person kind is tested on a real shaper of a tradition under Mark's definition (for Syriac, Ephrem or Aphrahat; the census lists Tatian, Aphrahat and Ephrem as its people), not on Marcion. The councils of 251 wait for the tradition they belong to. The engine's fault list is drawn up once these are in.
+
+## 2026-12-06 — The testing cycle finishes first; filling in the traditions comes after (Mark)
+
+**What came to Mark.** Which built tradition to finish in full first (Syriac, the Scattered Households or Alexandria).
+
+**Ruling.** Mark: "we have a lot to do, we will come back to fill in syriac after we finish the testing cycle we set out to do." The order question waits. The testing cycle, as folded in earlier today, runs first: Antioch (tradition, thin record, now running), the Edessa flood of 201 (story kind), and a person who shaped a tradition (person kind); the councils of 251 wait for their tradition. Then the engine's fault list, then filling in the traditions, Syriac included.
