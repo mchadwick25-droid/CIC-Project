@@ -1,0 +1,6 @@
+seat: reassessing
+part one, question 1 (written before part two was opened)
+
+Retelling of part one: These were the Syriac-speaking Christians of Edessa and Nisibis, two cities on Rome's border with Persia, from about 201 to about 410. They believed Christ had written to King Abgar of Edessa and sent the apostle Addai to teach the city, and they read Jesus' letter at the gate when enemies came. They held that no one was forced to believe; they met on Sunday, read the gospels woven into one, prayed at night, fed the poor, and chose clergy who did not chase money. Ephrem's hymns warned them off prying argument and against rival teachers. A deacon, Habib, was burned under Licinius. Nisibis held through three Persian sieges, which Ephrem sang as God being their wall and king; then in 363 Rome gave the city to Persia and its people had to leave. At Edessa about 373 the emperor's Arian party drove the people from their church; they worshipped on the plain, sang Ephrem's songs, and got the church back about 378. The connection: a church that trusted God, not walls or emperors, and kept its faith when both failed it.
+
+Part one gave: the whole picture. The center (sent word, kept freely, given to the poor, trust in God over walls and kings) is stated in paragraph two and the events run from founding to the return of 378.
