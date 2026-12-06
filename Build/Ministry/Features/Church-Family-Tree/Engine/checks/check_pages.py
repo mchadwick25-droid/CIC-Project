@@ -10,8 +10,12 @@ LIMITS = {
     "standard": 600,
     "Focus.md": 600,
     "Length.md": 600,
-    "Bar.md": 1100,
+    "Bar.md": 1110,
     "steps": 400,
+}
+PAGE_LIMITS = {
+    "steps/research.md": 420,
+    "steps/card.md": 410,
 }
 
 
@@ -24,7 +28,7 @@ def pages():
         target = ROOT / name
         if target.is_dir():
             for page in sorted(target.glob("*.md")):
-                yield page, limit
+                yield page, PAGE_LIMITS.get(f"{name}/{page.name}", limit)
         else:
             yield target, limit
 

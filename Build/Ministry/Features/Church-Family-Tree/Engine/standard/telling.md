@@ -5,8 +5,8 @@
 - Open part one on one moment, image or line from the record, in about three sentences. Bring the name in where the moment allows, never as a held-back reveal.
 - Then say the plan's center plainly. Both come within the first minute. Give who and where by the third sentence, and when by the end of the center.
 - Tell it once, in order: never the same event twice, and never the ending and then back. An event in the opening is told once: the opening shows the moment, and the brief picks it up from there.
-- Let time, place and tradition come in a clause at a time.
-- Give the connection room to become clear, through what people did: what they left the church and what they defended.
+- Let time, place and tradition come in a clause at a time. Name the tradition in the plain words a narrator would say aloud, never by the tree's own label ("the church the tree calls…").
+- Give the connection room to become clear, through what people did: what they left the church and what they defended. One clause may say who keeps them today, where a held source says so, beside what came of them, never as the close and never as a moral.
 - End on the subject itself: a scene, its own words, a death or an end, or the opening image again. End on a later writer only when that is the story's point.
 
 ## Parts

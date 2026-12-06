@@ -16,7 +16,7 @@ If there is no room to explain it, leave it out. If the old sources never explai
 
 ## Names
 
-Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed. Spell each name as the census spells it. Two writers of one place are told apart by more than the place: their time, their work or their side.
+Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed: a warning, not a cap. A name heard once that neither acts nor links is a note, and blocks only where the listener is lost. Spell each name as the census spells it. A name that could mean more than one person gets its place the first time each text uses it: "Socrates of Constantinople". A role or a time comes only where the place does not tell them apart. Two writers of one place are told apart by more than the place: their time, their work or their side.
 
 ## Nothing machine-made
 
@@ -24,7 +24,7 @@ Name a person only when they act in the brief or link to another page on the tre
 - No pattern of three the record does not set. Give as many items, acts or clauses as the source gives. Never round a list to three, or build three clauses for rhythm.
 - No word, phrase or sentence that adds nothing: no filler such as "simply", "indeed" or "in fact", no line that says the one before again, and no signpost that announces what the next sentence shows.
 - No phrase of the narrator's used twice. A later part may bring in a person or a term again so that it can be started alone, but in fresh words.
-- No sentence that only says what is missing, except where Explain it or `standard/witness-aloud.md` allows one.
+- No sentence that only says what is missing, except where Explain it, the outside witness row of `Focus.md`, or `standard/witness-aloud.md` allows one.
 - No "not X but Y" turn, no dash for drama, no question asked only to answer it.
 - No stock word: legacy, profound, testament, tapestry, enduring, remarkable.
 - Hold the listener with what happened and what people said, never with the narrator's drama.

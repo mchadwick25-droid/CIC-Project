@@ -622,3 +622,20 @@ def test_the_outside_review_gets_one_file_with_the_brief_as_heard_and_its_notes(
     assert "R1" not in text and "x 1-2" not in text and "y.xml" not in text
     built = notes.build(folder)
     assert "<th>Rendered from</th>" in built and "y.xml" not in built
+
+
+def test_every_ruling_holds_its_line():
+    assert load("check_rulings").main() == 0
+
+
+def test_a_ruling_whose_line_is_gone_fails(tmp_path, capsys):
+    rulings = load("check_rulings")
+    for _, home, _ in rulings.rows(rulings.ROOT / "Rulings.md"):
+        (tmp_path / home).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / home).write_text((rulings.ROOT / home).read_text(encoding="utf-8"), encoding="utf-8")
+    (tmp_path / "Rulings.md").write_text((rulings.ROOT / "Rulings.md").read_text(encoding="utf-8"), encoding="utf-8")
+    assert rulings.main(tmp_path) == 0
+    bar = tmp_path / "Bar.md"
+    bar.write_text(bar.read_text(encoding="utf-8").replace("A why the old sources never give is not a finding.", ""), encoding="utf-8")
+    assert rulings.main(tmp_path) == 1
+    assert "MISSING N13 Bar.md" in capsys.readouterr().out

@@ -38,13 +38,12 @@ A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` o
 ## Changing the engine
 
 1. Find the topic's one file and rewrite the line the change touches. No file restates another.
-2. Run `python checks/check_pages.py`. A page over its limit fails.
-3. Run the judged set (`steps/judged-set.md`). If the checks miss Mark's verdicts, undo the change.
+2. `python checks/check_pages.py` and `python checks/check_rulings.py` must pass. A ruling's line in `Rulings.md` changes only by Mark's named change order.
+3. If the judged set misses Mark's verdicts, undo the change.
 4. The pages carry no history. The reason and Mark's words go in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, naming the file.
 5. One session's changes reach `main` together, in one pull request apart from brief work.
 6. Nothing changes during a batch.
-7. When a test fails, change the design. Never patch it.
 
 ## Limits
 
-`README.md` 400 words. `Foundation.md`, `Focus.md`, `Length.md` and each page in `standard/` 600. Each step 400. `Bar.md` 1,100. Only Mark changes a limit.
+`README.md` 400 words. `Foundation.md`, `Focus.md`, `Length.md` and each page in `standard/` 600. Each step 400, `steps/research.md` 420, `steps/card.md` 410. `Bar.md` 1,110. Only Mark changes a limit.
