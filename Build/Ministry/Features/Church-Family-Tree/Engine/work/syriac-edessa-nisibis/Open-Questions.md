@@ -40,3 +40,5 @@ The reports: `Source-Check.md`, `Claims-Check.md`, `seats/brief-<seat>.md`. The 
 The choices (`steps/coordinator.md`, Passing):
 - A. The one mend: every finding goes to the author in the checkers' and seats' own words, then the one recheck (`steps/recheck.md`).
 - B. Stop the brief here and count it as the engine's result on this subject.
+
+**Mark's answer (2026-12-06):** "a". The one mend, then the one recheck.

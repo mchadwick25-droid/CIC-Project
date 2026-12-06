@@ -7821,3 +7821,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "A". Recorded with `tally.py ... settled`.
 
 **For the list after the five (not acted on; the engine is frozen).** The plan test reached MARK on both subjects run so far (Scattered Households and Syriac), and its two seats gave opposite verdicts on near-identical text. `checks/build_page.py` cannot build Mark's page before a brief exists, so the plan-stage page was built by hand from the files.
+
+## 2026-12-06 — Engine proof, Syriac: the brief goes to its one mend after the full check (Mark)
+
+**What came to Mark.** The full check printed MARK: three seats heard a list (scholar, teacher, skeptic), two heard talking down, the source check had 18 findings and the claims check 7. Choices: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject.
+
+**Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** On both subjects run so far the brief's seats heard a list; on this one three did, and the plan test's seats had not settled it. Here the cause the seats name is paragraphs opening on a source or a book ("their founding book says") rather than people acting.
