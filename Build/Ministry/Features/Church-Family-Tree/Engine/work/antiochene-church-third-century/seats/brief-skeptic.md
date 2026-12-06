@@ -1,0 +1,7 @@
+## Part one, before part two
+
+Retell: This is the Christians of Antioch in Syria, about 190 to 312. It opens with Serapion, their bishop, visiting Rhossus, letting a gospel under Peter's name be read, then finding some there held a false teaching and writing that he would hurry back. The people of Antioch held to the faith handed down about Christ and asked their bishop and clergy to live it. Serapion welcomed the apostles but refused writings falsely put out in their names. They later put out their own bishop for failing the faith, and almost all their surviving words come from Serapion and one long clergy letter. Serapion judged the disputed gospel (partly true, partly added), warned against the New Prophecy, and a Christian named Domninus turned to Jewish practice in persecution. Persecution came more than once, with churches destroyed in 303. Demetrianus was bishop in the 250s. Paul of Samosata followed about 260, was met by bishops many times, and was removed in favor of Domnus. Later bishops (Alexander, Nicaea 325, the 359 quarrel) refer back to Paul and the synod, and a few lines of Paul's own voice survive. The connection matters because this church held to its inherited faith and judged its own leaders by it.
+
+Whole picture or episode: it gave the whole span, but as a run of dated items and later references, more a chronicle than one picture.
+
+story_or_list leaning: list-like in the second half (dated one-line events).

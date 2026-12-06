@@ -1,0 +1,7 @@
+# Part one, heard alone (scholar)
+
+part_one: whole
+
+Retelling: This is the Christian church of Antioch in Syria from about 190 to 312, and a little beyond. It opens with Serapion, bishop from about 190, visiting Rhossus. There he let a gospel under Peter's name be read, and he found some of its readers holding a false teaching about Christ only seeming to have a body. The faith they held was the one handed down, and they asked their bishop and clergy to live it. They put out one of their own bishops for failing it. Almost all their surviving words come from Serapion and one long clergy letter against that bishop. Serapion also warned against the New Prophecy of Phrygia, sending Apolinarius's writing against it. Persecution came, some gave way (Domninus turned to Jewish practice), a bishop was imprisoned, and churches were destroyed in 303. Dionysius of Alexandria named Demetrianus in the 250s as a bishop at one with the East. After Demetrianus died about 260, Paul of Samosata was bishop, was judged at repeated synods in the 260s, and was removed, with Domnus put in his place. Lucian is named as Paul's successor who kept apart. Nicaea in 325 ruled on re-baptising Paulianists. In 359 and the 500s, later quarrels used the synod's record, and that is how a few lines of Paul's voice survive.
+
+Whole or episode: the whole picture. It runs across the full span and its main events, not one scene. The opening scene at Rhossus is an episode, but the part goes on to the whole life of the church. It leans toward a run of events, and its why is thin in places.
