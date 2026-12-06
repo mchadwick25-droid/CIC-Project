@@ -32,7 +32,8 @@
     "seat-seeker": 25766,
     "seat-skeptic": 26454,
     "claims-check": 120031,
-    "source-check": 207814
+    "source-check": 207814,
+    "recheck-skeptic": 26210
   },
   "reported": {
     "research": 363257,
@@ -50,6 +51,7 @@
     "seat-seeker": 25766,
     "seat-skeptic": 26454,
     "claims-check": 120031,
-    "source-check": 207814
+    "source-check": 207814,
+    "recheck-skeptic": 26210
   }
 }
