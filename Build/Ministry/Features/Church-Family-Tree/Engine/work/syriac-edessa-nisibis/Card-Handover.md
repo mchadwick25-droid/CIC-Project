@@ -6,7 +6,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 
 ## Sent to the card by the plan
 
-Who carried the letter to Jesus (R8, R105); the promise missing from Eusebius's copy, and Procopius on it (R9, R173); which apostle came (R11, R61, R139); the founding book's claim to have been written by the king's scribe Labubna (R27); Habib's writer and his year (R41, R48, R152); Aggai and the line of bishops (R25, R52); Edessa's archive (R99); Edessa's old gods and Abgar's ban on self-castration (R4, R12, R138); later tellings of the founding (R137, R153-R155, R212); Jacob's death and prayers against Ephrem's three bishops (R32, R159, R170, R216); the siege years (R158, R160); Barses and Eulogius as "bishops of no city" (R182); "Babes" or Babu (R78); Julian's motive at Edessa (R178, R179); "the whole city" as Eusebius's and Sozomen's judgment (R112, R175, R186); the bishops of Osrhoene in the 190s (R187); church laws the brief leaves out (R13, R21, R55, R58, R59, R61, R80, R85, R87); hermits round Edessa and Julian Saba (R103, R157, R174, R180, R192, R195); the chronicle's bishops and buildings (R31, R191, R193, R194, R196-R200); Absamia's songs (R40); Thomas's church and Edessa's bishop as visitors saw them (R100, R102, R104, R107, R211).
+Who carried the letter to Jesus (R8, R105); the promise missing from Eusebius's copy, and Procopius on it (R9, R173); which apostle came (R11, R61, R139); the founding book's claim to have been written by the king's scribe Labubna (R27); Habib's writer and his year (R41, R48, R152); Aggai and the line of bishops (R25, R52); Edessa's archive (R99); Edessa's old gods and Abgar's ban on self-castration (R4, R12, R138); later tellings of the founding (R137, R153-R155, R212); Jacob's death and prayers against Ephrem's three bishops (R32, R159, R170, R216); the siege years (R158, R160); Barses and Eulogius as "bishops of no city" (R182); "Babes" or Babu (R78); Julian's motive at Edessa (R178, R179); "the whole city" as Eusebius's and Sozomen's judgment (R112, R175, R186); the bishops of Osrhoene in the 190s (R187); church laws the brief leaves out (R13, R21, R55, R58, R59, R61, R80, R85, R87); hermits round Edessa and Julian Saba (R103, R157, R174, R180, R192, R195); the chronicle's bishops and buildings (R31, R191, R193, R194, R196-R200); Absamia's songs (R40); Addai's word against other work (R20); Palut's ordination at Antioch (R26); the leader who may not act alone (R57); the church of the Confessors (R33); Eusebius's judgment on the whole city (R186); Julian's letter (R132); Thomas's church and Edessa's bishop as visitors saw them (R100, R102, R104, R107, R211).
 
 ## Told elsewhere
 
@@ -14,9 +14,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| Bardaisan's teaching on fate and freedom, and his son's melodies | R1, R2, R3, R114, R148 | bardaisan-of-edessa, bardaisanite-current | yes |
+| Bardaisan's teaching on fate and freedom | R1, R2, R3, R148 | bardaisan-of-edessa, bardaisanite-current | yes |
 | Ephrem's own life, his famine relief and the fame of his works | R35, R93, R113, R116, R125, R127, R128, R172 | ephrem-the-syrian | yes |
-| Ephrem's arguments against Marcion's and Mani's followers, in depth | R29, R95, R96, R97 | marcion-marcionism, manichaeism | yes |
+| The chronicle's notes of Marcion, Bardaisan and Mani; their teachings in depth | R29 | marcion-marcionism, manichaeism | yes |
 | Thomas's mission and death in India, in the Acts of Thomas | R62, R63, R64, R65, R66, R67 | st-thomas-christians-of-india, apocryphal-and-pseudepigraphal-literature | yes |
 | The bishops of Edessa and Nisibis at Nicaea | R133, R215 | council-of-nicaea-325 | yes |
 | The synod of 410's date, and Aphrahat | R134, R136 | persian-church-of-the-east-early | yes |
@@ -30,12 +30,14 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Sharbil and Barsamya | R50, R51, R52, R208, R209, R210 | a story | no: waiting list |
 | The portrait of Jesus sent to Abgar | R10, R139 | a story | no: waiting list |
 | The Odes of Solomon, place and date unknown | R142, R143 | an entry of its own | no: waiting list |
-| Nativity and baptism hymns, Ephrem on debate and on virginity, the later East Syrian rite | R86, R87, R88, R89, R90, R92, R98, R144, R145 | the teaching segment | no: waiting |
+| The rest of the Nativity and baptism hymns, Ephrem on debate and on virginity, the later East Syrian rite | R87, R89, R92, R98, R144, R145 | the teaching segment | no: waiting |
 | Julian's letter seizing the funds of a church at Edessa | R132 | card | yes |
 | The one mother church of Nisibis and its daughters | R77 | card | yes |
 | The founding book's other details: the church built, churches in the villages | R13, R21 | card | yes |
 | The chronicle's other bishops and buildings | R31, R191, R193, R194, R196, R197, R198, R199, R200 | card | yes |
-| Arguments against Bardaisan in Ephrem's prose | R2, R3, R95 | card | yes |
+| Arguments against Bardaisan in Ephrem's prose | R2, R3 | card | yes |
+| Addai's word that the clergy take no other work; Palut ordained at Antioch, and the bishops' line through him; the leader who may not act alone; the church of the Confessors | R20, R26, R52, R57, R33 | card | yes |
+| Eusebius's judgment that the whole city was devoted to Christ | R186 | card | yes |
 | What only the Chronicle of Arbela or the Chronicle of Seert tells | R167, R168, R169, R171 | none: rated Inferential-Thin, kept off brief and card | no |
 
 ## Sources this brief stands on
@@ -45,6 +47,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S1 The Teaching of Addai, anonymous | Edessa; date unknown | their own | the founding story, Addai's charge, church life, Palut | `addai_doctrine-of-addai.txt` 25-91 |
 | S2 The Chronicle of Edessa, anonymous | Edessa, ending in the 540s | their own, later | the flood of about 201, bishops, buildings, the exile and return, Thomas's coffin | `chronicle-of-edessa_cowper.txt` 53-119 |
 | S3 Ephrem, Nisibene Hymns | Nisibis and Edessa, 4th century | their own | the sieges, the bishops, the war's cost, Thomas's bones | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 13733-16509 |
+| S4 Ephrem, Hymns on the Nativity | Nisibis or Edessa, mid-4th century; place not stated | their own | Mary on the child who lived in her and outside her | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 18849-18851 |
+| S5 Hymns for the Feast of the Epiphany, printed under Ephrem's name | place and year not stated | their own, as attributed | what baptism meant: the oil and Christ's seal, the newly baptised in white | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 20319-20321, 21295-21296 |
 | S6 Ephrem, The Pearl: Hymns on the Faith | Ephrem's lifetime, place not stated | their own | praise over prying | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 21833-21834 |
 | S8 Ephrem, Prose Refutations | Edessa, Ephrem's lifetime | their own | his writing against rival teachers | `ephraim_prose-refutations_mitchell1912-1921.txt` 1015-2496 |
 | S9 The Book of the Laws of Countries, by Philip, a disciple of Bardaisan | Edessa, early 3rd century | their own (Bardaisan's circle) | Christians' name, Sunday meeting, marriage | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 68966-69037 |
@@ -52,7 +56,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S11 The Martyrdom of Habib the Deacon | Edessa | their own | Habib's ministry, words, death and burial | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 64835-65302 |
 | S16 Eusebius, Church History | Caesarea, early 4th century | outsider | the city devoted to Christ; his copy of the letter | `npnf201_eusebius-church-history-life-of-constantine.xml` 9520-10057 |
 | S17 Egeria, Pilgrimage | Edessa, late 4th century | outsider, a pilgrim | the letter read at the gate | `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3343-3520 |
-| S19 Sozomen, Church History | Constantinople, two generations later | outsider | Valens at Edessa, Ephrem's songs, monks near Nisibis, Julian's refusal | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 32051-39855 |
+| S19 Sozomen, Church History | Constantinople, two generations later | outsider | Valens at Edessa, Ephrem's songs and Harmonius's tunes, monks near Nisibis, Julian's refusal | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 32051-39855 |
 | S20 Theodoret, Church History | Cyrrhus, two generations later | outsider, a neighbour | the river turned on the wall; Nisibis on the border | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 11065-11147 |
 | S21 Theodoret, Religious History | Cyrrhus, about a century later | outsider, a neighbour | Jacob's body carried out | `theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt` 101189-101194 |
 | S24 Ammianus Marcellinus, History | an officer who saw Nisibis in 363 | outsider, eyewitness | the surrender, the people's plea and grief | `ammianus-marcellinus_roman-history_yonge1862.txt` 12175-21078 |
