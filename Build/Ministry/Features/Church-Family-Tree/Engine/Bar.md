@@ -27,7 +27,7 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 18. **Names.** A person the record names, or a witness, given by role alone; a name not spelled as the census spells it; or two people a listener would hear as one.
 19. **Ending.** An ending not on the subject, or on a later writer where that is not the story's point.
 20. **The thread.** A sentence a listener cannot follow on one hearing, so that they lose where the brief is going; or a brief they would not stay with to the end.
-21. **Plain words.** A word on the research file's Words to explain used without its plain sense the first time; two glosses stacked in one sentence; older English left unrendered; "the Jews" in our own English; a work first spoken of without its own title; a reading level past the hard limits of `standard/accessibility.md`.
+21. **Plain words.** A word on the research's Words to explain left unexplained the first time in each part; two glosses stacked in one sentence; older English left unrendered; "the Jews" in our own English; a work first spoken of without its own title; a reading level past the hard limits of `standard/accessibility.md`.
 22. **False belief.** Any other sentence after which a listener would believe something false.
 
 ## The floor

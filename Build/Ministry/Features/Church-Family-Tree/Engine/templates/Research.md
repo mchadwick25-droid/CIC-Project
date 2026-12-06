@@ -13,6 +13,13 @@ Kind: · Census id: · Date gathered:
 
 What was searched, by which names, how many files were opened, which were used, and why each main source was set aside.
 
+### Shelf rows to add
+
+Each shelf lead that held when read, or "none".
+
+| Census id | File | Work and author | Locus | Role | What the passage shows | voice_of, where `cic/corpus-map/README.md` calls for it |
+|---|---|---|---|---|---|---|
+
 ## Rows
 
 Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.
@@ -33,6 +40,13 @@ Each of their own sources, whole (`Focus.md`, Their own weight).
 |---|---|---|
 
 Where the surviving record is lopsided, and why:
+
+## What came of them
+
+What later witnesses carried on and used, heaviest first: the thing the most witnesses show comes first (`Focus.md`, Their own weight).
+
+| What was carried on or used | Each later witness who shows it, and when | Rows |
+|---|---|---|
 
 ## Dates, worded for the brief
 

@@ -12,7 +12,8 @@ It prints one line for each thing out of step:
              or one of their own sources in Sources held has no core rows;
 - `quote`    a quote's Rendered from does not fit its original: the printed English where the original
              is given, or a language where none is (`standard/rigor.md`, Quotes);
-- `date`     a year the Dates table works out as "about" is told without it (`standard/rigor.md`, Dates).
+- `date`     a year the Dates table works out as "about" is told without it (`standard/rigor.md`, Dates);
+- `came`     the research lists nothing under What came of them (`Focus.md`, Their own weight).
 
 A core row the brief sends to its home under Told elsewhere is printed as `look`, for the source
 checker to weigh (steps/source-check.md). So is each row told in the checked brief (`checked/`,
@@ -23,7 +24,7 @@ file at the lines it cites. Words it does not find there are printed as `look`, 
 open first: a scan's Greek or Latin often will not match letter for letter.
 
 `--research` runs only the tests on the research file, before any brief is written: the words
-beside the Library, and the core rows of their own sources. Exit 1 when any line but `look` is printed.
+beside the Library, the core rows of their own sources, and what came of them. Exit 1 when any line but `look` is printed.
 """
 from __future__ import annotations
 
@@ -284,10 +285,18 @@ def core_lines(folder: Path) -> list[str]:
     ]
 
 
+def came_lines(research: str) -> list[str]:
+    """What later witnesses carried on and used, heaviest first (Focus.md, Their own weight)."""
+    if any(any(row) for row in table_after(research, "What came of them")[1:]):
+        return []
+    return ["came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)"]
+
+
 def run(folder: Path, research_only: bool = False) -> list[str]:
     if not (folder / "Research.md").exists():
         return ["evidence Research.md is not written"]
-    lines = quote_lines(folder) + own_source_lines((folder / "Research.md").read_text(encoding="utf-8"))
+    research = (folder / "Research.md").read_text(encoding="utf-8")
+    lines = quote_lines(folder) + own_source_lines(research) + came_lines(research)
     if research_only:
         return lines
     if not (folder / "Evidence.md").exists():

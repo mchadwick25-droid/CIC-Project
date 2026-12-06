@@ -10,7 +10,9 @@ under 60, names left out (standard/accessibility.md, Reading level). Each
 sentence past 25 words is listed for the source checker (standard/telling.md,
 Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
 for the claims check to rule on (steps/claims-check.md). A grade under 8 or an
-average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Every other line is for the author.
+average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Each word on the
+research file's Words to explain that a part uses with no plain word near its first use there is
+listed for the source checker (bar 21). Every other line is for the author.
 """
 from __future__ import annotations
 
@@ -178,6 +180,50 @@ def openings_and_closes(parts: list[tuple[str, str]]) -> list[str]:
     return looks
 
 
+KNOWN = {"bishop", "deacon", "scripture", "gospel", "church"}  # standard/accessibility.md, A new word
+
+
+def words_to_explain(research: str) -> list[tuple[list[str], str]]:
+    """Each row of Words to explain: its terms (a one-word gloss in brackets counts as one) and the plain word."""
+    found = re.search(r"(?m)^#+\s+Words to explain.*$", research)
+    rows: list[tuple[list[str], str]] = []
+    for line in (research[found.end():] if found else "").splitlines():
+        line = line.strip()
+        if re.match(r"^#+\s", line) or (rows and not line.startswith("|")):
+            break
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if not line.startswith("|") or len(cells) < 2 or re.fullmatch(r"[\s:|-]+", line) or cells[0].lower() == "word":
+            continue
+        head, _, bracket = cells[0].partition("(")
+        terms = [t.strip() for t in head.split(",") if t.strip()]
+        inner = bracket.rstrip(")").strip()
+        if inner and " " not in inner and inner[:1].islower():
+            terms.append(inner)
+        rows.append(([t for t in terms if t.lower() not in KNOWN], cells[1]))
+    return rows
+
+
+def gloss_lines(folder: Path, parts: list[tuple[str, str]]) -> list[str]:
+    """Each word to explain whose first use in a part has no plain word in that sentence or the one on either side."""
+    research = folder / "Research.md"
+    if not research.exists():
+        return []
+    out: list[str] = []
+    for terms, plain in words_to_explain(research.read_text(encoding="utf-8")):
+        stems = {w.lower()[:5] for w in WORD.findall(plain) if len(w) > 3 and w.lower() not in STOP}
+        for label, text in parts:
+            sents = sentences(text)
+            for term in terms:
+                hit = next((i for i, s in enumerate(sents) if re.search(rf"\b{re.escape(term)}(?:s|es)?\b", s, re.I)), None)
+                if hit is None:
+                    continue
+                near = {w.lower()[:5] for s in sents[max(hit - 1, 0):hit + 2] for w in WORD.findall(s)}
+                if stems and not stems & near:
+                    out.append(f"gloss {label}: \"{term}\" first comes with no plain word near it ({plain[:40]}): {sents[hit][:70]}")
+                break
+    return out
+
+
 def parts_of(target: Path) -> tuple[Path, list[tuple[str, str]]]:
     """Return the whole-brief path and each part as (label, text). Joins part files where there are any."""
     if target.is_file():
@@ -207,6 +253,8 @@ def run(target: Path) -> tuple[bool, list[str]]:
         lines += [f"ALARM {line}" for line in alarms]
         lines += [f"look  {line}" for line in looks[1:]]
     lines += [f"look  {line}" for line in openings_and_closes(parts) + said_again(parts)]
+    if target.is_dir():
+        lines += [f"look  {line}" for line in gloss_lines(target, parts)]
     return failed, lines
 
 

@@ -162,7 +162,7 @@ def latest_hearing(folder: Path) -> dict[str, Path]:
 def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
-        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder)
+        lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder) + came_of_them_faults(folder)
         return ("PLAN" if lines else "PASS"), lines
     if stage == "brief":
         lines, _ = report_faults(folder, SOURCE_REPORTS)
@@ -211,6 +211,23 @@ def telling_faults(folder: Path) -> list[str]:
         for n, words in enumerate(counts, 1)
         if words > TELLING
     ]
+
+
+def came_of_them_faults(folder: Path) -> list[str]:
+    """What came of them is gathered, given its weight in the plan, and its heaviest told in part one (Focus.md; standard/telling.md, Parts)."""
+    research = (folder / "Research.md").read_text(encoding="utf-8") if (folder / "Research.md").exists() else ""
+    came = [row for row in check_record.table_after(research, "What came of them")[1:] if any(row)]
+    if not came:
+        return ["Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)"]
+    plan = (folder / "Plan.md").read_text(encoding="utf-8") if (folder / "Plan.md").exists() else ""
+    out = [] if re.search(r"(?mi)^\|\s*What came of them", plan) else ["Plan.md weights give What came of them no row (steps/plan.md, The weights)"]
+    part_one = re.search(r"(?ms)^##\s+Part 1\b(.*?)(?=^##\s)", plan + "\n## ")
+    rows_line = re.search(r"(?m)^\*\*Rows\b.*$", part_one.group(1)) if part_one else None
+    told = set(check_record.ROW_ID.findall(rows_line.group(0))) if rows_line else set()
+    heaviest = set(check_record.ROW_ID.findall(came[0][-1]))
+    if heaviest and not heaviest & told:
+        out.append(f"part one tells none of the heaviest thing that came of them ({', '.join(sorted(heaviest))}): {came[0][0][:60]} (standard/telling.md, Parts)")
+    return out
 
 
 def read_record(folder: Path) -> dict:

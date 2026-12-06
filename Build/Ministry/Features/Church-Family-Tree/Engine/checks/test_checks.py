@@ -12,7 +12,10 @@ CLEAN_SEAT = "seat: {seat}\nstory_or_list: story\nwhose: people\ntalks_down: no\
 CLEAN_SOURCE = "sentences: 20\nnot_held: 0\nfindings: 0\nbars:\n\n| # | Sentence | Held |\n|---|---|---|\n| 1 | The church met | held |\n"
 
 
-RESEARCH = "## Sources held\n\n| Id | Work | File |\n|---|---|---|\n\n## Rows\n\n| Row | Lines | Rendering | Place | Source id, file and lines |\n|---|---|---|---|---|\n"
+NO_CAME = "## Sources held\n\n| Id | Work | File |\n|---|---|---|\n\n## Rows\n\n| Row | Lines | Rendering | Place | Source id, file and lines |\n|---|---|---|---|---|\n"
+CAME = "\n## What came of them\n\n| What | Witness | Rows |\n|---|---|---|\n| Their letters were read aloud | Eusebius, about 325 | R7 |\n"
+RESEARCH = CAME + NO_CAME
+PLAN = "**The weights**\n\n| Theme | Record | Brief |\n|---|---|---|\n| What came of them | - | 10% |\n\n## Part 1: Dawn\n\n**Rows:** R1, R7.\n\n## Part 2: Dusk\n\n**Rows:** R2.\n"
 EVIDENCE = "| Part | Paragraph | Sentence | Sentence opens | Rows | File and lines |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | The church met at dawn | R1 | x 1-2 |\n"
 
 
@@ -402,6 +405,7 @@ def plan_folder(tmp_path):
     for seat in ("seeker", "skeptic"):
         (folder / "seats" / f"plan-{seat}.md").write_text(CLEAN_SEAT.format(seat=seat), encoding="utf-8")
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 100, encoding="utf-8")
+    (folder / "Plan.md").write_text(PLAN, encoding="utf-8")
     return tally, folder
 
 
@@ -426,11 +430,24 @@ def test_a_part_told_too_long_fails_the_plan(tmp_path):
 
 def test_a_plan_that_retells_its_rows_fails(tmp_path):
     tally, folder = plan_folder(tmp_path)
-    (folder / "Plan.md").write_text("word " * 1200, encoding="utf-8")
+    padding = 1200 - tally.words_in(PLAN)
+    (folder / "Plan.md").write_text(PLAN + "word " * padding, encoding="utf-8")
     assert tally.judge(folder, "plan")[0] == "PASS"
-    (folder / "Plan.md").write_text("word " * 1201, encoding="utf-8")
+    (folder / "Plan.md").write_text(PLAN + "word " * (padding + 1), encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("Plan.md has 1201 words" in line for line in lines)
+
+
+def test_what_came_of_them_is_gathered_weighed_and_told_in_part_one(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    assert tally.judge(folder, "plan")[0] == "PASS"
+    (folder / "Plan.md").write_text(PLAN.replace("R1, R7", "R1").replace("R2.", "R2, R7."), encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PLAN" and any("part one tells none of the heaviest thing that came of them (R7)" in line for line in lines)
+    (folder / "Plan.md").write_text(PLAN.replace("| What came of them | - | 10% |\n", ""), encoding="utf-8")
+    assert any("give What came of them no row" in line for line in tally.judge(folder, "plan")[1])
+    (folder / "Research.md").write_text(NO_CAME, encoding="utf-8")
+    assert any("lists nothing under What came of them" in line for line in tally.judge(folder, "plan")[1])
 
 
 def test_a_sentence_with_no_evidence_row_sends_the_brief_to_a_mend(tmp_path):
@@ -539,7 +556,7 @@ OWN_RESEARCH = (
     "## Rows\n\n| Row | Lines | Rendering | Place | Source id, file and lines |\n|---|---|---|---|---|\n"
     "\n## Core of their own sources\n\n| Source id | Chiefly about | Parts | Core rows |\n|---|---|---|---|\n"
     "| S1 | God and the soul | 1-40: R1 | R1 |\n| S2 | A visit | open | open |\n"
-)
+) + CAME
 
 
 def test_the_research_is_checked_before_any_brief_and_each_own_source_has_core_rows(tmp_path):
@@ -549,6 +566,9 @@ def test_the_research_is_checked_before_any_brief_and_each_own_source_has_core_r
     (folder / "Research.md").write_text(OWN_RESEARCH, encoding="utf-8")
     lines = record.run(folder, research_only=True)
     assert lines == ["core  source S2 is their own and has no core rows (Focus.md, Their own weight)"]
+    (folder / "Research.md").write_text(OWN_RESEARCH.replace(CAME, ""), encoding="utf-8")
+    assert record.run(folder, research_only=True)[-1].startswith("came  Research.md lists nothing under What came of them")
+    (folder / "Research.md").write_text(OWN_RESEARCH, encoding="utf-8")
     assert record.main(["check_record", "--research", str(folder)]) == 1
     assert any("Evidence.md is not written" in line for line in record.run(folder))
 
@@ -639,3 +659,16 @@ def test_a_ruling_whose_line_is_gone_fails(tmp_path, capsys):
     bar.write_text(bar.read_text(encoding="utf-8").replace("A why the old sources never give is not a finding.", ""), encoding="utf-8")
     assert rulings.main(tmp_path) == 1
     assert "MISSING N13 Bar.md" in capsys.readouterr().out
+
+
+def test_a_word_to_explain_is_listed_where_a_part_uses_it_with_no_plain_word(tmp_path):
+    brief = load("check_brief")
+    folder = tmp_path / "a-church"
+    folder.mkdir()
+    (folder / "Research.md").write_text(
+        "## Words to explain\n\n| Word | The plain word to say first |\n|---|---|\n"
+        "| presbyter (presbuteros) | elder |\n| bishop | overseer |\n\n## Do not say\n", encoding="utf-8")
+    (folder / "a-church.part1.txt").write_text(PLAIN + "Each presbyter, an elder of the church, kept the money. " + PLAIN, encoding="utf-8")
+    (folder / "a-church.part2.txt").write_text(PLAIN + "The presbyters kept the money. " + PLAIN + "The bishop came.", encoding="utf-8")
+    looks = [line for line in brief.run(folder)[1] if "gloss" in line]
+    assert len(looks) == 1 and "gloss part 2: \"presbyter\"" in looks[0]
