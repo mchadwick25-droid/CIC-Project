@@ -45,7 +45,8 @@
     "author-outside": 208576,
     "outside-check": 149510,
     "fix-research": 238224,
-    "fix-author": 245682
+    "fix-author": 245682,
+    "fix-check": 118056
   },
   "reported": {
     "research": 118278,
@@ -72,7 +73,8 @@
     "author-outside": 208576,
     "outside-check": 149510,
     "fix-research": 238224,
-    "fix-author": 245682
+    "fix-author": 245682,
+    "fix-check": 118056
   },
   "settled": [
     "plan",
