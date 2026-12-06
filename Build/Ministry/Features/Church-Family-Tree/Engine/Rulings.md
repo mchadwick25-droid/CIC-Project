@@ -1,6 +1,6 @@
 # Mark's rulings
 
-Each ruling the engine carries, with the line that holds it. `python checks/check_rulings.py` fails if a phrase is gone from its home.
+Each ruling the engine carries, with the line that holds it. Every change to the engine keeps `python checks/check_rulings.py` passing: it fails if a phrase is gone from its home. A ruling's line changes only by Mark's named change order.
 
 | Id | Date | Mark's words | Home | Phrase |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Each ruling the engine carries, with the line that holds it. `python checks/chec
 | C04 | 2026-11-15 | "Craft is also good story telling and flow, no ai tells hanging sentences and everything is relevant to the story" | Bar.md | a word or sentence that adds nothing |
 | C05 | 2026-12-05 | "they seem to still have ai tells, (patterns of three), extra words etc."; "yes option 1," | standard/craft.md | No pattern of three the record does not set |
 | C06 | 2026-11-15 | "leave modern scholars out of the brief and put them on the card" ("yes") | standard/rigor.md | It is never named in the brief |
-| C07 | 2026-11-15 | "do we need to have everything referenced in the story, like who says what" ("yes" to naming a witness only where trust turns on it) | standard/witness-aloud.md | Name a witness only where the listener would otherwise be misled |
+| C07 | 2026-11-15 | "do we need to have everything referenced in the story, like who says what" ("yes" to naming a witness only where trust turns on it) | standard/witness-aloud.md | Credit a witness aloud where the listener would otherwise be misled |
 | C08 | 2026-11-24 | "a, voices not citations, modern for clarification of old text or finding of sources from that period, not opinion or speculation" | standard/rigor.md | A modern work is a tool, never a witness |
 | C09 | 2026-11-24 | "a" (card: modern works, "one line on what it covers, never what it argues") | steps/card.md | with one line on what it covers, never what it argues |
 | C10 | 2026-11-24 | "a" (an act of force the sources don't explain) | standard/craft.md | with no reason added and no word on the missing one |
@@ -98,6 +98,8 @@ Each ruling the engine carries, with the line that holds it. `python checks/chec
 | C92 | 2026-11-16 | "Two kinds, kept apart (Recommended)" | steps/card-check.md | Set each quote's `secondReading` |
 | C93 | 2026-11-17 | "yes, make that change" | steps/card.md | A claim with no support found stays, listed as not found |
 | C94 | 2026-11-25 | "a, and yes to the scans and guess as F" | standard/rigor.md | A date that rests only on one editor's guess |
+| M1 | 2026-12-06 | "1" (to "Name what the record names"); "we do need to not speak in vagueness"; "it says a bishop and ... but no names" | standard/craft.md | Where the record names a person, the brief names them, with their role the first time |
+| M2 | 2026-12-06 | "2" (what came of them is weighed by what later witnesses carried on and used) | Focus.md | What came of them is weighed by what later witnesses carried on and used, heaviest first |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

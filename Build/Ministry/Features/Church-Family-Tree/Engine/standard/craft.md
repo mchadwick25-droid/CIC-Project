@@ -16,7 +16,7 @@ If there is no room to explain it, leave it out. If the old sources never explai
 
 ## Names
 
-Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role. An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed: a warning, not a cap. A name heard once that neither acts nor links is a note, and blocks only where the listener is lost. Spell each name as the census spells it. A name that could mean more than one person gets its place the first time each text uses it: "Socrates of Constantinople". A role or a time comes only where the place does not tell them apart. Two writers of one place are told apart by more than the place: their time, their work or their side.
+Where the record names a person, the brief names them, with their role the first time: "Anicetus, bishop of Rome", never "a bishop". A bare role stands only where the record gives no name. Where a source lists many people, name those who act and give the rest as the source counts them: "twenty-six bishops". An emperor named only to give a date by his reign does not count as a name. Past about six names, ask whether each is needed: a warning, not a cap. A name heard once that neither acts nor links is a note, and blocks only where the listener is lost. Spell each name as the census spells it. A name that could mean more than one person gets its place the first time each text uses it: "Socrates of Constantinople". A role or a time comes only where the place does not tell them apart. Two writers of one place are told apart by more than the place: their time, their work or their side.
 
 ## Nothing machine-made
 

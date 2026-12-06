@@ -10,10 +10,11 @@ LIMITS = {
     "standard": 600,
     "Focus.md": 600,
     "Length.md": 600,
-    "Bar.md": 1110,
+    "Bar.md": 1100,
     "steps": 400,
 }
 PAGE_LIMITS = {
+    "standard/craft.md": 630,
     "steps/research.md": 420,
     "steps/card.md": 410,
 }

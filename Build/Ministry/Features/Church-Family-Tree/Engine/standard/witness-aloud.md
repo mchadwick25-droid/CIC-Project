@@ -1,6 +1,6 @@
 # Rigor: naming a witness aloud
 
-Tell what the old sources agree on in the narrator's own voice. Name a witness only where the listener would otherwise be misled:
+Tell what the old sources agree on in the narrator's own voice. A witness is always named as a person: "Eusebius says", "his own letters say". Never refer to whoever produced a text by role alone: not "his editor", "the translator", "a later historian" or "a modern scholar". Credit a witness aloud where the listener would otherwise be misled:
 
 - where the old sources differ: say so, and credit each;
 - for a wonder: it stays in its witness's voice;
