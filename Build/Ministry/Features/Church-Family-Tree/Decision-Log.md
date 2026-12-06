@@ -7839,3 +7839,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". The AI-skeptic reading and the outside review go ahead; the one outside mend cuts the repeats and closes the ten findings, and the outside check tests them.
 
 **For the list after the five (not acted on; the engine is frozen).** A list block from repeated events or source-led paragraphs has now come on both subjects run (Scattered and Syriac), so it counts as a design fault.
+
+## 2026-12-06 — Final grading standard: grade 7 with a little flex; the writing standard and the engine are unchanged (Mark)
+
+**What came to Mark.** After the Syriac outside mend, `check_brief.py` printed the under-8 alarm on all three parts (grades 6.7, 7.6 and 6.8; ease 76 to 79). Mark read the brief: "when i read it it doesn't feel to simple".
+
+**Ruling.** Mark: "lets drop it to 7th grade with a little flex", then: "dont change the engine, just the final grading standard, i dont want it written to a lower level". Briefs are still written to the existing standard (aim for grade 8 to 9; never simplify to move a score), and the engine's files and its alarm stay as they are. When a finished brief is judged, a reading grade of about 7, a little under it included, is acceptable and is not by itself a sign of talking down. The coordinator reads "a little flex" as about half a grade (to about 6.5), pending Mark's word. Hard limits are unchanged (grade 10, ease 60, names left out).
+
+**Applied to.** The Syriac proof brief: its parts sit at 6.7 to 7.6, inside the final standard.

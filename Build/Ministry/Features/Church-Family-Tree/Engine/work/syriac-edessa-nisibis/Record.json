@@ -42,7 +42,8 @@
     "recheck-scholar": 86473,
     "recheck": 214733,
     "ai-skeptic": 78960,
-    "author-outside": 208576
+    "author-outside": 208576,
+    "outside-check": 149510
   },
   "reported": {
     "research": 118278,
@@ -66,7 +67,8 @@
     "recheck-scholar": 86473,
     "recheck": 214733,
     "ai-skeptic": 78960,
-    "author-outside": 208576
+    "author-outside": 208576,
+    "outside-check": 149510
   },
   "settled": [
     "plan",
