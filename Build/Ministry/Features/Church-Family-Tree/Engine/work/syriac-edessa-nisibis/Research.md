@@ -513,6 +513,13 @@ Where the surviving record is lopsided, and why: almost all their own words for 
 | "Nisibis's people chose to leave with Jacob's body." | They were ordered out and begged to stay; Theodoret says they carried his body as they went. | R188, R176 |
 | "The people of Edessa were all Christians." | Eusebius and Sozomen say the whole city was; tell it as their judgment. | R186, R112 |
 | Dropping their hostility to the Jews | Their founding book has the first clergy vow not to mix with the Jews, and has Abgar glad that the Jews were punished. Tell it plainly, with the same book's word that no one was forced to believe. | R23, R146, R14 |
+| "From about 201 they held that Christ sent them Addai", told of Edessa and Nisibis together | Edessa's own founding story; Eusebius, early in the 300s, is the first held witness to it, and no held source gives it at Nisibis. | R8-R11, R99, R186 |
+| "They gave all they had to the poor." | Part of their gifts went to feed the poor; Ephrem says Nisibis's three bishops died owning nothing. | R18, R83 |
+| "Addai told them to read only the Prophets, the Gospel and Paul." | The Law, the Prophets, the Gospel, Paul's letters and the Acts, and no others with them. | R22 |
+| "Only the Old Testament, the Prophets and the Gospel were read from the pulpit." | The Old Testament, the Prophets, the Gospel and the Acts. | R54 |
+| "Abraham built a house for living confessors." | He built the house (or church) of the Confessors. | R33 |
+| "Pagans and Jews kept Addai's memorial every year." | The whole city mourned him; the people of the church kept the day year by year. | R207 |
+| Habib: "things people make, which are nothing" | Keep every clause: people are nothing, and what they make is nothing too. | R44 |
 
 ## Not for the brief
 
