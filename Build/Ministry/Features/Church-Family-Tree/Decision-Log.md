@@ -7800,3 +7800,16 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/Bar.md`, bar 21: a word on the research's Words to explain left unexplained the first time in each part (same length as before). `Engine/standard/accessibility.md`, A new word: each part can be heard alone, so a word is explained the first time it comes in each part.
 - `Engine/checks/check_brief.py`: lists each word to explain whose first use in a part has no plain word in that sentence or the one on either side; words a grown listener knows are skipped. `Engine/steps/source-check.md`, step 5: the source checker rules on each (bar 21).
 - `Engine/Rulings.md`: M7 (per-part glossing) and M8 (what came of them gathered). `check_rulings.py`: 117 of 117 hold. Five tests added or changed in `Engine/checks/test_checks.py`. No page is over its limit, and no limit changed.
+
+## 2026-12-06 — Brief engine: keep it, and prove it on era 1 subjects it was not tuned on (Mark)
+
+**What came to Mark.** An analysis of the engine after the thread that built it said there was no engine. The engine exists and runs: the standard, `Bar.md`, 19 step pages, 9 scripts with their tests, and the ruling ledger. Its standard brief, the Scattered Households test of 2026-12-06 (branch `claude/scattered-test`), spent 2,130,329 tokens. What is not shown is that it holds on subjects it was not shaped on. Three options were offered: A, keep the engine and prove it on unseen subjects; B, redesign from scratch; C, move the order into code first.
+
+**Ruling.**
+- Mark: "a keep this engine".
+- The test set. Mark: "i am trying to go era by era, so can we do one of each from era 1". Then: "lets drop the outside witness right now, those are not priority". The five: Syriac Christianity of Edessa and Nisibis (tradition, rich); the church of Antioch in the third century (tradition, thin); Marcion of Pontus (person); the Councils of Rome and Carthage, 251 (council); the Edessa flood of 201 (story). None is a subject the engine was shaped on. Sharing sources with those subjects is no bar; asked "why is source sharing a problem", the thread agreed it is not, beyond the four tuned subjects themselves.
+- The pace. Asked whether one at a time is better for quality, the thread answered that quality is the same either way and the total tokens are the same, and recommended one first. Mark: "Syriac first, converged, auto mode and for record sake we are at 28% of the weekly tokens used."
+
+**How it runs.** The engine is frozen at `main` 4e4b4f0d (after PR #1937) until all five are done. Each brief runs the order in `Engine/steps/coordinator.md` to the outside review, in `Engine/work/<slug>/`, under the blind rules of the trial step two entry (2026-12-05). Three measures for each: Mark's blind reading against the live text by the Scattered standard, tokens, and stops for Mark. A fault in two or more subjects is a design fault and goes to Mark; a fault in one is noted.
+
+**Replaces.** The other thread's card for a redesign from scratch. Its threads are archived (Mark, 2026-12-06).
