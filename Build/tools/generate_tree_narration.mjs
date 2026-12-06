@@ -309,7 +309,9 @@ export function loadPronunciations(file = pronunciationsPath) {
     seen.add(e.written);
   }
   const live = (e) => LIVE_PRONUNCIATION_TAGS.has(e.tag || 'ruled');
-  return { paragraphPause: data.paragraphPause || null, regnal: data.regnal || [], entries: data.entries.filter(live), held: data.entries.filter((e) => !live(e)) };
+  const asWritten = (data.asWritten?.tested || []).flatMap((t) => t.names);
+  for (const w of asWritten) if (seen.has(w)) throw new Error(`${file}: "${w}" is both tested as written and given a respelling.`);
+  return { paragraphPause: data.paragraphPause || null, regnal: data.regnal || [], asWritten, entries: data.entries.filter(live), held: data.entries.filter((e) => !live(e)) };
 }
 
 const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

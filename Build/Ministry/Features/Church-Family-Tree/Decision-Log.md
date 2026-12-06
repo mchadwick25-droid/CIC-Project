@@ -7829,3 +7829,17 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **What it settles for the table.** The 2026-11-12 rule ("the usual English way of saying these names, as an English-language documentary narrator would") is read as a light BBC-type English. Respellings are drafted to that: Basil as BAZ-il, Valens as VAY-lenz, dates in British order ("the fourteenth of September"), "oh" in years ("three oh five"). The page keeps US spelling; spelling does not change what the voices say, so it is not respelled. Entries where a US and a British reading differ are marked contested for Mark's ear.
 
 **Not changed.** No recording and no spend; the held entries stay held.
+
+## 2026-12-06 — The 34 Syriac-brief names are said right as written; respellings dropped (Mark)
+
+**Why.** The first ear sample said each name from a drafted respelling ("EE-frem", "GOO-ree-ah", "pah-LOOT"), alone in a list, in Daniel's voice: 1 request, 433 characters, 210 credits. Mark: "this all to robotic, and flat, there are double letters like ee". The respellings were written for a human reader and the voice read their capitals, hyphens and doubled letters as odd words; names alone in a list also gave it nothing to rise and fall on.
+
+**Second sample.** Mark chose to test the names as written, each in a short sentence ("a"). Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, stability 0.95, similarity 0.68, style 0, speaker boost on: 1 request, 34 sentences, 1,353 characters, cap 1,500, charged 656. Review recording in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "yes this is great, everything sounded good." All 34 names (Ephrem, Bardaisan, Addai, Habib, Qona, Sha'ad, Babu, Shamuna, Guria, Battheus, Palut, Sozomen, Theodoret, Edessa, Nisibis, Harmonius, Diatessaron, Abgar, Egeria, Zeno, Hosea, Jovian, Constantius, Licinius, Valens, Ammianus, Serapion, Nebo, Bel, Marcion, Mani, Antioch, Epiphany, Syriac) are right as written in Daniel's voice, so none gets a respelling.
+
+**Built.** The 34 held drafts are removed from the table. The names are listed under `asWritten` with the voice, model and date they were heard, and the loader refuses a name that is both tested as written and respelled. A name is added there only after an ear test. The Syriac brief needs no pronunciation entry and can be recorded when its text is locked, with the usual sample.
+
+**The working rule this gives the table.** Test a name as written, in a sentence, before respelling it; respell only what sounds wrong, and in plain letters. Alice has not heard these names; the test was Daniel only.
+
+**Open.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) use the same capital and hyphen style. They have not been tested against their plain spelling in a sentence, in either voice.

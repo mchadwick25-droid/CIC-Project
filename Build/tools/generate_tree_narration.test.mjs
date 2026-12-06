@@ -1075,6 +1075,18 @@ test('pronunciation list: every entry carries who set it and when; contested ent
   fs.unlinkSync(file);
 });
 
+test('names tested as written are listed, and none also has a respelling', () => {
+  const list = loadPronunciations();
+  assert.equal(list.asWritten.length, 34);
+  assert.ok(['Edessa', 'Qona', "Sha'ad", 'Antioch'].every((n) => list.asWritten.includes(n)));
+  const spoken = new Set([...list.entries, ...list.held].map((e) => e.written));
+  assert.ok(list.asWritten.every((n) => !spoken.has(n)));
+  const file = path.join(os.tmpdir(), `pron-aw-${process.pid}.json`);
+  fs.writeFileSync(file, JSON.stringify({ asWritten: { tested: [{ names: ['Nicaea'] }] }, entries: [{ written: 'Nicaea', say: 'x', form: 'respelling' }] }));
+  assert.throws(() => loadPronunciations(file), /both tested as written/);
+  fs.unlinkSync(file);
+});
+
 test('applyPronunciations: a per-voice override applies only to that voice', () => {
   const entries = [{ written: 'Basil', say: 'BAZ-il', form: 'respelling', voices: { daniel: 'BAY-zil' } }];
   assert.equal(applyPronunciations('Basil wrote.', entries), 'BAZ-il wrote.');
