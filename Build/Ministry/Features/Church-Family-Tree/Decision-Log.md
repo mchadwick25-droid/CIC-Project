@@ -7813,3 +7813,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **How it runs.** The engine is frozen at `main` 4e4b4f0d (after PR #1937) until all five are done. Each brief runs the order in `Engine/steps/coordinator.md` to the outside review, in `Engine/work/<slug>/`, under the blind rules of the trial step two entry (2026-12-05). Three measures for each: Mark's blind reading against the live text by the Scattered standard, tokens, and stops for Mark. A fault in two or more subjects is a design fault and goes to Mark; a fault in one is noted.
 
 **Replaces.** The other thread's card for a redesign from scratch. Its threads are archived (Mark, 2026-12-06).
+
+## 2026-12-06 — Engine proof, Syriac: the plan goes on to the brief after its second test (Mark)
+
+**What came to Mark.** The Syriac plan's second test printed MARK (`seeker hears a list (bar 14)`, `skeptic match is partly (bar 10)`). The seats had swapped verdicts between the two tests on nearly the same short telling. Choices: A, write the brief from this plan with the seats' lines as notes; B, one more plan test; C, stop the brief.
+
+**Ruling.** Mark: "A". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** The plan test reached MARK on both subjects run so far (Scattered Households and Syriac), and its two seats gave opposite verdicts on near-identical text. `checks/build_page.py` cannot build Mark's page before a brief exists, so the plan-stage page was built by hand from the files.

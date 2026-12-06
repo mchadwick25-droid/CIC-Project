@@ -16,3 +16,5 @@ The choices (`steps/coordinator.md`, Passing):
 - A. The author writes the brief from this plan. The seats' lines go to the author as notes, and the brief's one full check (two checkers, six seats) tests it.
 - B. One more plan test: `python checks/tally.py work/syriac-edessa-nisibis ruling plan`. The author writes the plan again and two fresh seats hear it.
 - C. Stop the brief here.
+
+**Mark's answer (2026-12-06):** "A". The author writes the brief from this plan; the seats' lines go to the author as notes.

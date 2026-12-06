@@ -31,5 +31,8 @@
     "plan-skeptic": 22912,
     "plan2-seeker": 22102,
     "plan2-skeptic": 22699
-  }
+  },
+  "settled": [
+    "plan"
+  ]
 }
