@@ -37,9 +37,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The founding book's other details: the church built, churches in the villages | R13, R21 | card | yes |
 | The chronicle's other bishops and buildings | R31, R191, R193, R194, R196, R197, R198, R199, R200 | card | yes |
 | Arguments against Bardaisan in Ephrem's prose | R2, R3 | card | yes |
-| Addai's word that the clergy take no other work, and keep from fate and the stars; the bishops' line through Palut; the church of the Confessors; Ephrem's lines to Bishop Abraham on fasting and prayer | R19, R20, R52, R33, R82 | card | yes |
-| Eusebius's judgment that the whole city was devoted to Christ; Ammianus on the grief at Nisibis when the news came | R186, R129 | card | yes |
-| The grazers, monks near Nisibis; Julian's refusal to help a Christian city; Ephrem's plea that the church own no wealth and bury its dead in hope; the rival temple in the invaded land; Aphrahat's warning to the covenant before baptism | R181, R177, R84, R204, R220 | card | yes |
+| Addai's word that the clergy take no other work, and keep from fate and the stars; the bishops' line through Palut; the church of the Confessors | R19, R20, R52, R33 | card | yes |
+| Eusebius's judgment that the whole city was devoted to Christ | R186 | card | yes |
+| Aphrahat's warning to "the covenant of God" before baptism: who the word means there is an editors' debate the held text does not settle (a source debate) | R220 | card | yes |
 | What only the Chronicle of Arbela or the Chronicle of Seert tells | R167, R168, R169, R171 | none: late and thinly supported, kept off brief and card | no |
 
 ## Sources this brief stands on
