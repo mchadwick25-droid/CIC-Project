@@ -7847,3 +7847,5 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "lets drop it to 7th grade with a little flex", then: "dont change the engine, just the final grading standard, i dont want it written to a lower level". Briefs are still written to the existing standard (aim for grade 8 to 9; never simplify to move a score), and the engine's files and its alarm stay as they are. When a finished brief is judged, a reading grade of about 7, a little under it included, is acceptable and is not by itself a sign of talking down. The coordinator reads "a little flex" as about half a grade (to about 6.5), pending Mark's word. Hard limits are unchanged (grade 10, ease 60, names left out).
 
 **Applied to.** The Syriac proof brief: its parts sit at 6.7 to 7.6, inside the final standard.
+
+**Usage reading at the end of Syriac (Mark, 2026-12-06).** Mark gave the weekly usage as "still at 30%" after the outside check, when the hands had spent about 2.3 to 2.5 million tokens: no visible rise across the last million or so. With 28% at the start, the whole Syriac brief cost about 2% of a week on the meter's whole percentages.
