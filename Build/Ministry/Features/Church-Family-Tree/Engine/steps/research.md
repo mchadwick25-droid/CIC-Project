@@ -2,7 +2,7 @@
 
 **Run by** a fresh Opus hand. **Reads** this page, `Focus.md`, `Length.md`, `standard/rigor.md`, `templates/Research.md` and the census entry in `cic-website/data/world-census.json`. **Makes** `Research.md`, the author's only material.
 
-1. **Sweep.** Open every work the Library's map lists (`cic/corpus-map/<census id>.yaml`; for a person, the entry it is told within). Then search the Library (`cic/texts/`) by each form of the name. Census and map give leads, never a source. List each held source the map lacks. List each lead the sources do not hold, and each needed source not held. Never fill a gap.
+1. **Sweep.** Open every work the Library's map lists (`cic/corpus-map/<census id>.yaml`; for a person, the entry it is told within). Then search the Library (`cic/texts/`) by each form of the name. Run `python cic/engine/shelf_leads.py <census id>` and open each lead; list each that holds under Shelf rows to add. Census and map give leads, never a source. List each held source the map lacks. List each lead the sources do not hold, and each needed source not held. Never fill a gap.
 2. **Gather the whole record,** and each of their own sources whole, with its core rows (`Focus.md`).
 3. **One row for each thing the sources say.** Copy the source's own lines word for word, with the file and lines. Add a rendering where they are not in modern English. Give the place and time it speaks of, and one of the five confidence levels. A Contested row says how they differ.
 4. **Say who tells each source,** in the columns of Sources held.

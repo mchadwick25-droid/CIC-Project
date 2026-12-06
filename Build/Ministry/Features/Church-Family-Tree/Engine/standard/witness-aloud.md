@@ -1,6 +1,6 @@
 # Rigor: naming a witness aloud
 
-Tell what the old sources agree on in the narrator's own voice. Name a witness only where the listener would otherwise be misled:
+Tell what the old sources agree on in the narrator's own voice. A witness is always named as a person: "Eusebius says", "his own letters say". Never refer to whoever produced a text by role alone: not "his editor", "the translator", "a later historian" or "a modern scholar". Credit a witness aloud where the listener would otherwise be misled:
 
 - where the old sources differ: say so, and credit each;
 - for a wonder: it stays in its witness's voice;
@@ -9,5 +9,7 @@ Tell what the old sources agree on in the narrator's own voice. Name a witness o
 - where the source wrote long after.
 
 When the whole brief rests on one witness, say so once, early, inside a sentence about that witness, never as a stock how-we-know sentence. Where the doubt is itself the story, make it a scene. People who speak and act in the brief are part of it, not citations. Give an opponent's charge in its own content, never dropped because only an opponent says it. Never carry one side's view forward. Say plainly what is uncertain, without hedging.
+
+Where a witness is named, give their leaning in a few words the first time it matters: "who knew him", "his opponent", "writing a century later".
 
 The first time the brief speaks of a work, give its own title with its plain sense: "a church manual called the Didache". Where its writer, date or place is unknown, say so there, plainly: "No one knows who wrote it, or where."

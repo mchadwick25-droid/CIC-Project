@@ -14,6 +14,7 @@ The sentences are about the people, not about the writers who recorded them. A b
 - Some things will be like their neighbors and some will be theirs alone. Nothing is added to look unique, and nothing shared is dropped to look different.
 - Give their own reasons for what they believed and did, in their own words. Add no reason the old sources do not give.
 - An outsider's account is weighed as an outsider's. It does not set the proportions.
+- What came of them is weighed by what later witnesses carried on and used, heaviest first. Their own record sets the rest.
 - Where the surviving record is lopsided, say so once.
 - Each of their own sources is weighed whole, not only where it names the subject. Each part that bears on the subject has its rows. The rows that carry what the source is chiefly about are its core rows. No source of their own is left without them.
 
@@ -27,7 +28,8 @@ Leave out neither side of the record. What it holds on faith, generosity and dai
 |---|---|---|---|
 | Tradition | The community | What its own people wrote, prayed and told each other to do | What they gave themselves to, and why, as they said it |
 | Person | The person | Their own words and writings first, then those who knew them | What they gave their life to, and what they taught or wrote |
-| Council | The churches that met | Its own acts and letters, and those present on every side | What they met to settle, as each side saw it, and what they decided |
+| Outside witness | The writer outside the church | What they saw or heard, in their own words | Exactly what they saw or heard, and what those words can and cannot tell us |
+| Council | The churches that met | Its own acts and letters, and those present on every side | What called it, the issue at its heart as each side saw it, its other business, what they decided, and what came of it |
 | Story | The people in the one happening | The account nearest the event | What happened, and what it shows of them |
 
 A cross-church movement is told as a tradition. In a tradition brief, people appear as voices of the community; a person's own story goes to their own brief.

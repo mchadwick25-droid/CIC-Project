@@ -24,4 +24,4 @@ It runs when `steps/batch.md` allows: in proving on Mark's word for that brief, 
 
 ## Recording
 
-A recording is made only from the final text: after the outside review, the card check's fixes to the brief, and Mark's reading. It is a paid run, under `CLAUDE.md`, Paid bulk runs. The settings are in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Recording_Settings.md`. After a run, `python Build/tools/align_tree_narration.py --only <ids>` remakes the paragraph times. A recording whose text later changes comes down until it is recorded again.
+A recording is made only from the final text: after the outside review, the card check's fixes to the brief, and Mark's reading. It is a paid run, under `CLAUDE.md`, Paid bulk runs. The settings are in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Recording_Settings.md`. After a run, `python Build/tools/align_tree_narration.py --only <ids>` remakes the paragraph times. A recording whose text later changes stays until its new recording replaces it, its player hidden.

@@ -17,7 +17,7 @@
 
 1. **Sameness.** Run `checks/check_batch.py` on the batch's folders, with `--earlier` naming the folders of the kind's earlier briefs.
 2. The skeptic's seat hears the batch in a row (`steps/seats.md`).
-3. A repeat goes back to the author of the later brief, as a bar 17 finding, and its changed sentences are rechecked. It reaches Mark only on the trend page. No brief of the batch is released before this.
+3. A shape shared across the batch is no fault. A repeat goes back to the author of the later brief, as a bar 17 finding, and its changed sentences are rechecked. It reaches Mark only on the trend page. No brief of the batch is released before this.
 4. **The lessons list.** `python checks/tally.py --lessons work > work/Lessons.md` lists each bar line cited in more than one brief. Mark rules on each row: a change to one line in one file, or dropped.
 5. **The waiting list:** `python checks/tally.py --waiting work > work/Waiting-List.md` (`Length.md`). Mark rules on it.
 

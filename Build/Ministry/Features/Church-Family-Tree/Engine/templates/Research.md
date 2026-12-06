@@ -9,6 +9,10 @@ Kind: · Census id: · Date gathered:
 
 ## Not held
 
+## The sweep
+
+What was searched, by which names, how many files were opened, which were used, and why each main source was set aside.
+
 ## Rows
 
 Put the source's own words in quotation marks. Before each run of lines, give its file in backticks, so that `checks/check_record.py` can open it.

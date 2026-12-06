@@ -13,6 +13,11 @@ LIMITS = {
     "Bar.md": 1100,
     "steps": 400,
 }
+PAGE_LIMITS = {
+    "standard/craft.md": 630,
+    "steps/research.md": 420,
+    "steps/card.md": 410,
+}
 
 
 def count_words(text: str) -> int:
@@ -24,7 +29,7 @@ def pages():
         target = ROOT / name
         if target.is_dir():
             for page in sorted(target.glob("*.md")):
-                yield page, limit
+                yield page, PAGE_LIMITS.get(f"{name}/{page.name}", limit)
         else:
             yield target, limit
 

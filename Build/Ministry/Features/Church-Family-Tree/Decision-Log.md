@@ -7753,3 +7753,37 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Added the same day, to the same change (Mark).** Asked whether the engine or the process needed fixing, the thread found the process gap was the larger one. The engine's checks and two outside reviews missed the tells; Mark caught them by ear after the recordings were made; the AI-skeptic reader found 25 for about 32,000 tokens across four briefs. Mark: "yes, add both to the tells PR".
 - `Engine/steps/ai-skeptic.md` (new): a fresh Opus reader in the AI-skeptic scholar's seat reads each brief once, after the recheck and before the outside review. Its rows go into the outside mend, and each is a finding only where it breaks bar 12 or 17. `Engine/steps/coordinator.md` (the order), `Engine/steps/outside-review.md` (the mend reads `AI-Skeptic.md`) and `Engine/steps/batch.md` (the folder list) follow it. About 8,000 tokens a brief.
 - `Engine/steps/release.md`, Recording: a recording is made only from the final text, after the outside review, the card check's fixes to the brief, and Mark's reading.
+
+## Brief engine change order: Mark's lost rulings restored, and the ruling ledger (Mark)
+
+**Date:** 2026-12-06
+
+**What came to Mark.** Mark heard vagueness in the briefs: "it says a bishop and ... but no names"; "we do need to not speak in vagueness". He asked "are we using the new engine". Two independent audits of his brief rulings against the engine, and a reconciliation of the two, found 152 distinct rulings: 94 carried, 27 not carried (weakened, lost or contradicted) and 31 superseded by a later ruling of his. Mark: "bring it back to what it was and make sure other things are not lost too". Of the 27, 19 had a restore line; the other 8 conflict with another ruling of his and wait as six decisions. On the 19 lines, Mark: "yes, put back all 18 and give the room" (N6 and N7 share one line).
+
+**What changed.**
+- N1, `Engine/standard/craft.md`, Names: past about six names is a warning, not a cap; a name heard once that neither acts nor links is a note, and blocks only where the listener is lost (11-18, "1 but the warning is 6 not 8 but not a cap").
+- N2, `Engine/standard/witness-aloud.md`: a named witness's leaning in a few words the first time it matters (11-15).
+- N3, `Engine/standard/craft.md`, Names: a name that could mean more than one person gets its place, "Socrates of Constantinople" (11-11, "if a name is common we need to clarify from where").
+- N4, `Engine/standard/accessibility.md`: "older English" is now "English printed before 1931" (11-16, "Yes, every quote before 1931 (Recommended)").
+- N5, `Engine/standard/accessibility.md`, Today's English: a year is said as a narrator says it (11-11, "the years read as natural not just reading numbers").
+- N6 and N7, `Engine/standard/telling.md`: the tradition in the plain words a narrator would say aloud, never by the tree's own label (11-16).
+- N8, `Engine/standard/rigor.md`: the four faults; the fourth is the record told in part (11-18).
+- N9, `Engine/Focus.md`, the council row's center: what called it, the issue at its heart, its other business, what they decided, and what came of it (11-17).
+- N10, `Engine/Focus.md`: a new Outside witness row, and its pointer in `Engine/standard/craft.md`, Nothing machine-made (11-19, "Aprove as recomended").
+- N11, `Engine/standard/telling.md`: one optional clause on who keeps them today, where a held source says so (11-18, "make it optional and allowed").
+- N12, `Engine/steps/batch.md`, step 3: a shape shared across the batch is no fault (11-18).
+- N13, `Engine/Bar.md`, bar 15: a why the old sources never give is not a finding (11-28, "accept all nine recomindations").
+- N14, `Engine/templates/Research.md`: a new section, The sweep (11-17, "make sure we are using the library fully and not just notes"). The line is set as a heading with its description beneath, as the template's other sections are.
+- N15, `Engine/steps/research.md`, step 1: run the shelf-lead finder and list each lead that holds (12-05, "yes follow your recmmendation").
+- N16, `Engine/steps/card-check.md`, step 5: a printed wording held only in a damaged scan, with no held print to confirm it, is left off (11-19).
+- N17, `Engine/steps/release.md`: a recording whose text changes stays, its player hidden, until its new recording replaces it (11-26, "we dont remove any brief, people, story recordings until we replace them.").
+- N18, `Engine/steps/card.md`: rewrite nothing on a card for style alone (11-28).
+- N19, `Engine/steps/card.md`, the timeline: a date may be the range the clues allow, "around 410 to 430" (11-26).
+- The limits (Mark: "give the room"): `steps/research.md` 420, `steps/card.md` 410 and `standard/craft.md` 630, in `Engine/README.md` (Limits) and `Engine/checks/check_pages.py`. `Bar.md` stays at 1,100: N13 needed 10 more words, and M1's shorter bar 18 gives them back. `standard/craft.md` needed 22 more words for M1's names line. Nothing is cut to fit, per Mark: the Limits line is reworded, and no other README line changes.
+- `Engine/Rulings.md` (new): one row for each of the 115 rulings the engine now carries (94 carried, N1 to N19, M1 and M2), with Mark's words, its home page and a phrase that must stay there. Its opening holds the rule: every change to the engine keeps `python checks/check_rulings.py` passing, and a ruling's line changes only by Mark's named change order. C07's phrase follows its reworded line.
+- `Engine/checks/check_rulings.py` (new): fails when a phrase is gone from its home, and lists each one. Two tests in `Engine/checks/test_checks.py`. CI runs it in the writing standard lock job.
+
+**Mark's six decisions, the same day.**
+- M1, names and witnesses: option A, name what the record names. Mark: "1" (to "Name what the record names"), with "we do need to not speak in vagueness" and "it says a bishop and ... but no names". `Engine/standard/craft.md`, Names: where the record names a person, the brief names them, with their role the first time ("Anicetus, bishop of Rome", never "a bishop"); a bare role only where the record gives no name; where a source lists many people, those who act are named and the rest given as the source counts them ("twenty-six bishops"). This replaces "Name a person only when they act in the brief or link to another page on the tree. Give anyone else by role." `Engine/standard/witness-aloud.md`: a witness is always named as a person, never by role alone ("his editor", "the translator", "a later historian", "a modern scholar"); "Name a witness only where the listener would otherwise be misled" becomes "Credit a witness aloud where the listener would otherwise be misled", and its five cases stand. `Engine/Bar.md`, bar 18: "A person the record names, or a witness, given by role alone" replaces the block on a person who neither acts nor links.
+- M2, what weighs the impact: option B. Mark: "2". `Engine/Focus.md`, Their own weight: what came of them is weighed by what later witnesses carried on and used, heaviest first; their own record sets the rest.
+- M3 (a floor for length), M4 (rough dates from an outside source), M5 (a modern translation quoted) and M6 (overlaps before research) stay as the engine has them. Mark: "we are not doing timing discussions we dont change what we are doing"; "we have the dates fine, its about readability, not questioning every decision again".

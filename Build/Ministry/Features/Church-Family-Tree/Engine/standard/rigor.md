@@ -26,10 +26,11 @@ Use only the research file's quotes, and only where their words do what the narr
 
 One line for each sentence: the source lines it stands on. A source goes there and never into the prose, unless `standard/witness-aloud.md` calls for it aloud.
 
-## The three faults
+## The four faults
 
 Every hand re-reads its own work for these:
 
 - a claim told as fact where the old sources differ, or a wonder, praise or blame told as the narrator's;
 - a modern view told as the record, named or not;
-- a date or detail moved onto the wrong event, place or writer.
+- a date or detail moved onto the wrong event, place or writer;
+- the record told in part: faith, generosity, daily life, force or conflict left out.

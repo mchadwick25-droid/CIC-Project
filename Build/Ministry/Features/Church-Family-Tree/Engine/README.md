@@ -47,4 +47,4 @@ A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` o
 
 ## Limits
 
-`README.md` 400 words. `Foundation.md`, `Focus.md`, `Length.md` and each page in `standard/` 600. Each step 400. `Bar.md` 1,100. Only Mark changes a limit.
+`README.md` 400 words; `Foundation.md`, `Focus.md`, `Length.md`, `standard/` 600, `standard/craft.md` 630; steps 400, `steps/research.md` 420, `steps/card.md` 410; `Bar.md` 1,100. Only Mark changes a limit.
