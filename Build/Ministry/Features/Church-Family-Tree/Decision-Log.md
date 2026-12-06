@@ -7929,3 +7929,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 ## 2026-12-06 — The Syriac brief joins the Scattered Households as a standard (Mark)
 
 **Ruling.** Mark: "i think we can set syriac as a standard now too". The engine's Syriac brief (`Engine/work/syriac-edessa-nisibis/`, four parts, locked and recorded today) is a standard beside the Scattered Households brief: briefs are judged against both. Like the Scattered brief, it is now a subject the engine has been shaped on, so it is no longer an unseen subject for any blind test, and no hand building a blind brief opens it. Nothing is promoted to `live` by this ruling.
+
+## 2026-12-06 — Ignatius of Antioch is the person test (Mark)
+
+**What came to Mark.** The era 1 work chart (draft, four lanes: priority rebuilds, new builds, good as is, gaps), with a suggestion for the testing cycle's person test: Ignatius of Antioch, a martyr with letters of his own, which meets the person definition, and whose live profile is graded D (rigor D) and needs rebuilding anyway.
+
+**Ruling.** Mark: "yes use ignatius for the person test". Ignatius of Antioch replaces Ephrem or Aphrahat as the person-kind test in the testing cycle, after Antioch and the Edessa flood of 201. The rebuild serves as the test and, if it passes, as his rebuilt profile. The lanes of the work chart are still a draft for Mark's reaction; the order of work is the next question.
