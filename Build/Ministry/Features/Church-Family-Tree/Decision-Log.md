@@ -7925,3 +7925,7 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **What came to Mark.** Which built tradition to finish in full first (Syriac, the Scattered Households or Alexandria).
 
 **Ruling.** Mark: "we have a lot to do, we will come back to fill in syriac after we finish the testing cycle we set out to do." The order question waits. The testing cycle, as folded in earlier today, runs first: Antioch (tradition, thin record, now running), the Edessa flood of 201 (story kind), and a person who shaped a tradition (person kind); the councils of 251 wait for their tradition. Then the engine's fault list, then filling in the traditions, Syriac included.
+
+## 2026-12-06 — The Syriac brief joins the Scattered Households as a standard (Mark)
+
+**Ruling.** Mark: "i think we can set syriac as a standard now too". The engine's Syriac brief (`Engine/work/syriac-edessa-nisibis/`, four parts, locked and recorded today) is a standard beside the Scattered Households brief: briefs are judged against both. Like the Scattered brief, it is now a subject the engine has been shaped on, so it is no longer an unseen subject for any blind test, and no hand building a blind brief opens it. Nothing is promoted to `live` by this ruling.
