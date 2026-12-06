@@ -7811,3 +7811,13 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 3. **Built.** The tool applies the table to every run, not person runs only; the `[pause]` tag still never reaches Daniel. A free harvest script, `Build/tools/harvest_pronunciation_candidates.mjs`, ranks the names and places the narration speaks: 943 texts, 5,637 candidate words, 43,271 mentions; the top 200 cover 49.6% and the top 500 66.9%, and 2,340 appear once. The list still holds ordinary words (Life, Church, God) to drop when drafting. Tests: 101 pass.
 
 **Not done.** No recording, no spend, no change to the brief engine or any live recording. Neo was retired 2026-11-28 and is not a column. Open: the speech-to-text slip check and the "less synthetic" levers (options page shared with Mark, not yet chosen).
+
+## 2026-12-06 — Numbers, dates and numerals are spelled out for the voice (Mark)
+
+**Why.** Mark asked how the voices handle numbers. A listening set of five passages (years, a bare "200", Roman numerals, ordinals, a long sentence with a parenthesis) was recorded in Alice and Daniel in two forms, as written and spelled out: 4 requests, 2,664 characters, 1,292 credits, both on `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. The files are review recordings in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "spelled out sounds better, use that."
+
+**Built.** `Build/tools/narration_speech.mjs` spells numbers in the request text only, for every run and both voices: years as a narrator says them (328 "three twenty-eight", 1713 "seventeen thirteen"), ranges, decades (the 300s), ordinals, dates ("14 September" as "the fourteenth of September"), amounts, and regnal numerals after a listed name (Leo I as "Leo the first"; a bare "I" is left alone elsewhere). A 3 or 4 digit number is a year unless a counted noun follows ("300 men"); the list is `COUNTED_NOUNS`. The page text, the census and the recording fingerprint are unchanged. Every run prints a count of each kind of change and anything left as written. Over the whole corpus (943 texts): 3,557 years, 307 dates, 231 regnal numerals, 216 decades, 101 amounts, 53 small numbers, 16 ordinals, 15 ranges, none left unplaced. `regnal` in the pronunciation table lists the 63 names that take a numeral.
+
+**Not decided.** The listening set also split the long sentence in passage 5 into short sentences; that is a rewrite of brief text, not a tool step, and is not part of this ruling. No live recording is changed; new and replaced recordings pick this up.

@@ -161,6 +161,7 @@ import crypto from 'crypto';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import { spellForSpeech } from './narration_speech.mjs';
 import { fileURLToPath } from 'url';
 import { voiceOverrides } from './tree-narration-voices.mjs';
 
@@ -308,7 +309,7 @@ export function loadPronunciations(file = pronunciationsPath) {
     seen.add(e.written);
   }
   const live = (e) => LIVE_PRONUNCIATION_TAGS.has(e.tag || 'ruled');
-  return { paragraphPause: data.paragraphPause || null, entries: data.entries.filter(live), held: data.entries.filter((e) => !live(e)) };
+  return { paragraphPause: data.paragraphPause || null, regnal: data.regnal || [], entries: data.entries.filter(live), held: data.entries.filter((e) => !live(e)) };
 }
 
 const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -359,7 +360,7 @@ export const readsAudioTags = (model) => AUDIO_TAG_MODELS.has(model);
  * the text itself.
  */
 export function requestTextFor(text, { openTag = null, closingTag = null, pronunciations = null, model = null, voiceId = null } = {}) {
-  let out = pronunciations ? applyPronunciations(text, pronunciations.entries, voiceId) : text;
+  let out = pronunciations ? applyPronunciations(spellForSpeech(text, { regnal: pronunciations.regnal }).text, pronunciations.entries, voiceId) : text;
   if (model && !readsAudioTags(model)) return out;
   if (closingTag) {
     const at = lastSentenceStart(out);
@@ -672,7 +673,7 @@ export function chunkRequestsFor(text, { openTag = null, closingTag = null, pron
   const paras = splitParagraphs(text);
   const chunks = chunkParagraphs(paras);
   const raw = chunks.map((c) => paras.slice(c.first, c.last + 1).join('\n\n'));
-  const context = (t) => (pronunciations ? applyPronunciations(t, pronunciations.entries, voiceId) : t);
+  const context = (t) => (pronunciations ? applyPronunciations(spellForSpeech(t, { regnal: pronunciations.regnal }).text, pronunciations.entries, voiceId) : t);
   const last = chunks.length - 1;
   return chunks.map((c, i) => ({
     ...c,
@@ -1322,6 +1323,23 @@ async function run() {
     const text = narrationTextFor(m);
     return [m.id, opts.chunked ? chunkRequestsFor(text, tagsFor(m.id)) : [{ text: requestTextFor(text, tagsFor(m.id)) }]];
   }));
+  const printTextChanges = () => {
+    console.log(`respellings      : ${pronunciations.entries.length} live, ${pronunciations.held.length} held for a ruling`);
+    for (const m of toGenerate) {
+      const used = pronunciationsUsed(narrationTextFor(m), pronunciations.entries, voiceFor(m.id));
+      console.log(`  ${m.id}: ${used.length ? used.map(([w, say, n]) => `${w} -> ${say} x${n}`).join(', ') : '(none)'}`);
+    }
+    {
+      const kinds = {};
+      const left = [];
+      for (const m of toGenerate) {
+        const r = spellForSpeech(narrationTextFor(m), { regnal: pronunciations.regnal });
+        for (const c of r.changes) kinds[c.kind] = (kinds[c.kind] || 0) + 1;
+        left.push(...r.unplaced);
+      }
+      console.log(`spoken numbers  : ${Object.entries(kinds).map(([k, n]) => `${k} ${n}`).join(', ') || '(none)'}${left.length ? `; left as written: ${[...new Set(left)].join(', ')}` : ''}`);
+    }
+  };
   // A retake sends chunk n alone; the others come from the cache.
   const sentRequestsFor = (id) => (opts.retakeChunk !== null ? requestsFor.get(id).slice(opts.retakeChunk - 1, opts.retakeChunk) : requestsFor.get(id));
   const allRequests = toGenerate.flatMap((m) => sentRequestsFor(m.id));
@@ -1349,6 +1367,7 @@ async function run() {
   }
 
   if (opts.dryRun) {
+    printTextChanges();
     toGenerate.forEach((m) => {
       const voiceId = voiceFor(m.id);
       const distinct = !opts.people && voiceId !== defaultVoiceId ? ' [distinct voice]' : '';
@@ -1395,11 +1414,7 @@ async function run() {
   console.log(`model            : ${opts.model}`);
   console.log(`settings         : ${JSON.stringify(settingsSent)}`);
   if (opts.people) console.log(`audio tags       : open ${opts.openTag || '(none)'}, before the last sentence ${opts.closingTag || '(none)'}, between paragraphs ${(readsAudioTags(opts.model) && pronunciations.paragraphPause) || '(none)'}`);
-  console.log(`respellings      : ${pronunciations.entries.length} live, ${pronunciations.held.length} held for a ruling`);
-  for (const m of toGenerate) {
-    const used = pronunciationsUsed(narrationTextFor(m), pronunciations.entries, voiceFor(m.id));
-    console.log(`  ${m.id}: ${used.length ? used.map(([w, say, n]) => `${w} -> ${say} x${n}`).join(', ') : '(none)'}`);
-  }
+  printTextChanges();
   console.log(`recording        : ${opts.chunked ? `chunked; joins ${JOIN_PAUSE_SECONDS} s pause, ${JOIN_LEAD_SECONDS * 1000} ms lead-in, ${JOIN_CROSSFADE_SECONDS * 1000} ms equal-power crossfade` : 'one request a brief, no joins'}`);
   console.log(`loudness         : ${gainLine}`);
   [...new Set(toGenerate.map((m) => voiceFor(m.id)))].forEach((v) => console.log(`${unit} check      : ${checkLine(v)}`));
