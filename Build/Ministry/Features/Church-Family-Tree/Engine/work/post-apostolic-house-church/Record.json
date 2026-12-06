@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -39,7 +43,8 @@
     "source-check": 207814,
     "recheck-skeptic": 26210,
     "recheck": 164084,
-    "ai-skeptic": 22622
+    "ai-skeptic": 22622,
+    "outside-check": 125633
   },
   "reported": {
     "research": 363257,
@@ -60,6 +65,7 @@
     "source-check": 207814,
     "recheck-skeptic": 26210,
     "recheck": 164084,
-    "ai-skeptic": 22622
+    "ai-skeptic": 22622,
+    "outside-check": 125633
   }
 }
