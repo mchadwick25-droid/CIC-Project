@@ -44,7 +44,8 @@
     "ai-skeptic": 78960,
     "author-outside": 208576,
     "outside-check": 149510,
-    "fix-research": 238224
+    "fix-research": 238224,
+    "fix-author": 245682
   },
   "reported": {
     "research": 118278,
@@ -70,7 +71,8 @@
     "ai-skeptic": 78960,
     "author-outside": 208576,
     "outside-check": 149510,
-    "fix-research": 238224
+    "fix-research": 238224,
+    "fix-author": 245682
   },
   "settled": [
     "plan",
