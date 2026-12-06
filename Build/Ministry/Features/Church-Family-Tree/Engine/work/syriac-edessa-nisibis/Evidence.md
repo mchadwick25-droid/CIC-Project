@@ -34,7 +34,8 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 1 | Seek the lost, visit those who stray | R206 | `addai_doctrine-of-addai.txt` 75 | Edessa, Addai's charge as S1 tells it | Their founding book |
 | 2 | 1 | 2 | Never strike the poor in front of the rich | R206 | `addai_doctrine-of-addai.txt` 75 | as above | Their book (carried) |
 | 2 | 1 | 3 | He told them to read the Law, the Prophets | R22 | `addai_doctrine-of-addai.txt` 79 | as above | Their book (carried) |
-| 2 | 1 | 4 | No one knows when this book, the Teaching of Addai | R27 | `addai_doctrine-of-addai.txt` 91; Research, Sources held S1 | S1 | The work's date unknown, said plainly |
+| 2 | 1 | 4 | They were to keep away from fate | R19 | `addai_doctrine-of-addai.txt` 65 | Edessa, Addai's charge as S1 tells it | Their book (carried) |
+| 2 | 1 | 5 | No one knows when this book, the Teaching of Addai | R27 | `addai_doctrine-of-addai.txt` 91; Research, Sources held S1 | S1 | The work's date unknown, said plainly |
 | 2 | 2 | 1 | In it, Jesus sends King Abgar word | R8, R9 | `addai_doctrine-of-addai.txt` 25, 27 | Edessa, as S1 tells it | Their book |
 | 2 | 2 | 2 | Eusebius, a Greek bishop, gives the reply | R9, R99 | `npnf201_eusebius-church-history-life-of-constantine.xml` 9520-9522, 9575-9592 | Caesarea, early 4th century | Eusebius: the copying told as his claim |
 | 2 | 3 | 1 | The same book has the first clergy vow | R23, R146 | `addai_doctrine-of-addai.txt` 73, 81 | Edessa, as S1 tells it | Their book's own words |
@@ -229,3 +230,4 @@ Mark's order after the blind reading (Open-Questions.md, question 5): the covena
 | Aphrahat's warning to the covenant before baptism | not told | | Who "the covenant of God" means there is an editors' debate the held text does not settle; a source debate, so the card. | R220 |
 | Ephrem's charge that Bardaisan wrote odes and psalms | not told | | Its home is bardaisanite-current; the held words are an editor's loose Latin. | R227 |
 | Record | changed | | S28 in Sources; S2, S4, S20 lines; two qualifications (the flood; "monks" against "sons of the covenant"); Told elsewhere now sends to the card only R220 from this fix. | S28 |
+| R19 cut for length in the outside mend (Length.md: nothing is cut for length) | restored, part 2 | on the card | 2.1.4 They were to keep away from fate, horoscopes and the signs of the zodiac. Taken off the card row in Told elsewhere. | R19 |
