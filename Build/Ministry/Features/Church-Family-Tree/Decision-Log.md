@@ -7821,3 +7821,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Built.** `Build/tools/narration_speech.mjs` spells numbers in the request text only, for every run and both voices: years as a narrator says them (328 "three twenty-eight", 1713 "seventeen thirteen"), ranges, decades (the 300s), ordinals, dates ("14 September" as "the fourteenth of September"), amounts, and regnal numerals after a listed name (Leo I as "Leo the first"; a bare "I" is left alone elsewhere). A 3 or 4 digit number is a year unless a counted noun follows ("300 men"); the list is `COUNTED_NOUNS`. The page text, the census and the recording fingerprint are unchanged. Every run prints a count of each kind of change and anything left as written. Over the whole corpus (943 texts): 3,557 years, 307 dates, 231 regnal numerals, 216 decades, 101 amounts, 53 small numbers, 16 ordinals, 15 ranges, none left unplaced. `regnal` in the pronunciation table lists the 63 names that take a numeral.
 
 **Not decided.** The listening set also split the long sentence in passage 5 into short sentences; that is a rewrite of brief text, not a tool step, and is not part of this ruling. No live recording is changed; new and replaced recordings pick this up.
+
+## 2026-12-06 — The pronunciation target is a light BBC-type English (Mark)
+
+**Mark, 2026-12-06 (verbatim).** "we are using slight bbc type voices". Said after "an example is we have usa spelling now but an international pronunciation": the page spells in US English and the voices say it in a light British, BBC-type accent.
+
+**What it settles for the table.** The 2026-11-12 rule ("the usual English way of saying these names, as an English-language documentary narrator would") is read as a light BBC-type English. Respellings are drafted to that: Basil as BAZ-il, Valens as VAY-lenz, dates in British order ("the fourteenth of September"), "oh" in years ("three oh five"). The page keeps US spelling; spelling does not change what the voices say, so it is not respelled. Entries where a US and a British reading differ are marked contested for Mark's ear.
+
+**Not changed.** No recording and no spend; the held entries stay held.
