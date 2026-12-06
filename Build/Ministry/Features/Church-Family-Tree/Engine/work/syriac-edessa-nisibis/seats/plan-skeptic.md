@@ -1,19 +1,36 @@
 seat: skeptic
-story_or_list: list
+story_or_list: story
 match: partly
 
-1. Whose story is this?
+## 1. Whose story is this?
 
-The people's: the Syriac-speaking Christians of Edessa and Nisibis, as a community. Their own book tells their beginning, their clergy take Addai's charge, their deacon is burned, their city survives the sieges and is handed to Persia. No writer stands in for them. Ephrem appears as "their singer", speaking to them, not as the subject.
+The people's: the Syriac-speaking Christians of Edessa and Nisibis, on the border between Rome and Persia. They act throughout. They meet, give, pray, are besieged, beg to stay, leave carrying their bishop's body. Habib, Ephrem and the bishops are their own people inside it, not the subject. Part 2 leans toward the book itself ("Edessa's Christians kept a book... In it...") and is the nearest the telling comes to the writers' story. It holds because the book is told as theirs, about their own beginning.
 
-2. What did these people care about most?
+## 2. What did these people care about most?
 
-That their faith came straight from Christ, by his letter to their king and by Addai, and that it was taken up freely, with no one forced. They cared about the poor (never shaming them before the rich), about clergy who owned nothing, and about holding firm: a martyr choosing the fire, a city reading its sieges as God's teaching and repenting, a people praying in the open plain when driven from their churches. Their city and their dead mattered: they left Nisibis carrying their first bishop's body.
+Answered before opening the center, from one hearing:
 
-3. Is it a story or a list?
+- Their apostolic beginning: Christ wrote to their king and sent them Addai.
+- The poor: giving to them, and never shaming them in front of the rich.
+- Trusting God to save the city by repentance, without a wall or a king.
+- Holding firm to death and to their own: Habib burned rather than worship made things; the people praying in the open plain until they returned; leaving Nisibis with their first bishop's body.
 
-A list, in parts 1 and 2. Part 2 runs one-line events with no link between them: the charge, Addai's death, the church law, the vow, Habib's burning, Thomas's coffin. Each sentence is a separate item, and the listener is not told why one leads to the next. Part 1 does the same at a larger scale: sentence after sentence, each a new fact (Sunday meeting, the gospel, rival teachers, a deacon, three sieges, Valens). Part 3 is a story: people watching a river turned on their walls, praying, hearing Ephrem, begging to stay, leaving with the bishop's body. The list reading turns on part 2 above all.
+## 3. Is it a story or a list?
 
-4. Do 1 and 2 match `Center.txt`?
+A story, compressed. People act, mostly in order, and each part has a scene to stand on: the gate and the letter, Addai's charge, the river turned against the walls.
 
-Partly. "Whose" matches: the center speaks as "we", the people. Of what they cared about, I heard Christ sending his apostle and word, forcing no one, and giving to the poor. I heard "God, not walls" from Ephrem's line about being saved without a wall. I did not hear "not kings". The telling's kings are friendly: Christ writes to their king, and Addai refuses the king's gifts, which I took as poverty rather than as distrust of kings. Rome giving the city away is told as a loss they wept over, not as a lesson against trusting kings. I also missed "captives": one bishop freeing captives went by as a detail, not as something the people as a whole held to. The plan as it stands carries half of the center's last clause.
+Where it slides toward a list, for the author:
+
+- Part 1 runs one sentence for each event across a long span (Addai, Sunday meeting, Habib, three sieges, the city handed over, the exile into the plain). It has the shape of dated one-line events, with no dates.
+- Part 2 is half a summary of a book's contents and a law ("Their laws set a day for each martyr"). "Later they carried the apostle Thomas's coffin into his great church" hangs off the end with no link to what comes before.
+- Part 3 is the strongest story. Its last line ("By 410 Nisibis's bishop was a chief bishop...") is an office, not people acting.
+
+## 4. Does it match Center.txt?
+
+Partly.
+
+Matches: whose story (the people, "we"); Christ sent his apostle and his word; giving to the poor; trusting God, not walls or kings, to save the city.
+
+Missed: "force no one to believe." It is in the telling only once, as a subordinate clause in Part 1's first sentence ("who forced no one to believe"). It never comes back. Part 2's charge lists other things, and Part 2 adds the vow to keep apart from the Jewish people, so the listener hears separation and not the refusal to force. From one hearing I did not take it as one of their chief cares. The center holds it as a quarter of the whole.
+
+"Keep that word" comes through only faintly ("read only the books he gives them"). What I heard most strongly, faithfulness under martyrdom and exile, is not in the center. It may be fine as support, but the telling gives it more weight than "force no one."
