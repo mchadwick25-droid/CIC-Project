@@ -54,10 +54,10 @@ Census identity only: Syriac Christianity (Edessa/Nisibis); c. 201 to c. 410; Ed
 ## Not held
 
 - The Syriac originals of Ephrem's hymns and homilies (the Nisibene Hymns, Nativity, Epiphany, Faith). Only English is held.
-- The Syriac of the Doctrine of Addai, of the Edessene martyr acts (Sharbil, Barsamya, Habib, Shmona and Guria), of the Teaching of the Apostles, and of the Chronicle of Edessa. Only English (and Guidi's Latin of the Chronicle) is held.
+- The Syriac of the Doctrine of Addai, of the Edessene martyr acts (Sharbil, Barsamya, Habib, Shamuna and Guria), of the Teaching of the Apostles, and of the Chronicle of Edessa. Only English (and Guidi's Latin of the Chronicle) is held.
 - The Syriac Acts of Thomas. The held English is made from the Greek.
 - Ephrem's Hymns against Julian, the rest of his Hymns on Faith, his Commentary on the Diatessaron, and a readable translation of his Hymns against Heresies. The 1740 Syriac-Latin edition (`ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt`) has a loose Latin paraphrase; the stanza where the church's rivals call it by another name was searched for and not found.
-- The Martyrdom of Shmona and Guria in Syriac; only the later retelling of Simeon Metaphrastes, in English from a Latin version, is held (S34).
+- The Martyrdom of Shamuna and Guria in Syriac; only the later retelling of Simeon Metaphrastes, in English from a Latin version, is held (S34).
 - The Syriac of the Book of the Laws of Countries is held in Nau's edition (`patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt`), but its Syriac is unreadable in the scan. Nau's Latin beside it (lines 53780-53830) is readable.
 - The Edessa archives themselves, which S2, S11, S12 and S16 say they copy.
 - A life of Rabbula, the Liber Graduum, and the acts of the Persian martyrs are outside this subject's place or end date.
@@ -270,7 +270,7 @@ Lines in double quotation marks are the source's words. Archaic English is given
 | R144 | "Thine is the Holy Catholic Church, inasmuch as Thou, through the great passion of Thy Christ, didst buy the sheep of Thy pasture" | Yours is the holy catholic church: by your Christ's great suffering you bought the sheep of your pasture. | the later East Syrian rite | S15 `anf07…xml` 21056-21056 | Inferential-Thin (for this period) | C | persian-church-of-the-east-early | |
 | R145 | "And they give the (kiss of) peace to each other" | — | the later East Syrian rite | S15 `anf07…xml` 21154-21154 | Inferential-Thin (for this period) | C | persian-church-of-the-east-early | |
 | R149 | "In the six hundredth year from the empire of Alexander the Macedonian, when Diocletian had been nine years sovereign of the Romans" … "and Cognatus was bishop of the Edessenes, a great persecution was raised against the churches" | — | Edessa, under Diocletian, as S34 tells it | S34 `anf08…xml` 65382-65387 | Documented (as S34's telling); its year of the Greeks and Diocletian's ninth year do not agree, so no year is given | G | waiting list (the martyrs of Edessa) | |
-| R150 | "they not only pervaded all the country round about Edessa with their teaching and encouraged the people to hold fast their faith" | — | the country round Edessa, Shmona and Guria before their judge | S34 `anf08…xml` 65418-65420 | Documented (as S34's telling) | G | waiting list (the martyrs of Edessa) | |
+| R150 | "they not only pervaded all the country round about Edessa with their teaching and encouraged the people to hold fast their faith" | — | the country round Edessa, Shamuna and Guria before their judge | S34 `anf08…xml` 65418-65420 | Documented (as S34's telling) | G | waiting list (the martyrs of Edessa) | |
 | R151 | "taking the saints out at night by the Roman gate, when the citizens were buried in profound slumber, conveyed them to Mount Bethelabicla on the north of the city" | — | Edessa, the night of their death | S34 `anf08…xml` 65717-65719 | Documented (as S34's telling) | G | waiting list (the martyrs of Edessa) | |
 | R152 | "Such was the close of the life of the martyr Habib in the time of Licinius" … "and allowed the Christians to live as Christians." | — | Edessa, Habib's death and the peace after it | S34 `anf08…xml` 65832-65839 | Widely Accepted: S11 (R41) and S34 both set Habib's death under Licinius | G | waiting list (the martyrs of Edessa) | |
 | R153 | "Habib the martyr, in the ear of Edessa, thus cried aloud" … "Out of the midst of the fire: A man I worship not, But God, who took a body and became man" | Habib the martyr cried out from the fire for Edessa to hear: I do not worship a man, but God, who took a body and became man. | Edessa's martyrs, as Jacob of Sarug sang them, early 6th century | S35 `anf08…xml` 66844-66848 | Documented (as a later telling) | G | card | |
@@ -301,7 +301,7 @@ Lines in double quotation marks are the source's words. Archaic English is given
 | R178 | "passing by Edessa from hatred to the inhabitants, who had long professed Christianity, he went on to Carræ" | — | Edessa, Julian's march, 363 | S19 `npnf202…xml` 37166-37168 | Widely Accepted (S19, S20 R179) | L | this brief | |
 | R179 | "Julian had left Edessa on his left because it was adorned with the grace of true religion" | — | Edessa, Julian's march, 363 | S20 `npnf203…xml` 12736-12737 | Widely Accepted (S19 R178, S20) | L | this brief | |
 | R180 | "Julian practiced philosophy near Edessa" … "The setting forth of the history is due to Ephraim, the Syrian writer, who wrote the story of Julian's life." | — | near Edessa, Constantius's reign | S19 `npnf202…xml` 31834-31838 | Widely Accepted: see R174 | J | this brief | ephrem-the-syrian |
-| R181 | "flourished in Nisibis, near the mountain called Sigoron. When they first entered upon the philosophic career, they were denominated shepherds, because they had no houses, ate neither bread nor meat, and drank no wine; but dwelt constantly on the mountains, and passed their time in praising God by prayers and hymns, according to the law of the Church" | — | Nisibis and its mountain, 4th century | S19 `npnf202…xml` 39849-39855 | Documented (one outside source) | J | this brief | |
+| R181 | "flourished in Nisibis, near the mountain called Sigoron. When they first entered upon the philosophic career, they were denominated shepherds, because they had no houses, ate neither bread nor meat, and drank no wine; but dwelt constantly on the mountains, and passed their time in praising God by prayers and hymns, according to the law of the Church. At the usual hours of meals, they each took a sickle, and went to the mountain to cut some grass on the mountains, as though they were flocks in pasture" | They were called grazers (Greek "βοσκοὺς ἀπεκάλουν", `sozomen_historia-ecclesiastica-tomus2-libri-5-9-grc-lat_hussey1860.txt` 16516; "καθάπερ νεμόμενοι", like flocks at pasture, 16528-16531): they had no houses, ate neither bread nor meat, drank no wine, and stayed on the mountains praising God; at mealtimes each cut plants with a sickle, like flocks at pasture. | Nisibis and its mountain, 4th century | S19 `npnf202…xml` 39849-39857; Greek `sozomen_historia-ecclesiastica-tomus2-libri-5-9-grc-lat_hussey1860.txt` 16516-16531 | Documented (one outside source) | J | this brief | |
 | R182 | "together with Julian, in the neighborhood of Edessa and its adjacent regions" … "and Eulogius were both, at a later period than that to which we are referring, ordained bishops, but not of any city" | — | Edessa's country, 4th century | S19 `npnf202…xml` 39890-39905 | Contested: S19 makes Barses and Eulogius bishops of no city; S2 (R34, R196, R197), S20 (R121, R183, R184) and S33 (R164) make Barses bishop of Edessa and Eulogius his successor | D | this brief | |
 | R183 | "they were ordered to return home, and were escorted by all the people, wailing and weeping" … "When they reached home, the great Barses had been removed to the life that knows no pain, and the divine Eulogius was entrusted with the rudder of the church which he had piloted" | — | Antinoe and Edessa, the end of the exile | S20 `npnf203…xml` 14049-14055 | Widely Accepted: S2 tells Barses' death and the recovery of the church (R196, R36) | L | waiting list (Eulogius and Protogenes) | |
 | R184 | "Meletius is also reported to have ordained to the pastorate of Edessa, where the godly Barses had already departed this life, Eulogius" | — | Edessa, after the exile | S20 `npnf203…xml` 15589-15591 | Widely Accepted: S2 has Eulogius made bishop the year Theodosius became king (R197) | D | this brief | |
@@ -403,7 +403,7 @@ Where the surviving record is lopsided, and why: almost all their own words for 
 |---|---|---|---|---|
 | The flood that destroyed the church of the Christians at Edessa | about 201 | worked out | November of the year 513 of the Greeks, under Severus and King Abgar | R28 |
 | Bardaisan's circle writes the Book of the Laws of Countries | in Bardaisan's old age, early in the 200s | rough | none given | R148, R1 |
-| Shmona and Guria put to death at Edessa | under Diocletian | rough | the year 600 of the Greeks and Diocletian's ninth year (S34; the two do not agree) | R149 |
+| Shamuna and Guria put to death at Edessa | under Diocletian | rough | the year 600 of the Greeks and Diocletian's ninth year (S34; the two do not agree) | R149 |
 | Edessa's walls broken down the second time | about 303 | worked out | the year 614 of the Greeks, in Diocletian's days | R190 |
 | Habib burned at Edessa | in Licinius's persecution, early in the 300s | rough | the month Ab of the year 620 of the Greeks, in Qona's days | R41, R152 |
 | Qona lays the foundations of Edessa's church | about 313 | worked out | the year 624 of the Greeks | R30 |
@@ -482,13 +482,14 @@ Where the surviving record is lopsided, and why: almost all their own words for 
 | Nebo, Bel, Tharatha | gods worshipped at Edessa |
 | recluse | a hermit who lives shut away |
 | metropolitan | the chief bishop over a region's bishops |
-| shepherds (of the monks of Nisibis) | monks who lived in the open on the mountains |
+| grazers (of the monks of Nisibis) | monks named for living like grazing flocks: Sozomen's Greek "βοσκοί", printed in English as "shepherds" |
 
 ## Do not say
 
 | A wording a writer could get wrong | The right wording | Rows |
 |---|---|---|
 | "King Abgar wrote to Jesus and Edessa became Christian in Jesus' lifetime." | Their own story told that the king wrote to Jesus and was healed by his disciple. | R8-R11, R13 |
+| "The monks of Nisibis were called shepherds." | They were called grazers: Sozomen's Greek means men who fed like grazing flocks, not men who kept them. | R181 |
 | "Edessa was the first Christian kingdom." | Nothing held says so. Bardaisan's circle says a king Abgar became a believer and banned self-castration. | R4 |
 | "Thaddaeus, one of the twelve, founded the church." | Their own book says Addai, one of the seventy-two, sent by Judas Thomas; other tellings differ. | R11, R61, R139 |
 | "Jacob of Nisibis drove the Persians off with gnats." | Theodoret tells that Jacob prayed and gnats came. Ephrem gives the third siege to another bishop; the Edessa chronicle has Jacob dead before it. | R119, R120, R75, R32 |
@@ -549,7 +550,7 @@ None. The census's dates (c. 201 to c. 410) are held: the flood that destroyed t
 | Jacob of Nisibis: hermit, bishop, at Nicaea, buried inside the city, carried out in 363 | R32, R75, R76, R119, R120, R126, R133, R159, R165, R168, R169, R176, R185, R215 | a person entry, or a story of the siege of Nisibis |
 | The sieges and the surrender of Nisibis | R68-R76, R117-R120, R129-R131, R158, R160-R162, R166, R170, R188, R189, R201-R204, R213, R214, R216 | a story |
 | Valens at Edessa: the people in the plain, the woman with her child, the eighty exiles | R108-R112, R121-R124, R156 | a story |
-| Habib, Shmona and Guria, the martyrs of Edessa | R41-R49, R149-R154 | a story |
+| Habib, Shamuna and Guria, the martyrs of Edessa | R41-R49, R149-R154 | a story |
 | Sharbil and Barsamya | R50-R52, R208-R210 | a story, or the card |
 | The portrait of Jesus sent to Abgar | R10, R139 | a story, or the card |
 | Eulogius and Protogenes in exile and home again | R123, R124, R183, R184, R197 | a story |
