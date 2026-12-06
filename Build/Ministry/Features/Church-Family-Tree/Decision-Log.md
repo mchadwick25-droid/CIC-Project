@@ -7863,3 +7863,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". One fix, ordered past the 2.5 million ceiling: research from the held Library only, the author's mend within the length, a fresh check, then the recording. The live text is not opened by any hand.
 
 **For the list after the five (not acted on).** The research first pass missed a defining feature of the tradition; the outside reviewer's proposed question for the outside review ("What historically defining characteristic of this person or tradition is missing, and would its absence materially diminish the visitor's understanding?").
+
+## 2026-12-06 — Engine proof, Syriac: a fourth part, past a tradition's top of three (Mark)
+
+**What came to Mark.** The check on the ordered fix found two rows cut for length (the grazers near Nisibis, Julian's refusal), against `Length.md`; the coordinator had told the author to keep part 3 at 525 words. A tradition's top is three parts (`Length.md`, A top for each kind), so a fourth part is his call.
+
+**Ruling.** Mark: "a". The Syriac brief gets a fourth part: part 3 the sieges and Ephrem's bishops with nothing cut, part 4 the vowed life, Julian's refusal, 363 and 410.
+
+**For the list after the five (not acted on).** The coordinator page should carry Length.md's "nothing is cut for length" so a coordinator never instructs a cut to fit a part.

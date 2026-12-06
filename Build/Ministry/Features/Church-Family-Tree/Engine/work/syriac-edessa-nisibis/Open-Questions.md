@@ -79,3 +79,11 @@ The choices:
 - C. Hold the fix until after the other four subjects.
 
 **Mark's answer (2026-12-06):** "a". Ordered past the ceiling: the tally's spend is recorded for each hand as before.
+
+## 6. A fourth part
+
+`Fix-Check.md` found the ordered fix cut two rows for length (R181 the grazers near Nisibis; R177 Julian's refusal), told nowhere else and homed to the card, against `Length.md` ("Nothing is ever cut for length: if the weighted story does not fit, it gets another part"). The cut was the coordinator's instruction. A tradition's top is three parts.
+
+The choices: A, a fourth part (part 3 the sieges and bishops, nothing cut; part 4 the vowed life, Julian's refusal, 363 and 410); B, three parts with part 3 at about 600 words; C, keep the cuts, homed to a story and the era.
+
+**Mark's answer (2026-12-06):** "a". A fourth part, past the tradition's top of three. The three wording findings in `Fix-Check.md` are mended with it.
