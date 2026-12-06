@@ -7907,3 +7907,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **In short.** A person: led or shaped the tradition or the faith, recognized by others as doing so, with teachings the profile can share as well as acts (authors, apologists, leaders). A story: a person or group who lived out their faith in a memorable way (martyrs, the faithful, those whose impact does not reach the level of a person). Martyrs are stories unless they also meet the person test. Not yet written into the Brief Kit or the engine (both frozen pending the list after the five).
 
 **Next, one question at a time.** The kinds of story.
+
+## 2026-12-06 — Nine story kinds, as a way to find and label stories, never a mould (Mark)
+
+**What came to Mark.** Research on how others sort faith stories (ancient forms, the Desert Fathers' sayings, the Roman and Orthodox saint categories, publishers, folktale indexes, evangelical testimony, StoryCorps) set against the draft kinds, with his two proposals (testimony; an act of love that reflects their beliefs). A revised set of nine: sacrifice; faithfulness; testimony (faith spoken out at a cost, in their own voice); love in action (an act of love that shows what they believed); turning (conversion, repentance, forgiveness); renunciation (a chosen way of life: poverty, the single life, the covenant); wonder (a miracle or vision as the source reports it); a church in crisis; a hard story.
+
+**Ruling.** Mark: "the nine catagories are fine, but i want the story first and the catagory helping find it and catagorize it, we are not filling these, the sources and stories tell themselves, we don't shape it to meet a catafory need". The nine kinds help find stories in the sources and label them once found. The story comes first: no kind is filled to a quota, no balance across kinds is sought, and no story is shaped to fit its kind. Not yet written into the Brief Kit or the engine.
