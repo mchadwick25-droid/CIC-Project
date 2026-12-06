@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MARK"
+    },
+    {
+      "stage": "recheck",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -35,7 +39,8 @@
     "source-check": 223582,
     "recheck-teacher": 84763,
     "recheck-skeptic": 86431,
-    "recheck-scholar": 86473
+    "recheck-scholar": 86473,
+    "recheck": 214733
   },
   "reported": {
     "research": 118278,
@@ -56,7 +61,8 @@
     "source-check": 223582,
     "recheck-teacher": 84763,
     "recheck-skeptic": 86431,
-    "recheck-scholar": 86473
+    "recheck-scholar": 86473,
+    "recheck": 214733
   },
   "settled": [
     "plan",
