@@ -28,3 +28,16 @@ The reassessing seat's file opens with a two-line header before its full header,
 Question for Mark: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject.
 
 **Mark's answer (2026-12-06):** "a". The one mend and the one recheck.
+
+## The ceiling, at the recheck
+
+The recheck's hands ran: the four seats that blocked now hear a story (all `match: yes`, no talking down, witness kept); `Recheck.md` opens `sentences: 50`, `not_held: 3`, `findings: 5`, `bars: 2, 9, 17, 22, 28`, nothing disputed. With the recheck hand's usage recorded, `tally.py recheck` printed:
+
+```
+spent 2,631,655 of 2,500,000 tokens
+MARK: the ceiling is reached. No further step is run.
+```
+
+No recheck round was recorded. Not yet run: the AI-skeptic reading, the outside review, the outside mend, the outside check.
+
+Question for Mark: A, go on past the ceiling to the end (spend still recorded for each hand); B, stop here and take the brief as it stands to the blind reading.

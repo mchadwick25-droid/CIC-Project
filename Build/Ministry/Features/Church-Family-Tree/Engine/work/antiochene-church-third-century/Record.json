@@ -36,7 +36,8 @@
     "seat-pastor-recheck": 84222,
     "seat-scholar-recheck": 85022,
     "seat-teacher-recheck": 84282,
-    "seat-skeptic-recheck": 85113
+    "seat-skeptic-recheck": 85113,
+    "recheck": 162970
   },
   "reported": {
     "research": 266258,
@@ -58,7 +59,8 @@
     "seat-pastor-recheck": 84222,
     "seat-scholar-recheck": 85022,
     "seat-teacher-recheck": 84282,
-    "seat-skeptic-recheck": 85113
+    "seat-skeptic-recheck": 85113,
+    "recheck": 162970
   },
   "settled": [
     "brief"
