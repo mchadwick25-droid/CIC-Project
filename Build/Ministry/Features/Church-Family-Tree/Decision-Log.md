@@ -7829,3 +7829,5 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
 
 **For the list after the five (not acted on; the engine is frozen).** On both subjects run so far the brief's seats heard a list; on this one three did, and the plan test's seats had not settled it. Here the cause the seats name is paragraphs opening on a source or a book ("their founding book says") rather than people acting.
+
+**Usage reading (Mark, 2026-12-06).** Mark gave the weekly usage as 28% when the Syriac run started and "30%" after the full check, when the hands had spent about 1,520,000 tokens. The meter shows whole percentages and counts every surface in use (the coordinator thread and the new voice-quality thread ran meanwhile), so this is a rough first figure: about 2.5 to 3% of a week for a brief of about 2,000,000 tokens. A clean figure needs readings at the start and end of one brief with nothing else running.
