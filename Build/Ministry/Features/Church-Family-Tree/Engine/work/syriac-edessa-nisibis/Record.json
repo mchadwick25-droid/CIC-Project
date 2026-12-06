@@ -40,7 +40,8 @@
     "recheck-teacher": 84763,
     "recheck-skeptic": 86431,
     "recheck-scholar": 86473,
-    "recheck": 214733
+    "recheck": 214733,
+    "ai-skeptic": 78960
   },
   "reported": {
     "research": 118278,
@@ -62,7 +63,8 @@
     "recheck-teacher": 84763,
     "recheck-skeptic": 86431,
     "recheck-scholar": 86473,
-    "recheck": 214733
+    "recheck": 214733,
+    "ai-skeptic": 78960
   },
   "settled": [
     "plan",
