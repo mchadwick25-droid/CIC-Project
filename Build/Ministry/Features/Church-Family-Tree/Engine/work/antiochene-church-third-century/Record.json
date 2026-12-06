@@ -32,7 +32,11 @@
     "seat-teacher-brief": 85206,
     "seat-scholar-brief": 84576,
     "claims-check": 121402,
-    "source-check": 204961
+    "source-check": 204961,
+    "seat-pastor-recheck": 84222,
+    "seat-scholar-recheck": 85022,
+    "seat-teacher-recheck": 84282,
+    "seat-skeptic-recheck": 85113
   },
   "reported": {
     "research": 266258,
@@ -50,7 +54,11 @@
     "seat-teacher-brief": 85206,
     "seat-scholar-brief": 84576,
     "claims-check": 121402,
-    "source-check": 204961
+    "source-check": 204961,
+    "seat-pastor-recheck": 84222,
+    "seat-scholar-recheck": 85022,
+    "seat-teacher-recheck": 84282,
+    "seat-skeptic-recheck": 85113
   },
   "settled": [
     "brief"
