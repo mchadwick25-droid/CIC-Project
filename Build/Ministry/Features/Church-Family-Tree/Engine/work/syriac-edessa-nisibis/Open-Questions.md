@@ -18,3 +18,25 @@ The choices (`steps/coordinator.md`, Passing):
 - C. Stop the brief here.
 
 **Mark's answer (2026-12-06):** "A". The author writes the brief from this plan; the seats' lines go to the author as notes.
+
+## 2. The brief after its full check
+
+`tally.py` printed, at the full check:
+
+```
+MARK: brief 1 of 1
+Source-Check.md: not_held 18
+Source-Check.md: findings 18
+Claims-Check.md: findings 7
+scholar hears a list (bar 14)
+teacher hears a list (bar 14)
+teacher hears a brief that talks down (bar 23)
+skeptic hears a list (bar 14)
+skeptic hears a brief that talks down (bar 23)
+```
+
+The reports: `Source-Check.md`, `Claims-Check.md`, `seats/brief-<seat>.md`. The tree overlap check flagged two spellings in part 2: "Guria (the tree has Curia, Urmia)" and "Shmona (the tree has Shemon, Shimon)".
+
+The choices (`steps/coordinator.md`, Passing):
+- A. The one mend: every finding goes to the author in the checkers' and seats' own words, then the one recheck (`steps/recheck.md`).
+- B. Stop the brief here and count it as the engine's result on this subject.
