@@ -7889,3 +7889,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "yes give martyr stories priority". When the next subjects to build are chosen, martyr stories and hard stories on the waiting list come first, told plainly and not dramatized; the martyrs of Edessa are the first candidate (Habib's Acts and the Acts of Shamuna and Guria are held).
 
 **For the list after the five (not acted on; the engine is frozen).** A martyrdom or hard story sent out of a brief to a home that does not exist should be flagged to Mark at the brief's end, not only listed on the waiting list.
+
+## 2026-12-06 — Era 1 traditions in full: the tradition brief, its people and its stories; no martyr category (Mark)
+
+**What came to Mark.** Mark: "i want to focus on finishing traditions in full in the first era, scattered in full, alexandria in full, syriac in full etc." Asked what "in full" covers (tradition brief, people, stories, the waiting list).
+
+**Ruling.** Mark: "i want people stories that include martyr and hard stories. some people are martyr, others are stories. i dont want another catagory". A tradition in full is its tradition brief, its people and its stories. Martyr and hard stories are included, each as a person entry where the martyr is a person, or as a story where it is a story; there is no separate martyr category.
+
+**Still to settle, one question at a time.** What happens to the running proof (Antioch); the order of the traditions; whether the engine's faults are fixed before the bulk of this work.
