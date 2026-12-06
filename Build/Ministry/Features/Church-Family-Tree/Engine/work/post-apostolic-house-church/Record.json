@@ -38,7 +38,8 @@
     "claims-check": 120031,
     "source-check": 207814,
     "recheck-skeptic": 26210,
-    "recheck": 164084
+    "recheck": 164084,
+    "ai-skeptic": 22622
   },
   "reported": {
     "research": 363257,
@@ -58,6 +59,7 @@
     "claims-check": 120031,
     "source-check": 207814,
     "recheck-skeptic": 26210,
-    "recheck": 164084
+    "recheck": 164084,
+    "ai-skeptic": 22622
   }
 }
