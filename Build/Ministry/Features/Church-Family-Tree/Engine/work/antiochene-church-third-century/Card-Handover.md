@@ -6,7 +6,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 
 ## Sent to the card by the plan
 
-- How Babylas died: the old sources differ (R16, R17, R18, R109).
+- How Babylas died: the old sources differ (R16, R17, R18, R109). The brief tells only that he was imprisoned for his faith, which all agree on.
 - The drowned mother and daughters, told by Eusebius and by Chrysostom with different places and details (R57, R84, R85).
 - The date of the final synod and the number of bishops (R27, R98, R102, R105).
 - Zenobia as Paul's supporter, said only by later writers (R100, R103).
@@ -31,6 +31,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 | Edessa's line of bishops through Serapion | R70, R71 | syriac-edessa-nisibis | yes |
 | Arius' "fellow-Lucianist" | R73, R107 | arius | yes |
 | Dorotheus, the presbyter who read Hebrew | R53, R54 | eusebius-of-caesarea | yes |
+| What Athanasius and Hilary said the synod rejected, and their differing reasons | R99, R102 | the card | yes |
 | The bishops in order, and Geminus the presbyter | R12, R14, R15, R52, R81, R108, R110 | the card | yes |
 
 ## Sources this brief stands on
