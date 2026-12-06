@@ -4,7 +4,7 @@ Kind: tradition · Parts: 3 of a top of 3
 
 **The center** (one line, as they would say it):
 
-Christ sent us his apostle and his word; we keep that word, force no one to believe, give what we have to the poor and the captives, and trust God, not walls or kings, to keep our city.
+Christ sent us his apostle and his word; we keep that word, force no one to believe, give what we have to the poor, and trust God, not walls or kings, to save our city.
 
 **The weights**
 
@@ -30,7 +30,7 @@ Lopsided: Nisibis speaks almost only through Ephrem's hymns; Edessa through a fo
 
 ## Part 1: The letter at the gate
 
-**Told short:** The Syriac-speaking Christians of Edessa, and of Nisibis on Rome's border with Persia, believed Christ had written to their king and sent them Addai, who forced no one to believe. At Edessa they met on the first day of the week, fasted, read a gospel woven from four, and shared their gifts with the poor. They argued with rival teachers. A deacon chose the fire over worshipping what people make. Nisibis came through three Persian sieges, which their singer Ephrem read as God's teaching, and wept when Rome gave the city to Persia. Driven from their churches under Valens, Edessa's people prayed in the open plain, and came home.
+**Told short:** The Syriac-speaking Christians of Edessa and Nisibis, on Rome's border with Persia, believed Christ had written to their king and sent them the apostle Addai, who forced no one to believe. At Edessa they met on the first day of the week, read the gospels woven into one book, and gave to the poor. Habib, their deacon, was burned rather than worship things people made. When Persia besieged Nisibis three times, their singer Ephrem told them God had saved them without a wall or a king. Yet Rome gave Nisibis to Persia. Driven from their churches by an emperor, Edessa's people prayed in the open plain until they returned.
 
 **Rows** (numbers only): R106, R105, R101, R11, R14, R28, R186, R5, R6, R7, R16, R17, R18, R56, R94, R91, R41, R44, R117, R70, R129, R131, R36, R110, R115
 
@@ -38,7 +38,7 @@ Lopsided: Nisibis speaks almost only through Ephrem's hymns; Edessa through a fo
 
 Deeper into the founding and the life Edessa built on it.
 
-**Told short:** Edessa's Christians told their beginning in a book of their own: their king wrote to Jesus, and Addai came to teach them. Addai charged the first clergy to seek the lost, read only the books he gave, shun horoscopes, and never shame the poor before the rich. He died refusing the king's gifts, and the city kept his day yearly. They made his charge church law: no leader acting alone, and a day for each martyr. They vowed to keep apart from the Jewish people. When their deacon Habib was burned, his mother walked beside him in white. Later they carried the apostle Thomas's coffin into his great church.
+**Told short:** Edessa's Christians kept a book of their own beginning. In it, their king writes to Jesus, and Addai comes to teach the city. He charges the first clergy to seek the lost, read only the books he gives them, and never shame the poor before the rich. He dies refusing the king's gifts, and the city keeps his day every year. The book also has the clergy vow to keep apart from the Jewish people. Their laws set a day for each martyr, and Habib became one: when he was burned, his mother walked beside him in white. Later they carried the apostle Thomas's coffin into his great church.
 
 **Rows** (numbers only): R206, R8, R9, R24, R22, R19, R20, R23, R146, R15, R207, R26, R53, R54, R57, R60, R42, R46, R47, R49, R30, R33, R132, R37, R205, R38
 
@@ -46,9 +46,9 @@ Deeper into the founding and the life Edessa built on it.
 
 Deeper into the sieges: their meaning, bishops, cost, surrender.
 
-**Told short:** At Nisibis, the Christians watched the Persians turn a river against their walls, and they prayed. Their singer Ephrem told them God had saved them without a wall, because they repented, and that the three sieges were three hard books for them to read. Each siege had its bishop; those bishops owned nothing and left no wills, and one paid to free captives. The villages outside paid in dead sons, scattered children and trampled churches. When Rome gave the city to Persia, its people begged to stay, then left carrying their first bishop's body. In 410 the bishop of Nisibis stood among the chief bishops of the church in Persia.
+**Told short:** At Nisibis, the Christians watched the Persians turn a river against their walls, and they prayed. Their singer Ephrem told them God had saved them without wall or king, because they repented, and that the three sieges were three hard books for them to read. Each siege had its bishop; they owned nothing, left no wills, and under one the church paid to free captives. The villages outside paid in dead sons, scattered children and trampled churches. When Rome gave the city to Persia, its people begged to stay, then left carrying their first bishop's body. By 410 Nisibis's bishop was a chief bishop of the church in Persia.
 
-**Rows** (numbers only): R68, R118, R72, R73, R74, R201, R202, R203, R204, R77, R75, R76, R78, R83, R79, R81, R82, R84, R181, R177, R188, R176, R135
+**Rows** (numbers only): R68, R118, R70, R72, R73, R74, R201, R202, R203, R204, R77, R75, R76, R78, R83, R79, R81, R82, R84, R181, R177, R188, R176, R135
 
 ## Across the brief
 
