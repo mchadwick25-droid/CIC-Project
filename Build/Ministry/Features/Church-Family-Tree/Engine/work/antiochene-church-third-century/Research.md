@@ -355,6 +355,10 @@ Where the surviving record is lopsided, and why: almost all of Antioch's own wor
 | Bernice and Prosdoce are the mother and daughters in Eusebius | Neither writer says so; the two accounts are alike in shape and differ on place and on the father | R57, R84, R85 |
 | Paul became bishop under Aurelian | Epiphanius says so; Eusebius places it about 260 | R23, R105 |
 | Licinius punished Theotecnus for persecuting Christians | Eusebius says justice reached him for his deeds against the Christians; Licinius put him to death for the fraud of the statue's oracle | R79 |
+| The clergy of Antioch wrote the letter against Paul; Antioch's Christians, or their clergy, put out their bishop | A synod removed him: bishops, presbyters and deacons from the neighbouring cities and nations met at Antioch, among them Malchion, a presbyter of Antioch, and the letter speaks in all their names | R27, R30, R45 |
+| Lucian was Paul's successor (unqualified) | Alexander of Alexandria, writing against Lucian's pupils, calls Lucian Paul's successor in his teaching; Domnus succeeded Paul as bishop | R45, R74 |
+| Paul kept the women, and many fell through them (so that the synod seems to charge him with sexual sin) | The synod charges the presbyters and deacons with him with incurable sins; of Paul it says that, even granting he did nothing disgraceful, he should have shunned the suspicion | R41, R42 (`anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 17429-17446) |
+| Pelagia's captors went away without their prey (with her death untold) | Chrysostom preaches her as a holy martyr; say that she died, and add no manner of death his lines do not give | R83 |
 
 ## Not for the brief
 
