@@ -100,6 +100,8 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C94 | 2026-11-25 | "a, and yes to the scans and guess as F" | standard/rigor.md | A date that rests only on one editor's guess |
 | M1 | 2026-12-06 | "1" (to "Name what the record names"); "we do need to not speak in vagueness"; "it says a bishop and ... but no names" | standard/craft.md | Where the record names a person, the brief names them, with their role the first time |
 | M2 | 2026-12-06 | "2" (what came of them is weighed by what later witnesses carried on and used) | Focus.md | What came of them is weighed by what later witnesses carried on and used, heaviest first |
+| M7 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (each part can be played alone) | standard/accessibility.md | a word is explained the first time it comes in each part |
+| M8 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (what came of them is gathered and checked) | templates/Research.md | What later witnesses carried on and used, heaviest first |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

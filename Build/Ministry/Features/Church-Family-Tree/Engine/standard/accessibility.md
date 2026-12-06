@@ -20,6 +20,7 @@ A year is said as a narrator says it, inside the sentence, never as a run of bar
 - Where it does, tell the thing in plain words and then name it, or give the meaning a sentence of its own.
 - A gloss inside the sentence is allowed: one to a sentence, never stacked.
 - Words a grown listener knows, such as bishop, deacon, Scripture, gospel and church, are not glossed.
+- Each part can be heard alone, so a word is explained the first time it comes in each part.
 
 ## Reading level
 

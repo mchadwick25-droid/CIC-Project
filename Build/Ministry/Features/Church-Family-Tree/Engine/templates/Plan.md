@@ -10,6 +10,7 @@ A plan runs to 1,200 words at most. It names rows by number and does not retell 
 
 | What their own record dwells on | Share of the record | Share of the brief |
 |---|---|---|
+| What came of them (the research's list, heaviest first) | — | |
 
 **Whose record this is, and where the brief says so:**
 
