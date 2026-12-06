@@ -110,65 +110,39 @@
           "Epiphany",
           "Syriac"
         ]
+      },
+      {
+        "voice": "Alice Xb7hH8MSUJpSbSDYk0k2 and Daniel onwK4e9ZLuTAKqWW03F9, eleven_multilingual_v2",
+        "date": "2026-12-06",
+        "for": "the first seven respellings, plain against respelled",
+        "names": [
+          "Origen",
+          "Hexapla",
+          "Rufinus",
+          "Decius",
+          "Nazianzus"
+        ]
       }
     ]
   },
   "entries": [
     {
-      "written": "Origen",
-      "say": "OR-ih-jen",
-      "form": "respelling",
-      "tag": "ruled",
-      "setBy": "Mark",
-      "date": "2026-11-12"
-    },
-    {
       "written": "Eusebius",
-      "say": "yoo-SEE-bee-us",
+      "say": "Yoosebius",
       "form": "respelling",
       "tag": "ruled",
       "setBy": "Mark",
-      "date": "2026-11-12"
-    },
-    {
-      "written": "Hexapla",
-      "say": "HEK-suh-pluh",
-      "form": "respelling",
-      "tag": "ruled",
-      "setBy": "Mark",
-      "date": "2026-11-12"
-    },
-    {
-      "written": "Rufinus",
-      "say": "roo-FY-nus",
-      "form": "respelling",
-      "tag": "ruled",
-      "setBy": "Mark",
-      "date": "2026-11-12"
+      "date": "2026-12-06",
+      "note": "Plain letters, no capitals or hyphens. Mark, 2026-12-06: Yoosebius and Yewsebius sounded the same and right; Sesarea and Sessarea sounded the same and right. The earlier capital-and-hyphen form made the voice stress every syllable."
     },
     {
       "written": "Caesarea",
-      "say": "sess-uh-REE-uh",
+      "say": "Sesarea",
       "form": "respelling",
       "tag": "ruled",
       "setBy": "Mark",
-      "date": "2026-11-12"
-    },
-    {
-      "written": "Decius",
-      "say": "DEE-shus",
-      "form": "respelling",
-      "tag": "ruled",
-      "setBy": "Mark",
-      "date": "2026-11-12"
-    },
-    {
-      "written": "Nazianzus",
-      "say": "naz-ee-AN-zus",
-      "form": "respelling",
-      "tag": "ruled",
-      "setBy": "Mark",
-      "date": "2026-11-12"
+      "date": "2026-12-06",
+      "note": "Plain letters, no capitals or hyphens. Mark, 2026-12-06: Yoosebius and Yewsebius sounded the same and right; Sesarea and Sessarea sounded the same and right. The earlier capital-and-hyphen form made the voice stress every syllable."
     }
   ]
 }

@@ -7851,3 +7851,18 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Mark, 2026-12-06 (verbatim).** "no the respelled is bad, it makes every syliable emphasised wrongly". This agrees with his earlier "this all to robotic, and flat, there are double letters like ee" on the drafted Syriac respellings: respellings written with capitals and hyphens (OR-ih-jen, yoo-SEE-bee-us) make the voice stress every syllable.
 
 **Not yet decided.** Whether the plain spelling sounds right for each of the seven. The seven were first fixed on 2026-11-12 after Mark heard them said wrongly in the live Origen brief, so some may need a respelling in plain letters, with no capitals or hyphens. Nothing live is changed and no recording is made. Recordings already made with these respellings are not re-recorded without Mark's word.
+
+## 2026-12-06 — The seven respellings: five said as written, Eusebius and Caesarea in plain letters (Mark)
+
+**Heard (Mark, 2026-12-06, verbatim).** On the seven in Alice: "alice plain sounded better but still struggled with eusibius and ceceria". On Daniel: "daniel plain was fine". On Caesarea plain: "cesiria still sounds seesaria". After the candidate test: "i cant tell a difference of 1 and 3 (2 is not right), and 4 and 6 (5 is not right)".
+
+**Candidate test.** Six plain-letter spellings, one sentence each, Alice and Daniel: 2 requests, 548 characters, cap 700, charged 133 each (266), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Eusebius: 1 Yoosebius, 2 Yusebius, 3 Yewsebius. Caesarea: 4 Sesarea, 5 Sezarea, 6 Sessarea.
+
+**Decided (Mark's words, the coordinator's reading).** Yusebius and Sezarea are wrong; Yoosebius and Yewsebius sound alike and right, and so do Sesarea and Sessarea. The simplest of each is used, for both voices.
+1. **Eusebius is respelled "Yoosebius" and Caesarea "Sesarea"**, in plain letters with no capitals or hyphens. This replaces yoo-SEE-bee-us and sess-uh-REE-uh, which made the voice stress every syllable.
+2. **Origen, Hexapla, Rufinus, Decius and Nazianzus are said as written** (Alice's plain sounded better, Daniel's was fine). Their entries are removed and the names listed under `asWritten`.
+3. The table's working rule stands: test a name as written in a sentence before respelling it, and write any respelling in plain letters.
+
+**Recordings already made.** Recordings made with the old respellings are not re-recorded without Mark's word. Briefs that name these seven, recorded before today, may carry the wrong stress; a list of them is available if Mark wants to replace some over time.
+
+**Cost of the pronunciation tests today.** Numbers set 1,292, Syriac names 210 and 656, the seven 620, two names 266: 3,044 credits.

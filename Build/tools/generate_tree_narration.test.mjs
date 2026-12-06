@@ -475,10 +475,11 @@ const SEVEN = [
 ];
 const sevenEntries = SEVEN.map(([written, say]) => ({ written, say, form: 'respelling' }));
 
-test('pronunciation list: holds Mark\'s seven exactly, each a respelling', () => {
+test('pronunciation list: Eusebius and Caesarea in plain letters; the other five of the first seven are said as written', () => {
   const list = loadPronunciations();
-  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), SEVEN);
-  assert.ok(list.entries.every((e) => e.form === 'respelling'));
+  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea']]);
+  assert.ok(list.entries.every((e) => e.form === 'respelling' && !/[A-Z]{2,}|-/.test(e.say)), 'plain letters: no capitals, no hyphens');
+  for (const n of ['Origen', 'Hexapla', 'Rufinus', 'Decius', 'Nazianzus']) assert.ok(list.asWritten.includes(n), n);
   assert.ok(list.paragraphPause);
 });
 
@@ -1077,7 +1078,7 @@ test('pronunciation list: every entry carries who set it and when; contested ent
 
 test('names tested as written are listed, and none also has a respelling', () => {
   const list = loadPronunciations();
-  assert.equal(list.asWritten.length, 34);
+  assert.equal(list.asWritten.length, 39);
   assert.ok(['Edessa', 'Qona', "Sha'ad", 'Antioch'].every((n) => list.asWritten.includes(n)));
   const spoken = new Set([...list.entries, ...list.held].map((e) => e.written));
   assert.ok(list.asWritten.every((n) => !spoken.has(n)));
