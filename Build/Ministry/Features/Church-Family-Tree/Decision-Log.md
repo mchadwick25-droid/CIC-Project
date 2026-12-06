@@ -7843,3 +7843,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **The working rule this gives the table.** Test a name as written, in a sentence, before respelling it; respell only what sounds wrong, and in plain letters. Alice has not heard these names; the test was Daniel only.
 
 **Open.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) use the same capital and hyphen style. They have not been tested against their plain spelling in a sentence, in either voice.
+
+## 2026-12-06 — The seven live respellings sound wrong; they are under review (Mark)
+
+**Test.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) were recorded against their plain spelling, one sentence each, in Alice and Daniel: 4 requests, 1,278 characters, cap 1,500, charged 620 (Alice 148 plain and 162 respelled; Daniel 148 and 162), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Review recordings in the coordinator's scratchpad, not live audio.
+
+**Mark, 2026-12-06 (verbatim).** "no the respelled is bad, it makes every syliable emphasised wrongly". This agrees with his earlier "this all to robotic, and flat, there are double letters like ee" on the drafted Syriac respellings: respellings written with capitals and hyphens (OR-ih-jen, yoo-SEE-bee-us) make the voice stress every syllable.
+
+**Not yet decided.** Whether the plain spelling sounds right for each of the seven. The seven were first fixed on 2026-11-12 after Mark heard them said wrongly in the live Origen brief, so some may need a respelling in plain letters, with no capitals or hyphens. Nothing live is changed and no recording is made. Recordings already made with these respellings are not re-recorded without Mark's word.
