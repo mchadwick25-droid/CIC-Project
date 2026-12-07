@@ -8116,3 +8116,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **Waiting list.** The brief sends one piece to a home that does not yet exist: the later floods of Edessa (about 303, 413 and 525), as a story on an existing card or the era. No martyrdom is sent out of it.
 
 **For the list after the five (not acted on).** The story kind passed its plan test first time and no seat blocked at the full check; the plan's word estimate fell short of the written brief (about 520 against 609); `Plan.md` still lists a quote the outside mend dropped; the source checker's step asks it to edit `Research.md`, which a read-only checking hand may be refused.
+
+## 2026-12-07 — Cards and release for the five finished briefs, as one batch (Mark)
+
+**What came to Mark.** Mark: "Are we all done except recording with everything". Five briefs had passed their outside checks and were on main without cards: Syriac (Edessa–Nisibis), Scattered Households, Alexandria, Montanism and Polycarp. Choices: A, card, card check and release for the five as one batch, then one recording run after a sample he approves; B, finish Antioch and Ignatius first and release everything together.
+
+**Ruling.** Mark: "A". His word releases the five (`steps/release.md`, proving). Recording waits for a one-brief sample and his approval of its settings and cost.
