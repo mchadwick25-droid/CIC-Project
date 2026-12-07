@@ -26,7 +26,7 @@ The record is lopsided: one pastoral letter of his own, his church's letter on h
 
 Early in the second century, Polycarp, bishop of Smyrna, met Ignatius of Antioch, a prisoner bound for Rome, who urged him by letter to stand firm like an anvil under the hammer. Soon the church at Philippi asked him for Ignatius's letters and his counsel. Polycarp wrote back, resting his counsel on Christ raised, coming as judge, and on grace. When their elder Valens strayed, he asked the church to call him back, and he told them to keep from greed and from false teaching. He was put to death at Smyrna, and his church's account of it was copied and carried on.
 
-**Rows** (numbers only): R1, R2, R3, R6, R8, R12, R22, R23, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R40, R41, R68, R74, R76, R90, R91, R119, R124, R125, R126, R133, R134, R144, R145
+**Rows** (numbers only): R1, R2, R3, R6, R8, R12, R22, R23, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R40, R41, R68, R74, R76, R90, R91, R119, R124, R125, R126, R133, R134, R144, R145, R155, R156
 
 ## Part 2: Rome and Irenaeus
 
