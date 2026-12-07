@@ -18,6 +18,8 @@ The run prints, before the first request: the `respellings` line (live and held 
 
 **A new name.** Test it as written, in a short sentence, in both voices. Add a respelling only if Mark hears the plain form fail, write it in plain letters, and test it in the same sentence. A name heard right is listed under `asWritten` in the table with the voices, model and date. Mark's words go in the Decision-Log.
 
+**Before and after a recording.** Before a run, `node Build/tools/check_narration_words.mjs --all` confirms that every audio script says the approved words (US and UK spelling, respelled names and spelled numbers count as the same words); it is free. After a run, read the recording back with speech-to-text and compare it with the approved text: `node Build/tools/check_narration_words.mjs --id <slug> --transcript <file>` lists every ordinary word that differs (names the recogniser spells its own way are listed apart), so Mark listens at those places. Then make the paragraph times (`python Build/tools/align_tree_narration.py --only <slug>`), and, because `cft-website/audio/tree/manifest.json` has changed, regenerate the tree pages with `node Build/tools/generate_tree_pages.mjs` and commit them in the same pull request. CI fails when the committed pages differ from the generator's output.
+
 ## A person
 
 Alice. Documented stories use the same voice id, model and voice settings. `eleven_multilingual_v2` reads no audio tags, so a person run sends no `--open-tag` or `--closing-tag`.
