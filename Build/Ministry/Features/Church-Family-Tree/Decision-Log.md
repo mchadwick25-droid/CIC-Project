@@ -8164,3 +8164,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** The five briefs, cards and tree pages passed the release checks. Their notes pages, the first the tree has had, failed the live-site commentary check: the "Told elsewhere" table prints census ids, not names (from the locked `Engine/checks/build_notes.py`); the handovers put research row numbers and engine notes in the page text; and some handover spellings are British. Recommended: release the five briefs now without notes pages (a tree page links its notes only when the file exists), and make the notes pages their own job, an engine change order for `build_notes.py` and a mend of the five handovers.
 
 **Ruling.** Mark: "A, release now". The notes pages are logged in `Open-Gaps.md` ("The first notes pages fail the live-site check", 2026-12-07).
+
+## 2026-12-07 — Scattered Households: the card-back summary waits for its recording (Mark)
+
+**What came to Mark.** On pull request #1945 the engine test `engine/m2/tests/test_card_back_audio.py` failed: the card check passed a new Representative summary for Scattered Households (Chloe), and her card-back recording was made from the old one. A new recording is a paid run. Recommended: keep the live summary for this release, and send the passed summary out with a new clip once Mark approves that recording.
+
+**Ruling.** Mark: "a". The entry's `entry.summary` stays as it is live; the passed summary is logged in `Open-Gaps.md` ("Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).
