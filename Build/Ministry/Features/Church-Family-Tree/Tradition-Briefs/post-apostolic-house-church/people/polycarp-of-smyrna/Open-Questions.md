@@ -49,3 +49,9 @@ Mark's change order M13 (PR #1941, merged after this brief's outside check): eve
 The brief had its outside review (`Outside-Review.md`) before M13. The M13 mend changed about a dozen sentences, which the M13 recheck tested and the outside check will test. Recommended: no second outside review; the outside mend takes the M13 recheck's open findings and `M13-AI-Skeptic.md`, then the outside check.
 
 **Mark's answer (2026-12-07):** "yes, skip it and run the outside mend".
+
+## 7. The five lines the M13 outside check left standing
+
+`M13-Outside-Check.md`: sentences 10, not_held 0, findings 5, bars 2, 6, 8, 15, 20, 24: 1.8.2 (bar 2), 1.9.2 (bars 6, 24), 1.10.1 (bar 15, the mend cut the reason Mark chose at the outside check), 2.3.1 (bar 20), and row R156's rendering (bar 8). Mark chooses for each the sentence as it stands or the checker's words (in `M13-Outside-Check.md`, Findings).
+
+**Mark's answer:** waiting.
