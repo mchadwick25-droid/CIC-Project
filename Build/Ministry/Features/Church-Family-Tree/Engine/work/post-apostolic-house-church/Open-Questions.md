@@ -33,4 +33,4 @@ The choices:
 - 1.4.2 (bar 20): as it stands, "It wrote that letter, now known as First Clement, after Clement who then led Rome's church, to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders." The checker's words: "It wrote that letter to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The letter is now known as First Clement, after Clement, who then led Rome's church."
 - 4.1.1 (bar 17): as it stands, "In Polycarp's days at Smyrna, Ignatius, the overseer of Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome." The checker's words: "In Polycarp's days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome."
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "scattered - follow both recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.

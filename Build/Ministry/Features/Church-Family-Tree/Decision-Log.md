@@ -7985,3 +7985,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** With the engine briefs brought in, each needs a new evidence record and full check, one mend, the recheck, the tells reading and the outside check: about 1.75 million tokens more each (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings; B, on, with two seats in place of six; C, stop each at its ceiling.
 
 **Ruling.** Mark: "A, go past the ceilings for all three".
+
+## 2026-12-07 — Scattered Households: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Scattered Households ordered fix (`Engine/work/post-apostolic-house-church/Fix-Outside-Check.md`) left two findings standing: 1.4.2 (bar 20), Rome's letter to Corinth split by a nested clause; 4.1.1 (bar 17), Ignatius brought back in part 2's words. Mark chooses each line as it stands or the checker's words (`Engine/steps/outside-review.md`, The count).
+
+**Ruling.** Mark: "scattered - follow both recommendations". The checker's words for both. With them the Scattered Households close-out (M7 and M8, four parts) is done.
