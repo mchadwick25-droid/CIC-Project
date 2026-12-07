@@ -23,15 +23,15 @@ Kind: tradition · Parts: 4 (Mark's ruling of 2026-12-07 adds a fourth to the to
 
 What came of them is told short in part 1, heaviest first (Smyrna's account kept, the Shepherd read, Rome's letter), and in full in part 4. Witness and the fallen sit a little over, as part 3 carries the center's refusal.
 
-Lopsided: leaders wrote the long writings, Rome is over-weighted, and members speak almost only at trials. Said once, in part 1.
+Lopsided: leaders wrote the long writings, Rome is over-weighted, and members speak almost only at trials. Said once.
 
 **Whose record this is, and where the brief says so:** their own churches' letters, bishops, a handbook, a teacher's defence, trial records, much kept by Eusebius. Part 1, the lopsided sentence.
 
 ## Part 1: Above the bath of Timotheus
 
-**Told short:** At Rome, the prefect Rusticus asked Justin, a Christian teacher, where his people met. Not in one place, Justin said, for their God is not bound to a place. In the second century, churches like his met in houses, living as strangers in their own homelands. On the Lord's day they gave thanks over bread and cup, and fed widows, orphans and prisoners from a common fund. Letters held the churches together, and copyists kept Smyrna's account of Polycarp. A Bithynian governor freed those who cursed Christ and killed those who held firm. Justin and his companions told Rusticus they were Christians and were beheaded.
+**Told short:** At Rome, the prefect Rusticus asked Justin, a Christian teacher, where his people met. Not in one place, Justin said, for their God is not bound to a place. In the second century, churches like his met in houses, living as strangers in their own homelands. On the Lord's day they gave thanks over bread and cup, and fed widows, orphans and prisoners from a common fund. Letters held the churches together. A Bithynian governor freed those who cursed Christ and killed those who held firm. Justin and his companions told Rusticus they were Christians and were beheaded. Copyists later passed on Smyrna's account of Polycarp's death.
 
-**Rows:** R99, R106, R40, R13, R88, R16, R2, R10, R19, R164, R190, R185, R186, R125, R37, R36, R41, R100, R144, R101.
+**Rows:** R99, R106, R40, R13, R88, R16, R2, R10, R19, R18, R164, R190, R70, R185, R186, R125, R37, R36, R41, R100, R144, R101.
 
 The refusal is told as acts (R37, R36, R41, R100, R144, R101). Rome's letter and its quarrel make one paragraph of people acting.
 
@@ -69,7 +69,7 @@ One place, in order: the refusal, and mercy to those who fell.
 **Quotes:** R106 (part 1), R28 (part 2), R82 (part 4).
 
 **Ending**
-- Part 1: Justin and his companions beheaded and secretly buried (R101).
+- Part 1: the account of Polycarp's death copied on, and the Shepherd read (R164, R185), after Justin's companions are buried (R101).
 - Part 2: household slaves tortured at Rome to confess the made-up crimes (R174).
 - Part 3: the virgin mother receiving alive those she bore dead (R130).
 - Part 4: Athanasius lists the Shepherd for newcomers (R125).

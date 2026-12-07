@@ -79,7 +79,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - Pliny calls two slave women ministrae, servers. Whether that was a title is not known.
 - The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.
 - Eusebius kept the letter of Vienne and Lyon, and most of what we have of Dionysius, Irenaeus and Polycrates, more than a century after they wrote.
-- Celsus's charges survive only as Origen quotes them in his answer.
+- Celsus's charges survive only as Origen quotes them in his answer; he names no place or year.
+- The old list of books that bars the Shepherd from public reading says Hermas wrote it very lately, in the list's own times. Who wrote the list is unknown.
 
 ## Dates the brief told roughly, with how each is reached
 
@@ -90,7 +91,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | about 177 | Eusebius: the seventeenth year of the emperor Antoninus Verus | worked out from Eusebius's reckoning | R127-R131 |
 | under the emperor Trajan | Pliny writes to Trajan as emperor | the letter's own address | R36-R41 |
 | early in the fourth century | Eusebius's own day | from Eusebius's own account of his time | R19, R186, R190 |
-| in 367 | Athanasius's thirty-ninth Festal Letter | the letter's own year, Widely Accepted | R125 |
+| in the time of Clement | Irenaeus: in Clement's time, the third to lead Rome's church after the apostles | worked out from Irenaeus's own words; no year is given | R18 |
+| in 367 | Athanasius's thirty-ninth Festal Letter | the letter's own year | R125 |
 
 ## Census leads the sources do not hold
 

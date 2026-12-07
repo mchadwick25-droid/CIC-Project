@@ -155,6 +155,32 @@ Moved, wording kept except where listed above (old position to new): part 1 para
 
 Part counts: 456, 483, 430 and 456 words. The "Changed in the mend" section above keeps the earlier mend's own positions, as made then.
 
+## The outside review of the ordered fix
+
+| Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
+|---|---|---|---|---|
+| Review: "he" lands on Attalus (3.7.2) (bar 22) | Changed | ...that he did wrong to refuse what God had made | ...that Alcibiades did wrong to refuse what God had made | R181 |
+| Review: Celsus read as commenting on Lyon (3.3.1) (bar 22) | Changed | Celsus, a pagan philosopher who wrote against the Christians, mocked | Elsewhere, in a place and year the sources do not give, Celsus, a pagan philosopher who wrote against the Christians, mocked | R135 |
+| Review: part 1's Smyrna and Shepherd sentences have no lead-in; Polycarp unintroduced (bar 20) | Changed | Copyists passed Smyrna's account of the death of its overseer, Polycarp, from hand to hand. | An account of the death of Polycarp, overseer of Smyrna, who would not curse Christ, passed from copyist to copyist. The paragraph now closes part 1 (see Recheck 4); the Shepherd sentence stands, Hermas named by place. | R164, R190, R70, R185, R186, R125 |
+| Review: "First Clement" with no Clement (1.4.2) (bar 21) | Changed | now known as First Clement, to Corinth | now known as First Clement, after Clement who then led Rome's church, to Corinth | R18 |
+| Review: "An old list of books" cannot be placed (4.5.2) (bar 22) | Changed | An old list of books, whose writer no one knows, says it ought to be read but not made public to the people in church. | ...says Hermas wrote it very lately, in the list's own times, and that it ought to be read but not made public to the people in church. | R86 |
+| Review, notes: Clement's time and the list's dating missing | Changed in Card-Handover.md | (not held) | A Dates row for Clement's time; a line in the qualifications on the list's own words | R18, R86 |
+| Review, notes: the 367 row's "Widely Accepted" | Changed in Card-Handover.md | the letter's own year, Widely Accepted | the letter's own year | R125 |
+| AI-Skeptic 1.3, "Justin's church was one of many gatherings" (bar 17) | Disputed | -- | Not a finding: it is the center, told once in the first minute as standard/telling.md requires, and is no close. | R99, R40, R53, R128 |
+| AI-Skeptic 1.3, "Letters and their elders held the churches together" (bar 17) | Disputed | -- | Not a finding: the same center sentence run; the record then shows each item. | R16, R54, R36, R37 |
+| AI-Skeptic 1.13, "They are among the few ordinary believers" (bar 17) | Disputed | -- | Not a finding: Focus.md has the brief say once where the surviving record is lopsided; it tells where the voices are. | R100, R144 |
+| AI-Skeptic 4.1, "wrote in chains" used again (bar 17) | Changed | Ignatius, the overseer from Antioch, wrote in chains to Smyrna (part 2.8) | ...wrote to Smyrna as a prisoner | R53 |
+| AI-Skeptic 4.5, the handbook brought back in nearly 2.7's words (bar 17) | Changed | A community, its place unknown, prayed (part 2.4) | Believers whose home no one knows prayed | R28, R20, R27 |
+| Recheck 1: part 4 has no when (bar 12) | Changed | Ignatius, the overseer who led the church at Antioch, wrote ... | In Polycarp's days at Smyrna, Ignatius, the overseer of Antioch, wrote ... (4.1.1); "He asked Polycarp to call a council" (4.1.4) | R42, R43, R124, R54, R56, R62 |
+| Recheck 2: two glosses stacked in 4.3.2 (bar 21) | Changed | ...so that their sacrifice, the handbook's word for the thanksgiving, would be pure. | ...confessing their wrongs. The handbook's word for this thanksgiving was sacrifice, and confessing first kept it pure. | R33 |
+| Recheck 3: "the thanksgiving" unglossed in part 4 (bar 21) | Changed | kept away from the thanksgiving and | kept away from the thanksgiving, the meal of bread and cup, and | R48, R49 |
+| Recheck 4: jump back at "Back at Rome" (bar 13) | Changed | The paragraph on Smyrna and the Shepherd stood between Pliny and the trial. | It now closes part 1, after the burial; the trial follows Pliny as before. | R164, R185 |
+| Recheck 5: "the Christian teacher Justin" repeated (3.3.3) (bar 17) | Changed | At Rome, the Christian teacher Justin wrote in his people's defence that | At Rome, Justin, who defended his people in writing, reported that | R174 |
+| Recheck 6: "a history of the church" repeated (4.2.3) (bar 17) | Changed | Eusebius of Caesarea, a historian of the church, found ... his history | Eusebius of Caesarea found a written account ... in the history he wrote. | R190 |
+| Recheck 7: 36-word 4.2.3, Jerome unplaced (bar 20) | Changed | one sentence with Jerome's Chronicle | Two sentences: Eusebius; then "Jerome, who put Eusebius's Chronicle into Latin, wrote in it that written accounts of Polycarp's sufferings were in circulation." | R190, R148 |
+
+Positions: the closing Smyrna and Shepherd paragraph is 1.8; the trial answers 1.6 and the sentence 1.7; the handbook's sentence 4.3.2 is now 4.3.2 and 4.3.3; Jerome is 4.2.4.
+
 ## Disputed
 
 - Note 3 (part 2.4, "the days the hypocrites kept"): left. The handbook gives no name for the hypocrites (`anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12935); the only gloss is an editor's note, which the brief may not use. It is a note, not a finding.
