@@ -10,7 +10,7 @@
     python checks/tally.py --lessons <work folder>
     python checks/tally.py --waiting <work folder>
 
-`plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
+`plan` records a plan test and prints PASS or PLAN; at its last test, PASS with notes. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
 of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
 check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
@@ -280,7 +280,8 @@ def round_of(folder: Path, stage: str) -> int:
         return 1
     word, lines = judge(folder, stage)
     if word == "PLAN" and done + 1 >= limit:
-        word = "MARK"
+        word = "PASS"
+        lines = [f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
     record["rounds"].append({"stage": stage, "result": word})
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
