@@ -24,11 +24,12 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Origen's own life: his father's teaching, his grammar school, the books he sold, his letter to his father, Leonides, the governor Aquila, his first pupils | R12, R13, R15, R23, R24, R37, R38, R39, R40, R41, R70, R71, R72 | origen | yes |
 | Ambrose and the philosophers who studied under Origen | R73 | origen | yes |
-| Demetrius's quarrel with Origen, and Origen's critics down to 553 | R43, R44, R103, R106, R107, R108 | origen | yes |
+| Demetrius's quarrel with Origen, and Origen's critics down to 553 | R44, R106, R107, R108 | origen | yes |
 | Porphyry and Eusebius on Origen's upbringing | R76, R77 | origen | yes |
-| Origen's works read, gathered, translated and sent on | R62, R63, R64, R65, R100, R101 | origen | yes |
+| Origen's works read, gathered, translated and sent on | R62, R63, R64, R65, R101 | origen | yes |
 | Gregory taught by Origen at Caesarea; Firmilian | R58, R59, R60 | anatolian-church-third-century | yes |
 | Alexander of Jerusalem on his teachers Pantaenus and Clement | R78, R79 | palestinian-church-pre-constantinian | yes |
+| Metras and Quinta, the first martyrs of the mob before Decius's edict | R53 | dionysius-of-alexandria | yes |
 | Dionysius: his succession in the teaching, his reading of the heretics, his case against Nepos, the care of the sick | R28, R32, R56, R80 | dionysius-of-alexandria | yes |
 | Clement: healing the soul, milk and meat, women who philosophize, love shown by feeling, the closing hymn, the teachers he kept | R19, R20, R86, R87, R89, R90, R91 | clement-of-alexandria | yes |
 | Pantaenus and his followers | R11, R45, R95 | clement-of-alexandria | yes |
@@ -57,6 +58,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S10 Dionysius, letters on the persecution and the plague | Alexandria, about 250 to the early 260s | Their own | The mob before Decius's edict, those who gave way, the plague, the feast kept in persecution | `npnf201_eusebius-church-history-life-of-constantine.xml` 37808-37854, 37947-37968, 38138-38146, 41058-41060, 41084-41091 |
 | S15 Origen, letter on his Greek studies | Alexandria, while Heraclas was a presbyter | Their own | Why he studied the heretics and philosophers; Pantaenus and Heraclas | `npnf201_eusebius-church-history-life-of-constantine.xml` 35258-35280 |
 | S21 Pantaenus, as Clement reports him | Alexandria, late second century | Their own, through his pupil | How prophecy speaks of time | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 72917-72920 |
+| S24 Socrates, Church History IV.26 | Constantinople, fifth century | A later writer | Basil and Gregory of Nazianzus reading Origen's works | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 13866-13916 |
 | S28 History of the Patriarchs of the Coptic Church, vol. 1 | Egypt, put together centuries later | A later writer, of the tradition's own church | One of the other reasons given for Origen's leaving | `severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt` 10043-10045 |
 | S30 Epiphanius, Panarion 64 | Cyprus, late fourth century | A later writer, hostile to Origen | One of the other reasons given for Origen's leaving | `epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt` 31298-31305 |
 | S32 Photius, Library 118, on Pamphilus's Defence of Origen | Constantinople, ninth century | A later writer, reporting Origen's defender | Pamphilus's account of Origen's ordination and leaving | `photius_library-v1_freese1920.txt` 11478-11493 |
