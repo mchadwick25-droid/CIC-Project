@@ -36,7 +36,8 @@
     "outside-check": 117701,
     "haiku-apply": 90267,
     "m13-check": 152667,
-    "m13-research": 158641
+    "m13-research": 158641,
+    "m13-recheck": 142953
   },
   "reported": {
     "research": 256380,
@@ -66,6 +67,7 @@
     "outside-check": 117701,
     "haiku-apply": 90267,
     "m13-check": 152667,
-    "m13-research": 158641
+    "m13-research": 158641,
+    "m13-recheck": 142953
   }
 }
