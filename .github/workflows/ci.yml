@@ -402,6 +402,10 @@ jobs:
         run: |
           git show HEAD:cft-website/audio/tree/manifest.json > cft-website/audio/tree/manifest.json
           git show HEAD:cft-website/audio/docstories/manifest.json > cft-website/audio/docstories/manifest.json
+      - name: Tree pages match what the page generator writes
+        run: |
+          node Build/tools/generate_tree_pages.mjs > /dev/null
+          git diff --exit-code --stat -- cft-website/tree cft-website/sitemap.xml cft-website/robots.txt cic-website/sitemap.xml
       - run: node tools/build_tree_site.mjs
       - run: node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
 
