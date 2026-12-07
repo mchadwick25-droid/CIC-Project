@@ -8158,3 +8158,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** The card check passed taking the chapter-13 view out of Polycarp's `sourcing` note but gave no new words; the release left "His letter is accepted as his own.", itself a modern scholars' judgment. Recommended: drop the sentence.
 
 **Ruling.** Mark: "Yes, drop it".
+
+## 2026-12-07 — The five briefs released without their notes pages (Mark)
+
+**What came to Mark.** The five briefs, cards and tree pages passed the release checks. Their notes pages, the first the tree has had, failed the live-site commentary check: the "Told elsewhere" table prints census ids, not names (from the locked `Engine/checks/build_notes.py`); the handovers put research row numbers and engine notes in the page text; and some handover spellings are British. Recommended: release the five briefs now without notes pages (a tree page links its notes only when the file exists), and make the notes pages their own job, an engine change order for `build_notes.py` and a mend of the five handovers.
+
+**Ruling.** Mark: "A, release now". The notes pages are logged in `Open-Gaps.md` ("The first notes pages fail the live-site check", 2026-12-07).

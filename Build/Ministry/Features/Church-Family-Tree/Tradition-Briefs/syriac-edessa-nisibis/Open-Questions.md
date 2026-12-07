@@ -93,3 +93,5 @@ The choices: A, a fourth part (part 3 the sieges and bishops, nothing cut; part 
 `Fix-Recheck.md` left three findings, each with the checker's settling words (4.2.2, 4.1.2, 4.7.4). Mark chose, line by line, the sentence as it stands or the checker's words.
 
 **Mark's answer (2026-12-06):** "checker, checker, checker". Applied word for word; both scripts run clean. The text is locked.
+
+**Release (2026-12-07).** The notes page failed the live-site commentary check (census ids in "Told elsewhere", research row numbers or engine notes in the handover's prose, British spellings). **Mark's answer (2026-12-07):** "A, release now". The brief, card and tree page are released without the notes page; the notes pages are their own job (`Open-Gaps.md`, "The first notes pages fail the live-site check", 2026-12-07).

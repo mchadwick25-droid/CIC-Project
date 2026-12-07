@@ -34,3 +34,5 @@ The choices:
 - 4.1.1 (bar 17): as it stands, "In Polycarp's days at Smyrna, Ignatius, the overseer of Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome." The checker's words: "In Polycarp's days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome."
 
 **Mark's answer (2026-12-07):** "scattered - follow both recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.
+
+**Release (2026-12-07).** The notes page failed the live-site commentary check (census ids in "Told elsewhere", research row numbers or engine notes in the handover's prose, British spellings). **Mark's answer (2026-12-07):** "A, release now". The brief, card and tree page are released without the notes page; the notes pages are their own job (`Open-Gaps.md`, "The first notes pages fail the live-site check", 2026-12-07).
