@@ -8508,3 +8508,13 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **What was recorded.** Antioch, with Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, character cap 12,000, printed before the request and checked against the four traditions recorded today. 10,737 characters sent, 5,206 credits, 13 minutes 13 seconds. It passed on the first attempt and every minute passed the voice check. The words-match check passed on all 1,248 scripts before the run. Paragraph times were made and the tree page regenerated.
 
 **Not recorded.** The Edessa flood story. No documented story on the tree has audio yet, and the narration tool has no step for one; recording stories would be new work.
+
+## 2026-12-07 — Card backs need no recording; Scattered Households' passed summary goes out as text (Mark)
+
+**Mark's words.** Asked whether to record a new card-back clip for Scattered Households (about 200 credits): "no we don't need that recorded, that is just background information".
+
+**What changed.** The passed and checked card-back summary for Post-Apostolic Household-Church Christianity (Chloe) replaces the live one in `records/worlds/pahc.yaml`, the census and the map. It drops "No central body ruled them" and "these churches had not yet settled who should lead", which the card check found the record does not hold. Its old clip is removed from `cic-website/audio/cards/`, and the chooser shows that card without a player, as it already does for any card with no clip. The package is rebuilt and repinned.
+
+**The check.** `engine/m2/tests/test_card_back_audio.py` no longer requires every card back to have a clip. It still requires that any clip a card has was made from that card's current summary, with the one shared voice and settings.
+
+**Going forward.** A mended card-back summary is released as text. A clip is recorded only when Mark asks for one.
