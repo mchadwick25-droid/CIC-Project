@@ -12,21 +12,8 @@
     },
     "chars": 430
   },
-  "post-apostolic-house-church": {
-    "hash": "f00b3b0d2ca748d9",
-    "voiceId": "pqHfZKP75CvOlQylNhV4",
-    "model": "eleven_v4",
-    "outputFormat": "mp3_44100_64",
-    "settings": {
-      "stability": 0.55,
-      "similarity_boost": 0.8,
-      "style": 0.1,
-      "use_speaker_boost": true
-    },
-    "chars": 478
-  },
   "syriac-edessa-nisibis": {
-    "hash": "bfeebbac3e6e1824",
+    "hash": "b14fee12f7c86487",
     "voiceId": "pqHfZKP75CvOlQylNhV4",
     "model": "eleven_v4",
     "outputFormat": "mp3_44100_64",
@@ -36,7 +23,7 @@
       "style": 0.1,
       "use_speaker_boost": true
     },
-    "chars": 433
+    "chars": 236
   },
   "desert-monasticism": {
     "hash": "6bfc5f7f24e96188",
