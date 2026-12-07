@@ -8146,3 +8146,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** (1) Polycarp's tree years, now 110 to 155, active 155: 155 is a modern reckoning; the old sources give Eusebius's reign of Marcus Aurelius (161 to 180) or about 167 by Jerome's Chronicle, and no year for his start. Recommended: `end` and `activeYear` 167, from Jerome's Chronicle; `start` stays 110 as a placement. (2) Montanism's `end`, set by the card hand to 799: Theophanes puts the last forced baptism and burning under Leo III (717 to 741). Recommended: 741. (3) Scattered Households' `sourcing` note calls Ignatius's letters "one contested corpus" in "a genuine, unresolved scholarly dispute", a modern judgment. Recommended: drop it, so the sentence reads "…but its most vivid material leans on the seven letters of Ignatius of Antioch."
 
 **Ruling.** Mark: "Follow all recomondaions". All three as recommended.
+
+## 2026-12-07 — Scattered Households: two census sentences (Mark)
+
+**What came to Mark.** Applying the card check's passed entry-field changes left two problems the checker did not word: the new Clement voice says "Clement", but the validator needs "Clement of Rome", the name in the entry's people; and the legacy paragraph still opened "The apostolic texts themselves gained authority in much the same way" after the sentence it referred to was cut. Proposed: end the voice "…written through Clement of Rome."; drop the dangling sentence and read "Carried by travelers from city to city, letters bound scattered households together…".
+
+**Ruling.** Mark: "Yes, both".
