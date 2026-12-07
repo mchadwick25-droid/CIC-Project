@@ -1,10 +1,14 @@
 {
   "kind": "story",
-  "parts": null,
+  "parts": 1,
   "rounds": [
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -20,7 +24,9 @@
     "seat-brief-teacher": 81563,
     "seat-brief-reassessing": 82006,
     "seat-brief-seeker": 82252,
-    "seat-brief-skeptic": 82505
+    "seat-brief-skeptic": 82505,
+    "claims-check": 110459,
+    "source-check": 130680
   },
   "reported": {
     "research": 195094,
@@ -34,6 +40,8 @@
     "seat-brief-teacher": 81563,
     "seat-brief-reassessing": 82006,
     "seat-brief-seeker": 82252,
-    "seat-brief-skeptic": 82505
+    "seat-brief-skeptic": 82505,
+    "claims-check": 110459,
+    "source-check": 130680
   }
 }
