@@ -72,3 +72,7 @@ The ordered fix mended all six items. Moving the later use of Paul's case (Alexa
 The choices: A, a fourth part (part 2 Paul and his synod; part 3 what came of it: Alexander, Nicaea, the later quarrel; part 4 the persecutions); B, three parts with part 2 at about 830 words; C, move the later-use material back into part 1.
 
 **Mark's answer (2026-12-07):** "a". A fourth part: part 1 the whole picture; part 2 Paul and his synod; part 3 what came of it; part 4 the persecutions. Nothing cut.
+
+## The fix check: eight findings
+
+`Fix-Check.md` opens `sentences: 18`, `not_held: 2`, `findings: 8`, `bars: 4, 5, 7, 17, 18, 21, 22`. Of the six items: "their bishop Fabius", "Through that decade" and part 1 overloaded are settled; Domninus/Domnus, Cyril and Zenobia are settled but each brought a new fault (findings 1-3); the new part 3 brought five (findings 4-8; 4 and 5 share one mend, 6 and 7 share one mend). The record is whole. As on Syriac, Mark chooses line by line: the sentence as it stands, or the checker's words.
