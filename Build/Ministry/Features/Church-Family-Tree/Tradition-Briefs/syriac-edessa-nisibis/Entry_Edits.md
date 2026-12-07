@@ -73,3 +73,7 @@ The Persian persecution is dropped; each topic keeps one line a row holds.
 ## The doorway text and the judgment lines: the checks' fixes, applied
 
 `Entry_Check_Judgments.md` gave FIX on two of Mark's chosen lines (Harmonius, Bardaisan's son, for the songs; "In hymns printed under Ephrem's name" for the hidden and the seen), applied word for word. `Doorway_Check.md` gave FIX on three sentences of `doorway_description` that the mend had left: the doorway now reads "Its people spoke Syriac and lived in the border cities between the Roman and Persian empires. Two of their teachers, Ephrem and Aphrahat, taught the faith in hymns and in prose. The story opens with a church in Edessa, struck by a flood in about 201.", applied word for word.
+
+## Held back
+
+`summary` is released as it was live, since Mar Yausep's card-back recording was made from it; the mended summary waits on Mark (`Open-Gaps.md`, "Syriac Christianity of Edessa and Nisibis: the mended card-back summary waits on Mark", 2026-12-07).
