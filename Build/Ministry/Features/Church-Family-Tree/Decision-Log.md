@@ -8152,3 +8152,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Applying the card check's passed entry-field changes left two problems the checker did not word: the new Clement voice says "Clement", but the validator needs "Clement of Rome", the name in the entry's people; and the legacy paragraph still opened "The apostolic texts themselves gained authority in much the same way" after the sentence it referred to was cut. Proposed: end the voice "…written through Clement of Rome."; drop the dangling sentence and read "Carried by travelers from city to city, letters bound scattered households together…".
 
 **Ruling.** Mark: "Yes, both".
+
+## 2026-12-07 — Polycarp's sourcing note: a scholars' judgment dropped (Mark)
+
+**What came to Mark.** The card check passed taking the chapter-13 view out of Polycarp's `sourcing` note but gave no new words; the release left "His letter is accepted as his own.", itself a modern scholars' judgment. Recommended: drop the sentence.
+
+**Ruling.** Mark: "Yes, drop it".
