@@ -23,7 +23,7 @@
       "result": "PASS"
     }
   ],
-  "outcome": "",
+  "outcome": "released",
   "usage": {
     "research": 363257,
     "research-check": 226940,
@@ -51,7 +51,8 @@
     "fix-author": 229414,
     "fix-recheck": 175776,
     "fix-ai-skeptic": 83255,
-    "fix-outside-check": 147429
+    "fix-outside-check": 147429,
+    "haiku-apply": 95288
   },
   "reported": {
     "research": 363257,
@@ -80,6 +81,7 @@
     "fix-author": 229414,
     "fix-recheck": 175776,
     "fix-ai-skeptic": 83255,
-    "fix-outside-check": 147429
+    "fix-outside-check": 147429,
+    "haiku-apply": 95288
   }
 }
