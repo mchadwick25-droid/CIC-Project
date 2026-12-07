@@ -63,7 +63,7 @@
    "lines": [
     {
      "when": "about 180",
-     "text": "Julian becomes bishop of Alexandria in the first year of Commodus, after Agrippinus, and holds the office twelve years.",
+     "text": "Julian becomes bishop of Alexandria in the first year of Commodus, after Agrippinus had held the office twelve years.",
      "reference": "Eusebius, Church History V.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28469-28479",
      "note": "Eusebius, a century later, tells this period."
     },
@@ -128,7 +128,7 @@
      "note": "Alexander's own words, written years later."
     },
     {
-     "when": "late second century",
+     "when": "date unknown",
      "text": "Clement writes that the Word, who gave us life as Creator, taught us to live well when he appeared as our Teacher.",
      "reference": "Clement, Exhortation to the Heathen I, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 15298-15300"
     },
@@ -478,7 +478,7 @@
      "when": "date unknown",
      "text": "Epiphanius of Salamis says Origen agreed, though unwillingly, to burn incense on an altar fire, and the confessors who judged him then put him out of the church.",
      "reference": "Epiphanius, Panarion 64.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 31298-31305",
-     "note": "A hostile writer about 150 years on. Eusebius knows nothing of it.",
+     "note": "A hostile writer about 150 years on. Eusebius does not tell it.",
      "confidence": "Contested"
     },
     {
@@ -556,7 +556,7 @@
     {
      "when": "date unknown",
      "text": "The History of the Patriarchs tells that Dionysius had been a pagan philosopher. An aged widow sold him a book holding some of Paul's letters, a deacon of the church later gave him all of them, and Demetrius baptized him.",
-     "reference": "History of the Patriarchs of the Coptic Church, part 1, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11716-11720; cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11884-11891",
+     "reference": "History of the Patriarchs of the Coptic Church, part 1, cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11716-11723; cic/texts/severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt lines 11884-11891",
      "note": "A legend of the later church. Eusebius calls Dionysius Origen's pupil."
     },
     {
@@ -629,19 +629,19 @@
      "reference": "Eusebius, Church History VII.24.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41343-41354; cic/texts/dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt lines 11231-11239"
     },
     {
-     "when": "while Dionysius was bishop",
+     "when": "date unknown",
      "text": "Dionysius sits with the elders and teachers of the villages from morning till evening for three days, going through the book.",
      "reference": "Eusebius, Church History VII.24.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41356-41359; cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 10724-10727",
      "note": "The only account is Dionysius's own."
     },
     {
-     "when": "while Dionysius was bishop",
+     "when": "date unknown",
      "text": "Dionysius writes that they held back from defending their old views stubbornly, and were not ashamed to change their minds and agree if the reasoning satisfied them.",
      "reference": "Eusebius, Church History VII.24.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41364-41369; cic/texts/dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt lines 11417-11418",
      "note": "No held source says whether Dionysius was yet bishop."
     },
     {
-     "when": "while Dionysius was bishop",
+     "when": "date unknown",
      "text": "Coracion, who led that teaching, says in the hearing of all present that he is convinced and will no longer hold or teach it.",
      "reference": "Eusebius, Church History VII.24.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41374-41378; cic/texts/dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt lines 11426-11432",
      "note": "Only Dionysius tells it."
@@ -751,7 +751,7 @@
     },
     {
      "when": "early fourth century",
-     "text": "Eusebius writes that the apostolic chair at Alexandria has been preserved there until the present, down to the persecution in his own day.",
+     "text": "Eusebius, listing the bishops of his own time, writes of the persecution in his own day.",
      "reference": "Eusebius, Church History VII.32.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43152-43154"
     }
    ]
@@ -841,7 +841,7 @@
  "uncertain": [
   "Whether there was one school with a head. Only Eusebius, writing a century later in Palestine, calls the teaching at Alexandria a school and names a head in each generation. The teachers' own surviving words name teachers, hearers and catechumens, and none names a school. How formal it was is debated.",
   "Who the Sicilian bee was. Clement names no teacher. Eusebius takes him to be Pantaenus, and that is Eusebius's guess.",
-  "Why Origen left. Eusebius gives the deed of his boyhood. Pamphilus, as the ninth-century Photius sums him up, gives an ordination in Palestine without his bishop's leave, and calls the bishop Theotecnus where Eusebius writes Theoctistus. Epiphanius, writing about 150 years on, gives incense offered unwillingly. The History of the Patriarchs, put together centuries later, gives books of magic. The sources do not settle which, if any, is right.",
+  "Why Origen left. Eusebius gives the deed of his boyhood. Pamphilus, as the ninth-century Photius sums him up, gives an ordination in Palestine without his bishop's leave, and Photius names the bishop Theotecnus where Eusebius writes Theoctistus. Epiphanius, writing about 150 years on, gives incense offered unwillingly. The History of the Patriarchs, put together centuries later, gives books of magic. The sources do not settle which, if any, is right.",
   "Who headed the instruction late in the third century. Eusebius, who knew Pierius, calls him a presbyter and puts Achillas over the school in the time of Theonas. Photius, six centuries later, says only that Pierius was reputed to preside.",
   "Where Origen came from. Porphyry says he was raised a Greek and went over to the Christians. Eusebius says Christian parents taught him.",
   "What Nepos taught. His book is lost, so his teaching survives only as his opponents describe it, in Dionysius's letter as Eusebius keeps it.",
@@ -856,6 +856,7 @@
    "work": "Clement of Alexandria, The Instructor I.1, tr. W. Wilson (Ante-Nicene Fathers 2)",
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
    "lines": "18726-18729",
+   "secondReading": "minor",
    "uncertain": "Clement's Greek is not held, so the English stands alone. All-benignant is rendered kind; the three verbs follow the English in order."
   },
   {
@@ -864,6 +865,7 @@
    "work": "Dionysius of Alexandria, festal letter, in Eusebius, Church History VII.22.7, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "41084-41087",
+   "secondReading": "minor",
    "uncertain": "Dionysius's Greek is held only in a damaged scan, so the English print stands alone."
   },
   {
@@ -872,6 +874,7 @@
    "work": "Clement of Alexandria, The Instructor III.11, tr. W. Wilson (Ante-Nicene Fathers 2)",
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
    "lines": "26369-26372",
+   "secondReading": "minor",
    "uncertain": "Clement's Greek is not held, so the English stands alone. The brief gives the sentence's last two clauses, whose subject is faith. Rude is rendered plain, since its modern sense misleads."
   },
   {
@@ -880,6 +883,7 @@
    "work": "Dionysius of Alexandria, On the Promises, in Eusebius, Church History VII.24.8, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "41368-41369",
+   "secondReading": "same",
    "original": "μήτε, εἰ λόγος cíooi, μεταπείϑεσϑαι καὶ συνομολογεῖν αἰδούσμεροι",
    "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
    "originalLines": "10734-10735",
@@ -890,7 +894,7 @@
   {
    "title": "Aux origines de l'École d'Alexandrie",
    "author": "Gustave Bardy",
-   "year": "1932",
+   "year": "1937",
    "note": "The question whether Alexandria's teaching was one formal school or a line of private teachers."
   }
  ],
