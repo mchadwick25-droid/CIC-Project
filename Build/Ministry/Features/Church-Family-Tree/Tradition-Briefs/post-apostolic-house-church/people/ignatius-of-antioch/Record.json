@@ -22,7 +22,9 @@
     "author-write": 274470,
     "claims-check": 105686,
     "source-check": 180268,
-    "seats-six": 548512
+    "seats-six": 548512,
+    "ai-skeptic": 84684,
+    "recheck": 108123
   },
   "reported": {
     "research": 375751,
@@ -34,6 +36,8 @@
     "author-write": 274470,
     "claims-check": 105686,
     "source-check": 180268,
-    "seats-six": 548512
+    "seats-six": 548512,
+    "ai-skeptic": 84684,
+    "recheck": 108123
   }
 }
