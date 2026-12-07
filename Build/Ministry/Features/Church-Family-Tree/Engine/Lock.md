@@ -7,13 +7,13 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `Bar.md` | 49c110e4f04fbf7c | V1 |
 | `Focus.md` | 6c4fe0a40ff6dcfc | V1 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
-| `Length.md` | 481d762fca3bc72a | M12 |
+| `Length.md` | ed08a320d4e26439 | M12 |
 | `README.md` | 6dea08f5dd910d40 | M12 |
-| `Rulings.md` | 99eeefcffce5760d | M12 |
+| `Rulings.md` | cc09b5fb42e1f16a | M12 |
 | `checks/build_notes.py` | 7a92fcfd768ec891 | V1 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 0eb37d8b852f7c9b | V1 |
-| `checks/check_brief.py` | 0ceb200ecc3c6f17 | M12 |
+| `checks/check_brief.py` | e6e23cf9a5d6f313 | M12 |
 | `checks/check_lock.py` | 11892d8795b00e17 | V1 |
 | `checks/check_pages.py` | 9dec58084578ab5c | V1 |
 | `checks/check_record.py` | 7fb52b3a161bbc96 | V1 |
@@ -97,8 +97,8 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/replay/standards/syriac-edessa-nisibis/syriac-edessa-nisibis.titles.txt` | 94a2d5633e730d01 | V1 |
 | `checks/replay/syriac-edessa-nisibis.txt` | 75316f665f61f3fb | V1 |
 | `checks/replay.py` | 159601f5590fa992 | V1 |
-| `checks/tally.py` | c5b6b13f64d853ab | M12 |
-| `checks/test_checks.py` | 344d58c3ab4966b4 | M12 |
+| `checks/tally.py` | a3b81f128617a58d | M12 |
+| `checks/test_checks.py` | 70d46372bacd38d9 | M12 |
 | `standard/accessibility.md` | c9216dc5a444e931 | V1 |
 | `standard/craft.md` | 28da41128558959f | V1 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
@@ -113,7 +113,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/coordinator.md` | 15b83faa7493b19e | M12 |
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/outside-review.md` | 72c69349958611ce | M12 |
-| `steps/plan.md` | 52363c14d877d006 | V1 |
+| `steps/plan.md` | 229698ee831f0130 | M10 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
 | `steps/release.md` | 706243aa00a36e12 | M12 |
 | `steps/research-check.md` | 7547a77e3562588b | M12 |

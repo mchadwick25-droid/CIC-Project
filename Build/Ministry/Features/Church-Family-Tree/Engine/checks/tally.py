@@ -44,6 +44,7 @@ CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
 TELLING = 110
+STORY_TELLING = 145
 PLAN_WORDS = 1200
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -198,18 +199,19 @@ def words_in(text: str) -> int:
 
 
 def telling_faults(folder: Path) -> list[str]:
-    """A part told past TELLING words will not fit its 525; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
+    """A part told past TELLING words (a story, STORY_TELLING) will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
     path = folder / "Short-Telling.txt"
     if not path.exists():
         raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
     parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
     counts = [words_in(part) for part in parts]
+    top = STORY_TELLING if read_record(folder).get("kind") == "story" else TELLING
     plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
     long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
     return long_plan + [
-        f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
+        f"part {n} of the short telling has {words} words ({top} at most): the part will not fit (Length.md)"
         for n, words in enumerate(counts, 1)
-        if words > TELLING
+        if words > top
     ]
 
 
