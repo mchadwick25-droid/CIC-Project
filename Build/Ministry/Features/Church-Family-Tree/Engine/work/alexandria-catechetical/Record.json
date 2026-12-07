@@ -34,7 +34,8 @@
     "recheck-engine": 153457,
     "ai-skeptic": 83609,
     "research-fix": 102301,
-    "outside-check": 138090
+    "outside-check": 138090,
+    "haiku-apply": 114200
   },
   "reported": {
     "research": 247050,
@@ -62,6 +63,7 @@
     "recheck-engine": 153457,
     "ai-skeptic": 83609,
     "research-fix": 102301,
-    "outside-check": 138090
+    "outside-check": 138090,
+    "haiku-apply": 114200
   }
 }
