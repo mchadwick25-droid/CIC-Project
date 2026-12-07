@@ -9,6 +9,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -26,7 +30,8 @@
     "seat-brief-seeker": 82252,
     "seat-brief-skeptic": 82505,
     "claims-check": 110459,
-    "source-check": 130680
+    "source-check": 130680,
+    "recheck": 121331
   },
   "reported": {
     "research": 195094,
@@ -42,6 +47,7 @@
     "seat-brief-seeker": 82252,
     "seat-brief-skeptic": 82505,
     "claims-check": 110459,
-    "source-check": 130680
+    "source-check": 130680,
+    "recheck": 121331
   }
 }
