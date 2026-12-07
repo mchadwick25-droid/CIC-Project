@@ -8126,3 +8126,11 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** The outside check of Polycarp's M13 round (`Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/M13-Outside-Check.md`) left five findings: the testimony of the cross (bar 2), "he bore our sins" told in the narrator's voice (bars 6, 24), the reason for his death that Mark had chosen and the mend cut (bar 15), the Marcion sentence (bar 20), and row R156's rendering (bar 8).
 
 **Ruling.** Mark: "polycarp - follow all recommendations". The checker's words for all five. With them Polycarp's M13 round is done.
+
+## 2026-12-07 — The Brief Kit's blind comparison comes out too (Mark)
+
+**What came to Mark.** After M16 dropped the comparison that proved the engine, one comparison was left: the Brief Kit's own blind comparison, which set each brief beside its tier's sample as a trend measure, never a gate. Choices: A, keep it until the old kit is archived; B, remove it now.
+
+**Ruling.** Mark: "B".
+
+**What changed.** `Brief-Kit/checks/blind-comparison.md` moved to `Archive/Church-Family-Tree-Brief-Kit-blind-comparison-2026-12-07/`. Its lines came out of `Brief-Kit/Kit.md` (the checks list, Part 3 step 6, the bar's list of checks, and the tier line), `Brief-Kit/kinds/river.md` (its steps), `Brief-Kit/roles/project-manager.md` (the watch and the drafts page) and `Stage-Two-Kit/Kit.md` (section 5). The grade stays as the one trend measure. The tier samples in `Brief-Kit/reference/` stay: a brief is still judged against the sample of its tier. Not changed: the unused `Brief-Engine/` (its side-by-side step goes with it when it is archived) and the audit trail.

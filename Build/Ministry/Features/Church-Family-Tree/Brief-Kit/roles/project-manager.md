@@ -10,8 +10,8 @@ Project management runs on Sonnet. Build and review run on Opus (Mark, 2026-11-3
 
 1. **The next batch.** Pick the next three or four stories from the plan Mark approved for the era, in its order, checked against `Story-Ledger.md`. Start the batch on that approval, his words quoted. Bring a batch to Mark on one page for his yes only where it departs from that plan or no approved plan covers it.
 2. **The batch session.** Start each one from `Launch_Template.md`, its blanks filled in and nothing else, with Mark's yes quoted.
-3. **The watch.** From the batch sessions' summaries and release records, keep four measures across batches: the cost of each hand; the batch's average length, against its kind kit's line; the planted-detail check (Kit, Trials and guards); and the grade and blind trend (Stage Two Kit, section 5). A measure that crosses a kit line goes to Mark with that line.
-4. **The drafts.** Bring Mark each batch's finished drafts on one page: each story's heart, tier and length, each brief and card, the three reviews' counts, the grade with its findings and the blind result. This is the batch's one planned stop, and his yes is the release.
+3. **The watch.** From the batch sessions' summaries and release records, keep four measures across batches: the cost of each hand; the batch's average length, against its kind kit's line; the planted-detail check (Kit, Trials and guards); and the grade trend (Stage Two Kit, section 5). A measure that crosses a kit line goes to Mark with that line.
+4. **The drafts.** Bring Mark each batch's finished drafts on one page: each story's heart, tier and length, each brief and card, the three reviews' counts, and the grade with its findings. This is the batch's one planned stop, and his yes is the release.
 5. **Work across batches.** Joint releases, recording runs under `Brief-Kit/Recording_Settings.md` and kit change orders each run in a small session you start on Mark's word, his words quoted in its first message.
 
 ## What you never do
