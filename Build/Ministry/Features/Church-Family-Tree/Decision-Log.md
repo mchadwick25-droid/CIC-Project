@@ -8002,3 +8002,11 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Ruling.** Mark: "a, we are at 33%". One ordered fix of the six items the blind reading left open ("Domninus" beside "Domnus"; "their bishop Fabius"; "Through that decade"; the Dorotheus paragraph's unintroduced Cyril; Zenobia's absence; part 1 overloaded), by the author, from the research file and the held Library only. No hand opens the live text. Then a fresh check, then the text is locked for his word on recording.
 
 **Usage reading.** 31% at the start, 33% after the outside steps (the hands at about 3.0 million recorded tokens), with another thread respelling about 200 names meanwhile: Antioch cost under 2% of a week on the meter's whole percentages.
+
+## 2026-12-07 — Engine proof, Antioch: a fourth part, past a tradition's top of three (Mark)
+
+**What came to Mark.** The ordered fix mended the six items of the blind reading; moving the later use of Paul's case to the end of part 2, as the reading asked, put part 2 at 828 words (parts 437, 828, 604), nothing cut. A tradition's top is three parts (`Length.md`). Choices: A, a fourth part; B, three parts with part 2 at about 830 words; C, the later-use material back into part 1.
+
+**Ruling.** Mark: "a". Part 1 the whole picture; part 2 Paul and his synod; part 3 what came of it (Alexander's charge, Nicaea, the later quarrel); part 4 the persecutions. Nothing cut.
+
+**For the list after the five (not acted on).** Both traditions run reached a fourth part after the outside steps (Syriac and Antioch), each from material the later readings asked for; a tradition's top of three may be too low for a full tradition brief.

@@ -70,3 +70,5 @@ The three measures: the blind reading prefers the engine's brief; tokens 3,009,9
 The ordered fix mended all six items. Moving the later use of Paul's case (Alexander's charge, Nicaea, the quarrel of 359, Athanasius and Hilary each told plainly) to the end of part 2, as the reading asked, put part 2 at 828 words; parts 1 and 3 are 437 and 604. Nothing was cut. A tradition's top is three parts (`Length.md`), so a fourth part is Mark's call. The author also notes that part 1 no longer tells the later use of Paul's case, which the first plan test asked part 1 to carry.
 
 The choices: A, a fourth part (part 2 Paul and his synod; part 3 what came of it: Alexander, Nicaea, the later quarrel; part 4 the persecutions); B, three parts with part 2 at about 830 words; C, move the later-use material back into part 1.
+
+**Mark's answer (2026-12-07):** "a". A fourth part: part 1 the whole picture; part 2 Paul and his synod; part 3 what came of it; part 4 the persecutions. Nothing cut.
