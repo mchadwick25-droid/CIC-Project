@@ -140,7 +140,7 @@
     },
     {
      "when": "date unknown",
-     "text": "The church reads the Old and New Testaments and the Diatessaron, the four gospels woven into one. It keeps the church's feasts and its night prayers, buries its dead in hope of the resurrection, and spends part of what it is given on the poor, the sick and the well.",
+     "text": "The church reads the Old and New Testaments and the Diatessaron, the four gospels woven into one. It keeps the church's feasts and its night prayers. It buries its dead in hope of the resurrection, and spends part of what it is given on the poor, the sick and the well.",
      "reference": "Teaching of Addai, cic/texts/addai_doctrine-of-addai.txt line 65"
     },
     {
@@ -479,7 +479,7 @@
      "when": "About 337",
      "text": "In Demonstration 6 he writes for the solitaries, the sons of the covenant, the virgins and the holy ones.",
      "reference": "Aphrahat, Demonstrations, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25962-25964",
-     "note": "Gwynn's English prints \"monks\" where Parisot's Latin has \"sons of the covenant.\""
+     "note": "Gwynn's English prints monks where Parisot's Latin has sons of the covenant. The Syriac is not readable in the held scan."
     },
     {
      "when": "About 337",
@@ -615,7 +615,7 @@
     },
     {
      "when": "date unknown",
-     "text": "After a siege, he tells the people God saved them without a wall and showed them that he is their wall, and saved them without a king and showed them that he is their king.",
+     "text": "After a siege, he tells the people God saved them without a wall and without a king, and so showed them that he is their wall and their king.",
      "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 13854-13856"
     },
     {
@@ -641,7 +641,7 @@
     },
     {
      "when": "date unknown",
-     "text": "In Ephrem's hymns Nisibis speaks of the Persian invasion: its modest daughters wander the fields, shamed; its sons are killed in the plain; the walls of its daughter towns are thrown down, their children scattered and their holy places trampled; and a temple is set up whose drink-offering chokes the city.",
+     "text": "In Ephrem's hymns Nisibis speaks of the Persian invasion. Its modest daughters wander the fields, shamed, and its sons are killed in the plain. The walls of its daughter towns are thrown down, their children scattered and their holy places trampled. A temple is set up whose drink-offering chokes the city.",
      "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14361-14363; Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14471-14473; Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14517-14523; Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14629-14632"
     },
     {
@@ -800,7 +800,7 @@
     },
     {
      "when": "date unknown",
-     "text": "In a hymn on Christ's birth, Mary tells her son that when he lived in her he lived outside her too, and that when she brought him forth, his hidden power did not leave her. Another asks that the voice of chaste women be sweet to the Lord, and that the Church see him, in secret and openly, as well as his Mother.",
+     "text": "In a hymn on Christ's birth, Mary tells her son that when he lived in her he lived outside her too. When she brought him forth, she says, his hidden power did not leave her. Another asks that the voice of chaste women be sweet to the Lord, and that the Church see him, in secret and openly, as well as his Mother.",
      "reference": "Ephrem, Hymns on the Nativity, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 18849-18851; Ephrem, Hymns on the Nativity, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 18859-18860; Ephrem, Hymns on the Nativity, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 17985-17988"
     },
     {
@@ -925,7 +925,7 @@
     },
     {
      "when": "In Valens's reign",
-     "text": "Rufinus writes that the emperor saw for himself the faithful people of Edessa, driven out of the churches, holding their meeting on the plain, and that he was so angry he struck his own prefect with his fist.",
+     "text": "Rufinus writes that the emperor saw the people of Edessa, driven out of the churches, meeting on the plain. He was so angry, Rufinus says, that he struck his own prefect with his fist.",
      "reference": "Rufinus, Church History, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 29602-29605",
      "note": "Rufinus wrote about 402. Sozomen, Socrates and Theodoret tell the same visit.",
      "confidence": "Widely Accepted"
@@ -1126,7 +1126,7 @@
   "The flood and the church. The Chronicle of Edessa dates the flood to November of the year 513 of the Greeks, which is about 201. Cowper's English says the waters destroyed the temple of the church. Guidi's Latin says they burst into its nave, the part where the people stood.",
   "The one-book gospel. Only Edessa's founding book has the church reading the Diatessaron, and no old line places it at Nisibis or across the whole period. Its date is unknown.",
   "Habib's writer and year. The Acts name Theophilus as the writer and say he copied them out. The year 620 of the Greeks is the Acts' own. A later Byzantine telling agrees only that Habib died under Licinius.",
-  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water, that Jacob prayed inside the church while the wall was built up again, and that at Ephrem's request he climbed a tower and called down mosquitoes and gnats. The wonders are his. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's own hymns set a different bishop in each of the three sieges, and ascribe the rescue to God. Jerome, Philostorgius and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's.",
+  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water. He says Jacob prayed inside the church while the wall was built up again. He says too that, at Ephrem's request, Jacob climbed a tower and called down mosquitoes and gnats. The wonders are his. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's own hymns set a different bishop in each of the three sieges, and ascribe the rescue to God. Jerome, Philostorgius and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's.",
   "When the sieges came. Jerome sets the first in the first year of Constantine's sons and the second in their ninth, and names the third only in passing. His copies differ on the years. Ephrem's hymn calls the last the city's third peril and gives no year.",
   "Babu or Babes. The printed English spells the name of Nisibis's second bishop Babes. Its translator gives Babu.",
   "Barses and Eulogius. Sozomen calls them bishops of no city. The Chronicle of Edessa, Theodoret and Basil make Barses bishop of Edessa and Eulogius bishop after him.",
