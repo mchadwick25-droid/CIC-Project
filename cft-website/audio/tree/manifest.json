@@ -4721,9 +4721,9 @@
  },
  "alexandria-catechetical": {
   "file": "alexandria-catechetical.mp3",
-  "bytes": 2153578,
-  "chars": 3565,
-  "text_sha256": "514c42dd66037eed1dffb59dc90ce80514d9c07dd5a17c8806afbb00edfda224",
+  "bytes": 6318541,
+  "chars": 10440,
+  "text_sha256": "16f0b52e16d0a5407e8a279518dafa05bbf24513672ad0aec1dc23e1609ef286",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4734,17 +4734,17 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "W2PC9CubhV5Scmk1l89t",
+  "requestId": "CIfArQwtxslg5e7MBSGp",
   "attempts": 1,
-  "credits": 1728,
-  "gainDb": -0.1,
+  "credits": 5104,
+  "gainDb": -0.2,
   "targetLufs": -23.5
  },
  "syriac-edessa-nisibis": {
   "file": "syriac-edessa-nisibis.mp3",
-  "bytes": 2216272,
-  "chars": 3610,
-  "text_sha256": "859e3ed96e6465d94fb2ed3d192628b5a55d4ba70584416f701ac33c917ed22d",
+  "bytes": 6343410,
+  "chars": 10358,
+  "text_sha256": "17cb3417a2ceaec433ac86d3a03dc08afa6a4a4a8a7ebcce5ab4af0caca72b4c",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4755,10 +4755,10 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "0WgwWRW3yYqwWlawpJOX",
+  "requestId": "rmhjvLCM0JwvgO8AC2zV",
   "attempts": 1,
-  "credits": 1750,
-  "gainDb": 0,
+  "credits": 5092,
+  "gainDb": -0.1,
   "targetLufs": -23.5
  },
  "priscillian": {
