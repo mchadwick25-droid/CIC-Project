@@ -8434,3 +8434,11 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** The Edessa flood of 201, the first story brief, has a home for its text (its tradition's `documentedStories`) but the engine gives no card for a story. Four decisions: (1) a card for a story and where its research pieces go; (2) whether the tree page shows a story's modern works; (3) what a story's tier means; (4) the Syriac tile's "from the flood of 201" against the entry's start of 200.
 
 **Ruling.** Mark, to the parent coordinator: "take all the recommendations on the flood page". (1) The story item is the story's card, and pieces it can't hold become checked edits to the home tradition's card; (2) the tree page shows a story's modern works under its sources; (3) the engine's story page defines tier by the Construction Framework's story tiers, and the card check sets it; (4) the tile says the flood shows a church in Edessa by about 201, and 200 stays as the tree's placing year. Items (1) and (3) are engine change orders; they go into the locked engine once Mark confirms them in the build session.
+
+## 2026-12-07 — The Syriac doorway text is mended now (Mark)
+
+**What came to Mark.** The check of the Syriac Representative block found the same faults in the world's `doorway_description` (`records/worlds/syr.yaml`), the introduction the app shows: the covenant "stayed inside the ordinary congregation instead of leaving for a monastery"; "this Christian tradition's own way of life gave way to something more official", a judgment no research row holds; and 201 and 410 given as exact.
+
+**Ruling.** Mark, to the parent coordinator: "A, mend it now". Mended under the same ruling and check as the entry block: the covenant sentence is dropped, and the closing reads "a building struck by a flood in about 201. It closes in about 410, when the bishops of the church in Persia met in council, the bishop of Nisibis among them."
+
+**A correction to two recommended lines.** The check of the four judgment lines found two of the recommended wordings wrong on the sources: Sozomen gives the songs Ephrem answered to Bardaisan's son Harmonius, and the hymn lines on the hidden and the seen come from hymns printed under Ephrem's name, not his own. Both are corrected word for word as the check gave them, keeping the meaning Mark chose.

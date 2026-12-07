@@ -9,13 +9,10 @@ doorway_description: >-
   sister language of the Aramaic Jesus spoke. They lived in the border
   cities between the Roman and Persian empires. Their great teachers,
   Ephrem and Aphrahat, taught the faith through hymns and plain teaching
-  pieces, not learned treatises. At the community's heart stood the
-  covenant: men and women vowed to celibacy and service, who stayed inside
-  the ordinary congregation instead of leaving for a monastery. The story
-  opens with the first trace of a church in Edessa, a building lost to
-  flood in the year 201. It closes in 410, when the church inside Persia
-  took on a formal structure and this Christian tradition's own way of life gave way to
-  something more official.
+  pieces, not learned treatises. The story opens with the first trace of
+  a church in Edessa, a building struck by a flood in about 201. It closes
+  in about 410, when the bishops of the church in Persia met in council,
+  the bishop of Nisibis among them.
 card_name: "Syriac Christianity"
 app: {order: 5, accent_color: "#5493A0", portrait: "/images/portraits/thumb/syriac.webp"}
 representative: {name: "Mar Yausep"}
@@ -39,9 +36,9 @@ card:
   record_holds: Rich in hymns and teaching. Thin on ordinary believers.
   topics:
   - word: Hymns and music
-    note: Sozomen says Ephrem wrote hymns of the church's teaching to answer Bardaisan's songs.
+    note: Sozomen says Ephrem wrote hymns of the church's teaching to answer the songs of Bardaisan's son Harmonius.
   - word: The Bible and how to read it
-    note: In Ephrem's hymns the hidden and the seen go together, as Christ and the holy oil do.
+    note: In hymns printed under Ephrem's name, the hidden and the seen go together, as Christ and the holy oil do.
   - word: Jesus
     note: Jesus, the Only-Begotten, became truly human and heals sin and death like a physician.
   - word: Salvation and grace
