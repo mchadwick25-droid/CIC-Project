@@ -37,3 +37,9 @@ The one mend (`Evidence.md`, Changed in the mend) settled the full check's findi
 - 2.6.1 (bars 4, 22): as it stands, "Decades later, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus." The checker's words: "Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus."
 
 **Mark's answer (2026-12-07):** "polycarp and alexandria - follow all recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.
+
+## 5. M13, after the close-out
+
+Mark's change order M13 (PR #1941, merged after this brief's outside check): every person brief makes clear what they taught, their major and unique teaching, what they defended and what they challenged, with a second part for the teaching where one part cannot hold both (`Engine/kinds/person.md`). This brief closed before M13, as Scattered Households closed before M7 and M8. The choices: A, a check for M13 only (bar 28), one mend, recheck and outside check, as Scattered's M7 and M8 ran (recommended); B, leave Polycarp closed as it stands.
+
+**Mark's answer:** waiting.
