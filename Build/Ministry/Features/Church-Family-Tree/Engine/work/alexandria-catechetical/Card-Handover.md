@@ -25,13 +25,14 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Origen's own life: his father's teaching, his grammar school, the books he sold, his letter to his father, Leonides, the governor Aquila, his first pupils | R12, R13, R15, R23, R24, R37, R38, R39, R40, R41, R70, R71, R72 | origen | yes |
 | Ambrose and the philosophers who studied under Origen | R73 | origen | yes |
 | Demetrius's quarrel with Origen, and Origen's critics down to 553 | R44, R106, R107, R108 | origen | yes |
+| Origen on those who read the promises by the letter alone | R142 | origen | yes |
 | Porphyry and Eusebius on Origen's upbringing | R76, R77 | origen | yes |
 | Origen's works read, gathered, translated and sent on | R62, R63, R64, R65, R101 | origen | yes |
 | Gregory taught by Origen at Caesarea; Firmilian | R58, R59, R60 | anatolian-church-third-century | yes |
 | Alexander of Jerusalem on his teachers Pantaenus and Clement | R78, R79 | palestinian-church-pre-constantinian | yes |
 | Metras and Quinta, the first martyrs of the mob before Decius's edict | R53 | dionysius-of-alexandria | yes |
 | Dionysius: his succession in the teaching, his reading of the heretics, his case against Nepos, the care of the sick | R28, R32, R56, R80 | dionysius-of-alexandria | yes |
-| Clement: healing the soul, milk and meat, women who philosophize, love shown by feeling, the closing hymn, the teachers he kept | R19, R20, R86, R87, R89, R90, R91 | clement-of-alexandria | yes |
+| Clement: the healing of the passions, milk and meat, women who philosophize, love shown by feeling, the closing hymn, the teachers he kept | R20, R86, R87, R89, R90, R91 | clement-of-alexandria | yes |
 | Pantaenus and his followers | R11, R45, R95 | clement-of-alexandria | yes |
 | Athanasius's use of Theognostus, Dionysius and Origen; Theognostus on the Son | R61, R93 | athanasius-of-alexandria | yes |
 | Didymus the Blind | R96, R97, R98, R99 | didymus-the-blind | yes |

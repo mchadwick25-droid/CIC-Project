@@ -110,11 +110,48 @@ The first three columns are printed on the visitor's notes page as written. Unde
 
 | Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
 |---|---|---|---|---|---|---|
+| 1 | 1 | 1 | …in Alexandria around 200, under the emperor Severus. | …in Alexandria under the emperor Severus. | F1, claims 1: bar 9, 4 | R16 |
+| 1 | 2 | 4 | (none) | The Instructor comes first, he said, because a sick soul learns nothing until it is healed. | F24: bar 27 | R19, R18 |
+| 1 | 3 | 1 | …survive; in them, ordinary believers appear mostly as people taught, martyred or nursed. | …survive; ordinary believers appear mostly as people taught or martyred. | claims 10: bar 17 | none (Their own weight) |
+| 1 | 4 | 1 | About 202, in the tenth year of Severus's reign, persecution struck the city. | About 202, persecution struck the city. | F4, claims 2: bar 4 | R2, R1 |
+| 1 | 4 | 2 | …as Eusebius gives it, "there was no one left … driven them all away." | The same words without quotation marks. | F9: bar 8 | R3 |
+| 1 | 4 | 3 | …and some of his pupils were put to death. | …and several of his pupils were put to death: Plutarch, Serenus, Heraclides, Hero and a second Serenus. | F11, claims 3: bar 18, 9 | R3, R4, R6, R7 |
+| 1 | 4 | 4 | One was a woman, Herais, … | Among the women was Herais, … | F11 (follows the list) | R8 |
+| 1 | 5 | 1 | …about 231, in the tenth year of a later emperor, Alexander Severus. | Origen left for Caesarea in Palestine about 231. | F5, claims 4: bar 4 | R26, R27 |
+| 1 | 5 | 3 | In one, from his defender Pamphilus, bishops in Palestine ordained him … barred him from teaching in Alexandria. | Eusebius says Demetrius, bishop of Alexandria, turned on him over a deed of his boyhood. | F12, F14, claims 5: bar 6, 18 | R43, R2 |
+| 1 | 5 | 4 | (part of the sentence above) | In the defence by Origen's friend Pamphilus, as Photius sums it up, Theotecnus, bishop of Caesarea, is said to have ordained him against the Church's rule while he travelled without Demetrius's leave, and a synod of bishops then barred him from teaching in Alexandria. | F13, F14, F15, claims 5: bar 9, 18, 15 | R110 |
+| 1 | 5 | 5 | (none) | Epiphanius of Salamis says he was made to burn incense on an altar. | F12: bar 6 | R111 |
+| 1 | 5 | 6 | (none) | The History of the Patriarchs, a Coptic church history put together centuries later, says Demetrius cut him off for books of magic. | F12: bar 6 | R112, R103 |
+| 1 | 6 | 1 | (none) | Origen's books outlived the quarrel. | F26: bars 10, 27 | R100 |
+| 1 | 6 | 2 | (none) | In the fourth century, the church historian Socrates of Constantinople tells, Basil of Caesarea and Gregory of Nazianzus drew from them the right reading of Scripture. | F26: bars 10, 27 | R100 |
+| 1 | 7 | 1 | …Dionysius followed him about 247, in the third year of the emperor Philip. | …Dionysius followed him about 247. | F6, claims 6: bar 4 | R26, R29 |
+| 1 | 9 | 1 | …the Roman governor about 257… | …the Roman governor Aemilianus about 257… | F16, claims 7: bar 18 | R114 |
+| 1 | 9 | 3 | There, by his own account, a church gathered and many pagans left their idols. | There, by his own account, he and his people were first persecuted and stoned; then a church gathered and not a few pagans left their idols. | F17, claims 8: bar 2 | R115 |
+| 1 | 10 | 1 | Then plague broke out in Alexandria. | After the persecutions, plague broke out in Alexandria. | claims 9: bar 4 | R55 |
+| 1 | 10 | 4 | (none) | Many who cared for the sick died themselves. | F23: bar 28 | R55 |
+| 1 | 11 | 2 | At the fourth Easter of this Great Persecution, about 306, the bishop Peter set terms for the return of those who had broken under torture. | About 306, the bishop Peter of Alexandria set terms for the return of those who had broken under torture: forty more days, from the time they came back in humility. | F7, F18: bar 4, 15 | R117, R116 |
+| 1 | 11 | 3 | In the persecution's ninth year, about 311, Peter was beheaded… | About 311, Peter was beheaded… | F8: bar 4 | R118, R116 |
+| 2 | 1 | 2 | Food and pleasure only serve a life that Christ, the Word, is training for immortality. | For Clement, food and pleasure only serve a life that Christ is training for immortality. | claims 11: bar 12, 24 | R48, R18, R123 |
+| 2 | 1 | 3 | Clement was teaching in Alexandria about 200, while Severus was emperor. | Clement was teaching in Alexandria while Severus was emperor. | F2, claims 12: bar 9, 4 | R16 |
+| 2 | 2 | 1 | A seller should name one price… | Clement said a seller should name one price… | claims 13: bar 24 | R119 |
+| 2 | 3 | 1 | …one church and one modesty. | …one church and one modesty, though he held men better at everything, unless they had become effeminate. | claims 14: bar 2, 9 | R121, R89 |
+| 2 | 6 | 1 | …refused marriage out of contempt for the created world… | …refused marriage out of hatred of the Creator… | claims 15: bar 2 | R126 |
+| 2 | 8 | 1 | …a bishop in Libya asked Dionysius… | …Basilides, a bishop in the Pentapolis, asked Dionysius… | F19, claims 16: bar 18 | R133, R132 |
+| 3 | 1 | 3 | Writing in Alexandria in the reign of Severus, around 200, he answered… | Writing in Alexandria in the reign of Severus, he answered… | F3, claims 17: bar 9, 4 | R49, R16 |
+| 3 | 3 | 1 | …from morning to evening, women as well as men, and scarcely let him breathe. | …from morning to evening and scarcely let him breathe. | F20, claims 18: bar 7, 9 | R22 |
+| 3 | 3 | 2 | (none) | Even in his youth, he says, Origen studied divine things with women as well as men. | F20, claims 18: bar 7 | R75 |
+| 3 | 4 | 4 | Clement added that the deeper gifts… | Clement had taught that the deeper gifts… | claims 19: bar 1 | R140 |
+| 3 | 5 | 4 | He wrote, "A person is body, soul and spirit, and so is Scripture, which God gave to save people." | He wrote that a person is body, soul and spirit, and so is Scripture, which God gave to save people. | F10: bar 8 | R25 |
+| 3 | 6 | 0 | Some read the promises by the letter alone. (sentence cut) | (none) | claims 20: bar 17 | R142 leaves with it |
+| 3 | 6 | 1 | …a thousand years of bodily pleasure would come on this earth. | …Christ would reign on this earth for a thousand years of bodily pleasure. | F22: bar 21 | R30 |
+| 3 | 6 | 2 | In the villages of the Arsinoe district, whole churches split away over it. | In the villages of the Arsinoe district, Dionysius wrote, whole churches split away over it. | F21, claims 21: bar 6, 9 | R33 |
+| 3 | 7 | 1 | (none) | Some of those teachers, he wrote, set aside the Law, the Prophets and the Gospels, and led simple believers to hope only for small and mortal things in God's kingdom. | F25: bar 28 | R32 |
 
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |
 |---|---|
+| F27, bar 29: Metras and Quinta left out with no home | Not disputed; the home is now listed in Card-Handover.md, Told elsewhere (dionysius-of-alexandria), and the brief is unchanged. |
 
 ## The outside review
 
