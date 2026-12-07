@@ -2,6 +2,8 @@
 
 **Purpose.** Let a listener hear one river of Christian tradition as a whole: where it began, the communities it carried, how it changed across the centuries, and who shaped it and when. A river is not a tradition and not an era. It runs through many eras and holds many traditions. This kit is adapted from the tradition and era kits (Mark, 2026-11-29: "use the standard kit and adapt it").
 
+**Scope.** One river across its centuries: where it began, what it carried, how it changed, and what it carries today.
+
 **The test, for a river.** What this river is and where it began; the churches it carried and how it changed over time; which traditions and people mattered most and when; and what it carries today.
 
 ## The heart
@@ -24,7 +26,7 @@ A river brief is built from the sources the river card was built from, not from 
 
 ## Length
 
-A river covers many centuries and a great deal of record, so it runs longer than a tradition or an era (Mark, 2026-11-29: "these may be a little longer given the amount of data and time they would cover"). Length is a pressure, not a cap. Aim at about four and a half minutes (about 675 words) and take what the river's centuries and record need; about six (900) is where they have called for it. Never cut to reach a number. Mark rules on each river's length with its heart on the finished-drafts page.
+A river covers many centuries and a great deal of record, so it runs longer than a tradition or an era (Mark, 2026-11-29: "these may be a little longer given the amount of data and time they would cover"). Length follows what its centuries and record hold. No number is set: each beat shows it earns its place, and nothing is cut to fit. Every draft gets the writer's tightening pass (`roles/writer.md`).
 
 ## Traps
 

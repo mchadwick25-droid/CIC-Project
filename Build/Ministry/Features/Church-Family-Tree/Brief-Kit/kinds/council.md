@@ -2,6 +2,8 @@
 
 **Purpose.** Let a listener meet one council: why it met, what it fought over and decided, and what its decisions did to the churches.
 
+**Scope.** One council's stakes and decision: what called it, what was at issue for each side, what it decided, and what came of it.
+
 **The test, for a council.** What this council was, what happened at it, what its main issue was about, and why the connection matters.
 
 ## The heart
@@ -15,7 +17,7 @@ It should include what called it, the major issue and the story of it, what else
 
 ## Length
 
-At least about two minutes, unless the record is too thin to carry it. Length is a pressure, not a cap. Aim at about three minutes (about 390 words) and take what the council's business needs; about four and a half (585) is where the content has called for it. Never cut to reach a number. Where a council needs more, the outline says why, and Mark rules on that length with the hearts.
+Length follows what the record of its stakes and decisions holds. About four and a half minutes (585 words) is a flag, not a cap: past it, each beat shows it earns its place, and nothing is cut to fit. Every draft gets the writer's tightening pass (`roles/writer.md`).
 
 ## References
 

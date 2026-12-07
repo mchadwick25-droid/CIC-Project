@@ -164,7 +164,7 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
         lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder) + came_of_them_faults(folder)
-        return ("PLAN" if lines else "PASS"), lines
+        return ("PLAN" if lines else "PASS"), lines + telling_notes(folder)
     if stage == "brief":
         lines, _ = report_faults(folder, SOURCE_REPORTS)
         reports = needed(folder, "brief", SEATS)
@@ -198,19 +198,41 @@ def words_in(text: str) -> int:
     return sum(1 for token in text.split() if re.search(r"[A-Za-z0-9]", token))
 
 
-def telling_faults(folder: Path) -> list[str]:
-    """A part told past TELLING words (a story, STORY_TELLING) will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
+def told_short(folder: Path) -> list[int]:
+    """The words in each part of the short telling."""
     path = folder / "Short-Telling.txt"
     if not path.exists():
         raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
     parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
-    counts = [words_in(part) for part in parts]
-    top = STORY_TELLING if read_record(folder).get("kind") == "story" else TELLING
+    return [words_in(part) for part in parts]
+
+
+def telling_faults(folder: Path) -> list[str]:
+    """A tradition's part told past TELLING words will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md).
+
+    For a person, story, council, era or river the count is a flag: telling_notes lists it, and it never fails the plan (Length.md).
+    """
+    counts = told_short(folder)
     plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
     long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
+    if read_record(folder).get("kind") in check_brief.SCOPED:
+        return long_plan
     return long_plan + [
-        f"part {n} of the short telling has {words} words ({top} at most): the part will not fit (Length.md)"
+        f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
         for n, words in enumerate(counts, 1)
+        if words > TELLING
+    ]
+
+
+def telling_notes(folder: Path) -> list[str]:
+    """For a person, story, council, era or river, each part told past TELLING words (a story, STORY_TELLING), as a note (Length.md)."""
+    kind = read_record(folder).get("kind")
+    if kind not in check_brief.SCOPED:
+        return []
+    top = STORY_TELLING if kind == "story" else TELLING
+    return [
+        f"note: part {n} of the short telling has {words} words, past the flag of about {top}: each piece shows it earns its place, and nothing is cut to fit (Length.md)"
+        for n, words in enumerate(told_short(folder), 1)
         if words > top
     ]
 
@@ -283,7 +305,7 @@ def round_of(folder: Path, stage: str) -> int:
     word, lines = judge(folder, stage)
     if word == "PLAN" and done + 1 >= limit:
         word = "PASS"
-        lines = [f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
+        lines = [line if line.startswith("note: ") else f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
     record["rounds"].append({"stage": stage, "result": word})
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])

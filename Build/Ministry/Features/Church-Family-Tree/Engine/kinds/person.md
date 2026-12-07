@@ -2,6 +2,10 @@
 
 **Read by** the planner, the author and the source check, for a person brief, beside the pages in `standard/`.
 
+## Scope
+
+One life and its teaching.
+
 ## Who is a person
 
 Someone who led or shaped the tradition or the faith, whom others recognized as doing so, with teachings the brief can share as well as what they did: authors, apologists, leaders. Someone known for one happening, or who lived the faith memorably with no teaching of their own that survives, is a story (`kinds/story.md`). A martyr is a person only when they also meet this test.
@@ -37,7 +41,7 @@ Open on a moment, image or line from their own record. Their own voice leads. En
 
 ## Length
 
-One part, or two. Where part one cannot hold the life and the teaching both, there are two: part one is the life with the teaching named, and part two is the teaching.
+One part, or two. Where part one cannot hold the life and the teaching both, there are two: part one is the life with the teaching named, and part two is the teaching. Each runs as long as the record holds inside the scope; past about 525 words, a part shows it earns its place (`Length.md`).
 
 ## Traps
 

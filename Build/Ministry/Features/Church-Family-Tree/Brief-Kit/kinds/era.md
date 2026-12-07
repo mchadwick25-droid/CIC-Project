@@ -2,6 +2,8 @@
 
 **Purpose.** Set the stage: give a listener the bigger picture of one era, so the traditions on the map in it make sense.
 
+**Scope.** One era: what turned for the church and the world around it, and the questions it left for the traditions in it.
+
 **The test, for an era.** What was happening, to the church and in the world; where; and what questions it left for the traditions in it.
 
 ## The heart
@@ -22,7 +24,7 @@ An era is a survey of its time, so it draws on the broad historical scholarship 
 
 ## Length
 
-At least about two minutes, unless the record is too thin to carry it. Aim at about three minutes. Mark rules on each era's length with its heart, on the finished-drafts page.
+Length follows what the record of the age holds inside the scope. No number is set: each beat shows it earns its place, and nothing is cut to fit. Every draft gets the writer's tightening pass (`roles/writer.md`).
 
 ## Traps
 

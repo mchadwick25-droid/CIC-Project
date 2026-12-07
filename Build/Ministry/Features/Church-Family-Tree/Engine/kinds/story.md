@@ -2,6 +2,10 @@
 
 **Read by** the planner, the author and the source check, for a story brief, beside the pages in `standard/`.
 
+## Scope
+
+One episode: one happening, and what it shows of those who lived it.
+
 ## What is a story
 
 A person or group who lived out their faith in a memorable way: martyrs, the faithful, and those whose impact does not reach the level of a person (`kinds/person.md`). One happening.
@@ -26,7 +30,7 @@ Scene first, close to the account. Tell the one happening once, in order, and ne
 
 ## Length
 
-One part, never split: up to about 700 words where the record holds enough to tell it well (`Length.md`). A thin record gives a short story.
+One part, never split. It runs as long as the record of the one happening holds; about 700 words is a flag, not a top: past it, each paragraph shows it earns its place, and nothing is cut to fit (`Length.md`). A thin record gives a short story.
 
 ## Traps
 

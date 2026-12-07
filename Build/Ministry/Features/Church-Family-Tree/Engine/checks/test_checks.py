@@ -426,14 +426,40 @@ def test_a_part_told_too_long_fails_the_plan(tmp_path):
     assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
 
 
-def test_a_story_tells_longer_in_one_part(tmp_path):
+def test_a_story_tells_longer_in_one_part_and_past_its_flag_is_a_note(tmp_path):
     tally, folder = plan_folder(tmp_path)
     record = json.loads((folder / "Record.json").read_text())
     (folder / "Record.json").write_text(json.dumps({**record, "kind": "story"}), encoding="utf-8")
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 145, encoding="utf-8")
-    assert not tally.telling_faults(folder)
+    assert not tally.telling_faults(folder) and not tally.telling_notes(folder)
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 146, encoding="utf-8")
-    assert any("146 words (145 at most)" in line for line in tally.telling_faults(folder))
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PASS" and any(line.startswith("note: part 1 of the short telling has 146 words, past the flag of about 145") for line in lines)
+
+
+def test_a_person_council_era_or_river_told_past_its_flag_passes_with_a_note(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    record = json.loads((folder / "Record.json").read_text())
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 160, encoding="utf-8")
+    for kind in ("person", "council", "era", "river"):
+        (folder / "Record.json").write_text(json.dumps({**record, "kind": kind}), encoding="utf-8")
+        word, lines = tally.judge(folder, "plan")
+        assert word == "PASS" and lines == [line for line in lines if line.startswith("note: ")]
+        assert any("part 2 of the short telling has 160 words, past the flag of about 110" in line for line in lines)
+    (folder / "Plan.md").write_text(PLAN + "word " * 1200, encoding="utf-8")
+    assert tally.judge(folder, "plan")[0] == "PLAN"
+
+
+def test_a_long_part_is_a_flag_for_a_person_and_a_look_for_a_tradition(tmp_path):
+    check = load("check_brief")
+    folder = tmp_path / "a-life"
+    folder.mkdir()
+    (folder / "a-life.part1.txt").write_text(PLAIN * 60, encoding="utf-8")
+    (folder / "Record.json").write_text(json.dumps({"kind": "person"}), encoding="utf-8")
+    failed, lines = check.run(folder)
+    assert not failed and any("past the flag of about 525: each part shows it earns its place, and nothing is cut to fit" in line for line in lines)
+    (folder / "Record.json").write_text(json.dumps({"kind": "tradition"}), encoding="utf-8")
+    assert any("(a part runs up to about 525)" in line for line in check.run(folder)[1])
 
 
 def test_a_plan_that_retells_its_rows_fails(tmp_path):
