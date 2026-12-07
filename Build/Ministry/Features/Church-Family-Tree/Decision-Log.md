@@ -7973,3 +7973,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** After the one mend for M7 and M8, the Scattered Households parts ran 810, 564 and 430 words (a part runs up to about 525, nothing is cut for length, and a tradition's top is 3). The choices: A, a fourth part, above the top, part one still the whole picture; B, keep three parts with part one at about 5:20.
 
 **Ruling.** Mark: "A, add a fourth part".
+
+## 2026-12-07 — The close-out mends the engine's briefs of Polycarp, Montanism and Alexandria (Mark)
+
+**What came to Mark.** The coordinator's instructions named the live site texts. The records show that in trial step two Mark chose the engine's Polycarp and Montanism blind over the live briefs (Open-Gaps 517), and that the tells he heard on 2026-12-05 were in multi-part briefs, while the live texts are one part each. Branch `claude/lean-brief-alexandria` holds the engine's briefs of all three. The choices: A, close out the engine's briefs for all three; B, the live texts, as instructed; C, name each.
+
+**Ruling.** Mark: "A, use the engine briefs for all three". Each brief is brought into its `Engine/work/<slug>/` folder; the check of the live text made earlier today is kept in `live-text/`; today's research carries over.

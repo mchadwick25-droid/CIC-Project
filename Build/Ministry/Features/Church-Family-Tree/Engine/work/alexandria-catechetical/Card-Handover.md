@@ -1,86 +1,110 @@
-# Card handover: the Alexandrian Catechetical tradition
+# Card handover: Alexandrian Catechetical / Christian-Platonist Tradition
 
-For the card writer: what this brief's work turned up that the card may not hold. This handover records the live text as it stands, before its one mend.
+For the card writer: what this brief's work turned up that the card may not hold.
 
-Four sections are printed on the visitor's notes page exactly as written (`checks/build_notes.py`): Told elsewhere, Sources this brief stands on, Qualifications and disputes, and Dates.
+Four sections are printed on the visitor's notes page exactly as written (`checks/build_notes.py`): Told elsewhere, Sources this brief stands on, Qualifications and disputes, and Dates. Write those for a visitor, in plain words. Keep row numbers, files and lines to the columns named for them.
 
 ## Sent to the card by the plan
 
-The live text came before a plan. These pieces are sent to the card as it stands:
-
-- That Eusebius calls it a school, and that how formal it was is debated: Eusebius gives "a school of sacred learning" and the teachers' own words name teachers, hearers and catechumens, never a school (R10, R39, R85, R87, R88).
-- Where the surviving record is lopsided: the classrooms are told almost only by Eusebius, a later writer, from Origen's letters and from people who knew him (R5).
-- The Greek-learning dispute and Origen's own reasons for it (R67, R68, R52).
+- Who tells the story of the teachers in order: Eusebius, from letters and from people still living who knew Origen (R13).
+- No source names a founder of the teaching at Alexandria (R2, R129).
+- Pantaenus's dates, and his journey to India (R1, R3, R129, R133, R134).
+- That the "Sicilian bee" was Pantaenus is Eusebius's guess (R7, R132).
+- The break between Origen and his bishop, in its five accounts (R29, R107, R123-R126).
+- How Pierius's life ended (R130, R131).
+- Theognostus, read two ways (R117, R118).
+- On First Principles in Rufinus's Latin, and his claim that Origen's books were altered (R49, R50, R135).
+- Photius's judgment of Clement's lost Outlines (R132).
+- Whether Origen's name stood in the 553 council's text (R88).
+- Dionysius's own picture of the pagans in the plague (R71); some of the church's elders and deacons died nursing the sick (R70).
+- Achillas, placed over the teaching in Theonas's time (R33).
+- Demetrius's objection to a layman preaching before bishops, from Origen's earlier stay in Caesarea, after which he returned home (R107).
+- What Eusebius calls the school of the faithful, with Pantaenus in charge of it (R1, R2, R4).
 
 ## Told elsewhere
 
-Every piece the brief leaves out, with its one home. The brief does not point to these: the card does. A row Research.md set for this brief and the live text does not tell is marked "set for this brief" and goes to the card until the mend rules.
+Every piece the brief leaves out, with its one home. The brief does not point to these: the card does.
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| Origen's boyhood: the persecution under Severus, his father Leonides in prison and the letter to him, the governor Aquila, Origen's own courage | R1, R37, R38, R70, R71, R72 | Origen | Yes, census entry |
-| Origen's studies and way of life: Greek learning, selling his books, his grammar school, women and men at study, the pupils from heresies and philosophy, Porphyry's account of him | R12, R13, R15, R39, R40, R41, R67, R68, R69, R73, R74, R75, R76, R77 | Origen | Yes, census entry |
-| Origen's quarrel with Demetrius, bishop of Alexandria, and the later History of the Patriarchs' condemnation | R43, R44, R103 | Origen | Yes, census entry |
-| Origen's teaching on what the apostles handed down and what they left to inquiry; his letter to Gregory on Greek learning | R51, R52, R92 | Origen | Yes, census entry |
-| Origen at Caesarea: Gregory and other pupils, Firmilian's invitation, Eusebius on his fame, the Philocalia, the Defence of Origen | R58, R59, R60, R63, R64, R65 | Origen | Yes, census entry |
-| Origen's writings read by Basil and Gregory of Nazianzus, and sent on | R100, R101 | Origen | Yes, census entry |
-| Origen's teaching opposed and condemned: Methodius, Epiphanius, the council of 553 | R106, R107, R108 | Origen | Yes, census entry |
-| Origen's writings put into Latin | R62 | Rufinus of Aquileia | Yes, census entry |
-| Pantaenus as a teacher and as a Stoic, the report of his journey east, his own saying on prophecy and his followers | R11, R45, R94, R95 | Clement of Alexandria (Pantaenus has no entry of his own); set for this brief | Yes for Clement, census entry |
-| Clement on the teachers he heard and the tradition they kept; the teacher he found in Egypt | R46, R85, R86 | Clement of Alexandria | Yes, census entry |
-| Clement's teaching: catechetical instruction as the soul's first food, women to philosophize, philosophy as a preparation, the Word as Teacher | R47, R49, R87, R89 | Clement of Alexandria; set for this brief | Yes, census entry |
-| Clement on daily life: eating to live, wealth and the passions, love in the gathered church, the closing hymn | R48, R50, R90, R91 | Clement of Alexandria | Yes, census entry |
-| Alexander's letters to Antioch and to Origen, naming Pantaenus and Clement as his teachers | R78, R79 | Clement of Alexandria | Yes, census entry |
-| Dionysius under persecution: the mob before Decius's edict, those who gave way, the festal letter | R53, R54, R57 | Dionysius of Alexandria | Yes, census entry |
-| Dionysius and the plague: care of the sick | R55, R56 | Dionysius of Alexandria, or the era | Yes, census entry |
-| Dionysius's reading of heretics' books, and his vision | R80 | Dionysius of Alexandria | Yes, census entry |
-| How the later History of the Patriarchs remembers Heraclas, Dionysius and Origen | R104, R105 | Dionysius of Alexandria | Yes, census entry |
-| Theognostus and the Son's essence; Athanasius citing the Alexandrian teachers | R61, R93 | Athanasius of Alexandria | Yes, census entry |
-| Potamiaena, her mother Marcella and the soldier Basilides | R42 | A story on this tradition's card | No: waiting list |
-| Achillas and Pierius, later heads of the instruction | R14, R81, R82 | Mark's ruling: fold into this tradition or leave on the card | No: waiting list |
-| Didymus at the head of the instruction in the fourth century | R96, R97, R98, R99 | Didymus the Blind | Yes, census entry |
-| Anatolius's Aristotelian school and the siege of the Pyrucheium | R83, R84 | Anatolius of Alexandria and Laodicea | Yes, census entry |
-| The teachers remembered by name and year in Jerome's Chronicle | R102 | Jerome | Yes, census entry |
+| Origen's own life: his father's teaching, his strict living, the books he sold, his note-takers, his Hebrew, his boyhood longing for martyrdom, the act of his youth | R16, R17, R18, R19, R20, R27, R59, R108, R109 | origen | yes |
+| Leonides, Origen's father, beheaded | R58 | origen | yes |
+| Origen's storm in Alexandria, in his own words | R28 | origen | yes |
+| Pantaenus in charge of the school of the faithful, as Eusebius tells it | R1, R2, R4 | the card | yes |
+| Demetrius's objection to lay preaching, on Origen's earlier visit to Caesarea | R107 | origen | yes |
+| Not handing oneself over: Clement's and Peter's teaching, with their reasons | R46, R81 | peter-of-alexandria | yes |
+| Dionysius reading the heretics, and his case for one ordered world | R99, R111 | dionysius-of-alexandria | yes |
+| Athanasius's books for newcomers, and his praise of Christ's virgins | R83, R145 | athanasius-of-alexandria | yes |
+| Origen's later works and critics: Porphyry, Celsus and Origen's answer, teaching all, prayer, the Hebrew copies | R26, R54, R98, R110, R137 | origen | yes |
+| Other accounts of Origen's leaving: incense, books of magic, Thmuis | R123, R125, R126 | origen | yes |
+| Potamiaena and Basilides | R61 | a story | no: waiting list |
+| The martyrs of the Alexandrian riots: Metras, the looting, Apollonia | R63, R64, R65 | a story | no: waiting list |
+| Pantaenus in India, and his circle's answer on God's knowledge | R3, R119, R129, R133, R138 | a Pantaenus entry | no: waiting list |
+| Gregory, taught by Origen in Palestine | R55, R56, R57, R96 | anatolian-church-third-century | yes |
+| Alexander of Jerusalem's thanks to his teachers | R11 | palestinian-church-pre-constantinian | yes |
+| Dionysius on who wrote Revelation; Heraclas's rule for returning heretics; the Libyan quarrel and the charge at Rome | R77, R78, R100, R103, R104, R148, R149 | dionysius-of-alexandria | yes |
+| Athanasius's defence of Dionysius, and his reading of Origen as one who inquired | R85, R116 | athanasius-of-alexandria | yes |
+| Doctrine in depth: Theognostus on the Son, baptism in the Trinity's name, judgment, hostile powers | R117, R118, R139, R140, R143 | the teaching segment | no: waiting list |
+| Athanasius's own teaching, his list of books, and his praise of the young who hurry to die | R82, R84, R144, R146 | athanasius-of-alexandria | yes |
+| Anatolius | R105, R106 | anatolius-of-alexandria-and-laodicea | yes |
+| Didymus the Blind | R86, R87 | didymus-the-blind | yes |
+| Methodius against Origen; Socrates on Origen's four slanderers | R122, R128 | methodius-of-olympus | yes |
+| The quarrel over Origen about 400: Theophilus, the monks of Nitria, Rufinus, Anastasius | R127, R135, R136 | a story | no: waiting list |
+| Origen named among heretics in 553 | R88 | second-council-of-constantinople-553 | yes |
+| Pierius's fame and end; Achillas | R32, R33, R130, R131 | the card | yes |
+| Elders and deacons who died nursing the sick in the plague | R70 | the card | yes |
+| The pagans in the plague, as Dionysius saw them | R71 | the card | yes |
 
 ## Sources this brief stands on
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| S1 Eusebius of Caesarea, Church History, English (McGiffert) | Caesarea in Palestine, early fourth century | A later writer, an admirer of Origen | The persecution under Severus, Origen's pupils and their deaths, Heraclas and Dionysius, Nepos and the dates | `npnf201_eusebius-church-history-life-of-constantine.xml` 28469-28563, 32515-32925, 33015-33080, 34407-34418, 36068-36098, 36330-36559, 36986-37080, 41288-41354, 43152-43154 |
-| S2 Eusebius, Church History VI-X, Greek (Schwartz) | The same work in its original | A later writer | The Greek behind Herais, Origen's first year of teaching, Clement, Heraclas and Dionysius | `eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt` 1215-1224, 1613-1614, 1839-1842, 3065-3073, 4798-4808, 5022-5025, 10564-10575 |
-| S3 Clement of Alexandria, The Instructor (Paedagogus), English | Alexandria, late second century | The community's own teacher | The Word who urges, trains and teaches; the sick who must be healed; faith taught without letters | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 18686-18729, 19998-19999, 26367-26372 |
-| S4 Clement, The Stromata, English | Alexandria, under Severus | The community's own teacher | The learning gathered for catechumens | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 47462-47470 |
-| S7 Origen, On First Principles, English; Book IV from the Greek | Alexandria, before Origen left for Caesarea | The community's own teacher | Scripture's body, soul and spirit | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 33472-33486 |
-| S9 Dionysius of Alexandria, On the Promises, Book II, kept by Eusebius | Alexandria, while Dionysius was bishop | The community's own teacher and bishop | His love for Nepos, the examination at Arsinoe, Coracion | `npnf201_eusebius-church-history-life-of-constantine.xml` 41307-41378; `dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt` 11020-11030, 11218-11239, 11417-11432 |
+| S1 Eusebius, Church History | Caesarea, early fourth century | A later writer, friendly | Pantaenus and Clement in charge of the teaching; the persecution of about 202; Origen's teaching and leaving; the bishops' years; Peter's death and its reason | `npnf201_eusebius-church-history-life-of-constantine.xml` 28537-43212 |
+| S2 Clement, The Instructor | Alexandria, about 200 | Their own | The Word as trainer; food, trade, wealth, men and women, dress, baptism, prayer, faith taught without letters | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 18722-26378 |
+| S3 Clement, Miscellanies (Stromata) | Alexandria, about 200 | Their own | His teachers; philosophy as a guide to Christ; marriage; truth in figures; festival all life long | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 27476-53227 |
+| S4 Clement, Exhortation to the Heathen | Alexandria, about 200 | Their own | The Word became man; Serapis | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 15000-18644 |
+| S5 Clement, Who is the Rich Man that shall be saved? | Alexandria, about 200 | Their own | Wealth as a tool; a guide for the rich | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 56126-57359 |
+| S6 Origen, On First Principles, Preface and Book III (Rufinus's Latin) | Alexandria, before 231; the Latin about 398 | Their own, through a translator | The teaching from the apostles, and the open questions; God judges justly; those who read by the letter alone | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 22377-31897 |
+| S7 Origen, Philocalia (On First Principles IV) | Alexandria, before 231 | Their own | Scripture as body, soul and spirit | `origen_philocalia_lewis1911.txt` 76 |
+| S9 Origen, Letter to Gregory | Palestine, after 231 | Their own | Philosophy as servant; the gold of Egypt | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` 20176-20290 |
+| S10 Origen, Against Celsus | Caesarea, late in his life | Their own | The church at Alexandria and the city's assembly | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 43860-43880 |
+| S12 Dionysius of Alexandria, letters kept by Eusebius | Alexandria and exile, mid-third century | Their own | The riots, the lapsed, the martyrs' mercy, the hearing and exile, the plague, Nepos and Arsinoe | `npnf201_eusebius-church-history-life-of-constantine.xml` 37758-41645 |
+| S13 Peter of Alexandria, Canonical Epistle | Alexandria, about 306 | Their own | Terms for the lapsed | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 26588-27600 |
+| S15 Athanasius, On the Incarnation | Alexandria, fourth century | Their own (a later bishop) | A pure life to know Scripture | `npnf204_athanasius-select-works-letters.xml` 16007-18900 |
+| S19 Clement, Prophetic Selections | Alexandria, Clement's years | Their own | Pantaenus on prophecy's tenses | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 4508-4512 |
+| S23 Origen, letter on Greek learning, kept by Eusebius | Alexandria, before 231 | Their own | He followed Pantaenus and Heraclas in studying philosophy | `npnf201_eusebius-church-history-life-of-constantine.xml` 35257-35283 |
+| S28 History of the Patriarchs of the Coptic Church of Alexandria | Egypt, tenth century | A later writer, hostile to Origen | One of the other reasons given for Origen's leaving | `severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt` |
+| S40 Epiphanius, Panarion 64 | Cyprus, about 375 | A later writer, hostile | One of the other reasons given for Origen's leaving | `epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt` |
+| S27 Photius, Library | Constantinople, ninth century | A later writer, reporting Pamphilus | Pamphilus's account of Origen's leaving | `photius_library-v1_freese1920.txt` |
+| S33 Dionysius of Alexandria, Letter to Basilides | Alexandria, mid-third century | Their own | The Easter fast, women, married couples, talking things over | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 9492-9779 |
+| S38 Pierius, a saying kept by Jerome | Alexandria, later third century | Their own | Paul preaches the unmarried life | `anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml` 16010-16020 |
 
 ## Qualifications and disputes the brief left out
 
-- How formal "the school" was, and whether it had a fixed line of heads, is debated. The teachers' own words name teachers and hearers, never a school; the word is Eusebius's.
-- Eusebius says Pantaenus "had charge" of the school; he does not say Pantaenus founded it.
-- The brief says "Around 200". The research words it as "about 202", the tenth year of Severus, worked out by plain counting.
-- Clement makes the Pedagogue's work the healing of the soul by training it, and then the teacher's work the teaching. A three-step sequence (healed, trained, taught) is the brief's reading, not Clement's wording.
-- Nepos's teaching is told only by his opponents, Dionysius and Eusebius. His own book is lost.
-- Dionysius's account is told only as Eusebius copied it. Coracion said he was convinced; Dionysius adds that "some of the other brethren" were glad. The churches of Arsinoe did not all change their minds.
-- Herais's baptism by fire is Origen's own phrase, kept by Eusebius. It is not told as a fact of the narrator's.
-- Clement's Greek and the Greek of Origen's De Principiis IV are not in the Library. Their quotes rest on the printed English.
-- The end date of the instruction is not fixed: Eusebius places Achillas over it late in the third century, and Rufinus and Sozomen put Didymus at its head in the fourth.
+- Only Eusebius, writing a century later in Palestine, calls the teaching at Alexandria a standing school with a head in each generation. Clement and Origen speak of teachers and hearers.
+- Eusebius says the school stood there from ancient times; Jerome, two centuries on, says from the time of Mark. No source names a founder.
+- Eusebius and Jerome date Pantaenus differently, and they differ on who sent him to India. Both give the journey as a report.
+- Clement does not name the teacher he calls a Sicilian bee. Eusebius thinks it was Pantaenus.
+- Five accounts give different reasons for Origen's leaving Alexandria: an act of his youth (Eusebius), lay preaching (the bishops of Palestine quoting Demetrius), an ordination without leave (Pamphilus), incense offered unwillingly (Epiphanius), and books of magic (the History of the Patriarchs, written seven centuries on).
+- Dionysius's picture of the pagans fleeing the plague is his own. So is his report that the leader of the teaching at Arsinoe changed his mind.
+- Jerome says Pierius lived out his life at Rome; Photius gives Rome and martyrdom as two reports.
+- On First Principles survives mostly in Rufinus's Latin, which he says he smoothed.
 
 ## Dates the brief told roughly, with how each is reached
 
-| The brief says | Their own reckoning | How it is reached | Rows |
-|---|---|---|---|
-| About 180 | In Commodus's first year Julian became bishop; Pantaenus "about that time" | Worked out from Widely Accepted dates for Commodus | R9, R10 |
-| Around 200 | The tenth year of Severus | Worked out as about 202; the brief's "Around 200" is not the research's wording | R2 |
-| In his eighteenth year | "In his eighteenth year" | The source's own count, told as given | R4 |
-| About 231 | The tenth year of Alexander's reign | Worked out from Widely Accepted dates | R26, R27 |
-| About a century later (Eusebius writing) | "The persecution in our day" | Worked out from Widely Accepted dates for Origen's youth and Eusebius | R66 |
-| The middle of the next century | none given | Not held by any row; see Qualifications | none |
+| The brief says | How it is reached | Rows |
+|---|---|---|
+| around 200, under the emperor Severus | Eusebius dates Clement's Miscellanies to the reign of Severus from its own table of dates | R10 |
+| about 202, in the tenth year of Severus's reign | Counted from the start of Severus's reign | R14 |
+| in the tenth year of a later emperor, Alexander Severus, about 231 | Counted from the start of his reign | R30 |
+| in the third year of the emperor Philip, about 247 | Counted from the start of Philip's reign | R31 |
+| about 249, a year before the emperor Decius's decree | Counted back from the decree of 250 | R62 |
+| under the emperors Valerian and Gallienus, about 257 | From the date of Valerian's decrees | R101 |
+| then (the plague, after the exile) | Eusebius's order of chapters, in the years of Gallienus; no year | R69 |
+| persecution returned in 303; at the fourth Easter of this Great Persecution, about 306 | Counted from the persecution's start in 303 | R80 |
+| in the persecution's ninth year, about 311 | Counted from 303 | R79 |
+| half a century after Clement | Dionysius as bishop from about 247, after Clement about 200 | R31, R10 |
 
 ## Census leads the sources do not hold
 
-- "Nearly all we know of these classrooms comes from Eusebius of Caesarea": no old source says it. It is a judgment on the surviving record, supported for Origen's classroom (R5) but not for Clement's own works.
-- "From about 180 to the middle of the next century": the start is held (R9, R10); the end is not.
-- "as the city's pagans learned grammar and philosophy": no old source compares the two.
-- "a soul must first be healed of its passions, then trained, and only then taught": three separate steps are not held (R19, R20).
-- "In his own account, the only one left to us": no old source says it.
-- The census edges to Ambrosian Milan (standalone) and Desert Monasticism: no passage was found in the sources opened.
+- Census topic notes on Communion, the Holy Spirit, sin, heaven and hell, the emperor and the state, and church councils: no row stands under them.
