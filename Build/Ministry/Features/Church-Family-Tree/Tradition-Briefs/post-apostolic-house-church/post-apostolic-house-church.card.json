@@ -417,13 +417,13 @@
     },
     {
      "when": "date unknown",
-     "text": "He quotes the words of one of his own who was condemned to the beasts for his witness to God: I am Christ's wheat, ground by the beasts' teeth, so that I may be found God's pure bread.",
+     "text": "Irenaeus quotes the words of a fellow believer who was condemned to the beasts for his witness to God: I am Christ's wheat, ground by the beasts' teeth, so that I may be found God's pure bread.",
      "reference": "Irenaeus, Against Heresies V.28.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 53556-53560",
      "note": "Irenaeus names no one; the words are Ignatius's, as Eusebius also says."
     },
     {
      "when": "date unknown",
-     "text": "Eusebius says Irenaeus also knew of Ignatius's death as a witness, and mentions his letters. He quotes Polycarp's word that Smyrna sent the Philippians, as they asked, the letters Ignatius sent them and the others they had.",
+     "text": "Eusebius says Irenaeus also knew of Ignatius's death as a witness, and mentions his letters. He quotes Polycarp's word that Smyrna sent the Philippians, as they asked, the letters Ignatius sent to Smyrna and the others they had.",
      "reference": "Eusebius, Church History III.36, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 20067-20101"
     }
    ]
@@ -480,7 +480,7 @@
     },
     {
      "when": "date unknown",
-     "text": "He calls Polycarp's letter to the Philippians a most powerful letter, from which anyone who wishes and cares for his salvation can learn what Polycarp's faith was like, and the truth he preached.",
+     "text": "Irenaeus calls Polycarp's letter to the Philippians a most powerful letter, from which anyone who wishes and cares for his salvation can learn what Polycarp's faith was like, and the truth he preached.",
      "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39889-39896"
     },
     {
@@ -1010,8 +1010,8 @@
     },
     {
      "when": "date unknown",
-     "text": "He says they know one another by secret marks and signs, and love one another almost before they have met. They call one another brothers and sisters, without distinction.",
-     "reference": "Minucius Felix, Octavius 9, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 881-884; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17621"
+     "text": "He says they know one another by secret marks and signs, and love one another almost before they have met. A kind of cult of lust, he says, runs among them: they call one another brothers and sisters without distinction, so that even ordinary lust, under that sacred name, becomes incest.",
+     "reference": "Minucius Felix, Octavius 9, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 881-885; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17623"
     },
     {
      "when": "date unknown",
@@ -1249,7 +1249,7 @@
   "The years. The old sources give no year for Rome's letter, for Ignatius's journey or for Polycarp's death. Smyrna's letter names the day and the governor, Statius Quadratus; Eusebius sets Polycarp's death under Marcus Aurelius and his brother Lucius, and Jerome beside Lucius's triumph over the Parthians.",
   "The other side at Corinth. Only Rome's side of the quarrel survives. Rome blames envy and one or two people; no source from Corinth says why its elders were put out.",
   "Pliny's account is a hostile outsider's. What he learned of their meetings came from people who had left them, and from two slave women under torture. He calls them ministrae, servers. Whether that was a title in their churches is not known.",
-  "The one manuscript. The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.",
+  "Who wrote the Teaching. The Teaching of the Twelve Apostles was found at Constantinople in 1873, in a volume of manuscripts dated 1056. No one knows who wrote it, or where, or when.",
   "How the Shepherd was counted. Irenaeus quotes it as Scripture. An old list of books, whose writer no one knows, says it ought to be read but not made public to the people in church. Eusebius says it was read aloud in churches, yet counts it among the books set aside. Athanasius sets it among the books for newcomers.",
   "How the Easter quarrel ended. Eusebius records only that other bishops urged Victor to consider \"the things of peace,\" and that Irenaeus wrote to make peace."
  ],

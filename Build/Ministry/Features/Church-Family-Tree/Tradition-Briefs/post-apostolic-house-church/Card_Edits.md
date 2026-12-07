@@ -23,7 +23,7 @@ Everything else in the existing card stands: all 53 old timeline lines, their da
 - Later witnesses sit as lines in the period of the writing they use: Irenaeus on the Shepherd (R185) under Hermas, on Ignatius's wheat (R188) and Polycarp's letter (R192) under their periods; Eusebius on Ignatius's and Polycarp's letters (R189, R193) likewise; Eusebius and Athanasius on the Shepherd and the Teaching (R186, R187, R125) in the fourth-century period.
 - The Told elsewhere pieces (Polycarp's death, Ignatius's other letters, Justin's turn, Hermas's life and rules, Pliny, the Easter quarrel, the New Prophecy, Octavius, Rome's gifts and households) each stand as lines in the timeline, with a pointer under the first line of each cluster where a home exists. The pieces whose homes are still on the waiting list (R7, R129, R141-R143, R149-R151, R177, R182-R184) have lines but no pointer.
 - briefSources: nine new entries (the Shepherd, Smyrna's and the trial's Greek, Diognetus in Greek, Aristides, the closing chapters of Rome's letter, the Muratorian list, Athanasius, Jerome, Celsus in Origen), listed from the handover's sources.
-- uncertain: four new questions: the years (R76, R147, R148); the other side at Corinth (R2, R11); the one manuscript of the Teaching (R134); how the Shepherd was counted (R185, R86, R186, R187, R125).
+- uncertain: four new questions: the years (R76, R147, R148); the other side at Corinth (R2, R11); who wrote the Teaching (R134); how the Shepherd was counted (R185, R86, R186, R187, R125).
 
 ## Claims with no support found
 
