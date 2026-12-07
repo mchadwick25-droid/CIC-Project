@@ -22,3 +22,9 @@ The research carries over; the check of the live text no longer applies. The new
 
 `Record.json` already counts one full check (`brief`) of the live text, made before Mark's ruling of 2026-12-07 ("A, use the engine briefs for all three"), and `tally.py` stops at the ceiling, which Mark ordered this brief past ("A, go past the ceilings for all three"). The engine brief's rounds therefore cannot be recorded by `tally.py`. Its verdict at each stage is read with the tally's own judge, `tally.judge(folder, stage)`, which records nothing, and is written here.
 - Full check of the engine brief: `MEND` (Source-Check not_held 3, findings 11; Claims-Check findings 13; the six seats do not block; grade alarms 6.2 and 7.8, talks down 0 of 6 seats).
+
+## 3. The parts after the mend
+
+The one mend (`Evidence.md`, Changed in the mend) settled the full check's findings, adding names, reasons and what came of him from rows. The parts now run 653 and 573 words. A part runs up to about 525, nothing is cut for length, and a person's top is 2 parts (`Length.md`). The choices: A, a third part, above the top, part one still the whole picture (recommended); B, keep two parts, about 4:20 and 3:50.
+
+**Mark's answer:** waiting.
