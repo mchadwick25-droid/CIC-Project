@@ -26,7 +26,9 @@
     "eseat-teacher": 83787,
     "eseat-scholar": 84448,
     "eseat-pastor": 84650,
-    "eseat-reassessing": 84107
+    "eseat-reassessing": 84107,
+    "eseat-seeker": 84511,
+    "eseat-skeptic": 85256
   },
   "reported": {
     "research": 247050,
@@ -46,6 +48,8 @@
     "eseat-teacher": 83787,
     "eseat-scholar": 84448,
     "eseat-pastor": 84650,
-    "eseat-reassessing": 84107
+    "eseat-reassessing": 84107,
+    "eseat-seeker": 84511,
+    "eseat-skeptic": 85256
   }
 }
