@@ -8010,3 +8010,11 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Ruling.** Mark: "a". Part 1 the whole picture; part 2 Paul and his synod; part 3 what came of it (Alexander's charge, Nicaea, the later quarrel); part 4 the persecutions. Nothing cut.
 
 **For the list after the five (not acted on).** Both traditions run reached a fourth part after the outside steps (Syriac and Antioch), each from material the later readings asked for; a tradition's top of three may be too low for a full tradition brief.
+
+## 2026-12-07 — Engine proof, Antioch: the checker's words on the fix check; the text is locked (Mark)
+
+**What came to Mark.** The check of the ordered fix (`Fix-Check.md`) found three of the six items settled cleanly, three settled with a new fault each, and five faults in the new part 3: eight findings in six choices. The record was whole after the author's rebuild.
+
+**Ruling.** Mark: "checker on all six". Applied word for word; both scripts clean. The Antioch brief is locked in four parts (439, 669, 165 and 604 words). Recording waits for his word.
+
+**For the list after the five (not acted on).** On both traditions the ordered fix after the blind reading brought new faults of its own (Syriac: rows cut for length; Antioch: eight findings, among them a fault the source check had already found coming back), so a fix past the outside check needs its own check, as both runs gave it. Total recorded tokens for Antioch: 3,489,579 (rough; the author's later runs counted by their rise).

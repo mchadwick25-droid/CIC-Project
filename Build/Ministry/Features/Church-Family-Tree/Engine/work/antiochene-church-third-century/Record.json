@@ -42,7 +42,9 @@
     "ai-skeptic": 84843,
     "outside-check": 108193,
     "haiku-apply": 86101,
-    "fix-check": 207432
+    "fix-check": 207432,
+    "haiku-apply-fix": 95001,
+    "haiku-evidence": 145596
   },
   "reported": {
     "research": 266258,
@@ -70,7 +72,9 @@
     "ai-skeptic": 84843,
     "outside-check": 108193,
     "haiku-apply": 86101,
-    "fix-check": 207432
+    "fix-check": 207432,
+    "haiku-apply-fix": 95001,
+    "haiku-evidence": 145596
   },
   "settled": [
     "brief",
