@@ -1,5 +1,7 @@
 """Replay the engine's scripts on the locked standard briefs and compare with what they printed when locked (Lock.md).
 
+The standards are frozen copies in `checks/replay/standards/`, so a brief's own work folder may go on changing.
+
     python checks/replay.py           compare; fail on any difference
     python checks/replay.py --write   write the replay files again (only under a change order Mark names)
 
@@ -16,7 +18,6 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ENGINE = HERE.parent
 sys.path.insert(0, str(HERE))
 
 import check_brief  # noqa: E402
@@ -31,7 +32,7 @@ REPLAY = HERE / "replay"
 def replay(slug: str) -> str:
     with tempfile.TemporaryDirectory() as tmp:
         folder = Path(tmp) / slug
-        shutil.copytree(ENGINE / "work" / slug, folder)
+        shutil.copytree(REPLAY / "standards" / slug, folder)
         out = [f"# {slug}", "", "## check_brief.py"]
         failed, lines = check_brief.run(folder)
         out += [f"hard limit broken: {failed}", *lines, "", "## check_record.py"]
