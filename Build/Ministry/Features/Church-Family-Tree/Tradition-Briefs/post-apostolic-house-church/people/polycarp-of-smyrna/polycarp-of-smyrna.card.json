@@ -1,0 +1,854 @@
+{
+ "knownFor": "Bishop of the church in Smyrna, in Asia, who wrote to the church at Philippi and was put to death at Smyrna after he refused to curse Christ; his own church wrote the account of his death. Irenaeus, who heard him as a boy, held him up as a witness to what the apostles taught.",
+ "shortDescription": "Polycarp was bishop of the church in Smyrna and wrote a letter to the church at Philippi. As an old man he was put to death at Smyrna, after telling the governor he had served Christ for eighty-six years.",
+ "datesNote": "No ancient source gives a year for his birth or his death. His church's account dates his death to a great Sabbath, the second day of the month Xanthicus, and gives no year. Irenaeus says he was at Rome when Anicetus was bishop there. Later writers put his death in different reigns: Eusebius and Jerome under Marcus Aurelius, who reigned from 161 to 180, Socrates under Gordian, and one Syriac chronicle under Trajan.",
+ "placeNote": "Smyrna, in Asia, where he was bishop and died in the stadium; farms near the city, where he withdrew before his arrest; Rome, where he met Anicetus",
+ "role": "Bishop of the church in Smyrna; martyr",
+ "keyWorks": [
+  {
+   "title": "Epistle to the Philippians",
+   "about": "a letter from Polycarp and the presbyters with him to the church at Philippi, which had invited him to write about righteousness. It tells the church to keep from greed and from paying back evil, to forgive, to care for widows, orphans and the poor, and to pray for rulers and for those who persecute them. It gives counsel to wives, widows, deacons and young men. It warns against those who deny that Jesus Christ came in the flesh or say there is no resurrection or judgment, grieves over Valens, once a presbyter there, and sends on the letters of Ignatius of Antioch, with Crescens, who carries it, and his sister named at the end. Irenaeus says Polycarp wrote other letters, to nearby churches and to some of the brothers; this is the only one that survives. Chapters 10 to 12, and the end of the letter from within chapter 13, survive only in a Latin version"
+  }
+ ],
+ "legacy": {
+  "traces": [
+   "His letter to the Philippians survives. Irenaeus commended it to anyone who wished to learn the character of his faith, Eusebius quotes from it, and Jerome says it is \"read to the present day in the meetings in Asia\". Photius, in the ninth century, read it and called it full of good advice, clear and simple.",
+   "With it he sent the Philippians the letters Ignatius of Antioch had written to him and his church at Smyrna, and all the others he had by him. Eusebius cites this passage as a witness to Ignatius's letters.",
+   "His church sent its account of his death to the church at Philomelium and asked that it be sent on to Christians farther away. Eusebius copied most of it into his Church History, and a later note at its end names those who copied it in turn: Gaius from the copy of Irenaeus, Socrates at Corinth, and Pionius. An old Latin version of it also survives.",
+   "Jerome's Chronicle, Prosper in the fifth century and Bede in 725 carry on his visit to Rome under Anicetus and his death. Michael the Syrian, in the twelfth century, does the same. Two Syriac chronicles carry on his death, under other reigns, and one joins Papias to it.",
+   "When Victor, bishop of Rome, tried to cut off the churches of Asia over the Easter date, Irenaeus reminded him that Polycarp and Anicetus had kept communion though they differed. Eusebius calls Irenaeus a peacemaker in this matter. Socrates and Sozomen, in the fifth century, also use the meeting as the rule for keeping peace; Sozomen names Victor where Irenaeus names Anicetus.",
+   "About 250, under Decius, an account from Smyrna dates the arrest of its elder Pionius to the day it called the birthday of the blessed martyr Polycarp.",
+   "Eusebius calls him an apostolic man, to whom Ignatius commended the church of Antioch. Later letters written in Ignatius's name carry greetings to him."
+  ],
+  "remembered": [
+   "Irenaeus, who saw him in Lower Asia as a boy, could still describe the place where he sat and taught, and called him \"a more stedfast witness of truth\" than Valentinus, Marcion and the rest of the heretics.",
+   "His own church called him an apostolic and prophetic teacher. It wrote that he was the twelfth to be martyred in Smyrna, counting those of Philadelphia, yet is remembered by all, so that even the pagans spoke of him everywhere and all wished to imitate his martyrdom, as one in keeping with the gospel of Christ. It said his endurance overcame the unjust governor and won him the crown of immortality.",
+   "Polycrates, bishop of Ephesus, writing to Victor of Rome, named him among the great lights of Asia who kept the fourteenth day of the passover."
+  ]
+ },
+ "uncertain": [
+  "The witnesses. Nearly all that is known comes from his one surviving letter; Ignatius, who stayed at Smyrna and wrote to him; his church's account of his death, which speaks of the yearly gathering as still to come and so seems to have been written within a year of it; and Irenaeus, who heard him as a boy and wrote many years later. Eusebius and Jerome wrote long after and did not know him.",
+  "The eighty-six years. Polycarp says he has served Christ eighty-six years. The text does not say whether they count from his birth or from his baptism, so they do not give his age. The old Latin version reads them as his age, and Michael the Syrian, about a thousand years later, as years as bishop, at the age of 120. Irenaeus says only that he lived a very long time and died a very old man. A note in the Ante-Nicene Fathers turns the figure into his age; that is a modern inference.",
+  "The date. His church's account gives a day and a month, the second of Xanthicus, on the great Sabbath, with Statius Quadratus as proconsul, but no year. The English prints the seventh day before the Kalends of May, where Gebhardt's Greek reads March, and the English editor's notes call the translation very doubtful and the chronology obscure. Later writers differ on the reign. Eusebius puts it under Marcus Aurelius, Jerome's Chronicle in Marcus's seventh year, Jerome in the Lives under Marcus Antoninus and Lucius Aurelius Commodus, Socrates under Gordian, and a Syriac chronicle under Trajan; the same chronicle later also names Marcus and Verus. Jerome dates his own book to the fourteenth year of Theodosius; that this is more than two hundred years after Polycarp, like the second century itself, comes from modern dating, not from the sources.",
+  "The trial. In the Greek the proconsul promises to free him if he will swear by the Fortune of Caesar, and then, as a second command, tells him to revile Christ; the story joins the two, because Polycarp's answer meets the second. The governor of the story is the proconsul, and Asia is the name the sources give, with no word of a Roman province. The crowd's word atheists meant people who reject the gods; it first rose after Germanicus died bravely in the stadium, with the cry that Polycarp be sought out.",
+  "The arrest. The Greek says the searchers came at once and, not finding him, seized two young slaves, but not where; the English, by its word whither, puts it at the second farm. The Greek word can mean slave boys or young servants. That they were of his household rests on the account's word for those who betrayed him.",
+  "The wonders. The flame shaped like a sail, and the body the fire could not consume, are the Smyrna church's own report, and it names no eyewitness. The English also has a dove coming from the wound; Gebhardt's Greek brackets it as doubtful and Eusebius leaves it out, so the brief does not tell it. The vision of the burning pillow, the voice from heaven and the sweet smell are also the church's report; the brief leaves them out. The account makes hostile claims about the Jewish residents of Smyrna: it says they joined the crowd's cry, helped gather wood for the fire, urged that the body not be given up, and stirred the quarrel over it. No other source tells this from their side. It was addressed to Philomelium, though Eusebius says Pontus, and its messenger is Marcus in the English and Marcion in Gebhardt's Greek.",
+  "The yearly gathering. The church does not say it resolved to meet. It says the Lord will let them gather where his bones lay, as far as they can, in gladness and joy. Each year is implied by the word birthday, the day of his death seen as his birth into life. The sources used here do not say whether the gathering was kept; they show only that, about 250, an account from Smyrna still dated an arrest to the birthday of Polycarp.",
+  "The apostles. That he knew John and others who had seen the Lord rests on Irenaeus, and the sources do not say which John. Irenaeus calls John the disciple of the Lord; the apostle is Jerome's word. Who made him bishop is told differently: Irenaeus says apostles in Asia, Tertullian that the church of Smyrna's records name John, Jerome that John ordained him, and Eusebius those who had seen and heard the Lord. Jerome's Chronicle, the Martyrdom of Ignatius and a Syriac chronicle also call him a pupil of John.",
+  "The visit to Rome. No source gives how long before his death it came; Eusebius tells it first. Irenaeus says only that Polycarp was at Rome in Anicetus's time, and he does not give the feast as the reason for the trip. Eusebius names the feast as the subject of their talk; only Jerome gives it as the reason for the journey, and adds Antoninus Pius. Irenaeus's words on what Polycarp kept do not name the feast, and he says the two also differed a little on other things. His words that Anicetus conceded the Lord's Supper to Polycarp, as a mark of respect, are read two ways: that Polycarp led it, or that Anicetus gave place to him. The brief says Anicetus gave place. From the visit to Victor's accession, Eusebius's own figures give about twenty-one to thirty-two years.",
+  "The Easter day. Irenaeus says the quarrel of his own day was over the day and over the way of fasting, some fasting one day, some two, some more. He does not say which day or which fast Polycarp kept. Socrates says Polycarp kept Easter on the fourteenth day of the moon, by the usage of Smyrna; Eusebius says it of the churches of Asia in Victor's time. Both are later writers.",
+  "Later tellers of the meeting. Sozomen tells the meeting as one with Victor, bishop of Rome, and Michael the Syrian sets a Polycarp, bishop of Ephesus, against Victor. The earlier sources name Anicetus and call Polycarp bishop of Smyrna.",
+  "The letter. It survives, but not whole in Greek, and the Library holds no Greek of it in readable form, so its modern English follows the English translation alone. The same holds for Ignatius's letters and for Irenaeus's Against Heresies and his letters; only the church's account of his death, and the account of Pionius, are held in Greek. Irenaeus says Polycarp wrote other letters, to neighboring churches and to some of the brethren; only this one is held. The letter as printed leaves it unclear whether Ignatius was still alive when it was written.",
+  "The modern English of the answer follows the Greek, my king, the one who saved me, as Eusebius's translator has it, \"my king who saved me\", where the Ante-Nicene English prints \"my King and my Saviour\". It says curse where that English prints blaspheme, since the governor has just told him to reproach Christ. Of the yearly gathering it likewise follows the Greek word birthday, where that English prints anniversary.",
+  "Marcion. Irenaeus tells of the meeting but not where it happened. Jerome, writing long after, puts it at Rome, at the time of the visit to Anicetus. The brief gives what Marcion taught as Irenaeus and Justin, his opponents, put it; none of Marcion's own words is held.",
+  "Who died with him. Eusebius, Jerome's Chronicle, Prosper and Bede join the martyrdom of Pionius to his, and a Syriac chronicle joins Papias. Pionius's own account sets his arrest in the persecution under Decius, about 250, and the brief tells it so."
+ ],
+ "sources": {
+  "ownWords": [
+   {
+    "title": "Epistle to the Philippians, in Ante-Nicene Fathers vol. 1",
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   }
+  ],
+  "about": [
+   {
+    "title": "The Martyrdom of Polycarp, in Ante-Nicene Fathers vol. 1",
+    "author": "Church of Smyrna",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   },
+   {
+    "title": "Martyrium S. Polycarpi, in Acta martyrum selecta (ed. Oscar von Gebhardt)",
+    "author": "Church of Smyrna",
+    "date": "1902",
+    "language": "Greek",
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+   },
+   {
+    "title": "Martyrdom of Polycarp, old Latin version, and The Martyrdom of Pionius, in Ruinart's Acta martyrum sincera",
+    "author": null,
+    "date": "1859",
+    "language": "Latin",
+    "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
+   },
+   {
+    "title": "Letters to Polycarp, to the Smyrnaeans and to the Ephesians",
+    "author": "Ignatius of Antioch",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   },
+   {
+    "title": "The Martyrdom of Ignatius; later letters written under Ignatius's name",
+    "author": null,
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   },
+   {
+    "title": "Against Heresies I.27, III.3.4 and V.33.4; the letters to Florinus and to Victor",
+    "author": "Irenaeus of Lyon",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   },
+   {
+    "title": "First Apology, chapter 26",
+    "author": "Justin Martyr",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   },
+   {
+    "title": "Church History III.36, IV.14 to 15, V.20 and V.22 to 24, with McGiffert's notes",
+    "author": "Eusebius of Caesarea",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+   },
+   {
+    "title": "Lives of Illustrious Men, chapter 17",
+    "author": "Jerome",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+   },
+   {
+    "title": "Chronicle, in Eusebius's Chronicle",
+    "author": "Jerome",
+    "date": null,
+    "language": "Latin",
+    "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+   },
+   {
+    "title": "The Prescription against Heretics, chapter 32",
+    "author": "Tertullian of Carthage",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/anf03_tertullian.xml"
+   },
+   {
+    "title": "Church History V.22 (Socrates) and VII.19 (Sozomen)",
+    "author": "Socrates of Constantinople and Sozomen",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+   },
+   {
+    "title": "Library, 126",
+    "author": "Photius",
+    "date": null,
+    "language": "English translation",
+    "file": "cic/texts/photius_library-v1_freese1920.txt"
+   },
+   {
+    "title": "Chronicle",
+    "author": "Prosper of Aquitaine",
+    "date": null,
+    "language": "Latin",
+    "file": "cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt"
+   },
+   {
+    "title": "Greater Chronicle",
+    "author": "Bede",
+    "date": null,
+    "language": "Latin",
+    "file": "cic/texts/bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt"
+   },
+   {
+    "title": "Chronicle to 724 and chronicle to 846, in Chronica minora (Guidi)",
+    "author": null,
+    "date": null,
+    "language": "Latin",
+    "file": "cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt"
+   },
+   {
+    "title": "Chronicle, books I to VII (Chabot)",
+    "author": "Michael the Syrian",
+    "date": null,
+    "language": "French",
+    "file": "cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt"
+   },
+   {
+    "title": "Editors' notes to Polycarp, the Martyrdom and Irenaeus, in Ante-Nicene Fathers vol. 1",
+    "author": null,
+    "date": null,
+    "language": "English",
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   }
+  ]
+ },
+ "briefReferences": [
+  "Polycarp, Epistle to the Philippians 1 to 14: the counsel on mercy, greed, forgiveness and endurance, the elder Valens, the warning against false teaching, the letters of Ignatius sent on. Ante-Nicene Fathers vol. 1.",
+  "Ignatius, Epistle to Polycarp 1, 3 and 4, and Epistle to the Ephesians 21: the rock, the anvil, widows and slaves, and Ignatius's love for him.",
+  "Martyrdom of Polycarp 3: the crowd's cry that Polycarp be sought out. Martyrdom 21: Statius Quadratus, the proconsul. Martyrdom 7, 9 and 16: an old man, the stadium, the bishop of the church in Smyrna.",
+  "Martyrdom 20 and 22: Evarestus wrote the letter, Marcus carried it, and the copyists Gaius, Socrates and Pionius passed it on. Martyrdom 1: his waiting to be handed over, as the Lord did.",
+  "Martyrdom 5 to 7: the wish of many that he leave, the farm and his prayer for the churches, the two young servants and the betrayal under torture, his word that God's will be done, the food and drink, and the hour of prayer.",
+  "Martyrdom 9 and 10, with the Greek of Oscar von Gebhardt: the governor's demand that he swear and say Away with the atheists, the answer of the eighty-six years, and his word that he is a Christian.",
+  "Martyrdom 11 and 12: the threat of fire and his answer; the cry of the pagans and Jewish residents of Smyrna that he is the teacher of Asia.",
+  "Martyrdom 14 to 18: his prayer at the stake, the fire shaped like a ship's sail, the executioner's dagger, the quarrel over the body, the bones, and the gathering on the birthday of his martyrdom.",
+  "The Martyrdom of Pionius 2: the arrest of Pionius on the birthday of Polycarp, in the persecution under Decius.",
+  "Irenaeus, Against Heresies III.3.4, I.27 and V.33.4, and the letter to Florinus: Irenaeus heard him as a boy; Polycarp spoke of John and the others who had seen the Lord; what he always taught; Rome under Anicetus; Marcion's question; Marcion's teaching; Papias; the covered ears.",
+  "Irenaeus to Victor, in Eusebius, Church History V.24, tr. Arthur Cushman McGiffert: Polycarp at Rome in the time of Anicetus, what he had kept with John and the other apostles, communion kept and the parting in peace; Victor's attempt to cut off the churches of Asia, and Irenaeus's warning. Eusebius V.23: Asia's older custom. Eusebius IV.14: the visit, and the paschal feast named.",
+  "Jerome, Lives of Illustrious Men 17: the letter still read in the meetings in Asia; his preface: the fourteenth year of Theodosius."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "as on a rock that cannot move",
+   "printed": "thy mind is fixed in God as upon an immoveable rock",
+   "work": "Ignatius, Epistle to Polycarp 1, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "8550-8552",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.",
+   "printed": "Stand firm, as does an anvil which is beaten. It is the part of a noble athlete to be wounded, and yet to conquer.",
+   "work": "Ignatius, Epistle to Polycarp 3, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "8649-8652",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "Do not treat them as enemies, but call them back as members who are suffering and have strayed, so that you save your whole body.",
+   "printed": "do not count such as enemies, but call them back as suffering and straying members, that ye may save your whole body.",
+   "work": "Polycarp, Epistle to the Philippians 11, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3558-3562",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "antichrist",
+   "printed": "is antichrist",
+   "work": "Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3433-3435",
+   "secondReading": "same"
+  },
+  {
+   "modern": "the firstborn of Satan",
+   "printed": "he is the first-born of Satan",
+   "work": "Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3437-3439",
+   "secondReading": "same"
+  },
+  {
+   "modern": "by grace you are saved, not by works",
+   "printed": "by grace ye are saved, not of works,",
+   "work": "Polycarp, Epistle to the Philippians 1, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3255-3258",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Do you know me?",
+   "printed": "Dost thou know me?",
+   "work": "Marcion, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "39882-39884",
+   "secondReading": "same"
+  },
+  {
+   "modern": "I know you: the firstborn of Satan.",
+   "printed": "I do know thee, the first-born of Satan.",
+   "work": "Polycarp, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "39882-39884",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Good God, what times you have kept me for, that I have to put up with this!",
+   "printed": "O good God, for what times hast Thou reserved me, that I should endure these things?",
+   "work": "Polycarp, as Irenaeus recalls him, in the letter to Florinus, Ante-Nicene Fathers vol. 1",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "54588-54592",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "Away with the atheists! Find Polycarp!",
+   "printed": "Away with the Atheists; let Polycarp be sought out!",
+   "work": "The crowd, in the Martyrdom of Polycarp 3, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3834-3835",
+   "original": "τοὺς ἀϑέους",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "622-623",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "God's will be done.",
+   "printed": "The will of God be done.",
+   "work": "Polycarp, in the Martyrdom of Polycarp 7, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3908-3910",
+   "original": "Τὸ ϑέλημα τοῦ ϑεοῦ γενέσθω.",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "680",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Away with the atheists.",
+   "printed": "Away with the Atheists.",
+   "work": "The governor's demand and Polycarp's words, Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3982-3986",
+   "original": "τοὺς ἀϑέους",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "734-738",
+   "secondReading": "same"
+  },
+  {
+   "modern": "I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?",
+   "printed": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "work": "Polycarp, in the Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "3990-3992",
+   "original": "ἔτη δουλεύω αὐτῷ",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "742-746",
+   "secondReading": "minor"
+  },
+  {
+   "modern": "Hear me say it plainly: I am a Christian.",
+   "printed": "hear me declare with boldness, I am a Christian.",
+   "work": "Polycarp, in the Martyrdom of Polycarp 10, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "4003-4005",
+   "secondReading": "same"
+  },
+  {
+   "modern": "You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.",
+   "printed": "Thou threatenest me with fire which burneth for an hour, and after a little is extinguished, but art ignorant of the fire of the coming judgment and of eternal punishment, reserved for the ungodly.",
+   "work": "Polycarp, in the Martyrdom of Polycarp 11, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "4035-4037",
+   "secondReading": "same"
+  },
+  {
+   "modern": "This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.",
+   "printed": "This is the teacher of Asia, the father of the Christians, and the overthrower of our gods, he who has been teaching many not to sacrifice, or to worship the gods.",
+   "work": "The crowd, in the Martyrdom of Polycarp 12, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "4055-4058",
+   "secondReading": "minor",
+   "uncertain": "The closing the gods is the printed English's; the Greek ends at worship."
+  },
+  {
+   "modern": "more precious than the finest jewels",
+   "printed": "more precious than the most exquisite jewels",
+   "work": "The church of Smyrna, Martyrdom of Polycarp 18, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "lines": "4217-4222",
+   "secondReading": "same"
+  },
+  {
+   "modern": "the birthday of the blessed martyr Polycarp",
+   "printed": "natale Polycarpi martyris",
+   "work": "Martyrdom of Pionius 2, old Latin version, in Ruinart's Acta martyrum sincera; Greek ed. Oscar von Gebhardt",
+   "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+   "lines": "20540",
+   "original": "τοῦ μακαρίου μάρτυρος Πολυκάρπου",
+   "originalFile": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+   "originalLines": "4804-4807",
+   "secondReading": "same",
+   "uncertain": "The Latin print has no word for blessed; the Greek has it."
+  }
+ ],
+ "briefSources": [
+  {
+   "title": "Epistle to the Philippians, in Ante-Nicene Fathers vol. 1",
+   "author": "Polycarp of Smyrna",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "The Martyrdom of Polycarp, in Ante-Nicene Fathers vol. 1",
+   "author": "Church of Smyrna",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Martyrium S. Polycarpi, in Acta martyrum selecta (ed. Oscar von Gebhardt)",
+   "author": "Church of Smyrna",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "Against Heresies I.27, III.3.4 and V.33.4; the letters to Florinus and to Victor",
+   "author": "Irenaeus of Lyon",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Letters to Polycarp, to the Smyrnaeans and to the Ephesians",
+   "author": "Ignatius of Antioch",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Church History III.36, IV.14, V.23 and V.24, with Irenaeus's letter to Victor",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men, chapter 17",
+   "author": "Jerome",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "The Martyrdom of Pionius, chapter 2, in Ruinart's Acta martyrum sincera",
+   "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Early in the second century",
+   "headline": "Bishop of Smyrna, and a friend of Ignatius",
+   "lines": [
+    {
+     "when": "Date unknown",
+     "text": "Made bishop of the church in Smyrna: by apostles in Asia, Irenaeus says; Tertullian says the church of Smyrna's records name John; Eusebius says those who had seen and heard the Lord; Jerome says John ordained him.",
+     "reference": "Irenaeus, Against Heresies III.3.4; Tertullian, The Prescription against Heretics 32; Eusebius, Church History III.36.1; Jerome, Lives of Illustrious Men 17",
+     "note": "The writers give four answers, each in its own voice; the brief says only that he was bishop.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "Ignatius of Antioch, a prisoner on his way to Rome, writes from Smyrna, sending love to Polycarp.",
+     "reference": "Ignatius, Epistle to the Ephesians 21"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "Ignatius greets the church of Smyrna and its bishop, Polycarp, and tells the Smyrnaeans to follow the bishop. He writes to them by Burrhus, whom they had sent with him, and greets by name the house of Tavias, Alce, Daphnus and Eutecnus.",
+     "reference": "Ignatius, Epistle to the Smyrnaeans 8, 12 and 13"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "Ignatius writes to Polycarp from Troas: he has seen proof that his mind is fixed in God as on a rock that cannot move, and has seen his blameless face. He asks him to call a council and send a messenger to Syria, and to write to the nearby churches.",
+     "reference": "Ignatius, Epistle to Polycarp 1, 7 and 8"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "In the same letter Ignatius tells him to stand firm like an anvil under the hammer, to guard unity, to look after widows, not to look down on slaves, and to see that marriages are made with the bishop's approval.",
+     "reference": "Ignatius, Epistle to Polycarp 1, 3, 4 and 5"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He greets Attalus and the wife of Epitropus and her household by name.",
+     "reference": "Ignatius, Epistle to Polycarp 8"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Eusebius says Ignatius wrote above all to Polycarp, whom he knew as a man like the apostles, and commended the church of Antioch to his care.",
+     "reference": "Eusebius, Church History III.36.10",
+     "note": "Told by a later writer."
+    },
+    {
+     "when": "Early in the second century",
+     "text": "Polycarp and the presbyters with him write to the church at Philippi, which had invited him to write about righteousness. He says he writes only because they asked, and that neither he nor anyone like him can match the wisdom of Paul.",
+     "reference": "Polycarp, Epistle to the Philippians, opening and 3"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He praises the Philippians for escorting those bound in chains, and says that people are saved by grace, not by works, by the will of God through Jesus Christ.",
+     "reference": "Polycarp, Epistle to the Philippians 1"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He rests his counsel on faith in the God who raised Jesus Christ from the dead, who will come as judge of the living and the dead, and who will raise those who do his will. He tells them not to pay back evil for evil.",
+     "reference": "Polycarp, Epistle to the Philippians 2"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells them to keep from the love of money, and gives counsel to wives and widows.",
+     "reference": "Polycarp, Epistle to the Philippians 4"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells deacons to be blameless, as servants of God and Christ, and young men to be blameless and to obey the elders and deacons.",
+     "reference": "Polycarp, Epistle to the Philippians 5"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells the elders to be merciful, to bring back those who stray, to visit the sick, to care for widows, orphans and the poor, and to forgive as they ask to be forgiven.",
+     "reference": "Polycarp, Epistle to the Philippians 6"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "The letter warns against those who deny that Jesus Christ came in the flesh or say there is no resurrection or judgment, and calls its readers back to the word handed down from the beginning.",
+     "reference": "Polycarp, Epistle to the Philippians 7"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells them to hold to Christ as their hope and to copy his patience, and points to the endurance they saw in Ignatius, Zosimus and Rufus, and in Paul and the other apostles.",
+     "reference": "Polycarp, Epistle to the Philippians 8 and 9"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells them to be firm in the faith, to look down on no one, and to give to the poor without putting it off.",
+     "reference": "Polycarp, Epistle to the Philippians 10",
+     "note": "This chapter survives only in a Latin version."
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He grieves over Valens, once a presbyter at Philippi, and his wife, tells the church to keep from greed, and asks it to call them back rather than treat them as enemies.",
+     "reference": "Polycarp, Epistle to the Philippians 11",
+     "note": "This chapter survives only in a Latin version."
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells them that Paul boasted of the Philippians in the churches that then alone knew the Lord, when the church of Smyrna did not yet know him.",
+     "reference": "Polycarp, Epistle to the Philippians 11",
+     "note": "This chapter survives only in a Latin version."
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He tells them to be angry and not sin, and to pray for rulers and for those who persecute and hate them.",
+     "reference": "Polycarp, Epistle to the Philippians 12",
+     "note": "This chapter survives only in a Latin version."
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He sends the Philippians the letters of Ignatius written to him and his church, and all the others he has, and promises to carry their letter to Syria if he finds an opportunity.",
+     "reference": "Polycarp, Epistle to the Philippians 13"
+    },
+    {
+     "when": "Early in the second century",
+     "text": "He sends the letter by Crescens, whom he commends, and asks the Philippians to honor Crescens's sister when she comes.",
+     "reference": "Polycarp, Epistle to the Philippians 14",
+     "note": "The end of the letter survives only in a Latin version."
+    },
+    {
+     "when": "Date unknown",
+     "text": "Irenaeus says Polycarp also wrote letters to the neighboring churches, to strengthen them, and to some of the brothers, to warn and urge them. Only the letter to Philippi survives.",
+     "reference": "Irenaeus, letter to Florinus"
+    }
+   ]
+  },
+  {
+   "when": "In the time of Anicetus, bishop of Rome",
+   "headline": "A visit to Rome, and a boy who listened",
+   "witness": "Irenaeus of Lyon, who heard him as a boy",
+   "lines": [
+    {
+     "when": "Date unknown",
+     "text": "In Lower Asia, the boy Irenaeus hears him teach, and later can still describe the place where he sat, how he came and went, and how he spoke of John and the others who had seen the Lord. He told what he had heard from them of the Lord's miracles and teaching, as he had it from eyewitnesses, in harmony with the Scriptures.",
+     "reference": "Irenaeus, letter to Florinus"
+    },
+    {
+     "when": "In the time of Anicetus",
+     "text": "At Rome, he and Anicetus cannot persuade each other: Polycarp keeps what he had kept with John and the other apostles, and Anicetus the customs of the presbyters before him. They share communion, Anicetus gives place to him at the Lord's Supper in the church, as a mark of respect, and they part in peace.",
+     "reference": "Irenaeus, letter to Victor, in Eusebius, Church History V.24.16 to 17",
+     "note": "Irenaeus does not name the feast here, and what Anicetus conceded is read two ways: that Polycarp led the Lord's Supper, or that Anicetus gave place to him."
+    },
+    {
+     "when": "In the time of Anicetus",
+     "text": "Eusebius says Polycarp, still alive, was at Rome and talked with Anicetus about the day of the Easter feast. Jerome says he went to Rome over the day of the Passover, under Antoninus Pius.",
+     "reference": "Eusebius, Church History IV.14.1; Jerome, Lives of Illustrious Men 17",
+     "note": "Irenaeus gives no reason for the visit; the reason is Jerome's alone."
+    },
+    {
+     "when": "In the time of Anicetus",
+     "text": "At Rome he turns many away from the heretics to the church, Valentinus and Marcion among them, proclaiming the one truth he had received from the apostles.",
+     "reference": "Irenaeus, Against Heresies III.3.4"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Marcion meets him and asks whether he knows him; Polycarp answers that he knows him, the first-born of Satan.",
+     "reference": "Irenaeus, Against Heresies III.3.4",
+     "note": "Irenaeus does not say where they met; Jerome, writing long after, puts it at Rome."
+    },
+    {
+     "when": "Date unknown",
+     "text": "Irenaeus says there are those who heard from Polycarp that John went to bathe at Ephesus and ran out of the bathhouse without bathing when he saw Cerinthus inside.",
+     "reference": "Irenaeus, Against Heresies III.3.4"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Irenaeus calls Papias a hearer of John and a companion of Polycarp.",
+     "reference": "Irenaeus, Against Heresies V.33.4"
+    },
+    {
+     "when": "Late in the second century",
+     "text": "Irenaeus writes to Florinus, who had been a fellow pupil of Polycarp, and rejects his teaching. Polycarp, he says, would have stopped his ears and cried out, as he often did, asking God for what times he had kept him.",
+     "reference": "Irenaeus, letter to Florinus"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown; a great Sabbath, the second day of the month Xanthicus",
+   "headline": "Hunted, tried and put to death at Smyrna",
+   "witness": "The church of Smyrna, in its own account of his death",
+   "lines": [
+    {
+     "when": "Date unknown",
+     "text": "The church says Polycarp's martyrdom sealed and ended the persecution, and that he waited to be handed over, as the Lord did.",
+     "reference": "Martyrdom of Polycarp 1"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Other Christians are torn with scourges, and those sent to the wild beasts suffer dreadful tortures.",
+     "reference": "Martyrdom of Polycarp 2"
+    },
+    {
+     "when": "Date unknown",
+     "text": "In a time of persecution, Germanicus fights the wild beasts in the stadium, and the crowd cries out against the atheists, meaning the Christians, and for Polycarp to be sought out.",
+     "reference": "Martyrdom of Polycarp 3"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Quintus, a Phrygian who had pushed himself and others to come forward, loses heart at the sight of the beasts and sacrifices; the church says it does not praise those who give themselves up.",
+     "reference": "Martyrdom of Polycarp 4"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Polycarp first means to stay in the city, but most urge him to leave, and he goes to a country house nearby, where he prays night and day for all people and for the churches.",
+     "reference": "Martyrdom of Polycarp 5"
+    },
+    {
+     "when": "Date unknown",
+     "text": "The church says he saw his pillow on fire in a vision and told those with him that he must be burned alive.",
+     "reference": "Martyrdom of Polycarp 5",
+     "note": "A wonder, in the church's own report."
+    },
+    {
+     "when": "Date unknown",
+     "text": "He moves to another house. The searchers seize two young servants, and one confesses under torture. The church says he could not stay hidden, since those who betrayed him were of his own household.",
+     "reference": "Martyrdom of Polycarp 6",
+     "note": "The Greek word can mean slave boys or young servants."
+    },
+    {
+     "when": "Friday evening, the day of the preparation",
+     "text": "Police and horsemen find him. He could have escaped, but says that the will of God be done, has food and drink set before them, and prays for two hours; many are sorry they came against so godly an old man.",
+     "reference": "Martyrdom of Polycarp 7"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "He is brought into the city on a donkey. Herod, the Irenarch, a local officer, and his father Nicetes urge him in their carriage to say Lord Caesar and sacrifice, then throw him out, and he hurts his leg.",
+     "reference": "Martyrdom of Polycarp 8"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "As he enters the stadium, the church says, a voice from heaven tells him to be strong and be a man; no one saw the speaker, but the brothers there heard it.",
+     "reference": "Martyrdom of Polycarp 9",
+     "note": "A wonder, in the church's own report."
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The proconsul asks whether he is Polycarp, tells him to think of his age, and calls on him to swear and to say, Away with the atheists. Polycarp looks sternly at the crowd, waves his hand toward them, and with a groan looks up to heaven and says it himself.",
+     "reference": "Martyrdom of Polycarp 9"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The proconsul promises to free him if he will swear and revile Christ. He answers that he has served Christ eighty-six years.",
+     "reference": "Martyrdom of Polycarp 9",
+     "note": "The Greek counts years of serving Christ. The old Latin version reads eighty-six as his age, and Michael the Syrian, about a thousand years later, as years as bishop; the brief gives no age."
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "He says he is a Christian, and offers to explain Christian teaching on a day the proconsul names. He says Christians are taught to give due honor to the authorities God has set.",
+     "reference": "Martyrdom of Polycarp 10"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "Threatened with beasts and then with fire, he answers that the proconsul threatens a fire that burns for an hour, and does not know the fire of the coming judgment and of eternal punishment, kept for the ungodly.",
+     "reference": "Martyrdom of Polycarp 11"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The proconsul is amazed, and sends his herald to call out three times in the stadium that Polycarp has confessed he is a Christian.",
+     "reference": "Martyrdom of Polycarp 12"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The crowd of pagans and Jewish residents of Smyrna cries that he is the teacher of Asia and the overthrower of their gods. Philip the Asiarch will not loose a lion, since the beast shows are over, so they call for him to be burned alive.",
+     "reference": "Martyrdom of Polycarp 12",
+     "note": "The church says the Jewish residents were especially eager and helped gather wood for the fire. The charge is the church's own."
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "At the stake they go to nail him. He asks them to leave him as he is, since the one who gives him strength to bear the fire will let him stay still without nails.",
+     "reference": "Martyrdom of Polycarp 13"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "He prays aloud, thanking God that he is counted worthy of this day and hour, to have a share among the martyrs in the cup of Christ, for the rising to eternal life of soul and body.",
+     "reference": "Martyrdom of Polycarp 14"
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The church says the fire took the shape of an arch, like a ship's sail filled with wind, around his body, and that he looked not like burning flesh but like bread baking or gold and silver glowing in a furnace, with a sweet smell like incense.",
+     "reference": "Martyrdom of Polycarp 15",
+     "note": "A wonder, in the church's own report; it names no eyewitness."
+    },
+    {
+     "when": "The great Sabbath",
+     "text": "The church says the fire does not consume his body, and an executioner pierces him with a dagger; so much blood comes out that the fire goes out.",
+     "reference": "Martyrdom of Polycarp 16",
+     "note": "A wonder, in the church's own report. Some copies add a dove coming out; Eusebius's text lacks it, and Gebhardt's Greek brackets it as doubtful."
+    },
+    {
+     "when": "After his death",
+     "text": "Nicetes asks the governor not to give up the body, lest they leave the crucified one and start worshiping this man. The church answers that it worships Christ as the Son of God and loves the martyrs as his followers.",
+     "reference": "Martyrdom of Polycarp 17"
+    },
+    {
+     "when": "After his death",
+     "text": "The church says the centurion, seeing the strife stirred up by the Jewish residents, burns the body. The church takes up his bones and lays them in a fitting place, where it hopes to gather on the birthday of his martyrdom.",
+     "reference": "Martyrdom of Polycarp 18",
+     "note": "The charge against the Jewish residents is the church's own."
+    },
+    {
+     "when": "After his death",
+     "text": "The church counts him the twelfth martyred in Smyrna, those of Philadelphia included, and says that even the pagans speak of him everywhere. It says his endurance overcame the unjust governor and won him the crown of immortality.",
+     "reference": "Martyrdom of Polycarp 19"
+    },
+    {
+     "when": "After his death",
+     "text": "The church sends its account to the church at Philomelium, which had asked for it, by its brother Marcus, and asks that it be sent on to the brethren farther away. Evarestus wrote it.",
+     "reference": "Martyrdom of Polycarp 20"
+    },
+    {
+     "when": "Date unknown",
+     "text": "The account dates his death to the second day of the month Xanthicus, on the great Sabbath, at the eighth hour, with Statius Quadratus as proconsul. It gives no year.",
+     "reference": "Martyrdom of Polycarp 21; Eusebius, Church History IV.14.10 and IV.15; Jerome, Lives of Illustrious Men 17",
+     "note": "Later writers differ on the reign. Eusebius puts it under Marcus Aurelius; Jerome, in the Lives, under Marcus Antoninus and Lucius Aurelius Commodus, and in his Chronicle in the seventh year of Marcus; Socrates under Gordian; one Syriac chronicle under Trajan.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "About 180 to about 250",
+   "headline": "Remembered by those near his time",
+   "lines": [
+    {
+     "when": "About 180",
+     "text": "Irenaeus says he lived a very long time and died a very old man, having always taught what he had learned from the apostles, as all the churches of Asia, and those who followed him as bishop, bear witness.",
+     "reference": "Irenaeus, Against Heresies III.3.4"
+    },
+    {
+     "when": "About 180",
+     "text": "Irenaeus calls him a more steadfast witness of truth than Valentinus, Marcion and the rest of the heretics, and commends his letter to the Philippians.",
+     "reference": "Irenaeus, Against Heresies III.3.4"
+    },
+    {
+     "when": "About 190",
+     "text": "Victor becomes bishop of Rome, in the tenth year of Commodus.",
+     "reference": "Eusebius, Church History V.22"
+    },
+    {
+     "when": "About 190",
+     "text": "Victor, bishop of Rome, tries to cut off the churches of Asia over the Easter date. Eusebius says the churches of Asia, by an older tradition, kept the feast on the fourteenth day of the moon, and ended their fast on that day whatever day of the week it fell.",
+     "reference": "Eusebius, Church History V.23.1 and V.24.9",
+     "note": "Eusebius says this of Asia in Victor's time; no old source says which day or fast Polycarp himself kept."
+    },
+    {
+     "when": "About 190",
+     "text": "Polycrates, bishop of Ephesus, writing to Victor, names Polycarp of Smyrna, bishop and martyr, among the great lights of Asia.",
+     "reference": "Eusebius, Church History V.24.2 to 7"
+    },
+    {
+     "when": "About 190",
+     "text": "Irenaeus, writing for the brethren in Gaul, warns Victor not to cut off whole churches for keeping an old custom. He says the quarrel is over the day and over the way of fasting, that Polycarp and Anicetus kept communion though they differed, and that no one was ever cast out for this. Eusebius calls Irenaeus a peacemaker in this matter.",
+     "reference": "Eusebius, Church History V.24.11 to 18"
+    },
+    {
+     "when": "About 200",
+     "text": "Tertullian says the church of Smyrna records that John placed Polycarp there.",
+     "reference": "Tertullian, The Prescription against Heretics 32"
+    },
+    {
+     "when": "Date unknown",
+     "text": "Copyists pass on his church's account: Gaius from the copy of Irenaeus, Socrates at Corinth, and Pionius.",
+     "reference": "Martyrdom of Polycarp 22",
+     "note": "A later note, not part of the church's letter."
+    },
+    {
+     "when": "About 250",
+     "text": "In the persecution under Decius, an account from Smyrna dates the arrest of its elder Pionius to the birthday of the blessed martyr Polycarp.",
+     "reference": "Martyrdom of Pionius 2"
+    }
+   ]
+  },
+  {
+   "when": "From the fourth century on",
+   "headline": "Copied, quoted and carried on",
+   "lines": [
+    {
+     "when": "Early in the fourth century",
+     "text": "Eusebius copies most of the church's account into his Church History, and says he died when great persecutions were stirring Asia. He notes that the letter to the Philippians uses the First Letter of Peter, and cites it as witness to Ignatius's letters.",
+     "reference": "Eusebius, Church History III.36.13, IV.14.9 and IV.15"
+    },
+    {
+     "when": "Early in the fourth century",
+     "text": "Eusebius joins the martyrdom of Pionius to his, in the same period.",
+     "reference": "Eusebius, Church History IV.15.46 to 47",
+     "note": "Pionius's own account sets his arrest under Decius, about 250.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "About 380",
+     "text": "Jerome's Chronicle names Polycarp among John's famous hearers. It says Polycarp came to Rome under Anicetus and set many right from heretical error, and that in the seventh year of Marcus, when persecution arose in Asia, he and Pionius were martyred.",
+     "reference": "Jerome, Chronicle",
+     "note": "Pionius is joined to him here as in Eusebius.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "About 392",
+     "text": "Jerome writes that he was a pupil of John and that John ordained him bishop of Smyrna; that he went to Rome over the day of the Passover and led many back from Marcion and Valentinus; and that his letter to the Philippians is still read in the meetings in Asia.",
+     "reference": "Jerome, Lives of Illustrious Men 17"
+    },
+    {
+     "when": "Date unknown",
+     "text": "A later account of the martyrdom of Ignatius says he hurried to see Polycarp, once his fellow pupil of John. Later letters written under Ignatius's name carry greetings to Polycarp and commend churches to him.",
+     "reference": "Martyrdom of Ignatius 3; later letters under Ignatius's name, to the Antiochians 13, to Hero and to the Philippians 14",
+     "note": "Written later than Ignatius."
+    },
+    {
+     "when": "Fifth century",
+     "text": "Socrates says Polycarp kept Easter on the fourteenth day of the moon, by the usage of Smyrna, and kept communion with Anicetus, and that he died under Gordian.",
+     "reference": "Socrates, Church History V.22",
+     "note": "Socrates's reign for his death is Contested."
+    },
+    {
+     "when": "Fifth century",
+     "text": "Sozomen says Victor, bishop of Rome, and Polycarp came to a very wise decision on the Easter question, to keep the feast each by their own custom without breaking communion.",
+     "reference": "Sozomen, Church History VII.19",
+     "note": "Irenaeus names Anicetus, not Victor."
+    },
+    {
+     "when": "Fifth century",
+     "text": "Prosper carries on Jerome's Chronicle: Polycarp came to Rome under Anicetus and set many right, and he was martyred with Pionius.",
+     "reference": "Prosper of Aquitaine, Chronicle",
+     "confidence": "Contested"
+    },
+    {
+     "when": "Date unknown",
+     "text": "The old Latin version of his church's account reads the eighty-six years as his age.",
+     "reference": "Martyrdom of Polycarp, old Latin version 9"
+    },
+    {
+     "when": "725",
+     "text": "Bede carries on the visit to Rome, where Polycarp cleansed many corrupted by Valentinus and Cerdo, and his martyrdom with Pionius.",
+     "reference": "Bede, Greater Chronicle"
+    },
+    {
+     "when": "Eighth and ninth centuries",
+     "text": "The Syriac chronicle to 724 says Polycarp and Papias were martyred when persecution arose in Asia. The chronicle to 846 names him a disciple of John, ordained by the holy apostles. It says Trajan ordered him burned, and that the flame of the pyre stood like an arch over his head. It later names him among the many martyred under Marcus Aurelius and Lucius Verus, and says he ruled for seventy years.",
+     "reference": "Chronicles to 724 and to 846, in Chronica minora (Guidi)",
+     "note": "They disagree with the earlier sources and with each other.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "Ninth century",
+     "text": "Photius reads Polycarp's letter to the Philippians and finds it full of good advice, clear and simple.",
+     "reference": "Photius, Library 126"
+    },
+    {
+     "when": "Late twelfth century",
+     "text": "Michael the Syrian says Polycarp came to Rome under Anicetus, answered Marcion, and was 120 years old at his martyrdom, with 86 of them as bishop. He also names a Polycarp, bishop of Ephesus, who refused Victor.",
+     "reference": "Michael the Syrian, Chronicle",
+     "confidence": "Contested"
+    }
+   ]
+  }
+ ]
+}

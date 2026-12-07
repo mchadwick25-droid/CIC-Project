@@ -77,7 +77,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - Only Rome's side of the quarrel at Corinth survives.
 - The old sources give no year for Rome's letter, for Ignatius's journey or for Polycarp's death.
 - Pliny calls two slave women ministrae, servers. Whether that was a title is not known.
-- The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.
+- The Teaching of the Twelve Apostles was found at Constantinople in 1873, in a volume of manuscripts dated 1056. No one knows who wrote it, or where, or when.
 - Eusebius kept the letter of Vienne and Lyon, and most of what we have of Dionysius, Irenaeus and Polycrates, more than a century after they wrote.
 - Celsus's charges survive only as Origen quotes them in his answer; he names no place or year.
 - The old list of books that bars the Shepherd from public reading says Hermas wrote it very lately, in the list's own times. Who wrote the list is unknown.

@@ -105,3 +105,15 @@ def test_a_file_moved_onto_a_live_surface_from_outside_is_in_scope(repo):
     _git(repo, "mv", "notes/draft.py", "engine/draft.py")
     _git(repo, "commit", "-q", "-m", "promote")
     assert {p.name for p in clc.changed_files(repo, "main")} == {"draft.py"}
+
+
+def test_world_codes_come_from_git_when_a_sparse_checkout_holds_only_records_worlds(repo):
+    (repo / "records" / "syr").mkdir(parents=True)
+    (repo / "records" / "syr" / "a.md").write_text("x\n", encoding="utf-8")
+    (repo / "records" / "worlds").mkdir()
+    (repo / "records" / "worlds" / "syr.yaml").write_text("x: 1\n", encoding="utf-8")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "records")
+    (repo / "records" / "syr" / "a.md").unlink()
+    (repo / "records" / "syr").rmdir()
+    assert clc._world_codes() == ["syr"]

@@ -8368,3 +8368,39 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **Ruling.** Mark: "B".
 
 **What changed.** `Brief-Kit/checks/blind-comparison.md` moved to `Archive/Church-Family-Tree-Brief-Kit-blind-comparison-2026-12-07/`. Its lines came out of `Brief-Kit/Kit.md` (the checks list, Part 3 step 6, the bar's list of checks, and the tier line), `Brief-Kit/kinds/river.md` (its steps), `Brief-Kit/roles/project-manager.md` (the watch and the drafts page) and `Stage-Two-Kit/Kit.md` (section 5). The grade stays as the one trend measure. The tier samples in `Brief-Kit/reference/` stay: a brief is still judged against the sample of its tier. Not changed: the unused `Brief-Engine/` (its side-by-side step goes with it when it is archived) and the audit trail.
+
+## 2026-12-07 — Card, card check and release for the five finished briefs, as one batch (Mark)
+
+**What came to Mark.** Relayed by the parent coordinator, then put to Mark in the close-out session: the card, card check and release (`Engine/steps/card.md`, `card-check.md`, `release.md`) for the five finished briefs as one batch — Syriac (Edessa and Nisibis), Scattered Households, Alexandria, Montanism and Polycarp — on a fresh branch from `main`, one pull request into `main` merged when CI is green, `live` untouched, stopping before any recording (a paid run). A change the checker did not word, or a content failure in a brief or card, stops that brief's release and goes to Mark.
+
+**Ruling.** Mark: "A" (to the parent coordinator), then, asked to confirm in the close-out session: "Yes". This is his word for releasing these five under `release.md` (proving).
+
+## 2026-12-07 — Three facts the card checks left to Mark (Mark)
+
+**What came to Mark.** (1) Polycarp's tree years, now 110 to 155, active 155: 155 is a modern reckoning; the old sources give Eusebius's reign of Marcus Aurelius (161 to 180) or about 167 by Jerome's Chronicle, and no year for his start. Recommended: `end` and `activeYear` 167, from Jerome's Chronicle; `start` stays 110 as a placement. (2) Montanism's `end`, set by the card hand to 799: Theophanes puts the last forced baptism and burning under Leo III (717 to 741). Recommended: 741. (3) Scattered Households' `sourcing` note calls Ignatius's letters "one contested corpus" in "a genuine, unresolved scholarly dispute", a modern judgment. Recommended: drop it, so the sentence reads "…but its most vivid material leans on the seven letters of Ignatius of Antioch."
+
+**Ruling.** Mark: "Follow all recomondaions". All three as recommended.
+
+## 2026-12-07 — Scattered Households: two census sentences (Mark)
+
+**What came to Mark.** Applying the card check's passed entry-field changes left two problems the checker did not word: the new Clement voice says "Clement", but the validator needs "Clement of Rome", the name in the entry's people; and the legacy paragraph still opened "The apostolic texts themselves gained authority in much the same way" after the sentence it referred to was cut. Proposed: end the voice "…written through Clement of Rome."; drop the dangling sentence and read "Carried by travelers from city to city, letters bound scattered households together…".
+
+**Ruling.** Mark: "Yes, both".
+
+## 2026-12-07 — Polycarp's sourcing note: a scholars' judgment dropped (Mark)
+
+**What came to Mark.** The card check passed taking the chapter-13 view out of Polycarp's `sourcing` note but gave no new words; the release left "His letter is accepted as his own.", itself a modern scholars' judgment. Recommended: drop the sentence.
+
+**Ruling.** Mark: "Yes, drop it".
+
+## 2026-12-07 — The five briefs released without their notes pages (Mark)
+
+**What came to Mark.** The five briefs, cards and tree pages passed the release checks. Their notes pages, the first the tree has had, failed the live-site commentary check: the "Told elsewhere" table prints census ids, not names (from the locked `Engine/checks/build_notes.py`); the handovers put research row numbers and engine notes in the page text; and some handover spellings are British. Recommended: release the five briefs now without notes pages (a tree page links its notes only when the file exists), and make the notes pages their own job, an engine change order for `build_notes.py` and a mend of the five handovers.
+
+**Ruling.** Mark: "A, release now". The notes pages are logged in `Open-Gaps.md` ("The first notes pages fail the live-site check", 2026-12-07).
+
+## 2026-12-07 — Scattered Households: the card-back summary waits for its recording (Mark)
+
+**What came to Mark.** On pull request #1945 the engine test `engine/m2/tests/test_card_back_audio.py` failed: the card check passed a new Representative summary for Scattered Households (Chloe), and her card-back recording was made from the old one. A new recording is a paid run. Recommended: keep the live summary for this release, and send the passed summary out with a new clip once Mark approves that recording.
+
+**Ruling.** Mark: "a". The entry's `entry.summary` stays as it is live; the passed summary is logged in `Open-Gaps.md` ("Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).

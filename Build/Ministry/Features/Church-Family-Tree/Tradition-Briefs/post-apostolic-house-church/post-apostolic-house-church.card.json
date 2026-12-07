@@ -1,0 +1,1287 @@
+{
+ "shortDescription": "Scattered Households is the tree's own name for the Christian churches of the second century, spread through the cities of the Roman Empire. They gave thanks over bread and a cup on Sunday, shared what they had with those in need, held together by letters, and many died rather than curse Christ.",
+ "briefSources": [
+  {
+   "title": "Pliny's letter to Trajan, in Latin",
+   "author": "Pliny the Younger",
+   "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
+  },
+  {
+   "title": "Church History, Books III to V, in English, with Pliny's letter in an editor's note",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "The Teaching of the Twelve Apostles (the Didache), in English",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
+  },
+  {
+   "title": "Rome's letter to Corinth, Ignatius's letters, Polycarp's letter, Smyrna's letter on Polycarp's death, the Letter to Diognetus, Justin's two Apologies, the trial of Justin and his companions, and Irenaeus's Against Heresies, in English",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "First Apology, in Greek",
+   "author": "Justin Martyr",
+   "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+  },
+  {
+   "title": "Rome's letter to Corinth, the closing chapters, in English",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "The Shepherd, in English",
+   "author": "Hermas",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "The trial of Justin and his companions, and Smyrna's letter on Polycarp's death, in Greek",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "The Letter to Diognetus, in Greek",
+   "file": "cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt"
+  },
+  {
+   "title": "Apology, in English from the Syriac",
+   "author": "Aristides of Athens",
+   "file": "cic/texts/aristides_apology-syriac-grc-eng_harris-robinson1893.txt"
+  },
+  {
+   "title": "The Muratorian list of books, in Latin",
+   "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt"
+  },
+  {
+   "title": "Festal Letter 39, in English",
+   "author": "Athanasius of Alexandria",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "The True Word, in the words Origen keeps in Against Celsus, in English",
+   "author": "Celsus",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "Under the emperor Domitian",
+   "headline": "The grandsons of Jude stand before the emperor",
+   "witness": "Hegesippus, in the words Eusebius keeps",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Hegesippus says the grandsons of Jude, said to be the Lord's brother, were still living. They were brought before the emperor Domitian. They owned only thirty-nine acres of land, and they showed their hands, hardened by constant work. Afterward they led the churches, as witnesses and as the Lord's relatives.",
+     "reference": "Eusebius, Church History III.20, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 16866-16869, 16882-16883, 16905-16906, 16919-16921, 16938",
+     "note": "Hegesippus wrote after the time of Anicetus, bishop of Rome; Eusebius keeps his words."
+    }
+   ]
+  },
+  {
+   "when": "In Clement's time, Irenaeus says",
+   "headline": "Corinth removes some of its elders, and Rome's church writes to Corinth",
+   "witness": "The letter of Rome's church, the only side of the quarrel that survives",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The letter opens: the church of God that lives as a stranger at Rome, to the church of God that lives as a stranger at Corinth.",
+     "reference": "1 Clement, opening, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 519-520"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome's letter says sudden troubles at Rome have slowed it in turning to the matters at Corinth.",
+     "reference": "1 Clement 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 519-535"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome recalls how Corinth once welcomed guests generously and gave its elders their due honor. It says Corinth taught its wives to keep a clean conscience, love their husbands and run their households well, and cared day and night for the whole family of believers.",
+     "reference": "1 Clement 1-2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 541-546; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 547-550; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 564-577"
+    },
+    {
+     "when": "date unknown",
+     "text": "People of no standing, Rome says, rose against the respected, and the young against the old.",
+     "reference": "1 Clement 3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 608-615"
+    },
+    {
+     "when": "date unknown",
+     "text": "Corinth has removed some of its elders, the senior men who led the church together. Rome's letter says they served blamelessly, and blames envy and one or two persons who stirred the church against them.",
+     "reference": "1 Clement 3, 44 and 47, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 605-615, 1932-1943, 2053-2055"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome's letter argues that God sent Christ, and Christ sent the apostles. The apostles appointed bishops and deacons, the bishops' assistants, for those who would believe.",
+     "reference": "1 Clement 42, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1849-1860"
+    },
+    {
+     "when": "date unknown",
+     "text": "The apostles, Rome's letter says, foresaw strife over the bishop's office and ordered that approved men succeed them. Men appointed with the whole church's consent, who served blamelessly, cannot justly be removed.",
+     "reference": "1 Clement 44, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1916-1943"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome asks the one who caused the quarrel to say: I will leave, go wherever you want, and do what the people decide. Only let Christ's flock live at peace with its elders.",
+     "reference": "1 Clement 54, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2230-2236"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome urges that the strong not look down on the weak, nor the weak on the strong. The rich man is to provide for the poor, and the poor man to bless God for giving him someone to meet his need.",
+     "reference": "1 Clement 38, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1731-1734"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome points to the order of the old temple, where the layman is bound by the rules for laymen, and tells each believer to give thanks to God in his own place.",
+     "reference": "1 Clement 40-41, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1812, 1821-1823",
+     "note": "The letter speaks of the temple's order of priests and people. It does not here name church offices."
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome says it knows many of its own who went to prison to free others, and many who sold themselves as slaves and fed others with the price.",
+     "reference": "1 Clement 55, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2260-2265",
+     "note": "The letter gives no place or year for these acts."
+    },
+    {
+     "when": "date unknown",
+     "text": "Speaking of the apostles Peter and Paul, Rome adds that a great crowd of believers suffered insults and tortures, and that women, terribly tortured, held to their faith to the end.",
+     "reference": "1 Clement 6, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 714-725",
+     "note": "The letter names no place or year for these believers."
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter closes with a long prayer: save those of us in trouble, pity the lowly, lift the fallen, help the needy, feed the hungry, free the prisoners, raise up the weak.",
+     "reference": "1 Clement 59, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 17547-17554"
+    },
+    {
+     "when": "date unknown",
+     "text": "The prayer asks for earthly rulers health, peace, harmony and steadiness, so that they rule without wrong.",
+     "reference": "1 Clement 61, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 17588-17593"
+    },
+    {
+     "when": "date unknown",
+     "text": "Rome sends the letter by three messengers, Claudius Ephebus, Valerius Bito and Fortunatus, to be sent back quickly with news of peace.",
+     "reference": "1 Clement 59, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2395-2398"
+    },
+    {
+     "when": "\"in the time of this Clement\"",
+     "text": "Irenaeus places the letter in the time of Clement, the third after the apostles to hold the bishop's office at Rome, and calls it a most powerful letter.",
+     "reference": "Irenaeus, Against Heresies III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39823-39836",
+     "note": "Irenaeus wrote later, while Eleutherius was bishop of Rome."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "A short manual teaches the Two Ways, baptism and the thanksgiving",
+   "witness": "The Didache, or Teaching of the Twelve Apostles, a short manual whose writer, date and place are unknown",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The manual opens on the Two Ways, one of life and one of death. The way of life is first to love God, who made you, and second your neighbor as yourself.",
+     "reference": "Didache 1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12700-12708"
+    },
+    {
+     "when": "date unknown",
+     "text": "It tells its readers to bless those who curse them, to pray for their enemies, and to fast for those who persecute them.",
+     "reference": "Didache 1, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 12712"
+    },
+    {
+     "when": "date unknown",
+     "text": "It forbids killing a child by abortion, or killing a newborn.",
+     "reference": "Didache 2, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12757-12759"
+    },
+    {
+     "when": "date unknown",
+     "text": "The manual tells its readers to share all things with a brother, and not to call them their own.",
+     "reference": "Didache 4, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 12827"
+    },
+    {
+     "when": "date unknown",
+     "text": "Parents are to teach their children to fear God from their youth. Masters are not to give orders in anger to a slave, man or woman, who hopes in the same God, and slaves are to obey their masters with respect and fear.",
+     "reference": "Didache 4, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12829-12835"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the assembly the readers confess their wrongs, and they do not come to prayer with a bad conscience.",
+     "reference": "Didache 4, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12839-12843"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the manual, newcomers are taught the Two Ways first. Then they fast for a day or two, and are baptized in the name of the Father, the Son and the Holy Spirit, in living water, or in other water if there is none.",
+     "reference": "Didache 7, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12910-12926"
+    },
+    {
+     "when": "date unknown",
+     "text": "The readers fast on Wednesday and Friday and pray the Lord's Prayer three times a day.",
+     "reference": "Didache 8, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12937-12945"
+    },
+    {
+     "when": "date unknown",
+     "text": "The manual's prayers of thanksgiving, the eucharist, come first over the cup, then over the broken bread. As the bread was scattered over the hills and gathered into one, they pray, so may the church be gathered into God's kingdom. Only the baptized may eat or drink of it.",
+     "reference": "Didache 9, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12960-12970"
+    },
+    {
+     "when": "date unknown",
+     "text": "After the meal a prayer asks that grace come and this world pass away; whoever is holy is to come, and whoever is not is to repent. The prophets may give thanks as long as they wish.",
+     "reference": "Didache 10, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12991-12999"
+    },
+    {
+     "when": "date unknown",
+     "text": "The manual's readers are to appoint their own bishops and deacons, and to test the traveling apostles who come to them. An apostle who stays three days, or asks for money, is a false prophet.",
+     "reference": "Didache 11 and 15, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13018-13022, 13112-13116"
+    },
+    {
+     "when": "date unknown",
+     "text": "The readers are to help a traveler as much as they can. One who wants to settle and has a trade must work for his food; one who will not work is making a living from Christ.",
+     "reference": "Didache 12, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13047-13051"
+    },
+    {
+     "when": "date unknown",
+     "text": "The first share of wine, grain, cattle and sheep goes to the prophets, whom the manual calls the readers' high priests.",
+     "reference": "Didache 13, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml line 13072"
+    },
+    {
+     "when": "date unknown",
+     "text": "Every Lord's day, the manual says, its readers gather, confess their sins, break bread and give thanks. No one at odds with a neighbor joins them until the two are reconciled.",
+     "reference": "Didache 14, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13087-13095"
+    },
+    {
+     "when": "date unknown",
+     "text": "They are to correct one another in peace, not in anger. If someone wrongs another, no one speaks to him until he repents.",
+     "reference": "Didache 15, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13116-13120"
+    },
+    {
+     "when": "date unknown",
+     "text": "The manual says: if you can bear the whole yoke of the Lord, you will be perfect; if you cannot, do what you can. It tells its readers to keep well away from meat offered to idols.",
+     "reference": "Didache 6, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12891-12897"
+    },
+    {
+     "when": "date unknown",
+     "text": "It closes by telling its readers to keep watch over their lives and to meet often, seeking what their souls need.",
+     "reference": "Didache 16, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 13137-13143"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Apostolic Constitutions, a later church order in the apostles' name, say that there are two ways, the one of life and the other of death.",
+     "reference": "Apostolic Constitutions VII, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 15927-15928",
+     "note": "The Constitutions rework older material; their writer, place and date are not given in the text."
+    }
+   ]
+  },
+  {
+   "when": "Early in the 2nd century",
+   "headline": "A Roman governor questions Christians and writes to the emperor",
+   "witness": "Pliny, the governor, a hostile outsider, in his letter to the emperor Trajan",
+   "lines": [
+    {
+     "when": "under Trajan",
+     "text": "Pliny writes that Christians of every age and rank, and of both sexes, have spread through the cities, villages and countryside of his province.",
+     "reference": "Pliny, Letters 10.96.1 and 9, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2768, 2799-2801; English, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19509-19512"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pliny does not know whether to punish the name Christian itself, or crimes that go with it. Those who confess it and hold firm, he has led away to punishment.",
+     "reference": "Pliny, Letters 10.96.2-3, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2772-2778; English, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19463-19475"
+    },
+    {
+     "when": "date unknown",
+     "text": "Some, named to Pliny by an informer, say they stopped being Christians, some as long as twenty years before, and curse Christ before him.",
+     "reference": "Pliny, Letters 10.96.6, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2786-2788; English, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19487-19491"
+    },
+    {
+     "when": "date unknown",
+     "text": "Those who have left tell Pliny they used to meet before dawn on a fixed day, sing a hymn to Christ as to a god, and bind themselves by oath against theft, robbery and adultery. Later they met again for an ordinary, harmless meal, and stopped after his order banning clubs.",
+     "reference": "Pliny, Letters 10.96.7, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2789-2795; English, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19492-19502",
+     "note": "More of this is told under Pliny the Younger."
+    },
+    {
+     "when": "date unknown",
+     "text": "To find the truth, Pliny has two slave women, called ministrae, servers, tortured. He says he found only a depraved superstition.",
+     "reference": "Pliny, Letters 10.96.8, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2795-2797; English, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19502-19506"
+    },
+    {
+     "when": "Under the emperor Trajan",
+     "text": "Trajan replies that Christians are not to be hunted out. One who denies it and proves it by praying to the Roman gods is to be pardoned.",
+     "reference": "Pliny, Letters 10.97, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 2811-2818; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19526-19530"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome's Chronicle says that Pliny, while governing a province, had put very many Christians to death, and, alarmed at their numbers, asked Trajan what to do.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42246-42250",
+     "note": "Jerome wrote nearly three centuries later."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Ignatius, bishop of Antioch, writes to the churches on his way to Rome as a prisoner",
+   "witness": "Ignatius, in his own letters",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Ignatius writes that he has come bound from Syria for the common name and hope, and hopes to fight with beasts at Rome.",
+     "reference": "Ignatius, To the Ephesians 1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4700-4704"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Ignatius travels through Asia under the strictest military guard, encouraging the churches of each city where he stops.",
+     "reference": "Eusebius, Church History III.36.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 19945-19962",
+     "note": "Eusebius's later account."
+    },
+    {
+     "when": "date unknown",
+     "text": "From Syria to Rome, he says, he fights with beasts by land and sea, night and day, chained to ten leopards, which he explains means a squad of soldiers. Even when they are treated kindly, they grow worse.",
+     "reference": "Ignatius, To the Romans, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7083-7090"
+    },
+    {
+     "when": "date unknown",
+     "text": "To the church at Rome he writes: I am God's wheat. Let the beasts' teeth grind me, so that I may be found Christ's pure bread.",
+     "reference": "Ignatius, To the Romans, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7040-7042",
+     "note": "More of this is told under Ignatius of Antioch."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ignatius writes from Smyrna, and later from Troas. He urges each church to act as one: its bishop presiding in the place of God, its elders in the place of the apostles' council, with its deacons.",
+     "reference": "Ignatius, To the Magnesians 15 and 6, To Polycarp 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 6219-6223, 5851-5856, 8854-8855"
+    },
+    {
+     "when": "date unknown",
+     "text": "A proper thanksgiving, Ignatius writes, is one the bishop leads, or one he entrusts to another. Where the bishop is, there let the people be.",
+     "reference": "Ignatius, To the Smyrnaeans 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8274-8289"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes to Ephesus of breaking one bread, the medicine of immortality, the cure that keeps us from dying.",
+     "reference": "Ignatius, To the Ephesians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5547-5550"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes to Magnesia of no longer keeping the Sabbath, but living by the Lord's day, on which our life rose again through Christ.",
+     "reference": "Ignatius, To the Magnesians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5964-5970"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells Tralles that Jesus was truly born, ate and drank, was truly persecuted under Pontius Pilate, truly crucified and died, and was truly raised from the dead.",
+     "reference": "Ignatius, To the Trallians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 6617-6620"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says of teachers who hold otherwise that they care nothing for love: not for widow, orphan or oppressed, prisoner or free, hungry or thirsty. They stay away from the thanksgiving and from prayer, because they do not confess it as the flesh of our Savior Jesus Christ.",
+     "reference": "Ignatius, To the Smyrnaeans, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8184-8224"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the church at Philadelphia not to listen to anyone who preaches the Jewish law to them. It is better, he says, to hear Christian teaching from a circumcised man than Judaism from an uncircumcised one.",
+     "reference": "Ignatius, To the Philadelphians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7629-7632"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that when he was with the Philadelphians he cried out in a loud voice: hold to the overseer, the elders and the helpers. Some suspected, he says, that he said this because he already knew of the split some among them had caused.",
+     "reference": "Ignatius, To the Philadelphians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7717-7720"
+    },
+    {
+     "when": "date unknown",
+     "text": "He has heard some say: if I do not find the Gospel in the old records, I will not believe it. To them he says that his records are Jesus Christ.",
+     "reference": "Ignatius, To the Philadelphians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7784-7786"
+    },
+    {
+     "when": "date unknown",
+     "text": "He names Philo, a helper from Cilicia, and Rheus Agathopus, who have followed him from Syria. He asks that those who treated them with dishonor be forgiven.",
+     "reference": "Ignatius, To the Philadelphians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7887-7895"
+    },
+    {
+     "when": "date unknown",
+     "text": "He writes to Polycarp at Smyrna: do not neglect the widows, meet often, look for everyone by name, and do not look down on slaves, men or women. Yet let them not long to be freed with the church's money.",
+     "reference": "Ignatius, To Polycarp, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8681-8699"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells Polycarp to tell his sisters to love the Lord and be content with their husbands. Anyone who can stay unmarried may do so without boasting, and men and women who marry should do it with the overseer's approval.",
+     "reference": "Ignatius, To Polycarp, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8725-8735"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ignatius greets households: the families of his brothers with their wives and children, the house of Tavias, and the wife of Epitropus with all her house and children.",
+     "reference": "Ignatius, To the Smyrnaeans 13, To Polycarp 8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8503-8508, 8868-8869"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ignatius hears that the church at Antioch in Syria is at peace. He asks Polycarp, bishop of Smyrna, to call a council to choose a messenger to go to Syria, and to have the churches nearby send messengers or letters.",
+     "reference": "Ignatius, To Polycarp 7-8, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 8534-8536, 8810-8863"
+    },
+    {
+     "when": "date unknown",
+     "text": "He asks the Ephesians to pray for the church in Syria, from which he is led in chains to Rome, the least of its believers.",
+     "reference": "Ignatius, To the Ephesians, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 5584-5586"
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus quotes the words of a fellow believer who was condemned to the beasts for his witness to God: I am Christ's wheat, ground by the beasts' teeth, so that I may be found God's pure bread.",
+     "reference": "Irenaeus, Against Heresies V.28.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 53556-53560",
+     "note": "Irenaeus names no one; the words are Ignatius's, as Eusebius also says."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Irenaeus also knew of Ignatius's death as a witness, and mentions his letters. He quotes Polycarp's word that Smyrna sent the Philippians, as they asked, the letters Ignatius sent to Smyrna and the others they had.",
+     "reference": "Eusebius, Church History III.36, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 20067-20101"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Polycarp and the elders of Smyrna write to Philippi",
+   "witness": "Polycarp, in his own letter",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Polycarp's letter to the church at Philippi opens in his name and that of the elders with him.",
+     "reference": "Polycarp, To the Philippians, opening, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3232-3235"
+    },
+    {
+     "when": "date unknown",
+     "text": "As the Philippians asked, Polycarp sends them the letters of Ignatius his church holds, and offers to have their own letter carried to Syria. Crescens carries Polycarp's letter.",
+     "reference": "Polycarp, To the Philippians 13-14, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3608-3618, 3638"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycarp tells the Philippians to teach their wives to live in the faith and raise their children in the knowledge and fear of God, and to teach the widows to pray constantly for everyone, for they are God's altar.",
+     "reference": "Polycarp, To the Philippians 4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3342-3349"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycarp writes that elders are to be compassionate and merciful, bring back those who wander, visit all the sick, and not neglect the widow, the orphan or the poor.",
+     "reference": "Polycarp, To the Philippians 6, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3403-3405"
+    },
+    {
+     "when": "date unknown",
+     "text": "When you can do good, Polycarp writes, do not put it off, for giving to the poor saves from death.",
+     "reference": "Polycarp, To the Philippians 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3511-3513"
+    },
+    {
+     "when": "date unknown",
+     "text": "Whoever twists the Lord's words and denies resurrection and judgment is the firstborn of Satan, he says; let us return to the word handed down to us from the beginning.",
+     "reference": "Polycarp, To the Philippians 7, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3438-3443"
+    },
+    {
+     "when": "date unknown",
+     "text": "He recalls what the Philippians saw in the blessed Ignatius, and in Zosimus and Rufus, who passed through Philippi.",
+     "reference": "Polycarp, To the Philippians 9, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml line 3487"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycarp grieves for Valens, once an elder at Philippi, who so little understands the place given him. He warns against love of money, and asks them to call Valens and his wife back.",
+     "reference": "Polycarp, To the Philippians 11, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3531-3534, 3557-3562"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells them to pray for all God's people, and also for kings and rulers, and for those who persecute and hate them.",
+     "reference": "Polycarp, To the Philippians 12, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3594-3597"
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus calls Polycarp's letter to the Philippians a most powerful letter, from which anyone who wishes and cares for his salvation can learn what Polycarp's faith was like, and the truth he preached.",
+     "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39889-39896"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Polycarp's letter to the Philippians still survives.",
+     "reference": "Eusebius, Church History IV.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23024-23025"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Hermas writes down his visions at Rome",
+   "witness": "Hermas, in his own book, the Shepherd",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Hermas writes that the man who raised him sold him to a woman named Rhode in Rome.",
+     "reference": "Hermas, Shepherd, Vision 1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 648-649",
+     "note": "The book gives no year. More of this is told under Hermas."
+    },
+    {
+     "when": "date unknown",
+     "text": "A vision tells him that his children have sinned against God and betrayed their parents in their great wickedness. He is to make these words known to all his children, and to his wife, who is to be his sister.",
+     "reference": "Hermas, Shepherd, Vision 2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 886-897"
+    },
+    {
+     "when": "date unknown",
+     "text": "In a vision, Hermas writes, the Church appears to him as an old woman. She tells him to make two copies of her words: one for Clement to send to foreign countries, and one for Grapte to teach the widows and orphans. Hermas is to read them in his own city, Rome, with the elders who preside over the church.",
+     "reference": "Hermas, Shepherd, Vision 1.1 and 2.4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 649, 995-1026",
+     "note": "A vision, in Hermas's own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "If sinners repent with their whole heart they will be forgiven. For believers, the Shepherd says, the days of repentance are filled up; for outsiders repentance stays open to the last day.",
+     "reference": "Hermas, Shepherd, Vision 2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 907-915"
+    },
+    {
+     "when": "date unknown",
+     "text": "God's servants have one repentance only, the Shepherd says, and in this man and woman are treated exactly alike.",
+     "reference": "Hermas, Shepherd, Mandate 4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 1933-1937"
+    },
+    {
+     "when": "date unknown",
+     "text": "Hermas asks whether a man whose believing wife is found in adultery sins by living on with her. The Shepherd says the husband should send her away and live alone, and that if he marries another he commits adultery too. If she repents and wants to come back and he will not take her back, he sins.",
+     "reference": "Hermas, Shepherd, Mandate 4, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 1912-1931"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Shepherd tells him to give to everyone in need, simply, without picking who deserves it, for God wants his gifts shared by all.",
+     "reference": "Hermas, Shepherd, Mandate 2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 1809-1811"
+    },
+    {
+     "when": "date unknown",
+     "text": "When a man who has the divine Spirit comes into an assembly of righteous people who trust the divine Spirit, and the assembly prays, the angel of the prophetic Spirit fills the man, and he speaks to the gathering as the Lord wishes.",
+     "reference": "Hermas, Shepherd, Mandate 11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 2578-2584"
+    },
+    {
+     "when": "date unknown",
+     "text": "The vine bears much fruit when the elm holds it up. The poor man prays, for in prayer he is rich; the rich man gives freely to the poor what he received from the Lord.",
+     "reference": "Hermas, Shepherd, Similitude 2, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 2959-3004"
+    },
+    {
+     "when": "date unknown",
+     "text": "On a fast day, the Shepherd says, eat only bread and water, and give what that day's meals would have cost to a widow, an orphan or someone in need.",
+     "reference": "Hermas, Shepherd, Similitude 5, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 3233-3237"
+    },
+    {
+     "when": "date unknown",
+     "text": "Instead of fields, he says, buy souls in trouble, each as you are able. Visit widows and orphans, and do not overlook them.",
+     "reference": "Hermas, Shepherd, Similitude 1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 2903-2907"
+    },
+    {
+     "when": "date unknown",
+     "text": "In Hermas's book, bishops gladly take God's servants into their houses, and care for the widows and those in need.",
+     "reference": "Hermas, Shepherd, Similitude 9.27, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 4946-4952"
+    },
+    {
+     "when": "date unknown",
+     "text": "Among the servers, he writes, were those who did their work badly. They robbed widows and orphans of their living and made themselves rich from the service they had been given.",
+     "reference": "Hermas, Shepherd, Similitude 9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 4908-4911",
+     "note": "Servers here are the church's helpers, called deacons."
+    },
+    {
+     "when": "date unknown",
+     "text": "An old list of books says Hermas wrote the Shepherd very lately, in the list's own times, in Rome, while his brother Pius was bishop. So it ought to be read, the list says, but not made public to the people in church.",
+     "reference": "The Muratorian list of books, cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt lines 22077-22083; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 60178-60184",
+     "note": "No one knows who wrote the list or when."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus quotes a line of the Shepherd as Scripture: first of all, believe that there is one God, who set up all things and completed them. It is the Shepherd's first commandment.",
+     "reference": "Irenaeus, Against Heresies IV.20.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 46864-46868"
+    }
+   ]
+  },
+  {
+   "when": "Under Antoninus Pius, and after him",
+   "headline": "Justin tells the emperor how Christians baptize and keep Sunday",
+   "witness": "Justin, a Christian teacher at Rome, in the defense of the Christians he addressed to the emperor",
+   "lines": [
+    {
+     "when": "under Antoninus Pius",
+     "text": "Justin addresses his defense of the Christians to the emperor Antoninus Pius, his sons, the Senate and the Roman people.",
+     "reference": "Justin, First Apology 1, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 68-71"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says Christians who once valued wealth above all now put what they have into a common fund and share it with everyone in need. They pray for their enemies.",
+     "reference": "Justin, First Apology 14, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14416-14423"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says many men and women who have been Christ's disciples since childhood stay pure at sixty or seventy years old.",
+     "reference": "Justin, First Apology 15, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14469-14471",
+     "note": "More of this is told under Justin Martyr."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christians try harder than anyone to pay the emperor's officials all the taxes, regular and special. They worship God alone, but in all else they gladly serve the emperor.",
+     "reference": "Justin, First Apology 17, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14580-14593"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says leaving newborn babies out to die is what wicked people do.",
+     "reference": "Justin, First Apology 27, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14972-14973"
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells of a young man at Alexandria who asked the governor Felix to let a surgeon make him a eunuch. Felix flatly refused, and the young man stayed unmarried.",
+     "reference": "Justin, First Apology 29, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15043-15048",
+     "note": "Justin dates this only as a short time before he wrote."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that in the recent Jewish war Bar Kokhba, leader of the Jewish revolt, ordered that Christians alone be led to cruel punishment, unless they denied Jesus Christ and cursed him.",
+     "reference": "Justin, First Apology 31, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15107-15110"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin writes that those who come to believe pray and fast, and the community fasts with them. Then they are washed with water in the name of the Father, of Jesus Christ and of the Holy Spirit. The washing is called illumination.",
+     "reference": "Justin, First Apology 61, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16232-16240, 16265-16266"
+    },
+    {
+     "when": "date unknown",
+     "text": "After baptism, Justin writes, the newly washed are brought to the gathering for prayer, and the believers greet one another with a kiss. Bread and a cup of wine mixed with water are brought to the one who presides. He gives thanks at length, the people say Amen, and deacons give to each and carry a share to those absent.",
+     "reference": "Justin, First Apology 65, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16406-16436; Greek, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1707-1727"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin writes that this food is called eucharist, thanksgiving, and that only the baptized who live as Christ taught may share it. They receive it, he says, not as common bread and common drink.",
+     "reference": "Justin, First Apology 66, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16444-16456"
+    },
+    {
+     "when": "date unknown",
+     "text": "On Sunday, Justin writes, all who live in town or country gather in one place. The memoirs of the apostles, which are called Gospels, or the writings of the prophets are read, the one who presides teaches, and all stand to pray.",
+     "reference": "Justin, First Apology 66-67, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16477-16478, 16502-16509; Greek, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1759-1767"
+    },
+    {
+     "when": "date unknown",
+     "text": "At the Sunday gathering, those who are well off give what each chooses, and the one who presides uses it for orphans and widows, the sick, prisoners and strangers.",
+     "reference": "Justin, First Apology 67, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16518-16526"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says Christians meet on Sunday because on that first day God began his work of creation, and on the same day Jesus Christ rose from the dead.",
+     "reference": "Justin, First Apology 67, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16526-16533"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin tells of a woman who, when she learned Christ's teaching, changed her ways and urged her husband to change. When he would not, she divorced him, and he accused her of being a Christian.",
+     "reference": "Justin, Second Apology 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16773-16799",
+     "note": "This happened under Urbicus, prefect of Rome."
+    },
+    {
+     "when": "date unknown",
+     "text": "The husband then turned on Ptolemaeus, her teacher in the Christian teaching, whom Urbicus punished. Lucius, another Christian, protested the sentence.",
+     "reference": "Justin, Second Apology 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16810-16826"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin says he too expects to be plotted against and fastened to the stake by one of those he has named, or perhaps by Crescens.",
+     "reference": "Justin, Second Apology 3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16849-16851"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that when he was delighting in Plato's teaching he heard the Christians slandered. But he saw they had no fear of death, and could not be living in wickedness and pleasure.",
+     "reference": "Justin, Second Apology 12, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17172-17175"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the persecutors also dragged the household servants of Christians, children or frail women, to torture, and by terrible torments forced them to confess those made-up crimes.",
+     "reference": "Justin, Second Apology 12, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17182-17186",
+     "note": "Justin does not say the servants were Christians."
+    },
+    {
+     "when": "date unknown",
+     "text": "At Justin's trial, the prefect Rusticus asks where the Christians gather. Justin answers that each meets where he chooses and can, and that he himself lives above one Martinus, at the Timiotinian Bath, and knows of no other meeting.",
+     "reference": "Martyrdom of Justin 2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29295-29312; Eusebius, Church History IV.15.10 and IV.16.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23032-23036, 23749, 23756-23764",
+     "note": "From an anonymous account of the trial, of unknown date. Eusebius puts Justin's death after Antoninus Pius, under the emperors who followed him."
+    },
+    {
+     "when": "date unknown",
+     "text": "Charito, a woman, says she is a Christian by the gift of God.",
+     "reference": "The trial of Justin and his companions, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29326-29328; cic/texts/acta-martyrum-selecta_gebhardt1902.txt line 1359"
+    },
+    {
+     "when": "date unknown",
+     "text": "Euelpistus, a slave of Caesar, says he too is a Christian, set free by Christ. Paeon says they received this good confession from their parents. Hierax says he was torn away from Iconium in Phrygia and came to Rome.",
+     "reference": "The trial of Justin and his companions, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29329-29350; cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1373-1396"
+    },
+    {
+     "when": "date unknown",
+     "text": "Justin and his companions are scourged and beheaded.",
+     "reference": "Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29398-29406",
+     "note": "From the same anonymous account."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Aristides, an unknown writer to Diognetus, and an old sermon describe the Christians",
+   "witness": "Three writers: Aristides of Athens, an unknown Christian who wrote to Diognetus, and the preacher of an old sermon read aloud, called the Second Letter of Clement",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The Letter to Diognetus says Christians differ from others neither by country, language nor customs. They live in their own homelands, but as foreigners. They have children, but do not abandon them. They share their table, but not their beds.",
+     "reference": "Letter to Diognetus 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2723-2746; cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt lines 312-322",
+     "note": "Its writer, place and date are unknown."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says they love everyone, and everyone persecutes them.",
+     "reference": "Letter to Diognetus 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml line 2753"
+    },
+    {
+     "when": "date unknown",
+     "text": "Aristides tells the emperor that Christians persuade their slaves, men and women, and their children, to become Christians because they love them, and once they have, call them brothers without distinction. They do not turn their faces from widows, and a stranger they take home and rejoice over as over a true brother.",
+     "reference": "Aristides, Apology 15, cic/texts/aristides_apology-syriac-grc-eng_harris-robinson1893.txt lines 2840-2849",
+     "note": "Aristides gives no place for what he describes."
+    },
+    {
+     "when": "date unknown",
+     "text": "When one of their poor dies, he says, someone pays for the burial as he can. If one is jailed for Christ's name, all provide for him. If one is poor and they have little to spare, they fast two or three days to feed him.",
+     "reference": "Aristides, Apology 15, cic/texts/aristides_apology-syriac-grc-eng_harris-robinson1893.txt lines 2853-2860"
+    },
+    {
+     "when": "date unknown",
+     "text": "An old sermon tells its hearers to think of Jesus Christ as of God.",
+     "reference": "Second Letter of Clement 1, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 17741-17742",
+     "note": "The sermon's writer, place and date are unknown."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says outsiders hear God's words from the believers and marvel; then they see the believers do not live by them, and laugh at them, and the name is mocked.",
+     "reference": "Second Letter of Clement 13, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18086-18097"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says giving to the poor is good, as repentance for sin; fasting is better than prayer, and giving better than both.",
+     "reference": "Second Letter of Clement 16, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18167-18168"
+    },
+    {
+     "when": "date unknown",
+     "text": "The preacher ends by saying he reads them an appeal to heed what is written, so that they may save themselves and the one reading among them.",
+     "reference": "Second Letter of Clement 19, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 18224-18230"
+    }
+   ]
+  },
+  {
+   "when": "In Anicetus's time",
+   "headline": "Polycarp of Smyrna visits Rome",
+   "witness": "Irenaeus, who as a boy had seen Polycarp, in his own books and letter",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Irenaeus says Polycarp, coming to Rome in the time of Anicetus, turned many away from heretical teachers to the church of God. To Marcion he said: I know you, the firstborn of Satan.",
+     "reference": "Irenaeus, Against Heresies III.3.4, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39871-39884",
+     "note": "More of this is told under Polycarp of Smyrna."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes to Victor that Anicetus could not persuade Polycarp to drop what he had always kept with John, nor Polycarp persuade Anicetus. Yet they shared communion; Anicetus gave Polycarp the thanksgiving in his church, and they parted in peace.",
+     "reference": "Irenaeus, letter to Victor, in Eusebius, Church History V.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31603-31656",
+     "note": "Irenaeus wrote his letter in Victor's time, in Gaul. More of this is told under Polycrates of Ephesus and Irenaeus of Lyon."
+    }
+   ]
+  },
+  {
+   "when": "When Polycarp was an old man",
+   "headline": "Smyrna's church writes of Polycarp's death",
+   "witness": "The church of Smyrna, in its letter to the church at Philomelium",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Smyrna's letter is addressed to the church at Philomelium and asks that it be sent on to the believers farther away. Evarestus, who wrote it down, greets them with all his household.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml line 3750; cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4267-4275"
+    },
+    {
+     "when": "date unknown",
+     "text": "The church says that when the martyrs were torn open by whips, not one of them let out a sigh or groan.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3787-3793",
+     "note": "Told as the church saw it. More of this is told under Polycarp of Smyrna."
+    },
+    {
+     "when": "date unknown",
+     "text": "The crowd at the games shouted: Away with the godless! Find Polycarp!",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3834-3835"
+    },
+    {
+     "when": "date unknown",
+     "text": "Quintus, a Phrygian, pushed himself and others to come forward of their own accord. The governor talked him into swearing and sacrificing. So the church says it does not praise those who hand themselves over; the Gospel does not teach it.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3845-3849"
+    },
+    {
+     "when": "date unknown",
+     "text": "Two young servants were seized, and one, put to torture, confessed. So Polycarp could not stay hidden, since those who betrayed him were of his own household.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3879-3883"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycarp had food and drink set before the men who came to arrest him at a farmhouse near Smyrna, and asked for an hour to pray.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3918-3922"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the stadium Polycarp says: for eighty-six years I have served him, and he has never done me wrong. How can I curse my King, who saved me?",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3990-3992; cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 742-746",
+     "note": "The eighty-six years are the years he says he has served Christ, not his age."
+    },
+    {
+     "when": "date unknown",
+     "text": "He tells the proconsul that Christians are taught to give rulers set in place by God the honor due to them, so far as it does not harm them.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4010-4012"
+    },
+    {
+     "when": "date unknown",
+     "text": "The crowd shouted that he was the teacher of Asia, the father of the Christians, who pulls down their gods. The church says Jewish people of Smyrna joined eagerly in gathering wood.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4055-4082",
+     "note": "This charge against the Jewish people of Smyrna is the church's own."
+    },
+    {
+     "when": "date unknown",
+     "text": "The church says that the fire arched round him like a ship's sail in the wind, and that when he was stabbed, a dove came out.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4143-4164",
+     "note": "These are wonders as the church tells them."
+    },
+    {
+     "when": "date unknown",
+     "text": "The church says it worships Christ as the Son of God and loves the martyrs as the Lord's disciples. It gathered his bones, more precious than jewels, and laid them where it will meet to keep the day of his martyrdom.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4202-4225"
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter says he was the twelfth to die as a witness in Smyrna, counting those from Philadelphia.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4239-4240"
+    },
+    {
+     "when": "date unknown",
+     "text": "The letter dates his death by the day: the second day of the month Xanthicus, on the great Sabbath, at the eighth hour, when Statius Quadratus was governor.",
+     "reference": "The letter of Smyrna to Philomelium, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4288-4298",
+     "note": "The year is disputed; no old source names it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius sets the death of Polycarp and others at Smyrna under the emperor Marcus Aurelius and his brother Lucius, when the greatest persecutions were stirring Asia.",
+     "reference": "Eusebius, Church History IV.14-15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23031-23036, 23042-23044, 23073-23074",
+     "note": "Eusebius wrote in the early fourth century."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome's Chronicle sets the sufferings of Polycarp and Pionius, with written accounts of them in circulation, beside Lucius's triumph over the Parthians.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42970-42980",
+     "note": "Jerome wrote two centuries and more after the events."
+    },
+    {
+     "when": "date unknown",
+     "text": "Notes at the end of the letter say that Caius copied it from the copy of Irenaeus, Polycarp's disciple; Socrates copied it at Corinth from Caius's copy; and Pionius wrote it again from the earlier copy.",
+     "reference": "The letter of Smyrna to Philomelium, closing notes, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 4314-4321",
+     "note": "The dates of these copyists are not given."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Polycarp's death should be set down in his history, and that a letter written in the name of the church he led still survives.",
+     "reference": "Eusebius, Church History IV.15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23075-23078"
+    }
+   ]
+  },
+  {
+   "when": "When Soter was bishop of Rome",
+   "headline": "Visitors and letters pass between Corinth and Rome",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Hegesippus, on his way to Rome, stays many days with the church of Corinth, and they are refreshed together in the true teaching.",
+     "reference": "Eusebius, Church History IV.22.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24641-24644",
+     "note": "Hegesippus's own words, as Eusebius keeps them."
+    },
+    {
+     "when": "when Soter was bishop of Rome",
+     "text": "Dionysius, bishop of Corinth, praises Rome's custom from the beginning of sending gifts to churches in every city, and supplies to Christians in the mines, a custom Soter has kept and added to.",
+     "reference": "Eusebius, Church History IV.23.9-10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25082-25107",
+     "note": "Dionysius's own words, as Eusebius keeps them. More of this is told under The Roman Church in the Third Century."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dionysius writes that Corinth read Rome's new letter on the Lord's holy day, and will always be able to draw advice from it, as from the earlier letter written through Clement.",
+     "reference": "Eusebius, Church History IV.23.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25109-25117",
+     "note": "Dionysius's own words, as Eusebius keeps them."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dionysius says the devil's apostles have filled his own letters with weeds, cutting out some things and adding others.",
+     "reference": "Eusebius, Church History IV.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25122-25123"
+    },
+    {
+     "when": "While Soter led Rome's church",
+     "text": "Eusebius reports that Dionysius told the churches of Pontus to take back those who return after any fall, of conduct or of teaching. He urged Pinytus, bishop at Cnossus, not to force a heavy burden of celibacy on the brothers, but to think of the weakness of the many.",
+     "reference": "Eusebius, Church History IV.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25033-25070"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius reports that Dionysius wrote to the Athenians, who had nearly left the faith after their leader Publius died as a witness. Quadratus became their overseer, and by his zeal they were gathered again and their faith revived.",
+     "reference": "Eusebius, Church History IV.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24974-24990"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pinytus replied, admiring and praising Dionysius, but urged him in turn to give solid food some time, so that his people would not be fed forever on milk teaching.",
+     "reference": "Eusebius, Church History IV.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25072-25077"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Carpus, Papylus and Agathonice die at Pergamum",
+   "witness": "An unknown Christian, who recorded the trial and burning, and Eusebius, who notes it",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "While the governor was staying at Pergamum, in Asia, the blessed Carpus and Papylus were brought before him. Eusebius says others died as witnesses there: Carpus, Papylus, and a woman named Agathonice, who after many fine confessions ended their lives in glory.",
+     "reference": "The acts of Carpus, Papylus and Agathonice; Eusebius, Church History IV.15, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1089-1090; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23702-23705",
+     "note": "The acts give no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "Papylus says he is a citizen of Thyatira. Asked if he has children, he says: yes, many, because of God. In every province and city, he says, I have children according to God.",
+     "reference": "The acts of Carpus, Papylus and Agathonice, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1189-1202"
+    },
+    {
+     "when": "date unknown",
+     "text": "Papylus is nailed to the stake first and raised up. When the fire is brought, he prays quietly and gives up his spirit. After him Carpus is nailed up, and he smiles. He says: I saw the glory of the Lord, and was glad.",
+     "reference": "The acts of Carpus, Papylus and Agathonice, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1228-1240"
+    },
+    {
+     "when": "date unknown",
+     "text": "The crowd cries out to Agathonice: have pity on your son! She says he has God, who is able to have pity on him. She takes off her clothes and, rejoicing, stretches herself out on the stake, crying: Lord, Lord, Lord, help me, for I have fled to you.",
+     "reference": "The acts of Carpus, Papylus and Agathonice, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1251-1272",
+     "note": "The Smyrna church's letter says it does not praise those who give themselves up; the acts tell Agathonice's act in their own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Christians secretly take up their remains and keep them, for the glory of Christ and the praise of his witnesses.",
+     "reference": "The acts of Carpus, Papylus and Agathonice, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1273-1275",
+     "note": "The editor of the Greek text marks this closing as a later addition."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Melito pleads with the emperor for the plundered Christians of Asia",
+   "witness": "Melito, bishop of Sardis, in his petition as Eusebius keeps it",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Melito says that what never happened before is happening now: the godly are persecuted, driven about in Asia by new decrees. Shameless informers, greedy for other people's property, use the decrees as cover and rob openly, night and day, people who have done no wrong.",
+     "reference": "Eusebius, Church History IV.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 25820-25826",
+     "note": "Eusebius gives no year."
+    }
+   ]
+  },
+  {
+   "when": "In Peregrine's time, Lucian says",
+   "headline": "Lucian, a mocking outsider, tells how the Christians treated Peregrine",
+   "witness": "Lucian of Samosata, a pagan satirist hostile to them, in The Death of Peregrine",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Lucian says that in Palestine Peregrine met the Christians' priests and scribes and took up their strange creed. Soon he was prophet, elder and head of their assembly all at once. He explained their books and wrote books of his own. Lucian adds that a clever, unscrupulous man who knows the world has only to get among these simple people, and his fortune is soon made.",
+     "reference": "Lucian, The Death of Peregrine, cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049",
+     "note": "This is Lucian's mockery, not the record of the churches."
+    },
+    {
+     "when": "date unknown",
+     "text": "Lucian says orphans and old widows waited at the prison from dawn when Peregrine was jailed. Christian communities in cities of Asia paid to send people with sympathy, help and legal advice. They hold worldly goods, he says, as common property.",
+     "reference": "Lucian, The Death of Peregrine, cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says the Christians kept Peregrine, and under their care he lacked nothing. At last he fell foul of them too; Lucian guesses they caught him eating some food they forbid. They would have nothing more to do with him.",
+     "reference": "Lucian, The Death of Peregrine, cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1053",
+     "note": "The food is Lucian's guess."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Outsiders charge the churches with secret meetings and shameful meals",
+   "witness": "Celsus, in the words Origen keeps in his answer, and Caecilius, a pagan speaker in the Latin dialogue Octavius by Minucius Felix",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Origen gives Celsus's first charge: the Christians formed secret associations with one another, against the law. Celsus wanted to bring their love-feasts into disrepute.",
+     "reference": "Origen, Against Celsus I.1, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 36078-36084",
+     "note": "Celsus names no place or year."
+    },
+    {
+     "when": "date unknown",
+     "text": "Celsus says that in private houses one sees wool-workers, leather-workers and fullers, the most ignorant and countrified people. When they get the children alone, with some women as ignorant as they are, they say the children should not heed their father and teachers, but go with the women and their playmates to the women's rooms, or to the leather shop, or to the fuller's shop.",
+     "reference": "Origen, Against Celsus III.55, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 44970-44999",
+     "note": "A fuller cleaned and thickened new cloth. This is an opponent's charge; Origen quotes it to answer it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Caecilius says Christians gather the more ignorant from the lowest dregs, and women who believe anything. He says meetings at night, solemn fasts and inhuman food bind them together, and that they hide and shun the light.",
+     "reference": "Minucius Felix, Octavius 8, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 822-827; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17583-17589",
+     "note": "Caecilius is a pagan speaker in a Christian's dialogue. The dialogue gives no year. More of this is told under The Latin Apologists."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says they know one another by secret marks and signs, and love one another almost before they have met. A kind of cult of lust, he says, runs among them: they call one another brothers and sisters without distinction, so that even ordinary lust, under that sacred name, becomes incest.",
+     "reference": "Minucius Felix, Octavius 9, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 881-885; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17617-17623"
+    },
+    {
+     "when": "date unknown",
+     "text": "Citing Fronto of Cirta, Caecilius says that on a feast day they come to the meal with all their children, sisters and mothers, people of both sexes and every age. Octavius, the Christian in the dialogue, answers that Fronto did not give evidence as one who states a fact; he threw insults, as an orator does.",
+     "reference": "Minucius Felix, Octavius 9 and 31, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 927-929, 3477-3478; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 17653-17660, 19001-19003"
+    },
+    {
+     "when": "date unknown",
+     "text": "Octavius says the Christians keep feasts that are not only modest but sober. They do not indulge in banquets or draw out the meal with wine.",
+     "reference": "Minucius Felix, Octavius 31, cic/texts/minucius-felix_octavius-lat_halm1867-csel2-tei.txt lines 3529-3530; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 19021-19023"
+    }
+   ]
+  },
+  {
+   "when": "About 177",
+   "headline": "The churches of Vienne and Lyon are shut out, accused and tested",
+   "witness": "The churches of Vienne and Lyon, in their letter to the brothers in Asia and Phrygia, which Eusebius copied into his history",
+   "lines": [
+    {
+     "when": "About 177",
+     "text": "The servants of Christ living at Vienne and Lyon in Gaul write to the brothers in Asia and Phrygia.",
+     "reference": "Letter of the churches of Vienne and Lyon, in Eusebius, Church History V.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26870-26872",
+     "note": "The year is worked out from Eusebius's count: the seventeenth year of the emperor he calls Antoninus Verus."
+    },
+    {
+     "when": "date unknown",
+     "text": "They say they were shut out of houses, baths and markets, and forbidden to be seen anywhere at all.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26886-26888"
+    },
+    {
+     "when": "date unknown",
+     "text": "Their own pagan servants, frightened and urged on by soldiers, falsely accused them of eating children and of incest.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27023-27025"
+    },
+    {
+     "when": "date unknown",
+     "text": "The blessed Pothinus, entrusted with the oversight of Lyon, was dragged to the judgment seat. He was over ninety and very weak.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27172-27175"
+    },
+    {
+     "when": "date unknown",
+     "text": "Blandina's mistress, herself one of the witnesses, feared Blandina was too weak to confess. Under torture Blandina kept saying: I am a Christian, and we do nothing wicked.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27075-27090",
+     "note": "The letter tells more of Blandina and the others than is given here."
+    },
+    {
+     "when": "date unknown",
+     "text": "About ten fell away at the start. One of them, Biblias, was brought back to torture to make her speak against the believers. She came to herself and asked how people could eat children who think it wrong even to taste the blood of animals. From then on she confessed she was a Christian, and was counted among the witnesses.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27136-27150"
+    },
+    {
+     "when": "date unknown",
+     "text": "Alcibiades, in prison, lived strictly on bread and water. It was revealed to Attalus that Alcibiades did wrong to refuse what God made and set a stumbling block before others. Alcibiades obeyed, and ate of everything freely, giving thanks to God.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27633-27652"
+    },
+    {
+     "when": "date unknown",
+     "text": "The witnesses spoke up for everyone and accused no one. They set everyone free, and bound no one.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27563-27580"
+    },
+    {
+     "when": "date unknown",
+     "text": "The church, which the letter calls a virgin mother, rejoiced to receive back alive those she had given birth to as dead. Many who had denied Christ were restored.",
+     "reference": "Letter of the churches of Vienne and Lyon, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml line 26990; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 27332-27337"
+    }
+   ]
+  },
+  {
+   "when": "In the year Praesens and Claudianus were consuls",
+   "headline": "The Scillitan martyrs stand before the proconsul at Carthage",
+   "witness": "An unknown Christian record of the trial, in the form of the court record",
+   "lines": [
+    {
+     "when": "In the year Praesens and Claudianus were consuls",
+     "text": "On the sixteenth day before the Kalends of August, at Carthage, Speratus, Nartzalus, Cittinus, Donata, Secunda and Vestia are brought into the council room before the proconsul Saturninus. Speratus says they have never done wrong, never cursed anyone, and gave thanks when treated badly. That is why they honor their emperor.",
+     "reference": "Acts of the Scillitan Martyrs, cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt lines 7375-7382",
+     "note": "That consular year is Widely Accepted as 180.",
+     "confidence": "Widely Accepted"
+    },
+    {
+     "when": "date unknown",
+     "text": "Speratus says he does not know the empire of this world. He serves the God no one has seen, has not stolen, and pays the tax when he buys anything, for he knows his Lord, King of kings and Emperor of all nations.",
+     "reference": "Acts of the Scillitan Martyrs, cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt lines 7399-7404"
+    },
+    {
+     "when": "date unknown",
+     "text": "Donata says: honor to Caesar as Caesar, but fear to God. Vestia says she is a Christian. Secunda says: what I am, that I want to be. Asked what is in their box, Speratus says: books, and the letters of Paul, a just man.",
+     "reference": "Acts of the Scillitan Martyrs, cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt lines 7509-7525"
+    },
+    {
+     "when": "date unknown",
+     "text": "The proconsul says they have confessed that they live by the Christian rite and, offered the chance to return to the Roman way, stubbornly held firm, so they are to die by the sword. Speratus says: we give thanks to God. All of them say: thanks be to God.",
+     "reference": "Acts of the Scillitan Martyrs, cic/texts/perpetua-scillitan-martyrs-lat-grc_robinson1891.txt lines 7641-7658"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "The faithful of Asia judge the New Prophecy",
+   "witness": "An unnamed church writer of Asia, whose name is lost, in the words Eusebius keeps",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The faithful of Asia met often, in many places, to weigh the new prophecy. They judged it profane, rejected it, and put its followers out of the church and from communion.",
+     "reference": "Eusebius, Church History V.16, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29721-29737",
+     "note": "The writer wrote a generation or more after the New Prophecy began. More of this is told under Montanism (the New Prophecy)."
+    }
+   ]
+  },
+  {
+   "when": "In the reign of Commodus",
+   "headline": "Rome's households turn to the faith, and Apollonius dies",
+   "witness": "Eusebius, writing in the early fourth century",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that in the reign of Commodus things went better for the Christians, and by God's grace the churches everywhere had peace. At Rome many people of great wealth and family turned to salvation with their whole households and kin.",
+     "reference": "Eusebius, Church History V.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30852-30861",
+     "note": "More of this is told under The Roman Church in the Third Century."
+    },
+    {
+     "when": "date unknown",
+     "text": "Apollonius of Rome, known among believers for learning and philosophy, was accused by one of his own servants. A royal decree forbade such informers to live, so the judge Perennius had the servant's legs broken at once. Apollonius was beheaded, as if by decree of the Senate.",
+     "reference": "Eusebius, Church History V.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30883-30887, 30933-30936, 30982-30985"
+    }
+   ]
+  },
+  {
+   "when": "Near the end of the 2nd century",
+   "headline": "Rome's bishop tries to cut off the churches of Asia over the day of Easter",
+   "witness": "Eusebius of Caesarea, Church History, writing about a century later, with Irenaeus's own words",
+   "lines": [
+    {
+     "when": "while Eleutherius was bishop of Rome",
+     "text": "Irenaeus names Rome's bishops in order from the apostles to Eleutherius, a line by which, he writes, the apostles' tradition and the preaching of the truth have come down to his day.",
+     "reference": "Irenaeus, Against Heresies III.3.3, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 39823-39853",
+     "note": "Irenaeus's own words. More of this is told under The Roman Church in the Third Century."
+    },
+    {
+     "when": "\"the tenth year of the reign of Commodus\", about 189",
+     "text": "Victor becomes bishop of Rome.",
+     "reference": "Eusebius, Church History V.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml line 31003",
+     "note": "About 189: counted from the start of Commodus's reign alone, in 180. More of this is told under Polycrates of Ephesus and Irenaeus of Lyon."
+    },
+    {
+     "when": "date unknown",
+     "text": "The churches of all Asia, from an older tradition, end the fast before Easter on the moon's fourteenth day, the day of the Passover lamb. The other churches end it only on the day of the resurrection, the Lord's day.",
+     "reference": "Eusebius, Church History V.23.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31136-31140, 31217-31222, 31262-31265"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycrates, bishop of Ephesus, writes for the churches of Asia: we keep the exact day, adding nothing and taking nothing away. Seven of my relatives were bishops, and I am the eighth. I have lived sixty-five years in the Lord.",
+     "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31324-31397"
+    },
+    {
+     "when": "date unknown",
+     "text": "Polycrates says: we must obey God rather than men.",
+     "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31399-31400"
+    },
+    {
+     "when": "date unknown",
+     "text": "Victor tries to cut off the churches of all Asia from the common unity, and writes letters declaring them all excommunicate.",
+     "reference": "Eusebius, Church History V.24.9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31415-31419"
+    },
+    {
+     "when": "date unknown",
+     "text": "Not all the bishops are pleased with Victor. They urge him to consider the things of peace, and some rebuke him sharply.",
+     "reference": "Eusebius, Church History V.24.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31431-31434"
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes to Victor that some fast one day before Easter, some two, some more; the difference in the fast confirms the agreement in the faith.",
+     "reference": "Irenaeus, letter to Victor, in Eusebius, Church History V.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31459-31522"
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes to Victor that the elders who led Rome before Soter did not keep the fourteenth day, yet lived at peace with visitors who did, and sent them the eucharist.",
+     "reference": "Eusebius, Church History V.24.14-15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31527-31553",
+     "note": "Irenaeus's own words, as Eusebius keeps them."
+    },
+    {
+     "when": "date unknown",
+     "text": "Irenaeus writes about the question to Victor and to most of the other leaders of the churches, a peacemaker, Eusebius says, true to his name.",
+     "reference": "Eusebius, Church History V.24.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31659-31666"
+    }
+   ]
+  },
+  {
+   "when": "4th century",
+   "headline": "Rome's letter, the manual and the Shepherd are still read",
+   "lines": [
+    {
+     "when": "in Eusebius's own day",
+     "text": "Eusebius writes that Rome's letter to Corinth has been read publicly in a great many churches, both earlier and in his own day.",
+     "reference": "Eusebius, Church History III.16, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 16679-16684"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says others think the Shepherd quite necessary, above all for those who need teaching in the first things of the faith, so it has been read aloud in churches, and he has found that some of the oldest writers used it.",
+     "reference": "Eusebius, Church History III.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 14855-14861"
+    },
+    {
+     "when": "date unknown",
+     "text": "Among the books set aside, Eusebius says, must be counted the Acts of Paul, the so-called Shepherd, and the so-called Teachings of the Apostles.",
+     "reference": "Eusebius, Church History III.25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 18031-18090"
+    },
+    {
+     "when": "367",
+     "text": "Athanasius, bishop of Alexandria, sets \"that which is called the Teaching of the Apostles, and the Shepherd\" among the books the Fathers appointed to be read by newcomers to the faith.",
+     "reference": "Athanasius, Festal Letter 39.7, cic/texts/npnf204_athanasius-select-works-letters.xml lines 68714, 68815-68823"
+    }
+   ]
+  },
+  {
+   "when": "1873 and 1883",
+   "headline": "The manual is found again",
+   "lines": [
+    {
+     "when": "1873",
+     "text": "Philotheos Bryennios finds, in a monastery library at Constantinople, a volume of manuscripts dated 1056. Among them is the Teaching of the Twelve Apostles.",
+     "reference": "Introductory notice to the Teaching, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12522-12527, 12584-12586"
+    },
+    {
+     "when": "1883",
+     "text": "Bryennios publishes its text at Constantinople.",
+     "reference": "Introductory notice to the Teaching, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12584-12586"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Who led them. The old witnesses name their leaders differently. Ignatius urges a bishop presiding in the place of God, with the elders and the deacons. Rome's letter speaks of the same men as holding the bishop's office and as elders. Polycarp writes with \"the presbyters with him\" and does not call himself bishop, though Ignatius does. Hermas writes of the elders who preside and also of bishops. Irenaeus counts Rome's earlier leaders in the bishop's office from the apostles, and in his letter to Victor calls them elders who presided. The Teaching tells its readers to choose their own overseers and helpers.",
+  "The thanksgiving. The witnesses describe it differently. The short manual gives thanks first over the cup, then over the bread. Justin tells of bread and a cup of wine mixed with water, with Jesus's words from the apostles' memoirs. Ignatius counts as proper only a thanksgiving the bishop leads, or one he entrusts.",
+  "Who wrote Rome's letter to Corinth. The letter is written in the name of the church of Rome. Dionysius of Corinth is the first held witness to say it was written through Clement, Irenaeus places the letter in Clement's time, and Eusebius says Clement wrote it in the church's name.",
+  "The years. The old sources give no year for Rome's letter, for Ignatius's journey or for Polycarp's death. Smyrna's letter names the day and the governor, Statius Quadratus; Eusebius sets Polycarp's death under Marcus Aurelius and his brother Lucius, and Jerome beside Lucius's triumph over the Parthians.",
+  "The other side at Corinth. Only Rome's side of the quarrel survives. Rome blames envy and one or two people; no source from Corinth says why its elders were put out.",
+  "Pliny's account is a hostile outsider's. What he learned of their meetings came from people who had left them, and from two slave women under torture. He calls them ministrae, servers. Whether that was a title in their churches is not known.",
+  "Who wrote the Teaching. The Teaching of the Twelve Apostles was found at Constantinople in 1873, in a volume of manuscripts dated 1056. No one knows who wrote it, or where, or when.",
+  "How the Shepherd was counted. Irenaeus quotes it as Scripture. An old list of books, whose writer no one knows, says it ought to be read but not made public to the people in church. Eusebius says it was read aloud in churches, yet counts it among the books set aside. Athanasius sets it among the books for newcomers.",
+  "How the Easter quarrel ended. Eusebius records only that other bishops urged Victor to consider \"the things of peace,\" and that Irenaeus wrote to make peace."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "They live in their own homelands, but as resident foreigners.",
+   "printed": "πατρίδας οἰκοῦσιν ἰδίας, ἀλλ’ ὡς πάροικοι",
+   "work": "Letter to Diognetus 5 (Greek, ed. Kirsopp Lake, 1917)",
+   "file": "cic/texts/pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
+   "lines": "312-316",
+   "englishPrinted": "They dwell in their own countries, but simply as sojourners",
+   "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+   "englishLines": "2735-2737",
+   "secondReading": "same"
+  },
+  {
+   "modern": "As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.",
+   "printed": "Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom",
+   "work": "The Didache 9.4 (tr. Hall and Napier, Ante-Nicene Fathers 7, 1886)",
+   "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+   "lines": "12966-12968",
+   "uncertain": "The Greek of the Didache is not held, so the English stands alone.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Instead of fields, then, buy souls in trouble, each as you are able.",
+   "printed": "Instead of lands, therefore, buy afflicted souls, according as each one is able",
+   "work": "Hermas, The Shepherd, Similitude 1.8 (tr. Crombie, Ante-Nicene Fathers 2)",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+   "lines": "2903-2907",
+   "uncertain": "The Greek of Hermas is not held, so the English stands alone.",
+   "secondReading": "same"
+  }
+ ]
+}

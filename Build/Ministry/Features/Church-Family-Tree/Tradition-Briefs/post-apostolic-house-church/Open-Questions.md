@@ -34,3 +34,7 @@ The choices:
 - 4.1.1 (bar 17): as it stands, "In Polycarp's days at Smyrna, Ignatius, the overseer of Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome." The checker's words: "In Polycarp's days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome."
 
 **Mark's answer (2026-12-07):** "scattered - follow both recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.
+
+**Release (2026-12-07).** The notes page failed the live-site commentary check (census ids in "Told elsewhere", research row numbers or engine notes in the handover's prose, British spellings). **Mark's answer (2026-12-07):** "A, release now". The brief, card and tree page are released without the notes page; the notes pages are their own job (`Open-Gaps.md`, "The first notes pages fail the live-site check", 2026-12-07).
+
+**Card-back summary (2026-12-07).** The passed `entry.summary` failed the card-back audio test, since Chloe's clip was made from the old summary. **Mark's answer (2026-12-07):** "a". The live summary stays until a new clip is made (`Open-Gaps.md`, "Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).

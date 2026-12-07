@@ -1825,7 +1825,7 @@ def _world_codes() -> list[str]:
     records = REPO / "records"
     names: list[str] = []
     if records.is_dir():
-        names = [d.name for d in records.iterdir() if d.is_dir()]
+        names = [d.name for d in records.iterdir() if d.is_dir() and d.name != "worlds"]
     if not names:
         try:
             out = subprocess.run(["git", "ls-tree", "-d", "--name-only", "HEAD", "records/"],

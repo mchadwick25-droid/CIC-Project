@@ -55,3 +55,5 @@ The brief had its outside review (`Outside-Review.md`) before M13. The M13 mend 
 `M13-Outside-Check.md`: sentences 10, not_held 0, findings 5, bars 2, 6, 8, 15, 20, 24: 1.8.2 (bar 2), 1.9.2 (bars 6, 24), 1.10.1 (bar 15, the mend cut the reason Mark chose at the outside check), 2.3.1 (bar 20), and row R156's rendering (bar 8). Mark chooses for each the sentence as it stands or the checker's words (in `M13-Outside-Check.md`, Findings).
 
 **Mark's answer (2026-12-07):** "polycarp - follow all recommendations". The checker's words for all five, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the M13 outside check). The M13 round, and the close-out of this brief, is done.
+
+**Release (2026-12-07).** The notes page failed the live-site commentary check (census ids in "Told elsewhere", research row numbers or engine notes in the handover's prose, British spellings). **Mark's answer (2026-12-07):** "A, release now". The brief, card and tree page are released without the notes page; the notes pages are their own job (`Open-Gaps.md`, "The first notes pages fail the live-site check", 2026-12-07).

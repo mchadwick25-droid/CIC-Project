@@ -34,3 +34,5 @@ The research carries over; the check of the live text no longer applies. The new
 - 2.4.3 (bars 22, 24): as it stands, "The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent, the Christian Alcibiades, held that a true prophet never does." The checker's words: "The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent named Alcibiades held that a true prophet never does."
 
 **Mark's answer (2026-12-07):** "montanism - follow both recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.
+
+**Release (2026-12-07).** The notes page failed the live-site commentary check (census ids in "Told elsewhere", research row numbers or engine notes in the handover's prose, British spellings). **Mark's answer (2026-12-07):** "A, release now". The brief, card and tree page are released without the notes page; the notes pages are their own job (`Open-Gaps.md`, "The first notes pages fail the live-site check", 2026-12-07).
