@@ -19,7 +19,8 @@
     "claims-engine": 128926,
     "source-engine": 261606,
     "recheck-skeptic": 84785,
-    "recheck-reassessing": 85022
+    "recheck-reassessing": 85022,
+    "recheck-engine": 183256
   },
   "reported": {
     "research": 359480,
@@ -37,6 +38,7 @@
     "claims-engine": 128926,
     "source-engine": 261606,
     "recheck-skeptic": 84785,
-    "recheck-reassessing": 85022
+    "recheck-reassessing": 85022,
+    "recheck-engine": 183256
   }
 }
