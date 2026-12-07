@@ -7893,3 +7893,15 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Decided.** Gaul is respelled "Gawl" for Alice only; Daniel says it right as written, so his entry is unchanged. Toledo is respelled "Tolaydo", the British tol-AY-doh, in both voices, which is the reading the light BBC-type rule (2026-12-06) points to. Melitius is respelled "Melishius" in both voices. All three are plain letters with no capitals or hyphens. Melitius is removed from the as-written list, where it had been put by mistake; the loader's check that no name is both listed as written and respelled caught it. 188 names from the top 200 stay listed as right as written; Gaul is recorded as right in Daniel only.
 
 **Not changed.** No live recording is touched. Recordings already made keep the old readings (for example Alice's "gool" for Gaul) until each is replaced.
+
+## 2026-12-07 — Two final-quality samples recorded and passed: Priscillian (Alice), the Council of Arles 314 (Daniel) (Mark)
+
+**Why.** Mark asked whether recording could start again; the answer was a one-brief sample of each voice at final quality, "so we can publish them if they pass". Both briefs were new, so no live recording was replaced. Mark: "Run both".
+
+**The run (the tool's own printout).** Priscillian: `--people`, Alice `Xb7hH8MSUJpSbSDYk0k2`, `eleven_multilingual_v2`, `mp3_44100_128`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95}`, 1 item, 4,024 characters of text and 4,066 sent, cap 8,200, attempt 1 of 3 passed all 5 minutes (−21.1 to −21.5 LUFS, 207.7 to 210.9 Hz), gain −1.70 dB to −23.5 LUFS, true peak −3.2 dBTP, 4:43, charged 1,971. Council of Arles, 314: Daniel `onwK4e9ZLuTAKqWW03F9`, `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, 1 item, 2,389 characters of text and 2,424 sent, cap 5,000, attempt 1 of 3 passed all 3 minutes (−22.7 to −23.1 LUFS, 135.6 to 137.7 Hz), gain −0.20 dB to −23.5 LUFS, true peak −3.8 dBTP, 3:00, charged 1,175. Both on `pcm_44100` requests encoded once. Together 3,146 credits; pronunciation work on this thread has cost 13,128.
+
+**Printed swaps.** Priscillian: Gaul to Gawl ×1, Toledo to Tolaydo ×1, 3 years spelled. Arles: Eusebius to Yoosebius ×1, Gaul ×3 as written, 3 years and 1 number spelled.
+
+**Decided (Mark, 2026-12-07).** "both pass, commit them". `cft-website/audio/tree/priscillian.mp3` and `council-of-arles-314.mp3` and their manifest entries are committed as live recordings.
+
+**Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 518). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
