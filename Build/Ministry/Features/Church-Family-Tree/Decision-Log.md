@@ -8140,3 +8140,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Relayed by the parent coordinator, then put to Mark in the close-out session: the card, card check and release (`Engine/steps/card.md`, `card-check.md`, `release.md`) for the five finished briefs as one batch — Syriac (Edessa and Nisibis), Scattered Households, Alexandria, Montanism and Polycarp — on a fresh branch from `main`, one pull request into `main` merged when CI is green, `live` untouched, stopping before any recording (a paid run). A change the checker did not word, or a content failure in a brief or card, stops that brief's release and goes to Mark.
 
 **Ruling.** Mark: "A" (to the parent coordinator), then, asked to confirm in the close-out session: "Yes". This is his word for releasing these five under `release.md` (proving).
+
+## 2026-12-07 — Three facts the card checks left to Mark (Mark)
+
+**What came to Mark.** (1) Polycarp's tree years, now 110 to 155, active 155: 155 is a modern reckoning; the old sources give Eusebius's reign of Marcus Aurelius (161 to 180) or about 167 by Jerome's Chronicle, and no year for his start. Recommended: `end` and `activeYear` 167, from Jerome's Chronicle; `start` stays 110 as a placement. (2) Montanism's `end`, set by the card hand to 799: Theophanes puts the last forced baptism and burning under Leo III (717 to 741). Recommended: 741. (3) Scattered Households' `sourcing` note calls Ignatius's letters "one contested corpus" in "a genuine, unresolved scholarly dispute", a modern judgment. Recommended: drop it, so the sentence reads "…but its most vivid material leans on the seven letters of Ignatius of Antioch."
+
+**Ruling.** Mark: "Follow all recomondaions". All three as recommended.
