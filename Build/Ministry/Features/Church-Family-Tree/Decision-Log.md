@@ -7997,3 +7997,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** After the full check, Polycarp's mended parts ran 653 and 573 words (person top 2), and Alexandria's fixes counted to about 602, 546 and 520 (tradition top 3). Mark: "its not just lenght that determines this, but are there four supportable parts that make better short chapters or are you dividing 3 into 4". Each author laid out the chapters both ways. Polycarp's record holds three bodies of witness that each stand as a chapter; Alexandria's fourth part (Arsinoe) would mostly split part 3 and would leave part 1, the whole picture, at about 600 words. Recommended: Polycarp in three; Alexandria kept at three.
 
 **Ruling.** Mark: "follow your recommendation for polycarp and alexandria".
+
+## 2026-12-07 — Montanism: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Montanism engine brief (`Engine/work/montanism-the-new-prophecy/Outside-Check.md`) left two findings standing: 1.1.4 (bar 22), "challenged the spirit in him" heard today as opposition; 2.4.3 (bars 22, 24), "the Christian Alcibiades" implying the prophets were not Christians. Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "montanism - follow both recommendations". The checker's words for both. With them the Montanism close-out is done.
