@@ -69,3 +69,7 @@ The Persian persecution is dropped; each topic keeps one line a row holds.
 ## The check's fixes, applied
 
 `Entry_Check.md` gave FIX with six changes, each applied word for word: the tile's "In prose, Ephrem answered"; "Church leaders" ending "in the three sieges, who died owning nothing."; "Persecution" naming "Habib, a village deacon near Edessa,"; the covenant alias without "Not monks or nuns."; the summary without "Men and women of the covenant promised to stay unmarried for life."; and `thinness_statement` reading "thinner on ordinary believers and women's own words." Synced with `engine.m6.cli sync` and `atlas-sync`.
+
+## The doorway text and the judgment lines: the checks' fixes, applied
+
+`Entry_Check_Judgments.md` gave FIX on two of Mark's chosen lines (Harmonius, Bardaisan's son, for the songs; "In hymns printed under Ephrem's name" for the hidden and the seen), applied word for word. `Doorway_Check.md` gave FIX on three sentences of `doorway_description` that the mend had left: the doorway now reads "Its people spoke Syriac and lived in the border cities between the Roman and Persian empires. Two of their teachers, Ephrem and Aphrahat, taught the faith in hymns and in prose. The story opens with a church in Edessa, struck by a flood in about 201.", applied word for word.
