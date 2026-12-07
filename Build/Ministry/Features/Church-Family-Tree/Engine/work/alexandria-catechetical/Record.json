@@ -20,7 +20,8 @@
     "seat-reassessing": 81751,
     "seat-skeptic": 82033,
     "claims-check": 100927,
-    "source-check": 179942
+    "source-check": 179942,
+    "author-engine": 235326
   },
   "reported": {
     "research": 247050,
@@ -34,6 +35,7 @@
     "seat-reassessing": 81751,
     "seat-skeptic": 82033,
     "claims-check": 100927,
-    "source-check": 179942
+    "source-check": 179942,
+    "author-engine": 235326
   }
 }
