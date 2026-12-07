@@ -8404,3 +8404,21 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** On pull request #1945 the engine test `engine/m2/tests/test_card_back_audio.py` failed: the card check passed a new Representative summary for Scattered Households (Chloe), and her card-back recording was made from the old one. A new recording is a paid run. Recommended: keep the live summary for this release, and send the passed summary out with a new clip once Mark approves that recording.
 
 **Ruling.** Mark: "a". The entry's `entry.summary` stays as it is live; the passed summary is logged in `Open-Gaps.md` ("Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).
+
+## 2026-12-07 — The First Churches: the writings lane ends at 367 (Mark)
+
+**What came to Mark.** Mark: "i think we need to re-assess the first churches river, while one tradition keeps writing, it isn't in the same sence as a church tradition where congregations form, it seems to be that the movement ended and the tradition of writing kepts alive through different movements". The lane in question is Apocryphal and Pseudepigraphal Literature in Christian Transmission, placed on the tree from 100 to 900; no congregation formed around it, and the 900 counted the books' copying in other churches. Options, in turn: how the tree should show a body of writings; whether only the writings lane or the whole river shortens; and where the writings lane ends (about 200, with the household churches, or 367, Athanasius's thirty-ninth festal letter, its card's last witness). The tree draws a river to the last year of its longest lane, so the river now ends with Montanism, its last church that never moved into another lane.
+
+**Ruling.** Mark: "no i want the river, but shorter that reflects the churches that didnt move into other lanes. then we use connections from there."; then "2 - shorten the river"; then "B, end at 367"; then "Converged, auto mode". The entry's `end` is 367. Its card's dates ("late 2nd to late 4th c."), the river card's lines and its "influential" years ("to Athanasius in 367") already fit, and its life after 367 is carried by its existing links into the Alexandrian teachers and Aquileia.
+
+## 2026-12-07 — Antioch and the Edessa flood go to card and release, and the five go out as text (Mark)
+
+**What came to Mark.** Through the parent coordinator: the card, card check and release for two more briefs with locked text, Antioch in the third century (a tradition brief, four parts) and the Edessa flood of 201 (the first story brief, one part); and whether the five briefs just released go live as text before their recordings are made.
+
+**Ruling.** Mark, to the parent coordinator: "yes, include Antioch and the flood", and "release now as text". The five are live as text only, with no audio until their recordings are made; old recordings stay hidden under the new texts.
+
+## 2026-12-07 — The Syriac Representative `entry` block is mended now (Mark)
+
+**What came to Mark.** Open-Gaps, "Syriac Christianity of Edessa and Nisibis: the Representative `entry` block is out of step with the released brief" (2026-12-07): mend it as its own small job now, or wait for Doc_10 of the Syriac world.
+
+**Ruling.** Mark, to the parent coordinator: "A, mend it now". What the evidence settles is mended in the registry row (`records/worlds/`), under the same check as a card; the four items that need a judgment beyond the sources go to Mark as options.
