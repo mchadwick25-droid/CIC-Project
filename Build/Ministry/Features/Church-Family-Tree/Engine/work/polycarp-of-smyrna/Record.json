@@ -1,7 +1,12 @@
 {
   "kind": "person",
-  "parts": null,
-  "rounds": [],
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "brief",
+      "result": "MEND"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 256380,
@@ -14,7 +19,8 @@
     "seat-scholar": 81198,
     "seat-reassessing": 81147,
     "seat-skeptic": 81542,
-    "claims-check": 103137
+    "claims-check": 103137,
+    "source-check": 203154
   },
   "reported": {
     "research": 256380,
@@ -27,6 +33,7 @@
     "seat-scholar": 81198,
     "seat-reassessing": 81147,
     "seat-skeptic": 81542,
-    "claims-check": 103137
+    "claims-check": 103137,
+    "source-check": 203154
   }
 }

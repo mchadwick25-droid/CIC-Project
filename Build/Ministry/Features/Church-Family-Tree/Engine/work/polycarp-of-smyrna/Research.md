@@ -401,6 +401,8 @@ Where the surviving record is lopsided, and why: his own words are one pastoral 
 | "Crescens the philosopher" | Crescens who carried Polycarp's letter to Philippi; not the Crescens in Justin's story | R137 |
 | "Alce was Polycarp's relative" (or any tie the record does not give) | Alce was Nicetes's sister, and Ignatius greets her as a dear friend in Smyrna; nothing more is said | R70, R128, R131 |
 | A reason for his stand beyond his own words | His reasons are his: he had served Christ and been done no wrong; the Gospel does not teach giving oneself up; he would not curse his King | R1, R50 |
+| "the martyrs before him" (for "those who have already competed") | "the martyrs who had already run their race": the Greek (τῶν προηθληκότων) means all who had finished the contest by then, Polycarp and the martyrs with him among them | R72 |
+| "You threaten fire that burns for an hour and soon goes out" quoted alone | Quote it with its "for" clause: "for you do not know the fire of the judgment to come", which is his reason | R62 |
 
 ## Not for the brief
 

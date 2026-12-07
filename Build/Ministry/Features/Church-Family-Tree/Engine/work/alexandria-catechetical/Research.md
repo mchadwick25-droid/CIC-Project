@@ -332,6 +332,10 @@ Where the surviving record is lopsided, and why: the classrooms themselves (who 
 | Clement's hymn, quoted as his words | The English verse adds words for rhyme; quote only the prose before it | R91 |
 | Dionysius was a pagan philosopher converted by Paul's letters (as fact) | Keep it as the later History's legend; Eusebius calls him Origen's pupil | R28, R105 |
 | Dionysius became bishop about 248 | About 247 | R29 |
+| Christians learned their faith as the city's pagans learned grammar and philosophy | No old source compares the two; tell what they did with Greek learning and their own reasons: Origen gave up his grammar school, then taught able pupils geometry and the philosophers as a help to Scripture; Clement gathers learning for catechumens | R12, R67, R74, R88 |
+| Whole churches broke away and fell away (narrator's voice) | Keep it as Dionysius's own account: "he wrote that" schisms and apostasies of entire churches had followed | R33 |
+| From about 180, teachers (no name given) | Name him: Pantaenus had charge of the instruction about that time | R10 |
+| The pupils who were put to death (as a group) | Name those Eusebius names, from Origen's own count: Plutarch, Serenus, Heraclides, Hero, a second Serenus, and Herais | R7, R8 |
 
 ## Not for the brief
 

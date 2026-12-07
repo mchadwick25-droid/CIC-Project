@@ -1,7 +1,12 @@
 {
   "kind": "tradition",
-  "parts": null,
-  "rounds": [],
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "brief",
+      "result": "MEND"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 247050,
@@ -14,7 +19,8 @@
     "seat-scholar": 81637,
     "seat-reassessing": 81751,
     "seat-skeptic": 82033,
-    "claims-check": 100927
+    "claims-check": 100927,
+    "source-check": 179942
   },
   "reported": {
     "research": 247050,
@@ -27,6 +33,7 @@
     "seat-scholar": 81637,
     "seat-reassessing": 81751,
     "seat-skeptic": 82033,
-    "claims-check": 100927
+    "claims-check": 100927,
+    "source-check": 179942
   }
 }
