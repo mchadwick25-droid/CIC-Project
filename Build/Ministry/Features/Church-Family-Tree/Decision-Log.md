@@ -7963,3 +7963,11 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Ruling.** Mark: "A". The AI-skeptic reading, the outside review, the outside mend and the outside check run by hand; the tally records no further round. The recheck is read as OPEN (no seat blocks, findings open), so its 5 findings go to the outside mend.
 
 **For the list after the five (not acted on; the engine is frozen).** Both traditions run so far reached the 2,500,000 ceiling (Syriac at the outside tally, Antioch at the recheck). The tally stops on the ceiling before recording the recheck's round, so an ordered run past it has no tally for the later steps.
+
+## 2026-12-07 — A brief enters the operating system as its text and pronunciation file only (Mark)
+
+**Ruling.** Mark: "make sure all these briefs are not part of the operating system and are side documents", then: "sorry, the briefs are, all the comments are not. the brief should end up sctricly the brief and pronuniation file, all other crap is stored out of the operating system". A finished brief goes into the live surfaces as its text and its pronunciation file only. Everything else (research, plan, evidence, checks, seats, reviews, open questions, records) stays outside them, in `Build/Ministry/Features/Church-Family-Tree/`.
+
+**Where things stand.** Every proof file so far (Syriac and Antioch) is in `Engine/work/`, under `Build/Ministry/`, outside the live surfaces; this branch changes nothing under `cft-website/`, `cic-website/` or any other live or canonical path. No live code reads `Engine/work/`.
+
+**For the list after the five (not acted on; the engine is frozen).** `steps/release.md` step 4 also writes a notes page into `cft-website/tree/notes/<id>.html`, and the card goes into the live tree; whether those stay with the brief under this ruling is for Mark when the release step is next taken up.
