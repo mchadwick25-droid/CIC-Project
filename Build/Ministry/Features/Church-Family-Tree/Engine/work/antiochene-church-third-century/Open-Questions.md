@@ -47,3 +47,10 @@ Question for Mark: A, go on past the ceiling to the end (spend still recorded fo
 Usage reading (Mark, 2026-12-07, after the outside review came back, the hands at about 2,630,000 tokens recorded): "we are at 33%".
 Mark added: "we have been runing batches of ellenlabs pronunciation also". The threads running those batches draw on the same weekly pool, so the rise from 31% to 33% is not Antioch's alone.
 Mark clarified: "no pushing audio, but respelling names for pronunciation 200 names" — another thread was respelling about 200 names, drawing on the same weekly pool.
+
+## The outside check: two findings
+
+`Outside-Check.md` opens `sentences: 21`, `not_held: 1`, `findings: 2`, `bars: 2, 15`. `tally.py outside` printed "the outside review runs only after a recheck that printed PASS or OPEN, or whose MARK Mark settled (steps/outside-review.md)": the ceiling stopped the recheck before its round was recorded. By `steps/outside-review.md` (The count), Mark chooses line by line: the sentence as it stands, or the checker's words.
+
+1. Bar 2, part 1, paragraph 3, sentences 1-2. As it stands: "Bishops of nearby cities, with clergy of Antioch among them, required a bishop and his clergy to be a pattern of that faith for the people. In time they put out Antioch's own bishop, Paul of Samosata, saying he had failed it." The checker's words: "Bishops of nearby cities, with clergy of Antioch among them, required a bishop and his clergy to set the people an example in every good work. In time they put out Antioch's own bishop, Paul of Samosata, saying he had failed that faith and that example."
+2. Bar 15, part 1, paragraph 10, sentence 1. As it stands: "Later still, bishops quarrelling over whether the Son is of one being with the Father went back to the synod, the meeting of bishops, that had judged Paul." The checker's words add: "It was said to have turned that phrase down."

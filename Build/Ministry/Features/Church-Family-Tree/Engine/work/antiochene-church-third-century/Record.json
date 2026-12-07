@@ -39,7 +39,8 @@
     "seat-skeptic-recheck": 85113,
     "recheck": 162970,
     "ai-skeptic-interrupted": 74152,
-    "ai-skeptic": 84843
+    "ai-skeptic": 84843,
+    "outside-check": 108193
   },
   "reported": {
     "research": 266258,
@@ -64,7 +65,8 @@
     "seat-skeptic-recheck": 85113,
     "recheck": 162970,
     "ai-skeptic-interrupted": 74152,
-    "ai-skeptic": 84843
+    "ai-skeptic": 84843,
+    "outside-check": 108193
   },
   "settled": [
     "brief"
