@@ -1923,7 +1923,7 @@ class Waiver:
 ACCEPTED_OPEN: tuple[Waiver, ...] = (
     Waiver(
         "story-source-notes",
-        ("cft-website/index.html",),
+        ("cft-website/index.html", "cic-website/data/world-census.json"),
         re.compile(r'^\s*"note":.*\b(?:consulted via|known to me, not consulted)\b'),
         "Church Family Tree Open-Gaps 280: the story source notes record real sourcing limits; "
         "their wording waits on Mark.",

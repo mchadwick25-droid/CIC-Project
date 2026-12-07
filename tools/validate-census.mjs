@@ -946,15 +946,54 @@ function checkStoryText(stories) {
 }
 
 (d.movements ?? []).forEach(m => checkPlaceLabel(m.id, m));
+
+// --- gap stories: the map's book icons, told within no tradition's card ---
+// The census holds them in `stories`; the map page's own copy must match them exactly. A story's id is
+// its own and permanent, in a list apart from the movements' ids (one person's id may also name a story).
+const STORY_SOURCE_TYPES = new Set(["primary", "reference"]);
+function checkStories() {
+  if (!Array.isArray(d.stories) || d.stories.length === 0) { errs.push("stories: missing or empty"); return; }
+  const lanes = new Set((d.movements ?? []).map(m => m.laneOrder));
+  const seen = new Set();
+  d.stories.forEach((s, i) => {
+    const at = p => `story ${s?.id ?? `#${i}`}: ${p}`;
+    if (!s || typeof s !== "object") { errs.push(`stories[${i}] must be an object`); return; }
+    if (typeof s.id !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s.id)) errs.push(at("id must be a lower-case slug"));
+    else if (seen.has(s.id)) errs.push(at("duplicate story id"));
+    seen.add(s.id);
+    for (const f of ["title", "region", "teaser", "text", "caveat", "relationsSummary"])
+      if (typeof s[f] !== "string" || !s[f].trim()) errs.push(at(`missing ${f}`));
+    if (!Number.isInteger(s.year)) errs.push(at("year must be a whole number"));
+    if (!lanes.has(s.laneOrder)) errs.push(at(`laneOrder ${s.laneOrder} is not a river`));
+    if (!CONFIDENCE.has(s.confidence)) errs.push(at("confidence must be on the five-level scale"));
+    if (!Array.isArray(s.sources) || !s.sources.length) errs.push(at("needs at least one source"));
+    (s.sources ?? []).forEach((src, j) => {
+      if (!src || typeof src.work !== "string" || !src.work.trim()) errs.push(at(`source ${j} has no work`));
+      if (!STORY_SOURCE_TYPES.has(src?.type)) errs.push(at(`source ${j} type must be primary or reference`));
+      if (typeof src?.note !== "string" || !src.note.trim()) errs.push(at(`source ${j} has no note`));
+    });
+    if (!Array.isArray(s.relatedIds) || !s.relatedIds.length) errs.push(at("relatedIds must name at least one entry"));
+    (s.relatedIds ?? []).forEach(r => { if (!byId.has(r)) errs.push(at(`relatedIds names "${r}", which is not an entry`)); });
+    checkPlaceLabel(`story ${s.id}`, s);
+  });
+  checkStoryText(d.stories);
+}
+checkStories();
+if (basePath) {
+  let base = null;
+  try { base = JSON.parse(readFileSync(basePath, "utf8")); } catch (e) { base = null; }
+  const held = new Set((d.stories ?? []).map(s => s.id));
+  for (const s of base?.stories ?? []) if (!held.has(s.id)) errs.push(`story ${s.id} was published and is gone`);
+}
 if (atlasPath) {
   const html = readFileSync(atlasPath, "utf8");
   const at = html.indexOf('"stories":', html.indexOf("const DATA"));
   const open = html.indexOf("[", at);
   let depth = 0, end = open;
   for (; end < html.length; end++) { if (html[end] === "[") depth++; else if (html[end] === "]" && --depth === 0) break; }
-  const stories = JSON.parse(html.slice(open, end + 1));
-  stories.forEach(s => checkPlaceLabel(`story ${s.id}`, s));
-  checkStoryText(stories);
+  const pageStories = JSON.parse(html.slice(open, end + 1));
+  if (JSON.stringify(pageStories) !== JSON.stringify(d.stories ?? []))
+    errs.push("stories: the map page's copy differs from the census; run python -m engine.m6.cli atlas-sync");
   checkRiverOrigins(html);
 }
 

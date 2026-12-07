@@ -7,10 +7,10 @@
     python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
-    python checks/tally.py --lessons <work folder>
-    python checks/tally.py --waiting <work folder>
+    python checks/tally.py --lessons <the Church Family Tree folder>
+    python checks/tally.py --waiting <the Church Family Tree folder>
 
-`plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
+`plan` records a plan test and prints PASS or PLAN; at its last test, PASS with notes. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
 of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
 check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
@@ -44,6 +44,7 @@ CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
 TELLING = 110
+STORY_TELLING = 145
 PLAN_WORDS = 1200
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -163,7 +164,7 @@ def judge(folder: Path, stage: str) -> tuple[str, list[str]]:
     """Return (PASS, PLAN, MEND, OPEN or MARK, the lines behind it) for a plan test, the full check, the recheck or the outside review."""
     if stage == "plan":
         lines = seat_faults(needed(folder, "plan", PLAN_SEATS))[0] + telling_faults(folder) + came_of_them_faults(folder)
-        return ("PLAN" if lines else "PASS"), lines
+        return ("PLAN" if lines else "PASS"), lines + telling_notes(folder)
     if stage == "brief":
         lines, _ = report_faults(folder, SOURCE_REPORTS)
         reports = needed(folder, "brief", SEATS)
@@ -197,19 +198,42 @@ def words_in(text: str) -> int:
     return sum(1 for token in text.split() if re.search(r"[A-Za-z0-9]", token))
 
 
-def telling_faults(folder: Path) -> list[str]:
-    """A part told past TELLING words will not fit its 525; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
+def told_short(folder: Path) -> list[int]:
+    """The words in each part of the short telling."""
     path = folder / "Short-Telling.txt"
     if not path.exists():
         raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
     parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
-    counts = [words_in(part) for part in parts]
+    return [words_in(part) for part in parts]
+
+
+def telling_faults(folder: Path) -> list[str]:
+    """A tradition's part told past TELLING words will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md).
+
+    For a person, story, council, era or river the count is a flag: telling_notes lists it, and it never fails the plan (Length.md).
+    """
+    counts = told_short(folder)
     plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
     long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
+    if read_record(folder).get("kind") in check_brief.SCOPED:
+        return long_plan
     return long_plan + [
         f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
         for n, words in enumerate(counts, 1)
         if words > TELLING
+    ]
+
+
+def telling_notes(folder: Path) -> list[str]:
+    """For a person, story, council, era or river, each part told past TELLING words (a story, STORY_TELLING), as a note (Length.md)."""
+    kind = read_record(folder).get("kind")
+    if kind not in check_brief.SCOPED:
+        return []
+    top = STORY_TELLING if kind == "story" else TELLING
+    return [
+        f"note: part {n} of the short telling has {words} words, past the flag of about {top}: each piece shows it earns its place, and nothing is cut to fit (Length.md)"
+        for n, words in enumerate(told_short(folder), 1)
+        if words > top
     ]
 
 
@@ -280,7 +304,8 @@ def round_of(folder: Path, stage: str) -> int:
         return 1
     word, lines = judge(folder, stage)
     if word == "PLAN" and done + 1 >= limit:
-        word = "MARK"
+        word = "PASS"
+        lines = [line if line.startswith("note: ") else f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
     record["rounds"].append({"stage": stage, "result": word})
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
@@ -329,7 +354,7 @@ def judged(root: Path) -> int:
 def lessons(work: Path) -> int:
     """Print each bar line cited in more than one brief under `work`, as a table for Mark to rule on."""
     cited: dict[int, set[str]] = {}
-    for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
+    for folder in check_brief.briefs_under(work, "Record.json"):
         found: set[int] = set()
         for name in (*SOURCE_REPORTS, "Recheck.md", "Outside-Check.md"):
             if (folder / name).exists():
@@ -348,7 +373,7 @@ def lessons(work: Path) -> int:
 def waiting(work: Path) -> int:
     """Print the waiting list from each handover's Told elsewhere rows whose home does not exist (Length.md)."""
     homes: dict[str, dict[str, list[str]]] = {}
-    for folder in sorted(p for p in work.iterdir() if (p / "Card-Handover.md").exists()):
+    for folder in check_brief.briefs_under(work, "Card-Handover.md"):
         told = check_record.table_after((folder / "Card-Handover.md").read_text(encoding="utf-8"), "Told elsewhere")[1:]
         research = folder / "Research.md"
         held = check_record.table_after(research.read_text(encoding="utf-8"), "Rows")[1:] if research.exists() else []

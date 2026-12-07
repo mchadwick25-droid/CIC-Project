@@ -16,7 +16,7 @@ Each seat whose own answer blocked the brief hears the mended brief, fresh, as `
 
 ## The count
 
-The coordinator runs `python checks/tally.py work/<slug> recheck`, never the hand: each run records a round.
+The coordinator runs `python checks/tally.py <folder> recheck`, never the hand: each run records a round.
 
 - **PASS.** The brief goes on to the outside review (`steps/outside-review.md`).
 - **OPEN.** No seat blocks, but findings are open. They go to the outside mend.

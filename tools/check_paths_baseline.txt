@@ -9,6 +9,7 @@ Build/Ministry/Communication/CiC_Messaging_Branding_Kit_V0_1_DRAFT.md: Build/Min
 Build/Ministry/Features/Atlas-World-Map/Design/CiC_World_Map_Integration_Assessment_V0_1.md: cic-poc/frontend/src/components/TheTable.tsx
 Build/Ministry/Features/Atlas-World-Map/Design/CiC_World_Map_Integration_Assessment_V0_1.md: cic-poc/frontend/src/components/WorldSelector.tsx
 Build/Ministry/Features/Atlas-World-Map/Integration-Notes.md: Build/Ministry/Technology/CiC_Website_Alexandria_Status_Fix_Thread_Launch_2026-07-20.md
+Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/alexandria-catechetical/Research.md: cic/texts/INDEX.sqlite
 Build/Ministry/Features/Conversation-Transparency-Engine/Adjusted-Design.md: engine/m5/reports/safety-script-run-1..8.json
 Build/Ministry/Features/Conversation-Transparency-Engine/Rulings-Pending.md: Build/reference/method/CiC_Record_Native_World_Build_Process_V1.9.md
 Build/Ministry/Features/Full-UX-Design/Design/CiC_Logo_and_Motion_Brief_V1_0.md: Build/Ministry/Communication/CiC_Logo_Motion_Study_V0_1.html

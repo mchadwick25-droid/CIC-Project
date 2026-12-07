@@ -35,8 +35,7 @@ A tradition, a person, a council and an era share one layout.
 
 ## 5. When a piece, and an era, is done
 
-- A new or rebuilt text passes on its three reviews (Brief Kit, Part 3), judged against the bar. The grade and the blind comparison are recorded with each story and watched as trend measures across batches. They are never a gate and never reopen a story.
+- A new or rebuilt text passes on its three reviews (Brief Kit, Part 3), judged against the bar. The grade is recorded with each story and watched as a trend measure across batches. It is never a gate and never reopen a story.
 - **The grade.** Read by the readers in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/` (two bare-statement readers, one modern-opinion reader, a third read on what their matching sends it, and one first-time listener), each finding citing its line of the bar, and matched by `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/merge.py` and scored once on the whole text by `checks/grade_whole.py` (with `checks/grade.py`), each run on the story's grade folder given on the command line, each finding weighed by its size. Rigor and craft are graded apart, and the overall grade is the lower of the two, never their average. Reading level is judged names out.
-- **The blind comparison.** `Brief-Kit/checks/blind-comparison.md`, against the fixed sample (Brief Kit, Part 3, step 6).
-- **The trend.** Each batch's grades and blind results are set beside the earlier batches'. A fall across two batches goes to Mark with the bar line or kit line its findings point to; the fix goes into the kit, never back into a released story.
+- **The trend.** Each batch's grades are set beside the earlier batches'. A fall across two batches goes to Mark with the bar line or kit line its findings point to; the fix goes into the kit, never back into a released story.
 - An era is complete when its stories have passed their three reviews, or were approved before the Brief Kit, with its era brief and every card in the new layout, timeline included. A grade is a trend measure here too: a C does not block it.

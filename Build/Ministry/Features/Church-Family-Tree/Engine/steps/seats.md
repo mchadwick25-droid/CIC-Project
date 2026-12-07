@@ -48,4 +48,4 @@ A "list" is bar 14, "yes" to talking down bar 23, and "partly" or "no" bar 10: o
 
 ## The batch, heard in a row
 
-At a batch's end the skeptic's seat hears its briefs in a row, then reads the `checks/check_batch.py` list. It writes `work/Batch-Seat.md`: each repeat, with the later brief that holds it.
+At a batch's end the skeptic's seat hears its briefs in a row, then reads the `checks/check_batch.py` list. It writes `../Tradition-Briefs/Batch-Seat.md`: each repeat, with the later brief that holds it.

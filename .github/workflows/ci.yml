@@ -445,6 +445,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /tools/check_open_gaps_numbers.py
+            /Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -561,6 +567,38 @@ jobs:
       - run: python -m pytest tools/tests/test_check_standard_lock.py tools/tests/test_check_brief_variety.py tools/tests/test_list_second_readings.py tools/tests/test_check_tree_overlap.py tools/tests/test_list_story_status.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_grade_whole.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_merge.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_build_set.py Build/Ministry/Features/Church-Family-Tree/Engine/checks/test_checks.py -q
       - run: python Build/Ministry/Features/Church-Family-Tree/Engine/checks/check_rulings.py
       - run: python tools/check_standard_lock.py --base "origin/${{ github.base_ref }}"
+
+  # The tradition engine is locked (Engine/Lock.md, Mark 2026-12-07). Every
+  # locked page and script must match its fingerprint, a changed one must name
+  # a ruling new in Rulings.md, and the scripts must judge the two standard
+  # briefs exactly as when locked. Only the Library files those briefs cite are
+  # fetched (Engine/checks/replay/sources.txt).
+  engine-lock:
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.standard == 'true'
+    name: Tradition engine lock (Lock.md and the replay)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
+          sparse-checkout-cone-mode: false
+      - run: git sparse-checkout add $(sed 's|^|/|' Build/Ministry/Features/Church-Family-Tree/Engine/checks/replay/sources.txt)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/check_lock.py --base "origin/${{ github.base_ref }}"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/replay.py
 
   profile-readability:
     name: Profile readability (briefs this PR edits)

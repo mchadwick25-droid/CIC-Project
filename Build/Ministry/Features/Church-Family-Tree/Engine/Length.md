@@ -19,7 +19,7 @@ The brief points to another home only where that makes the telling clearer or sh
 | Fails | "…a teaching told in its own place." | Nothing is lost by cutting it. |
 | Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. |
 
-What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part, or, for a story, its longer length.
 
 | A piece of the record | Its one home |
 |---|---|
@@ -29,26 +29,24 @@ What a listener needs in order not to be misled is still spoken (`Bar.md` line 2
 | A meeting of the churches | Its council brief |
 | The wider world of the age | The era |
 | What passed from one tradition to the next | The river, and the tree's links |
-| Teaching and doctrine in depth | The teaching segment |
+| Teaching and doctrine in depth, past a person's own major teaching (`kinds/person.md`) | The teaching segment |
 | Sources, their debates, fine points of dating, further reading | The card, and the evidence a visitor can open |
 
 ## The part
 
-Every brief of every kind is one or more parts. A part runs up to about 3:30, which is 525 words. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
+Every brief of every kind is one or more parts. A part runs up to about 3:30, or 525 words. A story is never split: it may run to about 700 words, about 4:40, where its record holds enough to tell it well. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
 
-## A top for each kind
+## Parts for each kind
 
 | Kind | Usual parts | Top |
 |---|---|---|
 | Story | 1 | 1 |
 | Person | 1 | 2 |
-| Council | 1 | 2 |
+| Council, era, river | 1 or more | None |
 | Tradition, cross-church movement | 1 or 2 | 3 |
-| Era | 1 | 2 |
-| River | 10 | 10 |
 
-Inside its top, the plan sets the number of parts. A plan that needs more than its top goes to Mark with the reason. That is the only length question he sees.
+Inside its top, the plan sets the parts. A plan past its top goes to Mark with the reason: the only length question he sees. For a person, story, council, era or river, each word count is a flag: length follows the record inside its kind's scope (`kinds/`).
 
 ## The waiting list
 
-A piece whose home does not exist yet goes on `work/Waiting-List.md`, gathered from each handover's Told elsewhere, with the source lines that hold it and the briefs that leave it out. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.
+A piece whose home does not exist yet goes on `../Tradition-Briefs/Waiting-List.md`, gathered from each handover's Told elsewhere, with the source lines that hold it and the briefs that leave it out. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.

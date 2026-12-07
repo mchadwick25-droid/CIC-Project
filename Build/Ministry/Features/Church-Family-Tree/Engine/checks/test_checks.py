@@ -191,11 +191,11 @@ def test_a_part_one_that_three_seats_hear_as_an_episode_blocks(tmp_path):
 
 def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):
     tally = load("tally")
-    for slug in ("one", "two"):
-        (tmp_path / slug).mkdir()
+    for slug in ("one", "one/people/two"):
+        (tmp_path / slug).mkdir(parents=True)
         (tmp_path / slug / "Record.json").write_text("{}", encoding="utf-8")
         (tmp_path / slug / "Source-Check.md").write_text("sentences: 9\nnot_held: 1\nfindings: 2\nbars: 1, 25\n", encoding="utf-8")
-    (tmp_path / "two" / "Source-Check.md").write_text("sentences: 9\nnot_held: 0\nfindings: 1\nbars: 25\n", encoding="utf-8")
+    (tmp_path / "one" / "people" / "two" / "Source-Check.md").write_text("sentences: 9\nnot_held: 0\nfindings: 1\nbars: 25\n", encoding="utf-8")
     assert tally.main(["tally", "--lessons", str(tmp_path)]) == 0
     assert capsys.readouterr().out.splitlines()[2:] == ["| 25 | one, two | |"]
 
@@ -393,8 +393,8 @@ def test_the_page_copies_the_files_and_escapes_them(tmp_path):
 
 def test_the_trend_page_counts_parts_by_kind(tmp_path):
     page = load("build_page")
-    for slug, parts in (("one", 1), ("two", 2), ("three", 2)):
-        (tmp_path / slug).mkdir()
+    for slug, parts in (("one", 1), ("two", 2), ("two/stories/three", 2)):
+        (tmp_path / slug).mkdir(parents=True)
         record = {"kind": "tradition", "parts": parts, "rounds": [{"stage": "brief", "result": "PASS"}], "outcome": "released", "usage": {"author": 10}}
         (tmp_path / slug / "Record.json").write_text(json.dumps(record), encoding="utf-8")
     assert "<td>tradition</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>30</td>" in page.trend(tmp_path)
@@ -414,11 +414,9 @@ def test_a_plan_is_heard_by_two_seats_and_tested_twice_at_most(tmp_path):
     assert tally.judge(folder, "plan")[0] == "PASS"
     (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "plan"]) == 1
-    assert tally.main(["tally", str(folder), "plan"]) == 1
-    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "MARK"]
-    assert tally.main(["tally", str(folder), "ruling", "plan"]) == 0
-    (folder / "seats" / "plan-skeptic.md").write_text(CLEAN_SEAT.format(seat="skeptic"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "PASS"]
+    assert tally.main(["tally", str(folder), "plan"]) == 1
 
 
 def test_a_part_told_too_long_fails_the_plan(tmp_path):
@@ -426,6 +424,42 @@ def test_a_part_told_too_long_fails_the_plan(tmp_path):
     (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 111, encoding="utf-8")
     word, lines = tally.judge(folder, "plan")
     assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
+
+
+def test_a_story_tells_longer_in_one_part_and_past_its_flag_is_a_note(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    record = json.loads((folder / "Record.json").read_text())
+    (folder / "Record.json").write_text(json.dumps({**record, "kind": "story"}), encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 145, encoding="utf-8")
+    assert not tally.telling_faults(folder) and not tally.telling_notes(folder)
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 146, encoding="utf-8")
+    word, lines = tally.judge(folder, "plan")
+    assert word == "PASS" and any(line.startswith("note: part 1 of the short telling has 146 words, past the flag of about 145") for line in lines)
+
+
+def test_a_person_council_era_or_river_told_past_its_flag_passes_with_a_note(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    record = json.loads((folder / "Record.json").read_text())
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 100 + "\n\nPart 2: Dusk\n\n" + "word " * 160, encoding="utf-8")
+    for kind in ("person", "council", "era", "river"):
+        (folder / "Record.json").write_text(json.dumps({**record, "kind": kind}), encoding="utf-8")
+        word, lines = tally.judge(folder, "plan")
+        assert word == "PASS" and lines == [line for line in lines if line.startswith("note: ")]
+        assert any("part 2 of the short telling has 160 words, past the flag of about 110" in line for line in lines)
+    (folder / "Plan.md").write_text(PLAN + "word " * 1200, encoding="utf-8")
+    assert tally.judge(folder, "plan")[0] == "PLAN"
+
+
+def test_a_long_part_is_a_flag_for_a_person_and_a_look_for_a_tradition(tmp_path):
+    check = load("check_brief")
+    folder = tmp_path / "a-life"
+    folder.mkdir()
+    (folder / "a-life.part1.txt").write_text(PLAIN * 60, encoding="utf-8")
+    (folder / "Record.json").write_text(json.dumps({"kind": "person"}), encoding="utf-8")
+    failed, lines = check.run(folder)
+    assert not failed and any("past the flag of about 525: each part shows it earns its place, and nothing is cut to fit" in line for line in lines)
+    (folder / "Record.json").write_text(json.dumps({"kind": "tradition"}), encoding="utf-8")
+    assert any("(a part runs up to about 525)" in line for line in check.run(folder)[1])
 
 
 def test_a_plan_that_retells_its_rows_fails(tmp_path):
@@ -672,3 +706,41 @@ def test_a_word_to_explain_is_listed_where_a_part_uses_it_with_no_plain_word(tmp
     (folder / "a-church.part2.txt").write_text(PLAIN + "The presbyters kept the money. " + PLAIN + "The bishop came.", encoding="utf-8")
     looks = [line for line in brief.run(folder)[1] if "gloss" in line]
     assert len(looks) == 1 and "gloss part 2: \"presbyter\"" in looks[0]
+
+
+def test_the_lock_names_what_a_tradition_run_uses():
+    lock = load("check_lock")
+    assert lock.locked("Bar.md") and lock.locked("steps/plan.md") and lock.locked("checks/replay/syriac-edessa-nisibis.txt")
+    assert lock.locked("kinds/tradition.md")
+    assert not lock.locked("Lock.md") and not lock.locked("work/x/Plan.md") and not lock.locked("kinds/story.md")
+    assert not lock.locked("checks/__pycache__/tally.cpython-311.pyc")
+
+
+def test_a_locked_file_changes_only_under_a_change_order(tmp_path, monkeypatch):
+    lock = load("check_lock")
+    (tmp_path / "steps").mkdir()
+    (tmp_path / "steps" / "plan.md").write_text("plan\n", encoding="utf-8")
+    (tmp_path / "Rulings.md").write_text("| M1 | x |\n", encoding="utf-8")
+    monkeypatch.setattr(lock, "ENGINE", tmp_path)
+    monkeypatch.setattr(lock, "LOCK", tmp_path / "Lock.md")
+    monkeypatch.setattr(lock, "RULINGS", tmp_path / "Rulings.md")
+    lock.write("V1")
+    assert lock.check(None) == []
+    (tmp_path / "steps" / "plan.md").write_text("plan, changed\n", encoding="utf-8")
+    assert lock.check(None) == ["steps/plan.md: changed without a change order (Lock.md)"]
+    (tmp_path / "Rulings.md").write_text("| M1 | x |\n| M2 | y |\n", encoding="utf-8")
+    lock.write("M2")
+    assert lock.check(None) == []
+    rows = lock.read_lock((tmp_path / "Lock.md").read_text(encoding="utf-8"))
+    assert rows["steps/plan.md"][1] == "M2" and rows["Rulings.md"][1] == "M2"
+    (tmp_path / "steps" / "new.md").write_text("new\n", encoding="utf-8")
+    assert lock.check(None) == ["steps/new.md: not in Lock.md"]
+
+
+def test_brief_folders_are_found_in_each_library_and_nowhere_else(tmp_path):
+    brief = load("check_brief")
+    for rel in ("Tradition-Briefs/syriac", "Tradition-Briefs/syriac/stories/flood", "Council-Briefs/rome-251", "Gap-Stories/abercius", "Engine/checks/replay/standards/syriac"):
+        (tmp_path / rel).mkdir(parents=True)
+        (tmp_path / rel / "Record.json").write_text("{}", encoding="utf-8")
+    found = [p.relative_to(tmp_path).as_posix() for p in brief.briefs_under(tmp_path, "Record.json")]
+    assert found == ["Council-Briefs/rome-251", "Gap-Stories/abercius", "Tradition-Briefs/syriac", "Tradition-Briefs/syriac/stories/flood"]
