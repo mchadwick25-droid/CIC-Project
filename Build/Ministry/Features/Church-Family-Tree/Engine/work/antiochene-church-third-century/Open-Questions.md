@@ -64,3 +64,9 @@ X and Y, order drawn at random (key kept in the coordinator's scratchpad until t
 The three measures: the blind reading prefers the engine's brief; tokens 3,009,912 recorded against the 2,500,000 ceiling; three stops for Mark (the full check, the ceiling at the recheck, the outside check's two lines).
 
 **Mark's answer (2026-12-07):** "a, we are at 33%". One ordered fix of the six items the blind reading left open, from the research file and the held Library only (no words from the live text), a fresh check, then lock for his word on recording. Usage at the end of the outside steps: 33%.
+
+## A fourth part
+
+The ordered fix mended all six items. Moving the later use of Paul's case (Alexander's charge, Nicaea, the quarrel of 359, Athanasius and Hilary each told plainly) to the end of part 2, as the reading asked, put part 2 at 828 words; parts 1 and 3 are 437 and 604. Nothing was cut. A tradition's top is three parts (`Length.md`), so a fourth part is Mark's call. The author also notes that part 1 no longer tells the later use of Paul's case, which the first plan test asked part 1 to carry.
+
+The choices: A, a fourth part (part 2 Paul and his synod; part 3 what came of it: Alexander, Nicaea, the later quarrel; part 4 the persecutions); B, three parts with part 2 at about 830 words; C, move the later-use material back into part 1.

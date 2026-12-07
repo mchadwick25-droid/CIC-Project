@@ -20,7 +20,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| Paul of Samosata's teaching in depth, and the later quarrel over the phrase "of one being" | R24, R44, R47, R48, R90, R91, R99 | the teaching segment | no: waiting list |
+| Paul of Samosata's teaching in depth, and the later quarrel over the phrase "of one being" | R24, R44, R47, R48, R90, R91 | the teaching segment | no: waiting list |
 | Lucian of Antioch's own story: the speech given him, Chrysostom's sermon, the prison eucharist, his burial, his pupils and their lapse | R62, R63, R64, R65, R66, R67, R93, R94, R95, R96, R97, R106 | a person brief | no: waiting list |
 | Babylas of Antioch: the emperor turned from the church, his coffin at Daphne | R18, R87, R88, R112, R113 | a person or story brief | no: waiting list |
 | Malchion's disputation with Paul in full | R29, R48, R92 | a story brief | no: waiting list |
@@ -31,7 +31,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 | Edessa's line of bishops through Serapion | R70, R71 | syriac-edessa-nisibis | yes |
 | Arius' "fellow-Lucianist" | R73, R107 | arius | yes |
 | Dorotheus' service at the imperial dye-works in Tyre | R54 | eusebius-of-caesarea | yes |
-| What Athanasius and Hilary said the synod rejected, and their differing reasons | R99, R102 | the card | yes |
+| Hilary's count of eighty bishops | R102 | the card | yes |
 | The bishops in order, and Geminus the presbyter | R12, R14, R15, R52, R81, R108, R110 | the card | yes |
 
 ## Sources this brief stands on
@@ -48,8 +48,9 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 | S14 Alexander of Alexandria, letter to Alexander of Byzantium | Alexandria, about 324 | an opponent of Lucian's pupils | his charge about Lucian | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 5759-5770 |
 | S15 Eusebius of Caesarea, The Martyrs of Palestine | Caesarea, soon after 311 | a neighbouring churchman, at the time | Romanus at Antioch | `npnf201_eusebius-church-history-life-of-constantine.xml` 46065-46149 |
 | S16 John Chrysostom, sermons on Antioch's martyrs | Antioch, 386 to 397 | a later preacher of their own church | Pelagia; the mother and twin daughters | `john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt` 23826-24351, 32027-32089 |
-| S18 Athanasius of Alexandria, On the Councils | about 359 | a later writer | the synod used in the quarrel over "of one being" | `npnf204_athanasius-select-works-letters.xml` 58974-59057 |
+| S18 Athanasius of Alexandria, On the Councils and History of the Arians | about 357-359 | a later writer | the synod used in the quarrel over "of one being", with his reason and his admission; Zenobia as Paul's supporter, in his voice | `npnf204_athanasius-select-works-letters.xml` 58974-59057 |
 | S19 Hilary of Poitiers, On the Councils | about 359 | a later writer | the synod used in the same quarrel | `npnf209_hilary-poitiers-john-damascus.xml` 9608-9773 |
+| S20 Theodoret of Cyrrhus, Compendium of Heretical Fables II.8 | Cyrrhus in Syria, about 453 | a later writer | that Paul shaped his teaching to win Zenobia's favour, in his voice | `theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt` 31503-31508 |
 | S23 The Council of Nicaea, canon 19 | Nicaea, 325 | the bishops in council | the Paulianists received back | `npnf214_seven-ecumenical-councils.xml` 5296-5303 |
 
 ## Qualifications and disputes the brief left out
