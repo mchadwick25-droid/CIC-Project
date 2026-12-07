@@ -26,7 +26,7 @@ The record is lopsided: one pastoral letter of his own, a letter from his church
 
 Early in the second century, Polycarp, bishop of Smyrna, met Ignatius of Antioch, a prisoner bound for Rome, who urged him by letter to stand firm like an anvil under the hammer. Soon the church at Philippi asked him for Ignatius's letters and his counsel. When their elder Valens strayed, Polycarp grieved for him and asked the church to bring him back, so that the whole body could be saved. He urged them to shun the love of money, hold to the word handed down from the beginning, and copy Christ's endurance. Late in his life, the boy Irenaeus heard him recall John and others who had seen the Lord.
 
-**Rows** (numbers only): R1, R2, R3, R6, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R22, R23, R24, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R41, R45, R76, R86, R119, R124, R125, R126
+**Rows** (numbers only): R1, R2, R3, R6, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R22, R23, R24, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R41, R45, R76, R84, R85, R86, R87, R90, R91, R119, R124, R125, R126, R134, R144, R145
 
 ## Part 2: The stadium at Smyrna
 
@@ -34,7 +34,7 @@ Early in the second century, Polycarp, bishop of Smyrna, met Ignatius of Antioch
 
 Polycarp was very old when the crowd at Smyrna's games called for him. His people persuaded him to leave, and at a farm he prayed for the churches across the world. Betrayed by a servant under torture, he refused to escape and set food before his captors. In the stadium, told to curse Christ, he said he had served his King eighty-six years. Threatened with fire, he warned of the fire of the judgment to come and of eternal punishment, kept for the ungodly. His church wrote that the fire could not burn up his body, so an executioner stabbed him. They meant to keep his day each year.
 
-**Rows** (numbers only): R1, R2, R3, R4, R5, R47, R48, R49, R51, R52, R54, R55, R56, R60, R61, R62, R64, R67, R68, R70, R71, R72, R73, R74, R75, R98
+**Rows** (numbers only): R1, R2, R3, R4, R5, R47, R48, R49, R51, R52, R54, R55, R56, R60, R61, R62, R64, R67, R68, R70, R71, R72, R73, R74, R75, R76, R77, R98
 
 ## Across the brief
 
@@ -58,4 +58,4 @@ Polycarp was very old when the crowd at Smyrna's games called for him. His peopl
 
 **To the card:** who made him bishop (R7, R44, R88, R96, R118); later memory East and West (R77–R81, R88–R95, R101–R117); the year and the competing reigns (R75, R77, R80, R89, R94, R109–R111); what "eighty-six years" counts (R1, R97, R105); what "conceded" means (R45); the dove (R69); the letter's charges against the Jewish residents (R64).
 
-**Flags for Mark:** the brief tells no year. Part 1 holds the weakest tie to the heaviest thing that came of him (R76, the copyists' note that Irenaeus was his pupil); the copying and sending on of the account of his death is told only in part 2.
+**Flags for Mark:** the brief tells no year. After the mend both parts run past 525 words: the full check added what came of him (the letter read, the peace Irenaeus recalled to Victor, the account copied and sent on) and the reason for his counsel, and the person top allows no third part.
