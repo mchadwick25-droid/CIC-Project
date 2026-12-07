@@ -31,7 +31,7 @@ Lopsided, said once in Part 1: their prophets' words reach us only as sayings an
 
 In the second half of the 100s, at Ardabau on the edge of Phrygia, Montanus fell into a trance and spoke as if God spoke through him. Two women, Priscilla and Maximilla, prophesied with him, and their followers called it the new prophecy: the Paraclete, the Helper Jesus promised, speaking now. They kept stricter fasts and called Pepuza Jerusalem. Asia's churches put them out of fellowship. At Carthage they said they had left the unspiritual to defend the Paraclete. Justinian ordered them to give up their faith and sent agents to force it, and in Phrygia they shut themselves in their churches, set them on fire and died.
 
-**Rows** (numbers only): R1, R2, R3, R4, R5, R7, R11, R13, R21, R22, R26, R29, R33, R35, R37, R38, R39, R40, R41, R42, R44, R45, R53, R58, R60, R62, R66, R72, R74, R75, R80, R81, R82, R83, R89, R92, R94, R102, R105, R106, R112, R113, R114, R115, R116, R117, R119, R120, R121, R122, R123, R124, R125, R131, R132, R145, R148, R152, R158, R159, R160, R161, R162, R170
+**Rows** (numbers only): R1, R2, R3, R4, R5, R7, R11, R13, R21, R22, R26, R29, R33, R35, R37, R38, R39, R40, R41, R42, R44, R45, R53, R58, R60, R62, R66, R72, R74, R75, R80, R81, R82, R89, R92, R94, R102, R105, R106, R112, R113, R114, R115, R116, R117, R119, R120, R121, R122, R123, R124, R125, R131, R132, R145, R148, R152, R158, R159, R160, R161, R162, R170
 
 ## Part 2: The prophets speak
 

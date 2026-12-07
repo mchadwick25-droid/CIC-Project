@@ -92,6 +92,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - **Who saw Christ at Pepuza.** Epiphanius cannot say whether it was Quintilla or Priscilla, and Augustine names both.
 - **Women bishops.** The brief keeps them to the Quintillian branch of about 375, as Epiphanius and Augustine do.
 - **The seat of their leaders.** That Pepuza became their center is Jerome's and Michael's report of later days; the first witnesses give only the name Jerusalem.
+- **The end Maximilla foretold.** She said no prophet would follow her, only the end. Epiphanius, about 375, notes that it had not come (R78, R79).
+- **Hippolytus on their faith.** He says they confessed God the Father as the church did; Epiphanius says they thought as the church did of Father, Son and Spirit; Jerome calls those of his day Sabellian. The brief tells Hippolytus's words and his exception.
+- **Firmilian.** He writes in the middle of the third century from Cappadocia, of those who claim the new prophecies; the councils that had converts baptized again are later.
 - **Justinian and the burning.** Procopius hated Justinian and charges him with wanting money. Michael's chronicle is six centuries later, and the killing of Christians in his account is his alone. Theophanes, the last report, is later still.
 - **Augustine's report.** *Against Faustus* XXXII.17 gives no place or time for the Cataphrygians. Hippo, early in the 400s, is where and when Augustine wrote.
 - **The seat of their leaders and their Easter.** The patriarchs at Pepuza are Jerome's report of his own day, the bishop there Michael's of Justinian's, and Easter by the sun Sozomen's of the fifth century. None is told of the first followers.
@@ -107,9 +110,10 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | "a generation or more later", "under the emperor Severus" and "In Tertullian's day" | "the fifteenth of the Emperor Severus" | Jerome puts Tertullian "in the reign of the emperor Severus and Antoninus Caracalla"; Against Marcion, Book I, is worked out from Severus's fifteenth year, reign from 193: about 207. | R72, R102 |
 | "about 375", "some two hundred years after Montanus began" | "the twelfth year of Valentinian and Valens and the eighth of Gratian" | Worked out from their reign, which began in 364. Counted from the two starting years above, it is about 200 to 220 years. | R79, R82, R106 |
 | "One of 428" | The Code's own date, 30 May 428 | Fixed by the Code. | R116 |
-| "Centuries later", under Justinian | None | Rough: Justinian's reign is Widely Accepted; Procopius gives no year for the order or the burning. | R119, R121 |
+| "In the sixth century", under Justinian | None | Rough: Justinian's reign is Widely Accepted; Procopius gives no year for the order or the burning. | R119, R121 |
 | "six centuries afterward" | None | Michael wrote in the twelfth century; the burning he reports is under Justinian. | R123 |
-| "in the 700s", under Leo III | None | Rough: Theophanes tells it among the events of the eighth century. | R125 |
+| "an emperor in the 700s" | None | Rough: Theophanes tells it among the events of the eighth century; the brief does not name the emperor. | R125 |
+| "In the 200s", of Firmilian | None | Rough: the sources table says "mid third century". | R94 |
 
 ## Census leads the sources do not hold
 
