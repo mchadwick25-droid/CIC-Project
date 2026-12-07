@@ -21,7 +21,8 @@
     "recheck-skeptic": 84785,
     "recheck-reassessing": 85022,
     "recheck-engine": 183256,
-    "ai-skeptic": 82986
+    "ai-skeptic": 82986,
+    "outside-check": 153452
   },
   "reported": {
     "research": 359480,
@@ -41,6 +42,7 @@
     "recheck-skeptic": 84785,
     "recheck-reassessing": 85022,
     "recheck-engine": 183256,
-    "ai-skeptic": 82986
+    "ai-skeptic": 82986,
+    "outside-check": 153452
   }
 }

@@ -26,3 +26,11 @@ The research carries over; the check of the live text no longer applies. The new
 
 - Full check of the engine brief: `MEND` (Source-Check.md: not_held 11;Source-Check.md: findings 37;Claims-Check.md: findings 24;reassessing hears a list (bar 14);skeptic hears a list (bar 14);ALARM reading grade 6.8 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats);ALARM reading grade 7.5 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats);).
 - Recheck of the engine brief: `OPEN` (Recheck.md not_held 5, findings 8; the two seats that heard a list now hear a story; grade alarms 6.5 and 7.8, talks down 0 of 6). The open findings go to the outside mend.
+
+## 2. The two lines the outside check left standing
+
+`Outside-Check.md`: sentences 23, not_held 0, findings 2, bars 22, 24. Under `steps/outside-review.md` (The count, MARK), Mark chooses for each line the sentence as it stands or the checker's words; a Haiku hand applies his choice.
+- 1.1.4 (bar 22): as it stands, "Others, who thought they themselves had the Holy Spirit and a gift of prophecy, challenged the spirit in him, and he could no longer be held back." The checker's words: "Others, who thought they themselves had the Holy Spirit and a gift of prophecy, called forth the spirit in him and were taken in by it. He could no longer be held back."
+- 2.4.3 (bars 22, 24): as it stands, "The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent, the Christian Alcibiades, held that a true prophet never does." The checker's words: "The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent named Alcibiades held that a true prophet never does."
+
+**Mark's answer:** waiting.
