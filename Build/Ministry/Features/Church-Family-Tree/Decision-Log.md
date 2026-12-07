@@ -7976,3 +7976,15 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Where things stand.** Every proof file so far (Syriac and Antioch) is in `Engine/work/`, under `Build/Ministry/`, outside the live surfaces; this branch changes nothing under `cft-website/`, `cic-website/` or any other live or canonical path. No live code reads `Engine/work/`.
 
 **For the list after the five (not acted on; the engine is frozen).** `steps/release.md` step 4 also writes a notes page into `cft-website/tree/notes/<id>.html`, and the card goes into the live tree; whether those stay with the brief under this ruling is for Mark when the release step is next taken up.
+
+## 2026-12-07 — Engine proof, Antioch: the checker's words on both outside-check findings (Mark)
+
+**What came to Mark.** The outside check tested the 21 sentences the outside mend changed; two findings stood: bar 2 (part 1 made the synod's standard for clergy one of belief, where the letter's is "an example in all good works") and bar 15 (part 1 named "of one being" without saying why the later bishops went back to the synod). For each, the sentence as it stands or the checker's words. `tally.py outside` could not run: the ceiling had stopped the recheck before its round was recorded.
+
+**Ruling.** Mark: "I would accept both of the checker's recommendations." On the second: "I would not require Athanasius and Hilary to be named here. Their differing testimony is documented in the notes, and the wording appropriately avoids presenting the reported rejection as an established fact." Applied word for word; `tally.py ... settled`. Mark: "Accept both corrections and proceed to the blind comparison."
+
+**Mark on cost.** "I would not sacrifice historical quality to reduce token consumption. However, we should begin distinguishing between the computational effort that produces quality and the effort spent repeatedly checking work that is already satisfactory." And: "The fact that the ceiling prevented the final outside tally is also a process limitation. A production run should ideally retain sufficient capacity to complete its required verification stages. I would investigate this separately from the frozen construction methodology." And: "The next development challenge is efficiency, not narrative quality."
+
+**Tokens.** 3,009,912 recorded against the 2,500,000 ceiling (the author's later runs counted by their rise only; the figure stays rough).
+
+**For the list after the five (not acted on; the engine is frozen).** Efficiency: the share of tokens spent re-checking satisfactory work; a ceiling that leaves room to finish the verification steps; the tally's ceiling stop that leaves no recorded recheck round, so the outside tally cannot run after an ordered overrun.

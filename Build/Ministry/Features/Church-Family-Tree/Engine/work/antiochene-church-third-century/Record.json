@@ -40,7 +40,8 @@
     "recheck": 162970,
     "ai-skeptic-interrupted": 74152,
     "ai-skeptic": 84843,
-    "outside-check": 108193
+    "outside-check": 108193,
+    "haiku-apply": 86101
   },
   "reported": {
     "research": 266258,
@@ -66,9 +67,11 @@
     "recheck": 162970,
     "ai-skeptic-interrupted": 74152,
     "ai-skeptic": 84843,
-    "outside-check": 108193
+    "outside-check": 108193,
+    "haiku-apply": 86101
   },
   "settled": [
+    "brief",
     "brief"
   ]
 }
