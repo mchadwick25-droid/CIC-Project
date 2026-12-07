@@ -31,7 +31,8 @@
     "seat-brief-skeptic": 82505,
     "claims-check": 110459,
     "source-check": 130680,
-    "recheck": 121331
+    "recheck": 121331,
+    "ai-skeptic": 79268
   },
   "reported": {
     "research": 195094,
@@ -48,6 +49,7 @@
     "seat-brief-skeptic": 82505,
     "claims-check": 110459,
     "source-check": 130680,
-    "recheck": 121331
+    "recheck": 121331,
+    "ai-skeptic": 79268
   }
 }
