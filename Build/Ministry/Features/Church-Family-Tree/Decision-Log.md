@@ -7961,3 +7961,18 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** How to test the era and river kinds, which draw on the finished traditions (A, test now on era 1 and update later; B, the first real build is the test; C, test on another era), with the councils of 251 suggested as the council test.
 
 **Ruling.** Mark: "lets wait on these for now. can we instead bring up our other 4 or so that are very close to this quality so we can call them done." The era, river and council test questions wait. The four are the Scattered Households engine brief (branch `claude/scattered-test`; it lacks PR #1937's M7 and M8), the Alexandrian Catechetical tradition, Montanism and Polycarp of Smyrna. The last three carry the AI tells Mark heard on 2026-12-05, whose ordered mend was never done. A coordinator thread (session `session_01JMNsSDAzdZwLpDGwCeqEWv`, branch `claude/era1-close-four`) runs each under `Engine/steps/changes.md` ("A fix to a live text"): the full check at today's bar, one mend, recheck, AI-skeptic, outside review, outside check. A brief that cannot reach the standard with one mend goes back to Mark as a rebuild. Mark's request pulls the briefs back, so "Approved is settled" does not block the close-out.
+## 2026-12-07 — Engine proof, Antioch: on past the ceiling to the outside check (Mark)
+
+**What came to Mark.** After the one mend, the four seats that had blocked all heard a story; the recheck left 5 findings open (bars 2, 9, 17, 22, 28), none disputed. With the recheck hand's tokens recorded the tally printed "MARK: the ceiling is reached. No further step is run." at 2,631,655 of 2,500,000. Choices: A, go on past the ceiling to the end, every hand's tokens still recorded; B, stop and take the brief as it stands to the blind reading.
+
+**Ruling.** Mark: "A". The AI-skeptic reading, the outside review, the outside mend and the outside check run by hand; the tally records no further round. The recheck is read as OPEN (no seat blocks, findings open), so its 5 findings go to the outside mend.
+
+**For the list after the five (not acted on; the engine is frozen).** Both traditions run so far reached the 2,500,000 ceiling (Syriac at the outside tally, Antioch at the recheck). The tally stops on the ceiling before recording the recheck's round, so an ordered run past it has no tally for the later steps.
+
+## 2026-12-07 — A brief enters the operating system as its text and pronunciation file only (Mark)
+
+**Ruling.** Mark: "make sure all these briefs are not part of the operating system and are side documents", then: "sorry, the briefs are, all the comments are not. the brief should end up sctricly the brief and pronuniation file, all other crap is stored out of the operating system". A finished brief goes into the live surfaces as its text and its pronunciation file only. Everything else (research, plan, evidence, checks, seats, reviews, open questions, records) stays outside them, in `Build/Ministry/Features/Church-Family-Tree/`.
+
+**Where things stand.** Every proof file so far (Syriac and Antioch) is in `Engine/work/`, under `Build/Ministry/`, outside the live surfaces; this branch changes nothing under `cft-website/`, `cic-website/` or any other live or canonical path. No live code reads `Engine/work/`.
+
+**For the list after the five (not acted on; the engine is frozen).** `steps/release.md` step 4 also writes a notes page into `cft-website/tree/notes/<id>.html`, and the card goes into the live tree; whether those stay with the brief under this ruling is for Mark when the release step is next taken up.
