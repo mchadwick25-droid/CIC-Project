@@ -6,7 +6,7 @@ One reading from outside the engine, before the card and any recording: the thir
 
 **Run by** Mark, in an outside chat (ChatGPT or Perplexity), spending no tokens here.
 
-1. When the recheck prints PASS or OPEN, or Mark has settled its lines, the coordinator runs `python checks/build_notes.py --paste work/<slug>/For-Outside-Review.md work/<slug>`. The file holds a fixed request, the brief as heard and its notes page. Mark gets that one file.
+1. When the recheck prints PASS or OPEN, or Mark has settled its lines, the coordinator runs `python checks/build_notes.py --paste <folder>/For-Outside-Review.md <folder>`. The file holds a fixed request, the brief as heard and its notes page. Mark gets that one file.
 2. Mark pastes back the review. The coordinator saves it, word for word, as `Outside-Review.md`.
 
 ## The mend
@@ -21,7 +21,7 @@ One reading from outside the engine, before the card and any recording: the thir
 
 ## The check
 
-**Run by** a fresh Opus hand. **Reads** this page, `Bar.md`, The outside review in `Evidence.md`, the `look` lines of `python checks/check_record.py work/<slug>`, and each changed or disputed sentence with the one on either side, its rows and their lines. It opens nothing else.
+**Run by** a fresh Opus hand. **Reads** this page, `Bar.md`, The outside review in `Evidence.md`, the `look` lines of `python checks/check_record.py <folder>`, and each changed or disputed sentence with the one on either side, its rows and their lines. It opens nothing else.
 
 1. Test each changed sentence as `steps/source-check.md` says under On a recheck.
 2. Rule on each point the author left by the test for the outside review.
@@ -32,7 +32,7 @@ Where the author listed nothing, no check runs.
 
 ## The count
 
-The coordinator runs `python checks/tally.py work/<slug> outside`, once.
+The coordinator runs `python checks/tally.py <folder> outside`, once.
 
 - **PASS.** The brief goes on to the notes page and the card.
-- **MARK.** Mark chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. A Haiku hand applies his choice. Then `python checks/tally.py work/<slug> settled`.
+- **MARK.** Mark chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. A Haiku hand applies his choice. Then `python checks/tally.py <folder> settled`.

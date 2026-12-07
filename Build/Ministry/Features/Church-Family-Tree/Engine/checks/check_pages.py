@@ -12,6 +12,7 @@ LIMITS = {
     "Length.md": 600,
     "Bar.md": 1100,
     "steps": 400,
+    "kinds": 500,
 }
 PAGE_LIMITS = {
     "standard/craft.md": 630,

@@ -15,7 +15,7 @@
 11. **List the words to explain,** each with the plain word to say first.
 12. **List what not to say:** each wording easily got wrong, with the right one. A wonder that must stay in its witness's voice; a qualifier that must not be dropped; a motive or outcome the record does not give.
 
-Write no prose for the brief, and no center. Run `python checks/check_record.py --research work/<slug>` before you hand over, and mend each line but `look`.
+Write no prose for the brief, and no center. Run `python checks/check_record.py --research <folder>` before you hand over, and mend each line but `look`.
 
 ## An era or a river
 

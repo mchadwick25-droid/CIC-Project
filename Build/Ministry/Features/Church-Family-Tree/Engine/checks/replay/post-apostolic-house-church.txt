@@ -1,0 +1,135 @@
+# post-apostolic-house-church
+
+## check_brief.py
+hard limit broken: False
+part 1: 602 words, 32 sentences, mean 18.8, grade 8.1, ease 70.8 (names left out), 14 sentences with a reporting verb
+look  part 1 has 602 words (a part runs up to about 525)
+look  sentence of 32 words, for the source checker: Rome's church wrote that it knew many of its people who had gone to pr...
+look  sentence of 30 words, for the source checker: It wrote that letter, now known as First Clement, to Corinth, where a ...
+look  sentence of 36 words, for the source checker: The apostles, Rome wrote, had foreseen strife over the office and arra...
+look  sentence of 26 words, for the source checker: He asked Polycarp, Smyrna's overseer, to call a council and send a mes...
+look  paragraph 2 has 5 sentences (target 1 to 4)
+look  paragraph 4 has 5 sentences (target 1 to 4)
+look  paragraph 7 has 5 sentences (target 1 to 4)
+look  pattern of three: He lived, he said, above a man named Martinus, at the bath of Timotheu
+look  pattern of three: One community, whose place and writer are unknown, kept a handbook cal
+look  filler word: He warned against teachers who denied that Christ truly suffered, and 
+look  pattern of three: He asked Polycarp, Smyrna's overseer, to call a council and send a mes
+look  pattern of three: They are among the few ordinary believers, women and slaves among them
+look  short line with no one in it: Rusticus sentenced them to death.
+part 2: 564 words, 25 sentences, mean 22.6, grade 9.2, ease 69.2 (names left out), 9 sentences with a reporting verb
+look  part 2 has 564 words (a part runs up to about 525)
+look  sentences average 22.6 words (target 12 to 20)
+look  sentence of 26 words, for the source checker: Justin, who taught the faith in the city, described this to the empero...
+look  sentence of 28 words, for the source checker: Those who came to believe, he wrote, had first prayed and fasted for t...
+look  sentence of 53 words, for the source checker: Another community, its place unknown, prayed over the broken bread in ...
+look  sentence of 26 words, for the source checker: Its members fasted on Wednesdays and Fridays, not, the manual said, on...
+look  sentence of 29 words, for the source checker: At Rome, Justin gave the reason for gathering on Sunday: on that first...
+look  sentence of 28 words, for the source checker: Once they had valued wealth above everything, Justin wrote; now they p...
+look  sentence of 32 words, for the source checker: Polycarp, the overseer, or bishop, of Smyrna, asked the elders at Phil...
+look  sentence of 27 words, for the source checker: "Instead of fields, then, buy souls in trouble, each as you are able,"...
+look  sentence of 31 words, for the source checker: Ignatius, the overseer from Antioch, wrote in chains to Smyrna and gre...
+look  paragraph 3 has 5 sentences (target 1 to 4)
+look  pattern of three: Those who came to believe, he wrote, had first prayed and fasted for t
+look  pattern of three: At Rome, Justin gave the reason for gathering on Sunday: on that first
+look  pattern of three: The memoirs of the apostles, which they called Gospels, were read alou
+look  pattern of three: Those who had means gave what each chose, and the one presiding used i
+look  pattern of three: Polycarp, the overseer, or bishop, of Smyrna, asked the elders at Phil
+look  pattern of three: [quote] he wrote, and he meant: visit widows and orphans, and do not o
+look  pattern of three: Ignatius, the overseer from Antioch, wrote in chains to Smyrna and gre
+part 3: 422 words, 21 sentences, mean 20.1, grade 9.2, ease 65.3 (names left out), 8 sentences with a reporting verb
+look  sentences average 20.1 words (target 12 to 20)
+look  sentence of 26 words, for the source checker: At Vienne and Lyon in Gaul, about 177, the Christians were shut out of...
+look  sentence of 26 words, for the source checker: Pothinus, who had been entrusted with the oversight of the church at L...
+look  sentence of 29 words, for the source checker: The letter says it was revealed to Attalus, another of the prisoners, ...
+look  pattern of three: At Vienne and Lyon in Gaul, about 177, the Christians were shut out of
+look  pattern of three: Their own pagan slaves, frightened and urged on by soldiers, accused t
+look  pattern of three: Celsus, a pagan philosopher who wrote against the Christians, mocked t
+look  pattern of three: At Rome, Justin wrote, the household slaves of Christians, children or
+look  pattern of three: She was tortured from morning till evening, and through it all she kep
+look  pattern of three: The letter says it was revealed to Attalus, another of the prisoners, 
+look  pattern of three: The witnesses, the letter says, defended everyone and accused no one; 
+look  part 1 closes: They went out to the usual place and were beheaded, and some believers
+look  part 2 opens (words of part one's first minute: churc, place, rome): Whenever a new believer came up from the water at Rome, the church led
+look  part 2 closes: Masters, Aristides wrote, persuaded their slaves to believe because th
+look  part 3 opens (words of part one's first minute: chris): At Vienne and Lyon in Gaul, about 177, the Christians were shut out of
+look  part 3 closes: The church, which the letter calls a virgin mother, had great joy in r
+look  phrase used again in part 2 (the teaching of the twelve apostles): Another community, its place unknown, prayed over the broken bread in 
+
+## check_record.py
+came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+look  core row R11 is not told: weigh its leaving (bar 27, 28)
+look  core row R12 is not told: weigh its leaving (bar 27, 28)
+look  core row R17 is not told: weigh its leaving (bar 27, 28)
+look  core row R26 is not told: weigh its leaving (bar 27, 28)
+look  core row R30 is not told: weigh its leaving (bar 27, 28)
+look  core row R34 is not told: weigh its leaving (bar 27, 28)
+look  core row R35 is not told: weigh its leaving (bar 27, 28)
+look  core row R45 is not told: weigh its leaving (bar 27, 28)
+look  core row R57 is not told: weigh its leaving (bar 27, 28)
+look  core row R60 is not told: weigh its leaving (bar 27, 28)
+look  core row R65 is not told: weigh its leaving (bar 27, 28)
+look  core row R66 is not told: weigh its leaving (bar 27, 28)
+look  core row R68 is not told: weigh its leaving (bar 27, 28)
+look  core row R70 is not told: weigh its leaving (bar 27, 28)
+look  core row R74 is not told: weigh its leaving (bar 27, 28)
+look  core row R76 is not told: weigh its leaving (bar 27, 28)
+look  core row R79 is not told: weigh its leaving (bar 27, 28)
+look  core row R80 is not told: weigh its leaving (bar 27, 28)
+look  core row R81 is not told: weigh its leaving (bar 27, 28)
+look  core row R83 is not told: weigh its leaving (bar 27, 28)
+look  core row R97 is not told: weigh its leaving (bar 27, 28)
+look  core row R98 is not told: weigh its leaving (bar 27, 28)
+look  core row R102 is not told: weigh its leaving (bar 27, 28)
+look  core row R103 is not told: weigh its leaving (bar 27, 28)
+look  core row R104 is not told: weigh its leaving (bar 27, 28)
+look  core row R105 is not told: weigh its leaving (bar 27, 28)
+look  core row R107 is not told: weigh its leaving (bar 27, 28)
+look  core row R110 is not told: weigh its leaving (bar 27, 28)
+look  core row R111 is not told: weigh its leaving (bar 27, 28)
+look  core row R113 is not told: weigh its leaving (bar 27, 28)
+look  core row R114 is not told: weigh its leaving (bar 27, 28)
+look  core row R115 is not told: weigh its leaving (bar 27, 28)
+look  core row R116 is not told: weigh its leaving (bar 27, 28)
+look  core row R117 is not told: weigh its leaving (bar 27, 28)
+look  core row R118 is not told: weigh its leaving (bar 27, 28)
+look  core row R119 is not told: weigh its leaving (bar 27, 28)
+look  core row R120 is not told: weigh its leaving (bar 27, 28)
+look  core row R133 is not told: weigh its leaving (bar 27, 28)
+look  core row R141 is not told: weigh its leaving (bar 27, 28)
+look  core row R142 is not told: weigh its leaving (bar 27, 28)
+look  core row R143 is not told: weigh its leaving (bar 27, 28)
+look  core row R149 is not told: weigh its leaving (bar 27, 28)
+look  core row R150 is not told: weigh its leaving (bar 27, 28)
+look  core row R151 is not told: weigh its leaving (bar 27, 28)
+look  core row R152 is not told: weigh its leaving (bar 27, 28)
+look  core row R160 is not told: weigh its leaving (bar 27, 28)
+look  core row R163 is not told: weigh its leaving (bar 27, 28)
+look  core row R165 is not told: weigh its leaving (bar 27, 28)
+look  core row R175 is not told: weigh its leaving (bar 27, 28)
+look  core row R177 is not told: weigh its leaving (bar 27, 28)
+look  core row R182 is not told: weigh its leaving (bar 27, 28)
+look  core row R184 is not told: weigh its leaving (bar 27, 28)
+
+## tally.py judge plan
+PLAN
+seeker match is partly (bar 10)
+Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+
+## tally.py judge brief
+MEND
+Source-Check.md: not_held 7
+Source-Check.md: findings 14
+Claims-Check.md: findings 8
+skeptic hears a list (bar 14)
+check_record.py: came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+
+## tally.py judge recheck
+OPEN
+Recheck.md: not_held 4
+Recheck.md: findings 7
+check_record.py: came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
+
+## tally.py judge outside
+MARK
+check_record.py: came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)
