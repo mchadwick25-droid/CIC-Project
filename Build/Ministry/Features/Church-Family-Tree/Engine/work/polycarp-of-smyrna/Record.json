@@ -33,7 +33,8 @@
     "source-engine": 201957,
     "recheck-engine": 175389,
     "ai-skeptic": 83848,
-    "outside-check": 117701
+    "outside-check": 117701,
+    "haiku-apply": 90267
   },
   "reported": {
     "research": 256380,
@@ -60,6 +61,7 @@
     "source-engine": 201957,
     "recheck-engine": 175389,
     "ai-skeptic": 83848,
-    "outside-check": 117701
+    "outside-check": 117701,
+    "haiku-apply": 90267
   }
 }
