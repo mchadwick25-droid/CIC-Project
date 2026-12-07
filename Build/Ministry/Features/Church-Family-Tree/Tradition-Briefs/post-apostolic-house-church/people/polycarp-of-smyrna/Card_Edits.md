@@ -34,6 +34,15 @@ Changes inside kept timeline lines:
 - The Philomelium line names Marcus and Evarestus. R74.
 - The date line adds the hour and the proconsul, and the note names each reign. R75, R77, R80, R89, R94, R109.
 - The Irenaeus lines carry "About 180", the letter to Victor "About 190"; each was "Date unknown" or "In Victor's time". R7, R84-R86.
+- The first period, and its lines on Ignatius and the letter, are now "Early in the second century", where each was "Date unknown". The brief, 1.1.1; R6, R36, R41. Tertullian is now "About 200" (R44), and Eusebius and Jerome are dated as their rows date them (R77, R88).
+- Made bishop: Tertullian and Jerome move from the note into the line, Eusebius is added, and the line is rated Contested. R7, R44, R88, R118.
+- Troas adds the rock (R145). Philippi adds his word that he writes only because they asked (R26). Valens adds his wife, greed and the call back (R38).
+- Irenaeus as a boy adds the comings and goings, and what Polycarp told of the Lord's miracles and teaching. R8-R10.
+- Anicetus: "Anicetus gives place to him" is added, and the note gives the two readings. R16, R45. The turning back adds Valentinus and Marcion. R18, R150.
+- Martyrdom 7 adds that many were sorry they had come (anf01 3925-3926). The crowd at Martyrdom 12 adds the pagans and Jewish residents, with a note (R5, R64). The sail adds the bread, the metal and the smell (Martyrdom 15). The dagger adds the blood, and its note the dove (Martyrdom 16; R69). The trial line no longer opens "In the stadium", which the line before now gives.
+- The Nicetes line becomes two: Nicetes's reason and the church's answer, then the centurion. R64; Martyrdom 17 and 18. The twelfth martyr adds the pagans and the crown. R4, R73, R143.
+- The Victor line becomes three: Victor's accession, Asia's custom and Polycrates. R82-R85. Irenaeus to Victor adds the brethren in Gaul, the fasting and "no one was ever cast out". R86, R87, R146.
+- The copyists' reference becomes "Martyrdom of Polycarp 22". Eusebius's line adds the persecutions, First Peter and Ignatius's letters (R77, R92, R93). Jerome's line adds John, the Passover, Marcion and Valentinus (R88).
 
 ## Added
 
@@ -62,7 +71,8 @@ Not edited; each is a change the release needs.
 | `dates` | "died 161 to 180" | "died in the second century; no year is given". The span is a modern reckoning. |
 | `sourcing` | Ends: "The year of his death is argued. Most scholars now say about 155. Jerome and the Chronicle of Eusebius point to 167." And: "though some scholars argue that its thirteenth chapter was added later." | "His church's account gives the day and month of his death and no year; later writers put it in different reigns." The scholars' view of chapter 13 comes out: a modern view. |
 | `start`, `end`, `activeYear` | 110, 155, 155 | Modern reckonings with no source for them. The map needs numbers: for Mark. |
-| `why`, `voices`, `relationsSummary`, `legacy` | — | No change: none repeats a claim the brief no longer makes. |
+| `why`, `voices`, `relationsSummary` | — | No change: none repeats a claim the brief no longer makes. |
+| `legacy` | "The Library's note says it was Anicetus." | "Irenaeus, who knew Polycarp, says it was Anicetus." The old source names him (R13); a note is no witness. |
 | `modernWorks` | none | None added: no modern work is cited for the card. |
 
 ## Validator
