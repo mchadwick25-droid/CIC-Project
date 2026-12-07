@@ -7809,6 +7809,13 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 
 **What changed.** `checks/tally.py` (the last plan test prints PASS, its lines marked as notes); `steps/plan.md`; `steps/coordinator.md` (PLAN and MARK; the plan is no longer a ruling Mark is asked for); `checks/test_checks.py`; `Rulings.md` (M9). Pages stay within their limits; 58 tests pass; 118 rulings hold their line.
 
+## 2026-12-07 — Brief engine change order: a story is one story, up to about 700 words (M10)
+
+**What came to Mark.** Mark: "ok the parts are for traditions, maybe a person if the biography supports two pards, stories are one story maybe a little longer to tell well". Traditions and people already matched the engine (a tradition up to 3 parts, a person up to 2). A story had a top of one part, 525 words, and the rule "if the weighted story does not fit, it gets another part" could not hold for it. Choices: A, up to about 700 words (about 4:40); B, up to about 600; C, no set top, past about 700 flagged to Mark.
+
+**Ruling.** Mark: "a". A story is never split. It may run to about 700 words, about 4:40, where its record holds enough to tell it well, and is never filled to reach it.
+
+**What changed.** `Length.md` (the part; nothing cut for length); `steps/plan.md` (a story's short telling, 145 words at most); `checks/tally.py` (STORY_TELLING) and `checks/check_brief.py` (STORY_WORDS, a look line past 700 for a story); `checks/test_checks.py`; `Rulings.md` (M10). Pages within their limits; 59 tests pass; 119 rulings hold their line.
 ## 2026-12-07 — The tradition engine lock: version 1, with a guard (Mark, M11)
 
 **What came to Mark.** Mark: "before we do anything we need to lock in and protect the tradition engine. it is working great and i do not want to jepordize that." Choices: A, lock it with a guard that can't be skipped (the two standards brought into the main copy; today's engine as locked version 1; a lock list with an automatic check; a replay test on the standards; each other kind on its own pages); B, two separate engines; C, a ruling only.
