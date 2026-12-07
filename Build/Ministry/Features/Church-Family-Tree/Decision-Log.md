@@ -8074,3 +8074,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** The close-out of the four near-standard briefs is done. Polycarp passed its outside check before M13 merged (every person brief makes clear what they taught, defended and challenged; `Engine/kinds/person.md`). The choices: A, a check for M13 only, one mend if it falls short, recheck and outside check, as Scattered's M7 and M8 ran; B, leave Polycarp closed.
 
 **Ruling.** Mark: "polycarp - follow your recommendation". A.
+
+## 2026-12-07 — Polycarp's M13 mend goes to the outside check without a second outside review (Mark)
+
+**What came to Mark.** Mark: "do we need a second outside review, these all had one the turn previouse from chat gpt". Polycarp had its outside review before M13; the M13 mend changed about a dozen sentences on his teaching, tested by the M13 recheck and to be tested by the outside check. Recommended: skip the second review.
+
+**Ruling.** Mark: "yes, skip it and run the outside mend".
