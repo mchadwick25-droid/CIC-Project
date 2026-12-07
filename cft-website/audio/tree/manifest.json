@@ -1225,9 +1225,9 @@
  },
  "montanism-the-new-prophecy": {
   "file": "montanism-the-new-prophecy.mp3",
-  "bytes": 2334763,
-  "chars": 3879,
-  "text_sha256": "f34d0987ee9e404a8d5f5b53f57f9370e8a24a7a03359349b802fa81ba841e19",
+  "bytes": 5717934,
+  "chars": 9411,
+  "text_sha256": "b52eed485c5baeda1da2dc3c909e321d07ad71a637ff130c0694d4df17837d2f",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1236,7 +1236,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "h6QhUYVoowBJODWTYyV1",
+  "attempts": 1,
+  "credits": 4585,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "mozarabic-christianity": {
   "file": "mozarabic-christianity.mp3",
@@ -3797,22 +3803,28 @@
  },
  "polycarp-of-smyrna": {
   "file": "polycarp-of-smyrna.mp3",
-  "bytes": 1448271,
-  "chars": 2618,
-  "text_sha256": "b3e59eace2d2e1e080868e6d8d2db47e0bdf81f7a1e6bfa683331f5d91bbd861",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
+  "bytes": 9291276,
+  "chars": 8468,
+  "text_sha256": "756465fa7f3ffaf75f38f3a19ceafaf0d26d4fdcd7f1a11fcc2a99837dc17b72",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   },
-  "charsSent": 2690,
+  "segmentFormat": "pcm_44100",
+  "requestId": "EfsyCRS1nihx2DmO2L9l",
+  "attempts": 1,
+  "credits": 4106,
+  "gainDb": -1.8,
+  "targetLufs": -23.5,
+  "charsSent": 8469,
   "openTag": null,
-  "closingTag": null,
-  "requestId": "gMnzrIpaP8hE6dneiVUv"
+  "closingTag": null
  },
  "josephus": {
   "file": "josephus.mp3",
@@ -4700,9 +4712,9 @@
  },
  "post-apostolic-house-church": {
   "file": "post-apostolic-house-church.mp3",
-  "bytes": 2313239,
-  "chars": 3838,
-  "text_sha256": "b29e451c5b5d1ddf938c77b98adf3d2cd72825cbc69121393ac017cb4b2021f2",
+  "bytes": 6266297,
+  "chars": 10661,
+  "text_sha256": "a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4713,17 +4725,17 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "RJ1V0Ylr8jUmxlGHJqCu",
+  "requestId": "6dtfJUTjMTf0w03qHL0B",
   "attempts": 1,
-  "credits": 1861,
-  "gainDb": 0,
+  "credits": 5186,
+  "gainDb": -0.1,
   "targetLufs": -23.5
  },
  "alexandria-catechetical": {
   "file": "alexandria-catechetical.mp3",
-  "bytes": 2153578,
-  "chars": 3565,
-  "text_sha256": "514c42dd66037eed1dffb59dc90ce80514d9c07dd5a17c8806afbb00edfda224",
+  "bytes": 6318541,
+  "chars": 10440,
+  "text_sha256": "16f0b52e16d0a5407e8a279518dafa05bbf24513672ad0aec1dc23e1609ef286",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4734,17 +4746,17 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "W2PC9CubhV5Scmk1l89t",
+  "requestId": "CIfArQwtxslg5e7MBSGp",
   "attempts": 1,
-  "credits": 1728,
-  "gainDb": -0.1,
+  "credits": 5104,
+  "gainDb": -0.2,
   "targetLufs": -23.5
  },
  "syriac-edessa-nisibis": {
   "file": "syriac-edessa-nisibis.mp3",
-  "bytes": 2216272,
-  "chars": 3610,
-  "text_sha256": "859e3ed96e6465d94fb2ed3d192628b5a55d4ba70584416f701ac33c917ed22d",
+  "bytes": 6343410,
+  "chars": 10358,
+  "text_sha256": "17cb3417a2ceaec433ac86d3a03dc08afa6a4a4a8a7ebcce5ab4af0caca72b4c",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4755,10 +4767,10 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "0WgwWRW3yYqwWlawpJOX",
+  "requestId": "rmhjvLCM0JwvgO8AC2zV",
   "attempts": 1,
-  "credits": 1750,
-  "gainDb": 0,
+  "credits": 5092,
+  "gainDb": -0.1,
   "targetLufs": -23.5
  },
  "priscillian": {
