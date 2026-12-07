@@ -23,3 +23,9 @@ The research carries over; the check of the live text no longer applies. The new
 `Record.json` already counts one full check (`brief`) of the live text, made before Mark's ruling of 2026-12-07 ("A, use the engine briefs for all three"), and `tally.py` stops at the ceiling, which Mark ordered this brief past ("A, go past the ceilings for all three"). The engine brief's rounds therefore cannot be recorded by `tally.py`. Its verdict at each stage is read with the tally's own judge, `tally.judge(folder, stage)`, which records nothing, and is written here.
 
 - Full check of the engine brief: MEND (Source-Check.md: not_held 15; Source-Check.md: findings 27; Claims-Check.md: findings 21; ALARM reading grade 7.9 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)).
+
+## 3. The parts, before the mend
+
+The author stopped before editing (`steps/write.md`: "If the writing shows the plan is wrong, stop and say so"). A dry count of the fixes the full check requires (F11 the five martyred pupils named; F12 to F15 each account of Origen's leaving credited, Demetrius and Theotecnus named; F17 the stoning in Libya; F18 Peter's terms; F23 the plague's cost; F24 Clement's reason for healing first; F26 Basil and Gregory reading Origen) gives parts of about 602, 546 and 520 words, against a part of about 525 and a tradition's top of 3. The choices: A, a fourth part, above the top, part one still the whole picture with its details told in later parts (recommended); B, keep three parts, part one at about 4:00.
+
+**Mark's answer:** waiting.
