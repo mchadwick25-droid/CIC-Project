@@ -30,7 +30,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 | Bishops of Laodicea drawn to Syria by Paul's case | R75, R76 | anatolius-of-alexandria-and-laodicea | yes |
 | Edessa's line of bishops through Serapion | R70, R71 | syriac-edessa-nisibis | yes |
 | Arius' "fellow-Lucianist" | R73, R107 | arius | yes |
-| Dorotheus, the presbyter who read Hebrew | R53, R54 | eusebius-of-caesarea | yes |
+| Dorotheus' service at the imperial dye-works in Tyre | R54 | eusebius-of-caesarea | yes |
 | What Athanasius and Hilary said the synod rejected, and their differing reasons | R99, R102 | the card | yes |
 | The bishops in order, and Geminus the presbyter | R12, R14, R15, R52, R81, R108, R110 | the card | yes |
 
