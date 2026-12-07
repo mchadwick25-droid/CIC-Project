@@ -1,10 +1,10 @@
 # Step: the plan
 
-**Run by** the author, a fresh Opus hand. **Reads** this page, `Foundation.md`, `Focus.md`, `Length.md`, the pages in `standard/`, the models in `models/<kind>/` where any are held, `Research.md` and `templates/Plan.md`. **Makes** `Plan.md`, `Center.txt` and `Short-Telling.txt`.
+**Run by** the author, a fresh Opus hand. **Reads** this page, `Foundation.md`, `Focus.md`, `Length.md`, the pages in `standard/`, its kind's page in `kinds/`, if any, the models in `models/<kind>/` where held, `Research.md` and `templates/Plan.md`. **Makes** `Plan.md`, `Center.txt` and `Short-Telling.txt`.
 
-The plan is the brief told short, in 1,200 words at most. It names rows by number and never retells one: the brief does that, and is checked there.
+The plan is the brief told short, in 1,200 words at most. It names rows by number and never retells one.
 
-1. **The center.** One line: what their own record dwells on, as they would say it. Take it from the research's weights, never from fame.
+1. **The center.** One line: what their own record dwells on, as they would say it. Take it from the research's weights, not fame.
 2. **The weights.** What their own record spends its words on, heaviest first, with the share the brief gives each. Say once where it is lopsided.
 3. **Whose record this is,** and where the brief says so.
 4. **The parts.** How many the weighted story needs, and what each later part goes deeper into (`standard/telling.md`, Parts). More than the kind's top (`Length.md`) goes to Mark.
@@ -13,7 +13,7 @@ The plan is the brief told short, in 1,200 words at most. It names rows by numbe
 7. **Under each part, the rows** it stands on, by number, and its quotes, each with its job. Each row listed under a part is told in that part.
 8. **The opening and the ending,** each from the record, with rows.
 9. **What is out, and where it goes.** Each piece with its one home. A home not yet made is marked for the waiting list.
-10. **To the card:** the debates, fine points and qualifications the brief will not carry.
+10. **To the card:** the debates, fine points and qualifications left out.
 
 Copy the center, alone, into `Center.txt`, and the short tellings into `Short-Telling.txt`.
 

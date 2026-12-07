@@ -14,7 +14,7 @@ For each sentence in the narrator's own voice, ask:
 4. **Is it one place, time or witness told as many?** (bar 25).
 5. **Does it use a wording the Do not say list bars?** (bar 9).
 6. **Does a pointer fail the test in `Length.md`, Pointing, or does any sentence speak of the site?** (bar 29).
-7. **Is it a tell?** Rule on each tell `python checks/check_brief.py work/<slug>` lists, and find any other (bar 17). A later part's opening that breaks `standard/telling.md`, Parts, is bar 12. A list its rows (`Evidence.md`) give is none.
+7. **Is it a tell?** Rule on each tell `python checks/check_brief.py <folder>` lists, and find any other (bar 17). A later part's opening that breaks `standard/telling.md`, Parts, is bar 12. A list its rows (`Evidence.md`) give is none.
 
 Open the report with these lines, then one row for each finding: the sentence in full, its bar number, the witness or table row it rests on, and what a listener would wrongly take or hear.
 

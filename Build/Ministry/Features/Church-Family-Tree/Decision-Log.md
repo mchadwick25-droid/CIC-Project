@@ -7832,3 +7832,31 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/Rulings.md`: adds M11. `checks/test_checks.py`: two tests for the lock.
 
 The story-length change (M10, PR #1939) waited for this lock. It goes in next under its own change order, with its lines in `Lock.md` naming M10.
+
+## 2026-12-07 — Brief engine change order: briefs are made in the tradition library, not in the engine (M12)
+
+**What came to Mark.** Mark asked "why does the engine have briefs in it". Its `work/` folder was the workbench for briefs in the making. Asked whether to move them out, Mark said: "yes move them out and ultimatly they should be in the traditions library of briefs". Then came where person, story and council briefs live: A, each kind in its own library; B, inside the tradition they belong to; C, one shared folder.
+
+**Ruling.** Mark: "b then a inside the tradition, so the tradition folder has the 3 or more parts of the brief and the card, and sub folders for each. this aligns with our library structure with cards. but ultimatly makes it easiest for church family tree to access the briefs and cards." Every brief is made in its own folder in `Tradition-Briefs/`. A tradition's folder holds its parts and its card. Its people and stories sit inside it in `people/` and `stories/`, one folder each. A person in more than one tradition sits in the tradition the census gives them. Then Mark added: "i think counsils, eras and rivers are their own file as they are not a part of a tradition, we also will need a gap stories folder". Councils, eras and rivers belong to no one tradition, so each has its own library: `Council-Briefs/`, `Era-Briefs/` and `River-Briefs/`. A story that belongs to no one tradition goes in `Gap-Stories/`.
+
+**What changed.**
+- `Engine/work/` is gone. The Syriac and Scattered Households folders move to `Tradition-Briefs/syriac-edessa-nisibis/` and `Tradition-Briefs/post-apostolic-house-church/`. The frozen copies the replay reads stay in `Engine/checks/replay/standards/`.
+- The steps write `<folder>` for the brief's folder. `steps/thread.md`, The brief's folder, holds the rule. The lessons, waiting and batch-seat lists go to the library's root.
+- `checks/check_brief.py` adds `briefs_under`. `checks/tally.py` (`--lessons`, `--waiting`) and `checks/build_page.py` (`--trend`) use it to search every brief library at any depth, so people and stories inside a tradition are counted, and the engine's frozen standards are not. The lessons and trend tests now use nested folders, and a new test covers the libraries.
+- `Rulings.md` adds M12. `Lock.md` names M12 beside each changed line. The replay passes unchanged.
+- Briefs in progress on other branches move when those branches take `main`: Antioch to `Tradition-Briefs/antiochene-church-third-century/`; the Edessa flood to `Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/`; Alexandria and Montanism to their own tradition folders; Polycarp to `Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/`.
+
+## 2026-12-07 — Brief engine change order: one page per kind, person, story and council (M13, M14)
+
+**What came to Mark.** Mark: "we also have to clarify the style and focus difference, the main things may be different than a tradition". The engine had one focus row per kind, and its telling rules were written with a tradition in mind. The kit's kind pages and today's rulings (person or story, the nine story kinds, martyr priority, story length) sat nowhere the engine reads. Choices: A, one engine page per kind; B, more lines in the pages that exist; C, point the engine at the kit's pages. Then first drafts of the person, story and council pages.
+
+**Ruling.** Mark: "a for one engine page per kind". On the person page: "for people we want a part or second part that clarifies what they taught, their major and unique theology and doctrines"; "what they defended and what they challenged". Then: "they're ready, put them in".
+
+**What changed.**
+- `Engine/kinds/person.md`, `kinds/story.md`, `kinds/council.md` (new), as Mark approved them. Each page gives its kind's center, main things, shape or kind, telling, length and traps. Era and river wait. Tradition has no page: the locked pages are its standard.
+- The person page requires every person brief to make clear what they taught: their major teachings, what in their theology and doctrine was theirs alone, what they defended and what they challenged, each side given in its own words. Where part one cannot hold the life and the teaching both, the teaching gets part two (M13).
+- `steps/plan.md` and `steps/source-check.md`: the planner (and so the author) and the source checker read the brief's kind page. A main thing it names, held in the research but left out, is a bar 28 finding.
+- `Length.md`: a person's own major teaching stays in their brief. The teaching segment keeps what lies past it.
+- `checks/check_pages.py` and `README.md`: the kind pages get a word limit of 500 (the person page runs 466), and the README lists them. Mark has not set this limit; it is his to change.
+- `Rulings.md`: adds M13 and M14. `Lock.md`: M14 against each changed locked line. The kind pages stay outside the lock until each kind has passed its test brief.
+- The replay passes unchanged: traditions are judged exactly as locked.

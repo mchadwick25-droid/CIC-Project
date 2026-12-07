@@ -226,6 +226,15 @@ def gloss_lines(folder: Path, parts: list[tuple[str, str]]) -> list[str]:
     return out
 
 
+LIBRARIES = ("Tradition-Briefs", "Council-Briefs", "Era-Briefs", "River-Briefs", "Gap-Stories")
+
+
+def briefs_under(root: Path, marker: str) -> list[Path]:
+    """Each brief folder holding `marker`, at any depth: in each brief library when `root` holds them (steps/thread.md), else under `root`."""
+    libraries = [root / name for name in LIBRARIES if (root / name).is_dir()] or [root]
+    return sorted(path.parent for library in libraries for path in library.rglob(marker))
+
+
 def parts_of(target: Path) -> tuple[Path, list[tuple[str, str]]]:
     """Return the whole-brief path and each part as (label, text). Joins part files where there are any."""
     if target.is_file():

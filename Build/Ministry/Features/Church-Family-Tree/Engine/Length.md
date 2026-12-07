@@ -29,7 +29,7 @@ What a listener needs in order not to be misled is still spoken (`Bar.md` line 2
 | A meeting of the churches | Its council brief |
 | The wider world of the age | The era |
 | What passed from one tradition to the next | The river, and the tree's links |
-| Teaching and doctrine in depth | The teaching segment |
+| Teaching and doctrine in depth, past a person's own major teaching (`kinds/person.md`) | The teaching segment |
 | Sources, their debates, fine points of dating, further reading | The card, and the evidence a visitor can open |
 
 ## The part
@@ -51,4 +51,4 @@ Inside its top, the plan sets the number of parts. A plan that needs more than i
 
 ## The waiting list
 
-A piece whose home does not exist yet goes on `work/Waiting-List.md`, gathered from each handover's Told elsewhere, with the source lines that hold it and the briefs that leave it out. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.
+A piece whose home does not exist yet goes on `../Tradition-Briefs/Waiting-List.md`, gathered from each handover's Told elsewhere, with the source lines that hold it and the briefs that leave it out. A happening that belongs on an existing entry's card is listed there as a story to write. A new entry on the tree waits for Mark, who rules on the list when a batch ends: admit, fold into another entry, or leave on the card. A piece sent to the teaching segment waits there too.
