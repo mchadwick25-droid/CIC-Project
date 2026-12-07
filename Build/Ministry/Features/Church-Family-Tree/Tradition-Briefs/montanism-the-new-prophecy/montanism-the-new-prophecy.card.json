@@ -89,6 +89,29 @@
    "title": "Chronographia, in Greek with a Latin translation",
    "author": "Theophanes the Confessor",
    "file": "cic/texts/theophanes-confessor_chronographia-pg108-grc-lat_migne1863.txt"
+  },
+  {
+   "title": "Chronicle, his Latin version of Eusebius's",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "The Martyrdom of Pionius, in Greek",
+   "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+  },
+  {
+   "title": "Canons of Laodicea and of Constantinople, in English",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  },
+  {
+   "title": "Novel 45, in Latin and Greek",
+   "author": "Justinian",
+   "file": "cic/texts/justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895.txt"
+  },
+  {
+   "title": "Catechetical Lectures, in English",
+   "author": "Cyril of Jerusalem",
+   "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml"
   }
  ],
  "timeline": [
@@ -280,12 +303,6 @@
      "note": "Kept by Epiphanius, writing about two centuries later. Oehler's print reads no prophetess."
     },
     {
-     "when": "\"the twelfth year of Valentinian and Valens and the eighth of Gratian\", about 375",
-     "text": "Epiphanius says that the end Maximilla foretold has not come, though so many emperors have reigned up to his own time.",
-     "reference": "Epiphanius, Panarion 48.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17222-17227",
-     "note": "About 375: counted from the start of the reign of Valentinian and Valens in 364."
-    },
-    {
      "when": "date unknown",
      "text": "The elder reports that Montanus and Maximilla hanged themselves, and says he does not know whether it is true.",
      "reference": "Eusebius, Church History V.16.13-15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 29775-29821",
@@ -361,7 +378,7 @@
    ]
   },
   {
-   "when": "Around 200, under the emperors Severus and Caracalla",
+   "when": "Under the emperors Severus and Caracalla",
    "headline": "Tertullian takes up their cause in Latin at Carthage",
    "witness": "Tertullian of Carthage, who took the New Prophecy's side",
    "lines": [
@@ -568,6 +585,12 @@
      "reference": "Eusebius, Life of Constantine III.64-65, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 66068-66131"
     },
     {
+     "when": "date unknown",
+     "text": "Sozomen says some thought that the term of one substance could not be admitted without blasphemy, and that it involved the error of Montanus and Sabellius.",
+     "reference": "Sozomen, Church History II.18, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29471-29473",
+     "note": "What some thought, as Sozomen tells it of the time of Constantine."
+    },
+    {
      "when": "fourth and fifth centuries",
      "text": "The canon of Laodicea says those converted from the heresy of the Phrygians, even reputed clergymen, are to be instructed and baptized by the bishops and presbyters of the church. A canon of Constantinople says those who turn to orthodoxy from among them are received as heathen.",
      "reference": "Canons of Laodicea 8 and Constantinople 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 10764-10769, 14989-14994"
@@ -612,6 +635,12 @@
      "text": "Epiphanius says those called the Phrygians accept all the Scripture of the Old and New Testaments and the resurrection of the dead, and think as the holy catholic church does about the Father, the Son and the Holy Spirit, but cut themselves off, saying that the gifts must be received as well.",
      "reference": "Epiphanius, Panarion 48.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17024-17025, 17082-17085",
      "note": "Epiphanius then reads Montanus's oracles as claims to be God."
+    },
+    {
+     "when": "\"the twelfth year of Valentinian and Valens and the eighth of Gratian\", about 375",
+     "text": "Epiphanius says that the end Maximilla foretold has not come, though so many emperors have reigned up to his own time.",
+     "reference": "Epiphanius, Panarion 48.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 17222-17227",
+     "note": "About 375: counted from the start of the reign of Valentinian and Valens in 364."
     },
     {
      "when": "\"the twelfth year of Valentinian and Valens and the eighth of Gratian\", about 375",
@@ -732,12 +761,6 @@
    "headline": "In Phrygia they are still many",
    "witness": "Sozomen, a church historian writing of his own day",
    "lines": [
-    {
-     "when": "date unknown",
-     "text": "Sozomen says some thought that the term of one substance could not be admitted without blasphemy, and that it involved the error of Montanus and Sabellius.",
-     "reference": "Sozomen, Church History II.18, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 29471-29473",
-     "note": "What some thought, as Sozomen tells it of the time of Constantine."
-    },
     {
      "when": "\"to the present day\"",
      "text": "Sozomen writes that under Constantine's law they suffered what other heretics suffered, everywhere but in Phrygia and the lands around it. There they had been many since the time of Montanus, and still are in his own day.",
@@ -892,7 +915,8 @@
    "printed": "Maintenant, disaient-ils, le monde est ruiné et va périr.",
    "work": "Michael the Syrian, Chronicle, French translation by Chabot",
    "file": "cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt",
-   "lines": "20650-20651"
+   "lines": "20650-20651",
+   "secondReading": "same"
   },
   {
    "modern": "Look, a human being is like a lyre, and I swoop over it like a plectrum. The human being sleeps, and I stay awake. Look, it is the Lord who puts people's hearts out of themselves and gives people a heart.",
@@ -900,7 +924,8 @@
    "work": "Epiphanius, Panarion 48.4, ed. Holl",
    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
    "lines": "17401-17452",
-   "uncertain": "Spelled as the scan of Holl's print reads (χἀγὼ for κἀγὼ, ὃ and 6 for ὁ). The saying breaks at a page of the edition: the rest, ἰδού, χύριός ἐστιν. ὁ ἐξιστάνων καρδίας ἀνθρώπων χαὶ διδοὺς καρδίαν ἀνϑρώποις, stands at lines 17452-17453, below the editor's notes, and only the first part is given as printed here. ἐφίπταμαι means fly over."
+   "uncertain": "Spelled as the scan of Holl's print reads (χἀγὼ for κἀγὼ, ὃ and 6 for ὁ). The saying breaks at a page of the edition: the rest, ἰδού, χύριός ἐστιν. ὁ ἐξιστάνων καρδίας ἀνθρώπων χαὶ διδοὺς καρδίαν ἀνϑρώποις, stands at lines 17452-17453, below the editor's notes, and only the first part is given as printed here. ἐφίπταμαι means fly over.",
+   "secondReading": "minor"
   },
   {
    "modern": "I am the Lord God Almighty, dwelling in a human being.",
@@ -908,7 +933,8 @@
    "work": "Epiphanius, Panarion 48.11, ed. Holl",
    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
    "lines": "18089-18091",
-   "uncertain": "Spelled as the scan of Holl's print reads (χύριος for κύριος, ὃ for ὁ). The words of the saying, ἐγὼ, begin the line above."
+   "uncertain": "Spelled as the scan of Holl's print reads (χύριος for κύριος, ὃ for ὁ). The words of the saying, ἐγὼ, begin the line above.",
+   "secondReading": "same"
   },
   {
    "modern": "I am driven away from the sheep like a wolf. I am not a wolf. I am word, and spirit, and power.",
@@ -925,7 +951,8 @@
    "work": "Epiphanius, Panarion 48.12, ed. Holl",
    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
    "lines": "18258-18260",
-   "uncertain": "Spelled as the scan of Holl's print reads (ἀχούσατες for ἀκούσατε)."
+   "uncertain": "Spelled as the scan of Holl's print reads (ἀχούσατες for ἀκούσατε).",
+   "secondReading": "same"
   },
   {
    "modern": "Today there is a sister among us who has been given gifts of revelation. She receives them in the Spirit, in ecstasy, during the Sunday services in church. She talks with angels, and sometimes with the Lord.",
@@ -936,7 +963,8 @@
    "uncertain": "The Latin begins est hodie soror apud nos reuelationum, and a line number of the edition, 20, falls after reuelationum; the printed wording is given from charismata on.",
    "englishPrinted": "We have now amongst us a sister whose lot it has been to be favoured with sundry gifts of revelation, which she experiences in the Spirit by ecstatic vision amidst the sacred rites of the Lord’s day in the church: she converses with angels, and sometimes even with the Lord",
    "englishFile": "cic/texts/anf03_tertullian.xml",
-   "englishLines": "15802-15820"
+   "englishLines": "15802-15820",
+   "secondReading": "minor"
   },
   {
    "modern": "in Christ Jesus there is neither male nor female.",
@@ -944,7 +972,8 @@
    "work": "Epiphanius, Panarion 49.2, ed. Holl, quoting Galatians 3:28",
    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
    "lines": "18834",
-   "uncertain": "Spelled as the scan of Holl's print reads (ϑῆλυς for θῆλυ)."
+   "uncertain": "Spelled as the scan of Holl's print reads (ϑῆλυς for θῆλυ).",
+   "secondReading": "same"
   },
   {
    "modern": "Christ came to me in the form of a woman, clothed in a bright robe. He put wisdom into me, and revealed to me that this place is holy, and that here Jerusalem will come down from heaven.",
@@ -952,7 +981,8 @@
    "work": "Epiphanius, Panarion 49.1, ed. Holl",
    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
    "lines": "18758-18764",
-   "uncertain": "Spelled as the scan of Holl's print reads: χαὶ, ἀπεχάλυψέ and χατιένγαις stand for καὶ, ἀπεκάλυψέ and κατιέναι, the last broken across two lines. Oehler's print, lines 3281-3287, gives the same words, with τύπον for τόπον, and its Latin, hunc locum sanctum esse, confirms the place."
+   "uncertain": "Spelled as the scan of Holl's print reads: χαὶ, ἀπεχάλυψέ and χατιένγαις stand for καὶ, ἀπεκάλυψέ and κατιέναι, the last broken across two lines. Oehler's print, lines 3281-3287, gives the same words, with τύπον for τόπον, and its Latin, hunc locum sanctum esse, confirms the place.",
+   "secondReading": "same"
   },
   {
    "modern": "The church can forgive sins, but I will not do it, so that they do not commit others too.",
@@ -962,25 +992,25 @@
    "lines": "15213-15214",
    "englishPrinted": "The Church has the power to forgive sins; but I will not do it, lest they commit others withal.",
    "englishFile": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-   "englishLines": "9471-9473"
+   "englishLines": "9471-9473",
+   "secondReading": "same"
   },
   {
    "modern": "Do not seek to die in bridal beds, or in miscarriages, or in soft fevers, but to die the martyr's death, so that he who suffered for you may be glorified.",
-   "printed": "Nolite io iectulis nec in aborsibus et iebribus mollibus optare exire, sed in martyriis, uti giorificetur qui est passus pro Yobis",
-   "work": "Tertullian, On Flight in Persecution 9, ed. Oehler",
-   "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
-   "lines": "46475-46477",
-   "uncertain": "Spelled as the scan of Oehler's print reads: io iectulis, iebribus, giorificetur and Yobis stand for in lectulis, febribus, glorificetur and vobis.",
-   "englishPrinted": "seek not to die on bridal beds, nor in miscarriages, nor in soft fevers, but to die the martyr’s death, that He may be glorified who has suffered for you",
-   "englishFile": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
-   "englishLines": "11454-11466"
+   "printed": "seek not to die on bridal beds, nor in miscarriages, nor in soft fevers, but to die the martyr’s death, that He may be glorified who has suffered for you",
+   "work": "Tertullian, On Flight in Persecution 9, English in Ante-Nicene Fathers 4",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "lines": "11454-11466",
+   "uncertain": "The Latin is held only in a damaged scan (Oehler's print, cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt lines 46475-46477), so the English stands alone. The modern wording follows the Latin read through that scan.",
+   "secondReading": "minor"
   },
   {
    "modern": "will lead you into all truth",
    "printed": "Ipse vos inducet in omnem veritatem",
    "work": "Augustine, Against Faustus XXXII.17, quoting John 16:13",
    "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt",
-   "lines": "38480-38481"
+   "lines": "38480-38481",
+   "secondReading": "same"
   },
   {
    "modern": "in part",

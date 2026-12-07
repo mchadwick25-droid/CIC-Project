@@ -142,7 +142,7 @@
      "when": "date unknown",
      "text": "The Teaching of Addai, Edessa's founding story, pictures a great crowd gathering each day for prayer and for the reading of the Old and New Testament and of the Diatessaron.",
      "reference": "Teaching of Addai, cic/texts/addai_doctrine-of-addai.txt line 65, with the editor's note on the word, line 219",
-     "note": "A later work, set in the time of the apostles."
+     "note": "The book is set in the time of the apostles. No old source says when it was written."
     },
     {
      "when": "date unknown",
@@ -883,23 +883,23 @@
    "headline": "Julian Saba dies, a house of baptism is built, and Ephrem dies after nursing the famine's sufferers",
    "lines": [
     {
-     "when": "about 367 and before",
-     "text": "Theodoret says the local people honored Julian with the name Saba, the old man, and that he set up his hermit's hut in the land now called Osrhoene. Sozomen says he practiced philosophy near Edessa. The chronicle records his death.",
-     "reference": "Theodoret, Religious History, cic/texts/theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt lines 101203-101207; Sozomen, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 31834-31838; Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 99",
-     "note": "The date is worked out from the chronicle's own \"year 678\" of the Greeks.",
+     "when": "About 367",
+     "text": "The Chronicle of Edessa records that Julian Saba departed from the world. Theodoret says the local people honored him with the name Saba, the old man, and that he had set up his hermit's hut in the land now called Osrhoene. Sozomen says he practiced philosophy near Edessa.",
+     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 99; Theodoret, Religious History, cic/texts/theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt lines 101203-101207; Sozomen, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 31834-31838",
+     "note": "The date is worked out from the chronicle's own date, \"the year 678\" of the Greeks.",
      "confidence": "Widely Accepted"
-    },
-    {
-     "when": "370s",
-     "text": "Rufinus writes that at the same time Mesopotamia too had noble men strong in the monks' pursuits, some of whom he saw himself near Edessa and around Carrhae.",
-     "reference": "Rufinus, Church History, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 29979-29981",
-     "note": "Rufinus, writing about 402, says he saw them himself."
     },
     {
      "when": "About 370",
      "text": "The great Beth-ma'amuditho, the House of Baptizing, of Edessa is built.",
      "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 101",
      "note": "Worked out from the chronicle's own date, \"the year 681\" of the Greeks."
+    },
+    {
+     "when": "370s",
+     "text": "Rufinus writes that at the same time Mesopotamia too had noble men strong in the monks' pursuits, some of whom he saw himself near Edessa and around Carrhae.",
+     "reference": "Rufinus, Church History, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 29979-29981",
+     "note": "Rufinus, writing about 402, says he saw them himself."
     },
     {
      "when": "About 373",
