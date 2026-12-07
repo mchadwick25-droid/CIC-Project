@@ -15,7 +15,9 @@
     "author-plan": 187242,
     "seat-plan-seeker": 81350,
     "seat-plan-skeptic": 80197,
-    "author-write": 258862
+    "author-write": 258862,
+    "claims-check": 105686,
+    "source-check": 180268
   },
   "reported": {
     "research": 375751,
@@ -24,6 +26,8 @@
     "author-plan": 187242,
     "seat-plan-seeker": 81350,
     "seat-plan-skeptic": 80197,
-    "author-write": 258862
+    "author-write": 258862,
+    "claims-check": 105686,
+    "source-check": 180268
   }
 }

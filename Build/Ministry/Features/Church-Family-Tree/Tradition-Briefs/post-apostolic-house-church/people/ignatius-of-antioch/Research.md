@@ -409,6 +409,10 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "He wanted to die because he hated life" (or any motive he does not give) | His own reasons: to become a disciple, to reach God, to copy the suffering of his God, to be found true bread | R2, R12, R45, R47, R48 |
 | "He wrote seven letters" as the only letters under his name | Seven are his as the old witnesses name them; more letters were later written under his name | R94, R129 |
 | "my love" explained as Christ (or as his earthly desire) | Give his words alone; he does not say what "my love" means. The old Latin reads "desiderium", "desire" (R138); the Syriac and Ruinart's Latin of the Colbert Greek read "love" | R49, R85, R138, R139 |
+| "He would not give orders as Peter and Paul had, he told [Ephesus, Magnesia or Tralles]" | The Peter and Paul line is to Rome alone (Romans 4). To Tralles he asks only whether a condemned man should command as an apostle; to Ephesus, that he does not command as someone great | R34, R12 |
+| "a century later", "two centuries later" said straight after a dated later writer ("About 180, Irenaeus … Origen, a century later") | Anchor each to Ignatius, or give each its own rough time: Origen "in the third century", Eusebius "early in the fourth century" | R89, R98, R92, R101 |
+| "he was going to die by wild beasts at Rome", "on his way to die at Rome" (in the narrator's voice) | His own words: he was led in chains, hoping to fight the beasts at Rome. How and where he died stays in the witnesses' voices | R2, R45, R92, R122 |
+| "They kept away from the thanksgiving meal", "They cared nothing for the widow" (as the narrator's) | His charge: keep "he charged" or "he said" on each sentence | R66, R67 |
 | "Christianity is great when the world hates it" (or "not a thing of silence") as his sure words | The witnesses differ: the shorter Greek and Ruinart's Latin of the Colbert Greek have "not of silence only, but of greatness"; the Syriac and the old Latin tie greatness to the world's hatred. Give one as that form's, or leave it out | R44, R84, R132, R133 |
 
 ## Not for the brief
