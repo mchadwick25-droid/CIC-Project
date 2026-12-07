@@ -7806,6 +7806,134 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/checks/check_brief.py`: lists each word to explain whose first use in a part has no plain word in that sentence or the one on either side; words a grown listener knows are skipped. `Engine/steps/source-check.md`, step 5: the source checker rules on each (bar 21).
 - `Engine/Rulings.md`: M7 (per-part glossing) and M8 (what came of them gathered). `check_rulings.py`: 117 of 117 hold. Five tests added or changed in `Engine/checks/test_checks.py`. No page is over its limit, and no limit changed.
 
+## 2026-12-06 — Pronunciation library: one table for both voices, Claude drafts and Mark rules the contested (Mark)
+
+**Why.** Mark heard "teachen" for "teacher named" in the Scattered Households test recording and asked for "a 11labs voice quality thread and a pronunciation table for names and cities", then: "lets start with the pronunciation library so we get consistant pronunciations with our 2 voices".
+
+**Decided (Mark, 2026-12-06).** "a" on form, "a" on how entries are decided, then "converged, auto mode".
+1. **One table, text swaps, both voices.** `Build/tools/tree-narration-pronunciations.json` serves Alice (people and stories) and Daniel (traditions and councils), both `eleven_multilingual_v2`, which takes respellings and dictionary alias rules but not phoneme rules (ElevenLabs prompting guide). Not an ElevenLabs dictionary: the tool decides what matches and every run prints each swap. Entries may carry `voices`, a per-voice respelling.
+2. **Deciding.** Claude drafts each respelling under the 2026-11-12 rule ("Use the usual English way of saying these names, as an English-language documentary narrator would"). Each entry is tagged `ruled` (Mark said it), `settled` (one standard way, spot-checked) or `contested` (real variants). Contested entries are held, never spoken, until Mark rules, in small batches, most-spoken first. His rulings go here, quoted.
+3. **Built.** The tool applies the table to every run, not person runs only; the `[pause]` tag still never reaches Daniel. A free harvest script, `Build/tools/harvest_pronunciation_candidates.mjs`, ranks the names and places the narration speaks: 943 texts, 5,637 candidate words, 43,271 mentions; the top 200 cover 49.6% and the top 500 66.9%, and 2,340 appear once. The list still holds ordinary words (Life, Church, God) to drop when drafting. Tests: 101 pass.
+
+**Not done.** No recording, no spend, no change to the brief engine or any live recording. Neo was retired 2026-11-28 and is not a column. Open: the speech-to-text slip check and the "less synthetic" levers (options page shared with Mark, not yet chosen).
+
+## 2026-12-06 — Numbers, dates and numerals are spelled out for the voice (Mark)
+
+**Why.** Mark asked how the voices handle numbers. A listening set of five passages (years, a bare "200", Roman numerals, ordinals, a long sentence with a parenthesis) was recorded in Alice and Daniel in two forms, as written and spelled out: 4 requests, 2,664 characters, 1,292 credits, both on `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. The files are review recordings in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "spelled out sounds better, use that."
+
+**Built.** `Build/tools/narration_speech.mjs` spells numbers in the request text only, for every run and both voices: years as a narrator says them (328 "three twenty-eight", 1713 "seventeen thirteen"), ranges, decades (the 300s), ordinals, dates ("14 September" as "the fourteenth of September"), amounts, and regnal numerals after a listed name (Leo I as "Leo the first"; a bare "I" is left alone elsewhere). A 3 or 4 digit number is a year unless a counted noun follows ("300 men"); the list is `COUNTED_NOUNS`. The page text, the census and the recording fingerprint are unchanged. Every run prints a count of each kind of change and anything left as written. Over the whole corpus (943 texts): 3,557 years, 307 dates, 231 regnal numerals, 216 decades, 101 amounts, 53 small numbers, 16 ordinals, 15 ranges, none left unplaced. `regnal` in the pronunciation table lists the 63 names that take a numeral.
+
+**Not decided.** The listening set also split the long sentence in passage 5 into short sentences; that is a rewrite of brief text, not a tool step, and is not part of this ruling. No live recording is changed; new and replaced recordings pick this up.
+
+## 2026-12-06 — The pronunciation target is a light BBC-type English (Mark)
+
+**Mark, 2026-12-06 (verbatim).** "we are using slight bbc type voices". Said after "an example is we have usa spelling now but an international pronunciation": the page spells in US English and the voices say it in a light British, BBC-type accent.
+
+**What it settles for the table.** The 2026-11-12 rule ("the usual English way of saying these names, as an English-language documentary narrator would") is read as a light BBC-type English. Respellings are drafted to that: Basil as BAZ-il, Valens as VAY-lenz, dates in British order ("the fourteenth of September"), "oh" in years ("three oh five"). The page keeps US spelling; spelling does not change what the voices say, so it is not respelled. Entries where a US and a British reading differ are marked contested for Mark's ear.
+
+**Not changed.** No recording and no spend; the held entries stay held.
+
+## 2026-12-06 — The 34 Syriac-brief names are said right as written; respellings dropped (Mark)
+
+**Why.** The first ear sample said each name from a drafted respelling ("EE-frem", "GOO-ree-ah", "pah-LOOT"), alone in a list, in Daniel's voice: 1 request, 433 characters, 210 credits. Mark: "this all to robotic, and flat, there are double letters like ee". The respellings were written for a human reader and the voice read their capitals, hyphens and doubled letters as odd words; names alone in a list also gave it nothing to rise and fall on.
+
+**Second sample.** Mark chose to test the names as written, each in a short sentence ("a"). Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, stability 0.95, similarity 0.68, style 0, speaker boost on: 1 request, 34 sentences, 1,353 characters, cap 1,500, charged 656. Review recording in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "yes this is great, everything sounded good." All 34 names (Ephrem, Bardaisan, Addai, Habib, Qona, Sha'ad, Babu, Shamuna, Guria, Battheus, Palut, Sozomen, Theodoret, Edessa, Nisibis, Harmonius, Diatessaron, Abgar, Egeria, Zeno, Hosea, Jovian, Constantius, Licinius, Valens, Ammianus, Serapion, Nebo, Bel, Marcion, Mani, Antioch, Epiphany, Syriac) are right as written in Daniel's voice, so none gets a respelling.
+
+**Built.** The 34 held drafts are removed from the table. The names are listed under `asWritten` with the voice, model and date they were heard, and the loader refuses a name that is both tested as written and respelled. A name is added there only after an ear test. The Syriac brief needs no pronunciation entry and can be recorded when its text is locked, with the usual sample.
+
+**The working rule this gives the table.** Test a name as written, in a sentence, before respelling it; respell only what sounds wrong, and in plain letters. Alice has not heard these names; the test was Daniel only.
+
+**Open.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) use the same capital and hyphen style. They have not been tested against their plain spelling in a sentence, in either voice.
+
+## 2026-12-06 — The seven live respellings sound wrong; they are under review (Mark)
+
+**Test.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) were recorded against their plain spelling, one sentence each, in Alice and Daniel: 4 requests, 1,278 characters, cap 1,500, charged 620 (Alice 148 plain and 162 respelled; Daniel 148 and 162), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Review recordings in the coordinator's scratchpad, not live audio.
+
+**Mark, 2026-12-06 (verbatim).** "no the respelled is bad, it makes every syliable emphasised wrongly". This agrees with his earlier "this all to robotic, and flat, there are double letters like ee" on the drafted Syriac respellings: respellings written with capitals and hyphens (OR-ih-jen, yoo-SEE-bee-us) make the voice stress every syllable.
+
+**Not yet decided.** Whether the plain spelling sounds right for each of the seven. The seven were first fixed on 2026-11-12 after Mark heard them said wrongly in the live Origen brief, so some may need a respelling in plain letters, with no capitals or hyphens. Nothing live is changed and no recording is made. Recordings already made with these respellings are not re-recorded without Mark's word.
+
+## 2026-12-06 — The seven respellings: five said as written, Eusebius and Caesarea in plain letters (Mark)
+
+**Heard (Mark, 2026-12-06, verbatim).** On the seven in Alice: "alice plain sounded better but still struggled with eusibius and ceceria". On Daniel: "daniel plain was fine". On Caesarea plain: "cesiria still sounds seesaria". After the candidate test: "i cant tell a difference of 1 and 3 (2 is not right), and 4 and 6 (5 is not right)".
+
+**Candidate test.** Six plain-letter spellings, one sentence each, Alice and Daniel: 2 requests, 548 characters, cap 700, charged 133 each (266), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Eusebius: 1 Yoosebius, 2 Yusebius, 3 Yewsebius. Caesarea: 4 Sesarea, 5 Sezarea, 6 Sessarea.
+
+**Decided (Mark's words, the coordinator's reading).** Yusebius and Sezarea are wrong; Yoosebius and Yewsebius sound alike and right, and so do Sesarea and Sessarea. The simplest of each is used, for both voices.
+1. **Eusebius is respelled "Yoosebius" and Caesarea "Sesarea"**, in plain letters with no capitals or hyphens. This replaces yoo-SEE-bee-us and sess-uh-REE-uh, which made the voice stress every syllable.
+2. **Origen, Hexapla, Rufinus, Decius and Nazianzus are said as written** (Alice's plain sounded better, Daniel's was fine). Their entries are removed and the names listed under `asWritten`.
+3. The table's working rule stands: test a name as written in a sentence before respelling it, and write any respelling in plain letters.
+
+**Recordings already made.** Recordings made with the old respellings are not re-recorded without Mark's word. Briefs that name these seven, recorded before today, may carry the wrong stress; a list of them is available if Mark wants to replace some over time.
+
+**Cost of the pronunciation tests today.** Numbers set 1,292, Syriac names 210 and 656, the seven 620, two names 266: 3,044 credits.
+
+## 2026-12-07 — The top 200 names and places heard as written; 189 are right, three open (Mark)
+
+**The run.** The 200 most-spoken names and places in the census and briefs (ordinary words and the 41 already tested removed, by `Build/tools/harvest_pronunciation_candidates.mjs`), each as written in a short sentence, in four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,729, 1,731, 1,705 and 1,813 (caps 3,600, 3,600, 3,600 and 3,800 for both voices); charged 1,676, 1,678, 1,654 and 1,758, in all 6,766 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 9,810 credits.
+
+**Mark, 2026-12-07 (verbatim).**
+- Batch 1: "Batch one was great except, gaul sounded gool, not gaul, on alice, not daniel".
+- Batch 2: "Batch 2 is it tolato or tolido? i am not sure which is correct everything else is great".
+- Batch 3: "Batch 3 was all good".
+- Batch 4: "batch 4 - elelius didn't sound correct, everything else was good".
+
+**Recorded.** 189 names are listed under `asWritten` as right in both voices (the 9 ordinary words that slipped into the list, such as Old, Society and Spanish, are not listed). Gaul is right in Daniel only and is marked `voiceOnly`. Toledo and the name heard as "elelius" are not listed.
+
+**Open.**
+- Gaul in Alice: "gool". Needs a plain-letter respelling for Alice, tested in the sentence; Daniel says it right as written.
+- Toledo: Mark does not know which reading is right. The British dictionaries give tol-AY-doh and the American one tuh-LEE-doh; under the light BBC-type rule (2026-12-06) the British one fits. Not decided.
+- "elelius": batch 4 held Elias (13), Melitius (24) and Elishe (44); Mark has not said which.
+
+## 2026-12-07 — Gaul (Alice only), Toledo and Melitius respelled in plain letters (Mark)
+
+**The test.** Seven candidates for Alice and four for Daniel, one sentence each: 2 requests, 355 characters (Alice 220, Daniel 135), cap 600, charged 107 and 65, 172 in all, `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Alice: 1 Gawl, 2 Gall, 3 Gawll (Gaul), 4 Tolaydo, 5 Toleedo (Toledo), 6 Melishius, 7 Melishus (Melitius). Daniel: 1 Tolaydo, 2 Toleedo, 3 Melishius, 4 Melishus. Review recordings, not live audio. Pronunciation tests on this thread have cost 9,982 credits.
+
+**Mark, 2026-12-07 (verbatim).** On Melitius: "elelius was melitius". Then: "1 gawl, 2 tolaydo, melishius in both".
+
+**Decided.** Gaul is respelled "Gawl" for Alice only; Daniel says it right as written, so his entry is unchanged. Toledo is respelled "Tolaydo", the British tol-AY-doh, in both voices, which is the reading the light BBC-type rule (2026-12-06) points to. Melitius is respelled "Melishius" in both voices. All three are plain letters with no capitals or hyphens. Melitius is removed from the as-written list, where it had been put by mistake; the loader's check that no name is both listed as written and respelled caught it. 188 names from the top 200 stay listed as right as written; Gaul is recorded as right in Daniel only.
+
+**Not changed.** No live recording is touched. Recordings already made keep the old readings (for example Alice's "gool" for Gaul) until each is replaced.
+
+## 2026-12-07 — Two final-quality samples recorded and passed: Priscillian (Alice), the Council of Arles 314 (Daniel) (Mark)
+
+**Why.** Mark asked whether recording could start again; the answer was a one-brief sample of each voice at final quality, "so we can publish them if they pass". Both briefs were new, so no live recording was replaced. Mark: "Run both".
+
+**The run (the tool's own printout).** Priscillian: `--people`, Alice `Xb7hH8MSUJpSbSDYk0k2`, `eleven_multilingual_v2`, `mp3_44100_128`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95}`, 1 item, 4,024 characters of text and 4,066 sent, cap 8,200, attempt 1 of 3 passed all 5 minutes (−21.1 to −21.5 LUFS, 207.7 to 210.9 Hz), gain −1.70 dB to −23.5 LUFS, true peak −3.2 dBTP, 4:43, charged 1,971. Council of Arles, 314: Daniel `onwK4e9ZLuTAKqWW03F9`, `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, 1 item, 2,389 characters of text and 2,424 sent, cap 5,000, attempt 1 of 3 passed all 3 minutes (−22.7 to −23.1 LUFS, 135.6 to 137.7 Hz), gain −0.20 dB to −23.5 LUFS, true peak −3.8 dBTP, 3:00, charged 1,175. Both on `pcm_44100` requests encoded once. Together 3,146 credits; pronunciation work on this thread has cost 13,128.
+
+**Printed swaps.** Priscillian: Gaul to Gawl ×1, Toledo to Tolaydo ×1, 3 years spelled. Arles: Eusebius to Yoosebius ×1, Gaul ×3 as written, 3 years and 1 number spelled.
+
+**Decided (Mark, 2026-12-07).** "both pass, commit them". `cft-website/audio/tree/priscillian.mp3` and `council-of-arles-314.mp3` and their manifest entries are committed as live recordings.
+
+**Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 519). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
+
+## 2026-12-07 — The next 200 names: batches 1 and 2 heard as written, all good (Mark)
+
+**The run.** The next 200 names and places by frequency (ordinary words, single letters and the 232 already tested removed), each as written in a short sentence, four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,765, 1,761, 1,732 and 1,766 (cap 3,800 for both voices each); charged 1,712, 1,708, 1,680 and 1,712, in all 6,812 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 19,940 credits.
+
+**Mark, 2026-12-07 (verbatim).** "batch 1 and 2 all good".
+
+**Recorded.** The 100 names of batches 1 and 2 (Lucifer, Callistus, Louis ... Athanasios, Brendan, Calvin) are listed under `asWritten` as right in both voices; the list now holds 327 names. Batches 3 and 4 (names 101 to 200) have not been heard; nothing from them is listed.
+
+## 2026-12-07 — The next 200 names: batches 3 and 4 heard as written, all good (Mark)
+
+**Mark, 2026-12-07 (verbatim).** "batch 3 and 4 all good". The run, settings and cost are in the entry above, "The next 200 names: batches 1 and 2 heard as written, all good".
+
+**Recorded.** The 100 names of batches 3 and 4 are listed under `asWritten` as right in both voices; the list now holds 427 names. All 200 of the next 200 names are right as written, with no respelling needed. Together with the top 200 (188 right as written in both voices, Gaul in Daniel only, and Gaul, Toledo and Melitius respelled), 400 of the most-spoken names and places have been heard. Respellings live in the table: Eusebius, Caesarea, Gaul (Alice only), Toledo and Melitius.
+
+**What this says about the rule.** The voices say almost every name right as written: of 400 tested, 3 needed a respelling and 1 more (Gaul) only in Alice. The table's working rule stands: test a name as written before respelling it.
+
+## 2026-12-07 — Recording_Settings.md gains "What the tool does to the text first" (Mark)
+
+**Why.** The page still described the old behaviour. Mark asked for the update to be drafted, saw the proposed section on the coordinator's page (https://claude.ai/artifact/RgPqSuvqmnfLpva7JAdXJy), and ruled: "apply it".
+
+**Decided (Mark, 2026-12-07).** `Brief-Kit/Recording_Settings.md` has one new section before "A person". It states what every run, person or tradition, in either voice, does to the text before sending it: names in the pronunciation table are replaced by plain-letter respellings (one voice only where needed, as Gaul is for Alice); years, ranges, decades, ordinals, dates and regnal numerals are spelled as a narrator says them; nothing else changes, so the audio may change how a word is said but never which words; the voices follow a light BBC-type English and the page keeps US spelling. It lists what the run prints (the `respellings` line, each item's swaps with counts, the `spoken numbers` line), checked with the settings. It also sets the rule for a new name: test it as written in a sentence in both voices, add a respelling only if Mark hears the plain form fail, test it in the same sentence, and list a name heard right under `asWritten`. Nothing else on the page changed: the loudness paragraph, both commands, the level check and the caps stand.
+
+**Not changed.** No recording and no spend.
 ## 2026-12-06 — Brief engine: keep it, and prove it on era 1 subjects it was not tuned on (Mark)
 
 **What came to Mark.** An analysis of the engine after the thread that built it said there was no engine. The engine exists and runs: the standard, `Bar.md`, 19 step pages, 9 scripts with their tests, and the ruling ledger. Its standard brief, the Scattered Households test of 2026-12-06 (branch `claude/scattered-test`), spent 2,130,329 tokens. What is not shown is that it holds on subjects it was not shaped on. Three options were offered: A, keep the engine and prove it on unseen subjects; B, redesign from scratch; C, move the order into code first.
