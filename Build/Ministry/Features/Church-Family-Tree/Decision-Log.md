@@ -7991,3 +7991,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** The outside check of the Scattered Households ordered fix (`Engine/work/post-apostolic-house-church/Fix-Outside-Check.md`) left two findings standing: 1.4.2 (bar 20), Rome's letter to Corinth split by a nested clause; 4.1.1 (bar 17), Ignatius brought back in part 2's words. Mark chooses each line as it stands or the checker's words (`Engine/steps/outside-review.md`, The count).
 
 **Ruling.** Mark: "scattered - follow both recommendations". The checker's words for both. With them the Scattered Households close-out (M7 and M8, four parts) is done.
+
+## 2026-12-07 — Polycarp in three parts; Alexandria stays in three (Mark)
+
+**What came to Mark.** After the full check, Polycarp's mended parts ran 653 and 573 words (person top 2), and Alexandria's fixes counted to about 602, 546 and 520 (tradition top 3). Mark: "its not just lenght that determines this, but are there four supportable parts that make better short chapters or are you dividing 3 into 4". Each author laid out the chapters both ways. Polycarp's record holds three bodies of witness that each stand as a chapter; Alexandria's fourth part (Arsinoe) would mostly split part 3 and would leave part 1, the whole picture, at about 600 words. Recommended: Polycarp in three; Alexandria kept at three.
+
+**Ruling.** Mark: "follow your recommendation for polycarp and alexandria".

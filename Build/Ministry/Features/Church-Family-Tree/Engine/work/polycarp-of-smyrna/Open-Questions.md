@@ -27,4 +27,4 @@ The research carries over; the check of the live text no longer applies. The new
 
 The one mend (`Evidence.md`, Changed in the mend) settled the full check's findings, adding names, reasons and what came of him from rows. The parts now run 653 and 573 words. A part runs up to about 525, nothing is cut for length, and a person's top is 2 parts (`Length.md`). The choices: A, a third part, above the top, part one still the whole picture (recommended); B, keep two parts, about 4:20 and 3:50.
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "follow your recommendation for polycarp and alexandria". Polycarp is re-divided into three parts, its record's three chapters (his own letter; the Rome and Irenaeus witness; his church's account of his death), one over the person top.
