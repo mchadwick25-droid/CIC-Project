@@ -47,7 +47,8 @@
     "outside-check": 125633,
     "fix-research": 159299,
     "fix-check": 126459,
-    "fix-research-mend": 98709
+    "fix-research-mend": 98709,
+    "fix-author": 162648
   },
   "reported": {
     "research": 363257,
@@ -72,6 +73,7 @@
     "outside-check": 125633,
     "fix-research": 159299,
     "fix-check": 126459,
-    "fix-research-mend": 98709
+    "fix-research-mend": 98709,
+    "fix-author": 162648
   }
 }

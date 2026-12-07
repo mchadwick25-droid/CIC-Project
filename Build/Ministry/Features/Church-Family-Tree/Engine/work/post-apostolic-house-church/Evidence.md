@@ -129,6 +129,24 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 3 | 8 | 1-3 | The witnesses spoke up for everyone and accused no one; they set everyone free, and bound no one. Through them, many ... The church, their virgin mother, the letter says, ... | The witnesses, the letter says, defended everyone and accused no one; they released everyone from guilt, and held no one bound. Through their influence, it says, many ... The church, which the letter calls a virgin mother, ... | F8 (bar 6); claims 7, 8 (bars 6, 22); seats (bar 21) | R130, R180 |
 | titles |  |  | Above the bath of Timothinus | Above the bath of Timotheus | overlap check (bar 18) | R99 |
 
+## The ordered fix (M7 and M8)
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 8 | 1 | (none) | When Polycarp died, the church he led at Smyrna wrote of it to the church at Philomelium and asked that the letter be sent on to believers farther away. | F4 (bar 27); F2 (bar 10) | R190, R65 |
+| 1 | 8 | 2 | (none) | It was copied and kept, and a note at its end says that Caius copied it from the copy of Irenaeus, Polycarp's disciple; Socrates copied it at Corinth from Caius's copy; and Pionius wrote it out again from the earlier one. | F4 (bar 27); F2 (bar 10) | R164 |
+| 1 | 8 | 3 | (none) | Eusebius found a written account of Polycarp's death still surviving and set it down in his history, and Jerome's Chronicle says written accounts of Polycarp's sufferings were in circulation. | F4 (bar 27); F2 (bar 10) | R190, R148 |
+| 1 | 9 | 1-5 | (none) | The Shepherd, a book of visions by Hermas of Rome, was read and used in later churches. Irenaeus, overseer of the church at Lyon, quoted it as Scripture. An old list of books, whose writer no one knows, says it ought to be read but not made public to the people in church. Eusebius wrote that it was read aloud in churches and used by some of the oldest writers, yet he counted it among the books set aside. In 367 Athanasius, bishop of Alexandria, named it among the books for those newly joining the faith. | F2 (bar 10); F3 (bar 27); the Shepherd is glossed in part 1 (bar 21) | R185, R86, R186, R187, R125 |
+| 1 | 5 | 4 | Eusebius of Caesarea, early in the fourth century, said many churches still read it aloud. | Eusebius of Caesarea, who wrote a history of the church early in the fourth century, said many churches still read it aloud. | note 1 | R19 |
+| 1 | 4 | 2 | ...so that their sacrifice would be pure. | ...so that their sacrifice, the handbook's word for the thanksgiving, would be pure. | note 2 (bar 22) | R33 |
+| 3 | 3 | 3 | At Rome, Justin wrote, the household slaves of Christians... | At Rome, the Christian teacher Justin wrote in his people's defence that the household slaves of Christians... | F1 (bar 21) | R174 |
+
+Part 1 now runs past 525 words, under Mark's ruling of 2026-12-07 ("go past the ceiling"). Plan.md, Short-Telling.txt and Card-Handover.md were brought in step.
+
+### Disputed
+
+- Note 3 (part 2.4, "the days the hypocrites kept"): left. The handbook gives no name for the hypocrites (`anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12935); the only gloss is an editor's note, which the brief may not use. It is a note, not a finding.
+
 ## Disputed
 
 | Finding, with its bar number | Why you think it wrong |

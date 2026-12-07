@@ -16,3 +16,13 @@ The choices:
 - C. Stop the brief here.
 
 **Mark's answer (2026-12-07):** "A, go past the ceiling". The research mend for F5, the one mend, the recheck and the outside check run past 2,500,000.
+
+## 2. Part one's length after the mend
+
+The mend (`Evidence.md`, The ordered fix) told what came of them in part one, by its weight: Smyrna's account sent on, copied and kept (new 1.8), and the Shepherd read and taught from (new 1.9). The parts now run 810, 564 and 430 words. A part runs up to about 525 (`Length.md`), and nothing is cut for length; the three parts hold 1,804 words, more than three parts of 525. A tradition's top is 3 parts, and a plan needing more goes to Mark with the reason (`Length.md`, A top for each kind).
+
+The choices:
+- A. A fourth part, above the top: the author re-divides the brief into four parts of up to about 525, part one still the whole picture, with what came of them told short in part one and in full later (recommended).
+- B. Keep three parts, part one at about 5:20.
+
+**Mark's answer:** waiting.

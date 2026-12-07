@@ -8,20 +8,20 @@ Kind: tradition · Parts: 3 of a top of 3
 
 | What their own record dwells on | Share of the record (155 own rows) | Share of the brief |
 |---|---|---|
-| Suffering and witness | 21% | 21% |
-| Giving and care | 12% | 13% |
-| Gathering and thanksgiving | 10% | 12% |
-| Letters and visitors | 10% | 7% |
-| Home and household | 10% | 10% |
-| Leaders and order | 9% | 8% |
-| Quarrels and false teachers | 8% | 6% |
-| Repentance, the fallen taken back | 7% | 9% |
-| Neighbors and rulers | 7% | 7% |
+| Suffering and witness | 21% | 20% |
+| Giving and care | 12% | 12% |
+| Gathering and thanksgiving | 10% | 11% |
+| Letters and visitors | 10% | 6% |
+| Home and household | 10% | 9% |
+| Leaders and order | 9% | 7% |
+| Quarrels and false teachers | 8% | 5% |
+| Repentance, the fallen taken back | 7% | 8% |
+| Neighbors and rulers | 7% | 6% |
 | Baptism and teaching | 4% | 3% |
-| Faith in Christ | 3% | 2% |
-| What came of them (later witnesses) | — | 2% |
+| Faith in Christ | 3% | 3% |
+| What came of them (later witnesses) | — | 10% |
 
-Letters and quarrels sit a little under, told in part 1; witness and the fallen sit a little over, as part 3 carries the center's refusal.
+What came of them is told in part 1, heaviest first: Smyrna's account kept, the Shepherd read, Rome's letter. Letters and quarrels sit a little under, told in part 1; witness and the fallen sit a little over, as part 3 carries the center's refusal.
 
 Lopsided: leaders wrote the long writings, Rome is over-weighted, and members, women and slaves speak almost only at their trials. Said once, in part 1. Outsiders set no share.
 
@@ -29,9 +29,9 @@ Lopsided: leaders wrote the long writings, Rome is over-weighted, and members, w
 
 ## Part 1: Above the bath of Timothinus
 
-**Told short:** At Rome, the prefect Rusticus asked Justin, a Christian teacher, where his people met. Not all in one place, Justin said, for their God is not bound to a place. In the second century, small churches like his met in houses across the empire, living as strangers in their own homelands. On the Lord's day they gave thanks over bread and cup, and fed widows, orphans and prisoners from a common fund. Letters and messengers held the churches together through their quarrels. A governor in Bithynia freed those who cursed Christ and killed those who held firm. Justin and his companions told Rusticus they were Christians, and were beheaded.
+**Told short:** At Rome, the prefect Rusticus asked Justin, a Christian teacher, where his people met. Not in one place, Justin said, for their God is not bound to a place. In the second century, churches like his met in houses, living as strangers in their own homelands. On the Lord's day they gave thanks over bread and cup, and fed widows, orphans and prisoners from a common fund. Letters held the churches together, and later churches copied Smyrna's account of Polycarp and read the Shepherd. A Bithynian governor freed those who cursed Christ and killed those who held firm. Justin and his companions told Rusticus they were Christians and were beheaded.
 
-**Rows:** R99, R106, R40, R33, R13, R88, R16, R2, R10, R46, R54, R122, R116, R19, R125, R37, R36, R41, R100, R144, R101.
+**Rows:** R99, R106, R40, R33, R13, R88, R16, R2, R10, R46, R54, R122, R116, R19, R164, R190, R148, R65, R185, R86, R186, R187, R125, R37, R36, R41, R100, R144, R101.
 
 The refusal is told as acts (R37, R36, R41, R100, R144, R101). Letters and quarrels make one paragraph of people acting: the messengers to Corinth, Ignatius in chains, Victor and Irenaeus.
 
@@ -72,10 +72,10 @@ One place, in order: the refusal, and mercy to those who fell.
 
 | A piece of the record | Its one home | Home exists? |
 |---|---|---|
-| Polycarp's arrest, stadium, fire, "eighty-six years", year (R67, R69, R70, R72, R73, R76, R115, R147, R148, R163) | polycarp-of-smyrna | yes |
+| Polycarp's arrest, stadium, fire, "eighty-six years", year (R67, R69, R70, R72, R73, R76, R115, R147, R163) | polycarp-of-smyrna | yes |
 | Ignatius's road and beasts; Philadelphia (R42-R44, R55, R124, R159-R162) | ignatius-of-antioch | yes |
 | Justin's own turn; Crescens (R87, R172, R173) | justin-martyr | yes |
-| Hermas's household, marriage rule, prophet tested, repentance; the Shepherd's reading (R77, R79, R80, R86, R165-R167) | hermas | yes |
+| Hermas's household, marriage rule, prophet tested, repentance (R77, R79, R80, R165-R167) | hermas | yes |
 | Polycrates; Irenaeus the peacemaker (R119, R120, R123) | polycrates-of-ephesus; irenaeus-of-lyon | yes |
 | The New Prophecy put out (R133) | montanism-the-new-prophecy | yes |
 | Octavius's answer (R140) | latin-apologists | yes |
@@ -86,7 +86,7 @@ One place, in order: the refusal, and mercy to those who fell.
 | The Scillitans (R149-R151, R184) | Latin Africa before Tertullian | waiting list |
 | Jude's grandsons (R177) | churches of Palestine | waiting list |
 | Christ truly born and suffered; Christ as God (R48, R102) | teaching segment | yes |
-| Every other row: Corinth's good past and the rest of Rome's letter, the Didache's other rules, the rest of Ignatius, Polycarp, Smyrna's letter, Hermas, Justin, Second Clement, Diognetus, Dionysius, Melito and the outsiders (R1, R3-R6, R8-R9, R11-R12, R14-R15, R17-R18, R20-R25, R27, R29-R32, R34-R35, R45, R47, R49-R52, R56-R66, R68, R71, R74-R75, R78, R81, R83-R84, R89-R90, R103-R105, R107, R110, R112-R113, R132, R134, R136-R139, R152-R158, R164, R169-R171, R175-R176) | the card | yes |
+| Every other row: Corinth's good past and the rest of Rome's letter, the Didache's other rules, the rest of Ignatius, Polycarp, Smyrna's letter, Hermas, Justin, Second Clement, Diognetus, Dionysius, Melito and the outsiders (R1, R3-R6, R8-R9, R11-R12, R14-R15, R17-R18, R20-R25, R27, R29-R32, R34-R35, R45, R47, R49-R52, R56-R64, R66, R68, R71, R74-R75, R78, R81, R83-R84, R89-R90, R103-R105, R107, R110, R112-R113, R132, R134, R136-R139, R152-R158, R169-R171, R175-R176) | the card | yes |
 
 **To the card:**
 - How each source names its leaders (R8, R34, R45, R56, R78).
