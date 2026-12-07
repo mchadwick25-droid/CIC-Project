@@ -21,7 +21,8 @@
     "seat-skeptic": 82033,
     "claims-check": 100927,
     "source-check": 179942,
-    "author-engine": 235326
+    "author-engine": 235326,
+    "research-engine": 225018
   },
   "reported": {
     "research": 247050,
@@ -36,6 +37,7 @@
     "seat-skeptic": 82033,
     "claims-check": 100927,
     "source-check": 179942,
-    "author-engine": 235326
+    "author-engine": 235326,
+    "research-engine": 225018
   }
 }

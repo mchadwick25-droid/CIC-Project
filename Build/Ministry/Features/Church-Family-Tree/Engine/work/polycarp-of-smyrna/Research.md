@@ -405,6 +405,8 @@ Where the surviving record is lopsided, and why: his own words are one pastoral 
 | "Alce was Polycarp's relative" (or any tie the record does not give) | Alce was Nicetes's sister, and Ignatius greets her as a dear friend in Smyrna; nothing more is said | R70, R128, R131 |
 | A reason for his stand beyond his own words | His reasons are his: he had served Christ and been done no wrong; the Gospel does not teach giving oneself up; he would not curse his King | R1, R50 |
 | "the martyrs before him" (for "those who have already competed") | "the martyrs who had already run their race": the Greek (τῶν προηθληκότων) means all who had finished the contest by then, Polycarp and the martyrs with him among them | R72 |
+| Marcion's question told in Rome, or in a paragraph that Rome heads ("There ... Marcion once asked him") | Irenaeus gives the meeting no place; only Jerome, about 392, sets it in Rome. Tell it apart from the Rome stay, with no place | R19, R120 |
+| "Irenaeus added that his companion Papias had heard John" (where "his" can be heard as Irenaeus's) | "Papias, who had heard John and was Polycarp's companion" | R24 |
 | "You threaten fire that burns for an hour and soon goes out" quoted alone | Quote it with its "for" clause: "for you do not know the fire of the judgment to come", which is his reason | R62 |
 
 ## Not for the brief
