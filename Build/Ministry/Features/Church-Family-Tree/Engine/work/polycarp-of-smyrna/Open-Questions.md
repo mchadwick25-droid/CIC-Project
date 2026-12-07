@@ -29,3 +29,11 @@ The one mend (`Evidence.md`, Changed in the mend) settled the full check's findi
 
 **Mark's answer (2026-12-07):** "follow your recommendation for polycarp and alexandria". Polycarp is re-divided into three parts, its record's three chapters (his own letter; the Rome and Irenaeus witness; his church's account of his death), one over the person top.
 - Recheck of the engine brief: OPEN (Recheck.md: not_held 1; Recheck.md: findings 7; ALARM reading grade 7.0 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats); ALARM reading grade 6.8 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats); ALARM reading grade 7.6 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)). The open findings go to the outside mend.
+
+## 4. The two lines the outside check left standing
+
+`Outside-Check.md`: sentences 14, not_held 0, findings 2, bars 4, 15, 22. Mark chooses for each line the sentence as it stands or the checker's words (`steps/outside-review.md`, The count).
+- 1.8.1 (bar 15): as it stands, "Polycarp was put to death at Smyrna." The checker's words: "Polycarp was put to death at Smyrna for refusing to curse Christ."
+- 2.6.1 (bars 4, 22): as it stands, "Decades later, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus." The checker's words: "Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus."
+
+**Mark's answer:** waiting.
