@@ -8068,3 +8068,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 - `checks/check_pages.py` and `README.md`: the kind pages get a word limit of 500 (the person page runs 466), and the README lists them. Mark has not set this limit; it is his to change.
 - `Rulings.md`: adds M13 and M14. `Lock.md`: M14 against each changed locked line. The kind pages stay outside the lock until each kind has passed its test brief.
 - The replay passes unchanged: traditions are judged exactly as locked.
+
+## 2026-12-07 — Polycarp is checked against M13 (Mark)
+
+**What came to Mark.** The close-out of the four near-standard briefs is done. Polycarp passed its outside check before M13 merged (every person brief makes clear what they taught, defended and challenged; `Engine/kinds/person.md`). The choices: A, a check for M13 only, one mend if it falls short, recheck and outside check, as Scattered's M7 and M8 ran; B, leave Polycarp closed.
+
+**Ruling.** Mark: "polycarp - follow your recommendation". A.
