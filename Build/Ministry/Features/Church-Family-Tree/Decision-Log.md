@@ -7394,6 +7394,11 @@ The medium. Mark: "this is all designed for audio and a read along brief".
 
 **Not changed.** The bar (26 still judges the sweep) and the checker's spot-check. No bulk cross-shelving pass: the map fills in as briefs are researched. The brief engine on trial has its own sweep step (`Engine/steps/research.md`) and is not changed here; whether it takes the finder is Mark's call. Open-Gaps, "Most Library texts sit on one shelf", 2026-12-05.
 
+## 2026-12-05 — E79-3 built: gap stories move into the census, waiting for Mark's look
+
+**Done (Q1 a).** The 62 gap stories are the census's `stories` list (data release 60), after `movements`. The validator checks each story (id, fields, year, river, five-level confidence, sources, related entries, place label and countries, reader text) and fails if the map page's copy differs from the census or a published story goes missing. `engine.m6.cli atlas-sync` and `atlas-check` mirror the list into the page. No story text changed: the page file is byte for byte as it was. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-3-gap-stories/Record.md`.
+
+**Waiting.** Mark sees before and after screenshots before merge. The pull request stays a draft. Open-Gaps, "Eras 7 to 9 sweep, E79-3 gap stories in the census", 2026-12-05.
 ## 2026-12-05 — E79-4 built: the named list, wording approved (Mark)
 
 **Done.** The 48 Group F items are data (`cic-website/data/named-no-source.json`, data release 60), each marked with whether the Library now holds a source. 47 do. One does not: the Japanese lay confraternities (S-89). The method page gets a section, "Named, with no source held yet", with a list per era that names only that item, and the data page names the file. The record is `Build/Ministry/Operations/Audits/2026-12-05_e79-4-named-no-source/Record.md`.
@@ -7801,6 +7806,134 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/checks/check_brief.py`: lists each word to explain whose first use in a part has no plain word in that sentence or the one on either side; words a grown listener knows are skipped. `Engine/steps/source-check.md`, step 5: the source checker rules on each (bar 21).
 - `Engine/Rulings.md`: M7 (per-part glossing) and M8 (what came of them gathered). `check_rulings.py`: 117 of 117 hold. Five tests added or changed in `Engine/checks/test_checks.py`. No page is over its limit, and no limit changed.
 
+## 2026-12-06 — Pronunciation library: one table for both voices, Claude drafts and Mark rules the contested (Mark)
+
+**Why.** Mark heard "teachen" for "teacher named" in the Scattered Households test recording and asked for "a 11labs voice quality thread and a pronunciation table for names and cities", then: "lets start with the pronunciation library so we get consistant pronunciations with our 2 voices".
+
+**Decided (Mark, 2026-12-06).** "a" on form, "a" on how entries are decided, then "converged, auto mode".
+1. **One table, text swaps, both voices.** `Build/tools/tree-narration-pronunciations.json` serves Alice (people and stories) and Daniel (traditions and councils), both `eleven_multilingual_v2`, which takes respellings and dictionary alias rules but not phoneme rules (ElevenLabs prompting guide). Not an ElevenLabs dictionary: the tool decides what matches and every run prints each swap. Entries may carry `voices`, a per-voice respelling.
+2. **Deciding.** Claude drafts each respelling under the 2026-11-12 rule ("Use the usual English way of saying these names, as an English-language documentary narrator would"). Each entry is tagged `ruled` (Mark said it), `settled` (one standard way, spot-checked) or `contested` (real variants). Contested entries are held, never spoken, until Mark rules, in small batches, most-spoken first. His rulings go here, quoted.
+3. **Built.** The tool applies the table to every run, not person runs only; the `[pause]` tag still never reaches Daniel. A free harvest script, `Build/tools/harvest_pronunciation_candidates.mjs`, ranks the names and places the narration speaks: 943 texts, 5,637 candidate words, 43,271 mentions; the top 200 cover 49.6% and the top 500 66.9%, and 2,340 appear once. The list still holds ordinary words (Life, Church, God) to drop when drafting. Tests: 101 pass.
+
+**Not done.** No recording, no spend, no change to the brief engine or any live recording. Neo was retired 2026-11-28 and is not a column. Open: the speech-to-text slip check and the "less synthetic" levers (options page shared with Mark, not yet chosen).
+
+## 2026-12-06 — Numbers, dates and numerals are spelled out for the voice (Mark)
+
+**Why.** Mark asked how the voices handle numbers. A listening set of five passages (years, a bare "200", Roman numerals, ordinals, a long sentence with a parenthesis) was recorded in Alice and Daniel in two forms, as written and spelled out: 4 requests, 2,664 characters, 1,292 credits, both on `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. The files are review recordings in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "spelled out sounds better, use that."
+
+**Built.** `Build/tools/narration_speech.mjs` spells numbers in the request text only, for every run and both voices: years as a narrator says them (328 "three twenty-eight", 1713 "seventeen thirteen"), ranges, decades (the 300s), ordinals, dates ("14 September" as "the fourteenth of September"), amounts, and regnal numerals after a listed name (Leo I as "Leo the first"; a bare "I" is left alone elsewhere). A 3 or 4 digit number is a year unless a counted noun follows ("300 men"); the list is `COUNTED_NOUNS`. The page text, the census and the recording fingerprint are unchanged. Every run prints a count of each kind of change and anything left as written. Over the whole corpus (943 texts): 3,557 years, 307 dates, 231 regnal numerals, 216 decades, 101 amounts, 53 small numbers, 16 ordinals, 15 ranges, none left unplaced. `regnal` in the pronunciation table lists the 63 names that take a numeral.
+
+**Not decided.** The listening set also split the long sentence in passage 5 into short sentences; that is a rewrite of brief text, not a tool step, and is not part of this ruling. No live recording is changed; new and replaced recordings pick this up.
+
+## 2026-12-06 — The pronunciation target is a light BBC-type English (Mark)
+
+**Mark, 2026-12-06 (verbatim).** "we are using slight bbc type voices". Said after "an example is we have usa spelling now but an international pronunciation": the page spells in US English and the voices say it in a light British, BBC-type accent.
+
+**What it settles for the table.** The 2026-11-12 rule ("the usual English way of saying these names, as an English-language documentary narrator would") is read as a light BBC-type English. Respellings are drafted to that: Basil as BAZ-il, Valens as VAY-lenz, dates in British order ("the fourteenth of September"), "oh" in years ("three oh five"). The page keeps US spelling; spelling does not change what the voices say, so it is not respelled. Entries where a US and a British reading differ are marked contested for Mark's ear.
+
+**Not changed.** No recording and no spend; the held entries stay held.
+
+## 2026-12-06 — The 34 Syriac-brief names are said right as written; respellings dropped (Mark)
+
+**Why.** The first ear sample said each name from a drafted respelling ("EE-frem", "GOO-ree-ah", "pah-LOOT"), alone in a list, in Daniel's voice: 1 request, 433 characters, 210 credits. Mark: "this all to robotic, and flat, there are double letters like ee". The respellings were written for a human reader and the voice read their capitals, hyphens and doubled letters as odd words; names alone in a list also gave it nothing to rise and fall on.
+
+**Second sample.** Mark chose to test the names as written, each in a short sentence ("a"). Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, stability 0.95, similarity 0.68, style 0, speaker boost on: 1 request, 34 sentences, 1,353 characters, cap 1,500, charged 656. Review recording in the coordinator's scratchpad, not live audio.
+
+**Decided (Mark, 2026-12-06).** "yes this is great, everything sounded good." All 34 names (Ephrem, Bardaisan, Addai, Habib, Qona, Sha'ad, Babu, Shamuna, Guria, Battheus, Palut, Sozomen, Theodoret, Edessa, Nisibis, Harmonius, Diatessaron, Abgar, Egeria, Zeno, Hosea, Jovian, Constantius, Licinius, Valens, Ammianus, Serapion, Nebo, Bel, Marcion, Mani, Antioch, Epiphany, Syriac) are right as written in Daniel's voice, so none gets a respelling.
+
+**Built.** The 34 held drafts are removed from the table. The names are listed under `asWritten` with the voice, model and date they were heard, and the loader refuses a name that is both tested as written and respelled. A name is added there only after an ear test. The Syriac brief needs no pronunciation entry and can be recorded when its text is locked, with the usual sample.
+
+**The working rule this gives the table.** Test a name as written, in a sentence, before respelling it; respell only what sounds wrong, and in plain letters. Alice has not heard these names; the test was Daniel only.
+
+**Open.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) use the same capital and hyphen style. They have not been tested against their plain spelling in a sentence, in either voice.
+
+## 2026-12-06 — The seven live respellings sound wrong; they are under review (Mark)
+
+**Test.** The seven live respellings (Origen, Eusebius, Hexapla, Rufinus, Caesarea, Decius, Nazianzus) were recorded against their plain spelling, one sentence each, in Alice and Daniel: 4 requests, 1,278 characters, cap 1,500, charged 620 (Alice 148 plain and 162 respelled; Daniel 148 and 162), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Review recordings in the coordinator's scratchpad, not live audio.
+
+**Mark, 2026-12-06 (verbatim).** "no the respelled is bad, it makes every syliable emphasised wrongly". This agrees with his earlier "this all to robotic, and flat, there are double letters like ee" on the drafted Syriac respellings: respellings written with capitals and hyphens (OR-ih-jen, yoo-SEE-bee-us) make the voice stress every syllable.
+
+**Not yet decided.** Whether the plain spelling sounds right for each of the seven. The seven were first fixed on 2026-11-12 after Mark heard them said wrongly in the live Origen brief, so some may need a respelling in plain letters, with no capitals or hyphens. Nothing live is changed and no recording is made. Recordings already made with these respellings are not re-recorded without Mark's word.
+
+## 2026-12-06 — The seven respellings: five said as written, Eusebius and Caesarea in plain letters (Mark)
+
+**Heard (Mark, 2026-12-06, verbatim).** On the seven in Alice: "alice plain sounded better but still struggled with eusibius and ceceria". On Daniel: "daniel plain was fine". On Caesarea plain: "cesiria still sounds seesaria". After the candidate test: "i cant tell a difference of 1 and 3 (2 is not right), and 4 and 6 (5 is not right)".
+
+**Candidate test.** Six plain-letter spellings, one sentence each, Alice and Daniel: 2 requests, 548 characters, cap 700, charged 133 each (266), `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice at speed 0.95 and `mp3_44100_128`, Daniel at `mp3_44100_64`. Eusebius: 1 Yoosebius, 2 Yusebius, 3 Yewsebius. Caesarea: 4 Sesarea, 5 Sezarea, 6 Sessarea.
+
+**Decided (Mark's words, the coordinator's reading).** Yusebius and Sezarea are wrong; Yoosebius and Yewsebius sound alike and right, and so do Sesarea and Sessarea. The simplest of each is used, for both voices.
+1. **Eusebius is respelled "Yoosebius" and Caesarea "Sesarea"**, in plain letters with no capitals or hyphens. This replaces yoo-SEE-bee-us and sess-uh-REE-uh, which made the voice stress every syllable.
+2. **Origen, Hexapla, Rufinus, Decius and Nazianzus are said as written** (Alice's plain sounded better, Daniel's was fine). Their entries are removed and the names listed under `asWritten`.
+3. The table's working rule stands: test a name as written in a sentence before respelling it, and write any respelling in plain letters.
+
+**Recordings already made.** Recordings made with the old respellings are not re-recorded without Mark's word. Briefs that name these seven, recorded before today, may carry the wrong stress; a list of them is available if Mark wants to replace some over time.
+
+**Cost of the pronunciation tests today.** Numbers set 1,292, Syriac names 210 and 656, the seven 620, two names 266: 3,044 credits.
+
+## 2026-12-07 — The top 200 names and places heard as written; 189 are right, three open (Mark)
+
+**The run.** The 200 most-spoken names and places in the census and briefs (ordinary words and the 41 already tested removed, by `Build/tools/harvest_pronunciation_candidates.mjs`), each as written in a short sentence, in four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,729, 1,731, 1,705 and 1,813 (caps 3,600, 3,600, 3,600 and 3,800 for both voices); charged 1,676, 1,678, 1,654 and 1,758, in all 6,766 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 9,810 credits.
+
+**Mark, 2026-12-07 (verbatim).**
+- Batch 1: "Batch one was great except, gaul sounded gool, not gaul, on alice, not daniel".
+- Batch 2: "Batch 2 is it tolato or tolido? i am not sure which is correct everything else is great".
+- Batch 3: "Batch 3 was all good".
+- Batch 4: "batch 4 - elelius didn't sound correct, everything else was good".
+
+**Recorded.** 189 names are listed under `asWritten` as right in both voices (the 9 ordinary words that slipped into the list, such as Old, Society and Spanish, are not listed). Gaul is right in Daniel only and is marked `voiceOnly`. Toledo and the name heard as "elelius" are not listed.
+
+**Open.**
+- Gaul in Alice: "gool". Needs a plain-letter respelling for Alice, tested in the sentence; Daniel says it right as written.
+- Toledo: Mark does not know which reading is right. The British dictionaries give tol-AY-doh and the American one tuh-LEE-doh; under the light BBC-type rule (2026-12-06) the British one fits. Not decided.
+- "elelius": batch 4 held Elias (13), Melitius (24) and Elishe (44); Mark has not said which.
+
+## 2026-12-07 — Gaul (Alice only), Toledo and Melitius respelled in plain letters (Mark)
+
+**The test.** Seven candidates for Alice and four for Daniel, one sentence each: 2 requests, 355 characters (Alice 220, Daniel 135), cap 600, charged 107 and 65, 172 in all, `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Alice: 1 Gawl, 2 Gall, 3 Gawll (Gaul), 4 Tolaydo, 5 Toleedo (Toledo), 6 Melishius, 7 Melishus (Melitius). Daniel: 1 Tolaydo, 2 Toleedo, 3 Melishius, 4 Melishus. Review recordings, not live audio. Pronunciation tests on this thread have cost 9,982 credits.
+
+**Mark, 2026-12-07 (verbatim).** On Melitius: "elelius was melitius". Then: "1 gawl, 2 tolaydo, melishius in both".
+
+**Decided.** Gaul is respelled "Gawl" for Alice only; Daniel says it right as written, so his entry is unchanged. Toledo is respelled "Tolaydo", the British tol-AY-doh, in both voices, which is the reading the light BBC-type rule (2026-12-06) points to. Melitius is respelled "Melishius" in both voices. All three are plain letters with no capitals or hyphens. Melitius is removed from the as-written list, where it had been put by mistake; the loader's check that no name is both listed as written and respelled caught it. 188 names from the top 200 stay listed as right as written; Gaul is recorded as right in Daniel only.
+
+**Not changed.** No live recording is touched. Recordings already made keep the old readings (for example Alice's "gool" for Gaul) until each is replaced.
+
+## 2026-12-07 — Two final-quality samples recorded and passed: Priscillian (Alice), the Council of Arles 314 (Daniel) (Mark)
+
+**Why.** Mark asked whether recording could start again; the answer was a one-brief sample of each voice at final quality, "so we can publish them if they pass". Both briefs were new, so no live recording was replaced. Mark: "Run both".
+
+**The run (the tool's own printout).** Priscillian: `--people`, Alice `Xb7hH8MSUJpSbSDYk0k2`, `eleven_multilingual_v2`, `mp3_44100_128`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true,"speed":0.95}`, 1 item, 4,024 characters of text and 4,066 sent, cap 8,200, attempt 1 of 3 passed all 5 minutes (−21.1 to −21.5 LUFS, 207.7 to 210.9 Hz), gain −1.70 dB to −23.5 LUFS, true peak −3.2 dBTP, 4:43, charged 1,971. Council of Arles, 314: Daniel `onwK4e9ZLuTAKqWW03F9`, `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, 1 item, 2,389 characters of text and 2,424 sent, cap 5,000, attempt 1 of 3 passed all 3 minutes (−22.7 to −23.1 LUFS, 135.6 to 137.7 Hz), gain −0.20 dB to −23.5 LUFS, true peak −3.8 dBTP, 3:00, charged 1,175. Both on `pcm_44100` requests encoded once. Together 3,146 credits; pronunciation work on this thread has cost 13,128.
+
+**Printed swaps.** Priscillian: Gaul to Gawl ×1, Toledo to Tolaydo ×1, 3 years spelled. Arles: Eusebius to Yoosebius ×1, Gaul ×3 as written, 3 years and 1 number spelled.
+
+**Decided (Mark, 2026-12-07).** "both pass, commit them". `cft-website/audio/tree/priscillian.mp3` and `council-of-arles-314.mp3` and their manifest entries are committed as live recordings.
+
+**Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 519). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
+
+## 2026-12-07 — The next 200 names: batches 1 and 2 heard as written, all good (Mark)
+
+**The run.** The next 200 names and places by frequency (ordinary words, single letters and the 232 already tested removed), each as written in a short sentence, four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,765, 1,761, 1,732 and 1,766 (cap 3,800 for both voices each); charged 1,712, 1,708, 1,680 and 1,712, in all 6,812 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 19,940 credits.
+
+**Mark, 2026-12-07 (verbatim).** "batch 1 and 2 all good".
+
+**Recorded.** The 100 names of batches 1 and 2 (Lucifer, Callistus, Louis ... Athanasios, Brendan, Calvin) are listed under `asWritten` as right in both voices; the list now holds 327 names. Batches 3 and 4 (names 101 to 200) have not been heard; nothing from them is listed.
+
+## 2026-12-07 — The next 200 names: batches 3 and 4 heard as written, all good (Mark)
+
+**Mark, 2026-12-07 (verbatim).** "batch 3 and 4 all good". The run, settings and cost are in the entry above, "The next 200 names: batches 1 and 2 heard as written, all good".
+
+**Recorded.** The 100 names of batches 3 and 4 are listed under `asWritten` as right in both voices; the list now holds 427 names. All 200 of the next 200 names are right as written, with no respelling needed. Together with the top 200 (188 right as written in both voices, Gaul in Daniel only, and Gaul, Toledo and Melitius respelled), 400 of the most-spoken names and places have been heard. Respellings live in the table: Eusebius, Caesarea, Gaul (Alice only), Toledo and Melitius.
+
+**What this says about the rule.** The voices say almost every name right as written: of 400 tested, 3 needed a respelling and 1 more (Gaul) only in Alice. The table's working rule stands: test a name as written before respelling it.
+
+## 2026-12-07 — Recording_Settings.md gains "What the tool does to the text first" (Mark)
+
+**Why.** The page still described the old behaviour. Mark asked for the update to be drafted, saw the proposed section on the coordinator's page (https://claude.ai/artifact/RgPqSuvqmnfLpva7JAdXJy), and ruled: "apply it".
+
+**Decided (Mark, 2026-12-07).** `Brief-Kit/Recording_Settings.md` has one new section before "A person". It states what every run, person or tradition, in either voice, does to the text before sending it: names in the pronunciation table are replaced by plain-letter respellings (one voice only where needed, as Gaul is for Alice); years, ranges, decades, ordinals, dates and regnal numerals are spelled as a narrator says them; nothing else changes, so the audio may change how a word is said but never which words; the voices follow a light BBC-type English and the page keeps US spelling. It lists what the run prints (the `respellings` line, each item's swaps with counts, the `spoken numbers` line), checked with the settings. It also sets the rule for a new name: test it as written in a sentence in both voices, add a respelling only if Mark hears the plain form fail, test it in the same sentence, and list a name heard right under `asWritten`. Nothing else on the page changed: the loudness paragraph, both commands, the level check and the caps stand.
+
+**Not changed.** No recording and no spend.
 ## 2026-12-06 — Brief engine: keep it, and prove it on era 1 subjects it was not tuned on (Mark)
 
 **What came to Mark.** An analysis of the engine after the thread that built it said there was no engine. The engine exists and runs: the standard, `Bar.md`, 19 step pages, 9 scripts with their tests, and the ruling ledger. Its standard brief, the Scattered Households test of 2026-12-06 (branch `claude/scattered-test`), spent 2,130,329 tokens. What is not shown is that it holds on subjects it was not shaped on. Three options were offered: A, keep the engine and prove it on unseen subjects; B, redesign from scratch; C, move the order into code first.
@@ -8030,6 +8163,54 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Change order M9 noted.** Mark's change order M9 (a plan that fails its second test no longer stops for him), recorded in PR #1938 and not yet on this branch, applies to this run; it made no difference, since the plan passed its first test.
 
 **For the list after the five (not acted on; the engine is frozen).** The plan's word estimate for a story fell about 100 words short of the written brief; `Length.md`'s 525-word part may be short for a story told whole.
+
+## 2026-12-07 — Scattered Households close-out goes on past its ceiling (Mark)
+
+**What came to Mark.** The check for M7 and M8 only on the Scattered Households engine brief (`Engine/work/post-apostolic-house-church/Fix-Check.md`) found five findings (bars 10, 21, 27), with 2,416,087 of the brief's 2,500,000 tokens spent and about 650,000 more needed for the research mend, the one mend, the recheck and the outside check. The choices: A, order on past the ceiling; B, mend F1 only and leave M8 open; C, stop.
+
+**Ruling.** Mark: "A, go past the ceiling".
+
+## 2026-12-07 — Scattered Households goes to four parts (Mark)
+
+**What came to Mark.** After the one mend for M7 and M8, the Scattered Households parts ran 810, 564 and 430 words (a part runs up to about 525, nothing is cut for length, and a tradition's top is 3). The choices: A, a fourth part, above the top, part one still the whole picture; B, keep three parts with part one at about 5:20.
+
+**Ruling.** Mark: "A, add a fourth part".
+
+## 2026-12-07 — The close-out mends the engine's briefs of Polycarp, Montanism and Alexandria (Mark)
+
+**What came to Mark.** The coordinator's instructions named the live site texts. The records show that in trial step two Mark chose the engine's Polycarp and Montanism blind over the live briefs (Open-Gaps 517), and that the tells he heard on 2026-12-05 were in multi-part briefs, while the live texts are one part each. Branch `claude/lean-brief-alexandria` holds the engine's briefs of all three. The choices: A, close out the engine's briefs for all three; B, the live texts, as instructed; C, name each.
+
+**Ruling.** Mark: "A, use the engine briefs for all three". Each brief is brought into its `Engine/work/<slug>/` folder; the check of the live text made earlier today is kept in `live-text/`; today's research carries over.
+
+## 2026-12-07 — Polycarp, Montanism and Alexandria go on past their ceilings (Mark)
+
+**What came to Mark.** With the engine briefs brought in, each needs a new evidence record and full check, one mend, the recheck, the tells reading and the outside check: about 1.75 million tokens more each (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings; B, on, with two seats in place of six; C, stop each at its ceiling.
+
+**Ruling.** Mark: "A, go past the ceilings for all three".
+
+## 2026-12-07 — Scattered Households: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Scattered Households ordered fix (`Engine/work/post-apostolic-house-church/Fix-Outside-Check.md`) left two findings standing: 1.4.2 (bar 20), Rome's letter to Corinth split by a nested clause; 4.1.1 (bar 17), Ignatius brought back in part 2's words. Mark chooses each line as it stands or the checker's words (`Engine/steps/outside-review.md`, The count).
+
+**Ruling.** Mark: "scattered - follow both recommendations". The checker's words for both. With them the Scattered Households close-out (M7 and M8, four parts) is done.
+
+## 2026-12-07 — Polycarp in three parts; Alexandria stays in three (Mark)
+
+**What came to Mark.** After the full check, Polycarp's mended parts ran 653 and 573 words (person top 2), and Alexandria's fixes counted to about 602, 546 and 520 (tradition top 3). Mark: "its not just lenght that determines this, but are there four supportable parts that make better short chapters or are you dividing 3 into 4". Each author laid out the chapters both ways. Polycarp's record holds three bodies of witness that each stand as a chapter; Alexandria's fourth part (Arsinoe) would mostly split part 3 and would leave part 1, the whole picture, at about 600 words. Recommended: Polycarp in three; Alexandria kept at three.
+
+**Ruling.** Mark: "follow your recommendation for polycarp and alexandria".
+
+## 2026-12-07 — Montanism: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Montanism engine brief (`Engine/work/montanism-the-new-prophecy/Outside-Check.md`) left two findings standing: 1.1.4 (bar 22), "challenged the spirit in him" heard today as opposition; 2.4.3 (bars 22, 24), "the Christian Alcibiades" implying the prophets were not Christians. Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "montanism - follow both recommendations". The checker's words for both. With them the Montanism close-out is done.
+
+## 2026-12-07 — Polycarp and Alexandria: the last lines (Mark)
+
+**What came to Mark.** The outside checks left two Polycarp lines standing (`Engine/work/polycarp-of-smyrna/Outside-Check.md`: 1.8.1 bar 15, his death with no reason; 2.6.1 bars 4 and 22, "Decades later" counted from the wrong event) and six Alexandria lines (`Engine/work/alexandria-catechetical/Outside-Check.md`: 1.2.4, 1.4.2, 1.5.5 — Photius made to say "Theoctistus" where he writes "Theotecnus" — 1.5.6, 1.11.1, 3.6.1). Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "polycarp and alexandria - follow all recommendations". The checker's words for all eight. With them the close-out of the four briefs is done.
 ## 2026-12-07 — Brief engine change order: the plan's second test no longer stops for Mark (M9)
 
 **What came to Mark.** Reviewing the process, Mark looked at the engine's first stop for him: a plan that fails its second plan test went to him with three choices (A, write from the plan with the seats' lines as notes; B, one more plan test; C, stop). In both runs so far (Syriac, the Scattered Households) the plan test reached MARK, and A was the recommendation.
@@ -8122,3 +8303,68 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Mark: "Are we all done except recording with everything". Five briefs had passed their outside checks and were on main without cards: Syriac (Edessa–Nisibis), Scattered Households, Alexandria, Montanism and Polycarp. Choices: A, card, card check and release for the five as one batch, then one recording run after a sample he approves; B, finish Antioch and Ignatius first and release everything together.
 
 **Ruling.** Mark: "A". His word releases the five (`steps/release.md`, proving). Recording waits for a one-brief sample and his approval of its settings and cost.
+## 2026-12-07 — M15: the record sets the length (Mark)
+
+**What came to Mark.** The length study for every kind but the tradition ended (the study and its ear step are logged on branch `claude/gracious-cori-ah6eqh`, entries of this date). Our record: length never separated good briefs from failed ones. Briefs Mark judged good ran 349 to 734 words; failures ran 406 to 735 and failed on voice, focus or substance. Most numbers outside the tradition had no recorded reason. Caps forced recorded losses: Martin's cloak, Theophanes's hostile-source line, Trajan's reply, and six people cut to 300 words and then restored. Outside practice fixes scope, not word count, and finds that a trim of 10 to 20 percent helps while 30 to 40 percent loses the gain. Mark's blind pair on the Edessa flood: "B holds me. A feels cramped… Its length is justified by what the surviving record holds."
+
+**Ruling.** Mark: "a". "Each kind's page names its scope (one episode, one life and its teaching, one council's stakes and decision). Length follows what the record holds inside that scope. Any number becomes a soft flag: past it, each part has to show it earns its place, and nothing is cut just to fit. Every draft gets a tightening pass that removes wandering and repetition, never heart material. The kit's 'one to two minutes' story line and the hard tops on parts go away." It applies to a person, story, council, era and river only. Tradition lengths, parts and the short telling's limit stay as locked. Kept, as Mark's own rulings: a story is one part and never split (M10); a person may have a second part for what they taught, defended and challenged (M13, M14); a person's own major teaching stays in their brief.
+
+**What changed.** Each number, and what was done with it:
+- `Engine/Length.md`, the part of about 3:30 (525 words): kept for the tradition; a flag for the five kinds (S2, which Mark converged).
+- `Engine/Length.md`, a story's about 700 words (4:40): kept as the flag value (M10, Mark's "a"). A story's top of one part stays (M10). A person's top of two stays (M13).
+- `Engine/Length.md`, the tops of two for a council and an era and ten for a river, and the river's usual ten: removed. No reason was recorded for them. A council, era or river now has as many parts as its record holds inside its scope. The tradition's top of three is unchanged.
+- `Engine/steps/plan.md` and `templates/Plan.md`, the short telling of 110 words a part (a story, 145): still at most 110 for a tradition; a flag for the five kinds. Past it, each piece earns its place, and none is cut to fit.
+- `Engine/checks/tally.py`, `TELLING` (110) and `STORY_TELLING` (145): a tradition's telling past 110 still fails the plan. For the five kinds, a telling past its flag prints a note and the plan passes (`telling_notes`). `PLAN_WORDS` (1,200) is unchanged: it sizes the plan, not the brief.
+- `Engine/checks/check_brief.py`, `PART_WORDS` (525) and `STORY_WORDS` (700): these already printed a look line, never a failure. For the five kinds the line now names the flag: each part shows it earns its place, and nothing is cut to fit. A tradition's line is unchanged.
+- `Engine/kinds/person.md`, `story.md`, `council.md`: each states its scope in one line. The council's "one part, two where the record holds them" becomes as many parts as its record holds, with 525 words a part as a flag.
+- `Engine/steps/write.md`: a new step, the tightening pass, for every kind but the tradition: cut about a tenth to a fifth of the words, only wandering and repetition, never the center, a main thing the kind page names, or a row the plan lists under a part. The tradition's steps had no such pass and are unchanged.
+- `Engine/steps/coordinator.md`: PLAN for length now means a tradition's part will not fit. `Engine/README.md`: `Length.md` holds the flags.
+- `Brief-Kit/kinds/story.md`: "most run one to two minutes" removed (no reason recorded; the Edessa flood pair). About 700 words is a flag (M10).
+- `Brief-Kit/kinds/person.md`: the thin record's 2:00 to 2:30 (300 to 375 words) removed; the record sets it. Ordinary about 3:00 (450) and major figure about 4:00 (600) kept as flags (Mark, 2026-11-18: "closer to 3 minutes with the most robust pushing 4 or a little more"). The named exception is no longer Mark's call, since no cap is passed. The beats a tier gives (3, 4, 5 to 6) removed as tops; three beats stay the base, and each beat past it says what the listener would lose. The batch average of about 3:15 stays as a flag (Mark kept that line on 2026-11-30); nothing is cut to meet it.
+- `Brief-Kit/kinds/council.md`: the floor of about two minutes and the aim of about three (390 words) removed. About four and a half minutes (585 words) kept as the flag (Mark, 2026-11-21: "we allow up to 4:30", and for councils "same depending on source and content"). Mark no longer rules on a council's length.
+- `Brief-Kit/kinds/era.md`: the floor of about two minutes and the aim of about three removed (no reason recorded). Mark no longer rules on an era's length.
+- `Brief-Kit/kinds/river.md`: about four and a half minutes (675 words) and about six (900) removed. Mark's words were "a little longer", with no number; that sentence stays. Mark no longer rules on a river's length.
+- Each of the five kit kind pages states its scope in one line.
+- `Brief-Kit/Kit.md`: Part 2, Length, a tier no longer gives a number of beats, and for the five kinds any time is a flag. Part 3, step 1, a planned length past the kind kit's line stops for Mark only for a tradition. Bar 25 drops "More beats than the tier gives".
+- `Brief-Kit/roles/checker.md`: only a tradition's outline is sent to the card to meet its approved length. `Brief-Kit/roles/writer.md`: only a tradition drops from its cut-first list to meet a length. Every other draft gets the tightening pass.
+- `Engine/Rulings.md`: adds M15. `Engine/Lock.md`: M15 against each changed locked line. `checks/test_checks.py`: the story test now expects a note, and two tests are added. The replay passes unchanged: traditions are judged exactly as locked. Pages stay within their limits; `Length.md`, `steps/plan.md` and `steps/coordinator.md` were tightened in wording to fit, with no rule dropped.
+
+**Not changed.** The engine has no kind page yet for an era or a river (M14: "Era and river wait"). Their scope is stated on the kit's pages; the engine's will state it when written. `Stage-Two-Kit/`, `Kit-3/` and `Brief-Engine/` are untouched (Y6).
+
+## 2026-12-07 — M16: no more comparison step (Mark)
+
+**What came to Mark.** The engine was proved by blind A/B readings of an engine brief against the older live text, or against a shorter version: Polycarp and Montanism, Antioch, the Scattered Households, and the Edessa flood pair. The engine's brief was preferred each time.
+
+**Ruling.** Mark: "so from now on we don't need to do comparisons, that was just to test the engine and it is clearly winning every time. lets drop this step".
+
+**What changed.**
+- A search of `Engine/` (steps, kinds, README, templates, checks), `Brief-Kit/` and this folder's planning pages found no live step that calls for a comparison against the older live text. The engine never made one a step (Y3: "no blind comparison on each brief"); the readings were trial work.
+- `Engine/steps/batch.md`, Proving: Mark approves each brief on its page, with no comparison against another version.
+- `Engine/Rulings.md`: adds M16. `Engine/Lock.md`: M16 against `steps/batch.md` and `Rulings.md`.
+
+**Not changed.** The audit trail stays as it is: `Engine/judged/`, `Engine/checks/replay/standards/` (with the Syriac standard's `Blind-Comparison-Review.md`), the brief folders and this log. The Brief Kit's own blind comparison is a different instrument and is left for Mark: the brief beside the fixed sample of its tier, recorded as a trend measure and never a gate (`Brief-Kit/Kit.md`, Part 3, step 6; `Brief-Kit/checks/blind-comparison.md`; `Brief-Kit/kinds/river.md`, Steps; `Brief-Kit/roles/project-manager.md`; `Stage-Two-Kit/Kit.md`). So is the earlier `Brief-Engine/`'s side-by-side with a model (`Brief-Engine/steps/compare.md`, and the header of `Lessons.md`), which nothing runs.
+## 2026-12-07 — Polycarp is checked against M13 (Mark)
+
+**What came to Mark.** The close-out of the four near-standard briefs is done. Polycarp passed its outside check before M13 merged (every person brief makes clear what they taught, defended and challenged; `Engine/kinds/person.md`). The choices: A, a check for M13 only, one mend if it falls short, recheck and outside check, as Scattered's M7 and M8 ran; B, leave Polycarp closed.
+
+**Ruling.** Mark: "polycarp - follow your recommendation". A.
+
+## 2026-12-07 — Polycarp's M13 mend goes to the outside check without a second outside review (Mark)
+
+**What came to Mark.** Mark: "do we need a second outside review, these all had one the turn previouse from chat gpt". Polycarp had its outside review before M13; the M13 mend changed about a dozen sentences on his teaching, tested by the M13 recheck and to be tested by the outside check. Recommended: skip the second review.
+
+**Ruling.** Mark: "yes, skip it and run the outside mend".
+
+## 2026-12-07 — Polycarp's M13 round: the last lines (Mark)
+
+**What came to Mark.** The outside check of Polycarp's M13 round (`Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/M13-Outside-Check.md`) left five findings: the testimony of the cross (bar 2), "he bore our sins" told in the narrator's voice (bars 6, 24), the reason for his death that Mark had chosen and the mend cut (bar 15), the Marcion sentence (bar 20), and row R156's rendering (bar 8).
+
+**Ruling.** Mark: "polycarp - follow all recommendations". The checker's words for all five. With them Polycarp's M13 round is done.
+
+## 2026-12-07 — The Brief Kit's blind comparison comes out too (Mark)
+
+**What came to Mark.** After M16 dropped the comparison that proved the engine, one comparison was left: the Brief Kit's own blind comparison, which set each brief beside its tier's sample as a trend measure, never a gate. Choices: A, keep it until the old kit is archived; B, remove it now.
+
+**Ruling.** Mark: "B".
+
+**What changed.** `Brief-Kit/checks/blind-comparison.md` moved to `Archive/Church-Family-Tree-Brief-Kit-blind-comparison-2026-12-07/`. Its lines came out of `Brief-Kit/Kit.md` (the checks list, Part 3 step 6, the bar's list of checks, and the tier line), `Brief-Kit/kinds/river.md` (its steps), `Brief-Kit/roles/project-manager.md` (the watch and the drafts page) and `Stage-Two-Kit/Kit.md` (section 5). The grade stays as the one trend measure. The tier samples in `Brief-Kit/reference/` stay: a brief is still judged against the sample of its tier. Not changed: the unused `Brief-Engine/` (its side-by-side step goes with it when it is archived) and the audit trail.

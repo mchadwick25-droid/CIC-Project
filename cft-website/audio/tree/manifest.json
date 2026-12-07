@@ -4760,5 +4760,51 @@
   "credits": 1750,
   "gainDb": 0,
   "targetLufs": -23.5
+ },
+ "priscillian": {
+  "file": "priscillian.mp3",
+  "bytes": 4533647,
+  "chars": 4024,
+  "text_sha256": "c5984d810ab8597edf0ea713686dd7859736964d9be84fd51757853f2ee6457a",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "hbPWAHiM6O6Fru4ddA5R",
+  "attempts": 1,
+  "credits": 1971,
+  "gainDb": -1.7,
+  "targetLufs": -23.5,
+  "charsSent": 4066,
+  "openTag": null,
+  "closingTag": null
+ },
+ "council-of-arles-314": {
+  "file": "council-of-arles-314.mp3",
+  "bytes": 1442003,
+  "chars": 2389,
+  "text_sha256": "9c245a2d020e73d7ad6f2458bf6bd58fa0f7c40c4499a3e5b9599911a1fb29c4",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "B3GmHjuWkymwJrP3Ib5W",
+  "attempts": 1,
+  "credits": 1175,
+  "gainDb": -0.2,
+  "targetLufs": -23.5
  }
 }

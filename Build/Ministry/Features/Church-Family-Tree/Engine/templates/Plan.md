@@ -1,6 +1,6 @@
 # Plan: <subject>
 
-Kind: · Parts: <n> of a top of <n>
+Kind: · Parts: <n> of a top of <n> (or none)
 
 A plan runs to 1,200 words at most. It names rows by number and does not retell them.
 
@@ -16,7 +16,7 @@ A plan runs to 1,200 words at most. It names rows by number and does not retell 
 
 ## Part 1
 
-**Told short** (110 words at most, the people as the subject):
+**Told short** (about 110 words, a story 145, and at most 110 for a tradition; the people as the subject):
 
 **Rows** (numbers only):
 

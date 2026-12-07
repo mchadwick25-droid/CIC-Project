@@ -44,7 +44,15 @@
     "recheck-skeptic": 26210,
     "recheck": 164084,
     "ai-skeptic": 22622,
-    "outside-check": 125633
+    "outside-check": 125633,
+    "fix-research": 159299,
+    "fix-check": 126459,
+    "fix-research-mend": 98709,
+    "fix-author": 229414,
+    "fix-recheck": 175776,
+    "fix-ai-skeptic": 83255,
+    "fix-outside-check": 147429,
+    "haiku-apply": 95288
   },
   "reported": {
     "research": 363257,
@@ -66,6 +74,14 @@
     "recheck-skeptic": 26210,
     "recheck": 164084,
     "ai-skeptic": 22622,
-    "outside-check": 125633
+    "outside-check": 125633,
+    "fix-research": 159299,
+    "fix-check": 126459,
+    "fix-research-mend": 98709,
+    "fix-author": 229414,
+    "fix-recheck": 175776,
+    "fix-ai-skeptic": 83255,
+    "fix-outside-check": 147429,
+    "haiku-apply": 95288
   }
 }

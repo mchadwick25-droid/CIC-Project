@@ -20,11 +20,11 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| Polycarp's arrest, his answer in the stadium, his death and its year; the crowd; his word to Marcion | R67, R69, R70, R72, R73, R76, R115, R147, R148, R163 | polycarp-of-smyrna | yes |
-| Smyrna's letter on its witnesses: Quintus, the gathered bones, the letter sent on | R65, R66, R68, R71, R74, R75, R164 | polycarp-of-smyrna | yes |
+| Polycarp's arrest, his answer in the stadium, his death and its year; the crowd; his word to Marcion | R67, R69, R70, R72, R73, R76, R115, R147, R163 | polycarp-of-smyrna | yes |
+| Smyrna's letter on its witnesses: Quintus, the gathered bones | R66, R68, R71, R74, R75 | polycarp-of-smyrna | yes |
 | Ignatius's letter to Rome, and his quarrel at Philadelphia | R44, R45, R47, R50, R51, R52, R55, R159, R160, R161, R162 | ignatius-of-antioch | yes |
 | Justin's own turn to the Christians, and his fear of Crescens; the woman, Ptolemaeus and Lucius under Urbicus | R97, R98, R169, R170, R171, R172, R173 | justin-martyr | yes |
-| Hermas's own life and household, his rules on marriage and repentance, the prophet tested, and his book's later reading | R77, R79, R80, R81, R83, R84, R86, R165, R166, R167 | hermas | yes |
+| Hermas's own life and household, his rules on marriage and repentance, the prophet tested | R77, R79, R80, R81, R83, R84, R165, R166, R167 | hermas | yes |
 | Pliny's letter in full, and Trajan's reply | R38, R39, R41 | pliny-the-younger | yes |
 | The quarrel over the Easter fast under Victor, with Polycarp and Anicetus, Polycrates and Irenaeus | R116, R117, R118, R119, R120, R121, R122, R123, R126 | waiting list (a story brief), or polycrates-of-ephesus and irenaeus-of-lyon as now | waiting list |
 | The New Prophecy put out by the churches of Asia | R133 | montanism-the-new-prophecy | yes |
@@ -44,7 +44,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Melito's petition for the plundered Christians of Asia | R152 | the card | yes |
 | An old sermon on conduct and giving; Diognetus on persecution | R103, R104, R105, R107 | the card | yes |
 | Lucian on Peregrine; Celsus's charge of secret associations | R132, R136, R153, R154 | the card | yes |
-| Athanasius sets the Teaching and the Shepherd for newcomers; the Teaching found in 1873 | R125, R134 | the card | yes |
+| Athanasius sets the Teaching for newcomers; the Teaching found in 1873 | R125, R134 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -54,6 +54,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S2: the Teaching of the Twelve Apostles | writer, place and date unknown | their own: an unnamed community's handbook | the Lord's day gathering, sharing, the prayer over the bread | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12700-12706, 12827, 12960-12970, 13087-13095 |
 | S3: Ignatius, overseer of Antioch, his letters | on the road from Syria to Rome, a prisoner | their own: an overseer writing to churches | the overseer; the teachers he warned against; the council and messenger; the households of Smyrna | `anf01_apostolic-fathers-justin-irenaeus.xml` 4703-4704, 8277-8287, 8503-8507, 8806-8863, 8869 |
 | S4: Polycarp and the elders, letter to Philippi | Smyrna, soon after Ignatius passed | their own | the elders send Ignatius's letters on; the elders' care; prayer for rulers and persecutors | `anf01_apostolic-fathers-justin-irenaeus.xml` 3232-3234, 3403-3405, 3594-3597, 3613-3616 |
+| S5: the letter of the church of Smyrna to Philomelium (the Martyrdom of Polycarp) | Smyrna, within a year of Polycarp's death; the copyists' notes are later | their own: the church of Smyrna; later copyists | the letter asked to be sent on; the chain of copies | `anf01_apostolic-fathers-justin-irenaeus.xml` 3750, 4267-4275, 4314-4321 |
 | S6: Hermas, the Shepherd | Rome | their own: a Roman Christian's visions | overseers who welcome; giving; deacons who robbed widows | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 2903-2907, 4908-4911, 4946-4953 |
 | S7: Justin, First Apology | Rome, about 150, to Antoninus Pius | their own: a Christian teacher | baptism, the thanksgiving, Sunday, the common fund | `anf01_apostolic-fathers-justin-irenaeus.xml` 14416-14423, 16234-16265, 16407-16530 |
 | S8: Justin, Second Apology | Rome, after the trials under Urbicus | their own | the household slaves of Christians tortured (part three) | `anf01_apostolic-fathers-justin-irenaeus.xml` 17182-17186 |
@@ -63,7 +64,11 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S15: Irenaeus, Against Heresies III.3 | Lyon, while Eleutherius led Rome's church | their own: an overseer | Rome's letter written in Clement's time | `anf01_apostolic-fathers-justin-irenaeus.xml` 39823-39856 |
 | S18: the letter of the churches of Vienne and Lyon | Gaul, about 177; kept by Eusebius | their own: the churches of Vienne and Lyon | the whole of part three | `npnf201_eusebius-church-history-life-of-constantine.xml` 26870-27652 |
 | S19: Pliny, letter to Trajan | Bithynia, under Trajan | an outsider: a hostile Roman governor | who the Christians were; those who cursed Christ and those who held firm | `mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt` 2774-2801 |
-| S21: Eusebius, Church History | Caesarea, early fourth century | a later writer | Rome's letter still read; Ignatius under guard | `npnf201_eusebius-church-history-life-of-constantine.xml` 16678-16684, 19952-19953 |
+| S21: Eusebius, Church History | Caesarea, early fourth century | a later writer | Rome's letter still read; Ignatius under guard; Smyrna's account kept; the Shepherd read aloud and set aside | `npnf201_eusebius-church-history-life-of-constantine.xml` 14855-14861, 16678-16684, 18031-18090, 19952-19953, 23075-23078 |
+| S22: the Muratorian list of books | writer unknown; it calls Hermas's time "our times" | a later writer: a list of books to read | the Shepherd to be read, but not made public in church | `apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt` 22077-22083 |
+| S23: Athanasius, Festal Letter 39 | Alexandria, 367 | a later writer | the Shepherd among the books set for newcomers | `npnf204_athanasius-select-works-letters.xml` 68819-68823 |
+| S29: Jerome, Chronicle | Jerome's Latin, two centuries and more after the events | a later writer | written accounts of Polycarp's sufferings in circulation | `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 42970-42980 |
+| S32: Irenaeus, Against Heresies IV.20.2 | Lyon in Gaul, in Irenaeus's time | a later writer: an overseer quoting their writings | the Shepherd quoted as Scripture | `anf01_apostolic-fathers-justin-irenaeus.xml` 46864-46868 |
 | S26: Celsus, The True Word, in Origen's answer | Celsus's own day; no place named | an opponent | his scorn of the workshops and women's rooms | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 44970-44999 |
 
 ## Qualifications and disputes the brief left out
@@ -74,7 +79,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - Pliny calls two slave women ministrae, servers. Whether that was a title is not known.
 - The Teaching of the Twelve Apostles survives in one manuscript, found at Constantinople in 1873. No one knows who wrote it, or where, or when.
 - Eusebius kept the letter of Vienne and Lyon, and most of what we have of Dionysius, Irenaeus and Polycrates, more than a century after they wrote.
-- Celsus's charges survive only as Origen quotes them in his answer.
+- Celsus's charges survive only as Origen quotes them in his answer; he names no place or year.
+- The old list of books that bars the Shepherd from public reading says Hermas wrote it very lately, in the list's own times. Who wrote the list is unknown.
 
 ## Dates the brief told roughly, with how each is reached
 
@@ -84,7 +90,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | about 150 | Justin: Christ born 150 years before; addressed to Antoninus Pius | worked out from Justin's own count | R87-R96 |
 | about 177 | Eusebius: the seventeenth year of the emperor Antoninus Verus | worked out from Eusebius's reckoning | R127-R131 |
 | under the emperor Trajan | Pliny writes to Trajan as emperor | the letter's own address | R36-R41 |
-| early in the fourth century | Eusebius's own day | from Eusebius's own account of his time | R19 |
+| early in the fourth century | Eusebius's own day | from Eusebius's own account of his time | R19, R186, R190 |
+| in the time of Clement | Irenaeus: in Clement's time, the third to lead Rome's church after the apostles | worked out from Irenaeus's own words; no year is given | R18 |
+| in 367 | Athanasius's thirty-ninth Festal Letter | the letter's own year | R125 |
 
 ## Census leads the sources do not hold
 
