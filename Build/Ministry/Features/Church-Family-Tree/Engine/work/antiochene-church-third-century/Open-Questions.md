@@ -41,3 +41,5 @@ MARK: the ceiling is reached. No further step is run.
 No recheck round was recorded. Not yet run: the AI-skeptic reading, the outside review, the outside mend, the outside check.
 
 Question for Mark: A, go on past the ceiling to the end (spend still recorded for each hand); B, stop here and take the brief as it stands to the blind reading.
+
+**Mark's answer (2026-12-07):** "A". Go on past the ceiling to the end; the tally's spend is recorded for each hand as before. The recheck is read as OPEN by hand (no seat blocks; 5 findings go to the outside mend).

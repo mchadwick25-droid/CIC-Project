@@ -7955,3 +7955,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 4. People and stories.
 
 Martyr priority (ruled earlier today) holds inside the people-and-stories stage. The engine's fault list still comes after the tests. How the era and river kinds are tested, given that both draw on the finished traditions, is the next question.
+
+## 2026-12-07 — Engine proof, Antioch: on past the ceiling to the outside check (Mark)
+
+**What came to Mark.** After the one mend, the four seats that had blocked all heard a story; the recheck left 5 findings open (bars 2, 9, 17, 22, 28), none disputed. With the recheck hand's tokens recorded the tally printed "MARK: the ceiling is reached. No further step is run." at 2,631,655 of 2,500,000. Choices: A, go on past the ceiling to the end, every hand's tokens still recorded; B, stop and take the brief as it stands to the blind reading.
+
+**Ruling.** Mark: "A". The AI-skeptic reading, the outside review, the outside mend and the outside check run by hand; the tally records no further round. The recheck is read as OPEN (no seat blocks, findings open), so its 5 findings go to the outside mend.
+
+**For the list after the five (not acted on; the engine is frozen).** Both traditions run so far reached the 2,500,000 ceiling (Syriac at the outside tally, Antioch at the recheck). The tally stops on the ceiling before recording the recheck's round, so an ordered run past it has no tally for the later steps.
