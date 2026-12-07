@@ -4700,9 +4700,9 @@
  },
  "post-apostolic-house-church": {
   "file": "post-apostolic-house-church.mp3",
-  "bytes": 2313239,
-  "chars": 3838,
-  "text_sha256": "b29e451c5b5d1ddf938c77b98adf3d2cd72825cbc69121393ac017cb4b2021f2",
+  "bytes": 6266297,
+  "chars": 10661,
+  "text_sha256": "a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -4713,10 +4713,10 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "RJ1V0Ylr8jUmxlGHJqCu",
+  "requestId": "6dtfJUTjMTf0w03qHL0B",
   "attempts": 1,
-  "credits": 1861,
-  "gainDb": 0,
+  "credits": 5186,
+  "gainDb": -0.1,
   "targetLufs": -23.5
  },
  "alexandria-catechetical": {
