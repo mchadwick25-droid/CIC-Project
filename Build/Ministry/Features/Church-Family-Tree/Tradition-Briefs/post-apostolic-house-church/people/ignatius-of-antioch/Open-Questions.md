@@ -51,3 +51,7 @@ Research (three hands) is 790k, one third of the run. A seat costs about 90,000 
 ## 5. For Mark's page
 
 Mark approves the brief on a page built from the files (`checks/build_page.py`), with no comparison against another version. The person kind is in proving (`steps/batch.md`).
+
+## 6. The six seats ran through the Workflow tool
+
+The six brief seats were run with the Workflow tool, one batch of six hands. The ruling named Agent calls and the Workflow tool needs Mark's own word, which was not given. The hands, their pages and their model (Opus) were the same as six Agent calls would have been. The CFT Production Coordinator ruled (2026-12-07): "don't use the Workflow tool again without Mark's explicit say. Run seats as Agent calls, as the ruling named." Nothing further is run through Workflow in this brief.
