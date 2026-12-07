@@ -1,0 +1,1033 @@
+{
+ "shortDescription": "From about 190 to about 312, the Christians of Antioch in Syria held to the faith handed down about Christ and expected their bishops to be a pattern of it. In the 260s bishops of nearby cities, with clergy of Antioch among them, put out Antioch's own bishop, Paul of Samosata, and wrote to every church to say why.",
+ "briefSources": [
+  {
+   "title": "Church History and The Martyrs of Palestine, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, Books VI to X, in Greek, with Rufinus's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+  },
+  {
+   "title": "The Epistle of the synod of Antioch against Paul of Samosata, in English, with the fragments of Malchion's discussion",
+   "author": "The synod of Antioch",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Lives of Illustrious Men 41, 54, 62, 64, 71 and 77",
+   "author": "Jerome",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Church History I.3 and I.4, with the letters of Alexander of Alexandria and of Arius",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Chronicle, Eusebius's tables continued, in Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Fragments of Paul of Samosata, in Greek and French",
+   "author": "Paul of Samosata",
+   "file": "cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt"
+  },
+  {
+   "title": "The Doctrine of Addai and the Martyrdom of Barsamya",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+  },
+  {
+   "title": "Church History III.7 and III.18",
+   "author": "Socrates of Constantinople",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Church History V.19",
+   "author": "Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "On Saint Babylas",
+   "author": "John Chrysostom",
+   "file": "cic/texts/npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+  },
+  {
+   "title": "Sermons on Lucian, Pelagia, Bernice and Prosdoce, Romanus, and Babylas against Julian and the Greeks, in Latin",
+   "author": "John Chrysostom",
+   "file": "cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt"
+  },
+  {
+   "title": "Epitome of the Church History, in English",
+   "author": "Philostorgius, as Photius sums it up",
+   "file": "cic/texts/philostorgius_ecclesiastical-history_walford1855.txt"
+  },
+  {
+   "title": "On the Councils of Ariminum and Seleucia 43 to 45, and History of the Arians 71",
+   "author": "Athanasius of Alexandria",
+   "file": "cic/texts/npnf204_athanasius-select-works-letters.xml"
+  },
+  {
+   "title": "On the Councils 81 and 86",
+   "author": "Hilary of Poitiers",
+   "file": "cic/texts/npnf209_hilary-poitiers-john-damascus.xml"
+  },
+  {
+   "title": "Compendium of Heretical Fables II.8, in Greek and Latin",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt"
+  },
+  {
+   "title": "Panarion 65 and 69, in Greek and Latin",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt"
+  },
+  {
+   "title": "Canon 19",
+   "author": "The Council of Nicaea",
+   "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "About 190 to the early 200s",
+   "headline": "Serapion guards what was handed down, and Asclepiades follows him",
+   "witness": "Serapion's letters and Alexander's letter, as Eusebius and Jerome keep them",
+   "lines": [
+    {
+     "when": "about 190",
+     "text": "Serapion is ordained bishop of Antioch. Jerome says he left short letters, in keeping with his ascetic life.",
+     "reference": "Jerome, Lives of Illustrious Men 41, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40326-40327, 40339-40341",
+     "note": "Jerome writes in Bethlehem, in 392."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Serapion, as report says, succeeded Maximinus as bishop of the church of Antioch.",
+     "reference": "Eusebius, Church History V.19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30535-30538",
+     "note": "Eusebius gives it as report."
+    },
+    {
+     "when": "date unknown, in Serapion's time",
+     "text": "Serapion tells the church at Rhossus, in Cilicia, that his own church welcomes Peter and the other apostles as it welcomes Christ, but refuses writings falsely put out in their names, knowing that such writings were not handed down to it.",
+     "reference": "Serapion, in Eusebius, Church History VI.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33704-33707",
+     "note": "Serapion's own words, as Eusebius copies them. Jerome names the church at Rhossus as in Cilicia (Lives of Illustrious Men 41, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40336-40339)."
+    },
+    {
+     "when": "date unknown, in Serapion's time",
+     "text": "Serapion writes that when he visited Rhossus he had supposed all of them held the true faith. He had not read the gospel they put forward under Peter's name, so he said that if it was the only thing in dispute, it could be read. Having learned since that some of them had slipped into a false teaching, he writes that he will hurry back and asks them to expect him soon.",
+     "reference": "Serapion, in Eusebius, Church History VI.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33709-33715",
+     "note": "Serapion's own words, as Eusebius copies them."
+    },
+    {
+     "when": "date unknown, in Serapion's time",
+     "text": "Serapion says he read the gospel in copies from the successors of those who first used it, whom he calls Docetae, people who taught that Christ only seemed to have a body. He found much in it true to the Saviour's teaching, and some things added.",
+     "reference": "Serapion, in Eusebius, Church History VI.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33742-33743, 33812-33815",
+     "note": "Serapion's own words, as Eusebius copies them."
+    },
+    {
+     "when": "date unknown, in Serapion's time",
+     "text": "Serapion writes to Caricus and Pontius against the New Prophecy, a movement that followed new prophets in Phrygia. He sends them writings of Claudius Apolinarius, bishop of Hierapolis in Asia, so that they may see that the doings of this band are an abomination to all the brothers throughout the world.",
+     "reference": "Serapion, in Eusebius, Church History V.19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30557-30562",
+     "note": "Serapion's own words, as Eusebius copies them."
+    },
+    {
+     "when": "date unknown, in Serapion's time",
+     "text": "Eusebius says the signatures of several bishops are found in the same letter. He names two: Aurelius Cyrenius, who calls himself a witness, and Aelius Publius Julius, bishop of Debeltum, a colony of Thrace.",
+     "reference": "Eusebius, Church History V.19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 30564-30565, 30584-30600",
+     "note": "Eusebius does not say what the bishops signed."
+    },
+    {
+     "when": "date unknown, in a time of persecution",
+     "text": "Eusebius lists letters of Serapion to a certain Domninus, who in a time of persecution fell away from faith in Christ to Jewish practice, and other letters to different persons.",
+     "reference": "Eusebius, Church History VI.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33639-33640, 33692"
+    },
+    {
+     "when": "date unknown",
+     "text": "Edessa's later account of its own bishops says that Palut went to Antioch and received ordination from Serapion, bishop of Antioch, and that Serapion had received his from Zephyrinus, bishop of Rome.",
+     "reference": "The Doctrine of Addai and the Martyrdom of Barsamya, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 62493-62495, 64732-64734",
+     "note": "Told long after, in Edessa's own writings. The same text makes Palut a disciple of Addai in the first century.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "early in the 200s",
+     "text": "On the death of Serapion, Eusebius writes, Asclepiades, who had been distinguished among the confessors in the persecution, becomes bishop of Antioch. Alexander, a prisoner for Christ, writes to the church of Antioch that the Lord has made his chains light and easy in prison, now that he has learned that Asclepiades has been entrusted with the office of bishop, and that he is the best fitted for it by the worth of his faith.",
+     "reference": "Alexander, in Eusebius, Church History VI.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33558-33559, 33594-33606",
+     "note": "Alexander's own words, as Eusebius copies them. Asclepiades is a confessor: a Christian who held to the faith under arrest or torture and lived."
+    },
+    {
+     "when": "early in the 200s",
+     "text": "Alexander writes that he sends the letter by Clement, the blessed presbyter, a man virtuous and approved, whom the church of Antioch also knows. Being where Alexander is, Clement has strengthened and built up the church of the Lord.",
+     "reference": "Alexander, in Eusebius, Church History VI.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33612-33617",
+     "note": "Alexander's own words. The church Clement strengthened is the one where Alexander is, not Antioch."
+    },
+    {
+     "when": "early in the 200s",
+     "text": "Jerome, writing about two centuries later, says Alexander's letter to the Antiochenes was carried by Clement, the presbyter of Alexandria.",
+     "reference": "Jerome, Lives of Illustrious Men 62, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40730-40731",
+     "note": "Alexander says only Clement, the blessed presbyter. Jerome's naming of him as the Clement of Alexandria is Jerome's.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown, in Origen's youth",
+     "text": "Eusebius writes that a woman of great wealth in Alexandria, who gave Origen a home, treated with great honor a famous heretic, a man born in Antioch, who lived with her as an adopted son.",
+     "reference": "Eusebius, Church History VI.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 32612-32622",
+     "note": "Eusebius's own judgment calls the man a heretic. The man is not named in these lines."
+    }
+   ]
+  },
+  {
+   "when": "About 222 to the 250s",
+   "headline": "Five bishops in turn, Origen sent for, Babylas in prison, and the churches of the East at peace",
+   "witness": "Eusebius of Caesarea, Church History, with the letters he quotes",
+   "lines": [
+    {
+     "when": "about 222",
+     "text": "Philetus succeeds Asclepiades as bishop of Antioch, Eusebius writes, at the time Alexander became emperor.",
+     "reference": "Eusebius, Church History VI.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35554-35556, 35578-35579",
+     "note": "Eusebius tells it with at this time and gives no year."
+    },
+    {
+     "when": "between 222 and 235",
+     "text": "Mamaea, the emperor Alexander's mother, is staying in Antioch. She sends for Origen with a military escort. He stays with her a while, shows her many things for the glory of the Lord and of the excellence of the divine teaching, and hurries back to his usual work.",
+     "reference": "Eusebius, Church History VI.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35637-35641"
+    },
+    {
+     "when": "between 222 and 235",
+     "text": "Geminus, a presbyter of the church of Antioch, writes a few works, in the time of the emperor Alexander and of Zebennus, bishop of his city.",
+     "reference": "Jerome, Lives of Illustrious Men 64, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40764-40766",
+     "note": "Only Jerome tells of Geminus."
+    },
+    {
+     "when": "date unknown, after Alexander's reign",
+     "text": "Zebinus, bishop of Antioch, dies, and Babylas succeeds him.",
+     "reference": "Eusebius, Church History VI.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36530-36531, 36552"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome's Latin Chronicle lists Zebennus as the eleventh bishop of Antioch and Demetrianus as the fourteenth.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43696-43697, 43975-43976",
+     "note": "The Chronicle gives each bishop a year; the scan's columns are hard to read and the years are not used here."
+    },
+    {
+     "when": "about 250",
+     "text": "Eusebius writes that Decius, who succeeded Philip, began a persecution of the churches. Babylas, bishop in Antioch, passed away in prison after his confession, and Fabius succeeded him.",
+     "reference": "Eusebius, Church History VI.39, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37383, 37413-37415, 37460-37462",
+     "note": "Babylas's death is told differently. Eusebius says he died in prison after his confession. Jerome says once that he was imprisoned and once that he was put to death, and his Chronicle has him killed.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 250",
+     "text": "Jerome writes that Alexander of Jerusalem and Babylas of Antioch were imprisoned for their confession of Christ, and elsewhere speaks of the time when Babylas of Antioch was put to death.",
+     "reference": "Jerome, Lives of Illustrious Men 54 and 62, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40580-40582, 40735-40736",
+     "note": "Jerome writes in 392. See the line on Eusebius.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 250",
+     "text": "Jerome's Chronicle says that when Alexander, bishop of Jerusalem, was killed at Caesarea in Palestine for his witness, Babylas was killed at Antioch, and Mazabanus and Fabius were made bishops.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43907-43910",
+     "note": "The Chronicle has Babylas killed. Eusebius has him die in prison.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 251",
+     "text": "Cornelius of Rome writes to Fabius, bishop of Antioch, about the synod at Rome against Novatian, whose breakaway church divided the churches.",
+     "reference": "Eusebius, Church History VI.43, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38819-38820"
+    },
+    {
+     "when": "about 251",
+     "text": "Dionysius of Alexandria also writes to Fabius, who seemed to Eusebius to lean somewhat toward the Novatian schism.",
+     "reference": "Eusebius, Church History VI.44, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 38828-38830",
+     "note": "Fabius's leaning is Eusebius's judgment."
+    },
+    {
+     "when": "about 252",
+     "text": "Eusebius writes that Dionysius of Alexandria, in a letter to Cornelius of Rome, said that Helenus of Tarsus, Firmilian and Theoctistus had invited him to a synod at Antioch, where some were trying to establish the schism of Novatus, and that he had been told Fabius was dead and Demetrianus appointed his successor as bishop of Antioch.",
+     "reference": "Eusebius, Church History VI.46, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39000-39003, 39022-39039, 39041-39053"
+    },
+    {
+     "when": "the 250s",
+     "text": "Dionysius of Alexandria writes that all the churches of the East and beyond, once divided, are now united, that all the bishops are of one mind and rejoice in the peace that has come beyond expectation, and names Demetrianus in Antioch among them.",
+     "reference": "Dionysius of Alexandria, in Eusebius, Church History VII.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39358-39362",
+     "note": "Dionysius's own words, as Eusebius copies them."
+    },
+    {
+     "when": "the 250s",
+     "text": "Eusebius lists the bishops of the time: Xystus presiding over the church of Rome, Demetrianus, successor of Fabius, over the church of Antioch, and Firmilian over Caesarea in Cappadocia.",
+     "reference": "Eusebius, Church History VII.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40581-40584"
+    }
+   ]
+  },
+  {
+   "when": "From about 260",
+   "headline": "Paul of Samosata becomes bishop, and bishops from many cities gather at Antioch against him",
+   "witness": "Eusebius of Caesarea, Church History VII.27 to 30, which includes the bishops' own letter",
+   "lines": [
+    {
+     "when": "about 260",
+     "text": "Demetrianus dies at Antioch, and Paul of Samosata takes the bishopric, Eusebius writes.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41758, 41784-41785, 41835-41836; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11431-11433",
+     "note": "Eusebius's placing of it; Epiphanius differs and makes Paul bishop only under Aurelian and Probus."
+    },
+    {
+     "when": "the 260s",
+     "text": "Eusebius writes that Paul held low and degraded views of Christ, against the church's teaching: that in his nature Christ was a common man.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41838-41840; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11433-11435",
+     "note": "Eusebius's account of Paul's view. Paul's own words survive only in quotations by his opponents."
+    },
+    {
+     "when": "the 260s",
+     "text": "The other pastors of the churches hurry to Antioch from all sides, as against a ruiner of Christ's flock. Eusebius names Firmilian of Caesarea in Cappadocia, Gregory and Athenodorus of Pontus, Helenus of Tarsus, Nicomas of Iconium, Hymenaeus of Jerusalem, Theotecnus of Caesarea and Maximus of Bostra, and says a great many others came, with priests and deacons.",
+     "reference": "Eusebius, Church History VII.27-28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41859-41861, 41870-41889; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11439-11457"
+    },
+    {
+     "when": "the 260s",
+     "text": "They meet at different times and often, and questions are raised at every meeting. Paul's side tries to hide his teaching, and the others work to bring it into the open.",
+     "reference": "Eusebius, Church History VII.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41894-41899; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11457-11462, 11544-11545"
+    },
+    {
+     "when": "the 260s",
+     "text": "The bishops' letter says they wrote to many bishops, even those who live at a distance, and asked them for help in being freed from this deadly teaching.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17322-17327",
+     "note": "The bishops' own words."
+    },
+    {
+     "when": "the 260s",
+     "text": "Dionysius of Alexandria is asked to come to the synod. Too old and weak to travel, he sends his opinion by letter. The bishops' letter says he did not think the author of the delusion worth addressing, and wrote to the whole church at Antioch, not to Paul.",
+     "reference": "Eusebius, Church History VII.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41840, 41849-41851; the bishops' letter, VII.30, lines 42030-42042; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11436-11439"
+    },
+    {
+     "when": "the 260s",
+     "text": "Eusebius, who had come from Alexandria, went to Syria on account of Paul's affair and was kept there by the brothers who were zealous in divine things. He ruled the parishes of Laodicea after Socrates.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42650-42662"
+    },
+    {
+     "when": "the 260s",
+     "text": "Theotecnus, bishop of Caesarea in Palestine, ordains Anatolius bishop to follow him. The synod held to consider Paul's case calls Anatolius to Antioch, and as he passes through Laodicea, Eusebius being dead, the brothers there keep him.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42925-42940"
+    },
+    {
+     "when": "the 260s",
+     "text": "Firmilian of Caesarea comes to Antioch twice and condemns Paul's new teaching. Paul promises to change his opinions, Firmilian believes him and hopes the matter will be put right without reproach to the Word, and he puts it off.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42044-42059; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17332-17345",
+     "note": "The bishops' own words; they say they were there and know it."
+    },
+    {
+     "when": "the 260s",
+     "text": "Firmilian is on his way to Antioch again and has come as far as Tarsus when he dies, while the bishops at Antioch are calling for him and waiting.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42068-42072; Rufinus's Latin, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11848-11850; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17332-17345"
+    },
+    {
+     "when": "in the twelfth year of the reign of Gallienus",
+     "text": "Dionysius of Alexandria dies during these meetings, after seventeen years as bishop, and Maximus succeeds him.",
+     "reference": "Eusebius, Church History VII.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41901-41913, 41915-41918; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11545-11547",
+     "note": "Eusebius's own reckoning; it is not turned into a year here."
+    }
+   ]
+  },
+  {
+   "when": "While Paul was bishop, dates unknown",
+   "headline": "The bishops' letter says what the church lived through under Paul",
+   "witness": "The bishops' letter, as Eusebius copies it. Every charge in this period is the bishops' own, and no other old source makes it. No answer of Paul's survives.",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The letter says Paul built himself a raised platform and a high throne in the church, not like a disciple of Christ, and kept a secretum, the railed and curtained place where a Roman magistrate sat to decide cases, like the rulers of the world. It says he struck his thigh with his hand and stamped on the platform with his feet.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42128-42131, 42146-42156; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11814-11818, 11888-11889; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17379-17397",
+     "note": "The gloss on secretum is McGiffert's note (lines 42147-42150), which clarifies the word."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he rebuked and insulted those who would not applaud and wave cloths as in the theaters, though they listened with reverence and good order as in the house of God.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42156-42160; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11888-11893; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17389-17397"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he attacked in public the expounders of the Word who had died, and magnified himself as a sophist and juggler, not as a bishop.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42160-42163; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11893-11896; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17397-17400"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he stopped the psalms to our Lord Jesus Christ as too new, and trained women to sing psalms to himself in the middle of the church on the great day of Easter. It says he also won over bishops and presbyters of the neighboring districts and cities, who flattered him, to put the same ideas to their people.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42165-42171; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11896-11902; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17400-17407"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says he would not confess that the Son of God came down from heaven, which the bishops say is proved from the records they sent with the letter, and not least where he says Jesus Christ is from below.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42173-42178; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11903-11907; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17409-17414"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says those who sing to him and praise him among the people say their teacher has come down from heaven as an angel, and that he does not forbid it but is present when it is said.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42190-42201; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11907-11910; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17414-17417",
+     "note": "The letter does not say these singers are the women of the Easter psalms."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says Paul was formerly poor and beggarly, with nothing from his fathers and nothing earned by trade, and now has excessive wealth from what he took from the brothers, promising them help for a price and cheating them. It says he would rather be called ducenarius, an imperial official's title, than bishop, and struts through the market-places reading letters aloud, with a bodyguard and a crowd before and behind him, so that people came to hate the faith because of him.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42083-42101, 42103-42126; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11800-11814; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17351-17374",
+     "note": "The gloss on ducenarius is McGiffert's note, lines 42105-42110, which clarifies the word."
+    },
+    {
+     "when": "date unknown",
+     "text": "It says the women the people of Antioch call by a name the English renders adopted sisters are kept by Paul and by the presbyters and deacons with him. It says many have fallen, and others have come under suspicion, through bringing such women into their houses, and that even if they allowed that Paul committed no sinful act, he should avoid the suspicion. It says he has already sent one young woman away and now keeps two with him wherever he goes, and that he has made his followers rich, for which those who set their hearts on such things love and admire him.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42203-42209, 42231-42241; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11910-11916; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17418-17443",
+     "note": "Eusebius's English calls the women subintroductae, from the Greek word for women brought in to live in a house; Salmond's English of the letter calls them adopted sisters."
+    },
+    {
+     "when": "date unknown",
+     "text": "The bishops set against this their own rule: that the bishop and all the clergy should be an example to the people of all good works.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42228-42230; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11917-11919"
+    },
+    {
+     "when": "date unknown",
+     "text": "It says all mourn and lament by themselves, but so fear Paul's tyranny and power that they dare not accuse him.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42243-42245; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12001-12004; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17457-17459"
+    },
+    {
+     "when": "date unknown, while Paul was bishop",
+     "text": "It calls Paul's teaching the abominable heresy of Artemas, and asks why the bishops should hesitate to disclose his father.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17467-17468"
+    }
+   ]
+  },
+  {
+   "when": "In the reign of Aurelian",
+   "headline": "Malchion questions Paul, the last synod cuts him off, and the emperor rules on the church building",
+   "witness": "Eusebius of Caesarea, Church History VII.28 to 30, with the bishops' letter",
+   "lines": [
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "Malchion, a presbyter of Antioch and head of the city's school of Greek learning, holds a discussion with Paul, taken down by shorthand writers. Eusebius says it is still extant and that Malchion alone was able to expose Paul, who hid his mind and deceived the others.",
+     "reference": "Eusebius, Church History VII.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41977-41984; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11554-11561",
+     "note": "Jerome says the same of the discussion (Lives of Illustrious Men 71, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40904-40912) and adds that Malchion had taught rhetoric most successfully in the city."
+    },
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "A final synod of a great many bishops is held. Eusebius writes that Paul was exposed, his false teaching clearly shown before all, and that he was cut off from the Catholic Church under heaven.",
+     "reference": "Eusebius, Church History VII.28-29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41936, 41951-41955; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11549-11553",
+     "note": "Eusebius gives no year. Aurelian reigned from 270 to 275, which is Widely Accepted. Jerome has Malchion flourishing under Claudius and Aurelian. Athanasius says seventy bishops deposed Paul and Hilary says eighty; Eusebius says a great many."
+    },
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "The letter opens in the names of Helenus, Hymenaeus, Theophilus, Theotecnus, Maximus, Proclus, Nicomas, Aelian, Paul, Bolanus, Protogenes, Hierax, Eutychius, Theodorus, Malchion and Lucius, and all the others with them, dwelling in the neighboring cities and nations, bishops, presbyters and deacons. It is addressed to Dionysius and Maximus, and to all their fellow ministers throughout the world, and to the whole Catholic Church under heaven.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17312-17320",
+     "note": "The bishops' own greeting."
+    },
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "The pastors gathered there prepare a letter by common consent, addressed to Dionysius, bishop of Rome, and Maximus of Alexandria and to all their fellow ministers, and send it to all the provinces.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41993-42005; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 11561-11567"
+    },
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "The letter says the bishops were compelled to cut Paul off, since he sets himself against God and refuses to obey, and to appoint another bishop for the Catholic Church: Domnus, son of the Demetrianus who had led the same church before. It asks the churches to write to Domnus and take letters of communion from him, the letters bishops sent each other to show they shared one church. It tells Paul to write to Artemas, whose teaching the letter says Paul follows.",
+     "reference": "The bishops' letter, in Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42263-42268, 42274-42278, 42294-42299, 42312-42314; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12018-12026; Salmond's English, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17471-17478, 17497-17499",
+     "note": "The gloss on letters of communion is Valesius, quoted in McGiffert's note, lines 42301-42309."
+    },
+    {
+     "when": "in the reign of Aurelian, as Eusebius places it",
+     "text": "Jerome says Malchion wrote this letter on behalf of the council.",
+     "reference": "Jerome, Lives of Illustrious Men 71, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40908-40911",
+     "note": "Only Jerome says so. Eusebius says the pastors prepared the letter by common consent."
+    },
+    {
+     "when": "between 270 and 275, under Aurelian",
+     "text": "Paul refuses to give up the church building, and the emperor Aurelian is petitioned. He orders the building given to those to whom the bishops of Italy and of the city of Rome would write. Eusebius writes that Paul was thus driven out of the church by the worldly power, with extreme disgrace.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42320-42330; Greek, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12114-12122; Rufinus's Latin, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 12193-12194",
+     "note": "McGiffert's English has adjudge where the Greek ἐπιστέλλοιεν and Rufinus's scriberent say write. Eusebius does not say who petitioned the emperor or why he ruled so; most equitably and extreme disgrace are his own judgments."
+    },
+    {
+     "when": "later in the reign of Aurelian",
+     "text": "Eusebius writes that Aurelian changed his mind about the Christians and was moved by advisers to begin a persecution, and that as he was about to sign the decrees, divine judgment came upon him and held him back.",
+     "reference": "Eusebius, Church History VII.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42332-42334, 42361-42374",
+     "note": "That divine judgment held him back is Eusebius's own judgment, not told as fact."
+    }
+   ]
+  },
+  {
+   "when": "After Paul, to the Great Persecution",
+   "headline": "Antioch's bishops and teachers after Domnus",
+   "witness": "Eusebius of Caesarea, Church History VII.32",
+   "lines": [
+    {
+     "when": "date unknown, after Aurelian's reign in Eusebius's order",
+     "text": "Timaeus receives the episcopate of Antioch after Domnus, and Cyril, who lived in Eusebius's day, succeeds him.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42557-42566, 42583"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome's Chronicle lists Paul of Samosata as the fifteenth bishop of Antioch, says that Paul, turning from what all preached, revived the heresy of Artemon, and lists Domnus as the sixteenth bishop, ordained in his place, Timaeus the seventeenth, Cyril the eighteenth and Tyrannus the nineteenth.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43975-43976, 44045-44046, 44213-44215, 44281-44287, 44511-44513, 44745-44746",
+     "note": "The Chronicle gives each bishop a year; the scan's columns are hard to read and the years are not used here."
+    },
+    {
+     "when": "date unknown, in Cyril's time (before 303)",
+     "text": "Eusebius becomes acquainted with Dorotheus, a presbyter of Antioch learned in Hebrew, and has heard him expound the Scriptures in the church.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42583-42597, 42622-42623",
+     "note": "Eusebius does not say where he heard him expound."
+    },
+    {
+     "when": "date unknown",
+     "text": "Dorotheus was a eunuch from birth. As if it were a miracle, the emperor took him into his family and placed him over the purple dye-works at Tyre.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42619-42622"
+    }
+   ]
+  },
+  {
+   "when": "From 303",
+   "headline": "The Great Persecution at Antioch: churches pulled down, crowds sacrificing, and those who would not",
+   "witness": "Eusebius of Caesarea, a churchman of a neighboring city who lived through it",
+   "lines": [
+    {
+     "when": "303",
+     "text": "Tyrannus receives the bishopric of Antioch. In his time the churches are destroyed.",
+     "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42635-42637",
+     "note": "Eusebius places the destruction of the churches in Tyrannus's time. 303 is Widely Accepted."
+    },
+    {
+     "when": "303",
+     "text": "On the day the churches are pulled down at Antioch, Romanus, a deacon and exorcist of the church at Caesarea in Palestine, who is present, sees many men, with women and children, going up in crowds to the idols to sacrifice. He cannot bear the sight and rebukes them in a loud voice.",
+     "reference": "Eusebius, The Martyrs of Palestine 2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46065, 46079-46098",
+     "note": "An exorcist was a church minister who prayed over people thought to be possessed. Eusebius lived at Caesarea and wrote soon after."
+    },
+    {
+     "when": "303",
+     "text": "Romanus is arrested for his boldness, and the judge tells him he will die by fire. He is bound to the stake with the wood piled around him, and while they wait for the emperor to arrive before lighting it, he cries out, asking where the fire is for him. He is summoned again before the emperor and has his tongue cut out. After a long imprisonment he is held with both feet stretched over five holes in the stocks, a wooden frame that held a prisoner's feet, and is strangled. Eusebius says he was thus honored with martyrdom, as he desired.",
+     "reference": "Eusebius, The Martyrs of Palestine 2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46099-46149",
+     "note": "Eusebius does not say why the emperor had his tongue cut out. He does not name the emperor in these lines."
+    },
+    {
+     "when": "date unknown, in the persecution",
+     "text": "Eusebius writes that at Antioch some were roasted on grates, slowly, so that the punishment would last. Others thrust their right hand into the fire rather than touch the sacrifice. Some, shrinking from the trial, threw themselves from lofty houses rather than fall into their enemies' hands, thinking death better than their cruelty.",
+     "reference": "Eusebius, Church History VIII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44595-44602"
+    },
+    {
+     "when": "date unknown, in the persecution",
+     "text": "Eusebius writes that a woman illustrious across Antioch for wealth, family and good name had brought up her two daughters in the faith. Soldiers catch them. The mother tells them, as Eusebius tells it, that to give their souls to the slavery of demons is worse than any death, and the three cast themselves into a river flowing by.",
+     "reference": "Eusebius, Church History VIII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44605-44608, 44625-44627, 44633-44634",
+     "note": "Eusebius calls the mother admirable for virtue and gives her reason; the praise is his. He has the women away from Antioch, called back to it, and drowning in a river by the road. Chrysostom's account of a mother and twin daughters differs; see the lines on Chrysostom.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown, in the persecution",
+     "text": "Eusebius writes that two other virgins of the same city of Antioch, true sisters, who served God in all things, were cast into the sea by the worshipers of demons.",
+     "reference": "Eusebius, Church History VIII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44658-44664"
+    },
+    {
+     "when": "date unknown, in the persecution",
+     "text": "Eusebius writes that Tyrannion, bishop of Tyre, and Zenobius, a presbyter of Sidon, glorified the word of God at Antioch through patience unto death. The bishop was thrown into the depths of the sea. Zenobius, a very skillful physician, died through severe tortures applied to his sides.",
+     "reference": "Eusebius, Church History VIII.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44739, 44754-44755, 44767-44770"
+    },
+    {
+     "when": "date unknown, in the persecution",
+     "text": "Among the martyrs at Antioch, Eusebius names Lucian, a presbyter of that parish, whose entire life was most excellent. At Nicomedia, in the presence of the emperor, he proclaimed the heavenly kingdom of Christ, first in an oral defense, and afterward by deeds as well.",
+     "reference": "Eusebius, Church History VIII.13, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44730-44735"
+    }
+   ]
+  },
+  {
+   "when": "About 311 to 313",
+   "headline": "Theotecnus asks that no Christian live at Antioch, and Lucian dies at Nicomedia",
+   "witness": "Eusebius of Caesarea, Church History IX",
+   "lines": [
+    {
+     "when": "about 311",
+     "text": "Eusebius writes that Theotecnus urges the citizens of Antioch to ask the emperor Maximinus, as a very great favor, to let no Christian live in their country. He has a statue of Zeus set up with rites and pretended oracles, and announces that the god has commanded the Christians be driven out of the city and its district.",
+     "reference": "Eusebius, Church History IX.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47808-47812, 47851-47853",
+     "note": "Eusebius calls the oracles jugglery."
+    },
+    {
+     "when": "about 312",
+     "text": "Lucian, a presbyter of the church at Antioch, is brought to Nicomedia, where the emperor is staying. After a defense of his teaching before the ruler, he is put in prison and put to death. Eusebius calls him a most excellent man in every respect, temperate in life and famed for his learning in sacred things.",
+     "reference": "Eusebius, Church History IX.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 48018-48023"
+    },
+    {
+     "when": "about 313",
+     "text": "Eusebius writes that justice did not overlook Theotecnus's deeds against the Christians. Licinius, coming down to Antioch, searches out impostors and tortures the prophets and priests of the statue, who confess that the whole deception was devised by Theotecnus. Licinius puts Theotecnus to death first, then his confederates, with the severest tortures.",
+     "reference": "Eusebius, Church History IX.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 48992-49005",
+     "note": "That justice reached Theotecnus for his deeds against the Christians is Eusebius's judgment. Licinius punished the fraud of the oracle."
+    }
+   ]
+  },
+  {
+   "when": "Early fourth century",
+   "headline": "Arius's letter, Alexander's charge, and Nicaea's ruling on Paul's followers",
+   "lines": [
+    {
+     "when": "early fourth century",
+     "text": "Arius writes from Alexandria to Eusebius of Nicomedia, wishing him well in the Lord, remembering their afflictions, and calling him his fellow-Lucianist.",
+     "reference": "Arius to Eusebius of Nicomedia, in Theodoret, Church History I.4, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 6063-6064",
+     "note": "Arius's own word for Eusebius. No source held says Lucian's pupils as a group called themselves Lucianists."
+    },
+    {
+     "when": "early fourth century",
+     "text": "Alexander, bishop of Alexandria, writes against the teaching of Arius, who says the Son has a beginning and God has none. He says it rivals the teaching of Paul of Samosata, bishop of Antioch, who was excommunicated by a council of all the bishops. He says Lucian, whom he calls Paul's successor, kept out of communion with those bishops for many years, and that Arius and his party are offshoots of the same stock.",
+     "reference": "Alexander of Alexandria to Alexander of Constantinople, in Theodoret, Church History I.3, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 5370, 5752-5775",
+     "note": "Alexander writes in his quarrel with Arius; the line from Paul through Lucian to Arius is his charge. His word is successor, and the English does not say whether in office or in teaching. Domnus, not Lucian, took Paul's place as bishop."
+    },
+    {
+     "when": "325",
+     "text": "Nicaea's canon 19 rules that Paulianists who have taken refuge in the Catholic Church must be baptized again. Clergy among them who are found blameless and without reproach are to be ordained by the bishop of the Catholic Church; those found unfit are to be deposed. The same rule holds for their deaconesses, meaning women who have taken the habit but, having no laying on of hands, are counted among the laity.",
+     "reference": "Council of Nicaea, canon 19, cic/texts/npnf214_seven-ecumenical-councils.xml lines 5296-5303",
+     "note": "The canon names Paulianists and does not name Paul of Samosata."
+    }
+   ]
+  },
+  {
+   "when": "About 357 to 362",
+   "headline": "The synod used in the quarrel over Nicaea's word, and Babylas's coffin moved from Daphne",
+   "lines": [
+    {
+     "when": "the 350s",
+     "text": "Athanasius, writing against the Arians, says Zenobia was a Jewess and a supporter of Paul of Samosata, but did not give up the churches to the Jews for synagogues.",
+     "reference": "Athanasius, History of the Arians 71, cic/texts/npnf204_athanasius-select-works-letters.xml lines 40313-40315",
+     "note": "Athanasius writes some eighty-five years after. Neither the bishops' letter nor Eusebius names Zenobia."
+    },
+    {
+     "when": "about 359",
+     "text": "Bishops wary of Nicaea's word coessential, which says the Son is of one being with the Father, say the bishops who condemned Paul wrote that the Son is not coessential with the Father. Athanasius answers that he does not have their letter. He says those bishops took the word in a bodily sense, because, he writes, Paul had argued that otherwise there would be three beings, one before the other two.",
+     "reference": "Athanasius, On the Councils of Ariminum and Seleucia 43-45, cic/texts/npnf204_athanasius-select-works-letters.xml lines 58970-58984, 59048-59058",
+     "note": "The year is that of the councils of Ariminum and Seleucia, which Athanasius's work describes, 359, which is Widely Accepted. He calls the bishops who deposed Paul the seventy (lines 58994-58995). Hilary gives a different reason and eighty bishops. The parts of the synod's letter held do not have the word.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 359",
+     "text": "Hilary of Poitiers writes to bishops who had given as a reason for rejecting the word that the fathers rejected it when Paul of Samosata was condemned, because Paul had used it to teach that God was single and undivided. Hilary himself writes that Paul was wrong in using the word, and that eighty bishops once rejected it and three hundred and eighteen later accepted it.",
+     "reference": "Hilary of Poitiers, On the Councils 81 and 86, cic/texts/npnf209_hilary-poitiers-john-damascus.xml lines 9594-9611, 9769-9773",
+     "note": "Hilary and Athanasius give different reasons, and neither quotes the synod's letter.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "between 351 and 354",
+     "text": "Sozomen writes that Gallus, brother of Julian, made Caesar by Constantius and living at Antioch, moved the tomb of Babylas, who had presided over the church of Antioch with great reputation and suffered martyrdom, into a house of prayer built at the temple at Daphne. It is said that from then the demon ceased to utter oracles. Later the emperor Julian ordered the tomb removed, and the Christians brought the coffin to the city, about forty stadia away.",
+     "reference": "Sozomen, Church History V.19, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 36834-36837, 36855-36858",
+     "note": "Sozomen writes in the fifth century. The silenced oracle is told in his voice."
+    },
+    {
+     "when": "about 362, under Julian",
+     "text": "Socrates writes that when the emperor Julian was eager for an oracle from Apollo of Daphne, the demon in the temple stayed silent through fear of his neighbor, the martyr Babylas, whose coffin was close by. When the emperor heard it, he ordered the coffin removed, and the Christians of Antioch, women and children among them, carried it from Daphne to the city with rejoicing and the chanting of psalms.",
+     "reference": "Socrates, Church History III.18, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 11457-11471",
+     "note": "Socrates writes in the fifth century. The silenced oracle is told in his voice."
+    }
+   ]
+  },
+  {
+   "when": "Late fourth century",
+   "headline": "Epiphanius, Jerome and Chrysostom on Antioch's bishops and martyrs",
+   "lines": [
+    {
+     "when": "the 370s",
+     "text": "Epiphanius writes that Paul was born at Samosata, a city of Mesopotamia on the Euphrates, and was set over the church of Antioch in the reigns of Aurelian and Probus.",
+     "reference": "Epiphanius, Panarion 65, cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 29133-29138",
+     "note": "Eusebius has Paul bishop from about 260 and removed under Aurelian.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "the 370s",
+     "text": "Epiphanius gives Arius's letter to Eusebius of Nicomedia in Latin, with the word fellow-Lucianist. He says Arius's supporters were led by Eusebius of Nicomedia, a man of great age, who had lived with Lucian at Nicomedia, and by Leontius, the eunuch of Antioch, not yet raised to the bishop's seat.",
+     "reference": "Epiphanius, Panarion 69, cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 45643-45645, 45817-45819"
+    },
+    {
+     "when": "392",
+     "text": "Jerome writes that Lucian, a man of great talent and a presbyter of the church at Antioch, was so diligent in the study of the Scriptures that certain copies of the Scriptures still bear his name. He says works of Lucian, On Faith and short letters to various people, are extant, that he was put to death at Nicomedia for his confession of Christ in the persecution of Maximinus, and that he was buried at Helenopolis in Bithynia.",
+     "reference": "Jerome, Lives of Illustrious Men 77, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40995-41001"
+    },
+    {
+     "when": "late fourth century",
+     "text": "John Chrysostom, preaching at Antioch, says Babylas presided over the church there, saved that sacred ship in storm and wave, showed a bold front to the emperor and gave his life for the sheep, and underwent that blessed slaughter.",
+     "reference": "Chrysostom, On Saint Babylas, cic/texts/npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml lines 10442-10446",
+     "note": "Chrysostom does not name the emperor. Eusebius says Babylas died in prison after his confession.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom, in his sermon against Julian and the Greeks, tells of an emperor who killed a boy and then burst into the church, where Babylas drove him out of the Lord's courts like a dog or a worthless slave. He says the emperor then had Babylas bound in iron and thrown into prison, and that the second killing was more wicked than the first.",
+     "reference": "Chrysostom, On Saint Babylas, against Julian and the Greeks, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 18963-18967, 19057-19059, 19087-19096",
+     "note": "Chrysostom preaches this more than a century after. He does not name the emperor, and Eusebius's tale of an emperor turned back from a church names neither bishop nor city.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom, preaching on Lucian's feast at Antioch, says the devil exposed this saint to hunger by having a table loaded with food offered to idols set before his eyes.",
+     "reference": "Chrysostom, Homily on the holy martyr Lucian, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 15339, 15379-15382",
+     "note": "Chrysostom's telling, in the Latin of Fronton du Duc; no earlier witness gives it. The Greek in the scan cannot be read."
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom says that to every question put to Lucian, what is your country, what is your trade, who were your parents, he answered only that he was a Christian. He says Lucian had been trained in outside learning, but knew that in such contests what is needed is not eloquence but faith.",
+     "reference": "Chrysostom, Homily on the holy martyr Lucian, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 15435-15445",
+     "note": "Chrysostom's telling, a lifetime after Lucian's death."
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom preaches on Pelagia, a martyr of Antioch, whom soldiers held shut in her house as in a prison. He says they went away having lost their prey, and that she escaped the trap and overcame soldiers, judges and rulers.",
+     "reference": "Chrysostom, On the holy martyr Pelagia of Antioch, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 23826, 24345-24351",
+     "note": "Chrysostom's telling and praise; he gives no year."
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom tells of a mother and her twin daughters, Bernice and Prosdoce, who lived away from home in a persecution. Soldiers came with the father, he says, to seize them. They came to a city he calls Hierapolis, and the river by the road ran unseen by the soldiers, who were eating their midday meal and getting drunk. Chrysostom says some hold that the women had the father's knowledge and help in deceiving the soldiers, and he believes it. The mother walked into the middle of the river with her twin daughters.",
+     "reference": "Chrysostom, On Bernice and Prosdoce, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 32027-32028, 32044-32047, 32069-32075, 32085-32089",
+     "note": "He does not say whether these are the women Eusebius describes. Eusebius has the mother and two daughters away from Antioch, summoned back, and drowning in a river by the road.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "late fourth century",
+     "text": "Chrysostom, in praise of a martyr named Romanus at Antioch, says that when the tongue was cut out the voice could not be taken with it: the tongue of flesh was cut off, but a tongue of God's grace flew to the mouth of blessed Romanus.",
+     "reference": "Chrysostom, In praise of the holy martyr Romanus, cic/texts/john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt lines 27288, 27890-27893",
+     "note": "The wonder is Chrysostom's. He does not say whether this is the deacon Romanus of whom Eusebius tells."
+    }
+   ]
+  },
+  {
+   "when": "Fifth century",
+   "headline": "Rufinus, Philostorgius, Socrates and Theodoret on Lucian, Serapion and Paul",
+   "lines": [
+    {
+     "when": "early fifth century",
+     "text": "Rufinus, in his Latin version of Eusebius, gives a speech Lucian is said to have made before the judge. In it Lucian says Christ laid down rules for life: to live sparingly, to rejoice in being poor, to practice gentleness, to work for peace, to hold to purity of heart and to keep patience. He also says that he too once went astray and thought the images men had made were gods.",
+     "reference": "Rufinus, Church History IX.6, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 17620-17625, 17635, 17643-17645",
+     "note": "Rufinus says only that he is said to have made the speech, and writes about ninety years after. Eusebius's Greek has no speech.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "fifth century",
+     "text": "Socrates names Serapion, who presided over the church at Antioch, with Irenaeus, Clement and Apollinaris of Hierapolis, among writers who assure us in their works that the generally received opinion was that Christ in his incarnation was endowed with a soul.",
+     "reference": "Socrates, Church History III.7, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 10525-10528",
+     "note": "Socrates uses Serapion's works; the lines of Serapion's he has in mind are not held."
+    },
+    {
+     "when": "fifth century",
+     "text": "Theodoret writes that Paul of Samosata was bishop of the Antiochenes while Zenobia held rule over the region, and that Paul fell into the heresy of Artemon, thinking by this to win her favor, since she thought as the Jews did.",
+     "reference": "Theodoret, Compendium of Heretical Fables II.8, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 31503-31508",
+     "note": "Theodoret writes some 180 years after. The motive is his, and neither the bishops' letter nor Eusebius names Zenobia."
+    },
+    {
+     "when": "fifth century",
+     "text": "Theodoret writes that Dionysius, bishop of Alexandria, a man famous for his learning, put off the journey because of the weakness of old age, but urged Paul by letter. He says that among those who gathered, the first were the great and famous Gregory.",
+     "reference": "Theodoret, Compendium of Heretical Fables II.8, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 31512-31522",
+     "note": "Eusebius and the bishops' letter agree that Dionysius wrote and did not come, and the bishops' letter says he wrote to the church at Antioch without addressing Paul."
+    },
+    {
+     "when": "fifth century",
+     "text": "Philostorgius, a writer of the party that claimed Lucian's pupils, known only through Photius's summary, writes that when the martyr Lucian was about to die, kept from the church and the altar and unable to move for chains and stripes, he lay on his back and offered the sacrifice on his own breast, and gave his companions the chance to share in it.",
+     "reference": "Philostorgius, Church History, as Photius sums it up, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 136",
+     "note": "The prison communion is Philostorgius's telling; no other source held gives it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "fifth century",
+     "text": "Philostorgius writes that Lucian's disciples included Eusebius of Nicomedia, Maris of Chalcedon, Theognis of Nicaea, Leontius, later bishop of Antioch, and Antonius of Tarsus, and that these yielded to the violence of tyrants so far as to sacrifice to the gods of the heathen, but afterward made amends, their master helping them to repent.",
+     "reference": "Philostorgius, Church History II.14, as Photius sums it up, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 138",
+     "note": "Philostorgius's account through Photius's epitome."
+    },
+    {
+     "when": "fifth century",
+     "text": "Philostorgius writes that Helen, the emperor's mother, built the city called Helenopolis, and that the body of the martyr Lucian was carried there by a dolphin after his death.",
+     "reference": "Philostorgius, Church History, as Photius sums it up, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 134",
+     "note": "The wonder stays in Philostorgius's voice. Jerome, too, has Lucian buried at Helenopolis."
+    },
+    {
+     "when": "fifth century",
+     "text": "Philostorgius writes that, with the exception of Secundus and Theonas and the disciples of the martyr Lucian, Leontius, Antonius and Eusebius of Nicomedia, the rest of the band of heretics adopted the opinion.",
+     "reference": "Philostorgius, Church History, as Photius sums it up, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 116",
+     "note": "Philostorgius's account through Photius's hostile epitome."
+    },
+    {
+     "when": "fifth century",
+     "text": "Philostorgius writes that Aetius went to Tarsus to see Antonius, who had been one of Lucian's disciples, and then returned to Antioch to become the pupil of Leontius, who was then a presbyter at Antioch and had been one of Lucian's pupils.",
+     "reference": "Philostorgius, Church History III.15, as Photius sums it up, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 178",
+     "note": "Philostorgius's account through Photius's epitome. He places it under Constantius, after 337."
+    }
+   ]
+  },
+  {
+   "when": "Sixth century and later",
+   "headline": "What Paul's opponents kept of the synod's record",
+   "lines": [
+    {
+     "when": "sixth century",
+     "text": "Petrus Diaconus introduces a fragment of the record by saying that Paul of Samosata was condemned by the council of Antioch, and that Malchion, a most learned presbyter of that church, had been chosen by all the bishops who gathered against Paul to take up the chief contest of the disputation.",
+     "reference": "Petrus Diaconus, in Bardy, cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt lines 16990-16995",
+     "note": "It agrees with Eusebius on Malchion's part."
+    },
+    {
+     "when": "sixth century",
+     "text": "Petrus Diaconus quotes Malchion, in Latin, speaking to Paul: And this assertion you also make, that the Wisdom dwelt in him, just as we also dwell in houses, the one in the other.",
+     "reference": "The Epistle of Malchion and its fragments, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17611-17612",
+     "note": "We hold it only as Petrus Diaconus gives it."
+    },
+    {
+     "when": "sixth century",
+     "text": "Leontius of Byzantium quotes, in Latin, a passage on how Christ's constitution differs from ours: that what in us is the interior man, is in him the Word.",
+     "reference": "The Epistle of Malchion and its fragments, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 17525-17527",
+     "note": "We hold it only as Leontius gives it. Where it stood in the synod's letter is not known."
+    },
+    {
+     "when": "sixth century",
+     "text": "Fragments his opponents kept have Paul say that the man is anointed and the Word is not, because the Word is from above and Jesus Christ, a man, is from here below.",
+     "reference": "Paul of Samosata, fragments, in Bardy, cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt lines 15921-15930",
+     "note": "Paul's words are kept only by writers who opposed him, and the order of the pieces is a later editor's.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "sixth century",
+     "text": "Justinian quotes the synod's record, to liken Paul to Nestorius, as having Paul say that the Word met the son of David, Jesus Christ, born of the Holy Spirit; that the Virgin bore this one by the Holy Spirit, while God begot the Word without the Virgin and without anyone but God; and so the Word came to have its own being.",
+     "reference": "Paul of Samosata, fragments, in Bardy, cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt lines 15769-15777",
+     "note": "Kept only by Justinian, a sixth-century opponent, in Greek, which the edition renders in French.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "sixth century",
+     "text": "Leontius of Byzantium gives, from the discussion with Malchion, Paul saying that the one who appeared was not the Wisdom, for Wisdom could not be found in a form or show itself to human sight, since it is greater than the things that are seen.",
+     "reference": "Paul of Samosata, fragments, in Bardy, cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt lines 16431-16437",
+     "note": "Kept only by Leontius, a sixth-century opponent.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown, later",
+     "text": "Theodore of Raithu sums up Paul's teaching in these terms: as the divine Word dwelt in each of the prophets, so it dwells in Jesus.",
+     "reference": "Paul of Samosata, fragments, in Bardy, cic/texts/paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt lines 16488-16491",
+     "note": "Theodore gives it as his own summary, not as a quotation.",
+     "confidence": "Contested"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "When the last synod met. Eusebius places it in the reign of Aurelian, who ruled from 270 to 275, and gives no year. Jerome has Malchion flourishing under Claudius and Aurelian, and Epiphanius makes Paul bishop only under Aurelian and Probus, where Eusebius has him bishop from about 260.",
+  "How many bishops. Eusebius says the final synod was made up of a great many bishops. Athanasius writes of the seventy who deposed Paul, and Hilary of eighty bishops. Both wrote in the fourth century.",
+  "Who wrote the letter. Eusebius says the bishops prepared it by common consent. Jerome says Malchion wrote it on behalf of the council, and only Jerome says so.",
+  "What Paul taught. No writing of Paul's own is held. A few of his words survive in quotations by sixth-century writers who opposed him, and the order of the pieces is a later editor's. The bishops wrote that he would not confess that the Son of God came down from heaven and that he said Jesus Christ is from below, and Eusebius says he held that Christ was by nature a common man. Both accounts come from his opponents.",
+  "The bishops' other charges. The letter says Paul grew rich on what he took from the brothers, wanted to be called ducenarius, an imperial official's title, rather than bishop, and kept women with him and with his clergy. It says too that those who sang to him told the people he had come down from heaven as an angel, and does not say they were the women of the Easter psalms. These charges come only from the bishops, and no answer of Paul's survives.",
+  "Why the emperor ruled as he did. Eusebius gives no reason and does not say who asked Aurelian to rule. He calls the ruling most equitable and says Paul left with extreme disgrace; those are his judgments. The English print has the emperor order the building given to those the bishops of Italy and Rome should judge it to belong to; Eusebius's Greek says to those to whom the bishops of Italy and Rome would write.",
+  "What the synod meant for Nicaea's word. About 359, bishops wary of the word said the synod against Paul had rejected it. Athanasius says he does not have their letter, and that the bishops who deposed Paul took the word in a bodily sense. Hilary reports the bishops' claim that the fathers rejected it because Paul used it to teach that God was single and undivided, and himself says eighty bishops once rejected it. They give different reasons. The extracts of the letter that Eusebius copies do not mention the word.",
+  "Lucian and Paul. Alexander of Alexandria wrote against Arius that Lucian, whom he calls Paul's successor, kept out of communion with the bishops for many years. That is his charge in a quarrel with Arius, and the English does not say whether successor means in office or in teaching. Eusebius, who tells of Lucian's death, calls him a presbyter of the church of Antioch and does not say he followed Paul.",
+  "Whether Lucian's pupils called themselves Lucianists. Arius calls Eusebius of Nicomedia his fellow-Lucianist in one letter, and Epiphanius gives the same word. Philostorgius, who wrote for the party that claimed Lucian's pupils, lists them. No source held says the pupils as a group took the name.",
+  "What Lucian said and did in prison. Rufinus gives a speech Lucian is said to have made before the judge, and Eusebius's Greek has none. Chrysostom's account of his answers and his hunger comes from a sermon at Antioch a lifetime later. Philostorgius's story that Lucian celebrated the eucharist on his own breast, and that a dolphin carried his body to Helenopolis, is his alone.",
+  "Who the Paulianists were. Nicaea's canon 19 speaks of Paulianists who wish to return to the Catholic Church and does not name Paul of Samosata.",
+  "Malchion's discussion and the letter's other parts. Eusebius says the record of Malchion's discussion with Paul was still extant in his day, and Jerome says the same. Fragments said to belong to the letter and to the discussion are kept by Leontius of Byzantium and Petrus Diaconus, who quote them in later writing; we hold them only as those writers give them.",
+  "How Babylas died. Eusebius says he died in prison after confessing his faith. Jerome once says he was imprisoned and once that he was put to death, and his Chronicle has him killed. Chrysostom, preaching at Antioch more than a century later, speaks of that blessed slaughter and tells of an emperor Babylas drove from the church, without naming him.",
+  "The mother and her daughters who drowned. Eusebius tells of a woman of Antioch and her two daughters who threw themselves into a river by the road. Chrysostom tells of a mother and her twin daughters, Bernice and Prosdoce, who walked into a river near a city he calls Hierapolis, and says some held that the father helped them. Neither writer says the two accounts are one event. Whether Chrysostom's Romanus is Eusebius's deacon Romanus is also not said.",
+  "Zenobia and Paul. Only later writers join Paul to Zenobia, who ruled the region. Athanasius calls her Paul's supporter, and Theodoret says Paul shaped his teaching to win her favor. Neither the bishops' letter nor Eusebius names her.",
+  "Which Clement carried Alexander's letter. Alexander says only Clement, the blessed presbyter. Jerome, much later, makes him Clement of Alexandria.",
+  "Edessa's account of Serapion. Edessa's later writings say its bishop Palut was ordained by Serapion of Antioch, and the same text makes Palut a disciple of Addai in the first century.",
+  "What Theodoret says of Dionysius. Theodoret says Dionysius of Alexandria put off the journey for his age and urged Paul by letter. Eusebius and the bishops' letter say he wrote to the church at Antioch without addressing Paul.",
+  "Whose words we hold. Almost all of Antioch's own words from these years are one letter against its own bishop, with a few lines of Serapion. Persecution and martyrs come only from outsiders and later writers, and so do those who gave way in 303.",
+  "Why the Didascalia is not used. It is a church manual, but where it was written is not known, so it cannot be told as Antioch's."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Brothers, we welcome Peter and the other apostles as we welcome Christ. But the writings falsely put out in their names we know enough to refuse. We know such writings were not handed down to us.",
+   "printed": "For we, brethren, receive both Peter and the other apostles as Christ; but we reject intelligently the writings falsely ascribed to them, knowing that such were not handed down to us.",
+   "work": "Serapion of Antioch, letter to the church at Rhossus, in Eusebius, Church History VI.12, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "33704-33707",
+   "secondReading": "same",
+   "original": "ἡμεῖς γάρ. ἀδελφοί. xai Πέτρον καὶ τοὺς ἄλλους ἀποστόλους »ἀποδεχόμεϑα ὡς Χριστόν, τὰ δὲ ὀνόματι αὐτῶν ψευδεπίγραφα ὡς ἔμπειροι παραιτούμεϑα, γινώσκοντες ὅτι τὰ τοιαῦτα οὐ παρελά- >Bousv.",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "2510-2513",
+   "uncertain": "The brief's wording is made from Schwartz's Greek, whose scan prints xai for καὶ and breaks the last word as παρελά- >Bousv, for παρελάβομεν. The Greek has ἔμπειροι, as men who know them, which the brief renders we know enough to refuse. McGiffert's English, which reads we reject intelligently, confirms the sense."
+  },
+  {
+   "modern": "He stopped the psalms to our Lord Jesus Christ, calling them too new, the work of newer men. On the great day of Easter, in the middle of the church, he had women sing psalms to himself.",
+   "printed": "stops the psalms to our Lord Jesus Christ, as being the modern productions of modern men, and trains women to sing psalms to himself in the midst of the church on the great day of the passover",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History VII.30, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42165-42168",
+   "secondReading": "same",
+   "original": "ψαλμοὺς δὲ 10 τοὺς uir εἰς τὸν κύριον ἡμῶν Ἰησοῦν Χριστὸν παύσας ὡς δὴ veo- τέρους καὶ νεωτέρων ἀνδρῶν συγγράμματα. εἰς ἑαυτὸν δὲ ἐν μέσῃ 77 ἐχχλησίᾳ τῇ μεγάλῃ τοῦ πάσχα ἡμέρᾳ ψαλμῳδεῖν γυναῖκας παρασχευάζων",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11896-11900",
+   "uncertain": "The brief's wording is made from Schwartz's Greek, which the scan prints with faults: uir for μὲν, veo- for νεω-, xai for καὶ, a stray 10 (the margin's line number) after δὲ, and 77 where τῇ stands before ἐκκλησίᾳ. The Greek has δὴ, so he said, where McGiffert has as being, and παρασκευάζων, he had them sing, where McGiffert has trains. McGiffert's English confirms the reading."
+  },
+  {
+   "modern": "adopted sisters",
+   "printed": "these adopted sisters",
+   "work": "The bishops' letter against Paul of Samosata, in the Epistle of Malchion, tr. S. D. F. Salmond (Ante-Nicene Fathers 6)",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+   "lines": "17418",
+   "secondReading": "checked at card",
+   "original": "συνεισάκτους",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11910",
+   "uncertain": "The Greek word is συνεισάκτους, women brought in to live in the house, which the people of Antioch used, as the letter says. Adopted sisters is Salmond's English for it; McGiffert's English of the letter leaves the Greek word in its Latin form, subintroductae."
+  },
+  {
+   "modern": "We know, dear friends, that the bishop and all the clergy must be a pattern of every good work for the people.",
+   "printed": "We know, beloved, that the bishop and all the clergy should be an example to the people of all good works.",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History VII.30, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42228-42230",
+   "secondReading": "same",
+   "original": "ἐπιστάμεθα δέ. ἀγαπητοί. ὅτι τὸν ἐπίσχοπον xci τὸ ἱερατεῖον ἅπαν παράδειγμα εἶναι δεῖ τῷ πλήϑει πάντων χαλῶν ἔργων",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11917-11919",
+   "uncertain": "The scan reads xci for καὶ and χαλῶν for καλῶν. McGiffert has should where the brief has must, for the Greek δεῖ, and of all good works where the brief has of every good work, for πάντων καλῶν ἔργων."
+  },
+  {
+   "modern": "from below",
+   "printed": "Jesus Christ is from below",
+   "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History VII.30, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "42177-42178",
+   "secondReading": "checked at card",
+   "original": "Ἰησοῦν Χριστὸν κάτωϑεν",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "11907"
+  },
+  {
+   "modern": "The Lord has made my chains light and easy in my time in prison, now that I have learned that, by God's care, Asclepiades has been entrusted with the office of bishop in your holy church at Antioch. He is the best fitted for it by the worth of his faith.",
+   "printed": "The Lord hath made my bonds during the time of my imprisonment light and easy, since I learned that, by the Divine Providence, Asclepiades, who in regard to the true faith is eminently qualified, has undertaken the bishopric of your holy church at Antioch.",
+   "work": "Alexander, letter to the church of Antioch, in Eusebius, Church History VI.11, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "33602-33606",
+   "secondReading": "same",
+   "original": "ἐλαφρὰ μοι καὶ κοῦφα τὰ x ς , , ^ x x - - ) »ὅεσμα ὁ χκύριος ἐποίησεν. κατὰ τὸν χαιρὸν τῆς εἱρχτῆς πυϑομένῳ - AE € - - > , x * , , ^ro aylac ὑμῶν τῶν Árrioyéov ἐχκλησίας κατὰ τὴν ϑείαν προνοιαν > ^ , ^ , 3 23.» Ἁ , d »Ασκληπιάδην τὸν ἐπιτηδειότατον xat ἀξίαν τὴν πίστιν τῆς ἐπιόχο- »πῆς ἐγχεχειρισμένον",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "2380-2391",
+   "uncertain": "The brief's wording is made from Schwartz's Greek, which the scan prints in a badly broken state: stray marks and letters between the lines, and ἐπιτηδειότατον xat ἀξίαν τὴν πίστιν for ἐπιτηδειότατον κατ᾽ ἀξίαν τὴν πίστιν. The Greek speaks of the worth of his faith and of being entrusted with the office of bishop. McGiffert has who in regard to the true faith is eminently qualified and has undertaken the bishopric, so the brief follows the Greek and not the English print."
+  },
+  {
+   "modern": "Lucian, a presbyter of the church at Antioch, was a man of the best kind in every way. He lived a disciplined life and was deeply trained in holy learning.",
+   "printed": "And Lucian, a presbyter of the parish at Antioch, and a most excellent man in every respect, temperate in life and famed for his learning in sacred things",
+   "work": "Eusebius, Church History IX.6, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "48000-48020",
+   "secondReading": "same",
+   "original": "“ουχιανός τε, ἀνὴρ τὰ πάντα ἄριστος βίῳ τε ἐγχρατεῖ καὶ τοῖς ἱεροῖς μαϑήμασιν συγχε- χροτημένος, τῆς κατὰ ᾿Αντιόχειαν παροικίας πρεσβύτερος",
+   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "originalLines": "17561-17563",
+   "uncertain": "The scan reads “ουχιανός for Λουκιανός and breaks συγχεχροτημένος across two lines. McGiffert's English has a translator's note between And Lucian and a presbyter; the printed wording here runs past it."
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Eusebius: Church History (Nicene and Post-Nicene Fathers, second series, vol. 1)",
+   "author": "Arthur Cushman McGiffert (tr.)",
+   "year": "1890",
+   "note": "The English of Eusebius's Church History and Martyrs of Palestine, with the translator's notes (the gloss on secretum and ducenarius, and Valesius on letters of communion)."
+  },
+  {
+   "title": "Eusebius Werke, zweiter Band: Die Kirchengeschichte",
+   "author": "Eduard Schwartz and Theodor Mommsen (eds.)",
+   "year": "1908",
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "Greek text of Eusebius's Church History, books 6 to 10, with Rufinus's Latin translation."
+  },
+  {
+   "title": "Fathers of the Third Century: Gregory Thaumaturgus, Dionysius the Great, Julius Africanus, Methodius, Arnobius (Ante-Nicene Fathers, vol. 6)",
+   "author": "S. D. F. Salmond (tr.), with Coxe's notes",
+   "year": "1886",
+   "note": "The English of the synod's letter and the fragments of Malchion's discussion."
+  },
+  {
+   "title": "Theodoret, Jerome, Gennadius and Rufinus: Historical Writings (Nicene and Post-Nicene Fathers, second series, vol. 3)",
+   "author": "Blomfield Jackson and Ernest Cushing Richardson (tr.)",
+   "year": "1892",
+   "note": "The English of Theodoret (Alexander's and Arius's letters) and of Jerome's Lives of Illustrious Men."
+  },
+  {
+   "title": "Athanasius: Select Works and Letters (Nicene and Post-Nicene Fathers, second series, vol. 4)",
+   "author": "John Henry Newman and Archibald Robertson (tr.)",
+   "year": "1892",
+   "note": "Athanasius, On the Councils and History of the Arians, in English."
+  },
+  {
+   "title": "Hilary of Poitiers, John of Damascus (Nicene and Post-Nicene Fathers, second series, vol. 9)",
+   "author": "E. W. Watson (tr.)",
+   "year": "1898",
+   "note": "Hilary, On the Councils, in English."
+  },
+  {
+   "title": "The Seven Ecumenical Councils of the Undivided Church (Nicene and Post-Nicene Fathers, second series, vol. 14)",
+   "author": "Henry R. Percival (ed.)",
+   "year": "1900",
+   "note": "An English translation of the canons of Nicaea, among them canon 19."
+  },
+  {
+   "title": "Socrates and Sozomenus: Ecclesiastical Histories (Nicene and Post-Nicene Fathers, second series, vol. 2)",
+   "author": "A. C. Zenos and Chester D. Hartranft (tr.)",
+   "year": "1890",
+   "note": "The English of Socrates on Serapion and Babylas's coffin, and of Sozomen on Babylas's tomb."
+  },
+  {
+   "title": "Paul de Samosate: étude historique",
+   "author": "Gustave Bardy",
+   "year": "1923",
+   "note": "The fragments of Paul of Samosata in Greek, with a French translation."
+  },
+  {
+   "title": "The Ecclesiastical History of Philostorgius",
+   "author": "Edward Walford (tr.)",
+   "year": "1855",
+   "note": "Photius's summary of Philostorgius's Church History, in English."
+  }
+ ],
+ "relationsSummary": "Later bishops pointed back to this church's quarrel in their own quarrel over the Son. Some said the bishops who put Paul out had turned down Nicaea's word for the Son, and Athanasius and Hilary answered them. Alexander of Alexandria, writing against Arius, said Arius's teaching rivaled Paul's, and that Lucian, a presbyter of Antioch, kept out of communion with the bishops for many years.",
+ "connections": [
+  {
+   "text": "Fabius of Antioch and Cornelius of Rome's letter to him on Novatian, the lapsed, and the synod called at Antioch over the Novatian schism.",
+   "entry": "novatianism"
+  },
+  {
+   "text": "Dionysius of Alexandria's letters to Fabius and to the church of Antioch, and his part in the call for help against Paul.",
+   "entry": "dionysius-of-alexandria"
+  },
+  {
+   "text": "Origen sent for by the emperor's mother at Antioch, and the famous heretic born at Antioch who was at Alexandria in Origen's youth.",
+   "entry": "origen"
+  },
+  {
+   "text": "Clement, the presbyter who carried Alexander's letter to Antioch, and whether he is Clement of Alexandria.",
+   "entry": "clement-of-alexandria"
+  },
+  {
+   "text": "Anatolius, called to Antioch to the synod on Paul and kept at Laodicea, and Eusebius of Laodicea, who came to Syria over Paul's case.",
+   "entry": "anatolius-of-alexandria-and-laodicea"
+  },
+  {
+   "text": "Edessa's line of bishops, which its later writings trace through Serapion of Antioch.",
+   "entry": "syriac-edessa-nisibis"
+  },
+  {
+   "text": "Arius's word fellow-Lucianist, and the charge in Alexander of Alexandria's letter that Lucian carried on Paul's line.",
+   "entry": "arius"
+  },
+  {
+   "text": "Dorotheus's service at the imperial dye-works at Tyre, and Eusebius's hearing him expound the Scriptures.",
+   "entry": "eusebius-of-caesarea"
+  },
+  {
+   "text": "Paul of Samosata's teaching in depth, and the later quarrel over the phrase of one being. Not yet on the tree."
+  },
+  {
+   "text": "Lucian of Antioch's own story: the speech given him, Chrysostom's sermon, the prison eucharist, his burial, his pupils and their lapse. Not yet on the tree."
+  },
+  {
+   "text": "Babylas of Antioch: the emperor turned from the church, and his coffin at Daphne. Not yet on the tree."
+  },
+  {
+   "text": "Malchion's disputation with Paul in full. Not yet on the tree."
+  }
+ ],
+ "entryFields": {
+  "teaser": "A council removed the bishop of Antioch for what he taught and how he lived, and could not make it stick until an emperor ordered the church building given to the side the bishops of Rome and Italy wrote to.",
+  "sourcing": "Almost all of Antioch's own words from these years are one letter, the synod's letter against Paul of Samosata, written in the name of bishops, presbyters and deacons of Antioch and its neighborhood. It survives in Eusebius's extracts and in sixth-century quotations. A few lines of Serapion and one letter to Antioch from Alexander, later bishop of Jerusalem, survive in Eusebius's quotations. Everything else about these hundred and twenty years reaches us through Eusebius of Caesarea, a churchman of a neighboring city, and through writers of later centuries: Jerome, Chrysostom, Athanasius, Hilary, Epiphanius, Philostorgius, Theodoret and others.",
+  "voices[2]": "Lucian of Antioch - presbyter of Antioch, brought to Nicomedia and put to death about 312; Jerome says copies of the Scriptures still bore his name, and Arius called Eusebius of Nicomedia his fellow-Lucianist",
+  "voices[3]": "Serapion - bishop of Antioch from about 190, who let the gospel read under Peter's name be read at Rhossus, then read it in copies from those who used it, and found much in it true to the Saviour's teaching and some things added",
+  "legacy, paragraph 3": "Alexander, bishop of Alexandria, wrote against Arius that Arius's teaching rivaled Paul's. He charged that Lucian, a presbyter of Antioch, had carried on Paul's teaching and kept out of communion with the bishops who judged Paul for many years. That line from Paul through Lucian to Arius is Alexander's charge in his quarrel with Arius.",
+  "people[0].year": 190,
+  "people[1].year": 270,
+  "documentedStories[0].title": "Lucian of Antioch, Put to Death at Nicomedia",
+  "documentedStories[0].when": "about 312",
+  "documentedStories[0].text, first sentences": "Lucian was a presbyter of Antioch, famed, Eusebius says, for his learning in sacred things. Jerome says that in his own day certain copies of the Scriptures still bore Lucian's name. Arius, writing to Eusebius of Nicomedia some years after Lucian's death, calls him my fellow-Lucianist, and Philostorgius, writing a century later, names Eusebius of Nicomedia, Maris, Theognis, Leontius and Antonius among Lucian's pupils.",
+  "documentedStories[0].text, Eusebius sentence": "Eusebius, writing within a few years, says Lucian was brought to Nicomedia, where the emperor was staying, gave a defense of his teaching before the ruler, and was committed to prison and put to death.",
+  "documentedStories[0].text, closing sentences": "The scholar is documented; the confessor is attested; the prisoner-priest is devotion. All three belong to how Antioch remembered him, and the awkward fact that the most notorious heresy of the next century traced itself to his pupils did not stop the church from keeping his feast.",
+  "documentedStories[0].caveat": "Eusebius of Caesarea is near-contemporary but brief; Chrysostom's account of his one answer is a sermon preached at Antioch a lifetime later; the Eucharist on the chest is told only by Philostorgius. The link between Lucian and Arius's circle rests on Arius's one word fellow-Lucianist and on Philostorgius, who wrote for the party that claimed Lucian's pupils. The link between Lucian and Paul is Alexander of Alexandria's charge."
+ }
+}
