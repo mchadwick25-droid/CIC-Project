@@ -20,3 +20,7 @@ Relayed from the Antioch coordinator, from the CFT parent coordinator: Mark's ch
 ## Note: the run takes `main` (M11–M14), after the recheck and before the outside review is pasted (2026-12-07)
 
 Relayed from the Antioch coordinator and checked on `main`'s Decision-Log (8305e295c): M11 locks the tradition engine (`Engine/Lock.md`); M12 moves every brief out of `Engine/work/`, so this folder moved from `Engine/work/edessa-flood-201/` to `Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/` (Antioch's closed folder moved unchanged to `Tradition-Briefs/antiochene-church-third-century/`); M13 and M14 add `Engine/kinds/story.md`, which the planner, author and source checker of a story read. Everything before this point (research to AI-skeptic) ran without `kinds/story.md`; it applies from the outside mend on. After the move, `check_record.py` and `check_brief.py` run clean on the new path, `check_lock.py` prints "122 locked files match Lock.md" and `replay.py` "2 standards replay exactly as locked". Lengths are provisional (Mark has ordered a study of length): every number is a guide, and nothing is cut to reach one.
+
+## Note: the outside review (2026-12-07)
+
+Mark pasted the outside review into the Antioch thread; the Antioch coordinator relayed it to this thread, and it is saved word for word as `Outside-Review.md`. It reached this thread through the Antioch thread, not from Mark here directly.
