@@ -1,0 +1,3 @@
+Part one, heard alone (written before part two).
+
+Retelling: A prophetic movement began in a Phrygian village with Montanus, who fell into a trance, and two women, Priscilla and Maximilla. They called it the new prophecy, the Paraclete speaking now. Followers fasted strictly, honored martyrs, and called Pepuza the Jerusalem to come. Believers across Asia judged the sayings false and put them out. Tertullian's circle took their side. Opponents charged them with taking money. The movement spread to Gaul, Rome, Constantinople. Emperors made laws against them, and in the end they died in burning churches. It gave me the whole picture, from start to end. Part one: whole.

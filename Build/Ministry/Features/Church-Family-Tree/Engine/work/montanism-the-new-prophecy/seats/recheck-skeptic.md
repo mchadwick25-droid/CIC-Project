@@ -1,0 +1,3 @@
+part_one_notes (written before part two)
+
+Retelling of part one: Montanus, a new convert at Ardabau, fell into a trance in Asia; two women, Priscilla and Maximilla, prophesied with him; followers called it the new prophecy, the Paraclete speaking. They fasted strictly, held up martyrs, called Pepuza Jerusalem. Asian believers judged it false and put them out; they called the judges slayers of the prophets. Spread to Carthage, Gaul, Rome. Emperors persecuted them, ending in burnings in their churches. Part one reaches from the start to the end of the movement: the whole picture, not an episode. It reads fairly like a run of reports, one per paragraph, and the middle is thin on people acting.
