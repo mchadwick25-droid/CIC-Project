@@ -7979,3 +7979,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** The coordinator's instructions named the live site texts. The records show that in trial step two Mark chose the engine's Polycarp and Montanism blind over the live briefs (Open-Gaps 517), and that the tells he heard on 2026-12-05 were in multi-part briefs, while the live texts are one part each. Branch `claude/lean-brief-alexandria` holds the engine's briefs of all three. The choices: A, close out the engine's briefs for all three; B, the live texts, as instructed; C, name each.
 
 **Ruling.** Mark: "A, use the engine briefs for all three". Each brief is brought into its `Engine/work/<slug>/` folder; the check of the live text made earlier today is kept in `live-text/`; today's research carries over.
+
+## 2026-12-07 — Polycarp, Montanism and Alexandria go on past their ceilings (Mark)
+
+**What came to Mark.** With the engine briefs brought in, each needs a new evidence record and full check, one mend, the recheck, the tells reading and the outside check: about 1.75 million tokens more each (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings; B, on, with two seats in place of six; C, stop each at its ceiling.
+
+**Ruling.** Mark: "A, go past the ceilings for all three".

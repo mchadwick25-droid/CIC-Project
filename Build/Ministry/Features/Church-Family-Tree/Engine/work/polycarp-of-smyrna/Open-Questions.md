@@ -11,3 +11,9 @@ Mark (2026-12-07): "can we instead bring up our other 4 or so that are very clos
 Open-Gaps 517 (2026-12-05): the engine built Polycarp and Montanism from scratch in trial step two, and Mark, hearing each blind against the live brief, chose the new one both times; neither has gone to the site. Decision-Log, "Brief engine change order: AI tells caught and blocked" (2026-12-05): Mark heard tells in "four finished briefs (the Scattered Households, Alexandrian Christianity, Montanism, Polycarp of Smyrna)", among them later-part openings, while the live texts are one part each. The coordinator's instructions name the live site text. The choices: A, close out the engine's trial briefs for Polycarp and Montanism, the Alexandrian tradition staying on the live text unless Mark says otherwise (recommended); B, the live texts, as instructed; C, Mark names the text for each.
 
 **Mark's answer (2026-12-07):** "A, use the engine briefs for all three". The engine's brief from branch `claude/lean-brief-alexandria` is brought in at this folder's top level and is the text closed out. The check of the live text, made before this ruling, is kept in `live-text/`. Today's `Research.md` and `Research-Check.md` carry over; the engine brief's own research and evidence record are kept in `engine-brief/` for reference.
+
+## 2. The ceiling, after the engine brief was brought in
+
+The research carries over; the check of the live text no longer applies. The new evidence record, full check, mend, recheck, tells reading and outside check need about 1.75 million tokens more for each brief (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings (recommended); B, on, with two seats in place of six; C, stop each at its ceiling.
+
+**Mark's answer (2026-12-07):** "A, go past the ceilings for all three".
