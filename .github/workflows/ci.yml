@@ -445,6 +445,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /tools/check_open_gaps_numbers.py
+            /Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
