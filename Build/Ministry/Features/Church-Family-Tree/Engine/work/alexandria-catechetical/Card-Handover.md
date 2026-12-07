@@ -31,8 +31,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Gregory taught by Origen at Caesarea; Firmilian | R58, R59, R60 | anatolian-church-third-century | yes |
 | Alexander of Jerusalem on his teachers Pantaenus and Clement | R78, R79 | palestinian-church-pre-constantinian | yes |
 | Metras and Quinta, the first martyrs of the mob before Decius's edict | R53 | dionysius-of-alexandria | yes |
-| Dionysius: his succession in the teaching, his reading of the heretics, his case against Nepos, the care of the sick | R28, R32, R56, R80 | dionysius-of-alexandria | yes |
-| Clement: the healing of the passions, milk and meat, women who philosophize, love shown by feeling, the closing hymn, the teachers he kept | R20, R86, R87, R89, R90, R91 | clement-of-alexandria | yes |
+| Dionysius: his succession in the teaching, his reading of the heretics, the care of the sick | R28, R56, R80 | dionysius-of-alexandria | yes |
+| Clement: the healing of the passions, milk and meat, love shown by feeling, the closing hymn, the teachers he kept | R20, R86, R87, R90, R91 | clement-of-alexandria | yes |
 | Pantaenus and his followers | R11, R45, R95 | clement-of-alexandria | yes |
 | Athanasius's use of Theognostus, Dionysius and Origen; Theognostus on the Son | R61, R93 | athanasius-of-alexandria | yes |
 | Didymus the Blind | R96, R97, R98, R99 | didymus-the-blind | yes |
@@ -74,7 +74,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 - Only Eusebius, writing a century later in Palestine, calls the teaching at Alexandria a school with a head. The teachers' own words name teachers, hearers and catechumens. How formal it was is debated.
 - Clement does not name the teacher he calls a Sicilian bee. Eusebius takes him to be Pantaenus.
-- Five accounts of why Origen left or was cast out: Eusebius gives the deed of his boyhood; Pamphilus, as Photius sums him up, an ordination without his bishop's leave (it is said); Epiphanius, incense offered unwillingly; the History of the Patriarchs, books of magic (R43, R110, R111, R112).
+- Four accounts of why Origen left or was cast out: Eusebius gives the deed of his boyhood; Pamphilus, as the ninth-century Photius sums up his defence of Origen, an ordination by Theoctistus, bishop of Caesarea (Photius prints Theotecnus), without his bishop's leave (it is said); Epiphanius, incense offered unwillingly; the History of the Patriarchs, books of magic (R43, R110, R111, R112).
 - Eusebius says Demetrius had nothing against Origen but a deed of his boyhood. The History of the Patriarchs, put together centuries later, says Demetrius cut him off for books of magic.
 - Porphyry says Origen was raised a Greek and went over to the Christians. Eusebius says Christian parents taught him.
 - Eusebius, who knew Pierius, calls him a presbyter and puts Achillas over the school. Photius, in the ninth century, says only that Pierius was reputed to preside.
@@ -86,9 +86,9 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
-| about 202, in the tenth year of Severus's reign | The tenth year of Severus | Counted from Widely Accepted dates | R2 |
-| about 231, in the tenth year of Alexander Severus | The tenth year of Alexander's reign | Counted from Widely Accepted dates | R26, R27 |
-| about 247, in the third year of the emperor Philip | The third year of Philip; Heraclas bishop sixteen years | Counted plainly from 244 | R29 |
+| about 202 | The tenth year of Severus | Counted from Widely Accepted dates | R2 |
+| about 231 | The tenth year of Alexander's reign | Counted from Widely Accepted dates | R26, R27 |
+| about 247 | The third year of Philip; Heraclas bishop sixteen years | Counted plainly from 244 | R29 |
 | about 257, under the emperors Valerian and Gallienus | "the divinely favored and august Valerian and Gallienus" | Worked out from Valerian's decrees | R114 |
 | 303 | The nineteenth year of Diocletian, in March | Widely Accepted | R116 |
 | about 306, at the fourth Easter of the Great Persecution | "the fourth passover of the persecution" | Worked out from 303 | R117, R116 |
