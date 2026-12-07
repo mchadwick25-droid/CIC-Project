@@ -8134,3 +8134,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **Ruling.** Mark: "B".
 
 **What changed.** `Brief-Kit/checks/blind-comparison.md` moved to `Archive/Church-Family-Tree-Brief-Kit-blind-comparison-2026-12-07/`. Its lines came out of `Brief-Kit/Kit.md` (the checks list, Part 3 step 6, the bar's list of checks, and the tier line), `Brief-Kit/kinds/river.md` (its steps), `Brief-Kit/roles/project-manager.md` (the watch and the drafts page) and `Stage-Two-Kit/Kit.md` (section 5). The grade stays as the one trend measure. The tier samples in `Brief-Kit/reference/` stay: a brief is still judged against the sample of its tier. Not changed: the unused `Brief-Engine/` (its side-by-side step goes with it when it is archived) and the audit trail.
+
+## 2026-12-07 — Card, card check and release for the five finished briefs, as one batch (Mark)
+
+**What came to Mark.** Relayed by the parent coordinator, then put to Mark in the close-out session: the card, card check and release (`Engine/steps/card.md`, `card-check.md`, `release.md`) for the five finished briefs as one batch — Syriac (Edessa and Nisibis), Scattered Households, Alexandria, Montanism and Polycarp — on a fresh branch from `main`, one pull request into `main` merged when CI is green, `live` untouched, stopping before any recording (a paid run). A change the checker did not word, or a content failure in a brief or card, stops that brief's release and goes to Mark.
+
+**Ruling.** Mark: "A" (to the parent coordinator), then, asked to confirm in the close-out session: "Yes". This is his word for releasing these five under `release.md` (proving).
