@@ -34,7 +34,7 @@ A timeline read aloud; a list of traditions; a textbook summary of the whole riv
 
 ## Steps
 
-Brief Kit Part 3 as for any story: slate, outline, outline check, writing, review 2, revision, final check, grade and blind comparison, Mark's page. The source sheet is built from the sources the river card used (the card is its map). The card steps (timeline and the rest) are already done for the river.
+Brief Kit Part 3 as for any story: slate, outline, outline check, writing, review 2, revision, final check, grade, Mark's page. The source sheet is built from the sources the river card used (the card is its map). The card steps (timeline and the rest) are already done for the river.
 
 ## References
 
