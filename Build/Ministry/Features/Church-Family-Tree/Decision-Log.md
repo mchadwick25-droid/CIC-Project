@@ -8417,3 +8417,22 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 
 **Not done.** No recording and no spend; no older recording is replaced. Which to replace is Mark's choice from the page. Open-Gaps 523 records what is left.
 
+
+## 2026-12-07 — New audio for the five released new-engine briefs (Mark)
+
+**Mark's words.** "i want everything we have done with the new engine and upgrades with new audio, nothing else". "i listened to the stories and they are fine, we don't need new tests, that just cost money". "this is not working going from thread to thread, you are the coordinator, just get it done".
+
+**The sample.** Mark's listening to the Priscillian and Council of Arles recordings (2026-12-07) is the approved sample. No new sample was made, and no setting was changed.
+
+**What was recorded.** Each run printed its settings before the first call, and they were checked against the two approved recordings.
+- Four traditions, in one run with Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, with a character cap of 45,000:
+  - Scattered Households, 5,186 credits;
+  - Alexandria, 5,104;
+  - Syriac, 5,092;
+  - Montanism, about 4,585.
+  - The run charged 19,967 credits in all.
+- Polycarp, with Alice (`Xb7hH8MSUJpSbSDYk0k2`), `eleven_multilingual_v2`, `mp3_44100_128`, the same settings plus `"speed":0.95`, with a character cap of 13,000: 4,106 credits.
+
+Every brief passed on its first attempt, and every minute passed the voice check. The words-match check passed on all 1,248 scripts before the run. Paragraph times were made for all five, and the tree pages were regenerated.
+
+**Not done.** Antioch and the Edessa flood record once their release is on main. Older recordings, and the nine older person profiles without new audio, are held: Mark said "hold on these".
