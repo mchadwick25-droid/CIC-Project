@@ -32,7 +32,8 @@
     "claims-engine": 113904,
     "source-engine": 224663,
     "recheck-engine": 153457,
-    "ai-skeptic": 83609
+    "ai-skeptic": 83609,
+    "research-fix": 102301
   },
   "reported": {
     "research": 247050,
@@ -58,6 +59,7 @@
     "claims-engine": 113904,
     "source-engine": 224663,
     "recheck-engine": 153457,
-    "ai-skeptic": 83609
+    "ai-skeptic": 83609,
+    "research-fix": 102301
   }
 }
