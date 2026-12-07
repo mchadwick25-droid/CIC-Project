@@ -8518,3 +8518,13 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **The check.** `engine/m2/tests/test_card_back_audio.py` no longer requires every card back to have a clip. It still requires that any clip a card has was made from that card's current summary, with the one shared voice and settings.
 
 **Going forward.** A mended card-back summary is released as text. A clip is recorded only when Mark asks for one.
+
+## 2026-12-07 — M19: the notes page lists only what a visitor can open (Mark)
+
+**What came to Mark.** Open-Gaps, "The first notes pages fail the live-site check" (2026-12-07), as a named change order to the locked `Engine/checks/build_notes.py`. The "Told elsewhere" column copied the handover's "Its one home" as written: of 105 rows across the five briefs, 33 named a live tree entry by its census id, 34 said "card", and 38 were notes to the builder ("waiting list (a story brief)", "Tertullian person brief", "Mark's ruling: fold into this tradition or leave on the card"). Options: (A) list only rows whose home is a live tree entry, by name, with a link, and leave the rest off; (B) list every row with plain labels, which needs a second change order to the handover template; (C) drop the section. Recommended: A.
+
+**Ruling.** Mark: "a". Ruling M19 in `Engine/Rulings.md`.
+
+**What changed.** `build_notes.py` looks up each home in `cic-website/data/world-census.json` and keeps a row only when every home it names is a live entry, printed by its name and linked to its tree page, under the column heading "Where it is told". If no row is left, the section is left off, as it now is for Montanism and Polycarp. The outside-review paste follows the same rule. The handover template's note says the same. The lock is written under M19 (`Rulings.md`, `checks/build_notes.py`, `checks/test_checks.py`, `templates/Card-Handover.md`), and `checks/replay.py` shows both standards replay exactly as locked.
+
+**The five handovers.** Mended for a visitor without changing a fact: the research row numbers in Alexandria's and Montanism's open questions, eight British spellings (Syriac, Scattered Households, Alexandria), and the Markdown asterisks Montanism's and Polycarp's pages showed as text. Three Montanism quote notes compared the wording with the engine's own drafts ("differ from Quotes offered", "R84's"). These now say only what a visitor needs: the Greek word behind "swoop over", and that the commas in the McGiffert quote are ours. The five notes pages pass `tools/check_live_commentary.py --enforce` and are released with the tree pages that link to them.

@@ -37,7 +37,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The grandsons of Jude, farmers who led churches | R177 | waiting list (the churches of Palestine) | waiting list |
 | Christ as God, in an old sermon | R102 | the teaching segment | yes |
 | The rest of Rome's letter: Corinth's good past, the quarrel's course, rich and poor, the closing prayer, and the three messengers who carried it | R3, R4, R5, R6, R11, R12, R14, R15, R16, R155, R156 | the card | yes |
-| The rest of the Teaching: the Two Ways, baptism, travellers and prophets, leaders, correction | R21, R22, R24, R25, R26, R29, R30, R31, R32, R34, R35, R157, R158 | the card | yes |
+| The rest of the Teaching: the Two Ways, baptism, travelers and prophets, leaders, correction | R21, R22, R24, R25, R26, R29, R30, R31, R32, R34, R35, R157, R158 | the card | yes |
 | Polycarp's counsel to Philippi and Valens's fall | R57, R59, R60, R63, R64 | the card | yes |
 | Justin on prayer, taxes and newborns | R89, R90 | the card | yes |
 | Rome's letter read at Corinth; Dionysius's letters, Athens, Pinytus; Hegesippus at Corinth | R17, R110, R112, R113, R175, R176 | the card | yes |

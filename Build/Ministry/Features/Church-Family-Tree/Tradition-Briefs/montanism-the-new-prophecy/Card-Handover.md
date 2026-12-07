@@ -6,14 +6,14 @@ Four sections are printed on the visitor's notes page exactly as written: Told e
 
 ## Sent to the card by the plan
 
-- **The beginning.** The sources give no year for Gratus' proconsulship (R2). Epiphanius puts the start about 156 (R82), Jerome's *Chronicle* about 171 (R106). Apollonius wrote in "the fortieth year" (R27). The elder names Zoticus of Otrous among the presbyters at Ancyra (R9, R25).
+- **The beginning.** The sources give no year for Gratus' proconsulship (R2). Epiphanius puts the start about 156 (R82), Jerome's Chronicle about 171 (R106). Apollonius wrote in "the fortieth year" (R27). The elder names Zoticus of Otrous among the presbyters at Ancyra (R9, R25).
 - **People and charges from the first generations.** Theodotus, their "first steward" (R16). Themiso's release from prison and his general letter (R30). Alexander and the charge of robbery (R31). Apollonius' questions on dyed hair and dice (R141). The report that Montanus and Maximilla hanged themselves, with its teller's own doubt (R15). The elder's judgment that Maximilla's predictions of war failed (R20), and that the faithful of Asia judged the sayings profane (R12, R10).
 - **Opponents' charges and rumors.** The child-blood story, with Jerome's refusal to credit it and Augustine's and Epiphanius' "they say" (R97, R100, R151, R154). Cyril's charge that Montanus called himself the Holy Spirit, and Hilary's and Gregory's labels (R157, R166, R167). Jerome on Prisca and Maximilla as rich, high-born ladies, and his curse on Montanus (R146, R147).
 - **Their books and sayings.** Their books, which Hippolytus calls countless (R92), and Didymus on books under the prophetesses' names (R130). The books of Miltiades and Rhodo against them (R144), and Jerome's report of Tertullian's seven books (R103, R143). Montanus' oracle that the righteous will shine a hundred times brighter than the sun (R149).
 - **Tertullian's own side.** The veil and the angel (R49, R50), the rule of faith (R47), the city seen in the sky (R71), the Paraclete's repeated admonitions (R69), Perpetua's vision (R68), the Three under the Paraclete (R140), the root and the tree (R76), the Paraclete opening the Scriptures (R139). Monogamy argued at length (R54, R55, R57, R59, R73) and counsel to a widower (R51). Fasting to be ready for prison, Pristinus drugged with wine, bishops' fast orders and the councils of Greece, the two dry weeks (R134, R135, R136, R137, R138). The Church of the Spirit that forgives (R63) and the question of flight (R64).
 - **Names and customs.** The Tascodrugites and the finger on the nose (R150). Pepuza as Jerusalem in Filastrius (R126). Village bishops and a bishop even in a village (R109), and Phrygia spared under Constantine (R107).
-- **Baptism.** Firmilian, Basil and Athanasius on baptism and "first revealed to us" (R94, R98, R127, R164). The Muratorian fragment and *Against All Heresies* (R95, R96). Hippolytus' fuller account (R93).
-- **Later witnesses.** The Tertullianists at Carthage until Augustine's day (R111). Jerome's motive for Tertullian's turn (R101). Sozomen and Socrates on the name joined to Sabellius (R163, R165). Isidore copying Augustine (R168). The governor's claim in the *Acts of Achatius* (R118).
+- **Baptism.** Firmilian, Basil and Athanasius on baptism and "first revealed to us" (R94, R98, R127, R164). The Muratorian fragment and Against All Heresies (R95, R96). Hippolytus' fuller account (R93).
+- **Later witnesses.** The Tertullianists at Carthage until Augustine's day (R111). Jerome's motive for Tertullian's turn (R101). Sozomen and Socrates on the name joined to Sabellius (R163, R165). Isidore copying Augustine (R168). The governor's claim in the Acts of Achatius (R118).
 
 ## Told elsewhere
 
@@ -92,11 +92,11 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - **Who saw Christ at Pepuza.** Epiphanius cannot say whether it was Quintilla or Priscilla, and Augustine names both.
 - **Women bishops.** The brief keeps them to the Quintillian branch of about 375, as Epiphanius and Augustine do.
 - **The seat of their leaders.** That Pepuza became their center is Jerome's and Michael's report of later days; the first witnesses give only the name Jerusalem.
-- **The end Maximilla foretold.** She said no prophet would follow her, only the end. Epiphanius, about 375, notes that it had not come (R78, R79).
+- **The end Maximilla foretold.** She said no prophet would follow her, only the end. Epiphanius, about 375, notes that it had not come.
 - **Hippolytus on their faith.** He says they confessed God the Father as the church did; Epiphanius says they thought as the church did of Father, Son and Spirit; Jerome calls those of his day Sabellian. The brief tells Hippolytus's words and his exception.
 - **Firmilian.** He writes in the middle of the third century from Cappadocia, of those who claim the new prophecies; the councils that had converts baptized again are later.
 - **Justinian and the burning.** Procopius hated Justinian and charges him with wanting money. Michael's chronicle is six centuries later, and the killing of Christians in his account is his alone. Theophanes, the last report, is later still.
-- **Augustine's report.** *Against Faustus* XXXII.17 gives no place or time for the Cataphrygians. Hippo, early in the 400s, is where and when Augustine wrote.
+- **Augustine's report.** Against Faustus XXXII.17 gives no place or time for the Cataphrygians. Hippo, early in the 400s, is where and when Augustine wrote.
 - **The seat of their leaders and their Easter.** The patriarchs at Pepuza are Jerome's report of his own day, the bishop there Michael's of Justinian's, and Easter by the sun Sozomen's of the fifth century. None is told of the first followers.
 - **Their faith in God, in Hippolytus.** He grants that they confessed God the Father as the church does, and adds that some of them made the Father the Son.
 - **The leaders' rule against flight.** Tertullian gives it as his own conclusion, and the brief tells it as his.
@@ -105,7 +105,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
-| "in the second century" | "the nineteenth year of Antoninus Pius" (Epiphanius); the eleventh year of Marcus Aurelius (Jerome's *Chronicle*) | Rough: the two reckonings differ, about 156 and about 171, and the elder gives no year. | R82, R106 |
+| "in the second century" | "the nineteenth year of Antoninus Pius" (Epiphanius); the eleventh year of Marcus Aurelius (Jerome's Chronicle) | Rough: the two reckonings differ, about 156 and about 171, and the elder gives no year. | R82, R106 |
 | "when Gratus governed the province of Asia" | "when Gratus was proconsul of Asia" | The elder gives a proconsul and no year. | R2 |
 | "a generation or more later", "under the emperor Severus" and "In Tertullian's day" | "the fifteenth of the Emperor Severus" | Jerome puts Tertullian "in the reign of the emperor Severus and Antoninus Caracalla"; Against Marcion, Book I, is worked out from Severus's fifteenth year, reign from 193: about 207. | R72, R102 |
 | "about 375", "some two hundred years after Montanus began" | "the twelfth year of Valentinian and Valens and the eighth of Gratian" | Worked out from their reign, which began in 364. Counted from the two starting years above, it is about 200 to 220 years. | R79, R82, R106 |
