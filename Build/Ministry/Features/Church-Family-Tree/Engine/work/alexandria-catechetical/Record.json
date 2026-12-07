@@ -22,7 +22,11 @@
     "claims-check": 100927,
     "source-check": 179942,
     "author-engine": 254807,
-    "research-engine": 225018
+    "research-engine": 225018,
+    "eseat-teacher": 83787,
+    "eseat-scholar": 84448,
+    "eseat-pastor": 84650,
+    "eseat-reassessing": 84107
   },
   "reported": {
     "research": 247050,
@@ -38,6 +42,10 @@
     "claims-check": 100927,
     "source-check": 179942,
     "author-engine": 254807,
-    "research-engine": 225018
+    "research-engine": 225018,
+    "eseat-teacher": 83787,
+    "eseat-scholar": 84448,
+    "eseat-pastor": 84650,
+    "eseat-reassessing": 84107
   }
 }
