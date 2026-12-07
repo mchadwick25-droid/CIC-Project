@@ -14,6 +14,7 @@ A sentence that no row of today's `Research.md` holds has "none" in Rows, and th
 | 1 | 1 | 2 | There, when Gratus governed the province | R2 | R2: npnf201 29591-29629 | Ardabau, when Gratus was proconsul of Asia (no year given) | No: the same opponent, named in the sentence before. |
 | 1 | 1 | 3 | Some told him to be silent. | R3 | R3: npnf201 29673-29677 | Ardabau, the first years | No. |
 | 1 | 1 | 4 | Others, who thought they themselves had | R4 | R4: npnf201 29678-29686 | Ardabau, the first years | No. R4: those "imagining themselves possessed of the Holy Spirit and of a prophetic gift" challenged the spirit in him (the lines 29678-29686 read "they challenged the mad and insidious and seducing spirit"). |
+| 1 | 1 | 5 | He could no longer be held back. | R4 | R4: npnf201 29678-29686 | Ardabau, the first years | No. |
 | 1 | 2 | 1 | Two women, Priscilla and Maximilla, prophesied | R5, R7 | R5: npnf201 29692-29709; R7: npnf201 29266-29269 | Phrygia and Asia, the first years | No. |
 | 1 | 2 | 2 | Their followers called it the new | R33, R58, R62, R131, R145 | R33: npnf201 30557-30562; R58: anf04 6852-6855; R62: csel20 15211-15214; R131: anf02 39163-39168; R145: npnf206 8284-8286 | Antioch, late second century; Carthage, under Severus; Alexandria; Rome in Jerome's day | No: "new prophecy" is their own name for it, kept by Tertullian and by Clement, an outside witness. |
 | 1 | 2 | 3 | The movement arose in the second | R82, R106 | R82: Epiphanius 17017-17019; R106: Fotheringham 43046-43057 | Phrygia; about 156 (Epiphanius) or about 171 (Jerome's Chronicle) | No: only "the second century" is told, as the Dates table allows. |
@@ -51,7 +52,7 @@ A sentence that no row of today's `Research.md` holds has "none" in Rows, and th
 | 2 | 3 | 2 | Opponents kept about a dozen such | R18, R78, R84, R85, R86, R87, R88, R89, R149, R128 (and Research.md, Their own weight, the lopsided note) | R18: npnf201 29830-29851; R78: Epiphanius 17218-17219; R84: Epiphanius 17401-17402, 17452; R85: Epiphanius 18089-18091; R86: Epiphanius 18239-18240; R87: Epiphanius 18259-18260; R88: Epiphanius 18386-18389; R89: Epiphanius 18755-18764; R149: Epiphanius 18014-18020, 18059; R128: Mingarelli 71058-71062 | Phrygia; sayings kept by opponents | No: it tells the form of the sayings. "About a dozen" is a count over these rows, ten or so; no row states the number. |
 | 2 | 4 | 1 | Those opponents took them to mean | R83, R128, R157 | R83: Epiphanius 17024-17025, 17082-17085; R128: Mingarelli 71058-71062; R157: npnf207 17992-17996 | Cyprus, about 375; Alexandria, fourth century; Jerusalem, mid fourth century | Yes: "those opponents"; they differ from Tertullian in the next sentence. |
 | 2 | 4 | 2 | At Carthage, Tertullian held that the | R48, R62, R77 | R48: anf04 2714-2741; R62: csel20 15211-15214; R77: anf03 47250-47255 | Carthage, under Severus | Yes: Tertullian named; his own view of the prophets, not a reading of these sayings. |
-| 2 | 4 | 3 | The prophets spoke in ecstasy, a | R2, R23 | R2: npnf201 29591-29629; R23: npnf201 30064-30071 | Ardabau; Asia Minor | Yes: "an opponent, the Christian Alcibiades", whom the elder names as "the brother Alcibiades" (R23), kept apart from the other two men of that name. |
+| 2 | 4 | 3 | The prophets spoke in ecstasy, a | R2, R23 | R2: npnf201 29591-29629; R23: npnf201 30064-30071 | Ardabau; Asia Minor | Yes: "an opponent named Alcibiades", whom the elder names as "the brother Alcibiades" (R23), kept apart from the other two men of that name. |
 | 2 | 4 | 4 | Tertullian answered that a trance belongs | R67, R70 | R67: anf03 16060-16061; R70: anf03 32338-32351 | Carthage, under Severus | Yes: Tertullian's answer, the other side. |
 | 2 | 5 | 1 | Maximilla said: "I am driven away | R18 | R18: npnf201 29830-29851 | Phrygia, in Maximilla's life | No: the sentence no longer says when she spoke. |
 | 2 | 5 | 2 | I am not a wolf. | R18 | R18: npnf201 29830-29851 | Phrygia, in Maximilla's life | No. |
@@ -181,3 +182,10 @@ Each point of the review, and each finding the recheck left open.
 
 | Point, with the bar number it breaks, or "no bar" | Changed or disputed | Before | After, or why it is not a finding | Rows |
 |---|---|---|---|---|
+
+## Mark's choice at the outside check
+
+| Part | Paragraph | Before | After | Mark's choice |
+|---|---|---|---|---|
+| 1 | 1 | Others, who thought they themselves had the Holy Spirit and a gift of prophecy, challenged the spirit in him, and he could no longer be held back. | Others, who thought they themselves had the Holy Spirit and a gift of prophecy, called forth the spirit in him and were taken in by it. He could no longer be held back. | "montanism - follow both recommendations" (2026-12-07) |
+| 2 | 4 | The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent, the Christian Alcibiades, held that a true prophet never does. | The prophets spoke in ecstasy, a trance that carries a person out of his senses, and an opponent named Alcibiades held that a true prophet never does. | "montanism - follow both recommendations" (2026-12-07) |

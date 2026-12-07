@@ -22,7 +22,8 @@
     "recheck-reassessing": 85022,
     "recheck-engine": 183256,
     "ai-skeptic": 82986,
-    "outside-check": 153452
+    "outside-check": 153452,
+    "haiku-apply": 94005
   },
   "reported": {
     "research": 359480,
@@ -43,6 +44,7 @@
     "recheck-reassessing": 85022,
     "recheck-engine": 183256,
     "ai-skeptic": 82986,
-    "outside-check": 153452
+    "outside-check": 153452,
+    "haiku-apply": 94005
   }
 }
