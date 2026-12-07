@@ -562,6 +562,38 @@ jobs:
       - run: python Build/Ministry/Features/Church-Family-Tree/Engine/checks/check_rulings.py
       - run: python tools/check_standard_lock.py --base "origin/${{ github.base_ref }}"
 
+  # The tradition engine is locked (Engine/Lock.md, Mark 2026-12-07). Every
+  # locked page and script must match its fingerprint, a changed one must name
+  # a ruling new in Rulings.md, and the scripts must judge the two standard
+  # briefs exactly as when locked. Only the Library files those briefs cite are
+  # fetched (Engine/checks/replay/sources.txt).
+  engine-lock:
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.standard == 'true'
+    name: Tradition engine lock (Lock.md and the replay)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
+          sparse-checkout-cone-mode: false
+      - run: git sparse-checkout add $(sed 's|^|/|' Build/Ministry/Features/Church-Family-Tree/Engine/checks/replay/sources.txt)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/check_lock.py --base "origin/${{ github.base_ref }}"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/replay.py
+
   profile-readability:
     name: Profile readability (briefs this PR edits)
     if: github.event_name == 'pull_request'

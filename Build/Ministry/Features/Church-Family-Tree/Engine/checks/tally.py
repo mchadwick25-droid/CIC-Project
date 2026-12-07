@@ -7,10 +7,10 @@
     python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
-    python checks/tally.py --lessons <work folder>
-    python checks/tally.py --waiting <work folder>
+    python checks/tally.py --lessons <the Church Family Tree folder>
+    python checks/tally.py --waiting <the Church Family Tree folder>
 
-`plan` records a plan test and prints PASS, PLAN or MARK. `brief` records the one
+`plan` records a plan test and prints PASS or PLAN; at its last test, PASS with notes. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
 of the mend and prints PASS, OPEN or MARK. `outside` records the outside review and the
 check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
@@ -44,6 +44,7 @@ CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
 TELLING = 110
+STORY_TELLING = 145
 PLAN_WORDS = 1200
 OUTCOMES = ("released", "exception", "pulled-back")
 HEADER_LINE = re.compile(r"^(\w+):\s*(.*)$")
@@ -198,18 +199,19 @@ def words_in(text: str) -> int:
 
 
 def telling_faults(folder: Path) -> list[str]:
-    """A part told past TELLING words will not fit its 525; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
+    """A part told past TELLING words (a story, STORY_TELLING) will not fit its length; a plan past PLAN_WORDS retells its rows (steps/plan.md)."""
     path = folder / "Short-Telling.txt"
     if not path.exists():
         raise SystemExit("Short-Telling.txt is not written: run steps/plan.md")
     parts = [p for p in re.split(r"(?m)^Part \d+\b.*$", path.read_text(encoding="utf-8")) if p.strip()]
     counts = [words_in(part) for part in parts]
+    top = STORY_TELLING if read_record(folder).get("kind") == "story" else TELLING
     plan = words_in((folder / "Plan.md").read_text(encoding="utf-8")) if (folder / "Plan.md").exists() else 0
     long_plan = [f"Plan.md has {plan} words ({PLAN_WORDS} at most): it retells its rows (steps/plan.md)"] if plan > PLAN_WORDS else []
     return long_plan + [
-        f"part {n} of the short telling has {words} words ({TELLING} at most): the part will not fit (Length.md)"
+        f"part {n} of the short telling has {words} words ({top} at most): the part will not fit (Length.md)"
         for n, words in enumerate(counts, 1)
-        if words > TELLING
+        if words > top
     ]
 
 
@@ -280,7 +282,8 @@ def round_of(folder: Path, stage: str) -> int:
         return 1
     word, lines = judge(folder, stage)
     if word == "PLAN" and done + 1 >= limit:
-        word = "MARK"
+        word = "PASS"
+        lines = [f"note: {line}" for line in lines] + ["the author writes from this plan, with these lines as notes, and the full check tests the brief (steps/plan.md)"]
     record["rounds"].append({"stage": stage, "result": word})
     if stage != "plan":
         record["parts"] = len(check_brief.parts_of(folder)[1])
@@ -329,7 +332,7 @@ def judged(root: Path) -> int:
 def lessons(work: Path) -> int:
     """Print each bar line cited in more than one brief under `work`, as a table for Mark to rule on."""
     cited: dict[int, set[str]] = {}
-    for folder in sorted(p for p in work.iterdir() if (p / "Record.json").exists()):
+    for folder in check_brief.briefs_under(work, "Record.json"):
         found: set[int] = set()
         for name in (*SOURCE_REPORTS, "Recheck.md", "Outside-Check.md"):
             if (folder / name).exists():
@@ -348,7 +351,7 @@ def lessons(work: Path) -> int:
 def waiting(work: Path) -> int:
     """Print the waiting list from each handover's Told elsewhere rows whose home does not exist (Length.md)."""
     homes: dict[str, dict[str, list[str]]] = {}
-    for folder in sorted(p for p in work.iterdir() if (p / "Card-Handover.md").exists()):
+    for folder in check_brief.briefs_under(work, "Card-Handover.md"):
         told = check_record.table_after((folder / "Card-Handover.md").read_text(encoding="utf-8"), "Told elsewhere")[1:]
         research = folder / "Research.md"
         held = check_record.table_after(research.read_text(encoding="utf-8"), "Rows")[1:] if research.exists() else []
