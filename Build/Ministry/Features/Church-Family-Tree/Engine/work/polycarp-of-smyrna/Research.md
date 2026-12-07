@@ -225,12 +225,12 @@ Each sentence of the live text, quoted, with the rows that hold it.
 
 | Live sentence | Rows | Note |
 |---|---|---|
-| “For eighty-six years I have served him, and he has done me no wrong. How can I blaspheme my King, who saved me?” | R1 | Rendered from the Greek (Quotes offered 1) |
+| “For eighty-six years I have served him, and he has done me no wrong. How can I blaspheme my King, who saved me?” | R1, R97 | Rendered from the Greek (Quotes offered 1); the old Latin version reads the 86 years as his age (R97), so the live text keeps to his words and gives no age |
 | “Polycarp, an old man, gave that answer in a stadium in Smyrna, in the second century.” | R1, R2, R3, R77, R80 | The century holds under every reckoning; no year |
 | “The Roman governor had offered to free him if he would curse Christ.” | R1 | "Roman governor" for the proconsul (Words to explain) |
-| “Smyrna was a city in the Roman province of Asia, and he was the bishop of its church.” | R4, R5, R6, R7 | The old sources say "Asia" and name a proconsul; "Roman province" is the plain word for that |
+| “Smyrna was a city in the Roman province of Asia, and he was the bishop of its church.” | R4, R5, R6, R7, R118 | The old sources say "Asia" and name a proconsul; "Roman province" is the plain word for that |
 | “Irenaeus, who heard him as a boy, wrote that Polycarp had known people who had seen Jesus.” | R7, R8 | — |
-| “Earlier, Polycarp had visited Rome, where Anicetus was bishop.” | R13, R17, R18 | "Earlier" than his death: Irenaeus has him alive in Rome; no year |
+| “Earlier, Polycarp had visited Rome, where Anicetus was bishop.” | R13, R17, R18, R121 | "Earlier" than his death: Irenaeus has him alive in Rome; no year |
 | “The two could not agree about keeping Easter.” | R14, R15, R17 | Irenaeus says "the observance"; Eusebius says "the day of the paschal feast" |
 | “Polycarp kept it as he had with John and the other apostles he had known.” | R14 | Irenaeus says "John the disciple of our Lord" (Do not say) |
 | “Anicetus said he must follow the customs of the elders before him.” | R15 | — |
@@ -264,8 +264,8 @@ Each of their own sources, whole (`Focus.md`, Their own weight).
 
 | Source id | What it is chiefly about, in a line | Its parts, with lines: what each is about, and its rows, or why it does not bear on the subject | Core rows: those that carry what it is chiefly about |
 |---|---|---|---|
-| S1 | A bishop's answer to a church that asked him to write about right living: hold to Christ, keep from greed, care for the weak, shun false teaching, endure | Opening, 3232-3235: from Polycarp and the elders (R25). Ch. 1, 3241-3258: praise for their care of the prisoners and their old faith (no row; greeting). Ch. 2, 3266-3296: faith in the risen Christ; no evil for evil (R27). Ch. 3, 3305-3326: he writes because asked; Paul's wisdom (R26). Ch. 4, 3334-3352: love of money; wives, children, widows (R28, R29). Ch. 5, 3361-3394: deacons, young men, virgins (R30). Ch. 6, 3403-3424: elders care for the sick, widows, orphans, poor; forgive (R31, R32). Ch. 7, 3433-3454: against those who deny Christ came in the flesh; back to the word handed down (R33, R34). Ch. 8, 3463-3476: hope and Christ's patience (R35). Ch. 9, 3484-3494: patience seen in Ignatius and others (R36). Ch. 10, 3506-3522: do good now; alms (R37). Ch. 11, 3531-3563: Valens and his wife, call them back (R38, R39). Ch. 12, 3573-3599: pray for rulers and persecutors (R40). Ch. 13, 3608-3630: Ignatius's letters sent on (R41). Ch. 14, 3638-3646: Crescens and his sister (no row; commendation) | R27, R28, R31, R33, R34, R35, R38 |
-| S2 | How their bishop died as a witness true to the Gospel, so that others might learn and follow | Opening and ch. 1-4, 3749-3850: the persecution, the martyrs, Germanicus, Quintus (R46-R50). Ch. 5-8, 3859-3963: his withdrawal, prayer, betrayal, arrest (R51-R58). Ch. 9-12, 3972-4068: the trial (R1, R2, R5, R59-R63). Ch. 13-16, 4079-4170: the pyre, his prayer, the fire, the dagger (R64-R69). Ch. 17-18, 4179-4229: the body, the bones, the yearly day (R70-R72). Ch. 19-22, 4238-4332: praise, sending, date, copyists (R73-R76) | R1, R47, R50, R55, R56, R62, R66, R72, R73 |
+| S1 | A bishop's answer to a church that asked him to write about right living: hold to Christ, keep from greed, care for the weak, shun false teaching, endure | Opening, 3232-3235: from Polycarp and the elders (R25). Ch. 1, 3241-3258: praise for their care of the prisoners in chains; saved by grace, not works (R132, R133). Ch. 2, 3266-3296: faith in the risen Christ, who comes as judge and will raise us; no evil for evil (R134, R27). Ch. 3, 3305-3326: he writes because asked; Paul's wisdom (R26). Ch. 4, 3334-3352: love of money; wives, children, widows (R28, R29). Ch. 5, 3361-3394: deacons, young men, virgins (R30). Ch. 6, 3403-3424: elders care for the sick, widows, orphans, poor; forgive (R31, R32). Ch. 7, 3433-3454: against those who deny Christ came in the flesh; back to the word handed down (R33, R34). Ch. 8, 3463-3476: hope and Christ's patience (R35). Ch. 9, 3484-3494: patience seen in Ignatius and others (R36). Ch. 10, 3506-3522: firm in faith, despising no one; do good now; alms; teach self-control (R135, R37). Ch. 11, 3531-3563: Valens and his wife, call them back (R38, R39). Ch. 12, 3573-3599: be angry and do not sin; may God build you up; pray for rulers and persecutors (R136, R40). Ch. 13, 3608-3630: Ignatius's letters sent on (R41). Ch. 14, 3638-3646: Crescens, who carries the letter, and his sister (R137) | R27, R28, R31, R33, R34, R35, R38, R133, R134 |
+| S2 | How their bishop died as a witness true to the Gospel, so that others might learn and follow | Opening and ch. 1-4, 3749-3850: the persecution, the martyrs, Germanicus, Quintus (R46-R50). Ch. 5-8, 3859-3963: his withdrawal, prayer, betrayal, Herod the police chief and his father Nicetes, arrest (R51-R58, R138). Ch. 9-12, 3972-4068: the trial and the herald's cry (R1, R2, R5, R59-R63, R139). Ch. 13-16, 4079-4170: the pyre, his whole prayer, the fire, the dagger (R64-R69, R140, R141). Ch. 17-18, 4179-4229: the body refused, Nicetes brother of Alce, the bones, the yearly day (R70-R72, R142). Ch. 19-22, 4238-4332: praise, his victory over the governor, sending, date, copyists (R73-R76, R143) | R1, R47, R50, R55, R56, R62, R66, R72, R73, R143 |
 
 ## Their own weight
 
@@ -273,30 +273,35 @@ Rows from S1 (his own letter) and, set apart, S2 (his own church's account). "Ot
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
-| Right living (greed, forgiveness, no revenge) | S1: R26, R27, R28, R32 (4) | — |
-| Church life and order (wives, widows, deacons, elders, Valens) | S1: R29, R30, R38 (3) | — |
-| Care for the poor and weak | S1: R31, R37 (2) | — |
-| Faith in Christ; endurance | S1: R35, R36, R40 (3) | — |
-| Against false teaching | S1: R33, R34 (2) | R11, R18, R19, R20, R21 (5) |
+| Right living (greed, forgiveness, no revenge, anger, self-control) | S1: R26, R27, R28, R32, R135, R136 (6) | — |
+| Church life and order (wives, widows, deacons, elders, Valens, slaves, marriage) | S1: R29, R30, R38 (3) | R126, R127, R129 (3) |
+| Care for the poor and weak (prisoners, widows, orphans, the poor) | S1: R31, R37, R132 (3) | R125 (1) |
+| Faith in Christ; endurance (grace, the resurrection, the judgment) | S1: R35, R36, R40, R133, R134 (5) | — |
+| Against false teaching | S1: R33, R34 (2) | R11, R18, R19, R20, R21, R107, R108, R113, R115, R120, R121 (11) |
 | His letters | S1: R25, R39, R41 (3) | R12, R23 (2) |
-| Bishop and teacher | S2: R4 (1) | R6, R7, R8, R9, R10, R22, R24, R42, R43, R44, R81, R96 (12) |
-| Prayer | S2: R52, R56, R57, R66 (4) | — |
-| Death and witness | S2: R1, R2, R3, R5, R46-R51, R53-R55, R58-R63, R65, R67, R68, R70, R71 (25) | R77 (1) |
+| People of his church, by name | S1: R137 (1) | R128, R130, R131 (3) |
+| Bishop and teacher | S2: R4 (1) | R6, R7, R8, R9, R10, R22, R24, R42, R43, R44, R81, R96, R100, R104, R112, R117, R118, R119, R123, R124 (20) |
+| Prayer | S2: R52, R56, R57, R66, R140 (5) | — |
+| Death and witness | S2: R1, R2, R3, R5, R46-R51, R53-R55, R58-R63, R65, R67, R68, R70, R71, R138, R139, R141, R142, R143 (30) | R77, R97, R114, R116 (4) |
 | Conflict (the Jews of Smyrna as the letter tells it) | S2: R64 (1) | — |
-| The Rome meeting | — | R13-R17, R45, R82, R85, R88 (9) |
-| What came of him | S2: R72, R73, R74, R76 (4) | R78, R83, R86, R87, R90, R92-R95 (9) |
+| The Rome meeting | — | R13-R17, R45, R82, R85, R88, R99, R106, R122 (12) |
+| What came of him | S2: R72, R73, R74, R76 (4) | R78, R83, R86, R87, R90, R92-R95, R98, R101-R103 (13) |
+| Dates and his age | S2: R75 (1) | R79, R80, R84, R89, R91, R105, R109, R110, R111 (9) |
 
-Where the surviving record is lopsided, and why: his own words are one pastoral letter, and in it he talks about right living, church order, care of the weak and false teaching, not about himself. Almost all we know of his life is how it ended, from his own church's letter, and what Irenaeus remembered from boyhood. The brief's weight on his death follows the record, but his own letter's themes (greed, mercy to the weak, calling back the straying, the word handed down) are his own voice and belong beside it. The record is silent on his birth, family, how he came to faith, and almost all of his decades as bishop.
+Where the surviving record is lopsided, and why: his own words are one pastoral letter, and in it he talks about right living, church order, care of the weak and false teaching, not about himself. Almost all we know of his life is how it ended, from his own church's letter, and what Irenaeus remembered from boyhood. The brief's weight on his death follows the record, but his own letter's themes (greed, mercy to the weak, calling back the straying, the word handed down) are his own voice and belong beside it. The record is silent on his birth, family, how he came to faith, and almost all of his decades as bishop. Ignatius's letters, from a man who stayed with him, give the one picture of him at work as bishop (widows, slaves, marriage, unity) and name the people of his church: Alce, Burrhus, Daphnus, Eutecnus, the house of Tavias, Attalus and the wife of Epitropus. His own letter names Crescens and his sister. The later chronicles, Syriac and Latin, carry on his Rome visit and his death, but disagree with the early sources and with each other on his age, his reign and who died with him.
 
 ## What came of them
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| The account of his death was copied, sent on and quoted | The Smyrna church sent it on (ch. 20); copyists Gaius, Socrates at Corinth, Pionius (ch. 22); Eusebius quoted most of it, early fourth century; Jerome's Chronicle names written accounts of his passion, about 380 | R74, R76, R78, R80 |
+| The account of his death was copied, translated, quoted and carried into the chronicles | The Smyrna church sent it on (ch. 20); copyists Gaius, Socrates at Corinth, Pionius (ch. 22); an old Latin version; Eusebius quoted most of it, early fourth century; Jerome's Chronicle names written accounts of his passion, about 380; Prosper, fifth century; Bede, 725; the Syriac chronicles to 724 and 846; Michael the Syrian, late twelfth century (the chronicles often with another reign or companion) | R74, R76, R97, R78, R80, R114, R116, R111, R109, R110, R105 |
+| He was held up as a witness to the apostles' teaching, and as John's pupil | Irenaeus, about 180 (to the heretics and to Florinus); Tertullian, about 200 (Smyrna's register); Eusebius, early fourth century; Jerome, about 392; the Martyrdom of Ignatius; the Syriac chronicle to 846; Michael the Syrian | R7, R8, R22, R44, R118, R88, R100, R112, R104 |
+| His stay in Rome, turning many from false teaching | Irenaeus, about 180; Jerome's Chronicle, about 380; Jerome's Lives, about 392; Prosper, fifth century; Bede, 725; Michael the Syrian | R18, R121, R120, R113, R115, R108 |
+| His meeting with Anicetus was used as the rule for keeping peace while differing over Easter | Irenaeus to Victor, about 190; Eusebius, early fourth century; Socrates, fifth century; Sozomen, fifth century (who names Victor in Anicetus's place) | R16, R86, R87, R94, R122, R99 |
 | His letter to the Philippians was read and quoted | Irenaeus, about 180; Eusebius, early fourth century; Jerome, about 392 ("still read today when Asia meets"); Photius, ninth century | R23, R90, R92, R93, R95 |
-| He was held up as a witness to the apostles' teaching | Irenaeus, about 180 (to the heretics and to Florinus); Tertullian, about 200 (Smyrna's register); Jerome, about 392 | R7, R8, R22, R44, R88 |
-| His meeting with Anicetus was used as the rule for keeping peace while differing over Easter | Irenaeus to Victor, about 190; Eusebius, early fourth century; Socrates, fifth century | R16, R86, R87, R94 |
-| The yearly gathering on the day of his death | The Smyrna church itself, from the first year | R72 |
+| He was remembered as Ignatius's friend and the keeper of Antioch's flock | Eusebius, early fourth century; the later letters under Ignatius's name; the Martyrdom of Ignatius | R119, R101, R102, R103, R100 |
+| His answer to Marcion | Irenaeus, about 180; Jerome, about 392; Michael the Syrian | R19, R120, R107 |
+| The yearly gathering on the day of his death | The Smyrna church itself, from the first year; Smyrna still keeping "the birthday of the blessed martyr Polycarp" in the persecution under Decius, about 250 | R72, R98 |
 | He was named among Asia's great dead | Polycrates of Ephesus, about 190 | R83 |
 | Ignatius's letters were kept because he gathered and sent them | Polycarp's own letter; Eusebius quotes it for them | R41, R93 |
 
@@ -304,12 +309,13 @@ Where the surviving record is lopsided, and why: his own words are one pastoral 
 
 | Event | Wording the brief may use | Fixed, worked out, or rough | Their own reckoning, for the notes page | Rows |
 |---|---|---|---|---|
-| His death at Smyrna | "in the second century" | Rough: the year is Contested | The second of Xanthicus, seven days before the Kalends (of March or May, the editions differ), on the great Sabbath, at the eighth hour, Statius Quadratus being proconsul; Eusebius: under Marcus Aurelius; Jerome's Chronicle: Marcus's seventh year | R75, R77, R80, R89 |
-| His years of service | "eighty-six years" of serving Christ, at his death | Fixed (his own words) | — | R1 |
+| His death at Smyrna | "in the second century" | Rough: the year is Contested | The second of Xanthicus, seven days before the Kalends (of March or May, the editions differ), on the great Sabbath, at the eighth hour, Statius Quadratus being proconsul; Eusebius: under Marcus Aurelius; Jerome's Chronicle: Marcus's seventh year; Socrates: under Gordian; the Syriac chronicle to 846: under Trajan, and again under Marcus and Verus; the chronicle to 724: with Papias | R75, R77, R80, R89, R94, R109, R110, R111 |
+| His years of service | "eighty-six years" of serving Christ, at his death | Fixed in the Greek (his own words); what they count is Contested | The old Latin version: entering his eighty-sixth year of age; Michael the Syrian: 120 years old, 86 of them as bishop; the Syriac chronicle to 846: ruled seventy years | R1, R97, R105, R110 |
 | Ignatius at Smyrna; Polycarp's letter soon after | "early in the second century" | Worked out: Eusebius and Jerome's Chronicle put Ignatius under Trajan | Under Trajan | R36, R41, R81 |
-| His stay in Rome | "in the time of Anicetus, bishop of Rome"; "earlier" than his death | Rough | "in the time of Anicetus"; Jerome: under Antoninus Pius | R13, R17, R88 |
+| His stay in Rome | "in the time of Anicetus, bishop of Rome"; "earlier" than his death | Rough | "in the time of Anicetus"; Jerome: under Antoninus Pius; Jerome's Chronicle: Anicetus bishop eleven years; Prosper: ten years | R13, R17, R88, R121, R113 |
 | Irenaeus writes Against Heresies | "about 180" | Worked out: while Eleutherus was bishop of Rome | Eleutherus "does now" hold the see | R7 |
 | Victor tries to cut off Asia; Irenaeus writes to him | "about 190"; "decades after" the Rome visit | Worked out: Victor from Commodus's tenth year | The tenth year of Commodus | R84, R85, R86 |
+| Smyrna still keeps his day | "about 250", in the persecution under Decius | Worked out: the persecution under Decius is Widely Accepted as about 250 | The second day of the sixth month, a great Sabbath (Greek); the fourth day before the Ides of March, the greater Sabbath (Latin) | R98 |
 | Jerome writes that the letter is still read | "about 392"; "more than two hundred years" after the letter | Worked out: the fourteenth year of Theodosius | The fourteenth year of Theodosius | R90, R91 |
 
 ## Quotes offered
@@ -327,14 +333,18 @@ Where the surviving record is lopsided, and why: his own words are one pastoral 
 
 | What passed to or from another entry on the tree | The other entry | Kind of tie (met, taught, wrote to, received from) | Rows |
 |---|---|---|---|
-| Ignatius stayed at Smyrna, wrote to Polycarp and his church, and asked him to send a messenger to Syria; Polycarp gathered his letters and sent them to Philippi | ignatius-of-antioch | met; wrote to; received from | R6, R36, R41, R42, R43 |
+| Ignatius stayed at Smyrna, wrote to Polycarp and his church, and asked him to send a messenger to Syria; Polycarp gathered his letters and sent them to Philippi | ignatius-of-antioch | met; wrote to; received from | R6, R36, R41, R42, R43, R119, R123-R131, R100 |
 | Irenaeus heard him as a boy, and carried his memory and his example | irenaeus-of-lyon | taught | R7, R8, R9, R10, R16, R76, R86, R87 |
-| Marcion met him and was called "the firstborn of Satan" | marcion-of-pontus | met | R19 |
-| He turned many in Rome from Valentinus's and Marcion's followers | valentinus; post-apostolic-house-church--valentinian-and-other-gnostic-christianities; post-apostolic-house-church--marcion-marcionism | opposed | R18 |
+| Marcion met him and was called "the firstborn of Satan" | marcion-of-pontus | met | R19, R120, R107 |
+| He turned many in Rome from Valentinus's and Marcion's followers | valentinus; post-apostolic-house-church--valentinian-and-other-gnostic-christianities; post-apostolic-house-church--marcion-marcionism | opposed | R18, R120, R115 |
 | Polycrates named him among Asia's great dead, in the same Easter dispute | polycrates-of-ephesus | received from (named by) | R83, R82, R85 |
-| He is told within the household churches of the second century; his letter is one of their writings | post-apostolic-house-church | belongs to | R25, R42 |
-| Jerome reports his letter still read in Asia | jerome | later writer | R88, R90 |
-| Eusebius kept the Smyrna letter and Irenaeus's letters | eusebius-of-caesarea | later writer | R78, R85, R92 |
+| He is told within the household churches of the second century; his letter is one of their writings | post-apostolic-house-church | belongs to | R25, R42, R128, R131 |
+| Jerome reports his letter still read in Asia | jerome | later writer | R88, R90, R120, R121 |
+| Eusebius kept the Smyrna letter and Irenaeus's letters | eusebius-of-caesarea | later writer | R78, R85, R92, R118, R119 |
+| Socrates used the Rome meeting and told Smyrna's Easter usage | socrates-of-constantinople | later writer | R94, R122 |
+| Sozomen used the Rome meeting as the rule for peace | sozomen | later writer | R99 |
+| Prosper carried on the Rome visit and his death | prosper-of-aquitaine | later writer | R113, R114 |
+| Bede carried on the Rome visit and his death | bede-of-jarrow | later writer | R115, R116 |
 | He met Anicetus, bishop of Rome (no entry on the tree) | — | met | R13-R17 |
 | Victor of Rome (no entry; not victor-of-vita) | — | later dispute | R85 |
 
@@ -357,32 +367,45 @@ Where the surviving record is lopsided, and why: his own words are one pastoral 
 | paidaria | servant boys |
 | "birthday of his martyrdom" | the day he died for Christ |
 | heretics | false teachers |
+| herald | the crier who called out news to the crowd |
+| anvil | a smith's iron block, struck by the hammer |
+| episcopate | the office of bishop |
+| intercommunion | sharing communion with each other |
+| "apostolic man" | a man like the apostles |
 
 ## Do not say
 
 | A wording a writer could get wrong | The right wording | Rows |
 |---|---|---|
-| "He was eighty-six years old" | "For eighty-six years I have served him": years of serving Christ; the sources do not say whether from birth or baptism | R1 |
-| "a disciple of the apostle John" (as the narrator's own) | Irenaeus: he spoke of his time with "John" and those who had seen the Lord, and kept Easter with "John the disciple of our Lord"; "the apostle" is Jerome's word | R8, R14, R88 |
+| "He was eighty-six years old" | "For eighty-six years I have served him", as the Greek has it: years of serving Christ, from birth or baptism it does not say. The old Latin version reads it as his age, and Michael the Syrian as years as bishop at the age of 120; give no age | R1, R97, R105 |
+| "a disciple of the apostle John" (as the narrator's own) | Irenaeus: he spoke of his time with "John" and those who had seen the Lord, and kept Easter with "John the disciple of our Lord"; "the apostle" is Jerome's word | R8, R14, R88, R100, R104, R112 |
 | "appointed bishop by the apostles" (as fact) | Irenaeus says apostles in Asia made him bishop; Tertullian says John; keep it in their voice | R7, R44 |
 | "He died in 155" (or 156, or 167) | "in the second century"; the year is Contested | R75, R77, R80 |
 | "He fled" | He first meant to stay; he withdrew because most of them urged him | R51 |
 | "He came to Rome to settle the Easter question" | Irenaeus says only that he was in Rome in Anicetus's time and they differed; the purpose of the journey is Jerome's claim alone | R13, R88 |
 | "Anicetus let him celebrate the Eucharist" (as settled) | Anicetus "gave place" to him at the Eucharist, to honor him; what this meant is Contested | R16, R45 |
 | "Victor excommunicated the churches of Asia" | Victor "tried to cut off" the churches of Asia, as Eusebius tells it | R85 |
-| The flames, the voice from heaven, the sweet smell, the vision, as the narrator's fact | Each in the Smyrna church's voice: "they say", "the church says" | R53, R59, R67, R68 |
+| The flames, the voice from heaven, the bread and the sweet smell, the vision, the evil one stirring the refusal of his body, as the narrator's fact | Each in the Smyrna church's voice: "they say", "the church says" | R53, R59, R67, R68, R141, R142 |
 | "A dove flew out" | Leave it out: the words are missing from Eusebius's text and doubted | R69 |
 | "The Jews of Smyrna" or "the Jews" as a people, as the narrator's charge | If told: the letter says some Jews living in Smyrna joined the crowd and helped build the fire; it is the church's charge | R64 |
 | "Irenaeus heard a voice at Rome at the hour of his death" | Leave it out: a later addition to the Martyrdom | — |
-| "Pionius died with him" | Leave it out: Eusebius joins them, but Pionius's own Acts set him under Decius | R79 |
+| "Pionius died with him" (or "Papias died with him") | Leave it out: Eusebius, Jerome's Chronicle, Prosper and Bede join Pionius to him, but Pionius's own Acts set him under Decius; only a late Syriac chronicle joins Papias | R79, R98, R114, R116, R111 |
 | "He wrote only one letter" | Irenaeus says he wrote letters to nearby churches and to brothers; one survives | R12 |
 | "Victor of Vita" or any link to him | Victor, bishop of Rome, has no entry | R85 |
+| "Polycarp met Victor of Rome" | He met Anicetus; Sozomen and Michael the Syrian put Victor in Anicetus's place | R13, R99, R106 |
+| "Polycarp, bishop of Ephesus" | Bishop of Smyrna; Michael the Syrian's slip, where Eusebius has Polycrates of Ephesus | R106, R83 |
+| "He died under Trajan" or "under Gordian" | "in the second century"; a Syriac chronicle says Trajan and Socrates says Gordian, against the earlier sources | R109, R94, R80 |
+| "He lived to 120" | Leave it out: only Michael the Syrian, some thousand years later | R105 |
+| "He carried John the Baptist's body to Ephesus" | Leave it out: a late Armenian legend | R117 |
+| "King Herod" | Herod, the police chief of Smyrna, son of Nicetes | R58, R138 |
+| "Crescens the philosopher" | Crescens who carried Polycarp's letter to Philippi; not the Crescens in Justin's story | R137 |
+| "Alce was Polycarp's relative" (or any tie the record does not give) | Alce was Nicetes's sister, and Ignatius greets her as a dear friend in Smyrna; nothing more is said | R70, R128, R131 |
 | A reason for his stand beyond his own words | His reasons are his: he had served Christ and been done no wrong; the Gospel does not teach giving oneself up; he would not curse his King | R1, R50 |
 
 ## Not for the brief
 
 - Modern only: that he died about 155 or 156 (from a modern dating of the proconsul Statius Quadratus) — Dominant Modern Reconstruction. That he was born about 70 (from the 86 years). That chapter 13 of his letter was added later, or that the letter is two letters joined. That Irenaeus's "appointed by apostles" is Irenaeus's own inference (Eusebius's modern editor). That chapter 7 aims at Marcion.
-- Rows rated Inferential-Thin: R96 (John made him bishop, in the late Acts of John).
+- Rows rated Inferential-Thin: R96 (John made him bishop, in the late Acts of John); R117 (he carried the Baptist's relics, in a late Armenian legend).
 - The census `dates` field ("died 161 to 180") and `start`/`end` (110-155) are leads, not sources.
 
 ## Census leads the sources do not hold
@@ -402,3 +425,4 @@ Census fields outside the live text that the sources do not hold as worded:
 | Anicetus, bishop of Rome | R13-R17 | An entry for Anicetus, or the card |
 | Victor of Rome and the Easter dispute | R85 | An entry or story for Victor of Rome |
 | Germanicus and the other martyrs of Smyrna; Quintus who lapsed | R48-R50 | A story on the martyrs of Smyrna, or the card |
+| The later chronicles' readings of his age, reign and companions | R105, R109-R111, R114, R116 | The card's notes, or none |
