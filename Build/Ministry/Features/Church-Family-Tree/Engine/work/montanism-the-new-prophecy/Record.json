@@ -10,7 +10,12 @@
     "author": 218194,
     "author-engine": 287781,
     "research-engine": 100785,
-    "eseat-pastor": 84454
+    "eseat-pastor": 84454,
+    "eseat-teacher": 84699,
+    "eseat-reassessing": 84940,
+    "eseat-skeptic": 84652,
+    "eseat-seeker": 84969,
+    "eseat-scholar": 85892
   },
   "reported": {
     "research": 359480,
@@ -19,6 +24,11 @@
     "author": 218194,
     "author-engine": 287781,
     "research-engine": 100785,
-    "eseat-pastor": 84454
+    "eseat-pastor": 84454,
+    "eseat-teacher": 84699,
+    "eseat-reassessing": 84940,
+    "eseat-skeptic": 84652,
+    "eseat-seeker": 84969,
+    "eseat-scholar": 85892
   }
 }
