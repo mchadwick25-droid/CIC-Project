@@ -8030,3 +8030,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Change order M9 noted.** Mark's change order M9 (a plan that fails its second test no longer stops for him), recorded in PR #1938 and not yet on this branch, applies to this run; it made no difference, since the plan passed its first test.
 
 **For the list after the five (not acted on; the engine is frozen).** The plan's word estimate for a story fell about 100 words short of the written brief; `Length.md`'s 525-word part may be short for a story told whole.
+
+## 2026-12-07 — A study of length, for every kind but the tradition (Mark)
+
+**What came to Mark.** Mark: "before we finalize lenghts lets do a study and feel for how this works, we tell the story in a way that is accessable, lenght limits have done nothing but decrease the quality", then "i should say arbitrary lenght limits". Choices for the study: A, our record, then outside practice, then his ear (a blind pair); B, record and outside practice only; C, his ear only.
+
+**Ruling.** Mark: "tis is for other things not traditions, that is established, but then a, our record, outside practice then my ear". Tradition lengths are established and stay as locked. For people, stories, councils, eras and rivers, every length in the engine is a provisional guide until the study ends, and is never a reason to cut. The study runs in three steps. First, our record: each judged brief beside its length, and each place a limit made a hand cut or squeeze. Second, outside practice: how serious audio storytelling handles length. Third, Mark's ear: a blind pair for a person and a story, each at the length its record wants and at today's guides, as text only.
