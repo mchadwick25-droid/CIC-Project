@@ -1076,8 +1076,9 @@
     },
     {
      "when": "in the 11th year of King Yazdegerd's reign, about 410",
-     "text": "King Yazdegerd has ordered the churches his fathers destroyed to be rebuilt, the prisoners freed, and \"the priests, the leaders and all the holy covenant\" to go about freely and without fear.",
-     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16155-16166; the year worked out from the acts' own date, the eleventh year of Yazdegerd, at the Epiphany and on the first of Shebat, counting his years from August 399, lines 16155, 16412, 16422, 16211-16212"
+     "text": "King Yazdegerd has ordered the churches his fathers destroyed to be rebuilt, the prisoners freed, and the priests, the leaders and all the holy covenant to go about freely and without fear.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16155-16166; the year worked out from the acts' own date, the eleventh year of Yazdegerd, at the Epiphany and on the first of Shebat, counting his years from August 399, lines 16155, 16412, 16422, 16211-16212",
+     "note": "The word covenant is held in French only."
     },
     {
      "when": "date unknown",
@@ -1145,15 +1146,15 @@
   "Aggai and the line of bishops. The founding book has Aggai follow Addai and die before he could ordain Palut. The Acts of Sharbil and Barsamya trace the bishops through Abshelama and Palut to Serapion of Antioch, and name no Aggai.",
   "Which Abgar, and when he believed. Philip's book says an Abgar became a believer and banned self-castration. The founding book puts Abgar's belief in Jesus's lifetime, and the Acts of Sharbil and Barsamya show a pagan Abgar at the city's festival. Moses of Chorene says Abgar founded Edessa, but the Chronicle of Edessa has kings there long before.",
   "The flood and the church. The Chronicle of Edessa dates the flood to November of the year 513 of the Greeks, which is about 201. Cowper's English says the waters destroyed the temple of the church. Guidi's Latin says they burst into its nave, the part where the people stood.",
-  "The one-book gospel. Only Edessa's founding book has the church reading the Diatessaron, and no old line places it at Nisibis or across the whole period. Its date is unknown.",
+  "The one-book gospel. Only Edessa's founding book has the church reading the Diatessaron, and no old line places it at Nisibis or across the whole period. Its date is unknown. The word itself is the St Petersburg manuscript's reading, which confirms the first editor's guess at an unclear word.",
   "Habib's writer and year. The Acts name Theophilus as the writer and say he copied them out. The year 620 of the Greeks is the Acts' own. A later Byzantine telling agrees only that Habib died under Licinius.",
-  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water. He says Jacob prayed inside the church while the wall was built up again. He says too that, at Ephrem's request, Jacob climbed a tower and called down mosquitoes and gnats. The wonders are his. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's own hymns set a different bishop in each of the three sieges, and ascribe the rescue to God. Jerome, Philostorgius and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's.",
+  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water. He says Jacob prayed inside the church while the wall was built up again. He says too that, at Ephrem's request, Jacob climbed a tower and called down mosquitoes and gnats. The wonders are his. Ephrem's own hymn on the bishops says the city's first priest was dead and buried within her, his body a wall for the city. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's hymns set a different bishop in each of the three sieges and give the rescue to God. Jerome, Philostorgius and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's.",
   "When the sieges came. Jerome sets the first in the first year of Constantine's sons and the second in their ninth, and names the third only in passing. His copies differ on the years. Ephrem's hymn calls the last the city's third peril and gives no year.",
   "Babu or Babes. The printed English spells the name of Nisibis's second bishop Babes. Its translator gives Babu.",
   "Barses and Eulogius. Sozomen calls them bishops of no city. The Chronicle of Edessa, Theodoret and Basil make Barses bishop of Edessa and Eulogius bishop after him.",
   "Why Julian passed Edessa by. Sozomen says from hatred of a people who had long professed Christianity. Theodoret says because the city was adorned with the grace of true religion.",
   "Whether the whole city was Christian. Eusebius says the whole city of the Edessenes was devoted to the name of Christ, and Sozomen says the whole city confessed the faith under Valens. These are their judgments.",
-  "The covenant. Aphrahat wrote in Persia and names no city. His English prints monks where Parisot's Latin has sons of the covenant, and the Syriac is not readable in the scan. Ephrem's word covenant, and the synod of 410's, are held in English and French only. The held texts do not settle whether the word means the same order each time.",
+  "The covenant. Aphrahat wrote in Persia and names no city. His English prints monks where Parisot's Latin has sons of the covenant, and the Syriac is not readable in the scan. Ephrem's word covenant is held in English only, and the synod of 410's in French only. The editors of these texts read the word differently, and the held texts do not settle whether it names the same order each time.",
   "Ephrem's birthplace. Sozomen says he was a native of Nisibis, or his family was of the neighboring territory."
  ],
  "modernWorks": [
