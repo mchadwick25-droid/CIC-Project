@@ -648,6 +648,9 @@ function finishQuotes() {
   checkBriefParts(m);
   checkModernWorks(m);
   if (isCouncil(m) || m.council !== undefined) checkCouncil(m);
+  else (m.documentedStories ?? []).forEach((s, i) => {
+    if (s?.quotationOriginals !== undefined) checkQuotationOriginals(m, s.quotationOriginals, s.text, { sources: Array.isArray(s.sources) ? s.sources : [], briefSources: m.briefSources ?? [] }, p => `${m.id}: documentedStories[${i}].${p}`);
+  });
   if (isPerson(m) || isCouncil(m)) checkQuotes(m);
   if (!REVIEW.has(m.reviewStatus)) errs.push(`${m.id}: reviewStatus must be "AI-checked", "partner-contributed" or "scholar-reviewed"`);
   if (m.livingEvidence?.descentConfidence !== undefined) {
