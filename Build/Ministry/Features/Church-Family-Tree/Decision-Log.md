@@ -8500,3 +8500,11 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **The recording.** One clip, with the voice and settings of every other card back, printed before the request: `pqHfZKP75CvOlQylNhV4`, `eleven_v4`, `mp3_44100_64`, `{"stability":0.55,"similarity_boost":0.8,"style":0.1,"use_speaker_boost":true}`, character cap 250. 236 characters, 114 credits, 18.7 seconds. Read back by speech-to-text, it says the approved words; only the names Edessa and Ephrem came back in the recogniser's own spelling.
 
 **A tool fix on the way.** The card-back tool could not start a paid run: it handed the shared paid-run check its settings under `settingsJson`, where the check reads `voiceSettings`. `Build/tools/generate_card_narration.mjs` now passes them under the name the check reads, with a test. No request was sent before the fix.
+
+## 2026-12-07 — New audio for Antioch, third century (Mark)
+
+**Mark's words.** The same approval as the five briefs recorded today: "i want everything we have done with the new engine and upgrades with new audio, nothing else"; "i listened to the stories and they are fine, we don't need new tests, that just cost money"; "you are the coordinator, just get it done".
+
+**What was recorded.** Antioch, with Daniel (`onwK4e9ZLuTAKqWW03F9`), `eleven_multilingual_v2`, `mp3_44100_64`, `{"stability":0.95,"similarity_boost":0.68,"style":0,"use_speaker_boost":true}`, character cap 12,000, printed before the request and checked against the four traditions recorded today. 10,737 characters sent, 5,206 credits, 13 minutes 13 seconds. It passed on the first attempt and every minute passed the voice check. The words-match check passed on all 1,248 scripts before the run. Paragraph times were made and the tree page regenerated.
+
+**Not recorded.** The Edessa flood story. No documented story on the tree has audio yet, and the narration tool has no step for one; recording stories would be new work.

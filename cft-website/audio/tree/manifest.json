@@ -115,9 +115,9 @@
  },
  "antiochene-church-third-century": {
   "file": "antiochene-church-third-century.mp3",
-  "bytes": 1824644,
-  "chars": 3091,
-  "text_sha256": "47ace80eaad74809003f6c1fd07452a2bb91208912b8b0f1b7effa3434632238",
+  "bytes": 6341947,
+  "chars": 10615,
+  "text_sha256": "8464822ef6a3e197b6e2faadfbfcb820dc0a9e1cb41367cd1e1977f58d75bee6",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -128,10 +128,10 @@
    "use_speaker_boost": true
   },
   "segmentFormat": "pcm_44100",
-  "requestId": "ikEPnGoKXecn65lJF7Hg",
+  "requestId": "sOGnTEDOLjTEeOnRV59Z",
   "attempts": 1,
-  "credits": 1499,
-  "gainDb": 0,
+  "credits": 5206,
+  "gainDb": -0.2,
   "targetLufs": -23.5
  },
  "antiochene-exegetical-christianity-chrysostom-ce": {
