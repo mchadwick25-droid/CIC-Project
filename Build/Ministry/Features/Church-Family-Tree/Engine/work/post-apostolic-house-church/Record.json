@@ -45,7 +45,8 @@
     "recheck": 164084,
     "ai-skeptic": 22622,
     "outside-check": 125633,
-    "fix-research": 159299
+    "fix-research": 159299,
+    "fix-check": 126459
   },
   "reported": {
     "research": 363257,
@@ -68,6 +69,7 @@
     "recheck": 164084,
     "ai-skeptic": 22622,
     "outside-check": 125633,
-    "fix-research": 159299
+    "fix-research": 159299,
+    "fix-check": 126459
   }
 }
