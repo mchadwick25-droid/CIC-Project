@@ -7,12 +7,18 @@
     "research": 247050,
     "research-check": 209382,
     "research-mend": 257492,
-    "author": 183890
+    "author": 183890,
+    "seat-teacher": 81048,
+    "seat-pastor": 80985,
+    "seat-seeker": 81314
   },
   "reported": {
     "research": 247050,
     "research-check": 209382,
     "research-mend": 257492,
-    "author": 183890
+    "author": 183890,
+    "seat-teacher": 81048,
+    "seat-pastor": 80985,
+    "seat-seeker": 81314
   }
 }
