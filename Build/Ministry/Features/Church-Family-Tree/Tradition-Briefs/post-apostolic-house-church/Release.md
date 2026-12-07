@@ -5,7 +5,7 @@ Released 2026-12-07 in one batch with four other briefs, under `Engine/steps/rel
 ## What changed
 
 - **Census entry `post-apostolic-house-church`:** `longDescription` is the brief, 4 parts joined (10,661 characters); `briefParts` 8, 8, 8 and 5 paragraphs. From the card: `shortDescription`, `briefSources`, `timeline`, `uncertain`, `quotationOriginals`.
-- **Entry-field changes the card check passed:** `legacy`, `sources`, `sourcing`, `voices`, and the `entry` block's `intro` ("The old sources name their leaders in different ways"). The passed `entry.summary` is held back until its card-back clip is recorded (Open-Gaps, "Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).
+- **Entry-field changes the card check passed:** `legacy`, `sources`, `sourcing`, `voices`, and the `entry` block's `intro` ("The old sources name their leaders in different ways"), which is synced from the world's registry row, so it changed in `records/worlds/pahc.yaml` (`card.intro`) too. The passed `entry.summary` is held back until its card-back clip is recorded (Open-Gaps, "Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).
 - **Mark's words, applied:** the Rome voice ends "…written through Clement of Rome."; the legacy paragraph drops "The apostolic texts themselves gained authority in much the same way." and reads "Carried by travelers from city to city, letters bound…"; `sourcing` reads "…but its most vivid material leans on the seven letters of Ignatius of Antioch."
 - **Brief text** (card check's fixes): "defence" to "defense", and American spellings.
 - **`tools/quote_renderings.json`:** unchanged, as for every tradition entry.
@@ -19,6 +19,7 @@ Released 2026-12-07 in one batch with four other briefs, under `Engine/steps/rel
 - `node --test tools/tests/validate_census_*.test.mjs`: "# pass 135, # fail 4" on the first run; the four were `validate_census_search_names.test.mjs`, whose sample row quoted Montanism's old brief. The sample now uses the same legacy sentence as the real Montanist row, and that file reads "# pass 6, # fail 0".
 - `python -m engine.m6.cli atlas-check`: "pass": true, "changes": [] (after a second `atlas-sync`).
 - `python -m pytest engine/m2/tests/test_card_back_audio.py` (CI's engine suite): "2 passed", with the live summary kept.
+- `python -m pytest engine/m6/tests engine/m1/tests engine/m2/tests/test_card_back_audio.py` (from CI's engine suite, less one file that needs a model client): "481 passed".
 - `python -m engine.m6.cli atlas-check --edges-only`: "edges_differ": false, "changes": [].
 - `node tools/build_tree_site.mjs`: "tree site: 1781 own files (the map page slimmed, 628 tradition card files and 6 river card files added), 175 shared files, 0 mismatched, in .build/tree/".
 - `node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs`: "# pass 95, # fail 0".
