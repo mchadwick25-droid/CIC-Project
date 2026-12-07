@@ -25,4 +25,4 @@ The choices:
 - A. A fourth part, above the top: the author re-divides the brief into four parts of up to about 525, part one still the whole picture, with what came of them told short in part one and in full later (recommended).
 - B. Keep three parts, part one at about 5:20.
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "A, add a fourth part". The author re-divides the brief into four parts; the recheck tests the new division.

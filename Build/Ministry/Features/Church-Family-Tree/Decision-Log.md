@@ -7967,3 +7967,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** The check for M7 and M8 only on the Scattered Households engine brief (`Engine/work/post-apostolic-house-church/Fix-Check.md`) found five findings (bars 10, 21, 27), with 2,416,087 of the brief's 2,500,000 tokens spent and about 650,000 more needed for the research mend, the one mend, the recheck and the outside check. The choices: A, order on past the ceiling; B, mend F1 only and leave M8 open; C, stop.
 
 **Ruling.** Mark: "A, go past the ceiling".
+
+## 2026-12-07 — Scattered Households goes to four parts (Mark)
+
+**What came to Mark.** After the one mend for M7 and M8, the Scattered Households parts ran 810, 564 and 430 words (a part runs up to about 525, nothing is cut for length, and a tradition's top is 3). The choices: A, a fourth part, above the top, part one still the whole picture; B, keep three parts with part one at about 5:20.
+
+**Ruling.** Mark: "A, add a fourth part".
