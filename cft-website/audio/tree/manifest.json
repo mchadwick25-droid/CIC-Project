@@ -1225,9 +1225,9 @@
  },
  "montanism-the-new-prophecy": {
   "file": "montanism-the-new-prophecy.mp3",
-  "bytes": 2334763,
-  "chars": 3879,
-  "text_sha256": "f34d0987ee9e404a8d5f5b53f57f9370e8a24a7a03359349b802fa81ba841e19",
+  "bytes": 5717934,
+  "chars": 9411,
+  "text_sha256": "b52eed485c5baeda1da2dc3c909e321d07ad71a637ff130c0694d4df17837d2f",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1236,7 +1236,13 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "h6QhUYVoowBJODWTYyV1",
+  "attempts": 1,
+  "credits": 4585,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "mozarabic-christianity": {
   "file": "mozarabic-christianity.mp3",
