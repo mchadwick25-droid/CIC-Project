@@ -1,6 +1,6 @@
 # Kind: a story
 
-**Read by** the planner, the author and the source check, for a story brief, beside the pages in `standard/`.
+**Read by** the planner, the author, the source check, the card and the card check, for a story brief, beside the pages in `standard/`.
 
 ## Scope
 
@@ -23,6 +23,14 @@ What happened, and what it shows of them.
 ## The kind
 
 Nine kinds help find stories in the sources and label them once found: sacrifice, faithfulness, testimony, love in action, turning, renunciation, wonder, a church in crisis, a hard story. The plan names the one it is. The story comes first. No kind is filled to a quota, and no story is shaped to fit its kind. Martyr stories come first in the search, and hard stories are told as plainly as faithful ones.
+
+## The card
+
+A story has no card of its own. Its card is its item in the home tradition's `documentedStories`: title, when, tier, verification, teaser, caveat, sources, quotes and modern works. A piece sent to the card that the item cannot hold becomes a listed, checked change to the home tradition's card.
+
+## The tier
+
+A story's tier says how it stands in its sources, by the Construction Framework's four tiers (`Build/reference/L4-Templates/Story_Repository_Chunk_Template.md`): 1, a named author's text; 2, a collection; 3, a hagiographic or attributed tradition; 4, a reconstruction, which a brief never is. The card sets it; the card check tests it.
 
 ## The telling
 

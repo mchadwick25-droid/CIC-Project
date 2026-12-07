@@ -349,6 +349,8 @@ function checkBriefParts(m) {
   if (m.briefParts.every(part => isObj(part) && Number.isInteger(part.paragraphs) && part.paragraphs > 0) && total !== count)
     errs.push(`${at("")} counts ${total} paragraphs, but longDescription has ${count} (paragraphs are split on a blank line)`);
 }
+// How a documented story stands against its primary text, as the reader is told.
+const STORY_VERIFICATION = ["checked directly against the primary text", "checked against the primary text in translation", "from reference summaries; primary text not yet read"];
 const ENTRY_LAYOUT_KEYS = ["shortDescription", "briefSources", "timeline", "uncertain", "quotationOriginals"];
 function checkEntryLayout(m) {
   const present = ENTRY_LAYOUT_KEYS.filter(k => m[k] !== undefined);
@@ -647,7 +649,13 @@ function finishQuotes() {
   checkEntryLayout(m);
   checkBriefParts(m);
   checkModernWorks(m);
+  (m.documentedStories ?? []).forEach((s, i) => {
+    if (!STORY_VERIFICATION.includes(s?.verification)) errs.push(`${m.id}: documentedStories[${i}].verification must be one of: ${STORY_VERIFICATION.map(v => `"${v}"`).join(", ")}`);
+  });
   if (isCouncil(m) || m.council !== undefined) checkCouncil(m);
+  else (m.documentedStories ?? []).forEach((s, i) => {
+    if (s?.quotationOriginals !== undefined) checkQuotationOriginals(m, s.quotationOriginals, s.text, { sources: Array.isArray(s.sources) ? s.sources : [], briefSources: m.briefSources ?? [] }, p => `${m.id}: documentedStories[${i}].${p}`);
+  });
   if (isPerson(m) || isCouncil(m)) checkQuotes(m);
   if (!REVIEW.has(m.reviewStatus)) errs.push(`${m.id}: reviewStatus must be "AI-checked", "partner-contributed" or "scholar-reviewed"`);
   if (m.livingEvidence?.descentConfidence !== undefined) {

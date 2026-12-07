@@ -8405,6 +8405,60 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 
 **Ruling.** Mark: "a". The entry's `entry.summary` stays as it is live; the passed summary is logged in `Open-Gaps.md` ("Scattered Households: the passed card-back summary waits for its recording", 2026-12-07).
 
+## 2026-12-07 — The First Churches: the writings lane ends at 367 (Mark)
+
+**What came to Mark.** Mark: "i think we need to re-assess the first churches river, while one tradition keeps writing, it isn't in the same sence as a church tradition where congregations form, it seems to be that the movement ended and the tradition of writing kepts alive through different movements". The lane in question is Apocryphal and Pseudepigraphal Literature in Christian Transmission, placed on the tree from 100 to 900; no congregation formed around it, and the 900 counted the books' copying in other churches. Options, in turn: how the tree should show a body of writings; whether only the writings lane or the whole river shortens; and where the writings lane ends (about 200, with the household churches, or 367, Athanasius's thirty-ninth festal letter, its card's last witness). The tree draws a river to the last year of its longest lane, so the river now ends with Montanism, its last church that never moved into another lane.
+
+**Ruling.** Mark: "no i want the river, but shorter that reflects the churches that didnt move into other lanes. then we use connections from there."; then "2 - shorten the river"; then "B, end at 367"; then "Converged, auto mode". The entry's `end` is 367. Its card's dates ("late 2nd to late 4th c."), the river card's lines and its "influential" years ("to Athanasius in 367") already fit, and its life after 367 is carried by its existing links into the Alexandrian teachers and Aquileia.
+
+## 2026-12-07 — Antioch and the Edessa flood go to card and release, and the five go out as text (Mark)
+
+**What came to Mark.** Through the parent coordinator: the card, card check and release for two more briefs with locked text, Antioch in the third century (a tradition brief, four parts) and the Edessa flood of 201 (the first story brief, one part); and whether the five briefs just released go live as text before their recordings are made.
+
+**Ruling.** Mark, to the parent coordinator: "yes, include Antioch and the flood", and "release now as text". The five are live as text only, with no audio until their recordings are made; old recordings stay hidden under the new texts.
+
+## 2026-12-07 — The Syriac Representative `entry` block is mended now (Mark)
+
+**What came to Mark.** Open-Gaps, "Syriac Christianity of Edessa and Nisibis: the Representative `entry` block is out of step with the released brief" (2026-12-07): mend it as its own small job now, or wait for Doc_10 of the Syriac world.
+
+**Ruling.** Mark, to the parent coordinator: "A, mend it now". What the evidence settles is mended in the registry row (`records/worlds/`), under the same check as a card; the four items that need a judgment beyond the sources go to Mark as options.
+
+## 2026-12-07 — The Syriac Representative card: the four judgment lines (Mark)
+
+**What came to Mark.** Four lines on the Syriac Representative's card that the sources alone do not settle, each with options: (1) the topic notes on hymns and on the Bible; (2) the Ihidaye alias's "Not hermits or monks"; (3) Aphrahat in `shaped`; (4) the tile's "each with a refrain that came back after every verse".
+
+**Ruling.** Mark, to the parent coordinator: "take all the recommendations on the Syriac page". (1) Option A, both reworded to what the record holds: "Sozomen says Ephrem wrote hymns of the church's teaching to answer Bardaisan's songs." and "In Ephrem's hymns the hidden and the seen go together, as Christ and the holy oil do."; (2) option A, "The Single Ones; Aphrahat's name for those under a vow, printed in English as solitaries."; (3) option A, Aphrahat stays; (4) option A, "In Nisibis, Ephrem taught in hymns." Lines (1) to (3) are in `records/worlds/syr.yaml`; (4) is in the census tile.
+
+## 2026-12-07 — The first story brief: its card, a story's modern works, tier, and the Syriac tile's start (Mark)
+
+**What came to Mark.** The Edessa flood of 201, the first story brief, has a home for its text (its tradition's `documentedStories`) but the engine gives no card for a story. Four decisions: (1) a card for a story and where its research pieces go; (2) whether the tree page shows a story's modern works; (3) what a story's tier means; (4) the Syriac tile's "from the flood of 201" against the entry's start of 200.
+
+**Ruling.** Mark, to the parent coordinator: "take all the recommendations on the flood page". (1) The story item is the story's card, and pieces it can't hold become checked edits to the home tradition's card; (2) the tree page shows a story's modern works under its sources; (3) the engine's story page defines tier by the Construction Framework's story tiers, and the card check sets it; (4) the tile says the flood shows a church in Edessa by about 201, and 200 stays as the tree's placing year. Items (1) and (3) are engine change orders; they go into the locked engine once Mark confirms them in the build session.
+
+## 2026-12-07 — The Syriac doorway text is mended now (Mark)
+
+**What came to Mark.** The check of the Syriac Representative block found the same faults in the world's `doorway_description` (`records/worlds/syr.yaml`), the introduction the app shows: the covenant "stayed inside the ordinary congregation instead of leaving for a monastery"; "this Christian tradition's own way of life gave way to something more official", a judgment no research row holds; and 201 and 410 given as exact.
+
+**Ruling.** Mark, to the parent coordinator: "A, mend it now". Mended under the same ruling and check as the entry block: the covenant sentence is dropped, and the closing reads "a building struck by a flood in about 201. It closes in about 410, when the bishops of the church in Persia met in council, the bishop of Nisibis among them."
+
+**A correction to two recommended lines.** The check of the four judgment lines found two of the recommended wordings wrong on the sources: Sozomen gives the songs Ephrem answered to Bardaisan's son Harmonius, and the hymn lines on the hidden and the seen come from hymns printed under Ephrem's name, not his own. Both are corrected word for word as the check gave them, keeping the meaning Mark chose.
+
+## 2026-12-07 — M17 and M18: a story's card, and a story's tier (Mark)
+
+**What came to Mark.** Items (1) and (3) of the flood page ("The first story brief: its card, a story's modern works, tier, and the Syriac tile's start", 2026-12-07), as change orders to the locked engine.
+
+**Ruling.** Mark: "take all the recommendations on the flood page" (to the parent coordinator), then, in the build session: "confirm both".
+
+**What changed.**
+- M17, `Engine/kinds/story.md`, new section "The card": a story's card is its item in the home tradition's `documentedStories`; each piece the item cannot hold becomes a listed, checked change to the home tradition's card. It sits in the story page, read now by the card and the card check, because `steps/card.md` is at its word limit.
+- M18, `Engine/kinds/story.md`, new section "The tier": the four tiers of the Construction Framework's story classification, set by the card and tested by the card check; `Engine/steps/card-check.md`, step 7 tests a story's tier against it.
+- `Engine/Rulings.md` adds M17 and M18. `Engine/Lock.md`: M18 against `steps/card-check.md` and `Rulings.md`; `kinds/story.md` is not a locked page. `python checks/replay.py`: "2 standards replay exactly as locked".
+
+## 2026-12-07 — Antioch and the flood: three calls the card checks left (Mark)
+
+**What came to Mark.** (1) Antioch's `voices[4]` gives Aurelian taking the city back from Palmyra in 272, which no research row holds; keep it, listed as not found, or keep only what the record holds. (2) The flood's card holding Africanus's "holy" Abgar (R23, R26, R27, Inferential-Thin) as an open question, against `standard/rigor.md`, which keeps such claims off the card. (3) A story's verification line had two values; the flood was checked through Cowper's English and Guidi's Latin, not the Syriac.
+
+**Ruling.** Mark, to the parent coordinator: "take all three recommendations". (1) Aurelian reads "emperor from 270 to 275, who settled the dispute by ordering the church's house given to those to whom the bishops of Italy and Rome wrote"; (2) Africanus's Abgar stays off the card; (3) a third value, "checked against the primary text in translation", which `tools/validate-census.mjs` now requires each story's verification to be one of (with a test). The map prints the value as written, so it needed no change.
 ## 2026-12-07 — The words-match check, paragraph times and the list of older recordings (Mark)
 
 **Why.** After the pronunciation work merged (PR #1946), three free items were open. Mark: "yes, start all three" (to the question whether to do the words-match check, the paragraph times for Priscillian and the Council of Arles, and the list of older recordings, with the page-regeneration step added to `Recording_Settings.md`).

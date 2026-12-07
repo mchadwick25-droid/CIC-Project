@@ -92,6 +92,28 @@ test("a council's quotations and its story's are checked like a card's", () => {
   story.forEach(e => assert.match(e, /documentedStories\[0\]\.quotationOriginals: the quotation .* has no entry/));
 });
 
+test("a tradition's story's quotations are checked like a council story's", () => {
+  const TRADITION = "greek-apologists-second-century";
+  const give = (bad) => (card, m) => {
+    const s = structuredClone(census.movements.find(x => x.id === NICAEA).documentedStories[0]);
+    s.sources = [...new Set(s.quotationOriginals.flatMap(q => [q.file, q.englishFile]).filter(Boolean))].map(file => ({ work: "a work", file }));
+    if (bad) s.quotationOriginals[0].printed = "words the file does not hold";
+    m.documentedStories = [...(m.documentedStories ?? []), s];
+  };
+  assert.deepEqual(errorsFor(give(false), TRADITION), []);
+  const errs = errorsFor(give(true), TRADITION);
+  assert.equal(errs.length, 1);
+  assert.match(errs[0], /documentedStories\[\d+\]\.quotationOriginals\[0\]\.printed .*does not stand in/);
+});
+
+test("a story's verification line is one of three, translation included", () => {
+  const set = v => (card, m) => { m.documentedStories[0].verification = v; };
+  assert.deepEqual(errorsFor(set("checked against the primary text in translation"), NICAEA), []);
+  const errs = errorsFor(set("checked somewhere"), NICAEA);
+  assert.equal(errs.length, 1);
+  assert.match(errs[0], /documentedStories\[0\]\.verification must be one of/);
+});
+
 test("a council's how-it-worked lines must be non-empty strings", () => {
   const errs = errorsFor(co => { co.howItWorked.push(""); }, NICAEA);
   assert.equal(errs.length, 1);
