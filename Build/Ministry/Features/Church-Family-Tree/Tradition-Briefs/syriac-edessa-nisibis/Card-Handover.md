@@ -91,7 +91,6 @@ Four works named below stand behind no sentence of the brief and are card items:
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
 | about 201 | November of the year 513 of the Greeks | counted from the Greek era | R28 |
-| in those years (Philip, after the flood of about 201) | none given | Bardaisan's old age | R148 |
 | under the emperor Licinius | the month Ab of the year 620 of the Greeks | the reign; the year is the Acts' own | R41 |
 | about 313 | the year 624 of the Greeks | counted from the Greek era | R30 |
 | about 370 | the year 681 of the Greeks | counted from the Greek era | R37 |

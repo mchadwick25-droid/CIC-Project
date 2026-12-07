@@ -334,38 +334,38 @@
    ]
   },
   {
-   "when": "Early 200s",
+   "when": "Date unknown",
    "headline": "Philip, a disciple of Bardaisan, writes at Edessa what Christians there believe and do",
    "witness": "The Book of the Laws of Countries, by Philip, a disciple of Bardaisan. Ephrem's church later opposed Bardaisan's circle.",
    "lines": [
     {
-     "when": "Early in the 200s",
-     "text": "Philip tells of a visit to their brother Shemashgram, where Bardaisan came and found them. He calls Bardaisan an old man, famous for his learning.",
-     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml line 67912; Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69036-69037",
-     "note": "Worked out from Bardaisan's old age."
+     "when": "date unknown",
+     "text": "Philip tells of a visit to their brother Shemashgram, where Bardaisan came and found them. A passage printed after the book's end, by a writer it does not name, calls Bardaisan an old man, famous for his learning.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml line 67912; passage after the Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69036-69037",
+     "note": "The book gives no year. Bardaisan is alive and speaking in it."
     },
     {
-     "when": "Early in the 200s",
+     "when": "date unknown",
      "text": "One dialogue in the book asks why a God who is one and made people did not make them unable to do wrong. Another passage says human freedom is not forced by the seven planets, and can resist them if they press on it.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67922-67925; Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68994-68997"
     },
     {
-     "when": "Early in the 200s",
+     "when": "date unknown",
      "text": "Philip writes of the new people Christ planted in every land at his coming: wherever they are, they are all called by Christ's one name.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68966-68969"
     },
     {
-     "when": "Early in the 200s",
+     "when": "date unknown",
      "text": "Christians meet on the first day of the week and fast on set days.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68969-68976"
     },
     {
-     "when": "Early in the 200s",
+     "when": "date unknown",
      "text": "At Edessa, Christians do not kill wives or sisters who commit sexual wrong. They withdraw from them and leave them to God's judgment.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68982-68984"
     },
     {
-     "when": "Early in the 200s",
+     "when": "date unknown",
      "text": "The book says men in Syria and at Edessa used to castrate themselves for the goddess Tharatha. When King Abgar became a believer, he ordered the hand cut off anyone who did it, and no one in Edessa does it now.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68959-68965",
      "note": "The old books do not agree on when an Abgar became a believer. The founding book sets it in Jesus' lifetime, and the Acts of Sharbil and Barsamya show a pagan Abgar at Edessa's festival.",
@@ -571,7 +571,7 @@
      "when": "date unknown",
      "text": "Jerome adds that Jacob, bishop of Nisibis, is well known, and that at his prayers the city was often freed from danger.",
      "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 45324-45325",
-     "note": "Jerome, Theodoret, Philostorgius and later chronicles give the rescue to Jacob's prayers. Ephrem sets a different bishop in each siege. Later chronicles add Ephrem's prayers.",
+     "note": "Jerome, Theodoret and later chronicles give the rescue to Jacob's prayers. Philostorgius says Jacob showed the citizens what to do and fought with a firm hope in God. Ephrem sets a different bishop in each siege. Later chronicles add Ephrem's prayers.",
      "confidence": "Contested"
     },
     {
@@ -674,7 +674,7 @@
      "when": "date unknown",
      "text": "Under the second bishop, Babu, the church opens its purse and pays to free captives.",
      "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14808-14810, 15397-15398",
-     "note": "The printed English spells his name \"Babes.\" Its translator gives Babu."
+     "note": "The printed English spells his name \"Babes\" in this hymn and \"Babu\" in another."
     },
     {
      "when": "date unknown",
@@ -995,7 +995,7 @@
     },
     {
      "when": "379",
-     "text": "Eulogius becomes bishop in the year Theodosius becomes emperor, and builds the house of Mar Daniel. Theodoret says Meletius ordained him to the pastorate of Edessa.",
+     "text": "Eulogius becomes bishop in the year Theodosius becomes emperor, and builds the house of Mar Daniel. Theodoret says Meletius is reported to have ordained him to the pastorate of Edessa.",
      "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 111; Theodoret, Church History, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 15589-15591",
      "confidence": "Widely Accepted"
     }
@@ -1148,9 +1148,9 @@
   "The flood and the church. The Chronicle of Edessa dates the flood to November of the year 513 of the Greeks, which is about 201. Cowper's English says the waters destroyed the temple of the church. Guidi's Latin says they burst into its nave, the part where the people stood.",
   "The one-book gospel. Only Edessa's founding book has the church reading the Diatessaron, and no old line places it at Nisibis or across the whole period. Its date is unknown. The word itself is the St Petersburg manuscript's reading, which confirms the first editor's guess at an unclear word.",
   "Habib's writer and year. The Acts name Theophilus as the writer and say he copied them out. The year 620 of the Greeks is the Acts' own. A later Byzantine telling agrees only that Habib died under Licinius.",
-  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water. He says Jacob prayed inside the church while the wall was built up again. He says too that, at Ephrem's request, Jacob climbed a tower and called down mosquitoes and gnats. The wonders are his. Ephrem's own hymn on the bishops says the city's first priest was dead and buried within her, his body a wall for the city. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's hymns set a different bishop in each of the three sieges and give the rescue to God. Jerome, Philostorgius and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's.",
+  "Whether Jacob lived through the sieges. Theodoret, writing about a century later, says the Persians dammed the river Mygdonius and broke the wall with its water. He says Jacob prayed inside the church while the wall was built up again. He says too that, at Ephrem's request, Jacob climbed a tower and called down mosquitoes and gnats. The wonders are his. Ephrem's own hymn on the bishops says the city's first priest was dead and buried within her, his body a wall for the city. The Chronicle of Edessa puts Jacob's death in the year 649 of the Greeks, before the later sieges. Ephrem's hymns set a different bishop in each of the three sieges and give the rescue to God. Jerome and later chronicles credit Jacob's prayers, and the later chronicles add Ephrem's. Philostorgius says Jacob showed the citizens what to do.",
   "When the sieges came. Jerome sets the first in the first year of Constantine's sons and the second in their ninth, and names the third only in passing. His copies differ on the years. Ephrem's hymn calls the last the city's third peril and gives no year.",
-  "Babu or Babes. The printed English spells the name of Nisibis's second bishop Babes. Its translator gives Babu.",
+  "Babu or Babes. The printed English spells the name of Nisibis's second bishop Babu in one hymn and Babes in another.",
   "Barses and Eulogius. Sozomen calls them bishops of no city. The Chronicle of Edessa, Theodoret and Basil make Barses bishop of Edessa and Eulogius bishop after him.",
   "Why Julian passed Edessa by. Sozomen says from hatred of a people who had long professed Christianity. Theodoret says because the city was adorned with the grace of true religion.",
   "Whether the whole city was Christian. Eusebius says the whole city of the Edessenes was devoted to the name of Christ, and Sozomen says the whole city confessed the faith under Valens. These are their judgments.",
@@ -1232,7 +1232,7 @@
    "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
    "lines": "15391-15393",
    "uncertain": "Rendered from Stopford's English. The Syriac is not held.",
-   "secondReading": "same"
+   "secondReading": "minor"
   },
   {
    "modern": "My virgins with their fasting, my chaste ones in sackcloth!",
@@ -1241,7 +1241,7 @@
    "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
    "lines": "14367-14368",
    "uncertain": "Rendered from Stopford's English. The Syriac is not held.",
-   "secondReading": "minor"
+   "secondReading": "same"
   },
   {
    "modern": "And some of us are overcome,",
@@ -1253,5 +1253,5 @@
    "secondReading": "same"
   }
  ],
- "relationsSummary": "Its see of Nisibis passed into the Church of the East. Syriac translators later carried Greek philosophy and medicine into Arabic. From there, that learning came back to Europe. Elsewhere on the tree: Bardaisan and his circle, who wrote at Edessa, are in Bardaisan of Edessa and Bardaisan and the Bardaisanites. Ephrem's own life, his famine relief and the fame of his works are in Ephrem the Syrian. The chronicle's notes on Marcion and Mani, and their teachings, are in Marcion / Marcionism and Manichaeism. Thomas's mission in India is in St. Thomas Christians of India and in Apocryphal and Pseudepigraphal Literature in Christian Transmission. The bishops of Edessa and Nisibis who signed at Nicaea are in Council of Nicaea. Aphrahat and the synod of 410 are in Persian Church of the East (early). Tatian, whose gospel the church read, and Basil's Syrian informant are in Tatian and Basil of Caesarea. The era pages hold Julian's Persian war, the treaty of 363, Edessa's walls under Diocletian, and Rabbula, bishop of Edessa after 410."
+ "relationsSummary": "Its see of Nisibis passed into the Church of the East. Syriac translators later carried Greek philosophy and medicine into Arabic. From there, that learning came back to Europe. Elsewhere on the tree: Bardaisan and his circle, who wrote at Edessa, are in Bardaisan of Edessa and Bardaisan and the Bardaisanites. Ephrem's own life, his famine relief and the fame of his works are in Ephrem the Syrian. The chronicle's notes on Marcion and Mani, and their teachings, are in Marcion / Marcionism and Manichaeism. Thomas's mission in India is in St. Thomas Christians of India and in Apocryphal and Pseudepigraphal Literature in Christian Transmission. The bishops of Edessa and Nisibis who signed at Nicaea are in Council of Nicaea. Aphrahat and the synod of 410 are in Persian Church of the East (early). Tatian, whose gospel Edessa's founding book has the church reading, and Basil's Syrian informant are in Tatian and Basil of Caesarea. The era pages hold Julian's Persian war, the treaty of 363, Edessa's walls under Diocletian, and Rabbula, bishop of Edessa after 410."
 }
