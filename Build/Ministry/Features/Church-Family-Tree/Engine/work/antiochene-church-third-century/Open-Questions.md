@@ -78,3 +78,5 @@ The choices: A, a fourth part (part 2 Paul and his synod; part 3 what came of it
 `Fix-Check.md` opens `sentences: 18`, `not_held: 2`, `findings: 8`, `bars: 4, 5, 7, 17, 18, 21, 22`. Of the six items: "their bishop Fabius", "Through that decade" and part 1 overloaded are settled; Domninus/Domnus, Cyril and Zenobia are settled but each brought a new fault (findings 1-3); the new part 3 brought five (findings 4-8; 4 and 5 share one mend, 6 and 7 share one mend). The record is whole. As on Syriac, Mark chooses line by line: the sentence as it stands, or the checker's words.
 
 **Mark's answer (2026-12-07):** "checker on all six". Applied word for word by a Haiku hand; `Evidence.md` brought in step by a Haiku hand; both scripts clean (looks only: R99 and R102 out by weight to the card and the teaching segment). The text is locked in four parts: 439, 669, 165 and 604 words. Recording waits for Mark's word.
+
+**Recording (Mark, 2026-12-07):** "lets hold recording, we will run all the ones being finished in a bit, i need to finalize the pronunciation batches and respelling". On hold; no credits spent.

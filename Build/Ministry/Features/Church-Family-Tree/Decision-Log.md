@@ -8018,3 +8018,5 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Ruling.** Mark: "checker on all six". Applied word for word; both scripts clean. The Antioch brief is locked in four parts (439, 669, 165 and 604 words). Recording waits for his word.
 
 **For the list after the five (not acted on).** On both traditions the ordered fix after the blind reading brought new faults of its own (Syriac: rows cut for length; Antioch: eight findings, among them a fault the source check had already found coming back), so a fix past the outside check needs its own check, as both runs gave it. Total recorded tokens for Antioch: 3,489,579 (rough; the author's later runs counted by their rise).
+
+**Recording held (Mark, 2026-12-07).** "lets hold recording, we will run all the ones being finished in a bit, i need to finalize the pronunciation batches and respelling". The locked Antioch brief waits to be recorded with the other finished briefs once the pronunciation and respelling batches are final. No ElevenLabs credits spent on Antioch.
