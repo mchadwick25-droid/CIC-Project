@@ -332,12 +332,13 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| Their prophets were refused and written against, and their sayings were kept only to be answered | The elder; Apollonius; Serapion with Apolinarius; Miltiades; Gaius at Rome; Hippolytus; Firmilian; Epiphanius about 375; Jerome; Didymus (named, not read) | R11, R19, R26, R33, R38, R92, R94, R78, R99 |
-| Communities lasted for centuries, most of all in Phrygia, with their own clergy and holy place | Epiphanius about 375; Basil; Jerome at Rome; Sozomen in the fifth century; Augustine | R81, R90, R98, R99, R107, R108, R109, R110 |
-| Imperial law took their meeting houses and barred them, and Justinian moved to end them | Constantine (Eusebius); the Theodosian Code, laws of 398, 410, 428; Justinian's Novel 45; Procopius; Michael the Syrian, six centuries on; Theophanes, a later burning | R40, R114, R115, R116, R122, R119, R121, R123, R125 |
-| Their baptism was refused, and converts were baptized anew | Firmilian and the bishops at Iconium; Basil; the canons of Laodicea and Constantinople | R94, R98, R112, R113 |
+| Their prophets were refused and written against, and their sayings were kept only to be answered | The elder; Apollonius; Serapion with Apolinarius; Miltiades and Rhodo (Jerome); Clement at Alexandria; Gaius at Rome; Hippolytus; Firmilian; Hilary; Cyril; Epiphanius about 375; Didymus; Gregory of Nazianzus; Jerome; Augustine; Socrates; Isidore in the seventh century, copying Augustine | R11, R19, R26, R33, R38, R92, R94, R78, R99, R128, R131, R144, R149, R153, R157, R164, R166, R167, R168 |
+| Communities lasted for centuries, most of all in Phrygia, with their own clergy and holy place | Epiphanius about 375, with Thyatira once wholly theirs; Basil; Jerome, of a follower at Rome and of Ancyra; Sozomen in the fifth century; Augustine | R81, R90, R98, R99, R107, R108, R109, R110, R145, R148, R152 |
+| Imperial law took their meeting houses and barred them, and Justinian moved to end them | Constantine (Eusebius); the Theodosian Code, laws of 383, 398, 405, 407, 410, 415, 423 and 428: meetings barred, clergy deported, wills voided, buildings given to the orthodox; Justinian's Novel 45; Procopius; Michael the Syrian, six centuries on; Theophanes, a later burning | R40, R114, R115, R116, R158, R159, R160, R161, R162, R122, R119, R121, R123, R125 |
+| Their baptism was refused, and converts were baptized anew | Firmilian and the bishops at Iconium; Basil; the canons of Laodicea and Constantinople; the law of 405 charges them in turn with baptizing again | R94, R98, R112, R113, R162 |
 | Tertullian's books for them were read in Latin, and a group named after him lasted at Carthage until Augustine's day | Jerome; Augustine | R101, R111 |
-| Pepuza stayed their holy place, called Jerusalem | Epiphanius; Filastrius; Cyril; Michael | R80, R89, R97, R126, R123 |
+| Pepuza stayed their holy place, called Jerusalem | Epiphanius; Filastrius; Cyril; Augustine; the law of 423, which calls them Pepyzites; Michael | R80, R89, R97, R126, R155, R161, R123 |
+| Their faith about God was charged with Sabellius's error | Jerome; Sozomen, of what some thought; Socrates; Didymus, from a saying | R99, R163, R165, R128 |
 
 ## Dates, worded for the brief
 
@@ -349,7 +350,9 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | Tertullian writes for them at Carthage | "under the emperor Severus"; Against Marcion, Book I, "about 207" | Worked out from the fifteenth year of Severus (reign from 193, Widely Accepted) | "the fifteenth of the Emperor Severus"; Jerome: "the reign of the emperor Severus and Antoninus Caracalla" | R72, R102 |
 | Epiphanius writes Panarion 48 | "about 375" | Worked out from the reign of Valentinian and Valens, from 364 | "the twelfth year of Valentinian and Valens and the eighth of Gratian" | R79 |
 | Constantine's edict | "under Constantine" | Rough | — | R40 |
-| Laws of the Theodosian Code | "in 398", "in 410", "in 428" | Fixed by the Code's own dates | 4 March 398; 21 February 410; 30 May 428 | R114, R115, R116 |
+| Laws of the Theodosian Code | "in 383", "in 398", "in 405", "in 407", "in 410", "in 415", "in 423", "in 428" | Fixed by the Code's own dates | 20 June 383; 4 March 398; 12 February 405; 22 February 407; 21 February 410; 31 October 415; 9 April 423; 30 May 428 | R158, R114, R162, R159, R115, R160, R161, R116 |
+| Clement writes of the Phrygians | "at Alexandria, around 200" is not held; say "at Alexandria, in Clement's day" | Rough; no held line dates the Stromata | — | R131 |
+| Thyatira emptied into the Phrygians | "at one time"; no year | Rough. Epiphanius counts 112 years from the church's recovery to his own day; what event that counts from is a modern reading (Holl) | "after 112 years" | R152 |
 | Justinian's order and the burning in Phrygia | "under Justinian, in the sixth century" | Rough; Justinian's reign is Widely Accepted | — | R119, R121 |
 
 ## Quotes offered
