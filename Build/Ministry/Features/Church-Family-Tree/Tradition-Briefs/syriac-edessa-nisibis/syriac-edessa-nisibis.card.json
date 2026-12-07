@@ -140,7 +140,13 @@
     },
     {
      "when": "date unknown",
-     "text": "The church reads the Old and New Testaments and the Diatessaron, the four gospels woven into one. It keeps the church's feasts and its night prayers. It buries its dead in hope of the resurrection, and spends part of what it is given on the poor, the sick and the well.",
+     "text": "The Teaching of Addai, Edessa's founding story, pictures a great crowd gathering each day for prayer and for the reading of the Old and New Testament and of the Diatessaron.",
+     "reference": "Teaching of Addai, cic/texts/addai_doctrine-of-addai.txt line 65, with the editor's note on the word, line 219",
+     "note": "A later work, set in the time of the apostles."
+    },
+    {
+     "when": "date unknown",
+     "text": "The church keeps the church's feasts and its night prayers, buries its dead in hope of the resurrection, and spends part of what it is given on the poor, the sick and the well.",
      "reference": "Teaching of Addai, cic/texts/addai_doctrine-of-addai.txt line 65"
     },
     {
@@ -290,6 +296,12 @@
      "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt lines 47-63"
     },
     {
+     "when": "date unknown",
+     "text": "Tatian, who says he was born in the land of the Assyrians, makes a combination of the Gospels he calls the Diatessaron. Eusebius says it is still in the hands of some.",
+     "reference": "Eusebius, Church History IV.29.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26424-26433, 26479; Tatian, Address to the Greeks 42, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7458-7461",
+     "note": "Eusebius wrote in the fourth century."
+    },
+    {
      "when": "Late 100s",
      "text": "Eusebius reports that the bishops of Osrhoene and its cities were among those who wrote about the date of Easter.",
      "reference": "Eusebius, Church History, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31285-31291",
@@ -305,13 +317,13 @@
     {
      "when": "About 201",
      "text": "After a great and violent rain in the night, the river breaks down Edessa's western wall. King Abgar watches the water by torchlight from a tower. The flood overthrows his palace, reaches the Christians' church, and kills more than two thousand people, many of them asleep.",
-     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 53; Chronicle of Edessa, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 635-636",
+     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 53; Chronicle of Edessa, Latin, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 635-636",
      "note": "Worked out from the chronicle's own date, November of \"the year 513\" of the Greeks. Cowper's English says the waters destroyed the temple of the church. Guidi's Latin says they burst into its nave, the part of the church where the people stood."
     },
     {
      "when": "at the time",
      "text": "The city's scribes record the flood and the king's command, and the keepers of the archives store the record.",
-     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 53"
+     "reference": "Chronicle of Edessa 8, cic/texts/chronicle-of-edessa_cowper.txt line 59"
     },
     {
      "when": "date unknown",
@@ -465,40 +477,48 @@
    ]
   },
   {
-   "when": "About 337",
-   "headline": "Aphrahat writes in Persia for the solitaries, the sons of the covenant and the virgins",
-   "witness": "Aphrahat, writing in Persia, across the border from Nisibis. He names no city.",
+   "when": "\"the six hundred and forty-eighth year\" of Alexander",
+   "headline": "Aphrahat, a teacher in Persia, writes to the men and women vowed to God",
+   "witness": "Aphrahat, in his own letters",
    "lines": [
     {
-     "when": "About 337",
-     "text": "Aphrahat writes the first ten of his Demonstrations in \"the six hundred and forty-eighth year of the kingdom of Alexander.\"",
-     "reference": "Aphrahat, Demonstrations, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28556-28558",
-     "note": "Demonstrations 6 and 7 are among the first ten. He wrote in Persia and names no city."
+     "when": "\"the six hundred and forty-eighth year\" of Alexander",
+     "text": "Aphrahat writes the first ten of his letters.",
+     "reference": "Aphrahat, Demonstration XXII.25, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28554-28561"
     },
     {
-     "when": "About 337",
+     "when": "date unknown",
      "text": "In Demonstration 6 he writes for the solitaries, the sons of the covenant, the virgins and the holy ones.",
      "reference": "Aphrahat, Demonstrations, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25962-25964",
-     "note": "Gwynn's English prints monks where Parisot's Latin has sons of the covenant. The Syriac is not readable in the held scan."
+     "note": "Gwynn's English prints monks where Parisot's Latin has sons of the covenant. The Syriac is not readable in the held scan. Aphrahat wrote in Persia and names no city."
     },
     {
-     "when": "About 337",
-     "text": "He says that if a man under the vow wants a woman under the same vow to live with him, it is better for him to marry openly. Women under the vow should live with women, and men with men.",
+     "when": "date unknown",
+     "text": "Before baptism, Aphrahat writes, the church's preachers are to warn all in the covenant of God, and the young men and women who choose a life unmarried and holy. Those who mean to marry are to marry before baptism.",
+     "reference": "Aphrahat, Demonstration VII.20-21, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 57; Latin, cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt lines 21939-21942"
+    },
+    {
+     "when": "date unknown",
+     "text": "Aphrahat writes that the vowed keep watch and sing psalms and pray, give their goods to the poor, and live apart from the other sex. A vowed man who wants a vowed woman to live with him should rather marry openly.",
+     "reference": "Aphrahat, Demonstration VI.1-4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25803-25808, 25835-25846"
+    },
+    {
+     "when": "date unknown",
+     "text": "Women under the vow should live with women, and men with men.",
      "reference": "Aphrahat, Demonstrations, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25846"
     },
     {
-     "when": "About 337",
+     "when": "date unknown",
      "text": "His rule asks them to be eager in fasting and prayer, warm in the love of Christ, humble, gentle and wise. They should not lend money for interest, and they should be glad to give to the poor when they have something.",
      "reference": "Aphrahat, Demonstrations, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25964-25999"
     },
     {
-     "when": "About 337",
-     "text": "In Demonstration 7 he says preachers should warn the covenant of God before baptism. Whoever has set his heart on marriage should marry before baptism, so that he does not fall in the battle and be killed.",
-     "reference": "Aphrahat, Demonstrations, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 57",
-     "note": "Who \"the covenant of God\" means here is not settled by the held text."
+     "when": "date unknown",
+     "text": "Aphrahat gives a daughter of the covenant, a vowed woman, the words to answer a vowed man who asks her to live with him and serve him. She is to say she is promised to a royal husband, and serves him.",
+     "reference": "Aphrahat, Demonstration VI.7, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25948-25953; Latin, cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt lines 18126-18134"
     },
     {
-     "when": "About 337",
+     "when": "date unknown",
      "text": "He writes that some in his day choose to be solitaries, sons of a covenant, and the adversary fights to lead them back to the nature they freely left. Some of us, he says, are vanquished.",
      "reference": "Aphrahat, Demonstrations, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 62",
      "note": "Parisot's Latin of this passage has the solitary and religious life, and chastity, without the covenant."
@@ -511,10 +531,9 @@
    "lines": [
     {
      "when": "date unknown",
-     "text": "Theodoret says Nisibis, also called Antiochia Mygdonia, lies on the border of the Persian and Roman realms.",
-     "reference": "Theodoret, Church History, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11065-11067",
-     "note": "Theodoret wrote about a century later.",
-     "confidence": "Widely Accepted"
+     "text": "Nisibis lies on the border between Persia and Rome.",
+     "reference": "Theodoret, Church History II.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11065-11067",
+     "note": "Theodoret wrote about a century later."
     },
     {
      "when": "date unknown",
@@ -525,9 +544,8 @@
     {
      "when": "\"the year 649\" of the Greeks",
      "text": "Jacob, bishop of Nisibis, dies.",
-     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 77",
-     "note": "The Chronicle of Edessa gives this year. Theodoret has Jacob alive and praying in a siege, and Ephrem sets a different bishop in the third siege. The old sources differ on whether Jacob lived through any of them.",
-     "confidence": "Contested"
+     "reference": "Chronicle of Edessa 17, cic/texts/chronicle-of-edessa_cowper.txt line 77",
+     "note": "The old sources differ on whether Jacob lived through the siege."
     },
     {
      "when": "In the first year of Constantine's sons",
@@ -557,25 +575,10 @@
      "confidence": "Contested"
     },
     {
-     "when": "In one of the sieges",
-     "text": "Theodoret says the Persians dammed the river Mygdonius upstream and launched its water against the wall like an engine.",
-     "reference": "Theodoret, Church History, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11143-11147",
-     "note": "Theodoret wrote about a century later. Ephrem's hymn speaks of the flood against the walls.",
-     "confidence": "Widely Accepted"
-    },
-    {
-     "when": "In the same siege",
-     "text": "Theodoret says the next day the king found the wall built up again on both sides. He says Jacob, praying within the church, filled the troops and townspeople with courage.",
-     "reference": "Theodoret, Church History, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11158-11160",
-     "note": "A wonder, in Theodoret's voice. The Chronicle of Edessa has Jacob dead before this siege.",
-     "confidence": "Contested"
-    },
-    {
-     "when": "In the same siege",
-     "text": "Theodoret says that, at Ephrem's request, Jacob climbed a tower and called down clouds of mosquitoes and gnats on the Persian army.",
-     "reference": "Theodoret, Church History, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11177-11178",
-     "note": "A wonder, in Theodoret's voice.",
-     "confidence": "Contested"
+     "when": "date unknown",
+     "text": "Theodoret says the Persians dammed the river and broke the walls with its water. He says Jacob prayed inside the church while the walls were built up again, and at Ephrem's request called down clouds of mosquitoes and gnats on the army.",
+     "reference": "Theodoret, Church History II.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 11124-11177",
+     "note": "Theodoret's account, written about a century later. The wonders are his."
     },
     {
      "when": "In a siege under Constantius",
@@ -605,13 +608,15 @@
    "lines": [
     {
      "when": "date unknown",
-     "text": "In a hymn for a siege, Ephrem asks God to stretch out his bow against the flood, for it has raised its waves against the walls.",
-     "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 13733-13734"
+     "text": "In a hymn for the siege, Ephrem sets the river that threatens the city beside Noah's flood, after which God set his bow over the earth as a promise. Its refrain asks God to stretch out his bow against the flood that has lifted its waves against the walls.",
+     "reference": "Ephrem, Nisibene Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 13710-13715, 13725-13734, 13746-13751",
+     "note": "Ephrem's own words."
     },
     {
      "when": "\"our third peril\"",
-     "text": "In the same hymn he asks the Lord, who rose on the third day, not to give the city over to death in its third danger.",
-     "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 13839-13840"
+     "text": "In the same hymn, Ephrem asks Christ, who rose on the third day, not to give the city over to death in its third peril.",
+     "reference": "Ephrem, Nisibene Hymn I, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 13839-13840",
+     "note": "Ephrem's own words."
     },
     {
      "when": "date unknown",
@@ -656,9 +661,9 @@
     },
     {
      "when": "date unknown",
-     "text": "Jacob, the first, is buried inside the city. Ephrem tells the towns round about to be wise like Nisibis, which laid the body within her, where it became a wall around her.",
-     "reference": "Ephrem, Nisibene Hymns, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14784-14786",
-     "note": "Theodoret says the people carried Jacob's body out in 363."
+     "text": "In a hymn on the bishops of Nisibis, Ephrem says the city's first priest, dead and buried within her, became a wall around her.",
+     "reference": "Ephrem, Nisibene Hymn XIII, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14774-14787",
+     "note": "Ephrem's own words."
     },
     {
      "when": "date unknown",
@@ -764,9 +769,15 @@
     },
     {
      "when": "363",
-     "text": "Jovian, forced by need, hands Nisibis and a great part of Mesopotamia to Sapor, king of the Persians.",
-     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 45977-45981; Philostorgius, Church History, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 294; Socrates, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 11697-11700",
-     "note": "Philostorgius, in Photius's summary, says the truce was for three years.",
+     "text": "The new emperor, his army in danger of starving inside Persia, makes peace and gives up Nisibis.",
+     "reference": "Socrates, Church History III.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 11679-11697",
+     "note": "Socrates wrote in the next century."
+    },
+    {
+     "when": "363",
+     "text": "Jerome writes that Jovian, forced by need, handed Nisibis and a great part of Mesopotamia to Sapor, king of the Persians. Philostorgius, in Photius's summary, says the truce was for three years.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 45977-45981; Philostorgius, Church History, cic/texts/philostorgius_ecclesiastical-history_walford1855.txt line 294",
+     "note": "Jerome wrote about 380, within a generation of the event.",
      "confidence": "Widely Accepted"
     },
     {
@@ -827,6 +838,12 @@
     },
     {
      "when": "date unknown",
+     "text": "In prose, Ephrem answers three rival teachers: Marcion, who taught a Stranger God apart from the Maker; Mani, who taught two Roots; and Bardaisan, who taught five Entities set in empty space. Their works and their fast are like ours, he writes, but their faith is not.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 431, 584, 606-608, 640, 917, 1205, 1605-1609",
+     "note": "Ephrem's own words, the rivals as he tells them."
+    },
+    {
+     "when": "date unknown",
      "text": "In his prose, Ephrem writes that in the rival teachings matter is an evil power, and that only in the church is this not found. He says their scriptures are not the church's. Of the Marcionites he says they pray more than Daniel, as they say, and of Mani that he drew on the speech of Beth Garmai and of Edessa. To a virgin he writes that her Bridegroom sees what is hidden.",
      "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1015; Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1541; Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1585; Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2496; Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2254"
     },
@@ -838,9 +855,9 @@
     },
     {
      "when": "date unknown",
-     "text": "Sozomen says Harmonius, Bardaisan's son, was the first to bring his native tongue under meters and musical laws, and that the Syrians still sing the same melodies. He says Ephrem, afraid the Syrians would take in Bardaisan's ideas, composed songs to the same tunes, and from then on the Syrians sang his odes.",
-     "reference": "Sozomen, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32087-32090; Sozomen, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32094-32101; Sozomen, Church History, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32101-32103",
-     "note": "Sozomen wrote about two generations later."
+     "text": "Sozomen says Bardaisan's son Harmonius put opinions of the Greek philosophers into songs. Ephrem, afraid the Syrians would take them up, wrote hymns to the same tunes by the church's teaching. From then on, Sozomen says, the Syrians sang Ephrem's hymns.",
+     "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32085-32103",
+     "note": "Sozomen wrote in the next century."
     },
     {
      "when": "date unknown",
@@ -892,10 +909,9 @@
      "confidence": "Widely Accepted"
     },
     {
-     "when": "About 373",
-     "text": "Ephrem departs from the world, on the ninth of Haziran.",
-     "reference": "Chronicle of Edessa, cic/texts/chronicle-of-edessa_cowper.txt line 103",
-     "note": "Worked out from the chronicle's own date, \"the year 684\" of the Greeks."
+     "when": "About 373, the ninth of June, \"the year 684\" of the Greeks",
+     "text": "Ephrem dies. Palladius calls him the deacon of the church of Edessa.",
+     "reference": "Chronicle of Edessa 30, cic/texts/chronicle-of-edessa_cowper.txt line 103; Palladius, Lausiac History 40, cic/texts/palladius_lausiac-history_clarke1918.txt line 471"
     }
    ]
   },
@@ -1059,15 +1075,14 @@
      "note": "Worked out from the chronicle's own date, \"the year 720\" of the Greeks."
     },
     {
-     "when": "About 410",
-     "text": "The bishops of the church in Persia meet in council at Seleucia-Ctesiphon, in the eleventh year of King Yazdgard. The acts record the king's order that the priests, the leaders and all the holy covenant may go about freely.",
-     "reference": "Synodicon Orientale, synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt line 16155; Synodicon Orientale, synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16165-16166, 17004-17009, 17049",
-     "note": "The word \"covenant\" is held in French only."
+     "when": "in the 11th year of King Yazdegerd's reign, about 410",
+     "text": "King Yazdegerd has ordered the churches his fathers destroyed to be rebuilt, the prisoners freed, and \"the priests, the leaders and all the holy covenant\" to go about freely and without fear.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16155-16166; the year worked out from the acts' own date, the eleventh year of Yazdegerd, at the Epiphany and on the first of Shebat, counting his years from August 399, lines 16155, 16412, 16422, 16211-16212"
     },
     {
-     "when": "About 410",
-     "text": "Nisibis, now inside Persia, comes second among the chief sees. Its bishop, Hosea, is the second chief bishop, over the bishops of Arzon, Qardu, Beth Zabdai, Beth Rahimai and Beth Moksaye.",
-     "reference": "Synodicon Orientale, synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 17724-17746"
+     "when": "date unknown",
+     "text": "Hosea, bishop of Nisibis, Ephrem's old city, is named second metropolitan, a bishop over the bishops of a region, and signs third, after Isaac and Marutha.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 17724-17726, 17746, 17861"
     },
     {
      "when": "About 412",
@@ -1112,6 +1127,12 @@
      "text": "The later Greek Acts of Thaddaeus say Jesus's image was printed on the linen and given to Ananias.",
      "reference": "Acts of Thaddaeus, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 53740-53741",
      "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "John of Ephesus still writes of a holy man's disciples, grown men and women, becoming readers and daughters of the covenant.",
+     "reference": "John of Ephesus, Lives of the Eastern Saints, cic/texts/john-ephesus_lives-eastern-saints-po17_brooks1923.txt lines 14150-14153",
+     "note": "John wrote in the sixth century."
     }
    ]
   }
