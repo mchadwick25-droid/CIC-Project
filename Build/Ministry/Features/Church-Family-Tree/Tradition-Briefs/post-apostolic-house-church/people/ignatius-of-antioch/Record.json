@@ -1,10 +1,14 @@
 {
   "kind": "person",
-  "parts": null,
+  "parts": 2,
   "rounds": [
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -17,7 +21,8 @@
     "seat-plan-skeptic": 80197,
     "author-write": 258862,
     "claims-check": 105686,
-    "source-check": 180268
+    "source-check": 180268,
+    "seats-six": 548512
   },
   "reported": {
     "research": 375751,
@@ -28,6 +33,7 @@
     "seat-plan-skeptic": 80197,
     "author-write": 258862,
     "claims-check": 105686,
-    "source-check": 180268
+    "source-check": 180268,
+    "seats-six": 548512
   }
 }
