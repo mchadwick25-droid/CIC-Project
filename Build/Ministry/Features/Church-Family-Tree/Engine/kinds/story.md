@@ -24,6 +24,10 @@ What happened, and what it shows of them.
 
 Nine kinds help find stories in the sources and label them once found: sacrifice, faithfulness, testimony, love in action, turning, renunciation, wonder, a church in crisis, a hard story. The plan names the one it is. The story comes first. No kind is filled to a quota, and no story is shaped to fit its kind. Martyr stories come first in the search, and hard stories are told as plainly as faithful ones.
 
+## The tier
+
+A story's tier says how it stands in its sources, in the four tiers of the Construction Framework's story classification (`Build/reference/L4-Templates/Story_Repository_Chunk_Template.md`): 1, a named author's own text; 2, a collection and the tradition that carried it; 3, a hagiographic or attributed tradition; 4, a reconstruction from several sources, which a brief never is. The card sets it from the plan's evidence, and the card check tests it.
+
 ## The telling
 
 Scene first, close to the account. Tell the one happening once, in order, and never retell the whole life around it. A martyrdom is told plainly, with no drama the record does not hold. A wonder is told as the source reports it, neither as fact nor explained away. End on the happening: its words, its end, or what came of it.

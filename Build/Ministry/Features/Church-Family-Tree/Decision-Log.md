@@ -8442,3 +8442,14 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **Ruling.** Mark, to the parent coordinator: "A, mend it now". Mended under the same ruling and check as the entry block: the covenant sentence is dropped, and the closing reads "a building struck by a flood in about 201. It closes in about 410, when the bishops of the church in Persia met in council, the bishop of Nisibis among them."
 
 **A correction to two recommended lines.** The check of the four judgment lines found two of the recommended wordings wrong on the sources: Sozomen gives the songs Ephrem answered to Bardaisan's son Harmonius, and the hymn lines on the hidden and the seen come from hymns printed under Ephrem's name, not his own. Both are corrected word for word as the check gave them, keeping the meaning Mark chose.
+
+## 2026-12-07 — M17 and M18: a story's card, and a story's tier (Mark)
+
+**What came to Mark.** Items (1) and (3) of the flood page ("The first story brief: its card, a story's modern works, tier, and the Syriac tile's start", 2026-12-07), as change orders to the locked engine.
+
+**Ruling.** Mark: "take all the recommendations on the flood page" (to the parent coordinator), then, in the build session: "confirm both".
+
+**What changed.**
+- M17, `Engine/steps/card.md`, new section "A story's card": a story's card is its item in the home tradition's `documentedStories`; each piece the item cannot hold becomes a listed, checked change to the home tradition's card.
+- M18, `Engine/kinds/story.md`, new section "The tier": the four tiers of the Construction Framework's story classification, set by the card and tested by the card check; `Engine/steps/card-check.md`, step 7 tests a story's tier against it.
+- `Engine/Rulings.md` adds M17 and M18. `Engine/Lock.md`: M17 against `steps/card.md`, M18 against `steps/card-check.md` and `Rulings.md`. `python checks/replay.py`: "2 standards replay exactly as locked".
