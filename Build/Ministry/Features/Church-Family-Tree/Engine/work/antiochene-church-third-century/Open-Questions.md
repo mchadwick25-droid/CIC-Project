@@ -46,3 +46,4 @@ Question for Mark: A, go on past the ceiling to the end (spend still recorded fo
 
 Usage reading (Mark, 2026-12-07, after the outside review came back, the hands at about 2,630,000 tokens recorded): "we are at 33%".
 Mark added: "we have been runing batches of ellenlabs pronunciation also". The threads running those batches draw on the same weekly pool, so the rise from 31% to 33% is not Antioch's alone.
+Mark clarified: "no pushing audio, but respelling names for pronunciation 200 names" — another thread was respelling about 200 names, drawing on the same weekly pool.
