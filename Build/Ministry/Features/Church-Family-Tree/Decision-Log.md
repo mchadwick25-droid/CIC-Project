@@ -7905,3 +7905,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Decided (Mark, 2026-12-07).** "both pass, commit them". `cft-website/audio/tree/priscillian.mp3` and `council-of-arles-314.mp3` and their manifest entries are committed as live recordings.
 
 **Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 518). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
+
+## 2026-12-07 — The next 200 names: batches 1 and 2 heard as written, all good (Mark)
+
+**The run.** The next 200 names and places by frequency (ordinary words, single letters and the 232 already tested removed), each as written in a short sentence, four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,765, 1,761, 1,732 and 1,766 (cap 3,800 for both voices each); charged 1,712, 1,708, 1,680 and 1,712, in all 6,812 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 19,940 credits.
+
+**Mark, 2026-12-07 (verbatim).** "batch 1 and 2 all good".
+
+**Recorded.** The 100 names of batches 1 and 2 (Lucifer, Callistus, Louis ... Athanasios, Brendan, Calvin) are listed under `asWritten` as right in both voices; the list now holds 327 names. Batches 3 and 4 (names 101 to 200) have not been heard; nothing from them is listed.
