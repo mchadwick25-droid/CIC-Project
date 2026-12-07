@@ -1,18 +1,29 @@
 {
   "kind": "person",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 375751,
     "research-check": 217259,
     "research-mend": 196637,
-    "author-plan": 187242
+    "author-plan": 187242,
+    "seat-plan-seeker": 81350,
+    "seat-plan-skeptic": 80197,
+    "author-write": 258862
   },
   "reported": {
     "research": 375751,
     "research-check": 217259,
     "research-mend": 196637,
-    "author-plan": 187242
+    "author-plan": 187242,
+    "seat-plan-seeker": 81350,
+    "seat-plan-skeptic": 80197,
+    "author-write": 258862
   }
 }
