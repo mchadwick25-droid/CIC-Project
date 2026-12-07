@@ -449,6 +449,11 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | Montanists at Rome in 385 | Jerome writes from Rome of a follower; the year 385 is the editor's heading | R145 |
 | The church's condemnation fulfilled the saying that the world cannot receive the Paraclete (in the narrator's voice) | Their answer, as Augustine reports it | R170 |
 | The Spirit, or the Paraclete, forbade church leaders to flee | Tertullian says one who knows the Spirit will hear him brand the runaways; that leaders must not flee is his own conclusion from the shepherd texts | R171 |
+| In the East, or among them all, they put out anyone who remarried | Tertullian says so at Carthage. Augustine says they count second marriages as fornication, and Jerome, at Rome, that they count the remarried as adulterers; neither says they put them out | R60, R99, R110 |
+| Opponents granted that their faith in God matched the church's (without the exception) | Hippolytus grants it, then says some of them made the Father the Son; Epiphanius grants it; Jerome calls those of his day Sabellian. Keep Hippolytus's exception | R83, R92, R99 |
+| Montanus's followers made Pepuza their seat, or kept their own Easter (in the first generation) | The patriarchs at Pepuza are Jerome's of his day, the bishop there Michael's of Justinian's, and the Easter by the sun Sozomen's of the fifth century | R99, R108, R123 |
+| They claimed the prophets of Acts; the daughters of "the evangelist" Philip | They claimed to follow Quadratus and Ammia at Philadelphia, and Philip's four daughters at Hierapolis. The elder says they cannot boast of Agabus, Judas or Silas. Proclus does not say which Philip | R24, R37, R99 |
+| They ate dry meals (as their daily food) | Two weeks of dry eating a year, Saturdays and Sundays left out | R42, R138 |
 
 ## Not for the brief
 
