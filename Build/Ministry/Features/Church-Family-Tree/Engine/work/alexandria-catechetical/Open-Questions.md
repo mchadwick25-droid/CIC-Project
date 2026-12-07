@@ -30,3 +30,9 @@ The author stopped before editing (`steps/write.md`: "If the writing shows the p
 
 **Mark's answer (2026-12-07):** "follow your recommendation for polycarp and alexandria". Alexandria stays in three parts: a fourth would mostly split part 3 and would not shorten part 1, which stays the whole picture at about 600 words; nothing is cut for length.
 - Recheck of the engine brief: OPEN (Recheck.md: not_held 1; Recheck.md: findings 7; ALARM reading grade 8.0 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)). The open findings go to the outside mend.
+
+## 4. The six lines the outside check left standing
+
+`Outside-Check.md`: sentences 17, not_held 2, findings 6, bars 2, 7, 20, 21, 22. Under `steps/outside-review.md` (The count, MARK), Mark chooses for each line the sentence as it stands or the checker's words (1.2.4, 1.4.2, 1.5.5, 1.5.6, 1.11.1, 3.6.1; the words are in `Outside-Check.md`, Findings that stand). A Haiku hand applies his choice.
+
+**Mark's answer:** waiting.

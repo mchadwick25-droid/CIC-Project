@@ -24,17 +24,17 @@ The record is lopsided: one pastoral letter of his own, his church's letter on h
 
 **Told short** (110 words at most):
 
-Early in the second century, Polycarp, bishop of Smyrna, met Ignatius of Antioch, a prisoner bound for Rome, who urged him by letter to stand firm like an anvil under the hammer. Soon the church at Philippi asked him for Ignatius's letters and his counsel. Polycarp wrote back, resting his counsel on Christ raised and coming as judge. When their elder Valens strayed, he asked the church to call him back, and he told them to keep from greed and from false teaching. His church's account of his death was copied and carried on.
+Early in the second century, Polycarp, bishop of Smyrna, met Ignatius of Antioch, a prisoner bound for Rome, who urged him by letter to stand firm like an anvil under the hammer. Soon the church at Philippi asked him for Ignatius's letters and his counsel. Polycarp wrote back, resting his counsel on Christ raised and coming as judge. When their elder Valens strayed, he asked the church to call him back, and he told them to keep from greed and from false teaching. He was put to death at Smyrna, and his church's account of it was copied and carried on.
 
-**Rows** (numbers only): R1, R2, R3, R6, R12, R22, R23, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R41, R74, R76, R90, R91, R119, R124, R125, R126, R134, R144, R145
+**Rows** (numbers only): R1, R2, R3, R6, R8, R12, R22, R23, R25, R26, R27, R28, R31, R32, R33, R34, R35, R36, R38, R41, R68, R74, R76, R90, R91, R119, R124, R125, R126, R134, R144, R145
 
 ## Part 2: Rome and Irenaeus
 
 **Told short**:
 
-In Rome, Polycarp and Anicetus, its bishop, could not agree on how to keep Easter, yet they shared the Lord's Supper and parted in peace. Decades later Irenaeus recalled that peace to Victor of Rome. Irenaeus said Polycarp turned many back from false teachers and answered Marcion sharply. As a boy Irenaeus had heard him teach, and he remembered how Polycarp recalled John and others who had seen the Lord.
+Polycarp came to Rome in the second century, when Anicetus was bishop there. They could not agree on how to keep Easter, yet they shared the Lord's Supper and parted in peace. Irenaeus said Polycarp turned many back from false teachers and answered Marcion sharply. As a boy Irenaeus had heard him teach, and he remembered how Polycarp recalled John and others who had seen the Lord. Decades later Irenaeus reminded Victor of Rome of that peace.
 
-**Rows** (numbers only): R8, R9, R10, R11, R13, R14, R15, R16, R17, R18, R19, R22, R24, R45, R76, R84, R85, R86, R87
+**Rows** (numbers only): R8, R9, R10, R11, R13, R14, R15, R16, R17, R18, R19, R22, R24, R45, R76, R84, R85, R86, R87, R88
 
 ## Part 3: The stadium at Smyrna
 
@@ -46,11 +46,11 @@ Polycarp was very old when the crowd at Smyrna's games called for him. His peopl
 
 ## Across the brief
 
-**Opening** (the moment in a line, with row numbers): part 1, Polycarp meeting Ignatius and Ignatius's anvil letter (R6, R119, R124); part 2, Rome under Anicetus and the Easter peace (R13–R16); part 3, the crowd calling "Find Polycarp!" at the games (R49).
+**Opening** (the moment in a line, with row numbers): part 1, Polycarp meeting Ignatius and Ignatius's anvil letter (R6, R119, R124); part 2, Polycarp in Rome under Anicetus and the Easter peace (R13–R16); part 3, the crowd calling "Find Polycarp!" at the games (R49).
 
 **Quotes** (row number, and its job in a few words): R124 the anvil, a friend's counsel; R38 "call them back", his mercy; R33 "antichrist", "firstborn of Satan", his charge against false teaching; R19 his answer to Marcion; R11 his cry in old age; R49 and R5 the crowd's cries; R55 "God's will be done"; R60 his reply to the crowd; R1 eighty-six years, his King; R61 "I am a Christian"; R62 the fire and the judgment; R71 his bones; R98 the day, named at Smyrna.
 
-**Ending** (in a line, with row numbers): part 1, his church's account of his death copied and carried on (R74, R76); part 2, his cry in old age as Irenaeus heard it (R11); part 3, the Smyrna account that dates an arrest to his day (R98).
+**Ending** (in a line, with row numbers): part 1, his death at Smyrna and the account of it carried on (R68, R74, R76); part 2, Irenaeus reminding Victor of the peace (R86, R87); part 3, the Smyrna account that dates an arrest to his day (R98).
 
 **Out, and where it goes**
 
