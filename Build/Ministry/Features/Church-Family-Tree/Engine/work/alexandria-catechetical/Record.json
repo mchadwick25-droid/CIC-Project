@@ -10,7 +10,10 @@
     "author": 183890,
     "seat-teacher": 81048,
     "seat-pastor": 80985,
-    "seat-seeker": 81314
+    "seat-seeker": 81314,
+    "seat-scholar": 81637,
+    "seat-reassessing": 81751,
+    "seat-skeptic": 82033
   },
   "reported": {
     "research": 247050,
@@ -19,6 +22,9 @@
     "author": 183890,
     "seat-teacher": 81048,
     "seat-pastor": 80985,
-    "seat-seeker": 81314
+    "seat-seeker": 81314,
+    "seat-scholar": 81637,
+    "seat-reassessing": 81751,
+    "seat-skeptic": 82033
   }
 }
