@@ -223,3 +223,21 @@ def test_apply_movement_updates_removes_a_field_in_the_middle_and_at_the_end(tmp
     movements = atlas_html.read_movements(path)
     assert "why" not in movements[0] and movements[0]["sources"][0]["work"] == "Top-level Source"
     assert movements[1]["why"] == "Movement B's why."
+
+
+def test_write_stories_replaces_the_stories_array_and_leaves_the_movements(tmp_path):
+    path = tmp_path / "atlas.html"
+    path.write_text(FIXTURE.replace("\n};", ',\n "stories": [\n  {\n   "id": "story-a"\n  }\n ]\n};', 1), encoding="utf-8")
+    assert atlas_html.read_stories(path) == [{"id": "story-a"}]
+    story = {"id": "story-a", "text": "Told \u201cin full\u201d."}
+    assert atlas_html.write_stories(path, [story]) is True
+    assert atlas_html.read_stories(path) == [story]
+    assert atlas_html.write_stories(path, [story]) is False
+    assert atlas_html.read_movements(path)[0]["id"] == "movement-a"
+
+
+def test_read_stories_of_a_page_without_the_key_is_empty(tmp_path):
+    path = _write_fixture(tmp_path)
+    assert atlas_html.read_stories(path) == []
+    assert atlas_html.write_stories(path, []) is False
+    assert path.read_text(encoding="utf-8") == FIXTURE
