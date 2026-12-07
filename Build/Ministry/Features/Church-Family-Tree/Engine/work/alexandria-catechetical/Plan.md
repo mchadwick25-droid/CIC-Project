@@ -16,11 +16,11 @@ Record shares count Their own weight in Research.md (88 rows); brief shares coun
 | Persecution and martyrdom | 16% (14) | 17% |
 | Daily life, generosity, care of the sick, worship | 10% (9) | 33% |
 | Belief about the Son | 2% (2) | 0% |
-| Conflict inside the church | 3% (3) | 0% |
+| Conflict inside the church | 6% (6) | 0% |
 | Succession of teachers and bishops | 11% (10) | 5% |
 | What came of them (the research's seven lines, heaviest first, from Origen's writings read and translated) | 7 lines | 2% |
 
-The brief's daily-life share runs past the record's. Most of that share (part 2) stands on sentences no row of today's research holds.
+The brief's daily-life share runs past the record's; part 2 now stands on rows.
 
 Lopsided, said once in part 1: a few teachers and bishops wrote what survives; ordinary believers appear as the taught, the martyred and the nursed.
 
@@ -30,19 +30,19 @@ Lopsided, said once in part 1: a few teachers and bishops wrote what survives; o
 
 **Told short** (110 words at most, the people as the subject): Late in the second century, Christians in Alexandria went looking for teachers. Clement found one hidden away in Egypt and wrote down what he heard, because he believed Christ, God's Word, first urges people on, then trains them, then teaches them. When persecution drove the teachers away, pagans still came to the young Origen to hear, and some of those learners died for it. After a storm in the church Origen left, but his pupils went on to lead it as bishops. Under the bishop Dionysius, believers faced riots and exile. When plague came, they nursed the sick and died beside them.
 
-**Rows** (numbers only): R85, R46, R16 (opening); R17, R18, R47, R48, R25, R49, R88, R52 (center); R66; R2, R1, R3, R4, R6, R7, R8; R26, R27, R29; R53, R109, R54; R55.
+**Rows** (numbers only): R85, R46, R16 (opening); R17, R18, R47, R48, R119, R25, R49, R88, R52 (center); R66; R2, R1, R3, R4, R6, R7, R8; R26, R27, R110, R111, R112, R29; R53, R109, R54, R113; R114, R115; R55; R116, R117, R118.
 
 ## Part 2: Festival all life long
 
 **Told short:** Believers in Alexandria learned that Christ trains the whole of life, because he is training it for life without end. So they were told to eat in order to live, and to name one price at market, since the truth was worth more than the sale. Men and women stood under one master, in one church. Their teacher defended marriage against people who hated the body, and later voices honoured virgins too. Asked about fasting and married couples, a bishop answered as a brother talking things over. They called prayer talking with God, and kept festival wherever they worked: in the field, on the ship, even in prison.
 
-**Rows** (numbers only): R48, R17, R18, R16; R50; R21; R57.
+**Rows** (numbers only): R48, R17, R18, R123, R16; R119, R50, R120; R121, R122; R124, R125; R21; R126, R127, R128, R129, R81; R130, R131; R133, R132, R134, R135, R136; R57.
 
 ## Part 3: Beneath the letter
 
 **Told short:** Many believers in Alexandria feared Greek philosophy, as children fear masks. Their teachers answered that it had led the Greeks toward Christ. So they read the philosophers, and even the heretics, to answer the people who came to them with questions. Learners came from morning to evening, so beginners and the advanced were taught apart, women alongside men. They kept the teaching handed down from the apostles, and worked at the questions the apostles left open. They read Scripture in layers, like a person's body, soul and spirit. When village churches read it as promising a kingdom on earth, they sat with their bishop three days and argued it out.
 
-**Rows** (numbers only): R49, R16; R67, R68, R10, R69; R22, R75, R74, R52; R51, R92; R94, R25; R30, R33, R34, R35, R31, R36.
+**Rows** (numbers only): R137, R138, R49, R16; R67, R68, R10, R69; R22, R75, R74, R52; R51, R92, R139, R140, R141, R94, R25; R142, R30, R33, R34, R35, R31, R36; R143.
 
 ## Across the brief
 
@@ -57,7 +57,7 @@ Lopsided, said once in part 1: a few teachers and bishops wrote what survives; o
 - R25: Scripture read in layers (part 3).
 - R35: how the Arsinoe dispute was held (part 3).
 
-**Ending:** part 1 on Peter's death (no row today); part 2 on suffering made festival (R57); part 3 on Athanasius, Scripture and a pure life (no row today).
+**Ending:** part 1 on Peter's death (R118); part 2 on suffering made festival (R57); part 3 on Athanasius, Scripture and a pure life (R143).
 
 **Out, and where it goes**
 
@@ -80,6 +80,6 @@ Lopsided, said once in part 1: a few teachers and bishops wrote what survives; o
 
 **To the card** (a few words each, with rows):
 
-Eusebius's informants (R5); "school" as his word (R10, R39); Pantaenus's India journey (R45); the bee as Pantaenus, a guess (R46); Ammonius (R77); Achillas and Pierius (R14, R82); Rufinus's smoothing (R51, R92); the History of the Patriarchs (R103, R105); Dionysius alone on Nepos and Coracion (R30-R36).
+Eusebius's informants (R5); "school" as his word (R10, R39); Pantaenus's India journey (R45); the bee as Pantaenus, a guess (R46); Ammonius (R77); Achillas and Pierius (R14, R82); Rufinus's smoothing (R51, R92); the History of the Patriarchs (R103, R105, R112); Dionysius alone on Nepos and Coracion (R30-R36).
 
-**Flags for Mark:** Thirty-five sentences of the brief, most of part 2 and the Libya and Peter sentences, stand on no row of today's Research.md; each is marked "none" in Evidence.md with its old row.
+**Flags for Mark:** One sentence, part 1 paragraph 3's first, stands on no row (a judgment on the surviving record, Census leads). "Around 200" for Clement is on Do not say.

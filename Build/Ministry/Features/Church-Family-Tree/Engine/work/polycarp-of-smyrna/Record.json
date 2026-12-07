@@ -29,7 +29,8 @@
     "eseat-reassessing": 83212,
     "eseat-skeptic": 83470,
     "eseat-scholar": 84014,
-    "claims-engine": 113003
+    "claims-engine": 113003,
+    "source-engine": 201957
   },
   "reported": {
     "research": 256380,
@@ -52,6 +53,7 @@
     "eseat-reassessing": 83212,
     "eseat-skeptic": 83470,
     "eseat-scholar": 84014,
-    "claims-engine": 113003
+    "claims-engine": 113003,
+    "source-engine": 201957
   }
 }
