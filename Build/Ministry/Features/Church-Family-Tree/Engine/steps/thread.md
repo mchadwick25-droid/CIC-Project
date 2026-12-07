@@ -24,4 +24,8 @@ Keep each hand's short reply and each script's printed lines, and nothing else. 
 
 ## The brief's folder
 
-Every brief is made in its own folder in `../Tradition-Briefs/`, written `<folder>` in the steps. A tradition has its own folder, holding its parts and its card. Its people, stories and councils sit inside it, in `people/`, `stories/` and `councils/`, one folder each. A person who belongs to more than one tradition sits in the tradition the census gives them.
+Every brief is made in its own folder, written `<folder>` in the steps, in `../` and then its library:
+
+- A tradition: `Tradition-Briefs/<tradition>/`, holding its parts and its card. Its people and stories sit inside it, in `people/` and `stories/`, one folder each. A person in more than one tradition sits in the tradition the census gives them.
+- A council, an era or a river belongs to no one tradition: `Council-Briefs/`, `Era-Briefs/` or `River-Briefs/`, one folder each.
+- A story that belongs to no one tradition: `Gap-Stories/`, one folder each.

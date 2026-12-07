@@ -699,3 +699,12 @@ def test_a_locked_file_changes_only_under_a_change_order(tmp_path, monkeypatch):
     assert rows["steps/plan.md"][1] == "M2" and rows["Rulings.md"][1] == "M2"
     (tmp_path / "steps" / "new.md").write_text("new\n", encoding="utf-8")
     assert lock.check(None) == ["steps/new.md: not in Lock.md"]
+
+
+def test_brief_folders_are_found_in_each_library_and_nowhere_else(tmp_path):
+    brief = load("check_brief")
+    for rel in ("Tradition-Briefs/syriac", "Tradition-Briefs/syriac/stories/flood", "Council-Briefs/rome-251", "Gap-Stories/abercius", "Engine/checks/replay/standards/syriac"):
+        (tmp_path / rel).mkdir(parents=True)
+        (tmp_path / rel / "Record.json").write_text("{}", encoding="utf-8")
+    found = [p.relative_to(tmp_path).as_posix() for p in brief.briefs_under(tmp_path, "Record.json")]
+    assert found == ["Council-Briefs/rome-251", "Gap-Stories/abercius", "Tradition-Briefs/syriac", "Tradition-Briefs/syriac/stories/flood"]

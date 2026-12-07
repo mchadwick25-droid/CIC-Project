@@ -1,7 +1,7 @@
 """Build the pages Mark sees, from the files alone (steps/batch.md, Mark's pages).
 
     python checks/build_page.py <out.html> <brief folder> [<brief folder> ...]
-    python checks/build_page.py --trend <out.html> <work folder>
+    python checks/build_page.py --trend <out.html> <the Church Family Tree folder>
 
 Every word on a brief's page is copied from a file in the brief's folder or
 printed by `check_brief.py`. The trend page is counted from each `Record.json`.
@@ -112,7 +112,7 @@ def build(folders: list[Path]) -> str:
 def trend(work: Path) -> str:
     """One row for each kind, counted from every `Record.json` under `work`."""
     kinds: dict[str, list[dict]] = {}
-    for path in sorted(work.rglob("Record.json")):
+    for path in (folder / "Record.json" for folder in check_brief.briefs_under(work, "Record.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         kinds.setdefault(record["kind"], []).append(record)
     head = ["Kind", "Briefs", "1 part", "2 parts", "3 parts or more", "Rounds used, in all", "Released", "To Mark", "Pulled back", "Usage, in all"]

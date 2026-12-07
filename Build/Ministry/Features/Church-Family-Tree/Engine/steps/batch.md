@@ -18,8 +18,8 @@
 1. **Sameness.** Run `checks/check_batch.py` on the batch's folders, with `--earlier` naming the folders of the kind's earlier briefs.
 2. The skeptic's seat hears the batch in a row (`steps/seats.md`).
 3. A shape shared across the batch is no fault. A repeat goes back to the author of the later brief, as a bar 17 finding, and its changed sentences are rechecked. It reaches Mark only on the trend page. No brief of the batch is released before this.
-4. **The lessons list.** `python checks/tally.py --lessons ../Tradition-Briefs > ../Tradition-Briefs/Lessons.md` lists each bar line cited in more than one brief. Mark rules on each row: a change to one line in one file, or dropped.
-5. **The waiting list:** `python checks/tally.py --waiting ../Tradition-Briefs > ../Tradition-Briefs/Waiting-List.md` (`Length.md`). Mark rules on it.
+4. **The lessons list.** `python checks/tally.py --lessons .. > ../Tradition-Briefs/Lessons.md` lists each bar line cited in more than one brief. Mark rules on each row: a change to one line in one file, or dropped.
+5. **The waiting list:** `python checks/tally.py --waiting .. > ../Tradition-Briefs/Waiting-List.md` (`Length.md`). Mark rules on it.
 
 ## Mark's pages
 
@@ -27,7 +27,7 @@ A script builds every page Mark sees, from the files alone.
 
 - `python checks/build_page.py <out.html> <folder> ...` builds the page for a brief or a batch.
 - You add one thing: `Open-Questions.md` in the brief's folder, with each question that needs his answer, from what `tally.py` printed and what a hand flagged. Describe no source in your own words. Quote Mark where you cite him.
-- `python checks/build_page.py --trend <out.html> ../Tradition-Briefs` builds the trend page from every `Record.json`.
+- `python checks/build_page.py --trend <out.html> ..` builds the trend page from every `Record.json`.
 
 Publish each page as an Artifact. Write none into the repo.
 

@@ -7,8 +7,8 @@
     python checks/tally.py <brief folder> ruling <plan|recheck>
     python checks/tally.py <brief folder> outcome <released|exception|pulled-back>
     python checks/tally.py --judged <judged folder>
-    python checks/tally.py --lessons <brief library>
-    python checks/tally.py --waiting <brief library>
+    python checks/tally.py --lessons <the Church Family Tree folder>
+    python checks/tally.py --waiting <the Church Family Tree folder>
 
 `plan` records a plan test and prints PASS or PLAN; at its last test, PASS with notes. `brief` records the one
 full check and prints PASS, MEND or MARK. `recheck` records the one narrow recheck
@@ -330,7 +330,7 @@ def judged(root: Path) -> int:
 def lessons(work: Path) -> int:
     """Print each bar line cited in more than one brief under `work`, as a table for Mark to rule on."""
     cited: dict[int, set[str]] = {}
-    for folder in sorted(p.parent for p in work.rglob("Record.json")):
+    for folder in check_brief.briefs_under(work, "Record.json"):
         found: set[int] = set()
         for name in (*SOURCE_REPORTS, "Recheck.md", "Outside-Check.md"):
             if (folder / name).exists():
@@ -349,7 +349,7 @@ def lessons(work: Path) -> int:
 def waiting(work: Path) -> int:
     """Print the waiting list from each handover's Told elsewhere rows whose home does not exist (Length.md)."""
     homes: dict[str, dict[str, list[str]]] = {}
-    for folder in sorted(p.parent for p in work.rglob("Card-Handover.md")):
+    for folder in check_brief.briefs_under(work, "Card-Handover.md"):
         told = check_record.table_after((folder / "Card-Handover.md").read_text(encoding="utf-8"), "Told elsewhere")[1:]
         research = folder / "Research.md"
         held = check_record.table_after(research.read_text(encoding="utf-8"), "Rows")[1:] if research.exists() else []
