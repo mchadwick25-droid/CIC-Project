@@ -18,8 +18,8 @@ state: admitted
 census_id: "syriac-edessa-nisibis"
 public_open: true
 package:
-  manifest_hash: "sha256:0c850b0b4eb8f87d33294a0dcd5539cde76e8c57a5d44f3fb0cac4bbbe7f7b0e"
-  location: "packages/syr/2026-12-07T20-56-14Z"
+  manifest_hash: "sha256:67499f17951258b910e86d414d31c7d5f9f936534033ae6f49ec19df79da9f64"
+  location: "packages/syr/2026-12-07T21-29-26Z"
 thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers and women's own words."
 living_tradition_flag: true
 story_placement: false
@@ -30,7 +30,7 @@ card:
   - Ephrem
   - Aphrahat
   - Jacob of Nisibis
-  summary: Between about 200 and 410, Syriac-speaking Christians lived on the border of the Roman and Persian empires, at Edessa and Nisibis. They taught the faith through hymns and symbols. Men and women of the covenant promised to stay unmarried for life. They lived in town with their families. Ephrem, a deacon, answered rival teachers by name. In the 340s, King Shapur II turned on the Christians of Persia. Bishop after bishop was killed.
+  summary: Between about 201 and about 410, Syriac-speaking Christians lived on the border of the Roman and Persian empires, at Edessa and Nisibis. They taught the faith through hymns and symbols. Ephrem, a deacon, answered rival teachers by name.
   record_holds: Rich in hymns and teaching. Thin on ordinary believers.
   topics:
   - word: Hymns and music
