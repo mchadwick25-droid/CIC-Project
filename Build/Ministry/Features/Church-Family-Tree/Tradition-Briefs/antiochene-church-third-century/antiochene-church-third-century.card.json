@@ -1,5 +1,5 @@
 {
- "shortDescription": "From about 190 to about 312, the Christians of Antioch in Syria held to the faith handed down about Christ and expected their bishops to be a pattern of it. In the 260s bishops of nearby cities, with clergy of Antioch among them, put out Antioch's own bishop, Paul of Samosata, and wrote to every church to say why.",
+ "shortDescription": "From about 190 to about 312, the Christians of Antioch in Syria held to the faith handed down to them about Christ. Bishops of nearby cities, with clergy of Antioch among them, held that a bishop must be a pattern for his people, and after years of meetings they put out Antioch's own bishop, Paul of Samosata, and wrote to every church to say why.",
  "briefSources": [
   {
    "title": "Church History and The Martyrs of Palestine, in English",
@@ -305,7 +305,7 @@
      "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42650-42662"
     },
     {
-     "when": "the 260s",
+     "when": "date unknown, at one of the synods on Paul",
      "text": "Theotecnus, bishop of Caesarea in Palestine, ordains Anatolius bishop to follow him. The synod held to consider Paul's case calls Anatolius to Antioch, and as he passes through Laodicea, Eusebius being dead, the brothers there keep him.",
      "reference": "Eusebius, Church History VII.32, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42925-42940"
     },
@@ -583,7 +583,7 @@
    "lines": [
     {
      "when": "the 350s",
-     "text": "Athanasius, writing against the Arians, says Zenobia was a Jewess and a supporter of Paul of Samosata, but did not give up the churches to the Jews for synagogues.",
+     "text": "Athanasius, writing against the Arians, says Zenobia was Jewish and a supporter of Paul of Samosata, but did not give up the churches to the Jewish people for synagogues.",
      "reference": "Athanasius, History of the Arians 71, cic/texts/npnf204_athanasius-select-works-letters.xml lines 40313-40315",
      "note": "Athanasius writes some eighty-five years after. Neither the bishops' letter nor Eusebius names Zenobia."
     },
@@ -702,7 +702,7 @@
     },
     {
      "when": "fifth century",
-     "text": "Theodoret writes that Paul of Samosata was bishop of the Antiochenes while Zenobia held rule over the region, and that Paul fell into the heresy of Artemon, thinking by this to win her favor, since she thought as the Jews did.",
+     "text": "Theodoret writes that Paul of Samosata was bishop of the Antiochenes while Zenobia held rule over the region, and that Paul fell into the heresy of Artemon, thinking by this to win her favor, since she thought as the Jewish people did.",
      "reference": "Theodoret, Compendium of Heretical Fables II.8, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 31503-31508",
      "note": "Theodoret writes some 180 years after. The motive is his, and neither the bishops' letter nor Eusebius names Zenobia."
     },
@@ -827,7 +827,7 @@
    "work": "Serapion of Antioch, letter to the church at Rhossus, in Eusebius, Church History VI.12, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "33704-33707",
-   "secondReading": "same",
+   "secondReading": "minor",
    "original": "ἡμεῖς γάρ. ἀδελφοί. xai Πέτρον καὶ τοὺς ἄλλους ἀποστόλους »ἀποδεχόμεϑα ὡς Χριστόν, τὰ δὲ ὀνόματι αὐτῶν ψευδεπίγραφα ὡς ἔμπειροι παραιτούμεϑα, γινώσκοντες ὅτι τὰ τοιαῦτα οὐ παρελά- >Bousv.",
    "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
    "originalLines": "2510-2513",
@@ -839,7 +839,7 @@
    "work": "The bishops' letter against Paul of Samosata, in Eusebius, Church History VII.30, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "42165-42168",
-   "secondReading": "same",
+   "secondReading": "minor",
    "original": "ψαλμοὺς δὲ 10 τοὺς uir εἰς τὸν κύριον ἡμῶν Ἰησοῦν Χριστὸν παύσας ὡς δὴ veo- τέρους καὶ νεωτέρων ἀνδρῶν συγγράμματα. εἰς ἑαυτὸν δὲ ἐν μέσῃ 77 ἐχχλησίᾳ τῇ μεγάλῃ τοῦ πάσχα ἡμέρᾳ ψαλμῳδεῖν γυναῖκας παρασχευάζων",
    "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
    "originalLines": "11896-11900",
@@ -886,11 +886,8 @@
    "work": "Alexander, letter to the church of Antioch, in Eusebius, Church History VI.11, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "33602-33606",
-   "secondReading": "same",
-   "original": "ἐλαφρὰ μοι καὶ κοῦφα τὰ x ς , , ^ x x - - ) »ὅεσμα ὁ χκύριος ἐποίησεν. κατὰ τὸν χαιρὸν τῆς εἱρχτῆς πυϑομένῳ - AE € - - > , x * , , ^ro aylac ὑμῶν τῶν Árrioyéov ἐχκλησίας κατὰ τὴν ϑείαν προνοιαν > ^ , ^ , 3 23.» Ἁ , d »Ασκληπιάδην τὸν ἐπιτηδειότατον xat ἀξίαν τὴν πίστιν τῆς ἐπιόχο- »πῆς ἐγχεχειρισμένον",
-   "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
-   "originalLines": "2380-2391",
-   "uncertain": "The brief's wording is made from Schwartz's Greek, which the scan prints in a badly broken state: stray marks and letters between the lines, and ἐπιτηδειότατον xat ἀξίαν τὴν πίστιν for ἐπιτηδειότατον κατ᾽ ἀξίαν τὴν πίστιν. The Greek speaks of the worth of his faith and of being entrusted with the office of bishop. McGiffert has who in regard to the true faith is eminently qualified and has undertaken the bishopric, so the brief follows the Greek and not the English print."
+   "secondReading": "minor",
+   "uncertain": "The Greek is held only in a badly broken scan (Schwartz's print, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 2380-2391), and no other print of it is held, so the English stands alone. The modern wording follows the Greek read through that scan, which speaks of Asclepiades being entrusted with the office of bishop and of the worth of his faith. McGiffert has has undertaken the bishopric and who in regard to the true faith is eminently qualified."
   },
   {
    "modern": "Lucian, a presbyter of the church at Antioch, was a man of the best kind in every way. He lived a disciplined life and was deeply trained in holy learning.",
@@ -898,7 +895,7 @@
    "work": "Eusebius, Church History IX.6, tr. A. C. McGiffert (Nicene and Post-Nicene Fathers, second series, 1)",
    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
    "lines": "48000-48020",
-   "secondReading": "same",
+   "secondReading": "minor",
    "original": "“ουχιανός τε, ἀνὴρ τὰ πάντα ἄριστος βίῳ τε ἐγχρατεῖ καὶ τοῖς ἱεροῖς μαϑήμασιν συγχε- χροτημένος, τῆς κατὰ ᾿Αντιόχειαν παροικίας πρεσβύτερος",
    "originalFile": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
    "originalLines": "17561-17563",
@@ -1022,12 +1019,14 @@
   "voices[3]": "Serapion - bishop of Antioch from about 190, who let the gospel read under Peter's name be read at Rhossus, then read it in copies from those who used it, and found much in it true to the Savior's teaching and some things added",
   "legacy, paragraph 3": "Alexander, bishop of Alexandria, wrote against Arius that Arius's teaching rivaled Paul's. He charged that Lucian, a presbyter of Antioch, had carried on Paul's teaching and kept out of communion with the bishops who judged Paul for many years. That line from Paul through Lucian to Arius is Alexander's charge in his quarrel with Arius.",
   "people[0].year": 190,
-  "people[1].year": 270,
   "documentedStories[0].title": "Lucian of Antioch, Put to Death at Nicomedia",
   "documentedStories[0].when": "about 312",
   "documentedStories[0].text, first sentences": "Lucian was a presbyter of Antioch, famed, Eusebius says, for his learning in sacred things. Jerome says that in his own day certain copies of the Scriptures still bore Lucian's name. Arius, writing to Eusebius of Nicomedia some years after Lucian's death, calls him my fellow-Lucianist, and Philostorgius, writing a century later, names Eusebius of Nicomedia, Maris, Theognis, Leontius and Antonius among Lucian's pupils.",
   "documentedStories[0].text, Eusebius sentence": "Eusebius, writing within a few years, says Lucian was brought to Nicomedia, where the emperor was staying, gave a defense of his teaching before the ruler, and was committed to prison and put to death.",
-  "documentedStories[0].text, closing sentences": "The scholar is documented; the confessor is attested; the prisoner-priest is devotion. All three belong to how Antioch remembered him, and the awkward fact that the most notorious heresy of the next century traced itself to his pupils did not stop the church from keeping his feast.",
-  "documentedStories[0].caveat": "Eusebius of Caesarea is near-contemporary but brief; Chrysostom's account of his one answer is a sermon preached at Antioch a lifetime later; the Eucharist on the chest is told only by Philostorgius. The link between Lucian and Arius's circle rests on Arius's one word fellow-Lucianist and on Philostorgius, who wrote for the party that claimed Lucian's pupils. The link between Lucian and Paul is Alexander of Alexandria's charge."
+  "documentedStories[0].text, closing sentences": "The scholar is documented; the confessor is attested; the prisoner-priest is devotion. All three belong to how he was remembered, and the fact that Arius's party traced itself to his pupils did not stop the church from keeping his feast.",
+  "documentedStories[0].caveat": "Eusebius of Caesarea is near-contemporary but brief; Chrysostom's account of his one answer is a sermon preached at Antioch a lifetime later; the Eucharist on the chest is told only by Philostorgius. The link between Lucian and Arius's circle rests on Arius's one word fellow-Lucianist and on Philostorgius, who wrote for the party that claimed Lucian's pupils. The link between Lucian and Paul is Alexander of Alexandria's charge.",
+  "floorNote": "The city's church itself is not in question.",
+  "documentedStories[0].verification": "checked directly against the primary text",
+  "documentedStories[0].modernWorks[0].note": "On the ‘Lucianist’ connection."
  }
 }
