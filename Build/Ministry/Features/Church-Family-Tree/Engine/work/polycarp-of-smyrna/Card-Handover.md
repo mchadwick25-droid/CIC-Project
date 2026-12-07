@@ -46,6 +46,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Irenaeus, *Letter to Victor of Rome* (S5) | Gaul, about 190 | A friend who heard him as a boy | The meeting with Anicetus about Easter | `anf01_apostolic-fathers-justin-irenaeus.xml` 54614-54666 |
 | Ignatius of Antioch, *Letters to Polycarp, to the Smyrnaeans, to the Ephesians* (S6) | Smyrna and Troas, early in the second century | A friend who met him and wrote to him | The anvil; the care of widows and slaves; his office as bishop | `anf01_apostolic-fathers-justin-irenaeus.xml` 6220-6223, 8466-8520, 8525-8877 |
 | Eusebius, *Church History* III.36, IV.14, V.24 (S8) | Caesarea in Palestine, early fourth century | A later writer | Ignatius's trust in him; the Easter talk with Anicetus; the same meeting in his own words | `npnf201_eusebius-church-history-life-of-constantine.xml` 20028-20100, 22841-22869, 31130-31441, 31591-31657 |
+| Jerome, *Lives of Illustrious Men* 17 (S9) | Bethlehem, about 392 | A later writer | That the letter was still read when the churches of Asia met | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 38778-38785, 39836-39855 |
 | *The Martyrdom of Pionius* 2 (S16) | Smyrna, after the persecution under Decius, about 250 | Smyrna's own account of a later martyr | The arrest dated to the birthday of Polycarp | `ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt` 20530-20539; Greek in `acta-martyrum-selecta_gebhardt1902.txt` 4800-4808 |
 
 ## Qualifications and disputes the brief left out
@@ -66,6 +67,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | "Early in the second century", for his meeting with Ignatius | Under Trajan | Worked out: Eusebius and Jerome's Chronicle put Ignatius under Trajan | R36, R41, R81 |
 | "Statius Quadratus was the Roman governor", at his death | The second day of Xanthicus, on the great Sabbath, at the eighth hour, Statius Quadratus being proconsul | Told as the church gives it, with no year: the year is Contested | R75 |
 | "Generations later, when the emperor Decius ordered Christians to sacrifice", for the Smyrna account of Pionius | The second day of the sixth month, a great Sabbath, in the persecution under Decius | Worked out: the persecution under Decius is Widely Accepted as about 250, some three generations after | R98 |
+| "Decades later", for Victor's attempt to cut off the churches of Asia and Irenaeus's letter | Victor became bishop in the tenth year of Commodus; Irenaeus wrote in the name of the brethren in Gaul | Worked out: about 190, decades after the visit to Rome | R84, R85, R86 |
+| "More than two hundred years later", for Jerome on the letter | The fourteenth year of Theodosius | Worked out from the letter's date and Jerome's | R90, R91 |
 | "In Rome", in Anicetus's time, for the Easter talk | "In the time of Anicetus"; Jerome: under Antoninus Pius | Rough: no year is told | R13, R17, R88 |
 
 ## Census leads the sources do not hold

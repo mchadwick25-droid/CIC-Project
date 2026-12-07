@@ -28,7 +28,8 @@
     "eseat-pastor": 84650,
     "eseat-reassessing": 84107,
     "eseat-seeker": 84511,
-    "eseat-skeptic": 85256
+    "eseat-skeptic": 85256,
+    "claims-engine": 113904
   },
   "reported": {
     "research": 247050,
@@ -50,6 +51,7 @@
     "eseat-pastor": 84650,
     "eseat-reassessing": 84107,
     "eseat-seeker": 84511,
-    "eseat-skeptic": 85256
+    "eseat-skeptic": 85256,
+    "claims-engine": 113904
   }
 }
