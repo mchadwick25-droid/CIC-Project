@@ -2252,105 +2252,196 @@
   },
   {
    "id": "polycarp-of-smyrna",
-   "quote": "For eighty-six years I have served him, and he has done me no wrong. How can I blaspheme my King, who saved me?",
+   "quote": "as on a rock that cannot move",
    "original": {
     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "3990-3992",
+    "lines": "8550-8552",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
   {
    "id": "polycarp-of-smyrna",
-   "quote": "Even so, they shared communion,",
-   "original": {
-    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
-    "lines": "31609-31610",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "polycarp-of-smyrna",
-   "quote": "Let the will of God be done.",
-   "original": {
-    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
-    "lines": "680",
-    "language": "Greek"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "polycarp-of-smyrna",
-   "quote": "You threaten fire that burns for an hour and soon goes out.",
+   "quote": "Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.",
    "original": {
     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "4035-4036",
+    "lines": "8649-8652",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "polycarp-of-smyrna",
-   "quote": "keep the birthday of his martyrdom,",
-   "original": {
-    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "4224-4226",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
   {
    "id": "polycarp-of-smyrna",
-   "quote": "to remember those who have already competed,",
+   "quote": "by grace you are saved, not by works",
    "original": {
     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "4226-4227",
+    "lines": "3255-3258",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
   {
    "id": "polycarp-of-smyrna",
-   "quote": "and to train and prepare those still to come.",
+   "quote": "Do not treat them as enemies,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3558-3562",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "but call them back as members who are suffering and have strayed, so that you save your whole body.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3558-3562",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "the firstborn of Satan",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3437-3439",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "I know you: the firstborn of Satan.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "39882-39884",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Good God, what times you have kept me for, that I have to put up with this!",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "54588-54592",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Away with the atheists! Find Polycarp!",
    "original": {
     "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
-    "lines": "952-953",
+    "lines": "622-623",
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?",
+   "original": {
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+    "lines": "742-746",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Hear me say it plainly: I am a Christian.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4003-4005",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
   {
    "id": "polycarp-of-smyrna",
-   "quote": "the word handed down to us from the beginning.",
+   "quote": "You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.",
    "original": {
     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "3442-3444",
+    "lines": "4035-4037",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-19_batch-6/Second_Readings.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4055-4058",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "more precious than the finest jewels",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4217-4222",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "the birthday of the blessed martyr Polycarp",
+   "original": {
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+    "lines": "4804-4807",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
