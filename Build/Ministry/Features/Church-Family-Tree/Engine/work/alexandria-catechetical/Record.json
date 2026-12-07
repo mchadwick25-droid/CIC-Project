@@ -13,7 +13,8 @@
     "seat-seeker": 81314,
     "seat-scholar": 81637,
     "seat-reassessing": 81751,
-    "seat-skeptic": 82033
+    "seat-skeptic": 82033,
+    "claims-check": 100927
   },
   "reported": {
     "research": 247050,
@@ -25,6 +26,7 @@
     "seat-seeker": 81314,
     "seat-scholar": 81637,
     "seat-reassessing": 81751,
-    "seat-skeptic": 82033
+    "seat-skeptic": 82033,
+    "claims-check": 100927
   }
 }
