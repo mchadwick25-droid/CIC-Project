@@ -7913,3 +7913,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Mark, 2026-12-07 (verbatim).** "batch 1 and 2 all good".
 
 **Recorded.** The 100 names of batches 1 and 2 (Lucifer, Callistus, Louis ... Athanasios, Brendan, Calvin) are listed under `asWritten` as right in both voices; the list now holds 327 names. Batches 3 and 4 (names 101 to 200) have not been heard; nothing from them is listed.
+
+## 2026-12-07 — The next 200 names: batches 3 and 4 heard as written, all good (Mark)
+
+**Mark, 2026-12-07 (verbatim).** "batch 3 and 4 all good". The run, settings and cost are in the entry above, "The next 200 names: batches 1 and 2 heard as written, all good".
+
+**Recorded.** The 100 names of batches 3 and 4 are listed under `asWritten` as right in both voices; the list now holds 427 names. All 200 of the next 200 names are right as written, with no respelling needed. Together with the top 200 (188 right as written in both voices, Gaul in Daniel only, and Gaul, Toledo and Melitius respelled), 400 of the most-spoken names and places have been heard. Respellings live in the table: Eusebius, Caesarea, Gaul (Alice only), Toledo and Melitius.
+
+**What this says about the rule.** The voices say almost every name right as written: of 400 tested, 3 needed a respelling and 1 more (Gaul) only in Alice. The table's working rule stands: test a name as written before respelling it.
