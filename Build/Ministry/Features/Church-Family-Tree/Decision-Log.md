@@ -7909,7 +7909,7 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 
 **Decided (Mark, 2026-12-07).** "both pass, commit them". `cft-website/audio/tree/priscillian.mp3` and `council-of-arles-314.mp3` and their manifest entries are committed as live recordings.
 
-**Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 518). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
+**Not done.** The paragraph start times for the map's "Read the brief" fold were not made: `align_tree_narration.py` needs `faster-whisper`, which is not installed where this ran (Open-Gaps 519). Nothing is published until the branch is pushed. `Brief-Kit/Recording_Settings.md` is not yet updated for the new behaviour (the table applies to both voices, numbers are spelled out, respellings are plain letters); that change waits for Mark's words.
 
 ## 2026-12-07 — The next 200 names: batches 1 and 2 heard as written, all good (Mark)
 
