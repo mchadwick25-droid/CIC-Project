@@ -12,3 +12,7 @@
 - C. The author plans again with the true length, and the plan is tested again.
 
 **Mark's answer.** (waiting)
+
+## Note: change order M9 applies to this run's plan test (2026-12-07)
+
+Relayed from the Antioch coordinator, from the CFT parent coordinator: Mark's change order M9 (a plan that fails its second plan test no longer stops for him; the author writes from it with the seats' lines as notes, and the full check tests the brief). Mark's ruling, as recorded in PR #1938 (branch `claude/engine-plan-auto`, open; not yet on `main` or on this branch): "as i review the process i dont think my input is needed for the first stop, we should be able to auto the recomondation and move on without my clicking the button." M9 applies to this run. It made no difference here: the plan passed its first test (`PASS: plan 1 of 2`).
