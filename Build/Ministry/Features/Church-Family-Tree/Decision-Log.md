@@ -7816,3 +7816,19 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "a". A story is never split. It may run to about 700 words, about 4:40, where its record holds enough to tell it well, and is never filled to reach it.
 
 **What changed.** `Length.md` (the part; nothing cut for length); `steps/plan.md` (a story's short telling, 145 words at most); `checks/tally.py` (STORY_TELLING) and `checks/check_brief.py` (STORY_WORDS, a look line past 700 for a story); `checks/test_checks.py`; `Rulings.md` (M10). Pages within their limits; 59 tests pass; 119 rulings hold their line.
+## 2026-12-07 — The tradition engine lock: version 1, with a guard (Mark, M11)
+
+**What came to Mark.** Mark: "before we do anything we need to lock in and protect the tradition engine. it is working great and i do not want to jepordize that." Choices: A, lock it with a guard that can't be skipped (the two standards brought into the main copy; today's engine as locked version 1; a lock list with an automatic check; a replay test on the standards; each other kind on its own pages); B, two separate engines; C, a ruling only.
+
+**Ruling.** Mark: "a".
+
+**What changed.**
+- The two standards' work folders join the main copy: `Engine/work/syriac-edessa-nisibis/` (from `claude/gracious-cori-ah6eqh`) and `Engine/work/post-apostolic-house-church/` (from `claude/scattered-test`), as they stood when locked.
+- `Engine/Lock.md` (new): version 1 is the engine as on `main` at a61c12fde0, with the plan-stop change (M9) in it. Every page and script under `Engine/` is listed with its fingerprint, except the work, judged and models folders and the kind pages other than the tradition's.
+- `Engine/checks/check_lock.py` (new): fails a locked file that changed, unless its line names a ruling new in `Rulings.md` in the same change.
+- `Engine/checks/replay.py` and `Engine/checks/replay/` (new): reruns `check_brief.py`, `check_record.py` and the tally's judgement at every stage on frozen copies of both standards (`replay/standards/`). The output must match what was recorded at locking. Because the copies are frozen, a standard's own work folder can still be mended later (the close-out of the Scattered Households) without tripping the lock. `replay/sources.txt` lists the 45 Library files they cite, so CI fetches only those.
+- `.github/workflows/ci.yml`: the new job "Tradition engine lock" runs both checks on any pull request that touches the engine.
+- `Engine/README.md`: lists `Lock.md` and the two checks. Wording trimmed to stay within its 400 words; no rule changed.
+- `Engine/Rulings.md`: adds M11. `checks/test_checks.py`: two tests for the lock.
+
+The story-length change (M10, PR #1939) waited for this lock. It goes in next under its own change order, with its lines in `Lock.md` naming M10.

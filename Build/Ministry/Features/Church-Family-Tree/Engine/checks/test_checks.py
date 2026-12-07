@@ -680,3 +680,32 @@ def test_a_word_to_explain_is_listed_where_a_part_uses_it_with_no_plain_word(tmp
     (folder / "a-church.part2.txt").write_text(PLAIN + "The presbyters kept the money. " + PLAIN + "The bishop came.", encoding="utf-8")
     looks = [line for line in brief.run(folder)[1] if "gloss" in line]
     assert len(looks) == 1 and "gloss part 2: \"presbyter\"" in looks[0]
+
+
+def test_the_lock_names_what_a_tradition_run_uses():
+    lock = load("check_lock")
+    assert lock.locked("Bar.md") and lock.locked("steps/plan.md") and lock.locked("checks/replay/syriac-edessa-nisibis.txt")
+    assert lock.locked("kinds/tradition.md")
+    assert not lock.locked("Lock.md") and not lock.locked("work/x/Plan.md") and not lock.locked("kinds/story.md")
+    assert not lock.locked("checks/__pycache__/tally.cpython-311.pyc")
+
+
+def test_a_locked_file_changes_only_under_a_change_order(tmp_path, monkeypatch):
+    lock = load("check_lock")
+    (tmp_path / "steps").mkdir()
+    (tmp_path / "steps" / "plan.md").write_text("plan\n", encoding="utf-8")
+    (tmp_path / "Rulings.md").write_text("| M1 | x |\n", encoding="utf-8")
+    monkeypatch.setattr(lock, "ENGINE", tmp_path)
+    monkeypatch.setattr(lock, "LOCK", tmp_path / "Lock.md")
+    monkeypatch.setattr(lock, "RULINGS", tmp_path / "Rulings.md")
+    lock.write("V1")
+    assert lock.check(None) == []
+    (tmp_path / "steps" / "plan.md").write_text("plan, changed\n", encoding="utf-8")
+    assert lock.check(None) == ["steps/plan.md: changed without a change order (Lock.md)"]
+    (tmp_path / "Rulings.md").write_text("| M1 | x |\n| M2 | y |\n", encoding="utf-8")
+    lock.write("M2")
+    assert lock.check(None) == []
+    rows = lock.read_lock((tmp_path / "Lock.md").read_text(encoding="utf-8"))
+    assert rows["steps/plan.md"][1] == "M2" and rows["Rulings.md"][1] == "M2"
+    (tmp_path / "steps" / "new.md").write_text("new\n", encoding="utf-8")
+    assert lock.check(None) == ["steps/new.md: not in Lock.md"]

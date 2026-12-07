@@ -1,0 +1,127 @@
+# syriac-edessa-nisibis
+
+## check_brief.py
+hard limit broken: False
+part 1: 507 words, 28 sentences, mean 18.1, grade 6.7, ease 79.1 (names left out), 10 sentences with a reporting verb
+ALARM reading grade 6.7 is under 8.0: ask whether it talks down
+look  sentence of 27 words, for the source checker: In those years Philip, a disciple of Bardaisan, a teacher the church l...
+look  sentence of 30 words, for the source checker: At Edessa, Ephrem argued against the followers of Bardaisan, Marcion a...
+look  paragraph 7 has 5 sentences (target 1 to 4)
+look  pattern of three: They were to care for the poor, and to trust God, and no wall or king,
+look  pattern of three: Its people kept night prayers, buried their dead in hope of the resurr
+look  pattern of three: At Edessa, Ephrem argued against the followers of Bardaisan, Marcion a
+look  pattern of three: Sozomen, writing later, says Bardaisan's son Harmonius put Greek ideas
+part 2: 537 words, 27 sentences, mean 19.9, grade 7.5, ease 76.2 (names left out), 7 sentences with a reporting verb
+look  part 2 has 537 words (a part runs up to about 525)
+ALARM reading grade 7.5 is under 8.0: ask whether it talks down
+look  sentence of 27 words, for the source checker: Seek the lost, visit those who stray, and rejoice over those who are f...
+look  sentence of 29 words, for the source checker: The same book has the first clergy vow not to mix with the Jewish peop...
+look  sentence of 31 words, for the source checker: The first church, it says, cared for the poor and visited the sick, an...
+look  sentence of 26 words, for the source checker: When Addai died, the whole city grieved, pagans and Jewish people as w...
+look  sentence of 27 words, for the source checker: Habib, a deacon, was such a one: under the emperor Licinius he went se...
+look  sentence of 28 words, for the source checker: Hymns for Epiphany printed under Ephrem's name sing what baptism meant...
+look  sentence of 27 words, for the source checker: In one hymn by Ephrem, Satan complains that Thomas, the apostle he kil...
+look  paragraph 1 has 5 sentences (target 1 to 4)
+look  paragraph 6 has 5 sentences (target 1 to 4)
+look  pattern of three: Seek the lost, visit those who stray, and rejoice over those who are f
+look  pattern of three: He told them to read the Law, the Prophets, the Gospel, Paul's letters
+look  pattern of three: They were to keep away from fate, horoscopes and the signs of the zodi
+look  pattern of three: The first church, it says, cared for the poor and visited the sick, an
+look  pattern of three: When Addai died, the whole city grieved, pagans and Jewish people as w
+look  stock word: Only the Old Testament, the Prophets, the Gospel and the Acts were to 
+look  pattern of three: Habib, a deacon, was such a one: under the emperor Licinius he went se
+look  pattern of three: Hymns for Epiphany printed under Ephrem's name sing what baptism meant
+part 3: 383 words, 21 sentences, mean 18.2, grade 6.6, ease 80.6 (names left out), 6 sentences with a reporting verb
+ALARM reading grade 6.6 is under 8.0: ask whether it talks down
+look  sentence of 29 words, for the source checker: Yet he counted himself among them: they had all praised God in the eve...
+look  sentence of 31 words, for the source checker: Because they had scorned the two Testaments, where they could read the...
+look  sentence of 27 words, for the source checker: He praised one of the three who bore with his people in kindness and u...
+look  paragraph 5 has 5 sentences (target 1 to 4)
+look  pattern of three: In his songs Nisibis speaks: its sons were killed in the plain, and it
+look  short line with no one in it: Jacob, the first, was buried inside the city.
+look  pattern of three: Ephrem told the towns around it to be wise like Nisibis, which had lai
+look  pattern of three: He asked that the church own no wealth, and that its dead not be burie
+part 4: 431 words, 23 sentences, mean 18.7, grade 8.0, ease 71.0 (names left out), 7 sentences with a reporting verb
+ALARM reading grade 8.0 is under 8.0: ask whether it talks down
+look  sentence of 28 words, for the source checker: When Persian armies overran the land around Nisibis, Ephrem gave the c...
+look  sentence of 27 words, for the source checker: Ephrem asked Abraham, the city's fourth bishop, to teach purity to the...
+look  sentence of 27 words, for the source checker: In his day, he wrote, some chose this life for themselves, and the ene...
+look  sentence of 29 words, for the source checker: About 410 the bishops of the church in Persia met in council and named...
+look  pattern of three: Ephrem asked Abraham, the city's fourth bishop, to teach purity to the
+look  pattern of three: Sozomen, a Greek church historian writing later, names monks near Nisi
+look  pattern of three: They had no houses, ate neither bread nor meat, drank no wine, and sta
+look  pattern of three: He called them his dear solitaries, who take no wives, and the virgins
+look  pattern of three: Women under the vow, he said, should live with women, and men with men
+look  pattern of three: They begged with outstretched hands to stay, saying they could defend 
+look  pattern of three: Theodoret, writing about a century later, says they carried away the b
+look  part 1 closes: About 378 they came back and recovered it.
+look  part 2 opens (words of part one's first minute: addai, apost, book, edess, found): Seek the lost, visit those who stray, and rejoice over those who are f
+look  part 2 closes: About 394 they carried the coffin they held to be Thomas's into his gr
+look  part 3 opens (words of part one's first minute: borde, held, nisib, persi): Three times under the emperor Constantius the Persians besieged Nisibi
+look  part 3 closes: He asked that the church own no wealth, and that its dead not be burie
+look  part 4 opens (words of part one's first minute: city, god, nisib, persi): When Persian armies overran the land around Nisibis, Ephrem gave the c
+look  part 4 closes: About 410 the bishops of the church in Persia met in council and named
+look  phrase used again in part 2 (book the teaching of addai): No one knows when this book, the Teaching of Addai, was written down.
+look  phrase used again in part 2 (the teaching of the apostles): Edessa's church laws, the Teaching of the Apostles, set worship and Sc
+look  phrase used again in part 2 (the prophets the gospel): Only the Old Testament, the Prophets, the Gospel and the Acts were to 
+look  phrase used again in part 4 (of rome and persia): He sang in Syriac for the Christians of Nisibis, a frontier city where
+
+## check_record.py
+look  row R186 was told in the checked brief and is not told now: out by weight, or cut for length (bar 27, 28)
+look  core row R2 is not told: weigh its leaving (bar 27, 28)
+look  core row R3 is not told: weigh its leaving (bar 27, 28)
+look  core row R13 is not told: weigh its leaving (bar 27, 28)
+look  core row R31 is not told: weigh its leaving (bar 27, 28)
+look  core row R50 is not told: weigh its leaving (bar 27, 28)
+look  core row R51 is not told: weigh its leaving (bar 27, 28)
+look  core row R52 is not told: weigh its leaving (bar 27, 28)
+look  core row R63 is not told: weigh its leaving (bar 27, 28)
+look  core row R64 is not told: weigh its leaving (bar 27, 28)
+look  core row R65 is not told: weigh its leaving (bar 27, 28)
+look  core row R87 is not told: weigh its leaving (bar 27, 28)
+look  core row R92 is not told: weigh its leaving (bar 27, 28)
+look  core row R93 is not told: weigh its leaving (bar 27, 28)
+look  core row R191 is not told: weigh its leaving (bar 27, 28)
+look  core row R194 is not told: weigh its leaving (bar 27, 28)
+look  core row R196 is not told: weigh its leaving (bar 27, 28)
+look  core row R197 is not told: weigh its leaving (bar 27, 28)
+look  core row R208 is not told: weigh its leaving (bar 27, 28)
+look  core row R209 is not told: weigh its leaving (bar 27, 28)
+look  core row R227 is not told: weigh its leaving (bar 27, 28)
+
+## tally.py judge plan
+PLAN
+seeker hears a list (bar 14)
+skeptic match is partly (bar 10)
+
+## tally.py judge brief
+MARK
+Source-Check.md: not_held 18
+Source-Check.md: findings 18
+Claims-Check.md: findings 7
+scholar hears a list (bar 14)
+teacher hears a list (bar 14)
+teacher hears a brief that talks down (bar 23)
+skeptic hears a list (bar 14)
+skeptic hears a brief that talks down (bar 23)
+ALARM reading grade 6.7 is under 8.0: ask whether it talks down (talks down: 2 of 6 seats)
+ALARM reading grade 7.5 is under 8.0: ask whether it talks down (talks down: 2 of 6 seats)
+ALARM reading grade 6.6 is under 8.0: ask whether it talks down (talks down: 2 of 6 seats)
+ALARM reading grade 8.0 is under 8.0: ask whether it talks down (talks down: 2 of 6 seats)
+
+## tally.py judge recheck
+MARK
+scholar hears a list (bar 14)
+Recheck.md: not_held 3
+Recheck.md: findings 10
+ALARM reading grade 6.7 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 7.5 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 6.6 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 8.0 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+
+## tally.py judge outside
+PASS
+ALARM reading grade 6.7 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 7.5 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 6.6 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
+ALARM reading grade 8.0 is under 8.0: ask whether it talks down (talks down: 0 of 6 seats)
