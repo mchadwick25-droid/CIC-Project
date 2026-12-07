@@ -43869,17 +43869,17 @@ const DATA = {
     "worldName": "Syriac Christianity",
     "subtitle": "Syriac Christianity of Edessa and Nisibis",
     "color": "#CC5E0A",
-    "tile": "In Edessa and Nisibis, two frontier cities between the Roman and Persian empires, Syriac-speaking Christians lived from the flood of about 201 to about 410. In Nisibis, Ephrem taught in hymns, each with a refrain that came back after every verse. In his hymn for a Persian siege, he sets the river that threatens the city beside Noah's flood. In 363, to save its starving army inside Persia, Rome handed Nisibis to Persia. In prose, Ephrem answered three rival teachers by name, whose followers, he wrote, fasted as his people did but did not share their faith. In about 410, the bishops of the church in Persia met in council, the bishop of Nisibis among them.",
+    "tile": "Edessa and Nisibis were two frontier cities between the Roman and Persian empires. Syriac-speaking Christians had a church in Edessa by about 201, when the city's chronicle tells of a flood, and the tradition runs to about 410. In Nisibis, Ephrem taught in hymns. In his hymn for a Persian siege, he sets the river that threatens the city beside Noah's flood. In 363, to save its starving army inside Persia, Rome handed Nisibis to Persia. In prose, Ephrem answered three rival teachers by name, whose followers, he wrote, fasted as his people did but did not share their faith. In about 410, the bishops of the church in Persia met in council, the bishop of Nisibis among them.",
     "icon": "assets/world-icons/syriac.svg",
     "portrait": "assets/portraits/syriac.png",
     "topics": [
      {
       "word": "Hymns and music",
-      "note": "They taught doctrine in sung hymns; the congregation learned the faith by its tune."
+      "note": "Sozomen says Ephrem wrote hymns of the church's teaching to answer Bardaisan's songs."
      },
      {
       "word": "The Bible and how to read it",
-      "note": "Ephrem read Scripture and nature through symbols, each pointing to the truth it showed."
+      "note": "In Ephrem's hymns the hidden and the seen go together, as Christ and the holy oil do."
      },
      {
       "word": "Jesus",
@@ -43939,7 +43939,7 @@ const DATA = {
      {
       "name": "Ihidaye",
       "kind": "own",
-      "note": "The Single Ones; Aphrahat's name for vowed celibates. Not hermits or monks."
+      "note": "The Single Ones; Aphrahat's name for those under a vow, printed in English as solitaries."
      }
     ],
     "keywords": [
@@ -164023,6 +164023,7 @@ function docStoriesHTML(m){
       const work=src.url?`<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.work)}</a>`:esc(src.work);
       return `<div class="edge"><span class="k">${esc(src.type)}</span><br><b>${work}</b>${src.note?`<br>${esc(src.note)}`:''}</div>`;
     }).join('');
+    if(s.modernWorks&&s.modernWorks.length)body+='<p class="source-group">Modern works</p>'+modernWorksHTML(s.modernWorks);
     return `<details class="docstory-item" data-story-idx="${i}"><summary>${DOCSTORY_BOOK_SVG}<span class="docstory-title">${esc(s.title)}</span></summary><div class="docstory"><h4>${esc(s.title)}</h4>${body}</div></details>`;
   }).join('')+'</div>';
   return h;

@@ -8422,3 +8422,15 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Open-Gaps, "Syriac Christianity of Edessa and Nisibis: the Representative `entry` block is out of step with the released brief" (2026-12-07): mend it as its own small job now, or wait for Doc_10 of the Syriac world.
 
 **Ruling.** Mark, to the parent coordinator: "A, mend it now". What the evidence settles is mended in the registry row (`records/worlds/`), under the same check as a card; the four items that need a judgment beyond the sources go to Mark as options.
+
+## 2026-12-07 — The Syriac Representative card: the four judgment lines (Mark)
+
+**What came to Mark.** Four lines on the Syriac Representative's card that the sources alone do not settle, each with options: (1) the topic notes on hymns and on the Bible; (2) the Ihidaye alias's "Not hermits or monks"; (3) Aphrahat in `shaped`; (4) the tile's "each with a refrain that came back after every verse".
+
+**Ruling.** Mark, to the parent coordinator: "take all the recommendations on the Syriac page". (1) Option A, both reworded to what the record holds: "Sozomen says Ephrem wrote hymns of the church's teaching to answer Bardaisan's songs." and "In Ephrem's hymns the hidden and the seen go together, as Christ and the holy oil do."; (2) option A, "The Single Ones; Aphrahat's name for those under a vow, printed in English as solitaries."; (3) option A, Aphrahat stays; (4) option A, "In Nisibis, Ephrem taught in hymns." Lines (1) to (3) are in `records/worlds/syr.yaml`; (4) is in the census tile.
+
+## 2026-12-07 — The first story brief: its card, a story's modern works, tier, and the Syriac tile's start (Mark)
+
+**What came to Mark.** The Edessa flood of 201, the first story brief, has a home for its text (its tradition's `documentedStories`) but the engine gives no card for a story. Four decisions: (1) a card for a story and where its research pieces go; (2) whether the tree page shows a story's modern works; (3) what a story's tier means; (4) the Syriac tile's "from the flood of 201" against the entry's start of 200.
+
+**Ruling.** Mark, to the parent coordinator: "take all the recommendations on the flood page". (1) The story item is the story's card, and pieces it can't hold become checked edits to the home tradition's card; (2) the tree page shows a story's modern works under its sources; (3) the engine's story page defines tier by the Construction Framework's story tiers, and the card check sets it; (4) the tile says the flood shows a church in Edessa by about 201, and 200 stays as the tree's placing year. Items (1) and (3) are engine change orders; they go into the locked engine once Mark confirms them in the build session.

@@ -630,6 +630,13 @@ test('modern works sit apart from the old sources', () => {
   assert.match(page, /<h2>Sources<\/h2>[\s\S]*<h3>Modern Works<\/h3><ul class="sources-list"><li>Socrates and Sozomenus/);
 });
 
+test('the map shows a story\'s modern works under its sources', () => {
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  const body = map.slice(map.indexOf('function docStoriesHTML('), map.indexOf('function wireDocStories('));
+  assert.ok(body.indexOf('modernWorksHTML(s.modernWorks)') > body.indexOf('s.sources.map('), 'modern works come after the sources');
+  assert.match(body, /<p class="source-group">Modern works<\/p>/);
+});
+
 test('the map card: one layout for every kind, the line opens the Family line view, and era cards open again', () => {
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.match(map, /--link-line:#7fd3ff;/);
