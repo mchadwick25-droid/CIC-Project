@@ -8080,3 +8080,9 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Mark: "do we need a second outside review, these all had one the turn previouse from chat gpt". Polycarp had its outside review before M13; the M13 mend changed about a dozen sentences on his teaching, tested by the M13 recheck and to be tested by the outside check. Recommended: skip the second review.
 
 **Ruling.** Mark: "yes, skip it and run the outside mend".
+
+## 2026-12-07 — Polycarp's M13 round: the last lines (Mark)
+
+**What came to Mark.** The outside check of Polycarp's M13 round (`Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/M13-Outside-Check.md`) left five findings: the testimony of the cross (bar 2), "he bore our sins" told in the narrator's voice (bars 6, 24), the reason for his death that Mark had chosen and the mend cut (bar 15), the Marcion sentence (bar 20), and row R156's rendering (bar 8).
+
+**Ruling.** Mark: "polycarp - follow all recommendations". The checker's words for all five. With them Polycarp's M13 round is done.
