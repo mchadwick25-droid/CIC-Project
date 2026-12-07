@@ -8450,6 +8450,6 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **Ruling.** Mark: "take all the recommendations on the flood page" (to the parent coordinator), then, in the build session: "confirm both".
 
 **What changed.**
-- M17, `Engine/steps/card.md`, new section "A story's card": a story's card is its item in the home tradition's `documentedStories`; each piece the item cannot hold becomes a listed, checked change to the home tradition's card.
+- M17, `Engine/kinds/story.md`, new section "The card": a story's card is its item in the home tradition's `documentedStories`; each piece the item cannot hold becomes a listed, checked change to the home tradition's card. It sits in the story page, read now by the card and the card check, because `steps/card.md` is at its word limit.
 - M18, `Engine/kinds/story.md`, new section "The tier": the four tiers of the Construction Framework's story classification, set by the card and tested by the card check; `Engine/steps/card-check.md`, step 7 tests a story's tier against it.
-- `Engine/Rulings.md` adds M17 and M18. `Engine/Lock.md`: M17 against `steps/card.md`, M18 against `steps/card-check.md` and `Rulings.md`. `python checks/replay.py`: "2 standards replay exactly as locked".
+- `Engine/Rulings.md` adds M17 and M18. `Engine/Lock.md`: M18 against `steps/card-check.md` and `Rulings.md`; `kinds/story.md` is not a locked page. `python checks/replay.py`: "2 standards replay exactly as locked".

@@ -16,10 +16,6 @@
 - Correct a statement only where a held source or the brief contradicts it. A claim with no support found stays, listed as not found.
 - The standard governs every text on the card and the entry's short texts. None repeats a claim the brief no longer makes.
 
-## A story's card
-
-A story has no card of its own. Its card is its item in the home tradition's `documentedStories`: title, when, tier, verification, teaser (the short description), caveat, sources, quotationOriginals and modernWorks. Each piece the plan or the handover sends to the card that the item cannot hold becomes a change to the home tradition's card, a timeline line or an open question, listed under Entry fields in `Card_Edits.md` and checked like any other edit.
-
 ## Census rules
 
 - A modern work goes in `modernWorks`, with one line on what it covers, never what it argues.
