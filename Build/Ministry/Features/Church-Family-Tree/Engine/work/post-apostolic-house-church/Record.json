@@ -49,7 +49,8 @@
     "fix-check": 126459,
     "fix-research-mend": 98709,
     "fix-author": 195466,
-    "fix-recheck": 175776
+    "fix-recheck": 175776,
+    "fix-ai-skeptic": 83255
   },
   "reported": {
     "research": 363257,
@@ -76,6 +77,7 @@
     "fix-check": 126459,
     "fix-research-mend": 98709,
     "fix-author": 195466,
-    "fix-recheck": 175776
+    "fix-recheck": 175776,
+    "fix-ai-skeptic": 83255
   }
 }

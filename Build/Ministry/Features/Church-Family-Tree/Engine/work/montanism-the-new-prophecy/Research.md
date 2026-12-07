@@ -351,7 +351,7 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | Epiphanius writes Panarion 48 | "about 375" | Worked out from the reign of Valentinian and Valens, from 364 | "the twelfth year of Valentinian and Valens and the eighth of Gratian" | R79 |
 | Constantine's edict | "under Constantine" | Rough | — | R40 |
 | Laws of the Theodosian Code | "in 383", "in 398", "in 405", "in 407", "in 410", "in 415", "in 423", "in 428" | Fixed by the Code's own dates | 20 June 383; 4 March 398; 12 February 405; 22 February 407; 21 February 410; 31 October 415; 9 April 423; 30 May 428 | R158, R114, R162, R159, R115, R160, R161, R116 |
-| Clement writes of the Phrygians | "at Alexandria, around 200" is not held; say "at Alexandria, in Clement's day" | Rough; no held line dates the Stromata | — | R131 |
+| Clement writes of the Phrygians | "at Alexandria, in Clement's day" | Rough; no held line dates the Stromata | — | R131 |
 | Thyatira emptied into the Phrygians | "at one time"; no year | Rough. Epiphanius counts 112 years from the church's recovery to his own day; what event that counts from is a modern reading (Holl) | "after 112 years" | R152 |
 | Justinian's order and the burning in Phrygia | "under Justinian, in the sixth century" | Rough; Justinian's reign is Widely Accepted | — | R119, R121 |
 
@@ -372,13 +372,26 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 |---|---|---|---|
 | Tertullian took up their cause at Carthage and wrote for it | tertullian-s-voice | received from | R41, R101, R111 |
 | The Christians of Gaul sent their judgment and martyrs' letters to Asia, Phrygia and Rome | irenaeus-of-lyon | wrote to | R35 |
-| Apolinarius of Hierapolis and Miltiades wrote against them | greek-apologists-second-century | argued against | R33, R36, R104 |
+| Apolinarius of Hierapolis, Miltiades and Rhodo wrote against them; Tertullian mocked Melito as one many counted a prophet | greek-apologists-second-century | argued against | R33, R36, R104, R143, R144 |
 | Gaius at Rome disputed with Proclus | roman-church-third-century | argued against | R38, R39, R105 |
 | Praxeas's charges made a bishop of Rome recall his letter of peace | modalist-monarchianism | argued against | R74 |
 | Constantine's edict named them with the Novatians and others | novatianism | ruled against together | R40 |
 | The law of 398 named their clergy with the Eunomians' | eunomius-of-cyzicus | ruled against together | R114 |
 | Justinian ordered them to give up their faith | justinian-i | ruled against | R119, R121, R122 |
 | The Muratorian list rejects the founder of the Asian Cataphrygians with Marcion's psalms | marcion-marcionism | rejected together | R95 |
+| Clement reports their name for others, "psychics", and their word "new prophecy" | clement-of-alexandria | wrote of | R131, R132 |
+| Didymus answered their reading of John and 1 Corinthians, and a saying of Montanus | didymus-the-blind | argued against | R128, R129, R130 |
+| Hilary named Montanus's "other Paraclete" | hilary-of-poitiers | argued against | R166 |
+| Gregory of Nazianzus named Montanus's evil spirit | gregory-of-nazianzus | argued against | R167 |
+| Cyril warned his hearers against Montanus | cyril-of-jerusalem | argued against | R97, R157 |
+| Epiphanius wrote against them and their branches | epiphanius-of-salamis | argued against | R79, R80, R149, R150, R151, R152 |
+| Jerome answered a follower at Rome and wrote of them often | jerome | argued against | R99, R100, R142, R145, R146, R147, R148 |
+| Augustine listed their teaching and saw the Tertullianists end at Carthage | augustine-of-hippo | argued against | R110, R111, R153, R154, R155, R156 |
+| Socrates joined their claim and their faith to later errors | socrates-of-constantinople | wrote of | R164, R165 |
+| Isidore copied Augustine's entry on them | isidore-of-seville | wrote of | R168 |
+| The laws of 407 and 423 named them with the Manichaeans and Priscillianists | manichaeism; priscillianist-asceticism | ruled against together | R159, R161 |
+| The law of 405 named them with the Donatists for baptizing again | donatism | ruled against together | R162 |
+| Their faith was joined to Sabellius's in later charges | modalist-monarchianism | charged together | R99, R163 |
 
 ## Words to explain
 
@@ -395,6 +408,10 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | Cataphrygians | the people of Phrygia: their enemies' name |
 | proconsul of Asia | the Roman governor of the province of Asia |
 | catholic | the main church, as these sources use the word |
+| Tascodrugites | "peg-noses": a nickname outsiders gave one branch, for a finger laid on the nose in prayer |
+| deportation | exile for life, by law |
+| Sabellius | a teacher who held that Father, Son and Spirit are one person |
+| Pepuzians, Pepyzites | people of Pepuza: another enemies' name for them |
 
 ## Do not say
 
@@ -405,10 +422,10 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | Maximilla said "I am driven away…" when the bishops came | The elder gives the saying and the bishops in one sentence; he does not say she spoke it then | R18, R19 |
 | Tertullian took up their cause "around 200" | Under the emperor Severus; Against Marcion, Book I, about 207 | R72, R102 |
 | The elder argued with them "while the movement was new" | He calls it a recent heresy, but he writes more than thirteen years after Maximilla died | R10, R20 |
-| Montanus claimed to be the Paraclete | Eusebius and Basil say so; Tertullian says the Paraclete spoke through the prophets. Say who says which | R7, R62, R74, R98 |
-| They held another faith about God | Tertullian, Hippolytus and Epiphanius say their faith about God and Christ matched the church's; Hippolytus says some followed Noetus; Jerome says those of his day were Sabellian | R41, R83, R92, R99 |
-| Montanus and Maximilla hanged themselves | A rumor the elder will not vouch for | R15 |
-| They killed children for their rites | An enemy's charge, Cyril's; Jerome will not credit it | R97, R100 |
+| Montanus claimed to be the Paraclete | Eusebius, Cyril and Basil say so, and Didymus reports a saying "I am the Father, and the Son, and the Paraclete"; Tertullian says the Paraclete spoke through the prophets. Say who says which | R7, R62, R74, R98, R128, R157 |
+| They held another faith about God | Tertullian, Hippolytus and Epiphanius say their faith about God and Christ matched the church's, and Tertullian says the Paraclete's followers declare Three; Hippolytus says some followed Noetus; Didymus reports a saying of one person; Jerome says those of his day were Sabellian, and Socrates and Sozomen join them to that charge | R41, R83, R92, R99, R128, R140, R163, R165 |
+| Montanus and Maximilla hanged themselves | The elder gives it as a report he will not vouch for; Jerome says Apollonius asserted it of Montanus and the prophetesses, though Apollonius's held lines do not say it. Never as fact | R15, R142 |
+| They killed children for their rites | An enemies' charge. Cyril gives it of Montanus; Epiphanius and Augustine give it as hearsay ("they say", "they are said"), and Epiphanius cannot say which sect; Jerome will not credit it | R97, R100, R151, R154 |
 | Women were bishops among the Montanists | Epiphanius says so of the Quintillians of his own day, not of the first prophets | R91 |
 | The bishop of Rome accepted them | Only Tertullian tells it, and he does not name the bishop | R74 |
 | The churches of Gaul supported, or condemned, them | Eusebius does not give their judgment | R35 |
@@ -417,11 +434,25 @@ Where the surviving record is lopsided, and why: Their own record is two kinds. 
 | The burning under Justinian and the later self-burning are one event | Theophanes tells a later forced baptism and self-burning; keep them apart | R121, R125 |
 | A city really hung over Judaea | A wonder in Tertullian's own voice | R71 |
 | Justinian wanted blood and riches (as fact) | Procopius's charge | R120 |
+| Jerome says Maximilla and Priscilla forsook their husbands | Those words, and "Circ. a.d. 150", are the editor's note in the printed Jerome. Apollonius says the first prophetesses left their husbands | R28, R147 |
+| Alcibiades as one man | Three men bear the name: a martyr of Gaul (Eusebius, just before R35), a leader of Montanus's followers in Phrygia with Theodotus (R35), and "the brother Alcibiades" whose work against ecstasy the elder praises (R23). Keep them apart | R23, R35 |
+| Asterius Urbanus was a Montanist, or wrote the elder's book | The elder names "the same work of Asterius Urbanus" as where Maximilla's saying stands. Who he was is a modern guess either way | R18 |
+| Pepuza was Montanus's farm | Augustine says "others say" so; Epiphanius calls it a town, now razed | R80, R155 |
+| The whole church of Thyatira went over (with a year) | Epiphanius says so, with no year | R152 |
+| Their fast lasted two full weeks | Two weeks of dry eating a year, and not the whole of these: Saturdays and Sundays were left out | R138 |
+| Pristinus was one of their martyrs | Tertullian calls him "your martyr, no Christian martyr": a martyr of the Psychics, and only Tertullian names him | R135 |
+| Their own councils met in Greece | Tertullian points to the councils of all the churches in Greece to defend fasts kept together; they are not said to be theirs | R137 |
+| Women were priests among them all | Augustine says so of the Pepuzians or Quintillians, after Epiphanius, not of the first prophets | R91, R155 |
+| Montanists at Rome in 385 | Jerome writes from Rome of a follower; the year 385 is the editor's heading | R145 |
 
 ## Not for the brief
 
 - What only a modern work says: that the Passion of Perpetua was edited by a follower of the New Prophecy (Robinson's notes); that Eusebius's Chronicle date rests on Gratus's proconsulship (McGiffert's note); that Phrygian inscriptions are Montanist; that Chauncy likened the Great Awakening to the Montanists; that Tertullian's treatises fall in a given year (Harnack's table, `harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt`); that Christ appeared at Pepuza in place of an older goddess (Holl's note).
-- Rows rated Inferential-Thin: R15, the hanging of Montanus and Maximilla.
+- Rows rated Inferential-Thin: none. R15, the hanging, is now Contested, since Jerome gives a second, differing account (R142).
+- That "our own Proculus" in Tertullian, Against the Valentinians 5, is Proclus of Rome (Kaye's note, `anf03_tertullian.xml` 43170-43171).
+- That Asterius Urbanus was a Montanist who wrote for the sect (McGiffert's note on R18).
+- That Tascodrogi is the Phrygian or Galatian form of Passaloryncitae (the Benedictine editor's note on R148).
+- What Epiphanius's 112 years count from (Holl's note on R152).
 - No row is rated Dominant Modern Reconstruction.
 
 ## The live text, sentence by sentence
