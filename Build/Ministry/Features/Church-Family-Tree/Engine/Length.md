@@ -19,7 +19,7 @@ The brief points to another home only where that makes the telling clearer or sh
 | Fails | "…a teaching told in its own place." | Nothing is lost by cutting it. |
 | Fails | "The reports tell of other customs among their women." | It hints, and tells nothing. |
 
-What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part.
+What a listener needs in order not to be misled is still spoken (`Bar.md` line 22). Nothing is ever cut for length: if the weighted story does not fit, it gets another part, or, for a story, its longer length.
 
 | A piece of the record | Its one home |
 |---|---|
@@ -34,7 +34,7 @@ What a listener needs in order not to be misled is still spoken (`Bar.md` line 2
 
 ## The part
 
-Every brief of every kind is one or more parts. A part runs up to about 3:30, which is 525 words. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
+Every brief of every kind is one or more parts. A part runs up to about 3:30, which is 525 words. A story is never split: it may run to about 700 words, about 4:40, where its record holds enough to tell it well. It takes what its sources tell and no more, so a thin record gives a short part. Never fill a part to reach a length.
 
 ## A top for each kind
 

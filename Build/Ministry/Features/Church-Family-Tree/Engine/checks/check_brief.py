@@ -16,6 +16,7 @@ listed for the source checker (bar 21). Every other line is for the author.
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -30,6 +31,7 @@ SHORT, SHORT_RUN = 8, 3
 PARAGRAPH_MAX = 4
 GRADE_ALARM = 8.0
 PART_WORDS = 525
+STORY_WORDS = 700
 
 SENTENCE_END = re.compile(r"(?<=[.!?])[\"”’]?\s+")
 QUOTED = re.compile(r"\"[^\"]*\"|“[^”]*”")
@@ -241,14 +243,17 @@ def parts_of(target: Path) -> tuple[Path, list[tuple[str, str]]]:
 def run(target: Path) -> tuple[bool, list[str]]:
     """Return (a hard limit is broken, the printed lines)."""
     _, parts = parts_of(target)
+    record = target / "Record.json" if target.is_dir() else None
+    story = bool(record and record.exists() and json.loads(record.read_text(encoding="utf-8")).get("kind") == "story")
+    top = STORY_WORDS if story else PART_WORDS
     failed = False
     lines: list[str] = []
     for label, text in parts:
         failures, alarms, looks = check(text)
         failed = failed or bool(failures)
         lines.append(f"{label}: {looks[0]}")
-        if len(text.split()) > PART_WORDS:
-            lines.append(f"look  {label} has {len(text.split())} words (a part runs up to about {PART_WORDS})")
+        if len(text.split()) > top:
+            lines.append(f"look  {label} has {len(text.split())} words ({'a story' if story else 'a part'} runs up to about {top})")
         lines += [f"FAIL  {line}" for line in failures]
         lines += [f"ALARM {line}" for line in alarms]
         lines += [f"look  {line}" for line in looks[1:]]

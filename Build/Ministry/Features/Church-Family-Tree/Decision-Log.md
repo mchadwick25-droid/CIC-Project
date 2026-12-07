@@ -7808,3 +7808,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Ruling.** Mark: "as i review the process i dont think my input is needed for the first stop, we should be able to auto the recomondation and move on without my clicking the button." Named change order to the frozen engine. A plan that fails its second test now prints PASS with notes: the author writes from it, with the seats' lines as notes, and the full check tests the brief.
 
 **What changed.** `checks/tally.py` (the last plan test prints PASS, its lines marked as notes); `steps/plan.md`; `steps/coordinator.md` (PLAN and MARK; the plan is no longer a ruling Mark is asked for); `checks/test_checks.py`; `Rulings.md` (M9). Pages stay within their limits; 58 tests pass; 118 rulings hold their line.
+
+## 2026-12-07 — Brief engine change order: a story is one story, up to about 700 words (M10)
+
+**What came to Mark.** Mark: "ok the parts are for traditions, maybe a person if the biography supports two pards, stories are one story maybe a little longer to tell well". Traditions and people already matched the engine (a tradition up to 3 parts, a person up to 2). A story had a top of one part, 525 words, and the rule "if the weighted story does not fit, it gets another part" could not hold for it. Choices: A, up to about 700 words (about 4:40); B, up to about 600; C, no set top, past about 700 flagged to Mark.
+
+**Ruling.** Mark: "a". A story is never split. It may run to about 700 words, about 4:40, where its record holds enough to tell it well, and is never filled to reach it.
+
+**What changed.** `Length.md` (the part; nothing cut for length); `steps/plan.md` (a story's short telling, 145 words at most); `checks/tally.py` (STORY_TELLING) and `checks/check_brief.py` (STORY_WORDS, a look line past 700 for a story); `checks/test_checks.py`; `Rulings.md` (M10). Pages within their limits; 59 tests pass; 119 rulings hold their line.

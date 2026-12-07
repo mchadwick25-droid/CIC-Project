@@ -426,6 +426,16 @@ def test_a_part_told_too_long_fails_the_plan(tmp_path):
     assert word == "PLAN" and any("part 2 of the short telling has 111 words" in line for line in lines)
 
 
+def test_a_story_tells_longer_in_one_part(tmp_path):
+    tally, folder = plan_folder(tmp_path)
+    record = json.loads((folder / "Record.json").read_text())
+    (folder / "Record.json").write_text(json.dumps({**record, "kind": "story"}), encoding="utf-8")
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 145, encoding="utf-8")
+    assert not tally.telling_faults(folder)
+    (folder / "Short-Telling.txt").write_text("Part 1: Dawn\n\n" + "word " * 146, encoding="utf-8")
+    assert any("146 words (145 at most)" in line for line in tally.telling_faults(folder))
+
+
 def test_a_plan_that_retells_its_rows_fails(tmp_path):
     tally, folder = plan_folder(tmp_path)
     padding = 1200 - tally.words_in(PLAN)
