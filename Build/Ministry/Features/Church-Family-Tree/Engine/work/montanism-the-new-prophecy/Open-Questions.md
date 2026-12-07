@@ -19,3 +19,7 @@ Open-Gaps 517 (2026-12-05): the engine built Polycarp and Montanism from scratch
 The research carries over; the check of the live text no longer applies. The new evidence record, full check, mend, recheck, tells reading and outside check need about 1.75 million tokens more for each brief (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings (recommended); B, on, with two seats in place of six; C, stop each at its ceiling.
 
 **Mark's answer (2026-12-07):** "A, go past the ceilings for all three".
+
+## The tally for the engine brief
+
+`Record.json` already counts one full check (`brief`) of the live text, made before Mark's ruling of 2026-12-07 ("A, use the engine briefs for all three"), and `tally.py` stops at the ceiling, which Mark ordered this brief past ("A, go past the ceilings for all three"). The engine brief's rounds therefore cannot be recorded by `tally.py`. Its verdict at each stage is read with the tally's own judge, `tally.judge(folder, stage)`, which records nothing, and is written here.
