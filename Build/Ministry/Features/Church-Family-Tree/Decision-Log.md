@@ -8094,6 +8094,75 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** How to test the era and river kinds, which draw on the finished traditions (A, test now on era 1 and update later; B, the first real build is the test; C, test on another era), with the councils of 251 suggested as the council test.
 
 **Ruling.** Mark: "lets wait on these for now. can we instead bring up our other 4 or so that are very close to this quality so we can call them done." The era, river and council test questions wait. The four are the Scattered Households engine brief (branch `claude/scattered-test`; it lacks PR #1937's M7 and M8), the Alexandrian Catechetical tradition, Montanism and Polycarp of Smyrna. The last three carry the AI tells Mark heard on 2026-12-05, whose ordered mend was never done. A coordinator thread (session `session_01JMNsSDAzdZwLpDGwCeqEWv`, branch `claude/era1-close-four`) runs each under `Engine/steps/changes.md` ("A fix to a live text"): the full check at today's bar, one mend, recheck, AI-skeptic, outside review, outside check. A brief that cannot reach the standard with one mend goes back to Mark as a rebuild. Mark's request pulls the briefs back, so "Approved is settled" does not block the close-out.
+## 2026-12-07 — Engine proof, Antioch: on past the ceiling to the outside check (Mark)
+
+**What came to Mark.** After the one mend, the four seats that had blocked all heard a story; the recheck left 5 findings open (bars 2, 9, 17, 22, 28), none disputed. With the recheck hand's tokens recorded the tally printed "MARK: the ceiling is reached. No further step is run." at 2,631,655 of 2,500,000. Choices: A, go on past the ceiling to the end, every hand's tokens still recorded; B, stop and take the brief as it stands to the blind reading.
+
+**Ruling.** Mark: "A". The AI-skeptic reading, the outside review, the outside mend and the outside check run by hand; the tally records no further round. The recheck is read as OPEN (no seat blocks, findings open), so its 5 findings go to the outside mend.
+
+**For the list after the five (not acted on; the engine is frozen).** Both traditions run so far reached the 2,500,000 ceiling (Syriac at the outside tally, Antioch at the recheck). The tally stops on the ceiling before recording the recheck's round, so an ordered run past it has no tally for the later steps.
+
+## 2026-12-07 — A brief enters the operating system as its text and pronunciation file only (Mark)
+
+**Ruling.** Mark: "make sure all these briefs are not part of the operating system and are side documents", then: "sorry, the briefs are, all the comments are not. the brief should end up sctricly the brief and pronuniation file, all other crap is stored out of the operating system". A finished brief goes into the live surfaces as its text and its pronunciation file only. Everything else (research, plan, evidence, checks, seats, reviews, open questions, records) stays outside them, in `Build/Ministry/Features/Church-Family-Tree/`.
+
+**Where things stand.** Every proof file so far (Syriac and Antioch) is in `Engine/work/`, under `Build/Ministry/`, outside the live surfaces; this branch changes nothing under `cft-website/`, `cic-website/` or any other live or canonical path. No live code reads `Engine/work/`.
+
+**For the list after the five (not acted on; the engine is frozen).** `steps/release.md` step 4 also writes a notes page into `cft-website/tree/notes/<id>.html`, and the card goes into the live tree; whether those stay with the brief under this ruling is for Mark when the release step is next taken up.
+
+## 2026-12-07 — Engine proof, Antioch: the checker's words on both outside-check findings (Mark)
+
+**What came to Mark.** The outside check tested the 21 sentences the outside mend changed; two findings stood: bar 2 (part 1 made the synod's standard for clergy one of belief, where the letter's is "an example in all good works") and bar 15 (part 1 named "of one being" without saying why the later bishops went back to the synod). For each, the sentence as it stands or the checker's words. `tally.py outside` could not run: the ceiling had stopped the recheck before its round was recorded.
+
+**Ruling.** Mark: "I would accept both of the checker's recommendations." On the second: "I would not require Athanasius and Hilary to be named here. Their differing testimony is documented in the notes, and the wording appropriately avoids presenting the reported rejection as an established fact." Applied word for word; `tally.py ... settled`. Mark: "Accept both corrections and proceed to the blind comparison."
+
+**Mark on cost.** "I would not sacrifice historical quality to reduce token consumption. However, we should begin distinguishing between the computational effort that produces quality and the effort spent repeatedly checking work that is already satisfactory." And: "The fact that the ceiling prevented the final outside tally is also a process limitation. A production run should ideally retain sufficient capacity to complete its required verification stages. I would investigate this separately from the frozen construction methodology." And: "The next development challenge is efficiency, not narrative quality."
+
+**Tokens.** 3,009,912 recorded against the 2,500,000 ceiling (the author's later runs counted by their rise only; the figure stays rough).
+
+**For the list after the five (not acted on; the engine is frozen).** Efficiency: the share of tokens spent re-checking satisfactory work; a ceiling that leaves room to finish the verification steps; the tally's ceiling stop that leaves no recorded recheck round, so the outside tally cannot run after an ordered overrun.
+
+## 2026-12-07 — Engine proof, Antioch: the blind reading prefers the engine's brief (Mark)
+
+**What came to Mark.** The live tree text (story and legacy, 791 words) and the engine's brief (three parts, 1,784 words, part titles removed), labelled X and Y in an order drawn at random, the key kept aside until his verdict. The length could not be hidden.
+
+**Ruling.** Mark (pasted, saved as `Engine/work/antiochene-church-third-century/Blind-Comparison-Review.md`): "Verdict: X is better. It matches the Scattered Households standard much more closely." The key: X was the engine's brief, Y the live text. On the first measure, the engine's Antioch brief is judged better than the live text, as Syriac's was. The other two: 3,009,912 tokens recorded against the 2,500,000 ceiling (rough: resumed hands report about their context size); three stops for Mark (the full check, the ceiling at the recheck, the outside check's two lines). The plan stopped for no one: it passed its second test.
+
+**Left open in the reading.** "Domninus" beside "Domnus"; "their bishop Fabius"; "Through that decade"; the Dorotheus paragraph's unintroduced Cyril; Zenobia's absence; part 1 overloaded. The reviewer's suggestion: "Keep X as the base. Borrow Y's opening line, its plain account of the Athanasius and Hilary disagreement, and its gloss on letters of communion."
+
+## 2026-12-07 — Engine proof, Antioch: one ordered fix after the blind reading (Mark)
+
+**Ruling.** Mark: "a, we are at 33%". One ordered fix of the six items the blind reading left open ("Domninus" beside "Domnus"; "their bishop Fabius"; "Through that decade"; the Dorotheus paragraph's unintroduced Cyril; Zenobia's absence; part 1 overloaded), by the author, from the research file and the held Library only. No hand opens the live text. Then a fresh check, then the text is locked for his word on recording.
+
+**Usage reading.** 31% at the start, 33% after the outside steps (the hands at about 3.0 million recorded tokens), with another thread respelling about 200 names meanwhile: Antioch cost under 2% of a week on the meter's whole percentages.
+
+## 2026-12-07 — Engine proof, Antioch: a fourth part, past a tradition's top of three (Mark)
+
+**What came to Mark.** The ordered fix mended the six items of the blind reading; moving the later use of Paul's case to the end of part 2, as the reading asked, put part 2 at 828 words (parts 437, 828, 604), nothing cut. A tradition's top is three parts (`Length.md`). Choices: A, a fourth part; B, three parts with part 2 at about 830 words; C, the later-use material back into part 1.
+
+**Ruling.** Mark: "a". Part 1 the whole picture; part 2 Paul and his synod; part 3 what came of it (Alexander's charge, Nicaea, the later quarrel); part 4 the persecutions. Nothing cut.
+
+**For the list after the five (not acted on).** Both traditions run reached a fourth part after the outside steps (Syriac and Antioch), each from material the later readings asked for; a tradition's top of three may be too low for a full tradition brief.
+
+## 2026-12-07 — Engine proof, Antioch: the checker's words on the fix check; the text is locked (Mark)
+
+**What came to Mark.** The check of the ordered fix (`Fix-Check.md`) found three of the six items settled cleanly, three settled with a new fault each, and five faults in the new part 3: eight findings in six choices. The record was whole after the author's rebuild.
+
+**Ruling.** Mark: "checker on all six". Applied word for word; both scripts clean. The Antioch brief is locked in four parts (439, 669, 165 and 604 words). Recording waits for his word.
+
+**For the list after the five (not acted on).** On both traditions the ordered fix after the blind reading brought new faults of its own (Syriac: rows cut for length; Antioch: eight findings, among them a fault the source check had already found coming back), so a fix past the outside check needs its own check, as both runs gave it. Total recorded tokens for Antioch: 3,489,579 (rough; the author's later runs counted by their rise).
+
+**Recording held (Mark, 2026-12-07).** "lets hold recording, we will run all the ones being finished in a bit, i need to finalize the pronunciation batches and respelling". The locked Antioch brief waits to be recorded with the other finished briefs once the pronunciation and respelling batches are final. No ElevenLabs credits spent on Antioch.
+
+## 2026-12-07 — Engine proof, Edessa flood of 201: one part at 624 words, past the part length (Mark)
+
+**What came to Mark.** The plan set one part of about 520 words and passed its first test (seeker and skeptic: story, match yes). In writing, the author found the weighted story needs about 620 words and cut nothing, so the brief came out as two parts (410 and 214 words). A story's top is one part and a part runs to about 525 words (`Length.md`). Choices: A, two parts, past a story's top; B, one part of about 620 words, past the part length; C, plan again and test again. Tokens then: 819,374 of 2,000,000.
+
+**Ruling.** Mark, typed in the Antioch thread and relayed to the flood thread by the Antioch coordinator: "that is fine legth for a story, dont break it". Choice B: the flood brief is one part of about 624 words, nothing cut.
+
+**Change order M9 noted.** Mark's change order M9 (a plan that fails its second test no longer stops for him), recorded in PR #1938 and not yet on this branch, applies to this run; it made no difference, since the plan passed its first test.
+
+**For the list after the five (not acted on; the engine is frozen).** The plan's word estimate for a story fell about 100 words short of the written brief; `Length.md`'s 525-word part may be short for a story told whole.
 
 ## 2026-12-07 — Scattered Households close-out goes on past its ceiling (Mark)
 
@@ -8202,6 +8271,38 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 - `Rulings.md`: adds M13 and M14. `Lock.md`: M14 against each changed locked line. The kind pages stay outside the lock until each kind has passed its test brief.
 - The replay passes unchanged: traditions are judged exactly as locked.
 
+## 2026-12-07 — A study of length, for every kind but the tradition (Mark)
+
+**What came to Mark.** Mark: "before we finalize lenghts lets do a study and feel for how this works, we tell the story in a way that is accessable, lenght limits have done nothing but decrease the quality", then "i should say arbitrary lenght limits". Choices for the study: A, our record, then outside practice, then his ear (a blind pair); B, record and outside practice only; C, his ear only.
+
+**Ruling.** Mark: "tis is for other things not traditions, that is established, but then a, our record, outside practice then my ear". Tradition lengths are established and stay as locked. For people, stories, councils, eras and rivers, every length in the engine is a provisional guide until the study ends, and is never a reason to cut. The study runs in three steps. First, our record: each judged brief beside its length, and each place a limit made a hand cut or squeeze. Second, outside practice: how serious audio storytelling handles length. Third, Mark's ear: a blind pair for a person and a story, each at the length its record wants and at today's guides, as text only.
+
+## 2026-12-07 — Engine proof, Edessa flood of 201: the outside check passes; usage reading (Mark)
+
+**Where the run stands.** The recheck passed with no finding open (`PASS: recheck 1 of 1`); Mark's outside review (pasted in the Antioch thread, saved word for word as `Outside-Review.md`) went to the one outside mend with the AI-skeptic's two rows; the outside check found none standing (`PASS: outside 1 of 1`). The brief is one part of 595 words, grade 7.7. Tokens: 1,903,136 of 2,000,000, within the ceiling (rough: the author's later runs counted by their rise). One stop for Mark (the length); the plan passed its first test and no seat blocked at the full check.
+
+**Usage reading.** Mark: "Usage is not needed, we have done 4 upgrades, audio work and other things, we are at 40 percent". The week's meter reads 40% with other work running, so no figure is drawn for this brief alone.
+## 2026-12-07 — Length study, the ear: the Edessa flood blind pair (Mark)
+
+**What came to Mark.** Steps one and two of the study (our record, outside practice) were laid out on one page. Mark: "we did comparisons on all but edessa flood", so the ear step ran on the flood alone. The pair, unlabeled: A, the same story written to the kit's old line "one to two minutes" (298 words, every quote checked word for word against the approved brief, nothing added); B, the approved brief (about 600 words, under M10).
+
+**Ruling.** Mark: "B holds me. A feels cramped. B does not feel stretched. A tells me what happened. B allows me to experience the event as it unfolds." He named the details in B that earn their place (Abgar moving to higher ground, the iron floodgates, the torchlight watch from the Tower of the Persians, the twenty-five streams, the ban on sleeping in the workshops), and said none is padding. The slower passage, the scribes and archive keepers, "contributes something valuable". "B creates engagement through historical recovery, not literary embellishment. Its length is justified by what the surviving record holds. I would choose B for Church Family Tree without shortening it." The kit's "one to two minutes" story line does not stand.
+
+## 2026-12-07 — Engine proof, Edessa flood of 201: no further comparison; the text is locked (Mark)
+
+**What came to Mark.** The blind reading against the live tree text (X and Y, order drawn at random), after he had already chosen the engine's brief in the length study's ear pair.
+
+**Ruling.** Mark: "B no more comparisons needed". The X/Y reading is not taken. The three measures for the flood: Mark's reading (the engine's brief chosen in the ear pair: "B holds me … I would choose B for Church Family Tree without shortening it"); 1,903,136 tokens against the 2,000,000 ceiling, within it; one stop for Mark (the length). The brief is locked as one part of 595 words and waits for the recording batch (recording held, Mark 2026-12-07).
+
+**Waiting list.** The brief sends one piece to a home that does not yet exist: the later floods of Edessa (about 303, 413 and 525), as a story on an existing card or the era. No martyrdom is sent out of it.
+
+**For the list after the five (not acted on).** The story kind passed its plan test first time and no seat blocked at the full check; the plan's word estimate fell short of the written brief (about 520 against 609); `Plan.md` still lists a quote the outside mend dropped; the source checker's step asks it to edit `Research.md`, which a read-only checking hand may be refused.
+
+## 2026-12-07 — Cards and release for the five finished briefs, as one batch (Mark)
+
+**What came to Mark.** Mark: "Are we all done except recording with everything". Five briefs had passed their outside checks and were on main without cards: Syriac (Edessa–Nisibis), Scattered Households, Alexandria, Montanism and Polycarp. Choices: A, card, card check and release for the five as one batch, then one recording run after a sample he approves; B, finish Antioch and Ignatius first and release everything together.
+
+**Ruling.** Mark: "A". His word releases the five (`steps/release.md`, proving). Recording waits for a one-brief sample and his approval of its settings and cost.
 ## 2026-12-07 — M15: the record sets the length (Mark)
 
 **What came to Mark.** The length study for every kind but the tradition ended (the study and its ear step are logged on branch `claude/gracious-cori-ah6eqh`, entries of this date). Our record: length never separated good briefs from failed ones. Briefs Mark judged good ran 349 to 734 words; failures ran 406 to 735 and failed on voice, focus or substance. Most numbers outside the tradition had no recorded reason. Caps forced recorded losses: Martin's cloak, Theophanes's hostile-source line, Trajan's reply, and six people cut to 300 words and then restored. Outside practice fixes scope, not word count, and finds that a trim of 10 to 20 percent helps while 30 to 40 percent loses the gain. Mark's blind pair on the Edessa flood: "B holds me. A feels cramped… Its length is justified by what the surviving record holds."

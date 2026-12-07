@@ -1,0 +1,83 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "",
+  "usage": {
+    "research": 266258,
+    "research-check": 214845,
+    "research-mend": 222299,
+    "author": 329722,
+    "seat-seeker-plan": 79809,
+    "seat-skeptic-plan": 79755,
+    "seat-seeker-plan2": 79712,
+    "seat-skeptic-plan2": 80085,
+    "seat-seeker-brief": 83322,
+    "seat-reassessing-brief": 84793,
+    "seat-pastor-brief": 83282,
+    "seat-skeptic-brief": 86625,
+    "seat-teacher-brief": 85206,
+    "seat-scholar-brief": 84576,
+    "claims-check": 121402,
+    "source-check": 204961,
+    "seat-pastor-recheck": 84222,
+    "seat-scholar-recheck": 85022,
+    "seat-teacher-recheck": 84282,
+    "seat-skeptic-recheck": 85113,
+    "recheck": 162970,
+    "ai-skeptic-interrupted": 74152,
+    "ai-skeptic": 84843,
+    "outside-check": 108193,
+    "haiku-apply": 86101,
+    "fix-check": 207432,
+    "haiku-apply-fix": 95001,
+    "haiku-evidence": 145596
+  },
+  "reported": {
+    "research": 266258,
+    "research-check": 214845,
+    "research-mend": 222299,
+    "author": 329722,
+    "seat-seeker-plan": 79809,
+    "seat-skeptic-plan": 79755,
+    "seat-seeker-plan2": 79712,
+    "seat-skeptic-plan2": 80085,
+    "seat-seeker-brief": 83322,
+    "seat-reassessing-brief": 84793,
+    "seat-pastor-brief": 83282,
+    "seat-skeptic-brief": 86625,
+    "seat-teacher-brief": 85206,
+    "seat-scholar-brief": 84576,
+    "claims-check": 121402,
+    "source-check": 204961,
+    "seat-pastor-recheck": 84222,
+    "seat-scholar-recheck": 85022,
+    "seat-teacher-recheck": 84282,
+    "seat-skeptic-recheck": 85113,
+    "recheck": 162970,
+    "ai-skeptic-interrupted": 74152,
+    "ai-skeptic": 84843,
+    "outside-check": 108193,
+    "haiku-apply": 86101,
+    "fix-check": 207432,
+    "haiku-apply-fix": 95001,
+    "haiku-evidence": 145596
+  },
+  "settled": [
+    "brief",
+    "brief"
+  ]
+}
