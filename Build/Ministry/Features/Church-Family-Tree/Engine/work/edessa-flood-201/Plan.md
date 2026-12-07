@@ -27,7 +27,7 @@ The people of Edessa in the one night and its aftermath, with their king acting 
 
 ## Part 1: The night the Daisan came
 
-Planned at about 520 words. The weighted story fits one part once R14 and R24 go to the card (step 6); nothing is squeezed.
+Written at 609 words in one part: Mark ruled the length fine for a story and the brief unbroken. R14 and R24 go to the card by weight (step 6).
 
 **Told short** (110 words at most, the people as the subject):
 
@@ -80,4 +80,4 @@ R16's signature is told by the narrator, not quoted. R28 is told in the Do not s
 - When the record was closed (R16).
 - The four floods by year (R17).
 
-**Flags for Mark:** none on length: one part, inside the story's top. One judgment for the checker: the research homes R24 "this story" (Contested against R1, R9, R17); the plan sends it to the card, since that chronicle never says it means this flood and gives no detail.
+**Flags for Mark:** length ruled by Mark: one part of 609 words, "that is fine legth for a story, dont break it". One judgment for the checker: the research homes R24 "this story" (Contested against R1, R9, R17); the plan sends it to the card, since that chronicle never says it means this flood and gives no detail.
