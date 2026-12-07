@@ -40,7 +40,7 @@ One line for each sentence of the brief, in order.
 | 2 | 4 | 4 | Irenaeus called Papias, a hearer of John | R24 | anf01 54079–54081 | Asia; told from Gaul | Yes: Irenaeus named; Papias as Polycarp's companion is Irenaeus's word (V.33.4), not the narrator's. |
 | 2 | 5 | 1 | Irenaeus later wrote to Florinus, a fellow pupil of Polycarp, and rejected his teaching | R8, R11 | anf01 54568–54581; anf01 54588–54593 | Smyrna; told from Gaul, late second century | Yes: Irenaeus named, writing to Florinus, whom the letter names. |
 | 2 | 5 | 2 | Polycarp, he said, would have covered his ears | R11 | anf01 54588–54593 | Smyrna; told from Gaul, late second century | Yes: Irenaeus's report ('he said'). |
-| 2 | 6 | 1 | Decades later, when Victor, a later bishop of Rome | R16, R84, R85, R86, R87 | anf01 54661–54664; npnf201 31609–31612, 31655–31657; npnf201 31002–31003; npnf201 31415–31419; npnf201 31436–31441; anf01 54632–54647 | Rome and Asia, about 190; told from Gaul | Yes: Irenaeus named; Victor's attempt is Eusebius's report (R85), told as 'tried to cut off'. Told last in part 2, so the story does not jump back. |
+| 2 | 6 | 1 | Decades after that visit to Rome, when Victor, a later bishop of Rome | R16, R84, R85, R86, R87 | anf01 54661–54664; npnf201 31609–31612, 31655–31657; npnf201 31002–31003; npnf201 31415–31419; npnf201 31436–31441; anf01 54632–54647 | Rome and Asia, about 190; told from Gaul | Yes: Irenaeus named; Victor's attempt is Eusebius's report (R85), told as 'tried to cut off'. Told last in part 2, so the story does not jump back. |
 | 3 | 1 | 1 | Others had already died at the games | R48, R49, R73 | anf01 3788–3808; anf01 3819–3835; Gebhardt 612–623; anf01 4239–4245 | Smyrna, the games, the persecution | Told from the letter named at 3.2.1. |
 | 3 | 1 | 2 | Find Polycarp | R49 | anf01 3819–3835; Gebhardt 612–623 | Smyrna, the stadium | Told from the letter named at 3.2.1. |
 | 3 | 1 | 3 | It was their cry against Christians | R5, R49 | anf01 4055–4058; Gebhardt 797–800; anf01 3819–3835; Gebhardt 612–623 | Smyrna, the stadium | Told from the letter named at 3.2.1. |
@@ -147,3 +147,10 @@ Each point of the review, and each finding the recheck left open.
 | Recheck, 'whose teaching he rejected' bound to Polycarp, bars 20, 22 | Changed | … a fellow pupil of Polycarp whose teaching he rejected. | … a fellow pupil of Polycarp, and rejected his teaching. | R8, R11 |
 | Recheck, 'The people of Smyrna' for the church's writers, bars 25, 22 | Changed | The people of Smyrna said they had seen the fire. | The Christians of Smyrna who sent it said they had seen the fire. | R67 |
 | Recheck notes: cross-references still in two-part numbers; 'head of its church' in the Changed table | Changed (record only) | — | Cross-references in this record renumbered to the three parts; the Changed table gives 'head of its church'. | — |
+
+## Mark's choice at the outside check
+
+| Part | Paragraph | Before | After | Mark's choice |
+|---|---|---|---|---|
+| 1 | 8 | Polycarp was put to death at Smyrna. | Polycarp was put to death at Smyrna for refusing to curse Christ. | "polycarp and alexandria - follow all recommendations" (2026-12-07) |
+| 2 | 6 | Decades later, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus. | Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus. | "polycarp and alexandria - follow all recommendations" (2026-12-07) |
