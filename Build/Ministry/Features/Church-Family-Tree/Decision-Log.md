@@ -8106,3 +8106,13 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 **What came to Mark.** Steps one and two of the study (our record, outside practice) were laid out on one page. Mark: "we did comparisons on all but edessa flood", so the ear step ran on the flood alone. The pair, unlabeled: A, the same story written to the kit's old line "one to two minutes" (298 words, every quote checked word for word against the approved brief, nothing added); B, the approved brief (about 600 words, under M10).
 
 **Ruling.** Mark: "B holds me. A feels cramped. B does not feel stretched. A tells me what happened. B allows me to experience the event as it unfolds." He named the details in B that earn their place (Abgar moving to higher ground, the iron floodgates, the torchlight watch from the Tower of the Persians, the twenty-five streams, the ban on sleeping in the workshops), and said none is padding. The slower passage, the scribes and archive keepers, "contributes something valuable". "B creates engagement through historical recovery, not literary embellishment. Its length is justified by what the surviving record holds. I would choose B for Church Family Tree without shortening it." The kit's "one to two minutes" story line does not stand.
+
+## 2026-12-07 — Engine proof, Edessa flood of 201: no further comparison; the text is locked (Mark)
+
+**What came to Mark.** The blind reading against the live tree text (X and Y, order drawn at random), after he had already chosen the engine's brief in the length study's ear pair.
+
+**Ruling.** Mark: "B no more comparisons needed". The X/Y reading is not taken. The three measures for the flood: Mark's reading (the engine's brief chosen in the ear pair: "B holds me … I would choose B for Church Family Tree without shortening it"); 1,903,136 tokens against the 2,000,000 ceiling, within it; one stop for Mark (the length). The brief is locked as one part of 595 words and waits for the recording batch (recording held, Mark 2026-12-07).
+
+**Waiting list.** The brief sends one piece to a home that does not yet exist: the later floods of Edessa (about 303, 413 and 525), as a story on an existing card or the era. No martyrdom is sent out of it.
+
+**For the list after the five (not acted on).** The story kind passed its plan test first time and no seat blocked at the full check; the plan's word estimate fell short of the written brief (about 520 against 609); `Plan.md` still lists a quote the outside mend dropped; the source checker's step asks it to edit `Research.md`, which a read-only checking hand may be refused.

@@ -24,3 +24,7 @@ Relayed from the Antioch coordinator and checked on `main`'s Decision-Log (8305e
 ## Note: the outside review (2026-12-07)
 
 Mark pasted the outside review into the Antioch thread; the Antioch coordinator relayed it to this thread, and it is saved word for word as `Outside-Review.md`. It reached this thread through the Antioch thread, not from Mark here directly.
+
+## 2. The blind reading against the live text (2026-12-07)
+
+The live tree text and the engine's brief were set as X and Y in a randomly drawn order. Meanwhile, another thread had run the length study's ear step on the flood (the engine's brief as B, beside a 298-word telling as A), where Mark chose B. Asked for his X/Y verdict, Mark: "B no more comparisons needed". The X/Y reading is not taken; the key was never shown and is discarded. The first measure for this run rests on his length-study verdict for the engine's brief.
