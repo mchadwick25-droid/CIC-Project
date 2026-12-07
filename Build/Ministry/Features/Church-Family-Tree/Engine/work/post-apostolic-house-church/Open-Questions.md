@@ -26,3 +26,11 @@ The choices:
 - B. Keep three parts, part one at about 5:20.
 
 **Mark's answer (2026-12-07):** "A, add a fourth part". The author re-divides the brief into four parts; the recheck tests the new division.
+
+## 3. The two lines the outside check left standing
+
+`Fix-Outside-Check.md`: sentences 19, not_held 0, findings 2, bars 17, 20. Under `steps/outside-review.md` (The count, MARK), Mark chooses for each line the sentence as it stands or the checker's words; a Haiku hand applies his choice. (`tally.py outside` had already counted this brief's one outside review before the ordered fix, so this round is recorded in its own files.)
+- 1.4.2 (bar 20): as it stands, "It wrote that letter, now known as First Clement, after Clement who then led Rome's church, to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders." The checker's words: "It wrote that letter to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The letter is now known as First Clement, after Clement, who then led Rome's church."
+- 4.1.1 (bar 17): as it stands, "In Polycarp's days at Smyrna, Ignatius, the overseer of Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome." The checker's words: "In Polycarp's days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome."
+
+**Mark's answer:** waiting.
