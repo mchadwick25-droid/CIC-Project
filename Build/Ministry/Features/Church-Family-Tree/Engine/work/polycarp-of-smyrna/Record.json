@@ -22,7 +22,12 @@
     "claims-check": 103137,
     "source-check": 203154,
     "author-engine": 239117,
-    "research-engine": 105126
+    "research-engine": 105126,
+    "eseat-teacher": 82882,
+    "eseat-pastor": 83073,
+    "eseat-seeker": 83419,
+    "eseat-reassessing": 83212,
+    "eseat-skeptic": 83470
   },
   "reported": {
     "research": 256380,
@@ -38,6 +43,11 @@
     "claims-check": 103137,
     "source-check": 203154,
     "author-engine": 239117,
-    "research-engine": 105126
+    "research-engine": 105126,
+    "eseat-teacher": 82882,
+    "eseat-pastor": 83073,
+    "eseat-seeker": 83419,
+    "eseat-reassessing": 83212,
+    "eseat-skeptic": 83470
   }
 }
