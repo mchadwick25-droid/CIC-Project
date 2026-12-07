@@ -249,8 +249,8 @@ Held old sources the map lacks: Eusebius, Life of Constantine III.64-65 (S17, in
 | Discipline: marriage | 10 (R44, R51, R53, R57, R58, R59, R60, R73, and R54, R56 on the Paraclete's rule) | 5 (R26, R28, R99, R110, R111) |
 | The Paraclete and prophecy now, ecstasy | 16 (R18, R46, R48, R49, R52, R56, R62, R65, R66, R67, R69, R70, R77, R84, R85, R86) | 11 (R2, R4, R7, R13, R23, R24, R83, R92, R94, R96, R98) |
 | Women prophets | 9 (R18, R49, R50, R52, R66, R77, R87, R88, R89) | 6 (R5, R28, R29, R90, R91, R92) |
-| Discipline: fasting and food | 5 (R41, R42, R43, R44, R45) | 4 (R26, R92, R93, R99, R109) |
-| Faith: God and Christ | 3 (R41, R47, R76) and R55 | 4 (R83, R92, R93, R99) |
+| Discipline: fasting and food | 5 (R41, R42, R43, R44, R45) | 5 (R26, R92, R93, R99, R109) |
+| Faith: God and Christ | 4 (R41, R47, R55, R76) | 4 (R83, R92, R93, R99) |
 | Forgiveness and church order | 4 (R60, R61, R62, R63) | 6 (R16, R30, R91, R99, R109, R123) |
 | Martyrdom and flight | 3 (R64, R65, R68) | 6 (R21, R22, R31, R117, R118, R119) |
 | Conflict with the churches | 4 (R54, R74, R75, R43) | 18 (R3, R8, R10, R11, R12, R13, R17, R19, R32, R33, R34, R35, R40, R94, R97, R112, R113, R114) |
