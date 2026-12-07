@@ -1,18 +1,27 @@
 {
   "kind": "story",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 195094,
     "research-check": 159461,
     "research-mend": 153089,
-    "author": 120291
+    "author": 120291,
+    "seat-plan-seeker": 79011,
+    "seat-plan-skeptic": 79134
   },
   "reported": {
     "research": 195094,
     "research-check": 159461,
     "research-mend": 153089,
-    "author": 120291
+    "author": 120291,
+    "seat-plan-seeker": 79011,
+    "seat-plan-skeptic": 79134
   }
 }
