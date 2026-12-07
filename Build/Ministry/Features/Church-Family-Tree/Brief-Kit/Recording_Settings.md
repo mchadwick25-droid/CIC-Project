@@ -4,6 +4,20 @@ Every paid run passes these on the command, one story per command, and its print
 
 Every recording, a person or a tradition, is brought to −23.5 LUFS, Daniel's measured level, by one linear gain before its single encode, with its true peak at or below −1 dBTP. The run prints each item's measured loudness, the gain and the result.
 
+## What the tool does to the text first
+
+Every run, a person or a tradition, in either voice, sends the voice the approved text with these changes and no others (Decision-Log, 2026-12-06 and 2026-12-07):
+
+1. **Names.** A name listed in `Build/tools/tree-narration-pronunciations.json` is replaced by its respelling. The table holds only names a voice said wrongly as written. A respelling is plain letters, with no capitals, hyphens or doubled vowels ("Yoosebius", "Sesarea"); capital-and-hyphen respellings made the voice stress every syllable and are not used. An entry may carry a respelling for one voice only (Gaul is respelled for Alice, not Daniel).
+2. **Numbers.** Years, ranges, decades, ordinals, dates and regnal numerals are spelled the way a narrator says them: 328 "three twenty-eight", 1713 "seventeen thirteen", 14 September "the fourteenth of September", Leo I "Leo the first".
+3. **Nothing else.** The audio may change how a word is said, never which words are said. The page text, the census and the recording fingerprint stay as written, and the paragraph times are matched to the page text.
+
+The voices follow a light BBC-type English. The page keeps US spelling; the voices say it in their own accent.
+
+The run prints, before the first request: the `respellings` line (live and held counts), each item's respellings with their counts, and the `spoken numbers` line (a count of each kind and any number left as written). These are checked with the settings before the run is called valid.
+
+**A new name.** Test it as written, in a short sentence, in both voices. Add a respelling only if Mark hears the plain form fail, write it in plain letters, and test it in the same sentence. A name heard right is listed under `asWritten` in the table with the voices, model and date. Mark's words go in the Decision-Log.
+
 ## A person
 
 Alice. Documented stories use the same voice id, model and voice settings. `eleven_multilingual_v2` reads no audio tags, so a person run sends no `--open-tag` or `--closing-tag`.

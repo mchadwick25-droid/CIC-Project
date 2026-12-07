@@ -7921,3 +7921,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Recorded.** The 100 names of batches 3 and 4 are listed under `asWritten` as right in both voices; the list now holds 427 names. All 200 of the next 200 names are right as written, with no respelling needed. Together with the top 200 (188 right as written in both voices, Gaul in Daniel only, and Gaul, Toledo and Melitius respelled), 400 of the most-spoken names and places have been heard. Respellings live in the table: Eusebius, Caesarea, Gaul (Alice only), Toledo and Melitius.
 
 **What this says about the rule.** The voices say almost every name right as written: of 400 tested, 3 needed a respelling and 1 more (Gaul) only in Alice. The table's working rule stands: test a name as written before respelling it.
+
+## 2026-12-07 — Recording_Settings.md gains "What the tool does to the text first" (Mark)
+
+**Why.** The page still described the old behaviour. Mark asked for the update to be drafted, saw the proposed section on the coordinator's page (https://claude.ai/artifact/RgPqSuvqmnfLpva7JAdXJy), and ruled: "apply it".
+
+**Decided (Mark, 2026-12-07).** `Brief-Kit/Recording_Settings.md` has one new section before "A person". It states what every run, person or tradition, in either voice, does to the text before sending it: names in the pronunciation table are replaced by plain-letter respellings (one voice only where needed, as Gaul is for Alice); years, ranges, decades, ordinals, dates and regnal numerals are spelled as a narrator says them; nothing else changes, so the audio may change how a word is said but never which words; the voices follow a light BBC-type English and the page keeps US spelling. It lists what the run prints (the `respellings` line, each item's swaps with counts, the `spoken numbers` line), checked with the settings. It also sets the rule for a new name: test it as written in a sentence in both voices, add a respelling only if Mark hears the plain form fail, test it in the same sentence, and list a name heard right under `asWritten`. Nothing else on the page changed: the loudness paragraph, both commands, the level check and the caps stand.
+
+**Not changed.** No recording and no spend.
