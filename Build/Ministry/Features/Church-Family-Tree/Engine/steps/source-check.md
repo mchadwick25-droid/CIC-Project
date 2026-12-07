@@ -1,6 +1,6 @@
 # Step: the source check
 
-**Run by** a fresh Opus hand that has seen no draft or report. **Reads** this page, `Bar.md`, `standard/rigor.md`, `Focus.md`, `Length.md`, the research file, `Card-Handover.md`, and the source files at the lines cited. **Makes** one report.
+**Run by** a fresh Opus hand that has seen no draft or report. **Reads** this page, `Bar.md`, `standard/rigor.md`, `Focus.md`, `Length.md`, its kind page in `kinds/`, if any, the research file, `Card-Handover.md`, and the source files at the lines cited. **Makes** one report.
 
 Do not rewrite: the author mends. Give findings as `Bar.md` says.
 
@@ -19,7 +19,7 @@ Read the brief and `Evidence.md`. Write `Source-Check.md`.
 
 1. Render each quote into today's English yourself, from its original at its file and lines, or from the printed wording where the original is not held. Then compare the brief's rendering. Keep yours in the report.
 2. Test every sentence against bar 1 to 9, 15, 18, 22 and 25.
-3. Test the brief as a whole against bar 27, 28 and 29. Weigh each core row the brief does not tell, as `checks/check_record.py` lists them: is it out by weight, to its one home?
+3. Test the brief as a whole against bar 27, 28 and 29. A main thing its kind page names, held but left out, is bar 28. Weigh each core row the brief does not tell, as `checks/check_record.py` lists them: is it out by weight, to its one home?
 4. Where you find a writer's error that the research left room for, add the wording to its Do not say list.
 5. Run `python checks/check_brief.py <folder>`. For each sentence past 25 words it lists, say whether it carries a chain of events or should be recast, and for each long paragraph, whether it holds one idea. One to recast is a bar 20 finding. For each word it lists as not explained in a part, say whether that part explains it (bar 21).
 

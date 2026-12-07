@@ -29,7 +29,7 @@ What a listener needs in order not to be misled is still spoken (`Bar.md` line 2
 | A meeting of the churches | Its council brief |
 | The wider world of the age | The era |
 | What passed from one tradition to the next | The river, and the tree's links |
-| Teaching and doctrine in depth | The teaching segment |
+| Teaching and doctrine in depth, past a person's own major teaching (`kinds/person.md`) | The teaching segment |
 | Sources, their debates, fine points of dating, further reading | The card, and the evidence a visitor can open |
 
 ## The part

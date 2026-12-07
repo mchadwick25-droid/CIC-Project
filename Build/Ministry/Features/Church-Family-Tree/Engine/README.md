@@ -6,12 +6,12 @@ How every Church Family Tree brief is made and checked. Each file has one job; e
 
 | File | Its job | Read by |
 |---|---|---|
-| `Foundation.md` | The witness rule, what a brief is, its readers | Every hand |
+| `Foundation.md` | The witness rule; a brief; its readers | Every hand |
 | `standard/` | How a brief is written | The author, the checks |
 | `Focus.md` | Whose story a brief tells, and its weight | Research, the author, the checks |
 | `Length.md` | What goes in, where the rest goes, parts | Research, the author |
-| `Bar.md` | The one list of what blocks | The author, every check |
-| `steps/` | One page a step; `coordinator.md` gives their order | Its hand |
+| `Bar.md` | What blocks | The author, every check |
+| `steps/`, `kinds/` | A page a step (order: `coordinator.md`); a page a kind | Its hand |
 | `templates/` | Blank forms | Whoever fills them |
 | `checks/` | Scripts that count, check and build Mark's pages | The coordinator |
 | `Lock.md` | The locked engine and its change orders | Every change |
@@ -48,4 +48,4 @@ A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` o
 
 ## Limits
 
-`README.md` 400 words; `Foundation.md`, `Focus.md`, `Length.md`, `standard/` 600, `standard/craft.md` 630; steps 400, `steps/research.md` 420, `steps/card.md` 410; `Bar.md` 1,100. Only Mark changes a limit.
+`README.md` 400 words; `Foundation.md`, `Focus.md`, `Length.md`, `standard/` 600, `standard/craft.md` 630; steps 400, `kinds/` 500, `steps/research.md` 420, `steps/card.md` 410; `Bar.md` 1,100. Only Mark changes a limit.

@@ -7845,3 +7845,18 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 - `checks/check_brief.py` adds `briefs_under`. `checks/tally.py` (`--lessons`, `--waiting`) and `checks/build_page.py` (`--trend`) use it to search every brief library at any depth, so people and stories inside a tradition are counted, and the engine's frozen standards are not. The lessons and trend tests now use nested folders, and a new test covers the libraries.
 - `Rulings.md` adds M12. `Lock.md` names M12 beside each changed line. The replay passes unchanged.
 - Briefs in progress on other branches move when those branches take `main`: Antioch to `Tradition-Briefs/antiochene-church-third-century/`; the Edessa flood to `Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/`; Alexandria and Montanism to their own tradition folders; Polycarp to `Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/`.
+
+## 2026-12-07 — Brief engine change order: one page per kind, person, story and council (M13, M14)
+
+**What came to Mark.** Mark: "we also have to clarify the style and focus difference, the main things may be different than a tradition". The engine had one focus row per kind, and its telling rules were written with a tradition in mind. The kit's kind pages and today's rulings (person or story, the nine story kinds, martyr priority, story length) sat nowhere the engine reads. Choices: A, one engine page per kind; B, more lines in the pages that exist; C, point the engine at the kit's pages. Then first drafts of the person, story and council pages.
+
+**Ruling.** Mark: "a for one engine page per kind". On the person page: "for people we want a part or second part that clarifies what they taught, their major and unique theology and doctrines"; "what they defended and what they challenged". Then: "they're ready, put them in".
+
+**What changed.**
+- `Engine/kinds/person.md`, `kinds/story.md`, `kinds/council.md` (new), as Mark approved them. Each page gives its kind's center, main things, shape or kind, telling, length and traps. Era and river wait. Tradition has no page: the locked pages are its standard.
+- The person page requires every person brief to make clear what they taught: their major teachings, what in their theology and doctrine was theirs alone, what they defended and what they challenged, each side given in its own words. Where part one cannot hold the life and the teaching both, the teaching gets part two (M13).
+- `steps/plan.md` and `steps/source-check.md`: the planner (and so the author) and the source checker read the brief's kind page. A main thing it names, held in the research but left out, is a bar 28 finding.
+- `Length.md`: a person's own major teaching stays in their brief. The teaching segment keeps what lies past it.
+- `checks/check_pages.py` and `README.md`: the kind pages get a word limit of 500 (the person page runs 466), and the README lists them. Mark has not set this limit; it is his to change.
+- `Rulings.md`: adds M13 and M14. `Lock.md`: M14 against each changed locked line. The kind pages stay outside the lock until each kind has passed its test brief.
+- The replay passes unchanged: traditions are judged exactly as locked.
