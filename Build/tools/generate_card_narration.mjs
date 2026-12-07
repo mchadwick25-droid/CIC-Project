@@ -31,6 +31,11 @@ export const cardAudioDir = path.join(siteDir, 'audio/cards');
 export const manifestPath = path.join(cardAudioDir, 'manifest.json');
 export { fingerprint, parseArgs, planPieces };
 
+/** The shared paid-run check reads voiceSettings; this tool's flag for them is --settings-json. */
+export function paidSettingsOf(opts) {
+  return { voiceId: opts.voiceId, model: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.settingsJson };
+}
+
 /** One piece per built, live world with a card summary, in census order. */
 export function cardPieces(census) {
   return census.movements
@@ -48,7 +53,7 @@ async function run() {
   console.log(`${pieces.length} pieces; ${upToDate.length} up to date; ${toGenerate.length} to generate, ${total} characters`);
   if (opts.dryRun) { toGenerate.forEach((p) => console.log(`  would generate: ${p.key} (${p.text.length} chars)`)); return; }
   if (!toGenerate.length) { console.log('Nothing to do.'); return; }
-  requirePaidSettings(opts);
+  requirePaidSettings(paidSettingsOf(opts));
   requireApprovedRun(opts, total);
   for (const [flag, value] of [['--output-format', opts.outputFormat], ['--settings-json', opts.settingsJson]]) {
     if (!value || value.startsWith('--')) throw new Error(`${flag} is required and is never read from the environment.`);

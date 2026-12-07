@@ -8490,3 +8490,13 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 Every brief passed on its first attempt, and every minute passed the voice check. The words-match check passed on all 1,248 scripts before the run. Paragraph times were made for all five, and the tree pages were regenerated.
 
 **Not done.** Antioch and the Edessa flood record once their release is on main. Older recordings, and the nine older person profiles without new audio, are held: Mark said "hold on these".
+
+## 2026-12-07 — The mended Syriac card-back summary goes out with a new clip (Mark)
+
+**Mark's words.** "B, record it now", answering whether to keep Mar Yausep's live card-back summary until a clip was made (A) or to record the clip now (B) (Open-Gaps, "Syriac Christianity of Edessa and Nisibis: the mended card-back summary waits on Mark", 2026-12-07).
+
+**What changed.** The mended and checked summary replaces the live one in `records/worlds/syr.yaml`, the census and the map: "Between about 201 and about 410, Syriac-speaking Christians lived on the border of the Roman and Persian empires, at Edessa and Nisibis. They taught the faith through hymns and symbols. Ephrem, a deacon, answered rival teachers by name." The three claims the entry check found the record does not hold are gone: the covenant's vow "for life", "lived in town with their families" and "the 340s". The Syriac package is rebuilt and repinned.
+
+**The recording.** One clip, with the voice and settings of every other card back, printed before the request: `pqHfZKP75CvOlQylNhV4`, `eleven_v4`, `mp3_44100_64`, `{"stability":0.55,"similarity_boost":0.8,"style":0.1,"use_speaker_boost":true}`, character cap 250. 236 characters, 114 credits, 18.7 seconds. Read back by speech-to-text, it says the approved words; only the names Edessa and Ephrem came back in the recogniser's own spelling.
+
+**A tool fix on the way.** The card-back tool could not start a paid run: it handed the shared paid-run check its settings under `settingsJson`, where the check reads `voiceSettings`. `Build/tools/generate_card_narration.mjs` now passes them under the name the check reads, with a test. No request was sent before the fix.
