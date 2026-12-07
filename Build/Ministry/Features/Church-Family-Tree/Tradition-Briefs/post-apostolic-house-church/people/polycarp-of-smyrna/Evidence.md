@@ -17,23 +17,28 @@ One line for each sentence of the brief, in order.
 | 1 | 3 | 3 | He wrote, he said, only because they had asked | R26, R36 | anf01 3305–3309; anf01 3484–3494 | Smyrna | No: his own words, told as his ('he said'). 'The apostle Paul': R36. |
 | 1 | 3 | 4 | Irenaeus, Polycarp's pupil, called it a very powerful letter | R8, R23, R90, R91 | anf01 54568–54581; anf01 39889–39896; npnf203 39853–39855; PL23 51569–51571; npnf203 38783–38785 | Gaul, about 180; Bethlehem, about 392 | Yes: Irenaeus, who heard him as a boy (R8), and Jerome named, Jerome writing more than two hundred years after the letter (the fourteenth year of Theodosius, R91). |
 | 1 | 4 | 1 | Polycarp rested his counsel on his faith | R134 | anf01 3271–3283 | Smyrna | No: his own letter, ch. 2. |
+| 1 | 4 | 2 | He wrote that "by grace you are saved | R133 | anf01 3255–3258 | Smyrna | No: his own letter, ch. 1; his words. |
 | 1 | 5 | 1 | Polycarp wrote that an elder at Philippi named Valens | R38 | anf01 3531–3562 | Philippi (Latin chapters) | Told as Polycarp's own judgment ('wrote that'), from his letter. |
 | 1 | 5 | 2 | Polycarp grieved for him and his wife | R38 | anf01 3531–3562 | Philippi (Latin chapters) | No: his own letter. |
 | 1 | 5 | 3 | Do not treat them as enemies | R38 | anf01 3531–3562 | Philippi (Latin chapters) | No: his own letter. |
 | 1 | 6 | 1 | Because of Valens, he urged them all | R38 | anf01 3531–3562 | Philippi (Latin chapters) | No: his own letter. |
 | 1 | 6 | 2 | Earlier in the letter he called the love of money | R28 | anf01 3334–3341 | Smyrna to Philippi | No: his own letter. |
 | 1 | 6 | 3 | Elders were to bring back the straying | R31, R32 | anf01 3403–3405; anf01 3412–3413 | Smyrna to Philippi | No: his own letter. |
-| 1 | 7 | 1 | Whoever did not confess that Jesus Christ | R33 | anf01 3433–3439 | Smyrna | No: his own letter, in his words. |
-| 1 | 7 | 2 | Whoever twisted the Lord's sayings | R33 | anf01 3433–3439 | Smyrna | No: his own letter. |
-| 1 | 7 | 3 | He pointed to the endurance they had seen | R36 | anf01 3484–3494 | Philippi, early second century | No: his own letter. |
-| 1 | 8 | 1 | Polycarp was put to death at Smyrna | R1, R68 | anf01 3988–3992; Gebhardt 738–746; anf01 4158–4165; Gebhardt 886–891 | Smyrna, the stadium and the pyre | Told in the letter's voice (the church's account, 3.2.1); the plain fact the church tells. |
-| 1 | 8 | 2 | Smyrna's church wrote down how he died, and copyists carried the account on | R74, R76 | anf01 4263–4275; anf01 4315–4322 | Smyrna to Philomelium, within a year; the copyists' note, after the second century | Yes: his own church, and the copyists' own note, a later hand (the Martyrdom, chs. 20, 22). |
+| 1 | 7 | 1 | He told them not to pay back evil | R27, R40 | anf01 3282–3286; anf01 3594–3598 | Smyrna to Philippi | No: his own letter. |
+| 1 | 8 | 1 | Whoever did not confess that Jesus Christ | R33 | anf01 3433–3439 | Smyrna | No: his own letter, in his words. 'As a real man': the plain gloss of 'in the flesh'. |
+| 1 | 8 | 2 | Whoever twisted the Lord's sayings | R33 | anf01 3433–3439 | Smyrna | No: his own letter; 'to suit his own desires' is R33's own clause. |
+| 1 | 8 | 3 | Christ, he wrote, was their hope | R35 | anf01 3463–3473 | Smyrna | No: his own letter. |
+| 1 | 8 | 4 | He pointed to the endurance they had seen | R36 | anf01 3484–3494 | Philippi, early second century | No: his own letter. |
+| 1 | 9 | 1 | Polycarp was put to death at Smyrna | R1, R68 | anf01 3988–3992; Gebhardt 738–746; anf01 4158–4165; Gebhardt 886–891 | Smyrna, the stadium and the pyre | Told in the letter's voice (the church's account, 3.2.1); the plain fact the church tells. |
+| 1 | 9 | 2 | Smyrna's church wrote down how he died, and copyists carried the account on | R74, R76 | anf01 4263–4275; anf01 4315–4322 | Smyrna to Philomelium, within a year; the copyists' note, after the second century | Yes: his own church, and the copyists' own note, a later hand (the Martyrdom, chs. 20, 22). |
 | 2 | 1 | 1 | Polycarp, bishop of Smyrna, came to Rome in the second century | R13, R14, R15, R17, R88 | anf01 54651–54654; npnf201 31591–31602; anf01 54655–54658; npnf201 31603–31605; anf01 54658–54661; npnf201 31605–31607; npnf201 22846–22869 | Rome, in the time of Anicetus; Jerome: under Antoninus Pius | Told with the next sentence, where Irenaeus is named. 'In the second century': the Dates table, rough; no year (R88 puts it under Antoninus Pius, a later writer). |
-| 2 | 1 | 2 | Polycarp kept it, his pupil Irenaeus wrote | R8, R14, R15, R76 | anf01 54568–54581; anf01 54655–54658; npnf201 31603–31605; anf01 54658–54661; npnf201 31605–31607; anf01 4315–4322 | Rome, in the time of Anicetus; told from Gaul, about 190 | Yes: Irenaeus, who heard him as a boy, writing some 35 years after the visit. 'John, the Lord's disciple': Irenaeus's own words (R14). |
-| 2 | 1 | 3 | Neither persuaded the other, yet they shared the Lord's Supper | R14, R15, R16, R45 | anf01 54655–54658; npnf201 31603–31605; anf01 54658–54661; npnf201 31605–31607; anf01 54661–54664; npnf201 31609–31612, 31655–31657; npnf201 31609–31612 | Rome, in the time of Anicetus | Told as Irenaeus's report (2.1.2). 'Gave place' is the research's wording (Do not say); what it meant is Contested (R45). |
-| 2 | 2 | 1 | There, by Irenaeus's account, Polycarp turned many | R18 | anf01 39871–39875 | Rome, in the time of Anicetus; told from Gaul, about 180 | Yes: Irenaeus named, for praise of his work. |
-| 2 | 3 | 1 | Marcion, one such teacher, once | R19 | anf01 39882–39884 | Place not given by Irenaeus | Yes: as Irenaeus reports it (3.2.1). |
-| 2 | 3 | 2 | He answered, I know you | R19 | anf01 39882–39884 | Place not given by Irenaeus | Yes: as Irenaeus reports it (3.2.1). |
+| 2 | 1 | 2 | His pupil Irenaeus wrote that the quarrel | R82, R146 | npnf201 31136–31140; anf01 54614–54621; npnf201 31459–31463 | Rome and Asia, about 190; told from Gaul and from Caesarea, early fourth century | Yes: Irenaeus named, and Eusebius (a later writer, early fourth century) for Asia's older custom. Neither says which day or fast Polycarp kept: not told. |
+| 2 | 1 | 3 | Polycarp kept it, Irenaeus wrote | R8, R14, R15, R76 | anf01 54568–54581; anf01 54655–54658; npnf201 31603–31605; anf01 54658–54661; npnf201 31605–31607; anf01 4315–4322 | Rome, in the time of Anicetus; told from Gaul, about 190 | Yes: Irenaeus, who heard him as a boy, writing some 35 years after the visit. 'John, the Lord's disciple': Irenaeus's own words (R14). |
+| 2 | 1 | 4 | Neither persuaded the other, yet they shared the Lord's Supper | R14, R15, R16, R45 | anf01 54655–54658; npnf201 31603–31605; anf01 54658–54661; npnf201 31605–31607; anf01 54661–54664; npnf201 31609–31612, 31655–31657; npnf201 31609–31612 | Rome, in the time of Anicetus | Told as Irenaeus's report (2.1.3). 'Gave place' is the research's wording (Do not say); what it meant is Contested (R45). |
+| 2 | 2 | 1 | There, by Irenaeus's account, Polycarp turned many | R18, R150 | anf01 39871–39875 | Rome, in the time of Anicetus; told from Gaul, about 180 | Yes: Irenaeus named, for praise of his work; Valentinus and Marcion are named in his sentence (R150). |
+| 2 | 3 | 1 | Marcion, one such teacher, taught, Irenaeus says | R152, R153 | anf01 33572–33591 | Place not given; told from Gaul, about 180 | Yes: Irenaeus, Marcion's opponent, named: 'Irenaeus says'. Marcion's own words are not held. |
+| 2 | 3 | 2 | Once he met Polycarp and asked | R19 | anf01 39882–39884 | Place not given by Irenaeus | Yes: as Irenaeus reports it (3.2.1). |
+| 2 | 3 | 3 | He answered, I know you | R19 | anf01 39882–39884 | Place not given by Irenaeus | Yes: as Irenaeus reports it (3.2.1). |
 | 2 | 4 | 1 | As a boy, Irenaeus heard him teach | R8, R9 | anf01 54568–54581; anf01 54575–54579 | Lower Asia (Smyrna), Irenaeus's boyhood; told from Gaul | Yes: Irenaeus named. The old words 'Late in his life' are out: Irenaeus says only 'in my early youth' and that Polycarp 'tarried a very long time' (anf01 39858–39860); no source says how old Polycarp was then. |
 | 2 | 4 | 2 | As a bishop in Gaul, Irenaeus remembered | R8, R10, R86 | anf01 54568–54581; anf01 54581–54584; npnf201 31436–31441 | Smyrna, Irenaeus's boyhood; told from Gaul, late second century | Yes: Irenaeus named. |
 | 2 | 4 | 3 | He held that Polycarp always taught | R22 | anf01 39865–39869 | Asia; told from Gaul, about 180 | Yes: told as Irenaeus's claim ('He held'). |
@@ -63,13 +68,14 @@ One line for each sentence of the brief, in order.
 | 3 | 6 | 3 | When the governor pressed him again | R61 | anf01 4003–4013 | Smyrna, the stadium | His own words. 'Pressed him again to swear by the emperor's spirit': no row's words hold it (old R43: anf01 4003–4015). |
 | 3 | 7 | 1 | Threatened with fire, he answered | R62 | anf01 4025–4038; Gebhardt 777–784 | Smyrna, the stadium | His own words. |
 | 3 | 7 | 2 | The crowd of pagans and Jewish residents | R5, R64 | anf01 4055–4058; Gebhardt 797–800; anf01 4053–4054, 4080–4082, 4195–4196, 4217–4218 | Smyrna, the stadium | Yes: 'his church wrote'; the charge against the Jewish residents is the church's, an interested party (R64). |
-| 3 | 8 | 1 | The letter says the fire curved | R67, R68 | anf01 4140–4145; Gebhardt 873–879; anf01 4158–4165; Gebhardt 886–891 | Smyrna | Yes: 'The letter says'; a wonder kept in the church's voice. |
-| 3 | 8 | 2 | Then the officials ordered an executioner | R68 | anf01 4158–4165; Gebhardt 886–891 | Smyrna | Told in the letter's voice (3.8.1). |
-| 3 | 9 | 1 | A quarrel broke out over the body | R70, R71 | anf01 4189–4204; anf01 4217–4222 | Smyrna | Told in the letter's voice (3.2.1). |
-| 3 | 9 | 2 | Afterwards his church gathered his bones | R71 | anf01 4217–4222 | Smyrna | Told in the letter's voice (3.2.1). |
-| 3 | 9 | 3 | They meant to meet with joy each year | R72 | anf01 4222–4229; Gebhardt 949–953 | Smyrna | Told in the letter's voice (3.2.1). |
-| 3 | 9 | 4 | They would keep it in memory | R72 | anf01 4222–4229; Gebhardt 949–953 | Smyrna | Told in the letter's voice (3.2.1). |
-| 3 | 10 | 1 | Generations later, when the emperor Decius | R98 | Ruinart 20537–20539; `acta–martyrum–selecta_gebhardt1902.txt` 4804–4807 | Smyrna, in the persecution under Decius, about 250 | Yes: 'an account from Smyrna' (the Martyrdom of Pionius), which names Pionius. 'Ordered Christians to sacrifice': the same Acts, ch. 3 (Ruinart 20557–20558), not R98's words. |
+| 3 | 8 | 1 | At the stake he prayed, thanking God | R66, R140 | anf01 4111–4113; anf01 4104–4124 | Smyrna, at the stake | Told in the letter's voice (3.2.1); his church gives his prayer. |
+| 3 | 9 | 1 | The letter says the fire curved | R67, R68 | anf01 4140–4145; Gebhardt 873–879; anf01 4158–4165; Gebhardt 886–891 | Smyrna | Yes: 'The letter says'; a wonder kept in the church's voice. |
+| 3 | 9 | 2 | Then the officials ordered an executioner | R68 | anf01 4158–4165; Gebhardt 886–891 | Smyrna | Told in the letter's voice (3.9.1). |
+| 3 | 10 | 1 | A quarrel broke out over the body | R70, R71 | anf01 4189–4204; anf01 4217–4222 | Smyrna | Told in the letter's voice (3.2.1). |
+| 3 | 10 | 2 | Afterwards his church gathered his bones | R71 | anf01 4217–4222 | Smyrna | Told in the letter's voice (3.2.1). |
+| 3 | 10 | 3 | They meant to meet with joy each year | R72 | anf01 4222–4229; Gebhardt 949–953 | Smyrna | Told in the letter's voice (3.2.1). |
+| 3 | 10 | 4 | They would keep it in memory | R72 | anf01 4222–4229; Gebhardt 949–953 | Smyrna | Told in the letter's voice (3.2.1). |
+| 3 | 11 | 1 | Generations later, when the emperor Decius | R98 | Ruinart 20537–20539; `acta–martyrum–selecta_gebhardt1902.txt` 4804–4807 | Smyrna, in the persecution under Decius, about 250 | Yes: 'an account from Smyrna' (the Martyrdom of Pionius), which names Pionius. 'Ordered Christians to sacrifice': the same Acts, ch. 3 (Ruinart 20557–20558), not R98's words. |
 
 ## Quotes
 
@@ -82,6 +88,7 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | "Do not treat them as enemies," … "but call them back as members who are suffering and have strayed, so that you save your whole body." | Polycarp, *Letter to the Philippians* 11 | the printed English | R38 | anf01 3558–3562 | not held (the Library has no Greek or Latin of the letter) |
 | "antichrist" | Polycarp, *Letter to the Philippians* 7 | the printed English | R33 | anf01 3433–3439 | not held (the Library has no Greek or Latin of the letter) |
 | "the firstborn of Satan" (1.6.2) | Polycarp, *Letter to the Philippians* 7 | the printed English | R33 | anf01 3437–3439 | not held (the Library has no Greek or Latin of the letter) |
+| "by grace you are saved, not by works" | Polycarp, *Letter to the Philippians* 1 | the printed English | R133 | anf01 3255–3258 | not held (the Library has no Greek or Latin of the letter) |
 | "Do you know me?" | Marcion, in Irenaeus, *Against Heresies* III.3.4 | the printed English | R19 | anf01 39882–39884 | not held (the Library holds only the printed English) |
 | "I know you: the firstborn of Satan." | Polycarp, in Irenaeus, *Against Heresies* III.3.4 | the printed English | R19 | anf01 39882–39884 | not held (the Library holds only the printed English) |
 | "Good God, what times you have kept me for, that I have to put up with this!" | Polycarp, as Irenaeus recalls him, *Letter to Florinus* | the printed English | R11 | anf01 54588–54592 | not held (the Greek of Eusebius, Church History V.20, is not in the Library) |
@@ -120,6 +127,22 @@ The first three columns are printed on the visitor's notes page as written. Unde
 | 1 | 8 | 1 (added) | Copyists kept the letter, among them Gaius, who copied it from the copy of Irenaeus, Polycarp's pupil. (end of the old part 2) | His own church wrote down how he died, and copyists carried the account on, among them Gaius, who copied it from the copy of Irenaeus, Polycarp's pupil. | Three parts (Mark, 2026-12-07): part one tells the heaviest of what came of him briefly; moved from the end of the old part 2, joined to part one | R74, R76 |
 | 2 | 1 | 1 | In Rome, Polycarp and its bishop Anicetus could not agree on how to keep Easter. | In the time of Anicetus, bishop of Rome, Polycarp, the leader of the church at Smyrna, came to Rome, and the two could not agree on how to keep Easter. | Three parts: part two opens on one moment and gives who, where and when in its first sentence, its words glossed afresh | R13, R14, R15, R17 |
 | 2–3 | all | all | Moved, no wording changed: the old part 1 paragraphs 8 to 13 (Rome, Marcion, Victor, Irenaeus) are now part 2 paragraphs 1 to 6; the old part 2 paragraphs 1 to 9 and 11 are now part 3 paragraphs 1 to 10 | — | Three parts (Mark, 2026-12-07) | as in the table above |
+
+## The M13 mend
+
+| Part | Paragraph | Sentence | Before | After | Finding it answers, with its bar number | Rows |
+|---|---|---|---|---|---|---|
+| 1 | 4 | 2 (added) | — | He wrote that "by grace you are saved, not by works", but by the will of God through Jesus Christ. | M13 finding 2, bar 28 (his letter's statement of how a person is saved; leaves the card) | R133 |
+| 1 | 7 | 1 (added) | — | He told them not to pay back evil for evil, insult for insult, blow for blow or curse for curse, and to pray for rulers and for those who persecuted and hated them. | M13 finding 3, bar 28 ('mercy' told only as a word) | R27, R40 |
+| 1 | 8 | 1 | Whoever did not confess that Jesus Christ had come in the flesh, he wrote, was "antichrist". | Whoever did not confess that Jesus Christ had come in the flesh, as a real man, he wrote, was "antichrist". | M13 finding 1, bars 15, 27 (what those he opposed denied, in plain words) | R33 |
+| 1 | 8 | 2 | Whoever twisted the Lord's sayings and denied the resurrection and the judgment was "the firstborn of Satan". | Whoever twisted the Lord's sayings to suit his own desires and denied the resurrection and the judgment was "the firstborn of Satan". | M13 finding 1 (the letter's own reason for the charge) | R33 |
+| 1 | 8 | 3 (added) | — | Christ, he wrote, was their hope and the pledge of their righteousness, and they were to imitate his patience and praise him if they suffered for his name. | M13 finding 1, bar 27 (his own reason: Christ's patience) | R35 |
+| 2 | 1 | 2 (added) | — | His pupil Irenaeus wrote that the quarrel was over the day and over the way of fasting, and Eusebius says that the churches of Asia kept the feast, by an older custom, on the fourteenth day of the moon. | M13 finding 4, bars 15, 28 (what the Easter custom was). Which day or fast Polycarp kept: no row holds it, so it is not told | R82, R146 |
+| 2 | 1 | 3 | Polycarp kept it, his pupil Irenaeus wrote, as he had with John, … | Polycarp kept it, Irenaeus wrote, as he had with John, … (a join: the pupil is named in the sentence before) | M13 finding 4 (join) | R14, R15 |
+| 2 | 2 | 1 | There, by Irenaeus's account, Polycarp turned many back from teachers the church rejected. | … from teachers the church rejected, Valentinus and Marcion among them, as he proclaimed the one truth he had received from the apostles. | M13 finding 5, bars 15, 28 (Valentinus named; what he proclaimed) | R18, R150 |
+| 2 | 3 | 1 (added) | — | Marcion, one such teacher, taught, Irenaeus says, that the God of the law and the prophets was one god and the Father of Jesus another, above him, and he cut down Luke's Gospel and Paul's letters. | M13 finding 5 (Marcion's teaching as his opponent gives it) | R152, R153 |
+| 2 | 3 | 2 | Marcion, one such teacher, once met him and asked, … | Once he met Polycarp and asked, … (a join) | M13 finding 5 (join) | R19 |
+| 3 | 8 | 1 (added) | — | At the stake he prayed, thanking God that he was counted worthy of this day and hour, to have a share among the martyrs, for the rising to eternal life of soul and body. | M13 finding 6, bar 28 (his last prayer, narrated; no quote, so no new rendering) | R66, R140 |
 
 ## Disputed
 

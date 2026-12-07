@@ -6,7 +6,7 @@ Four sections are printed on the visitor's notes page exactly as written (`check
 
 ## Sent to the card by the plan
 
-- The rest of his letter to Philippi: grace and not works, the risen Christ and the judgment, wives, widows, deacons and young men, not paying back evil, giving to the poor, anger, prayer for rulers and persecutors, Crescens and his sister (R29, R30, R37, R39, R40, R132, R133, R134, R135, R136, R137).
+- The rest of his letter to Philippi: wives, widows, deacons and young men, giving to the poor, anger, Crescens and his sister (R29, R30, R37, R39, R132, R135, R136, R137).
 - Who made him bishop: apostles in Asia, John, or those who had seen the Lord, each in its writer's voice (R7, R44, R88, R96, R118).
 - Later memory: Polycrates's list of Asia's great dead (R83); Eusebius, Jerome, Socrates, Sozomen and Photius (R77, R78, R88–R95, R99); the chronicles of Prosper, Bede, Michael the Syrian and the two Syriac chronicles (R105–R116); later letters in Ignatius's name (R101–R103).
 - Dates: the day and month in his church's letter (R75), and the competing reigns in Eusebius, Jerome, Socrates and the chronicles (R77, R80, R89, R94, R109–R111). The brief gives no year for his death; "eighty-six years" is not his age (R1, R97, R105).
@@ -22,7 +22,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 |---|---|---|---|
 | Ignatius's other counsel to Polycarp, his call for a messenger to Syria, his greetings to the people of Smyrna, and his own journey | R42, R43, R100, R123, R128, R129, R130, R131 | Ignatius of Antioch's brief | Yes |
 | The other martyrs of Smyrna, and Quintus, who came forward and gave way | R46, R50 | A story brief on the martyrs of Smyrna | No: waiting list |
-| What the church of Smyrna saw and heard around his arrest and death: the burning pillow, the voice from heaven, the long prayers, Herod's carriage, the herald, "Leave me as I am", the smell of incense, the refusal of the body | R53, R57, R58, R59, R63, R65, R66, R138, R139, R140, R141, R142, R143 | A story brief on the martyrs of Smyrna | No: waiting list |
+| What the church of Smyrna saw and heard around his arrest and death: the burning pillow, the voice from heaven, the long prayers (his last prayer at the stake is told in the brief in a line), Herod's carriage, the herald, "Leave me as I am", the smell of incense, the refusal of the body | R53, R57, R58, R59, R63, R65, R138, R139, R140, R141, R142, R143 | A story brief on the martyrs of Smyrna | No: waiting list |
 | The Easter dispute in depth: the fourteenth-day custom of Asia, Polycrates, Victor's attempt to cut off the churches of Asia, Irenaeus's plea | R82, R83, R85, R87, R94, R99, R106, R122 | The teaching segment, or a story brief on the Easter dispute | No: waiting list |
 | Anicetus, bishop of Rome | R13, R14, R15, R16, R17 | An entry for Anicetus | No: waiting list |
 | Marcion and Valentinus, and what Polycarp did in Rome | R107, R108, R113, R115, R120, R121 | Marcion of Pontus's brief, and the Valentinian traditions brief | Yes |
@@ -30,7 +30,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | John and Cerinthus at the Ephesus bathhouse | R20, R21 | A story on John at Ephesus | No: waiting list |
 | Papias of Hierapolis | R24 | An entry for Papias | No: waiting list |
 | Pionius, the martyr under Decius | R79 | A story brief on the martyr Pionius | No: waiting list |
-| The rest of his letter's counsel: Paul and the Philippians, wives, widows, deacons, grace and not works, the risen Christ and the judgment, anger, prayer for rulers, Crescens | R29, R30, R37, R39, R40, R132, R133, R134, R135, R136, R137 | The card, and the letter itself in the evidence a visitor can open | Card |
+| The rest of his letter's counsel: Paul and the Philippians, wives, widows, deacons, anger, Crescens | R29, R30, R37, R39, R132, R135, R136, R137 | The card, and the letter itself in the evidence a visitor can open | Card |
 | Who appointed him bishop | R7, R44, R88, R96, R118 | The card | Card |
 | Later memory, East and West; the copyists; the chronicles | R76, R77, R78, R80, R81, R83, R88–R95, R101–R105, R109–R116 | The card | Card |
 | The dove; the letter's charges against the Jewish residents of Smyrna | R64, R69 | The card, with the witness and its hostility named | Card |
@@ -59,6 +59,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 - The charges against the Jewish residents of Smyrna are the church's own, told by people who had reason to blame them.
 - Irenaeus says only that he saw Polycarp "in my early youth". No source says how old Polycarp was then.
 - The year of his death is not given by his church. Eusebius and Jerome's Chronicle put it under Marcus Aurelius, Socrates under Gordian, and one Syriac chronicle under Trajan. The brief names only the governor, Statius Quadratus.
+- The quarrel at Rome was over the day of the feast and the way of fasting. Irenaeus does not say which day or which fast Polycarp himself kept, and the brief does not either.
+- What Marcion taught is given as Irenaeus and Justin, his opponents, put it. None of Marcion's own words is held.
 
 ## Dates the brief told roughly, with how each is reached
 
