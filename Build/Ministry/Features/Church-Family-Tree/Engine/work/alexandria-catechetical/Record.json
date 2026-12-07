@@ -31,7 +31,8 @@
     "eseat-skeptic": 85256,
     "claims-engine": 113904,
     "source-engine": 224663,
-    "recheck-engine": 153457
+    "recheck-engine": 153457,
+    "ai-skeptic": 83609
   },
   "reported": {
     "research": 247050,
@@ -56,6 +57,7 @@
     "eseat-skeptic": 85256,
     "claims-engine": 113904,
     "source-engine": 224663,
-    "recheck-engine": 153457
+    "recheck-engine": 153457,
+    "ai-skeptic": 83609
   }
 }
