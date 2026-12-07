@@ -1,0 +1,5 @@
+# Scholar, part one (written before opening part two)
+
+Retelling for question 1: Polycarp was bishop of Smyrna in the early second century. Ignatius of Antioch, a prisoner on the way to Rome, met him and wrote to him. Polycarp held to the teaching handed down from the apostles. The church at Philippi asked him for Ignatius's letters, and he sent them with his own letter, urging mercy, honesty with money and endurance. He grieved over the elder Valens and asked the church to call him back, not treat him as an enemy. In Rome he and Anicetus disagreed over Easter and parted in peace. Irenaeus, who heard him as a boy, remembered him turning people back from teachers such as Marcion, and recalling the apostles' words.
+
+Part one: episode. It gives his life and teaching, and a listener learns who he was. But it names his age at the point where the King is refused, and nothing yet happens to him because of it. The center, what he did when it was tested, is not told here. It reads as the first half of a whole.
