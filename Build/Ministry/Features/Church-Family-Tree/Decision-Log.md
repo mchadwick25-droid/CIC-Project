@@ -7996,3 +7996,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **Ruling.** Mark (pasted, saved as `Engine/work/antiochene-church-third-century/Blind-Comparison-Review.md`): "Verdict: X is better. It matches the Scattered Households standard much more closely." The key: X was the engine's brief, Y the live text. On the first measure, the engine's Antioch brief is judged better than the live text, as Syriac's was. The other two: 3,009,912 tokens recorded against the 2,500,000 ceiling (rough: resumed hands report about their context size); three stops for Mark (the full check, the ceiling at the recheck, the outside check's two lines). The plan stopped for no one: it passed its second test.
 
 **Left open in the reading.** "Domninus" beside "Domnus"; "their bishop Fabius"; "Through that decade"; the Dorotheus paragraph's unintroduced Cyril; Zenobia's absence; part 1 overloaded. The reviewer's suggestion: "Keep X as the base. Borrow Y's opening line, its plain account of the Athanasius and Hilary disagreement, and its gloss on letters of communion."
+
+## 2026-12-07 — Engine proof, Antioch: one ordered fix after the blind reading (Mark)
+
+**Ruling.** Mark: "a, we are at 33%". One ordered fix of the six items the blind reading left open ("Domninus" beside "Domnus"; "their bishop Fabius"; "Through that decade"; the Dorotheus paragraph's unintroduced Cyril; Zenobia's absence; part 1 overloaded), by the author, from the research file and the held Library only. No hand opens the live text. Then a fresh check, then the text is locked for his word on recording.
+
+**Usage reading.** 31% at the start, 33% after the outside steps (the hands at about 3.0 million recorded tokens), with another thread respelling about 200 names meanwhile: Antioch cost under 2% of a week on the meter's whole percentages.

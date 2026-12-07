@@ -62,3 +62,5 @@ Mark clarified: "no pushing audio, but respelling names for pronunciation 200 na
 X and Y, order drawn at random (key kept in the coordinator's scratchpad until the verdict). Mark's verdict, pasted (saved word for word as `Blind-Comparison-Review.md`): "Verdict: X is better." The key: X was the engine's brief (three parts, 1,784 words, titles removed); Y the live tree text (story and legacy, 791 words).
 
 The three measures: the blind reading prefers the engine's brief; tokens 3,009,912 recorded against the 2,500,000 ceiling; three stops for Mark (the full check, the ceiling at the recheck, the outside check's two lines).
+
+**Mark's answer (2026-12-07):** "a, we are at 33%". One ordered fix of the six items the blind reading left open, from the research file and the held Library only (no words from the live text), a fresh check, then lock for his word on recording. Usage at the end of the outside steps: 33%.
