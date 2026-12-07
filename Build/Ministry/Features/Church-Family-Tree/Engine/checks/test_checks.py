@@ -514,17 +514,25 @@ def test_a_rows_words_are_set_beside_its_source_lines(tmp_path, monkeypatch):
     assert not any("R1" in line for line in lines) and any(line.startswith("look  R2") for line in lines)
 
 
-def test_the_notes_page_copies_the_record_and_leaves_off_the_engines_columns(tmp_path):
+def test_the_notes_page_copies_the_record_and_leaves_off_the_engines_columns(tmp_path, monkeypatch):
     tally, folder = brief_folder(tmp_path)
+    notes = load("build_notes")
+    census = tmp_path / "census.json"
+    census.write_text(json.dumps({"movements": [{"id": "ephrem-the-syrian", "name": "Ephrem the Syrian"}]}), encoding="utf-8")
+    monkeypatch.setattr(notes, "CENSUS", census)
     (folder / "Card-Handover.md").write_text(
-        "# Card handover: A church\n\n## Told elsewhere\n\n| A piece of the record | Rows | Its one home | Home exists? |\n|---|---|---|---|\n| The feast | R9 | A story | no |\n\n"
+        "# Card handover: A church\n\n## Told elsewhere\n\n| A piece of the record | Rows | Its one home | Home exists? |\n|---|---|---|---|\n"
+        "| The feast | R9 | A story | no |\n| The hymns | R10 | ephrem-the-syrian | yes |\n| The fast | R11 | card | yes |\n\n"
         "## Sources this brief stands on\n\n| Work and author, with its source id | Whose voice | File and lines |\n|---|---|---|\n| A letter (S1) | Their own | x 1-2 |\n\n"
         "## Qualifications and disputes the brief left out\n\n- No year is given.\n",
         encoding="utf-8",
     )
-    built = load("build_notes").build(folder)
+    built = notes.build(folder)
     assert "A church: sources and notes" in built and "<td>Their own</td>" in built and "No year is given." in built
     assert "x 1-2" not in built and "R9" not in built and built.index("The old sources") < built.index("Told elsewhere")
+    assert '<a href="../ephrem-the-syrian.html">Ephrem the Syrian</a>' in built and "ephrem-the-syrian</td>" not in built
+    assert "The feast" not in built and "The fast" not in built and "| The hymns | Ephrem the Syrian |" in notes.paste(folder)
+    assert "<th>Where it is told</th>" in built and "Its one home" not in built
 
 
 def test_a_hand_that_runs_on_is_counted_by_its_rise(tmp_path):
