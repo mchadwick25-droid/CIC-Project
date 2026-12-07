@@ -25,7 +25,7 @@ public_open: true
 package:
   manifest_hash: "sha256:a151e9c8503ea2baad23ba4c0e46e150296ce141f53c297a5f676ea888da3ef0"
   location: "packages/syr/2026-11-04T01-51-51Z"
-thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers, women's own words, and the years after Ephrem's death."
+thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers and women's own words."
 living_tradition_flag: true
 story_placement: false
 card:
@@ -35,7 +35,7 @@ card:
   - Ephrem
   - Aphrahat
   - Jacob of Nisibis
-  summary: Between about 201 and about 410, Syriac-speaking Christians lived on the border of the Roman and Persian empires, at Edessa and Nisibis. They taught the faith through hymns and symbols. Men and women of the covenant promised to stay unmarried for life. Ephrem, a deacon, answered rival teachers by name.
+  summary: Between about 201 and about 410, Syriac-speaking Christians lived on the border of the Roman and Persian empires, at Edessa and Nisibis. They taught the faith through hymns and symbols. Ephrem, a deacon, answered rival teachers by name.
   record_holds: Rich in hymns and teaching. Thin on ordinary believers.
   topics:
   - word: Hymns and music
@@ -57,11 +57,11 @@ card:
   - word: Monks and nuns
     note: Men and women took covenant vows of celibacy.
   - word: Church leaders
-    note: Ephrem sang of Nisibis's first three bishops as lights set in the three sieges; they died owning nothing.
+    note: Ephrem sang of Nisibis's first three bishops as lights set in the three sieges, who died owning nothing.
   - word: The emperor and the state
     note: In 363 the emperor Jovian, forced by need, handed Nisibis to Persia.
   - word: Persecution
-    note: Under the emperor Licinius, Edessa's deacon Habib refused to worship what people make and was burned.
+    note: Under the emperor Licinius, Habib, a village deacon near Edessa, refused to worship what people make and was burned.
   - word: Martyrs
     note: Edessa's church laws said to remember those who died suffering for Christ on the day they died.
   - word: Heresy and false teaching
@@ -69,7 +69,7 @@ card:
   aliases:
   - name: Sons and Daughters of the Covenant
     kind: own
-    note: 'Bnay and bnat qyama: the vowed order. Not monks or nuns.'
+    note: 'Bnay and bnat qyama: the vowed order.'
   - name: Ihidaye
     kind: own
     note: The Single Ones; Aphrahat's name for vowed celibates. Not hermits or monks.

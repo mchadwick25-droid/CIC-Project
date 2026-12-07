@@ -65,3 +65,7 @@ The Persian persecution is dropped; each topic keeps one line a row holds.
 - Registry `thinness_statement` still says "the years after Ephrem's death". It is not in the `card:` block and not on the list.
 - Registry `time_window: {start: 200, end: 410}` and `doorway_description` ("the year 201", "in 410 ... took on a formal structure") are not in the card block and were not touched.
 - Topic "Free will and predestination" ("even their rival Bardaisan agreed"), "Jesus", and the other topics were not on the list.
+
+## The check's fixes, applied
+
+`Entry_Check.md` gave FIX with six changes, each applied word for word: the tile's "In prose, Ephrem answered"; "Church leaders" ending "in the three sieges, who died owning nothing."; "Persecution" naming "Habib, a village deacon near Edessa,"; the covenant alias without "Not monks or nuns."; the summary without "Men and women of the covenant promised to stay unmarried for life."; and `thinness_statement` reading "thinner on ordinary believers and women's own words." Synced with `engine.m6.cli sync` and `atlas-sync`.
