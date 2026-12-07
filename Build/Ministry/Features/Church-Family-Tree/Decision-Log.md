@@ -7883,3 +7883,13 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - Gaul in Alice: "gool". Needs a plain-letter respelling for Alice, tested in the sentence; Daniel says it right as written.
 - Toledo: Mark does not know which reading is right. The British dictionaries give tol-AY-doh and the American one tuh-LEE-doh; under the light BBC-type rule (2026-12-06) the British one fits. Not decided.
 - "elelius": batch 4 held Elias (13), Melitius (24) and Elishe (44); Mark has not said which.
+
+## 2026-12-07 — Gaul (Alice only), Toledo and Melitius respelled in plain letters (Mark)
+
+**The test.** Seven candidates for Alice and four for Daniel, one sentence each: 2 requests, 355 characters (Alice 220, Daniel 135), cap 600, charged 107 and 65, 172 in all, `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Alice: 1 Gawl, 2 Gall, 3 Gawll (Gaul), 4 Tolaydo, 5 Toleedo (Toledo), 6 Melishius, 7 Melishus (Melitius). Daniel: 1 Tolaydo, 2 Toleedo, 3 Melishius, 4 Melishus. Review recordings, not live audio. Pronunciation tests on this thread have cost 9,982 credits.
+
+**Mark, 2026-12-07 (verbatim).** On Melitius: "elelius was melitius". Then: "1 gawl, 2 tolaydo, melishius in both".
+
+**Decided.** Gaul is respelled "Gawl" for Alice only; Daniel says it right as written, so his entry is unchanged. Toledo is respelled "Tolaydo", the British tol-AY-doh, in both voices, which is the reading the light BBC-type rule (2026-12-06) points to. Melitius is respelled "Melishius" in both voices. All three are plain letters with no capitals or hyphens. Melitius is removed from the as-written list, where it had been put by mistake; the loader's check that no name is both listed as written and respelled caught it. 188 names from the top 200 stay listed as right as written; Gaul is recorded as right in Daniel only.
+
+**Not changed.** No live recording is touched. Recordings already made keep the old readings (for example Alice's "gool" for Gaul) until each is replaced.

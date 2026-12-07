@@ -477,7 +477,7 @@ const sevenEntries = SEVEN.map(([written, say]) => ({ written, say, form: 'respe
 
 test('pronunciation list: Eusebius and Caesarea in plain letters; the other five of the first seven are said as written', () => {
   const list = loadPronunciations();
-  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea']]);
+  assert.deepEqual(list.entries.map((e) => [e.written, e.say]), [['Eusebius', 'Yoosebius'], ['Caesarea', 'Sesarea'], ['Gaul', 'Gaul'], ['Toledo', 'Tolaydo'], ['Melitius', 'Melishius']]);
   assert.ok(list.entries.every((e) => e.form === 'respelling' && !/[A-Z]{2,}|-/.test(e.say)), 'plain letters: no capitals, no hyphens');
   for (const n of ['Origen', 'Hexapla', 'Rufinus', 'Decius', 'Nazianzus']) assert.ok(list.asWritten.includes(n), n);
   assert.ok(list.paragraphPause);
@@ -1078,7 +1078,7 @@ test('pronunciation list: every entry carries who set it and when; contested ent
 
 test('names tested as written are listed, and none also has a respelling', () => {
   const list = loadPronunciations();
-  assert.equal(list.asWritten.length, 228);
+  assert.equal(list.asWritten.length, 227);
   assert.ok(!list.asWritten.includes('Gaul') && !list.asWritten.includes('Toledo'), 'names not yet right in both voices are not listed');
   assert.ok(['Edessa', 'Qona', "Sha'ad", 'Antioch'].every((n) => list.asWritten.includes(n)));
   const spoken = new Set([...list.entries, ...list.held].map((e) => e.written));
@@ -1087,6 +1087,15 @@ test('names tested as written are listed, and none also has a respelling', () =>
   fs.writeFileSync(file, JSON.stringify({ asWritten: { tested: [{ names: ['Nicaea'] }] }, entries: [{ written: 'Nicaea', say: 'x', form: 'respelling' }] }));
   assert.throws(() => loadPronunciations(file), /both tested as written/);
   fs.unlinkSync(file);
+});
+
+test('Gaul is respelled for Alice only; Toledo and Melitius for both voices', () => {
+  const { entries } = loadPronunciations();
+  const alice = 'Xb7hH8MSUJpSbSDYk0k2';
+  const daniel = 'onwK4e9ZLuTAKqWW03F9';
+  const t = 'Gaul, Toledo and Melitius.';
+  assert.equal(applyPronunciations(t, entries, alice), 'Gawl, Tolaydo and Melishius.');
+  assert.equal(applyPronunciations(t, entries, daniel), 'Gaul, Tolaydo and Melishius.');
 });
 
 test('applyPronunciations: a per-voice override applies only to that voice', () => {

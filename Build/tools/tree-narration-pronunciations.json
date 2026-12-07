@@ -295,7 +295,6 @@
           "Agathon",
           "Britons",
           "Marcellinus",
-          "Melitius",
           "Strido",
           "Tacitus",
           "Theophilus",
@@ -348,6 +347,36 @@
       "setBy": "Mark",
       "date": "2026-12-06",
       "note": "Plain letters, no capitals or hyphens. Mark, 2026-12-06: Yoosebius and Yewsebius sounded the same and right; Sesarea and Sessarea sounded the same and right. The earlier capital-and-hyphen form made the voice stress every syllable."
+    },
+    {
+      "written": "Gaul",
+      "say": "Gaul",
+      "voices": {
+        "Xb7hH8MSUJpSbSDYk0k2": "Gawl"
+      },
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-07",
+      "note": "Alice said 'gool'; Daniel says Gaul right as written. Only Alice is respelled."
+    },
+    {
+      "written": "Toledo",
+      "say": "Tolaydo",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-07",
+      "note": "British reading tol-AY-doh, per the light BBC-type rule."
+    },
+    {
+      "written": "Melitius",
+      "say": "Melishius",
+      "form": "respelling",
+      "tag": "ruled",
+      "setBy": "Mark",
+      "date": "2026-12-07",
+      "note": "Plain spelling was heard as 'elelius'."
     }
   ]
 }
