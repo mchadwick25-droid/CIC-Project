@@ -417,6 +417,9 @@ Where the surviving record is lopsided, and why: the classrooms themselves (who 
 | Pierius was a celibate who taught celibacy | One saying is kept: he read Paul's words as openly preaching celibacy | R129 |
 | From about 180, teachers (no name given) | Name him: Pantaenus had charge of the instruction about that time | R10 |
 | The pupils who were put to death (as a group) | Name those Eusebius names, from Origen's own count: Plutarch, Serenus, Heraclides, Hero, a second Serenus, and Herais | R7, R8 |
+| "About 202, in the tenth year of Severus's reign" (any reckoning spoken beside a worked-out year: Alexander Severus's tenth, Philip's third, the fourth Easter, the persecution's ninth year) | The year alone: "about 202", "about 231", "about 247", "about 306", "about 311"; the reckoning goes in the Dates table and on the notes page | R2, R26, R29, R117, R118 |
+| "the Roman governor", "a bishop in Libya", "bishops in Palestine", "his bishop" (role alone) | Aemilianus the prefect; Basilides, bishop of the parishes in Pentapolis; Theotecnus, bishop of Caesarea, with Alexander, bishop of Jerusalem; Demetrius, bishop of Alexandria | R114, R133, R110 |
+| The believers nursed the sick in the plague (and no more) | Keep the cost Dionysius tells: many who nursed the sick caught it and died | R55 |
 
 ## Not for the brief
 
