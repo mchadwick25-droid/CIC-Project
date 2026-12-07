@@ -21,9 +21,9 @@ Then copy the center, alone, into `Center.txt`, and the short tellings into `Sho
 
 - Is every sentence of the short telling about the people?
 - Is each claim the size of its rows?
-- Is anything in the telling for being vivid, where their record gives it little room?
+- Is anything there for being vivid, where their record gives it little room?
 - Is anything added to look unique, or shared and dropped to look different?
 
 ## The plan test
 
-Two seats hear the short telling (`steps/seats.md`), and the script counts the fit. A plan that does not pass comes back with what they heard. Write it again whole. It is tested once more, then goes to Mark.
+Two seats hear the short telling (`steps/seats.md`), and the script counts the fit. A plan that fails is written again whole and tested once more. If it fails again, the author writes from it, with the seats' lines as notes.

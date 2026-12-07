@@ -102,6 +102,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M2 | 2026-12-06 | "2" (what came of them is weighed by what later witnesses carried on and used) | Focus.md | What came of them is weighed by what later witnesses carried on and used, heaviest first |
 | M7 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (each part can be played alone) | standard/accessibility.md | a word is explained the first time it comes in each part |
 | M8 | 2026-12-06 | "yes, add the checks and per-part glossing to the PR" (what came of them is gathered and checked) | templates/Research.md | What later witnesses carried on and used, heaviest first |
+| M9 | 2026-12-07 | "as i review the process i dont think my input is needed for the first stop, we should be able to auto the recomondation and move on without my clicking the button." | steps/plan.md | the author writes from it, with the seats' lines as notes |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

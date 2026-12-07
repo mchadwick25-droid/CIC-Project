@@ -414,11 +414,9 @@ def test_a_plan_is_heard_by_two_seats_and_tested_twice_at_most(tmp_path):
     assert tally.judge(folder, "plan")[0] == "PASS"
     (folder / "seats" / "plan-skeptic.md").write_text(LIST_SEAT.format(seat="skeptic"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "plan"]) == 1
-    assert tally.main(["tally", str(folder), "plan"]) == 1
-    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "MARK"]
-    assert tally.main(["tally", str(folder), "ruling", "plan"]) == 0
-    (folder / "seats" / "plan-skeptic.md").write_text(CLEAN_SEAT.format(seat="skeptic"), encoding="utf-8")
     assert tally.main(["tally", str(folder), "plan"]) == 0
+    assert [r["result"] for r in json.loads((folder / "Record.json").read_text())["rounds"]] == ["PLAN", "PASS"]
+    assert tally.main(["tally", str(folder), "plan"]) == 1
 
 
 def test_a_part_told_too_long_fails_the_plan(tmp_path):

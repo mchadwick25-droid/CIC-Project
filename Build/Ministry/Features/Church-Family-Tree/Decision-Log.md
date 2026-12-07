@@ -7800,3 +7800,11 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/Bar.md`, bar 21: a word on the research's Words to explain left unexplained the first time in each part (same length as before). `Engine/standard/accessibility.md`, A new word: each part can be heard alone, so a word is explained the first time it comes in each part.
 - `Engine/checks/check_brief.py`: lists each word to explain whose first use in a part has no plain word in that sentence or the one on either side; words a grown listener knows are skipped. `Engine/steps/source-check.md`, step 5: the source checker rules on each (bar 21).
 - `Engine/Rulings.md`: M7 (per-part glossing) and M8 (what came of them gathered). `check_rulings.py`: 117 of 117 hold. Five tests added or changed in `Engine/checks/test_checks.py`. No page is over its limit, and no limit changed.
+
+## 2026-12-07 — Brief engine change order: the plan's second test no longer stops for Mark (M9)
+
+**What came to Mark.** Reviewing the process, Mark looked at the engine's first stop for him: a plan that fails its second plan test went to him with three choices (A, write from the plan with the seats' lines as notes; B, one more plan test; C, stop). In both runs so far (Syriac, the Scattered Households) the plan test reached MARK, and A was the recommendation.
+
+**Ruling.** Mark: "as i review the process i dont think my input is needed for the first stop, we should be able to auto the recomondation and move on without my clicking the button." Named change order to the frozen engine. A plan that fails its second test now prints PASS with notes: the author writes from it, with the seats' lines as notes, and the full check tests the brief.
+
+**What changed.** `checks/tally.py` (the last plan test prints PASS, its lines marked as notes); `steps/plan.md`; `steps/coordinator.md` (PLAN and MARK; the plan is no longer a ruling Mark is asked for); `checks/test_checks.py`; `Rulings.md` (M9). Pages stay within their limits; 58 tests pass; 118 rulings hold their line.

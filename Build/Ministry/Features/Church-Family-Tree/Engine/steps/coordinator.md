@@ -33,11 +33,11 @@ Running the thread: `steps/thread.md`.
 `tally.py` prints one word.
 
 - **PASS.** The work goes on to its next step.
-- **PLAN.** A seat hears the short telling as a list or misses the center, or a part will not fit. The author writes the plan again, and it is tested once more.
+- **PLAN.** A seat hears the short telling as a list or misses the center, or a part will not fit. The author writes the plan again, and it is tested once more; then it is PASS, with notes.
 - **MEND.** The full check has a finding, or a seat's answer blocks. Every finding goes to the author in the checker's or the seat's own words, with the seats' rows as notes.
-- **MARK.** The work goes to Mark with its reports, as a short list of what is open: a second plan test, the recheck's seats or the outside check did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
+- **MARK.** The work goes to Mark with its reports, as a short list of what is open: the recheck's seats or the outside check did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
 
-Mark may order one more: `python checks/tally.py work/<slug> ruling <plan|recheck>`.
+Mark may order one more: `python checks/tally.py work/<slug> ruling recheck`.
 
 ## The ceiling
 
