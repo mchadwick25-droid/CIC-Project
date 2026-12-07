@@ -56,3 +56,9 @@ Mark clarified: "no pushing audio, but respelling names for pronunciation 200 na
 2. Bar 15, part 1, paragraph 10, sentence 1. As it stands: "Later still, bishops quarrelling over whether the Son is of one being with the Father went back to the synod, the meeting of bishops, that had judged Paul." The checker's words add: "It was said to have turned that phrase down."
 
 **Mark's answer (2026-12-07):** "I would accept both of the checker's recommendations." Applied word for word by a Haiku hand to part 1 and the whole brief; `tally.py settled` recorded. Both scripts run clean (looks only). Parts: 569, 611 and 604 words; grades 8.5, 9.4 and 8.1; ease 70.1, 66.3 and 72.9. The text goes to the blind reading.
+
+## The blind reading
+
+X and Y, order drawn at random (key kept in the coordinator's scratchpad until the verdict). Mark's verdict, pasted (saved word for word as `Blind-Comparison-Review.md`): "Verdict: X is better." The key: X was the engine's brief (three parts, 1,784 words, titles removed); Y the live tree text (story and legacy, 791 words).
+
+The three measures: the blind reading prefers the engine's brief; tokens 3,009,912 recorded against the 2,500,000 ceiling; three stops for Mark (the full check, the ceiling at the recheck, the outside check's two lines).
