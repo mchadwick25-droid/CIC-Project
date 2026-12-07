@@ -39,7 +39,8 @@
     "m13-research": 158641,
     "m13-recheck": 142953,
     "m13-ai-skeptic": 85237,
-    "m13-outside-check": 127582
+    "m13-outside-check": 127582,
+    "haiku-apply-m13": 127229
   },
   "reported": {
     "research": 256380,
@@ -72,6 +73,7 @@
     "m13-research": 158641,
     "m13-recheck": 142953,
     "m13-ai-skeptic": 85237,
-    "m13-outside-check": 127582
+    "m13-outside-check": 127582,
+    "haiku-apply-m13": 127229
   }
 }
