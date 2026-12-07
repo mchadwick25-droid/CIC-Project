@@ -67,6 +67,7 @@ Each change below is an entry field outside the card. Evidence is the row or the
 | `voices[3]` (Serapion) | "bishop about 191 to 211, who let the Gospel of Peter be read at Rhossus, read it properly, and withdrew the permission" | "bishop of Antioch from about 190, who let the gospel read under Peter's name be read at Rhossus, then read it in copies from those who used it, and found much in it true to the Savior's teaching and some things added" | R1 to R3, R7; no source held gives the year he died, and R8, R9 say only "early in the 200s"; Do not say, "Serapion banned the Gospel of Peter at once" |
 | `legacy`, paragraph 3 | "... Lucian, a presbyter of Antioch whom he calls Paul's successor, kept out of communion with the bishops for many years. That line from Paul through Lucian to Arius is Alexander's charge in his quarrel with Arius." | "He charged that Lucian, a presbyter of Antioch, had carried on Paul's teaching and kept out of communion with the bishops who judged Paul for many years. That line ... is Alexander's charge ..." | R45, R74; the brief's Part 3; Do not say, "Lucian was Paul's successor (unqualified)" |
 | `people[0].year` (Serapion) | 191 | 190 | R7; Dates table: "about 190", worked out |
+| `voices[4]` (Aurelian) | "Aurelian - who took the city back from Palmyra in 272 and settled the dispute by ordering the church's house given to those to whom the bishops of Italy and Rome wrote" | "Aurelian - emperor from 270 to 275, who settled the dispute by ordering the church's house given to those to whom the bishops of Italy and Rome wrote" | No row holds 272 or the retaking of the city; Mark, "take all three recommendations" (Decision-Log, 2026-12-07) |
 | `documentedStories[0].title` | "Lucian of Antioch, Nine Years in Prison" | "Lucian of Antioch, Put to Death at Nicomedia" | R59 to R61: Eusebius says he was committed to prison and put to death, and gives no length; nine years is not held |
 | `documentedStories[0].when` | "312" | "about 312" | R60, R61; Dates table |
 | `documentedStories[0].text` | first two sentences: a lifelong work on the Greek Bible and "a revision of the Septuagint and Gospels used across the Greek East for centuries"; pupils "called themselves 'fellow-Lucianists' long after he was dead" | the card json's new sentences: his learning in sacred things, Jerome's copies, Arius's one word, Philostorgius's list | R60, R61, R73, R94; no held source says a revision of the Septuagint; the Library note that says so is a translator's |
@@ -83,7 +84,6 @@ Not changed because the brief makes no contrary claim: `why`, `relationsSummary`
 
 A claim stays where no held source or brief contradicts it. These had no support found among the rows:
 
-- `voices[4]` (Aurelian): that he "took the city back from Palmyra in 272". No row gives it; Zenobia and Palmyra come only from Athanasius and Theodoret (R100, R103), who do not say it.
 - `voices[0]` (Paul): "surviving only in his enemies' minutes" holds only as far as his fragments (R49, R89 to R91); no row calls them minutes.
 
 ## For the brief's owner

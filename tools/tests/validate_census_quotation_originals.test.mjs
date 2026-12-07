@@ -106,6 +106,14 @@ test("a tradition's story's quotations are checked like a council story's", () =
   assert.match(errs[0], /documentedStories\[\d+\]\.quotationOriginals\[0\]\.printed .*does not stand in/);
 });
 
+test("a story's verification line is one of three, translation included", () => {
+  const set = v => (card, m) => { m.documentedStories[0].verification = v; };
+  assert.deepEqual(errorsFor(set("checked against the primary text in translation"), NICAEA), []);
+  const errs = errorsFor(set("checked somewhere"), NICAEA);
+  assert.equal(errs.length, 1);
+  assert.match(errs[0], /documentedStories\[0\]\.verification must be one of/);
+});
+
 test("a council's how-it-worked lines must be non-empty strings", () => {
   const errs = errorsFor(co => { co.howItWorked.push(""); }, NICAEA);
   assert.equal(errs.length, 1);
