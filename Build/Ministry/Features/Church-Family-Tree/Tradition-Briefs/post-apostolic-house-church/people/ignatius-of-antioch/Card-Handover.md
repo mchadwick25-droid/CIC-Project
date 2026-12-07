@@ -38,6 +38,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | More of his own lines on the bishop and the church: bishops set in place by the will of Jesus Christ, the bread of God inside the altar, the silent bishop honored as the Lord, some who call a man bishop and act without him, meeting often, honoring the bishop | R13, R15, R16, R20, R26, R69 | The card | Card |
 | More of his own lines against false teaching: branches of the cross, beasts in human shape, "near the sword is near God" | R37, R40, R64 | The card | Card |
 | His fear of being unworthy, and his greeting to Polycarp | R7, R35 | The card | Card |
+| Chrysostom's telling of the road and of his office: a teacher equal to Peter, and the cities on the road cheering him on | R106, R107 | The card | Card |
+| Theodoret's word that Peter made him bishop and that he was eaten by beasts | R114 | The card | Card |
 | Lesser lines of his own | R9, R11, R27, R32, R41, R46, R70, R78, R130, R131 | The card | Card |
 | His second name, Theophorus | R4, R115, R127, R144 | The card | Card |
 | "Christianity is great when the world hates it", and the other readings | R44, R84, R132, R133 | The card | Card |
@@ -59,7 +61,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S8: Athanasius of Alexandria, On the Councils of Ariminum and Seleucia 47 | Mid fourth century, in the quarrel over the Son | A later writer | The words on the one physician, and how Athanasius read them | `npnf204_athanasius-select-works-letters.xml` 59204-59230; Greek: `athanasius_opera-omnia-pg26-grc-lat_migne1857.txt` 64275-64281 |
 | S10: John Chrysostom, Eulogy on Saint Ignatius | Antioch, late in the fourth century | A preacher of his own city | The theater, and his body carried home to Antioch | `npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml` 9936-9945, 10313-10376 |
 | S11: Jerome, Lives of Illustrious Men 16 | Bethlehem, about 392 | A later writer | His remains outside the Daphne gate | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 39826-39831 |
-| S13: Theodoret of Cyrrhus, Eranistes | Cyrrhus in Syria, fifth century | A later writer | He brought Ignatius's words forward as testimony | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 20250-20270 |
+| S13: Theodoret of Cyrrhus, Eranistes | Cyrrhus in Syria, fifth century | A later writer | He quoted Ignatius on Christ's two natures | `npnf203_theodoret-jerome-gennadius-rufinus.xml` 20250-20270 |
+| S20: Later letters written under his name | Written later than Ignatius, under his name | Later writers | That more letters were later written under his name | `anf01_apostolic-fathers-justin-irenaeus.xml` 11192-11194, 11282-11287 |
 | S25: Severus of Antioch, Select Letters I.57 | Sixth century, in a church quarrel | A later writer | He used Ignatius's warnings against division | `severus-of-antioch_select-letters-book6-part1_brooks1903.txt` 6705-6716 |
 
 ## Qualifications and disputes the brief left out
@@ -86,8 +89,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | "early in the second century"; "in the second century" | Eusebius's Chronicle: under Trajan's persecution, in Trajan's tenth and eleventh years; Jerome: the eleventh year of Trajan | Rough: his letters give no year, and later writers put his death in Trajan's reign | R101, R111 |
 | "on 23 August", with no year | The day before the ninth of the Kalends of September | Fixed: the day only, in his own letter | R10, R140 |
 | "about 180", for Irenaeus | While Eleutherus held the see of Rome | Worked out from Irenaeus's own list of Rome's bishops | R89 |
-| "a century later", for Origen | Origen wrote in the third century | Rough | R98 |
-| "two centuries later", for Eusebius | Early in the fourth century | Rough | R92, R101 |
+| "writing in the third century", for Origen | Origen wrote in the third century | Rough | R98 |
+| "early in the fourth", for Eusebius | Early in the fourth century | Rough | R92, R101 |
 | "late in the fourth century", for Chrysostom | Preached at Antioch on his feast | Rough | R104, R108 |
 | "about 392", for Jerome | The fourteenth year of Theodosius | Worked out | R111 |
 | "in the fourth century", for Athanasius | During the quarrel over the Son | Rough | R102 |
