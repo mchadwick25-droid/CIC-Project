@@ -1078,7 +1078,8 @@ test('pronunciation list: every entry carries who set it and when; contested ent
 
 test('names tested as written are listed, and none also has a respelling', () => {
   const list = loadPronunciations();
-  assert.equal(list.asWritten.length, 39);
+  assert.equal(list.asWritten.length, 228);
+  assert.ok(!list.asWritten.includes('Gaul') && !list.asWritten.includes('Toledo'), 'names not yet right in both voices are not listed');
   assert.ok(['Edessa', 'Qona', "Sha'ad", 'Antioch'].every((n) => list.asWritten.includes(n)));
   const spoken = new Set([...list.entries, ...list.held].map((e) => e.written));
   assert.ok(list.asWritten.every((n) => !spoken.has(n)));

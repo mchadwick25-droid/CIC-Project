@@ -7866,3 +7866,20 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 **Recordings already made.** Recordings made with the old respellings are not re-recorded without Mark's word. Briefs that name these seven, recorded before today, may carry the wrong stress; a list of them is available if Mark wants to replace some over time.
 
 **Cost of the pronunciation tests today.** Numbers set 1,292, Syriac names 210 and 656, the seven 620, two names 266: 3,044 credits.
+
+## 2026-12-07 — The top 200 names and places heard as written; 189 are right, three open (Mark)
+
+**The run.** The 200 most-spoken names and places in the census and briefs (ordinary words and the 41 already tested removed, by `Build/tools/harvest_pronunciation_candidates.mjs`), each as written in a short sentence, in four batches of 50, Alice and Daniel: `eleven_multilingual_v2`, stability 0.95, similarity 0.68, style 0, speaker boost on, Alice `Xb7hH8MSUJpSbSDYk0k2` at speed 0.95 and `mp3_44100_128`, Daniel `onwK4e9ZLuTAKqWW03F9` at `mp3_44100_64`. Characters per voice 1,729, 1,731, 1,705 and 1,813 (caps 3,600, 3,600, 3,600 and 3,800 for both voices); charged 1,676, 1,678, 1,654 and 1,758, in all 6,766 credits. Review recordings in the coordinator's scratchpad, not live audio. Pronunciation tests on this thread have cost 9,810 credits.
+
+**Mark, 2026-12-07 (verbatim).**
+- Batch 1: "Batch one was great except, gaul sounded gool, not gaul, on alice, not daniel".
+- Batch 2: "Batch 2 is it tolato or tolido? i am not sure which is correct everything else is great".
+- Batch 3: "Batch 3 was all good".
+- Batch 4: "batch 4 - elelius didn't sound correct, everything else was good".
+
+**Recorded.** 189 names are listed under `asWritten` as right in both voices (the 9 ordinary words that slipped into the list, such as Old, Society and Spanish, are not listed). Gaul is right in Daniel only and is marked `voiceOnly`. Toledo and the name heard as "elelius" are not listed.
+
+**Open.**
+- Gaul in Alice: "gool". Needs a plain-letter respelling for Alice, tested in the sentence; Daniel says it right as written.
+- Toledo: Mark does not know which reading is right. The British dictionaries give tol-AY-doh and the American one tuh-LEE-doh; under the light BBC-type rule (2026-12-06) the British one fits. Not decided.
+- "elelius": batch 4 held Elias (13), Melitius (24) and Elishe (44); Mark has not said which.
