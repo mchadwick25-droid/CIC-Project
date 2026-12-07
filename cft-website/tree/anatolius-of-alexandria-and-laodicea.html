@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -147,6 +139,80 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(224,140,116,.14)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 </head>
 <body>
@@ -179,9 +245,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>4:38</span></p>
-      <audio controls preload="none" src="../audio/tree/anatolius-of-alexandria-and-laodicea.mp3"></audio>
+    <div class="bp" data-brief-id="anatolius-of-alexandria-and-laodicea" data-name="Anatolius of Alexandria and Laodicea" data-text-sha256="6b2fa434f6567c27834cca8dbb4a60dec6ee7df6e1171e6bafe6b68467b25e14" data-paragraphs="11" data-duration="278">
+      <p class="bp-label">Audio Brief <span>4:38</span></p>
+      <audio controls preload="none" src="../audio/tree/anatolius-of-alexandria-and-laodicea.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Anatolius of Alexandria and Laodicea</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="alexandria-catechetical.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Alexandrian Catechetical / Christian-Platonist Tradition</span><span class="bp-lm">Tradition · c. 180 to 4th c. · audio brief 13:10</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>In a besieged quarter of Alexandria, the bread had run out, and hunger was harder to bear than the enemy outside. Anatolius, a learned Christian, stood before the city council. &quot;I advise sending out of the gates those we have too many of, who are of no use to us at all: old women, infants and old men.&quot;</p><p>Anatolius used the council&#039;s vote to slip out almost all the besieged. He later became bishop of Laodicea in Syria. He also wrote a rule for finding Easter, and three and four centuries on, Irish churchmen and the defenders of Rome&#039;s Easter both claimed him.</p><p>Born in Alexandria, he lived in the later 200s. Eusebius, the church historian, ranked him first among the men of his time in arithmetic, geometry, astronomy, logic, physics and rhetoric, and reports that the citizens asked him to found a school of Aristotle&#039;s philosophy. Of the siege, Eusebius tells one of his deeds, as others told it to him.</p><p>The palace quarter held out against a Roman army, while the rest of the city sided with Rome. Anatolius sent word to a deacon of the church in the free part of the city. The deacon, known to the Roman general, won from him safety for any who deserted the besieged side.</p><p>Anatolius called the council and urged peace with Rome, but they grew angry. He argued instead that the city should feed only men and youths. Rising first, he voted that all not needed for the fighting, men or women, should leave, since staying meant starving, and the council agreed.</p><p>Under cover of that decree he saved almost all the besieged: the church&#039;s people first, and with them many more beyond it, men among them secretly dressed in women&#039;s clothes. By night they went out to the Roman camp, where the deacon took them in &quot;like a father and a doctor&quot; and nursed them.</p><p>After the war, the bishop of Caesarea in Palestine made him a second bishop there, to take over at his death. Then bishops meeting at Antioch called him there, to judge its own bishop, Paul of Samosata, who, Eusebius says, taught that Christ was by nature an ordinary man. On the way, at Laodicea, whose bishop, the same deacon, had died, the believers kept him as bishop.</p><p>Eusebius kept part of his Greek book on Easter. Easter&#039;s date was tied to the Jewish Passover full moon, the fourteenth day of the first month of spring. That month, his rule ran, must not be counted from a new moon before the spring equinox, in March, when day and night are equal. Those who begin it earlier, he wrote, &quot;make no small mistake, and no careless one.&quot; He set his count on a nineteen-year table of the spring new moons, which then begins again. The rule was not his own, he said, since the Jewish people kept it before Christ.</p><p>About 600, Columbanus, an Irish abbot, wrote to Pope Gregory the Great to defend his homeland&#039;s Easter against an Easter past the moon&#039;s twentieth day. He drew on a Latin Easter book under Anatolius&#039;s name. Such a moon, he argued, rises after midnight, so darkness rules most of the night, but the feast of the resurrection is a feast of light.</p><p>In 664 the quarrel came before a church meeting at Whitby, in Abbess Hild&#039;s monastery in northern England, as Bede, writing in 731, tells it. Colman, for the Irish side, said Anatolius, a holy man, had written that Easter could fall any day from the moon&#039;s fourteenth to its twentieth. Wilfrid, for Rome&#039;s side, claimed him for a different rule: &quot;It is agreed that Anatolius was a most holy man, most learned and most worthy of praise.&quot; Anatolius, he said, had set out a cycle of nineteen years, which the whole church of Christ kept.</p><p>Bede doubted the Irish claim. The northern Irish and Picts before Whitby, he wrote, believed they followed the writings of the holy and praiseworthy Father Anatolius, and anyone skilled could very easily tell whether that was true.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“I advise sending out of the gates those we have too many of, who are of no use to us at all: old women, infants and old men.”<br><span class="source-type">As printed</span><br>“I counsel you to send the supernumeraries and those who are in nowise useful to us, as old women and children and old men, outside the gates,”<br><span class="source-note">Anatolius&#039;s speech, as Eusebius of Caesarea reports it, Church History VII.32.9, tr. Arthur McGiffert; Greek ed. Eduard Schwartz</span><br><span class="source-note">Infants follows the Greek in Eduard Schwartz&#039;s print, νήπια, where McGiffert&#039;s English has children.</span></li><li><span class="source-type">In our modern English</span><br>“like a father and a doctor”<br><span class="source-type">As printed</span><br>“like a father and physician,”<br><span class="source-note">Eusebius of Caesarea, Church History VII.32.11, tr. Arthur McGiffert; Greek ed. Eduard Schwartz</span></li><li><span class="source-type">In our modern English</span><br>“make no small mistake, and no careless one.”<br><span class="source-type">As printed</span><br>“commit no slight or common blunder.”<br><span class="source-note">Anatolius, Paschal Canons, in Eusebius of Caesarea, Church History VII.32.15, tr. Arthur McGiffert; Greek ed. Eduard Schwartz</span></li><li><span class="source-type">In our modern English</span><br>“It is agreed that Anatolius was a most holy man, most learned and most worthy of praise.”<br><span class="source-type">As printed</span><br>“was a most holy, learned, and commendable man”<br><span class="source-note">Wilfrid&#039;s words, in Bede, Ecclesiastical History III.25, tr. Giles; Latin ed. Plummer</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Eusebius, Church History VII.32.8 to 9, tr. Arthur McGiffert, with the Greek ed. Eduard Schwartz: the bread run out, hunger harder to bear than the enemy outside, and the speech to the city council, rendered from the Greek.</li><li>Church History VII.32.6: born in Alexandria; first among the men of his time in arithmetic, geometry, astronomy, logic, physics and rhetoric; the report that the citizens asked him to found a school of Aristotle&#039;s philosophy. Jerome, Lives of Illustrious Men 73: he flourished under Probus and Carus.</li><li>Church History VII.32.7: the siege, one of his many deeds, told as others told it.</li><li>Church History VII.32.8 to 9: the rest of the city allied with the Roman army; the deacon outside the lines, known to the Roman general, winning safety for deserters.</li><li>Church History VII.32.9 to 10: the council, his call for peace with Rome and its anger, the argument to feed only men and youths, his vote, and the council&#039;s agreement.</li><li>Church History VII.32.11: almost all the besieged saved, the church&#039;s people first, many more beyond the decree in women&#039;s clothes, by night to the Roman camp, where the deacon took them in like a father and a doctor.</li><li>Church History VII.32.21, with VII.32.5 to 6 and VII.27.2: the bishop of Caesarea in Palestine making him a second bishop to succeed him; the bishops at Antioch calling him, and Paul&#039;s teaching as Eusebius gives it; the believers at Laodicea, whose bishop, the same deacon, had died, keeping him.</li><li>Church History VII.32.13 to 16, the extract from his Paschal Canons: the first month not counted from a new moon before the spring equinox, the mistake of those who do, the nineteen-year cycle, and the rule known to the Jewish people before Christ.</li><li>Columbanus, letter to Pope Gregory the Great, tr. James Barmby: the Irish Easter defended against an Easter past the moon&#039;s twentieth day, and the darkness argument from the Latin Easter book under Anatolius&#039;s name, whose words stand in the Paschal Canon (Latin version) in the Ante-Nicene Fathers.</li><li>Bede, Ecclesiastical History III.25, tr. Giles, with the Latin ed. Plummer: the meeting at Whitby in 664, in Abbess Hild&#039;s monastery; Colman&#039;s claim for the fourteenth to the twentieth; Wilfrid&#039;s answer, rendered from the Latin, and the cycle of nineteen years. Bede V.23: the year 731.</li><li>Bede, Ecclesiastical History III.3, tr. Giles, with the Latin ed. Plummer: the northern Irish and Picts believing they followed the writings of Anatolius, and anyone skilled able to tell very easily whether that was true.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Eusebius of Caesarea, Church History, Book 7, chapters 27 and 32, with the extract from the Paschal Canons</li><li>Eusebius of Caesarea, Church History, Book 7, chapter 32, in Greek (ed. Eduard Schwartz)</li><li>Jerome, Lives of Illustrious Men, chapter 73</li><li>Columbanus, Letter to Pope Gregory the Great</li><li>Under the name of Anatolius, The Paschal Canon (Latin version), in Ante-Nicene Fathers vol. 6</li><li>Bede, Ecclesiastical History of the English People, Book 3, chapters 3 and 25</li><li>Bede, Ecclesiastical History of the English People, Book 3, chapters 3 and 25 (Latin, ed. Plummer)</li></ul></div></details>
@@ -230,7 +296,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

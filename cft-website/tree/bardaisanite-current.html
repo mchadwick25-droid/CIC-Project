@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -191,7 +183,7 @@ ol.tl li{margin:0 0 .7rem}
     <h3>People</h3>
     <ul class="people-list">
 <li><a href="bardaisan-of-edessa.html">Bardaisan of Edessa</a><span class="ident">born in the 150s, died in the early 220s</span></li>
-    </ul><h3>Voices in the Record</h3><ul><li>Bardaisan of Edessa - courtier, philosopher, hymn-writer, and opponent of Marcion</li><li>Philip - his pupil, who wrote the Book of the Laws of Countries in which Bardaisan speaks</li><li>Ephrem the Syrian - his principal opponent, and the reason most of what he said survives</li></ul><h3>Documented Stories</h3><h3>Avida Will Not Ask, So Bardaisan Answers Anyway</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/bardaisanite-current-0.mp3"></audio></div><div class="reading"><p>The Book of the Laws of Countries is the one surviving text in which Bardaisan speaks, and it is a dialogue his pupil Philip wrote down in Syriac. It opens with a scene. A group of friends have come to visit Shemashgram, and a young man named Avida — who has been arguing that if God is one and good he would have made human beings incapable of doing wrong — is sitting apart, refusing to ask Bardaisan the question directly because, as one of the others says, he wants to seem to have found the answer himself. Bardaisan, arriving, gently draws him out: a question asked to learn is a good thing; a question asked to win is not. What follows is the earliest sustained Christian argument for free will in any language. Bardaisan grants that nature governs birth, growth, hunger and death, and that the stars may shape fortune; but he argues that conduct is free, because the same stars shine on the Seres, the Brahmins, the Persians, the Britons and the Christians, and each people keeps its own laws regardless — and the Christians, ‘wherever they are’, keep one law under every constellation. The dialogue ends without Avida’s conversion recorded. Eusebius admired it enough to translate a long passage into Greek; Ephrem, a century later, thought its author a heretic. Both were reading the same man, who argued that God had made human beings free in order that they might be judged.</p></div>
+    </ul><h3>Voices in the Record</h3><ul><li>Bardaisan of Edessa - courtier, philosopher, hymn-writer, and opponent of Marcion</li><li>Philip - his pupil, who wrote the Book of the Laws of Countries in which Bardaisan speaks</li><li>Ephrem the Syrian - his principal opponent, and the reason most of what he said survives</li></ul><h3>Documented Stories</h3><h3 id="story-1">Avida Will Not Ask, So Bardaisan Answers Anyway</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/bardaisanite-current-0.mp3"></audio></div><div class="reading"><p>The Book of the Laws of Countries is the one surviving text in which Bardaisan speaks, and it is a dialogue his pupil Philip wrote down in Syriac. It opens with a scene. A group of friends have come to visit Shemashgram, and a young man named Avida — who has been arguing that if God is one and good he would have made human beings incapable of doing wrong — is sitting apart, refusing to ask Bardaisan the question directly because, as one of the others says, he wants to seem to have found the answer himself. Bardaisan, arriving, gently draws him out: a question asked to learn is a good thing; a question asked to win is not. What follows is the earliest sustained Christian argument for free will in any language. Bardaisan grants that nature governs birth, growth, hunger and death, and that the stars may shape fortune; but he argues that conduct is free, because the same stars shine on the Seres, the Brahmins, the Persians, the Britons and the Christians, and each people keeps its own laws regardless — and the Christians, ‘wherever they are’, keep one law under every constellation. The dialogue ends without Avida’s conversion recorded. Eusebius admired it enough to translate a long passage into Greek; Ephrem, a century later, thought its author a heretic. Both were reading the same man, who argued that God had made human beings free in order that they might be judged.</p></div>
   </section>
   
   <section>
@@ -255,6 +247,7 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script src="../assets/narration-player.js" defer></script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

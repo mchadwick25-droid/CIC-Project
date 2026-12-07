@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -147,6 +139,80 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(224,140,116,.14)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 </head>
 <body>
@@ -179,9 +245,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Council</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>4:19</span></p>
-      <audio controls preload="none" src="../audio/tree/council-of-chalcedon-451.mp3"></audio>
+    <div class="bp" data-brief-id="council-of-chalcedon-451" data-name="Council of Chalcedon" data-text-sha256="3e63cf81a5e1e08dc148665a357a70370e7e2435251bffb2fcf23c51c7f936e9" data-paragraphs="9" data-duration="259">
+      <p class="bp-label">Audio Brief <span>4:19</span></p>
+      <audio controls preload="none" src="../audio/tree/council-of-chalcedon-451.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Council of Chalcedon</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People at this council</p><ul class="bp-links"><li><a class="bp-link" href="leo-of-rome.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Leo of Rome</span><span class="bp-lm">Person · bishop 440-461 · audio brief 4:34</span></span></a></li><li><a class="bp-link" href="dioscorus-of-alexandria.html"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Dioscorus of Alexandria</span><span class="bp-lm">Person · bishop by 445; deposed 451; died 454</span></span></a></li><li><a class="bp-link" href="theodoret-of-cyrrhus.html"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Theodoret of Cyrrhus</span><span class="bp-lm">Person · 393-c. 458</span></span></a></li><li><a class="bp-link" href="eutyches.html"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Eutyches</span><span class="bp-lm">Person · condemned 448; restored 449</span></span></a></li></ul><p class="bp-group">The next major council</p><ul class="bp-links"><li><a class="bp-link" href="second-council-of-constantinople-553.html"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Second Council of Constantinople</span><span class="bp-lm">Major council · 553</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>Evagrius, a historian on the council&#039;s side, wrote that the quarrel turned on one letter: the Greek for &quot;from two natures&quot; against &quot;in two natures&quot;. In the autumn of 451, at Chalcedon, just across the water from Constantinople, more than five hundred bishops called by the emperor Marcian answered. &quot;One and the same Jesus Christ, Son, Lord, Only-begotten, is known in two natures: without confusion, without change, without division, without separation.&quot;</p><p>A nature is what Christ is, as God and as man, and a person is who he is. The bishops confessed one person, fully God and fully human, neither mixed nor split. &quot;From two natures&quot; meant one nature formed out of the two, and they refused to make it the rule. The Greek and Latin churches came to keep this as their fourth council, while the churches of Egypt and Syria, and later Armenia, refused it and still stand apart.</p><p>In 448 a synod under Flavian of Constantinople had condemned Eutyches, a monastery head, who said Christ had one nature after the union. A year later a council at Ephesus under Dioscorus of Alexandria restored Eutyches and deposed Flavian. Leo of Rome called it a council of robbers.</p><p>Leo did not come, but sent legates and his letter to Flavian, the Tome. It taught that each nature does what belongs to it, in communion with the other: the Word works miracles, while the flesh suffers injuries. As it was read, bishops cried that Leo and Cyril of Alexandria taught the same thing.</p><p>Dioscorus stood on trial. As the minutes of 449 were read, he broke in: &quot;I accept &#039;from two&#039;. &#039;Two&#039; I do not accept. I am forced to be shameless: my soul is at stake.&quot; Leo&#039;s legates deposed him for receiving Eutyches, keeping Leo&#039;s letter from being read at Ephesus, excommunicating Leo, and refusing three summonses. The minutes, kept by the winning side, record his reply that guards held him back, and his request for the emperor&#039;s officials. He was exiled to Gangra.</p><p>Most bishops wanted to sign a draft that said &quot;from two natures&quot;, but Leo&#039;s legates threatened to leave and hold a council in the West. The emperor&#039;s judges asked, Leo or Dioscorus? The bishops cried that they believed as Leo, and &quot;two natures&quot; went in. Any other creed was banned. The council also put monks under their bishops, and ranked Constantinople next after Rome, a canon Leo declared void.</p><p>Egypt refused at once. Priscus, a historian in Alexandria then, says a crowd burned soldiers alive in the temple of Serapis, and the emperor&#039;s troops abused the city&#039;s women. The Syriac chronicle says believers were killed at the altar. The Coptic Church&#039;s own History says Dioscorus died in exile with the crown of martyrdom, and its calendar of saints keeps his feast.</p><p>The Coptic, Syriac and Armenian churches condemned Eutyches too. They confessed Christ as one nature from two, the faith, they said, of Athanasius and Cyril, and to them &quot;two natures&quot; divided him. Their Syriac chronicle says: &quot;That council tore into ten thousand pieces the whole robe of Christ, woven in one piece from the top.&quot;</p><p>Later emperors set the council aside before the Greek and Latin churches settled on it. Armenia refused it by synod in the sixth century. In 1912 Ormanian, a former Armenian patriarch, still described the Armenian, Syrian, Coptic and Ethiopian churches as one communion, apart from the Greek and Latin.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“in two natures”<br><span class="source-type">As printed</span><br>“ἐν δύο φύσεσιν”<br><span class="source-note">The Definition of Chalcedon, Session V, as Evagrius copies it, Ecclesiastical History II.4, Greek, ed. Bidez and Parmentier</span><br><span class="source-note">A term, not a saying: the Definition&#039;s formula. On the Greek of the acts, which reads ἐκ δύο, see the Definition&#039;s entry and Hefele (npnf214, 20361-20370).</span></li><li><span class="source-type">In our modern English</span><br>“One and the same Jesus Christ, Son, Lord, Only-begotten, is known in two natures: without confusion, without change, without division, without separation.”<br><span class="source-type">As printed</span><br>“ἕνα καὶ τὸν αὐτὸν ᾿Ιησοῦν Χριστὸν υἱὸν κύριον μονογενῆ ἐν δύο φύσεσιν ἀσυγχύτως, ἀτρέπ- τως, ἀδιαιρέτως, ἀχωρίστως γνωριζόμενον,”<br><span class="source-note">The Definition of Chalcedon, Session V, as Evagrius copies it, Ecclesiastical History II.4, Greek, ed. Bidez and Parmentier</span><br><span class="source-note">Percival&#039;s English has &quot;must be confessed to be&quot; where the Greek has &quot;is known&quot; (γνωριζόμενον). Evagrius&#039;s Greek reads ἐν δύο (&quot;in two&quot;); Hefele, as Percival prints him, says the Greek text now in the acts reads ἐκ δύο (&quot;of two&quot;) and the old Latin &quot;in duabus naturis&quot; (npnf214, 20361-20370).</span></li><li><span class="source-type">In our modern English</span><br>“From two natures”<br><span class="source-type">As printed</span><br>“Dioscorus acknowledged that he accepted the expression “of two natures,””<br><span class="source-note">The imperial judges, Session V, tr. Percival</span><br><span class="source-note">A term, not a saying: the brief&#039;s &quot;From two natures&quot; is the formula ἐκ δύο (19256), which Percival gives as &quot;of two natures&quot;. Blind second reading: &quot;from two natures&quot;.</span></li><li><span class="source-type">In our modern English</span><br>“I accept &#039;from two&#039;. &#039;Two&#039; I do not accept. I am forced to be shameless: my soul is at stake.”<br><span class="source-type">As printed</span><br>“I receive “the of two;” “the two” I do not receive (τὸ ἐκ δύο δέχομαι· τὸ δύο, οὐ δέχομαι). I am forced to be impudent, but the matter is one which touches my soul.”<br><span class="source-note">Dioscorus of Alexandria, Session I of Chalcedon, as the acts minute it, tr. Henry Percival</span><br><span class="source-note">The words are minuted by the side that won. The brief&#039;s &quot;shameless&quot; is the Greek&#039;s sense of Percival&#039;s &quot;impudent&quot;, and &quot;my soul is at stake&quot; renders &quot;touches my soul&quot;; Mansi&#039;s Latin has &quot;Cogor mihi res est impudenter agere: de anima est mihi sermo&quot; (tomus 6, 65950-65956, with the margin note at 65905), and its Greek column is garbled.</span></li><li><span class="source-type">In our modern English</span><br>“two natures”<br><span class="source-type">As printed</span><br>“Add then to the definition, according to the judgment of our most holy father Leo, that there are two natures in Christ united unchangeably, inseparably, unconfusedly.”<br><span class="source-note">The imperial judges to the bishops, Session V, tr. Percival</span></li><li><span class="source-type">In our modern English</span><br>“That council tore into ten thousand pieces the whole robe of Christ, woven in one piece from the top.”<br><span class="source-type">As printed</span><br>“tore into ten thousand rents the perfect Robe of Christ, woven from the top throughout:”<br><span class="source-note">Chronicle known as Zachariah&#039;s, Book III, tr. F. J. Hamilton and E. W. Brooks</span><br><span class="source-note">The brief&#039;s rendering also follows Michael the Syrian, who repeats the saying some seven hundred years later: &quot;déchira en dix mille morceaux la tunique intègre du Christ tissée d&#039;une seule pièce&quot; (cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt, 2859-2860). The Syriac itself is not held.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>The one letter, ek against en: Evagrius, Ecclesiastical History II.5, Walford 3450-3456, Greek (Bidez and Parmentier) 5504-5508.</li><li>More than five hundred bishops: the council&#039;s letter to Leo, npnf212 8753 (520); Marcian and Pulcheria calling it: Leo, Letter XCV, npnf212 8610-8618; Chalcedon across from Constantinople: Hefele v3 15136-15141.</li><li>The Definition: npnf214 20278-20298; Evagrius II.4, Greek 5243-5246; Mansi tomus 7 10892-10902. Its own reason, two errors at once: npnf214 20236-20243, 20269-20273.</li><li>In two or of two natures in the Greek of the acts: Hefele as Percival prints him, npnf214 20361-20370.</li><li>The Greek and Latin churches keep it as the fourth council: Ormanian 2515-2522; the Fifth Council, npnf214 23648-23653.</li><li>Eutyches in 448 and Ephesus in 449: Perry, Syriac acts of 449, 23842-23845, 24017-24020, 24117-24138; Leo on the meeting of robbers: Letter XCV, npnf212 8639-8641.</li><li>The Tome, as read at Chalcedon: npnf214 19797-19801; the bishops&#039; cry that Leo and Cyril taught the same thing: npnf214 19996-20007.</li><li>Dioscorus at Session I: npnf214 19254-19260 and 19159-19167; Mansi tomus 6 65950-65956.</li><li>Session III, the summonses, the guards, the officials, the grounds and the date: npnf214 20018-20020, 20082-20090; Hefele v3 16986-17032; Mansi tomus 6 95088-95091, 99302-99441.</li><li>Gangra: Evagrius II.5, Walford 3365-3366; the refusers&#039; chronicle on the hand saying: Zachariah III.1, 2341-2346.</li><li>The draft, the legates&#039; threat, the judges&#039; question and the bishops&#039; answer: npnf214 20142-20178; Hefele v3 18103-18129; Mansi tomus 7 9802-9819.</li><li>The ban on any other creed: npnf214 20278-20312; monks under bishops, canon 4: npnf214 20828-20836; Constantinople&#039;s rank, canon 28: npnf214 22225-22236; Leo&#039;s annulment: Letter CV, npnf212 9257-9261.</li><li>Alexandria after the council: Priscus in Evagrius II.5, Walford 3380-3395; Zachariah III.2, 2524-2550; History of the Patriarchs 34868-34870, 35103-35110; the Coptic calendar of saints, 7 Tout, 14326-14331, 14436-14437.</li><li>The refusers&#039; faith and reasons: Zachariah III.1, 2309-2312, 2366-2367, 2181-2183; Dioscorus&#039;s letter, 2372-2376; Severus of Antioch, Letter I.1, 705-722; Armenia condemning Eutyches: Ormanian 2502-2512.</li><li>Later emperors setting it aside: Evagrius III.4, Walford 5457-5466, and III.14, 6027-6030; Ormanian 2496-2499; Armenia&#039;s synods, Ormanian 2502-2512, 2550-2556.</li><li>The churches as one communion in 1912: Ormanian 8950-8967.</li><li>The refusers condemned Eutyches too: Timothy of Alexandria wrote against those who hold the opinions of Eutyches (zachariah-rhetor_chronicle_hamiltonbrooks1899.txt, 4093-4097); Severus calls his teaching a heresy (severus-of-antioch_select-letters-book6-part1_brooks1903.txt, 718-722); Armenia condemned him by name (Ormanian, 2508-2511).</li></ul></details></details>
@@ -245,7 +311,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script src="../assets/feedback.js" defer></script>
 </body>
 </html>

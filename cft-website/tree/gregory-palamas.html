@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -147,6 +139,80 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(224,140,116,.14)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 </head>
 <body>
@@ -179,9 +245,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>4:35</span></p>
-      <audio controls preload="none" src="../audio/tree/gregory-palamas.mp3"></audio>
+    <div class="bp" data-brief-id="gregory-palamas" data-name="Gregory Palamas" data-text-sha256="f97b000c0df1ef74fdca8793ef5526a72d9532d849ccbe6b9e1f273fc1ff3b86" data-paragraphs="11" data-duration="275">
+      <p class="bp-label">Audio Brief <span>4:35</span></p>
+      <audio controls preload="none" src="../audio/tree/gregory-palamas.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Gregory Palamas</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="hesychasm-and-the-palamite-synthesis.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Hesychasm &amp; the Palamite Synthesis</span><span class="bp-lm">Tradition · c. 1300-1400 · audio brief 1:13</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>John Kantakouzenos, later emperor and an ally of Gregory Palamas, tells how a learned monk named Barlaam, from the south of Italy, went to a simple monk at Thessalonica. The monk was a hesychast, from the Greek word for stillness: one who prayed in silence. He heard that those who pray in quiet feel a joy beyond words, and see a light shining around them with their bodily eyes. Then, Kantakouzenos writes, Barlaam turned on them all, calling them deceivers and &quot;navel-souls.&quot;</p><p>One of those monks, Gregory Palamas, answered him. Palamas lived on Mount Athos, a peninsula of monasteries in northern Greece. He taught that no one can share in what God is, his essence. Yet God gives himself truly in his energy, the way he acts. That energy is uncreated: not made, but God&#039;s own. So a monk joined to God in prayer is joined to God himself.</p><p>Raised at the imperial court, Kantakouzenos says, Palamas left his property and the emperor&#039;s favor while very young, and lived in the great monastery of Athanasios.</p><p>Philotheos says in a speech of praise that the monks of Thessalonica begged him to come down from the Mountain. But Kantakouzenos says he was already in the city, ill. Then he wrote his answer. Barlaam&#039;s sneer was that the monks thought the soul sat in the navel. Palamas wrote: &quot;Those who call them navel-souls are, to begin with, plainly slandering the men they accuse. For which of them ever says that the soul is in the navel?&quot;</p><p>The great teachers of the early church, the Fathers, had said two things about God. Palamas wrote: &quot;So when you hear the Fathers say God&#039;s essence cannot be shared, understand the essence that does not go out and is not shown. When they say again it can be shared, understand the going-out that belongs to God by nature, his showing and his energy. Holding to both in this way, you will agree with the Fathers.&quot;</p><p>Barlaam then charged the monks with believing in two gods, and brought the case to the patriarch, the bishop of Constantinople. At a council of bishops there in 1341, Palamas made the defense. The council found the monks above Barlaam&#039;s charges. Barlaam asked pardon, and was warned he would be cut off from the Church unless he truly repented. The records of this council and the two that followed are the winning side&#039;s.</p><p>Then came civil war. The empress, ruling for her young son, fought Kantakouzenos, with the patriarch beside her. Palamas was condemned and held for years, at the end in a prison inside the palace. Three witnesses give three reasons. The patriarch wrote that Palamas defied the council and would not show his writings. Kantakouzenos says the patriarch envied him, and punished him for refusing to condemn Kantakouzenos. The historian Nikephoros Gregoras, who stood against Palamas, says the empress&#039;s letters gave his teaching as the reason, not politics.</p><p>In 1347, the empress had Palamas brought out as the war ended. A council deposed the patriarch and declared that Palamas spoke and thought in line with the church&#039;s theologians.</p><p>In 1351 Kantakouzenos, now emperor, called another council, and Palamas debated his opponents, Gregoras among them. It ruled for Palamas. Gregoras wrote that Palamas was &quot;in labor with the teachings of many gods, and at the same time of no god.&quot; On the night it ended, he says, the bishops rose in anger to lay hands on his side.</p><p>The councils made Palamas&#039;s defense of silent prayer the teaching of the Orthodox Church. An editor of his sermons writes that a list read aloud in churches on the first Sunday of Lent acclaims his name every year. The next Sunday, he adds, keeps his memory. In the eighteenth century, the Philokalia, a Greek book of the old teachers of prayer, gathered his writings.</p><p>Philotheos says that as Palamas lay dying, he kept whispering one phrase: &quot;The heavenly to the heavenly.&quot; It showed, Philotheos says, where he was going. He was sixty-three.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“navel-souls.”<br><span class="source-type">As printed</span><br>“Omphalopsychos”<br><span class="source-note">John Kantakouzenos, Histories I, on Barlaam&#039;s attack on the hesychasts, in the Latin of Schopen&#039;s Bonn edition</span></li><li><span class="source-type">In our modern English</span><br>“Those who call them navel-souls are, to begin with, plainly slandering the men they accuse. For which of them ever says that the soul is in the navel?”<br><span class="source-type">As printed</span><br>“οἱ δ᾽ ὀμφαλοψύχους τούτους ὀνομάζοντες, πρὸς τῷ συκοφαντεῖν σαφῶς, ὧν κατηγοροῦσι· τίς γάρ ποτε τούτων ἐπ᾽ ὀμφαλοῦ λέγει τὴν ψυχήν;”<br><span class="source-note">Gregory Palamas, Triads, the treatise in defense of those who practice sacred quiet, in Greek, in the Philokalia, volume 2 (extract)</span><br><span class="source-note">The Philokalia is the only Greek print the Library holds of this sentence; Migne&#039;s Greek column for it is lost in the scan, and Migne&#039;s Latin (Patrologia Graeca 150, lines 64679-64683, damaged) says the same, that they slander those they accuse and asks who among them puts the soul in the navel. The scan prints χα-τηγοροῦσι with a chi for the kappa of κατηγοροῦσι, read here as the only word that fits. The Greek πρὸς τῷ means besides, and the Greek sentence runs on past the words quoted; the modern wording renders it to begin with, and stops at the question.</span></li><li><span class="source-type">In our modern English</span><br>“So when you hear the Fathers say God&#039;s essence cannot be shared, understand the essence that does not go out and is not shown. When they say again it can be shared, understand the going-out that belongs to God by nature, his showing and his energy. Holding to both in this way, you will agree with the Fathers.”<br><span class="source-type">As printed</span><br>“Καὶ τοίνυν ὅταν ἀκούσῃς τῶν Πατέρων, ἀμέθεκτον λεγόντων τὴν οὐσίαν τοῦ Θεοῦ, ἐκείνην μοι νόει τὴν ἀνεκφοίτητόν τε καὶ ἀνέκφαντον· ὅταν δ᾽ αὖθις μεθεκτὴν, νόει μοι τὴν φυσικῶς προσοῦσαν τῷ Θεῷ πρόοδον, καὶ τὴν ἔκφανσιν, καὶ τὴν ἐνέργειαν, καὶ οὕτως στέργων ἀμφότερα, ὁμόλογος ἔσῃ τοῖς Πατράσι.”<br><span class="source-note">Gregory Palamas, One Hundred and Fifty Chapters, the end of chapter 107, in Greek, in Migne&#039;s Patrologia Graeca 150</span><br><span class="source-note">Two held prints, Migne&#039;s and the Philokalia&#039;s (lines 45852-45860 of the Philokalia file), agree word for word, but each scan has faults that the other resolves: Migne&#039;s προποῦσαν, ἔχφανσιδ and ὁμόÀoyo; are read προσοῦσαν, ἔκφανσιν and ὁμόλογος as the Philokalia prints them, and the Philokalia&#039;s garbled ἐνέρ-упау is ἐνέργειαν as Migne prints it. Both scans print chi for kappa throughout (ἀχούσῃς, ἀμέθεχτον, ἀνεχφοίτητόν, ἔχφανσιν and the like), read here as kappa. Migne&#039;s Latin (lines 67563-67569, damaged) says the same.</span></li><li><span class="source-type">In our modern English</span><br>“in labor with the teachings of many gods, and at the same time of no god.”<br><span class="source-type">As printed</span><br>“dogmata polytheismi simulque atheismi parturiret”<br><span class="source-note">Nikephoros Gregoras, Byzantine History, Gregoras speaking of Palamas, in the Latin of Bekker&#039;s edition</span><br><span class="source-note">The Greek at lines 530-531 of the same file prints ὀδίνοντα with an omicron where the verb is ὠδίνοντα, and uses ϑ for θ; no held print confirms the omicron, so the Greek is not printed. The Latin parturiret confirms the verb. Gregoras is speaking in his own voice (line 528).</span></li><li><span class="source-type">In our modern English</span><br>“The heavenly to the heavenly.”<br><span class="source-type">As printed</span><br>“εἰς τὰ ἐπουράνια”<br><span class="source-note">Philotheos Kokkinos, speech of praise for Gregory Palamas, in Greek</span><br><span class="source-note">Only the second half of the phrase is printed here. The Library holds one print, and the first half is broken at the line end (it prints éns- for ἐπου-, so the word could be ἐπουράνια or οὐράνια); the English holds either. The same word stands clean in the second half, and Philotheos&#039;s own echo at line 8243 reads καὶ τὰ ἐπουράνια.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>John Kantakouzenos, Histories, volume 1: Barlaam, a monk from Calabria, goes to a simple hesychast, hears of the joy beyond words and the light seen with bodily eyes, and turns on the hesychasts, calling them deceivers and navel-souls; Kantakouzenos, later emperor, is Palamas&#039;s ally.</li><li>Palamas, One Hundred and Fifty Chapters, chapter 75, in the Philokalia and in Migne: no sharing in God&#039;s essence, union through his uncreated energy. Philotheos and Kantakouzenos: Mount Athos, the Great Lavra of Athanasios.</li><li>Kantakouzenos, volume 1: Palamas raised at court, leaving property and the emperor&#039;s favor while very young for Athos. Philotheos: the monks of Thessalonica begging him to come down from the Mountain; Kantakouzenos: already in the city, ill.</li><li>Palamas, Triads, the treatise for those who practice sacred quiet, in the Philokalia: the navel-souls answer.</li><li>Palamas, Chapters, the end of chapter 107, in Migne and in the Philokalia: the Fathers&#039; two sayings about God&#039;s essence, both kept.</li><li>The tome of July 1341 in the patriarchal register and in Migne: Barlaam&#039;s charge of two gods, Palamas&#039;s defense, the monks above the charge, Barlaam&#039;s pardon and the warning.</li><li>Gregoras, volume 2: the empress and the patriarch together against Kantakouzenos. Kalekas&#039;s letter; Kantakouzenos, volumes 2 and 3; Gregoras: the three reasons for Palamas&#039;s imprisonment.</li><li>Kantakouzenos, volumes 2 and 3, and the tome of 1351: the release in 1347, the council that deposed the patriarch and declared Palamas in line with the church&#039;s theologians.</li><li>Kantakouzenos, volume 3, and the tome of 1351: the council of 1351 under the emperor, with Gregoras among the opponents. Gregoras, volume 3: Palamas in labor with the teachings of many gods and of no god; Gregoras&#039;s night account in volume 2.</li><li>The tradition entry for the hesychast movement: the councils made the defense of silent prayer the Orthodox standard. The 1857 editor: the list read in churches on the first Sunday of Lent and the next Sunday kept for his memory. The Philokalia of Venice: his writings on prayer.</li><li>Philotheos, speech of praise: his last words and his age at death.</li></ul></details></details>
@@ -230,7 +296,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script src="../assets/feedback.js" defer></script>
 </body>
 </html>

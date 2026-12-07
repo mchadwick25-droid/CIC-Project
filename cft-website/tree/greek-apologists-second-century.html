@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -147,6 +139,80 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(224,140,116,.14)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 </head>
 <body>
@@ -179,9 +245,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>4:49</span></p>
-      <audio controls preload="none" src="../audio/tree/greek-apologists-second-century.mp3"></audio>
+    <div class="bp" data-brief-id="greek-apologists-second-century" data-name="The Second-Century Greek Apologists" data-text-sha256="21b3ee4e1858b99760a3b1e43445936d21f242c5c0529ba5689e34e307e8b2bf" data-paragraphs="10" data-duration="289">
+      <p class="bp-label">Audio Brief <span>4:49</span></p>
+      <audio controls preload="none" src="../audio/tree/greek-apologists-second-century.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · The Second-Century Greek Apologists</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="justin-martyr.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Justin Martyr</span><span class="bp-lm">Person · wrote about 150; died some years later · audio brief 4:36</span></span></a></li></ul><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Justin Martyr’s Trial Before the Prefect Rusticus</span><span class="bp-lm">Story · listen on this page</span></span></a></li><li><a class="bp-link" href="#story-2"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">The Woman Who Left Her Husband, and What It Cost Ptolemaeus</span><span class="bp-lm">Story · listen on this page</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>An Athenian Christian, Athenagoras, addressed his plea to the emperors Marcus Aurelius and his son Commodus, and hailed them, above all, as philosophers. Only Christians, he told them, were hunted for their name alone, and slaughtered on the word of false accusers.</p><p>In the second century, from Athens and Rome to Sardis and Antioch, Christians who wrote in Greek put written defenses of their faith into the hands of emperors, and of pagans who asked them about it. Accused of being godless, of eating human flesh and of incest, they answered that they worshipped the one God who made all things and prayed for the emperors, and they asked to be judged by how they lived. Such a defense was called an apology, the kind of speech made in court.</p><p>Long before, under Hadrian, certain wicked men were trying to trouble the Christians. So Quadratus addressed a defense to the emperor, arguing that Christ&#039;s works were real: some people Christ healed lived to Quadratus&#039;s day. Eusebius, a church historian, still had the book in the early 300s.</p><p>Under the next emperor, Antoninus Pius, Christians were called atheists, because they refused the gods of the cities and would not sacrifice to them. Justin, a Christian teacher of philosophy at Rome, wrote to the emperor. He granted that they were atheists of such gods, and said they worshipped the most true God. Everywhere, he wrote, they took care to pay their taxes, as Christ had taught them. They worshipped God alone, and gladly served the emperors in all else.</p><p>Under Marcus Aurelius, Justin was condemned and put to death for refusing to sacrifice to the gods and obey the emperor&#039;s command.</p><p>In the Roman province of Asia, in today&#039;s western Turkey, Christians were hounded by new decrees, new written orders, as Melito, bishop of Sardis, wrote to Marcus Aurelius. In the passages Eusebius copied, Melito wrote that informers, people who laid charges against others and took their goods, used the decrees to rob the innocent night and day. &quot;If this is done at your command, well and good. For a just ruler will never take unjust measures, and we gladly accept the honor of such a death.&quot; But if the decree was not the emperor&#039;s, he begged not to be left to the plundering of the crowd.</p><p>If the charges were true, Athenagoras said, let the emperors destroy the Christians root and branch. If not, let them look into Christian lives, teaching and loyalty. Poets and philosophers, he said, wrote freely about God, and almost all spoke of one God. No law stood against them. Yet a law stood against Christians, who said the same. As for eating human flesh, he turned to the emperors&#039; own games, the gladiator shows, fights to the death between armed men, or with wild beasts, staged for crowds. &quot;But we hold that to watch a man being killed is close to killing him, so we have given up such shows. We do not even watch, so that we bring no guilt or stain on ourselves. How then could we commit murder?&quot;</p><p>At Antioch, in Syria, a bishop, Theophilus, talked about God with a pagan friend, and they parted friends. But the friend believed the rumors, and thought Christian books were new and their teaching nonsense. Theophilus wrote to him, counting back the years to show that the books of Moses, the first in the Bible, were older than the Greeks&#039; own, and so Christian teaching true.</p><p>At Carthage, Tertullian took up the same task in Latin. He also wrote against the followers of a teacher, Valentinus. They stacked heaven on heaven for their many gods, he scoffed, and he drew on earlier writers against them, Justin first.</p><p>One defense, a letter to a man named Diognetus, has no known writer or date. Of the Christians it says: &quot;They live in their own homelands, but as resident foreigners. They share in everything as citizens, and endure everything as strangers. Every foreign land is a homeland to them, and every homeland is foreign.&quot;</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“If this is done at your command, well and good. For a just ruler will never take unjust measures, and we gladly accept the honor of such a death.”<br><span class="source-type">As printed</span><br>“If these things are done by thy command, well and good. For a just ruler will never take unjust measures; and we indeed gladly accept the honor of such a death.”<br><span class="source-note">Melito of Sardis, petition to Marcus Aurelius, as quoted by Eusebius, Church History IV.26.5 (tr. A. C. McGiffert, Nicene and Post-Nicene Fathers, second series, 1, 1890)</span><br><span class="source-note">Eusebius&#039;s Greek for this book is held only in a damaged scan, so the English stands alone. Melito&#039;s words survive only as Eusebius copied them.</span></li><li><span class="source-type">In our modern English</span><br>“But we hold that to watch a man being killed is close to killing him, so we have given up such shows. We do not even watch, so that we bring no guilt or stain on ourselves. How then could we commit murder?”<br><span class="source-type">As printed</span><br>“Ἀλλ᾿ ἡμεῖς, πλησίον εἶναι τὸ ἰδεῖν τὸν φονευόμενον τοῦ ἀποκτεῖναι νομίζοντες, ἀπηγορεύσαμεν τὰς τοιαύτας θέας. Πῶς οὖν μηδὲ ὁρῶντες, ἵνα μὴ ἑαυτοῖς ἅγος καὶ μίασμα προστριψαίμεθα, φονεύειν δυνάμεθα;”<br><span class="source-note">Athenagoras, Plea for the Christians 35 (ed. J. C. T. von Otto, 1857)</span><br><span class="source-note">πλησίον is near, so close to killing, not the same as killing.</span></li><li><span class="source-type">In our modern English</span><br>“They live in their own homelands, but as resident foreigners. They share in everything as citizens, and endure everything as strangers. Every foreign land is a homeland to them, and every homeland is foreign.”<br><span class="source-type">As printed</span><br>“πατρίδας οἰκοῦσιν ἰδίας, ἀλλ’ ὡς πάροικοι: μετέχουσι πάντων ὡς πολῖται, καὶ πάνθ̓ ὑπομένουσιν ὡς ξένοι: πᾶσα ξένη πατρίς ἐστιν αὐτῶν, καὶ πᾶσα πατρὶς ξένη.”<br><span class="source-note">Epistle to Diognetus 5.5 (ed. K. Lake, 1917)</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Athenagoras of Athens, Plea for the Christians, in Greek</li><li>Athenagoras of Athens and Theophilus of Antioch, Plea for the Christians and To Autolycus, in English, with Clement of Alexandria&#039;s Stromata</li><li>Justin, First Apology, in Greek</li><li>Justin and others, First Apology, the Martyrdom of Justin and the Epistle to Diognetus, in English</li><li>Eusebius of Caesarea, Church History, Book IV, with Quadratus&#039;s passage and Melito&#039;s petition</li><li>Epistle to Diognetus, in Greek</li><li>Tertullian, Against the Valentinians, in English</li></ul></div></details>
@@ -196,7 +262,7 @@ ol.tl li{margin:0 0 .7rem}
     <h3>People</h3>
     <ul class="people-list">
 <li><a href="justin-martyr.html">Justin Martyr</a><span class="ident">wrote about 150; died some years later</span></li>
-    </ul><h3>Voices in the Record</h3><ul><li>Quadratus - the earliest, who gave Hadrian a defense and survives in a single paragraph</li><li>Aristides of Athens - whose apology was lost for seventeen centuries and recovered in 1889</li><li>Justin Martyr - philosopher, schoolmaster at Rome, author of two Apologies and the Dialogue with Trypho, beheaded under Marcus Aurelius</li><li>Athenagoras of Athens - who addressed Marcus Aurelius and Commodus and hailed them, above all, as philosophers</li><li>Theophilus of Antioch - who wrote three books to a pagan friend and used the word Trinity of God, his Word and his Wisdom</li><li>Melito of Sardis - bishop, apologist to Marcus Aurelius, and author of a Paschal homily recovered in the twentieth century</li><li>The writer to Diognetus - anonymous and undated</li></ul><h3>Documented Stories</h3><h3>Justin Martyr’s Trial Before the Prefect Rusticus</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/greek-apologists-second-century-0.mp3"></audio></div><div class="reading"><p>The record of Justin’s trial is short, and its shape is that of a Roman court transcript. The urban prefect Rusticus — a Stoic, and one of Marcus Aurelius’ teachers — asked what doctrines Justin followed. He answered that he had tried them all and settled on ‘the true doctrines of the Christians’, and gave a brief creed. Asked where they assembled, Justin said that Christians met wherever each could, since the God of the Christians was not confined to a place; as for himself, he lodged ‘above the baths of one Martinus’, and anyone who wished came to him there to hear the word. Rusticus then questioned the others one by one: Chariton, Charito (a woman), Euelpistus — an imperial slave who said he had received the faith from his parents — Hierax, Paeon, Liberianus. Each answered ‘I am a Christian’. Asked whether he expected to go up to heaven if he were scourged and beheaded, Justin said that he hoped so, and that he knew it. The prefect ordered them scourged and beheaded ‘in accordance with the laws’. The document ends with unnamed believers taking away the bodies. It is one of the very few second-century texts in which ordinary Christians — a slave, a woman, men known by one name — speak in the first person, however briefly.</p></div><h3>The Woman Who Left Her Husband, and What It Cost Ptolemaeus</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/greek-apologists-second-century-1.mp3"></audio></div><div class="reading"><p>Justin opens his Second Apology with a case from his own city that had just happened ‘under Urbicus’, the prefect. A woman who had shared her husband’s dissolute life became a Christian and tried to persuade him to change; when he would not, and grew worse, she decided she could no longer live with him and — against her friends’ advice to wait — sent him a formal notice of divorce. He denounced her as a Christian. She petitioned the emperor for time to settle her affairs and got it, so her husband turned on the man who had instructed her, Ptolemaeus. A centurion he knew arrested Ptolemaeus and asked him one question: was he a Christian? He said yes, was jailed for a long time, and was finally brought before Urbicus, who asked the same question and, on the same answer, ordered him executed. A man named Lucius, watching, asked the prefect aloud why someone convicted of no adultery, theft or crime was being punished for a name; Urbicus asked whether he too was a Christian, and Lucius said he was and was led off. A third man followed. Justin records the whole thing to argue that Christians were being killed for a label, but the episode also shows what conversion did inside a Roman household — and that the church’s teachers, not only its converts, paid for it.</p></div>
+    </ul><h3>Voices in the Record</h3><ul><li>Quadratus - the earliest, who gave Hadrian a defense and survives in a single paragraph</li><li>Aristides of Athens - whose apology was lost for seventeen centuries and recovered in 1889</li><li>Justin Martyr - philosopher, schoolmaster at Rome, author of two Apologies and the Dialogue with Trypho, beheaded under Marcus Aurelius</li><li>Athenagoras of Athens - who addressed Marcus Aurelius and Commodus and hailed them, above all, as philosophers</li><li>Theophilus of Antioch - who wrote three books to a pagan friend and used the word Trinity of God, his Word and his Wisdom</li><li>Melito of Sardis - bishop, apologist to Marcus Aurelius, and author of a Paschal homily recovered in the twentieth century</li><li>The writer to Diognetus - anonymous and undated</li></ul><h3>Documented Stories</h3><h3 id="story-1">Justin Martyr’s Trial Before the Prefect Rusticus</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/greek-apologists-second-century-0.mp3"></audio></div><div class="reading"><p>The record of Justin’s trial is short, and its shape is that of a Roman court transcript. The urban prefect Rusticus — a Stoic, and one of Marcus Aurelius’ teachers — asked what doctrines Justin followed. He answered that he had tried them all and settled on ‘the true doctrines of the Christians’, and gave a brief creed. Asked where they assembled, Justin said that Christians met wherever each could, since the God of the Christians was not confined to a place; as for himself, he lodged ‘above the baths of one Martinus’, and anyone who wished came to him there to hear the word. Rusticus then questioned the others one by one: Chariton, Charito (a woman), Euelpistus — an imperial slave who said he had received the faith from his parents — Hierax, Paeon, Liberianus. Each answered ‘I am a Christian’. Asked whether he expected to go up to heaven if he were scourged and beheaded, Justin said that he hoped so, and that he knew it. The prefect ordered them scourged and beheaded ‘in accordance with the laws’. The document ends with unnamed believers taking away the bodies. It is one of the very few second-century texts in which ordinary Christians — a slave, a woman, men known by one name — speak in the first person, however briefly.</p></div><h3 id="story-2">The Woman Who Left Her Husband, and What It Cost Ptolemaeus</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/greek-apologists-second-century-1.mp3"></audio></div><div class="reading"><p>Justin opens his Second Apology with a case from his own city that had just happened ‘under Urbicus’, the prefect. A woman who had shared her husband’s dissolute life became a Christian and tried to persuade him to change; when he would not, and grew worse, she decided she could no longer live with him and — against her friends’ advice to wait — sent him a formal notice of divorce. He denounced her as a Christian. She petitioned the emperor for time to settle her affairs and got it, so her husband turned on the man who had instructed her, Ptolemaeus. A centurion he knew arrested Ptolemaeus and asked him one question: was he a Christian? He said yes, was jailed for a long time, and was finally brought before Urbicus, who asked the same question and, on the same answer, ordered him executed. A man named Lucius, watching, asked the prefect aloud why someone convicted of no adultery, theft or crime was being punished for a name; Urbicus asked whether he too was a Christian, and Lucius said he was and was led off. A third man followed. Justin records the whole thing to argue that Christians were being killed for a label, but the episode also shows what conversion did inside a Roman household — and that the church’s teachers, not only its converts, paid for it.</p></div>
   </section>
   
   <section>
@@ -257,6 +323,275 @@ ol.tl li{margin:0 0 .7rem}
   </div>
 </footer>
 <script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

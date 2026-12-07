@@ -251,6 +251,7 @@ jobs:
               - 'tools/tests/slim_map_data.test.mjs'
               - 'Build/Ministry/Operations/Audits/2026-11-22_cft-phone-loading-audit/startup_fields.json'
               - 'Build/tools/generate_tree_pages*'
+              - 'Build/tools/brief_player.js'
               - 'Build/tools/tree_site_pages.json'
               - 'wrangler.jsonc'
               - 'wrangler.cft.jsonc'

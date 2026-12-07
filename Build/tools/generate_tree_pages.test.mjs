@@ -72,12 +72,11 @@ test('the Listen block shows only when the recording matches the page text', () 
   };
   const base = { file: `${m.id}.mp3`, bytes: 1, md5: 'x' };
   const match = withManifest({ ...base, text_sha256: sha(m.longDescription) });
-  assert.match(match, /class="narration"/);
-  assert.match(match, /narration-player\.js/);
+  assert.match(match, /<div class="bp" data-brief-id=/);
+  assert.match(match, /var box = document\.querySelector\('\.bp'\)/);
   assert.doesNotMatch(match, /not a recording/);
   for (const stale of [withManifest({ ...base, text_sha256: sha('older text') }), withManifest(base), withManifest(null)]) {
-    assert.doesNotMatch(stale, /class="narration"/);
-    assert.doesNotMatch(stale, /narration-player\.js/);
+    assert.doesNotMatch(stale, /class="bp"|class="bp-|document\.querySelector\('\.bp'\)/);
   }
 });
 
@@ -86,7 +85,8 @@ test('the Listen block is labeled as the audio brief, with its length from the r
   const sha = crypto.createHash('sha256').update(m.longDescription, 'utf8').digest('hex');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ [m.id]: { file: `${m.id}.mp3`, bytes: 1200000, outputFormat: 'mp3_44100_64', text_sha256: sha } }));
-  assert.match(generate(census, dir)(`tree/${m.id}.html`), /<p class="narration-label">Audio Brief <span>2:30<\/span><\/p>/);
+  assert.match(generate(census, dir)(`tree/${m.id}.html`), /<p class="bp-label">Audio Brief <span>2:30<\/span><\/p>/);
+  assert.match(generate(census, dir)(`tree/${m.id}.html`), /data-duration="150"/);
 });
 
 test('the data page reads its release number, date and counts from the census', () => {
@@ -486,7 +486,7 @@ test('a council page shows how it worked, the printed wording behind its quotati
   assert.match(page, /<h3>How the Council Worked<\/h3>/);
   assert.match(page, /<details class="quotes-panel"><summary>Quotations and references<\/summary>/);
   assert.ok(page.indexOf('class="reading"') < page.indexOf('class="quotes-panel"'));
-  assert.match(page, /<h3>How Nicaea decided<\/h3><div class="narration"><audio controls preload="none" src="\.\.\/audio\/docstories\/council-of-nicaea-325-0\.mp3">/);
+  assert.match(page, /<h3 id="story-1">How Nicaea decided<\/h3><div class="narration"><audio controls preload="none" src="\.\.\/audio\/docstories\/council-of-nicaea-325-0\.mp3">/);
   const c = structuredClone(census);
   c.movements.find(m => m.id === 'council-of-nicaea-325').documentedStories[0].text += ' Changed.';
   assert.doesNotMatch(generate(c, audio)('tree/council-of-nicaea-325.html'), /audio\/docstories\/council-of-nicaea-325-0\.mp3/);
@@ -622,7 +622,7 @@ test('a recorded brief keeps its text behind Read along; an unrecorded one shows
   assert.doesNotMatch(open, /class="read-along"/);
   assert.match(open, /<h2>About This Person<\/h2>[\s\S]*?<div class="reading">/);
   const recorded = generate(census)('tree/ambrose-of-milan.html');
-  assert.match(recorded, /<audio controls preload="none" src="\.\.\/audio\/tree\/ambrose-of-milan\.mp3"><\/audio>\s*<\/div>\s*<details class="read-along"><summary>Read along<\/summary><div class="reading">/);
+  assert.match(recorded, /<audio controls preload="none" src="\.\.\/audio\/tree\/ambrose-of-milan\.mp3"><\/audio>(<div class="bp-next" hidden>.*?<\/ul><\/div>)?\s*<\/div>\s*<details class="read-along"><summary>Read along<\/summary><div class="reading">/);
 });
 
 test('modern works sit apart from the old sources', () => {
@@ -668,17 +668,18 @@ const recordedAudio = m => {
   return dir;
 };
 
-test('a recorded brief in parts shows a button for each part above the player, the stop option, and a heading before each part', () => {
+test('a recorded brief in parts lists its parts under the player, each a link to its heading, with a heading before each part', () => {
   const page = generate(partsCensus(), recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`);
   const paras = partsEntry.longDescription.split('\n\n');
   const sha = crypto.createHash('sha256').update(partsEntry.longDescription, 'utf8').digest('hex');
-  assert.match(page, new RegExp(`<div class="narration" data-brief-id="${partsEntry.id}" data-text-sha256="${sha}" data-paragraphs="${paras.length}">`));
-  assert.match(page, new RegExp(`<div class="brief-parts" role="group" aria-label="Parts of the brief"><button type="button" class="brief-part" data-para="0">1 · How it began</button><button type="button" class="brief-part" data-para="1">2 · What it became &amp; why</button></div><audio controls preload="none" src="\\.\\./audio/tree/${partsEntry.id}\\.mp3"></audio><label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>`));
+  assert.match(page, new RegExp(`<div class="bp" data-brief-id="${partsEntry.id}" data-name="[^"]+" data-text-sha256="${sha}" data-paragraphs="${paras.length}" data-duration="0">`));
+  assert.match(page, new RegExp(`<audio controls preload="none" src="\\.\\./audio/tree/${partsEntry.id}\\.mp3"></audio><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">How it began</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="1"><span class="bp-n">2</span><span class="bp-t">What it became &amp; why</span><span class="bp-len"></span></a></li></ol>`));
   assert.match(page, /<div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3><p>[^<]+<\/p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · What it became &amp; why<\/h3><p>/);
   assert.equal(page.match(/<div class="reading">[\s\S]*?<\/div>/)[0].match(/<p>/g).length, paras.length);
   assert.match(page, /fetch\('\.\.\/audio\/tree\/paragraph-times\.json'\)/);
-  const script = page.match(/<script>(\(function\(\)\{\nvar box[\s\S]*?)<\/script>/)[1];
-  assert.doesNotThrow(() => new vm.Script(script), 'the parts script parses');
+  const script = page.match(/<script>(\(function \(\) \{[\s\S]*?)<\/script>/)[1];
+  assert.doesNotThrow(() => new vm.Script(script), 'the player script parses');
+  assert.doesNotMatch(page, /narration-player\.js/, 'the brief player alone plays the brief');
 });
 
 test('an unrecorded brief in parts shows its headings and no part buttons; a brief whose counts do not add up reads as one', () => {
@@ -686,10 +687,10 @@ test('an unrecorded brief in parts shows its headings and no part buttons; a bri
   fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
   const open = generate(partsCensus(), audio)(`tree/${partsEntry.id}.html`);
   assert.match(open, /<h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3>/);
-  assert.doesNotMatch(open, /class="brief-part"|class="part-stop"|data-brief-id|paragraph-times\.json/);
+  assert.doesNotMatch(open, /class="bp-part"|class="bp"|data-brief-id|paragraph-times\.json/);
   const c = partsCensus();
   c.movements.find(x => x.id === partsEntry.id).briefParts[0].paragraphs = 99;
-  assert.doesNotMatch(generate(c, recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`), /class="brief-part-title"|class="brief-part"|data-brief-id/);
+  assert.doesNotMatch(generate(c, recordedAudio(partsEntry))(`tree/${partsEntry.id}.html`), /class="brief-part-title"|class="bp-part"|class="bp-parts"/);
 });
 
 test('a brief without parts renders as before: one paragraph for each blank-line paragraph, no part controls', () => {
@@ -697,8 +698,8 @@ test('a brief without parts renders as before: one paragraph for each blank-line
   const paras = partsEntry.longDescription.split('\n\n');
   const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
   assert.ok(page.includes(`<div class="reading">${paras.map(p => `<p>${esc(p.trim())}</p>`).join('')}</div>`));
-  assert.match(page, /<div class="narration">\n/);
-  assert.doesNotMatch(page, /class="brief-part-title"|class="brief-part"|class="part-stop"|data-brief-id|class="notes-link"/);
+  assert.match(page, /<div class="bp" data-brief-id=/);
+  assert.doesNotMatch(page, /class="brief-part-title"|class="bp-part"|class="bp-parts"|class="notes-link"/);
 });
 
 test('the brief splits into paragraphs on a blank line only, as the map card and the paragraph times do', () => {
@@ -735,4 +736,21 @@ test('the map card shows part headings, part buttons above the controls, the sto
     const body = map.slice(map.indexOf(`function ${fn}(`), map.indexOf('\n}\n', map.indexOf(`function ${fn}(`)));
     assert.match(body, /briefReadHTML\((\w)\.longDescription,\w+,\w+\.briefSources,\1\),\1\)/, `${fn} passes its entry for parts and notes`);
   }
+});
+
+test('a recorded brief ends with Keep listening: its people, its stories and where it led, each by name with a link', () => {
+  const tradition = census.movements.find(m => m.longDescription && (!m.kind || m.kind === 'tradition') && (m.people || []).some(p => p.person)
+    && census.edges.some(e => e.from === m.id && e.type === 'gave rise to' && census.movements.some(x => x.id === e.to && (!x.kind || x.kind === 'tradition'))));
+  const c = structuredClone(census), m = c.movements.find(x => x.id === tradition.id);
+  m.documentedStories = [{ title: 'A told story', text: 'The story.' }];
+  const page = generate(c, recordedAudio(m))(`tree/${m.id}.html`);
+  const panel = page.match(/<div class="bp-next" hidden>[\s\S]*?<\/ul><\/div>/)[0];
+  const person = c.movements.find(x => x.id === m.people.find(p => p.person).person);
+  const child = c.movements.find(x => x.id === c.edges.find(e => e.from === m.id && e.type === 'gave rise to' && c.movements.some(y => y.id === e.to && (!y.kind || y.kind === 'tradition'))).to);
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+  assert.ok(panel.includes('<p class="bp-next-title">Keep listening</p>'));
+  assert.ok(panel.includes(`<a class="bp-link" href="${person.id}.html">`) && panel.includes(`<span class="bp-ln">${esc(person.name)}</span>`));
+  assert.ok(panel.includes('<a class="bp-link" href="#story-1"><span class="bp-ico bp-ico-read">') && panel.includes('Story · read on this page'));
+  assert.ok(panel.includes('<p class="bp-group">Where it led</p>') && panel.includes(`<a class="bp-link" href="${child.id}.html">`) && panel.includes('grew out of this one'));
+  assert.match(page, /<h3 id="story-1">A told story<\/h3>/);
 });
