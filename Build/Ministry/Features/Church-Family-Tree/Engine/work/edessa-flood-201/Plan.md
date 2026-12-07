@@ -4,7 +4,7 @@ Kind: story · Parts: 1 of a top of 1
 
 **The center** (one line, as they would say it):
 
-One November night the river broke into Edessa and drowned more than two thousand of its people, and King Abgar moved his city back from the water, set a watch on it for ever, and lifted its taxes while it rebuilt.
+One November night the river broke into Edessa and killed more than two thousand of its people, and King Abgar moved the craftsmen's workshops back from the water, set a watch on it for ever, and lifted the city's taxes while it rebuilt.
 
 **The weights**
 
@@ -49,7 +49,7 @@ Order of the telling: opening (R1-R3) · center · whose record and lopsided lin
 - R9, drowned "as they slept in the night" and the city "filled with the sound of mourning": the people's loss in the record's words.
 - R15, "until the city was full of people again and crowned with buildings": the ending, in the record's words.
 
-R16's signature is told by the narrator, not quoted. R28 is told in the Do not say wording only (a guard who heard the water and raised no alarm was to be punished for scorning the king's order).
+R16's signature is told by the narrator, not quoted. R28 is told in the Do not say wording only (anyone who heard the water coming in at night and gave no alarm was to be punished for scorning the king's order).
 
 **Ending** (in a line, with row numbers): the five tax-free years for the city and its villages, until Edessa was full of people again and "crowned with buildings" (R15).
 

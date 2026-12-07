@@ -187,6 +187,7 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "in 202" or "in 216" | about 201 | R1, R17 |
 | "more than a thousand died", or "the flood of about 154" for this flood | more than two thousand, in November about 201, by the record itself. A chronicle of about 846 tells a flood of Edessa "in those times" beside about 154, with more than a thousand dead; it does not say it is the same flood, and its date and toll are never moved onto this one, nor this one's onto it | R1, R9, R24 |
 | "the flood swept the church away" | the waters struck or wrecked it; the record does not say it was swept away whole | R8 |
+| "a guard who heard the water and raised no alarm" (the penalty narrowed to the guards) | anyone who heard the water coming in at night and gave no alarm was to be punished for scorning the king's order: both printed versions say "whoever" (Cowper) and "quicunque" (Guidi) | R28 |
 
 ## Not for the brief
 
