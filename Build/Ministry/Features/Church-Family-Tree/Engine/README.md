@@ -17,7 +17,7 @@ How every Church Family Tree brief is made and checked. Each file has one job; e
 | `Lock.md` | The locked engine and its change orders | Every change |
 | `models/<kind>/` | Approved briefs of a kind (`steps/batch.md`) | The author |
 | `judged/` | Briefs Mark has judged (`steps/judged-set.md`) | The coordinator |
-| `work/` | Each brief in the making; the waiting and lessons lists | Every hand |
+| `../Tradition-Briefs/` | Brief folders, in their tradition's (`steps/thread.md`); the waiting and lessons lists | Every hand |
 
 ## Paths
 

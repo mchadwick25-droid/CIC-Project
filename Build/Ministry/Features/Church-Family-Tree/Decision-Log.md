@@ -7825,3 +7825,16 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/Rulings.md`: adds M11. `checks/test_checks.py`: two tests for the lock.
 
 The story-length change (M10, PR #1939) waited for this lock. It goes in next under its own change order, with its lines in `Lock.md` naming M10.
+
+## 2026-12-07 — Brief engine change order: briefs are made in the tradition library, not in the engine (M12)
+
+**What came to Mark.** Mark asked "why does the engine have briefs in it". Its `work/` folder was the workbench for briefs in the making. Asked whether to move them out, Mark said: "yes move them out and ultimatly they should be in the traditions library of briefs". Then came where person, story and council briefs live: A, each kind in its own library; B, inside the tradition they belong to; C, one shared folder.
+
+**Ruling.** Mark: "b then a inside the tradition, so the tradition folder has the 3 or more parts of the brief and the card, and sub folders for each. this aligns with our library structure with cards. but ultimatly makes it easiest for church family tree to access the briefs and cards." Every brief is made in its own folder in `Tradition-Briefs/`. A tradition's folder holds its parts and its card. Its people, stories and councils sit inside it in `people/`, `stories/` and `councils/`, one folder each. A person in more than one tradition sits in the tradition the census gives them.
+
+**What changed.**
+- `Engine/work/` is gone. The Syriac and Scattered Households folders move to `Tradition-Briefs/syriac-edessa-nisibis/` and `Tradition-Briefs/post-apostolic-house-church/`. The frozen copies the replay reads stay in `Engine/checks/replay/standards/`.
+- The steps write `<folder>` for the brief's folder. `steps/thread.md`, The brief's folder, holds the rule. The lessons, waiting and batch-seat lists go to the library's root.
+- `checks/tally.py` (`--lessons`, `--waiting`) and `checks/build_page.py` (`--trend`) find brief folders at any depth, so people, stories and councils inside a tradition are counted. The lessons and trend tests now use nested folders.
+- `Rulings.md` adds M12. `Lock.md` names M12 beside each changed line. The replay passes unchanged.
+- Briefs in progress on other branches move when those branches take `main`: Antioch to `Tradition-Briefs/antiochene-church-third-century/`; the Edessa flood to `Tradition-Briefs/syriac-edessa-nisibis/stories/edessa-flood-201/`; Alexandria and Montanism to their own tradition folders; Polycarp to `Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/`.

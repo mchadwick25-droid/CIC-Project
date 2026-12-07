@@ -112,7 +112,7 @@ def build(folders: list[Path]) -> str:
 def trend(work: Path) -> str:
     """One row for each kind, counted from every `Record.json` under `work`."""
     kinds: dict[str, list[dict]] = {}
-    for path in sorted(work.glob("*/Record.json")):
+    for path in sorted(work.rglob("Record.json")):
         record = json.loads(path.read_text(encoding="utf-8"))
         kinds.setdefault(record["kind"], []).append(record)
     head = ["Kind", "Briefs", "1 part", "2 parts", "3 parts or more", "Rounds used, in all", "Released", "To Mark", "Pulled back", "Usage, in all"]

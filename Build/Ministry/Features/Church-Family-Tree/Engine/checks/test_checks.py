@@ -191,11 +191,11 @@ def test_a_part_one_that_three_seats_hear_as_an_episode_blocks(tmp_path):
 
 def test_the_lessons_list_holds_a_bar_line_cited_in_two_briefs(tmp_path, capsys):
     tally = load("tally")
-    for slug in ("one", "two"):
-        (tmp_path / slug).mkdir()
+    for slug in ("one", "one/people/two"):
+        (tmp_path / slug).mkdir(parents=True)
         (tmp_path / slug / "Record.json").write_text("{}", encoding="utf-8")
         (tmp_path / slug / "Source-Check.md").write_text("sentences: 9\nnot_held: 1\nfindings: 2\nbars: 1, 25\n", encoding="utf-8")
-    (tmp_path / "two" / "Source-Check.md").write_text("sentences: 9\nnot_held: 0\nfindings: 1\nbars: 25\n", encoding="utf-8")
+    (tmp_path / "one" / "people" / "two" / "Source-Check.md").write_text("sentences: 9\nnot_held: 0\nfindings: 1\nbars: 25\n", encoding="utf-8")
     assert tally.main(["tally", "--lessons", str(tmp_path)]) == 0
     assert capsys.readouterr().out.splitlines()[2:] == ["| 25 | one, two | |"]
 
@@ -393,8 +393,8 @@ def test_the_page_copies_the_files_and_escapes_them(tmp_path):
 
 def test_the_trend_page_counts_parts_by_kind(tmp_path):
     page = load("build_page")
-    for slug, parts in (("one", 1), ("two", 2), ("three", 2)):
-        (tmp_path / slug).mkdir()
+    for slug, parts in (("one", 1), ("two", 2), ("two/stories/three", 2)):
+        (tmp_path / slug).mkdir(parents=True)
         record = {"kind": "tradition", "parts": parts, "rounds": [{"stage": "brief", "result": "PASS"}], "outcome": "released", "usage": {"author": 10}}
         (tmp_path / slug / "Record.json").write_text(json.dumps(record), encoding="utf-8")
     assert "<td>tradition</td><td>3</td><td>1</td><td>2</td><td>0</td><td>3</td><td>3</td><td>0</td><td>0</td><td>30</td>" in page.trend(tmp_path)

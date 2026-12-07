@@ -13,11 +13,15 @@ Send nothing more. A hand whose step only reads and writes files runs as an agen
 
 ## Keeping the thread small
 
-Keep each hand's short reply and each script's printed lines, and nothing else. At 200,000 tokens of context, hand over to a fresh thread: bring each brief's `Open-Questions.md` up to date, and start the new thread from `steps/coordinator.md` and the folders in `work/`.
+Keep each hand's short reply and each script's printed lines, and nothing else. At 200,000 tokens of context, hand over to a fresh thread: bring each brief's `Open-Questions.md` up to date, and start the new thread from `steps/coordinator.md` and the brief folders (below).
 
 ## What you record
 
-- After each hand, `python checks/tally.py work/<slug> usage <hand> <tokens>`, from the hand's own usage line. For a hand that runs on, as the author does, add `--continued`: the tally then counts only the rise since its last report.
-- At the end, `python checks/tally.py work/<slug> outcome <released|exception|pulled-back>`.
+- After each hand, `python checks/tally.py <folder> usage <hand> <tokens>`, from the hand's own usage line. For a hand that runs on, as the author does, add `--continued`: the tally then counts only the rise since its last report.
+- At the end, `python checks/tally.py <folder> outcome <released|exception|pulled-back>`.
 - Mark's rulings go in `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, quoted.
 - Each open item goes in `Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md` at the next free number.
+
+## The brief's folder
+
+Every brief is made in its own folder in `../Tradition-Briefs/`, written `<folder>` in the steps. A tradition has its own folder, holding its parts and its card. Its people, stories and councils sit inside it, in `people/`, `stories/` and `councils/`, one folder each. A person who belongs to more than one tradition sits in the tradition the census gives them.
