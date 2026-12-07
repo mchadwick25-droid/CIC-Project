@@ -312,18 +312,21 @@ After the research check (`Research-Check.md`), added from held sources the firs
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
-| Discipline: marriage | 10 (R44, R51, R53, R57, R58, R59, R60, R73, and R54, R56 on the Paraclete's rule) | 5 (R26, R28, R99, R110, R111) |
-| The Paraclete and prophecy now, ecstasy | 16 (R18, R46, R48, R49, R52, R56, R62, R65, R66, R67, R69, R70, R77, R84, R85, R86) | 11 (R2, R4, R7, R13, R23, R24, R83, R92, R94, R96, R98) |
-| Women prophets | 9 (R18, R49, R50, R52, R66, R77, R87, R88, R89) | 6 (R5, R28, R29, R90, R91, R92) |
-| Discipline: fasting and food | 5 (R41, R42, R43, R44, R45) | 5 (R26, R92, R93, R99, R109) |
-| Faith: God and Christ | 4 (R41, R47, R55, R76) | 4 (R83, R92, R93, R99) |
-| Forgiveness and church order | 4 (R60, R61, R62, R63) | 6 (R16, R30, R91, R99, R109, R123) |
-| Martyrdom and flight | 3 (R64, R65, R68) | 6 (R21, R22, R31, R117, R118, R119) |
-| Conflict with the churches | 4 (R54, R74, R75, R43) | 18 (R3, R8, R10, R11, R12, R13, R17, R19, R32, R33, R34, R35, R40, R94, R97, R112, R113, R114) |
-| Pepuza and the heavenly Jerusalem | 2 (R71, R89) | 6 (R26, R80, R90, R97, R123, R126) |
+| The Paraclete and prophecy now, ecstasy | 22 (R18, R46, R48, R49, R52, R56, R62, R65, R66, R67, R69, R70, R77, R84, R85, R86, R128, R133, R136, R139, R140, R149) | 19 (R2, R4, R7, R13, R23, R24, R83, R92, R94, R96, R98, R129, R131, R143, R145, R153, R156, R157, R166) |
+| Discipline: marriage | 10 (R44, R51, R53, R57, R58, R59, R60, R73, and R54, R56 on the Paraclete's rule) | 7 (R26, R28, R99, R110, R111, R153, R156) |
+| Women prophets | 9 (R18, R49, R50, R52, R66, R77, R87, R88, R89) | 9 (R5, R28, R29, R90, R91, R92, R130, R146, R155) |
+| Discipline: fasting and food, readiness for prison | 8 (R41, R42, R43, R44, R45, R134, R136, R138) | 5 (R26, R92, R93, R99, R109) |
+| Martyrdom and flight | 6 (R64, R65, R68, R133, R134, R135) | 6 (R21, R22, R31, R117, R118, R119) |
+| Conflict with the churches | 6 (R43, R54, R74, R75, R133, R135) | 20 (R3, R8, R10, R11, R12, R13, R17, R19, R32, R33, R34, R35, R40, R94, R97, R112, R113, R114, R131, R144) |
+| Faith: God and Christ | 6 (R41, R47, R55, R76, R128, R140) | 6 (R83, R92, R93, R99, R163, R165) |
+| Forgiveness and church order | 5 (R60, R61, R62, R63, R137) | 9 (R16, R30, R91, R99, R109, R123, R147, R155, R160) |
+| Pepuza and the heavenly Jerusalem | 2 (R71, R89) | 7 (R26, R80, R90, R97, R123, R126, R155) |
 | Dress | 2 (R49, R50) | 0 |
+| Daily life: the yearly dry weeks, prayer | 1 (R138) | 2 (R109, R150) |
+| Opponents' charges: money, dress, deaths, child blood | 0 | 15 (R15, R26, R28, R29, R30, R31, R97, R100, R141, R142, R146, R151, R154, R157, R167) |
+| Law, spread and later life | 0 | 18 (R40, R81, R107, R112, R113, R114, R115, R116, R119, R122, R145, R148, R152, R158, R159, R160, R161, R162) |
 
-Where the surviving record is lopsided, and why: Their own record is two kinds. One is a handful of sayings of the three Phrygian prophets, every one kept by an opponent who quoted it to refute it. The other is one man's writing at Carthage, Tertullian, a generation or more later and far from Phrygia. His books spend their words on marriage, fasting, forgiveness and flight, because he wrote to answer the Psychics' charges on those points. The prophets' sayings spend theirs on the Spirit speaking through them. Nothing survives from ordinary members in Phrygia. The movement's own books, which Hippolytus calls countless, are lost; Michael says some were burned at Pepuza. Everything about their meetings, order and holy place comes from enemies.
+Where the surviving record is lopsided, and why: Their own record is two kinds. One is a handful of sayings of the three Phrygian prophets, every one kept by an opponent who quoted it to refute it. The other is one man's writing at Carthage, Tertullian, a generation or more later and far from Phrygia. His books spend their words on marriage, fasting, forgiveness and flight, because he wrote to answer the Psychics' charges on those points. The prophets' sayings spend theirs on the Spirit speaking through them. Nothing survives from ordinary members in Phrygia. The movement's own books, which Hippolytus calls countless, are lost; Michael says some were burned at Pepuza. Everything about their meetings, order and holy place comes from enemies. Two more sayings of Montanus survive only because opponents kept them to refute: Epiphanius's "shine a hundredfold" (R149) and Didymus's report of "I am the Father, and the Son, and the Paraclete" (R128), which Tertullian's own words on the Three (R140) contradict. Tertullian's fasting book gives the fullest picture of their daily rule: two weeks of dry eating a year, Saturdays and Sundays left out, kept to be ready for prison (R134, R138).
 
 ## What came of them
 
