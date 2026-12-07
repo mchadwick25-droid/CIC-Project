@@ -1,0 +1,82 @@
+{
+  "title": "The night the Daisan came",
+  "when": "c. 201",
+  "tier": "1",
+  "verification": "checked directly against the primary text",
+  "teaser": "A night of rain brought the river through the wall of Edessa, drowning more than two thousand people, and the king answered with new rules and five years without taxes.",
+  "caveat": "There is one account of the flood. The king's scribes wrote it down, and a Christian chronicler of Edessa copied it whole into his chronicle about 340 years later. It follows the king and mentions the Christians once, for their church. We read it in an English translation and a Latin one, because the Syriac text is not available to us in readable form. The year is worked out from the account's own date, November of the year 513 by the Greek reckoning. The two translations word the Christians' building differently, and neither says more than that the water struck it. One later chronicle, finished about 846, tells a flood of Edessa that killed more than a thousand people and sets it beside about 154. It tells no flood under Severus, and it does not say whether it means this one.",
+  "sources": [
+    {
+      "work": "The archive record of the flood and of King Abgar's orders, by the scribes of Edessa",
+      "type": "primary",
+      "note": "Written down by the city's scribes, Mar Yahab bar Shemesh and Qayoma bar Magartat, about the time of the flood, and lodged in Edessa's archive. It survives only inside the Chronicle of Edessa. We read it in Cowper's English and Guidi's Latin."
+    },
+    {
+      "work": "The Chronicle of Edessa",
+      "type": "primary",
+      "note": "A Christian chronicler of the city, about 540. He copied the archive record whole and counted this flood as the first of four since Christ ascended that broke the city's walls."
+    }
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "out of its day and out of its month.",
+      "printed": "the Daisan (river) came, neither in its day, nor in its month.",
+      "work": "The Chronicle of Edessa, the archive record of the flood, tr. B. H. Cowper (Journal of Sacred Literature)",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt",
+      "lines": "53",
+      "secondReading": "same",
+      "uncertain": "The Syriac is not held here. Guidi's Latin (lines 619-620) has \"die et mense non suo\", on a day and in a month not its own."
+    },
+    {
+      "modern": "outside the city walls like a great sea,",
+      "printed": "the waters rose like a great sea beyond the walls of the city.",
+      "work": "The Chronicle of Edessa, the archive record of the flood, tr. B. H. Cowper (Journal of Sacred Literature)",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt",
+      "lines": "53",
+      "secondReading": "same",
+      "uncertain": "The Syriac is not held here. Guidi's Latin (line 625) has \"velut mare latum extra urbis moenia\", like a broad sea outside the city walls."
+    },
+    {
+      "modern": "the water came suddenly on many of them as they slept in the night, and they drowned.",
+      "printed": "upon many of whom as they slept in the night the waters came suddenly, and they were drowned,",
+      "work": "The Chronicle of Edessa, the archive record of the flood, tr. B. H. Cowper (Journal of Sacred Literature)",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt",
+      "lines": "53",
+      "secondReading": "same",
+      "uncertain": "The Syriac is not held here. Guidi's Latin (lines 637-638) has the waters rush in on many of them as they slept in the night and choke them: \"quorum multos noctu dormientes aquae improviso irruentes suffocaverunt\"."
+    },
+    {
+      "modern": "was filled with the sound of mourning.",
+      "printed": "and the city was filled with the sound of lamentation.",
+      "work": "The Chronicle of Edessa, the archive record of the flood, tr. B. H. Cowper (Journal of Sacred Literature)",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt",
+      "lines": "53",
+      "secondReading": "same",
+      "uncertain": "The Syriac is not held here. Guidi's Latin (lines 638-639) has \"urbs autem gemitibus et lamentationibus plena erat\", the city full of groans and laments."
+    },
+    {
+      "modern": "No tax was asked of them for five years, until the city was full of people again and crowned with buildings.",
+      "printed": "and tribute was not demanded from them for five years, until the city was enriched with men, and was crowned with buildings.",
+      "work": "The Chronicle of Edessa, the archive record of the flood, tr. B. H. Cowper (Journal of Sacred Literature)",
+      "file": "cic/texts/chronicle-of-edessa_cowper.txt",
+      "lines": "57",
+      "secondReading": "same",
+      "uncertain": "The Syriac is not held here. Guidi's Latin (lines 686-687) has \"tributorum immunes fuerunt per quinque annos\" and says the city was increased with citizens and adorned with buildings. \"Again\" in the rendering follows the account's own aim, to restore the welfare of the former city."
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Selections from the Syriac, No. 1: The Chronicle of Edessa",
+      "author": "B. H. Cowper (translator)",
+      "publisher": "Journal of Sacred Literature",
+      "note": "The English translation of the whole chronicle that the quotations are rendered from."
+    },
+    {
+      "title": "Chronica minora, pars prior",
+      "author": "Ignazio Guidi (editor)",
+      "year": "1903",
+      "publisher": "Typographeum Reipublicae, Paris (Corpus Scriptorum Christianorum Orientalium, Scriptores Syri)",
+      "note": "The Latin version of the Chronicle of Edessa and of other short Syriac chronicles, used to check the English."
+    }
+  ]
+}
