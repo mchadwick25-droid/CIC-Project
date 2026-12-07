@@ -8003,3 +8003,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** The outside check of the Montanism engine brief (`Engine/work/montanism-the-new-prophecy/Outside-Check.md`) left two findings standing: 1.1.4 (bar 22), "challenged the spirit in him" heard today as opposition; 2.4.3 (bars 22, 24), "the Christian Alcibiades" implying the prophets were not Christians. Mark chooses each line as it stands or the checker's words.
 
 **Ruling.** Mark: "montanism - follow both recommendations". The checker's words for both. With them the Montanism close-out is done.
+
+## 2026-12-07 — Polycarp and Alexandria: the last lines (Mark)
+
+**What came to Mark.** The outside checks left two Polycarp lines standing (`Engine/work/polycarp-of-smyrna/Outside-Check.md`: 1.8.1 bar 15, his death with no reason; 2.6.1 bars 4 and 22, "Decades later" counted from the wrong event) and six Alexandria lines (`Engine/work/alexandria-catechetical/Outside-Check.md`: 1.2.4, 1.4.2, 1.5.5 — Photius made to say "Theoctistus" where he writes "Theotecnus" — 1.5.6, 1.11.1, 3.6.1). Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "polycarp and alexandria - follow all recommendations". The checker's words for all eight. With them the close-out of the four briefs is done.

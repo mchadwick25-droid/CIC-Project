@@ -36,4 +36,4 @@ The one mend (`Evidence.md`, Changed in the mend) settled the full check's findi
 - 1.8.1 (bar 15): as it stands, "Polycarp was put to death at Smyrna." The checker's words: "Polycarp was put to death at Smyrna for refusing to curse Christ."
 - 2.6.1 (bars 4, 22): as it stands, "Decades later, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus." The checker's words: "Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus."
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "polycarp and alexandria - follow all recommendations". The checker's words for both lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.

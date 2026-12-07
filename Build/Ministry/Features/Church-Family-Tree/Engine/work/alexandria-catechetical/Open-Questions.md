@@ -35,4 +35,4 @@ The author stopped before editing (`steps/write.md`: "If the writing shows the p
 
 `Outside-Check.md`: sentences 17, not_held 2, findings 6, bars 2, 7, 20, 21, 22. Under `steps/outside-review.md` (The count, MARK), Mark chooses for each line the sentence as it stands or the checker's words (1.2.4, 1.4.2, 1.5.5, 1.5.6, 1.11.1, 3.6.1; the words are in `Outside-Check.md`, Findings that stand). A Haiku hand applies his choice.
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "polycarp and alexandria - follow all recommendations". The checker's words for all six lines, applied word for word by a Haiku hand (`Evidence.md`, Mark's choice at the outside check). The close-out of this brief is done.
