@@ -9,7 +9,7 @@
 
 ## The two stages
 
-- **Proving.** Mark approves each brief, on a page built from its files. A kind leaves proving after two batches in a row in which he changes nothing.
+- **Proving.** Mark approves each brief, on a page built from its files, with no comparison against another version. A kind leaves proving after two batches in a row in which he changes nothing.
 - **Running.** A brief that passes is released on the engine's checks. Mark gets the exceptions and the trend page. He may read any brief and pull it back.
 - A kind returns to proving if the judged set fails after a change, or if Mark pulls a brief back.
 

@@ -34,7 +34,7 @@ A path that begins `cic/`, `cic-website/`, `cft-website/`, `tools/`, `engine/` o
 | Opening, order and ending; parts; sentences; paragraphs; the screen | `standard/telling.md` |
 | Words; today's English; reading level; talking down | `standard/accessibility.md` |
 | The center; weights; the whole record; each kind's row; eras and rivers | `Focus.md` |
-| Homes; the part; tops; the waiting list | `Length.md` |
+| Homes; the part; tops and flags; the waiting list | `Length.md` |
 
 ## Changing the engine
 

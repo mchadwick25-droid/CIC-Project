@@ -7860,3 +7860,44 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 - `checks/check_pages.py` and `README.md`: the kind pages get a word limit of 500 (the person page runs 466), and the README lists them. Mark has not set this limit; it is his to change.
 - `Rulings.md`: adds M13 and M14. `Lock.md`: M14 against each changed locked line. The kind pages stay outside the lock until each kind has passed its test brief.
 - The replay passes unchanged: traditions are judged exactly as locked.
+
+## 2026-12-07 — M15: the record sets the length (Mark)
+
+**What came to Mark.** The length study for every kind but the tradition ended (the study and its ear step are logged on branch `claude/gracious-cori-ah6eqh`, entries of this date). Our record: length never separated good briefs from failed ones. Briefs Mark judged good ran 349 to 734 words; failures ran 406 to 735 and failed on voice, focus or substance. Most numbers outside the tradition had no recorded reason. Caps forced recorded losses: Martin's cloak, Theophanes's hostile-source line, Trajan's reply, and six people cut to 300 words and then restored. Outside practice fixes scope, not word count, and finds that a trim of 10 to 20 percent helps while 30 to 40 percent loses the gain. Mark's blind pair on the Edessa flood: "B holds me. A feels cramped… Its length is justified by what the surviving record holds."
+
+**Ruling.** Mark: "a". "Each kind's page names its scope (one episode, one life and its teaching, one council's stakes and decision). Length follows what the record holds inside that scope. Any number becomes a soft flag: past it, each part has to show it earns its place, and nothing is cut just to fit. Every draft gets a tightening pass that removes wandering and repetition, never heart material. The kit's 'one to two minutes' story line and the hard tops on parts go away." It applies to a person, story, council, era and river only. Tradition lengths, parts and the short telling's limit stay as locked. Kept, as Mark's own rulings: a story is one part and never split (M10); a person may have a second part for what they taught, defended and challenged (M13, M14); a person's own major teaching stays in their brief.
+
+**What changed.** Each number, and what was done with it:
+- `Engine/Length.md`, the part of about 3:30 (525 words): kept for the tradition; a flag for the five kinds (S2, which Mark converged).
+- `Engine/Length.md`, a story's about 700 words (4:40): kept as the flag value (M10, Mark's "a"). A story's top of one part stays (M10). A person's top of two stays (M13).
+- `Engine/Length.md`, the tops of two for a council and an era and ten for a river, and the river's usual ten: removed. No reason was recorded for them. A council, era or river now has as many parts as its record holds inside its scope. The tradition's top of three is unchanged.
+- `Engine/steps/plan.md` and `templates/Plan.md`, the short telling of 110 words a part (a story, 145): still at most 110 for a tradition; a flag for the five kinds. Past it, each piece earns its place, and none is cut to fit.
+- `Engine/checks/tally.py`, `TELLING` (110) and `STORY_TELLING` (145): a tradition's telling past 110 still fails the plan. For the five kinds, a telling past its flag prints a note and the plan passes (`telling_notes`). `PLAN_WORDS` (1,200) is unchanged: it sizes the plan, not the brief.
+- `Engine/checks/check_brief.py`, `PART_WORDS` (525) and `STORY_WORDS` (700): these already printed a look line, never a failure. For the five kinds the line now names the flag: each part shows it earns its place, and nothing is cut to fit. A tradition's line is unchanged.
+- `Engine/kinds/person.md`, `story.md`, `council.md`: each states its scope in one line. The council's "one part, two where the record holds them" becomes as many parts as its record holds, with 525 words a part as a flag.
+- `Engine/steps/write.md`: a new step, the tightening pass, for every kind but the tradition: cut about a tenth to a fifth of the words, only wandering and repetition, never the center, a main thing the kind page names, or a row the plan lists under a part. The tradition's steps had no such pass and are unchanged.
+- `Engine/steps/coordinator.md`: PLAN for length now means a tradition's part will not fit. `Engine/README.md`: `Length.md` holds the flags.
+- `Brief-Kit/kinds/story.md`: "most run one to two minutes" removed (no reason recorded; the Edessa flood pair). About 700 words is a flag (M10).
+- `Brief-Kit/kinds/person.md`: the thin record's 2:00 to 2:30 (300 to 375 words) removed; the record sets it. Ordinary about 3:00 (450) and major figure about 4:00 (600) kept as flags (Mark, 2026-11-18: "closer to 3 minutes with the most robust pushing 4 or a little more"). The named exception is no longer Mark's call, since no cap is passed. The beats a tier gives (3, 4, 5 to 6) removed as tops; three beats stay the base, and each beat past it says what the listener would lose. The batch average of about 3:15 stays as a flag (Mark kept that line on 2026-11-30); nothing is cut to meet it.
+- `Brief-Kit/kinds/council.md`: the floor of about two minutes and the aim of about three (390 words) removed. About four and a half minutes (585 words) kept as the flag (Mark, 2026-11-21: "we allow up to 4:30", and for councils "same depending on source and content"). Mark no longer rules on a council's length.
+- `Brief-Kit/kinds/era.md`: the floor of about two minutes and the aim of about three removed (no reason recorded). Mark no longer rules on an era's length.
+- `Brief-Kit/kinds/river.md`: about four and a half minutes (675 words) and about six (900) removed. Mark's words were "a little longer", with no number; that sentence stays. Mark no longer rules on a river's length.
+- Each of the five kit kind pages states its scope in one line.
+- `Brief-Kit/Kit.md`: Part 2, Length, a tier no longer gives a number of beats, and for the five kinds any time is a flag. Part 3, step 1, a planned length past the kind kit's line stops for Mark only for a tradition. Bar 25 drops "More beats than the tier gives".
+- `Brief-Kit/roles/checker.md`: only a tradition's outline is sent to the card to meet its approved length. `Brief-Kit/roles/writer.md`: only a tradition drops from its cut-first list to meet a length. Every other draft gets the tightening pass.
+- `Engine/Rulings.md`: adds M15. `Engine/Lock.md`: M15 against each changed locked line. `checks/test_checks.py`: the story test now expects a note, and two tests are added. The replay passes unchanged: traditions are judged exactly as locked. Pages stay within their limits; `Length.md`, `steps/plan.md` and `steps/coordinator.md` were tightened in wording to fit, with no rule dropped.
+
+**Not changed.** The engine has no kind page yet for an era or a river (M14: "Era and river wait"). Their scope is stated on the kit's pages; the engine's will state it when written. `Stage-Two-Kit/`, `Kit-3/` and `Brief-Engine/` are untouched (Y6).
+
+## 2026-12-07 — M16: no more comparison step (Mark)
+
+**What came to Mark.** The engine was proved by blind A/B readings of an engine brief against the older live text, or against a shorter version: Polycarp and Montanism, Antioch, the Scattered Households, and the Edessa flood pair. The engine's brief was preferred each time.
+
+**Ruling.** Mark: "so from now on we don't need to do comparisons, that was just to test the engine and it is clearly winning every time. lets drop this step".
+
+**What changed.**
+- A search of `Engine/` (steps, kinds, README, templates, checks), `Brief-Kit/` and this folder's planning pages found no live step that calls for a comparison against the older live text. The engine never made one a step (Y3: "no blind comparison on each brief"); the readings were trial work.
+- `Engine/steps/batch.md`, Proving: Mark approves each brief on its page, with no comparison against another version.
+- `Engine/Rulings.md`: adds M16. `Engine/Lock.md`: M16 against `steps/batch.md` and `Rulings.md`.
+
+**Not changed.** The audit trail stays as it is: `Engine/judged/`, `Engine/checks/replay/standards/` (with the Syriac standard's `Blind-Comparison-Review.md`), the brief folders and this log. The Brief Kit's own blind comparison is a different instrument and is left for Mark: the brief beside the fixed sample of its tier, recorded as a trend measure and never a gate (`Brief-Kit/Kit.md`, Part 3, step 6; `Brief-Kit/checks/blind-comparison.md`; `Brief-Kit/kinds/river.md`, Steps; `Brief-Kit/roles/project-manager.md`; `Stage-Two-Kit/Kit.md`). So is the earlier `Brief-Engine/`'s side-by-side with a model (`Brief-Engine/steps/compare.md`, and the header of `Lessons.md`), which nothing runs.

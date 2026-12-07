@@ -2,6 +2,10 @@
 
 **Read by** the planner, the author and the source check, for a council brief, beside the pages in `standard/`.
 
+## Scope
+
+One council's stakes and decision: what called it, what was at issue for each side, what it decided, and what came of it.
+
 ## Whose story
 
 The churches that met. A council belongs to no one tradition.
@@ -24,7 +28,7 @@ The main issue is the spine. Follow two or three voices through it. Every side i
 
 ## Length
 
-One part, two where the record holds them.
+Usually one part, and as many as the record of its stakes and decisions holds. About 525 words a part is a flag, not a top: past it, each part shows it earns its place, and nothing is cut to fit (`Length.md`).
 
 ## Traps
 

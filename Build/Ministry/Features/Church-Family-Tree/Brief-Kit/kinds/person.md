@@ -2,6 +2,8 @@
 
 **Purpose.** Let a listener meet one person: what they did, what it changed, and why they are on the tree.
 
+**Scope.** One life and its teaching.
+
 **The test, for a person.** Who this person was, what they did, what it was about (what they taught, made or stood for), and why the connection matters (what it changed, and why they are on the tree).
 
 ## The heart
@@ -12,16 +14,16 @@
 
 ## Length
 
-Mark sets the tier with the heart, beside the number of held sources; "at target", the tier the record's size gives, is always the recommended option.
+Length follows what the record holds inside the scope. Mark sets the tier with the heart, beside the number of held sources; "at target", the tier the record's size gives, is always the recommended option. The tier names the sample to read and a flag, not a cap: past the flag, each beat shows it earns its place, and nothing is cut to fit.
 
-| Tier | Time | Beats |
-|---|---|---|
-| Thin record | about 2:00 to 2:30 (300 to 375 words) | 3 |
-| Ordinary | about 3:00 (450 words) | 4 |
-| Major figure | up to about 4:00 (600 words) | 5 to 6 |
-| Named exception | longer, with its reason; Mark's call | as each earns its place |
+| Tier | Flag |
+|---|---|
+| Thin record | none: as the record holds |
+| Ordinary | about 3:00 (450 words) |
+| Major figure | about 4:00 (600 words) |
+| Named exception | none: longer, as the record holds |
 
-Three beats are the base: each beat past three says what the listener would lose without it (Part 2, Length), and the outline check tests that line. No single story has a cap. The average length of a batch stays at or under about 3:15; after two batches over it, the next hearts page opens with that trend.
+Three beats are the base: each beat past three says what the listener would lose without it (Part 2, Length), and the outline check tests that line. No single story has a cap. The average length of a batch is a flag at about 3:15: after two batches over it, the next hearts page opens with that trend, and nothing is cut to meet it. Every draft gets the writer's tightening pass (`roles/writer.md`).
 
 ## Shapes
 
