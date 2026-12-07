@@ -2,47 +2,75 @@
 
 For the card writer: what this brief's work turned up that the card may not hold.
 
+Four sections are printed on the visitor's notes page exactly as written (`checks/build_notes.py`): Told elsewhere, Sources this brief stands on, Qualifications and disputes, and Dates. Write those for a visitor, in plain words. Keep row numbers, files and lines to the columns named for them.
+
 ## Sent to the card by the plan
 
-- The rest of his letter to Philippi: Paul's teaching there (R3, R17), wives, widows, deacons, young men (R5–R7), the list of wrongs (R9), standing firm (R14), the Scriptures (R18), prayer for rulers (R19), news of Ignatius and the letter sent by Crescens (R21, R22).
-- Who made him bishop: John, by the record of Smyrna as Tertullian tells it, and by Jerome (R78, R79). Neither is told in the brief.
-- Later memory: Polycrates's list of Asian keepers of the fourteenth day (R74); Eusebius, Jerome, Socrates and the Syriac chronicles (R75–R81, R91–R96, R99, R100); later writings in Ignatius's name and the later account of Ignatius's journey (R89, R90); the answers ascribed to him by Victor of Capua (R98); the copyists' notes and the longer epilogue (R58, R59).
-- Dates: the day and month in his church's letter (R57), and the competing years in Eusebius, Jerome and the chronicles (R75, R77, R80, R94). The brief gives no year or day for his death; "eighty-six years" is not his age.
-- The dove at the stabbing, which the Greek text may not hold (R51).
-- The Jewish residents' part after his death as his church tells it: Nicetes's plea and the quarrel over the body (R53, R54 first half). In the brief they appear only in the letter's own voice, in the crowd's cry (R45).
-- His fame as the twelfth to die at Smyrna, held in everyone's memory (R55).
-- Pionius the martyr under Decius (R82–R84, R97) is a different man from the copyist Pionius (R58).
+- The rest of his letter to Philippi: grace and not works, the risen Christ and the judgment, wives, widows, deacons and young men, not paying back evil, giving to the poor, anger, prayer for rulers and persecutors, Crescens and his sister (R29, R30, R37, R39, R40, R132, R133, R134, R135, R136, R137).
+- Who made him bishop: apostles in Asia, John, or those who had seen the Lord, each in its writer's voice (R7, R44, R88, R96, R118).
+- Later memory: Polycrates's list of Asia's great dead (R83); Eusebius, Jerome, Socrates, Sozomen and Photius (R77, R78, R88–R95, R99); the chronicles of Prosper, Bede, Michael the Syrian and the two Syriac chronicles (R105–R116); later letters in Ignatius's name (R101–R103).
+- Dates: the day and month in his church's letter (R75), and the competing reigns in Eusebius, Jerome, Socrates and the chronicles (R77, R80, R89, R94, R109–R111). The brief gives no year for his death; "eighty-six years" is not his age (R1, R97, R105).
+- The dove at the stabbing, which Eusebius's copy lacks (R69).
+- The Jewish residents' further part in the letter's telling: wood for the fire, the plea about the body (R64, R70). The brief tells them only in the crowd's cry, in the church's voice.
+- His fame as the twelfth to die at Smyrna, and the church's praise of his victory (R73, R143).
+
+## Told elsewhere
+
+Every piece the brief leaves out, with its one home. The brief does not point to these: the card does.
+
+| A piece of the record | Rows | Its one home | Home exists? |
+|---|---|---|---|
+| Ignatius's other counsel to Polycarp, his call for a messenger to Syria, his greetings to the people of Smyrna, and his own journey | R42, R43, R100, R123, R128, R129, R130, R131 | Ignatius of Antioch's brief | Yes |
+| The other martyrs of Smyrna, and Quintus, who came forward and gave way | R46, R50 | A story brief on the martyrs of Smyrna | No: waiting list |
+| What the church of Smyrna saw and heard around his arrest and death: the burning pillow, the voice from heaven, the long prayers, Herod's carriage, the herald, "Leave me as I am", the smell of incense, the refusal of the body | R53, R57, R58, R59, R63, R65, R66, R138, R139, R140, R141, R142, R143 | A story brief on the martyrs of Smyrna | No: waiting list |
+| The Easter dispute in depth: the fourteenth-day custom of Asia, Polycrates, Victor's attempt to cut off the churches of Asia, Irenaeus's plea | R82, R83, R85, R87, R94, R99, R106, R122 | The teaching segment, or a story brief on the Easter dispute | No: waiting list |
+| Anicetus, bishop of Rome | R13, R14, R15, R16, R17 | An entry for Anicetus | No: waiting list |
+| Marcion and Valentinus, and what Polycarp did in Rome | R107, R108, R113, R115, R120, R121 | Marcion of Pontus's brief, and the Valentinian traditions brief | Yes |
+| Irenaeus's own life and his letters | R7, R86 | Irenaeus of Lyon's brief | Yes |
+| John and Cerinthus at the Ephesus bathhouse | R20, R21 | A story on John at Ephesus | No: waiting list |
+| Papias of Hierapolis | R24 | An entry for Papias | No: waiting list |
+| Pionius, the martyr under Decius | R79 | A story brief on the martyr Pionius | No: waiting list |
+| The rest of his letter's counsel: Paul and the Philippians, wives, widows, deacons, grace and not works, the risen Christ and the judgment, anger, prayer for rulers, Crescens | R29, R30, R37, R39, R40, R132, R133, R134, R135, R136, R137 | The card, and the letter itself in the evidence a visitor can open | Card |
+| Who appointed him bishop | R7, R44, R88, R96, R118 | The card | Card |
+| Later memory, East and West; the copyists; the chronicles | R76, R77, R78, R80, R81, R83, R88–R95, R101–R105, R109–R116 | The card | Card |
+| The dove; the letter's charges against the Jewish residents of Smyrna | R64, R69 | The card, with the witness and its hostility named | Card |
 
 ## Sources this brief stands on
 
-| Work and author | File | What it holds |
-|---|---|---|
-| Polycarp, *Letter to the Philippians* (S1) | `cic/texts/anf01…xml` 3232–3643 | His one surviving writing; chapters 10–12 in Latin only |
-| Ignatius, *Letter to Polycarp*; *Ephesians* 21; *Magnesians* 15 (S2) | `anf01…xml` 5581–5583, 6220–6223, 8534–8872 | The meeting at Smyrna, the praise, the anvil, the counsel on widows and slaves |
-| Church of Smyrna, *Martyrdom of Polycarp* (S3) | `anf01…xml` 3749–4298; Greek in Gebhardt | His arrest, trial and death; the yearly day and its reason |
-| Irenaeus, *Against Heresies* 3.3.4, 5.33.4 (S4) | `anf01…xml` 39857–39896, 54080–54081 | Taught by apostles; Rome; Marcion; the letter; Papias |
-| Irenaeus, *Letter to Florinus* (S5) | `anf01…xml` 54568–54596 | The boyhood memory; the cry "Good God"; lost letters |
-| Irenaeus, *Letter to Victor* (S6) | `anf01…xml` 54651–54664 | Easter with Anicetus; the Eucharist yielded |
-| Eusebius, *Church History* (S8) | `npnf201…xml` 27953–27956 | Irenaeus a hearer of Polycarp |
-| *Martyrdom of Pionius* (S13) | Gebhardt 4804–4809; Knopf 3624–3626 | An arrest dated to Polycarp's birthday, under Decius |
-| Jerome, *Lives of Illustrious Men* 17 (S10) | `npnf203…xml` 39836–39855 | Cited within R64's row; he alone sets the Marcion meeting at Rome, which the brief does not tell |
+| Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
+|---|---|---|---|---|
+| Polycarp, *Letter to the Philippians* (S1) | Smyrna, early in the second century, in his lifetime | His own | His counsel on mercy, greed, forgiveness, false teaching and endurance; Valens; why he wrote; the sending of Ignatius's letters | `anf01_apostolic-fathers-justin-irenaeus.xml` 3219-3646 (chapters 10-12 and the end of 13 survive only in Latin; the Library holds the printed English only) |
+| *The Martyrdom of Polycarp*, the letter of the church of Smyrna to the church at Philomelium (S2) | Smyrna, within a year of his death | His own church, who say they saw it | His hunting, arrest, trial and death; the crowd's cry; his bones; the yearly day | `anf01_apostolic-fathers-justin-irenaeus.xml` 3740-4332; Greek in `acta-martyrum-selecta_gebhardt1902.txt` 540-1075 |
+| Irenaeus, *Against Heresies* III.3.4 and V.33.4 (S3) | Gaul, about 180 | A friend who heard him as a boy | What he always taught; his stay in Rome; Marcion; his letter; Papias | `anf01_apostolic-fathers-justin-irenaeus.xml` 39857-39898, 54079-54081 |
+| Irenaeus, *Letter to Florinus* (S4) | Gaul, late second century | A friend who heard him as a boy | His teaching in Smyrna; his letters; what he would have said | `anf01_apostolic-fathers-justin-irenaeus.xml` 54563-54596 |
+| Irenaeus, *Letter to Victor of Rome* (S5) | Gaul, about 190 | A friend who heard him as a boy | The meeting with Anicetus about Easter | `anf01_apostolic-fathers-justin-irenaeus.xml` 54614-54666 |
+| Ignatius of Antioch, *Letters to Polycarp, to the Smyrnaeans, to the Ephesians* (S6) | Smyrna and Troas, early in the second century | A friend who met him and wrote to him | The anvil; the care of widows and slaves; his office as bishop | `anf01_apostolic-fathers-justin-irenaeus.xml` 6220-6223, 8466-8520, 8525-8877 |
+| Eusebius, *Church History* III.36, IV.14, V.24 (S8) | Caesarea in Palestine, early fourth century | A later writer | Ignatius's trust in him; the Easter talk with Anicetus; the same meeting in his own words | `npnf201_eusebius-church-history-life-of-constantine.xml` 20028-20100, 22841-22869, 31130-31441, 31591-31657 |
+| *The Martyrdom of Pionius* 2 (S16) | Smyrna, after the persecution under Decius, about 250 | Smyrna's own account of a later martyr | The arrest dated to the birthday of Polycarp | `ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt` 20530-20539; Greek in `acta-martyrum-selecta_gebhardt1902.txt` 4800-4808 |
 
 ## Qualifications and disputes the brief left out
 
-- That Polycarp was taught by apostles and made bishop by them rests on Irenaeus, decades later (R60: Contested). The brief tells it as Irenaeus's memory and claim.
-- The Marcion meeting is not placed by Irenaeus; Jerome sets it at Rome (R64). The brief gives no place.
-- The wonders at the pyre are his church's telling (R50, R51); the dove is doubtful in the Greek.
-- The day and month of his death differ between the Latin-style date and the Greek Gebhardt prints (R57).
+- Irenaeus says apostles in Asia made Polycarp bishop. Tertullian says Smyrna's own records name John, and Eusebius says those who had seen and heard the Lord. The brief says only that he was bishop.
+- Irenaeus says Anicetus "conceded" the Lord's Supper to Polycarp as a mark of respect. The Greek word is read two ways: that Anicetus let him lead it, or that he gave place to him.
+- Irenaeus does not say where Marcion met Polycarp. Jerome puts it at Rome, much later.
+- In his own words at the trial the "eighty-six years" are years of serving Christ. The old Latin version reads them as his age, and Michael the Syrian, a thousand years later, as years as bishop. The brief gives no age.
+- The wonders at the pyre are the church of Smyrna's own telling. Some copies add a dove, which Eusebius's text does not have.
+- The charges against the Jewish residents of Smyrna are the church's own, told by people who had reason to blame them.
+- Irenaeus says only that he saw Polycarp "in my early youth". No source says how old Polycarp was then.
+- The year of his death is not given by his church. Eusebius and Jerome's Chronicle put it under Marcus Aurelius, Socrates under Gordian, and one Syriac chronicle under Trajan. The brief names only the governor, Statius Quadratus.
 
 ## Dates the brief told roughly, with how each is reached
 
-- "Early in the second century" for the meeting with Ignatius: Ignatius's journey to Rome, which Eusebius sets in Trajan's reign (R75, R76).
-- "Late in his life" for Irenaeus's boyhood memory: Irenaeus saw him "in my early youth", says he lived "a very long time" and died "a very old man", and wrote as a bishop in Gaul after Pothinus died (R60, R67, R101).
-- "The time of the Roman governor Statius Quadratus" stands in for any year (R57).
-- "Generations later … Decius": the persecution under Decius, from S13's own heading (R82).
+| The brief says | Their own reckoning | How it is reached | Rows |
+|---|---|---|---|
+| "Early in the second century", for his meeting with Ignatius | Under Trajan | Worked out: Eusebius and Jerome's Chronicle put Ignatius under Trajan | R36, R41, R81 |
+| "Statius Quadratus was the Roman governor", at his death | The second day of Xanthicus, on the great Sabbath, at the eighth hour, Statius Quadratus being proconsul | Told as the church gives it, with no year: the year is Contested | R75 |
+| "Generations later, when the emperor Decius ordered Christians to sacrifice", for the Smyrna account of Pionius | The second day of the sixth month, a great Sabbath, in the persecution under Decius | Worked out: the persecution under Decius is Widely Accepted as about 250, some three generations after | R98 |
+| "In Rome", in Anicetus's time, for the Easter talk | "In the time of Anicetus"; Jerome: under Antoninus Pius | Rough: no year is told | R13, R17, R88 |
 
 ## Census leads the sources do not hold
 
 - His birth, family and how he came to the faith: not in any source read.
 - The name of the farm, and of the servant who confessed: not held.
-- The Greek of his letter and of Irenaeus 3.3.4: not held in the Library.
+- The Greek of his letter and of Irenaeus's Against Heresies III.3.4: not held in the Library.
+- The census range "died 161 to 180" and the teaser "c. 110 to 155 CE": modern reckonings, not old sources.
