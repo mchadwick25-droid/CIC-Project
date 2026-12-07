@@ -7961,3 +7961,9 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **What came to Mark.** How to test the era and river kinds, which draw on the finished traditions (A, test now on era 1 and update later; B, the first real build is the test; C, test on another era), with the councils of 251 suggested as the council test.
 
 **Ruling.** Mark: "lets wait on these for now. can we instead bring up our other 4 or so that are very close to this quality so we can call them done." The era, river and council test questions wait. The four are the Scattered Households engine brief (branch `claude/scattered-test`; it lacks PR #1937's M7 and M8), the Alexandrian Catechetical tradition, Montanism and Polycarp of Smyrna. The last three carry the AI tells Mark heard on 2026-12-05, whose ordered mend was never done. A coordinator thread (session `session_01JMNsSDAzdZwLpDGwCeqEWv`, branch `claude/era1-close-four`) runs each under `Engine/steps/changes.md` ("A fix to a live text"): the full check at today's bar, one mend, recheck, AI-skeptic, outside review, outside check. A brief that cannot reach the standard with one mend goes back to Mark as a rebuild. Mark's request pulls the briefs back, so "Approved is settled" does not block the close-out.
+
+## 2026-12-07 — Scattered Households close-out goes on past its ceiling (Mark)
+
+**What came to Mark.** The check for M7 and M8 only on the Scattered Households engine brief (`Engine/work/post-apostolic-house-church/Fix-Check.md`) found five findings (bars 10, 21, 27), with 2,416,087 of the brief's 2,500,000 tokens spent and about 650,000 more needed for the research mend, the one mend, the recheck and the outside check. The choices: A, order on past the ceiling; B, mend F1 only and leave M8 open; C, stop.
+
+**Ruling.** Mark: "A, go past the ceiling".

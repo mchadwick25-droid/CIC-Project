@@ -15,4 +15,4 @@ The choices:
 - B. Mend F1 only, inside the ceiling; M8 stays open and the brief is not done.
 - C. Stop the brief here.
 
-**Mark's answer:** waiting.
+**Mark's answer (2026-12-07):** "A, go past the ceiling". The research mend for F5, the one mend, the recheck and the outside check run past 2,500,000.
