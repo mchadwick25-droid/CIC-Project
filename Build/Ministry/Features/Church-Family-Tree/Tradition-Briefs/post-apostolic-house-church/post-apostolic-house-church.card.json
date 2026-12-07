@@ -2,26 +2,36 @@
  "shortDescription": "Scattered Households is the tree's own name for the Christian churches of the second century, spread through the cities of the Roman Empire. They gave thanks over bread and a cup on Sunday, shared what they had with those in need, held together by letters, and many died rather than curse Christ.",
  "briefSources": [
   {
-   "title": "Rome's letter to Corinth, Ignatius's letters, Polycarp's letter, Smyrna's letter on Polycarp's death, the Letter to Diognetus, Justin's two Apologies, the trial of Justin and his companions, and Irenaeus's Against Heresies, in English",
-   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+   "title": "Pliny's letter to Trajan, in Latin",
+   "author": "Pliny the Younger",
+   "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
   },
   {
-   "title": "Rome's letter to Corinth, the closing chapters, in English",
-   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+   "title": "Church History, Books III to V, in English, with Pliny's letter in an editor's note",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
   },
   {
    "title": "The Teaching of the Twelve Apostles (the Didache), in English",
    "file": "cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml"
   },
   {
-   "title": "The Shepherd, in English",
-   "author": "Hermas",
-   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+   "title": "Rome's letter to Corinth, Ignatius's letters, Polycarp's letter, Smyrna's letter on Polycarp's death, the Letter to Diognetus, Justin's two Apologies, the trial of Justin and his companions, and Irenaeus's Against Heresies, in English",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
   },
   {
    "title": "First Apology, in Greek",
    "author": "Justin Martyr",
    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+  },
+  {
+   "title": "Rome's letter to Corinth, the closing chapters, in English",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "The Shepherd, in English",
+   "author": "Hermas",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
   },
   {
    "title": "The trial of Justin and his companions, and Smyrna's letter on Polycarp's death, in Greek",
@@ -35,16 +45,6 @@
    "title": "Apology, in English from the Syriac",
    "author": "Aristides of Athens",
    "file": "cic/texts/aristides_apology-syriac-grc-eng_harris-robinson1893.txt"
-  },
-  {
-   "title": "Letter to Trajan, in Latin",
-   "author": "Pliny the Younger",
-   "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
-  },
-  {
-   "title": "Church History, in English, with the letter of the churches of Vienne and Lyon",
-   "author": "Eusebius of Caesarea",
-   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
   },
   {
    "title": "The Muratorian list of books, in Latin",

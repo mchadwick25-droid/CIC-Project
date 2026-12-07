@@ -64,3 +64,7 @@ Not edited; each is a change the release needs.
 | `start`, `end`, `activeYear` | 110, 155, 155 | Modern reckonings with no source for them. The map needs numbers: for Mark. |
 | `why`, `voices`, `relationsSummary`, `legacy` | — | No change: none repeats a claim the brief no longer makes. |
 | `modernWorks` | none | None added: no modern work is cited for the card. |
+
+## Validator
+
+Run on a scratch census with the new card and the new brief set in the entry. Every card check passes. Twenty-three errors remain, all of one kind: `tools/quote_renderings.json` lists eight old renderings the brief no longer quotes, and holds none of the fifteen new ones (the brief's own English). Release step 3 rewrites that listing.
