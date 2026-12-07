@@ -8020,3 +8020,13 @@ Martyr priority (ruled earlier today) holds inside the people-and-stories stage.
 **For the list after the five (not acted on).** On both traditions the ordered fix after the blind reading brought new faults of its own (Syriac: rows cut for length; Antioch: eight findings, among them a fault the source check had already found coming back), so a fix past the outside check needs its own check, as both runs gave it. Total recorded tokens for Antioch: 3,489,579 (rough; the author's later runs counted by their rise).
 
 **Recording held (Mark, 2026-12-07).** "lets hold recording, we will run all the ones being finished in a bit, i need to finalize the pronunciation batches and respelling". The locked Antioch brief waits to be recorded with the other finished briefs once the pronunciation and respelling batches are final. No ElevenLabs credits spent on Antioch.
+
+## 2026-12-07 — Engine proof, Edessa flood of 201: one part at 624 words, past the part length (Mark)
+
+**What came to Mark.** The plan set one part of about 520 words and passed its first test (seeker and skeptic: story, match yes). In writing, the author found the weighted story needs about 620 words and cut nothing, so the brief came out as two parts (410 and 214 words). A story's top is one part and a part runs to about 525 words (`Length.md`). Choices: A, two parts, past a story's top; B, one part of about 620 words, past the part length; C, plan again and test again. Tokens then: 819,374 of 2,000,000.
+
+**Ruling.** Mark, typed in the Antioch thread and relayed to the flood thread by the Antioch coordinator: "that is fine legth for a story, dont break it". Choice B: the flood brief is one part of about 624 words, nothing cut.
+
+**Change order M9 noted.** Mark's change order M9 (a plan that fails its second test no longer stops for him), recorded in PR #1938 and not yet on this branch, applies to this run; it made no difference, since the plan passed its first test.
+
+**For the list after the five (not acted on; the engine is frozen).** The plan's word estimate for a story fell about 100 words short of the written brief; `Length.md`'s 525-word part may be short for a story told whole.

@@ -11,7 +11,7 @@
 - B. One part of about 620 words (about 4 minutes), past the 525-word part length; the author joins the two with no row lost. (Coordinator's recommendation.)
 - C. The author plans again with the true length, and the plan is tested again.
 
-**Mark's answer.** (waiting)
+**Mark's answer** (typed in the Antioch thread on 2026-12-07 and relayed to this thread by the Antioch coordinator, word for word): "that is fine legth for a story, dont break it". Read as choice B: one part of 624 words, nothing cut.
 
 ## Note: change order M9 applies to this run's plan test (2026-12-07)
 
