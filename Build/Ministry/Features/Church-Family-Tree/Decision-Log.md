@@ -7801,6 +7801,214 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 - `Engine/checks/check_brief.py`: lists each word to explain whose first use in a part has no plain word in that sentence or the one on either side; words a grown listener knows are skipped. `Engine/steps/source-check.md`, step 5: the source checker rules on each (bar 21).
 - `Engine/Rulings.md`: M7 (per-part glossing) and M8 (what came of them gathered). `check_rulings.py`: 117 of 117 hold. Five tests added or changed in `Engine/checks/test_checks.py`. No page is over its limit, and no limit changed.
 
+## 2026-12-06 — Brief engine: keep it, and prove it on era 1 subjects it was not tuned on (Mark)
+
+**What came to Mark.** An analysis of the engine after the thread that built it said there was no engine. The engine exists and runs: the standard, `Bar.md`, 19 step pages, 9 scripts with their tests, and the ruling ledger. Its standard brief, the Scattered Households test of 2026-12-06 (branch `claude/scattered-test`), spent 2,130,329 tokens. What is not shown is that it holds on subjects it was not shaped on. Three options were offered: A, keep the engine and prove it on unseen subjects; B, redesign from scratch; C, move the order into code first.
+
+**Ruling.**
+- Mark: "a keep this engine".
+- The test set. Mark: "i am trying to go era by era, so can we do one of each from era 1". Then: "lets drop the outside witness right now, those are not priority". The five: Syriac Christianity of Edessa and Nisibis (tradition, rich); the church of Antioch in the third century (tradition, thin); Marcion of Pontus (person); the Councils of Rome and Carthage, 251 (council); the Edessa flood of 201 (story). None is a subject the engine was shaped on. Sharing sources with those subjects is no bar; asked "why is source sharing a problem", the thread agreed it is not, beyond the four tuned subjects themselves.
+- The pace. Asked whether one at a time is better for quality, the thread answered that quality is the same either way and the total tokens are the same, and recommended one first. Mark: "Syriac first, converged, auto mode and for record sake we are at 28% of the weekly tokens used."
+
+**How it runs.** The engine is frozen at `main` 4e4b4f0d (after PR #1937) until all five are done. Each brief runs the order in `Engine/steps/coordinator.md` to the outside review, in `Engine/work/<slug>/`, under the blind rules of the trial step two entry (2026-12-05). Three measures for each: Mark's blind reading against the live text by the Scattered standard, tokens, and stops for Mark. A fault in two or more subjects is a design fault and goes to Mark; a fault in one is noted.
+
+**Replaces.** The other thread's card for a redesign from scratch. Its threads are archived (Mark, 2026-12-06).
+
+## 2026-12-06 — Engine proof, Syriac: the plan goes on to the brief after its second test (Mark)
+
+**What came to Mark.** The Syriac plan's second test printed MARK (`seeker hears a list (bar 14)`, `skeptic match is partly (bar 10)`). The seats had swapped verdicts between the two tests on nearly the same short telling. Choices: A, write the brief from this plan with the seats' lines as notes; B, one more plan test; C, stop the brief.
+
+**Ruling.** Mark: "A". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** The plan test reached MARK on both subjects run so far (Scattered Households and Syriac), and its two seats gave opposite verdicts on near-identical text. `checks/build_page.py` cannot build Mark's page before a brief exists, so the plan-stage page was built by hand from the files.
+
+## 2026-12-06 — Engine proof, Syriac: the brief goes to its one mend after the full check (Mark)
+
+**What came to Mark.** The full check printed MARK: three seats heard a list (scholar, teacher, skeptic), two heard talking down, the source check had 18 findings and the claims check 7. Choices: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject.
+
+**Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** On both subjects run so far the brief's seats heard a list; on this one three did, and the plan test's seats had not settled it. Here the cause the seats name is paragraphs opening on a source or a book ("their founding book says") rather than people acting.
+
+**Usage reading (Mark, 2026-12-06).** Mark gave the weekly usage as 28% when the Syriac run started and "30%" after the full check, when the hands had spent about 1,520,000 tokens. The meter shows whole percentages and counts every surface in use (the coordinator thread and the new voice-quality thread ran meanwhile), so this is a rough first figure: about 2.5 to 3% of a week for a brief of about 2,000,000 tokens. A clean figure needs readings at the start and end of one brief with nothing else running.
+
+## 2026-12-06 — Engine proof, Syriac: the recheck's list block is settled as a fault for the outside mend (Mark)
+
+**What came to Mark.** The recheck printed MARK: the scholar still heard a list; the teacher and skeptic now heard a story. The change checker left ten findings open, one at bar 22. All three seats heard parts 2 and 3 tell part 1's events again and part 2 run book by book. Choices: A, settle it as a real fault mended in the outside mend; B, one more recheck (about 0.4M, which would reach the ceiling before the outside review); C, overrule the block.
+
+**Ruling.** Mark: "a". The AI-skeptic reading and the outside review go ahead; the one outside mend cuts the repeats and closes the ten findings, and the outside check tests them.
+
+**For the list after the five (not acted on; the engine is frozen).** A list block from repeated events or source-led paragraphs has now come on both subjects run (Scattered and Syriac), so it counts as a design fault.
+
+## 2026-12-06 — Final grading standard: grade 7 with a little flex; the writing standard and the engine are unchanged (Mark)
+
+**What came to Mark.** After the Syriac outside mend, `check_brief.py` printed the under-8 alarm on all three parts (grades 6.7, 7.6 and 6.8; ease 76 to 79). Mark read the brief: "when i read it it doesn't feel to simple".
+
+**Ruling.** Mark: "lets drop it to 7th grade with a little flex", then: "dont change the engine, just the final grading standard, i dont want it written to a lower level". Briefs are still written to the existing standard (aim for grade 8 to 9; never simplify to move a score), and the engine's files and its alarm stay as they are. When a finished brief is judged, a reading grade of about 7, a little under it included, is acceptable and is not by itself a sign of talking down. The coordinator reads "a little flex" as about half a grade (to about 6.5), pending Mark's word. Hard limits are unchanged (grade 10, ease 60, names left out).
+
+**Applied to.** The Syriac proof brief: its parts sit at 6.7 to 7.6, inside the final standard.
+
+**Usage reading at the end of Syriac (Mark, 2026-12-06).** Mark gave the weekly usage as "still at 30%" after the outside check, when the hands had spent about 2.3 to 2.5 million tokens: no visible rise across the last million or so. With 28% at the start, the whole Syriac brief cost about 2% of a week on the meter's whole percentages.
+
+## 2026-12-06 — Engine proof, Syriac: Mark's blind reading prefers the engine's brief (Mark)
+
+**What came to Mark.** The live tree text (story and legacy line, about 725 words) and the engine's brief (three parts, about 1,520 words, part titles removed), labelled X and Y in an order drawn at random, the key kept aside until his verdict. The length could not be hidden.
+
+**Ruling.** Mark: "y is better". The key: X was the live text, Y the engine's brief. On the first of the three measures, the engine's Syriac brief is judged better than the live text by the Scattered standard. The other two: tokens about 2.3 to 2.5 million (the 2.5 million ceiling was reached at the outside tally, after the last step had run; the author's last run was counted in full), and four stops for Mark (plan test, full check, recheck, ceiling).
+
+## 2026-12-06 — Engine proof, Syriac: one ordered fix for the covenant before recording (Mark)
+
+**What came to Mark.** The outside reading of the blind comparison found the sons and daughters of the covenant (qyama) missing from the engine's brief; the research file has no row for it, though Aphrahat's Demonstrations are in the Library. Also congregational singing, the woven Gospel within the subject's dates, and whether the flood entry of about 201 is disputed.
+
+**Ruling.** Mark: "a". One fix, ordered past the 2.5 million ceiling: research from the held Library only, the author's mend within the length, a fresh check, then the recording. The live text is not opened by any hand.
+
+**For the list after the five (not acted on).** The research first pass missed a defining feature of the tradition; the outside reviewer's proposed question for the outside review ("What historically defining characteristic of this person or tradition is missing, and would its absence materially diminish the visitor's understanding?").
+
+## 2026-12-06 — Engine proof, Syriac: a fourth part, past a tradition's top of three (Mark)
+
+**What came to Mark.** The check on the ordered fix found two rows cut for length (the grazers near Nisibis, Julian's refusal), against `Length.md`; the coordinator had told the author to keep part 3 at 525 words. A tradition's top is three parts (`Length.md`, A top for each kind), so a fourth part is his call.
+
+**Ruling.** Mark: "a". The Syriac brief gets a fourth part: part 3 the sieges and Ephrem's bishops with nothing cut, part 4 the vowed life, Julian's refusal, 363 and 410.
+
+**For the list after the five (not acted on).** The coordinator page should carry Length.md's "nothing is cut for length" so a coordinator never instructs a cut to fit a part.
+
+## 2026-12-06 — Engine proof, Syriac: the text is locked and goes to recording (Mark)
+
+**Ruling.** On the three findings of the recheck of the four-part fix, Mark chose the checker's words on all three ("checker, checker, checker"). Applied word for word; both scripts clean. The Syriac brief is locked in four parts (507, 537, 383 and 431 words) and goes to recording with the settings of the sample he heard (Daniel, eleven_multilingual_v2, mp3_44100_64, stability 0.95, similarity 0.68, style 0, speaker boost on).
+
+**Cost note for the list after the five.** The usage figure reported for a hand that runs again looks like its context size at the end, not its spend; counting each run in full put the tally at about 3.55 million, which overstates it. Mark's meter read 28% at the start and 30% after the outside check.
+
+**Recording (2026-12-06).** Four parts recorded with the printed settings above: 10,369 characters against a cap of 10,500, 5,028 ElevenLabs credits (1,388 + 1,439 + 1,020 + 1,181), after the 312-credit sample. The files are a private listening copy for Mark; nothing is published and nothing goes to `live`.
+
+**Dates re-recorded (2026-12-06).** Mark: "the only thing i am not hearing is dates". The voice drops or blurs bare numerals (the voice thread's number-spelling fix is not yet on `main`). A 330-character test with the dates written out in words (160 credits) passed Mark's ear ("they sound fine to me"). Parts 1, 2 and 4 were re-recorded from audio copies with every date written out (the brief's text keeps its numerals): 8,547 characters against a cap of 8,700, 4,144 credits (1,456 + 1,473 + 1,215), same printed settings. Part 3 has no dates and was kept. Total ElevenLabs spend on the Syriac brief: 9,644 credits.
+
+## 2026-12-06 — Martyr and hard stories on the waiting list get priority (Mark)
+
+**What came to Mark.** Mark asked whether martyr stories and harder stories are being told ("I dont want to dramatize it, but when its a part of the history are those stories being told"). `Focus.md` (The record whole) requires force, coercion, conflict and wrongdoing told as plainly as faith and generosity, and what their way cost them; the Syriac brief tells Habib's martyrdom, the sieges' cost, the 363 expulsion, the founding book's hostility and their own failures. But the engine sends some martyr accounts out of a brief to a home that does not yet exist, and `python checks/tally.py --waiting work` showed them waiting unseen: the martyrs Shamuna and Guria with Habib's arrest and trial ("a story (the martyrs of Edessa)"), Sharbil and Barsamya, the sieges of Nisibis told whole, and Valens's exile of the eighty clergy.
+
+**Ruling.** Mark: "yes give martyr stories priority". When the next subjects to build are chosen, martyr stories and hard stories on the waiting list come first, told plainly and not dramatized; the martyrs of Edessa are the first candidate (Habib's Acts and the Acts of Shamuna and Guria are held).
+
+**For the list after the five (not acted on; the engine is frozen).** A martyrdom or hard story sent out of a brief to a home that does not exist should be flagged to Mark at the brief's end, not only listed on the waiting list.
+
+## 2026-12-06 — Era 1 traditions in full: the tradition brief, its people and its stories; no martyr category (Mark)
+
+**What came to Mark.** Mark: "i want to focus on finishing traditions in full in the first era, scattered in full, alexandria in full, syriac in full etc." Asked what "in full" covers (tradition brief, people, stories, the waiting list).
+
+**Ruling.** Mark: "i want people stories that include martyr and hard stories. some people are martyr, others are stories. i dont want another catagory". A tradition in full is its tradition brief, its people and its stories. Martyr and hard stories are included, each as a person entry where the martyr is a person, or as a story where it is a story; there is no separate martyr category.
+
+**Still to settle, one question at a time.** What happens to the running proof (Antioch); the order of the traditions; whether the engine's faults are fixed before the bulk of this work.
+
+## 2026-12-06 — What makes a person and what makes a story (Mark)
+
+**What came to Mark.** Asked for clear definitions, Mark was shown the kit's current wording (a person: "what they did, what it changed, and why they are on the tree", six shapes including martyr; a story: one happening and what it shows) and three dividing rules (the record decides; importance decides; both).
+
+**Mark's definition, in his words.** "People are who led and shaped the tradition or the faith, they have more than a scene, but they have teachings and others recognize them as a significant part of shaping a tradition or the faith, and the profile has the ability to share what they taught, not just what they did (like authors, aplogists, leaders etc.). a story is a person or group of people who live out their faith in a memorable way, including martyrs, faithful, impact but not meeting the level of a person"
+
+**In short.** A person: led or shaped the tradition or the faith, recognized by others as doing so, with teachings the profile can share as well as acts (authors, apologists, leaders). A story: a person or group who lived out their faith in a memorable way (martyrs, the faithful, those whose impact does not reach the level of a person). Martyrs are stories unless they also meet the person test. Not yet written into the Brief Kit or the engine (both frozen pending the list after the five).
+
+**Next, one question at a time.** The kinds of story.
+
+## 2026-12-06 — Nine story kinds, as a way to find and label stories, never a mould (Mark)
+
+**What came to Mark.** Research on how others sort faith stories (ancient forms, the Desert Fathers' sayings, the Roman and Orthodox saint categories, publishers, folktale indexes, evangelical testimony, StoryCorps) set against the draft kinds, with his two proposals (testimony; an act of love that reflects their beliefs). A revised set of nine: sacrifice; faithfulness; testimony (faith spoken out at a cost, in their own voice); love in action (an act of love that shows what they believed); turning (conversion, repentance, forgiveness); renunciation (a chosen way of life: poverty, the single life, the covenant); wonder (a miracle or vision as the source reports it); a church in crisis; a hard story.
+
+**Ruling.** Mark: "the nine catagories are fine, but i want the story first and the catagory helping find it and catagorize it, we are not filling these, the sources and stories tell themselves, we don't shape it to meet a catafory need". The nine kinds help find stories in the sources and label them once found. The story comes first: no kind is filled to a quota, no balance across kinds is sought, and no story is shaped to fit its kind. Not yet written into the Brief Kit or the engine.
+
+## 2026-12-06 — The proof run folds into finishing era 1's traditions (Mark)
+
+**What came to Mark.** With Syriac done and Antioch started, whether the five-subject proof goes on (Marcion of Pontus, the councils of 251, the Edessa flood), or the work turns to finishing traditions in full. Choices: A, fold the proof into the new plan; B, finish the five first; C, stop the proof now.
+
+**Ruling.** Mark: "a". Antioch carries on as an era 1 tradition. The Edessa flood of 201 becomes the first story of Syriac in full and tests the story kind. The person kind is tested on a real shaper of a tradition under Mark's definition (for Syriac, Ephrem or Aphrahat; the census lists Tatian, Aphrahat and Ephrem as its people), not on Marcion. The councils of 251 wait for the tradition they belong to. The engine's fault list is drawn up once these are in.
+
+## 2026-12-06 — The testing cycle finishes first; filling in the traditions comes after (Mark)
+
+**What came to Mark.** Which built tradition to finish in full first (Syriac, the Scattered Households or Alexandria).
+
+**Ruling.** Mark: "we have a lot to do, we will come back to fill in syriac after we finish the testing cycle we set out to do." The order question waits. The testing cycle, as folded in earlier today, runs first: Antioch (tradition, thin record, now running), the Edessa flood of 201 (story kind), and a person who shaped a tradition (person kind); the councils of 251 wait for their tradition. Then the engine's fault list, then filling in the traditions, Syriac included.
+
+## 2026-12-06 — The Syriac brief joins the Scattered Households as a standard (Mark)
+
+**Ruling.** Mark: "i think we can set syriac as a standard now too". The engine's Syriac brief (`Engine/work/syriac-edessa-nisibis/`, four parts, locked and recorded today) is a standard beside the Scattered Households brief: briefs are judged against both. Like the Scattered brief, it is now a subject the engine has been shaped on, so it is no longer an unseen subject for any blind test, and no hand building a blind brief opens it. Nothing is promoted to `live` by this ruling.
+
+## 2026-12-06 — Ignatius of Antioch is the person test (Mark)
+
+**What came to Mark.** The era 1 work chart (draft, four lanes: priority rebuilds, new builds, good as is, gaps), with a suggestion for the testing cycle's person test: Ignatius of Antioch, a martyr with letters of his own, which meets the person definition, and whose live profile is graded D (rigor D) and needs rebuilding anyway.
+
+**Ruling.** Mark: "yes use ignatius for the person test". Ignatius of Antioch replaces Ephrem or Aphrahat as the person-kind test in the testing cycle, after Antioch and the Edessa flood of 201. The rebuild serves as the test and, if it passes, as his rebuilt profile. The lanes of the work chart are still a draft for Mark's reaction; the order of work is the next question.
+## 2026-12-06 — Engine proof, Antioch: the brief goes to its one mend after the full check (Mark)
+
+**What came to Mark.** The full check printed MARK: four seats heard a list (scholar, pastor, teacher, skeptic), all naming part 1's dated summary that parts 2 and 3 then tell again; the source check had 14 findings (11 sentences not held) and the claims check 15. All six seats heard the people's story, no talking down, the witness kept and the center matched. Choices: A, the one mend and the one recheck; B, stop the brief and count it as the engine's result on this subject. Tokens then: 2,079,081 of 2,500,000.
+
+**Ruling.** Mark: "a". Recorded with `tally.py ... settled`.
+
+**For the list after the five (not acted on; the engine is frozen).** The brief's seats heard a list on all three subjects run (Scattered, Syriac, Antioch); here from a part 1 that sums up the span and later parts that tell it again, though the plan's second test heard a story. The tally read the reassessing seat's two-line early header and printed "match is not given" though its full header gives "match: yes"; `seats.md` lets a seat write part one's answers before the header. The author reported a blind-rule slip: a census lookup showed part of the entry's tree text.
+
+## 2026-12-06 — The order of work: every kind tested, then traditions, then era and river, then people and stories (Mark)
+
+**What came to Mark.** With the era 1 work chart's four lanes agreed ("the lanes look right"), how the work is ordered after the testing cycle. Choices: A, one tradition at a time in all lanes; B, lane by lane across era 1; C, martyrs across era 1 first.
+
+**Ruling.** Mark, in his own order: "i think i want to finish testing of each kind of brief, make sure the engine works for them all. then we finish all traditions, then era and river, (these are on the era one landing, then people and stories". None of A, B or C; the order is by kind of brief:
+
+1. Test the engine on each kind of brief the kit holds (`Brief-Kit/kinds/`: tradition, story, person, council, era, river), so it is known to work for all of them.
+2. Finish all era 1 traditions.
+3. The era brief and the river, which sit on the era 1 landing page.
+4. People and stories.
+
+Martyr priority (ruled earlier today) holds inside the people-and-stories stage. The engine's fault list still comes after the tests. How the era and river kinds are tested, given that both draw on the finished traditions, is the next question.
+
+## 2026-12-07 — Era and river testing waits; the four near-standard briefs are closed out first (Mark)
+
+**What came to Mark.** How to test the era and river kinds, which draw on the finished traditions (A, test now on era 1 and update later; B, the first real build is the test; C, test on another era), with the councils of 251 suggested as the council test.
+
+**Ruling.** Mark: "lets wait on these for now. can we instead bring up our other 4 or so that are very close to this quality so we can call them done." The era, river and council test questions wait. The four are the Scattered Households engine brief (branch `claude/scattered-test`; it lacks PR #1937's M7 and M8), the Alexandrian Catechetical tradition, Montanism and Polycarp of Smyrna. The last three carry the AI tells Mark heard on 2026-12-05, whose ordered mend was never done. A coordinator thread (session `session_01JMNsSDAzdZwLpDGwCeqEWv`, branch `claude/era1-close-four`) runs each under `Engine/steps/changes.md` ("A fix to a live text"): the full check at today's bar, one mend, recheck, AI-skeptic, outside review, outside check. A brief that cannot reach the standard with one mend goes back to Mark as a rebuild. Mark's request pulls the briefs back, so "Approved is settled" does not block the close-out.
+
+## 2026-12-07 — Scattered Households close-out goes on past its ceiling (Mark)
+
+**What came to Mark.** The check for M7 and M8 only on the Scattered Households engine brief (`Engine/work/post-apostolic-house-church/Fix-Check.md`) found five findings (bars 10, 21, 27), with 2,416,087 of the brief's 2,500,000 tokens spent and about 650,000 more needed for the research mend, the one mend, the recheck and the outside check. The choices: A, order on past the ceiling; B, mend F1 only and leave M8 open; C, stop.
+
+**Ruling.** Mark: "A, go past the ceiling".
+
+## 2026-12-07 — Scattered Households goes to four parts (Mark)
+
+**What came to Mark.** After the one mend for M7 and M8, the Scattered Households parts ran 810, 564 and 430 words (a part runs up to about 525, nothing is cut for length, and a tradition's top is 3). The choices: A, a fourth part, above the top, part one still the whole picture; B, keep three parts with part one at about 5:20.
+
+**Ruling.** Mark: "A, add a fourth part".
+
+## 2026-12-07 — The close-out mends the engine's briefs of Polycarp, Montanism and Alexandria (Mark)
+
+**What came to Mark.** The coordinator's instructions named the live site texts. The records show that in trial step two Mark chose the engine's Polycarp and Montanism blind over the live briefs (Open-Gaps 517), and that the tells he heard on 2026-12-05 were in multi-part briefs, while the live texts are one part each. Branch `claude/lean-brief-alexandria` holds the engine's briefs of all three. The choices: A, close out the engine's briefs for all three; B, the live texts, as instructed; C, name each.
+
+**Ruling.** Mark: "A, use the engine briefs for all three". Each brief is brought into its `Engine/work/<slug>/` folder; the check of the live text made earlier today is kept in `live-text/`; today's research carries over.
+
+## 2026-12-07 — Polycarp, Montanism and Alexandria go on past their ceilings (Mark)
+
+**What came to Mark.** With the engine briefs brought in, each needs a new evidence record and full check, one mend, the recheck, the tells reading and the outside check: about 1.75 million tokens more each (Polycarp 1.65M of 2.0M spent; Alexandria 1.67M of 2.5M; Montanism 1.06M of 2.5M). The choices: A, order all three on past their ceilings; B, on, with two seats in place of six; C, stop each at its ceiling.
+
+**Ruling.** Mark: "A, go past the ceilings for all three".
+
+## 2026-12-07 — Scattered Households: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Scattered Households ordered fix (`Engine/work/post-apostolic-house-church/Fix-Outside-Check.md`) left two findings standing: 1.4.2 (bar 20), Rome's letter to Corinth split by a nested clause; 4.1.1 (bar 17), Ignatius brought back in part 2's words. Mark chooses each line as it stands or the checker's words (`Engine/steps/outside-review.md`, The count).
+
+**Ruling.** Mark: "scattered - follow both recommendations". The checker's words for both. With them the Scattered Households close-out (M7 and M8, four parts) is done.
+
+## 2026-12-07 — Polycarp in three parts; Alexandria stays in three (Mark)
+
+**What came to Mark.** After the full check, Polycarp's mended parts ran 653 and 573 words (person top 2), and Alexandria's fixes counted to about 602, 546 and 520 (tradition top 3). Mark: "its not just lenght that determines this, but are there four supportable parts that make better short chapters or are you dividing 3 into 4". Each author laid out the chapters both ways. Polycarp's record holds three bodies of witness that each stand as a chapter; Alexandria's fourth part (Arsinoe) would mostly split part 3 and would leave part 1, the whole picture, at about 600 words. Recommended: Polycarp in three; Alexandria kept at three.
+
+**Ruling.** Mark: "follow your recommendation for polycarp and alexandria".
+
+## 2026-12-07 — Montanism: the last two lines (Mark)
+
+**What came to Mark.** The outside check of the Montanism engine brief (`Engine/work/montanism-the-new-prophecy/Outside-Check.md`) left two findings standing: 1.1.4 (bar 22), "challenged the spirit in him" heard today as opposition; 2.4.3 (bars 22, 24), "the Christian Alcibiades" implying the prophets were not Christians. Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "montanism - follow both recommendations". The checker's words for both. With them the Montanism close-out is done.
+
+## 2026-12-07 — Polycarp and Alexandria: the last lines (Mark)
+
+**What came to Mark.** The outside checks left two Polycarp lines standing (`Engine/work/polycarp-of-smyrna/Outside-Check.md`: 1.8.1 bar 15, his death with no reason; 2.6.1 bars 4 and 22, "Decades later" counted from the wrong event) and six Alexandria lines (`Engine/work/alexandria-catechetical/Outside-Check.md`: 1.2.4, 1.4.2, 1.5.5 — Photius made to say "Theoctistus" where he writes "Theotecnus" — 1.5.6, 1.11.1, 3.6.1). Mark chooses each line as it stands or the checker's words.
+
+**Ruling.** Mark: "polycarp and alexandria - follow all recommendations". The checker's words for all eight. With them the close-out of the four briefs is done.
 ## 2026-12-07 — Brief engine change order: the plan's second test no longer stops for Mark (M9)
 
 **What came to Mark.** Reviewing the process, Mark looked at the engine's first stop for him: a plan that fails its second plan test went to him with three choices (A, write from the plan with the seats' lines as notes; B, one more plan test; C, stop). In both runs so far (Syriac, the Scattered Households) the plan test reached MARK, and A was the recommendation.
@@ -7901,3 +8109,20 @@ The story-length change (M10, PR #1939) waited for this lock. It goes in next un
 - `Engine/Rulings.md`: adds M16. `Engine/Lock.md`: M16 against `steps/batch.md` and `Rulings.md`.
 
 **Not changed.** The audit trail stays as it is: `Engine/judged/`, `Engine/checks/replay/standards/` (with the Syriac standard's `Blind-Comparison-Review.md`), the brief folders and this log. The Brief Kit's own blind comparison is a different instrument and is left for Mark: the brief beside the fixed sample of its tier, recorded as a trend measure and never a gate (`Brief-Kit/Kit.md`, Part 3, step 6; `Brief-Kit/checks/blind-comparison.md`; `Brief-Kit/kinds/river.md`, Steps; `Brief-Kit/roles/project-manager.md`; `Stage-Two-Kit/Kit.md`). So is the earlier `Brief-Engine/`'s side-by-side with a model (`Brief-Engine/steps/compare.md`, and the header of `Lessons.md`), which nothing runs.
+## 2026-12-07 — Polycarp is checked against M13 (Mark)
+
+**What came to Mark.** The close-out of the four near-standard briefs is done. Polycarp passed its outside check before M13 merged (every person brief makes clear what they taught, defended and challenged; `Engine/kinds/person.md`). The choices: A, a check for M13 only, one mend if it falls short, recheck and outside check, as Scattered's M7 and M8 ran; B, leave Polycarp closed.
+
+**Ruling.** Mark: "polycarp - follow your recommendation". A.
+
+## 2026-12-07 — Polycarp's M13 mend goes to the outside check without a second outside review (Mark)
+
+**What came to Mark.** Mark: "do we need a second outside review, these all had one the turn previouse from chat gpt". Polycarp had its outside review before M13; the M13 mend changed about a dozen sentences on his teaching, tested by the M13 recheck and to be tested by the outside check. Recommended: skip the second review.
+
+**Ruling.** Mark: "yes, skip it and run the outside mend".
+
+## 2026-12-07 — Polycarp's M13 round: the last lines (Mark)
+
+**What came to Mark.** The outside check of Polycarp's M13 round (`Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/M13-Outside-Check.md`) left five findings: the testimony of the cross (bar 2), "he bore our sins" told in the narrator's voice (bars 6, 24), the reason for his death that Mark had chosen and the mend cut (bar 15), the Marcion sentence (bar 20), and row R156's rendering (bar 8).
+
+**Ruling.** Mark: "polycarp - follow all recommendations". The checker's words for all five. With them Polycarp's M13 round is done.
