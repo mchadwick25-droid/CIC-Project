@@ -35,8 +35,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | Work and author, with its source id | Where and when it was written | Whose voice | What the brief takes from it | File and lines |
 |---|---|---|---|---|
-| The archive record of the flood and of King Abgar's orders, by the scribes Mar Yahab bar Shemesh and Qayoma bar Magartat (S1) | Edessa, at the time of the flood, about 201 | the city's own royal scribes | the whole happening: the spring, the rain, the river, the wall, the losses, the church, the dead, the king's orders and the tax relief | `chronicle-of-edessa_cowper.txt` 53-59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 604-690 |
-| The Chronicle of Edessa, anonymous (S2) | Edessa, about 540 | a Christian chronicler of the city | that he copied the record whole, and counted this as the first of four floods that broke the walls | `chronicle-of-edessa_cowper.txt` 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 1451-1465 |
+| The archive record of the flood and of King Abgar's orders, by the scribes Mar Yahab bar Shemesh and Qayoma bar Magartat (S1) | Edessa. Written down by the city's scribes at the time of the flood, about 201; it names the five years of tax relief, so it may have been closed some years later, and it does not say when | the city's own royal scribes | the whole happening: the spring, the rain, the river, the wall, the losses, the church, the dead, the king's orders and the tax relief | `chronicle-of-edessa_cowper.txt` 53-59; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 604-690 |
+| The Chronicle of Edessa, anonymous (S2) | Edessa, about 540 | a Christian chronicler of the city | that he copied the record into his chronicle, and counted this as the first of four floods that broke the walls | `chronicle-of-edessa_cowper.txt` 255; `chronica-minora-pars-prior-versio-lat_guidi1903.txt` 1451-1465 |
 
 ## Qualifications and disputes the brief left out
 
