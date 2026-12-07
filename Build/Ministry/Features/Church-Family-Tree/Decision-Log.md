@@ -7955,3 +7955,9 @@ On the drafted change set, with five choices, Mark: "yes, approve all five as re
 4. People and stories.
 
 Martyr priority (ruled earlier today) holds inside the people-and-stories stage. The engine's fault list still comes after the tests. How the era and river kinds are tested, given that both draw on the finished traditions, is the next question.
+
+## 2026-12-07 — Era and river testing waits; the four near-standard briefs are closed out first (Mark)
+
+**What came to Mark.** How to test the era and river kinds, which draw on the finished traditions (A, test now on era 1 and update later; B, the first real build is the test; C, test on another era), with the councils of 251 suggested as the council test.
+
+**Ruling.** Mark: "lets wait on these for now. can we instead bring up our other 4 or so that are very close to this quality so we can call them done." The era, river and council test questions wait. The four are the Scattered Households engine brief (branch `claude/scattered-test`; it lacks PR #1937's M7 and M8), the Alexandrian Catechetical tradition, Montanism and Polycarp of Smyrna. The last three carry the AI tells Mark heard on 2026-12-05, whose ordered mend was never done. A coordinator thread (session `session_01JMNsSDAzdZwLpDGwCeqEWv`, branch `claude/era1-close-four`) runs each under `Engine/steps/changes.md` ("A fix to a live text"): the full check at today's bar, one mend, recheck, AI-skeptic, outside review, outside check. A brief that cannot reach the standard with one mend goes back to Mark as a rebuild. Mark's request pulls the briefs back, so "Approved is settled" does not block the close-out.
