@@ -618,11 +618,11 @@ test('a page with none of the new fields shows its other sections, and no timeli
 test('a recorded brief keeps its text behind Read along; an unrecorded one shows it open', () => {
   const audio = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-')), 'tree');
   fs.mkdirSync(audio); fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
-  const open = generate(census, audio)('tree/polycarp-of-smyrna.html');
+  const open = generate(census, audio)('tree/ambrose-of-milan.html');
   assert.doesNotMatch(open, /class="read-along"/);
   assert.match(open, /<h2>About This Person<\/h2>[\s\S]*?<div class="reading">/);
-  const recorded = generate(census)('tree/polycarp-of-smyrna.html');
-  assert.match(recorded, /<audio controls preload="none" src="\.\.\/audio\/tree\/polycarp-of-smyrna\.mp3"><\/audio>\s*<\/div>\s*<details class="read-along"><summary>Read along<\/summary><div class="reading">/);
+  const recorded = generate(census)('tree/ambrose-of-milan.html');
+  assert.match(recorded, /<audio controls preload="none" src="\.\.\/audio\/tree\/ambrose-of-milan\.mp3"><\/audio>\s*<\/div>\s*<details class="read-along"><summary>Read along<\/summary><div class="reading">/);
 });
 
 test('modern works sit apart from the old sources', () => {
