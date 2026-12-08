@@ -9,9 +9,9 @@ Kind: tradition · Census id: novatianism · Date gathered: 2026-12-08
 | S1 | Novatian, the letter of the Roman clergy to Cyprian (ANF Letter XXX; Hartel Letter 30). Cyprian names Novatian as its writer (R14) | Rome, while the see stood empty after Fabian's death, during the Decian persecution; at the time | own: written by Novatian for the Roman presbyters and deacons | `anf05_hippolytus-cyprian-caius-novatian.xml` (English); `cyprian_epistulae-lat_hartel1871-csel3-tei.txt` (Latin) |
 | S2 | Novatian, On the Trinity | Rome; the work gives no date of its own | own | `anf05_hippolytus-cyprian-caius-novatian.xml` (English); `novatian_de-trinitate-lat_fausset1909.txt` (Latin); `novatian_treatise-on-the-trinity_moore1919.txt` (a second English) |
 | S3 | Novatian, On the Jewish Meats, a letter to his people | Written in the writer's absence from them; the work gives no place or date (the ANF heading's "Decian persecution" is the editor's) | own | `anf05_hippolytus-cyprian-caius-novatian.xml` |
-| S4 | The Novatian church's own words as later writers keep them: Novatian's letter to the churches, Acesius at Nicaea, Agelius, Marcian, the canon of the Novatian synod at Angarum, Sisinnius, Asclepiades, Paul | Rome, Nicaea, Constantinople and Bithynia, from about 251 to 438; kept by Socrates (Constantinople, fifth century), some heard by him from the Novatian presbyter Auxanon | own words, kept by a later writer (Socrates was friendly; he names his informant) | `npnf202_socrates-sozomen-ecclesiastical-histories.xml`; `socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt` (Greek, Book I); `socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt` (Greek, Books V-VII) |
-| S5 | The Roman confessors Maximus, Urbanus, Sidonius and Macarius: their letter to Cyprian (ANF XLIX) and their words before the Roman church (in ANF XLV) | Rome, 251, at their return | former followers, speaking after they left Novatian | `anf05_hippolytus-cyprian-caius-novatian.xml` |
-| S6 | Cyprian of Carthage, letters (ANF XL, XLII, XLIII, XLVIII, LI, LIV, LV, LVI, LXVI, LXXII, LXXV) | Carthage, 251 to the 250s; at the time | opponent | `anf05_hippolytus-cyprian-caius-novatian.xml` |
+| S4 | The Novatian church's own words as later writers keep them: Novatian's letter to the churches, Acesius at Nicaea, Agelius, Marcian, the canon of the Novatian synod at Angarum, Sisinnius (his counsel to Nectarius, and his sayings), Asclepiades, Paul | Rome, Nicaea, Constantinople and Bithynia, from about 251 to 438; kept by Socrates (Constantinople, fifth century), some heard by him from the Novatian presbyter Auxanon; Sisinnius's counsel and sayings also by Sozomen | own words, kept by later writers (Socrates was friendly; he names his informant) | `npnf202_socrates-sozomen-ecclesiastical-histories.xml`; `socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt` (Greek, Book I); `socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt` (Greek, Books V-VII) |
+| S5 | The Roman confessors Maximus, Urbanus, Sidonius and Macarius: their letter to Cyprian (ANF XLIX; Hartel Letter 53) and their words before the Roman church (in ANF XLV) | Rome, 251, at their return | former followers, speaking after they left Novatian | `anf05_hippolytus-cyprian-caius-novatian.xml` (English); `cyprian_epistulae-lat_hartel1871-csel3-tei.txt` (Latin) |
+| S6 | Cyprian of Carthage, letters (ANF XL, XLII, XLIII, XLVIII, LI, LIV, LV, LVI, LVII, LXVI, LXXII, LXXV) | Carthage, 251 to the 250s; at the time | opponent | `anf05_hippolytus-cyprian-caius-novatian.xml` |
 | S7 | Cornelius of Rome, letters to Cyprian (ANF XLV, XLVII) and to Fabius of Antioch (excerpts in Eusebius, Church History VI.43) | Rome, 251; at the time | opponent: Novatian's rival bishop | `anf05_hippolytus-cyprian-caius-novatian.xml`; `npnf201_eusebius-church-history-life-of-constantine.xml` |
 | S8 | Dionysius of Alexandria, letters (in Eusebius, Church History VI.44-46, VII.4-5, VII.8) | Alexandria, 250s; at the time | opponent | `npnf201_eusebius-church-history-life-of-constantine.xml` |
 | S9 | Eusebius of Caesarea, Church History, his own narration (VI.43, VI.46, VII.4) | Caesarea, early fourth century; about seventy years after | later writer, hostile | `npnf201_eusebius-church-history-life-of-constantine.xml` |
@@ -20,13 +20,23 @@ Kind: tradition · Census id: novatianism · Date gathered: 2026-12-08
 | S12 | The Council of Nicaea, canon 8 | Nicaea, 325 | outsider: the council that set terms for receiving them | `npnf214_seven-ecumenical-councils.xml` |
 | S13 | Canons of Laodicea 7 and of Constantinople 7 | Laodicea and Constantinople, fourth and fifth centuries | opponent | `npnf214_seven-ecumenical-councils.xml` |
 | S14 | Theodosian Code XVI.5.2 (326), XVI.5.59 (423), XVI.5.65 (428), and the law of 413 on the Protopaschites | Imperial laws, dated in the Code | outsider (imperial law) | `codex-theodosianus_latinlibrary.txt` |
-| S15 | Ambrose of Milan, On Repentance I | Milan, late fourth century | opponent | `npnf210_ambrose-select-works-letters.xml` |
+| S15 | Ambrose of Milan, On Repentance I and II | Milan, late fourth century | opponent | `npnf210_ambrose-select-works-letters.xml` |
 | S16 | Anonymous bishop, Against the Heretic Novatian | Place unknown; after the Decian and a second persecution, by its own words (R60) | opponent | `anf05_hippolytus-cyprian-caius-novatian.xml` |
 | S17 | Jerome, Lives of Illustrious Men 66, 70, 82, 86, 106; Apology against Rufinus II.19 | Bethlehem, late fourth and early fifth centuries | later writer | `npnf203_theodoret-jerome-gennadius-rufinus.xml` |
 | S18 | Jerome's Latin version of Eusebius's Chronicle | Late fourth century | later writer | `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` |
 | S19 | Augustine, On Heresies 38 | Hippo, early fifth century | opponent | `augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt` |
 | S20 | Epiphanius of Salamis, Panarion 59 and its summary list | Cyprus, about 375 | opponent | `epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt` |
-| S21 | Theodoret of Cyrrhus, Compendium of Heretical Fables III.5 (Latin column of Migne's print) | Cyrrhus, fifth century | opponent | `theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt` |
+| S21 | Theodoret of Cyrrhus, Compendium of Heretical Fables III.5 (Greek original; Migne's Latin column beside it is a modern translation) | Cyrrhus, fifth century | opponent | `theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt` |
+| S22 | Questions on the Old and New Testament, 102, "Against Novatian". Printed among Augustine's works; the editors' preface denies it to him and gives it to the writer of the commentaries on Paul printed under Ambrose's name (73196; preface 64144-64153) | Late fourth century, by the editors' reasoning (about three hundred years after the fall of Jerusalem, while Damasus ruled Rome) | opponent | `augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt` |
+| S23 | Jerome, Letter 42, to Marcella | Rome, 385 by the editor's heading | opponent | `npnf206_jerome-principal-works.xml` |
+| S24 | Gregory of Nazianzus, Oration 39, On the Holy Lights, 18-19 | Constantinople, Epiphany 381 by the editor's note | opponent | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` |
+| S25 | Basil of Caesarea, Letters 188 (canon 1) and 199 (canon 47), to Amphilochius | Caesarea in Cappadocia, 370s (the editor places Letter 199 in 375) | later writer, setting terms for receiving them | `npnf208_basil-letters-select-works.xml` |
+| S26 | Siricius of Rome, letter to Himerius of Tarragona (385), and letter to the bishops of Africa after a Roman synod (386) | Rome, dated in the letters (the editor corrects the second to 386) | later writer, setting terms for receiving them | `mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt` |
+| S27 | Leo of Rome, Letter 12, to the bishops of Mauretania Caesariensis, chapter 6 | Rome, while Leo was bishop (fifth century) | later writer | `npnf212_leo-great-gregory-great.xml` |
+| S28 | The list of the bishops of Rome in the Chronographer of 354 (the Liberian catalogue) | Rome, fourth century; about a century after | outsider: a Roman list | `prosper_chronica-minora-1-lat_mommsen1892.txt` |
+| S29 | The Book of the Popes (Liber Pontificalis), life of Cornelius, in Loomis's English | Rome, later; it copies the Liberian catalogue here | later writer | `liber-pontificalis_book-of-the-popes-v1_loomis1916.txt` |
+| S30 | Athanasius, Against the Arians I.3 | Alexandria, fourth century | outsider | `npnf204_athanasius-select-works-letters.xml` |
+| S31 | Augustine, Homilies on the First Letter of John, 6 | Hippo, early fifth century | opponent | `augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt` |
 
 ## Not held
 
@@ -51,6 +61,8 @@ Held old sources the map lacks, read at their lines: Sozomen (S11); the Nicene c
 
 Set aside: On the Public Shows and Of the Discipline and Advantage of Chastity (`anf05_hippolytus-cyprian-caius-novatian.xml` 57723-58920), mapped here as tradition. The Library prints them as Cyprian's on doubtful authority. Their opening greetings are letters from an absent bishop to his people, like On the Jewish Meats. Giving them to Novatian is a modern attribution (Not for the brief). The Roman clergy's other letter (ANF XXIX, Oxford XXXVI) is unsigned; giving it to Novatian is also modern.
 
+Added after the research check (`Research-Check.md`): Sisinnius's counsel in Socrates and Sozomen; the confessors' own letter; Sozomen's own accounts of Acesius, Agelius, Sisinius and the synod at Sangarus; further passages of Socrates, Sozomen, Eusebius (Cornelius and Dionysius), Cyprian, the anonymous Against Novatian and Ambrose (Book II); and held old sources the map lacks: Questions on the Old and New Testament 102 (S22), Jerome's Letter 42 (S23), Gregory of Nazianzus's Oration 39 (S24), Basil's canonical letters (S25), Siricius (S26), Leo (S27), the Liberian catalogue and the Book of the Popes (S28, S29), Athanasius (S30) and Augustine on 1 John (S31). Theodoret's rows now quote his Greek, held in the same file as Migne's Latin. No work of Pacian is held; the Library has only quotations of him in editors' notes.
+
 ### Shelf rows to add
 
 | Census id | File | Work and author | Locus | Role | What the passage shows | voice_of, where `cic/corpus-map/README.md` calls for it |
@@ -66,6 +78,15 @@ Set aside: On the Public Shows and Of the Discipline and Advantage of Chastity (
 | novatianism | `epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt` | Epiphanius, Panarion 59 | lines 16649-16650, 28405-28406 | context | The twice-married refused; Hebrews 6 as their text | |
 | novatianism | `theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt` | Theodoret, Compendium III.5 | lines 32399-32539 | context | No second marriage; no chrism at baptism | |
 | novatianism | `socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt` | Socrates, Greek, Books V-VII | lines 8680-8697, 17925-17950 | context | Greek of the Angarum canon and of Atticus and Asclepiades | |
+| novatianism | `augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt` | Questions on the Old and New Testament 102, Against Novatian; Augustine, On 1 John 6 | lines 73196-73914; 50396-50398 | context | Matthew 10:33 as their text; their creed granted | |
+| novatianism | `npnf206_jerome-principal-works.xml` | Jerome, Letter 42 | lines 8383-8460 | context | Their reading of the sin against the Holy Spirit | |
+| novatianism | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` | Gregory of Nazianzus, Oration 39.18-19 | lines 37743-37764 | context | Novatus's refusal of the lapsed; young widows | |
+| novatianism | `npnf208_basil-letters-select-works.xml` | Basil, Letters 188 and 199 | lines 34761-34769, 34887-34913, 36548 | context | Terms for receiving the Cathari, by region | |
+| novatianism | `mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt` | Siricius, to Himerius; to the bishops of Africa | lines 65212-65216, 66780-66782 | context | Received by the laying on of hands | |
+| novatianism | `npnf212_leo-great-gregory-great.xml` | Leo, Letter 12.6 | lines 2684-2694 | context | A Novatian bishop received in Mauretania | |
+| novatianism | `prosper_chronica-minora-1-lat_mommsen1892.txt` | Chronographer of 354, list of Roman bishops | lines 13030-13037 | context | Novatus, Novatian, Nicostratus and the confessors | |
+| novatianism | `liber-pontificalis_book-of-the-popes-v1_loomis1916.txt` | Book of the Popes, Cornelius | lines 2624-2627 | context | The same, copied | |
+| novatianism | `npnf204_athanasius-select-works-letters.xml` | Athanasius, Against the Arians I.3 | lines 41338-41339 | context | The name | |
 
 ## Rows
 
@@ -301,28 +322,32 @@ Each of their own sources, whole (`Focus.md`, Their own weight).
 | S1 | The Roman church will keep the old severity toward the fallen, wait for a bishop and a council, and help only the dying who truly repent | §1, 31578-31595: thanks Cyprian for sharing his counsel (no row; courtesy). §2, 31596-31632: the divine rigour and Rome's ancient discipline (R15, R16). §3, 31633-31675: certificates and sacrifices; no hasty cure (R17, R18, R19). §4, 31676-31694: the imprisoned confessors agree (R25). §5, 31695-31738: no bishop since Fabian; a council of all orders (R20, R26). §6, 31739-31774: common prayer; let the fallen knock but not break in (R21, R22). §7, 31775-31806: God merciful and exacting (R23). §8, 31807-31831: help for the penitent dying (R24) | R15, R17, R18, R22, R24 |
 | S2 | The rule of truth on God the Father, the Son, God and man, and the Holy Spirit | Chapters 1-8, 60461-61129: the Father, Creator (R62). Chapters 9-28, 61130-63254: the Son truly man and truly God (R63). Chapter 29, 63255-63411: the Spirit's gifts in the church, the martyrs and virgins, and the church kept uncorrupt (R64, R65, R66, R67). Chapters 30-31, 63412-63715: one God, against those who make Father and Son one person (no row; doctrine in depth, the teaching segment) | R62, R63, R65 |
 | S3 | The Jewish food laws are spiritual; Christians are free in food but bound to temperance, and must refuse food offered to idols | Chapter 1, 63726-63784: a letter to his people in his absence; two earlier letters (R68, R69, R70). Chapters 2-5, 63785-64128: the law spiritual; clean and unclean animals as figures (R71). Chapter 6, 64129-64188: freedom is not luxury; drinkers; prayer by night (R72, R73, R74). Chapter 7, 64189-64212: food offered to idols (R75) | R71, R72, R75 |
-| S4 | The church's own reasons and rules: no communion after a deadly sin, pardon left to God; one faith with Nicaea; Easter a matter that need not divide | Novatian's letter, 14083-14090 (R2). Acesius, 3694-3716 (R81, R82). Agelius, 16058-16059 (R116). Marcian, 16079-16081 (R118). The Angarum canon, 16099-16109 (R119). Sisinnius, 18672-18717 (R128, R129, R130). Asclepiades, 20329-20337 (R143). Paul, 21510-21513 (R148) | R2, R82, R119, R143 |
+| S4 | The church's own reasons and rules: no communion after a deadly sin, pardon left to God; one faith with Nicaea; Easter a matter that need not divide | Novatian's letter, 14083-14090 (R2). Acesius, 3694-3716 (R81, R82). Agelius, 16058-16059 (R116). Marcian, 16079-16081 (R118). The Angarum canon, 16099-16109 (R119). Sisinnius's counsel to Nectarius, 15307-15317 (R164), and in Sozomen 41095-41103 (R165). Sisinnius's sayings, 18672-18717 (R128, R129, R130), and in Sozomen 42622-42636 (R169, R170). Asclepiades, 20329-20337 (R143). Paul, 21510-21513 (R148) | R2, R82, R119, R143, R164 |
+| S5 | The confessors made peace with Cornelius for the church's peace, leaving all else to God, and owned that they had been deceived | Their letter to Cyprian, ANF XLIX, 33290-33294 (R166). Their words before the Roman church, in Cornelius's letter, ANF XLV, 33015-33025 (R41, R42) | R41, R42, R166 |
 
 ## Their own weight
 
 | Theme | Rows from their own sources | Rows from others |
 |---|---|---|
-| Discipline and the fallen: no communion after a deadly sin, pardon left to God | R2, R15, R16, R17, R18, R19, R22, R24, R82, R129, R143 (11) | R3, R4, R14, R46, R47, R48, R52, R53, R54, R55, R60, R86, R103, R112, R113, R121, R122, R142, R156, R157 (20) |
-| Faith: the rule of truth, Father, Son and Spirit; one creed with Nicaea | R23, R62, R63, R64, R65, R66, R67, R81 (8) | R51, R92, R109, R141 (4) |
+| Discipline and the fallen: no communion after a deadly sin, pardon left to God | R2, R15, R16, R17, R18, R19, R22, R24, R82, R129, R143, R169 (12) | R3, R4, R14, R46, R47, R48, R52, R53, R54, R55, R60, R86, R103, R112, R113, R121, R122, R142, R156, R157, R163, R188, R192, R197, R199, R206 (26) |
+| Faith: the rule of truth, Father, Son and Spirit; one creed with Nicaea | R23, R62, R63, R64, R65, R66, R67, R81, R164, R165 (10) | R51, R92, R109, R141, R163, R167, R218 (7) |
 | The church kept pure; the Spirit's gifts | R64, R65, R66 (counted above) | R57, R58 |
-| Church order: council, bishops, succession | R20, R26, R116, R119, R130, R148 (6) | R29, R87, R107, R108, R114, R115, R125, R136, R149 (9) |
-| Easter | R119 (1) | R105, R107, R123, R124, R150 (5) |
-| Prayer and worship | R21, R74 (2) | R11, R120, R146 |
+| Church order: council, bishops, succession | R20, R26, R116, R119, R130, R148 (6) | R29, R87, R107, R108, R114, R115, R125, R136, R149, R172, R173 (11) |
+| Easter | R119 (1) | R105, R107, R123, R124, R150, R173 (6) |
+| Prayer and worship | R21, R74 (2) | R11, R120, R146, R193, R200 |
 | Daily life: temperance, food, idol meat | R71, R72, R73, R75 (4) | none |
 | A pastor and his people | R68, R69 (2) | none |
 | Generosity and the poor | none | R137, R139 |
-| The split and how he was made bishop | none in their own words (Novatian's own account is not held) | R1, R4, R6, R7, R8, R9, R36, R76, R78, R79, R80 |
-| Spread | none | R27-R34, R37, R44, R89, R103, R149 |
-| Persecution suffered, and force against them | none | R92-R96, R99-R102, R126, R132-R134, R145, R150-R152 |
+| The split and how he was made bishop | none in their own words (Novatian's own account is not held) | R1, R4, R6, R7, R8, R9, R36, R76, R78, R79, R80, R184, R185, R186, R214, R215, R216 |
+| The confessors' return | R41, R42, R166 (3, from former followers) | R39, R40, R43, R183, R187 |
+| Scripture they argued from | none in their own words | R59, R160, R201, R202, R203, R204, R205 |
+| Baptism | none in their own words | R50, R51, R193, R194, R200, R208, R209, R212 |
+| Spread | none | R27-R34, R37, R44, R89, R103, R149, R189, R190, R213 |
+| Persecution suffered, and force against them | none | R92-R96, R99-R102, R126, R132-R134, R145, R150-R152, R174, R175, R177 |
 | Relations with the catholics | none | R97, R98, R135, R141, R147 |
-| Opponents' charges | none | R11, R38, R49 |
+| Opponents' charges | none | R11, R38, R49, R184, R192, R195, R196, R198 |
 
-Where the surviving record is lopsided, and why: their own record is three works of Novatian and a few sayings of later bishops kept by Socrates. Novatian's two works that survive whole are on doctrine and on food; the one letter of his on the fallen was written before the split, for the whole Roman clergy. All the later material comes through outsiders: opponents for the third century (Cyprian, Cornelius, Dionysius), and a friendly outsider, Socrates, for Constantinople in the fourth and fifth. So their own words weigh most on discipline and faith, and say nothing of their own suffering, generosity or spread; those come only from Socrates and Sozomen. Most of what survives tells of the church in Constantinople, because that is where Socrates lived and whom he asked.
+Where the surviving record is lopsided, and why: their own record is three works of Novatian and a few sayings of later bishops kept by Socrates and Sozomen, with the confessors' letter from those who left him. Novatian's two works that survive whole are on doctrine and on food; the one letter of his on the fallen was written before the split, for the whole Roman clergy. All the later material comes through outsiders: opponents for the third century (Cyprian, Cornelius, Dionysius), and a friendly outsider, Socrates, for Constantinople in the fourth and fifth. So their own words weigh most on discipline and faith, and say nothing of their own suffering, generosity or spread; those come only from Socrates and Sozomen. Most of what survives tells of the church in Constantinople, because that is where Socrates lived and whom he asked.
 
 ## What came of them
 
@@ -330,12 +355,14 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| The terms for receiving them into the larger church: their clergy kept their rank if they accepted the twice married and the penitent fallen; later, a written renunciation and anointing | Council of Nicaea, 325; canon of Laodicea, fourth century; canon of Constantinople, fifth century; Theodoret, fifth century | R86, R87, R154, R155, R157 |
-| The argument against them: that the church may pardon every sin, worked out in books written against them | Cyprian and Cornelius, 251; Dionysius, 250s; the anonymous Against Novatian; Reticius of Autun, Eusebius of Emesa and Pacian of Barcelona, fourth century (named by Jerome); Ambrose, late fourth century; Cornelius's letters listed by Jerome | R46-R49, R52-R55, R59, R153, R162 |
+| The terms for receiving them into the larger church: their clergy kept their rank if they accepted the twice married and the penitent fallen; later, a written renunciation and anointing | Council of Nicaea, 325; Basil, 370s (the custom differed by region); Siricius of Rome, 385 and 386 (by the laying on of hands); canon of Laodicea, fourth century; canon of Constantinople, fifth century; Theodoret, fifth century; Leo of Rome, fifth century (a Novatian bishop and his people received in Mauretania) | R86, R87, R154, R155, R157, R208-R213 |
+| The argument against them: that the church may pardon every sin, worked out in books written against them | Cyprian and Cornelius, 251; Dionysius, 250s; the anonymous Against Novatian; Reticius of Autun, Eusebius of Emesa and Pacian of Barcelona, fourth century (named by Jerome); Gregory of Nazianzus, 381; Jerome, 385; Questions on the Old and New Testament, late fourth century; Ambrose, late fourth century; Cornelius's letters listed by Jerome | R46-R49, R52-R55, R59, R153, R162, R192, R196, R199-R207 |
 | Novatian's On the Trinity, read and copied after his church was gone, under other names as well as his own | Jerome, Lives 70, late fourth century (many ascribe it to Cyprian); Rufinus as Jerome reports him (read as Tertullian's or Cyprian's by Macedonians at Constantinople); Jerome, Apology II.19 | R77, R161 |
-| Their name and rule entered the lists of heresies | Epiphanius, about 375; Augustine, early fifth century; Theodoret, fifth century | R158, R159, R157 |
+| Their name and rule entered the lists of heresies | Athanasius, fourth century; Epiphanius, about 375; Augustine, early fifth century; Theodoret, fifth century | R217, R158, R159, R157 |
 | Their church buildings and burial places protected, then their meetings limited, by imperial law | Constantine, 326; Theodosius (Socrates); laws of 413, 423 and 428 | R88, R110, R150-R152 |
-| Their witness to the Nicene faith, honored by catholic bishops | Atticus of Constantinople, fifth century (in Socrates); Socrates and Sozomen | R141, R89 |
+| Their witness to the Nicene faith, honored by catholic bishops | Atticus of Constantinople, fifth century (in Socrates); Socrates and Sozomen; Augustine, early fifth century | R141, R89, R167, R218 |
+| Rome's casting out of Novatian, cited as a precedent | The Eastern bishops to Julius of Rome, under Constantius (Socrates, Sozomen) | R179, R180 |
+| The split remembered in Rome's list of its bishops | The Chronographer of 354; the Book of the Popes, later | R214-R216 |
 
 ## Dates, worded for the brief
 
@@ -351,6 +378,9 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Valens closes their churches | "under the emperor Valens" | Rough | — | R101, R102 |
 | The synod at Pazum | "in the reign of Valens" | Rough | "in the time of Valens" | R107 |
 | Agelius dies | "about 384" | Worked out: the sixth year of Theodosius, counting from 379 | "the sixth year of that of the emperor Theodosius" | R114, R115 |
+| Siricius's terms for receiving them | "in 385" and "in 386" | Fixed by the letters' dates (the editor corrects the second to 386) | 3 Ides of February, consulship of Arcadius and Bauto; 8 Ides of January | R211, R212 |
+| Marcian dies; Sisinnius bishop | "about 395" | Worked out: the day Rufinus was killed (the editor's note gives 395) | "On the very day on which Rufinus was killed" | R181 |
+| Sisinnius dies; Chrysanthus bishop | "about 407" | Worked out from the seventh consulate of Honorius and the second of Theodosius (the editor's note gives 407) | "under the same consulate" | R182 |
 | The law of 413 on the Protopaschites | "in 413" | Fixed by the Code's date | 21 March, consulship of Lucius | R150 |
 | Cyril closes their churches in Alexandria | "soon after Cyril became bishop" | Rough | — | R132 |
 | Celestine takes their churches in Rome | "under Celestine, bishop of Rome" | Rough | — | R134 |
@@ -382,6 +412,14 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Cyril shut their churches at Alexandria | cyril-of-alexandria | argued against | R132 |
 | Jerome calls On the Trinity an epitome of Tertullian's work | tertullian-s-voice | received from (by Jerome's account) | R77 |
 | Village bishops among the Novatians and Montanists of Phrygia, in Sozomen | montanism-the-new-prophecy | none beyond a shared region | R125 |
+| Sozomen's own accounts of Acesius, Agelius, Sisinius and the synod at Sangarus | sozomen | told of them | R163, R165, R167-R173, R175, R177, R178, R180 |
+| Basil set terms for receiving the Cathari, by the custom of each region | basil-of-caesarea | argued against; received them | R208-R210 |
+| Gregory of Nazianzus answered their refusal of the lapsed and of young widows' remarriage | gregory-of-nazianzus | argued against | R206, R207 |
+| Jerome answered Novatian's reading of the sin against the Holy Spirit | jerome | argued against | R204, R205 |
+| Ambrose answered their texts and their practice | ambrose-of-milan | argued against | R52-R56, R199-R202 |
+| Leo received a Novatian bishop and his people in Mauretania | leo-of-rome | received them | R213 |
+| Athanasius names them from Novatus | athanasius-of-alexandria | named them | R217 |
+| Augustine lists them among heresies and grants their creed | augustine-of-hippo | argued against | R158, R218 |
 
 ## Words to explain
 
@@ -415,9 +453,16 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Their church was spared by a miracle" (narrator's voice) | Socrates tells that the fire did the church no harm; keep the wonder in his voice. The same for the font that emptied | R140, R146 |
 | "The Phrygians took to it because they were temperate" | That is Socrates's own guess ("it seems to me") | R104 |
 | "Nicaea set terms they largely declined" | No held source says whether they accepted or declined | R86 |
-| "They lasted until the seventh century" | No held old source tells their end; the last held notice is Paul's death and Marcian's election, about 438 | R147, R149 |
+| "They lasted until the seventh century" | No held old source tells their end. The last held notice is Leo's letter receiving Donatus of Salacia and his people, in Mauretania, in Leo's time (fifth century), later than Paul's death about 438 | R147, R149, R213 |
 | "Novatus" and "Novatian" as one man, or as two, stated flatly | The sources differ: Eusebius and Socrates give one man, Novatus of Rome; Cyprian and Jerome give Novatian of Rome and Novatus of Carthage | R1, R4, R78, R79, R80 |
 | "Both churches would have united but for an old law" | Socrates says the Novatians refused for their ancient precepts; Sozomen blames the slander of a few | R97, R98 |
+| "Constantine gave the Novatians their churches" | The law of 326 let them keep the church houses and burial places they had held long, bought or gained, and barred any claim to what belonged to the church before the split | R88 |
+| "Eleusius destroyed their church at Cyzicus, and Julian made him rebuild it", stated flatly | The sources differ on who pulled it down: Socrates names Euzoïus in one place and Eleusius in another; Sozomen names Eleusius | R99, R174, R175 |
+| "They forbade young widows to remarry" | Gregory of Nazianzus asks it of them as a charge; no other held source says it | R207 |
+| "Agelius was a confessor" | Sozomen says only that "some assert" it | R172 |
+| "Eutychianus opened a prison by miracle" or "Sisinius saw an angel" (narrator's voice) | Keep the wonders and the dream in Sozomen's voice ("it is related"; "saw in his sleep a man") | R171, R178 |
+| "Cornelius made a sacrificer a priest" | Novatian's letters charged it, as Cyprian reports them; Cyprian says Trophimus was received as a layman only | R190, R191 |
+| "Novatian once taught that sins could be wiped out, then changed" | That is the anonymous bishop's charge; no other held source says it | R196 |
 | "All Novatians kept Easter with the Jews" | The Phrygian bishops at Pazum did; Rome's Novatians never did, and Angarum left it free | R107, R119, R124 |
 
 ## Not for the brief
@@ -436,7 +481,7 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 - "one of the earliest such rival consecrations the city had seen" (longDescription): no held old source.
 - "handed down in manuscripts among the works of Tertullian" (legacy): the held sources say it was read under Tertullian's or Cyprian's name (R77, R161), not how the manuscripts carried it.
 - "the graded system of public penance that grew out of exactly this argument" (legacy): Socrates ties the presbyter of penitence to their separation (R112); "grew out of exactly this argument" is not in a held source.
-- The story "The Confessors Come Back" says Nicostratus "went to Africa with Novatian's party": Cornelius says only that Nicostratus and others "have already come thither" (R44).
+- The story "The Confessors Come Back" says Nicostratus "went to Africa with Novatian's party": Cornelius says only that Nicostratus and others "have already come thither" (R44). The Liberian catalogue and the Book of the Popes say Novatus ordained Nicostratus "in Africa" (R215, R216); none says he went with the party.
 - "a Novatianist bishop even attended the Council of Nicaea in 325 and accepted its creed" (why; floorNote): Acesius said the council set down nothing new on the faith (R81); no held source says he signed it.
 
 ## Waiting list

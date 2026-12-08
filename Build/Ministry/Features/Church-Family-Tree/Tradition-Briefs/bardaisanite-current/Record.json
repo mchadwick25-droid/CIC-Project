@@ -18,7 +18,8 @@
     "seat-scholar": 80377,
     "seat-pastor": 81311,
     "seat-teacher": 81629,
-    "seat-reassessing": 82356
+    "seat-reassessing": 82356,
+    "claims-check": 131343
   },
   "reported": {
     "research": 319144,
@@ -30,6 +31,7 @@
     "seat-scholar": 80377,
     "seat-pastor": 81311,
     "seat-teacher": 81629,
-    "seat-reassessing": 82356
+    "seat-reassessing": 82356,
+    "claims-check": 131343
   }
 }
