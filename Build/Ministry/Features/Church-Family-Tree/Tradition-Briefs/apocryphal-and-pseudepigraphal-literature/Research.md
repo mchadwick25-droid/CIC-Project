@@ -49,6 +49,8 @@ This entry is a body of books, not a community (census `relationsSummary`). "The
 | S39 | Jerome, Lives of Illustrious Men 1 and 7, and Letter 107 to Laeta | Bethlehem, late fourth century | opponent (later writer) | `npnf203_theodoret-jerome-gennadius-rufinus.xml`; `jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` (Latin of the Lives); `npnf206_jerome-principal-works.xml` |
 | S40 | Egeria, Pilgrimage, the visit to Thecla's shrine at Seleucia | Late fourth century (the editors' reckoning) | friend (a reader at the shrine) | `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt`; `egeria_pilgrimage-of-silvia_bernard1896.txt` (Latin and English) |
 | S41 | Rufinus, Preface to the Recognitions of Clement; Gennadius, Lives of Illustrious Men 17 | Aquileia and Italy, late fourth century; Gennadius, fifth century | friend (translator) | `npnf203_theodoret-jerome-gennadius-rufinus.xml` |
+| S43 | Cyril of Jerusalem, Catechetical Lecture IV.33-36 | Jerusalem, fourth century | opponent | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` |
+| S44 | The Apostolic Constitutions VI.16, a church-order book under the apostles' name | Place and date not given | own (a book under the apostles' name) | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` |
 | S42 | The editor's introductions to the Gospel and Apocalypse of Peter, Ante-Nicene Fathers 9 | Modern (1896 edition); used only for the modern find | later writer (modern editor) | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` |
 
 ## Not held
@@ -72,17 +74,17 @@ Opened every work the map lists (`cic/corpus-map/apocryphal-and-pseudepigraphal-
 
 The map also lists nine bodies of writing put under church writers' names: the Spurious Epistles of Ignatius (ANF 1, from line 9509), the Against All Heresies appended to Tertullian (ANF 3, from line 55298), the appendix of poems ascribed to Tertullian (ANF 4, from line 11874), the dubious pieces of Hippolytus (ANF 5, from line 25323) and of Cyprian (ANF 5, from line 57670), the dubious writings of Gregory Thaumaturgus (ANF 6, from line 4336), the Narrative of Events in Persia under Julius Africanus's name (ANF 6, from line 13249), the two Orations under Methodius's name (ANF 6, from lines 37071 and 38141), and the Doubtful Letters of Sulpicius Severus (NPNF 2.11, from line 5446). These were opened at their heads and set aside. They are not books under the names of apostles or of biblical figures, which is what the census entry describes (`why`, `shortDescription`, `voices`). Their home is with the writers whose names they bear. No row is drawn from them.
 
-Searched the Library by each form of the name and of the books' names: apocryph- (714 files), ἀπόκρυφ- (18), ψευδεπίγραφ- (12), Thecla (156), Θέκλ- (12), Teclae/Theclae, Protevangel- (32), Gospel of Peter (11), Acts of Andrew, Acts of John, Acts of Thomas, Acts of Paul, Gospel of Thomas, Recognitions (55), Muratori. Most hits are modern works (Harnack, Lipsius, Schaff's notes, the Acta Sanctorum's editors), later saints' lives naming Thecla, or Reformation-era writers. Old witnesses opened at their passages: Eusebius (S37, S32), Tertullian (S33), Origen (S34), the Muratorian fragment (S35), Clement of Alexandria (S36), Athanasius (S38), Jerome (S39), Egeria (S40), Rufinus and Gennadius (S41). Gregory of Nyssa's Life of Macrina names a Thecla (her secret name), and Chrysostom's Homilies on Acts mention Thecla; both were opened and not used: they are later and not on the books.
+Searched the Library by each form of the name and of the books' names: apocryph- (714 files), ἀπόκρυφ- (18), ψευδεπίγραφ- (12), Thecla (156), Θέκλ- (12), Teclae/Theclae, Protevangel- (32), Gospel of Peter (11), Acts of Andrew, Acts of John, Acts of Thomas, Acts of Paul, Gospel of Thomas, Recognitions (55), Muratori. Most hits are modern works (Harnack, Lipsius, Schaff's notes, the Acta Sanctorum's editors), later saints' lives naming Thecla, or Reformation-era writers. Old witnesses opened at their passages: Cyril of Jerusalem (S43) and the Apostolic Constitutions (S44), found through the shelf leads; Eusebius (S37, S32), Tertullian (S33), Origen (S34), the Muratorian fragment (S35), Clement of Alexandria (S36), Athanasius (S38), Jerome (S39), Egeria (S40), Rufinus and Gennadius (S41). Gregory of Nyssa's Life of Macrina names a Thecla (her secret name), and Chrysostom's Homilies on Acts mention Thecla; both were opened and not used: they are later and not on the books.
 
 Census leads used only as leads: the census `timeline`, `uncertain`, `quotationOriginals`, `documentedStories`, `briefSources` and the two census edges gave line numbers for many rows. Every row below was read at its lines.
 
-Held old sources the map lacks: Acts of Paul and Thecla (S2, English and Gebhardt's Greek); Acts of Thomas and its Consummation (S8); Acts of Thaddaeus (part of S28); the Recognitions and Homilies of Clement (S29); Serapion in Eusebius (S32); Tertullian, On Baptism 17 (S33); Origen (S34); the Muratorian fragment (S35); Clement's Prophetic Selections (S36); Eusebius III.3, III.25, V.22 (S37); Athanasius, Festal Letter 39 (S38); Jerome (S39); Egeria (S40); Rufinus and Gennadius (S41).
+Held old sources the map lacks: Acts of Paul and Thecla (S2, English and Gebhardt's Greek); Acts of Thomas and its Consummation (S8); Acts of Thaddaeus (part of S28); the Recognitions and Homilies of Clement (S29); Serapion in Eusebius (S32); Tertullian, On Baptism 17 (S33); Origen (S34); the Muratorian fragment (S35); Clement's Prophetic Selections (S36); Eusebius III.3, III.25, V.22 (S37); Athanasius, Festal Letter 39 (S38); Jerome (S39); Egeria (S40); Rufinus and Gennadius (S41); Cyril of Jerusalem (S43); the Apostolic Constitutions VI.16 (S44).
 
-`python cic/engine/shelf_leads.py apocryphal-and-pseudepigraphal-literature` did not run. The Library index (`cic/texts/INDEX.sqlite`) was missing at the start and then was being built by another process; each of four tries stopped with "database is locked". The searches above were made by hand in its place. The shelf leads are still to be run once the index is built.
+`python cic/engine/shelf_leads.py apocryphal-and-pseudepigraphal-literature` ran once the Library index, built meanwhile by another process, was free (earlier tries stopped with "database is locked"; the hand searches above were made in the meantime). Its name forms are only the authors of the pseudo-patristic pieces on the shelf (Tertullian, Sulpicius Severus, Gregory Thaumaturgus, Julius Africanus, Cyprian); the entry's own names have no hits. Its 25 leads are mostly modern works (Schanz, Harnack, Koch, Benson, Baur, Chemnitz, Hooker, Ussher, Vermigli) or old works that name those authors and not the books. Opened at the books' names, two leads held: Cyril of Jerusalem, Catechetical Lecture IV (S43), and the Apostolic Constitutions VI.16 (S44). Eusebius, Jerome, Athanasius and Rufinus among the leads were already used.
 
 ### Shelf rows to add
 
-Each held source above that the map lacks, from the hand search (the shelf tool did not run).
+Each held source above that the map lacks, from the hand search and the shelf leads.
 
 | Census id | File | Work and author | Locus | Role | What the passage shows | voice_of, where `cic/corpus-map/README.md` calls for it |
 |---|---|---|---|---|---|---|
@@ -104,6 +106,8 @@ Each held source above that the map lacks, from the hand search (the shelf tool 
 | apocryphal-and-pseudepigraphal-literature | `npnf206_jerome-principal-works.xml` | Jerome, Letter 107 | lines 20705-20710 | context | A girl's reading: avoid all apocryphal writings | |
 | apocryphal-and-pseudepigraphal-literature | `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` | Egeria, Pilgrimage | lines 3757-3819 | context | The whole Acts of Thecla read at her shrine | |
 | apocryphal-and-pseudepigraphal-literature | `npnf203_theodoret-jerome-gennadius-rufinus.xml` | Rufinus, Preface to the Recognitions | lines 58587-58640 | context | Rufinus translates the Recognitions at a woman's request | |
+| apocryphal-and-pseudepigraphal-literature | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` | Cyril of Jerusalem, Catechetical Lecture IV.33-36 | lines 8295-8443 | context | Those preparing for baptism told to read no apocryphal writings | |
+| apocryphal-and-pseudepigraphal-literature | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` | Apostolic Constitutions VI.16 | line 15602 | tradition | A book under the apostles' name refuses books written in their name | |
 
 ## Rows
 
@@ -211,6 +215,8 @@ Put the source's own words in quotation marks. Before each run of lines, give it
 | R98 | "Let her avoid all apocryphal writings, and if she is led to read such not by the truth of the doctrines which they contain but out of respect for the miracles contained in them; let her understand that they are not really written by those to whom they are ascribed, that many faulty elements have been introduced into them, and that it requires infinite discretion to look for gold in the midst of dirt." | — | Bethlehem, Jerome to a mother at Rome on her daughter's reading | S39, `npnf206_jerome-principal-works.xml` 20705-20710 | Documented | Judged and refused | Tradition brief | jerome; hieronymian-ascetic-literary |
 | R99 | "as the memorial of saint Thecla is at the third station from Tarsus, in Hisauria, it was very pleasant for me to go there" … "There is nothing at the holy church in that place except numberless cells of men and of women." | — | Seleucia in Isauria, late fourth century | S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3757-3787 | Documented (her date is the editors' reckoning) | Read and used in the churches | Tradition brief | jerusalem-liturgical-pilgrimage-christianity |
 | R100 | "a holy deaconess named Marthana, whom I had known at Jerusalem" … "she was ruling over the cells of afotactitae" | — | Seleucia, Thecla's shrine, late fourth century | S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3789-3792 | Documented | Read and used in the churches | Tradition brief | |
+| R102 | "And, pray, read none of the apocryphal writings" … "but have nothing to do with the apocryphal writings. Study earnestly these only which we read openly in the Church." … "The Manichæans also wrote a Gospel according to Thomas, which being tinctured with the fragrance of the evangelic title corrupts the souls of the simple sort." | — | Jerusalem, fourth century, teaching those preparing for baptism | S43, `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 8299-8443 | Documented | Judged and refused | Tradition brief | cyril-of-jerusalem; manichaeism |
+| R103 | "that ye may not receive those books which obtain in our name, but are written by the ungodly. For you are not to attend to the names of the apostles, but to the nature of the things, and their settled opinions." … "And among the ancients also some have written apocryphal books of Moses, and Enoch, and Adam, and Isaiah, and David, and Elijah, and of the three patriarchs, pernicious and repugnant to the truth." | — | A book under the apostles' name; place and date not given | S44, `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 15602 | Documented (that the book says so) | Judged and refused | Tradition brief | |
 | R101 | "prayer was made at the memorial, and the whole of the acts of saint Thecla having been read, I gave endless thanks to Christ our God" | Latin: "facta oratione ad martyrium, nee non etiam et lectus omnis actus sanctae Teclae" — prayer made at the shrine, and all the Acts of Saint Thecla read too | Seleucia, Thecla's shrine, late fourth century | S40, `egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt` 3815-3818; `egeria_pilgrimage-of-silvia_bernard1896.txt` 12639-12641 | Documented | Read and used in the churches | Tradition brief | |
 
 ## Core of their own sources
@@ -250,6 +256,7 @@ Each of their own sources, whole (`Focus.md`, Their own weight).
 | S29 | Clement's search for truth and his travels with Peter | Clement's opening (6412-6475): R74. The rest (the Recognitions and the Homilies, 6475-35800): Peter's disputes with Simon and the finding of Clement's family, not drawn into rows. | R74 |
 | S30 | Letters to virgins of both sexes on how to live | Heading and address (4755-4769): R76. The rest (4777-5969): counsel on conduct, not drawn into rows. | R76 |
 | S31 | Rules for clergy and people, set under the apostles' name | Canon LX on reading false books (42932-42937): R77. Canon LXXXV, the books (43074-43092): R78. The other canons (42606-43073): ordination and discipline, for their own home. | R77, R78 |
+| S44 | Church order, set under the apostles' name | VI.16 on books written in the apostles' name (15602): R103. The rest of the work: worship, clergy and discipline, for its own home; only VI.16 was read for this entry. | R103 |
 
 ## Their own weight
 
@@ -264,7 +271,7 @@ Each of their own sources, whole (`Focus.md`, Their own weight).
 | Giving in the books | R18, R51, R63 | — |
 | Force and conflict in the books | R10, R11, R13, R14, R16, R42 | — |
 | How the books present themselves | R5, R19, R24, R30, R36, R44, R48, R52, R56, R58, R68, R74, R78 | — |
-| Judged and refused | R49, R55, R77 | R29, R35, R79, R81, R82, R83, R84, R85, R86, R87, R90, R91, R92, R93, R94, R96, R97, R98 |
+| Judged and refused | R49, R55, R77, R103 | R102, R29, R35, R79, R81, R82, R83, R84, R85, R86, R87, R90, R91, R92, R93, R94, R96, R97, R98 |
 | Read and used in the churches | — | R28, R75, R80, R88, R89, R95, R99, R100, R101 |
 | What came of them | R20 | R25 |
 
@@ -276,7 +283,7 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 
 | What was carried on or used | Each later witness who shows it, and when | Rows |
 |---|---|---|
-| The books were judged against what was handed down from the apostles, and most were refused | Serapion (about 200); Tertullian (about 200); the Muratorian fragment (date not given); Eusebius (early fourth century); Athanasius (367); Jerome (late fourth century); the Apostolical Canons (date not given); the prefaces to Pseudo-Matthew and the Passing of Mary | R29, R35, R49, R55, R77, R79, R83, R86, R90, R91, R92, R93, R94, R96, R98 |
+| The books were judged against what was handed down from the apostles, and most were refused | Serapion (about 200); Tertullian (about 200); the Muratorian fragment (date not given); Eusebius (early fourth century); Athanasius (367); Jerome (late fourth century); the Apostolical Canons (date not given); the prefaces to Pseudo-Matthew and the Passing of Mary; Cyril of Jerusalem (fourth century); the Apostolic Constitutions (date not given) | R29, R35, R49, R55, R77, R102, R103, R79, R83, R86, R90, R91, R92, R93, R94, R96, R98 |
 | The books were read aloud and used in teaching | Serapion at Rhossus (about 200); Clement of Alexandria (about 200); Origen (third century); Athanasius on books read to newcomers (367); Egeria at Thecla's shrine (late fourth century) | R28, R80, R88, R89, R95, R101 |
 | The books were copied, retold and translated, and later books rewrote earlier ones | Rufinus (late fourth century) and Gennadius (fifth century); Pseudo-Matthew's prefaces; the Passing of Mary's preface; the second ending of Thecla's book; the two forms of the Revelation of Paul | R19, R48, R55, R56, R75 |
 | Thecla's shrine at Seleucia, with cells of men and women, and her commemoration | Egeria (late fourth century); the second ending of her book | R20, R99, R100, R101 |
@@ -326,7 +333,8 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Egeria heard the Acts of Thecla read at her shrine on her pilgrimage | jerusalem-liturgical-pilgrimage-christianity | received from (read) | R99-R101 |
 | The Acts of Thomas tells of Thomas sent to India | st-thomas-christians-of-india | tells of (the book's story) | R38-R40 |
 | The Acts of Thaddaeus makes him a man of Edessa | syriac-edessa-nisibis | tells of (the book's story) | R73 |
-| Pseudo-Matthew's preface calls Leucius, writer of false Acts, a disciple of Manichaeus | manichaeism | named | R49 |
+| Pseudo-Matthew's preface calls Leucius, writer of false Acts, a disciple of Manichaeus; Cyril says the Manichaeans wrote a Gospel according to Thomas | manichaeism | named | R49, R102 |
+| Cyril told those preparing for baptism to read no apocryphal writings | cyril-of-jerusalem | argued against | R102 |
 
 ## Words to explain
 
@@ -362,7 +370,7 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | A fire was put out by a storm (as narration) | The book says a cloud full of water and hail put out the fire | R11 |
 | Mary was fed by an angel in the temple (as narration) | The book says she received food from the hand of an angel | R2 |
 | The Book of James Origen names is the Protevangelium | Origen names a Book of James; whether it is the book that survives, the old sources do not say | R89 |
-| The Gospel of Thomas Eusebius names is the Infancy Gospel of Thomas | Eusebius names a Gospel of Thomas; no old source held ties it to the infancy book printed under that title | R92, R30 |
+| The Gospel of Thomas Eusebius names is the Infancy Gospel of Thomas | Eusebius names a Gospel of Thomas, and Cyril says the Manichaeans wrote one; no old source held ties either to the infancy book printed under that title | R92, R102, R30 |
 | James, Thomas, Peter or Nicodemus wrote these books | The books name these writers for themselves | R5, R24, R30, R44 |
 | Leucius wrote the apocryphal Acts | Prefaces set under Jerome's and Melito's names say so; they are themselves books under others' names | R49, R55 |
 | These books were written in the second century | No old source held dates most of them; dates are modern reckonings | — |
