@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -33,7 +37,8 @@
     "seat-pastor": 81935,
     "recheck": 142618,
     "ai-skeptic": 79336,
-    "outside-mend": 244911
+    "outside-mend": 244911,
+    "outside-check": 106893
   },
   "reported": {
     "research": 253748,
@@ -48,6 +53,7 @@
     "seat-pastor": 81935,
     "recheck": 142618,
     "ai-skeptic": 79336,
-    "outside-mend": 244911
+    "outside-mend": 244911,
+    "outside-check": 106893
   }
 }
