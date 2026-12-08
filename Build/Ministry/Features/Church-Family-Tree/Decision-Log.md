@@ -8693,3 +8693,49 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 ## 2026-12-08 — The five briefs' recording approved
 
 **Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".
+
+## 2026-12-08 — M24: a whole-text listen after every round of mends (Mark)
+
+**Mark's words.** "Also check the changes fit smoothly in the text, not just the pieces." Shown the change order (one listen after every round, or one listen on the final text): "Yes, every round (Recommended)".
+
+**What changed.**
+- New page `Engine/steps/listen.md`. A fresh Opus hand that has seen no draft or report hears each part that holds a changed sentence, whole and once, and notes only what a first-time listener would stumble on, with the fewest words that settle it (`Listen.md`). The author applies them. A fresh Opus hand then reads only the sentences the listen changed, each with the one on either side and its rows (`Last-Check.md`). Its words are applied as given, nothing is heard again, and a break it cannot word goes to Mark. The listen follows every round of mends: the mend and its recheck, the outside mend and its check, a batch's repeats, the card check's fixes to the brief, and Mark's choices.
+- `Engine/steps/coordinator.md`, step 7: the recheck is followed by the listen, "which follows every round of mends".
+- `Engine/steps/batch.md`, What a brief's folder holds: `Listen.md` and `Last-Check.md` added, so the folder list names the new files.
+- `Rulings.md` has the M24 row; `Lock.md` is written under M24.
+
+## 2026-12-08 — M25: Opus makes every edit and applies every choice (Mark)
+
+**Mark's words.** "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality". Shown the change order, with the card left on Sonnet as ruled on 28 November (C75): "Edits only; card on Sonnet (Recommended)".
+
+**What changed.**
+- `Engine/steps/coordinator.md`, Who runs what: the Opus row now ends "every edit and every applied choice", and the Haiku row is gone. The card, release and the thread stay on Sonnet.
+- `Engine/steps/release.md`, `Engine/steps/outside-review.md` and `Engine/steps/changes.md`: "A Haiku hand" becomes "An Opus hand" in each. A search of the engine finds no other mention of Haiku.
+- `Rulings.md` has the M25 row; `Lock.md` is written under M25.
+
+## 2026-12-08 — M26: the batch seat's repeats go into the checks and the standard (Mark)
+
+**Mark's words.** On the skeptic seat's 14 repeated moves (`Tradition-Briefs/Batch-Seat.md`): "Fix seams; repeats to engine (Recommended)". Shown the change order: "Yes, scripts and standard (Recommended)".
+
+**What changed.**
+- `Engine/checks/check_brief.py` lists, as look lines that never fail: part one's opening beside the later parts'; sentences in part one that call the witnesses opponents or outsiders; a witness tagged by time; each credit verb other than "says"; a witness credited more than five times; a paragraph that opens on a witness; "still" near the end of a part; a colon before the narrator's own words; a sentence that says what is missing; and a name or term glossed in more than one part, glosses side by side.
+- `Engine/checks/check_batch.py` sets the same lists brief beside brief, with each part's first sentence, each brief's center line (`Center.txt`), glosses repeated across parts or briefs, and four-word phrases shared between the parts of one brief. It still never fails a batch.
+- `Engine/checks/test_checks.py`: two tests for the new lines. The replay files were written again under M26; only new look lines were added, and no verdict changed.
+- `Engine/standard/witness-aloud.md`: a witness's leaning is given once in a brief; a witness who comes back is named with their role, and their time only where trust turns on it; credit with "says", and "claims", "charges" or "reports" only where the source's doubt or charge is the point; an opponent is named as one inside the sentence that gives the charge.
+- `Engine/standard/craft.md`: a later part brings a person or term in again "in the fewest words that do it", no longer "in fresh words".
+- `Engine/standard/telling.md`: the first words of an opening need not be a time or a place.
+- `Rulings.md` has the M26 row; `Lock.md` is written under M26. The judged set has not yet been run on the changed standard (Open-Gaps, "Engine M24 to M28: the judged set waits", 2026-12-08).
+
+## 2026-12-08 — M27: release removes old-brief reference lines (Mark)
+
+**Mark's words.** Shown that the Bardaisan and Modalism entries still showed `briefReferences` written for their old briefs: "Yes (Recommended)".
+
+**What changed.** `Engine/steps/release.md`, step 2: "Remove `briefReferences`; change no other field." `Rulings.md` has the M27 row; `Lock.md` is written under M27.
+
+## 2026-12-08 — M28: the card check words every false entry field (Mark)
+
+**Mark's words.** Shown that false entry fields stayed live in three of the five briefs because no one was asked to word the fix: "Yes (Recommended)".
+
+**What changed.** `Engine/steps/card-check.md`, new step 8: test each field under Entry fields in `Card_Edits.md`; where one is false or not held, give FIX with new words the evidence holds; a start or end year that moves the entry on the map goes to Mark with those words. Release already applies each entry-field change the card check passed. `Rulings.md` has the M28 row; `Lock.md` is written under M28.
+
+**The checks, after all five.** Rulings 136/136, lock 123 files, page limits all inside, the replay (2 standards) and the engine tests (66 passed) pass. These orders apply from the next batch; released briefs are not reopened.

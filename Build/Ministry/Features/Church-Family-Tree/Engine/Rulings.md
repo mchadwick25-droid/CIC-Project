@@ -116,6 +116,11 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M21 | 2026-12-08 | "and internal claude token count never blocks" | steps/coordinator.md | Spend never stops a brief |
 | M22 | 2026-12-08 | "just a slight pressure to not say he wrote so much, we have the sourcenotes" | standard/witness-aloud.md | Go light on "he wrote" |
 | M23 | 2026-12-08 | "The external review informs you, the process should have made corrections then"; "Approve as written (Recommended)"; "I would say evaluated and mended, not every comment is right"; "Checker rules; you see splits (Recommended)" | steps/outside-review.md | Every point is evaluated |
+| M24 | 2026-12-08 | "Also check the changes fit smoothly in the text, not just the pieces."; "Yes, every round (Recommended)" | steps/listen.md | It follows every round of mends |
+| M25 | 2026-12-08 | "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality"; "Edits only; card on Sonnet (Recommended)" | steps/coordinator.md | every edit and every applied choice |
+| M26 | 2026-12-08 | "Fix seams; repeats to engine (Recommended)"; "Yes, scripts and standard (Recommended)" | standard/witness-aloud.md | Credit with "says"; use "claims", "charges" or "reports" only where the source's doubt or charge is the point |
+| M27 | 2026-12-08 | "Yes (Recommended)" (release removes the old brief's reference lines) | steps/release.md | Remove `briefReferences`; change no other field |
+| M28 | 2026-12-08 | "Yes (Recommended)" (the card check words every false entry field) | steps/card-check.md | Where one is false or not held, give FIX with new words the evidence holds |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

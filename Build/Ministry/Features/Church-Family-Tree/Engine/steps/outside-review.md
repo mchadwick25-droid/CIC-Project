@@ -34,4 +34,4 @@ Where the author listed nothing, no check runs.
 The coordinator runs `python checks/tally.py <folder> outside`, once.
 
 - **PASS.** The brief goes on to the notes page and the card.
-- **MARK.** A point that stands goes to Mark. He chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. A Haiku hand applies his choice. Then `python checks/tally.py <folder> settled`.
+- **MARK.** A point that stands goes to Mark. He chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. An Opus hand applies his choice. Then `python checks/tally.py <folder> settled`.

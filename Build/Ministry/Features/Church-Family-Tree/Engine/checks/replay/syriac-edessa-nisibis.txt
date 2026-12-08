@@ -54,6 +54,7 @@ look  pattern of three: He called them his dear solitaries, who take no wives, a
 look  pattern of three: Women under the vow, he said, should live with women, and men with men
 look  pattern of three: They begged with outstretched hands to stay, saying they could defend 
 look  pattern of three: Theodoret, writing about a century later, says they carried away the b
+look  part 1 opens: Late in the 300s, the pilgrim Egeria stood at Edessa's gate while its 
 look  part 1 closes: About 378 they came back and recovered it.
 look  part 2 opens (words of part one's first minute: addai, apost, book, edess, found): Seek the lost, visit those who stray, and rejoice over those who are f
 look  part 2 closes: About 394 they carried the coffin they held to be Thomas's into his gr
@@ -65,6 +66,29 @@ look  phrase used again in part 2 (book the teaching of addai): No one knows whe
 look  phrase used again in part 2 (the teaching of the apostles): Edessa's church laws, the Teaching of the Apostles, set worship and Sc
 look  phrase used again in part 2 (the prophets the gospel): Only the Old Testament, the Prophets, the Gospel and the Acts were to 
 look  phrase used again in part 4 (of rome and persia): He sang in Syriac for the Christians of Nisibis, a frontier city where
+look  witnesses called opponents or outsiders in part 1: Whenever enemies came against the city, the bishop told her, the lette
+look  credit verb "added" in part 1: Christians there, he added, left wives or sisters who sinned sexually 
+look  a colon before the narrator's own words in part 1: At Edessa, Ephrem argued against the followers of Bardaisan, Marcion a
+look  a witness tagged by time in part 1: Sozomen, writing later, says Bardaisan's son Harmonius put Greek ideas
+look  a witness tagged by time in part 1: Theodoret, also writing later, says the songs brightened the martyrs' 
+look  credit verb "charged" in part 2: Seek the lost, visit those who stray, and rejoice over those who are f
+look  a colon before the narrator's own words in part 2: Seek the lost, visit those who stray, and rejoice over those who are f
+look  a sentence that says what is missing in part 2: No one knows when this book, the Teaching of Addai, was written down.
+look  a colon before the narrator's own words in part 2: Habib, a deacon, was such a one: under the emperor Licinius he went se
+look  a colon before the narrator's own words in part 2: Hymns for Epiphany printed under Ephrem's name sing what baptism meant
+look  a paragraph that opens on a witness in part 2: paragraph 5: Edessa's church laws, the Teaching of the Apostles, set worship and Sc
+look  credit verb "tells it" in part 3: Once, as Theodoret, a later Syrian bishop, tells it, they dammed the r
+look  a colon before the narrator's own words in part 3: Yet he counted himself among them: they had all praised God in the eve
+look  a colon before the narrator's own words in part 3: In his songs Nisibis speaks: its sons were killed in the plain, and it
+look  a paragraph that opens on a witness in part 3: paragraph 5: Ephrem sang that God had set three bishops in the three dark seasons o
+look  a colon before the narrator's own words in part 4: In another hymn the city likens itself to Noah's ark: in place of the 
+look  a witness tagged by time in part 4: Theodoret, writing about a century later, says they carried away the b
+look  a paragraph that opens on a witness in part 4: paragraph 2: Ephrem asked Abraham, the city's fourth bishop, to teach purity to the
+look  a paragraph that opens on a witness in part 4: paragraph 3: Sozomen, a Greek church historian writing later, names monks near Nisi
+look  "abraham" glossed in more than one place: part 3 (the fourth bishop); part 4 (the city's fourth bishop)
+look  "jacob" glossed in more than one place: part 3 (the first); part 4 (their first bishop and champion)
+look  "sozomen" glossed in more than one place: part 1 (writing later); part 4 (a Greek church historian writing later)
+look  "theodoret" glossed in more than one place: part 3 (a later Syrian bishop); part 4 (writing about a century later)
 
 ## check_record.py
 look  row R186 was told in the checked brief and is not told now: out by weight, or cut for length (bar 27, 28)

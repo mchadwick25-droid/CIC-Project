@@ -2,7 +2,7 @@
 
 ## The story
 
-- Open part one on one moment, image or line from the record, in about three sentences. Bring the name in where the moment allows, never as a held-back reveal.
+- Open part one on one moment, image or line from the record, in about three sentences. Bring the name in where the moment allows, never as a held-back reveal. The first words need not be a time or a place: an act, a voice or a thing may come first.
 - Then say the plan's center plainly. Both come within the first minute. Give who and where by the third sentence, and when by the end of the center.
 - Tell it once, in order: never the same event twice, and never the ending and then back. An event in the opening is told once: the opening shows the moment, and the brief picks it up from there.
 - Let time, place and tradition come in a clause at a time. Name the tradition in the plain words a narrator would say aloud, never by the tree's own label ("the church the tree calls…").
