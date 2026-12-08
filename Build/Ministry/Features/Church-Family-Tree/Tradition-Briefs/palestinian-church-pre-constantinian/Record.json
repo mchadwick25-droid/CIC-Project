@@ -17,6 +17,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
   "outcome": "",
