@@ -50,7 +50,7 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 5 | 3 | Unseen as Father, he was seen as | R18, R105, R40 | R18: anf05 13540-13548; R105: anf03 52073-52085; R40: anf03 51095-51097 | Noetus's successors at Rome; Praxeas's followers | No: two witnesses agree. |
 | 2 | 5 | 4 | To onlookers he called himself the Son, | R20 | R20: anf05 13564-13569, Wendland 17999-18003 | Noetus's school at Rome | No. |
 | 2 | 5 | 5 | Nothing was too hard, they said, for | R104 | R104: anf03 51697-51700, Kroymann 12337-12341 | Praxeas's followers, Tertullian's day | No. |
-| 2 | 6 | 1 | Some, Tertullian says, held that the flesh | R45, R46, R47 | R45: anf03 53268-53272; R46: anf03 53284-53287 | Tertullian's city, early 200s | Yes: one witness for this form. |
+| 2 | 6 | 1 | Some, Tertullian says, held that the flesh | R45, R46 | R45: anf03 53268-53272; R46: anf03 53284-53287 | Tertullian's city, early 200s | Yes: one witness for this form. |
 | 2 | 6 | 2 | Others, afraid to speak against the Father, | R47, R41 | R47: anf03 53516-53520, Kroymann 14353-14361; R41: anf03 51137-51141 | The same | No: the same witness. Their fear is the reason he gives. |
 | 2 | 6 | 3 | Cleomenes's followers at Rome said that on | R21 | R21: anf05 13569-13575, Wendland 18003-18010 | Cleomenes and his followers at Rome | No. "Died to appearance" is not told; what is told stands in the same lines. |
 | 2 | 7 | 1 | Origen, a teacher in the East who | R55 | R55: anf09 22531-22537 | Origen's churches, first half of the 200s | Yes: he names no one (Do not say). |
