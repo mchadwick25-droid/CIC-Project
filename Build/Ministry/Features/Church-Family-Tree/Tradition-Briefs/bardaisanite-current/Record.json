@@ -38,7 +38,8 @@
     "recheck-reassessing": 80862,
     "outside-check": 112090,
     "apply-choice": 74952,
-    "card": 330000
+    "card": 330000,
+    "card-check": 150000
   },
   "reported": {
     "research": 319144,
@@ -58,7 +59,8 @@
     "recheck-reassessing": 80862,
     "outside-check": 112090,
     "apply-choice": 74952,
-    "card": 330000
+    "card": 330000,
+    "card-check": 150000
   },
   "settled": [
     "outside"
