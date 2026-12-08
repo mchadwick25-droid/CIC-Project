@@ -13,6 +13,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
     }
   ],
   "outcome": "",
@@ -31,7 +35,8 @@
     "source-check": 196874,
     "recheck": 161539,
     "ai-skeptic": 80215,
-    "recheck-reassessing": 80862
+    "recheck-reassessing": 80862,
+    "outside-check": 112090
   },
   "reported": {
     "research": 319144,
@@ -48,6 +53,7 @@
     "source-check": 196874,
     "recheck": 161539,
     "ai-skeptic": 80215,
-    "recheck-reassessing": 80862
+    "recheck-reassessing": 80862,
+    "outside-check": 112090
   }
 }
