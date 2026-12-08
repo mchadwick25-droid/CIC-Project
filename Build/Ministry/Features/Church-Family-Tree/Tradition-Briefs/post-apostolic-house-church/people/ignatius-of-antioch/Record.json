@@ -26,7 +26,8 @@
     "ai-skeptic": 84684,
     "recheck": 108123,
     "author-outside-mend": 308600,
-    "outside-check": 108472
+    "outside-check": 108472,
+    "card": 327371
   },
   "reported": {
     "research": 375751,
@@ -42,6 +43,7 @@
     "ai-skeptic": 84684,
     "recheck": 108123,
     "author-outside-mend": 17065,
-    "outside-check": 108472
+    "outside-check": 108472,
+    "card": 327371
   }
 }
