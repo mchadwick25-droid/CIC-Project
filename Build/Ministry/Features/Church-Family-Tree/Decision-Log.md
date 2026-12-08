@@ -8670,3 +8670,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark:** "Apply 19, check just those (Recommended)".
 
 The re-listen (`Relisten.md` in each folder) heard every changed part whole again and found 19 smaller stumbles (Novatianism 2, Modalism 3, Bardaisan 5, Valentinian 4, Palestine 5), about half older than today. It upheld the Valentinian author's two points left out (F1, F3). Opus authors apply all 19; a fresh Opus check reads only each changed sentence with the ones beside it and its rows, for truth and fit. Then the release, unless the check finds a real break, which goes to Mark.
+
+## 2026-12-08 — The last check's two breaks
+
+**Mark:** "Checker's words, both (Recommended)".
+
+The narrow last check (`Last-Check.md`) read only the sentences changed in the re-listen round: Modalism, Valentinian and Palestine clean; one break each in Novatianism and Bardaisan. Applied by Opus: Novatianism 2.3.1 "later in that century" is now "late in the fourth century" (after Socrates "of the next century" it was heard as the fifth); Bardaisan 1.5.1 is now "Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him." (the old clause put Eusebius at Bethlehem). Both checked against their source lines (npnf203 38785, 40139-40141); both scripts pass. All five briefs go to release.

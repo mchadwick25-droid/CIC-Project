@@ -19,7 +19,8 @@ One line for each sentence of the brief, in order.
 | 1 | 4 | 2 | Bardaisan, he says, wrote dialogues against the followers of Marcion | R69, R70 | `npnf201…xml` 26526-26639 | Edessa, his pupils | Eusebius ("he says"); Bardaisan named, so the writer is not heard as Eusebius |
 | 1 | 4 | 3 | Epiphanius, a bishop on Cyprus about 375 | R109, R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11633-11638, 11764-11769 | Edessa, under a king Abgar, as told about 375 | Epiphanius: his place and time given |
 | 1 | 4 | 4 | When Apollonius, a companion of the emperor, urged Bardaisan | R85 | `patrologia-syriaca…kmosko1907.txt` 46748-46750 | Edessa, Bardaisan's life, as Epiphanius tells it | Epiphanius (carried); Bardaisan named, so "him" is not heard as Abgar |
-| 1 | 5 | 1 | Eusebius and Jerome, who wrote at Bethlehem about 390, say | R72, R81, R110 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143; `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Caesarea early 300s; Bethlehem 392; Cyprus about 375 | Each credited: the old sources differ (Do not say) |
+| 1 | 5 | 1 | Jerome, writing at Bethlehem in 392, agrees with Eusebius | R72, R81 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143, 38785 | Caesarea early 300s; Bethlehem 392 | Each credited: the old sources differ (Do not say) |
+| 1 | 5 | 2 | Epiphanius says he fell in with Valentinus's followers | R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Cyprus about 375 | Credited: the old sources differ (Do not say) |
 | 1 | 6 | 1 | Bardaisan's followers sang. | R58, R90 | `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47786-47788 | Edessa | No: Ephrem and the Life of Rabbula agree on their songs |
 | 1 | 6 | 2 | In the middle of the 300s Ephrem | R47, R58, R40, R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 608; `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, mid-300s | Ephrem, the one opponent who quotes their lines (Do not say) |
 | 1 | 6 | 3 | Bardaisan's pupils, Ephrem says, spoke of a Father | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching as Ephrem quotes it | Ephrem: his pupils "say" it; not called a hymn (Do not say) |
@@ -264,3 +265,9 @@ The card was not edited. Card lines in `bardaisanite-current.card.json` to look 
 - The brief's "Eusebius and Jerome, who wrote at Bethlehem about 390" can be heard as placing both at Bethlehem; the card keeps Eusebius in Mesopotamia and Caesarea, early 300s. A reader who has the card may find the brief unclear here.
 - The Avida dialogue line still ends "turns to speak to those who do believe."; the brief now gives what he spoke on in a sentence of its own (as noted at the whole-text listen).
 - The Ephrem line "made hymns and joined them to tunes" now matches the brief's "joined hymns to tunes".
+
+### The last check (Last-Check.md), and Mark's choice
+
+Mark, 2026-12-08: "Checker's words, both (Recommended)".
+
+- 1.5.1: "Eusebius and Jerome, who wrote at Bethlehem about 390, say he first followed the teacher Valentinus, then turned against him; Epiphanius says…" is now two sentences: "Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him. Epiphanius says…" The old clause put Eusebius at Bethlehem; he wrote at Caesarea, early 300s (S7). 392 is Jerome's own "fourteenth year of the Emperor Theodosius" (npnf203 38785), as the card has it. "Agrees with Eusebius": S12, R81, R72. The new 1.5.2 keeps R110. No row lost.
