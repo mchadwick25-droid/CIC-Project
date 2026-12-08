@@ -52,4 +52,4 @@ The one list of what blocks. A rule not on the list is not a finding. Only Mark 
 
 ## How findings are given
 
-A brief is judged against its kind's models. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped. At the outside review, a finding is only what misleads or loses a listener, or what the record holds and the brief lacks.
+A brief is judged against its kind's models. A check gives up to three notes, never blocking: "could be stronger"; a preferred wording or order; an accurate citation that could be dropped. At the outside review, every point is a finding. The author mends it, or holds it wrong and it goes to Mark.

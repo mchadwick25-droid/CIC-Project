@@ -74,7 +74,6 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C68 | 2026-12-05 | "yes, approve both as recommended" (the core of their own sources) | Focus.md | No source of their own is left without them |
 | C69 | 2026-12-05 | "build 3 and 5"; "Both, the notes page as a switch to open in the read along text (end) that is set in the card" | steps/card.md | a switch opens the notes page |
 | C70 | 2026-12-05 | "yes, approve as recommended, build the PR" (seventeen fixes) | standard/rigor.md | A claim is as large as its sources and no larger |
-| C71 | 2026-12-05 | "short path to lock"; "yes, approve all five as recommended" | Bar.md | At the outside review, a finding is only what misleads or loses a listener |
 | C72 | 2026-12-04 | Items 11, 12, 15, 16, 17 | steps/batch.md | A kind leaves proving after two batches in a row |
 | C73 | 2026-12-04 | Y4: "is using fable going to make the brief better over opus" | steps/coordinator.md | Research, every rendering, the author, every check but the seats |
 | C74 | 2026-12-04 | "a" (the carry-over table) | steps/changes.md | A brief or card Mark has approved is settled |
@@ -116,6 +115,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M20 | 2026-12-08 | "give the notes pages the tree look too" | checks/build_notes.py | The page wears the tree's look |
 | M21 | 2026-12-08 | "and internal claude token count never blocks" | steps/coordinator.md | Spend never stops a brief |
 | M22 | 2026-12-08 | "just a slight pressure to not say he wrote so much, we have the sourcenotes" | standard/witness-aloud.md | Go light on "he wrote" |
+| M23 | 2026-12-08 | "The external review informs you, the process should have made corrections then"; "Approve as written (Recommended)" | steps/outside-review.md | Every point is a finding |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

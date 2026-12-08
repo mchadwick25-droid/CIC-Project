@@ -36,8 +36,10 @@ SECTIONS = [
 INTERNAL = re.compile(r"^(?:rows?|file\b.*|home exists\?|(?:the )?original\b.*)$", re.I)
 REQUEST = (
     "Below is a short audio brief on church history, as a listener hears it once, and the notes page a visitor can open. "
-    "List only each sentence after which a listener would believe something false or lose the thread, and anything the notes "
-    "show the record holds that the brief lacks. Quote each sentence and say why. Leave out wording you would only prefer."
+    "List each sentence after which a listener would believe something false or lose the thread, and anything the notes "
+    "show the record holds that the brief lacks. Then list where a first-time listener would lose the story: too many names "
+    "at once, an idea left unexplained, a part that reads as a list of witnesses rather than people acting, a line that sounds "
+    "stock or machine-made, an ending that falls flat. Quote each sentence and say why."
 )
 ROOT = Path(__file__).resolve().parents[6]
 CENSUS = ROOT / "cic-website" / "data" / "world-census.json"

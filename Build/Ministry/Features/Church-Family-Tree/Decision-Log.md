@@ -8639,3 +8639,13 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Shown that the seam fix made Hippolytus seem to deny Praxeas and claimed they were two men, which no row holds: "Checker's words (Recommended)".
 
 **What changed.** 3.1.3 now reads "He says the teaching Cleomenes upheld had been brought to Rome by Epigonus. Tertullian names Praxeas instead." Novatianism, Bardaisan and Valentinian passed the seam check.
+
+## 2026-12-08 — M23: every point of the outside review is acted on (Mark)
+
+**Mark's words.** Asked why the outside review had not caught the batch's slip, and shown that it had flagged the crowding, the abrupt ending and the stock lines, but that the mend marked them "not a finding, no bar": "The external review informs you, the process should have made corrections then". Shown the change order page: "Approve as written (Recommended)".
+
+**What changed.**
+- `Engine/Bar.md`, How findings are given: at the outside review every point is a finding; the author mends it, or holds it wrong and it goes to Mark.
+- `Engine/steps/outside-review.md`: in the mend, every point (the review's, each AI-skeptic row, any still open) is a finding, and only a mend that would make a sentence false or lose a plan row may be disputed; the check hears each mend as a first-time listener and gives its view on each disputed point; each disputed point goes to Mark with both views. The approved wording was tightened to keep the page inside its 400-word limit, with the same meaning.
+- `Engine/checks/build_notes.py`: the fixed request now also asks where a first-time listener would lose the story (too many names, an idea unexplained, a list of witnesses, a stock line, a flat ending), and no longer says to leave out preferred wording.
+- `Rulings.md` has the M23 row; C71, the old outside-review test it replaces, is removed. `Lock.md` is written under M23. The rulings check (131/131), the lock (122 files), the replay and the engine tests (64 passed) pass. It applies from the next batch; released briefs are not reopened.
