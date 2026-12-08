@@ -24,7 +24,8 @@
     "seat-seeker": 79003,
     "seat-teacher": 79155,
     "seat-reassessing": 78496,
-    "seat-pastor": 79693
+    "seat-pastor": 79693,
+    "claims-check": 145624
   },
   "reported": {
     "research": 346847,
@@ -38,6 +39,7 @@
     "seat-seeker": 79003,
     "seat-teacher": 79155,
     "seat-reassessing": 78496,
-    "seat-pastor": 79693
+    "seat-pastor": 79693,
+    "claims-check": 145624
   }
 }
