@@ -320,6 +320,10 @@ Where the surviving record is lopsided, and why: the whole record is their oppon
 | "Sabellius compared God to the sun" or "to body, soul and spirit" | Epiphanius gives these images as what the Sabellians of his own day taught, in the 370s; he does not put them in Sabellius's mouth | R100, R101 |
 | "Sabellius argued from Christ's miracles" in his own words | That speech is Hilary's own making ("Sabellius will defend his position thus"), written in the late 350s | R108 |
 | "Sabellius taught that the Word goes back into God at the end" | Only a writing of unknown author and date says so; leave it out | R107 |
+| "We hold to the monarchy" or the "two gods and three" charge given to the teaching's own people, apart from the simple believers | In Tertullian the subject of both is "the simple", the greater part of believers (Kroymann 11818-11831, "Simplices … iactitant … inquiunt"). Say the simple said it; he does not say they held Praxeas's teaching | R42 |
+| "Praxeas first brought the teaching to Rome" as the narrator's, or a Roman school grown from Praxeas | Tertullian says Praxeas was first to bring it to Rome; Hippolytus says Epigonus brought it and Cleomenes gathered the school, and never names Praxeas. Credit each, or say they differ | R15, R31, R35 |
+| "Tertullian of Carthage" in the same telling as "Tertullian's own city" where the teaching broke out | That joins them into "here also is Carthage", a modern note (Not for the brief). Name one or the other, not both | R37, R39 |
+| "Jesus' words to Philip, that he and the Father are one" | "I and the Father are one" is not said to Philip in the Gospel; Tertullian runs the two texts together. Give them as two sayings | R13, R44 |
 
 ## Not for the brief
 
