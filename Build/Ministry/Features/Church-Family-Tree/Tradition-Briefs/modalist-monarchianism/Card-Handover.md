@@ -9,6 +9,7 @@ For the card writer: what this brief's work turned up that the card may not hold
 - Smyrna or Ephesus as Noetus's city (R1, R14, R66, R72); Hippolytus's tie of his teaching to Heraclitus (R14).
 - "Giving glory to Christ" (Hippolytus) or "glorifying one God" (Epiphanius) at the second hearing (R6, R63).
 - Whether Epigonus was Noetus's pupil or brought the teaching first (R15, R31, R72).
+- Praxeas's tares sown "here also", in a city Tertullian does not name, and seeming pulled up; the brief tells only that the teaching broke out again (R37).
 - Praxeas's written pledge to amend, kept among the main church, and the silence after it (R38).
 - Victorinus, named as Praxeas's supporter in Against All Heresies, unexplained in the text (R49).
 - The charge that their teaching was Jewish, Tertullian's and Basil's (R48, R75).
