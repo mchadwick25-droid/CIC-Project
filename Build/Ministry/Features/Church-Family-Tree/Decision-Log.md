@@ -8595,3 +8595,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 - On Palestine's part 1 opening: "Pamphilus opening (Recommended)".
 
 **What changed.** Each of the five briefs had one author mend at the points the review named, with American spelling and the batch-wide formulas removed. A fresh Opus check heard each changed sentence in context (`Batch-Check.md` in each folder), and a Haiku hand applied the checkers' words. Each `Evidence.md` lists the mend, the check and Mark's choice under "The batch review". Palestine's `Plan.md` opening line, its part 1 title (now "Pamphilus, the letter and the edicts") and `Short-Telling.txt` follow the new opening.
+
+## 2026-12-08 — Valentinian part 3: Epiphanes and Marcus leave the brief (Mark)
+
+**Mark's words.** Shown that part 3 still read as a catalogue after the batch mend, and that Epiphanes (R46) and Marcus (R52) stood in it only because the plan listed them: "Cut Epiphanes and Marcus (Recommended)".
+
+**What changed.** The plan's part 3 drops R46 and R52, which go to the card and notes page; Marcus keeps his waiting-list entry. Julius Cassian stays, so marriage keeps both sides. The author tells the remaining teachers more fully, and a fresh Opus check hears part 3.

@@ -35,6 +35,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Neocaesarea charged with renewing Sabellius's teaching | R74, R75 | anatolian-church-third-century | Yes |
 | Arius and his bishop, and Sabellius's "Son-and-Father" | R79, R81 | alexander-of-alexandria | Yes |
 | The council of 381 condemning the Sabellians | R82 | first-council-of-constantinople-381 | Yes |
+| Hippolytus's "to this day" among Cleomenes's successors | R31 | Card | Yes |
 | Hilary's speech made up for Sabellius | R108 | hilary-of-poitiers | Yes |
 | The teaching shaped as the Word shown at creation and going back to God, rated Inferential-Thin | R107 | Neither brief nor card | — |
 
@@ -80,7 +81,6 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | About 257 | Eusebius: Stephen held office two years, then Xystus, to whom the letter is written | Worked out from the years of the Roman bishops | R58, R85 |
 | In 344 | Athanasius: "after three years" from the council before | The editor's date for the Long-lined Creed | R98 |
 | In the 370s | None | Rough, from when Epiphanius wrote | R67, R100-R103 |
-| After 222 | None | Hippolytus writes after Callistus's death | R31 |
 
 ## Census leads the sources do not hold
 
