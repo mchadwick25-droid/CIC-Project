@@ -49,12 +49,27 @@ look  pattern of three: At Rome, Justin wrote, the household slaves of Christian
 look  pattern of three: She was tortured from morning till evening, and through it all she kep
 look  pattern of three: The letter says it was revealed to Attalus, another of the prisoners, 
 look  pattern of three: The witnesses, the letter says, defended everyone and accused no one; 
+look  part 1 opens: At Rome, Rusticus, the prefect who governed the city, asked a Christia
 look  part 1 closes: They went out to the usual place and were beheaded, and some believers
 look  part 2 opens (words of part one's first minute: churc, place, rome): Whenever a new believer came up from the water at Rome, the church led
 look  part 2 closes: Masters, Aristides wrote, persuaded their slaves to believe because th
 look  part 3 opens (words of part one's first minute: chris): At Vienne and Lyon in Gaul, about 177, the Christians were shut out of
 look  part 3 closes: The church, which the letter calls a virgin mother, had great joy in r
 look  phrase used again in part 2 (the teaching of the twelve apostles): Another community, its place unknown, prayed over the broken bread in 
+look  witnesses called opponents or outsiders in part 1: An unknown Christian wrote of them to an outsider named Diognetus: [qu
+look  a sentence that says what is missing in part 1: An unknown Christian wrote of them to an outsider named Diognetus: [qu
+look  a sentence that says what is missing in part 1: One community, whose place and writer are unknown, kept a handbook cal
+look  a sentence that says what is missing in part 1: Back at Rome, an unknown Christian recorded the answers of Justin's co
+look  a paragraph that opens on a witness in part 1: paragraph 2: Justin's church was one of many gatherings scattered through the Roman
+look  a paragraph that opens on a witness in part 1: paragraph 5: Rome's church wrote that it knew many of its people who had gone to pr
+look  a paragraph that opens on a witness in part 1: paragraph 7: Ignatius, the overseer who led the church at Antioch, wrote to the bel
+look  a sentence that says what is missing in part 2: Another community, its place unknown, prayed over the broken bread in 
+look  a colon before the narrator's own words in part 2: At Rome, Justin gave the reason for gathering on Sunday: on that first
+look  a colon before the narrator's own words in part 2: [quote] he wrote, and he meant: visit widows and orphans, and do not o
+look  a colon before the narrator's own words in part 2: Ignatius, the overseer from Antioch, wrote in chains to Smyrna and gre
+look  a paragraph that opens on a witness in part 2: paragraph 9: Ignatius, the overseer from Antioch, wrote in chains to Smyrna and gre
+look  "ignatius" glossed in more than one place: part 1 (the overseer who led the church at Antioch); part 2 (the overseer from Antioch)
+look  "rome" glossed in more than one place: part 1 (an unknown Christian recorded the answers of Justi); part 2 (the church led the newly baptized to the place whe)
 
 ## check_record.py
 came  Research.md lists nothing under What came of them: what later witnesses carried on and used, heaviest first (Focus.md)

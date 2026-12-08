@@ -140,6 +140,51 @@ def test_a_repeat_is_listed_under_the_later_brief():
     assert "first sentence of two: " + PLAIN.strip() in lines
 
 
+PART_ONE = (
+    "Eusebius, writing a century later, claims they met at dawn. Their opponents called them the pure. "
+    "No one knows who led them first.\n\n"
+    "Eusebius says they sang. Eusebius says they prayed. Eusebius says they fasted. Eusebius says they gave. "
+    "The confessors, believers who had held firm in prison, came back. They held one rule: the fallen stayed outside. "
+    "In his day they still met at Rome."
+)
+PART_TWO = "The confessors, those who had suffered for the faith, kept the feast. Eusebius says they kept it at dawn and at dusk."
+
+
+def test_the_joining_moves_are_looks_and_never_fail(tmp_path):
+    brief = load("check_brief")
+    folder = tmp_path / "a-church"
+    folder.mkdir()
+    (folder / "a-church.part1.txt").write_text(PART_ONE, encoding="utf-8")
+    (folder / "a-church.part2.txt").write_text(PART_TWO, encoding="utf-8")
+    failed, lines = brief.run(folder)
+    assert not any(line.startswith("FAIL") and "Eusebius" in line for line in lines)
+    looks = [line for line in lines if line.startswith("look  ")]
+    assert any(line.startswith("look  part 1 opens: Eusebius") for line in looks)
+    assert any(line.startswith("look  witnesses called opponents or outsiders in part 1: Their opponents") for line in looks)
+    assert any(line.startswith("look  a witness tagged by time in part 1: Eusebius, writing") for line in looks)
+    assert any(line.startswith('look  credit verb "claims" in part 1') for line in looks)
+    assert any(line.startswith("look  a witness credited more than 5 times in the brief: Eusebius, 6 times") for line in looks)
+    assert any(line.startswith("look  a paragraph that opens on a witness in part 1: paragraph 2") for line in looks)
+    assert any(line.startswith('look  "still" near the end in part 1: In his day') for line in looks)
+    assert any(line.startswith("look  a colon before the narrator's own words in part 1: They held one rule") for line in looks)
+    assert any(line.startswith("look  a sentence that says what is missing in part 1: No one knows") for line in looks)
+    assert any(line.startswith('look  "confessors" glossed in more than one place: part 1 (believers who') and "part 2 (those who" in line for line in looks)
+
+
+def test_the_batch_sets_each_list_brief_beside_brief(tmp_path):
+    batch = load("check_batch")
+    one = [("part 1", PART_ONE), ("part 2", PART_TWO + " They met at dawn and at dusk in the hills.")]
+    two = [("part 1", "At Caesarea the confessors, believers who had stood firm, met at dawn and at dusk in the hills.")]
+    lines = batch.report({"one": one, "two": two}, centers={"one": "They kept the church pure.", "two": "They kept the books."})
+    assert "part 2 of one opens: " + PART_TWO.split(". ")[0] + "." in lines
+    assert "center of one: They kept the church pure." in lines and "center of two: They kept the books." in lines
+    assert lines.index("center of one: They kept the church pure.") < lines.index("center of two: They kept the books.")
+    assert any(line.startswith("a witness tagged by time in one, part 1: Eusebius") for line in lines)
+    assert any(line.startswith('"confessors" glossed in more than one place:') and "one part 2" in line and "two part 1" in line for line in lines)
+    assert 'repeat between parts of one: "they met at dawn" (part 1, part 2)' in lines
+    assert any(line.startswith('repeat in two: "at dawn and at" (first in one)') for line in lines)
+
+
 def test_a_clean_brief_passes_and_uses_one_round(tmp_path):
     tally, folder = brief_folder(tmp_path)
     assert tally.main(["tally", str(folder), "brief"]) == 0

@@ -12,7 +12,8 @@ Sentences). Each likely tell (standard/craft.md, Nothing machine-made) is listed
 for the claims check to rule on (steps/claims-check.md). A grade under 8 or an
 average sentence under 12 words is an alarm (standard/accessibility.md, The floor). Each word on the
 research file's Words to explain that a part uses with no plain word near its first use there is
-listed for the source checker (bar 21). Every other line is for the author.
+listed for the source checker (bar 21). The joining moves a batch tends to repeat
+(steps/batch.md, Sameness) are listed for the author while writing. Every other line is for the author.
 """
 from __future__ import annotations
 
@@ -60,6 +61,20 @@ DATE_WORDS = {"year", "years", "emperor", "reign", "century"}
 BARE = 9
 REPORT_TAG = re.compile(r"^(?:\S+ ){0,3}(?:wrote|writes|said|says|added|replied|reports|answered)$|^(?:by (?:his|her|their) own account|in (?:his|her|their) words)$", re.I)
 OPENS_CLAUSE = re.compile(r"^(?:who|whom|whose|which|where|when|since|because|though|although|while|if|as)\b", re.I)
+OPPONENT = re.compile(r"\b(?:opponents?|enem(?:y|ies)|outsiders?|from outside|hostile|critics?|against them)\b", re.I)
+TIME_TAG = re.compile(r"\b(?:centur(?:y|ies)|generations?|decades?|years?) later\b|\bwriting\b[^.;:]{0,40}?\blater\b|\bof the (?:next|following) century\b|\bin the \d{3,4}s\b", re.I)
+CREDIT = re.compile(r"\b(?:claims|claimed|charged|charges|adds|added|reports|reported|puts it|tells it|in (?:his|her|their) telling)\b|\bby (?:[A-Z][\w'’]*|his|her|their)(?: own)? account\b")
+VERB = r"(?:says|said|writes|wrote|tells|told|adds|added|claims|claimed|charged|charges|reports|reported|records|recorded|describes|described|puts it|tells it)"
+CREDITED = re.compile(rf"\b([A-Z][a-z]+)(?:['’]s)? {VERB}\b|\b{VERB},? ([A-Z][a-z]+)\b|\b([A-Z][a-z]+), [^,.;:]{{1,70}}, {VERB}\b|\bby ([A-Z][a-z]+)['’]s(?: own)? account\b|\bas ([A-Z][a-z]+) tells it\b")
+NOT_A_WITNESS = {"He", "She", "It", "They", "This", "That", "The", "One", "His", "Her", "Their", "There", "Then", "When", "What", "Who", "Some", "Many", "Each", "Both", "God", "Christ", "Jesus"}
+CREDITED_PAST = 5
+STILL = re.compile(r"\bstill\b", re.I)
+NEAR_END = 3
+COLON = re.compile(r":\s+(?!\[quote\])\S")
+MISSING = re.compile(r"\b(?:no one (?:knows|can (?:say|tell|fix))|nobody knows|unknown|not known|nothing (?:more )?is known|no (?:held |old )?source|no record|we do not know|does not say)\b", re.I)
+NAME_GLOSS = re.compile(r"\b([A-Z][a-z]+(?: of [A-Z][a-z]+)?), ((?:a|an|the|who|whom|whose|his|her|their|writing)\b[^,.;:!?]{2,80})")
+TERM_GLOSS = re.compile(r"\b([a-z]{4,}), ((?:who|whom|whose|those|people|men|women|believers|Christians|meaning|that is)\b[^,.;:!?]{2,80})")
+OPENERS = {"later", "soon", "still", "even", "once", "now", "meanwhile", "instead", "however", "afterward", "first", "next", "again", "today"}
 
 
 def unquote(text: str) -> str:
@@ -179,8 +194,76 @@ def openings_and_closes(parts: list[tuple[str, str]]) -> list[str]:
         if i:
             shared = sorted(content(sents[0]) & first_minute)
             looks.append(f"{label} opens (words of part one's first minute: {', '.join(shared) or 'none'}): {sents[0][:70]}")
+        else:
+            looks.append(f"{label} opens: {sents[0][:70]}")
         looks.append(f"{label} closes: {sents[-1][:70]}")
     return looks
+
+
+def credited(parts: list[tuple[str, str]]) -> dict[str, int]:
+    """Each witness the narrator credits by name, and how often."""
+    counts: dict[str, int] = {}
+    for _, text in parts:
+        for s in sentences(unquote(text)):
+            for match in CREDITED.finditer(s):
+                name = next(g for g in match.groups() if g)
+                if name not in NOT_A_WITNESS:
+                    counts[name] = counts.get(name, 0) + 1
+    return counts
+
+
+def glosses(parts: list[tuple[str, str]]) -> list[tuple[str, str, str]]:
+    """Each name or term the narrator explains in passing: (part, the name or term, its gloss)."""
+    found: list[tuple[str, str, str]] = []
+    for label, text in parts:
+        for s in sentences(unquote(text)):
+            for pattern in (NAME_GLOSS, TERM_GLOSS):
+                for match in pattern.finditer(s):
+                    head = match.group(1)
+                    if head.lower() not in STOP | OPENERS and head not in NOT_A_WITNESS:
+                        found.append((label, head, match.group(2).strip()))
+    return found
+
+
+def glossed_again(found: list[tuple[str, str, str]]) -> list[str]:
+    """Each name or term glossed in more than one place, with its glosses side by side."""
+    by_name: dict[str, list[tuple[str, str]]] = {}
+    for where, head, gloss in found:
+        by_name.setdefault(head.split()[0].lower(), []).append((where, gloss))
+    return [
+        f'"{name}" glossed in more than one place: ' + "; ".join(f"{where} ({gloss[:50]})" for where, gloss in uses)
+        for name, uses in sorted(by_name.items())
+        if len({where for where, _ in uses}) > 1
+    ]
+
+
+def joining_moves(parts: list[tuple[str, str]]) -> list[tuple[str, str, str]]:
+    """The joining sentences a batch tends to repeat (steps/batch.md, Sameness): (move, part, what was found)."""
+    moves: list[tuple[str, str, str]] = []
+    counts = credited(parts)
+    for i, (label, text) in enumerate(parts):
+        sents = sentences(unquote(text))
+        for n, s in enumerate(sents):
+            if i == 0 and OPPONENT.search(s):
+                moves.append(("witnesses called opponents or outsiders", label, s[:70]))
+            if TIME_TAG.search(s) and (REPORTING.search(s) or CREDIT.search(s)):
+                moves.append(("a witness tagged by time", label, s[:70]))
+            for verb in CREDIT.findall(s):
+                moves.append((f'credit verb "{verb}"', label, s[:70]))
+            if n >= len(sents) - NEAR_END and STILL.search(s):
+                moves.append(('"still" near the end', label, s[:70]))
+            if COLON.search(s):
+                moves.append(("a colon before the narrator's own words", label, s[:70]))
+            if MISSING.search(s):
+                moves.append(("a sentence that says what is missing", label, s[:70]))
+        for k, paragraph in enumerate(paragraphs(text), 1):
+            first = re.sub(r"['’]s$", "", paragraph.split()[0].strip(",.;:"))
+            if first in counts:
+                moves.append(("a paragraph that opens on a witness", label, f"paragraph {k}: {paragraph[:70]}"))
+    for name, count in sorted(counts.items()):
+        if count > CREDITED_PAST:
+            moves.append((f"a witness credited more than {CREDITED_PAST} times", "the brief", f"{name}, {count} times"))
+    return moves
 
 
 KNOWN = {"bishop", "deacon", "scripture", "gospel", "church"}  # standard/accessibility.md, A new word
@@ -271,6 +354,8 @@ def run(target: Path) -> tuple[bool, list[str]]:
         lines += [f"ALARM {line}" for line in alarms]
         lines += [f"look  {line}" for line in looks[1:]]
     lines += [f"look  {line}" for line in openings_and_closes(parts) + said_again(parts)]
+    lines += [f"look  {move} in {label}: {found}" for move, label, found in joining_moves(parts)]
+    lines += [f"look  {line}" for line in glossed_again(glosses(parts))]
     if target.is_dir():
         lines += [f"look  {line}" for line in gloss_lines(target, parts)]
     return failed, lines
