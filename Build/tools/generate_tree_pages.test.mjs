@@ -733,7 +733,7 @@ test('the notes switch shows at the end of the read-along only when the brief ha
 test('the map card has the tree pages\' player: a play card, a track, skips, speed, stop after part, a list of its brief, people and stories, and the notes switch', () => {
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.ok(map.includes('`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`'));
-  assert.ok(map.includes('<p class="bp-label">The brief · <span class="bp-lname"></span></p>'));
+  assert.ok(map.includes('<p class="bp-label">${story?\'A story\':\'The brief\'} · <span class="bp-lname"></span></p>'));
   assert.ok(map.includes('<div class="bp-card"><div class="bp-main"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
   assert.ok(map.includes('<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>'));
   assert.ok(map.includes('<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief bp-cardname"></p>'));
@@ -747,7 +747,7 @@ test('the map card has the tree pages\' player: a play card, a track, skips, spe
   }
 });
 
-test('the map card\'s list holds a built world\'s story and legacy recordings, under headings that name them, and shows a scroll bar', async () => {
+test('the map card\'s list holds a built world\'s story and legacy recordings, under headings that name them, and shows a scroll bar; a story card\'s own row is the story', async () => {
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   const fn = name => map.match(new RegExp(`function ${name}\\([\\s\\S]*?\\n\\}`))[0];
   const { narrationUrls } = await import(path.join(root, 'cic-website/assets/orientation-render.mjs'));
@@ -767,6 +767,8 @@ test('the map card\'s list holds a built world\'s story and legacy recordings, u
   assert.match(fill, /BUILT_WORLD_IDS\.has\(m\.id\)\?builtWorldNarration\(m\.id\)\.then\(builtWorldPieces\)/);
   assert.ok(fill.includes('<p class="bp-inbrief">Legacy</p>'));
   assert.ok(map.includes("const PICK_WORD={story:['A story · ','Story'],legacy:['The legacy · ','Legacy']};"));
+  assert.ok(map.includes("briefPlayerHTML(`audio/stories/${s.id}.mp3`,'',briefTextHTML(s.text),null,'story')"), 'a story card\'s own recording is marked as a story');
+  assert.match(map, /PICK_WORD\[own\?el\.dataset\.ownKind:el\.dataset\.playKind\]/);
   assert.match(map, /#panel \.bp-mlist::-webkit-scrollbar\{width:8px\}/);
   assert.match(map, /@supports not selector\(::-webkit-scrollbar\)\{#panel \.bp-mlist\{scrollbar-width:thin;scrollbar-color:/);
 });

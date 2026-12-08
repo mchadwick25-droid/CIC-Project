@@ -169250,9 +169250,10 @@ function keepPosition(key,src,t,d){
   try{localStorage.setItem(POS_KEY,JSON.stringify(all));}catch(e){}
 }
 function lenSeconds(len){const m=/^(\d+):(\d\d)$/.exec(len||'');return m?(+m[1])*60+(+m[2]):0;}
-function briefPlayerHTML(src,len,text,parts){
-  return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
-    +`<p class="bp-label">The brief · <span class="bp-lname"></span></p>`
+function briefPlayerHTML(src,len,text,parts,kind){
+  const story=kind==='story';
+  return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${story?' data-own-kind="story"':''}${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
+    +`<p class="bp-label">${story?'A story':'The brief'} · <span class="bp-lname"></span></p>`
     +`<div class="bp-card"><div class="bp-main"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bp-seg"><span class="brief-fill"></span></span></div>`
     +`<div class="bp-times"><span class="bp-cur">0:00</span><span class="brief-time"></span></div>`
@@ -169261,7 +169262,7 @@ function briefPlayerHTML(src,len,text,parts){
     +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div></div>`
     +`<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief bp-cardname"></p>`
     +(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`
-      :`<ol class="brief-parts"><li><button type="button" class="bp-own"><span class="bp-n">1</span><span class="bp-t">The brief</span><span class="bp-len">${esc(len||'')}</span></button></li></ol>`)
+      :`<ol class="brief-parts"><li><button type="button" class="bp-own"><span class="bp-n">1</span><span class="bp-t">${story?'The story':'The brief'}</span><span class="bp-len">${esc(len||'')}</span></button></li></ol>`)
     +`<div class="bp-more"></div></div></div>`
     +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
     +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
@@ -169379,7 +169380,7 @@ function syncBrief(){
     let k=-1; if(bounds)bounds.forEach(([a],i)=>{if(t>=a)k=i;});
     const titles=[...el.querySelectorAll('.brief-part .bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
     const own=!el.dataset.playKey, shown=el.dataset.playName||name;
-    const pw=!own&&PICK_WORD[el.dataset.playKind]||['The brief · ','Audio brief'];
+    const pw=PICK_WORD[own?el.dataset.ownKind:el.dataset.playKind]||['The brief · ','Audio brief'];
     el.querySelector('.bp-label').firstChild.textContent=pw[0];
     el.querySelector('.bp-lname').textContent=shown;
     el.querySelector('.bp-sub').textContent=`${pw[1]}${d>0?' · '+clock(d):''}`;
@@ -169440,7 +169441,8 @@ function resetRail(el){
   const stop=el.querySelector('.brief-part-stop'); if(stop)stop.hidden=!own||!el.dataset.briefTimes;
 }
 function fillListenMenu(el){
-  const box=el.querySelector('.bp-more'), id=audioIdOfCard(cardKey), m=id&&entryById(id);
+  const box=el.querySelector('.bp-more'), id=audioIdOfCard(cardKey), m=id&&entryById(id), name=el.querySelector('.bp-cardname');
+  if(name)name.textContent=m?m.name:(document.getElementById('panelTitle')||{}).textContent||'';
   if(!box||!m)return;
   const key=cardKey;
   const adopt=()=>{
@@ -169448,7 +169450,6 @@ function fillListenMenu(el){
     const b=[...el.querySelectorAll('.bp-pick')].find(x=>x.dataset.key===brief.key);
     if(b){setPick(el,b);syncBrief();}
   };
-  const name=el.querySelector('.bp-cardname'); if(name)name.textContent=m.name;
   const seen=new Set([m.id]), heard=t=>t&&!seen.has(t.id)&&treeAudioCurrent.has(t.id)&&seen.add(t.id);
   const led=isTraditionCard(m)?DATA.edges.filter(e=>DESCENT_TYPES.has(e.type)&&bothTraditions(e)&&(e.from===m.id||e.to===m.id)).map(e=>byId[e.from===m.id?e.to:e.from]).concat(m.continuesAs?[byId[m.continuesAs]]:[]).filter(heard):[];
   box.innerHTML=led.length?`<p class="bp-inbrief">Tradition</p><ol class="bp-picks">${led.map(t=>pickRow(`tree/${t.id}`,`audio/tree/${t.id}.mp3`,t.shortName||t.name,'','tradition')).join('')}</ol>`:'';
@@ -170227,7 +170228,7 @@ function openPanelStory(s){
     ${s.placeLabel?`<p class="meta">${esc(CFTPlace.formatPlace(s,{today:true}))}</p>`:''}
     <span class="statuspill">${esc(s.confidence)} · a story</span>`;
   if(s.teaser)h+=`<p class="teaser">${esc(s.teaser)}</p>`;
-  if(s.text)h+=briefPlayerHTML(`audio/stories/${s.id}.mp3`,'',briefTextHTML(s.text));
+  if(s.text)h+=briefPlayerHTML(`audio/stories/${s.id}.mp3`,'',briefTextHTML(s.text),null,'story');
   if(s.caveat)h+=`<h3>What's solid, what's retold</h3><p>${esc(s.caveat)}</p>`;
   if(hasContent(s.relationsSummary))h+=`<h3>How it connects</h3><p><i>${esc(s.relationsSummary)}</i></p>`;
   const related=(s.relatedIds||[]).map(id=>byId[id]).filter(Boolean);
