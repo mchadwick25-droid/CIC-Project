@@ -464,6 +464,11 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Cornelius made a sacrificer a priest" | Novatian's letters charged it, as Cyprian reports them; Cyprian says Trophimus was received as a layman only | R190, R191 |
 | "Novatian once taught that sins could be wiped out, then changed" | That is the anonymous bishop's charge; no other held source says it | R196 |
 | "All Novatians kept Easter with the Jews" | The Phrygian bishops at Pazum did; Rome's Novatians never did, and Angarum left it free | R107, R119, R124 |
+| "In Constantinople the catholic bishops set up a presbyter of penitence" | Socrates says the bishops added the office when the Novatians separated under Decius, naming no city; Constantinople's church abolished it in Nectarius's time (`npnf202_socrates-sozomen-ecclesiastical-histories.xml` 15894-15925) | R112 |
+| "Their bishops said they had changed nothing in the faith" | Acesius said it at Nicaea; Atticus, the catholic bishop, said they had brought in nothing new. Name each | R81, R141 |
+| "Most of what is known came from Auxanon" | Socrates names Auxanon for Acesius at Nicaea, Eutychian and the persecution under Macedonius; the rest is his own account and Sozomen's | R83, R84, R93, R95 |
+| "The Roman clergy would help only the dying" | The letter holds the rest in suspense until a bishop is chosen and a council meets; the dying who truly repent get careful help, God knowing what he will do | R20, R24, R26 |
+| "Nicaea let Novatian clergy keep their rank" | Canon 8 keeps them in the clergy; where a catholic bishop is present, their bishop takes a presbyter's rank unless the bishop allows him the title | R86, R87 |
 
 ## Not for the brief
 
