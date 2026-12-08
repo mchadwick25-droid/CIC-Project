@@ -9,6 +9,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -26,7 +30,8 @@
     "claims-check": 131343,
     "source-check": 196874,
     "recheck": 161539,
-    "ai-skeptic": 80215
+    "ai-skeptic": 80215,
+    "recheck-reassessing": 80862
   },
   "reported": {
     "research": 319144,
@@ -42,6 +47,7 @@
     "claims-check": 131343,
     "source-check": 196874,
     "recheck": 161539,
-    "ai-skeptic": 80215
+    "ai-skeptic": 80215,
+    "recheck-reassessing": 80862
   }
 }
