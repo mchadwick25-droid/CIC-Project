@@ -4,34 +4,35 @@ One line for each sentence of the brief, in order.
 
 | Part | Paragraph | Sentence | Sentence opens | Rows | File and lines | Place and time of the source | Witness named aloud? Why |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 1 | One day at Edessa, as Philip, one of the pupils | R1, R24 | `anf08…xml` 67908-67913, 68099-68100 | Edessa, Bardaisan's circle; the dialogue's own setting | Philip: named once, inside the scene, for whose record this is |
-| 1 | 1 | 2 | It was his habit to ask what they were talking about | R2 | `anf08…xml` 67916-67920 | Edessa, the dialogue's setting | No |
-| 1 | 1 | 3 | A newcomer among them had a question | R3, R5 | `anf08…xml` 67922-67926, 67960-67962 | Edessa, early 3rd century | No: the question as the dialogue gives it |
+| 1 | 1 | 1 | One day at Edessa, as Philip, one of the pupils | R1, R24 | `anf08…xml` 67908-67913, 68099-68100 | Edessa, Bardaisan's circle; the dialogue's own setting | Philip: named once, inside the scene, for whose record this is; the work named by its own title |
+| 1 | 1 | 2 | Their teacher Bardaisan came and found them there | R1 | `anf08…xml` 67908-67913 | Edessa, the dialogue's setting | No |
+| 1 | 1 | 3 | It was his habit to ask what they were talking about | R2 | `anf08…xml` 67916-67920 | Edessa, the dialogue's setting | No |
+| 1 | 1 | 4 | A newcomer among them had a question | R3, R5 | `anf08…xml` 67922-67926, 67960-67962 | Edessa, early 3rd century | No: the question as the dialogue gives it |
 | 1 | 2 | 1 | The circle around Bardaisan, in the later 100s, answered | R7, R69, R109, R111 | `anf08…xml` 68021-68023; `npnf201…xml` 26526-26636 | Edessa; Eusebius, Epiphanius and Theodoret place Bardaisan under Marcus Aurelius and Verus (Dates table) | No: told as their teaching |
 | 1 | 2 | 2 | He made them free, and by that freedom raised them | R7 | `anf08…xml` 68021-68023 | Edessa, early 3rd century | No: their teaching |
 | 1 | 2 | 3 | Nature and the stars, they held, do not rule | R12, R15, R16 | `anf08…xml` 68271-68274, 68441-68443, 68557-68559 | Edessa, early 3rd century | "they held": their belief |
 | 1 | 2 | 4 | Christians everywhere proved it, they said | R19, R20 | `anf08…xml` 68966-68991 | Edessa, speaking of Christians everywhere | "they said" |
-| 1 | 3 | 1 | Wherever we are, we all bear Christ's one name | R19 | `anf08…xml` 68968-68970 | Edessa, early 3rd century | Quote: the dialogue's own words |
+| 1 | 3 | 1 | Philip's book has the circle say: "Wherever we are, we all bear Christ's one name | R19, R24 | `anf08…xml` 68968-68970 | Edessa, early 3rd century | Quote: the dialogue's own words, credited to Philip's book |
 | 1 | 3 | 2 | On one day, the first of the week, we meet | R19 | `anf08…xml` 68969-68970 | Edessa, early 3rd century | Quote (carried) |
-| 1 | 3 | 3 | On certain days, it adds, they went without food | R19 | `anf08…xml` 68969-68971; `patrologia-syriaca…kmosko1907.txt` 53789, 53825 | Edessa, early 3rd century | The dialogue; which days is unclear, so none is named (Do not say) |
-| 1 | 4 | 1 | Eusebius, writing a century later, calls Bardaisan | R69 | `npnf201…xml` 26526-26636 | Mesopotamia, under Marcus Aurelius, told early 300s | Eusebius: his praise, in his voice |
+| 1 | 3 | 3 | On certain days, it adds, they went without food | R19 ("it" is the book) | `anf08…xml` 68969-68971; `patrologia-syriaca…kmosko1907.txt` 53789, 53825 | Edessa, early 3rd century | The dialogue; which days is unclear, so none is named (Do not say) |
+| 1 | 4 | 1 | Eusebius, a century later, calls Bardaisan | R69 | `npnf201…xml` 26526-26636 | Mesopotamia, under Marcus Aurelius, told early 300s | Eusebius: his praise, in his voice |
 | 1 | 4 | 2 | He wrote dialogues against the followers of Marcion | R69, R70 | `npnf201…xml` 26526-26639 | Edessa, his pupils | Eusebius (carried) |
-| 1 | 4 | 3 | Epiphanius, a bishop writing long after | R109 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11633-11638 | Edessa, under a king Abgar, as told about 375 | Epiphanius: writing long after |
+| 1 | 4 | 3 | Epiphanius, a bishop on Cyprus about 375 | R109, R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11633-11638, 11764-11769 | Edessa, under a king Abgar, as told about 375 | Epiphanius: his place and time given |
 | 1 | 4 | 4 | When Apollonius, a companion of the emperor | R85 | `patrologia-syriaca…kmosko1907.txt` 46748-46750 | Edessa, Bardaisan's life, as Epiphanius tells it | Epiphanius (carried) |
 | 1 | 5 | 1 | Eusebius and Jerome say he first followed | R72, R81, R110 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143; `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Caesarea early 300s; Bethlehem 392; Cyprus about 375 | Each credited: the old sources differ (Do not say) |
 | 1 | 6 | 1 | His followers sang. | R58, R90 | `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47786-47788 | Edessa | No: Ephrem and the Life of Rabbula agree on their songs |
-| 1 | 6 | 2 | In the middle of the 300s Ephrem | R47, R58, R40 | `ephraim_prose-refutations_mitchell1912-1921.txt` 608; `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, mid-300s | Ephrem, the one opponent who quotes their lines (Do not say) |
+| 1 | 6 | 2 | In the middle of the 300s Ephrem | R47, R58, R40, R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 608; `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, mid-300s | Ephrem, the one opponent who quotes their lines (Do not say) |
 | 1 | 6 | 3 | Bardaisan's pupils, Ephrem says, spoke of a Father | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching as Ephrem quotes it | Ephrem: his pupils "say" it; not called a hymn (Do not say) |
 | 1 | 7 | 1 | Ephrem asked why they took their name from a man | R60 | `patrologia-syriaca…kmosko1907.txt` 46984-46991 | Edessa, mid-300s | Ephrem: his challenge |
 | 1 | 7 | 2 | He called them Daisanites, after the river Daisan | R61 | `patrologia-syriaca…kmosko1907.txt` 46944-46946, 47017-47018 | Edessa, mid-300s | Ephrem: his words, quoted; he ties the name to the river (Source-Check 1.8.2; Words to explain) |
-| 1 | 8 | 1 | Sozomen, a later historian, says Ephrem saw | R76 | `npnf202…xml` 32094-32103 | Edessa, Ephrem's time, told in the 440s | Sozomen: writing long after |
+| 1 | 8 | 1 | Sozomen, in the 440s, says Ephrem saw | R76 | `npnf202…xml` 32094-32103 | Edessa, Ephrem's time, told in the 440s | Sozomen: writing long after |
 | 1 | 8 | 2 | He learned their meters, the beat and pattern | R76 | `npnf202…xml` 32094-32103 | as above | Sozomen (carried) |
 | 1 | 9 | 1 | Rabbula became bishop of Edessa about 412 | R89 | `chronicle-of-edessa_cowper.txt` 145 | Edessa, the year 723 of the Greeks | No |
 | 1 | 9 | 2 | The Life written to praise him says | R90 | `patrologia-syriaca…kmosko1907.txt` 47786-47788 | Edessa, early 400s | The Life: written to praise him |
 | 1 | 9 | 3 | With a peaceful, kindly voice, it says | R91 | `patrologia-syriaca…kmosko1907.txt` 47808-47812 | Edessa, Rabbula's time | The Life (carried) |
 | 1 | 9 | 4 | He worked to persuade the people gently | R91 | `patrologia-syriaca…kmosko1907.txt` 47808-47812 | as above | The Life, again named for "their own error" |
 | 1 | 10 | 1 | About 500, says their opponent Philoxenus | R94 | `patrologia-syriaca…kmosko1907.txt` 47728-47729 | Syria, about 500 | Philoxenus: their opponent, for praise |
-| 1 | 10 | 2 | Jacob of Edessa, about 700, records a man of Harran | R95 | `patrologia-syriaca…kmosko1907.txt` 47838-47842 | as above; the debate itself undated | Jacob: for what he recorded; "eloquent" is his word |
+| 1 | 10 | 2 | About 700, Jacob of Edessa tells of a man of Harran | R95 | `patrologia-syriaca…kmosko1907.txt` 47838-47842 | as above; the debate itself undated | Jacob: for what he recorded; "eloquent" is his word |
 | 1 | 10 | 3 | Vologes attacked fate, the power the stars | R95 | `patrologia-syriaca…kmosko1907.txt` 47838-47842 | as above | Jacob (carried) |
 | 2 | 1 | 1 | His friends told Avida that if he would only | R8 | `anf08…xml` 67975-67977 | Edessa, early 3rd century | No |
 | 2 | 1 | 2 | Avida, lately joined to Bardaisan's pupils | R5, R8 | `anf08…xml` 67960-67962, 67976-67977 | Edessa; date rough (Dates table) | Quote: Avida's words, to his teacher |
@@ -52,7 +53,8 @@ One line for each sentence of the brief, in order.
 | 2 | 6 | 2 | Freedom governs each as he chooses | R15 | `anf08…xml` 68441-68443 | Edessa, early 3rd century | (carried) |
 | 2 | 6 | 3 | Freedom can defeat fate and crush it | R16 | `anf08…xml` 68557-68559 | Edessa, early 3rd century | No: their teaching (carried) |
 | 2 | 6 | 4 | Freedom is slave to nothing, they added | R27 | `eusebius_preparation…gifford1903.txt` 18003-18005 | Bardaisan's circle, kept in Greek | "they added" |
-| 2 | 6 | 5 | A time is coming when the urge to harm | R22 | `anf08…xml` 69013-69030 | Edessa; the world's end | No: their hope; "them" worded as the Do not say list gives it |
+| 2 | 6 | 5 | The world's order holds in check the beings | R22 | `anf08…xml` 69009-69018 | Edessa; the world's order | No: the dialogue's own account of why the beings do not harm one another to the full now |
+| 2 | 6 | 6 | A time is coming when the urge to harm | R22 | `anf08…xml` 69013-69030 | Edessa; the world's end | No: their hope; "them" worded as the Do not say list gives it |
 | 2 | 7 | 1 | Their proof was the laws that each people made | R17 | `anf08…xml` 68608-68610 | the peoples of the known world, as the circle saw them | No |
 | 2 | 7 | 2 | When Philip raised the astrologers' claim | R101 | `anf08…xml` 68872-68883 | Edessa, early 3rd century | No |
 | 2 | 7 | 3 | Kings who seize lands abolish the old laws | R102 | `anf08…xml` 68915-68924 | Arabia, lately taken by Rome | No: Arabia only, as the dialogue has it |
@@ -70,21 +72,23 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 2 | Then the Mother conceived a hidden son | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | as above | Ephrem (carried) |
 | 3 | 3 | 3 | In a verse of theirs that Ephrem calls hidden | R43 | `patrologia-syriaca…kmosko1907.txt` 47322-47323, 47397 | Edessa, a hymn of the school | Ephrem: "hidden" is his word |
 | 3 | 4 | 1 | Their teacher taught that a cause arose | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | No: his words, as Ephrem quotes them |
-| 3 | 4 | 2 | Light was white, fire red, wind blue | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | as above | No (carried) |
+| 3 | 4 | 2 | The first things, he said, each had its own color and power | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | as above | No (carried) |
 | 3 | 4 | 3 | The power of God's first Word, he said | R34 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2488 | as above | "he said" |
 | 3 | 4 | 4 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
-| 3 | 5 | 1 | Ephrem charges that Bardaisan pictured the moon | R45 | `patrologia-syriaca…kmosko1907.txt` 47421-47423 | Edessa, as Ephrem reports it | Ephrem: his charge (Do not say) |
+| 3 | 4 | 5 | Ephrem answers that people do not all smell or hear alike | R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490 | Edessa, Ephrem's answer in the mid-300s | Ephrem: his answer, in his voice |
+| 3 | 5 | 1 | As Ephrem tells it, Bardaisan pictured the moon | R45 | `patrologia-syriaca…kmosko1907.txt` 47421-47423 | Edessa, as Ephrem reports it | Ephrem: his charge (Do not say) |
 | 3 | 5 | 2 | In Ephrem's own day, he says, Bardaisan's followers | R64 | `patrologia-syriaca…kmosko1907.txt` 47072-47076 | Edessa, the followers in Ephrem's day | Ephrem: his charge |
+| 3 | 5 | 3 | Their teacher had held that a person's choices | R12, R15 | `anf08…xml` 68271-68274, 68441-68443 | Edessa, early 3rd century | No: their teaching; set beside Ephrem's report without a link between them |
 | 3 | 6 | 1 | Bardaisan asked about the body too | R38 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2090 | Bardaisan's teaching, about 200 | No: his words, as Ephrem quotes them |
 | 3 | 6 | 2 | In his own words, the life our Lord brought | R39 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2106 | as above | His words, as Ephrem quotes them |
-| 3 | 6 | 3 | Ephrem charges that he held our Lord raised souls | R54 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2122 | Edessa, mid-300s | Ephrem: an opponent's charge |
-| 3 | 6 | 4 | Epiphanius, a bishop on Cyprus about 375 | R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11764-11769 | Cyprus, about 375 | Epiphanius: an opponent's charge |
+| 3 | 6 | 3 | Ephrem says Bardaisan erred: he supposed our Lord raised souls | R54 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2122 | Edessa, mid-300s | Ephrem: an opponent's charge |
+| 3 | 6 | 4 | Epiphanius, the bishop on Cyprus | R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11764-11769 | Cyprus, about 375 | Epiphanius: an opponent's charge |
 | 3 | 7 | 1 | Bardaisan also listened to Indian envoys | R112, R113, R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10342-10346, 10366, 10605-10613 | Syria; Porphyry, later 200s | Porphyry: keeper of the words, an outsider |
 | 3 | 7 | 2 | They told him of a statue in a mountain cave | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | India, as the envoys told Bardaisan | No: Bardaisan's own words, kept by Porphyry |
 | 3 | 7 | 3 | It was half man and half woman | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | as above | (carried) |
 | 3 | 7 | 4 | India's holy men, they said, were of two kinds | R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10605-10613 | India, as Bardaisan learned of it | (carried) |
 | 3 | 8 | 1 | Ephrem says Bardaisan made a hundred and fifty | R58 | `npnf213…xml` 11241-11247 | Edessa, as Ephrem tells it | Ephrem: his charge; the sources differ on who made the songs |
-| 3 | 8 | 2 | Sozomen, a historian of the 440s, heard | R74 | `npnf202…xml` 32085-32090 | Osrhoene, before Ephrem, told in the 440s | Sozomen: the sources differ ("it is related") |
+| 3 | 8 | 2 | Sozomen heard | R74 | `npnf202…xml` 32085-32090 | Osrhoene, before Ephrem, told in the 440s | Sozomen: the sources differ ("it is related") |
 | 3 | 8 | 3 | Harmonius put Greek ideas of the soul | R75 | `npnf202…xml` 32091-32094 | as above | Sozomen (carried) |
 | 3 | 9 | 1 | In Sozomen's day the Syrians still often sang | R74, R76 | `npnf202…xml` 32088-32090, 32101-32103 | Syrian churches of Sozomen's day | Sozomen: the Syrians sang Ephrem's odes to Harmonius's measures |
 
@@ -161,3 +165,25 @@ Each point of the review, and each finding the recheck left open.
 | AI-Skeptic 2.8: part 1's phrase said again in part 2 (bar 17) | Changed, in part 1 (part 2 protected) | Christians in every land showed it, keeping Christ's law under any country's laws. | Christians everywhere proved it, they said, by living as Christ taught under whatever laws their country had. | R19, R20 |
 | Recheck note: Avida's words "answered them" point them at his friends | Changed | answered them: | told his teacher: | R8 |
 | Recheck: R61 should add Ephrem's lines on the river | Changed in Research.md | 47017-47018 | 47017-47018; 46944-46946 | R61 |
+
+## The batch review
+
+The era-1 batch review's points for this brief, each with what changed.
+
+| Point | Changed or left | Before | After | Rows |
+|---|---|---|---|---|
+| 1. Part 1, the orphaned quote and "it adds" | Changed | "Wherever we are, we all bear Christ's one name ... we meet together." On certain days, it adds, they went without food. | Philip's book has the circle say: "Wherever we are, we all bear Christ's one name ... we meet together." On certain days, it adds, they went without food. ("it" is now the book named in the opening.) | R19, R24 |
+| 2a. Part 3, the colors and powers | Changed | Light was white, fire red, wind blue and water green, each with its own power. | The first things, he said, each had its own color and power: light was white, fire red, wind blue and water green. (R33's own line: each thing has "its own Power and its own Colour"; Ephrem's remark that the colors came from the Greeks is not held as a row and stays out.) | R33 |
+| 2b. Part 3, the senses (Of Domnus) | Changed | he held that a scent or a voice that reaches us is perceived by all alike. | the same, then: Ephrem answers that people do not all smell or hear alike. (`ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490. The old lines give no meaning of Bardaisan's own beyond the quote; the plain clause says what Ephrem took it to mean and denied. The row is kept, as the plan lists R103.) | R50, R103 |
+| 2c. Part 2, "the beings that harmed one another before the world was made" (the review places it in part 3; it is in part 2) | Changed | A time is coming when the urge to harm, still left in the beings that harmed one another before the world was made, will end, and a new world will bring quiet and peace. | The world's order holds in check the beings that harmed one another before it was made. A time is coming when the urge to harm, still left in them, will end, and a new world will bring quiet and peace. (`anf08…xml` 69009-69018: the order serves "to repress the violence of these beings".) | R22 |
+| 3. Part 1 trails into report (Vologes) | Changed, lightly | Jacob of Edessa, about 700, records a man of Harran who argued about fate with Vologes of Edessa, whom he calls an eloquent man of Bardaisan's school. | About 700, Jacob of Edessa tells of a man of Harran who argued about fate with Vologes of Edessa, an eloquent man, he says, of Bardaisan's school. R94 and R95 are on the plan's part 1 list and stay; Sozomen's "a later historian" is now "in the 440s", and "writing a century later" and "a bishop writing long after" no longer re-introduce Eusebius and Epiphanius as later writers. | R94, R95, R69, R109, R110, R76 |
+| 4. Freedom against fate fades in part 3 | Changed | In Ephrem's own day, he says, Bardaisan's followers made a custom of watching the motions of the heavens and counting the hours. | the same, then: Their teacher had held that a person's choices are free of the stars. (Set beside Ephrem's report with no "yet" or "though": the two lines are the dialogue's teaching and Ephrem's report, and no link between them is claimed.) | R12, R15, R64 |
+| 5. The work leaned on is never named | Changed | One day at Edessa, as Philip, one of the pupils, tells it, some friends were visiting their brother Shemashgram, and their teacher Bardaisan came and found them there. | One day at Edessa, as Philip, one of the pupils, tells it in the Book of the Laws of Countries, some friends were visiting their brother Shemashgram. Their teacher Bardaisan came and found them there. (Title as the Library's S1 and Research.md give it.) | R1, R24 |
+| 6. "Ephrem charges" three times | Changed | Ephrem charges that Bardaisan pictured the moon as a mother and the sun as a father. / Ephrem charges that he held our Lord raised souls rather than bodies. / and, he charges, mixed poison with sweetness for simple people. | As Ephrem tells it, Bardaisan pictured the moon as a mother and the sun as a father. / Ephrem says Bardaisan erred: he supposed our Lord raised souls rather than bodies. / the third sentence now begins "Ephrem says Bardaisan made a hundred and fifty psalms ... and mixed poison with sweetness for simple people", the opening attribution covering it. Every claim stays in Ephrem's voice. | R45, R54, R58 |
+| 7. The "how we know" line | Changed | answered them in prose and verse; most of their own lines survive only inside his refutations. | answered them in prose and verse, quoting their own lines. (Ephrem quoted their hymns: Research.md, Do not say.) | R47, R58, R40, R30 |
+| 8. Spelling | Changed | skilful; practised | skillful; practiced. No other British spelling found in the three parts. | R69, R102 |
+
+### Card touches
+
+- Part 1 sentence on Jacob of Edessa and Vologes (reworded): the same sentence is quoted in `Card_Edits.md` ("Jacob of Edessa, about 700, records a man of Harran ... whom he calls an eloquent man of Bardaisan's school."). The card was not edited.
+- Part 3 "Ephrem charges that he held our Lord raised souls rather than bodies" (now "Ephrem says Bardaisan erred ..."): the card's own words in `bardaisanite-current.card.json` and `Card-Handover.md` say "Ephrem charges that he held our Lord raised souls and not bodies". Not the same sentence, but the same wording; the card was not edited.
