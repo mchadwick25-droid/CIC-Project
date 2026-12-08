@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -37,7 +41,8 @@
     "recheck-teacher": 78444,
     "recheck-seeker": 79654,
     "recheck-skeptic": 77984,
-    "recheck-scholar": 79669
+    "recheck-scholar": 79669,
+    "recheck": 135273
   },
   "reported": {
     "research": 346847,
@@ -60,6 +65,7 @@
     "recheck-teacher": 78444,
     "recheck-seeker": 79654,
     "recheck-skeptic": 77984,
-    "recheck-scholar": 0
+    "recheck-scholar": 0,
+    "recheck": 135273
   }
 }
