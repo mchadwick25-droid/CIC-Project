@@ -21,7 +21,7 @@ Record shares count their own rows (40); brief shares count sentences.
 | Spread; life beside the catholics (outsiders only) | 0 | 4% |
 | What came of them (eight lines, heaviest first: terms for receiving them) | 8 lines | 3%, in part 2 |
 
-Lopsided, said once in part 1: their own words are Novatian's three works, the confessors' letter and later bishops' sayings kept by outsiders; their suffering, spread and generosity come only from outsiders, mostly at Constantinople. The brief gives force room their own words do not, since the record whole holds it, and sends On the Trinity's doctrine to the teaching segment.
+Lopsided, said once in part 1: their own words are Novatian's three works, the confessors' letter and later bishops' sayings; their suffering and spread come only from outsiders, mostly at Constantinople. Force gets room their own words do not give it.
 
 **Whose record this is, and where the brief says so:** Novatian's own for Rome; opponents for the split; Socrates of Constantinople, a friend who asked their presbyter Auxanon, for the later church. Part 1 says so at the Pelargus church, told by their aged presbyter (R93, R95); part 3 where Sozomen alone tells of Sabbatius's oath (R173).
 
@@ -41,7 +41,7 @@ Lopsided, said once in part 1: their own words are Novatian's three works, the c
 
 **Told short:** In Constantinople, before the emperor Theodosius met the heads of every party, the catholic bishop Nectarius sought counsel from the Novatian bishop Agelius. Agelius knew he was no debater, so his reader Sisinnius spoke: ask each side whether it honoured the teachers from before the split. Dying, Agelius named Marcian to follow him, as his people wished, and Sisinnius after. Under Marcian, Sabbatius, a man he had ordained, drew away, grieved that unworthy people shared the sacrament and that churches kept Easter on different days. Marcian called his bishops to Angarum. They made Sabbatius swear never to be a bishop, and ruled that a feast was no reason to split.
 
-**Rows:** R109, R164 (opening); R110, R176; R101, R177, R102 (why the people wanted Marcian); R114, R115, R116, R172; R117, R118; R107, R108, R124; R173, R119 (ending).
+**Rows:** R109, R164 (opening); R110, R176; R101, R177, R102; R114, R115, R116, R172; R117, R118; R107, R108, R124; R173, R119 (ending).
 
 ## Across the brief
 
@@ -69,11 +69,11 @@ Lopsided, said once in part 1: their own words are Novatian's three works, the c
 | On the Trinity's doctrine (R64, R66, R67) | the teaching segment | waiting list |
 | Gregory, Jerome, Basil (R206, R207, R204, R205, R208-R210) | their own entries | yes |
 | The fire that spared the Pelargus church (R146) | a story on this entry's card | no: waiting list |
-| The Pelargus church carried back; shared worship with the catholics; Auxanon and Alexander beaten (R94, R96-R98) | a story on this entry's card | no: waiting list |
-| Their bishops as people: Chrysanthus, Paul, Atticus's regard (R127, R128, R135-R137, R139, R141, R147, R148, R168, R170, R171) | story briefs | no: waiting list |
+| Pelargus carried back; shared worship; Auxanon beaten (R94, R96-R98) | a story on this entry's card | no: waiting list |
+| Their bishops as people (R127, R128, R135-R137, R139, R141, R147, R148, R168, R170, R171) | story briefs | no: waiting list |
 
 **To the card** (a few words each, with rows):
 
-Novatus and Novatian, one or two (R78-R80, R214-R216); three accounts of his ordination (R7-R9); no hope against pardon left to God (R4, R156, R197); Trophimus (R191); the Stoic charge (R192); Phrygian temperance, a guess (R104); Cyzicus (R99, R174, R175); Agelius's start (R114, R177); laws of 413-428 (R150-R152); later canons and Siricius (R154, R155, R211, R212); books against them (R153, R162); On the Trinity's names (R161); Auxanon (R84); wonders (R91, R140, R178); churches taken at Alexandria and Rome (R132-R134); the last notice, in Mauretania (R213); prayer customs (R120); later divisions (R123, R131); the Arcadius notice (R167).
+Novatus or Novatian (R78-R80, R214-R216); his ordination (R7-R9); no hope or pardon left to God (R4, R156, R197); Trophimus (R191); the Stoic charge (R192); Phrygian temperance, a guess (R104); Cyzicus (R99, R174, R175); Agelius's start (R114, R177); laws of 413-428 (R150-R152); later canons and Siricius (R154, R155, R211, R212); books against them (R153, R162); On the Trinity's names (R161); Auxanon (R84); wonders (R91, R140, R178); churches taken at Alexandria and Rome (R132-R134); Mauretania (R213); prayer (R120); later splits (R123, R131); R167.
 
 **Flags for Mark:** None; three parts, at the top.

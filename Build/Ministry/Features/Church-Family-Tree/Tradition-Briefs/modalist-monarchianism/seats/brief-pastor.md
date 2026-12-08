@@ -24,7 +24,7 @@ match: yes
 
 **5. Did the narrator stay a witness?** Kept. Hippolytus's charges in part three are each given as his ("he charges", "he says", "By Hippolytus's account"). The nearest miss is part one's last sentence: "found they had denied the Son and the Holy Spirit" is Epiphanius's verdict, and on one hearing it can sound like the narrator's, since it is the line part one ends on. The paragraph opens on Epiphanius, so I heard it as his report, but only just.
 
-**6. Center.** Yes. Part one's third paragraph says it almost word for word, inside the first minute, and parts two and four of the retelling return to it.
+**6. Center.** Yes. Part one's third paragraph says it almost word for word, inside the first minute, and parts two and three return to it.
 
 | Bar | Sentence | What you heard |
 |---|---|---|

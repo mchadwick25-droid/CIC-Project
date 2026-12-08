@@ -41,4 +41,4 @@ match: yes
 | 12 | Part 3: "Epigonus brought the teaching to Rome..." | The opening is a new name I never heard, not a moment. It did not pull me in like part one's opening did. |
 | 13 | Part 3: "Zephyrinus died about 217, and Callistus became bishop. He then put Sabellius out of the church..." | Part one already told me this. Hearing it again, I thought for a moment it was a second time. |
 | 21 | Part 3: "then went back to the same mire." | "Mire": a hard word for me. I guessed it means something bad, like mud. |
-| 18/20 | Part 3: "Hippolytus's circle", "his circle" | I understood "circle" as his friends, but not sure. |
+| 21 | Part 3: "Hippolytus's circle", "his circle" | I understood "circle" as his friends, but not sure. |
