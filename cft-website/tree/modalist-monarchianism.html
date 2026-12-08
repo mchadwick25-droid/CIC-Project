@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Before the elders</h3><p>Around the year 200, Noetus, a man born at Smyrna, was called before the elders of his church a second time. At the first hearing he had denied the teaching they had heard of. Now, with others gathered around him who held the same, he stood out against them: &quot;What wrong am I doing, then, by giving glory to Christ?&quot;</p><p>The elders answered with their own faith: &quot;We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day, and is at the Father&#039;s right hand, and comes to judge the living and the dead. We say what we have learned.&quot; Then they put him out, and he opened a school.</p><p>His followers held to the single rule of the one God, and to them Christ was that God. The Father himself, then, had been born and had suffered and died to save them, and they would not preach two gods.</p><p>Hippolytus, a teacher at Rome, set down these words in his Against Noetus, and Tertullian at Carthage set down others in his Against Praxeas. Both were opponents, writing in the early 200s to answer the teaching, so we hear its arguments well and its worship and common life hardly at all.</p><p>Tertullian says Praxeas, a man who had spent a short time in prison for the faith, was the first to bring the teaching from Asia to Rome.</p><p>A generation later, about 257, Dionysius, bishop of Alexandria, wrote that the teaching was stirring at Ptolemais, a city of Libya west of Egypt. Athanasius, writing at Alexandria a century later, says some bishops of that region held it, until the Son of God was scarcely preached in their churches. As overseer of those churches, Dionysius sent men to turn them, and when they would not stop, he wrote of the Savior&#039;s human life, so that they could not say the Father had become a son.</p><p>Their opponents called them Noetians and Sabellians, after their best-known teachers, or Patripassians, those who say the Father suffered. Cyprian, bishop of Carthage, set the Patripassians first among the heretics whose baptism he refused in 256. In 344 eastern bishops at Antioch condemned those whom Romans called Patripassians and easterners called Sabellians. At Aquileia, in north Italy, the creed Rufinus received at his baptism said that the Father cannot be seen and cannot suffer. Those words were added there to shut out anyone who said the Father was born of the Virgin.</p><p>Even so, Epiphanius, a bishop of Cyprus who wrote against them in the 370s, says that many in Mesopotamia and around Rome still held the teaching. They would ask devout believers who did not know the faith in full whether they had one God or three. Some, troubled at once, agreed with them, and Epiphanius counts those who agreed as denying the Son and the Holy Spirit.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · We hold to the monarchy</h3><p>&quot;We hold to the monarchy,&quot; plain believers kept saying early in the 200s: the rule of one God alone. Tertullian, a Christian writer at Carthage who answered them, calls them the simple, not to say the unwise and unlearned, as he puts it. They are always, he says, the greater part of believers, and they took fright when he spoke of the one God&#039;s Son and Spirit in their order.</p><p>They charged Tertullian&#039;s side with preaching two gods, or three, and claimed to be the true worshippers of one God. Their rule of faith, the faith they had been taught, had brought them from the world&#039;s many gods to the one true God. Praxeas&#039;s teaching, which had scattered its seed everywhere, was breaking out again in those years after lying hidden, though Tertullian does not say these believers held it.</p><p>Noetus&#039;s school and those Tertullian answered took from the prophets the word that there is no God beside him. From the Gospel they took Jesus&#039; words that he and the Father are one, and his answer to Philip, that whoever has seen him has seen the Father. Novatian, an elder of the church at Rome in the mid-200s, set out how they reasoned. If God is one and Christ is God, then Christ is the Father, or else two gods are brought in, against the Scriptures.</p><p>Noetus gave the reason underneath it: &quot;Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.&quot;</p><p>Before he was born, they explained, he was rightly called Father, and when it pleased him to be born, he became his own Son. Unseen as Father, he was seen as Son, immortal and mortal at once. To onlookers he called himself the Son, yet to those who could understand, he made no secret that he was the Father. Nothing was too hard, they said, for a God who made a barren woman bear, and a virgin.</p><p>Some, Tertullian says, held that the flesh born of Mary was the Son, and the spirit in him was God, the Father. Others, afraid to speak against the Father, said the Son suffered and the Father suffered with him. At Rome, the followers of a teacher named Cleomenes said that on the cross he gave his spirit to himself, and on the third day raised himself.</p><p>Origen, a teacher in the East, speaks of believers sincerely concerned for their faith, naming none of them, who were afraid of proclaiming two Gods and denied the Son any nature of his own. Dionysius, who led the church of Alexandria in the 260s, answered those who objected that if Father, Son and Spirit were three real, distinct beings, God would be divided.</p><p>Sabellians of the 370s, as Epiphanius of Cyprus set down their teaching, spoke of three names in one being, as a person has body, soul and spirit. Or it was like the sun, one sun that gives light, gives warmth and has its round shape: the shape the Father, the light the Son, the warmth the Spirit. The Son was sent once, at a set time, like a ray, and after his saving work he was taken back into heaven, as a ray runs back into the sun.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · Rome, under Zephyrinus</h3><p>At Rome, in the time of Zephyrinus, bishop from about 199 until about 217, people came to the school of Cleomenes to become his disciples. Hippolytus, who taught there, calls Cleomenes a stranger to the church in his way of life and habits. He says the teaching Cleomenes upheld had been brought to Rome by Epigonus. Tertullian, at Carthage, names Praxeas instead.</p><p>Hippolytus fought the school and the bishops of Rome alike, and he is the one witness to what followed. In his telling, gain won Zephyrinus over, and the bishop let those who came to Cleomenes alone. Then, he says, Zephyrinus was drawn into the same views, with Callistus as his adviser.</p><p>Hippolytus says that as the school grew stronger, his circle argued with its people again and again, and made them admit they were wrong. They held to that only a short while and then, as he puts it, went back to wallow in the same mud.</p><p>At Callistus&#039;s urging, Zephyrinus spoke to the people: &quot;I know one God, Christ Jesus, and besides him no other who was born and could suffer.&quot; At another time he said it was the Son who died, and the Father did not. By Hippolytus&#039;s account, the bishop kept the people in constant uproar.</p><p>Sabellius held to Cleomenes&#039;s teaching, and he listened when Hippolytus and his circle warned him. But alone with Callistus, Hippolytus writes, Sabellius was won back to it.</p><p>Zephyrinus died about 217, and Callistus became bishop. He then put Sabellius out of the church, as one who did not hold the right faith. Hippolytus thought Callistus feared him, and did it to clear his own name among the churches.</p><p>Sabellius, Hippolytus reports, often accused Callistus of leaving the faith he first held, and Callistus called Hippolytus&#039;s circle worshippers of two gods.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“What wrong am I doing, then, by giving glory to Christ?”<br><span class="source-type">As printed</span><br>“What evil, then, am I doing in glorifying Christ?”<br><span class="source-note">Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek is held only in a damaged scan (Lagarde, line 3196, where the word for glorifying is misread), so the English prints alone. The rendering says wrong where the English says evil, for the Greek word for harm done.</span></li><li><span class="source-type">In our modern English</span><br>“We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day, and is at the Father&#039;s right hand, and comes to judge the living and the dead. We say what we have learned.”<br><span class="source-type">As printed</span><br>“We too know in truth one God; we know Christ; we know that the Son suffered even as He suffered, and died even as He died, and rose again on the third day, and is at the right hand of the Father, and cometh to judge the living and the dead. And these things which we have learned we allege.”<br><span class="source-note">Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek is held only in a damaged scan (Lagarde, lines 3196-3201), so the English prints alone. The modern rendering gives every clause of the print.</span></li><li><span class="source-type">In our modern English</span><br>“We hold to the monarchy,”<br><span class="source-type">As printed</span><br>“We, say they, maintain the Monarchy”<br><span class="source-note">Tertullian, Against Praxeas 3, tr. in Ante-Nicene Fathers 3</span><br><span class="source-note">The English print adds in brackets that monarchy means the sole government of God. In the Latin print the quoted words stand between marks the scan reads as single quotation marks, with a stray mark after tenemus.</span></li><li><span class="source-type">In our modern English</span><br>“Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.”<br><span class="source-type">As printed</span><br>“I am under necessity, he says, since one is acknowledged, to make this One the subject of suffering. For Christ was God, and suffered on account of us, being Himself the Father, that He might be able also to save us.”<br><span class="source-note">Hippolytus, Against Noetus 2, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek of Against Noetus is held only in a damaged scan (Lagarde, lines 3246-3251), so the English prints alone. The modern rendering was made from the Greek and read against this English. The words he says are Hippolytus&#039;s, giving the reasoning of Noetus and his followers; the print gives it after the passage on the first hearings and not as said at them.</span></li><li><span class="source-type">In our modern English</span><br>“I know one God, Christ Jesus, and besides him no other who was born and could suffer.”<br><span class="source-type">As printed</span><br>“I know that there is one God, Jesus Christ; nor except Him do I know any other that is begotten and amenable to suffering.”<br><span class="source-note">Hippolytus, Refutation of All Heresies IX 6, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The words are Zephyrinus&#039;s as Hippolytus, his opponent, reports them; no other source gives them. The printed English adds do I know in italics, as the editor&#039;s supply.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Hippolytus, Against Noetus 1, lines 23116-23126 and 23140-23144: a native of Smyrna who lived not very long before; Hippolytus says he taught that Christ was the Father himself, and that the Father himself was born, suffered and died.</li><li>Hippolytus, Against Noetus 1, lines 23152-23154: the elders summoned him before the church and questioned him, and he denied at first that he held such opinions.</li><li>Hippolytus, Refutation IX, lines 13277-13282: Noetus by birth a native of Smyrna; the brief draws on the same passage for Hippolytus as a teacher at Rome who fought the teaching (lines 13302-13308).</li><li>Hippolytus, Against Noetus 1, lines 23154-23161 and 23176-23189: Noetus gathered others of the same mind and wished to teach it openly; the texts and the reasoning they gave for keeping God one and giving Christ the glory of God.</li><li>Hippolytus, Against Noetus 2, lines 23214-23217: the reasoning of Noetus and his followers, given with the words he says.</li><li>Hippolytus, Against Noetus 1, lines 23159-23175: the second hearing; Noetus asks what wrong he is doing in glorifying Christ; the elders answer and put him out of the church.</li><li>Hippolytus, Refutation IX, lines 13280-13285: Epigonus, minister and pupil of Noetus, spread the teaching at Rome, and Cleomenes strengthened it.</li><li>Hippolytus, Refutation IX, lines 13285-13300: Zephyrinus let it spread and then held it, with Callistus as his adviser.</li><li>Hippolytus, Refutation IX, lines 13816-13821 and 13609-13618: after Zephyrinus died, Callistus put Sabellius out as not holding orthodox opinions, from fear of Hippolytus and to clear himself of the charge.</li><li>Tertullian, Against Praxeas 3, lines 51162-51177, with the Latin at Kroymann lines 11823-11834: the simple believers, always the greater part, startled by the Three in One; they say he preaches two gods and three, and say they hold to the monarchy.</li><li>Tertullian, Against Praxeas 10, lines 51647-51651, with the Latin at Kroymann lines 12284-12286: Tertullian&#039;s name for them, Monarchiani in the Latin.</li><li>Eusebius, Church History VII.5-6, lines 39406-39407, 39435-39436 and 39476-39477, with Cyprian, Epistle 81, lines 41143-41153 and 41184-41185: Dionysius writes to Xystus of Rome, Xystus followed Stephen, and Cyprian tells of Xystus&#039;s death under the persecution of Valerian; the letter falls in the late 250s.</li><li>Eusebius, Church History VII.6, lines 39512-39520: the teaching now stirred up at Ptolemais in the Pentapolis, called impious and full of unbelief about the Only Begotten Son; communications from both sides came to Dionysius, and he wrote letters.</li><li>Augustine, On Heresies 41, lines 1745-1759: the Noetians hardly known by anyone, the Sabellians on many lips, and one sect with many names taken from the men best known in it.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Hippolytus, Novatian and Cyprian, Against the Heresy of One Noetus, Refutation of All Heresies IX and X, Novatian On the Trinity and Cyprian Letter 72, in English</li><li>Hippolytus, Against Noetus, in Greek (Lagarde, 1858)</li><li>Hippolytus, Refutation of All Heresies IX and X, in Greek (Wendland, 1916)</li><li>Tertullian, Against Praxeas and the work printed as Against All Heresies, in English</li><li>Tertullian, Against Praxeas, in Latin (Kroymann, 1906)</li><li>Novatian, On the Trinity, in Latin (Fausset, 1909)</li><li>Origen, Commentary on John, in English</li><li>Eusebius of Caesarea, Church History V-VII, in English</li><li>Eusebius of Caesarea, Church History VI-X, in Greek (Schwartz, 1908)</li><li>Dionysius of Alexandria, Letters and other remains, in Greek (Feltoe, 1904)</li><li>Athanasius, On the Opinion of Dionysius, Defense of Dionysius, On the Councils with the Long-lined Creed, the Fourth Discourse against the Arians, in English</li><li>Basil of Caesarea, Letters 9, 207, 210, 214 and 236 and On the Holy Spirit, in English</li><li>Epiphanius of Salamis, Panarion 57 and 62, in Greek (Holl, 1922)</li><li>Filastrius of Brescia, Book of Heresies 53-54, in Latin</li><li>Augustine of Hippo, On Heresies 36 and 41, in Latin</li><li>Theodoret of Cyrrhus, Compendium of Heretical Fables II.9, III.2 and III.3, in Greek with a Latin translation</li><li>Optatus of Milevis, Against the Donatists I.9, in English</li><li>Socrates of Constantinople, Church History I.5, in English</li><li>Canon 1 of the first council of Constantinople, in English</li><li>Rufinus of Aquileia, Commentary on the Apostles&#039; Creed, in English</li><li>Niceta of Remesiana, On the Right Faith 2, in Latin (Burn, 1905)</li><li>Epitome of the Chronicle and the Gallic Chronicle of 511, in Latin</li></ul></div><p class="notes-link"><a href="notes/modalist-monarchianism.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="modalist-monarchianism" data-name="Modalist Monarchianism" data-text-sha256="fb21f1f2a54ed6fb9c279d5aa6aeeae15cb4a0bc9d1c3b728a27308b5324ef51" data-paragraphs="23" data-duration="581">
+      <p class="bp-label">The brief · Modalist Monarchianism</p>
+      <audio controls preload="none" src="../audio/tree/modalist-monarchianism.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Before the elders</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="8"><span class="bp-n">2</span><span class="bp-t">We hold to the monarchy</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="16"><span class="bp-n">3</span><span class="bp-t">Rome, under Zephyrinus</span><span class="bp-len"></span></a></li></ol>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Before the elders</h3><p>Around the year 200, Noetus, a man born at Smyrna, was called before the elders of his church a second time. At the first hearing he had denied the teaching they had heard of. Now, with others gathered around him who held the same, he stood out against them: &quot;What wrong am I doing, then, by giving glory to Christ?&quot;</p><p>The elders answered with their own faith: &quot;We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day, and is at the Father&#039;s right hand, and comes to judge the living and the dead. We say what we have learned.&quot; Then they put him out, and he opened a school.</p><p>His followers held to the single rule of the one God, and to them Christ was that God. The Father himself, then, had been born and had suffered and died to save them, and they would not preach two gods.</p><p>Hippolytus, a teacher at Rome, set down these words in his Against Noetus, and Tertullian at Carthage set down others in his Against Praxeas. Both were opponents, writing in the early 200s to answer the teaching, so we hear its arguments well and its worship and common life hardly at all.</p><p>Tertullian says Praxeas, a man who had spent a short time in prison for the faith, was the first to bring the teaching from Asia to Rome.</p><p>A generation later, about 257, Dionysius, bishop of Alexandria, wrote that the teaching was stirring at Ptolemais, a city of Libya west of Egypt. Athanasius, writing at Alexandria a century later, says some bishops of that region held it, until the Son of God was scarcely preached in their churches. As overseer of those churches, Dionysius sent men to turn them, and when they would not stop, he wrote of the Savior&#039;s human life, so that they could not say the Father had become a son.</p><p>Their opponents called them Noetians and Sabellians, after their best-known teachers, or Patripassians, those who say the Father suffered. Cyprian, bishop of Carthage, set the Patripassians first among the heretics whose baptism he refused in 256. In 344 eastern bishops at Antioch condemned those whom Romans called Patripassians and easterners called Sabellians. At Aquileia, in north Italy, the creed Rufinus received at his baptism said that the Father cannot be seen and cannot suffer. Those words were added there to shut out anyone who said the Father was born of the Virgin.</p><p>Even so, Epiphanius, a bishop of Cyprus who wrote against them in the 370s, says that many in Mesopotamia and around Rome still held the teaching. They would ask devout believers who did not know the faith in full whether they had one God or three. Some, troubled at once, agreed with them, and Epiphanius counts those who agreed as denying the Son and the Holy Spirit.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · We hold to the monarchy</h3><p>&quot;We hold to the monarchy,&quot; plain believers kept saying early in the 200s: the rule of one God alone. Tertullian, a Christian writer at Carthage who answered them, calls them the simple, not to say the unwise and unlearned, as he puts it. They are always, he says, the greater part of believers, and they took fright when he spoke of the one God&#039;s Son and Spirit in their order.</p><p>They charged Tertullian&#039;s side with preaching two gods, or three, and claimed to be the true worshippers of one God. Their rule of faith, the faith they had been taught, had brought them from the world&#039;s many gods to the one true God. Praxeas&#039;s teaching, which had scattered its seed everywhere, was breaking out again in those years after lying hidden, though Tertullian does not say these believers held it.</p><p>Noetus&#039;s school and those Tertullian answered took from the prophets the word that there is no God beside him. From the Gospel they took Jesus&#039; words that he and the Father are one, and his answer to Philip, that whoever has seen him has seen the Father. Novatian, an elder of the church at Rome in the mid-200s, set out how they reasoned. If God is one and Christ is God, then Christ is the Father, or else two gods are brought in, against the Scriptures.</p><p>Noetus gave the reason underneath it: &quot;Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.&quot;</p><p>Before he was born, they explained, he was rightly called Father, and when it pleased him to be born, he became his own Son. Unseen as Father, he was seen as Son, immortal and mortal at once. To onlookers he called himself the Son, yet to those who could understand, he made no secret that he was the Father. Nothing was too hard, they said, for a God who made a barren woman bear, and a virgin.</p><p>Some, Tertullian says, held that the flesh born of Mary was the Son, and the spirit in him was God, the Father. Others, afraid to speak against the Father, said the Son suffered and the Father suffered with him. At Rome, the followers of a teacher named Cleomenes said that on the cross he gave his spirit to himself, and on the third day raised himself.</p><p>Origen, a teacher in the East, speaks of believers sincerely concerned for their faith, naming none of them, who were afraid of proclaiming two Gods and denied the Son any nature of his own. Dionysius, who led the church of Alexandria in the 260s, answered those who objected that if Father, Son and Spirit were three real, distinct beings, God would be divided.</p><p>Sabellians of the 370s, as Epiphanius of Cyprus set down their teaching, spoke of three names in one being, as a person has body, soul and spirit. Or it was like the sun, one sun that gives light, gives warmth and has its round shape: the shape the Father, the light the Son, the warmth the Spirit. The Son was sent once, at a set time, like a ray, and after his saving work he was taken back into heaven, as a ray runs back into the sun.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · Rome, under Zephyrinus</h3><p>At Rome, in the time of Zephyrinus, bishop from about 199 until about 217, people came to the school of Cleomenes to become his disciples. Hippolytus, who taught there, calls Cleomenes a stranger to the church in his way of life and habits. He says the teaching Cleomenes upheld had been brought to Rome by Epigonus. Tertullian, at Carthage, names Praxeas instead.</p><p>Hippolytus fought the school and the bishops of Rome alike, and he is the one witness to what followed. In his telling, gain won Zephyrinus over, and the bishop let those who came to Cleomenes alone. Then, he says, Zephyrinus was drawn into the same views, with Callistus as his adviser.</p><p>Hippolytus says that as the school grew stronger, his circle argued with its people again and again, and made them admit they were wrong. They held to that only a short while and then, as he puts it, went back to wallow in the same mud.</p><p>At Callistus&#039;s urging, Zephyrinus spoke to the people: &quot;I know one God, Christ Jesus, and besides him no other who was born and could suffer.&quot; At another time he said it was the Son who died, and the Father did not. By Hippolytus&#039;s account, the bishop kept the people in constant uproar.</p><p>Sabellius held to Cleomenes&#039;s teaching, and he listened when Hippolytus and his circle warned him. But alone with Callistus, Hippolytus writes, Sabellius was won back to it.</p><p>Zephyrinus died about 217, and Callistus became bishop. He then put Sabellius out of the church, as one who did not hold the right faith. Hippolytus thought Callistus feared him, and did it to clear his own name among the churches.</p><p>Sabellius, Hippolytus reports, often accused Callistus of leaving the faith he first held, and Callistus called Hippolytus&#039;s circle worshippers of two gods.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“What wrong am I doing, then, by giving glory to Christ?”<br><span class="source-type">As printed</span><br>“What evil, then, am I doing in glorifying Christ?”<br><span class="source-note">Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek is held only in a damaged scan (Lagarde, line 3196, where the word for glorifying is misread), so the English prints alone. The rendering says wrong where the English says evil, for the Greek word for harm done.</span></li><li><span class="source-type">In our modern English</span><br>“We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day, and is at the Father&#039;s right hand, and comes to judge the living and the dead. We say what we have learned.”<br><span class="source-type">As printed</span><br>“We too know in truth one God; we know Christ; we know that the Son suffered even as He suffered, and died even as He died, and rose again on the third day, and is at the right hand of the Father, and cometh to judge the living and the dead. And these things which we have learned we allege.”<br><span class="source-note">Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek is held only in a damaged scan (Lagarde, lines 3196-3201), so the English prints alone. The modern rendering gives every clause of the print.</span></li><li><span class="source-type">In our modern English</span><br>“We hold to the monarchy,”<br><span class="source-type">As printed</span><br>“We, say they, maintain the Monarchy”<br><span class="source-note">Tertullian, Against Praxeas 3, tr. in Ante-Nicene Fathers 3</span><br><span class="source-note">The English print adds in brackets that monarchy means the sole government of God. In the Latin print the quoted words stand between marks the scan reads as single quotation marks, with a stray mark after tenemus.</span></li><li><span class="source-type">In our modern English</span><br>“Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.”<br><span class="source-type">As printed</span><br>“I am under necessity, he says, since one is acknowledged, to make this One the subject of suffering. For Christ was God, and suffered on account of us, being Himself the Father, that He might be able also to save us.”<br><span class="source-note">Hippolytus, Against Noetus 2, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek of Against Noetus is held only in a damaged scan (Lagarde, lines 3246-3251), so the English prints alone. The modern rendering was made from the Greek and read against this English. The words he says are Hippolytus&#039;s, giving the reasoning of Noetus and his followers; the print gives it after the passage on the first hearings and not as said at them.</span></li><li><span class="source-type">In our modern English</span><br>“I know one God, Christ Jesus, and besides him no other who was born and could suffer.”<br><span class="source-type">As printed</span><br>“I know that there is one God, Jesus Christ; nor except Him do I know any other that is begotten and amenable to suffering.”<br><span class="source-note">Hippolytus, Refutation of All Heresies IX 6, tr. in Ante-Nicene Fathers 5</span><br><span class="source-note">The words are Zephyrinus&#039;s as Hippolytus, his opponent, reports them; no other source gives them. The printed English adds do I know in italics, as the editor&#039;s supply.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Hippolytus, Against Noetus 1, lines 23116-23126 and 23140-23144: a native of Smyrna who lived not very long before; Hippolytus says he taught that Christ was the Father himself, and that the Father himself was born, suffered and died.</li><li>Hippolytus, Against Noetus 1, lines 23152-23154: the elders summoned him before the church and questioned him, and he denied at first that he held such opinions.</li><li>Hippolytus, Refutation IX, lines 13277-13282: Noetus by birth a native of Smyrna; the brief draws on the same passage for Hippolytus as a teacher at Rome who fought the teaching (lines 13302-13308).</li><li>Hippolytus, Against Noetus 1, lines 23154-23161 and 23176-23189: Noetus gathered others of the same mind and wished to teach it openly; the texts and the reasoning they gave for keeping God one and giving Christ the glory of God.</li><li>Hippolytus, Against Noetus 2, lines 23214-23217: the reasoning of Noetus and his followers, given with the words he says.</li><li>Hippolytus, Against Noetus 1, lines 23159-23175: the second hearing; Noetus asks what wrong he is doing in glorifying Christ; the elders answer and put him out of the church.</li><li>Hippolytus, Refutation IX, lines 13280-13285: Epigonus, minister and pupil of Noetus, spread the teaching at Rome, and Cleomenes strengthened it.</li><li>Hippolytus, Refutation IX, lines 13285-13300: Zephyrinus let it spread and then held it, with Callistus as his adviser.</li><li>Hippolytus, Refutation IX, lines 13816-13821 and 13609-13618: after Zephyrinus died, Callistus put Sabellius out as not holding orthodox opinions, from fear of Hippolytus and to clear himself of the charge.</li><li>Tertullian, Against Praxeas 3, lines 51162-51177, with the Latin at Kroymann lines 11823-11834: the simple believers, always the greater part, startled by the Three in One; they say he preaches two gods and three, and say they hold to the monarchy.</li><li>Tertullian, Against Praxeas 10, lines 51647-51651, with the Latin at Kroymann lines 12284-12286: Tertullian&#039;s name for them, Monarchiani in the Latin.</li><li>Eusebius, Church History VII.5-6, lines 39406-39407, 39435-39436 and 39476-39477, with Cyprian, Epistle 81, lines 41143-41153 and 41184-41185: Dionysius writes to Xystus of Rome, Xystus followed Stephen, and Cyprian tells of Xystus&#039;s death under the persecution of Valerian; the letter falls in the late 250s.</li><li>Eusebius, Church History VII.6, lines 39512-39520: the teaching now stirred up at Ptolemais in the Pentapolis, called impious and full of unbelief about the Only Begotten Son; communications from both sides came to Dionysius, and he wrote letters.</li><li>Augustine, On Heresies 41, lines 1745-1759: the Noetians hardly known by anyone, the Sabellians on many lips, and one sect with many names taken from the men best known in it.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Hippolytus, Novatian and Cyprian, Against the Heresy of One Noetus, Refutation of All Heresies IX and X, Novatian On the Trinity and Cyprian Letter 72, in English</li><li>Hippolytus, Against Noetus, in Greek (Lagarde, 1858)</li><li>Hippolytus, Refutation of All Heresies IX and X, in Greek (Wendland, 1916)</li><li>Tertullian, Against Praxeas and the work printed as Against All Heresies, in English</li><li>Tertullian, Against Praxeas, in Latin (Kroymann, 1906)</li><li>Novatian, On the Trinity, in Latin (Fausset, 1909)</li><li>Origen, Commentary on John, in English</li><li>Eusebius of Caesarea, Church History V-VII, in English</li><li>Eusebius of Caesarea, Church History VI-X, in Greek (Schwartz, 1908)</li><li>Dionysius of Alexandria, Letters and other remains, in Greek (Feltoe, 1904)</li><li>Athanasius, On the Opinion of Dionysius, Defense of Dionysius, On the Councils with the Long-lined Creed, the Fourth Discourse against the Arians, in English</li><li>Basil of Caesarea, Letters 9, 207, 210, 214 and 236 and On the Holy Spirit, in English</li><li>Epiphanius of Salamis, Panarion 57 and 62, in Greek (Holl, 1922)</li><li>Filastrius of Brescia, Book of Heresies 53-54, in Latin</li><li>Augustine of Hippo, On Heresies 36 and 41, in Latin</li><li>Theodoret of Cyrrhus, Compendium of Heretical Fables II.9, III.2 and III.3, in Greek with a Latin translation</li><li>Optatus of Milevis, Against the Donatists I.9, in English</li><li>Socrates of Constantinople, Church History I.5, in English</li><li>Canon 1 of the first council of Constantinople, in English</li><li>Rufinus of Aquileia, Commentary on the Apostles&#039; Creed, in English</li><li>Niceta of Remesiana, On the Right Faith 2, in Latin (Burn, 1905)</li><li>Epitome of the Chronicle and the Gallic Chronicle of 511, in Latin</li></ul></div><p class="notes-link"><a href="notes/modalist-monarchianism.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -248,6 +329,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>

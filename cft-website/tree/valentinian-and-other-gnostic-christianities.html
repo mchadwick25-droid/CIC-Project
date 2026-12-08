@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Redeemed from this age</h3><p>Late in the second century, among the followers of Valentinus, a newcomer to their rite of release spoke the words himself. He said he was redeemed, and that he set his soul free from this age and from all things tied to it. The people standing by anointed him with balsam.</p><p>They gave themselves to knowing the Father of all, whom no one knew until the one who alone knew him came and made him known. That knowledge woke a seed from above in a person and set the inner self free. Some held that knowing the Father beyond all words was itself the whole release. And the Father alone, Valentinus taught, makes a heart clean, by visiting it.</p><p>Valentinus came to Rome about 140 and taught there, Irenaeus of Lyon says, until the time of Bishop Anicetus. Tertullian puts him there under a later bishop, and says his circle belonged to the church of Rome until their restless questions got them put out more than once.</p><p>They spoke to crowds of church members, whom they called common, and asked why they were kept at a distance when they believed much the same. They taught the fullness, the realm of powers above, only in private. Tertullian says they told even their own pupils nothing secret until they were sure of them.</p><p>As their opponents Irenaeus and Clement of Alexandria tell it, they called themselves people of spirit, saved by their nature, and left faith and good works to ordinary members. Irenaeus says that Polycarp of Smyrna, coming to Rome, turned many away from these teachers and back to the church.</p><p>Their teaching went on in schools, and Ptolemy&#039;s school grew from Valentinus&#039;s like a bud. They split over what kind of body the Savior had, into an Italian branch and an Eastern one.</p><p>Other groups grew beside them, each named for the founder of its own opinion, as Justin Martyr listed them. Another group, the Naassenes, called themselves Gnostics, people who know, Hippolytus says.</p><p>Constantine&#039;s law against heretics took away the houses where the Valentinians met. In 362 or 363, the emperor Julian wrote that the Arian church at Edessa, proud of its wealth, had attacked the Valentinians, and ordered that church&#039;s funds be given to his soldiers.</p><p>Epiphanius of Salamis, writing about 375, was one of the opponents who kept much of what the Valentinians wrote. He copied out the whole of Ptolemy&#039;s letter to a woman named Flora. Valentinus&#039;s followers, he said, were still left in Egypt. He also told of his youth, when women of a group he calls Gnostics shared their teaching with him. Longing for him, he says, they tried to drag him down, as the chief cook&#039;s wife in Egypt had tried with Joseph. After reading their books, he gave the bishops the names of about eighty members hidden in the church, and they were driven from the city.</p><p>Late in the fourth century, Ambrose, bishop of Milan, wrote that in a country village Valentinians blocked the road as monks walked to a feast singing psalms, and that the monks, enraged by their insolence, burned the Valentinians&#039; temple. In 428, a law forbade the Valentinians to meet or to pray anywhere on Roman soil.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · My good sister Flora</h3><p>In the second century, Ptolemy, of Valentinus&#039;s school, wrote to a woman he called his good sister, Flora. The letter took up the law of Moses, because many people, he said, knew neither the one who gave it nor exactly what it commanded.</p><p>The whole law, he told her, came from three sources: from God, from Moses and from the elders. God&#039;s own part he divided three ways again, and its pure part was the Ten Commandments. The one who gave that part, he argued, was not the devil, and not the Father of all either: he was the craftsman and maker of this world, and could rightly be called just.</p><p>People went wrong about the law, he said, because they did not know the Father of all. Ptolemy wrote: &quot;The only one who knew the Father came, and he alone made him known.&quot; He promised Flora more, if she proved worthy of the teaching that, he said, his people had received from the apostles in turn.</p><p>One of their own books, its writer unknown, told how in the beginning the Father, whom it calls the Self-Father, held all things within himself, unknown. The Valentinians spoke of the fullness, a company of powers above, which they held came forth from the divine.</p><p>Valentinus said this world falls short of the living world above, as a portrait falls short of a living face, and he called its maker the painter. He told how the angels grew afraid of the first man, who spoke greater things than his making allowed, because someone unseen had placed in him a seed of the higher nature.</p><p>Heracleon, known as a friend of Valentinus, wrote on John&#039;s gospel. Where John says that without the Word nothing was made, Heracleon added: nothing of what is in the world and in creation. In the same gospel he saw the Word giving the spiritual their first form, and bringing into light what another had sown.</p><p>To his hearers Valentinus said: &quot;You are immortal from the beginning. You are children of eternal life. You wanted death shared out to you, so that you might spend it and use it up, and death might die in you and through you.&quot;</p><p>Valentinus taught that much in ordinary books is also written in the church of God, and that the law written on the heart is the people of the Beloved, loved and loving him.</p><p>Irenaeus says those from Valentinus called one recent writing of theirs the Gospel of Truth, and no source we hold says who wrote it.</p><p>The Naassenes, a different group, sang a hymn in which Jesus sees a strife of evils wandering the earth and asks the Father to send him. Bearing seals, he will go down through all the ages, open every mystery, and hand on the secrets of the holy way, which they called knowledge.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The inn of the heart</h3><p>Valentinus, a teacher at Rome in the middle of the second century, pictured the human heart as a roadside inn, dug with holes and ruts and often full of dung. Only the Father could make it pure, by driving out every evil spirit. &quot;But when the only good Father visits the heart, it is made holy, and it shines with light.&quot;</p><p>Basilides&#039; school at Alexandria wrote about mastering desire. Basilides taught his followers to love all things, since all belong to the whole, and to lust after nothing and hate nothing. His son Isidore warned against blaming the spirits that cling to the soul. If evil came from them, he said, the worst people could plead that they had been forced and carried away, and had acted against their will. Instead, the reasoning part of a person must rule the lower creatures within.</p><p>On marriage the teachers differed: the Valentinians welcomed it, since the powers above came forth in pairs. Isidore told a man whose thanksgiving had turned into asking, and who kept slipping, to marry. A young, poor or weak man who should not marry was to stay close to a brother, and ask that brother to lay a hand on him when doubt came, so that he would not sin.</p><p>Julius Cassian went further: if God had made men and women for each other, the Lord would not have called eunuchs blessed. He quoted the Lord&#039;s answer to Salome, from the Gospel according to the Egyptians: what she asked would be known when people trampled on the garment of shame, and the two became one, the male with the female, neither male nor female.</p><p>Ptolemy, of Valentinus&#039;s school, wrote of the offerings the Savior wanted: &quot;The Savior told us to bring offerings, but not of animals or of this incense. He meant offerings of spiritual praises and glories and thanksgiving, and of sharing with our neighbors and doing them good.&quot;</p><p>His people kept the outward fast too, he said, because it helps the soul when it is kept with reason, and not from imitation, habit or a set day. It also recalls the true fast, which is to keep from everything evil. Irenaeus of Lyon, who wrote against them, claimed that the most perfect among them ate meat offered to idols and were first at pagan festivals.</p><p>Valentinus wrote a psalm: &quot;I see all things hanging on spirit; I know all things are carried by spirit.&quot; In their rites of release, some baptized into the name of the unknown Father of all, and of truth, the mother of all. Others prepared a bridal room for a spiritual marriage. Others still poured oil and water on the heads of the dying, and taught them to say they were sons of the Father.</p><p>Under persecution, Basilides held that those who suffered had sinned unknowingly in other things. God&#039;s kindness brought them to this good end: they were accused of no adultery or murder, only of being Christians.</p><p>Heracleon, said to have been Valentinus&#039;s friend, saw that most people count only the confession made aloud before the rulers, which even hypocrites can make. &quot;There is a confession made by faith and by the way you live, and there is one made with the voice.&quot; Confession by the voice, he said, is partial; confession by deeds that match faith in Christ is whole.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“The only one who knew the Father came, and he alone made him known.”<br><span class="source-type">As printed</span><br>“ὃν μόνος ἐλθὼν ὁ μόνος εἰδὼς ἐφανέρωσε”<br><span class="source-note">Ptolemy, Letter to Flora, in Epiphanius, Panarion 33.3, ed. Holl</span><br><span class="source-note">The clause before it, through not knowing the Father of all, is on the line above (34162).</span></li><li><span class="source-type">In our modern English</span><br>“You are immortal from the beginning. You are children of eternal life. You wanted death shared out to you, so that you might spend it and use it up, and death might die in you and through you.”<br><span class="source-type">As printed</span><br>“Ye are originally immortal, and children of eternal life, and ye would have death distributed to you, that ye may spend and lavish it, and that death may die in you and by you”<br><span class="source-note">Valentinus, a homily, in Clement of Alexandria, Stromata IV.13, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English. The print names the author Valentinian; the chapter is on Valentinus.</span></li><li><span class="source-type">In our modern English</span><br>“But when the only good Father visits the heart, it is made holy, and it shines with light.”<br><span class="source-type">As printed</span><br>“But when the only good Father visits it, it is sanctified, and gleams with light.”<br><span class="source-note">Valentinus, a letter, in Clement of Alexandria, Stromata II.20, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English. The heart is named in the sentence before it.</span></li><li><span class="source-type">In our modern English</span><br>“The Savior told us to bring offerings, but not of animals or of this incense. He meant offerings of spiritual praises and glories and thanksgiving, and of sharing with our neighbors and doing them good.”<br><span class="source-type">As printed</span><br>“προσφέρειν προσέταξεν ἡμῖν ὁ σωτήρ, ἀλλ᾽ οὐχὶ τὰς δι᾿ ἀλόγων ζῴων ἣ τούτων τῶν ϑυμιαμάτων, ἀλλὰ διὰ πνευματικῶν αἴνων”<br><span class="source-note">Ptolemy, Letter to Flora, in Epiphanius, Panarion 33, ed. Holl</span><br><span class="source-note">The Greek runs on to line 34526, but the scan misreads the next word, καὶ, as Aal at the end of line 34523, so the printed wording is given as far as that. The rest is δοξῶν χαὶ on line 34523 and, after a margin number, εὐχαριστίας χαὶ διὰ τῆς εἰς τοὺς πλησίον χοινωνίας χαὶ εὐποιίας on line 34526.</span></li><li><span class="source-type">In our modern English</span><br>“I see all things hanging on spirit; I know all things are carried by spirit.”<br><span class="source-type">As printed</span><br>“all things suspended in air by spirit, and I perceive all things wafted by spirit”<br><span class="source-note">Valentinus, a psalm, in Hippolytus, Refutation of All Heresies VI.37, English in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek of the second half is held; the first half is garbled in the scan. The English print adds in air.</span></li><li><span class="source-type">In our modern English</span><br>“There is a confession made by faith and by the way you live, and there is one made with the voice.”<br><span class="source-type">As printed</span><br>“that there is a confession by faith and conduct, and one with the voice”<br><span class="source-note">Heracleon, on Luke 12:8-12, in Clement of Alexandria, Stromata IV.9, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Irenaeus of Lyon, Against Heresies, in English</li><li>Justin Martyr, Dialogue with Trypho 35, in English</li><li>Tertullian of Carthage, Against the Valentinians and Prescription Against Heretics, in English</li><li>Tertullian of Carthage, Against the Valentinians, in Latin</li><li>Clement of Alexandria, Stromata, in English with Book III in a Latin version, with the words of Valentinus, Basilides, Isidore, Heracleon and Julius Cassian</li><li>Hippolytus, Refutation of All Heresies, with Cyprian&#039;s Letter to Jubaianus, in English</li><li>Hippolytus, Refutation of All Heresies, in Greek, for Valentinus&#039;s psalm and the Sethians&#039; word for spark</li><li>Origen, Commentary on John, with the words of Heracleon, in English</li><li>Origen, Commentary on John XIII, in Greek</li><li>Origen, Against Celsus V, in English</li><li>Epiphanius of Salamis, Panarion 26, 31 and 33, in Greek, with Ptolemy&#039;s Letter to Flora</li><li>Eusebius of Caesarea, Church History IV to VI, with Hegesippus and Agrippa Castor as he reports them, and Life of Constantine III, in English</li><li>Eusebius of Caesarea, Life of Constantine III, in Greek</li><li>Jerome, Chronicle, his Latin version of Eusebius&#039;s</li><li>Jerome, Lives of Illustrious Men 21 and 33, in English</li><li>Ambrose of Milan, Letter 40, in English</li><li>Julian, Letter 40, to Hecebolius, in English</li><li>Theodosian Code XVI.5.65, in Latin</li><li>Aphrahat, Demonstration III, in Latin</li><li>Ephrem the Syrian, Sermons against Heresies 22, in Latin</li></ul></div><p class="notes-link"><a href="notes/valentinian-and-other-gnostic-christianities.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="valentinian-and-other-gnostic-christianities" data-name="Valentinian &amp; other Gnostic Christianities" data-text-sha256="455d09b7ea4c39d5c44f450d456b5f6200165bab82020c0690f32972462a1752" data-paragraphs="29" data-duration="653">
+      <p class="bp-label">The brief · Valentinian &amp; other Gnostic Christianities</p>
+      <audio controls preload="none" src="../audio/tree/valentinian-and-other-gnostic-christianities.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Redeemed from this age</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="10"><span class="bp-n">2</span><span class="bp-t">My good sister Flora</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="20"><span class="bp-n">3</span><span class="bp-t">The inn of the heart</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Valentinian &amp; other Gnostic Christianities</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="valentinus.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Valentinus</span><span class="bp-lm">Person · at Rome, from Hyginus to Anicetus · audio brief 4:09</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Redeemed from this age</h3><p>Late in the second century, among the followers of Valentinus, a newcomer to their rite of release spoke the words himself. He said he was redeemed, and that he set his soul free from this age and from all things tied to it. The people standing by anointed him with balsam.</p><p>They gave themselves to knowing the Father of all, whom no one knew until the one who alone knew him came and made him known. That knowledge woke a seed from above in a person and set the inner self free. Some held that knowing the Father beyond all words was itself the whole release. And the Father alone, Valentinus taught, makes a heart clean, by visiting it.</p><p>Valentinus came to Rome about 140 and taught there, Irenaeus of Lyon says, until the time of Bishop Anicetus. Tertullian puts him there under a later bishop, and says his circle belonged to the church of Rome until their restless questions got them put out more than once.</p><p>They spoke to crowds of church members, whom they called common, and asked why they were kept at a distance when they believed much the same. They taught the fullness, the realm of powers above, only in private. Tertullian says they told even their own pupils nothing secret until they were sure of them.</p><p>As their opponents Irenaeus and Clement of Alexandria tell it, they called themselves people of spirit, saved by their nature, and left faith and good works to ordinary members. Irenaeus says that Polycarp of Smyrna, coming to Rome, turned many away from these teachers and back to the church.</p><p>Their teaching went on in schools, and Ptolemy&#039;s school grew from Valentinus&#039;s like a bud. They split over what kind of body the Savior had, into an Italian branch and an Eastern one.</p><p>Other groups grew beside them, each named for the founder of its own opinion, as Justin Martyr listed them. Another group, the Naassenes, called themselves Gnostics, people who know, Hippolytus says.</p><p>Constantine&#039;s law against heretics took away the houses where the Valentinians met. In 362 or 363, the emperor Julian wrote that the Arian church at Edessa, proud of its wealth, had attacked the Valentinians, and ordered that church&#039;s funds be given to his soldiers.</p><p>Epiphanius of Salamis, writing about 375, was one of the opponents who kept much of what the Valentinians wrote. He copied out the whole of Ptolemy&#039;s letter to a woman named Flora. Valentinus&#039;s followers, he said, were still left in Egypt. He also told of his youth, when women of a group he calls Gnostics shared their teaching with him. Longing for him, he says, they tried to drag him down, as the chief cook&#039;s wife in Egypt had tried with Joseph. After reading their books, he gave the bishops the names of about eighty members hidden in the church, and they were driven from the city.</p><p>Late in the fourth century, Ambrose, bishop of Milan, wrote that in a country village Valentinians blocked the road as monks walked to a feast singing psalms, and that the monks, enraged by their insolence, burned the Valentinians&#039; temple. In 428, a law forbade the Valentinians to meet or to pray anywhere on Roman soil.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · My good sister Flora</h3><p>In the second century, Ptolemy, of Valentinus&#039;s school, wrote to a woman he called his good sister, Flora. The letter took up the law of Moses, because many people, he said, knew neither the one who gave it nor exactly what it commanded.</p><p>The whole law, he told her, came from three sources: from God, from Moses and from the elders. God&#039;s own part he divided three ways again, and its pure part was the Ten Commandments. The one who gave that part, he argued, was not the devil, and not the Father of all either: he was the craftsman and maker of this world, and could rightly be called just.</p><p>People went wrong about the law, he said, because they did not know the Father of all. Ptolemy wrote: &quot;The only one who knew the Father came, and he alone made him known.&quot; He promised Flora more, if she proved worthy of the teaching that, he said, his people had received from the apostles in turn.</p><p>One of their own books, its writer unknown, told how in the beginning the Father, whom it calls the Self-Father, held all things within himself, unknown. The Valentinians spoke of the fullness, a company of powers above, which they held came forth from the divine.</p><p>Valentinus said this world falls short of the living world above, as a portrait falls short of a living face, and he called its maker the painter. He told how the angels grew afraid of the first man, who spoke greater things than his making allowed, because someone unseen had placed in him a seed of the higher nature.</p><p>Heracleon, known as a friend of Valentinus, wrote on John&#039;s gospel. Where John says that without the Word nothing was made, Heracleon added: nothing of what is in the world and in creation. In the same gospel he saw the Word giving the spiritual their first form, and bringing into light what another had sown.</p><p>To his hearers Valentinus said: &quot;You are immortal from the beginning. You are children of eternal life. You wanted death shared out to you, so that you might spend it and use it up, and death might die in you and through you.&quot;</p><p>Valentinus taught that much in ordinary books is also written in the church of God, and that the law written on the heart is the people of the Beloved, loved and loving him.</p><p>Irenaeus says those from Valentinus called one recent writing of theirs the Gospel of Truth, and no source we hold says who wrote it.</p><p>The Naassenes, a different group, sang a hymn in which Jesus sees a strife of evils wandering the earth and asks the Father to send him. Bearing seals, he will go down through all the ages, open every mystery, and hand on the secrets of the holy way, which they called knowledge.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The inn of the heart</h3><p>Valentinus, a teacher at Rome in the middle of the second century, pictured the human heart as a roadside inn, dug with holes and ruts and often full of dung. Only the Father could make it pure, by driving out every evil spirit. &quot;But when the only good Father visits the heart, it is made holy, and it shines with light.&quot;</p><p>Basilides&#039; school at Alexandria wrote about mastering desire. Basilides taught his followers to love all things, since all belong to the whole, and to lust after nothing and hate nothing. His son Isidore warned against blaming the spirits that cling to the soul. If evil came from them, he said, the worst people could plead that they had been forced and carried away, and had acted against their will. Instead, the reasoning part of a person must rule the lower creatures within.</p><p>On marriage the teachers differed: the Valentinians welcomed it, since the powers above came forth in pairs. Isidore told a man whose thanksgiving had turned into asking, and who kept slipping, to marry. A young, poor or weak man who should not marry was to stay close to a brother, and ask that brother to lay a hand on him when doubt came, so that he would not sin.</p><p>Julius Cassian went further: if God had made men and women for each other, the Lord would not have called eunuchs blessed. He quoted the Lord&#039;s answer to Salome, from the Gospel according to the Egyptians: what she asked would be known when people trampled on the garment of shame, and the two became one, the male with the female, neither male nor female.</p><p>Ptolemy, of Valentinus&#039;s school, wrote of the offerings the Savior wanted: &quot;The Savior told us to bring offerings, but not of animals or of this incense. He meant offerings of spiritual praises and glories and thanksgiving, and of sharing with our neighbors and doing them good.&quot;</p><p>His people kept the outward fast too, he said, because it helps the soul when it is kept with reason, and not from imitation, habit or a set day. It also recalls the true fast, which is to keep from everything evil. Irenaeus of Lyon, who wrote against them, claimed that the most perfect among them ate meat offered to idols and were first at pagan festivals.</p><p>Valentinus wrote a psalm: &quot;I see all things hanging on spirit; I know all things are carried by spirit.&quot; In their rites of release, some baptized into the name of the unknown Father of all, and of truth, the mother of all. Others prepared a bridal room for a spiritual marriage. Others still poured oil and water on the heads of the dying, and taught them to say they were sons of the Father.</p><p>Under persecution, Basilides held that those who suffered had sinned unknowingly in other things. God&#039;s kindness brought them to this good end: they were accused of no adultery or murder, only of being Christians.</p><p>Heracleon, said to have been Valentinus&#039;s friend, saw that most people count only the confession made aloud before the rulers, which even hypocrites can make. &quot;There is a confession made by faith and by the way you live, and there is one made with the voice.&quot; Confession by the voice, he said, is partial; confession by deeds that match faith in Christ is whole.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“The only one who knew the Father came, and he alone made him known.”<br><span class="source-type">As printed</span><br>“ὃν μόνος ἐλθὼν ὁ μόνος εἰδὼς ἐφανέρωσε”<br><span class="source-note">Ptolemy, Letter to Flora, in Epiphanius, Panarion 33.3, ed. Holl</span><br><span class="source-note">The clause before it, through not knowing the Father of all, is on the line above (34162).</span></li><li><span class="source-type">In our modern English</span><br>“You are immortal from the beginning. You are children of eternal life. You wanted death shared out to you, so that you might spend it and use it up, and death might die in you and through you.”<br><span class="source-type">As printed</span><br>“Ye are originally immortal, and children of eternal life, and ye would have death distributed to you, that ye may spend and lavish it, and that death may die in you and by you”<br><span class="source-note">Valentinus, a homily, in Clement of Alexandria, Stromata IV.13, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English. The print names the author Valentinian; the chapter is on Valentinus.</span></li><li><span class="source-type">In our modern English</span><br>“But when the only good Father visits the heart, it is made holy, and it shines with light.”<br><span class="source-type">As printed</span><br>“But when the only good Father visits it, it is sanctified, and gleams with light.”<br><span class="source-note">Valentinus, a letter, in Clement of Alexandria, Stromata II.20, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English. The heart is named in the sentence before it.</span></li><li><span class="source-type">In our modern English</span><br>“The Savior told us to bring offerings, but not of animals or of this incense. He meant offerings of spiritual praises and glories and thanksgiving, and of sharing with our neighbors and doing them good.”<br><span class="source-type">As printed</span><br>“προσφέρειν προσέταξεν ἡμῖν ὁ σωτήρ, ἀλλ᾽ οὐχὶ τὰς δι᾿ ἀλόγων ζῴων ἣ τούτων τῶν ϑυμιαμάτων, ἀλλὰ διὰ πνευματικῶν αἴνων”<br><span class="source-note">Ptolemy, Letter to Flora, in Epiphanius, Panarion 33, ed. Holl</span><br><span class="source-note">The Greek runs on to line 34526, but the scan misreads the next word, καὶ, as Aal at the end of line 34523, so the printed wording is given as far as that. The rest is δοξῶν χαὶ on line 34523 and, after a margin number, εὐχαριστίας χαὶ διὰ τῆς εἰς τοὺς πλησίον χοινωνίας χαὶ εὐποιίας on line 34526.</span></li><li><span class="source-type">In our modern English</span><br>“I see all things hanging on spirit; I know all things are carried by spirit.”<br><span class="source-type">As printed</span><br>“all things suspended in air by spirit, and I perceive all things wafted by spirit”<br><span class="source-note">Valentinus, a psalm, in Hippolytus, Refutation of All Heresies VI.37, English in Ante-Nicene Fathers 5</span><br><span class="source-note">The Greek of the second half is held; the first half is garbled in the scan. The English print adds in air.</span></li><li><span class="source-type">In our modern English</span><br>“There is a confession made by faith and by the way you live, and there is one made with the voice.”<br><span class="source-type">As printed</span><br>“that there is a confession by faith and conduct, and one with the voice”<br><span class="source-note">Heracleon, on Luke 12:8-12, in Clement of Alexandria, Stromata IV.9, English in Ante-Nicene Fathers 2</span><br><span class="source-note">Clement&#039;s Greek is not held, so the wording is made from the printed English.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Irenaeus of Lyon, Against Heresies, in English</li><li>Justin Martyr, Dialogue with Trypho 35, in English</li><li>Tertullian of Carthage, Against the Valentinians and Prescription Against Heretics, in English</li><li>Tertullian of Carthage, Against the Valentinians, in Latin</li><li>Clement of Alexandria, Stromata, in English with Book III in a Latin version, with the words of Valentinus, Basilides, Isidore, Heracleon and Julius Cassian</li><li>Hippolytus, Refutation of All Heresies, with Cyprian&#039;s Letter to Jubaianus, in English</li><li>Hippolytus, Refutation of All Heresies, in Greek, for Valentinus&#039;s psalm and the Sethians&#039; word for spark</li><li>Origen, Commentary on John, with the words of Heracleon, in English</li><li>Origen, Commentary on John XIII, in Greek</li><li>Origen, Against Celsus V, in English</li><li>Epiphanius of Salamis, Panarion 26, 31 and 33, in Greek, with Ptolemy&#039;s Letter to Flora</li><li>Eusebius of Caesarea, Church History IV to VI, with Hegesippus and Agrippa Castor as he reports them, and Life of Constantine III, in English</li><li>Eusebius of Caesarea, Life of Constantine III, in Greek</li><li>Jerome, Chronicle, his Latin version of Eusebius&#039;s</li><li>Jerome, Lives of Illustrious Men 21 and 33, in English</li><li>Ambrose of Milan, Letter 40, in English</li><li>Julian, Letter 40, to Hecebolius, in English</li><li>Theodosian Code XVI.5.65, in Latin</li><li>Aphrahat, Demonstration III, in Latin</li><li>Ephrem the Syrian, Sermons against Heresies 22, in Latin</li></ul></div><p class="notes-link"><a href="notes/valentinian-and-other-gnostic-christianities.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -252,6 +333,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>

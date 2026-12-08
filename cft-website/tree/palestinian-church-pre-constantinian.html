@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Pamphilus, the letter and the edicts</h3><p>At Caesarea in Palestine, Pamphilus, a church elder, shared his possessions with the needy. His dearest friend Eusebius says he excelled all his contemporaries in devotion to the Scriptures. He kept a store of manuscripts, lent copies to anyone who wished to read them, and gave them away, to women as well as men.</p><p>The Christians of Palestine, above all at Caesarea, gave themselves to the Scriptures and to those in need. In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it. Eusebius was a member of the church at Caesarea, and he lived through that persecution.</p><p>Long before that, the bishops of Palestine wrote to the churches about the passover, the Christian feast of the Lord&#039;s death and rising that we call Easter. This was in the time of Victor, bishop of Rome from about 189. Theophilus of Caesarea and Narcissus of Jerusalem presided over their meeting. They said the feast must be kept on the Lord&#039;s day, Sunday, in the way handed down to them from the apostles. &quot;Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do,&quot; they asked at the close.</p><p>At Jerusalem, in Narcissus&#039;s old age, Alexander came from Cappadocia, where he was a bishop, on a journey he had vowed, to learn about the city&#039;s places. The people welcomed him and would not let him leave. A vision at night, Eusebius says, told the most zealous of them to go outside the gates and receive the bishop God had chosen for them. They did so, and with the agreement of the bishops of the neighboring churches, they made Alexander stay.</p><p>In a letter, Alexander sent another church greetings from Narcissus, a hundred and sixteen years old, who prayed beside him and urged them all to be of one mind.</p><p>The people of Jerusalem told how once, at the great vigil before Easter, the oil for the lamps failed while the deacons kept watch. Narcissus told them to draw water and bring it to him, and he prayed over it and had them pour it into the lamps. The water, they said, turned into oil, and many of the brethren kept a little of it as a memento of the wonder.</p><p>At Caesarea, Eusebius says, the bishop Agapius, whom he knew, cared for all the poor with a generous hand.</p><p>In the spring of 303, the emperors&#039; letters went out everywhere ordering the churches torn down and the Scriptures burned. Eusebius says he saw the houses of prayer thrown down to their foundations. He saw the Scriptures burned in the marketplaces, and the shepherds of the churches hiding, or captured and mocked.</p><p>Pamphilus went after the books of Origen, the teacher from Alexandria, at great cost, and copied most of them by his own hand, Jerome says, writing seventy years and more later. In Jerome&#039;s day the copies were still in the library at Caesarea, and he owned twenty-five volumes in Pamphilus&#039;s hand and guarded them with joy. Eusebius listed the books Pamphilus had collected, works of Origen and of other church writers, and drew on the library Alexander had founded at Jerusalem for his history of the church.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The school at Caesarea</h3><p>On his first stay at Caesarea, Origen had not yet settled there or been ordained an elder of the church. Even so, the bishops of Palestine asked him to explain the Scriptures to the people in public. Theoctistus, bishop of Caesarea, and Alexander, bishop of Jerusalem, allowed it. Demetrius, bishop of Alexandria, Origen&#039;s own city, objected that laymen had never before preached in front of bishops. &quot;Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people,&quot; the two bishops answered.</p><p>Gregory, a pupil of Origen who later became a bishop, came to Caesarea bringing his sister to her husband. The governor of Palestine had carried off her husband, a man skilled in law, against his will, to help govern the country. Those were the seeming reasons, Gregory says, but the truer one was to be taught about the Word by Origen, who had come from Alexandria and settled there about 231. Pupils came to him from the district and from other countries.</p><p>Gregory says that love for the Holy Word, and for Origen, the Word&#039;s friend and advocate, took fire in him and his companions. Origen introduced them to every school of Greek philosophy, so that they would be ignorant of no kind of Greek teaching. Then he urged them to hold to none of those schools, and to give themselves to God alone and to the prophets. He explained the prophets to them himself, and Gregory, when he had to leave, called the school a paradise of comfort.</p><p>Julius Africanus, a writer on chronology, wrote to Origen about the story of Susanna. It stands in the Greek book of Daniel and not in the Hebrew, and Origen had cited it. Africanus had once accepted it as genuine, but now he argued that it was no true part of Daniel. In the story, Daniel asks Susanna&#039;s two accusers under which tree they saw her, and answers each with a threat of being sawn or split in two. In Greek, Africanus said, each threat sounds like the tree&#039;s name, but in Hebrew the words are quite distinct.</p><p>&quot;I have struck the blow; now you send back the echo. Answer me, and teach me,&quot; Africanus ended his letter. Origen answered from Nicomedia, where he had spent a few days, that the Greek Daniel is found in every church of Christ. He asked whether they must throw out the copies the churches use and tell the brothers to put away their sacred books.</p><p>Later, in a time of persecution, a defense of Origen was addressed to the confessors, believers who had held to the faith under arrest and were condemned to the mines of Palestine. Photius, reading it centuries later, says Pamphilus, an elder of Caesarea, wrote five of its six books in prison with his friend Eusebius, who wrote the sixth after Pamphilus died. Only its first book survives, in the Latin of Rufinus. It lists nine charges against Origen, the last being that souls pass into animals.</p><p>&quot;The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach,&quot; Pamphilus says of Origen&#039;s rule. Origen, he says, served the church as an elder and lived a strict life. He preached in church almost every day without preparation, and shorthand writers took down his sermons for those to come.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The eight years</h3><p>In the summer of 303, Procopius stood before the governor Flavianus at Caesarea. Procopius was born at Aelia, the Roman name for Jerusalem, and lived at Scythopolis, a city of Palestine. There he read the Scriptures aloud in church, put the reading into Syriac, and laid hands on people to drive out evil spirits. He ate bread and water only, and went two or three days, sometimes a week, without food.</p><p>He told the governor that there is one God, the maker of all things. Ordered to pour out an offering to the four emperors, he quoted a line of Homer: it is not good to have many lords, there is one Lord, one King. He was beheaded, the first martyr of a persecution that went on in Palestine for eight complete years.</p><p>Eusebius, who saw these years at Caesarea, says that many leaders of the country churches readily endured terrible sufferings that first year. Others, numb with fear, gave way at the first blow. Eusebius chooses not to tell of the lust for power, the unlawful ordinations and the quarrels among the confessors, who had stood firm under arrest. He also passes over the innovations that newcomers and troublemakers pushed against what was left of the church, and judges it better to shun the whole account.</p><p>The next year, young men at Caesarea bound their own hands and went to the governor Urbanus, showing what Eusebius calls great zeal for martyrdom. Dionysius, who had given them what they needed to live, was beheaded with them.</p><p>About 307, Pamphilus, who served as an elder at Caesarea, was jailed, and Urbanus first tested him in learning, then tried to force him to sacrifice.</p><p>Meanwhile, Paul, a condemned man, prayed aloud for his fellow Christians, then for the conversion of the Jewish people and of the Samaritans. He prayed for the judge who had condemned him, for the highest rulers, and for the man about to behead him.</p><p>Pamphilus had been in prison two full years when Egyptian believers who had gone with the confessors to the mines of Cilicia were seized at the gates of Caesarea. Eusebius says this was the occasion of martyrdom for him and his fellow prisoners.</p><p>One of the prisoners said that Jerusalem was his homeland, meaning the Jerusalem above that the apostle Paul calls free, our mother. The judge, Eusebius says, thought only of the earth and suspected a city founded against the Romans. Porphyry, a young man of Pamphilus&#039;s household, heard the sentence on his master and cried out from the crowd, asking that their bodies be buried. He was seized, scraped to the bone and burned, and when the flame first reached him he called on Jesus, the Son of God, for help. Pamphilus and the others were put to death at Caesarea in February, about 310.</p><p>In the copper mines of Palestine, a large number of confessors were brought together and boldly built places of worship. Silvanus, a bishop from Gaza, presided over those kept in a place apart, freed from work by age or maiming. Among them was John, a blind Egyptian, who recited portions of the Scriptures from memory before a large congregation, and Eusebius says he was astonished to see it. At the command of the emperor Maximinus, about forty were beheaded in one day at the mines of Phaeno, Silvanus among them.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do,”<br><span class="source-type">As printed</span><br>“Endeavor to send copies of our letter to every church, that we may not furnish occasion to those who easily deceive their souls. We show you indeed that also in Alexandria they keep it on the same day that we do.”<br><span class="source-note">The bishops of Palestine, closing words of their letter on the passover, as Eusebius quotes them, Church History V.25.2, in English</span><br><span class="source-note">Book V of the Church History in Greek is not held, so the rendering is made from the printed English.</span></li><li><span class="source-type">In our modern English</span><br>“Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people,”<br><span class="source-type">As printed</span><br>“ὅπου γοῦν εὑρίσκονται οἱ ἐπιτήδειοι πρὸς τὸ ὠφελεῖν τοὺς ἀδελφούς, καὶ παρακαλοῦνται τῷ λαῷ προσομιλεῖν ὑπὸ τῶν ἁγίων ἐπισκόπων”<br><span class="source-note">Alexander of Jerusalem and Theoctistus of Caesarea to Demetrius, as Eusebius quotes them, Church History VI.19.18, in Greek, ed. Schwartz</span></li><li><span class="source-type">In our modern English</span><br>“I have struck the blow; now you send back the echo. Answer me, and teach me,”<br><span class="source-type">As printed</span><br>“I have struck the blow; do you give the echo; answer, and instruct me.”<br><span class="source-note">Julius Africanus, Letter to Origen, in English</span><br><span class="source-note">Africanus&#039;s Greek is not held, so the rendering is made from the printed English.</span></li><li><span class="source-type">In our modern English</span><br>“The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach,”<br><span class="source-type">As printed</span><br>“illam solam recipiendam et credendam esse veritatem, quae in nullo apostolicis et ecclesiasticis dogmatibus adversatur”<br><span class="source-note">Pamphilus, Apology for Origen, Book I, in Rufinus&#039;s Latin</span><br><span class="source-note">The Latin is Rufinus&#039;s; Pamphilus&#039;s Greek is lost.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Eusebius of Caesarea, Church History and the Martyrs of Palestine (shorter form), in English</li><li>Eusebius of Caesarea, Church History, Books VI to X, and the Martyrs of Palestine, in Greek</li><li>Eusebius of Caesarea, The Passion of Procopius, the first chapter of the longer Martyrs of Palestine, in Latin</li><li>Eusebius of Caesarea, Chronicle, in Jerome&#039;s Latin</li><li>Jerome, Lives of Illustrious Men and Apology against Rufinus, in English</li><li>Jerome, Letter 34 to Marcella, in Latin</li><li>Pamphilus, Apology for Origen, Book I, in Rufinus&#039;s Latin</li><li>Photius, Library 118, on Pamphilus and the Defense of Origen</li><li>Julius Africanus and Origen, Letter to Origen, Origen&#039;s Letter to Africanus and Against Celsus, in English</li><li>Origen, Commentary on John, in English</li><li>Julius Africanus, Epistle to Aristides and fragments of the Chronography, in English</li><li>Gregory Thaumaturgus, Oration and Panegyric addressed to Origen, in English</li><li>Firmilian of Caesarea in Cappadocia, Letter 75 to Cyprian, in Latin</li><li>Firmilian of Caesarea in Cappadocia, Letter 75 to Cyprian, in English</li><li>Epiphanius of Salamis, Panarion 64, in Greek</li><li>Sozomen, Church History V.21, in English</li><li>A Syriac chronicle, in Latin</li></ul></div><p class="notes-link"><a href="notes/palestinian-church-pre-constantinian.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="palestinian-church-pre-constantinian" data-name="The Church of Roman Palestine before Constantine" data-text-sha256="c13ef3380acf05e1779591060b98cf5f290f4fd56ba44a33acfcd4a449e821fb" data-paragraphs="25" data-duration="705">
+      <p class="bp-label">The brief · The Church of Roman Palestine before Constantine</p>
+      <audio controls preload="none" src="../audio/tree/palestinian-church-pre-constantinian.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Pamphilus, the letter and the edicts</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="9"><span class="bp-n">2</span><span class="bp-t">The school at Caesarea</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="16"><span class="bp-n">3</span><span class="bp-t">The eight years</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · The Church of Roman Palestine before Constantine</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="eusebius-of-caesarea.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Eusebius of Caesarea</span><span class="bp-lm">Person · Alive in 303; died after Constantine · audio brief 6:02</span></span></a></li></ul><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Apphianus Seizes the Governor’s Hand</span><span class="bp-lm">Story · listen on this page</span></span></a></li><li><a class="bp-link" href="#story-2"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Africanus Tells Origen the Susanna Story Is Not Genuine</span><span class="bp-lm">Story · listen on this page</span></span></a></li><li><a class="bp-link" href="#story-3"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Pamphilus and the Boy Who Asked for the Bodies</span><span class="bp-lm">Story · listen on this page</span></span></a></li></ul><p class="bp-group">Where it led</p><ul class="bp-links"><li><a class="bp-link" href="jerusalem-liturgical-pilgrimage-christianity.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Jerusalem Liturgical-Pilgrimage Christianity</span><span class="bp-lm">Tradition · c. 325-450 · what this one became · audio brief 1:31</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Pamphilus, the letter and the edicts</h3><p>At Caesarea in Palestine, Pamphilus, a church elder, shared his possessions with the needy. His dearest friend Eusebius says he excelled all his contemporaries in devotion to the Scriptures. He kept a store of manuscripts, lent copies to anyone who wished to read them, and gave them away, to women as well as men.</p><p>The Christians of Palestine, above all at Caesarea, gave themselves to the Scriptures and to those in need. In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it. Eusebius was a member of the church at Caesarea, and he lived through that persecution.</p><p>Long before that, the bishops of Palestine wrote to the churches about the passover, the Christian feast of the Lord&#039;s death and rising that we call Easter. This was in the time of Victor, bishop of Rome from about 189. Theophilus of Caesarea and Narcissus of Jerusalem presided over their meeting. They said the feast must be kept on the Lord&#039;s day, Sunday, in the way handed down to them from the apostles. &quot;Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do,&quot; they asked at the close.</p><p>At Jerusalem, in Narcissus&#039;s old age, Alexander came from Cappadocia, where he was a bishop, on a journey he had vowed, to learn about the city&#039;s places. The people welcomed him and would not let him leave. A vision at night, Eusebius says, told the most zealous of them to go outside the gates and receive the bishop God had chosen for them. They did so, and with the agreement of the bishops of the neighboring churches, they made Alexander stay.</p><p>In a letter, Alexander sent another church greetings from Narcissus, a hundred and sixteen years old, who prayed beside him and urged them all to be of one mind.</p><p>The people of Jerusalem told how once, at the great vigil before Easter, the oil for the lamps failed while the deacons kept watch. Narcissus told them to draw water and bring it to him, and he prayed over it and had them pour it into the lamps. The water, they said, turned into oil, and many of the brethren kept a little of it as a memento of the wonder.</p><p>At Caesarea, Eusebius says, the bishop Agapius, whom he knew, cared for all the poor with a generous hand.</p><p>In the spring of 303, the emperors&#039; letters went out everywhere ordering the churches torn down and the Scriptures burned. Eusebius says he saw the houses of prayer thrown down to their foundations. He saw the Scriptures burned in the marketplaces, and the shepherds of the churches hiding, or captured and mocked.</p><p>Pamphilus went after the books of Origen, the teacher from Alexandria, at great cost, and copied most of them by his own hand, Jerome says, writing seventy years and more later. In Jerome&#039;s day the copies were still in the library at Caesarea, and he owned twenty-five volumes in Pamphilus&#039;s hand and guarded them with joy. Eusebius listed the books Pamphilus had collected, works of Origen and of other church writers, and drew on the library Alexander had founded at Jerusalem for his history of the church.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The school at Caesarea</h3><p>On his first stay at Caesarea, Origen had not yet settled there or been ordained an elder of the church. Even so, the bishops of Palestine asked him to explain the Scriptures to the people in public. Theoctistus, bishop of Caesarea, and Alexander, bishop of Jerusalem, allowed it. Demetrius, bishop of Alexandria, Origen&#039;s own city, objected that laymen had never before preached in front of bishops. &quot;Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people,&quot; the two bishops answered.</p><p>Gregory, a pupil of Origen who later became a bishop, came to Caesarea bringing his sister to her husband. The governor of Palestine had carried off her husband, a man skilled in law, against his will, to help govern the country. Those were the seeming reasons, Gregory says, but the truer one was to be taught about the Word by Origen, who had come from Alexandria and settled there about 231. Pupils came to him from the district and from other countries.</p><p>Gregory says that love for the Holy Word, and for Origen, the Word&#039;s friend and advocate, took fire in him and his companions. Origen introduced them to every school of Greek philosophy, so that they would be ignorant of no kind of Greek teaching. Then he urged them to hold to none of those schools, and to give themselves to God alone and to the prophets. He explained the prophets to them himself, and Gregory, when he had to leave, called the school a paradise of comfort.</p><p>Julius Africanus, a writer on chronology, wrote to Origen about the story of Susanna. It stands in the Greek book of Daniel and not in the Hebrew, and Origen had cited it. Africanus had once accepted it as genuine, but now he argued that it was no true part of Daniel. In the story, Daniel asks Susanna&#039;s two accusers under which tree they saw her, and answers each with a threat of being sawn or split in two. In Greek, Africanus said, each threat sounds like the tree&#039;s name, but in Hebrew the words are quite distinct.</p><p>&quot;I have struck the blow; now you send back the echo. Answer me, and teach me,&quot; Africanus ended his letter. Origen answered from Nicomedia, where he had spent a few days, that the Greek Daniel is found in every church of Christ. He asked whether they must throw out the copies the churches use and tell the brothers to put away their sacred books.</p><p>Later, in a time of persecution, a defense of Origen was addressed to the confessors, believers who had held to the faith under arrest and were condemned to the mines of Palestine. Photius, reading it centuries later, says Pamphilus, an elder of Caesarea, wrote five of its six books in prison with his friend Eusebius, who wrote the sixth after Pamphilus died. Only its first book survives, in the Latin of Rufinus. It lists nine charges against Origen, the last being that souls pass into animals.</p><p>&quot;The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach,&quot; Pamphilus says of Origen&#039;s rule. Origen, he says, served the church as an elder and lived a strict life. He preached in church almost every day without preparation, and shorthand writers took down his sermons for those to come.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The eight years</h3><p>In the summer of 303, Procopius stood before the governor Flavianus at Caesarea. Procopius was born at Aelia, the Roman name for Jerusalem, and lived at Scythopolis, a city of Palestine. There he read the Scriptures aloud in church, put the reading into Syriac, and laid hands on people to drive out evil spirits. He ate bread and water only, and went two or three days, sometimes a week, without food.</p><p>He told the governor that there is one God, the maker of all things. Ordered to pour out an offering to the four emperors, he quoted a line of Homer: it is not good to have many lords, there is one Lord, one King. He was beheaded, the first martyr of a persecution that went on in Palestine for eight complete years.</p><p>Eusebius, who saw these years at Caesarea, says that many leaders of the country churches readily endured terrible sufferings that first year. Others, numb with fear, gave way at the first blow. Eusebius chooses not to tell of the lust for power, the unlawful ordinations and the quarrels among the confessors, who had stood firm under arrest. He also passes over the innovations that newcomers and troublemakers pushed against what was left of the church, and judges it better to shun the whole account.</p><p>The next year, young men at Caesarea bound their own hands and went to the governor Urbanus, showing what Eusebius calls great zeal for martyrdom. Dionysius, who had given them what they needed to live, was beheaded with them.</p><p>About 307, Pamphilus, who served as an elder at Caesarea, was jailed, and Urbanus first tested him in learning, then tried to force him to sacrifice.</p><p>Meanwhile, Paul, a condemned man, prayed aloud for his fellow Christians, then for the conversion of the Jewish people and of the Samaritans. He prayed for the judge who had condemned him, for the highest rulers, and for the man about to behead him.</p><p>Pamphilus had been in prison two full years when Egyptian believers who had gone with the confessors to the mines of Cilicia were seized at the gates of Caesarea. Eusebius says this was the occasion of martyrdom for him and his fellow prisoners.</p><p>One of the prisoners said that Jerusalem was his homeland, meaning the Jerusalem above that the apostle Paul calls free, our mother. The judge, Eusebius says, thought only of the earth and suspected a city founded against the Romans. Porphyry, a young man of Pamphilus&#039;s household, heard the sentence on his master and cried out from the crowd, asking that their bodies be buried. He was seized, scraped to the bone and burned, and when the flame first reached him he called on Jesus, the Son of God, for help. Pamphilus and the others were put to death at Caesarea in February, about 310.</p><p>In the copper mines of Palestine, a large number of confessors were brought together and boldly built places of worship. Silvanus, a bishop from Gaza, presided over those kept in a place apart, freed from work by age or maiming. Among them was John, a blind Egyptian, who recited portions of the Scriptures from memory before a large congregation, and Eusebius says he was astonished to see it. At the command of the emperor Maximinus, about forty were beheaded in one day at the mines of Phaeno, Silvanus among them.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do,”<br><span class="source-type">As printed</span><br>“Endeavor to send copies of our letter to every church, that we may not furnish occasion to those who easily deceive their souls. We show you indeed that also in Alexandria they keep it on the same day that we do.”<br><span class="source-note">The bishops of Palestine, closing words of their letter on the passover, as Eusebius quotes them, Church History V.25.2, in English</span><br><span class="source-note">Book V of the Church History in Greek is not held, so the rendering is made from the printed English.</span></li><li><span class="source-type">In our modern English</span><br>“Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people,”<br><span class="source-type">As printed</span><br>“ὅπου γοῦν εὑρίσκονται οἱ ἐπιτήδειοι πρὸς τὸ ὠφελεῖν τοὺς ἀδελφούς, καὶ παρακαλοῦνται τῷ λαῷ προσομιλεῖν ὑπὸ τῶν ἁγίων ἐπισκόπων”<br><span class="source-note">Alexander of Jerusalem and Theoctistus of Caesarea to Demetrius, as Eusebius quotes them, Church History VI.19.18, in Greek, ed. Schwartz</span></li><li><span class="source-type">In our modern English</span><br>“I have struck the blow; now you send back the echo. Answer me, and teach me,”<br><span class="source-type">As printed</span><br>“I have struck the blow; do you give the echo; answer, and instruct me.”<br><span class="source-note">Julius Africanus, Letter to Origen, in English</span><br><span class="source-note">Africanus&#039;s Greek is not held, so the rendering is made from the printed English.</span></li><li><span class="source-type">In our modern English</span><br>“The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach,”<br><span class="source-type">As printed</span><br>“illam solam recipiendam et credendam esse veritatem, quae in nullo apostolicis et ecclesiasticis dogmatibus adversatur”<br><span class="source-note">Pamphilus, Apology for Origen, Book I, in Rufinus&#039;s Latin</span><br><span class="source-note">The Latin is Rufinus&#039;s; Pamphilus&#039;s Greek is lost.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Eusebius of Caesarea, Church History and the Martyrs of Palestine (shorter form), in English</li><li>Eusebius of Caesarea, Church History, Books VI to X, and the Martyrs of Palestine, in Greek</li><li>Eusebius of Caesarea, The Passion of Procopius, the first chapter of the longer Martyrs of Palestine, in Latin</li><li>Eusebius of Caesarea, Chronicle, in Jerome&#039;s Latin</li><li>Jerome, Lives of Illustrious Men and Apology against Rufinus, in English</li><li>Jerome, Letter 34 to Marcella, in Latin</li><li>Pamphilus, Apology for Origen, Book I, in Rufinus&#039;s Latin</li><li>Photius, Library 118, on Pamphilus and the Defense of Origen</li><li>Julius Africanus and Origen, Letter to Origen, Origen&#039;s Letter to Africanus and Against Celsus, in English</li><li>Origen, Commentary on John, in English</li><li>Julius Africanus, Epistle to Aristides and fragments of the Chronography, in English</li><li>Gregory Thaumaturgus, Oration and Panegyric addressed to Origen, in English</li><li>Firmilian of Caesarea in Cappadocia, Letter 75 to Cyprian, in Latin</li><li>Firmilian of Caesarea in Cappadocia, Letter 75 to Cyprian, in English</li><li>Epiphanius of Salamis, Panarion 64, in Greek</li><li>Sozomen, Church History V.21, in English</li><li>A Syriac chronicle, in Latin</li></ul></div><p class="notes-link"><a href="notes/palestinian-church-pre-constantinian.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -261,6 +342,300 @@ ol.tl li{margin:0 0 .7rem}
   </div>
 </footer>
 <script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>

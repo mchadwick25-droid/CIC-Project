@@ -140,6 +140,82 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
 <style>
 .feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
@@ -186,7 +262,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · At Shemashgram&#039;s house</h3><p>One day at Edessa, as Philip, one of the pupils, tells it in the Book of the Laws of Countries, some friends were visiting their brother Shemashgram. Their teacher Bardaisan came and found them there. It was his habit to ask what they were talking about and join in. A newcomer among them had a question: if God is one, and made people, and wants them to do as they are told, why did he not make them unable to do wrong?</p><p>The circle around Bardaisan, in the later 100s, answered that God in his kindness chose not to make people that way. He made them free, and by that freedom raised them above many of his creatures, even equal with the angels. Nature and the stars, they held, do not rule what a person chooses. Christians everywhere proved it, they said, by living as Christ taught under whatever laws their country had.</p><p>Philip&#039;s book has the circle say: &quot;Wherever we are, we all bear Christ&#039;s one name: Christians. On one day, the first of the week, we meet together.&quot; On certain days, it adds, they went without food.</p><p>Eusebius, a century later, calls Bardaisan a most skillful debater in Syriac. Bardaisan, he says, wrote dialogues against the followers of Marcion and of other teachers, and his many pupils put his works into Greek. Epiphanius, a bishop on Cyprus about 375, says he was a friend of Abgar, ruler of Edessa. When Apollonius, a companion of the emperor, urged Bardaisan to deny he was a Christian, he refused.</p><p>Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him. Epiphanius says he fell in with Valentinus&#039;s followers only later.</p><p>Bardaisan&#039;s followers sang. In the middle of the 300s Ephrem, the church&#039;s singer at Edessa, answered them in prose and verse, quoting their own lines. Bardaisan&#039;s pupils, Ephrem says, spoke of a Father of Life, and of a Mother who bore a hidden son.</p><p>Ephrem asked why they took their name from a man, when the apostle who taught many nations had named none after himself. He called them Daisanites, after the river Daisan at Edessa, and put it to them: &quot;Are you to be called a Christian, or a Daisanite weed?&quot;</p><p>Sozomen, in the 440s, says Ephrem saw the Syrians charmed by their songs and feared they would take in the teaching too. He learned their meters, the beat and pattern of their poems, and set the church&#039;s teaching to them.</p><p>Rabbula became bishop of Edessa about 412. The Life written to praise him says Bardaisan&#039;s teaching, which had drawn the city&#039;s leading men by the sweetness of his song, flourished until Rabbula fought it. With a peaceful, kindly voice, it says, he pulled their meeting house down to its foundations, carried its furnishings into his church and took even its stones. He worked to persuade the people gently, until, it says, they cursed their own error, and then he baptized them.</p><p>About 500, says their opponent Philoxenus of Mabbug, Bardaisan&#039;s disciples still praised his patience and his answers to everyone. Jacob of Edessa, about 700, tells of a man of Harran who had argued about fate with Vologes of Edessa, an eloquent man, he says, of Bardaisan&#039;s school. Vologes attacked fate, the power the stars were thought to hold, and tried to overturn it with what happens on earth by nature.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · A harp another plays</h3><p>His friends told Avida that if he would only believe, he would come to know everything. Avida, newly joined to Bardaisan&#039;s pupils at Edessa late in the second century, told his teacher: &quot;But I cannot believe unless I am convinced.&quot;</p><p>Bardaisan had already told him it is a good thing to know how to ask questions, but to ask them of the teacher. Now he said Avida was unwilling to believe, like many who have no faith, and turned to speak to those who did believe. He spoke on why God had not made people unable to do wrong. &quot;If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.&quot; They would be like a harp someone else plays.</p><p>In his goodness, he said, God chose otherwise, and gave them freedom.</p><p>Only two commands, Bardaisan said, are set before us: to keep from every wrong we would not want done to ourselves, and to do the right we would be glad to have done to us. Someone poor, sick, old or disabled can still hold back from wrong, and can love, bless, speak the truth and pray for everyone they know. One who is well can also give from what he has, and hold up the sick with his strength. Doing good is even easier than keeping from evil, he held, because the good comes from a person&#039;s own self.</p><p>Bardaisan told his pupils Philip and Baryama that he knew the star-readers called Chaldeans, and others fond of their clever learning, for he had once been one of them. Yet in the things of the mind, he taught, people choose as free people. Some who had lived loose and drunken lives became pure and sober once good counsel reached them.</p><p>Nature governs everyone alike, his circle said, and fate governs each person differently; fate was what the stars were believed to settle. Freedom governs each as he chooses. Freedom can defeat fate and crush it, though not in everything. Freedom is slave to nothing, they added: even one who chooses to serve does so freely.</p><p>The world&#039;s order, they taught, holds in check the beings that harmed one another before it was made. A time is coming when the urge to harm, still left in them, will end, and a new world will bring quiet and peace.</p><p>Their proof of freedom was the laws that each people made for itself with the freedom God gave it. When Philip raised the astrologers&#039; claim that the earth is split into seven zones, Bardaisan called it a trick to spread error, since within each zone many different laws are found. Kings who seize lands abolish the old laws, as the Romans had lately done on taking Arabia, ending even the circumcision its people practiced.</p><p>Christians showed it most: though many and scattered, the circle said, they are called by one name, and no country&#039;s laws keep them from the law of Christ. Christian men in Gaul do not marry men, nor do those in Parthia take two wives, and at Edessa they do not kill wives or sisters who have sinned, but leave them to God&#039;s judgment. Sickness and health, riches and poverty still come to them, since these lie outside a person&#039;s freedom.</p><p>Their stars do not drive them to the wrongs Christ forbade. &quot;They bear sickness, poverty, suffering, and what is counted as disgrace.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · O Teshri, mother of the year</h3><p>At Edessa, in the generation after Bardaisan, a son of his sang to Teshri, the first month of their year, about October. &quot;O Teshri, mother of the year, bring forth for us another Teshri.&quot; Ephrem, a church singer who fought Bardaisan&#039;s followers in the mid-300s, heard a prayer in it. He took it to ask the Mother of Life, the mother figure of their songs, to bear a daughter like herself, who would remain after her.</p><p>Bardaisan had taught that the months were not named for nothing: each name held a hidden meaning, and he began his count with Teshri.</p><p>Ephrem reports that the teacher&#039;s pupils told how something flowed down from the Father of Life. Then the Mother conceived a hidden son, who was called the son of the Living One. In a verse of theirs that Ephrem calls hidden, a woman cries that her God and King has left her alone.</p><p>Their teacher taught that the first things the world was made from each had its own color and power: light was white, fire red, wind blue and water green. A cause arose by chance, he said, and the wind was driven against the fire. The power of God&#039;s first Word stayed in all created things and made everything.</p><p>In a work called Of Domnus, aimed at Plato&#039;s followers, he held that a scent or a voice that reaches us is perceived by all alike. Ephrem answers that people do not all smell or hear alike.</p><p>As Ephrem tells it, Bardaisan pictured the moon as a mother and the sun as a father. Ephrem says that in his own day, Bardaisan&#039;s followers made a custom of watching the motions of the heavens and counting the hours. Their teacher had taught that the stars settle part of each life, but not what a person chooses.</p><p>Bardaisan asked about the body too: our Lord was raised, so why did he not raise all bodies, so that, as their undoing came through Adam, their remaking would come through him? In his own words, the life our Lord brought was that he taught the truth, went up, and brought souls across into the Kingdom. Ephrem says Bardaisan erred: he supposed our Lord raised souls rather than bodies. Epiphanius, the bishop on Cyprus, says he did away with the rising of the dead.</p><p>Bardaisan also listened to Indian envoys who met him in Syria, and Porphyry, a pagan philosopher two generations later, kept what Bardaisan set down. They told him of a statue in a mountain cave, its arms stretched out like a cross. It was half man and half woman, with the sun and moon carved on its breasts. India&#039;s holy men, they said, were of two kinds: the Brahmans, born to their wisdom, and the Samanaeans, who chose it.</p><p>Bardaisan, Ephrem says, made a hundred and fifty psalms, joined hymns to tunes and fitted his words to fixed measures, and mixed poison with sweetness for simple people. Sozomen, a historian of the 440s, heard that Bardaisan&#039;s son Harmonius, schooled in Greek, first set Syriac to meters, a steady beat for each line of a poem. Harmonius put Greek ideas of the soul and the body into his songs.</p><p>In Sozomen&#039;s day the Syrians still often sang Harmonius&#039;s melodies, now carrying Ephrem&#039;s hymns.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Wherever we are, we all bear Christ&#039;s one name: Christians. On one day, the first of the week, we meet together.”<br><span class="source-type">As printed</span><br>“wherever we are, we are all called after the one name of Christ—Christians.  On one day, the first of the week, we assemble ourselves together”<br><span class="source-note">Bardaisan&#039;s circle, Book of the Laws of Countries, told by Philip, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English, checked against Nau&#039;s Latin (lines 53781-53789, 53825). The Syriac is unreadable in the scan held, and Eusebius&#039;s Greek copy lacks these words. The quote stops before the fasting line, where the English (the days of the readings) and the Latin (appointed days) differ.</span></li><li><span class="source-type">In our modern English</span><br>“Are you to be called a Christian, or a Daisanite weed?”<br><span class="source-type">As printed</span><br>“Dicine Christianum an Desanitam zizaniam?”<br><span class="source-note">Ephrem the Syrian, Hymn against Heresies 22, in Nau&#039;s Latin</span><br><span class="source-note">Rendered from the Latin as Nau prints it. The Syriac of Ephrem&#039;s hymn is unreadable in the scan held. The Latin first asks whether it is better and more fitting to be called a Christian or a Marcionite. Daisanite is the Latin&#039;s form of the name.</span></li><li><span class="source-type">In our modern English</span><br>“But I cannot believe unless I am convinced.”<br><span class="source-type">As printed</span><br>“But for my part, I cannot believe unless I be convinced.”<br><span class="source-note">Avida, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English. The Syriac is not held in readable form.</span></li><li><span class="source-type">In our modern English</span><br>“If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.”<br><span class="source-type">As printed</span><br>“if man had been made so, he would not have belonged to himself, but would have been the instrument of him that moved him”<br><span class="source-note">Bardaisan, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English, checked against Nau&#039;s Latin (lines 50122-50126). The Syriac is unreadable in the scan held.</span></li><li><span class="source-type">In our modern English</span><br>“They bear sickness, poverty, suffering, and what is counted as disgrace.”<br><span class="source-type">As printed</span><br>“they submit to sickness and poverty and sufferings and reputed infamies.”<br><span class="source-note">Bardaisan&#039;s circle, the dialogue as Eusebius copied it, Preparation for the Gospel VI.10, tr. E. H. Gifford</span><br><span class="source-note">Rendered from the Greek. The scan prints kai for καί and breaks the last words across lines with a line of noise between, so the Greek is given only as far as νομι-. It reads νομιζομέναις ἀτιμίαις, reputed disgraces, which the brief renders what is counted as disgrace; Gifford&#039;s English reads reputed infamies.</span></li><li><span class="source-type">In our modern English</span><br>“O Teshri, mother of the year, bring forth for us another Teshri.”<br><span class="source-type">As printed</span><br>“O TESHRI, Mother of the year, Produce for us another TESHRI”<br><span class="source-note">Ephrem the Syrian, Prose Refutations, quoting a hymn of Bardaisan&#039;s son, tr. C. W. Mitchell</span><br><span class="source-note">Rendered from Mitchell&#039;s English. The Syriac is held only as F. C. Burkitt&#039;s transliteration into Latin letters, which his own English (lines 2685-2686) renders as the same line. Mitchell&#039;s Produce is set as bring forth, since produce in its modern sense means to manufacture.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Ephrem, Prose Refutations, line 2498: a hymn line of Bardaisan&#039;s son, Teshri the first month, and the Mother of Life asked to bear a daughter; lines 2680–2686, Burkitt&#039;s Syriac in Latin letters and his English; lines 2399–2400 and 2494–2504, the discourse headed Against Mani, which argues against Bardaisan.</li><li>Ephrem, Hymn against Heresies 53, Gwynn&#039;s English, lines 11241–11247, and Benedictus&#039;s Latin, lines 116904–116921: Bardaisan made hymns and tunes and 150 psalms; poison with sweetness; the sick will not choose healthy food.</li><li>Eusebius, Church History IV.30, lines 26633–26639: Bardaisan&#039;s pupils put his works into Greek.</li><li>Sozomen, Church History III.16, lines 32079–32093: Harmonius, the first to put his native tongue to meters; the verses given to choirs; Greek ideas on the soul, the body and rebirth.</li><li>Ephrem, Hymn against Heresies 55, Nau&#039;s Latin, lines 47350–47353: the pupils say something came down from the Father of Life, and the Mother bore a hidden son.</li><li>Ephrem, Hymn against Heresies 22, Nau&#039;s Latin, lines 46984–46991 and 47017–47018, and Benedictus&#039;s Latin, lines 104210–104216 and 104274–104278: why the followers took Bardaisan&#039;s name; the apostle named no nation after himself; Christians or Daisanites.</li><li>Sozomen, Church History III.16, lines 32094–32103: Ephrem fears the Syrians will take in the teaching, studies Harmonius&#039;s meters, and the Syrians sing Ephrem&#039;s songs by the rule of song Harmonius set.</li><li>Chronicle of Edessa, line 145, with the translator&#039;s rule at line 390: Rabbula becomes bishop in the year 723.</li><li>Life of Rabbula, Nau&#039;s Latin, lines 47786–47790 and 47808–47812: the leading men drawn by song, the meeting house pulled down, the furnishings and stones carried off, the return to the church, the baptism.</li><li>Epiphanius, Panarion 56, lines 26325–26328, and Sozomen, lines 32079–32081: Edessa and Osrhoene.</li><li>Mitchell&#039;s note at line 2568: Teshri is October and Marheshwan November, the old Aramaic names of the months.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Ephrem the Syrian, Prose Refutations of Mani, Marcion and Bardaisan, in English</li><li>Ephrem the Syrian, Hymn against Heresies 53, in English, in the introduction to Ephrem</li><li>Ephrem the Syrian, Hymns against Heresies, in Latin</li><li>Ephrem the Syrian, the Life of Rabbula and others, Nau&#039;s gathering, in Latin, of the old witnesses on Bardaisan: Hymns against Heresies 22 and 55, the Life of Rabbula, Philoxenus, Jacob of Edessa, George, bishop of the Arabs, Elias of Nisibis, Epiphanius in Petau&#039;s Latin, and the dialogue</li><li>Eusebius of Caesarea, Church History, Book 4, in English</li><li>Sozomen, Church History, Book 3, in English</li><li>Chronicle of Edessa, in English</li><li>Epiphanius of Salamis, Panarion 56, in Greek</li><li>The Chronicle to 724 and the Chronicle to 846, in Latin</li><li>Jerome, Chronicle, in Jerome&#039;s Latin</li><li>Theodoret of Cyrrhus, Compendium of Heretical Fables I.22, in Greek with a Latin translation</li><li>Epiphanius of Salamis, Panarion 56, in Greek with a Latin translation</li><li>Theodoret of Cyrrhus and Jerome, Church History IV.26, Letter 146 and Lives of Illustrious Men 33, in English</li><li>Hippolytus of Rome, Refutation of All Heresies VI and VII, in English</li><li>The dialogue&#039;s narrator, Philip, a pupil of Bardaisan, Book of the Laws of Countries, the dialogue on fate, in English; the Clementine Recognitions, in English</li><li>Eusebius of Caesarea, Preparation for the Gospel VI.10, in English</li><li>Eusebius of Caesarea, Preparation for the Gospel VI.10, in Greek</li><li>Porphyry, On the Styx and On Abstinence IV.17, in Latin, in a collection of Armenian historians</li><li>Jerome, Against Jovinian II.14, in English</li><li>Jerome, Letter 70, to Magnus, in Latin</li><li>Augustine, On Heresies 35, in Latin</li><li>Philoxenus of Mabbug, Confession of faith, in the Discourses, in English</li><li>John of Ephesus, Lives of the Eastern Saints, in English</li><li>Ibn al-Nadim, The Fihrist on the Daisaniya, in German</li><li>al-Biruni, The Chronology of Ancient Nations, in English</li><li>Michael the Syrian, Chronicle VI.6, in French</li><li>History of Saint Ephrem, in French, printed with the Cause of the Foundation of the Schools</li></ul></div><p class="notes-link"><a href="notes/bardaisanite-current.html">Open the sources and notes for this brief</a></p>
+    <div class="bp" data-brief-id="bardaisanite-current" data-name="Bardaisan and the Bardaisanites" data-text-sha256="dab4bf3b7e730da90f7f6862f42bb63e9253446b4ec7220ed5049f7db4bf3521" data-paragraphs="30" data-duration="724">
+      <p class="bp-label">The brief · Bardaisan and the Bardaisanites</p>
+      <audio controls preload="none" src="../audio/tree/bardaisanite-current.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">At Shemashgram&#039;s house</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="10"><span class="bp-n">2</span><span class="bp-t">A harp another plays</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="20"><span class="bp-n">3</span><span class="bp-t">O Teshri, mother of the year</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Bardaisan and the Bardaisanites</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="bardaisan-of-edessa.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Bardaisan of Edessa</span><span class="bp-lm">Person · born in the 150s, died in the early 220s · audio brief 5:03</span></span></a></li></ul><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Avida Will Not Ask, So Bardaisan Answers Anyway</span><span class="bp-lm">Story · read on this page</span></span></a></li></ul></div>
+    </div>
+    
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · At Shemashgram&#039;s house</h3><p>One day at Edessa, as Philip, one of the pupils, tells it in the Book of the Laws of Countries, some friends were visiting their brother Shemashgram. Their teacher Bardaisan came and found them there. It was his habit to ask what they were talking about and join in. A newcomer among them had a question: if God is one, and made people, and wants them to do as they are told, why did he not make them unable to do wrong?</p><p>The circle around Bardaisan, in the later 100s, answered that God in his kindness chose not to make people that way. He made them free, and by that freedom raised them above many of his creatures, even equal with the angels. Nature and the stars, they held, do not rule what a person chooses. Christians everywhere proved it, they said, by living as Christ taught under whatever laws their country had.</p><p>Philip&#039;s book has the circle say: &quot;Wherever we are, we all bear Christ&#039;s one name: Christians. On one day, the first of the week, we meet together.&quot; On certain days, it adds, they went without food.</p><p>Eusebius, a century later, calls Bardaisan a most skillful debater in Syriac. Bardaisan, he says, wrote dialogues against the followers of Marcion and of other teachers, and his many pupils put his works into Greek. Epiphanius, a bishop on Cyprus about 375, says he was a friend of Abgar, ruler of Edessa. When Apollonius, a companion of the emperor, urged Bardaisan to deny he was a Christian, he refused.</p><p>Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him. Epiphanius says he fell in with Valentinus&#039;s followers only later.</p><p>Bardaisan&#039;s followers sang. In the middle of the 300s Ephrem, the church&#039;s singer at Edessa, answered them in prose and verse, quoting their own lines. Bardaisan&#039;s pupils, Ephrem says, spoke of a Father of Life, and of a Mother who bore a hidden son.</p><p>Ephrem asked why they took their name from a man, when the apostle who taught many nations had named none after himself. He called them Daisanites, after the river Daisan at Edessa, and put it to them: &quot;Are you to be called a Christian, or a Daisanite weed?&quot;</p><p>Sozomen, in the 440s, says Ephrem saw the Syrians charmed by their songs and feared they would take in the teaching too. He learned their meters, the beat and pattern of their poems, and set the church&#039;s teaching to them.</p><p>Rabbula became bishop of Edessa about 412. The Life written to praise him says Bardaisan&#039;s teaching, which had drawn the city&#039;s leading men by the sweetness of his song, flourished until Rabbula fought it. With a peaceful, kindly voice, it says, he pulled their meeting house down to its foundations, carried its furnishings into his church and took even its stones. He worked to persuade the people gently, until, it says, they cursed their own error, and then he baptized them.</p><p>About 500, says their opponent Philoxenus of Mabbug, Bardaisan&#039;s disciples still praised his patience and his answers to everyone. Jacob of Edessa, about 700, tells of a man of Harran who had argued about fate with Vologes of Edessa, an eloquent man, he says, of Bardaisan&#039;s school. Vologes attacked fate, the power the stars were thought to hold, and tried to overturn it with what happens on earth by nature.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · A harp another plays</h3><p>His friends told Avida that if he would only believe, he would come to know everything. Avida, newly joined to Bardaisan&#039;s pupils at Edessa late in the second century, told his teacher: &quot;But I cannot believe unless I am convinced.&quot;</p><p>Bardaisan had already told him it is a good thing to know how to ask questions, but to ask them of the teacher. Now he said Avida was unwilling to believe, like many who have no faith, and turned to speak to those who did believe. He spoke on why God had not made people unable to do wrong. &quot;If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.&quot; They would be like a harp someone else plays.</p><p>In his goodness, he said, God chose otherwise, and gave them freedom.</p><p>Only two commands, Bardaisan said, are set before us: to keep from every wrong we would not want done to ourselves, and to do the right we would be glad to have done to us. Someone poor, sick, old or disabled can still hold back from wrong, and can love, bless, speak the truth and pray for everyone they know. One who is well can also give from what he has, and hold up the sick with his strength. Doing good is even easier than keeping from evil, he held, because the good comes from a person&#039;s own self.</p><p>Bardaisan told his pupils Philip and Baryama that he knew the star-readers called Chaldeans, and others fond of their clever learning, for he had once been one of them. Yet in the things of the mind, he taught, people choose as free people. Some who had lived loose and drunken lives became pure and sober once good counsel reached them.</p><p>Nature governs everyone alike, his circle said, and fate governs each person differently; fate was what the stars were believed to settle. Freedom governs each as he chooses. Freedom can defeat fate and crush it, though not in everything. Freedom is slave to nothing, they added: even one who chooses to serve does so freely.</p><p>The world&#039;s order, they taught, holds in check the beings that harmed one another before it was made. A time is coming when the urge to harm, still left in them, will end, and a new world will bring quiet and peace.</p><p>Their proof of freedom was the laws that each people made for itself with the freedom God gave it. When Philip raised the astrologers&#039; claim that the earth is split into seven zones, Bardaisan called it a trick to spread error, since within each zone many different laws are found. Kings who seize lands abolish the old laws, as the Romans had lately done on taking Arabia, ending even the circumcision its people practiced.</p><p>Christians showed it most: though many and scattered, the circle said, they are called by one name, and no country&#039;s laws keep them from the law of Christ. Christian men in Gaul do not marry men, nor do those in Parthia take two wives, and at Edessa they do not kill wives or sisters who have sinned, but leave them to God&#039;s judgment. Sickness and health, riches and poverty still come to them, since these lie outside a person&#039;s freedom.</p><p>Their stars do not drive them to the wrongs Christ forbade. &quot;They bear sickness, poverty, suffering, and what is counted as disgrace.&quot;</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · O Teshri, mother of the year</h3><p>At Edessa, in the generation after Bardaisan, a son of his sang to Teshri, the first month of their year, about October. &quot;O Teshri, mother of the year, bring forth for us another Teshri.&quot; Ephrem, a church singer who fought Bardaisan&#039;s followers in the mid-300s, heard a prayer in it. He took it to ask the Mother of Life, the mother figure of their songs, to bear a daughter like herself, who would remain after her.</p><p>Bardaisan had taught that the months were not named for nothing: each name held a hidden meaning, and he began his count with Teshri.</p><p>Ephrem reports that the teacher&#039;s pupils told how something flowed down from the Father of Life. Then the Mother conceived a hidden son, who was called the son of the Living One. In a verse of theirs that Ephrem calls hidden, a woman cries that her God and King has left her alone.</p><p>Their teacher taught that the first things the world was made from each had its own color and power: light was white, fire red, wind blue and water green. A cause arose by chance, he said, and the wind was driven against the fire. The power of God&#039;s first Word stayed in all created things and made everything.</p><p>In a work called Of Domnus, aimed at Plato&#039;s followers, he held that a scent or a voice that reaches us is perceived by all alike. Ephrem answers that people do not all smell or hear alike.</p><p>As Ephrem tells it, Bardaisan pictured the moon as a mother and the sun as a father. Ephrem says that in his own day, Bardaisan&#039;s followers made a custom of watching the motions of the heavens and counting the hours. Their teacher had taught that the stars settle part of each life, but not what a person chooses.</p><p>Bardaisan asked about the body too: our Lord was raised, so why did he not raise all bodies, so that, as their undoing came through Adam, their remaking would come through him? In his own words, the life our Lord brought was that he taught the truth, went up, and brought souls across into the Kingdom. Ephrem says Bardaisan erred: he supposed our Lord raised souls rather than bodies. Epiphanius, the bishop on Cyprus, says he did away with the rising of the dead.</p><p>Bardaisan also listened to Indian envoys who met him in Syria, and Porphyry, a pagan philosopher two generations later, kept what Bardaisan set down. They told him of a statue in a mountain cave, its arms stretched out like a cross. It was half man and half woman, with the sun and moon carved on its breasts. India&#039;s holy men, they said, were of two kinds: the Brahmans, born to their wisdom, and the Samanaeans, who chose it.</p><p>Bardaisan, Ephrem says, made a hundred and fifty psalms, joined hymns to tunes and fitted his words to fixed measures, and mixed poison with sweetness for simple people. Sozomen, a historian of the 440s, heard that Bardaisan&#039;s son Harmonius, schooled in Greek, first set Syriac to meters, a steady beat for each line of a poem. Harmonius put Greek ideas of the soul and the body into his songs.</p><p>In Sozomen&#039;s day the Syrians still often sang Harmonius&#039;s melodies, now carrying Ephrem&#039;s hymns.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Wherever we are, we all bear Christ&#039;s one name: Christians. On one day, the first of the week, we meet together.”<br><span class="source-type">As printed</span><br>“wherever we are, we are all called after the one name of Christ—Christians.  On one day, the first of the week, we assemble ourselves together”<br><span class="source-note">Bardaisan&#039;s circle, Book of the Laws of Countries, told by Philip, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English, checked against Nau&#039;s Latin (lines 53781-53789, 53825). The Syriac is unreadable in the scan held, and Eusebius&#039;s Greek copy lacks these words. The quote stops before the fasting line, where the English (the days of the readings) and the Latin (appointed days) differ.</span></li><li><span class="source-type">In our modern English</span><br>“Are you to be called a Christian, or a Daisanite weed?”<br><span class="source-type">As printed</span><br>“Dicine Christianum an Desanitam zizaniam?”<br><span class="source-note">Ephrem the Syrian, Hymn against Heresies 22, in Nau&#039;s Latin</span><br><span class="source-note">Rendered from the Latin as Nau prints it. The Syriac of Ephrem&#039;s hymn is unreadable in the scan held. The Latin first asks whether it is better and more fitting to be called a Christian or a Marcionite. Daisanite is the Latin&#039;s form of the name.</span></li><li><span class="source-type">In our modern English</span><br>“But I cannot believe unless I am convinced.”<br><span class="source-type">As printed</span><br>“But for my part, I cannot believe unless I be convinced.”<br><span class="source-note">Avida, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English. The Syriac is not held in readable form.</span></li><li><span class="source-type">In our modern English</span><br>“If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.”<br><span class="source-type">As printed</span><br>“if man had been made so, he would not have belonged to himself, but would have been the instrument of him that moved him”<br><span class="source-note">Bardaisan, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)</span><br><span class="source-note">Rendered from Pratten&#039;s English, checked against Nau&#039;s Latin (lines 50122-50126). The Syriac is unreadable in the scan held.</span></li><li><span class="source-type">In our modern English</span><br>“They bear sickness, poverty, suffering, and what is counted as disgrace.”<br><span class="source-type">As printed</span><br>“they submit to sickness and poverty and sufferings and reputed infamies.”<br><span class="source-note">Bardaisan&#039;s circle, the dialogue as Eusebius copied it, Preparation for the Gospel VI.10, tr. E. H. Gifford</span><br><span class="source-note">Rendered from the Greek. The scan prints kai for καί and breaks the last words across lines with a line of noise between, so the Greek is given only as far as νομι-. It reads νομιζομέναις ἀτιμίαις, reputed disgraces, which the brief renders what is counted as disgrace; Gifford&#039;s English reads reputed infamies.</span></li><li><span class="source-type">In our modern English</span><br>“O Teshri, mother of the year, bring forth for us another Teshri.”<br><span class="source-type">As printed</span><br>“O TESHRI, Mother of the year, Produce for us another TESHRI”<br><span class="source-note">Ephrem the Syrian, Prose Refutations, quoting a hymn of Bardaisan&#039;s son, tr. C. W. Mitchell</span><br><span class="source-note">Rendered from Mitchell&#039;s English. The Syriac is held only as F. C. Burkitt&#039;s transliteration into Latin letters, which his own English (lines 2685-2686) renders as the same line. Mitchell&#039;s Produce is set as bring forth, since produce in its modern sense means to manufacture.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Ephrem, Prose Refutations, line 2498: a hymn line of Bardaisan&#039;s son, Teshri the first month, and the Mother of Life asked to bear a daughter; lines 2680–2686, Burkitt&#039;s Syriac in Latin letters and his English; lines 2399–2400 and 2494–2504, the discourse headed Against Mani, which argues against Bardaisan.</li><li>Ephrem, Hymn against Heresies 53, Gwynn&#039;s English, lines 11241–11247, and Benedictus&#039;s Latin, lines 116904–116921: Bardaisan made hymns and tunes and 150 psalms; poison with sweetness; the sick will not choose healthy food.</li><li>Eusebius, Church History IV.30, lines 26633–26639: Bardaisan&#039;s pupils put his works into Greek.</li><li>Sozomen, Church History III.16, lines 32079–32093: Harmonius, the first to put his native tongue to meters; the verses given to choirs; Greek ideas on the soul, the body and rebirth.</li><li>Ephrem, Hymn against Heresies 55, Nau&#039;s Latin, lines 47350–47353: the pupils say something came down from the Father of Life, and the Mother bore a hidden son.</li><li>Ephrem, Hymn against Heresies 22, Nau&#039;s Latin, lines 46984–46991 and 47017–47018, and Benedictus&#039;s Latin, lines 104210–104216 and 104274–104278: why the followers took Bardaisan&#039;s name; the apostle named no nation after himself; Christians or Daisanites.</li><li>Sozomen, Church History III.16, lines 32094–32103: Ephrem fears the Syrians will take in the teaching, studies Harmonius&#039;s meters, and the Syrians sing Ephrem&#039;s songs by the rule of song Harmonius set.</li><li>Chronicle of Edessa, line 145, with the translator&#039;s rule at line 390: Rabbula becomes bishop in the year 723.</li><li>Life of Rabbula, Nau&#039;s Latin, lines 47786–47790 and 47808–47812: the leading men drawn by song, the meeting house pulled down, the furnishings and stones carried off, the return to the church, the baptism.</li><li>Epiphanius, Panarion 56, lines 26325–26328, and Sozomen, lines 32079–32081: Edessa and Osrhoene.</li><li>Mitchell&#039;s note at line 2568: Teshri is October and Marheshwan November, the old Aramaic names of the months.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Ephrem the Syrian, Prose Refutations of Mani, Marcion and Bardaisan, in English</li><li>Ephrem the Syrian, Hymn against Heresies 53, in English, in the introduction to Ephrem</li><li>Ephrem the Syrian, Hymns against Heresies, in Latin</li><li>Ephrem the Syrian, the Life of Rabbula and others, Nau&#039;s gathering, in Latin, of the old witnesses on Bardaisan: Hymns against Heresies 22 and 55, the Life of Rabbula, Philoxenus, Jacob of Edessa, George, bishop of the Arabs, Elias of Nisibis, Epiphanius in Petau&#039;s Latin, and the dialogue</li><li>Eusebius of Caesarea, Church History, Book 4, in English</li><li>Sozomen, Church History, Book 3, in English</li><li>Chronicle of Edessa, in English</li><li>Epiphanius of Salamis, Panarion 56, in Greek</li><li>The Chronicle to 724 and the Chronicle to 846, in Latin</li><li>Jerome, Chronicle, in Jerome&#039;s Latin</li><li>Theodoret of Cyrrhus, Compendium of Heretical Fables I.22, in Greek with a Latin translation</li><li>Epiphanius of Salamis, Panarion 56, in Greek with a Latin translation</li><li>Theodoret of Cyrrhus and Jerome, Church History IV.26, Letter 146 and Lives of Illustrious Men 33, in English</li><li>Hippolytus of Rome, Refutation of All Heresies VI and VII, in English</li><li>The dialogue&#039;s narrator, Philip, a pupil of Bardaisan, Book of the Laws of Countries, the dialogue on fate, in English; the Clementine Recognitions, in English</li><li>Eusebius of Caesarea, Preparation for the Gospel VI.10, in English</li><li>Eusebius of Caesarea, Preparation for the Gospel VI.10, in Greek</li><li>Porphyry, On the Styx and On Abstinence IV.17, in Latin, in a collection of Armenian historians</li><li>Jerome, Against Jovinian II.14, in English</li><li>Jerome, Letter 70, to Magnus, in Latin</li><li>Augustine, On Heresies 35, in Latin</li><li>Philoxenus of Mabbug, Confession of faith, in the Discourses, in English</li><li>John of Ephesus, Lives of the Eastern Saints, in English</li><li>Ibn al-Nadim, The Fihrist on the Daisaniya, in German</li><li>al-Biruni, The Chronology of Ancient Nations, in English</li><li>Michael the Syrian, Chronicle VI.6, in French</li><li>History of Saint Ephrem, in French, printed with the Cause of the Foundation of the Schools</li></ul></div><p class="notes-link"><a href="notes/bardaisanite-current.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -262,6 +343,300 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
+    else audio.pause();
+  }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
+    times[1].textContent = d ? span(d) : '';
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
+  audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/notes-sheet.js" defer></script>
 <script src="../assets/feedback.js" defer></script>
