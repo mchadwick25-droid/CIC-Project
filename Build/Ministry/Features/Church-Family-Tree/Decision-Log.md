@@ -8689,3 +8689,7 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 **Found.** The list inside the map card's player already holds the brief's chapters, then Tradition, People and Stories. But on cards built as worlds (Syriac Edessa/Nisibis and the others in `audio/worlds-tree/`), the documented-story and legacy recordings the card plays elsewhere never reach the list: it looks for stories only in `audio/docstories/`. The list scrolls, but on many screens no scroll bar shows.
 
 **Doing.** The list is filled from every recording the card plays, each under a heading that names its kind, with a visible scroll bar. Tested across every card on the map, phone and desktop. It ships in the same pull request as the five briefs.
+
+## 2026-12-08 — The five briefs' recording approved
+
+**Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".
