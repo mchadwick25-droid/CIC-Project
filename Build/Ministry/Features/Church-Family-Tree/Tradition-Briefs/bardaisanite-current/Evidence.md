@@ -241,3 +241,26 @@ The card was not edited. Card lines in `bardaisanite-current.card.json` whose wo
 - The Avida dialogue line ends "turns to speak to those who do believe."; the brief now adds what he spoke on (finding 4).
 - The Avida line "Avida, who has lately joined Bardaisan's pupils"; the brief now says "newly joined" (finding 3). The card keeps R5's own word.
 - The Sozomen line "was the first to put his native tongue to meters and musical laws"; the brief now says "first set Syriac to meters" (finding 11). The card already differed from "fitted".
+
+### The re-listen (Relisten.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Apply 19, check just those (Recommended)." Relisten.md holds 5 findings for this brief; all 5 are applied in the listener's words. Each was set against its rows first; none makes a sentence false or loses a row. Finding 1 splits 2.2.2 in two, so part 2, paragraph 2 now runs to six sentences (2.2.3 is new; the quote and harp lines are now 2.2.4-6). No other sentence moved or split.
+
+| Finding | Before | After | Rows |
+|---|---|---|---|
+| 1. 2.2.2-3: "on why" heard with "believe"; no space before the quote | Now he said Avida was unwilling to believe, like many who have no faith, and turned to speak to those who did believe, on why God had not made people unable to do wrong."If people had been made that way, ... | Now he said Avida was unwilling to believe, like many who have no faith, and turned to speak to those who did believe. He spoke on why God had not made people unable to do wrong. "If people had been made that way, ... (The dialogue: "I will speak to you who do believe, concerning this matter about which he asks", `anf08…xml` 67983-67984; "How is it that God did not so make us that we should not sin", 68006-68007.) | R8, R3 |
+| 2. 3.6.2: "his own day" heard as Bardaisan's | In his own day, Ephrem says, Bardaisan's followers made a custom of watching the motions of the heavens and counting the hours. | Ephrem says that in his own day, Bardaisan's followers made a custom of watching the motions of the heavens and counting the hours. (R64 is Ephrem's charge against the followers of his own time: "Solemne ipsis est corporum observare motus", 47072-47076.) | R64 |
+| 3. 3.8.1: "he" heard as Porphyry | ... and Porphyry, a pagan philosopher two generations later, kept what he set down. | ... and Porphyry, a pagan philosopher two generations later, kept what Bardaisan set down. (R112: "narrabant cum scripto prodidisse" (OCR cum for eum), the envoys told him and he set it down in writing, 10342-10346; R113: "Bardisanes, cujus verba apponam, sic ecribit", Bardaisan writes and Porphyry gives his words, 10366.) | R112, R113 |
+| 4. 3.9.1-3.10.1: "set" four times | ... made a hundred and fifty psalms, set hymns to tunes ... / ... first set Syriac to meters, a set beat for each line of a poem. / ... Harmonius's melodies, now set to Ephrem's hymns. | ... made a hundred and fifty psalms, joined hymns to tunes ... / ... first set Syriac to meters, a steady beat for each line of a poem. / ... Harmonius's melodies, now carrying Ephrem's hymns. ("Joined" is R58's own word: "He fashioned hymns, and joined them with tunes"; "first set Syriac to meters" is kept as the Do not say list words it; R74: "not the precise copies by Harmonius, but the same melodies"; R76: "the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius".) | R58, R74, R76 |
+| 5. 1.5.1: Jerome a bare name | Eusebius and Jerome say he first followed the teacher Valentinus, then turned against him; ... | Eusebius and Jerome, who wrote at Bethlehem about 390, say he first followed the teacher Valentinus, then turned against him; ... (S12: Jerome, Lives of Illustrious Men 33, Bethlehem, 392; R81: "He was at first a follower of Valentinus and afterwards his opponent".) | R72, R81, R110 |
+
+`check_record.py`: exit 0 (its one look, R114 told in the checked brief and not now, stands from the outside review, where the lake went to the card). `check_brief.py`: no hard limit broken; part 2, paragraph 2 now has six sentences against a target of 1 to 4 (a look; it had five before the split).
+
+#### Card touches
+
+The card was not edited. Card lines in `bardaisanite-current.card.json` to look at:
+
+- Jerome, Lives of Illustrious Men 33 (both lines): the note says "Jerome writes in Bethlehem in 392"; the brief now says "about 390". Not untrue, but a reader setting the two side by side sees two dates for one work.
+- The brief's "Eusebius and Jerome, who wrote at Bethlehem about 390" can be heard as placing both at Bethlehem; the card keeps Eusebius in Mesopotamia and Caesarea, early 300s. A reader who has the card may find the brief unclear here.
+- The Avida dialogue line still ends "turns to speak to those who do believe."; the brief now gives what he spoke on in a sentence of its own (as noted at the whole-text listen).
+- The Ephrem line "made hymns and joined them to tunes" now matches the brief's "joined hymns to tunes".
