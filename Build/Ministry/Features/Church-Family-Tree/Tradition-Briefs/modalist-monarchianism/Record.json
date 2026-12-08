@@ -9,6 +9,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -25,7 +29,8 @@
     "seat-scholar": 82667,
     "claims-check": 106279,
     "source-check": 187190,
-    "ai-skeptic": 80743
+    "ai-skeptic": 80743,
+    "recheck": 121686
   },
   "reported": {
     "research": 302609,
@@ -40,6 +45,7 @@
     "seat-scholar": 82667,
     "claims-check": 106279,
     "source-check": 187190,
-    "ai-skeptic": 80743
+    "ai-skeptic": 80743,
+    "recheck": 121686
   }
 }
