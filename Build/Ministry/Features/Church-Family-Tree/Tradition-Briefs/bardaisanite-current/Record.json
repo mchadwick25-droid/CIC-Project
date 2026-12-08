@@ -45,7 +45,8 @@
     "batch-apply-haiku-undone": 118518,
     "batch-apply": 111275,
     "card-sync": 184320,
-    "card-check-2": 118968
+    "card-check-2": 118968,
+    "seam-mend": 129825
   },
   "reported": {
     "research": 319144,
@@ -72,7 +73,8 @@
     "batch-apply-haiku-undone": 118518,
     "batch-apply": 111275,
     "card-sync": 184320,
-    "card-check-2": 118968
+    "card-check-2": 118968,
+    "seam-mend": 129825
   },
   "settled": [
     "outside"
