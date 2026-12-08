@@ -128,7 +128,7 @@ ol.tl li{margin:0 0 .7rem}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
 .top-links{border-bottom:1px solid var(--rule)}
-.site-header .top-links .row{justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
 .top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
 @media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
 .top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
@@ -224,7 +224,6 @@ body.bp-docked{padding-bottom:6.5rem}
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
   <nav class="top-links" aria-label="Site"><div class="row">
-    <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
     <a href="../support.html">Help us grow</a>
     <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
   </div></nav>
