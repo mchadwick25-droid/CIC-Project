@@ -41,7 +41,8 @@
     "source-check": 221948,
     "ai-skeptic": 79407,
     "recheck": 142858,
-    "outside-check": 100896
+    "outside-check": 100896,
+    "apply-choice": 43000
   },
   "reported": {
     "research": 341081,
@@ -60,7 +61,8 @@
     "source-check": 221948,
     "ai-skeptic": 79407,
     "recheck": 142858,
-    "outside-check": 100896
+    "outside-check": 100896,
+    "apply-choice": 43000
   },
   "settled": [
     "outside"
