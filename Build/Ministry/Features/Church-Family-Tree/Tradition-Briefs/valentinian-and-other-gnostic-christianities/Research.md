@@ -333,6 +333,11 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | Valentinus "saw the Logos as a child" as an event | Hippolytus says Valentinus claimed this vision | R19 |
 | "Julian protected the Valentinians" | Julian says the Arian church attacked them, and seized that church's funds for keeping the peace at Edessa; he says nothing for the Valentinians themselves | R110 |
 | "The monks burnt their church because of their insolence" | Ambrose says the monks were "enraged by their insolence"; it is his account | R74 |
+| The initiate redeems his soul "in the name of Christ who lives" | The name he speaks is Iao, "who redeemed his own soul into redemption in Christ who liveth"; the bystanders' "this name" is Iao's | R56 |
+| "Their own words survive only in pieces" | Ptolemy's Letter to Flora survives whole, copied by Epiphanius; the rest survives in pieces | S2 |
+| The law's three parts, "one of them the Ten Commandments" | The whole law is from Moses, from the elders and from God; the Ten Commandments are the pure part of God's own law, in a second split of three | R27 |
+| "A village near Callinicum" | Ambrose says "in some country village"; the tie to Callinicum is the modern editor's | R74 |
+| A Peratic book that "opens with" the voice | Hippolytus says only that the passage "occurs" in one of their books | R94 |
 
 ## Not for the brief
 
