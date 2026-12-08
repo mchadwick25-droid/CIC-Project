@@ -1,0 +1,18 @@
+# Range Maps — Decision Log
+
+Append-only. Numbers never change.
+
+## 2026-12-08 — Exploration with Mark, converged ("converged, auto mode")
+
+1. **The conversation lives in Church in Conversation.** A Church Family Tree page offers card, brief (audio, then video) and search. For a built world, it links out to that world's conversation in Church in Conversation. The Tree gets no conversation engine of its own.
+2. **Questions and the Representative are one experience.** "Ask more questions" is the conversation, not a separate engine. The Tree may add a plain search that generates nothing; what it searches is still open.
+3. **Range, not narrowing.** Mark: "It needs to accurately represent the range of perspectives the tradition holds, by narrowing we skew the testimony." Prepared-answer banks and brief-scoped conversations are not the main approach, because what gets prepared and what gets left out shapes the testimony. The briefs' research may be one input, never the boundary.
+4. **Prepare the range, not the answers.** For each topic, a research pass maps every position the tradition held, with witness, verbatim source lines, confidence and what it must not be stretched to say. The conversation finds the topic and the answer gets the topic's whole map. The honest edge speaks of the evidence ("the sources are silent"), never of what was chosen for coverage.
+5. **How range comes through: both.** The Representative voices the tradition's own disagreements by default; several voices at the table are one step deeper.
+6. **Pilot on one world first: the Scattered Households.** Nothing is linked or rebuilt across the fleet until the pilot's result is judged.
+7. **Topics are Question Repository sub-questions.** Clusters C1, C2, C3, C4, C7, C8, C14 (core beliefs, plus four that test range, finding the topic, holding steady and a baseline).
+8. **The conversation test runs in-session first.** The test runner stands in for the model, at no metered cost. A live run follows only if the in-session result is too close to call, and then only under Mark's named, capped approval.
+9. **Mapping drafts on Opus.** An exception to "Sonnet drafts", ruled by Mark, because mapping is research of the kind the Tree's Opus research step does.
+10. **Order: calibrate before mapping the rest.** C1 (core belief) and C8 (range under strain) are mapped and checked first, for Mark to judge, before the other five clusters are mapped. This follows the pilot's step 3 ("the checks must agree with your verdicts before we trust them on the rest").
+
+Left open, not blocking the pilot: what the Tree's search covers; whether the V7 reading-card test and the offer assembler continue, fold into this work or stop; and the separate question of live conversations running since 2026-10-11 with no passing admission report (flagged to Mark 2026-12-08).

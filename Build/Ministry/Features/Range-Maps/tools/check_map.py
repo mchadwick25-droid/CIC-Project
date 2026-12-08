@@ -1,0 +1,92 @@
+"""Set every quoted run in a range map beside its source file, with no judgment (steps/check.md).
+
+    python tools/check_map.py <map file>
+
+It reads each table whose header has an "own lines" column and a "file and lines" column, and prints:
+
+- `look`   the quoted words are not found at the cited lines (a scan's Greek or Latin may not match letter for letter);
+- `file`   a row names no Library file that exists, or no lines;
+- `rows`   a row id is used twice, or a sub-question has no Positions table.
+
+Exit 1 when any line but `look` is printed. The word matching is the Church Family Tree's own
+(`../Church-Family-Tree/Engine/checks/check_record.py`), so both projects hold quotes to one test.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent.parent / "Church-Family-Tree" / "Engine" / "checks"))
+import check_record as cr  # noqa: E402
+
+SUB = re.compile(r"(?m)^## (C\d+\.S\d+)\b.*$")
+ROW = re.compile(r"^R\d+$")
+
+
+def tables(text: str):
+    """Every table in the text, with the sub-question heading it sits under."""
+    current, rows, out = None, [], []
+    for line in text.splitlines() + [""]:
+        s = line.strip()
+        if s.startswith("|"):
+            if not re.fullmatch(r"\|[\s:|-]+\|?", s):
+                rows.append([c.strip() for c in s.strip("|").split("|")])
+            continue
+        if rows:
+            out.append((current, rows))
+            rows = []
+        if m := SUB.match(line):
+            current = m.group(1)
+    return out
+
+
+def check(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8")
+    cache: dict[Path, list[str]] = {}
+    out: list[str] = []
+    seen: set[str] = set()
+    mapped: set[str] = set()
+    for sub, rows in tables(text):
+        header = [h.lower() for h in rows[0]]
+        words_at = cr.column(header, "own lines")
+        where_at = cr.column(header, "file and lines")
+        if words_at is None or where_at is None:
+            continue
+        if sub:
+            mapped.add(sub)
+        for row in rows[1:]:
+            if not row or not ROW.match(row[0]):
+                continue
+            if row[0] in seen:
+                out.append(f"rows  {row[0]} is used twice")
+            seen.add(row[0])
+            if max(words_at, where_at) >= len(row):
+                out.append(f"rows  {row[0]} has too few cells")
+                continue
+            where = row[where_at]
+            files = [p for name in cr.PATH.findall(where) for p in cr.resolve(name)]
+            if not files or not cr.spans_of(where):
+                out.append(f"file  {row[0]}: no Library file or no lines in \"{where[:70]}\"")
+                continue
+            out += cr.unfound(row[0], row[words_at], files, where, cache)
+    for sub in SUB.findall(text):
+        if sub not in mapped:
+            out.append(f"rows  {sub} has no Positions table")
+    return out
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) != 2:
+        print(__doc__)
+        return 2
+    lines = check(Path(argv[1]))
+    for line in lines:
+        print(line)
+    print(f"{len(lines)} line(s)")
+    return 1 if any(not line.startswith("look") for line in lines) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
