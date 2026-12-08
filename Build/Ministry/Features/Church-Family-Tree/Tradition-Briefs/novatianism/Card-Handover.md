@@ -19,6 +19,12 @@ For the card writer: what this brief's work turned up that the card may not hold
 - Donatus of Salacia received with his people in Mauretania, the last held notice (R213).
 - Prayer customs (R120); later splits (R123, R131); the notice under Arcadius (R167).
 - Arles and Antioch leaning to Novatian (R31, R33); the creed shown in Hebrews (R160); Theodoret on chrism (R157).
+- Novatian's spread in Africa and the East: envoys going house to house, Maximus made bishop at Carthage, the synod at Antioch, the envoys' clamour at Carthage (R28, R30, R34, R189).
+- Cornelius's charge that Novatian made communicants swear never to return to him (R11).
+- From the Roman letter: God merciful yet exacting (R23). Cyprian's charge that they sought to sort tares from wheat (R46). Ambrose's charge that grief at a lost office drove the split (R55).
+- On the Jewish Meats praises its readers for keeping the gospel pure (R69).
+- Sozomen on their numbers under Constantine (R89); strict discipline in Phrygia and Paphlagonia (R103); village bishops in Phrygia (R125); Novatian kept the Western Easter (R105).
+- Nicaea's rule on ranks where a catholic bishop already sat (R87); Sozomen on penance among them (R113).
 
 ## Told elsewhere
 
@@ -38,7 +44,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Basil's terms for receiving them | R208, R209, R210 | basil-of-caesarea | yes |
 | The fire that spared the Pelargus church, and the yearly thanksgiving | R146 | a story on this entry's card | no: waiting list |
 | The Pelargus church carried back under Julian; shared worship with the catholics; Auxanon and Alexander beaten | R94, R96, R97, R98 | a story on this entry's card | no: waiting list |
-| Their later bishops told as people: Sisinnius, Chrysanthus, Paul, and Atticus's regard | R127, R128, R135, R136, R137, R139, R141, R147, R148, R168, R170, R171 | story briefs | no: waiting list |
+| Their later bishops told as people: Sisinnius's learning and dress, Chrysanthus brought back by force, Paul's funeral, Atticus's regard | R127, R128, R135, R136, R147, R148, R168, R170, R171 | story briefs | no: waiting list |
 | Their view of the church as gold among stubble | R57, R58 | the card | yes |
 
 ## Sources this brief stands on
