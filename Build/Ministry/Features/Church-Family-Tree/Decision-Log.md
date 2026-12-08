@@ -8607,3 +8607,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality".
 
 **What changed.** The Haiku hands applying the checkers' words were stopped. The two finished (Modalist, Bardaisan) and the three partly done were undone, back to the briefs as the Opus checks heard them. Opus hands now apply the checkers' words, hearing each changed sentence in context, and do Valentinian's part 3 mend. Whether this becomes the engine's standing rule (`steps/` name Haiku for applying choices and Sonnet for the author) is a change order for Mark.
+
+## 2026-12-08 — Valentinian: the part 3 check (Mark)
+
+**Mark's words.** Shown that the fresh Opus check of the new part 3 found it held and no longer a catalogue, with two part 1 findings (Clement given no place; the Epiphanius sentence nested): "Checker's words (Recommended)".
+
+**What changed.** Opus applied both, and Isidore's singular "a brother" in 3.4.2. Evidence.md lists them under "The check of part 3".
