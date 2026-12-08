@@ -4449,14 +4449,92 @@
   },
   {
    "id": "ignatius-of-antioch",
-   "quote": "From Syria all the way to Rome I fight with beasts, by land and by sea, by night and by day. I am bound to ten leopards, I mean a band of soldiers. Even when they are treated well, they grow all the worse.",
+   "quote": "From Syria all the way to Rome I fight with beasts, by land and sea, by night and day. I am chained to ten leopards, that is, a squad of soldiers. When they are treated well, they only grow worse.",
    "original": {
     "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
     "lines": "7083-7090",
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "I am God's wheat,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7036-7042",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "and I am ground by the teeth of wild beasts, so that I may be found Christ's pure bread.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7036-7042",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "My love has been crucified,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7195-7203",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "and there is no fire in me that loves matter,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7195-7203",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "Your council of elders, worthy of God, is fitted to the bishop as strings to a harp. So in your harmony and love, Jesus Christ is sung.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4830-4836",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "There is one physician, of the flesh and of the spirit, made and not made, God in man, true life in death, both from Mary and from God.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4973-4977",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4469,21 +4547,8 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
-    "verdict": "same"
-   }
-  },
-  {
-   "id": "ignatius-of-antioch",
-   "quote": "I am God's wheat. I am ground by the teeth of wild beasts, so that I may be found pure bread.",
-   "original": {
-    "file": "cic/texts/horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
-    "lines": "15547-15552",
-    "language": "Greek"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
-    "verdict": "same"
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
    }
   },
   {
