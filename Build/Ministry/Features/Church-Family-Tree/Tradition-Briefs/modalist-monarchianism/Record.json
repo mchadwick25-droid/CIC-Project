@@ -43,7 +43,8 @@
     "batch-apply": 227086,
     "card-sync": 146216,
     "card-check-2": 108316,
-    "seam-mend": 109777
+    "seam-mend": 109777,
+    "check": 87035
   },
   "reported": {
     "research": 302609,
@@ -68,6 +69,7 @@
     "batch-apply": 117910,
     "card-sync": 146216,
     "card-check-2": 108316,
-    "seam-mend": 109777
+    "seam-mend": 109777,
+    "check": 87035
   }
 }
