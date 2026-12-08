@@ -1,0 +1,119 @@
+# Card edits: Valentinian and other Gnostic Christianities
+
+The card is `valentinian-and-other-gnostic-christianities.card.json`. A tradition keeps its card fields on the census entry, so the file holds the fields the entry takes: `shortDescription`, `briefSources`, `timeline`, `uncertain`, `quotationOriginals` and `modernWorks`. Row numbers are those of `Research.md`. The census was not edited. The validator was run on a scratch copy of the census in which the entry carried the card, the brief as `longDescription` and the three part titles as `briefParts`.
+
+Each numbered item below is one edit.
+
+## Short description
+
+1. Old: "At Rome and in Egypt, the teacher Valentinus and his students told of a highest God, the Father of all, above a lesser maker of this world. They taught that the Savior came to make that Father known."
+   New: "At Rome the teacher Valentinus and his students taught that the Savior made known the Father of all, whom no one had known; Basilides at Alexandria, the Naassenes and other teachers taught in ways of their own. The name Valentinian and other Gnostic Christianities is the tree's own: the Valentinians would not own the name Valentinian, and only some of the other groups called themselves Gnostics."
+   Evidence: Valentinus at Rome and the Father made known (R3, R26, R57); Basilides at Alexandria (R45); the Naassenes (R91); the Valentinians' disowned name (R66); groups that called themselves Gnostics (R47, R92, R107). The old words "in Egypt" and "a lesser maker" are left out so that one sentence does not give all the groups one system. The maker below the Father is shown for the Valentinians (R20, R25, R77) and not in the rows held for Basilides or the Naassenes. Egypt stands in the card as the place of Basilides (R45) and of Epiphanius's report (R73).
+
+## Sources for the brief (`briefSources`)
+
+2. Old: 6 works. New: 20, adding the works the brief's quotations and the timeline stand on that the list lacked: Justin's Dialogue; the Greek Hippolytus; Cyprian (in the Hippolytus file); Origen in Greek and Against Celsus; Epiphanius (Ptolemy's letter and the copied book); Eusebius's Church History and Life of Constantine in English and Greek; Jerome's Chronicle and Lives; Ambrose; Julian; the Theodosian Code; Aphrahat; Ephrem. The Clement entry now says Book III is in a Latin version.
+   Evidence: the sources table of the handover; each file exists under `cic/texts/`, and each quotation's file is among them.
+
+## Open questions (`uncertain`)
+
+3. Old: 8 items. New: 20. Kept as they stood in meaning: the dates at Rome, why he broke with the church, where he came from, what is his and what is his school's, the Gospel of Truth, teaching in private, their own words.
+4. When Valentinus was at Rome: added Eusebius's Chronicle, the third year of Antoninus (about 140) and the sixth (about 143), and moved Epiphanius's Cyprus here from "Where he came from" (R3, R4, R5, R8, R10).
+5. Why he broke with the church: added Tertullian's other reason, put out more than once for restless curiosity (R8).
+6. "His teacher" is now "Who taught Valentinus and Basilides": added Hippolytus's Matthias (R1, R2, R100).
+7. What is his and what is his school's: added Hippolytus on the two branches (R20, R21, R67).
+8. Added "One system or many": Justin and Hegesippus on each group named for its own founder's opinion (R11, R12). This answers the point that the card keep the Valentinian, Basilidian, Naassene and other teachings apart.
+9. Added "Who called themselves Gnostics" (R47, R66, R92, R107, R20). The Valentinians are not shown calling themselves Gnostics.
+10. The Gospel of Truth: added that no copy is held (R61).
+11. Added "A book Epiphanius copied": writer, place and date not given (R22, R23).
+12. Added "What Basilides taught about the cross": Irenaeus against Basilides's own words (R42, R37).
+13. Added "Agrippa Castor's charge" (R44).
+14. Added "Julius Cassian": the Latin that does not say whether Cassian or Tatian is meant (R87).
+15. Added "Heracleon's reading of the temple": Origen's "I believe" (R34).
+16. Added "The Marcosians' denial" (R89, R90).
+17. Added "Charges from opponents": idol feasts, shared wives, seduction, and Hippolytus's verdict on Valentinus (R49, R46, R54, R109, R68).
+18. Added "Claims to the apostles": Ptolemy, the Naassene, Clement on Matthew (R30, R93, R75, R2, R1).
+19. Added "When Julian wrote about Edessa": the date is the editor's (R110).
+20. "Their own words": now names Hippolytus and Ptolemy's letter copied whole (R22, R24).
+21. Added "What is not in the Library": the Coptic books found in Egypt in 1945, with no claim drawn from them; the Excerpts of Theodotus; Clement's Greek; Basilides's books; Agrippa Castor's book; Justin's book against all heresies; the Gospel of Judas; the Paraphrase of Seth; Celsus's own book (Research.md, Not held).
+
+## Quotations (`quotationOriginals`)
+
+22. Old: none. New: 6, one for each quotation the brief gives: Ptolemy on the Father made known; Valentinus's homily; his letter on the heart; Ptolemy on offerings; Valentinus's psalm; Heracleon on confession.
+    Evidence: each printed wording stands in its lines (the validator checks it). The Ptolemy lines are in Greek, which the Library holds. The psalm gives the printed English with its Greek original beside it. The homily, the letter and Heracleon are made from the printed English, because Clement's Greek is not held; each entry says so.
+23. Printed wording that cannot be given whole, noted on the entry: Ptolemy's offerings are given as far as a break in the scan of Holl's edition (a stray word and a margin number at lines 34524-34525); the rest is named on line 34526.
+24. All six have no verdict yet. Each is over six words, so each waits for a blind second reading (`tools/list_second_readings.py` lists them). The validator names exactly these six and no other fault.
+
+## Timeline
+
+25. Old: 6 periods, 33 lines. New: 13 periods, 113 lines, in time order, each line with its reference.
+26. Added every row the plan sent to the card, each at its cited line: the dates that differ (R3, R8, R10); who called themselves Gnostics (R47, R92, R107); the Gospel of Truth's unknown writer (R61); Basilides's two claimed teachers (R1, R100); Irenaeus on Simon of Cyrene (R42); Agrippa Castor (R44); Clement on Julius Cassian (R87, R88); Origen's "I believe" on Heracleon (R34); Julian's letter (R110); Epiphanius's copied book (R22, R23); Hippolytus's verdict (R68); the claim to Matthew (R75); writers against them (R76).
+27. Added the pieces the rewrite cut from the telling: Heracleon on Capernaum (R33); the Peratae's book and their name for themselves (R94, R95, R96); Monoimus's letter to Theophrastus (R99); Irenaeus on the groups as mushrooms (R101); Tertullian on Valentinus being nowhere (R65); Irenaeus's complaint of more gospels (R61).
+28. Added the handover's other pieces whose home is the card: Hegesippus's list (R12); Marcellina's images (R47); the Naassenes' claim to James and Mariamne (R93); the Paraphrase of Seth (R98); the Cain group and the Gospel of Judas (R102).
+29. Added the teaching, Scripture and life rows that have no home yet, so the map holds the whole subject: Valentinus on the angels and the seed (R13), on the painter (R77), on Jesus's food (R17); Heracleon on John (R32, R81 to R85, R35, R36); Basilides on love, desire and forgiveness (R79, R80, R41); Isidore (R38, R39, R40); Basilides's followers on marriage and the feast of the baptism (R78, R86); Epiphanes (R46); the Sethians (R97); Irenaeus on Ptolemy's school (R48, R50); Irenaeus on the rites and on Marcus (R52 to R58); Hippolytus on the rite of Redemption (R89, R90); the Valentinians on marriage (R63); Valentinus's psalm and On Friends (R18, R16).
+30. Added the lines whose home is elsewhere on the tree, so the timeline is complete: Polycarp (R9); Bardaisan (R69, R70); Ambrose won by Origen (R103); Florinus (R104); Tatian (R105); Celsus and Origen (R106, R107, R108); Aphrahat and Ephrem (R112, R113); the law of 428 (R111); Epiphanius's youth (R109); the burning of the temple (R74).
+31. Changed: "home to many spirits" in the line on Valentinus's letter is now "home to many demons", the print's word (R14, line 34300).
+32. Changed: Irenaeus's line on speaking to church members. Old: "ask why they are called heretics when they hold the same teaching". New: "ask why the church keeps aloof from them when they hold similar doctrines". The print says the church members keep aloof (R59, lines 42123-42141). Evidence the same.
+33. Changed: Irenaeus's line on the Gospel of Truth now adds his complaint that they boast of more gospels than there are (R61).
+34. Changed: the line on Basilides and martyrs moved to the Basilides period and now carries the rest of the sentence: they are accused on other grounds, so that they are not reproached as the adulterer or the murderer, but suffer because they are Christians (R37, lines 38954-38960).
+35. Changed: the line on Origen answering Heracleon, which gave Capernaum alone, is now four lines, each on what Heracleon says, with its book in Origen's Commentary (R32, R33, R81, R85).
+36. Changed: the one line on Ptolemy's letter to Flora and the one on the Father made known and the apostolic tradition are now seven lines, each at its own lines of the letter (R24 to R30). The old line on the giver of the law is kept in the same sense, lightly reworded (R25).
+37. Changed: the note on Tertullian's Prescription line. Old: "Tertullian names the bishop of Rome then as Eleutherus." New: "Tertullian puts them under a later bishop than Irenaeus does." The line's date now says Eleutherus (R8).
+38. Changed: the old line that put Epiphanius's report that Valentinus left the faith in Cyprus beside his report on Egypt is kept whole, with a note that Irenaeus has Valentinus at Rome until Anicetus (R10, R73).
+39. Kept as they stood, moved into their periods: Justin's list; Valentinus on the heart, the homily and the first pair of powers; Tertullian on secrecy, on the simple, on the name, on Valentinus's pupils; Hippolytus on the two branches; Cyprian; Constantine's edict; Hyginus and Anicetus; the Chronicle's about 140 and about 143; the report of Egypt's coast; Theudas.
+40. Dates: each follows `standard/rigor.md`. About 140 and about 143 are counted from the Chronicle's third and sixth years of Antoninus, reign counted from 138, and say so in the reference. "About 375" for Epiphanius is the work's date as the research gives it. 362 or 363 is the editor's date and is called so. 30 May 428 is the law's own. The rest are the sources' own phrases ("in the time of Anicetus", "under Eleutherus", "under Constantine") or "date unknown".
+41. Periods: each has a date and a one-line headline. Where one witness carries a period, the witness is named once at its head: Clement for Basilides, Epiphanes and Cassian; Hippolytus for the Naassenes, Peratae, Sethians and Monoimus; Irenaeus for the late second century.
+
+## Modern works
+
+42. Old: none. New: 10 editions and translations the card reads its texts from (Ante-Nicene Fathers 2; Holl's Epiphanius; Wendland's Hippolytus; Kroymann's Tertullian; Fotheringham's Chronicle; Lommatzsch's Origen; Wright's Julian; Mommsen and Meyer's Theodosian Code; Parisot's Aphrahat; Benedictus's Ephrem), each with one line on what it covers. Their details are from the Library's own file headers and from the entry for Valentinus (the first three). None is used for a claim.
+
+## Corrections
+
+43. No statement on the card needed correcting beyond items 31 and 32. The card's old text made no claim a held source contradicts, except the two changes above.
+
+## Not found
+
+Statements on the entry that the held sources neither support nor contradict, left as they stand:
+
+- The old card made none of these. The entry's other fields do; they are listed under Entry fields below.
+
+## Told elsewhere, for Connections
+
+The handover's list, to go under Connections. The entry has no field for it: the page builds Connections from `relationsSummary` and the map's links. Where the list goes is for Mark.
+
+- Valentinus: his teacher, his becoming known, his birth, the bishop's chair, Cyprus, his vision (R2, R5, R6, R7, R10, R19). Home: valentinus.
+- Basilides: his time at Alexandria, teachers, books, death, secrecy, the feast of the baptism, Isidore on Parchor (R1, R40, R43, R44, R45, R86, R100). Home: Basilides, not yet on the tree.
+- Marcus and the Marcosians: women prophesying, the deacon's wife, the whispered word, the denial (R53, R54, R89, R90). Home: not yet on the tree.
+- The burning of the temple in a country village, told whole (R74). Home: a story on this entry's card, not yet written.
+- Teaching in depth (R17, R20, R21, R34, R35, R36, R41, R42, R80, R82, R83, R84, R85, R96, R97). Home: the teaching segment, not yet on the tree.
+- Bardaisan once a follower (R69, R70): bardaisan-of-edessa.
+- Ambrose won by Origen; Celsus on the great Church and Origen's answer (R103, R106, R107, R108): origen.
+- Florinus at Rome (R104): irenaeus-of-lyon.
+- Tatian's aeons (R105): tatian.
+- Their baptism refused at Carthage (R71): cyprian-of-carthage.
+- Aphrahat on their fasting (R112): persian-church-of-the-east-early.
+- Ephrem on a stolen flock (R113): ephrem-the-syrian.
+- The pieces whose home is the card are all in the timeline: Hegesippus's list, Axionicus at Antioch, Marcellina's images, the Naassenes' claim to James and Mariamne, the Paraphrase of Seth, the Cain group and the Gospel of Judas, the book Epiphanius copied, Hippolytus's verdict, claims to Matthew, writers against them; Heracleon on Capernaum, the Peratae's book, Monoimus, the mushrooms, Valentinus nowhere, more gospels.
+- Also named on the tree by the research's connections: Polycarp (R9), Justin and the Greek apologists (R11, R76), Tertullian, Clement and Hippolytus as writers against them, Marcion (R4, R8, R9), Constantine's edict and the Theodosian Code with the Novatians, Montanists and Eunomians (R72, R111), Epiphanius (R109), Julian and Edessa (R110).
+
+## Entry fields
+
+Fields of the entry outside the card that carry a claim the held sources contradict or do not hold. The census was not edited.
+
+- `why`, `longDescription`: "came to Rome around 136" contradicts the sources, which give about 140 under Hyginus (R3, R4). "A divine spark lies trapped within human beings" is not their word: Valentinus speaks of a seed from above (R13); spark is the Sethians' word as Hippolytus reports it (R97). Mead's account of the spread to Syria, Asia Minor, Mesopotamia, Rome, Gaul and Spain is a modern work, not held. "Possibly the author of the Gospel of Truth" is a modern view; no source held names the writer (R61). The finding of the jar near Nag Hammadi in 1945 is a modern event with no source in the Library. "Valentinus, an Alexandrian teacher" rests on Epiphanius's report that he calls uncertain (R6). "His students Ptolemy, Heracleon and Theodotus": Ptolemy and Heracleon are named by Tertullian and Hippolytus (R21, R67); no held source names Theodotus as a student. "Around 180" for Irenaeus: the source gives the time of Eleutherus (R62).
+- `teaser`: "a divine spark fallen into matter", "c. 120 to 300 CE" and "buried in an Egyptian jar until 1945" are not in the held sources.
+- `dates`, `start`, `end`: "2nd to 4th c." and 120 to 300 are not given by any old source held. The sources run from Hadrian's time to the law of 428 (R1, R111).
+- `voices`: "known only through hostile summaries" for Basilides leaves out his own words that Clement keeps (R37, R79, R80). "The earliest known commentary on the Gospel of John" for Heracleon is not in a held source. "Their most thorough opponent" is a judgment.
+- `legacy`: "No community survives, and none claims descent" has no held source. That the shape of orthodox Christianity "was set partly by the labor of answering them" and that the Nag Hammadi texts "reshaped how modern readers picture" the early centuries are modern judgments.
+- `experienceToday`: the Coptic Museum is not in the Library.
+- `sourcing`: "Nag Hammadi gave real internal texts" is not in the Library.
+- `floorNote`: "Apparent-body Christology" is not a held source's word. Hippolytus says the Italian branch held the body of Jesus was of soul and the Eastern branch of spirit (R67); Valentinus's letter to Agathopus says Jesus ate and drank in his own way (R17).
+- `relationsSummary`: "cast out and wrote against" holds (R8, R109, R62); "answering them helped shape those churches" is a modern judgment.
+- `people`: the years 130, 170 and 180 for Basilides, Heracleon and Irenaeus are not given by held sources.
+
+## For Mark
+
+- Where Basilides belongs, and whether Marcus folds into this tradition, is still open (`Open-Questions.md`, item 2). The card holds both for now: Basilides in his own period, and Marcus in the late second century and the early third.
+- The six quotations await blind second readings before the validator passes.
+- The Connections list has no field on the entry; where it goes is for Mark.
