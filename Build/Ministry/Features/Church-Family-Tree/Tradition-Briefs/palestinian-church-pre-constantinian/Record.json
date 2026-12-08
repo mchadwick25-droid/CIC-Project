@@ -49,7 +49,8 @@
     "recheck": 135273,
     "outside-mend": 110141,
     "outside-check": 107119,
-    "apply-choice": 83620
+    "apply-choice": 83620,
+    "card": 361597
   },
   "reported": {
     "research": 346847,
@@ -76,7 +77,8 @@
     "recheck": 135273,
     "outside-mend": 110141,
     "outside-check": 107119,
-    "apply-choice": 83620
+    "apply-choice": 83620,
+    "card": 361597
   },
   "settled": [
     "outside"
