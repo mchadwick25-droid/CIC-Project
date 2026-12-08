@@ -43,7 +43,7 @@ One line for each sentence of the brief, in order.
 | 2 | 4 | 1 | Julius Africanus, a writer on chronology, wrote | R37, R29 | R37: Documented; R29: Documented | R37: S11, `npnf201_eusebius-church-history-life-of-constantine.xml` 36787-36797 (HE VI.31.1-2); R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073 | No: Africanus's own letter. |
 | 2 | 4 | 2 | It stands in the Greek book of | R29, R31 | R29: Documented; R31: Documented | R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073; R31: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35111-35123 | No. |
 | 2 | 4 | 3 | Africanus had once accepted it as genuine, | R29 | R29: Documented | R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073 | No. |
-| 2 | 4 | 4 | He said that in Greek the names of two | R30 | R30: Documented | R30: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35090-35095 | No: Africanus's own argument, told as his. |
+| 2 | 4 | 4 | He said that in Greek two tree names | R30 | R30: Documented | R30: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35090-35095 | No: Africanus's own argument, told as his. |
 | 2 | 5 | 1 | "I have struck the blow; now you | R31 | R31: Documented | R31: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35111-35123 | Yes: Africanus's own words (see Quotes). |
 | 2 | 5 | 2 | Origen answered from Nicomedia, where he had | R36, R32 | R36: Documented; R32: Documented | R36: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35144-35145, 35726-35728; R32: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35161-35168 | Yes: Origen's own case. |
 | 2 | 5 | 3 | He asked whether they must throw out | R33 | R33: Documented | R33: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35245-35248 | Yes: Origen's own question, told as his. |
@@ -147,3 +147,26 @@ Each point of the review, and each finding the recheck left open.
 | AI-Skeptic, 2.13 signpost | Changed | Pamphilus points to the signs... | One sentence: "From the signs of Origen's work that have come down to us, Pamphilus says, he served the church as an elder and lived a strict life" | R26 |
 | AI-Skeptic, 3.11 "dearest friend" repeated | Changed | whom Eusebius calls his dearest friend | Removed from part 3; stays once in part 1 | R71 |
 | AI-Skeptic, 3.17 summing-up line | Changed | These killings went on ... recantation | Line removed; the part ends on the mines | R92 |
+
+
+## The batch review
+
+Each point of the outside comparative review of the era-1 batch, and what was done.
+
+| Point | Changed or left | Before | After | Rows |
+|---|---|---|---|---|
+| 1. The opening, a letter about the date of Easter, is weak and administrative | Changed | Part 1 opened: "The bishops of Palestine wrote to the churches about the passover, the Christian feast of the Lord's death and rising that we call Easter." | Part 1 opens on Pamphilus at Caesarea: "At Caesarea in Palestine, Pamphilus, a church elder, shared his possessions with the needy. His dearest friend Eusebius says he excelled all his contemporaries in devotion to the Scriptures. He kept a store of manuscripts, lent copies to anyone who wished to read them, and gave them away, to women as well as men." The letter now follows as paragraph 3. Pamphilus's lines moved up from the old Caesarea paragraph and are told once; the later Pamphilus paragraph (the books of Origen) is unchanged. The plan's opening line (the letter) is changed by this: a change to Plan.md's "Across the brief" is for Mark's ruling | R79, R122, R71, R119 |
+| 2. No date early in part 1 | Changed | "Theophilus of Caesarea and Narcissus of Jerusalem led that meeting, in the time of Victor, bishop of Rome." | "In the time of Victor, who became bishop of Rome about 189, the bishops of Palestine wrote to the churches about the passover ..." (the Dates table's own wording, worked out from Victor's accession; the synod itself is not dated). It stands before "the spring of 303" | R1, R2 |
+| 3. The center is diffuse | Changed | "At Jerusalem and Caesarea, people gave themselves to the Scriptures and to those in need. In a long persecution many confessed one God and Christ Jesus as king, and died for it." (paragraph 2, after the letter) | Now paragraph 2, straight after the opening scene: "The Christians of Palestine, at Caesarea and at Jerusalem, gave themselves to the Scriptures and to those in need. In the persecution that began in 303, many of them confessed one God and Christ Jesus as king, and died for it." Within the first 150 words. Parts 2 and 3 left as they are: part 2 already has the school giving itself to God and the prophets (R49-R51), the bishops asking for the Scriptures to be explained (R16) and the defense of the confessors (R114); part 3 has Procopius's "one Lord, one King" (R59, R132), Dionysius's care (R64), Paul's prayer (R74) and John reciting the Scriptures in the mines (R90). No line added, since a moral or a re-stated center is a tell | R15, R79, R106, R119, R58, R61, R91, R92 |
+| 4. "Puns on tree names that work in Greek" is unexplained | Changed | "Puns on tree names that work in Greek could not work in Hebrew, he said." | "He said that in Greek two tree names sound like the verbs to saw asunder and to rend, but in Hebrew the words are distinct." | R30 |
+| 5. The gloss "a presbyter, or elder" | Changed | "Pamphilus, a presbyter, or church elder, shared his possessions with the needy" | "Pamphilus, a church elder, shared his possessions with the needy"; one plain word, and no other gloss of "presbyter" is left in the brief | R79, R122 |
+| 6. The how-we-know line | Changed | "Eusebius, who belonged to the church at Caesarea and lived through the persecution, tells much of it." | "Eusebius was a member of the church at Caesarea, and he lived through that persecution." A sentence about the witness only, with no "tells much of it" report clause; the batch formula is gone | R71, R96 |
+| 7. Spelling | Changed | "market-places" | "marketplaces". The brief has no other British spelling | R96 |
+
+Left as the review's own note: the "Eusebius says" attributions in part 1 stay where the sentence is Eusebius's own praise or sight (bar 6). "Charges" appears once in the brief, as a noun for the nine charges against Origen, never as an attribution verb.
+
+### Card touches
+
+- Card, line 609 (the Scriptures burned "in the market-places"): the same fact as part 1's "marketplaces", spelled "market-places" in the card. Not edited.
+- Card, line 108 (timeline "In the time of Victor, bishop of Rome, from about 189"): the same date as part 1's new first sentence; the wording differs ("who became bishop of Rome about 189" in the brief). Not edited.
+- Card, line 218 (Africanus's argument on holm-tree, saw asunder, mastich-tree): the card's own words, the same R30 content as the changed part 2 sentence. Not edited.
