@@ -21,7 +21,7 @@ Released 2026-12-08 under `Engine/steps/release.md`, on Mark's word, with its re
 ## Checks (step 5), each with its output line
 
 - `node tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json`: "cic-website/data/world-census.json: 628 movements, 736 edges, 10 eras — 0 errors, 4 warnings" (the four warnings are short names of other entries).
-- `node --test tools/tests/validate_census_*.test.mjs`: CENSUS_TESTS
+- `node --test tools/tests/validate_census_*.test.mjs`: "# pass 146, # fail 0".
 - `python -m engine.m6.cli atlas-check`: "stories_differ": false, "changes": [].
 - `python -m engine.m6.cli atlas-check --edges-only`: "changes": [].
 - `node tools/build_tree_site.mjs`: "tree site: 1789 own files (the map page slimmed, 628 tradition card files and 6 river card files added), 175 shared files, 0 mismatched, in .build/tree/".
