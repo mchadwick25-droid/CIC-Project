@@ -50,7 +50,8 @@
     "batch-apply": 119806,
     "card-sync": 139165,
     "card-check-2": 98122,
-    "batch-seat": 121270
+    "batch-seat": 121270,
+    "seam-mend": 118168
   },
   "reported": {
     "research": 341081,
@@ -78,7 +79,8 @@
     "batch-apply": 119806,
     "card-sync": 139165,
     "card-check-2": 98122,
-    "batch-seat": 121270
+    "batch-seat": 121270,
+    "seam-mend": 118168
   },
   "settled": [
     "outside"
