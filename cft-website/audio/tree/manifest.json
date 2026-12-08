@@ -2345,12 +2345,24 @@
  },
  "valentinian-and-other-gnostic-christianities": {
   "file": "valentinian-and-other-gnostic-christianities.mp3",
-  "bytes": 764699,
-  "chars": 1224,
-  "text_sha256": "76fccd0a644ff7cf34d3d9e147c16c833439962760820051659501221f70ffb6",
+  "bytes": 5227041,
+  "chars": 8841,
+  "text_sha256": "455d09b7ea4c39d5c44f450d456b5f6200165bab82020c0690f32972462a1752",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64"
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "T4pLNUekq5VGcGL52m7w",
+  "attempts": 1,
+  "credits": 4316,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "victorian-church-of-england": {
   "file": "victorian-church-of-england.mp3",
