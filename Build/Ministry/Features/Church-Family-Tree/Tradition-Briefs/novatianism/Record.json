@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -31,7 +35,8 @@
     "seat-skeptic": 81688,
     "claims-check": 119626,
     "source-check": 221948,
-    "ai-skeptic": 79407
+    "ai-skeptic": 79407,
+    "recheck": 142858
   },
   "reported": {
     "research": 341081,
@@ -48,6 +53,7 @@
     "seat-skeptic": 81688,
     "claims-check": 119626,
     "source-check": 221948,
-    "ai-skeptic": 79407
+    "ai-skeptic": 79407,
+    "recheck": 142858
   }
 }
