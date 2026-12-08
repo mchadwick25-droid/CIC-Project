@@ -137,3 +137,43 @@ Fields of the entry outside the card that carry a claim the held sources contrad
 - Where Basilides belongs, and whether Marcus folds into this tradition, is still open (`Open-Questions.md`, item 2). The card holds both for now: Basilides in his own period, and Marcus in the late second century and the early third.
 - The six quotations have their second readings; the validator, on a scratch copy of the census with this card, passes with no error.
 - The Connections list has no field on the entry; where it goes is for Mark.
+
+## After the batch review
+
+The brief changed after the card was made: the batch review's mend, Mark's choice of the checkers' words in both batch checks, and his ruling "Cut Epiphanes and Marcus (Recommended)" (Evidence.md, "## The batch review", with its card touches and card follow-ups; Plan.md, Out; Card-Handover.md, Told elsewhere). Each card field that restates or depends on the brief was read against the brief as it now stands.
+
+### The final check
+
+All eight FIX items of `Final_Check.md` were already in the card. None was applied now: the Card_Edits items 44 to 52 and the amended 32 (FIX 1); Irenaeus on church members (FIX 2); the reference for Ptolemy on the law's three sources (FIX 3); the law of 428 with "and ten other groups, the Manichaeans last" (FIX 4); the Ambrose note without Callinicum (FIX 5); Aphrahat (FIX 6); the note on Ptolemy's offerings (FIX 7); and `secondReading` on all six quotations (FIX 8).
+
+### Changes
+
+58. `uncertain[15]` ("Charges from opponents").
+    Old: "Clement says the followers of Epiphanes held wives in common."
+    New: "Clement says the followers of Epiphanes held that wives should be shared."
+    Rows: R46. Clement's Latin, anf02 line 35226, is "censent oportere uxores esse communes": they hold that wives should be shared, a teaching and not a reported practice (Batch-Check.md F5). The brief no longer tells Epiphanes; the card keeps him, since the plan and the handover send R46 to the card. The card's own timeline line on Epiphanes (anf02 35225-35240) already says "hold that wives should be shared"; the open question now agrees with it.
+59. `timeline`, the 4th century, Ambrose line.
+    Old: "Enraged by their insolence, the monks burnt the Valentinians' hurriedly built temple in a country village."
+    New: "Enraged by their insolence, the monks burned the Valentinians' hurriedly built temple in a country village."
+    Rows: R74. American spelling, as the brief's 1.10.1 now has it (Evidence.md, the batch review, point 8). The sentence is the card's own English, not a quote, so the print's "burnt" (npnf210 43306-43315) is not kept.
+60. Told elsewhere, for Connections (above). The handover's list now also sends these to the card; each is already in the timeline, so `card.json` needed no new line:
+    - The rite's name Iao and the bystanders' blessing on all on whom it rested (R56): the line beginning "Irenaeus copies the words a newcomer speaks in the rite".
+    - Eleutherus as the bishop in Tertullian's dating, and Carthage (R8): the Prescription line, the "From about 140" period, `uncertain[0]`, and Tertullian at Carthage in the head of the "About 200" period.
+    - The Italian and Eastern branches, with Heracleon and Ptolemy saying the Savior's body was of soul and the Eastern branch of spirit (R67): the line beginning "Hippolytus writes that the school divided".
+    - Justin's list of Basilidians and Saturnilians (R11): the line beginning "Justin writes that his own people name".
+    - Basilides' followers on marriage (R78): the line beginning "Clement reports that the followers of Basilides, asked by the apostles".
+    - Epiphanes, son of Carpocrates, on God's justice as a sharing in equality, and Clement's report that his followers held wives should be shared (R46): the line beginning "Clement reports that Epiphanes", with item 58.
+    - Marcus giving women mixed cups to bless, with his prayer to Grace (R52): the line beginning "Irenaeus writes that Marcus gave women mixed cups". Marcus keeps his waiting-list home, Marcus and the Marcosians.
+
+### Read and left
+
+- The card touches of the batch review (Evidence.md): the idol-feast line and the "Charges from opponents" item keep "charges"; the rite line keeps Iao; the Hippolytus line keeps Heracleon, Ptolemy and "of soul". The handover sends Iao, the blessing and the two branches to the card, and Batch-Check.md, "The card", finds each in full context with its opponent's note and not out of step with the brief. No source contradicts them, so no edit is held (bar 30). The Gospel of Truth line and `uncertain[7]` already say no source held names its writer, as the brief's 2.9.1 does.
+- `shortDescription`: it makes no claim the mended brief has dropped, and restates no mended sentence. The card file holds no `longDescription` or `briefParts`; the part titles are unchanged.
+- Part 1 now names "Clement of Alexandria" and gives Epiphanius's keeping of their words in its own sentence. The card already names Clement of Alexandria in full, and its Epiphanius lines give the copied letter and book in their own lines, so nothing on the card is out of step.
+- Glosses: the brief's "elders" (Ptolemy's three sources, 2.2.1) is already the card's word in that line. The card's "presbyterate", in Eusebius's line on Florinus (R104, npnf201 29286-29291), is a church office the brief never tells, and the brief gives no gloss for it to match, so it is left.
+- Line ranges: every reference on the card is as wide as, or wider than, the brief's evidence lines after the mend (for example R59 at 42121-42141, R67 at 9641-9663, R32 at 23164-23179). None needed widening.
+- The timeline lines on Isidore (R38, R39) and the dying (R58) give the print's own wording, and agree with the brief's mended sentences. They are left.
+- Quotations: the six renderings are still word for word the brief's.
+- No other British spelling is on the card.
+
+The card is valid JSON after the changes.
