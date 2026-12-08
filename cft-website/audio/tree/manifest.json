@@ -268,12 +268,24 @@
  },
  "bardaisanite-current": {
   "file": "bardaisanite-current.mp3",
-  "bytes": 513714,
-  "chars": 840,
-  "text_sha256": "81c0ef7bffd61acfe842840627f4dfe434df603dd7ac2422c6ee2cc732e4349e",
+  "bytes": 5794839,
+  "chars": 9473,
+  "text_sha256": "dab4bf3b7e730da90f7f6862f42bb63e9253446b4ec7220ed5049f7db4bf3521",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64"
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "Spt47hFUggIEGH4KwoOM",
+  "attempts": 1,
+  "credits": 4637,
+  "gainDb": 0,
+  "targetLufs": -23.5
  },
  "bogomils": {
   "file": "bogomils.mp3",
@@ -1210,9 +1222,24 @@
  },
  "modalist-monarchianism": {
   "file": "modalist-monarchianism.mp3",
-  "bytes": 530434,
-  "md5": "05e5bf5f72acc6b6ee07a3b944a9ada7",
-  "text_sha256": "e3d12f970ed5db5f3aa0044810bfc1a671d48dad786f63287a900586d2abcab7"
+  "bytes": 4649839,
+  "chars": 7483,
+  "text_sha256": "fb21f1f2a54ed6fb9c279d5aa6aeeae15cb4a0bc9d1c3b728a27308b5324ef51",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "8PYscwjNcbQxai9aywdk",
+  "attempts": 1,
+  "credits": 3686,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "modern-ethiopian-and-eritrean-christianity": {
   "file": "modern-ethiopian-and-eritrean-christianity.mp3",
@@ -1321,9 +1348,24 @@
  },
  "novatianism": {
   "file": "novatianism.mp3",
-  "bytes": 705768,
-  "md5": "484606727acfe9d7ea673f941199ce2a",
-  "text_sha256": "4268aaefbadbd1c8b76d9bcb8e0808e283a035dae51a477e9f43ecf4cdf17ff7"
+  "bytes": 6460230,
+  "chars": 10837,
+  "text_sha256": "d4b8f06781eef9db680e3316a8b600b779767b34080f2f9bb0155e2ab718c578",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "n2KFYRng5w2nnndYpUSN",
+  "attempts": 1,
+  "credits": 5283,
+  "gainDb": -0.2,
+  "targetLufs": -23.5
  },
  "nubian-christianity": {
   "file": "nubian-christianity.mp3",
@@ -1405,9 +1447,24 @@
  },
  "palestinian-church-pre-constantinian": {
   "file": "palestinian-church-pre-constantinian.mp3",
-  "bytes": 693438,
-  "md5": "6e8c49941dd3da0ecefec5d55365502f",
-  "text_sha256": "2581b194117d6b5336d5d34242cd5a3cfab2268a6e7a62e974332544cefb0fbf"
+  "bytes": 5642075,
+  "chars": 9612,
+  "text_sha256": "c13ef3380acf05e1779591060b98cf5f290f4fd56ba44a33acfcd4a449e821fb",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "segmentFormat": "pcm_44100",
+  "requestId": "YGHOtXJALOhbvrcRc8Qg",
+  "attempts": 1,
+  "credits": 4694,
+  "gainDb": -0.1,
+  "targetLufs": -23.5
  },
  "paulicians": {
   "file": "paulicians.mp3",
