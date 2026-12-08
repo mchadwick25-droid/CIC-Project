@@ -13,6 +13,10 @@
     {
       "stage": "brief",
       "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
     }
   ],
   "outcome": "",
@@ -26,7 +30,8 @@
     "claims-check": 101880,
     "seats": 519628,
     "source-check": 203649,
-    "seat-pastor": 81935
+    "seat-pastor": 81935,
+    "recheck": 142618
   },
   "reported": {
     "research": 253748,
@@ -38,6 +43,7 @@
     "claims-check": 101880,
     "seats": 519628,
     "source-check": 203649,
-    "seat-pastor": 81935
+    "seat-pastor": 81935,
+    "recheck": 142618
   }
 }
