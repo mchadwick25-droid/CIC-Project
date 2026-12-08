@@ -338,6 +338,7 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
   var audio = box.querySelector('audio');
   var RATE_KEY = 'cic.narration.rate';
   var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var POS_KEY = 'cft.brief.pos';
   var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
   var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
   var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
@@ -352,6 +353,19 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
   var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
   var after = box.querySelector('.bp-next');
   var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+  var briefId = box.getAttribute('data-brief-id'), briefSha = box.getAttribute('data-text-sha256');
+  var briefFile = (audio.getAttribute('src') || '').split('/').pop();
+  function positions() { try { return JSON.parse(localStorage.getItem(POS_KEY)) || {}; } catch (e) { return {}; } }
+  function savedAt() { var p = positions()[briefId]; return p && p.sha === briefSha && p.file === briefFile && p.t > 0 ? p.t : 0; }
+  function keep(t) {
+    var all = positions();
+    if (t > 5 && !(audio.duration > 0 && audio.duration - t < 10)) all[briefId] = { sha: briefSha, file: briefFile, t: Math.floor(t) };
+    else delete all[briefId];
+    try { localStorage.setItem(POS_KEY, JSON.stringify(all)); } catch (e) {}
+  }
+  var resumeAt = savedAt(), keptAt = -1;
+  function begun() { return !audio.paused || audio.currentTime > 0; }
+  function now() { return begun() ? audio.currentTime : resumeAt; }
 
   function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   function span(s) { return clock(Math.round(s)); }
@@ -381,10 +395,17 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
     var p = audio.play(); if (p && p.catch) p.catch(function () {});
   }
   function toggle() {
-    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    if (audio.paused) {
+      if (!begun() && resumeAt > 0) { playFrom(resumeAt); return; }
+      if (audio.ended) audio.currentTime = 0;
+      var p = audio.play(); if (p && p.catch) p.catch(function () {});
+    }
     else audio.pause();
   }
-  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function skip(by) {
+    if (!begun()) { playFrom(Math.max(0, resumeAt + by)); return; }
+    if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by));
+  }
   function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
   function prevPart() {
     if (!timed()) return;
@@ -402,13 +423,14 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
     '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
     '<button type="button" class="bp-btn bp-speed"></button>' +
     '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
-    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button>' +
+    '<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>';
   audio.insertAdjacentElement('afterend', card);
   audio.controls = false;
   audio.hidden = true;
   var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
   var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
-  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3], over = row[4];
   var fills = [];
 
   function buildTrack() {
@@ -440,7 +462,7 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
   var cardSeen = true, finished = false;
 
   function draw() {
-    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var t = now(), d = length(), playing = !audio.paused && !audio.ended;
     var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
     [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
     var i = timed() ? partAt(t) : -1;
@@ -453,6 +475,7 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
     track.setAttribute('aria-valuenow', String(Math.round(pct)));
     track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
     times[0].textContent = clock(t);
+    over.hidden = !(t > 5) || audio.ended;
     times[1].textContent = d ? span(d) : '';
     dline.style.width = pct + '%';
     if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
@@ -501,6 +524,7 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
     try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
     applyRate();
   });
+  over.addEventListener('click', function () { resumeAt = 0; keep(0); playFrom(0); });
   stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
   dnext.addEventListener('click', nextPart);
   dup.addEventListener('click', function () {
@@ -544,7 +568,13 @@ Malech was an Assyrian Protestant from Urmia. He gives the mountain side in a fe
   audio.addEventListener('timeupdate', function () {
     if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
   });
+  audio.addEventListener('timeupdate', function () {
+    var k = Math.floor(audio.currentTime / 5);
+    if (begun() && k !== keptAt) { keptAt = k; keep(audio.currentTime); }
+  });
+  audio.addEventListener('pause', function () { if (!audio.ended) keep(audio.currentTime); });
   audio.addEventListener('ended', function () {
+    resumeAt = 0; keep(0);
     finished = true;
     if (after) after.hidden = false;
     draw();

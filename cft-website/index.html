@@ -165073,6 +165073,28 @@ function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+Str
 // skip and speed buttons, and "Stop after part". "Read along" opens the brief's text under it, where each paragraph
 // plays from its own time once the paragraph times are known. The parts list follows the card.
 const RATE_CYCLE=[1,1.25,1.5,2,0.75];
+// Where a visitor stopped in each brief, shared with the tree pages' player, used while the recording's text
+// hash and file still match: Play goes on from there.
+const POS_KEY='cft.brief.pos';
+function briefPositions(){try{return JSON.parse(localStorage.getItem(POS_KEY))||{};}catch(e){return {};}}
+function briefPosKey(key,src){
+  const id=audioIdOfCard(key), meta=id&&treeAudioMeta[id];
+  return meta&&meta.text_sha256&&src?{id,sha:meta.text_sha256,file:String(src).split('/').pop()}:null;
+}
+function savedPosition(key,src){
+  const k=briefPosKey(key,src), p=k&&briefPositions()[k.id];
+  return p&&p.sha===k.sha&&p.file===k.file&&p.t>0?p.t:0;
+}
+// The brief the audio element is playing now, set once its recording has loaded and cleared before another is loaded,
+// so a position is never kept under the wrong brief while one replaces another.
+let posOf=null, keptStep=-1;
+function keepNow(){if(posOf&&briefAudio.readyState>=1)keepPosition(posOf.key,posOf.src,briefAudio.currentTime,briefAudio.duration);}
+function keepPosition(key,src,t,d){
+  const k=briefPosKey(key,src); if(!k)return;
+  const all=briefPositions();
+  if(t>5&&!(d>0&&d-t<10))all[k.id]={sha:k.sha,file:k.file,t:Math.floor(t)}; else delete all[k.id];
+  try{localStorage.setItem(POS_KEY,JSON.stringify(all));}catch(e){}
+}
 function lenSeconds(len){const m=/^(\d+):(\d\d)$/.exec(len||'');return m?(+m[1])*60+(+m[2]):0;}
 function briefPlayerHTML(src,len,text,parts){
   return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
@@ -165081,7 +165103,8 @@ function briefPlayerHTML(src,len,text,parts){
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bp-seg"><span class="brief-fill"></span></span></div>`
     +`<div class="bp-times"><span class="bp-cur">0:00</span><span class="brief-time"></span></div>`
     +`<div class="bp-row"><button type="button" class="bp-btn bp-back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn brief-rate"></button><button type="button" class="bp-btn bp-fwd" aria-label="Forward 15 seconds">+15s</button>`
-    +(parts?`<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>`:'')+`</div>`
+    +(parts?`<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>`:'')
+    +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>`
     +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
     +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
     +(parts?`<p class="bp-inbrief">In this brief</p><ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`:'')
@@ -165137,11 +165160,19 @@ function loadBrief(el){
   const t=document.getElementById('panelTitle'); brief.title=t?t.textContent:'';
   brief.times=el.dataset.briefTimes?JSON.parse(el.dataset.briefTimes):null;
   brief.firsts=el.dataset.partFirsts?JSON.parse(el.dataset.partFirsts):null;
-  briefAudio.src=el.dataset.briefSrc; narrApplyRate(briefAudio);
+  aimPosition(el.dataset.briefSrc);
+  narrApplyRate(briefAudio);
+}
+// Keep the position of the brief that was playing, then load this one, going on from where it was left.
+function aimPosition(src){
+  keepNow(); posOf=null; keptStep=-1;
+  const key=brief.key, at=savedPosition(key,src);
+  briefAudio.src=src;
+  briefAudio.addEventListener('loadedmetadata',()=>{if(at>0)briefAudio.currentTime=at;posOf={key,src};},{once:true});
 }
 function playBrief(){brief.ended=false;const p=briefAudio.play();if(p&&p.catch)p.catch(()=>{});}
 function stopBrief(){
-  briefAudio.pause(); briefAudio.removeAttribute('src'); briefAudio.load();
+  briefAudio.pause(); keepNow(); posOf=null; briefAudio.removeAttribute('src'); briefAudio.load();
   brief.key=null; brief.reopen=null; brief.next=[]; brief.ended=false; brief.times=null; brief.firsts=null;
   syncBrief();
 }
@@ -165149,7 +165180,7 @@ function chainBrief(n){
   const t=entryById(n.id), src=t&&briefSrcOf(t.id);
   if(!src)return false;
   brief.key=`tree/${t.id}`; brief.title=t.shortName||t.name; brief.reopen=()=>openEntry(t.id);
-  brief.next=lineNext(t); brief.times=null; brief.firsts=null; briefAudio.src=src; narrApplyRate(briefAudio);
+  brief.next=lineNext(t); brief.times=null; brief.firsts=null; aimPosition(src); narrApplyRate(briefAudio);
   cftTally.next('chain',t.id); playBrief(); return true;
 }
 // The parts' start and end seconds, from the paragraph times and the length; null until both are known.
@@ -165162,9 +165193,11 @@ function syncBrief(){
   const el=panelBody.querySelector('.brief');
   if(el){
     const mine=briefLoaded()&&brief.key===cardKey&&briefAudio.getAttribute('src')===el.dataset.briefSrc;
-    const d=mine&&briefAudio.duration>0?briefAudio.duration:lenSeconds(el.dataset.briefLen), t=mine?briefAudio.currentTime:0;
+    const begun=mine&&(briefAudio.currentTime>0||!briefAudio.paused);
+    const d=mine&&briefAudio.duration>0?briefAudio.duration:lenSeconds(el.dataset.briefLen), t=begun?briefAudio.currentTime:savedPosition(cardKey,el.dataset.briefSrc);
     const playing=mine&&!briefAudio.paused&&!briefAudio.ended;
-    const word=playing?'Pause':(mine&&t>0&&!briefAudio.ended?'Resume':'Play'), len=el.dataset.briefLen;
+    const word=playing?'Pause':(t>0&&!(mine&&briefAudio.ended)?'Resume':'Play'), len=el.dataset.briefLen;
+    el.querySelector('.bp-over').hidden=!(t>5)||(mine&&briefAudio.ended);
     const play=el.querySelector('.brief-play');
     play.innerHTML=playing?PAUSE_SVG:PLAY_SVG;
     play.setAttribute('aria-label',`${word} the audio brief${len&&!mine?`, ${len} long`:''}`);
@@ -165212,8 +165245,10 @@ function wireBrief(){
     document.querySelectorAll('audio').forEach(narrApplyRate); showRate();
   });
   const mineNow=()=>briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc;
-  el.querySelector('.bp-back').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.max(0,briefAudio.currentTime-15);else playBriefFrom(el,0);});
-  el.querySelector('.bp-fwd').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.min(briefAudio.duration||Infinity,briefAudio.currentTime+15);else playBriefFrom(el,15);});
+  const from=()=>savedPosition(cardKey,el.dataset.briefSrc);
+  el.querySelector('.bp-back').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.max(0,briefAudio.currentTime-15);else playBriefFrom(el,Math.max(0,from()-15));});
+  el.querySelector('.bp-fwd').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.min(briefAudio.duration||Infinity,briefAudio.currentTime+15);else playBriefFrom(el,from()+15);});
+  el.querySelector('.bp-over').addEventListener('click',()=>{keepPosition(cardKey,el.dataset.briefSrc,0);playBriefFrom(el,0);});
   auto.addEventListener('change',()=>narrSetAuto(auto.checked));
   const readBtn=el.querySelector('.brief-read-btn'), readBox=el.querySelector('.brief-read');
   readBtn.addEventListener('click',()=>{
@@ -165320,7 +165355,13 @@ briefAudio.addEventListener('timeupdate',()=>{
   if(stopAtPartEnd&&!briefAudio.paused&&briefAudio.currentTime>=brief.stopAt){const end=brief.stopAt;briefAudio.pause();briefAudio.currentTime=end;}
 });
 ['play','pause','timeupdate','loadedmetadata','durationchange','emptied'].forEach(t=>briefAudio.addEventListener(t,syncBrief));
+briefAudio.addEventListener('timeupdate',()=>{
+  const k=Math.floor(briefAudio.currentTime/5);
+  if(posOf&&!briefAudio.paused&&k!==keptStep){keptStep=k;keepNow();}
+});
+briefAudio.addEventListener('pause',()=>{if(!briefAudio.ended)keepNow();});
 briefAudio.addEventListener('ended',()=>{
+  if(posOf)keepPosition(posOf.key,posOf.src,0);
   brief.ended=true;
   const after=brief.next.find(n=>n.rel==='after');
   if(chainOn()&&after&&chainBrief(after))return;
@@ -167541,6 +167582,7 @@ window.OrientationNarrationUrls = narrationUrls;
 if (window.__orientationRenderResolve) window.__orientationRenderResolve(RENDERERS);
 </script>
 <script src="assets/narration-player.js" defer></script>
+<script src="assets/notes-sheet.js" defer></script>
 <script src="assets/feedback.js" defer></script>
 </body>
 </html>

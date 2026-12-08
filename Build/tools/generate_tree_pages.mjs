@@ -762,7 +762,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 
