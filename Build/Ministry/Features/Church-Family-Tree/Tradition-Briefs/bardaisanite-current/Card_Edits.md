@@ -133,3 +133,7 @@ With these, all six quotes carry `secondReading` (same 5, minor 1), so the five 
 - The quotes: each `modern` is still the brief's own span, word for word. No rendering changed in the mend.
 - `shortDescription`, `relationsSummary`, `why`, `sourcing`, `floorNote`, `voices[0]`, `documentedStories[0]` and `connections` make no claim the mended brief has dropped, and none restates a mended sentence. The brief and card use no "presbyter" or "elder" gloss. No British spelling is on the card.
 - The plan and `Card-Handover.md` send nothing new to the card since the card was made. The Told elsewhere list is unchanged and stands under `connections` as before.
+
+### Final check after the batch review, applied
+
+- `quotationOriginals`, the entry whose `modern` begins "They bear sickness", field `original`: "νόσω" (plain omega) is now "νόσῳ" (omega with iota subscript), as printed at `eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt` line 29142.

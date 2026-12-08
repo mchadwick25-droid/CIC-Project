@@ -81,3 +81,32 @@ Same 5, minor 1, changes meaning 0. Each `modern` is the brief's span word for w
 
 1. `uncertain`, "Marinus the Bardaisanite": this rests only on a note in Migne's Origen (Huet). It is carried from the old card and says it is not the record. It could be dropped when the card is next opened.
 2. `uncertain`, "The line on the daughter", and the timeline line on the school's hymn lines name Nau for what he says of the Latin translation. That is allowed, since it concerns the text.
+
+## After the batch review
+
+**FIX.** 1 change, below. Every edit that `Card_Edits.md` lists under "After the batch review" holds, and the card's diff since it was made has those edits and no others.
+
+### What was checked
+
+- **The 13 Final_Check changes.** Each is on the card, or in `Card_Edits.md`, word for word as given above.
+  - `secondReading`, changes 1 to 5: same, same, same, minor, same. They agree with the source checker's renderings (`Source-Check.md`, Quotes). The sufferings quote is "same": the mended brief now says "what is counted as disgrace", the checker's own words.
+  - The sufferings quote's `printed` (change 6) stands at Gifford's English, 18350-18351.
+  - The line on the poor and the sick (7) holds at `anf08` 68145-68150: "he is able also to give of that which he has".
+  - The sun and moon line (8) holds at Nau 47421-47422 ("Hanc matrem ... illum patrem"). It is now as the brief's "As Ephrem tells it" sentence has it.
+  - The six thousand years note (9) holds at `anf08` 69032-69037. The passage stands after "Here endeth the Book of the Laws of Countries" and a rule line, and names no writer.
+  - The Clementine Recognitions line and its note (10) hold. The Seres example stands at 18334-18341 and at 68616-68624. The editor's note (18279-18281) is no longer leaned on.
+  - George's line (11) now starts at George's own words, "Ut aiunt discipuli Bardesanis" (47901).
+  - The About 700 headline (12) now puts the record with Jacob of Edessa and no longer dates the debate. Nau 47836-47841 gives no date. It agrees with the brief's "Jacob of Edessa, about 700, tells of".
+  - The `dates` and `end` evidence in `Card_Edits.md` (13) is in, as given.
+- **In step with the mended brief.**
+  - The new-world line holds at `anf08` 69013-69018: "serve to repress the violence of these beings, so that they should not inflict harm on one another to the full". It tells what the brief's "The world's order, they taught, holds in check..." tells. The reference 69013-69030 covers it.
+  - The Of Domnus line holds at Mitchell 1487: "all (men) are not able to smell equally ; nor do they hear equally". It agrees with the brief's "Ephrem answers that people do not all smell or hear alike". The reference 1485-1487 covers it.
+  - The `Card_Edits.md` counts (30 paragraphs; 10, 10, 10) match the part files.
+- **Fields that restate the brief.** Each quote's `modern` is the brief's span word for word, and each stands once in the brief and once in its part. No other card field restates a sentence the mend changed. The card's lines on the colors, the stars and Harmonius are its own source lines, and none says anything the mended brief has dropped or contradicts.
+- **Checked and left.** The two items `Card_Edits.md` leaves (`legacy` paragraph 2 on Jacob and Vologes, and the `uncertain` item on the rising of the dead) still hold (R95, R54). No change is needed.
+
+### Fix
+
+1. `bardaisanite-current.card.json`, `quotationOriginals`, the entry whose `modern` begins `They bear sickness`, `original` (step 4: the original as printed at its file and lines). This entry was edited in this pass. The Greek at `eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt` line 29142 prints νόσῳ, omega with iota subscript (U+1FF3). The card has a plain omega (U+03C9). The rest of the line, kai included, matches. The check above ("each `printed` and `original` stands at its file and lines") missed this.
+- Old: `νόσω δὲ καὶ πενίᾳ kai πάθεσι kai ταῖς νομι-`
+- New: `νόσῳ δὲ καὶ πενίᾳ kai πάθεσι kai ταῖς νομι-`
