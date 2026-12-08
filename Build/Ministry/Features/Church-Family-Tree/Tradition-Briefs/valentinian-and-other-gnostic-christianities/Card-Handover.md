@@ -38,6 +38,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Ephrem: a flock stolen from the Church | R113 | ephrem-the-syrian | yes |
 | Hegesippus's list; Axionicus at Antioch; Marcellina's images; the Naassenes' claim to James and Mariamne; the Paraphrase of Seth; the Cain group and the Gospel of Judas; the book Epiphanius copied; Hippolytus's verdict; claims to Matthew; writers against them | R12, R64, R47, R93, R98, R102, R22, R68, R75, R76 | the card | yes |
 | Heracleon on Capernaum; the Peratae's book; Monoimus's letter to Theophrastus; Irenaeus on the groups as mushrooms; Tertullian on Valentinus gone and the Valentinians through him; Irenaeus's complaint of more gospels | R33, R94, R99, R101, R65, R61 | the card | yes |
+| The rite's name Iao and the bystanders' blessing on all on whom it rested; Eleutherus as the bishop in Tertullian's dating, and Carthage; the Italian and Eastern branches, with Heracleon and Ptolemy saying the Savior's body was of soul and the Eastern branch of spirit; Justin's list of Basilidians and Saturnilians; Basilides' followers on marriage | R56, R8, R67, R11, R78 | the card | yes |
 
 ## Sources this brief stands on
 

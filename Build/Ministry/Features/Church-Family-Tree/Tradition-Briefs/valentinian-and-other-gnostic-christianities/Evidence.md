@@ -66,7 +66,7 @@ One line for each sentence of the brief, in order.
 | 3 | 5 | 1 | Julius Cassian went further: if God had made | R87 | R87: S23 and S11, `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 36718-36732 (a Latin version) | R87: Cassian; place and date not given | No: Cassian's words. Clement's tie to Valentinus's school is not told (Card). |
 | 3 | 5 | 2 | He quoted the Lord's answer to Salome, from | R88 | R88: S23 and S11, `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 36732-36737 (a Latin version; "cure" and "quidera" are the print's errors for cum and quidem) | R88: Cassian; place and date not given | No. |
 | 3 | 6 | 1 | Epiphanes, son of Carpocrates, taught that God's justice | R46 | R46: S5 and S11, `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 35225-35240 (a Latin version) | R46: Alexandria and Same on Cephallenia; Clement's own day | No: Epiphanes's own saying. |
-| 3 | 6 | 2 | Clement of Alexandria says his followers held | R46 | R46: S5 and S11, `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 35225-35240 (a Latin version) | R46: Alexandria and Same on Cephallenia; Clement's own day | Yes: Clement, an opponent's charge. |
+| 3 | 6 | 2 | Clement of Alexandria, who wrote against them, says | R46 | R46: S5 and S11, `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 35225-35240 (a Latin version) | R46: Alexandria and Same on Cephallenia; Clement's own day | Yes: Clement, an opponent's report, with his leaning given ('who wrote against them'); 'held that wives should be shared' renders 'censent oportere uxores esse communes', a teaching, not a practice. |
 | 3 | 7 | 1 | Ptolemy wrote of the offerings the Savior wanted: | R28 | R28: S2, `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 34522-34530 | R28: Ptolemy to Flora | Yes: Ptolemy, quoted. |
 | 3 | 7 | 2 | He meant offerings of spiritual praises and glories | R28 | R28: S2, `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 34522-34530 | R28: Ptolemy to Flora | Inside the quote. |
 | 3 | 8 | 1 | His people kept the outward fast too. | R29 | R29: S2, `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 34541-34544 | R29: Ptolemy to Flora, of his own community | Yes: Ptolemy, credited ('he said'); the reason is his. |
@@ -183,3 +183,20 @@ Each point of the outside comparative review of the era-1 batch, and what the me
 Part 1's paragraph numbers moved up by one after the cut of 1.4.1; the table above and the rows now follow the brief as it stands.
 
 Card touches: the card's own words on Irenaeus's idol-feast report (card.json, "Irenaeus charges that the most perfect among them eat meat offered to idols", and the charges note beginning "Charges from opponents. Irenaeus charges...") use the verb this mend replaced in the brief; the card's rite text names Iao (card.json, the entry beginning "Irenaeus copies the words a newcomer speaks in the rite"); its Hippolytus entry names the Italian and Eastern branches with Heracleon, Ptolemy and "of soul" (card.json, the entry beginning "Hippolytus writes that the school divided"); the Gospel of Truth entry says no source held names its writer (consistent with the brief now). The card was not edited.
+
+Record fixes from the batch check: the Before cell of row 1.1.2 under Changed in the mend is restored to what it read, and the Julian row (Claims-Check 3, bar 6, R110) is restored to its place. Card-Handover.md now lists under Told elsewhere the details the batch mend left to the card: Iao and the bystanders' blessing (R56), Eleutherus and Carthage (R8), the two branches with "of soul" and "of spirit" (R67), Justin's list (R11), and Basilides' followers on marriage (R78).
+
+Mark's choice, 2026-12-08: 'Checker's words, all 22.' Applied:
+
+- F1, 1.1.2 (bar 20): split into two. 1.1.2 He said he was redeemed, and that he set his soul free from this age and from all things tied to it. 1.1.3 The people standing by anointed him with balsam. The row for 1.1.3 is back (R56).
+- F4, part one, 1.5.1 (bars 27, 22): As their opponents Irenaeus and Clement tell it, they called themselves people of spirit, saved by their nature, and left faith and good works to ordinary members. (R48, R51, R50)
+- F2, 1.6.2 (bar 15): They split over what kind of body the Savior had, into an Italian branch and an Eastern one. (R67)
+- F3, 1.7.2 (bars 1, 22): Another group, the Naassenes, called themselves Gnostics, people who know, Hippolytus says. (R92)
+- F4, part two, 1.9.1 (bars 27, 20): split into two. 1.9.1 Epiphanius, one of the opponents who kept much of what they wrote, copied the whole of Ptolemy's letter to a woman named Flora into his book. (R24) 1.9.2 About 375, he said Valentinus's followers were still left in Egypt. (R73) Paragraph 1.9's later sentences move down by one.
+- F5, 3.6.2 (bars 2, 22): Clement of Alexandria, who wrote against them, says his followers held that wives should be shared. (R46)
+
+The check gives five findings, F4 in two parts, so six sentences changed; it holds no other settling words.
+
+### Card follow-ups
+
+- uncertain[15] says "Clement says the followers of Epiphanes held wives in common". With F5 taken, it is out of step with the brief and with the card's own timeline[6] ("hold that wives should be shared"). A card edit for the card hand, through `Card_Edits.md`.
