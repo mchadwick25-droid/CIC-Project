@@ -30,7 +30,8 @@
     "seat-reassessing": 84014,
     "seat-skeptic": 81688,
     "claims-check": 119626,
-    "source-check": 221948
+    "source-check": 221948,
+    "ai-skeptic": 79407
   },
   "reported": {
     "research": 341081,
@@ -46,6 +47,7 @@
     "seat-reassessing": 84014,
     "seat-skeptic": 81688,
     "claims-check": 119626,
-    "source-check": 221948
+    "source-check": 221948,
+    "ai-skeptic": 79407
   }
 }
