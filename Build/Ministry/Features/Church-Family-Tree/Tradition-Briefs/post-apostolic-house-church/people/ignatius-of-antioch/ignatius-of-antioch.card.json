@@ -23,7 +23,7 @@
   ],
   "legacy": {
     "traces": [
-      "His death for Christ at Rome was told and retold. Irenaeus quotes the wheat line from a man condemned to the beasts. Origen says Ignatius fought with beasts at Rome. Eusebius gives it as a report, and sets it in Trajan's persecution in his Chronicle. Bede copies the Chronicle's entry in the eighth century.",
+      "His death for Christ was told and retold. Irenaeus quotes the wheat line from a man condemned to the beasts. Origen says Ignatius fought with beasts at Rome. Eusebius gives it as a report, and sets it in Trajan's persecution in his Chronicle. Bede copies the Chronicle's entry in the eighth century.",
       "The writers differ on how he died. Chrysostom says in the theater. Jerome says he heard the lions roar. Gildas says lions crushed him at Rome. The Martyrdom says beside the temple. The Ethiopic Synaxarium says the lions could not touch his body. Malalas alone sets his death at Antioch.",
       "Polycarp of Smyrna sent the letters of Ignatius he held to the church at Philippi, at its request, because they spoke of faith and patience.",
       "Eusebius of Caesarea names all seven letters, says which were written from Smyrna and which from Troas, and copies passages from them into his Church History. He writes that on his road through Asia Ignatius strengthened the churches by talks and warnings against the false teachings then spreading. He says Ignatius urged them to hold fast to the tradition of the apostles, and set it down in writing.",
@@ -383,7 +383,7 @@
       "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
       "lines": "6671-6676",
       "uncertain": "The modern English has fight, where the English prints be exposed to, from the translators' note at that word: Literally, to fight with (line 6675). The translators also note that some read the last question, and the clause after it, as statements rather than questions (lines 6677-6678). No Greek, Latin or Syriac of this letter is held.",
-      "secondReading": "same"
+      "secondReading": "minor"
     }
   ],
   "briefSources": [
@@ -782,7 +782,7 @@
         },
         {
           "when": "At Smyrna",
-          "text": "He tells Rome the churches there should know that those who went ahead of him from Syria to Rome for God's glory are to be told he is near.",
+          "text": "He writes that the church at Rome knows those who went ahead of him from Syria to Rome for God's glory, and asks it to tell them he is near.",
           "reference": "Ignatius, Letter to the Romans 10, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 7309-7320",
           "note": "He does not say who they were."
         },
@@ -1068,7 +1068,7 @@
         },
         {
           "when": "Late in the fourth century",
-          "text": "Chrysostom, preaching at Antioch on his feast, names him the God-bearer, archbishop of Antioch the great, carried off to Rome, who died a martyr there and was brought back to Antioch.",
+          "text": "The title of Chrysostom's eulogy, preached at Antioch on his feast, names him the God-bearer, archbishop of Antioch the great, carried off to Rome, who died a martyr there and was brought back to Antioch.",
           "reference": "John Chrysostom, Eulogy on Saint Ignatius, cic/texts/npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml lines 9936-9945"
         },
         {

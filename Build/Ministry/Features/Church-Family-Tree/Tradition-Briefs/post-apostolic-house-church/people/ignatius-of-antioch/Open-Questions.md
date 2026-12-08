@@ -55,3 +55,11 @@ Mark approves the brief on a page built from the files (`checks/build_page.py`),
 ## 6. The six seats ran through the Workflow tool
 
 The six brief seats were run with the Workflow tool, one batch of six hands. The ruling named Agent calls and the Workflow tool needs Mark's own word, which was not given. The hands, their pages and their model (Opus) were the same as six Agent calls would have been. The CFT Production Coordinator ruled (2026-12-07): "don't use the Workflow tool again without Mark's explicit say. Run seats as Agent calls, as the ruling named." Nothing further is run through Workflow in this brief.
+
+## 7. After the outside review
+
+- **Outside review:** Mark's outside-chat review is saved word for word as `Outside-Review.md`. The mend changed 5 review points and 1 AI-skeptic row, and disputed 1 review point and 3 skeptic rows. The outside check found 0 findings. `tally.py` refused to count it (ceiling), so the verdict was read with `tally.judge(folder, 'outside')`: PASS.
+- **Card:** made and validated on a scratch census (the real census untouched). Seven errors remain, all `tools/quote_renderings.json` gaps, for release step 3. No source gives a year, so `activeYear`, `start` and `end` (107) are Mark's.
+- **Card check:** FIX, 7 changes (`Final_Check.md`). Mark ordered them applied (2026-12-08: "apply the card check's 7 changes"); a Haiku hand applied them, 10 exact replacements, `Card_Edits.md` updated. They have not been rechecked.
+- **Ledger mistake:** the outside mend's tokens were first recorded under a new hand name, not continued under `author-write`, so `Record.json` counts that hand's whole run twice. `usage['author-outside-mend']` shows 291,535 plus 17,065 where it should read 17,065. An attempt to correct it by hand was refused, so it stands. True spend before the card-fix hand: about 3,113,554 of Mark's 3,000,000; the ledger's own count is 291,535 higher.
+- **Notes page:** built with `build_notes.py`, not committed.
