@@ -47,7 +47,8 @@
     "card-sync": 184320,
     "card-check-2": 118968,
     "seam-mend": 129825,
-    "check": 278691
+    "check": 278691,
+    "release": 49512
   },
   "reported": {
     "research": 319144,
@@ -76,7 +77,8 @@
     "card-sync": 184320,
     "card-check-2": 118968,
     "seam-mend": 129825,
-    "check": 92461
+    "check": 92461,
+    "release": 49512
   },
   "settled": [
     "outside"

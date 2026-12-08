@@ -53,7 +53,8 @@
     "batch-seat": 121270,
     "seam-mend": 118168,
     "seam-check": 177589,
-    "check": 265382
+    "check": 265382,
+    "release": 49512
   },
   "reported": {
     "research": 341081,
@@ -84,7 +85,8 @@
     "batch-seat": 121270,
     "seam-mend": 118168,
     "seam-check": 177589,
-    "check": 90174
+    "check": 90174,
+    "release": 49512
   },
   "settled": [
     "outside"

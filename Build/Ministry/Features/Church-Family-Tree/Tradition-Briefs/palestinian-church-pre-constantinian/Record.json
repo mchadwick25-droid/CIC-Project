@@ -57,7 +57,8 @@
     "card-sync": 141012,
     "card-check": 279701,
     "card-fix": 122724,
-    "check": 427215
+    "check": 427215,
+    "release": 49512
   },
   "reported": {
     "research": 346847,
@@ -92,7 +93,8 @@
     "card-sync": 141012,
     "card-check": 279701,
     "card-fix": 122724,
-    "check": 89956
+    "check": 89956,
+    "release": 49512
   },
   "settled": [
     "outside"
