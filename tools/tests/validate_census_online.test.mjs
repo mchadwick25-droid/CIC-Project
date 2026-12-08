@@ -1,11 +1,22 @@
 // Sources read online, for era 10 links (Decision-Log 2026-11-10, "Change order: evidence for era 10 links").
 // Run: node --test tools/tests/validate_census_online.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const [a, b] = census.movements.map(m => m.id).sort();
@@ -20,7 +31,7 @@ function errors(edge) {
     id: `${a}--${b}`, from: a, to: b, type: "influenced", note: "A short plain note.",
     citation_specificity: "A", verification_state: "verified-online", ...edge,
   };
-  const dir = mkdtempSync(join(tmpdir(), "census-online-"));
+  const dir = tempDir("census-online-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify({ ...census, edges: [full], retiredLinks: [] }));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", path], { encoding: "utf8" });

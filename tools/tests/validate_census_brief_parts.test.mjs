@@ -1,16 +1,27 @@
 // A brief of more than one part: briefParts names each part and counts its paragraphs, which add up to the
 // blank-line paragraphs of longDescription. Run: node --test tools/tests/validate_census_brief_parts.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
+
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 
 function errorsFor(c) {
-  const dir = mkdtempSync(join(tmpdir(), "census-parts-"));
+  const dir = tempDir("census-parts-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(c));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", path], { encoding: "utf8" });

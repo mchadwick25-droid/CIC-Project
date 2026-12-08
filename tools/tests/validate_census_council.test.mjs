@@ -1,11 +1,22 @@
 // Major councils, the new card keys and the quotation check.
 // Run: node --test tools/tests/validate_census_council.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const COUNCIL = "council-of-nicaea-325";
@@ -14,7 +25,7 @@ const PERSON = "arius";
 function errorsFor(change, flags = ["--skip-quotes"]) {
   const c = structuredClone(census);
   change(c, id => c.movements.find(m => m.id === id));
-  const dir = mkdtempSync(join(tmpdir(), "census-council-"));
+  const dir = tempDir("census-council-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(c));
   const run = spawnSync("node", ["tools/validate-census.mjs", ...flags, path], { encoding: "utf8" });

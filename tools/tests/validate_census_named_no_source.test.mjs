@@ -1,17 +1,28 @@
 // The list of items named with no source held: a name, where the sweep looked, and whether a source is held.
 // Run: node --test tools/tests/validate_census_named_no_source.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync, readdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const censusText = readFileSync("cic-website/data/world-census.json", "utf8");
 const oneText = "cic/texts/" + readdirSync("cic/texts").find((f) => f.endsWith(".txt"));
 
 function validate(rows) {
-  const dir = mkdtempSync(join(tmpdir(), "census-named-"));
+  const dir = tempDir("census-named-");
   writeFileSync(join(dir, "world-census.json"), censusText);
   writeFileSync(join(dir, "named-no-source.json"), JSON.stringify({ rows }));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", join(dir, "world-census.json")], { encoding: "utf8" });

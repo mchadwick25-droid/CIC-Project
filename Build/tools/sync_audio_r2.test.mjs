@@ -1,9 +1,20 @@
-import { test } from 'node:test';
+import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { signRequest, canonicalPath, planSync, parseArgs, localRecordings, bucketClient } from './sync_audio_r2.mjs';
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) fs.rmSync(dir, { recursive: true, force: true });
+});
+
 
 test('signature matches the published AWS get-vanilla vector', () => {
   const out = signRequest({
@@ -47,7 +58,7 @@ test('parseArgs reads the flags and rejects the rest', () => {
 });
 
 test('localRecordings lists mp3 files by their path from the site root and skips the rest', () => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'r2-'));
+  const root = tempDir('r2-');
   fs.mkdirSync(path.join(root, 'audio', 'worlds', 'x'), { recursive: true });
   fs.writeFileSync(path.join(root, 'audio', 'worlds', 'x', 'story.mp3'), 'abc');
   fs.writeFileSync(path.join(root, 'audio', 'worlds', 'manifest.json'), '{}');
