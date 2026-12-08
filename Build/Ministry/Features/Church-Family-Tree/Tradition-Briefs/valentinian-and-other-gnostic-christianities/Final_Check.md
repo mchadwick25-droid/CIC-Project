@@ -64,3 +64,29 @@ All are in `valentinian-and-other-gnostic-christianities.card.json` unless named
 
 - Where Basilides belongs, and whether Marcus folds into this tradition, is still open, as `Card_Edits.md` says.
 - The Connections list still has no field on the entry.
+
+## After the batch review
+
+**PASS.** No change needed.
+
+### What was checked
+
+1. **Changes listed.** The card's diff since the last card check (commit d916b990b) holds only `Card_Edits.md` items 58 and 59. Nothing else changed (step 2).
+2. **Item 58, `uncertain[15]`.** Clement's Latin, anf02 lines 35225-35226, reads "censent oportere uxores esse communes". "Held that wives should be shared" gives a teaching, as the Latin does. It now agrees with the card's Epiphanes line (35225-35240). The brief no longer tells Epiphanes, so nothing on the card restates a dropped sentence.
+3. **Item 59, the Ambrose line.** "Burned" is American spelling in the card's own English. The print, npnf210 lines 43306-43315, holds the rest of the line: the monks, the psalms, the feast of the Maccabees, the road blocked, "enraged by their insolence", the "hurriedly-built temple in some country village", and the thirty-two aeons. It agrees with the brief's 1.10.1. No other British spelling is on the card.
+4. **Items now sent to the card** (Plan.md, Out; Card-Handover.md, Told elsewhere). Each is on the card and held at its lines:
+   - R56: the rite line, anf01 32954-32959. It has Iao, "Peace be to all on whom this name rests", and the balsam.
+   - R8: the Prescription line, anf03 21331-21339, under "the blessed Eleutherus", with `uncertain[0]`. "Tertullian at Carthage" is in the witness line of the "About 200" period.
+   - R67: the Hippolytus line, anf05 9641-9663. It gives Heracleon and Ptolemy and the body "animal", rendered "of soul". It gives Axionicus and Bardesianes and the body "spiritual".
+   - R11: Justin's line, anf01 19244-19256. It lists the Marcians, Valentinians, Basilidians and Saturnilians.
+   - R78: the line on Basilides' followers and marriage, anf02 35160-35179. It has "non omnes capiunt" and "naturaliter feminam aversantur, qui... recte faciunt".
+   - R46: the Epiphanes line, anf02 35225-35240. It has the son of Carpocrates, "Justitiam Dei esse quamdam cure æqualitate communionem" (the scan's "cure" stands for "cum"), seventeen years, and honors at Same. The charge on wives is given as an opponent's.
+   - R52: the Marcus line, anf01 31764-31772. It has the mixed cups, consecrating them "in his presence", and the prayer that Charis fill the inner man and sow the mustard seed "as in good soil".
+5. **Fields that restate the brief.** Read against the mended brief: the Rome lines and `uncertain[0]`, Polycarp, Irenaeus on church members and on private teaching, the people of spirit, the split, Justin's groups, the Naassenes, Constantine, Julian, Epiphanius (Flora, Egypt, his youth, the eighty), Ambrose, the law of 428, Ptolemy's letter, the Self-Father book, the portrait and the seed, Heracleon on John and on confession, On Friends, the Gospel of Truth (`uncertain[7]`), the Naassene hymn, the inn, Basilides and Isidore, Cassian, the offerings and fasting, the idol-feast charge, the rites and the dying, and Basilides on martyrs. None is out of step.
+6. **Quotations.** All six `modern` renderings stand word for word in the brief (checked by exact string match). Printed wordings and `secondReading` did not change. They were checked in the card check above.
+7. **JSON.** The card loads as valid JSON.
+
+### Notes, not blocking
+
+- `uncertain[15]` says "the followers of Epiphanes". Clement's words are "those who come from Carpocrates and Epiphanes". The shorter form is true, and the timeline line gives both names.
+- The Marcus line calls Grace "the power before all things". The print has "Charis who is before all things". In Irenaeus's account Charis is one of the powers above, and the old brief glossed it the same way ("a power above"), so the gloss is held.
