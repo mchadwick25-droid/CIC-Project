@@ -27,12 +27,12 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| His greetings to households, widows, slaves and the married, and his counsel on them | R72, R76, R77, R81 | post-apostolic-house-church | Yes |
-| Polycarp's side of their tie, and Eusebius's reading of the letter to Polycarp | R95 | polycarp-of-smyrna | Yes |
-| His counsel to Polycarp as a bishop: the different dressings for different wounds, the anvil, Christ beyond time who became able to suffer | R74, R75 | polycarp-of-smyrna | Yes |
+| His greetings to households, widows, slaves and the married, and his counsel on them | R72, R76, R77, R81 | Post-Apostolic Household-Church Christianity | Yes |
+| Polycarp's side of their tie, and Eusebius's reading of the letter to Polycarp | R95 | Polycarp of Smyrna | Yes |
+| His counsel to Polycarp as a bishop: the different dressings for different wounds, the anvil, Christ beyond time who became able to suffer | R74, R75 | Polycarp of Smyrna | Yes |
 | His images of the faith: the cross as a crane, the star, the Gospel as the flesh of Jesus, the High Priest | R18, R23, R54, R58 | The teaching segment | Waiting list |
 | Antioch's first bishops: Evodius before him, and Heros or Cornelius after | R90, R97, R99, R103, R123, R126 | The church of Antioch in the apostles' generation | Waiting list |
-| The Martyrdom of Ignatius, and later letters written under his name | R115, R116, R117, R118, R119, R120, R124, R129 | apocryphal-and-pseudepigraphal-literature | Waiting list |
+| The Martyrdom of Ignatius, and later letters written under his name | R115, R116, R117, R118, R119, R120, R124, R129 | Apocryphal and Pseudepigraphal Literature in Christian Transmission | Waiting list |
 | His remains moved to the Tychaeum at Antioch, and the festival | R121 | A story brief | Waiting list |
 | Singing by turns, traced to a vision of his | R112, R146, R148 | A story on the singing at Antioch | Waiting list |
 | More of his own lines on the bishop and the church: bishops set in place by the will of Jesus Christ, the bread of God inside the altar, the silent bishop honored as the Lord, some who call a man bishop and act without him, meeting often, honoring the bishop | R13, R15, R16, R20, R26, R69 | The card | Card |
