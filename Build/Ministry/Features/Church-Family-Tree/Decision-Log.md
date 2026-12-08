@@ -8681,3 +8681,11 @@ The re-listen (`Relisten.md` in each folder) heard every changed part whole agai
 **Mark:** "Checker's words, both (Recommended)".
 
 The narrow last check (`Last-Check.md`) read only the sentences changed in the re-listen round: Modalism, Valentinian and Palestine clean; one break each in Novatianism and Bardaisan. Applied by Opus: Novatianism 2.3.1 "later in that century" is now "late in the fourth century" (after Socrates "of the next century" it was heard as the fifth); Bardaisan 1.5.1 is now "Jerome, writing at Bethlehem in 392, agrees with Eusebius that Bardaisan first followed the teacher Valentinus, then turned against him." (the old clause put Eusebius at Bethlehem). Both checked against their source lines (npnf203 38785, 40139-40141); both scripts pass. All five briefs go to release.
+
+## 2026-12-08 — The map card's list: every recording on the card
+
+**Mark:** "this is fine, but it should not only have the chapters, but all the people and stories (marked as such) wand a verticle scroll bar so this is what appears but you can then scroll down and see every recording on the card as part of the selection"
+
+**Found.** The list inside the map card's player already holds the brief's chapters, then Tradition, People and Stories. But on cards built as worlds (Syriac Edessa/Nisibis and the others in `audio/worlds-tree/`), the documented-story and legacy recordings the card plays elsewhere never reach the list: it looks for stories only in `audio/docstories/`. The list scrolls, but on many screens no scroll bar shows.
+
+**Doing.** The list is filled from every recording the card plays, each under a heading that names its kind, with a visible scroll bar. Tested across every card on the map, phone and desktop. It ships in the same pull request as the five briefs.
