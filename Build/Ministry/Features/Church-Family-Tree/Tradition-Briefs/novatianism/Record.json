@@ -24,7 +24,7 @@
     "seat-teacher": 81035,
     "seat-scholar": 81976,
     "seat-reassessing": 84014,
-    "x": 0
+    "seat-skeptic": 81688
   },
   "reported": {
     "research": 341081,
@@ -38,6 +38,6 @@
     "seat-teacher": 81035,
     "seat-scholar": 81976,
     "seat-reassessing": 84014,
-    "x": 0
+    "seat-skeptic": 81688
   }
 }
