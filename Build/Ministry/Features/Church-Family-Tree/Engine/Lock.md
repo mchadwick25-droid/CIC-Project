@@ -9,7 +9,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
 | `README.md` | 25dbb5ac66374a47 | M15 |
-| `Rulings.md` | 257cb29760671d05 | M21 |
+| `Rulings.md` | b54244b86a1ee26c | M22 |
 | `checks/build_notes.py` | 5889dd9a67b39200 | M20 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 0eb37d8b852f7c9b | V1 |
@@ -103,7 +103,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `standard/craft.md` | 28da41128558959f | V1 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
 | `standard/telling.md` | 4ca0907c80b86bec | V1 |
-| `standard/witness-aloud.md` | fd1f9da453eb14a7 | V1 |
+| `standard/witness-aloud.md` | 2d88d680ce8cb2d1 | M22 |
 | `steps/ai-skeptic.md` | c852bbe3ba0336aa | V1 |
 | `steps/batch.md` | 73d40c5cd76290f4 | M16 |
 | `steps/card-check.md` | 0e2b036090e19574 | M18 |

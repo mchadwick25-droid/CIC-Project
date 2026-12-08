@@ -8584,3 +8584,8 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Asked how the "Paid bulk runs" line of `CLAUDE.md` should read beside his no-sample rule for brief audio: "Exempt brief audio (Recommended)".
 
 **What changed.** `CLAUDE.md`, "Paid bulk runs are gated", now says a Church Family Tree brief recorded with the approved settings in `Brief-Kit/Recording_Settings.md` needs no sample; Mark approves its audio tokens with the final report instead. A new voice, new settings or a new service still gets a sample first. This closes the point left "Not changed here" in the entry "Two stops for Mark; no sample recordings; token spend never stops a brief (M21)".
+## 2026-12-08 — M22: the tradition engine goes lighter on "he wrote" too (Mark)
+
+**Mark's words.** "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes", then "what is the update on the small refinement to the engine and he said frequency".
+
+**What changed.** The tradition engine keeps its own copy of the writing rule, so the Kit sentence of the entry above does not reach it. Change order M22 adds the same sentence to `Engine/standard/witness-aloud.md`, after "People who speak and act in the brief are part of it, not citations". `Rulings.md` has the M22 row; `Lock.md` is written under M22; the rulings check, the replay and the engine tests pass. No check counts it and no limit is set.
