@@ -8693,3 +8693,9 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 ## 2026-12-08 — The five briefs' recording approved
 
 **Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".
+
+## 2026-12-08 — Scattered Households: R161 moves to Ignatius's shorter recension
+
+**Mark:** "a" — on Open-Gaps, "Scattered Households: the card's line on the old records quotes Ignatius's longer recension" (2026-12-08), option (a): move the row and the card line to the shorter recension, rather than label them as the later text or drop the line.
+
+Applied as a fix to a live text (`Engine/steps/changes.md`). R161 now quotes `anf01_apostolic-fathers-justin-irenaeus.xml` 7763-7770, the shorter form that S3 names, and the card's timeline line follows it, with the note that the word is read two ways. The card check passed (`Tradition-Briefs/post-apostolic-house-church/R161-Card-Check.md`). The census line and the tree page are updated (`Tradition-Briefs/post-apostolic-house-church/Release.md`, The fix to R161). Files: `Research.md`, `post-apostolic-house-church.card.json`, `Card_Edits.md` in that folder.

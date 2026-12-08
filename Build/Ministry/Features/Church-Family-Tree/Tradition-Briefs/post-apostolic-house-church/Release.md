@@ -36,3 +36,21 @@ Released 2026-12-07 in one batch with four other briefs, under `Engine/steps/rel
 - The Clement voice and the legacy paragraph: Mark, "Yes, both" (Decision-Log, "Scattered Households: two census sentences", 2026-12-07); now in the entry's `voices` and `legacy`.
 - Release without the notes page: Mark, "A, release now" (Decision-Log, "The five briefs released without their notes pages", 2026-12-07); now in this folder's `Open-Questions.md` and `Open-Gaps.md`.
 - The card-back summary held back: Mark, "a" (Decision-Log, "Scattered Households: the card-back summary waits for its recording", 2026-12-07); now in this folder's `Open-Questions.md` and `Open-Gaps.md`.
+
+## The fix to R161 (2026-12-08)
+
+A fix to a live text, under `Engine/steps/changes.md`, on Mark's ruling "a" (Decision-Log, "Scattered Households: R161 moves to Ignatius's shorter recension", 2026-12-08).
+
+- **What changed:** research row R161 now quotes the shorter form of Philadelphians 8 (`anf01_apostolic-fathers-justin-irenaeus.xml` 7763-7770), with the two readings of the disputed word noted and rated Contested. The card's one timeline line that stood on it is reworded, with a new reference and note (`Card_Edits.md`, The fix to R161). The census entry's matching `timeline` line is replaced with the card's. No other field changed. The brief text does not use R161, so it, its recording and `tools/quote_renderings.json` are unchanged.
+- **Card check:** `R161-Card-Check.md`, PASS, no FIX. Its one non-blocking note, a plainer wording for "this was the question", is not applied.
+- **Rebuilds:** `atlas-sync`; `generate_tree_pages.mjs`, which changed this brief's tree page and `cft-website/index.html`; `corpus_coverage.py`, which left `cic-website/data/corpus-coverage.json` unchanged. The notes page does not carry the line and was not rebuilt.
+- **Outcome:** `Record.json` already reads `released`; `tally.py outcome` was not run again.
+
+Checks, each with its output line:
+- `node tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json`: "628 movements, 736 edges, 10 eras — 0 errors, 4 warnings".
+- `python -m engine.m6.cli atlas-check` and `--edges-only`: "changes": [] for each.
+- `node tools/build_tree_site.mjs`: "tree site: 1795 own files (the map page slimmed, 628 tradition card files and 6 river card files added), 175 shared files, 0 mismatched, in .build/tree/".
+- `node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs`: "# pass 99, # fail 0".
+- `python tools/check_spelling.py --enforce --base origin/main`: "0 British spelling(s) found in 0 file(s); 0 in enforced trees".
+- `python tools/check_standard_lock.py --base origin/main`: "No locked standard file changed."
+- `python checks/check_lock.py`: "122 locked files match Lock.md".
