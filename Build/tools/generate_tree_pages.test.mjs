@@ -1,4 +1,4 @@
-import { test } from 'node:test';
+import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -11,11 +11,21 @@ import vm from 'node:vm';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const census = JSON.parse(fs.readFileSync(path.join(root, 'cic-website/data/world-census.json'), 'utf8'));
 
-function generate(c, audio = null) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-pages-'));
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) fs.rmSync(dir, { recursive: true, force: true });
+});
+
+function generate(c, audio = null, extra = []) {
+  const dir = tempDir('tree-pages-');
   const file = path.join(dir, 'census.json');
   fs.writeFileSync(file, JSON.stringify(c));
-  execFileSync('node', [path.join(root, 'Build/tools/generate_tree_pages.mjs'), '--census', file, '--out', dir, ...(audio ? ['--audio', audio] : [])], { stdio: 'ignore' });
+  execFileSync('node', [path.join(root, 'Build/tools/generate_tree_pages.mjs'), '--census', file, '--out', dir, ...(audio ? ['--audio', audio] : []), ...extra], { stdio: 'ignore' });
   return name => fs.readFileSync(path.join(dir, 'cft-website', name), 'utf8');
 }
 
@@ -66,7 +76,7 @@ test('the Listen block shows only when the recording matches the page text', () 
   const m = census.movements.find(x => x.longDescription && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
   const sha = t => crypto.createHash('sha256').update(t, 'utf8').digest('hex');
   const withManifest = entry => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+    const dir = tempDir('tree-audio-');
     fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(entry ? { [m.id]: entry } : {}));
     return generate(census, dir)(`tree/${m.id}.html`);
   };
@@ -83,7 +93,7 @@ test('the Listen block shows only when the recording matches the page text', () 
 test('the Listen block is labeled as the brief for its entry, with its length from the recording', () => {
   const m = census.movements.find(x => x.longDescription && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
   const sha = crypto.createHash('sha256').update(m.longDescription, 'utf8').digest('hex');
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+  const dir = tempDir('tree-audio-');
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ [m.id]: { file: `${m.id}.mp3`, bytes: 1200000, outputFormat: 'mp3_44100_64', text_sha256: sha } }));
   assert.ok(generate(census, dir)(`tree/${m.id}.html`).includes(`<p class="bp-label">The brief · ${m.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</p>`));
   assert.match(generate(census, dir)(`tree/${m.id}.html`), /data-duration="150"/);
@@ -477,7 +487,7 @@ test('the map card shows the printed originals and references below the brief, c
 test('a council page shows how it worked, the printed wording behind its quotations, and its story with recording', () => {
   // Its own recordings folder: an empty tree manifest, and a docstory manifest made from the story's current text.
   const nicaea = census.movements.find(m => m.id === 'council-of-nicaea-325');
-  const audio = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-')), 'tree');
+  const audio = path.join(tempDir('tree-audio-'), 'tree');
   fs.mkdirSync(audio); fs.mkdirSync(path.join(path.dirname(audio), 'docstories'));
   fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
   const hash = crypto.createHash('sha256').update(nicaea.documentedStories[0].text).digest('hex').slice(0, 16);
@@ -616,7 +626,7 @@ test('a page with none of the new fields shows its other sections, and no timeli
 });
 
 test('a recorded brief keeps its text behind Read along; an unrecorded one shows it open', () => {
-  const audio = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-')), 'tree');
+  const audio = path.join(tempDir('tree-audio-'), 'tree');
   fs.mkdirSync(audio); fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
   const open = generate(census, audio)('tree/ambrose-of-milan.html');
   assert.doesNotMatch(open, /class="read-along"/);
@@ -663,7 +673,7 @@ const partsCensus = () => {
   return c;
 };
 const recordedAudio = m => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+  const dir = tempDir('tree-audio-');
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ [m.id]: { file: `${m.id}.mp3`, bytes: 1, md5: 'x', text_sha256: crypto.createHash('sha256').update(m.longDescription, 'utf8').digest('hex') } }));
   return dir;
 };
@@ -683,7 +693,7 @@ test('a recorded brief in parts lists its parts under the player, each a link to
 });
 
 test('an unrecorded brief in parts shows its headings and no part buttons; a brief whose counts do not add up reads as one', () => {
-  const audio = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
+  const audio = tempDir('tree-audio-');
   fs.writeFileSync(path.join(audio, 'manifest.json'), '{}');
   const open = generate(partsCensus(), audio)(`tree/${partsEntry.id}.html`);
   assert.match(open, /<h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3>/);
@@ -713,14 +723,8 @@ test('the brief splits into paragraphs on a blank line only, as the map card and
 });
 
 test('the notes switch shows at the end of the read-along only when the brief has a notes page', () => {
-  const notes = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-notes-'));
-  const page = () => {
-    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-pages-'));
-    const file = path.join(dir, 'census.json');
-    fs.writeFileSync(file, JSON.stringify(census));
-    execFileSync('node', [path.join(root, 'Build/tools/generate_tree_pages.mjs'), '--census', file, '--out', dir, '--audio', recordedAudio(partsEntry), '--notes', notes], { stdio: 'ignore' });
-    return fs.readFileSync(path.join(dir, 'cft-website/tree', `${partsEntry.id}.html`), 'utf8');
-  };
+  const notes = tempDir('tree-notes-');
+  const page = () => generate(census, recordedAudio(partsEntry), ['--notes', notes])(`tree/${partsEntry.id}.html`);
   assert.doesNotMatch(page(), /class="notes-link"/);
   fs.writeFileSync(path.join(notes, `${partsEntry.id}.html`), '<!doctype html>');
   assert.match(page(), new RegExp(`<p class="notes-link"><a href="notes/${partsEntry.id}\\.html">Open the sources and notes for this brief</a></p></details>`));
