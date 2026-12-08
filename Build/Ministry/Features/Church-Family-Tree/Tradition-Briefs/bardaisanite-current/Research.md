@@ -341,6 +341,12 @@ Where the surviving record is lopsided, and why: their own record is one dialogu
 | "Christians fasted on the days of the readings" | The dialogue says they met on the first day of the week and fasted on certain days; which days is unclear (the English and the Latin differ). | R19 |
 | "Bardaisan travelled to India" | Porphyry says Indian envoys told him of India when they met him in Syria. | R112, R115 |
 | "Bardaisan was a bishop", or "a church was built in his honour" | Only al-Masudi, in the 10th century, says so. | R133 |
+| "the urge to harm still left in people will end" | The dialogue says the urge to harm still left in "them", the beings or natures that harmed one another before the world was made, will end. | R22 |
+| "what the law counts as disgrace" | "what is counted as disgrace" (the Greek νομιζομέναις ἀτιμίαις: reputed disgraces). | R29 |
+| "Bardaisan welcomed Avida's doubt", or his saying on good questions set as his answer to "I cannot believe unless I am convinced" | The dialogue says Bardaisan answered that Avida was unwilling to believe, like many without faith, and spoke instead to "you who do believe"; the saying on asking questions comes earlier, on asking the teacher rather than his peers. | R4, R8 |
+| "in their songs" or "their hymns told" for the lines on the hidden son | Ephrem says Bardaisan's pupils "say, as children do," that something flowed down from the Father of Life; he does not call those lines a hymn. | R40 |
+| "opponents quoted their hymns" | Ephrem quoted their hymns; no other opponent held does. | R30, R40-R45, R58 |
+| "in the days of Jacob of Edessa a man argued with Vologes" | Jacob of Edessa, about 700, records a Harran man's account of arguing with Vologes; he gives no date for the debate. | R95 |
 
 ## Not for the brief
 

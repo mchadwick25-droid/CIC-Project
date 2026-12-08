@@ -1,10 +1,14 @@
 {
   "kind": "tradition",
-  "parts": null,
+  "parts": 3,
   "rounds": [
     {
       "stage": "plan",
       "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
     }
   ],
   "outcome": "",
@@ -19,7 +23,8 @@
     "seat-pastor": 81311,
     "seat-teacher": 81629,
     "seat-reassessing": 82356,
-    "claims-check": 131343
+    "claims-check": 131343,
+    "source-check": 196874
   },
   "reported": {
     "research": 319144,
@@ -32,6 +37,7 @@
     "seat-pastor": 81311,
     "seat-teacher": 81629,
     "seat-reassessing": 82356,
-    "claims-check": 131343
+    "claims-check": 131343,
+    "source-check": 196874
   }
 }
