@@ -269,3 +269,27 @@ Card lines whose wording now differs from the brief (the card is not edited here
 - Line 308 (Origen's first stay): "The bishops of that country asked him to preach ..."; the brief now says "the bishops of Palestine" and "On a first stay". The card line is accurate, with Palestine named in its sentence before.
 - Line 314 (Demetrius's objection): "Demetrius, bishop of Alexandria, wrote that ..."; the brief now adds "Origen's own city". The card line is accurate.
 - Line 540 (Agapius): "Eusebius says Agapius succeeded Theotecnus ..."; the brief now gives "whom he knew" and no longer names Theotecnus. The card line is accurate to R106.
+
+### The re-listen (Relisten.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Apply 19, check just those (Recommended)", 19 findings across the five briefs. All five findings in this folder's Relisten.md are applied in their own words. Each result was set against its rows in Research.md and stays true; no row is dropped, no quote or rendering is changed. Sentence numbers below are as the brief now stands.
+
+| Finding | Part, sentence | Before | After | Rows |
+|---|---|---|---|---|
+| 1 | 2.1.1-2 (split) | On a first stay at Caesarea, before Origen had settled there or been ordained an elder of the church, the bishops of Palestine asked him to explain the Scriptures to the people in public. | On his first stay at Caesarea, Origen had not yet settled there or been ordained an elder of the church. Even so, the bishops of Palestine asked him to explain the Scriptures to the people in public. | R16 ("requested him to preach and expound the Scriptures publicly, although he had not yet been ordained as presbyter"); the rest of paragraph 1 is renumbered 2.1.3-5 |
+| 2 | 2.6.2 | Photius, reading it centuries later, says Pamphilus wrote five of its six books in prison with Eusebius, who wrote the sixth after Pamphilus died. | Photius, reading it centuries later, says Pamphilus, an elder of Caesarea, wrote five of its six books in prison with his friend Eusebius, who wrote the sixth after Pamphilus died. | R114 (Photius's account, in his voice); R107 ("esteemed worthy of the office of presbyter in that parish"); R71 ("my dearest friend Pamphilus") |
+| 3 | 3.3.1 | Eusebius says that many leaders of the country churches readily endured terrible sufferings that first year. | Eusebius, who saw these years at Caesarea, says that many leaders of the country churches readily endured terrible sufferings that first year. | R60; R71, R96 (Eusebius at Caesarea, his own sight from 303); S10 ("own: a member of the church of Caesarea, eyewitness") |
+| 4 | 3.7.1-2 | After two full years, Egyptian believers who had gone with the confessors to the mines of Cilicia were seized at the gates of Caesarea. Eusebius says this was the occasion of martyrdom for Pamphilus and his fellow prisoners. | Pamphilus had been in prison two full years when Egyptian believers who had gone with the confessors to the mines of Cilicia were seized at the gates of Caesarea. Eusebius says this was the occasion of martyrdom for him and his fellow prisoners. | R82 ("After these persons had continued in prison for two entire years, the occasion of their martyrdom was a second arrival of Egyptian brethren") |
+| 5 | 1.9.3 | ... and drew on the library at Jerusalem for his history of the church. | ... and drew on the library Alexander had founded at Jerusalem for his history of the church. | R116, R15 ("which was established by Alexander, who at that time presided over that church") |
+
+The sentence table above is split and renumbered for part 2, paragraph 1 (now five sentences), its rows widened at 2.6.2 and 3.3.1, and its Sentence opens column follows the changed openings of 2.1.1, 2.1.2, 3.3.1 and 3.7.1.
+
+The scripts after these changes: check_record exits 0. check_brief breaks no hard limit. New looks from these words: part 2's reading grade is now 8.0 with names left out, under the alarm line of 8.0 (`standard/accessibility.md`: an alarm, not a fail); paragraph 1 of part 2 has five sentences; 2.6.2 is 30 words and 3.7.1 is 29; "the bishops of Palestine" is still listed as a phrase used again in part 2. Each is the checker's wording as Mark chose it, and nothing is simplified to move a score.
+
+Card lines (the card is not edited here): none now reads unclear or untrue against the brief.
+
+- Line 308 (Origen's first stay): "though he was not yet ordained an elder of the church"; the brief's split says the same.
+- Line 752 (Photius on the Defense of Origen): gives no role for Pamphilus or tie to Eusebius; accurate, and the card names both elsewhere.
+- Line 655 ("many rulers of the country churches"): unchanged by this round; still "rulers" where the brief says "leaders", as noted before.
+- Line 851 (the second arrival of Egyptian brethren): "After Pamphilus and the others had continued in prison two entire years"; the brief now counts the two years from Pamphilus's jailing in the same way.
+- Lines 188 and 1029 (the library at Aelia): "Alexander founded it"; the brief now says the same.

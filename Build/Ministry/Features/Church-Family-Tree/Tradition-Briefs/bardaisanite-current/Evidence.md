@@ -37,8 +37,8 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 1 | His friends told Avida that if he would only | R8 | `anf08…xml` 67975-67977 | Edessa, early 3rd century | No |
 | 2 | 1 | 2 | Avida, newly joined to Bardaisan's pupils | R5, R8 | `anf08…xml` 67960-67962, 67976-67977 | Edessa; date rough (Dates table) | Quote: Avida's words, to his teacher |
 | 2 | 2 | 1 | Bardaisan had already told him it is a good thing | R4 | `anf08…xml` 67942-67943 | Edessa, early 3rd century | No; order as the dialogue has it (Do not say, R4, R8) |
-| 2 | 2 | 2 | Now he said Avida was unwilling to believe | R8 | `anf08…xml` 67979-67984 | Edessa, early 3rd century | No: as the Do not say list words it (R4, R8) |
-| 2 | 2 | 3 | He spoke on why God had not made people unable | R8, R3 | `anf08…xml` 67984, 68007-68008, 67922-67926 | Edessa, early 3rd century | No: the question he takes up is Avida's own (R3; "concerning this matter about which he asks", 67984; "How is it that God did not so make us that we should not sin", 68007-68008) |
+| 2 | 2 | 2 | Now he said Avida was unwilling to believe | R8 | `anf08…xml` 67978-67984 | Edessa, early 3rd century | No: as the Do not say list words it (R4, R8) |
+| 2 | 2 | 3 | He spoke on why God had not made people unable | R8, R3 | `anf08…xml` 67983-67984, 68006-68007, 67922-67926 | Edessa, early 3rd century | No: the question he takes up is Avida's own (R3; "concerning this matter about which he asks", 67983-67984; "How is it that God did not so make us that we should not sin", 68006-68007) |
 | 2 | 2 | 4 | If people had been made that way | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote: Bardaisan in the dialogue |
 | 2 | 2 | 5 | They would be a tool in the hand of whoever | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote (carried) |
 | 2 | 2 | 6 | They would be like a harp someone else plays | R6 | `anf08…xml` 68011-68013 | Edessa, early 3rd century | No |
