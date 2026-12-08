@@ -24,19 +24,19 @@ Lopsided: nearly half their own rows are Eusebius's, mostly his Martyrs of Pales
 
 **Told short** (see Short-Telling.txt, Part 1)
 
-**Rows:** R1-R3, R15, R58, R82, R92, R100, R114, R116, R117, R121, R122, R124, R125, R141. The bishops, Alexander, Narcissus, ties with Antioch and holy places (R4-R6, R9-R14, R101-R106, R109-R112, R134, R135) go to the card or their homes, not told here, so part 1 holds few names.
+**Rows:** R1-R3, R15, R58, R61, R64, R71, R79, R91, R92, R96, R116, R117, R119, R121, R122, R125. Alexander, Narcissus, ties with Antioch and holy places go to Told elsewhere.
 
 ## Part 2: The school and the library at Caesarea
 
 **Told short** (Part 2)
 
-**Rows:** R16-R19, R21-R24, R26-R27, R28-R33, R35-R36, R37-R39, R41-R44, R46-R56, R79, R113, R119.
+**Rows:** R16-R18, R21-R23, R26, R29-R34, R36, R37, R46, R47, R49-R54, R56. The Africanus genealogies and Chronography, Origen's guess on the elders and Pamphilus's answers to the charges go to Told elsewhere.
 
 ## Part 3: The eight years
 
 **Told short** (Part 3)
 
-**Rows:** R59-R65, R67-R76, R78, R81, R83-R86, R88-R91, R96-R99, R108, R130-R133, R144-R145, R95.
+**Rows:** R59-R61, R64, R71, R74, R82-R84, R88-R92, R97, R130-R133. Other martyrs, Marinus and Apphianus go to Told elsewhere.
 
 ## Across the brief
 
