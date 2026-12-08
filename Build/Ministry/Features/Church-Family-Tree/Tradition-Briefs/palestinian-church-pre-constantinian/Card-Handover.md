@@ -6,7 +6,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 
 ## Sent to the card by the plan
 
-- The contested items: Photius's report that Pamphilus wrote five books of the Defence of Origen in prison with Eusebius (R114), the bishop who ordained Origen (R20, R140), the year of his move to Caesarea (R21), the month the persecution began (R58) and the month Procopius died (R59, R133), the place of Origen's death (R115, R142), the claim that Pamphilus taught Eusebius (R128, R129) and that he wrote nothing of his own (R120).
+- The contested items: Photius's report that Pamphilus wrote five books of the Defence of Origen in prison with Eusebius (R114), the bishop who ordained Origen (R20, R140), the year of his move to Caesarea (R21), the month the persecution began (R58), its end after eight years (R92) and the month Procopius died (R59, R133), the place of Origen's death (R115, R142), the claim that Pamphilus taught Eusebius (R128, R129) and that he wrote nothing of his own (R120).
 - Narcissus's age, 116 in the Greek and 110 in the ANF English (R11).
 - Epiphanius's later account of Origen at Jerusalem, told only by a hostile writer (R138, R139).
 - That the census's tie of this church to the later church of Jerusalem is rated Inferential-Thin and no held line makes it.
@@ -17,8 +17,8 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 | A piece of the record | Rows | Its one home | Home exists? |
 |---|---|---|---|
-| Alexander of Jerusalem: his coming from Cappadocia, his shared bishopric with Narcissus, his letters to Antioch and to Origen, his two confessions and death in prison | R12, R13, R14, R110, R126, R127 | a person brief for Alexander of Jerusalem | no (waiting list) |
-| Narcissus of Jerusalem: the oil at the paschal vigil, his retreat and return, the bishops after him | R6, R8, R9, R12, R103, R104, R105, R109 | a person brief for Narcissus of Jerusalem, and the bishops of Caesarea | no (waiting list) |
+| Alexander of Jerusalem: his shared bishopric with Narcissus beyond the brief's one scene, his letters to Antioch and to Origen, his two confessions and death in prison | R12, R13, R14, R110, R126, R127 | a person brief for Alexander of Jerusalem | no (waiting list) |
+| Narcissus of Jerusalem: his retreat and return, the bishops after him | R6, R8, R9, R12, R103, R104, R105, R109 | a person brief for Narcissus of Jerusalem, and the bishops of Caesarea | no (waiting list) |
 | Jerusalem's church of the circumcision before Hadrian; the Lord's relatives from Nazara and Cochaba | R5, R40 | ebionite-nazoraean-current | yes |
 | Julius Africanus in full: the Emmaus mission, the Gospel family lines, the Chronography, Jacob's tent at Edessa | R27, R28, R37, R38, R39, R40, R41, R42, R43, R44 | a person brief for Julius Africanus | no (waiting list) |
 | Abgar at Edessa, as Africanus has it | R45 | syriac-edessa-nisibis | yes |
@@ -62,8 +62,14 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 
 ## Qualifications and disputes the brief left out
 
-- The month the persecution began is April in the Martyrs of Palestine and March in the Church History; both agree on the year and on the time near the feast of the passion.
-- Procopius's death day is the seventh before the ides of June in the shorter form and the Nones of July in the Latin of the longer form.
+- Eusebius wrote the Martyrs of Palestine in a shorter and a longer form, and the two differ on particular claims. The month the persecution began is April in the shorter form and March in the Church History; both agree on the year and on the time near the feast of the passion.
+- Procopius's death day is the seventh before the ides of June (7 June) in the shorter form and the seventh of Desius, the Nones of July (7 July), in the Latin of the longer form. The brief says only "summer of 303", which holds for both.
+- Procopius's line is quoted in the shorter form as a sentence "which displeased them"; the words of Homer, that it is not good to have many lords, one Lord and one King, are given only in the Latin Passion of Procopius, the longer form, and the brief tells them as Procopius's own answer.
+- Of the confessors beheaded at the mines of Phaeno, the shorter Martyrs of Palestine counts forty lacking one (thirty-nine), and the Church History says Silvanus died with thirty-nine others. The brief says "about forty" and does not choose.
+- Pamphilus was jailed in the fifth year of the persecution, about 307, and the shorter form says he and his companions lay in prison two entire years before the Egyptians came to Caesarea. A February death after two entire years falls about 309 or 310; the brief says about 310, open by a year.
+- The brief calls Eusebius a witness, not an eyewitness of every event. He saw the churches torn down, the Scriptures burned and some martyrs, and he lived in Pamphilus's house; for other events he is a later reporter, not a witness on the spot.
+- The persecution in Palestine ended after eight complete years with a recantation by the rulers (the shorter form, 13.11 and 13.14). That is not the same as the measure of 311 or the later persecution under Maximinus, which these sources do not hold; the brief ends with John and the mines and leaves the end of the persecution to the card.
+- The church of Roman Palestine here is the church of Caesarea and its school. The wider Palestinian landscape, the Jewish-Christian currents and Jerusalem's own identity as the mother city and a place of pilgrimage belong to other entries; the brief shows Jerusalem only through Narcissus and Alexander.
 - Origen's move to Caesarea is the tenth year of the emperor Alexander in Eusebius's History and the eleventh in Jerome's Chronicle.
 - Photius, six centuries later, says Pamphilus wrote five of the six books of the Defence of Origen in prison with Eusebius; the Life of Pamphilus as Jerome quotes it says he wrote only letters.
 - Eusebius names Theoctistus as the bishop of Caesarea who ordained Origen with Alexander; Photius's summary names Theotecnus.
@@ -76,12 +82,12 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | The brief says | Their own reckoning | How it is reached | Rows |
 |---|---|---|---|
 | In the time of Victor, bishop of Rome | from the tenth year of Commodus (Church History V.22) | Victor's accession; the synod itself is not dated | R1, R2 |
-| In the spring of 303 | the nineteenth year of Diocletian, near the feast of the passion | Widely Accepted | R58 |
+| In the spring of 303 | the nineteenth year of Diocletian, near the feast of the passion | Widely Accepted; the Martyrs of Palestine and the Church History differ on the month | R58 |
 | In the summer of 303 (Procopius) | the seventh of Desius in the first year of the persecution | worked out; the month is Contested | R59, R133 |
 | About 231 | the tenth year of the emperor Alexander | worked out; the sources differ by a year | R21 |
-| About 310 | the nineteenth of Peritius, two years after Pamphilus's arrest | worked out; open by a year | R82, R83 |
-| The next year | the second year of the persecution, counted from the spring of 303 | counted from R58 | R58, R64 |
-| About 307 | the fifth year of the persecution | worked out; open by a year | R71 |
+| About 310 | the nineteenth of Peritius, February 16, after two entire years in prison | worked out from the fifth year of the persecution; open by a year | R82, R83 |
+| The next year | the second year of the persecution | counted from the spring of 303 | R58, R64 |
+| About 307 | the fifth year of the persecution, counted from the spring of 303 | worked out; open by a year | R71 |
 
 ## Census leads the sources do not hold
 
