@@ -24,19 +24,19 @@ Lopsided: nearly half their own rows are Eusebius's, mostly his Martyrs of Pales
 
 **Told short** (see Short-Telling.txt, Part 1)
 
-**Rows:** R1-R3, R15, R58, R61, R64, R71, R79, R91, R92, R96, R116, R117, R119, R121, R122, R125. Alexander, Narcissus, ties with Antioch and holy places go to Told elsewhere.
+**Rows:** R1-R3, R7, R10, R11, R15, R58, R61, R71, R79, R91, R92, R96, R106, R116, R119, R121, R122.
 
 ## Part 2: The school and the library at Caesarea
 
 **Told short** (Part 2)
 
-**Rows:** R16-R18, R21-R23, R26, R29-R34, R36, R37, R46, R47, R49-R54, R56. The Africanus genealogies and Chronography, Origen's guess on the elders and Pamphilus's answers to the charges go to Told elsewhere.
+**Rows:** R16-R18, R21-R23, R26, R29-R33, R36, R37, R46, R47, R49-R52, R54, R56, R114.
 
 ## Part 3: The eight years
 
 **Told short** (Part 3)
 
-**Rows:** R59-R61, R64, R71, R74, R82-R84, R88-R92, R97, R130-R133. Other martyrs, Marinus and Apphianus go to Told elsewhere.
+**Rows:** R59-R61, R64, R71, R74, R82-R84, R88-R92, R130-R133.
 
 ## Across the brief
 
