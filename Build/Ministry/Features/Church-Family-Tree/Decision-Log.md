@@ -8584,3 +8584,14 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes", then "what is the update on the small refinement to the engine and he said frequency".
 
 **What changed.** The tradition engine keeps its own copy of the writing rule, so the Kit sentence of the entry above does not reach it. Change order M22 adds the same sentence to `Engine/standard/witness-aloud.md`, after "People who speak and act in the brief are part of it, not citations". `Rulings.md` has the M22 row; `Lock.md` is written under M22; the rulings check, the replay and the engine tests pass. No check counts it and no limit is set.
+
+## 2026-12-08 — Era 1: the batch comparison, its mend, and the Palestine opening (Mark)
+
+**Mark's words.**
+
+- Asking for the review: "i would like one outside opus review that compares the 5 in the batch to the 2 best earlier (sysriac and scattared). just to make sure we maintained the quality in a full batch run through as we did with the individual processes. from the various customer perspectives".
+- On its finding (the batch "slipped, modestly": rigor and restraint held; story and one-hearing clarity fell in Valentinian, Bardaisan and Modalism, and Palestine's part 1 was weak): "Targeted mends first (Recommended)".
+- On the 22 findings the fresh Opus checks of that mend left standing: "Checker's words, all 22 (Recommended)".
+- On Palestine's part 1 opening: "Pamphilus opening (Recommended)".
+
+**What changed.** Each of the five briefs had one author mend at the points the review named, with American spelling and the batch-wide formulas removed. A fresh Opus check heard each changed sentence in context (`Batch-Check.md` in each folder), and a Haiku hand applied the checkers' words. Each `Evidence.md` lists the mend, the check and Mark's choice under "The batch review". Palestine's `Plan.md` opening line, its part 1 title (now "Pamphilus, the letter and the edicts") and `Short-Telling.txt` follow the new opening.

@@ -20,7 +20,7 @@ Lopsided: nearly half their own rows are Eusebius's, mostly his Martyrs of Pales
 
 **Whose record this is, and where the brief says so:** the church's own, nearly all through Eusebius, a member of the Caesarea church and eyewitness (S10, S11). Part 1 says so once, in the sentence on him. Epiphanius, hostile and late, and Firmilian, outside, do not set proportions.
 
-## Part 1: The letter, the edicts and the library
+## Part 1: Pamphilus, the letter and the edicts
 
 **Told short** (see Short-Telling.txt, Part 1)
 
@@ -40,7 +40,7 @@ Lopsided: nearly half their own rows are Eusebius's, mostly his Martyrs of Pales
 
 ## Across the brief
 
-**Opening** (part 1): the bishops' letter, "send copies of our letter to every church," with Alexandria keeping the day by letters (R1-R3). Part 3 opens on Procopius at the libation (R59, R132); part 2 on the bishops asking Origen to preach (R16-R17).
+**Opening** (part 1): Pamphilus at Caesarea, sharing his goods with the needy, given to the Scriptures, lending them "to women as well as men" (R79, R122, R71, R119); the center follows, then the bishops' letter, "send copies of our letter to every church," with Alexandria keeping the day by letters (R1-R3). Mark, 2026-12-08: "Pamphilus opening (Recommended)". Part 3 opens on Procopius at the libation (R59, R132); part 2 on the bishops asking Origen to preach (R16-R17).
 
 **Quotes** (row, job):
 - R3: how the churches kept faith with each other by letter.
