@@ -509,7 +509,7 @@
     },
     {
       "when": "The 250s",
-      "headline": "Cyprian and Firmilian argue over their baptism",
+      "headline": "Cyprian argues against their baptism",
       "lines": [
         {
           "when": "date unknown",
@@ -938,24 +938,24 @@
           "note": "Basil says the custom differed by region."
         },
         {
-          "when": "375, by the editor's date",
+          "when": "the 370s",
           "text": "Basil's canon says that of the Novatians a canon has been pronounced, although a different one.",
           "reference": "Basil, Letter 199, cic/texts/npnf208_basil-letters-select-works.xml lines 36548-36549"
         },
         {
-          "when": "381, by the editor's note",
+          "when": "around 379 to 381, while Gregory was at Constantinople",
           "text": "Gregory of Nazianzus, preaching at Constantinople, answers those who say Novatus would not receive those who lapsed in the persecution: if they were unrepentant he was right, but if he refused those who wore themselves out with weeping, Gregory will not imitate him. He adds that Novatus never punished covetousness, a second idolatry, yet condemned fornication.",
           "reference": "Gregory of Nazianzus, Oration 39.18, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 37753-37764",
           "note": "An opponent's words."
         },
         {
-          "when": "381, by the editor's note",
+          "when": "around 379 to 381, while Gregory was at Constantinople",
           "text": "Gregory asks whether those who refuse young widows liberty to marry on account of the risk at their age will do so.",
           "reference": "Gregory of Nazianzus, Oration 39.18, cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml lines 37743-37745",
           "note": "Gregory's question to them; no other held source says they forbade young widows to remarry."
         },
         {
-          "when": "385, by the editor's heading",
+          "when": "late 4th century",
           "text": "Jerome writes that if Novatian says none but renegade Christians can sin against the Holy Spirit, then the Jewish people who blasphemed Christ were not guilty of that sin. He says that if Novatian can bring an instance of a renegade who has called Christ Beelzebub, he will give up his position.",
           "reference": "Jerome, Letter 42, to Marcella, cic/texts/npnf206_jerome-principal-works.xml lines 8404-8406, 8452-8454",
           "note": "Novatian's reading, as an opponent gives it."
@@ -1284,8 +1284,7 @@
     },
     {
       "when": "5th century",
-      "headline": "Socrates writes of Novatian churches in his own day",
-      "witness": "Socrates of Constantinople",
+      "headline": "Writers of the fifth century tell of Novatian churches in their own day, and Leo of Rome receives a Novatian bishop and his people",
       "lines": [
         {
           "when": "in Socrates's own day",
@@ -1342,8 +1341,14 @@
           "note": "Theodoret wrote at Cyrrhus in the fifth century; the scan's stray marks in the Greek are left out of this reading."
         },
         {
+          "when": "5th century, date unknown",
+          "text": "A canon printed as the seventh of the council of Constantinople says that Arians, Macedonians, Sabbatians, Novatians, who call themselves Cathari or Aristori, Quartodecimans and Apollinarians are received when they give a written renunciation and anathematize every heresy. They are then sealed, anointed with holy oil on the forehead, eyes, nostrils, mouth and ears.",
+          "reference": "Canons of Constantinople, canon 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 14977-14988",
+          "note": "Printed among the canons of the council of 381, but missing from the old Latin versions of the canons. Its date is not known; it sits here as the notes of the printed volume place it (lines 14946-14947, 14965-14971)."
+        },
+        {
           "when": "in the time of Leo of Rome, 5th century",
-          "text": "Leo, bishop of Rome, writes to the bishops of Mauretania Caesariensis that Donatus of Salacia, who has been converted from the Novatians, is to preside over the Lord's flock with his people, on condition that he sends Leo a certificate of his faith in which he condemns the error of the Novatian teaching and openly confesses the catholic truth.",
+          "text": "Leo, bishop of Rome, writes to the bishops of Mauretania Caesariensis that Donatus of Salacia, who has been converted from the Novatians with his people, is to preside over the Lord's flock, on condition that he sends Leo a certificate of his faith in which he condemns the error of the Novatian teaching and openly confesses the catholic truth.",
           "reference": "Leo, Letter 12.6, cic/texts/npnf212_leo-great-gregory-great.xml lines 2684-2694",
           "note": "The last held notice of a Novatian bishop and his people. No held old source says how long they lasted."
         }
@@ -1358,11 +1363,11 @@
     "Which sins they shut out. Ambrose says they held all sins equal, and then reports their own answer, that they forgave the lesser sins and refused only the graver ones. Cyprian sets the Stoic rule of equal sins against them. Asclepiades, as Socrates gives him, says the Scriptures name many sins unto death besides sacrifice, and that they put laymen out for them. Augustine, Epiphanius and Theodoret say they refuse a second marriage, and Socrates says the Novatians of Phrygia do. Gregory of Nazianzus asks of them about young widows, and no other held source says it.",
     "Trophimus. Cyprian says Novatian's letters charged Cornelius with holding communion with Trophimus and the sacrificers. The letters, he says, claimed Trophimus kept a priest's place; Cyprian says he was received only as a layman. Novatian's letters are not held.",
     "The name. Eusebius and the council of Nicaea say they called themselves Cathari, the pure. Eusebius says they did so in the pride of their imagination. Ambrose says they call themselves pure. Athanasius says they are named from Novatus, and Augustine says they are also called Novatians.",
-    "Which of Novatian's writings are held. On the Trinity, On the Jewish Meats, a letter to his people, and the letter of the Roman clergy to Cyprian, whose writer Cyprian names as Novatian, are held whole. Jerome names On the Passover, On the Sabbath, On Circumcision, On the Priesthood, On Prayer, On Zeal and On Attalus; none is held. Socrates quotes a few lines of his letter to the churches. On the Jewish Meats gives no place or date and does not say he wrote in hiding; On the Trinity gives no date and does not speak of the fallen.",
+    "Which of Novatian's writings are held. Three are held whole: On the Trinity; On the Jewish Meats, a letter to his people; and the letter of the Roman clergy to Cyprian, whose writer Cyprian names as Novatian. Jerome names On the Passover, On the Sabbath, On Circumcision, On the Priesthood, On Prayer, On Zeal and On Attalus; none is held. Socrates quotes a few lines of his letter to the churches. On the Jewish Meats gives no place or date and does not say he wrote in hiding; On the Trinity gives no date and does not speak of the fallen.",
     "Of the church after him, the confessors' short letter is held whole, and it was written after they had left him. The words of their bishops, Acesius, Agelius, Marcian, Sisinnius and Asclepiades, are those that Socrates and Sozomen give them.",
     "Whose On the Trinity was read. Jerome says in his Lives that many wrongly give it to Cyprian. In his Apology he says Rufinus is wrong that it is read at Constantinople under Tertullian's name, and that it passes under Novatian's own.",
     "Novatian's death. Socrates says he suffered martyrdom under Valerian. No other held witness tells of his death.",
-    "Their faith. Acesius, in Socrates and Sozomen, said the council of Nicaea set down nothing new on the faith. No held source says he signed the creed. Socrates says Theodosius approved the creed of Agelius, the Novatian bishop, with that of Nectarius. Atticus, in Socrates, said they had brought in no innovation about the faith. Cyprian records that Novatian baptizes with the same creed and knows the same Father, Son and Holy Spirit. Sozomen says they were left in their churches under Arcadius because they held the Three Persons of the same substance.",
+    "Their faith. Acesius, in Socrates and Sozomen, said the council of Nicaea set down nothing new on the faith, and Sozomen adds that he said he agreed with the synod. No held source says he signed the creed. Socrates says Theodosius approved the creed of Agelius, the Novatian bishop, with that of Nectarius. Atticus, in Socrates, said they had brought in no innovation about the faith. Cyprian records that Novatian baptizes with the same creed and knows the same Father, Son and Holy Spirit. Sozomen says they were left in their churches under Arcadius because they held the Three Persons of the same substance.",
     "Whether they would have united with the catholics. Socrates says the Novatians refused for their ancient precepts. Sozomen says the slander of a few, who claimed an old law forbade it, kept the churches apart.",
     "Who pulled down the church at Cyzicus. Socrates names Eleusius in one place and Euzoius in another. Sozomen names Eleusius. All three say Julian ordered it rebuilt.",
     "When Agelius's time as bishop began. Socrates says from Constantine's reign and counts forty years to the sixth year of Theodosius. Sozomen says from Constantius's.",
@@ -1382,6 +1387,7 @@
       "work": "The Roman clergy to Cyprian, Letter 30, ed. Hartel",
       "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
       "lines": "4222-4223",
+      "secondReading": "minor",
       "englishPrinted": "Let them indeed knock at the doors, but assuredly let them not break them down; let them present themselves at the threshold of the church, but certainly let them not leap over it",
       "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
       "englishLines": "31758-31761"
@@ -1393,17 +1399,19 @@
       "file": "cic/texts/novatian_de-trinitate-lat_fausset1909.txt",
       "lines": "11708-11709",
       "uncertain": "The Latin breaks uirginitatis across two lines of the scan, with a hyphen, and is given whole here. The subject, the Holy Spirit, is named earlier in the chapter.",
+      "secondReading": "minor",
       "englishPrinted": "keeps the Church uncorrupt and inviolate, in the sanctity of a perpetual virginity and truth.",
       "englishFile": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
       "englishLines": "63407-63409"
     },
     {
-      "modern": "The council has laid down nothing new, my emperor, This is how I received it from the start, from the apostles' time: both the statement of the faith and the time of Easter.",
+      "modern": "The council has laid down nothing new, my emperor. This is how I received it from the start, from the apostles' time: both the statement of the faith and the time of Easter.",
       "printed": "οὐδὲν καινὸν, ἔφη, ὦ βασιλεῦ, ἡ σύνο- ς δος ὥρισεν. οὕτω γὰρ ἄνωθεν καὶ ἐξ ἀρχῆς ἐκ τῶν 2 ^ , / s Ν L4 ^ ἀποστολικῶν χρόνων παρείληφα καὶ τὸν ὅρον τῆς πίστεως καὶ τὸν χρόνον τῆς τοῦ Πάσχα ἑορτῆς.",
       "work": "Acesius at Nicaea, in Socrates, Church History I.10, ed. Hussey",
       "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
       "lines": "9868-9872",
       "uncertain": "Spelled as the scan of Hussey's print reads. The stray ς after σύνο- belongs to the next line, and a line of stray marks, 2 ^ , / s Ν L4 ^, falls between ἐκ τῶν and ἀποστολικῶν.",
+      "secondReading": "minor",
       "englishPrinted": "The Synod has determined nothing new, my prince: for thus heretofore, even from the beginning, from the times of the apostles, I traditionally received the definition of the faith, and the time of the celebration of Easter.",
       "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
       "englishLines": "3694-3697"
@@ -1415,6 +1423,7 @@
       "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
       "lines": "9912-9913",
       "uncertain": "Spelled as Hussey's print has it. The scan sets a footnote mark after Ακέσιε, a stray ao after τὸν and a stray φ before οὐρανόν; none belongs to the text.",
+      "secondReading": "same",
       "englishPrinted": "Place a ladder, Acesius, and climb alone into heaven.",
       "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
       "englishLines": "3720-3721"
@@ -1425,6 +1434,7 @@
       "work": "The canon of the Novatian synod at Angarum, in Socrates, Church History V.21, ed. Hussey",
       "file": "cic/texts/socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt",
       "lines": "8685-8686",
+      "secondReading": "minor",
       "englishPrinted": "a disagreement on such a point was not a sufficient reason for separation from the church",
       "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
       "englishLines": "16100-16102"
