@@ -16,6 +16,7 @@ Three sections are printed on the visitor's notes page exactly as written (`chec
 - Origen's "I believe" on Heracleon (R34).
 - Julian's letter is dated by its editor (R110).
 - Epiphanius copied a Valentinian book word for word (R22); Hippolytus's verdict on Valentinus (R68); their claim to Matthew (R75); writers against them (R76).
+- Sent by the outside review, to give the strongest material room: Heracleon on Capernaum as the farthest edges of the world of matter (R33); the Peratae's book and their name for themselves (R94, R95); Monoimus's letter to Theophrastus (R99); Irenaeus's scorn of the groups as mushrooms (R101); Tertullian's remark that Valentinus is nowhere and the Valentinians are through him (R65); Irenaeus's complaint that they claimed more gospels (R61).
 
 ## Told elsewhere
 
@@ -36,6 +37,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Aphrahat on their fasting | R112 | persian-church-of-the-east-early | yes |
 | Ephrem: a flock stolen from the Church | R113 | ephrem-the-syrian | yes |
 | Hegesippus's list; Axionicus at Antioch; Marcellina's images; the Naassenes' claim to James and Mariamne; the Paraphrase of Seth; the Cain group and the Gospel of Judas; the book Epiphanius copied; Hippolytus's verdict; claims to Matthew; writers against them | R12, R64, R47, R93, R98, R102, R22, R68, R75, R76 | the card | yes |
+| Heracleon on Capernaum; the Peratae's book; Monoimus's letter to Theophrastus; Irenaeus on the groups as mushrooms; Tertullian on Valentinus gone and the Valentinians through him; Irenaeus's complaint of more gospels | R33, R94, R99, R101, R65, R61 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -49,20 +51,19 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S6 A Valentinian book | Writer, place and date unknown; copied by Epiphanius | their own | The Self-Father holding all things | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 29408-29412 |
 | S7 Their rites, as Irenaeus copied them | Gaul and Asia, late second century | their own | The rites of release, the cup, the dying | `anf01_apostolic-fathers-justin-irenaeus.xml` |
 | S8 Irenaeus of Lyon, Against Heresies | Lyon, late second century | an opponent | Rome's dates, their life among the churches, their schools, the Gospel of Truth, his charges | `anf01_apostolic-fathers-justin-irenaeus.xml` |
-| S9 Tertullian, Against the Valentinians | Carthage, early third century | an opponent | Their secrecy, the name, the schools | `anf03_tertullian.xml`; `tertullian_opera-pars3-lat_kroymann-csel47.txt` |
+| S9 Tertullian, Against the Valentinians | Carthage, early third century | an opponent | Their secrecy | `anf03_tertullian.xml`; `tertullian_opera-pars3-lat_kroymann-csel47.txt` |
 | S10 Tertullian, Prescription Against Heretics | Carthage, early third century | an opponent | Valentinus in the church of Rome, put out more than once | `anf03_tertullian.xml` 21332-21339 |
 | S11 Clement of Alexandria, Stromata | Alexandria, about 200 | an opponent | Faith and knowledge, marriage, his charge on Epiphanes's followers | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` |
 | S12 Hippolytus, Refutation of All Heresies | Rome, early third century | an opponent | The Italian and Eastern branches; the Naassenes, Peratae and Monoimus | `anf05_hippolytus-cyprian-caius-novatian.xml` |
 | S13 Origen, Commentary on John | Alexandria and Caesarea, third century | an opponent | Heracleon's commentary, quoted and answered | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` |
 | S14 Justin, Dialogue with Trypho | Middle of the second century | an opponent | The groups named after founders | `anf01_apostolic-fathers-justin-irenaeus.xml` 19254-19256 |
 | S18 Constantine, edict to the heretics | The empire under Constantine | imperial law | Their meeting houses taken | `npnf201_eusebius-church-history-life-of-constantine.xml` 66072-66125 |
-| S19 Epiphanius of Salamis, Panarion | Cyprus, about 375 | an opponent | The eighty expelled; followers still in Egypt | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` |
+| S19 Epiphanius of Salamis, Panarion | Cyprus, about 375 | an opponent | Followers still in Egypt; his youth among the Gnostics; the eighty expelled | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` |
 | S20 Eusebius's Chronicle in Jerome's Latin | Late fourth century | a later writer | Valentinus at Rome under Hyginus | `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 42747-42750 |
 | S21 Ambrose of Milan, Letter 40 | Milan, late fourth century | an opponent | A temple burnt in a country village | `npnf210_ambrose-select-works-letters.xml` 43306-43315 |
 | S23 Julius Cassian, On Continence | Place and date unknown; kept by Clement | their own | Against marriage; the saying to Salome | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 36718-36737 |
 | S24 The Naassenes' hymn | Place and date unknown; copied by Hippolytus | their own | Jesus sent down with knowledge | `anf05_hippolytus-cyprian-caius-novatian.xml` 6148-6183 |
-| S25 A Peratic book | Place and date unknown; copied by Hippolytus | their own | The voice in the night; passing beyond destruction | `anf05_hippolytus-cyprian-caius-novatian.xml` 6447-6621 |
-| S26 Monoimus, letter to Theophrastus | Place and date unknown; copied by Hippolytus | their own | God found within | `anf05_hippolytus-cyprian-caius-novatian.xml` 12968-12979 |
+| S25 A Peratic book | Place and date unknown; copied by Hippolytus | their own | Passing beyond destruction | `anf05_hippolytus-cyprian-caius-novatian.xml` 6447-6621 |
 | S28 Julian, Letter 40 | Antioch, 362 or 363 | an outsider | The attack at Edessa | `julian_letters-1-73_wright1923.txt` 604-606 |
 | S29 Theodosian Code XVI.5.65 | The empire, 428 | imperial law | The ban on meeting and prayer | `theodosianus-16_mommsen-meyer1905.txt` 88510-88538 |
 
