@@ -8578,3 +8578,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Asked "are we drifting to more of names and he wrote than telling the stories", and shown that the briefs are not drifting against the older ones but that a fifth to a third of their sentences are about writing or a source telling: "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes".
 
 **What changed.** One sentence in `Brief-Kit/Kit.md`, Part 1, after "People who speak and act in the story are part of it, not citations": go light on "he wrote"; tell what a letter says, or what its writer did, and say "wrote" only where the writing is itself the act; the notes page shows who wrote what. No check counts it and no limit is set. It applies to briefs written from now on; released briefs are not reopened.
+
+## 2026-12-08 — M22: the tradition engine goes lighter on "he wrote" too (Mark)
+
+**Mark's words.** "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes", then "what is the update on the small refinement to the engine and he said frequency".
+
+**What changed.** The tradition engine keeps its own copy of the writing rule, so the Kit sentence of the entry above does not reach it. Change order M22 adds the same sentence to `Engine/standard/witness-aloud.md`, after "People who speak and act in the brief are part of it, not citations". `Rulings.md` has the M22 row; `Lock.md` is written under M22; the rulings check, the replay and the engine tests pass. No check counts it and no limit is set.
