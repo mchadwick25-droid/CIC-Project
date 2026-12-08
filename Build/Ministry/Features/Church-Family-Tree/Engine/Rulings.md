@@ -65,7 +65,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | C59 | 2026-12-04 | "we move people to stories and people briefs if we need to, but still tell the story" | Length.md | it gets another part |
 | C60 | 2026-12-05 | "a" (a plan must fit its parts); "A" (the plan is small) | steps/plan.md | in 1,200 words at most |
 | C61 | 2026-12-05 | "no, i don't want a minimun either, lets go with when it brings clairity or rigor"; "we do not talk system inside the brief" | Length.md | The brief never speaks of the site |
-| C62 | 2026-12-05 | The lean order ("converged, auto mode") | steps/coordinator.md | A brief may spend 2,000,000 tokens |
+| C62 | 2026-12-05 | The lean order ("converged, auto mode") | steps/coordinator.md | After each hand reports, record its tokens |
 | C63 | 2026-12-05 | "a" (the seats' rows are notes) | steps/seats.md | The rows are notes for the author and do not block |
 | C64 | 2026-12-05 | "when we say the peoples story that is specificly for the traditions" | steps/seats.md | On a tradition only |
 | C65 | 2026-12-05 | "(a)" (a list heard by one or two seats is mended) | steps/write.md | A list heard by one or two seats is mended at the sentences they name |
@@ -114,6 +114,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M18 | 2026-12-07 | "take all the recommendations on the flood page" (3: the engine's story page defines tier by Doc_09's tiers, and the card check sets it); "confirm both" | kinds/story.md | A story's tier says how it stands in its sources |
 | M19 | 2026-12-07 | "a" (option A of the notes-page change order: Told elsewhere shows only entries live on the tree, by name, with a link; rows homed on the card or on something not yet built are left off) | checks/build_notes.py | Told elsewhere lists only what a visitor can open |
 | M20 | 2026-12-08 | "give the notes pages the tree look too" | checks/build_notes.py | The page wears the tree's look |
+| M21 | 2026-12-08 | "and internal claude token count never blocks" | steps/coordinator.md | Spend never stops a brief |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |

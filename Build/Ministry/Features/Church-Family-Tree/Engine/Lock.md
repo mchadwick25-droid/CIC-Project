@@ -9,7 +9,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
 | `README.md` | 25dbb5ac66374a47 | M15 |
-| `Rulings.md` | 5b8b30f86e46fcb6 | M20 |
+| `Rulings.md` | 257cb29760671d05 | M21 |
 | `checks/build_notes.py` | 5889dd9a67b39200 | M20 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 0eb37d8b852f7c9b | V1 |
@@ -97,8 +97,8 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `checks/replay/standards/syriac-edessa-nisibis/syriac-edessa-nisibis.titles.txt` | 94a2d5633e730d01 | V1 |
 | `checks/replay/syriac-edessa-nisibis.txt` | 75316f665f61f3fb | V1 |
 | `checks/replay.py` | 159601f5590fa992 | V1 |
-| `checks/tally.py` | c7ccf34f785bad06 | M15 |
-| `checks/test_checks.py` | 73b8985ef2fb3641 | M20 |
+| `checks/tally.py` | dc6c032418353d44 | M21 |
+| `checks/test_checks.py` | cda077e7b6e20ae1 | M21 |
 | `standard/accessibility.md` | c9216dc5a444e931 | V1 |
 | `standard/craft.md` | 28da41128558959f | V1 |
 | `standard/rigor.md` | 18ff15c867b65b26 | V1 |
@@ -110,7 +110,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/card.md` | 0bf8bda2a19c8813 | V1 |
 | `steps/changes.md` | 3ecda044cb98da2f | V1 |
 | `steps/claims-check.md` | 26c902c721395922 | M12 |
-| `steps/coordinator.md` | a43e60556f1f464f | M15 |
+| `steps/coordinator.md` | 5b16bc68d9987af2 | M21 |
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
 | `steps/outside-review.md` | 72c69349958611ce | M12 |
 | `steps/plan.md` | 05e577dcd5c31ba3 | M15 |

@@ -346,18 +346,13 @@ def test_a_row_the_mend_takes_out_is_weighed_at_the_recheck(tmp_path):
     assert tally.judge(folder, "brief")[0] == "MEND"
 
 
-def test_the_ceiling_stops_the_run(tmp_path, capsys):
+def test_spend_is_counted_and_never_stops_the_run(tmp_path, capsys):
     tally, folder = brief_folder(tmp_path)
-    assert tally.main(["tally", str(folder), "usage", "research", "2500000"]) == 0
-    assert "the ceiling is reached" in capsys.readouterr().out
-    assert tally.main(["tally", str(folder), "brief"]) == 1
-    assert json.loads((folder / "Record.json").read_text())["rounds"] == []
-
-
-def test_a_person_has_a_lower_ceiling_than_a_tradition(tmp_path):
-    tally = load("tally")
-    assert tally.spent({"kind": "person", "usage": {"a": 5}}) == (5, 2_000_000)
-    assert tally.spent({"kind": "tradition", "usage": {}}) == (0, 2_500_000)
+    assert tally.main(["tally", str(folder), "usage", "research", "9000000"]) == 0
+    assert "spent 9,000,000 tokens" in capsys.readouterr().out
+    tally.main(["tally", str(folder), "brief"])
+    assert "spent 9,000,000 tokens" in capsys.readouterr().out
+    assert len(json.loads((folder / "Record.json").read_text())["rounds"]) == 1
 
 
 def test_the_judged_set_counts_the_verdicts_each_sitting_reaches(tmp_path, capsys):

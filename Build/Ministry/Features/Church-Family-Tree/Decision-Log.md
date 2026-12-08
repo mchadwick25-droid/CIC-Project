@@ -8536,3 +8536,39 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Ruling.** Mark: "give the notes pages the tree look too". Ruling M20 in `Engine/Rulings.md`.
 
 **What changed.** The tree's look now has one home, `Build/tools/tree_chrome/`: the page stylesheet, the head links, the header, the footer and the feedback form's gold. `Build/tools/generate_tree_pages.mjs` reads them, and every page it writes is unchanged byte for byte. `build_notes.py` reads the same files. A notes page now has the tree's header and footer, its type and gold, and the feedback form. It opens with a link back to the brief's tree page, named by the notes page's own file name. Its tables scroll sideways on a phone, not across the page. The page's words are unchanged: still copied from the handover and the Quotes table. The lock is written under M20 (`Rulings.md`, `checks/build_notes.py`, `checks/test_checks.py`), and `checks/replay.py` shows both standards replay exactly as locked. The five released notes pages are rebuilt.
+
+## 2026-12-08 — Two stops for Mark; no sample recordings; token spend never stops a brief (M21) (Mark)
+
+**Mark's words.** "we need to drop audio testing, we have run enough briefs to know the quality, so when we move to audio we record the entire brief for production and puplish". Then, when the quality steps of the recording were set out to him: "this complicated ending is not what i want, we are refining a fully automated system to do 1000 briefs, i cant be re-approving every step. we have two stops, outside review and audio token approval with final report", and "and internal claude token count never blocks".
+
+**What changed.**
+
+- **Two stops.** `Brief-Kit/Recording_Settings.md` now says a brief has two stops for Mark: the outside review, and his approval of the audio tokens with the final report. Every check between them runs on its own.
+- **Recording.** No sample and no test recording: the whole brief is recorded for production and published.
+  - The council-or-tradition line "one story is recorded first for Mark's ear" is removed.
+  - A new name is sent as written and is not tested on its own. A respelling is added only when a recording is heard to say the name wrongly, and the brief is then recorded again.
+  - The speech-to-text read-back still runs, locally and free. Its list of differences goes in the final report and is not a stop.
+  - These still run on their own: the printed settings, the free word check, the minute-by-minute loudness and pitch gate with up to three takes, and the one gain to −23.5 LUFS.
+- **Tokens (ruling M21, a named change order to the locked engine).** `Engine/checks/tally.py` still records each hand's tokens and prints the total at every step, for the final report. It no longer has a ceiling and never stops a step on spend.
+  - `steps/coordinator.md`: "The ceiling" becomes "Tokens", and the ceiling is gone from the MARK list.
+  - Ruling C62's line now reads "After each hand reports, record its tokens".
+  - The test `test_spend_is_counted_and_never_stops_the_run` replaces the two ceiling tests.
+  - The lock is written under M21, and `checks/replay.py` shows both standards replay exactly as locked.
+
+**Not changed here.** `CLAUDE.md`, "Paid bulk runs", still asks for a sample approved by ear before a paid bulk run. That file is the project's governance text, so the line is brought to Mark rather than edited.
+
+## 2026-12-08 — Ignatius of Antioch: brief approved, year kept, released with its recording (Mark)
+
+**Mark's words.**
+
+- On the person token ceiling: "Raise to 3M (Recommended)", then "Finish it (Recommended)".
+- On the brief: "approve the brief".
+- On the tree year: "Keep 107 (Recommended)".
+- On the release: "no sample, just release and audio and publish".
+
+**What changed.** The brief, its card and eight quote listings are in the census and `tools/quote_renderings.json`. Its notes page is built, and its tree year stays 107. The whole brief was recorded in Alice's voice in one take: 3,558 credits, every minute passing, −23.5 LUFS. Its paragraph times are made. Details and each check's output line: the brief's `Release.md`.
+
+**For the final report.** Two points:
+
+- The brief was approved with its reading grade (6.5 to 7) and the four disputes the worker kept.
+- The read-back hears a short tail on "Antioch" at 1:02.

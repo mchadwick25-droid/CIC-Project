@@ -16,8 +16,8 @@ of the mend and prints PASS, OPEN or MARK. `outside` records the outside review 
 check of its mend, after a recheck that printed PASS or OPEN or whose MARK Mark settled, and
 prints PASS or MARK (steps/outside-review.md). `brief` and `recheck` keep the brief and its
 `Evidence.md`, as checked, in `checked/`. `settled` records that Mark chose on each line
-still open at the last MARK. Each prints the tokens spent beside the brief's
-ceiling, and none runs once the ceiling is reached. `ruling` records one more plan
+still open at the last MARK. Each prints the tokens spent so far, for the final
+report; spend never stops a step. `ruling` records one more plan
 test or recheck Mark has ordered. `usage --continued` counts, for a hand that runs on,
 only the rise since its last report.
 `--waiting` prints the waiting list: each Told elsewhere piece whose home does not exist,
@@ -39,8 +39,6 @@ import check_record  # noqa: E402
 SEATS = ("scholar", "pastor", "teacher", "reassessing", "seeker", "skeptic")
 PLAN_SEATS = ("seeker", "skeptic")
 LIMIT = {"plan": 2, "brief": 1, "recheck": 1, "outside": 1}
-CEILING = {"tradition": 2_500_000}
-CEILING_OTHER = 2_000_000
 SOURCE_REPORTS = ("Source-Check.md", "Claims-Check.md")
 SEVERAL = 3
 TELLING = 110
@@ -262,8 +260,9 @@ def write_record(folder: Path, record: dict) -> None:
     (folder / "Record.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
 
-def spent(record: dict) -> tuple[int, int]:
-    return sum(record["usage"].values()), CEILING.get(record["kind"], CEILING_OTHER)
+def spent(record: dict) -> int:
+    """The tokens a brief has spent: reported, never a reason to stop (Rulings M21)."""
+    return sum(record["usage"].values())
 
 
 def after_recheck(record: dict) -> bool:
@@ -292,11 +291,7 @@ def round_of(folder: Path, stage: str) -> int:
     if stage == "outside" and not after_recheck(record):
         print("the outside review runs only after a recheck that printed PASS or OPEN, or whose MARK Mark settled (steps/outside-review.md)")
         return 1
-    used, ceiling = spent(record)
-    print(f"spent {used:,} of {ceiling:,} tokens")
-    if used >= ceiling:
-        print("MARK: the ceiling is reached. No further step is run.")
-        return 1
+    print(f"spent {spent(record):,} tokens")
     limit = LIMIT[stage] + record.get("ordered", {}).get(stage, 0)
     done = sum(1 for r in record["rounds"] if r["stage"] == stage)
     if done >= limit:
@@ -416,8 +411,7 @@ def main(argv: list[str]) -> int:
         last = reported.get(hand, 0) if rest[2:] else 0
         record["usage"][hand] = record["usage"].get(hand, 0) + max(total - last, 0)
         reported[hand] = total
-        used, ceiling = spent(record)
-        print(f"spent {used:,} of {ceiling:,} tokens" + (": the ceiling is reached" if used >= ceiling else ""))
+        print(f"spent {spent(record):,} tokens")
     elif command == "ruling" and rest in (["plan"], ["recheck"]):
         record.setdefault("ordered", {})[rest[0]] = record.get("ordered", {}).get(rest[0], 0) + 1
     elif command == "settled" and not rest and record["rounds"][-1:] and record["rounds"][-1]["result"] == "MARK":

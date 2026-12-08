@@ -35,10 +35,10 @@ Running the thread: `steps/thread.md`.
 - **PASS.** The work goes on to its next step.
 - **PLAN.** A seat hears the short telling as a list or misses the center, or a tradition's part will not fit. The author writes the plan again, and it is tested once more; then it is PASS, with notes.
 - **MEND.** The full check has a finding, or a seat's answer blocks. Every finding goes to the author in the checker's or the seat's own words, with the seats' rows as notes.
-- **MARK.** The work goes to Mark with its reports, as a short list of what is open: the recheck's seats or the outside check did not pass, three seats hear a list or the writers' story, or the ceiling is reached.
+- **MARK.** The work goes to Mark with its reports, as a short list of what is open: the recheck's seats or the outside check did not pass, or three seats hear a list or the writers' story.
 
 Mark may order one more: `python checks/tally.py <folder> ruling recheck`.
 
-## The ceiling
+## Tokens
 
-A brief may spend 2,000,000 tokens, and a tradition 2,500,000. After each hand reports, record its tokens: `python checks/tally.py <folder> usage <hand> <tokens>`. The tally prints the total at every step, and at the ceiling prints MARK and stops.
+After each hand reports, record its tokens: `python checks/tally.py <folder> usage <hand> <tokens>`. The tally prints the total at every step, and the total goes in the final report. Spend never stops a brief.
