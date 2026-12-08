@@ -726,13 +726,15 @@ test('the notes switch shows at the end of the read-along only when the brief ha
   assert.match(page(), new RegExp(`<p class="notes-link"><a href="notes/${partsEntry.id}\\.html">Open the sources and notes for this brief</a></p></details>`));
 });
 
-test('the map card has the tree pages\' player: a play card, a track, skips, speed, stop after part, a parts list, and the notes switch', () => {
+test('the map card has the tree pages\' player: a play card, a track, skips, speed, stop after part, a list of its brief, people and stories, and the notes switch', () => {
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.ok(map.includes('`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`'));
   assert.ok(map.includes('<p class="bp-label">The brief · <span class="bp-lname"></span></p>'));
   assert.ok(map.includes('<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
   assert.ok(map.includes('<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>'));
-  assert.ok(map.includes('<p class="bp-inbrief">In this brief</p><ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
+  assert.ok(map.includes('<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>'));
+  assert.ok(map.includes('(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
+  assert.ok(map.includes('<p class="bp-inbrief">People</p>') && map.includes('<p class="bp-inbrief">Stories</p>'));
   assert.ok(map.includes('<label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>'));
   assert.ok(map.includes('<a href="tree/notes/${esc(id)}.html">Open the sources and notes for this brief</a>'));
   for (const fn of ['openPersonCardNow', 'openPanelNow', 'openCouncilCard']) {

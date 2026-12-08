@@ -646,7 +646,18 @@ svg.strip-on #era-labels{display:none}
 #panel .brief-read-btn{margin-left:auto;min-height:44px;padding:0 .9rem;border:1px solid #CFA55C;border-radius:22px;background:none;color:var(--iron-gall);font:600 .9375rem "Alegreya Sans",sans-serif;cursor:pointer}
 #panel .brief-read-btn:hover{background:rgba(207,165,92,.16)}
 #panel .brief-read-btn[hidden]{display:none}
-#panel .brief-parts{list-style:none;margin:.6rem 0 0;padding:0}
+#panel .brief{container-type:inline-size}
+#panel .bp-wrap{display:grid;gap:.8rem}
+#panel .bp-menu{position:relative}
+#panel .bp-mlist{max-height:20rem;overflow-y:auto;overscroll-behavior:contain;padding:0 .25rem 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+@container (min-width:640px){#panel .bp-wrap{grid-template-columns:minmax(0,1fr) minmax(14rem,18rem)}#panel .bp-mlist{position:absolute;inset:0;max-height:none;border:1px solid var(--rule);border-radius:16px;padding:0 .6rem}}
+#panel .bp-mlist .bp-inbrief{position:sticky;top:0;z-index:1;margin:0;padding:.7rem 0 .3rem;background:var(--parchment)}
+#panel .brief-parts,#panel .bp-picks{list-style:none;margin:0;padding:0}
+#panel .bp-pick,#panel .bp-own{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:52px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
+#panel .bp-pick .bp-n svg{width:12px;height:12px;fill:currentColor}
+#panel .bp-pick:hover .bp-t,#panel .bp-own:hover .bp-t{color:#E3C27F}
+#panel .bp-pick[aria-current="true"] .bp-n,#panel .bp-pick[aria-current="true"] .bp-t,#panel .bp-own[aria-current="true"] .bp-n,#panel .bp-own[aria-current="true"] .bp-t{color:#CFA55C}
+#panel .bp-pick:focus-visible,#panel .bp-own:focus-visible{outline:2px solid var(--madder);outline-offset:-2px}
 #panel .brief-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:52px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
 #panel .bp-n{font-size:.85rem;font-weight:700;color:var(--ink-faded)}
 #panel .bp-t{font:1.05rem/1.3 Alegreya,Georgia,serif}
@@ -165099,7 +165110,7 @@ function lenSeconds(len){const m=/^(\d+):(\d\d)$/.exec(len||'');return m?(+m[1])
 function briefPlayerHTML(src,len,text,parts){
   return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
     +`<p class="bp-label">The brief · <span class="bp-lname"></span></p>`
-    +`<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
+    +`<div class="bp-wrap"><div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bp-seg"><span class="brief-fill"></span></span></div>`
     +`<div class="bp-times"><span class="bp-cur">0:00</span><span class="brief-time"></span></div>`
     +`<div class="bp-row"><button type="button" class="bp-btn bp-back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn brief-rate"></button><button type="button" class="bp-btn bp-fwd" aria-label="Forward 15 seconds">+15s</button>`
@@ -165107,7 +165118,10 @@ function briefPlayerHTML(src,len,text,parts){
     +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>`
     +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
     +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
-    +(parts?`<p class="bp-inbrief">In this brief</p><ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`:'')
+    +`<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>`
+    +(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`
+      :`<ol class="brief-parts"><li><button type="button" class="bp-own"><span class="bp-n">1</span><span class="bp-t">The brief</span><span class="bp-len">${esc(len||'')}</span></button></li></ol>`)
+    +`<div class="bp-more"></div></div></div></div>`
     +`<div class="brief-read" id="brief-read" hidden>${text||''}</div></div>`;
 }
 function setBriefText(el,html){
@@ -165154,10 +165168,13 @@ function nextName(n){
   const t=entryById(n.id); return t?(t.shortName||t.name):n.id;
 }
 function briefLoaded(){return !!brief.key&&!!briefAudio.getAttribute('src');}
-function briefIsOpenCard(){return panel.classList.contains('open')&&!!brief.key&&brief.key===cardKey;}
+function briefIsOpenCard(){return panel.classList.contains('open')&&!!brief.key&&brief.card===cardKey;}
+// The card's player plays its own brief, or what was chosen from its list: playKey names which.
+const playKey=el=>el.dataset.playKey||cardKey;
+function playerIsMine(el){return briefIsOpenCard()&&brief.key===playKey(el)&&briefAudio.getAttribute('src')===el.dataset.briefSrc;}
 function loadBrief(el){
-  brief.key=cardKey; brief.reopen=cardReopen; brief.next=cardNext||[]; brief.ended=false;
-  const t=document.getElementById('panelTitle'); brief.title=t?t.textContent:'';
+  brief.key=playKey(el); brief.card=cardKey; brief.reopen=cardReopen; brief.next=el.dataset.playKey?[]:(cardNext||[]); brief.ended=false;
+  const t=document.getElementById('panelTitle'); brief.title=el.dataset.playName||(t?t.textContent:'');
   brief.times=el.dataset.briefTimes?JSON.parse(el.dataset.briefTimes):null;
   brief.firsts=el.dataset.partFirsts?JSON.parse(el.dataset.partFirsts):null;
   aimPosition(el.dataset.briefSrc);
@@ -165173,13 +165190,13 @@ function aimPosition(src){
 function playBrief(){brief.ended=false;const p=briefAudio.play();if(p&&p.catch)p.catch(()=>{});}
 function stopBrief(){
   briefAudio.pause(); keepNow(); posOf=null; briefAudio.removeAttribute('src'); briefAudio.load();
-  brief.key=null; brief.reopen=null; brief.next=[]; brief.ended=false; brief.times=null; brief.firsts=null;
+  brief.key=null; brief.card=null; brief.reopen=null; brief.next=[]; brief.ended=false; brief.times=null; brief.firsts=null;
   syncBrief();
 }
 function chainBrief(n){
   const t=entryById(n.id), src=t&&briefSrcOf(t.id);
   if(!src)return false;
-  brief.key=`tree/${t.id}`; brief.title=t.shortName||t.name; brief.reopen=()=>openEntry(t.id);
+  brief.key=`tree/${t.id}`; brief.card=brief.key; brief.title=t.shortName||t.name; brief.reopen=()=>openEntry(t.id);
   brief.next=lineNext(t); brief.times=null; brief.firsts=null; aimPosition(src); narrApplyRate(briefAudio);
   cftTally.next('chain',t.id); playBrief(); return true;
 }
@@ -165192,9 +165209,9 @@ function partBounds(el,d){
 function syncBrief(){
   const el=panelBody.querySelector('.brief');
   if(el){
-    const mine=briefLoaded()&&brief.key===cardKey&&briefAudio.getAttribute('src')===el.dataset.briefSrc;
+    const mine=briefLoaded()&&brief.key===playKey(el)&&briefAudio.getAttribute('src')===el.dataset.briefSrc;
     const begun=mine&&(briefAudio.currentTime>0||!briefAudio.paused);
-    const d=mine&&briefAudio.duration>0?briefAudio.duration:lenSeconds(el.dataset.briefLen), t=begun?briefAudio.currentTime:savedPosition(cardKey,el.dataset.briefSrc);
+    const d=mine&&briefAudio.duration>0?briefAudio.duration:lenSeconds(el.dataset.briefLen), t=begun?briefAudio.currentTime:savedPosition(playKey(el),el.dataset.briefSrc);
     const playing=mine&&!briefAudio.paused&&!briefAudio.ended;
     const word=playing?'Pause':(t>0&&!(mine&&briefAudio.ended)?'Resume':'Play'), len=el.dataset.briefLen;
     el.querySelector('.bp-over').hidden=!(t>5)||(mine&&briefAudio.ended);
@@ -165208,7 +165225,7 @@ function syncBrief(){
     if(bounds&&!rail.dataset.parts){
       rail.dataset.parts='1';
       rail.innerHTML=bounds.map(([a,b])=>`<span class="bp-seg" style="flex:${Math.max(1,b-a).toFixed(1)}"><span class="brief-fill"></span></span>`).join('');
-      el.querySelectorAll('.bp-len').forEach((x,k)=>{x.textContent=clock(bounds[k][1]-bounds[k][0]);});
+      el.querySelectorAll('.brief-part .bp-len').forEach((x,k)=>{x.textContent=clock(bounds[k][1]-bounds[k][0]);});
     }
     const segs=[...rail.querySelectorAll('.brief-fill')];
     if(rail.dataset.parts&&bounds)segs.forEach((f,k)=>{const [a,b]=bounds[k];f.style.width=Math.min(100,Math.max(0,(t-a)/(b-a)*100))+'%';});
@@ -165217,10 +165234,14 @@ function syncBrief(){
     rail.setAttribute('aria-valuenow',String(Math.round(f)));
     rail.setAttribute('aria-valuetext',d>0?`${clock(t)} of ${clock(d)}`:'not started');
     let k=-1; if(bounds)bounds.forEach(([a],i)=>{if(t>=a)k=i;});
-    const titles=[...el.querySelectorAll('.bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
-    el.querySelector('.bp-lname').textContent=name;
-    el.querySelector('.bp-sub').textContent=`Audio brief${d>0?' · '+clock(d):''}`;
-    el.querySelector('.bp-title').textContent=name;
+    const titles=[...el.querySelectorAll('.brief-part .bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
+    const own=!el.dataset.playKey, shown=el.dataset.playName||name;
+    el.querySelector('.bp-label').firstChild.textContent=own||el.dataset.playKind==='person'?'The brief · ':'A story · ';
+    el.querySelector('.bp-lname').textContent=shown;
+    el.querySelector('.bp-sub').textContent=`${own||el.dataset.playKind==='person'?'Audio brief':'Story'}${d>0?' · '+clock(d):''}`;
+    el.querySelector('.bp-title').textContent=shown;
+    el.querySelectorAll('.bp-pick').forEach(b=>{if(b.dataset.key===brief.key&&mine)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
+    const ownBtn=el.querySelector('.bp-own'); if(ownBtn){if(own&&mine)ownBtn.setAttribute('aria-current','true');else ownBtn.removeAttribute('aria-current');}
     const pnow=el.querySelector('.bp-pnow');
     pnow.hidden=k<0; pnow.textContent=k>=0?`Part ${k+1} of ${bounds.length}: ${titles[k]}`:'';
     const times=mine&&brief.times;
@@ -165233,6 +165254,80 @@ function syncBrief(){
   }
   syncListenBar();
 }
+// The card's list, after its own brief: each person's recorded brief, then each documented story with a current
+// recording. A choice plays in the card's player; the brief's own row or parts bring the player back to the brief.
+function pickRow(key,src,name,len,kind){
+  return `<li><button type="button" class="bp-pick" data-key="${esc(key)}" data-src="${esc(src)}" data-kind="${kind}" data-name="${esc(name)}"><span class="bp-n">${PLAY_SVG}</span><span class="bp-t">${esc(name)}</span><span class="bp-len">${esc(len||'')}</span></button></li>`;
+}
+function probeLengths(box){
+  box.querySelectorAll('.bp-pick').forEach(b=>{
+    const l=b.querySelector('.bp-len'); if(l.textContent||b.dataset.probed)return;
+    b.dataset.probed='1';
+    const a=new Audio(); a.preload='metadata';
+    a.addEventListener('loadedmetadata',()=>{if(a.duration>0)l.textContent=clock(a.duration);},{once:true});
+    a.src=b.dataset.src;
+  });
+}
+function setPick(el,b){
+  if(!el._own)el._own={src:el.dataset.briefSrc,len:el.dataset.briefLen,firsts:el.dataset.partFirsts,times:el.dataset.briefTimes};
+  Object.assign(el.dataset,{playKey:b.dataset.key,playName:b.dataset.name,playKind:b.dataset.kind,briefSrc:b.dataset.src,briefLen:b.querySelector('.bp-len').textContent});
+  delete el.dataset.partFirsts; delete el.dataset.briefTimes;
+  resetRail(el);
+}
+function setOwn(el){
+  if(!el.dataset.playKey||!el._own)return;
+  const o=el._own;
+  ['playKey','playName','playKind','partFirsts','briefTimes'].forEach(k=>delete el.dataset[k]);
+  el.dataset.briefSrc=o.src; el.dataset.briefLen=o.len||'';
+  if(o.firsts)el.dataset.partFirsts=o.firsts;
+  if(o.times)el.dataset.briefTimes=o.times;
+  resetRail(el);
+}
+function resetRail(el){
+  const rail=el.querySelector('.brief-rail'), own=!el.dataset.playKey;
+  delete rail.dataset.parts;
+  rail.innerHTML='<span class="bp-seg"><span class="brief-fill"></span></span>';
+  const read=el.querySelector('.brief-read-btn'), box=el.querySelector('.brief-read');
+  read.hidden=!own||!box.innerHTML.trim();
+  if(!own&&!box.hidden){box.hidden=true;read.setAttribute('aria-expanded','false');read.textContent='Read along';}
+  const stop=el.querySelector('.brief-part-stop'); if(stop)stop.hidden=!own||!el.dataset.briefTimes;
+}
+function fillListenMenu(el){
+  const box=el.querySelector('.bp-more'), id=audioIdOfCard(cardKey), m=id&&entryById(id);
+  if(!box||!m)return;
+  const key=cardKey;
+  const adopt=()=>{
+    if(brief.card!==key||brief.key===key||el.dataset.playKey)return;
+    const b=[...el.querySelectorAll('.bp-pick')].find(x=>x.dataset.key===brief.key);
+    if(b){setPick(el,b);syncBrief();}
+  };
+  const people=isTraditionCard(m)?peopleList(m).map(P=>P.entry).filter(e=>e&&e.id!==m.id&&treeAudioCurrent.has(e.id)):[];
+  if(people.length)box.innerHTML=`<p class="bp-inbrief">People</p><ol class="bp-picks">${people.map(e=>pickRow(`tree/${e.id}`,`audio/tree/${e.id}.mp3`,e.shortName||e.name,'','person')).join('')}</ol>`;
+  probeLengths(box); adopt();
+  const stories=(m.documentedStories||[]).map((st,i)=>({st,k:m.id+'-'+i}));
+  Promise.all(stories.map(x=>docStoryAudioCurrent(x.k,x.st.text))).then(ok=>{
+    if(cardKey!==key||!box.isConnected)return;
+    const rec=stories.filter((x,i)=>ok[i]);
+    if(rec.length)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">Stories</p><ol class="bp-picks">${rec.map(x=>pickRow(`story/${x.k}`,`audio/docstories/${x.k}.mp3`,x.st.title,'','story')).join('')}</ol>`);
+    probeLengths(box); adopt(); syncBrief();
+  });
+}
+function wireListenMenu(el){
+  const menu=el.querySelector('.bp-menu'); if(!menu)return;
+  menu.addEventListener('click',ev=>{
+    const pick=ev.target.closest('.bp-pick'), own=ev.target.closest('.bp-own');
+    if(pick){
+      if(playerIsMine(el)&&el.dataset.playKey===pick.dataset.key){if(briefAudio.paused)playBrief();else briefAudio.pause();return;}
+      setPick(el,pick); loadBrief(el); playBrief(); cftTally.next('list',pick.dataset.key); return;
+    }
+    if(own){
+      setOwn(el);
+      if(playerIsMine(el)){if(briefAudio.paused)playBrief();else briefAudio.pause();}
+      else{loadBrief(el);playBrief();}
+    }
+  });
+  fillListenMenu(el);
+}
 function wireBrief(){
   const el=panelBody.querySelector('.brief');
   if(!el){syncBrief();return;}
@@ -165244,11 +165339,11 @@ function wireBrief(){
     try{localStorage.setItem(NARR_RATE_KEY,String(next));}catch(e){}
     document.querySelectorAll('audio').forEach(narrApplyRate); showRate();
   });
-  const mineNow=()=>briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc;
-  const from=()=>savedPosition(cardKey,el.dataset.briefSrc);
+  const mineNow=()=>playerIsMine(el);
+  const from=()=>savedPosition(playKey(el),el.dataset.briefSrc);
   el.querySelector('.bp-back').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.max(0,briefAudio.currentTime-15);else playBriefFrom(el,Math.max(0,from()-15));});
   el.querySelector('.bp-fwd').addEventListener('click',()=>{if(mineNow())briefAudio.currentTime=Math.min(briefAudio.duration||Infinity,briefAudio.currentTime+15);else playBriefFrom(el,from()+15);});
-  el.querySelector('.bp-over').addEventListener('click',()=>{keepPosition(cardKey,el.dataset.briefSrc,0);playBriefFrom(el,0);});
+  el.querySelector('.bp-over').addEventListener('click',()=>{keepPosition(playKey(el),el.dataset.briefSrc,0);playBriefFrom(el,0);});
   auto.addEventListener('change',()=>narrSetAuto(auto.checked));
   const readBtn=el.querySelector('.brief-read-btn'), readBox=el.querySelector('.brief-read');
   readBtn.addEventListener('click',()=>{
@@ -165257,7 +165352,7 @@ function wireBrief(){
     readBtn.textContent=open?'Hide the text':'Read along';
   });
   el.querySelector('.brief-play').addEventListener('click',()=>{
-    if(briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc){
+    if(playerIsMine(el)){
       if(briefAudio.paused||briefAudio.ended)playBrief();else briefAudio.pause();
     }else{loadBrief(el);playBrief();}
   });
@@ -165276,6 +165371,7 @@ function wireBrief(){
   });
   wireBriefParts(el);
   wireBriefJumps(el);
+  wireListenMenu(el);
   if(!el.dataset.briefLen){
     const probe=new Audio(); probe.preload='metadata';
     probe.addEventListener('loadedmetadata',()=>{if(probe.duration>0&&el.isConnected){el.dataset.briefLen=clock(probe.duration);syncBrief();}},{once:true});
@@ -165298,7 +165394,7 @@ function wireBriefJumps(el){
   loadParagraphTimes().then(all=>{
     const rec=all[id];
     if(cardKey!==key||!rec||rec.text_sha256!==meta.text_sha256||rec.starts.length!==paras.length)return;
-    el.dataset.briefTimes=JSON.stringify(rec.starts);
+    if(el.dataset.playKey&&el._own)el._own.times=JSON.stringify(rec.starts); else el.dataset.briefTimes=JSON.stringify(rec.starts);
     if(brief.key===key){brief.times=rec.starts;aimPartStop();}
     paras.forEach((p,i)=>{
       const b=document.createElement('button');
@@ -165313,7 +165409,7 @@ function wireBriefJumps(el){
   });
 }
 function playBriefFrom(el,at){
-  if(!(briefIsOpenCard()&&briefAudio.getAttribute('src')===el.dataset.briefSrc))loadBrief(el);
+  if(!playerIsMine(el))loadBrief(el);
   if(briefAudio.readyState>=1)briefAudio.currentTime=at;
   else briefAudio.addEventListener('loadedmetadata',()=>{briefAudio.currentTime=at;},{once:true});
   playBrief();
@@ -165328,6 +165424,7 @@ function wireBriefParts(el){
   stop.setAttribute('aria-pressed',String(stopAtPartEnd));
   stop.addEventListener('click',()=>{stopAtPartEnd=!stopAtPartEnd;stop.setAttribute('aria-pressed',String(stopAtPartEnd));aimPartStop();});
   buttons.forEach((b,i)=>b.addEventListener('click',()=>{
+    setOwn(el);
     if(el.dataset.briefTimes){playBriefFrom(el,JSON.parse(el.dataset.briefTimes)[firsts[i]]);return;}
     const readBtn=el.querySelector('.brief-read-btn'), h=heads[i];
     if(el.querySelector('.brief-read').hidden)readBtn.click();
@@ -165339,7 +165436,7 @@ function showPartTimes(el,starts){
   if(!buttons.length)return;
   const firsts=JSON.parse(el.dataset.partFirsts);
   el.querySelector('.brief-parts').setAttribute('aria-label','Play the brief from a part');
-  el.querySelector('.brief-part-stop').hidden=false;
+  el.querySelector('.brief-part-stop').hidden=!!el.dataset.playKey;
   buttons.forEach((b,i)=>b.setAttribute('aria-label',`Play part ${i+1}, ${b.querySelector('.bp-t').textContent}, from ${clock(starts[firsts[i]])}`));
 }
 function aimPartStop(){
@@ -165435,7 +165532,7 @@ function narrCardReady(){
   panelBody.querySelectorAll('audio').forEach(narrApplyRate);
   wireBrief();
   const el=panelBody.querySelector('.brief');
-  if(el&&narrAuto()&&!tour.on&&!(brief.key===cardKey&&briefLoaded())){loadBrief(el);playBrief();}
+  if(el&&narrAuto()&&!tour.on&&!(brief.card===cardKey&&briefLoaded())){loadBrief(el);playBrief();}
 }
 panelBody.addEventListener('play',ev=>{
   if(!ev.target||ev.target.tagName!=='AUDIO')return;
