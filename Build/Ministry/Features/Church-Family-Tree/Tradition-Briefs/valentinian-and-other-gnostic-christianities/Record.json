@@ -42,7 +42,8 @@
     "apply-choice": 43173,
     "card": 319740,
     "card-check": 194488,
-    "batch-mend": 140190
+    "batch-mend": 140190,
+    "batch-check": 170929
   },
   "reported": {
     "research": 253748,
@@ -62,7 +63,8 @@
     "apply-choice": 43173,
     "card": 319740,
     "card-check": 194488,
-    "batch-mend": 140190
+    "batch-mend": 140190,
+    "batch-check": 170929
   },
   "settled": [
     "outside"
