@@ -42,6 +42,20 @@ def tables(text: str):
     return out
 
 
+LINES = re.compile(r"(\d+)\s*[-–]\s*(\d+)|(\d+)")
+
+
+def cited(where: str) -> list[tuple[Path, int, int]]:
+    """Each Library file named in backticks, with each line or range that follows it before the next file."""
+    out: list[tuple[Path, int, int]] = []
+    parts = where.split("`")
+    for name, tail in zip(parts[1::2], parts[2::2] + [""] * len(parts)):
+        for path in cr.resolve(name):
+            for a, b, c in LINES.findall(tail):
+                out.append((path, int(a), int(b)) if a else (path, int(c), int(c)))
+    return out
+
+
 def check(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
     cache: dict[Path, list[str]] = {}
@@ -66,11 +80,14 @@ def check(path: Path) -> list[str]:
                 out.append(f"rows  {row[0]} has too few cells")
                 continue
             where = row[where_at]
-            files = [p for name in cr.PATH.findall(where) for p in cr.resolve(name)]
-            if not files or not cr.spans_of(where):
+            places = cited(where)
+            if not places:
                 out.append(f"file  {row[0]}: no Library file or no lines in \"{where[:70]}\"")
                 continue
-            out += cr.unfound(row[0], row[words_at], files, where, cache)
+            held = [cr.window(p, a, b, cache) for p, a, b in places]
+            missing = [f for f in cr.fragments(row[words_at]) if not any(f in t for t in held)]
+            if missing:
+                out.append(f"look  {row[0]}: not found at its lines: \"{missing[0][:50]}\" ({where[:60]})")
     for sub in SUB.findall(text):
         if sub not in mapped:
             out.append(f"rows  {sub} has no Positions table")
