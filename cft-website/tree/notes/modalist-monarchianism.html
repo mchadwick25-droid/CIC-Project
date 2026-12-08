@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modalist Monarchianism (Noetus, Praxeas, Sabellius and their followers): sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../modalist-monarchianism.html">← Modalist Monarchianism (Noetus, Praxeas, Sabellius and their followers)</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Modalist Monarchianism (Noetus, Praxeas, Sabellius and their followers)</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1 Hippolytus, Against Noetus (English in ANF 5; Greek checked in Lagarde&#x27;s edition, 1858)</td><td>Rome, early 200s</td><td>An opponent who quotes Noetus to answer him</td><td>Noetus before the elders, his question, the elders&#x27; answer, his school, and their reasoning and texts</td></tr><tr><td>S2 Hippolytus, Refutation of All Heresies (English in ANF 5; Greek checked in Wendland&#x27;s edition, GCS 26, 1916)</td><td>Rome, after 222</td><td>A rival of the Roman bishops he accuses</td><td>The school at Rome, Zephyrinus and Callistus, Sabellius, and how they said one God was Father and Son</td></tr><tr><td>S3 Tertullian, Against Praxeas (English in ANF 3; Latin checked in Kroymann&#x27;s edition, CSEL 47, 1906)</td><td>Carthage, early 200s</td><td>An opponent</td><td>Praxeas at Rome, the cry &quot;We hold to the monarchy&quot;, the simple believers, and their texts and reasoning</td></tr><tr><td>S5 Novatian, On the Trinity (English in ANF 5; Latin checked in Fausset&#x27;s edition, 1909)</td><td>Rome, mid-200s</td><td>An opponent</td><td>Their reasoning that Christ is the Father, and their texts</td></tr><tr><td>S6 Origen, Commentary on John</td><td>Alexandria or Caesarea, first half of the 200s</td><td>A teacher answering the same fear, naming no one</td><td>Devout believers afraid of proclaiming two Gods</td></tr><tr><td>S7 Cyprian, Letter 72</td><td>Carthage, 256</td><td>A bishop listing heretics</td><td>The Patripassians named first</td></tr><tr><td>S8 Dionysius of Alexandria, in Eusebius, Church History VII</td><td>Alexandria, late 250s; copied at Caesarea, early 300s</td><td>An opponent with charge of the Libyan churches</td><td>The stir at Ptolemais</td></tr><tr><td>S10 Athanasius, On the Opinion of Dionysius</td><td>Alexandria, mid-300s</td><td>A later writer and opponent</td><td>The Libyan bishops, the envoys, and the aim of Dionysius&#x27;s letter</td></tr><tr><td>S12 Epiphanius, Panarion 62 (Greek in Holl&#x27;s edition, GCS, 1922; no English held, rendered here)</td><td>Cyprus, about 375</td><td>A later writer and opponent, of his own day</td><td>Many still holding the teaching, their question, and their images of body, soul and spirit and of the sun</td></tr><tr><td>S15 Augustine, On Heresies</td><td>Hippo, about 428</td><td>A later writer</td><td>Their names, taken from their best-known teachers</td></tr><tr><td>S21 Eusebius, Church History V-VII</td><td>Caesarea, early 300s</td><td>A later writer, for dates</td><td>The years of Zephyrinus, Callistus and Xystus</td></tr><tr><td>S22 Dionysius of Alexandria, in Basil, On the Holy Spirit</td><td>Alexandria, 260s; copied at Caesarea, 374</td><td>An opponent, in his own words</td><td>The objection that three would divide God</td></tr><tr><td>S24 The Long-lined Creed, in Athanasius, On the Councils</td><td>Antioch, 344</td><td>A creed of eastern bishops</td><td>Patripassians and Sabellians shut out of the church</td></tr><tr><td>S25 Rufinus, Commentary on the Apostles&#x27; Creed</td><td>Aquileia, early 400s</td><td>A later writer</td><td>Aquileia&#x27;s creed adding that the Father cannot be seen or suffer</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;What wrong am I doing, then, by giving glory to Christ?&quot;</td><td>Noetus, in Hippolytus&#x27;s Against Noetus</td><td>Greek</td></tr><tr><td>&quot;We too truly know one God. We know Christ. We know the Son, who suffered as he suffered and died as he died, and rose on the third day, and is at the Father&#x27;s right hand, and comes to judge the living and the dead. We say what we have learned.&quot;</td><td>The elders of Noetus&#x27;s church, in Hippolytus&#x27;s Against Noetus</td><td>Greek</td></tr><tr><td>&quot;We hold to the monarchy&quot;</td><td>Praxeas&#x27;s followers, in Tertullian&#x27;s Against Praxeas</td><td>Latin</td></tr><tr><td>&quot;Since one is confessed, I must make this one the one who suffers. For Christ was God, and suffered for us, being himself the Father, so that he could save us.&quot;</td><td>Noetus, in Hippolytus&#x27;s Against Noetus</td><td>Greek</td></tr><tr><td>&quot;I know one God, Christ Jesus, and besides him no other who was born and could suffer.&quot;</td><td>Zephyrinus, bishop of Rome, in Hippolytus&#x27;s Refutation of All Heresies</td><td>Greek</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>&quot;Modalist Monarchianism&quot; is a modern name for related teachings held in several places, at Smyrna, Rome, North Africa, Libya and later Mesopotamia. The old sources give them several names and record different ways of explaining the teaching; they do not show one organized church with a single creed.</li><li>Where the five quotations stand: Noetus&#x27;s question and the elders&#x27; answer, Hippolytus, Against Noetus, chapter 1; Noetus&#x27;s &quot;Since one is confessed&quot;, Against Noetus, chapter 2; &quot;We hold to the monarchy&quot;, Tertullian, Against Praxeas, chapter 3; Zephyrinus&#x27;s &quot;I know one God, Christ Jesus&quot;, Hippolytus, Refutation of All Heresies, Book IX (chapter 6 in the English of ANF 5).</li><li>The Scriptures they used, with chapter and verse (the English editions&#x27; notes give all but Deuteronomy, which Epiphanius quotes): &quot;I am God, and beside me there is no other&quot; (Isaiah 45:5; also 44:6 and 45:14); &quot;Hear, O Israel: the Lord your God is one Lord&quot; (Deuteronomy 6:4); &quot;This is our God … afterward he showed himself upon earth&quot; (Baruch 3:35-37); &quot;I and the Father are one&quot; (John 10:30); &quot;Whoever has seen me has seen the Father&quot;, said to Philip (John 14:9-10); the angel&#x27;s word to Mary (Luke 1:35); and God&#x27;s face unseen by Moses (Exodus 33).</li><li>Hippolytus has Noetus ask what wrong he does by giving glory to Christ; Epiphanius, a century and a half later, has him say he glorifies one God.</li><li>Hippolytus calls Noetus a man of Smyrna; Epiphanius alone says Ephesus.</li><li>Hippolytus&#x27;s two books differ on whether Epigonus learned from Noetus or brought the teaching first.</li><li>Only Hippolytus, a rival, says Zephyrinus took money and held the teaching, and that Callistus put Sabellius out from fear.</li><li>No writer of the 200s calls Sabellius a Libyan or a pupil of Noetus; writers from about 360 on do, and one fifth-century chronicle dates him at Rome under Urban, the bishop after Callistus.</li><li>The images of the sun and of body, soul and spirit are what Epiphanius says the Sabellians of his own day taught, not words of Sabellius.</li><li>Tertullian says the simple believers took fright at his teaching; he does not say they held Praxeas&#x27;s.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>Around the year 200</td><td>Hippolytus: Noetus &quot;lived not very long ago&quot;</td><td>Rough, from Hippolytus writing early in the 200s</td></tr><tr><td>About 199 until about 217</td><td>Eusebius: Zephyrinus appointed &quot;about the ninth year of the reign of Severus&quot;, and held office eighteen years, dying in the first year of an Antoninus</td><td>199 is reached by counting back his eighteen years from 217, and is the date widely accepted. Severus&#x27;s ninth year by itself would point to about 201; Eusebius gives it only as &quot;about&quot;</td></tr><tr><td>About 217</td><td>Hippolytus: after the death of Zephyrinus</td><td>Worked out from Eusebius&#x27;s years</td></tr><tr><td>About 257</td><td>Eusebius: Stephen held office two years, then Xystus, to whom the letter is written</td><td>Worked out from the years of the Roman bishops</td></tr><tr><td>In 344</td><td>Athanasius: &quot;after three years&quot; from the council before</td><td>The editor&#x27;s date for the Long-lined Creed</td></tr><tr><td>In the 370s</td><td>None</td><td>Rough, from when Epiphanius wrote</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Callistus&#x27;s own teaching and his dealings at Rome</td><td><a href="../roman-church-third-century.html">The Roman Church in the Third Century</a></td></tr><tr><td>Praxeas turning the bishop of Rome against the New Prophecy; Montanists who held the teaching</td><td><a href="../montanism-the-new-prophecy.html">Montanism (the New Prophecy)</a></td></tr><tr><td>Dionysius&#x27;s letters, Rome&#x27;s letter against the Sabellians, and Basil&#x27;s judgment of Dionysius</td><td><a href="../dionysius-of-alexandria.html">Dionysius of Alexandria</a></td></tr><tr><td>Hippolytus&#x27;s lost book against thirty-two heresies</td><td><a href="../hippolytus-of-rome.html">Hippolytus of Rome</a></td></tr><tr><td>Neocaesarea charged with renewing Sabellius&#x27;s teaching</td><td><a href="../anatolian-church-third-century.html">The Anatolian Church in the Third Century</a></td></tr><tr><td>Arius and his bishop, and Sabellius&#x27;s &quot;Son-and-Father&quot;</td><td><a href="../alexander-of-alexandria.html">Alexander of Alexandria</a></td></tr><tr><td>The council of 381 condemning the Sabellians</td><td><a href="../first-council-of-constantinople-381.html">First Council of Constantinople</a></td></tr><tr><td>Hilary&#x27;s speech made up for Sabellius</td><td><a href="../hilary-of-poitiers.html">Hilary of Poitiers</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>

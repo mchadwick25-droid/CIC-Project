@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novatianism (the church of Novatian and its Cathari communities): sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../novatianism.html">← Novatianism (the church of Novatian and its Cathari communities)</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Novatianism (the church of Novatian and its Cathari communities)</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1 Novatian, the Roman clergy&#x27;s letter to Cyprian: Cyprian&#x27;s Letter 30 in Hartel&#x27;s Latin edition (ANF numbering XXX). It survives whole</td><td>Rome, 250, while the church had no bishop</td><td>Their own: Novatian&#x27;s own writing, for the Roman clergy</td><td>The rule on the fallen; the knock at the door, from the Latin</td></tr><tr><td>S2 Novatian, On the Trinity. It survives whole</td><td>Rome; no date given</td><td>Their own: Novatian&#x27;s own writing</td><td>The rule of truth; the Spirit keeping the church pure</td></tr><tr><td>S3 Novatian, On the Jewish Meats. It survives whole</td><td>No place or date given</td><td>Their own: Novatian&#x27;s own writing</td><td>A letter to his absent people on food and temperance</td></tr><tr><td>S4 Their bishops&#x27; own words, kept by Socrates and Sozomen: Novatian&#x27;s letter to the churches (Socrates IV.28), Acesius (I.10), Agelius (V.21), Marcian and the Angarum canon (V.21), Sisinnius (V.10; VI.22), Asclepiades (VII.25). These are words later writers give them, not surviving writings</td><td>Rome, Nicaea, Constantinople and Bithynia, 251 to the 430s</td><td>Their own, as later writers report them</td><td>Novatian&#x27;s letter, Acesius, Agelius, Marcian, the Angarum canon, Sisinnius, Asclepiades</td></tr><tr><td>S5 The Roman confessors</td><td>Rome, 251</td><td>Former followers</td><td>Their words on returning</td></tr><tr><td>S6 Cyprian of Carthage, letters</td><td>Carthage, 250s</td><td>Opponent</td><td>Novatian&#x27;s envoys; his letter; their baptism</td></tr><tr><td>S9 Eusebius, Church History</td><td>Caesarea, early fourth century</td><td>Later writer, hostile</td><td>His charge of no hope</td></tr><tr><td>S10 Socrates of Constantinople, Church History: Acesius at Nicaea I.10; Macedonius and the Pelargus church II.38; Agelius and Marcian under Valens IV.9; the split and Pazum IV.28; Theodosius&#x27;s meeting V.10; the presbyter of penitence V.19; Theodosius&#x27;s law V.20; Agelius&#x27;s death, Sabbatius and Angarum V.21; Phrygian customs V.22; Sisinnius VI.21-22; Chrysanthus VII.12; Paul VII.17; Atticus and Asclepiades VII.25</td><td>Constantinople, fifth century</td><td>Later writer, friendly; heard the persecution and the Pelargus church from Auxanon</td><td>Their life in Constantinople</td></tr><tr><td>S11 Sozomen, Church History: Acesius I.22; Agelius IV.20-21 and VII; the synod at Sangarus VII.18</td><td>Constantinople, fifth century</td><td>Later writer</td><td>Acesius, Agelius, the synod&#x27;s oath, Rome&#x27;s Easter</td></tr><tr><td>S12 Council of Nicaea, canon 8</td><td>Nicaea, 325</td><td>The council receiving them</td><td>Terms for their clergy</td></tr><tr><td>S14 Theodosian Code XVI.5.2</td><td>Spoleto, 326</td><td>Imperial law</td><td>Their church houses and burial places</td></tr><tr><td>S15 Ambrose, On Repentance</td><td>Milan, late fourth century</td><td>Opponent</td><td>Their reasons, texts and two accounts of their rule</td></tr><tr><td>S16 Anonymous bishop, Against the Heretic Novatian</td><td>Place unknown, third century</td><td>Opponent</td><td>Their text from Matthew</td></tr><tr><td>S17 Jerome, Lives of Illustrious Men</td><td>Bethlehem, late fourth century</td><td>Later writer</td><td>Their name, and the year of the split</td></tr><tr><td>S19 Augustine, On Heresies 38</td><td>Hippo, early fifth century</td><td>Opponent</td><td>No second marriage</td></tr><tr><td>S22 Questions on the Old and New Testament 102</td><td>Late fourth century</td><td>Opponent</td><td>Their text from Matthew</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;Let them knock at the doors, but not break them down. Let them come to the threshold of the church, but not leap over it.&quot;</td><td>The Roman clergy, in the letter Novatian wrote for them, kept among Cyprian&#x27;s letters</td><td>Latin</td></tr><tr><td>&quot;He keeps the church unspoiled and unharmed, holy in lasting purity and truth.&quot;</td><td>Novatian, On the Trinity, chapter 29</td><td>Latin</td></tr><tr><td>&quot;The council has laid down nothing new, my emperor. This is how I received it from the start, from the apostles&#x27; time: both the statement of the faith and the time of Easter.&quot;</td><td>Acesius, in Socrates&#x27;s Church History I.10</td><td>Greek</td></tr><tr><td>&quot;Set up a ladder, Acesius, and climb up to heaven alone.&quot;</td><td>The emperor Constantine, in Socrates&#x27;s Church History I.10</td><td>Greek</td></tr><tr><td>&quot;A disagreement over the feast is no good reason to split the church.&quot;</td><td>The Novatian synod at Angarum, its canon, in Socrates&#x27;s Church History V.21</td><td>Greek</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>The old writers do not agree whether Novatus and Novatian were one man or two. Eusebius and Socrates give one man at Rome; Cyprian and Jerome give Novatian at Rome and Novatus at Carthage.</li><li>Three accounts of how Novatian became bishop survive. His rival Cornelius says he forced three drunk country bishops; Cyprian says bribery; Socrates says bishops who shared his views.</li><li>Novatian&#x27;s own letter, as Socrates gives it, left the pardon of the fallen to God. Eusebius, Theodoret and an anonymous bishop say he gave them no hope of salvation.</li><li>Socrates says Novatian died a martyr under Valerian; no earlier witness held tells of his death.</li><li>Socrates says the Novatians refused full union with the catholics for their ancient rules; Sozomen blames the slander of a few.</li><li>Socrates names the place of the Easter synod Angarum; Sozomen calls it Sangarus.</li><li>Sozomen says the synod left each person free to keep Easter by his own judgment; Socrates gives its canon, that the difference was no reason to separate.</li><li>Socrates says the presbyter of penitence was added when the Novatians separated; he names no city.</li><li>Sozomen says Agelius led the church from Constantius&#x27;s time; Socrates says from Constantine&#x27;s.</li><li>No held old source says how long the Novatians lasted. The last held notice is Leo of Rome receiving a Novatian bishop and his people in Mauretania.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>250</td><td>&quot;since the departure of Fabian&quot;; the first year of Decius in Jerome&#x27;s Chronicle</td><td>Widely Accepted: Rome without a bishop under Decius</td></tr><tr><td>251</td><td>Cornelius chosen; Novatian made a rival bishop</td><td>Widely Accepted</td></tr><tr><td>325</td><td>the council of Nicaea</td><td>Widely Accepted</td></tr><tr><td>326</td><td>25 September, the seventh consulate of Constantine and Constantius Caesar&#x27;s</td><td>Fixed by the Theodosian Code&#x27;s date</td></tr><tr><td>about 384</td><td>the sixth year of the emperor Theodosius</td><td>Counted from 379, when Theodosius began to reign</td></tr><tr><td>under the emperor Constantius</td><td>under Constantius</td><td>His reign, as the source gives it</td></tr><tr><td>under the emperor Valens</td><td>in the time of Valens</td><td>His reign, as the source gives it</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Novatian&#x27;s own life, ordination, motives, works and death</td><td><a href="../novatian.html">Novatian</a></td></tr><tr><td>The synods of Rome and Carthage in 251</td><td><a href="../councils-of-rome-and-carthage-251.html">Councils of Carthage and Rome on the lapsed</a></td></tr><tr><td>Dionysius&#x27;s letters to and against Novatian</td><td><a href="../dionysius-of-alexandria.html">Dionysius of Alexandria</a></td></tr><tr><td>Cyprian on rebaptism</td><td><a href="../cyprian-of-carthage.html">Cyprian of Carthage</a></td></tr><tr><td>Gregory of Nazianzus answers them</td><td><a href="../gregory-of-nazianzus.html">Gregory of Nazianzus</a></td></tr><tr><td>Jerome on the sin against the Spirit</td><td><a href="../jerome.html">Jerome</a></td></tr><tr><td>Basil&#x27;s terms for receiving them</td><td><a href="../basil-of-caesarea.html">Basil of Caesarea</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>
