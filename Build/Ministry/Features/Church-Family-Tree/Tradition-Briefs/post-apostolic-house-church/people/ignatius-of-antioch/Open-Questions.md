@@ -63,3 +63,10 @@ The six brief seats were run with the Workflow tool, one batch of six hands. The
 - **Card check:** FIX, 7 changes (`Final_Check.md`). Mark ordered them applied (2026-12-08: "apply the card check's 7 changes"); a Haiku hand applied them, 10 exact replacements, `Card_Edits.md` updated. They have not been rechecked.
 - **Ledger mistake:** the outside mend's tokens were first recorded under a new hand name, not continued under `author-write`, so `Record.json` counts that hand's whole run twice. `usage['author-outside-mend']` shows 291,535 plus 17,065 where it should read 17,065. An attempt to correct it by hand was refused, so it stands. True spend before the card-fix hand: about 3,113,554 of Mark's 3,000,000; the ledger's own count is 291,535 higher.
 - **Notes page:** built with `build_notes.py`, not committed.
+
+## 8. Close-out of the card, and the final spend
+
+- **Card recheck** (`Card-Recheck.md`): 9 of the 10 replacements were in; one sentence of fix 7 was missing from `Card_Edits.md` (the first timeline bullet, "Where a kept line's reference changed, it is widened to the whole passage of the same chapter."). It was added word for word as the recheck gave it. Cited source lines hold the card changes; the JSON is valid. Findings open: 0.
+- **Final spend.** The ledger prints 3,586,332 tokens. It counts the outside mend's hand twice (section 7), 291,535 too many, so the true spend is **3,294,797**. Mark's ceiling was 3,000,000, with up to about 150,000 more allowed past it for the card fixes and their recheck (2026-12-08, passed on by the CFT Production Coordinator). That allowance is passed by about 35,000: the hand that applied the changes cost 89,558 and the recheck 91,685.
+- **`Record.json`:** `tally.py` has no command that lowers an entry, and the one hand edit tried was refused, so `usage['author-outside-mend']` still reads 291,535 + 17,065. Its right value is 17,065.
+- **Not run:** release (step 10), and a `tally.py` count of the recheck and outside rounds (the ceiling is hard-coded).
