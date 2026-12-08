@@ -66,7 +66,7 @@ One line for each sentence of the brief, in order.
 | 3 | 1 | 2 | O Teshri, mother of the year | R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2498 | as above | Quote: their hymn, as Ephrem keeps it |
 | 3 | 1 | 3 | Ephrem, a church singer who fought them | R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2498 | Edessa, mid-300s | Ephrem: the meaning is his reading (Do not say) |
 | 3 | 2 | 1 | Bardaisan had taught that the months | R31 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2494-2498 | Edessa, about 200 | No: his words, kept by Ephrem |
-| 3 | 3 | 1 | Ephrem says his pupils spoke of how life began | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching | Ephrem: kept only as he quoted it; not called a hymn |
+| 3 | 3 | 1 | Ephrem says Bardaisan's pupils spoke of how life began | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching | Ephrem: kept only as he quoted it; not called a hymn |
 | 3 | 3 | 2 | Something flowed down from the Father of Life | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | as above | "they said" (carried) |
 | 3 | 3 | 3 | In a verse of theirs that Ephrem calls hidden | R43 | `patrologia-syriaca…kmosko1907.txt` 47322-47323, 47397 | Edessa, a hymn of the school | Ephrem: "hidden" is his word |
 | 3 | 4 | 1 | Their teacher taught that the world began by chance | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching, about 200 | No: his words, as Ephrem quotes them |
