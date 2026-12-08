@@ -34,6 +34,7 @@ class ChunkCheck(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.dir = Path(tempfile.mkdtemp())
+        cls.addClassCleanup(shutil.rmtree, cls.dir, ignore_errors=True)
         cls.refs_file = cls.dir / "refs.json"
         cls.refs_file.write_text(json.dumps({"voices": REFS}))
         # Scale the tone so its integrated loudness lands at the reference.

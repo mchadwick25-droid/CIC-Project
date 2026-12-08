@@ -1,9 +1,20 @@
-import { test } from 'node:test';
+import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { parseArgs, splitParagraphs, worldPieces, treePieces, MAX_CHARS_PER_REQUEST } from './generate_world_narration.mjs';
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) fs.rmSync(dir, { recursive: true, force: true });
+});
+
 
 test('splitParagraphs: one part when it fits; balanced parts, in order, none over the limit', () => {
   assert.equal(splitParagraphs(['a'.repeat(100)]).length, 1);
@@ -53,7 +64,7 @@ test('narration is requested and stored at the same 64 kbps mono size', async ()
 });
 
 test('treePieces: reads the reviewed rewrite and refuses a missing or stale one', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wn-tree-'));
+  const dir = tempDir('wn-tree-');
   fs.mkdirSync(path.join(dir, 'w'));
   const pieces = [{ key: 'story', parts: ['First old paragraph.\n\nSecond old paragraph.'] }];
   fs.writeFileSync(path.join(dir, 'w', 'story.orig.txt'), 'First old paragraph.\n\nSecond   old paragraph.\n');
@@ -64,5 +75,4 @@ test('treePieces: reads the reviewed rewrite and refuses a missing or stale one'
   assert.throws(() => treePieces('w', [{ key: 'story', parts: ['Changed source.'] }], dir), /stale/);
   assert.throws(() => treePieces('w', [{ key: 'legacy', parts: ['x'] }], dir), /no reviewed rewrite/);
   assert.equal(parseArgs(['--tree']).tree, true);
-  fs.rmSync(dir, { recursive: true, force: true });
 });

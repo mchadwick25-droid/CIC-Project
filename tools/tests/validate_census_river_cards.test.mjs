@@ -1,19 +1,30 @@
 // A river's card, stored in the census's riverCards list: its keys, its id, its lane, its title against the page's
 // river name, its layout fields and the traditions and people it names as influential.
 // Run: node --test tools/tests/validate_census_river_cards.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const AFRICA_OF = c => c.riverCards.find(x => x.lane === 4);
 const AFRICA = AFRICA_OF(census);
 
 function errorsFor(c, withPage = true) {
-  const dir = mkdtempSync(join(tmpdir(), "census-river-cards-"));
+  const dir = tempDir("census-river-cards-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(c));
   const args = ["tools/validate-census.mjs", "--skip-quotes", path];

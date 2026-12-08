@@ -1,11 +1,22 @@
 // The optional person card: shape, size limits and the files it points at.
 // Run: node --test tools/tests/validate_census_card.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const listing = JSON.parse(readFileSync("tools/quote_renderings.json", "utf8"));
@@ -27,7 +38,7 @@ const card = () => ({
 function errorsFor(change) {
   const c = structuredClone(census);
   change(c, id => c.movements.find(m => m.id === id));
-  const dir = mkdtempSync(join(tmpdir(), "census-card-"));
+  const dir = tempDir("census-card-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(c));
   // Each case replaces PERSON's card, so PERSON's listed renderings, which cite its real card's files, are left out.

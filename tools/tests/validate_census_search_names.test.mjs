@@ -1,16 +1,27 @@
 // The sourced search names file beside the census: every row needs a real target, a kind and a basis.
 // Run: node --test tools/tests/validate_census_search_names.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
+
 const censusText = readFileSync("cic-website/data/world-census.json", "utf8");
 
 function validate(rows) {
-  const dir = mkdtempSync(join(tmpdir(), "census-names-"));
+  const dir = tempDir("census-names-");
   writeFileSync(join(dir, "world-census.json"), censusText);
   writeFileSync(join(dir, "search-names.json"), JSON.stringify({ rows }));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", join(dir, "world-census.json")], { encoding: "utf8" });

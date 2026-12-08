@@ -1,11 +1,22 @@
 // Secondary sources held in cic/texts/ (Decision-Log 2026-11-08, whole-set rulings).
 // Run: node --test tools/tests/validate_census_secondary.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const [a, b] = census.movements.map(m => m.id).sort();
@@ -17,7 +28,7 @@ function secondaryErrors(source) {
     note: "A short plain note.", sources: [source],
     citation_specificity: "A", verification_state: "verified-direct",
   };
-  const dir = mkdtempSync(join(tmpdir(), "census-secondary-"));
+  const dir = tempDir("census-secondary-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify({ ...census, edges: [edge], retiredLinks: [] }));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", path], { encoding: "utf8" });

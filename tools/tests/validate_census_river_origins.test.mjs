@@ -1,11 +1,22 @@
 // Where each river leaves its parent: the page's RIVER_ORIGINS record against the census links.
 // Run: node --test tools/tests/validate_census_river_origins.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
 
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 const page = readFileSync("cft-website/index.html", "utf8");
@@ -15,7 +26,7 @@ const recEnd = page.indexOf("\n;\n", recStart);
 const record = JSON.parse(page.slice(recStart, recEnd));
 
 function validate(data, rec = record) {
-  const dir = mkdtempSync(join(tmpdir(), "census-rivers-"));
+  const dir = tempDir("census-rivers-");
   const path = join(dir, "census.json"), atlas = join(dir, "index.html");
   writeFileSync(path, JSON.stringify(data));
   writeFileSync(atlas, page.slice(0, recStart) + JSON.stringify(rec, null, 1) + page.slice(recEnd));

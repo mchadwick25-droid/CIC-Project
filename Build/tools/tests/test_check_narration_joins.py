@@ -42,6 +42,7 @@ class Joins(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.dir = Path(tempfile.mkdtemp())
+        cls.addClassCleanup(shutil.rmtree, cls.dir, ignore_errors=True)
         script = cls.dir / "build.mjs"
         script.write_text(BUILD % (TOOLS / "generate_tree_narration.mjs").as_posix(), encoding="utf-8")
         subprocess.run(["node", str(script), str(cls.dir)], check=True)

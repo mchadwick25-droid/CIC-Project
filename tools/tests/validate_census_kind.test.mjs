@@ -1,16 +1,27 @@
 // The `kind` field on census movements: absent for a church body, "cross-church movement", "person" or "major-council".
 // Run: node --test tools/tests/validate_census_kind.test.mjs
-import { test } from "node:test";
+import { test, afterEach } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
 
+const tempDirs = [];
+function tempDir(prefix) {
+  const dir = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(dir);
+  return dir;
+}
+afterEach(() => {
+  for (const dir of tempDirs.splice(0)) rmSync(dir, { recursive: true, force: true });
+});
+
+
 const census = JSON.parse(readFileSync("cic-website/data/world-census.json", "utf8"));
 
 function validate(data) {
-  const dir = mkdtempSync(join(tmpdir(), "census-kind-"));
+  const dir = tempDir("census-kind-");
   const path = join(dir, "census.json");
   writeFileSync(path, JSON.stringify(data));
   const run = spawnSync("node", ["tools/validate-census.mjs", "--skip-quotes", path], { encoding: "utf8" });
