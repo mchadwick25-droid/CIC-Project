@@ -8601,3 +8601,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Shown that part 3 still read as a catalogue after the batch mend, and that Epiphanes (R46) and Marcus (R52) stood in it only because the plan listed them: "Cut Epiphanes and Marcus (Recommended)".
 
 **What changed.** The plan's part 3 drops R46 and R52, which go to the card and notes page; Marcus keeps his waiting-list entry. Julius Cassian stays, so marriage keeps both sides. The author tells the remaining teachers more fully, and a fresh Opus check hears part 3.
+
+## 2026-12-08 — Era 1: every edit by Opus (Mark)
+
+**Mark's words.** "Let's make sure the edits are happening in line with the quality of the original engine, all edits are opus and quality".
+
+**What changed.** The Haiku hands applying the checkers' words were stopped. The two finished (Modalist, Bardaisan) and the three partly done were undone, back to the briefs as the Opus checks heard them. Opus hands now apply the checkers' words, hearing each changed sentence in context, and do Valentinian's part 3 mend. Whether this becomes the engine's standing rule (`steps/` name Haiku for applying choices and Sonnet for the author) is a change order for Mark.
