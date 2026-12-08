@@ -390,6 +390,10 @@ What later witnesses carried on and used, heaviest first: the thing the most wit
 | "Procopius died on 7 June 303." | "in the summer of 303"; the shorter form gives June, the Latin of the longer form July. | R59, R133 |
 | "Origen offered incense and was cast out, then wept in the church at Jerusalem." (as the narrator's) | Only Epiphanius, his opponent, tells it, more than a century later: "Epiphanius, who opposed Origen, tells that…". | R138, R139 |
 | "Pierius taught Pamphilus and headed the school at Alexandria." | Photius gives both only as report; Eusebius names Achillas as head of the school then. | R129, R147 |
+| "The governor's seizure of his sister's husband was the real reason Gregory came to Caesarea." | Gregory calls the governor, the soldier and his law studies the apparent reasons; the truer ones were Origen's company and teaching in the truth about the Word. | R46 |
+| "Eusebius was astonished to see Silvanus reciting the Scriptures." | It was John, the blind Egyptian with Silvanus, whom Eusebius saw repeating the Scriptures from memory before a large congregation. | R90 |
+| "Pamphilus remembered Origen preaching." | Pamphilus says Origen's presbyterate, strict life and daily sermons are clear from the records of his work that have come down to us. | R26 |
+| "Pamphilus's servant called on Jesus for help." (told without the fire) | The judge had him scraped to the bone and burned; his one cry, when the flame first reached him, was for the help of Jesus the Son of God. | R84 |
 
 ## Not for the brief
 
