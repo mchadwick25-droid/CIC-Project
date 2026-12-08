@@ -25,7 +25,8 @@
     "seat-reassessing": 82356,
     "claims-check": 131343,
     "source-check": 196874,
-    "recheck": 161539
+    "recheck": 161539,
+    "ai-skeptic": 80215
   },
   "reported": {
     "research": 319144,
@@ -40,6 +41,7 @@
     "seat-reassessing": 82356,
     "claims-check": 131343,
     "source-check": 196874,
-    "recheck": 161539
+    "recheck": 161539,
+    "ai-skeptic": 80215
   }
 }
