@@ -24,7 +24,8 @@
     "source-check": 180268,
     "seats-six": 548512,
     "ai-skeptic": 84684,
-    "recheck": 108123
+    "recheck": 108123,
+    "author-outside-mend": 291535
   },
   "reported": {
     "research": 375751,
@@ -38,6 +39,7 @@
     "source-check": 180268,
     "seats-six": 548512,
     "ai-skeptic": 84684,
-    "recheck": 108123
+    "recheck": 108123,
+    "author-outside-mend": 291535
   }
 }
