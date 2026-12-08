@@ -44,7 +44,8 @@
     "card-check": 194488,
     "batch-mend": 140190,
     "batch-check": 170929,
-    "batch-apply": 207412
+    "batch-apply": 207412,
+    "batch-check-2": 165218
   },
   "reported": {
     "research": 253748,
@@ -66,7 +67,8 @@
     "card-check": 194488,
     "batch-mend": 140190,
     "batch-check": 170929,
-    "batch-apply": 207412
+    "batch-apply": 207412,
+    "batch-check-2": 165218
   },
   "settled": [
     "outside"
