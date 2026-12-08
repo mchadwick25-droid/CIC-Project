@@ -6,7 +6,7 @@ Kind: tradition · Parts: 3 of a top of 3
 
 We hold to the single rule of the one God: Christ is that God, the Father himself, who was born, suffered and died to save us, and we will not preach two gods.
 
-Each clause stands in their own quoted words from more than one place: the monarchy (R42, R19); Christ the one God and the Father (R9, R11, R52); born, suffered, died (R2, R12, R40); to save us (R11); not two gods (R42, R52, R55).
+Their quoted words, from more than one place: R42, R19; R9, R11, R52; R2, R12, R40; R55.
 
 **The weights**
 
@@ -18,12 +18,12 @@ Each clause stands in their own quoted words from more than one place: the monar
 | Noetus and the elders (A) | 2 own, 13 others | about 10%: Part 1's opening |
 | Praxeas and the simple believers (E) | 2 own, 6 others | about 9%: Part 2's opening, Part 3's opening |
 | Libya (F) | 0 own, 11 others | about 6%: Part 1 |
-| What came of them: creeds changed (R98, R106); the answers they drew (R34, R52, R58, R60, R86); Sabellius's name a byword (R81, R82); lists of heresies (R56); still held (R31, R67); forgotten in places (R77, R78) | 0 own, about 40 others | about 15%: Part 1's last paragraphs, and Part 3's end |
+| What came of them: creeds changed (R98, R106); answers drawn (R34, R60, R86); a byword (R81, R82); heresy lists (R56); still held (R31, R67) | 0 own, about 40 others | about 15%: Part 1's last paragraphs, and Part 3's end |
 | Names (G, beyond the above) | 0 own | about 2%: Part 1, one sentence |
 
 Lopsided, said once in Part 1: no word of theirs survives except as their opponents quote it, so their reasoning and favourite texts come through well, and almost nothing of their worship, common life or numbers.
 
-**Whose record this is, and where the brief says so:** the congregations that held the Father himself was born and suffered, at Smyrna, Rome, Tertullian's city, Libya and later Mesopotamia; their voices are the words opponents quote. Part 1 says so once, in the sentence on Hippolytus at Rome and Tertullian at Carthage (R1, R34). Part 3 says early, in one sentence, that Rome's story is Hippolytus's alone, a rival of the bishops. Part 2 credits Epiphanius aloud for the 370s images, writing of his own day.
+**Whose record this is, and where the brief says so:** the congregations at Smyrna, Rome, Tertullian's city, Libya and later Mesopotamia; their voices are the words opponents quote. Part 1 says so once, in the sentence on Hippolytus at Rome and Tertullian at Carthage (R1, R34). Part 3 says early, in one sentence, that Rome's story is Hippolytus's alone, a rival of the bishops. Part 2 credits Epiphanius aloud for the 370s images, writing of his own day.
 
 ## Part 1: Before the elders
 
@@ -49,7 +49,7 @@ Praxeas, proud of a short spell in prison for the faith, was the first to bring 
 
 **Rows** (numbers only): R35, R83, R15, R16, R17, R24, R23, R84, R26, R27, R31
 
-The congregation stays the subject: those who came to the school, the people stirred by the bishop's sayings, those who gave way for a time and went back (R16, R17, R24). Zephyrinus's money and his holding the teaching are Hippolytus's charge, said as his (R16). R25's "he" is unclear in the source; the two-gods taunt is told from R27, where Callistus is named.
+The congregation stays the subject: those who joined the school, the people stirred, those who gave way and went back (R16, R17, R24). Zephyrinus's bribes are Hippolytus's charge, said as his. R25's "he" is unclear, so the taunt is told from R27.
 
 ## Across the brief
 
@@ -57,12 +57,12 @@ The congregation stays the subject: those who came to the school, the people sti
 
 **Quotes** (row, and its job):
 
-- R6: Noetus's own reason, in his words; kept to Hippolytus's form.
-- R7: the elders also confess one God; the quarrel is inside one church.
-- R42: their own cry, and the word the tradition stood on.
-- R11: why the one God must be the one who suffers: to save them.
-- R52: their reasoning step by step, as heard at Rome in the mid-200s.
-- R24: Zephyrinus's public saying, in Hippolytus's report.
+- R6: Noetus's reason, in Hippolytus's form.
+- R7: the elders also confess one God.
+- R42: their own cry.
+- R11: why the one God suffers: to save them.
+- R52: their reasoning, at Rome mid-200s.
+- R24: Zephyrinus's saying, in Hippolytus's report.
 
 **Ending:** Part 1, the 370s, many in Mesopotamia and around Rome still holding it and asking devout believers whether they have one God or three (R67, R68, R103), narrated, not quoted. Part 2, the ray sent from the sun and running back into it (R101). Part 3, the school going on at Rome among Cleomenes's successors (R31).
 
@@ -77,9 +77,9 @@ The congregation stays the subject: those who came to the school, the people sti
 | Neocaesarea renewing the teaching (R74, R75) | anatolian-church-third-century | Yes |
 | Arius charged with the name about 318 (R79) | alexander-of-alexandria | Yes |
 | Hilary's made-up speech for Sabellius (R108) | hilary-of-poitiers | Yes |
-| Later writers' accounts of Sabellius (R76, R92-R95, R97, R109) | Card | Card |
+| Later accounts of Sabellius (R76, R92-R95, R97, R109) | Card | Card |
 | R107, rated Inferential-Thin | Neither brief nor card | — |
 
-**To the card:** Noetus as Moses, brother Aaron or Elijah (R3, R69); his ten men and unburied death, Epiphanius alone (R64, R65); Smyrna or Ephesus (R66); "glorifying Christ" or "one God" (R6, R63); the Heraclitus charge (R14); Epigonus before or after Noetus (R15, R31, R72); Praxeas's written pledge and silence (R38); Victorinus (R49); Tertullian's and Basil's "Jewish" charge (R48, R75); Sabellius as Libyan or Noetus's pupil, and the chronicles' dates (R70, R71, R110, R111); the Gospel of the Egyptians (R68); Novatian's byword and the editor's headings (R53); the two-gods taunt still heard mid-300s (R96); Athanasius on their texts (R89); one sect, many names, and forgotten in Africa (R77, R78); "modalist" a modern label.
+**To the card:** Moses and Aaron or Elijah (R3, R69); ten men, unburied death (R64, R65); Ephesus (R66); "Christ" or "one God" (R6, R63); Heraclitus (R14); Epigonus's place (R15, R31, R72); Praxeas's pledge (R38); Victorinus (R49); the "Jewish" charge (R48, R75); Sabellius the Libyan, the chronicles (R70, R71, R110, R111); Gospel of the Egyptians (R68); Novatian's byword (R53); the taunt mid-300s (R96); Athanasius on texts (R89); many names, forgotten in Africa (R77, R78); "modalist" a modern label.
 
 **Flags for Mark:** none. Three parts sit at the tradition's top.

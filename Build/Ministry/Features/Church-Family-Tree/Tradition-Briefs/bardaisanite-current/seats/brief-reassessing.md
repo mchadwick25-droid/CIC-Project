@@ -1,0 +1,5 @@
+## Part one, before part two
+
+**Retelling of part one.** This was the circle around Bardaisan, a Christian teacher at Edessa around 200, and the followers who kept his name. In their own one surviving record, a dialogue his pupil Philip wrote down, they answer a newcomer: God made people free, not ruled by nature or the stars, and Christians everywhere show it by keeping Christ's law under any country's laws. Bardaisan argued in Syriac, refused to deny he was Christian, and his followers sang hymns of a Mother and a hidden son. Ephrem fought them in the 300s by taking over their meters; Rabbula, bishop from about 412, pulled down their meeting house and baptized them; yet their school still argued against fate around 700. It matters because it is a Syriac Christian circle, told mostly by those who opposed it, whose central conviction was human freedom.
+
+**Whole or episode:** whole. Part one runs from the circle's talk around 200 to its school around 700, so I had the full arc before part two.

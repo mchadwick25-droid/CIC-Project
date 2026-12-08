@@ -1,0 +1,6 @@
+## Part one, heard alone
+
+**Retell it.** The circle of Bardaisan, a Christian teacher at Edessa around 200, who taught in Syriac that God made people free and that the stars and nature do not rule what a person chooses; Christians everywhere keeping one law under every land's laws were their proof. A pupil, Philip, wrote one such conversation down; most else about them comes from opponents. Bardaisan wrote against Marcion's followers, refused an emperor's companion who urged him to deny Christ, and his relation to Valentinus is told two ways. His followers sang hymns of a Mother, a hidden son and a Father of Life. Ephrem, in the mid-300s, answered them, mocked the name "Daisanites" and took over their meters for the church's teaching. Around 412 Bishop Rabbula, by his praising Life, tore down their meeting house and baptized them. The school still argued against fate around 700 through Vologes. Why it matters: an early Syriac Christian voice on freedom, whose songs shaped the church's own hymnody, told mostly through those who fought it.
+
+**Whole or episode?** Whole. Part one runs the arc from the circle around 200 through Ephrem and Rabbula to Vologes about 700, with the center (freedom against fate, one Christian name) told in the first minute.
+

@@ -1,0 +1,5 @@
+# Seeker seat, after part one only
+
+**Retell it (part one):** This was the circle around Bardaisan, a teacher at Edessa around 200. They believed God made people free, not ruled by nature or the stars, and that Christians everywhere kept Christ's one law and met on the first day. A pupil, Philip, wrote down one of their talks; most else about them comes from enemies. Bardaisan wrote in Syriac against Marcion's followers and refused to deny he was Christian. His followers sang hymns of a Mother and a Father of Life. Ephrem, in the 300s, answered them, mocked their name "Daisanites," and used their own song patterns for the church's teaching. Bishop Rabbula, about 412, pulled down their meeting house and baptized them. Still, about 700 a man of their school, Vologes, argued against fate at Harran. The connection: a Syriac Christian group, free will against fate, whose songs pushed the main church to sing its own teaching, and who were later forced out.
+
+**Part one:** whole. It runs from the start around 200 to the last trace around 700, so I had the whole picture, not one scene.
