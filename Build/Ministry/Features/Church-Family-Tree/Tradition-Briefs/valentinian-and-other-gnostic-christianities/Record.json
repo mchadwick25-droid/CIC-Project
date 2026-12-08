@@ -46,7 +46,8 @@
     "batch-check": 170929,
     "batch-apply": 207412,
     "batch-check-2": 165218,
-    "card-sync": 172440
+    "card-sync": 172440,
+    "card-check-2": 130436
   },
   "reported": {
     "research": 253748,
@@ -70,7 +71,8 @@
     "batch-check": 170929,
     "batch-apply": 207412,
     "batch-check-2": 165218,
-    "card-sync": 172440
+    "card-sync": 172440,
+    "card-check-2": 130436
   },
   "settled": [
     "outside"
