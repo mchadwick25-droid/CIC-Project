@@ -296,7 +296,7 @@
     {
      "when": "date unknown",
      "text": "Tertullian says Praxeas was the first to bring this teaching into Rome from Asia, a restless man, proud of having been a confessor because he bore a short time in prison.",
-     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51036-51041; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11707-11726",
+     "reference": "Tertullian, Against Praxeas 1, cic/texts/anf03_tertullian.xml lines 51036-51041; Latin cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt lines 11710-11729",
      "note": "By confessor Tertullian means a Christian who had been jailed for the faith. He gives no date."
     },
     {
@@ -445,8 +445,8 @@
   },
   {
    "when": "Middle of the 200s",
-   "headline": "Novatian, a presbyter at Rome, writes against those who say Christ is the Father",
-   "witness": "Novatian, a presbyter of the church at Rome, an opponent",
+   "headline": "Novatian, an elder at Rome, writes against those who say Christ is the Father",
+   "witness": "Novatian, an elder of the church at Rome, an opponent",
    "lines": [
     {
      "when": "mid-200s",
@@ -465,8 +465,8 @@
     },
     {
      "when": "mid-200s",
-     "text": "In his treatise on the Trinity, Novatian asks why those who call Christ the Father shrink from being joined with the boldness of Sabellius, who says that Christ is the Father.",
-     "reference": "Novatian, On the Trinity 12, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 61474-61489",
+     "text": "In his treatise on the Trinity, Novatian presses those who say Christ is only a man: if the God who comes is the Father, why do they shrink from being joined with the boldness of Sabellius, who says that Christ is the Father?",
+     "reference": "Novatian, On the Trinity 12, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 61474-61494",
      "note": "This is the one place where Novatian names Sabellius. The chapter headings in the English print that say Sabellians are the editor's, not Novatian's."
     }
    ]
@@ -712,7 +712,7 @@
    "lines": [
     {
      "when": "early 400s, of a change made earlier",
-     "text": "Rufinus says the creed he was baptized in at Aquileia adds invisible and impassible to the Father, words not in the creed of the Roman church. They were added, he says, on account of the Sabellian heresy, called by Romans the Patripassian, which says the Father himself was born of the Virgin and became visible, or suffered in the flesh.",
+     "text": "Rufinus says the creed he was baptized in at Aquileia adds invisible and impassible to the Father, words not in the creed of the Roman church. They were added, he says, on account of the Sabellian heresy, which his own people call the Patripassian, which says the Father himself was born of the Virgin and became visible, or suffered in the flesh.",
      "reference": "Rufinus, Commentary on the Apostles' Creed 3 and 5, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 56738-56740 and 56909-56917",
      "note": "Rufinus gives no date for the addition."
     }
@@ -813,7 +813,8 @@
    "work": "Hippolytus, Against Noetus 1, tr. in Ante-Nicene Fathers 5",
    "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
    "lines": "23162-23172",
-   "uncertain": "The Greek is held only in a damaged scan (Lagarde, lines 3196-3201), so the English prints alone. The modern rendering gives every clause of the print."
+   "uncertain": "The Greek is held only in a damaged scan (Lagarde, lines 3196-3201), so the English prints alone. The modern rendering gives every clause of the print.",
+   "secondReading": "same"
   },
   {
    "modern": "We hold to the monarchy,",
@@ -845,7 +846,8 @@
    "original": "ἐγὼ οἶδα ἕνα ϑεὸν Χριστὸν Ἰησοῦν, καὶ πλὴν αὐτοῦ ἕτερον οὐδένα γενητὸν καὶ παϑητόν",
    "originalFile": "cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt",
    "originalLines": "18077-18078",
-   "uncertain": "The words are Zephyrinus's as Hippolytus, his opponent, reports them; no other source gives them. The printed English adds do I know in italics, as the editor's supply."
+   "uncertain": "The words are Zephyrinus's as Hippolytus, his opponent, reports them; no other source gives them. The printed English adds do I know in italics, as the editor's supply.",
+   "secondReading": "same"
   }
  ],
  "modernWorks": [

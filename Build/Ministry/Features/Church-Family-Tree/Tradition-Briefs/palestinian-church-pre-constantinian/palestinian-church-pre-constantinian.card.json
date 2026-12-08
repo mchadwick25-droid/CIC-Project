@@ -1,5 +1,5 @@
 {
- "shortDescription": "In the Roman province of Palestine, the bishops of Caesarea and Jerusalem wrote to the churches about Easter. In a persecution of eight years, many believers confessed one God and Christ as king and were killed. The church of Roman Palestine is the tree's own name; the record speaks of the bishops of Palestine and of two seats, Caesarea and Jerusalem.",
+ "shortDescription": "In Roman Palestine, above all at Caesarea, Christians such as the church elder Pamphilus gave themselves to the Scriptures and to those in need. In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it. The church of Roman Palestine is the tree's own name; the record speaks of the bishops of Palestine and of two seats, Caesarea and Jerusalem.",
  "briefSources": [
   {
    "title": "Church History and the Martyrs of Palestine (shorter form), in English",
@@ -105,7 +105,7 @@
    ]
   },
   {
-   "when": "In the time of Victor, bishop of Rome, from about 189",
+   "when": "In the time of Victor, bishop of Rome from about 189",
    "headline": "The bishops of Palestine meet on the passover and write to the churches",
    "witness": "Eusebius, who quotes the bishops' own closing words, and Jerome's Latin Chronicle",
    "lines": [
@@ -215,8 +215,8 @@
     },
     {
      "when": "date unknown",
-     "text": "Africanus argues that in Greek the words for holm-tree, saw asunder, mastich-tree and rend sound alike, but in Hebrew they are quite distinct. All the books of the Old Testament, he adds, were translated from Hebrew into Greek.",
-     "reference": "Africanus, Letter to Origen, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35090-35095"
+     "text": "Africanus writes that in the story Daniel asks Susanna's two accusers apart where they saw her. One says under a holm oak, and Daniel answers that the angel will saw him in two; the other says under a mastic tree, and Daniel threatens him with being split in two. In Greek, Africanus says, each threat sounds like the tree's name, but in Hebrew the words are quite distinct. All the books of the Old Testament, he adds, were translated from Hebrew into Greek.",
+     "reference": "Africanus, Letter to Origen, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35082-35095"
     },
     {
      "when": "date unknown",
@@ -300,7 +300,7 @@
    "lines": [
     {
      "when": "before his ordination",
-     "text": "Origen went to Palestine and stayed at Caesarea. The bishops of that country asked him to preach and explain the Scriptures in public, though he was not yet ordained a presbyter, a church elder.",
+     "text": "Origen went to Palestine and stayed at Caesarea. The bishops of that country asked him to preach and explain the Scriptures in public, though he was not yet ordained an elder of the church.",
      "reference": "Eusebius, Church History VI.19.16, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35315-35322",
      "note": "The year is not given in the held lines."
     },
@@ -311,18 +311,18 @@
     },
     {
      "when": "in the reign of the emperor Alexander",
-     "text": "Eusebius says the bishops of Caesarea and Jerusalem, notable among the bishops of Palestine, judged Origen worthy of the honor and ordained him a presbyter. Demetrius made accusations, and dared to include in them those who had raised him to the presbyterate.",
+     "text": "Eusebius says the bishops of Caesarea and Jerusalem, notable among the bishops of Palestine, judged Origen worthy of the honor and ordained him an elder. Demetrius made accusations, and dared to include in them those who had raised him to the rank of elder.",
      "reference": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33218-33233"
     },
     {
      "when": "in the reign of the emperor Alexander",
-     "text": "At this time, Eusebius says, Origen was sent to Greece on a pressing necessity in church affairs, went through Palestine, and was ordained presbyter at Caesarea by the bishops of that country. The matters stirred up about him on this account, and the decisions of those who led the churches, would need a separate treatise. He says he told them to some extent in the second book of his Defense of Origen.",
+     "text": "At this time, Eusebius says, Origen was sent to Greece on a pressing necessity in church affairs, went through Palestine, and was ordained an elder at Caesarea by the bishops of that country. The matters stirred up about him on this account, and the decisions of those who led the churches, would need a separate treatise. He says he told them to some extent in the second book of his Defense of Origen.",
      "reference": "Eusebius, Church History VI.23.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35956-35963",
      "note": "The second book of the Defense is lost."
     },
     {
      "when": "date unknown",
-     "text": "Jerome says Origen, on his way to Athens by way of Palestine under a church letter, was ordained presbyter by Theoctistus and Alexander, bishops of Caesarea and Jerusalem. He says Demetrius was so wildly enraged that he wrote everywhere to injure his reputation.",
+     "text": "Jerome says Origen, on his way to Athens by way of Palestine under a church letter, was ordained an elder by Theoctistus and Alexander, bishops of Caesarea and Jerusalem. He says Demetrius was so wildly enraged that he wrote everywhere to injure his reputation.",
      "reference": "Jerome, Lives of Illustrious Men 54, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40534-40538",
      "note": "Jerome and Eusebius name the same two bishops. Photius's summary of Pamphilus names a different bishop of Caesarea, in the next line.",
      "confidence": "Contested"
@@ -542,7 +542,7 @@
     },
     {
      "when": "in Agapius's time",
-     "text": "Eusebius says that in Agapius's time he came to know Pamphilus, a presbyter of Caesarea, a most eloquent man of truly philosophical life. He says he tells all the particulars of Pamphilus's life, the school he established and his confessions in the persecution, in a separate work.",
+     "text": "Eusebius says that in Agapius's time he came to know Pamphilus, a church elder of Caesarea, a most eloquent man of truly philosophical life. He says he tells all the particulars of Pamphilus's life, the school he established and his confessions in the persecution, in a separate work.",
      "reference": "Eusebius, Church History VII.32.25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43009-43046"
     },
     {
@@ -582,7 +582,7 @@
     },
     {
      "when": "in the time of Theonas, bishop of Alexandria",
-     "text": "Eusebius says Achillas, appointed presbyter at Alexandria at the same time as Pierius, became celebrated and was placed over the school of the sacred faith.",
+     "text": "Eusebius says Achillas, appointed an elder at Alexandria at the same time as Pierius, became celebrated and was placed over the school of the sacred faith.",
      "reference": "Eusebius, Church History VII.32.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43172-43201"
     },
     {
@@ -606,7 +606,7 @@
     },
     {
      "when": "from 303; no place named",
-     "text": "Eusebius says he saw with his own eyes the houses of prayer thrown down to their foundations and the Scriptures burned in the market-places. He saw the shepherds of the churches hidden here and there, and some captured and mocked by their enemies.",
+     "text": "Eusebius says he saw with his own eyes the houses of prayer thrown down to their foundations and the Scriptures burned in the marketplaces. He saw the shepherds of the churches hidden here and there, and some captured and mocked by their enemies.",
      "reference": "Eusebius, Church History VIII.2.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43431-43437"
     },
     {
@@ -726,7 +726,7 @@
     },
     {
      "when": "the fifth year, the fifth of Dius, the Nones of November",
-     "text": "Silvanus, then a presbyter and confessor, and those with him were condemned to labor in the same copper mines, their ankles first disabled with hot irons. Eusebius says Silvanus was honored with the episcopate soon after and died a martyr.",
+     "text": "Silvanus, then a church elder and confessor, and those with him were condemned to labor in the same copper mines, their ankles first disabled with hot irons. Eusebius says Silvanus was honored with the episcopate soon after and died a martyr.",
      "reference": "Eusebius, Martyrs of Palestine 7.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46653-46692"
     },
     {
@@ -766,7 +766,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Pamphilus says Origen's presbyterate in the church and his self-denying, truly philosophic life are plain. So above all are the sermons he gave almost every day in the church without preparation. Shorthand writers took them down for those to come.",
+     "text": "Pamphilus says Origen's service as an elder in the church and his self-denying, truly philosophic life are plain. So above all are the sermons he gave almost every day in the church without preparation. Shorthand writers took them down for those to come.",
      "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 14363-14371",
      "note": "Pamphilus names no city."
     },
@@ -819,7 +819,7 @@
     },
     {
      "when": "the thirteenth of Dius, the Ides of November",
-     "text": "Three believers, Antoninus, Zebinas of Eleutheropolis and Germanus, rushed on the governor Firmilianus as he sacrificed to the idols. They cried out to him to cease from his delusion, there being no other God than the Maker and Creator of the universe. Asked who they were, they confessed that they were Christians, and he sentenced them to death. That day the judge also condemned Ennathas, a woman from Scythopolis, to be burned alive. The tribune Maxys had stripped her, dragged her through the market-places of Caesarea and beaten her with thongs. Eusebius says the governor went so far as to deny burial to the bodies of the sacred men.",
+     "text": "Three believers, Antoninus, Zebinas of Eleutheropolis and Germanus, rushed on the governor Firmilianus as he sacrificed to the idols. They cried out to him to cease from his delusion, there being no other God than the Maker and Creator of the universe. Asked who they were, they confessed that they were Christians, and he sentenced them to death. That day the judge also condemned Ennathas, a woman from Scythopolis, to be burned alive. The tribune Maxys had stripped her, dragged her through the marketplaces of Caesarea and beaten her with thongs. Eusebius says the governor went so far as to deny burial to the bodies of the sacred men.",
      "reference": "Eusebius, Martyrs of Palestine 9.4-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46930-46971",
      "note": "The governor Firmilianus is not the bishop Firmilian of Cappadocia."
     },
@@ -876,7 +876,7 @@
     },
     {
      "when": "the longer form",
-     "text": "The longer form says Pamphilus held the rank of presbyter among them, and Valens that of deacon. Others held the rank of those who read before the people. With them were catechumens, those learning the faith before baptism, and the baptized.",
+     "text": "The longer form says Pamphilus held the rank of elder among them, and Valens that of deacon. Others held the rank of those who read before the people. With them were catechumens, those learning the faith before baptism, and the baptized.",
      "reference": "Eusebius, Martyrs of Palestine 11, longer form, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 24700-24706"
     },
     {
@@ -887,7 +887,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Eusebius calls Pamphilus, a presbyter, the great glory of the parish of Caesarea and among the men of his time most admirable.",
+     "text": "Eusebius calls Pamphilus, a church elder, the great glory of the parish of Caesarea and among the men of his time most admirable.",
      "reference": "Eusebius, Church History VIII.13.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44790-44792"
     }
    ]
@@ -992,7 +992,7 @@
     },
     {
      "when": "in the seventh century",
-     "text": "The Maronite Chronicle, a Syriac chronicle, says that Agapius held the see at Caesarea of Palestine after Theotecnus. A presbyter there named Pamphilus, it says, taught Eusebius, who was named Pamphilus because of him.",
+     "text": "The Maronite Chronicle, a Syriac chronicle, says that Agapius held the see at Caesarea of Palestine after Theotecnus. A church elder there named Pamphilus, it says, taught Eusebius, who was named Pamphilus because of him.",
      "reference": "Maronite Chronicle, in Latin, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 3727-3729",
      "note": "No other held source says Pamphilus taught Eusebius.",
      "confidence": "Contested"
@@ -1001,7 +1001,7 @@
      "when": "in the ninth century",
      "text": "Photius says of Pierius that he is reputed to have been the teacher of the martyr Pamphilus in church studies and to have been president of the school at Alexandria.",
      "reference": "Photius, on Pierius, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 16034-16036",
-     "note": "Photius gives this only as report. Eusebius names Achillas, made presbyter with Pierius, as the head of the school at Alexandria in that time.",
+     "note": "Photius gives this only as report. Eusebius names Achillas, made an elder with Pierius, as the head of the school at Alexandria in that time.",
      "confidence": "Contested"
     }
    ]

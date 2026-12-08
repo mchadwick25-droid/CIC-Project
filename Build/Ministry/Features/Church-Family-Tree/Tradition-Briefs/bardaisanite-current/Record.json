@@ -43,7 +43,8 @@
     "batch-mend": 151802,
     "batch-check": 162618,
     "batch-apply-haiku-undone": 118518,
-    "batch-apply": 111275
+    "batch-apply": 111275,
+    "card-sync": 184320
   },
   "reported": {
     "research": 319144,
@@ -68,7 +69,8 @@
     "batch-mend": 151802,
     "batch-check": 162618,
     "batch-apply-haiku-undone": 118518,
-    "batch-apply": 111275
+    "batch-apply": 111275,
+    "card-sync": 184320
   },
   "settled": [
     "outside"

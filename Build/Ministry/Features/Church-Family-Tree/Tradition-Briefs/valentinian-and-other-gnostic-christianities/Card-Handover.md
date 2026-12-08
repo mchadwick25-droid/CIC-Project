@@ -39,6 +39,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Hegesippus's list; Axionicus at Antioch; Marcellina's images; the Naassenes' claim to James and Mariamne; the Paraphrase of Seth; the Cain group and the Gospel of Judas; the book Epiphanius copied; Hippolytus's verdict; claims to Matthew; writers against them | R12, R64, R47, R93, R98, R102, R22, R68, R75, R76 | the card | yes |
 | Heracleon on Capernaum; the Peratae's book; Monoimus's letter to Theophrastus; Irenaeus on the groups as mushrooms; Tertullian on Valentinus gone and the Valentinians through him; Irenaeus's complaint of more gospels | R33, R94, R99, R101, R65, R61 | the card | yes |
 | The rite's name Iao and the bystanders' blessing on all on whom it rested; Eleutherus as the bishop in Tertullian's dating, and Carthage; the Italian and Eastern branches, with Heracleon and Ptolemy saying the Savior's body was of soul and the Eastern branch of spirit; Justin's list of Basilidians and Saturnilians; Basilides' followers on marriage | R56, R8, R67, R11, R78 | the card | yes |
+| Epiphanes, son of Carpocrates, on God's justice as a sharing in equality, and Clement's report that his followers held wives should be shared; Marcus giving women mixed cups to bless, with his prayer to Grace (Mark, 2026-12-08: "Cut Epiphanes and Marcus (Recommended)") | R46, R52 | the card | yes |
 
 ## Sources this brief stands on
 
@@ -48,13 +49,12 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S2 Ptolemy, Letter to Flora | Second century, place not known; kept by Epiphanius | their own | The law in three parts, its just maker, the Father made known, offerings and fasting, teaching from the apostles | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 34017-34731 |
 | S3 Heracleon, commentary on John and saying on confession | Second century, place not known; kept by Clement and Origen | their own | His readings of John, and confession by the way one lives | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 38781-38794; `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` |
 | S4 Basilides and his son Isidore, and their followers | Alexandria, second century; kept by Clement | their own | Mastering desire, love of all things, marriage, martyrs | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` |
-| S5 Epiphanes, On Righteousness | Alexandria, second century; kept by Clement | their own | God's justice as sharing in equality | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 35225-35240 |
 | S6 A Valentinian book | Writer, place and date unknown; copied by Epiphanius | their own | The Self-Father holding all things | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` 29408-29412 |
-| S7 Their rites, as Irenaeus copied them | Gaul and Asia, late second century | their own | The rites of release, the cup, the dying | `anf01_apostolic-fathers-justin-irenaeus.xml` |
+| S7 Their rites, as Irenaeus copied them | Gaul and Asia, late second century | their own | The rites of release, the dying | `anf01_apostolic-fathers-justin-irenaeus.xml` |
 | S8 Irenaeus of Lyon, Against Heresies | Lyon, late second century | an opponent | Rome's dates, their life among the churches, their schools, the Gospel of Truth, his charges | `anf01_apostolic-fathers-justin-irenaeus.xml` |
 | S9 Tertullian, Against the Valentinians | Carthage, early third century | an opponent | Their secrecy | `anf03_tertullian.xml`; `tertullian_opera-pars3-lat_kroymann-csel47.txt` |
 | S10 Tertullian, Prescription Against Heretics | Carthage, early third century | an opponent | Valentinus in the church of Rome, put out more than once | `anf03_tertullian.xml` 21332-21339 |
-| S11 Clement of Alexandria, Stromata | Alexandria, about 200 | an opponent | Faith and knowledge, marriage, his charge on Epiphanes's followers | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` |
+| S11 Clement of Alexandria, Stromata | Alexandria, about 200 | an opponent | Faith and knowledge, marriage | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` |
 | S12 Hippolytus, Refutation of All Heresies | Rome, early third century | an opponent | The Italian and Eastern branches; the Naassenes, Peratae and Monoimus | `anf05_hippolytus-cyprian-caius-novatian.xml` |
 | S13 Origen, Commentary on John | Alexandria and Caesarea, third century | an opponent | Heracleon's commentary, quoted and answered | `anf09_gospel-of-peter-diatessaron-origen-commentaries.xml` |
 | S14 Justin, Dialogue with Trypho | Middle of the second century | an opponent | The groups named after founders | `anf01_apostolic-fathers-justin-irenaeus.xml` 19254-19256 |

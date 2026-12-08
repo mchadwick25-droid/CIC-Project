@@ -40,7 +40,8 @@
     "card-check": 193395,
     "batch-mend": 133742,
     "batch-check": 154654,
-    "batch-apply": 227086
+    "batch-apply": 227086,
+    "card-sync": 146216
   },
   "reported": {
     "research": 302609,
@@ -62,6 +63,7 @@
     "card-check": 193395,
     "batch-mend": 133742,
     "batch-check": 154654,
-    "batch-apply": 117910
+    "batch-apply": 117910,
+    "card-sync": 146216
   }
 }

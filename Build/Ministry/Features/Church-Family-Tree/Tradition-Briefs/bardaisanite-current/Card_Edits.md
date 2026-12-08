@@ -75,8 +75,8 @@ Each change below is an entry field outside the card. None is made here.
 
 | Field | Old words | New words | Evidence |
 |---|---|---|---|
-| `longDescription` | the earlier one-part text, which opens on the Teshri line and tells Ephrem's two quotations and the Rabbula story | the three part files joined by a blank line (28 paragraphs), as `bardaisanite-current.brief.txt` has them | the brief |
-| `briefParts` | none | `At Shemashgram's house` 10, `A harp another plays` 9, `O Teshri, mother of the year` 9 | the part files, counted by paragraph; the titles file |
+| `longDescription` | the earlier one-part text, which opens on the Teshri line and tells Ephrem's two quotations and the Rabbula story | the three part files joined by a blank line (30 paragraphs), as `bardaisanite-current.brief.txt` has them | the brief |
+| `briefParts` | none | `At Shemashgram's house` 10, `A harp another plays` 10, `O Teshri, mother of the year` 10 | the part files, counted by paragraph; the titles file |
 | `why` | "...a Christian teacher of Edessa around the year 200..." | "...a Christian teacher of Edessa in the later 100s..." | Dates, worded for the brief: "around 200" outruns the basis (R69, R83, R109, R111) |
 | `sourcing` | "...written by his pupil Philip..." | "...told by his pupil Philip..." | R24: the dialogue names Philip as its narrator; no held source says who wrote it |
 | `floorNote` | "...an editor's note to the Chronicle of Edessa, quoting the Syriac Miscellanies, calls him a promulgator of Valentinus' doctrine." and "Ephrem treats Bardaisan as a heretic and links him to Valentinus" | "Ephrem treats Bardaisan as a heretic and names Valentinus beside him in a list; the Chronicle to 724 says he spread Valentinus's teaching, and Eusebius and Jerome say he followed Valentinus and then turned against him." | R119, R57, R72, R81; Census leads the sources do not hold; `standard/rigor.md`, A modern work is a tool |
@@ -85,6 +85,51 @@ Each change below is an entry field outside the card. None is made here.
 | `documentedStories[0].when` | "c. 200 (written by a pupil, c. 220)" | "later 100s" | Dates, worded for the brief: the dialogue has no date of its own |
 | `documentedStories[0].text`, first scene | "...a dialogue his pupil Philip wrote down in Syriac. It opens with a scene. A group of friends have come to visit Shemashgram, and a young man named Avida - who has been arguing that if God is one and good he would have made human beings incapable of doing wrong - is sitting apart, refusing to ask Bardaisan the question directly because, as one of the others says, he wants to seem to have found the answer himself. Bardaisan, arriving, gently draws him out: a question asked to learn is a good thing; a question asked to win is not." | "...a dialogue told by his pupil Philip. It opens with a scene. A group of friends have come to visit Shemashgram, and Bardaisan comes and finds them there. Avida, a newcomer to the circle, has asked his friends why God, if he is one and made people, did not make them unable to do wrong; he says he asked them because he was too bashful to ask Bardaisan. Bardaisan tells him that teachers are asked questions and do not ask them, and that it is a good thing to know how to ask." | R1 to R5 (lines 67908-67962): Avida says he was too bashful to ask; the lines say nothing of his sitting apart or wanting to seem to have found the answer |
 | `documentedStories[0].text`, Eusebius sentence | "Eusebius admired it enough to translate a long passage into Greek;" | "Eusebius admired it enough to copy a long passage of it, in Greek, into his Preparation for the Gospel;" | R26, R70: Eusebius copies the Greek; his pupils made the translation |
-| `dates` and `end` | "Around 200 to the early 400s" and 400 | for Mark: "Later 100s to the 900s" and 999, or leave as they stand | No old source dates the start (R69, R83); the school is at Edessa about 700 (R95) and communities are known to the 900s (R96). The end year moves the entry on the map, so it is Mark's call |
+| `dates` and `end` | "Around 200 to the early 400s" and 400 | for Mark: "Later 100s to the 900s" and 999, or leave as they stand | No old source dates the start (R69, R83); Jacob of Edessa, about 700, records an undated debate with a man of Bardaisan's school at Edessa (R95) and communities are known to the 900s (R96). The end year moves the entry on the map, so it is Mark's call |
 | `regions` | "Middle East" | for Mark: add "Greater Asia" | R96 (China and Khorasan), R121, R122 (Persia) |
 | `teaser`, `relationsSummary`, `legacy` paragraph 1, `livingEvidence`, `informalName`, `people` | | unchanged | they hold against the sources |
+
+## After the batch review
+
+The brief was mended in the era-1 batch review, and Mark chose the checker's words for five sentences (Evidence.md, The batch review). This pass brings the card in step and applies `Final_Check.md`. Rows are those of `Research.md`.
+
+### Final_Check.md, applied now
+
+None of the 13 fixes was in the card before this pass. All 13 were applied now, word for word as the check gives them. None was already in.
+
+| # | Field | Old text | New text | Rows and lines |
+|---|---|---|---|---|
+| 1 | `quotationOriginals`, "Wherever we are", `secondReading` | none | "same" | R19; Final_Check, secondReading |
+| 2 | `quotationOriginals`, "Are you to be called a Christian", `secondReading` | none | "same" | R61 |
+| 3 | `quotationOriginals`, "But I cannot believe", `secondReading` | none | "same" | R8 |
+| 4 | `quotationOriginals`, "If people had been made that way", `secondReading` | none | "minor" | R6 |
+| 5 | `quotationOriginals`, "They bear sickness", `secondReading` | none | "same" | R29 |
+| 6 | `quotationOriginals`, "They bear sickness", `printed` | "practise the evils forbidden by their teacher, but they submit to sickness and poverty and sufferings and reputed infamies." | "they submit to sickness and poverty and sufferings and reputed infamies." | R29; Gifford's English 18350-18351. The rendering gives only the second clause. |
+| 7 | `timeline`, "Bardaisan's lifetime or soon after", the poor and the sick, `text` | "One who is well can also support the sick and weak with his strength." | "One who is well can also give from what he has, and support the sick and weak with his strength." | R10; `anf08` 68145-68150. The brief's 2.4.3 has the giving. |
+| 8 | `timeline`, "The middle 300s", the sun and moon, `text` | "pictured the one as mother and the other as father" | "pictured the moon as a mother and the sun as a father" | R45; Nau 47421-47422 (hanc, the moon, is the mother). Now as the brief's 3.6.1 has it. |
+| 9 | `timeline`, "Bardaisan's lifetime or soon after", the six thousand years, `note` | "The note is in a later hand." | "It stands after the words that end the Book of the Laws of Countries, and does not name its writer." | R25; `anf08` 69032-69037 |
+| 10 | `timeline`, "The late 300s and the 400s", the Clementine Recognitions, `text` and `note` | text: "that are the dialogue's."; note: "The editor's note says these chapters rework the dialogue (lines 18279-18281). Which text borrowed from which is argued by modern editors." | text: "that also stand in the dialogue."; note: "The old sources do not say which text drew on the other." | R116; `anf08` 18334-18341, 68616-68624. The old words rested on a modern editor's note (bar 3). |
+| 11 | `timeline`, "About 700", George, `text` | "Nau notes that George, bishop of the Arabs, has a text of Bardaisan on the course of the planets and the end of the world. George says" | "George, bishop of the Arabs, says" | R130; Nau 47901 ("Ut aiunt discipuli Bardesanis"). The removed words are Nau's heading (bar 3). |
+| 12 | `timeline`, "About 700", `headline` | "A man of Bardaisan's school is known at Edessa, and George reports the disciples' star-reckoning" | "Jacob of Edessa records a man of Bardaisan's school at Edessa, and George reports the disciples' star-reckoning" | R95; Nau 47836-47841 gives no date for the debate. Do not say: "in the days of Jacob of Edessa a man argued with Vologes". |
+| 13 | `Card_Edits.md`, Entry fields, `dates` and `end`, Evidence | "the school is at Edessa about 700 (R95)" | "Jacob of Edessa, about 700, records an undated debate with a man of Bardaisan's school at Edessa (R95)" | R95; as 12 |
+
+With these, all six quotes carry `secondReading` (same 5, minor 1), so the five quotes that line 7 above leaves for the card check are now set.
+
+### In step with the mended brief
+
+| Field | Old text | New text | Rows and lines |
+|---|---|---|---|
+| `timeline`, "Bardaisan's lifetime or soon after", the beings and the new world, `text` | "Bardaisan says a time is coming when the urge to harm, still left in the beings that harmed one another before the world was made, will end. When the new world is set up, every evil stirring will stop, and there will be quiet and peace." | "Bardaisan says the world's order holds in check the beings that harmed one another before the world was made, so that they do not harm one another to the full. A time is coming when the urge to harm, still left in them, will end. When the new world is set up, every evil stirring will stop, and there will be quiet and peace." | R22; `anf08` 69013-69018 ("this order ... serve to repress the violence of these beings, so that they should not inflict harm on one another to the full ... as was the case with them before the creation of the world"). The brief's 2.7.1 now tells it (batch point 2c). "Still left in them" keeps the Do not say wording. |
+| the same line, `reference` | "lines 69023-69030" | "lines 69013-69030" | widened as Evidence.md widens 2.7.1 and 2.7.2 |
+| `timeline`, "Date unknown" (Ephrem's quotations), Of Domnus and the senses, `text` | "...and that light, like a male, sows perception in the eye. He says Bardaisan went astray..." | "...and that light, like a male, sows perception in the eye. He answers that people are not all able to smell alike, nor do they hear alike. He says Bardaisan went astray..." | R103; Mitchell 1487 ("all (men) are not able to smell equally ; nor do they hear equally"). The brief's 3.5.2 now gives Ephrem's answer (batch point 2b). |
+| the same line, `reference` | "lines 1440, 1485, 1491" | "lines 1440, 1485-1487, 1491" | widened as Evidence.md widens 3.5.2 (1485-1490) |
+| `Card_Edits.md`, Entry fields, `longDescription`, New words | "(28 paragraphs)" | "(30 paragraphs)" | the part files: 10, 10 and 10 paragraphs (Evidence.md, Card follow-ups; Batch-Check, The card) |
+| `Card_Edits.md`, Entry fields, `briefParts`, New words | "`A harp another plays` 9, `O Teshri, mother of the year` 9" | "`A harp another plays` 10, `O Teshri, mother of the year` 10" | as above |
+
+### Checked and left
+
+- `entryFields`, "legacy, paragraph 2", on Jacob and Vologes (Evidence.md, Card touches). The brief's 1.10.2 is now "tells of a man of Harran who had argued". The card's "records a man of Harran who argued ..., whom he calls an eloquent man" is its own text. It is held (R95), it keeps "about 700" on Jacob, and it is the Do not say list's own wording. Batch-Check, The card, rules that no change is needed. Changing it would be a rewrite for style alone.
+- `uncertain`, "What Bardaisan taught of the rising of the dead": "Ephrem charges that he held our Lord raised souls and not bodies" (Evidence.md, Card touches). It is held (R54) and in Ephrem's voice. The batch point was about how the brief sounds when heard aloud. Batch-Check, The card, rules that no change is needed.
+- The quotes: each `modern` is still the brief's own span, word for word. No rendering changed in the mend.
+- `shortDescription`, `relationsSummary`, `why`, `sourcing`, `floorNote`, `voices[0]`, `documentedStories[0]` and `connections` make no claim the mended brief has dropped, and none restates a mended sentence. The brief and card use no "presbyter" or "elder" gloss. No British spelling is on the card.
+- The plan and `Card-Handover.md` send nothing new to the card since the card was made. The Told elsewhere list is unchanged and stands under `connections` as before.

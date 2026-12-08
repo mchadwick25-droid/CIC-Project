@@ -97,3 +97,60 @@ Changes the entry needs. None is made here.
 
 - The brief's part one says the bishop Theotecnus cared for the poor with a generous hand. Church History VII.32.24 (lines 43003-43007) says this of Agapius, who succeeded Theotecnus; "him too" follows Theotecnus's own praise. The card tells it of Agapius. The brief itself was not touched and needs the same correction.
 - The handover says Narcissus's age is 116 in the Greek. I did not confirm that in the Greek of Schwartz, whose apparatus I saw lists a reading "a hundred and sixteen" for two manuscripts, E and R, and I did not read the main text's own wording; the card gives the English of Eusebius and Jerome (116) against the English of the Ante-Nicene Fathers (110).
+
+## After the batch review
+
+The brief changed after the card was made: the batch review's mend and Mark's choice of the checkers' words, 2026-12-08 (Evidence.md, "The batch review", with its Card touches and Card follow-ups). These edits bring the card in step. There is no Final_Check.md for this brief, so no FIX item was applied. Plan.md's "To the card" list and the handover's Told elsewhere list are unchanged since the card was made, so nothing new is sent to the card. No quotation changed. The card stays valid JSON. There are 17 edits, on 18 lines.
+
+1. `shortDescription` (follow-up, line 2: it opened on the Easter letter and did not carry the center).
+   Old: "In the Roman province of Palestine, the bishops of Caesarea and Jerusalem wrote to the churches about Easter. In a persecution of eight years, many believers confessed one God and Christ as king and were killed. The church of Roman Palestine is the tree's own name; the record speaks of the bishops of Palestine and of two seats, Caesarea and Jerusalem."
+   New: "In Roman Palestine, above all at Caesarea, Christians such as the church elder Pamphilus gave themselves to the Scriptures and to those in need. In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it. The church of Roman Palestine is the tree's own name; the record speaks of the bishops of Palestine and of two seats, Caesarea and Jerusalem."
+   Evidence: the mended part 1, paragraphs 1 and 2 (Pamphilus opening; the center in the checkers' words). Rows R15, R79, R106, R119, R122 (Pamphilus and the center's first sentence); R58, R61, R91, R92 (303, eight years, the confession and the deaths). The name sentence is unchanged.
+
+2. `timeline`, period head `when` (touch, line 108).
+   Old: "In the time of Victor, bishop of Rome, from about 189"
+   New: "In the time of Victor, bishop of Rome from about 189"
+   Evidence: part 1, paragraph 3, sentence 2 now reads "bishop of Rome from about 189"; the comma made "from about 189" date the meeting, which is not dated, where the Dates table counts only Victor's accession. Rows R1, R2.
+
+3. `timeline`, Africanus's argument on Susanna, `text` (follow-up, line 218: older English in the card's own words).
+   Old: "Africanus argues that in Greek the words for holm-tree, saw asunder, mastich-tree and rend sound alike, but in Hebrew they are quite distinct. All the books of the Old Testament, he adds, were translated from Hebrew into Greek."
+   New: "Africanus writes that in the story Daniel asks Susanna's two accusers apart where they saw her. One says under a holm oak, and Daniel answers that the angel will saw him in two; the other says under a mastic tree, and Daniel threatens him with being split in two. In Greek, Africanus says, each threat sounds like the tree's name, but in Hebrew the words are quite distinct. All the books of the Old Testament, he adds, were translated from Hebrew into Greek."
+   Evidence: part 2, paragraph 4, sentences 4 and 5 as mended; `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35082-35095 ("asked them severally where they saw her", "Under a holm-tree" and "saw him asunder", "Under a mastich-tree" and "rent asunder", "in Greek ... sound alike; but in Hebrew they are quite distinct", "all the books of the Old Testament have been translated from Hebrew into Greek"). Row R30.
+
+4. The same line, `reference` (follow-up, line 219: R30 widened).
+   Old: "... anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35090-35095"
+   New: "... anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35082-35095"
+   Evidence: R30 as widened in the checkers' words (Evidence.md). Row R30.
+
+5. `timeline`, Eusebius's sight of the edicts carried out, `text` (follow-up, line 609; American spelling).
+   Old: "... and the Scriptures burned in the market-places."
+   New: "... and the Scriptures burned in the marketplaces."
+   Evidence: part 1, paragraph 8 ("marketplaces"); the card's own words, not a quotation. Row R96.
+
+6. `timeline`, Antoninus, Zebinas, Germanus and Ennathas, `text` (American spelling, the same word).
+   Old: "... dragged her through the market-places of Caesarea ..."
+   New: "... dragged her through the marketplaces of Caesarea ..."
+   Evidence: the card's own words, not a quotation; the brief spells it "marketplaces". Row R76.
+
+7 to 17. `timeline` and its notes: "presbyter" in the card's own words now "elder", as the brief has it (follow-up, line 545; batch review point 5 left the brief one plain word, "church elder" or "elder", and no gloss of "presbyter"). None is a quotation; the printed wording in `quotationOriginals` is untouched.
+
+7. Origen preaches before ordination (Church History VI.19.16). Old: "though he was not yet ordained a presbyter, a church elder." New: "though he was not yet ordained an elder of the church." Evidence: part 2, paragraph 3, sentence 1 uses these words. Row R16.
+8. The bishops ordain Origen (Church History VI.8.4-5). Old: "ordained him a presbyter. Demetrius made accusations, and dared to include in them those who had raised him to the presbyterate." New: "ordained him an elder. Demetrius made accusations, and dared to include in them those who had raised him to the rank of elder." Row R18.
+9. Origen ordained on his way to Greece (Church History VI.23.4). Old: "was ordained presbyter at Caesarea" New: "was ordained an elder at Caesarea". Row R19.
+10. Jerome on the ordination (Lives of Illustrious Men 54). Old: "was ordained presbyter by Theoctistus" New: "was ordained an elder by Theoctistus". Row R140.
+11. Eusebius comes to know Pamphilus (Church History VII.32.25; follow-up line 545). Old: "Pamphilus, a presbyter of Caesarea," New: "Pamphilus, a church elder of Caesarea,". Evidence: part 1, paragraph 1 ("Pamphilus, a church elder"). Row R107.
+12. Achillas (Church History VII.32.30). Old: "Achillas, appointed presbyter at Alexandria" New: "Achillas, appointed an elder at Alexandria". Row R147.
+13. Silvanus condemned to the mines (Martyrs of Palestine 7.3). Old: "Silvanus, then a presbyter and confessor," New: "Silvanus, then a church elder and confessor,". Row R69.
+14. Pamphilus on Origen's life (Apology I). Old: "Pamphilus says Origen's presbyterate in the church and his" New: "Pamphilus says Origen's service as an elder in the church and his". Evidence: part 2, paragraph 7, sentence 2 ("he served the church as an elder"); the Latin "honore presbyterii in ecclesia". Row R26.
+15. The twelve and their ranks (Martyrs of Palestine 11, longer form). Old: "held the rank of presbyter among them" New: "held the rank of elder among them". Row R95.
+16. Pamphilus, the glory of Caesarea (Church History VIII.13.6). Old: "Eusebius calls Pamphilus, a presbyter, the great glory" New: "Eusebius calls Pamphilus, a church elder, the great glory". Row R118.
+17. The Maronite Chronicle on Pamphilus (`text`), and the note on Photius and Pierius (`note`). Old: "A presbyter there named Pamphilus" New: "A church elder there named Pamphilus" (row R128); old: "made presbyter with Pierius" New: "made an elder with Pierius" (rows R129, R147).
+
+### Entry fields, as they now stand
+
+This replaces the `briefParts` line under Entry fields above: three parts, "Pamphilus, the letter and the edicts" (9 paragraphs), "The school at Caesarea" (7) and "The eight years" (9), as `palestinian-church-pre-constantinian.titles.txt` and the three part files have them. `longDescription`: the brief's three parts as `palestinian-church-pre-constantinian.brief.txt` now has them. `shortDescription`: as the card now holds it.
+
+### Left as they stand
+
+- The card's other lines that restate the brief already hold the mended facts at their cited lines: Pamphilus sharing his possessions and his devotion to the Scriptures (R79), his lending of copies to women as well as men (R119), the eight complete years (R92), Alphaeus and Zacchaeus confessing "one only God and Christ Jesus as king" (R61).
+- The period headed "Spring 303" names Eusebius "who lived through the persecution and saw part of it"; it is a witness head, not the brief's removed "tells much of it" clause, and is held (R96).

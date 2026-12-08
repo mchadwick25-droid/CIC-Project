@@ -302,7 +302,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Even someone poor, sick, old or disabled can keep from these wrongs, and can love, bless, speak the truth and pray for everyone he knows. One who is well can also support the sick and weak with his strength.",
+     "text": "Even someone poor, sick, old or disabled can keep from these wrongs, and can love, bless, speak the truth and pray for everyone he knows. One who is well can also give from what he has, and support the sick and weak with his strength.",
      "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68140-68151"
     },
     {
@@ -390,14 +390,14 @@
     },
     {
      "when": "date unknown",
-     "text": "Bardaisan says a time is coming when the urge to harm, still left in the beings that harmed one another before the world was made, will end. When the new world is set up, every evil stirring will stop, and there will be quiet and peace.",
-     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69023-69030"
+     "text": "Bardaisan says the world's order holds in check the beings that harmed one another before the world was made, so that they do not harm one another to the full. A time is coming when the urge to harm, still left in them, will end. When the new world is set up, every evil stirring will stop, and there will be quiet and peace.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69013-69030"
     },
     {
      "when": "date unknown",
      "text": "A note added after the dialogue says that Bardaisan, an aged man, wrote in a certain work on how the luminaries of heaven come together, and that he computed there to show that the world would stand only six thousand years.",
      "reference": "Note added to the Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69036-69037, 69067-69069",
-     "note": "The note is in a later hand."
+     "note": "It stands after the words that end the Book of the Laws of Countries, and does not name its writer."
     }
    ]
   },
@@ -413,8 +413,8 @@
     },
     {
      "when": "date unknown",
-     "text": "Ephrem quotes Bardaisan, in the work Of Domnus, saying that if a perfume or a voice reaches us, we all equally perceive it; and that light, like a male, sows perception in the eye. He says Bardaisan went astray in saying that notions are audible.",
-     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 1440, 1485, 1491",
+     "text": "Ephrem quotes Bardaisan, in the work Of Domnus, saying that if a perfume or a voice reaches us, we all equally perceive it; and that light, like a male, sows perception in the eye. He answers that people are not all able to smell alike, nor do they hear alike. He says Bardaisan went astray in saying that notions are audible.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 1440, 1485-1487, 1491",
      "note": "Ephrem quotes the sayings in order to answer them."
     },
     {
@@ -663,7 +663,7 @@
     },
     {
      "when": "the middle 300s",
-     "text": "Ephrem says Bardaisan looked at the sun and the moon and pictured the one as mother and the other as father, and praised many with the words, Glory to you, lords.",
+     "text": "Ephrem says Bardaisan looked at the sun and the moon and pictured the moon as a mother and the sun as a father, and praised many with the words, Glory to you, lords.",
      "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47421-47423",
      "note": "Ephrem's charge, held only in Latin."
     },
@@ -729,9 +729,9 @@
     },
     {
      "when": "date unknown",
-     "text": "A Christian romance, the Clementine Recognitions, in Rufinus's Latin, gives an argument and an example, the laws of the Seres, that are the dialogue's.",
+     "text": "A Christian romance, the Clementine Recognitions, in Rufinus's Latin, gives an argument and an example, the laws of the Seres, that also stand in the dialogue.",
      "reference": "Clementine Recognitions IX.19, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 18334-18341; the dialogue's own example is at lines 68616-68624",
-     "note": "The editor's note says these chapters rework the dialogue (lines 18279-18281). Which text borrowed from which is argued by modern editors."
+     "note": "The old sources do not say which text drew on the other."
     },
     {
      "when": "date unknown",
@@ -829,7 +829,7 @@
   },
   {
    "when": "About 700",
-   "headline": "A man of Bardaisan's school is known at Edessa, and George reports the disciples' star-reckoning",
+   "headline": "Jacob of Edessa records a man of Bardaisan's school at Edessa, and George reports the disciples' star-reckoning",
    "lines": [
     {
      "when": "date unknown, recorded about 700",
@@ -839,7 +839,7 @@
     },
     {
      "when": "about 700",
-     "text": "Nau notes that George, bishop of the Arabs, has a text of Bardaisan on the course of the planets and the end of the world. George says that, as Bardaisan's disciples say, the rising of Aries is twenty degrees and of Taurus, which rises more slantwise, twenty-four.",
+     "text": "George, bishop of the Arabs, says that, as Bardaisan's disciples say, the rising of Aries is twenty degrees and of Taurus, which rises more slantwise, twenty-four.",
      "reference": "George, bishop of the Arabs, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47887-47902",
      "note": "George's report, held only in Latin. He was an outsider to the school."
     }
@@ -930,7 +930,8 @@
    "work": "Bardaisan's circle, Book of the Laws of Countries, told by Philip, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
    "lines": "68968-68970",
-   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 53781-53789, 53825). The Syriac is unreadable in the scan held, and Eusebius's Greek copy lacks these words. The quote stops before the fasting line, where the English (the days of the readings) and the Latin (appointed days) differ."
+   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 53781-53789, 53825). The Syriac is unreadable in the scan held, and Eusebius's Greek copy lacks these words. The quote stops before the fasting line, where the English (the days of the readings) and the Latin (appointed days) differ.",
+   "secondReading": "same"
   },
   {
    "modern": "Are you to be called a Christian, or a Daisanite weed?",
@@ -938,7 +939,8 @@
    "work": "Ephrem the Syrian, Hymn against Heresies 22, in Nau's Latin",
    "file": "cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
    "lines": "47017-47018",
-   "uncertain": "Rendered from the Latin as Nau prints it. The Syriac of Ephrem's hymn is unreadable in the scan held. The Latin first asks whether it is better and more fitting to be called a Christian or a Marcionite. Daisanite is the Latin's form of the name."
+   "uncertain": "Rendered from the Latin as Nau prints it. The Syriac of Ephrem's hymn is unreadable in the scan held. The Latin first asks whether it is better and more fitting to be called a Christian or a Marcionite. Daisanite is the Latin's form of the name.",
+   "secondReading": "same"
   },
   {
    "modern": "But I cannot believe unless I am convinced.",
@@ -946,7 +948,8 @@
    "work": "Avida, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
    "lines": "67976-67977",
-   "uncertain": "Rendered from Pratten's English. The Syriac is not held in readable form."
+   "uncertain": "Rendered from Pratten's English. The Syriac is not held in readable form.",
+   "secondReading": "same"
   },
   {
    "modern": "If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.",
@@ -954,18 +957,20 @@
    "work": "Bardaisan, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
    "lines": "68008-68010",
-   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 50122-50126). The Syriac is unreadable in the scan held."
+   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 50122-50126). The Syriac is unreadable in the scan held.",
+   "secondReading": "minor"
   },
   {
    "modern": "They bear sickness, poverty, suffering, and what is counted as disgrace.",
-   "printed": "practise the evils forbidden by their teacher, but they submit to sickness and poverty and sufferings and reputed infamies.",
+   "printed": "they submit to sickness and poverty and sufferings and reputed infamies.",
    "work": "Bardaisan's circle, the dialogue as Eusebius copied it, Preparation for the Gospel VI.10, tr. E. H. Gifford",
    "file": "cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
    "lines": "18350-18351",
    "original": "νόσω δὲ καὶ πενίᾳ kai πάθεσι kai ταῖς νομι-",
    "originalFile": "cic/texts/eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt",
    "originalLines": "29142",
-   "uncertain": "Rendered from the Greek. The scan prints kai for καί and breaks the last words across lines with a line of noise between, so the Greek is given only as far as νομι-. It reads νομιζομέναις ἀτιμίαις, reputed disgraces, which the brief renders what is counted as disgrace; Gifford's English reads reputed infamies."
+   "uncertain": "Rendered from the Greek. The scan prints kai for καί and breaks the last words across lines with a line of noise between, so the Greek is given only as far as νομι-. It reads νομιζομέναις ἀτιμίαις, reputed disgraces, which the brief renders what is counted as disgrace; Gifford's English reads reputed infamies.",
+   "secondReading": "same"
   },
   {
    "modern": "O Teshri, mother of the year, bring forth for us another Teshri.",

@@ -53,7 +53,8 @@
     "card": 361597,
     "batch-mend": 153645,
     "batch-check": 153797,
-    "batch-apply": 116164
+    "batch-apply": 116164,
+    "card-sync": 141012
   },
   "reported": {
     "research": 346847,
@@ -84,7 +85,8 @@
     "card": 361597,
     "batch-mend": 153645,
     "batch-check": 153797,
-    "batch-apply": 116164
+    "batch-apply": 116164,
+    "card-sync": 141012
   },
   "settled": [
     "outside"

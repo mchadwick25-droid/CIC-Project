@@ -46,9 +46,11 @@ Rome's date is credited aloud to Irenaeus and Tertullian (R3, R8).
 
 **Told short:** Valentinus, who taught at Rome, compared the heart to a roadside inn full of ruts and dung, until the only good Father visits it and it shines. His followers, and Basilides' school at Alexandria, worked to master desire rather than blame the spirits that clung to the soul. They fasted, and brought God thanksgiving and sharing with neighbors in place of animal offerings. On marriage they differed: some welcomed it, some advised it when desire would not rest, and some rejected it. They sang of all things carried by spirit, and anointed their dying. Under persecution, they taught that a person confesses Christ by the whole of life.
 
-**Rows:** R14, R38, R79, R39, R78, R63, R87, R88, R28, R29, R49, R46, R18, R52, R55, R58, R37, R31.
+**Rows:** R14, R38, R79, R39, R78, R63, R87, R88, R28, R29, R49, R18, R55, R58, R37, R31.
 
-Irenaeus's idol-feast charge (R49) and Clement's shared-wives charge (R46) stay in their voices.
+Irenaeus's idol-feast charge (R49) stays in his voice.
+
+Mark, 2026-12-08: "Cut Epiphanes and Marcus (Recommended)". R46 (Epiphanes and the Carpocratians) and R52 (Marcus) leave part 3 for the card and the notes page (Out, below).
 
 ## Across the brief
 
@@ -81,6 +83,7 @@ Irenaeus's idol-feast charge (R49) and Clement's shared-wives charge (R46) stay 
 | Their baptism refused (R71) | cyprian-of-carthage | yes |
 | Aphrahat; Ephrem (R112, R113) | persian-church-of-the-east-early; ephrem-the-syrian | yes |
 | Marcellina's images; the Cain group and Gospel of Judas; the Paraphrase of Seth; Hegesippus's list (R47, R102, R98, R12) | the card | yes |
+| Epiphanes and the Carpocratians: God's justice as sharing in equality, and Clement's report that they held wives should be shared (R46); Marcus's mixed cups and his prayer to Grace (R52). Marcus keeps his waiting-list entry, Marcus and the Marcosians, above | the card and the notes page | yes |
 
 **To the card:** Valentinus's dates and places differ (R3, R8, R10); who called themselves Gnostics (R47, R66, R92, R107); the Gospel of Truth's author unknown (R61); Basilides' claimed teachers differ (R1, R100); Simon of Cyrene charge against R37 (R42); Agrippa Castor's charge (R44); Clement's "hic" on Cassian (R87); Origen's "I believe" on Heracleon (R34); Julian's date is the editor's (R110); R22, R68, R75, R76.
 
