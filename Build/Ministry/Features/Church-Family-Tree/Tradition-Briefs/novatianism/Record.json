@@ -42,7 +42,8 @@
     "ai-skeptic": 79407,
     "recheck": 142858,
     "outside-check": 100896,
-    "apply-choice": 43000
+    "apply-choice": 43000,
+    "card": 130288
   },
   "reported": {
     "research": 341081,
@@ -62,7 +63,8 @@
     "ai-skeptic": 79407,
     "recheck": 142858,
     "outside-check": 100896,
-    "apply-choice": 43000
+    "apply-choice": 43000,
+    "card": 130288
   },
   "settled": [
     "outside"
