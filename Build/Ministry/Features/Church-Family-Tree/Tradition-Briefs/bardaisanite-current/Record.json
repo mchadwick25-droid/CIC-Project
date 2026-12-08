@@ -6,11 +6,13 @@
   "usage": {
     "research": 319144,
     "research-check": 243628,
-    "research-mend": 224429
+    "research-mend": 224429,
+    "author": 166535
   },
   "reported": {
     "research": 319144,
     "research-check": 243628,
-    "research-mend": 224429
+    "research-mend": 224429,
+    "author": 166535
   }
 }
