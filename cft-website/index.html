@@ -169428,6 +169428,7 @@ function setOwn(el){
   if(o.firsts)el.dataset.partFirsts=o.firsts;
   if(o.times)el.dataset.briefTimes=o.times;
   resetRail(el);
+  syncBrief();
 }
 function resetRail(el){
   const rail=el.querySelector('.brief-rail'), own=!el.dataset.playKey;
