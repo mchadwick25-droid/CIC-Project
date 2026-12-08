@@ -69,3 +69,18 @@ All are in `novatianism.card.json` unless named otherwise.
 - **`why` and `floorNote`, "accepted its creed".** Held, as agreement, not as a signature. Socrates says the emperor asked Acesius whether he would agree to the creed, and he answered that the council had set down nothing new (I.10, npnf202 3692-3697). Sozomen says he answered that "he accorded in opinion with the Synod" (I.22, 28065-28070). No held source says he signed. Ruling: keep the clause, worded as the sources give it: `why` "...a Novatianist bishop, Acesius, was called to the Council of Nicaea in 325 and said he agreed with its creed"; `floorNote` "...and the Novatianist bishop called to Nicaea, Acesius, said he agreed with the council's creed".
 - **`dates` and `end`.** `dates` ("c. 251 to after 438") holds: Socrates dates Paul's death by Theodosius's sixteenth consulate (VII.46, npnf202 21469-21471, 21490-21492), and Leo's letter on Donatus falls later. `end` (400) is contradicted by both. Ruling: `end` 438.
 - E9's other notes stand for Mark as the card hand gave them: `why`'s "however much God might" tells Socrates's account where Eusebius differs.
+
+## After the batch review
+
+**PASS.**
+
+Scope: the three changes under "After the batch review" in `Card_Edits.md`, the twelve earlier FIX items it confirms, and each card field that restates the mended brief.
+
+1. **Nothing unlisted changed.** Since the card check (commit 0f3d12bf4), the card differs in three lines only: `shortDescription`, the witness of the period "Under Constantius", and the open question on the office of penitence. All three are listed.
+2. **`shortDescription`, "Novatian, an elder,".** Held: Socrates calls him "a presbyter of the Roman Church" (R1, npnf202 14061-14082), Eusebius "a presbyter of the church at Rome" (R4), Jerome "presbyter of Rome" (R76). It matches the brief's 1.1.3, "Their elder Novatian". Putting the word after the name keeps it from reading as a byname. The rest of the field is unchanged.
+3. **Witness, "the aged Novatian elder Auxanon".** Held: Socrates names "the aged Auxanon, the presbyter in the Novatian church" (npnf202 9025-9026) and "a very aged presbyter of the Novatian church" (R84, 3855-3857). It matches the brief's 1.8.1, "the aged elder Auxanon".
+4. **Open question, "How the elder of penitence began."** Held: Socrates says that when the Novatians separated, "the bishops added to the ecclesiastical canon a presbyter of penitence" (npnf202 15894-15909), and names no city. It matches the brief's mended 2.5.1, "added an elder of penitence". The timeline line on the office (V.19, 15886-15914) already covers the widened rows; its "presbyter of penitence" reports Socrates in his printed term.
+5. **The earlier twelve FIX items.** All stand on the card as `Final_Check.md` gave them; none changed since.
+6. **Fields that restate the brief.** The brief's other mends do not reach the card. Its glosses on communion, on the twice married and on "the church they had left" are not restated there. The card's lines on the twice married (Nicaea canon 8; Epiphanius; Socrates V.22) give their sources' words. Marcian's timeline line ("then a presbyter of the Novatian church", R102) reports Socrates and agrees with the mended 3.1.4, "one of their elders". The open question naming Marcian among "their bishops" holds, since Marcian later became their bishop.
+7. **Quotes.** All five `modern` renderings appear word for word in the mended brief. The Acesius entry joins the brief's two spans with a full stop. No quotation's file or lines changed, so the printed wordings and `secondReading` verdicts stand.
+8. **Census rules and bar.** No British spelling or audit file name in the changed text. The new wording is plain.
