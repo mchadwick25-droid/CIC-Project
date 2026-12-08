@@ -39,179 +39,26 @@ const docStoryManifest = fs.existsSync(docStoryManifestPath) ? JSON.parse(fs.rea
 const census = JSON.parse(fs.readFileSync(censusPath, 'utf-8'));
 const siteContent = JSON.parse(fs.readFileSync(path.join(rootDir, 'Build/tools/tree_site_pages.json'), 'utf-8'));
 
-const PAGE_STYLE = `<style>
-:root{
-  --parchment:#F6F6F2; --vellum:#FFFFFF;
-  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
-  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
-  --ground:#17130F; --surface:#1E1913;
-  --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#CFA55C; --action-hover:#E3C27F;
-  --control:#A39B92;
-  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
-  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
-  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
-  --wide:64rem; --col:44rem; --measure:38rem;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
-a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
-a:hover{color:var(--action-hover)}
-:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
-img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:2rem;margin-bottom:1rem}
-h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
-h3{font-size:1.1rem;margin:1rem 0 .5rem}
-p{margin:0 0 1rem}
-ul{padding-left:1.5rem}
-li{margin-bottom:.5rem}
-.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
-.skip-link:focus{position:fixed;left:1rem;top:1rem}
-.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
-.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
-.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
-.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
-.wordmark em{font-style:italic;font-weight:400}
-.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
-.titleblock{margin-bottom:2rem}
-.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
-.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
-.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
-.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
-.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
-.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
-.lineage-section.link-contact h3{color:var(--link-contact)}
-.lineage-list{list-style:none;padding:0}
-.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
-.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
-.lineage-rest-heading{margin:2rem 0 .2rem}
-.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
-.lineage-none{color:var(--muted);font-style:italic}
-.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
-.lineage-arrow{color:var(--muted)}
-.lineage-list li{margin:0 0 .5rem;padding:0}
-.lineage-list a{color:var(--action)}
-.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
-.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
-.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
-.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
-.sources-list{list-style:none;padding:0}
-.sources-list li{margin:0 0 .75rem;padding:0}
-.sources-list a{font-weight:600}
-.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
-.source-note{font-size:.95rem;color:var(--muted)}
-.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
-.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
-.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
-.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
-.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
-.narration-label span{font-weight:400;color:var(--muted)}
-.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
-.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
-.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
-.action-links a:hover{background:var(--madder-deep)}
-.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
-.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
-.people-list{list-style:none;padding:0;margin:0}
-.people-list li{margin:.4rem 0}
-.people-list .ident{display:inline;margin:0 0 0 .4rem}
-.people-note{color:var(--muted)}
-.facts{margin:0 0 1.5rem}
-.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
-.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
-.read-along{margin:1rem 0}
-.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
-.brief-part-title:first-child{margin-top:.5rem}
-.notes-link{margin:1rem 0}
-.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
-.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-details.tl-period{border-bottom:1px solid var(--rule)}
-details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
-.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
-.tl-wit{font-style:italic;color:var(--muted)}
-ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
-ol.tl li{margin:0 0 .7rem}
-.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
-.tl-note{display:block;font-size:.88rem;color:var(--muted)}
-.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
-.facts dd{margin:.1rem 0 0}
-.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
-.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
-.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
-.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
-.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
-.site-footer .row{max-width:var(--wide);margin:0 auto}
-.top-links{border-bottom:1px solid var(--rule)}
-.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
-.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
-@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
-.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
-.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
-.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
-.site-footer a{color:var(--action)}
-.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
-.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
-.terms{margin:0 0 1rem}
-.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
-.terms dd{margin:.2rem 0 0}
-.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
-.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
-.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
-</style>`;
+// The tree's look, in one place: its stylesheet, header and footer, also read by the brief engine's notes pages.
+const chrome = name => fs.readFileSync(path.join(__dirname, 'tree_chrome', name), 'utf-8');
+const PAGE_STYLE = `<style>\n${chrome('page.css')}</style>`;
 
 const ANALYTICS_TOKEN = siteContent.analyticsToken;
 const analyticsTag = ANALYTICS_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>\n` : '';
 
 // The feedback form in the tree's gold, after the shared feedback.css it overrides.
-const FEEDBACK_GOLD = `<style>
-.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
-.feedback-card .btn{border-color:#CFA55C}
-.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
-.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
-.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
-.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
-.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
-.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
-.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
-.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
-.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
-.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
-.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
-</style>`;
+const FEEDBACK_GOLD = `<style>\n${chrome('feedback-gold.css')}</style>`;
+
+function siteHead(up) {
+  return chrome('head.html').trimEnd().replaceAll('{up}', up);
+}
 
 function siteHeader(up) {
-  return `<header class="site-header">
-  <a href="${up}" class="skip-link">Skip to the map</a>
-  <nav class="top-links" aria-label="Site"><div class="row">
-    <a href="${up}support.html">Help us grow</a>
-    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-  </div></nav>
-  <div class="row">
-    <a href="${up}" class="wordmark">Church Family Tree</a>
-  </div>
-</header>`;
+  return chrome('header.html').trimEnd().replaceAll('{up}', up);
 }
 
 function siteFooter(up) {
-  return `<footer class="site-footer">
-  <div class="row">
-    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="${up}license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
-    <nav aria-label="About the tree">
-      <a href="${up}about.html">About</a>
-      <a href="${up}method.html">Method</a>
-      <a href="${up}data.html">Data and citation</a>
-      <a href="${up}privacy.html">Privacy</a>
-      <a href="${up}terms.html">Terms</a>
-      <a href="${up}license.html">License</a>
-      <a href="${up}support.html">Help us grow</a>
-    </nav>
-  </div>
-</footer>`;
+  return chrome('footer.html').trimEnd().replaceAll('{up}', up);
 }
 
 // Ensure tree directory exists
@@ -868,10 +715,7 @@ function generatePageHtml(movement) {
 <meta property="og:image" content="https://www.churchfamilytree.com/share/church-family-tree.jpg">
 <link rel="canonical" href="https://www.churchfamilytree.com/tree/${movement.id}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('../')}
 ${PAGE_STYLE}
 ${narrated ? BRIEF_PLAYER_STYLE + '\n' : ''}<link rel="stylesheet" href="../assets/feedback.css">
 ${FEEDBACK_GOLD}
@@ -1058,10 +902,7 @@ ${sectionBody(sec, extra)}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(page.title)} — Church Family Tree</title>
 ${page.description ? `<meta name="description" content="${escapeHtml(fill(page.description))}">\n` : ''}<link rel="canonical" href="https://www.churchfamilytree.com/${key}">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
 ${FEEDBACK_GOLD}
@@ -1103,10 +944,7 @@ function licensePage() {
 <title>License — Church Family Tree</title>
 <meta name="description" content="${description}">
 <link rel="canonical" href="https://www.churchfamilytree.com/license">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
 ${FEEDBACK_GOLD}
@@ -1134,10 +972,7 @@ function notFoundPage() {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found — Church Family Tree</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('/')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="/assets/feedback.css">
 ${FEEDBACK_GOLD}
@@ -1170,10 +1005,7 @@ function retiredPageHtml(r) {
 <title>${escapeHtml(r.name)} (retired) — Church Family Tree</title>
 <meta name="description" content="${escapeHtml(`This entry was retired from the Church Family Tree on ${retiredOn}.`)}">
 <meta name="robots" content="noindex">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('../')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="../assets/feedback.css">
 ${FEEDBACK_GOLD}

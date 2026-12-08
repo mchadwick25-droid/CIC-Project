@@ -527,12 +527,25 @@ def test_the_notes_page_copies_the_record_and_leaves_off_the_engines_columns(tmp
         "## Qualifications and disputes the brief left out\n\n- No year is given.\n",
         encoding="utf-8",
     )
-    built = notes.build(folder)
+    built = notes.build(folder, "a-church")
     assert "A church: sources and notes" in built and "<td>Their own</td>" in built and "No year is given." in built
     assert "x 1-2" not in built and "R9" not in built and built.index("The old sources") < built.index("Told elsewhere")
     assert '<a href="../ephrem-the-syrian.html">Ephrem the Syrian</a>' in built and "ephrem-the-syrian</td>" not in built
     assert "The feast" not in built and "The fast" not in built and "| The hymns | Ephrem the Syrian |" in notes.paste(folder)
     assert "<th>Where it is told</th>" in built and "Its one home" not in built
+
+
+def test_the_notes_page_wears_the_trees_look_with_a_way_back(tmp_path):
+    tally, folder = brief_folder(tmp_path)
+    notes = load("build_notes")
+    (folder / "Card-Handover.md").write_text("# Card handover: A church\n\n## Qualifications and disputes the brief left out\n\n- No year is given.\n", encoding="utf-8")
+    built = notes.build(folder, "a-church")
+    chrome = notes.CHROME
+    assert (chrome / "page.css").read_text(encoding="utf-8").strip() in built
+    assert '<nav class="top-links" aria-label="Site">' in built and 'href="../../support.html"' in built
+    assert '<footer class="site-footer">' in built and 'href="../../assets/feedback.css"' in built
+    assert '<p class="notes-back"><a href="../a-church.html">\u2190 A church</a></p>' in built
+    assert '<p class="ident">Sources and notes</p>\n<h1>A church</h1>' in built and "{up}" not in built
 
 
 def test_a_hand_that_runs_on_is_counted_by_its_rise(tmp_path):
@@ -682,7 +695,7 @@ def test_the_outside_review_gets_one_file_with_the_brief_as_heard_and_its_notes(
     assert text.startswith(notes.REQUEST) and "## Part 2: The hymn\n\nThey sang in turns." in text
     assert "| about 202 | the tenth year of Severus | Severus reigned from 193 |" in text and "| \"Stand firm\" | Ignatius | Greek |" in text
     assert "R1" not in text and "x 1-2" not in text and "y.xml" not in text
-    built = notes.build(folder)
+    built = notes.build(folder, "a-church")
     assert "<th>Rendered from</th>" in built and "y.xml" not in built
 
 

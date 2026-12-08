@@ -754,3 +754,17 @@ test('a recorded brief ends with Keep listening: its people, its stories and whe
   assert.ok(panel.includes('<p class="bp-group">Where it led</p>') && panel.includes(`<a class="bp-link" href="${child.id}.html">`) && panel.includes('grew out of this one'));
   assert.match(page, /<h3 id="story-1">A told story<\/h3>/);
 });
+
+test('every released notes page carries the tree look it shares with the tree pages', () => {
+  const dir = path.join(root, 'cft-website/tree/notes');
+  const css = fs.readFileSync(path.join(root, 'Build/tools/tree_chrome/page.css'), 'utf8').trimEnd();
+  const header = fs.readFileSync(path.join(root, 'Build/tools/tree_chrome/header.html'), 'utf8').trimEnd().replaceAll('{up}', '../../');
+  const pages = fs.readdirSync(dir).filter(f => f.endsWith('.html'));
+  assert.ok(pages.length > 0);
+  for (const f of pages) {
+    const page = fs.readFileSync(path.join(dir, f), 'utf8');
+    assert.ok(page.includes(css), `${f}: rebuild it with the engine's checks/build_notes.py`);
+    assert.ok(page.includes(header), `${f}: its header differs from the tree's`);
+    assert.ok(page.includes(`<a href="../${f}">`), `${f}: links back to its tree page`);
+  }
+});
