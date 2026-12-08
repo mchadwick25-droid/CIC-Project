@@ -1,0 +1,13 @@
+Verdict: stumbles | findings 5
+
+All eleven Flow-Check fixes land where they were aimed except finding 9 (3.6.2), which moved the unclear pronoun rather than settling it. No part talks down: the under-8 scores come from short, plain words, and ideas stay linked by "since", "though", "yet" and "because" as an adult narrator would link them. Each part stands on its own and ends on its subject.
+
+1. 2.2.2-3 | "Now he said Avida was unwilling to believe, like many who have no faith, and turned to speak to those who did believe, on why God had not made people unable to do wrong."If people had been made that way, ..." | "...to those who did believe. He spoke on why God had not made people unable to do wrong. "If people..." (a space before the quote) | The added phrase hangs off a 33-word sentence, so "on why" is heard as part of "believe", and there is no space before the quote, so the sentence runs on to 46 words. Split, it still puts "unable to do wrong" right before "that way". Holds R8, R3. No fact added.
+
+2. 3.6.2 | "In his own day, Ephrem says, Bardaisan's followers made a custom of watching the motions of the heavens and counting the hours." | "Ephrem says that in his own day, Bardaisan's followers..." | The sentence before has Bardaisan as its subject, so "his own day" is heard as Bardaisan's. That loses the point that the custom lasted into Ephrem's time. Holds R64.
+
+3. 3.8.1 | "...and Porphyry, a pagan philosopher two generations later, kept what he set down." | "kept what Bardaisan set down." | "He" comes right after Porphyry, and Porphyry is a writer, so a listener can hear that Porphyry wrote it down himself. Holds R112, R113 ("he set it down in writing", "I shall give his words").
+
+4. 3.9.1-3.10.1 | "set hymns to tunes" ... "first set Syriac to meters, a set beat for each line of a poem." ... "melodies, now set to Ephrem's hymns." | 3.9.1 "joined hymns to tunes"; 3.9.2 "a steady beat"; 3.10.1 "melodies, now carrying Ephrem's hymns." | "Set" is said four times in three sentences, twice in 3.9.2, and "set down" comes just before in 3.8.1. Keep 3.9.2's "first set Syriac to meters", which is the Do not say list's own wording. "Joined" is R58's own word ("joined them with tunes"). "Carrying" holds R74 ("the same melodies") and R76 ("sang the odes of Ephraim according to the law of the ode established by Harmonius").
+
+5. 1.5.1 | "Eusebius and Jerome say he first followed the teacher Valentinus, then turned against him; ..." | "Eusebius and Jerome, who wrote at Bethlehem about 390, say..." | Every other witness in part 1 gets a time or a role. Jerome gets neither, so he arrives as a bare name the listener cannot place. Holds S12 (Bethlehem, 392) and R81.
