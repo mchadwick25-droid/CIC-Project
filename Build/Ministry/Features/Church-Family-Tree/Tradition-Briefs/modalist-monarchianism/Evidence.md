@@ -215,3 +215,17 @@ Record.json holds no sentence rows; the sentence rows are this file's table, kep
 Card lines whose wording now differs from the brief (the card is not edited here):
 - Card line 401: "He says Callistus did it from fear of him and to clear himself of the charge against him among the churches." The brief (3.6.3) now names the one feared, "because he feared Hippolytus", as card line 782 already does ("from fear of Hippolytus"). The card's "him" is true to R26 but can be heard the same way the brief's was.
 - No other card line differs: card lines 508, 510 and 795 already make Athanasius a later bishop of Alexandria writing about a century later; card lines 242, 268 and 408 agree with 3.2.2-3.2.3, 3.5.1-3.5.2 and 3.7.1.
+
+### The re-listen (Relisten.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Apply 19, check just those (Recommended)" (19 across the five briefs). Relisten.md holds three findings for this brief; all three are applied by Opus, each checked against its rows first. No sentence splits, so no numbering changes.
+
+| Finding | Sentence | Before | After | Rows |
+|---|---|---|---|---|
+| 1 | 1.3.1 | His followers held to the single rule of the one God, and Christ was that God. | His followers held to the single rule of the one God, and to them Christ was that God. | R9 (anf05 23176-23190: "If therefore I acknowledge Christ to be God, He is the Father Himself"), R19 (anf05 13553-13562). "To them" holds the second clause inside the followers' belief, so the next sentence's "then" carries on their reasoning; no fact is added. |
+| 2 | 1.8.3 | Some, troubled at once, agreed with them, and Epiphanius counts them as denying the Son and the Holy Spirit. | Some, troubled at once, agreed with them, and Epiphanius counts those who agreed as denying the Son and the Holy Spirit. | R103 (Epiphanius 30390-30393: the devout hearer "agrees with their error … and he finds himself denying that the Son and the Holy Spirit exist"). The one counted as denying is the hearer who agreed, as R103 has it. |
+| 3 | 3.6.3 | Hippolytus thought Callistus did it because he feared Hippolytus, and to clear his own name among the churches. | Hippolytus thought Callistus feared him, and did it to clear his own name among the churches. | R26 (anf05 13818-13822: "He acted thus from apprehension of me, and imagining that he could in this manner obliterate the charge against him among the churches"). Both the fear and the motive stay, and both stay Hippolytus's charge under "Hippolytus thought" (Do not say). |
+
+The sentence table above is updated at 3.6.3's opening and at the notes for 1.3.1, 1.8.3 and 3.6.3. Record.json holds no sentence rows.
+
+Card lines whose wording now differs from the brief (the card is not edited here): none a reader would find unclear or untrue. Card line 401 says "because he feared Hippolytus", naming the one feared where the brief now says "feared him"; both mean Hippolytus. Card line 652 already makes the troubled believer the one found denying the Son and the Holy Spirit, as 1.8.3 now does. Card lines 2, 133 and 173 tell Christ as the Father as what Noetus and his school held, as 1.3.1 now does.

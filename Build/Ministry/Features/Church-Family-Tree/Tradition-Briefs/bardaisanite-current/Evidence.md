@@ -19,7 +19,7 @@ One line for each sentence of the brief, in order.
 | 1 | 4 | 2 | Bardaisan, he says, wrote dialogues against the followers of Marcion | R69, R70 | `npnf201…xml` 26526-26639 | Edessa, his pupils | Eusebius ("he says"); Bardaisan named, so the writer is not heard as Eusebius |
 | 1 | 4 | 3 | Epiphanius, a bishop on Cyprus about 375 | R109, R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11633-11638, 11764-11769 | Edessa, under a king Abgar, as told about 375 | Epiphanius: his place and time given |
 | 1 | 4 | 4 | When Apollonius, a companion of the emperor, urged Bardaisan | R85 | `patrologia-syriaca…kmosko1907.txt` 46748-46750 | Edessa, Bardaisan's life, as Epiphanius tells it | Epiphanius (carried); Bardaisan named, so "him" is not heard as Abgar |
-| 1 | 5 | 1 | Eusebius and Jerome say he first followed | R72, R81, R110 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143; `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Caesarea early 300s; Bethlehem 392; Cyprus about 375 | Each credited: the old sources differ (Do not say) |
+| 1 | 5 | 1 | Eusebius and Jerome, who wrote at Bethlehem about 390, say | R72, R81, R110 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143; `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Caesarea early 300s; Bethlehem 392; Cyprus about 375 | Each credited: the old sources differ (Do not say) |
 | 1 | 6 | 1 | Bardaisan's followers sang. | R58, R90 | `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47786-47788 | Edessa | No: Ephrem and the Life of Rabbula agree on their songs |
 | 1 | 6 | 2 | In the middle of the 300s Ephrem | R47, R58, R40, R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 608; `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, mid-300s | Ephrem, the one opponent who quotes their lines (Do not say) |
 | 1 | 6 | 3 | Bardaisan's pupils, Ephrem says, spoke of a Father | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching as Ephrem quotes it | Ephrem: his pupils "say" it; not called a hymn (Do not say) |
@@ -37,10 +37,11 @@ One line for each sentence of the brief, in order.
 | 2 | 1 | 1 | His friends told Avida that if he would only | R8 | `anf08…xml` 67975-67977 | Edessa, early 3rd century | No |
 | 2 | 1 | 2 | Avida, newly joined to Bardaisan's pupils | R5, R8 | `anf08…xml` 67960-67962, 67976-67977 | Edessa; date rough (Dates table) | Quote: Avida's words, to his teacher |
 | 2 | 2 | 1 | Bardaisan had already told him it is a good thing | R4 | `anf08…xml` 67942-67943 | Edessa, early 3rd century | No; order as the dialogue has it (Do not say, R4, R8) |
-| 2 | 2 | 2 | Now he said Avida was unwilling to believe | R8, R3 | `anf08…xml` 67979-68007, 67922-67926 | Edessa, early 3rd century | No: as the Do not say list words it (R4, R8); the question he takes up is Avida's own (R3; "concerning this matter about which he asks", 67984; "How is it that God did not so make us that we should not sin", 68007-68008) |
-| 2 | 2 | 3 | If people had been made that way | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote: Bardaisan in the dialogue |
-| 2 | 2 | 4 | They would be a tool in the hand of whoever | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote (carried) |
-| 2 | 2 | 5 | They would be like a harp someone else plays | R6 | `anf08…xml` 68011-68013 | Edessa, early 3rd century | No |
+| 2 | 2 | 2 | Now he said Avida was unwilling to believe | R8 | `anf08…xml` 67979-67984 | Edessa, early 3rd century | No: as the Do not say list words it (R4, R8) |
+| 2 | 2 | 3 | He spoke on why God had not made people unable | R8, R3 | `anf08…xml` 67984, 68007-68008, 67922-67926 | Edessa, early 3rd century | No: the question he takes up is Avida's own (R3; "concerning this matter about which he asks", 67984; "How is it that God did not so make us that we should not sin", 68007-68008) |
+| 2 | 2 | 4 | If people had been made that way | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote: Bardaisan in the dialogue |
+| 2 | 2 | 5 | They would be a tool in the hand of whoever | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote (carried) |
+| 2 | 2 | 6 | They would be like a harp someone else plays | R6 | `anf08…xml` 68011-68013 | Edessa, early 3rd century | No |
 | 2 | 3 | 1 | In his goodness, he said, God chose otherwise | R7 | `anf08…xml` 68021-68023 | Edessa, early 3rd century | "he said" |
 | 2 | 4 | 1 | Only two commands, Bardaisan said, are set before us | R9 | `anf08…xml` 68129-68134 | Edessa, early 3rd century | "Bardaisan said": his answer to Avida in the dialogue (68125-68129) |
 | 2 | 4 | 2 | Someone poor, sick, old or disabled | R10 | `anf08…xml` 68140-68146 | Edessa, early 3rd century | No: their teaching (carried) |
@@ -77,7 +78,7 @@ One line for each sentence of the brief, in order.
 | 3 | 5 | 1 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
 | 3 | 5 | 2 | Ephrem answers that people do not all smell or hear alike | R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490 | Edessa, Ephrem's answer in the mid-300s | Ephrem: his answer, in his voice |
 | 3 | 6 | 1 | As Ephrem tells it, Bardaisan pictured the moon | R45 | `patrologia-syriaca…kmosko1907.txt` 47421-47423 | Edessa, as Ephrem reports it | Ephrem: his charge (Do not say) |
-| 3 | 6 | 2 | In his own day, Ephrem says, Bardaisan's followers | R64 | `patrologia-syriaca…kmosko1907.txt` 47072-47076 | Edessa, the followers in Ephrem's day | Ephrem: his charge |
+| 3 | 6 | 2 | Ephrem says that in his own day, Bardaisan's followers | R64 | `patrologia-syriaca…kmosko1907.txt` 47072-47076 | Edessa, the followers in Ephrem's day | Ephrem: his charge |
 | 3 | 6 | 3 | Their teacher had taught that the stars settle part of each life | R12, R15, R16 | `anf08…xml` 68271-68274, 68441-68443, 68557-68559 | Edessa, early 3rd century | No: their teaching; the stars settle part of life as fate, the choice stays free, so the star-watching and the teaching sit together |
 | 3 | 7 | 1 | Bardaisan asked about the body too | R38 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2090 | Bardaisan's teaching, about 200 | No: his words, as Ephrem quotes them |
 | 3 | 7 | 2 | In his own words, the life our Lord brought | R39 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2106 | as above | His words, as Ephrem quotes them |
