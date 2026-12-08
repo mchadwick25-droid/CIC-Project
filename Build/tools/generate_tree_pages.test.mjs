@@ -732,9 +732,9 @@ test('the map card has the tree pages\' player: a play card, a track, skips, spe
   assert.ok(map.includes('<p class="bp-label">The brief · <span class="bp-lname"></span></p>'));
   assert.ok(map.includes('<div class="bp-card"><div class="bp-main"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
   assert.ok(map.includes('<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>'));
-  assert.ok(map.includes('<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>'));
+  assert.ok(map.includes('<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief bp-cardname"></p>'));
   assert.ok(map.includes('(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
-  assert.ok(map.includes('<p class="bp-inbrief">People</p>') && map.includes('<p class="bp-inbrief">Stories</p>'));
+  assert.ok(map.includes('<p class="bp-inbrief">Tradition</p>') && map.includes('<p class="bp-inbrief">People</p>') && map.includes('<p class="bp-inbrief">Stories</p>'));
   assert.ok(map.includes('<label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>'));
   assert.ok(map.includes('<a href="tree/notes/${esc(id)}.html">Open the sources and notes for this brief</a>'));
   for (const fn of ['openPersonCardNow', 'openPanelNow', 'openCouncilCard']) {

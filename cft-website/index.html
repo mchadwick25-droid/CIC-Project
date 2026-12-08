@@ -165116,7 +165116,7 @@ function briefPlayerHTML(src,len,text,parts){
     +`<div class="bp-row"><button type="button" class="bp-btn bp-back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn brief-rate"></button><button type="button" class="bp-btn bp-fwd" aria-label="Forward 15 seconds">+15s</button>`
     +(parts?`<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>`:'')
     +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div></div>`
-    +`<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>`
+    +`<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief bp-cardname"></p>`
     +(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`
       :`<ol class="brief-parts"><li><button type="button" class="bp-own"><span class="bp-n">1</span><span class="bp-t">The brief</span><span class="bp-len">${esc(len||'')}</span></button></li></ol>`)
     +`<div class="bp-more"></div></div></div>`
@@ -165236,9 +165236,9 @@ function syncBrief(){
     let k=-1; if(bounds)bounds.forEach(([a],i)=>{if(t>=a)k=i;});
     const titles=[...el.querySelectorAll('.brief-part .bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
     const own=!el.dataset.playKey, shown=el.dataset.playName||name;
-    el.querySelector('.bp-label').firstChild.textContent=own||el.dataset.playKind==='person'?'The brief · ':'A story · ';
+    el.querySelector('.bp-label').firstChild.textContent=own||el.dataset.playKind!=='story'?'The brief · ':'A story · ';
     el.querySelector('.bp-lname').textContent=shown;
-    el.querySelector('.bp-sub').textContent=`${own||el.dataset.playKind==='person'?'Audio brief':'Story'}${d>0?' · '+clock(d):''}`;
+    el.querySelector('.bp-sub').textContent=`${own||el.dataset.playKind!=='story'?'Audio brief':'Story'}${d>0?' · '+clock(d):''}`;
     el.querySelector('.bp-title').textContent=shown;
     el.querySelectorAll('.bp-pick').forEach(b=>{if(b.dataset.key===brief.key&&mine)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
     const ownBtn=el.querySelector('.bp-own'); if(ownBtn){if(own&&mine)ownBtn.setAttribute('aria-current','true');else ownBtn.removeAttribute('aria-current');}
@@ -165301,8 +165301,12 @@ function fillListenMenu(el){
     const b=[...el.querySelectorAll('.bp-pick')].find(x=>x.dataset.key===brief.key);
     if(b){setPick(el,b);syncBrief();}
   };
+  const name=el.querySelector('.bp-cardname'); if(name)name.textContent=m.name;
+  const seen=new Set([m.id]), heard=t=>t&&!seen.has(t.id)&&treeAudioCurrent.has(t.id)&&seen.add(t.id);
+  const led=isTraditionCard(m)?DATA.edges.filter(e=>DESCENT_TYPES.has(e.type)&&bothTraditions(e)&&(e.from===m.id||e.to===m.id)).map(e=>byId[e.from===m.id?e.to:e.from]).concat(m.continuesAs?[byId[m.continuesAs]]:[]).filter(heard):[];
+  box.innerHTML=led.length?`<p class="bp-inbrief">Tradition</p><ol class="bp-picks">${led.map(t=>pickRow(`tree/${t.id}`,`audio/tree/${t.id}.mp3`,t.shortName||t.name,'','tradition')).join('')}</ol>`:'';
   const people=isTraditionCard(m)?peopleList(m).map(P=>P.entry).filter(e=>e&&e.id!==m.id&&treeAudioCurrent.has(e.id)):[];
-  if(people.length)box.innerHTML=`<p class="bp-inbrief">People</p><ol class="bp-picks">${people.map(e=>pickRow(`tree/${e.id}`,`audio/tree/${e.id}.mp3`,e.shortName||e.name,'','person')).join('')}</ol>`;
+  if(people.length)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">People</p><ol class="bp-picks">${people.map(e=>pickRow(`tree/${e.id}`,`audio/tree/${e.id}.mp3`,e.shortName||e.name,'','person')).join('')}</ol>`);
   probeLengths(box); adopt();
   const stories=(m.documentedStories||[]).map((st,i)=>({st,k:m.id+'-'+i}));
   Promise.all(stories.map(x=>docStoryAudioCurrent(x.k,x.st.text))).then(ok=>{
