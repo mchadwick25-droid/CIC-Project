@@ -37,7 +37,8 @@
     "recheck": 121686,
     "outside-check": 111650,
     "card": 330000,
-    "card-check": 193395
+    "card-check": 193395,
+    "batch-mend": 133742
   },
   "reported": {
     "research": 302609,
@@ -56,6 +57,7 @@
     "recheck": 121686,
     "outside-check": 111650,
     "card": 330000,
-    "card-check": 193395
+    "card-check": 193395,
+    "batch-mend": 133742
   }
 }

@@ -53,16 +53,16 @@ One line for each sentence of the brief, in order.
 | 2 | 6 | 2 | Freedom governs each as he chooses | R15 | `anf08…xml` 68441-68443 | Edessa, early 3rd century | (carried) |
 | 2 | 6 | 3 | Freedom can defeat fate and crush it | R16 | `anf08…xml` 68557-68559 | Edessa, early 3rd century | No: their teaching (carried) |
 | 2 | 6 | 4 | Freedom is slave to nothing, they added | R27 | `eusebius_preparation…gifford1903.txt` 18003-18005 | Bardaisan's circle, kept in Greek | "they added" |
-| 2 | 6 | 5 | The world's order holds in check the beings | R22 | `anf08…xml` 69009-69018 | Edessa; the world's order | No: the dialogue's own account of why the beings do not harm one another to the full now |
-| 2 | 6 | 6 | A time is coming when the urge to harm | R22 | `anf08…xml` 69013-69030 | Edessa; the world's end | No: their hope; "them" worded as the Do not say list gives it |
-| 2 | 7 | 1 | Their proof was the laws that each people made | R17 | `anf08…xml` 68608-68610 | the peoples of the known world, as the circle saw them | No |
-| 2 | 7 | 2 | When Philip raised the astrologers' claim | R101 | `anf08…xml` 68872-68883 | Edessa, early 3rd century | No |
-| 2 | 7 | 3 | Kings who seize lands abolish the old laws | R102 | `anf08…xml` 68915-68924 | Arabia, lately taken by Rome | No: Arabia only, as the dialogue has it |
-| 2 | 8 | 1 | Christians showed it most: though many and scattered | R28, R20 | `eusebius_preparation…gifford1903.txt` 18335-18339; `anf08…xml` 68988-68991 | Christians everywhere, as the circle saw them | "the circle said" |
-| 2 | 8 | 2 | Christian men in Gaul do not marry men | R20 | `anf08…xml` 68976-68991 | Christians of many lands, as the circle saw them | No (carried) |
-| 2 | 8 | 3 | Sickness and health, riches and poverty | R21 | `anf08…xml` 68992-68994 | Christians everywhere | No (carried) |
-| 2 | 9 | 1 | Their stars do not drive them to the wrongs Christ | R29 | `eusebius_preparation…gifford1903.txt` 18350-18351 | Christians everywhere | No; "their teacher" in the Greek is Christ |
-| 2 | 9 | 2 | They bear sickness, poverty, suffering | R29 | `eusebius_preparation…gifford1903.txt` 18350-18351 | Christians everywhere | Quote: the dialogue's Greek |
+| 2 | 7 | 1 | The world's order holds in check the beings | R22 | `anf08…xml` 69009-69018 | Edessa; the world's order | No: the dialogue's own account of why the beings do not harm one another to the full now |
+| 2 | 7 | 2 | A time is coming when the urge to harm | R22 | `anf08…xml` 69013-69030 | Edessa; the world's end | No: their hope; "them" worded as the Do not say list gives it |
+| 2 | 8 | 1 | Their proof was the laws that each people made | R17 | `anf08…xml` 68608-68610 | the peoples of the known world, as the circle saw them | No |
+| 2 | 8 | 2 | When Philip raised the astrologers' claim | R101 | `anf08…xml` 68872-68883 | Edessa, early 3rd century | No |
+| 2 | 8 | 3 | Kings who seize lands abolish the old laws | R102 | `anf08…xml` 68915-68924 | Arabia, lately taken by Rome | No: Arabia only, as the dialogue has it |
+| 2 | 9 | 1 | Christians showed it most: though many and scattered | R28, R20 | `eusebius_preparation…gifford1903.txt` 18335-18339; `anf08…xml` 68988-68991 | Christians everywhere, as the circle saw them | "the circle said" |
+| 2 | 9 | 2 | Christian men in Gaul do not marry men | R20 | `anf08…xml` 68976-68991 | Christians of many lands, as the circle saw them | No (carried) |
+| 2 | 9 | 3 | Sickness and health, riches and poverty | R21 | `anf08…xml` 68992-68994 | Christians everywhere | No (carried) |
+| 2 | 10 | 1 | Their stars do not drive them to the wrongs Christ | R29 | `eusebius_preparation…gifford1903.txt` 18350-18351 | Christians everywhere | No; "their teacher" in the Greek is Christ |
+| 2 | 10 | 2 | They bear sickness, poverty, suffering | R29 | `eusebius_preparation…gifford1903.txt` 18350-18351 | Christians everywhere | Quote: the dialogue's Greek |
 | 3 | 1 | 1 | At Edessa, in the generation after Bardaisan | R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2498 | Edessa, the generation after Bardaisan; Teshri glossed from Words to explain | No |
 | 3 | 1 | 2 | O Teshri, mother of the year | R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2498 | as above | Quote: their hymn, as Ephrem keeps it |
 | 3 | 1 | 3 | Ephrem, a church singer who fought them | R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2498 | Edessa, mid-300s | Ephrem: the meaning is his reading (Do not say) |
@@ -74,23 +74,23 @@ One line for each sentence of the brief, in order.
 | 3 | 4 | 1 | Their teacher taught that a cause arose | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | No: his words, as Ephrem quotes them |
 | 3 | 4 | 2 | The first things, he said, each had its own color and power | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | as above | No (carried) |
 | 3 | 4 | 3 | The power of God's first Word, he said | R34 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2488 | as above | "he said" |
-| 3 | 4 | 4 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
-| 3 | 4 | 5 | Ephrem answers that people do not all smell or hear alike | R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490 | Edessa, Ephrem's answer in the mid-300s | Ephrem: his answer, in his voice |
-| 3 | 5 | 1 | As Ephrem tells it, Bardaisan pictured the moon | R45 | `patrologia-syriaca…kmosko1907.txt` 47421-47423 | Edessa, as Ephrem reports it | Ephrem: his charge (Do not say) |
-| 3 | 5 | 2 | In Ephrem's own day, he says, Bardaisan's followers | R64 | `patrologia-syriaca…kmosko1907.txt` 47072-47076 | Edessa, the followers in Ephrem's day | Ephrem: his charge |
-| 3 | 5 | 3 | Their teacher had held that a person's choices | R12, R15 | `anf08…xml` 68271-68274, 68441-68443 | Edessa, early 3rd century | No: their teaching; set beside Ephrem's report without a link between them |
-| 3 | 6 | 1 | Bardaisan asked about the body too | R38 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2090 | Bardaisan's teaching, about 200 | No: his words, as Ephrem quotes them |
-| 3 | 6 | 2 | In his own words, the life our Lord brought | R39 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2106 | as above | His words, as Ephrem quotes them |
-| 3 | 6 | 3 | Ephrem says Bardaisan erred: he supposed our Lord raised souls | R54 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2122 | Edessa, mid-300s | Ephrem: an opponent's charge |
-| 3 | 6 | 4 | Epiphanius, the bishop on Cyprus | R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11764-11769 | Cyprus, about 375 | Epiphanius: an opponent's charge |
-| 3 | 7 | 1 | Bardaisan also listened to Indian envoys | R112, R113, R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10342-10346, 10366, 10605-10613 | Syria; Porphyry, later 200s | Porphyry: keeper of the words, an outsider |
-| 3 | 7 | 2 | They told him of a statue in a mountain cave | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | India, as the envoys told Bardaisan | No: Bardaisan's own words, kept by Porphyry |
-| 3 | 7 | 3 | It was half man and half woman | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | as above | (carried) |
-| 3 | 7 | 4 | India's holy men, they said, were of two kinds | R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10605-10613 | India, as Bardaisan learned of it | (carried) |
-| 3 | 8 | 1 | Ephrem says Bardaisan made a hundred and fifty | R58 | `npnf213…xml` 11241-11247 | Edessa, as Ephrem tells it | Ephrem: his charge; the sources differ on who made the songs |
-| 3 | 8 | 2 | Sozomen heard | R74 | `npnf202…xml` 32085-32090 | Osrhoene, before Ephrem, told in the 440s | Sozomen: the sources differ ("it is related") |
-| 3 | 8 | 3 | Harmonius put Greek ideas of the soul | R75 | `npnf202…xml` 32091-32094 | as above | Sozomen (carried) |
-| 3 | 9 | 1 | In Sozomen's day the Syrians still often sang | R74, R76 | `npnf202…xml` 32088-32090, 32101-32103 | Syrian churches of Sozomen's day | Sozomen: the Syrians sang Ephrem's odes to Harmonius's measures |
+| 3 | 5 | 1 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
+| 3 | 5 | 2 | Ephrem answers that people do not all smell or hear alike | R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490 | Edessa, Ephrem's answer in the mid-300s | Ephrem: his answer, in his voice |
+| 3 | 6 | 1 | As Ephrem tells it, Bardaisan pictured the moon | R45 | `patrologia-syriaca…kmosko1907.txt` 47421-47423 | Edessa, as Ephrem reports it | Ephrem: his charge (Do not say) |
+| 3 | 6 | 2 | In Ephrem's own day, he says, Bardaisan's followers | R64 | `patrologia-syriaca…kmosko1907.txt` 47072-47076 | Edessa, the followers in Ephrem's day | Ephrem: his charge |
+| 3 | 6 | 3 | Their teacher had held that a person's choices | R12, R15 | `anf08…xml` 68271-68274, 68441-68443 | Edessa, early 3rd century | No: their teaching; set beside Ephrem's report without a link between them |
+| 3 | 7 | 1 | Bardaisan asked about the body too | R38 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2090 | Bardaisan's teaching, about 200 | No: his words, as Ephrem quotes them |
+| 3 | 7 | 2 | In his own words, the life our Lord brought | R39 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2106 | as above | His words, as Ephrem quotes them |
+| 3 | 7 | 3 | Ephrem says Bardaisan erred: he supposed our Lord raised souls | R54 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2122 | Edessa, mid-300s | Ephrem: an opponent's charge |
+| 3 | 7 | 4 | Epiphanius, the bishop on Cyprus | R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11764-11769 | Cyprus, about 375 | Epiphanius: an opponent's charge |
+| 3 | 8 | 1 | Bardaisan also listened to Indian envoys | R112, R113, R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10342-10346, 10366, 10605-10613 | Syria; Porphyry, later 200s | Porphyry: keeper of the words, an outsider |
+| 3 | 8 | 2 | They told him of a statue in a mountain cave | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | India, as the envoys told Bardaisan | No: Bardaisan's own words, kept by Porphyry |
+| 3 | 8 | 3 | It was half man and half woman | R113 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10366-10378 | as above | (carried) |
+| 3 | 8 | 4 | India's holy men, they said, were of two kinds | R115 | `langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt` 10605-10613 | India, as Bardaisan learned of it | (carried) |
+| 3 | 9 | 1 | Ephrem says Bardaisan made a hundred and fifty | R58 | `npnf213…xml` 11241-11247 | Edessa, as Ephrem tells it | Ephrem: his charge; the sources differ on who made the songs |
+| 3 | 9 | 2 | Sozomen heard | R74 | `npnf202…xml` 32085-32090 | Osrhoene, before Ephrem, told in the 440s | Sozomen: the sources differ ("it is related") |
+| 3 | 9 | 3 | Harmonius put Greek ideas of the soul | R75 | `npnf202…xml` 32091-32094 | as above | Sozomen (carried) |
+| 3 | 10 | 1 | In Sozomen's day the Syrians still often sang | R74, R76 | `npnf202…xml` 32088-32090, 32101-32103 | Syrian churches of Sozomen's day | Sozomen: the Syrians sang Ephrem's odes to Harmonius's measures |
 
 ## Quotes
 
