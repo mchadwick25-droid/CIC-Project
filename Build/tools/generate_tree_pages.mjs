@@ -167,6 +167,23 @@ ol.tl li{margin:0 0 .7rem}
 const ANALYTICS_TOKEN = siteContent.analyticsToken;
 const analyticsTag = ANALYTICS_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>\n` : '';
 
+// The feedback form in the tree's gold, after the shared feedback.css it overrides.
+const FEEDBACK_GOLD = `<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>`;
+
 function siteHeader(up) {
   return `<header class="site-header">
   <a href="${up}" class="skip-link">Skip to the map</a>
@@ -857,6 +874,7 @@ function generatePageHtml(movement) {
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 ${PAGE_STYLE}
 ${narrated ? BRIEF_PLAYER_STYLE + '\n' : ''}<link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('../')}
@@ -1046,6 +1064,7 @@ ${page.description ? `<meta name="description" content="${escapeHtml(fill(page.d
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1090,6 +1109,7 @@ function licensePage() {
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1120,6 +1140,7 @@ function notFoundPage() {
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 ${PAGE_STYLE}
 <link rel="stylesheet" href="/assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1155,6 +1176,7 @@ function retiredPageHtml(r) {
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 ${PAGE_STYLE}
 <link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('../')}
