@@ -44,7 +44,8 @@ One line for each sentence of the brief, in order.
 | 2 | 4 | 1 | Julius Africanus, a writer on chronology, wrote | R37, R29 | R37: Documented; R29: Documented | R37: S11, `npnf201_eusebius-church-history-life-of-constantine.xml` 36787-36797 (HE VI.31.1-2); R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073 | No: Africanus's own letter. |
 | 2 | 4 | 2 | It stands in the Greek book of | R29, R31 | R29: Documented; R31: Documented | R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073; R31: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35111-35123 | No. |
 | 2 | 4 | 3 | Africanus had once accepted it as genuine, | R29 | R29: Documented | R29: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35069-35073 | No. |
-| 2 | 4 | 4 | He said that in Greek two tree names | R30 | R30: Documented | R30: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35090-35095 | No: Africanus's own argument, told as his. |
+| 2 | 4 | 4 | In the story, Daniel asks Susanna's two accusers under which | R30 | R30: Documented | R30: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35082-35095 | No: the story as Africanus gives it. |
+| 2 | 4 | 5 | In Greek, Africanus said, each threat sounds like the tree's name, but in Hebrew the words are quite distinct. | R30 | R30: Documented | R30: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35090-35095 | Yes: Africanus's own argument, named and told as his. |
 | 2 | 5 | 1 | "I have struck the blow; now you | R31 | R31: Documented | R31: S4, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35111-35123 | Yes: Africanus's own words (see Quotes). |
 | 2 | 5 | 2 | Origen answered from Nicomedia, where he had | R36, R32 | R36: Documented; R32: Documented | R36: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35144-35145, 35726-35728; R32: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35161-35168 | Yes: Origen's own case. |
 | 2 | 5 | 3 | He asked whether they must throw out | R33 | R33: Documented | R33: S7, `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 35245-35248 | Yes: Origen's own question, told as his. |
@@ -171,3 +172,18 @@ Left as the review's own note: the "Eusebius says" attributions in part 1 stay w
 - Card, line 609 (the Scriptures burned "in the market-places"): the same fact as part 1's "marketplaces", spelled "market-places" in the card. Not edited.
 - Card, line 108 (timeline "In the time of Victor, bishop of Rome, from about 189"): the same date as part 1's new first sentence; the wording differs ("who became bishop of Rome about 189" in the brief). Not edited.
 - Card, line 218 (Africanus's argument on holm-tree, saw asunder, mastich-tree): the card's own words, the same R30 content as the changed part 2 sentence. Not edited.
+
+Mark's choice, 2026-12-08: "Checker's words, all 22." Applied:
+
+- Bar 25, the center: "The Christians of Palestine, above all at Caesarea, gave themselves to the Scriptures and to those in need." (Jerusalem's place stays in the next paragraph.)
+- Bars 10 and 28, the persecution: "In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it."
+- Bars 20 and 21, the Victor date: split into "The bishops of Palestine wrote to the churches about the passover, the Christian feast of the Lord's death and rising that we call Easter." and "This was in the time of Victor, bishop of Rome from about 189." Part 1 paragraph 3 now runs five sentences.
+- Bars 15 and 21, Susanna: split into "In the story, Daniel asks Susanna's two accusers under which tree they saw her, and answers each with a threat of being sawn or split in two." and "In Greek, Africanus said, each threat sounds like the tree's name, but in Hebrew the words are quite distinct." R30 widened to 35082-35095.
+
+### Card follow-ups
+
+- Card, line 2 (shortDescription): opens on the Easter letter and does not carry the center's Scriptures and needy.
+- Card, line 108 (timeline "when"): "In the time of Victor, bishop of Rome, from about 189"; the brief now reads "This was in the time of Victor, bishop of Rome from about 189." Same date, wording differs by a comma.
+- Card, line 218 (holm-tree argument): its reference 35090-35095 needs widening to 35082-35095 to match R30.
+- Card, line 545: "a presbyter of Caesarea" stays unglossed; the brief now says "church elder" only.
+- Card, line 609: "market-places" against the brief's "marketplaces".
