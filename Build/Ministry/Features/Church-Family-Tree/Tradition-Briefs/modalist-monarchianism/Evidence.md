@@ -56,8 +56,9 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 8 | 2 | Or it was like the sun, one | R100, R101 | R100: Epiphanius 30251-30252; R101: Epiphanius 30299-30302 | The same | No. |
 | 2 | 8 | 3 | The Son was sent once, at a | R101 | R101: Epiphanius 30302-30306 | The same | No. |
 | 3 | 1 | 1 | At Rome, in the time of Zephyrinus, | R16, R83, R84 | R16: anf05 13285-13291; R83: npnf201 32210-32211; R84: npnf201 35480-35530 | Rome, about 199 to about 217 | No: Hippolytus is named in the next sentence. Both years worked out (Dates). |
-| 3 | 1 | 2 | Cleomenes, a man Hippolytus calls a stranger | R15, R31 | R15: anf05 13283-13285, Wendland 17710-17714; R31: anf05 15528-15532 | Rome, under Zephyrinus | Yes: the judgment and Epigonus's part are Hippolytus's. Whether Epigonus was Noetus's pupil is left to the card. |
-| 3 | 2 | 1 | Hippolytus, who taught at Rome and fought | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once. "The bishops of Rome", so the school is not made theirs (Do not say). |
+| 3 | 1 | 2 | Hippolytus, who taught at Rome, calls | R15, R17 | R15: anf05 13283-13285, Wendland 17710-17714; R17: anf05 13298-13309 | Rome, under Zephyrinus | Yes: the judgment is Hippolytus's. He is named here, with where he taught, before any of his claims; his leaning comes in the next paragraph. |
+| 3 | 1 | 3 | He says the teaching Cleomenes upheld | R15, R31, R35 | R15: anf05 13280-13285, Wendland 17710-17714; R31: anf05 15528-15532; R35: anf03 51036-51041 | Rome, under Zephyrinus; Tertullian's Rome, from Asia | Yes: the old sources differ on who brought the teaching to Rome, so each is credited and the difference is said (Do not say). "He" is Hippolytus, the subject of the sentence before. Hippolytus never names Praxeas, so he is not made to deny him. Whether Epigonus was Noetus's pupil is left to the card. |
+| 3 | 2 | 1 | Hippolytus fought the school and the | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once. "The bishops of Rome", so the school is not made theirs (Do not say). Where he taught is now told in 3.1.2. |
 | 3 | 2 | 2 | In his telling, gain won Zephyrinus over, | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "in his telling"; no other old source says it (Do not say). |
 | 3 | 2 | 3 | Then, he says, the bishop was drawn | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge. |
 | 3 | 3 | 1 | Hippolytus says that as the school grew | R17 | R17: anf05 13298-13305 | The same | Yes. |
@@ -172,6 +173,17 @@ Mark's choice, 2026-12-08: 'Checker's words, all 22.' Applied:
 - 3.5.1 (bars 20, 22): becomes "Sabellius, who held to Cleomenes's teaching, listened when Hippolytus and his circle warned him, but alone with Callistus, Hippolytus writes, he was won back to it." The Evidence row's note follows.
 
 The check's three notes are not findings and are not applied.
+
+### The batch seat's seams
+
+Repeat 15 of `Tradition-Briefs/Batch-Seat.md`; Mark's ruling, 2026-12-08: "Fix seams; repeats to engine (Recommended)". Only the seams are mended here.
+
+| Seam | Changed or left | Before | After, or why it is left | Rows |
+|---|---|---|---|---|
+| Part 3 names Hippolytus before reintroducing him, and "he says" could be Cleomenes | Changed | Cleomenes, a man Hippolytus calls a stranger to the church in his way of life and habits, upheld the teaching that, he says, Epigonus had brought to Rome. / Hippolytus, who taught at Rome and fought the school and the bishops of Rome alike, is the one witness to what followed. | Hippolytus, who taught at Rome, calls Cleomenes a stranger to the church in his way of life and habits. He says the teaching Cleomenes upheld had been brought to Rome by Epigonus, a different man from Praxeas, whom Tertullian names. / Hippolytus fought the school and the bishops of Rome alike, and he is the one witness to what followed. Hippolytus is named with where he taught before his first claim; "he" now follows him as the sentence's subject, with no Cleomenes between. | R15, R17, R25, R31 |
+| Praxeas "the first to bring the teaching... to Rome" (part 1) against Epigonus "had brought to Rome" (part 3) | Changed (in part 3 only) | (part 3) ...upheld the teaching that, he says, Epigonus had brought to Rome. | He says the teaching Cleomenes upheld had been brought to Rome by Epigonus, a different man from Praxeas, whom Tertullian names. Part 1 already credits its claim aloud ("Tertullian says Praxeas..."), so it is left. Part 3 now credits Epigonus to Hippolytus beyond doubt and says the two witnesses name different men, as the research's Do not say allows ("Credit each, or say they differ"). Hippolytus is not made to deny Praxeas, whom he never names. | R15, R31, R35 |
+
+Card touches: none. The card's own wording (card lines 235-237, 298, 421, 781) repeats neither changed sentence; its line 781 already says the witnesses differ on who brought the teaching to Rome.
 
 ### Card follow-ups
 
