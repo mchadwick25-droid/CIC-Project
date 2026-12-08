@@ -13,9 +13,9 @@ One reading from outside the engine, before the card and any recording: the thir
 
 **Run by** the author. **Reads** this page, `Bar.md`, `Outside-Review.md`, `AI-Skeptic.md`, the open findings in `Recheck.md`, the research file and the Library, and never another brief's words.
 
-1. Every point is a finding: the review's, each row of `AI-Skeptic.md`, and any still open. Name its bar line where one applies; story or clarity needs none.
-2. Change the fewest words that settle it. A point on the notes page is mended in `Card-Handover.md`.
-3. Where mending a point would make a sentence false or lose a row the plan lists, list it under Disputed with your reason. Nothing else sets it aside.
+1. Every point is evaluated: the review's, each row of `AI-Skeptic.md`, and any still open. Name its bar line where one applies; story or clarity needs none.
+2. Where right, change the fewest words that settle it. A point on the notes page is mended in `Card-Handover.md`.
+3. Where it is wrong, leave it under Disputed, with a reason from the record or from how a listener hears it. "No bar" is no reason.
 4. List every point under The outside review in `Evidence.md`. Keep the record in step and run both scripts again (`steps/write.md`, Write).
 
 ## The check
@@ -24,7 +24,7 @@ One reading from outside the engine, before the card and any recording: the thir
 
 1. Test each changed sentence as `steps/source-check.md` says under On a recheck.
 2. Hear each mend as a first-time listener: does it settle the point?
-3. For each finding that stands, and each disputed point, give the sentence as it stands, your view and the words that settle it.
+3. Rule on each disputed point: wrong, it stays out; right, it stands. For each point that stands, give the sentence and the words that settle it.
 4. Write `Outside-Check.md`, opening as the source check does.
 
 Where the author listed nothing, no check runs.
@@ -34,4 +34,4 @@ Where the author listed nothing, no check runs.
 The coordinator runs `python checks/tally.py <folder> outside`, once.
 
 - **PASS.** The brief goes on to the notes page and the card.
-- **MARK.** Each disputed point goes to Mark with both views. He chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. A Haiku hand applies his choice. Then `python checks/tally.py <folder> settled`.
+- **MARK.** A point that stands goes to Mark. He chooses, line by line: the sentence as it stands, or the checker's words. He writes nothing. A Haiku hand applies his choice. Then `python checks/tally.py <folder> settled`.

@@ -4,12 +4,12 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 
 | File | Fingerprint | Change order |
 |---|---|---|
-| `Bar.md` | e126e854cb828523 | M23 |
+| `Bar.md` | 53c25891e41d9714 | M23 |
 | `Focus.md` | 6c4fe0a40ff6dcfc | V1 |
 | `Foundation.md` | 23724b7ed6cf7fa6 | V1 |
 | `Length.md` | d3a9276cbb425a7d | M15 |
 | `README.md` | 25dbb5ac66374a47 | M15 |
-| `Rulings.md` | 5324f4fa2b18bd44 | M23 |
+| `Rulings.md` | b0a139a1594cb167 | M23 |
 | `checks/build_notes.py` | 35ace11bef6dc01c | M23 |
 | `checks/build_page.py` | 34b42a1ddfeb2a3c | M12 |
 | `checks/check_batch.py` | 0eb37d8b852f7c9b | V1 |
@@ -112,7 +112,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/claims-check.md` | 26c902c721395922 | M12 |
 | `steps/coordinator.md` | 5b16bc68d9987af2 | M21 |
 | `steps/judged-set.md` | f00e1954b785eff7 | V1 |
-| `steps/outside-review.md` | 64eebdc95813519e | M23 |
+| `steps/outside-review.md` | 4b774adeb07d1478 | M23 |
 | `steps/plan.md` | 05e577dcd5c31ba3 | M15 |
 | `steps/recheck.md` | 3b79b3b179540e8a | M12 |
 | `steps/release.md` | 706243aa00a36e12 | M12 |

@@ -8649,3 +8649,12 @@ Every brief passed on its first attempt, and every minute passed the voice check
 - `Engine/steps/outside-review.md`: in the mend, every point (the review's, each AI-skeptic row, any still open) is a finding, and only a mend that would make a sentence false or lose a plan row may be disputed; the check hears each mend as a first-time listener and gives its view on each disputed point; each disputed point goes to Mark with both views. The approved wording was tightened to keep the page inside its 400-word limit, with the same meaning.
 - `Engine/checks/build_notes.py`: the fixed request now also asks where a first-time listener would lose the story (too many names, an idea unexplained, a list of witnesses, a stock line, a flat ending), and no longer says to leave out preferred wording.
 - `Rulings.md` has the M23 row; C71, the old outside-review test it replaces, is removed. `Lock.md` is written under M23. The rulings check (131/131), the lock (122 files), the replay and the engine tests (64 passed) pass. It applies from the next batch; released briefs are not reopened.
+
+## 2026-12-08 — M23 revised: every point is evaluated, and mended where it is right
+
+**Mark:** "I would say evaluated and mended, not every comment is right." Asked who has the final word when the author judges a point wrong, he chose "Checker rules; you see splits (Recommended)".
+
+**What changed.**
+- `Engine/Bar.md`: at the outside review, every point is evaluated and mended where it is right; "no bar" is no reason to leave one.
+- `Engine/steps/outside-review.md`: the author mends each point that is right and leaves one it judges wrong under Disputed, with a reason from the record or from how a listener hears it. The Opus check rules on each disputed point: where it agrees, the point stays out; where it sides with the review, the point goes to Mark with the checker's words. "The third and last round of checking" (C76) is kept.
+- `Rulings.md`: the M23 row quotes both rulings; its line is now "Every point is evaluated". `Lock.md` rewritten under M23. Rulings 131/131, lock 122 files, replay and 64 engine tests pass.

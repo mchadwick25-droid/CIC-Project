@@ -115,7 +115,7 @@ Each ruling the engine carries, with the line that holds it. Every change to the
 | M20 | 2026-12-08 | "give the notes pages the tree look too" | checks/build_notes.py | The page wears the tree's look |
 | M21 | 2026-12-08 | "and internal claude token count never blocks" | steps/coordinator.md | Spend never stops a brief |
 | M22 | 2026-12-08 | "just a slight pressure to not say he wrote so much, we have the sourcenotes" | standard/witness-aloud.md | Go light on "he wrote" |
-| M23 | 2026-12-08 | "The external review informs you, the process should have made corrections then"; "Approve as written (Recommended)" | steps/outside-review.md | Every point is a finding |
+| M23 | 2026-12-08 | "The external review informs you, the process should have made corrections then"; "Approve as written (Recommended)"; "I would say evaluated and mended, not every comment is right"; "Checker rules; you see splits (Recommended)" | steps/outside-review.md | Every point is evaluated |
 | N1 | 2026-11-18 | "1 but the warning is 6 not 8 but not a cap" | standard/craft.md | a warning, not a cap |
 | N2 | 2026-11-15 | "Make the small improvements but we are checking the hundreds against the eight" (approved item 4) | standard/witness-aloud.md | give their leaning in a few words |
 | N3 | 2026-11-11 | "if a name is common we need to clarify from where"; "dont forget the newer ones like name full or place of common names like we did for socratise"; "socrates from constantinopel" | standard/craft.md | Socrates of Constantinople |
