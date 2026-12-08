@@ -405,6 +405,7 @@ jobs:
         run: |
           git show HEAD:cft-website/audio/tree/manifest.json > cft-website/audio/tree/manifest.json
           git show HEAD:cft-website/audio/docstories/manifest.json > cft-website/audio/docstories/manifest.json
+          git show HEAD:cft-website/audio/worlds-tree/manifest.json > cft-website/audio/worlds-tree/manifest.json
       - name: Tree pages match what the page generator writes
         run: |
           node Build/tools/generate_tree_pages.mjs > /dev/null
