@@ -39,7 +39,8 @@
     "card": 330000,
     "card-check": 193395,
     "batch-mend": 133742,
-    "batch-check": 154654
+    "batch-check": 154654,
+    "batch-apply": 109176
   },
   "reported": {
     "research": 302609,
@@ -60,6 +61,7 @@
     "card": 330000,
     "card-check": 193395,
     "batch-mend": 133742,
-    "batch-check": 154654
+    "batch-check": 154654,
+    "batch-apply": 109176
   }
 }
