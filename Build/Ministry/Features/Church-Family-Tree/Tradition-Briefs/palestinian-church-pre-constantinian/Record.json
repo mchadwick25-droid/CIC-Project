@@ -50,7 +50,8 @@
     "outside-mend": 110141,
     "outside-check": 107119,
     "apply-choice": 83620,
-    "card": 361597
+    "card": 361597,
+    "batch-mend": 153645
   },
   "reported": {
     "research": 346847,
@@ -78,7 +79,8 @@
     "outside-mend": 110141,
     "outside-check": 107119,
     "apply-choice": 83620,
-    "card": 361597
+    "card": 361597,
+    "batch-mend": 153645
   },
   "settled": [
     "outside"
