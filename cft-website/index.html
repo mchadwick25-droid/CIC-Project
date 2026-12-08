@@ -617,7 +617,8 @@ svg.strip-on #era-labels{display:none}
 }
 #panel .summary{font-size:1rem;line-height:1.6;margin:.4rem 0 .8rem}
 #panel .brief{margin:.6rem 0 .8rem;font-family:"Alegreya Sans",sans-serif}
-#panel .bp-card{display:flex;flex-direction:column;gap:.85rem;padding:1rem 1.1rem;background:var(--vellum);border:1px solid var(--rule);border-radius:16px}
+#panel .bp-card{display:grid;gap:.85rem;padding:1rem 1.1rem;background:var(--vellum);border:1px solid var(--rule);border-radius:16px}
+#panel .bp-main{display:flex;flex-direction:column;gap:.85rem;min-width:0}
 #panel .bp-head{display:flex;align-items:center;gap:.9rem;min-width:0}
 #panel .brief-play{flex:none;width:56px;height:56px;padding:0;border:0;border-radius:50%;background:#CFA55C;color:#17130F;display:flex;align-items:center;justify-content:center;cursor:pointer}
 #panel .brief-play:hover{background:#E3C27F}
@@ -647,18 +648,17 @@ svg.strip-on #era-labels{display:none}
 #panel .brief-read-btn:hover{background:rgba(207,165,92,.16)}
 #panel .brief-read-btn[hidden]{display:none}
 #panel .brief{container-type:inline-size}
-#panel .bp-wrap{display:grid;gap:.8rem}
-#panel .bp-menu{position:relative}
-#panel .bp-mlist{max-height:20rem;overflow-y:auto;overscroll-behavior:contain;padding:0 .25rem 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-@container (min-width:640px){#panel .bp-wrap{grid-template-columns:minmax(0,1fr) minmax(14rem,18rem)}#panel .bp-mlist{position:absolute;inset:0;max-height:none;border:1px solid var(--rule);border-radius:16px;padding:0 .6rem}}
-#panel .bp-mlist .bp-inbrief{position:sticky;top:0;z-index:1;margin:0;padding:.7rem 0 .3rem;background:var(--parchment)}
+#panel .bp-menu{position:relative;margin:0 -1.1rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#panel .bp-mlist{max-height:13.5rem;overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem;scroll-padding-top:2.4rem}
+#panel .bp-mlist .bp-inbrief{position:sticky;top:0;z-index:1;margin:0;padding:.6rem 0 .25rem;background:var(--vellum)}
+@container (min-width:600px){#panel .bp-card{grid-template-columns:minmax(0,1fr) minmax(13rem,17rem)}#panel .bp-menu{grid-column:2;grid-row:1;margin:0;border:1px solid var(--rule);border-radius:12px}#panel .bp-mlist{position:absolute;inset:0;max-height:none;padding:0 .7rem}#panel .brief-opts{grid-column:1/-1}}
 #panel .brief-parts,#panel .bp-picks{list-style:none;margin:0;padding:0}
-#panel .bp-pick,#panel .bp-own{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:52px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
+#panel .bp-pick,#panel .bp-own{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:46px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
 #panel .bp-pick .bp-n svg{width:12px;height:12px;fill:currentColor}
 #panel .bp-pick:hover .bp-t,#panel .bp-own:hover .bp-t{color:#E3C27F}
 #panel .bp-pick[aria-current="true"] .bp-n,#panel .bp-pick[aria-current="true"] .bp-t,#panel .bp-own[aria-current="true"] .bp-n,#panel .bp-own[aria-current="true"] .bp-t{color:#CFA55C}
 #panel .bp-pick:focus-visible,#panel .bp-own:focus-visible{outline:2px solid var(--madder);outline-offset:-2px}
-#panel .brief-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:52px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
+#panel .brief-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:46px;padding:.3rem .25rem;border:0;border-bottom:1px solid var(--rule);background:none;color:var(--iron-gall);text-align:left;cursor:pointer}
 #panel .bp-n{font-size:.85rem;font-weight:700;color:var(--ink-faded)}
 #panel .bp-t{font:1.05rem/1.3 Alegreya,Georgia,serif}
 #panel .bp-len{font-size:.85rem;color:var(--ink-faded);font-variant-numeric:tabular-nums}
@@ -165110,18 +165110,18 @@ function lenSeconds(len){const m=/^(\d+):(\d\d)$/.exec(len||'');return m?(+m[1])
 function briefPlayerHTML(src,len,text,parts){
   return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
     +`<p class="bp-label">The brief · <span class="bp-lname"></span></p>`
-    +`<div class="bp-wrap"><div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
+    +`<div class="bp-card"><div class="bp-main"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bp-seg"><span class="brief-fill"></span></span></div>`
     +`<div class="bp-times"><span class="bp-cur">0:00</span><span class="brief-time"></span></div>`
     +`<div class="bp-row"><button type="button" class="bp-btn bp-back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn brief-rate"></button><button type="button" class="bp-btn bp-fwd" aria-label="Forward 15 seconds">+15s</button>`
     +(parts?`<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>`:'')
-    +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div>`
-    +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
-    +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
+    +`<button type="button" class="bp-btn bp-over" hidden>Start over</button></div></div>`
     +`<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>`
     +(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`
       :`<ol class="brief-parts"><li><button type="button" class="bp-own"><span class="bp-n">1</span><span class="bp-t">The brief</span><span class="bp-len">${esc(len||'')}</span></button></li></ol>`)
-    +`<div class="bp-more"></div></div></div></div>`
+    +`<div class="bp-more"></div></div></div>`
+    +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
+    +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
     +`<div class="brief-read" id="brief-read" hidden>${text||''}</div></div>`;
 }
 function setBriefText(el,html){

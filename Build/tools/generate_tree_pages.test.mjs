@@ -730,7 +730,7 @@ test('the map card has the tree pages\' player: a play card, a track, skips, spe
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.ok(map.includes('`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`'));
   assert.ok(map.includes('<p class="bp-label">The brief · <span class="bp-lname"></span></p>'));
-  assert.ok(map.includes('<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
+  assert.ok(map.includes('<div class="bp-card"><div class="bp-main"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
   assert.ok(map.includes('<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>'));
   assert.ok(map.includes('<div class="bp-menu"><div class="bp-mlist" role="region" aria-label="Audio for this card"><p class="bp-inbrief">In this brief</p>'));
   assert.ok(map.includes('(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
