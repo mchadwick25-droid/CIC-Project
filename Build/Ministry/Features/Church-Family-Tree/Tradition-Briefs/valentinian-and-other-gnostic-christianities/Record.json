@@ -18,7 +18,9 @@
     "research-mend": 224368,
     "author": 576631,
     "seat-seeker": 150851,
-    "seat-skeptic": 151268
+    "seat-skeptic": 151268,
+    "claims-check": 101880,
+    "seats": 519628
   },
   "reported": {
     "research": 253748,
@@ -26,6 +28,8 @@
     "research-mend": 224368,
     "author": 241023,
     "seat-seeker": 75703,
-    "seat-skeptic": 75691
+    "seat-skeptic": 75691,
+    "claims-check": 101880,
+    "seats": 519628
   }
 }
