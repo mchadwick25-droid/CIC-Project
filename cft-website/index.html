@@ -650,6 +650,11 @@ svg.strip-on #era-labels{display:none}
 #panel .brief{container-type:inline-size}
 #panel .bp-menu{position:relative;margin:0 -1.1rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 #panel .bp-mlist{max-height:13.5rem;overflow-y:auto;overscroll-behavior:contain;padding:0 1.1rem;scroll-padding-top:2.4rem}
+#panel .bp-mlist::-webkit-scrollbar{width:8px}
+#panel .bp-mlist::-webkit-scrollbar-track{background:color-mix(in srgb,var(--iron-gall) 8%,transparent);border-radius:4px}
+#panel .bp-mlist::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--gold-leaf) 65%,transparent);border-radius:4px}
+#panel .bp-mlist::-webkit-scrollbar-thumb:hover{background:var(--gold-leaf)}
+@supports not selector(::-webkit-scrollbar){#panel .bp-mlist{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--gold-leaf) 65%,transparent) color-mix(in srgb,var(--iron-gall) 8%,transparent)}}
 #panel .bp-mlist .bp-inbrief{position:sticky;top:0;z-index:1;margin:0;padding:.6rem 0 .25rem;background:var(--vellum)}
 @container (min-width:600px){#panel .bp-card{grid-template-columns:minmax(0,1fr) minmax(13rem,17rem)}#panel .bp-menu{grid-column:2;grid-row:1;margin:0;border:1px solid var(--rule);border-radius:12px}#panel .bp-mlist{position:absolute;inset:0;max-height:none;padding:0 .7rem}#panel .brief-opts{grid-column:1/-1}}
 #panel .brief-parts,#panel .bp-picks{list-style:none;margin:0;padding:0}
@@ -169374,9 +169379,10 @@ function syncBrief(){
     let k=-1; if(bounds)bounds.forEach(([a],i)=>{if(t>=a)k=i;});
     const titles=[...el.querySelectorAll('.brief-part .bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
     const own=!el.dataset.playKey, shown=el.dataset.playName||name;
-    el.querySelector('.bp-label').firstChild.textContent=own||el.dataset.playKind!=='story'?'The brief · ':'A story · ';
+    const pw=!own&&PICK_WORD[el.dataset.playKind]||['The brief · ','Audio brief'];
+    el.querySelector('.bp-label').firstChild.textContent=pw[0];
     el.querySelector('.bp-lname').textContent=shown;
-    el.querySelector('.bp-sub').textContent=`${own||el.dataset.playKind!=='story'?'Audio brief':'Story'}${d>0?' · '+clock(d):''}`;
+    el.querySelector('.bp-sub').textContent=`${pw[1]}${d>0?' · '+clock(d):''}`;
     el.querySelector('.bp-title').textContent=shown;
     el.querySelectorAll('.bp-pick').forEach(b=>{if(b.dataset.key===brief.key&&mine)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
     const ownBtn=el.querySelector('.bp-own'); if(ownBtn){if(own&&mine)ownBtn.setAttribute('aria-current','true');else ownBtn.removeAttribute('aria-current');}
@@ -169392,11 +169398,13 @@ function syncBrief(){
   }
   syncListenBar();
 }
-// The card's list, after its own brief: each person's recorded brief, then each documented story with a current
-// recording. A choice plays in the card's player; the brief's own row or parts bring the player back to the brief.
-function pickRow(key,src,name,len,kind){
-  return `<li><button type="button" class="bp-pick" data-key="${esc(key)}" data-src="${esc(src)}" data-kind="${kind}" data-name="${esc(name)}"><span class="bp-n">${PLAY_SVG}</span><span class="bp-t">${esc(name)}</span><span class="bp-len">${esc(len||'')}</span></button></li>`;
+// The card's list, after its own brief: each related tradition's and each person's recorded brief, each documented
+// story with a current recording, and a built world's legacy. A choice plays in the card's player; the brief's own row
+// or parts bring the player back to the brief.
+function pickRow(key,src,name,len,kind,row){
+  return `<li><button type="button" class="bp-pick" data-key="${esc(key)}" data-src="${esc(src)}" data-kind="${kind}" data-name="${esc(name)}"><span class="bp-n">${PLAY_SVG}</span><span class="bp-t">${esc(row||name)}</span><span class="bp-len">${esc(len||'')}</span></button></li>`;
 }
+const PICK_WORD={story:['A story · ','Story'],legacy:['The legacy · ','Legacy']};
 function probeLengths(box){
   box.querySelectorAll('.bp-pick').forEach(b=>{
     const l=b.querySelector('.bp-len'); if(l.textContent||b.dataset.probed)return;
@@ -169447,10 +169455,14 @@ function fillListenMenu(el){
   if(people.length)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">People</p><ol class="bp-picks">${people.map(e=>pickRow(`tree/${e.id}`,`audio/tree/${e.id}.mp3`,e.shortName||e.name,'','person')).join('')}</ol>`);
   probeLengths(box); adopt();
   const stories=(m.documentedStories||[]).map((st,i)=>({st,k:m.id+'-'+i}));
-  Promise.all(stories.map(x=>docStoryAudioCurrent(x.k,x.st.text))).then(ok=>{
+  const world=BUILT_WORLD_IDS.has(m.id)?builtWorldNarration(m.id).then(builtWorldPieces).catch(()=>null):null;
+  Promise.all([Promise.all(stories.map(x=>docStoryAudioCurrent(x.k,x.st.text))),world]).then(([ok,w])=>{
     if(cardKey!==key||!box.isConnected)return;
-    const rec=stories.filter((x,i)=>ok[i]);
-    if(rec.length)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">Stories</p><ol class="bp-picks">${rec.map(x=>pickRow(`story/${x.k}`,`audio/docstories/${x.k}.mp3`,x.st.title,'','story')).join('')}</ol>`);
+    const rows=stories.filter((x,i)=>ok[i]).map(x=>({key:`story/${x.k}`,src:`audio/docstories/${x.k}.mp3`,title:x.st.title}));
+    const same=t=>String(t).trim().toLowerCase();
+    if(w)w.stories.forEach(x=>{if(!rows.some(r=>r.src===x.src||same(r.title)===same(x.title)))rows.push({key:`world/${m.id}/${x.id}`,src:x.src,title:x.title});});
+    if(rows.length)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">Stories</p><ol class="bp-picks">${rows.map(x=>pickRow(x.key,x.src,x.title,'','story')).join('')}</ol>`);
+    if(w&&w.legacy)box.insertAdjacentHTML('beforeend',`<p class="bp-inbrief">Legacy</p><ol class="bp-picks">${pickRow(`world/${m.id}/legacy`,w.legacy,m.shortName||m.name,'','legacy','Legacy and today')}</ol>`);
     probeLengths(box); adopt(); syncBrief();
   });
 }
@@ -169712,24 +169724,37 @@ const BRIEF_WORLD_IDS=new Set(["alexandria-catechetical","syriac-edessa-nisibis"
 const playsWorldNarration=id=>BUILT_WORLD_IDS.has(id)&&!(BRIEF_WORLD_IDS.has(id)&&treeAudioCurrent.has(id));
 window.__orientationRenderPromise=new Promise(resolve=>{window.__orientationRenderResolve=resolve;});
 const __builtWorldCache={};
-async function fetchBuiltWorldData(censusId){
-  if(__builtWorldCache[censusId])return __builtWorldCache[censusId];
-  const res=await fetch('data/worlds/'+encodeURIComponent(censusId)+'.json');
-  if(!res.ok)throw new Error('HTTP '+res.status);
-  const json=await res.json();
-  __builtWorldCache[censusId]=json;
-  return json;
+function fetchBuiltWorldData(censusId){
+  if(!__builtWorldCache[censusId])__builtWorldCache[censusId]=fetch('data/worlds/'+encodeURIComponent(censusId)+'.json').then(res=>{
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    return res.json();
+  }).catch(err=>{delete __builtWorldCache[censusId];throw err;});
+  return __builtWorldCache[censusId];
+}
+// A built world's record and the recordings its card plays: the world tree's set when every piece of it is there,
+// otherwise the world set.
+async function builtWorldNarration(censusId){
+  const source=await fetchBuiltWorldData(censusId);
+  if(!window.OrientationRender)await window.__orientationRenderPromise;
+  await treeWorldReady;
+  const tw=treeWorldOf(censusId), compiled=tw?narratorWorld(source,tw):source;
+  const wm=tw?null:await fetch('audio/worlds/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+  const narr=window.OrientationNarrationUrls?(tw?window.OrientationNarrationUrls(tw,'audio/worlds-tree/'):window.OrientationNarrationUrls(wm[censusId],'audio/worlds/')):null;
+  return {compiled,narr};
+}
+// The recordings a built world's card plays below its brief, where the record renders them: each documented story
+// told in full that has a recording, and the legacy.
+function builtWorldPieces({compiled,narr}){
+  const o=compiled.orientation||{}, doc=(narr&&narr.documented)||{};
+  const stories=(o.documented_stories||[]).filter(s=>(s.telling||s.tellable_as)&&doc[s.story_id]).map(s=>({id:s.story_id,title:s.title||'',src:doc[s.story_id]}));
+  return {stories,legacy:o.legacy&&o.legacy.length&&narr&&narr.legacy||null};
 }
 async function loadBuiltWorldOrientation(censusId){
   const slot=document.getElementById('orient-fetch-slot');
   if(!slot)return;
   try{
-    const source=await fetchBuiltWorldData(censusId);
     const R=window.OrientationRender||await window.__orientationRenderPromise;
-    await treeWorldReady;
-    const tw=treeWorldOf(censusId), compiled=tw?narratorWorld(source,tw):source;
-    const wm=tw?null:await fetch('audio/worlds/manifest.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
-    const narr=window.OrientationNarrationUrls?(tw?window.OrientationNarrationUrls(tw,'audio/worlds-tree/'):window.OrientationNarrationUrls(wm[censusId],'audio/worlds/')):null;
+    const {compiled,narr}=await builtWorldNarration(censusId);
     const player=panelBody.querySelector('.brief[data-world-narration]'), briefCard=BRIEF_WORLD_IDS.has(censusId);
     if(player&&narr&&narr.story&&player.dataset.briefSrc!==narr.story&&!player.classList.contains('is-live'))player.dataset.briefSrc=narr.story;
     const nopts={disclosure:false,...(narr?{narration:narr}:{})};
