@@ -245,3 +245,26 @@ palestinian-church-pre-constantinian.card.json is not edited here. Each card lin
 - Lines 739 and 890 (Pamphilus jailed and tested; Pamphilus "a church elder, the great glory of the parish of Caesarea"): the same matter as 3.5.1.
 - Line 851 (the second arrival of Egyptian brethren as the occasion): the same matter as 3.7.1-2.
 - Lines 912 and 917 (confessors "collected at the copper mines"; Silvanus presiding): the same matter as 3.9.1 and 3.9.2.
+
+### The whole-text listen (Flow-Check.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Checker's words, all 33 (Recommended)". Every finding in Flow-Check.md is applied in its own words. Each result was set against its rows in Research.md and stays true; no row is dropped, no quote or rendering is changed. Finding 5 brings part 2 into line with Plan.md, "Across the brief", which opens the part on R16-R17; the earlier note under "Left after hearing it whole" that part 2 opens on Gregory no longer holds. Sentence numbers below are as the brief now stands.
+
+| Finding | Part, sentence | Before | After | Rows |
+|---|---|---|---|---|
+| 1 | 1.3.1 | The bishops of Palestine wrote to the churches about the passover, ... | Long before that, the bishops of Palestine wrote to the churches about the passover, ... | R1, R2 (the letter in Victor's time, from about 189; the persecution of 303 told just before) |
+| 2 | 1.7.1 | At Caesarea, Eusebius says, the bishop Agapius, who followed Theotecnus, cared for all the poor with a generous hand. | At Caesarea, Eusebius says, the bishop Agapius, whom he knew, cared for all the poor with a generous hand. | R106 ("Him too we know to have labored diligently"); the row stays |
+| 3 | 2.6.1 | In the persecution a defense of Origen was addressed to the confessors, ... | Later, in a time of persecution, a defense of Origen was addressed to the confessors, ... | R52 ("Praefatio ad Confessores ad metalla Palaestinae damnatos"; in the persecution) |
+| 4 | 3.6.1 | Meanwhile, at Caesarea, Paul, a condemned man, prayed aloud ... | Meanwhile, Paul, a condemned man, prayed aloud ... | R74 (Caesarea, held by "at Caesarea" in 3.5.1 just before) |
+| 5 | 2.1.1-4 (moved from 2.3.1-4) | Paragraph 3 of part 2, after the Gregory paragraphs: "On an earlier stay at Caesarea, before Origen had settled there or been ordained an elder of the church, the bishops of that country asked him to explain the Scriptures to the people in public." ... "Demetrius, bishop of Alexandria, objected that laymen had never before preached in front of bishops." | Paragraph 1 of part 2: "On a first stay at Caesarea, before Origen had settled there or been ordained an elder of the church, the bishops of Palestine asked him to explain the Scriptures to the people in public." ... "Demetrius, bishop of Alexandria, Origen's own city, objected that laymen had never before preached in front of bishops." 2.1.2 and 2.1.4 unchanged. | R16 ("the bishops of the church in that country", that country being Palestine; Origen's first stay, before his ordination), R22, R17, R18, R21 ("Origen removed from Alexandria"; R21 added to 2.1.3) |
+| 5 | 2.2.1-4, 2.3.1-4 | The Gregory paragraphs as paragraphs 1 and 2 | The same words, now paragraphs 2 and 3 | R46, R23, R21, R47, R49, R50, R51 |
+
+The sentence table above is renumbered for part 2 (paragraphs 1 to 3), and its Sentence opens column follows the changed openings of 1.3.1, 2.1.1, 2.1.3, 2.6.1 and 3.6.1.
+
+The script after these changes: no hard limit broken. New looks from these words: 2.1.1 is 34 words and 2.6.1 is 32; 1.3.1 is 27; and "the bishops of Palestine" is listed as a phrase used again in part 2 (part 1 has it in 1.3.1). Each is the checker's wording as Mark chose it.
+
+Card lines whose wording now differs from the brief (the card is not edited here):
+
+- Line 308 (Origen's first stay): "The bishops of that country asked him to preach ..."; the brief now says "the bishops of Palestine" and "On a first stay". The card line is accurate, with Palestine named in its sentence before.
+- Line 314 (Demetrius's objection): "Demetrius, bishop of Alexandria, wrote that ..."; the brief now adds "Origen's own city". The card line is accurate.
+- Line 540 (Agapius): "Eusebius says Agapius succeeded Theotecnus ..."; the brief now gives "whom he knew" and no longer names Theotecnus. The card line is accurate to R106.

@@ -127,3 +127,7 @@ With changes 1 and 2, the Quotations note above that two entries await blind sec
 - No British spelling is on the card. "Worshippers" is the brief's spelling.
 - `presbyter` stays in the Latin title of Fausset's Novatian, a modern work's own title, and in the lines on Arius and his fellow presbyters, which the brief does not tell.
 - `longDescription`: the Entry fields instruction (the three parts as `modalist-monarchianism.brief.txt` has them) stands; that file now holds the mended parts.
+
+## 2026-12-08 — In step with the whole-text listen
+
+- After Zephyrinus died, about 217: "from fear of him" is now "because he feared Hippolytus", as the brief now says (part 3, 3.6.3; R26, "from apprehension of me"). The card's later line already names Hippolytus.

@@ -214,3 +214,29 @@ The skeptic seat's repeat 15 (`Tradition-Briefs/Batch-Seat.md`), mended under Ma
 #### Card touches
 
 None. The card words these lines its own way (`bardaisanite-current.card.json`: "urged Bardaisan to deny that he was a Christian"; "Ephrem quotes Bardaisan as saying that a cause arose by chance, and the wind was driven against the fire"); no changed sentence appears on it as it now stands. The card was not edited.
+
+### The whole-text listen (Flow-Check.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Checker's words, all 33 (Recommended)." Flow-Check.md holds 11 findings; all 11 are applied in the checker's words. Each was set against its rows first; none makes a sentence false or loses a row. No sentence moved or split, so the numbering stands.
+
+| Finding | Before | After | Rows |
+|---|---|---|---|
+| 1. 1.4.2: "He" heard as Eusebius | He wrote dialogues against the followers of Marcion and of other teachers, ... | Bardaisan, he says, wrote dialogues against the followers of Marcion and of other teachers, ... | R69, R70 |
+| 2. 1.6.1: "His" heard as Valentinus's | His followers sang. | Bardaisan's followers sang. | R58, R90 |
+| 3. 2.1.2: "lately ... late" | Avida, lately joined to Bardaisan's pupils at Edessa late in the second century, ... | Avida, newly joined to Bardaisan's pupils at Edessa late in the second century, ... (R5: "but lately joined the disciples and is a recent inquirer") | R5, R8 |
+| 4. 2.2.2-3: "that way" points to nothing | ... and turned to speak to those who did believe. | ... and turned to speak to those who did believe, on why God had not made people unable to do wrong. (The dialogue: "I will speak to you who do believe, concerning this matter about which he asks", `anf08…xml` 67984; "How is it that God did not so make us that we should not sin", 68007-68008; the question as R3 gives it.) | R8, R3 (added) |
+| 5. 2.6.1: "they" has no circle to stand for | Nature governs everyone alike, they said, ... | Nature governs everyone alike, his circle said, ... | R15 |
+| 6. 2.8.1: "Their proof" heard as proof of the new world | Their proof was the laws that each people made for itself with the freedom God gave it. | Their proof of freedom was the laws that each people made for itself with the freedom God gave it. (R17: laws made "in the exercise of that freedom which was given them by God") | R17 |
+| 7. 3.1.3: "them" has no referent | Ephrem, a church singer who fought them in the mid-300s, heard a prayer in it. | Ephrem, a church singer who fought Bardaisan's followers in the mid-300s, heard a prayer in it. | R30 |
+| 8. 3.4.2-3: two "X, he said, Y" back to back | The power of God's first Word, he said, stayed in all created things and made everything. | The power of God's first Word stayed in all created things and made everything. ("Their teacher taught" and 3.4.2's "he said" carry it.) | R34 |
+| 9. 3.6.2: "he says" heard as Bardaisan | In Ephrem's own day, he says, Bardaisan's followers ... | In his own day, Ephrem says, Bardaisan's followers ... | R64 |
+| 10. 3.9.1: "Ephrem says Bardaisan" twice | Ephrem says Bardaisan made a hundred and fifty psalms, ... | Bardaisan, Ephrem says, made a hundred and fifty psalms, ... | R58 |
+| 11. 3.9.2: "fitted ... fitted" | ... first fitted Syriac to meters, a set beat for each line of a poem. | ... first set Syriac to meters, a set beat for each line of a poem. (The Do not say list's own wording: "his son Harmonius first set Syriac to meters".) | R74 |
+
+#### Card touches
+
+The card was not edited. Card lines in `bardaisanite-current.card.json` whose wording now differs from the brief:
+
+- The Avida dialogue line ends "turns to speak to those who do believe."; the brief now adds what he spoke on (finding 4).
+- The Avida line "Avida, who has lately joined Bardaisan's pupils"; the brief now says "newly joined" (finding 3). The card keeps R5's own word.
+- The Sozomen line "was the first to put his native tongue to meters and musical laws"; the brief now says "first set Syriac to meters" (finding 11). The card already differed from "fitted".
