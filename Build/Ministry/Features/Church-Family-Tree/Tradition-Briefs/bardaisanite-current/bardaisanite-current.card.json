@@ -1,0 +1,1192 @@
+{
+ "shortDescription": "In Edessa, in what is now southeastern Turkey, the pupils of the Christian teacher Bardaisan taught that God made people free, so that nature and the stars do not rule what they choose, and they sang the songs of his school. Ephrem answered them in prose and in song, and the story of Bishop Rabbula's life says he pulled down their meeting house in the early 400s and baptized them; Bardaisanites is the tree's own name for them, and Ephrem called them Daisanites.",
+ "briefSources": [
+  {
+   "title": "Prose Refutations of Mani, Marcion and Bardaisan, in English",
+   "author": "Ephrem the Syrian",
+   "file": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt"
+  },
+  {
+   "title": "Hymn against Heresies 53, in English, in the introduction to Ephrem",
+   "author": "Ephrem the Syrian",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
+  },
+  {
+   "title": "Hymns against Heresies, in Latin",
+   "author": "Ephrem the Syrian",
+   "file": "cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt"
+  },
+  {
+   "title": "Nau's gathering, in Latin, of the old witnesses on Bardaisan: Hymns against Heresies 22 and 55, the Life of Rabbula, Philoxenus, Jacob of Edessa, George, bishop of the Arabs, Elias of Nisibis, Epiphanius in Petau's Latin, and the dialogue",
+   "author": "Ephrem the Syrian, the Life of Rabbula and others",
+   "file": "cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt"
+  },
+  {
+   "title": "Church History, Book 4, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, Book 3, in English",
+   "author": "Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "Chronicle of Edessa, in English",
+   "file": "cic/texts/chronicle-of-edessa_cowper.txt"
+  },
+  {
+   "title": "Panarion 56, in Greek",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "The Chronicle to 724 and the Chronicle to 846, in Latin",
+   "file": "cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Compendium of Heretical Fables I.22, in Greek with a Latin translation",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt"
+  },
+  {
+   "title": "Panarion 56, in Greek with a Latin translation",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt"
+  },
+  {
+   "title": "Church History IV.26, Letter 146 and Lives of Illustrious Men 33, in English",
+   "author": "Theodoret of Cyrrhus and Jerome",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Refutation of All Heresies VI and VII, in English",
+   "author": "Hippolytus of Rome",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Book of the Laws of Countries, the dialogue on fate, in English; the Clementine Recognitions, in English",
+   "author": "The dialogue's narrator, Philip, a pupil of Bardaisan",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+  },
+  {
+   "title": "Preparation for the Gospel VI.10, in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt"
+  },
+  {
+   "title": "Preparation for the Gospel VI.10, in Greek",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt"
+  },
+  {
+   "title": "On the Styx and On Abstinence IV.17, in Latin, in a collection of Armenian historians",
+   "author": "Porphyry",
+   "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt"
+  },
+  {
+   "title": "Against Jovinian II.14, in English",
+   "author": "Jerome",
+   "file": "cic/texts/npnf206_jerome-principal-works.xml"
+  },
+  {
+   "title": "Letter 70, to Magnus, in Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt"
+  },
+  {
+   "title": "On Heresies 35, in Latin",
+   "author": "Augustine",
+   "file": "cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt"
+  },
+  {
+   "title": "Confession of faith, in the Discourses, in English",
+   "author": "Philoxenus of Mabbug",
+   "file": "cic/texts/philoxenus-of-mabbug_discourses_budge1894.txt"
+  },
+  {
+   "title": "Lives of the Eastern Saints, in English",
+   "author": "John of Ephesus",
+   "file": "cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt"
+  },
+  {
+   "title": "The Fihrist on the Daisaniya, in German",
+   "author": "Ibn al-Nadim",
+   "file": "cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt"
+  },
+  {
+   "title": "The Chronology of Ancient Nations, in English",
+   "author": "al-Biruni",
+   "file": "cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt"
+  },
+  {
+   "title": "Chronicle VI.6, in French",
+   "author": "Michael the Syrian",
+   "file": "cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt"
+  },
+  {
+   "title": "History of Saint Ephrem, in French, printed with the Cause of the Foundation of the Schools",
+   "file": "cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "The 100s and early 200s",
+   "headline": "Bardaisan is born and lives at Edessa; the chronicles and writers place him in different years",
+   "lines": [
+    {
+     "when": "the year 465 of the Greeks, about 154",
+     "text": "The Chronicle of Edessa records that Bardaisan was born in the year 465, in the month Tammuz, on the eleventh day.",
+     "reference": "Chronicle of Edessa 6, cic/texts/chronicle-of-edessa_cowper.txt line 49; the Chronicle counts years of the Greeks (line 34); the year 154 is worked out by taking 311 from 465, the translator's rule (line 390)",
+     "note": "The Chronicle ends in the year 540 (line 36), so it is a much later source. The next three lines give other years.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "the year 465 of the Greeks, about 154",
+     "text": "The Chronicle to 846 says that then Tatian the deceiver and Bar Daisan the Syrian appeared, and that this was the year 465.",
+     "reference": "Chronicle to 846, in Chabot's Latin, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 10711-10712; the year 154 is worked out by taking 311 from 465, the rule of the Chronicle of Edessa's translator (cic/texts/chronicle-of-edessa_cowper.txt line 390)",
+     "note": "Held in Latin. It says he appeared in that year; the Chronicle of Edessa says he was born in it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "the year 445 of the Greeks, about 134",
+     "text": "Elias of Nisibis, in the tenth century, writes that Bardaisan was born on the eleventh of Tammuz in the year 445.",
+     "reference": "Elias of Nisibis, as Nau reports him, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47694-47695",
+     "note": "Held only as Nau reports Elias in one line, with the year 134 beside it. The day is the one the Chronicle of Edessa gives.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "the year 479 of the Greeks, about 168",
+     "text": "The Chronicle to 724 says that in the year 479 Bar Daisan became known, and that he spread the teaching of Valentinus.",
+     "reference": "Chronicle to 724, in Chabot's Latin, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 8731-8732; the year 168 is worked out by taking 311 from 479",
+     "note": "Held in Latin. The scan prints the year with a damaged figure, read here as 479. The Chronicle to 724 says he spread Valentinus's teaching, where Eusebius and Jerome say he turned against it.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "in the reign of Marcus Aurelius",
+     "text": "Jerome's Chronicle enters, under the reign of Marcus Aurelius, that Bardaisan, the leader of another heresy, becomes known.",
+     "reference": "Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43062-43064",
+     "note": "Jerome writes about 380. Marcus Aurelius reigned from 161 to 180, which is Widely Accepted."
+    },
+    {
+     "when": "in the reign of Marcus Aurelius",
+     "text": "Eusebius sets Bardaisan in Mesopotamia in the same reign, when heresies were abounding in the region between the rivers.",
+     "reference": "Eusebius, Church History IV.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26526-26636",
+     "note": "Eusebius writes in Caesarea in Palestine in the early 300s."
+    },
+    {
+     "when": "in the time of Marcus Verus",
+     "text": "Theodoret says Bardaisan, a Syrian born at Edessa, flourished in the time of Marcus Verus Caesar, and that they say he cut away much of Valentinus's fables.",
+     "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29764-29766 (Latin)",
+     "note": "Held in Migne's Latin. Theodoret gives the cutting away as what they say."
+    },
+    {
+     "when": "in the time of Antoninus Verus",
+     "text": "Epiphanius says Bardaisan was a close friend of Abgar, ruler of the Edessenes, whom he calls a most holy man; that he acted with him in everything and shared his learning; and that after Abgar's death he lived on to the time of Antoninus Caesar, not Pius but Verus.",
+     "reference": "Epiphanius, Panarion 56, cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 11633-11638 (Latin); Greek in cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26333-26336",
+     "note": "Epiphanius writes from Cyprus about 375 and gives no year. The scan prints several words of the Latin with a wrong letter."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says Bardaisan argued at length against an astrologer, Abida, against fate.",
+     "reference": "Epiphanius, Panarion 56, cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 11633-11638 (Latin); Greek in cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26411-26413",
+     "note": "The newcomer in the dialogue is named Avida. No old source says Abida and Avida are one man."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius writes that Bardaisan, from whom the sect of the Bardesianists arose, was by birth from Mesopotamia, of the people living in the city of Edessa. He says Bardaisan came out of the holy church of God and was learned in two languages, Greek and the Syrians' own.",
+     "reference": "Epiphanius, Panarion 56, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26325-26331 (Greek)",
+     "note": "Epiphanius gives no date. The scan prints the sect's name with one wrong letter (Βαρδησιαγιστῶν for Βαρδησιανιστῶν)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius, in Petau's Latin as Nau quotes it, says that when Apollonius, a companion of the emperor Antoninus, urged Bardaisan to deny that he was a Christian, he would not give way, and was almost counted among the confessors of the faith.",
+     "reference": "Epiphanius, Panarion 56, in Petau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 46748-46750",
+     "note": "Held only as Nau quotes Petau's Latin. A confessor is one who kept the faith under threat."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Bardaisan was at first a follower of Valentinus, but afterward rejected his teaching and refuted most of his fictions. He adds that Bardaisan did not entirely wash off the filth of the old heresy.",
+     "reference": "Eusebius, Church History IV.30.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26652-26657",
+     "note": "The judgment is Eusebius's own. Epiphanius, below, says Bardaisan began in the church and fell in with the Valentinians later.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome writes that Bardaisan was at first a follower of Valentinus and afterward his opponent, and himself founded a new heresy. He says Bardaisan has the reputation among the Syrians of a brilliant genius, vehement in argument.",
+     "reference": "Jerome, Lives of Illustrious Men 33, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40139-40143",
+     "note": "Jerome writes in Bethlehem in 392 and follows Eusebius here.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius says the man was adorned with the finest gifts until, by an unhappy fate, he fell into error. When he joined the Valentinians, Epiphanius says, he drew from them a deadly poison and weed, did away with the rising of the dead, and so set up a heresy of his own. He says Bardaisan uses the books of the Law and the Prophets, the Old and New Testaments, and some apocryphal books as well.",
+     "reference": "Epiphanius, Panarion 56, cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt lines 11644-11646, 11764-11769 (Latin); Greek in cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 26485-26503",
+     "note": "Epiphanius's judgment. He says Bardaisan began sound and fell later; Eusebius and Jerome say he began with Valentinus and turned against him.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "Early 200s",
+   "headline": "At Rome, Hippolytus names a Bardaisan among the eastern followers of Valentinus, and a Marcionite writes to a Bardaisan",
+   "witness": "Hippolytus, a writer at Rome in the early 200s, far from Edessa",
+   "lines": [
+    {
+     "when": "early 200s",
+     "text": "Hippolytus says the Orientals, of whom Axionicus is one, and Bardesianes, hold that the body of the Savior was spiritual.",
+     "reference": "Hippolytus, Refutation of All Heresies VI.35, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 9657-9663",
+     "note": "Hippolytus's text reads Ardesianes or Bardesianes. He files the man among the Valentinians, against Eusebius.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "early 200s",
+     "text": "Hippolytus says that Prepon, a Marcionite, set out his teaching in a work addressed to Bardesanes, an Armenian.",
+     "reference": "Hippolytus, Refutation of All Heresies VII.31, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 12055-12060",
+     "note": "Hippolytus calls the man an Armenian; the other old writers place Bardaisan at Edessa."
+    }
+   ]
+  },
+  {
+   "when": "Bardaisan's lifetime or soon after",
+   "headline": "The dialogue: Bardaisan answers a newcomer at Shemashgram's house, on freedom, nature and fate",
+   "witness": "The Book of the Laws of Countries, told by Philip, one of Bardaisan's pupils. It has no date of its own, and the lines read here do not say who wrote it.",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "The Book of the Laws of Countries, a dialogue, begins with its narrator telling of a visit to a brother named Shemashgram, where Bardaisan came and found them. Bardaisan calls the narrator his son Philip.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67908-67913, 68878-68880",
+     "note": "No other source records the gathering. The lines read here do not say who wrote the dialogue."
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan asks his pupils, as it was his habit to do whenever he found them talking, what they were saying, so that he could talk it over with them.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67916-67920"
+    },
+    {
+     "when": "date unknown",
+     "text": "Avida, who has lately joined Bardaisan's pupils and is a recent inquirer, has asked why God, if he is one and made people and wants them to do as they are commanded, did not make people unable to do wrong.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67922-67926, 67960-67962",
+     "note": "Avida says he asked his friends because he was too bashful to ask Bardaisan."
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan tells Avida that teachers are asked questions and do not themselves ask them, and that it is a good thing for a man to know how to ask.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67942-67943",
+     "note": "This comes before Avida says he cannot believe unless he is convinced."
+    },
+    {
+     "when": "date unknown",
+     "text": "Avida says his friends tell him to believe and he will then be able to know everything, but that he cannot believe unless he is convinced. Bardaisan answers that Avida is unwilling to believe, like many who have no faith, and turns to speak to those who do believe.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 67975-67986"
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan says that if people had been made unable to do wrong they would not belong to themselves but would be the tool of whoever moved them, like a harp another person plays.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68008-68013; Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 50122-50126"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says God in his goodness chose not to make people so, and by freedom raised them above many of his creatures, and even made them equal with the angels.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68021-68023"
+    },
+    {
+     "when": "date unknown",
+     "text": "The commands set before people are only two: to keep from every wrong they would not want done to themselves, and to do the right they would be glad to have done to them.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68129-68134"
+    },
+    {
+     "when": "date unknown",
+     "text": "Even someone poor, sick, old or disabled can keep from these wrongs, and can love, bless, speak the truth and pray for everyone he knows. One who is well can also support the sick and weak with his strength.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68140-68151"
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan says it is easier to do good than to keep from evil, because the good comes from a person's own self.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68196-68199"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that in matters of the mind people do what they choose, as free people do, and that some who were once loose and drunken became pure and sober when good counsel reached them.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68271-68274, 68292-68296"
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan tells Philip and Baryama that he knows the people called Chaldeans, the star-readers, and others fond of their clever learning, as he once was himself.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68337-68342",
+     "note": "No other old source says he was once a star-reader."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says people are governed by nature all alike, by fate each differently, and by their freedom each as he chooses. Fate was what the stars were believed to settle.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68441-68443"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says freedom can be seen defeating and crushing fate, though not in everything.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68557-68559"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Greek that Eusebius copied, the speaker says a person's freedom is slave to nothing, and that if he ever chooses to be a slave, that too is part of his freedom.",
+     "reference": "Dialogue as Eusebius copied it, Preparation for the Gospel VI.10, cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt lines 18003-18005"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says people made laws for themselves in their various countries with the freedom God gave them.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68608-68610"
+    },
+    {
+     "when": "date unknown",
+     "text": "Philip tells Bardaisan that the astrologers say the earth is split into seven zones. Bardaisan answers that they made this up as a trick to spread error, since in every zone many different laws are found.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68872-68883"
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan lists peoples whose customs differ under the same stars, among them the Seres, Brahmans, Persians, Parthians, Britons, Greeks, Romans and Gauls. He says fate does not hinder the Edessans from cultivating chastity.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68846-68860",
+     "note": "The dialogue gives chastity as one custom among many; it does not say what the custom was."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says kings who take lands that were not theirs abolish the laws in force there, and that it was only yesterday that the Romans took Arabia and did away with its old laws, above all the circumcision its people practiced.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68915-68924",
+     "note": "This is the dialogue's example for Arabia; it says nothing of other lands."
+    },
+    {
+     "when": "date unknown",
+     "text": "He says that in Syria and at Edessa men used to castrate themselves for the goddess Tharatha, and that when King Abgar became a believer he ordered the hand cut off anyone who did so; from that day no one does so at Edessa.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68959-68965",
+     "note": "The dialogue gives only the name Abgar. The held sources of the Edessa entry differ on which Abgar believed, and when.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christ planted a new people in every land, who are all called by the one name of Christ. On the first day of the week they meet together, and on certain days they go without food.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68966-68976; Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 53781-53789, 53825",
+     "note": "The printed English reads \"on the days of the readings\"; Nau's Latin reads on appointed days, with the words broken across lines in the scan. Which days is unclear.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Christian men in Gaul do not marry men, nor those in Parthia take two wives, and at Edessa they do not kill their wives or sisters who have sinned, but withdraw from them and leave them to the judgment of God. The laws of the countries do not hinder them from obeying the law of Christ.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68976-68991"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says sickness and health, riches and poverty, which lie outside a person's freedom, come to Christians wherever they are.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68992-68994"
+    },
+    {
+     "when": "date unknown",
+     "text": "In the Greek that Eusebius copied, the speaker says those who hold these opinions have arisen in multitudes in every nation and region and, though many, are called by one name. Their birth under the stars does not force them to do the evils their teacher forbade, but they bear sickness, poverty, suffering and reputed disgrace.",
+     "reference": "Dialogue as Eusebius copied it, Preparation for the Gospel VI.10, cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt lines 18335-18339, 18350-18351; Greek, cic/texts/eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt lines 29110-29113, 29140-29144",
+     "note": "The Greek copy lacks the line on meeting on the first day of the week."
+    },
+    {
+     "when": "date unknown",
+     "text": "Bardaisan says a time is coming when the urge to harm, still left in the beings that harmed one another before the world was made, will end. When the new world is set up, every evil stirring will stop, and there will be quiet and peace.",
+     "reference": "Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69023-69030"
+    },
+    {
+     "when": "date unknown",
+     "text": "A note added after the dialogue says that Bardaisan, an aged man, wrote in a certain work on how the luminaries of heaven come together, and that he computed there to show that the world would stand only six thousand years.",
+     "reference": "Note added to the Book of the Laws of Countries, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 69036-69037, 69067-69069",
+     "note": "The note is in a later hand."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown",
+   "headline": "Bardaisan's own words and writings, kept by Ephrem in the middle 300s",
+   "witness": "Ephrem, Prose Refutations, who quotes Bardaisan in order to answer him",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Ephrem heads one refutation Against the Discourse Called Of Domnus, which he says Bardaisan composed against the Platonists.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1352"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes Bardaisan, in the work Of Domnus, saying that if a perfume or a voice reaches us, we all equally perceive it; and that light, like a male, sows perception in the eye. He says Bardaisan went astray in saying that notions are audible.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 1440, 1485, 1491",
+     "note": "Ephrem quotes the sayings in order to answer them."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says the Bardesanists have not even heard that philosophers have, and that Bardaisan places length and breadth in the measuring of Space, when he says that space has been measured so that it holds so much.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1406",
+     "note": "The printed sentence breaks off at the gap. Ephrem quotes the saying on space in order to answer it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says Bardaisan held that the names of the months were not given for nothing but as hidden meanings, and that he began his count from the first Teshri.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 2494-2498"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes Bardaisan as saying that a cause arose by chance, and the wind was driven against the fire.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 660",
+     "note": "Ephrem quotes only this line on how the mixing of the first things began."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes Bardaisan on the first things: the light is white, the fire red, the wind blue and the water green, and everything that exists has its own power, color and look.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2500"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes Bardaisan as saying that the power of the first Word, which stayed in created things, makes everything.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2488"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says Bardaisan nevertheless said of the Law that it was given by God, and that he said of the moon that it is an earth and a womb, filled from a high overflow that floods those below. Ephrem says the Architect of the body is God, not the foolish Governors, as Bardaisan said.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 495, 927, 1549",
+     "note": "Ephrem's report of Bardaisan's teaching. The Governors are the planets, thought of as rulers."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes Bardaisan asking why our Lord, who was raised, did not raise all bodies, so that as their undoing came through Adam, their remaking would come through him. Ephrem also quotes Bardaisan as saying the life our Lord brought is that he taught the truth, went up, and brought the souls across into the Kingdom.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 2090, 2106"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says that Bardaisan declares the body would turn to dust even without Adam's sin, and that he erred in supposing it was souls that our Lord raised up.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 1940, 2122",
+     "note": "Ephrem's charge."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says Bardaisan, whom he calls the teacher of Mani, said the soul was made and fixed of seven parts.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 428",
+     "note": "Ephrem's report. Mani is told in his own entry."
+    }
+   ]
+  },
+  {
+   "when": "The later 200s",
+   "headline": "Porphyry keeps Bardaisan's account of India, from Indian envoys who met him in Syria",
+   "witness": "Porphyry, a pagan philosopher writing in Greek, who says Bardaisan lived in his grandfathers' time",
+   "lines": [
+    {
+     "when": "when the emperor Antoninus came down from Emesa into Syria",
+     "text": "Porphyry says that Indians who met Bardaisan, a man of Mesopotamia, at the time when the emperor Antoninus came down from Emesa into Syria, told him, and he set it down in writing, that there is still among the Indians a lake they call the lake of testing.",
+     "reference": "Porphyry, On the Styx, in Langlois's Latin, cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt lines 10342-10346",
+     "note": "Porphyry gives no year. Held in Latin."
+    },
+    {
+     "when": "date unknown",
+     "text": "In India, Porphyry reports, a man accused of a crime who denies it is brought to the lake, and Brahmans ask whether he will undergo the water. If he refuses they send him back as guilty. If he agrees, he and his accusers go into the water, so that the accusers too are tested for false charges. The lake is no deeper than the knees. The innocent man crosses without fear; the guilty man, a little way in, sinks to his head. The Brahmans pull him out alive, hand him back to those who brought him, and order him punished, with no sentence of death.",
+     "reference": "Porphyry, On the Styx, in Langlois's Latin, cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt lines 10346-10366",
+     "note": "Porphyry's report of Bardaisan's account. He says this seldom happens, because no one dares deny the deed in the face of the test."
+    },
+    {
+     "when": "date unknown",
+     "text": "Porphyry says that Bardaisan writes of a cave on a very high mountain, near the middle of the earth, with a statue in it ten or twelve cubits high. It stands upright with its hands stretched out in the form of a cross. The right side of its face is a man's and the left a woman's, and the sun is carved on its right breast and the moon on its left.",
+     "reference": "Porphyry, On the Styx, in Langlois's Latin, cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt lines 10366-10378",
+     "note": "Porphyry says he gives Bardaisan's own words. Held in Latin."
+    },
+    {
+     "when": "date unknown",
+     "text": "Porphyry says the wise men of India have two parties, the Brahmans, who receive their wisdom by descent as a priesthood is received, and the Samanaeans, who are chosen from any who wish to give themselves to it. He says he has their way of life from Bardaisan the Babylonian, who lived in his grandfathers' time and talked with the Indians who had been sent with Dandamis to Caesar.",
+     "reference": "Porphyry, On Abstinence IV.17, in Langlois's Latin, cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt lines 10605-10613",
+     "note": "Held in Latin. Porphyry's retelling of Bardaisan's account."
+    }
+   ]
+  },
+  {
+   "when": "Early 300s",
+   "headline": "Eusebius copies the dialogue in Greek and tells of Bardaisan's works and his pupils",
+   "witness": "Eusebius of Caesarea, a Greek bishop, an outsider writing about a century after Bardaisan",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Bardaisan, a skilled debater in Syriac, the language of Edessa, composed dialogues against the followers of Marcion and against others, and wrote many other works in his own language. He says Bardaisan's pupils, of whom he had very many, translated these works from Syriac into Greek.",
+     "reference": "Eusebius, Church History IV.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26633-26639; the Greek for pupils is in the translator's note, lines 26637-26638"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius lists, among Bardaisan's works, his most able dialogue On Fate, addressed to Antoninus, and other works which, they say, he wrote on the occasion of the persecution that arose at that time.",
+     "reference": "Eusebius, Church History IV.30.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26642-26646",
+     "note": "Eusebius gives the other works as report. No year is given for the persecution."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius, in his Preparation for the Gospel, brings in a long extract of the dialogue from a man he calls a Syrian by birth who had pursued his inquiries to the highest point of Chaldean science. He gives the man's name as Bardesanes and says it is recorded in his dialogues with his companions that he spoke as follows.",
+     "reference": "Eusebius, Preparation for the Gospel VI.10, cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt lines 17928-17933",
+     "note": "The extract is in Greek. Eusebius does not say whose Greek it is."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, before the middle 300s",
+   "headline": "Songs, hymns and meters: the old writers give them to Bardaisan and to his son Harmonius",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Ephrem writes that Bardaisan made hymns and joined them to tunes, and composed psalms, which are songs for worship, bringing in new melodies. He says Bardaisan mixed poison with sweetness for the simple, looked to David to be adorned with his beauty, and likewise composed 150 psalms.",
+     "reference": "Ephrem, Hymn against Heresies 53, in Gwynn's English, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 11241-11247; Benedictus's Latin, cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt lines 116904-116921",
+     "note": "Ephrem's charge. He gives the songs to Bardaisan himself; Sozomen and Theodoret, below, give them to his son."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem says that in Bardaisan's caves there were voices and songs, and that with the harmony of songs he corrupted the young.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 46814-46815",
+     "note": "Ephrem's charge, held only in Latin."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes a line from a hymn of Bardaisan's son that calls on Teshri, the first month, mother of the year, to bring forth another Teshri. He says it is about the Mother of Life, asked to bear a daughter like herself, and that Bardaisan himself spoke of Teshri and Marheshwan, the month after it.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2498; the Syriac in Latin letters, lines 2682-2683",
+     "note": "Ephrem's reading of the line; the son is not named in his words."
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes lines of the school's hymns: the spirit says to her daughter, let her who was born next after you be a daughter to me and a sister to you; and a question, when shall we see your wedding feast and look on the young girl you set on your knees and praised.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47317-47318, 47367-47368",
+     "note": "Held only in Latin. Nau notes that the Latin translator did not understand the Syriac, and that the first line may read the daughter of your thigh shall be my daughter and your sister (lines 47382-47387). Nau says the lines give no fixed sense (line 47342).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Ephrem quotes a hidden verse of the woman who says, My God and my King, why have you left me, and says it says that her God and Lord has left her alone. He also quotes that the seat of delights is the one whose gates opened to the Mother at the command of the one who rules.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47322-47323, 47339, 47397",
+     "note": "Held only in Latin."
+    },
+    {
+     "when": "date unknown",
+     "text": "Sozomen writes that learned men once flourished in Osrhoene, among them Bardaisan, who devised what he calls a heresy named for him, and his son Harmonius. He says it is related that Harmonius was deeply versed in Greek learning and was the first to put his native tongue to meters and musical laws, the beat and pattern of verse.",
+     "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32079-32087",
+     "note": "Sozomen's report; he writes in the 400s and says it is related. The Greek of this book is not held; Hartranft's English is read."
+    },
+    {
+     "when": "date unknown",
+     "text": "Sozomen says Harmonius gave these verses to the choirs, and that the Syrians still often sing the same melodies, though not Harmonius's own words. He says Harmonius, not wholly free of his father's errors, held opinions from the Greek philosophers on the soul, on how the body comes to be and passes away, and on rebirth, and put some of them into his songs.",
+     "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32087-32094"
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret writes that Harmonius, the son of Bardaisan, composed songs and, by mixing sweetness of melody with his impiety, beguiled the hearers and led them to their destruction.",
+     "reference": "Theodoret, Church History IV.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 15057-15063",
+     "note": "Theodoret's judgment of the songs, in his own words."
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret writes in his Compendium that they say Harmonius, Bardaisan's son, learned Greek at Athens, and that he wrote much in Syriac.",
+     "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29770-29772 (Latin)",
+     "note": "Theodoret gives it as what they say; Athens is told only here."
+    }
+   ]
+  },
+  {
+   "when": "The middle 300s",
+   "headline": "Ephrem writes against the school at Edessa and sets the church's songs to its meters",
+   "witness": "Ephrem, an opponent who writes in prose and verse; Sozomen and Theodoret, later outsiders, tell how he answered their songs",
+   "lines": [
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem writes against Bardaisan's teaching in his Prose Refutations. He asks the party of Bardaisan what supports the light and heavy beings Bardaisan places in empty space, and at the end of a long argument says the School of Bardaisan cannot go on inventing from his principles.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 606-609, 2504",
+     "note": "Ephrem's charge. The second passage stands in a discourse headed Against Mani (lines 2399-2400), where he argues against Bardaisan (lines 2494-2504)."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem asks that the party of Bardaisan be asked about the Entities he speaks of, and says that greater are the praises Bardaisan gave to Space than those he gave to the God in the midst of Space.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 608, 983",
+     "note": "Ephrem's charge. The Entities are the first things the world was made from."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says some of their wise men, the hidden ones, say subtly that there are other atoms, of reason, of power and of intention, three other Entities sent from the Lord of All upon the primal darkness.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 2488",
+     "note": "Ephrem's report of the school in his own day, not a saying of Bardaisan's."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says that what Bardaisan makes five Entities, Mani makes from a single essence, and that Mani, unable to find another way out, entered by the door Bardaisan opened.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 917, 923",
+     "note": "Ephrem's charge. More of this is told under Manichaeism."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem mocks Bardaisan as unable to prevent the dew that dropped on his bed, and asks his followers to give the signs and wonders Bardaisan did.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 628",
+     "note": "Ephrem's mockery. His wording is hard to read in the printed English."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says that he who prays with the Manichaeans prays with Satan, he who prays with the Marcionites with Legion, and he who prays with the followers of Bardaisan with Beelzebub.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 1205",
+     "note": "Mitchell marks the readings Marcionites and followers of Bardaisan as unsure."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says the teaching of Mani comes from the party of Marcion and Valentinus and Bardaisan, and that Mani is the last of all, the dregs.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 959",
+     "note": "Ephrem's charge. More of this is told under Manichaeism."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem calls Bardaisan the teacher of Mani, and speaks of the school of Bardaisan and Mani.",
+     "reference": "Ephrem, Prose Refutations, cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt lines 428, 2454",
+     "note": "Ephrem's charge. Mani is told on its own page."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem tells his hearers to ask Bardaisan's followers why they took their name from Bardaisan, since the apostle taught many nations and marked none with his own name. He asks whether to be called Christians or Daisanites, which he calls rotten tares, weeds sown among the wheat.",
+     "reference": "Ephrem, Hymn against Heresies 22, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 46984-46991, 47017-47018 (Latin); cic/texts/ephraim_opera-syriace-latine-t2-sermones-adversus-haereses-syr-lat_benedictus1740.txt lines 104210-104216, 104274-104278",
+     "note": "Ephrem's charge, held only in Latin. Daisanites is the Latin's form of the name. The Latin first asks whether it is better to be called a Christian or a Marcionite."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says Bardaisan put his own brand on his flock and called it his own.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt line 47004",
+     "note": "Ephrem's charge, held only in Latin. He ties the name Daisanite to the river Daisan at Edessa (lines 46944-46946)."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem asks his hearers to pray for Bardaisan's pupils, that they rave no more. He says they say, as children do, that something flowed down from the Father of Life, and that the Mother conceived a hidden son and bore him, and he was called the son of the living.",
+     "reference": "Ephrem, Hymn against Heresies 55, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47350-47353 (Latin)",
+     "note": "Ephrem's report, held only in Latin; the sense of these lines is uncertain."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem also says to pray for Bardaisan, who went over to paganism.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47427-47428",
+     "note": "Ephrem's words, held only in Latin."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says Bardaisan looked at the sun and the moon and pictured the one as mother and the other as father, and praised many with the words, Glory to you, lords.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47421-47423",
+     "note": "Ephrem's charge, held only in Latin."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says it is their custom to watch the motions of the heavenly bodies and to count the moments of the hours, and that they eagerly pore over harmful books.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47072-47076",
+     "note": "Ephrem's charge against the followers of his own day, held only in Latin."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says they taught that our bodies were put together by what they call the evil principle and that bodies will never rise after their fall, and that the soul comes from the Seven, the seven planets as they counted them. He also says Bardaisan rejected the Paradise the Holy One planted and praised another, and that they declared they had received the law of Moses.",
+     "reference": "Ephrem, Hymn against Heresies, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47402, 47412-47413, 47476-47478",
+     "note": "Ephrem's charges, held only in Latin."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Ephrem says he chanced upon a book of Bardaisan and was troubled for an hour, because it cuts the body off from its resurrection, and that Bardaisan counts that a gain.",
+     "reference": "Ephrem, Nisibene Hymn 51, in Gwynn's English, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 11200-11223",
+     "note": "Ephrem's words, held in Gwynn's English."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Sozomen writes that when Ephrem saw the Syrians charmed by the beauty of the words and the melody, he feared they would take in the same opinions. Though he had no Greek learning, he studied the meters of Harmonius and composed similar poems in line with the church's teaching. Sozomen says that from then on the Syrians sang Ephrem's odes by the law of the ode Harmonius had set.",
+     "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32094-32103",
+     "note": "Sozomen writes in the 440s and gives it as report. He does not say the songs were Bardaisan's own."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Theodoret writes that Ephrem adopted the music of the songs but set it to piety, and so gave the hearers great delight and a healing medicine. He says these songs are still used to enliven the festivals of the martyrs.",
+     "reference": "Theodoret, Church History IV.26, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 15063-15066",
+     "note": "Theodoret's report, about 450. It is not clear whether these songs are Harmonius's or Ephrem's."
+    },
+    {
+     "when": "the middle 300s",
+     "text": "Theodoret says in his Compendium that Ephrem the Syrian, a most famous man, refuted the error of both Bardaisan and Harmonius with vigor.",
+     "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29772-29774 (Latin)",
+     "note": "Held in Migne's Latin."
+    }
+   ]
+  },
+  {
+   "when": "The late 300s and the 400s",
+   "headline": "Greek and Latin writers read their works, name them, and list their errors",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Jerome writes that Bardaisan's followers translated his work On Persecution from Syriac into Greek, and that if so much force and brilliance appears in the translation, the original must have had more.",
+     "reference": "Jerome, Lives of Illustrious Men 33, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40146-40150",
+     "note": "Jerome writes in Bethlehem in 392."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says Bardaisan, a Babylonian, divides the wise men of India into two classes, the Brahmans and the Samanaeans, who support themselves on fruit from trees on the banks of the Ganges or on rice or flour.",
+     "reference": "Jerome, Against Jovinian II.14, cic/texts/npnf206_jerome-principal-works.xml lines 38387-38393",
+     "note": "Jerome writes in Bethlehem in the 390s and draws on Bardaisan's account of India."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome lists Bardaisan with Melito of Sardis, Apollinaris of Hierapolis, Dionysius of Corinth, Tatian and Irenaeus, who set out in many volumes the origins of each heresy and from which philosophers' teaching it flowed.",
+     "reference": "Jerome, Letter 70, to Magnus, cic/texts/jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt lines 35351-35359 (Latin)",
+     "note": "Jerome writes in the 390s."
+    },
+    {
+     "when": "date unknown",
+     "text": "A Christian romance, the Clementine Recognitions, in Rufinus's Latin, gives an argument and an example, the laws of the Seres, that are the dialogue's.",
+     "reference": "Clementine Recognitions IX.19, cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 18334-18341; the dialogue's own example is at lines 68616-68624",
+     "note": "The editor's note says these chapters rework the dialogue (lines 18279-18281). Which text borrowed from which is argued by modern editors."
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret writes in his Compendium of Heretical Fables that Bardaisan wrote much in Syriac, which certain others put into Greek, and that he himself came on Bardaisan's books against fate and against the heresy of Marcion.",
+     "reference": "Theodoret, Compendium of Heretical Fables I.22, cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt lines 29766-29770 (Latin)",
+     "note": "Held in Migne's Latin; the Greek is not read here."
+    },
+    {
+     "when": "date unknown",
+     "text": "Augustine lists the Bardesanistae, named for a Bardesanes who, he says, is reported to have been at first distinguished in the teaching of Christ, but afterward fell, though not in every way, into the heresy of Valentinus.",
+     "reference": "Augustine, On Heresies 35, cic/texts/augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt lines 1692-1695, 1713",
+     "note": "The scan reads Bardesanistae as BanpzsaNISTE, and the sentence breaks across a page of notes; line 1713 ends it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Theodoret writes that Bardaisan, Harmonius and their following accept the conception of the Virgin and the birth, but deny that God the Word took anything from the Virgin.",
+     "reference": "Theodoret, Letter 146, to the monks of Constantinople, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 35059-35063",
+     "note": "Theodoret's charge, in the mid-400s."
+    }
+   ]
+  },
+  {
+   "when": "The early 400s",
+   "headline": "Rabbula, bishop of Edessa, pulls down the school's meeting house and baptizes its people",
+   "witness": "The Life of Rabbula, written after his death to praise him; the Chronicle of Edessa, set down in the 540s, gives the years",
+   "lines": [
+    {
+     "when": "about 412, the year 723",
+     "text": "The Chronicle of Edessa records that in the year 723 Rabbula became bishop in Edessa.",
+     "reference": "Chronicle of Edessa 51, cic/texts/chronicle-of-edessa_cowper.txt line 145; the year is worked out by taking 311 from 723, the translator's rule (line 390)",
+     "note": "The entry names no month, so 411 is also possible by the same rule."
+    },
+    {
+     "when": "date unknown",
+     "text": "The story of Rabbula's life says Bardaisan's evil teaching flourished at Edessa above all, until Rabbula fought it and overcame it. It calls Bardaisan accursed and says that, by the cunning and sweetness of his song, he had drawn to himself all the leading men of the city, and used them as a strong wall.",
+     "reference": "Life of Rabbula, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47786-47790",
+     "note": "The Life praises its hero and is held only in Latin; it gives the teaching no content beyond calling it evil."
+    },
+    {
+     "when": "date unknown",
+     "text": "The story says that with a peaceful and kind voice Rabbula pulled down the meeting house of the Bardaisanites to its foundations, carried all its furnishings into his own church, and took even the stones for his own use. It says that, as for the people, he was wholly set on persuading them gently and bringing them under him peacefully.",
+     "reference": "Life of Rabbula, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47808-47811",
+     "note": "The Life's own words, written in praise of Rabbula. It gives no year for these acts."
+    },
+    {
+     "when": "date unknown",
+     "text": "The story says Rabbula brought them back to the firm truth of the Church of the Apostles, so that they refuted and condemned their error. Then, it says, he baptized them in Christ.",
+     "reference": "Life of Rabbula, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47811-47812",
+     "note": "The scan reads revicerent; revincerent, refuted, is the sense. The Life gives no reason for the baptism."
+    },
+    {
+     "when": "about 435, the year 746",
+     "text": "The Chronicle of Edessa records that in the year 746 Rabbula, bishop of Edessa, departed from the world on the eighth of Ab.",
+     "reference": "Chronicle of Edessa 59, cic/texts/chronicle-of-edessa_cowper.txt line 161; the year is worked out by taking 311 from 746, the translator's rule (line 390)"
+    }
+   ]
+  },
+  {
+   "when": "About 500",
+   "headline": "Philoxenus says the disciples still praise Bardaisan, and charges them over Christ's body",
+   "witness": "Philoxenus of Mabbug, an opponent, writing in Syria",
+   "lines": [
+    {
+     "when": "about 500",
+     "text": "Philoxenus says to a correspondent, You did not mention your teacher Bardaisan, who was famous for his patience and his answers to everyone, as his disciples proclaim.",
+     "reference": "Philoxenus, a letter, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47728-47729",
+     "note": "Held only in Latin."
+    },
+    {
+     "when": "about 500",
+     "text": "In his list of heresies about Christ's body, Philoxenus says Bar-daisan and another say that the Word brought down a body from heaven, and that the Word's becoming a human being did not take place of Mary.",
+     "reference": "Philoxenus, confession of faith, in Budge's English, cic/texts/philoxenus-of-mabbug_discourses_budge1894.txt lines 1574-1577",
+     "note": "Philoxenus's charge. The other name is marked as unsure in the English."
+    }
+   ]
+  },
+  {
+   "when": "The 500s",
+   "headline": "In Persia, John of Ephesus says the teaching was carried from Edessa, and a bishop writes against its followers",
+   "witness": "John of Ephesus, a Syriac Orthodox bishop writing of his own time, an opponent",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "John of Ephesus says that Marcion and Bar Daisan had been much spread in Persia because there was once a school of Persians at Edessa; being keen inquirers, the Persians were trained in the teachings of Bar Daisan and of Marcion, and carried this evil plant down and planted it in that country.",
+     "reference": "John of Ephesus, Lives of the Eastern Saints, cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt lines 7965-7971",
+     "note": "John's report. More of this is told under the Persian Church of the East (early)."
+    },
+    {
+     "when": "the early 500s",
+     "text": "John says that Simeon, a bishop in Persia, wrote treatises and carried on proceedings against heretics, Nestorians and Manichees and followers of Bar Daisan and Eutychians.",
+     "reference": "John of Ephesus, Lives of the Eastern Saints, cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt lines 8876-8877",
+     "note": "John's report. More of this is told under the Persian Church of the East (early)."
+    }
+   ]
+  },
+  {
+   "when": "About 700",
+   "headline": "A man of Bardaisan's school is known at Edessa, and George reports the disciples' star-reckoning",
+   "lines": [
+    {
+     "when": "date unknown, recorded about 700",
+     "text": "A passage given under the name of Jacob of Edessa passes on the witness of a learned man of Harran who argued hard for fate. It says he argued against a learned man of Edessa from Bardaisan's school, who attacked fate and wanted to overturn it by things that happen naturally on earth.",
+     "reference": "Passage under Jacob of Edessa's name, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47836-47841",
+     "note": "Held only in Latin. The lines read give no date for the debate. Jacob of Edessa wrote about 700."
+    },
+    {
+     "when": "about 700",
+     "text": "Nau notes that George, bishop of the Arabs, has a text of Bardaisan on the course of the planets and the end of the world. George says that, as Bardaisan's disciples say, the rising of Aries is twenty degrees and of Taurus, which rises more slantwise, twenty-four.",
+     "reference": "George, bishop of the Arabs, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47887-47902",
+     "note": "George's report, held only in Latin. He was an outsider to the school."
+    }
+   ]
+  },
+  {
+   "when": "The 900s and later",
+   "headline": "Later writers know communities called after Bardaisan, far from Edessa, a teaching of light and darkness, and Ephrem's struggle with the school",
+   "lines": [
+    {
+     "when": "the 900s",
+     "text": "The Fihrist of Ibn al-Nadim, at Baghdad, says the followers of Ibn Daisan used to live in the marsh districts, and that communities of them are also found scattered in China and Khorasan, with no known meeting place or house of worship.",
+     "reference": "Ibn al-Nadim, the Fihrist, in Flügel's German, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 8284-8287",
+     "note": "The writer is a Muslim outsider. More of this is told under Manichaeism."
+    },
+    {
+     "when": "the 900s",
+     "text": "The Fihrist says the Daisaniya split into two sects over how light was mixed with darkness.",
+     "reference": "Ibn al-Nadim, the Fihrist, in Flügel's German, cic/texts/mani_mani-seine-lehre-und-seine-schriften-fihrist-deu-ara_fluegel1862.txt lines 8262-8263"
+    },
+    {
+     "when": "about 1000",
+     "text": "Al-Biruni says every one of the sects of Marcion and of Bardesanes has a gospel of its own, which in some parts differs from the Gospels he has named. He says Ibn Daisan held that the Light of God was residing in his own heart, and that the difference did not go so far as to separate them and their followers from the bulk of the Christians, nor were their gospels different from the Christians' in all matters.",
+     "reference": "Al-Biruni, The Chronology of Ancient Nations, in Sachau's English, cic/texts/biruni_chronology-of-ancient-nations_sachau1879.txt lines 2087-2089, 29039-29044",
+     "note": "The writer is a Muslim scholar writing about 800 years after Bardaisan."
+    },
+    {
+     "when": "the 1100s",
+     "text": "Al-Shahrastani says Bardaisan's followers take two first principles, Light and Darkness: Light does good by purpose and free choice; Darkness does evil by nature and under force.",
+     "reference": "Al-Shahrastani, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 48400-48402",
+     "note": "Held only in Nau's Latin. The writer is a Muslim outsider."
+    },
+    {
+     "when": "the twelfth century",
+     "text": "Michael the Syrian tells of Harmonius, the son of Bardaisan, who composed songs mixed with his impiety and drew many people toward destruction by the pleasing language of these songs. He says that Ephrem borrowed their arrangement and measure and made hymns full of piety.",
+     "reference": "Michael the Syrian, Chronicle, in Chabot's French, cic/texts/michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt lines 60630, 60695-60702",
+     "note": "A much later source; it tells the account much as Theodoret does."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Syriac Life of Ephrem, written long after him, says that when Ephrem came to Edessa he found heresies of every kind there, above all Bardaisan's, and that against the hours and motions of the planets he set up daughters vowed to God and taught them hymns.",
+     "reference": "Life of Ephrem, in Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47576-47581",
+     "note": "A later telling, held only in Latin. More of this is told under Ephrem the Syrian."
+    },
+    {
+     "when": "date unknown",
+     "text": "The same Life gives curses on those who say that rain and dew come from the stars: a curse on the man and the woman who say so, and on the house where it is affirmed.",
+     "reference": "Life of Ephrem, in Gwynn's English, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 11265-11282; Nau's Latin, cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt lines 47584-47597",
+     "note": "A later telling of Ephrem's time. More of this is told under Ephrem the Syrian."
+    },
+    {
+     "when": "date unknown",
+     "text": "A late East Syrian chronicle says that Saint Ephrem went on to Edessa and fought the Arian heresy, the heresy of Bardaisan, which it calls the Daisaniya, and the other heretics.",
+     "reference": "History of Saint Ephrem, in Scher's French, cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt lines 15880-15882",
+     "note": "A late telling."
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "Whose songs they were. Ephrem gives the hymns and the 150 psalms to Bardaisan, and the Teshri hymn to his son, whom he does not name. Sozomen and Theodoret give the songs to the son, Harmonius. (Ephrem: Hymn 53, Gwynn's English, lines 11241-11247; Prose Refutations, line 2498. Sozomen, lines 32085-32094. Theodoret, lines 15057-15063.)",
+  "What the songs taught. Sozomen says Harmonius put into his songs Greek ideas about the soul, about how the body comes to be and passes away, and about rebirth. Ephrem says the Teshri hymn is about the Mother of Life, asked to bear a daughter like herself, and that Bardaisan's pupils say something came down from the Father of Life and the Mother bore a hidden son. Each is a hostile writer's report, and the school's own words come down only in Ephrem's quotations. The Latin of the last passage is hard to read, and its sense is uncertain. (Sozomen, lines 32090-32094; Prose Refutations, line 2498; Nau, lines 47342-47353, 47382.)",
+  "The songs of their gatherings. Ephrem repeats a song in which a woman laments that her God and Lord has left her alone, and says the poet dressed it in Christ's words from the cross. Benedictus's Latin says such songs were sung among them in secret gatherings; Nau's Latin says only their hidden song. The words are uncertain, and this card does not tell them as the record. (Nau, lines 47396-47400; Benedictus, lines 117740-117747.)",
+  "Whether Bardaisan followed Valentinus. Eusebius and Jerome say he was at first a follower of Valentinus and then turned against him. Theodoret says they say he cut away much of Valentinus's fables. Epiphanius says he began well, came out of the holy church of God, and fell in with the Valentinians later. Augustine says he was reported to have been at first distinguished in the teaching of Christ, and later fell, though not in every way, into the heresy of Valentinus. The Chronicle to 724 says he spread the teaching of Valentinus, and Hippolytus, writing at Rome in the early 200s, counts a Bardesianes among the eastern followers of Valentinus. Ephrem names Valentinus beside Bardaisan only in a list. (Eusebius, lines 26652-26656; Jerome, lines 40139-40143; Theodoret, Compendium, lines 29764-29766; Epiphanius, Holl, lines 26325-26331, and Oehler, lines 11644-11646; Augustine, lines 1692-1695, 1713; Chronicle to 724, lines 8731-8732; Hippolytus, lines 9657-9663; Ephrem, Prose Refutations, line 959.)",
+  "When Bardaisan lived. The Chronicle of Edessa gives his birth in the year 465 of the Greeks, about 154, and the Chronicle to 846 has him appear in the same year. Elias of Nisibis, as Nau reports him, gives 445, about 134. The Chronicle to 724 has him become known in the year 479, about 168. Eusebius and Jerome place him in the reign of Marcus Aurelius, Theodoret in the time of Marcus Verus, and Epiphanius says he lived on into the time of Antoninus Verus. No old source dates the dialogue. The Chronicle of Edessa was set down in the 540s, long after. (Chronicle of Edessa, lines 36, 49, 390; Chronicle to 846, lines 10711-10712; Nau, lines 47694-47695; Chronicle to 724, lines 8731-8732; Eusebius, line 26526; Jerome, Chronicle, lines 43062-43064; Theodoret, Compendium, lines 29764-29766; Epiphanius, Oehler, lines 11633-11638.)",
+  "Who wrote the Life of Rabbula. The passage held here praises Rabbula and does not say who wrote it. It is held only in Latin. (Nau, lines 47786-47812.)",
+  "Why Rabbula baptized them. The Life says only that he baptized them in Christ after they had condemned their error. (Nau, lines 47811-47812.)",
+  "Whether the school ended at Edessa under Rabbula. The Life gives no year and does not say the school ended. The Chronicle of Edessa gives Rabbula's years as bishop, from about 412 to about 435. About 500 Philoxenus says the disciples still praised Bardaisan, and about 700 Jacob of Edessa calls a man of Edessa a man of Bardaisan's school. The Fihrist, in the 900s, knows communities of Daisanites far from Edessa. No old source shows one unbroken, organized school across those centuries. (Nau, lines 47786-47812, 47728-47729, 47838-47842; Chronicle of Edessa, lines 145, 161; Fihrist, lines 8284-8287.)",
+  "A later man of the school. A passage under Jacob of Edessa's name tells of a learned man of Edessa from Bardaisan's school who argued against fate. It gives no date for the debate and is held only in Latin. (Nau, lines 47836-47841.)",
+  "Marinus the Bardaisanite. A dialogue On the Right Faith in God, which went out under Origen's name, has a speaker Marinus, called a Bardaisanite, who holds that a person is soul alone and that the body is the soul's chain. The dialogue is not held here; only a note in an edition of Origen tells of it, so what Marinus said is not told here as the record. (Migne's Origen, lines 78233-78240.)",
+  "Who wrote the Book of the Laws of Countries. The dialogue names its narrator Philip, and the lines read here do not say who wrote it. (Book of the Laws of Countries, lines 67908-67913, 68878-68880.)",
+  "The gathering at Shemashgram's house. The visit is the dialogue's own setting, as Philip tells it. No other source records the conversation. (Book of the Laws of Countries, lines 67908-67913.)",
+  "Which days the Christians fasted. The dialogue says they met on the first day of the week and went without food on certain days. The printed English reads on the days of the readings, and its note says the reading comes from a change to the Syriac and that what is meant is not clear. Nau's Latin reads on appointed days. (Book of the Laws of Countries, lines 68966-68976; Nau, lines 53781-53789, 53825.)",
+  "The hymn lines. The lines of the school's hymns survive only as Ephrem chose and framed them, most of them held only in Latin or English. The Teshri line is held also in a printed transliteration of the Syriac. What the Teshri line means is Ephrem's reading, and no hymn survives whole. (Prose Refutations, lines 2498, 2680-2686; Nau, lines 47317-47397.)",
+  "The line on the daughter. Ephrem quotes a hymn line in which the spirit speaks to her daughter. Nau notes that the Latin translator did not understand the Syriac, and that the line may read the daughter of your thigh shall be my daughter and your sister. (Nau, lines 47367-47368, 47382-47387.)",
+  "Praying with the followers of Bardaisan. Ephrem likens prayer with them to prayer with Beelzebub. Mitchell marks the reading followers of Bardaisan as unsure, and the Marcionites beside it. (Prose Refutations, line 1205.)",
+  "Abida and Avida. Epiphanius names an astrologer, Abida, whom Bardaisan argued against. The newcomer in the dialogue is named Avida. No old source says they are one man. (Epiphanius, Oehler, lines 11633-11638; Book of the Laws of Countries, lines 67960-67962.)",
+  "Harmonius at Athens. Theodoret says they say Harmonius learned Greek at Athens. Sozomen says only that it is related that Harmonius was deeply versed in Greek learning. (Theodoret, Compendium, lines 29770-29772; Sozomen, lines 32085-32087.)",
+  "Whose melodies the Syrians sang. Sozomen says the Syrians still often sang, not the precise copies by Harmonius, but the same melodies, and that from Ephrem's time they sang Ephrem's odes by the law of the ode Harmonius set. Theodoret says Ephrem adopted the music of the songs and set it to piety, and that these songs are still used at the festivals of the martyrs; it is not clear whether these songs are Harmonius's or Ephrem's. (Sozomen, lines 32085-32103; Theodoret, lines 15057-15066.)",
+  "Edessa's chastity. The dialogue says fate does not hinder the Edessans from cultivating chastity, among the customs of other peoples. It does not say what the custom was. (Book of the Laws of Countries, lines 68846-68860.)",
+  "What Bardaisan taught of the rising of the dead. In his own words, as Ephrem quotes him, the life our Lord brought is that he taught the truth, went up, and brought the souls across into the Kingdom. Ephrem charges that he held our Lord raised souls and not bodies, and Epiphanius that he did away with the rising of the dead. (Prose Refutations, lines 2090, 2106, 2122; Epiphanius, Oehler, lines 11644-11646.)",
+  "How the world's mixing began. Ephrem quotes Bardaisan as saying that a cause arose by chance and the wind was driven against the fire, and elsewhere that the power of God's first Word, which stayed in created things, makes everything. Ephrem quotes no more on how the mixing began. (Prose Refutations, lines 660, 2488.)"
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Wherever we are, we all bear Christ's one name: Christians. On one day, the first of the week, we meet together.",
+   "printed": "wherever we are, we are all called after the one name of Christ—Christians.  On one day, the first of the week, we assemble ourselves together",
+   "work": "Bardaisan's circle, Book of the Laws of Countries, told by Philip, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "68968-68970",
+   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 53781-53789, 53825). The Syriac is unreadable in the scan held, and Eusebius's Greek copy lacks these words. The quote stops before the fasting line, where the English (the days of the readings) and the Latin (appointed days) differ."
+  },
+  {
+   "modern": "Are you to be called a Christian, or a Daisanite weed?",
+   "printed": "Dicine Christianum an Desanitam zizaniam?",
+   "work": "Ephrem the Syrian, Hymn against Heresies 22, in Nau's Latin",
+   "file": "cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+   "lines": "47017-47018",
+   "uncertain": "Rendered from the Latin as Nau prints it. The Syriac of Ephrem's hymn is unreadable in the scan held. The Latin first asks whether it is better and more fitting to be called a Christian or a Marcionite. Daisanite is the Latin's form of the name."
+  },
+  {
+   "modern": "But I cannot believe unless I am convinced.",
+   "printed": "But for my part, I cannot believe unless I be convinced.",
+   "work": "Avida, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "67976-67977",
+   "uncertain": "Rendered from Pratten's English. The Syriac is not held in readable form."
+  },
+  {
+   "modern": "If people had been made that way, they would not belong to themselves. They would be a tool in the hand of whoever moved them.",
+   "printed": "if man had been made so, he would not have belonged to himself, but would have been the instrument of him that moved him",
+   "work": "Bardaisan, in the Book of the Laws of Countries, tr. B. P. Pratten (Ante-Nicene Fathers, vol. 8)",
+   "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+   "lines": "68008-68010",
+   "uncertain": "Rendered from Pratten's English, checked against Nau's Latin (lines 50122-50126). The Syriac is unreadable in the scan held."
+  },
+  {
+   "modern": "They bear sickness, poverty, suffering, and what is counted as disgrace.",
+   "printed": "practise the evils forbidden by their teacher, but they submit to sickness and poverty and sufferings and reputed infamies.",
+   "work": "Bardaisan's circle, the dialogue as Eusebius copied it, Preparation for the Gospel VI.10, tr. E. H. Gifford",
+   "file": "cic/texts/eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+   "lines": "18350-18351",
+   "original": "νόσω δὲ καὶ πενίᾳ kai πάθεσι kai ταῖς νομι-",
+   "originalFile": "cic/texts/eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt",
+   "originalLines": "29142",
+   "uncertain": "Rendered from the Greek. The scan prints kai for καί and breaks the last words across lines with a line of noise between, so the Greek is given only as far as νομι-. It reads νομιζομέναις ἀτιμίαις, reputed disgraces, which the brief renders what is counted as disgrace; Gifford's English reads reputed infamies."
+  },
+  {
+   "modern": "O Teshri, mother of the year, bring forth for us another Teshri.",
+   "printed": "O TESHRI, Mother of the year, Produce for us another TESHRI",
+   "work": "Ephrem the Syrian, Prose Refutations, quoting a hymn of Bardaisan's son, tr. C. W. Mitchell",
+   "file": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt",
+   "lines": "2498",
+   "original": "O Teshri, 'emma dshaqqa, 'audled lan Teshri hreqa.",
+   "originalFile": "cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt",
+   "originalLines": "2682-2683",
+   "uncertain": "Rendered from Mitchell's English. The Syriac is held only as F. C. Burkitt's transliteration into Latin letters, which his own English (lines 2685-2686) renders as the same line. Mitchell's Produce is set as bring forth, since produce in its modern sense means to manufacture.",
+   "secondReading": "same"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Eusebius: Church History (Nicene and Post-Nicene Fathers, second series, vol. 1)",
+   "author": "Arthur Cushman McGiffert (tr.)",
+   "year": "1890",
+   "note": "The English of Church History IV.30, with the translator's note giving the Greek for pupils."
+  },
+  {
+   "title": "Socrates and Sozomenus: Ecclesiastical Histories (Nicene and Post-Nicene Fathers, second series, vol. 2)",
+   "author": "Chester D. Hartranft (tr.)",
+   "year": "1890",
+   "note": "The English of Sozomen's Church History III.16, on Harmonius and Ephrem."
+  },
+  {
+   "title": "Theodoret, Jerome, Gennadius and Rufinus: Historical Writings (Nicene and Post-Nicene Fathers, second series, vol. 3)",
+   "author": "Blomfield Jackson (tr.)",
+   "year": "1892",
+   "note": "The English of Theodoret's Church History IV.26 and Letter 146, and of Jerome's Lives of Illustrious Men 33."
+  },
+  {
+   "title": "Gregory the Great (II), Ephraim Syrus, Aphrahat (Nicene and Post-Nicene Fathers, second series, vol. 13)",
+   "author": "John Gwynn",
+   "year": "1898",
+   "note": "Gwynn's introduction to Ephrem, with his English of lines from Hymn against Heresies 53."
+  },
+  {
+   "title": "S. Ephraim's Prose Refutations of Mani, Marcion, and Bardaisan",
+   "author": "C. W. Mitchell (tr.), with A. A. Bevan and F. C. Burkitt",
+   "year": "1912 and 1921",
+   "publisher": "Williams and Norgate, London, for the Text and Translation Society",
+   "note": "Mitchell's English of the Prose Refutations, with Burkitt's introduction to volume II, whose notes give the Syriac of the Teshri line in Latin letters."
+  },
+  {
+   "title": "Sancti patris nostri Ephraem Syri Opera omnia, tomus secundus",
+   "author": "Petrus Benedictus (ed. and Latin tr.)",
+   "year": "1740",
+   "publisher": "Typographia Pontificia Vaticana, Rome",
+   "note": "Ephrem's Hymns against Heresies, Syriac with a Latin translation."
+  },
+  {
+   "title": "Patrologia Syriaca, pars prima, tomus secundus",
+   "author": "François Nau (ed. and Latin tr.)",
+   "year": "1907",
+   "publisher": "Firmin-Didot, Paris",
+   "note": "Nau's gathering, in Latin, of the old witnesses on Bardaisan: Ephrem's Hymns 22 and 55, the Life of Rabbula and the passage under Jacob of Edessa's name."
+  },
+  {
+   "title": "Selections from the Syriac, No. 1: The Chronicle of Edessa",
+   "author": "B. H. Cowper (tr.)",
+   "note": "Cowper's English of the Chronicle of Edessa, with his notes on its dating by the era of the Greeks."
+  },
+  {
+   "title": "Chronique de Michel le Syrien, tome premier",
+   "author": "Jean-Baptiste Chabot (ed. and French tr.)",
+   "year": "1899",
+   "publisher": "Ernest Leroux, Paris",
+   "note": "Chabot's French of Michael the Syrian's chronicle, books I to VII."
+  },
+  {
+   "title": "Epiphanius (Ancoratus und Panarion), zweiter Band: Panarion haer. 34-64",
+   "author": "Karl Holl (ed.)",
+   "year": "1922",
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "The Greek of Panarion 56, on Bardaisan and the Bardesianists."
+  },
+  {
+   "title": "Patrologiae cursus completus, series Graeca, tomus 83: Theodoretus Cyrensis, Opera omnia, tomus quartus",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1864",
+   "note": "Theodoret's Compendium of Heretical Fables, with a Latin translation, I.22."
+  },
+  {
+   "title": "Patrologiae cursus completus, series Latina, tomus 42",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1886",
+   "note": "Augustine's On Heresies, section 35, in Latin."
+  },
+  {
+   "title": "Patrologiae cursus completus, series Graeca, tomus 17: Origenis opera omnia, tomus VII",
+   "author": "J.-P. Migne (ed.)",
+   "year": "1857",
+   "publisher": "Petit-Montrouge, Paris",
+   "note": "Includes Huet's Origeniana; a note there tells of Marinus the Bardaisanite in the dialogue On the Right Faith in God."
+  },
+  {
+   "title": "The Twelve Patriarchs, Excerpts and Epistles, The Clementia, Apocrypha, Decretals, Memoirs of Edessa and Syriac Documents, Remains of the First Age (Ante-Nicene Fathers, vol. 8)",
+   "author": "B. P. Pratten (tr.)",
+   "note": "The English of the Book of the Laws of Countries."
+  },
+  {
+   "title": "Eusebius: Preparation for the Gospel, books 1 to 9, Greek and English",
+   "author": "E. H. Gifford (ed. and tr.)",
+   "year": "1903",
+   "note": "The Greek and the English of Preparation for the Gospel VI.10, where Eusebius copies the dialogue on fate."
+  },
+  {
+   "title": "Eusebii Chronici canones, in Jerome's Latin",
+   "author": "J. K. Fotheringham (ed.)",
+   "year": "1923",
+   "note": "Jerome's Latin of Eusebius's Chronicle, with its entry for Bardaisan."
+  },
+  {
+   "title": "Epiphanius, Panarion haer. 48-69, in Corpus haereseologicum, volume 2, second part",
+   "author": "Franz Oehler (ed.)",
+   "year": "1860",
+   "note": "The Greek of Panarion 56 with a Latin translation, clearer than the scan of Holl's edition."
+  },
+  {
+   "title": "The Refutation of All Heresies (Ante-Nicene Fathers, vol. 5)",
+   "author": "J. H. MacMahon (tr.)",
+   "note": "The English of Hippolytus's Refutation VI.35 and VII.31."
+  },
+  {
+   "title": "Chronica minora, pars prior, Latin version",
+   "author": "I. Guidi (ed.); J.-B. Chabot (Latin tr.)",
+   "year": "1903",
+   "note": "The Latin of the Syriac Chronicle to 724 and Chronicle to 846."
+  },
+  {
+   "title": "Lives of the Eastern Saints, by John of Ephesus",
+   "author": "E. W. Brooks (tr.)",
+   "year": "1923",
+   "note": "The English of John of Ephesus on the Persian school at Edessa and on the bishop Simeon."
+  },
+  {
+   "title": "The Discourses of Philoxenus, Bishop of Mabbogh",
+   "author": "E. A. Wallis Budge (tr.)",
+   "year": "1894",
+   "note": "The English of Philoxenus's confession of faith, with his list of heresies on Christ's body."
+  },
+  {
+   "title": "Mani, seine Lehre und seine Schriften",
+   "author": "Gustav Flügel (ed. and tr.)",
+   "year": "1862",
+   "note": "The Fihrist's passages on Mani and on the Daisaniya, in Arabic with a German translation."
+  },
+  {
+   "title": "The Chronology of Ancient Nations",
+   "author": "C. Edward Sachau (tr.)",
+   "year": "1879",
+   "note": "The English of al-Biruni's passages on the gospels of the sects and on Ibn Daisan."
+  },
+  {
+   "title": "Collection des historiens anciens et modernes de l'Arménie, volumes 1 and 2",
+   "author": "Victor Langlois (ed. and tr.)",
+   "year": "1867 and 1869",
+   "note": "The Latin of Porphyry's On the Styx and On Abstinence IV.17, printed beside the Greek."
+  },
+  {
+   "title": "La Cause de la fondation des écoles, with the History of Saint Ephrem (Patrologia Orientalis, volume 4)",
+   "author": "Addai Scher (ed. and tr.)",
+   "year": "1908",
+   "note": "The French of the History of Saint Ephrem, a late East Syrian chronicle."
+  },
+  {
+   "title": "Sancti Eusebii Hieronymi Epistulae, part 1: letters 1 to 70 (Corpus Scriptorum Ecclesiasticorum Latinorum, volume 54)",
+   "author": "Isidor Hilberg (ed.)",
+   "year": "1910",
+   "note": "The Latin of Jerome's Letter 70, to Magnus."
+  },
+  {
+   "title": "Jerome: Principal Works (Nicene and Post-Nicene Fathers, second series, vol. 6)",
+   "author": "W. H. Fremantle (tr.)",
+   "note": "The English of Jerome's Against Jovinian II.14."
+  }
+ ],
+ "relationsSummary": "Ephrem argued against Bardaisan's followers in prose and, Sozomen says, answered their songs with songs in the same meters. The story of Bishop Rabbula's life says he later pulled down their meeting house at Edessa and baptized them.",
+ "connections": [
+  {
+   "text": "Tharatha, the goddess for whom men gave up their manhood, and the king Abgar's ban on it at Edessa, as the dialogue tells it.",
+   "entry": "syriac-edessa-nisibis"
+  },
+  {
+   "text": "Ephrem's later Life: his curses on those who taught that rain and dew come from the stars; the women vowed to God who taught hymns against the planets; and his songs on their music at the martyrs' feasts.",
+   "entry": "ephrem-the-syrian"
+  },
+  {
+   "text": "Ephrem's charge that Bardaisan taught Mani, and that Mani went in by the door Bardaisan opened.",
+   "entry": "manichaeism"
+  },
+  {
+   "text": "Prepon the Marcionite's work addressed to Bardaisan.",
+   "entry": "marcion-marcionism"
+  },
+  {
+   "text": "Hippolytus filing Bardaisan among the eastern followers of Valentinus.",
+   "entry": "valentinian-and-other-gnostic-christianities"
+  },
+  {
+   "text": "The teaching carried into Persia, and Simeon's writing against it.",
+   "entry": "persian-church-of-the-east-early"
+  },
+  {
+   "text": "Rabbula's own life and his dealings with the city's dissenters, past what the brief tells. Not yet on the tree."
+  },
+  {
+   "text": "The teaching in depth: atoms of reason, power and intention; sight, space and notions; the Governors; the Law; the soul from the Seven; the body and its rising; the moon; the other paradise; the Word and the Virgin. Not yet on the tree."
+  }
+ ],
+ "entryFields": {
+  "why": "The Bardaisanites were the pupils of Bardaisan, a Christian teacher of Edessa in the later 100s, and the people who kept his name after him. Their songs come down mostly in Ephrem's quotations, from the prose and hymns in which he argued against them. The story of Bishop Rabbula's life says he later pulled down their meeting house at Edessa and baptized them.",
+  "sourcing": "Through opponents and one disputed survival. The Book of the Laws of Countries preserves his voice at second hand, told by his pupil Philip; everything else comes through Ephrem's Prose Refutations and Hymns against Heresies, which quote him at length in order to answer him, and through Eusebius, Sozomen, Theodoret and the story of Rabbula's life.",
+  "floorNote": "The creedal question is genuinely open. Ephrem treats Bardaisan as a heretic and names Valentinus beside him in a list; the Chronicle to 724 says he spread Valentinus's teaching, and Eusebius and Jerome say he followed Valentinus and then turned against him. But he was a baptized member of the Edessene church who wrote against Marcion, and how far his cosmology - of primordial entities, of fate and the stars - actually crosses the creedal line is a question the old sources do not settle. The question remains open, not answered.",
+  "legacy, paragraph 2": "The story of Rabbula's life says Rabbula pulled down the community's meeting house, brought its people back to the church and baptized them. Jacob of Edessa, about 700, records a man of Harran who argued about fate with Vologes of Edessa, whom he calls an eloquent man of Bardaisan's school. Eusebius says Bardaisan's pupils put his works into Greek.",
+  "voices[0]": "Bardaisan of Edessa - courtier, philosopher and opponent of Marcion; Ephrem says he made hymns, and Sozomen says his son Harmonius first set Syriac to meters",
+  "documentedStories[0].when": "later 100s",
+  "documentedStories[0].text, first scene": "The Book of the Laws of Countries is the one surviving text in which Bardaisan speaks, and it is a dialogue told by his pupil Philip. It opens with a scene. A group of friends have come to visit Shemashgram, and Bardaisan comes and finds them there. Avida, a newcomer to the circle, has asked his friends why God, if he is one and made people, did not make them unable to do wrong; he says he asked them because he was too bashful to ask Bardaisan. Bardaisan tells him that teachers are asked questions and do not ask them, and that it is a good thing to know how to ask.",
+  "documentedStories[0].text, Eusebius sentence": "Eusebius admired it enough to copy a long passage of it, in Greek, into his Preparation for the Gospel; Ephrem, a century later, thought its author a heretic."
+ }
+}
