@@ -5,6 +5,10 @@
     {
       "stage": "plan",
       "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
     }
   ],
   "outcome": "",
@@ -13,15 +17,15 @@
     "research-check": 196087,
     "research-mend": 224368,
     "author": 335608,
-    "seat-seeker": 75148,
-    "seat-skeptic": 75577
+    "seat-seeker": 150851,
+    "seat-skeptic": 151268
   },
   "reported": {
     "research": 253748,
     "research-check": 196087,
     "research-mend": 224368,
     "author": 173940,
-    "seat-seeker": 75148,
-    "seat-skeptic": 75577
+    "seat-seeker": 75703,
+    "seat-skeptic": 75691
   }
 }
