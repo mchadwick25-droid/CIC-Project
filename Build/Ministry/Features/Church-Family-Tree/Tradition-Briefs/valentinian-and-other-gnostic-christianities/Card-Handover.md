@@ -26,7 +26,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Valentinus's teacher, his becoming known, birth, the bishop's chair, Cyprus, his vision | R2, R5, R6, R7, R10, R19 | valentinus | yes |
 | Basilides: his time at Alexandria, his teachers, books, death, secrecy, the feast of the baptism, Isidore on Parchor | R1, R40, R43, R44, R45, R86, R100 | Basilides | no: waiting list |
 | Marcus: women prophesying, the deacon's wife, the whispered word, the Marcosians' denial | R53, R54, R89, R90 | Marcus and the Marcosians | no: waiting list |
-| The burning near Callinicum, told whole | R74 | a story on this entry's card | no: waiting list |
+| The burning of the temple in a country village, told whole | R74 | a story on this entry's card | no: waiting list |
 | Teaching in depth | R17, R20, R21, R34, R35, R36, R41, R42, R80, R82, R83, R84, R85, R96, R97 | the teaching segment | no: waiting list |
 | Bardaisan, once a follower | R69, R70 | bardaisan-of-edessa | yes |
 | Ambrose won by Origen; Celsus on the great Church, and Origen's answer | R103, R106, R107, R108 | origen | yes |
@@ -58,7 +58,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | S18 Constantine, edict to the heretics | The empire under Constantine | imperial law | Their meeting houses taken | `npnf201_eusebius-church-history-life-of-constantine.xml` 66072-66125 |
 | S19 Epiphanius of Salamis, Panarion | Cyprus, about 375 | an opponent | The eighty expelled; followers still in Egypt | `epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt` |
 | S20 Eusebius's Chronicle in Jerome's Latin | Late fourth century | a later writer | Valentinus at Rome under Hyginus | `jerome_eusebii-chronici-canones-lat_fotheringham1923.txt` 42747-42750 |
-| S21 Ambrose of Milan, Letter 40 | Milan, late fourth century | an opponent | The temple burnt near Callinicum | `npnf210_ambrose-select-works-letters.xml` 43306-43315 |
+| S21 Ambrose of Milan, Letter 40 | Milan, late fourth century | an opponent | A temple burnt in a country village | `npnf210_ambrose-select-works-letters.xml` 43306-43315 |
 | S23 Julius Cassian, On Continence | Place and date unknown; kept by Clement | their own | Against marriage; the saying to Salome | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 36718-36737 |
 | S24 The Naassenes' hymn | Place and date unknown; copied by Hippolytus | their own | Jesus sent down with knowledge | `anf05_hippolytus-cyprian-caius-novatian.xml` 6148-6183 |
 | S25 A Peratic book | Place and date unknown; copied by Hippolytus | their own | The voice in the night; passing beyond destruction | `anf05_hippolytus-cyprian-caius-novatian.xml` 6447-6621 |
