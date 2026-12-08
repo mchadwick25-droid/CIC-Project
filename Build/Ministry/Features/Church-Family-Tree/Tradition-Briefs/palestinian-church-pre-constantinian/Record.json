@@ -30,7 +30,14 @@
     "seat-reassessing": 78496,
     "seat-pastor": 79693,
     "claims-check": 145624,
-    "source-check": 195713
+    "source-check": 195713,
+    "ai-skeptic": 77583,
+    "recheck-pastor": 78732,
+    "recheck-reassessing": 78994,
+    "recheck-teacher": 78444,
+    "recheck-seeker": 79654,
+    "recheck-skeptic": 77984,
+    "recheck-scholar": 79669
   },
   "reported": {
     "research": 346847,
@@ -46,6 +53,13 @@
     "seat-reassessing": 78496,
     "seat-pastor": 79693,
     "claims-check": 145624,
-    "source-check": 195713
+    "source-check": 195713,
+    "ai-skeptic": 77583,
+    "recheck-pastor": 78732,
+    "recheck-reassessing": 78994,
+    "recheck-teacher": 78444,
+    "recheck-seeker": 79654,
+    "recheck-skeptic": 77984,
+    "recheck-scholar": 0
   }
 }
