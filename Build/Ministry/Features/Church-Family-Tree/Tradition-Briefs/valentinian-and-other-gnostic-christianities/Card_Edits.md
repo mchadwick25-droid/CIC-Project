@@ -177,3 +177,7 @@ All eight FIX items of `Final_Check.md` were already in the card. None was appli
 - No other British spelling is on the card.
 
 The card is valid JSON after the changes.
+
+## 2026-12-08 — In step with the whole-text listen
+
+- Isidore, Ethics: "may ask him to lay a hand on him" is now "may ask that brother to lay a hand on him", as the brief now says (3.3.3; R39, "a fratre ... Frater, impone mihi manum").
