@@ -50,12 +50,11 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 5 | 3 | Unseen as Father, he was seen as | R18, R105, R40 | R18: anf05 13540-13548; R105: anf03 52073-52085; R40: anf03 51095-51097 | Noetus's successors at Rome; Praxeas's followers | No: two witnesses agree. |
 | 2 | 5 | 4 | To onlookers he called himself the Son, | R20 | R20: anf05 13564-13569, Wendland 17999-18003 | Noetus's school at Rome | No. |
 | 2 | 5 | 5 | Nothing was too hard, they said, for | R104 | R104: anf03 51697-51700, Kroymann 12337-12341 | Praxeas's followers, Tertullian's day | No. |
-| 2 | 6 | 1 | Not all of them put it the | R45, R47, R21 | R45: anf03 53268-53272; R47: anf03 53516-53520; R21: anf05 13569-13575 | Tertullian's city; Rome | No. |
-| 2 | 6 | 2 | Some, Tertullian says, held that the flesh | R45, R46 | R45: anf03 53268-53272; R46: anf03 53284-53287 | Tertullian's city, early 200s | Yes: one witness for this form. |
-| 2 | 6 | 3 | Others, afraid to speak against the Father, | R47, R41 | R47: anf03 53516-53520, Kroymann 14353-14361; R41: anf03 51137-51141 | The same | No: the same witness. Their fear is the reason he gives. |
-| 2 | 6 | 4 | Cleomenes's followers at Rome said that on | R21 | R21: anf05 13569-13575, Wendland 18003-18010 | Cleomenes and his followers at Rome | No. "Died to appearance" is not told; what is told stands in the same lines. |
+| 2 | 6 | 1 | Some, Tertullian says, held that the flesh | R45, R46, R47 | R45: anf03 53268-53272; R46: anf03 53284-53287 | Tertullian's city, early 200s | Yes: one witness for this form. |
+| 2 | 6 | 2 | Others, afraid to speak against the Father, | R47, R41 | R47: anf03 53516-53520, Kroymann 14353-14361; R41: anf03 51137-51141 | The same | No: the same witness. Their fear is the reason he gives. |
+| 2 | 6 | 3 | Cleomenes's followers at Rome said that on | R21 | R21: anf05 13569-13575, Wendland 18003-18010 | Cleomenes and his followers at Rome | No. "Died to appearance" is not told; what is told stands in the same lines. |
 | 2 | 7 | 1 | Origen, a teacher in the East who | R55 | R55: anf09 22531-22537 | Origen's churches, first half of the 200s | Yes: he names no one (Do not say). |
-| 2 | 7 | 2 | Some objected, as Dionysius, bishop of Alexandria, | R90 | R90: npnf208 14417-14423 | Dionysius's treatise to Dionysius of Rome, 260s; kept by Basil | Yes: the objection is as their opponent gives it. |
+| 2 | 7 | 2 | Some objected, as Dionysius, who led the | R90 | R90: npnf208 14417-14423 | Dionysius's treatise to Dionysius of Rome, 260s; kept by Basil | Yes: the objection is as their opponent gives it. |
 | 2 | 8 | 1 | Long after Noetus, believers were still explaining | R100 | R100: Epiphanius 30245-30252 | The Sabellians of Epiphanius's day, about 375 | No. |
 | 2 | 8 | 2 | Epiphanius of Cyprus, writing against them in | R100, R101 | R100: Epiphanius 30245-30252; R101: Epiphanius 30299-30311 | The same | Yes: his report of his own day, not of the first teachers (Do not say). |
 | 2 | 8 | 3 | There were three names in one being, | R100 | R100: Epiphanius 30245-30252 | The same | No. |
@@ -67,19 +66,16 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 3 | 2 | 1 | Hippolytus, who taught at Rome and fought | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once (standard/witness-aloud.md). |
 | 3 | 2 | 2 | He charges that Zephyrinus, won over by | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "he charges"; no other old source says it (Do not say). |
 | 3 | 2 | 3 | In time, he says, the bishop was | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge. |
-| 3 | 3 | 1 | The school grew stronger. | R17 | R17: anf05 13298-13300 | Rome, under Zephyrinus and Callistus | No: Hippolytus named in the paragraph. |
-| 3 | 3 | 2 | Hippolytus says his circle argued with its | R17 | R17: anf05 13300-13305 | The same | Yes. |
-| 3 | 3 | 3 | They held to that only a short | R17 | R17: anf05 13305-13309 | The same | Yes: "the same mire" is his. |
+| 3 | 3 | 1 | As the school grew stronger, Hippolytus says, | R17 | R17: anf05 13298-13305 | The same | Yes. |
+| 3 | 3 | 2 | They held to that only a short | R17 | R17: anf05 13305-13309 | The same | Yes: "the same mire" is his. |
 | 3 | 4 | 1 | At Callistus's urging, Zephyrinus spoke to the | R24 | R24: anf05 13619-13623, Wendland 18076-18078 | Rome, Zephyrinus speaking in public | Yes: in Hippolytus's report, named in the paragraph. |
 | 3 | 4 | 2 | At another time he said it was | R24 | R24: anf05 13623-13625 | The same | No. |
 | 3 | 4 | 3 | By Hippolytus's account, the bishop kept the | R24 | R24: anf05 13625-13626 | The same | Yes. |
 | 3 | 5 | 1 | Sabellius, who held to Cleomenes's teaching, listened | R23 | R23: anf05 13606-13616 | Rome, under Zephyrinus | No. |
-| 3 | 5 | 2 | Yet when he was alone with Callistus, | R23 | R23: anf05 13612-13616 | The same | No: Hippolytus's account, named in the sentence before. |
 | 3 | 6 | 1 | Zephyrinus died about 217, and Callistus became | R26, R84 | R26: anf05 13816-13817; R84: npnf201 35480-35530 | Rome, 217 | No. "About 217" is worked out (Dates). |
 | 3 | 6 | 2 | He then put Sabellius out of the | R26 | R26: anf05 13817-13818, Wendland 18210-18211 | Rome, soon after 217 | No. |
 | 3 | 6 | 3 | Hippolytus says Callistus did it from fear | R26 | R26: anf05 13818-13822, Wendland 18211-18213 | The same | Yes: the motive is his charge (Do not say). |
-| 3 | 7 | 1 | Sabellius often accused Callistus of leaving the | R27 | R27: anf05 13837-13841 | Rome, Callistus bishop | No: Hippolytus's account. |
-| 3 | 7 | 2 | Callistus, in turn, called Hippolytus's circle worshippers | R27 | R27: anf05 13837-13841, Wendland 18216-18219 | The same | No. R25's speaker is unclear in the source, so the taunt stands on R27, where Callistus is named. |
+| 3 | 7 | 1 | Sabellius often accused Callistus of leaving the | R27 | R27: anf05 13837-13841, Wendland 18216-18219 | Rome, Callistus bishop | No: Hippolytus's account. R25's speaker is unclear in the source, so the taunt stands on R27, where Callistus is named. |
 | 3 | 8 | 1 | Writing after 222, Hippolytus says the teaching | R31 | R31: anf05 15528-15532 | Rome, Hippolytus's own day, after 222 | Yes: "to this day" is his. |
 
 ## Quotes
