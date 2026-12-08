@@ -24,7 +24,8 @@
     "seat-pastor": 80797,
     "seat-scholar": 82667,
     "claims-check": 106279,
-    "source-check": 187190
+    "source-check": 187190,
+    "ai-skeptic": 80743
   },
   "reported": {
     "research": 302609,
@@ -38,6 +39,7 @@
     "seat-pastor": 80797,
     "seat-scholar": 82667,
     "claims-check": 106279,
-    "source-check": 187190
+    "source-check": 187190,
+    "ai-skeptic": 80743
   }
 }
