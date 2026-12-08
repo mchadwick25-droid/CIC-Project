@@ -31,7 +31,8 @@
     "seats": 519628,
     "source-check": 203649,
     "seat-pastor": 81935,
-    "recheck": 142618
+    "recheck": 142618,
+    "ai-skeptic": 79336
   },
   "reported": {
     "research": 253748,
@@ -44,6 +45,7 @@
     "seats": 519628,
     "source-check": 203649,
     "seat-pastor": 81935,
-    "recheck": 142618
+    "recheck": 142618,
+    "ai-skeptic": 79336
   }
 }
