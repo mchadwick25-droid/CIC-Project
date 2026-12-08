@@ -561,6 +561,7 @@ jobs:
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
             /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /Build/tools/tree_chrome/
             /engine/__init__.py
             /engine/m1/__init__.py
             /engine/m1/fk.py
