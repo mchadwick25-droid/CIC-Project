@@ -75,5 +75,8 @@
     "recheck": 135273,
     "outside-mend": 110141,
     "outside-check": 107119
-  }
+  },
+  "settled": [
+    "outside"
+  ]
 }
