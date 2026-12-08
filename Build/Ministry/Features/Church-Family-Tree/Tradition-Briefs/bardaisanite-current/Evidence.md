@@ -18,7 +18,7 @@ One line for each sentence of the brief, in order.
 | 1 | 4 | 1 | Eusebius, a century later, calls Bardaisan | R69 | `npnf201…xml` 26526-26636 | Mesopotamia, under Marcus Aurelius, told early 300s | Eusebius: his praise, in his voice |
 | 1 | 4 | 2 | He wrote dialogues against the followers of Marcion | R69, R70 | `npnf201…xml` 26526-26639 | Edessa, his pupils | Eusebius (carried) |
 | 1 | 4 | 3 | Epiphanius, a bishop on Cyprus about 375 | R109, R110 | `epiphanius_panarion-haer-48-69…oehler1860.txt` 11633-11638, 11764-11769 | Edessa, under a king Abgar, as told about 375 | Epiphanius: his place and time given |
-| 1 | 4 | 4 | When Apollonius, a companion of the emperor | R85 | `patrologia-syriaca…kmosko1907.txt` 46748-46750 | Edessa, Bardaisan's life, as Epiphanius tells it | Epiphanius (carried) |
+| 1 | 4 | 4 | When Apollonius, a companion of the emperor, urged Bardaisan | R85 | `patrologia-syriaca…kmosko1907.txt` 46748-46750 | Edessa, Bardaisan's life, as Epiphanius tells it | Epiphanius (carried); Bardaisan named, so "him" is not heard as Abgar |
 | 1 | 5 | 1 | Eusebius and Jerome say he first followed | R72, R81, R110 | `npnf201…xml` 26652-26657; `npnf203…xml` 40139-40143; `epiphanius_panarion-haer-48-69…oehler1860.txt` 11644-11646 | Caesarea early 300s; Bethlehem 392; Cyprus about 375 | Each credited: the old sources differ (Do not say) |
 | 1 | 6 | 1 | His followers sang. | R58, R90 | `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47786-47788 | Edessa | No: Ephrem and the Life of Rabbula agree on their songs |
 | 1 | 6 | 2 | In the middle of the 300s Ephrem | R47, R58, R40, R30 | `ephraim_prose-refutations_mitchell1912-1921.txt` 608; `npnf213…xml` 11241-11247; `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, mid-300s | Ephrem, the one opponent who quotes their lines (Do not say) |
@@ -42,10 +42,10 @@ One line for each sentence of the brief, in order.
 | 2 | 2 | 4 | They would be a tool in the hand of whoever | R6 | `anf08…xml` 68008-68010 | Edessa, early 3rd century | Quote (carried) |
 | 2 | 2 | 5 | They would be like a harp someone else plays | R6 | `anf08…xml` 68011-68013 | Edessa, early 3rd century | No |
 | 2 | 3 | 1 | In his goodness, he said, God chose otherwise | R7 | `anf08…xml` 68021-68023 | Edessa, early 3rd century | "he said" |
-| 2 | 4 | 1 | Only two commands, they said, are set before us | R9 | `anf08…xml` 68129-68134 | Edessa, early 3rd century | "they said" |
+| 2 | 4 | 1 | Only two commands, Bardaisan said, are set before us | R9 | `anf08…xml` 68129-68134 | Edessa, early 3rd century | "Bardaisan said": his answer to Avida in the dialogue (68125-68129) |
 | 2 | 4 | 2 | Someone poor, sick, old or disabled | R10 | `anf08…xml` 68140-68146 | Edessa, early 3rd century | No: their teaching (carried) |
 | 2 | 4 | 3 | One who is well can also give from what he has | R10 | `anf08…xml` 68146-68151 | Edessa, early 3rd century | No (carried) |
-| 2 | 4 | 4 | Doing good is even easier than keeping from evil | R11 | `anf08…xml` 68196-68199 | Edessa, early 3rd century | "they held" |
+| 2 | 4 | 4 | Doing good is even easier than keeping from evil | R11 | `anf08…xml` 68196-68199 | Edessa, early 3rd century | "he held": Bardaisan's words in the dialogue |
 | 2 | 5 | 1 | Bardaisan told his pupils Philip and Baryama | R14 | `anf08…xml` 68337-68342 | Edessa; Bardaisan's own past | No |
 | 2 | 5 | 2 | Yet in the things of the mind | R12 | `anf08…xml` 68265-68274 | Edessa, early 3rd century | "he taught" |
 | 2 | 5 | 3 | Some who had lived loose and drunken lives | R13 | `anf08…xml` 68292-68296 | Edessa, early 3rd century | No: the dialogue's own example |
@@ -71,8 +71,8 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 1 | Ephrem reports that the teacher's pupils told | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching | Ephrem: kept only as he quoted it; what they "say", not called a hymn |
 | 3 | 3 | 2 | Then the Mother conceived a hidden son | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | as above | Ephrem (carried) |
 | 3 | 3 | 3 | In a verse of theirs that Ephrem calls hidden | R43 | `patrologia-syriaca…kmosko1907.txt` 47322-47323, 47397 | Edessa, a hymn of the school | Ephrem: "hidden" is his word |
-| 3 | 4 | 1 | Their teacher taught that a cause arose | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | No: his words, as Ephrem quotes them |
-| 3 | 4 | 2 | The first things the world was made from, he said, each had its own color | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | as above | No (carried) |
+| 3 | 4 | 1 | Their teacher taught that the first things the world was made from each had its own color | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | Bardaisan's teaching on the Entities, about 200 | "Their teacher taught": his words, as Ephrem quotes them |
+| 3 | 4 | 2 | A cause arose by chance, he said | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | "he said": his words, as Ephrem quotes them |
 | 3 | 4 | 3 | The power of God's first Word, he said | R34 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2488 | as above | "he said" |
 | 3 | 5 | 1 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
 | 3 | 5 | 2 | Ephrem answers that people do not all smell or hear alike | R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1485-1490 | Edessa, Ephrem's answer in the mid-300s | Ephrem: his answer, in his voice |
@@ -200,3 +200,17 @@ Mark's choice, 2026-12-08: 'Checker's words, all 22.' Applied:
 
 - `Card_Edits.md`, the `briefParts` row: paragraph counts given as 10, 9 and 9; the parts now have 10, 10 and 10 (Batch-Check, The card; bar 30).
 - `Card_Edits.md`, the `longDescription` row: "28 paragraphs"; the parts now have 30 (Batch-Check, The card; bar 30).
+
+### The batch seat's seams
+
+The skeptic seat's repeat 15 (`Tradition-Briefs/Batch-Seat.md`), mended under Mark's ruling of 2026-12-08, "Fix seams; repeats to engine (Recommended)". Repeats 1-14 are left for the engine.
+
+| Seam | Changed or left | Before | After | Rows |
+|---|---|---|---|---|
+| Part 1: in "urged him to deny he was a Christian", "him" can be heard as Abgar | Changed | When Apollonius, a companion of the emperor, urged him to deny he was a Christian, he refused. | When Apollonius, a companion of the emperor, urged Bardaisan to deny he was a Christian, he refused. (Epiphanius: "Apollonio Antonini familiari, ut se christianum negaret suadenti, acquiescere noluit", 46748-46750; the one urged is Bardaisan.) | R85 |
+| Part 2: "Only two commands, they said" comes after a run of "he said" | Changed | Only two commands, they said, are set before us ... / Doing good is even easier than keeping from evil, they held, because the good comes from a person's own self. | Only two commands, Bardaisan said, are set before us ... / Doing good is even easier than keeping from evil, he held, because the good comes from a person's own self. (Both lines are Bardaisan's own answer to Avida in the dialogue: "'This,' said Bardesan ... the commandments set before us are only two", `anf08…xml` 68125-68134; "'It is easier,' said Bardesan, 'to do good than to abstain from evil'", 68196-68199. The "they held" in the same paragraph is changed with it, so that no "they" is left without the circle to stand for.) | R9, R11 |
+| Part 3: the wind-and-fire sentence arrives with nothing set up for it | Changed: the paragraph's first two sentences change places, with the credit moved | Their teacher taught that a cause arose by chance, and the wind was driven against the fire. The first things the world was made from, he said, each had its own color and power: light was white, fire red, wind blue and water green. | Their teacher taught that the first things the world was made from each had its own color and power: light was white, fire red, wind blue and water green. A cause arose by chance, he said, and the wind was driven against the fire. (Wind and fire are now heard as two of the first things before they meet; no word is added to either source line. The chance push still comes before the power of God's first Word, as the outside review's mend set it.) | R33, R32 |
+
+#### Card touches
+
+None. The card words these lines its own way (`bardaisanite-current.card.json`: "urged Bardaisan to deny that he was a Christian"; "Ephrem quotes Bardaisan as saying that a cause arose by chance, and the wind was driven against the fire"); no changed sentence appears on it as it now stands. The card was not edited.
