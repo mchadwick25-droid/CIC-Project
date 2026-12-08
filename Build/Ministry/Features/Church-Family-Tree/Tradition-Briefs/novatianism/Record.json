@@ -49,7 +49,8 @@
     "batch-check": 134030,
     "batch-apply": 119806,
     "card-sync": 139165,
-    "card-check-2": 98122
+    "card-check-2": 98122,
+    "batch-seat": 121270
   },
   "reported": {
     "research": 341081,
@@ -76,7 +77,8 @@
     "batch-check": 134030,
     "batch-apply": 119806,
     "card-sync": 139165,
-    "card-check-2": 98122
+    "card-check-2": 98122,
+    "batch-seat": 121270
   },
   "settled": [
     "outside"
