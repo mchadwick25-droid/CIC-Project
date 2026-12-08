@@ -51,12 +51,13 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 6 | 2 | Others, afraid to speak against the Father, | R47, R41 | R47: anf03 53516-53520, Kroymann 14353-14361; R41: anf03 51137-51141 | The same | No: the same witness. Their fear is the reason he gives. |
 | 2 | 6 | 3 | At Rome, the followers of a teacher | R21, R15 | R21: anf05 13569-13575, Wendland 18003-18010; R15: anf05 13283-13285 | Cleomenes and his followers at Rome | No. "Died to appearance" is not told. |
 | 2 | 7 | 1 | Origen, a teacher in the East, speaks | R55 | R55: anf09 22531-22537 ("many who are sincerely concerned about religion") | Origen's churches, first half of the 200s | Yes: he names no one (Do not say). |
-| 2 | 7 | 2 | Dionysius, who led the church of Alexandria | R90 | R90: npnf208 14417-14423 ("If by the hypostases being three they say that they are divided") | Dionysius's treatise to Dionysius of Rome, 260s; kept by Basil | Yes: the objection is as their opponent gives it. The Greek word is dropped for the Words table's plain gloss, "a real, distinct being"; "distinct" keeps the objection that three would divide God. |
+| 2 | 7 | 2 | Dionysius, who led the church of Alexandria | R90 | R90: npnf208 14417-14423 ("If by the hypostases being three they say that they are divided") | Dionysius's treatise to Dionysius of Rome, 260s; kept by Basil | Yes: the objection is as their opponent gives it. The Greek word is dropped for the Words table's plain gloss, "a real, distinct being"; "separate" keeps the objection that three would divide God. |
 | 2 | 8 | 1 | Sabellians of the 370s, as Epiphanius of | R100, R101 | R100: Epiphanius 30242-30252; R101: Epiphanius 30299-30311 | The Sabellians of Epiphanius's day, about 375 | Yes: his report of his own day, not of the first teachers (Do not say). |
 | 2 | 8 | 2 | Or it was like the sun, one | R100, R101 | R100: Epiphanius 30251-30252; R101: Epiphanius 30299-30302 | The same | No. |
 | 2 | 8 | 3 | The Son was sent once, at a | R101 | R101: Epiphanius 30302-30306 | The same | No. |
 | 3 | 1 | 1 | At Rome, in the time of Zephyrinus, | R16, R83, R84 | R16: anf05 13285-13291; R83: npnf201 32210-32211; R84: npnf201 35480-35530 | Rome, about 199 to about 217 | No: Hippolytus is named in the next sentence. Both years worked out (Dates). |
 | 3 | 1 | 2 | Cleomenes, a man Hippolytus calls a stranger | R15, R31 | R15: anf05 13283-13285, Wendland 17710-17714; R31: anf05 15528-15532 | Rome, under Zephyrinus | Yes: the judgment and Epigonus's part are Hippolytus's. Whether Epigonus was Noetus's pupil is left to the card. |
+| 3 | 1 | 3 | Hippolytus adds that it lasted among Cleomenes's | R31 | R31: anf05 15528-15532 | Rome, Hippolytus's own day, after 222 | Yes: "to this day" is his; "after 222" is not told here. |
 | 3 | 2 | 1 | Hippolytus, who taught at Rome and fought | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once. "The bishops of Rome", so the school is not made theirs (Do not say). |
 | 3 | 2 | 2 | In his telling, gain won Zephyrinus over, | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "in his telling"; no other old source says it (Do not say). |
 | 3 | 2 | 3 | Then, he says, the bishop was drawn | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge. |
@@ -64,8 +65,8 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 3 | 3 | 2 | They held to that only a short | R17 | R17: anf05 13305-13309 ("wallow once again in the same mire") | The same | Yes: "as he puts it" marks the wallowing as Hippolytus's own words, in plain English. |
 | 3 | 4 | 1 | At Callistus's urging, Zephyrinus spoke to the | R24 | R24: anf05 13619-13623, Wendland 18076-18078 | Rome, Zephyrinus speaking in public | Yes: in Hippolytus's report, named in the paragraph. |
 | 3 | 4 | 2 | At another time he said it was | R24 | R24: anf05 13623-13625 | The same | No. |
-| 3 | 4 | 3 | By Hippolytus's account, the bishop kept the people | R24 | R24: anf05 13625-13626 | The same | Yes. |
-| 3 | 5 | 1 | Sabellius, who held to Cleomenes's | R23 | R23: anf05 13606-13616 | Rome, under Zephyrinus | Yes: his account, which credits Hippolytus and his circle with the warning, and blames Callistus. |
+| 3 | 4 | 3 | The bishop, he adds, kept the people | R24 | R24: anf05 13625-13626 | The same | Yes. |
+| 3 | 5 | 1 | Sabellius, who held to Cleomenes's | R23 | R23: anf05 13606-13616 | Rome, under Zephyrinus | Yes: his account, which credits his circle and blames Callistus. |
 | 3 | 6 | 1 | Zephyrinus died about 217, and Callistus became | R26, R84 | R26: anf05 13816-13817; R84: npnf201 35480-35530 | Rome, 217 | No. "About 217" is worked out (Dates). |
 | 3 | 6 | 2 | He then put Sabellius out of the | R26 | R26: anf05 13817-13818, Wendland 18210-18211 | Rome, soon after 217 | No. |
 | 3 | 6 | 3 | Hippolytus thought Callistus did it from fear | R26 | R26: anf05 13818-13822, Wendland 18211-18213 | The same | Yes: the motive is his charge (Do not say). |
@@ -162,13 +163,3 @@ The first three columns are printed on the visitor's notes page as written. Unde
 Card touches: the card's own words repeat none of the changed sentences. Its Dionysius note ("A hypostasis is a real, distinct being") is the gloss now used in 2.7.2. The card headline and witness for Novatian say "presbyter" (card lines 448-449); the brief no longer glosses it. Card-Handover.md line 84 (Dates, "After 222", R31) names a date the brief no longer tells.
 
 Handover: the S14 row (Basil, Letters 210 and 214) is removed from Card-Handover.md's source table. It stood only on the stock "only as opponents described it" sentence, now folded into the Hippolytus and Tertullian sentence; Basil's accounts (R76, R92, R93) stay with the card.
-
-Card follow-ups: none. The card's Dionysius note ("A hypostasis is a real, distinct being") now matches 2.7.2, and Hippolytus's "to this day" (R31) is already on the card at lines 415-423.
-
-Mark's choice, 2026-12-08: "Checker's words, all 22." Applied:
-
-- Finding 1, 1.4.2: "to answer the school" becomes "to answer the teaching", using the checker's exact words.
-- Finding 2, 2.7.2: "three real, separate beings" becomes "three real, distinct beings"; Evidence row 2.7.2 reason updated to "distinct".
-- Finding 3, 3.1.3: sentence "Hippolytus adds that it lasted among Cleomenes's successors to his own day." cut; Evidence row removed; Card-Handover Told elsewhere gains "Hippolytus's 'to this day' among Cleomenes's successors" (R31, home Card); Dates row "After 222" removed from Card-Handover.
-- Finding 4, 3.4.3: "The bishop, he adds, kept the people in constant uproar." becomes "By Hippolytus's account, the bishop kept the people in constant uproar."; Evidence row 3.4.3 opening updated.
-- Finding 5, 3.5.1: "listened when his circle warned him, Hippolytus writes, but alone with Callistus he was won back to it" becomes "listened when Hippolytus and his circle warned him, but alone with Callistus, Hippolytus writes, he was won back to it."; Evidence row 3.5.1 reason updated.

@@ -41,7 +41,8 @@
     "card": 330000,
     "card-check": 192162,
     "batch-mend": 151802,
-    "batch-check": 162618
+    "batch-check": 162618,
+    "batch-apply-haiku-undone": 118518
   },
   "reported": {
     "research": 319144,
@@ -64,7 +65,8 @@
     "card": 330000,
     "card-check": 0,
     "batch-mend": 151802,
-    "batch-check": 162618
+    "batch-check": 162618,
+    "batch-apply-haiku-undone": 118518
   },
   "settled": [
     "outside"
