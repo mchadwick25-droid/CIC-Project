@@ -8744,3 +8744,19 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 **Mark:** "go ahead in that order" (first, the stale reference lines; then the final report with the engine changes as change orders; then the next batch).
 
 The Bardaisan and Modalism entries still carried `briefReferences` written for their old briefs (11 and 14 lines), shown under "Quotations and references". No brief released by the engine carries the field; its card lists its sources and quotations. Both fields are removed (Modalism's `Card_Edits.md` named this as one of its two choices); the tree pages now show only each card's own quotations, as Novatianism's does. The release step will say so for the next batch (in the final report's change orders).
+
+## 2026-12-08 — The judged set after M24 to M28
+
+`Engine/README.md` asks for the judged set after a change to the standard. Run after the merge: the counts and the tally reach the same answers, line for line, as the engine before the change orders. M26 adds look lines only. The seats read `Foundation.md`, `Bar.md` and the text, none of which changed, so they were not sat again. The set's older misses stand as before (Opus 1 of 8, Sonnet 3 of 12); the orders neither cause nor mend them.
+
+## 2026-12-08 — The second era 1 batch: writers and literature
+
+**Mark:** on which era 1 traditions go next: "Writers and literature".
+
+The batch is four traditions of one kind: the Greek apologists of the second century, the Latin apologists, Tertullian's voice, and apocryphal and pseudepigraphal literature. It runs on the engine with M24 to M28.
+
+## 2026-12-08 — The first tradition models
+
+**Mark:** on which approved briefs are the models: "Syriac, Households, Antioch (Recommended)".
+
+Copied to `Engine/models/tradition/`, each with its brief, `Plan.md` and `Evidence.md` (`steps/batch.md`): Syriac Christianity of Edessa and Nisibis and the Scattered Households, which Mark named the best and which are the engine's replay standards; the Antiochene church of the third century as the thin record.
