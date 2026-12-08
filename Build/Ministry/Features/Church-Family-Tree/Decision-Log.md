@@ -8572,3 +8572,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 
 - The brief was approved with its reading grade (6.5 to 7) and the four disputes the worker kept.
 - The read-back hears a short tail on "Antioch" at 1:02.
+
+## 2026-12-08 — The Kit goes lighter on "he wrote" (Mark)
+
+**Mark's words.** Asked "are we drifting to more of names and he wrote than telling the stories", and shown that the briefs are not drifting against the older ones but that a fifth to a third of their sentences are about writing or a source telling: "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes".
+
+**What changed.** One sentence in `Brief-Kit/Kit.md`, Part 1, after "People who speak and act in the story are part of it, not citations": go light on "he wrote"; tell what a letter says, or what its writer did, and say "wrote" only where the writing is itself the act; the notes page shows who wrote what. No check counts it and no limit is set. It applies to briefs written from now on; released briefs are not reopened.
