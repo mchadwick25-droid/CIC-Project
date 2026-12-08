@@ -8664,3 +8664,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark:** "Also check the changes fit smoothly in the text, not just the pieces." Then, on the 33 seams the five listens found: "Checker's words, all 33 (Recommended)".
 
 **What was done.** A fresh Opus listener heard each brief part by part, straight through, at every sentence changed today and the ones beside it (`Flow-Check.md` in each folder). Seams: Novatianism 3, Modalism 7, Valentinian 7, Bardaisan 11, Palestine 5. Palestine's include the part 2 reorder the Opus check upheld (`Opus-Author-Check.md`): part 2 now opens on the bishops asking Origen to preach, as Plan.md has it, with "On a first stay", "of Palestine" and "Origen's own city" (R21); and two lines Mark had chosen before, "Long before that," before the bishops' letter, and Agapius "whom he knew" (R106) for "who followed Theotecnus". Opus authors apply all 33; a fresh Opus listener hears each changed part whole again. A whole-text listen after any round of mends goes to the final report as a proposed standing step.
+
+## 2026-12-08 — The re-listen, and closing the loop
+
+**Mark:** "Apply 19, check just those (Recommended)".
+
+The re-listen (`Relisten.md` in each folder) heard every changed part whole again and found 19 smaller stumbles (Novatianism 2, Modalism 3, Bardaisan 5, Valentinian 4, Palestine 5), about half older than today. It upheld the Valentinian author's two points left out (F1, F3). Opus authors apply all 19; a fresh Opus check reads only each changed sentence with the ones beside it and its rows, for truth and fit. Then the release, unless the check finds a real break, which goes to Mark.
