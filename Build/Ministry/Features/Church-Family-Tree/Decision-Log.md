@@ -8613,3 +8613,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Shown that the fresh Opus check of the new part 3 found it held and no longer a catalogue, with two part 1 findings (Clement given no place; the Epiphanius sentence nested): "Checker's words (Recommended)".
 
 **What changed.** Opus applied both, and Isidore's singular "a brother" in 3.4.2. Evidence.md lists them under "The check of part 3".
+
+## 2026-12-08 — Palestine: Agapius, not Theotecnus (Mark)
+
+**Mark's words.** Shown that part 1 gave Theotecnus the care of the poor that Eusebius (HE VII.32.24) gives his successor Agapius: "Fix it as worded (Recommended)".
+
+**What changed.** 1.7.1 now reads "At Caesarea, Eusebius says, the bishop Agapius, who followed Theotecnus, cared for all the poor with a generous hand." R106's quote now opens with Agapius's succession.

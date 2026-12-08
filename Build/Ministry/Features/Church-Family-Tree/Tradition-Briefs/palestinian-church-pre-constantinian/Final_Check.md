@@ -107,7 +107,7 @@ The cited range ends at "who had been appointed a". "Presbyter in Alexandria at 
 
 ### 12. Timeline, period "The first year of the persecution", Procopius before Flavianus, `note` (bar 22: false)
 
-The shorter form does give the line of Homer. The Greek reads "τὸ ποιητικὸν εἰπὼν ἐκεῖνο »οὐκ ἀγαθὸν πολυκοιρανίη" (Schwartz 22880-22881). The English reads "The quotation was from the poet: 'The rule of many is not good; let there be one ruler and one king'" (npnf201 45966-45969, in the text and not in a note). R59 in `Research.md` cuts this sentence with an ellipsis.
+The shorter form does give the line of Homer. The Greek reads "τὸ ποιητικὸν εἰπὼν ἐκεῖνο »οὐκ ἀγαθὸν πολυκοιρανίη" (Schwartz 22882). The English reads "The quotation was from the poet: 'The rule of many is not good; let there be one ruler and one king'" (npnf201 45965-45967, in the text and not in a note). R59 in `Research.md` cuts this sentence with an ellipsis.
 
 - Old: `"note": "The shorter form does not give the line of Homer."`
 - New: `"note": "The shorter form gives the same line of Homer, in Greek."`
@@ -144,7 +144,7 @@ The tortures, the prophet's name and the custom of taking names such as Elijah a
 
 ### 17. Timeline, same period, Porphyry (bar 18: given by role alone; bar 22: the note is false)
 
-The shorter form names him: "One could then see Porphyry" (MP 11.19, npnf201 47219, inside the cited lines). The brief names him too. The note says the longer form names him, which a reader takes to mean the shorter form does not.
+The shorter form names him: "One could then see Porphyry" (MP 11.19, npnf201 47229-47230, inside the cited lines). The brief names him too. The note says the longer form names him, which a reader takes to mean the shorter form does not.
 
 - Old text: `A young man of Pamphilus's household, educated in the life and teaching of such a man, heard the sentence on his master.`
 - New text: `Porphyry, a young man of Pamphilus's household, educated in the life and teaching of such a man, heard the sentence on his master.`
