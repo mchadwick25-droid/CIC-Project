@@ -36,7 +36,8 @@
     "recheck": 161539,
     "ai-skeptic": 80215,
     "recheck-reassessing": 80862,
-    "outside-check": 112090
+    "outside-check": 112090,
+    "apply-choice": 74952
   },
   "reported": {
     "research": 319144,
@@ -54,6 +55,10 @@
     "recheck": 161539,
     "ai-skeptic": 80215,
     "recheck-reassessing": 80862,
-    "outside-check": 112090
-  }
+    "outside-check": 112090,
+    "apply-choice": 74952
+  },
+  "settled": [
+    "outside"
+  ]
 }

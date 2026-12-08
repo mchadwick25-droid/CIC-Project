@@ -69,7 +69,7 @@ One line for each sentence of the brief, in order.
 | 3 | 3 | 1 | Ephrem reports that the teacher's pupils told | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | Edessa, the school's teaching | Ephrem: kept only as he quoted it; what they "say", not called a hymn |
 | 3 | 3 | 2 | Then the Mother conceived a hidden son | R40 | `patrologia-syriaca…kmosko1907.txt` 47350-47352 | as above | Ephrem (carried) |
 | 3 | 3 | 3 | In a verse of theirs that Ephrem calls hidden | R43 | `patrologia-syriaca…kmosko1907.txt` 47322-47323, 47397 | Edessa, a hymn of the school | Ephrem: "hidden" is his word |
-| 3 | 4 | 1 | Their teacher taught that by chance the wind | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | No: his words, as Ephrem quotes them |
+| 3 | 4 | 1 | Their teacher taught that a cause arose | R32 | `ephraim_prose-refutations_mitchell1912-1921.txt` 660 | Bardaisan's teaching on how the mixing began, about 200 | No: his words, as Ephrem quotes them |
 | 3 | 4 | 2 | Light was white, fire red, wind blue | R33 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2500 | as above | No (carried) |
 | 3 | 4 | 3 | The power of God's first Word, he said | R34 | `ephraim_prose-refutations_mitchell1912-1921.txt` 2488 | as above | "he said" |
 | 3 | 4 | 4 | In a work called Of Domnus, aimed at Plato's | R50, R103 | `ephraim_prose-refutations_mitchell1912-1921.txt` 1352, 1485 | Bardaisan's writing, about 200 | No |
