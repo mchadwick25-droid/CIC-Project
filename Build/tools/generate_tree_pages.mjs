@@ -449,7 +449,7 @@ function readingHtml(paras, parts) {
 }
 
 function partListHtml(parts) {
-  return `<ol class="bp-parts" aria-label="Parts of the brief">${parts.map((part, i) => `<li><a class="bp-part" href="#part-${i + 1}" data-para="${part.start}"><span class="bp-n">${i + 1}</span><span class="bp-t">${escapeHtml(part.title)}</span><span class="bp-len"></span></a></li>`).join('')}</ol>`;
+  return `<p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief">${parts.map((part, i) => `<li><a class="bp-part" href="#part-${i + 1}" data-para="${part.start}"><span class="bp-n">${i + 1}</span><span class="bp-t">${escapeHtml(part.title)}</span><span class="bp-len"></span></a></li>`).join('')}</ol>`;
 }
 
 // The end of a recorded brief: where a listener can go next, as one list. Its people, its documented stories,
@@ -496,8 +496,10 @@ function keepListeningHtml(movement, name) {
 const BRIEF_PLAYER_STYLE = `<style>
 .brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
 .bp{margin:1.5rem 0}
-.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
-.bp-label span{font-weight:400;color:var(--muted)}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
 .bp audio{display:block;width:100%;max-width:28rem}
 .bp audio[hidden]{display:none}
 .bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
@@ -741,7 +743,7 @@ ${siteHeader('../')}
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
     ${narrated ? `
     <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
-      <p class="bp-label">Audio Brief${briefClock(treeAudioManifest[movement.id]) ? ` <span>${briefClock(treeAudioManifest[movement.id])}</span>` : ''}</p>
+      <p class="bp-label">The brief · ${escapeHtml(movement.name)}</p>
       <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}
     </div>
     ` : ''}

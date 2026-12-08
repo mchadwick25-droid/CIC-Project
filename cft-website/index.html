@@ -625,6 +625,10 @@ svg.strip-on #era-labels{display:none}
 #panel .bp-now{min-width:0}
 #panel .bp-sub{margin:0;font-size:.82rem;color:var(--ink-faded);font-variant-numeric:tabular-nums}
 #panel .bp-title{margin:.1rem 0 0;font:500 1.15rem/1.25 Alegreya,Georgia,serif;color:var(--iron-gall)}
+#panel .bp-pnow{margin:.15rem 0 0;font-size:.88rem;color:#CFA55C}
+#panel .bp-pnow[hidden]{display:none}
+#panel .bp-label,#panel .bp-inbrief{margin:0 0 .5rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faded)}
+#panel .bp-inbrief{margin:1rem 0 0}
 #panel .brief-rail{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
 #panel .bp-seg{flex:1;height:6px;min-width:4px;background:color-mix(in srgb,var(--iron-gall) 18%,transparent);border-radius:3px;overflow:hidden}
 #panel .brief-fill{display:block;height:100%;width:0;background:#CFA55C}
@@ -165072,14 +165076,15 @@ const RATE_CYCLE=[1,1.25,1.5,2,0.75];
 function lenSeconds(len){const m=/^(\d+):(\d\d)$/.exec(len||'');return m?(+m[1])*60+(+m[2]):0;}
 function briefPlayerHTML(src,len,text,parts){
   return `<div class="brief" data-brief-src="${esc(src)}" data-brief-len="${esc(len||'')}"${parts?` data-part-firsts="${esc(JSON.stringify(parts.map(x=>x.start)))}"`:''}>`
-    +`<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>`
+    +`<p class="bp-label">The brief · <span class="bp-lname"></span></p>`
+    +`<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>`
     +`<div class="brief-rail" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="bp-seg"><span class="brief-fill"></span></span></div>`
     +`<div class="bp-times"><span class="bp-cur">0:00</span><span class="brief-time"></span></div>`
     +`<div class="bp-row"><button type="button" class="bp-btn bp-back" aria-label="Back 15 seconds">−15s</button><button type="button" class="bp-btn brief-rate"></button><button type="button" class="bp-btn bp-fwd" aria-label="Forward 15 seconds">+15s</button>`
     +(parts?`<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>`:'')+`</div>`
     +`<div class="brief-opts"><label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>`
     +`<button type="button" class="brief-read-btn" aria-expanded="false" aria-controls="brief-read"${text?'':' hidden'}>Read along</button></div></div>`
-    +(parts?`<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`:'')
+    +(parts?`<p class="bp-inbrief">In this brief</p><ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join('')}</ol>`:'')
     +`<div class="brief-read" id="brief-read" hidden>${text||''}</div></div>`;
 }
 function setBriefText(el,html){
@@ -165180,8 +165185,11 @@ function syncBrief(){
     rail.setAttribute('aria-valuetext',d>0?`${clock(t)} of ${clock(d)}`:'not started');
     let k=-1; if(bounds)bounds.forEach(([a],i)=>{if(t>=a)k=i;});
     const titles=[...el.querySelectorAll('.bp-t')].map(x=>x.textContent), name=(document.getElementById('panelTitle')||{}).textContent||'';
-    el.querySelector('.bp-sub').textContent=k>=0?`Part ${k+1} of ${bounds.length} · ${clock(bounds[k][1]-bounds[k][0])}`:`Audio brief${d>0?' · '+clock(d):''}`;
-    el.querySelector('.bp-title').textContent=k>=0?titles[k]:name;
+    el.querySelector('.bp-lname').textContent=name;
+    el.querySelector('.bp-sub').textContent=`Audio brief${d>0?' · '+clock(d):''}`;
+    el.querySelector('.bp-title').textContent=name;
+    const pnow=el.querySelector('.bp-pnow');
+    pnow.hidden=k<0; pnow.textContent=k>=0?`Part ${k+1} of ${bounds.length}: ${titles[k]}`:'';
     const times=mine&&brief.times;
     let at=-1; if(times&&(playing||t>0))times.forEach((s,i)=>{if(t>=s)at=i;});
     panelBody.querySelectorAll('.brief-para').forEach((p,i)=>{

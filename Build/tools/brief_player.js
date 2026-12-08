@@ -23,7 +23,6 @@
   var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
   var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
   var after = box.querySelector('.bp-next');
-  var label = box.querySelector('.bp-label span');
   var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
 
   function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
@@ -69,7 +68,7 @@
   var card = el('div', 'bp-card');
   card.innerHTML =
     '<div class="bp-head"><button type="button" class="bp-play"></button>' +
-    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
     '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
     '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
     '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
@@ -79,7 +78,7 @@
   audio.insertAdjacentElement('afterend', card);
   audio.controls = false;
   audio.hidden = true;
-  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
   var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
   var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
   var fills = [];
@@ -117,20 +116,16 @@
     var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
     [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
     var i = timed() ? partAt(t) : -1;
-    if (i >= 0) {
-      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
-      title.textContent = titles[i];
-    } else {
-      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
-      title.textContent = name;
-    }
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
     fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
     var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
     track.setAttribute('aria-valuenow', String(Math.round(pct)));
     track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
     times[0].textContent = clock(t);
     times[1].textContent = d ? span(d) : '';
-    if (label && isFinite(audio.duration)) label.textContent = span(d);
     dline.style.width = pct + '%';
     if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
     else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }

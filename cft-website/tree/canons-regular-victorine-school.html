@@ -143,8 +143,10 @@ ol.tl li{margin:0 0 .7rem}
 <style>
 .brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
 .bp{margin:1.5rem 0}
-.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
-.bp-label span{font-weight:400;color:var(--muted)}
+.bp-label,.bp-inbrief{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem}
+.bp-inbrief{margin:1.2rem 0 0}
+.bp-pnow{margin:.15rem 0 0;font-family:var(--sans);font-size:.88rem;color:var(--action)}
+.bp-pnow[hidden]{display:none}
 .bp audio{display:block;width:100%;max-width:28rem}
 .bp audio[hidden]{display:none}
 .bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
@@ -261,7 +263,7 @@ body.bp-docked{padding-bottom:6.5rem}
     <h2>About This Tradition</h2>
     
     <div class="bp" data-brief-id="canons-regular-victorine-school" data-name="Canons Regular / Victorine School" data-text-sha256="039d639e7894b09952718017729923747b624fb3d7b7ed909b297ac7135d2592" data-paragraphs="1" data-duration="64">
-      <p class="bp-label">Audio Brief <span>1:04</span></p>
+      <p class="bp-label">The brief · Canons Regular / Victorine School</p>
       <audio controls preload="none" src="../audio/tree/canons-regular-victorine-school.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Canons Regular / Victorine School</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">How Saint-Victor Began, According to the Man Who Humiliated Its Founder</span><span class="bp-lm">Story · listen on this page</span></span></a></li></ul></div>
     </div>
     
@@ -342,7 +344,6 @@ body.bp-docked{padding-bottom:6.5rem}
   var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
   var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
   var after = box.querySelector('.bp-next');
-  var label = box.querySelector('.bp-label span');
   var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
 
   function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
@@ -388,7 +389,7 @@ body.bp-docked{padding-bottom:6.5rem}
   var card = el('div', 'bp-card');
   card.innerHTML =
     '<div class="bp-head"><button type="button" class="bp-play"></button>' +
-    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>' +
     '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
     '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
     '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
@@ -398,7 +399,7 @@ body.bp-docked{padding-bottom:6.5rem}
   audio.insertAdjacentElement('afterend', card);
   audio.controls = false;
   audio.hidden = true;
-  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title'), pnow = card.querySelector('.bp-pnow');
   var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
   var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
   var fills = [];
@@ -436,20 +437,16 @@ body.bp-docked{padding-bottom:6.5rem}
     var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
     [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
     var i = timed() ? partAt(t) : -1;
-    if (i >= 0) {
-      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
-      title.textContent = titles[i];
-    } else {
-      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
-      title.textContent = name;
-    }
+    sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+    title.textContent = name;
+    pnow.hidden = i < 0;
+    pnow.textContent = i >= 0 ? 'Part ' + (i + 1) + ' of ' + firsts.length + ': ' + titles[i] : '';
     fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
     var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
     track.setAttribute('aria-valuenow', String(Math.round(pct)));
     track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
     times[0].textContent = clock(t);
     times[1].textContent = d ? span(d) : '';
-    if (label && isFinite(audio.duration)) label.textContent = span(d);
     dline.style.width = pct + '%';
     if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
     else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }

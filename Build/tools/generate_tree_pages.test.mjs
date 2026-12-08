@@ -80,12 +80,12 @@ test('the Listen block shows only when the recording matches the page text', () 
   }
 });
 
-test('the Listen block is labeled as the audio brief, with its length from the recording', () => {
+test('the Listen block is labeled as the brief for its entry, with its length from the recording', () => {
   const m = census.movements.find(x => x.longDescription && !fs.existsSync(path.join(root, `cic-website/data/worlds/${x.id}.json`)));
   const sha = crypto.createHash('sha256').update(m.longDescription, 'utf8').digest('hex');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tree-audio-'));
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ [m.id]: { file: `${m.id}.mp3`, bytes: 1200000, outputFormat: 'mp3_44100_64', text_sha256: sha } }));
-  assert.match(generate(census, dir)(`tree/${m.id}.html`), /<p class="bp-label">Audio Brief <span>2:30<\/span><\/p>/);
+  assert.ok(generate(census, dir)(`tree/${m.id}.html`).includes(`<p class="bp-label">The brief · ${m.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')}</p>`));
   assert.match(generate(census, dir)(`tree/${m.id}.html`), /data-duration="150"/);
 });
 
@@ -673,7 +673,7 @@ test('a recorded brief in parts lists its parts under the player, each a link to
   const paras = partsEntry.longDescription.split('\n\n');
   const sha = crypto.createHash('sha256').update(partsEntry.longDescription, 'utf8').digest('hex');
   assert.match(page, new RegExp(`<div class="bp" data-brief-id="${partsEntry.id}" data-name="[^"]+" data-text-sha256="${sha}" data-paragraphs="${paras.length}" data-duration="0">`));
-  assert.match(page, new RegExp(`<audio controls preload="none" src="\\.\\./audio/tree/${partsEntry.id}\\.mp3"></audio><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">How it began</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="1"><span class="bp-n">2</span><span class="bp-t">What it became &amp; why</span><span class="bp-len"></span></a></li></ol>`));
+  assert.match(page, new RegExp(`<audio controls preload="none" src="\\.\\./audio/tree/${partsEntry.id}\\.mp3"></audio><p class="bp-inbrief">In this brief</p><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">How it began</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="1"><span class="bp-n">2</span><span class="bp-t">What it became &amp; why</span><span class="bp-len"></span></a></li></ol>`));
   assert.match(page, /<div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · How it began<\/h3><p>[^<]+<\/p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · What it became &amp; why<\/h3><p>/);
   assert.equal(page.match(/<div class="reading">[\s\S]*?<\/div>/)[0].match(/<p>/g).length, paras.length);
   assert.match(page, /fetch\('\.\.\/audio\/tree\/paragraph-times\.json'\)/);
@@ -729,9 +729,10 @@ test('the notes switch shows at the end of the read-along only when the brief ha
 test('the map card has the tree pages\' player: a play card, a track, skips, speed, stop after part, a parts list, and the notes switch', () => {
   const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
   assert.ok(map.includes('`<h4 class="brief-part-title" tabindex="-1">${i+1} · ${esc(x.title)}</h4>`'));
-  assert.ok(map.includes('<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>'));
+  assert.ok(map.includes('<p class="bp-label">The brief · <span class="bp-lname"></span></p>'));
+  assert.ok(map.includes('<div class="bp-card"><div class="bp-head"><button type="button" class="brief-play"></button><div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p><p class="bp-pnow" hidden></p></div></div>'));
   assert.ok(map.includes('<button type="button" class="bp-btn brief-part-stop" aria-pressed="false" hidden>Stop after part</button>'));
-  assert.ok(map.includes('<ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
+  assert.ok(map.includes('<p class="bp-inbrief">In this brief</p><ol class="brief-parts" aria-label="Parts of the brief">${parts.map((x,i)=>`<li><button type="button" class="brief-part"><span class="bp-n">${i+1}</span><span class="bp-t">${esc(x.title)}</span><span class="bp-len"></span></button></li>`).join(\'\')}</ol>`'));
   assert.ok(map.includes('<label><input type="checkbox" class="brief-auto"> Play briefs when a card opens</label>'));
   assert.ok(map.includes('<a href="tree/notes/${esc(id)}.html">Open the sources and notes for this brief</a>'));
   for (const fn of ['openPersonCardNow', 'openPanelNow', 'openCouncilCard']) {
