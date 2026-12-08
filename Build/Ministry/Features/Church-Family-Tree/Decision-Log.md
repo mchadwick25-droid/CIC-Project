@@ -8633,3 +8633,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** "Opus author hears it whole (Recommended)".
 
 **What changed.** A fresh Opus author reads the whole Palestine brief against its plan, research and the standard, mends only what falls short, and a fresh Opus check hears each change in context before release.
+
+## 2026-12-08 — Modalism: the seam check (Mark)
+
+**Mark's words.** Shown that the seam fix made Hippolytus seem to deny Praxeas and claimed they were two men, which no row holds: "Checker's words (Recommended)".
+
+**What changed.** 3.1.3 now reads "He says the teaching Cleomenes upheld had been brought to Rome by Epigonus. Tertullian names Praxeas instead." Novatianism, Bardaisan and Valentinian passed the seam check.

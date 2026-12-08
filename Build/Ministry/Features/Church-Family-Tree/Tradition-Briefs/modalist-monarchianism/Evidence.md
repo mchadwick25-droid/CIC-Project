@@ -57,7 +57,8 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 8 | 3 | The Son was sent once, at a | R101 | R101: Epiphanius 30302-30306 | The same | No. |
 | 3 | 1 | 1 | At Rome, in the time of Zephyrinus, | R16, R83, R84 | R16: anf05 13285-13291; R83: npnf201 32210-32211; R84: npnf201 35480-35530 | Rome, about 199 to about 217 | No: Hippolytus is named in the next sentence. Both years worked out (Dates). |
 | 3 | 1 | 2 | Hippolytus, who taught at Rome, calls | R15, R17 | R15: anf05 13283-13285, Wendland 17710-17714; R17: anf05 13298-13309 | Rome, under Zephyrinus | Yes: the judgment is Hippolytus's. He is named here, with where he taught, before any of his claims; his leaning comes in the next paragraph. |
-| 3 | 1 | 3 | He says the teaching Cleomenes upheld | R15, R31, R35 | R15: anf05 13280-13285, Wendland 17710-17714; R31: anf05 15528-15532; R35: anf03 51036-51041 | Rome, under Zephyrinus; Tertullian's Rome, from Asia | Yes: the old sources differ on who brought the teaching to Rome, so each is credited and the difference is said (Do not say). "He" is Hippolytus, the subject of the sentence before. Hippolytus never names Praxeas, so he is not made to deny him. Whether Epigonus was Noetus's pupil is left to the card. |
+| 3 | 1 | 3 | He says the teaching Cleomenes upheld | R15, R31 | R15: anf05 13280-13285, Wendland 17710-17714; R31: anf05 15528-15532 | Rome, under Zephyrinus | Yes: Hippolytus's account, said as his; "He" is Hippolytus, the subject of the sentence before. |
+| 3 | 1 | 4 | Tertullian names Praxeas instead. | R35 | R35: anf03 51036-51041, Kroymann 11710-11729 | Tertullian's Rome, from Asia | Yes: the old sources differ on who brought the teaching to Rome, so each is credited and the difference is said (Do not say); neither witness is made to deny the other. |
 | 3 | 2 | 1 | Hippolytus fought the school and the | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once. "The bishops of Rome", so the school is not made theirs (Do not say). Where he taught is now told in 3.1.2. |
 | 3 | 2 | 2 | In his telling, gain won Zephyrinus over, | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "in his telling"; no other old source says it (Do not say). |
 | 3 | 2 | 3 | Then, he says, the bishop was drawn | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge. |
@@ -188,3 +189,8 @@ Card touches: none. The card's own wording (card lines 235-237, 298, 421, 781) r
 ### Card follow-ups
 
 None. The check finds no card line out of step: the card's Dionysius note ("a real, distinct being", card line 529) now matches 2.7.2; "presbyter" on the card (card lines 448-449, 939) is the card's own wording and true to its source; R31's "to this day" is already on the card (card lines 415-423).
+
+### The check of the seams (Seam-Check.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Checker's words (Recommended)". Applied by Opus:
+- 3.1.3 split: "He says the teaching Cleomenes upheld had been brought to Rome by Epigonus." (R15, R31) "Tertullian names Praxeas instead." (R35). Hippolytus is no longer made to deny Praxeas, and no claim is made about who the two men were.
