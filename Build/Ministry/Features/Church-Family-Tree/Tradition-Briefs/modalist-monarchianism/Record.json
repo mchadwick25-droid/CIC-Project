@@ -1,18 +1,27 @@
 {
   "kind": "tradition",
   "parts": null,
-  "rounds": [],
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    }
+  ],
   "outcome": "",
   "usage": {
     "research": 302609,
     "research-check": 194659,
     "research-mend": 204083,
-    "author": 155234
+    "author": 155234,
+    "seat-seeker": 75332,
+    "seat-skeptic": 75355
   },
   "reported": {
     "research": 302609,
     "research-check": 194659,
     "research-mend": 204083,
-    "author": 155234
+    "author": 155234,
+    "seat-seeker": 75332,
+    "seat-skeptic": 75355
   }
 }
