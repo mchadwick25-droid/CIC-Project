@@ -1020,7 +1020,7 @@
         {
           "when": "392",
           "text": "Jerome names writers who wrote against the Novatians: Reticius of Autun, a great volume against Novatian; Eusebius of Emesa, against Jews, pagans and Novatians; and Pacian of Barcelona, against the Novatians.",
-          "reference": "Jerome, Lives of Illustrious Men 82, 86, 106, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41086-41087, 41219, 41421-41423",
+          "reference": "Jerome, Lives of Illustrious Men 82, 91, 106, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41086-41087, 41219, 41421-41423",
           "note": "None of the three books is held."
         }
       ]
@@ -1410,11 +1410,11 @@
     },
     {
       "modern": "Set up a ladder, Acesius, and climb up to heaven alone.",
-      "printed": "θὲς ὦ ᾿Ακέσιεΐ κλίμακα, καὶ μόνος ἀνάβηθι εἰς τὸν ao φοὐρανόν",
+      "printed": "θὲς ὦ ᾿Ακέσιε κλίμακα, καὶ μόνος ἀνάβηθι εἰς τὸν οὐρανόν",
       "work": "Constantine to Acesius, in Socrates, Church History I.10, ed. Hussey",
       "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
       "lines": "9912-9913",
-      "uncertain": "Spelled as the scan of Hussey's print reads: the stray ao stands before φοὐρανόν, which is τὸν οὐρανόν, to heaven, broken across two lines.",
+      "uncertain": "Spelled as Hussey's print has it. The scan sets a footnote mark after Ακέσιε, a stray ao after τὸν and a stray φ before οὐρανόν; none belongs to the text.",
       "englishPrinted": "Place a ladder, Acesius, and climb alone into heaven.",
       "englishFile": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
       "englishLines": "3720-3721"

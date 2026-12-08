@@ -276,7 +276,7 @@
     {
      "when": "date unknown",
      "text": "Ptolemy tells Flora that the whole law comes from three sources: from God, from Moses and from the elders. He divides God's own part three ways again, and its pure part is the Ten Commandments.",
-     "reference": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33, cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 34327, 34408"
+     "reference": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33, cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt lines 34327-34329, 34332-34333, 34407-34408"
     },
     {
      "when": "date unknown",
@@ -559,7 +559,7 @@
     },
     {
      "when": "date unknown",
-     "text": "Irenaeus writes that those from Valentinus speak to church members, whom they call common and churchly, and ask why the church keeps aloof from them when they hold similar doctrines. To those they win, they then describe in private the unspeakable mystery of their fullness.",
+     "text": "Irenaeus writes that those from Valentinus speak to church members, whom they call common and churchly, and ask why the church keeps aloof from them, and calls them heretics, when they hold similar doctrines and say the same things. To those they win, they then describe in private the unspeakable mystery of their fullness.",
      "reference": "Irenaeus, Against Heresies III.15.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 42121-42141",
      "note": "An opponent's charge."
     },
@@ -797,8 +797,8 @@
     },
     {
      "when": "date unknown, 4th century",
-     "text": "Aphrahat writes that those of Valentinus fast and call their sins to mind but have no one to give the reward. He asks who will reward the fasting of Valentinus, who preaches that there were many makers and says the perfect God cannot be named by the mouth or searched out by the mind.",
-     "reference": "Aphrahat, Demonstration III.9, cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt lines 9993-10001",
+     "text": "Aphrahat writes that the followers of false teachings fast and call their sins to mind but have no one to give the reward. Among them he asks who will reward the fasting of Valentinus, who preaches that there were many makers and says the perfect God cannot be named by the mouth or searched out by the mind.",
+     "reference": "Aphrahat, Demonstration III.9, cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt lines 9991-10001",
      "note": "An opponent's account, rendered from the printed Latin; the Syriac in the file did not survive the scan. Valentinus here stands for his followers who fast."
     },
     {
@@ -823,7 +823,7 @@
      "when": "late in the 4th century, under Theodosius",
      "text": "Ambrose, bishop of Milan, writes to the emperor Theodosius that some monks, singing psalms on their way by custom to the festival of the Maccabees, found the Valentinians stopping the road. Enraged by their insolence, the monks burnt the Valentinians' hurriedly built temple in a country village. Ambrose asks whether the burning should be avenged, since, he says, the Valentinians worship thirty-two aeons, powers above, whom they call gods.",
      "reference": "Ambrose, Letter 40.16, cic/texts/npnf210_ambrose-select-works-letters.xml lines 43306-43315",
-     "note": "Ambrose's account; insolence is his word. He says only some country village; the tie to Callinicum is a modern editor's."
+     "note": "Ambrose's account; insolence is his word. He says only some country village."
     }
    ]
   },
@@ -833,7 +833,7 @@
    "lines": [
     {
      "when": "30 May 428",
-     "text": "A law forbids the Eunomians, Valentinians, Montanists or Priscillianists, Phrygians, Marcianists and Borborians to meet or to pray anywhere on Roman soil.",
+     "text": "A law forbids the Eunomians, Valentinians, Montanists or Priscillianists, Phrygians, Marcianists, Borborians and ten other groups, the Manichaeans last, to meet or to pray anywhere on Roman soil.",
      "reference": "Theodosian Code XVI.5.65, cic/texts/theodosianus-16_mommsen-meyer1905.txt lines 88510, 88531-88538",
      "note": "The law's own date."
     }
@@ -869,6 +869,7 @@
    "work": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33.3, ed. Holl",
    "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
    "lines": "34163",
+   "secondReading": "same",
    "uncertain": "The clause before it, through not knowing the Father of all, is on the line above (34162)."
   },
   {
@@ -877,6 +878,7 @@
    "work": "Valentinus, a homily, in Clement of Alexandria, Stromata IV.13, English in Ante-Nicene Fathers 2",
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
    "lines": "39091-39093",
+   "secondReading": "same",
    "uncertain": "Clement's Greek is not held, so the wording is made from the printed English. The print names the author Valentinian; the chapter is on Valentinus."
   },
   {
@@ -885,6 +887,7 @@
    "work": "Valentinus, a letter, in Clement of Alexandria, Stromata II.20, English in Ante-Nicene Fathers 2",
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
    "lines": "34301-34302",
+   "secondReading": "same",
    "uncertain": "Clement's Greek is not held, so the wording is made from the printed English. The heart is named in the sentence before it."
   },
   {
@@ -893,7 +896,8 @@
    "work": "Ptolemy, Letter to Flora, in Epiphanius, Panarion 33, ed. Holl",
    "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
    "lines": "34522-34523",
-   "uncertain": "The Greek runs on to line 34526, but the scan breaks it with a stray word and a margin number, so the printed wording is given as far as the break. The rest, εὐχαριστίας χαὶ διὰ τῆς εἰς τοὺς πλησίον χοινωνίας χαὶ εὐποιίας, is on line 34526."
+   "secondReading": "minor",
+   "uncertain": "The Greek runs on to line 34526, but the scan misreads the next word, καὶ, as Aal at the end of line 34523, so the printed wording is given as far as that. The rest is δοξῶν χαὶ on line 34523 and, after a margin number, εὐχαριστίας χαὶ διὰ τῆς εἰς τοὺς πλησίον χοινωνίας χαὶ εὐποιίας on line 34526."
   },
   {
    "modern": "I see all things hanging on spirit; I know all things are carried by spirit.",
@@ -901,6 +905,7 @@
    "work": "Valentinus, a psalm, in Hippolytus, Refutation of All Heresies VI.37, English in Ante-Nicene Fathers 5",
    "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
    "lines": "9798-9799",
+   "secondReading": "minor",
    "uncertain": "The Greek of the second half is held; the first half is garbled in the scan. The English print adds in air.",
    "original": "πάντα δ᾽ ὀχούμενα πνεύματι νοῶ",
    "originalFile": "cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt",
@@ -912,6 +917,7 @@
    "work": "Heracleon, on Luke 12:8-12, in Clement of Alexandria, Stromata IV.9, English in Ante-Nicene Fathers 2",
    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
    "lines": "38781-38782",
+   "secondReading": "same",
    "uncertain": "Clement's Greek is not held, so the wording is made from the printed English."
   }
  ],

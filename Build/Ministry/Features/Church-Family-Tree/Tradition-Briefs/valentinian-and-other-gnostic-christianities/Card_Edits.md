@@ -41,8 +41,8 @@ Each numbered item below is one edit.
 
 22. Old: none. New: 6, one for each quotation the brief gives: Ptolemy on the Father made known; Valentinus's homily; his letter on the heart; Ptolemy on offerings; Valentinus's psalm; Heracleon on confession.
     Evidence: each printed wording stands in its lines (the validator checks it). The Ptolemy lines are in Greek, which the Library holds. The psalm gives the printed English with its Greek original beside it. The homily, the letter and Heracleon are made from the printed English, because Clement's Greek is not held; each entry says so.
-23. Printed wording that cannot be given whole, noted on the entry: Ptolemy's offerings are given as far as a break in the scan of Holl's edition (a stray word and a margin number at lines 34524-34525); the rest is named on line 34526.
-24. All six have no verdict yet. Each is over six words, so each waits for a blind second reading (`tools/list_second_readings.py` lists them). The validator names exactly these six and no other fault.
+23. Printed wording that cannot be given whole, noted on the entry: Ptolemy's offerings are given as far as a break in the scan of Holl's edition (καὶ misread as Aal at the end of line 34523); the rest is named, on lines 34523 and 34526.
+24. Second readings, set at the card check against the source checker's renderings: Ptolemy on the Father made known, the homily, the letter on the heart and Heracleon, same; Ptolemy on offerings (dumb animals and through left out) and the psalm (know for perceive), minor.
 
 ## Timeline
 
@@ -53,7 +53,7 @@ Each numbered item below is one edit.
 29. Added the teaching, Scripture and life rows that have no home yet, so the map holds the whole subject: Valentinus on the angels and the seed (R13), on the painter (R77), on Jesus's food (R17); Heracleon on John (R32, R81 to R85, R35, R36); Basilides on love, desire and forgiveness (R79, R80, R41); Isidore (R38, R39, R40); Basilides's followers on marriage and the feast of the baptism (R78, R86); Epiphanes (R46); the Sethians (R97); Irenaeus on Ptolemy's school (R48, R50); Irenaeus on the rites and on Marcus (R52 to R58); Hippolytus on the rite of Redemption (R89, R90); the Valentinians on marriage (R63); Valentinus's psalm and On Friends (R18, R16).
 30. Added the lines whose home is elsewhere on the tree, so the timeline is complete: Polycarp (R9); Bardaisan (R69, R70); Ambrose won by Origen (R103); Florinus (R104); Tatian (R105); Celsus and Origen (R106, R107, R108); Aphrahat and Ephrem (R112, R113); the law of 428 (R111); Epiphanius's youth (R109); the burning of the temple (R74).
 31. Changed: "home to many spirits" in the line on Valentinus's letter is now "home to many demons", the print's word (R14, line 34300).
-32. Changed: Irenaeus's line on speaking to church members. Old: "ask why they are called heretics when they hold the same teaching". New: "ask why the church keeps aloof from them when they hold similar doctrines". The print says the church members keep aloof (R59, lines 42123-42141). Evidence the same.
+32. Changed: Irenaeus's line on speaking to church members. Old: "ask why they are called heretics when they hold the same teaching". New: "ask why the church keeps aloof from them, and calls them heretics, when they hold similar doctrines and say the same things". The print gives both questions (R59, lines 42135-42139). "tell in private the mystery" is now "describe in private the unspeakable mystery", the print's words (line 42140).
 33. Changed: Irenaeus's line on the Gospel of Truth now adds his complaint that they boast of more gospels than there are (R61).
 34. Changed: the line on Basilides and martyrs moved to the Basilides period and now carries the rest of the sentence: they are accused on other grounds, so that they are not reproached as the adulterer or the murderer, but suffer because they are Christians (R37, lines 38954-38960).
 35. Changed: the line on Origen answering Heracleon, which gave Capernaum alone, is now four lines, each on what Heracleon says, with its book in Origen's Commentary (R32, R33, R81, R85).
@@ -71,6 +71,26 @@ Each numbered item below is one edit.
 ## Corrections
 
 43. No statement on the card needed correcting beyond items 31 and 32. The card's old text made no claim a held source contradicts, except the two changes above.
+
+## Other changes to kept lines
+
+44. Clement on the founders of the heresies: "Antoninus" is now "Antoninus the elder", the print's words, and the note adds that the teacher is his followers' claim (lines 52955-52960).
+45. Polycarp: now "Polycarp of Smyrna", and "Valentinus and Marcion" is now "Valentinus, Marcion and the other heretics", as the print has it (lines 39869-39873).
+46. Tertullian's Prescription line: the text now says "under Eleutherus" (lines 21332-21339), with item 37.
+47. Tertullian on why Valentinus broke: the note adds that no other source gives a reason (lines 43109-43113).
+48. Valentinus's letter on the heart: the text adds "unclean", the print's word, and the reference is narrowed to lines 34292-34302.
+49. Irenaeus's Against Heresies line: "Eleutherius" is now "Eleutherus", the census spelling.
+50. Tertullian on the simple: the note "An opponent's charge." is added.
+51. Eusebius on Bardaisan: adds that he refuted most of Valentinus's fictions and fancied he had come to the more correct opinion (lines 26652-26655).
+52. The Chronicle lines: "the year is a conversion, worked out" is now "the year is worked out".
+
+## Card check
+
+53. Ptolemy on the law's three sources: the reference now holds the second split of God's part, lines 34327-34329, 34332-34333, 34407-34408.
+54. The law of 428: the list adds "and ten other groups, the Manichaeans last", since the law names them too (lines 88533-88537).
+55. Ambrose: the note no longer names the modern editor's tie to Callinicum.
+56. Aphrahat: "those of Valentinus fast" is now "the followers of false teachings fast", and "He asks" is now "Among them he asks". Aphrahat says it of all of them, then names Marcion, Valentinus and Mani's school; the reference now starts at line 9991, where he names them.
+57. Ptolemy on offerings: the note now gives the scan's misreading and all the rest of the Greek, δοξῶν χαὶ included.
 
 ## Not found
 
@@ -115,5 +135,5 @@ Fields of the entry outside the card that carry a claim the held sources contrad
 ## For Mark
 
 - Where Basilides belongs, and whether Marcus folds into this tradition, is still open (`Open-Questions.md`, item 2). The card holds both for now: Basilides in his own period, and Marcus in the late second century and the early third.
-- The six quotations await blind second readings before the validator passes.
+- The six quotations have their second readings; the validator, on a scratch copy of the census with this card, passes with no error.
 - The Connections list has no field on the entry; where it goes is for Mark.
