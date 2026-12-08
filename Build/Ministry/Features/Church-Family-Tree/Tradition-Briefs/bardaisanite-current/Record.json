@@ -14,8 +14,10 @@
     "research-mend": 224429,
     "author": 417274,
     "seat-seeker": 156458,
-    "seat-skeptic": 75929,
-    "seat-scholar": 80377
+    "seat-skeptic": 157702,
+    "seat-scholar": 80377,
+    "seat-pastor": 81311,
+    "seat-teacher": 81629
   },
   "reported": {
     "research": 319144,
@@ -23,7 +25,9 @@
     "research-mend": 224429,
     "author": 250739,
     "seat-seeker": 81375,
-    "seat-skeptic": 75929,
-    "seat-scholar": 80377
+    "seat-skeptic": 81773,
+    "seat-scholar": 80377,
+    "seat-pastor": 81311,
+    "seat-teacher": 81629
   }
 }
