@@ -43,7 +43,8 @@
     "recheck": 142858,
     "outside-check": 100896,
     "apply-choice": 43000,
-    "card": 130288
+    "card": 130288,
+    "card-check": 247877
   },
   "reported": {
     "research": 341081,
@@ -64,7 +65,8 @@
     "recheck": 142858,
     "outside-check": 100896,
     "apply-choice": 43000,
-    "card": 130288
+    "card": 130288,
+    "card-check": 247877
   },
   "settled": [
     "outside"
