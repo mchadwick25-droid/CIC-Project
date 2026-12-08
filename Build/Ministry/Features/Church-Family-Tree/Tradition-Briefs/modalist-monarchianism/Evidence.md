@@ -28,7 +28,7 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 1 | 6 | 3 | Dionysius, who had charge of those churches, | R60, R86 | R60: npnf204 29577-29606; R86: npnf204 29727-29731 | The same | No: the same witness, named in the sentence before. |
 | 1 | 7 | 1 | Their opponents called them Noetians and Sabellians, | R77, R98, R106 | R77: Augustine 1715-1717, 1751-1758; R98: npnf204 57854-57859; R106: npnf203 56909-56917 | Hippo, about 428; Antioch, 344; Aquileia | No. |
 | 1 | 7 | 2 | In 256 Cyprian, bishop of Carthage, put | R56 | R56: anf05 38515-38524 | Carthage, 256 | No: Cyprian acts in the sentence. |
-| 1 | 7 | 3 | Churches later wrote the answer into their | R98, R106 | R98: npnf204 57854-57859; R106: npnf203 56909-56917 | Antioch, 344; Aquileia, before Rufinus's day | No. |
+| 1 | 7 | 3 | Churches wrote the answer into their creeds. | R98, R106 | R98: npnf204 57854-57859; R106: npnf203 56909-56917 | Antioch, 344; Aquileia, before Rufinus's day | No. |
 | 1 | 7 | 4 | In 344 eastern bishops at Antioch condemned | R98 | R98: npnf204 57854-57859 | Antioch, 344 (the Dates table's wording) | No. |
 | 1 | 7 | 5 | At Aquileia, in north Italy, the church | R106 | R106: npnf203 56909-56917 | The creed of Aquileia, before Rufinus wrote there in the early 400s | No. |
 | 1 | 8 | 1 | Even so, in the 370s Epiphanius, a | R67 | R67: Epiphanius 30236-30240 | Mesopotamia and around Rome, about 375 | Yes: his report of his own day; his leaning given. |
@@ -40,7 +40,7 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 2 | 1 | Tertullian, a Christian writer of Carthage who | R42, R34 | R42: anf03 51162-51168, Kroymann 11820-11826; R34: anf03 51011-51016 | The same | Yes: his judgment of the simple stays his. He does not say they held the teaching (Do not say). |
 | 2 | 2 | 2 | He would not call them unwise. | R42 | R42: anf03 51162-51163 | The same | No: Tertullian's own guard, kept. |
 | 2 | 2 | 3 | Their rule of faith had brought them | R42 | R42: anf03 51166-51168 | The same | No: the reason Tertullian gives for their fright. |
-| 2 | 3 | 1 | At Smyrna, at Rome and in North | R9, R44, R54, R102 | R9: anf05 23176-23190; R44: anf03 52553-52565; R54: anf05 63104-63107; R102: Epiphanius 30313-30319 | Noetus's school; Tertullian's city; Rome, mid-200s; Epiphanius's day | No: sources of more than one place agree. "North Africa" is Tertullian's region (S3, Carthage). |
+| 2 | 3 | 1 | Noetus's school, the believers at Rome and | R9, R44, R54, R102 | R9: anf05 23176-23190; R44: anf03 52553-52565; R54: anf05 63104-63107; R102: Epiphanius 30313-30319 | Noetus's school; Tertullian's city; Rome, mid-200s; Epiphanius's day | No: sources of more than one place agree. |
 | 2 | 3 | 2 | From the prophets they took the word | R10, R44, R102 | R10: anf05 23192-23204; R44: anf03 52553-52557; R102: Epiphanius 30313-30319 | The same | No. |
 | 2 | 3 | 3 | From the Gospel they took Jesus' words | R13, R44, R54, R102 | R13: anf05 23439-23481; R44: anf03 52557-52565; R54: anf05 63104-63107; R102: Epiphanius 30377-30379 | The same | No. |
 | 2 | 3 | 4 | Novatian, a presbyter at Rome in the | R51, R52 | R51: anf05 62899-62909, Fausset 10280-10291; R52: anf05 63441-63453, Fausset 11808-11820 | Rome, mid-200s | Yes: the reasoning as he heard it at Rome. |
@@ -55,7 +55,7 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 6 | 3 | Others, afraid to speak against the Father, | R47, R41 | R47: anf03 53516-53520, Kroymann 14353-14361; R41: anf03 51137-51141 | The same | No: the same witness. Their fear is the reason he gives. |
 | 2 | 6 | 4 | Cleomenes's followers at Rome said that on | R21 | R21: anf05 13569-13575, Wendland 18003-18010 | Cleomenes and his followers at Rome | No. "Died to appearance" is not told; what is told stands in the same lines. |
 | 2 | 7 | 1 | Origen, a teacher in the East who | R55 | R55: anf09 22531-22537 | Origen's churches, first half of the 200s | Yes: he names no one (Do not say). |
-| 2 | 7 | 2 | In Libya some objected that if Father, | R90 | R90: npnf208 14417-14423 | Libya, 260s; Dionysius's words, kept by Basil | No: the objection is as their opponent gives it. |
+| 2 | 7 | 2 | Some objected, as Dionysius, bishop of Alexandria, | R90 | R90: npnf208 14417-14423 | Dionysius's treatise to Dionysius of Rome, 260s; kept by Basil | Yes: the objection is as their opponent gives it. |
 | 2 | 8 | 1 | Long after Noetus, believers were still explaining | R100 | R100: Epiphanius 30245-30252 | The Sabellians of Epiphanius's day, about 375 | No. |
 | 2 | 8 | 2 | Epiphanius of Cyprus, writing against them in | R100, R101 | R100: Epiphanius 30245-30252; R101: Epiphanius 30299-30311 | The same | Yes: his report of his own day, not of the first teachers (Do not say). |
 | 2 | 8 | 3 | There were three names in one being, | R100 | R100: Epiphanius 30245-30252 | The same | No. |
