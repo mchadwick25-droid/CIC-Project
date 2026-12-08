@@ -2,7 +2,7 @@
 
 For the card writer: what this brief's work turned up that the card may not hold.
 
-Four sections are printed on the visitor's notes page exactly as written (`checks/build_notes.py`): Told elsewhere, Sources this brief stands on, Qualifications and disputes, and Dates. Write those for a visitor, in plain words. Keep row numbers, files and lines to the columns named for them.
+Three sections are printed on the visitor's notes page exactly as written (`checks/build_notes.py`): Sources this brief stands on, Qualifications and disputes, and Dates. Write those for a visitor, in plain words. Keep row numbers, files and lines to the columns named for them. Told elsewhere prints only its rows whose home is a live tree entry, each home by its name with a link to its page; so write a live home as its census id, more than one joined by commas.
 
 ## Sent to the card by the plan
 

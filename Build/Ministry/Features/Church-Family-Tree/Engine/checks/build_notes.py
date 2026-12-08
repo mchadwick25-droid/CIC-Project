@@ -6,6 +6,7 @@
 Every word on the page is copied from `Card-Handover.md` or from the Quotes table of
 `Evidence.md`. The page adds its headings and nothing else. A column that holds only the
 engine's own references (rows, files, lines, the original's line, whether a home exists) is left off.
+Told elsewhere lists only what a visitor can open: a row whose home is a live tree entry, by its census name, linked to its tree page.
 
 `--paste` writes the one file Mark gives an outside review (steps/outside-review.md): the
 fixed request, the brief as heard, part by part, and the same notes, as plain text.
@@ -13,6 +14,7 @@ fixed request, the brief as heard, part by part, and the same notes, as plain te
 from __future__ import annotations
 
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -35,6 +37,9 @@ REQUEST = (
     "List only each sentence after which a listener would believe something false or lose the thread, and anything the notes "
     "show the record holds that the brief lacks. Quote each sentence and say why. Leave out wording you would only prefer."
 )
+CENSUS = Path(__file__).resolve().parents[6] / "cic-website" / "data" / "world-census.json"
+HOME = re.compile(r"^its one home$", re.I)
+HOME_TITLE = "Where it is told"
 STYLE = build_page.STYLE + "h2{margin-top:2em;font-size:1.1rem}th{font-size:.8rem}"
 
 
@@ -57,12 +62,44 @@ def content(folder: Path, name: str, heading: str) -> tuple[list[list[str]], lis
     return [], [line.strip()[2:] for line in text.splitlines() if line.strip().startswith("- ")]
 
 
+def names() -> dict[str, str]:
+    """Each live tree entry's census id and name."""
+    return {m["id"]: m["name"] for m in json.loads(CENSUS.read_text(encoding="utf-8"))["movements"]}
+
+
+def live_homes(rows: list[list[str]]) -> tuple[list[list[str]], list[list[tuple[str, str]]]]:
+    """Told elsewhere: only the rows whose every home is a live tree entry, each home as its census name; and each row's (id, name) homes."""
+    at = next((i for i, c in enumerate(rows[0]) if HOME.match(c)), None) if rows else None
+    if at is None:
+        return [], []
+    known = names()
+    kept, homes = [[HOME_TITLE if i == at else c for i, c in enumerate(rows[0])]], [[]]
+    for row in rows[1:]:
+        ids = [h.strip() for h in row[at].split(",")] if at < len(row) else []
+        if ids and all(h in known for h in ids):
+            kept.append(row[:at] + ["; ".join(known[h] for h in ids)] + row[at + 1:])
+            homes.append([(h, known[h]) for h in ids])
+    return (kept, homes) if len(kept) > 1 else ([], [])
+
+
+def table(rows: list[list[str]], homes: list[list[tuple[str, str]]] | None = None) -> str:
+    def cell(n: int, i: int, c: str) -> str:
+        if homes and homes[n] and rows[0][i] == HOME_TITLE:
+            return "; ".join(f'<a href="../{html.escape(h)}.html">{html.escape(name)}</a>' for h, name in homes[n])
+        return build_page.inline(c)
+
+    head = "".join(f"<th>{build_page.inline(c)}</th>" for c in rows[0])
+    body = "".join("<tr>" + "".join(f"<td>{cell(n, i, c)}</td>" for i, c in enumerate(row)) + "</tr>" for n, row in enumerate(rows) if n)
+    return f'<div class="scroll"><table><tr>{head}</tr>{body}</table></div>'
+
+
 def section(folder: Path, title: str, name: str, heading: str) -> str:
     rows, items = content(folder, name, heading)
+    homes = None
+    if title == "Told elsewhere":
+        (rows, homes), items = live_homes(rows), []
     if rows:
-        head = "".join(f"<th>{build_page.inline(c)}</th>" for c in rows[0])
-        body = "".join("<tr>" + "".join(f"<td>{build_page.inline(c)}</td>" for c in row) + "</tr>" for row in rows[1:])
-        return f'<h2>{html.escape(title)}</h2><div class="scroll"><table><tr>{head}</tr>{body}</table></div>'
+        return f"<h2>{html.escape(title)}</h2>" + table(rows, homes)
     if items:
         return f"<h2>{html.escape(title)}</h2><ul>" + "".join(f"<li>{build_page.inline(i)}</li>" for i in items) + "</ul>"
     return ""
@@ -92,6 +129,8 @@ def paste(folder: Path) -> str:
     out += ["", "# Sources and notes"]
     for title, name, heading in SECTIONS:
         rows, items = content(folder, name, heading)
+        if title == "Told elsewhere":
+            rows, items = live_homes(rows)[0], []
         if rows or items:
             out += ["", f"## {title}", ""]
             out += ["| " + " | ".join(row) + " |" for row in rows[:1]] + (["|" + "---|" * len(rows[0])] if rows else [])
