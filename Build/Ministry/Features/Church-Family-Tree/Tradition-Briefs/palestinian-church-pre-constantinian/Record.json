@@ -48,7 +48,8 @@
     "recheck-scholar": 79669,
     "recheck": 135273,
     "outside-mend": 110141,
-    "outside-check": 107119
+    "outside-check": 107119,
+    "apply-choice": 83620
   },
   "reported": {
     "research": 346847,
@@ -74,7 +75,8 @@
     "recheck-scholar": 0,
     "recheck": 135273,
     "outside-mend": 110141,
-    "outside-check": 107119
+    "outside-check": 107119,
+    "apply-choice": 83620
   },
   "settled": [
     "outside"
