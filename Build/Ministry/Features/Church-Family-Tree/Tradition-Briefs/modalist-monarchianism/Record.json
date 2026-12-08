@@ -13,6 +13,10 @@
     {
       "stage": "recheck",
       "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "PASS"
     }
   ],
   "outcome": "",
