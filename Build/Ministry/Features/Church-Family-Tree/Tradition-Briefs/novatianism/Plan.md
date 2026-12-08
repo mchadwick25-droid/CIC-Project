@@ -6,7 +6,7 @@ Kind: tradition · Parts: 3 of a top of 3
 
 **The weights**
 
-Record shares count their own rows (40); brief shares count sentences.
+Record: their own rows (40). Brief: sentences.
 
 | What their own record dwells on | Share of the record | Share of the brief |
 |---|---|---|
@@ -29,7 +29,7 @@ Lopsided, said once in part 1: their own words are Novatian's three works, the c
 
 **Told short:** In Rome in 250, under the emperor Decius, the church had no bishop. Its clergy's letter, by their presbyter Novatian, said those who had sacrificed to the gods might knock at the church's door, but not break it down. In 251 Cornelius became bishop and let them in, and Novatian's followers made him a rival bishop. Calling themselves the Cathari, the pure, they urged the fallen to repent but would not take them back, leaving pardon to God. Their churches spread east to Constantinople. There, under the emperor Constantius, men came to destroy their church at Pelargus. Its people, women and children too, took it down and carried it away.
 
-**Rows:** R26, R14, R22, R24 (opening); R2, R82 (center); R1, R9, R5, R190; R27, R29, R31, R33; R41 (pointer); R76, R56, R4 (credited); R51, R62, R63; R89, R88, R103, R125; R92, R93, R95 (ending, in the scene).
+**Rows:** R26, R14, R22, R24 (opening); R2, R82 (center); R1, R9, R5, R190; R27, R29, R31, R33; R41 (pointer); R76, R56, R4 (credited); R51, R62, R63; R89, R88, R103, R125; R92, R93, R95 (ending).
 
 ## Part 2: A ladder to heaven
 
@@ -76,4 +76,4 @@ Lopsided, said once in part 1: their own words are Novatian's three works, the c
 
 Novatus or Novatian (R78-R80, R214-R216); his ordination (R7-R9); no hope or pardon left to God (R4, R156, R197); Trophimus (R191); the Stoic charge (R192); Phrygian temperance, a guess (R104); Cyzicus (R99, R174, R175); Agelius's start (R114, R177); laws of 413-428 (R150-R152); later canons and Siricius (R154, R155, R211, R212); books against them (R153, R162); On the Trinity's names (R161); Auxanon (R84); wonders (R91, R140, R178); churches taken at Alexandria and Rome (R132-R134); Mauretania (R213); prayer (R120); later splits (R123, R131); R167.
 
-**Flags for Mark:** None; three parts, at the top.
+**Flags for Mark:** None.
