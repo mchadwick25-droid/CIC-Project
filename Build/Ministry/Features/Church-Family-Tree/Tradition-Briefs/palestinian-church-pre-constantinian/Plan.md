@@ -2,7 +2,7 @@
 
 Kind: tradition · Parts: 3 of a top of 3
 
-**The center** (one line, as they would say it): They gave themselves to the Scriptures and to those in need, and confessed one God and Christ as king, even to death.
+**The center** (one line, as they would say it): They gave themselves to the Scriptures and to the needy, and confessed one God and Christ Jesus as king, even to death.
 
 **The weights**
 
@@ -14,32 +14,33 @@ Kind: tradition · Parts: 3 of a top of 3
 | Leaders, succession, Easter and ties with other churches | 34 | 14% |
 | Care for the poor, prisoners and the dead; worship; faith in their own words | 29 | 9% |
 | Holy places; wonders; the strict life | 11 | 3% |
+| What came of them: the library at Caesarea and Pamphilus's copies, used by Eusebius and Jerome; the Easter letter kept; Africanus used (R15, R114, R116-R117, R121-R122, R124-R125, R141) | later witnesses, heaviest first | told in part 1, part 2 and the card |
 
 Lopsided: nearly half their own rows are Eusebius's, mostly his Martyrs of Palestine, so the record is heaviest on 303-311 and on suffering. Before 303 it is a few letters and two school pieces, from bishops and the learned.
 
 **Whose record this is, and where the brief says so:** the church's own, nearly all through Eusebius, a member of the Caesarea church and eyewitness (S10, S11). Part 1 says so once, in the sentence on him. Epiphanius, hostile and late, and Firmilian, outside, do not set proportions.
 
-## Part 1: Two bishoprics, one Easter
+## Part 1: The letter, the edicts and the library
 
 **Told short** (see Short-Telling.txt, Part 1)
 
-**Rows:** R1-R6, R9-R14, R92, R101-R106, R109-R112, R134, R135.
+**Rows:** R1-R3, R15, R58, R82, R92, R100, R114, R116, R117, R121, R122, R124, R125, R141. The bishops, Alexander, Narcissus, ties with Antioch and holy places (R4-R6, R9-R14, R101-R106, R109-R112, R134, R135) go to the card or their homes, not told here, so part 1 holds few names.
 
 ## Part 2: The school and the library at Caesarea
 
 **Told short** (Part 2)
 
-**Rows:** R15-R19, R21-R24, R26-R27, R28-R33, R35-R36, R37-R39, R41-R44, R46-R56, R79, R113-R114, R116, R119, R121-R122, R124-R125, R141.
+**Rows:** R16-R19, R21-R24, R26-R27, R28-R33, R35-R36, R37-R39, R41-R44, R46-R56, R79, R113, R119.
 
 ## Part 3: The eight years
 
 **Told short** (Part 3)
 
-**Rows:** R58-R65, R67-R76, R78, R81-R86, R88-R91, R96-R100, R108, R130-R133, R144-R145, R95.
+**Rows:** R59-R65, R67-R76, R78, R81, R83-R86, R88-R91, R96-R99, R108, R130-R133, R144-R145, R95.
 
 ## Across the brief
 
-**Opening** (part 1): the bishops' closing words, "send copies of our letter to every church," with Alexandria keeping the day by letters (R1-R3). Part 3 opens on Procopius at the libation (R59, R132); part 2 on the bishops asking Origen to preach (R16-R17).
+**Opening** (part 1): the bishops' letter, "send copies of our letter to every church," with Alexandria keeping the day by letters (R1-R3). Part 3 opens on Procopius at the libation (R59, R132); part 2 on the bishops asking Origen to preach (R16-R17).
 
 **Quotes** (row, job):
 - R3: how the churches kept faith with each other by letter.
