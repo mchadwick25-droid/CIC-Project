@@ -22,7 +22,7 @@ Every piece the brief leaves out, with its one home. The brief does not point to
 | Hippolytus filing Bardaisan among the eastern followers of Valentinus | R86 | valentinian-and-other-gnostic-christianities | yes |
 | The teacher joining his pupils' talk | R2 | card | yes |
 | Rabbula's own life and his dealings with the city's dissenters, past what this brief tells | R89, R90, R91 | a person entry, or a story on syriac-edessa-nisibis | no: waiting list |
-| Their teaching in depth: atoms of reason, power and intention; sight, space and notions; the Governors; the Law; the soul from the Seven; the body and its rising; the moon; the other paradise; the Word and the Virgin | R35, R36, R37, R39, R51, R53, R54, R56, R65, R66, R67, R80, R104, R107, R123 | the teaching segment | no: waiting list |
+| Their teaching in depth: atoms of reason, power and intention; sight, space and notions; the Governors; the Law; the soul from the Seven; the body and its rising; the moon; the other paradise; the Word and the Virgin | R35, R36, R37, R39, R51, R53, R56, R65, R66, R67, R80, R104, R107, R123 | the teaching segment | no: waiting list |
 | Their teaching carried into Persia, and Simeon's writing against it | R121, R122 | card | yes |
 | Greek readers of their works: Eusebius's copy and its framing, Jerome's praise of the translation, the Clementine Recognitions, Jerome's use of the India account, Jerome counting Bardaisan among writers against heresy | R26, R71, R82, R116, R117, R118 | card | yes |
 | Later communities: their own gospel, not cut off from other Christians, two sects over light and darkness, scattered in China and Khorasan, light acting by free choice | R96, R97, R126, R127, R134 | card | yes |
