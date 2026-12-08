@@ -56,7 +56,8 @@
     "batch-apply": 116164,
     "card-sync": 141012,
     "card-check": 279701,
-    "card-fix": 122724
+    "card-fix": 122724,
+    "check": 118702
   },
   "reported": {
     "research": 346847,
@@ -90,7 +91,8 @@
     "batch-apply": 116164,
     "card-sync": 141012,
     "card-check": 279701,
-    "card-fix": 122724
+    "card-fix": 122724,
+    "check": 118702
   },
   "settled": [
     "outside"
