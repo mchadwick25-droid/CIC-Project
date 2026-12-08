@@ -8739,3 +8739,8 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 **What changed.** `Engine/steps/card-check.md`, new step 8: test each field under Entry fields in `Card_Edits.md`; where one is false or not held, give FIX with new words the evidence holds; a start or end year that moves the entry on the map goes to Mark with those words. Release already applies each entry-field change the card check passed. `Rulings.md` has the M28 row; `Lock.md` is written under M28.
 
 **The checks, after all five.** Rulings 136/136, lock 123 files, page limits all inside, the replay (2 standards) and the engine tests (66 passed) pass. These orders apply from the next batch; released briefs are not reopened.
+## 2026-12-08 — Old reference lines removed from two released briefs
+
+**Mark:** "go ahead in that order" (first, the stale reference lines; then the final report with the engine changes as change orders; then the next batch).
+
+The Bardaisan and Modalism entries still carried `briefReferences` written for their old briefs (11 and 14 lines), shown under "Quotations and references". No brief released by the engine carries the field; its card lists its sources and quotations. Both fields are removed (Modalism's `Card_Edits.md` named this as one of its two choices); the tree pages now show only each card's own quotations, as Novatianism's does. The release step will say so for the next batch (in the final report's change orders).
