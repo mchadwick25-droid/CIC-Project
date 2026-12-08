@@ -8578,3 +8578,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 **Mark's words.** Asked "are we drifting to more of names and he wrote than telling the stories", and shown that the briefs are not drifting against the older ones but that a fifth to a third of their sentences are about writing or a source telling: "i dont want to make a shift, just a slight pressure to not say he wrote so much, we have the sourcenotes".
 
 **What changed.** One sentence in `Brief-Kit/Kit.md`, Part 1, after "People who speak and act in the story are part of it, not citations": go light on "he wrote"; tell what a letter says, or what its writer did, and say "wrote" only where the writing is itself the act; the notes page shows who wrote what. No check counts it and no limit is set. It applies to briefs written from now on; released briefs are not reopened.
+
+## 2026-12-08 — CLAUDE.md: brief recordings need no sample (Mark)
+
+**Mark's words.** Asked how the "Paid bulk runs" line of `CLAUDE.md` should read beside his no-sample rule for brief audio: "Exempt brief audio (Recommended)".
+
+**What changed.** `CLAUDE.md`, "Paid bulk runs are gated", now says a Church Family Tree brief recorded with the approved settings in `Brief-Kit/Recording_Settings.md` needs no sample; Mark approves its audio tokens with the final report instead. A new voice, new settings or a new service still gets a sample first. This closes the point left "Not changed here" in the entry "Two stops for Mark; no sample recordings; token spend never stops a brief (M21)".
