@@ -22,7 +22,7 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 1 | 4 | 2 | Both were opponents, writing in the early | R1, R9, R34, R44 | R1: anf05 23116-23126; R9: anf05 23176-23190; R34: anf03 51011-51016; R44: anf03 52553-52565; Research.md, Their own weight, the lopsided note | Rome and Carthage, early 200s | Yes: the lopsided record, said once (Focus.md), folded into the witnesses' sentence. "In the early 200s" is the Dates table's rough wording. |
 | 1 | 5 | 1 | Tertullian says Praxeas, a man who had | R35 | R35: anf03 51036-51041, Kroymann 11710-11729 | Rome, from Asia; date not given | Yes: Tertullian's account, said as his. His scorn for the confessor's pride is not told; the prison stay is. Hippolytus's different man, Epigonus, is told in Part 3 (Do not say). |
 | 1 | 6 | 1 | A generation later, about 257, Dionysius, bishop | R57, R58, R85 | R57: npnf201 39476-39510; R58: npnf201 39512-39520, Feltoe 5691-5696; R85: npnf201 39406-39407 | Ptolemais in the Pentapolis of Libya, late 250s | No: Dionysius speaks for himself in his own letter. "About 257" is worked out (Dates). |
-| 1 | 6 | 2 | Some bishops of that region held it, Athanasius | R60 | R60: npnf204 29577-29606 | "Certain of the Bishops in Pentapolis, Upper Libya"; Athanasius at Alexandria about a century later | Yes: he alone gives the bishops and the envoys, and wrote long after. |
+| 1 | 6 | 2 | Athanasius, writing at Alexandria a century later, | R60 | R60: npnf204 29577-29606 | "Certain of the Bishops in Pentapolis, Upper Libya"; Athanasius at Alexandria about a century later (S10) | Yes: he alone gives the bishops and the envoys, and wrote long after; named first, with where he wrote (Flow-Check 1). |
 | 1 | 6 | 3 | As overseer of those churches, Dionysius sent | R60, R86 | R60: npnf204 29577-29606; R86: npnf204 29727-29731 | The same | No: Athanasius is named in the sentence before; "overseer" is his "had the charge of those churches". |
 | 1 | 7 | 1 | Their opponents called them Noetians and Sabellians, | R77, R98, R106 | R77: Augustine 1715-1717, 1751-1758; R98: npnf204 57854-57859; R106: npnf203 56909-56917 | Hippo, about 428; Antioch, 344; Aquileia | No. |
 | 1 | 7 | 2 | Cyprian, bishop of Carthage, set the Patripassians | R56 | R56: anf05 38515-38524 | Carthage, 256 | No: Cyprian acts in the sentence. |
@@ -56,22 +56,23 @@ One line for each sentence of the brief, in order. Rows are `Research.md` rows. 
 | 2 | 8 | 2 | Or it was like the sun, one | R100, R101 | R100: Epiphanius 30251-30252; R101: Epiphanius 30299-30302 | The same | No. |
 | 2 | 8 | 3 | The Son was sent once, at a | R101 | R101: Epiphanius 30302-30306 | The same | No. |
 | 3 | 1 | 1 | At Rome, in the time of Zephyrinus, | R16, R83, R84 | R16: anf05 13285-13291; R83: npnf201 32210-32211; R84: npnf201 35480-35530 | Rome, about 199 to about 217 | No: Hippolytus is named in the next sentence. Both years worked out (Dates). |
-| 3 | 1 | 2 | Hippolytus, who taught at Rome, calls | R15, R17 | R15: anf05 13283-13285, Wendland 17710-17714; R17: anf05 13298-13309 | Rome, under Zephyrinus | Yes: the judgment is Hippolytus's. He is named here, with where he taught, before any of his claims; his leaning comes in the next paragraph. |
+| 3 | 1 | 2 | Hippolytus, who taught there, calls Cleomenes | R15, R17 | R15: anf05 13283-13285, Wendland 17710-17714; R17: anf05 13298-13309 | Rome, under Zephyrinus | Yes: the judgment is Hippolytus's. He is named here, with where he taught ("there": Rome, from 3.1.1), before any of his claims; his leaning comes in the next paragraph. |
 | 3 | 1 | 3 | He says the teaching Cleomenes upheld | R15, R31 | R15: anf05 13280-13285, Wendland 17710-17714; R31: anf05 15528-15532 | Rome, under Zephyrinus | Yes: Hippolytus's account, said as his; "He" is Hippolytus, the subject of the sentence before. |
-| 3 | 1 | 4 | Tertullian names Praxeas instead. | R35 | R35: anf03 51036-51041, Kroymann 11710-11729 | Tertullian's Rome, from Asia | Yes: the old sources differ on who brought the teaching to Rome, so each is credited and the difference is said (Do not say); neither witness is made to deny the other. |
+| 3 | 1 | 4 | Tertullian, at Carthage, names Praxeas instead. | R35, R34 | R35: anf03 51036-51041, Kroymann 11710-11729; R34: anf03 51011-51016 | Tertullian's Rome, from Asia; Tertullian writing at Carthage (as part 1, 4.1; part 2, 1.2) | Yes: introduced with his city so Part 3 stands alone; the old sources differ on who brought the teaching to Rome, so each is credited and the difference is said (Do not say); neither witness is made to deny the other. |
 | 3 | 2 | 1 | Hippolytus fought the school and the | R17, R25 | R17: anf05 13298-13309; R25: anf05 13631-13640 | Rome, under Zephyrinus and Callistus | Yes: Rome rests on one witness, a rival, said once. "The bishops of Rome", so the school is not made theirs (Do not say). Where he taught is now told in 3.1.2. |
-| 3 | 2 | 2 | In his telling, gain won Zephyrinus over, | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "in his telling"; no other old source says it (Do not say). |
-| 3 | 2 | 3 | Then, he says, the bishop was drawn | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge. |
+| 3 | 2 | 2 | In his telling, gain won Zephyrinus over, | R16 | R16: anf05 13285-13291 | Rome, under Zephyrinus | Yes: "in his telling"; no other old source says it (Do not say). "The bishop" is Zephyrinus, R16's "he". |
+| 3 | 2 | 3 | Then, he says, Zephyrinus was drawn | R16 | R16: anf05 13291-13295 | The same | Yes: the same charge; R16's "(Zephyrinus) himself". |
 | 3 | 3 | 1 | Hippolytus says that as the school grew | R17 | R17: anf05 13298-13305 | The same | Yes. |
 | 3 | 3 | 2 | They held to that only a short | R17 | R17: anf05 13305-13309 ("wallow once again in the same mire") | The same | Yes: "as he puts it" marks the wallowing as Hippolytus's own words, in plain English. |
 | 3 | 4 | 1 | At Callistus's urging, Zephyrinus spoke to the | R24 | R24: anf05 13619-13623, Wendland 18076-18078 | Rome, Zephyrinus speaking in public | Yes: in Hippolytus's report, named in the paragraph. |
 | 3 | 4 | 2 | At another time he said it was | R24 | R24: anf05 13623-13625 | The same | No. |
 | 3 | 4 | 3 | By Hippolytus's account, the bishop kept the | R24 | R24: anf05 13625-13626 | The same | Yes: the hostile claim credited to him by name, since the "he" before it is Zephyrinus. |
-| 3 | 5 | 1 | Sabellius, who held to Cleomenes's | R23 | R23: anf05 13606-13616 | Rome, under Zephyrinus | Yes: his account, which credits Hippolytus and his circle ("during our admonition") and blames Callistus. |
+| 3 | 5 | 1 | Sabellius held to Cleomenes's teaching, and | R23 | R23: anf05 13606-13613 | Rome, under Zephyrinus | Yes: Hippolytus and his circle are named as the ones who warned him ("during our admonition"); the account is credited to him in the next sentence. |
+| 3 | 5 | 2 | But alone with Callistus, Hippolytus writes, | R23 | R23: anf05 13613-13616 | The same | Yes: his account, which blames Callistus. |
 | 3 | 6 | 1 | Zephyrinus died about 217, and Callistus became | R26, R84 | R26: anf05 13816-13817; R84: npnf201 35480-35530 | Rome, 217 | No. "About 217" is worked out (Dates). |
 | 3 | 6 | 2 | He then put Sabellius out of the | R26 | R26: anf05 13817-13818, Wendland 18210-18211 | Rome, soon after 217 | No. |
-| 3 | 6 | 3 | Hippolytus thought Callistus did it from fear | R26 | R26: anf05 13818-13822, Wendland 18211-18213 | The same | Yes: the motive is his charge (Do not say). |
-| 3 | 7 | 1 | Hippolytus reports that Sabellius often accused | R27 | R27: anf05 13837-13841, Wendland 18216-18219 | Rome, Callistus bishop | Yes: both charges are known only through him. R25's speaker is unclear, so the taunt stands on R27. |
+| 3 | 6 | 3 | Hippolytus thought Callistus did it because | R26 | R26: anf05 13818-13822, Wendland 18211-18213 | The same | Yes: the motive is his charge (Do not say). The fear is of Hippolytus ("from apprehension of me"), now named so it is not heard as Sabellius. |
+| 3 | 7 | 1 | Sabellius, Hippolytus reports, often accused | R27 | R27: anf05 13837-13841, Wendland 18216-18219 | Rome, Callistus bishop | Yes: both charges are known only through him. R25's speaker is unclear, so the taunt stands on R27. |
 
 ## Quotes
 
@@ -194,3 +195,23 @@ None. The check finds no card line out of step: the card's Dionysius note ("a re
 
 Mark's choice, 2026-12-08: "Checker's words (Recommended)". Applied by Opus:
 - 3.1.3 split: "He says the teaching Cleomenes upheld had been brought to Rome by Epigonus." (R15, R31) "Tertullian names Praxeas instead." (R35). Hippolytus is no longer made to deny Praxeas, and no claim is made about who the two men were.
+
+### The whole-text listen (Flow-Check.md), and Mark's choice
+
+Mark's choice, 2026-12-08: "Checker's words, all 33 (Recommended)". Flow-Check.md holds seven findings; all seven are applied by Opus, each checked against its rows first.
+
+| Finding | Sentence | Before | After | Rows |
+|---|---|---|---|---|
+| 1 | 1.6.2 | Some bishops of that region held it, Athanasius says a century later, until the Son of God was scarcely preached in their churches. | Athanasius, writing at Alexandria a century later, says some bishops of that region held it, until the Son of God was scarcely preached in their churches. | R60 (npnf204 29577-29606); S10 places the work at Alexandria, mid-300s |
+| 2 | 3.1.2 | Hippolytus, who taught at Rome, calls Cleomenes a stranger to the church in his way of life and habits. | Hippolytus, who taught there, calls Cleomenes a stranger to the church in his way of life and habits. | R15, R17 ("there" is Rome, from 3.1.1) |
+| 3 | 3.1.4 | Tertullian names Praxeas instead. | Tertullian, at Carthage, names Praxeas instead. | R35, R34 (Carthage as in 1.4.1 and 2.1.2) |
+| 4 | 3.2.2-3.2.3 | In his telling, gain won Zephyrinus over, and he let those who came to Cleomenes alone. Then, he says, the bishop was drawn into the same views, with Callistus as his adviser. | In his telling, gain won Zephyrinus over, and the bishop let those who came to Cleomenes alone. Then, he says, Zephyrinus was drawn into the same views, with Callistus as his adviser. | R16 (anf05 13285-13295: "And he … was accustomed to connive"; "(Zephyrinus) himself … into the same opinions") |
+| 5 | 3.5.1, split into 3.5.1 and 3.5.2 | Sabellius, who held to Cleomenes's teaching, listened when Hippolytus and his circle warned him, but alone with Callistus, Hippolytus writes, he was won back to it. | Sabellius held to Cleomenes's teaching, and he listened when Hippolytus and his circle warned him. But alone with Callistus, Hippolytus writes, Sabellius was won back to it. | R23 (anf05 13606-13616); the row is split, 13606-13613 and 13613-13616, and part 3's sentences after it renumber within their paragraphs only (no later sentence in paragraph 5) |
+| 6 | 3.6.3 | Hippolytus thought Callistus did it from fear of him, to clear his own name among the churches. | Hippolytus thought Callistus did it because he feared Hippolytus, and to clear his own name among the churches. | R26 (anf05 13818-13822: "He acted thus from apprehension of me, and imagining that he could … obliterate the charge") |
+| 7 | 3.7.1 | Hippolytus reports that Sabellius often accused Callistus of leaving the faith he first held, and that Callistus called Hippolytus's circle worshippers of two gods. | Sabellius, Hippolytus reports, often accused Callistus of leaving the faith he first held, and Callistus called Hippolytus's circle worshippers of two gods. | R27 (anf05 13837-13841). With the finding's opening, "and that" no longer has a "reports that" to hang on, so "that" is dropped; both charges stay inside the one sentence Hippolytus is credited with. |
+
+Record.json holds no sentence rows; the sentence rows are this file's table, kept in step above.
+
+Card lines whose wording now differs from the brief (the card is not edited here):
+- Card line 401: "He says Callistus did it from fear of him and to clear himself of the charge against him among the churches." The brief (3.6.3) now names the one feared, "because he feared Hippolytus", as card line 782 already does ("from fear of Hippolytus"). The card's "him" is true to R26 but can be heard the same way the brief's was.
+- No other card line differs: card lines 508, 510 and 795 already make Athanasius a later bishop of Alexandria writing about a century later; card lines 242, 268 and 408 agree with 3.2.2-3.2.3, 3.5.1-3.5.2 and 3.7.1.
