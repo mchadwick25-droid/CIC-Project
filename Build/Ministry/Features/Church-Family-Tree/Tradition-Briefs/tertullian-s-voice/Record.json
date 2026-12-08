@@ -3,5 +3,10 @@
   "parts": null,
   "rounds": [],
   "outcome": "",
-  "usage": {}
+  "usage": {
+    "research": 310552
+  },
+  "reported": {
+    "research": 310552
+  }
 }
