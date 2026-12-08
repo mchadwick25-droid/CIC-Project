@@ -747,6 +747,30 @@ test('the map card has the tree pages\' player: a play card, a track, skips, spe
   }
 });
 
+test('the map card\'s list holds a built world\'s story and legacy recordings, under headings that name them, and shows a scroll bar', async () => {
+  const map = fs.readFileSync(path.join(root, 'cft-website/index.html'), 'utf8');
+  const fn = name => map.match(new RegExp(`function ${name}\\([\\s\\S]*?\\n\\}`))[0];
+  const { narrationUrls } = await import(path.join(root, 'cic-website/assets/orientation-render.mjs'));
+  const builtWorldPieces = new Function(`${fn('builtWorldPieces')}; return builtWorldPieces;`)();
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'cft-website/audio/worlds-tree/manifest.json'), 'utf8'));
+  const narratorWorld = new Function(`${fn('narratorWorld')}; return narratorWorld;`)();
+  for (const [id, e] of Object.entries(manifest)) {
+    const source = JSON.parse(fs.readFileSync(path.join(root, 'cic-website/data/worlds', `${id}.json`), 'utf8'));
+    const { stories, legacy } = builtWorldPieces({ compiled: narratorWorld(source, e), narr: narrationUrls(e, 'audio/worlds-tree/') });
+    const want = e._pieces.filter(k => k.startsWith('docstory-')).map(k => `audio/worlds-tree/${e[k].file}`);
+    assert.deepEqual(stories.map(s => s.src).sort(), want.sort(), `${id}: every story recording is listed once`);
+    const titles = new Map(source.orientation.documented_stories.map(s => [s.story_id, s.title]));
+    stories.forEach(s => assert.equal(s.title, titles.get(s.id), `${id}: a story row carries the title its card shows`));
+    assert.equal(legacy, e.legacy ? `audio/worlds-tree/${e.legacy.file}` : null, `${id}: the legacy recording is listed`);
+  }
+  const fill = fn('fillListenMenu');
+  assert.match(fill, /BUILT_WORLD_IDS\.has\(m\.id\)\?builtWorldNarration\(m\.id\)\.then\(builtWorldPieces\)/);
+  assert.ok(fill.includes('<p class="bp-inbrief">Legacy</p>'));
+  assert.ok(map.includes("const PICK_WORD={story:['A story · ','Story'],legacy:['The legacy · ','Legacy']};"));
+  assert.match(map, /#panel \.bp-mlist::-webkit-scrollbar\{width:8px\}/);
+  assert.match(map, /@supports not selector\(::-webkit-scrollbar\)\{#panel \.bp-mlist\{scrollbar-width:thin;scrollbar-color:/);
+});
+
 test('a recorded brief ends with Keep listening: its people, its stories and where it led, each by name with a link', () => {
   const tradition = census.movements.find(m => m.longDescription && (!m.kind || m.kind === 'tradition') && (m.people || []).some(p => p.person)
     && census.edges.some(e => e.from === m.id && e.type === 'gave rise to' && census.movements.some(x => x.id === e.to && (!x.kind || x.kind === 'tradition'))));
