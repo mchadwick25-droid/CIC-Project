@@ -8658,3 +8658,9 @@ Every brief passed on its first attempt, and every minute passed the voice check
 - `Engine/Bar.md`: at the outside review, every point is evaluated and mended where it is right; "no bar" is no reason to leave one.
 - `Engine/steps/outside-review.md`: the author mends each point that is right and leaves one it judges wrong under Disputed, with a reason from the record or from how a listener hears it. The Opus check rules on each disputed point: where it agrees, the point stays out; where it sides with the review, the point goes to Mark with the checker's words. "The third and last round of checking" (C76) is kept.
 - `Rulings.md`: the M23 row quotes both rulings; its line is now "Every point is evaluated". `Lock.md` rewritten under M23. Rulings 131/131, lock 122 files, replay and 64 engine tests pass.
+
+## 2026-12-08 — The whole-text listen, and the 33 seams
+
+**Mark:** "Also check the changes fit smoothly in the text, not just the pieces." Then, on the 33 seams the five listens found: "Checker's words, all 33 (Recommended)".
+
+**What was done.** A fresh Opus listener heard each brief part by part, straight through, at every sentence changed today and the ones beside it (`Flow-Check.md` in each folder). Seams: Novatianism 3, Modalism 7, Valentinian 7, Bardaisan 11, Palestine 5. Palestine's include the part 2 reorder the Opus check upheld (`Opus-Author-Check.md`): part 2 now opens on the bishops asking Origen to preach, as Plan.md has it, with "On a first stay", "of Palestine" and "Origen's own city" (R21); and two lines Mark had chosen before, "Long before that," before the bishops' letter, and Agapius "whom he knew" (R106) for "who followed Theotecnus". Opus authors apply all 33; a fresh Opus listener hears each changed part whole again. A whole-text listen after any round of mends goes to the final report as a proposed standing step.
