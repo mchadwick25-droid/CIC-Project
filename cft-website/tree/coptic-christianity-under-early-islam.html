@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -148,17 +141,31 @@ ol.tl li{margin:0 0 .7rem}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -197,7 +204,7 @@ ol.tl li{margin:0 0 .7rem}
 <li><a href="michael-i-of-alexandria.html">Michael I of Alexandria</a><span class="ident">patriarch 744-768</span></li>
 <li><a href="joseph-i-of-alexandria.html">Joseph I of Alexandria</a><span class="ident">patriarch c. 831-850</span></li>
 <li><a href="severus-ibn-al-muqaffa.html">Severus ibn al-Muqaffa</a><span class="ident">9th or 10th c.</span></li>
-    </ul><h3>Voices in the Record</h3><ul><li>Benjamin I — the patriarch who came out of hiding on &#039;Amr&#039;s promise of safety after the conquest and was restored to Alexandria</li><li>Severus ibn al-Muqaffa&#039; — tenth-century bishop of Ashmunayn associated with the History of the Patriarchs, who wrote theology in Arabic for a church losing its own language</li><li>Pseudo-Samuel of Kalamun — the unknown author of an apocalypse written under a famous monk&#039;s name, grieving that Egyptian Christians were giving up Coptic for Arabic</li></ul><h3>Documented Stories</h3><h3>Two Patriarchs Sent to the Rebels</h3><div class="reading"><p>In the Hijra year 216, Makrizi says as Eusèbe Renaudot reports him, the Copts rose in revolt, and the general Afshin led troops against them. He could not subdue them until the caliph al-Ma’mun came to Egypt himself. Eutychius of Alexandria calls the rebels the Bimaidae, of the lower part of Egypt. They refused, he says, to pay their tax and tribute, and al-Ma’mun sent his brother al-Mu’tasim against them before coming himself. Bar Hebraeus, who had the history of the Syriac patriarch Dionysius of Tel Mahre before him, tells what the two church leaders did. Al-Ma’mun ordered Dionysius to come with him to Egypt, to send him as envoy to the Christians of the lower country and turn them from rebellion. Dionysius went with Joseph, patriarch of Egypt, to reconcile them. But Afshin would have no peace. He burned their villages, vineyards and gardens and killed a great many. The rest he sent in chains by ship to Antioch and on to Baghdad, and many died on the way. Dionysius went back and told the caliph that they were being crushed. Makrizi says al-Ma’mun, once he knew the cause, condemned many to death and had the women and children sold, so that a great multitude went into slavery. From then on, he adds, the Copts were so broken that they never again dared to rise against the Muslims.</p></div><h3>The Lament Over the Lost Language</h3><div class="reading"><p>Samuel of Qalamun was a seventh-century abbot who had resisted the Chalcedonian governor Cyrus and been tortured for it; a later writer put into his mouth an apocalypse foretelling what would happen to Egypt’s Christians under the Arabs. The text is a prophecy after the fact, and what it ‘foretells’ is what its author saw around him. Christians, the monk is made to say, will abandon the beautiful language of Coptic in which the Holy Spirit spoke through the fathers; they will teach their children Arabic and boast of it; they will take Arab names, swear by the names of Arab rulers, marry among the Muslims, and in the churches the people will no longer understand the readings. The lament is explicit that this is not persecution: no one forces them to do this, the text says — they choose it, for advancement and ease. Most bitterly, it foresees that the Copts will forget the names of the martyrs and the sayings of the fathers because they can no longer read them. The apocalypse survives in Arabic. Its own transmission proves its point: the community that mourned the loss of Coptic preserved the mourning only in the language it had adopted. By the eleventh century the History of the Patriarchs was being compiled in Arabic, and a bishop, Severus ibn al-Muqaffa‘, was explaining that he wrote theology in Arabic because his flock no longer understood anything else. The tradition survived the change; the text records what the change cost.</p></div>
+    </ul><h3>Voices in the Record</h3><ul><li>Benjamin I — the patriarch who came out of hiding on &#039;Amr&#039;s promise of safety after the conquest and was restored to Alexandria</li><li>Severus ibn al-Muqaffa&#039; — tenth-century bishop of Ashmunayn associated with the History of the Patriarchs, who wrote theology in Arabic for a church losing its own language</li><li>Pseudo-Samuel of Kalamun — the unknown author of an apocalypse written under a famous monk&#039;s name, grieving that Egyptian Christians were giving up Coptic for Arabic</li></ul><h3>Documented Stories</h3><h3 id="story-1">Two Patriarchs Sent to the Rebels</h3><div class="reading"><p>In the Hijra year 216, Makrizi says as Eusèbe Renaudot reports him, the Copts rose in revolt, and the general Afshin led troops against them. He could not subdue them until the caliph al-Ma’mun came to Egypt himself. Eutychius of Alexandria calls the rebels the Bimaidae, of the lower part of Egypt. They refused, he says, to pay their tax and tribute, and al-Ma’mun sent his brother al-Mu’tasim against them before coming himself. Bar Hebraeus, who had the history of the Syriac patriarch Dionysius of Tel Mahre before him, tells what the two church leaders did. Al-Ma’mun ordered Dionysius to come with him to Egypt, to send him as envoy to the Christians of the lower country and turn them from rebellion. Dionysius went with Joseph, patriarch of Egypt, to reconcile them. But Afshin would have no peace. He burned their villages, vineyards and gardens and killed a great many. The rest he sent in chains by ship to Antioch and on to Baghdad, and many died on the way. Dionysius went back and told the caliph that they were being crushed. Makrizi says al-Ma’mun, once he knew the cause, condemned many to death and had the women and children sold, so that a great multitude went into slavery. From then on, he adds, the Copts were so broken that they never again dared to rise against the Muslims.</p></div><h3 id="story-2">The Lament Over the Lost Language</h3><div class="reading"><p>Samuel of Qalamun was a seventh-century abbot who had resisted the Chalcedonian governor Cyrus and been tortured for it; a later writer put into his mouth an apocalypse foretelling what would happen to Egypt’s Christians under the Arabs. The text is a prophecy after the fact, and what it ‘foretells’ is what its author saw around him. Christians, the monk is made to say, will abandon the beautiful language of Coptic in which the Holy Spirit spoke through the fathers; they will teach their children Arabic and boast of it; they will take Arab names, swear by the names of Arab rulers, marry among the Muslims, and in the churches the people will no longer understand the readings. The lament is explicit that this is not persecution: no one forces them to do this, the text says — they choose it, for advancement and ease. Most bitterly, it foresees that the Copts will forget the names of the martyrs and the sayings of the fathers because they can no longer read them. The apocalypse survives in Arabic. Its own transmission proves its point: the community that mourned the loss of Coptic preserved the mourning only in the language it had adopted. By the eleventh century the History of the Patriarchs was being compiled in Arabic, and a bishop, Severus ibn al-Muqaffa‘, was explaining that he wrote theology in Arabic because his flock no longer understood anything else. The tradition survived the change; the text records what the change cost.</p></div>
   </section>
   
   <section>

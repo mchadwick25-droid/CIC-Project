@@ -251,6 +251,9 @@ jobs:
               - 'tools/tests/slim_map_data.test.mjs'
               - 'Build/Ministry/Operations/Audits/2026-11-22_cft-phone-loading-audit/startup_fields.json'
               - 'Build/tools/generate_tree_pages*'
+              - 'Build/tools/brief_player.js'
+              - 'Build/tools/tree_chrome/**'
+              - 'Build/Ministry/Features/Church-Family-Tree/Engine/checks/build_notes.py'
               - 'Build/tools/tree_site_pages.json'
               - 'wrangler.jsonc'
               - 'wrangler.cft.jsonc'
@@ -558,6 +561,7 @@ jobs:
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
             /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
             /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /Build/tools/tree_chrome/
             /engine/__init__.py
             /engine/m1/__init__.py
             /engine/m1/fk.py

@@ -39,170 +39,26 @@ const docStoryManifest = fs.existsSync(docStoryManifestPath) ? JSON.parse(fs.rea
 const census = JSON.parse(fs.readFileSync(censusPath, 'utf-8'));
 const siteContent = JSON.parse(fs.readFileSync(path.join(rootDir, 'Build/tools/tree_site_pages.json'), 'utf-8'));
 
-const PAGE_STYLE = `<style>
-:root{
-  --parchment:#F6F6F2; --vellum:#FFFFFF;
-  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
-  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
-  --ground:#17130F; --surface:#1E1913;
-  --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
-  --control:#A39B92;
-  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
-  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
-  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
-  --wide:64rem; --col:44rem; --measure:38rem;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
-a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
-a:hover{color:var(--action-hover)}
-:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
-img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:2rem;margin-bottom:1rem}
-h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
-h3{font-size:1.1rem;margin:1rem 0 .5rem}
-p{margin:0 0 1rem}
-ul{padding-left:1.5rem}
-li{margin-bottom:.5rem}
-.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
-.skip-link:focus{position:fixed;left:1rem;top:1rem}
-.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
-.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
-.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
-.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
-.wordmark em{font-style:italic;font-weight:400}
-.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
-.titleblock{margin-bottom:2rem}
-.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
-.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
-.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
-.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
-.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
-.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
-.lineage-section.link-contact h3{color:var(--link-contact)}
-.lineage-list{list-style:none;padding:0}
-.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
-.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
-.lineage-rest-heading{margin:2rem 0 .2rem}
-.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
-.lineage-none{color:var(--muted);font-style:italic}
-.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
-.lineage-arrow{color:var(--muted)}
-.lineage-list li{margin:0 0 .5rem;padding:0}
-.lineage-list a{color:var(--action)}
-.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
-.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
-.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
-.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
-.sources-list{list-style:none;padding:0}
-.sources-list li{margin:0 0 .75rem;padding:0}
-.sources-list a{font-weight:600}
-.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
-.source-note{font-size:.95rem;color:var(--muted)}
-.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
-.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
-.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
-.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
-.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
-.narration-label span{font-weight:400;color:var(--muted)}
-.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
-.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
-.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
-.action-links a:hover{background:var(--madder-deep)}
-.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
-.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
-.people-list{list-style:none;padding:0;margin:0}
-.people-list li{margin:.4rem 0}
-.people-list .ident{display:inline;margin:0 0 0 .4rem}
-.people-note{color:var(--muted)}
-.facts{margin:0 0 1.5rem}
-.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
-.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
-.read-along{margin:1rem 0}
-.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
-.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
-.brief-part-title:first-child{margin-top:.5rem}
-.notes-link{margin:1rem 0}
-.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
-.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-details.tl-period{border-bottom:1px solid var(--rule)}
-details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
-.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
-.tl-wit{font-style:italic;color:var(--muted)}
-ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
-ol.tl li{margin:0 0 .7rem}
-.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
-.tl-note{display:block;font-size:.88rem;color:var(--muted)}
-.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
-.facts dd{margin:.1rem 0 0}
-.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
-.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
-.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
-.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
-.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
-.site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
-.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
-.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
-.site-footer a{color:var(--action)}
-.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
-.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
-.terms{margin:0 0 1rem}
-.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
-.terms dd{margin:.2rem 0 0}
-.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
-.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
-.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
-</style>`;
+// The tree's look, in one place: its stylesheet, header and footer, also read by the brief engine's notes pages.
+const chrome = name => fs.readFileSync(path.join(__dirname, 'tree_chrome', name), 'utf-8');
+const PAGE_STYLE = `<style>\n${chrome('page.css')}</style>`;
 
 const ANALYTICS_TOKEN = siteContent.analyticsToken;
 const analyticsTag = ANALYTICS_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${ANALYTICS_TOKEN}"}'></script>\n` : '';
 
+// The feedback form in the tree's gold, after the shared feedback.css it overrides.
+const FEEDBACK_GOLD = `<style>\n${chrome('feedback-gold.css')}</style>`;
+
+function siteHead(up) {
+  return chrome('head.html').trimEnd().replaceAll('{up}', up);
+}
+
 function siteHeader(up) {
-  return `<header class="site-header">
-  <a href="${up}" class="skip-link">Skip to the map</a>
-  <div class="row">
-    <a href="${up}" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="${up}support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
-  </div>
-</header>`;
+  return chrome('header.html').trimEnd().replaceAll('{up}', up);
 }
 
 function siteFooter(up) {
-  return `<footer class="site-footer">
-  <div class="row">
-    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="${up}license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
-    <nav aria-label="About the tree">
-      <a href="${up}about.html">About</a>
-      <a href="${up}method.html">Method</a>
-      <a href="${up}data.html">Data and citation</a>
-      <a href="${up}privacy.html">Privacy</a>
-      <a href="${up}terms.html">Terms</a>
-      <a href="${up}license.html">License</a>
-      <a href="${up}support.html">Help us grow</a>
-    </nav>
-  </div>
-</footer>`;
+  return chrome('footer.html').trimEnd().replaceAll('{up}', up);
 }
 
 // Ensure tree directory exists
@@ -464,10 +320,14 @@ const treeManifestPath = path.join(audioDir, 'manifest.json');
 const treeAudioManifest = fs.existsSync(treeManifestPath) ? JSON.parse(fs.readFileSync(treeManifestPath, 'utf-8')) : {};
 
 // A recording's length as m:ss, from its size and the bitrate in its output format.
-export function briefClock(rec) {
-  if (!rec || !rec.bytes) return '';
+export function briefSeconds(rec) {
+  if (!rec || !rec.bytes) return 0;
   const kbps = Number((/_(\d+)$/.exec(rec.outputFormat || '') || [])[1]) || 64;
-  const total = Math.round(rec.bytes * 8 / (kbps * 1000));
+  return Math.round(rec.bytes * 8 / (kbps * 1000));
+}
+export function briefClock(rec) {
+  const total = briefSeconds(rec);
+  if (!total) return '';
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 }
 
@@ -588,44 +448,132 @@ function readingHtml(paras, parts) {
   return parts.map((part, i) => `<h3 class="brief-part-title" id="part-${i + 1}" tabindex="-1">${i + 1} · ${escapeHtml(part.title)}</h3>${paras.slice(part.start, part.start + part.count).map(para).join('')}`).join('');
 }
 
-function partButtonsHtml(parts) {
-  return `<div class="brief-parts" role="group" aria-label="Parts of the brief">${parts.map((part, i) => `<button type="button" class="brief-part" data-para="${part.start}">${i + 1} · ${escapeHtml(part.title)}</button>`).join('')}</div>`;
+function partListHtml(parts) {
+  return `<ol class="bp-parts" aria-label="Parts of the brief">${parts.map((part, i) => `<li><a class="bp-part" href="#part-${i + 1}" data-para="${part.start}"><span class="bp-n">${i + 1}</span><span class="bp-t">${escapeHtml(part.title)}</span><span class="bp-len"></span></a></li>`).join('')}</ol>`;
 }
+
+// The end of a recorded brief: where a listener can go next, as one list. Its people, its documented stories,
+// and the entries it leads to: a tradition's direct descendants, a person's own tradition, a council's next
+// major council. A play mark shows an entry with its own audio brief; a page mark, one to read.
+const PLAY_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+const READ_ICON = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg>';
+const LED_WORDS = { 'gave rise to': 'grew out of this one', 'continued as': 'what this one became' };
+function keepListeningHtml(movement, name) {
+  const isPerson = movement.kind === 'person', isCouncil = movement.kind === 'major-council';
+  const row = (href, heard, title, meta) => `<li><a class="bp-link" href="${href}"><span class="bp-ico${heard ? '' : ' bp-ico-read'}">${heard ? PLAY_ICON : READ_ICON}</span><span><span class="bp-ln">${escapeHtml(title)}</span><span class="bp-lm">${escapeHtml(meta)}</span></span></a></li>`;
+  const entry = (m, meta) => {
+    const heard = hasNarration(m), clock = heard ? briefClock(treeAudioManifest[m.id]) : '';
+    return row(`${m.id}.html`, heard, m.name, meta + (heard ? ` \u00b7 audio brief${clock ? ` ${clock}` : ''}` : ''));
+  };
+  const groups = [];
+  const people = (movement.people || []).filter(p => p.person && movementMap.has(p.person)).map(p => movementMap.get(p.person));
+  if (people.length) groups.push([isCouncil ? 'People at this council' : 'People', people.map(m => entry(m, `Person \u00b7 ${m.dates}`))]);
+  const stories = (movement.documentedStories || []).map((st, i) => {
+    const key = `${movement.id}-${i}`, rec = docStoryManifest[key];
+    const heard = !!(rec && rec.hash === docStoryFingerprint(st.text));
+    return row(`#story-${i + 1}`, heard, st.title, heard ? 'Story \u00b7 listen on this page' : 'Story \u00b7 read on this page');
+  });
+  if (stories.length) groups.push(['Stories', stories]);
+  if (isPerson) {
+    const home = movement.toldWithin ? movementMap.get(movement.toldWithin) : null;
+    if (home) groups.push(['Their tradition', [entry(home, `Tradition \u00b7 ${home.dates}`)]]);
+  } else if (isCouncil) {
+    const list = census.movements.filter(m => m.kind === 'major-council').sort((a, b) => a.start - b.start || a.name.localeCompare(b.name));
+    const next = list[list.indexOf(movement) + 1];
+    if (next) groups.push(['The next major council', [entry(next, `Major council \u00b7 ${next.dates}`)]]);
+  } else if (isTradition(movement)) {
+    const P = lineageParts(movement.id, movement);
+    const led = P.children.map(x => [movementMap.get(x.otherId), LED_WORDS[x.kind]]).concat(P.next ? [[P.next, LED_WORDS['continued as']]] : []);
+    const seen = new Set();
+    const rows = led.filter(([m]) => m && !seen.has(m.id) && seen.add(m.id)).map(([m, words]) => entry(m, `Tradition \u00b7 ${m.dates} \u00b7 ${words}`));
+    if (rows.length) groups.push(['Where it led', rows]);
+  }
+  if (!groups.length) return '';
+  return `<div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished \u00b7 ${escapeHtml(name)}</p><p class="bp-next-title">Keep listening</p></div>${groups.map(([head, rows]) => `<p class="bp-group">${head}</p><ul class="bp-links">${rows.join('')}</ul>`).join('')}</div>`;
+}
+
+// The player's look, on a page with a recorded brief only.
+const BRIEF_PLAYER_STYLE = `<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>`;
+const BRIEF_PLAYER_SCRIPT = fs.readFileSync(path.join(__dirname, 'brief_player.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
 // A released brief's sources-and-notes page, built at release by the engine's checks/build_notes.py into tree/notes/.
 const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
 const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
   ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';
 
-// A brief in parts: each part button plays the brief from that part, and "Stop at the end of this part" pauses where
-// the next part begins. Both need the paragraph start times, used only while their text hash matches the recording.
-// With no times, a part button opens the text at that part's heading.
-const BRIEF_PARTS_SCRIPT = `(function(){
-var box=document.querySelector('.narration[data-brief-id]');if(!box)return;
-var audio=box.querySelector('audio'),stop=box.querySelector('.part-stop'),check=stop.querySelector('input'),group=box.querySelector('.brief-parts');
-var buttons=[].slice.call(box.querySelectorAll('.brief-part')),heads=[].slice.call(document.querySelectorAll('.brief-part-title'));
-var firsts=buttons.map(function(b){return +b.getAttribute('data-para');}),starts=null,stopAt=Infinity;
-function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
-function partAt(t){var at=0;firsts.forEach(function(f,i){if(t>=starts[f])at=i;});return at;}
-function aim(){if(!starts)return;var i=partAt(audio.currentTime);stopAt=i+1<firsts.length?starts[firsts[i+1]]:Infinity;}
-function mark(){if(!starts)return;var on=audio.currentTime>0?partAt(audio.currentTime):-1;buttons.forEach(function(b,i){if(i===on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
-function showText(i){var h=heads[i];if(!h)return;var d=h.closest('details');if(d)d.open=true;h.scrollIntoView({block:'start'});h.focus({preventScroll:true});}
-buttons.forEach(function(b,i){b.addEventListener('click',function(){
-if(!starts){showText(i);return;}
-var at=starts[firsts[i]];
-if(audio.readyState>=1)audio.currentTime=at;else audio.addEventListener('loadedmetadata',function(){audio.currentTime=at;aim();},{once:true});
-aim();var p=audio.play();if(p&&p.catch)p.catch(function(){});
-});});
-['play','seeked'].forEach(function(t){audio.addEventListener(t,aim);});
-audio.addEventListener('timeupdate',function(){mark();if(check.checked&&!audio.paused&&audio.currentTime>=stopAt){var end=stopAt;audio.pause();audio.currentTime=end;}});
-fetch('../audio/tree/paragraph-times.json').then(function(r){return r.ok?r.json():{};}).then(function(all){
-var rec=all[box.getAttribute('data-brief-id')];
-if(!rec||rec.text_sha256!==box.getAttribute('data-text-sha256')||!rec.starts||rec.starts.length!==+box.getAttribute('data-paragraphs'))return;
-starts=rec.starts;stop.hidden=false;group.setAttribute('aria-label','Play the brief from a part');
-buttons.forEach(function(b,i){var s=document.createElement('span');s.className='brief-part-time';s.textContent=' '+clock(starts[firsts[i]]);b.appendChild(s);});
-aim();mark();
-}).catch(function(){});
-})();`;
 
 // The printed wording behind the brief's quotations and the references the brief draws on, below the brief.
 function quotesHtml(card) {
@@ -648,7 +596,7 @@ function storiesHtml(movement) {
     const audio = rec && rec.hash === docStoryFingerprint(st.text)
       ? `<div class="narration"><audio controls preload="none" src="../audio/docstories/${key}.mp3"></audio></div>` : '';
     const text = st.text.split('\n').map(p => p.trim()).filter(p => p).map(p => `<p>${escapeHtml(p)}</p>`).join('');
-    return `<h3>${escapeHtml(st.title)}</h3>${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
+    return `<h3 id="story-${i + 1}">${escapeHtml(st.title)}</h3>${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
   }).join('');
 }
 
@@ -767,12 +715,10 @@ function generatePageHtml(movement) {
 <meta property="og:image" content="https://www.churchfamilytree.com/share/church-family-tree.jpg">
 <link rel="canonical" href="https://www.churchfamilytree.com/tree/${movement.id}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('../')}
 ${PAGE_STYLE}
-<link rel="stylesheet" href="../assets/feedback.css">
+${narrated ? BRIEF_PLAYER_STYLE + '\n' : ''}<link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('../')}
@@ -794,9 +740,9 @@ ${siteHeader('../')}
   <section>
     <h2>About This ${isCouncil ? 'Council' : isPerson ? 'Person' : 'Tradition'}</h2>
     ${narrated ? `
-    <div class="narration"${briefParts ? ` data-brief-id="${movement.id}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}"` : ''}>
-      <p class="narration-label">Audio Brief${briefClock(treeAudioManifest[movement.id]) ? ` <span>${briefClock(treeAudioManifest[movement.id])}</span>` : ''}</p>
-      ${briefParts ? partButtonsHtml(briefParts) : ''}<audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? '<label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>' : ''}
+    <div class="bp" data-brief-id="${movement.id}" data-name="${escapeHtml(movement.name)}" data-text-sha256="${escapeHtml(treeAudioManifest[movement.id].text_sha256)}" data-paragraphs="${paras.length}" data-duration="${briefSeconds(treeAudioManifest[movement.id])}">
+      <p class="bp-label">Audio Brief${briefClock(treeAudioManifest[movement.id]) ? ` <span>${briefClock(treeAudioManifest[movement.id])}</span>` : ''}</p>
+      <audio controls preload="none" src="../audio/tree/${movement.id}.mp3"></audio>${briefParts ? partListHtml(briefParts) : ''}${keepListeningHtml(movement, movement.name)}
     </div>
     ` : ''}
     ${movement.longDescription ? `${narrated ? '<details class="read-along"><summary>Read along</summary>' : ''}<div class="reading">${readingHtml(paras, briefParts)}</div>${quotesHtml(parts.card)}${briefSourcesHtml(parts.card.briefSources)}${notesLinkHtml(movement)}${narrated ? '</details>' : ''}` : (movement.sourcing ? `<p>${escapeHtml(movement.sourcing)}</p>` : '')}
@@ -814,7 +760,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${narrated ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated && briefParts ? `<script>${BRIEF_PARTS_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 
@@ -956,12 +902,10 @@ ${sectionBody(sec, extra)}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(page.title)} — Church Family Tree</title>
 ${page.description ? `<meta name="description" content="${escapeHtml(fill(page.description))}">\n` : ''}<link rel="canonical" href="https://www.churchfamilytree.com/${key}">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1000,12 +944,10 @@ function licensePage() {
 <title>License — Church Family Tree</title>
 <meta name="description" content="${description}">
 <link rel="canonical" href="https://www.churchfamilytree.com/license">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1030,12 +972,10 @@ function notFoundPage() {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found — Church Family Tree</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('/')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="/assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('/')}
@@ -1065,12 +1005,10 @@ function retiredPageHtml(r) {
 <title>${escapeHtml(r.name)} (retired) — Church Family Tree</title>
 <meta name="description" content="${escapeHtml(`This entry was retired from the Church Family Tree on ${retiredOn}.`)}">
 <meta name="robots" content="noindex">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+${siteHead('../')}
 ${PAGE_STYLE}
 <link rel="stylesheet" href="../assets/feedback.css">
+${FEEDBACK_GOLD}
 ${analyticsTag}</head>
 <body>
 ${siteHeader('../')}

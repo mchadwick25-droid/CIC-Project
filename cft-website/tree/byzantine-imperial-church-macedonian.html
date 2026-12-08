@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -148,17 +141,31 @@ ol.tl li{margin:0 0 .7rem}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -191,7 +198,7 @@ ol.tl li{margin:0 0 .7rem}
 <li><a href="athanasios-the-athonite.html">Athanasios the Athonite</a><span class="ident">Lavra begun 963; died c. 1000</span></li>
 <li><a href="symeon-the-new-theologian.html">Symeon the New Theologian</a><span class="ident">c. 1000</span></li>
 <li><a href="niketas-stethatos.html">Niketas Stethatos</a><span class="ident">living 1030; recanted 1054</span></li>
-    </ul><h3>Voices in the Record</h3><ul><li>Photius — patriarch, scholar and cataloger of a vanished library, who framed the Eastern case against the Latin addition to the Creed</li><li>Pope Nicholas I — whose claims over Constantinople&#039;s affairs Photius refused</li><li>Boris of Bulgaria — the ruler baptized in 864, whose choice between Rome and Constantinople was one of the era&#039;s sharpest contests</li><li>Athanasios the Athonite — founder of the Great Lavra in 963, the first of Mount Athos&#039;s great communal monasteries</li><li>Michael Keroularios — patriarch at the exchange of excommunications in 1054</li><li>Cardinal Humbert of Silva Candida — the papal legate who laid the bull of excommunication on the altar of Hagia Sophia</li></ul><h3>Documented Stories</h3><h3>A Hundred and Six Questions from Bulgaria</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/byzantine-imperial-church-macedonian-0.mp3"></audio></div><div class="reading"><p>Boris of Bulgaria had been baptized in 864 with the emperor Michael III as godfather, had put down a pagan revolt of his nobles by killing fifty-two of them with their families, and had then, finding the Greek clergy unwilling to give him his own patriarch, turned to Rome. The questionnaire he sent Nicholas I does not survive, but Nicholas’ reply does, and from it the questions can be reconstructed. They are the questions of a people trying to learn what a Christian life would actually require. What should be done with a man who has slept with his sister-in-law? Must they stop working on Sundays and feast days? May a man have two wives? What of those who fled the country before baptism and want to return? Nicholas answers each — one hundred and six answers — with a patience that surprised his own clergy, and with a consistent line: customs that do no harm may stay, sins must go, and force is not to be used. On the question of whether a thief or robber should be tortured to extract a confession, his answer became a text in canon law: ‘this neither divine nor human law permits’, since a confession must be voluntary and a man might confess to what he had not done to end the pain. Boris used the answers, and the Greek reaction to them, to play the two churches against each other, and got his autonomous archbishopric from Constantinople in 870.</p></div><h3>The Emperor Turned Away at the Door on Christmas Day</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/byzantine-imperial-church-macedonian-1.mp3"></audio></div><div class="reading"><p>Byzantine church law permitted a second marriage with penance and a third barely; a fourth was forbidden, and Leo VI himself had legislated to say so. His mistress Zoe Karbonopsina bore one in 905, and the patriarch Nicholas Mystikos agreed to baptize the child, the future Constantine VII, on condition that Zoe leave the palace. Instead Leo married her, and had a palace priest crown her empress. On Christmas Day 906 Leo came in procession to Hagia Sophia and Nicholas met him at the imperial door and would not let him in. Nicholas was, on his own account, trying to protect the law and offer the emperor a penitential way back. Leo appealed to Rome and the eastern patriarchs, all of whom allowed a dispensation, and in February 907 he deposed Nicholas, exiled him to a monastery, and installed a patriarch who admitted him. Nicholas’ letters survive, more than a hundred and sixty of them, and they show a man who did not think he had been wrong and did not think the emperor had either — he calls the marriage a sin and Leo a son. He was restored after Leo’s death, presided over a council that condemned fourth marriages while accepting Constantine VII’s legitimacy, and served as regent for the boy whose birth had caused it all. The imperial church of the Macedonian age is often described as the emperor’s creature; on Christmas morning 906 it was not.</p></div>
+    </ul><h3>Voices in the Record</h3><ul><li>Photius — patriarch, scholar and cataloger of a vanished library, who framed the Eastern case against the Latin addition to the Creed</li><li>Pope Nicholas I — whose claims over Constantinople&#039;s affairs Photius refused</li><li>Boris of Bulgaria — the ruler baptized in 864, whose choice between Rome and Constantinople was one of the era&#039;s sharpest contests</li><li>Athanasios the Athonite — founder of the Great Lavra in 963, the first of Mount Athos&#039;s great communal monasteries</li><li>Michael Keroularios — patriarch at the exchange of excommunications in 1054</li><li>Cardinal Humbert of Silva Candida — the papal legate who laid the bull of excommunication on the altar of Hagia Sophia</li></ul><h3>Documented Stories</h3><h3 id="story-1">A Hundred and Six Questions from Bulgaria</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/byzantine-imperial-church-macedonian-0.mp3"></audio></div><div class="reading"><p>Boris of Bulgaria had been baptized in 864 with the emperor Michael III as godfather, had put down a pagan revolt of his nobles by killing fifty-two of them with their families, and had then, finding the Greek clergy unwilling to give him his own patriarch, turned to Rome. The questionnaire he sent Nicholas I does not survive, but Nicholas’ reply does, and from it the questions can be reconstructed. They are the questions of a people trying to learn what a Christian life would actually require. What should be done with a man who has slept with his sister-in-law? Must they stop working on Sundays and feast days? May a man have two wives? What of those who fled the country before baptism and want to return? Nicholas answers each — one hundred and six answers — with a patience that surprised his own clergy, and with a consistent line: customs that do no harm may stay, sins must go, and force is not to be used. On the question of whether a thief or robber should be tortured to extract a confession, his answer became a text in canon law: ‘this neither divine nor human law permits’, since a confession must be voluntary and a man might confess to what he had not done to end the pain. Boris used the answers, and the Greek reaction to them, to play the two churches against each other, and got his autonomous archbishopric from Constantinople in 870.</p></div><h3 id="story-2">The Emperor Turned Away at the Door on Christmas Day</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/byzantine-imperial-church-macedonian-1.mp3"></audio></div><div class="reading"><p>Byzantine church law permitted a second marriage with penance and a third barely; a fourth was forbidden, and Leo VI himself had legislated to say so. His mistress Zoe Karbonopsina bore one in 905, and the patriarch Nicholas Mystikos agreed to baptize the child, the future Constantine VII, on condition that Zoe leave the palace. Instead Leo married her, and had a palace priest crown her empress. On Christmas Day 906 Leo came in procession to Hagia Sophia and Nicholas met him at the imperial door and would not let him in. Nicholas was, on his own account, trying to protect the law and offer the emperor a penitential way back. Leo appealed to Rome and the eastern patriarchs, all of whom allowed a dispensation, and in February 907 he deposed Nicholas, exiled him to a monastery, and installed a patriarch who admitted him. Nicholas’ letters survive, more than a hundred and sixty of them, and they show a man who did not think he had been wrong and did not think the emperor had either — he calls the marriage a sin and Leo a son. He was restored after Leo’s death, presided over a council that condemned fourth marriages while accepting Constantine VII’s legitimacy, and served as regent for the boy whose birth had caused it all. The imperial church of the Macedonian age is often described as the emperor’s creature; on Christmas morning 906 it was not.</p></div>
   </section>
   
   <section>
@@ -258,6 +265,7 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
+<script src="../assets/narration-player.js" defer></script>
 <script src="../assets/feedback.js" defer></script>
 </body>
 </html>

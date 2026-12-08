@@ -7,6 +7,8 @@ Every word on the page is copied from `Card-Handover.md` or from the Quotes tabl
 `Evidence.md`. The page adds its headings and nothing else. A column that holds only the
 engine's own references (rows, files, lines, the original's line, whether a home exists) is left off.
 Told elsewhere lists only what a visitor can open: a row whose home is a live tree entry, by its census name, linked to its tree page.
+The page wears the tree's look: its head, stylesheet, header and footer are read from the tree's own
+files (`Build/tools/tree_chrome/`), and it opens with a link back to the brief's tree page, named by the page's own file name.
 
 `--paste` writes the one file Mark gives an outside review (steps/outside-review.md): the
 fixed request, the brief as heard, part by part, and the same notes, as plain text.
@@ -37,10 +39,21 @@ REQUEST = (
     "List only each sentence after which a listener would believe something false or lose the thread, and anything the notes "
     "show the record holds that the brief lacks. Quote each sentence and say why. Leave out wording you would only prefer."
 )
-CENSUS = Path(__file__).resolve().parents[6] / "cic-website" / "data" / "world-census.json"
+ROOT = Path(__file__).resolve().parents[6]
+CENSUS = ROOT / "cic-website" / "data" / "world-census.json"
+CHROME = ROOT / "Build" / "tools" / "tree_chrome"
+UP = "../../"
 HOME = re.compile(r"^its one home$", re.I)
 HOME_TITLE = "Where it is told"
-STYLE = build_page.STYLE + "h2{margin-top:2em;font-size:1.1rem}th{font-size:.8rem}"
+NOTES_STYLE = (
+    ".notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}"
+    ".notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}"
+    ".notes-scroll{overflow-x:auto;margin:0 0 1rem}"
+    ".notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}"
+    ".notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}"
+    ".notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}"
+    "main.notes h2{margin-top:2.2rem}"
+)
 
 
 def body_of(text: str, heading: str) -> str:
@@ -99,7 +112,7 @@ def section(folder: Path, title: str, name: str, heading: str) -> str:
     if title == "Told elsewhere":
         (rows, homes), items = live_homes(rows), []
     if rows:
-        return f"<h2>{html.escape(title)}</h2>" + table(rows, homes)
+        return f"<h2>{html.escape(title)}</h2><div class=\"notes-scroll\">" + table(rows, homes) + "</div>"
     if items:
         return f"<h2>{html.escape(title)}</h2><ul>" + "".join(f"<li>{build_page.inline(i)}</li>" for i in items) + "</ul>"
     return ""
@@ -110,10 +123,25 @@ def subject(folder: Path) -> str:
     return re.sub(r"^#\s*Card handover:\s*", "", handover.splitlines()[0]).strip()
 
 
-def build(folder: Path) -> str:
+def chrome(name: str) -> str:
+    return (CHROME / name).read_text(encoding="utf-8").rstrip("\n").replace("{up}", UP)
+
+
+def build(folder: Path, entry: str) -> str:
     body = "\n".join(part for part in (section(folder, *s) for s in SECTIONS) if part)
-    page = build_page.page(subject(folder) + ": sources and notes", body)
-    return page.replace(build_page.STYLE, STYLE)
+    name = subject(folder)
+    return (
+        '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        f"<title>{html.escape(name)}: sources and notes</title>\n{chrome('head.html')}\n"
+        f"<style>\n{chrome('page.css')}\n{NOTES_STYLE}\n</style>\n"
+        f'<link rel="stylesheet" href="{UP}assets/feedback.css">\n<style>\n{chrome("feedback-gold.css")}\n</style>\n'
+        f"</head>\n<body>\n{chrome('header.html')}\n"
+        f'<main class="page notes" id="content">\n<p class="notes-back"><a href="../{entry}.html">\u2190 {html.escape(name)}</a></p>\n'
+        f'<p class="ident">Sources and notes</p>\n<h1>{html.escape(name)}</h1>\n{body}\n</main>\n'
+        f"{chrome('footer.html')}\n"
+        f'<script src="{UP}assets/feedback.js" defer></script>\n</body>\n</html>\n'
+    )
 
 
 def paste(folder: Path) -> str:
@@ -145,7 +173,7 @@ def main(argv: list[str]) -> int:
     if len(argv) != 3:
         print(__doc__)
         return 2
-    Path(argv[1]).write_text(build(Path(argv[2])), encoding="utf-8")
+    Path(argv[1]).write_text(build(Path(argv[2]), Path(argv[1]).stem), encoding="utf-8")
     return 0
 
 
