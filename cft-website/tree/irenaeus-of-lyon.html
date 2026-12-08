@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -147,18 +140,106 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -179,9 +260,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>5:02</span></p>
-      <audio controls preload="none" src="../audio/tree/irenaeus-of-lyon.mp3"></audio>
+    <div class="bp" data-brief-id="irenaeus-of-lyon" data-name="Irenaeus of Lyon" data-text-sha256="432423757e0fb52d0b18ee2ce2af57a690c3801b21f643d742a866a32f64d1e3" data-paragraphs="11" data-duration="302">
+      <p class="bp-label">Audio Brief <span>5:02</span></p>
+      <audio controls preload="none" src="../audio/tree/irenaeus-of-lyon.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Irenaeus of Lyon</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="post-apostolic-house-church.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Post-Apostolic Household-Church Christianity</span><span class="bp-lm">Tradition · late 1st to late 2nd c. · audio brief 13:03</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>&quot;It is as if a skilled artist had carefully made a fine portrait of a king from choice small stones. Then someone broke up the man&#039;s likeness. He moved those stones, fitted them together again, and made the shape of a dog or a fox, and a poor one at that.&quot;</p><p>The portrait is a mosaic, a picture made of small colored stones, and he insists the fox is still the king. That, wrote Irenaeus, bishop of Lyon in Roman Gaul, today&#039;s France, is what the followers of Valentinus did with Scripture. Valentinus had taught at Rome a generation earlier, and his followers claimed, Irenaeus says, that their secret teaching went deeper than the apostles&#039;.</p><p>As a boy Irenaeus had heard the old bishop Polycarp of Smyrna, and he became bishop himself after a persecution in 177. His five books against these teachers, written about 180, are the fullest answer we still have. Against their secret teaching he set three open things: the faith received at baptism, the churches the apostles founded, and four Gospels.</p><p>In the year 177 a persecution struck the Christians of Lyon and Vienne, on the river Rhône. Their bishop, Pothinus, more than ninety years old, the survivors wrote, was beaten and died in prison. From prison they asked Irenaeus, one of the elders who led the church with its bishop, to carry their letters to Rome. Others were put to death, and their burned remains were swept into the Rhône, so that, the persecutors said, they could not hope to rise again.</p><p>Irenaeus became bishop after Pothinus, Eusebius says, and most of what we know of his life comes from that historian, writing more than a century later. The new bishop read his opponents&#039; books. They taught, he says, that the world&#039;s maker was a lesser power below a perfect, hidden God. He called their system madness and blasphemy against Christ, and likened them to wolves in sheep&#039;s clothing.</p><p>His first answer was the faith received from the apostles, in one God the maker, in Christ Jesus who became flesh, suffered and rose, and in the Holy Spirit. A Christian received this short summary at baptism, he says, as a rule to measure by. &quot;The church has received this preaching and this faith, as I said. Though it is scattered through the whole world, it guards them with care, as if it lived in one house. It believes them alike, as if it had one soul and one heart. It preaches them, teaches them and hands them on in harmony, as if it had one mouth.&quot; From Germany and Spain to Egypt and Libya, he says, the churches hand on no other.</p><p>His second answer anyone could check. If the apostles had secret teachings, he argued, they would have given them to the men they left in charge of the churches. Those bishops could be counted, one after another, to his own day. He counted Rome&#039;s, down to the bishop of his own time, in &quot;the twelfth place from the apostles&quot;. Historians still argue whether Rome then had a single bishop.</p><p>His third answer was four Gospels, by Matthew, Mark, Luke and John, for as there are four winds, he says, the church has four pillars. The followers of Valentinus claimed more, and Marcion fewer.</p><p>Florinus, a man Irenaeus had seen as a boy at Polycarp&#039;s side, had become an elder at Rome. He seemed, Eusebius says, to teach that God was the author of evil, and he was being drawn toward Valentinus. Irenaeus wrote to him that the elders before them, who had known the apostles, never handed on such teachings. &quot;I remember that time more clearly than recent years. For what boys learn grows with the mind and becomes one with it. So I can describe the very place where the blessed Polycarp sat as he taught.&quot; He could describe, he wrote, how Polycarp came and went, how he lived and looked, and his talks to the people. &quot;And I can tell how he spoke of his time with John and the others who had seen the Lord.&quot;</p><p>Later writers drew on his book for generations: Hippolytus called him &quot;the blessed elder&quot;, and Tertullian &quot;a very exact inquirer&quot;. About two centuries on, Epiphanius copied his opening account of the Valentinians word for word, and that copy is how much of its Greek survives. For eighteen centuries the Valentinians were known almost only through opponents such as him, until books of their own were found in Egypt in 1945.</p><p>A Christian who holds the rule received at baptism, Irenaeus wrote, will know the stones of the broken mosaic, but will not take the fox for the king. He puts each one back in its place, and the false picture falls apart.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“It is as if a skilled artist had carefully made a fine portrait of a king from choice small stones. Then someone broke up the man&#039;s likeness. He moved those stones, fitted them together again, and made the shape of a dog or a fox, and a poor one at that.”<br><span class="source-type">As printed</span><br>“just as if one, when a beautiful image of a king has been constructed by some skilful artist out of precious jewels, should then take this likeness of the man all to pieces, should rearrange the gems, and so fit them together as to make them into the form of a dog or of a fox, and even that but poorly executed”<br><span class="source-note">Irenaeus, Against Heresies I.8.1, tr. Alexander Roberts and W. H. Rambaut; the modern English follows the Greek as Epiphanius copies it, Panarion 31, ed. Karl Holl</span></li><li><span class="source-type">In our modern English</span><br>“The church has received this preaching and this faith, as I said. Though it is scattered through the whole world, it guards them with care, as if it lived in one house. It believes them alike, as if it had one soul and one heart. It preaches them, teaches them and hands them on in harmony, as if it had one mouth.”<br><span class="source-type">As printed</span><br>“As I have already observed, the Church, having received this preaching and this faith, although scattered throughout the whole world, yet, as if occupying but one house, carefully preserves it. She also believes these points [of doctrine] just as if she had but one soul, and one and the same heart, and she proclaims them, and teaches them, and hands them down, with perfect harmony, as if she possessed only one mouth.”<br><span class="source-note">Irenaeus, Against Heresies I.10.2, tr. Alexander Roberts and W. H. Rambaut; the modern English follows the Greek as Epiphanius copies it, Panarion 31, ed. Karl Holl</span></li><li><span class="source-type">In our modern English</span><br>“the twelfth place from the apostles”<br><span class="source-type">As printed</span><br>“Eleutherius does now, in the twelfth place from the apostles, hold the inheritance of the episcopate.”<br><span class="source-note">Irenaeus, Against Heresies III.3.3, tr. Alexander Roberts and W. H. Rambaut</span></li><li><span class="source-type">In our modern English</span><br>“I remember that time more clearly than recent years. For what boys learn grows with the mind and becomes one with it. So I can describe the very place where the blessed Polycarp sat as he taught. And I can tell how he spoke of his time with John and the others who had seen the Lord.”<br><span class="source-type">As printed</span><br>“I remember the events of that time more clearly than those of recent years. For what boys learn, growing with their mind, becomes joined with it; so that I am able to describe the very place in which the blessed Polycarp sat as he discoursed, and his goings out and his comings in, and the manner of his life, and his physical appearance, and his discourses to the people, and the accounts which he gave of his intercourse with John and with the others who had seen the Lord.”<br><span class="source-note">Irenaeus, letter to Florinus, in Eusebius, Church History V.20, tr. Arthur Cushman McGiffert</span></li><li><span class="source-type">In our modern English</span><br>“the blessed elder”<br><span class="source-type">As printed</span><br>“the blessed presbyter Irenæus”<br><span class="source-note">Hippolytus, Refutation of All Heresies VI.37, in The Ante-Nicene Fathers, volume 5</span></li><li><span class="source-type">In our modern English</span><br>“a very exact inquirer”<br><span class="source-type">As printed</span><br>“Irenæus, that very exact inquirer into all doctrines”<br><span class="source-note">Tertullian, Against the Valentinians 5, in The Ante-Nicene Fathers, volume 3</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Against Heresies I.8.1, in the Greek Epiphanius copies, Panarion 31, ed. Karl Holl, with the English of Alexander Roberts and W. H. Rambaut: the portrait of a king in small stones broken up and made into a dog or a fox, which is what the followers of Valentinus did with Scripture.</li><li>Against Heresies III.2: their claim that they are wiser than the apostles. III.4.3: Valentinus at Rome.</li><li>Eusebius, Church History V.20, the letter to Florinus, and Against Heresies III.3.4: Polycarp heard as a boy. Church History V.5: bishop after Pothinus. V.7 and Against Heresies III.3.3, with Arthur McGiffert&#039;s note: five books, about 180.</li><li>The letter of the churches of Vienne and Lyon, in Eusebius, Church History V.1, with McGiffert&#039;s note: the persecution of 177 on the Rhone; Pothinus, more than ninety, beaten and dead in prison; the burned bodies swept into the Rhone, so that they might have no hope of a resurrection. V.3 and V.4: the letters sent from prison to Rome, carried by Irenaeus, a presbyter of the church.</li><li>World census, Irenaeus of Lyon: most of what is known of his life comes from Eusebius. Against Heresies I, preface: he read the Commentaries of the disciples of Valentinus; an abyss of madness and of blasphemy against Christ; wolves in sheep&#039;s clothing. I.1 and I.5: the perfect Aeon above and the maker of the world below.</li><li>Against Heresies I.10.1 and I.10.2, Greek and English: the faith received from the apostles; the church as if in one house, with one soul, one heart and one mouth; the churches in Germany, Spain, Egypt and Libya. I.9.4: the rule of truth received at baptism.</li><li>Against Heresies III.3.1 to III.3.3: the apostles would have given hidden mysteries to the men they left in charge of the churches; Rome&#039;s bishops down to Eleutherius, in &quot;the twelfth place from the apostles&quot;. World census, Irenaeus of Lyon: historians still weigh his list of Rome&#039;s bishops.</li><li>Against Heresies III.1.1, III.11.8 and III.11.9: Matthew, Mark, Luke and John; four winds and four pillars; the followers of Valentinus claim more Gospels, Marcion fewer.</li><li>Eusebius, Church History V.15 and V.20: Florinus a presbyter at Rome; On Monarchy, or That God is not the Author of Evil; drawn away by the error of Valentinus; the presbyters before them, companions of the apostles, did not hand on such doctrines; the place where Polycarp sat, his goings out and comings in, his manner of life, his appearance and his discourses to the people, and his intercourse with John.</li><li>Hippolytus, Refutation of All Heresies VI.37: the blessed presbyter. Tertullian, Against the Valentinians 5: that very exact inquirer. Epiphanius, Panarion 31: his opening account copied word for word, and the Greek it keeps, with the translators&#039; note in the English Against Heresies. World census, Valentinian and other Gnostic Christianities: known through opponents for eighteen centuries, until the finds of 1945.</li><li>Against Heresies I.9.4: who holds the rule received at baptism will know the gems but not take the fox for the king, and puts each in its place.</li><li>World census, Post-Apostolic Household-Church Christianity: his tradition.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Irenaeus of Lyon, Against Heresies, Books I and III, in Ante-Nicene Fathers, vol. 1</li><li>Epiphanius of Salamis, Panarion 31, against the Valentinians, Greek (ed. Karl Holl)</li><li>Eusebius of Caesarea, Church History, Book V, in Nicene and Post-Nicene Fathers, second series, vol. 1, with Irenaeus&#039;s letters to Florinus and Victor and the letter of the churches of Vienne and Lyon</li><li>Hippolytus of Rome, Refutation of All Heresies, Book 6, in Ante-Nicene Fathers, vol. 5</li><li>Tertullian of Carthage, Against the Valentinians, in Ante-Nicene Fathers, vol. 3</li></ul></div></details>
@@ -230,7 +311,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

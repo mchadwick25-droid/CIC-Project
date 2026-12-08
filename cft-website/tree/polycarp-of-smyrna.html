@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -147,18 +140,106 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -179,12 +260,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="narration" data-brief-id="polycarp-of-smyrna" data-text-sha256="756465fa7f3ffaf75f38f3a19ceafaf0d26d4fdcd7f1a11fcc2a99837dc17b72" data-paragraphs="27">
-      <p class="narration-label">Audio Brief <span>9:41</span></p>
-      <div class="brief-parts" role="group" aria-label="Parts of the brief"><button type="button" class="brief-part" data-para="0">1 · The bishop of Smyrna</button><button type="button" class="brief-part" data-para="10">2 · Rome and Irenaeus</button><button type="button" class="brief-part" data-para="16">3 · The stadium at Smyrna</button></div><audio controls preload="none" src="../audio/tree/polycarp-of-smyrna.mp3"></audio><label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>
+    <div class="bp" data-brief-id="polycarp-of-smyrna" data-name="Polycarp of Smyrna" data-text-sha256="756465fa7f3ffaf75f38f3a19ceafaf0d26d4fdcd7f1a11fcc2a99837dc17b72" data-paragraphs="27" data-duration="581">
+      <p class="bp-label">Audio Brief <span>9:41</span></p>
+      <audio controls preload="none" src="../audio/tree/polycarp-of-smyrna.mp3"></audio><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">The bishop of Smyrna</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="10"><span class="bp-n">2</span><span class="bp-t">Rome and Irenaeus</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="16"><span class="bp-n">3</span><span class="bp-t">The stadium at Smyrna</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Polycarp of Smyrna</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="post-apostolic-house-church.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Post-Apostolic Household-Church Christianity</span><span class="bp-lm">Tradition · late 1st to late 2nd c. · audio brief 13:03</span></span></a></li></ul></div>
     </div>
     
-    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · The bishop of Smyrna</h3><p>Early in the second century, Polycarp, bishop of Smyrna and leader of its church, met Ignatius, bishop of Antioch, a prisoner bound for Rome. Ignatius came to love him, and said he saw his mind set on God &quot;as on a rock that cannot move&quot;. From Troas he wrote: &quot;Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.&quot; He also told him how his church should treat its widows and its slaves.</p><p>Over a long life Polycarp kept to the word handed down from the beginning. He wrote to the Christians at Philippi of mercy and of honesty with money, and told them to copy Christ&#039;s endurance. As a very old man, he would not curse the King he said he had served for eighty-six years.</p><p>The church at Philippi, which had seen Ignatius pass, asked Polycarp for Ignatius&#039;s letters and his counsel. He sent both, with a letter of his own, the only one of his letters to survive. He wrote, he said, only because they had asked, since neither he nor anyone like him could match the wisdom of the apostle Paul. Irenaeus, Polycarp&#039;s pupil, called it a very powerful letter, and Jerome, a church writer at Bethlehem, said more than two hundred years later that it was still read when Asia&#039;s churches met.</p><p>Polycarp rested his counsel on his faith that God raised Christ from the dead, that Christ will come as judge of the living and the dead, and that God will raise those who do his will. He wrote that &quot;by grace you are saved, not by works&quot;, but by the will of God through Jesus Christ.</p><p>Polycarp wrote that an elder at Philippi named Valens had understood little of the place he was given. Polycarp grieved for him and his wife and prayed they would repent. &quot;Do not treat them as enemies,&quot; he told the church, &quot;but call them back as members who are suffering and have strayed, so that you save your whole body.&quot;</p><p>Because of Valens, he urged them all to keep from greed. Earlier in the letter he called the love of money the root of all evils. Elders were to bring back the straying, visit the sick, care for widows, orphans and the poor, and forgive as they hoped to be forgiven.</p><p>He told the church not to pay back evil for evil, insult for insult, blow for blow or curse for curse, and to pray for rulers and for those who persecuted and hated them.</p><p>Whoever did not confess that Jesus Christ had come in the flesh, as a real man, he wrote, was &quot;antichrist&quot;. Anyone who would not confess the testimony of the cross, he wrote, belonged to the devil. Whoever twisted the Lord&#039;s sayings to suit his own desires and denied the resurrection and the judgment was &quot;the firstborn of Satan&quot;.</p><p>Christ, he wrote, was their hope and the pledge of their righteousness. He bore our sins in his own body on the cross, Polycarp wrote, and endured all things for us, so that we might live in him. They were to imitate his patience and praise him if they suffered for his name. He pointed to the endurance they had seen with their own eyes in Ignatius and in Paul.</p><p>Polycarp was put to death at Smyrna for refusing to curse Christ. Smyrna&#039;s church wrote down how he died, and copyists carried the account on, among them Gaius, who copied it from the copy of Irenaeus.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · Rome and Irenaeus</h3><p>Polycarp, bishop of Smyrna, came to Rome in the second century, when Anicetus led the church there as its bishop, and the two could not agree on how to keep Easter. Polycarp kept it, his pupil Irenaeus wrote, as he had with John, the Lord&#039;s disciple, and other apostles, Anicetus as the elders before him had. Neither persuaded the other, yet they shared the Lord&#039;s Supper, Anicetus gave place to him there as a mark of respect, and they parted in peace.</p><p>There, by Irenaeus&#039;s account, Polycarp turned many back from teachers the church rejected, Valentinus and Marcion among them, as he proclaimed the one truth he had received from the apostles.</p><p>Irenaeus says that Marcion taught there were two gods. One was the God of the Jewish Scriptures, the law and the prophets, who made the world. The other, above him, was the Father of Jesus. He cut down Luke&#039;s Gospel and Paul&#039;s letters, Irenaeus adds, wherever they call the maker of the world the Father of the Lord. Once he met Polycarp and asked, &quot;Do you know me?&quot; He answered, &quot;I know you: the firstborn of Satan.&quot;</p><p>As a boy, Irenaeus heard him teach in Asia Minor. As a bishop in Gaul, Irenaeus remembered him recalling the words of John and others who had seen the Lord. He held that Polycarp always taught what he had learned from the apostles, as the churches of Asia bore witness. Irenaeus called Papias, a hearer of John, Polycarp&#039;s companion.</p><p>Irenaeus later wrote to Florinus, a fellow pupil of Polycarp, and rejected his teaching. Polycarp, he said, would have covered his ears and cried, as he often did, &quot;Good God, what times you have kept me for, that I have to put up with this!&quot;</p><p>Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus. Asia&#039;s churches, Eusebius says, kept the feast by an older custom on the fourteenth day of the moon. Irenaeus told Victor that the quarrel was over the day and over the way of fasting, some fasting one day, some two, some more.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The stadium at Smyrna</h3><p>Others had already died at the games in Smyrna when the crowd began to shout, &quot;Away with the atheists! Find Polycarp!&quot; It was their cry against Christians, who would not honor the gods. In this second-century persecution, Polycarp was an old man and the city&#039;s bishop, head of its church, and Statius Quadratus was the Roman governor.</p><p>His own church told what followed in a letter to Philomelium, a town further inland. Evarestus wrote it, and its readers were asked to send it on to the brothers farther away. The Christians of Smyrna who sent it said they had seen the fire. They told it as a death that fit the gospel, because like the Lord he waited to be handed over.</p><p>When Polycarp heard he was hunted, he meant to stay in the city, but many urged him to leave, and he was persuaded. At a farm he did nothing night and day but pray for everyone and for the churches across the world, as he always did.</p><p>His pursuers seized two young servants, and one of them confessed under torture. Polycarp could not stay hidden, because those who betrayed him were from his own household. When they found him he could have escaped, but he said, &quot;God&#039;s will be done.&quot; He had food and drink set before the men who came for him, and asked for an hour to pray.</p><p>In the stadium, the city&#039;s sports ground, the governor told him to swear by the emperor&#039;s guardian spirit and to say, &quot;Away with the atheists.&quot; Polycarp looked sternly at the crowd and waved his hand toward them. Then, with a groan, he looked up to heaven and said, &quot;Away with the atheists.&quot;</p><p>Told to swear and curse Christ, he answered, &quot;I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?&quot; When the governor pressed him again to swear by the emperor&#039;s spirit, he said, &quot;Hear me say it plainly: I am a Christian.&quot;</p><p>Threatened with fire, he answered, &quot;You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.&quot; The crowd of pagans and Jewish residents of Smyrna, his church wrote, shouted in rage, &quot;This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.&quot;</p><p>At the stake he prayed, thanking God that he was counted worthy of this day and hour, to have a share among the martyrs in the cup of Christ, for the rising to eternal life of soul and body.</p><p>The letter says the fire curved around him like a ship&#039;s sail filled with wind, and could not burn up his body. Then the officials ordered an executioner to stab him.</p><p>A quarrel broke out over the body, so the centurion burned it. Afterwards his church gathered his bones, &quot;more precious than the finest jewels&quot;. They meant to meet with joy each year on the day he died, which they called the birthday of his martyrdom. They would keep it in memory of those who had finished their race, and to train and prepare those who would walk in their steps.</p><p>Generations later, when the emperor Decius ordered Christians to sacrifice to the gods, an account from Smyrna dated the arrest of Pionius, one of its elders, to &quot;the birthday of the blessed martyr Polycarp&quot;.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“as on a rock that cannot move”<br><span class="source-type">As printed</span><br>“thy mind is fixed in God as upon an immoveable rock”<br><span class="source-note">Ignatius, Epistle to Polycarp 1, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.”<br><span class="source-type">As printed</span><br>“Stand firm, as does an anvil which is beaten. It is the part of a noble athlete to be wounded, and yet to conquer.”<br><span class="source-note">Ignatius, Epistle to Polycarp 3, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Do not treat them as enemies, but call them back as members who are suffering and have strayed, so that you save your whole body.”<br><span class="source-type">As printed</span><br>“do not count such as enemies, but call them back as suffering and straying members, that ye may save your whole body.”<br><span class="source-note">Polycarp, Epistle to the Philippians 11, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“antichrist”<br><span class="source-type">As printed</span><br>“is antichrist”<br><span class="source-note">Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“the firstborn of Satan”<br><span class="source-type">As printed</span><br>“he is the first-born of Satan”<br><span class="source-note">Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“by grace you are saved, not by works”<br><span class="source-type">As printed</span><br>“by grace ye are saved, not of works,”<br><span class="source-note">Polycarp, Epistle to the Philippians 1, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Do you know me?”<br><span class="source-type">As printed</span><br>“Dost thou know me?”<br><span class="source-note">Marcion, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“I know you: the firstborn of Satan.”<br><span class="source-type">As printed</span><br>“I do know thee, the first-born of Satan.”<br><span class="source-note">Polycarp, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Good God, what times you have kept me for, that I have to put up with this!”<br><span class="source-type">As printed</span><br>“O good God, for what times hast Thou reserved me, that I should endure these things?”<br><span class="source-note">Polycarp, as Irenaeus recalls him, in the letter to Florinus, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Away with the atheists! Find Polycarp!”<br><span class="source-type">As printed</span><br>“Away with the Atheists; let Polycarp be sought out!”<br><span class="source-note">The crowd, in the Martyrdom of Polycarp 3, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“God&#039;s will be done.”<br><span class="source-type">As printed</span><br>“The will of God be done.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 7, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“Away with the atheists.”<br><span class="source-type">As printed</span><br>“Away with the Atheists.”<br><span class="source-note">The governor&#039;s demand and Polycarp&#039;s words, Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?”<br><span class="source-type">As printed</span><br>“Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“Hear me say it plainly: I am a Christian.”<br><span class="source-type">As printed</span><br>“hear me declare with boldness, I am a Christian.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 10, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.”<br><span class="source-type">As printed</span><br>“Thou threatenest me with fire which burneth for an hour, and after a little is extinguished, but art ignorant of the fire of the coming judgment and of eternal punishment, reserved for the ungodly.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 11, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.”<br><span class="source-type">As printed</span><br>“This is the teacher of Asia, the father of the Christians, and the overthrower of our gods, he who has been teaching many not to sacrifice, or to worship the gods.”<br><span class="source-note">The crowd, in the Martyrdom of Polycarp 12, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span><br><span class="source-note">The closing the gods is the printed English&#039;s; the Greek ends at worship.</span></li><li><span class="source-type">In our modern English</span><br>“more precious than the finest jewels”<br><span class="source-type">As printed</span><br>“more precious than the most exquisite jewels”<br><span class="source-note">The church of Smyrna, Martyrdom of Polycarp 18, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“the birthday of the blessed martyr Polycarp”<br><span class="source-type">As printed</span><br>“natale Polycarpi martyris”<br><span class="source-note">Martyrdom of Pionius 2, old Latin version, in Ruinart&#039;s Acta martyrum sincera; Greek ed. Oscar von Gebhardt</span><br><span class="source-note">The Latin print has no word for blessed; the Greek has it.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Polycarp, Epistle to the Philippians 1 to 14: the counsel on mercy, greed, forgiveness and endurance, the elder Valens, the warning against false teaching, the letters of Ignatius sent on. Ante-Nicene Fathers vol. 1.</li><li>Ignatius, Epistle to Polycarp 1, 3 and 4, and Epistle to the Ephesians 21: the rock, the anvil, widows and slaves, and Ignatius&#039;s love for him.</li><li>Martyrdom of Polycarp 3: the crowd&#039;s cry that Polycarp be sought out. Martyrdom 21: Statius Quadratus, the proconsul. Martyrdom 7, 9 and 16: an old man, the stadium, the bishop of the church in Smyrna.</li><li>Martyrdom 20 and 22: Evarestus wrote the letter, Marcus carried it, and the copyists Gaius, Socrates and Pionius passed it on. Martyrdom 1: his waiting to be handed over, as the Lord did.</li><li>Martyrdom 5 to 7: the wish of many that he leave, the farm and his prayer for the churches, the two young servants and the betrayal under torture, his word that God&#039;s will be done, the food and drink, and the hour of prayer.</li><li>Martyrdom 9 and 10, with the Greek of Oscar von Gebhardt: the governor&#039;s demand that he swear and say Away with the atheists, the answer of the eighty-six years, and his word that he is a Christian.</li><li>Martyrdom 11 and 12: the threat of fire and his answer; the cry of the pagans and Jewish residents of Smyrna that he is the teacher of Asia.</li><li>Martyrdom 14 to 18: his prayer at the stake, the fire shaped like a ship&#039;s sail, the executioner&#039;s dagger, the quarrel over the body, the bones, and the gathering on the birthday of his martyrdom.</li><li>The Martyrdom of Pionius 2: the arrest of Pionius on the birthday of Polycarp, in the persecution under Decius.</li><li>Irenaeus, Against Heresies III.3.4, I.27 and V.33.4, and the letter to Florinus: Irenaeus heard him as a boy; Polycarp spoke of John and the others who had seen the Lord; what he always taught; Rome under Anicetus; Marcion&#039;s question; Marcion&#039;s teaching; Papias; the covered ears.</li><li>Irenaeus to Victor, in Eusebius, Church History V.24, tr. Arthur Cushman McGiffert: Polycarp at Rome in the time of Anicetus, what he had kept with John and the other apostles, communion kept and the parting in peace; Victor&#039;s attempt to cut off the churches of Asia, and Irenaeus&#039;s warning. Eusebius V.23: Asia&#039;s older custom. Eusebius IV.14: the visit, and the paschal feast named.</li><li>Jerome, Lives of Illustrious Men 17: the letter still read in the meetings in Asia; his preface: the fourteenth year of Theodosius.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Polycarp of Smyrna, Epistle to the Philippians, in Ante-Nicene Fathers vol. 1</li><li>Church of Smyrna, The Martyrdom of Polycarp, in Ante-Nicene Fathers vol. 1</li><li>Church of Smyrna, Martyrium S. Polycarpi, in Acta martyrum selecta (ed. Oscar von Gebhardt)</li><li>Irenaeus of Lyon, Against Heresies I.27, III.3.4 and V.33.4; the letters to Florinus and to Victor</li><li>Ignatius of Antioch, Letters to Polycarp, to the Smyrnaeans and to the Ephesians</li><li>Eusebius of Caesarea, Church History III.36, IV.14, V.23 and V.24, with Irenaeus&#039;s letter to Victor</li><li>Jerome, Lives of Illustrious Men, chapter 17</li><li>The Martyrdom of Pionius, chapter 2, in Ruinart&#039;s Acta martyrum sincera</li></ul></div></details>
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · The bishop of Smyrna</h3><p>Early in the second century, Polycarp, bishop of Smyrna and leader of its church, met Ignatius, bishop of Antioch, a prisoner bound for Rome. Ignatius came to love him, and said he saw his mind set on God &quot;as on a rock that cannot move&quot;. From Troas he wrote: &quot;Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.&quot; He also told him how his church should treat its widows and its slaves.</p><p>Over a long life Polycarp kept to the word handed down from the beginning. He wrote to the Christians at Philippi of mercy and of honesty with money, and told them to copy Christ&#039;s endurance. As a very old man, he would not curse the King he said he had served for eighty-six years.</p><p>The church at Philippi, which had seen Ignatius pass, asked Polycarp for Ignatius&#039;s letters and his counsel. He sent both, with a letter of his own, the only one of his letters to survive. He wrote, he said, only because they had asked, since neither he nor anyone like him could match the wisdom of the apostle Paul. Irenaeus, Polycarp&#039;s pupil, called it a very powerful letter, and Jerome, a church writer at Bethlehem, said more than two hundred years later that it was still read when Asia&#039;s churches met.</p><p>Polycarp rested his counsel on his faith that God raised Christ from the dead, that Christ will come as judge of the living and the dead, and that God will raise those who do his will. He wrote that &quot;by grace you are saved, not by works&quot;, but by the will of God through Jesus Christ.</p><p>Polycarp wrote that an elder at Philippi named Valens had understood little of the place he was given. Polycarp grieved for him and his wife and prayed they would repent. &quot;Do not treat them as enemies,&quot; he told the church, &quot;but call them back as members who are suffering and have strayed, so that you save your whole body.&quot;</p><p>Because of Valens, he urged them all to keep from greed. Earlier in the letter he called the love of money the root of all evils. Elders were to bring back the straying, visit the sick, care for widows, orphans and the poor, and forgive as they hoped to be forgiven.</p><p>He told the church not to pay back evil for evil, insult for insult, blow for blow or curse for curse, and to pray for rulers and for those who persecuted and hated them.</p><p>Whoever did not confess that Jesus Christ had come in the flesh, as a real man, he wrote, was &quot;antichrist&quot;. Anyone who would not confess the testimony of the cross, he wrote, belonged to the devil. Whoever twisted the Lord&#039;s sayings to suit his own desires and denied the resurrection and the judgment was &quot;the firstborn of Satan&quot;.</p><p>Christ, he wrote, was their hope and the pledge of their righteousness. He bore our sins in his own body on the cross, Polycarp wrote, and endured all things for us, so that we might live in him. They were to imitate his patience and praise him if they suffered for his name. He pointed to the endurance they had seen with their own eyes in Ignatius and in Paul.</p><p>Polycarp was put to death at Smyrna for refusing to curse Christ. Smyrna&#039;s church wrote down how he died, and copyists carried the account on, among them Gaius, who copied it from the copy of Irenaeus.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · Rome and Irenaeus</h3><p>Polycarp, bishop of Smyrna, came to Rome in the second century, when Anicetus led the church there as its bishop, and the two could not agree on how to keep Easter. Polycarp kept it, his pupil Irenaeus wrote, as he had with John, the Lord&#039;s disciple, and other apostles, Anicetus as the elders before him had. Neither persuaded the other, yet they shared the Lord&#039;s Supper, Anicetus gave place to him there as a mark of respect, and they parted in peace.</p><p>There, by Irenaeus&#039;s account, Polycarp turned many back from teachers the church rejected, Valentinus and Marcion among them, as he proclaimed the one truth he had received from the apostles.</p><p>Irenaeus says that Marcion taught there were two gods. One was the God of the Jewish Scriptures, the law and the prophets, who made the world. The other, above him, was the Father of Jesus. He cut down Luke&#039;s Gospel and Paul&#039;s letters, Irenaeus adds, wherever they call the maker of the world the Father of the Lord. Once he met Polycarp and asked, &quot;Do you know me?&quot; He answered, &quot;I know you: the firstborn of Satan.&quot;</p><p>As a boy, Irenaeus heard him teach in Asia Minor. As a bishop in Gaul, Irenaeus remembered him recalling the words of John and others who had seen the Lord. He held that Polycarp always taught what he had learned from the apostles, as the churches of Asia bore witness. Irenaeus called Papias, a hearer of John, Polycarp&#039;s companion.</p><p>Irenaeus later wrote to Florinus, a fellow pupil of Polycarp, and rejected his teaching. Polycarp, he said, would have covered his ears and cried, as he often did, &quot;Good God, what times you have kept me for, that I have to put up with this!&quot;</p><p>Decades after that visit to Rome, when Victor, a later bishop of Rome, tried to cut off the Asian churches over the Easter date, Irenaeus wrote to remind him of the peace between Polycarp and Anicetus. Asia&#039;s churches, Eusebius says, kept the feast by an older custom on the fourteenth day of the moon. Irenaeus told Victor that the quarrel was over the day and over the way of fasting, some fasting one day, some two, some more.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · The stadium at Smyrna</h3><p>Others had already died at the games in Smyrna when the crowd began to shout, &quot;Away with the atheists! Find Polycarp!&quot; It was their cry against Christians, who would not honor the gods. In this second-century persecution, Polycarp was an old man and the city&#039;s bishop, head of its church, and Statius Quadratus was the Roman governor.</p><p>His own church told what followed in a letter to Philomelium, a town further inland. Evarestus wrote it, and its readers were asked to send it on to the brothers farther away. The Christians of Smyrna who sent it said they had seen the fire. They told it as a death that fit the gospel, because like the Lord he waited to be handed over.</p><p>When Polycarp heard he was hunted, he meant to stay in the city, but many urged him to leave, and he was persuaded. At a farm he did nothing night and day but pray for everyone and for the churches across the world, as he always did.</p><p>His pursuers seized two young servants, and one of them confessed under torture. Polycarp could not stay hidden, because those who betrayed him were from his own household. When they found him he could have escaped, but he said, &quot;God&#039;s will be done.&quot; He had food and drink set before the men who came for him, and asked for an hour to pray.</p><p>In the stadium, the city&#039;s sports ground, the governor told him to swear by the emperor&#039;s guardian spirit and to say, &quot;Away with the atheists.&quot; Polycarp looked sternly at the crowd and waved his hand toward them. Then, with a groan, he looked up to heaven and said, &quot;Away with the atheists.&quot;</p><p>Told to swear and curse Christ, he answered, &quot;I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?&quot; When the governor pressed him again to swear by the emperor&#039;s spirit, he said, &quot;Hear me say it plainly: I am a Christian.&quot;</p><p>Threatened with fire, he answered, &quot;You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.&quot; The crowd of pagans and Jewish residents of Smyrna, his church wrote, shouted in rage, &quot;This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.&quot;</p><p>At the stake he prayed, thanking God that he was counted worthy of this day and hour, to have a share among the martyrs in the cup of Christ, for the rising to eternal life of soul and body.</p><p>The letter says the fire curved around him like a ship&#039;s sail filled with wind, and could not burn up his body. Then the officials ordered an executioner to stab him.</p><p>A quarrel broke out over the body, so the centurion burned it. Afterwards his church gathered his bones, &quot;more precious than the finest jewels&quot;. They meant to meet with joy each year on the day he died, which they called the birthday of his martyrdom. They would keep it in memory of those who had finished their race, and to train and prepare those who would walk in their steps.</p><p>Generations later, when the emperor Decius ordered Christians to sacrifice to the gods, an account from Smyrna dated the arrest of Pionius, one of its elders, to &quot;the birthday of the blessed martyr Polycarp&quot;.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“as on a rock that cannot move”<br><span class="source-type">As printed</span><br>“thy mind is fixed in God as upon an immoveable rock”<br><span class="source-note">Ignatius, Epistle to Polycarp 1, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.”<br><span class="source-type">As printed</span><br>“Stand firm, as does an anvil which is beaten. It is the part of a noble athlete to be wounded, and yet to conquer.”<br><span class="source-note">Ignatius, Epistle to Polycarp 3, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Do not treat them as enemies, but call them back as members who are suffering and have strayed, so that you save your whole body.”<br><span class="source-type">As printed</span><br>“do not count such as enemies, but call them back as suffering and straying members, that ye may save your whole body.”<br><span class="source-note">Polycarp, Epistle to the Philippians 11, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“antichrist”<br><span class="source-type">As printed</span><br>“is antichrist”<br><span class="source-note">Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“the firstborn of Satan”<br><span class="source-type">As printed</span><br>“he is the first-born of Satan”<br><span class="source-note">Polycarp, Epistle to the Philippians 7, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“by grace you are saved, not by works”<br><span class="source-type">As printed</span><br>“by grace ye are saved, not of works,”<br><span class="source-note">Polycarp, Epistle to the Philippians 1, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Do you know me?”<br><span class="source-type">As printed</span><br>“Dost thou know me?”<br><span class="source-note">Marcion, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“I know you: the firstborn of Satan.”<br><span class="source-type">As printed</span><br>“I do know thee, the first-born of Satan.”<br><span class="source-note">Polycarp, in Irenaeus, Against Heresies III.3.4, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Good God, what times you have kept me for, that I have to put up with this!”<br><span class="source-type">As printed</span><br>“O good God, for what times hast Thou reserved me, that I should endure these things?”<br><span class="source-note">Polycarp, as Irenaeus recalls him, in the letter to Florinus, Ante-Nicene Fathers vol. 1</span></li><li><span class="source-type">In our modern English</span><br>“Away with the atheists! Find Polycarp!”<br><span class="source-type">As printed</span><br>“Away with the Atheists; let Polycarp be sought out!”<br><span class="source-note">The crowd, in the Martyrdom of Polycarp 3, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“God&#039;s will be done.”<br><span class="source-type">As printed</span><br>“The will of God be done.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 7, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“Away with the atheists.”<br><span class="source-type">As printed</span><br>“Away with the Atheists.”<br><span class="source-note">The governor&#039;s demand and Polycarp&#039;s words, Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?”<br><span class="source-type">As printed</span><br>“Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 9, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“Hear me say it plainly: I am a Christian.”<br><span class="source-type">As printed</span><br>“hear me declare with boldness, I am a Christian.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 10, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.”<br><span class="source-type">As printed</span><br>“Thou threatenest me with fire which burneth for an hour, and after a little is extinguished, but art ignorant of the fire of the coming judgment and of eternal punishment, reserved for the ungodly.”<br><span class="source-note">Polycarp, in the Martyrdom of Polycarp 11, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.”<br><span class="source-type">As printed</span><br>“This is the teacher of Asia, the father of the Christians, and the overthrower of our gods, he who has been teaching many not to sacrifice, or to worship the gods.”<br><span class="source-note">The crowd, in the Martyrdom of Polycarp 12, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span><br><span class="source-note">The closing the gods is the printed English&#039;s; the Greek ends at worship.</span></li><li><span class="source-type">In our modern English</span><br>“more precious than the finest jewels”<br><span class="source-type">As printed</span><br>“more precious than the most exquisite jewels”<br><span class="source-note">The church of Smyrna, Martyrdom of Polycarp 18, Ante-Nicene Fathers vol. 1; Greek ed. Oscar von Gebhardt</span></li><li><span class="source-type">In our modern English</span><br>“the birthday of the blessed martyr Polycarp”<br><span class="source-type">As printed</span><br>“natale Polycarpi martyris”<br><span class="source-note">Martyrdom of Pionius 2, old Latin version, in Ruinart&#039;s Acta martyrum sincera; Greek ed. Oscar von Gebhardt</span><br><span class="source-note">The Latin print has no word for blessed; the Greek has it.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Polycarp, Epistle to the Philippians 1 to 14: the counsel on mercy, greed, forgiveness and endurance, the elder Valens, the warning against false teaching, the letters of Ignatius sent on. Ante-Nicene Fathers vol. 1.</li><li>Ignatius, Epistle to Polycarp 1, 3 and 4, and Epistle to the Ephesians 21: the rock, the anvil, widows and slaves, and Ignatius&#039;s love for him.</li><li>Martyrdom of Polycarp 3: the crowd&#039;s cry that Polycarp be sought out. Martyrdom 21: Statius Quadratus, the proconsul. Martyrdom 7, 9 and 16: an old man, the stadium, the bishop of the church in Smyrna.</li><li>Martyrdom 20 and 22: Evarestus wrote the letter, Marcus carried it, and the copyists Gaius, Socrates and Pionius passed it on. Martyrdom 1: his waiting to be handed over, as the Lord did.</li><li>Martyrdom 5 to 7: the wish of many that he leave, the farm and his prayer for the churches, the two young servants and the betrayal under torture, his word that God&#039;s will be done, the food and drink, and the hour of prayer.</li><li>Martyrdom 9 and 10, with the Greek of Oscar von Gebhardt: the governor&#039;s demand that he swear and say Away with the atheists, the answer of the eighty-six years, and his word that he is a Christian.</li><li>Martyrdom 11 and 12: the threat of fire and his answer; the cry of the pagans and Jewish residents of Smyrna that he is the teacher of Asia.</li><li>Martyrdom 14 to 18: his prayer at the stake, the fire shaped like a ship&#039;s sail, the executioner&#039;s dagger, the quarrel over the body, the bones, and the gathering on the birthday of his martyrdom.</li><li>The Martyrdom of Pionius 2: the arrest of Pionius on the birthday of Polycarp, in the persecution under Decius.</li><li>Irenaeus, Against Heresies III.3.4, I.27 and V.33.4, and the letter to Florinus: Irenaeus heard him as a boy; Polycarp spoke of John and the others who had seen the Lord; what he always taught; Rome under Anicetus; Marcion&#039;s question; Marcion&#039;s teaching; Papias; the covered ears.</li><li>Irenaeus to Victor, in Eusebius, Church History V.24, tr. Arthur Cushman McGiffert: Polycarp at Rome in the time of Anicetus, what he had kept with John and the other apostles, communion kept and the parting in peace; Victor&#039;s attempt to cut off the churches of Asia, and Irenaeus&#039;s warning. Eusebius V.23: Asia&#039;s older custom. Eusebius IV.14: the visit, and the paschal feast named.</li><li>Jerome, Lives of Illustrious Men 17: the letter still read in the meetings in Asia; his preface: the fourteenth year of Theodosius.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Polycarp of Smyrna, Epistle to the Philippians, in Ante-Nicene Fathers vol. 1</li><li>Church of Smyrna, The Martyrdom of Polycarp, in Ante-Nicene Fathers vol. 1</li><li>Church of Smyrna, Martyrium S. Polycarpi, in Acta martyrum selecta (ed. Oscar von Gebhardt)</li><li>Irenaeus of Lyon, Against Heresies I.27, III.3.4 and V.33.4; the letters to Florinus and to Victor</li><li>Ignatius of Antioch, Letters to Polycarp, to the Smyrnaeans and to the Ephesians</li><li>Eusebius of Caesarea, Church History III.36, IV.14, V.23 and V.24, with Irenaeus&#039;s letter to Victor</li><li>Jerome, Lives of Illustrious Men, chapter 17</li><li>The Martyrdom of Pionius, chapter 2, in Ruinart&#039;s Acta martyrum sincera</li></ul></div><p class="notes-link"><a href="notes/polycarp-of-smyrna.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -230,33 +311,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
-<script>(function(){
-var box=document.querySelector('.narration[data-brief-id]');if(!box)return;
-var audio=box.querySelector('audio'),stop=box.querySelector('.part-stop'),check=stop.querySelector('input'),group=box.querySelector('.brief-parts');
-var buttons=[].slice.call(box.querySelectorAll('.brief-part')),heads=[].slice.call(document.querySelectorAll('.brief-part-title'));
-var firsts=buttons.map(function(b){return +b.getAttribute('data-para');}),starts=null,stopAt=Infinity;
-function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
-function partAt(t){var at=0;firsts.forEach(function(f,i){if(t>=starts[f])at=i;});return at;}
-function aim(){if(!starts)return;var i=partAt(audio.currentTime);stopAt=i+1<firsts.length?starts[firsts[i+1]]:Infinity;}
-function mark(){if(!starts)return;var on=audio.currentTime>0?partAt(audio.currentTime):-1;buttons.forEach(function(b,i){if(i===on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
-function showText(i){var h=heads[i];if(!h)return;var d=h.closest('details');if(d)d.open=true;h.scrollIntoView({block:'start'});h.focus({preventScroll:true});}
-buttons.forEach(function(b,i){b.addEventListener('click',function(){
-if(!starts){showText(i);return;}
-var at=starts[firsts[i]];
-if(audio.readyState>=1)audio.currentTime=at;else audio.addEventListener('loadedmetadata',function(){audio.currentTime=at;aim();},{once:true});
-aim();var p=audio.play();if(p&&p.catch)p.catch(function(){});
-});});
-['play','seeked'].forEach(function(t){audio.addEventListener(t,aim);});
-audio.addEventListener('timeupdate',function(){mark();if(check.checked&&!audio.paused&&audio.currentTime>=stopAt){var end=stopAt;audio.pause();audio.currentTime=end;}});
-fetch('../audio/tree/paragraph-times.json').then(function(r){return r.ok?r.json():{};}).then(function(all){
-var rec=all[box.getAttribute('data-brief-id')];
-if(!rec||rec.text_sha256!==box.getAttribute('data-text-sha256')||!rec.starts||rec.starts.length!==+box.getAttribute('data-paragraphs'))return;
-starts=rec.starts;stop.hidden=false;group.setAttribute('aria-label','Play the brief from a part');
-buttons.forEach(function(b,i){var s=document.createElement('span');s.className='brief-part-time';s.textContent=' '+clock(starts[firsts[i]]);b.appendChild(s);});
-aim();mark();
-}).catch(function(){});
-})();</script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

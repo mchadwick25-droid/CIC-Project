@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -147,18 +140,106 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -179,12 +260,12 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Tradition</h2>
     
-    <div class="narration" data-brief-id="post-apostolic-house-church" data-text-sha256="a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663" data-paragraphs="29">
-      <p class="narration-label">Audio Brief <span>13:03</span></p>
-      <div class="brief-parts" role="group" aria-label="Parts of the brief"><button type="button" class="brief-part" data-para="0">1 · Above the bath of Timotheus</button><button type="button" class="brief-part" data-para="8">2 · The newly washed</button><button type="button" class="brief-part" data-para="16">3 · Shut out at Lyon</button><button type="button" class="brief-part" data-para="24">4 · Sent on from Smyrna</button></div><audio controls preload="none" src="../audio/tree/post-apostolic-house-church.mp3"></audio><label class="part-stop" hidden><input type="checkbox"> Stop at the end of this part</label>
+    <div class="bp" data-brief-id="post-apostolic-house-church" data-name="Post-Apostolic Household-Church Christianity" data-text-sha256="a62d634cb09547fd173940e9379498939ff4cf192c779f01ed50ccf1e34e3663" data-paragraphs="29" data-duration="783">
+      <p class="bp-label">Audio Brief <span>13:03</span></p>
+      <audio controls preload="none" src="../audio/tree/post-apostolic-house-church.mp3"></audio><ol class="bp-parts" aria-label="Parts of the brief"><li><a class="bp-part" href="#part-1" data-para="0"><span class="bp-n">1</span><span class="bp-t">Above the bath of Timotheus</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-2" data-para="8"><span class="bp-n">2</span><span class="bp-t">The newly washed</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-3" data-para="16"><span class="bp-n">3</span><span class="bp-t">Shut out at Lyon</span><span class="bp-len"></span></a></li><li><a class="bp-part" href="#part-4" data-para="24"><span class="bp-n">4</span><span class="bp-t">Sent on from Smyrna</span><span class="bp-len"></span></a></li></ol><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Post-Apostolic Household-Church Christianity</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">People</p><ul class="bp-links"><li><a class="bp-link" href="hermas.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Hermas</span><span class="bp-lm">Person · Second century · audio brief 3:00</span></span></a></li><li><a class="bp-link" href="ignatius-of-antioch.html"><span class="bp-ico bp-ico-read"><svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M4 4h9l3 3v9H4z"/><path d="M7 9h6M7 12h6"/></svg></span><span><span class="bp-ln">Ignatius of Antioch</span><span class="bp-lm">Person · died in the reign of Trajan, Eusebius&#039;s Chronicle says</span></span></a></li><li><a class="bp-link" href="polycarp-of-smyrna.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Polycarp of Smyrna</span><span class="bp-lm">Person · died in the second century; no year is given · audio brief 9:41</span></span></a></li><li><a class="bp-link" href="irenaeus-of-lyon.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Irenaeus of Lyon</span><span class="bp-lm">Person · c. 177 to the late second century · audio brief 5:02</span></span></a></li><li><a class="bp-link" href="polycrates-of-ephesus.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">Polycrates of Ephesus</span><span class="bp-lm">Person · bishop under Victor of Rome · audio brief 3:23</span></span></a></li></ul><p class="bp-group">Where it led</p><ul class="bp-links"><li><a class="bp-link" href="roman-church-third-century.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">The Roman Church in the Third Century</span><span class="bp-lm">Tradition · c. 200 to the late 260s · what this one became · audio brief 4:44</span></span></a></li></ul></div>
     </div>
     
-    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Above the bath of Timotheus</h3><p>At Rome, Rusticus, the prefect who governed the city, asked a Christian teacher named Justin where his people met. They did not all meet in one place, Justin said, because the God of the Christians is not bounded by a place. He lived, he said, above a man named Martinus, at the bath of Timotheus, and knew of no meeting but the one there.</p><p>Justin&#039;s church was one of many gatherings scattered through the Roman Empire&#039;s cities in the second century. Their letters called each one God&#039;s church living as a stranger in its city. They met on Sunday, the Lord&#039;s day, to give thanks over bread and a cup. They shared what they had with every brother and sister in need. Letters and their elders held the churches together, and many would die rather than curse Christ.</p><p>An unknown Christian wrote of them to an outsider named Diognetus: &quot;They live in their own homelands, but as resident foreigners.&quot;</p><p>Rome&#039;s church wrote that it knew many of its people who had gone to prison to ransom others, and many who had sold themselves as slaves to feed others with the price. It wrote that letter to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The letter is now known as First Clement, after Clement, who then led Rome&#039;s church. The apostles, Rome wrote, had foreseen strife over the office and arranged for tested men to succeed them; elders appointed this way, with the whole church&#039;s consent, who served without blame, could not rightly be removed. Eusebius of Caesarea, who wrote a history of the church early in the fourth century, said many churches still read it aloud.</p><p>Under the emperor Trajan, Pliny, Roman governor of Bithynia in Asia Minor, found Christians of every age and rank in its towns and countryside. Some said they had left the faith years before, and these cursed Christ. Pliny ordered those who held firm led away to death, for their stubbornness, he wrote, deserved punishment.</p><p>Back at Rome, an unknown Christian recorded the answers of Justin&#039;s companions at his trial. They are among the few ordinary believers, women and slaves among them, whose own words survive beside their leaders&#039; letters. Euelpistus, a slave of Caesar, said he too was a Christian, set free by Christ. A woman named Charito said she was a Christian by the gift of God.</p><p>Rusticus sentenced them to death. They went out to the usual place and were beheaded, and some believers secretly took their bodies and laid them in a fitting place.</p><p>An account of the death of Polycarp, overseer of Smyrna, who would not curse Christ, passed from copyist to copyist. Later churches read and used the Shepherd, a book of visions by Hermas of Rome.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The newly washed</h3><p>Whenever a new believer came up from the water at Rome, the church led the newly baptized to the place where the believers were assembled. They prayed together, and when the prayers ended they greeted one another with a kiss. Justin, who taught the faith in the city, described this to the emperor Antoninus Pius about 150, in his First Apology, a defense of the Christians.</p><p>Those who came to believe, he wrote, had first prayed and fasted for the forgiveness of their past sins, and the church had prayed and fasted with them.</p><p>Then a loaf and a cup of wine mixed with water were brought to the one presiding. He gave thanks at length, and all the people answered Amen. The helpers, called deacons, gave each a share and carried some to those who were absent. Only the baptized who lived as Christ taught could share it. They had been taught, Justin wrote, that this food was the flesh and blood of the Jesus who was made flesh.</p><p>Believers whose home no one knows prayed over the broken bread in words kept in a manual, the Teaching of the Twelve Apostles: &quot;As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.&quot; Its members fasted on Wednesdays and Fridays, not, the manual said, on the days the hypocrites kept, and prayed the Lord&#039;s Prayer three times a day.</p><p>At Rome, Justin gave the reason for gathering on Sunday: on that first day God made the world, and on the same day Jesus Christ rose from the dead. Believers from the town and the country came together. The memoirs of the apostles, which they called Gospels, were read aloud, or the writings of the prophets.</p><p>Those who had means gave what each chose, and the one presiding used it for orphans and widows, the sick, prisoners and strangers. Once they had valued wealth above everything, Justin wrote; now they put what they had into a common fund for anyone in need, and prayed for their enemies. When Christians had little to spare, Aristides of Athens told an emperor, they would fast two or three days to feed a poor brother.</p><p>Polycarp, the overseer, or bishop, of Smyrna, asked the elders at Philippi to visit all the sick, bring back those who strayed, and never neglect the widow, the orphan or the poor. He asked the believers there to pray for kings and rulers, and for those who persecuted and hated them.</p><p>Ignatius, the overseer from Antioch, wrote to Smyrna as a prisoner and greeted its households by name: the house of Tavias, and the wife of Epitropus with all her household and children. Masters, Aristides wrote, persuaded their slaves to believe because they loved them, and once they believed called them brothers without distinction.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · Shut out at Lyon</h3><p>At Vienne and Lyon in Gaul, about 177, the Christians were shut out of houses, baths and markets, and forbidden to be seen anywhere at all. Calling themselves Christ&#039;s servants in those two cities, they told what followed in a letter to the brothers in Asia and Phrygia. Parts of that letter survive because Eusebius of Caesarea copied them into his history more than a century later.</p><p>Their own pagan slaves, frightened and urged on by soldiers, accused them of eating children and of incest.</p><p>Elsewhere, in a place and year the sources do not give, Celsus, a pagan philosopher who wrote against the Christians, mocked the wool-workers, leather-workers and fullers, who cleaned new cloth. These workers, he said, drew children away from their fathers to the women&#039;s rooms and the workshops. At Rome, Justin, who defended his people in writing, reported that the household slaves of Christians, children or frail women, were tortured until they admitted to what he called fables.</p><p>Pothinus, who had been entrusted with the oversight of the church at Lyon, was dragged to the judgment seat, though he was over ninety and frail.</p><p>Those who stood firm the letter calls witnesses, the word for those who held to Christ to the end. Blandina was a slave, and her mistress, herself one of the witnesses, feared she was too weak in body to confess boldly. She was tortured from morning till evening, and through it all she kept saying that she was a Christian, and that they did nothing wicked.</p><p>About ten of them fell away at the start and denied Christ. One of those who had denied, a woman named Biblias, was brought back to torture to make her speak against the believers. Under the pain she came to herself, and asked how people could eat children who thought it wrong even to taste the blood of animals. From then on she said she was a Christian, and she was counted among the witnesses.</p><p>Alcibiades, one of those in prison, had lived on nothing but bread and water. The letter says it was revealed to Attalus, another of the prisoners, that Alcibiades did wrong to refuse what God had made, and set a stumbling block before others. Alcibiades obeyed, and ate everything freely, giving thanks to God.</p><p>The witnesses, the letter says, defended everyone and accused no one; they released everyone from guilt, and held no one bound. Through their influence, it says, many who had denied were restored and learned to confess. The church, which the letter calls a virgin mother, had great joy in receiving back alive those she had borne as dead.</p><h3 class="brief-part-title" id="part-4" tabindex="-1">4 · Sent on from Smyrna</h3><p>In Polycarp&#039;s days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome. Do nothing in the church without the overseer, he told Smyrna. He warned against teachers who denied that Christ truly suffered, and who kept away from the thanksgiving, the meal of bread and cup, and cared nothing for widows or prisoners. He asked Polycarp to call a council and send a messenger to Syria, since he had heard that his own church was at peace. Polycarp and the elders with him later sent Ignatius&#039;s letters on to Philippi.</p><p>When Polycarp died, the church he led at Smyrna wrote of it to the church at Philomelium and asked that the letter be sent on to believers farther away. A note at its end says that Caius copied it from the copy of Irenaeus, Polycarp&#039;s disciple; Socrates copied it at Corinth from Caius&#039;s copy; and Pionius wrote it out again from the earlier one. Eusebius of Caesarea found a written account of Polycarp&#039;s death still surviving and set it down in the history he wrote. Jerome, who put Eusebius&#039;s Chronicle into Latin, wrote in it that written accounts of Polycarp&#039;s sufferings were in circulation.</p><p>One community, whose place and writer are unknown, kept a handbook called the Teaching of the Twelve Apostles. Every Lord&#039;s day, the first day of the week, its members were to break bread and give thanks after confessing their wrongs. The handbook&#039;s word for this thanksgiving was sacrifice, and confessing first kept it pure. Anyone at odds with a neighbor had to make peace first. They were to share everything with a brother in need and call nothing their own. If they shared in what does not die, the handbook reasoned, how much more should they share what does.</p><p>Hermas, a Christian of Rome, set down his visions in a book called the Shepherd. In them he was shown overseers who gladly took God&#039;s servants into their homes and sheltered widows and the needy. He was also shown deacons, the church&#039;s helpers, who robbed widows and orphans of their living and grew rich from their service. &quot;Instead of fields, then, buy souls in trouble, each as you are able,&quot; he wrote, and he meant: visit widows and orphans, and do not overlook them.</p><p>Irenaeus, overseer at Lyon, quoted the Shepherd as Scripture. An old list of books, whose writer no one knows, says Hermas wrote it very lately, in the list&#039;s own times, and that it ought to be read but not made public to the people in church. Eusebius wrote that it was read aloud in churches and used by some of the oldest writers, yet he counted it among the books set aside. In 367 Athanasius, bishop of Alexandria, listed it with the books for those newly joining the faith.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“They live in their own homelands, but as resident foreigners.”<br><span class="source-type">As printed</span><br>“πατρίδας οἰκοῦσιν ἰδίας, ἀλλ’ ὡς πάροικοι”<br><span class="source-note">Letter to Diognetus 5 (Greek, ed. Kirsopp Lake, 1917)</span></li><li><span class="source-type">In our modern English</span><br>“As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.”<br><span class="source-type">As printed</span><br>“Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom”<br><span class="source-note">The Didache 9.4 (tr. Hall and Napier, Ante-Nicene Fathers 7, 1886)</span><br><span class="source-note">The Greek of the Didache is not held, so the English stands alone.</span></li><li><span class="source-type">In our modern English</span><br>“Instead of fields, then, buy souls in trouble, each as you are able.”<br><span class="source-type">As printed</span><br>“Instead of lands, therefore, buy afflicted souls, according as each one is able”<br><span class="source-note">Hermas, The Shepherd, Similitude 1.8 (tr. Crombie, Ante-Nicene Fathers 2)</span><br><span class="source-note">The Greek of Hermas is not held, so the English stands alone.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Pliny the Younger, Pliny&#039;s letter to Trajan, in Latin</li><li>Eusebius of Caesarea, Church History, Books III to V, in English, with Pliny&#039;s letter in an editor&#039;s note</li><li>The Teaching of the Twelve Apostles (the Didache), in English</li><li>Rome&#039;s letter to Corinth, Ignatius&#039;s letters, Polycarp&#039;s letter, Smyrna&#039;s letter on Polycarp&#039;s death, the Letter to Diognetus, Justin&#039;s two Apologies, the trial of Justin and his companions, and Irenaeus&#039;s Against Heresies, in English</li><li>Justin Martyr, First Apology, in Greek</li><li>Rome&#039;s letter to Corinth, the closing chapters, in English</li><li>Hermas, The Shepherd, in English</li><li>The trial of Justin and his companions, and Smyrna&#039;s letter on Polycarp&#039;s death, in Greek</li><li>The Letter to Diognetus, in Greek</li><li>Aristides of Athens, Apology, in English from the Syriac</li><li>The Muratorian list of books, in Latin</li><li>Athanasius of Alexandria, Festal Letter 39, in English</li><li>Jerome, Chronicle, in Jerome&#039;s Latin</li><li>Celsus, The True Word, in the words Origen keeps in Against Celsus, in English</li></ul></div></details>
+    <details class="read-along"><summary>Read along</summary><div class="reading"><h3 class="brief-part-title" id="part-1" tabindex="-1">1 · Above the bath of Timotheus</h3><p>At Rome, Rusticus, the prefect who governed the city, asked a Christian teacher named Justin where his people met. They did not all meet in one place, Justin said, because the God of the Christians is not bounded by a place. He lived, he said, above a man named Martinus, at the bath of Timotheus, and knew of no meeting but the one there.</p><p>Justin&#039;s church was one of many gatherings scattered through the Roman Empire&#039;s cities in the second century. Their letters called each one God&#039;s church living as a stranger in its city. They met on Sunday, the Lord&#039;s day, to give thanks over bread and a cup. They shared what they had with every brother and sister in need. Letters and their elders held the churches together, and many would die rather than curse Christ.</p><p>An unknown Christian wrote of them to an outsider named Diognetus: &quot;They live in their own homelands, but as resident foreigners.&quot;</p><p>Rome&#039;s church wrote that it knew many of its people who had gone to prison to ransom others, and many who had sold themselves as slaves to feed others with the price. It wrote that letter to Corinth, where a few rash, headstrong people, as Rome saw it, had led the church to put out its elders. The letter is now known as First Clement, after Clement, who then led Rome&#039;s church. The apostles, Rome wrote, had foreseen strife over the office and arranged for tested men to succeed them; elders appointed this way, with the whole church&#039;s consent, who served without blame, could not rightly be removed. Eusebius of Caesarea, who wrote a history of the church early in the fourth century, said many churches still read it aloud.</p><p>Under the emperor Trajan, Pliny, Roman governor of Bithynia in Asia Minor, found Christians of every age and rank in its towns and countryside. Some said they had left the faith years before, and these cursed Christ. Pliny ordered those who held firm led away to death, for their stubbornness, he wrote, deserved punishment.</p><p>Back at Rome, an unknown Christian recorded the answers of Justin&#039;s companions at his trial. They are among the few ordinary believers, women and slaves among them, whose own words survive beside their leaders&#039; letters. Euelpistus, a slave of Caesar, said he too was a Christian, set free by Christ. A woman named Charito said she was a Christian by the gift of God.</p><p>Rusticus sentenced them to death. They went out to the usual place and were beheaded, and some believers secretly took their bodies and laid them in a fitting place.</p><p>An account of the death of Polycarp, overseer of Smyrna, who would not curse Christ, passed from copyist to copyist. Later churches read and used the Shepherd, a book of visions by Hermas of Rome.</p><h3 class="brief-part-title" id="part-2" tabindex="-1">2 · The newly washed</h3><p>Whenever a new believer came up from the water at Rome, the church led the newly baptized to the place where the believers were assembled. They prayed together, and when the prayers ended they greeted one another with a kiss. Justin, who taught the faith in the city, described this to the emperor Antoninus Pius about 150, in his First Apology, a defense of the Christians.</p><p>Those who came to believe, he wrote, had first prayed and fasted for the forgiveness of their past sins, and the church had prayed and fasted with them.</p><p>Then a loaf and a cup of wine mixed with water were brought to the one presiding. He gave thanks at length, and all the people answered Amen. The helpers, called deacons, gave each a share and carried some to those who were absent. Only the baptized who lived as Christ taught could share it. They had been taught, Justin wrote, that this food was the flesh and blood of the Jesus who was made flesh.</p><p>Believers whose home no one knows prayed over the broken bread in words kept in a manual, the Teaching of the Twelve Apostles: &quot;As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.&quot; Its members fasted on Wednesdays and Fridays, not, the manual said, on the days the hypocrites kept, and prayed the Lord&#039;s Prayer three times a day.</p><p>At Rome, Justin gave the reason for gathering on Sunday: on that first day God made the world, and on the same day Jesus Christ rose from the dead. Believers from the town and the country came together. The memoirs of the apostles, which they called Gospels, were read aloud, or the writings of the prophets.</p><p>Those who had means gave what each chose, and the one presiding used it for orphans and widows, the sick, prisoners and strangers. Once they had valued wealth above everything, Justin wrote; now they put what they had into a common fund for anyone in need, and prayed for their enemies. When Christians had little to spare, Aristides of Athens told an emperor, they would fast two or three days to feed a poor brother.</p><p>Polycarp, the overseer, or bishop, of Smyrna, asked the elders at Philippi to visit all the sick, bring back those who strayed, and never neglect the widow, the orphan or the poor. He asked the believers there to pray for kings and rulers, and for those who persecuted and hated them.</p><p>Ignatius, the overseer from Antioch, wrote to Smyrna as a prisoner and greeted its households by name: the house of Tavias, and the wife of Epitropus with all her household and children. Masters, Aristides wrote, persuaded their slaves to believe because they loved them, and once they believed called them brothers without distinction.</p><h3 class="brief-part-title" id="part-3" tabindex="-1">3 · Shut out at Lyon</h3><p>At Vienne and Lyon in Gaul, about 177, the Christians were shut out of houses, baths and markets, and forbidden to be seen anywhere at all. Calling themselves Christ&#039;s servants in those two cities, they told what followed in a letter to the brothers in Asia and Phrygia. Parts of that letter survive because Eusebius of Caesarea copied them into his history more than a century later.</p><p>Their own pagan slaves, frightened and urged on by soldiers, accused them of eating children and of incest.</p><p>Elsewhere, in a place and year the sources do not give, Celsus, a pagan philosopher who wrote against the Christians, mocked the wool-workers, leather-workers and fullers, who cleaned new cloth. These workers, he said, drew children away from their fathers to the women&#039;s rooms and the workshops. At Rome, Justin, who defended his people in writing, reported that the household slaves of Christians, children or frail women, were tortured until they admitted to what he called fables.</p><p>Pothinus, who had been entrusted with the oversight of the church at Lyon, was dragged to the judgment seat, though he was over ninety and frail.</p><p>Those who stood firm the letter calls witnesses, the word for those who held to Christ to the end. Blandina was a slave, and her mistress, herself one of the witnesses, feared she was too weak in body to confess boldly. She was tortured from morning till evening, and through it all she kept saying that she was a Christian, and that they did nothing wicked.</p><p>About ten of them fell away at the start and denied Christ. One of those who had denied, a woman named Biblias, was brought back to torture to make her speak against the believers. Under the pain she came to herself, and asked how people could eat children who thought it wrong even to taste the blood of animals. From then on she said she was a Christian, and she was counted among the witnesses.</p><p>Alcibiades, one of those in prison, had lived on nothing but bread and water. The letter says it was revealed to Attalus, another of the prisoners, that Alcibiades did wrong to refuse what God had made, and set a stumbling block before others. Alcibiades obeyed, and ate everything freely, giving thanks to God.</p><p>The witnesses, the letter says, defended everyone and accused no one; they released everyone from guilt, and held no one bound. Through their influence, it says, many who had denied were restored and learned to confess. The church, which the letter calls a virgin mother, had great joy in receiving back alive those she had borne as dead.</p><h3 class="brief-part-title" id="part-4" tabindex="-1">4 · Sent on from Smyrna</h3><p>In Polycarp&#039;s days at Smyrna, Ignatius, head of the church at Antioch, wrote to the believers of Asia as soldiers took him in chains to Rome. Do nothing in the church without the overseer, he told Smyrna. He warned against teachers who denied that Christ truly suffered, and who kept away from the thanksgiving, the meal of bread and cup, and cared nothing for widows or prisoners. He asked Polycarp to call a council and send a messenger to Syria, since he had heard that his own church was at peace. Polycarp and the elders with him later sent Ignatius&#039;s letters on to Philippi.</p><p>When Polycarp died, the church he led at Smyrna wrote of it to the church at Philomelium and asked that the letter be sent on to believers farther away. A note at its end says that Caius copied it from the copy of Irenaeus, Polycarp&#039;s disciple; Socrates copied it at Corinth from Caius&#039;s copy; and Pionius wrote it out again from the earlier one. Eusebius of Caesarea found a written account of Polycarp&#039;s death still surviving and set it down in the history he wrote. Jerome, who put Eusebius&#039;s Chronicle into Latin, wrote in it that written accounts of Polycarp&#039;s sufferings were in circulation.</p><p>One community, whose place and writer are unknown, kept a handbook called the Teaching of the Twelve Apostles. Every Lord&#039;s day, the first day of the week, its members were to break bread and give thanks after confessing their wrongs. The handbook&#039;s word for this thanksgiving was sacrifice, and confessing first kept it pure. Anyone at odds with a neighbor had to make peace first. They were to share everything with a brother in need and call nothing their own. If they shared in what does not die, the handbook reasoned, how much more should they share what does.</p><p>Hermas, a Christian of Rome, set down his visions in a book called the Shepherd. In them he was shown overseers who gladly took God&#039;s servants into their homes and sheltered widows and the needy. He was also shown deacons, the church&#039;s helpers, who robbed widows and orphans of their living and grew rich from their service. &quot;Instead of fields, then, buy souls in trouble, each as you are able,&quot; he wrote, and he meant: visit widows and orphans, and do not overlook them.</p><p>Irenaeus, overseer at Lyon, quoted the Shepherd as Scripture. An old list of books, whose writer no one knows, says Hermas wrote it very lately, in the list&#039;s own times, and that it ought to be read but not made public to the people in church. Eusebius wrote that it was read aloud in churches and used by some of the oldest writers, yet he counted it among the books set aside. In 367 Athanasius, bishop of Alexandria, listed it with the books for those newly joining the faith.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“They live in their own homelands, but as resident foreigners.”<br><span class="source-type">As printed</span><br>“πατρίδας οἰκοῦσιν ἰδίας, ἀλλ’ ὡς πάροικοι”<br><span class="source-note">Letter to Diognetus 5 (Greek, ed. Kirsopp Lake, 1917)</span></li><li><span class="source-type">In our modern English</span><br>“As this broken bread was scattered over the hills, and was gathered together and became one, so let your church be gathered from the ends of the earth into your kingdom.”<br><span class="source-type">As printed</span><br>“Even as this broken bread was scattered over the hills, and was gathered together and became one, so let Thy Church be gathered together from the ends of the earth into Thy kingdom”<br><span class="source-note">The Didache 9.4 (tr. Hall and Napier, Ante-Nicene Fathers 7, 1886)</span><br><span class="source-note">The Greek of the Didache is not held, so the English stands alone.</span></li><li><span class="source-type">In our modern English</span><br>“Instead of fields, then, buy souls in trouble, each as you are able.”<br><span class="source-type">As printed</span><br>“Instead of lands, therefore, buy afflicted souls, according as each one is able”<br><span class="source-note">Hermas, The Shepherd, Similitude 1.8 (tr. Crombie, Ante-Nicene Fathers 2)</span><br><span class="source-note">The Greek of Hermas is not held, so the English stands alone.</span></li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Pliny the Younger, Pliny&#039;s letter to Trajan, in Latin</li><li>Eusebius of Caesarea, Church History, Books III to V, in English, with Pliny&#039;s letter in an editor&#039;s note</li><li>The Teaching of the Twelve Apostles (the Didache), in English</li><li>Rome&#039;s letter to Corinth, Ignatius&#039;s letters, Polycarp&#039;s letter, Smyrna&#039;s letter on Polycarp&#039;s death, the Letter to Diognetus, Justin&#039;s two Apologies, the trial of Justin and his companions, and Irenaeus&#039;s Against Heresies, in English</li><li>Justin Martyr, First Apology, in Greek</li><li>Rome&#039;s letter to Corinth, the closing chapters, in English</li><li>Hermas, The Shepherd, in English</li><li>The trial of Justin and his companions, and Smyrna&#039;s letter on Polycarp&#039;s death, in Greek</li><li>The Letter to Diognetus, in Greek</li><li>Aristides of Athens, Apology, in English from the Syriac</li><li>The Muratorian list of books, in Latin</li><li>Athanasius of Alexandria, Festal Letter 39, in English</li><li>Jerome, Chronicle, in Jerome&#039;s Latin</li><li>Celsus, The True Word, in the words Origen keeps in Against Celsus, in English</li></ul></div><p class="notes-link"><a href="notes/post-apostolic-house-church.html">Open the sources and notes for this brief</a></p></details>
   </section>
 
   <section id="timeline">
@@ -256,33 +337,275 @@ ol.tl li{margin:0 0 .7rem}
     </nav>
   </div>
 </footer>
-<script src="../assets/narration-player.js" defer></script>
-<script>(function(){
-var box=document.querySelector('.narration[data-brief-id]');if(!box)return;
-var audio=box.querySelector('audio'),stop=box.querySelector('.part-stop'),check=stop.querySelector('input'),group=box.querySelector('.brief-parts');
-var buttons=[].slice.call(box.querySelectorAll('.brief-part')),heads=[].slice.call(document.querySelectorAll('.brief-part-title'));
-var firsts=buttons.map(function(b){return +b.getAttribute('data-para');}),starts=null,stopAt=Infinity;
-function clock(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2);}
-function partAt(t){var at=0;firsts.forEach(function(f,i){if(t>=starts[f])at=i;});return at;}
-function aim(){if(!starts)return;var i=partAt(audio.currentTime);stopAt=i+1<firsts.length?starts[firsts[i+1]]:Infinity;}
-function mark(){if(!starts)return;var on=audio.currentTime>0?partAt(audio.currentTime):-1;buttons.forEach(function(b,i){if(i===on)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
-function showText(i){var h=heads[i];if(!h)return;var d=h.closest('details');if(d)d.open=true;h.scrollIntoView({block:'start'});h.focus({preventScroll:true});}
-buttons.forEach(function(b,i){b.addEventListener('click',function(){
-if(!starts){showText(i);return;}
-var at=starts[firsts[i]];
-if(audio.readyState>=1)audio.currentTime=at;else audio.addEventListener('loadedmetadata',function(){audio.currentTime=at;aim();},{once:true});
-aim();var p=audio.play();if(p&&p.catch)p.catch(function(){});
-});});
-['play','seeked'].forEach(function(t){audio.addEventListener(t,aim);});
-audio.addEventListener('timeupdate',function(){mark();if(check.checked&&!audio.paused&&audio.currentTime>=stopAt){var end=stopAt;audio.pause();audio.currentTime=end;}});
-fetch('../audio/tree/paragraph-times.json').then(function(r){return r.ok?r.json():{};}).then(function(all){
-var rec=all[box.getAttribute('data-brief-id')];
-if(!rec||rec.text_sha256!==box.getAttribute('data-text-sha256')||!rec.starts||rec.starts.length!==+box.getAttribute('data-paragraphs'))return;
-starts=rec.starts;stop.hidden=false;group.setAttribute('aria-label','Play the brief from a part');
-buttons.forEach(function(b,i){var s=document.createElement('span');s.className='brief-part-time';s.textContent=' '+clock(starts[firsts[i]]);b.appendChild(s);});
-aim();mark();
-}).catch(function(){});
-})();</script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

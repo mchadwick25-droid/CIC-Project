@@ -23,10 +23,10 @@
   --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
   --ground:#17130F; --surface:#1E1913;
   --text:#F1E9DD; --muted:#B8AEA1;
-  --action:#E08C74; --action-hover:#F0A98F;
+  --action:#CFA55C; --action-hover:#E3C27F;
   --control:#A39B92;
   --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
-  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#E08C74;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
   --serif:'Alegreya','Iowan Old Style',Georgia,serif;
   --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
   --wide:64rem; --col:44rem; --measure:38rem;
@@ -102,14 +102,6 @@ li{margin-bottom:.5rem}
 .brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
 .read-along{margin:1rem 0}
 .read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
-.brief-parts{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:.4rem .5rem}
-.brief-part{font-family:var(--sans);font-weight:600;font-size:.95rem;text-align:left;min-height:44px;padding:.35rem .9rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
-.brief-part:hover{color:var(--action-hover);border-color:currentColor}
-.brief-part[aria-current="true"]{background:var(--surface);border-color:var(--action);color:var(--text)}
-.brief-part-time{font-weight:400;color:var(--muted);margin-left:.2rem;font-variant-numeric:tabular-nums}
-.part-stop{flex:1 1 100%;display:flex;align-items:center;gap:.5rem;min-height:44px;font-family:var(--sans);font-size:.95rem;cursor:pointer}
-.part-stop[hidden]{display:none}
-.part-stop input{width:1.2rem;height:1.2rem;margin:0;accent-color:var(--madder)}
 .brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
 .brief-part-title:first-child{margin-top:.5rem}
 .notes-link{margin:1rem 0}
@@ -131,10 +123,11 @@ ol.tl li{margin:0 0 .7rem}
 .review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
 .site-footer .row{max-width:var(--wide);margin:0 auto}
-.site-header nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin-left:auto;font-family:var(--sans);font-size:.92rem}
-.site-header nav a{color:var(--action);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.site-header nav a:hover{color:var(--action-hover)}
-.site-header nav .feedback-toggle{min-height:44px}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
 .site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
 .site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
 .site-footer a{color:var(--action)}
@@ -147,18 +140,106 @@ ol.tl li{margin:0 0 .7rem}
 .cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
 .cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
 </style>
+<style>
+.brief-part-title{display:flex;align-items:center;flex-wrap:wrap}
+.bp{margin:1.5rem 0}
+.bp-label{font-family:var(--sans);font-weight:700;margin:0 0 .6rem}
+.bp-label span{font-weight:400;color:var(--muted)}
+.bp audio{display:block;width:100%;max-width:28rem}
+.bp audio[hidden]{display:none}
+.bp-card{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.85rem;font-family:var(--sans)}
+.bp-head{display:flex;align-items:center;gap:.9rem}
+.bp-play,.bp-dplay{width:56px;height:56px;border-radius:50%;border:0;background:var(--action);color:var(--ground);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-play:hover,.bp-dplay:hover{background:var(--action-hover)}
+.bp-play svg{width:20px;height:20px;fill:currentColor}
+.bp-now{min-width:0}
+.bp-sub{margin:0;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-title{margin:.1rem 0 0;font-family:var(--serif);font-size:1.2rem;line-height:1.25}
+.bp-track{display:flex;gap:3px;height:24px;align-items:center;cursor:pointer;touch-action:none}
+.bp-seg{height:6px;min-width:4px;background:rgba(241,233,221,.18);border-radius:3px;overflow:hidden}
+.bp-fill{display:block;height:100%;width:0;background:var(--action)}
+.bp-times{display:flex;justify-content:space-between;margin-top:-.6rem;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.bp-btn{font:inherit;font-size:.92rem;min-height:44px;min-width:44px;padding:0 .75rem;border:1px solid var(--rule);border-radius:22px;background:none;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}
+.bp-btn:hover{border-color:var(--action)}
+.bp-speed{font-weight:700;min-width:3.6rem}
+.bp-stop{margin-left:auto}
+.bp-stop[aria-pressed="true"]{border-color:var(--action);background:rgba(207,165,92,.16)}
+.bp-btn[hidden]{display:none}
+.bp-parts{list-style:none;margin:.6rem 0 0;padding:0}
+.bp-part{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:.6rem;min-height:52px;padding:.3rem .25rem;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-n{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--muted)}
+.bp-t{font-size:1.05rem;line-height:1.3}
+.bp-len{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bp-part:hover .bp-t{color:var(--action-hover)}
+.bp-part[aria-current="true"] .bp-n,.bp-part[aria-current="true"] .bp-t{color:var(--action)}
+.bp-p{display:grid;grid-template-columns:3rem minmax(0,1fr);column-gap:.4rem;margin-left:-.5rem;margin-right:-.5rem;padding:.35rem .5rem;border-radius:8px;cursor:pointer}
+.bp-p.bp-on{background:#2a221b}
+.bp-from{align-self:start;min-height:32px;padding:.25rem 0 0;border:0;background:none;color:var(--muted);font-family:var(--sans);font-size:.8rem;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.bp-p.bp-on .bp-from,.bp-from:hover{color:var(--action)}
+.bp-hplay{width:40px;height:40px;margin-right:.6rem;border-radius:50%;border:1px solid var(--action);background:none;color:var(--action);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-hplay svg{width:14px;height:14px;fill:currentColor}
+.bp-hlen{margin-left:.5rem;font-family:var(--sans);font-size:.85rem;font-weight:400;color:var(--muted)}
+.bp-dock{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom,0px));max-width:40rem;margin:0 auto;z-index:50;padding:.6rem .75rem;background:#2a221b;border:1px solid rgba(241,233,221,.22);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-family:var(--sans)}
+.bp-dock[hidden]{display:none}
+.bp-dline{height:3px;margin-bottom:.5rem;background:rgba(241,233,221,.18);border-radius:2px;overflow:hidden}
+.bp-dline span{display:block;height:100%;width:0;background:var(--action)}
+.bp-drow{display:flex;align-items:center;gap:.6rem}
+.bp-dplay{width:44px;height:44px}
+.bp-dplay svg{width:16px;height:16px;fill:currentColor}
+.bp-dnow{min-width:0;flex:1}
+.bp-dsub,.bp-dtitle{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-dsub{font-size:.78rem;color:var(--muted)}
+.bp-dtitle{font-size:.98rem;font-weight:500}
+.bp-icon{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);background:none;color:var(--text);display:flex;align-items:center;justify-content:center;flex:none;cursor:pointer;padding:0}
+.bp-icon[hidden]{display:none}
+.bp-line{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+body.bp-docked{padding-bottom:6.5rem}
+@media (prefers-reduced-motion:no-preference){.bp-dock{animation:bp-up .2s ease-out}}
+@keyframes bp-up{from{transform:translateY(1rem);opacity:0}}
+.bp-next{margin:1.2rem 0 0;font-family:var(--sans)}
+.bp-next[hidden]{display:none}
+.bp-next-head{padding:1rem;margin:0 0 .4rem;background:var(--surface);border:1px solid var(--rule);border-radius:16px}
+.bp-next-head p{margin:0}
+.bp-next-sub{font-size:.82rem;color:var(--muted)}
+.bp-next-title{font-family:var(--serif);font-size:1.3rem}
+.bp-group{margin:1rem 0 .2rem;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.bp-links{list-style:none;margin:0;padding:0}
+.bp-link{display:grid;grid-template-columns:44px minmax(0,1fr);gap:.75rem;align-items:center;min-height:60px;padding:.3rem 0;border-bottom:1px solid var(--rule);color:var(--text);text-decoration:none}
+.bp-ico{width:44px;height:44px;border-radius:50%;border:1px solid rgba(241,233,221,.22);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.bp-ico svg{width:16px;height:16px;fill:currentColor}
+.bp-ico svg.bp-line{fill:none}
+.bp-ico-read{border-radius:10px;color:var(--muted)}
+.bp-ln{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.3}
+.bp-lm{font-size:.85rem;color:var(--muted)}
+.bp-link:hover .bp-ln{color:var(--action-hover)}
+</style>
 <link rel="stylesheet" href="../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
 </head>
 <body>
 <header class="site-header">
   <a href="../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
   <div class="row">
     <a href="../" class="wordmark">Church Family Tree</a>
-    <nav aria-label="Site">
-      <a href="https://churchinconversation.com/">Church in Conversation &rarr;</a>
-      <a href="../support.html">Help us grow</a>
-      <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
-    </nav>
   </div>
 </header>
 
@@ -179,9 +260,9 @@ ol.tl li{margin:0 0 .7rem}
   <section>
     <h2>About This Person</h2>
     
-    <div class="narration">
-      <p class="narration-label">Audio Brief <span>5:22</span></p>
-      <audio controls preload="none" src="../audio/tree/tertullian-s-voice.mp3"></audio>
+    <div class="bp" data-brief-id="tertullian-s-voice" data-name="Tertullian" data-text-sha256="0c1824cd162c34a4ab0943b440228d5362c6cc3c251e577986d2c13136d2a42a" data-paragraphs="9" data-duration="322">
+      <p class="bp-label">Audio Brief <span>5:22</span></p>
+      <audio controls preload="none" src="../audio/tree/tertullian-s-voice.mp3"></audio><div class="bp-next" hidden><div class="bp-next-head"><p class="bp-next-sub">Finished · Tertullian</p><p class="bp-next-title">Keep listening</p></div><p class="bp-group">Stories</p><ul class="bp-links"><li><a class="bp-link" href="#story-1"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">The Soldier Who Would Not Wear the Crown</span><span class="bp-lm">Story · listen on this page</span></span></a></li><li><a class="bp-link" href="#story-2"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">‘You Wretches, If You Want to Die…’</span><span class="bp-lm">Story · listen on this page</span></span></a></li></ul><p class="bp-group">Their tradition</p><ul class="bp-links"><li><a class="bp-link" href="latin-apologists.html"><span class="bp-ico"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg></span><span><span class="bp-ln">The Latin Apologists</span><span class="bp-lm">Tradition · c. 200 to early 4th c. · audio brief 4:55</span></span></a></li></ul></div>
     </div>
     
     <details class="read-along"><summary>Read along</summary><div class="reading"><p>At Carthage, in Roman Africa, Tertullian wrote to the governors who judged Christians for Rome. If they could not look into the charges openly, from the judge&#039;s seat, he wrote: &quot;Let the truth reach your ears at least by the hidden road of silent writing.&quot; Of the truth he added: &quot;For now, she longs for one thing: not to be condemned unknown.&quot;</p><p>Tertullian was the foremost early writer of the faith in Latin, around the year 200. He defended the Christians to Rome&#039;s governors, claimed the Scriptures for the churches the apostles founded, and said in Latin how God is one and yet three, and the Latin writers after him read him closely. Yet later in life he joined a strict movement, the New Prophecy, and wrote against the bishops.</p><p>Those lines open his Apology, a defense of Christians on trial. The governors, he argued, condemned the very name of Christian without asking what Christians did. He ended it in defiance: the more often Rome cut them down, the more they grew, for the blood of Christians is seed.</p><p>Rival teachers used the Scriptures too, for teachings the churches rejected. Marcion, as Tertullian tells it in another book, taught that beside the Creator there was another god, who was only good. Valentinus told of a swarm of divine beings, and said the Creator came from the sin of one of them. Marcion cut the Scriptures down to suit himself, and Valentinus kept them whole but bent their meaning. In that book he answered them with a plea from the law courts, one that throws a case out before it is argued. Before anyone argued from Scripture, he said, it must be settled whose the Scriptures were. They belonged to the churches the apostles founded, such as Rome, which still kept what the apostles taught. Then he spoke as an owner speaks to trespassers: &quot;By what right, Marcion, do you cut my timber? By whose leave, Valentinus, do you turn my springs aside?&quot; He went on: &quot;This property is mine. I have held it long; I held it first.&quot; And he claimed: &quot;I am the heir of the apostles.&quot;</p><p>The New Prophecy had begun in Phrygia, in today&#039;s Turkey. Its prophets said that the Holy Spirit, the Helper Jesus promised, was speaking anew through them, and they asked a stricter life of Christians, with no second marriage after a husband or wife had died. Tertullian wrote that his acceptance and defense of the Spirit had set his side apart from the others, whom he called the unspiritual. Jerome, who wrote his life, says the envy and insults of the clergy of Rome drove him to the New Prophecy.</p><p>After his turn he wrote Against Praxeas. By Tertullian&#039;s account, Praxeas taught at Rome that the Father himself was born and suffered, so that Father and Son were one and the same. Tertullian held that Father, Son and Spirit are distinct but not divided, and he showed it with things from nature: &quot;The root and the tree are two things, but joined. The spring and the river are two forms, but undivided. The sun and the ray are two forms, but they hold together.&quot; Of the Spirit he went on: &quot;The Spirit is third from God and the Son, as the fruit from the tree is third from the root.&quot; In the same book he put it in two words. God is one substance, one in what God is, and Father, Son and Spirit are three persons, each distinct. The Latin word for the Trinity, trinitas, stands in this book too.</p><p>When a bishop announced that he would forgive adultery once the sinner had repented, Tertullian answered him in On Modesty. The church would forgive sins, he wrote, but it would be the church of the Spirit, through a spiritual man, and not the church that is a number of bishops. Jerome lists the book among those he wrote directly against the church.</p><p>A generation later, Cyprian, the bishop of Carthage, never let a day pass without reading him. Jerome heard it from an old man in Italy who had met Cyprian&#039;s secretary, and Cyprian, the secretary said, would often ask, &quot;Give me the master,&quot; meaning Tertullian.</p><p>About two centuries after Tertullian, Augustine wrote that many of his works, written with great eloquence, were still read. Yet he listed the Tertullianists among the heresies, the teachings he counted outside the true faith. Tertullian became a heretic, Augustine wrote, because he went over to the prophets he had once argued against, and began to condemn second marriage as if it were sexual sin. Later he broke from the prophets too and gathered meetings of his own. His followers at Carthage dwindled. While Augustine was there, the very few who were left crossed into the Catholic church, the main body, and handed over their church building.</p></div><p class="quotes-note">Quotations are given in our modern English. The printed wording of each is below.</p><details class="quotes-panel"><summary>Quotations and references</summary><p class="source-group">Quotations</p><ul class="sources-list"><li><span class="source-type">In our modern English</span><br>“Let the truth reach your ears at least by the hidden road of silent writing.”<br><span class="source-type">As printed</span><br>“you cannot surely forbid the Truth to reach your ears by the secret pathway of a noiseless book.”<br><span class="source-note">Apology 1, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan, so the English stands alone. The modern wording follows the Latin read through that scan: let it be permitted to the truth to reach your ears by the hidden road of silent writing, the Latin&#039;s tacitarum litterarum, where Thelwall has a noiseless book. Thelwall puts it as what the judges cannot forbid.</span></li><li><span class="source-type">In our modern English</span><br>“For now, she longs for one thing: not to be condemned unknown.”<br><span class="source-type">As printed</span><br>“One thing, meanwhile, she anxiously desires of earthly rulers—not to be condemned unknown.”<br><span class="source-note">Apology 1, tr. S. Thelwall, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan, so the English stands alone. She is the truth, which the Apology has just named. This sentence comes in chapter 1; the Apology goes on after it and closes in chapter 50.</span></li><li><span class="source-type">In our modern English</span><br>“By what right, Marcion, do you cut my timber? By whose leave, Valentinus, do you turn my springs aside?”<br><span class="source-type">As printed</span><br>“Indeed, Marcion, by what right do you hew my wood? By whose permission, Valentinus, are you diverting the streams of my fountain?”<br><span class="source-note">The Prescription Against Heretics 37, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan that has lost words and garbled others, so the English stands alone. Cut before this: Who are you? When and whence did you come? As you are none of mine, what have you to do with that which is mine? Cut after it: By what power, Apelles, are you removing my landmarks? This is my property. Why are you, the rest, sowing and feeding here at your own pleasure?</span></li><li><span class="source-type">In our modern English</span><br>“This property is mine. I have held it long; I held it first.”<br><span class="source-type">As printed</span><br>“This (I say) is my property. I have long possessed it; I possessed it before you.”<br><span class="source-note">The Prescription Against Heretics 37, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin is held only in a damaged scan, so the English stands alone. This is the second time the sentence This is my property comes in the passage; the cut before it is given on the span above. Cut after it: I hold sure title-deeds from the original owners themselves, to whom the estate belonged.</span></li><li><span class="source-type">In our modern English</span><br>“I am the heir of the apostles.”<br><span class="source-type">As printed</span><br>“I am the heir of the apostles.”<br><span class="source-note">The Prescription Against Heretics 37, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span></li><li><span class="source-type">In our modern English</span><br>“The root and the tree are two things, but joined. The spring and the river are two forms, but undivided. The sun and the ray are two forms, but they hold together.”<br><span class="source-type">As printed</span><br>“For the root and the tree are distinctly two things, but correlatively joined; the fountain and the river are also two forms, but indivisible; so likewise the sun and the ray are two forms, but coherent ones.”<br><span class="source-note">Against Praxeas 8, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">Holmes&#039;s distinctly and correlatively are his own fullness; the Latin has only two things, but joined. Oehler&#039;s print agrees with Kroymann&#039;s, with letters damaged in his scan. Cut before this: the tree is not severed from the root, nor the river from the fountain, nor the ray from the sun; nor is the Word separated from God.</span></li><li><span class="source-type">In our modern English</span><br>“The Spirit is third from God and the Son, as the fruit from the tree is third from the root.”<br><span class="source-type">As printed</span><br>“Now the Spirit indeed is third from God and the Son; just as the fruit of the tree is third from the root,”<br><span class="source-note">Against Praxeas 8, tr. Holmes, in Ante-Nicene Fathers, vol. 3</span><br><span class="source-note">The Latin given is Kroymann&#039;s first clause only, because his scan misreads sicut as siout in the clause that follows; Oehler&#039;s print reads that clause cleanly, sicut tertius a radice fructus ex frutice, and has a damaged letter in the first. Cut after it: the stream out of the river is third from the fountain, and the tip of the ray is third from the sun.</span></li><li><span class="source-type">In our modern English</span><br>“Give me the master,”<br><span class="source-type">As printed</span><br>“Give me the master”<br><span class="source-note">Jerome, Lives of Illustrious Men 53, tr. Richardson, in Nicene and Post-Nicene Fathers, second series, vol. 3</span><br><span class="source-note">Heurtley, quoting Kaye, gives the words as Give me my master. The English translation wrongly makes Paul himself Cyprian&#039;s secretary; Jerome&#039;s Latin says Paul had met the aged secretary at Rome.</span></li></ul><p class="source-group">References</p><ul class="sources-list"><li>Apology 1 (Thelwall; the Latin is held in a damaged scan): the rulers who sat as judges, the hidden road of silent writing, the plea not to be condemned unknown, and the charge laid on the name of Christian; the brief puts him around the year 200; the book&#039;s own year, 197, is Widely Accepted.</li><li>Apology 50 (Thelwall; Latin in Oehler): the more they are cut down the more they grow; the blood of Christians is seed.</li><li>Prescription Against Heretics 15, 19, 21, 34, 36, 37 and 38 (Holmes): whose the Scriptures are, the churches the apostles founded such as Rome, which kept what the apostles taught, Marcion&#039;s other god of goodness only, Valentinus&#039;s Aeons and the Creator traced to the sin of one of them, Marcion&#039;s knife and Valentinus&#039;s bent meaning, and the property lines about timber, springs and heirs. Against Marcion 1.5 (Holmes): Valentinus&#039;s swarm of divine essences.</li><li>Against Praxeas 1 (Holmes): his side separated from the carnally-minded by the Paraclete, who in the brief is the Holy Spirit; On Monogamy 1: the stricter rule of the New Prophecy on marriage. Jerome, Lives 53: after middle life, the envy and abuse of the clergy of Rome.</li><li>Against Praxeas 1, 2, 8, 11 and 12 (Holmes; Latin in Kroymann and Oehler): Praxeas and the Father who was born and suffered by Tertullian&#039;s account, the root and the tree, the Spirit as third, Father, Son and Spirit distinct but not divided, as persons and not as substance, one substance in three who are joined together, and the words trinitas, persona and substantia.</li><li>On Modesty 1 and 21 (Thelwall; Latin in CSEL 20): the bishop&#039;s offer to forgive adultery after repentance, and the church of the Spirit against a church that is a number of bishops. Jerome, Lives 53: the volumes written directly against the church.</li><li>Jerome, Lives 53: Cyprian never let a day pass without reading him and asked for the master, as reported through an old man in Italy who had met Cyprian&#039;s secretary.</li><li>Augustine, On Heresies 86: his works still read, the Tertullianists, Tertullian named a heretic for going over to the Phrygians and condemning second marriage as fornication, his later break from the prophets, and the last of his followers handing their basilica to the Catholic church.</li></ul></details><div class="brief-sources"><p class="source-group">Sources for this brief</p><ul class="sources-list"><li>Tertullian, Apology, Prescription Against Heretics and Against Praxeas, in Ante-Nicene Fathers, vol. 3</li><li>Tertullian, On Modesty and On Monogamy, in Ante-Nicene Fathers, vol. 4</li><li>Tertullian, Against Praxeas, Latin (ed. A. Kroymann, CSEL 47)</li><li>Tertullian, On Modesty, Latin (ed. Reifferscheid and Wissowa, CSEL 20)</li><li>Jerome, Lives of Illustrious Men, ch. 53, in Nicene and Post-Nicene Fathers, second series, vol. 3</li><li>Jerome, Lives of Illustrious Men, ch. 53, Latin (Migne, Patrologia Latina 23)</li><li>Augustine of Hippo, On Heresies, no. 86 (Migne, Patrologia Latina 42)</li></ul></div></details>
@@ -193,7 +274,7 @@ ol.tl li{margin:0 0 .7rem}
   </section>
   <section>
     <h2>People and Stories</h2>
-    <h3>Documented Stories</h3><h3>The Soldier Who Would Not Wear the Crown</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/tertullian-s-voice-0.mp3"></audio></div><div class="reading"><p>Tertullian opens On the Military Crown with the event that prompted it. A donative was being distributed to the troops on the accession of new emperors, and the soldiers came forward one by one, crowned with laurel, to receive it. One came with the wreath in his hand. Asked why he was dressed differently, he said he could not do as the others did, and when pressed said the reason: he was a Christian. He was stripped of his cloak and boots, handed over his sword, and was put in prison to await execution. What interests Tertullian is not the soldier but the reaction of the church. Many Christians, he reports, condemned the man as rash and headstrong — ‘eager to die’, provoking trouble for a peaceful congregation over ‘a mere matter of dress’, when nothing in Scripture forbade a crown. Tertullian, already leaning toward the New Prophecy, took the soldier’s side with everything he had: the man had been ‘more steadfast than his brethren, who thought they could serve two masters’, and the whole book is an argument that a Christian’s ordinary habits — not swearing by the emperor’s genius, not wearing what idol-festivals wore — were themselves a confession. The soldier is unnamed, his fate unrecorded. The argument he started, over how far a Christian can go along with the customs of the state before it becomes denial, never closed.</p></div><h3>‘You Wretches, If You Want to Die…’</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/tertullian-s-voice-1.mp3"></audio></div><div class="reading"><p>Writing an open letter to Scapula, the proconsul of Africa, in 212, Tertullian tried to make him see how persecution looked from the other side, and told him what had happened to a predecessor in Asia. Arrius Antoninus, governor there, was ‘vigorously persecuting’, and in response ‘all the Christians of the city’ came to his tribunal in a body and offered themselves. He had a few led off to execution and said to the rest: ‘You wretches, if you want to die, you have cliffs to leap from and ropes to hang by.’ Tertullian tells it with approval — his point is that if the same happened in Carthage, Scapula would have to decimate the city, and would find himself executing men and women of every rank, ‘perhaps even persons of your own household’. He does not stop to ask whether the Asian Christians were right to do it, and the church of Smyrna, a generation earlier, had explicitly said they were not. The episode is real enough to have entered the record independently, and it captures an early Christian temper that later centuries found hard to look at: a willingness to court death that could shade into demanding it, and an eagerness to see the courts overwhelmed. Tertullian, who never faced a tribunal himself, was its most eloquent defender.</p></div>
+    <h3>Documented Stories</h3><h3 id="story-1">The Soldier Who Would Not Wear the Crown</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/tertullian-s-voice-0.mp3"></audio></div><div class="reading"><p>Tertullian opens On the Military Crown with the event that prompted it. A donative was being distributed to the troops on the accession of new emperors, and the soldiers came forward one by one, crowned with laurel, to receive it. One came with the wreath in his hand. Asked why he was dressed differently, he said he could not do as the others did, and when pressed said the reason: he was a Christian. He was stripped of his cloak and boots, handed over his sword, and was put in prison to await execution. What interests Tertullian is not the soldier but the reaction of the church. Many Christians, he reports, condemned the man as rash and headstrong — ‘eager to die’, provoking trouble for a peaceful congregation over ‘a mere matter of dress’, when nothing in Scripture forbade a crown. Tertullian, already leaning toward the New Prophecy, took the soldier’s side with everything he had: the man had been ‘more steadfast than his brethren, who thought they could serve two masters’, and the whole book is an argument that a Christian’s ordinary habits — not swearing by the emperor’s genius, not wearing what idol-festivals wore — were themselves a confession. The soldier is unnamed, his fate unrecorded. The argument he started, over how far a Christian can go along with the customs of the state before it becomes denial, never closed.</p></div><h3 id="story-2">‘You Wretches, If You Want to Die…’</h3><div class="narration"><audio controls preload="none" src="../audio/docstories/tertullian-s-voice-1.mp3"></audio></div><div class="reading"><p>Writing an open letter to Scapula, the proconsul of Africa, in 212, Tertullian tried to make him see how persecution looked from the other side, and told him what had happened to a predecessor in Asia. Arrius Antoninus, governor there, was ‘vigorously persecuting’, and in response ‘all the Christians of the city’ came to his tribunal in a body and offered themselves. He had a few led off to execution and said to the rest: ‘You wretches, if you want to die, you have cliffs to leap from and ropes to hang by.’ Tertullian tells it with approval — his point is that if the same happened in Carthage, Scapula would have to decimate the city, and would find himself executing men and women of every rank, ‘perhaps even persons of your own household’. He does not stop to ask whether the Asian Christians were right to do it, and the church of Smyrna, a generation earlier, had explicitly said they were not. The episode is real enough to have entered the record independently, and it captures an early Christian temper that later centuries found hard to look at: a willingness to court death that could shade into demanding it, and an eagerness to see the courts overwhelmed. Tertullian, who never faced a tribunal himself, was its most eloquent defender.</p></div>
   </section>
   <section>
     <h2>Key Works</h2>
@@ -256,6 +337,275 @@ ol.tl li{margin:0 0 .7rem}
   </div>
 </footer>
 <script src="../assets/narration-player.js" defer></script>
+<script>(function () {
+  'use strict';
+  var box = document.querySelector('.bp');
+  if (!box) return;
+  var audio = box.querySelector('audio');
+  var RATE_KEY = 'cic.narration.rate';
+  var RATES = [1, 1.25, 1.5, 2, 0.75];
+  var PLAY = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3l11 7-11 7z"/></svg>';
+  var PAUSE = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+  var NEXT = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 4l8 6-8 6z"/><path d="M16 4v12"/></svg>';
+  var UP = '<svg viewBox="0 0 20 20" aria-hidden="true" class="bp-line"><path d="M5 12l5-5 5 5"/></svg>';
+
+  var name = box.getAttribute('data-name');
+  var guess = +box.getAttribute('data-duration') || 0;
+  var links = [].slice.call(box.querySelectorAll('.bp-part'));
+  var firsts = links.map(function (a) { return +a.getAttribute('data-para'); });
+  var titles = links.map(function (a) { return a.querySelector('.bp-t').textContent; });
+  var heads = [].slice.call(document.querySelectorAll('.brief-part-title'));
+  var paras = [].slice.call(document.querySelectorAll('.read-along > .reading > p'));
+  var after = box.querySelector('.bp-next');
+  var label = box.querySelector('.bp-label span');
+  var starts = null, stopOn = false, stopAt = Infinity, lastPart = -2, lastPara = -2;
+
+  function clock(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+  function span(s) { return clock(Math.round(s)); }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : guess; }
+  function partStart(i) { return starts[firsts[i]]; }
+  function partEnd(i) { return i + 1 < firsts.length ? partStart(i + 1) : length(); }
+  function partAt(t) { var at = 0; for (var i = 0; i < firsts.length; i++) if (t >= partStart(i)) at = i; return at; }
+  function paraAt(t) { var at = 0; for (var i = 0; i < starts.length; i++) if (t >= starts[i]) at = i; return at; }
+  function timed() { return !!starts && firsts.length > 1; }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; }
+
+  function rate() {
+    try { var r = parseFloat(localStorage.getItem(RATE_KEY)); return RATES.indexOf(r) >= 0 ? r : 1; } catch (e) { return 1; }
+  }
+  function applyRate() {
+    var r = rate();
+    audio.defaultPlaybackRate = r; audio.playbackRate = r;
+    audio.preservesPitch = true; audio.webkitPreservesPitch = true;
+    speed.textContent = r + '×';
+    speed.setAttribute('aria-label', 'Speed ' + r + ' times. Change speed');
+  }
+
+  function playFrom(at) {
+    if (audio.readyState >= 1) audio.currentTime = at;
+    else audio.addEventListener('loadedmetadata', function () { audio.currentTime = at; aim(); }, { once: true });
+    aim();
+    var p = audio.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function toggle() {
+    if (audio.paused) { if (audio.ended) audio.currentTime = 0; var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+    else audio.pause();
+  }
+  function skip(by) { if (audio.readyState >= 1) audio.currentTime = Math.min(length(), Math.max(0, audio.currentTime + by)); }
+  function nextPart() { if (!timed()) return; var i = partAt(audio.currentTime); if (i + 1 < firsts.length) playFrom(partStart(i + 1)); }
+  function prevPart() {
+    if (!timed()) return;
+    var i = partAt(audio.currentTime);
+    playFrom(audio.currentTime - partStart(i) > 3 || i === 0 ? partStart(i) : partStart(i - 1));
+  }
+  function aim() { if (!timed()) return; stopAt = partEnd(partAt(audio.currentTime)); }
+
+  var card = el('div', 'bp-card');
+  card.innerHTML =
+    '<div class="bp-head"><button type="button" class="bp-play"></button>' +
+    '<div class="bp-now"><p class="bp-sub"></p><p class="bp-title"></p></div></div>' +
+    '<div class="bp-track" role="slider" tabindex="0" aria-label="Position in the audio brief" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>' +
+    '<div class="bp-times" aria-hidden="true"><span></span><span></span></div>' +
+    '<div class="bp-row"><button type="button" class="bp-btn" aria-label="Back 15 seconds">−15s</button>' +
+    '<button type="button" class="bp-btn bp-speed"></button>' +
+    '<button type="button" class="bp-btn" aria-label="Forward 15 seconds">+15s</button>' +
+    '<button type="button" class="bp-btn bp-stop" aria-pressed="false" hidden>Stop after part</button></div>';
+  audio.insertAdjacentElement('afterend', card);
+  audio.controls = false;
+  audio.hidden = true;
+  var play = card.querySelector('.bp-play'), sub = card.querySelector('.bp-sub'), title = card.querySelector('.bp-title');
+  var track = card.querySelector('.bp-track'), times = card.querySelectorAll('.bp-times span');
+  var row = card.querySelectorAll('.bp-row button'), speed = row[1], stop = row[3];
+  var fills = [];
+
+  function buildTrack() {
+    track.innerHTML = '';
+    fills = [];
+    var spans = timed() ? firsts.map(function (f, i) { return [partStart(i), partEnd(i)]; }) : [[0, length() || 1]];
+    spans.forEach(function (s) {
+      var seg = el('span', 'bp-seg'), fill = el('span', 'bp-fill');
+      seg.style.flex = String(Math.max(1, s[1] - s[0]));
+      seg.appendChild(fill); track.appendChild(seg);
+      fills.push([fill, s[0], s[1]]);
+    });
+  }
+
+  var dock = el('div', 'bp-dock');
+  dock.hidden = true;
+  dock.setAttribute('role', 'region');
+  dock.setAttribute('aria-label', 'Audio brief player');
+  dock.innerHTML =
+    '<div class="bp-dline"><span></span></div><div class="bp-drow">' +
+    '<button type="button" class="bp-dplay"></button>' +
+    '<div class="bp-dnow"><p class="bp-dsub"></p><p class="bp-dtitle"></p></div>' +
+    '<button type="button" class="bp-icon" aria-label="Next part" hidden>' + NEXT + '</button>' +
+    '<button type="button" class="bp-icon" aria-label="Back to the full player">' + UP + '</button></div>';
+  document.body.appendChild(dock);
+  var dplay = dock.querySelector('.bp-dplay'), dline = dock.querySelector('.bp-dline span');
+  var dsub = dock.querySelector('.bp-dsub'), dtitle = dock.querySelector('.bp-dtitle');
+  var dicons = dock.querySelectorAll('.bp-icon'), dnext = dicons[0], dup = dicons[1];
+  var cardSeen = true, finished = false;
+
+  function draw() {
+    var t = audio.currentTime || 0, d = length(), playing = !audio.paused && !audio.ended;
+    var word = playing ? 'Pause' : t > 0 && !audio.ended ? 'Resume' : 'Play';
+    [play, dplay].forEach(function (b) { b.innerHTML = playing ? PAUSE : PLAY; b.setAttribute('aria-label', word + ' the audio brief'); });
+    var i = timed() ? partAt(t) : -1;
+    if (i >= 0) {
+      sub.textContent = 'Part ' + (i + 1) + ' of ' + firsts.length + ' · ' + span(partEnd(i) - partStart(i));
+      title.textContent = titles[i];
+    } else {
+      sub.textContent = 'Audio brief' + (d ? ' · ' + span(d) : '');
+      title.textContent = name;
+    }
+    fills.forEach(function (f) { f[0].style.width = Math.min(100, Math.max(0, (t - f[1]) / (f[2] - f[1]) * 100)) + '%'; });
+    var pct = d > 0 ? Math.min(100, t / d * 100) : 0;
+    track.setAttribute('aria-valuenow', String(Math.round(pct)));
+    track.setAttribute('aria-valuetext', clock(t) + (d ? ' of ' + span(d) : ''));
+    times[0].textContent = clock(t);
+    times[1].textContent = d ? span(d) : '';
+    if (label && isFinite(audio.duration)) label.textContent = span(d);
+    dline.style.width = pct + '%';
+    if (finished) { dsub.textContent = 'Finished · ' + name; dtitle.textContent = after ? 'Keep listening' : name; }
+    else { dsub.textContent = i >= 0 ? name + ' · Part ' + (i + 1) + ' of ' + firsts.length : name; dtitle.textContent = i >= 0 ? titles[i] : 'Audio brief'; }
+    dnext.hidden = !(i >= 0 && i + 1 < firsts.length) || finished;
+    if (i !== lastPart) {
+      lastPart = i;
+      links.forEach(function (a, k) { if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      media();
+    }
+    if (starts && paras.length === starts.length) {
+      var p = t > 0 || playing ? paraAt(t) : -1;
+      if (p !== lastPara) {
+        if (paras[lastPara]) paras[lastPara].classList.remove('bp-on');
+        if (paras[p]) paras[p].classList.add('bp-on');
+        lastPara = p;
+      }
+    }
+    docking();
+  }
+
+  function docking() {
+    var started = !audio.paused || audio.currentTime > 0 || finished;
+    var show = started && !cardSeen;
+    if (dock.hidden === show) { dock.hidden = !show; document.body.classList.toggle('bp-docked', show); }
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { cardSeen = es[0].isIntersecting; docking(); }).observe(card);
+  }
+
+  function media() {
+    if (!('mediaSession' in navigator) || !window.MediaMetadata) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: lastPart >= 0 ? titles[lastPart] : name, artist: name, album: 'Church Family Tree' });
+  }
+  if ('mediaSession' in navigator) {
+    var on = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on('play', toggle); on('pause', toggle);
+    on('seekbackward', function () { skip(-15); }); on('seekforward', function () { skip(15); });
+  }
+
+  play.addEventListener('click', toggle);
+  dplay.addEventListener('click', toggle);
+  row[0].addEventListener('click', function () { skip(-15); });
+  row[2].addEventListener('click', function () { skip(15); });
+  speed.addEventListener('click', function () {
+    try { localStorage.setItem(RATE_KEY, String(RATES[(RATES.indexOf(rate()) + 1) % RATES.length])); } catch (e) {}
+    applyRate();
+  });
+  stop.addEventListener('click', function () { stopOn = !stopOn; stop.setAttribute('aria-pressed', String(stopOn)); aim(); });
+  dnext.addEventListener('click', nextPart);
+  dup.addEventListener('click', function () {
+    var to = finished && after ? after : box;
+    to.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function seek(x) {
+    var d = length(); if (!(d > 0)) return;
+    var r = track.getBoundingClientRect();
+    playFrom(Math.min(1, Math.max(0, (x - r.left) / r.width)) * d);
+  }
+  track.addEventListener('pointerdown', function (e) {
+    track.setPointerCapture(e.pointerId); seek(e.clientX);
+    track.onpointermove = function (m) { seek(m.clientX); };
+  });
+  track.addEventListener('pointerup', function () { track.onpointermove = null; });
+  track.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === 'ArrowRight' || k === 'ArrowUp') skip(5);
+    else if (k === 'ArrowLeft' || k === 'ArrowDown') skip(-5);
+    else if (k === 'Home') skip(-length());
+    else if (k === 'End') skip(length());
+    else if (k === ' ' || k === 'Enter') toggle();
+    else return;
+    e.preventDefault();
+  });
+
+  function showText(i) {
+    var h = heads[i]; if (!h) return;
+    var d = h.closest('details'); if (d) d.open = true;
+    h.scrollIntoView({ block: 'start' }); h.focus({ preventScroll: true });
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); if (timed()) playFrom(partStart(i)); else showText(i); });
+  });
+
+  ['play', 'seeked'].forEach(function (t) { audio.addEventListener(t, function () { finished = false; if (after) after.hidden = true; aim(); }); });
+  ['play', 'pause', 'timeupdate', 'loadedmetadata', 'durationchange', 'seeked'].forEach(function (t) { audio.addEventListener(t, draw); });
+  audio.addEventListener('loadedmetadata', function () { applyRate(); buildTrack(); draw(); });
+  audio.addEventListener('timeupdate', function () {
+    if (stopOn && !audio.paused && audio.currentTime >= stopAt) { var end = stopAt; audio.pause(); audio.currentTime = end; }
+  });
+  audio.addEventListener('ended', function () {
+    finished = true;
+    if (after) after.hidden = false;
+    draw();
+  });
+
+  function timesReady() {
+    stop.hidden = !timed();
+    if (timed() && 'mediaSession' in navigator) {
+      try { navigator.mediaSession.setActionHandler('nexttrack', nextPart); navigator.mediaSession.setActionHandler('previoustrack', prevPart); } catch (e) {}
+    }
+    links.forEach(function (a, i) { if (timed()) a.querySelector('.bp-len').textContent = span(partEnd(i) - partStart(i)); });
+    if (timed()) heads.forEach(function (h, i) {
+      var b = el('button', 'bp-hplay', PLAY);
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play part ' + (i + 1) + ': ' + titles[i]);
+      b.addEventListener('click', function () { playFrom(partStart(i)); });
+      h.insertBefore(b, h.firstChild);
+      h.appendChild(el('span', 'bp-hlen', span(partEnd(i) - partStart(i))));
+    });
+    if (paras.length === starts.length) paras.forEach(function (p, k) {
+      var b = el('button', 'bp-from', clock(starts[k]));
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Play from here, at ' + clock(starts[k]));
+      b.addEventListener('click', function (e) { e.stopPropagation(); playFrom(starts[k]); });
+      p.insertBefore(b, p.firstChild);
+      p.classList.add('bp-p');
+      p.addEventListener('click', function (e) {
+        var s = window.getSelection && window.getSelection();
+        if (s && !s.isCollapsed) return;
+        if (e.target.closest('a')) return;
+        playFrom(starts[k]);
+      });
+    });
+    lastPart = -2;
+    buildTrack();
+    draw();
+  }
+
+  applyRate();
+  buildTrack();
+  draw();
+  media();
+  fetch('../audio/tree/paragraph-times.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var rec = all[box.getAttribute('data-brief-id')];
+    if (!rec || rec.text_sha256 !== box.getAttribute('data-text-sha256') || !rec.starts || rec.starts.length !== +box.getAttribute('data-paragraphs')) return;
+    starts = rec.starts;
+    timesReady();
+  }).catch(function () {});
+})();
+</script>
 <script>document.querySelectorAll('.tl-all').forEach(function(b){var ps=b.parentNode.querySelectorAll('details.tl-period');b.hidden=false;b.addEventListener('click',function(){var open=[].some.call(ps,function(p){return !p.open;});[].forEach.call(ps,function(p){p.open=open;});b.textContent=open?'Close every period':'Open every period';});});</script>
 <script src="../assets/feedback.js" defer></script>
 </body>

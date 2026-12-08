@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syriac Christianity (Edessa/Nisibis): sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../syriac-edessa-nisibis.html">← Syriac Christianity (Edessa/Nisibis)</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Syriac Christianity (Edessa/Nisibis)</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1 The Teaching of Addai, anonymous; George Phillips&#x27;s English (London, 1876)</td><td>Edessa; date unknown</td><td>their own</td><td>the founding story, Addai&#x27;s charge, church life, Palut</td></tr><tr><td>S2 The Chronicle of Edessa, anonymous; B. H. Cowper&#x27;s English, with I. Guidi&#x27;s Latin (1903) for the flood</td><td>Edessa, ending in the 540s</td><td>their own, later</td><td>the flood of about 201, bishops, buildings, the exile and return, Thomas&#x27;s coffin</td></tr><tr><td>S3 Ephrem, Nisibene Hymns; J. T. Sarsfield Stopford&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 13 (1898)</td><td>Nisibis and Edessa, 4th century</td><td>their own</td><td>the sieges, the bishops, the war&#x27;s cost, Thomas&#x27;s bones</td></tr><tr><td>S4 Ephrem, Hymns on the Nativity; J. B. Morris&#x27;s English as revised, with A. E. Johnston&#x27;s, same volume</td><td>Nisibis or Edessa, mid-4th century; place not stated</td><td>their own</td><td>Mary on the child who lived in her and outside her; the voice of chaste women at the feast</td></tr><tr><td>S5 Hymns for the Feast of the Epiphany, printed under Ephrem&#x27;s name; A. E. Johnston&#x27;s English, same volume</td><td>place and year not stated</td><td>their own, as attributed</td><td>what baptism meant: the oil and Christ&#x27;s seal, the newly baptized in white</td></tr><tr><td>S6 Ephrem, The Pearl: Hymns on the Faith; J. B. Morris&#x27;s English, same volume</td><td>Ephrem&#x27;s lifetime, place not stated</td><td>their own</td><td>praise over prying</td></tr><tr><td>S8 Ephrem, Prose Refutations</td><td>Edessa, Ephrem&#x27;s lifetime</td><td>their own</td><td>his writing against rival teachers</td></tr><tr><td>S9 The Book of the Laws of Countries, by Philip, a disciple of Bardaisan; B. P. Pratten&#x27;s English, Ante-Nicene Fathers vol. 8, compared with F. Nau&#x27;s Latin (Patrologia Syriaca, 1907)</td><td>Edessa, early 3rd century</td><td>their own (Bardaisan&#x27;s circle)</td><td>Christians&#x27; name, Sunday meeting, marriage</td></tr><tr><td>S10 The Teaching of the Apostles, the Syriac church laws (not the Greek Teaching of the Twelve Apostles); Pratten&#x27;s English, Ante-Nicene Fathers vol. 8</td><td>the Edessene church; year not given</td><td>their own</td><td>church laws</td></tr><tr><td>S11 The Martyrdom of Habib the Deacon; Pratten&#x27;s English, same volume</td><td>Edessa</td><td>their own</td><td>Habib&#x27;s ministry, words, death and burial</td></tr><tr><td>S16 Eusebius, Church History</td><td>Caesarea, early 4th century</td><td>outsider</td><td>the city devoted to Christ; his copy of the letter</td></tr><tr><td>S17 Egeria, Pilgrimage</td><td>Edessa, late 4th century</td><td>outsider, a pilgrim</td><td>the letter read at the gate</td></tr><tr><td>S19 Sozomen, Church History; Hartranft&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 2, with Hussey&#x27;s Greek for the monks&#x27; name</td><td>Constantinople, two generations later</td><td>outsider</td><td>Valens at Edessa, Ephrem&#x27;s songs and Harmonius&#x27;s tunes, monks near Nisibis called grazers, Julian&#x27;s refusal</td></tr><tr><td>S20 Theodoret, Church History</td><td>Cyrrhus, two generations later</td><td>outsider, a neighbor</td><td>the river turned on the wall; Nisibis on the border; Ephrem&#x27;s songs at the martyrs&#x27; feasts</td></tr><tr><td>S21 Theodoret, Religious History</td><td>Cyrrhus, about a century later</td><td>outsider, a neighbor</td><td>Jacob&#x27;s body carried out</td></tr><tr><td>S24 Ammianus Marcellinus, History; C. D. Yonge&#x27;s English (1862)</td><td>an officer who saw Nisibis in 363</td><td>outsider, eyewitness</td><td>the surrender, the people&#x27;s plea and grief</td></tr><tr><td>S27 Synodicon Orientale, the synod of Isaac; J.-B. Chabot&#x27;s French (1902)</td><td>Seleucia-Ctesiphon, 410</td><td>neighbor, the church in Persia</td><td>Nisibis the second metropolitan see, over five lands; Hosea</td></tr><tr><td>S28 Aphrahat, Demonstrations 6 and 7; Gwynn&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 13; Hallock&#x27;s English of Demonstration 7 (1932); Parisot&#x27;s Latin (1894)</td><td>Persia, 337</td><td>neighbor, the Syriac church across the border</td><td>the vowed life of the sons of the covenant and the virgins</td></tr><tr><td>S37 Jerome, Chronicle; Fotheringham&#x27;s Latin (1923)</td><td>Constantinople, about 380</td><td>outsider</td><td>the sieges under Constantius; the surrender, by Jovian</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;Neither King Abgar nor the apostle Addai forced anyone to believe in Christ.&quot;</td><td>Their founding book, the Teaching of Addai (Phillips&#x27;s English, 1876, p. 33)</td><td>the printed English</td></tr><tr><td>&quot;Wherever we are, we all bear Christ&#x27;s one name: Christians. On one day, the first of the week, we meet together.&quot;</td><td>Philip, a disciple of Bardaisan, in the Book of the Laws of Countries (Pratten&#x27;s English, Ante-Nicene Fathers vol. 8; section 46 in Nau&#x27;s edition)</td><td>the printed English, compared with Nau&#x27;s Latin translation, another rendering of the Syriac, not the Syriac itself</td></tr><tr><td>&quot;Explore the sea, but do not try to probe the Lord of the sea.&quot;</td><td>Ephrem, The Pearl: Hymns on the Faith, hymn 1, stanza 3 (Morris&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 13)</td><td>the printed English</td></tr><tr><td>&quot;We are Christians. We do not worship what people make: people are nothing, and what they make is nothing too.&quot;</td><td>Habib, in the Martyrdom of Habib the Deacon (Pratten&#x27;s English, Ante-Nicene Fathers vol. 8)</td><td>the printed English</td></tr><tr><td>&quot;He saved us without a wall, and taught us that he is our wall.&quot;</td><td>Ephrem, the Nisibene Hymns, hymn 2, stanza 2 (Stopford&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 13)</td><td>the printed English</td></tr><tr><td>&quot;Those blessed men owned nothing. They made us their wealth. The church was their treasure.&quot;</td><td>Ephrem, the Nisibene Hymns, hymn 19, stanza 15 (Stopford&#x27;s English, as above)</td><td>the printed English</td></tr><tr><td>&quot;Seek the lost, visit those who stray, and rejoice over those who are found&quot; (told without quote marks, as Addai&#x27;s charge)</td><td>Addai, in the Teaching of Addai (Phillips&#x27;s English, 1876, p. 40)</td><td>the printed English</td></tr><tr><td>&quot;My virgins with their fasting, my chaste ones in sackcloth!&quot;</td><td>The city of Nisibis, speaking in Ephrem&#x27;s Nisibene Hymns, hymn 6, stanza 26 (Stopford&#x27;s English, Nicene and Post-Nicene Fathers, second series, vol. 13)</td><td>the printed English</td></tr><tr><td>&quot;And some of us are overcome.&quot;</td><td>Aphrahat, Demonstration 7, On Penitents (Hallock&#x27;s English, 1932)</td><td>the printed English</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>Cowper&#x27;s English of the Chronicle of Edessa has the flood of about 201 destroy the church; Guidi&#x27;s Latin has the waters burst into its nave.</li><li>Aphrahat&#x27;s English prints &quot;monks&quot; where Parisot&#x27;s Latin has &quot;sons of the covenant&quot;; the Syriac is not readable in the held scan. Ephrem&#x27;s word &quot;covenant&quot; is held in English only.</li><li>The founding book says the archivist Hannan carried Abgar&#x27;s letter; Egeria and the Greek Acts of Thaddaeus name Ananias.</li><li>Their book says Addai, one of the seventy-two, came; a later Greek telling says Thaddaeus of the twelve; Egeria heard that Jesus promised to send Thomas.</li><li>Eusebius&#x27;s copy of Jesus&#x27; letter has no promise that the city would never be taken. Procopius, in the 500s, says the men of Edessa held it, though older histories lacked it.</li><li>The book of Addai says of itself that the king&#x27;s scribe Labubna wrote it. No old source fixes its date.</li><li>The book names Aggai as Addai&#x27;s successor; the story of Barsamya traces the bishops through Abshelama and Palut and names no Aggai.</li><li>Habib&#x27;s story gives its own year, 620 of the Greeks; a later Byzantine telling agrees only that he died under Licinius.</li><li>Jerome and Theodoret credit Jacob&#x27;s prayers with saving Nisibis; Ephrem sets a different bishop in each siege; the Edessa chronicle has Jacob die in the year 649 of the Greeks. Later chronicles add Ephrem&#x27;s prayers.</li><li>Jerome&#x27;s chronicle sets the first siege in the first year of Constantine&#x27;s sons and the second in their ninth; its copies differ, and it names the third only in passing.</li><li>Sozomen calls Barses and Eulogius bishops of no city; the chronicle, Theodoret and Basil make Barses bishop of Edessa and Eulogius bishop after him.</li><li>The printed English spells Nisibis&#x27;s second bishop &quot;Babes&quot;; its translator gives Babu.</li><li>Sozomen says Julian passed Edessa by from hatred; Theodoret, because it was devout.</li><li>&quot;The whole city&quot; devoted to Christ is the judgment of Eusebius and Sozomen.</li><li>Julian&#x27;s letter seizes the funds of a church at Edessa because, he says, its Arian members attacked the followers of Valentinus.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>about 201</td><td>November of the year 513 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>under the emperor Licinius</td><td>the month Ab of the year 620 of the Greeks</td><td>the reign; the year is the Acts&#x27; own</td></tr><tr><td>about 313</td><td>the year 624 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>about 370</td><td>the year 681 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>three times, under the emperor Constantius</td><td>the first year of Constantine&#x27;s sons; their ninth</td><td>Jerome&#x27;s reckoning; copies differ</td></tr><tr><td>about 373</td><td>Elul of the year 684 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>about 378</td><td>27 Canun of the year 689 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>late in the 300s (Egeria)</td><td>none given</td><td>the pilgrimage</td></tr><tr><td>about 394</td><td>22 Ab of the year 705 of the Greeks</td><td>counted from the Greek era</td></tr><tr><td>about 410</td><td>the eleventh year of Yazdgard</td><td>the king&#x27;s reign</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Bardaisan&#x27;s teaching on fate and freedom</td><td><a href="../bardaisan-of-edessa.html">Bardaisan of Edessa</a>; <a href="../bardaisanite-current.html">Bardaisan and the Bardaisanites</a></td></tr><tr><td>Ephrem&#x27;s own life, his famine relief and the fame of his works</td><td><a href="../ephrem-the-syrian.html">Ephrem the Syrian</a></td></tr><tr><td>The chronicle&#x27;s notes of Marcion, Bardaisan and Mani; their teachings in depth</td><td><a href="../marcion-marcionism.html">Marcion / Marcionism</a>; <a href="../manichaeism.html">Manichaeism</a></td></tr><tr><td>Thomas&#x27;s mission and death in India, in the Acts of Thomas</td><td><a href="../st-thomas-christians-of-india.html">St. Thomas Christians of India</a>; <a href="../apocryphal-and-pseudepigraphal-literature.html">Apocryphal and Pseudepigraphal Literature in Christian Transmission</a></td></tr><tr><td>The bishops of Edessa and Nisibis at Nicaea</td><td><a href="../council-of-nicaea-325.html">Council of Nicaea</a></td></tr><tr><td>The synod of 410&#x27;s date, and Aphrahat; the synod&#x27;s rule that a son of the covenant live apart from women</td><td><a href="../persian-church-of-the-east-early.html">Persian Church of the East (early)</a></td></tr><tr><td>Ephrem&#x27;s charge that Bardaisan wrote odes and psalms to carry his teaching</td><td><a href="../bardaisan-of-edessa.html">Bardaisan of Edessa</a>; <a href="../bardaisanite-current.html">Bardaisan and the Bardaisanites</a></td></tr><tr><td>Tatian; Basil&#x27;s Syrian informant</td><td><a href="../tatian.html">Tatian</a>; <a href="../basil-of-caesarea.html">Basil of Caesarea</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>
