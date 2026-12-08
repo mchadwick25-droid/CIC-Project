@@ -61,5 +61,8 @@
     "ai-skeptic": 79407,
     "recheck": 142858,
     "outside-check": 100896
-  }
+  },
+  "settled": [
+    "outside"
+  ]
 }
