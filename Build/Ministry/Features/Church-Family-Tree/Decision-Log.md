@@ -8693,3 +8693,9 @@ The narrow last check (`Last-Check.md`) read only the sentences changed in the r
 ## 2026-12-08 — The five briefs' recording approved
 
 **Mark:** "bring me the token count for recording now"; then, on 47,790 characters (Valentinian 9,154; Novatianism 11,112; Palestine 9,898; Modalism 7,801; Bardaisan 9,825; Daniel, the approved settings, one attempt each, each run capped at 25,000): "Approve, record all five (Recommended)".
+
+## 2026-12-08 — Old reference lines removed from two released briefs
+
+**Mark:** "go ahead in that order" (first, the stale reference lines; then the final report with the engine changes as change orders; then the next batch).
+
+The Bardaisan and Modalism entries still carried `briefReferences` written for their old briefs (11 and 14 lines), shown under "Quotations and references". No brief released by the engine carries the field; its card lists its sources and quotations. Both fields are removed (Modalism's `Card_Edits.md` named this as one of its two choices); the tree pages now show only each card's own quotations, as Novatianism's does. The release step will say so for the next batch (in the final report's change orders).
